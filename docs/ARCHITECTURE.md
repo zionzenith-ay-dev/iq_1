@@ -1,0 +1,911 @@
+# IQBoom SmartKids — SaaS Architecture
+
+> **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQBoom SmartKids, a learning SaaS for Nigerian, African and diaspora students aged **5–18**.
+>
+> **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Scrabble-style word game, Q-Code Quest, Q-Maths Quest, Q-Lang)
+>
+> **Status:** v1.0 proposal · Owner: Engineering · Last updated: 2026-11-17
+
+---
+
+## Table of contents
+
+1. [Review of the current codebase](#1-review-of-the-current-codebase)
+2. [Product vision and users](#2-product-vision-and-users)
+3. [Architectural principles](#3-architectural-principles)
+4. [System context (C4 level 1)](#4-system-context-c4-level-1)
+5. [Container architecture (C4 level 2)](#5-container-architecture-c4-level-2)
+6. [Frontend architecture](#6-frontend-architecture)
+7. [Backend architecture](#7-backend-architecture)
+8. [Core module designs](#8-core-module-designs)
+   - 8.1 [StudyMate](#81-studymate--adaptive-academic-mastery)
+   - 8.2 [TechKids](#82-techkids--hands-on-technical-skills)
+   - 8.3 [ExamPrep](#83-examprep--exam-readiness-and-cbt-simulation)
+   - 8.4 [Olympiad](#84-olympiad--competitions-and-recognition)
+   - 8.5 [MindGames](#85-mindgames--brain-training-and-competitive-play)
+9. [Shared platform services](#9-shared-platform-services)
+10. [Data architecture](#10-data-architecture)
+11. [AI and personalisation](#11-ai-and-personalisation)
+12. [Child safety, privacy and compliance](#12-child-safety-privacy-and-compliance)
+13. [Africa-first engineering](#13-africa-first-engineering-connectivity-devices-payments)
+14. [Infrastructure and deployment](#14-infrastructure-and-deployment)
+15. [Security architecture](#15-security-architecture)
+16. [Observability and reliability](#16-observability-and-reliability)
+17. [Repository layout and engineering workflow](#17-repository-layout-and-engineering-workflow)
+18. [Delivery roadmap](#18-delivery-roadmap)
+19. [Architecture decision records](#19-architecture-decision-records-summary)
+
+---
+
+## 1. Review of the current codebase
+
+### 1.1 What exists today
+
+| File | What it is |
+|---|---|
+| `index_ok2.php` (1,429 lines) | A marketing landing page, "IQBoom Ed-Tech \| Empowering Young Minds". It has a hero, stats counters, About, StudyMate and TechKids sections, a TechKids course library, a roadmap (EdNet, Olympiad Hub, MindGames, eBook Hub, Multi-Student Hub), pricing (Free / Pro / Elite / Genius), testimonials, FAQ and a footer. It uses Bootstrap 5.3, Font Awesome and inline JS. |
+| `nav.php` (246 lines) | An older navbar/top contact bar. It is a full HTML document built on **Bootstrap 4.5.2**, with links to `../version2/jetbrain/...` and `000--elesson_2_*.html`. |
+
+The course catalogue lives in JavaScript (`IQBOOM_COURSES`), in four tiers: `free`, `pro` ($50–75), `elite` ($99–120) and `genius` ($149–200). There are 40+ named courses. The flow ends with a redirect to `user_reg.php?mode=…&course=…`.
+
+### 1.2 Findings
+
+| # | Finding | Impact | Resolution in this architecture |
+|---|---|---|---|
+| 1 | **No backend in the repo.** It links to `user_reg.php`, `dash/login.php`, `dash/tc_exam/py3a.php`, `f_Chess_1bb.php`, `f_scrabble.php`, `index_mindgames.php` and others, but none of these files exist. | Signup, login, exams and games can't work from this repo. | A full backend (§7) and app shells (§6). |
+| 2 | **Prices are inconsistent.** Plan cards show ₦4,500 / ₦9,500 / ₦18,000 per month, but the course tiers show $50–$200 for the same tier names. | Customers get confused and billing can't be implemented as written. | One **price book** with per-currency, per-region prices and separate *plan* and *course add-on* products (§9.4). |
+| 3 | **The age range doesn't match.** The FAQ says 8–18, but the target market is **5–18**. | There's no product for ages 5–7. | Four **age bands**, each with its own UX shell (§6.3). |
+| 4 | **Content is hard-coded**: course catalogue, prices and testimonials sit in HTML/JS. | Every change needs a deploy, and the catalogue can't be localised or A/B tested. | Headless CMS plus Catalogue service (§9.6). |
+| 5 | **Stats are static** (5,000 students, 12 countries, 97% success rate). | Hard to back up the claims, which is a consumer-protection risk (FCCPC in Nigeria, ASA in the UK). | Stats come from the analytics service, or are removed. |
+| 6 | **Bootstrap 4 and 5 are mixed** (`nav.php` uses `data-toggle`, the index uses `data-bs-toggle`), and `nav.php` is a full `<html>` document meant to be included. | Broken markup, double CSS, inconsistent UI. | A single design system (`packages/ui`, §6.4). |
+| 7 | **Links to sibling apps** (`../version2`, `Jetbrain`, `Bipnov`) are relative paths outside the repo. | Fragile, and they break on any new host. | Configured URLs and a single sign-on domain. |
+| 8 | **About 200 KB of inline CSS/JS**, CDN images from Unsplash, no build step. | Slow on 3G and on low-end Android phones. | Next.js with image optimisation, a performance budget and a Lite mode (§13). |
+| 9 | Raw `window.location` redirects carry the plan and course in the query string. | No server-side validation of what was selected. | Checkout sessions are created server-side (§9.4). |
+
+### 1.3 Migration stance
+
+Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, so it keeps the current copy and sections. Then put the new web app at `app.iqboom.*` behind the same domain. Retire the PHP pages one route at a time. There's no PHP backend worth keeping, so nothing needs migrating in place apart from content and any existing user list (imported as CSV).
+
+---
+
+## 2. Product vision and users
+
+### 2.1 Vision
+
+> *One account and one learner profile for every African child from age 5 to 18. It joins school mastery (StudyMate), future-ready tech skills (TechKids), exam success (ExamPrep), competitive excellence (Olympiad) and brain-building play (MindGames). It is built for African curricula, connectivity and payments, and works just as well for the diaspora.*
+
+### 2.2 Personas and actors
+
+| Actor | Description | Primary surfaces |
+|---|---|---|
+| **Learner** (5–18) | Has a profile under a guardian or school. The UX changes by age band. | Student web app, mobile app |
+| **Guardian / parent** | Account owner (B2C). Manages several children, pays, gives consent, sees reports. | Parent app/web, WhatsApp/SMS reports |
+| **Teacher / educator** | Runs classes, assigns roadmaps and labs, reviews submissions. | Educator portal |
+| **School / club admin** | Organisation tenant. Rosters, seat licences, invoices, analytics. | School admin portal |
+| **Tutor / mentor** (EdNet, later) | Verified external expert. Booked sessions, reviews TechKids submissions. | Tutor portal |
+| **Game master** | Runs tournaments and Olympiad contests, moderates. | Ops console |
+| **Content author / reviewer** | Writes lessons, items and levels in a review workflow. | CMS / authoring studio |
+| **Platform admin / support** | Support, refunds, safeguarding cases. | Back-office admin |
+
+### 2.3 Markets and curricula (data, not code)
+
+| Region | Curricula and exams supported |
+|---|---|
+| 🇳🇬 Nigeria | NERDC Basic Education (Primary 1–6, JSS 1–3), SSS 1–3; Common Entrance (NCEE), BECE, WAEC WASSCE, NECO SSCE, JAMB UTME (CBT), Post-UTME |
+| 🇬🇭 Ghana | NaCCA standards-based curriculum, BECE, WASSCE |
+| 🇰🇪 Kenya | CBC (Competency-Based Curriculum), KCSE/KJSEA |
+| 🇿🇦 / others | CAPS (South Africa) and further WAEC countries, added as content packs |
+| 🇬🇧 UK diaspora | National Curriculum KS1–KS4, 11+, GCSE |
+| 🇺🇸 / 🇨🇦 diaspora | Common Core (K–12), SAT/PSAT |
+| Olympiads | Nigerian national maths competitions (NMC, Cowbell-style), PAMO (Pan-African Math Olympiad), IMO pathway, Kangaroo, UKMT/AMC-style, informatics (IOI-style) |
+
+**Key decision:** curricula are **configuration and content**, not code. A learner has a `curriculum_profile` (country, framework, class/grade, exam targets). Every lesson, item and level is tagged against a **unified skill graph** that maps across frameworks (for example, "NG-JSS2-MATH-Algebra-LinearEq" ≈ "UK-KS3-Algebra-A17").
+
+---
+
+## 3. Architectural principles
+
+1. **Modular monolith first, services where the physics require it.** One deployable core API with strictly bounded modules. Separate services only for workloads with a different runtime profile: real-time games, code execution, AI inference gateway, analytics ingestion.
+2. **Child safety by design.** Every feature has default-deny social features, verifiable parental consent and minimal data. A child is never addressable by an adult stranger.
+3. **Africa-first performance.** Built for 3G, intermittent connectivity, 2–3 GB RAM Android devices, high data costs and shared family devices. Offline is a feature, not an error state.
+4. **One learner, many modules.** Shared identity, profile, skill graph, XP/rewards and progress events. Modules plug into the platform; they don't own the learner.
+5. **Content-driven.** Curricula, catalogue, prices, levels and translations are data, changed without a deploy.
+6. **Event-driven integration.** Modules talk through domain events (outbox → bus). There are no cross-module database joins.
+7. **Server-authoritative competition.** Anything ranked or rewarded (Olympiad, rated chess, Scrabble, leaderboards) is validated on the server.
+8. **Payments-provider agnostic.** Entitlements are decoupled from Paystack, Flutterwave and Stripe.
+9. **Type-safe end to end.** TypeScript across web, mobile and API, with contracts generated from OpenAPI/JSON Schema.
+10. **Observability and cost awareness.** Every request is traced, and every AI token is metered per tenant.
+
+---
+
+## 4. System context (C4 level 1)
+
+```mermaid
+flowchart LR
+  subgraph Users
+    L[Learner 5-18]
+    G[Parent / Guardian]
+    T[Teacher / School Admin]
+    TU[Tutor / Mentor]
+    GM[Game Master / Content Team]
+  end
+
+  IQ[[IQBoom SmartKids Platform]]
+
+  L -->|learn, play, compete| IQ
+  G -->|consent, pay, monitor| IQ
+  T -->|assign, review, roster| IQ
+  TU -->|sessions, reviews| IQ
+  GM -->|author, moderate, run events| IQ
+
+  IQ --> PAY[Paystack / Flutterwave / Stripe]
+  IQ --> MSG[WhatsApp Business / Termii SMS / Email / FCM Push]
+  IQ --> LLM[Claude API - AI tutor and content assist]
+  IQ --> VID[Video CDN - adaptive low-bitrate]
+  IQ --> IDP[Google / Apple sign-in for adults]
+  IQ --> SIS[School SIS / Google Classroom / CSV rosters]
+```
+
+---
+
+## 5. Container architecture (C4 level 2)
+
+```mermaid
+flowchart TB
+  subgraph Clients
+    WEB[Next.js Web App<br/>Marketing SSG + Student/Parent/Educator PWA]
+    MOB[React Native / Expo App<br/>Android-first, offline]
+    ADM[Admin + Authoring Studio<br/>Next.js]
+  end
+
+  EDGE[Cloudflare: CDN, WAF, DDoS, Bot mgmt, Edge cache]
+
+  subgraph Core["Core Platform (Kubernetes / ECS)"]
+    BFF[API Gateway / BFF<br/>REST + OpenAPI, auth, rate-limit]
+    CORE[Core API - NestJS Modular Monolith<br/>Identity, Tenancy, Profiles, Catalog, Billing,<br/>StudyMate, TechKids, ExamPrep, Olympiad, Gamification,<br/>Progress, Notifications, Safeguarding]
+    RT[Realtime Game Server<br/>Colyseus/Socket.IO - Chess, Scrabble, live contests]
+    RUN[Code Runner Service<br/>gVisor/Firecracker sandboxes]
+    AIG[AI Gateway<br/>prompt registry, guardrails, metering]
+    WRK[Workers - BullMQ<br/>grading, reports, media, emails]
+    ING[Event Ingestion<br/>learning events → analytics]
+  end
+
+  subgraph Data
+    PG[(PostgreSQL 16<br/>per-module schemas + RLS)]
+    RD[(Redis 7<br/>cache, sessions, leaderboards, queues)]
+    BUS[(NATS JetStream<br/>domain events)]
+    CH[(ClickHouse<br/>learning analytics)]
+    S3[(Object Storage S3/R2<br/>media, submissions, offline packs)]
+    SRCH[(Meilisearch<br/>catalog/content search)]
+    VEC[(pgvector<br/>curriculum RAG)]
+  end
+
+  WEB & MOB & ADM --> EDGE --> BFF
+  EDGE -.WebSocket.-> RT
+  BFF --> CORE
+  CORE --> PG & RD & BUS & S3 & SRCH
+  CORE --> AIG --> VEC
+  CORE --> RUN
+  RT --> RD
+  RT --> BUS
+  BUS --> WRK & ING
+  ING --> CH
+  WRK --> PG & S3
+```
+
+| Container | Tech | Why separate |
+|---|---|---|
+| Web app | Next.js 15 (App Router), React 19, TypeScript, Tailwind + design system, PWA (Workbox) | SSR/SSG for SEO and speed, one codebase for all role shells |
+| Mobile app | React Native + Expo, SQLite (offline), shared `packages/*` | Most target users are on Android; offline packs; push |
+| Admin / authoring studio | Next.js + block-based editors | Different users, security posture and release cadence |
+| Core API | **NestJS** (Node 22) modular monolith, Prisma/Drizzle, Zod | One deployable; bounded modules can be extracted later |
+| Realtime game server | **Colyseus** (Node) rooms, with state in Redis | Stateful long-lived sockets that scale separately |
+| Code runner | Go supervisor plus **gVisor/Firecracker** micro-VMs | Untrusted code must be isolated from the core |
+| AI gateway | Node/TS service in front of the Claude API | Central guardrails, PII scrubbing, caching, cost metering |
+| Workers | BullMQ on Redis | Async grading, reports, media transcoding, notifications |
+| Analytics ingestion | Vector/HTTP collector → ClickHouse | High-volume append-only writes, away from OLTP |
+
+---
+
+## 6. Frontend architecture
+
+### 6.1 Applications and shells
+
+```
+apps/
+  web/        → iqboom.com (marketing, SSG) + app.iqboom.com (authenticated PWA)
+  mobile/     → Android/iOS (Expo) – Learner + Parent modes
+  admin/      → admin.iqboom.com – Back-office, Authoring Studio, Game Master console
+```
+
+Inside `apps/web`, route groups give each role its own **shell** while sharing components:
+
+```
+app/
+  (marketing)/            # SSG: home, StudyMate, TechKids, pricing, schools, blog
+  (auth)/                 # sign-up, login, child-PIN login, consent
+  (learner)/[band]/       # age-banded learner experience
+     home, studymate/, techkids/, examprep/, olympiad/, mindgames/
+  (parent)/               # children, reports, billing, consent, screen-time
+  (educator)/             # classes, assignments, gradebook, cohort analytics
+  (school-admin)/         # roster, seats, invoices, SSO, data exports
+  (tutor)/                # EdNet (later): schedule, sessions, reviews
+```
+
+### 6.2 Frontend tech stack
+
+| Concern | Choice |
+|---|---|
+| Framework | Next.js 15 App Router, React Server Components for data-heavy pages |
+| Language | TypeScript (strict) |
+| Styling | Tailwind CSS + `packages/ui` design tokens (replacing the Bootstrap 4/5 mix) |
+| Components | Radix UI primitives (accessible), custom kid-friendly skins per band |
+| State | TanStack Query (server state), Zustand (local UI/game state) |
+| Forms / validation | React Hook Form + Zod (schemas shared with the API) |
+| API client | Generated from OpenAPI (`packages/api-client`) |
+| Realtime | Colyseus client / Socket.IO client |
+| i18n | `next-intl` (web), `i18next` (mobile); ICU messages |
+| Offline | Workbox service worker + IndexedDB (web); expo-sqlite + background sync (mobile) |
+| Rich content | MDX lesson renderer, KaTeX (math), Mermaid/diagram blocks, H5P-style interactives |
+| Code editors | Blockly (blocks), CodeMirror 6 (text), Pyodide (in-browser Python), Scratch-GUI embed |
+| Games | chess.js + custom board (SVG), Stockfish WASM (analysis only), PixiJS for Quest worlds |
+| Media | Adaptive HLS player with a data-saver bitrate cap |
+| Testing | Vitest, Testing Library, Playwright (E2E), Storybook + Chromatic (visual) |
+| Analytics | Own event SDK → ingestion (privacy-safe, no third-party ad trackers for children) |
+
+### 6.3 Age-banded UX (5–18)
+
+The same features are presented four different ways. The band is derived from date of birth and can be overridden by a guardian or teacher.
+
+| Band | Ages | Class mapping (NG) | UX rules |
+|---|---|---|---|
+| **Little Explorers** | 5–7 | Nursery 3 – Primary 2 | Icon- and voice-first, read-aloud everything, big tap targets (≥48 px), no free text input, picture-password login, 10–15 min sessions, no public leaderboards, parent-gated settings |
+| **Junior Builders** | 8–11 | Primary 3–6 | Guided paths, mascots, stars and badges, preset-phrase chat only, class leaderboards, Blockly coding |
+| **Teen Innovators** | 12–14 | JSS 1–3 | More autonomy, streaks and leagues, text coding, projects, moderated forums (opt-in) |
+| **Senior Achievers** | 15–18 | SSS 1–3 | Exam focus, portfolio, certifications, mentors (EdNet), analytics on own performance, career pathways |
+
+Implementation: a `BandProvider` sets the design tokens (type scale, spacing, colour intensity, motion), the copy register (i18n namespaces `band.little.*` and so on) and the **feature flags**, for example `chat.freeText=false` for bands 1–2.
+
+### 6.4 Design system (`packages/ui`)
+
+- **Tokens**: colour, type, spacing, radius, motion and elevation, with light/dark and **high-contrast** variants. The brand pink `#DB2E9A` from the current site is kept as the primary colour.
+- **Accessibility**: WCAG 2.2 AA, dyslexia-friendly font option, reduced motion, screen-reader labels, captions on all video, keyboard-complete games.
+- **Cultural relevance**: African names, settings, currency (₦, GH₵, KSh) and contexts in examples, illustrations and word problems.
+- Storybook is the source of truth; each component has band variants.
+
+### 6.5 Performance budgets
+
+| Metric | Budget (Moto E-class device, slow 3G) |
+|---|---|
+| Marketing page JS | ≤ 90 KB gzipped |
+| Learner app initial JS | ≤ 170 KB gzipped (route-split; games lazy-loaded) |
+| LCP | < 2.5 s on 4G, < 4 s on 3G |
+| Lite mode page weight | < 300 KB including images |
+| Android APK | < 30 MB base; content packs downloaded on demand |
+
+These are enforced in CI (Lighthouse CI + bundle-size checks).
+
+---
+
+## 7. Backend architecture
+
+### 7.1 Modular monolith: bounded contexts
+
+```
+services/core-api/src/modules/
+  identity/        # accounts, credentials, sessions, OTP, child PIN, SSO
+  tenancy/         # organizations (household | school | club | tutor-org), memberships, seats
+  profiles/        # learner profile, curriculum profile, age band, preferences
+  consent/         # verifiable parental consent, data-sharing choices
+  catalog/         # products, courses, tiers, price book, regions
+  billing/         # subscriptions, invoices, payments (provider adapters), entitlements
+  curriculum/      # skill graph, frameworks, mappings, content refs
+  content/         # lessons, items, levels (read model synced from CMS)
+  studymate/       # roadmaps, mastery, practice sessions, labs
+  techkids/        # courses, eLabs, projects (kanban), portfolio, certifications
+  examprep/        # item bank, mocks, CBT sessions, predicted scores
+  olympiad/        # contests, challenges, ratings, teams, certificates
+  mindgames/       # game catalogue, ratings, puzzles, tournaments (metadata; live play in RT server)
+  gamification/    # XP, coins, streaks, badges, leagues, rewards
+  progress/        # learning records (xAPI-style), dashboards, reports
+  classroom/       # classes, assignments, submissions, gradebook
+  ednet/           # tutors, bookings, sessions (phase 3)
+  notifications/   # templates, channels (email, SMS, WhatsApp, push), preferences
+  safeguarding/    # moderation queue, reports, blocks, incident workflow
+  audit/           # immutable audit log
+```
+
+**Module rules (enforced with dependency-cruiser in CI):**
+- A module exposes only a `*.facade.ts` (in-process API) and **domain events**.
+- Each module owns its **own Postgres schema**. Cross-schema foreign keys and joins are not allowed.
+- Reads that need data from several modules use **read models** built from events, or facade calls.
+- This makes any module (likely first: `mindgames`, `examprep` CBT, `progress`) extractable into a service without a rewrite.
+
+### 7.2 Layering inside a module (hexagonal)
+
+```
+module/
+  api/            # controllers (REST), DTOs (Zod → OpenAPI), guards
+  application/    # use-cases / commands / queries
+  domain/         # entities, value objects, domain services, events
+  infrastructure/ # repositories (Prisma/Drizzle), provider adapters, outbox
+```
+
+### 7.3 API design
+
+- **External API:** REST + JSON, versioned (`/v1`), OpenAPI 3.1 generated from Zod schemas. Cursor pagination, `Idempotency-Key` on POSTs that create payments or submissions, RFC 9457 problem+json errors.
+- **Realtime:** WebSocket (Colyseus rooms) for games and live contests; Server-Sent Events for notifications and live dashboards.
+- **Partner/school API (phase 3):** OAuth2 client-credentials, OneRoster-compatible roster import/export, LTI 1.3 for LMS embedding.
+- **Webhooks out:** signed (HMAC) events for schools and partners.
+- **Webhooks in:** Paystack, Flutterwave and Stripe, verified by signature, stored raw first, then processed idempotently.
+
+Example resource map:
+
+```
+POST   /v1/auth/guardian/signup            POST /v1/auth/otp/verify
+POST   /v1/households/{id}/learners        POST /v1/auth/learner/pin-login
+GET    /v1/learners/{id}/home              # aggregated feed across modules
+GET    /v1/studymate/roadmaps/{learnerId}  POST /v1/studymate/sessions/{id}/answers
+GET    /v1/techkids/courses?tier=pro       POST /v1/techkids/labs/{id}/runs
+POST   /v1/techkids/projects/{id}/submit   GET  /v1/techkids/portfolio/{learnerId}
+POST   /v1/examprep/mocks                  POST /v1/examprep/cbt/{sessionId}/responses
+GET    /v1/olympiad/contests?region=NG     POST /v1/olympiad/contests/{id}/register
+GET    /v1/mindgames/chess/puzzles/daily   POST /v1/mindgames/matchmaking/tickets
+POST   /v1/billing/checkout-sessions       POST /v1/webhooks/paystack
+GET    /v1/parents/{id}/reports/weekly     GET  /v1/classes/{id}/analytics
+```
+
+### 7.4 Domain events (examples)
+
+| Event | Produced by | Consumed by |
+|---|---|---|
+| `learner.created` | profiles | gamification, progress, notifications |
+| `consent.granted` / `consent.revoked` | consent | identity, notifications, safeguarding, all modules (feature gating) |
+| `subscription.activated` / `.lapsed` | billing | entitlements cache, notifications |
+| `skill.attempted` / `skill.mastered` | studymate, examprep, mindgames (Q-Maths) | progress, gamification, recommendations |
+| `lab.run.completed` / `project.submitted` | techkids | classroom, gamification, tutor review queue |
+| `mock.completed` | examprep | progress, recommendations, parent report |
+| `contest.result.published` | olympiad | gamification, certificates, notifications |
+| `game.finished` | realtime server | mindgames (ratings), gamification, anti-cheat |
+| `safety.flag.raised` | any | safeguarding (SLA queue) |
+
+Delivery uses a **transactional outbox** (written in the same DB transaction), relayed to NATS JetStream. Consumers are idempotent (keyed by event id), with at-least-once delivery.
+
+### 7.5 Multi-tenancy model
+
+```mermaid
+erDiagram
+  ORGANIZATION ||--o{ MEMBERSHIP : has
+  USER ||--o{ MEMBERSHIP : holds
+  ORGANIZATION ||--o{ LEARNER_PROFILE : owns
+  USER ||--o| LEARNER_PROFILE : "is (optional login)"
+  ORGANIZATION ||--o{ SUBSCRIPTION : pays
+  SUBSCRIPTION ||--o{ ENTITLEMENT : grants
+  LEARNER_PROFILE ||--o{ ENROLLMENT : has
+  ORGANIZATION {
+    uuid id
+    enum type "household|school|club|tutor_org"
+    string country
+    string default_currency
+  }
+  MEMBERSHIP {
+    enum role "guardian|teacher|school_admin|tutor|learner"
+  }
+```
+
+- **Tenant = Organization.** A family is a `household` tenant; a school is a `school` tenant.
+- A learner can belong to a household **and** a school at the same time. Each link is a *relationship* (`guardian_of`, `enrolled_in_class`) with its own data-sharing scope, which the guardian consents to.
+- **Authorization:** RBAC for coarse roles plus **relationship-based checks (ReBAC)**, for example "teacher may view learner X only if X ∈ class taught by teacher". Implemented with a policy engine (**OpenFGA** or Cerbos), so policies are tested and auditable.
+- **Isolation:** every tenant-scoped table has `org_id`, with Postgres **Row-Level Security** policies as a second line of defence behind application checks.
+- **Multi-Student Hub** (roadmap item): a school or tutor generates **class join codes**. The guardian approves the link, and the learner then appears in the educator portal.
+
+---
+
+## 8. Core module designs
+
+### 8.1 StudyMate — adaptive academic mastery
+
+**Purpose:** personalised, curriculum-aligned mastery of school subjects (Maths, English, Basic Science, Social Studies, Physics, Chemistry, Biology, Economics, and more) for Primary 1 to SSS 3 and their equivalents.
+
+**Features**
+- **Diagnostic placement:** a 15–25 item adaptive test seeds the learner's mastery state.
+- **Personalised roadmap:** an ordered path through the skill graph that respects prerequisites, the school term calendar and the exam targets.
+- **Lessons:** short video (≤5 min, low-bitrate), read-aloud text, worked examples, interactive **labs** (simulations, manipulatives, virtual science labs).
+- **Practice:** adaptive item selection, hints ladder, step-by-step solutions, **spaced repetition** review queue.
+- **AI study buddy:** a Socratic tutor that guides and doesn't hand out answers (§11), grounded in curriculum content.
+- **Homework helper (13+):** photo of a problem → guided steps (OCR + AI); for under-13s it's only available when parent-enabled.
+- **Growth tracking:** weekly growth % (as on the current site), mastery heatmap, time on task.
+- **Parent view:** weekly report via app, email or WhatsApp; **educator view:** assign roadmaps and units.
+
+**Domain model**
+
+| Entity | Key fields |
+|---|---|
+| `Skill` | id, framework mappings, prerequisites[], difficulty, band |
+| `MasteryState` | learner_id, skill_id, p_mastery (BKT), last_seen, next_review_at (SRS) |
+| `Roadmap` | learner_id, goal (term / exam), ordered steps, version |
+| `PracticeSession` | learner, mode (practice / review / diagnostic), items[], responses[] |
+| `Lab` | type (sim / manipulative / virtual-science), config JSON, assets |
+
+**Adaptive engine**
+- Phase 1: **Bayesian Knowledge Tracing** per skill plus an Elo-style item difficulty, with a rule-based next-best-item.
+- Phase 2: a learned model (DKT / transformer) trained on ClickHouse data, with **offline evaluation** before rollout and A/B rollout behind feature flags.
+- **Offline:** the roadmap's next 7 days of lessons and items download as an encrypted **content pack**. Responses queue locally and sync later (append-only, so there are no conflicts).
+
+### 8.2 TechKids — hands-on technical skills
+
+**Purpose:** project-based tech education from Scratch (age 7+) to Data Science, Cybersecurity, Robotics and Web3 (16+). The tiers match the current site: **Free · Pro · Elite · Genius**.
+
+**Catalogue (from the current site, now stored as data)**
+
+| Tier | Example tracks |
+|---|---|
+| Free | Taster tools, guest mode, practice-only, skill test |
+| Pro | Computer Literacy, Microsoft Office Specialist, Scratch Programming, Explainer Video, UI/UX Fundamentals, Mobile App Design, Social Media, Digital Marketing for Young Entrepreneurs, Content Writing, Product Design & Branding, Graphics Design, Digital Media Production |
+| Elite | HTML/CSS/JS, Web Scripting, Gen AI (prompt, chat, image, video), VA + Innovation, Python for Kids, Programming Core→Advanced, Mobile App Dev, Cross-Platform Frameworks, Fullstack, Cloud, Project & Business Mgmt, BI (SPSS + Power BI) |
+| Genius | Data Science, ML & MLOps, Web Scraping, Deep Learning & AI Eng, Database Wizards, Big Data, CAD-CAM-CAE, Game Dev with Unity, SysAdmin & Networking, Cybersecurity, System Engineering, Robotics Engineering, Forex & FinTech, Web3 |
+
+Each course has a minimum age band, so for example Forex & FinTech and Web3 are 16+ and shown as financial-literacy education.
+
+**Features**
+- **Interactive eLabs:** in-browser editors with instant feedback. The execution strategy is in the table below.
+- **Kanban projects:** each course has milestone projects (for example "Weather App ✓"), a board (To Do / Doing / Review / Done), and tutor and peer review.
+- **Portfolio builder:** a public, **guardian-approved** portfolio page (`iqboom.me/{handle}`) with no surname, school or location for minors by default.
+- **Cert prep toolkit:** practice exams for vendor certifications (MOS, entry-level cloud, IT fundamentals), mapped to official objectives.
+- **Auto-grading:** unit tests per exercise; rubric-based AI-assisted feedback for projects, which a human must confirm for certificates.
+- **Hardware track (Robotics):** virtual robot simulator (WebGL / three.js), with optional physical kits (micro:bit / Arduino) via WebSerial.
+
+**Code execution strategy**
+
+| Language / tool | Where it runs | Why |
+|---|---|---|
+| Blockly, Scratch | Browser | Zero server cost, works offline |
+| Python (beginner–intermediate) | **Pyodide** in a Web Worker | Offline-capable, no server load |
+| HTML/CSS/JS | Sandboxed `iframe` (`sandbox`, CSP, separate origin `run.iqboomusercontent.com`) | Instant preview, isolated from the app origin |
+| Python (data science), Node, Java, C++, SQL | **Code Runner service**: gVisor/Firecracker micro-VMs, no network, CPU/mem/time/output limits, read-only base images | Untrusted code, heavier libraries, official grading |
+| Notebooks (Data Science/ML) | Ephemeral JupyterLite (browser) → server kernels for Genius tier | Cost control by tier |
+
+Grading is **always** re-run server-side for anything that awards certificates, coins or ranking.
+
+### 8.3 ExamPrep — exam readiness and CBT simulation
+
+**Purpose:** get learners ready for Common Entrance, BECE, WASSCE, NECO, **JAMB UTME (CBT)**, Post-UTME, 11+, GCSE and SAT.
+
+**Features**
+- **Item bank:** past questions (where licensed) plus originally authored items. Each item is tagged to skill, topic, exam, year and difficulty, and **IRT-calibrated** (2PL/3PL) once enough responses exist.
+- **CBT simulator:** reproduces the exam UI conventions (timer, question navigator, flag for review, calculator rules) so the real test isn't new. JAMB-style four-subject sessions with time limits.
+- **Mocks:** full-length timed mocks and topic quizzes; **predicted score** with a confidence band.
+- **Gap analysis:** each wrong answer maps to a StudyMate skill, and one click adds remediation to the roadmap.
+- **Explanations:** written and video solutions; AI explanation on demand (13+).
+- **School mode:** teachers schedule mocks for a class, with lockdown-lite (full-screen, tab-switch logging) and class-level analytics.
+
+**Technical notes**
+- A CBT session is a **server-side state machine**: `scheduled → in_progress → submitted → graded`. The client keeps a local autosave every answer. If the connection drops, the timer is **server-time based** with a short grace period, and the session resumes on reconnect.
+- The item bank is stored in **QTI 3.0-compatible** JSON for portability.
+- **Content rights:** only use past exam questions under a licence or where they're legally usable. Track `source` and `licence` per item.
+
+### 8.4 Olympiad — competitions and recognition
+
+**Purpose:** daily, weekly and monthly challenges that build toward national, regional and pan-African recognition in Maths, Science, Informatics (coding) and Language.
+
+**Features**
+- **Challenge ladder:** daily puzzle → weekly challenge → monthly contest → seasonal **Olympiad Cup** (national/regional finals).
+- **Divisions** by age band and class; **school teams** and house points.
+- **Ratings:** Glicko-2 per subject and division; regional leaderboards (state, country, Africa, diaspora).
+- **Training camps:** curated problem sets from easy to Olympiad level; editorial solutions; mentor sessions (EdNet).
+- **Certificates:** verifiable PDF with a QR code linking to a verification page; badges sync to the portfolio.
+- **Informatics track:** IOI-style problems judged by the Code Runner (time/memory limits, hidden tests).
+
+**Integrity and fairness**
+- Server-authoritative timing; per-candidate randomised item order and parameter variants.
+- Anti-cheat signals: tab switches, paste events, answer-timing anomalies, answer-pattern similarity across candidates. These signals **flag for human review**; they never auto-ban.
+- Prize-bearing finals: live online proctoring (webcam, opt-in with guardian consent) or in-person partner centres.
+- Live contest scale: a contest room shards on the Realtime server; submissions go to a queue and the leaderboard is a Redis sorted set with frozen-board mode for the final minutes.
+
+### 8.5 MindGames — brain training and competitive play
+
+One **games platform** with five titles. Shared services: matchmaking, ratings, puzzles, tournaments, replays, anti-cheat, safe social.
+
+```mermaid
+flowchart LR
+  C[Client game UI] -- WebSocket --> R[Realtime Game Server<br/>Colyseus rooms]
+  R --> E[Game engine packages<br/>chess / wordtile / quest]
+  R --> RS[(Redis room state)]
+  R -- game.finished --> BUS[(NATS)]
+  BUS --> MG[mindgames module<br/>ratings, history, tournaments]
+  BUS --> GAM[gamification]
+  BUS --> AC[anti-cheat worker]
+  MM[Matchmaking<br/>rating + band + region + latency] --> R
+```
+
+#### 8.5.1 Chess
+- Rules engine: `chess.js` running **server-side** (authoritative) and client-side (move preview).
+- Modes: vs AI (Stockfish with level-capped Elo 400–2000), casual and **rated** play (Glicko-2), puzzles (daily puzzle, puzzle rush, themes), lessons (from piece moves to tactics), **tournaments** (Swiss, Arena, round-robin; school leagues) run by Game Masters.
+- Time controls: correspondence/daily (good for poor connectivity), rapid, blitz. Bullet is disabled for Little/Junior bands.
+- Analysis: Stockfish **WASM** in the browser **after** a game only. The engine is disabled during rated play.
+- Anti-cheat: engine-match correlation, move-time variance, rating-jump heuristics → human review.
+- Replays: PGN storage, shareable to the portfolio.
+
+#### 8.5.2 Word-tile game ("Scrabble")
+> ⚠️ **Trademark and licensing:** "Scrabble" is a registered trademark (Hasbro in the US/Canada, Mattel elsewhere). Unless a licence is obtained, ship this as an **original word-tile game** under IQBoom branding (for example "Q-Words" / "WordBoom"), with its own board layout and tile distribution. Tournament word lists such as Collins Scrabble Words also need a licence. Start from an open list (for example ENABLE / SCOWL-based) plus curated African English and Pidgin word packs.
+
+- **Hidden information stays server-side:** the tile bag and opponents' racks never reach the client.
+- Dictionary as a **GADDAG/DAWG** in the engine package for move validation and the AI opponent.
+- **Kid-safe lexicon:** offensive words are filtered from play and display by age band.
+- Modes: vs AI (easy → expert), async play (good for patchy networks), timed rated play, classroom spelling/vocabulary modes linked to Q-Lang word lists.
+
+#### 8.5.3 Q-Code Quest
+- A story-driven coding adventure. Learners guide a character through African-themed worlds (for example "Lagos Lagoon", "Sahel Skies", "Kilimanjaro Climb") by writing programs.
+- **Progression:** sequencing → loops → conditionals → functions → variables → events → debugging, then **Blockly → Python/JavaScript** side-by-side, then text only.
+- A deterministic level interpreter (`packages/game-engines/qcode`) runs client-side. The server **replays the submitted program** to validate stars and awards.
+- Level editor in the Authoring Studio; teachers can assign worlds. It feeds TechKids skills.
+
+#### 8.5.4 Q-Maths Quest
+- An adventure and arcade layer over the **StudyMate maths skill graph**: mental arithmetic sprints, times-table battles, fraction pizza, geometry builders, logic and IQ puzzles ("IQ Ninja" from the current site's footer).
+- Uses the **same mastery state** as StudyMate: correct play updates BKT, and quests target weak skills.
+- Multiplayer: real-time maths duels (matchmade by rating and band); class "maths race" mode for teachers on a projector.
+
+#### 8.5.5 Q-Lang
+- Language and literacy quests:
+  - **English literacy:** phonics (ages 5–7), spelling bee, vocabulary, grammar, reading comprehension with read-aloud.
+  - **Nigerian and African languages:** Yoruba, Igbo, Hausa, plus Swahili and others later. Vocabulary, tones and diacritics, proverbs, stories. This is a strong heritage-language offer for **diaspora** families.
+  - **Foreign languages:** French (essential for West African neighbours), later Arabic, Spanish, Chinese.
+- Speech: text-to-speech with native-speaker recordings first (synthetic TTS quality for Yoruba, Igbo and Hausa varies, so native audio is the baseline). Pronunciation practice through on-device or server ASR, offered as an **optional, consent-gated** feature, with audio not retained by default.
+- Spaced-repetition word decks; links to the eBook Hub stories.
+
+#### 8.5.6 Social safety in MindGames
+- Under 13: **no free-text chat**. Preset emotes and phrases only ("Good game!", "Nice move!").
+- 13+: moderated chat (automated filter plus report button), off by default, enabled per guardian setting.
+- Matchmaking stays inside the age band by default; cross-band play only in supervised tournaments.
+- Display names are generated or approved (no real names for under-13s); avatars come from a curated set.
+
+---
+
+## 9. Shared platform services
+
+### 9.1 Identity and authentication
+
+| Actor | Sign-in methods |
+|---|---|
+| Guardian / teacher / tutor | Email + password (Argon2id), **phone OTP** (Termii / WhatsApp), Google, Apple; optional TOTP 2FA (required for school admins and staff) |
+| Learner 13+ | Username + password, or guardian-linked device; school SSO (Google Workspace / Microsoft) |
+| Learner under 13 | **No email needed.** Picks their profile on a guardian's device, then a **4–6 digit PIN or picture password**. Classroom: a **class code + picture password** |
+| Staff | SSO (OIDC) + hardware-key MFA |
+
+- Tokens: short-lived access JWT (10 min) plus rotating refresh tokens in httpOnly, secure, SameSite cookies (web) or secure storage (mobile). Sessions are revocable from the parent dashboard.
+- **Shared-device mode:** quick profile switching for families sharing one phone, with a guardian PIN to exit to parent mode.
+- Built as the `identity` module, implementing OAuth 2.1/OIDC so that school SSO and partner apps work later.
+
+### 9.2 Profiles and the learner record
+
+One **Learner Profile** across all modules: display name, DOB/band, curriculum profile, languages, accessibility needs, avatar, privacy settings, linked organisations. Module-specific state (mastery, ratings, portfolio) lives in each module and references `learner_id`.
+
+### 9.3 Gamification ("IQ Economy")
+
+- **XP** (earned everywhere) → levels; **IQ Coins** (soft currency, *not purchasable with real money* for minors, to avoid gambling-like mechanics) → cosmetic avatar items.
+- **Streaks** with streak freezes; **badges** per module; **leagues** (weekly, by band); class and school leaderboards.
+- Rules are defined as data (`rule: on skill.mastered → +50 XP`); the service consumes domain events.
+- Ethical design: no loot boxes, no pay-to-win, daily play caps and break reminders for younger bands.
+
+### 9.4 Billing, pricing and entitlements
+
+**Fixing the current price model:** separate **plans** (subscriptions to the platform) from **course add-ons** (premium TechKids tracks), with a regional **price book**:
+
+| Product | NG (NGN) | GH (GHS) | KE (KES) | UK (GBP) | US (USD) |
+|---|---|---|---|---|---|
+| Free plan | 0 | 0 | 0 | 0 | 0 |
+| Pro plan / month | ₦4,500 | set by pricing team | … | … | … |
+| Elite plan / month | ₦9,500 | … | … | … | … |
+| Genius plan / month | ₦18,000 | … | … | … | … |
+| TechKids add-on track | tier price per region | … | … | … | … |
+
+- Tenure discounts (from current code): 3 months base, **6 months −10%**, **12 months −20%**.
+- **Family plan** (2–5 children, with a per-child discount) and **school seat licences** (annual, invoiced, POs, bank transfer).
+- **Payment providers (adapter pattern):**
+  - **Paystack** (NG/GH/KE/ZA): cards, bank transfer, USSD, Apple Pay, mobile money.
+  - **Flutterwave**: wider African coverage and mobile money (M-Pesa, MTN MoMo).
+  - **Stripe** for diaspora (GBP, USD, EUR, CAD).
+  - App stores for in-app purchases where store rules require it.
+- **Entitlements service:** `Subscription → Entitlement(feature, scope, limits, expires_at)`, cached in Redis. Every module checks `can(learner, "techkids.course:data-science")` and never asks a payment provider directly.
+- Dunning, grace periods, proration on upgrade, refunds, receipts with VAT (Nigeria VAT 7.5%; UK VAT; others per tax engine), and the **FX policy**: prices set per currency, never converted live at checkout.
+- **Founding-member perks** (Genius tier: 12-month price lock, first access to new modules) are modelled as entitlements with explicit expiry.
+
+### 9.5 Notifications and parent engagement
+
+- Channels: in-app, push (FCM/APNs), email (SES/Postmark), SMS (Termii), **WhatsApp Business API** (the preferred channel for Nigerian parents).
+- **Weekly parent report:** progress, streak, highlights, one suggested action. Sent as a lightweight WhatsApp message with a link, so the parent doesn't need to install the app.
+- Preferences per channel and topic; quiet hours by local time zone; nothing is sent directly to under-13s outside the app.
+
+### 9.6 Content platform (CMS and Authoring Studio)
+
+- **Headless CMS** (Payload CMS, self-hosted on Postgres) for marketing pages, catalogue, lessons, items, levels and translations.
+- Authoring workflow: `draft → peer review → subject-expert review → localisation → published`. Every published version is immutable; learners keep the version they started on.
+- **Item authoring:** QTI-style schema, a KaTeX math editor, image/audio upload, and **AI-assisted drafting** (generate distractors and variants), which always needs a human approver.
+- Media pipeline: upload → virus scan → transcode (HLS ladder including 240p/360p) → CDN; captions with auto-draft and human fix.
+- Content packs: signed, versioned bundles for offline download.
+
+### 9.7 Search
+
+Meilisearch indexes the catalogue, lessons, past-question topics and help centre. Typo-tolerant, multi-language, filtered by band and entitlement.
+
+### 9.8 Classroom (schools and educators)
+
+Classes, join codes, roster import (CSV, Google Classroom, OneRoster), assignments that work across all modules (a StudyMate unit, a TechKids lab, an ExamPrep mock, a Q-Code world), gradebook, cohort analytics, exports. A school dashboard covers adoption, usage and outcomes.
+
+### 9.9 EdNet and eBook Hub (roadmap add-ons)
+
+- **EdNet:** tutor onboarding with **identity and background checks**, verified credentials, scheduling, video sessions (LiveKit/Daily, recorded with consent), escrow-style payouts (Paystack Transfers / Stripe Connect), ratings. Safeguarding rule: **sessions for minors are recorded or have a guardian present, and all contact goes through the platform**.
+- **eBook Hub:** EPUB reader with read-aloud, eWorkbooks, flashcards (SRS), offline downloads, DRM-light watermarking.
+
+---
+
+## 10. Data architecture
+
+### 10.1 Stores
+
+| Store | Use |
+|---|---|
+| **PostgreSQL 16** (managed, Multi-AZ) | System of record. One schema per module, RLS for tenancy, `pgvector` for RAG embeddings |
+| **Redis 7** | Cache, sessions, rate limits, entitlements cache, **leaderboards (sorted sets)**, BullMQ queues, Colyseus presence |
+| **NATS JetStream** | Domain events, real-time fan-out |
+| **ClickHouse** | Learning analytics, product analytics, contest analysis; materialised views for dashboards |
+| **Object storage** (S3 / Cloudflare R2) | Media, submissions, PGNs, certificates, content packs, backups |
+| **Meilisearch** | Search |
+
+### 10.2 Key tables (illustrative)
+
+```sql
+-- identity / tenancy
+users(id, email, phone, password_hash, mfa, created_at)
+organizations(id, type, name, country, currency, settings jsonb)
+memberships(user_id, org_id, role, status)
+learner_profiles(id, org_id, user_id NULL, display_name, dob_year_month, band, curriculum jsonb, prefs jsonb)
+guardian_links(guardian_user_id, learner_id, relationship, consent_id)
+
+-- consent
+consents(id, guardian_user_id, learner_id, scope[], method, verified_at, revoked_at, policy_version)
+
+-- billing
+products(id, kind, code, tier, min_band) ; prices(id, product_id, region, currency, amount_minor, interval)
+subscriptions(id, org_id, price_id, status, provider, provider_ref, current_period_end)
+entitlements(id, org_id, learner_id NULL, feature, limits jsonb, expires_at)
+
+-- learning
+skills(id, code, subject, framework_maps jsonb, prereqs uuid[], band)
+mastery_states(learner_id, skill_id, p_mastery, attempts, next_review_at)
+items(id, type, body jsonb, answer jsonb, skill_ids uuid[], exam_tags[], irt jsonb, source, licence)
+attempts(id, learner_id, item_id, response jsonb, correct, duration_ms, context, created_at)  -- also streamed to ClickHouse
+
+-- techkids
+courses(id, code, tier, min_age, modules jsonb) ; enrollments(learner_id, course_id, status, progress)
+lab_runs(id, learner_id, lab_id, lang, code_ref, result jsonb, graded_score)
+projects(id, learner_id, course_id, board jsonb, status) ; portfolio_items(id, learner_id, visibility, artifact_ref)
+
+-- competition / games
+contests(id, kind, division, starts_at, ends_at, rules jsonb) ; contest_entries(contest_id, learner_id, score, rank)
+ratings(learner_id, game_or_subject, rating, rd, vol, updated_at)
+games(id, type, players jsonb, result, pgn_or_log_ref, rated, finished_at)
+```
+
+### 10.3 Learning record standard
+
+All learning interactions are emitted as **xAPI-style statements** (`actor, verb, object, result, context`) to the ingestion endpoint and stored in ClickHouse. This keeps analytics portable and allows LRS export for schools.
+
+### 10.4 Data lifecycle
+
+- Retention: learner content is kept while the account is active; inactive child accounts are anonymised after 24 months; raw audio is never retained by default; logs 30–90 days.
+- **Right to erasure / export:** a self-serve export (JSON + PDF) and deletion flow for guardians, which cascades through events (`learner.erased`).
+- Backups: PITR (7–35 days), daily snapshots copied cross-region, restore drills quarterly.
+
+---
+
+## 11. AI and personalisation
+
+### 11.1 AI use cases
+
+| Use case | Audience | Model tier |
+|---|---|---|
+| Socratic AI tutor ("Boomie") in StudyMate/ExamPrep | Bands 2–4, guardian-enabled | Claude (`claude-sonnet-5-5`) |
+| Hints and short explanations | All bands (read-aloud for band 1) | `claude-haiku-5-5` |
+| Code feedback in TechKids labs | 10+ | `claude-sonnet-5-5` |
+| Essay / writing feedback (English, WAEC essay prep) | 12+ | `claude-sonnet-5-5` |
+| Content drafting (items, distractors, translations) | **Authors only**, human-reviewed | `claude-opus-5-5` |
+| Moderation / classification of user text | System | `claude-haiku-5-5` + rules |
+| Parent report narrative summaries | Guardians | `claude-haiku-5-5` |
+
+### 11.2 AI Gateway
+
+```mermaid
+flowchart LR
+  M[Module request] --> G[AI Gateway]
+  G --> P[Prompt registry<br/>versioned, per band]
+  G --> S[Input guard<br/>PII scrub, safety classifier, jailbreak rules]
+  G --> R[RAG retrieval<br/>pgvector over approved curriculum]
+  G --> LLM[Claude API]
+  LLM --> O[Output guard<br/>age-appropriateness, answer-leak check, citation check]
+  O --> M
+  G --> MET[(Metering: tokens per tenant/learner/feature)]
+  G --> LOG[(Redacted transcripts for safety review)]
+```
+
+- **Pedagogy rules:** tutor prompts guide; they don't give the final answer during practice or assessments. AI is **disabled during CBT mocks and Olympiad contests**.
+- **Grounding:** answers cite approved lesson content (RAG). If there's no relevant content, the tutor says it doesn't know and suggests a human (teacher/tutor).
+- **Privacy:** no names, schools or contact details are sent to the model; learner identity is a pseudonymous id. Use zero-retention API settings where available.
+- **Cost control:** per-plan quotas (Free: a few hints a day; Pro and up: higher), response caching for common hints, prompt caching for system prompts and curriculum context, Haiku-first routing.
+- **Evaluation:** offline eval sets per subject and band (correctness, safety, "didn't give away the answer"), regression-tested on every prompt or model change.
+
+### 11.3 Recommendations
+
+A home-feed ranker across modules combines due SRS reviews, roadmap next steps, weak skills (with a matching Q-Maths quest), upcoming contests and the streak goal. It starts rule-based and moves to a learned ranker once there's enough data.
+
+---
+
+## 12. Child safety, privacy and compliance
+
+| Regulation / code | Applies because | Key controls |
+|---|---|---|
+| **Nigeria Data Protection Act 2023** (NDPC) | Nigerian users, NG company | Lawful basis, guardian consent for children, DPIA, DPO, breach notice within 72 h, cross-border transfer safeguards, registration with NDPC as a data controller of major importance if thresholds are met |
+| **GDPR / UK GDPR + UK Age Appropriate Design Code** | UK/EU diaspora | High-privacy defaults, DPIA, no nudge techniques, geolocation off, profiling off by default |
+| **COPPA** (US) | US under-13s | Verifiable parental consent, data minimisation, no behavioural ads |
+| Ghana DPA 2012, Kenya DPA 2019, South Africa POPIA | Regional users | Consent, local registration where required |
+| Consumer protection (FCCPC, ASA, FTC) | Marketing claims, subscriptions | Substantiated stats, clear renewal terms, easy cancellation |
+
+**Safety architecture**
+- **Verifiable parental consent:** a small card authorisation (refunded), OTP to a verified guardian phone, or school-as-agent consent for school-provisioned accounts.
+- **No ads and no third-party trackers** in learner surfaces.
+- **Safeguarding module:** report button everywhere, triage queue with SLAs, escalation to a Designated Safeguarding Lead, evidence preservation, legal-request handling, blocklists.
+- **Content moderation:** automated classifiers plus human review for any user-generated content (project descriptions, portfolio, chat 13+).
+- **Adult–child contact:** only through verified tutors/teachers on platform, logged and recorded; there is no way to discover a child by searching.
+- **Wellbeing:** screen-time limits set by guardians, bedtime mode, break reminders.
+
+---
+
+## 13. Africa-first engineering (connectivity, devices, payments)
+
+| Constraint | Design response |
+|---|---|
+| Expensive, intermittent data | **Data-saver / Lite mode** (no autoplay, 240p video, compressed images); offline content packs; delta sync; show data usage per pack |
+| Low-end Android (2–3 GB RAM, Android 9+) | RN Hermes engine, lazy-loaded games, PixiJS low-res textures, APK splits, memory budgets tested on real devices in CI |
+| Power outages / device sharing | Autosave every interaction; resumable sessions; profile switching |
+| Network latency to cloud | Cloudflare edge (Lagos, Accra, Nairobi, Johannesburg PoPs) for static content and caching; realtime servers placed for the lowest RTT; async game modes |
+| Payments | Bank transfer, USSD, mobile money, cards; family and school invoices; **pay-per-term** option to match school-fee rhythms |
+| Parent reach | WhatsApp reports, SMS fallback; parent web view without an app install |
+| Languages | UI in English, Nigerian Pidgin, Yoruba, Igbo, Hausa, French, Swahili (phased); content in English first, with heritage-language content in Q-Lang |
+| School environments | **Classroom offline hub (phase 3):** a local cache box (Raspberry Pi/mini-PC) serving content packs over school Wi-Fi and syncing when online |
+
+---
+
+## 14. Infrastructure and deployment
+
+### 14.1 Cloud topology
+
+- **Edge:** Cloudflare (DNS, CDN, WAF, bot management, R2 for public media, Turnstile captcha on adult forms).
+- **Primary region:** AWS **eu-west-2 (London)**, which has good subsea-cable latency to West Africa and a full service set. **DR / African presence:** AWS **af-south-1 (Cape Town)** for backups, warm standby and future data-residency needs. Reassess when a hyperscaler region opens in Nigeria, or for school/government contracts that require local hosting (local DCs such as Rack Centre or MDXi).
+- **Compute:**
+  - Phase 1: **AWS ECS Fargate** (core API, workers, AI gateway). Simple and cheap to run for a small team.
+  - Phase 2+: **EKS (Kubernetes)** once realtime game servers, code runners (needing nested virtualisation / bare-metal nodes for Firecracker) and autoscaling contests justify it.
+- **Data:** RDS PostgreSQL Multi-AZ, ElastiCache Redis, ClickHouse Cloud, NATS on EKS (or Synadia Cloud), S3 + R2.
+- **IaC:** Terraform (modules per environment), GitOps (Argo CD on EKS).
+
+### 14.2 Environments
+
+`local (docker compose)` → `preview (per-PR, ephemeral)` → `staging (prod-like, synthetic data)` → `production`. No real child data outside production, ever; staging uses generated fixtures.
+
+### 14.3 Scaling hotspots
+
+| Hotspot | Strategy |
+|---|---|
+| Exam-season spikes (WAEC/JAMB windows) | Pre-scale on calendar; read replicas; CDN-cached item assets; queue-based grading |
+| Live Olympiad contests | Pre-warmed realtime rooms; Redis leaderboards; queued submissions with backpressure |
+| Code runner bursts | Warm VM pools; per-tier concurrency quotas; fallback to client-side execution |
+| AI cost/latency | Quotas, caching, Haiku-first routing, streaming responses |
+
+---
+
+## 15. Security architecture
+
+- **Standard:** OWASP ASVS Level 2 as the baseline (Level 3 for identity, payments and consent).
+- **Data protection:** TLS 1.2+ everywhere; AES-256 at rest (KMS); field-level encryption for DOB, phone and guardian ID verification data; secrets in AWS Secrets Manager; no secrets in the repo.
+- **AppSec:** SAST (Semgrep), dependency scanning (Dependabot / OSV), container scanning (Trivy), DAST on staging, signed images (cosign), SBOMs.
+- **Runtime:** WAF, rate limiting per IP / account / learner, Turnstile on signups, anomaly detection on logins.
+- **Sandbox security:** code runner VMs have no network, ephemeral filesystems, seccomp, cgroups limits, and are separated from core VPC subnets.
+- **Content isolation:** user-generated HTML/JS is served only from a separate registrable domain (`iqboomusercontent.com`).
+- **Access:** least-privilege IAM, SSO + MFA for staff, just-in-time production access, all admin actions in the immutable audit log.
+- **Payments:** PCI scope minimised (hosted checkout / provider SDKs; card data never touches IQBoom servers), webhook signature verification, idempotent processing.
+- **Programme:** annual pen test, bug bounty (post-launch), incident response runbook, tabletop exercises.
+
+---
+
+## 16. Observability and reliability
+
+- **OpenTelemetry** traces, metrics and logs → Grafana stack (Tempo, Prometheus/Mimir, Loki); **Sentry** for web and mobile crashes; real-user monitoring segmented by **country, network type and device class**.
+- **SLOs:**
+
+| Service | SLO |
+|---|---|
+| Core API availability | 99.9% monthly |
+| Learner home p95 latency (server) | < 300 ms |
+| CBT answer save | 99.95% success, p95 < 250 ms |
+| Realtime move round-trip (in-region) | p95 < 150 ms |
+| Payment webhook processing | 99.99% eventually processed, < 1 min p95 |
+
+- Error budgets gate risky releases; feature flags (**GrowthBook** or Unleash) for gradual rollout and A/B tests.
+- **DR targets:** RPO ≤ 15 min, RTO ≤ 4 h; quarterly restore drills.
+
+---
+
+## 17. Repository layout and engineering workflow
+
+### 17.1 Monorepo (Turborepo + pnpm)
+
+```
+iq_1/
+├─ apps/
+│  ├─ web/                 # Next.js: marketing + learner/parent/educator PWA
+│  ├─ mobile/              # Expo React Native
+│  └─ admin/               # Back-office, Authoring Studio, Game Master console
+├─ services/
+│  ├─ core-api/            # NestJS modular monolith (modules in §7.1)
+│  ├─ realtime/            # Colyseus game & contest server
+│  ├─ code-runner/         # Go supervisor + sandbox images
+│  ├─ ai-gateway/          # Prompt registry, guardrails, metering
+│  └─ workers/             # BullMQ processors
+├─ packages/
+│  ├─ ui/                  # Design system (tokens, components, band themes)
+│  ├─ api-client/          # Generated OpenAPI client + types
+│  ├─ schemas/             # Shared Zod schemas, event contracts
+│  ├─ game-engines/        # chess, wordtile (GADDAG), qcode, qmaths, qlang engines
+│  ├─ content-renderer/    # MDX/QTI renderer, KaTeX, labs runtime
+│  ├─ i18n/                # Message catalogs (en, pcm, yo, ig, ha, fr, sw)
+│  └─ config/              # eslint, tsconfig, tailwind presets
+├─ infra/
+│  ├─ terraform/           # AWS, Cloudflare, ClickHouse
+│  └─ k8s/                 # Helm charts / Argo apps (phase 2)
+├─ content/                # Seed curricula, skill graph, sample items (non-licensed)
+├─ docs/
+│  ├─ ARCHITECTURE.md      # this document
+│  └─ adr/                 # Architecture Decision Records
+└─ legacy/                 # index_ok2.php, nav.php (until replaced)
+```
+
+### 17.2 Workflow
+
+- Trunk-based development, short-lived branches, required reviews, conventional commits.
+- **CI (GitHub Actions):** typecheck, lint, unit tests, module-boundary check, OpenAPI diff (breaking-change gate), Playwright E2E on preview, Lighthouse/bundle budgets, security scans.
+- **CD:** main → staging automatically; production via a release train with canary (10% → 50% → 100%) and automatic rollback on SLO burn.
+- Mobile: Expo EAS builds; **OTA updates** for JS-only fixes; staged Play Store rollout.
+
+---
+
+## 18. Delivery roadmap
+
+| Phase | Timeline (indicative) | Scope |
+|---|---|---|
+| **0 — Foundation** | Months 0–2 | Monorepo, CI/CD, infra (Fargate, RDS, Redis, Cloudflare). Rebuild the marketing site in Next.js (keep the current copy, fix pricing/age range, real stats). Identity (guardian + child PIN), households, consent, catalogue, price book, Paystack + Stripe checkout, entitlements. Design system v1 with 4 bands. |
+| **1 — Core learning (MVP)** | Months 2–5 | **StudyMate** (Maths + English, Primary 1 – JSS 3, NG curriculum first): diagnostic, roadmap, practice, BKT, SRS, parent weekly report via WhatsApp/email. **TechKids** Free + Pro: Blockly/Scratch, Pyodide Python, HTML/JS sandbox, Kanban projects, portfolio. Gamification v1. Android app (offline packs). |
+| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. AI tutor (13+ beta). Classroom/educator portal v1, school seat licensing. Flutterwave + mobile money. |
+| **3 — Compete and expand** | Months 8–12 | **Olympiad** (challenge ladder, contests, Glicko ratings, certificates, informatics judge on the Code Runner). **Q-Code Quest**, **Word-tile game**, **Q-Lang** (English phonics + Yoruba/Igbo/Hausa + French). TechKids Elite/Genius with server code runner. Ghana and Kenya curricula, UK KS2–KS3 packs for diaspora. |
+| **4 — Ecosystem** | Year 2 | EdNet (verified tutors, bookings, video), eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, extract the `mindgames` and `examprep` CBT modules into services if load warrants it. |
+
+**Indicative team for phases 0–2:** 1 tech lead/architect, 3 full-stack TS engineers, 1 mobile engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
+
+---
+
+## 19. Architecture decision records (summary)
+
+| ADR | Decision | Status |
+|---|---|---|
+| 001 | Replace PHP/Bootstrap pages with a TypeScript monorepo (Next.js, Expo, NestJS); strangler migration | Proposed |
+| 002 | **Modular monolith** for the core with per-module Postgres schemas and an event outbox; extract services only for realtime, code execution, AI gateway and analytics | Proposed |
+| 003 | Organisation-based multi-tenancy with RLS + ReBAC (OpenFGA/Cerbos) | Proposed |
+| 004 | Under-13 learners have no email/password; guardian-owned profiles with PIN/picture login and verifiable parental consent | Proposed |
+| 005 | Price book with regional currencies; plans separate from course add-ons; provider-agnostic entitlements (Paystack, Flutterwave, Stripe) | Proposed |
+| 006 | Client-side code execution (Blockly, Pyodide, sandboxed iframe) by default; gVisor/Firecracker runner for grading and advanced tracks | Proposed |
+| 007 | Server-authoritative game logic in a Colyseus realtime service; Glicko-2 ratings | Proposed |
+| 008 | Ship the word-tile game under original branding unless a Scrabble licence is obtained; open/curated dictionaries | Proposed |
+| 009 | AI only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
+| 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; ECS Fargate first, EKS later | Proposed |
+| 011 | xAPI-style learning events into ClickHouse as the single analytics source | Proposed |
+| 012 | Offline-first content packs and append-only response sync for mobile and PWA | Proposed |
+
+Each ADR will be expanded in `docs/adr/NNN-title.md` (context → decision → consequences) as it's accepted.
