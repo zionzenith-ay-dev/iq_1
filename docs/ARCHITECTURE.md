@@ -6,7 +6,7 @@
 >
 > **AI policy:** all AI runs on **self-hosted open-weight models** on IQBoom's own GPUs. No third-party AI APIs are used (§11).
 >
-> **Companion documents:** [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture)
+> **Companion documents:** [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (client request and requirements) · [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture) · [OPERATIONS.md](./OPERATIONS.md) (ops stages and pipelines) · [PROMPT_LOG.md](./PROMPT_LOG.md) (prompt log)
 >
 > **Status:** v1.1 proposal · Owner: Engineering · Last updated: 2026-11-17
 
@@ -943,6 +943,9 @@ iq_1/
 │  ├─ ARCHITECTURE.md      # this document
 │  ├─ DATABASE.md          # database architecture
 │  ├─ API.md               # SaaS API architecture
+│  ├─ CLIENT_REQUIREMENTS.md # client request / BRD + PRD
+│  ├─ OPERATIONS.md        # ops stages, pipelines, runbooks
+│  ├─ PROMPT_LOG.md        # project prompts + product prompt registry
 │  └─ adr/                 # Architecture Decision Records
 └─ legacy/                 # index_ok2.php, nav.php (until replaced)
 ```
