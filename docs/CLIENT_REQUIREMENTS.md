@@ -1,8 +1,8 @@
-# IQBoom SmartKids — Client Request and Requirements Document
+# IQSkool SmartKids — Client Request and Requirements Document
 
 > **Document type:** Client Request / Business and Product Requirements Document (BRD + PRD)
-> **Prepared by:** Core Business Consultant and Lead Product Developer, on behalf of the IQBoom client
-> **Audience:** IQBoom founders and board, investors, engineering, design, curriculum, operations and partner schools
+> **Prepared by:** Core Business Consultant and Lead Product Developer, on behalf of the IQSkool client
+> **Audience:** IQSkool founders and board, investors, engineering, design, curriculum, operations and partner schools
 > **Companion documents:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md)
 > **Version:** 1.0 · **Date:** 2026-11-17 · **Status:** Draft for client sign-off
 
@@ -39,6 +39,7 @@
 |---|---|---|---|
 | 0.1 | 2026-11-17 | Consultant / Lead Product Developer | Review of current site (`index_ok2.php`, `nav.php`) and architecture drafts |
 | 1.0 | 2026-11-17 | Consultant / Lead Product Developer | Full requirements, ops stages and pipeline guide for sign-off |
+| 1.1 | 2026-11-17 | Consultant / Lead Product Developer | Product renamed IQBoom → **IQSkool**; **EdNet** added as the sixth core module |
 
 | Role | Name | Sign-off |
 |---|---|---|
@@ -55,7 +56,7 @@
 
 ## 2. Executive summary
 
-IQBoom wants to build **IQBoom SmartKids**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**. It has five core modules:
+IQSkool wants to build **IQSkool SmartKids**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**, and for the **educators** who teach them. It has six core modules:
 
 | Module | One-line promise |
 |---|---|
@@ -64,12 +65,13 @@ IQBoom wants to build **IQBoom SmartKids**, a subscription learning platform (Sa
 | **ExamPrep** | "Walk into the exam hall ready": CBT simulation and mocks for Common Entrance, BECE, WAEC, NECO, JAMB, GCSE, SAT |
 | **Olympiad** | "Compete and get recognised": daily-to-national challenges with ratings and certificates |
 | **MindGames** | "Play to think": Chess, a word-tile game, Q-Code Quest, Q-Maths Quest and Q-Lang |
+| **EdNet** | "Grow every educator": educator appraisal, short courses, certification, resources, Ed-Connect, and growth and productivity tools for teachers, tutors and schools |
 
-The product is sold to **parents (B2C)** and **schools, clubs and tutors (B2B)**. It has to work on **low-cost Android phones, patchy and expensive data, and local payment methods**, while also meeting **UK, EU and US child-privacy rules** for the diaspora.
+The product is sold to **parents (B2C)**, **individual educators (EdNet plans)** and **schools, clubs and tutors (B2B)**. It has to work on **low-cost Android phones, patchy and expensive data, and local payment methods**, while also meeting **UK, EU and US child-privacy rules** for the diaspora.
 
 All AI features must run on **self-hosted models**. No child's data may go to a third-party AI service.
 
-**Recommendation:** build in four phases over about 12 months. Launch StudyMate + TechKids first (as promised on the current website), then ExamPrep and Chess, then Olympiad and the rest of MindGames. Each phase is gated by measurable learning and business outcomes (§5).
+**Recommendation:** build in four phases over about 12 months. Launch StudyMate + TechKids first (as promised on the current website), then ExamPrep, Chess and EdNet v1 (resources, productivity tools, short courses), then Olympiad, the rest of MindGames and EdNet v2 (appraisal, Ed-Connect). Each phase is gated by measurable learning and business outcomes (§5).
 
 ---
 
@@ -82,6 +84,8 @@ All AI features must run on **self-hosted models**. No child's data may go to a 
 > "Ensure the architecture only accommodates self-hosted AI, not AI API, and also add the ideal DB and SaaS API architecture."
 >
 > "Write the ideal client request doc for this SaaS … add the ops and SaaS full ops stages and complete pipeline guide."
+>
+> "Correct the SaaS name from IQBoom to IQSkool in all references … along with TechKids, StudyMate, ExamPrep, MindGames and Olympiad, also add EdNet (educator appraisal, short courses, certification, resource, Ed-Connect, growth and productivity platform)."
 
 The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 
@@ -89,7 +93,7 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 
 | ID | Business requirement | Priority |
 |---|---|---|
-| BR-01 | One platform and one learner account covering all five core modules | M |
+| BR-01 | One platform covering all six core modules: one learner account for the five learner modules, and one educator account for EdNet | M |
 | BR-02 | Serve learners aged **5–18**, with experiences suited to each age group | M |
 | BR-03 | Support Nigerian curricula and exams first; Ghana, Kenya, UK and US curricula as content packs | M (NG) / S (others) |
 | BR-04 | Sell to parents (B2C) and schools, clubs and tutors (B2B), in local currencies | M |
@@ -101,6 +105,8 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 | BR-10 | Use a scalable, secure architecture that can grow to roughly 1 million learners without a rewrite | M |
 | BR-11 | Replace the current static PHP site and fix its inconsistencies | M |
 | BR-12 | Have defined operating processes (ops stages, pipelines, support, safety) before public launch | M |
+| BR-13 | Give educators a platform (EdNet) for appraisal, CPD short courses, certification, resources, professional connection, and growth and productivity | M |
+| BR-14 | Use the brand **IQSkool** consistently across product, domains, documents and marketing | M |
 
 ### 3.3 Findings from the current website that shape this request
 
@@ -110,7 +116,8 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 | FAQ says ages 8–18 | BR-02: add a 5–7 experience ("Little Explorers") |
 | Stats (5,000 students, 12 countries, 97% success rate) are hard-coded | CR-09: public claims must come from real data or be removed |
 | Signup, login, exam and game pages are linked but missing | Phase 0 delivers working identity, checkout and app shells |
-| Roadmap promises EdNet, eBook Hub and a Multi-Student Hub | In scope as later-phase items (§7) |
+| Roadmap promises EdNet, eBook Hub and a Multi-Student Hub | EdNet is now a core module (phases 2–4); eBook Hub and Multi-Student Hub stay later-phase items (§7) |
+| The site shows the old brand "IQBoom" | BR-14: renamed to IQSkool; logo images still need replacing (§19, D-12) |
 
 ---
 
@@ -124,6 +131,7 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 4. **Most quality ed-tech isn't designed for African realities:** curricula, accents and names, data costs, low-end devices and local payments.
 5. **Diaspora families want a link to home.** That means Nigerian languages and culture, plus support for UK and US school outcomes.
 6. **Competition and recognition are reserved for a few.** Olympiad pathways are hard to access outside elite schools.
+7. **Educators lack support to grow.** Appraisal is often informal paperwork, affordable CPD is scarce, quality teaching resources are scattered, and teachers spend hours on planning and report writing.
 
 ### 4.2 Value proposition by customer
 
@@ -132,11 +140,13 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 | **Parent** | One affordable subscription for school mastery, tech skills, exam prep and healthy play, with weekly WhatsApp reports |
 | **Learner** | A fun, clear next step every day; real projects, ratings and certificates to be proud of |
 | **School** | Ready-made, curriculum-aligned practice, CBT mocks, coding curriculum, class analytics and Olympiad teams, without building anything |
-| **Tutor / club** | Tools to assign, track and certify learners, and reach new families (EdNet, later) |
+| **Tutor / club** | Tools to assign, track and certify learners, and reach new families (EdNet Ed-Connect) |
+| **Educator** (teacher, tutor, mentor) | Recognised CPD and certificates, ready resources, AI tools that save hours every week, a professional network and job opportunities (EdNet) |
+| **School leader** | Structured, fair staff appraisal and targeted staff CPD in one place (EdNet) |
 
 ### 4.3 Competitive positioning (qualitative)
 
-IQBoom differentiates on **breadth in one account** (academics + tech + exams + competition + games), **African curriculum depth**, **low-bandwidth design**, **heritage languages (Q-Lang)** and **child-safe, self-hosted AI**. The consultant recommends a structured competitor teardown during Discovery (OPERATIONS.md, Stage 1) covering local exam-prep apps, global coding platforms and global chess and maths platforms.
+IQSkool differentiates on **breadth in one account** (academics + tech + exams + competition + games), **African curriculum depth**, **low-bandwidth design**, **heritage languages (Q-Lang)** and **child-safe, self-hosted AI**. The consultant recommends a structured competitor teardown during Discovery (OPERATIONS.md, Stage 1) covering local exam-prep apps, global coding platforms and global chess and maths platforms.
 
 ---
 
@@ -164,6 +174,10 @@ Targets are proposed by the consultant and must be confirmed by the client (§19
 | Quality | App crash-free sessions | ≥ 99.5% |
 | Safety | Safeguarding reports triaged within SLA | 100% |
 | AI | AI tutor answers rated helpful by learners or teachers | ≥ 80% |
+| EdNet | Monthly active educators | Set by client (planning assumption: 5,000) |
+| EdNet | CPD courses completed / certificates issued per quarter | ≥ 2,000 / ≥ 500 |
+| EdNet | Schools running a full appraisal cycle in EdNet | ≥ 30 in year 1 |
+| EdNet | Teacher hours saved per active educator per week (measured + self-reported) | ≥ 2 hours |
 | AI cost | GPU cost per AI-active learner per month | Within the budget set in §15 |
 
 ### 5.3 Phase exit gates
@@ -187,7 +201,10 @@ Targets are proposed by the consultant and must be confirmed by the client (§19
 | **Mr Mensah, maths teacher, Accra** | Three classes of 40 students, shared computer lab | Assign and track quickly, CBT mocks, printable reports | Web (desktop) |
 | **School proprietor, Abuja** | 600-learner private school | Results, parent satisfaction, price per seat, invoices | Web, account manager |
 | **Tolu, 17, SSS3** | Preparing for JAMB and WAEC | Realistic CBT practice, predicted score, targeted revision | Android app |
-| **Game Master / Olympiad coordinator** | IQBoom staff | Run fair contests and tournaments | Admin console |
+| **Game Master / Olympiad coordinator** | IQSkool staff | Run fair contests and tournaments | Admin console |
+| **Mrs Okafor, JSS English teacher, Owerri** | 8 years' experience; wants promotion; little time | CPD that counts, certificates, lesson plans and report comments done faster | EdNet (Android + web) |
+| **Vice-principal (academics), Ibadan** | Appraises 35 teachers | Fair appraisal process, observation forms, staff CPD tracking | EdNet (web) |
+| **Tunde, coding tutor, Lagos** | Freelance tutor | Verified profile, safeguarding certificate, paying families | EdNet Ed-Connect |
 
 Age bands (from ARCHITECTURE.md §6.3): **Little Explorers 5–7 · Junior Builders 8–11 · Teen Innovators 12–14 · Senior Achievers 15–18.**
 
@@ -201,9 +218,9 @@ Age bands (from ARCHITECTURE.md §6.3): **Little Explorers 5–7 · Junior Build
 |---|---|
 | **0 Foundation** (months 0–2) | New marketing site; identity (guardian, child PIN); households; consent; catalogue and price book; Paystack + Stripe checkout; entitlements; design system with 4 age bands; CI/CD; infrastructure |
 | **1 MVP** (months 2–5) | StudyMate (Maths + English, Primary 1 – JSS 3, Nigerian curriculum); TechKids Free + Pro (Blockly, Scratch, Python in-browser, HTML/JS); Kanban projects; portfolio; gamification v1; parent weekly report; Android app with offline packs |
-| **2 Exams and games** (months 5–8) | ExamPrep (CBT simulator, mocks, gap analysis); MindGames: Chess + Q-Maths Quest; realtime server; self-hosted AI tutor (13+ beta); educator portal v1; school seat licences; Flutterwave + mobile money |
-| **3 Compete and expand** (months 8–12) | Olympiad; Q-Code Quest; word-tile game; Q-Lang; TechKids Elite and Genius with server code runner; Ghana, Kenya and UK curricula |
-| **4 Ecosystem** (year 2) | EdNet tutors; eBook Hub; Multi-Student Hub; LTI/OneRoster; classroom offline hub |
+| **2 Exams and games** (months 5–8) | ExamPrep (CBT simulator, mocks, gap analysis); MindGames: Chess + Q-Maths Quest; realtime server; self-hosted AI tutor (13+ beta); educator portal v1; school seat licences; Flutterwave + mobile money; **EdNet v1**: Resources, Growth & Productivity workspace, Short Courses + Certification |
+| **3 Compete and expand** (months 8–12) | Olympiad; Q-Code Quest; word-tile game; Q-Lang; TechKids Elite and Genius with server code runner; Ghana, Kenya and UK curricula; **EdNet v2**: Educator Appraisal, Ed-Connect communities, mentoring, job board, verifiable credentials |
+| **4 Ecosystem** (year 2) | EdNet Ed-Connect tutor marketplace and resource marketplace; CPD accreditation; eBook Hub; Multi-Student Hub; LTI/OneRoster; classroom offline hub |
 
 ### 7.2 Out of scope (this programme)
 
@@ -292,7 +309,26 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | FR-MG-06 | Safe social: preset emotes only for under-13s; in-band matchmaking | M | No free-text channel exists for bands 1–2 |
 | FR-MG-07 | Ratings, history, replays and anti-cheat review | S | Game logs stored for every rated game |
 
-### 8.7 Platform-wide (`FR-PLT`, `FR-BILL`, `FR-NOT`, `FR-GAM`)
+### 8.7 EdNet (`FR-EN`)
+
+| ID | Requirement | Priority | Acceptance criteria |
+|---|---|---|---|
+| FR-EN-01 | **Appraisal:** schools configure frameworks and rubrics (templates aligned to national teacher standards provided) | M (phase 3) | A school can copy a template, edit indicators and publish a framework version |
+| FR-EN-02 | **Appraisal:** cycles with self-review, peer review, lesson observation, manager review, moderation, sign-off and appeal | M (phase 3) | Every status change is audited; the educator sees and acknowledges the final record |
+| FR-EN-03 | **Appraisal:** observation forms work offline on mobile | S | Observation captured with no data syncs when online without loss |
+| FR-EN-04 | **Appraisal:** class outcome evidence and surveys shown as context only; AI may summarise evidence but never scores | M | No automated rating field exists; AI summaries are labelled |
+| FR-EN-05 | **Short courses:** self-paced and cohort CPD courses with video, reading, quizzes and practicum tasks | M (phase 2) | ≥ 6 courses at launch, including safeguarding and teaching coding |
+| FR-EN-06 | **Short courses:** CPD hours logged automatically; educators can add external CPD with evidence | M | Transcript downloadable as PDF |
+| FR-EN-07 | **Certification:** certification exams and verifiable digital credentials with public verification and revocation | M (phase 2–3) | Credential verifies on a public page; revoked credentials show as revoked |
+| FR-EN-08 | **Resources:** curriculum-aligned library searchable by framework, class, subject, term and week | M (phase 2) | ≥ 500 resources for Primary 1 – JSS 3 Maths and English at launch |
+| FR-EN-09 | **Resources:** one-click assign to a class; educator contributions go through review with a licence choice | M | Assigned resource appears in learners' module within 1 minute |
+| FR-EN-10 | **Ed-Connect:** verified educator profiles, moderated communities, mentoring, events and job board (adults only) | S (phase 3) | Learner accounts can't access any Ed-Connect space |
+| FR-EN-11 | **Ed-Connect:** tutor marketplace with verification, safeguarding certificate, booking, video sessions, reviews, payouts | S (phase 4) | Tutors can't be listed without a valid safeguarding credential and cleared check |
+| FR-EN-12 | **Growth & productivity:** planner, AI lesson-plan / worksheet drafts, report-comment drafts, marking assistance | M (phase 2) | Every AI draft is editable and marked AI-assisted; teacher approval required before anything reaches learners or parents |
+| FR-EN-13 | **Growth dashboard:** CPD hours, credentials, development goals, class outcome trends, time saved | S | Matches underlying records |
+| FR-EN-14 | Educator data ownership: CPD records and credentials stay with the educator when they leave a school; appraisal records stay with the school | M | Leaving a school removes school-owned data access but keeps personal records |
+
+### 8.8 Platform-wide (`FR-PLT`, `FR-BILL`, `FR-NOT`, `FR-GAM`)
 
 | ID | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
@@ -350,6 +386,8 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | CR-12 | Tax compliance (Nigeria VAT 7.5%, UK VAT, others) and compliant invoices | Finance |
 | CR-13 | App store policies for children's apps (Google Play Families, Apple Kids category if used) | Product |
 | CR-14 | Accessible, child-friendly privacy notices per age band | DPO / Design |
+| CR-15 | EdNet appraisal data handled as **employee personal data** (NDPA / GDPR): lawful basis, access limited to appraisee and authorised leaders, school data-processing agreement | DPO |
+| CR-16 | CPD accreditation claims (e.g. TRCN points) made only once accreditation is granted | Legal / Educator Programmes |
 
 ---
 
@@ -367,7 +405,12 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | Family bundle (2–5 children) | Parents | Per-child discount |
 | School seat licence | Schools | Annual per seat, invoiced |
 | Olympiad event entry | Parents / schools | One-off (finals only; qualifying rounds free) |
-| EdNet sessions (phase 4) | Parents | Per session; tutor payout minus commission |
+| EdNet Free | Individual educators | — (resource library preview, 1 free course, limited AI drafts) |
+| EdNet Pro | Individual educators | Monthly / annual (price: client decision D-10) |
+| School EdNet licence | Schools | Annual per staff seat: appraisal + staff CPD + workspace |
+| CPD course / certification fees | Educators or schools | Per course / per exam |
+| EdNet tutor sessions (phase 4) | Parents | Per session; tutor payout minus commission |
+| Resource marketplace (phase 4) | Educators | Per resource; creator payout minus commission |
 
 ### 11.2 Current NGN plan prices (from the existing site)
 
@@ -405,9 +448,9 @@ The full ops stages, team responsibilities, runbooks and the complete pipeline g
 
 | ID | Requirement |
 |---|---|
-| OR-01 | A defined **SaaS lifecycle** with 10 stages (Discovery → Sunset), each with entry/exit criteria |
-| OR-02 | Twelve **operational functions**: DevOps/SRE, SecOps, DataOps, MLOps, ContentOps, RevOps, Customer Success, Support, Trust & Safety, Events Ops, School Ops, FinOps |
-| OR-03 | Documented **pipelines**: product, code CI/CD, mobile release, content, AI model, data, customer (B2C funnel), school sales, support, incident |
+| OR-01 | A defined **SaaS lifecycle** with 11 stages (Discovery → Sunset), each with entry/exit criteria |
+| OR-02 | Thirteen **operational functions**: DevOps/SRE, SecOps, DataOps, MLOps, ContentOps, RevOps, Customer Success, Support, Trust & Safety, Events Ops, School Ops, FinOps, Educator Programmes Ops (EdNet) |
+| OR-03 | Documented **pipelines**: product, code CI/CD, mobile release, content, AI model, data, customer (B2C funnel), school sales, support, incident, EdNet course and certification, EdNet appraisal cycle, tutor verification |
 | OR-04 | 24/7 on-call for Sev-1 incidents, with escalation and status page |
 | OR-05 | **Exam-season and contest readiness** playbooks |
 | OR-06 | Safeguarding operations with a named DSL and response SLAs |
@@ -425,8 +468,8 @@ The full ops stages, team responsibilities, runbooks and the complete pipeline g
 | M1 | Foundation live in staging | 2 | Marketing site, identity, consent, checkout, design system | Demo + security review |
 | M2 | Closed beta | 4 | StudyMate + TechKids MVP, Android app, parent reports | 500 beta learners, 5 pilot schools |
 | M3 | Public launch (GA) | 5 | Payments live, help centre, ops runbooks | Launch checklist 100% complete |
-| M4 | ExamPrep + Chess + Q-Maths | 8 | CBT simulator, mocks, chess, educator portal, AI tutor beta | Phase gate 2 met |
-| M5 | Olympiad season 1 + quests | 12 | Olympiad, Q-Code, word game, Q-Lang | Season 1 completed with integrity review |
+| M4 | ExamPrep + Chess + Q-Maths + EdNet v1 | 8 | CBT simulator, mocks, chess, educator portal, AI tutor beta; EdNet resources, workspace, first CPD courses and certificates | Phase gate 2 met |
+| M5 | Olympiad season 1 + quests + EdNet v2 | 12 | Olympiad, Q-Code, word game, Q-Lang; EdNet appraisal, Ed-Connect communities, verifiable credentials | Season 1 completed with integrity review; ≥ 5 schools complete an appraisal cycle |
 
 ### 14.2 Definition of Done (every feature)
 
@@ -454,6 +497,7 @@ UAT with real parents, learners (with consent), teachers and a school admin in e
 | Product designer (child UX) | 1 | Month 0 |
 | QA engineer | 1 | Month 2 |
 | Curriculum lead + subject authors | 1 + 4–6 | Month 0 |
+| Educator programmes lead (EdNet courses, certification, accreditation) + 2 instructional designers | 1 + 2 | Month 3 |
 | Customer success / support | 1–2 | Month 3 |
 | DPO + safeguarding lead (part-time) | 1 | Month 0 |
 
@@ -522,7 +566,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 
 | ID | Risk | Likelihood | Impact | Mitigation | Owner |
 |---|---|---|---|---|---|
-| R-01 | Scope creep from building five modules at once | High | High | Phased plan with exit gates; strict MoSCoW | Lead Product Developer |
+| R-01 | Scope creep from building six modules at once | High | High | Phased plan with exit gates; strict MoSCoW | Lead Product Developer |
 | R-02 | Content not ready or not licensed | High | High | Start content production in Discovery; licence register; original items | Curriculum lead |
 | R-03 | Child-safety incident | Medium | Critical | Safety-by-design; no free chat under 13; DSL; moderation; drills | DPO / Ops |
 | R-04 | Self-hosted AI quality below expectations | Medium | Medium | Eval gate; pre-authored content as baseline; AI marked beta | ML engineer |
@@ -534,6 +578,8 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | R-10 | Cheating undermines Olympiad credibility | Medium | High | Server authority, integrity review, proctored finals | Events Ops |
 | R-11 | Key-person dependency in a small team | Medium | Medium | Documentation, pairing, runbooks, ADRs | CTO |
 | R-12 | Regulatory change (data localisation) | Low | Medium | Portable IaC; self-hosted AI; regional data option | DPO / CTO |
+| R-13 | Teachers or unions distrust digital appraisal | Medium | High | Development-first framing; transparency; no automated scoring; appeals; co-design with teachers | Educator Programmes lead |
+| R-14 | Certificates not recognised by employers or regulators | Medium | Medium | Pursue accreditation; partner schools commit to recognising credentials; verifiable credentials | Educator Programmes lead |
 
 ---
 
@@ -549,7 +595,11 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-06 | Content licensing route for past questions (exam bodies, publishers, or original-only) | Original items + licensed sets where affordable | M0 |
 | D-07 | Launch languages beyond English | Pidgin and Yoruba first (UI), Q-Lang content for Yoruba, Igbo, Hausa | M2 |
 | D-08 | Pilot schools list | 5–10 schools across 3 cities | M1 |
-| D-09 | Brand naming: "IQBoom SmartKids" and module names | Legal clearance before launch | M0 |
+| D-09 | Brand naming: "IQSkool SmartKids" and module names | Legal clearance (trademark search for IQSkool) before launch | M0 |
+| D-10 | EdNet pricing (EdNet Pro, school licence per staff seat, course and exam fees) | Low monthly EdNet Pro price; school licence bundled with learner seats | M1 |
+| D-11 | Pursue CPD accreditation (e.g. TRCN) for EdNet courses | Yes, start with the safeguarding and teaching-coding courses | Month 3 |
+| D-12 | New IQSkool logo and visual identity (current logo images still show the old brand) | Commission before public launch | M1 |
+| D-13 | Contact email: the site still uses `iqboom@bipnnov.com` until an IQSkool mailbox exists | Create the IQSkool mailbox, then update the site | M1 |
 
 ---
 
@@ -558,12 +608,16 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | Term | Meaning |
 |---|---|
 | **BKT** | Bayesian Knowledge Tracing: estimates whether a learner has mastered a skill |
+| **CPD** | Continuing Professional Development for educators |
+| **EdNet** | IQSkool's educator platform: appraisal, short courses, certification, resources, Ed-Connect, growth and productivity |
+| **TRCN** | Teachers Registration Council of Nigeria |
+| **Verifiable credential** | A digitally signed certificate anyone can check online (Open Badges 3.0 / W3C VC) |
 | **CBT** | Computer-Based Test, the format used by JAMB UTME |
 | **DPIA** | Data Protection Impact Assessment |
 | **DSL** | Designated Safeguarding Lead |
 | **Entitlement** | What a paid plan unlocks for an organisation or learner |
 | **Glicko-2** | A rating system for games and contests |
 | **IRT** | Item Response Theory: calibrates question difficulty |
-| **Self-hosted AI** | Open-weight AI models running on IQBoom's own servers and GPUs |
+| **Self-hosted AI** | Open-weight AI models running on IQSkool's own servers and GPUs |
 | **SRS** | Spaced Repetition System |
 | **Tenant** | An organisation (household, school, club, tutor org) whose data is kept separate |

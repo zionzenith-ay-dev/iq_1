@@ -1,4 +1,4 @@
-# IQBoom SmartKids — Database Architecture
+# IQSkool SmartKids — Database Architecture
 
 > Companion to [ARCHITECTURE.md](./ARCHITECTURE.md). This document defines the data stores, schemas, conventions, table designs, tenancy isolation, scaling and lifecycle rules for the platform.
 
@@ -95,7 +95,7 @@ flowchart LR
 | `mindgames` | `game_titles`, `ratings`, `games`, `game_participants`, `puzzles`, `puzzle_attempts`, `tournaments`, `tournament_pairings`, `quest_worlds`, `quest_levels`, `quest_progress`, `word_lists` | Live state is in Redis |
 | `gamification` | `xp_ledger`, `coin_ledger`, `streaks`, `badges`, `learner_badges`, `leagues`, `league_members`, `rules` | Ledger-based (append-only) |
 | `classroom` | `classes`, `class_members`, `assignments`, `assignment_targets`, `assignment_results` | |
-| `ednet` | `tutors`, `tutor_verifications`, `availability`, `bookings`, `sessions`, `payouts` | Phase 4 |
+| `ednet` | `educator_profiles`, `appraisal_frameworks`, `appraisal_cycles`, `appraisals`, `observations`, `appraisal_evidence`, `development_goals`, `cpd_courses`, `cpd_enrollments`, `cpd_log`, `credential_definitions`, `credentials`, `resources`, `resource_versions`, `collections`, `communities`, `posts`, `mentorships`, `events`, `job_posts`, `applications`, `tutors`, `availability`, `bookings`, `payouts`, `lesson_plans`, `report_comments`, `time_saved_log` | EdNet: six pillars, adult educators only (§5.15) |
 | `notifications` | `templates`, `preferences`, `deliveries` | |
 | `safeguarding` | `reports`, `cases`, `case_actions`, `blocks`, `moderation_queue` | Restricted role |
 | `ai` | `ai_conversations`, `ai_messages`, `ai_usage`, `ai_feedback`, `ai_safety_events` | Pseudonymous; short retention |
@@ -173,6 +173,30 @@ erDiagram
   TOURNAMENTS ||--o{ TOURNAMENT_PAIRINGS : schedules
   TOURNAMENT_PAIRINGS ||--o| GAMES : "played as"
   QUEST_WORLDS ||--o{ QUEST_LEVELS : contains
+```
+
+### 4.5 EdNet (educators)
+
+```mermaid
+erDiagram
+  EDUCATOR_PROFILES ||--o{ APPRAISALS : "appraised in"
+  APPRAISAL_FRAMEWORKS ||--o{ APPRAISAL_CYCLES : "used by"
+  APPRAISAL_CYCLES ||--o{ APPRAISALS : contains
+  APPRAISALS ||--o{ OBSERVATIONS : has
+  APPRAISALS ||--o{ APPRAISAL_EVIDENCE : has
+  APPRAISALS ||--o{ DEVELOPMENT_GOALS : sets
+  DEVELOPMENT_GOALS }o--o{ CPD_COURSES : "linked to"
+  EDUCATOR_PROFILES ||--o{ CPD_ENROLLMENTS : takes
+  CPD_COURSES ||--o{ CPD_ENROLLMENTS : has
+  EDUCATOR_PROFILES ||--o{ CPD_LOG : records
+  CREDENTIAL_DEFINITIONS ||--o{ CREDENTIALS : issues
+  EDUCATOR_PROFILES ||--o{ CREDENTIALS : holds
+  EDUCATOR_PROFILES ||--o{ RESOURCES : contributes
+  COMMUNITIES ||--o{ POSTS : has
+  EDUCATOR_PROFILES ||--o{ MENTORSHIPS : "mentor / mentee"
+  EDUCATOR_PROFILES ||--o| TUTORS : "listed as"
+  TUTORS ||--o{ BOOKINGS : receives
+  EDUCATOR_PROFILES ||--o{ LESSON_PLANS : writes
 ```
 
 ---
@@ -862,6 +886,227 @@ CREATE TABLE audit.audit_log (
 
 ---
 
+### 5.15 `ednet` (educator platform)
+
+EdNet tables hold **adult educator data only**. Appraisal tables are scoped to the **school tenant** (`org_id`); CPD records, credentials and portfolio are owned by the **educator** (`educator_id`) and stay with them when they change schools.
+
+```sql
+-- Profiles
+CREATE TABLE ednet.educator_profiles (
+  id              uuid PRIMARY KEY,               -- = identity.users.id of the educator
+  headline        text,
+  subjects        text[] NOT NULL DEFAULT '{}',
+  levels          text[] NOT NULL DEFAULT '{}',   -- 'PRIMARY','JSS','SSS','KS3' ...
+  country         char(2) NOT NULL,
+  state_region    text,
+  registration_no_enc bytea,                      -- e.g. teaching council number, encrypted
+  verification    text NOT NULL DEFAULT 'none' CHECK (verification IN ('none','id_verified','credential_verified','background_checked')),
+  visibility      text NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','network','public'))
+);
+
+-- 1. Appraisal (school-owned, employee data)
+CREATE TABLE ednet.appraisal_frameworks (
+  id              uuid PRIMARY KEY,
+  org_id          uuid,                           -- NULL = IQSkool template (e.g. aligned to national standards)
+  name            text NOT NULL,
+  version         int NOT NULL,
+  standards       jsonb NOT NULL,                 -- domains → indicators → rubric levels and descriptors
+  UNIQUE (org_id, name, version)
+);
+
+CREATE TABLE ednet.appraisal_cycles (
+  id              uuid PRIMARY KEY,
+  org_id          uuid NOT NULL,
+  framework_id    uuid NOT NULL REFERENCES ednet.appraisal_frameworks(id),
+  name            text NOT NULL,                  -- '2026/27 Annual Appraisal'
+  opens_on        date NOT NULL,
+  closes_on       date NOT NULL,
+  settings        jsonb NOT NULL,                 -- self/peer/manager steps, surveys on/off, weightings
+  status          text NOT NULL CHECK (status IN ('draft','open','moderation','closed'))
+);
+
+CREATE TABLE ednet.appraisals (
+  id              uuid PRIMARY KEY,
+  org_id          uuid NOT NULL,
+  cycle_id        uuid NOT NULL REFERENCES ednet.appraisal_cycles(id),
+  educator_id     uuid NOT NULL,
+  appraiser_id    uuid NOT NULL,
+  status          text NOT NULL CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
+  ratings         jsonb,                          -- per indicator, entered by humans only
+  summary         text,
+  educator_comment text,
+  signed_off_at   timestamptz,
+  version         int NOT NULL DEFAULT 1,
+  UNIQUE (cycle_id, educator_id)
+);
+
+CREATE TABLE ednet.observations (
+  id              uuid PRIMARY KEY,
+  org_id          uuid NOT NULL,
+  appraisal_id    uuid NOT NULL REFERENCES ednet.appraisals(id) ON DELETE CASCADE,
+  observer_id     uuid NOT NULL,
+  observed_at     timestamptz NOT NULL,
+  class_ref       text,
+  scores          jsonb NOT NULL,                 -- rubric indicators observed
+  notes           text,
+  captured_offline boolean NOT NULL DEFAULT false
+);
+
+CREATE TABLE ednet.appraisal_evidence (
+  id              uuid PRIMARY KEY,
+  org_id          uuid NOT NULL,
+  appraisal_id    uuid NOT NULL REFERENCES ednet.appraisals(id) ON DELETE CASCADE,
+  kind            text NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
+  ref             text NOT NULL,                  -- object key or internal reference
+  added_by        uuid NOT NULL
+);
+
+CREATE TABLE ednet.development_goals (
+  id              uuid PRIMARY KEY,
+  org_id          uuid,
+  educator_id     uuid NOT NULL,
+  appraisal_id    uuid,
+  title           text NOT NULL,
+  linked_course_ids uuid[] NOT NULL DEFAULT '{}',
+  due_on          date,
+  status          text NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped'))
+);
+
+-- 2. Short courses (CPD)
+CREATE TABLE ednet.cpd_courses (
+  id              uuid PRIMARY KEY,
+  slug            text NOT NULL UNIQUE,
+  title           jsonb NOT NULL,
+  category        text NOT NULL,                  -- 'pedagogy','safeguarding','teaching_coding','assessment','leadership',...
+  format          text NOT NULL CHECK (format IN ('self_paced','cohort')),
+  cpd_hours       numeric(5,2) NOT NULL,
+  accreditation   jsonb,                          -- e.g. {"body":"TRCN","points":2,"status":"pending"}
+  product_code    text,                           -- catalog.products.code if paid
+  status          text NOT NULL DEFAULT 'draft'
+);
+
+CREATE TABLE ednet.cpd_enrollments (
+  educator_id     uuid NOT NULL,
+  course_id       uuid NOT NULL REFERENCES ednet.cpd_courses(id),
+  org_id          uuid,                           -- school that assigned / paid, if any
+  cohort_id       uuid,
+  progress_pct    real NOT NULL DEFAULT 0,
+  status          text NOT NULL CHECK (status IN ('active','completed','withdrawn')),
+  completed_at    timestamptz,
+  PRIMARY KEY (educator_id, course_id)
+);
+
+CREATE TABLE ednet.cpd_log (                      -- every CPD activity, incl. external ones the educator records
+  id              uuid PRIMARY KEY,
+  educator_id     uuid NOT NULL,
+  source          text NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
+  ref_id          uuid,
+  hours           numeric(5,2) NOT NULL,
+  evidence_ref    text,
+  occurred_on     date NOT NULL
+);
+
+-- 3. Certification
+CREATE TABLE ednet.credential_definitions (
+  id              uuid PRIMARY KEY,
+  code            text NOT NULL UNIQUE,           -- 'cert.coding-teacher.l1'
+  title           jsonb NOT NULL,
+  criteria        jsonb NOT NULL,                 -- required courses, exam pass mark, practicum
+  validity_months int,                            -- NULL = no expiry
+  issuer_key_id   text NOT NULL                   -- KMS key used to sign
+);
+
+CREATE TABLE ednet.credentials (
+  id              uuid PRIMARY KEY,
+  definition_id   uuid NOT NULL REFERENCES ednet.credential_definitions(id),
+  educator_id     uuid NOT NULL,
+  issued_at       timestamptz NOT NULL,
+  expires_at      timestamptz,
+  verification_code text NOT NULL UNIQUE,         -- public verification URL code
+  signed_payload  jsonb NOT NULL,                 -- Open Badges 3.0 / W3C VC document
+  revoked_at      timestamptz,
+  revocation_reason text
+);
+
+-- 4. Resources
+CREATE TABLE ednet.resources (
+  id              uuid PRIMARY KEY,
+  owner_type      text NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
+  owner_id        uuid,
+  org_id          uuid,                           -- set for school-private resources
+  kind            text NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
+  title           text NOT NULL,
+  framework_code  text, class_level text, subject text, term smallint, week smallint,
+  skill_ids       uuid[] NOT NULL DEFAULT '{}',
+  licence         text NOT NULL,                  -- 'iqskool','cc-by-4.0','school-internal'
+  price_minor     bigint, currency char(3),       -- marketplace items (phase 4)
+  current_version int NOT NULL DEFAULT 1,
+  status          text NOT NULL CHECK (status IN ('draft','in_review','published','removed')),
+  rating_avg      real, rating_count int NOT NULL DEFAULT 0
+);
+CREATE INDEX resources_browse ON ednet.resources (framework_code, class_level, subject, term) WHERE status = 'published';
+
+-- 5. Ed-Connect
+CREATE TABLE ednet.communities (
+  id uuid PRIMARY KEY, name text NOT NULL, topic text NOT NULL, region text,
+  visibility text NOT NULL DEFAULT 'members' CHECK (visibility IN ('members','invite'))
+);
+CREATE TABLE ednet.posts (
+  id uuid PRIMARY KEY, community_id uuid NOT NULL REFERENCES ednet.communities(id),
+  author_id uuid NOT NULL, parent_id uuid, body text NOT NULL,
+  moderation text NOT NULL DEFAULT 'pending' CHECK (moderation IN ('pending','approved','removed')),
+  created_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE ednet.mentorships (
+  id uuid PRIMARY KEY, mentor_id uuid NOT NULL, mentee_id uuid NOT NULL,
+  goals text, status text NOT NULL CHECK (status IN ('proposed','active','completed','ended')),
+  started_on date, ended_on date
+);
+CREATE TABLE ednet.job_posts (
+  id uuid PRIMARY KEY, org_id uuid NOT NULL, title text NOT NULL, description text NOT NULL,
+  location text, required_credentials text[] NOT NULL DEFAULT '{}',
+  status text NOT NULL DEFAULT 'open', closes_on date
+);
+CREATE TABLE ednet.tutors (                       -- marketplace listing (phase 4)
+  educator_id uuid PRIMARY KEY, subjects text[] NOT NULL, levels text[] NOT NULL,
+  rate_minor bigint NOT NULL, currency char(3) NOT NULL,
+  safeguarding_credential_id uuid NOT NULL,       -- must hold a valid safeguarding certificate
+  background_check_status text NOT NULL CHECK (background_check_status IN ('pending','cleared','failed','expired')),
+  listed boolean NOT NULL DEFAULT false
+);
+CREATE TABLE ednet.bookings (
+  id uuid PRIMARY KEY, tutor_id uuid NOT NULL REFERENCES ednet.tutors(educator_id),
+  guardian_user_id uuid NOT NULL, learner_id uuid NOT NULL, org_id uuid NOT NULL,
+  starts_at timestamptz NOT NULL, duration_min smallint NOT NULL,
+  status text NOT NULL CHECK (status IN ('requested','confirmed','completed','cancelled','disputed')),
+  recording_consent boolean NOT NULL, guardian_present boolean NOT NULL DEFAULT false,
+  payment_id uuid, payout_id uuid
+);
+
+-- 6. Growth & productivity workspace
+CREATE TABLE ednet.lesson_plans (
+  id uuid PRIMARY KEY, educator_id uuid NOT NULL, org_id uuid,
+  framework_code text, class_level text, subject text, topic text,
+  body jsonb NOT NULL,                            -- objectives, activities, timing, assessment, differentiation
+  ai_assisted boolean NOT NULL DEFAULT false,
+  source_resource_id uuid,
+  updated_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE TABLE ednet.report_comments (
+  id uuid PRIMARY KEY, educator_id uuid NOT NULL, org_id uuid NOT NULL,
+  class_id uuid NOT NULL, learner_id uuid NOT NULL, term text NOT NULL,
+  draft text, final text, ai_assisted boolean NOT NULL DEFAULT false,
+  approved_at timestamptz,
+  UNIQUE (class_id, learner_id, term)
+);
+CREATE TABLE ednet.time_saved_log (               -- productivity metric, self-reported + measured
+  id uuid PRIMARY KEY, educator_id uuid NOT NULL, tool text NOT NULL,
+  minutes_saved int NOT NULL, occurred_on date NOT NULL
+);
+```
+
+---
+
 ## 6. Multi-tenant isolation (Row-Level Security)
 
 The application authorises every request first (ReBAC via OpenFGA). RLS is the **second line of defence**, so a bug in a query can't leak another tenant's data.
@@ -985,20 +1230,20 @@ CREATE INDEX chunks_filter ON rag.chunks (band, subject, language);
 ## 11. Object storage layout
 
 ```
-s3://iqb-media-{env}/            public via CDN (signed URLs for premium)
+s3://iqs-media-{env}/            public via CDN (signed URLs for premium)
   lessons/{lessonId}/{version}/hls/{rendition}/...
   items/{itemId}/{version}/...
-s3://iqb-private-{env}/          private, KMS-encrypted
+s3://iqs-private-{env}/          private, KMS-encrypted
   submissions/{orgId}/{learnerId}/{submissionId}/...
   labruns/{orgId}/{learnerId}/{runId}.tar.zst
   games/{yyyy}/{mm}/{gameId}.pgn|.json
   certificates/{orgId}/{certificateId}.pdf
   exports/{orgId}/{requestId}.zip      (expires in 7 days)
-s3://iqb-packs-{env}/            signed offline content packs
+s3://iqs-packs-{env}/            signed offline content packs
   {framework}/{classLevel}/{subject}/{packVersion}.pack
-s3://iqb-models-{env}/           self-hosted AI model weights (private, no public access)
+s3://iqs-models-{env}/           self-hosted AI model weights (private, no public access)
   {modelName}/{revision}/...
-s3://iqb-backups-{env}/          WAL archives, snapshots, partition archives (Parquet)
+s3://iqs-backups-{env}/          WAL archives, snapshots, partition archives (Parquet)
 ```
 
 Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so erasure is a prefix delete.
@@ -1040,6 +1285,8 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 | Payments / invoices | 7 years (tax law), minimised to what is legally required |
 | Audit log | 7 years |
 | Safeguarding cases | Per legal advice; restricted access |
+| EdNet appraisal records | Set by the school's HR policy (default: employment + 2 years); visible only to appraisee, appraisers and authorised leaders |
+| EdNet credentials and CPD log | Kept while the educator's account exists (they own them); revocation records kept 7 years |
 
 **Erasure flow:** guardian request → `learner.erasure_requested` event → each module deletes or anonymises its rows (keyed by `learner_id`) and confirms → object storage prefix delete → ClickHouse rows are re-keyed to a tombstone pseudo-id → completion recorded in `audit.audit_log`.
 

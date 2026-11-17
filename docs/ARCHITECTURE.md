@@ -1,10 +1,12 @@
-# IQBoom SmartKids — SaaS Architecture
+# IQSkool SmartKids — SaaS Architecture
 
-> **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQBoom SmartKids, a learning SaaS for Nigerian, African and diaspora students aged **5–18**.
+> **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQSkool SmartKids, a learning SaaS for Nigerian, African and diaspora students aged **5–18**, and for the educators who teach them.
 >
-> **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Scrabble-style word game, Q-Code Quest, Q-Maths Quest, Q-Lang)
+> **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Scrabble-style word game, Q-Code Quest, Q-Maths Quest, Q-Lang) · **EdNet** (educator appraisal, short courses, certification, resources, Ed-Connect, growth and productivity)
 >
-> **AI policy:** all AI runs on **self-hosted open-weight models** on IQBoom's own GPUs. No third-party AI APIs are used (§11).
+> **Brand:** the SaaS is named **IQSkool** (renamed from IQBoom).
+>
+> **AI policy:** all AI runs on **self-hosted open-weight models** on IQSkool's own GPUs. No third-party AI APIs are used (§11).
 >
 > **Companion documents:** [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (client request and requirements) · [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture) · [OPERATIONS.md](./OPERATIONS.md) (ops stages and pipelines) · [PROMPT_LOG.md](./PROMPT_LOG.md) (prompt log)
 >
@@ -27,6 +29,7 @@
    - 8.3 [ExamPrep](#83-examprep--exam-readiness-and-cbt-simulation)
    - 8.4 [Olympiad](#84-olympiad--competitions-and-recognition)
    - 8.5 [MindGames](#85-mindgames--brain-training-and-competitive-play)
+   - 8.6 [EdNet](#86-ednet--educator-growth-and-productivity-platform)
 9. [Shared platform services](#9-shared-platform-services)
 10. [Data architecture](#10-data-architecture)
 11. [Self-hosted AI and personalisation](#11-self-hosted-ai-and-personalisation)
@@ -47,10 +50,10 @@
 
 | File | What it is |
 |---|---|
-| `index_ok2.php` (1,429 lines) | A marketing landing page, "IQBoom Ed-Tech \| Empowering Young Minds". It has a hero, stats counters, About, StudyMate and TechKids sections, a TechKids course library, a roadmap (EdNet, Olympiad Hub, MindGames, eBook Hub, Multi-Student Hub), pricing (Free / Pro / Elite / Genius), testimonials, FAQ and a footer. It uses Bootstrap 5.3, Font Awesome and inline JS. |
+| `index_ok2.php` (1,429 lines) | A marketing landing page, "IQSkool Ed-Tech \| Empowering Young Minds". It has a hero, stats counters, About, StudyMate and TechKids sections, a TechKids course library, a roadmap (EdNet, Olympiad Hub, MindGames, eBook Hub, Multi-Student Hub), pricing (Free / Pro / Elite / Genius), testimonials, FAQ and a footer. It uses Bootstrap 5.3, Font Awesome and inline JS. |
 | `nav.php` (246 lines) | An older navbar/top contact bar. It is a full HTML document built on **Bootstrap 4.5.2**, with links to `../version2/jetbrain/...` and `000--elesson_2_*.html`. |
 
-The course catalogue lives in JavaScript (`IQBOOM_COURSES`), in four tiers: `free`, `pro` ($50–75), `elite` ($99–120) and `genius` ($149–200). There are 40+ named courses. The flow ends with a redirect to `user_reg.php?mode=…&course=…`.
+The course catalogue lives in JavaScript (`IQSKOOL_COURSES`), in four tiers: `free`, `pro` ($50–75), `elite` ($99–120) and `genius` ($149–200). There are 40+ named courses. The flow ends with a redirect to `user_reg.php?mode=…&course=…`.
 
 ### 1.2 Findings
 
@@ -68,7 +71,7 @@ The course catalogue lives in JavaScript (`IQBOOM_COURSES`), in four tiers: `fre
 
 ### 1.3 Migration stance
 
-Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, so it keeps the current copy and sections. Then put the new web app at `app.iqboom.*` behind the same domain. Retire the PHP pages one route at a time. There's no PHP backend worth keeping, so nothing needs migrating in place apart from content and any existing user list (imported as CSV).
+Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, so it keeps the current copy and sections. Then put the new web app at `app.iqskool.*` behind the same domain. Retire the PHP pages one route at a time. There's no PHP backend worth keeping, so nothing needs migrating in place apart from content and any existing user list (imported as CSV).
 
 ---
 
@@ -76,7 +79,7 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 
 ### 2.1 Vision
 
-> *One account and one learner profile for every African child from age 5 to 18. It joins school mastery (StudyMate), future-ready tech skills (TechKids), exam success (ExamPrep), competitive excellence (Olympiad) and brain-building play (MindGames). It is built for African curricula, connectivity and payments, and works just as well for the diaspora.*
+> *One account and one learner profile for every African child from age 5 to 18. It joins school mastery (StudyMate), future-ready tech skills (TechKids), exam success (ExamPrep), competitive excellence (Olympiad) and brain-building play (MindGames). Alongside it, **EdNet** helps every educator grow, get certified and save time. It is built for African curricula, connectivity and payments, and works just as well for the diaspora.*
 
 ### 2.2 Personas and actors
 
@@ -84,9 +87,10 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 |---|---|---|
 | **Learner** (5–18) | Has a profile under a guardian or school. The UX changes by age band. | Student web app, mobile app |
 | **Guardian / parent** | Account owner (B2C). Manages several children, pays, gives consent, sees reports. | Parent app/web, WhatsApp/SMS reports |
-| **Teacher / educator** | Runs classes, assigns roadmaps and labs, reviews submissions. | Educator portal |
+| **Teacher / educator** | Runs classes, assigns roadmaps and labs, reviews submissions. Uses EdNet for appraisal, CPD, certification, resources and productivity tools. | EdNet + educator portal |
+| **School leader / appraiser** | Runs staff appraisal cycles, lesson observations and staff CPD in EdNet. | EdNet (school) |
 | **School / club admin** | Organisation tenant. Rosters, seat licences, invoices, analytics. | School admin portal |
-| **Tutor / mentor** (EdNet, later) | Verified external expert. Booked sessions, reviews TechKids submissions. | Tutor portal |
+| **Tutor / mentor / counsellor** (EdNet Ed-Connect) | Verified expert. Booked sessions with families, mentoring, reviews TechKids submissions. | EdNet tutor workspace |
 | **Game master** | Runs tournaments and Olympiad contests, moderates. | Ops console |
 | **Content author / reviewer** | Writes lessons, items and levels in a review workflow. | CMS / authoring studio |
 | **Platform admin / support** | Support, refunds, safeguarding cases. | Back-office admin |
@@ -119,7 +123,7 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 8. **Payments-provider agnostic.** Entitlements are decoupled from Paystack, Flutterwave and Stripe.
 9. **Type-safe end to end.** TypeScript across web, mobile and API, with contracts generated from OpenAPI/JSON Schema.
 10. **Observability and cost awareness.** Every request is traced, and every AI token and GPU-second is metered per tenant.
-11. **Self-hosted AI only.** All models run on IQBoom-controlled infrastructure. No learner data is sent to any third-party AI API.
+11. **Self-hosted AI only.** All models run on IQSkool-controlled infrastructure. No learner data is sent to any third-party AI API.
 
 ---
 
@@ -135,7 +139,7 @@ flowchart LR
     GM[Game Master / Content Team]
   end
 
-  IQ[[IQBoom SmartKids Platform<br/>incl. self-hosted AI on own GPUs]]
+  IQ[[IQSkool SmartKids Platform<br/>incl. self-hosted AI on own GPUs]]
 
   L -->|learn, play, compete| IQ
   G -->|consent, pay, monitor| IQ
@@ -219,9 +223,9 @@ flowchart TB
 
 ```
 apps/
-  web/        → iqboom.com (marketing, SSG) + app.iqboom.com (authenticated PWA)
+  web/        → iqskool.com (marketing, SSG) + app.iqskool.com (authenticated PWA)
   mobile/     → Android/iOS (Expo) – Learner + Parent modes
-  admin/      → admin.iqboom.com – Back-office, Authoring Studio, Game Master console
+  admin/      → admin.iqskool.com – Back-office, Authoring Studio, Game Master console
 ```
 
 Inside `apps/web`, route groups give each role its own **shell** while sharing components:
@@ -234,8 +238,9 @@ app/
      home, studymate/, techkids/, examprep/, olympiad/, mindgames/
   (parent)/               # children, reports, billing, consent, screen-time
   (educator)/             # classes, assignments, gradebook, cohort analytics
+  (ednet)/                # EdNet: appraisal/, courses/, certificates/, resources/, connect/, workspace/
   (school-admin)/         # roster, seats, invoices, SSO, data exports
-  (tutor)/                # EdNet (later): schedule, sessions, reviews
+  (tutor)/                # EdNet Ed-Connect: schedule, sessions, reviews, payouts
 ```
 
 ### 6.2 Frontend tech stack
@@ -315,7 +320,13 @@ services/core-api/src/modules/
   gamification/    # XP, coins, streaks, badges, leagues, rewards
   progress/        # learning records (xAPI-style), dashboards, reports
   classroom/       # classes, assignments, submissions, gradebook
-  ednet/           # tutors, bookings, sessions (phase 3)
+  ednet/           # EdNet core module, with sub-modules:
+    appraisal/     #   frameworks, cycles, observations, evidence, reviews, development plans
+    cpd/           #   short courses, cohorts, enrolments, CPD hours
+    credentials/   #   certification exams, verifiable credentials, transcripts
+    resources/     #   resource library, collections, contributions, marketplace
+    connect/       #   profiles, communities, mentoring, events, jobs, tutor marketplace
+    workspace/     #   lesson plans, planner, marking assistance, report comments, growth dashboard
   notifications/   # templates, channels (email, SMS, WhatsApp, push), preferences
   safeguarding/    # moderation queue, reports, blocks, incident workflow
   audit/           # immutable audit log
@@ -343,11 +354,11 @@ The full API design is in **[API.md](./API.md)**: API surfaces, request pipeline
 
 | Surface | Base path | Consumers | Auth |
 |---|---|---|---|
-| App API | `api.iqboom.com/v1` | Web PWA, mobile | Short-lived JWT + rotating refresh token |
-| Admin API | `api.iqboom.com/admin/v1` | Staff tools | Staff SSO + MFA |
-| Partner API (phase 3) | `api.iqboom.com/partner/v1` | Schools, LMS, SIS | OAuth2 client credentials; OneRoster, LTI 1.3 |
-| Realtime | `rt.iqboom.com/ws` | Games, live contests | Single-use room ticket |
-| SSE | `api.iqboom.com/v1/stream` | Notifications, AI streaming | JWT |
+| App API | `api.iqskool.com/v1` | Web PWA, mobile | Short-lived JWT + rotating refresh token |
+| Admin API | `api.iqskool.com/admin/v1` | Staff tools | Staff SSO + MFA |
+| Partner API (phase 3) | `api.iqskool.com/partner/v1` | Schools, LMS, SIS | OAuth2 client credentials; OneRoster, LTI 1.3 |
+| Realtime | `rt.iqskool.com/ws` | Games, live contests | Single-use room ticket |
+| SSE | `api.iqskool.com/v1/stream` | Notifications, AI streaming | JWT |
 | Webhooks in / out | `/webhooks/{provider}` / partner URLs | Payment providers / partners | Provider signatures / HMAC |
 | Internal AI API | `ai-gateway` (VPC only) | core-api, workers | mTLS |
 
@@ -366,6 +377,11 @@ Key rules: REST + OpenAPI 3.1 generated from Zod, `/v1` path versioning, cursor 
 | `contest.result.published` | olympiad | gamification, certificates, notifications |
 | `game.finished` | realtime server | mindgames (ratings), gamification, anti-cheat |
 | `safety.flag.raised` | any | safeguarding (SLA queue) |
+| `ednet.course.completed` | ednet/cpd | ednet/credentials, ednet/appraisal (development goals), notifications |
+| `ednet.credential.issued` / `.revoked` | ednet/credentials | ednet/connect (profile badges), notifications |
+| `ednet.appraisal.signed_off` | ednet/appraisal | ednet/cpd (recommended courses), notifications |
+| `ednet.resource.assigned` | ednet/resources | classroom, studymate, techkids, examprep |
+| `ednet.session.completed` | ednet/connect | billing (payout), progress, notifications |
 
 Delivery uses a **transactional outbox** (written in the same DB transaction), relayed to NATS JetStream. Consumers are idempotent (keyed by event id), with at-least-once delivery.
 
@@ -448,7 +464,7 @@ Each course has a minimum age band, so for example Forex & FinTech and Web3 are 
 **Features**
 - **Interactive eLabs:** in-browser editors with instant feedback. The execution strategy is in the table below.
 - **Kanban projects:** each course has milestone projects (for example "Weather App ✓"), a board (To Do / Doing / Review / Done), and tutor and peer review.
-- **Portfolio builder:** a public, **guardian-approved** portfolio page (`iqboom.me/{handle}`) with no surname, school or location for minors by default.
+- **Portfolio builder:** a public, **guardian-approved** portfolio page (`iqskool.me/{handle}`) with no surname, school or location for minors by default.
 - **Cert prep toolkit:** practice exams for vendor certifications (MOS, entry-level cloud, IT fundamentals), mapped to official objectives.
 - **Auto-grading:** unit tests per exercise; rubric-based feedback from the self-hosted Code LLM for projects, which a human must confirm for certificates.
 - **Hardware track (Robotics):** virtual robot simulator (WebGL / three.js), with optional physical kits (micro:bit / Arduino) via WebSerial.
@@ -459,7 +475,7 @@ Each course has a minimum age band, so for example Forex & FinTech and Web3 are 
 |---|---|---|
 | Blockly, Scratch | Browser | Zero server cost, works offline |
 | Python (beginner–intermediate) | **Pyodide** in a Web Worker | Offline-capable, no server load |
-| HTML/CSS/JS | Sandboxed `iframe` (`sandbox`, CSP, separate origin `run.iqboomusercontent.com`) | Instant preview, isolated from the app origin |
+| HTML/CSS/JS | Sandboxed `iframe` (`sandbox`, CSP, separate origin `run.iqskoolusercontent.com`) | Instant preview, isolated from the app origin |
 | Python (data science), Node, Java, C++, SQL | **Code Runner service**: gVisor/Firecracker micro-VMs, no network, CPU/mem/time/output limits, read-only base images | Untrusted code, heavier libraries, official grading |
 | Notebooks (Data Science/ML) | Ephemeral JupyterLite (browser) → server kernels for Genius tier | Cost control by tier |
 
@@ -525,7 +541,7 @@ flowchart LR
 - Replays: PGN storage, shareable to the portfolio.
 
 #### 8.5.2 Word-tile game ("Scrabble")
-> ⚠️ **Trademark and licensing:** "Scrabble" is a registered trademark (Hasbro in the US/Canada, Mattel elsewhere). Unless a licence is obtained, ship this as an **original word-tile game** under IQBoom branding (for example "Q-Words" / "WordBoom"), with its own board layout and tile distribution. Tournament word lists such as Collins Scrabble Words also need a licence. Start from an open list (for example ENABLE / SCOWL-based) plus curated African English and Pidgin word packs.
+> ⚠️ **Trademark and licensing:** "Scrabble" is a registered trademark (Hasbro in the US/Canada, Mattel elsewhere). Unless a licence is obtained, ship this as an **original word-tile game** under IQSkool branding (for example "Q-Words" / "WordSkool"), with its own board layout and tile distribution. Tournament word lists such as Collins Scrabble Words also need a licence. Start from an open list (for example ENABLE / SCOWL-based) plus curated African English and Pidgin word packs.
 
 - **Hidden information stays server-side:** the tile bag and opponents' racks never reach the client.
 - Dictionary as a **GADDAG/DAWG** in the engine package for move validation and the AI opponent.
@@ -548,7 +564,7 @@ flowchart LR
   - **English literacy:** phonics (ages 5–7), spelling bee, vocabulary, grammar, reading comprehension with read-aloud.
   - **Nigerian and African languages:** Yoruba, Igbo, Hausa, plus Swahili and others later. Vocabulary, tones and diacritics, proverbs, stories. This is a strong heritage-language offer for **diaspora** families.
   - **Foreign languages:** French (essential for West African neighbours), later Arabic, Spanish, Chinese.
-- Speech: text-to-speech with native-speaker recordings first (synthetic TTS quality for Yoruba, Igbo and Hausa varies, so native audio is the baseline). Pronunciation practice through self-hosted speech-to-text (on-device or on IQBoom GPUs), offered as an **optional, consent-gated** feature, with audio not retained by default.
+- Speech: text-to-speech with native-speaker recordings first (synthetic TTS quality for Yoruba, Igbo and Hausa varies, so native audio is the baseline). Pronunciation practice through self-hosted speech-to-text (on-device or on IQSkool GPUs), offered as an **optional, consent-gated** feature, with audio not retained by default.
 - Spaced-repetition word decks; links to the eBook Hub stories.
 
 #### 8.5.6 Social safety in MindGames
@@ -556,6 +572,61 @@ flowchart LR
 - 13+: moderated chat (automated filter plus report button), off by default, enabled per guardian setting.
 - Matchmaking stays inside the age band by default; cross-band play only in supervised tournaments.
 - Display names are generated or approved (no real names for under-13s); avatars come from a curated set.
+
+---
+
+### 8.6 EdNet — educator growth and productivity platform
+
+**Purpose:** the sixth core module, and the platform for the **adults who teach**: classroom teachers, school leaders, tutors, mentors, counsellors and ed-specialists. EdNet helps them get appraised fairly, keep learning, get certified, find and share resources, connect with each other and with families, and save time every week. Better educators produce better learner outcomes in every other module.
+
+EdNet has **six pillars**:
+
+```mermaid
+flowchart LR
+  subgraph EdNet
+    AP[1 Educator Appraisal]
+    SC[2 Short Courses / CPD]
+    CE[3 Certification]
+    RE[4 Resources]
+    EC[5 Ed-Connect]
+    GP[6 Growth & Productivity]
+  end
+  AP -- development goals --> SC
+  SC -- assessments --> CE
+  CE -- verified badges --> EC
+  RE -- assign to class --> CL[Classroom / StudyMate / TechKids / ExamPrep]
+  GP -- lesson plans, marking --> CL
+  CL -- class outcome evidence --> AP
+  EC -- tutor sessions --> LRN[Learners & families]
+```
+
+| Pillar | What it does | Key features |
+|---|---|---|
+| **1. Educator Appraisal** | Fair, evidence-based performance appraisal for schools | Configurable frameworks and rubrics (e.g. aligned to the TRCN Professional Standards for Nigerian Teachers, or a school's own); appraisal cycles (termly / annual); self-assessment, peer review, line-manager review; **lesson observation** forms (mobile, offline); evidence attachments (lesson plans, learner work, CPD records); optional anonymous learner (12+) and parent surveys; learner-outcome evidence from class analytics, used **only as context, never as the sole basis**; calibration / moderation meetings; sign-off, comments and appeals; development plan with goals linked to short courses |
+| **2. Short Courses (CPD)** | Continuous professional development for educators | Micro-courses (15–60 min units) and cohort courses with facilitators: pedagogy, classroom management, differentiated and inclusive teaching, assessment and marking (WAEC-style), teaching coding and digital skills (TechKids track), STEM methods, Olympiad coaching, **safeguarding** (mandatory for tutors and mentors), using AI in the classroom, school leadership; video + reading + quizzes + practicum tasks (submit a lesson plan, a recorded micro-lesson); offline download; CPD hours logged automatically |
+| **3. Certification** | Verifiable credentials that build careers | Course certificates and proctored certification exams (e.g. "IQSkool Certified Coding Teacher", "Certified Olympiad Coach", "Certified Exam Marker", "Certified Online Tutor"); **verifiable digital credentials** (Open Badges 3.0 / W3C Verifiable Credentials) with a public verification page; CPD transcript; expiry and renewal; pursuing **accreditation** of courses with bodies such as TRCN for mandatory CPD points (client decision) |
+| **4. Resources** | A trusted library of teaching materials | Lesson plans, schemes of work and lesson notes aligned to NERDC and other frameworks, worksheets, slides, rubrics, question sets drawn from the item bank, videos, labs; search and filters by framework, class, subject, term and week; collections; **one-click assign to a class** (bridges to Classroom, StudyMate, TechKids, ExamPrep); educator contributions with review, licence choice and ratings; creator marketplace with payouts (later) |
+| **5. Ed-Connect** | Professional network and marketplace | Verified educator profiles; communities of practice by subject, level and region (adults only, moderated); mentoring matchmaking (new teacher ↔ experienced mentor); webinars and events; Q&A forums; school **job board** and talent pool (certified educators); **tutor / mentor / counsellor marketplace** for families (the original EdNet promise): identity and background checks, verified credentials, scheduling, video sessions (recorded with consent), ratings, escrow-style payouts |
+| **6. Growth & Productivity** | Save teachers time and show their growth | Educator workspace: planner and timetable; **self-hosted AI lesson planner** and scheme-of-work generator (grounded in the curriculum and resource library); worksheet / quiz generator from the item bank; marking assistance and rubric scoring for written work (teacher confirms every mark); **report-card comment drafting**; gradebook and attendance; to-do and deadlines; personal growth dashboard (CPD hours, certifications, appraisal goals, class outcome trends, hours saved); educator e-portfolio |
+
+**Users and tenancy**
+- EdNet users are **adults only** (18+). They sign in with the standard adult identity (§9.1), 2FA required for school leaders and appraisers.
+- An educator can be an **individual** (personal EdNet account, B2C-educator plans) and/or a **member of a school tenant** (school EdNet licence). Appraisal data belongs to the school tenant; CPD records, certificates and portfolio belong to the educator and move with them when they change schools.
+- Appraisal data is **employee personal data** (NDPA / GDPR): visible only to the appraisee, their appraisers and authorised school leaders; never used for marketing; retention set by the school's HR policy.
+
+**Safety rules for Ed-Connect**
+- Communities, forums, mentoring and jobs are **adult-only spaces**. Learners can't see or join them.
+- A tutor can only meet a learner through a **booked, platform-hosted session** after verification (ID, background check where available, safeguarding course + certification). Sessions with minors are recorded (with consent) or have a guardian present; there are no private messages between tutors and learners, only guardian-visible booking messages.
+- All Ed-Connect content goes through moderation and the safeguarding pipeline.
+
+**Self-hosted AI in EdNet** (prompt templates in PROMPT_LOG.md Part B)
+- Lesson plan and scheme-of-work drafts, worksheet drafts, report-card comment drafts, appraisal evidence summaries.
+- **AI never scores or ranks an educator.** For appraisal it only summarises evidence that humans already submitted; appraisers make every judgement. Every AI draft is editable and marked as AI-assisted.
+
+**Technical notes**
+- Reuses the content platform (§9.6) for courses and resources, the Code Runner and item bank for certification exams, the realtime/video stack for sessions and webinars, and billing for educator plans, course fees and marketplace payouts.
+- Credentials are signed with an IQSkool issuer key (KMS); revocation list published for verifiers.
+- Observation forms work offline in the mobile app (educator mode) and sync later.
 
 ---
 
@@ -630,9 +701,9 @@ Meilisearch indexes the catalogue, lessons, past-question topics and help centre
 
 Classes, join codes, roster import (CSV, Google Classroom, OneRoster), assignments that work across all modules (a StudyMate unit, a TechKids lab, an ExamPrep mock, a Q-Code world), gradebook, cohort analytics, exports. A school dashboard covers adoption, usage and outcomes.
 
-### 9.9 EdNet and eBook Hub (roadmap add-ons)
+### 9.9 Tutor marketplace operations and eBook Hub
 
-- **EdNet:** tutor onboarding with **identity and background checks**, verified credentials, scheduling, video sessions (LiveKit/Daily, recorded with consent), escrow-style payouts (Paystack Transfers / Stripe Connect), ratings. Safeguarding rule: **sessions for minors are recorded or have a guardian present, and all contact goes through the platform**.
+- **EdNet Ed-Connect marketplace (operations detail):** tutor onboarding with **identity and background checks**, verified credentials, scheduling, video sessions (LiveKit/Daily, recorded with consent), escrow-style payouts (Paystack Transfers / Stripe Connect), ratings. Safeguarding rule: **sessions for minors are recorded or have a guardian present, and all contact goes through the platform**.
 - **eBook Hub:** EPUB reader with read-aloud, eWorkbooks, flashcards (SRS), offline downloads, DRM-light watermarking.
 
 ---
@@ -669,25 +740,28 @@ All learning interactions are emitted as **xAPI-style statements** (`actor, verb
 
 ## 11. Self-hosted AI and personalisation
 
-> **AI policy: self-hosted only.** Every AI capability (tutoring, hints, feedback, moderation, embeddings, speech, OCR, image generation) runs on **open-weight models served on IQBoom-controlled GPUs** inside IQBoom's own VPC or data centre. **No third-party AI API is used for any feature, and no learner data, prompt or content ever leaves IQBoom infrastructure for AI processing.** This is enforced technically: the GPU network has no internet egress, and the egress firewall blocks known AI API domains from every workload.
+> **AI policy: self-hosted only.** Every AI capability (tutoring, hints, feedback, moderation, embeddings, speech, OCR, image generation) runs on **open-weight models served on IQSkool-controlled GPUs** inside IQSkool's own VPC or data centre. **No third-party AI API is used for any feature, and no learner data, prompt or content ever leaves IQSkool infrastructure for AI processing.** This is enforced technically: the GPU network has no internet egress, and the egress firewall blocks known AI API domains from every workload.
 
 **Why self-hosted:**
 - **Child data protection:** learner conversations never reach a third party, which makes NDPA, GDPR/UK Children's Code and COPPA compliance much simpler and gives a clear story for parents and schools.
 - **Data residency:** AI can run in the same region as the tenant's data, including a Nigerian data centre for schools or government contracts.
 - **Predictable cost at scale:** a fixed GPU cost instead of per-token fees; unit cost falls as usage grows.
-- **Control:** IQBoom can fine-tune for Nigerian curricula, Pidgin and African contexts, and pin model versions so behaviour doesn't change without notice.
+- **Control:** IQSkool can fine-tune for Nigerian curricula, Pidgin and African contexts, and pin model versions so behaviour doesn't change without notice.
 
 ### 11.1 AI use cases and model classes
 
 | Use case | Audience | Model class (self-hosted) | Serving |
 |---|---|---|---|
-| Socratic AI tutor ("Boomie") in StudyMate/ExamPrep | Bands 2–4, guardian-enabled | **Tutor LLM**: mid-size open-weight instruct model (~14–32B parameters), fine-tuned with LoRA | vLLM on GPU pool, streaming |
+| Socratic AI tutor ("Skooly") in StudyMate/ExamPrep | Bands 2–4, guardian-enabled | **Tutor LLM**: mid-size open-weight instruct model (~14–32B parameters), fine-tuned with LoRA | vLLM on GPU pool, streaming |
 | Hints and short explanations | All bands (read-aloud for band 1) | **Fast LLM**: small instruct model (~4–8B) | vLLM, high-concurrency |
 | Code feedback in TechKids labs | 10+ | **Code LLM**: open-weight code model (~7–32B) | vLLM |
 | Essay / writing feedback (English, WAEC essay prep) | 12+ | Tutor LLM with a rubric prompt | vLLM |
 | Content drafting (items, distractors, variants, translation drafts) | **Authors only**, always human-reviewed | Largest Tutor LLM variant, **batch mode** | Scheduled batch on off-peak GPUs |
 | Safety moderation of input and output | System | **Safety classifier** model + rules + custom fine-tuned classifier | GPU (small) or CPU |
 | Parent report narrative summaries | Guardians | Fast LLM | **Nightly batch** |
+| EdNet lesson plan / scheme-of-work / worksheet drafts | Educators | Tutor LLM + RAG over curriculum and resource library | vLLM, streaming |
+| EdNet report-card comment drafts | Educators | Fast LLM | vLLM (batch for whole class) |
+| EdNet appraisal evidence summary (no scoring) | Appraisers | Tutor LLM | vLLM |
 | Curriculum retrieval (RAG) | System | **Embedding** + **reranker** models (multilingual) | GPU (small) |
 | Pronunciation practice, read-aloud input (Q-Lang, band 1) | Consent-gated | **Speech-to-text** model; small models on-device | GPU / on-device |
 | Read-aloud voices | All | **Text-to-speech**: native-speaker recordings first; self-trained TTS voices | CPU/GPU |
@@ -708,7 +782,7 @@ Models are chosen for **(1) a licence that allows commercial use, (2) quality in
 | Embeddings | BGE-M3 (multilingual, 1024-dim) | MIT |
 | Reranker | bge-reranker-v2-m3 | Apache 2.0 |
 | Speech-to-text | Whisper large-v3 / turbo (faster-whisper on server, whisper.cpp on device), fine-tuned on licensed Yoruba/Igbo/Hausa/Pidgin speech | MIT (+ data licences) |
-| Text-to-speech | Native-speaker recordings; Piper / VITS-family voices trained on IQBoom's own consented voice data | MIT (engine); own voices |
+| Text-to-speech | Native-speaker recordings; Piper / VITS-family voices trained on IQSkool's own consented voice data | MIT (engine); own voices |
 | Machine translation drafts | MADLAD-400 (covers Yoruba, Igbo, Hausa, Swahili, French) or the Tutor LLM | Apache 2.0 |
 | OCR / vision | PaddleOCR; Qwen2.5-VL 7B | Apache 2.0 |
 | Image generation | FLUX.1 [schnell] | Apache 2.0 |
@@ -762,7 +836,7 @@ flowchart LR
 | **Embeddings / reranker** | Text Embeddings Inference (TEI) or vLLM embedding mode | Batch indexing of approved content; online query embedding |
 | **Speech** | faster-whisper server; Piper/VITS TTS server | Audio is processed in memory and not stored unless consented |
 | **Vector store** | PostgreSQL + pgvector (separate instance) | See DATABASE.md §10 |
-| **Model registry** | MLflow + S3 (`iqb-models`) | Versioned weights, model cards, eval results, approvals |
+| **Model registry** | MLflow + S3 (`iqs-models`) | Versioned weights, model cards, eval results, approvals |
 | **Orchestration** | Kubernetes GPU node pools, Karpenter, **KEDA** autoscaling on queue depth / pending requests | Scale-to-zero for batch-only models (content drafting, image generation) |
 | **Observability** | OpenTelemetry + DCGM GPU metrics | Tokens/s, time-to-first-token, GPU utilisation, cost per feature |
 
@@ -783,7 +857,7 @@ flowchart LR
 
 - **Fine-tuning:** LoRA / QLoRA adapters on the base models for (a) Socratic tutoring style per age band, (b) Nigerian, Ghanaian and Kenyan curriculum vocabulary and examples, (c) Nigerian English and Pidgin understanding, (d) WAEC/JAMB-style marking rubrics. Preference tuning (DPO) uses teacher-rated responses.
 - **Training data policy:** training uses author-created, licensed and synthetic data reviewed by teachers. **Learner conversations are not used for training** unless a separate, explicit guardian consent exists *and* the data is de-identified and reviewed. Default: not used.
-- **Training infrastructure:** a separate GPU pool (or rented GPU capacity in a dedicated, isolated account under IQBoom's control), with no production data access by default.
+- **Training infrastructure:** a separate GPU pool (or rented GPU capacity in a dedicated, isolated account under IQSkool's control), with no production data access by default.
 - **Evaluation gate (every model, adapter or prompt change):**
   - Subject correctness sets per curriculum and band (maths, English, science, coding).
   - Safety red-team set (child-specific risks, jailbreaks, personal-information extraction).
@@ -855,7 +929,7 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 - **Compute:**
   - Phase 1: **AWS ECS Fargate** (core API, workers). Simple and cheap to run for a small team. No AI features yet.
   - Phase 2+: **EKS (Kubernetes)**, needed for the **self-hosted AI GPU node pools** (`gpu-small`, `gpu-large`, `gpu-batch`, managed by Karpenter with the NVIDIA GPU operator), realtime game servers, code runners (bare-metal nodes for Firecracker) and autoscaling contests.
-  - **AI isolation:** GPU nodes sit in a dedicated private subnet with **no internet egress**; model weights are pulled only from the private `iqb-models` bucket via a VPC endpoint. An egress firewall also blocks third-party AI API domains from every other workload.
+  - **AI isolation:** GPU nodes sit in a dedicated private subnet with **no internet egress**; model weights are pulled only from the private `iqs-models` bucket via a VPC endpoint. An egress firewall also blocks third-party AI API domains from every other workload.
   - **On-premises option:** because AI is self-hosted, the whole stack (including GPUs) can run in a Nigerian colocation facility for tenants that require local processing.
 - **Data:** RDS PostgreSQL Multi-AZ, ElastiCache Redis, ClickHouse Cloud, NATS on EKS (or Synadia Cloud), S3 + R2.
 - **IaC:** Terraform (modules per environment), GitOps (Argo CD on EKS).
@@ -882,9 +956,9 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 - **AppSec:** SAST (Semgrep), dependency scanning (Dependabot / OSV), container scanning (Trivy), DAST on staging, signed images (cosign), SBOMs.
 - **Runtime:** WAF, rate limiting per IP / account / learner, Turnstile on signups, anomaly detection on logins.
 - **Sandbox security:** code runner VMs have no network, ephemeral filesystems, seccomp, cgroups limits, and are separated from core VPC subnets.
-- **Content isolation:** user-generated HTML/JS is served only from a separate registrable domain (`iqboomusercontent.com`).
+- **Content isolation:** user-generated HTML/JS is served only from a separate registrable domain (`iqskoolusercontent.com`).
 - **Access:** least-privilege IAM, SSO + MFA for staff, just-in-time production access, all admin actions in the immutable audit log.
-- **Payments:** PCI scope minimised (hosted checkout / provider SDKs; card data never touches IQBoom servers), webhook signature verification, idempotent processing.
+- **Payments:** PCI scope minimised (hosted checkout / provider SDKs; card data never touches IQSkool servers), webhook signature verification, idempotent processing.
 - **Programme:** annual pen test, bug bounty (post-launch), incident response runbook, tabletop exercises.
 
 ---
@@ -965,9 +1039,9 @@ iq_1/
 |---|---|---|
 | **0 — Foundation** | Months 0–2 | Monorepo, CI/CD, infra (Fargate, RDS, Redis, Cloudflare). Rebuild the marketing site in Next.js (keep the current copy, fix pricing/age range, real stats). Identity (guardian + child PIN), households, consent, catalogue, price book, Paystack + Stripe checkout, entitlements. Design system v1 with 4 bands. |
 | **1 — Core learning (MVP)** | Months 2–5 | **StudyMate** (Maths + English, Primary 1 – JSS 3, NG curriculum first): diagnostic, roadmap, practice, BKT, SRS, parent weekly report via WhatsApp/email. **TechKids** Free + Pro: Blockly/Scratch, Pyodide Python, HTML/JS sandbox, Kanban projects, portfolio. Gamification v1. Android app (offline packs). |
-| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. EKS + GPU pools; self-hosted AI tutor (13+ beta) after passing the eval gate. Classroom/educator portal v1, school seat licensing. Flutterwave + mobile money. |
-| **3 — Compete and expand** | Months 8–12 | **Olympiad** (challenge ladder, contests, Glicko ratings, certificates, informatics judge on the Code Runner). **Q-Code Quest**, **Word-tile game**, **Q-Lang** (English phonics + Yoruba/Igbo/Hausa + French). TechKids Elite/Genius with server code runner. Ghana and Kenya curricula, UK KS2–KS3 packs for diaspora. |
-| **4 — Ecosystem** | Year 2 | EdNet (verified tutors, bookings, video), eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, extract the `mindgames` and `examprep` CBT modules into services if load warrants it. |
+| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. EKS + GPU pools; self-hosted AI tutor (13+ beta) after passing the eval gate. Classroom/educator portal v1, school seat licensing. **EdNet v1**: Resources library, Growth & Productivity workspace (planner, AI lesson planner, report comments), Short Courses + Certification (first 6 courses incl. safeguarding and teaching coding). Flutterwave + mobile money. |
+| **3 — Compete and expand** | Months 8–12 | **Olympiad** (challenge ladder, contests, Glicko ratings, certificates, informatics judge on the Code Runner). **Q-Code Quest**, **Word-tile game**, **Q-Lang** (English phonics + Yoruba/Igbo/Hausa + French). TechKids Elite/Genius with server code runner. **EdNet v2**: Educator Appraisal (frameworks, observations, cycles), Ed-Connect communities, mentoring and job board, verifiable credentials. Ghana and Kenya curricula, UK KS2–KS3 packs for diaspora. |
+| **4 — Ecosystem** | Year 2 | EdNet Ed-Connect tutor marketplace (verified tutors, bookings, video, payouts), resource creator marketplace, CPD accreditation, eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, extract the `mindgames` and `examprep` CBT modules into services if load warrants it. |
 
 **Indicative team for phases 0–2:** 1 tech lead/architect, 1 ML engineer (model serving, fine-tuning, evals; from phase 2), 3 full-stack TS engineers, 1 mobile engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
 
@@ -985,11 +1059,13 @@ iq_1/
 | 006 | Client-side code execution (Blockly, Pyodide, sandboxed iframe) by default; gVisor/Firecracker runner for grading and advanced tracks | Proposed |
 | 007 | Server-authoritative game logic in a Colyseus realtime service; Glicko-2 ratings | Proposed |
 | 008 | Ship the word-tile game under original branding unless a Scrabble licence is obtained; open/curated dictionaries | Proposed |
-| 009 | **Self-hosted AI only**: open-weight models (commercially licensed) served with vLLM on IQBoom GPUs; no third-party AI APIs; access only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
+| 009 | **Self-hosted AI only**: open-weight models (commercially licensed) served with vLLM on IQSkool GPUs; no third-party AI APIs; access only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
 | 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; ECS Fargate first, EKS (with GPU pools) from phase 2 | Proposed |
 | 011 | xAPI-style learning events into ClickHouse as the single analytics source | Proposed |
 | 012 | Offline-first content packs and append-only response sync for mobile and PWA | Proposed |
 | 013 | Model licence register: only commercially licensed open weights in production; non-commercial models (e.g. CC-BY-NC) for research only | Proposed |
 | 014 | Database and API standards as defined in DATABASE.md and API.md (schema-per-module, RLS, UUIDv7, REST + OpenAPI 3.1, problem+json) | Proposed |
+| 015 | EdNet as the sixth core module, for adult educators only; appraisal data owned by the school tenant; CPD records and credentials owned by the educator; AI never scores educators | Proposed |
+| 016 | Product renamed from IQBoom to IQSkool across domains, identifiers and documents | Accepted |
 
 Each ADR will be expanded in `docs/adr/NNN-title.md` (context → decision → consequences) as it's accepted.

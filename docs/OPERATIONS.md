@@ -1,7 +1,7 @@
-# IQBoom SmartKids — SaaS Operations Stages and Complete Pipeline Guide
+# IQSkool SmartKids — SaaS Operations Stages and Complete Pipeline Guide
 
 > Companion to [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (requirements OR-01 to OR-07) and [ARCHITECTURE.md](./ARCHITECTURE.md).
-> **Purpose:** how IQBoom SmartKids is taken from idea to a running, growing, safe SaaS business, and how every kind of work flows through a defined pipeline.
+> **Purpose:** how IQSkool SmartKids is taken from idea to a running, growing, safe SaaS business, and how every kind of work flows through a defined pipeline.
 > **Version:** 1.0 · **Date:** 2026-11-17
 
 ---
@@ -12,7 +12,7 @@
 2. [The SaaS lifecycle: 11 stages](#2-the-saas-lifecycle-11-stages)
 3. [Operational functions (the "Ops" disciplines)](#3-operational-functions)
 4. [Complete pipeline guide](#4-complete-pipeline-guide)
-   - P1 Product · P2 Code CI/CD · P3 Mobile release · P4 Database migration · P5 Content · P6 AI model (MLOps) · P7 Data and analytics · P8 Customer lifecycle (B2C) · P9 School sales (B2B) · P10 Order-to-cash · P11 Support · P12 Incident · P13 Safeguarding · P14 Olympiad and events
+   - P1 Product · P2 Code CI/CD · P3 Mobile release · P4 Database migration · P5 Content · P6 AI model (MLOps) · P7 Data and analytics · P8 Customer lifecycle (B2C) · P9 School sales (B2B) · P10 Order-to-cash · P11 Support · P12 Incident · P13 Safeguarding · P14 Olympiad and events · P15 EdNet course and certification · P16 EdNet appraisal cycle · P17 EdNet tutor and educator verification
 5. [Environments, branching and release calendar](#5-environments-branching-and-release-calendar)
 6. [Runbooks and checklists](#6-runbooks-and-checklists)
 7. [Operating cadence](#7-operating-cadence)
@@ -146,6 +146,7 @@ Three rules hold across all stages:
 | 10 | **Events Ops** | Fair, exciting competitions | Olympiad seasons, chess tournaments, integrity review, certificates, prizes | Per event | Participation, integrity cases resolved, NPS |
 | 11 | **School Ops** | Smooth B2B delivery | Rosters, seat licences, invoices, school SSO, data-sharing agreements | Start of each term | Time-to-first-assignment, roster errors |
 | 12 | **FinOps** | Spend wisely | Cloud and GPU cost tracking, reserved capacity, cost per learner, budgets and alerts | Weekly cost review | Infra cost per active learner, GPU utilisation ≥ 60% |
+| 13 | **Educator Programmes Ops** (EdNet) | Grow and certify educators | CPD course catalogue and cohorts, facilitators, certification exams and credential issuing/revocation, accreditation with teacher bodies, appraisal framework templates and school appraisal support, Ed-Connect community management, tutor verification | Weekly cohort review; termly appraisal support window | Course completion rate, certificates issued, appraisal cycles completed, educator NPS, verification turnaround |
 
 **Compliance** (DPO) runs across all functions: DPIAs for new features, records of processing, data subject requests, breach response and regulator contact.
 
@@ -449,6 +450,58 @@ All Trust & Safety staff are background-checked and trained; their access to cas
 | Results | T+7 days | Publish results; certificates; ratings update; school reports |
 | Retro | T+14 days | Participation, incidents, integrity stats, NPS → next season |
 
+### P15 — EdNet course and certification pipeline
+
+| Step | Detail | Gate |
+|---|---|---|
+| 1. Needs analysis | From appraisal development goals, school requests, educator surveys, accreditation requirements | Course brief approved by Educator Programmes lead |
+| 2. Design | Learning outcomes, units, practicum task, assessment blueprint, CPD hours | Instructional design review |
+| 3. Build | Content via the content pipeline (P5); videos with captions; offline version | Content QA + licence check |
+| 4. Accreditation (optional) | Submit to teacher-registration / CPD body where applicable | Only claim points once granted |
+| 5. Pilot | Cohort of 20–50 educators; collect feedback and completion data | Completion ≥ 60%, satisfaction ≥ 4/5 |
+| 6. Launch | Publish to catalogue; school assignment enabled | Product + Educator Programmes sign-off |
+| 7. Certification | Exam item bank built and calibrated; pass marks set; proctoring rules | Psychometric review |
+| 8. Issue | Credential signed and published with verification code; CPD log updated | Automatic on passing criteria |
+| 9. Maintain | Annual content review; expiry reminders 60 days before; renewal path; revocation process for misconduct or fraud | Revocation needs two approvers and a recorded reason |
+
+### P16 — EdNet appraisal cycle pipeline (per school)
+
+```mermaid
+flowchart LR
+  SET[Set up: framework, appraisers,<br/>calendar, DPA signed] --> KO[Kick-off: briefing for staff]
+  KO --> SELF[Self-review + goals]
+  SELF --> OBS[Lesson observations<br/>+ evidence + surveys]
+  OBS --> MGR[Appraiser review]
+  MGR --> MOD[Moderation / calibration meeting]
+  MOD --> SIGN[Sign-off + educator acknowledgement]
+  SIGN --> APP{Appeal?}
+  APP -- yes --> REV[Independent review] --> SIGN
+  APP -- no --> DEV[Development plan → CPD courses P15]
+  DEV --> NEXT[Mid-cycle check-in]
+```
+
+| Rule | Detail |
+|---|---|
+| Fairness | Learner outcomes and surveys are context only; no automated ratings; AI only summarises submitted evidence |
+| Transparency | Educators see the framework, all evidence and all comments on their record |
+| Support | Customer Success runs a setup session per school and a support window during each cycle |
+| Data | Appraisal records are school-owned employee data; retention per the school's HR policy |
+
+### P17 — EdNet tutor and educator verification pipeline
+
+| Step | Detail | SLA |
+|---|---|---|
+| 1. Application | Profile, subjects, levels, references | — |
+| 2. Identity check | Government ID + liveness check | ≤ 2 business days |
+| 3. Credential check | Teaching registration or qualification verification | ≤ 5 business days |
+| 4. Background check | Where lawfully available in the country; renewed every 2 years | Per provider |
+| 5. Safeguarding course + certificate | Mandatory (P15) | — |
+| 6. Trial session review | One reviewed session (recorded with consent) | ≤ 5 business days |
+| 7. Listing | Tutor listed in Ed-Connect marketplace | — |
+| 8. Ongoing monitoring | Reviews, complaints, safeguarding signals (P13); re-verification on expiry | Continuous |
+
+Any safeguarding concern **immediately suspends** a listing pending the P13 process.
+
 ---
 
 ## 5. Environments, branching and release calendar
@@ -552,6 +605,7 @@ All Trust & Safety staff are background-checked and trained; their access to cas
 | **Executive** | Client, board | MRR, paying households, school seats, churn, LTV/CAC, learning-impact KPI |
 | **Product & growth** | Product | Funnel (P8), activation, retention cohorts, feature adoption by module and band |
 | **Learning impact** | Curriculum, schools | Mastery gains, mock score improvement, item quality |
+| **EdNet** | Educator Programmes, schools | Active educators, course completions, certificates issued, appraisal cycle progress, resources assigned, hours saved, tutor verification queue |
 | **Reliability** | SRE | SLOs, error budgets, latency by country/network/device, deploys, incidents |
 | **AI** | MLOps | Requests by feature, TTFT, helpfulness, safety flags, GPU utilisation, cost per AI-active learner |
 | **Revenue ops** | Finance | Payment success by provider and method, dunning recovery, refunds, reconciliation breaks |

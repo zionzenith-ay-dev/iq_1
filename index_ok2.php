@@ -17,7 +17,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IQBoom Ed-Tech | Empowering Young Minds</title>
+  <title>IQSkool Ed-Tech | Empowering Young Minds</title>
   <meta name="description" content="Empower your child with cutting-edge skills in coding, academics, cognitive training & innovation competitions. Join 5,000+ happy students." />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
@@ -459,7 +459,7 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-content" data-aos="fade-right">
-          <span class="badge bg-primary mb-3 px-3 py-2"><i class="fas fa-heart me-1"></i> About IQBoom</span>
+          <span class="badge bg-primary mb-3 px-3 py-2"><i class="fas fa-heart me-1"></i> About IQSkool</span>
           <h2>Two Platforms, Perfected First — Then a Whole Universe</h2>
           <div class="about-highlights">
             <div class="about-highlight">
@@ -859,7 +859,7 @@
             <span class="addon-ribbon">Coming Soon</span>
             <div class="a-ic"><i class="fas fa-chalkboard-teacher"></i></div>
             <h5>EdNet</h5>
-            <p>Real eTutors, mentors, counsellors &amp; ed-specialists — a booking away.</p>
+            <p>The educator platform — appraisal, short courses, certification, resources, Ed-Connect (tutors, mentors &amp; ed-specialists) and growth &amp; productivity tools.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-4">
@@ -1075,7 +1075,7 @@
             </div>
             <div class="accordion" id="faqAccordion">
               <div class="accordion-item">
-                <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">What ages is IQBoom designed for?</button></h2>
+                <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">What ages is IQSkool designed for?</button></h2>
                 <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Our core programs serve students from age 8 through 18, with content adapted by grade band across both StudyMate and TechKids.</div></div>
               </div>
               <div class="accordion-item">
@@ -1233,7 +1233,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     // Shared course data — mirrors the `courses` table used across the site
-    const IQBOOM_COURSES = {
+    const IQSKOOL_COURSES = {
       free: [
         {name:'All Free Tools', price:0}, {name:'Guest Mode', price:0},
         {name:'Practice Only', price:0}, {name:'Test Your Skill', price:0}
@@ -1386,12 +1386,12 @@
       const snStart = document.getElementById('snStart');
 
       function populateSnCourses(mode) {
-        if (!mode || !IQBOOM_COURSES[mode]) {
+        if (!mode || !IQSKOOL_COURSES[mode]) {
           snCourse.innerHTML = '<option value="">Select mode first</option>';
           return;
         }
         snCourse.innerHTML = '<option value="">Select a course</option>' +
-          IQBOOM_COURSES[mode].map(c => `<option value="${c.name}">${c.name}${c.price ? ' — $' + c.price : ''}</option>`).join('');
+          IQSKOOL_COURSES[mode].map(c => `<option value="${c.name}">${c.name}${c.price ? ' — $' + c.price : ''}</option>`).join('');
       }
       if (snMode) {
         snMode.addEventListener('change', () => populateSnCourses(snMode.value));
@@ -1412,7 +1412,7 @@
       // ---- Course List Modal (tier tabs) ----
       const modalList = document.getElementById('modalCourseList');
       function renderModalTier(tier) {
-        modalList.innerHTML = IQBOOM_COURSES[tier].map(c =>
+        modalList.innerHTML = IQSKOOL_COURSES[tier].map(c =>
           `<div class="catalog-row ${tier}"><span class="cname">${c.name}</span><span class="cprice">$${c.price}</span></div>`
         ).join('');
       }

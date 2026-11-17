@@ -1,4 +1,4 @@
-# IQBoom SmartKids — SaaS API Architecture
+# IQSkool SmartKids — SaaS API Architecture
 
 > Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) and [DATABASE.md](./DATABASE.md). This document defines the API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and API lifecycle.
 
@@ -58,15 +58,15 @@ flowchart TB
 
 | Surface | Base path / host | Consumers | Auth | Format |
 |---|---|---|---|---|
-| **App API** | `https://api.iqboom.com/v1` | Web PWA, mobile app | Bearer access token (user or learner) | REST/JSON, OpenAPI 3.1 |
-| **Admin API** | `https://api.iqboom.com/admin/v1` | Back-office, Authoring Studio, Game Master console | Staff SSO + MFA token, IP allowlist / Zero Trust | REST/JSON |
-| **Partner API** | `https://api.iqboom.com/partner/v1` | Schools, LMS, SIS, resellers (phase 3) | OAuth2 client credentials, scoped per org | REST/JSON, OneRoster, LTI 1.3 |
-| **Realtime** | `wss://rt.iqboom.com/ws` | Chess, word game, Q-Maths duels, live contests | Short-lived room ticket | WebSocket (JSON / MessagePack) |
-| **Server-Sent Events** | `https://api.iqboom.com/v1/stream` | Notifications, live dashboards, AI token streaming | Bearer token | SSE |
-| **Inbound webhooks** | `https://api.iqboom.com/webhooks/{provider}` | Payment and messaging providers | Provider signature | Provider JSON |
+| **App API** | `https://api.iqskool.com/v1` | Web PWA, mobile app | Bearer access token (user or learner) | REST/JSON, OpenAPI 3.1 |
+| **Admin API** | `https://api.iqskool.com/admin/v1` | Back-office, Authoring Studio, Game Master console | Staff SSO + MFA token, IP allowlist / Zero Trust | REST/JSON |
+| **Partner API** | `https://api.iqskool.com/partner/v1` | Schools, LMS, SIS, resellers (phase 3) | OAuth2 client credentials, scoped per org | REST/JSON, OneRoster, LTI 1.3 |
+| **Realtime** | `wss://rt.iqskool.com/ws` | Chess, word game, Q-Maths duels, live contests | Short-lived room ticket | WebSocket (JSON / MessagePack) |
+| **Server-Sent Events** | `https://api.iqskool.com/v1/stream` | Notifications, live dashboards, AI token streaming | Bearer token | SSE |
+| **Inbound webhooks** | `https://api.iqskool.com/webhooks/{provider}` | Payment and messaging providers | Provider signature | Provider JSON |
 | **Outbound webhooks** | Customer URLs | Schools / partners | HMAC-SHA256 signature | JSON events |
 | **Internal AI API** | `http://ai-gateway.ai.svc/internal/ai/v1` | core-api, workers only | mTLS + service identity | REST/JSON + SSE |
-| **Event bus** | NATS subjects `iqb.<module>.<event>` | Internal modules and workers | NATS accounts / NKeys | JSON (versioned schemas) |
+| **Event bus** | NATS subjects `iqs.<module>.<event>` | Internal modules and workers | NATS accounts / NKeys | JSON (versioned schemas) |
 
 **Gateway implementation:** in phases 0–2 the gateway layer is a set of Fastify hooks / NestJS guards and interceptors at the front of `core-api` (one deployable, fewer moving parts). When the Partner API launches (phase 3), a dedicated gateway (Kong OSS or Envoy) takes over API keys, partner quotas and analytics. The pipeline below is the same in both cases.
 
@@ -121,8 +121,8 @@ Every App, Admin and Partner request goes through these stages in order:
 
 ```json
 {
-  "iss": "https://api.iqboom.com",
-  "aud": "iqb-app",
+  "iss": "https://api.iqskool.com",
+  "aud": "iqs-app",
   "sub": "lrn_01JCZ8Q4R7Y6T2N9V3KD5H1MXA",
   "typ": "learner",
   "org": ["org_01JCZ8M0F1Q2W3E4R5T6Y7U8IO"],
@@ -211,7 +211,7 @@ All errors use **RFC 9457 `application/problem+json`** with a stable machine-rea
 
 ```json
 {
-  "type": "https://docs.iqboom.com/errors/billing.entitlement_required",
+  "type": "https://docs.iqskool.com/errors/billing.entitlement_required",
   "title": "This feature needs a higher plan",
   "status": 402,
   "code": "billing.entitlement_required",
@@ -253,13 +253,15 @@ Headers on every response: `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-
 | Matchmaking tickets (per min) | 10 | 10 | 10 | 10 | 10 |
 | Partner API (req/min per client) | — | — | — | — | 600 |
 
+**EdNet (educator plans):** EdNet Free: 5 AI drafts/day, 3 resource downloads/day; EdNet Pro: 100 AI drafts/day, unlimited resources; School EdNet licence: 100 AI drafts per educator/day plus a class-batch allowance for report comments.
+
 The numbers are starting points and are stored as entitlement limits (`billing.entitlements.limits`), so they change without a deploy. AI quotas map directly to self-hosted GPU capacity (ARCHITECTURE.md §11).
 
 ---
 
 ## 8. Endpoint catalogue
 
-Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin · **TU** tutor · **P** public (no auth) · **ST** staff.
+Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin · **TU** tutor · **E** educator · **AP** appraiser · **P** public (no auth) · **ST** staff.
 
 ### 8.1 Identity and session
 
@@ -404,7 +406,88 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 | GET | `/v1/mindgames/qlang/decks?language=yo` | Word / phrase decks | L |
 | POST | `/v1/mindgames/qlang/pronunciation` | Pronunciation check (self-hosted speech model, consent-gated) | L |
 
-### 8.10 Classroom (educators and schools)
+### 8.10 EdNet (educators)
+
+Adult educators only. Roles: **E** educator (individual or school member) · **AP** appraiser / school leader · **S** school admin · **TU** listed tutor · **G** guardian (marketplace bookings).
+
+**Profile and Ed-Connect**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET / PUT | `/v1/ednet/me/profile` | Educator profile, subjects, levels, visibility | E |
+| POST | `/v1/ednet/me/verifications` | Start ID / teaching-registration / background verification | E |
+| GET | `/v1/ednet/educators?subject=&region=&credential=` | Search verified educators (network) | E, S |
+| GET / POST | `/v1/ednet/communities` · `…/{id}/posts` | Communities of practice and posts (moderated) | E |
+| POST | `/v1/ednet/mentorships` · `PATCH …/{id}` | Request / accept / end mentoring | E |
+| GET / POST | `/v1/ednet/events` · `…/{id}/registrations` | Webinars and events | E |
+| GET / POST | `/v1/ednet/jobs` · `…/{id}/applications` | School job board and applications | S (post), E (apply) |
+
+**Appraisal**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET / POST | `/v1/ednet/orgs/{orgId}/appraisal-frameworks` | Framework templates and school frameworks | AP, S |
+| GET / POST | `/v1/ednet/orgs/{orgId}/appraisal-cycles` | Create and open cycles | AP, S |
+| GET | `/v1/ednet/appraisals?cycleId=&educatorId=` | Appraisals visible to the caller | E (own), AP |
+| PATCH | `/v1/ednet/appraisals/{id}` | Self-review, manager ratings, comments (`If-Match`) | E, AP |
+| POST | `/v1/ednet/appraisals/{id}/observations` | Record lesson observation (offline-sync capable) | AP |
+| POST | `/v1/ednet/appraisals/{id}/evidence` | Attach evidence | E, AP |
+| POST | `/v1/ednet/appraisals/{id}/evidence-summary` | Self-hosted AI summary of submitted evidence (no scoring) | AP |
+| POST | `/v1/ednet/appraisals/{id}/sign-off` | Sign off (appraiser, then educator acknowledgement) | AP, E |
+| POST | `/v1/ednet/appraisals/{id}/appeals` | Appeal a signed-off appraisal | E |
+| GET / POST | `/v1/ednet/me/development-goals` | Development plan goals linked to courses | E, AP |
+
+**Short courses and certification**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/ednet/courses?category=&format=` | CPD course catalogue | P, E |
+| POST | `/v1/ednet/courses/{id}/enrollments` | Enrol (self, or assigned by school) | E, S |
+| GET | `/v1/ednet/courses/{id}/units/{unitId}` | Course unit content | E |
+| POST | `/v1/ednet/courses/{id}/practicum-submissions` | Submit practicum task (lesson plan, micro-lesson video) | E |
+| GET / POST | `/v1/ednet/me/cpd-log` | CPD transcript; add external CPD with evidence | E |
+| POST | `/v1/ednet/certifications/{code}/exam-sessions` | Start certification exam (CBT engine, proctoring rules) | E |
+| GET | `/v1/ednet/me/credentials` | My credentials (Open Badges / VC) | E |
+| GET | `/v1/public/credentials/{verificationCode}` | Public credential verification (status, issuer, expiry) | P |
+| POST | `/admin/v1/ednet/credentials/{id}/revoke` | Revoke credential with reason | ST |
+
+**Resources**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/ednet/resources?framework=&class=&subject=&term=&week=&kind=` | Browse and search the library | E |
+| GET | `/v1/ednet/resources/{id}` | Resource detail and download | E |
+| POST | `/v1/ednet/resources` | Contribute a resource (goes to review) | E |
+| POST | `/v1/ednet/resources/{id}/ratings` | Rate and review | E |
+| POST | `/v1/ednet/resources/{id}/assign` | Assign to a class (creates Classroom assignment) | E (teacher of class) |
+| GET / POST | `/v1/ednet/me/collections` | Personal and shared collections | E |
+
+**Growth and productivity workspace**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET / POST | `/v1/ednet/me/lesson-plans` · `PATCH …/{id}` | Lesson plans | E |
+| POST | `/v1/ednet/ai/lesson-plan-drafts` | Self-hosted AI lesson plan / scheme-of-work draft (SSE stream) | E |
+| POST | `/v1/ednet/ai/worksheet-drafts` | Worksheet / quiz draft from the item bank | E |
+| POST | `/v1/ednet/classes/{classId}/report-comments/drafts` | Draft report-card comments for a class (async batch) | E (teacher of class) |
+| PATCH | `/v1/ednet/report-comments/{id}` | Edit and approve a comment | E |
+| POST | `/v1/ednet/marking-assist` | Rubric-based marking suggestions; teacher confirms | E |
+| GET / PUT | `/v1/ednet/me/planner` | Planner, timetable, deadlines | E |
+| GET | `/v1/ednet/me/growth` | Growth dashboard: CPD hours, credentials, goals, class trends, time saved | E |
+
+**Ed-Connect tutor marketplace (phase 4)**
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| PUT | `/v1/ednet/me/tutor-listing` | Create / update listing (needs valid safeguarding credential + background check) | E |
+| GET | `/v1/ednet/tutors?subject=&level=&language=` | Find tutors | G |
+| POST | `/v1/ednet/bookings` | Book a session (Idempotency-Key; recording consent required for minors) | G |
+| PATCH | `/v1/ednet/bookings/{id}` | Confirm, reschedule, cancel | G, TU |
+| POST | `/v1/ednet/bookings/{id}/ticket` | Join video session | G, L, TU |
+| POST | `/v1/ednet/bookings/{id}/reviews` | Review after session | G |
+| GET | `/v1/ednet/me/payouts` | Tutor payouts | TU |
+
+### 8.11 Classroom (educators and schools)
 
 | Method | Path | Purpose | Roles |
 |---|---|---|---|
@@ -416,7 +499,7 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 | GET | `/v1/classes/{id}/analytics` | Cohort analytics | T, S |
 | GET | `/v1/orgs/{orgId}/seats` | Seat usage | S |
 
-### 8.11 Parent experience and notifications
+### 8.12 Parent experience and notifications
 
 | Method | Path | Purpose | Roles |
 |---|---|---|---|
@@ -425,7 +508,7 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 | GET / PUT | `/v1/me/notification-preferences` | Channels (WhatsApp, SMS, email, push), quiet hours | G, T |
 | GET | `/v1/notifications` · `PATCH …/{id}` | In-app inbox, mark read | any |
 
-### 8.12 Safety
+### 8.13 Safety
 
 | Method | Path | Purpose | Roles |
 |---|---|---|---|
@@ -433,17 +516,17 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 | POST | `/v1/safety/blocks` | Block a user | L, G |
 | GET | `/admin/v1/safety/cases` · `PATCH …/{id}` | Safeguarding case management | ST (DSL role) |
 
-### 8.13 Admin API (staff only, summary)
+### 8.14 Admin API (staff only, summary)
 
 `/admin/v1/content/*` (publish workflow) · `/admin/v1/catalog/*` (products, prices) · `/admin/v1/olympiad/*` (contest setup, integrity review) · `/admin/v1/mindgames/tournaments/*` · `/admin/v1/billing/refunds` · `/admin/v1/support/*` (impersonation is **read-only** and audited) · `/admin/v1/ai/*` (model deployments, prompt versions, eval results, safety review queue).
 
-### 8.14 Partner API (phase 3, summary)
+### 8.15 Partner API (phase 3, summary)
 
 | Path | Purpose | Scope |
 |---|---|---|
 | `GET/POST /partner/v1/oneroster/*` | OneRoster 1.2 rosters (orgs, classes, users, enrollments) | `roster:read`, `roster:write` |
 | `GET /partner/v1/results` | Assignment and mock results for the partner's classes | `results:read` |
-| `POST /partner/v1/lti/launch` | LTI 1.3 launch into IQBoom activities | LTI |
+| `POST /partner/v1/lti/launch` | LTI 1.3 launch into IQSkool activities | LTI |
 | `POST /partner/v1/webhook-endpoints` | Register outbound webhook endpoints | `webhooks:manage` |
 
 ---
@@ -453,7 +536,7 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 ### 9.1 Connection
 
 1. Client calls `POST /v1/mindgames/games/{id}/ticket` (or `/olympiad/contests/{id}/enter`) → `{ ticket, url }`.
-2. Client opens `wss://rt.iqboom.com/ws?ticket=…` within 60 s.
+2. Client opens `wss://rt.iqskool.com/ws?ticket=…` within 60 s.
 3. Server validates the ticket, joins the room, sends the full state snapshot.
 4. On disconnect the client reconnects with `resume` + last `seq`; the server replays missed messages (or sends a fresh snapshot).
 
@@ -490,7 +573,7 @@ Rules: the server validates every move with the shared engine package; clients n
 
 ## 10. Internal self-hosted AI API
 
-The AI platform runs **entirely inside IQBoom's own infrastructure** (see ARCHITECTURE.md §11). No learner data or prompt is ever sent to a third-party AI API. The AI gateway is reachable **only from inside the VPC** (mTLS); clients never call it directly. Instead they call feature endpoints on the App API, which apply authorisation, consent and quota checks first.
+The AI platform runs **entirely inside IQSkool's own infrastructure** (see ARCHITECTURE.md §11). No learner data or prompt is ever sent to a third-party AI API. The AI gateway is reachable **only from inside the VPC** (mTLS); clients never call it directly. Instead they call feature endpoints on the App API, which apply authorisation, consent and quota checks first.
 
 ### 10.1 Public feature endpoints (App API → AI gateway)
 
@@ -556,8 +639,8 @@ Processing is idempotent. A payment is only trusted after a **server-to-server v
 
 ### 11.2 Outbound (to schools and partners)
 
-- Events: `assignment.completed`, `mock.completed`, `contest.result.published`, `roster.sync.completed`, `subscription.updated`.
-- Headers: `IQB-Event-Id`, `IQB-Event-Type`, `IQB-Timestamp`, `IQB-Signature: v1=<hex HMAC-SHA256(secret, timestamp + "." + body)>`.
+- Events: `assignment.completed`, `mock.completed`, `contest.result.published`, `roster.sync.completed`, `subscription.updated`, `ednet.appraisal.signed_off`, `ednet.credential.issued`, `ednet.course.completed` (school-assigned CPD).
+- Headers: `IQS-Event-Id`, `IQS-Event-Type`, `IQS-Timestamp`, `IQS-Signature: v1=<hex HMAC-SHA256(secret, timestamp + "." + body)>`.
 - Delivery: at-least-once, exponential backoff for 72 h, auto-disable after repeated failures, replay from the partner dashboard.
 - Payloads contain **pseudonymous learner IDs** unless the partner is the learner's school with consent to receive names.
 
@@ -565,7 +648,7 @@ Processing is idempotent. A payment is only trusted after a **server-to-server v
 
 ## 12. Event contracts
 
-Internal domain events (NATS subject `iqb.<module>.<event>`), versioned JSON schemas in `packages/schemas/events`:
+Internal domain events (NATS subject `iqs.<module>.<event>`), versioned JSON schemas in `packages/schemas/events`:
 
 ```json
 {

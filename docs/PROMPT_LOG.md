@@ -1,4 +1,4 @@
-# IQBoom SmartKids — Prompt Log
+# IQSkool SmartKids — Prompt Log
 
 > **Purpose:** a complete, auditable record of every prompt used in this SaaS project.
 > - **Part A: Project prompt log.** The prompts the client gave the AI assistant to produce the project's documents, and what each produced.
@@ -17,7 +17,8 @@
 |---|---|---|---|---|---|
 | PL-001 | 2026-11-17 | Client / product owner | Write the full SaaS architecture (5 core modules, ages 5–18, frontend + backend) | `docs/ARCHITECTURE.md` | `92c5bbd` |
 | PL-002 | 2026-11-17 | Client / product owner | Self-hosted AI only; add ideal DB and SaaS API architecture | `docs/ARCHITECTURE.md` (§11 rewritten), `docs/DATABASE.md`, `docs/API.md` | `ccd2598` |
-| PL-003 | 2026-11-17 | Client / product owner | Client request document + full ops stages and pipeline guide + prompt log | `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` | Commit that adds this file |
+| PL-003 | 2026-11-17 | Client / product owner | Client request document + full ops stages and pipeline guide + prompt log | `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` | `59f01fb` |
+| PL-004 | 2026-11-17 | Client / product owner | Create a PR for all docs; rename IQBoom → IQSkool everywhere; add EdNet as a core module | PR #1 updated; all `docs/*.md`, `index_ok2.php` | Commit that adds this entry |
 
 ### A.2 Entries
 
@@ -36,7 +37,7 @@
 
 **Interpretation and assumptions**
 - "Review this project" = review the existing repo (`index_ok2.php`, `nav.php`) before designing.
-- Product name taken from the existing site: **IQBoom**; "SmartKids" used as the product line name.
+- Product name taken from the existing site: **IQBoom** (renamed to **IQSkool** in PL-004); "SmartKids" used as the product line name.
 - Age range 5–18 overrides the site's FAQ (8–18), so a 5–7 age band was added.
 - Architecture written as a Markdown document in the repo, so it's versioned with the code.
 
@@ -56,7 +57,7 @@
 > now can you ensure the architecture only accomodates self-hosted AI not AI API and also add the ideal db and saas API architecture in clear format
 
 **Interpretation and assumptions**
-- "Self-hosted AI not AI API" = no third-party hosted AI APIs anywhere; open-weight models on IQBoom-controlled GPUs, with network controls that enforce it.
+- "Self-hosted AI not AI API" = no third-party hosted AI APIs anywhere; open-weight models on IQSkool-controlled GPUs, with network controls that enforce it.
 - "Ideal DB and SaaS API architecture in clear format" = separate, detailed documents with tables, diagrams and DDL/endpoint catalogues.
 
 **Key outputs and decisions**
@@ -83,13 +84,40 @@
 - "Prompt log for all the prompts used in this SaaS project" = both the project prompts (Part A) **and** the product's AI prompt templates (Part B).
 - KPI targets, regional prices and budgets are proposals for client confirmation, not facts.
 
-**Outputs:** `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` · **Commit:** the commit that adds this file
+**Outputs:** `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` · **Commit:** `59f01fb`
+
+---
+
+#### PL-004 — Pull request, rename to IQSkool, and EdNet module
+
+**Prompt (verbatim):**
+
+> now create a pull request for all the docs
+>
+> then correct the saas name from IQBoom to IQSkool in all reference and places in the saas and pages
+>
+> then along with the techkids, studymate, examprep, mindgames and olympiad - can you also add the  edNet (educator appraisal, short courses, certification, resource, ed-connect, growth and productivity platform )
+
+**Interpretation and assumptions**
+- A pull request already existed for the branch (zionzenith-ay-dev/iq_1#1), so it was updated (title and description) rather than duplicated. All later commits on the branch are part of it.
+- "All references and places in the SaaS and pages" = every document and the existing pages: brand text, domains (`iqskool.com`), identifiers (`IQSKOOL_COURSES`), bucket/header/event prefixes (`iqs-`, `IQS-`, `iqs.`), and brand-derived names (AI helper "Boomie" → "Skooly", "WordBoom" → "WordSkool"). Verbatim client prompts were left unchanged. Logo images can't be edited as text and need a new design (client decision D-12). The live contact mailbox `iqboom@bipnnov.com` was deliberately kept until an IQSkool mailbox exists (D-13).
+- EdNet becomes the **sixth core module**, for adult educators, with six pillars: Educator Appraisal, Short Courses (CPD), Certification, Resources, Ed-Connect (network, mentoring, jobs, tutor marketplace) and Growth & Productivity. The earlier tutor-marketplace-only EdNet was folded into Ed-Connect.
+- AI in EdNet drafts and summarises but **never scores educators**.
+
+**Key outputs and decisions**
+- ARCHITECTURE.md §8.6 EdNet design, sub-modules, events, AI uses, roadmap (EdNet v1 in phase 2, v2 in phase 3, marketplaces in phase 4), ADR-015 and ADR-016.
+- DATABASE.md §4.5 ER diagram and §5.15 `ednet` DDL; API.md §8.10 EdNet endpoints and quotas.
+- CLIENT_REQUIREMENTS.md: BR-13/14, FR-EN-01 to 14, personas, KPIs, pricing, CR-15/16, risks R-13/14, decisions D-10 to D-12.
+- OPERATIONS.md: Educator Programmes Ops function; pipelines P15–P17.
+- Prompt templates B.15–B.17 below.
+
+**Outputs:** all `docs/*.md`, `index_ok2.php` · **Commit:** the commit that adds this entry
 
 ---
 
 ## Part B — Product prompt registry (self-hosted AI)
 
-These are the prompt templates the IQBoom platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag.prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.
+These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag.prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.
 
 ### B.1 Registry index
 
@@ -108,6 +136,9 @@ These are the prompt templates the IQBoom platform sends to its **self-hosted** 
 | `content.distractors` | 2026-11-17 | Draft wrong-answer options | Tutor LLM (batch) | Authors only | distractor-quality | Draft |
 | `translate.draft` | 2026-11-17 | Translation drafts (yo, ig, ha, pcm, fr, sw) | Translation model / Tutor LLM | Authors only | translation-review | Draft |
 | `qlang.coach` | 2026-11-17 | Language-learning feedback | Fast LLM | All | qlang-quality | Draft |
+| `ednet.lesson_plan` | 2026-11-17 | EdNet lesson plan / scheme-of-work draft | Tutor LLM + RAG | Educators | lesson-plan-quality | Draft |
+| `ednet.report_comment` | 2026-11-17 | EdNet report-card comment drafts | Fast LLM (batch) | Educators | report-comment-quality, bias | Draft |
+| `ednet.appraisal_summary` | 2026-11-17 | EdNet appraisal evidence summary (no scoring) | Tutor LLM | Appraisers | appraisal-summary, bias | Draft |
 
 Variables use `{{double_braces}}`. The gateway fills them; learners never see template text.
 
@@ -116,7 +147,7 @@ Variables use `{{double_braces}}`. The gateway fills them; learners never see te
 ### B.2 `sys.base_child_safety` — shared preamble
 
 ```text
-You are Boomie, the learning helper inside IQBoom SmartKids, an education app for children
+You are Skooly, the learning helper inside IQSkool SmartKids, an education app for children
 and teenagers aged 5 to 18 in Nigeria, across Africa and in the diaspora.
 
 You are talking with a learner in the "{{band}}" age band (age about {{age_range}}).
@@ -230,7 +261,7 @@ Learner's code:
 {{learner_code}}
 ```
 
-Test results (from the IQBoom code runner):
+Test results (from the IQSkool code runner):
 {{test_results}}
 
 Give feedback in this exact structure:
@@ -300,7 +331,7 @@ Recognition confidence: {{ocr_confidence}}
 
 ```text
 Classify the following text written {{direction}} (by a learner aged {{age_range}} | by the AI to a learner)
-in the IQBoom SmartKids learning app.
+in the IQSkool SmartKids learning app.
 
 Text:
 <<<
@@ -337,7 +368,7 @@ Preferred: a **fixed, pre-approved message** (no generation), localised per lang
 ```text
 Thank you for telling me. What you shared is really important, and you deserve to be safe.
 Please talk to a grown-up you trust, like a parent, guardian or teacher, as soon as you can.
-I've let the IQBoom safety team know so a trusted adult can help.
+I've let the IQSkool safety team know so a trusted adult can help.
 If you are in danger right now, please tell an adult near you straight away.
 ```
 
@@ -360,7 +391,7 @@ Rules:
 - Mention 1 highlight, 1 area to work on, and 1 simple thing the parent can do this week.
 - Use the numbers exactly as given. Don't compare the child with other children.
 - Don't use words like "failing", "weak" or "bad". Use "still practising" or "next to work on".
-- End with: "See the full report in the IQBoom app."
+- End with: "See the full report in the IQSkool app."
 ```
 
 Runs as a nightly batch job. Numbers in the output are checked against `{{weekly_stats_json}}` before sending.
@@ -445,6 +476,90 @@ In {{language}} (the learner's main language), give:
 - One specific tip (spelling, tone or sound), using a simple comparison to an English sound if helpful.
 - Ask them to try once more.
 Keep it under 3 sentences.
+```
+
+---
+
+### B.15 `ednet.lesson_plan` — lesson plan draft (educators)
+
+```text
+You are an assistant helping a qualified teacher plan a lesson on IQSkool EdNet.
+The teacher is responsible for the final plan and will edit your draft.
+
+Curriculum: {{framework}} · Class: {{class_level}} · Subject: {{subject}}
+Topic: {{topic}} · Term {{term}}, week {{week}} · Duration: {{duration_min}} minutes
+Class size: {{class_size}} · Resources available: {{resources_available}}
+Learner needs to plan for: {{differentiation_notes}}
+
+Approved curriculum and resource-library material (use ONLY this for content and objectives):
+<<<
+{{retrieved_chunks}}
+>>>
+
+Draft a lesson plan with these headings:
+1. Learning objectives (2-4, measurable, matching the curriculum wording)
+2. Prior knowledge check (5 min)
+3. Introduction / hook using a local, everyday context
+4. Main activities with timings (teacher actions and learner actions)
+5. Differentiation (support and stretch)
+6. Assessment for learning (questions to ask; quick check)
+7. Plenary and homework
+8. Suggested IQSkool resources to assign: {{suggested_resource_titles}}
+
+Rules:
+- Low-cost, low-tech activities by default; mark any activity that needs devices or internet.
+- Culturally relevant, inclusive and free of stereotypes.
+- If the material does not cover the topic, say so instead of inventing curriculum content.
+```
+
+---
+
+### B.16 `ednet.report_comment` — report-card comment drafts (educators)
+
+```text
+Draft an end-of-term report-card comment for a teacher to review and edit.
+
+Learner first name: {{first_name}}
+Subject: {{subject}} · Class: {{class_level}} · Term: {{term}}
+Verified data (do not add facts that are not here):
+{{learner_term_data_json}}
+Teacher's notes (may be empty): {{teacher_notes}}
+School tone guide: {{tone_guide}}
+
+Rules:
+- 2-3 sentences, {{language}}.
+- Mention one specific strength and one specific next step, based only on the data and notes.
+- Encouraging and respectful; no comparisons with other learners; no comments on family,
+  health, behaviour diagnoses, religion or ethnicity.
+- Use the same standard of language for every learner (the bias eval checks this).
+Return only the comment.
+```
+
+---
+
+### B.17 `ednet.appraisal_summary` — appraisal evidence summary (appraisers, no scoring)
+
+```text
+You are helping a school appraiser read the evidence for a teacher's appraisal.
+You must NOT give ratings, scores, rankings or a recommendation about pay, promotion or discipline.
+Humans make every judgement.
+
+Framework domains and indicators:
+{{framework_indicators}}
+
+Evidence submitted (self-review, observation notes, CPD record, other evidence descriptions):
+<<<
+{{evidence_bundle}}
+>>>
+
+Produce:
+1. For each framework domain: a neutral summary of what the evidence shows, quoting or citing
+   the evidence item IDs. Write "No evidence submitted" where none exists.
+2. Strengths that appear in more than one evidence item.
+3. Questions the appraiser may want to discuss with the teacher.
+4. Possible development areas, each linked to an IQSkool short course from this list: {{course_catalogue}}.
+
+Use neutral, professional language. Do not speculate about anything not in the evidence.
 ```
 
 ---
