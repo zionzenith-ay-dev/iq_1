@@ -4,7 +4,11 @@
 >
 > **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Scrabble-style word game, Q-Code Quest, Q-Maths Quest, Q-Lang)
 >
-> **Status:** v1.0 proposal · Owner: Engineering · Last updated: 2026-11-17
+> **AI policy:** all AI runs on **self-hosted open-weight models** on IQBoom's own GPUs. No third-party AI APIs are used (§11).
+>
+> **Companion documents:** [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture)
+>
+> **Status:** v1.1 proposal · Owner: Engineering · Last updated: 2026-11-17
 
 ---
 
@@ -25,7 +29,7 @@
    - 8.5 [MindGames](#85-mindgames--brain-training-and-competitive-play)
 9. [Shared platform services](#9-shared-platform-services)
 10. [Data architecture](#10-data-architecture)
-11. [AI and personalisation](#11-ai-and-personalisation)
+11. [Self-hosted AI and personalisation](#11-self-hosted-ai-and-personalisation)
 12. [Child safety, privacy and compliance](#12-child-safety-privacy-and-compliance)
 13. [Africa-first engineering](#13-africa-first-engineering-connectivity-devices-payments)
 14. [Infrastructure and deployment](#14-infrastructure-and-deployment)
@@ -105,7 +109,7 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 
 ## 3. Architectural principles
 
-1. **Modular monolith first, services where the physics require it.** One deployable core API with strictly bounded modules. Separate services only for workloads with a different runtime profile: real-time games, code execution, AI inference gateway, analytics ingestion.
+1. **Modular monolith first, services where the physics require it.** One deployable core API with strictly bounded modules. Separate services only for workloads with a different runtime profile: real-time games, code execution, self-hosted AI platform (GPU inference), analytics ingestion.
 2. **Child safety by design.** Every feature has default-deny social features, verifiable parental consent and minimal data. A child is never addressable by an adult stranger.
 3. **Africa-first performance.** Built for 3G, intermittent connectivity, 2–3 GB RAM Android devices, high data costs and shared family devices. Offline is a feature, not an error state.
 4. **One learner, many modules.** Shared identity, profile, skill graph, XP/rewards and progress events. Modules plug into the platform; they don't own the learner.
@@ -114,7 +118,8 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 7. **Server-authoritative competition.** Anything ranked or rewarded (Olympiad, rated chess, Scrabble, leaderboards) is validated on the server.
 8. **Payments-provider agnostic.** Entitlements are decoupled from Paystack, Flutterwave and Stripe.
 9. **Type-safe end to end.** TypeScript across web, mobile and API, with contracts generated from OpenAPI/JSON Schema.
-10. **Observability and cost awareness.** Every request is traced, and every AI token is metered per tenant.
+10. **Observability and cost awareness.** Every request is traced, and every AI token and GPU-second is metered per tenant.
+11. **Self-hosted AI only.** All models run on IQBoom-controlled infrastructure. No learner data is sent to any third-party AI API.
 
 ---
 
@@ -130,7 +135,7 @@ flowchart LR
     GM[Game Master / Content Team]
   end
 
-  IQ[[IQBoom SmartKids Platform]]
+  IQ[[IQBoom SmartKids Platform<br/>incl. self-hosted AI on own GPUs]]
 
   L -->|learn, play, compete| IQ
   G -->|consent, pay, monitor| IQ
@@ -140,7 +145,6 @@ flowchart LR
 
   IQ --> PAY[Paystack / Flutterwave / Stripe]
   IQ --> MSG[WhatsApp Business / Termii SMS / Email / FCM Push]
-  IQ --> LLM[Claude API - AI tutor and content assist]
   IQ --> VID[Video CDN - adaptive low-bitrate]
   IQ --> IDP[Google / Apple sign-in for adults]
   IQ --> SIS[School SIS / Google Classroom / CSV rosters]
@@ -165,7 +169,7 @@ flowchart TB
     CORE[Core API - NestJS Modular Monolith<br/>Identity, Tenancy, Profiles, Catalog, Billing,<br/>StudyMate, TechKids, ExamPrep, Olympiad, Gamification,<br/>Progress, Notifications, Safeguarding]
     RT[Realtime Game Server<br/>Colyseus/Socket.IO - Chess, Scrabble, live contests]
     RUN[Code Runner Service<br/>gVisor/Firecracker sandboxes]
-    AIG[AI Gateway<br/>prompt registry, guardrails, metering]
+    AIG[Self-hosted AI Platform<br/>AI gateway + vLLM GPU pool<br/>LLMs, embeddings, safety, speech, OCR]
     WRK[Workers - BullMQ<br/>grading, reports, media, emails]
     ING[Event Ingestion<br/>learning events → analytics]
   end
@@ -177,7 +181,8 @@ flowchart TB
     CH[(ClickHouse<br/>learning analytics)]
     S3[(Object Storage S3/R2<br/>media, submissions, offline packs)]
     SRCH[(Meilisearch<br/>catalog/content search)]
-    VEC[(pgvector<br/>curriculum RAG)]
+    VEC[(PostgreSQL + pgvector<br/>curriculum RAG)]
+    REG[(Model registry<br/>open-weight model weights)]
   end
 
   WEB & MOB & ADM --> EDGE --> BFF
@@ -190,6 +195,7 @@ flowchart TB
   RT --> BUS
   BUS --> WRK & ING
   ING --> CH
+  AIG --> REG
   WRK --> PG & S3
 ```
 
@@ -201,7 +207,7 @@ flowchart TB
 | Core API | **NestJS** (Node 22) modular monolith, Prisma/Drizzle, Zod | One deployable; bounded modules can be extracted later |
 | Realtime game server | **Colyseus** (Node) rooms, with state in Redis | Stateful long-lived sockets that scale separately |
 | Code runner | Go supervisor plus **gVisor/Firecracker** micro-VMs | Untrusted code must be isolated from the core |
-| AI gateway | Node/TS service in front of the Claude API | Central guardrails, PII scrubbing, caching, cost metering |
+| Self-hosted AI platform | AI gateway (Node/TS) + **vLLM** and model servers on a Kubernetes GPU pool; open-weight models only | GPU workloads, strict isolation (no internet egress), central guardrails and metering |
 | Workers | BullMQ on Redis | Async grading, reports, media transcoding, notifications |
 | Analytics ingestion | Vector/HTTP collector → ClickHouse | High-volume append-only writes, away from OLTP |
 
@@ -331,29 +337,21 @@ module/
   infrastructure/ # repositories (Prisma/Drizzle), provider adapters, outbox
 ```
 
-### 7.3 API design
+### 7.3 SaaS API architecture
 
-- **External API:** REST + JSON, versioned (`/v1`), OpenAPI 3.1 generated from Zod schemas. Cursor pagination, `Idempotency-Key` on POSTs that create payments or submissions, RFC 9457 problem+json errors.
-- **Realtime:** WebSocket (Colyseus rooms) for games and live contests; Server-Sent Events for notifications and live dashboards.
-- **Partner/school API (phase 3):** OAuth2 client-credentials, OneRoster-compatible roster import/export, LTI 1.3 for LMS embedding.
-- **Webhooks out:** signed (HMAC) events for schools and partners.
-- **Webhooks in:** Paystack, Flutterwave and Stripe, verified by signature, stored raw first, then processed idempotently.
+The full API design is in **[API.md](./API.md)**: API surfaces, request pipeline, authentication and tokens, the authorization model, conventions, error catalogue, rate limits per plan, the complete endpoint catalogue per module, the realtime protocol, the internal self-hosted AI API, webhooks, event contracts and API lifecycle.
 
-Example resource map:
+| Surface | Base path | Consumers | Auth |
+|---|---|---|---|
+| App API | `api.iqboom.com/v1` | Web PWA, mobile | Short-lived JWT + rotating refresh token |
+| Admin API | `api.iqboom.com/admin/v1` | Staff tools | Staff SSO + MFA |
+| Partner API (phase 3) | `api.iqboom.com/partner/v1` | Schools, LMS, SIS | OAuth2 client credentials; OneRoster, LTI 1.3 |
+| Realtime | `rt.iqboom.com/ws` | Games, live contests | Single-use room ticket |
+| SSE | `api.iqboom.com/v1/stream` | Notifications, AI streaming | JWT |
+| Webhooks in / out | `/webhooks/{provider}` / partner URLs | Payment providers / partners | Provider signatures / HMAC |
+| Internal AI API | `ai-gateway` (VPC only) | core-api, workers | mTLS |
 
-```
-POST   /v1/auth/guardian/signup            POST /v1/auth/otp/verify
-POST   /v1/households/{id}/learners        POST /v1/auth/learner/pin-login
-GET    /v1/learners/{id}/home              # aggregated feed across modules
-GET    /v1/studymate/roadmaps/{learnerId}  POST /v1/studymate/sessions/{id}/answers
-GET    /v1/techkids/courses?tier=pro       POST /v1/techkids/labs/{id}/runs
-POST   /v1/techkids/projects/{id}/submit   GET  /v1/techkids/portfolio/{learnerId}
-POST   /v1/examprep/mocks                  POST /v1/examprep/cbt/{sessionId}/responses
-GET    /v1/olympiad/contests?region=NG     POST /v1/olympiad/contests/{id}/register
-GET    /v1/mindgames/chess/puzzles/daily   POST /v1/mindgames/matchmaking/tickets
-POST   /v1/billing/checkout-sessions       POST /v1/webhooks/paystack
-GET    /v1/parents/{id}/reports/weekly     GET  /v1/classes/{id}/analytics
-```
+Key rules: REST + OpenAPI 3.1 generated from Zod, `/v1` path versioning, cursor pagination, `Idempotency-Key` on payment and submission POSTs, RFC 9457 problem+json errors, and four authorization checks per request (role, relationship, entitlement, consent).
 
 ### 7.4 Domain events (examples)
 
@@ -413,7 +411,7 @@ erDiagram
 - **Lessons:** short video (≤5 min, low-bitrate), read-aloud text, worked examples, interactive **labs** (simulations, manipulatives, virtual science labs).
 - **Practice:** adaptive item selection, hints ladder, step-by-step solutions, **spaced repetition** review queue.
 - **AI study buddy:** a Socratic tutor that guides and doesn't hand out answers (§11), grounded in curriculum content.
-- **Homework helper (13+):** photo of a problem → guided steps (OCR + AI); for under-13s it's only available when parent-enabled.
+- **Homework helper (13+):** photo of a problem → guided steps (self-hosted OCR + vision model + Tutor LLM); for under-13s it's only available when parent-enabled.
 - **Growth tracking:** weekly growth % (as on the current site), mastery heatmap, time on task.
 - **Parent view:** weekly report via app, email or WhatsApp; **educator view:** assign roadmaps and units.
 
@@ -452,7 +450,7 @@ Each course has a minimum age band, so for example Forex & FinTech and Web3 are 
 - **Kanban projects:** each course has milestone projects (for example "Weather App ✓"), a board (To Do / Doing / Review / Done), and tutor and peer review.
 - **Portfolio builder:** a public, **guardian-approved** portfolio page (`iqboom.me/{handle}`) with no surname, school or location for minors by default.
 - **Cert prep toolkit:** practice exams for vendor certifications (MOS, entry-level cloud, IT fundamentals), mapped to official objectives.
-- **Auto-grading:** unit tests per exercise; rubric-based AI-assisted feedback for projects, which a human must confirm for certificates.
+- **Auto-grading:** unit tests per exercise; rubric-based feedback from the self-hosted Code LLM for projects, which a human must confirm for certificates.
 - **Hardware track (Robotics):** virtual robot simulator (WebGL / three.js), with optional physical kits (micro:bit / Arduino) via WebSerial.
 
 **Code execution strategy**
@@ -476,7 +474,7 @@ Grading is **always** re-run server-side for anything that awards certificates, 
 - **CBT simulator:** reproduces the exam UI conventions (timer, question navigator, flag for review, calculator rules) so the real test isn't new. JAMB-style four-subject sessions with time limits.
 - **Mocks:** full-length timed mocks and topic quizzes; **predicted score** with a confidence band.
 - **Gap analysis:** each wrong answer maps to a StudyMate skill, and one click adds remediation to the roadmap.
-- **Explanations:** written and video solutions; AI explanation on demand (13+).
+- **Explanations:** written and video solutions; self-hosted AI explanation on demand (13+).
 - **School mode:** teachers schedule mocks for a class, with lockdown-lite (full-screen, tab-switch logging) and class-level analytics.
 
 **Technical notes**
@@ -550,7 +548,7 @@ flowchart LR
   - **English literacy:** phonics (ages 5–7), spelling bee, vocabulary, grammar, reading comprehension with read-aloud.
   - **Nigerian and African languages:** Yoruba, Igbo, Hausa, plus Swahili and others later. Vocabulary, tones and diacritics, proverbs, stories. This is a strong heritage-language offer for **diaspora** families.
   - **Foreign languages:** French (essential for West African neighbours), later Arabic, Spanish, Chinese.
-- Speech: text-to-speech with native-speaker recordings first (synthetic TTS quality for Yoruba, Igbo and Hausa varies, so native audio is the baseline). Pronunciation practice through on-device or server ASR, offered as an **optional, consent-gated** feature, with audio not retained by default.
+- Speech: text-to-speech with native-speaker recordings first (synthetic TTS quality for Yoruba, Igbo and Hausa varies, so native audio is the baseline). Pronunciation practice through self-hosted speech-to-text (on-device or on IQBoom GPUs), offered as an **optional, consent-gated** feature, with audio not retained by default.
 - Spaced-repetition word decks; links to the eBook Hub stories.
 
 #### 8.5.6 Social safety in MindGames
@@ -620,7 +618,7 @@ One **Learner Profile** across all modules: display name, DOB/band, curriculum p
 
 - **Headless CMS** (Payload CMS, self-hosted on Postgres) for marketing pages, catalogue, lessons, items, levels and translations.
 - Authoring workflow: `draft → peer review → subject-expert review → localisation → published`. Every published version is immutable; learners keep the version they started on.
-- **Item authoring:** QTI-style schema, a KaTeX math editor, image/audio upload, and **AI-assisted drafting** (generate distractors and variants), which always needs a human approver.
+- **Item authoring:** QTI-style schema, a KaTeX math editor, image/audio upload, and **AI-assisted drafting** with the self-hosted LLM in batch mode (generate distractors and variants), which always needs a human approver.
 - Media pipeline: upload → virus scan → transcode (HLS ladder including 240p/360p) → CDN; captions with auto-draft and human fix.
 - Content packs: signed, versioned bundles for offline download.
 
@@ -645,47 +643,17 @@ Classes, join codes, roster import (CSV, Google Classroom, OneRoster), assignmen
 
 | Store | Use |
 |---|---|
-| **PostgreSQL 16** (managed, Multi-AZ) | System of record. One schema per module, RLS for tenancy, `pgvector` for RAG embeddings |
+| **PostgreSQL 16** (managed, Multi-AZ) | System of record. One schema per module, RLS for tenancy |
+| **PostgreSQL + pgvector** (separate instance) | Curriculum embeddings for the self-hosted AI (RAG), prompt registry, eval results |
 | **Redis 7** | Cache, sessions, rate limits, entitlements cache, **leaderboards (sorted sets)**, BullMQ queues, Colyseus presence |
 | **NATS JetStream** | Domain events, real-time fan-out |
 | **ClickHouse** | Learning analytics, product analytics, contest analysis; materialised views for dashboards |
 | **Object storage** (S3 / Cloudflare R2) | Media, submissions, PGNs, certificates, content packs, backups |
 | **Meilisearch** | Search |
 
-### 10.2 Key tables (illustrative)
+### 10.2 Schemas, tables and database design
 
-```sql
--- identity / tenancy
-users(id, email, phone, password_hash, mfa, created_at)
-organizations(id, type, name, country, currency, settings jsonb)
-memberships(user_id, org_id, role, status)
-learner_profiles(id, org_id, user_id NULL, display_name, dob_year_month, band, curriculum jsonb, prefs jsonb)
-guardian_links(guardian_user_id, learner_id, relationship, consent_id)
-
--- consent
-consents(id, guardian_user_id, learner_id, scope[], method, verified_at, revoked_at, policy_version)
-
--- billing
-products(id, kind, code, tier, min_band) ; prices(id, product_id, region, currency, amount_minor, interval)
-subscriptions(id, org_id, price_id, status, provider, provider_ref, current_period_end)
-entitlements(id, org_id, learner_id NULL, feature, limits jsonb, expires_at)
-
--- learning
-skills(id, code, subject, framework_maps jsonb, prereqs uuid[], band)
-mastery_states(learner_id, skill_id, p_mastery, attempts, next_review_at)
-items(id, type, body jsonb, answer jsonb, skill_ids uuid[], exam_tags[], irt jsonb, source, licence)
-attempts(id, learner_id, item_id, response jsonb, correct, duration_ms, context, created_at)  -- also streamed to ClickHouse
-
--- techkids
-courses(id, code, tier, min_age, modules jsonb) ; enrollments(learner_id, course_id, status, progress)
-lab_runs(id, learner_id, lab_id, lang, code_ref, result jsonb, graded_score)
-projects(id, learner_id, course_id, board jsonb, status) ; portfolio_items(id, learner_id, visibility, artifact_ref)
-
--- competition / games
-contests(id, kind, division, starts_at, ends_at, rules jsonb) ; contest_entries(contest_id, learner_id, score, rank)
-ratings(learner_id, game_or_subject, rating, rd, vol, updated_at)
-games(id, type, players jsonb, result, pgn_or_log_ref, rated, finished_at)
-```
+The full database design is in **[DATABASE.md](./DATABASE.md)**: store topology, conventions, schema map, ER diagrams, DDL for every module, row-level security, partitioning, Redis keyspace, ClickHouse model, vector store, migrations, HA and retention.
 
 ### 10.3 Learning record standard
 
@@ -699,44 +667,147 @@ All learning interactions are emitted as **xAPI-style statements** (`actor, verb
 
 ---
 
-## 11. AI and personalisation
+## 11. Self-hosted AI and personalisation
 
-### 11.1 AI use cases
+> **AI policy: self-hosted only.** Every AI capability (tutoring, hints, feedback, moderation, embeddings, speech, OCR, image generation) runs on **open-weight models served on IQBoom-controlled GPUs** inside IQBoom's own VPC or data centre. **No third-party AI API is used for any feature, and no learner data, prompt or content ever leaves IQBoom infrastructure for AI processing.** This is enforced technically: the GPU network has no internet egress, and the egress firewall blocks known AI API domains from every workload.
 
-| Use case | Audience | Model tier |
+**Why self-hosted:**
+- **Child data protection:** learner conversations never reach a third party, which makes NDPA, GDPR/UK Children's Code and COPPA compliance much simpler and gives a clear story for parents and schools.
+- **Data residency:** AI can run in the same region as the tenant's data, including a Nigerian data centre for schools or government contracts.
+- **Predictable cost at scale:** a fixed GPU cost instead of per-token fees; unit cost falls as usage grows.
+- **Control:** IQBoom can fine-tune for Nigerian curricula, Pidgin and African contexts, and pin model versions so behaviour doesn't change without notice.
+
+### 11.1 AI use cases and model classes
+
+| Use case | Audience | Model class (self-hosted) | Serving |
+|---|---|---|---|
+| Socratic AI tutor ("Boomie") in StudyMate/ExamPrep | Bands 2–4, guardian-enabled | **Tutor LLM**: mid-size open-weight instruct model (~14–32B parameters), fine-tuned with LoRA | vLLM on GPU pool, streaming |
+| Hints and short explanations | All bands (read-aloud for band 1) | **Fast LLM**: small instruct model (~4–8B) | vLLM, high-concurrency |
+| Code feedback in TechKids labs | 10+ | **Code LLM**: open-weight code model (~7–32B) | vLLM |
+| Essay / writing feedback (English, WAEC essay prep) | 12+ | Tutor LLM with a rubric prompt | vLLM |
+| Content drafting (items, distractors, variants, translation drafts) | **Authors only**, always human-reviewed | Largest Tutor LLM variant, **batch mode** | Scheduled batch on off-peak GPUs |
+| Safety moderation of input and output | System | **Safety classifier** model + rules + custom fine-tuned classifier | GPU (small) or CPU |
+| Parent report narrative summaries | Guardians | Fast LLM | **Nightly batch** |
+| Curriculum retrieval (RAG) | System | **Embedding** + **reranker** models (multilingual) | GPU (small) |
+| Pronunciation practice, read-aloud input (Q-Lang, band 1) | Consent-gated | **Speech-to-text** model; small models on-device | GPU / on-device |
+| Read-aloud voices | All | **Text-to-speech**: native-speaker recordings first; self-trained TTS voices | CPU/GPU |
+| Homework photo → problem | 13+ / guardian-enabled | **OCR** + small **vision-language** model | GPU |
+| Gen AI course (image generation lab) | TechKids 13+ | Open-weight **image model** with safety filter | GPU, queue-based |
+| Recommendations, mastery (BKT/DKT), IRT, anti-cheat | System | Classical ML (no LLM) | CPU |
+
+### 11.2 Model catalogue and licence register
+
+Models are chosen for **(1) a licence that allows commercial use, (2) quality in English and African languages, and (3) fitting on affordable GPUs**. Candidates as of this document (the ML lead re-evaluates each quarter, and every licence is checked by legal before production):
+
+| Role | Candidate open-weight models | Licence (verify before production) |
 |---|---|---|
-| Socratic AI tutor ("Boomie") in StudyMate/ExamPrep | Bands 2–4, guardian-enabled | Claude (`claude-sonnet-5-5`) |
-| Hints and short explanations | All bands (read-aloud for band 1) | `claude-haiku-5-5` |
-| Code feedback in TechKids labs | 10+ | `claude-sonnet-5-5` |
-| Essay / writing feedback (English, WAEC essay prep) | 12+ | `claude-sonnet-5-5` |
-| Content drafting (items, distractors, translations) | **Authors only**, human-reviewed | `claude-opus-5-5` |
-| Moderation / classification of user text | System | `claude-haiku-5-5` + rules |
-| Parent report narrative summaries | Guardians | `claude-haiku-5-5` |
+| Tutor LLM | Qwen3 14B / 32B; Mistral Small (24B) | Apache 2.0 |
+| Fast LLM | Qwen3 4B / 8B; Llama 3.1 8B Instruct | Apache 2.0; Llama Community Licence |
+| Code LLM | Qwen2.5-Coder 7B / 14B / 32B | Apache 2.0 |
+| Safety classifier | Llama Guard 3 (1B / 8B); plus an in-house fine-tuned classifier | Llama Community Licence; own |
+| Embeddings | BGE-M3 (multilingual, 1024-dim) | MIT |
+| Reranker | bge-reranker-v2-m3 | Apache 2.0 |
+| Speech-to-text | Whisper large-v3 / turbo (faster-whisper on server, whisper.cpp on device), fine-tuned on licensed Yoruba/Igbo/Hausa/Pidgin speech | MIT (+ data licences) |
+| Text-to-speech | Native-speaker recordings; Piper / VITS-family voices trained on IQBoom's own consented voice data | MIT (engine); own voices |
+| Machine translation drafts | MADLAD-400 (covers Yoruba, Igbo, Hausa, Swahili, French) or the Tutor LLM | Apache 2.0 |
+| OCR / vision | PaddleOCR; Qwen2.5-VL 7B | Apache 2.0 |
+| Image generation | FLUX.1 [schnell] | Apache 2.0 |
 
-### 11.2 AI Gateway
+**Excluded because of licence:** models released under **non-commercial** terms (for example Meta's MMS speech models and NLLB-200, which are CC-BY-NC) can't be used in the paid product, even though they cover African languages well. They may be used for internal research only.
+
+Every deployed model has a **model card** in the registry: source, licence, revision hash, fine-tune data, eval scores and approval date.
+
+### 11.3 AI platform architecture
 
 ```mermaid
 flowchart LR
-  M[Module request] --> G[AI Gateway]
-  G --> P[Prompt registry<br/>versioned, per band]
-  G --> S[Input guard<br/>PII scrub, safety classifier, jailbreak rules]
-  G --> R[RAG retrieval<br/>pgvector over approved curriculum]
-  G --> LLM[Claude API]
-  LLM --> O[Output guard<br/>age-appropriateness, answer-leak check, citation check]
-  O --> M
-  G --> MET[(Metering: tokens per tenant/learner/feature)]
-  G --> LOG[(Redacted transcripts for safety review)]
+  subgraph App["core-api / workers"]
+    F[Feature endpoint<br/>authz, consent, quota]
+  end
+
+  subgraph AIP["AI Platform (isolated VPC subnet, no internet egress)"]
+    G[AI Gateway<br/>prompt registry, routing, metering]
+    IG[Input guard<br/>PII scrub + safety classifier]
+    RAG[Retriever<br/>embeddings + pgvector + reranker]
+    OG[Output guard<br/>safety, age fit, answer-leak, grounding]
+    subgraph GPU["GPU inference pool (Kubernetes, autoscaled)"]
+      V1[vLLM: Tutor LLM]
+      V2[vLLM: Fast LLM]
+      V3[vLLM: Code LLM]
+      EMB[Embedding + reranker server]
+      SAFE[Safety classifier]
+      ASR[Speech-to-text]
+      TTS[Text-to-speech]
+      VIS[OCR / vision / image gen]
+    end
+    REG[(Model registry<br/>MLflow + S3 weights)]
+    VEC[(pgvector)]
+  end
+
+  F -- mTLS --> G --> IG --> RAG --> VEC
+  RAG --> G
+  G --> V1 & V2 & V3
+  V1 & V2 & V3 --> OG --> G --> F
+  IG --> SAFE
+  OG --> SAFE
+  RAG --> EMB
+  REG -. weights .-> GPU
+  G --> M[(ai.ai_usage<br/>metering)]
 ```
 
-- **Pedagogy rules:** tutor prompts guide; they don't give the final answer during practice or assessments. AI is **disabled during CBT mocks and Olympiad contests**.
-- **Grounding:** answers cite approved lesson content (RAG). If there's no relevant content, the tutor says it doesn't know and suggests a human (teacher/tutor).
-- **Privacy:** no names, schools or contact details are sent to the model; learner identity is a pseudonymous id. Use zero-retention API settings where available.
-- **Cost control:** per-plan quotas (Free: a few hints a day; Pro and up: higher), response caching for common hints, prompt caching for system prompts and curriculum context, Haiku-first routing.
-- **Evaluation:** offline eval sets per subject and band (correctness, safety, "didn't give away the answer"), regression-tested on every prompt or model change.
+| Component | Technology | Notes |
+|---|---|---|
+| **AI Gateway** | Node/TS service (`services/ai-platform/gateway`) | The only entry point. Prompt templates are versioned in the registry, routing chooses the model by feature and load, quotas, caching, metering, SSE streaming |
+| **LLM serving** | **vLLM** (OpenAI-compatible endpoint used **internally only**) | Continuous batching, paged attention, prefix caching for system prompts, AWQ/FP8 quantisation, LoRA adapters loaded per feature |
+| **Embeddings / reranker** | Text Embeddings Inference (TEI) or vLLM embedding mode | Batch indexing of approved content; online query embedding |
+| **Speech** | faster-whisper server; Piper/VITS TTS server | Audio is processed in memory and not stored unless consented |
+| **Vector store** | PostgreSQL + pgvector (separate instance) | See DATABASE.md §10 |
+| **Model registry** | MLflow + S3 (`iqb-models`) | Versioned weights, model cards, eval results, approvals |
+| **Orchestration** | Kubernetes GPU node pools, Karpenter, **KEDA** autoscaling on queue depth / pending requests | Scale-to-zero for batch-only models (content drafting, image generation) |
+| **Observability** | OpenTelemetry + DCGM GPU metrics | Tokens/s, time-to-first-token, GPU utilisation, cost per feature |
 
-### 11.3 Recommendations
+### 11.4 Request flow and guardrails
 
-A home-feed ranker across modules combines due SRS reviews, roadmap next steps, weak skills (with a matching Q-Maths quest), upcoming contests and the streak goal. It starts rule-based and moves to a learned ranker once there's enough data.
+1. **Feature endpoint** (App API) checks role, consent (`ai_tutor`, `voice_practice`), age band, entitlement and the daily quota. AI is **disabled during CBT mocks and Olympiad contests**.
+2. **Pseudonymisation:** the learner is referenced only by a pseudonymous ID; names, school and contact details are removed from the text.
+3. **Input guard:** the safety classifier checks for self-harm, abuse, sexual content, personal-information sharing and jailbreak attempts. Safeguarding-relevant signals (for example disclosure of harm) **escalate to the safeguarding queue** and the learner sees a safe, supportive response with trusted-adult guidance.
+4. **Retrieval:** approved curriculum chunks for the learner's framework, class and language.
+5. **Prompt rendering:** versioned, band-specific system prompt (tone, reading level, language), using prefix caching.
+6. **Generation** on the routed model.
+7. **Output guard:** safety check, reading-level check, **answer-leak check** (the tutor guides; it doesn't give the final answer in practice mode), grounding check against retrieved content.
+8. **Metering** to `ai.ai_usage`; redacted transcript kept 30 days for safety review, then deleted.
+
+**Pedagogy rules:** Socratic by default; if there's no relevant curriculum content the tutor says so and suggests asking a teacher; maths answers are checked by a symbolic solver (SymPy) before being shown, because LLMs make arithmetic mistakes.
+
+### 11.5 Fine-tuning and evaluation
+
+- **Fine-tuning:** LoRA / QLoRA adapters on the base models for (a) Socratic tutoring style per age band, (b) Nigerian, Ghanaian and Kenyan curriculum vocabulary and examples, (c) Nigerian English and Pidgin understanding, (d) WAEC/JAMB-style marking rubrics. Preference tuning (DPO) uses teacher-rated responses.
+- **Training data policy:** training uses author-created, licensed and synthetic data reviewed by teachers. **Learner conversations are not used for training** unless a separate, explicit guardian consent exists *and* the data is de-identified and reviewed. Default: not used.
+- **Training infrastructure:** a separate GPU pool (or rented GPU capacity in a dedicated, isolated account under IQBoom's control), with no production data access by default.
+- **Evaluation gate (every model, adapter or prompt change):**
+  - Subject correctness sets per curriculum and band (maths, English, science, coding).
+  - Safety red-team set (child-specific risks, jailbreaks, personal-information extraction).
+  - "Didn't give away the answer" and reading-level checks.
+  - African language quality sets (Yoruba, Igbo, Hausa, Pidgin, French), reviewed by native speakers.
+  - Latency and throughput on the target GPU.
+  - A change ships only if it matches or beats the current deployment; it then rolls out as a canary (5% → 50% → 100%).
+
+### 11.6 GPU capacity and cost model
+
+| Pool | GPU class | Runs | Phase 2 starting point |
+|---|---|---|---|
+| `gpu-small` | 24 GB (e.g. NVIDIA L4) | Fast LLM (4–8B, quantised), embeddings, reranker, safety classifier, speech-to-text | 2 nodes, autoscale 2–6 |
+| `gpu-large` | 48–80 GB (e.g. L40S / A100 / H100) | Tutor LLM and Code LLM (14–32B, AWQ/FP8) | 2 nodes, autoscale 2–8 |
+| `gpu-batch` | Spot / off-peak | Content drafting, nightly parent summaries, re-embedding, image generation | 0 → N (scale to zero) |
+
+- **Sizing method:** peak concurrent AI sessions ≈ DAU × AI-active share × peak-hour factor. Load-test each model on the target GPU to get sustainable concurrent streams per GPU, then add 30% headroom. The starting point above is validated with load tests before launch; it is not a promise.
+- **Cost control:** small-model-first routing (Fast LLM answers most hints; Tutor LLM only for multi-turn tutoring); pre-authored hints before any AI; response cache for repeated hint requests; prefix caching; per-plan quotas (API.md §7); nightly batch for non-interactive jobs; scale-down overnight in West Africa Time.
+- **Graceful degradation:** when GPUs are saturated, the gateway returns `503 ai.capacity_unavailable` and clients fall back to pre-authored hints and worked solutions. There is **no fallback to an external AI API**.
+- **On-device AI (later):** small speech-to-text and keyword models on the mobile app for offline phonics and pronunciation practice, reducing server GPU load and working without data.
+
+### 11.7 Recommendations and adaptive learning (classical ML)
+
+A home-feed ranker across modules combines due SRS reviews, roadmap next steps, weak skills (with a matching Q-Maths quest), upcoming contests and the streak goal. It starts rule-based and moves to a learned ranker once there's enough data. Mastery uses BKT, then DKT; item difficulty uses IRT. All of these train and run in-house on CPU, from ClickHouse data.
 
 ---
 
@@ -782,8 +853,10 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 - **Edge:** Cloudflare (DNS, CDN, WAF, bot management, R2 for public media, Turnstile captcha on adult forms).
 - **Primary region:** AWS **eu-west-2 (London)**, which has good subsea-cable latency to West Africa and a full service set. **DR / African presence:** AWS **af-south-1 (Cape Town)** for backups, warm standby and future data-residency needs. Reassess when a hyperscaler region opens in Nigeria, or for school/government contracts that require local hosting (local DCs such as Rack Centre or MDXi).
 - **Compute:**
-  - Phase 1: **AWS ECS Fargate** (core API, workers, AI gateway). Simple and cheap to run for a small team.
-  - Phase 2+: **EKS (Kubernetes)** once realtime game servers, code runners (needing nested virtualisation / bare-metal nodes for Firecracker) and autoscaling contests justify it.
+  - Phase 1: **AWS ECS Fargate** (core API, workers). Simple and cheap to run for a small team. No AI features yet.
+  - Phase 2+: **EKS (Kubernetes)**, needed for the **self-hosted AI GPU node pools** (`gpu-small`, `gpu-large`, `gpu-batch`, managed by Karpenter with the NVIDIA GPU operator), realtime game servers, code runners (bare-metal nodes for Firecracker) and autoscaling contests.
+  - **AI isolation:** GPU nodes sit in a dedicated private subnet with **no internet egress**; model weights are pulled only from the private `iqb-models` bucket via a VPC endpoint. An egress firewall also blocks third-party AI API domains from every other workload.
+  - **On-premises option:** because AI is self-hosted, the whole stack (including GPUs) can run in a Nigerian colocation facility for tenants that require local processing.
 - **Data:** RDS PostgreSQL Multi-AZ, ElastiCache Redis, ClickHouse Cloud, NATS on EKS (or Synadia Cloud), S3 + R2.
 - **IaC:** Terraform (modules per environment), GitOps (Argo CD on EKS).
 
@@ -798,7 +871,7 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 | Exam-season spikes (WAEC/JAMB windows) | Pre-scale on calendar; read replicas; CDN-cached item assets; queue-based grading |
 | Live Olympiad contests | Pre-warmed realtime rooms; Redis leaderboards; queued submissions with backpressure |
 | Code runner bursts | Warm VM pools; per-tier concurrency quotas; fallback to client-side execution |
-| AI cost/latency | Quotas, caching, Haiku-first routing, streaming responses |
+| Self-hosted AI load (homework hours, exam season) | GPU autoscaling on queue depth (KEDA), small-model-first routing, pre-authored hint fallback, response and prefix caching, nightly batch for non-interactive jobs |
 
 ---
 
@@ -848,7 +921,11 @@ iq_1/
 │  ├─ core-api/            # NestJS modular monolith (modules in §7.1)
 │  ├─ realtime/            # Colyseus game & contest server
 │  ├─ code-runner/         # Go supervisor + sandbox images
-│  ├─ ai-gateway/          # Prompt registry, guardrails, metering
+│  ├─ ai-platform/
+│  │  ├─ gateway/          # Prompt registry, routing, guardrails, metering
+│  │  ├─ serving/          # vLLM / TEI / speech server Helm values per model
+│  │  ├─ evals/            # Eval sets and harness (correctness, safety, languages)
+│  │  └─ finetune/         # LoRA/DPO training pipelines
 │  └─ workers/             # BullMQ processors
 ├─ packages/
 │  ├─ ui/                  # Design system (tokens, components, band themes)
@@ -864,6 +941,8 @@ iq_1/
 ├─ content/                # Seed curricula, skill graph, sample items (non-licensed)
 ├─ docs/
 │  ├─ ARCHITECTURE.md      # this document
+│  ├─ DATABASE.md          # database architecture
+│  ├─ API.md               # SaaS API architecture
 │  └─ adr/                 # Architecture Decision Records
 └─ legacy/                 # index_ok2.php, nav.php (until replaced)
 ```
@@ -883,11 +962,11 @@ iq_1/
 |---|---|---|
 | **0 — Foundation** | Months 0–2 | Monorepo, CI/CD, infra (Fargate, RDS, Redis, Cloudflare). Rebuild the marketing site in Next.js (keep the current copy, fix pricing/age range, real stats). Identity (guardian + child PIN), households, consent, catalogue, price book, Paystack + Stripe checkout, entitlements. Design system v1 with 4 bands. |
 | **1 — Core learning (MVP)** | Months 2–5 | **StudyMate** (Maths + English, Primary 1 – JSS 3, NG curriculum first): diagnostic, roadmap, practice, BKT, SRS, parent weekly report via WhatsApp/email. **TechKids** Free + Pro: Blockly/Scratch, Pyodide Python, HTML/JS sandbox, Kanban projects, portfolio. Gamification v1. Android app (offline packs). |
-| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. AI tutor (13+ beta). Classroom/educator portal v1, school seat licensing. Flutterwave + mobile money. |
+| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. EKS + GPU pools; self-hosted AI tutor (13+ beta) after passing the eval gate. Classroom/educator portal v1, school seat licensing. Flutterwave + mobile money. |
 | **3 — Compete and expand** | Months 8–12 | **Olympiad** (challenge ladder, contests, Glicko ratings, certificates, informatics judge on the Code Runner). **Q-Code Quest**, **Word-tile game**, **Q-Lang** (English phonics + Yoruba/Igbo/Hausa + French). TechKids Elite/Genius with server code runner. Ghana and Kenya curricula, UK KS2–KS3 packs for diaspora. |
 | **4 — Ecosystem** | Year 2 | EdNet (verified tutors, bookings, video), eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, extract the `mindgames` and `examprep` CBT modules into services if load warrants it. |
 
-**Indicative team for phases 0–2:** 1 tech lead/architect, 3 full-stack TS engineers, 1 mobile engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
+**Indicative team for phases 0–2:** 1 tech lead/architect, 1 ML engineer (model serving, fine-tuning, evals; from phase 2), 3 full-stack TS engineers, 1 mobile engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
 
 ---
 
@@ -903,9 +982,11 @@ iq_1/
 | 006 | Client-side code execution (Blockly, Pyodide, sandboxed iframe) by default; gVisor/Firecracker runner for grading and advanced tracks | Proposed |
 | 007 | Server-authoritative game logic in a Colyseus realtime service; Glicko-2 ratings | Proposed |
 | 008 | Ship the word-tile game under original branding unless a Scrabble licence is obtained; open/curated dictionaries | Proposed |
-| 009 | AI only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
-| 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; ECS Fargate first, EKS later | Proposed |
+| 009 | **Self-hosted AI only**: open-weight models (commercially licensed) served with vLLM on IQBoom GPUs; no third-party AI APIs; access only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
+| 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; ECS Fargate first, EKS (with GPU pools) from phase 2 | Proposed |
 | 011 | xAPI-style learning events into ClickHouse as the single analytics source | Proposed |
 | 012 | Offline-first content packs and append-only response sync for mobile and PWA | Proposed |
+| 013 | Model licence register: only commercially licensed open weights in production; non-commercial models (e.g. CC-BY-NC) for research only | Proposed |
+| 014 | Database and API standards as defined in DATABASE.md and API.md (schema-per-module, RLS, UUIDv7, REST + OpenAPI 3.1, problem+json) | Proposed |
 
 Each ADR will be expanded in `docs/adr/NNN-title.md` (context → decision → consequences) as it's accepted.

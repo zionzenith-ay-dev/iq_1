@@ -1,0 +1,670 @@
+# IQBoom SmartKids — SaaS API Architecture
+
+> Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) and [DATABASE.md](./DATABASE.md). This document defines the API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and API lifecycle.
+
+---
+
+## Contents
+
+1. [API surfaces](#1-api-surfaces)
+2. [Request pipeline](#2-request-pipeline)
+3. [Authentication and tokens](#3-authentication-and-tokens)
+4. [Authorization model](#4-authorization-model)
+5. [Conventions](#5-conventions)
+6. [Errors](#6-errors)
+7. [Rate limits and quotas](#7-rate-limits-and-quotas)
+8. [Endpoint catalogue](#8-endpoint-catalogue)
+9. [Realtime API (WebSocket and SSE)](#9-realtime-api)
+10. [Internal self-hosted AI API](#10-internal-self-hosted-ai-api)
+11. [Webhooks (inbound and outbound)](#11-webhooks)
+12. [Event contracts](#12-event-contracts)
+13. [API lifecycle, versioning and SDKs](#13-api-lifecycle-versioning-and-sdks)
+14. [Worked examples](#14-worked-examples)
+
+---
+
+## 1. API surfaces
+
+```mermaid
+flowchart TB
+  subgraph Clients
+    W[Web PWA]
+    M[Mobile app]
+    A[Admin / Authoring]
+    P[Partner systems<br/>schools, LMS, SIS]
+    PSP[Paystack / Flutterwave / Stripe]
+  end
+
+  CF[Cloudflare edge<br/>TLS, WAF, bot mgmt, DDoS, cache]
+  ALB[AWS ALB]
+  GW[API Gateway layer<br/>authn, rate limit, idempotency, tenancy context]
+
+  subgraph Backends
+    CORE[core-api /v1]
+    ADMIN[core-api /admin/v1<br/>staff only]
+    PART[core-api /partner/v1]
+    WH[core-api /webhooks/*]
+    RT[realtime /ws]
+    AI[ai-platform /internal/ai/v1<br/>VPC only, not exposed]
+  end
+
+  W & M --> CF --> ALB --> GW --> CORE
+  W & M -. WebSocket .-> CF -.-> RT
+  A --> CF --> ALB --> GW --> ADMIN
+  P --> CF --> ALB --> GW --> PART
+  PSP --> CF --> ALB --> WH
+  CORE --> AI
+```
+
+| Surface | Base path / host | Consumers | Auth | Format |
+|---|---|---|---|---|
+| **App API** | `https://api.iqboom.com/v1` | Web PWA, mobile app | Bearer access token (user or learner) | REST/JSON, OpenAPI 3.1 |
+| **Admin API** | `https://api.iqboom.com/admin/v1` | Back-office, Authoring Studio, Game Master console | Staff SSO + MFA token, IP allowlist / Zero Trust | REST/JSON |
+| **Partner API** | `https://api.iqboom.com/partner/v1` | Schools, LMS, SIS, resellers (phase 3) | OAuth2 client credentials, scoped per org | REST/JSON, OneRoster, LTI 1.3 |
+| **Realtime** | `wss://rt.iqboom.com/ws` | Chess, word game, Q-Maths duels, live contests | Short-lived room ticket | WebSocket (JSON / MessagePack) |
+| **Server-Sent Events** | `https://api.iqboom.com/v1/stream` | Notifications, live dashboards, AI token streaming | Bearer token | SSE |
+| **Inbound webhooks** | `https://api.iqboom.com/webhooks/{provider}` | Payment and messaging providers | Provider signature | Provider JSON |
+| **Outbound webhooks** | Customer URLs | Schools / partners | HMAC-SHA256 signature | JSON events |
+| **Internal AI API** | `http://ai-gateway.ai.svc/internal/ai/v1` | core-api, workers only | mTLS + service identity | REST/JSON + SSE |
+| **Event bus** | NATS subjects `iqb.<module>.<event>` | Internal modules and workers | NATS accounts / NKeys | JSON (versioned schemas) |
+
+**Gateway implementation:** in phases 0–2 the gateway layer is a set of Fastify hooks / NestJS guards and interceptors at the front of `core-api` (one deployable, fewer moving parts). When the Partner API launches (phase 3), a dedicated gateway (Kong OSS or Envoy) takes over API keys, partner quotas and analytics. The pipeline below is the same in both cases.
+
+---
+
+## 2. Request pipeline
+
+Every App, Admin and Partner request goes through these stages in order:
+
+| # | Stage | What it does |
+|---|---|---|
+| 1 | **Edge (Cloudflare)** | TLS 1.3, WAF rules (OWASP CRS), bot score, geo headers (`CF-IPCountry`), cache for public GETs (catalogue, marketing) |
+| 2 | **Request ID & tracing** | Assigns `X-Request-Id`; starts an OpenTelemetry span; propagates `traceparent` |
+| 3 | **Authentication** | Verifies JWT (signature, `exp`, `aud`, `iss`), or partner client token, or webhook signature |
+| 4 | **Tenancy context** | Resolves principal → allowed `org_ids` / `learner_ids`; sets them for the request and for Postgres `SET LOCAL` (RLS) |
+| 5 | **Rate limiting** | Per IP, per principal, per org, per route class (Redis sliding window) |
+| 6 | **Idempotency** | For `POST` with `Idempotency-Key`: replay the stored response, or reject on mismatched body |
+| 7 | **Validation** | Zod schema validation of path, query and body → `400` problem+json on failure |
+| 8 | **Authorization** | Policy check (role + relationship + entitlement + consent), see §4 |
+| 9 | **Handler** | Application use case inside the owning module |
+| 10 | **Response shaping** | Serialise with public IDs, set `ETag`, `Cache-Control`, rate-limit headers |
+| 11 | **Audit** | Sensitive actions written to `audit.audit_log` |
+
+---
+
+## 3. Authentication and tokens
+
+### 3.1 Flows by actor
+
+| Actor | Flow | Endpoint(s) |
+|---|---|---|
+| Guardian / teacher (email) | Password (Argon2id) → optional TOTP | `POST /v1/auth/login`, `POST /v1/auth/mfa/verify` |
+| Guardian (phone) | OTP via SMS or WhatsApp | `POST /v1/auth/otp/start`, `POST /v1/auth/otp/verify` |
+| Guardian (social) | OIDC with Google / Apple (PKCE) | `GET /v1/auth/oidc/{provider}/start`, `GET /v1/auth/oidc/{provider}/callback` |
+| Learner on a family device | Device trusted by guardian → pick profile → PIN / picture password | `POST /v1/auth/learner/pin-login` (requires `device_token`) |
+| Learner in a classroom | Class join code → picture password | `POST /v1/auth/learner/class-login` |
+| Learner 13+ (own login) | Username + password, or school SSO | `POST /v1/auth/learner/login`, `GET /v1/auth/sso/{school}/start` |
+| Staff | Corporate SSO (OIDC) + hardware MFA | Admin host only |
+| Partner system | OAuth2 client credentials | `POST /partner/oauth/token` |
+
+### 3.2 Tokens
+
+| Token | Lifetime | Storage | Notes |
+|---|---|---|---|
+| Access token (JWT, EdDSA-signed) | 10 min | Memory (web), secure storage (mobile) | Stateless verification at the gateway |
+| Refresh token (opaque) | 30 days sliding; rotates on every use | httpOnly, Secure, SameSite=Strict cookie (web); Keychain/Keystore (mobile) | Reuse of an old token revokes the whole family |
+| Device token | 180 days | Mobile secure storage | Lets learners sign in with a PIN on a trusted device |
+| Room ticket | 60 s, single use | Memory | Exchanged for a WebSocket join |
+| Partner access token | 1 hour | Partner's server | Scopes such as `roster:read`, `results:read` |
+
+**Access token claims (example):**
+
+```json
+{
+  "iss": "https://api.iqboom.com",
+  "aud": "iqb-app",
+  "sub": "lrn_01JCZ8Q4R7Y6T2N9V3KD5H1MXA",
+  "typ": "learner",
+  "org": ["org_01JCZ8M0F1Q2W3E4R5T6Y7U8IO"],
+  "band": "junior",
+  "scp": ["learn", "play"],
+  "dev": "dev_01JCZ8P9...",
+  "exp": 1795430400
+}
+```
+
+Entitlements and consents are **not** baked into the token (they change too often). They're checked against the Redis cache on each request.
+
+---
+
+## 4. Authorization model
+
+A request is allowed only when **all four checks pass**:
+
+| Check | Question | Source |
+|---|---|---|
+| **Role** (RBAC) | Is this kind of principal allowed this action at all? | Token `typ` + `tenancy.memberships.role` |
+| **Relationship** (ReBAC) | Is the principal related to this resource? (guardian *of* learner, teacher *of* class *containing* learner) | OpenFGA tuples |
+| **Entitlement** | Has the org/learner paid for this feature? | `billing.entitlements` (Redis cache) |
+| **Consent / safety** | Has the guardian consented to this feature, and does the age band allow it? | `consent.consents` + band feature flags |
+
+Example OpenFGA model fragment:
+
+```
+type learner
+  relations
+    define guardian: [user]
+    define org_member: [organization#member]
+    define teacher: [class#teacher] via enrolled_in
+    define can_view_progress: guardian or teacher or self
+    define can_manage: guardian
+```
+
+Resulting HTTP behaviour:
+
+| Situation | Status | Error code |
+|---|---|---|
+| No / invalid token | `401` | `auth.unauthenticated` |
+| Authenticated but not related to the resource | `404` (don't reveal it exists) | `resource.not_found` |
+| Related, but role not allowed | `403` | `auth.forbidden` |
+| Feature not in plan | `402` | `billing.entitlement_required` (includes upgrade options) |
+| Guardian consent missing | `403` | `consent.required` (includes the consent scope) |
+| Blocked by age band | `403` | `safety.band_restricted` |
+
+---
+
+## 5. Conventions
+
+| Topic | Rule |
+|---|---|
+| **Style** | Resource-oriented REST. Plural nouns: `/learners/{id}/roadmaps`. Actions that aren't CRUD use a sub-resource verb: `POST /cbt-sessions/{id}/submit`. |
+| **Naming** | Paths: `kebab-case`. JSON fields: `camelCase`. Enum values: `snake_case`. |
+| **IDs** | Prefixed public IDs: `usr_`, `lrn_`, `org_`, `cls_`, `crs_`, `itm_`, `cbt_`, `ctst_`, `game_`, `sub_`, `inv_`. Opaque to clients. |
+| **Versioning** | Major version in the path (`/v1`). Additive changes don't bump the version. Breaking changes need `/v2` and a 12-month overlap. |
+| **Dates** | RFC 3339 UTC (`2026-11-17T09:30:00Z`). Calendar dates as `YYYY-MM-DD`. |
+| **Money** | `{ "amountMinor": 450000, "currency": "NGN", "formatted": "₦4,500" }` |
+| **Localisation** | `Accept-Language` (e.g. `yo-NG, en;q=0.8`) chooses content language; localised fields are returned resolved, not as all-language maps. |
+| **Pagination** | Cursor based: `?limit=20&cursor=…` → `{ "data": [...], "nextCursor": "…", "hasMore": true }`. Max `limit` 100. |
+| **Filtering & sorting** | `?filter[tier]=pro&filter[minAge][lte]=12&sort=-createdAt` |
+| **Sparse fields / expand** | `?fields=id,title,tier` and `?expand=course,skills` (bounded allowlist per resource) |
+| **Concurrency** | `ETag` on GET; `If-Match` required on `PATCH`/`PUT` of contended resources (roadmaps, project boards, subscriptions) → `412` on conflict |
+| **Idempotency** | `Idempotency-Key: <uuid>` **required** on `POST` for checkout, payments, submissions, contest entries, CBT submit; keys kept for 24 h |
+| **Caching** | Public catalogue: `Cache-Control: public, max-age=300, stale-while-revalidate=600`. Personal data: `private, no-store`. |
+| **Compression** | Brotli/gzip; mobile clients may request MessagePack (`Accept: application/msgpack`) for large payloads (content packs, sync) |
+| **Offline sync** | Batch endpoint accepts client-timestamped, client-ID'd events; server dedupes by client ID (see `POST /v1/sync/batches`) |
+| **Deprecation** | `Deprecation` and `Sunset` headers plus a changelog entry |
+
+Standard single-resource response:
+
+```json
+{
+  "data": { "id": "crs_01JCZ...", "type": "course", "title": "Python for Kids", "tier": "elite" },
+  "meta": { "requestId": "req_7f3a..." }
+}
+```
+
+---
+
+## 6. Errors
+
+All errors use **RFC 9457 `application/problem+json`** with a stable machine-readable `code`:
+
+```json
+{
+  "type": "https://docs.iqboom.com/errors/billing.entitlement_required",
+  "title": "This feature needs a higher plan",
+  "status": 402,
+  "code": "billing.entitlement_required",
+  "detail": "Data Science is part of the Genius tier.",
+  "instance": "/v1/techkids/courses/crs_01JCZ.../enrollments",
+  "requestId": "req_7f3a...",
+  "upgradeOptions": [{ "product": "plan.genius", "priceId": "pri_01J..." }]
+}
+```
+
+| Status | When | Example codes |
+|---|---|---|
+| 400 | Validation failed | `validation.failed` (with `errors[]` per field) |
+| 401 | Not authenticated | `auth.unauthenticated`, `auth.token_expired` |
+| 402 | Plan doesn't include the feature | `billing.entitlement_required`, `ai.quota_exhausted` |
+| 403 | Not allowed | `auth.forbidden`, `consent.required`, `safety.band_restricted` |
+| 404 | Not found / not visible | `resource.not_found` |
+| 409 | State conflict | `cbt.already_submitted`, `contest.not_open`, `game.not_your_turn` |
+| 412 | ETag mismatch | `concurrency.precondition_failed` |
+| 422 | Semantically invalid | `idempotency.key_reused`, `roadmap.cycle_detected` |
+| 429 | Rate limited | `rate_limit.exceeded` (with `Retry-After`) |
+| 503 | Temporary overload (e.g. AI capacity) | `ai.capacity_unavailable` (client falls back to pre-authored hints) |
+
+User-facing messages are localised by `Accept-Language`; `code` never changes.
+
+---
+
+## 7. Rate limits and quotas
+
+Headers on every response: `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-Reset` (IETF draft standard).
+
+| Route class | Free | Pro | Elite | Genius | School (per seat) |
+|---|---|---|---|---|---|
+| General app API (req/min per learner) | 120 | 300 | 300 | 600 | 300 |
+| Auth endpoints (per IP / 15 min) | 20 | 20 | 20 | 20 | 50 |
+| Lab runs on server runner (per day) | 0 (browser only) | 50 | 200 | 1,000 | 200 |
+| AI tutor messages (per learner / day) | 5 | 40 | 100 | 250 | 60 |
+| AI hints (per learner / day) | 10 | 100 | 200 | unlimited (fair use) | 100 |
+| Matchmaking tickets (per min) | 10 | 10 | 10 | 10 | 10 |
+| Partner API (req/min per client) | — | — | — | — | 600 |
+
+The numbers are starting points and are stored as entitlement limits (`billing.entitlements.limits`), so they change without a deploy. AI quotas map directly to self-hosted GPU capacity (ARCHITECTURE.md §11).
+
+---
+
+## 8. Endpoint catalogue
+
+Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin · **TU** tutor · **P** public (no auth) · **ST** staff.
+
+### 8.1 Identity and session
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| POST | `/v1/auth/signup` | Create guardian/teacher account | P |
+| POST | `/v1/auth/login` | Email + password login | P |
+| POST | `/v1/auth/otp/start` · `/v1/auth/otp/verify` | Phone OTP (SMS / WhatsApp) | P |
+| POST | `/v1/auth/mfa/verify` | Second factor | G, T, S |
+| POST | `/v1/auth/refresh` | Rotate refresh token | any |
+| POST | `/v1/auth/logout` | Revoke current session | any |
+| POST | `/v1/devices` | Trust this device for learner PIN login | G |
+| POST | `/v1/auth/learner/pin-login` | Learner PIN / picture login on trusted device | P (+device token) |
+| POST | `/v1/auth/learner/class-login` | Class code + picture password | P |
+| GET | `/v1/me` | Current principal, orgs, band, flags | any |
+| GET / DELETE | `/v1/me/sessions` · `/v1/me/sessions/{id}` | List / revoke sessions | G, T, S |
+
+### 8.2 Organisations, learners and consent
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET / PATCH | `/v1/orgs/{orgId}` | Household / school details | G, S |
+| GET / POST | `/v1/orgs/{orgId}/members` | Members and invitations | G, S |
+| GET / POST | `/v1/orgs/{orgId}/learners` | List / add child profiles | G, S |
+| GET / PATCH / DELETE | `/v1/learners/{learnerId}` | Profile, band override, delete | G (S for school-owned) |
+| PUT | `/v1/learners/{learnerId}/curriculum` | Country, framework, class, exam targets | G, T, L(13+) |
+| PUT | `/v1/learners/{learnerId}/pin` | Set / reset learner PIN | G |
+| PUT | `/v1/learners/{learnerId}/wellbeing` | Screen-time limits, bedtime, chat settings | G |
+| GET | `/v1/learners/{learnerId}/consents` | Consent status by scope | G |
+| POST | `/v1/learners/{learnerId}/consents` | Grant consent (scope, policy version, verification) | G |
+| DELETE | `/v1/learners/{learnerId}/consents/{scope}` | Revoke consent | G |
+| POST | `/v1/learners/{learnerId}/exports` | Data export request (async) | G |
+| POST | `/v1/learners/{learnerId}/erasure` | Erasure request (async, confirmed by OTP) | G |
+| POST | `/v1/join-codes/{code}/redeem` | Link learner to a class/school (guardian approves) | G, L |
+
+### 8.3 Catalogue and billing
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/catalog/plans?region=NG` | Plans with regional prices and tenure discounts | P |
+| GET | `/v1/catalog/courses?tier=&minAge=&q=` | TechKids course catalogue | P |
+| POST | `/v1/billing/checkout-sessions` | Start checkout (provider chosen by region / method) | G, S |
+| GET | `/v1/billing/subscriptions` | Current subscriptions | G, S |
+| PATCH | `/v1/billing/subscriptions/{id}` | Upgrade / downgrade / cancel at period end | G, S |
+| GET | `/v1/billing/invoices` · `/v1/billing/invoices/{id}/pdf` | Invoices and receipts | G, S |
+| GET | `/v1/billing/payment-methods` | Saved methods (provider tokens only) | G, S |
+| GET | `/v1/entitlements?learnerId=` | What this learner can access | G, L, S |
+| POST | `/v1/billing/school-quotes` | Seat licence quote / PO | S |
+
+### 8.4 Learner home and cross-module
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/learners/{id}/home` | Ranked feed: due reviews, next roadmap step, quests, contests, streak | L, G |
+| GET | `/v1/learners/{id}/progress?module=&from=&to=` | Progress summary across modules | L, G, T |
+| GET | `/v1/learners/{id}/rewards` | XP, level, coins, badges, streak | L, G |
+| GET | `/v1/leaderboards/{scope}?period=week` | Class / league / school leaderboards | L, T |
+| POST | `/v1/sync/batches` | Offline event batch upload (attempts, quest progress, lesson completion) | L |
+| GET | `/v1/content-packs?framework=&class=&subject=` | Offline packs available + signed download URLs | L |
+
+### 8.5 StudyMate
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| POST | `/v1/studymate/diagnostics` | Start an adaptive placement test | L |
+| POST | `/v1/studymate/diagnostics/{id}/answers` | Answer; returns next item or result | L |
+| GET | `/v1/studymate/learners/{id}/roadmaps` | Active roadmaps | L, G, T |
+| POST | `/v1/studymate/learners/{id}/roadmaps` | Generate / assign a roadmap (goal) | L, T |
+| PATCH | `/v1/studymate/roadmaps/{id}/steps/{position}` | Mark step done / skip | L |
+| GET | `/v1/studymate/lessons/{id}` | Lesson content (version-pinned) | L |
+| POST | `/v1/studymate/practice-sessions` | Start practice (mode: practice / review) | L |
+| GET | `/v1/studymate/practice-sessions/{id}/next-item` | Next adaptive item | L |
+| POST | `/v1/studymate/practice-sessions/{id}/answers` | Submit answer; returns feedback + mastery delta | L |
+| POST | `/v1/studymate/items/{id}/hints` | Next hint on the hint ladder (pre-authored first, then self-hosted AI) | L |
+| GET | `/v1/studymate/learners/{id}/mastery?subject=` | Skill mastery heatmap | L, G, T |
+
+### 8.6 TechKids
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/techkids/courses/{id}` | Course detail, modules, projects | P, L |
+| POST | `/v1/techkids/courses/{id}/enrollments` | Enrol learner (entitlement check) | L, G |
+| GET | `/v1/techkids/exercises/{id}` | Exercise spec, starter code, visible tests | L |
+| POST | `/v1/techkids/exercises/{id}/runs` | Run on server runner (async → `runId`) | L |
+| GET | `/v1/techkids/runs/{runId}` | Run status, output, test results | L |
+| POST | `/v1/techkids/exercises/{id}/submissions` | Graded submission (re-run server-side) | L |
+| GET / POST | `/v1/techkids/projects` | List / create project | L |
+| PATCH | `/v1/techkids/projects/{id}/board` | Move Kanban tasks (`If-Match`) | L |
+| POST | `/v1/techkids/projects/{id}/submissions` | Submit milestone for review | L |
+| POST | `/v1/techkids/submissions/{id}/reviews` | Tutor / teacher review | T, TU |
+| GET | `/v1/techkids/learners/{id}/portfolio` | Portfolio items | L, G |
+| PATCH | `/v1/techkids/portfolio/{itemId}` | Change visibility (public needs guardian) | L, G |
+| GET | `/v1/public/portfolios/{handle}` | Public portfolio page (approved items only) | P |
+| POST | `/v1/techkids/code-feedback` | Self-hosted AI feedback on code | L (10+) |
+
+### 8.7 ExamPrep
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/examprep/exams?country=NG` | Supported exams and subjects | P, L |
+| GET | `/v1/examprep/blueprints?exam=JAMB-UTME` | Mock templates | L, T |
+| POST | `/v1/examprep/cbt-sessions` | Create a CBT session (frozen item order) | L, T (scheduled) |
+| POST | `/v1/examprep/cbt-sessions/{id}/start` | Start timer (server-authoritative) | L |
+| GET | `/v1/examprep/cbt-sessions/{id}` | State, remaining time, navigator | L |
+| PUT | `/v1/examprep/cbt-sessions/{id}/responses/{itemId}` | Save / change answer (autosave, idempotent) | L |
+| POST | `/v1/examprep/cbt-sessions/{id}/submit` | Submit (Idempotency-Key required) | L |
+| GET | `/v1/examprep/cbt-sessions/{id}/report` | Score, section breakdown, gap analysis | L, G, T |
+| POST | `/v1/examprep/cbt-sessions/{id}/remediate` | Add weak skills to StudyMate roadmap | L |
+| GET | `/v1/examprep/learners/{id}/predictions` | Predicted scores with confidence band | L, G |
+
+### 8.8 Olympiad
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/olympiad/contests?subject=&division=&region=` | Upcoming / live / past contests | P, L |
+| GET | `/v1/olympiad/challenges/daily` | Today's challenge | L |
+| POST | `/v1/olympiad/contests/{id}/registrations` | Register (individual or team) | L, G, T |
+| POST | `/v1/olympiad/contests/{id}/enter` | Enter live contest → room ticket | L |
+| POST | `/v1/olympiad/contests/{id}/submissions` | Submit answer / program (Idempotency-Key) | L |
+| GET | `/v1/olympiad/contests/{id}/leaderboard` | Leaderboard (frozen near the end) | P, L |
+| GET | `/v1/olympiad/learners/{id}/ratings` | Ratings per subject | L, G |
+| GET | `/v1/olympiad/certificates/{id}` | Certificate PDF | L, G |
+| GET | `/v1/public/certificates/{code}/verify` | Public certificate verification | P |
+| GET / POST | `/v1/olympiad/teams` | School teams | T, S |
+
+### 8.9 MindGames
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/mindgames/titles` | Chess, Words, Q-Code, Q-Maths, Q-Lang + availability by band | L |
+| POST | `/v1/mindgames/matchmaking/tickets` | Join queue (title, mode, time control) | L |
+| DELETE | `/v1/mindgames/matchmaking/tickets/{id}` | Leave queue | L |
+| POST | `/v1/mindgames/games` | Create game vs AI or private challenge (class friend) | L |
+| POST | `/v1/mindgames/games/{id}/ticket` | Get WebSocket room ticket | L |
+| GET | `/v1/mindgames/games/{id}` | Game record (PGN / move log after the game ends) | L, G |
+| GET | `/v1/mindgames/learners/{id}/ratings` | Ratings per pool | L, G |
+| GET | `/v1/mindgames/chess/puzzles/daily` · `POST …/puzzles/{id}/attempts` | Daily puzzle and attempt | L |
+| GET / POST | `/v1/mindgames/tournaments` · `…/{id}/registrations` | Tournaments | L, T, ST |
+| GET | `/v1/mindgames/quests/{game}/worlds` | Quest worlds (qcode / qmaths / qlang) | L |
+| GET | `/v1/mindgames/quests/levels/{id}` | Level config | L |
+| POST | `/v1/mindgames/quests/levels/{id}/solutions` | Submit program / answers; server replays and awards stars | L |
+| GET | `/v1/mindgames/qlang/decks?language=yo` | Word / phrase decks | L |
+| POST | `/v1/mindgames/qlang/pronunciation` | Pronunciation check (self-hosted speech model, consent-gated) | L |
+
+### 8.10 Classroom (educators and schools)
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET / POST | `/v1/classes` | List / create classes | T, S |
+| POST | `/v1/classes/{id}/join-codes` | Generate join code | T |
+| POST | `/v1/classes/{id}/roster-imports` | CSV / Google Classroom import (async) | T, S |
+| GET / POST | `/v1/classes/{id}/assignments` | Cross-module assignments | T |
+| GET | `/v1/assignments/{id}/results` | Results per learner | T |
+| GET | `/v1/classes/{id}/analytics` | Cohort analytics | T, S |
+| GET | `/v1/orgs/{orgId}/seats` | Seat usage | S |
+
+### 8.11 Parent experience and notifications
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/guardians/me/children` | All children with a summary card each | G |
+| GET | `/v1/learners/{id}/reports/weekly?week=2026-W47` | Weekly report | G |
+| GET / PUT | `/v1/me/notification-preferences` | Channels (WhatsApp, SMS, email, push), quiet hours | G, T |
+| GET | `/v1/notifications` · `PATCH …/{id}` | In-app inbox, mark read | any |
+
+### 8.12 Safety
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| POST | `/v1/safety/reports` | Report a user, message, project or game | any |
+| POST | `/v1/safety/blocks` | Block a user | L, G |
+| GET | `/admin/v1/safety/cases` · `PATCH …/{id}` | Safeguarding case management | ST (DSL role) |
+
+### 8.13 Admin API (staff only, summary)
+
+`/admin/v1/content/*` (publish workflow) · `/admin/v1/catalog/*` (products, prices) · `/admin/v1/olympiad/*` (contest setup, integrity review) · `/admin/v1/mindgames/tournaments/*` · `/admin/v1/billing/refunds` · `/admin/v1/support/*` (impersonation is **read-only** and audited) · `/admin/v1/ai/*` (model deployments, prompt versions, eval results, safety review queue).
+
+### 8.14 Partner API (phase 3, summary)
+
+| Path | Purpose | Scope |
+|---|---|---|
+| `GET/POST /partner/v1/oneroster/*` | OneRoster 1.2 rosters (orgs, classes, users, enrollments) | `roster:read`, `roster:write` |
+| `GET /partner/v1/results` | Assignment and mock results for the partner's classes | `results:read` |
+| `POST /partner/v1/lti/launch` | LTI 1.3 launch into IQBoom activities | LTI |
+| `POST /partner/v1/webhook-endpoints` | Register outbound webhook endpoints | `webhooks:manage` |
+
+---
+
+## 9. Realtime API
+
+### 9.1 Connection
+
+1. Client calls `POST /v1/mindgames/games/{id}/ticket` (or `/olympiad/contests/{id}/enter`) → `{ ticket, url }`.
+2. Client opens `wss://rt.iqboom.com/ws?ticket=…` within 60 s.
+3. Server validates the ticket, joins the room, sends the full state snapshot.
+4. On disconnect the client reconnects with `resume` + last `seq`; the server replays missed messages (or sends a fresh snapshot).
+
+### 9.2 Message envelope
+
+```json
+{ "t": "move", "room": "game_01JCZ...", "seq": 42, "ts": 1795430400123, "d": { ... } }
+```
+
+| Direction | Type `t` | Payload `d` | Used by |
+|---|---|---|---|
+| C→S | `join` / `resume` | `{ lastSeq }` | all |
+| S→C | `state` | Full snapshot (board, clocks, players; **no hidden info**) | all |
+| C→S | `move` | Chess: `{ uci: "e2e4" }` · Words: `{ tiles: [...], dir: "H" }` · Q-Maths: `{ answer }` | games |
+| S→C | `moved` | Validated move + new clocks / scores | games |
+| S→C | `rejected` | `{ reason: "illegal_move" \| "not_your_turn" \| "time_up" }` | games |
+| C→S | `offer` | `{ kind: "draw" \| "rematch" \| "takeback" }` | chess |
+| C→S | `resign` | — | games |
+| C→S | `emote` | `{ id: "good_game" }` (preset list only for under-13s) | games |
+| S→C | `clock` | `{ white: ms, black: ms }` (server-authoritative) | timed games |
+| S→C | `rack` | Your tiles only (sent privately) | words |
+| C→S | `submit` | Contest answer / code (also has REST fallback) | contests |
+| S→C | `leaderboard` | Top N + your rank (frozen near the end) | contests |
+| S→C | `end` | Result, rating changes, rewards | all |
+| S↔C | `ping` / `pong` | latency measurement | all |
+
+Rules: the server validates every move with the shared engine package; clients never decide results. Bands 1–2 receive no free-text chat channel at all.
+
+### 9.3 Server-Sent Events
+
+`GET /v1/stream?topics=notifications,class:{id}` delivers `event: notification`, `event: assignment.updated`, `event: report.ready`. AI tutor responses stream over SSE from `POST /v1/ai/tutor/messages` (see §10).
+
+---
+
+## 10. Internal self-hosted AI API
+
+The AI platform runs **entirely inside IQBoom's own infrastructure** (see ARCHITECTURE.md §11). No learner data or prompt is ever sent to a third-party AI API. The AI gateway is reachable **only from inside the VPC** (mTLS); clients never call it directly. Instead they call feature endpoints on the App API, which apply authorisation, consent and quota checks first.
+
+### 10.1 Public feature endpoints (App API → AI gateway)
+
+| Method | Path | Feature | Roles |
+|---|---|---|---|
+| POST | `/v1/ai/tutor/conversations` | Start tutor conversation bound to a skill / item / lesson | L (consent `ai_tutor`) |
+| POST | `/v1/ai/tutor/conversations/{id}/messages` | Send message; response streams via SSE | L |
+| POST | `/v1/studymate/items/{id}/hints` | Hint ladder (pre-authored → AI) | L |
+| POST | `/v1/techkids/code-feedback` | Code feedback | L (10+) |
+| POST | `/v1/examprep/essays/{id}/feedback` | Essay / writing feedback | L (12+) |
+| POST | `/v1/mindgames/qlang/pronunciation` | Pronunciation scoring (speech model) | L (consent `voice_practice`) |
+| POST | `/v1/studymate/homework-scans` | Photo → recognised problem → guided steps | L (13+, or guardian-enabled) |
+
+AI endpoints return `503 ai.capacity_unavailable` when the GPU pool is saturated. Clients then fall back to pre-authored hints and solutions.
+
+### 10.2 Internal AI gateway endpoints
+
+| Method | Path | Purpose |
+|---|---|---|
+| POST | `/internal/ai/v1/generate` | Text generation: `{ feature, promptTemplate, version, variables, band, language, stream }` |
+| POST | `/internal/ai/v1/embed` | Embeddings for RAG indexing (batch) |
+| POST | `/internal/ai/v1/retrieve` | RAG search with filters (`band`, `subject`, `framework`, `language`) |
+| POST | `/internal/ai/v1/moderate` | Safety classification of text (input or output) |
+| POST | `/internal/ai/v1/transcribe` | Speech-to-text |
+| POST | `/internal/ai/v1/synthesize` | Text-to-speech |
+| POST | `/internal/ai/v1/ocr` | Image → text / math |
+| GET | `/internal/ai/v1/deployments` | Active model deployments and health |
+
+Example internal request:
+
+```json
+POST /internal/ai/v1/generate
+{
+  "feature": "tutor",
+  "promptTemplate": "tutor.socratic",
+  "templateVersion": "2026-11-01",
+  "band": "teen",
+  "language": "en-NG",
+  "learnerPseudoId": "5c1f…",
+  "context": { "skillCode": "MATH.ALG.LINEAR_EQ.ONE_VAR", "itemId": "itm_01J…" },
+  "messages": [{ "role": "learner", "content": "I don't get how to move the 3 to the other side" }],
+  "stream": true
+}
+```
+
+The gateway: checks the quota → runs the input safety model → retrieves curriculum chunks → renders the versioned prompt → routes to the right self-hosted model deployment → runs the output safety and answer-leak checks → streams the reply → records `ai.ai_usage`.
+
+---
+
+## 11. Webhooks
+
+### 11.1 Inbound (payment and messaging providers)
+
+| Endpoint | Verification | Handling |
+|---|---|---|
+| `POST /webhooks/paystack` | `x-paystack-signature` HMAC-SHA512 of the raw body | Store raw in `billing.provider_events` (unique on provider event ID) → `200` fast → process in a worker |
+| `POST /webhooks/flutterwave` | `verif-hash` header against the configured secret | Same |
+| `POST /webhooks/stripe` | `Stripe-Signature` (timestamped HMAC, tolerance 5 min) | Same |
+| `POST /webhooks/whatsapp` | Meta `X-Hub-Signature-256` | Delivery receipts, opt-outs |
+| `POST /webhooks/termii` | Shared secret + IP allowlist | SMS delivery receipts |
+
+Processing is idempotent. A payment is only trusted after a **server-to-server verification call** to the provider, not from the webhook body alone.
+
+### 11.2 Outbound (to schools and partners)
+
+- Events: `assignment.completed`, `mock.completed`, `contest.result.published`, `roster.sync.completed`, `subscription.updated`.
+- Headers: `IQB-Event-Id`, `IQB-Event-Type`, `IQB-Timestamp`, `IQB-Signature: v1=<hex HMAC-SHA256(secret, timestamp + "." + body)>`.
+- Delivery: at-least-once, exponential backoff for 72 h, auto-disable after repeated failures, replay from the partner dashboard.
+- Payloads contain **pseudonymous learner IDs** unless the partner is the learner's school with consent to receive names.
+
+---
+
+## 12. Event contracts
+
+Internal domain events (NATS subject `iqb.<module>.<event>`), versioned JSON schemas in `packages/schemas/events`:
+
+```json
+{
+  "id": "evt_01JCZ…",
+  "type": "studymate.skill.mastered",
+  "version": 1,
+  "occurredAt": "2026-11-17T09:30:00Z",
+  "orgId": "org_01J…",
+  "learnerId": "lrn_01J…",
+  "data": { "skillCode": "MATH.ALG.LINEAR_EQ.ONE_VAR", "pMastery": 0.96, "source": "practice" },
+  "trace": { "traceparent": "00-…" }
+}
+```
+
+Rules: add-only changes within a version; a breaking change publishes `version: 2` in parallel until all consumers migrate; every consumer dedupes by `id` (`platform.inbox_dedup`).
+
+---
+
+## 13. API lifecycle, versioning and SDKs
+
+| Practice | How |
+|---|---|
+| **Contract-first** | Zod schemas in `packages/schemas` → OpenAPI 3.1 generated at build → published to the developer portal |
+| **Breaking-change gate** | CI diffs the OpenAPI spec against `main` (oasdiff); breaking changes fail unless the version is bumped |
+| **Generated clients** | `packages/api-client` (TypeScript) for web and mobile; partner SDKs (TypeScript, Python, PHP) generated from the Partner API spec |
+| **Contract tests** | Consumer-driven tests (Pact) between web/mobile and core-api; schema tests for every event |
+| **Docs** | Developer portal (Scalar / Redoc) with examples, error catalogue, changelog |
+| **Mobile compatibility** | Old app versions stay supported for 6 months; `X-App-Version` header; server can return `426 Upgrade Required` with a store link |
+| **Deprecation** | `Deprecation` + `Sunset` headers, changelog, emails to partners; 12-month window for major versions |
+
+---
+
+## 14. Worked examples
+
+### 14.1 Guardian adds a child and buys Pro (Nigeria)
+
+```http
+POST /v1/orgs/org_01J…/learners
+Authorization: Bearer <guardian token>
+Content-Type: application/json
+
+{ "displayName": "Tobi", "birthYear": 2016, "birthMonth": 4,
+  "curriculum": { "framework": "NG-NERDC", "classLevel": "PRIMARY5", "subjects": ["MATH","ENG"] } }
+```
+
+```http
+201 Created
+{ "data": { "id": "lrn_01JD…", "band": "junior", "consentRequired": ["account"] } }
+```
+
+```http
+POST /v1/billing/checkout-sessions
+Idempotency-Key: 6f1d2b0e-…
+
+{ "priceId": "pri_pro_NG_month_6", "learnerIds": ["lrn_01JD…"], "method": "bank_transfer" }
+```
+
+```http
+201 Created
+{ "data": { "id": "chk_01JD…", "provider": "paystack",
+  "redirectUrl": "https://checkout.paystack.com/…",
+  "amount": { "amountMinor": 2430000, "currency": "NGN", "formatted": "₦24,300" },
+  "expiresAt": "2026-11-17T10:30:00Z" } }
+```
+
+₦4,500 × 6 months − 10% = ₦24,300. When Paystack confirms, the webhook → verification → `subscription.activated` → entitlements are written → the cache is invalidated.
+
+### 14.2 Learner answers a StudyMate item
+
+```http
+POST /v1/studymate/practice-sessions/ps_01J…/answers
+Authorization: Bearer <learner token>
+Idempotency-Key: 0c5e…
+
+{ "itemId": "itm_01J…", "itemVersion": 3, "response": { "choice": "B" },
+  "durationMs": 21400, "hintsUsed": 1, "clientTs": "2026-11-17T09:29:58Z" }
+```
+
+```http
+200 OK
+{ "data": {
+    "correct": true,
+    "feedback": "Great! You moved +3 across as −3.",
+    "mastery": { "skillCode": "MATH.ALG.LINEAR_EQ.ONE_VAR", "before": 0.71, "after": 0.83 },
+    "rewards": { "xp": 10, "streakDays": 6 },
+    "next": { "itemId": "itm_01K…" } } }
+```
+
+### 14.3 Feature locked by plan
+
+```http
+POST /v1/techkids/courses/crs_data_science/enrollments
+```
+
+```http
+402 Payment Required
+Content-Type: application/problem+json
+
+{ "code": "billing.entitlement_required", "status": 402,
+  "title": "This course is in the Genius tier",
+  "upgradeOptions": [{ "product": "plan.genius", "priceId": "pri_genius_NG_month_1" }] }
+```
