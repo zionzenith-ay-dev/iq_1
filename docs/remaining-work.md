@@ -5,8 +5,8 @@
 
 | # | Work | Owner | Priority | Status |
 |---|---|---|---|---|
-| 1 | Build phase 0–1 per [a0_dev.md](./a0_dev.md) (code is placeholders today) | Engineering | P0 | Not started |
-| 2 | Write README, move legacy pages, fill ADR details (step 0.1) | Tech lead | P0 | In progress |
+| 1 | Build phase 0–1 per [a0_dev.md](./a0_dev.md): public site and database foundation done; auth, dashboards, billing next | Engineering | P0 | In progress |
+| 2 | Write README, move legacy pages, fill ADR details (step 0.1) | Tech lead | P0 | Done |
 | 3 | Decide non-NGN prices (D-02) | Client | P1 | Open |
 | 4 | Decide CPD course and exam fees; Olympiad entry fees | Client | P1 | Open |
 | 5 | New IQSkool logo and identity (D-12) | Client / design | P0 | Open |
@@ -20,4 +20,7 @@
 | 13 | WhatsApp Business API approval and templates | Ops | P1 | Open |
 | 14 | GPU budget and reserved capacity (D-05) | Client / CTO | P1 | Open |
 | 15 | CPD accreditation (D-11) | Educator programmes | P2 | Open |
-| 16 | Remove old USD course prices from the legacy landing page script | Engineering | P1 | Open |
+| 16 | Old USD course prices in the legacy landing page (now replaced by the new home page) | Engineering | P2 | Superseded |
+| 17 | Resource Hub: plan inclusion and one-off prices (D-14); first affiliate partners (D-15) | Client | P1 | Open |
+| 18 | Unit tests for core includes; copy CI template to `.github/workflows/` | Engineering | P0 | Open |
+| 19 | Legal review of the draft legal pages before launch | Client / legal | P0 | Open |

@@ -35,11 +35,12 @@ Learner (5–12 parent-controlled; 13–18), parent/guardian, teacher, school ad
 | Module | Job to be done | Version 1 features | Launch |
 |---|---|---|---|
 | **StudyMate** | Master school subjects | Four levels (Elementary, Middle School, High School, A-Level), diagnostic, roadmap, lessons, adaptive practice, spaced review, labs | Phase 1 |
-| **TechKids** | Build real tech skills | 18 courses from Scratch to AI Engineering, in-browser labs, Kanban projects, portfolio | Phase 1 |
+| **TechKids** | Build real tech skills | 23 courses from Scratch to AI Engineering, including data analysis, networking, IoT and robotics, project management, business development and business intelligence, in-browser labs, Kanban projects, portfolio | Phase 1 |
 | **ExamPrep** | Pass the exams that matter | Item bank, CBT simulator, timed mocks, gap analysis, predicted score | Phase 2 |
 | **MindGames** | Safe brain training | Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game, Q-Lang; ratings and leagues | Phase 2–3 |
 | **Olympiad** | Compete and get recognised | Daily to national challenges, live contests, ratings, certificates | Phase 3 |
 | **EdNet** | Grow every educator | Resources, productivity tools, CPD and certification (phase 2); appraisal and Ed-Connect (phase 3); marketplace (phase 4) | Phase 2–4 |
+| **Resource Hub** | Trusted books, software and ed-tools | Public catalogue (live); library, eBook reader, licences, own-item purchases and affiliate partner picks for adults (phase 2) | Phase 0 / 2 |
 
 ## 6. Value pathways
 
@@ -58,7 +59,7 @@ Study and pass · Learn and build · Think and compete · Teach and grow — see
 | Teacher Pro | ₦5,000 / month |
 | School | ₦3,500 per learner per year |
 
-6 months −10%, 12 months −20%. Other revenue: Olympiad entries, CPD and certification fees, sponsorships, marketplace commissions (phase 4).
+6 months −10%, 12 months −20%. Other revenue: Olympiad entries, CPD and certification fees, Resource Hub one-off items and affiliate commissions, sponsorships, marketplace commissions (phase 4).
 
 ## 8. Competitors and edge
 

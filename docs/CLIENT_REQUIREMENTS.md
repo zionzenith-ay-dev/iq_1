@@ -41,6 +41,7 @@
 | 1.0 | 2026-11-17 | Consultant / Lead Product Developer | Full requirements, ops stages and pipeline guide for sign-off |
 | 1.1 | 2026-11-17 | Consultant / Lead Product Developer | Product renamed IQBoom → **IQSkool**; **EdNet** added as the sixth core module |
 | 1.2 | 2026-11-18 | Consultant / Lead Product Developer | Client decisions: **PHP 8.3 + MariaDB, server-rendered, no framework**; self-hosted AI only; names IQSkool / Olympiad / EdNet; ages 5–18; new price book (individual and bulk plans); dev timeline in [a0_dev.md](./a0_dev.md) |
+| 1.3 | 2026-11-18 | Consultant / Lead Product Developer | Resource Hub added (FR-RS); TechKids now 23 courses; public website, database foundation and local setup built |
 
 | Role | Name | Sign-off |
 |---|---|---|
@@ -57,7 +58,7 @@
 
 ## 2. Executive summary
 
-IQSkool wants to build **IQSkool SmartKids**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**, and for the **educators** who teach them. It has six core modules:
+IQSkool wants to build **IQSkool SmartKids**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**, and for the **educators** who teach them. It has six core modules plus the Resource Hub:
 
 | Module | One-line promise |
 |---|---|
@@ -67,6 +68,7 @@ IQSkool wants to build **IQSkool SmartKids**, a subscription learning platform (
 | **Olympiad** | "Compete and get recognised": daily-to-national challenges with ratings and certificates |
 | **MindGames** | "Play to think": Chess, a word-tile game, Q-Code Quest, Q-Maths Quest and Q-Lang |
 | **EdNet** | "Grow every educator": educator appraisal, short courses, certification, resources, Ed-Connect, and growth and productivity tools for teachers, tutors and schools |
+| **Resource Hub** | "Trusted books, software and ed-tools": IQSkool's own eBooks, eWorkbooks and tools, plus partner (affiliate) books, software, ed-tools and kits that pass a safety and privacy review |
 
 The product is sold to **parents (B2C)**, **individual educators (EdNet plans)** and **schools, clubs and tutors (B2B)**. It has to work on **low-cost Android phones, patchy and expensive data, and local payment methods**, while also meeting **UK, EU and US child-privacy rules** for the diaspora.
 
@@ -108,6 +110,7 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 | BR-12 | Have defined operating processes (ops stages, pipelines, support, safety) before public launch | M |
 | BR-13 | Give educators a platform (EdNet) for appraisal, CPD short courses, certification, resources, professional connection, and growth and productivity | M |
 | BR-14 | Use the brand **IQSkool** consistently across product, domains, documents and marketing | M |
+| BR-15 | Offer a Resource Hub of eBooks, software and ed-tools — IQSkool's own and affiliate partner items — safely for children | S |
 
 ### 3.3 Findings from the current website that shape this request
 
@@ -267,7 +270,7 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 
 | ID | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
-| FR-TK-01 | Course catalogue with Free / Pro / Elite / Genius tiers and age limits | M | The client's course list is stored as data: Scratch, Python, Web Design, App Design, Java, Graphics Design, Media Production, Data Science, AI Engineering, Cloud Computing, Cybersecurity, SysAdmin, Web3, Game Development and more (ARCHITECTURE.md §8.2) |
+| FR-TK-01 | Course catalogue with Free / Pro / Elite / Genius tiers and age limits | M | 23 courses stored as data: Scratch, Python, Web Design, App Design, Java, Graphics Design, Media Production, Computer Literacy and Office, Digital Marketing, Data Analysis, Project Management, Business Development, Mobile App Development, Game Development, IoT and Robotics, Computer Networking, Business Intelligence, Data Science, AI Engineering, Cloud Computing, Cybersecurity, System Administration, Web3 (built in step 0.6 seeds) |
 | FR-TK-02 | Block coding (Blockly / Scratch) and in-browser Python and HTML/JS labs | M | Works offline once downloaded; instant feedback from visible tests |
 | FR-TK-03 | Auto-graded exercises, re-run on the server for anything awarding certificates | M | Hidden tests can't be read by the client |
 | FR-TK-04 | Kanban project boards with milestones | M | Drag and drop works on mobile; teacher can see all boards in a class |
@@ -329,7 +332,19 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | FR-EN-13 | **Growth dashboard:** CPD hours, credentials, development goals, class outcome trends, time saved | S | Matches underlying records |
 | FR-EN-14 | Educator data ownership: CPD records and credentials stay with the educator when they leave a school; appraisal records stay with the school | M | Leaving a school removes school-owned data access but keeps personal records |
 
-### 8.8 Platform-wide (`FR-PLT`, `FR-BILL`, `FR-NOT`, `FR-GAM`)
+### 8.8 Resource Hub (`FR-RS`)
+
+| ID | Requirement | Priority | Acceptance criteria |
+|---|---|---|---|
+| FR-RS-01 | Public catalogue by category (eBooks, eWorkbooks, software, ed-tools, kits) with item pages | M (phase 0) | Built: `/resource-hub`, `/resource-hub/item` |
+| FR-RS-02 | Own items included in a plan tier or sold one-off from the price book | M (phase 2) | Price shown from the database; purchase grants a library item |
+| FR-RS-03 | Learner library with EPUB/PDF reader (read-aloud, offline, progress) and software licence keys | M (phase 2) | Book readable offline; progress saved and synced |
+| FR-RS-04 | Guardians approve or buy items per child; schools license items for classes | M (phase 2) | A child sees only items granted to them |
+| FR-RS-05 | Affiliate items show a disclosure and the partner link to signed-in adults only | M | No affiliate link in any learner response or page (tested) |
+| FR-RS-06 | Affiliate clicks tracked by token (no child data); conversions imported or posted back; monthly reconciliation | S (phase 2) | Conversions match click tokens; differences reported |
+| FR-RS-07 | Safety and privacy review before any item is published | M | Items can't be published without a recorded review |
+
+### 8.9 Platform-wide (`FR-PLT`, `FR-BILL`, `FR-NOT`, `FR-GAM`)
 
 | ID | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
@@ -407,6 +422,8 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | **Teacher Pro** (EdNet) | Individual educators | Monthly / 6 / 12 months |
 | **School** | Schools | Per learner per year, invoiced (billable per term); includes EdNet for the school's teachers |
 | Olympiad event entry | Parents / schools | One-off (finals only; qualifying rounds free) |
+| Resource Hub own items (eBooks, workbooks, tools) | Parents, educators, schools | Included in a plan tier or one-off (D-14) |
+| Resource Hub affiliate commissions | Partners | Commission per partner contract (D-15) |
 | EdNet basic | Individual educators | Free (resource library preview, 1 free course, limited AI drafts) |
 | CPD course / certification fees | Educators or schools | Per course / per exam |
 | EdNet tutor sessions (phase 4) | Parents | Per session; tutor payout minus commission |
@@ -614,6 +631,8 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-11 | Pursue CPD accreditation (e.g. TRCN) for EdNet courses | Yes, start with the safeguarding and teaching-coding courses | Month 3 |
 | D-12 | New IQSkool logo and visual identity (current logo images still show the old brand) | Commission before public launch | M1 |
 | D-13 | Contact email: the site still uses `iqboom@bipnnov.com` until an IQSkool mailbox exists | Create the IQSkool mailbox, then update the site | M1 |
+| D-14 | Resource Hub own items: which items each plan includes and one-off prices | Include level eWorkbooks in Pro+, storybooks in Elite+, sell premium titles one-off | Month 6 |
+| D-15 | First Resource Hub affiliate partners (bookshops, kit sellers, software) and commission terms | Start with 3–5 partners that pass the privacy review | Month 6 |
 
 ---
 

@@ -30,6 +30,9 @@ Required properties on every event: `event_id`, `event_time`, `org_id`, `subject
 | `weekly_report_opened` | Parent | `channel` | Growth |
 | `ai_request` | AI gateway (server) | `feature`, `model_deployment`, `tokens`, `cached` | ML |
 | `offline_sync_completed` | PWA | `events`, `duplicates` | Tech |
+| `resource_opened` / `resource_read_progress` | Resource Hub | `item`, `category`, `ownership`, `percent` | Product |
+| `affiliate_link_clicked` | Resource Hub (server, adults only) | `item`, `partner` (no child data) | Growth |
+| `contact_submitted` / `school_demo_requested` | Public site (server) | `topic` | Growth |
 
 ## 3. Key definitions
 

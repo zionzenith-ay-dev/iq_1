@@ -33,7 +33,7 @@
 |---|---|
 | **Technology** | **PHP 8.3 + MariaDB (11.8 LTS), server-rendered pages, no framework.** One file per URL in `public/`, POST-only handlers in `public/handlers/`, all SQL in `includes/<subject>_functions.php`, templates in `templates/`. Composer only for small vetted libraries. Redis for sessions, cache, queues and leaderboards |
 | **AI** | **Self-hosted open-weight models only**, on IQSkool GPUs, through the internal PHP AI gateway. No third-party AI APIs, ever |
-| **Names** | Product **IQSkool**. Modules: **StudyMate**, **TechKids**, **ExamPrep**, **Olympiad**, **MindGames** (Chess, word-tile game, Q-Code Quest, Q-Maths Quest, Q-Lang), **EdNet** |
+| **Names** | Product **IQSkool**. Modules: **StudyMate**, **TechKids**, **ExamPrep**, **Olympiad**, **MindGames** (Chess, word-tile game, Q-Code Quest, Q-Maths Quest, Q-Lang), **EdNet**, plus the **Resource Hub** (eBooks, software, ed-tools — own and affiliate) |
 | **Ages** | **5–18**, in four bands: Little Explorers 5–7, Junior Builders 8–11, Teen Innovators 12–14, Senior Achievers 15–18 |
 | **Individual learner pricing** (per learner, per month) | Free ₦0 · **Pro ₦4,500** · **Elite ₦6,500** · **Genius ₦9,000** · 6 months −10%, 12 months −20% |
 | **Bulk pricing** | **Family** (2 children) ₦7,500/month · **Family Plus** (3–5 children) ₦12,500/month · **Teacher Pro** ₦5,000/month · **School** ₦3,500 per learner per year |
@@ -68,6 +68,7 @@ gantt
   MindGames: Chess + Q-Maths, realtime        :p2b, 2027-05-10, 7w
   Self-hosted AI platform + tutor beta        :p2c, 2027-04-26, 9w
   EdNet v1 + school dashboard + bulk plans    :p2d, 2027-05-10, 10w
+  Resource Hub library and affiliates         :p2e, 2027-06-21, 4w
   section Phase 3
   Olympiad                                    :p3a, 2027-07-19, 9w
   Q-Code, word game, Q-Lang                   :p3b, 2027-08-02, 10w
@@ -323,6 +324,16 @@ Build in this order (prompts F02–F25). Every page: server-rendered, design sys
 | **Do** | `api_*` helpers, app tokens (adults only), scopes, problem+json errors, rate limits per plan, idempotency, outbound signed webhooks, `docs/openapi.yaml` validated in CI |
 | **Done when** | Every endpoint has a feature test validated against `openapi.yaml` |
 
+### Step 2.7 — Resource Hub: library, reader, purchases and affiliates (weeks 31–34)
+
+| | |
+|---|---|
+| **Spec** | [resource-hub.md](./resource-hub.md) |
+| **Pages** | `/library` (my library), `/library/read` (EPUB/PDF reader with read-aloud, offline, progress), `/library/tool` (software and ed-tools with licence keys), `/parent/library` (approve and buy per child), `/admin/resource-hub` (catalogue, safety and privacy review), `/admin/affiliates` (partners, clicks, conversions) |
+| **Backend** | `resourcehub_functions.php` (library grants, purchases via the price book, reader progress), `affiliate_functions.php` (adult-only click endpoint with token and hashed IP, conversion import, postback webhook, reconciliation) |
+| **Content** | First IQSkool eWorkbooks per level and storybooks (D-14); first 3–5 affiliate partners after privacy review (D-15) |
+| **Done when** | A guardian approves an eBook for a child, the child reads it offline and progress syncs; an adult's affiliate click is recorded and a test conversion reconciles; no affiliate link appears on any learner page (tested) |
+
 **Phase 2 exit gate (end of week 34):** mock-score improvement measurable after 6–8 weeks; AI tutor beta stable within GPU budget; EdNet v1 used weekly by teachers in pilot schools.
 
 ---
@@ -416,6 +427,8 @@ Every page is one PHP file in `public/` (path = URL). **Phase** = when it ships;
 | `/parent-consent`, `/children/add`, `/child-login`, `/class-login` | Guardians, learners | 0 | 0.7 |
 | `/checkout`, `/checkout/return` | Payers | 0 | 0.9 |
 | `/verify-certificate` | Everyone | 2 | 2.4 |
+| `/resource-hub`, `/resource-hub/item` | Everyone | 0 | 0.6 ✅ |
+| `/library`, `/library/read`, `/library/tool` | Learners and adults | 2 | 2.7 |
 | `/olympiad/event`, `/leaderboard` | Everyone | 3 | 3.1 |
 | `/developers` | Everyone | 3 | 3.5 |
 
@@ -496,6 +509,7 @@ Full specifications are in [API.md](./API.md) §8. All endpoints are PHP files u
 | 9 | AI feature endpoints + internal AI gateway | 2 / 2.3 |
 | 10 | EdNet resources, workspace, CPD, credentials, public credential verification | 2 / 2.4 |
 | 11 | School seats, invoices, `/webhooks/flutterwave` | 2 / 2.5 |
+| 11b | Resource Hub items, library, reading progress, affiliate click, licence keys, `/webhooks/affiliate-postback` | 2 / 2.7 |
 | 12 | App tokens, outbound webhooks, OpenAPI file | 2 / 2.6 |
 | 13 | Olympiad (contests, registrations, submissions, leaderboard, certificates) | 3 / 3.1 |
 | 14 | Quests, word game, Q-Lang | 3 / 3.3 |
@@ -530,7 +544,8 @@ Plain SQL files in `database/migrations/`, applied by `scripts/db-migrate.php`. 
 | 101–110 | `ol_*` | 3.1 |
 | 111–115 | `mg_quest_*`, `mg_word_lists` | 3.3 |
 | 116–125 | `en_appraisal*`, `en_observations`, `en_development_goals`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications` | 3.4 |
-| 126+ | `en_tutors`, `en_bookings`, `en_payouts`, marketplace tables | 4 |
+| 126+ (placeholders 152–162) | `en_tutors`, `en_bookings`, `en_payouts`, marketplace tables | 4 |
+| 163–170 ✅ | `rs_*` Resource Hub tables (written early so the public catalogue works) | 0.6 / 2.7 |
 
 ---
 
@@ -588,17 +603,17 @@ A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
 
 | Step | Status | Notes |
 |---|---|---|
-| 0.1 Docs and repo | ◐ In progress | `scaffold.py` run (1,276 files); every doc filled (docs/, content outlines, infra, AI gateway); ADR-001–003 written. Still to do: README, legacy move |
-| 0.2 Environment and CI | ☐ | |
-| 0.3 Core includes | ☐ | |
-| 0.4 Foundation database | ☐ | |
-| 0.5 Design system | ☐ | |
-| 0.6 Public website | ☐ | |
+| 0.1 Docs and repo | ✅ Done | `scaffold.py` (1,360 files), every doc filled, README, legacy pages in `legacy/`, ADR-001–003 |
+| 0.2 Environment and CI | ◐ In progress | Docker stack, Makefile, dev router, smoke test done ([local-setup.md](./local-setup.md)); CI workflow still a template |
+| 0.3 Core includes | ◐ In progress | bootstrap, db, security, i18n, view, features, validate, audit, events done; unit tests to write |
+| 0.4 Foundation database | ✅ Done | 62 migrations applied on MariaDB 11.8; migrate/seed scripts; reference seeds |
+| 0.5 Design system | ◐ In progress | Tokens, components and public layouts done; band themes and `/admin/ui` gallery to do |
+| 0.6 Public website | ✅ Done | All public pages, contact and school-demo forms; smoke test passes (70 URLs) |
 | 0.7 Auth and consent | ☐ | |
 | 0.8 Dashboards and account | ☐ | |
 | 0.9 Billing and entitlements | ☐ | |
 | 0.10 Admin, safeguarding, support | ☐ | |
 | 1.1–1.7 MVP | ☐ | |
 | L.1–L.4 Launch | ☐ | |
-| 2.1–2.6 Phase 2 | ☐ | |
+| 2.1–2.7 Phase 2 | ☐ | Includes Resource Hub library and affiliates (2.7) |
 | 3.1–3.6 Phase 3 | ☐ | |

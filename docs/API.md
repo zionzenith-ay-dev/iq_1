@@ -519,6 +519,22 @@ Adult educators only. Roles: **E** educator (individual or school member) · **A
 
 ---
 
+### 8.16 Resource Hub (step 2.7; public catalogue pages live since 0.6)
+
+| Method | Path | Purpose | Roles |
+|---|---|---|---|
+| GET | `/v1/resource-hub/items?category=&source=&level=&age=` (source: own or affiliate) | Catalogue (affiliate URLs never included) | P, L, G, T |
+| GET | `/v1/resource-hub/item?slug=` | Item detail; `affiliateLink` only for signed-in adults | P, G, T, S |
+| GET | `/v1/resource-hub/library?learnerId=` | A learner's or adult's library | L (own), G (children), T |
+| POST | `/v1/resource-hub/library` | Grant an item: guardian approval, school licence (Idempotency-Key) | G, S |
+| PUT | `/v1/resource-hub/reading-progress` | Save reader position and minutes (offline-sync capable) | L |
+| GET | `/v1/resource-hub/affiliate-click?item=` | Record an adult's click (token, hashed IP) and redirect to the partner; 403 for learners and visitors | G, T, S |
+| GET | `/v1/resource-hub/licence-keys?libraryItemId=` | Reveal a software licence key to the owner | G, T, S |
+| POST | `/webhooks/affiliate-postback` | Partner conversion postback (signature per partner) → `rs_affiliate_conversions` | Partner |
+| POST | `/admin/api/v1/resource-hub/*` | Catalogue, safety/privacy review, partners, conversion import | ST |
+
+Rules: affiliate links never appear in responses to learner tokens or sessions; every affiliate response includes `disclosure` text; purchases of own items use `/v1/billing/checkout-sessions` with a `resource` product.
+
 ## 9. Realtime API
 
 ### 9.1 Connection

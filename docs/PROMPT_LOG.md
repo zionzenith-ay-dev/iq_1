@@ -22,7 +22,8 @@
 | PL-005 | 2026-11-18 | Client / product owner | Confirm understanding of `docs/new-saas-doc-guide.md` | Answer only (no files); listed conflicts with existing docs | — |
 | PL-006 | 2026-11-18 | Client / product owner | Apply fixed decisions (PHP + MariaDB, self-hosted AI, names, ages 5–18, new pricing) to all files; write the dev timeline `a0_dev.md` | All `docs/*.md`, `index_ok2.php`, new `docs/a0_dev.md` | `8e9506f` |
 | PL-007 | 2026-11-18 | Client / product owner | Write and run `scaffold.py` (placeholders only); TechKids course list; StudyMate levels Elementary → A-Level | `scaffold.py` + 1,276 placeholder files, 4 generated docs | `78a9dcd` |
-| PL-008 | 2026-11-18 | Client / product owner | Ensure all doc files have the ideal content | Every placeholder doc filled: 48 in `docs/`, 81 content outlines, 16 infra/AI-gateway/legacy/sandbox docs | Commits from `docs: fill …` series |
+| PL-008 | 2026-11-18 | Client / product owner | Ensure all doc files have the ideal content | Every placeholder doc filled: 48 in `docs/`, 81 content outlines, 16 infra/AI-gateway/legacy/sandbox docs | `docs: fill …` series (ending `9845e79`) |
+| PL-009 | 2026-11-18 | Client / product owner | README, legacy move, Resource Hub module, local setup and testing, initial migrations and DB files, public pages, more TechKids courses | Foundation code, 62 migrations, seeds, public website, Docker stack, docs | Commits after `9845e79` (see git log) |
 
 ### A.2 Entries
 
@@ -208,7 +209,34 @@
 - Content outlines for 18 TechKids courses, 4 StudyMate levels with 36 subjects, 9 exams, 5 MindGames titles, Olympiad, 6 EdNet CPD courses, resource library and skill graph.
 - All relative links checked (0 broken); `scaffold.py --check` still 1276/1276.
 
-**Outputs:** docs across the repo · **Commit:** the commit that adds this entry
+**Outputs:** docs across the repo · **Commit:** `9845e79`
+
+---
+
+#### PL-009 — README, legacy move, Resource Hub, local setup, migrations, public pages, more TechKids courses
+
+**Prompt (verbatim):**
+
+> write the README and move the legacy pages to legacy/
+> then add the resource module ( ebooks, software and other edTools - own and affiliate) into the saas. Then ensure you include the local setup of this saas on local machine with the clear steps to test the saas
+>
+> Then go ahead to write the initial migrate and DB files as well as the frontend public pages
+>
+> Also ensure that the techkid courses include Data analysis, networking, project mgt, digital marketing, business dev, business intelligence and IoT&robotics
+
+**Interpretation and assumptions**
+- "Resource module" = a new **Resource Hub** (eBooks, eWorkbooks, software, ed-tools, kits), separate from EdNet's teaching-resources library. Own items are included in plan tiers or sold one-off; affiliate items carry a disclosure and their links are shown **only to signed-in adults**, never to children. Public catalogue now; library, reader, purchases and affiliate tracking in new step 2.7.
+- "Initial migrate and DB files" = the migrate and seed scripts, all phase-0 tables, plus the tables the public site reads (levels/subjects, TechKids courses, exams, Resource Hub) — 62 migrations — and the reference seeds. Remaining migrations stay placeholders (skipped, not recorded) until their steps.
+- "Frontend public pages" = every step-0.6 public page, server-rendered with templates, design-system CSS and copy in `lang/`; pre-launch calls to action point to the pilot/waitlist because sign-up isn't built yet. Legal pages are marked as drafts pending legal review.
+- TechKids: Digital Marketing already existed; added Data Analysis, Computer Networking, Project Management, Business Development, Business Intelligence; Robotics became IoT and Robotics (23 courses). Tiers and ages remain proposals.
+
+**Verification**
+- Migrations and seeds applied on MariaDB 11.8 (idempotent re-runs, `--check` clean); price book checked to the naira.
+- `make up / migrate / seed-demo / smoke / fresh` on the Docker stack and the no-Docker PHP built-in server path; 70 public URLs pass; pages rendered in Chromium at desktop and phone sizes with no console errors.
+- Bugs found and fixed during testing: an Nginx `try_files` pattern that served PHP source (also corrected in the docs; the smoke test now fails if source is exposed); a template-variable collision that renamed every form field; sessions started after output for returning visitors; pricing copy lookups for dotted plan codes; desktop navigation hidden inside `<details>`.
+- In the sandbox, image builds couldn't reach Debian's mirror or PECL, so a test image with the same PHP version and settings was used; the committed Dockerfile builds normally on an open network.
+
+**Outputs:** see the commit messages after `9845e79`
 
 ---
 

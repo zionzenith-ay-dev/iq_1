@@ -40,6 +40,12 @@ First name or nickname only; birth year and month (not full date); no photos of 
 - Teachers message classes, visible to the school; tutor contact only through booked, platform-hosted sessions, recorded with consent or with a guardian present.
 - Ed-Connect (communities, mentoring, jobs) is adults only.
 
+## 5b. Resource Hub and affiliate rules
+
+- Children never see shopping or affiliate links; learners see only items granted to their library.
+- Every item passes an age-suitability review; software and ed-tools also pass a privacy review (no ads to children, no data collection without proper consent).
+- Affiliate links are shown only to signed-in adults, always with a disclosure; no child data is ever sent to partners. Full policy: [resource-hub.md §4](./resource-hub.md).
+
 ## 6. Moderation and reporting
 
 - Text filters on every user-generated text; AI safety classifier on AI inputs and outputs.

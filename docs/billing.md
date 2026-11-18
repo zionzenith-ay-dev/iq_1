@@ -50,6 +50,12 @@ Daily 02:00 WAT: provider settlements vs `bil_payments` vs ledger; differences o
 
 MRR movements (new, expansion, contraction, churn, reactivation), ARPA by plan, involuntary churn, payment success by method — definitions in the business guide Part 6.
 
+## 9b. Resource Hub revenue
+
+- **Own items:** included in a plan tier (`rs_items.included_in_tier`) or sold one-off as `cat_products` kind `resource`; one-off purchases use the normal checkout, create ledger entries and grant `rs_library_items`.
+- **Affiliate commissions:** non-recurring revenue recorded from `rs_affiliate_conversions` when approved; reconciled monthly against partner statements; reversals create reversing ledger entries. Reported separately from MRR.
+- Decisions: which items each plan includes and one-off prices (D-14); partner terms (D-15).
+
 ## 10. Tests required
 
-Paid, failed, duplicate webhook, refund, renewal, dunning to grace to Free, upgrade with proration, Family child limit, school seats reassignment, VAT on invoice.
+Paid, failed, duplicate webhook, refund, renewal, Resource Hub one-off purchase and affiliate conversion reversal, dunning to grace to Free, upgrade with proration, Family child limit, school seats reassignment, VAT on invoice.

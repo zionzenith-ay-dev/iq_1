@@ -34,7 +34,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** docker compose serves a page on localhost:8080; CI green
 
-41 files:
+42 files:
 
 - `.editorconfig` — Editor settings
 - `.env.example` — Environment variables (no secrets)
@@ -67,6 +67,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `infra/compose.yml` — Local stack: Nginx, PHP-FPM 8.3, MariaDB 11.8, Redis 7, Mailpit
 - `infra/docker/nginx/default.conf` — Nginx: clean URLs rewritten to PHP-FPM, partials denied, security headers
 - `infra/docker/php/Dockerfile` — PHP-FPM 8.3 image (pdo_mysql, redis, sodium, intl, opcache)
+- `infra/docker/php/php.ini` — PHP settings for the image (UTC, limits, sessions, OPcache)
 - `infra/github/ci.yml.template` — CI workflow template (copy to .github/workflows/ci.yml when tests exist)
 - `infra/terraform/README.md` — Terraform layout
 - `infra/terraform/main.tf` — Cloud resources (Terraform)

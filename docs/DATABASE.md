@@ -4,7 +4,7 @@
 >
 > **Technology:** **MariaDB 11.8 LTS** with InnoDB, used from plain PHP 8.3 through PDO (no framework, no ORM). Redis 7 for sessions, cache, queues and leaderboards. Object storage for files.
 >
-> **Last updated:** 2026-11-18
+> **Last updated:** 2026-11-18 · **Status of migrations:** 62 written and applied (phase 0 tables + tables the public site reads, incl. `rs_`); the rest are placeholders until their steps
 
 ---
 
@@ -61,7 +61,7 @@ flowchart LR
 | **Table names** | `<prefix>_<plural_noun>`, `snake_case`; one **prefix per module** (§3). A module's functions write only its own prefix |
 | **Foreign keys** | Inside a module only. Across modules, IDs are plain `UUID` columns (no FK), so modules stay independent |
 | **Tenancy** | Every tenant-scoped table has `org_id UUID NOT NULL` and is accessed only through the tenant-scoped helpers (§6) |
-| **Time** | `DATETIME(3)` in **UTC**, written by PHP (`gmdate`). `created_at`, `updated_at` on every table. Learner time zone kept on the profile |
+| **Time** | `DATETIME(3)` in **UTC**: every connection sets `time_zone = '+00:00'` (`db()`), so `DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)` stores UTC (MariaDB doesn't allow `UTC_TIMESTAMP` in `ON UPDATE`). `created_at`, `updated_at` on every table. Learner time zone kept on the profile |
 | **Money** | `amount_minor BIGINT` + `currency CHAR(3)`. ₦4,500.00 is stored as `450000` + `NGN`. Never floats |
 | **Enums** | `VARCHAR(…)` + `CHECK (col IN (…))` (easy to extend in a migration) |
 | **Flexible data** | `JSON` (MariaDB validates with `JSON_VALID`) only for genuinely flexible payloads; validated in PHP before writing |
@@ -99,6 +99,8 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Classroom | `cls_` | `cls_classes`, `cls_class_members`, `cls_assignments`, `cls_assignment_results` |
 | Notifications | `ntf_` | `ntf_templates`, `ntf_preferences`, `ntf_deliveries` (partitioned) |
 | Safeguarding | `sg_` | `sg_reports`, `sg_cases`, `sg_case_actions`, `sg_blocks`, `sg_moderation_queue` |
+| Resource Hub | `rs_` | `rs_categories`, `rs_items`, `rs_affiliate_partners`, `rs_affiliate_clicks`, `rs_affiliate_conversions`, `rs_library_items`, `rs_licence_keys`, `rs_reading_progress` |
+| Support | `sup_` | `sup_tickets`, `sup_ticket_messages` |
 | AI usage | `ai_` | `ai_conversations`, `ai_messages`, `ai_usage` (partitioned), `ai_feedback`, `ai_safety_events` |
 | Analytics | `an_` | `an_learning_events` (partitioned), `an_daily_learner_activity`, `an_item_stats` |
 | Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |
@@ -1038,6 +1040,147 @@ CREATE TABLE aud_audit_log (
   PRIMARY KEY (id, at), KEY ix_aud_target (target_type, target_id)
 ) PARTITION BY RANGE COLUMNS (at) (PARTITION p2027 VALUES LESS THAN ('2028-01-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
 -- The app's DB user has INSERT and SELECT only on aud_audit_log (no UPDATE/DELETE).
+```
+
+---
+
+### 5.15 Resource Hub (`rs_`)
+
+IQSkool's own and affiliate eBooks, software, ed-tools and kits. Rules: [resource-hub.md](./resource-hub.md). These are the applied migrations 163–170.
+
+```sql
+CREATE TABLE IF NOT EXISTS rs_categories (
+  code VARCHAR(30) PRIMARY KEY,
+  name VARCHAR(80) NOT NULL,
+  kind VARCHAR(12) NOT NULL CHECK (kind IN ('ebook','eworkbook','software','edtool','kit','other')),
+  summary VARCHAR(255) NOT NULL DEFAULT '',
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_items (
+  id UUID PRIMARY KEY,
+  slug VARCHAR(100) NOT NULL,
+  category_code VARCHAR(30) NOT NULL,
+  ownership VARCHAR(10) NOT NULL CHECK (ownership IN ('own','affiliate')),
+  title VARCHAR(200) NOT NULL,
+  summary VARCHAR(600) NOT NULL DEFAULT '',
+  creator VARCHAR(160) NULL,
+  levels JSON NOT NULL DEFAULT '[]',
+  subjects JSON NOT NULL DEFAULT '[]',
+  min_age TINYINT NOT NULL DEFAULT 5,
+  max_age TINYINT NOT NULL DEFAULT 18,
+  audience VARCHAR(10) NOT NULL DEFAULT 'learner' CHECK (audience IN ('learner','parent','teacher','school')),
+  format VARCHAR(12) NOT NULL CHECK (format IN ('epub','pdf','web_app','download','licence_key','physical')),
+  cover_ref VARCHAR(255) NULL,
+  file_ref VARCHAR(255) NULL,
+  included_in_tier VARCHAR(8) NULL CHECK (included_in_tier IN ('free','pro','elite','genius')),
+  price_minor BIGINT NULL,
+  currency CHAR(3) NULL,
+  affiliate_partner_id UUID NULL,
+  affiliate_url VARCHAR(500) NULL,
+  licence VARCHAR(60) NOT NULL DEFAULT 'iqskool',
+  safety_reviewed_by UUID NULL,
+  safety_reviewed_at DATETIME(3) NULL,
+  privacy_reviewed_at DATETIME(3) NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','coming_soon','retired')),
+  sort_order SMALLINT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_item_slug (slug),
+  KEY ix_item_browse (status, category_code, ownership),
+  FULLTEXT KEY ft_item (title, summary),
+  CONSTRAINT fk_item_cat FOREIGN KEY (category_code) REFERENCES rs_categories(code),
+  CONSTRAINT ck_item_affiliate CHECK (ownership = 'own' OR affiliate_url IS NOT NULL)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_affiliate_partners (
+  id UUID PRIMARY KEY,
+  name VARCHAR(160) NOT NULL,
+  programme VARCHAR(160) NOT NULL DEFAULT '',
+  website VARCHAR(255) NULL,
+  commission_bps INT NOT NULL DEFAULT 0,
+  cookie_days SMALLINT NOT NULL DEFAULT 30,
+  payout_terms VARCHAR(255) NOT NULL DEFAULT '',
+  contract_ref VARCHAR(120) NULL,
+  privacy_reviewed_at DATETIME(3) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','active','paused','ended')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_affiliate_clicks (
+  id UUID PRIMARY KEY,
+  item_id UUID NOT NULL,
+  partner_id UUID NOT NULL,
+  user_id UUID NOT NULL,
+  click_token CHAR(32) NOT NULL,
+  ip_hash BINARY(32) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_click_token (click_token),
+  KEY ix_click_partner (partner_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
+  id UUID PRIMARY KEY,
+  partner_id UUID NOT NULL,
+  click_token CHAR(32) NULL,
+  partner_ref VARCHAR(120) NOT NULL,
+  sale_minor BIGINT NOT NULL,
+  commission_minor BIGINT NOT NULL,
+  currency CHAR(3) NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','paid','reversed')),
+  reported_at DATETIME(3) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_conversion (partner_id, partner_ref)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_library_items (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NULL,
+  user_id UUID NULL,
+  item_id UUID NOT NULL,
+  source VARCHAR(16) NOT NULL CHECK (source IN ('plan','purchase','school','free','guardian_approved')),
+  granted_by UUID NULL,
+  granted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  expires_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_lib_learner (learner_id),
+  KEY ix_lib_user (user_id),
+  KEY ix_lib_org (org_id),
+  CONSTRAINT fk_lib_item FOREIGN KEY (item_id) REFERENCES rs_items(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_licence_keys (
+  id UUID PRIMARY KEY,
+  item_id UUID NOT NULL,
+  key_enc VARBINARY(512) NOT NULL,
+  library_item_id UUID NULL,
+  assigned_at DATETIME(3) NULL,
+  expires_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_key_item (item_id, library_item_id),
+  CONSTRAINT fk_key_item FOREIGN KEY (item_id) REFERENCES rs_items(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rs_reading_progress (
+  learner_id UUID NOT NULL,
+  item_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  position VARCHAR(120) NOT NULL DEFAULT '',
+  percent TINYINT NOT NULL DEFAULT 0,
+  minutes_read INT NOT NULL DEFAULT 0,
+  last_read_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, item_id),
+  CONSTRAINT fk_rp_item FOREIGN KEY (item_id) REFERENCES rs_items(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 ```
 
 ---
