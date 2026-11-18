@@ -73,7 +73,7 @@ flowchart LR
 | **Events** | State changes other modules care about write a `sys_outbox` row **in the same transaction** |
 | **SQL location** | All SQL in `includes/<subject>_functions.php`, PDO prepared statements with `?` placeholders only |
 
-Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3)` and `updated_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3) ON UPDATE UTC_TIMESTAMP(3)` unless shown otherwise; they are omitted for brevity.
+Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3)` and `updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)` unless shown otherwise; they are omitted for brevity.
 
 ---
 
@@ -449,7 +449,7 @@ CREATE TABLE bil_provider_events (                     -- raw webhooks, stored b
   provider         VARCHAR(12) NOT NULL,
   provider_event_id VARCHAR(100) NOT NULL,
   payload          JSON NOT NULL,
-  received_at      DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  received_at      DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   processed_at     DATETIME(3) NULL,
   UNIQUE KEY uq_provider_event (provider, provider_event_id)
 );
@@ -589,7 +589,7 @@ CREATE TABLE sm_roadmap_steps (
 -- High volume: monthly range partitions (no foreign keys on partitioned tables in InnoDB)
 CREATE TABLE sm_attempts (
   id               UUID NOT NULL,
-  created_at       DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  created_at       DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   org_id           UUID NOT NULL,
   learner_id       UUID NOT NULL,
   item_id          UUID NOT NULL,
@@ -714,7 +714,7 @@ CREATE TABLE ep_cbt_responses (
   item_id          UUID NOT NULL,
   response         JSON NULL,
   flagged          BOOLEAN NOT NULL DEFAULT FALSE,
-  answered_at      DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  answered_at      DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (session_id, item_id),
   CONSTRAINT fk_resp_session FOREIGN KEY (session_id) REFERENCES ep_cbt_sessions(id) ON DELETE CASCADE
 );
@@ -1002,7 +1002,7 @@ CREATE TABLE ai_conversations (
   context_ref JSON NULL, model_deployment VARCHAR(60) NOT NULL
 );
 CREATE TABLE ai_usage (
-  id UUID NOT NULL, created_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), org_id UUID NOT NULL,
+  id UUID NOT NULL, created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), org_id UUID NOT NULL,
   feature VARCHAR(24) NOT NULL, model_deployment VARCHAR(60) NOT NULL,
   prompt_tokens INT NOT NULL, completion_tokens INT NOT NULL, gpu_ms INT NULL, cached BOOLEAN NOT NULL DEFAULT FALSE,
   PRIMARY KEY (id, created_at), KEY ix_aiu_org (org_id, created_at)
@@ -1017,21 +1017,21 @@ CREATE TABLE ai_safety_events (id UUID PRIMARY KEY, conversation_id UUID NOT NUL
 CREATE TABLE sys_outbox (
   id UUID PRIMARY KEY, aggregate_type VARCHAR(40) NOT NULL, aggregate_id UUID NOT NULL,
   event_type VARCHAR(60) NOT NULL, event_version TINYINT NOT NULL DEFAULT 1, payload JSON NOT NULL, org_id UUID NULL,
-  occurred_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), published_at DATETIME(3) NULL,
+  occurred_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), published_at DATETIME(3) NULL,
   is_pending TINYINT AS (IF(published_at IS NULL, 1, NULL)) VIRTUAL,
   KEY ix_outbox_pending (is_pending, occurred_at)
 );
 CREATE TABLE sys_inbox_dedup (consumer VARCHAR(60) NOT NULL, event_id UUID NOT NULL,
-  processed_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), PRIMARY KEY (consumer, event_id));
+  processed_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), PRIMARY KEY (consumer, event_id));
 CREATE TABLE sys_idempotency_keys (principal_id UUID NOT NULL, idem_key VARCHAR(80) NOT NULL, request_hash BINARY(32) NOT NULL,
   response_status SMALLINT NULL, response_body JSON NULL, expires_at DATETIME(3) NOT NULL, PRIMARY KEY (principal_id, idem_key));
 CREATE TABLE sys_feature_switches (code VARCHAR(60) PRIMARY KEY, enabled BOOLEAN NOT NULL DEFAULT FALSE,
   depends_on JSON NOT NULL DEFAULT '[]', early_access_org_ids JSON NOT NULL DEFAULT '[]');
 CREATE TABLE sys_migrations (version VARCHAR(10) PRIMARY KEY, name VARCHAR(120) NOT NULL, checksum CHAR(64) NOT NULL,
-  applied_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3));
+  applied_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3));
 
 CREATE TABLE aud_audit_log (
-  id UUID NOT NULL, at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  id UUID NOT NULL, at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   actor_type VARCHAR(8) NOT NULL, actor_id UUID NULL, org_id UUID NULL,
   action VARCHAR(60) NOT NULL,                          -- consent.revoke, learner.export, admin.refund
   target_type VARCHAR(30) NULL, target_id UUID NULL, ip_hash BINARY(32) NULL, details JSON NULL,

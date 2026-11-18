@@ -1,4 +1,4 @@
-# TechKids course: System Administration and Networking
+# TechKids course: System Administration (Linux and servers)
 
 > Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
@@ -15,7 +15,7 @@
 
 - Use the Linux command line
 - Manage users, files and services
-- Set up networks and web servers
+- Run web and database servers
 - Monitor, back up and automate
 
 ## Modules
@@ -23,9 +23,9 @@
 1. Linux basics
 2. Files and permissions
 3. Users and processes
-4. Networking
-5. Web servers
-6. Scripting
+4. Services and logs
+5. Web and database servers
+6. Scripting and automation
 7. Backups and monitoring
 
 Each module: short lessons, guided exercises with visible tests (hidden tests on the server), a quiz, and a badge.

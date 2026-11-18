@@ -60,6 +60,7 @@ STEPS: dict[str, tuple[str, str]] = {
     "2.4": ("EdNet v1", "Plan with AI, assign resource, approve report comments, verify certificate"),
     "2.5": ("Schools at scale and bulk plans", "600-learner school invoiced ₦2,100,000/year; seats reassignable"),
     "2.6": ("App and partner API foundation", "Every endpoint tested against openapi.yaml"),
+    "2.7": ("Resource Hub (eBooks, software, ed-tools; own and affiliate)", "Own eBooks readable offline; affiliate catalogue with disclosures; affiliate links shown to adults only; commissions reconciled"),
     "3.1": ("Olympiad", "Season 1 end to end; 10,000 contestants in load test"),
     "3.2": ("Code runner and TechKids Elite/Genius", "Sandbox escape and exhaustion tests pass"),
     "3.3": ("Q-Code Quest, word-tile game, Q-Lang", "Server replay for stars; tile bag never sent to client"),
@@ -83,15 +84,20 @@ TECHKIDS_COURSES = [
     ("media-production", "Media Production (video, audio, animation)", 12, 18, "pro"),
     ("computer-literacy", "Computer Literacy and Microsoft Office", 8, 18, "pro"),
     ("digital-marketing", "Digital Marketing for Young Entrepreneurs", 14, 18, "pro"),
+    ("data-analysis", "Data Analysis (spreadsheets to dashboards)", 12, 18, "pro"),
+    ("project-management", "Project Management", 13, 18, "pro"),
+    ("business-development", "Business Development and Entrepreneurship", 14, 18, "pro"),
     ("java", "Java Programming", 13, 18, "elite"),
     ("mobile-app-development", "Mobile App Development", 13, 18, "elite"),
     ("game-development", "Game Development", 12, 18, "elite"),
-    ("robotics", "Robotics (virtual and kits)", 8, 18, "elite"),
+    ("iot-and-robotics", "IoT and Robotics (virtual and kits)", 8, 18, "elite"),
+    ("networking", "Computer Networking", 13, 18, "elite"),
+    ("business-intelligence", "Business Intelligence (Power BI-style dashboards)", 15, 18, "elite"),
     ("data-science", "Data Science", 15, 18, "genius"),
     ("ai-engineering", "AI Engineering", 15, 18, "genius"),
     ("cloud-computing", "Cloud Computing", 15, 18, "genius"),
     ("cybersecurity", "Cybersecurity", 14, 18, "genius"),
-    ("sysadmin", "System Administration and Networking", 15, 18, "genius"),
+    ("sysadmin", "System Administration (Linux and servers)", 15, 18, "genius"),
     ("web3", "Web3 (blockchain, smart contracts, dApps)", 16, 18, "genius"),
 ]
 
@@ -181,6 +187,8 @@ for url, purpose in [
     ("/olympiad", "Olympiad landing page"),
     ("/mindgames", "MindGames landing page"),
     ("/ednet", "EdNet landing page for educators and schools"),
+    ("/resource-hub", "Resource Hub: eBooks, software and ed-tools (IQSkool and partner picks)"),
+    ("/resource-hub/item", "Resource detail (?slug=): own item or affiliate pick with disclosure"),
     ("/pricing", "Pricing tabs: individual (Pro/Elite/Genius), families, teachers, schools — from cat_prices"),
     ("/how-it-works", "Journeys per audience"),
     ("/parents", "Audience page for parents"),
@@ -312,6 +320,13 @@ for url, purpose in [("/tutor", "Tutor home"), ("/tutor/listing", "Marketplace l
     P(url, "tutor", 4, "4.x", purpose)
 P("/creator", "creator", 4, "4.x", "Creator drafts, review status, sales")
 P("/verify-certificate", "public", 2, "2.4", "Public certificate and credential verification")
+for url, roles, purpose in [("/library", "learner, guardian, teacher", "My library: eBooks, workbooks, software and tools I can use"),
+                            ("/library/read", "learner, guardian, teacher", "eBook reader (?id=): read-aloud, offline, progress"),
+                            ("/library/tool", "learner, guardian, teacher", "Launch a software or ed-tool item (?id=) with its licence"),
+                            ("/parent/library", "guardian", "Approve and buy Resource Hub items for each child")]:
+    P(url, roles, 2, "2.7", purpose, "docs/resource-hub.md")
+P("/admin/resource-hub", "staff (content)", 2, "2.7", "Resource Hub catalogue, safety review, licences", "docs/resource-hub.md")
+P("/admin/affiliates", "staff (finance)", 2, "2.7", "Affiliate partners, clicks, conversions, commission reconciliation", "docs/resource-hub.md")
 P("/olympiad/event", "public", 3, "3.1", "Public Olympiad event (?slug=)")
 P("/leaderboard", "public", 3, "3.1", "Public leaderboards (display names only)")
 P("/developers", "public", 3, "3.5", "Developer portal")
@@ -381,6 +396,7 @@ HANDLERS = {
     ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol",
                  "practicum-submit"],
     ("2.5", 2): ["seats-assign", "school-quote-request"],
+    ("2.7", 2): ["resource-purchase", "library-grant", "resource-item-save", "resource-item-review", "affiliate-partner-save", "affiliate-conversions-import"],
     ("3.1", 3): ["olympiad-register", "judge-mark", "appeal-submit"],
     ("3.4", 3): ["appraisal-cycle-create", "observation-save", "appraisal-sign-off", "post-create", "mentorship-request",
                  "job-post-create", "job-apply"],
@@ -422,6 +438,7 @@ API = {
                  "v1/public": ["credential-verify"]},
     ("2.5", 2): {"v1/school": ["seats", "invoices"]},
     ("2.6", 2): {"v1/auth": ["app-tokens"], "v1": ["webhook-subscriptions"]},
+    ("2.7", 2): {"v1/resource-hub": ["items", "item", "library", "reading-progress", "affiliate-click", "licence-keys"]},
     ("0.10", 0): {"v1/safety": ["reports", "blocks"],
                   "../admin/api/v1": ["catalog", "refunds", "safety-cases"]},
     ("1.1", 1): {"../admin/api/v1": ["content"]},
@@ -446,7 +463,7 @@ for (step, phase), groups in API.items():
                 spec="docs/API.md §8")
 
 for prov, phase, step in [("paystack", 0, "0.9"), ("flutterwave", 2, "2.5"), ("stripe", 3, "3.5"),
-                          ("whatsapp", 1, "1.5"), ("termii", 0, "0.7")]:
+                          ("whatsapp", 1, "1.5"), ("termii", 0, "0.7"), ("affiliate-postback", 2, "2.7")]:
     add(f"public/webhooks/{prov}.php", "webhook", phase, step, f"Inbound {prov} webhook (verify signature, store raw, process idempotently)",
         spec="docs/API.md §11")
 
@@ -462,6 +479,7 @@ INCLUDES = [
     ("audit_functions.php", 0, "0.3", "audit() append-only"),
     ("features_functions.php", 0, "0.3", "Feature switches, dependencies, early access"),
     ("i18n_functions.php", 0, "0.3", "t(), currency (₦), number and date formats"),
+    ("view_functions.php", 0, "0.3", "view(), render(), url(), asset(), public_page()"),
     ("api_functions.php", 0, "0.3", "api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json"),
     ("auth_functions.php", 0, "0.7", "Accounts, Argon2id, sessions, OTP, child PIN, devices, 2FA"),
     ("authz_functions.php", 0, "0.7", "require_role(), can(): role, relationship, entitlement, consent"),
@@ -498,6 +516,9 @@ INCLUDES = [
     ("ednet_cpd_functions.php", 2, "2.4", "CPD courses, enrolments, CPD log"),
     ("ednet_credentials_functions.php", 2, "2.4", "Certification exams, signed verifiable credentials"),
     ("school_functions.php", 2, "2.5", "Seats, school billing, reports"),
+    ("resourcehub_functions.php", 0, "0.6", "Resource Hub catalogue (public listing in 0.6; library, reader, purchases in 2.7)"),
+    ("affiliate_functions.php", 2, "2.7", "Affiliate partners, adult-only click tracking, conversions, commissions"),
+    ("site_functions.php", 0, "0.6", "Public-site helpers: page meta, module data, sitemap, contact/demo requests"),
     ("olympiad_functions.php", 3, "3.1", "Contests, registrations, submissions, results, integrity, certificates"),
     ("ednet_appraisal_functions.php", 3, "3.4", "Frameworks, cycles, observations, sign-off (no automated scoring)"),
     ("ednet_connect_functions.php", 3, "3.4", "Profiles, communities, mentoring, events, jobs"),
@@ -540,7 +561,7 @@ for d in ["img", "fonts", "audio"]:
     add(f"public/assets/{d}/.gitkeep", "keep", 0, "0.5", f"{d} assets")
 
 for loc in LOCALES:
-    for ns in ["common", "auth", "learner", "parent", "teach", "school", "admin", "bands"]:
+    for ns in ["common", "auth", "learner", "parent", "teach", "school", "admin", "bands", "marketing", "legal", "help"]:
         add(f"lang/{loc}/{ns}.php", "lang", 0 if loc == "en" else 3, "0.3" if loc == "en" else "3.5",
             f"Translations ({loc}) — {ns}", locale=loc)
 
@@ -596,6 +617,8 @@ MIGRATIONS = [
                 "en_appraisal_evidence", "en_development_goals", "en_communities", "en_posts", "en_mentorships",
                 "en_events", "en_job_posts", "en_applications"]),
     ("4.x", 4, ["en_tutors", "en_bookings", "en_payouts"]),
+    ("2.7", 2, ["rs_categories", "rs_items", "rs_affiliate_partners", "rs_affiliate_clicks", "rs_affiliate_conversions",
+                "rs_library_items", "rs_licence_keys", "rs_reading_progress"]),
 ]
 _n = 0
 for step, phase, tables in MIGRATIONS:
@@ -618,9 +641,10 @@ for f, phase, step, desc in [
     ("studymate_levels", 1, "1.1", "StudyMate levels and subjects"), ("tk_courses", 1, "1.3", "TechKids courses"),
     ("badges", 1, "1.4", "Badge definitions"), ("notification_templates", 1, "1.4", "Notification templates"),
     ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"),
-    ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials")]:
+    ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials"),
+    ("resource_categories", 0, "0.6", "Resource Hub categories")]:
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
-for f in ["users_per_role", "household_two_children", "school_two_classes", "studymate_sample", "techkids_sample"]:
+for f in ["users_per_role", "household_two_children", "school_two_classes", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
         "0.4" if f.startswith(("users", "household", "school")) else "1.1", f"Demo data: {f.replace('_', ' ')} (never in production)",
         seed=f)
@@ -648,6 +672,9 @@ add("content/olympiad/README.md", "content", 3, "3.1", "Olympiad seasons, proble
 for c in EDNET_CPD_COURSES:
     add(f"content/ednet/cpd/{c}/README.md", "content", 2, "2.4", f"EdNet CPD course: {c.replace('-', ' ').title()}")
 add("content/ednet/resources/README.md", "content", 2, "2.4", "EdNet resource library structure")
+for f, d in [("README", "Resource Hub catalogue policy"), ("ebooks/README", "IQSkool eBooks and eWorkbooks plan"),
+             ("software/README", "Software and ed-tools (own and affiliate)"), ("affiliates/README", "Affiliate partner programme")]:
+    add(f"content/resource-hub/{f}.md", "content", 2, "2.7", d)
 add("content/curriculum/skill-graph/README.md", "content", 1, "1.1", "Unified skill graph and framework mappings")
 
 # --------------------------------------------------------------------------------------
@@ -704,6 +731,10 @@ for f, phase, step, desc in [
 ]:
     add(f"scripts/{f}", "script", phase, step, desc)
 add("scripts/backup.sh", "shell", 0, "0.2", "Nightly mariabackup + off-site copy")
+add("scripts/sql_functions.php", "script", 0, "0.4", "SQL helpers shared by db-migrate.php and db-seed.php")
+add("scripts/dev-router.php", "script", 0, "0.2", "Router for the PHP built-in server (no-Docker local option)")
+add("scripts/smoke-test.php", "script", 0, "0.6", "Requests every public URL and checks status and title")
+add("Makefile", "text", 0, "0.2", "Shortcuts: up, down, migrate, seed, smoke, lint")
 add("scripts/md-to-docx.js", "js", 3, "3.6", "Build Word versions of business docs")
 
 # Tests: one unit test per includes file, one feature test per page, one per API group
@@ -777,7 +808,8 @@ for f, phase, step, desc in [
     ("observability.md", 3, "3.6", "Observability (P16)"), ("runbooks/README.md", 3, "3.6", "Runbooks index (P16)"),
     ("privacy-engineering.md", 3, "3.6", "Privacy engineering (P17)"), ("billing.md", 0, "0.9", "Billing (P18)"),
     ("tracking-plan.md", 1, "1.4", "Tracking plan (P19)"), ("integrations.md", 3, "3.5", "Integrations (P20)"),
-    ("localisation.md", 0, "0.3", "Localisation"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
+    ("localisation.md", 0, "0.3", "Localisation"), ("local-setup.md", 0, "0.2", "Local setup and how to test"),
+    ("resource-hub.md", 2, "2.7", "Resource Hub module and affiliate policy"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
     ("events/README.md", 0, "0.3", "Domain event payloads"), ("business/README.md", 0, "0.1", "Business docs (BZ prompts)"),
     ("decisions/ADR-000-template.md", 0, "0.1", "ADR template"), ("decisions/ADR-001-php-mariadb.md", 0, "0.1", "ADR-001"),
     ("decisions/ADR-002-payments.md", 0, "0.1", "ADR-002"), ("decisions/ADR-003-self-hosted-ai.md", 0, "0.1", "ADR-003"),

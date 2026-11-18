@@ -1,0 +1,17 @@
+-- IQSkool — DEMO Resource Hub items (local and staging only; never production)
+--
+-- File:    database/seeds/demo/resource_hub_samples.sql
+-- Step:    0.6 demo data so the public catalogue can be tested
+-- Load with: php scripts/db-seed.php --demo
+
+INSERT INTO rs_affiliate_partners (id, name, programme, website, commission_bps, cookie_days, payout_terms, status) VALUES ('6df51bd8-dd3a-5972-b0c0-3cab5c13b0fb', 'Example Partner (demo)', 'Demo affiliate programme', 'https://example.com', 1000, 30, 'Monthly, net 30 (demo)', 'active')
+  ON DUPLICATE KEY UPDATE name = VALUES(name), status = VALUES(status);
+
+INSERT INTO rs_items (id, slug, category_code, ownership, title, summary, creator, levels, subjects, min_age, max_age, audience, format, included_in_tier, price_minor, currency, affiliate_partner_id, affiliate_url, status, sort_order) VALUES ('36721498-7e99-5449-a19f-548d6fdd370a', 'sample-times-tables-adventure', 'ebooks', 'own', 'Sample: Times Tables Adventure', 'An illustrated read-along eBook that turns times tables into a market-day adventure.', 'IQSkool', '["elementary"]', '["mathematics"]', 6, 9, 'learner', 'epub', 'pro', NULL, NULL, NULL, NULL, 'published', 10)
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), status = VALUES(status), sort_order = VALUES(sort_order);
+INSERT INTO rs_items (id, slug, category_code, ownership, title, summary, creator, levels, subjects, min_age, max_age, audience, format, included_in_tier, price_minor, currency, affiliate_partner_id, affiliate_url, status, sort_order) VALUES ('7867fb33-3dba-5454-86dc-d4a64292c66f', 'sample-jss1-maths-workbook', 'eworkbooks', 'own', 'Sample: JSS 1 Mathematics eWorkbook', 'Term-by-term practice with worked solutions, matched to StudyMate Middle School.', 'IQSkool', '["middle-school"]', '["mathematics"]', 10, 13, 'learner', 'pdf', NULL, 150000, 'NGN', NULL, NULL, 'published', 20)
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), status = VALUES(status), sort_order = VALUES(sort_order);
+INSERT INTO rs_items (id, slug, category_code, ownership, title, summary, creator, levels, subjects, min_age, max_age, audience, format, included_in_tier, price_minor, currency, affiliate_partner_id, affiliate_url, status, sort_order) VALUES ('ae27c135-6a22-5508-ae1a-644aadf6a009', 'sample-lesson-planner', 'edtools', 'own', 'Sample: IQSkool Lesson Planner', 'Plan lessons by framework, class and week; part of EdNet for teachers.', 'IQSkool', '[]', '[]', 18, 18, 'teacher', 'web_app', 'pro', NULL, NULL, NULL, NULL, 'coming_soon', 30)
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), status = VALUES(status), sort_order = VALUES(sort_order);
+INSERT INTO rs_items (id, slug, category_code, ownership, title, summary, creator, levels, subjects, min_age, max_age, audience, format, included_in_tier, price_minor, currency, affiliate_partner_id, affiliate_url, status, sort_order) VALUES ('76d603c4-31af-5649-9708-0eed94912ec1', 'sample-partner-coding-kit', 'kits', 'affiliate', 'Sample: Partner coding robot kit', 'A demo affiliate listing to test disclosures and adult-only links.', 'Example Partner (demo)', '["middle-school","high-school"]', '["computer-studies"]', 10, 18, 'parent', 'physical', NULL, NULL, NULL, '6df51bd8-dd3a-5972-b0c0-3cab5c13b0fb', 'https://example.com/?ref=iqskool-demo', 'published', 40)
+  ON DUPLICATE KEY UPDATE title = VALUES(title), summary = VALUES(summary), status = VALUES(status), sort_order = VALUES(sort_order);

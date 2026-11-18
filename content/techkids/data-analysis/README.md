@@ -1,39 +1,39 @@
-# TechKids course: Robotics (virtual and kits)
+# TechKids course: Data Analysis (spreadsheets to dashboards)
 
 > Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 | Field | Value |
 |---|---|
-| Slug | `robotics` |
-| Ages | 8–18 (shown to learners in this range; band-adapted UI) |
-| Plan | Included in **Elite** (₦6,500/month); taster lessons free |
-| Duration | About 12 weeks at 2–3 sessions a week |
-| Runtime | Virtual robot simulator (WebGL); optional micro:bit/Arduino kits via WebSerial |
+| Slug | `data-analysis` |
+| Ages | 12–18 (shown to learners in this range; band-adapted UI) |
+| Plan | Included in **Pro** (₦4,500/month); taster lessons free |
+| Duration | About 10 weeks at 2–3 sessions a week |
+| Runtime | Spreadsheet labs in the browser; Pyodide (pandas) for older learners |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |
 
 ## Learning outcomes
 
-- Explain how sensors, motors and controllers work
-- Program robots to move and react
-- Solve challenges with algorithms
-- Build and test with kits (optional)
+- Ask good questions of data
+- Clean and organise data in spreadsheets
+- Summarise with formulas, pivots and charts
+- Present findings honestly
 
 ## Modules
 
-1. What is a robot
-2. Movement and motors
-3. Sensors
-4. Algorithms and loops
-5. Line following
-6. Obstacle avoidance
-7. Robot challenge
+1. Data around us
+2. Spreadsheets: formulas and functions
+3. Cleaning data
+4. Sorting, filtering and pivots
+5. Charts that tell the truth
+6. Intro to Python for data (14+)
+7. Presenting insights
 
 Each module: short lessons, guided exercises with visible tests (hidden tests on the server), a quiz, and a badge.
 
 ## Projects (Kanban milestones)
 
-- Virtual delivery robot
-- Line-following challenge
+- Class survey analysis
+- Naira price-tracker dashboard
 
 ## Assessment
 
