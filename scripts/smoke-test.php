@@ -59,6 +59,14 @@ foreach ($urls as $path) {
 printf("%-60s %s\n", '/this-page-does-not-exist (expect 404)', $status === 404 ? 'OK' : "FAIL: status $status");
 $fail += $status === 404 ? 0 : 1;
 
+// The web server must never serve partials or hidden files (Nginx, .htaccess, dev router). Apache answers .ht* with 403.
+foreach (['/.env', '/.htaccess', '/studymate/_level.php', '/legal/_legal', '/errors/_error.php'] as $path) {
+    [$status, $body] = fetch($base . $path);
+    $ok = in_array($status, [403, 404], true) && !str_contains($body, '<?php') && !str_contains($body, 'APP_KEY');
+    printf("%-60s %s\n", "$path (expect 403/404)", $ok ? 'OK' : "FAIL: status $status");
+    $fail += $ok ? 0 : 1;
+}
+
 // Every dashboard page must send visitors to /login (never 200, 500 or source code).
 $dashboards = json_decode((string) file_get_contents(IQS_ROOT . '/config/dashboards.json'), true);
 $dashFail = 0;

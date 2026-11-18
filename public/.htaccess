@@ -1,0 +1,38 @@
+# IQSkool — Apache rules (XAMPP, WAMP, MAMP, cPanel, Ubuntu apache2). Same behaviour as the Nginx config and the
+# PHP dev router: /pricing → pricing.php, /studymate → studymate/index.php, /sitemap.xml → sitemap.xml.php,
+# partials (_file.php) and hidden files (.env, .htaccess) are never served. Needs mod_rewrite and AllowOverride All.
+# The document root must be this public/ folder (see docs/local-setup.md §3).
+
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+# Folders such as /studymate are pages, not directory listings: don't redirect /studymate to /studymate/
+DirectorySlash Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Never serve partials or hidden files (anything whose name starts with "_" or ".")
+    RewriteRule (^|/)[._] - [R=404,L]
+
+    RewriteRule ^sitemap\.xml$ sitemap.xml.php [L]
+
+    # Real files (CSS, JS, images, robots.txt, manifest) are served as they are
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^ - [L]
+
+    # /path → path.php
+    RewriteCond %{REQUEST_FILENAME}.php -f
+    RewriteRule ^(.+?)/?$ $1.php [L]
+
+    # /path → path/index.php
+    RewriteCond %{REQUEST_FILENAME}/index.php -f
+    RewriteRule ^(.+?)/?$ $1/index.php [L]
+</IfModule>
+
+ErrorDocument 404 /errors/404.php
+
+<IfModule mod_headers.c>
+    <FilesMatch "\.(css|js|svg|png|jpg|webp|woff2)$">
+        Header set Cache-Control "public, max-age=604800"
+    </FilesMatch>
+</IfModule>

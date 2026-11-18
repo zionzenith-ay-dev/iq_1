@@ -1,0 +1,5 @@
+# IQSkool — safety net. If Apache serves this folder, the document root is set to the repository root, which would
+# expose .env, config and source files. Point the document root (or the XAMPP VirtualHost) at the public/ folder.
+# See docs/local-setup.md §3 (B2).
+Require all denied
+ErrorDocument 403 "IQSkool: set the web server's document root to the public/ folder (docs/local-setup.md section 3, B2)."

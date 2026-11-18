@@ -74,11 +74,21 @@ docker compose -f infra/compose.yml exec app php scripts/smoke-test.php http://w
 
 Emails (verification, password reset, guardian approval) appear in Mailpit at http://localhost:8025.
 
-## 3. Option B — without Docker
+## 3. Option B — without Docker (Nginx, XAMPP/Apache, or the PHP built-in server)
 
-**You need:** PHP 8.3 (extensions `pdo_mysql`, `mbstring`, `sodium`, `curl`; `redis` and `intl` optional), MariaDB 11.8, Git.
+Use this when you want IQSkool running straight on your own computer. Steps 1–2 are the same for every web server; then pick **one** of B1 (Nginx + PHP-FPM), B2 (XAMPP or any Apache) or B3 (PHP built-in server, quickest). All three serve the same clean URLs (`/pricing` → `pricing.php`, `/studymate` → `studymate/index.php`), hide partials (`_*.php`) and hidden files (`.env`), and use `public/errors/404.php`.
 
-1. Create the database and user (in the MariaDB client as root):
+**You need:** PHP 8.3 with `pdo_mysql`, `mbstring`, `sodium`, `curl`, `openssl` (`intl` and `redis` optional), **MariaDB 11.8** (10.7 is the oldest that works: the schema uses the `UUID` column type), and Git.
+
+| | B1 Nginx + PHP-FPM | B2 XAMPP / Apache | B3 Built-in server |
+|---|---|---|---|
+| Closest to production | Yes (same rules as Docker and live) | Close | No (one request at a time) |
+| Config file | `infra/nginx/iqskool-local.conf` | `public/.htaccess` + `infra/apache/iqskool-local.conf` | `scripts/dev-router.php` |
+| Good for | Linux and macOS developers | Windows, or if you already use XAMPP/WAMP/MAMP | A quick look, CI, demos |
+
+### Step 1 — database
+
+Create the database and user (in the MariaDB client as root, e.g. `sudo mariadb` or `mysql -u root -p`):
 
 ```sql
 CREATE DATABASE iqskool CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
@@ -86,11 +96,13 @@ CREATE USER 'iqskool'@'localhost' IDENTIFIED BY 'iqskool';
 GRANT ALL ON iqskool.* TO 'iqskool'@'localhost';
 ```
 
-2. Configure and load data. In `.env`, set `APP_KEY` to a long random string (Option C does this for you). Emails are written to `storage/mail/` (`MAIL_DRIVER=log`); read the newest one with `php scripts/dev/mail-last.php`.
+### Step 2 — settings and data
 
 ```bash
 cp .env.example .env
 ```
+
+In `.env`, set `APP_KEY` to a long random string (Option C does this for you) and `APP_URL` to the address you will open (`http://localhost:8080` for all three options below). Check `DB_HOST`, `DB_PORT`, `DB_USER` and `DB_PASS` match step 1. Emails are written to `storage/mail/` (`MAIL_DRIVER=log`); read the newest one with `php scripts/dev/mail-last.php`. The app reads `.env` itself, so you don't need to set variables in the web server.
 
 ```bash
 php scripts/db-migrate.php
@@ -100,13 +112,81 @@ php scripts/db-migrate.php
 php scripts/db-seed.php --demo
 ```
 
-3. Start the site with the built-in server and the dev router (same clean URLs as Nginx):
+The web server's user must be able to write to `storage/` (sessions, mail, logs, uploads). On Linux/macOS with Nginx or Apache:
+
+```bash
+sudo chown -R www-data:www-data storage
+```
+
+(macOS Homebrew runs as your own user, so skip this; on XAMPP for Windows nothing is needed.)
+
+### B1 — Nginx + PHP-FPM
+
+1. Install: Ubuntu/Debian `sudo apt install nginx php8.3-fpm php8.3-mysql php8.3-mbstring php8.3-curl php8.3-intl mariadb-server`; macOS `brew install nginx php@8.3 mariadb`.
+2. Copy the site config and set its `root` line to your checkout's `public/` folder (e.g. `root /home/you/iqskool/public;`). On macOS or Windows also change `fastcgi_pass` to `127.0.0.1:9000`.
+
+```bash
+sudo cp infra/nginx/iqskool-local.conf /etc/nginx/sites-available/iqskool
+```
+
+```bash
+sudo ln -s /etc/nginx/sites-available/iqskool /etc/nginx/sites-enabled/iqskool
+```
+
+```bash
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+(macOS: copy to `$(brew --prefix)/etc/nginx/servers/iqskool.conf`, then `brew services restart php@8.3 nginx`.)
+
+3. Nginx needs to read the folders on the way to `public/`. If your checkout is in your home folder and you get 403 or "File not found", run `chmod o+x ~` (or move the checkout to `/var/www/iqskool`).
+4. Open http://localhost:8080.
+
+### B2 — XAMPP (Windows, macOS, Linux) or any Apache
+
+IQSkool ships `public/.htaccess` with the URL rules, so Apache only needs **mod_rewrite**, **AllowOverride All** and a document root on the `public/` folder. A root `.htaccess` blocks everything if the document root is set to the repository folder by mistake (that would expose `.env`).
+
+1. **PHP version.** IQSkool targets PHP 8.3. Check yours with `C:\xampp\php\php.exe -v` (Windows) or `/Applications/XAMPP/bin/php -v` (macOS). Many XAMPP downloads ship PHP 8.2: the site uses no PHP 8.3-only functions so it should run, but that hasn't been tested, and `composer install` needs `--ignore-platform-req=php`. Prefer a PHP 8.3 build where you can.
+2. **PHP extensions.** In `xampp/php/php.ini` make sure these lines have no leading `;`: `extension=pdo_mysql`, `extension=mbstring`, `extension=curl`, `extension=openssl`, `extension=sodium`, `extension=intl`. Restart Apache after changes.
+3. **Database — don't use XAMPP's MySQL/MariaDB.** XAMPP bundles MariaDB 10.4, which can't create IQSkool's tables (the `UUID` type needs 10.7+). Install [MariaDB 11.8](https://mariadb.org/download/) separately, or run just the database in Docker: `docker run -d --name iqskool-db -p 3307:3306 -e MARIADB_ROOT_PASSWORD=root -e MARIADB_DATABASE=iqskool -e MARIADB_USER=iqskool -e MARIADB_PASSWORD=iqskool mariadb:11.8` with `DB_PORT=3307` in `.env`. Leave XAMPP's MySQL stopped (or on a different port) so the two don't clash on 3306.
+4. **Put the code in place.** Clone into `C:\xampp\htdocs\iqskool` (Windows) or `/Applications/XAMPP/xamppfiles/htdocs/iqskool` (macOS). Run steps 1–2 above with XAMPP's PHP, e.g. `C:\xampp\php\php.exe scripts\db-migrate.php`.
+5. **Virtual host.** IQSkool's links start at `/`, so it must be served from the root of a host, not from `http://localhost/iqskool/public/`. Open `xampp/apache/conf/httpd.conf` and check these lines have no leading `#`:
+
+```
+LoadModule rewrite_module modules/mod_rewrite.so
+LoadModule headers_module modules/mod_headers.so
+Include conf/extra/httpd-vhosts.conf
+```
+
+Then paste `infra/apache/iqskool-local.conf` at the end of `xampp/apache/conf/extra/httpd-vhosts.conf`, change both `/path/to/iqskool/public` lines to your folder (forward slashes on Windows: `"C:/xampp/htdocs/iqskool/public"`), and restart Apache from the XAMPP Control Panel. The site is at **http://localhost:8080**; XAMPP's own page stays on http://localhost.
+
+6. **Ubuntu Apache instead of XAMPP:**
+
+```bash
+sudo apt install apache2 libapache2-mod-php8.3 php8.3-mysql php8.3-mbstring php8.3-curl php8.3-intl
+```
+
+```bash
+sudo cp infra/apache/iqskool-local.conf /etc/apache2/sites-available/iqskool.conf
+```
+
+Set the two paths in that file, then:
+
+```bash
+sudo a2enmod rewrite headers && sudo a2ensite iqskool && sudo systemctl reload apache2
+```
+
+### B3 — PHP built-in server (quickest)
 
 ```bash
 php -S localhost:8080 -t public scripts/dev-router.php
 ```
 
-4. In a second terminal:
+The dev router applies the same rules as Nginx and `.htaccess`. It handles one request at a time, so use it to look around, not to load-test.
+
+### Check it works (all three)
+
+In a second terminal, with the site running:
 
 ```bash
 php scripts/smoke-test.php http://localhost:8080
@@ -115,6 +195,18 @@ php scripts/smoke-test.php http://localhost:8080
 ```bash
 php scripts/auth-smoke.php http://localhost:8080
 ```
+
+`smoke-test` opens every public page and asset and checks that partials (`_*.php`), `.env` and `.htaccess` are never served; `auth-smoke` runs every sign-up, sign-in, child, checkout, course and tutor journey. Both must end with "passed". Then sign in with a demo account from section 5 (password `IQSkool-Demo-2026`).
+
+| Symptom | Cause and fix |
+|---|---|
+| Every page except `/` gives 404 (Apache) | mod_rewrite is off or `AllowOverride` isn't `All` — see B2 step 5 |
+| You see PHP source code in the browser | PHP isn't connected: on Nginx check `fastcgi_pass` matches your PHP-FPM socket/port; on Apache check PHP is loaded (XAMPP does this) |
+| "Forbidden … set the document root to the public/ folder" | The document root points at the repository folder; point it at `public/` |
+| 502 Bad Gateway (Nginx) | PHP-FPM isn't running: `sudo systemctl start php8.3-fpm` (macOS: `brew services start php@8.3`) |
+| Migration fails on `UUID` | MariaDB is older than 10.7 (XAMPP's bundled one) — use MariaDB 11.8, B2 step 3 |
+| "could not find driver" | `pdo_mysql` is off in `php.ini` |
+| Sign-in works but you're signed out on the next page | `storage/` isn't writable by the web server, or `APP_URL` doesn't match the address in the browser |
 
 ## 3a. Option C — Composer (one command per task)
 
@@ -286,6 +378,8 @@ App logs (JSON lines with request IDs) are in `storage/logs/app-YYYY-MM-DD.log`.
 | Start completely clean | `docker compose -f infra/compose.yml down -v` (deletes the database volume), then step 2 again |
 
 ## 7. How this was verified
+
+On 2026-11-18 (Option B): the site was served by real **Apache 2.4 + mod_php 8.3** using `public/.htaccess` and `infra/apache/iqskool-local.conf` (the XAMPP set-up), and by **Nginx + PHP-FPM 8.3** using `infra/nginx/iqskool-local.conf`, both against MariaDB 11.8 with settings from `.env` only. On each, `scripts/smoke-test.php` passed (74 URLs, the dashboard sign-in redirects, the branded 404, and partials, `.env` and `.htaccess` not served) and `scripts/auth-smoke.php` passed every journey. Pointing Apache at the repository root instead of `public/` returned the 403 guard page and did not serve `.env`. XAMPP itself (Windows/macOS) and PHP 8.2 were not available in the sandbox, so those were not run.
 
 On 2026-11-18 (sign-in and dashboards): migrations 171–178 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed all 98 checks (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in and account linking, child PIN and picture sign-in, courses and certificates, report sharing, appraisal), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors. The Docker stack (Nginx, PHP-FPM, MariaDB, Redis, Mailpit) passed `make smoke` and `make smoke-auth` the same day, with emails read from Mailpit.
 
