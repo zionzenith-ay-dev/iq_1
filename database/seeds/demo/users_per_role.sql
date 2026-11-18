@@ -6,7 +6,9 @@
 -- Staff accounts (admin, gamemgr, exammgr, safeguarding, support, finance) must pass two-step verification:
 --   php scripts/dev/totp.php admin@demo.iqskool.test   prints a setup key and the current 6-digit code.
 -- The learner (born May 2012) is linked to parent@demo with guardian consent; teacher@demo is also a parent
--- (shows the role switcher). Load with: php scripts/db-seed.php --demo
+-- (shows the role switcher). Child sign-in (step 0.7b): Kemi (8, teacher@demo's child) uses PIN 4826; Ada (6, parent@demo's
+-- child) uses the pictures lion, moon, star, football. A parent must first trust the device at /parent/devices.
+-- Load with: php scripts/db-seed.php --demo
 
 INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('c4c60b45-927c-5988-a767-64dea3eaa78e', 'learner@demo.iqskool.test', 'Tolu Learner', 'NG', 2012, 5, 'learner', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
@@ -104,3 +106,11 @@ INSERT IGNORE INTO prf_guardian_links (guardian_user_id, learner_id, relationshi
 INSERT IGNORE INTO prf_guardian_links (guardian_user_id, learner_id, relationship, is_primary) VALUES ('e2d8dde3-a2ed-57a7-94f3-9147679df535', '6addea38-579d-5659-9cc8-f215565eab70', 'parent', 1);
 INSERT INTO cns_consents (id, org_id, learner_id, guardian_user_id, scope, policy_version_id, method, granted_at) VALUES ('5d13d5ee-3665-56a0-a45d-491e24be613b', 'd6d47202-a3ea-5505-a4b7-2cfa6fe3607d', '2461c84f-ba83-566a-882b-0a9db2d7a100', '437c8f49-c842-52a4-99f5-164e492c5b74', 'account', '1955b671-fd2e-57e7-8b60-cf2d11b1ec81', 'guardian_email_link', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE granted_at = VALUES(granted_at);
+
+INSERT INTO prf_learner_profiles (id, org_id, user_id, pseudo_id, display_name, birth_year, birth_month, band) VALUES ('a76c91a4-d21e-50cb-86f7-7015496d4949', 'd6d47202-a3ea-5505-a4b7-2cfa6fe3607d', NULL, '4ff66d20-8468-5a28-8497-71b7eb97535c', 'Ada', 2020, 2, 'little')
+  ON DUPLICATE KEY UPDATE display_name = VALUES(display_name);
+INSERT IGNORE INTO prf_guardian_links (guardian_user_id, learner_id, relationship, is_primary) VALUES ('437c8f49-c842-52a4-99f5-164e492c5b74', 'a76c91a4-d21e-50cb-86f7-7015496d4949', 'parent', 1);
+INSERT INTO acc_learner_logins (learner_id, org_id, method, secret_hash) VALUES ('6addea38-579d-5659-9cc8-f215565eab70', '803bef41-476d-5c35-b8b9-b52d3fc948ff', 'pin', '$argon2id$v=19$m=65536,t=4,p=1$dFovTFp5bUFabi9lNjZ5dg$U6RHBeBY6hnul6SH4UgtuXN9towJlA9DH9Z0rbo2D9c')
+  ON DUPLICATE KEY UPDATE method = VALUES(method), secret_hash = VALUES(secret_hash), failed_attempts = 0, locked_until = NULL;
+INSERT INTO acc_learner_logins (learner_id, org_id, method, secret_hash) VALUES ('a76c91a4-d21e-50cb-86f7-7015496d4949', 'd6d47202-a3ea-5505-a4b7-2cfa6fe3607d', 'picture', '$argon2id$v=19$m=65536,t=4,p=1$SjJuWUE0Yy9ocEFnRlpuTw$EJkNzoT6T+JhiF6pb1dGD2/wguOFN7zDMvSWGi6YH9E')
+  ON DUPLICATE KEY UPDATE method = VALUES(method), secret_hash = VALUES(secret_hash), failed_attempts = 0, locked_until = NULL;

@@ -19,7 +19,12 @@ return [
     'rate_limit_scale'   => env('APP_ENV', 'production') === 'local' ? 10 : 1,   // looser limits for local testing only
     'token_ttl' => ['verify_email' => 86400, 'reset_password' => 1800, 'guardian_consent' => 7 * 86400],
     'staff_2fa_required' => env('STAFF_2FA_REQUIRED', '1') === '1',
-    'session_idle_minutes' => ['staff' => 30, 'default' => 720],
+    'session_idle_minutes' => ['staff' => 30, 'default' => 720, 'child' => 60],
+    // Child login (step 0.7b): children under 13 sign in on a guardian-trusted device with a PIN or picture password.
+    'child' => [
+        'max_failed' => 5, 'lockout_minutes' => 15, 'device_days' => 180, 'pin_min' => 4, 'pin_max' => 6,
+        'picture_length' => 4, 'device_cookie' => 'iqs_device', 'min_age' => 5, 'max_age' => 17,
+    ],
     'redirect_base' => rtrim((string) env('APP_URL', 'http://localhost:8080'), '/'),
 
     // OAuth / OpenID Connect providers. A provider is shown only when its client ID and secret are set.
@@ -30,6 +35,9 @@ return [
             'token_url' => 'https://oauth2.googleapis.com/token',
             'userinfo_url' => 'https://openidconnect.googleapis.com/v1/userinfo',
             'scope' => 'openid email profile', 'extra' => ['prompt' => 'select_account'],
+            'issuer' => ['https://accounts.google.com', 'accounts.google.com'],
+            'jwks_url' => 'https://www.googleapis.com/oauth2/v3/certs',
+            'discovery_url' => 'https://accounts.google.com/.well-known/openid-configuration',
         ],
         'facebook' => [
             'label' => 'Facebook', 'client_id' => env('FACEBOOK_CLIENT_ID', ''), 'client_secret' => env('FACEBOOK_CLIENT_SECRET', ''),
@@ -38,6 +46,7 @@ return [
             'token_url' => 'https://graph.facebook.com/' . env('FACEBOOK_GRAPH_VERSION', 'v23.0') . '/oauth/access_token',
             'userinfo_url' => 'https://graph.facebook.com/me?fields=id,name,email',
             'scope' => 'email,public_profile', 'extra' => [],
+            'appsecret_proof' => true,   // Graph calls carry HMAC-SHA256(access_token, app secret) — enable "Require App Secret" in Meta
         ],
         'linkedin' => [
             'label' => 'LinkedIn', 'client_id' => env('LINKEDIN_CLIENT_ID', ''), 'client_secret' => env('LINKEDIN_CLIENT_SECRET', ''),
@@ -45,6 +54,9 @@ return [
             'token_url' => 'https://www.linkedin.com/oauth/v2/accessToken',
             'userinfo_url' => 'https://api.linkedin.com/v2/userinfo',
             'scope' => 'openid profile email', 'extra' => [],
+            'issuer' => ['https://www.linkedin.com'],
+            'jwks_url' => 'https://www.linkedin.com/oauth/openid/jwks',
+            'discovery_url' => 'https://www.linkedin.com/oauth/.well-known/openid-configuration',
         ],
         // Local testing only: a fake provider served by the app itself (APP_ENV=local and AUTH_DEVMOCK=1).
         'devmock' => [

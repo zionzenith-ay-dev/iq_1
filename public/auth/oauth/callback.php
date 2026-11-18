@@ -1,18 +1,20 @@
 <?php
 /**
- * IQSkool — social sign-in callback (/auth/oauth/callback?provider=…&code=…&state=…).
- * Verifies state, exchanges the code server-side, then signs in, links a verified email, or asks the new user to
- * finish registration on /auth/social-complete. Roles: public · Step 0.7 · docs/auth-guide.md §4
+ * IQSkool — social sign-in callback (/auth/oauth/callback?code=…&state=…). Register exactly this URL with Google,
+ * Meta and LinkedIn: <APP_URL>/auth/oauth/callback. The provider comes from the session (saved with the state).
+ * Verifies state, exchanges the code server-side (PKCE), verifies the ID token (Google, LinkedIn), then signs in,
+ * links a verified email, links to the signed-in account (intent=link), or asks a new user to finish on
+ * /auth/social-complete. Roles: public · Step 0.7 · docs/auth-guide.md §7
  */
 declare(strict_types=1);
 
 require __DIR__ . '/../../../includes/bootstrap.php';
 
 session_boot();
-$provider = (string) ($_GET['provider'] ?? '');
+$provider = (string) ($_SESSION['oauth']['provider'] ?? ($_GET['provider'] ?? ''));
 $label = (string) (oauth_providers()[$provider]['label'] ?? ucfirst($provider));
 $intent = (string) ($_SESSION['oauth']['intent'] ?? 'login');
-$back = $intent === 'register' ? '/register' : '/login';
+$back = match ($intent) { 'register' => '/register', 'link' => '/account/security', default => '/login' };
 try {
     $profile = oauth_callback($provider, $_GET);
 } catch (Throwable $e) {
@@ -20,6 +22,16 @@ try {
     $key = match ($e->getMessage()) { 'oauth_state_mismatch' => 'state', 'oauth_denied' => 'denied', default => 'failed' };
     flash('error', t("auth.social.$key", ['provider' => $label]));
     redirect($back);
+}
+if ($profile['intent'] === 'link') {
+    $user = current_user();
+    if ($user === null || $user['id'] !== $profile['link_user']) {
+        flash('error', t('auth.social.state'));
+        redirect('/login');
+    }
+    $error = oauth_link($user['id'], $profile);
+    flash($error === '' ? 'success' : 'error', t($error === '' ? 'auth.social.linked' : "auth.social.$error", ['provider' => $label]));
+    redirect('/account/security');
 }
 $outcome = oauth_resolve($profile);
 if ($outcome['action'] === 'login') {

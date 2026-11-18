@@ -472,12 +472,25 @@
        "path": "/parent/children",
        "label": "Children",
        "icon": "users",
-       "step": "1.5",
-       "summary": "Children list and add a child",
+       "step": "0.7",
+       "summary": "Your children: add a child, change PIN or pictures, open reports",
        "features": [
         "Add child (under-13 profiles)",
         "Child login settings"
        ]
+      },
+      {
+       "path": "/children/add",
+       "label": "Add a child",
+       "icon": "user",
+       "step": "0.7",
+       "summary": "Add a child with a PIN or picture sign-in, or change a child's sign-in",
+       "features": [
+        "Child profile (first name only)",
+        "PIN or picture password",
+        "Records guardian consent"
+       ],
+       "hidden": true
       },
       {
        "path": "/parent/child",
@@ -557,8 +570,8 @@
        "path": "/parent/devices",
        "label": "Devices",
        "icon": "device",
-       "step": "1.5",
-       "summary": "Trusted devices",
+       "step": "0.7",
+       "summary": "Trusted devices where your children can sign in",
        "features": [
         "Child devices",
         "Sign out a device"

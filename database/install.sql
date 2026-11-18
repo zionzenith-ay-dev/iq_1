@@ -765,6 +765,36 @@ CREATE TABLE IF NOT EXISTS tk_courses (
   FULLTEXT KEY ft_course (title, summary)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 094_create_an_learning_events
+CREATE TABLE IF NOT EXISTS an_learning_events (
+  id UUID NOT NULL,
+  event_time DATETIME(3) NOT NULL,
+  org_id UUID NOT NULL,
+  subject_pseudo_id UUID NOT NULL,
+  band VARCHAR(8) NOT NULL,
+  country CHAR(2) NOT NULL DEFAULT 'NG',
+  module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet','library')),
+  verb VARCHAR(20) NOT NULL,
+  object_type VARCHAR(20) NOT NULL,
+  object_id VARCHAR(60) NOT NULL,
+  success BOOLEAN NULL,
+  score FLOAT NULL,
+  duration_ms INT NULL,
+  device_class VARCHAR(10) NULL,
+  network_type VARCHAR(10) NULL,
+  props JSON NULL,
+  PRIMARY KEY (id, event_time),
+  KEY ix_ev_subject_time (subject_pseudo_id, event_time),
+  KEY ix_ev_org_time (org_id, event_time),
+  KEY ix_ev_module (module, verb, event_time)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+PARTITION BY RANGE COLUMNS (event_time) (
+  PARTITION p2026 VALUES LESS THAN ('2027-01-01'),
+  PARTITION p2027_h1 VALUES LESS THAN ('2027-07-01'),
+  PARTITION p2027_h2 VALUES LESS THAN ('2028-01-01'),
+  PARTITION pmax VALUES LESS THAN (MAXVALUE)
+);
+
 -- 101_create_ep_exams
 CREATE TABLE IF NOT EXISTS ep_exams (
   code VARCHAR(30) PRIMARY KEY,
@@ -779,6 +809,306 @@ CREATE TABLE IF NOT EXISTS ep_exams (
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   FULLTEXT KEY ft_exam (name, full_name)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 106_create_mg_ratings
+CREATE TABLE IF NOT EXISTS mg_ratings (
+  learner_id UUID NOT NULL,
+  pool VARCHAR(20) NOT NULL,
+  rating FLOAT NOT NULL DEFAULT 1200,
+  rd FLOAT NOT NULL DEFAULT 350,
+  volatility FLOAT NOT NULL DEFAULT 0.06,
+  games INT NOT NULL DEFAULT 0,
+  peak_rating FLOAT NOT NULL DEFAULT 1200,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, pool),
+  KEY ix_rating_pool (pool, rating)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 107_create_mg_games
+CREATE TABLE IF NOT EXISTS mg_games (
+  id UUID PRIMARY KEY,
+  title VARCHAR(8) NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
+  mode VARCHAR(12) NOT NULL CHECK (mode IN ('vs_ai','casual','rated','tournament','daily','puzzle')),
+  time_control VARCHAR(12) NULL,
+  tournament_id UUID NULL,
+  result VARCHAR(20) NULL,
+  log_ref VARCHAR(255) NOT NULL DEFAULT '',
+  started_at DATETIME(3) NOT NULL,
+  finished_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_games_started (started_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 108_create_mg_game_participants
+CREATE TABLE IF NOT EXISTS mg_game_participants (
+  game_id UUID NOT NULL,
+  seat TINYINT NOT NULL,
+  learner_id UUID NULL,
+  ai_level TINYINT NULL,
+  score FLOAT NULL,
+  rating_delta FLOAT NULL,
+  PRIMARY KEY (game_id, seat),
+  KEY ix_gp_learner (learner_id),
+  CONSTRAINT fk_gp_game FOREIGN KEY (game_id) REFERENCES mg_games(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 123_create_en_cpd_courses
+CREATE TABLE IF NOT EXISTS en_cpd_courses (
+  id UUID PRIMARY KEY,
+  slug VARCHAR(80) NOT NULL,
+  title JSON NOT NULL,
+  category VARCHAR(30) NOT NULL,
+  audience VARCHAR(20) NOT NULL CHECK (audience IN ('educators','parents','school_leaders','childrens_homes','special_needs','management')),
+  format VARCHAR(10) NOT NULL DEFAULT 'self_paced' CHECK (format IN ('self_paced','cohort')),
+  cpd_hours DECIMAL(5,2) NOT NULL,
+  modules_count TINYINT NOT NULL DEFAULT 0,
+  accreditation JSON NULL,
+  product_code VARCHAR(60) NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','published','coming_soon','retired')),
+  sort_order INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_cpd_slug (slug)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 124_create_en_cpd_enrollments
+CREATE TABLE IF NOT EXISTS en_cpd_enrollments (
+  educator_id UUID NOT NULL,
+  course_id UUID NOT NULL,
+  org_id UUID NULL,
+  cohort_id UUID NULL,
+  progress_pct FLOAT NOT NULL DEFAULT 0,
+  completed_modules JSON NOT NULL DEFAULT '{}',
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed','withdrawn')),
+  completed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (educator_id, course_id),
+  KEY ix_ce_org (org_id),
+  CONSTRAINT fk_ce_course FOREIGN KEY (course_id) REFERENCES en_cpd_courses(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 125_create_en_cpd_log
+CREATE TABLE IF NOT EXISTS en_cpd_log (
+  id UUID PRIMARY KEY,
+  educator_id UUID NOT NULL,
+  source VARCHAR(16) NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
+  ref_id UUID NULL,
+  title VARCHAR(200) NOT NULL,
+  hours DECIMAL(5,2) NOT NULL,
+  evidence_ref VARCHAR(255) NULL,
+  occurred_on DATE NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_cpd_educator (educator_id, occurred_on)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 126_create_en_credential_definitions
+CREATE TABLE IF NOT EXISTS en_credential_definitions (
+  id UUID PRIMARY KEY,
+  code VARCHAR(60) NOT NULL,
+  title JSON NOT NULL,
+  criteria JSON NOT NULL,
+  validity_months INT NULL,
+  issuer_key_id VARCHAR(80) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_cred_def_code (code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 127_create_en_credentials
+CREATE TABLE IF NOT EXISTS en_credentials (
+  id UUID PRIMARY KEY,
+  definition_id UUID NOT NULL,
+  educator_id UUID NOT NULL,
+  issued_at DATETIME(3) NOT NULL,
+  expires_at DATETIME(3) NULL,
+  verification_code VARCHAR(20) NOT NULL,
+  signed_payload JSON NOT NULL,
+  revoked_at DATETIME(3) NULL,
+  revocation_reason VARCHAR(255) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_cred_code (verification_code),
+  UNIQUE KEY uq_cred_holder (definition_id, educator_id),
+  CONSTRAINT fk_cr_def FOREIGN KEY (definition_id) REFERENCES en_credential_definitions(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 132_create_ol_seasons
+CREATE TABLE IF NOT EXISTS ol_seasons (
+  id UUID PRIMARY KEY,
+  code VARCHAR(30) NOT NULL,
+  name VARCHAR(160) NOT NULL,
+  starts_on DATE NOT NULL,
+  ends_on DATE NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'planned' CHECK (status IN ('planned','open','closed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_season_code (code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 133_create_ol_contests
+CREATE TABLE IF NOT EXISTS ol_contests (
+  id UUID PRIMARY KEY,
+  season_id UUID NULL,
+  name VARCHAR(160) NOT NULL,
+  kind VARCHAR(10) NOT NULL CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
+  subject VARCHAR(12) NOT NULL CHECK (subject IN ('MATH','SCIENCE','INFORMATICS','LANGUAGE','CHESS','GENERAL')),
+  division VARCHAR(12) NOT NULL,
+  region_scope VARCHAR(12) NOT NULL DEFAULT 'NG',
+  starts_at DATETIME(3) NOT NULL,
+  ends_at DATETIME(3) NOT NULL,
+  max_score FLOAT NOT NULL DEFAULT 100,
+  entry_fee_minor BIGINT NOT NULL DEFAULT 0,
+  rules JSON NOT NULL DEFAULT '{}',
+  status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','live','marking','published','cancelled')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_contest_starts (starts_at),
+  CONSTRAINT fk_contest_season FOREIGN KEY (season_id) REFERENCES ol_seasons(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 135_create_ol_registrations
+CREATE TABLE IF NOT EXISTS ol_registrations (
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  team_id UUID NULL,
+  school_org_id UUID NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'registered' CHECK (status IN ('registered','withdrawn','disqualified','completed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (contest_id, learner_id),
+  KEY ix_reg_learner (learner_id),
+  CONSTRAINT fk_reg_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 137_create_ol_results
+CREATE TABLE IF NOT EXISTS ol_results (
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  score FLOAT NOT NULL,
+  penalty_sec INT NOT NULL DEFAULT 0,
+  rank_position INT NULL,
+  participants INT NULL,
+  award VARCHAR(12) NULL CHECK (award IN ('gold','silver','bronze','merit','participation')),
+  rating_before FLOAT NULL,
+  rating_after FLOAT NULL,
+  certificate_code VARCHAR(20) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (contest_id, learner_id),
+  UNIQUE KEY uq_result_cert (certificate_code),
+  KEY ix_result_learner (learner_id),
+  CONSTRAINT fk_result_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 148_create_en_appraisal_frameworks
+CREATE TABLE IF NOT EXISTS en_appraisal_frameworks (
+  id UUID PRIMARY KEY,
+  org_id UUID NULL,
+  code VARCHAR(40) NOT NULL,
+  name VARCHAR(160) NOT NULL,
+  version INT NOT NULL DEFAULT 1,
+  standards JSON NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('draft','active','retired')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_fw (org_id, code, version)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 149_create_en_appraisal_cycles
+CREATE TABLE IF NOT EXISTS en_appraisal_cycles (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  framework_id UUID NOT NULL,
+  name VARCHAR(160) NOT NULL,
+  kind VARCHAR(10) NOT NULL DEFAULT 'school' CHECK (kind IN ('school','self')),
+  opens_on DATE NOT NULL,
+  closes_on DATE NOT NULL,
+  settings JSON NOT NULL DEFAULT '{}',
+  status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('draft','open','moderation','closed')),
+  created_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_cycle_org (org_id),
+  CONSTRAINT fk_cy_fw FOREIGN KEY (framework_id) REFERENCES en_appraisal_frameworks(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 150_create_en_appraisals
+CREATE TABLE IF NOT EXISTS en_appraisals (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  cycle_id UUID NOT NULL,
+  educator_id UUID NOT NULL,
+  appraiser_id UUID NOT NULL,
+  status VARCHAR(16) NOT NULL DEFAULT 'not_started'
+    CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
+  ratings JSON NULL,
+  summary TEXT NULL,
+  educator_comment TEXT NULL,
+  self_submitted_at DATETIME(3) NULL,
+  manager_signed_at DATETIME(3) NULL,
+  signed_off_at DATETIME(3) NULL,
+  version INT NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_appraisal (cycle_id, educator_id),
+  KEY ix_appraisal_educator (educator_id),
+  CONSTRAINT fk_ap_cycle FOREIGN KEY (cycle_id) REFERENCES en_appraisal_cycles(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 151_create_en_observations
+CREATE TABLE IF NOT EXISTS en_observations (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  appraisal_id UUID NOT NULL,
+  observer_id UUID NOT NULL,
+  observed_at DATETIME(3) NOT NULL,
+  class_ref VARCHAR(60) NULL,
+  scores JSON NOT NULL,
+  strengths TEXT NULL,
+  next_steps TEXT NULL,
+  captured_offline BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_obs_appraisal (appraisal_id),
+  CONSTRAINT fk_ob_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 152_create_en_appraisal_evidence
+CREATE TABLE IF NOT EXISTS en_appraisal_evidence (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  appraisal_id UUID NOT NULL,
+  kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
+  title VARCHAR(160) NOT NULL,
+  ref VARCHAR(255) NOT NULL,
+  indicator_code VARCHAR(12) NULL,
+  added_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_ev_appraisal (appraisal_id),
+  CONSTRAINT fk_ev_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 153_create_en_development_goals
+CREATE TABLE IF NOT EXISTS en_development_goals (
+  id UUID PRIMARY KEY,
+  org_id UUID NULL,
+  educator_id UUID NOT NULL,
+  appraisal_id UUID NULL,
+  title VARCHAR(200) NOT NULL,
+  success_measure VARCHAR(255) NULL,
+  linked_course_ids JSON NOT NULL DEFAULT '[]',
+  due_on DATE NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_goal_educator (educator_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 163_create_rs_categories
@@ -979,4 +1309,29 @@ ALTER TABLE acc_users
 -- 178_enable_auth_registration
 INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('auth.registration', 'Sign-up and sign-in (step 0.7)', 1)
   ON DUPLICATE KEY UPDATE enabled = 1;
+
+-- 179_create_rpt_share_links
+CREATE TABLE IF NOT EXISTS rpt_share_links (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  report_type VARCHAR(12) NOT NULL CHECK (report_type IN ('study','mindgames','olympiad')),
+  period_days SMALLINT NOT NULL DEFAULT 30,
+  token_hash BINARY(32) NOT NULL,
+  created_by UUID NOT NULL,
+  audience_note VARCHAR(120) NULL,
+  expires_at DATETIME(3) NOT NULL,
+  revoked_at DATETIME(3) NULL,
+  view_count INT NOT NULL DEFAULT 0,
+  last_viewed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_share_token (token_hash),
+  KEY ix_share_learner (learner_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 180_alter_cns_consents_method_guardian_account
+ALTER TABLE cns_consents
+  MODIFY method VARCHAR(24) NOT NULL
+    CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link','guardian_account'));
 

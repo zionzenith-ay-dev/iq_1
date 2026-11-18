@@ -450,7 +450,8 @@ function current_user(): ?array
     if (session_status() !== PHP_SESSION_ACTIVE || empty($_SESSION['uid'])) {
         return null;
     }
-    $idle = 60 * (int) config(!empty($_SESSION['is_staff']) ? 'auth.session_idle_minutes.staff' : 'auth.session_idle_minutes.default');
+    $idle = 60 * (int) config(!empty($_SESSION['is_staff']) ? 'auth.session_idle_minutes.staff'
+        : (!empty($_SESSION['is_child']) ? 'auth.session_idle_minutes.child' : 'auth.session_idle_minutes.default'));
     if (time() - (int) ($_SESSION['last_seen'] ?? 0) > $idle) {
         auth_logout();
         return null;
@@ -460,7 +461,8 @@ function current_user(): ?array
         return null;
     }
     return ['id' => $_SESSION['uid'], 'name' => $_SESSION['name'], 'email' => $_SESSION['email'], 'roles' => $_SESSION['roles'] ?? [],
-            'active_role' => $_SESSION['active_role'] ?? null, 'is_staff' => !empty($_SESSION['is_staff'])];
+            'active_role' => $_SESSION['active_role'] ?? null, 'is_staff' => !empty($_SESSION['is_staff']),
+            'is_child' => !empty($_SESSION['is_child']), 'learner_id' => $_SESSION['learner_id'] ?? null];
 }
 
 function auth_home_path(?string $role = null): string

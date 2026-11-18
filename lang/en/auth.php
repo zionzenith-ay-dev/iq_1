@@ -124,6 +124,10 @@ return [
         'awaiting_consent' => 'Your parent or guardian needs to approve your account first.',
         'profile' => 'Sign-in could not be completed. Please try again.',
         'none' => 'Social sign-in is not set up on this server yet.',
+        'linked' => '{provider} is now linked. You can use it to sign in.',
+        'linked_elsewhere' => 'That {provider} account is already linked to another IQSkool account.',
+        'unlinked' => '{provider} was unlinked.',
+        'unlink_blocked' => 'Set a password or link another option first, so you can still sign in.',
     ],
     'dev' => [
         'title' => 'Dev sign-in (local only)', 'lead' => 'A fake identity provider for testing social sign-in on your machine. It is disabled outside APP_ENV=local.',
@@ -133,6 +137,14 @@ return [
         'label' => 'Why families and schools choose IQSkool', 'title' => 'One safe account for learning, play and growth',
         'points' => ['StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet and the Resource Hub in one place',
                      'Built for ages 5–18 with parents in control', 'No adverts or data selling, ever', 'Works on low data and shared phones'],
+    ],
+    'security' => [
+        'title' => 'Sign-in and security', 'connected' => 'Connected sign-in options', 'connected_lead' => 'Use these to sign in instead of your password.',
+        'linked_on' => 'Linked {date}', 'last_used' => 'last used {date}', 'link' => 'Link {provider}', 'unlink' => 'Unlink',
+        'none_configured' => 'No social sign-in providers are configured on this server.', 'staff_note' => 'Staff accounts sign in with password and two-step verification only.',
+        'password' => 'Password', 'password_lead' => 'Change it any time with a reset link sent to your email.', 'password_reset' => 'Send me a reset link',
+        'twofa' => 'Two-step verification', 'twofa_on' => 'On (authenticator app)', 'twofa_off' => 'Off — required for staff, recommended for school admins.',
+        'child_note' => 'Your sign-in is managed by your parent or guardian.',
     ],
     'role_switched' => 'Switched to your {role} dashboard.',
 ];

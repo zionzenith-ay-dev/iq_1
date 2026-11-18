@@ -236,6 +236,54 @@ if (isset(oauth_providers()['devmock'])) {
     check('forged state rejected', $r['location'] === '/login');
 }
 
+// 7. Child PIN / picture sign-in on a trusted device (step 0.7b)
+echo "Child sign-in\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$r = submit('/children/add', '/handlers/add-child', ['name' => 'Kid', 'birth_year' => (int) gmdate('Y') - 7, 'birth_month' => 1,
+    'method' => 'pin', 'pin' => '1234', 'consent' => '1']);
+check('easy PIN refused', $r['location'] === '/children/add');
+$r = submit('/children/add', '/handlers/add-child', ['name' => "Kid$run", 'birth_year' => (int) gmdate('Y') - 7, 'birth_month' => 1,
+    'method' => 'pin', 'pin' => '4739', 'consent' => '1']);
+check('parent adds a child with a PIN', in_array($r['location'], ['/parent/devices', '/parent/children'], true), (string) $r['location']);
+check('child-login refused on an untrusted device', !str_contains(get('/child-login')['body'], 'profile-card"'));
+submit('/parent/devices', '/handlers/trust-device', ['label' => 'Smoke test device']);
+$html = get('/child-login')['body'];
+preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Kid' . $run . '#u', $html, $m);
+check('trusted device shows the child', isset($m[1]));
+$kid = $m[1] ?? '';
+preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Ada<#u', $html, $ma);
+$html = get('/parent')['body'];
+preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
+http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? '']);
+$r = submit("/child-login?child=$kid", '/handlers/child-login', ['child' => $kid, 'pin' => '0000']);
+check('wrong PIN rejected', str_starts_with((string) $r['location'], '/child-login'));
+$r = submit("/child-login?child=$kid", '/handlers/child-login', ['child' => $kid, 'pin' => '4739']);
+check('right PIN opens /learn', $r['location'] === '/learn' && get('/learn')['status'] === 200, (string) $r['location']);
+check('child cannot open parent pages', get('/parent')['status'] === 403);
+check('child cannot open adult-only account pages', get('/account/billing')['status'] === 403);
+$html = get('/learn')['body'];
+preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
+check('child sign-out returns to child sign-in', http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? ''])['location'] === '/child-login');
+if (isset($ma[1])) {
+    $r = submit("/child-login?child={$ma[1]}", '/handlers/child-login', ['child' => $ma[1], 'pic1' => 'lion', 'pic2' => 'moon', 'pic3' => 'star', 'pic4' => 'ball']);
+    check('Ada (demo) signs in with pictures', $r['location'] === '/learn', (string) $r['location']);
+}
+
+// 8. Link and unlink a social sign-in from /account/security
+if (isset(oauth_providers()['devmock'])) {
+    echo "Link a social account\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $r = get('/auth/oauth?provider=devmock&intent=link');
+    preg_match('/state=([^&]+)/', (string) $r['location'], $m);
+    $r = get((string) get('/dev/oauth?state=' . ($m[1] ?? '') . '&email=' . rawurlencode("tutor.link.$run@example.test") . '&name=Tutor&verified=1')['location']);
+    check('link returns to security page', $r['location'] === '/account/security', (string) $r['location']);
+    check('linked provider listed', str_contains(get('/account/security')['body'], 'tutor.link.' . $run));
+    $r = submit('/account/security', '/handlers/social-unlink', ['provider' => 'devmock']);
+    check('unlink works (account has a password)', $r['location'] === '/account/security' && !str_contains(get('/account/security')['body'], 'tutor.link.' . $run));
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

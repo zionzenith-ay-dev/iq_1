@@ -16,7 +16,7 @@ if (!isset(oauth_providers()['devmock'])) {
 $state = (string) ($_GET['state'] ?? '');
 if (isset($_GET['email'])) {
     $code = oauth_devmock_code((string) $_GET['email'], (string) ($_GET['name'] ?? 'Dev User'), isset($_GET['verified']));
-    redirect('/auth/oauth/callback?provider=devmock&code=' . rawurlencode($code) . '&state=' . rawurlencode($state));
+    redirect('/auth/oauth/callback?code=' . rawurlencode($code) . '&state=' . rawurlencode($state));
 }
 auth_page(['key' => 'dev-oauth', 'title' => t('auth.dev.title'), 'aside' => 'none'], function () use ($state): void { ?>
   <h1><?= e(t('auth.dev.title')) ?></h1>

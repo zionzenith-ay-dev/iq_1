@@ -5,7 +5,8 @@ declare(strict_types=1);
 require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
+$wasChild = !empty($_SESSION['is_child']);
 auth_logout();
 session_boot();
-flash('success', t('auth.login.signed_out'));
-redirect('/login');
+flash('success', t($wasChild ? 'child.signed_out' : 'auth.login.signed_out'));
+redirect($wasChild ? '/child-login' : '/login');

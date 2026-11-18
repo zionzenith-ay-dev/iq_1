@@ -10,8 +10,11 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 
 session_boot();
 $provider = (string) ($_GET['provider'] ?? '');
-$intent = ($_GET['intent'] ?? 'login') === 'register' ? 'register' : 'login';
-$back = $intent === 'register' ? '/register' : '/login';
+$intent = in_array($_GET['intent'] ?? '', ['register', 'link'], true) ? (string) $_GET['intent'] : 'login';
+$back = match ($intent) { 'register' => '/register', 'link' => '/account/security', default => '/login' };
+if ($intent === 'link' && current_user() === null) {
+    redirect('/login');
+}
 if (!isset(oauth_providers()[$provider])) {
     flash('error', t('auth.social.none'));
     redirect($back);

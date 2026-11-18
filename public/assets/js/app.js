@@ -39,3 +39,65 @@
     update();
   });
 })();
+
+/*
+ * Picture password pad: shows one grid of pictures; each tap fills the next step's (hidden) radio buttons.
+ * Without JavaScript the page shows one row of pictures per step instead.
+ */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-picture-pad]').forEach(function (pad) {
+    var steps = Array.prototype.slice.call(pad.querySelectorAll('.picture-step'));
+    if (!steps.length) { return; }
+    var length = steps.length;
+    var grid = steps[0].querySelector('.picture-grid').cloneNode(true);
+    grid.classList.add('picture-grid--tap');
+    grid.querySelectorAll('input').forEach(function (i) { i.remove(); });
+    var tiles = grid.querySelectorAll('.picture-tile');
+    var strip = document.createElement('div');
+    strip.className = 'picture-strip';
+    strip.setAttribute('aria-live', 'polite');
+    var clear = document.createElement('button');
+    clear.type = 'button';
+    clear.className = 'btn btn--ghost btn--sm';
+    clear.textContent = pad.getAttribute('data-clear-label') || 'Start again';
+    var chosen = [];
+    function render() {
+      strip.innerHTML = '';
+      for (var i = 0; i < length; i++) {
+        var dot = document.createElement('span');
+        dot.className = 'picture-dot' + (chosen[i] ? ' is-filled' : '');
+        dot.textContent = chosen[i] ? chosen[i].emoji : '';
+        strip.appendChild(dot);
+      }
+      steps.forEach(function (step, i) {
+        step.querySelectorAll('input').forEach(function (r) { r.checked = chosen[i] ? r.value === chosen[i].code : false; });
+      });
+    }
+    tiles.forEach(function (tile, idx) {
+      var code = steps[0].querySelectorAll('input')[idx].value;
+      var emoji = tile.querySelector('span[aria-hidden]').textContent;
+      tile.setAttribute('role', 'button');
+      tile.setAttribute('tabindex', '0');
+      function pick() { if (chosen.length < length) { chosen.push({ code: code, emoji: emoji }); render(); } }
+      tile.addEventListener('click', pick);
+      tile.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); } });
+    });
+    clear.addEventListener('click', function () { chosen = []; render(); });
+    steps.forEach(function (s) { s.hidden = true; });
+    pad.appendChild(strip);
+    pad.appendChild(grid);
+    pad.appendChild(clear);
+    render();
+  });
+
+  // Add-child form: show the PIN or the picture block for the chosen method.
+  document.querySelectorAll('[data-method-form]').forEach(function (form) {
+    function update() {
+      var c = form.querySelector('input[name="method"]:checked');
+      form.querySelectorAll('[data-for-method]').forEach(function (b) { b.hidden = !c || b.getAttribute('data-for-method') !== c.value; });
+    }
+    form.addEventListener('change', function (e) { if (e.target.name === 'method') { update(); } });
+    update();
+  });
+})();
