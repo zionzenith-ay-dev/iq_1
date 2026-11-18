@@ -36,3 +36,16 @@
     document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
   });
 })();
+
+/* Print buttons and copy-to-clipboard for share links (both optional enhancements). */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-print]').forEach(function (b) { b.addEventListener('click', function () { window.print(); }); });
+  document.querySelectorAll('[data-copy]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var src = b.parentNode.querySelector('[data-copy-source]');
+      if (!src || !navigator.clipboard) { return; }
+      navigator.clipboard.writeText(src.textContent.trim()).then(function () { b.textContent = b.getAttribute('data-copied-label') || 'Copied'; });
+    });
+  });
+})();

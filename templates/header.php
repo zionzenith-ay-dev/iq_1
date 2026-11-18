@@ -28,6 +28,8 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <link rel="stylesheet" href="<?= e(asset('css/base.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/components.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/marketing.css')) ?>">
+  <?php foreach ((array) ($page['css'] ?? []) as $extraCss): ?><link rel="stylesheet" href="<?= e(asset('css/' . basename((string) $extraCss) . '.css')) ?>">
+  <?php endforeach; ?><link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/app.js')) ?>" defer></script>
 </head>
 <body class="page-<?= e($page['key'] ?? 'default') ?>">

@@ -1335,3 +1335,7 @@ ALTER TABLE cns_consents
   MODIFY method VARCHAR(24) NOT NULL
     CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link','guardian_account'));
 
+-- 181_alter_ol_results_award
+ALTER TABLE ol_results
+  MODIFY award VARCHAR(16) NULL CHECK (award IN ('gold','silver','bronze','merit','participation'));
+

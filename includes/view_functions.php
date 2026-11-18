@@ -97,3 +97,82 @@ function auth_page(array $page, callable $body): void
         view('auth-layout', ['body' => $body, 'aside' => $page['aside'] ?? 'default']);
     });
 }
+
+/**
+ * Accessible single-series charts as inline SVG (no JavaScript; colours come from classes in components.css so dark
+ * mode works). Each mark has a <title> tooltip; callers also render a table view of the same numbers.
+ */
+
+/** Vertical bars. $points: list of [label, value]. */
+function svg_bar_chart(array $points, string $title, string $unit = ''): string
+{
+    $w = 640; $h = 200; $padL = 36; $padB = 24; $padT = 10;
+    $max = max(1, ...array_map(fn ($p) => (float) $p[1], $points ?: [[0, 1]]));
+    $n = max(1, count($points));
+    $slot = ($w - $padL) / $n;
+    $barW = max(4, min(28, $slot - 4));
+    $out = '<svg class="chart" viewBox="0 0 ' . $w . ' ' . $h . '" role="img" aria-label="' . e($title) . '">';
+    foreach ([0, 0.5, 1] as $f) {
+        $y = $padT + ($h - $padT - $padB) * (1 - $f);
+        $out .= '<line class="chart__grid" x1="' . $padL . '" x2="' . $w . '" y1="' . $y . '" y2="' . $y . '"/>'
+              . '<text class="chart__axis" x="' . ($padL - 6) . '" y="' . ($y + 4) . '" text-anchor="end">' . e(round($max * $f)) . '</text>';
+    }
+    foreach ($points as $i => [$label, $value]) {
+        $bh = ($h - $padT - $padB) * ((float) $value / $max);
+        $x = $padL + $i * $slot + ($slot - $barW) / 2;
+        $y = $h - $padB - $bh;
+        $r = min(4, $bh / 2, $barW / 2);
+        // Rounded top, square base anchored to the baseline.
+        $out .= '<path class="chart__bar" d="M' . round($x, 1) . ',' . ($h - $padB) . 'V' . round($y + $r, 1) . 'Q' . round($x, 1) . ',' . round($y, 1) . ' ' . round($x + $r, 1) . ',' . round($y, 1)
+              . 'H' . round($x + $barW - $r, 1) . 'Q' . round($x + $barW, 1) . ',' . round($y, 1) . ' ' . round($x + $barW, 1) . ',' . round($y + $r, 1) . 'V' . ($h - $padB) . 'Z">'
+              . '<title>' . e($label . ': ' . $value . $unit) . '</title></path>';
+        if ($n <= 12 || $i % (int) ceil($n / 10) === 0) {
+            $out .= '<text class="chart__axis" x="' . round($x + $barW / 2, 1) . '" y="' . ($h - 6) . '" text-anchor="middle">' . e($label) . '</text>';
+        }
+    }
+    return $out . '</svg>';
+}
+
+/** Horizontal percentage bars (0–100), e.g. accuracy by subject: HTML rows so labels stay readable on phones.
+ * Each bar is a tiny SVG (CSP forbids inline style widths). $rows: list of [label, percent]. */
+function svg_hbar_chart(array $rows, string $title): string
+{
+    $out = '<div class="hbars" role="img" aria-label="' . e($title) . '">';
+    foreach ($rows as [$label, $pct]) {
+        $pct = max(0, min(100, (float) $pct));
+        $out .= '<div class="hbars__row"><span class="hbars__label">' . e($label) . '</span>'
+              . '<svg class="hbars__bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><rect class="chart__track" width="100" height="10" rx="2"/>'
+              . '<rect class="chart__bar" width="' . round($pct, 1) . '" height="10" rx="2"><title>' . e("$label: " . round($pct) . '%') . '</title></rect></svg>'
+              . '<span class="hbars__value">' . e(round($pct)) . '%</span></div>';
+    }
+    return $out . '</div>';
+}
+
+/** Line over time, e.g. a rating. $points: list of [label, value]. */
+function svg_line_chart(array $points, string $title): string
+{
+    $w = 640; $h = 180; $padL = 44; $padB = 22; $padT = 12;
+    if (count($points) < 2) {
+        return '';
+    }
+    $vals = array_map(fn ($p) => (float) $p[1], $points);
+    $min = floor(min($vals) / 10) * 10 - 10; $max = ceil(max($vals) / 10) * 10 + 10;
+    $n = count($points);
+    $xy = [];
+    foreach ($points as $i => [$label, $v]) {
+        $xy[] = [$padL + ($w - $padL - 8) * $i / ($n - 1), $padT + ($h - $padT - $padB) * (1 - ((float) $v - $min) / max(1, $max - $min))];
+    }
+    $out = '<svg class="chart" viewBox="0 0 ' . $w . ' ' . $h . '" role="img" aria-label="' . e($title) . '">';
+    foreach ([$min, ($min + $max) / 2, $max] as $gv) {
+        $y = $padT + ($h - $padT - $padB) * (1 - ($gv - $min) / max(1, $max - $min));
+        $out .= '<line class="chart__grid" x1="' . $padL . '" x2="' . $w . '" y1="' . round($y, 1) . '" y2="' . round($y, 1) . '"/>'
+              . '<text class="chart__axis" x="' . ($padL - 6) . '" y="' . round($y + 4, 1) . '" text-anchor="end">' . e(round($gv)) . '</text>';
+    }
+    $out .= '<polyline class="chart__line" points="' . implode(' ', array_map(fn ($p) => round($p[0], 1) . ',' . round($p[1], 1), $xy)) . '"/>';
+    foreach ($xy as $i => [$x, $y]) {
+        $out .= '<circle class="chart__dot" cx="' . round($x, 1) . '" cy="' . round($y, 1) . '" r="4"><title>' . e($points[$i][0] . ': ' . round((float) $points[$i][1])) . '</title></circle>';
+    }
+    $out .= '<text class="chart__axis" x="' . $padL . '" y="' . ($h - 4) . '">' . e($points[0][0]) . '</text>'
+          . '<text class="chart__axis" x="' . $w . '" y="' . ($h - 4) . '" text-anchor="end">' . e($points[$n - 1][0]) . '</text>';
+    return $out . '</svg>';
+}

@@ -45,6 +45,18 @@
         "Coin wallet (no real money)",
         "League position"
        ]
+      },
+      {
+       "path": "/learn/reports",
+       "label": "My reports",
+       "icon": "chart",
+       "step": "1.5",
+       "summary": "My study, MindGames and Olympiad reports",
+       "features": [
+        "Study report",
+        "MindGames report",
+        "Olympiad report"
+       ]
       }
      ]
     },
@@ -507,13 +519,15 @@
       },
       {
        "path": "/parent/reports",
-       "label": "Weekly reports",
+       "label": "Reports",
        "icon": "file",
        "step": "1.5",
-       "summary": "Weekly reports",
+       "summary": "Study, MindGames and Olympiad reports for each child, with print and share links",
        "features": [
-        "Email and in-app",
-        "Download PDF"
+        "Study report",
+        "MindGames report",
+        "Olympiad report",
+        "Read-only share links that expire"
        ]
       }
      ]

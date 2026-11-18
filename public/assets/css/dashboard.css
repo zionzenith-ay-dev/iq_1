@@ -105,10 +105,6 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .chip .icon { width: 16px; height: 16px; }
 .chip--step { background: var(--c-bg); color: var(--c-text); border: 1px solid var(--c-border); white-space: normal; }
 .section-title { font-size: var(--fs-lg); margin: var(--sp-5) 0 var(--sp-3); }
-.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--sp-4); }
-.stat { background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius); padding: var(--sp-4) var(--sp-5); }
-.stat__label { margin: 0; font-weight: 700; font-size: var(--fs-sm); color: var(--c-muted); }
-.stat__value { margin: var(--sp-1) 0; font-size: var(--fs-2xl); font-weight: 800; }
 .stat__hint { margin: 0; font-size: var(--fs-sm); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--sp-3); }
 .tile { display: flex; gap: var(--sp-3); align-items: flex-start; padding: var(--sp-4); border-radius: 14px; background: var(--c-bg); border: 1px solid var(--c-border);

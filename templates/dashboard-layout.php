@@ -19,6 +19,7 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <link rel="stylesheet" href="<?= e(asset('css/base.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/components.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/dashboard.css')) ?>">
+  <link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
 </head>
 <body class="dash dash--<?= e($role) ?>">
