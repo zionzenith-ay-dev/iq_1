@@ -1,20 +1,27 @@
-# StudyMate Elementary subject: Social Studies
+# StudyMate Elementary: Social Studies
 
-> Owner: Curriculum / content team · Status: Placeholder · Built in step 1.1 (see [a0_dev.md](/docs/a0_dev.md))
-> Content follows OPERATIONS.md P5 (review, licence, localisation).
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
-## Topics and skills
+Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 
-{{TOPICS_WITH_SKILL_CODES}}
+## Topics (in teaching order)
 
-## Lessons
+1. Family and community
+2. Culture and festivals
+3. Nigeria: states and symbols
+4. Rights and responsibilities
+5. Transport and communication
+6. Safety at home and school
 
-{{LESSON_LIST}}
+## Per topic
 
-## Practice items
+| Item | Target |
+|---|---|
+| Lessons | 2–4 short lessons with worked examples and read-aloud (younger bands) |
+| Practice items | 40+ items across difficulty 1–4, each with 2 hints and a worked solution |
+| Labs | Where useful (simulations, manipulatives) |
+| Assessment | End-of-topic quiz (8–10 items) |
 
-{{ITEM_TARGET_COUNT}} items · sources and licences: {{SOURCES}}
+## Sources and licences
 
-## Labs
-
-{{LABS}}
+Original IQSkool items by default; licensed past questions only with a recorded licence.

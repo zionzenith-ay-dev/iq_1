@@ -1,33 +1,44 @@
 # TechKids course: Game Development
 
-> Owner: Curriculum / content team · Status: Placeholder · Built in step 3.2 (see [a0_dev.md](/docs/a0_dev.md))
-> Content follows OPERATIONS.md P5 (review, licence, localisation).
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 | Field | Value |
 |---|---|
 | Slug | `game-development` |
-| Ages | 12–18 |
-| Tier | Elite (included in the Elite plan; proposed) |
-| Duration | {{WEEKS}} weeks |
-| Runtime | {{BLOCKLY/PYODIDE/SANDBOX/RUNNER}} |
+| Ages | 12–18 (shown to learners in this range; band-adapted UI) |
+| Plan | Included in **Elite** (₦6,500/month); taster lessons free |
+| Duration | About 14 weeks at 2–3 sessions a week |
+| Runtime | Browser game engine (JS canvas/PixiJS); Unity concepts for older learners |
+| Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |
 
 ## Learning outcomes
 
-{{OUTCOMES}}
+- Design fun, fair games
+- Program movement, collisions and scoring
+- Create levels, sound and art
+- Playtest and improve
 
 ## Modules
 
-1. {{MODULE_1}}
-2. {{MODULE_2}}
+1. Game design basics
+2. Sprites and movement
+3. Collisions and physics
+4. Scoring and levels
+5. Sound and art
+6. Playtesting
+7. Publishing to the portfolio
+
+Each module: short lessons, guided exercises with visible tests (hidden tests on the server), a quiz, and a badge.
 
 ## Projects (Kanban milestones)
 
-{{PROJECTS}}
+- Platformer set in an African city
+- Educational maths game
 
-## Assessment and badge
+## Assessment
 
-{{ASSESSMENT}}
+Exercises auto-graded (re-run server-side); projects scored with a rubric (works as intended, code/design quality, creativity, explanation) by a reviewer; certificate at ≥ 70%.
 
 ## Safety notes
 
-{{SAFETY_NOTES}}
+No personal data in projects; portfolio items private by default and public only with guardian approval; no real accounts, payments or public posting during labs.

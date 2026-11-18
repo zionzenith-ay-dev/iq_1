@@ -1,20 +1,29 @@
-# StudyMate High School subject: Chemistry
+# StudyMate High School: Chemistry
 
-> Owner: Curriculum / content team · Status: Placeholder · Built in step 2.1 (see [a0_dev.md](/docs/a0_dev.md))
-> Content follows OPERATIONS.md P5 (review, licence, localisation).
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
-## Topics and skills
+Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 
-{{TOPICS_WITH_SKILL_CODES}}
+## Topics (in teaching order)
 
-## Lessons
+1. Particulate nature of matter
+2. Atomic structure and bonding
+3. Stoichiometry
+4. Acids, bases and salts
+5. Redox and electrochemistry
+6. Rates and equilibrium
+7. Organic chemistry
+8. Practical chemistry
 
-{{LESSON_LIST}}
+## Per topic
 
-## Practice items
+| Item | Target |
+|---|---|
+| Lessons | 2–4 short lessons with worked examples and read-aloud (younger bands) |
+| Practice items | 40+ items across difficulty 1–4, each with 2 hints and a worked solution |
+| Labs | Where useful (simulations, manipulatives) |
+| Assessment | End-of-topic quiz (8–10 items) |
 
-{{ITEM_TARGET_COUNT}} items · sources and licences: {{SOURCES}}
+## Sources and licences
 
-## Labs
-
-{{LABS}}
+Original IQSkool items by default; licensed past questions only with a recorded licence.

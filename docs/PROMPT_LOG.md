@@ -21,7 +21,8 @@
 | PL-004 | 2026-11-17 | Client / product owner | Create a PR for all docs; rename IQBoom → IQSkool everywhere; add EdNet as a core module | PR #1 updated; all `docs/*.md`, `index_ok2.php` | `7cfed80` |
 | PL-005 | 2026-11-18 | Client / product owner | Confirm understanding of `docs/new-saas-doc-guide.md` | Answer only (no files); listed conflicts with existing docs | — |
 | PL-006 | 2026-11-18 | Client / product owner | Apply fixed decisions (PHP + MariaDB, self-hosted AI, names, ages 5–18, new pricing) to all files; write the dev timeline `a0_dev.md` | All `docs/*.md`, `index_ok2.php`, new `docs/a0_dev.md` | `8e9506f` |
-| PL-007 | 2026-11-18 | Client / product owner | Write and run `scaffold.py` (placeholders only); TechKids course list; StudyMate levels Elementary → A-Level | `scaffold.py` + 1,276 placeholder files, 4 generated docs | Commit that adds this entry |
+| PL-007 | 2026-11-18 | Client / product owner | Write and run `scaffold.py` (placeholders only); TechKids course list; StudyMate levels Elementary → A-Level | `scaffold.py` + 1,276 placeholder files, 4 generated docs | `78a9dcd` |
+| PL-008 | 2026-11-18 | Client / product owner | Ensure all doc files have the ideal content | Every placeholder doc filled: 48 in `docs/`, 81 content outlines, 16 infra/AI-gateway/legacy/sandbox docs | Commits from `docs: fill …` series |
 
 ### A.2 Entries
 
@@ -181,7 +182,33 @@
 - `scaffold.py` with `--dry-run`, `--check`, `--list` and `--phase`; run once: 1,276 files (186 pages, 68 handlers, 153 API endpoints, 5 webhooks, 56 include files, 165 migrations, 19 seeds, 256 test files, 81 content folders, 63 docs, 56 language files and more). All 858 PHP files pass `php -l`.
 - ARCHITECTURE.md §8.1 (StudyMate levels) and §8.2 (TechKids catalogue), CLIENT_REQUIREMENTS.md FR-TK-01 and a0_dev.md step 0.1 updated.
 
-**Outputs:** `scaffold.py`, generated tree, `docs/*.md` updates · **Commit:** the commit that adds this entry
+**Outputs:** `scaffold.py`, generated tree, `docs/*.md` updates · **Commit:** `78a9dcd`
+
+---
+
+#### PL-008 — Fill every doc with ideal content
+
+**Prompt (verbatim):**
+
+> Now can you ensure all doc files have the ideal content for the saas
+
+**Interpretation and assumptions**
+- "All doc files" = every Markdown/YAML doc the scaffold created as a placeholder: the 48 docs in `docs/` (from the New SaaS Doc Guide Part 1.2) plus `docs/openapi.yaml`, the 81 content outlines in `content/`, and the infra, AI-gateway, code-runner and legacy READMEs. Existing core docs (ARCHITECTURE, DATABASE, API, CLIENT_REQUIREMENTS, OPERATIONS, a0_dev, guides) were kept and cross-checked.
+- Everything follows the fixed decisions: PHP 8.3 + MariaDB, no framework; self-hosted AI only; IQSkool / Olympiad / EdNet; ages 5–18; the NGN price book.
+- Content files are **outlines** (outcomes, modules, topics, blueprints); actual lessons and items come from the content team. Exam formats carry a "verify with the exam body" note because they change.
+- Business-plan figures are labelled planning assumptions (base MRR ₦14.0m at month 12) for the client to confirm; they supersede the business guide's older worked example once confirmed.
+- `workflows.md` sitemap and `page-features.md` were generated from `scaffold.py` page data (186 pages).
+
+**Key outputs**
+- Product: product brief, system design, roles, value pathways, brand and design system, content guide, safeguarding.
+- Build: build guide, auth guide, workflows + sitemap, page features, API guide, AI integration, events, localisation, integrations, billing, tracking plan, OpenAPI 3.1 contract.
+- Quality: TDD guide, QA guide, accessibility, security, privacy engineering.
+- Ops: deployment, cPanel and VPS guides, DevOps guide and roadmap, CI/CD, release management, observability, runbooks, cost and capacity, launch checklist, remaining work, changelog, user guide.
+- Business and decisions: business plan, CEO roadmap, SaaS review, project rating, business index, prompt feedback, ADR-000 to ADR-003.
+- Content outlines for 18 TechKids courses, 4 StudyMate levels with 36 subjects, 9 exams, 5 MindGames titles, Olympiad, 6 EdNet CPD courses, resource library and skill graph.
+- All relative links checked (0 broken); `scaffold.py --check` still 1276/1276.
+
+**Outputs:** docs across the repo · **Commit:** the commit that adds this entry
 
 ---
 

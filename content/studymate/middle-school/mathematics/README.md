@@ -1,20 +1,30 @@
-# StudyMate Middle School subject: Mathematics
+# StudyMate Middle School: Mathematics
 
-> Owner: Curriculum / content team · Status: Placeholder · Built in step 1.1 (see [a0_dev.md](/docs/a0_dev.md))
-> Content follows OPERATIONS.md P5 (review, licence, localisation).
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
-## Topics and skills
+Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 
-{{TOPICS_WITH_SKILL_CODES}}
+## Topics (in teaching order)
 
-## Lessons
+1. Whole numbers and number bases
+2. Fractions, decimals and percentages
+3. Ratio, proportion and rates
+4. Algebraic expressions
+5. Linear equations and inequalities
+6. Geometry and constructions
+7. Mensuration
+8. Statistics and probability
+9. Everyday arithmetic
 
-{{LESSON_LIST}}
+## Per topic
 
-## Practice items
+| Item | Target |
+|---|---|
+| Lessons | 2–4 short lessons with worked examples and read-aloud (younger bands) |
+| Practice items | 40+ items across difficulty 1–4, each with 2 hints and a worked solution |
+| Labs | Where useful (simulations, manipulatives) |
+| Assessment | End-of-topic quiz (8–10 items) |
 
-{{ITEM_TARGET_COUNT}} items · sources and licences: {{SOURCES}}
+## Sources and licences
 
-## Labs
-
-{{LABS}}
+Original IQSkool items by default; licensed past questions only with a recorded licence.

@@ -588,7 +588,7 @@ A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
 
 | Step | Status | Notes |
 |---|---|---|
-| 0.1 Docs and repo | ◐ In progress | `scaffold.py` written and run (1,276 placeholder files); README, legacy move and ADR text still to do |
+| 0.1 Docs and repo | ◐ In progress | `scaffold.py` run (1,276 files); every doc filled (docs/, content outlines, infra, AI gateway); ADR-001–003 written. Still to do: README, legacy move |
 | 0.2 Environment and CI | ☐ | |
 | 0.3 Core includes | ☐ | |
 | 0.4 Foundation database | ☐ | |

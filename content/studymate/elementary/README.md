@@ -1,16 +1,27 @@
-# StudyMate level: Elementary (Nursery 3 – Primary 6, ages 5–11)
+# StudyMate level: Elementary
 
-> Owner: Curriculum / content team · Status: Placeholder · Built in step 1.1 (see [a0_dev.md](/docs/a0_dev.md))
-> Content follows OPERATIONS.md P5 (review, licence, localisation).
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 | Field | Value |
 |---|---|
 | Classes | Nursery 3 – Primary 6 |
 | Ages | 5–11 |
-| Subjects | mathematics, english language, basic science technology, social studies, verbal reasoning, quantitative reasoning |
-| Frameworks | NG-NERDC first; {{OTHER_FRAMEWORKS}} |
-| Linked exams | Common Entrance (NCEE) |
+| Subjects | Mathematics, English Language, Basic Science Technology, Social Studies, Verbal Reasoning, Quantitative Reasoning |
+| Frameworks | NG-NERDC first; UK, Ghana (NaCCA), Kenya (CBC) and US mappings as packs |
+| Exams prepared for | Common Entrance at the end of Primary 6 |
 
-## Level design
+## Roadmap rules
 
-{{ROADMAP_RULES}}
+- Diagnostic per subject seeds mastery; the roadmap follows prerequisites and the school term calendar.
+- Daily session: 1 lesson or lab + adaptive practice + spaced review (10–15 min for ages 5–7, 20–40 min for older learners).
+- Weak skills found in ExamPrep mocks are added to the roadmap automatically.
+- Parents see weekly progress; teachers can assign units.
+
+## Subjects
+
+- [Mathematics](./mathematics/README.md)
+- [English Language](./english-language/README.md)
+- [Basic Science Technology](./basic-science-technology/README.md)
+- [Social Studies](./social-studies/README.md)
+- [Verbal Reasoning](./verbal-reasoning/README.md)
+- [Quantitative Reasoning](./quantitative-reasoning/README.md)

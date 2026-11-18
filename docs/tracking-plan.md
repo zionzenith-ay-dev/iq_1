@@ -49,7 +49,7 @@ Executive, product and growth, learning impact, EdNet, revenue, AI cost — buil
 
 | Field | Value |
 |---|---|
-| Hypothesis | {{e.g. "showing the weekly report preview at sign-up raises activation"}} |
+| Hypothesis | e.g. "Showing the weekly report preview at sign-up raises activation" |
 | Metric / guardrails | Primary metric; guardrails (churn, safety reports) |
 | Variants and split | Feature-switch-based A/B helper |
 | Sample size and dates | Calculated before start |

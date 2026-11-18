@@ -1077,4 +1077,4 @@ iq_1/
 | 016 | Product renamed from IQBoom to IQSkool across domains, identifiers and documents | Accepted |
 | 017 | Price book: Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 per learner per month; Family (2 children) ₦7,500, Family Plus (3–5) ₦12,500, Teacher Pro ₦5,000 per month; School ₦3,500 per learner per year | Accepted |
 
-Each ADR will be expanded in `docs/adr/NNN-title.md` (context → decision → consequences) as it's accepted.
+Each ADR is written up in `docs/decisions/ADR-NNN-title.md` (template: [decisions/ADR-000-template.md](./decisions/ADR-000-template.md)); ADR-001 to ADR-003 are written, the rest follow as they are accepted.
