@@ -774,7 +774,7 @@ for f, kind, phase, step, desc in [
     ("infra/compose.yml", "yaml", 0, "0.2", "Local stack: Nginx, PHP-FPM 8.3, MariaDB 11.8, Redis 7, Mailpit"),
     ("infra/compose.ci.yml", "yaml", 0, "0.2", "CI stack for E2E"),
     ("infra/docker/php/Dockerfile", "docker", 0, "0.2", "PHP-FPM 8.3 image (pdo_mysql, redis, sodium, intl, opcache)"),
-    ("infra/docker/nginx/default.conf", "text", 0, "0.2", "Nginx: try_files $uri.php $uri/index.php; security headers"),
+    ("infra/docker/nginx/default.conf", "text", 0, "0.2", "Nginx: clean URLs rewritten to PHP-FPM, partials denied, security headers"),
     ("infra/terraform/main.tf", "text", 0, "0.2", "Cloud resources (Terraform)"),
     ("infra/terraform/README.md", "doc", 0, "0.2", "Terraform layout"),
     ("infra/ansible/site.yml", "yaml", 0, "0.2", "Server configuration (Ansible)"),

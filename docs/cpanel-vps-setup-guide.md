@@ -42,7 +42,14 @@ server {
     listen 443 ssl http2;
     server_name iqskool.example;
     root /srv/iqskool/current/public;
-    location / { try_files $uri $uri.php $uri/index.php =404; }
+    location ~ /[._] { return 404; }    # partials and dotfiles
+    location = /sitemap.xml { rewrite ^ /sitemap.xml.php last; }
+    location / { try_files $uri @php; }
+    location @php {                      # clean URLs always go through PHP-FPM (never serve .php as static)
+        if (-f $document_root$uri.php)       { rewrite ^ $uri.php last; }
+        if (-f $document_root$uri/index.php) { rewrite ^ $uri/index.php last; }
+        return 404;
+    }
     location ~ \.php$ { include fastcgi_params; fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name; fastcgi_pass unix:/run/php/php8.3-fpm.sock; }
     location /ws { proxy_pass http://127.0.0.1:8090; proxy_http_version 1.1; proxy_set_header Upgrade $http_upgrade; proxy_set_header Connection "upgrade"; }
 }

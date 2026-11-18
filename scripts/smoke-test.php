@@ -31,6 +31,9 @@ foreach ($urls as $path) {
     if ($status !== 200) {
         $problems[] = "status $status";
     }
+    if (str_contains($body, '<?php')) {
+        $problems[] = 'PHP SOURCE EXPOSED (web server config)';
+    }
     $isHtml = !str_ends_with($path, '.xml') && !str_ends_with($path, '.txt');
     if ($isHtml) {
         if (!preg_match('#<title>[^<]{5,}</title>#', $body)) {

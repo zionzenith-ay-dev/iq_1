@@ -144,7 +144,7 @@ infra/ansible/roles/README.md                                          Roles: ph
 infra/ansible/site.yml                                                 Server configuration (Ansible)
 infra/compose.ci.yml                                                   CI stack for E2E
 infra/compose.yml                                                      Local stack: Nginx, PHP-FPM 8.3, MariaDB 11.8, Redis 7, Mailpit
-infra/docker/nginx/default.conf                                        Nginx: try_files $uri.php $uri/index.php; security headers
+infra/docker/nginx/default.conf                                        Nginx: clean URLs rewritten to PHP-FPM, partials denied, security headers
 infra/docker/php/Dockerfile                                            PHP-FPM 8.3 image (pdo_mysql, redis, sodium, intl, opcache)
 infra/github/ci.yml.template                                           CI workflow template (copy to .github/workflows/ci.yml when tests exist)
 infra/terraform/README.md                                              Terraform layout

@@ -22,7 +22,7 @@
   shared/storage/            # logs, cache (uploads go to object storage)
 ```
 
-Nginx serves `current/public`, with `try_files $uri $uri.php $uri/index.php =404;` and `.php` handled by PHP-FPM.
+Nginx serves `current/public` with the rules in `infra/docker/nginx/default.conf`: real static files directly, every other URL rewritten to `<path>.php` or `<path>/index.php` and executed by PHP-FPM, `_partials` and dotfiles denied. **Never** list `$uri.php` as a non-final `try_files` argument — Nginx would send PHP source as a static file. `scripts/smoke-test.php` fails if any page exposes PHP source.
 
 ## 3. Release steps (automated by Ansible from CI)
 
