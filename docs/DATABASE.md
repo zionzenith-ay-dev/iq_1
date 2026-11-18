@@ -1,6 +1,10 @@
-# IQSkool SmartKids — Database Architecture
+# IQSkool SmartKids — Database Architecture (MariaDB)
 
-> Companion to [ARCHITECTURE.md](./ARCHITECTURE.md). This document defines the data stores, schemas, conventions, table designs, tenancy isolation, scaling and lifecycle rules for the platform.
+> Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md). This document defines the data stores, conventions, table prefixes, table designs (MariaDB DDL), tenant isolation, scaling and lifecycle rules for the platform.
+>
+> **Technology:** **MariaDB 11.8 LTS** with InnoDB, used from plain PHP 8.3 through PDO (no framework, no ORM). Redis 7 for sessions, cache, queues and leaderboards. Object storage for files.
+>
+> **Last updated:** 2026-11-18
 
 ---
 
@@ -8,13 +12,13 @@
 
 1. [Store topology](#1-store-topology)
 2. [Design conventions](#2-design-conventions)
-3. [Schema map (module → schema → tables)](#3-schema-map)
+3. [Table prefix map (module → tables)](#3-table-prefix-map)
 4. [Entity-relationship overview](#4-entity-relationship-overview)
-5. [Table definitions (DDL)](#5-table-definitions-ddl)
-6. [Multi-tenant isolation (RLS)](#6-multi-tenant-isolation-row-level-security)
+5. [Table definitions (MariaDB DDL)](#5-table-definitions-mariadb-ddl)
+6. [Multi-tenant isolation](#6-multi-tenant-isolation)
 7. [Indexing and partitioning](#7-indexing-and-partitioning)
 8. [Redis keyspace design](#8-redis-keyspace-design)
-9. [ClickHouse analytics model](#9-clickhouse-analytics-model)
+9. [Analytics tables](#9-analytics-tables)
 10. [Vector store for self-hosted AI](#10-vector-store-for-self-hosted-ai)
 11. [Object storage layout](#11-object-storage-layout)
 12. [Migrations, HA, backup and scaling path](#12-migrations-ha-backup-and-scaling-path)
@@ -24,34 +28,26 @@
 
 ## 1. Store topology
 
-Each store has one job. PostgreSQL is the **only system of record**. Every other store can be rebuilt from Postgres or from the event stream.
+MariaDB is the **only system of record**. Redis and object-storage indexes can be rebuilt from MariaDB.
 
 ```mermaid
 flowchart LR
-  APP[core-api / workers / realtime] --> PGB[PgBouncer<br/>transaction pooling]
-  PGB --> PGP[(PostgreSQL 16 Primary<br/>OLTP, all module schemas)]
-  PGP -- streaming replication --> PGR1[(Read replica 1<br/>dashboards, reports)]
-  PGP -- streaming replication --> PGR2[(Read replica 2<br/>search indexer, exports)]
-  PGP -- WAL archive / PITR --> S3B[(S3 backups<br/>cross-region copy)]
-
-  APP --> RD[(Redis 7 cluster<br/>cache, sessions, leaderboards, queues)]
-  APP -- outbox relay --> NATS[(NATS JetStream<br/>domain events)]
-  NATS --> CHI[ClickHouse sink] --> CH[(ClickHouse<br/>analytics)]
-  NATS --> MSI[Search indexer] --> MS[(Meilisearch)]
-
-  AI[ai-platform] --> PGV[(PostgreSQL + pgvector<br/>separate AI instance)]
+  APP[PHP-FPM app / realtime / workers] --> MXS[MaxScale<br/>read/write split, failover]
+  MXS --> PRI[(MariaDB 11.8 primary<br/>database: iqskool)]
+  PRI -- replication --> REP1[(Replica 1<br/>dashboards, reports, analytics)]
+  PRI -- replication --> REP2[(Replica 2<br/>exports, backups)]
+  PRI -- binlog archive + mariabackup --> S3B[(S3 backups<br/>cross-region copy)]
+  APP --> RD[(Redis 7<br/>sessions, cache, queues, leaderboards)]
   APP --> OBJ[(Object storage S3/R2)]
+  AIG[AI gateway - PHP] --> AIDB[(MariaDB 11.8<br/>database: iqskool_ai<br/>VECTOR index, prompts, evals)]
 ```
 
 | Store | Role | Holds | Source of truth? |
 |---|---|---|---|
-| **PostgreSQL 16 (OLTP)** | System of record | Accounts, tenants, consent, billing, curriculum, content read models, progress, competitions, games metadata | ✅ Yes |
-| **PostgreSQL + pgvector (AI)** | Retrieval for self-hosted AI | Chunked curriculum embeddings, prompt registry, eval results | Rebuildable from CMS content |
-| **Redis 7** | Speed layer | Sessions, entitlement cache, rate limits, leaderboards, game room state, BullMQ jobs | ❌ (leaderboards are snapshotted to PG) |
-| **NATS JetStream** | Event backbone | Domain events (7–30 day retention) | ❌ (outbox in PG is the source) |
-| **ClickHouse** | Analytics | Learning events (xAPI-style), product events, contest telemetry | Append-only fact store |
-| **Meilisearch** | Search | Catalogue, lessons, help centre | ❌ Rebuildable |
-| **Object storage** | Blobs | Media, submissions, PGN/game logs, certificates, content packs, model weights, backups | ✅ for blobs (referenced from PG) |
+| **MariaDB `iqskool`** | System of record | Accounts, tenants, consent, billing, curriculum, content, progress, competitions, games, EdNet, outbox, audit, analytics events | ✅ Yes |
+| **MariaDB `iqskool_ai`** (separate instance on the AI subnet) | Retrieval for self-hosted AI | Curriculum chunks with `VECTOR` embeddings, prompt templates, eval results | Rebuildable from published content |
+| **Redis 7** | Speed layer | Sessions, entitlement cache, rate limits, leaderboards, realtime room state, job queues | ❌ (leaderboards snapshotted to MariaDB) |
+| **Object storage** | Files | Media, submissions, game logs, certificates, content packs, model weights, backups | ✅ for files (referenced from MariaDB) |
 
 ---
 
@@ -59,48 +55,55 @@ flowchart LR
 
 | Topic | Convention |
 |---|---|
-| **Primary keys** | `uuid` **v7** (time-ordered, so B-tree indexes stay compact), generated in the application. Never expose sequential integers. |
-| **Public IDs** | Prefixed string form in the API (`lrn_01J…`, `org_01J…`), mapped to the uuid internally. |
-| **Naming** | `snake_case`; plural table names; FK column `<entity>_id`; booleans `is_*` / `has_*`. |
-| **Schemas** | One Postgres **schema per module** (`identity`, `billing`, `studymate` …). A module's DB role has rights only on its own schema. **No cross-schema foreign keys.** IDs from other modules are stored as plain `uuid` columns. |
-| **Tenancy** | Every tenant-scoped table has `org_id uuid NOT NULL` plus an RLS policy (§6). |
-| **Timestamps** | `timestamptz` everywhere, stored in UTC. `created_at`, `updated_at` default `now()`. Learner-local time zone is kept on the profile for streaks and quiet hours. |
-| **Money** | `amount_minor bigint` + `currency char(3)` (ISO 4217). ₦4,500.00 is stored as `450000` with `NGN`. Never use float. |
-| **Enums** | Postgres `text` + `CHECK` constraint (easier to evolve than native enums). |
-| **Flexible data** | `jsonb` only for genuinely schemaless payloads (item bodies, game configs, settings), always validated by a Zod schema in the app. |
-| **Concurrency** | `version int` column for optimistic locking on contended aggregates (roadmaps, subscriptions, contest entries). |
-| **Soft delete** | Only where restore is a product feature (`deleted_at`). Erasure of personal data is a **hard delete or anonymisation** (§13). |
-| **Child PII** | Minimised: store **birth year + month**, not full date of birth. Phone numbers and guardian verification data are encrypted at field level (`pgcrypto` with KMS-managed keys, or encrypted in the app). |
-| **Content versions** | Published content is immutable; rows reference `(content_id, version)`. |
-| **Events** | Every state change that other modules care about writes an `outbox` row **in the same transaction**. |
+| **Engine and charset** | InnoDB; database default `utf8mb4` / `utf8mb4_unicode_ci` (case-insensitive, so emails and usernames compare without case) |
+| **Primary keys** | MariaDB `UUID` type holding **UUIDv7** generated in PHP (time-ordered, so indexes stay compact). Never expose auto-increment IDs |
+| **Public IDs** | Prefixed strings in URLs and the API (`lrn_01J…`, `org_01J…`), mapped to the UUID |
+| **Table names** | `<prefix>_<plural_noun>`, `snake_case`; one **prefix per module** (§3). A module's functions write only its own prefix |
+| **Foreign keys** | Inside a module only. Across modules, IDs are plain `UUID` columns (no FK), so modules stay independent |
+| **Tenancy** | Every tenant-scoped table has `org_id UUID NOT NULL` and is accessed only through the tenant-scoped helpers (§6) |
+| **Time** | `DATETIME(3)` in **UTC**, written by PHP (`gmdate`). `created_at`, `updated_at` on every table. Learner time zone kept on the profile |
+| **Money** | `amount_minor BIGINT` + `currency CHAR(3)`. ₦4,500.00 is stored as `450000` + `NGN`. Never floats |
+| **Enums** | `VARCHAR(…)` + `CHECK (col IN (…))` (easy to extend in a migration) |
+| **Flexible data** | `JSON` (MariaDB validates with `JSON_VALID`) only for genuinely flexible payloads; validated in PHP before writing |
+| **Lists** | Join tables when the list is searched or joined (`cnt_item_skills`); `JSON` arrays only for display-only lists |
+| **Concurrency** | `version INT` column for optimistic locking on contended rows (roadmaps, subscriptions, CBT sessions, appraisals) |
+| **Partial uniqueness** | MariaDB has no partial indexes: use a generated column that is `NULL` when the row should not count, and a `UNIQUE` index over it |
+| **Child PII** | Store birth **year + month**, not full date of birth. Phone numbers and verification data encrypted in PHP (libsodium) before storage, with a separate HMAC column for lookups |
+| **Content versions** | Published content is immutable; rows reference `(content_id, version)` |
+| **Events** | State changes other modules care about write a `sys_outbox` row **in the same transaction** |
+| **SQL location** | All SQL in `includes/<subject>_functions.php`, PDO prepared statements with `?` placeholders only |
+
+Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3)` and `updated_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3) ON UPDATE UTC_TIMESTAMP(3)` unless shown otherwise; they are omitted for brevity.
 
 ---
 
-## 3. Schema map
+## 3. Table prefix map
 
-| Module (schema) | Owned tables | Notes |
+| Module | Prefix | Tables |
 |---|---|---|
-| `identity` | `users`, `credentials`, `oauth_identities`, `sessions`, `refresh_tokens`, `devices`, `learner_logins`, `otp_challenges`, `mfa_factors` | Auth for adults and learners |
-| `tenancy` | `organizations`, `memberships`, `invitations`, `join_codes`, `seat_allocations` | Household, school, club, tutor-org |
-| `profiles` | `learner_profiles`, `guardian_links`, `curriculum_profiles`, `accessibility_settings`, `wellbeing_settings` | One learner across all modules |
-| `consent` | `policy_versions`, `consents`, `consent_events` | Verifiable parental consent, audit trail |
-| `catalog` | `products`, `product_localizations`, `prices`, `regions`, `tax_rates`, `promotions` | The price book |
-| `billing` | `customers`, `subscriptions`, `subscription_items`, `invoices`, `invoice_lines`, `payments`, `refunds`, `provider_events`, `entitlements` | Provider-agnostic |
-| `curriculum` | `frameworks`, `subjects`, `skills`, `skill_prerequisites`, `skill_framework_map`, `exam_specs` | The unified skill graph |
-| `content` | `lessons`, `lesson_versions`, `items`, `item_versions`, `labs`, `media_assets`, `content_packs` | Read model synced from the CMS |
-| `studymate` | `roadmaps`, `roadmap_steps`, `mastery_states`, `practice_sessions`, `attempts`, `srs_cards` | `attempts` is partitioned |
-| `techkids` | `courses`, `course_modules`, `enrollments`, `exercises`, `lab_runs`, `projects`, `project_tasks`, `submissions`, `reviews`, `portfolio_items`, `certificates` | |
-| `examprep` | `exams`, `mock_blueprints`, `cbt_sessions`, `cbt_responses`, `score_predictions` | |
-| `olympiad` | `seasons`, `contests`, `contest_problems`, `registrations`, `contest_submissions`, `results`, `teams`, `integrity_flags` | |
-| `mindgames` | `game_titles`, `ratings`, `games`, `game_participants`, `puzzles`, `puzzle_attempts`, `tournaments`, `tournament_pairings`, `quest_worlds`, `quest_levels`, `quest_progress`, `word_lists` | Live state is in Redis |
-| `gamification` | `xp_ledger`, `coin_ledger`, `streaks`, `badges`, `learner_badges`, `leagues`, `league_members`, `rules` | Ledger-based (append-only) |
-| `classroom` | `classes`, `class_members`, `assignments`, `assignment_targets`, `assignment_results` | |
-| `ednet` | `educator_profiles`, `appraisal_frameworks`, `appraisal_cycles`, `appraisals`, `observations`, `appraisal_evidence`, `development_goals`, `cpd_courses`, `cpd_enrollments`, `cpd_log`, `credential_definitions`, `credentials`, `resources`, `resource_versions`, `collections`, `communities`, `posts`, `mentorships`, `events`, `job_posts`, `applications`, `tutors`, `availability`, `bookings`, `payouts`, `lesson_plans`, `report_comments`, `time_saved_log` | EdNet: six pillars, adult educators only (§5.15) |
-| `notifications` | `templates`, `preferences`, `deliveries` | |
-| `safeguarding` | `reports`, `cases`, `case_actions`, `blocks`, `moderation_queue` | Restricted role |
-| `ai` | `ai_conversations`, `ai_messages`, `ai_usage`, `ai_feedback`, `ai_safety_events` | Pseudonymous; short retention |
-| `audit` | `audit_log` | Append-only, partitioned |
-| `platform` | `outbox`, `inbox_dedup`, `feature_flags_cache`, `idempotency_keys` | Infrastructure tables |
+| Identity | `acc_` | `acc_users`, `acc_credentials`, `acc_oauth_identities`, `acc_learner_logins`, `acc_devices`, `acc_otp_challenges`, `acc_mfa_factors`, `acc_api_tokens` |
+| Tenancy | `org_` | `org_organizations`, `org_memberships`, `org_invitations`, `org_join_codes`, `org_seat_allocations` |
+| Profiles | `prf_` | `prf_learner_profiles`, `prf_curriculum_profiles`, `prf_guardian_links`, `prf_accessibility_settings`, `prf_wellbeing_settings` |
+| Consent | `cns_` | `cns_policy_versions`, `cns_consents`, `cns_consent_events` |
+| Catalogue | `cat_` | `cat_products`, `cat_prices`, `cat_regions`, `cat_tax_rates`, `cat_promotions` |
+| Billing | `bil_` | `bil_customers`, `bil_subscriptions`, `bil_subscription_items`, `bil_invoices`, `bil_invoice_lines`, `bil_payments`, `bil_refunds`, `bil_provider_events`, `bil_entitlements`, `bil_ledger_entries` |
+| Curriculum | `cur_` | `cur_frameworks`, `cur_subjects`, `cur_skills`, `cur_skill_prerequisites`, `cur_skill_framework_map`, `cur_exam_specs` |
+| Content | `cnt_` | `cnt_lessons`, `cnt_lesson_versions`, `cnt_items`, `cnt_item_versions`, `cnt_item_skills`, `cnt_item_exam_tags`, `cnt_labs`, `cnt_media_assets`, `cnt_content_packs` |
+| StudyMate | `sm_` | `sm_roadmaps`, `sm_roadmap_steps`, `sm_mastery_states`, `sm_practice_sessions`, `sm_attempts` (partitioned), `sm_srs_cards` |
+| TechKids | `tk_` | `tk_courses`, `tk_course_modules`, `tk_enrollments`, `tk_exercises`, `tk_lab_runs`, `tk_projects`, `tk_project_tasks`, `tk_submissions`, `tk_reviews`, `tk_portfolio_items`, `tk_certificates` |
+| ExamPrep | `ep_` | `ep_exams`, `ep_mock_blueprints`, `ep_cbt_sessions`, `ep_cbt_responses`, `ep_score_predictions` |
+| Olympiad | `ol_` | `ol_seasons`, `ol_contests`, `ol_contest_problems`, `ol_registrations`, `ol_submissions`, `ol_results`, `ol_teams`, `ol_integrity_flags` |
+| MindGames | `mg_` | `mg_ratings`, `mg_games`, `mg_game_participants`, `mg_puzzles`, `mg_puzzle_attempts`, `mg_tournaments`, `mg_tournament_pairings`, `mg_quest_worlds`, `mg_quest_levels`, `mg_quest_progress`, `mg_word_lists` |
+| EdNet | `en_` | `en_educator_profiles`, `en_appraisal_frameworks`, `en_appraisal_cycles`, `en_appraisals`, `en_observations`, `en_appraisal_evidence`, `en_development_goals`, `en_cpd_courses`, `en_cpd_enrollments`, `en_cpd_log`, `en_credential_definitions`, `en_credentials`, `en_resources`, `en_collections`, `en_communities`, `en_posts`, `en_mentorships`, `en_events`, `en_job_posts`, `en_applications`, `en_tutors`, `en_bookings`, `en_payouts`, `en_lesson_plans`, `en_report_comments`, `en_time_saved_log` |
+| Gamification | `gm_` | `gm_xp_ledger`, `gm_coin_ledger`, `gm_streaks`, `gm_badges`, `gm_learner_badges`, `gm_leagues`, `gm_league_members`, `gm_rules` |
+| Classroom | `cls_` | `cls_classes`, `cls_class_members`, `cls_assignments`, `cls_assignment_results` |
+| Notifications | `ntf_` | `ntf_templates`, `ntf_preferences`, `ntf_deliveries` (partitioned) |
+| Safeguarding | `sg_` | `sg_reports`, `sg_cases`, `sg_case_actions`, `sg_blocks`, `sg_moderation_queue` |
+| AI usage | `ai_` | `ai_conversations`, `ai_messages`, `ai_usage` (partitioned), `ai_feedback`, `ai_safety_events` |
+| Analytics | `an_` | `an_learning_events` (partitioned), `an_daily_learner_activity`, `an_item_stats` |
+| Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |
+| Platform | `sys_` | `sys_outbox`, `sys_inbox_dedup`, `sys_idempotency_keys`, `sys_feature_switches`, `sys_jobs_failed`, `sys_migrations` |
+| AI retrieval (`iqskool_ai` database) | `rag_` | `rag_chunks`, `rag_prompt_templates`, `rag_eval_runs` |
 
 ---
 
@@ -201,932 +204,864 @@ erDiagram
 
 ---
 
-## 5. Table definitions (DDL)
+## 5. Table definitions (MariaDB DDL)
 
-The DDL below covers the core of each schema. Every table also has `created_at timestamptz NOT NULL DEFAULT now()` and `updated_at timestamptz NOT NULL DEFAULT now()` unless shown otherwise; these are omitted for brevity.
+These are the core tables of each module, written as they appear in `database/migrations/`. Column comments are kept short; `created_at` / `updated_at` are omitted (§2).
 
-### 5.1 `identity`
+### 5.1 Identity (`acc_`)
 
 ```sql
-CREATE TABLE identity.users (
-  id              uuid PRIMARY KEY,
-  email           citext UNIQUE,
-  phone_e164_enc  bytea,                       -- encrypted
-  phone_hash      bytea UNIQUE,                -- HMAC for lookup
-  display_name    text NOT NULL,
-  locale          text NOT NULL DEFAULT 'en-NG',
-  country         char(2) NOT NULL,
-  status          text NOT NULL DEFAULT 'active' CHECK (status IN ('active','locked','deleted')),
-  is_staff        boolean NOT NULL DEFAULT false
+CREATE TABLE acc_users (
+  id               UUID PRIMARY KEY,
+  email            VARCHAR(254) NULL UNIQUE,
+  phone_enc        VARBINARY(255) NULL,                 -- libsodium-encrypted E.164 number
+  phone_hash       BINARY(32) NULL UNIQUE,              -- HMAC for lookup
+  display_name     VARCHAR(120) NOT NULL,
+  locale           VARCHAR(10) NOT NULL DEFAULT 'en-NG',
+  country          CHAR(2) NOT NULL,
+  role_primary     VARCHAR(20) NOT NULL CHECK (role_primary IN ('guardian','teacher','school_admin','tutor','judge','creator','sponsor','staff')),
+  status           VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','locked','deleted')),
+  email_verified_at DATETIME(3) NULL
 );
 
-CREATE TABLE identity.credentials (
-  user_id         uuid PRIMARY KEY REFERENCES identity.users(id) ON DELETE CASCADE,
-  password_hash   text,                         -- argon2id
-  password_set_at timestamptz
+CREATE TABLE acc_credentials (
+  user_id          UUID PRIMARY KEY,
+  password_hash    VARCHAR(255) NULL,                   -- password_hash(..., PASSWORD_ARGON2ID)
+  password_set_at  DATETIME(3) NULL,
+  CONSTRAINT fk_cred_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
 );
 
-CREATE TABLE identity.learner_logins (           -- learners under a guardian/school
-  learner_id      uuid PRIMARY KEY,             -- profiles.learner_profiles.id
-  org_id          uuid NOT NULL,
-  method          text NOT NULL CHECK (method IN ('pin','picture','password','sso')),
-  username        citext,                       -- 13+ only
-  secret_hash     text NOT NULL,                -- argon2id of PIN / picture sequence
-  failed_attempts int NOT NULL DEFAULT 0,
-  locked_until    timestamptz,
-  UNIQUE (org_id, username)
+CREATE TABLE acc_learner_logins (                      -- learners under a guardian or school
+  learner_id       UUID PRIMARY KEY,                    -- prf_learner_profiles.id
+  org_id           UUID NOT NULL,
+  method           VARCHAR(10) NOT NULL CHECK (method IN ('pin','picture','password','sso')),
+  username         VARCHAR(60) NULL,                    -- 13+ only
+  secret_hash      VARCHAR(255) NOT NULL,               -- Argon2id of PIN / picture sequence / password
+  failed_attempts  SMALLINT NOT NULL DEFAULT 0,
+  locked_until     DATETIME(3) NULL,
+  UNIQUE KEY uq_learner_username (org_id, username)
 );
 
-CREATE TABLE identity.devices (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  label           text,
-  platform        text CHECK (platform IN ('android','ios','web')),
-  trusted_by      uuid REFERENCES identity.users(id),   -- guardian who trusted it
-  last_seen_at    timestamptz
+CREATE TABLE acc_devices (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  label            VARCHAR(80) NULL,
+  trusted_by       UUID NOT NULL,                       -- guardian who trusted the device
+  token_hash       BINARY(32) NOT NULL UNIQUE,          -- device cookie, hashed
+  last_seen_at     DATETIME(3) NULL,
+  revoked_at       DATETIME(3) NULL
 );
 
-CREATE TABLE identity.refresh_tokens (
-  id              uuid PRIMARY KEY,
-  subject_type    text NOT NULL CHECK (subject_type IN ('user','learner')),
-  subject_id      uuid NOT NULL,
-  device_id       uuid REFERENCES identity.devices(id),
-  family_id       uuid NOT NULL,                -- rotation family, revoke on reuse
-  token_hash      bytea NOT NULL UNIQUE,
-  expires_at      timestamptz NOT NULL,
-  revoked_at      timestamptz
+CREATE TABLE acc_api_tokens (                          -- app and partner tokens (adults/orgs only)
+  id               UUID PRIMARY KEY,
+  owner_type       VARCHAR(10) NOT NULL CHECK (owner_type IN ('user','org','partner')),
+  owner_id         UUID NOT NULL,
+  prefix           CHAR(8) NOT NULL,                    -- shown to the user, e.g. iqs_ab12
+  token_hash       BINARY(32) NOT NULL UNIQUE,
+  scopes           JSON NOT NULL,                       -- ["roster:read","results:read"]
+  expires_at       DATETIME(3) NOT NULL,
+  last_used_at     DATETIME(3) NULL,
+  revoked_at       DATETIME(3) NULL
 );
 ```
 
-### 5.2 `tenancy` and `profiles`
+Web sessions live in Redis (PHP session handler), not in MariaDB.
+
+### 5.2 Tenancy and profiles (`org_`, `prf_`)
 
 ```sql
-CREATE TABLE tenancy.organizations (
-  id              uuid PRIMARY KEY,
-  type            text NOT NULL CHECK (type IN ('household','school','club','tutor_org')),
-  name            text NOT NULL,
-  country         char(2) NOT NULL,
-  region_code     text NOT NULL,                -- price-book region, e.g. 'NG','GH','UK'
-  currency        char(3) NOT NULL,
-  data_region     text NOT NULL DEFAULT 'eu-west-2',
-  settings        jsonb NOT NULL DEFAULT '{}'
+CREATE TABLE org_organizations (
+  id               UUID PRIMARY KEY,
+  type             VARCHAR(12) NOT NULL CHECK (type IN ('household','school','club','tutor_org')),
+  name             VARCHAR(160) NOT NULL,
+  country          CHAR(2) NOT NULL,
+  region_code      VARCHAR(8) NOT NULL,                 -- price-book region: NG, GH, KE, UK, US
+  currency         CHAR(3) NOT NULL,
+  data_region      VARCHAR(20) NOT NULL DEFAULT 'eu-west-2',
+  settings         JSON NOT NULL DEFAULT '{}'
 );
 
-CREATE TABLE tenancy.memberships (
-  org_id          uuid NOT NULL REFERENCES tenancy.organizations(id) ON DELETE CASCADE,
-  user_id         uuid NOT NULL,
-  role            text NOT NULL CHECK (role IN ('owner','guardian','teacher','school_admin','tutor')),
-  status          text NOT NULL DEFAULT 'active',
-  PRIMARY KEY (org_id, user_id, role)
+CREATE TABLE org_memberships (
+  org_id           UUID NOT NULL,
+  user_id          UUID NOT NULL,
+  role             VARCHAR(16) NOT NULL CHECK (role IN ('owner','guardian','teacher','school_admin','appraiser','tutor')),
+  status           VARCHAR(10) NOT NULL DEFAULT 'active',
+  PRIMARY KEY (org_id, user_id, role),
+  KEY ix_member_user (user_id),
+  CONSTRAINT fk_mem_org FOREIGN KEY (org_id) REFERENCES org_organizations(id) ON DELETE CASCADE
 );
 
-CREATE TABLE tenancy.join_codes (
-  code            text PRIMARY KEY,             -- e.g. 'QX7-4KD'
-  org_id          uuid NOT NULL,
-  class_id        uuid,                         -- classroom.classes.id
-  expires_at      timestamptz NOT NULL,
-  max_uses        int,
-  uses            int NOT NULL DEFAULT 0
+CREATE TABLE org_join_codes (
+  code             VARCHAR(12) PRIMARY KEY,             -- e.g. QX7-4KD
+  org_id           UUID NOT NULL,
+  class_id         UUID NULL,                           -- cls_classes.id
+  expires_at       DATETIME(3) NOT NULL,
+  max_uses         INT NULL,
+  uses             INT NOT NULL DEFAULT 0
 );
 
-CREATE TABLE profiles.learner_profiles (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,                -- owning household or school
-  display_name    text NOT NULL,                -- first name / nickname only
-  birth_year      smallint NOT NULL,
-  birth_month     smallint NOT NULL CHECK (birth_month BETWEEN 1 AND 12),
-  band            text NOT NULL CHECK (band IN ('little','junior','teen','senior')),
-  band_override   text,
-  avatar_id       text,
-  languages       text[] NOT NULL DEFAULT '{en}',
-  timezone        text NOT NULL DEFAULT 'Africa/Lagos',
-  status          text NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','erased'))
+CREATE TABLE prf_learner_profiles (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,                       -- owning household or school
+  display_name     VARCHAR(60) NOT NULL,                -- first name or nickname only
+  birth_year       SMALLINT NOT NULL,
+  birth_month      TINYINT NOT NULL CHECK (birth_month BETWEEN 1 AND 12),
+  band             VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),  -- 5–7, 8–11, 12–14, 15–18
+  band_override    VARCHAR(8) NULL,
+  avatar_id        VARCHAR(40) NULL,
+  languages        JSON NOT NULL DEFAULT '["en"]',
+  timezone         VARCHAR(40) NOT NULL DEFAULT 'Africa/Lagos',
+  status           VARCHAR(8) NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','erased')),
+  KEY ix_learner_org (org_id)
 );
 
-CREATE TABLE profiles.curriculum_profiles (
-  learner_id      uuid PRIMARY KEY REFERENCES profiles.learner_profiles(id) ON DELETE CASCADE,
-  framework_code  text NOT NULL,                -- 'NG-NERDC', 'UK-NC', 'KE-CBC'
-  class_level     text NOT NULL,                -- 'JSS2', 'Y7', 'Grade6'
-  exam_targets    text[] NOT NULL DEFAULT '{}', -- {'JAMB-UTME-2028','WASSCE'}
-  subjects        text[] NOT NULL DEFAULT '{}'
+CREATE TABLE prf_curriculum_profiles (
+  learner_id       UUID PRIMARY KEY,
+  framework_code   VARCHAR(20) NOT NULL,                -- NG-NERDC, UK-NC, KE-CBC
+  class_level      VARCHAR(12) NOT NULL,                -- PRIMARY5, JSS2, Y7
+  exam_targets     JSON NOT NULL DEFAULT '[]',          -- ["JAMB-UTME-2028","WASSCE"]
+  subjects         JSON NOT NULL DEFAULT '[]',
+  CONSTRAINT fk_cp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 );
 
-CREATE TABLE profiles.guardian_links (
-  guardian_user_id uuid NOT NULL,
-  learner_id       uuid NOT NULL REFERENCES profiles.learner_profiles(id) ON DELETE CASCADE,
-  relationship     text NOT NULL CHECK (relationship IN ('parent','legal_guardian','other')),
-  is_primary       boolean NOT NULL DEFAULT false,
-  PRIMARY KEY (guardian_user_id, learner_id)
+CREATE TABLE prf_guardian_links (
+  guardian_user_id UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  relationship     VARCHAR(16) NOT NULL CHECK (relationship IN ('parent','legal_guardian','other')),
+  is_primary       BOOLEAN NOT NULL DEFAULT FALSE,
+  PRIMARY KEY (guardian_user_id, learner_id),
+  KEY ix_gl_learner (learner_id),
+  CONSTRAINT fk_gl_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 );
 ```
 
-### 5.3 `consent`
+### 5.3 Consent (`cns_`)
 
 ```sql
-CREATE TABLE consent.policy_versions (
-  id              uuid PRIMARY KEY,
-  policy          text NOT NULL,                -- 'privacy','terms','ai_tutor','voice','portfolio_public'
-  version         text NOT NULL,
-  jurisdiction    text NOT NULL,                -- 'NG','UK','US','GLOBAL'
-  published_at    timestamptz NOT NULL,
-  UNIQUE (policy, version, jurisdiction)
+CREATE TABLE cns_policy_versions (
+  id               UUID PRIMARY KEY,
+  policy           VARCHAR(30) NOT NULL,                -- privacy, terms, ai_tutor, voice, portfolio_public
+  version          VARCHAR(20) NOT NULL,
+  jurisdiction     VARCHAR(8) NOT NULL,                 -- NG, UK, US, GLOBAL
+  published_at     DATETIME(3) NOT NULL,
+  UNIQUE KEY uq_policy (policy, version, jurisdiction)
 );
 
-CREATE TABLE consent.consents (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  guardian_user_id uuid NOT NULL,
-  scope           text NOT NULL,                -- 'account','ai_tutor','voice_practice','school_share:<org>'
-  policy_version_id uuid NOT NULL REFERENCES consent.policy_versions(id),
-  method          text NOT NULL CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
-  granted_at      timestamptz NOT NULL,
-  revoked_at      timestamptz,
-  evidence_ref    text                          -- pointer to verification record, not raw data
+CREATE TABLE cns_consents (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  guardian_user_id UUID NOT NULL,
+  scope            VARCHAR(60) NOT NULL,                -- account, ai_tutor, voice_practice, school_share:<org>
+  policy_version_id UUID NOT NULL,
+  method           VARCHAR(20) NOT NULL CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
+  granted_at       DATETIME(3) NOT NULL,
+  revoked_at       DATETIME(3) NULL,
+  evidence_ref     VARCHAR(120) NULL,
+  active_flag      TINYINT AS (IF(revoked_at IS NULL, 1, NULL)) VIRTUAL,   -- partial-unique trick
+  UNIQUE KEY uq_consent_active (learner_id, scope, active_flag),
+  CONSTRAINT fk_cns_policy FOREIGN KEY (policy_version_id) REFERENCES cns_policy_versions(id)
 );
-CREATE UNIQUE INDEX consents_active_uq ON consent.consents (learner_id, scope) WHERE revoked_at IS NULL;
 ```
 
-### 5.4 `catalog` and `billing`
+### 5.4 Catalogue and billing (`cat_`, `bil_`)
 
 ```sql
-CREATE TABLE catalog.products (
-  id              uuid PRIMARY KEY,
-  code            text NOT NULL UNIQUE,         -- 'plan.pro', 'course.data-science'
-  kind            text NOT NULL CHECK (kind IN ('plan','course_addon','seat_license','event_entry')),
-  tier            text CHECK (tier IN ('free','pro','elite','genius')),
-  min_band        text,
-  features        jsonb NOT NULL                -- entitlement template
+CREATE TABLE cat_products (
+  id               UUID PRIMARY KEY,
+  code             VARCHAR(60) NOT NULL UNIQUE,         -- plan.pro, plan.family, plan.school, entry.olympiad
+  kind             VARCHAR(16) NOT NULL CHECK (kind IN ('plan','bulk_plan','seat_license','course_addon','event_entry')),
+  tier             VARCHAR(8) NULL CHECK (tier IN ('free','pro','elite','genius')),
+  max_learners     SMALLINT NULL,                       -- family = 2, family_plus = 5
+  min_learners     SMALLINT NULL,                       -- family_plus = 3
+  features         JSON NOT NULL                        -- entitlement template
 );
 
-CREATE TABLE catalog.prices (
-  id              uuid PRIMARY KEY,
-  product_id      uuid NOT NULL REFERENCES catalog.products(id),
-  region_code     text NOT NULL,                -- 'NG','GH','KE','UK','US','EU'
-  currency        char(3) NOT NULL,
-  amount_minor    bigint NOT NULL CHECK (amount_minor >= 0),
-  billing_interval text NOT NULL CHECK (billing_interval IN ('month','term','year','one_time')),
-  interval_count  int NOT NULL DEFAULT 1,       -- 3, 6, 12 for tenure plans
-  discount_bps    int NOT NULL DEFAULT 0,       -- 1000 = 10% (6-month), 2000 = 20% (12-month)
-  active_from     timestamptz NOT NULL,
-  active_to       timestamptz,
-  UNIQUE (product_id, region_code, currency, billing_interval, interval_count, active_from)
+CREATE TABLE cat_prices (
+  id               UUID PRIMARY KEY,
+  product_id       UUID NOT NULL,
+  region_code      VARCHAR(8) NOT NULL,
+  currency         CHAR(3) NOT NULL,
+  amount_minor     BIGINT NOT NULL CHECK (amount_minor >= 0),
+  billing_interval VARCHAR(10) NOT NULL CHECK (billing_interval IN ('month','term','year','one_time')),
+  interval_count   SMALLINT NOT NULL DEFAULT 1,        -- 1, 6, 12
+  unit             VARCHAR(12) NOT NULL DEFAULT 'account' CHECK (unit IN ('account','learner','educator')),
+  discount_bps     INT NOT NULL DEFAULT 0,              -- 1000 = 10% (6 months), 2000 = 20% (12 months)
+  active_from      DATETIME(3) NOT NULL,
+  active_to        DATETIME(3) NULL,
+  UNIQUE KEY uq_price (product_id, region_code, currency, billing_interval, interval_count, active_from),
+  CONSTRAINT fk_price_product FOREIGN KEY (product_id) REFERENCES cat_products(id)
 );
-
-CREATE TABLE billing.subscriptions (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  status          text NOT NULL CHECK (status IN ('trialing','active','past_due','grace','canceled','expired')),
-  provider        text NOT NULL CHECK (provider IN ('paystack','flutterwave','stripe','invoice','app_store','play_store')),
-  provider_ref    text,
-  current_period_start timestamptz NOT NULL,
-  current_period_end   timestamptz NOT NULL,
-  cancel_at_period_end boolean NOT NULL DEFAULT false,
-  version         int NOT NULL DEFAULT 1
-);
-
-CREATE TABLE billing.subscription_items (
-  id              uuid PRIMARY KEY,
-  subscription_id uuid NOT NULL REFERENCES billing.subscriptions(id) ON DELETE CASCADE,
-  price_id        uuid NOT NULL,
-  quantity        int NOT NULL DEFAULT 1,       -- seats / children
-  learner_id      uuid                          -- set for per-learner add-ons
-);
-
-CREATE TABLE billing.payments (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  invoice_id      uuid,
-  provider        text NOT NULL,
-  provider_ref    text NOT NULL,
-  method          text,                         -- card, bank_transfer, ussd, mobile_money
-  amount_minor    bigint NOT NULL,
-  currency        char(3) NOT NULL,
-  status          text NOT NULL CHECK (status IN ('pending','succeeded','failed','refunded','disputed')),
-  UNIQUE (provider, provider_ref)
-);
-
-CREATE TABLE billing.provider_events (           -- raw webhooks, stored before processing
-  id              uuid PRIMARY KEY,
-  provider        text NOT NULL,
-  provider_event_id text NOT NULL,
-  payload         jsonb NOT NULL,
-  received_at     timestamptz NOT NULL DEFAULT now(),
-  processed_at    timestamptz,
-  UNIQUE (provider, provider_event_id)
-);
-
-CREATE TABLE billing.entitlements (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid,                         -- NULL = all learners in org
-  feature         text NOT NULL,                -- 'studymate.subjects:all', 'techkids.course:data-science', 'ai.tutor'
-  limits          jsonb NOT NULL DEFAULT '{}',  -- {"ai_messages_per_day":50}
-  source          text NOT NULL,                -- subscription id / promo / founding
-  starts_at       timestamptz NOT NULL,
-  expires_at      timestamptz
-);
-CREATE INDEX entitlements_lookup ON billing.entitlements (org_id, feature, expires_at);
--- (now() can't be used in an index predicate; expired rows are filtered in the query and purged nightly)
 ```
 
-### 5.5 `curriculum` and `content`
+Seed rows for Nigeria (`region_code = 'NG'`, `currency = 'NGN'`, amounts in kobo):
+
+| Product code | Unit | Interval | `amount_minor` | Price |
+|---|---|---|---|---|
+| `plan.pro` | learner | month | 450000 | ₦4,500 / month |
+| `plan.elite` | learner | month | 650000 | ₦6,500 / month |
+| `plan.genius` | learner | month | 900000 | ₦9,000 / month |
+| `plan.*` | learner | 6 months, `discount_bps` 1000 | 6 × monthly − 10% | e.g. Pro ₦24,300 |
+| `plan.*` | learner | 12 months, `discount_bps` 2000 | 12 × monthly − 20% | e.g. Pro ₦43,200 |
+| `bulk.family` (2 children) | account | month | 750000 | ₦7,500 / month |
+| `bulk.family_plus` (3–5 children) | account | month | 1250000 | ₦12,500 / month |
+| `bulk.teacher_pro` | educator | month | 500000 | ₦5,000 / month |
+| `seat.school` | learner | year | 350000 | ₦3,500 / learner / year |
 
 ```sql
-CREATE TABLE curriculum.skills (
-  id              uuid PRIMARY KEY,
-  code            text NOT NULL UNIQUE,         -- 'MATH.ALG.LINEAR_EQ.ONE_VAR'
-  subject         text NOT NULL,
-  title           jsonb NOT NULL,               -- {"en":"Solve linear equations","yo":"..."}
-  band            text NOT NULL,
-  difficulty      real
+CREATE TABLE bil_subscriptions (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  status           VARCHAR(10) NOT NULL CHECK (status IN ('trialing','active','past_due','grace','canceled','expired')),
+  provider         VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','flutterwave','stripe','invoice','play_store')),
+  provider_ref     VARCHAR(100) NULL,
+  current_period_start DATETIME(3) NOT NULL,
+  current_period_end   DATETIME(3) NOT NULL,
+  cancel_at_period_end BOOLEAN NOT NULL DEFAULT FALSE,
+  version          INT NOT NULL DEFAULT 1,
+  KEY ix_sub_org (org_id, status)
 );
 
-CREATE TABLE curriculum.skill_prerequisites (
-  skill_id        uuid NOT NULL REFERENCES curriculum.skills(id),
-  prerequisite_id uuid NOT NULL REFERENCES curriculum.skills(id),
+CREATE TABLE bil_subscription_items (
+  id               UUID PRIMARY KEY,
+  subscription_id  UUID NOT NULL,
+  price_id         UUID NOT NULL,
+  quantity         INT NOT NULL DEFAULT 1,              -- seats / learners
+  learner_id       UUID NULL,                           -- set for per-learner plans
+  CONSTRAINT fk_si_sub FOREIGN KEY (subscription_id) REFERENCES bil_subscriptions(id) ON DELETE CASCADE
+);
+
+CREATE TABLE bil_payments (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  invoice_id       UUID NULL,
+  provider         VARCHAR(12) NOT NULL,
+  provider_ref     VARCHAR(100) NOT NULL,
+  method           VARCHAR(16) NULL,                    -- card, bank_transfer, ussd, mobile_money
+  amount_minor     BIGINT NOT NULL,
+  currency         CHAR(3) NOT NULL,
+  status           VARCHAR(10) NOT NULL CHECK (status IN ('pending','succeeded','failed','refunded','disputed')),
+  UNIQUE KEY uq_payment_ref (provider, provider_ref)
+);
+
+CREATE TABLE bil_provider_events (                     -- raw webhooks, stored before processing
+  id               UUID PRIMARY KEY,
+  provider         VARCHAR(12) NOT NULL,
+  provider_event_id VARCHAR(100) NOT NULL,
+  payload          JSON NOT NULL,
+  received_at      DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  processed_at     DATETIME(3) NULL,
+  UNIQUE KEY uq_provider_event (provider, provider_event_id)
+);
+
+CREATE TABLE bil_ledger_entries (                      -- double-entry: every movement has balancing rows
+  id               UUID PRIMARY KEY,
+  txn_id           UUID NOT NULL,                       -- groups the balancing rows
+  account          VARCHAR(40) NOT NULL,                -- cash:paystack, revenue:subscriptions, liability:deferred, refunds
+  org_id           UUID NULL,
+  amount_minor     BIGINT NOT NULL,                     -- positive debit, negative credit; SUM per txn_id = 0
+  currency         CHAR(3) NOT NULL,
+  source_type      VARCHAR(20) NOT NULL,
+  source_id        UUID NOT NULL,
+  KEY ix_ledger_txn (txn_id)
+);
+
+CREATE TABLE bil_entitlements (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NULL,                           -- NULL = all learners in org
+  educator_id      UUID NULL,                           -- Teacher Pro
+  feature          VARCHAR(80) NOT NULL,                -- studymate.subjects:all, techkids.tier:elite, ai.tutor, ednet.pro
+  limits           JSON NOT NULL DEFAULT '{}',          -- {"ai_messages_per_day":40}
+  source           VARCHAR(60) NOT NULL,
+  starts_at        DATETIME(3) NOT NULL,
+  expires_at       DATETIME(3) NULL,
+  KEY ix_ent_lookup (org_id, feature, expires_at)
+);
+```
+
+### 5.5 Curriculum and content (`cur_`, `cnt_`)
+
+```sql
+CREATE TABLE cur_skills (
+  id               UUID PRIMARY KEY,
+  code             VARCHAR(80) NOT NULL UNIQUE,         -- MATH.ALG.LINEAR_EQ.ONE_VAR
+  subject          VARCHAR(20) NOT NULL,
+  title            JSON NOT NULL,                       -- {"en":"Solve linear equations","yo":"..."}
+  band             VARCHAR(8) NOT NULL,
+  difficulty       FLOAT NULL
+);
+
+CREATE TABLE cur_skill_prerequisites (
+  skill_id         UUID NOT NULL,
+  prerequisite_id  UUID NOT NULL,
   PRIMARY KEY (skill_id, prerequisite_id),
-  CHECK (skill_id <> prerequisite_id)
+  CHECK (skill_id <> prerequisite_id),
+  CONSTRAINT fk_pre_a FOREIGN KEY (skill_id) REFERENCES cur_skills(id),
+  CONSTRAINT fk_pre_b FOREIGN KEY (prerequisite_id) REFERENCES cur_skills(id)
 );
 
-CREATE TABLE curriculum.skill_framework_map (
-  skill_id        uuid NOT NULL REFERENCES curriculum.skills(id),
-  framework_code  text NOT NULL,                -- 'NG-NERDC','UK-NC','KE-CBC','US-CCSS'
-  class_level     text NOT NULL,
-  term            smallint,
-  external_ref    text,                         -- official objective code
-  PRIMARY KEY (skill_id, framework_code, class_level)
+CREATE TABLE cur_skill_framework_map (
+  skill_id         UUID NOT NULL,
+  framework_code   VARCHAR(20) NOT NULL,
+  class_level      VARCHAR(12) NOT NULL,
+  term             TINYINT NULL,
+  external_ref     VARCHAR(60) NULL,
+  PRIMARY KEY (skill_id, framework_code, class_level),
+  CONSTRAINT fk_sfm_skill FOREIGN KEY (skill_id) REFERENCES cur_skills(id)
 );
 
-CREATE TABLE content.items (
-  id              uuid PRIMARY KEY,
-  current_version int NOT NULL,
-  type            text NOT NULL CHECK (type IN ('mcq','multi_select','numeric','short_text','ordering','matching','code','essay')),
-  skill_ids       uuid[] NOT NULL,
-  exam_tags       text[] NOT NULL DEFAULT '{}', -- {'JAMB-MATH','WASSCE-MATH-2019'}
-  band            text NOT NULL,
-  source          text NOT NULL,                -- 'original','licensed:<publisher>','past:<exam>:<year>'
-  licence         text NOT NULL,
-  status          text NOT NULL CHECK (status IN ('draft','review','published','retired'))
+CREATE TABLE cnt_items (
+  id               UUID PRIMARY KEY,
+  current_version  INT NOT NULL,
+  type             VARCHAR(14) NOT NULL CHECK (type IN ('mcq','multi_select','numeric','short_text','ordering','matching','code','essay')),
+  band             VARCHAR(8) NOT NULL,
+  source           VARCHAR(80) NOT NULL,                -- original, licensed:<publisher>, past:<exam>:<year>
+  licence          VARCHAR(40) NOT NULL,
+  status           VARCHAR(10) NOT NULL CHECK (status IN ('draft','review','published','retired')),
+  KEY ix_item_status (status, band)
 );
 
-CREATE TABLE content.item_versions (
-  item_id         uuid NOT NULL REFERENCES content.items(id),
-  version         int NOT NULL,
-  body            jsonb NOT NULL,               -- QTI-style stem, options, media refs
-  answer_key      jsonb NOT NULL,               -- never sent to clients during assessments
-  solution        jsonb,
-  irt_a real, irt_b real, irt_c real,           -- calibrated parameters
-  PRIMARY KEY (item_id, version)
-);
-CREATE INDEX items_skills_gin ON content.items USING gin (skill_ids);
-CREATE INDEX items_exam_gin   ON content.items USING gin (exam_tags);
-```
-
-### 5.6 `studymate`
-
-```sql
-CREATE TABLE studymate.mastery_states (
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  skill_id        uuid NOT NULL,
-  p_mastery       real NOT NULL DEFAULT 0.1,    -- BKT probability
-  attempts        int NOT NULL DEFAULT 0,
-  correct         int NOT NULL DEFAULT 0,
-  last_attempt_at timestamptz,
-  next_review_at  timestamptz,                  -- spaced repetition
-  PRIMARY KEY (learner_id, skill_id)
-);
-CREATE INDEX mastery_review_due ON studymate.mastery_states (learner_id, next_review_at);
-
-CREATE TABLE studymate.roadmaps (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  goal            jsonb NOT NULL,               -- {"type":"term","subject":"MATH","ends":"2027-03-31"}
-  status          text NOT NULL DEFAULT 'active',
-  assigned_by     uuid,                         -- teacher user id, if assigned
-  version         int NOT NULL DEFAULT 1
+CREATE TABLE cnt_item_versions (
+  item_id          UUID NOT NULL,
+  version          INT NOT NULL,
+  body             JSON NOT NULL,                       -- stem, options, media refs
+  answer_key       JSON NOT NULL,                       -- never sent to clients during assessments
+  solution         JSON NULL,
+  irt_a FLOAT NULL, irt_b FLOAT NULL, irt_c FLOAT NULL,
+  PRIMARY KEY (item_id, version),
+  CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id)
 );
 
-CREATE TABLE studymate.roadmap_steps (
-  roadmap_id      uuid NOT NULL REFERENCES studymate.roadmaps(id) ON DELETE CASCADE,
-  position        int NOT NULL,
-  kind            text NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
-  ref_id          uuid NOT NULL,
-  skill_id        uuid,
-  status          text NOT NULL DEFAULT 'todo' CHECK (status IN ('todo','in_progress','done','skipped')),
-  due_on          date,
-  PRIMARY KEY (roadmap_id, position)
-);
+CREATE TABLE cnt_item_skills (item_id UUID NOT NULL, skill_id UUID NOT NULL, PRIMARY KEY (item_id, skill_id), KEY ix_is_skill (skill_id, item_id));
+CREATE TABLE cnt_item_exam_tags (item_id UUID NOT NULL, exam_tag VARCHAR(40) NOT NULL, PRIMARY KEY (item_id, exam_tag), KEY ix_iet_tag (exam_tag, item_id));
 
--- High-volume: partitioned by month (see §7)
-CREATE TABLE studymate.attempts (
-  id              uuid NOT NULL,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  item_id         uuid NOT NULL,
-  item_version    int NOT NULL,
-  session_id      uuid,
-  context         text NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
-  response        jsonb NOT NULL,
-  is_correct      boolean,
-  score           real,
-  hints_used      smallint NOT NULL DEFAULT 0,
-  duration_ms     int,
-  client_ts       timestamptz,                  -- offline-captured time
-  created_at      timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (id, created_at)
-) PARTITION BY RANGE (created_at);
-CREATE INDEX attempts_learner_time ON studymate.attempts (learner_id, created_at DESC);
-```
-
-### 5.7 `techkids`
-
-```sql
-CREATE TABLE techkids.courses (
-  id              uuid PRIMARY KEY,
-  product_code    text NOT NULL,                -- links to catalog.products.code
-  slug            text NOT NULL UNIQUE,
-  title           jsonb NOT NULL,
-  tier            text NOT NULL CHECK (tier IN ('free','pro','elite','genius')),
-  min_age         smallint NOT NULL,
-  duration_weeks  smallint,
-  status          text NOT NULL DEFAULT 'published'
-);
-
-CREATE TABLE techkids.enrollments (
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  course_id       uuid NOT NULL REFERENCES techkids.courses(id),
-  status          text NOT NULL CHECK (status IN ('active','completed','paused','dropped')),
-  progress_pct    real NOT NULL DEFAULT 0,
-  started_at      timestamptz NOT NULL DEFAULT now(),
-  completed_at    timestamptz,
-  PRIMARY KEY (learner_id, course_id)
-);
-
-CREATE TABLE techkids.lab_runs (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  exercise_id     uuid NOT NULL,
-  runtime         text NOT NULL,                -- 'pyodide','iframe','runner:python3.12','runner:node22'
-  code_ref        text NOT NULL,                -- object storage key
-  tests_passed    int, tests_total int,
-  verdict         text CHECK (verdict IN ('pass','fail','error','timeout','memory')),
-  graded          boolean NOT NULL DEFAULT false
-);
-
-CREATE TABLE techkids.projects (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  course_id       uuid NOT NULL,
-  title           text NOT NULL,
-  status          text NOT NULL CHECK (status IN ('todo','doing','review','done')),
-  repo_ref        text
-);
-
-CREATE TABLE techkids.project_tasks (
-  id              uuid PRIMARY KEY,
-  project_id      uuid NOT NULL REFERENCES techkids.projects(id) ON DELETE CASCADE,
-  column_key      text NOT NULL CHECK (column_key IN ('todo','doing','review','done')),
-  position        int NOT NULL,
-  title           text NOT NULL
-);
-
-CREATE TABLE techkids.portfolio_items (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  kind            text NOT NULL,                -- 'project','certificate','badge','game_replay'
-  ref_id          uuid NOT NULL,
-  visibility      text NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','guardians','class','public')),
-  approved_by     uuid                          -- guardian approval required for 'public'
+CREATE TABLE cnt_lessons (
+  id               UUID PRIMARY KEY,
+  current_version  INT NOT NULL,
+  title            VARCHAR(200) NOT NULL,
+  subject          VARCHAR(20) NOT NULL,
+  band             VARCHAR(8) NOT NULL,
+  status           VARCHAR(10) NOT NULL,
+  FULLTEXT KEY ft_lesson_title (title)
 );
 ```
 
-### 5.8 `examprep`
+### 5.6 StudyMate (`sm_`)
 
 ```sql
-CREATE TABLE examprep.mock_blueprints (
-  id              uuid PRIMARY KEY,
-  exam_code       text NOT NULL,                -- 'JAMB-UTME','WASSCE','BECE','NCEE','GCSE'
-  title           text NOT NULL,
-  sections        jsonb NOT NULL,               -- subjects, item counts, skill weights
-  duration_sec    int NOT NULL,
-  rules           jsonb NOT NULL                -- calculator, navigation, review flags
+CREATE TABLE sm_mastery_states (
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  skill_id         UUID NOT NULL,
+  p_mastery        FLOAT NOT NULL DEFAULT 0.1,          -- BKT probability
+  attempts         INT NOT NULL DEFAULT 0,
+  correct          INT NOT NULL DEFAULT 0,
+  last_attempt_at  DATETIME(3) NULL,
+  next_review_at   DATETIME(3) NULL,                    -- spaced repetition
+  PRIMARY KEY (learner_id, skill_id),
+  KEY ix_ms_review (learner_id, next_review_at)
 );
 
-CREATE TABLE examprep.cbt_sessions (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  blueprint_id    uuid NOT NULL REFERENCES examprep.mock_blueprints(id),
-  item_order      uuid[] NOT NULL,              -- frozen at start
-  state           text NOT NULL CHECK (state IN ('scheduled','in_progress','submitted','graded','voided')),
-  started_at      timestamptz,
-  deadline_at     timestamptz,                  -- server-authoritative timer
-  submitted_at    timestamptz,
-  score           jsonb,                        -- per section, scaled
-  version         int NOT NULL DEFAULT 1
+CREATE TABLE sm_roadmaps (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  goal             JSON NOT NULL,                       -- {"type":"term","subject":"MATH","ends":"2027-03-31"}
+  status           VARCHAR(10) NOT NULL DEFAULT 'active',
+  assigned_by      UUID NULL,
+  version          INT NOT NULL DEFAULT 1,
+  KEY ix_rm_learner (learner_id, status)
 );
 
-CREATE TABLE examprep.cbt_responses (
-  session_id      uuid NOT NULL REFERENCES examprep.cbt_sessions(id) ON DELETE CASCADE,
-  item_id         uuid NOT NULL,
-  response        jsonb,
-  flagged         boolean NOT NULL DEFAULT false,
-  answered_at     timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (session_id, item_id)
+CREATE TABLE sm_roadmap_steps (
+  roadmap_id       UUID NOT NULL,
+  position         INT NOT NULL,
+  kind             VARCHAR(10) NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
+  ref_id           UUID NOT NULL,
+  skill_id         UUID NULL,
+  status           VARCHAR(12) NOT NULL DEFAULT 'todo' CHECK (status IN ('todo','in_progress','done','skipped')),
+  due_on           DATE NULL,
+  PRIMARY KEY (roadmap_id, position),
+  CONSTRAINT fk_rs_rm FOREIGN KEY (roadmap_id) REFERENCES sm_roadmaps(id) ON DELETE CASCADE
+);
+
+-- High volume: monthly range partitions (no foreign keys on partitioned tables in InnoDB)
+CREATE TABLE sm_attempts (
+  id               UUID NOT NULL,
+  created_at       DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  item_id          UUID NOT NULL,
+  item_version     INT NOT NULL,
+  session_id       UUID NULL,
+  client_id        VARCHAR(40) NULL,                    -- offline-sync dedupe key
+  context          VARCHAR(12) NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
+  response         JSON NOT NULL,
+  is_correct       BOOLEAN NULL,
+  score            FLOAT NULL,
+  hints_used       TINYINT NOT NULL DEFAULT 0,
+  duration_ms      INT NULL,
+  client_ts        DATETIME(3) NULL,
+  PRIMARY KEY (id, created_at),
+  KEY ix_att_learner (learner_id, created_at),
+  KEY ix_att_client (learner_id, client_id)
+) PARTITION BY RANGE COLUMNS (created_at) (
+  PARTITION p2026_12 VALUES LESS THAN ('2027-01-01'),
+  PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'),
+  PARTITION pmax     VALUES LESS THAN (MAXVALUE)
 );
 ```
 
-### 5.9 `olympiad`
+### 5.7 TechKids (`tk_`)
 
 ```sql
-CREATE TABLE olympiad.contests (
-  id              uuid PRIMARY KEY,
-  season_id       uuid,
-  kind            text NOT NULL CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
-  subject         text NOT NULL,                -- 'MATH','SCIENCE','INFORMATICS','LANGUAGE'
-  division        text NOT NULL,                -- band / class group
-  region_scope    text NOT NULL,                -- 'NG-LA','NG','AFRICA','DIASPORA','GLOBAL'
-  starts_at       timestamptz NOT NULL,
-  ends_at         timestamptz NOT NULL,
-  rules           jsonb NOT NULL,
-  status          text NOT NULL DEFAULT 'scheduled'
+CREATE TABLE tk_courses (
+  id               UUID PRIMARY KEY,
+  slug             VARCHAR(80) NOT NULL UNIQUE,
+  title            JSON NOT NULL,
+  tier             VARCHAR(8) NOT NULL CHECK (tier IN ('free','pro','elite','genius')),   -- included in the matching plan
+  min_age          TINYINT NOT NULL,
+  max_age          TINYINT NOT NULL DEFAULT 18,
+  duration_weeks   TINYINT NULL,
+  status           VARCHAR(10) NOT NULL DEFAULT 'published'
 );
 
-CREATE TABLE olympiad.registrations (
-  contest_id      uuid NOT NULL REFERENCES olympiad.contests(id),
-  learner_id      uuid NOT NULL,
-  org_id          uuid NOT NULL,
-  team_id         uuid,
-  school_org_id   uuid,
-  status          text NOT NULL DEFAULT 'registered',
+CREATE TABLE tk_enrollments (
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  course_id        UUID NOT NULL,
+  status           VARCHAR(10) NOT NULL CHECK (status IN ('active','completed','paused','dropped')),
+  progress_pct     FLOAT NOT NULL DEFAULT 0,
+  completed_at     DATETIME(3) NULL,
+  PRIMARY KEY (learner_id, course_id),
+  CONSTRAINT fk_te_course FOREIGN KEY (course_id) REFERENCES tk_courses(id)
+);
+
+CREATE TABLE tk_lab_runs (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  exercise_id      UUID NOT NULL,
+  runtime          VARCHAR(24) NOT NULL,                -- pyodide, iframe, runner:python3.12
+  code_ref         VARCHAR(255) NOT NULL,               -- object storage key
+  tests_passed     INT NULL, tests_total INT NULL,
+  verdict          VARCHAR(8) NULL CHECK (verdict IN ('pass','fail','error','timeout','memory')),
+  graded           BOOLEAN NOT NULL DEFAULT FALSE,
+  KEY ix_run_learner (learner_id, exercise_id)
+);
+
+CREATE TABLE tk_projects (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  course_id        UUID NOT NULL,
+  title            VARCHAR(160) NOT NULL,
+  status           VARCHAR(8) NOT NULL CHECK (status IN ('todo','doing','review','done')),
+  version          INT NOT NULL DEFAULT 1
+);
+
+CREATE TABLE tk_project_tasks (
+  id               UUID PRIMARY KEY,
+  project_id       UUID NOT NULL,
+  column_key       VARCHAR(8) NOT NULL CHECK (column_key IN ('todo','doing','review','done')),
+  position         INT NOT NULL,
+  title            VARCHAR(160) NOT NULL,
+  CONSTRAINT fk_pt_project FOREIGN KEY (project_id) REFERENCES tk_projects(id) ON DELETE CASCADE
+);
+
+CREATE TABLE tk_portfolio_items (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  kind             VARCHAR(16) NOT NULL,                -- project, certificate, badge, game_replay
+  ref_id           UUID NOT NULL,
+  visibility       VARCHAR(10) NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','guardians','class','public')),
+  approved_by      UUID NULL                            -- guardian approval required for public
+);
+```
+
+### 5.8 ExamPrep (`ep_`)
+
+```sql
+CREATE TABLE ep_mock_blueprints (
+  id               UUID PRIMARY KEY,
+  exam_code        VARCHAR(20) NOT NULL,                -- JAMB-UTME, WASSCE, NECO, BECE, NCEE, GCSE
+  title            VARCHAR(160) NOT NULL,
+  sections         JSON NOT NULL,
+  duration_sec     INT NOT NULL,
+  rules            JSON NOT NULL
+);
+
+CREATE TABLE ep_cbt_sessions (
+  id               UUID PRIMARY KEY,
+  org_id           UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  blueprint_id     UUID NOT NULL,
+  item_order       JSON NOT NULL,                       -- frozen at start
+  state            VARCHAR(12) NOT NULL CHECK (state IN ('scheduled','in_progress','submitted','graded','voided')),
+  started_at       DATETIME(3) NULL,
+  deadline_at      DATETIME(3) NULL,                    -- server-authoritative timer
+  submitted_at     DATETIME(3) NULL,
+  score            JSON NULL,
+  version          INT NOT NULL DEFAULT 1,
+  KEY ix_cbt_learner (learner_id, state),
+  CONSTRAINT fk_cbt_bp FOREIGN KEY (blueprint_id) REFERENCES ep_mock_blueprints(id)
+);
+
+CREATE TABLE ep_cbt_responses (
+  session_id       UUID NOT NULL,
+  item_id          UUID NOT NULL,
+  response         JSON NULL,
+  flagged          BOOLEAN NOT NULL DEFAULT FALSE,
+  answered_at      DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  PRIMARY KEY (session_id, item_id),
+  CONSTRAINT fk_resp_session FOREIGN KEY (session_id) REFERENCES ep_cbt_sessions(id) ON DELETE CASCADE
+);
+```
+
+### 5.9 Olympiad (`ol_`)
+
+```sql
+CREATE TABLE ol_contests (
+  id               UUID PRIMARY KEY,
+  season_id        UUID NULL,
+  kind             VARCHAR(10) NOT NULL CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
+  subject          VARCHAR(12) NOT NULL,                -- MATH, SCIENCE, INFORMATICS, LANGUAGE, CHESS
+  division         VARCHAR(12) NOT NULL,                -- age band / class group
+  region_scope     VARCHAR(12) NOT NULL,                -- NG-LA, NG, AFRICA, DIASPORA, GLOBAL
+  starts_at        DATETIME(3) NOT NULL,
+  ends_at          DATETIME(3) NOT NULL,
+  entry_fee_minor  BIGINT NOT NULL DEFAULT 0,
+  rules            JSON NOT NULL,
+  status           VARCHAR(10) NOT NULL DEFAULT 'scheduled'
+);
+
+CREATE TABLE ol_registrations (
+  contest_id       UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  org_id           UUID NOT NULL,
+  team_id          UUID NULL,
+  school_org_id    UUID NULL,
+  status           VARCHAR(12) NOT NULL DEFAULT 'registered',
+  PRIMARY KEY (contest_id, learner_id),
+  CONSTRAINT fk_reg_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+);
+
+CREATE TABLE ol_results (
+  contest_id       UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  score            FLOAT NOT NULL,
+  penalty_sec      INT NOT NULL DEFAULT 0,
+  rank_position    INT NULL,
+  rating_before    FLOAT NULL, rating_after FLOAT NULL,
+  certificate_code VARCHAR(20) NULL UNIQUE,
   PRIMARY KEY (contest_id, learner_id)
 );
 
-CREATE TABLE olympiad.results (
-  contest_id      uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  score           real NOT NULL,
-  penalty_sec     int NOT NULL DEFAULT 0,
-  rank            int,
-  rating_before   real, rating_after real,
-  certificate_ref text,
-  PRIMARY KEY (contest_id, learner_id)
-);
-
-CREATE TABLE olympiad.integrity_flags (
-  id              uuid PRIMARY KEY,
-  contest_id      uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  signal          text NOT NULL,                -- 'tab_switch','paste','timing','similarity'
-  severity        smallint NOT NULL,
-  details         jsonb,
-  reviewed_by     uuid,
-  outcome         text CHECK (outcome IN ('cleared','warning','disqualified'))
+CREATE TABLE ol_integrity_flags (
+  id               UUID PRIMARY KEY,
+  contest_id       UUID NOT NULL,
+  learner_id       UUID NOT NULL,
+  signal           VARCHAR(16) NOT NULL,                -- tab_switch, paste, timing, similarity
+  severity         TINYINT NOT NULL,
+  details          JSON NULL,
+  reviewed_by      UUID NULL,
+  outcome          VARCHAR(14) NULL CHECK (outcome IN ('cleared','warning','disqualified'))
 );
 ```
 
-### 5.10 `mindgames`
+### 5.10 MindGames (`mg_`)
 
 ```sql
-CREATE TABLE mindgames.ratings (
-  learner_id      uuid NOT NULL,
-  pool            text NOT NULL,                -- 'chess:rapid','chess:blitz','words','qmaths:duel'
-  rating          real NOT NULL DEFAULT 1200,
-  rd              real NOT NULL DEFAULT 350,    -- Glicko-2
-  volatility      real NOT NULL DEFAULT 0.06,
-  games           int NOT NULL DEFAULT 0,
-  PRIMARY KEY (learner_id, pool)
-);
-CREATE INDEX ratings_pool_rank ON mindgames.ratings (pool, rating DESC);
-
-CREATE TABLE mindgames.games (
-  id              uuid PRIMARY KEY,
-  title           text NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
-  mode            text NOT NULL,                -- 'vs_ai','casual','rated','tournament','daily'
-  time_control    text,
-  tournament_id   uuid,
-  result          text,                         -- '1-0','0-1','1/2-1/2', score json for words
-  log_ref         text NOT NULL,                -- PGN / move log in object storage
-  started_at      timestamptz NOT NULL,
-  finished_at     timestamptz
+CREATE TABLE mg_ratings (
+  learner_id       UUID NOT NULL,
+  pool             VARCHAR(20) NOT NULL,                -- chess:rapid, words, qmaths:duel
+  rating           FLOAT NOT NULL DEFAULT 1200,
+  rd               FLOAT NOT NULL DEFAULT 350,          -- Glicko-2
+  volatility       FLOAT NOT NULL DEFAULT 0.06,
+  games            INT NOT NULL DEFAULT 0,
+  PRIMARY KEY (learner_id, pool),
+  KEY ix_rating_pool (pool, rating)
 );
 
-CREATE TABLE mindgames.game_participants (
-  game_id         uuid NOT NULL REFERENCES mindgames.games(id) ON DELETE CASCADE,
-  learner_id      uuid,                         -- NULL for AI opponent
-  seat            smallint NOT NULL,
-  ai_level        smallint,
-  score           real,
-  rating_delta    real,
-  PRIMARY KEY (game_id, seat)
+CREATE TABLE mg_games (
+  id               UUID PRIMARY KEY,
+  title            VARCHAR(8) NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
+  mode             VARCHAR(12) NOT NULL,                -- vs_ai, casual, rated, tournament, daily
+  time_control     VARCHAR(12) NULL,
+  tournament_id    UUID NULL,
+  result           VARCHAR(20) NULL,
+  log_ref          VARCHAR(255) NOT NULL,               -- PGN / move log in object storage
+  started_at       DATETIME(3) NOT NULL,
+  finished_at      DATETIME(3) NULL
 );
 
-CREATE TABLE mindgames.quest_levels (
-  id              uuid PRIMARY KEY,
-  world_id        uuid NOT NULL,
-  game            text NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
-  position        int NOT NULL,
-  config          jsonb NOT NULL,               -- grid/map, goals, allowed blocks, skill refs
-  skill_ids       uuid[] NOT NULL DEFAULT '{}'
+CREATE TABLE mg_game_participants (
+  game_id          UUID NOT NULL,
+  seat             TINYINT NOT NULL,
+  learner_id       UUID NULL,                           -- NULL for AI opponent
+  ai_level         TINYINT NULL,
+  score            FLOAT NULL,
+  rating_delta     FLOAT NULL,
+  PRIMARY KEY (game_id, seat),
+  KEY ix_gp_learner (learner_id),
+  CONSTRAINT fk_gp_game FOREIGN KEY (game_id) REFERENCES mg_games(id) ON DELETE CASCADE
 );
 
-CREATE TABLE mindgames.quest_progress (
-  learner_id      uuid NOT NULL,
-  level_id        uuid NOT NULL REFERENCES mindgames.quest_levels(id),
-  org_id          uuid NOT NULL,
-  stars           smallint NOT NULL DEFAULT 0,
-  best_solution_ref text,
-  completed_at    timestamptz,
-  PRIMARY KEY (learner_id, level_id)
+CREATE TABLE mg_quest_levels (
+  id               UUID PRIMARY KEY,
+  world_id         UUID NOT NULL,
+  game             VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
+  position         INT NOT NULL,
+  config           JSON NOT NULL,
+  skill_ids        JSON NOT NULL DEFAULT '[]'
+);
+
+CREATE TABLE mg_quest_progress (
+  learner_id       UUID NOT NULL,
+  level_id         UUID NOT NULL,
+  org_id           UUID NOT NULL,
+  stars            TINYINT NOT NULL DEFAULT 0,
+  best_solution_ref VARCHAR(255) NULL,
+  completed_at     DATETIME(3) NULL,
+  PRIMARY KEY (learner_id, level_id),
+  CONSTRAINT fk_qp_level FOREIGN KEY (level_id) REFERENCES mg_quest_levels(id)
 );
 ```
 
-### 5.11 `gamification` (ledger pattern)
+### 5.11 EdNet (`en_`)
+
+Adult educator data only. Appraisal tables belong to the **school tenant** (`org_id`); CPD records, credentials and portfolio belong to the **educator** and stay with them when they change schools.
 
 ```sql
-CREATE TABLE gamification.xp_ledger (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_id      uuid NOT NULL,
-  amount          int NOT NULL,
-  reason          text NOT NULL,                -- rule code
-  source_event_id uuid NOT NULL UNIQUE,         -- idempotency: one award per event
-  created_at      timestamptz NOT NULL DEFAULT now()
+CREATE TABLE en_educator_profiles (
+  id               UUID PRIMARY KEY,                    -- = acc_users.id
+  headline         VARCHAR(160) NULL,
+  subjects         JSON NOT NULL DEFAULT '[]',
+  levels           JSON NOT NULL DEFAULT '[]',
+  country          CHAR(2) NOT NULL,
+  state_region     VARCHAR(60) NULL,
+  registration_no_enc VARBINARY(255) NULL,              -- teaching council number, encrypted
+  verification     VARCHAR(20) NOT NULL DEFAULT 'none' CHECK (verification IN ('none','id_verified','credential_verified','background_checked')),
+  visibility       VARCHAR(8) NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','network','public'))
 );
 
-CREATE TABLE gamification.streaks (
-  learner_id      uuid PRIMARY KEY,
-  current_days    int NOT NULL DEFAULT 0,
-  longest_days    int NOT NULL DEFAULT 0,
-  last_active_on  date,                         -- in learner's local timezone
-  freezes_left    smallint NOT NULL DEFAULT 2
+CREATE TABLE en_appraisal_frameworks (
+  id UUID PRIMARY KEY, org_id UUID NULL, name VARCHAR(160) NOT NULL, version INT NOT NULL,
+  standards JSON NOT NULL,                              -- domains → indicators → rubric levels
+  UNIQUE KEY uq_fw (org_id, name, version)
 );
--- Balances are derived (SUM) and cached in Redis; the ledger is never updated, only appended.
+
+CREATE TABLE en_appraisal_cycles (
+  id UUID PRIMARY KEY, org_id UUID NOT NULL, framework_id UUID NOT NULL, name VARCHAR(160) NOT NULL,
+  opens_on DATE NOT NULL, closes_on DATE NOT NULL, settings JSON NOT NULL,
+  status VARCHAR(12) NOT NULL CHECK (status IN ('draft','open','moderation','closed')),
+  CONSTRAINT fk_cy_fw FOREIGN KEY (framework_id) REFERENCES en_appraisal_frameworks(id)
+);
+
+CREATE TABLE en_appraisals (
+  id UUID PRIMARY KEY, org_id UUID NOT NULL, cycle_id UUID NOT NULL, educator_id UUID NOT NULL, appraiser_id UUID NOT NULL,
+  status VARCHAR(16) NOT NULL CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
+  ratings JSON NULL,                                    -- entered by humans only; AI never writes here
+  summary TEXT NULL, educator_comment TEXT NULL, signed_off_at DATETIME(3) NULL, version INT NOT NULL DEFAULT 1,
+  UNIQUE KEY uq_appraisal (cycle_id, educator_id),
+  CONSTRAINT fk_ap_cycle FOREIGN KEY (cycle_id) REFERENCES en_appraisal_cycles(id)
+);
+
+CREATE TABLE en_observations (
+  id UUID PRIMARY KEY, org_id UUID NOT NULL, appraisal_id UUID NOT NULL, observer_id UUID NOT NULL,
+  observed_at DATETIME(3) NOT NULL, class_ref VARCHAR(60) NULL, scores JSON NOT NULL, notes TEXT NULL,
+  captured_offline BOOLEAN NOT NULL DEFAULT FALSE,
+  CONSTRAINT fk_ob_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
+);
+
+CREATE TABLE en_appraisal_evidence (
+  id UUID PRIMARY KEY, org_id UUID NOT NULL, appraisal_id UUID NOT NULL,
+  kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
+  ref VARCHAR(255) NOT NULL, added_by UUID NOT NULL,
+  CONSTRAINT fk_ev_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
+);
+
+CREATE TABLE en_development_goals (
+  id UUID PRIMARY KEY, org_id UUID NULL, educator_id UUID NOT NULL, appraisal_id UUID NULL, title VARCHAR(200) NOT NULL,
+  linked_course_ids JSON NOT NULL DEFAULT '[]', due_on DATE NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped'))
+);
+
+CREATE TABLE en_cpd_courses (
+  id UUID PRIMARY KEY, slug VARCHAR(80) NOT NULL UNIQUE, title JSON NOT NULL, category VARCHAR(30) NOT NULL,
+  format VARCHAR(10) NOT NULL CHECK (format IN ('self_paced','cohort')), cpd_hours DECIMAL(5,2) NOT NULL,
+  accreditation JSON NULL, product_code VARCHAR(60) NULL, status VARCHAR(10) NOT NULL DEFAULT 'draft'
+);
+
+CREATE TABLE en_cpd_enrollments (
+  educator_id UUID NOT NULL, course_id UUID NOT NULL, org_id UUID NULL, cohort_id UUID NULL,
+  progress_pct FLOAT NOT NULL DEFAULT 0, status VARCHAR(10) NOT NULL CHECK (status IN ('active','completed','withdrawn')),
+  completed_at DATETIME(3) NULL, PRIMARY KEY (educator_id, course_id),
+  CONSTRAINT fk_ce_course FOREIGN KEY (course_id) REFERENCES en_cpd_courses(id)
+);
+
+CREATE TABLE en_cpd_log (
+  id UUID PRIMARY KEY, educator_id UUID NOT NULL,
+  source VARCHAR(16) NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
+  ref_id UUID NULL, hours DECIMAL(5,2) NOT NULL, evidence_ref VARCHAR(255) NULL, occurred_on DATE NOT NULL,
+  KEY ix_cpd_educator (educator_id, occurred_on)
+);
+
+CREATE TABLE en_credential_definitions (
+  id UUID PRIMARY KEY, code VARCHAR(60) NOT NULL UNIQUE, title JSON NOT NULL, criteria JSON NOT NULL,
+  validity_months INT NULL, issuer_key_id VARCHAR(80) NOT NULL
+);
+
+CREATE TABLE en_credentials (
+  id UUID PRIMARY KEY, definition_id UUID NOT NULL, educator_id UUID NOT NULL, issued_at DATETIME(3) NOT NULL,
+  expires_at DATETIME(3) NULL, verification_code VARCHAR(20) NOT NULL UNIQUE,
+  signed_payload JSON NOT NULL,                         -- Open Badges 3.0 / W3C VC document
+  revoked_at DATETIME(3) NULL, revocation_reason VARCHAR(255) NULL,
+  CONSTRAINT fk_cr_def FOREIGN KEY (definition_id) REFERENCES en_credential_definitions(id)
+);
+
+CREATE TABLE en_resources (
+  id UUID PRIMARY KEY, owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
+  owner_id UUID NULL, org_id UUID NULL,
+  kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
+  title VARCHAR(200) NOT NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL, subject VARCHAR(20) NULL,
+  term TINYINT NULL, week TINYINT NULL, licence VARCHAR(20) NOT NULL, price_minor BIGINT NULL, currency CHAR(3) NULL,
+  current_version INT NOT NULL DEFAULT 1, status VARCHAR(10) NOT NULL CHECK (status IN ('draft','in_review','published','removed')),
+  rating_avg FLOAT NULL, rating_count INT NOT NULL DEFAULT 0,
+  KEY ix_res_browse (status, framework_code, class_level, subject, term),
+  FULLTEXT KEY ft_res_title (title)
+);
+
+CREATE TABLE en_communities (id UUID PRIMARY KEY, name VARCHAR(120) NOT NULL, topic VARCHAR(60) NOT NULL, region VARCHAR(40) NULL,
+  visibility VARCHAR(8) NOT NULL DEFAULT 'members' CHECK (visibility IN ('members','invite')));
+CREATE TABLE en_posts (id UUID PRIMARY KEY, community_id UUID NOT NULL, author_id UUID NOT NULL, parent_id UUID NULL, body TEXT NOT NULL,
+  moderation VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (moderation IN ('pending','approved','removed')),
+  KEY ix_post_comm (community_id, created_at), CONSTRAINT fk_post_comm FOREIGN KEY (community_id) REFERENCES en_communities(id));
+CREATE TABLE en_mentorships (id UUID PRIMARY KEY, mentor_id UUID NOT NULL, mentee_id UUID NOT NULL, goals TEXT NULL,
+  status VARCHAR(10) NOT NULL CHECK (status IN ('proposed','active','completed','ended')), started_on DATE NULL, ended_on DATE NULL);
+CREATE TABLE en_job_posts (id UUID PRIMARY KEY, org_id UUID NOT NULL, title VARCHAR(160) NOT NULL, description TEXT NOT NULL,
+  location VARCHAR(120) NULL, required_credentials JSON NOT NULL DEFAULT '[]', status VARCHAR(10) NOT NULL DEFAULT 'open', closes_on DATE NULL);
+
+CREATE TABLE en_tutors (                               -- Ed-Connect marketplace (phase 4)
+  educator_id UUID PRIMARY KEY, subjects JSON NOT NULL, levels JSON NOT NULL, rate_minor BIGINT NOT NULL, currency CHAR(3) NOT NULL,
+  safeguarding_credential_id UUID NOT NULL,             -- must hold a valid safeguarding certificate
+  background_check_status VARCHAR(8) NOT NULL CHECK (background_check_status IN ('pending','cleared','failed','expired')),
+  listed BOOLEAN NOT NULL DEFAULT FALSE
+);
+CREATE TABLE en_bookings (
+  id UUID PRIMARY KEY, tutor_id UUID NOT NULL, guardian_user_id UUID NOT NULL, learner_id UUID NOT NULL, org_id UUID NOT NULL,
+  starts_at DATETIME(3) NOT NULL, duration_min SMALLINT NOT NULL,
+  status VARCHAR(10) NOT NULL CHECK (status IN ('requested','confirmed','completed','cancelled','disputed')),
+  recording_consent BOOLEAN NOT NULL, guardian_present BOOLEAN NOT NULL DEFAULT FALSE, payment_id UUID NULL, payout_id UUID NULL,
+  CONSTRAINT fk_bk_tutor FOREIGN KEY (tutor_id) REFERENCES en_tutors(educator_id)
+);
+
+CREATE TABLE en_lesson_plans (
+  id UUID PRIMARY KEY, educator_id UUID NOT NULL, org_id UUID NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL,
+  subject VARCHAR(20) NULL, topic VARCHAR(200) NULL, body JSON NOT NULL, ai_assisted BOOLEAN NOT NULL DEFAULT FALSE, source_resource_id UUID NULL
+);
+CREATE TABLE en_report_comments (
+  id UUID PRIMARY KEY, educator_id UUID NOT NULL, org_id UUID NOT NULL, class_id UUID NOT NULL, learner_id UUID NOT NULL,
+  term VARCHAR(12) NOT NULL, draft TEXT NULL, final_text TEXT NULL, ai_assisted BOOLEAN NOT NULL DEFAULT FALSE, approved_at DATETIME(3) NULL,
+  UNIQUE KEY uq_rc (class_id, learner_id, term)
+);
+CREATE TABLE en_time_saved_log (id UUID PRIMARY KEY, educator_id UUID NOT NULL, tool VARCHAR(30) NOT NULL, minutes_saved INT NOT NULL, occurred_on DATE NOT NULL);
 ```
 
-### 5.12 `classroom`
+### 5.12 Gamification and classroom (`gm_`, `cls_`)
 
 ```sql
-CREATE TABLE classroom.classes (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,                -- school / club / tutor org
-  name            text NOT NULL,                -- 'JSS2 Gold'
-  class_level     text,
-  academic_year   text
+CREATE TABLE gm_xp_ledger (                            -- append-only; balances are SUMs cached in Redis
+  id UUID PRIMARY KEY, org_id UUID NOT NULL, learner_id UUID NOT NULL, amount INT NOT NULL, reason VARCHAR(40) NOT NULL,
+  source_event_id UUID NOT NULL UNIQUE,                 -- idempotency: one award per event
+  KEY ix_xp_learner (learner_id, created_at)
 );
+CREATE TABLE gm_streaks (learner_id UUID PRIMARY KEY, current_days INT NOT NULL DEFAULT 0, longest_days INT NOT NULL DEFAULT 0,
+  last_active_on DATE NULL, freezes_left TINYINT NOT NULL DEFAULT 2);
 
-CREATE TABLE classroom.class_members (
-  class_id        uuid NOT NULL REFERENCES classroom.classes(id) ON DELETE CASCADE,
-  member_type     text NOT NULL CHECK (member_type IN ('teacher','learner')),
-  member_id       uuid NOT NULL,
-  guardian_approved boolean NOT NULL DEFAULT false,
-  PRIMARY KEY (class_id, member_type, member_id)
-);
-
-CREATE TABLE classroom.assignments (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  class_id        uuid NOT NULL REFERENCES classroom.classes(id),
-  module          text NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames')),
-  ref_id          uuid NOT NULL,                -- roadmap unit, lab, mock blueprint, quest world
-  opens_at        timestamptz NOT NULL,
-  due_at          timestamptz,
-  created_by      uuid NOT NULL
-);
+CREATE TABLE cls_classes (id UUID PRIMARY KEY, org_id UUID NOT NULL, name VARCHAR(80) NOT NULL, class_level VARCHAR(12) NULL,
+  academic_year VARCHAR(9) NULL, KEY ix_cls_org (org_id));
+CREATE TABLE cls_class_members (class_id UUID NOT NULL, member_type VARCHAR(8) NOT NULL CHECK (member_type IN ('teacher','learner')),
+  member_id UUID NOT NULL, guardian_approved BOOLEAN NOT NULL DEFAULT FALSE, PRIMARY KEY (class_id, member_type, member_id),
+  KEY ix_cm_member (member_id), CONSTRAINT fk_cm_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE);
+CREATE TABLE cls_assignments (id UUID PRIMARY KEY, org_id UUID NOT NULL, class_id UUID NOT NULL,
+  module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet')),
+  ref_id UUID NOT NULL, opens_at DATETIME(3) NOT NULL, due_at DATETIME(3) NULL, created_by UUID NOT NULL,
+  CONSTRAINT fk_as_class FOREIGN KEY (class_id) REFERENCES cls_classes(id));
 ```
 
-### 5.13 `ai` (self-hosted AI usage)
+### 5.13 Self-hosted AI usage (`ai_`)
 
 ```sql
-CREATE TABLE ai.ai_conversations (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  learner_pseudo_id uuid NOT NULL,              -- not the learner_id; mapping held in profiles
-  feature         text NOT NULL,                -- 'tutor','hint','code_feedback','essay_feedback'
-  context_ref     jsonb,                        -- skill/item/lab references
-  model_deployment text NOT NULL,               -- e.g. 'tutor-llm@2027-01'
-  created_at      timestamptz NOT NULL DEFAULT now()
+CREATE TABLE ai_conversations (
+  id UUID PRIMARY KEY, org_id UUID NOT NULL,
+  subject_pseudo_id UUID NOT NULL,                      -- pseudonymous; never the learner_id
+  feature VARCHAR(24) NOT NULL,                         -- tutor, hint, code_feedback, essay_feedback, ednet_lesson_plan
+  context_ref JSON NULL, model_deployment VARCHAR(60) NOT NULL
 );
-
-CREATE TABLE ai.ai_usage (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  feature         text NOT NULL,
-  model_deployment text NOT NULL,
-  prompt_tokens   int NOT NULL,
-  completion_tokens int NOT NULL,
-  gpu_ms          int,
-  cached          boolean NOT NULL DEFAULT false,
-  created_at      timestamptz NOT NULL DEFAULT now()
-);
-
-CREATE TABLE ai.ai_safety_events (
-  id              uuid PRIMARY KEY,
-  conversation_id uuid NOT NULL,
-  stage           text NOT NULL CHECK (stage IN ('input','output')),
-  category        text NOT NULL,
-  action          text NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated'))
-);
+CREATE TABLE ai_usage (
+  id UUID NOT NULL, created_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), org_id UUID NOT NULL,
+  feature VARCHAR(24) NOT NULL, model_deployment VARCHAR(60) NOT NULL,
+  prompt_tokens INT NOT NULL, completion_tokens INT NOT NULL, gpu_ms INT NULL, cached BOOLEAN NOT NULL DEFAULT FALSE,
+  PRIMARY KEY (id, created_at), KEY ix_aiu_org (org_id, created_at)
+) PARTITION BY RANGE COLUMNS (created_at) (PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
+CREATE TABLE ai_safety_events (id UUID PRIMARY KEY, conversation_id UUID NOT NULL, stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
+  category VARCHAR(30) NOT NULL, action VARCHAR(10) NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated')));
 ```
 
-### 5.14 `platform` (outbox, idempotency) and `audit`
+### 5.14 Platform and audit (`sys_`, `aud_`)
 
 ```sql
-CREATE TABLE platform.outbox (
-  id              uuid PRIMARY KEY,
-  aggregate_type  text NOT NULL,
-  aggregate_id    uuid NOT NULL,
-  event_type      text NOT NULL,                -- 'skill.mastered'
-  event_version   smallint NOT NULL DEFAULT 1,
-  payload         jsonb NOT NULL,
-  org_id          uuid,
-  occurred_at     timestamptz NOT NULL DEFAULT now(),
-  published_at    timestamptz
+CREATE TABLE sys_outbox (
+  id UUID PRIMARY KEY, aggregate_type VARCHAR(40) NOT NULL, aggregate_id UUID NOT NULL,
+  event_type VARCHAR(60) NOT NULL, event_version TINYINT NOT NULL DEFAULT 1, payload JSON NOT NULL, org_id UUID NULL,
+  occurred_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), published_at DATETIME(3) NULL,
+  is_pending TINYINT AS (IF(published_at IS NULL, 1, NULL)) VIRTUAL,
+  KEY ix_outbox_pending (is_pending, occurred_at)
 );
-CREATE INDEX outbox_unpublished ON platform.outbox (occurred_at) WHERE published_at IS NULL;
+CREATE TABLE sys_inbox_dedup (consumer VARCHAR(60) NOT NULL, event_id UUID NOT NULL,
+  processed_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3), PRIMARY KEY (consumer, event_id));
+CREATE TABLE sys_idempotency_keys (principal_id UUID NOT NULL, idem_key VARCHAR(80) NOT NULL, request_hash BINARY(32) NOT NULL,
+  response_status SMALLINT NULL, response_body JSON NULL, expires_at DATETIME(3) NOT NULL, PRIMARY KEY (principal_id, idem_key));
+CREATE TABLE sys_feature_switches (code VARCHAR(60) PRIMARY KEY, enabled BOOLEAN NOT NULL DEFAULT FALSE,
+  depends_on JSON NOT NULL DEFAULT '[]', early_access_org_ids JSON NOT NULL DEFAULT '[]');
+CREATE TABLE sys_migrations (version VARCHAR(10) PRIMARY KEY, name VARCHAR(120) NOT NULL, checksum CHAR(64) NOT NULL,
+  applied_at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3));
 
-CREATE TABLE platform.inbox_dedup (                -- consumer idempotency
-  consumer        text NOT NULL,
-  event_id        uuid NOT NULL,
-  processed_at    timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (consumer, event_id)
-);
-
-CREATE TABLE platform.idempotency_keys (
-  key             text NOT NULL,
-  principal_id    uuid NOT NULL,
-  request_hash    bytea NOT NULL,
-  response_status int,
-  response_body   jsonb,
-  expires_at      timestamptz NOT NULL,
-  PRIMARY KEY (principal_id, key)
-);
-
-CREATE TABLE audit.audit_log (
-  id              uuid NOT NULL,
-  at              timestamptz NOT NULL DEFAULT now(),
-  actor_type      text NOT NULL,                -- 'user','learner','staff','system'
-  actor_id        uuid,
-  org_id          uuid,
-  action          text NOT NULL,                -- 'consent.revoke','learner.export','admin.refund'
-  target_type     text, target_id uuid,
-  ip_hash         bytea,
-  details         jsonb,
-  PRIMARY KEY (id, at)
-) PARTITION BY RANGE (at);
--- The app role has INSERT only on audit.audit_log; no UPDATE/DELETE grants.
+CREATE TABLE aud_audit_log (
+  id UUID NOT NULL, at DATETIME(3) NOT NULL DEFAULT UTC_TIMESTAMP(3),
+  actor_type VARCHAR(8) NOT NULL, actor_id UUID NULL, org_id UUID NULL,
+  action VARCHAR(60) NOT NULL,                          -- consent.revoke, learner.export, admin.refund
+  target_type VARCHAR(30) NULL, target_id UUID NULL, ip_hash BINARY(32) NULL, details JSON NULL,
+  PRIMARY KEY (id, at), KEY ix_aud_target (target_type, target_id)
+) PARTITION BY RANGE COLUMNS (at) (PARTITION p2027 VALUES LESS THAN ('2028-01-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
+-- The app's DB user has INSERT and SELECT only on aud_audit_log (no UPDATE/DELETE).
 ```
 
 ---
 
-### 5.15 `ednet` (educator platform)
+## 6. Multi-tenant isolation
 
-EdNet tables hold **adult educator data only**. Appraisal tables are scoped to the **school tenant** (`org_id`); CPD records, credentials and portfolio are owned by the **educator** (`educator_id`) and stay with them when they change schools.
+MariaDB has no row-level security, so isolation is enforced in three layers:
 
-```sql
--- Profiles
-CREATE TABLE ednet.educator_profiles (
-  id              uuid PRIMARY KEY,               -- = identity.users.id of the educator
-  headline        text,
-  subjects        text[] NOT NULL DEFAULT '{}',
-  levels          text[] NOT NULL DEFAULT '{}',   -- 'PRIMARY','JSS','SSS','KS3' ...
-  country         char(2) NOT NULL,
-  state_region    text,
-  registration_no_enc bytea,                      -- e.g. teaching council number, encrypted
-  verification    text NOT NULL DEFAULT 'none' CHECK (verification IN ('none','id_verified','credential_verified','background_checked')),
-  visibility      text NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','network','public'))
-);
+1. **One query path.** Tenant tables are read and written only through helpers in `includes/db_functions.php`:
 
--- 1. Appraisal (school-owned, employee data)
-CREATE TABLE ednet.appraisal_frameworks (
-  id              uuid PRIMARY KEY,
-  org_id          uuid,                           -- NULL = IQSkool template (e.g. aligned to national standards)
-  name            text NOT NULL,
-  version         int NOT NULL,
-  standards       jsonb NOT NULL,                 -- domains → indicators → rubric levels and descriptors
-  UNIQUE (org_id, name, version)
-);
-
-CREATE TABLE ednet.appraisal_cycles (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  framework_id    uuid NOT NULL REFERENCES ednet.appraisal_frameworks(id),
-  name            text NOT NULL,                  -- '2026/27 Annual Appraisal'
-  opens_on        date NOT NULL,
-  closes_on       date NOT NULL,
-  settings        jsonb NOT NULL,                 -- self/peer/manager steps, surveys on/off, weightings
-  status          text NOT NULL CHECK (status IN ('draft','open','moderation','closed'))
-);
-
-CREATE TABLE ednet.appraisals (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  cycle_id        uuid NOT NULL REFERENCES ednet.appraisal_cycles(id),
-  educator_id     uuid NOT NULL,
-  appraiser_id    uuid NOT NULL,
-  status          text NOT NULL CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
-  ratings         jsonb,                          -- per indicator, entered by humans only
-  summary         text,
-  educator_comment text,
-  signed_off_at   timestamptz,
-  version         int NOT NULL DEFAULT 1,
-  UNIQUE (cycle_id, educator_id)
-);
-
-CREATE TABLE ednet.observations (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  appraisal_id    uuid NOT NULL REFERENCES ednet.appraisals(id) ON DELETE CASCADE,
-  observer_id     uuid NOT NULL,
-  observed_at     timestamptz NOT NULL,
-  class_ref       text,
-  scores          jsonb NOT NULL,                 -- rubric indicators observed
-  notes           text,
-  captured_offline boolean NOT NULL DEFAULT false
-);
-
-CREATE TABLE ednet.appraisal_evidence (
-  id              uuid PRIMARY KEY,
-  org_id          uuid NOT NULL,
-  appraisal_id    uuid NOT NULL REFERENCES ednet.appraisals(id) ON DELETE CASCADE,
-  kind            text NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
-  ref             text NOT NULL,                  -- object key or internal reference
-  added_by        uuid NOT NULL
-);
-
-CREATE TABLE ednet.development_goals (
-  id              uuid PRIMARY KEY,
-  org_id          uuid,
-  educator_id     uuid NOT NULL,
-  appraisal_id    uuid,
-  title           text NOT NULL,
-  linked_course_ids uuid[] NOT NULL DEFAULT '{}',
-  due_on          date,
-  status          text NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped'))
-);
-
--- 2. Short courses (CPD)
-CREATE TABLE ednet.cpd_courses (
-  id              uuid PRIMARY KEY,
-  slug            text NOT NULL UNIQUE,
-  title           jsonb NOT NULL,
-  category        text NOT NULL,                  -- 'pedagogy','safeguarding','teaching_coding','assessment','leadership',...
-  format          text NOT NULL CHECK (format IN ('self_paced','cohort')),
-  cpd_hours       numeric(5,2) NOT NULL,
-  accreditation   jsonb,                          -- e.g. {"body":"TRCN","points":2,"status":"pending"}
-  product_code    text,                           -- catalog.products.code if paid
-  status          text NOT NULL DEFAULT 'draft'
-);
-
-CREATE TABLE ednet.cpd_enrollments (
-  educator_id     uuid NOT NULL,
-  course_id       uuid NOT NULL REFERENCES ednet.cpd_courses(id),
-  org_id          uuid,                           -- school that assigned / paid, if any
-  cohort_id       uuid,
-  progress_pct    real NOT NULL DEFAULT 0,
-  status          text NOT NULL CHECK (status IN ('active','completed','withdrawn')),
-  completed_at    timestamptz,
-  PRIMARY KEY (educator_id, course_id)
-);
-
-CREATE TABLE ednet.cpd_log (                      -- every CPD activity, incl. external ones the educator records
-  id              uuid PRIMARY KEY,
-  educator_id     uuid NOT NULL,
-  source          text NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
-  ref_id          uuid,
-  hours           numeric(5,2) NOT NULL,
-  evidence_ref    text,
-  occurred_on     date NOT NULL
-);
-
--- 3. Certification
-CREATE TABLE ednet.credential_definitions (
-  id              uuid PRIMARY KEY,
-  code            text NOT NULL UNIQUE,           -- 'cert.coding-teacher.l1'
-  title           jsonb NOT NULL,
-  criteria        jsonb NOT NULL,                 -- required courses, exam pass mark, practicum
-  validity_months int,                            -- NULL = no expiry
-  issuer_key_id   text NOT NULL                   -- KMS key used to sign
-);
-
-CREATE TABLE ednet.credentials (
-  id              uuid PRIMARY KEY,
-  definition_id   uuid NOT NULL REFERENCES ednet.credential_definitions(id),
-  educator_id     uuid NOT NULL,
-  issued_at       timestamptz NOT NULL,
-  expires_at      timestamptz,
-  verification_code text NOT NULL UNIQUE,         -- public verification URL code
-  signed_payload  jsonb NOT NULL,                 -- Open Badges 3.0 / W3C VC document
-  revoked_at      timestamptz,
-  revocation_reason text
-);
-
--- 4. Resources
-CREATE TABLE ednet.resources (
-  id              uuid PRIMARY KEY,
-  owner_type      text NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
-  owner_id        uuid,
-  org_id          uuid,                           -- set for school-private resources
-  kind            text NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
-  title           text NOT NULL,
-  framework_code  text, class_level text, subject text, term smallint, week smallint,
-  skill_ids       uuid[] NOT NULL DEFAULT '{}',
-  licence         text NOT NULL,                  -- 'iqskool','cc-by-4.0','school-internal'
-  price_minor     bigint, currency char(3),       -- marketplace items (phase 4)
-  current_version int NOT NULL DEFAULT 1,
-  status          text NOT NULL CHECK (status IN ('draft','in_review','published','removed')),
-  rating_avg      real, rating_count int NOT NULL DEFAULT 0
-);
-CREATE INDEX resources_browse ON ednet.resources (framework_code, class_level, subject, term) WHERE status = 'published';
-
--- 5. Ed-Connect
-CREATE TABLE ednet.communities (
-  id uuid PRIMARY KEY, name text NOT NULL, topic text NOT NULL, region text,
-  visibility text NOT NULL DEFAULT 'members' CHECK (visibility IN ('members','invite'))
-);
-CREATE TABLE ednet.posts (
-  id uuid PRIMARY KEY, community_id uuid NOT NULL REFERENCES ednet.communities(id),
-  author_id uuid NOT NULL, parent_id uuid, body text NOT NULL,
-  moderation text NOT NULL DEFAULT 'pending' CHECK (moderation IN ('pending','approved','removed')),
-  created_at timestamptz NOT NULL DEFAULT now()
-);
-CREATE TABLE ednet.mentorships (
-  id uuid PRIMARY KEY, mentor_id uuid NOT NULL, mentee_id uuid NOT NULL,
-  goals text, status text NOT NULL CHECK (status IN ('proposed','active','completed','ended')),
-  started_on date, ended_on date
-);
-CREATE TABLE ednet.job_posts (
-  id uuid PRIMARY KEY, org_id uuid NOT NULL, title text NOT NULL, description text NOT NULL,
-  location text, required_credentials text[] NOT NULL DEFAULT '{}',
-  status text NOT NULL DEFAULT 'open', closes_on date
-);
-CREATE TABLE ednet.tutors (                       -- marketplace listing (phase 4)
-  educator_id uuid PRIMARY KEY, subjects text[] NOT NULL, levels text[] NOT NULL,
-  rate_minor bigint NOT NULL, currency char(3) NOT NULL,
-  safeguarding_credential_id uuid NOT NULL,       -- must hold a valid safeguarding certificate
-  background_check_status text NOT NULL CHECK (background_check_status IN ('pending','cleared','failed','expired')),
-  listed boolean NOT NULL DEFAULT false
-);
-CREATE TABLE ednet.bookings (
-  id uuid PRIMARY KEY, tutor_id uuid NOT NULL REFERENCES ednet.tutors(educator_id),
-  guardian_user_id uuid NOT NULL, learner_id uuid NOT NULL, org_id uuid NOT NULL,
-  starts_at timestamptz NOT NULL, duration_min smallint NOT NULL,
-  status text NOT NULL CHECK (status IN ('requested','confirmed','completed','cancelled','disputed')),
-  recording_consent boolean NOT NULL, guardian_present boolean NOT NULL DEFAULT false,
-  payment_id uuid, payout_id uuid
-);
-
--- 6. Growth & productivity workspace
-CREATE TABLE ednet.lesson_plans (
-  id uuid PRIMARY KEY, educator_id uuid NOT NULL, org_id uuid,
-  framework_code text, class_level text, subject text, topic text,
-  body jsonb NOT NULL,                            -- objectives, activities, timing, assessment, differentiation
-  ai_assisted boolean NOT NULL DEFAULT false,
-  source_resource_id uuid,
-  updated_at timestamptz NOT NULL DEFAULT now()
-);
-CREATE TABLE ednet.report_comments (
-  id uuid PRIMARY KEY, educator_id uuid NOT NULL, org_id uuid NOT NULL,
-  class_id uuid NOT NULL, learner_id uuid NOT NULL, term text NOT NULL,
-  draft text, final text, ai_assisted boolean NOT NULL DEFAULT false,
-  approved_at timestamptz,
-  UNIQUE (class_id, learner_id, term)
-);
-CREATE TABLE ednet.time_saved_log (               -- productivity metric, self-reported + measured
-  id uuid PRIMARY KEY, educator_id uuid NOT NULL, tool text NOT NULL,
-  minutes_saved int NOT NULL, occurred_on date NOT NULL
-);
+```php
+// Every tenant query goes through these helpers; org IDs come from the verified session, never from input.
+function tenant_select(string $sql, array $params = []): array {
+    [$inList, $orgParams] = in_placeholders(current_org_ids());
+    $sql = str_replace('{tenant}', "org_id IN ($inList)", $sql);   // e.g. "SELECT ... FROM sm_roadmaps WHERE {tenant} AND learner_id = ?"
+    return db_all($sql, array_merge($orgParams, $params));
+}
 ```
 
----
+2. **A CI check** scans `includes/` and fails the build if a query on a table with an `org_id` column doesn't contain `{tenant}` (or is not on an explicit allow-list such as staff reports).
+3. **Leakage tests**: feature tests sign in as users of two organisations and assert that every page, handler and API endpoint returns only the caller's data.
 
-## 6. Multi-tenant isolation (Row-Level Security)
-
-The application authorises every request first (ReBAC via OpenFGA). RLS is the **second line of defence**, so a bug in a query can't leak another tenant's data.
-
-```sql
--- Set per transaction by the API (from the verified token), never from client input:
---   SET LOCAL app.org_ids = '{<org uuid>,<org uuid>}';   -- orgs the principal may access
---   SET LOCAL app.learner_ids = '{...}';                  -- for learner principals
-
-ALTER TABLE studymate.mastery_states ENABLE ROW LEVEL SECURITY;
-ALTER TABLE studymate.mastery_states FORCE ROW LEVEL SECURITY;
-
-CREATE POLICY tenant_isolation ON studymate.mastery_states
-  USING      (org_id = ANY (current_setting('app.org_ids')::uuid[]))
-  WITH CHECK (org_id = ANY (current_setting('app.org_ids')::uuid[]));
-```
-
-- A learner linked to a household **and** a school has rows under the household `org_id`. The school sees them only through `classroom.class_members` + consent `school_share:<org>`, enforced by the policy engine and a dedicated read path.
-- Service roles: `app_<module>` (RLS enforced), `app_migrator` (DDL only, used in CI/CD), `app_analytics_ro` (replicas, no PII columns via views), `staff_support` (audited, break-glass).
-- PgBouncer runs in **transaction mode**, so tenancy settings use `SET LOCAL` inside each transaction.
+- A learner linked to a household **and** a school has rows under the household `org_id`. The school sees them only through `cls_class_members` + consent `school_share:<org>`, enforced in `authz_functions.php`.
+- **Database users:** `iqs_app` (DML on application tables, INSERT/SELECT on `aud_`), `iqs_migrator` (DDL, CI/CD only), `iqs_report_ro` (replicas, views without personal columns), `iqs_support` (audited break-glass).
 
 ---
 
@@ -1134,15 +1069,16 @@ CREATE POLICY tenant_isolation ON studymate.mastery_states
 
 | Table | Strategy | Reason |
 |---|---|---|
-| `studymate.attempts`, `audit.audit_log`, `ai.ai_usage`, `notifications.deliveries` | **Monthly range partitions** (pg_partman); drop or archive old partitions to S3 (Parquet) | Highest write volume; cheap retention |
-| `mindgames.games` | Monthly partitions after 10M rows | Game history grows fast |
-| `content.items` | GIN on `skill_ids` and `exam_tags`; partial index on `status = 'published'` | Adaptive item selection |
-| `studymate.mastery_states` | PK `(learner_id, skill_id)` + `(learner_id, next_review_at)` | Due-review queue per learner |
-| `mindgames.ratings` | `(pool, rating DESC)` | Leaderboard snapshots and matchmaking bands |
-| `billing.entitlements` | `(org_id, feature, expires_at)`; expired rows purged nightly | Entitlement checks on cache miss |
-| `platform.outbox` | Partial index on unpublished | Relay polling stays O(pending) |
+| `sm_attempts`, `an_learning_events`, `ai_usage`, `ntf_deliveries` | **Monthly `RANGE COLUMNS` partitions**; a monthly cron adds the next partition and archives old ones to S3 (Parquet/CSV) | Highest write volume; cheap retention |
+| `aud_audit_log` | Yearly partitions | Long retention, append-only |
+| `mg_games` | Monthly partitions after 10M rows | Game history grows fast |
+| `cnt_item_skills`, `cnt_item_exam_tags` | Two-way composite indexes | Adaptive item selection by skill and exam |
+| `sm_mastery_states` | PK `(learner_id, skill_id)` + `(learner_id, next_review_at)` | Due-review queue per learner |
+| `mg_ratings` | `(pool, rating)` | Leaderboard snapshots and matchmaking bands |
+| `sys_outbox` | Virtual `is_pending` column + index | Relay polling stays proportional to pending rows |
+| Lessons, resources, help articles | `FULLTEXT` indexes | Site and library search |
 
-Rules: every FK column is indexed; `EXPLAIN` plans for hot queries are checked in CI on a seeded dataset; `pg_stat_statements` is reviewed weekly.
+Partitioned InnoDB tables can't have foreign keys, so those tables use application-level integrity and nightly orphan checks. Every foreign-key column has an index; `EXPLAIN` plans for the hot queries are checked in CI on a seeded database; the slow-query log is reviewed weekly.
 
 ---
 
@@ -1159,71 +1095,65 @@ Rules: every FK column is indexed; `EXPLAIN` plans for hot queries are checked i
 | `room:{roomId}` | hash / RedisJSON | game + 1 h | Realtime room state (authoritative copy; snapshot to S3 at end) |
 | `ai:quota:{orgId}:{learnerPseudo}:{date}` | counter | 48 h | Per-learner AI message quotas |
 | `ai:cache:{hash(prompt,ctx,model)}` | string | 7 d | Response cache for common hints |
-| `bull:{queue}:*` | BullMQ | — | Background jobs |
+| `q:{queue}` | list | — | PHP job queues (workers pop with `BLPOP`) |
 | `streak:{learnerId}` | hash | 48 h | Hot streak state (ledger in PG) |
 
-Redis runs in cluster mode with AOF persistence. Losing Redis can never lose a learner's progress, because Postgres or the event stream always holds the durable copy.
+Redis runs in cluster mode with AOF persistence. Losing Redis can never lose a learner's progress, because MariaDB always holds the durable copy.
 
 ---
 
-## 9. ClickHouse analytics model
+## 9. Analytics tables
+
+Analytics starts inside MariaDB and is served from a **replica**, so reporting never slows the primary.
 
 ```sql
-CREATE TABLE analytics.learning_events
-(
-  event_id        UUID,
-  event_time      DateTime64(3, 'UTC'),
-  org_id          UUID,
-  learner_pseudo  UUID,                 -- pseudonymous id; no names/emails in analytics
-  band            LowCardinality(String),
-  country         LowCardinality(FixedString(2)),
-  module          LowCardinality(String),   -- studymate | techkids | examprep | olympiad | mindgames
-  verb            LowCardinality(String),   -- attempted | completed | mastered | played | won ...
-  object_type     LowCardinality(String),
-  object_id       String,
-  skill_ids       Array(UUID),
-  success         Nullable(UInt8),
-  score           Nullable(Float32),
-  duration_ms     Nullable(UInt32),
-  device_class    LowCardinality(String),
-  network_type    LowCardinality(String),
-  props           String                  -- JSON
-)
-ENGINE = MergeTree
-PARTITION BY toYYYYMM(event_time)
-ORDER BY (org_id, learner_pseudo, event_time)
-TTL event_time + INTERVAL 36 MONTH;
+CREATE TABLE an_learning_events (                      -- xAPI-style statements
+  id UUID NOT NULL, event_time DATETIME(3) NOT NULL, org_id UUID NOT NULL,
+  subject_pseudo_id UUID NOT NULL,                      -- pseudonymous; no names or emails
+  band VARCHAR(8) NOT NULL, country CHAR(2) NOT NULL,
+  module VARCHAR(10) NOT NULL,                          -- studymate, techkids, examprep, olympiad, mindgames, ednet
+  verb VARCHAR(20) NOT NULL,                            -- attempted, completed, mastered, played, won
+  object_type VARCHAR(20) NOT NULL, object_id VARCHAR(60) NOT NULL,
+  success BOOLEAN NULL, score FLOAT NULL, duration_ms INT NULL,
+  device_class VARCHAR(10) NULL, network_type VARCHAR(10) NULL, props JSON NULL,
+  PRIMARY KEY (id, event_time), KEY ix_ev_org_time (org_id, event_time), KEY ix_ev_module (module, verb, event_time)
+) PARTITION BY RANGE COLUMNS (event_time) (PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
 ```
 
-Materialised views feed: daily learner activity, skill mastery curves, item statistics (p-value, discrimination, which feed IRT calibration), cohort retention, school dashboards, and AI usage cost per tenant.
+Nightly PHP jobs build summary tables (`an_daily_learner_activity`, `an_item_stats` for IRT calibration, cohort retention, school dashboards, AI cost per tenant). **Scaling rule:** when replica reports exceed agreed run times, events are also streamed to a columnar store (for example ClickHouse) from the same table; MariaDB stays the source.
 
 ---
 
 ## 10. Vector store for self-hosted AI
 
-A **separate PostgreSQL instance** with `pgvector`, so AI load never competes with OLTP.
+A **separate MariaDB 11.8 instance** (`iqskool_ai`) on the AI subnet, using MariaDB's native `VECTOR` type and vector index, so AI load never competes with the main database.
 
 ```sql
-CREATE TABLE rag.chunks (
-  id              uuid PRIMARY KEY,
-  source_type     text NOT NULL,          -- 'lesson','item_solution','glossary','help'
-  source_id       uuid NOT NULL,
-  source_version  int NOT NULL,
-  framework_code  text,
-  band            text NOT NULL,
-  subject         text,
-  language        text NOT NULL,
-  content         text NOT NULL,
-  embedding       vector(1024) NOT NULL,  -- dimension matches the self-hosted embedding model
-  embedding_model text NOT NULL           -- re-embed when the model changes
+CREATE TABLE rag_chunks (
+  id               UUID PRIMARY KEY,
+  source_type      VARCHAR(16) NOT NULL,                -- lesson, item_solution, glossary, ednet_resource, help
+  source_id        UUID NOT NULL,
+  source_version   INT NOT NULL,
+  framework_code   VARCHAR(20) NULL,
+  band             VARCHAR(8) NOT NULL,
+  subject          VARCHAR(20) NULL,
+  language         VARCHAR(10) NOT NULL,
+  content          TEXT NOT NULL,
+  embedding        VECTOR(1024) NOT NULL,               -- dimension matches the self-hosted embedding model
+  embedding_model  VARCHAR(60) NOT NULL,                -- re-embed when the model changes
+  KEY ix_chunk_filter (band, subject, language),
+  VECTOR INDEX (embedding) DISTANCE=cosine
 );
-CREATE INDEX chunks_hnsw ON rag.chunks USING hnsw (embedding vector_cosine_ops);
-CREATE INDEX chunks_filter ON rag.chunks (band, subject, language);
+
+-- Retrieval (from the PHP AI gateway):
+-- SELECT id, content FROM rag_chunks
+--  WHERE band = ? AND subject = ? AND language = ?
+--  ORDER BY VEC_DISTANCE_COSINE(embedding, VEC_FromText(?)) LIMIT 8;
 ```
 
 - Only **approved, published content** is embedded. Learner conversations are **never** embedded into the shared index.
 - Re-embedding is a batch job keyed by `embedding_model`, so models can be swapped safely.
-- Also holds `rag.prompt_templates` (versioned prompts) and `rag.eval_runs` (eval results per model deployment).
+- The same database holds `rag_prompt_templates` (versioned prompts, see PROMPT_LOG.md Part B) and `rag_eval_runs` (eval results per model deployment).
 
 ---
 
@@ -1253,24 +1183,25 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 ## 12. Migrations, HA, backup and scaling path
 
 **Migrations**
-- Tool: Prisma Migrate or Drizzle Kit, with SQL files reviewed in PRs.
-- **Expand → migrate → contract** for every breaking change (add a column, backfill, switch reads, drop later). No long locks: `CREATE INDEX CONCURRENTLY`, batched backfills.
-- Migrations run as a separate CI/CD job using the `app_migrator` role before the app deploys.
+- Plain SQL files in `database/migrations/` named `001_create_acc_users.sql`, `002_…`, applied in order by `scripts/db-migrate.php`, which records each file's checksum in `sys_migrations` and regenerates `schema.sql`, `install.sql` and `upgrade.sql`.
+- **Never edit an applied migration** (CI fails if a checksum changes). Fixes are new migrations.
+- **Expand → migrate → contract** for breaking changes: add the column, backfill in throttled batches from a PHP CLI job, switch reads, drop the old column one release later. Large `ALTER TABLE`s use `ALGORITHM=INSTANT` or `INPLACE, LOCK=NONE` where MariaDB supports it.
+- Seeds: `database/seeds/reference/*.sql` (subjects, exams, bands, price book) are separate from `database/seeds/demo/*.sql` (demo users per role), and demo seeds never run in production.
 
 **High availability and backup**
-- RDS/Aurora PostgreSQL **Multi-AZ**, automated failover.
-- PITR with 14–35 day retention; daily snapshots copied to the DR region (af-south-1).
-- RPO ≤ 15 min, RTO ≤ 4 h; quarterly restore drill into an isolated account.
+- Primary + at least one replica with GTID replication; **MaxScale** for read/write splitting and automatic failover (or the managed service's equivalent).
+- Binary logs archived continuously (point-in-time recovery 14–35 days); nightly `mariabackup` full backups encrypted and copied off-site to the DR region (af-south-1).
+- RPO ≤ 15 min, RTO ≤ 4 h; monthly restore test into an isolated server, recorded in the ops log.
 
 **Scaling path**
 
 | Stage | Trigger | Action |
 |---|---|---|
-| 1 | Launch | One primary + 1 replica, PgBouncer, partitioned hot tables |
-| 2 | Replica lag or read load > 60% | Add replicas; route dashboards/reports/exports to replicas |
-| 3 | Analytics queries on PG | Move all reporting to ClickHouse read models |
-| 4 | Write hotspot in one module | Move that module's schema to **its own Postgres cluster** (possible because there are no cross-schema FKs) |
-| 5 | Very large tenants or residency contracts | Dedicated cluster per region (`organizations.data_region`) with a global routing directory |
+| 1 | Launch | One primary + 1 replica, partitioned hot tables, Redis cache |
+| 2 | Replica lag or read load > 60% | Add replicas; route dashboards, reports and exports to replicas |
+| 3 | Reporting too slow on replicas | Stream `an_learning_events` to a columnar store |
+| 4 | Write hotspot in one module | Move that module's tables (one prefix) to their own MariaDB cluster; possible because there are no cross-module foreign keys |
+| 5 | Very large tenants or residency contracts | Dedicated cluster per region (`org_organizations.data_region`), with a routing lookup in `db_functions.php` |
 
 ---
 
@@ -1288,6 +1219,6 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 | EdNet appraisal records | Set by the school's HR policy (default: employment + 2 years); visible only to appraisee, appraisers and authorised leaders |
 | EdNet credentials and CPD log | Kept while the educator's account exists (they own them); revocation records kept 7 years |
 
-**Erasure flow:** guardian request → `learner.erasure_requested` event → each module deletes or anonymises its rows (keyed by `learner_id`) and confirms → object storage prefix delete → ClickHouse rows are re-keyed to a tombstone pseudo-id → completion recorded in `audit.audit_log`.
+**Erasure flow:** guardian request → `learner.erasure_requested` event → each module's PHP listener deletes or anonymises its rows (keyed by `learner_id`) and confirms → object storage prefix delete → analytics rows are re-keyed to a tombstone pseudo-id → completion recorded in `aud_audit_log`.
 
 **Residency:** `organizations.data_region` decides where a tenant's data lives. Default is the primary region. A Nigeria-hosted cluster (local data centre) can be added for schools or government contracts that require it. Because AI is self-hosted (see ARCHITECTURE.md §11), AI processing can follow the same region rule.

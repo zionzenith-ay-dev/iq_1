@@ -1,6 +1,6 @@
 # IQSkool SmartKids — SaaS API Architecture
 
-> Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) and [DATABASE.md](./DATABASE.md). This document defines the API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and API lifecycle.
+> Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md) and [DATABASE.md](./DATABASE.md). This document defines the API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and API lifecycle.
 
 ---
 
@@ -29,23 +29,23 @@
 flowchart TB
   subgraph Clients
     W[Web PWA]
-    M[Mobile app]
+    M[Android wrapper - TWA]
     A[Admin / Authoring]
     P[Partner systems<br/>schools, LMS, SIS]
     PSP[Paystack / Flutterwave / Stripe]
   end
 
   CF[Cloudflare edge<br/>TLS, WAF, bot mgmt, DDoS, cache]
-  ALB[AWS ALB]
-  GW[API Gateway layer<br/>authn, rate limit, idempotency, tenancy context]
+  ALB[Load balancer]
+  GW[Nginx + PHP-FPM 8.3<br/>includes/bootstrap.php: authn, rate limit,<br/>idempotency, tenancy context]
 
-  subgraph Backends
-    CORE[core-api /v1]
-    ADMIN[core-api /admin/v1<br/>staff only]
-    PART[core-api /partner/v1]
-    WH[core-api /webhooks/*]
-    RT[realtime /ws]
-    AI[ai-platform /internal/ai/v1<br/>VPC only, not exposed]
+  subgraph Backends["PHP application (one codebase)"]
+    CORE[public/api/v1/*]
+    ADMIN[public/admin/api/v1/*<br/>staff only]
+    PART[public/api/partner/v1/*]
+    WH[public/webhooks/*]
+    RT[realtime /ws<br/>PHP Workerman]
+    AI[AI gateway /internal/ai/v1<br/>PHP, private network only]
   end
 
   W & M --> CF --> ALB --> GW --> CORE
@@ -56,19 +56,22 @@ flowchart TB
   CORE --> AI
 ```
 
+All JSON endpoints are plain PHP files under `public/api/` (no framework). In this document, endpoint paths written as `/v1/...` live under **`https://iqskool.com/api/v1/...`**.
+
 | Surface | Base path / host | Consumers | Auth | Format |
 |---|---|---|---|---|
-| **App API** | `https://api.iqskool.com/v1` | Web PWA, mobile app | Bearer access token (user or learner) | REST/JSON, OpenAPI 3.1 |
-| **Admin API** | `https://api.iqskool.com/admin/v1` | Back-office, Authoring Studio, Game Master console | Staff SSO + MFA token, IP allowlist / Zero Trust | REST/JSON |
-| **Partner API** | `https://api.iqskool.com/partner/v1` | Schools, LMS, SIS, resellers (phase 3) | OAuth2 client credentials, scoped per org | REST/JSON, OneRoster, LTI 1.3 |
-| **Realtime** | `wss://rt.iqskool.com/ws` | Chess, word game, Q-Maths duels, live contests | Short-lived room ticket | WebSocket (JSON / MessagePack) |
-| **Server-Sent Events** | `https://api.iqskool.com/v1/stream` | Notifications, live dashboards, AI token streaming | Bearer token | SSE |
-| **Inbound webhooks** | `https://api.iqskool.com/webhooks/{provider}` | Payment and messaging providers | Provider signature | Provider JSON |
+| **App API (web)** | `https://iqskool.com/api/v1` | In-page JS on server-rendered pages, PWA offline sync | Secure session cookie + `X-CSRF-Token` header | REST/JSON, OpenAPI 3.1 |
+| **App API (token)** | `https://iqskool.com/api/v1` | Android wrapper background sync, scripts of adult users | Opaque bearer token (hashed, prefixed, scoped, expiring) | REST/JSON |
+| **Admin API** | `https://iqskool.com/admin/api/v1` | Admin pages, Authoring Studio, Game Master console | Staff session + 2FA + IP allow-list | REST/JSON |
+| **Partner API** | `https://iqskool.com/api/partner/v1` | Schools, LMS, SIS, resellers (phase 3) | OAuth2 client credentials → opaque partner token, scoped per org | REST/JSON, OneRoster, LTI 1.3 |
+| **Realtime** | `wss://rt.iqskool.com/ws` | Chess, word game, Q-Maths duels, live contests | Short-lived room ticket | WebSocket (JSON) |
+| **Server-Sent Events** | `https://iqskool.com/api/v1/stream` | Notifications, live dashboards, AI token streaming | Session cookie | SSE |
+| **Inbound webhooks** | `https://iqskool.com/webhooks/{provider}` | Payment and messaging providers | Provider signature | Provider JSON |
 | **Outbound webhooks** | Customer URLs | Schools / partners | HMAC-SHA256 signature | JSON events |
-| **Internal AI API** | `http://ai-gateway.ai.svc/internal/ai/v1` | core-api, workers only | mTLS + service identity | REST/JSON + SSE |
-| **Event bus** | NATS subjects `iqs.<module>.<event>` | Internal modules and workers | NATS accounts / NKeys | JSON (versioned schemas) |
+| **Internal AI API** | `https://ai-gateway.internal/internal/ai/v1` | PHP app and workers only | mTLS + service token | REST/JSON + SSE |
+| **Domain events** | `sys_outbox` table → PHP listeners | Internal modules and workers | Database | JSON (versioned payloads) |
 
-**Gateway implementation:** in phases 0–2 the gateway layer is a set of Fastify hooks / NestJS guards and interceptors at the front of `core-api` (one deployable, fewer moving parts). When the Partner API launches (phase 3), a dedicated gateway (Kong OSS or Envoy) takes over API keys, partner quotas and analytics. The pipeline below is the same in both cases.
+**Gateway implementation:** there is no separate gateway product. Every endpoint file starts with `require __DIR__.'/../../includes/bootstrap.php'` and calls the same small helpers (`api_auth()`, `api_rate_limit()`, `api_idempotency()`, `api_validate()`, `api_json()`), so every request follows the pipeline below. Nginx adds request size limits and TLS; Cloudflare adds WAF and bot protection.
 
 ---
 
@@ -80,11 +83,11 @@ Every App, Admin and Partner request goes through these stages in order:
 |---|---|---|
 | 1 | **Edge (Cloudflare)** | TLS 1.3, WAF rules (OWASP CRS), bot score, geo headers (`CF-IPCountry`), cache for public GETs (catalogue, marketing) |
 | 2 | **Request ID & tracing** | Assigns `X-Request-Id`; starts an OpenTelemetry span; propagates `traceparent` |
-| 3 | **Authentication** | Verifies JWT (signature, `exp`, `aud`, `iss`), or partner client token, or webhook signature |
-| 4 | **Tenancy context** | Resolves principal → allowed `org_ids` / `learner_ids`; sets them for the request and for Postgres `SET LOCAL` (RLS) |
+| 3 | **Authentication** | Session cookie (+ CSRF header for writes), or opaque bearer token looked up by hash, or partner token, or webhook signature |
+| 4 | **Tenancy context** | Resolves principal → allowed `org_ids` / `learner_ids`; stored for the request and used by the tenant-scoped query helpers (DATABASE.md §6) |
 | 5 | **Rate limiting** | Per IP, per principal, per org, per route class (Redis sliding window) |
 | 6 | **Idempotency** | For `POST` with `Idempotency-Key`: replay the stored response, or reject on mismatched body |
-| 7 | **Validation** | Zod schema validation of path, query and body → `400` problem+json on failure |
+| 7 | **Validation** | `api_validate()` with a rules array per endpoint (types, required, lengths, enums) → `400` problem+json on failure |
 | 8 | **Authorization** | Policy check (role + relationship + entitlement + consent), see §4 |
 | 9 | **Handler** | Application use case inside the owning module |
 | 10 | **Response shaping** | Serialise with public IDs, set `ETag`, `Cache-Control`, rate-limit headers |
@@ -107,33 +110,18 @@ Every App, Admin and Partner request goes through these stages in order:
 | Staff | Corporate SSO (OIDC) + hardware MFA | Admin host only |
 | Partner system | OAuth2 client credentials | `POST /partner/oauth/token` |
 
-### 3.2 Tokens
+### 3.2 Sessions and tokens
 
-| Token | Lifetime | Storage | Notes |
+| Credential | Lifetime | Storage | Notes |
 |---|---|---|---|
-| Access token (JWT, EdDSA-signed) | 10 min | Memory (web), secure storage (mobile) | Stateless verification at the gateway |
-| Refresh token (opaque) | 30 days sliding; rotates on every use | httpOnly, Secure, SameSite=Strict cookie (web); Keychain/Keystore (mobile) | Reuse of an old token revokes the whole family |
-| Device token | 180 days | Mobile secure storage | Lets learners sign in with a PIN on a trusted device |
+| Web session (PHP session in Redis) | 30 days sliding for adults "remember me", 12 h for learners, 8 h for staff | httpOnly, Secure, SameSite=Lax cookie | ID rotated on sign-in and privilege change; revocable from the parent dashboard and account page |
+| CSRF token | Per session | Hidden form field / `X-CSRF-Token` header | Required on every POST, PUT, PATCH, DELETE |
+| Device token | 180 days | httpOnly cookie on the trusted family device | Lets learners sign in with a PIN on a device the guardian trusted (`acc_devices`) |
+| App token (adults) | 90 days | Android wrapper secure storage | Opaque, prefixed (`iqs_…`), stored as SHA-256 hash in `acc_api_tokens`; scopes; never issued to learners under 13 |
 | Room ticket | 60 s, single use | Memory | Exchanged for a WebSocket join |
-| Partner access token | 1 hour | Partner's server | Scopes such as `roster:read`, `results:read` |
+| Partner token | 1 hour | Partner's server | Issued by OAuth2 client credentials; scopes such as `roster:read`, `results:read` |
 
-**Access token claims (example):**
-
-```json
-{
-  "iss": "https://api.iqskool.com",
-  "aud": "iqs-app",
-  "sub": "lrn_01JCZ8Q4R7Y6T2N9V3KD5H1MXA",
-  "typ": "learner",
-  "org": ["org_01JCZ8M0F1Q2W3E4R5T6Y7U8IO"],
-  "band": "junior",
-  "scp": ["learn", "play"],
-  "dev": "dev_01JCZ8P9...",
-  "exp": 1795430400
-}
-```
-
-Entitlements and consents are **not** baked into the token (they change too often). They're checked against the Redis cache on each request.
+The session holds the principal (`user` or `learner`), organisation IDs, age band and role. Entitlements and consents are **not** cached in the session (they change too often); they're checked against the Redis cache on each request.
 
 ---
 
@@ -190,7 +178,7 @@ Resulting HTTP behaviour:
 | **Concurrency** | `ETag` on GET; `If-Match` required on `PATCH`/`PUT` of contended resources (roadmaps, project boards, subscriptions) → `412` on conflict |
 | **Idempotency** | `Idempotency-Key: <uuid>` **required** on `POST` for checkout, payments, submissions, contest entries, CBT submit; keys kept for 24 h |
 | **Caching** | Public catalogue: `Cache-Control: public, max-age=300, stale-while-revalidate=600`. Personal data: `private, no-store`. |
-| **Compression** | Brotli/gzip; mobile clients may request MessagePack (`Accept: application/msgpack`) for large payloads (content packs, sync) |
+| **Compression** | Brotli/gzip at Nginx/Cloudflare; content packs are pre-compressed files in object storage |
 | **Offline sync** | Batch endpoint accepts client-timestamped, client-ID'd events; server dedupes by client ID (see `POST /v1/sync/batches`) |
 | **Deprecation** | `Deprecation` and `Sunset` headers plus a changelog entry |
 
@@ -243,7 +231,7 @@ User-facing messages are localised by `Accept-Language`; `code` never changes.
 
 Headers on every response: `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-Reset` (IETF draft standard).
 
-| Route class | Free | Pro | Elite | Genius | School (per seat) |
+| Route class | Free | Pro (and each child on Family / Family Plus) | Elite | Genius | School (per learner) |
 |---|---|---|---|---|---|
 | General app API (req/min per learner) | 120 | 300 | 300 | 600 | 300 |
 | Auth endpoints (per IP / 15 min) | 20 | 20 | 20 | 20 | 50 |
@@ -253,7 +241,7 @@ Headers on every response: `RateLimit-Limit`, `RateLimit-Remaining`, `RateLimit-
 | Matchmaking tickets (per min) | 10 | 10 | 10 | 10 | 10 |
 | Partner API (req/min per client) | — | — | — | — | 600 |
 
-**EdNet (educator plans):** EdNet Free: 5 AI drafts/day, 3 resource downloads/day; EdNet Pro: 100 AI drafts/day, unlimited resources; School EdNet licence: 100 AI drafts per educator/day plus a class-batch allowance for report comments.
+**EdNet (educator plans):** EdNet basic (free): 5 AI drafts/day, 3 resource downloads/day; **Teacher Pro (₦5,000/month)**: 100 AI drafts/day, unlimited resources; **School plan (₦3,500 per learner per year)**: its teachers get Teacher Pro limits plus a class-batch allowance for report comments.
 
 The numbers are starting points and are stored as entitlement limits (`billing.entitlements.limits`), so they change without a deploy. AI quotas map directly to self-hosted GPU capacity (ARCHITECTURE.md §11).
 
@@ -271,7 +259,7 @@ Roles: **G** guardian · **L** learner · **T** teacher · **S** school admin ·
 | POST | `/v1/auth/login` | Email + password login | P |
 | POST | `/v1/auth/otp/start` · `/v1/auth/otp/verify` | Phone OTP (SMS / WhatsApp) | P |
 | POST | `/v1/auth/mfa/verify` | Second factor | G, T, S |
-| POST | `/v1/auth/refresh` | Rotate refresh token | any |
+| POST | `/v1/auth/app-tokens` | Issue an app token for the Android wrapper (adults only) | G, T, S |
 | POST | `/v1/auth/logout` | Revoke current session | any |
 | POST | `/v1/devices` | Trust this device for learner PIN login | G |
 | POST | `/v1/auth/learner/pin-login` | Learner PIN / picture login on trusted device | P (+device token) |
@@ -648,7 +636,7 @@ Processing is idempotent. A payment is only trusted after a **server-to-server v
 
 ## 12. Event contracts
 
-Internal domain events (NATS subject `iqs.<module>.<event>`), versioned JSON schemas in `packages/schemas/events`:
+Internal domain events are rows in `sys_outbox` (event type `<module>.<event>`), with versioned JSON payloads documented in `docs/events/` and validated by PHPUnit tests:
 
 ```json
 {
@@ -671,10 +659,10 @@ Rules: add-only changes within a version; a breaking change publishes `version: 
 
 | Practice | How |
 |---|---|
-| **Contract-first** | Zod schemas in `packages/schemas` → OpenAPI 3.1 generated at build → published to the developer portal |
+| **Contract-first** | Hand-written `docs/openapi.yaml` (OpenAPI 3.1), linted in CI and published to the developer portal (`/developers`); every endpoint's `api_validate()` rules match it |
 | **Breaking-change gate** | CI diffs the OpenAPI spec against `main` (oasdiff); breaking changes fail unless the version is bumped |
-| **Generated clients** | `packages/api-client` (TypeScript) for web and mobile; partner SDKs (TypeScript, Python, PHP) generated from the Partner API spec |
-| **Contract tests** | Consumer-driven tests (Pact) between web/mobile and core-api; schema tests for every event |
+| **Clients** | A small `public/assets/js/api.js` fetch helper for in-page JS; partner SDK snippets (PHP, JavaScript, Python) generated from the Partner API spec |
+| **Contract tests** | PHPUnit feature tests call every endpoint and validate responses against `openapi.yaml`; payload tests for every event |
 | **Docs** | Developer portal (Scalar / Redoc) with examples, error catalogue, changelog |
 | **Mobile compatibility** | Old app versions stay supported for 6 months; `X-App-Version` header; server can return `426 Upgrade Required` with a store link |
 | **Deprecation** | `Deprecation` + `Sunset` headers, changelog, emails to partners; 12-month window for major versions |

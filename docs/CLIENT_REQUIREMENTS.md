@@ -3,7 +3,7 @@
 > **Document type:** Client Request / Business and Product Requirements Document (BRD + PRD)
 > **Prepared by:** Core Business Consultant and Lead Product Developer, on behalf of the IQSkool client
 > **Audience:** IQSkool founders and board, investors, engineering, design, curriculum, operations and partner schools
-> **Companion documents:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md)
+> **Companion documents:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md) · [a0_dev.md](./a0_dev.md)
 > **Version:** 1.0 · **Date:** 2026-11-17 · **Status:** Draft for client sign-off
 
 ---
@@ -40,6 +40,7 @@
 | 0.1 | 2026-11-17 | Consultant / Lead Product Developer | Review of current site (`index_ok2.php`, `nav.php`) and architecture drafts |
 | 1.0 | 2026-11-17 | Consultant / Lead Product Developer | Full requirements, ops stages and pipeline guide for sign-off |
 | 1.1 | 2026-11-17 | Consultant / Lead Product Developer | Product renamed IQBoom → **IQSkool**; **EdNet** added as the sixth core module |
+| 1.2 | 2026-11-18 | Consultant / Lead Product Developer | Client decisions: **PHP 8.3 + MariaDB, server-rendered, no framework**; self-hosted AI only; names IQSkool / Olympiad / EdNet; ages 5–18; new price book (individual and bulk plans); dev timeline in [a0_dev.md](./a0_dev.md) |
 
 | Role | Name | Sign-off |
 |---|---|---|
@@ -112,7 +113,7 @@ The full history is in [PROMPT_LOG.md](./PROMPT_LOG.md).
 
 | Finding | Requirement it creates |
 |---|---|
-| Plan prices (₦4,500 / ₦9,500 / ₦18,000 per month) conflict with course tier prices ($50–$200) | FR-BILL-01: a single regional price book with plans and add-ons separated |
+| Plan prices (₦4,500 / ₦9,500 / ₦18,000 per month) conflict with course tier prices ($50–$200) | FR-BILL-01: one price book. Client decision (2026-11-18): Pro ₦4,500, Elite ₦6,500, Genius ₦9,000; TechKids course tiers included in the matching plan; bulk Family, Family Plus, Teacher Pro and School plans (§11) |
 | FAQ says ages 8–18 | BR-02: add a 5–7 experience ("Little Explorers") |
 | Stats (5,000 students, 12 countries, 97% success rate) are hard-coded | CR-09: public claims must come from real data or be removed |
 | Signup, login, exam and game pages are linked but missing | Phase 0 delivers working identity, checkout and app shells |
@@ -195,12 +196,12 @@ Targets are proposed by the consultant and must be confirmed by the client (§19
 
 | Persona | Snapshot | Key needs | Primary channel |
 |---|---|---|---|
-| **Mrs Adebayo, Lagos parent** | Two children (7 and 13), Android phone, pays by bank transfer | Affordable, sees progress, trusts safety | WhatsApp, Android app |
-| **Chidi, 14, JSS3, Enugu** | Shares a phone, data is expensive, loves games | Short sessions, offline mode, competition | Android app |
+| **Mrs Adebayo, Lagos parent** | Two children (7 and 13), Android phone, pays by bank transfer | Affordable, sees progress, trusts safety | WhatsApp, Android (PWA) |
+| **Chidi, 14, JSS3, Enugu** | Shares a phone, data is expensive, loves games | Short sessions, offline mode, competition | Android (PWA) |
 | **Amara, 9, London (diaspora)** | Laptop + iPad, KS2 curriculum | Fun maths, learns Igbo with grandma | Web, iPad |
 | **Mr Mensah, maths teacher, Accra** | Three classes of 40 students, shared computer lab | Assign and track quickly, CBT mocks, printable reports | Web (desktop) |
 | **School proprietor, Abuja** | 600-learner private school | Results, parent satisfaction, price per seat, invoices | Web, account manager |
-| **Tolu, 17, SSS3** | Preparing for JAMB and WAEC | Realistic CBT practice, predicted score, targeted revision | Android app |
+| **Tolu, 17, SSS3** | Preparing for JAMB and WAEC | Realistic CBT practice, predicted score, targeted revision | Android (PWA) |
 | **Game Master / Olympiad coordinator** | IQSkool staff | Run fair contests and tournaments | Admin console |
 | **Mrs Okafor, JSS English teacher, Owerri** | 8 years' experience; wants promotion; little time | CPD that counts, certificates, lesson plans and report comments done faster | EdNet (Android + web) |
 | **Vice-principal (academics), Ibadan** | Appraises 35 teachers | Fair appraisal process, observation forms, staff CPD tracking | EdNet (web) |
@@ -217,7 +218,7 @@ Age bands (from ARCHITECTURE.md §6.3): **Little Explorers 5–7 · Junior Build
 | Phase | In scope |
 |---|---|
 | **0 Foundation** (months 0–2) | New marketing site; identity (guardian, child PIN); households; consent; catalogue and price book; Paystack + Stripe checkout; entitlements; design system with 4 age bands; CI/CD; infrastructure |
-| **1 MVP** (months 2–5) | StudyMate (Maths + English, Primary 1 – JSS 3, Nigerian curriculum); TechKids Free + Pro (Blockly, Scratch, Python in-browser, HTML/JS); Kanban projects; portfolio; gamification v1; parent weekly report; Android app with offline packs |
+| **1 MVP** (months 2–5) | StudyMate (Maths + English, Primary 1 – JSS 3, Nigerian curriculum); TechKids Free + Pro (Blockly, Scratch, Python in-browser, HTML/JS); Kanban projects; portfolio; gamification v1; parent weekly report; installable PWA and Android wrapper with offline packs |
 | **2 Exams and games** (months 5–8) | ExamPrep (CBT simulator, mocks, gap analysis); MindGames: Chess + Q-Maths Quest; realtime server; self-hosted AI tutor (13+ beta); educator portal v1; school seat licences; Flutterwave + mobile money; **EdNet v1**: Resources, Growth & Productivity workspace, Short Courses + Certification |
 | **3 Compete and expand** (months 8–12) | Olympiad; Q-Code Quest; word-tile game; Q-Lang; TechKids Elite and Genius with server code runner; Ghana, Kenya and UK curricula; **EdNet v2**: Educator Appraisal, Ed-Connect communities, mentoring, job board, verifiable credentials |
 | **4 Ecosystem** (year 2) | EdNet Ed-Connect tutor marketplace and resource marketplace; CPD accreditation; eBook Hub; Multi-Student Hub; LTI/OneRoster; classroom offline hub |
@@ -335,7 +336,7 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | FR-BILL-01 | One regional price book (NGN, GHS, KES, GBP, USD, EUR); plans separate from course add-ons | M | No mismatched currencies anywhere in the product |
 | FR-BILL-02 | Monthly, 3-, 6- (−10%) and 12-month (−20%) tenures; per-term option | M | Discounts computed by the server |
 | FR-BILL-03 | Cards, bank transfer, USSD, mobile money (Paystack/Flutterwave); Stripe for diaspora | M | Payment success rate ≥ 95% in NG |
-| FR-BILL-04 | Family plans and school seat licences with invoices / POs | M (phase 2) | Seats can be reassigned |
+| FR-BILL-04 | Family (2 children), Family Plus (3–5 children), Teacher Pro and School (per learner per year) plans with invoices / POs | M (phase 2) | Family plans enforce child limits; school seats can be reassigned |
 | FR-BILL-05 | Upgrade, downgrade and cancel from settings | M | Cancel in ≤ 3 taps; no dark patterns |
 | FR-NOT-01 | Weekly parent report via WhatsApp, email and in-app | M | Opt-in; respects quiet hours |
 | FR-GAM-01 | XP, levels, streaks, badges, leagues across all modules | M | Coins can't be bought with real money |
@@ -354,7 +355,7 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | NFR-02 | Performance | Server p95 latency < 300 ms for learner home; CBT answer save p95 < 250 ms |
 | NFR-03 | Availability | 99.9% monthly for core API; 99.95% during scheduled exam-season windows |
 | NFR-04 | Scalability | Architecture supports 1M registered learners and 50k concurrent users without redesign |
-| NFR-05 | Data efficiency | Lite mode page weight < 300 KB; Android base APK < 30 MB |
+| NFR-05 | Data efficiency | Lite mode page weight < 300 KB; installable PWA; Android TWA wrapper < 5 MB |
 | NFR-06 | Offline | Practice, lessons and quests usable offline; progress syncs automatically |
 | NFR-07 | Security | OWASP ASVS L2 baseline (L3 for identity, payments, consent); annual pen test |
 | NFR-08 | Privacy | Data minimisation; pseudonymous IDs in analytics and AI |
@@ -362,8 +363,8 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 | NFR-10 | AI | Self-hosted only; no internet egress from GPU nodes; time-to-first-token < 1.5 s p95 |
 | NFR-11 | Recoverability | RPO ≤ 15 min, RTO ≤ 4 h; quarterly restore drill |
 | NFR-12 | Observability | 100% of requests traced; dashboards by country, network and device class |
-| NFR-13 | Maintainability | TypeScript strict; module boundaries enforced in CI; ≥ 70% unit test coverage on domain logic |
-| NFR-14 | Portability | Infrastructure as code; can be redeployed to another region or a Nigerian data centre |
+| NFR-13 | Maintainability | **PHP 8.3 + MariaDB, server-rendered pages, no framework**; `declare(strict_types=1)`; PHPStan level 8; SQL only in `includes/`; module boundaries checked in CI; ≥ 70% unit test coverage on business logic |
+| NFR-14 | Portability | Infrastructure as code; can be redeployed to another region, a Nigerian data centre, or a VPS/cPanel host for small deployments |
 | NFR-15 | Localisation | All dates, currencies and numbers localised; content tagged by language |
 
 ---
@@ -397,28 +398,40 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 
 | Product | Who buys | Billing |
 |---|---|---|
-| Free plan | Parents | — (StudyMate 1 subject, TechKids starter track, community challenges, limited hints) |
-| **Pro** | Parents | Monthly / term / 6 / 12 months |
-| **Elite** | Parents | Monthly / term / 6 / 12 months |
-| **Genius** (founding-member price lock) | Parents | Monthly / 12 months |
-| TechKids premium track add-ons | Parents | One-off or per course |
-| Family bundle (2–5 children) | Parents | Per-child discount |
-| School seat licence | Schools | Annual per seat, invoiced |
+| Free plan | Parents / learners | — (StudyMate 1 subject, TechKids starter track, community challenges, limited hints) |
+| **Pro** | Parents / learners | Per learner: monthly / term / 6 / 12 months |
+| **Elite** | Parents / learners | Per learner: monthly / term / 6 / 12 months |
+| **Genius** (founding-member price lock) | Parents / learners | Per learner: monthly / 12 months |
+| **Family** (2 children) | Parents | Monthly / 6 / 12 months |
+| **Family Plus** (3–5 children) | Parents | Monthly / 6 / 12 months |
+| **Teacher Pro** (EdNet) | Individual educators | Monthly / 6 / 12 months |
+| **School** | Schools | Per learner per year, invoiced (billable per term); includes EdNet for the school's teachers |
 | Olympiad event entry | Parents / schools | One-off (finals only; qualifying rounds free) |
-| EdNet Free | Individual educators | — (resource library preview, 1 free course, limited AI drafts) |
-| EdNet Pro | Individual educators | Monthly / annual (price: client decision D-10) |
-| School EdNet licence | Schools | Annual per staff seat: appraisal + staff CPD + workspace |
+| EdNet basic | Individual educators | Free (resource library preview, 1 free course, limited AI drafts) |
 | CPD course / certification fees | Educators or schools | Per course / per exam |
 | EdNet tutor sessions (phase 4) | Parents | Per session; tutor payout minus commission |
 | Resource marketplace (phase 4) | Educators | Per resource; creator payout minus commission |
 
-### 11.2 Current NGN plan prices (from the existing site)
+TechKids course tiers (Pro, Elite, Genius tracks) are **included** in the matching plan tier; there are no separate per-course prices in Nigeria.
+
+### 11.2 NGN price book (client decision, 2026-11-18)
+
+**Individual learner plans** (per learner)
 
 | Plan | Monthly | 6-month total (−10%) | 12-month total (−20%) |
 |---|---|---|---|
 | Pro | ₦4,500 | ₦24,300 | ₦43,200 |
-| Elite | ₦9,500 | ₦51,300 | ₦91,200 |
-| Genius | ₦18,000 | ₦97,200 | ₦172,800 |
+| Elite | ₦6,500 | ₦35,100 | ₦62,400 |
+| Genius | ₦9,000 | ₦48,600 | ₦86,400 |
+
+**Bulk plans**
+
+| Plan | Who | Monthly | 6-month total (−10%) | 12-month total (−20%) |
+|---|---|---|---|---|
+| Family | Household with 2 children | ₦7,500 | ₦40,500 | ₦72,000 |
+| Family Plus | Household with 3–5 children | ₦12,500 | ₦67,500 | ₦120,000 |
+| Teacher Pro | Individual educator | ₦5,000 | ₦27,000 | ₦48,000 |
+| School | Per learner per year | — | — | ₦3,500 per learner per year |
 
 GHS, KES, GBP, USD and EUR prices are a client decision (§19). The consultant recommends **purchasing-power-based regional pricing**, not currency conversion.
 
@@ -466,7 +479,7 @@ The full ops stages, team responsibilities, runbooks and the complete pipeline g
 |---|---|---|---|---|
 | M0 | Discovery complete | 1 | Validated personas, priced plans, curriculum scope, signed requirements | Client sign-off of this document |
 | M1 | Foundation live in staging | 2 | Marketing site, identity, consent, checkout, design system | Demo + security review |
-| M2 | Closed beta | 4 | StudyMate + TechKids MVP, Android app, parent reports | 500 beta learners, 5 pilot schools |
+| M2 | Closed beta | 4 | StudyMate + TechKids MVP, installable PWA + Android wrapper, parent reports | 500 beta learners, 5 pilot schools |
 | M3 | Public launch (GA) | 5 | Payments live, help centre, ops runbooks | Launch checklist 100% complete |
 | M4 | ExamPrep + Chess + Q-Maths + EdNet v1 | 8 | CBT simulator, mocks, chess, educator portal, AI tutor beta; EdNet resources, workspace, first CPD courses and certificates | Phase gate 2 met |
 | M5 | Olympiad season 1 + quests + EdNet v2 | 12 | Olympiad, Q-Code, word game, Q-Lang; EdNet appraisal, Ed-Connect communities, verifiable credentials | Season 1 completed with integrity review; ≥ 5 schools complete an appraisal cycle |
@@ -489,8 +502,8 @@ UAT with real parents, learners (with consent), teachers and a school admin in e
 |---|---|---|
 | Lead Product Developer / Product Manager | 1 | Month 0 |
 | Tech lead / architect | 1 | Month 0 |
-| Full-stack TypeScript engineers | 3 | Month 0 |
-| Mobile engineer (React Native) | 1 | Month 1 |
+| Full-stack PHP engineers (PHP 8.3, MariaDB, vanilla JS) | 3 | Month 0 |
+| Frontend / PWA engineer (design system, service worker, accessibility) | 1 | Month 1 |
 | Game / realtime engineer | 1 | Month 4 |
 | ML engineer (self-hosted AI) | 1 | Month 4 |
 | DevOps / SRE | 1 (shared) | Month 0 |
@@ -548,6 +561,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 - Android is the primary device; iOS and web are supported.
 
 **Constraints**
+- Technology: PHP 8.3 + MariaDB, server-rendered pages, no framework (ADR-001).
 - Self-hosted AI only (BR-06).
 - Child-privacy laws in every target market.
 - Patchy power and connectivity for many users.
@@ -596,7 +610,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-07 | Launch languages beyond English | Pidgin and Yoruba first (UI), Q-Lang content for Yoruba, Igbo, Hausa | M2 |
 | D-08 | Pilot schools list | 5–10 schools across 3 cities | M1 |
 | D-09 | Brand naming: "IQSkool SmartKids" and module names | Legal clearance (trademark search for IQSkool) before launch | M0 |
-| D-10 | EdNet pricing (EdNet Pro, school licence per staff seat, course and exam fees) | Low monthly EdNet Pro price; school licence bundled with learner seats | M1 |
+| D-10 | EdNet pricing | **Decided 2026-11-18:** Teacher Pro ₦5,000/month; School plan (₦3,500 per learner per year) includes EdNet for the school's teachers. Still open: CPD course and exam fees | M1 |
 | D-11 | Pursue CPD accreditation (e.g. TRCN) for EdNet courses | Yes, start with the safeguarding and teaching-coding courses | Month 3 |
 | D-12 | New IQSkool logo and visual identity (current logo images still show the old brand) | Commission before public launch | M1 |
 | D-13 | Contact email: the site still uses `iqboom@bipnnov.com` until an IQSkool mailbox exists | Create the IQSkool mailbox, then update the site | M1 |

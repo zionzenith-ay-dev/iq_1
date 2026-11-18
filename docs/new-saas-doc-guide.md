@@ -1,8 +1,8 @@
 # New SaaS Doc Guide: The complete dev prompt and documentation system for any new SaaS
 
-Worked example: IQskool (EdTech) · TechKids, StudyMate, ExamPrep, MindGames, Q-Olympiad and edNet · Distilled from how Bipnov was built (November 2026)
+Worked example: IQSkool (EdTech) · TechKids, StudyMate, ExamPrep, MindGames, Olympiad and EdNet · Distilled from how Bipnov was built (November 2026)
 
-This guide turns the way Bipnov was specified, built, tested, documented and launched into a **repeatable system for any new SaaS**. It defines the documentation file structure every new product starts with, the order in which the docs and the code are produced (docs, then frontend, then backend, then API, then operations), and a **prompt pack**: copy-paste prompts that an AI engineering assistant (or a human team) can follow phase by phase. IQskool, an EdTech platform, is used as the worked example throughout. Replace the `{{placeholders}}` to start any other SaaS.
+This guide turns the way Bipnov was specified, built, tested, documented and launched into a **repeatable system for any new SaaS**. It defines the documentation file structure every new product starts with, the order in which the docs and the code are produced (docs, then frontend, then backend, then API, then operations), and a **prompt pack**: copy-paste prompts that an AI engineering assistant (or a human team) can follow phase by phase. IQSkool, an EdTech platform, is used as the worked example throughout. Replace the `{{placeholders}}` to start any other SaaS.
 
 **Companion guide.** The business side (company design, every department's operating manual, metrics, pricing, go-to-market, finance, legal, people, risk, board and stage playbooks, with prompts BZ01–BZ45) is in the **New SaaS Business Guide** (`docs/new-saas-business-guide.md`). Run both guides side by side: the 90-day plan in that guide (Part 18.1) shows which product prompt and which business prompt to run each week.
 
@@ -26,7 +26,7 @@ Q-Olympiad and edNet (educator growth and productivity platform ) as "new saas d
 
 ### 0.2 How to use this guide
 
-1. **Fill in the product brief** (Part 2) for your SaaS. For IQskool it is already filled in (Part 3).
+1. **Fill in the product brief** (Part 2) for your SaaS. For IQSkool it is already filled in (Part 3).
 2. **Create the doc file structure** (Part 1) with Track 1 (D01–D30 in Part 5). Every file starts from the templates in Part 8.
 3. **Run the prompts in order** (Part 5): Track 1 docs (D01–D30), Track 2 public frontend pages (F01–F25), Track 3 backend pages and API (B01–B20, A01–A10), then the phase prompts P5–P20. Each stage has a *Done when* gate (Part 4); do not start the next stage until the gate passes.
 4. **Keep the docs alive.** Every change updates the docs it touches in the same commit; generated docs are regenerated, never edited by hand (Part 9).
@@ -36,14 +36,16 @@ Q-Olympiad and edNet (educator growth and productivity platform ) as "new saas d
 
 ### 0.3 Placeholders used in the prompts
 
-| Placeholder | Meaning | IQskool value |
+| Placeholder | Meaning | IQSkool value |
 |---|---|---|
-| `{{SAAS_NAME}}` | Product name | IQskool |
+| `{{SAAS_NAME}}` | Product name | IQSkool |
 | `{{DOMAIN}}` | Category and one-line promise | EdTech: learn, practise, compete and teach better, in one account |
-| `{{MODULES}}` | Core modules | TechKids, StudyMate, ExamPrep, MindGames, Q-Olympiad, edNet |
+| `{{MODULES}}` | Core modules | TechKids, StudyMate, ExamPrep, MindGames, Olympiad, EdNet |
 | `{{ROLES}}` | User roles | Student, parent, teacher, school admin, tutor, judge, creator, sponsor, staff roles (Part 3.3) |
 | `{{MARKETS}}` | Launch markets and currencies | Nigeria first (₦), then Africa and the diaspora ($) |
-| `{{STACK}}` | Technology stack | PHP 8.3 + MariaDB/MySQL, server-rendered, no framework (or the team's chosen stack) |
+| `{{STACK}}` | Technology stack | PHP 8.3 + MariaDB, server-rendered pages, no framework |
+| `{{AI}}` | AI approach | Self-hosted open-weight models only, on IQSkool-controlled GPUs, through an internal AI gateway; no third-party AI APIs |
+| `{{AGES}}` | Learner ages | 5–18 (bands 5–7, 8–11, 12–14, 15–18) |
 | `{{PAYMENTS}}` | Payment provider | Paystack (cards, transfer, USSD); Stripe later for international |
 | `{{BRAND}}` | Colours, fonts, voice | Part 7.2 |
 
@@ -128,7 +130,7 @@ The same structure Bipnov uses, organised so it can drive the whole build: produ
 
 ## Part 2. The product brief template (fill this in first)
 
-The brief is the single input every later prompt reads. Section 2.1 is the blank template; section 2.2 is the same template **filled with the ideal information for IQskool**, showing the level of detail each answer needs. Save it as `docs/product-brief.md` before running any prompt.
+The brief is the single input every later prompt reads. Section 2.1 is the blank template; section 2.2 is the same template **filled with the ideal information for IQSkool**, showing the level of detail each answer needs. Save it as `docs/product-brief.md` before running any prompt.
 
 ### 2.1 Blank template
 
@@ -151,31 +153,31 @@ The brief is the single input every later prompt reads. Section 2.1 is the blank
 15. Out of scope for version 1
 ```
 
-### 2.2 Filled brief: IQskool (ideal example)
+### 2.2 Filled brief: IQSkool (ideal example)
 
-| # | Section | IQskool |
+| # | Section | IQSkool |
 |---|---|---|
-| 1 | Name, domain, promise | **IQskool**, EdTech. *Learn, practise, compete and teach better, in one safe account for families and schools.* |
+| 1 | Name, domain, promise | **IQSkool**, EdTech. *Learn, practise, compete and teach better, in one safe account for families and schools.* |
 | 2 | Problems | Children meet technology late and only in theory (parents, schools; lost future earnings). Revision is unstructured and homework help unreliable (students 9–18; poor grades, stress). Exam practice is scattered and not personalised (WAEC, NECO, JAMB, Common Entrance, IGCSE, SAT candidates; repeated sittings cost ₦20,000–₦50,000 each). Screen time is passive (parents; no skill gain). Competitions are local and paper-based (schools; limited visibility, no sponsors). Teachers lack time, tools and recognised growth (teachers; 10+ hours a week on planning and marking). |
-| 3 | Customers and markets | Families with children 6–18 in Nigerian cities (Lagos, Abuja, Port Harcourt, Ibadan, Kano) first; private and mission schools (200–2,000 learners); public schools through sponsors; then Ghana, Kenya and the diaspora. Currencies ₦ and $. English first; Yoruba, Hausa, Igbo and French later |
-| 4 | Roles | Junior student (under 13, parent-controlled), student (13–18), parent, teacher, school admin, tutor, judge, creator, sponsor; staff: admin, admin v2, learning admin, safeguarding officer, support, finance admin (full table in Part 3.3) |
-| 5 | Modules | TechKids (coding, robotics, AI by age band; Wave 1). StudyMate (daily study plans, notes, practice, AI homework hints; Wave 1). ExamPrep (past and original questions, timed CBT mocks, topic analytics, readiness score; Wave 1). edNet core (planner, AI lesson and quiz generator, gradebook, CPD; Wave 1). MindGames (chess, an original word-tile game, Sudoku, logic and maths puzzles, leagues; Wave 2). Q-Olympiad (online competitions with secure exam mode, judging, rankings, certificates, sponsor prizes; Wave 2). edNet marketplace (Wave 3) |
-| 6 | Value pathways | Learn and build (TechKids → project → badge → showcase → club leader). Study and pass (StudyMate → practice → mock → readiness → exam success). Think and compete (MindGames → rating → Olympiad qualifier → finals → certificate). Teach and grow (edNet planner → AI tools → class results → CPD certificate) |
-| 7 | Business model and prices | Free tier; Family ₦7,500/$6 a month (3 children); Family Plus ₦12,500/$10 (5 children, live clubs, tutor reviews); Teacher Pro ₦5,000/$4; School ₦9,000/$6 per learner per year; Olympiad entries ₦2,500–₦10,000; tutor sessions (20% commission); creator marketplace (30% commission); sponsor-funded seats and prizes. Annual plans: 2 months free |
+| 3 | Customers and markets | Families with children 5–18 in Nigerian cities (Lagos, Abuja, Port Harcourt, Ibadan, Kano) first; private and mission schools (200–2,000 learners); public schools through sponsors; then Ghana, Kenya and the diaspora. Currencies ₦ and $. English first; Yoruba, Hausa, Igbo and French later |
+| 4 | Roles | Junior student (5–12, parent-controlled), student (13–18), parent, teacher, school admin, tutor, judge, creator, sponsor; staff: admin, admin v2, learning admin, safeguarding officer, support, finance admin (full table in Part 3.3) |
+| 5 | Modules | TechKids (coding, robotics, AI by age band 5–18; Wave 1). StudyMate (daily study plans, notes, practice, AI homework hints; Wave 1). ExamPrep (past and original questions, timed CBT mocks, topic analytics, readiness score; Wave 1). EdNet core (planner, AI lesson and quiz generator, gradebook, CPD; Wave 1). MindGames (chess, an original word-tile game, Sudoku, logic and maths puzzles, leagues; Wave 2). Olympiad (online competitions with secure exam mode, judging, rankings, certificates, sponsor prizes; Wave 2). EdNet marketplace (Wave 3) |
+| 6 | Value pathways | Learn and build (TechKids → project → badge → showcase → club leader). Study and pass (StudyMate → practice → mock → readiness → exam success). Think and compete (MindGames → rating → Olympiad qualifier → finals → certificate). Teach and grow (EdNet planner → AI tools → class results → CPD certificate) |
+| 7 | Business model and prices | **Individual learner plans (per month):** Free ₦0; Pro ₦4,500; Elite ₦6,500; Genius ₦9,000 (6 months −10%, 12 months −20%). **Bulk plans:** Family (2 children) ₦7,500/month; Family Plus (3–5 children) ₦12,500/month; Teacher Pro ₦5,000/month; School ₦3,500 per learner per year. Olympiad entries ₦2,500–₦10,000; tutor sessions (20% commission); creator marketplace (30% commission); sponsor-funded seats and prizes. Diaspora ($) prices are a pending decision |
 | 8 | Competitors and edge | Global coding and learning apps (great content, not local exams or prices); local exam-prep apps (questions only, no learning path or safety controls); chess and puzzle apps (not tied to learning or school); paper olympiads (no online reach). **Edge:** one safe account for learning, exams, games and competitions, priced in naira, built with schools, with parent and teacher views and verified certificates |
-| 9 | Launch waves | Wave 1 pilot: 10 schools, 500 families, TechKids, StudyMate, ExamPrep, edNet core, parent dashboard. Wave 2: MindGames, Q-Olympiad national round, tutor reviews. Wave 3: marketplace, sponsor portal, school leagues, international exams. Hidden modules use feature switches with early access for pilot schools |
+| 9 | Launch waves | Wave 1 pilot: 10 schools, 500 families, TechKids, StudyMate, ExamPrep, EdNet core, parent dashboard. Wave 2: MindGames, Olympiad national round, tutor reviews. Wave 3: marketplace, sponsor portal, school leagues, international exams. Hidden modules use feature switches with early access for pilot schools |
 | 10 | Success metrics | North star: weekly active learners completing a practice session (month 3: 1,000; month 12: 5,000). Paying families (300; 1,500). Paying schools (10; 40). Mock readiness improvement after 6 weeks (+10; +15 points). Teacher weekly active rate (30%; 40%). Monthly family retention (85%; 90%). Parent satisfaction (4.3; 4.5 of 5) |
 | 11 | Brand | Friendly, encouraging, never shaming; reading age 9 on learner screens; deep blue `#1E3A8A`, sunshine `#F59E0B`; Nunito or Poppins headings, Inter body; rounded cards and progress rings |
-| 12 | Technology | PHP 8.3 + MariaDB, server-rendered, strict CSP; Paystack (cards, transfer, USSD) then Stripe; transactional email and SMS; Claude for AI features through a provider adapter; privacy-friendly analytics; CDN for media; nightly off-site backups |
+| 12 | Technology | PHP 8.3 + MariaDB, server-rendered pages, no framework, strict CSP; Paystack (cards, transfer, USSD) then Stripe; transactional email and SMS; **self-hosted open-weight AI models** on IQSkool GPUs through an internal AI gateway (no third-party AI APIs); privacy-friendly analytics; CDN for media; nightly off-site backups |
 | 13 | Constraints | NDPA 2023, GDPR and the UK Children's Code where relevant, COPPA for US users; parental consent under 13; no ads to children; licences for past questions; budget ₦20m for the first year; one founder-engineer with an AI assistant plus part-time content experts; pilot in 8 weeks |
 | 14 | Risks | Children's safety (moderation, no free chat, safeguarding queue). Exam content licensing (original questions where unlicensed). Low willingness to pay (school and sponsor channels). AI errors (hints not answers, human review for grades). Founder overload (narrow waves, written procedures) |
 | 15 | Out of scope for v1 | Native mobile apps (responsive web first), live video classes at scale, international curricula beyond IGCSE and SAT samples, marketplace payouts to creators |
 
-## Part 3. Worked example: IQskool
+## Part 3. Worked example: IQSkool
 
 ### 3.1 Product brief
 
-**One-line promise:** *IQskool helps children and teenagers learn, practise, compete and grow, and helps educators teach better and faster, in one safe account for families and schools.*
+**One-line promise:** *IQSkool helps children and teenagers learn, practise, compete and grow, and helps educators teach better and faster, in one safe account for families and schools.*
 
 | Problem | Who has it |
 |---|---|
@@ -190,23 +192,23 @@ The brief is the single input every later prompt reads. Section 2.1 is the blank
 
 | Module | Job to be done | Key features (version 1) | Live in |
 |---|---|---|---|
-| **TechKids** | Children (6–16) learn coding, robotics, AI and digital skills by building | Age-banded tracks (6–8, 9–12, 13–16); block coding → Python; projects; badges; parent progress reports; live clubs | Wave 1 |
+| **TechKids** | Children (5–18) learn coding, robotics, AI and digital skills by building | Age-banded tracks (5–7, 8–11, 12–14, 15–18); block coding → Python; projects; badges; parent progress reports; live clubs | Wave 1 |
 | **StudyMate** | Daily study companion for school subjects | Timetable, topic notes, practice questions, homework helper (AI, with safeguards), streaks, revision plans, parent view | Wave 1 |
 | **ExamPrep** | Pass the exams that matter | Past-question banks by exam and subject, timed mock exams, CBT simulation, analytics by topic, readiness score, tutor review | Wave 1 |
 | **MindGames** | Safe brain-training games | Chess (vs computer, puzzles, friendly matches between approved friends), an original word-tile game, Sudoku, maths puzzles, memory and logic games, ratings and leagues | Wave 2 |
-| **Q-Olympiad** | Fair, online academic and mind-sport competitions | School and open olympiads (maths, science, coding, chess, spelling), rounds, secure exam mode, judging, rankings, certificates, sponsor prizes | Wave 2 |
-| **edNet** | Educator growth and productivity | Lesson planner, AI lesson and quiz generator, gradebook, class management, CPD courses and certificates, teacher community, resource marketplace, school admin dashboard | Wave 1 (core), Wave 3 (marketplace) |
+| **Olympiad** | Fair, online academic and mind-sport competitions | School and open olympiads (maths, science, coding, chess, spelling), rounds, secure exam mode, judging, rankings, certificates, sponsor prizes | Wave 2 |
+| **EdNet** | Educator growth and productivity | Lesson planner, AI lesson and quiz generator, gradebook, class management, CPD courses and certificates, teacher community, resource marketplace, school admin dashboard | Wave 1 (core), Wave 3 (marketplace) |
 
-**MindGames naming and content rule.** Chess is in the public domain and can be built freely (use an open-source engine with a licence that suits the product). Brand-name word games are trademarks of their owners: IQskool builds its **own original word-tile game** with its own name, board, tiles and scoring, and never uses another company's game name, artwork or rules text.
+**MindGames naming and content rule.** Chess is in the public domain and can be built freely (use an open-source engine with a licence that suits the product). Brand-name word games are trademarks of their owners: IQSkool builds its **own original word-tile game** with its own name, board, tiles and scoring, and never uses another company's game name, artwork or rules text.
 
 ### 3.3 Roles and dashboards
 
 | Role | Who | Home dashboard | Pays? |
 |---|---|---|---|
-| `student_junior` | Learner under 13 (account created and controlled by a parent or school) | `/dashboard/student` (simplified) | Parent or school pays |
+| `student_junior` | Learner aged 5–12 (account created and controlled by a parent or school) | `/dashboard/student` (simplified) | Parent or school pays |
 | `student` | Learner 13–18 | `/dashboard/student` | Parent, school or self (16+) |
 | `parent` | Parent or guardian; links children | `/dashboard/parent` | Yes (family plans) |
-| `teacher` | Classroom teacher | `/dashboard/teacher` (edNet) | Free tier; Pro for advanced tools |
+| `teacher` | Classroom teacher | `/dashboard/teacher` (EdNet) | Free tier; Pro for advanced tools |
 | `school_admin` | School owner, head or IT lead | `/dashboard/school` | School licence per learner |
 | `tutor` | Private tutor or exam coach | `/dashboard/tutor` | Commission on sessions |
 | `judge` | Olympiad marker or invigilator | `/dashboard/judge` | Paid per round |
@@ -219,28 +221,38 @@ The brief is the single input every later prompt reads. Section 2.1 is the blank
 
 | Pathway | Journey | For |
 |---|---|---|
-| Learn and build | TechKids track → project → badge → showcase → club leader | Children 6–16 |
-| Study and pass | StudyMate plan → daily practice → ExamPrep mock → readiness score → exam success | Students 9–18 |
-| Think and compete | MindGames → rating → Q-Olympiad qualifier → finals → certificate and prizes | Students, schools |
-| Teach and grow | edNet planner → AI tools → classroom results → CPD certificate → recognised educator | Teachers, schools |
+| Learn and build | TechKids track → project → badge → showcase → club leader | Children 5–18 |
+| Study and pass | StudyMate plan → daily practice → ExamPrep mock → readiness score → exam success | Students 5–18 |
+| Think and compete | MindGames → rating → Olympiad qualifier → finals → certificate and prizes | Students, schools |
+| Teach and grow | EdNet planner → AI tools → classroom results → CPD certificate → recognised educator | Teachers, schools |
 
-### 3.5 Pricing (starting hypotheses)
+### 3.5 Pricing
 
-| Plan | For | Price (₦ / $ per month) | Includes |
+**Individual learner plans** (per learner, per month; 6-month tenure −10%, 12-month tenure −20%)
+
+| Plan | Price | Includes |
+|---|---|---|
+| Free | ₦0 | TechKids taster, StudyMate basic, 2 mock exams a month, daily puzzles |
+| Pro | ₦4,500 | All StudyMate subjects, TechKids Pro track library, ExamPrep mocks, MindGames, parent reports |
+| Elite | ₦6,500 | Everything in Pro + TechKids Elite tracks, priority cert prep, tutor-reviewed submissions |
+| Genius | ₦9,000 | Everything in Elite + TechKids Genius tracks, first access to new features, price locked for 12 months |
+
+**Bulk plans**
+
+| Plan | For | Price | Includes |
 |---|---|---|---|
-| Free | Everyone | 0 | TechKids taster, StudyMate basic, 2 mock exams a month, daily puzzles, edNet planner |
-| Family | Parents (up to 3 children) | ₦7,500 / $6 | All learner modules, parent reports, unlimited mocks, safe friend games |
-| Family Plus | Parents (up to 5 children) | ₦12,500 / $10 | Family + live clubs, tutor review of 2 mocks a month |
-| Teacher Pro | Teachers | ₦5,000 / $4 | AI lesson and quiz generator, gradebook, CPD courses |
-| School | Schools | ₦9,000 / $6 per learner per year | Everything for learners and teachers, school dashboard, olympiad entries |
-| Olympiad entry | Students or schools | ₦2,500–₦10,000 / $3–$8 per event | Competition entry, certificate |
+| Family | Parents with 2 children | ₦7,500 / month | Learner modules for both children, parent dashboard and weekly reports, safe friend games |
+| Family Plus | Parents with 3–5 children | ₦12,500 / month | Family + live clubs and tutor review of mocks |
+| Teacher Pro | Individual educators | ₦5,000 / month | EdNet: AI lesson and quiz drafts, gradebook, report comments, CPD courses |
+| School | Schools | ₦3,500 per learner per year | All learner modules, EdNet for the school's teachers, school dashboard, Olympiad entries |
+| Olympiad entry | Students or schools | ₦2,500–₦10,000 per event | Competition entry, certificate |
 
 ### 3.6 Launch waves and feature switches
 
 | Wave | Switched on | Hidden (feature switches, early access for pilot schools) |
 |---|---|---|
-| 1: Pilot (10 schools, 500 families) | TechKids, StudyMate, ExamPrep, edNet core, parent dashboard | MindGames, Q-Olympiad, marketplace |
-| 2: Public launch | MindGames, Q-Olympiad (first national round), tutor reviews | Marketplace, sponsor portal |
+| 1: Pilot (10 schools, 500 families) | TechKids, StudyMate, ExamPrep, EdNet core, parent dashboard | MindGames, Olympiad, marketplace |
+| 2: Public launch | MindGames, Olympiad (first national round), tutor reviews | Marketplace, sponsor portal |
 | 3: Scale | Resource marketplace, sponsor portal, school leagues, international exams | — |
 
 ### 3.7 Success metrics
@@ -290,13 +302,13 @@ STANDING RULES
 
 Run the prompts **in number order**: Track 1 (docs, D01–D30), then Track 2 (public frontend pages, F01–F25), then Track 3 (backend pages and API, B01–B20 and A01–A10). Each prompt is self-contained: paste it, replace the `{{placeholders}}` from the filled brief (Part 2.2), and append the standing rules (5.1). Do not start the next prompt until the current one's checks pass. After Track 3, continue with the phase prompts (5.6 onwards) for payments, AI, admin, quality, DevOps, launch and business.
 
-| Placeholder | Meaning | IQskool value |
+| Placeholder | Meaning | IQSkool value |
 |---|---|---|
-| `{{MODULE_1}}` … `{{MODULE_6}}` | The modules in launch order | TechKids, StudyMate, ExamPrep, edNet, MindGames, Q-Olympiad |
+| `{{MODULE_1}}` … `{{MODULE_6}}` | The modules in launch order | TechKids, StudyMate, ExamPrep, EdNet, MindGames, Olympiad |
 | `{{ROLE_LEARNER}}`, `{{ROLE_GUARDIAN}}`, `{{ROLE_EDUCATOR}}`, `{{ROLE_ORG}}` | The main customer roles | student (and student_junior), parent, teacher, school_admin |
 | `{{ROLE_EXTRA}}` | Other external roles | tutor, judge, creator, sponsor |
 | `{{SEGMENT_PAGES}}` | Audience landing pages | For parents, For schools, For teachers |
-| `{{EVENTS_MODULE}}` | The module with public events or competitions | Q-Olympiad |
+| `{{EVENTS_MODULE}}` | The module with public events or competitions | Olympiad |
 
 ### 5.3 Track 1: all docs (D01–D30)
 
@@ -334,7 +346,7 @@ and risks with mitigations.
 ```prompt
 D05 — docs/architecture.md
 One page: diagram in text of browser → web server → app (pages, handlers, API, webhooks) → database, cache, queue,
-storage, payment provider, email/SMS, AI provider; where each folder fits; the rules that keep it simple.
+storage, payment provider, email/SMS, self-hosted AI gateway and GPU model servers; where each folder fits; the rules that keep it simple.
 ```
 
 ```prompt
@@ -426,7 +438,7 @@ terms, roadmap and troubleshooting.
 
 ```prompt
 D19 — docs/ai-integration.md
-Proposed AI features per module with value, risk and phase; architecture (provider adapter, prompts, retrieval,
+Proposed AI features per module with value, risk and phase; architecture (internal gateway to self-hosted models, prompts, retrieval,
 safety, quotas, metering, evaluation); guardrails; children's rules; cost controls; evaluation thresholds; roadmap.
 ```
 
@@ -494,7 +506,7 @@ reply to docs/prompt-feedback.md under the same number. Test both scripts.
 
 ```prompt
 D30 — docs/decisions/ADR-000-template.md and docs/changelog.md
-Create the ADR template (8.5) and write ADR-001 (stack), ADR-002 (payments), ADR-003 (AI provider). Start
+Create the ADR template (8.5) and write ADR-001 (stack), ADR-002 (payments), ADR-003 (self-hosted AI models). Start
 docs/changelog.md with "Unreleased".
 ```
 
@@ -527,7 +539,7 @@ plans include it, safety notes for children, FAQ, call to action. Link the modul
 
 ```prompt
 F09 — Pricing (/pricing)
-Tabs: Individuals and families, Teachers, Schools. Plan cards with prices in {{MARKETS}} currencies (currency
+Tabs: Individuals and families, Teachers, Schools. Plan cards with prices in {{MARKETS}} currencies (IQSkool: the individual and bulk plans in Part 3.5) (currency
 toggle), monthly/annual switch, what each plan adds per module, comparison table, school quote form, FAQ about
 billing, refunds and cancellations. Prices come from the database, never hard-coded.
 ```
@@ -894,9 +906,10 @@ considerations). Feature-test every endpoint, scope and error.
 ### 5.13 P7. AI integration
 
 ```prompt
-Write docs/ai-integration.md and implement the AI features the brief marks for version 1 (for IQskool: homework
+Write docs/ai-integration.md and implement the AI features the brief marks for version 1 (for IQSkool: homework
 helper with Socratic hints, lesson and quiz generator for teachers, ExamPrep explanations and readiness
-coaching). Use a provider adapter (config/ai.php), server-side calls only, prompt templates in files, input and
+coaching). Use only self-hosted open-weight models through the internal AI gateway (config/ai.php points to internal
+endpoints only; no third-party AI APIs), server-side calls only, prompt templates in files, input and
 output safety filters, age-appropriate policies, no training on children's data, per-user and per-plan quotas,
 cost logging, human review for anything graded, and an evaluation set with pass thresholds run in CI.
 ```
@@ -965,7 +978,7 @@ Write docs/release-management.md and set it up in the repo: environments (local,
 what differs; branch and pull request rules (short-lived branches, required checks, one reviewer, PR template with
 "docs updated" and "tests" boxes); semantic versioning and the release train (weekly); release checklist; feature
 switches for unfinished work; database migrations that are backwards-compatible (expand, migrate, contract);
-rollback steps; release freeze windows for {{BUSY_SEASONS}} (IQskool: exam weeks); changelog and in-app release
+rollback steps; release freeze windows for {{BUSY_SEASONS}} (IQSkool: exam weeks); changelog and in-app release
 notes. Add the PR template and a CI check that fails when a migration is edited after release.
 Done when: a release and a rollback have both been rehearsed on staging and recorded.
 ```
@@ -1029,7 +1042,7 @@ active user (hosting, AI, email/SMS, payments) and alerts when it rises.
 Done when: load-test results, Web Vitals and cost per user are recorded in the docs and within budget.
 ```
 
-## Part 6. IQskool module specifications (ready for the P4 prompts)
+## Part 6. IQSkool module specifications (ready for the P4 prompts)
 
 ### 6.1 TechKids
 
@@ -1065,20 +1078,20 @@ Done when: load-test results, Web Vitals and cost per user are recorded in the d
 |---|---|
 | Pages | `/mindgames`, `/play/chess`, `/play/words`, `/play/sudoku`, `/play/puzzles`, `/play/leagues` |
 | Data | `mg_games`, `mg_matches`, `mg_moves`, `mg_puzzles`, `mg_ratings`, `mg_leagues`, `mg_friendships` |
-| Workflow | Daily puzzle → play vs computer → rated games with approved friends or classmates → leagues → Q-Olympiad qualifier |
+| Workflow | Daily puzzle → play vs computer → rated games with approved friends or classmates → leagues → Olympiad qualifier |
 | Safety | Friends only by parent or school approval; preset messages only (no free chat) for under-16s; fair-play checks |
 | Rule | Original word-tile game with its own name and rules; open-source chess engine with a compatible licence |
 
-### 6.5 Q-Olympiad
+### 6.5 Olympiad
 
 | Area | Specification |
 |---|---|
 | Pages | `/olympiad`, `/olympiad/event`, `/learn/olympiad`, `/judge/olympiad`, `/school/olympiad`, `/sponsor/olympiad` |
-| Data | `qo_events`, `qo_rounds`, `qo_entries`, `qo_papers`, `qo_attempts`, `qo_marks`, `qo_rankings`, `qo_prizes` |
+| Data | `ol_events`, `ol_rounds`, `ol_entries`, `ol_papers`, `ol_attempts`, `ol_marks`, `ol_rankings`, `ol_prizes` |
 | Workflow | Event published → schools and students enter (paid or sponsored) → qualifier round (secure exam mode) → marking (auto + judges) → appeals → rankings → finals → certificates and prizes |
 | Integrity | Question randomisation, time windows, focus loss logging, identity check by school, judge double-marking for open answers |
 
-### 6.6 edNet
+### 6.6 EdNet
 
 | Area | Specification |
 |---|---|
@@ -1103,7 +1116,7 @@ Done when: load-test results, Web Vitals and cost per user are recorded in the d
 
 ### 7.2 Brand and design system
 
-| Token | IQskool example |
+| Token | IQSkool example |
 |---|---|
 | Primary | Deep blue `#1E3A8A` |
 | Accent | Sunshine `#F59E0B` |
@@ -1204,13 +1217,13 @@ Consequences (good, bad) · Follow-up
 | Demo pipeline | Admin page that runs each module end to end for a demo account before each release |
 | Feature switches | Progressive release with dependencies and early access, so unfinished modules never show |
 
-## Part 11. First 30 days for IQskool using this guide
+## Part 11. First 30 days for IQSkool using this guide
 
 | Days | Run | Output |
 |---|---|---|
 | 1–4 | Track 1: D01–D30 | Every doc, the filled brief, scaffold and structure docs, hooks |
 | 5–10 | Track 2: F01–F25 | Design system and every public page, tested and screenshotted |
-| 11–20 | Track 3: B01–B20 (B09 for TechKids, StudyMate, ExamPrep and edNet first) | Dashboards for every role, Wave 1 module workspaces, admin, support, payments shell |
+| 11–20 | Track 3: B01–B20 (B09 for TechKids, StudyMate, ExamPrep and EdNet first) | Dashboards for every role, Wave 1 module workspaces, admin, support, payments shell |
 | 21–23 | Track 3: A01–A10 | API foundation, auth API, read endpoints, webhooks, developer portal |
 | 24–26 | P5 (payments), P7 (AI), P8 (admin and release) | Family, teacher and school plans live on staging; AI homework hints with guardrails; feature switches |
 | 27–28 | P9, P10 | End-to-end, accessibility and security review; staging, backups, monitoring |

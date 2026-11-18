@@ -1,6 +1,6 @@
 # IQSkool SmartKids — SaaS Operations Stages and Complete Pipeline Guide
 
-> Companion to [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (requirements OR-01 to OR-07) and [ARCHITECTURE.md](./ARCHITECTURE.md).
+> Companion to [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (requirements OR-01 to OR-07) and [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md).
 > **Purpose:** how IQSkool SmartKids is taken from idea to a running, growing, safe SaaS business, and how every kind of work flows through a defined pipeline.
 > **Version:** 1.0 · **Date:** 2026-11-17
 
@@ -57,7 +57,7 @@ Three rules hold across all stages:
 |---|---|
 | **Goal** | Turn requirements into designs, backlog and architecture decisions |
 | **Activities** | User journeys per age band; wireframes → high-fidelity designs; design system v1; ADRs accepted; backlog with estimates; release plan; analytics event plan; threat model; test strategy |
-| **Outputs** | Figma designs, Storybook skeleton, prioritised backlog, ADRs, threat model, tracking plan |
+| **Outputs** | Figma designs, design-system component gallery (`/admin/ui`) skeleton, prioritised backlog, ADRs, threat model, tracking plan |
 | **Exit gate** | Usability test with 10 children across bands (≥ 80% task success); architecture review passed |
 
 ### Stage 3 — Foundation build (month 0–2, in parallel with Stage 2)
@@ -65,7 +65,7 @@ Three rules hold across all stages:
 | | |
 |---|---|
 | **Goal** | Build the platform that every module depends on |
-| **Activities** | Monorepo, CI/CD (P2), Terraform infrastructure, observability; identity, households, consent, catalogue/price book, checkout, entitlements; marketing site in Next.js |
+| **Activities** | Repository structure (`scaffold.py`), CI/CD (P2), Terraform + Ansible infrastructure, observability; identity, households, consent, catalogue/price book, checkout, entitlements; marketing site in Next.js |
 | **Exit gate** | End-to-end flow in staging: sign up → add child → consent → pay → see entitlements; security review passed |
 
 ### Stage 4 — MVP build (month 2–5)
@@ -136,7 +136,7 @@ Three rules hold across all stages:
 |---|---|---|---|---|---|
 | 1 | **DevOps / SRE** | Keep the platform fast and up | CI/CD, infrastructure as code, on-call, capacity, DR | Daily checks, weekly reliability review | SLO attainment, MTTR, change failure rate, deploy frequency |
 | 2 | **SecOps** | Keep data and systems secure | Vulnerability management, access reviews, secrets, WAF, pen tests, security incidents | Weekly vuln triage, quarterly access review | Critical vulns open > 7 days (target 0), MFA coverage 100% |
-| 3 | **DataOps** | Trustworthy data | Event tracking, pipelines to ClickHouse, data quality, dashboards, retention jobs | Daily data-quality checks | Pipeline freshness < 15 min, data-quality test pass rate |
+| 3 | **DataOps** | Trustworthy data | Event tracking, the analytics tables in MariaDB (on a replica), data quality, dashboards, retention jobs | Daily data-quality checks | Pipeline freshness < 15 min, data-quality test pass rate |
 | 4 | **MLOps** (self-hosted AI) | Safe, useful, affordable AI | Model serving, GPU capacity, evals, fine-tuning, prompt registry, AI safety review | Daily GPU review, per-change eval gate | Helpfulness ≥ 80%, safety violations, TTFT p95, GPU cost/learner |
 | 5 | **ContentOps** | Accurate, licensed, localised content | Authoring, review, localisation, media, item calibration, content packs | Weekly content release | Items published, error reports per 1,000 items, review cycle time |
 | 6 | **RevOps / Billing Ops** | Get paid correctly | Price book, payment providers, dunning, refunds, invoices, reconciliation, tax | Daily reconciliation, monthly close | Payment success, involuntary churn, DSO for schools |
@@ -181,36 +181,37 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  PR[Pull request] --> L[Lint + typecheck]
-  L --> U[Unit tests]
-  U --> B[Module boundary check]
+  PR[Pull request] --> L[php -l + PHPStan + code style]
+  L --> U[PHPUnit unit + feature tests]
+  U --> B[Table-prefix, SQL-placement and migration checks]
   B --> SEC[SAST + dependency + secret scan]
   SEC --> API[OpenAPI diff gate]
-  API --> BLD[Build images + SBOM + sign]
+  API --> BLD[Build release artifact + Docker image + SBOM]
   BLD --> PRE[Preview env per PR]
   PRE --> E2E[Playwright E2E + Lighthouse budgets]
   E2E --> REV[Code review x1-2 + approval]
   REV --> MAIN[Merge to main]
   MAIN --> STG[Deploy staging + migrations P4]
   STG --> SMK[Smoke + contract tests]
-  SMK --> CAN[Production canary 10%]
-  CAN --> MON{SLO burn OK?}
-  MON -- yes --> FULL[50% then 100%]
-  MON -- no --> RB[Automatic rollback]
+  SMK --> CAN[Production: deploy to 1 app server]
+  CAN --> MON{Errors and SLOs OK?}
+  MON -- yes --> FULL[All app servers]
+  MON -- no --> RB[Switch current symlink back]
 ```
 
 | Stage | Tooling | Blocking? |
 |---|---|---|
-| Lint, typecheck, unit tests | ESLint, tsc, Vitest | Yes |
-| Module boundaries | dependency-cruiser | Yes |
-| Security scans | Semgrep, OSV/Dependabot, gitleaks, Trivy | Yes for high/critical |
-| API contract | oasdiff (breaking change gate), Pact | Yes |
-| Build | Docker Buildx, SBOM (Syft), signing (cosign) | Yes |
-| Preview environment | Ephemeral namespace per PR with seeded fake data | — |
-| E2E + performance | Playwright (`--trace off` by default), Lighthouse CI, bundle-size check | Yes |
-| Review | CODEOWNERS; 2 approvals for identity, billing, consent, safety modules | Yes |
-| Deploy | Argo CD (EKS) / ECS deploy; feature flags (GrowthBook) | — |
-| Progressive delivery | Canary 10% → 50% → 100% with SLO-based automatic rollback | Yes |
+| Syntax, static analysis, style | `php -l`, **PHPStan** (level 8), **PHP-CS-Fixer** | Yes |
+| Unit and feature tests | **PHPUnit** (unit tests per function; feature tests over real HTTP against a fresh MariaDB per run) | Yes |
+| Module rules | Small PHP scripts: SQL only in `includes/`, table prefixes respected, tenant helper used, migrations unchanged | Yes |
+| Security scans | Semgrep (PHP rules), `composer audit`, gitleaks, Trivy (images) | Yes for high/critical |
+| API contract | OpenAPI lint (Redocly CLI) + breaking-change diff (oasdiff) + response validation in feature tests | Yes |
+| Build | Release tarball (code + `composer install --no-dev`) and Docker image; SBOM (Syft) | Yes |
+| Preview environment | Docker Compose stack per PR (PHP-FPM, Nginx, MariaDB, Redis) with seeded demo data | — |
+| E2E + performance | Playwright (`--trace off` by default) on money, CBT and game journeys; Lighthouse CI; page-weight check | Yes |
+| Review | CODEOWNERS; 2 approvals for auth, billing, consent, safeguarding and data deletion | Yes |
+| Deploy | Ansible/CI: upload release to `releases/<version>`, run migrations, switch the `current` symlink, reload PHP-FPM; feature switches in `sys_feature_switches` | — |
+| Progressive delivery | One app server first, then all; feature switches for gradual exposure; instant rollback by symlink | Yes |
 
 Sample GitHub Actions workflow (`.github/workflows/ci.yml`):
 
@@ -224,68 +225,70 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    services:
+      mariadb:
+        image: mariadb:11.8
+        env: { MARIADB_ROOT_PASSWORD: ci, MARIADB_DATABASE: iqskool_test }
+        ports: ["3306:3306"]
+      redis:
+        image: redis:7
+        ports: ["6379:6379"]
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: pnpm }
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm turbo run lint typecheck test --filter=...[origin/main]
-      - run: pnpm depcruise
-      - run: pnpm openapi:diff
-      - name: Security scans
-        run: |
-          pnpm semgrep
-          pnpm audit --audit-level=high
+      - uses: shivammathur/setup-php@v2
+        with: { php-version: '8.3', extensions: pdo_mysql, redis, sodium, intl, tools: composer }
+      - run: composer install --no-interaction --prefer-dist
+      - run: find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l
+      - run: vendor/bin/phpstan analyse --level=8
+      - run: vendor/bin/php-cs-fixer fix --dry-run --diff
+      - run: php scripts/check-architecture.php     # SQL only in includes/, prefixes, tenant helper
+      - run: php scripts/db-migrate.php --check      # applied migrations unchanged
+      - run: php scripts/db-migrate.php && php scripts/db-seed.php --demo
+      - run: vendor/bin/phpunit
+      - run: composer audit
+      - run: php scripts/docs-drift.php              # generated docs up to date
 
   e2e:
     needs: verify
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: pnpm }
-      - run: pnpm install --frozen-lockfile
-      - run: docker compose -f infra/compose.ci.yml up -d
-      - run: pnpm db:migrate && pnpm db:seed:fake
-      - run: pnpm --filter web exec playwright test --trace off
-      - run: pnpm lighthouse:ci
+      - run: docker compose -f infra/compose.ci.yml up -d --wait
+      - run: docker compose exec -T app php scripts/db-migrate.php && docker compose exec -T app php scripts/db-seed.php --demo
+      - run: npx playwright test --trace off
+      - run: npx @lhci/cli autorun
 
-  build-and-deploy:
+  deploy-staging:
     if: github.ref == 'refs/heads/main'
     needs: [verify, e2e]
     runs-on: ubuntu-latest
-    permissions: { id-token: write, contents: read }
     steps:
       - uses: actions/checkout@v4
-      - run: make images sbom sign      # build, SBOM, cosign
-      - run: make migrate ENV=staging   # P4: expand-only migrations
-      - run: make deploy ENV=staging
+      - run: make release                         # tarball + SBOM
+      - run: make deploy ENV=staging              # Ansible: upload, migrate (expand-only), switch symlink, reload php-fpm
       - run: make smoke ENV=staging
-      # production promotion is a separate, approved workflow (release train)
+      # production promotion is a separate, approved workflow (weekly release train)
 ```
 
 **DORA targets:** deploy to production at least daily (web/API); lead time < 2 days; change failure rate < 15%; MTTR < 1 hour.
 
-### P3 — Mobile release pipeline
+### P3 — PWA and Android (TWA) release pipeline
 
 | Step | Detail |
 |---|---|
-| Build | Expo EAS build per PR (internal distribution to QA devices) |
-| Device lab | Automated smoke tests on low-end Android profiles (2 GB RAM, Android 9–14), plus manual checks on 3–5 physical devices |
-| OTA updates | JS-only fixes via EAS Update, staged 10% → 100% |
-| Store releases | Fortnightly train; Play Store staged rollout 5% → 20% → 50% → 100%; iOS phased release |
-| Gates | Crash-free ≥ 99.5% and ANR rate below Play threshold before each rollout step |
-| Compatibility | Old versions supported 6 months; forced upgrade only for security |
+| PWA | Ships with every web release; the service worker version bumps on each release and refreshes cached pages and assets |
+| Device lab | Automated smoke tests on low-end Android profiles (2 GB RAM, Android 9–14) plus manual checks on 3–5 physical devices |
+| TWA wrapper | Built only when the wrapper changes (icon, splash, permissions, Digital Asset Links); Play Store staged rollout 5% → 20% → 50% → 100% |
+| Gates | Crash-free ≥ 99.5% and ANR rate below the Play threshold before each rollout step; offline pack sync tested on 2G/3G profiles |
+| Compatibility | The web app serves all wrapper versions; a minimum wrapper version can be enforced only for security |
 
 ### P4 — Database migration pipeline
 
-1. Migration written as SQL (Prisma/Drizzle) and reviewed with the feature PR.
-2. CI runs it on a production-size anonymised snapshot and reports lock time and duration.
+1. Migration written as a numbered plain-SQL file in `database/migrations/` and reviewed with the feature PR; `scripts/db-migrate.php` regenerates `schema.sql`, `install.sql` and `upgrade.sql`.
+2. CI runs it on a production-size anonymised snapshot and reports lock time and duration (prefer `ALGORITHM=INSTANT` / `INPLACE, LOCK=NONE`).
 3. **Expand** (additive) migrations deploy before the app; **contract** (removing) migrations deploy at least one release later.
 4. Backfills run as throttled background jobs, never inside the migration.
-5. Rollback plan documented for every migration; PITR checkpoint noted before risky changes.
+5. Rollback plan documented for every migration; binlog position noted (point-in-time recovery) before risky changes. Applied migrations are never edited.
 
 ### P5 — Content pipeline
 
@@ -341,11 +344,11 @@ Prompt templates follow the same pipeline (versioned in the prompt registry; see
 
 ```mermaid
 flowchart LR
-  APP[Apps emit xAPI-style events] --> ING[Ingestion collector]
-  OUT[Postgres outbox → NATS] --> ING
-  ING --> VAL[Schema validation<br/>+ PII check]
-  VAL --> CH[(ClickHouse raw)]
-  CH --> MV[Materialised views / dbt models]
+  APP[Pages and handlers emit xAPI-style events] --> ING[POST /api/v1/events + server-side events]
+  OUT[sys_outbox → PHP listeners] --> ING
+  ING --> VAL[Validation against tracking plan<br/>+ PII check]
+  VAL --> CH[(an_learning_events<br/>partitioned MariaDB table)]
+  CH --> MV[Nightly PHP summary jobs on a replica]
   MV --> DASH[Dashboards: product, school, parent, ops]
   MV --> ML[Training data: BKT/IRT/recommendations]
   VAL -->|invalid| DLQ[Dead-letter queue + alert]
@@ -618,14 +621,14 @@ Any safeguarding concern **immediately suspends** a listing pending the P13 proc
 
 | Area | Tools |
 |---|---|
-| Source and CI/CD | GitHub, GitHub Actions, Argo CD, Expo EAS |
-| Infrastructure | Terraform, AWS (ECS → EKS), Cloudflare, Karpenter, KEDA, NVIDIA GPU operator |
-| Feature flags and experiments | GrowthBook (self-hosted) |
+| Source and CI/CD | GitHub, GitHub Actions, Ansible deploys (release folders + `current` symlink), Bubblewrap for the Android TWA |
+| Infrastructure | Terraform + Ansible, Nginx + PHP-FPM 8.3 on Linux VMs, MariaDB 11.8 + MaxScale, Redis, Supervisor, Cloudflare, Docker on GPU servers (vLLM) |
+| Feature flags and experiments | Built-in feature switches (`sys_feature_switches`) with dependencies and early access; simple A/B helper |
 | Observability | OpenTelemetry, Grafana, Prometheus/Mimir, Loki, Tempo, Sentry, DCGM exporter |
 | On-call and status | Grafana OnCall (or PagerDuty), status page |
 | Security | Semgrep, Trivy, gitleaks, OSV, AWS GuardDuty, Cloudflare WAF |
-| Data | ClickHouse, dbt, Metabase / Grafana for dashboards |
+| Data | MariaDB analytics tables on a replica, nightly PHP summary jobs, Metabase / Grafana for dashboards |
 | MLOps | vLLM, MLflow, eval harness, prompt registry (in `ai-platform`) |
 | Support | Help desk (Zammad self-hosted or similar), WhatsApp Business API, help centre |
-| Product | Linear or Jira, Figma, Storybook |
+| Product | Linear or Jira, Figma, component gallery (`/admin/ui`) |
 | Documentation | `docs/` in the repo (architecture, ADRs, runbooks), developer portal |

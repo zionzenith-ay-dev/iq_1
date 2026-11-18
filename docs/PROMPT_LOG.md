@@ -18,7 +18,9 @@
 | PL-001 | 2026-11-17 | Client / product owner | Write the full SaaS architecture (5 core modules, ages 5–18, frontend + backend) | `docs/ARCHITECTURE.md` | `92c5bbd` |
 | PL-002 | 2026-11-17 | Client / product owner | Self-hosted AI only; add ideal DB and SaaS API architecture | `docs/ARCHITECTURE.md` (§11 rewritten), `docs/DATABASE.md`, `docs/API.md` | `ccd2598` |
 | PL-003 | 2026-11-17 | Client / product owner | Client request document + full ops stages and pipeline guide + prompt log | `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` | `59f01fb` |
-| PL-004 | 2026-11-17 | Client / product owner | Create a PR for all docs; rename IQBoom → IQSkool everywhere; add EdNet as a core module | PR #1 updated; all `docs/*.md`, `index_ok2.php` | Commit that adds this entry |
+| PL-004 | 2026-11-17 | Client / product owner | Create a PR for all docs; rename IQBoom → IQSkool everywhere; add EdNet as a core module | PR #1 updated; all `docs/*.md`, `index_ok2.php` | `7cfed80` |
+| PL-005 | 2026-11-18 | Client / product owner | Confirm understanding of `docs/new-saas-doc-guide.md` | Answer only (no files); listed conflicts with existing docs | — |
+| PL-006 | 2026-11-18 | Client / product owner | Apply fixed decisions (PHP + MariaDB, self-hosted AI, names, ages 5–18, new pricing) to all files; write the dev timeline `a0_dev.md` | All `docs/*.md`, `index_ok2.php`, new `docs/a0_dev.md` | Commit that adds this entry |
 
 ### A.2 Entries
 
@@ -111,13 +113,57 @@
 - OPERATIONS.md: Educator Programmes Ops function; pipelines P15–P17.
 - Prompt templates B.15–B.17 below.
 
-**Outputs:** all `docs/*.md`, `index_ok2.php` · **Commit:** the commit that adds this entry
+**Outputs:** all `docs/*.md`, `index_ok2.php` · **Commit:** `7cfed80`
+
+---
+
+#### PL-005 — Understanding check for the New SaaS Doc Guide
+
+**Prompt (verbatim):**
+
+> now write yes if you understand the "new saas doc guide" file in the repo
+
+**Interpretation and outputs**
+- The client had uploaded `docs/new-saas-doc-guide.md` and `docs/new-saas-business-guide.md` (commit `fe0daeb`). The assistant read the doc guide in full, answered "Yes" with a summary, and listed six conflicts with the existing docs (technology, AI, names, ages, pricing, doc file names) for the client to decide.
+- No files changed.
+
+---
+
+#### PL-006 — Apply the client's fixed decisions and write the dev timeline
+
+**Prompt (verbatim):**
+
+> Use the following in all the files
+>
+> Technology	PHP 8.3 + MariaDB, server-rendered pages, no framework
+> AI - Self-hosted models only, as you asked earlier
+> Name and mudule names - "IQSkool", "Olympiad", "EdNet"
+> Ages	5–18
+> Pricing (Stud) - Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 (from the current site)
+> Pricing (bulk) - Family of 2 ₦7,500, Family Plus (3-5) ₦12,500, Teacher Pro ₦5,000, School ₦3,500 per learner per year
+>
+> then write a clear sequence of steps to write handle this saas - for all pages and everything needed in it in a dev timeline file "a0_dev.md"
+
+**Interpretation and assumptions**
+- "All the files" = every document in `docs/` (including both new-saas guides) and the landing page. Verbatim prompts quoted inside the guides and this log were left unchanged.
+- **Technology:** the TypeScript design (Next.js, NestJS, Expo, PostgreSQL, ClickHouse, NATS, Kubernetes) was replaced by plain PHP 8.3 + MariaDB 11.8: server-rendered pages, `includes/*_functions.php`, PWA + Android Trusted Web Activity instead of a native app, a PHP WebSocket server (Workerman) for games, an outbox table instead of a message broker, MariaDB FULLTEXT and the native `VECTOR` type instead of a search engine and pgvector, tenant-scoped query helpers instead of row-level security, and Nginx + PHP-FPM on VMs (Terraform + Ansible) instead of ECS/EKS. vLLM (Python) remains only as the GPU model-serving runtime behind the PHP AI gateway.
+- **AI:** the doc guide's "Claude through a provider adapter" was replaced with self-hosted open-weight models through the internal gateway.
+- **Names and ages:** "IQskool", "Q-Olympiad" and "edNet" became IQSkool, Olympiad and EdNet; all age ranges became 5–18 with the four bands.
+- **Pricing:** individual plans are per learner per month; 6-month (−10%) and 12-month (−20%) tenure discounts from the current site still apply to monthly plans; TechKids course tiers are included in the matching plan; "Family of 2" means a household with 2 children. Derived figures in the business guide (market size, ARPA) were recalculated. Olympiad entry fees and non-NGN prices were not specified and stay as they were (open decisions).
+- The live contact mailbox on the landing page was kept (decision D-13).
+
+**Key outputs**
+- `docs/a0_dev.md`: fixed decisions; 52-week timeline from 23 Nov 2026 (GA Monday 19 April 2027); every step with pages, backend, prompts and Done-when checks; complete page inventory; API build order; migration order; background jobs; definition of done.
+- ARCHITECTURE.md §5–7, 9.4, 10, 11.3, 14, 17, 18 and ADRs rewritten for PHP + MariaDB; ADR-017 records the price book.
+- DATABASE.md rewritten as MariaDB DDL with table prefixes; API.md, OPERATIONS.md, CLIENT_REQUIREMENTS.md updated; both guides updated; landing page prices (Elite ₦6,500, Genius ₦9,000), bulk plans row and FAQ ages 5–18.
+
+**Outputs:** all `docs/*.md`, `index_ok2.php`, `docs/a0_dev.md` · **Commit:** the commit that adds this entry
 
 ---
 
 ## Part B — Product prompt registry (self-hosted AI)
 
-These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag.prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.
+These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag_prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.
 
 ### B.1 Registry index
 

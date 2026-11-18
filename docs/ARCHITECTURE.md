@@ -8,9 +8,11 @@
 >
 > **AI policy:** all AI runs on **self-hosted open-weight models** on IQSkool's own GPUs. No third-party AI APIs are used (§11).
 >
-> **Companion documents:** [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (client request and requirements) · [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture) · [OPERATIONS.md](./OPERATIONS.md) (ops stages and pipelines) · [PROMPT_LOG.md](./PROMPT_LOG.md) (prompt log)
+> **Companion documents:** [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (client request and requirements) · [DATABASE.md](./DATABASE.md) (database architecture) · [API.md](./API.md) (SaaS API architecture) · [OPERATIONS.md](./OPERATIONS.md) (ops stages and pipelines) · [PROMPT_LOG.md](./PROMPT_LOG.md) (prompt log) · [a0_dev.md](./a0_dev.md) (dev timeline)
 >
-> **Status:** v1.1 proposal · Owner: Engineering · Last updated: 2026-11-17
+> **Technology:** PHP 8.3 + MariaDB, server-rendered pages, no framework (ADR-001).
+>
+> **Status:** v1.2 · Owner: Engineering · Last updated: 2026-11-18
 
 ---
 
@@ -60,18 +62,18 @@ The course catalogue lives in JavaScript (`IQSKOOL_COURSES`), in four tiers: `fr
 | # | Finding | Impact | Resolution in this architecture |
 |---|---|---|---|
 | 1 | **No backend in the repo.** It links to `user_reg.php`, `dash/login.php`, `dash/tc_exam/py3a.php`, `f_Chess_1bb.php`, `f_scrabble.php`, `index_mindgames.php` and others, but none of these files exist. | Signup, login, exams and games can't work from this repo. | A full backend (§7) and app shells (§6). |
-| 2 | **Prices are inconsistent.** Plan cards show ₦4,500 / ₦9,500 / ₦18,000 per month, but the course tiers show $50–$200 for the same tier names. | Customers get confused and billing can't be implemented as written. | One **price book** with per-currency, per-region prices and separate *plan* and *course add-on* products (§9.4). |
+| 2 | **Prices are inconsistent.** Plan cards show ₦4,500 / ₦9,500 / ₦18,000 per month, but the course tiers show $50–$200 for the same tier names. | Customers get confused and billing can't be implemented as written. | One **price book** (§9.4): Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 per month, with TechKids course tiers included in the matching plan, plus bulk Family, Family Plus, Teacher Pro and School plans. |
 | 3 | **The age range doesn't match.** The FAQ says 8–18, but the target market is **5–18**. | There's no product for ages 5–7. | Four **age bands**, each with its own UX shell (§6.3). |
-| 4 | **Content is hard-coded**: course catalogue, prices and testimonials sit in HTML/JS. | Every change needs a deploy, and the catalogue can't be localised or A/B tested. | Headless CMS plus Catalogue service (§9.6). |
+| 4 | **Content is hard-coded**: course catalogue, prices and testimonials sit in HTML/JS. | Every change needs a deploy, and the catalogue can't be localised or A/B tested. | Authoring studio and catalogue stored in MariaDB (§9.6). |
 | 5 | **Stats are static** (5,000 students, 12 countries, 97% success rate). | Hard to back up the claims, which is a consumer-protection risk (FCCPC in Nigeria, ASA in the UK). | Stats come from the analytics service, or are removed. |
-| 6 | **Bootstrap 4 and 5 are mixed** (`nav.php` uses `data-toggle`, the index uses `data-bs-toggle`), and `nav.php` is a full `<html>` document meant to be included. | Broken markup, double CSS, inconsistent UI. | A single design system (`packages/ui`, §6.4). |
+| 6 | **Bootstrap 4 and 5 are mixed** (`nav.php` uses `data-toggle`, the index uses `data-bs-toggle`), and `nav.php` is a full `<html>` document meant to be included. | Broken markup, double CSS, inconsistent UI. | A single design system (§6.4). |
 | 7 | **Links to sibling apps** (`../version2`, `Jetbrain`, `Bipnov`) are relative paths outside the repo. | Fragile, and they break on any new host. | Configured URLs and a single sign-on domain. |
-| 8 | **About 200 KB of inline CSS/JS**, CDN images from Unsplash, no build step. | Slow on 3G and on low-end Android phones. | Next.js with image optimisation, a performance budget and a Lite mode (§13). |
+| 8 | **About 200 KB of inline CSS/JS**, CDN images from Unsplash, no build step. | Slow on 3G and on low-end Android phones. | Server-rendered PHP pages with external CSS/JS, optimised images, a performance budget and a Lite mode (§6.5, §13). |
 | 9 | Raw `window.location` redirects carry the plan and course in the query string. | No server-side validation of what was selected. | Checkout sessions are created server-side (§9.4). |
 
 ### 1.3 Migration stance
 
-Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, so it keeps the current copy and sections. Then put the new web app at `app.iqskool.*` behind the same domain. Retire the PHP pages one route at a time. There's no PHP backend worth keeping, so nothing needs migrating in place apart from content and any existing user list (imported as CSV).
+Keep PHP and rebuild properly. The current pages are refactored into the new structure (`public/`, `templates/`, `includes/`) one route at a time: first the landing page (keeping its copy and sections, moving inline CSS/JS to files), then the new pages in the order of [a0_dev.md](./a0_dev.md). There's no backend worth keeping, so nothing needs migrating in place apart from content and any existing user list (imported as CSV).
 
 ---
 
@@ -85,7 +87,7 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 
 | Actor | Description | Primary surfaces |
 |---|---|---|
-| **Learner** (5–18) | Has a profile under a guardian or school. The UX changes by age band. | Student web app, mobile app |
+| **Learner** (5–18) | Has a profile under a guardian or school. The UX changes by age band. | Web app and installable PWA (Android TWA) |
 | **Guardian / parent** | Account owner (B2C). Manages several children, pays, gives consent, sees reports. | Parent app/web, WhatsApp/SMS reports |
 | **Teacher / educator** | Runs classes, assigns roadmaps and labs, reviews submissions. Uses EdNet for appraisal, CPD, certification, resources and productivity tools. | EdNet + educator portal |
 | **School leader / appraiser** | Runs staff appraisal cycles, lesson observations and staff CPD in EdNet. | EdNet (school) |
@@ -113,15 +115,15 @@ Use a **strangler pattern**. Rebuild the marketing site in Next.js (SSG) first, 
 
 ## 3. Architectural principles
 
-1. **Modular monolith first, services where the physics require it.** One deployable core API with strictly bounded modules. Separate services only for workloads with a different runtime profile: real-time games, code execution, self-hosted AI platform (GPU inference), analytics ingestion.
+1. **Modular monolith first, services where the physics require it.** One PHP application with strictly bounded feature modules. Separate long-running processes only for workloads with a different runtime profile: real-time games (PHP WebSocket server), queue workers, code execution, and the self-hosted AI platform (GPU inference).
 2. **Child safety by design.** Every feature has default-deny social features, verifiable parental consent and minimal data. A child is never addressable by an adult stranger.
 3. **Africa-first performance.** Built for 3G, intermittent connectivity, 2–3 GB RAM Android devices, high data costs and shared family devices. Offline is a feature, not an error state.
 4. **One learner, many modules.** Shared identity, profile, skill graph, XP/rewards and progress events. Modules plug into the platform; they don't own the learner.
 5. **Content-driven.** Curricula, catalogue, prices, levels and translations are data, changed without a deploy.
-6. **Event-driven integration.** Modules talk through domain events (outbox → bus). There are no cross-module database joins.
+6. **Event-driven integration.** Modules talk through function calls and domain events (outbox table → PHP worker). A module never writes another module's tables.
 7. **Server-authoritative competition.** Anything ranked or rewarded (Olympiad, rated chess, Scrabble, leaderboards) is validated on the server.
 8. **Payments-provider agnostic.** Entitlements are decoupled from Paystack, Flutterwave and Stripe.
-9. **Type-safe end to end.** TypeScript across web, mobile and API, with contracts generated from OpenAPI/JSON Schema.
+9. **Simple, boring technology.** PHP 8.3 + MariaDB, server-rendered pages, no framework; strict types (`declare(strict_types=1)`), PHPStan at a high level, and one hand-written OpenAPI contract for the JSON API.
 10. **Observability and cost awareness.** Every request is traced, and every AI token and GPU-second is metered per tenant.
 11. **Self-hosted AI only.** All models run on IQSkool-controlled infrastructure. No learner data is sent to any third-party AI API.
 
@@ -158,111 +160,110 @@ flowchart LR
 
 ## 5. Container architecture (C4 level 2)
 
+**Technology decision (ADR-001):** **PHP 8.3 + MariaDB, server-rendered pages, no framework.** The application is plain PHP: one file per URL, POST-only handlers, shared templates and one `includes/<subject>_functions.php` file per feature. Composer is used only for small, vetted libraries (for example PHPMailer, a JWT/crypto helper, a WebSocket server library), never for a full framework such as Laravel or Symfony.
+
 ```mermaid
 flowchart TB
   subgraph Clients
-    WEB[Next.js Web App<br/>Marketing SSG + Student/Parent/Educator PWA]
-    MOB[React Native / Expo App<br/>Android-first, offline]
-    ADM[Admin + Authoring Studio<br/>Next.js]
+    WEB[Browser / installable PWA<br/>server-rendered PHP pages + small vanilla JS modules]
+    TWA[Android app<br/>PWA wrapped as a Trusted Web Activity]
+    ADM[Admin + Authoring Studio<br/>server-rendered PHP, staff only]
   end
 
-  EDGE[Cloudflare: CDN, WAF, DDoS, Bot mgmt, Edge cache]
+  EDGE[Cloudflare: CDN, WAF, DDoS, bot management, edge cache]
 
-  subgraph Core["Core Platform (Kubernetes / ECS)"]
-    BFF[API Gateway / BFF<br/>REST + OpenAPI, auth, rate-limit]
-    CORE[Core API - NestJS Modular Monolith<br/>Identity, Tenancy, Profiles, Catalog, Billing,<br/>StudyMate, TechKids, ExamPrep, Olympiad, Gamification,<br/>Progress, Notifications, Safeguarding]
-    RT[Realtime Game Server<br/>Colyseus/Socket.IO - Chess, Scrabble, live contests]
-    RUN[Code Runner Service<br/>gVisor/Firecracker sandboxes]
-    AIG[Self-hosted AI Platform<br/>AI gateway + vLLM GPU pool<br/>LLMs, embeddings, safety, speech, OCR]
-    WRK[Workers - BullMQ<br/>grading, reports, media, emails]
-    ING[Event Ingestion<br/>learning events → analytics]
+  subgraph App["Application servers (Nginx + PHP-FPM 8.3)"]
+    PAGES[public/*.php pages<br/>server-rendered, per role and module]
+    HND[public/handlers/*.php<br/>POST-only, CSRF, redirect]
+    API[public/api/v1/*<br/>JSON API for in-page JS, PWA sync, partners]
+    WH[public/webhooks/*<br/>Paystack, Flutterwave, Stripe, WhatsApp]
+    INC[includes/*_functions.php<br/>all business logic and SQL]
+  end
+
+  subgraph Svc["Long-running PHP services"]
+    RT[Realtime server<br/>PHP WebSocket server - Workerman<br/>chess, word game, duels, live contests]
+    WRK[Queue workers + cron<br/>PHP CLI under Supervisor<br/>emails, grading, reports, outbox relay]
+    RUN[Code runner<br/>PHP worker driving isolate sandboxes in gVisor containers]
+  end
+
+  subgraph AIP["Self-hosted AI platform (isolated GPU subnet)"]
+    AIG[AI gateway - PHP<br/>prompts, guardrails, metering]
+    VLLM[vLLM + model servers on own GPUs<br/>open-weight models only]
   end
 
   subgraph Data
-    PG[(PostgreSQL 16<br/>per-module schemas + RLS)]
-    RD[(Redis 7<br/>cache, sessions, leaderboards, queues)]
-    BUS[(NATS JetStream<br/>domain events)]
-    CH[(ClickHouse<br/>learning analytics)]
-    S3[(Object Storage S3/R2<br/>media, submissions, offline packs)]
-    SRCH[(Meilisearch<br/>catalog/content search)]
-    VEC[(PostgreSQL + pgvector<br/>curriculum RAG)]
-    REG[(Model registry<br/>open-weight model weights)]
+    MDB[(MariaDB 11.8 LTS primary + replicas<br/>module table prefixes, JSON, VECTOR)]
+    RD[(Redis 7<br/>sessions, cache, queues, leaderboards, rate limits)]
+    S3[(Object storage S3/R2<br/>media, submissions, offline packs, backups)]
   end
 
-  WEB & MOB & ADM --> EDGE --> BFF
+  WEB & TWA & ADM --> EDGE --> PAGES & HND & API
   EDGE -.WebSocket.-> RT
-  BFF --> CORE
-  CORE --> PG & RD & BUS & S3 & SRCH
-  CORE --> AIG --> VEC
-  CORE --> RUN
-  RT --> RD
-  RT --> BUS
-  BUS --> WRK & ING
-  ING --> CH
-  AIG --> REG
-  WRK --> PG & S3
+  PAGES & HND & API & WH --> INC
+  INC --> MDB & RD & S3
+  INC --> AIG --> VLLM
+  INC --> RUN
+  RT --> RD & MDB
+  WRK --> MDB & RD & S3
 ```
 
-| Container | Tech | Why separate |
+| Container | Technology | Why |
 |---|---|---|
-| Web app | Next.js 15 (App Router), React 19, TypeScript, Tailwind + design system, PWA (Workbox) | SSR/SSG for SEO and speed, one codebase for all role shells |
-| Mobile app | React Native + Expo, SQLite (offline), shared `packages/*` | Most target users are on Android; offline packs; push |
-| Admin / authoring studio | Next.js + block-based editors | Different users, security posture and release cadence |
-| Core API | **NestJS** (Node 22) modular monolith, Prisma/Drizzle, Zod | One deployable; bounded modules can be extracted later |
-| Realtime game server | **Colyseus** (Node) rooms, with state in Redis | Stateful long-lived sockets that scale separately |
-| Code runner | Go supervisor plus **gVisor/Firecracker** micro-VMs | Untrusted code must be isolated from the core |
-| Self-hosted AI platform | AI gateway (Node/TS) + **vLLM** and model servers on a Kubernetes GPU pool; open-weight models only | GPU workloads, strict isolation (no internet egress), central guardrails and metering |
-| Workers | BullMQ on Redis | Async grading, reports, media transcoding, notifications |
-| Analytics ingestion | Vector/HTTP collector → ClickHouse | High-volume append-only writes, away from OLTP |
+| Web app (all roles) | PHP 8.3 server-rendered pages, `templates/` + `partials/`, design-system CSS, small vanilla JS modules (ES modules, no inline JS, strict CSP), installable **PWA** with a service worker | Fast first paint on 3G and low-end phones; simple to build and host; works without heavy client frameworks |
+| Android app | The PWA packaged as a **Trusted Web Activity** (Play Store listing), later a Capacitor wrapper if native features are needed | One codebase; offline packs via the service worker |
+| Admin / authoring studio | Same PHP app under `/admin/*`, staff roles only, 2FA, IP allow-list | One deployable, separate access rules |
+| Application logic | Plain PHP: `includes/<subject>_functions.php`, PDO with `?` placeholders, one transaction helper | No framework lock-in; junior-readable |
+| Realtime server | PHP **Workerman** WebSocket server (long-running process), room state in Redis | Server-authoritative games and live contests |
+| Workers and cron | PHP CLI scripts under **Supervisor**; Redis-backed job queue; cron for schedules | Async grading, reports, notifications, outbox relay |
+| Code runner | PHP worker driving the **isolate** sandbox (as used for programming contests) inside gVisor containers, no network | Untrusted learner code is isolated from the app |
+| Self-hosted AI platform | PHP AI gateway + **vLLM** model servers (Python runtime) on IQSkool GPUs; open-weight models only | GPU workloads and strict isolation (no internet egress) |
+| Database | **MariaDB 11.8 LTS** (JSON columns, partitioning, FULLTEXT, native `VECTOR` type for AI retrieval) | One database engine for OLTP, search and RAG at launch |
+| Cache / queues | Redis 7 | Sessions, entitlement cache, queues, leaderboards, rate limits |
 
 ---
 
 ## 6. Frontend architecture
 
-### 6.1 Applications and shells
+### 6.1 Pages, shells and URL map
+
+All pages are server-rendered PHP files in `public/`, one file per URL. Each role has its own **dashboard shell** (sidebar, top bar, breadcrumbs) from `templates/dashboard-*.php`; menus are data (one array per role), not repeated markup.
 
 ```
-apps/
-  web/        → iqskool.com (marketing, SSG) + app.iqskool.com (authenticated PWA)
-  mobile/     → Android/iOS (Expo) – Learner + Parent modes
-  admin/      → admin.iqskool.com – Back-office, Authoring Studio, Game Master console
+public/
+  index.php, studymate.php, techkids.php, examprep.php, olympiad.php, mindgames.php, ednet.php   # marketing
+  pricing.php, parents.php, schools.php, teachers.php, about.php, contact.php, help/, blog/, legal/
+  register.php, login.php, parent-consent.php, child-login.php                                   # auth
+  learn/            # learner shell, age-banded: home, studymate/, techkids/, examprep/, olympiad/
+  play/             # MindGames: chess, words, qcode, qmaths, qlang, leagues
+  parent/           # children, reports, billing, consent, screen-time
+  teach/            # EdNet: planner, classes, gradebook, ai/, cpd/, certificates/, resources/, connect/, appraisal/
+  school/           # roster, seats, invoices, appraisal cycles, data exports
+  tutor/, judge/    # Ed-Connect tutors; Olympiad judges
+  admin/            # back-office, authoring studio, game master console, safeguarding
+  handlers/         # POST-only form handlers
+  api/v1/           # JSON endpoints
+  webhooks/         # payment and messaging webhooks
+  assets/           # css/, js/ (ES modules), img/, fonts/
 ```
 
-Inside `apps/web`, route groups give each role its own **shell** while sharing components:
+The full page inventory and build order are in [a0_dev.md](./a0_dev.md).
 
-```
-app/
-  (marketing)/            # SSG: home, StudyMate, TechKids, pricing, schools, blog
-  (auth)/                 # sign-up, login, child-PIN login, consent
-  (learner)/[band]/       # age-banded learner experience
-     home, studymate/, techkids/, examprep/, olympiad/, mindgames/
-  (parent)/               # children, reports, billing, consent, screen-time
-  (educator)/             # classes, assignments, gradebook, cohort analytics
-  (ednet)/                # EdNet: appraisal/, courses/, certificates/, resources/, connect/, workspace/
-  (school-admin)/         # roster, seats, invoices, SSO, data exports
-  (tutor)/                # EdNet Ed-Connect: schedule, sessions, reviews, payouts
-```
-
-### 6.2 Frontend tech stack
+### 6.2 Frontend technology
 
 | Concern | Choice |
 |---|---|
-| Framework | Next.js 15 App Router, React Server Components for data-heavy pages |
-| Language | TypeScript (strict) |
-| Styling | Tailwind CSS + `packages/ui` design tokens (replacing the Bootstrap 4/5 mix) |
-| Components | Radix UI primitives (accessible), custom kid-friendly skins per band |
-| State | TanStack Query (server state), Zustand (local UI/game state) |
-| Forms / validation | React Hook Form + Zod (schemas shared with the API) |
-| API client | Generated from OpenAPI (`packages/api-client`) |
-| Realtime | Colyseus client / Socket.IO client |
-| i18n | `next-intl` (web), `i18next` (mobile); ICU messages |
-| Offline | Workbox service worker + IndexedDB (web); expo-sqlite + background sync (mobile) |
-| Rich content | MDX lesson renderer, KaTeX (math), Mermaid/diagram blocks, H5P-style interactives |
-| Code editors | Blockly (blocks), CodeMirror 6 (text), Pyodide (in-browser Python), Scratch-GUI embed |
-| Games | chess.js + custom board (SVG), Stockfish WASM (analysis only), PixiJS for Quest worlds |
+| Rendering | Server-rendered PHP templates; progressive enhancement with small ES modules |
+| Styling | One design-system stylesheet (`public/assets/css/`) with CSS custom properties as tokens; replaces the Bootstrap 4/5 mix |
+| Security | Strict Content-Security-Policy: no inline scripts or styles; output escaped with one `e()` helper; CSRF token on every form |
+| Interactivity | Vanilla JS modules for autosave, timers, drag-and-drop (Kanban), charts; `fetch` to `/api/v1/*` with the session cookie and CSRF header |
+| Offline | Service worker (cached shell + downloaded content packs) + IndexedDB queue for answers; sync to `/api/v1/sync/batches` |
+| i18n | PHP translation files per language (`lang/<locale>/*.php`), ICU-style plurals; no text in code |
+| Rich content | Lesson HTML from the authoring studio, KaTeX for maths, captions on all video |
+| Code editors | Blockly (blocks), CodeMirror 6 (text), Pyodide (in-browser Python), Scratch-GUI embed (TechKids) |
+| Games | SVG chess board with a JS rules helper for move preview (server is authoritative), Stockfish WASM for post-game analysis only, canvas/PixiJS for Quest worlds |
 | Media | Adaptive HLS player with a data-saver bitrate cap |
-| Testing | Vitest, Testing Library, Playwright (E2E), Storybook + Chromatic (visual) |
-| Analytics | Own event SDK → ingestion (privacy-safe, no third-party ad trackers for children) |
+| Testing | PHPUnit feature tests (real HTTP) for every page; Playwright for money and game journeys; axe accessibility checks |
+| Analytics | First-party event endpoint; no third-party trackers on learner pages |
 
 ### 6.3 Age-banded UX (5–18)
 
@@ -275,94 +276,92 @@ The same features are presented four different ways. The band is derived from da
 | **Teen Innovators** | 12–14 | JSS 1–3 | More autonomy, streaks and leagues, text coding, projects, moderated forums (opt-in) |
 | **Senior Achievers** | 15–18 | SSS 1–3 | Exam focus, portfolio, certifications, mentors (EdNet), analytics on own performance, career pathways |
 
-Implementation: a `BandProvider` sets the design tokens (type scale, spacing, colour intensity, motion), the copy register (i18n namespaces `band.little.*` and so on) and the **feature flags**, for example `chat.freeText=false` for bands 1–2.
+Implementation: the learner shell reads the band from the session and adds a `band-<name>` class to `<body>` (design tokens per band), picks the copy register from the translation files (`band.little.*` and so on), and checks **feature switches** such as `chat.free_text` (off for bands 1–2) in `includes/features_functions.php`.
 
-### 6.4 Design system (`packages/ui`)
+### 6.4 Design system
 
-- **Tokens**: colour, type, spacing, radius, motion and elevation, with light/dark and **high-contrast** variants. The brand pink `#DB2E9A` from the current site is kept as the primary colour.
-- **Accessibility**: WCAG 2.2 AA, dyslexia-friendly font option, reduced motion, screen-reader labels, captions on all video, keyboard-complete games.
-- **Cultural relevance**: African names, settings, currency (₦, GH₵, KSh) and contexts in examples, illustrations and word problems.
-- Storybook is the source of truth; each component has band variants.
+- **Tokens** as CSS custom properties: colour, type, spacing, radius, motion and elevation, with light/dark and **high-contrast** variants. The brand pink `#DB2E9A` from the current site stays the primary colour until the new IQSkool identity is approved (decision D-12).
+- **Components** as PHP partials (`templates/partials/`) plus CSS: buttons, cards, progress rings, badges, tabs, steppers, tables, forms, modals, toasts, empty states. A staff-only gallery page (`/admin/ui`) shows every component and band variant.
+- **Accessibility:** WCAG 2.2 AA, dyslexia-friendly font option, reduced motion, screen-reader labels, captions on all video, keyboard-complete games.
+- **Cultural relevance:** African names, settings, currency (₦, GH₵, KSh) and contexts in examples, illustrations and word problems.
 
 ### 6.5 Performance budgets
 
-| Metric | Budget (Moto E-class device, slow 3G) |
+| Metric | Budget (low-end Android, slow 3G) |
 |---|---|
-| Marketing page JS | ≤ 90 KB gzipped |
-| Learner app initial JS | ≤ 170 KB gzipped (route-split; games lazy-loaded) |
+| Server time (p95) for core pages | < 300 ms |
+| Page JS on marketing pages | ≤ 30 KB gzipped |
+| Page JS on learner pages | ≤ 80 KB gzipped (games and editors load only on their own pages) |
 | LCP | < 2.5 s on 4G, < 4 s on 3G |
 | Lite mode page weight | < 300 KB including images |
-| Android APK | < 30 MB base; content packs downloaded on demand |
 
-These are enforced in CI (Lighthouse CI + bundle-size checks).
+Enforced in CI with Lighthouse CI and a page-weight check.
 
 ---
 
 ## 7. Backend architecture
 
-### 7.1 Modular monolith: bounded contexts
+### 7.1 Modular monolith in plain PHP
+
+One PHP application, organised by feature. All SQL lives in `includes/`; pages and handlers only call functions.
 
 ```
-services/core-api/src/modules/
-  identity/        # accounts, credentials, sessions, OTP, child PIN, SSO
-  tenancy/         # organizations (household | school | club | tutor-org), memberships, seats
-  profiles/        # learner profile, curriculum profile, age band, preferences
-  consent/         # verifiable parental consent, data-sharing choices
-  catalog/         # products, courses, tiers, price book, regions
-  billing/         # subscriptions, invoices, payments (provider adapters), entitlements
-  curriculum/      # skill graph, frameworks, mappings, content refs
-  content/         # lessons, items, levels (read model synced from CMS)
-  studymate/       # roadmaps, mastery, practice sessions, labs
-  techkids/        # courses, eLabs, projects (kanban), portfolio, certifications
-  examprep/        # item bank, mocks, CBT sessions, predicted scores
-  olympiad/        # contests, challenges, ratings, teams, certificates
-  mindgames/       # game catalogue, ratings, puzzles, tournaments (metadata; live play in RT server)
-  gamification/    # XP, coins, streaks, badges, leagues, rewards
-  progress/        # learning records (xAPI-style), dashboards, reports
-  classroom/       # classes, assignments, submissions, gradebook
-  ednet/           # EdNet core module, with sub-modules:
-    appraisal/     #   frameworks, cycles, observations, evidence, reviews, development plans
-    cpd/           #   short courses, cohorts, enrolments, CPD hours
-    credentials/   #   certification exams, verifiable credentials, transcripts
-    resources/     #   resource library, collections, contributions, marketplace
-    connect/       #   profiles, communities, mentoring, events, jobs, tutor marketplace
-    workspace/     #   lesson plans, planner, marking assistance, report comments, growth dashboard
-  notifications/   # templates, channels (email, SMS, WhatsApp, push), preferences
-  safeguarding/    # moderation queue, reports, blocks, incident workflow
-  audit/           # immutable audit log
+includes/
+  bootstrap.php               # config, error handling, session, autoload of includes, CSP headers
+  db_functions.php            # PDO connection, transactions, tenant-scoped query helpers
+  auth_functions.php          # accounts, passwords (Argon2id), sessions, OTP, child PIN, 2FA
+  authz_functions.php         # roles + relationship checks (guardian-of, teacher-of-class), entitlements, consent
+  org_functions.php           # organizations, memberships, join codes, seats
+  profile_functions.php       # learner profile, curriculum profile, age band
+  consent_functions.php       # verifiable parental consent
+  catalog_functions.php       # products, price book, regions
+  billing_functions.php       # checkout, subscriptions, invoices, ledger, provider adapters, entitlements
+  curriculum_functions.php    # skill graph, frameworks
+  content_functions.php       # lessons, items, levels, content packs
+  studymate_functions.php     # roadmaps, mastery (BKT), practice, SRS
+  techkids_functions.php      # courses, labs, projects, portfolio
+  examprep_functions.php      # item bank, CBT sessions, mocks, predictions
+  olympiad_functions.php      # contests, registrations, submissions, results, integrity
+  mindgames_functions.php     # ratings, games, puzzles, tournaments, quests
+  ednet_*_functions.php       # appraisal, cpd, credentials, resources, connect, workspace
+  gamification_functions.php  # XP and coin ledgers, streaks, badges, leagues
+  classroom_functions.php     # classes, assignments, gradebook
+  notify_functions.php        # in-app, email, SMS, WhatsApp, push
+  safeguarding_functions.php  # reports, moderation queue, cases
+  ai_functions.php            # calls to the internal self-hosted AI gateway only
+  events_functions.php        # outbox write + listener registry
+  audit_functions.php         # append-only audit log
 ```
 
-**Module rules (enforced with dependency-cruiser in CI):**
-- A module exposes only a `*.facade.ts` (in-process API) and **domain events**.
-- Each module owns its **own Postgres schema**. Cross-schema foreign keys and joins are not allowed.
-- Reads that need data from several modules use **read models** built from events, or facade calls.
-- This makes any module (likely first: `mindgames`, `examprep` CBT, `progress`) extractable into a service without a rewrite.
+**Module rules (checked in CI by a small PHP script):**
+- Each feature owns its **table prefix** (`sm_`, `tk_`, `ep_`, `ol_`, `mg_`, `en_` …; see DATABASE.md §3). Functions in one feature never write another feature's tables; they call that feature's functions or react to its events.
+- Pages and handlers contain no SQL. Every query uses `?` placeholders.
+- Every page escapes output; every form has CSRF; handlers are POST-only and redirect (post/redirect/get).
 
-### 7.2 Layering inside a module (hexagonal)
+### 7.2 Request lifecycle
 
 ```
-module/
-  api/            # controllers (REST), DTOs (Zod → OpenAPI), guards
-  application/    # use-cases / commands / queries
-  domain/         # entities, value objects, domain services, events
-  infrastructure/ # repositories (Prisma/Drizzle), provider adapters, outbox
+Nginx → PHP-FPM → public/<page>.php
+  → require includes/bootstrap.php   (config, session, CSP, request ID, rate limit)
+  → require_role(...) / can(...)     (authz_functions.php: role, relationship, entitlement, consent)
+  → feature functions (includes/*)   (validation, transaction, SQL, outbox event)
+  → templates/<layout>.php + partials (escaped output)
 ```
 
 ### 7.3 SaaS API architecture
 
-The full API design is in **[API.md](./API.md)**: API surfaces, request pipeline, authentication and tokens, the authorization model, conventions, error catalogue, rate limits per plan, the complete endpoint catalogue per module, the realtime protocol, the internal self-hosted AI API, webhooks, event contracts and API lifecycle.
+The full API design is in **[API.md](./API.md)**.
 
 | Surface | Base path | Consumers | Auth |
 |---|---|---|---|
-| App API | `api.iqskool.com/v1` | Web PWA, mobile | Short-lived JWT + rotating refresh token |
-| Admin API | `api.iqskool.com/admin/v1` | Staff tools | Staff SSO + MFA |
-| Partner API (phase 3) | `api.iqskool.com/partner/v1` | Schools, LMS, SIS | OAuth2 client credentials; OneRoster, LTI 1.3 |
+| Web pages and in-page JSON | `iqskool.com/*`, `iqskool.com/api/v1/*` | Browser / PWA | Secure session cookie + CSRF header |
+| App and partner API | `api.iqskool.com/v1` | Android wrapper, partner systems | Opaque bearer tokens (hashed, prefixed, scoped, expiring) |
+| Admin | `iqskool.com/admin/*` | Staff | Session + 2FA + IP allow-list |
 | Realtime | `rt.iqskool.com/ws` | Games, live contests | Single-use room ticket |
-| SSE | `api.iqskool.com/v1/stream` | Notifications, AI streaming | JWT |
 | Webhooks in / out | `/webhooks/{provider}` / partner URLs | Payment providers / partners | Provider signatures / HMAC |
-| Internal AI API | `ai-gateway` (VPC only) | core-api, workers | mTLS |
+| Internal AI API | AI gateway (private network only) | App, workers | mTLS + service token |
 
-Key rules: REST + OpenAPI 3.1 generated from Zod, `/v1` path versioning, cursor pagination, `Idempotency-Key` on payment and submission POSTs, RFC 9457 problem+json errors, and four authorization checks per request (role, relationship, entitlement, consent).
+Key rules: REST + JSON, hand-written **OpenAPI 3.1** file validated in CI, `/v1` path versioning, cursor pagination, `Idempotency-Key` on payment and submission POSTs, RFC 9457 problem+json errors, and four authorization checks per request (role, relationship, entitlement, consent).
 
 ### 7.4 Domain events (examples)
 
@@ -383,7 +382,7 @@ Key rules: REST + OpenAPI 3.1 generated from Zod, `/v1` path versioning, cursor 
 | `ednet.resource.assigned` | ednet/resources | classroom, studymate, techkids, examprep |
 | `ednet.session.completed` | ednet/connect | billing (payout), progress, notifications |
 
-Delivery uses a **transactional outbox** (written in the same DB transaction), relayed to NATS JetStream. Consumers are idempotent (keyed by event id), with at-least-once delivery.
+Delivery uses a **transactional outbox**: the event row is written to `sys_outbox` in the same MariaDB transaction as the change. A PHP worker reads unpublished rows and calls the registered listener functions (in-process) or queues jobs. Listeners are idempotent (`sys_inbox_dedup`), with at-least-once delivery. No separate message broker is needed at launch.
 
 ### 7.5 Multi-tenancy model
 
@@ -409,8 +408,8 @@ erDiagram
 
 - **Tenant = Organization.** A family is a `household` tenant; a school is a `school` tenant.
 - A learner can belong to a household **and** a school at the same time. Each link is a *relationship* (`guardian_of`, `enrolled_in_class`) with its own data-sharing scope, which the guardian consents to.
-- **Authorization:** RBAC for coarse roles plus **relationship-based checks (ReBAC)**, for example "teacher may view learner X only if X ∈ class taught by teacher". Implemented with a policy engine (**OpenFGA** or Cerbos), so policies are tested and auditable.
-- **Isolation:** every tenant-scoped table has `org_id`, with Postgres **Row-Level Security** policies as a second line of defence behind application checks.
+- **Authorization:** roles for coarse access plus **relationship checks** in `authz_functions.php` (for example "a teacher may view learner X only if X is in a class the teacher teaches"). Every check has unit tests, including denied cases.
+- **Isolation:** MariaDB has no row-level security, so every tenant-scoped table has `org_id` and is read only through the tenant-scoped helpers in `db_functions.php` (`tenant_select()`, `tenant_update()`), which always add `org_id IN (…)` from the verified session. CI tests prove no cross-organisation leakage, and a code check fails the build if a query on a tenant table bypasses the helpers.
 - **Multi-Student Hub** (roadmap item): a school or tutor generates **class join codes**. The guardian approves the link, and the learner then appears in the educator portal.
 
 ---
@@ -443,7 +442,7 @@ erDiagram
 
 **Adaptive engine**
 - Phase 1: **Bayesian Knowledge Tracing** per skill plus an Elo-style item difficulty, with a rule-based next-best-item.
-- Phase 2: a learned model (DKT / transformer) trained on ClickHouse data, with **offline evaluation** before rollout and A/B rollout behind feature flags.
+- Phase 2: a learned model (DKT / transformer) trained on the learning-events data, with **offline evaluation** before rollout and A/B rollout behind feature flags.
 - **Offline:** the roadmap's next 7 days of lessons and items download as an encrypted **content pack**. Responses queue locally and sync later (append-only, so there are no conflicts).
 
 ### 8.2 TechKids — hands-on technical skills
@@ -522,13 +521,13 @@ One **games platform** with five titles. Shared services: matchmaking, ratings, 
 
 ```mermaid
 flowchart LR
-  C[Client game UI] -- WebSocket --> R[Realtime Game Server<br/>Colyseus rooms]
-  R --> E[Game engine packages<br/>chess / wordtile / quest]
+  C[Client game UI] -- WebSocket --> R[Realtime server<br/>PHP Workerman rooms]
+  R --> E[Game rules in PHP<br/>includes/games/chess, wordtile, quest]
   R --> RS[(Redis room state)]
-  R -- game.finished --> BUS[(NATS)]
-  BUS --> MG[mindgames module<br/>ratings, history, tournaments]
-  BUS --> GAM[gamification]
-  BUS --> AC[anti-cheat worker]
+  R -- game.finished --> OB[(sys_outbox in MariaDB)]
+  OB --> MG[mindgames functions<br/>ratings, history, tournaments]
+  OB --> GAM[gamification]
+  OB --> AC[anti-cheat worker]
   MM[Matchmaking<br/>rating + band + region + latency] --> R
 ```
 
@@ -551,7 +550,7 @@ flowchart LR
 #### 8.5.3 Q-Code Quest
 - A story-driven coding adventure. Learners guide a character through African-themed worlds (for example "Lagos Lagoon", "Sahel Skies", "Kilimanjaro Climb") by writing programs.
 - **Progression:** sequencing → loops → conditionals → functions → variables → events → debugging, then **Blockly → Python/JavaScript** side-by-side, then text only.
-- A deterministic level interpreter (`packages/game-engines/qcode`) runs client-side. The server **replays the submitted program** to validate stars and awards.
+- A deterministic level interpreter runs client-side (JS module), with the same rules implemented in PHP (`includes/games/qcode_functions.php`). The server **replays the submitted program** to validate stars and awards.
 - Level editor in the Authoring Studio; teachers can assign worlds. It feeds TechKids skills.
 
 #### 8.5.4 Q-Maths Quest
@@ -626,7 +625,7 @@ flowchart LR
 **Technical notes**
 - Reuses the content platform (§9.6) for courses and resources, the Code Runner and item bank for certification exams, the realtime/video stack for sessions and webinars, and billing for educator plans, course fees and marketplace payouts.
 - Credentials are signed with an IQSkool issuer key (KMS); revocation list published for verifiers.
-- Observation forms work offline in the mobile app (educator mode) and sync later.
+- Observation forms work offline in the PWA (educator mode) and sync later.
 
 ---
 
@@ -641,7 +640,7 @@ flowchart LR
 | Learner under 13 | **No email needed.** Picks their profile on a guardian's device, then a **4–6 digit PIN or picture password**. Classroom: a **class code + picture password** |
 | Staff | SSO (OIDC) + hardware-key MFA |
 
-- Tokens: short-lived access JWT (10 min) plus rotating refresh tokens in httpOnly, secure, SameSite cookies (web) or secure storage (mobile). Sessions are revocable from the parent dashboard.
+- Sessions: server-side PHP sessions stored in Redis, secure httpOnly SameSite cookies, session ID rotated on sign-in and privilege change, idle and absolute timeouts; sessions are revocable from the parent dashboard. The Android wrapper uses the same web session; partner and app API clients use opaque, hashed, scoped bearer tokens (API.md §3).
 - **Shared-device mode:** quick profile switching for families sharing one phone, with a guardian PIN to exit to parent mode.
 - Built as the `identity` module, implementing OAuth 2.1/OIDC so that school SSO and partner apps work later.
 
@@ -658,24 +657,34 @@ One **Learner Profile** across all modules: display name, DOB/band, curriculum p
 
 ### 9.4 Billing, pricing and entitlements
 
-**Fixing the current price model:** separate **plans** (subscriptions to the platform) from **course add-ons** (premium TechKids tracks), with a regional **price book**:
+**Price book (NGN).** Plans are subscriptions to the platform; TechKids course tiers are **included** in the matching plan tier (Pro tracks in Pro, Elite tracks in Elite, Genius tracks in Genius). Prices are stored in the database, never hard-coded.
 
-| Product | NG (NGN) | GH (GHS) | KE (KES) | UK (GBP) | US (USD) |
-|---|---|---|---|---|---|
-| Free plan | 0 | 0 | 0 | 0 | 0 |
-| Pro plan / month | ₦4,500 | set by pricing team | … | … | … |
-| Elite plan / month | ₦9,500 | … | … | … | … |
-| Genius plan / month | ₦18,000 | … | … | … | … |
-| TechKids add-on track | tier price per region | … | … | … | … |
+**Individual learner plans** (per learner, per month)
 
-- Tenure discounts (from current code): 3 months base, **6 months −10%**, **12 months −20%**.
-- **Family plan** (2–5 children, with a per-child discount) and **school seat licences** (annual, invoiced, POs, bank transfer).
+| Plan | Monthly | 6 months (−10%) | 12 months (−20%) |
+|---|---|---|---|
+| Free | ₦0 | — | — |
+| Pro | ₦4,500 | ₦24,300 | ₦43,200 |
+| Elite | ₦6,500 | ₦35,100 | ₦62,400 |
+| Genius | ₦9,000 | ₦48,600 | ₦86,400 |
+
+**Bulk plans**
+
+| Plan | Who | Price |
+|---|---|---|
+| Family | Household with **2 children** | ₦7,500 per month |
+| Family Plus | Household with **3–5 children** | ₦12,500 per month |
+| Teacher Pro | Individual educator (EdNet) | ₦5,000 per month |
+| School | School licence: all learner modules + EdNet for the school's teachers | ₦3,500 **per learner per year** (invoiced, billable per term) |
+
+- Tenure discounts (from the current site): **6 months −10%**, **12 months −20%** on monthly plans.
+- Prices for GHS, KES, GBP, USD and EUR are a pending client decision (CLIENT_REQUIREMENTS.md D-02); the price book holds one row per plan, region and currency.
 - **Payment providers (adapter pattern):**
   - **Paystack** (NG/GH/KE/ZA): cards, bank transfer, USSD, Apple Pay, mobile money.
   - **Flutterwave**: wider African coverage and mobile money (M-Pesa, MTN MoMo).
   - **Stripe** for diaspora (GBP, USD, EUR, CAD).
   - App stores for in-app purchases where store rules require it.
-- **Entitlements service:** `Subscription → Entitlement(feature, scope, limits, expires_at)`, cached in Redis. Every module checks `can(learner, "techkids.course:data-science")` and never asks a payment provider directly.
+- **Entitlements:** `subscription → entitlement(feature, scope, limits, expires_at)`, cached in Redis. Every page and handler checks `can($learner, 'techkids.course:data-science')` (`authz_functions.php`) and never asks a payment provider directly.
 - Dunning, grace periods, proration on upgrade, refunds, receipts with VAT (Nigeria VAT 7.5%; UK VAT; others per tax engine), and the **FX policy**: prices set per currency, never converted live at checkout.
 - **Founding-member perks** (Genius tier: 12-month price lock, first access to new modules) are modelled as entitlements with explicit expiry.
 
@@ -687,7 +696,7 @@ One **Learner Profile** across all modules: display name, DOB/band, curriculum p
 
 ### 9.6 Content platform (CMS and Authoring Studio)
 
-- **Headless CMS** (Payload CMS, self-hosted on Postgres) for marketing pages, catalogue, lessons, items, levels and translations.
+- **Authoring studio built into the PHP admin** (`/admin/content/*`) for marketing pages, catalogue, lessons, items, levels and translations, stored in MariaDB.
 - Authoring workflow: `draft → peer review → subject-expert review → localisation → published`. Every published version is immutable; learners keep the version they started on.
 - **Item authoring:** QTI-style schema, a KaTeX math editor, image/audio upload, and **AI-assisted drafting** with the self-hosted LLM in batch mode (generate distractors and variants), which always needs a human approver.
 - Media pipeline: upload → virus scan → transcode (HLS ladder including 240p/360p) → CDN; captions with auto-draft and human fix.
@@ -695,7 +704,7 @@ One **Learner Profile** across all modules: display name, DOB/band, curriculum p
 
 ### 9.7 Search
 
-Meilisearch indexes the catalogue, lessons, past-question topics and help centre. Typo-tolerant, multi-language, filtered by band and entitlement.
+MariaDB **FULLTEXT** indexes cover the catalogue, lessons, past-question topics, EdNet resources and the help centre at launch, filtered by band and entitlement. A dedicated search engine (for example Meilisearch) is added only if typo tolerance or volume requires it.
 
 ### 9.8 Classroom (schools and educators)
 
@@ -714,27 +723,25 @@ Classes, join codes, roster import (CSV, Google Classroom, OneRoster), assignmen
 
 | Store | Use |
 |---|---|
-| **PostgreSQL 16** (managed, Multi-AZ) | System of record. One schema per module, RLS for tenancy |
-| **PostgreSQL + pgvector** (separate instance) | Curriculum embeddings for the self-hosted AI (RAG), prompt registry, eval results |
-| **Redis 7** | Cache, sessions, rate limits, entitlements cache, **leaderboards (sorted sets)**, BullMQ queues, Colyseus presence |
-| **NATS JetStream** | Domain events, real-time fan-out |
-| **ClickHouse** | Learning analytics, product analytics, contest analysis; materialised views for dashboards |
-| **Object storage** (S3 / Cloudflare R2) | Media, submissions, PGNs, certificates, content packs, backups |
-| **Meilisearch** | Search |
+| **MariaDB 11.8 LTS** (primary + replicas) | System of record. One table prefix per module, `org_id` on every tenant table, JSON columns for flexible payloads, range partitioning for high-volume tables, FULLTEXT search, and the native `VECTOR` type for AI retrieval (RAG) |
+| **Redis 7** | Sessions, cache, rate limits, entitlements cache, **leaderboards (sorted sets)**, job queues, realtime room state |
+| **Object storage** (S3 / Cloudflare R2) | Media, submissions, game logs, certificates, content packs, model weights, backups |
 
-### 10.2 Schemas, tables and database design
+Analytics starts in MariaDB (partitioned `an_learning_events` + nightly summary tables on a replica). A columnar analytics store is added only when event volume makes replica reporting too slow.
 
-The full database design is in **[DATABASE.md](./DATABASE.md)**: store topology, conventions, schema map, ER diagrams, DDL for every module, row-level security, partitioning, Redis keyspace, ClickHouse model, vector store, migrations, HA and retention.
+### 10.2 Tables and database design
+
+The full database design is in **[DATABASE.md](./DATABASE.md)**: store topology, conventions, table prefixes, ER diagrams, MariaDB DDL for every module, tenant isolation, partitioning, Redis keyspace, analytics tables, vector search, migrations, HA and retention.
 
 ### 10.3 Learning record standard
 
-All learning interactions are emitted as **xAPI-style statements** (`actor, verb, object, result, context`) to the ingestion endpoint and stored in ClickHouse. This keeps analytics portable and allows LRS export for schools.
+All learning interactions are written as **xAPI-style statements** (`actor, verb, object, result, context`) to `an_learning_events`. This keeps analytics portable and allows LRS export for schools.
 
 ### 10.4 Data lifecycle
 
 - Retention: learner content is kept while the account is active; inactive child accounts are anonymised after 24 months; raw audio is never retained by default; logs 30–90 days.
 - **Right to erasure / export:** a self-serve export (JSON + PDF) and deletion flow for guardians, which cascades through events (`learner.erased`).
-- Backups: PITR (7–35 days), daily snapshots copied cross-region, restore drills quarterly.
+- Backups: binary-log point-in-time recovery (7–35 days), nightly `mariabackup` snapshots copied off-site and cross-region, restore drills quarterly.
 
 ---
 
@@ -795,16 +802,16 @@ Every deployed model has a **model card** in the registry: source, licence, revi
 
 ```mermaid
 flowchart LR
-  subgraph App["core-api / workers"]
+  subgraph App["PHP app / workers"]
     F[Feature endpoint<br/>authz, consent, quota]
   end
 
   subgraph AIP["AI Platform (isolated VPC subnet, no internet egress)"]
     G[AI Gateway<br/>prompt registry, routing, metering]
     IG[Input guard<br/>PII scrub + safety classifier]
-    RAG[Retriever<br/>embeddings + pgvector + reranker]
+    RAG[Retriever<br/>embeddings + MariaDB VECTOR + reranker]
     OG[Output guard<br/>safety, age fit, answer-leak, grounding]
-    subgraph GPU["GPU inference pool (Kubernetes, autoscaled)"]
+    subgraph GPU["GPU inference servers (own GPUs)"]
       V1[vLLM: Tutor LLM]
       V2[vLLM: Fast LLM]
       V3[vLLM: Code LLM]
@@ -815,7 +822,7 @@ flowchart LR
       VIS[OCR / vision / image gen]
     end
     REG[(Model registry<br/>MLflow + S3 weights)]
-    VEC[(pgvector)]
+    VEC[(MariaDB VECTOR index)]
   end
 
   F -- mTLS --> G --> IG --> RAG --> VEC
@@ -826,18 +833,18 @@ flowchart LR
   OG --> SAFE
   RAG --> EMB
   REG -. weights .-> GPU
-  G --> M[(ai.ai_usage<br/>metering)]
+  G --> M[(ai_usage<br/>metering)]
 ```
 
 | Component | Technology | Notes |
 |---|---|---|
-| **AI Gateway** | Node/TS service (`services/ai-platform/gateway`) | The only entry point. Prompt templates are versioned in the registry, routing chooses the model by feature and load, quotas, caching, metering, SSE streaming |
+| **AI Gateway** | PHP service (`ai-gateway/`, long-running PHP-FPM pool on the AI subnet) | The only entry point. Prompt templates are versioned in the registry, routing chooses the model by feature and load, quotas, caching, metering, SSE streaming |
 | **LLM serving** | **vLLM** (OpenAI-compatible endpoint used **internally only**) | Continuous batching, paged attention, prefix caching for system prompts, AWQ/FP8 quantisation, LoRA adapters loaded per feature |
 | **Embeddings / reranker** | Text Embeddings Inference (TEI) or vLLM embedding mode | Batch indexing of approved content; online query embedding |
 | **Speech** | faster-whisper server; Piper/VITS TTS server | Audio is processed in memory and not stored unless consented |
-| **Vector store** | PostgreSQL + pgvector (separate instance) | See DATABASE.md §10 |
+| **Vector store** | MariaDB 11.8 `VECTOR` column + vector index (dedicated AI database) | See DATABASE.md §10 |
 | **Model registry** | MLflow + S3 (`iqs-models`) | Versioned weights, model cards, eval results, approvals |
-| **Orchestration** | Kubernetes GPU node pools, Karpenter, **KEDA** autoscaling on queue depth / pending requests | Scale-to-zero for batch-only models (content drafting, image generation) |
+| **Orchestration** | Docker containers on dedicated GPU servers, provisioned with Terraform + Ansible; a small PHP scaler adds or removes cloud GPU servers on queue depth | Batch-only models (content drafting, image generation) run on scheduled servers that are switched off when idle |
 | **Observability** | OpenTelemetry + DCGM GPU metrics | Tokens/s, time-to-first-token, GPU utilisation, cost per feature |
 
 ### 11.4 Request flow and guardrails
@@ -877,11 +884,11 @@ flowchart LR
 - **Sizing method:** peak concurrent AI sessions ≈ DAU × AI-active share × peak-hour factor. Load-test each model on the target GPU to get sustainable concurrent streams per GPU, then add 30% headroom. The starting point above is validated with load tests before launch; it is not a promise.
 - **Cost control:** small-model-first routing (Fast LLM answers most hints; Tutor LLM only for multi-turn tutoring); pre-authored hints before any AI; response cache for repeated hint requests; prefix caching; per-plan quotas (API.md §7); nightly batch for non-interactive jobs; scale-down overnight in West Africa Time.
 - **Graceful degradation:** when GPUs are saturated, the gateway returns `503 ai.capacity_unavailable` and clients fall back to pre-authored hints and worked solutions. There is **no fallback to an external AI API**.
-- **On-device AI (later):** small speech-to-text and keyword models on the mobile app for offline phonics and pronunciation practice, reducing server GPU load and working without data.
+- **On-device AI (later):** small speech-to-text and keyword models in the browser (WebAssembly) for offline phonics and pronunciation practice, reducing server GPU load and working without data.
 
 ### 11.7 Recommendations and adaptive learning (classical ML)
 
-A home-feed ranker across modules combines due SRS reviews, roadmap next steps, weak skills (with a matching Q-Maths quest), upcoming contests and the streak goal. It starts rule-based and moves to a learned ranker once there's enough data. Mastery uses BKT, then DKT; item difficulty uses IRT. All of these train and run in-house on CPU, from ClickHouse data.
+A home-feed ranker across modules combines due SRS reviews, roadmap next steps, weak skills (with a matching Q-Maths quest), upcoming contests and the streak goal. It starts rule-based and moves to a learned ranker once there's enough data. Mastery uses BKT, then DKT; item difficulty uses IRT. All of these train and run in-house on CPU, from the analytics tables data.
 
 ---
 
@@ -910,7 +917,7 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 | Constraint | Design response |
 |---|---|
 | Expensive, intermittent data | **Data-saver / Lite mode** (no autoplay, 240p video, compressed images); offline content packs; delta sync; show data usage per pack |
-| Low-end Android (2–3 GB RAM, Android 9+) | RN Hermes engine, lazy-loaded games, PixiJS low-res textures, APK splits, memory budgets tested on real devices in CI |
+| Low-end Android (2–3 GB RAM, Android 9+) | Server-rendered pages with little JS, games and editors loaded only on their own pages, PixiJS low-res textures, a small TWA wrapper, memory budgets tested on real devices |
 | Power outages / device sharing | Autosave every interaction; resumable sessions; profile switching |
 | Network latency to cloud | Cloudflare edge (Lagos, Accra, Nairobi, Johannesburg PoPs) for static content and caching; realtime servers placed for the lowest RTT; async game modes |
 | Payments | Bank transfer, USSD, mobile money, cards; family and school invoices; **pay-per-term** option to match school-fee rhythms |
@@ -927,12 +934,12 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 - **Edge:** Cloudflare (DNS, CDN, WAF, bot management, R2 for public media, Turnstile captcha on adult forms).
 - **Primary region:** AWS **eu-west-2 (London)**, which has good subsea-cable latency to West Africa and a full service set. **DR / African presence:** AWS **af-south-1 (Cape Town)** for backups, warm standby and future data-residency needs. Reassess when a hyperscaler region opens in Nigeria, or for school/government contracts that require local hosting (local DCs such as Rack Centre or MDXi).
 - **Compute:**
-  - Phase 1: **AWS ECS Fargate** (core API, workers). Simple and cheap to run for a small team. No AI features yet.
-  - Phase 2+: **EKS (Kubernetes)**, needed for the **self-hosted AI GPU node pools** (`gpu-small`, `gpu-large`, `gpu-batch`, managed by Karpenter with the NVIDIA GPU operator), realtime game servers, code runners (bare-metal nodes for Firecracker) and autoscaling contests.
-  - **AI isolation:** GPU nodes sit in a dedicated private subnet with **no internet egress**; model weights are pulled only from the private `iqs-models` bucket via a VPC endpoint. An egress firewall also blocks third-party AI API domains from every other workload.
-  - **On-premises option:** because AI is self-hosted, the whole stack (including GPUs) can run in a Nigerian colocation facility for tenants that require local processing.
-- **Data:** RDS PostgreSQL Multi-AZ, ElastiCache Redis, ClickHouse Cloud, NATS on EKS (or Synadia Cloud), S3 + R2.
-- **IaC:** Terraform (modules per environment), GitOps (Argo CD on EKS).
+  - Phase 1: **Nginx + PHP-FPM 8.3** on Linux VMs (two app servers behind a load balancer), Redis, and the realtime and worker processes under Supervisor. Built with Docker images for local and CI; servers configured with **Ansible**.
+  - Phase 2+: add app servers horizontally, separate realtime and worker servers, the code-runner servers, and the **self-hosted AI GPU servers** (`gpu-small`, `gpu-large`, `gpu-batch`).
+  - **AI isolation:** GPU servers sit in a dedicated private subnet with **no internet egress**; model weights are pulled only from the private `iqs-models` bucket. An egress firewall also blocks third-party AI API domains from every other server.
+  - **On-premises option:** because the stack is plain PHP + MariaDB and AI is self-hosted, the whole platform (including GPUs) can run in a Nigerian colocation facility, or on a VPS/cPanel host for small deployments, for tenants that require local processing.
+- **Data:** MariaDB 11.8 LTS primary + replica (managed service where it offers 11.8, otherwise self-managed with automated failover via MaxScale), Redis, S3 + R2.
+- **IaC:** Terraform (cloud resources) + Ansible (server configuration); deployments by CI with atomic release folders and a `current` symlink for instant rollback.
 
 ### 14.2 Environments
 
@@ -945,7 +952,7 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 | Exam-season spikes (WAEC/JAMB windows) | Pre-scale on calendar; read replicas; CDN-cached item assets; queue-based grading |
 | Live Olympiad contests | Pre-warmed realtime rooms; Redis leaderboards; queued submissions with backpressure |
 | Code runner bursts | Warm VM pools; per-tier concurrency quotas; fallback to client-side execution |
-| Self-hosted AI load (homework hours, exam season) | GPU autoscaling on queue depth (KEDA), small-model-first routing, pre-authored hint fallback, response and prefix caching, nightly batch for non-interactive jobs |
+| Self-hosted AI load (homework hours, exam season) | Add GPU servers on queue depth (scaler), small-model-first routing, pre-authored hint fallback, response and prefix caching, nightly batch for non-interactive jobs |
 
 ---
 
@@ -983,53 +990,43 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 
 ## 17. Repository layout and engineering workflow
 
-### 17.1 Monorepo (Turborepo + pnpm)
+### 17.1 Repository layout (plain PHP)
 
 ```
 iq_1/
-├─ apps/
-│  ├─ web/                 # Next.js: marketing + learner/parent/educator PWA
-│  ├─ mobile/              # Expo React Native
-│  └─ admin/               # Back-office, Authoring Studio, Game Master console
+├─ README.md
+├─ scaffold.py                 # single source of truth for the file tree (generates docs/file-structure.md)
+├─ composer.json               # small vetted libraries only (no framework)
+├─ config/                     # app, database, roles, payments, mail, features, ai (internal endpoints only)
+├─ database/
+│  ├─ migrations/              # 001_... numbered SQL, never edited after release
+│  ├─ seeds/                   # reference data and demo data (separate files)
+│  └─ schema.sql, install.sql, upgrade.sql   # generated by scripts/db-migrate.php
+├─ includes/                   # one <subject>_functions.php per feature (§7.1); all SQL lives here
+│  └─ games/                   # chess, wordtile (GADDAG), qcode, qmaths, qlang rules in PHP
+├─ public/                     # pages (one file per URL), handlers/, api/v1/, webhooks/, assets/ (§6.1)
+├─ templates/                  # header, footer, dashboard layouts, partials/
+├─ lang/                       # translation files (en, pcm, yo, ig, ha, fr, sw)
 ├─ services/
-│  ├─ core-api/            # NestJS modular monolith (modules in §7.1)
-│  ├─ realtime/            # Colyseus game & contest server
-│  ├─ code-runner/         # Go supervisor + sandbox images
-│  ├─ ai-platform/
-│  │  ├─ gateway/          # Prompt registry, routing, guardrails, metering
-│  │  ├─ serving/          # vLLM / TEI / speech server Helm values per model
-│  │  ├─ evals/            # Eval sets and harness (correctness, safety, languages)
-│  │  └─ finetune/         # LoRA/DPO training pipelines
-│  └─ workers/             # BullMQ processors
-├─ packages/
-│  ├─ ui/                  # Design system (tokens, components, band themes)
-│  ├─ api-client/          # Generated OpenAPI client + types
-│  ├─ schemas/             # Shared Zod schemas, event contracts
-│  ├─ game-engines/        # chess, wordtile (GADDAG), qcode, qmaths, qlang engines
-│  ├─ content-renderer/    # MDX/QTI renderer, KaTeX, labs runtime
-│  ├─ i18n/                # Message catalogs (en, pcm, yo, ig, ha, fr, sw)
-│  └─ config/              # eslint, tsconfig, tailwind presets
-├─ infra/
-│  ├─ terraform/           # AWS, Cloudflare, ClickHouse
-│  └─ k8s/                 # Helm charts / Argo apps (phase 2)
-├─ content/                # Seed curricula, skill graph, sample items (non-licensed)
-├─ docs/
-│  ├─ ARCHITECTURE.md      # this document
-│  ├─ DATABASE.md          # database architecture
-│  ├─ API.md               # SaaS API architecture
-│  ├─ CLIENT_REQUIREMENTS.md # client request / BRD + PRD
-│  ├─ OPERATIONS.md        # ops stages, pipelines, runbooks
-│  ├─ PROMPT_LOG.md        # project prompts + product prompt registry
-│  └─ adr/                 # Architecture Decision Records
-└─ legacy/                 # index_ok2.php, nav.php (until replaced)
+│  ├─ realtime/                # PHP Workerman WebSocket server
+│  ├─ workers/                 # queue workers, outbox relay
+│  └─ code-runner/             # PHP worker + isolate sandbox images
+├─ ai-gateway/                 # PHP AI gateway; serving/ (vLLM configs), evals/, finetune/
+├─ scripts/                    # migrate, seed, backups, cron, docs generators, md-to-docx
+├─ tests/                      # Unit/, Feature/ (real HTTP), E2E/ (Playwright), fixtures/
+├─ infra/                      # Terraform, Ansible, monitoring, load tests
+├─ content/                    # seed curricula, skill graph, sample items (non-licensed)
+├─ docs/                       # a0_dev.md, ARCHITECTURE.md, DATABASE.md, API.md, CLIENT_REQUIREMENTS.md,
+│                              # OPERATIONS.md, PROMPT_LOG.md, new-saas-doc-guide.md, new-saas-business-guide.md, decisions/
+└─ legacy/                     # index_ok2.php, nav.php (until replaced)
 ```
 
 ### 17.2 Workflow
 
 - Trunk-based development, short-lived branches, required reviews, conventional commits.
-- **CI (GitHub Actions):** typecheck, lint, unit tests, module-boundary check, OpenAPI diff (breaking-change gate), Playwright E2E on preview, Lighthouse/bundle budgets, security scans.
+- **CI (GitHub Actions):** `php -l`, PHPStan, PHP-CS-Fixer, PHPUnit (unit + feature), table-prefix and SQL-placement checks, migration checks, OpenAPI validation and breaking-change diff, Playwright E2E, Lighthouse/page-weight budgets, security scans, docs drift checks.
 - **CD:** main → staging automatically; production via a release train with canary (10% → 50% → 100%) and automatic rollback on SLO burn.
-- Mobile: Expo EAS builds; **OTA updates** for JS-only fixes; staged Play Store rollout.
+- Android: the PWA updates with every web release; the Trusted Web Activity wrapper is released to the Play Store only when its shell changes (staged rollout).
 
 ---
 
@@ -1037,13 +1034,13 @@ iq_1/
 
 | Phase | Timeline (indicative) | Scope |
 |---|---|---|
-| **0 — Foundation** | Months 0–2 | Monorepo, CI/CD, infra (Fargate, RDS, Redis, Cloudflare). Rebuild the marketing site in Next.js (keep the current copy, fix pricing/age range, real stats). Identity (guardian + child PIN), households, consent, catalogue, price book, Paystack + Stripe checkout, entitlements. Design system v1 with 4 bands. |
-| **1 — Core learning (MVP)** | Months 2–5 | **StudyMate** (Maths + English, Primary 1 – JSS 3, NG curriculum first): diagnostic, roadmap, practice, BKT, SRS, parent weekly report via WhatsApp/email. **TechKids** Free + Pro: Blockly/Scratch, Pyodide Python, HTML/JS sandbox, Kanban projects, portfolio. Gamification v1. Android app (offline packs). |
-| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server. EKS + GPU pools; self-hosted AI tutor (13+ beta) after passing the eval gate. Classroom/educator portal v1, school seat licensing. **EdNet v1**: Resources library, Growth & Productivity workspace (planner, AI lesson planner, report comments), Short Courses + Certification (first 6 courses incl. safeguarding and teaching coding). Flutterwave + mobile money. |
+| **0 — Foundation** | Months 0–2 | Repository structure, CI/CD, infra (PHP-FPM servers, MariaDB, Redis, Cloudflare). Rebuild the marketing site as server-rendered PHP (keep the current copy, new pricing, age range 5–18, real stats). Identity (guardian + child PIN), households, consent, catalogue, price book, Paystack + Stripe checkout, entitlements. Design system v1 with 4 bands. |
+| **1 — Core learning (MVP)** | Months 2–5 | **StudyMate** (Maths + English, Primary 1 – JSS 3, NG curriculum first): diagnostic, roadmap, practice, BKT, SRS, parent weekly report via WhatsApp/email. **TechKids** Free + Pro: Blockly/Scratch, Pyodide Python, HTML/JS sandbox, Kanban projects, portfolio. Gamification v1. Installable PWA + Android TWA (offline packs). |
+| **2 — Exams and games** | Months 5–8 | **ExamPrep**: item bank, CBT simulator (JAMB/WAEC/BECE/Common Entrance), mocks, gap→StudyMate remediation. **MindGames** v1: Chess (AI, puzzles, casual + rated, tournaments) and **Q-Maths Quest**. Realtime server (PHP WebSocket). GPU servers; self-hosted AI tutor (13+ beta) after passing the eval gate. Classroom/educator portal v1, school seat licensing. **EdNet v1**: Resources library, Growth & Productivity workspace (planner, AI lesson planner, report comments), Short Courses + Certification (first 6 courses incl. safeguarding and teaching coding). Flutterwave + mobile money. |
 | **3 — Compete and expand** | Months 8–12 | **Olympiad** (challenge ladder, contests, Glicko ratings, certificates, informatics judge on the Code Runner). **Q-Code Quest**, **Word-tile game**, **Q-Lang** (English phonics + Yoruba/Igbo/Hausa + French). TechKids Elite/Genius with server code runner. **EdNet v2**: Educator Appraisal (frameworks, observations, cycles), Ed-Connect communities, mentoring and job board, verifiable credentials. Ghana and Kenya curricula, UK KS2–KS3 packs for diaspora. |
-| **4 — Ecosystem** | Year 2 | EdNet Ed-Connect tutor marketplace (verified tutors, bookings, video, payouts), resource creator marketplace, CPD accreditation, eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, extract the `mindgames` and `examprep` CBT modules into services if load warrants it. |
+| **4 — Ecosystem** | Year 2 | EdNet Ed-Connect tutor marketplace (verified tutors, bookings, video, payouts), resource creator marketplace, CPD accreditation, eBook Hub, Multi-Student Hub for tutors, LTI/OneRoster integrations, classroom offline hub, learned recommendation models, move the realtime server and CBT autosave endpoints to dedicated servers if load warrants it. |
 
-**Indicative team for phases 0–2:** 1 tech lead/architect, 1 ML engineer (model serving, fine-tuning, evals; from phase 2), 3 full-stack TS engineers, 1 mobile engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
+**Indicative team for phases 0–2:** 1 tech lead/architect, 1 ML engineer (model serving, fine-tuning, evals; from phase 2), 3 full-stack PHP engineers, 1 frontend/PWA engineer, 1 game/realtime engineer, 1 DevOps/SRE (shared), 1 product designer (child UX), 1 QA, plus a curriculum/content team (subject experts per exam) and a part-time DPO/safeguarding lead.
 
 ---
 
@@ -1051,21 +1048,22 @@ iq_1/
 
 | ADR | Decision | Status |
 |---|---|---|
-| 001 | Replace PHP/Bootstrap pages with a TypeScript monorepo (Next.js, Expo, NestJS); strangler migration | Proposed |
-| 002 | **Modular monolith** for the core with per-module Postgres schemas and an event outbox; extract services only for realtime, code execution, AI gateway and analytics | Proposed |
-| 003 | Organisation-based multi-tenancy with RLS + ReBAC (OpenFGA/Cerbos) | Proposed |
+| 001 | **PHP 8.3 + MariaDB, server-rendered pages, no framework**; refactor the current pages into the new structure route by route | Accepted |
+| 002 | **Modular monolith** in plain PHP with per-module table prefixes and an outbox table; separate processes only for realtime, workers, code execution and the AI gateway | Accepted |
+| 003 | Organisation-based multi-tenancy: `org_id` on every tenant table, tenant-scoped query helpers, relationship checks in PHP, leakage tests in CI | Proposed |
 | 004 | Under-13 learners have no email/password; guardian-owned profiles with PIN/picture login and verifiable parental consent | Proposed |
 | 005 | Price book with regional currencies; plans separate from course add-ons; provider-agnostic entitlements (Paystack, Flutterwave, Stripe) | Proposed |
 | 006 | Client-side code execution (Blockly, Pyodide, sandboxed iframe) by default; gVisor/Firecracker runner for grading and advanced tracks | Proposed |
-| 007 | Server-authoritative game logic in a Colyseus realtime service; Glicko-2 ratings | Proposed |
+| 007 | Server-authoritative game logic in a PHP (Workerman) realtime server; Glicko-2 ratings | Proposed |
 | 008 | Ship the word-tile game under original branding unless a Scrabble licence is obtained; open/curated dictionaries | Proposed |
 | 009 | **Self-hosted AI only**: open-weight models (commercially licensed) served with vLLM on IQSkool GPUs; no third-party AI APIs; access only through the AI Gateway (guardrails, RAG grounding, metering); disabled in assessments | Proposed |
-| 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; ECS Fargate first, EKS (with GPU pools) from phase 2 | Proposed |
-| 011 | xAPI-style learning events into ClickHouse as the single analytics source | Proposed |
+| 010 | AWS eu-west-2 primary + af-south-1 DR behind Cloudflare; Nginx + PHP-FPM on VMs (Terraform + Ansible); GPU servers from phase 2; Nigerian colocation option | Proposed |
+| 011 | xAPI-style learning events in a partitioned MariaDB table as the single analytics source; columnar store only when volume requires | Proposed |
 | 012 | Offline-first content packs and append-only response sync for mobile and PWA | Proposed |
 | 013 | Model licence register: only commercially licensed open weights in production; non-commercial models (e.g. CC-BY-NC) for research only | Proposed |
-| 014 | Database and API standards as defined in DATABASE.md and API.md (schema-per-module, RLS, UUIDv7, REST + OpenAPI 3.1, problem+json) | Proposed |
+| 014 | Database and API standards as defined in DATABASE.md and API.md (MariaDB table prefix per module, tenant-scoped helpers, UUIDv7, REST + OpenAPI 3.1, problem+json) | Proposed |
 | 015 | EdNet as the sixth core module, for adult educators only; appraisal data owned by the school tenant; CPD records and credentials owned by the educator; AI never scores educators | Proposed |
 | 016 | Product renamed from IQBoom to IQSkool across domains, identifiers and documents | Accepted |
+| 017 | Price book: Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 per learner per month; Family (2 children) ₦7,500, Family Plus (3–5) ₦12,500, Teacher Pro ₦5,000 per month; School ₦3,500 per learner per year | Accepted |
 
 Each ADR will be expanded in `docs/adr/NNN-title.md` (context → decision → consequences) as it's accepted.

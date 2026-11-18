@@ -1,8 +1,8 @@
 # New SaaS Business Guide: The complete business, operations and management system for any new SaaS
 
-Worked example: IQskool (EdTech) · Companion to the New SaaS Doc Guide · Every department and division, from day one to scale (November 2026)
+Worked example: IQSkool (EdTech) · Companion to the New SaaS Doc Guide · Every department and division, from day one to scale (November 2026)
 
-This guide is the business twin of the **New SaaS Doc Guide** (`docs/new-saas-doc-guide.md`). That guide tells a team how to specify, build, test, document and ship the product. This one tells the team how to **start, run and grow the company around it**. It covers every department and division, the operating rhythm, metrics, money, legal, people, risk and the playbook for each stage of growth. Like the dev guide, it gives a business doc file structure, a filled brief, step-by-step prompts with `{{placeholders}}`, templates, checklists and calendars. IQskool, an EdTech platform, is the worked example throughout. Replace the placeholders to run any other SaaS.
+This guide is the business twin of the **New SaaS Doc Guide** (`docs/new-saas-doc-guide.md`). That guide tells a team how to specify, build, test, document and ship the product. This one tells the team how to **start, run and grow the company around it**. It covers every department and division, the operating rhythm, metrics, money, legal, people, risk and the playbook for each stage of growth. Like the dev guide, it gives a business doc file structure, a filled brief, step-by-step prompts with `{{placeholders}}`, templates, checklists and calendars. IQSkool, an EdTech platform, is the worked example throughout. Replace the placeholders to run any other SaaS.
 
 **A complete filled example** for a real product (Bipnov) is in `docs/business/` (start at `docs/business/README.md`): every BZ prompt run once, with a formula-driven financial model.
 
@@ -21,7 +21,7 @@ successfully - make them the ultimate guides
 
 ### 0.2 How to use this guide
 
-1. **Fill in the business brief** (Part 2). IQskool's is already filled in (2.2). Do this on the same day as the product brief in the dev guide (Part 2 there). The two briefs must agree.
+1. **Fill in the business brief** (Part 2). IQSkool's is already filled in (2.2). Do this on the same day as the product brief in the dev guide (Part 2 there). The two briefs must agree.
 2. **Create the business doc structure** (Part 1) by running the BZ prompts in number order (Part 16). Each prompt writes one doc or one department playbook.
 3. **Design the company** (Part 3): legal entity, governance, divisions and departments, and who owns what at each stage of growth.
 4. **Install the operating system** (Part 4): the yearly, quarterly, monthly, weekly and daily rhythm, the KPI tree and decision rights.
@@ -31,10 +31,10 @@ successfully - make them the ultimate guides
 
 ### 0.3 Placeholders used in the prompts
 
-| Placeholder | Meaning | IQskool value |
+| Placeholder | Meaning | IQSkool value |
 |---|---|---|
-| `{{SAAS_NAME}}` | Company and product name | IQskool |
-| `{{LEGAL_NAME}}` | Registered company | IQskool Technologies Ltd |
+| `{{SAAS_NAME}}` | Company and product name | IQSkool |
+| `{{LEGAL_NAME}}` | Registered company | IQSkool Technologies Ltd |
 | `{{HQ}}` | Head office country and city | Lagos, Nigeria |
 | `{{MARKETS}}` | Launch markets, then expansion | Nigeria (₦) first; Ghana, Kenya and the diaspora ($) from year 2 |
 | `{{SEGMENTS}}` | Customer segments | Families (B2C), schools (B2B), teachers and tutors (prosumer), sponsors and partners (B2B2C) |
@@ -151,26 +151,26 @@ docs/business/
 | 17 | North Star and KPIs | The one metric and the five that drive it |
 | 18 | Exit or long-term shape | What the company looks like in 5–10 years |
 
-### 2.2 Filled brief: IQskool (ideal example)
+### 2.2 Filled brief: IQSkool (ideal example)
 
-| # | Section | IQskool |
+| # | Section | IQSkool |
 |---|---|---|
-| 1 | Company | IQskool Technologies Ltd, registered with the Corporate Affairs Commission (CAC), Lagos, Nigeria. Founded 2026. CEO (product and growth), CTO (engineering and data), Head of Learning (curriculum and safeguarding). |
+| 1 | Company | IQSkool Technologies Ltd, registered with the Corporate Affairs Commission (CAC), Lagos, Nigeria. Founded 2026. CEO (product and growth), CTO (engineering and data), Head of Learning (curriculum and safeguarding). |
 | 2 | Mission | Help every African child learn, practise, compete and grow, and help every teacher teach better, in one safe account. |
 | 3 | Customer problem | Parents pay for lessons, past questions and tutoring from five or more sources and still cannot see progress. Teachers lose 6–10 hours a week to marking and lesson prep. Schools cannot prove learning outcomes to parents. Evidence: 60 parent interviews, 25 teacher interviews, 8 school owner interviews (2026). |
-| 4 | Segments and ICP | **Families** (parents of 6–18 year olds, middle-income, urban). **Schools** (ICP: private secondary, 300–1,500 students, fees ₦300k–₦1.5m a term, Lagos/Abuja/Port Harcourt, owner-led). **Teachers and tutors** (edNet). **Sponsors** (banks, telcos, foundations for Q-Olympiad). |
-| 5 | Solution and modules | TechKids (coding and digital skills), StudyMate (homework help and study plans), ExamPrep (WAEC, NECO, JAMB, Common Entrance, IGCSE practice with analytics), MindGames (chess, scrabble, logic games), Q-Olympiad (national competitions), edNet (teacher productivity and growth). Aha moment: a parent sees a weekly progress report with the child's weak topics and a plan, within 7 days of sign-up. |
+| 4 | Segments and ICP | **Families** (parents of 5–18 year olds, middle-income, urban). **Schools** (ICP: private secondary, 300–1,500 students, fees ₦300k–₦1.5m a term, Lagos/Abuja/Port Harcourt, owner-led). **Teachers and tutors** (EdNet). **Sponsors** (banks, telcos, foundations for Olympiad). |
+| 5 | Solution and modules | TechKids (coding and digital skills), StudyMate (homework help and study plans), ExamPrep (WAEC, NECO, JAMB, Common Entrance, IGCSE practice with analytics), MindGames (chess, scrabble, logic games), Olympiad (national competitions), EdNet (teacher productivity and growth). Aha moment: a parent sees a weekly progress report with the child's weak topics and a plan, within 7 days of sign-up. |
 | 6 | Why now | Smartphone and data costs falling; JAMB and WAEC moving to computer-based tests; AI tutoring now affordable at scale; parents spending more on supplementary learning; schools competing on results. |
-| 7 | Market size | Bottom-up. SAM: 2.1m students in ~9,000 urban private secondary schools + 4m urban families with children 6–18. SOM year 3: 600 schools × 600 students × ₦6,000/student/year ≈ ₦2.2bn, plus 40,000 paying families × ₦30,000/year ≈ ₦1.2bn. |
+| 7 | Market size | Bottom-up. SAM: 2.1m students in ~9,000 urban private secondary schools + 4m urban families with children 5–18. SOM year 3: 600 schools × 600 students × ₦3,500/student/year ≈ ₦1.26bn, plus 40,000 paying families × ₦72,000/year (Family plan, annual) ≈ ₦2.9bn. |
 | 8 | Competition and alternatives | ExamPrep apps (single exam, no parent view), coding schools (offline, expensive), WhatsApp tutor groups, printed past questions, global platforms (not local curricula). Edge: local curricula, all-in-one family account, Olympiad community, teacher tools, works on low data. |
-| 9 | Business model | Freemium. Family plan ₦4,500/month or ₦40,000/year (up to 3 children). School licence ₦5,000–₦8,000 per student per year (billed per term). Teacher Pro ₦2,500/month. Olympiad entry ₦3,000–₦5,000 per student. Sponsorships ₦5m–₦50m per season. Tutor marketplace: 20% commission. |
-| 10 | Go-to-market | Schools first (field sales + school owner events) because each school brings 300+ families. Families through the school, referrals, WhatsApp communities, parent influencers and exam-season campaigns. Q-Olympiad as the national brand moment. First 100 customers: 10 pilot schools → 50 paying schools → their families. |
-| 11 | Unit economics targets | Gross margin ≥ 75%. School: ARPA ₦3.6m/year, CAC ≤ ₦600k, payback ≤ 6 months. Family: ARPA ₦36k/year, CAC ≤ ₦6k, monthly churn ≤ 5%. LTV:CAC ≥ 3. Net revenue retention (schools) ≥ 110%. |
+| 9 | Business model | Freemium. Individual learner plans Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 per month (6 months −10%, 12 months −20%). Family (2 children) ₦7,500/month; Family Plus (3–5 children) ₦12,500/month. School licence ₦3,500 per learner per year (billed per term). Teacher Pro ₦5,000/month. Olympiad entry ₦3,000–₦5,000 per student. Sponsorships ₦5m–₦50m per season. Tutor marketplace: 20% commission. |
+| 10 | Go-to-market | Schools first (field sales + school owner events) because each school brings 300+ families. Families through the school, referrals, WhatsApp communities, parent influencers and exam-season campaigns. Olympiad as the national brand moment. First 100 customers: 10 pilot schools → 50 paying schools → their families. |
+| 11 | Unit economics targets | Gross margin ≥ 75%. School: ARPA ₦2.1m/year (600 learners × ₦3,500), CAC ≤ ₦600k, payback ≤ 6 months. Family: ARPA ₦72k–₦90k/year, CAC ≤ ₦6k, monthly churn ≤ 5%. LTV:CAC ≥ 3. Net revenue retention (schools) ≥ 110%. |
 | 12 | Team and hiring | Today: 6. Next five: school sales lead, customer success manager, content producer (ExamPrep), mobile/frontend engineer, support and safeguarding officer. |
 | 13 | Funding and runway | ₦180m pre-seed raised; burn ₦12m/month; runway 14 months. Next: $1.5m seed in month 12 on 50 paying schools and ₦25m ARR. |
-| 14 | Milestones (12 months) | M3: 10 pilot schools live. M6: 25 paying schools, 2,000 paying families. M8: first Q-Olympiad (10,000 entrants, 2 sponsors). M10: edNet with 5,000 teachers. M12: ₦25m ARR, seed closed. |
+| 14 | Milestones (12 months) | M3: 10 pilot schools live. M6: 25 paying schools, 2,000 paying families. M8: first Olympiad (10,000 entrants, 2 sponsors). M10: EdNet with 5,000 teachers. M12: ₦25m ARR, seed closed. |
 | 15 | Risks | Slow school sales cycles (start pilots before term starts; sell in term breaks). Child safety incident (safeguarding programme, Part 5.12). Cash collection from schools (termly prepay, Paystack, deposit). Content quality (subject-expert review, item analysis). Key-person risk (documented processes, two people per critical task). |
-| 16 | Legal and compliance | CAC registration, TIN and VAT registration (FIRS), NDPA 2023 compliance and NDPC registration as a data controller of major importance if thresholds are met, parental consent for minors, Terms, Privacy Notice, Child Safety Policy, School Data Processing Agreement, trademark for IQskool and Q-Olympiad, competition rules and prize terms. |
+| 16 | Legal and compliance | CAC registration, TIN and VAT registration (FIRS), NDPA 2023 compliance and NDPC registration as a data controller of major importance if thresholds are met, parental consent for minors, Terms, Privacy Notice, Child Safety Policy, School Data Processing Agreement, trademark for IQSkool and Olympiad, competition rules and prize terms. |
 | 17 | North Star and KPIs | North Star: weekly active learners with 3+ completed activities. Drivers: activation in 7 days, weekly parent report opens, school seat utilisation, paid conversion, net revenue retention. |
 | 18 | Long-term shape | The default learning account for African families and schools in 10 countries; strategic exit to a global education group, or independent growth to IPO on a regional exchange. |
 
@@ -178,15 +178,15 @@ docs/business/
 
 ### 3.1 Legal and governance set-up (do this before the first customer)
 
-| Item | What | IQskool example |
+| Item | What | IQSkool example |
 |---|---|---|
-| Entity | Private limited company; holding company abroad only if investors require it | IQskool Technologies Ltd (Nigeria); Delaware holding later if US investors need it |
+| Entity | Private limited company; holding company abroad only if investors require it | IQSkool Technologies Ltd (Nigeria); Delaware holding later if US investors need it |
 | Founders' agreement | Roles, equity, 4-year vesting with 1-year cliff, IP assignment, leaver terms | Signed before any code is shared |
 | Cap table | Founders, option pool (10–15%), investors; kept in one tool | Option pool 12% |
 | Board | Founders + 1 investor + 1 independent after seed | Quarterly meeting; minutes kept |
 | Bank and payments | Business bank account, payment provider, accounting software from day one | Business account, Paystack, cloud accounting |
 | Tax | Tax ID, VAT registration, payroll tax, withholding tax | TIN, VAT (7.5%), PAYE, WHT on vendor payments |
-| IP | Trademarks, domain names, code ownership | IQskool and Q-Olympiad marks; .com and .ng domains |
+| IP | Trademarks, domain names, code ownership | IQSkool and Olympiad marks; .com and .ng domains |
 | Insurance | Professional indemnity, cyber, directors and officers (after seed) | Cyber cover before storing school data |
 
 ### 3.2 The company map: divisions and departments
@@ -235,7 +235,7 @@ Write these down on day one. Change them only by board or CEO decision record.
 | Raise money, issue shares or options | CEO | Board (and shareholders where the law requires) | Lawyer, finance | Investors |
 | New hire inside the approved plan | Department head | Department head + CEO | People | Team |
 | Hire outside the plan | Department head | CEO | Finance | Board (quarterly) |
-| Spend inside budget up to `{{LIMIT_1}}` (IQskool ₦500k) | Anyone with budget | Department head | — | Finance |
+| Spend inside budget up to `{{LIMIT_1}}` (IQSkool ₦500k) | Anyone with budget | Department head | — | Finance |
 | Spend up to `{{LIMIT_2}}` (₦5m) | Department head | CEO | Finance | — |
 | Spend above `{{LIMIT_2}}` or any multi-year contract | CEO | Board | Finance, Legal | — |
 | Price list changes | Product / Sales | CEO | Finance, CS | All customer-facing staff |
@@ -294,12 +294,12 @@ R = does the work, A = accountable (one only), C = consulted, I = informed.
 
 ### 4.2 Goals: from vision to tasks
 
-| Level | Horizon | Owner | Example (IQskool) |
+| Level | Horizon | Owner | Example (IQSkool) |
 |---|---|---|---|
 | Vision | 10 years | CEO | The default learning account for African families and schools |
 | Strategy | 3 years | CEO + board | Win private secondary schools in Nigeria, then expand to Ghana and Kenya |
-| Annual goals (3–5) | 1 year | Leadership | ₦25m ARR; 50 paying schools; first national Q-Olympiad |
-| OKRs | Quarter | Each department | O: Make schools succeed in their first term. KR1: 90% of seats activated in 30 days. KR2: 80% of teachers use edNet weekly. KR3: zero P1 incidents in exam weeks |
+| Annual goals (3–5) | 1 year | Leadership | ₦25m ARR; 50 paying schools; first national Olympiad |
+| OKRs | Quarter | Each department | O: Make schools succeed in their first term. KR1: 90% of seats activated in 30 days. KR2: 80% of teachers use EdNet weekly. KR3: zero P1 incidents in exam weeks |
 | Projects | Weeks | Team leads | School onboarding wizard; parent weekly report |
 | Tasks | Days | Individuals | Tracked in the project tool, linked to the project |
 
@@ -329,7 +329,7 @@ Every metric has: one owner, a definition in the metrics handbook (Part 6), a so
 
 ## Part 5. Department operating manuals
 
-Every department manual has the same ten parts so anyone can read any department: **1. Mission · 2. Owner and team · 3. KPIs and targets · 4. Rhythm · 5. Core processes · 6. Tools · 7. Docs it owns · 8. First 90 days · 9. When to hire · 10. Checklist.** The prompts BZ11–BZ30 (Part 16) write each manual in full for a new SaaS. Below is the ideal content for each, with IQskool targets.
+Every department manual has the same ten parts so anyone can read any department: **1. Mission · 2. Owner and team · 3. KPIs and targets · 4. Rhythm · 5. Core processes · 6. Tools · 7. Docs it owns · 8. First 90 days · 9. When to hire · 10. Checklist.** The prompts BZ11–BZ30 (Part 16) write each manual in full for a new SaaS. Below is the ideal content for each, with IQSkool targets.
 
 ### 5.1 Executive office: CEO, strategy and the board
 
@@ -352,7 +352,7 @@ Every department manual has the same ten parts so anyone can read any department
 |---|---|
 | Mission | Decide what to build and why, so the product solves real customer problems and moves the North Star. |
 | Owner | CEO at first; Head of Product from Stage 3; a PM per module from Stage 4. |
-| KPIs | North Star; activation rate (IQskool: 60% of new learners do 3 activities in 7 days); feature adoption 30 days after release; roadmap delivery vs plan; customer-reported problem resolution; NPS. |
+| KPIs | North Star; activation rate (IQSkool: 60% of new learners do 3 activities in 7 days); feature adoption 30 days after release; roadmap delivery vs plan; customer-reported problem resolution; NPS. |
 | Rhythm | Weekly customer interviews (at least 3); weekly triage; fortnightly sprint planning and review; monthly product review; quarterly roadmap. |
 | Core processes | Discovery (interviews, data, support themes) → problem brief → prioritisation (RICE: reach × impact × confidence ÷ effort) → product requirements (PRD, one page) → design → build with Eng → release with feature switch → launch with Marketing, CS and Support → measure → iterate or remove. Also: pricing and packaging (with Finance), product analytics, release notes, beta and early-access programmes. |
 | Tools | Product analytics, feedback board, roadmap, design tool, project tool, feature switches (admin). |
@@ -427,7 +427,7 @@ Every department manual has the same ten parts so anyone can read any department
 |---|---|
 | Mission | Make the right people know, trust and choose us, and fill the funnel at an affordable cost. |
 | Owner | CEO at first; growth marketer at Stage 3; Head of Marketing / CMO later. |
-| KPIs | Sign-ups and qualified leads (MQLs) vs target; cost per sign-up and per lead; CAC by channel; website conversion; brand search volume; email engagement; share of pipeline from marketing; content output. IQskool: 5,000 family sign-ups and 120 school demos a quarter by month 12. |
+| KPIs | Sign-ups and qualified leads (MQLs) vs target; cost per sign-up and per lead; CAC by channel; website conversion; brand search volume; email engagement; share of pipeline from marketing; content output. IQSkool: 5,000 family sign-ups and 120 school demos a quarter by month 12. |
 | Rhythm | Weekly channel performance; monthly campaign review; quarterly brand and messaging review; seasonal calendar (back to school, exam season, Olympiad season, holidays). |
 | Core processes | **Positioning and messaging** (with Product). **Brand** (identity, voice, assets). **Content and SEO** (guides, past-question explainers, blog, video). **Performance marketing** (paid social, search, with daily budget caps). **Lifecycle** (onboarding emails, nudges, win-back, referral programme). **Community** (WhatsApp/Telegram groups, parent and teacher communities). **PR and influencers.** **Events and field marketing** (school owner breakfasts, education fairs). **Product marketing** (launches, sales collateral, case studies). |
 | Tools | Website CMS, analytics, email/SMS/WhatsApp platform, social scheduler, ad managers, design tool, CRM. |
@@ -442,7 +442,7 @@ Every department manual has the same ten parts so anyone can read any department
 |---|---|
 | Mission | Turn interest into paying customers on fair terms, and forecast revenue accurately. |
 | Owner | CEO (founder-led sales) until ~₦10m ARR; sales lead at Stage 3; VP Sales at Stage 4–5. |
-| KPIs | New ARR vs quota; pipeline coverage (3× quota); win rate (IQskool: 30% of demos); sales cycle length (schools: < 45 days); average deal size; forecast accuracy (±10%); discount rate; collection on time. |
+| KPIs | New ARR vs quota; pipeline coverage (3× quota); win rate (IQSkool: 30% of demos); sales cycle length (schools: < 45 days); average deal size; forecast accuracy (±10%); discount rate; collection on time. |
 | Rhythm | Daily prospecting block; weekly pipeline review and forecast; monthly win/loss review; quarterly territory and quota planning. |
 | Core processes | Lead → qualify (budget, authority, need, timing) → discovery call → demo → pilot (time-boxed, with success criteria) → proposal (pricing book) → negotiation (discount rules in 3.4) → contract (Legal templates) → hand-over to CS (template 17.8) → invoice (Finance). Also: partner and reseller deals, tenders, account mapping for school groups. |
 | Tools | CRM, proposal and e-signature tool, calendar booking, call notes, pricing book. |
@@ -472,7 +472,7 @@ Every department manual has the same ten parts so anyone can read any department
 |---|---|
 | Mission | Solve customers' problems quickly and kindly, and feed what we learn back into the product. |
 | Owner | Everyone on a rota at first; support lead at Stage 3. |
-| KPIs | First response time (IQskool: < 2 hours in working hours; < 30 min for school admins during exams); resolution time (< 24 hours for 80%); CSAT (≥ 90%); tickets per 100 active users (falling); self-service rate (help centre deflection); backlog age. |
+| KPIs | First response time (IQSkool: < 2 hours in working hours; < 30 min for school admins during exams); resolution time (< 24 hours for 80%); CSAT (≥ 90%); tickets per 100 active users (falling); self-service rate (help centre deflection); backlog age. |
 | Rhythm | Daily queue check; weekly themes report to Product; monthly help-centre update; exam-season and back-to-school surge plans. |
 | Core processes | Channels (in-app, email, WhatsApp, phone for schools) → triage by priority (P1 cannot use the product; P2 major feature broken; P3 question; P4 feedback) → resolve or escalate (tier 2: specialist; tier 3: engineering with a bug template) → close with a CSAT survey → tag themes. Refund handling (with Finance), account and data requests (with Legal), safety reports (immediately to T&S). |
 | Tools | Help desk (tickets), help centre, macros/saved replies, status page, admin tools with audit log. |
@@ -483,7 +483,7 @@ Every department manual has the same ten parts so anyone can read any department
 
 ### 5.11 Content and curriculum (domain operations)
 
-Every SaaS has a domain team that makes the product's content or service right: lessons for EdTech, catalogues for marketplaces, templates for productivity tools, rules for fintech. For IQskool it is the Learning team.
+Every SaaS has a domain team that makes the product's content or service right: lessons for EdTech, catalogues for marketplaces, templates for productivity tools, rules for fintech. For IQSkool it is the Learning team.
 
 | Part | Content |
 |---|---|
@@ -579,7 +579,7 @@ Every SaaS has a domain team that makes the product's content or service right: 
 |---|---|
 | Mission | Win distribution, content, technology and funding partners that grow the business faster than we could alone. |
 | Owner | CEO at first; partnerships manager at Stage 4. |
-| KPIs | Partner-sourced revenue and pipeline; active partners; sponsorship revenue (IQskool: ₦50m in season 1 of Q-Olympiad); partner satisfaction; cost of partner channel. |
+| KPIs | Partner-sourced revenue and pipeline; active partners; sponsorship revenue (IQSkool: ₦50m in season 1 of Olympiad); partner satisfaction; cost of partner channel. |
 | Rhythm | Monthly partner pipeline review; quarterly partner business reviews. |
 | Core processes | Partner map (distribution: school associations, telcos, banks; content: publishers, exam bodies; technology: device makers, payment providers; impact: foundations, government) → qualification → pilot → agreement (revenue share, co-marketing, data rules) → enablement → joint planning → review. Sponsorship sales with clear packages and reporting. |
 | Tools | CRM (partner pipeline), partner portal or shared folder, contract templates. |
@@ -639,7 +639,7 @@ One definition per metric, used by every department, the board and investors. Th
 
 ### 6.1 Revenue metrics
 
-| Metric | Definition and formula | Good benchmark | IQskool target (month 12) |
+| Metric | Definition and formula | Good benchmark | IQSkool target (month 12) |
 |---|---|---|---|
 | MRR | Monthly recurring revenue: sum of active subscriptions normalised to a month (annual ÷ 12; term ÷ months in term). Excludes one-off fees | — | ₦2.1m |
 | ARR | MRR × 12 | — | ₦25m |
@@ -648,7 +648,7 @@ One definition per metric, used by every department, the board and investors. Th
 | Contraction MRR | MRR lost from downgrades | — | — |
 | Churned MRR | MRR lost from cancellations | — | — |
 | Net new MRR | New + expansion − contraction − churned | Positive every month | — |
-| ARPA | Average revenue per account: MRR ÷ paying accounts | Rising | School ₦300k/month; family ₦3k/month |
+| ARPA | Average revenue per account: MRR ÷ paying accounts | Rising | School ₦175k/month; family ₦7.5k/month |
 | Non-recurring revenue | Olympiad fees, sponsorships, services, set-up fees (reported separately) | < 30% of revenue | ₦50m (sponsorship) |
 | Bookings | Value of contracts signed in the period (may be multi-year) | — | — |
 | Billings | Amount invoiced in the period | — | — |
@@ -656,7 +656,7 @@ One definition per metric, used by every department, the board and investors. Th
 
 ### 6.2 Retention metrics
 
-| Metric | Definition and formula | Good benchmark | IQskool target |
+| Metric | Definition and formula | Good benchmark | IQSkool target |
 |---|---|---|---|
 | Logo churn | Customers lost in period ÷ customers at start | SMB < 3%/month; schools < 10%/year | Schools < 10%/yr; families < 5%/month |
 | Gross revenue retention (GRR) | (Start MRR − contraction − churn) ÷ start MRR, over 12 months | ≥ 90% (B2B) | ≥ 90% |
@@ -666,7 +666,7 @@ One definition per metric, used by every department, the board and investors. Th
 
 ### 6.3 Acquisition and efficiency metrics
 
-| Metric | Definition and formula | Good benchmark | IQskool target |
+| Metric | Definition and formula | Good benchmark | IQSkool target |
 |---|---|---|---|
 | CAC | (Sales + marketing cost in period, incl. salaries) ÷ new customers in period. Report blended and paid-only | — | School ≤ ₦600k; family ≤ ₦6k |
 | CAC payback (months) | CAC ÷ (ARPA × gross margin %) | < 12 months (SMB < 6) | ≤ 6 |
@@ -681,7 +681,7 @@ One definition per metric, used by every department, the board and investors. Th
 
 ### 6.4 Product and customer metrics
 
-| Metric | Definition | IQskool target |
+| Metric | Definition | IQSkool target |
 |---|---|---|
 | North Star | Weekly active learners with 3+ completed activities | 40,000 by month 12 |
 | Activation rate | % of new accounts reaching the activation event in 7 days | 60% |
@@ -717,7 +717,7 @@ One definition per metric, used by every department, the board and investors. Th
 
 ### 7.1 Principles
 
-1. **Charge for the value metric** customers understand and that grows with value (IQskool: children for families, students for schools, entrants for Olympiad).
+1. **Charge for the value metric** customers understand and that grows with value (IQSkool: children for families, students for schools, entrants for Olympiad).
 2. **Three plans** at most per segment, plus Free and a custom plan for large customers.
 3. **Free has a purpose**: it proves value fast and feeds paid plans; it must not satisfy the paying customer completely.
 4. **Annual and termly prepay** with a discount (15–20%) to improve cash and retention.
@@ -737,13 +737,14 @@ One definition per metric, used by every department, the board and investors. Th
 | Support | Help centre | Email | Priority | Named CSM, SLA |
 | Price (monthly / yearly) | ₦0 | | | Quote |
 
-### 7.3 IQskool price book (starting hypotheses)
+### 7.3 IQSkool price book (starting hypotheses)
 
 | Segment | Free | Paid | Business |
 |---|---|---|---|
-| Families | 1 child; 20 practice questions a day; MindGames basic | Family ₦4,500/mo or ₦40,000/yr: 3 children, all modules, weekly parent reports, AI study help | Family Plus ₦7,500/mo: 6 children, live tutor credits |
-| Teachers | edNet basic: lesson planner, 10 AI-assisted plans/month | Teacher Pro ₦2,500/mo: unlimited plans, marking assistant, portfolio, courses | — |
-| Schools | 30-day pilot: one class | School ₦5,000/student/year: all modules, admin and teacher dashboards, parent reports | School Group ₦8,000/student/year: analytics across campuses, SSO, onboarding team, SLA |
+| Individual learners | 1 subject; 20 practice questions a day; MindGames basic | Pro ₦4,500/mo · Elite ₦6,500/mo · Genius ₦9,000/mo (6 months −10%, 12 months −20%) | — |
+| Families | Free plan per child | Family ₦7,500/mo: 2 children, all learner modules, weekly parent reports, AI study help | Family Plus ₦12,500/mo: 3–5 children, live clubs, tutor review credits |
+| Teachers | EdNet basic: lesson planner, 10 AI-assisted plans/month | Teacher Pro ₦5,000/mo: unlimited plans, marking assistant, report comments, portfolio, CPD courses | — |
+| Schools | 30-day pilot: one class | School ₦3,500/learner/year: all modules, EdNet for teachers, admin and teacher dashboards, parent reports | School Group: custom quote (analytics across campuses, SSO, onboarding team, SLA) |
 | Competitions | Practice rounds | Olympiad entry ₦3,000–₦5,000/student | Sponsorship packages ₦5m / ₦15m / ₦50m |
 
 ### 7.4 Pricing review checklist (quarterly)
@@ -754,13 +755,13 @@ Win/loss reasons mention price? · Discount rate rising? · ARPA by segment vs t
 
 ### 8.1 Choose the sales motion
 
-| Motion | When it fits | Typical deal size | IQskool use |
+| Motion | When it fits | Typical deal size | IQSkool use |
 |---|---|---|---|
 | Self-serve (product-led) | Individual buyers, simple product, low price | < ₦50k/yr | Families, teachers |
 | Inside sales | Small business buyers, demo needed | ₦50k–₦5m/yr | Small and mid schools |
 | Field sales | Large or relationship-driven buyers | > ₦5m/yr | School groups, state programmes |
 | Partner and channel | Partners already own the customer relationship | Varies | School associations, telcos, banks |
-| Community-led | Users gather around a shared interest | — | Q-Olympiad, teacher circles |
+| Community-led | Users gather around a shared interest | — | Olympiad, teacher circles |
 
 ### 8.2 The first 100 customers
 
@@ -785,14 +786,14 @@ Win/loss reasons mention price? · Discount rate rising? · ARPA by segment vs t
 | Timeline | T−30 brief; T−14 assets; T−7 internal training; T0 launch; T+7 first results; T+30 review |
 | Owner | Product marketing (or Product) |
 
-### 8.4 IQskool launch waves
+### 8.4 IQSkool launch waves
 
 | Wave | When | Modules | Segments | Main channel |
 |---|---|---|---|---|
-| 1 | Months 1–3 | StudyMate, ExamPrep, edNet basic | 10 pilot schools and their families | Founder-led, school owner events |
+| 1 | Months 1–3 | StudyMate, ExamPrep, EdNet basic | 10 pilot schools and their families | Founder-led, school owner events |
 | 2 | Months 4–6 | TechKids, parent reports, Family plan | Families and paying schools | Referrals, WhatsApp communities, exam-season campaigns |
-| 3 | Months 7–9 | MindGames, Q-Olympiad season 1 | National | Sponsors, media, school associations |
-| 4 | Months 10–12 | edNet Pro, tutor marketplace, School Group plan | Teachers, school groups | Teacher circles, field sales |
+| 3 | Months 7–9 | MindGames, Olympiad season 1 | National | Sponsors, media, school associations |
+| 4 | Months 10–12 | EdNet Pro, tutor marketplace, School Group plan | Teachers, school groups | Teacher circles, field sales |
 
 ## Part 9. Finance: model, budget, unit economics and controls
 
@@ -894,7 +895,7 @@ Win/loss reasons mention price? · Discount rate rising? · ARPA by segment vs t
 
 ## Part 11. Risk management, incidents and business continuity
 
-### 11.1 Risk register (template and IQskool top risks)
+### 11.1 Risk register (template and IQSkool top risks)
 
 Score = likelihood (1–5) × impact (1–5). Review monthly; anything ≥ 15 goes to the board.
 
@@ -908,7 +909,7 @@ Score = likelihood (1–5) × impact (1–5). Review monthly; anything ≥ 15 go
 | Content errors in exam prep | 3 | 3 | 9 | Head of Learning | Two-person review; error reports in 48 hours | Error rate > 0.5% |
 | Outage during exam season | 2 | 4 | 8 | CTO | Load tests; freeze before exams; on-call | Traffic > 70% of tested capacity |
 | FX and inflation erode margins | 4 | 3 | 12 | Finance | Local hosting where possible; price reviews; USD reserves | Hosting cost +20% |
-| AI cost or provider change | 3 | 3 | 9 | CTO | Usage limits, caching, provider adapter, cost alerts | AI cost > 8% of revenue |
+| AI cost or model change (self-hosted) | 3 | 3 | 9 | CTO | Usage limits, caching, small-model routing, GPU capacity planning, eval gate before any model change, cost alerts | AI cost > 8% of revenue |
 | Regulatory change | 2 | 3 | 6 | Legal | Watch regulators; trade associations | New rule published |
 
 ### 11.2 Incident severity (company-wide, not only technical)
@@ -1503,7 +1504,7 @@ Alternatives considered · Risk of not doing it · Approver (per 3.4)
 | 12 | Hiring plan and handbook (BZ40); board and investor templates (BZ42) | Quality, DevOps (P9, P10) |
 | 13 | First MBR (BZ44); launch gate review (19.1) | Docs refresh, launch readiness (P11, P12) |
 
-### 18.2 The first year, month by month (IQskool)
+### 18.2 The first year, month by month (IQSkool)
 
 | Month | Focus | Key outputs |
 |---|---|---|
@@ -1514,9 +1515,9 @@ Alternatives considered · Risk of not doing it · Approver (per 3.4)
 | 5 | Family launch | Family plan; referral programme; exam-season campaign |
 | 6 | First hires | Sales lead, CSM; playbooks handed over; mid-year review |
 | 7 | Olympiad build-up | Sponsors signed; rules published; registrations open |
-| 8 | Q-Olympiad season 1 | Event delivered safely; results and certificates; sponsor reports |
+| 8 | Olympiad season 1 | Event delivered safely; results and certificates; sponsor reports |
 | 9 | Scale one channel | School field sales; partner channel tested; content coverage complete |
-| 10 | Teachers | edNet Pro; teacher circles; tutor marketplace pilot |
+| 10 | Teachers | EdNet Pro; teacher circles; tutor marketplace pilot |
 | 11 | Raise prep | Data room complete; investor pipeline; audit-ready books |
 | 12 | Seed round and plan | Seed closed; year-2 plan and budget; strategy offsite |
 
@@ -1537,7 +1538,7 @@ Alternatives considered · Risk of not doing it · Approver (per 3.4)
 | November | Annual plan drafted | Budget approved by board | Year-end reviews |
 | December | Year review all-hands | Year-end preparation | Policies re-acknowledged |
 
-Add the seasons of your market: for IQskool, term starts (September, January, April), exam seasons (WAEC May–June, JAMB March–April) and the Olympiad season.
+Add the seasons of your market: for IQSkool, term starts (September, January, April), exam seasons (WAEC May–June, JAMB March–April) and the Olympiad season.
 
 ## Part 19. Checklists
 

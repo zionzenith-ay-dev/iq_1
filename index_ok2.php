@@ -1009,7 +1009,7 @@
           <div class="price-card">
             <div class="plan-name">Elite</div>
             <p class="text-muted small">For serious builders</p>
-            <div class="plan-price price-cell" data-base="9500">₦9,500<span>/mo</span></div>
+            <div class="plan-price price-cell" data-base="6500">₦6,500<span>/mo</span></div>
             <ul class="plan-feats">
               <li><i class="fas fa-check-circle"></i> Everything in Pro</li>
               <li><i class="fas fa-check-circle"></i> Priority TechKids cert prep</li>
@@ -1023,13 +1023,44 @@
             <span class="pop-badge" style="background:#c8901a;">Founding Genius</span>
             <div class="plan-name">Genius</div>
             <p class="small" style="color:rgba(255,255,255,.7);">Lock in early, grow with us</p>
-            <div class="plan-price price-cell" data-base="18000">₦18,000<span>/mo</span></div>
+            <div class="plan-price price-cell" data-base="9000">₦9,000<span>/mo</span></div>
             <ul class="plan-feats">
               <li><i class="fas fa-check-circle"></i> Everything in Elite</li>
               <li><i class="fas fa-check-circle"></i> First access to every new addon</li>
               <li><i class="fas fa-check-circle"></i> Price locked for 12 months</li>
             </ul>
             <a href="#" class="btn w-100" style="background:#c8901a;color:#fff;">Go Genius</a>
+          </div>
+        </div>
+      </div>
+      <!-- Bulk plans: families, teachers, schools -->
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="price-card">
+            <div class="plan-name">Family</div>
+            <p class="small text-muted">2 children</p>
+            <div class="plan-price">₦7,500<span>/mo</span></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="price-card">
+            <div class="plan-name">Family Plus</div>
+            <p class="small text-muted">3–5 children</p>
+            <div class="plan-price">₦12,500<span>/mo</span></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="price-card">
+            <div class="plan-name">Teacher Pro</div>
+            <p class="small text-muted">EdNet for educators</p>
+            <div class="plan-price">₦5,000<span>/mo</span></div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="price-card">
+            <div class="plan-name">School</div>
+            <p class="small text-muted">All modules for learners and teachers</p>
+            <div class="plan-price">₦3,500<span>/learner/yr</span></div>
           </div>
         </div>
       </div>
@@ -1076,7 +1107,7 @@
             <div class="accordion" id="faqAccordion">
               <div class="accordion-item">
                 <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">What ages is IQSkool designed for?</button></h2>
-                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Our core programs serve students from age 8 through 18, with content adapted by grade band across both StudyMate and TechKids.</div></div>
+                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body">Our core programs serve students from age 5 through 18, with content adapted by grade band across both StudyMate and TechKids.</div></div>
               </div>
               <div class="accordion-item">
                 <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">Can one account manage multiple children?</button></h2>
