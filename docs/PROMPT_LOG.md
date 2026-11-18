@@ -287,6 +287,32 @@
 
 ---
 
+#### PL-012 — Billing and Paystack checkout, plan-gated modules, paid courses and resources, tutor marketplace
+
+**Prompt (verbatim):**
+
+> now build billing and Paystack checkout (step 0.9) then ensure the subscription plans are effective for ( study mate, exam prep, mind games, Olympiad) then the courses are solo booking, and ebooks or software are 1-off payment for any student. Courses and all activities have time limit 3 months 6 months or annual.
+>
+> Then the top 3%, 10% and 20% appraised tutor that have completed required courses can launch own subjects in study mate to earn royalties or match with direct students for live tutoring for any exam with 3 to 6 months tenure.
+
+**Interpretation and assumptions**
+- "Time limit 3, 6 or annual" = every purchase buys a fixed term, paid upfront, no auto-renewal. Kept the fixed discounts (6 months −10%, 12 months −20%) and priced 3 months at 3 × monthly with no discount.
+- "Effective for StudyMate, ExamPrep, MindGames, Olympiad" = plans now gate learner pages by tier (Free limited, Pro full, Elite adds Olympiad qualifiers and tutor subjects, Genius adds finals and a tutoring discount).
+- "Solo booking" courses = each EdNet course is bought on its own for 3/6/12 months. Course prices are provisional (D-16).
+- "1-off payment for any student" = a guardian (or an 18-year-old) can buy an own eBook/software item for any child, for a term, without needing a plan.
+- "Top 3%, 10% and 20%" = three tiers (Platinum, Gold, Silver) by appraisal rank, all eligible; tier sets the royalty share, platform fee and capacity. Required courses: Safeguarding Essentials, Assessment for Learning, Lesson Planning that Works. Self-appraisals don't count; tutors are appraised by a school or the IQSkool tutor network.
+- Royalties = usage-weighted share of each learner's monthly plan revenue. Percentages are proposals (D-17).
+
+**Verification**
+- Migrations 160–162 and 182–184 applied on MariaDB 11.8; price book and demo seeds loaded.
+- `scripts/auth-smoke.php`: all 124 checks pass on repeated runs (adds plan gates, failed and successful mock payments, no double grant, ledger balance, receipts, Resource Hub purchase, invalid webhook, course booking, tutor eligibility, subject review, matching, booking → payouts, royalties).
+- PHPUnit (term pricing, webhook signatures, tier thresholds), `smoke-test.php`, `scaffold.py --check/--orphans`, Chromium screenshots of checkout, family plans, find-a-tutor and tutor home.
+- Real Paystack calls were not made (no keys in this environment); the adapter follows Paystack's documented initialise/verify/webhook API and is covered by the mock path.
+
+**Outputs:** see the commit messages after `5ae4c7f`
+
+---
+
 ## Part B — Product prompt registry (self-hosted AI)
 
 These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag_prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.

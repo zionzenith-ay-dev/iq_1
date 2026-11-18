@@ -16,7 +16,37 @@
 | `bulk.teacher_pro` | Teacher Pro | educator / month | ₦5,000 | EdNet Pro limits |
 | `seat.school` | School | learner / year | ₦3,500 | All learner modules + EdNet for the school's teachers; invoiced, billable per term |
 
-Tenures: monthly, 6 months (−10%, `discount_bps` 1000), 12 months (−20%, 2000), and per-term for schools. Non-NGN prices: pending decision D-02.
+**Terms (step 0.9, 18 Nov 2026):** everything is bought for a fixed term of **3, 6 or 12 months**, paid upfront, with **no automatic renewal** — the parent (or adult) chooses to extend. 3 months = 3 × the monthly price; 6 months −10% (`discount_bps` 1000); 12 months −20% (2000). Monthly prices stay as the list price on the pricing page but are not sold at checkout. Schools are invoiced per learner per year (step 2.5). Non-NGN prices: pending decision D-02.
+
+### 1a. What each plan unlocks (`cat_products.features.modules`)
+
+| Plan | StudyMate | ExamPrep | MindGames | Olympiad | Also |
+|---|---|---|---|---|---|
+| Free | Limited (1 subject; practice, diagnostic) | Limited (overview, 2 mocks/month later) | Limited (chess, Q-Maths) | Daily challenge | — |
+| Pro | Full (roadmap, review, labs, AI helper) | Full (mocks, CBT, reports) | Full (leagues, tournaments, Q-Code, word tiles, Q-Lang) | Monthly contests | TechKids Pro courses |
+| Elite | Full | Full | Full | + qualifiers | **Tutor StudyMate subjects** |
+| Genius | Full | Full | Full | All, incl. finals | Tutor subjects; **10% off live tutoring**; price lock |
+| Family / Family Plus | Pro level for each covered child | Pro | Pro | Monthly | Family Plus: tutor subjects |
+
+Learner pages declare `requires` in `config/dashboards.json`; `dashboard_page()` shows an upgrade panel instead of the page when the learner's plan is lower (children are told to ask a parent). The learner's plan and end date show in the top bar.
+
+### 1b. One-off items (all time-limited)
+
+| Item | Price | Access | Who pays |
+|---|---|---|---|
+| EdNet course (booked one at a time) | 3 months ₦5,000 for educator, school-leader and management courses; ₦3,000 for parent, children's-home and special-needs courses; 6 and 12 months by the term rule (₦9,000 / ₦16,000 and ₦5,400 / ₦9,600) — **provisional, decision D-16** | Lessons, checks and certificate until the end date; progress is kept if they book again | The educator or parent |
+| Resource Hub own item (eBook, eWorkbook, software) | `rs_items.price_minor` is the 3-month price; 6 and 12 months by the term rule | `rs_library_items.expires_at` for the chosen child (or the adult) | A guardian, or a learner aged 18 |
+| Live tutoring | Tutor's monthly rate × 3 or 6 months (Genius: −10%) | Booking `starts_on`–`ends_on` | A guardian |
+
+### 1c. Checkout flow
+
+1. `/checkout?type=plan|course|resource|tutoring&…&months=3|6|12` → `billing_quote()` builds the lines (family bundles add one ₦0 line per covered child).
+2. **Pay** → `checkout_create()`: open invoice, lines with `item_type`/`item_ref`/`learner_id`/`term_months`, pending payment, unique reference → Paystack `transaction/initialize` → hosted checkout (card, bank, USSD, transfer).
+3. Paystack returns to `/checkout/return?reference=…` **and** posts the signed webhook `/webhooks/paystack`. Both call `billing_confirm()`, which **verifies with `transaction/verify`**, checks amount and currency, then — once, under a row lock — marks the invoice paid, grants entitlements, writes the ledger and emails the receipt.
+4. Renewals extend from the current end date of the same plan or course.
+5. Local machines without a key use the mock gateway `/dev/paystack` (`PAYSTACK_MOCK=1`, `APP_ENV=local`).
+
+Go-live: set `PAYSTACK_SECRET` (`sk_test_…` first, then `sk_live_…`), register the webhook URL `<APP_URL>/webhooks/paystack` in the Paystack dashboard, and run a ₦100 live test.
 
 ## 2. Subscriptions
 
@@ -56,6 +86,15 @@ MRR movements (new, expansion, contraction, churn, reactivation), ARPA by plan, 
 - **Affiliate commissions:** non-recurring revenue recorded from `rs_affiliate_conversions` when approved; reconciled monthly against partner statements; reversals create reversing ledger entries. Reported separately from MRR.
 - Decisions: which items each plan includes and one-off prices (D-14); partner terms (D-15).
 
+## 9c. Tutor marketplace (step 4.x, brought forward)
+
+- **Who:** tutors in the **top 3% (Platinum), 10% (Gold) or 20% (Silver)** of educators ranked by their latest signed-off, non-self appraisal (appraiser's average rating), who have completed **Safeguarding Essentials, Assessment for Learning, and Lesson Planning that Works**. Tutors are appraised by a school or by the IQSkool tutor network (an organisation of type `tutor_org`). Tiers are recalculated whenever a tutor opens their dashboard; a tutor who drops out of the top 20% is paused.
+- **Live tutoring:** parents search by child, exam (any ExamPrep exam) and subject; matches are ranked by subject match, tier, appraisal score and spare capacity. Bookings are **3 or 6 months**, paid upfront. Platform fee 15% / 20% / 25% (Platinum / Gold / Silver); the rest is scheduled as equal monthly payouts (`en_payouts`, source `booking`). Capacity: 30 / 20 / 10 learners.
+- **Tutor StudyMate subjects:** eligible tutors create subjects (level, optional exam, units), submit for review; authors publish or request changes. Published subjects appear for learners on plans with `tutor_subjects` (Elite, Genius, Family Plus).
+- **Royalties:** monthly (`scripts/royalties-run.php`, or Finance → Payouts): for each learner with a plan, the share of their StudyMate minutes spent in a tutor's subject × that learner's monthly plan revenue × the tutor's share (50% / 40% / 30%). Lines in `en_royalty_lines`; payouts in `en_payouts` (source `royalty`).
+- **Ledger:** tutoring payments split into `revenue:sales` (fee) and `payable:tutors`.
+- **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout method (Paystack Transfers recommended) and tutor KYC.
+
 ## 10. Tests required
 
-Paid, failed, duplicate webhook, refund, renewal, Resource Hub one-off purchase and affiliate conversion reversal, dunning to grace to Free, upgrade with proration, Family child limit, school seats reassignment, VAT on invoice.
+Built and passing (`scripts/auth-smoke.php`, `tests/Feature/BillingRulesTest.php`): paid, failed, repeated confirmation (no double grant), invalid webhook signature, ledger balances, renewal extends the end date, course booking with access end date, Resource Hub one-off purchase, plan gates by tier, tutoring booking → payouts, royalties. Still to write: refund, renewal, Resource Hub one-off purchase and affiliate conversion reversal, dunning to grace to Free, upgrade with proration, Family child limit, school seats reassignment, VAT on invoice.

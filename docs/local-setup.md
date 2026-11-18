@@ -196,6 +196,10 @@ Arguments after `--` are passed to the script.
 | 27 | `parent@demo` → **Add a child** with a picture password → **Devices** → **Trust this device** → sign out → `/child-login` | The child appears; tapping the 4 pictures opens the learner home; 5 wrong tries lock it and email the parent |
 | 28 | `parent@demo` → **Reports** → Tolu → each report type → **Create link** | Charts and tables; the link opens in a private window without signing in, shows the first name only, and stops working after **Turn off** |
 | 29 | `teacher@demo` → **Courses** → any course → finish all lessons (2 of 3 correct each) | Certificate with an IQS-… code; `/verify-certificate?code=…` says **Valid certificate** |
+| 31 | `parent@demo` → **Family plan** → Ada → Pro → 3 months → Pay → **Simulate successful payment** | Receipt page; Ada's plan shows Pro until 3 months from today; the receipt is under **Billing** |
+| 32 | Sign in as Ada (child login) → open **Mocks** or **TechKids** | Pages open; before paying they showed "This needs the Pro plan" |
+| 33 | `teacher@demo` → **Courses** → an unbooked course → 3 months → pay | Course page shows "Your access runs until …" |
+| 34 | `parent@demo` → **Find a tutor** → WAEC → book 3 months → pay | Booking **Active**; `tutor@demo` sees the learner under **Students** and three monthly payouts under **Payouts** |
 | 30 | `school@demo` → **Appraisal cycles** → open a cycle → `teacher@demo` self-review → school **Review** and sign → teacher acknowledges | Status moves to **Signed off**; evidence, goals and observations show on both sides |
 
 ```bash
@@ -225,6 +229,10 @@ Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in
 | `finance@demo.iqskool.test` | `/finance` | Staff: finance |
 
 **Children without email (step 0.7b):** Ada (6) and Kemi (8). Sign in as `parent@demo…` (Ada) or `teacher@demo…` (Kemi), open **Devices** and choose **Trust this device**, sign out, then open `/child-login`: Ada taps **lion, moon, star, football**; Kemi's PIN is **4826**.
+
+**Payments (mock):** without `PAYSTACK_SECRET`, checkout sends you to a local **Paystack test checkout** (`/dev/paystack`) where you choose success or failure — no money moves. With Paystack test keys (`sk_test_…`) you get Paystack's real hosted test checkout (test cards in Paystack's docs). Tolu has Elite for 12 months; Ada and Kemi are on Free, so their Pro pages show an upgrade panel.
+
+**Tutor marketplace:** `tutor@demo…` is a Platinum tutor (appraised by `school@demo…` in the Demo Tutor Network, with the required courses) with a live WAEC/JAMB/BECE/NECO listing and one published subject. As `parent@demo…` open **Find a tutor**, pick WAEC, book 3 or 6 months and pay. `author@demo…` reviews tutor subjects under **Review queue**.
 
 **Demo activity:** Tolu (via `parent@demo…` → **Reports**) has 90 days of study, MindGames and Olympiad data; Kemi has some. Demo Academy (`school@demo…`) can open an appraisal cycle for `teacher@demo…` under **Appraisal cycles**.
 

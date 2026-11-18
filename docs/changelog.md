@@ -6,6 +6,10 @@
 ## Unreleased
 
 ### Added
+- **Billing and Paystack checkout (step 0.9):** every plan, course, Resource Hub item and tutoring booking is bought for 3, 6 or 12 months (tutoring 3 or 6), paid upfront with no auto-renewal; Paystack verify + signed webhook, idempotent confirmation, ledger, receipts, billing pages; local mock gateway.
+- **Plans now control access** to StudyMate, ExamPrep, MindGames, Olympiad and TechKids pages (upgrade panel when the plan is too low; plan and end date in the top bar).
+- **Courses are booked individually** with an access end date; **eBooks and software** are one-off purchases for a child or an adult.
+- **Tutor marketplace:** top 3% / 10% / 20% appraised tutors with the required courses can be matched for live tutoring for any exam (3 or 6 months) and publish StudyMate subjects that earn monthly royalties.
 - **Child sign-in (step 0.7b):** parents add children with a PIN or picture password, trust family devices, and children sign in from a profile picker; lockout emails the parents.
 - **Social sign-in hardened:** verified ID tokens (Google, LinkedIn), Facebook `appsecret_proof`, one redirect URI, link and unlink providers on `/account/security`, `scripts/oauth-check.php`.
 - **Reports:** study, MindGames and Olympiad reports for parents and learners with charts, tables, print, and expiring read-only share links (`/report`).

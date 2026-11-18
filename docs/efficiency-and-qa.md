@@ -86,6 +86,16 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | F-23 | `/parent/reports` (on demand) · planned weekly report email (`weekly-parent-report.php`) | Same data, two outputs | **Keep** both, built from `report_build()` only | — | ◐ |
 | F-24 | `svg_*_chart()` in `view_functions.php` · placeholder `public/assets/js/charts.js` | Two chart approaches | **Keep** server-side SVG (no JS, CSP-safe); delete `charts.js` unless an interactive chart is needed | P3 | ☐ |
 
+### Added 18 Nov 2026 (billing and marketplace)
+
+| ID | Files | Overlap | Action | Pri | Status |
+|---|---|---|---|---|---|
+| F-25 | Price book rows (plans, courses) · `billing_term_amount()` for Resource Hub items | Two ways to price a term | **Merge**: create `cat_products` rows for priced Resource Hub items (kind `resource`) so every price is in the price book | P2 | ☐ |
+| F-26 | `price_book.sql` appended by hand · `scripts/dev/generators/gen_seeds.py` | Generator no longer matches the seed | **Keep** the seed as the source; delete the price-book part of the generator | P3 | ☐ |
+| F-27 | `bil_entitlements` (plans, courses, resources) · `rs_library_items.expires_at` · `en_cpd_enrollments` | Access stored in three places for resources and courses | **Rework**: entitlements decide access; library and enrolment rows hold progress only | P2 | ◐ |
+| F-28 | Placeholder `includes/ednet_marketplace_functions.php` · new `marketplace_functions.php` | Same feature | **Merged** (placeholder removed) | — | ✅ |
+| F-29 | `en_appraisals` used for school appraisal **and** marketplace ranking | One record, two purposes | **Keep**, but document that marketplace uses only signed-off, non-self appraisals | — | ✅ |
+
 ## 5. QA checks (run before every push)
 
 | Check | Command | Expected | Result (18 Nov 2026) |
@@ -95,7 +105,7 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | No stale placeholders | `python3 scaffold.py --orphans` | empty | ✅ |
 | Unit + feature tests | `composer test` | no failures | ✅ 479 tests: 337 pass, 142 incomplete placeholders, 0 failures |
 | Public pages, dashboards need sign-in | `composer smoke` (site running) | `All checks passed` | ✅ 74 URLs + 166 dashboard entries |
-| Sign-in, child login, consent, 2FA, reset, roles, social, reports, courses, appraisal | `composer smoke:auth` (site + demo data) | `All auth checks passed.` | ✅ 98 checks |
+| Sign-in, child login, consent, 2FA, reset, roles, social, reports, courses, appraisal, billing, marketplace | `composer smoke:auth` (site + demo data) | `All auth checks passed.` | ✅ 124 checks |
 | Migrations apply on a clean database | `make fresh` or `composer migrate` on an empty DB | no errors | ✅ 178 files → 70 applied, 108 placeholders skipped |
 
 ### Review checklist for every pull request

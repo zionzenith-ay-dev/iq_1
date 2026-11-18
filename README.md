@@ -27,7 +27,7 @@ IQSkool is an EdTech SaaS for learners aged **5–18** in Nigeria, the rest of A
 | Teacher Pro | ₦5,000 per month |
 | School | ₦3,500 per learner per year |
 
-6 months −10%, 12 months −20%. Prices live in the database price book (`database/seeds/reference/price_book.sql`), never in code.
+Everything is bought for **3, 6 or 12 months** (3 months = 3 × monthly; 6 months −10%, 12 months −20%), paid upfront through Paystack, no automatic renewal. EdNet courses are booked one at a time; Resource Hub eBooks and software are one-off purchases; live tutoring with top-appraised tutors runs 3 or 6 months. Prices live in the database price book (`database/seeds/reference/price_book.sql`), never in code.
 
 ## Technology
 
