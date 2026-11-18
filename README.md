@@ -116,6 +116,7 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 | [local-setup.md](docs/local-setup.md) | Run and test IQSkool locally |
 | [build-guide.md](docs/build-guide.md) | Conventions and how to add pages, handlers, migrations, modules |
 | [CLIENT_REQUIREMENTS.md](docs/CLIENT_REQUIREMENTS.md) | Requirements, KPIs, pricing, risks, open decisions |
+| [bipnov-vs-iqskool.md](docs/bipnov-vs-iqskool.md) | Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features |
 | [efficiency-and-qa.md](docs/efficiency-and-qa.md) | Duplicates and overlaps to merge or rework; QA checks before every push |
 
 | Product | Architecture and build | Quality and ops | Business |

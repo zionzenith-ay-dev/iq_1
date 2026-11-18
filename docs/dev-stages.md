@@ -8,8 +8,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** scaffold.py creates the skeleton; README links every doc; ADRs 001–003 exist
 
-26 files:
+28 files:
 
+- `docs/bipnov-vs-iqskool.md` — Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features
 - `docs/build-guide.md` — Build guide and conventions (D11)
 - `docs/business-plan.md` — Business plan (D26)
 - `docs/business/README.md` — Business docs (BZ prompts)
@@ -28,6 +29,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `legacy/README.md` — Legacy pages (index_ok2.php, nav.php) move here in step 0.1
 - `scripts/dev/generators/README.md` — What each one-off generator produced; do not re-run
 - `scripts/dev/generators/build_dashboards_json.py` — One-off generator (reference only): build_dashboards_json
+- `scripts/dev/generators/comparison/model.py` — Planning model behind docs/bipnov-vs-iqskool.md
 - `scripts/dev/generators/content_gen.py` — One-off generator (reference only): content_gen
 - `scripts/dev/generators/content_tk.py` — One-off generator (reference only): content_tk
 - `scripts/dev/generators/gen_migrations.py` — One-off generator (reference only): gen_migrations

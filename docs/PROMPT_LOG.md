@@ -313,6 +313,21 @@
 
 ---
 
+#### PL-013 — Comparison of Bipnov and IQSkool
+
+**Prompt (summary; the full Bipnov System Design Document was pasted with it):** write the comparison of the two SaaS products, Bipnov and IQSkool: stack, development cost, operating cost and revenue for the first 3 years, with a clear value and impact assessment and the complementary features.
+
+**Interpretation and assumptions**
+- IQSkool figures reuse its business plan (₦14m MRR at month 12 after launch), team plan (CLIENT_REQUIREMENTS §15) and GPU plan; Year 1 starts 1 Dec 2026 and includes the build before the 19 Apr 2027 launch.
+- The Bipnov design document has no prices or volumes, so its revenue drivers are stated planning assumptions (§13 of the doc). Bipnov is assumed to trade all of Year 1, and its build to date is treated as sunk cost.
+- Go-to-market is excluded from "contribution"; ₦1,550 = $1.
+
+**Verification:** every table comes from `scripts/dev/generators/comparison/model.py`; derived indicators (margins, break-even, peak funding) were recomputed from the model.
+
+**Outputs:** `docs/bipnov-vs-iqskool.md`
+
+---
+
 ## Part B — Product prompt registry (self-hosted AI)
 
 These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag_prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.

@@ -693,6 +693,7 @@ add("scripts/dev/totp.php", "script", 0, "0.7", "LOCAL ONLY: enrol/print TOTP co
 add("scripts/dev/mail-last.php", "script", 0, "0.7", "LOCAL ONLY: print the newest email written by the log mail driver")
 add("scripts/dev/setup-env.php", "script", 0, "0.2", "composer setup: create .env with a random APP_KEY")
 add("scripts/auth-smoke.php", "script", 0, "0.7", "End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)")
+add("scripts/dev/generators/comparison/model.py", "text", 0, "0.1", "Planning model behind docs/bipnov-vs-iqskool.md")
 for g in ["cpd/c1", "cpd/c2", "cpd/c3", "cpd/build"]:
     add(f"scripts/dev/generators/{g}.py", "text", 2, "2.4", f"Course content generator (reference only): {g}")
 for g in ["build_dashboards_json", "gen_migrations", "gen_seeds", "content_gen", "content_tk", "gen_pages"]:
@@ -780,7 +781,8 @@ for f, phase, step, desc in [
     ("tracking-plan.md", 1, "1.4", "Tracking plan (P19)"), ("integrations.md", 3, "3.5", "Integrations (P20)"),
     ("localisation.md", 0, "0.3", "Localisation"), ("local-setup.md", 0, "0.2", "Local setup and how to test"),
     ("resource-hub.md", 2, "2.7", "Resource Hub module and affiliate policy"),
-    ("efficiency-and-qa.md", 0, "0.8", "Duplicates and overlaps to merge or rework; QA checks"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
+    ("efficiency-and-qa.md", 0, "0.8", "Duplicates and overlaps to merge or rework; QA checks"),
+    ("bipnov-vs-iqskool.md", 0, "0.1", "Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
     ("events/README.md", 0, "0.3", "Domain event payloads"), ("business/README.md", 0, "0.1", "Business docs (BZ prompts)"),
     ("decisions/ADR-000-template.md", 0, "0.1", "ADR template"), ("decisions/ADR-001-php-mariadb.md", 0, "0.1", "ADR-001"),
     ("decisions/ADR-002-payments.md", 0, "0.1", "ADR-002"), ("decisions/ADR-003-self-hosted-ai.md", 0, "0.1", "ADR-003"),
