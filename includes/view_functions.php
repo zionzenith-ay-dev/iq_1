@@ -6,21 +6,23 @@
 declare(strict_types=1);
 
 /** Render templates/<name>.php with the given variables. */
-function view(string $name, array $data = []): void
+function view(string $__template, array $__data = []): void
 {
-    $file = IQS_ROOT . '/templates/' . $name . '.php';
-    if (!is_file($file)) {
-        throw new RuntimeException("Template not found: $name");
+    $__file = IQS_ROOT . '/templates/' . $__template . '.php';
+    if (!is_file($__file)) {
+        throw new RuntimeException("Template not found: $__template");
     }
-    extract($data, EXTR_SKIP);
-    require $file;
+    unset($__data['__file'], $__data['__template'], $__data['__data']);
+    extract($__data);   // template variables; the function's own locals use a __ prefix so nothing is skipped
+    unset($__data);
+    require $__file;
 }
 
 /** Return a rendered template as a string. */
-function render(string $name, array $data = []): string
+function render(string $template, array $data = []): string
 {
     ob_start();
-    view($name, $data);
+    view($template, $data);
     return (string) ob_get_clean();
 }
 
@@ -51,4 +53,26 @@ function public_page(array $page, callable $body): void
     view('header', ['page' => $page]);
     $body();
     view('footer', ['page' => $page]);
+}
+
+/** Errors and old input saved by a handler for a form (read once). @return array{0:array,1:array} */
+function form_state(string $form): array
+{
+    if (session_status() !== PHP_SESSION_ACTIVE && !isset($_COOKIE[(string) config('security.session_name')])) {
+        return [[], []];
+    }
+    session_boot();
+    $state = $_SESSION['forms'][$form] ?? ['errors' => [], 'old' => []];
+    unset($_SESSION['forms'][$form]);
+    return [$state['errors'], $state['old']];
+}
+
+/** Save errors and old input for a form, then redirect back to it. */
+function form_fail(string $form, array $errors, array $old, string $redirect): never
+{
+    session_boot();
+    unset($old['_csrf'], $old['website']);
+    $_SESSION['forms'][$form] = ['errors' => $errors, 'old' => $old];
+    flash('error', t('common.validation.form_errors'));
+    redirect($redirect);
 }

@@ -33,6 +33,11 @@ function session_boot(): void
     if (session_status() === PHP_SESSION_ACTIVE || PHP_SAPI === 'cli') {
         return;
     }
+    if (headers_sent($file, $line)) {
+        // Sessions must start before output; bootstrap resumes existing sessions early, pages with forms call csrf_token() first.
+        app_log('error', 'session_after_output', ['file' => str_replace(IQS_ROOT, '', $file), 'line' => $line]);
+        return;
+    }
     $redis = (string) config('redis.url');
     if ($redis !== '' && extension_loaded('redis')) {
         ini_set('session.save_handler', 'redis');

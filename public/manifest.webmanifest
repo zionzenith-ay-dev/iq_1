@@ -1,8 +1,10 @@
 {
   "name": "IQSkool",
   "short_name": "IQSkool",
-  "start_url": "/learn",
+  "description": "Learn, practise, compete and teach better — in one safe account.",
+  "start_url": "/",
   "display": "standalone",
-  "description": "PLACEHOLDER",
-  "icons": []
+  "background_color": "#ffffff",
+  "theme_color": "#DB2E9A",
+  "icons": [{ "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }

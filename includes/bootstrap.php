@@ -116,4 +116,7 @@ set_exception_handler(static function (Throwable $e): void {
 
 if (PHP_SAPI !== 'cli') {
     send_security_headers();
+    if (isset($_COOKIE[(string) config('security.session_name')])) {
+        session_boot();   // resume an existing session before any output (flash messages, CSRF, sign-in)
+    }
 }
