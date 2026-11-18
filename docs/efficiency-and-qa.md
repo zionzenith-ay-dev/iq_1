@@ -75,6 +75,17 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | F-17 | Email: `templates/emails/otp.php` (placeholder) · `verify-email.php` | Phone OTP vs email link | **Keep** (different channel, step 0.7 phone). Reuse `mail_html_layout()` for every email | — | ✅ |
 | F-18 | `.brand` styles in `marketing.css` and `dashboard.css` | Same component | **Merge** into `components.css` | P3 | ☐ |
 
+### Added 18 Nov 2026 (child login, reports, appraisal, courses)
+
+| ID | Files | Overlap | Action | Pri | Status |
+|---|---|---|---|---|---|
+| F-19 | `scripts/auth-smoke.php` covers sign-in **and** reports, courses, appraisal | One script now tests several modules | **Rework**: split into `scripts/smoke/*.php` per module with a shared HTTP helper when it passes ~150 checks | P3 | ☐ |
+| F-20 | Course text in `content/ednet/cpd/*/course.json` · `ednet_cpd_courses.sql` · `scripts/dev/generators/cpd/c*.py` | Course list in three places | **Generate**: JSON is the source; the seed is generated from it; the generator files are reference only | P2 | ◐ |
+| F-21 | `profile_functions.php` (child profiles) · `auth_functions.php` (`auth_band`, learner registration) | Learner profile creation in two places | **Merge** learner-profile inserts into one `profile_create()` | P2 | ☐ |
+| F-22 | Certificates: `en_credentials` (EdNet, signed) · `ol_results.certificate_code` (Olympiad, unsigned) | Two certificate systems | **Merge**: issue Olympiad certificates through `cred_issue()` when step 3.1 publishes results | P2 | ☐ |
+| F-23 | `/parent/reports` (on demand) · planned weekly report email (`weekly-parent-report.php`) | Same data, two outputs | **Keep** both, built from `report_build()` only | — | ◐ |
+| F-24 | `svg_*_chart()` in `view_functions.php` · placeholder `public/assets/js/charts.js` | Two chart approaches | **Keep** server-side SVG (no JS, CSP-safe); delete `charts.js` unless an interactive chart is needed | P3 | ☐ |
+
 ## 5. QA checks (run before every push)
 
 | Check | Command | Expected | Result (18 Nov 2026) |
@@ -84,7 +95,7 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | No stale placeholders | `python3 scaffold.py --orphans` | empty | ✅ |
 | Unit + feature tests | `composer test` | no failures | ✅ 479 tests: 337 pass, 142 incomplete placeholders, 0 failures |
 | Public pages, dashboards need sign-in | `composer smoke` (site running) | `All checks passed` | ✅ 74 URLs + 166 dashboard entries |
-| Sign-up, verification, consent, 2FA, reset, roles, social | `composer smoke:auth` (site + demo data) | `All auth checks passed.` | ✅ 52 checks |
+| Sign-in, child login, consent, 2FA, reset, roles, social, reports, courses, appraisal | `composer smoke:auth` (site + demo data) | `All auth checks passed.` | ✅ 98 checks |
 | Migrations apply on a clean database | `make fresh` or `composer migrate` on an empty DB | no errors | ✅ 178 files → 70 applied, 108 placeholders skipped |
 
 ### Review checklist for every pull request

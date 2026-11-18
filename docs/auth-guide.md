@@ -65,7 +65,24 @@ Sign-ins, failed sign-ins, password/2FA changes, device trust, consent changes a
 | Email | `includes/mail_functions.php`, `templates/emails/*` | `log` driver (files) or SMTP (Mailpit locally); header-injection checks |
 | Tests | `tests/Feature/AuthFlowTest.php`, `scripts/auth-smoke.php` | Unit checks (TOTP vectors, encryption, password rules) and a full HTTP journey |
 
-**Still to build:** phone OTP and child PIN / picture login (step 0.7b), trusted devices, remember-me, `/account/security` session list, WebAuthn and IP allow-list for staff (0.10), school SSO (2.5), Apple sign-in, Cloudflare Turnstile.
+**Still to build:** phone OTP, class-code + picture login (needs classes, step 1.7), remember-me, `/account/security` session list, WebAuthn and IP allow-list for staff (0.10), school SSO (2.5), Apple sign-in, Cloudflare Turnstile.
+
+### Child sign-in (step 0.7b, built 18 Nov 2026)
+
+| Part | Where | Rules |
+|---|---|---|
+| Add a child | `/children/add` → `child_add()` | Parent only; first name and month/year of birth (5–17); consent recorded (`cns_consents.method = guardian_account`, migration 180); child joins the parent's household |
+| Sign-in method | `acc_learner_logins` | PIN of 4–6 digits (easy PINs such as 1234 or 1111 refused) or 4 pictures from 12; Argon2id hashed; parent can change it any time (also unlocks) |
+| Trusted devices | `/parent/devices`, `acc_devices` | Random 32-byte device cookie (`iqs_device`, HttpOnly, 180 days), only its SHA-256 stored; parent can remove a device; children can only sign in on a trusted device |
+| Child sign-in | `/child-login` | Profile picker shows only that household's children; 5 wrong tries lock the profile for 15 minutes and email the guardians; per-device rate limit |
+| Child session | `child_login_session()` | Learner dashboard only (`is_child`), 60-minute idle timeout, no adult-only pages, sign-out returns to the picker |
+
+### Social sign-in hardening (18 Nov 2026)
+
+- **One redirect URI** for every provider: `<APP_URL>/auth/oauth/callback` (no query string); the provider is kept in the session with `state`.
+- **Google and LinkedIn:** the ID token is verified (RS256 signature against the provider's JWKS, cached 1 h; issuer; audience; expiry; nonce) before any account is touched. **Facebook:** Graph calls carry `appsecret_proof`.
+- **Linking:** signed-in adults link or unlink providers on `/account/security`; a provider identity can belong to one account only; you can't unlink the last way to sign in; staff can't link.
+- **Go-live check:** `php scripts/oauth-check.php --online` prints the redirect URI and compares config with each provider's discovery document.
 
 ### Decisions taken while building
 

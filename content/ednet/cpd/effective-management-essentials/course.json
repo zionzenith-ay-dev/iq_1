@@ -1,0 +1,196 @@
+{
+ "slug": "effective-management-essentials",
+ "title": "Effective Management Essentials",
+ "audience": "management",
+ "category": "management",
+ "hours": 4,
+ "summary": "For heads of department, school administrators, home managers and team leads: plan, delegate, run meetings and track results.",
+ "status": "published",
+ "outcomes": [
+  "Set clear goals and track a few key measures",
+  "Delegate and run productive meetings",
+  "Give feedback and handle conflict professionally"
+ ],
+ "modules": [
+  {
+   "title": "Goals and key measures",
+   "minutes": 15,
+   "summary": "Good managers make goals clear and track a few numbers that matter.",
+   "key_points": [
+    "Set SMART goals: specific, measurable, achievable, relevant, time-bound.",
+    "Choose three to five key measures (e.g. attendance, results, fee collection, staff absence).",
+    "Review them on a simple dashboard every week or month.",
+    "Celebrate progress and act early on problems."
+   ],
+   "activity": "Write one SMART goal for your team and two measures to track it.",
+   "reflection": "Which numbers would tell you your team is succeeding?",
+   "quiz": [
+    {
+     "q": "SMART goals are…",
+     "options": [
+      "Specific, measurable, achievable, relevant, time-bound",
+      "Secret",
+      "Vague"
+     ],
+     "answer": 0,
+     "why": "SMART makes goals clear."
+    },
+    {
+     "q": "How many key measures should a team track?",
+     "options": [
+      "Three to five",
+      "Fifty",
+      "None"
+     ],
+     "answer": 0,
+     "why": "Focus on a few that matter."
+    },
+    {
+     "q": "Key measures should be reviewed…",
+     "options": [
+      "Regularly",
+      "Once a decade",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Regular review enables action."
+    }
+   ]
+  },
+  {
+   "title": "Delegation",
+   "minutes": 15,
+   "summary": "Delegation develops people and frees managers to lead.",
+   "key_points": [
+    "Delegate outcomes, not just tasks: explain what success looks like and by when.",
+    "Match tasks to people's skills and growth goals.",
+    "Agree check-in points; avoid taking the task back.",
+    "Give credit publicly when delegated work goes well."
+   ],
+   "activity": "Choose one task you do that someone else could do, and delegate it this week.",
+   "reflection": "What stops you delegating more?",
+   "quiz": [
+    {
+     "q": "Good delegation explains…",
+     "options": [
+      "What success looks like and by when",
+      "Nothing",
+      "Only the deadline"
+     ],
+     "answer": 0,
+     "why": "Clarity enables success."
+    },
+    {
+     "q": "Delegation helps…",
+     "options": [
+      "Develop people and free the manager",
+      "Avoid responsibility",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "It builds team capacity."
+    },
+    {
+     "q": "When delegated work goes well…",
+     "options": [
+      "Give credit publicly",
+      "Take the credit",
+      "Say nothing"
+     ],
+     "answer": 0,
+     "why": "Recognition motivates."
+    }
+   ]
+  },
+  {
+   "title": "Meetings that work",
+   "minutes": 15,
+   "summary": "Meetings should lead to decisions and actions, not just discussion.",
+   "key_points": [
+    "Only meet when needed; share the agenda in advance.",
+    "Start and end on time; keep to the agenda.",
+    "Record decisions, owners and deadlines.",
+    "Follow up actions at the start of the next meeting."
+   ],
+   "activity": "Run your next meeting with a written agenda and an action list.",
+   "reflection": "Which regular meeting could be shorter or replaced by a message?",
+   "quiz": [
+    {
+     "q": "A good meeting ends with…",
+     "options": [
+      "Decisions, owners and deadlines",
+      "No outcomes",
+      "A longer agenda"
+     ],
+     "answer": 0,
+     "why": "Actions make meetings useful."
+    },
+    {
+     "q": "Agendas should be shared…",
+     "options": [
+      "In advance",
+      "Never",
+      "After the meeting"
+     ],
+     "answer": 0,
+     "why": "Preparation improves meetings."
+    },
+    {
+     "q": "Actions should be followed up…",
+     "options": [
+      "At the next meeting",
+      "Never",
+      "Only if remembered"
+     ],
+     "answer": 0,
+     "why": "Follow-up ensures delivery."
+    }
+   ]
+  },
+  {
+   "title": "Feedback and conflict",
+   "minutes": 15,
+   "summary": "Managers who give honest, kind feedback and handle conflict early build strong teams.",
+   "key_points": [
+    "Use the SBI model: Situation, Behaviour, Impact.",
+    "Give positive feedback often and corrective feedback privately.",
+    "Address conflict early; listen to each side and focus on the issue, not the person.",
+    "Document serious issues and follow your organisation's procedures."
+   ],
+   "activity": "Prepare SBI feedback for one team member this week.",
+   "reflection": "Is there a conflict in your team you have been avoiding?",
+   "quiz": [
+    {
+     "q": "SBI stands for…",
+     "options": [
+      "Situation, Behaviour, Impact",
+      "Salary, Bonus, Increment",
+      "Start, Begin, Initiate"
+     ],
+     "answer": 0,
+     "why": "SBI keeps feedback factual."
+    },
+    {
+     "q": "Corrective feedback should be given…",
+     "options": [
+      "Privately",
+      "In front of everyone",
+      "By rumour"
+     ],
+     "answer": 0,
+     "why": "Privacy preserves dignity."
+    },
+    {
+     "q": "Conflict should be addressed…",
+     "options": [
+      "Early",
+      "Never",
+      "Only when it explodes"
+     ],
+     "answer": 0,
+     "why": "Early action prevents escalation."
+    }
+   ]
+  }
+ ]
+}

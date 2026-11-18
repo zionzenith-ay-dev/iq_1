@@ -1,0 +1,196 @@
+{
+ "slug": "supporting-learning-at-home",
+ "title": "Supporting Your Child's Learning at Home",
+ "audience": "parents",
+ "category": "parenting",
+ "hours": 2,
+ "summary": "Simple daily habits that help children aged 5–18 learn more, worry less and enjoy school.",
+ "status": "published",
+ "outcomes": [
+  "Set up a learning routine at home",
+  "Talk about learning in ways that build confidence",
+  "Work well with your child's school"
+ ],
+ "modules": [
+  {
+   "title": "A routine that works",
+   "minutes": 10,
+   "summary": "Children learn best with a predictable rhythm: time to rest, eat, play and study.",
+   "key_points": [
+    "Agree a regular study time and place, even if it is a corner of a shared room.",
+    "Short focused sessions beat long ones: 20–30 minutes for younger children.",
+    "Keep phones and TV away during study time.",
+    "Protect sleep: 9–11 hours for primary age, 8–10 for teenagers."
+   ],
+   "activity": "Agree a study time and place with your child this week and stick to it for five days.",
+   "reflection": "What gets in the way of homework time in your home?",
+   "quiz": [
+    {
+     "q": "Short study sessions for young children are about…",
+     "options": [
+      "20–30 minutes",
+      "3 hours",
+      "5 minutes"
+     ],
+     "answer": 0,
+     "why": "Attention spans are shorter for young children."
+    },
+    {
+     "q": "During study time devices should be…",
+     "options": [
+      "Away unless needed for the work",
+      "On for music videos",
+      "Used for games"
+     ],
+     "answer": 0,
+     "why": "Distractions reduce learning."
+    },
+    {
+     "q": "Sleep matters because…",
+     "options": [
+      "It supports memory and mood",
+      "It wastes time",
+      "It doesn't matter"
+     ],
+     "answer": 0,
+     "why": "Rested children learn better."
+    }
+   ]
+  },
+  {
+   "title": "Talking about learning",
+   "minutes": 10,
+   "summary": "How you talk about school shapes how your child sees themselves as a learner.",
+   "key_points": [
+    "Praise effort and strategies, not just marks (\"You kept trying different ways\").",
+    "Ask specific questions: \"What was the most interesting thing you learnt?\"",
+    "Treat mistakes as part of learning, not as failure.",
+    "Avoid comparing siblings or classmates."
+   ],
+   "activity": "Each day this week, ask one specific question about school and listen without correcting.",
+   "reflection": "How do you react to a poor mark, and how might your child feel?",
+   "quiz": [
+    {
+     "q": "Which praise builds a growth mindset?",
+     "options": [
+      "You're so clever",
+      "You worked hard and tried new strategies",
+      "You're better than your brother"
+     ],
+     "answer": 1,
+     "why": "Praising effort encourages persistence."
+    },
+    {
+     "q": "Mistakes should be treated as…",
+     "options": [
+      "Part of learning",
+      "Shameful",
+      "Reasons for punishment"
+     ],
+     "answer": 0,
+     "why": "Mistakes show what to learn next."
+    },
+    {
+     "q": "Comparing children to siblings tends to…",
+     "options": [
+      "Hurt confidence",
+      "Motivate everyone",
+      "Have no effect"
+     ],
+     "answer": 0,
+     "why": "Comparison often discourages."
+    }
+   ]
+  },
+  {
+   "title": "Helping without doing it for them",
+   "minutes": 10,
+   "summary": "Your role is coach, not ghost-writer. Support thinking, then step back.",
+   "key_points": [
+    "Ask \"What do you think the first step is?\" instead of giving answers.",
+    "Help your child break big tasks into small steps with dates.",
+    "Read together daily — in English and your home language.",
+    "Use IQSkool reports to see progress and spot topics to practise."
+   ],
+   "activity": "Read together for 15 minutes on three evenings this week.",
+   "reflection": "When do you step in too quickly?",
+   "quiz": [
+    {
+     "q": "When your child is stuck, a good first move is…",
+     "options": [
+      "Do the work for them",
+      "Ask what they think the first step is",
+      "Tell them to stop"
+     ],
+     "answer": 1,
+     "why": "Questions build independence."
+    },
+    {
+     "q": "Reading in your home language…",
+     "options": [
+      "Supports literacy too",
+      "Harms English",
+      "Is pointless"
+     ],
+     "answer": 0,
+     "why": "Strong home language supports all learning."
+    },
+    {
+     "q": "Big projects are easier when…",
+     "options": [
+      "Broken into small steps with dates",
+      "Done the night before",
+      "Ignored"
+     ],
+     "answer": 0,
+     "why": "Planning reduces stress."
+    }
+   ]
+  },
+  {
+   "title": "Working with the school",
+   "minutes": 10,
+   "summary": "Parents and teachers want the same thing. Regular, respectful contact helps children thrive.",
+   "key_points": [
+    "Attend parent meetings and read school messages.",
+    "Raise concerns early and calmly, with examples.",
+    "Share important changes at home (illness, moves, bereavement) with the teacher.",
+    "Agree one or two shared goals with the teacher and check in on them."
+   ],
+   "activity": "Write one question you would like to ask your child's teacher this term.",
+   "reflection": "How could you and the teacher support one goal together?",
+   "quiz": [
+    {
+     "q": "Concerns are best raised…",
+     "options": [
+      "Early and calmly with examples",
+      "Only at the end of year",
+      "On social media"
+     ],
+     "answer": 0,
+     "why": "Early, specific conversations work best."
+    },
+    {
+     "q": "Telling the teacher about a family bereavement helps because…",
+     "options": [
+      "They can support your child",
+      "It is required",
+      "It changes grades"
+     ],
+     "answer": 0,
+     "why": "Teachers can adapt and support."
+    },
+    {
+     "q": "Shared goals between home and school…",
+     "options": [
+      "Help children progress",
+      "Cause confusion",
+      "Are not useful"
+     ],
+     "answer": 0,
+     "why": "Consistency helps children."
+    }
+   ]
+  }
+ ]
+}

@@ -629,6 +629,44 @@
         "Invoices",
         "Add a child seat"
        ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
       }
      ]
     }
@@ -829,34 +867,11 @@
        ]
       },
       {
-       "path": "/teach/cpd",
-       "label": "Short courses",
-       "icon": "award",
-       "step": "2.4",
-       "summary": "CPD course catalogue",
-       "features": [
-        "Enrol",
-        "Progress"
-       ]
-      },
-      {
-       "path": "/teach/cpd/course",
-       "label": "Course",
-       "icon": "award",
-       "step": "2.4",
-       "summary": "CPD course",
-       "features": [
-        "Lessons",
-        "Practicum"
-       ],
-       "hidden": true
-      },
-      {
        "path": "/teach/certificates",
        "label": "Certificates",
        "icon": "medal",
        "step": "2.4",
-       "summary": "My credentials",
+       "summary": "My certificates and CPD hours",
        "features": [
         "Verifiable links"
        ]
@@ -866,7 +881,7 @@
        "label": "Appraisal",
        "icon": "target",
        "step": "3.4",
-       "summary": "My appraisal: self-review, evidence, sign-off",
+       "summary": "My appraisal: self-review against standards, evidence, goals, sign-off — or a private self-appraisal",
        "features": [
         "Self-review",
         "Evidence",
@@ -883,6 +898,44 @@
         "Public profile",
         "Verification"
        ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
       }
      ]
     },
@@ -1054,13 +1107,63 @@
        ]
       },
       {
-       "path": "/teach/cpd",
-       "label": "Short courses",
+       "path": "/courses",
+       "label": "Courses",
        "icon": "award",
        "step": "2.4",
-       "summary": "CPD courses",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
        "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
         "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/teach/appraisal",
+       "label": "Self-appraisal",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "Private self-appraisal against the IQSkool Educator Standards, with evidence and goals",
+       "features": [
+        "Self-review",
+        "Evidence",
+        "Development goals"
+       ]
+      },
+      {
+       "path": "/teach/certificates",
+       "label": "Certificates",
+       "icon": "medal",
+       "step": "2.4",
+       "summary": "My certificates and CPD hours",
+       "features": [
+        "Verifiable links"
        ]
       }
      ]
@@ -1191,11 +1294,61 @@
        "label": "Staff CPD",
        "icon": "award",
        "step": "3.4",
-       "summary": "Staff CPD",
+       "summary": "Staff course progress, completions and CPD hours",
        "features": [
         "Assign courses",
         "Completion"
        ]
+      },
+      {
+       "path": "/courses",
+       "label": "Courses",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management",
+       "features": [
+        "Course catalogue by audience",
+        "Lessons with quick checks",
+        "Signed certificates and CPD hours"
+       ]
+      },
+      {
+       "path": "/courses/course",
+       "label": "Course",
+       "icon": "award",
+       "step": "2.4",
+       "summary": "Course overview, lessons and progress",
+       "features": [
+        "Outcomes",
+        "Lessons",
+        "Enrol"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/courses/lesson",
+       "label": "Lesson",
+       "icon": "book",
+       "step": "2.4",
+       "summary": "Course lesson with a three-question check",
+       "features": [
+        "Key points",
+        "Activity and reflection",
+        "Quick check"
+       ],
+       "hidden": true
+      },
+      {
+       "path": "/school/appraisal/review",
+       "label": "Appraisal review",
+       "icon": "target",
+       "step": "3.4",
+       "summary": "Appraiser review: ratings, observations, evidence, summary and sign-off",
+       "features": [
+        "Self vs appraiser",
+        "Sign the review"
+       ],
+       "hidden": true
       }
      ]
     },

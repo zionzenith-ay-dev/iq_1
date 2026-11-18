@@ -1,0 +1,196 @@
+{
+ "slug": "trauma-informed-care",
+ "title": "Trauma-Informed Care for Children",
+ "audience": "childrens_homes",
+ "category": "childrens-homes",
+ "hours": 3,
+ "summary": "Understand how trauma affects children's behaviour and learning, and respond in ways that help them heal.",
+ "status": "published",
+ "outcomes": [
+  "Explain how trauma affects the brain and behaviour",
+  "Respond to distress with calm and safety",
+  "Build trust and resilience over time"
+ ],
+ "modules": [
+  {
+   "title": "How trauma affects children",
+   "minutes": 12,
+   "summary": "Abuse, neglect, loss, conflict or displacement can keep a child's stress system on high alert.",
+   "key_points": [
+    "Traumatised children may react with fight, flight or freeze when they feel unsafe.",
+    "Behaviour is often communication of fear or need, not defiance.",
+    "Trauma can affect memory, concentration and learning.",
+    "Healing happens through safe, consistent relationships."
+   ],
+   "activity": "Think of a child whose behaviour puzzles you. What fear or need might be behind it?",
+   "reflection": "How does your own stress show up in your behaviour?",
+   "quiz": [
+    {
+     "q": "Fight, flight or freeze are…",
+     "options": [
+      "Survival responses to feeling unsafe",
+      "Bad manners",
+      "Signs of laziness"
+     ],
+     "answer": 0,
+     "why": "They are automatic stress responses."
+    },
+    {
+     "q": "Challenging behaviour in traumatised children is often…",
+     "options": [
+      "Communication of fear or need",
+      "Deliberate cruelty",
+      "Unchangeable"
+     ],
+     "answer": 0,
+     "why": "Look for the need behind the behaviour."
+    },
+    {
+     "q": "Healing happens mainly through…",
+     "options": [
+      "Safe, consistent relationships",
+      "Strict punishment",
+      "Isolation"
+     ],
+     "answer": 0,
+     "why": "Relationships repair trust."
+    }
+   ]
+  },
+  {
+   "title": "Safety first",
+   "minutes": 12,
+   "summary": "Children cannot learn or heal until they feel safe.",
+   "key_points": [
+    "Keep the environment predictable: routines, warnings before changes.",
+    "Use a calm voice and body; get down to the child's level.",
+    "Avoid triggers where possible (shouting, sudden touch, threats).",
+    "Never use physical punishment or isolation as punishment."
+   ],
+   "activity": "List possible triggers for one child and how you will reduce them.",
+   "reflection": "How do you warn children before changes in routine?",
+   "quiz": [
+    {
+     "q": "Before a change in routine you should…",
+     "options": [
+      "Warn children in advance",
+      "Surprise them",
+      "Say nothing"
+     ],
+     "answer": 0,
+     "why": "Predictability reduces fear."
+    },
+    {
+     "q": "When a child is distressed, adults should…",
+     "options": [
+      "Use a calm voice and body",
+      "Shout louder",
+      "Leave them alone always"
+     ],
+     "answer": 0,
+     "why": "Calm adults help children regulate."
+    },
+    {
+     "q": "Physical punishment for traumatised children…",
+     "options": [
+      "Re-traumatises and must not be used",
+      "Teaches respect",
+      "Is fine occasionally"
+     ],
+     "answer": 0,
+     "why": "It deepens harm."
+    }
+   ]
+  },
+  {
+   "title": "Regulation and connection",
+   "minutes": 12,
+   "summary": "Children learn to calm themselves by being calmed by trusted adults first.",
+   "key_points": [
+    "Co-regulate: stay with the child, breathe slowly, speak softly.",
+    "Name feelings: \"You look scared. You're safe now.\"",
+    "Offer calming tools: a quiet corner, water, a stress ball, drawing.",
+    "Talk about what happened only after the child is calm."
+   ],
+   "activity": "Set up a calm corner with two or three calming tools.",
+   "reflection": "What helps the children in your care calm down?",
+   "quiz": [
+    {
+     "q": "Co-regulation means…",
+     "options": [
+      "An adult helps a child calm down by staying calm with them",
+      "Punishing two children together",
+      "Letting children sort it out alone"
+     ],
+     "answer": 0,
+     "why": "Children borrow adults' calm."
+    },
+    {
+     "q": "When should you discuss what happened?",
+     "options": [
+      "After the child is calm",
+      "During the outburst",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Calm brains can reflect."
+    },
+    {
+     "q": "A calm corner is…",
+     "options": [
+      "A safe space with calming tools",
+      "A punishment room",
+      "A storage area"
+     ],
+     "answer": 0,
+     "why": "It supports self-regulation."
+    }
+   ]
+  },
+  {
+   "title": "Building resilience and caring for carers",
+   "minutes": 12,
+   "summary": "Children recover through belonging, skills and hope — and carers need support too.",
+   "key_points": [
+    "Notice strengths and give children chances to succeed and help others.",
+    "Support identity: culture, language, faith and life-story work.",
+    "Connect children with mentors, education and community.",
+    "Carers need supervision, rest and someone to talk to; secondary trauma is real."
+   ],
+   "activity": "Write one strength for each child in your care and one way to build on it.",
+   "reflection": "Who supports you when the work feels heavy?",
+   "quiz": [
+    {
+     "q": "Resilience grows through…",
+     "options": [
+      "Belonging, skills and hope",
+      "Isolation",
+      "Harsh discipline"
+     ],
+     "answer": 0,
+     "why": "Protective factors build resilience."
+    },
+    {
+     "q": "Life-story work helps children…",
+     "options": [
+      "Understand their history and identity",
+      "Forget the past",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "Identity supports healing."
+    },
+    {
+     "q": "Carers who hear about trauma may experience…",
+     "options": [
+      "Secondary trauma, and need support",
+      "Nothing",
+      "Only happiness"
+     ],
+     "answer": 0,
+     "why": "Carers need care too."
+    }
+   ]
+  }
+ ]
+}

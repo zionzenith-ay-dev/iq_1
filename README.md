@@ -4,7 +4,7 @@
 
 IQSkool is an EdTech SaaS for learners aged **5–18** in Nigeria, the rest of Africa and the diaspora, and for the educators who teach them. It brings together personal study paths, real tech projects, exam practice, brain games, competitions, teacher growth tools and a library of trusted learning resources.
 
-> **Status (November 2026):** pre-launch. The public website, database foundation, local development stack, **secure sign-up and sign-in** (email verification, Google / Facebook / LinkedIn, guardian approval, staff 2FA) and **dashboards for every role** (164 pages with a premium sidebar) are built and tested. The tools inside each dashboard page are built step by step; until then each page shows its purpose and planned features. Launch in Nigeria is planned for **19 April 2027** — see [docs/a0_dev.md](docs/a0_dev.md).
+> **Status (November 2026):** pre-launch. The public website, database foundation, local development stack, **secure sign-up and sign-in** (email verification, Google / Facebook / LinkedIn, guardian approval, staff 2FA) and **dashboards for every role** (164 pages with a premium sidebar) are built and tested, plus **child PIN/picture sign-in**, **shareable study, MindGames and Olympiad reports**, **EdNet appraisal** and **17 EdNet courses with signed certificates**. The other tools inside each dashboard page are built step by step; until then each page shows its purpose and planned features. Launch in Nigeria is planned for **19 April 2027** — see [docs/a0_dev.md](docs/a0_dev.md).
 
 ## Modules
 

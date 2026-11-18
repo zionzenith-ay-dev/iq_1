@@ -1379,4 +1379,8 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 | 177 `acc_users` | `guardian_email` (cleared after consent) | Where to send the approval request |
 | 178 data | `auth.registration` switch on | Step 0.7 shipped |
 
+### Built 18 Nov 2026 (steps 0.7b, 1.5, 2.4, 3.4)
+
+Placeholder migrations now hold real DDL: 094 `an_learning_events` (partitioned by half-year), 106–108 `mg_ratings`/`mg_games`/`mg_game_participants`, 132–137 Olympiad seasons/contests/registrations/results, 148–153 appraisal frameworks/cycles/appraisals/observations/evidence/goals, 123–127 CPD courses/enrolments/log and credentials. Differences from §5: `en_cpd_courses.audience`, `en_cpd_enrollments.completed_modules` (JSON), `en_appraisals.self_submitted_at`/`manager_signed_at`, `en_appraisal_evidence.title`/`indicator_code`, `en_observations.strengths`/`next_steps`, `ol_results.participants`/`award`, `mg_ratings.peak_rating`. New: 179 `rpt_share_links`, 180 consent method `guardian_account`, 181 wider `ol_results.award`.
+
 Until the generated data dictionary replaces §5 (see [efficiency-and-qa.md](./efficiency-and-qa.md) D-02), this table is the reference for these changes; the DDL is in the migration files.

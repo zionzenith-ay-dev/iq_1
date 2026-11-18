@@ -92,7 +92,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-39 files:
+43 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -108,15 +108,19 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/validate_functions.php` — Rules-array validation
 - `includes/view_functions.php` — view(), render(), url(), asset(), icon(), public_page(), auth_page()
 - `lang/en/admin.php` — Translations (en) — admin
+- `lang/en/appraisal.php` — Translations (en) — appraisal
 - `lang/en/auth.php` — Translations (en) — auth
 - `lang/en/bands.php` — Translations (en) — bands
+- `lang/en/child.php` — Translations (en) — child
 - `lang/en/common.php` — Translations (en) — common
+- `lang/en/cpd.php` — Translations (en) — cpd
 - `lang/en/dashboard.php` — Translations (en) — dashboard
 - `lang/en/help.php` — Translations (en) — help
 - `lang/en/learner.php` — Translations (en) — learner
 - `lang/en/legal.php` — Translations (en) — legal
 - `lang/en/marketing.php` — Translations (en) — marketing
 - `lang/en/parent.php` — Translations (en) — parent
+- `lang/en/report.php` — Translations (en) — report
 - `lang/en/school.php` — Translations (en) — school
 - `lang/en/teach.php` — Translations (en) — teach
 - `scripts/check-architecture.php` — CI: SQL only in includes/, table prefixes, tenant helper
@@ -343,7 +347,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-108 files:
+124 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -353,6 +357,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/176_alter_prf_learner_profiles_user.sql` — Link a learner profile to a learner's own account
 - `database/migrations/177_alter_acc_users_guardian_email.sql` — Pending guardian email for students 13–17
 - `database/migrations/178_enable_auth_registration.sql` — Data: switch on sign-up and sign-in (step 0.7 shipped)
+- `database/migrations/179_create_rpt_share_links.sql` — Read-only report share links (hashed token, expiry, revoke)
+- `database/migrations/180_alter_cns_consents_method_guardian_account.sql` — Consent method guardian_account (guardian adds a child)
+- `database/migrations/181_alter_ol_results_award.sql` — Widen ol_results.award
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -385,14 +392,15 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/auth/oauth/callback.php` — Social sign-in callback: verify state, exchange code, sign in or link
 - `public/auth/oauth/index.php` — Start Google / Facebook / LinkedIn sign-in (state, nonce, PKCE)
 - `public/auth/social-complete.php` — Finish a new account after social sign-in (role, age, terms)
-- `public/child-login.php` — Profile picker + PIN/picture password
-- `public/children/add.php` — Guardian adds a child profile
+- `public/child-login.php` — Child sign-in on a trusted device: profile picker + PIN or picture password
+- `public/children/add.php` — Add a child with a PIN or picture sign-in, or change a child's sign-in
 - `public/class-login.php` — Class code + picture password
 - `public/dev/oauth.php` — LOCAL ONLY fake identity provider for testing social sign-in
 - `public/forgot-password.php` — Request password reset
 - `public/handlers/add-child.php` — POST handler: add child
 - `public/handlers/child-login.php` — POST handler: child login
 - `public/handlers/class-login.php` — POST handler: class login
+- `public/handlers/device-revoke.php` — POST handler: device revoke
 - `public/handlers/forgot-password.php` — POST handler: forgot password
 - `public/handlers/login.php` — POST handler: login
 - `public/handlers/logout.php` — POST handler: logout
@@ -400,12 +408,15 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/register.php` — POST handler: register
 - `public/handlers/reset-password.php` — POST handler: reset password
 - `public/handlers/social-complete.php` — POST handler: social complete
+- `public/handlers/social-unlink.php` — POST handler: social unlink
 - `public/handlers/trust-device.php` — POST handler: trust device
 - `public/handlers/two-factor.php` — POST handler: two factor
 - `public/handlers/verify-email.php` — POST handler: verify email
 - `public/handlers/verify-phone.php` — POST handler: verify phone
 - `public/login.php` — Sign in (password or email code)
 - `public/parent-consent.php` — Verifiable parental consent
+- `public/parent/children.php` — Your children: add a child, change PIN or pictures, open reports
+- `public/parent/devices.php` — Trusted devices where your children can sign in
 - `public/register.php` — Register: parent, student 13–18, teacher, tutor, school or club
 - `public/reset-password.php` — Set new password
 - `public/verify-email.php` — Email verification
@@ -415,15 +426,24 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/create-user.php` — Create invited accounts (staff, judges, sponsors, authors) from the CLI
 - `scripts/dev/mail-last.php` — LOCAL ONLY: print the newest email written by the log mail driver
 - `scripts/dev/totp.php` — LOCAL ONLY: enrol/print TOTP codes for demo staff accounts
+- `scripts/oauth-check.php` — Check social sign-in config, redirect URI and provider discovery documents
 - `storage/mail/.gitkeep` — storage/mail (log mail driver output, git-ignored)
 - `templates/emails/account-approved.php` — Email template: account-approved
 - `templates/emails/account-exists.php` — Email template: account-exists
+- `templates/emails/child-locked.php` — Email template: child-locked
 - `templates/emails/guardian-consent.php` — Email template: guardian-consent
 - `templates/emails/otp.php` — Email template: otp
 - `templates/emails/password-changed.php` — Email template: password-changed
 - `templates/emails/password-reset.php` — Email template: password-reset
 - `templates/emails/verify-email.php` — Email template: verify-email
+- `templates/partials/appraisal-compare.php` — Partial: Self vs appraiser averages
+- `templates/partials/appraisal-extras.php` — Partial: Appraisal evidence, goals, observations
+- `templates/partials/appraisal-ratings.php` — Partial: Appraisal ratings grid
+- `templates/partials/certificates-list.php` — Partial: My certificates and CPD hours
+- `templates/partials/child-secret.php` — Partial: PIN and picture-password inputs
 - `templates/partials/register-fields.php` — Partial: Registration fields shared by /register and /auth/social-complete
+- `templates/partials/report-controls.php` — Partial: Report picker
+- `templates/partials/report.php` — Partial: Study / MindGames / Olympiad report
 - `templates/partials/social-buttons.php` — Partial: Google / Facebook / LinkedIn sign-in buttons
 - `tests/Feature/Api/Api_V1ApiTest.php` — Feature tests for public/api/v1/*
 - `tests/Feature/Api/Api_V1_AuthApiTest.php` — Feature tests for public/api/v1/auth/*
@@ -431,11 +451,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/Feature/Api/Api_V1_LearnersApiTest.php` — Feature tests for public/api/v1/learners/*
 - `tests/Feature/Api/Api_V1_OrgsApiTest.php` — Feature tests for public/api/v1/orgs/*
 - `tests/Feature/AuthFlowTest.php` — Register → verify → login → 2FA → consent → reset flows
+- `tests/Feature/OauthIdTokenTest.php` — OIDC ID-token verification (signature, issuer, audience, nonce, expiry)
 - `tests/Feature/Pages/Auth_Oauth_CallbackPageTest.php` — Feature test for /auth/oauth/callback
 - `tests/Feature/Pages/Auth_Oauth_IndexPageTest.php` — Feature test for /auth/oauth
 - `tests/Feature/Pages/Auth_SocialCompletePageTest.php` — Feature test for /auth/social-complete
 - `tests/Feature/Pages/ChildLoginPageTest.php` — Feature test for /child-login
-- `tests/Feature/Pages/Children_AddPageTest.php` — Feature test for /children/add
 - `tests/Feature/Pages/ClassLoginPageTest.php` — Feature test for /class-login
 - `tests/Feature/Pages/Dev_OauthPageTest.php` — Feature test for /dev/oauth
 - `tests/Feature/Pages/ForgotPasswordPageTest.php` — Feature test for /forgot-password
@@ -800,24 +820,28 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Correct progress for 2 children; report sent via WhatsApp
 
-17 files:
+21 files:
 
+- `database/seeds/demo/activity_samples.sql` — Demo learning, MindGames and Olympiad activity for reports
 - `includes/parent_functions.php` — Parent dashboard data, weekly report
 - `public/assets/js/charts.js` — Progress charts
 - `public/handlers/parent-approval.php` — POST handler: parent approval
 - `public/handlers/parent-consent-revoke.php` — POST handler: parent consent revoke
 - `public/handlers/parent-wellbeing-save.php` — POST handler: parent wellbeing save
+- `public/handlers/report-share-revoke.php` — POST handler: report share revoke
+- `public/handlers/report-share.php` — POST handler: report share
+- `public/learn/reports.php` — My study, MindGames and Olympiad reports
 - `public/parent/approvals.php` — Portfolio, friends and events to approve
 - `public/parent/billing.php` — Family / Family Plus plan management
 - `public/parent/child.php` — One child's progress per module
-- `public/parent/children.php` — Children list and add a child
 - `public/parent/consent.php` — Consents per child
-- `public/parent/devices.php` — Trusted devices
-- `public/parent/reports.php` — Weekly reports
+- `public/parent/reports.php` — Study, MindGames and Olympiad reports for each child, with print and share links
 - `public/parent/wellbeing.php` — Screen time, bedtime and chat settings
+- `public/report.php` — Read-only shared progress report (?t=), first name only, expiring link
 - `public/webhooks/whatsapp.php` — Inbound whatsapp webhook (verify signature, store raw, process idempotently)
 - `scripts/weekly-parent-report.php` — Weekly parent report
 - `templates/emails/weekly-report.php` — Email template: weekly-report
+- `tests/Feature/Pages/ReportPageTest.php` — Feature test for /report
 - `tests/Unit/ParentFunctionsTest.php` — Unit tests for includes/parent_functions.php
 
 ## Step 1.6 — PWA, offline and Android wrapper
@@ -1075,14 +1099,48 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Plan with AI, assign resource, approve report comments, verify certificate
 
-71 files:
+114 files:
 
 - `content/ednet/cpd/ai-in-the-classroom/README.md` — EdNet CPD course: Ai In The Classroom
+- `content/ednet/cpd/ai-in-the-classroom/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/cpd/assessment-and-marking/README.md` — EdNet CPD course: Assessment And Marking
+- `content/ednet/cpd/assessment-and-marking/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/cpd/classroom-management/README.md` — EdNet CPD course: Classroom Management
+- `content/ednet/cpd/classroom-management/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/cpd/differentiated-instruction/README.md` — EdNet CPD course: Differentiated Instruction
+- `content/ednet/cpd/differentiated-instruction/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/effective-management-essentials/README.md` — EdNet course: Effective Management Essentials
+- `content/ednet/cpd/effective-management-essentials/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/effective-school-leadership/README.md` — EdNet course: Effective School Leadership
+- `content/ednet/cpd/effective-school-leadership/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/inclusive-classroom-strategies/README.md` — EdNet course: Inclusive Classroom Strategies
+- `content/ednet/cpd/inclusive-classroom-strategies/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/lesson-planning-that-works/README.md` — EdNet course: Lesson Planning That Works
+- `content/ednet/cpd/lesson-planning-that-works/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/online-safety-for-families/README.md` — EdNet course: Online Safety For Families
+- `content/ednet/cpd/online-safety-for-families/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/positive-discipline-at-home/README.md` — EdNet course: Positive Discipline At Home
+- `content/ednet/cpd/positive-discipline-at-home/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/running-a-safe-childrens-home/README.md` — EdNet course: Running A Safe Childrens Home
+- `content/ednet/cpd/running-a-safe-childrens-home/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/cpd/safeguarding-essentials/README.md` — EdNet CPD course: Safeguarding Essentials
+- `content/ednet/cpd/safeguarding-essentials/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/school-operations-and-finance/README.md` — EdNet course: School Operations And Finance
+- `content/ednet/cpd/school-operations-and-finance/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/staff-appraisal-and-development/README.md` — EdNet course: Staff Appraisal And Development
+- `content/ednet/cpd/staff-appraisal-and-development/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/supporting-autism-and-adhd/README.md` — EdNet course: Supporting Autism And Adhd
+- `content/ednet/cpd/supporting-autism-and-adhd/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/supporting-learning-at-home/README.md` — EdNet course: Supporting Learning At Home
+- `content/ednet/cpd/supporting-learning-at-home/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/teacher-productivity/README.md` — EdNet course: Teacher Productivity
+- `content/ednet/cpd/teacher-productivity/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/cpd/teaching-coding/README.md` — EdNet CPD course: Teaching Coding
+- `content/ednet/cpd/teaching-coding/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/trauma-informed-care/README.md` — EdNet course: Trauma Informed Care
+- `content/ednet/cpd/trauma-informed-care/course.json` — EdNet course content (lessons, quizzes)
+- `content/ednet/cpd/understanding-sen/README.md` — EdNet course: Understanding Sen
+- `content/ednet/cpd/understanding-sen/course.json` — EdNet course content (lessons, quizzes)
 - `content/ednet/resources/README.md` — EdNet resource library structure
 - `database/migrations/118_create_en_educator_profiles.sql` — Create table en_educator_profiles
 - `database/migrations/119_create_en_resources.sql` — Create table en_resources
@@ -1120,17 +1178,20 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/ednet/resources.php` — JSON endpoint: ednet/resources
 - `public/api/v1/public/credential-verify.php` — JSON endpoint: public/credential-verify
 - `public/author/ednet.php` — CPD courses and teacher resources
+- `public/certificate.php` — Printable signed EdNet course certificate (?code=)
+- `public/courses/course.php` — Course overview, lessons and progress
+- `public/courses/index.php` — Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
+- `public/courses/lesson.php` — Course lesson with a three-question check
 - `public/handlers/cpd-enrol.php` — POST handler: cpd enrol
+- `public/handlers/cpd-quiz-submit.php` — POST handler: cpd quiz submit
 - `public/handlers/lesson-plan-save.php` — POST handler: lesson plan save
 - `public/handlers/practicum-submit.php` — POST handler: practicum submit
 - `public/handlers/report-comment-approve.php` — POST handler: report comment approve
 - `public/handlers/resource-assign.php` — POST handler: resource assign
 - `public/handlers/resource-contribute.php` — POST handler: resource contribute
 - `public/teach/ai/worksheet.php` — AI worksheet and quiz draft
-- `public/teach/certificates.php` — My credentials
+- `public/teach/certificates.php` — My certificates and CPD hours
 - `public/teach/collections.php` — My collections
-- `public/teach/cpd/course.php` — CPD course
-- `public/teach/cpd/index.php` — CPD course catalogue
 - `public/teach/gradebook.php` — Gradebook
 - `public/teach/growth.php` — Growth dashboard
 - `public/teach/lesson-plans.php` — Lesson plans with self-hosted AI draft
@@ -1138,11 +1199,17 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/teach/report-comments.php` — Report-card comment drafts
 - `public/teach/resource.php` — Resource detail, download and assign
 - `public/teach/resources.php` — Resource library
-- `public/verify-certificate.php` — Public certificate and credential verification
+- `public/verify-certificate.php` — Public certificate verification (EdNet IQS- codes, Olympiad OL- codes)
 - `scripts/credential-expiry.php` — Credential expiry reminders
+- `scripts/dev/generators/cpd/build.py` — Course content generator (reference only): cpd/build
+- `scripts/dev/generators/cpd/c1.py` — Course content generator (reference only): cpd/c1
+- `scripts/dev/generators/cpd/c2.py` — Course content generator (reference only): cpd/c2
+- `scripts/dev/generators/cpd/c3.py` — Course content generator (reference only): cpd/c3
 - `templates/emails/certificate-issued.php` — Email template: certificate-issued
 - `tests/E2E/ednet-lesson-plan.spec.js` — Playwright journey: ednet-lesson-plan
 - `tests/Feature/Api/Api_V1_EdnetApiTest.php` — Feature tests for public/api/v1/ednet/*
+- `tests/Feature/CoursesAndCredentialsTest.php` — Course content structure and signed certificate checks
+- `tests/Feature/Pages/CertificatePageTest.php` — Feature test for /certificate
 - `tests/Feature/Pages/VerifyCertificatePageTest.php` — Feature test for /verify-certificate
 - `tests/Unit/EdnetCpdFunctionsTest.php` — Unit tests for includes/ednet_cpd_functions.php
 - `tests/Unit/EdnetCredentialsFunctionsTest.php` — Unit tests for includes/ednet_credentials_functions.php
@@ -1347,7 +1414,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 5 schools complete an appraisal cycle; learners blocked from Ed-Connect
 
-52 files:
+62 files:
 
 - `ai-gateway/prompts/ednet.appraisal_summary.txt` — Prompt template ednet.appraisal_summary (text in docs/PROMPT_LOG.md Part B)
 - `database/migrations/148_create_en_appraisal_frameworks.sql` — Create table en_appraisal_frameworks
@@ -1362,6 +1429,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/157_create_en_events.sql` — Create table en_events
 - `database/migrations/158_create_en_job_posts.sql` — Create table en_job_posts
 - `database/migrations/159_create_en_applications.sql` — Create table en_applications
+- `database/seeds/reference/appraisal_frameworks.sql` — IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)
 - `includes/ednet_appraisal_functions.php` — Frameworks, cycles, observations, sign-off (no automated scoring)
 - `includes/ednet_connect_functions.php` — Profiles, communities, mentoring, events, jobs
 - `public/api/v1/ednet/appeals.php` — JSON endpoint: ednet/appeals
@@ -1382,6 +1450,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/ednet/verifications.php` — JSON endpoint: ednet/verifications
 - `public/assets/js/observation-offline.js` — Offline observation form
 - `public/handlers/appraisal-cycle-create.php` — POST handler: appraisal cycle create
+- `public/handlers/appraisal-evidence-add.php` — POST handler: appraisal evidence add
+- `public/handlers/appraisal-goal-add.php` — POST handler: appraisal goal add
+- `public/handlers/appraisal-manager-save.php` — POST handler: appraisal manager save
+- `public/handlers/appraisal-self-save.php` — POST handler: appraisal self save
+- `public/handlers/appraisal-self-start.php` — POST handler: appraisal self start
 - `public/handlers/appraisal-sign-off.php` — POST handler: appraisal sign off
 - `public/handlers/job-apply.php` — POST handler: job apply
 - `public/handlers/job-post-create.php` — POST handler: job post create
@@ -1392,13 +1465,17 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/school/appraisal/cycles.php` — Appraisal cycles
 - `public/school/appraisal/frameworks.php` — Appraisal frameworks
 - `public/school/appraisal/observe.php` — Lesson observation form (offline-capable)
-- `public/school/staff-cpd.php` — Staff CPD
-- `public/teach/appraisal.php` — My appraisal: self-review, evidence, sign-off
+- `public/school/appraisal/review.php` — Appraiser review: ratings, observations, evidence, summary and sign-off
+- `public/school/staff-cpd.php` — Staff course progress, completions and CPD hours
+- `public/teach/appraisal.php` — My appraisal: self-review against standards, evidence, goals, sign-off — or a private self-appraisal
 - `public/teach/connect.php` — Communities
 - `public/teach/events.php` — Webinars and events
 - `public/teach/jobs.php` — Job board
 - `public/teach/mentoring.php` — Mentoring
 - `public/teach/profile.php` — Verified educator profile
+- `templates/emails/appraisal-opened.php` — Email template: appraisal-opened
+- `templates/emails/appraisal-ready.php` — Email template: appraisal-ready
+- `templates/emails/appraisal-signed.php` — Email template: appraisal-signed
 - `tests/Unit/EdnetAppraisalFunctionsTest.php` — Unit tests for includes/ednet_appraisal_functions.php
 - `tests/Unit/EdnetConnectFunctionsTest.php` — Unit tests for includes/ednet_connect_functions.php
 

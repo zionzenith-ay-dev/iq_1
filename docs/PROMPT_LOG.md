@@ -262,6 +262,31 @@
 
 ---
 
+#### PL-011 — Child PIN/picture login, real social sign-in, shareable reports, EdNet appraisal and core courses
+
+**Prompt (verbatim):**
+
+> now build the child PIN and picture login (step 0.7b)
+>
+> As well as the real social sign-in, sharable study report, mind game report and Olympiad report. Ednet appraisal for educators and the core ed-mgt and ed-productivity courses for educators, parents, school admin, special homes and special kids care courses and effective mgt.
+
+**Interpretation and assumptions**
+- Child login follows the safeguarding design: parents add children (that records consent), choose a PIN or 4-picture password, and trust family devices; children sign in only on trusted devices. Class-code login waits for classes (step 1.7).
+- "Real social sign-in" = production-grade: verify Google/LinkedIn ID tokens against their published keys, Facebook `appsecret_proof`, one exact redirect URI, account linking, and a go-live check script. Real keys still have to be created by the client (Meta app review included).
+- Reports read the tables the modules will write (learning events, games, Olympiad results); until those modules ship, demo seeds supply 90 days of activity. Sharing = read-only, expiring, revocable links created by a parent (or an adult learner), first name only.
+- "Special homes" = children's homes, orphanages and residential care; "special kids care" = special educational needs and disabilities (SEN). "Effective mgt" = a general management course for heads of department, administrators and home managers. Courses were written as practical, self-paced CPD with a short check per lesson and a signed certificate; three earlier planned courses stay "coming soon".
+- Appraisal follows ARCHITECTURE §8.6: humans give every rating (no AI scoring); school cycles plus a private self-appraisal for independent teachers and tutors.
+
+**Verification**
+- Migrations 094, 106–108, 123–127, 132–137, 148–153 and 179–181 applied on MariaDB 11.8; reference and demo seeds loaded.
+- `scripts/auth-smoke.php`: all 98 checks pass (adds child PIN/picture sign-in and lockout, account linking, courses and certificates, report sharing and revocation, appraisal end to end, self-appraisal).
+- PHPUnit (including ID-token verification and course-content tests), `smoke-test.php`, `scaffold.py --check/--orphans`, and Chromium screenshots at desktop and phone sizes with no console errors.
+- Live check: Google's discovery document and keys matched `config/auth.php`; LinkedIn's could not be reached from the sandbox network.
+
+**Outputs:** see the commit messages after `7a0de22`
+
+---
+
 ## Part B — Product prompt registry (self-hosted AI)
 
 These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag_prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.

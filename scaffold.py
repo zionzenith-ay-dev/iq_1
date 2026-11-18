@@ -221,7 +221,7 @@ for url, purpose in [
     ("/verify-phone", "Phone OTP (SMS/WhatsApp)"), ("/login", "Sign in (password or email code)"),
     ("/2fa", "Second factor"), ("/forgot-password", "Request password reset"),
     ("/reset-password", "Set new password"), ("/parent-consent", "Verifiable parental consent"),
-    ("/children/add", "Guardian adds a child profile"), ("/child-login", "Profile picker + PIN/picture password"),
+    ("/child-login", "Child sign-in on a trusted device: profile picker + PIN or picture password"),
     ("/class-login", "Class code + picture password"),
     ("/auth/oauth", "Start Google / Facebook / LinkedIn sign-in (state, nonce, PKCE)"),
     ("/auth/oauth/callback", "Social sign-in callback: verify state, exchange code, sign in or link"),
@@ -254,7 +254,9 @@ for _path, _it in _dash_items.items():
       "config/dashboards.json · docs/roles.md")
 
 # Other signed-in and public pages that are not dashboard sidebar items
-P("/verify-certificate", "public", 2, "2.4", "Public certificate and credential verification")
+P("/verify-certificate", "public", 2, "2.4", "Public certificate verification (EdNet IQS- codes, Olympiad OL- codes)")
+P("/certificate", "public", 2, "2.4", "Printable signed EdNet course certificate (?code=)")
+P("/report", "public (link holder)", 1, "1.5", "Read-only shared progress report (?t=), first name only, expiring link")
 P("/olympiad/event", "public", 3, "3.1", "Public Olympiad event (?slug=)")
 P("/leaderboard", "public", 3, "3.1", "Public leaderboards (display names only)")
 P("/developers", "public", 3, "3.5", "Developer portal")
@@ -288,7 +290,8 @@ for url, roles, phase, step, purpose, spec in PAGES:
 HANDLERS = {
     ("0.6", 0): ["contact-submit", "school-demo-request", "newsletter-subscribe"],
     ("0.7", 0): ["register", "verify-email", "verify-phone", "login", "logout", "two-factor", "forgot-password",
-                 "reset-password", "parent-consent", "add-child", "child-login", "class-login", "trust-device", "social-complete"],
+                 "reset-password", "parent-consent", "add-child", "child-login", "class-login", "trust-device", "social-complete",
+                 "device-revoke", "social-unlink"],
     ("0.8", 0): ["switch-role", "account-profile-save", "account-password-change", "account-2fa-setup", "account-notifications-save",
                  "account-export-request", "account-delete-request", "session-revoke"],
     ("0.9", 0): ["checkout-create", "subscription-change", "subscription-cancel", "invoice-download"],
@@ -296,15 +299,16 @@ HANDLERS = {
                   "safeguarding-action", "support-reply"],
     ("1.1", 1): ["content-save-draft", "content-submit-review", "content-approve", "content-publish"],
     ("1.3", 1): ["portfolio-visibility"],
-    ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke"],
+    ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
     ("2.1", 2): ["mock-schedule"],
-    ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol",
+    ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol", "cpd-quiz-submit",
                  "practicum-submit"],
     ("2.5", 2): ["seats-assign", "school-quote-request"],
     ("2.7", 2): ["resource-purchase", "library-grant", "resource-item-save", "resource-item-review", "affiliate-partner-save", "affiliate-conversions-import"],
     ("3.1", 3): ["olympiad-register", "judge-mark", "appeal-submit"],
-    ("3.4", 3): ["appraisal-cycle-create", "observation-save", "appraisal-sign-off", "post-create", "mentorship-request",
+    ("3.4", 3): ["appraisal-cycle-create", "observation-save", "appraisal-sign-off", "appraisal-self-start", "appraisal-self-save",
+                 "appraisal-manager-save", "appraisal-evidence-add", "appraisal-goal-add", "post-create", "mentorship-request",
                  "job-post-create", "job-apply"],
     ("4.x", 4): ["tutor-listing-save", "booking-create"],
 }
@@ -442,7 +446,10 @@ for f, phase, step, desc in INCLUDES:
 # --------------------------------------------------------------------------------------
 for t in ["header", "footer", "cookie-notice", "dashboard-layout", "dashboard-sidebar", "dashboard-topbar", "auth-layout"]:
     add(f"templates/{t}.php", "template", 0, "0.5", f"Layout: {t}")
-for t, desc in [("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
+for t, desc in [("child-secret", "PIN and picture-password inputs"), ("report", "Study / MindGames / Olympiad report"),
+                ("report-controls", "Report picker"), ("appraisal-ratings", "Appraisal ratings grid"), ("appraisal-extras", "Appraisal evidence, goals, observations"),
+                ("appraisal-compare", "Self vs appraiser averages"), ("certificates-list", "My certificates and CPD hours"),
+                ("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
                 ("social-buttons", "Google / Facebook / LinkedIn sign-in buttons"),
                 ("register-fields", "Registration fields shared by /register and /auth/social-complete")]:
     add(f"templates/partials/{t}.php", "template", 0, "0.7" if t != "dashboard-placeholder" else "0.8", f"Partial: {desc}")
@@ -452,7 +459,8 @@ for t in ["button", "card", "module-card", "price-card", "progress-ring", "badge
     add(f"templates/partials/{t}.php", "template", 0, "0.5", f"Partial: {t}")
 for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0), ("otp", "0.7", 0),
                        ("guardian-consent", "0.7", 0), ("account-exists", "0.7", 0), ("account-approved", "0.7", 0),
-                       ("password-changed", "0.7", 0), ("receipt", "0.9", 0),
+                       ("password-changed", "0.7", 0), ("child-locked", "0.7", 0), ("appraisal-opened", "3.4", 3),
+                       ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
                        ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
@@ -487,6 +495,8 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
                 ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
+for ns in ["child", "report", "appraisal", "cpd"]:
+    add(f"lang/en/{ns}.php", "lang", 0, "0.3", f"Translations (en) — {ns}", locale="en")
 add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 
 # --------------------------------------------------------------------------------------
@@ -548,7 +558,10 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("175_alter_cns_consents_method", "Consent method guardian_email_link"),
                 ("176_alter_prf_learner_profiles_user", "Link a learner profile to a learner's own account"),
                 ("177_alter_acc_users_guardian_email", "Pending guardian email for students 13–17"),
-                ("178_enable_auth_registration", "Data: switch on sign-up and sign-in (step 0.7 shipped)")]:
+                ("178_enable_auth_registration", "Data: switch on sign-up and sign-in (step 0.7 shipped)"),
+                ("179_create_rpt_share_links", "Read-only report share links (hashed token, expiry, revoke)"),
+                ("180_alter_cns_consents_method_guardian_account", "Consent method guardian_account (guardian adds a child)"),
+                ("181_alter_ol_results_award", "Widen ol_results.award")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -567,8 +580,10 @@ for f, phase, step, desc in [
     ("badges", 1, "1.4", "Badge definitions"), ("notification_templates", 1, "1.4", "Notification templates"),
     ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"),
     ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials"),
-    ("resource_categories", 0, "0.6", "Resource Hub categories")]:
+    ("resource_categories", 0, "0.6", "Resource Hub categories"),
+    ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)")]:
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
+add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
 for f in ["users_per_role", "household_two_children", "school_two_classes", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
         "0.4" if f.startswith(("users", "household", "school")) else "1.1", f"Demo data: {f.replace('_', ' ')} (never in production)",
@@ -596,6 +611,10 @@ for slug, title, phase in MINDGAMES:
 add("content/olympiad/README.md", "content", 3, "3.1", "Olympiad seasons, problem sets and rules")
 for c in EDNET_CPD_COURSES:
     add(f"content/ednet/cpd/{c}/README.md", "content", 2, "2.4", f"EdNet CPD course: {c.replace('-', ' ').title()}")
+for _cj in sorted((ROOT / "content/ednet/cpd").glob("*/course.json")):
+    add(_cj.relative_to(ROOT).as_posix(), "text", 2, "2.4", "EdNet course content (lessons, quizzes)")
+    if _cj.parent.name not in EDNET_CPD_COURSES:
+        add(f"content/ednet/cpd/{_cj.parent.name}/README.md", "content", 2, "2.4", f"EdNet course: {_cj.parent.name.replace('-', ' ').title()}")
 add("content/ednet/resources/README.md", "content", 2, "2.4", "EdNet resource library structure")
 for f, d in [("README", "Resource Hub catalogue policy"), ("ebooks/README", "IQSkool eBooks and eWorkbooks plan"),
              ("software/README", "Software and ed-tools (own and affiliate)"), ("affiliates/README", "Affiliate partner programme")]:
@@ -661,11 +680,14 @@ add("scripts/dev-router.php", "script", 0, "0.2", "Router for the PHP built-in s
 add("scripts/smoke-test.php", "script", 0, "0.6", "Requests every public URL and checks status and title")
 add("Makefile", "text", 0, "0.2", "Shortcuts: up, down, migrate, seed, smoke, lint")
 add("scripts/md-to-docx.js", "js", 3, "3.6", "Build Word versions of business docs")
+add("scripts/oauth-check.php", "script", 0, "0.7", "Check social sign-in config, redirect URI and provider discovery documents")
 add("scripts/create-user.php", "script", 0, "0.7", "Create invited accounts (staff, judges, sponsors, authors) from the CLI")
 add("scripts/dev/totp.php", "script", 0, "0.7", "LOCAL ONLY: enrol/print TOTP codes for demo staff accounts")
 add("scripts/dev/mail-last.php", "script", 0, "0.7", "LOCAL ONLY: print the newest email written by the log mail driver")
 add("scripts/dev/setup-env.php", "script", 0, "0.2", "composer setup: create .env with a random APP_KEY")
 add("scripts/auth-smoke.php", "script", 0, "0.7", "End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)")
+for g in ["cpd/c1", "cpd/c2", "cpd/c3", "cpd/build"]:
+    add(f"scripts/dev/generators/{g}.py", "text", 2, "2.4", f"Course content generator (reference only): {g}")
 for g in ["build_dashboards_json", "gen_migrations", "gen_seeds", "content_gen", "content_tk", "gen_pages"]:
     add(f"scripts/dev/generators/{g}.py", "text", 0, "0.1", f"One-off generator (reference only): {g}")
 add("scripts/dev/generators/README.md", "doc", 0, "0.1", "What each one-off generator produced; do not re-run")
@@ -703,6 +725,8 @@ for j, phase, step in [("signup-consent-pay", 0, "0.9"), ("studymate-practice", 
     add(f"tests/E2E/{j}.spec.js", "js", phase, step, f"Playwright journey: {j}")
 add("tests/Feature/DashboardPagesTest.php", "include", 0, "0.8",
     "Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)")
+add("tests/Feature/OauthIdTokenTest.php", "include", 0, "0.7", "OIDC ID-token verification (signature, issuer, audience, nonce, expiry)")
+add("tests/Feature/CoursesAndCredentialsTest.php", "include", 2, "2.4", "Course content structure and signed certificate checks")
 add("tests/Feature/AuthFlowTest.php", "include", 0, "0.7", "Register → verify → login → 2FA → consent → reset flows")
 add("tests/fixtures/.gitkeep", "keep", 0, "0.3", "Test fixtures")
 add("tests/bootstrap.php", "include", 0, "0.2", "PHPUnit bootstrap")
@@ -1053,7 +1077,8 @@ def main() -> int:
         for base in ["public", "tests/Feature/Pages", "templates"]:
             for f in sorted((ROOT / base).rglob("*.php")):
                 rel = f.relative_to(ROOT).as_posix()
-                if rel not in planned and marker in f.read_text(encoding="utf-8", errors="ignore"):
+                txt = f.read_text(encoding="utf-8", errors="ignore")
+                if rel not in planned and (marker in txt or "STATUS:  DASHBOARD PLACEHOLDER" in txt):
                     print(rel)
         return 0
     if args.refresh_placeholders:

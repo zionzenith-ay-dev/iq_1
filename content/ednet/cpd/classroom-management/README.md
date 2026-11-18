@@ -1,21 +1,13 @@
-# EdNet CPD course: Classroom Management
+# EdNet course: Classroom Management Essentials
 
-> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
+> Audience: Educators · 4 CPD hours · Status: published
+> Source of truth: `course.json` in this folder (shown at /courses). Content follows OPERATIONS.md P5 (review, licence, localisation).
 
-| Field | Value |
-|---|---|
-| Covers | Routines, behaviour, large classes, inclusive practice |
-| Format | Self-paced units (15–60 min) + optional cohort sessions |
-| CPD hours | 6–10 (set per final design) |
-| Assessment | Unit quizzes + practicum task + final assessment |
-| Credential | Verifiable certificate (Open Badges / W3C VC) |
-| Notes | Practicum: observed lesson |
+Build a calm, respectful classroom where every learner can focus — without shouting or corporal punishment.
 
-## Units
+## Modules
 
-1. Why it matters
-2. Core ideas
-3. In practice (Nigerian classroom examples)
-4. Tools in IQSkool
-5. Practicum task
-6. Final assessment
+1. Routines that run the room (15 min)
+2. Clear expectations and positive language (15 min)
+3. Responding to disruption calmly (15 min)
+4. Relationships and large classes (15 min)

@@ -193,6 +193,10 @@ Arguments after `--` are passed to the script.
 | 24 | Sign in as `teacher@demo.iqskool.test` | Sidebar shows **Viewing as**: switch to Parent and back |
 | 25 | **Continue with Dev sign-in** on `/register` | Fake provider form → choose role → signed in (local only; real Google / Facebook / LinkedIn need keys — section 5b) |
 | 26 | Phone-sized window on any dashboard | **Menu** button opens the sidebar over the page; Escape closes it |
+| 27 | `parent@demo` → **Add a child** with a picture password → **Devices** → **Trust this device** → sign out → `/child-login` | The child appears; tapping the 4 pictures opens the learner home; 5 wrong tries lock it and email the parent |
+| 28 | `parent@demo` → **Reports** → Tolu → each report type → **Create link** | Charts and tables; the link opens in a private window without signing in, shows the first name only, and stops working after **Turn off** |
+| 29 | `teacher@demo` → **Courses** → any course → finish all lessons (2 of 3 correct each) | Certificate with an IQS-… code; `/verify-certificate?code=…` says **Valid certificate** |
+| 30 | `school@demo` → **Appraisal cycles** → open a cycle → `teacher@demo` self-review → school **Review** and sign → teacher acknowledges | Status moves to **Signed off**; evidence, goals and observations show on both sides |
 
 ```bash
 docker compose -f infra/compose.yml exec db mariadb -uiqskool -piqskool iqskool -e "SELECT kind, name, subject, created_at FROM sup_tickets ORDER BY created_at DESC LIMIT 5"
@@ -220,6 +224,10 @@ Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in
 | `support@demo.iqskool.test` | `/support` | Staff: support desk |
 | `finance@demo.iqskool.test` | `/finance` | Staff: finance |
 
+**Children without email (step 0.7b):** Ada (6) and Kemi (8). Sign in as `parent@demo…` (Ada) or `teacher@demo…` (Kemi), open **Devices** and choose **Trust this device**, sign out, then open `/child-login`: Ada taps **lion, moon, star, football**; Kemi's PIN is **4826**.
+
+**Demo activity:** Tolu (via `parent@demo…` → **Reports**) has 90 days of study, MindGames and Olympiad data; Kemi has some. Demo Academy (`school@demo…`) can open an appraisal cycle for `teacher@demo…` under **Appraisal cycles**.
+
 Staff codes: run `composer totp -- <email>` (or `php scripts/dev/totp.php <email>`). The first run enrols an authenticator secret and prints it with the current code; add the key to any authenticator app if you prefer.
 
 ## 5b. Real Google, Facebook and LinkedIn sign-in (optional)
@@ -228,11 +236,11 @@ Buttons appear only for providers whose keys are set in `.env`. For each provide
 
 | Provider | Where | Redirect URI | `.env` |
 |---|---|---|---|
-| Google | Google Cloud Console → APIs & Services → Credentials → OAuth client (Web) | `http://localhost:8080/auth/oauth/callback?provider=google` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
-| Facebook | Meta for Developers → App → Facebook Login → Settings | `http://localhost:8080/auth/oauth/callback?provider=facebook` | `FACEBOOK_CLIENT_ID`, `FACEBOOK_CLIENT_SECRET` |
-| LinkedIn | LinkedIn Developers → App → Auth (product: "Sign In with LinkedIn using OpenID Connect") | `http://localhost:8080/auth/oauth/callback?provider=linkedin` | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET` |
+| Google | Google Cloud Console → APIs & Services → Credentials → OAuth client (Web) | `http://localhost:8080/auth/oauth/callback` | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
+| Facebook | Meta for Developers → App → Facebook Login → Settings | `http://localhost:8080/auth/oauth/callback` | `FACEBOOK_CLIENT_ID`, `FACEBOOK_CLIENT_SECRET` |
+| LinkedIn | LinkedIn Developers → App → Auth (product: "Sign In with LinkedIn using OpenID Connect") | `http://localhost:8080/auth/oauth/callback` | `LINKEDIN_CLIENT_ID`, `LINKEDIN_CLIENT_SECRET` |
 
-Some providers only accept an exact redirect URI including the query string; if yours refuses it, register `…/auth/oauth/callback` and check `config/auth.php`. Never commit real keys.
+The same URI works for all three. Then run `php scripts/oauth-check.php --online` to confirm the redirect URI and the providers' endpoints. Google and LinkedIn sign-ins verify the signed ID token; in Meta, turn on **Require App Secret**. Never commit real keys.
 
 ## 5c. Everyday commands
 
@@ -271,6 +279,6 @@ App logs (JSON lines with request IDs) are in `storage/logs/app-YYYY-MM-DD.log`.
 
 ## 7. How this was verified
 
-On 2026-11-18 (sign-in and dashboards): migrations 171–178 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed every check (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors. The Docker stack (Nginx, PHP-FPM, MariaDB, Redis, Mailpit) passed `make smoke` and `make smoke-auth` the same day, with emails read from Mailpit.
+On 2026-11-18 (sign-in and dashboards): migrations 171–178 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed all 98 checks (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in and account linking, child PIN and picture sign-in, courses and certificates, report sharing, appraisal), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors. The Docker stack (Nginx, PHP-FPM, MariaDB, Redis, Mailpit) passed `make smoke` and `make smoke-auth` the same day, with emails read from Mailpit.
 
 Earlier on 2026-11-18 the stack was started with Docker Compose. It ran `make migrate`, `make seed-demo`, `make smoke` (70 URLs, including returning visitors with a session cookie), `make fresh`, and Option B with the PHP built-in server. Pages were also rendered in Chromium at desktop and phone sizes with no console errors. In that sandbox, image builds couldn't reach Debian's package mirror or PECL, so it used a test image with the same PHP version and settings. On a normal network, `make up` builds `infra/docker/php/Dockerfile` as written.

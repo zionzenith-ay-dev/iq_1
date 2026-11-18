@@ -1,0 +1,196 @@
+{
+ "slug": "online-safety-for-families",
+ "title": "Online Safety and Screen Time for Families",
+ "audience": "parents",
+ "category": "parenting",
+ "hours": 2,
+ "summary": "Keep children safe online, set healthy screen limits and know what to do when something goes wrong.",
+ "status": "published",
+ "outcomes": [
+  "Set up devices and accounts safely",
+  "Agree family screen-time rules",
+  "Recognise and respond to grooming, scams and cyberbullying"
+ ],
+ "modules": [
+  {
+   "title": "Safe devices and accounts",
+   "minutes": 10,
+   "summary": "Simple settings remove many risks before they happen.",
+   "key_points": [
+    "Use parental controls and child accounts on phones, tablets and app stores.",
+    "Keep devices in shared spaces for younger children, especially at night.",
+    "Turn on privacy settings; keep profiles private and location off.",
+    "Teach strong passwords and never sharing them, except with you."
+   ],
+   "activity": "Check the privacy and parental-control settings on one device your child uses.",
+   "reflection": "Which devices in your home can your child use without supervision?",
+   "quiz": [
+    {
+     "q": "Devices for young children are safest…",
+     "options": [
+      "In shared family spaces",
+      "In bedrooms overnight",
+      "Anywhere"
+     ],
+     "answer": 0,
+     "why": "Supervision reduces risks."
+    },
+    {
+     "q": "Location sharing on social apps should usually be…",
+     "options": [
+      "Off",
+      "On for everyone",
+      "Shared publicly"
+     ],
+     "answer": 0,
+     "why": "Location can reveal where children are."
+    },
+    {
+     "q": "Children should share passwords with…",
+     "options": [
+      "A parent or carer only",
+      "Best friends",
+      "Anyone who asks"
+     ],
+     "answer": 0,
+     "why": "Sharing with friends leads to misuse."
+    }
+   ]
+  },
+  {
+   "title": "Healthy screen-time habits",
+   "minutes": 10,
+   "summary": "Not all screen time is equal. Balance learning, creating and connecting with sleep, play and family time.",
+   "key_points": [
+    "Agree screen-free times: meals, homework (unless needed) and the hour before bed.",
+    "Prefer active screen time (creating, learning) over endless scrolling.",
+    "Model the habits you want: put your own phone away at meals.",
+    "Use IQSkool wellbeing settings for daily limits and bedtime."
+   ],
+   "activity": "Agree three family screen rules together and write them on paper on the wall.",
+   "reflection": "When do screens cause the most conflict in your home?",
+   "quiz": [
+    {
+     "q": "A good screen-free time is…",
+     "options": [
+      "The hour before bed",
+      "Homework time when the work needs a device",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "Screens before bed harm sleep."
+    },
+    {
+     "q": "Which is 'active' screen time?",
+     "options": [
+      "Making a coding project",
+      "Scrolling videos for hours",
+      "Watching adverts"
+     ],
+     "answer": 0,
+     "why": "Creating builds skills."
+    },
+    {
+     "q": "Parents help most by…",
+     "options": [
+      "Modelling good habits",
+      "Banning all screens forever",
+      "Ignoring screens"
+     ],
+     "answer": 0,
+     "why": "Children copy what they see."
+    }
+   ]
+  },
+  {
+   "title": "Grooming, scams and cyberbullying",
+   "minutes": 10,
+   "summary": "Know the warning signs so you can act early.",
+   "key_points": [
+    "Grooming signs: a new online 'friend', gifts, secrecy, requests to move to private chats or meet.",
+    "Scams: promises of money, airtime or prizes; requests for codes or bank details.",
+    "Cyberbullying: mean messages, exclusion, sharing embarrassing images.",
+    "Never ask children to send images; sharing sexual images of under-18s is illegal."
+   ],
+   "activity": "Talk with your child about one warning sign and what they would do.",
+   "reflection": "Would your child tell you if something online upset them? Why or why not?",
+   "quiz": [
+    {
+     "q": "A sign of grooming is…",
+     "options": [
+      "Requests to keep a friendship secret",
+      "Sharing homework",
+      "Playing games with classmates"
+     ],
+     "answer": 0,
+     "why": "Secrecy is a key grooming tactic."
+    },
+    {
+     "q": "If a message asks for a one-time code, it is probably…",
+     "options": [
+      "A scam",
+      "Normal",
+      "From the school"
+     ],
+     "answer": 0,
+     "why": "Never share one-time codes."
+    },
+    {
+     "q": "Cyberbullying includes…",
+     "options": [
+      "Sharing embarrassing images",
+      "Helping with homework",
+      "Sending birthday wishes"
+     ],
+     "answer": 0,
+     "why": "It uses technology to hurt others."
+    }
+   ]
+  },
+  {
+   "title": "When something goes wrong",
+   "minutes": 10,
+   "summary": "Stay calm so your child keeps talking to you. Save evidence and report.",
+   "key_points": [
+    "Stay calm and thank your child for telling you; avoid taking away all devices as punishment.",
+    "Save evidence (screenshots, usernames) — but never save or share sexual images of children.",
+    "Block and report on the platform; report grooming or exploitation to the police.",
+    "Tell the school if classmates are involved; on IQSkool use the report button."
+   ],
+   "activity": "Write down where you would report a serious online concern in your area.",
+   "reflection": "How will you make sure your child feels safe telling you about problems?",
+   "quiz": [
+    {
+     "q": "If your child reports something upsetting online, first…",
+     "options": [
+      "Stay calm and thank them",
+      "Take every device away",
+      "Shout"
+     ],
+     "answer": 0,
+     "why": "Calm reactions keep children talking."
+    },
+    {
+     "q": "Evidence of cyberbullying should be…",
+     "options": [
+      "Screenshotted and saved",
+      "Deleted immediately",
+      "Posted publicly"
+     ],
+     "answer": 0,
+     "why": "Evidence helps reports."
+    },
+    {
+     "q": "Grooming or exploitation should be reported to…",
+     "options": [
+      "The police and the platform",
+      "Nobody",
+      "The child's friends"
+     ],
+     "answer": 0,
+     "why": "These are crimes."
+    }
+   ]
+  }
+ ]
+}

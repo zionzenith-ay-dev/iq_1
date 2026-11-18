@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Child sign-in (step 0.7b):** parents add children with a PIN or picture password, trust family devices, and children sign in from a profile picker; lockout emails the parents.
+- **Social sign-in hardened:** verified ID tokens (Google, LinkedIn), Facebook `appsecret_proof`, one redirect URI, link and unlink providers on `/account/security`, `scripts/oauth-check.php`.
+- **Reports:** study, MindGames and Olympiad reports for parents and learners with charts, tables, print, and expiring read-only share links (`/report`).
+- **EdNet appraisal:** IQSkool Educator Standards, school cycles, self-review, evidence, goals, lesson observations, appraiser sign-off, educator acknowledgement, private self-appraisal.
+- **EdNet courses:** 17 courses (68 lessons, 204 quiz questions) for educators, parents, school leaders, children’s homes, special-needs carers and managers; signed Ed25519 certificates; CPD log; staff course progress; public certificate verification (EdNet and Olympiad codes).
+- Real tables for learning events, MindGames, Olympiad, appraisal, courses and credentials; migrations 179–181; demo activity data.
 - **Sign-up and sign-in:** email + password with email verification; Google, Facebook and LinkedIn sign-in; students 13–17 approved by a parent by email; password reset; lockout and rate limits; two-step verification (authenticator app) for staff; local "Dev sign-in" for testing. Migrations 171–178.
 - **Dashboards for every role** (learner, parent, teacher, tutor, school or club, judge, sponsor, author, game manager, exam manager, admin, safeguarding, support, finance) with a premium sidebar, top bar, role switcher and 164 inner pages that show what each page will do; all from `config/dashboards.json`.
 - **Demo accounts** for every role (`seed-demo`), `scripts/auth-smoke.php`, `scripts/create-user.php`, Composer scripts (**Option C** local setup), Mailpit in the Docker stack by default.

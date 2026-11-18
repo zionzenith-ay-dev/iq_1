@@ -1,0 +1,196 @@
+{
+ "slug": "assessment-and-marking",
+ "title": "Assessment for Learning and Smarter Marking",
+ "audience": "educators",
+ "category": "ed-management",
+ "hours": 4,
+ "summary": "Find out what learners know during the lesson, give feedback they act on, and cut marking time.",
+ "status": "published",
+ "outcomes": [
+  "Use quick checks for understanding in every lesson",
+  "Give short, actionable feedback",
+  "Mark less but better, using data to plan"
+ ],
+ "modules": [
+  {
+   "title": "Checking for understanding",
+   "minutes": 15,
+   "summary": "Assessment is most useful during the lesson, while you can still change what you teach.",
+   "key_points": [
+    "Ask questions to the whole class, then pick learners at random rather than volunteers.",
+    "Use exit tickets: one or two questions at the end of the lesson.",
+    "Use hinge questions with answer choices that reveal common misconceptions.",
+    "Decide in advance what you will do if most learners get it wrong."
+   ],
+   "activity": "Write one hinge question with three answer choices for your next lesson. Each wrong answer should match a common mistake.",
+   "reflection": "How do you currently know whether a lesson worked?",
+   "quiz": [
+    {
+     "q": "When is assessment most useful for learning?",
+     "options": [
+      "Only at the end of term",
+      "During the lesson, when teaching can change",
+      "Only in exams"
+     ],
+     "answer": 1,
+     "why": "Live checks let you adjust teaching."
+    },
+    {
+     "q": "What is an exit ticket?",
+     "options": [
+      "A pass to leave early",
+      "A quick question or two at the end of the lesson",
+      "A detention slip"
+     ],
+     "answer": 1,
+     "why": "It shows who understood the lesson."
+    },
+    {
+     "q": "Why pick learners at random to answer?",
+     "options": [
+      "To catch them out",
+      "So everyone thinks and you hear from all learners",
+      "It is faster"
+     ],
+     "answer": 1,
+     "why": "It gives a truer picture of the class."
+    }
+   ]
+  },
+  {
+   "title": "Feedback learners act on",
+   "minutes": 15,
+   "summary": "Good feedback is specific, timely and leads to action. Long comments that are never read waste everyone's time.",
+   "key_points": [
+    "Tell learners what went well and one clear next step.",
+    "Give feedback while it still matters — soon after the work.",
+    "Build in time in the next lesson for learners to act on the feedback.",
+    "Use whole-class feedback for common errors instead of writing the same comment many times."
+   ],
+   "activity": "Next time you mark, note the three most common mistakes and plan a ten-minute whole-class feedback session.",
+   "reflection": "When did a learner last improve their work because of your feedback?",
+   "quiz": [
+    {
+     "q": "What makes feedback effective?",
+     "options": [
+      "Long comments on every page",
+      "Specific next steps learners act on",
+      "A grade only"
+     ],
+     "answer": 1,
+     "why": "Action is what makes feedback useful."
+    },
+    {
+     "q": "What is whole-class feedback?",
+     "options": [
+      "Reading grades aloud",
+      "Addressing common errors with the whole class at once",
+      "Marking only some books"
+     ],
+     "answer": 1,
+     "why": "It saves time and helps everyone."
+    },
+    {
+     "q": "Feedback is most powerful when it is…",
+     "options": [
+      "Given weeks later",
+      "Timely and followed by improvement time",
+      "Private and never discussed"
+     ],
+     "answer": 1,
+     "why": "Learners must use it while the work is fresh."
+    }
+   ]
+  },
+  {
+   "title": "Marking less, marking better",
+   "minutes": 15,
+   "summary": "Not everything needs detailed marking. Choose what to mark deeply, use codes and rubrics, and involve learners.",
+   "key_points": [
+    "Decide which pieces of work get deep marking and which get a quick check.",
+    "Use marking codes (e.g. Sp = spelling, ? = unclear) agreed with the class.",
+    "Use simple rubrics so learners know what success looks like.",
+    "Train learners to peer-assess and self-assess against the rubric."
+   ],
+   "activity": "Create a four-row rubric for one upcoming assignment and share it with learners before they start.",
+   "reflection": "Which marking task takes most of your time, and is it the most useful for learning?",
+   "quiz": [
+    {
+     "q": "What saves marking time without losing quality?",
+     "options": [
+      "Marking everything in detail",
+      "Codes, rubrics and selective deep marking",
+      "Skipping all marking"
+     ],
+     "answer": 1,
+     "why": "Focus effort where it helps learning most."
+    },
+    {
+     "q": "Why share a rubric before learners start?",
+     "options": [
+      "So they know what success looks like",
+      "To shorten the lesson",
+      "It is not useful"
+     ],
+     "answer": 0,
+     "why": "Clear criteria improve the work."
+    },
+    {
+     "q": "Peer assessment works best when…",
+     "options": [
+      "Learners grade each other freely",
+      "Learners use a shared rubric and are trained",
+      "Only top learners do it"
+     ],
+     "answer": 1,
+     "why": "Structure makes peer feedback accurate."
+    }
+   ]
+  },
+  {
+   "title": "Using assessment data to plan",
+   "minutes": 15,
+   "summary": "Assessment data is only useful if it changes what you do next — reteaching, grouping or stretching.",
+   "key_points": [
+    "Record results simply: a gradebook or IQSkool class report is enough.",
+    "Look for patterns: which questions did most learners miss?",
+    "Plan reteaching, flexible groups, or extension tasks from the data.",
+    "Share clear progress information with parents and learners."
+   ],
+   "activity": "Take your last test results and list the two questions most learners got wrong. Plan a short reteach.",
+   "reflection": "How could you share progress with parents in a way they find useful?",
+   "quiz": [
+    {
+     "q": "What is the point of collecting assessment data?",
+     "options": [
+      "To fill records",
+      "To decide what to teach next",
+      "To rank learners publicly"
+     ],
+     "answer": 1,
+     "why": "Data should drive teaching decisions."
+    },
+    {
+     "q": "If most learners miss the same question, you should…",
+     "options": [
+      "Move on",
+      "Reteach that idea",
+      "Remove the question"
+     ],
+     "answer": 1,
+     "why": "A shared gap needs reteaching."
+    },
+    {
+     "q": "Flexible groups are formed based on…",
+     "options": [
+      "Current needs shown by assessment",
+      "Learners' friendships",
+      "Fixed ability for the whole year"
+     ],
+     "answer": 0,
+     "why": "Groups change as needs change."
+    }
+   ]
+  }
+ ]
+}

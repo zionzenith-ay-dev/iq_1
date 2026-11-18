@@ -609,11 +609,11 @@ A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
 | 0.4 Foundation database | ✅ Done | 62 migrations applied on MariaDB 11.8; migrate/seed scripts; reference seeds |
 | 0.5 Design system | ◐ In progress | Tokens, components and public layouts done; band themes and `/admin/ui` gallery to do |
 | 0.6 Public website | ✅ Done | All public pages, contact and school-demo forms; smoke test passes (74 URLs incl. sign-in pages) |
-| 0.7 Auth and consent | ◐ In progress | Email + password with verification, Google/Facebook/LinkedIn, guardian approval (13–17), reset, lockout, staff TOTP 2FA, demo accounts; `auth-smoke.php` passes. Child PIN/picture login and phone OTP to do |
+| 0.7 Auth and consent | ◐ Nearly done | Email + password with verification; Google/Facebook/LinkedIn with verified ID tokens, account linking; guardian approval (13–17); reset; lockout; staff TOTP 2FA; **0.7b child PIN/picture sign-in on trusted devices**; demo accounts. Phone OTP and class-code login (needs 1.7 classes) to do |
 | 0.8 Dashboards and account | ◐ In progress | Premium sidebar dashboards for 14 roles + account pages (164 pages from `config/dashboards.json`), role switcher; page tools to build |
 | 0.9 Billing and entitlements | ☐ | |
 | 0.10 Admin, safeguarding, support | ☐ | |
-| 1.1–1.7 MVP | ☐ | |
+| 1.1–1.7 MVP | ◐ Started | 1.5: study, MindGames and Olympiad **reports** with print and expiring share links (reading demo activity until modules write events) |
 | L.1–L.4 Launch | ☐ | |
-| 2.1–2.7 Phase 2 | ☐ | Includes Resource Hub library and affiliates (2.7) |
-| 3.1–3.6 Phase 3 | ☐ | |
+| 2.1–2.7 Phase 2 | ◐ Started | 2.4: **EdNet courses** — 17 live courses (educators, parents, school leaders, children’s homes, special needs, management), quizzes, signed certificates, CPD log, public verification. Resource Hub library and affiliates (2.7) to do |
+| 3.1–3.6 Phase 3 | ◐ Started | 3.4: **EdNet appraisal** — framework, school cycles, self-review, evidence, goals, observations, appraiser sign-off, self-appraisal. 3.1 Olympiad results read for reports and certificate verification |

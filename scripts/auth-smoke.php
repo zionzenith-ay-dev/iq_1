@@ -6,7 +6,8 @@
  *   Without --mailpit, emails are read from storage/mail (MAIL_DRIVER=log, same machine as the site).
  * Covers: parent sign-up → email link → sign-in → dashboard → sign-out; wrong password; student 13–17 sign-up →
  * guardian approval → student sign-in; password reset; role access (403); staff 2FA; demo accounts for every role;
- * local "Dev sign-in" social flow. Needs: php scripts/db-seed.php --demo and auth.registration switched on.
+ * local "Dev sign-in" social flow and account linking; child PIN/picture sign-in on a trusted device; EdNet courses and
+ * signed certificates; report sharing; EdNet appraisal (school cycle and self-appraisal). Needs: php scripts/db-seed.php --demo and auth.registration switched on.
  * Spec: docs/auth-guide.md · docs/qa-guide.md
  */
 declare(strict_types=1);
@@ -283,6 +284,107 @@ if (isset(oauth_providers()['devmock'])) {
     $r = submit('/account/security', '/handlers/social-unlink', ['provider' => 'devmock']);
     check('unlink works (account has a password)', $r['location'] === '/account/security' && !str_contains(get('/account/security')['body'], 'tutor.link.' . $run));
 }
+
+// 9. EdNet courses, lesson checks and signed certificates
+echo "EdNet courses and certificates\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('course catalogue lists courses', str_contains(get('/courses')['body'], 'Classroom Management Essentials'));
+check('audience filter works', str_contains(get('/courses?audience=special_needs')['body'], 'Supporting Children with Autism and ADHD'));
+$course = json_decode((string) file_get_contents(IQS_ROOT . '/content/ednet/cpd/teacher-productivity/course.json'), true);
+$r = submit('/courses/course?slug=teacher-productivity', '/handlers/cpd-enrol', ['slug' => 'teacher-productivity']);
+check('enrol opens lesson 1', str_starts_with((string) $r['location'], '/courses/lesson?slug=teacher-productivity'), (string) $r['location']);
+$wrong = array_map(fn ($q) => ($q['answer'] + 1) % count($q['options']), $course['modules'][0]['quiz']);
+submit('/courses/lesson?slug=teacher-productivity&m=0', '/handlers/cpd-quiz-submit', ['slug' => 'teacher-productivity', 'm' => 0, 'a' => $wrong]);
+check('wrong answers do not complete the lesson', str_contains(get('/courses/lesson?slug=teacher-productivity&m=0')['body'], 'Read the explanations'));
+$code = null;
+foreach ($course['modules'] as $i => $m) {
+    submit("/courses/lesson?slug=teacher-productivity&m=$i", '/handlers/cpd-quiz-submit', ['slug' => 'teacher-productivity', 'm' => $i, 'a' => array_column($m['quiz'], 'answer')]);
+    $body = get("/courses/lesson?slug=teacher-productivity&m=$i")['body'];
+    if (preg_match('#/certificate\?code=(IQS-[A-Z2-7-]+)#', $body, $cm)) {
+        $code = $cm[1];
+    }
+}
+if ($code === null) {   // completed in an earlier run: the certificate is on the achievements page
+    preg_match('#/certificate\?code=(IQS-[A-Z2-7-]+)#', get('/account/achievements')['body'], $cm);
+    $code = $cm[1] ?? null;
+}
+check('finishing every lesson issues a certificate', $code !== null);
+$code ??= '';
+check('certificate page verifies', str_contains(get("/certificate?code=$code")['body'], 'Valid certificate'));
+check('public verification works', str_contains(get("/verify-certificate?code=$code")['body'], 'Valid certificate'));
+check('unknown code is rejected', str_contains(get('/verify-certificate?code=IQS-AAAA-BBBB')['body'], 'No certificate found'));
+check('achievements list the certificate', str_contains(get('/account/achievements')['body'], $code));
+check('Olympiad certificate verifies', str_contains(get('/verify-certificate?code=' . (db_one('SELECT certificate_code FROM ol_results WHERE certificate_code IS NOT NULL LIMIT 1')['certificate_code'] ?? 'none'))['body'], 'Valid certificate'));
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$r = submit('/courses/course?slug=supporting-learning-at-home', '/handlers/cpd-enrol', ['slug' => 'supporting-learning-at-home']);
+check('parents can take parent courses', str_starts_with((string) $r['location'], '/courses/lesson'), (string) $r['location']);
+
+// 10. Report sharing
+echo "Report sharing\n";
+$kid = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Tolu'")['id'];
+check('parent sees Tolu\'s study report', str_contains(get("/parent/reports?child=$kid&type=study&days=30")['body'], 'Study report for Tolu'));
+check('Olympiad report shows awards', str_contains(get("/parent/reports?child=$kid&type=olympiad&days=90")['body'], 'Gold'));
+submit("/parent/reports?child=$kid", '/handlers/report-share', ['child' => $kid, 'type' => 'mindgames', 'days' => 30, 'expires' => 7, 'note' => 'Smoke test']);
+preg_match('#(https?://[^<"]+/report\?t=[A-Za-z0-9_-]{32})#', get("/parent/reports?child=$kid&type=mindgames&days=30")['body'], $sm);
+$shareUrl = local($sm[1] ?? '');
+$anonJar = $jar;
+fresh_session();
+$pub = get($shareUrl);
+check('shared link opens without signing in', $pub['status'] === 200 && str_contains($pub['body'], 'MindGames report for Tolu'));
+check('shared page hides the surname and email', !str_contains($pub['body'], 'Learner') && !str_contains($pub['body'], '@demo.iqskool.test'));
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$sid = db_one("SELECT id FROM rpt_share_links WHERE learner_id = ? AND revoked_at IS NULL ORDER BY created_at DESC LIMIT 1", [$kid])['id'] ?? '';
+submit("/parent/reports?child=$kid", '/handlers/report-share-revoke', ['id' => $sid, 'back' => "/parent/reports?child=$kid"]);
+fresh_session();
+check('turned-off link stops working', get($shareUrl)['status'] === 404);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('learner sees own reports', str_contains(get('/learn/reports')['body'], 'Study report for Tolu'));
+$r = submit('/learn/reports', '/handlers/report-share', ['child' => $kid, 'type' => 'study', 'days' => 30, 'expires' => 7]);
+check('a 14-year-old cannot share their own report', !db_one("SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ?", [$kid, auth_find_user_by_email('learner@demo.iqskool.test')['id']]));
+
+// 11. EdNet appraisal: school cycle, self-review, observation, appraiser sign, educator sign-off; and self-appraisal
+echo "EdNet appraisal\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$org = db_one("SELECT id FROM org_organizations WHERE name = 'Demo Academy, Lagos'")['id'];
+$r = submit('/school/appraisal/cycles', '/handlers/appraisal-cycle-create', ['org_id' => $org, 'name' => "Smoke cycle $run", 'opens_on' => gmdate('Y-m-d'), 'closes_on' => gmdate('Y-m-d', time() + 30 * 86400)]);
+check('school admin opens a cycle', str_starts_with((string) $r['location'], '/school/appraisal/cycles?id='), (string) $r['location']);
+$ap = db_one("SELECT a.id FROM en_appraisals a JOIN en_appraisal_cycles c ON c.id = a.cycle_id WHERE c.name = ?", ["Smoke cycle $run"])['id'] ?? '';
+check('teacher got an appraisal', $ap !== '');
+$codes = appraisal_indicator_codes(appraisal_framework());
+$ratings = array_fill_keys($codes, 3);
+$r = submit("/school/appraisal/observe?id=$ap", '/handlers/observation-save', ['id' => $ap, 'observed_on' => gmdate('Y-m-d'), 'class_ref' => 'JSS2 Maths',
+    'r' => ['D3.1' => 3, 'D3.2' => 2, 'D4.1' => 3], 'strengths' => 'Clear modelling', 'next_steps' => 'More whole-class questioning']);
+check('appraiser records an observation', $r['location'] === "/school/appraisal/review?id=$ap", (string) $r['location']);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('teacher sees the appraisal', str_contains(get('/teach/appraisal')['body'], "Smoke cycle $run"));
+submit("/teach/appraisal?id=$ap", '/handlers/appraisal-evidence-add', ['id' => $ap, 'kind' => 'lesson_plan', 'title' => 'Fractions unit plan', 'ref' => 'https://example.com/plan']);
+submit("/teach/appraisal?id=$ap", '/handlers/appraisal-goal-add', ['id' => $ap, 'title' => 'Use hinge questions weekly', 'success_measure' => 'Observed in 3 lessons', 'course' => 'assessment-and-marking']);
+$r = submit("/teach/appraisal?id=$ap", '/handlers/appraisal-self-save', ['id' => $ap, 'action' => 'submit', 'r' => array_slice($ratings, 0, 5)]);
+check('incomplete self-review cannot be submitted', db_one('SELECT self_submitted_at FROM en_appraisals WHERE id = ?', [$ap])['self_submitted_at'] === null);
+submit("/teach/appraisal?id=$ap", '/handlers/appraisal-self-save', ['id' => $ap, 'action' => 'submit', 'r' => $ratings, 'note' => ['D1' => 'Strong subject knowledge']]);
+check('self-review submitted', db_one('SELECT status FROM en_appraisals WHERE id = ?', [$ap])['status'] === 'manager_review');
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('appraiser sees evidence and goals', str_contains($b = get("/school/appraisal/review?id=$ap")['body'], 'Fractions unit plan') && str_contains($b, 'Use hinge questions weekly'));
+submit("/school/appraisal/review?id=$ap", '/handlers/appraisal-manager-save', ['id' => $ap, 'action' => 'sign', 'r' => $ratings, 'summary' => 'Consistently clear teaching; next step is more questioning.']);
+check('appraiser signs the review', db_one('SELECT manager_signed_at FROM en_appraisals WHERE id = ?', [$ap])['manager_signed_at'] !== null);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit("/teach/appraisal?id=$ap", '/handlers/appraisal-sign-off', ['id' => $ap, 'comment' => 'Agreed, thank you.']);
+check('teacher acknowledges: signed off', db_one('SELECT status FROM en_appraisals WHERE id = ?', [$ap])['status'] === 'signed_off');
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('other users cannot open the appraisal', get("/teach/appraisal?id=$ap")['status'] === 403);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$r = submit('/teach/appraisal', '/handlers/appraisal-self-start', []);
+preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $am);
+submit('/teach/appraisal?id=' . ($am[1] ?? ''), '/handlers/appraisal-self-save', ['id' => $am[1] ?? '', 'action' => 'submit', 'r' => $ratings]);
+check('tutor completes a self-appraisal', (db_one('SELECT status FROM en_appraisals WHERE id = ?', [$am[1] ?? ''])['status'] ?? '') === 'signed_off');
 
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
