@@ -1,0 +1,51 @@
+{
+  "level": "high-school",
+  "subject": "further-mathematics",
+  "title": "Further Mathematics",
+  "status": "outline",
+  "summary": "Sets and logic, functions, polynomials, matrices, vectors, calculus, mechanics and probability distributions for SSS 1–3.",
+  "outcomes": [
+    "Work with functions, polynomials, matrices and vectors",
+    "Differentiate and integrate and apply calculus",
+    "Solve statics, dynamics and probability problems"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO"
+  ],
+  "topics": [
+    {
+      "code": "sets-and-logic",
+      "title": "Sets and logic"
+    },
+    {
+      "code": "functions",
+      "title": "Functions"
+    },
+    {
+      "code": "polynomials",
+      "title": "Polynomials"
+    },
+    {
+      "code": "matrices-and-determinants",
+      "title": "Matrices and determinants"
+    },
+    {
+      "code": "vectors",
+      "title": "Vectors"
+    },
+    {
+      "code": "calculus",
+      "title": "Calculus"
+    },
+    {
+      "code": "statics-and-dynamics",
+      "title": "Statics and dynamics"
+    },
+    {
+      "code": "probability-distributions",
+      "title": "Probability distributions"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

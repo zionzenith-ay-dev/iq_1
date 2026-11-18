@@ -1,0 +1,40 @@
+{
+  "level": "a-level",
+  "subject": "mathematics",
+  "title": "Mathematics",
+  "status": "outline",
+  "summary": "Pure mathematics (algebra, functions, calculus, trigonometry, series), statistics and mechanics (AS and A2).",
+  "outcomes": [
+    "Master algebra, functions, calculus and trigonometry",
+    "Apply statistics to real data",
+    "Model forces and motion in mechanics"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB",
+    "IJMB"
+  ],
+  "topics": [
+    {
+      "code": "pure-algebra-and-functions",
+      "title": "Pure: algebra and functions"
+    },
+    {
+      "code": "pure-calculus",
+      "title": "Pure: calculus"
+    },
+    {
+      "code": "pure-trigonometry-and-series",
+      "title": "Pure: trigonometry and series"
+    },
+    {
+      "code": "statistics",
+      "title": "Statistics"
+    },
+    {
+      "code": "mechanics",
+      "title": "Mechanics"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

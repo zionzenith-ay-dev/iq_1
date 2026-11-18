@@ -1,0 +1,48 @@
+{
+  "level": "high-school",
+  "subject": "computer-science",
+  "title": "Computer Science",
+  "status": "outline",
+  "summary": "Computer systems, data representation, algorithms, Python programming, databases, networks and ethics for SSS 1–3.",
+  "outcomes": [
+    "Explain computer systems and data representation",
+    "Write algorithms, flowcharts and Python programs",
+    "Describe databases, networks and computer ethics"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "computer-systems",
+      "title": "Computer systems"
+    },
+    {
+      "code": "data-representation",
+      "title": "Data representation"
+    },
+    {
+      "code": "algorithms-and-flowcharts",
+      "title": "Algorithms and flowcharts"
+    },
+    {
+      "code": "programming-python",
+      "title": "Programming (Python)"
+    },
+    {
+      "code": "databases",
+      "title": "Databases"
+    },
+    {
+      "code": "networks-and-the-internet",
+      "title": "Networks and the internet"
+    },
+    {
+      "code": "computer-ethics",
+      "title": "Computer ethics"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

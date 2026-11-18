@@ -1,0 +1,40 @@
+{
+  "level": "a-level",
+  "subject": "economics",
+  "title": "Economics",
+  "status": "outline",
+  "summary": "Microeconomics, market failure, macroeconomics, international and development economics (AS and A2).",
+  "outcomes": [
+    "Analyse markets and market failure with diagrams",
+    "Evaluate macroeconomic policy",
+    "Discuss international trade and development"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB",
+    "IJMB"
+  ],
+  "topics": [
+    {
+      "code": "microeconomics",
+      "title": "Microeconomics"
+    },
+    {
+      "code": "market-failure",
+      "title": "Market failure"
+    },
+    {
+      "code": "macroeconomics",
+      "title": "Macroeconomics"
+    },
+    {
+      "code": "international-economics",
+      "title": "International economics"
+    },
+    {
+      "code": "development-economics",
+      "title": "Development economics"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

@@ -1,0 +1,48 @@
+{
+  "level": "a-level",
+  "subject": "biology",
+  "title": "Biology",
+  "status": "outline",
+  "summary": "Biological molecules, cells, exchange and transport, genetics and evolution, energy transfers and ecology, with required practicals (AS and A2).",
+  "outcomes": [
+    "Explain molecules, cells and exchange at A-Level depth",
+    "Apply genetics, evolution and energy transfers",
+    "Plan and analyse required practicals"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB",
+    "IJMB"
+  ],
+  "topics": [
+    {
+      "code": "biological-molecules",
+      "title": "Biological molecules"
+    },
+    {
+      "code": "cells",
+      "title": "Cells"
+    },
+    {
+      "code": "exchange-and-transport",
+      "title": "Exchange and transport"
+    },
+    {
+      "code": "genetics-and-evolution",
+      "title": "Genetics and evolution"
+    },
+    {
+      "code": "energy-transfers",
+      "title": "Energy transfers"
+    },
+    {
+      "code": "ecology",
+      "title": "Ecology"
+    },
+    {
+      "code": "practical-skills",
+      "title": "Practical skills"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

@@ -1,0 +1,411 @@
+{
+  "slug": "scratch",
+  "title": "Scratch Programming",
+  "status": "full",
+  "modules": [
+    {
+      "code": "meet-scratch-sprites-stage-blocks",
+      "title": "Meet Scratch: sprites, stage, blocks",
+      "minutes": 30,
+      "lessons": [
+        {
+          "heading": "What is Scratch?",
+          "body": [
+            "Scratch is a way to make games, stories and animations by snapping coloured blocks together, like building with Lego.",
+            "The stage is where things happen. Sprites are the characters. The block palette on the left holds the blocks; the code area in the middle is where you build."
+          ]
+        },
+        {
+          "heading": "Your first script",
+          "body": [
+            "Drag a yellow “when green flag clicked” block into the code area. Snap a purple “say Hello! for 2 seconds” block under it.",
+            "Click the green flag above the stage. Your sprite talks! Blocks run from top to bottom."
+          ],
+          "code": "when green flag clicked\nsay [Hello! I am Sparky.] for (2) seconds"
+        }
+      ],
+      "challenge": {
+        "title": "Make your sprite introduce itself",
+        "steps": [
+          "Pick a sprite you like (click “Choose a Sprite”).",
+          "Add “when green flag clicked”.",
+          "Add two “say” blocks: your sprite’s name and its favourite food.",
+          "Click the green flag to test."
+        ],
+        "check": "The sprite says two different sentences, one after the other, when the green flag is clicked."
+      },
+      "quiz": [
+        {
+          "q": "Where do sprites perform?",
+          "options": [
+            "The palette",
+            "The stage",
+            "The code area",
+            "The menu"
+          ],
+          "answer": 1,
+          "explain": "The stage is where sprites move and talk."
+        },
+        {
+          "q": "Which block starts a script when you click the flag?",
+          "options": [
+            "say Hello!",
+            "move 10 steps",
+            "when green flag clicked",
+            "wait 1 second"
+          ],
+          "answer": 2,
+          "explain": "Event blocks like “when green flag clicked” start scripts."
+        },
+        {
+          "q": "In which order do blocks in a script run?",
+          "options": [
+            "Bottom to top",
+            "Top to bottom",
+            "All at once",
+            "Randomly"
+          ],
+          "answer": 1,
+          "explain": "Scratch runs a script from the top block down."
+        }
+      ]
+    },
+    {
+      "code": "motion-and-looks-animate-a-character",
+      "title": "Motion and looks: animate a character",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Moving around",
+          "body": [
+            "The stage is a grid. x goes left–right (−240 to 240) and y goes up–down (−180 to 180). The centre is x: 0, y: 0.",
+            "“move 10 steps” moves the sprite forward; “turn 15 degrees” rotates it; “glide 1 secs to x: 100 y: 0” slides it smoothly."
+          ],
+          "code": "when green flag clicked\ngo to x: (-200) y: (0)\nglide (2) secs to x: (200) y: (0)"
+        },
+        {
+          "heading": "Costumes make animation",
+          "body": [
+            "A sprite can have several costumes (pictures). Switching costumes quickly makes it look like it is walking.",
+            "Use “next costume” with “wait 0.2 seconds” to animate, and “change size by 10” or “change color effect by 25” for fun effects."
+          ],
+          "code": "repeat (10)\n  move (10) steps\n  next costume\n  wait (0.2) seconds\nend"
+        }
+      ],
+      "challenge": {
+        "title": "Make a walking cat",
+        "steps": [
+          "Use the cat sprite (it has two costumes).",
+          "Start it at the left with “go to x: -200 y: 0”.",
+          "Repeat 20 times: move 10 steps, next costume, wait 0.1 seconds.",
+          "Add a “say I made it!” at the end."
+        ],
+        "check": "The cat walks across the stage with its legs moving and speaks when it arrives."
+      },
+      "quiz": [
+        {
+          "q": "What are the x and y values at the centre of the stage?",
+          "options": [
+            "x: 100, y: 100",
+            "x: 0, y: 0",
+            "x: 240, y: 180",
+            "x: −240, y: −180"
+          ],
+          "answer": 1,
+          "explain": "The centre is (0, 0)."
+        },
+        {
+          "q": "How do you make a sprite look like it is walking?",
+          "options": [
+            "Change its size",
+            "Switch costumes quickly",
+            "Hide it",
+            "Change the backdrop"
+          ],
+          "answer": 1,
+          "explain": "Switching between costumes creates animation."
+        },
+        {
+          "q": "Which block slides a sprite smoothly to a spot?",
+          "options": [
+            "move 10 steps",
+            "glide to x: y:",
+            "turn 15 degrees",
+            "next costume"
+          ],
+          "answer": 1,
+          "explain": "“glide” moves smoothly over a set time."
+        }
+      ]
+    },
+    {
+      "code": "events-and-loops",
+      "title": "Events and loops",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Events",
+          "body": [
+            "Events start scripts: when the green flag is clicked, when a key is pressed, when this sprite is clicked.",
+            "One project can have many scripts, each started by a different event."
+          ],
+          "code": "when [space] key pressed\nsay [Jump!] for (1) seconds"
+        },
+        {
+          "heading": "Loops",
+          "body": [
+            "A loop repeats blocks so you don’t have to copy them. “repeat 10” repeats a set number of times; “forever” repeats until the project stops.",
+            "Loops make spinning wheels, bouncing balls and moving clouds easy."
+          ],
+          "code": "when green flag clicked\nforever\n  move (5) steps\n  if on edge, bounce\nend"
+        }
+      ],
+      "challenge": {
+        "title": "Arrow-key control",
+        "steps": [
+          "Add four scripts: “when right arrow key pressed → change x by 10”, and the same for left (−10), up (change y by 10) and down (−10).",
+          "Add a forever loop that makes the sprite spin slowly with “turn 2 degrees”.",
+          "Test with the arrow keys."
+        ],
+        "check": "The sprite moves in all four directions with the arrow keys while it keeps spinning."
+      },
+      "quiz": [
+        {
+          "q": "What does a “forever” loop do?",
+          "options": [
+            "Runs once",
+            "Repeats until the project stops",
+            "Repeats 10 times",
+            "Deletes blocks"
+          ],
+          "answer": 1,
+          "explain": "Forever keeps repeating until you click stop."
+        },
+        {
+          "q": "Which is an event block?",
+          "options": [
+            "move 10 steps",
+            "when this sprite clicked",
+            "repeat 10",
+            "next costume"
+          ],
+          "answer": 1,
+          "explain": "Event blocks begin with “when”."
+        },
+        {
+          "q": "Why do we use loops?",
+          "options": [
+            "To repeat blocks without copying them",
+            "To change colour",
+            "To add sounds",
+            "To delete sprites"
+          ],
+          "answer": 0,
+          "explain": "Loops repeat instructions efficiently."
+        }
+      ]
+    },
+    {
+      "code": "sound-and-storytelling",
+      "title": "Sound and storytelling",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Adding sound",
+          "body": [
+            "The Sound tab lets you choose sounds or record your own voice (with a grown-up’s permission).",
+            "“start sound” plays and carries on; “play sound until done” waits for the sound to finish before the next block."
+          ],
+          "code": "when this sprite clicked\nplay sound [Meow] until done"
+        },
+        {
+          "heading": "Telling a story with broadcasts",
+          "body": [
+            "Stories need characters to take turns. “broadcast message1” sends a signal; “when I receive message1” starts another sprite’s script.",
+            "Change backdrops with “switch backdrop to” to move the story to a new place."
+          ],
+          "code": "when green flag clicked\nsay [Let’s go to the market!] for (2) seconds\nbroadcast [scene2]\n\nwhen I receive [scene2]\nswitch backdrop to [market]"
+        }
+      ],
+      "challenge": {
+        "title": "A two-character conversation",
+        "steps": [
+          "Choose two sprites and a backdrop.",
+          "Sprite A says a line, then broadcasts “your turn”.",
+          "Sprite B, when it receives “your turn”, replies.",
+          "Finish with a backdrop change and a sound."
+        ],
+        "check": "Two sprites talk in turn without talking over each other, then the scene changes with a sound."
+      },
+      "quiz": [
+        {
+          "q": "Which block waits for a sound to finish?",
+          "options": [
+            "start sound",
+            "play sound until done",
+            "stop all sounds",
+            "change volume"
+          ],
+          "answer": 1,
+          "explain": "“until done” waits."
+        },
+        {
+          "q": "How can one sprite tell another to start?",
+          "options": [
+            "broadcast a message",
+            "change size",
+            "hide",
+            "glide"
+          ],
+          "answer": 0,
+          "explain": "Broadcasts send signals between sprites."
+        },
+        {
+          "q": "How do you move a story to a new place?",
+          "options": [
+            "Delete the sprite",
+            "Switch the backdrop",
+            "Add a loop",
+            "Change the volume"
+          ],
+          "answer": 1,
+          "explain": "Backdrops are the scenery of the stage."
+        }
+      ]
+    },
+    {
+      "code": "variables-and-scores",
+      "title": "Variables and scores",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "What is a variable?",
+          "body": [
+            "A variable is a box with a name that stores a value, like “score” or “lives”. Make one in the Variables category.",
+            "“set score to 0” at the start resets it; “change score by 1” adds to it. Tick the box to show it on the stage."
+          ],
+          "code": "when green flag clicked\nset [score] to (0)\n\nwhen this sprite clicked\nchange [score] by (1)"
+        },
+        {
+          "heading": "Random numbers",
+          "body": [
+            "“pick random 1 to 10” gives a surprise number each time — perfect for placing things in random spots."
+          ],
+          "code": "go to x: (pick random (-200) to (200)) y: (pick random (-150) to (150))"
+        }
+      ],
+      "challenge": {
+        "title": "Click-the-mango game",
+        "steps": [
+          "Add a mango sprite and a “score” variable.",
+          "When the green flag is clicked: set score to 0, then forever go to a random position and wait 1 second.",
+          "When the mango is clicked: change score by 1 and play a sound."
+        ],
+        "check": "The mango jumps around; each click adds 1 to the score shown on the stage, and the score resets when the flag is clicked."
+      },
+      "quiz": [
+        {
+          "q": "Why do we “set score to 0” at the start?",
+          "options": [
+            "To delete the score",
+            "So every new game starts from zero",
+            "To make it random",
+            "To hide it"
+          ],
+          "answer": 1,
+          "explain": "Resetting gives each game a fresh start."
+        },
+        {
+          "q": "Which block adds 1 to the score?",
+          "options": [
+            "set score to 1",
+            "change score by 1",
+            "show variable score",
+            "pick random 1 to 10"
+          ],
+          "answer": 1,
+          "explain": "“change by” adds to the current value."
+        },
+        {
+          "q": "What does “pick random 1 to 6” do?",
+          "options": [
+            "Always gives 6",
+            "Gives a surprise number from 1 to 6",
+            "Counts to 6",
+            "Adds 6"
+          ],
+          "answer": 1,
+          "explain": "It is like rolling a dice."
+        }
+      ]
+    },
+    {
+      "code": "conditions-and-simple-games",
+      "title": "Conditions and simple games",
+      "minutes": 45,
+      "lessons": [
+        {
+          "heading": "If … then",
+          "body": [
+            "“if <condition> then” runs blocks only when the condition is true, such as “touching edge?” or “score > 10”.",
+            "“if … else” chooses between two paths: one when true, the other when false."
+          ],
+          "code": "forever\n  if <touching [Basket]?> then\n    change [score] by (1)\n    go to x: (pick random (-200) to (200)) y: (180)\n  end\nend"
+        },
+        {
+          "heading": "Winning and losing",
+          "body": [
+            "Games need a goal. Check the score in a loop: if score = 10 then say “You win!” and stop all.",
+            "Add lives: if the falling fruit touches the ground, change lives by −1; if lives = 0, show “Game over”."
+          ],
+          "code": "if <(score) = (10)> then\n  say [You win!]\n  stop [all]\nend"
+        }
+      ],
+      "challenge": {
+        "title": "Catch-the-mango final project",
+        "steps": [
+          "A basket follows the mouse left and right (set x to mouse x).",
+          "A mango falls from the top (change y by −5 in a forever loop).",
+          "If the mango touches the basket: score +1 and restart at the top. If it reaches the bottom: lives −1.",
+          "Win at 10 points; game over at 0 lives."
+        ],
+        "check": "You can win by catching 10 mangoes or lose after 3 misses, and the game says which happened."
+      },
+      "quiz": [
+        {
+          "q": "When does the code inside “if … then” run?",
+          "options": [
+            "Always",
+            "Only when the condition is true",
+            "Only when false",
+            "Never"
+          ],
+          "answer": 1,
+          "explain": "If checks a condition first."
+        },
+        {
+          "q": "Which condition checks if a sprite hit another?",
+          "options": [
+            "touching Basket?",
+            "mouse x",
+            "pick random",
+            "timer"
+          ],
+          "answer": 0,
+          "explain": "“touching …?” is a sensing condition."
+        },
+        {
+          "q": "What block ends the whole game?",
+          "options": [
+            "wait 1 second",
+            "stop all",
+            "hide",
+            "next costume"
+          ],
+          "answer": 1,
+          "explain": "“stop all” stops every script."
+        }
+      ]
+    }
+  ]
+}

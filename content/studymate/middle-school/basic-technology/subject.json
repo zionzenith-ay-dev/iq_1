@@ -1,0 +1,42 @@
+{
+  "level": "middle-school",
+  "subject": "basic-technology",
+  "title": "Basic Technology",
+  "status": "outline",
+  "summary": "Workshop safety, materials, technical drawing, tools and machines, electricity and maintenance for JSS 1–3.",
+  "outcomes": [
+    "Work safely in a workshop and choose materials for a job",
+    "Read and draw simple technical drawings",
+    "Explain basic electricity and how to maintain tools and machines"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "topics": [
+    {
+      "code": "safety-in-workshops",
+      "title": "Safety in workshops"
+    },
+    {
+      "code": "materials-and-their-uses",
+      "title": "Materials and their uses"
+    },
+    {
+      "code": "technical-drawing-basics",
+      "title": "Technical drawing basics"
+    },
+    {
+      "code": "simple-tools-and-machines",
+      "title": "Simple tools and machines"
+    },
+    {
+      "code": "electricity-basics",
+      "title": "Electricity basics"
+    },
+    {
+      "code": "maintenance",
+      "title": "Maintenance"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

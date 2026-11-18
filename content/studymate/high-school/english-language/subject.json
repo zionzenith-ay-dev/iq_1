@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "english-language",
+  "title": "English Language",
+  "status": "outline",
+  "summary": "Comprehension, summary, essay writing, lexis and structure, oral English and register for SSS 1–3 — the core paper for every exam.",
+  "outcomes": [
+    "Answer comprehension and summary questions precisely",
+    "Write argumentative, narrative and formal essays and letters",
+    "Master lexis, structure and oral English"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "comprehension",
+      "title": "Comprehension"
+    },
+    {
+      "code": "summary",
+      "title": "Summary"
+    },
+    {
+      "code": "essay-writing-argumentative-narrative-letters-ar",
+      "title": "Essay writing (argumentative, narrative, letters, articles)"
+    },
+    {
+      "code": "lexis-and-structure",
+      "title": "Lexis and structure"
+    },
+    {
+      "code": "oral-english",
+      "title": "Oral English"
+    },
+    {
+      "code": "register",
+      "title": "Register"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

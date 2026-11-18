@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "agricultural-science",
+  "title": "Agricultural Science",
+  "status": "outline",
+  "summary": "Agricultural ecology, soil science, crops, animals, farm mechanisation and agricultural economics for SSS 1–3.",
+  "outcomes": [
+    "Explain soils, ecology and crop and animal production",
+    "Describe farm machines and their care",
+    "Apply basic agricultural economics to farm decisions"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "agricultural-ecology",
+      "title": "Agricultural ecology"
+    },
+    {
+      "code": "soil-science",
+      "title": "Soil science"
+    },
+    {
+      "code": "crop-production",
+      "title": "Crop production"
+    },
+    {
+      "code": "animal-production",
+      "title": "Animal production"
+    },
+    {
+      "code": "farm-mechanisation",
+      "title": "Farm mechanisation"
+    },
+    {
+      "code": "agricultural-economics",
+      "title": "Agricultural economics"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

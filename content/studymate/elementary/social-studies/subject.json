@@ -1,0 +1,42 @@
+{
+  "level": "elementary",
+  "subject": "social-studies",
+  "title": "Social Studies",
+  "status": "outline",
+  "summary": "Family and community, culture and festivals, Nigeria’s states and symbols, rights and responsibilities, transport and safety for Primary 1–6.",
+  "outcomes": [
+    "Describe the family, community and Nigeria’s cultures and festivals",
+    "Name Nigeria’s states, capital and national symbols",
+    "Explain rights, responsibilities and how to stay safe"
+  ],
+  "exams": [
+    "Common Entrance"
+  ],
+  "topics": [
+    {
+      "code": "family-and-community",
+      "title": "Family and community"
+    },
+    {
+      "code": "culture-and-festivals",
+      "title": "Culture and festivals"
+    },
+    {
+      "code": "nigeria-states-and-symbols",
+      "title": "Nigeria: states and symbols"
+    },
+    {
+      "code": "rights-and-responsibilities",
+      "title": "Rights and responsibilities"
+    },
+    {
+      "code": "transport-and-communication",
+      "title": "Transport and communication"
+    },
+    {
+      "code": "safety-at-home-and-school",
+      "title": "Safety at home and school"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

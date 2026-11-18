@@ -1,0 +1,42 @@
+{
+  "level": "middle-school",
+  "subject": "english-language",
+  "title": "English Language",
+  "status": "outline",
+  "summary": "Comprehension and summary, grammar, vocabulary, essays and letters, oral English and literature for JSS 1–3.",
+  "outcomes": [
+    "Read for meaning and summarise passages",
+    "Use grammar and vocabulary accurately in writing",
+    "Write essays and letters and pronounce English sounds and stress correctly"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "topics": [
+    {
+      "code": "comprehension-and-summary",
+      "title": "Comprehension and summary"
+    },
+    {
+      "code": "grammar-and-usage",
+      "title": "Grammar and usage"
+    },
+    {
+      "code": "vocabulary-development",
+      "title": "Vocabulary development"
+    },
+    {
+      "code": "essay-and-letter-writing",
+      "title": "Essay and letter writing"
+    },
+    {
+      "code": "oral-english-sounds-and-stress",
+      "title": "Oral English: sounds and stress"
+    },
+    {
+      "code": "literature-prose-poetry-drama",
+      "title": "Literature: prose, poetry, drama"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

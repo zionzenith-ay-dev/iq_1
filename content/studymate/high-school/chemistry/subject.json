@@ -1,0 +1,52 @@
+{
+  "level": "high-school",
+  "subject": "chemistry",
+  "title": "Chemistry",
+  "status": "outline",
+  "summary": "Matter, atomic structure and bonding, stoichiometry, acids and salts, redox, rates and equilibrium and organic chemistry for SSS 1–3.",
+  "outcomes": [
+    "Explain atomic structure and bonding",
+    "Solve mole and stoichiometry calculations",
+    "Describe acids, redox, rates, equilibrium and organic reactions"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "particulate-nature-of-matter",
+      "title": "Particulate nature of matter"
+    },
+    {
+      "code": "atomic-structure-and-bonding",
+      "title": "Atomic structure and bonding"
+    },
+    {
+      "code": "stoichiometry",
+      "title": "Stoichiometry"
+    },
+    {
+      "code": "acids-bases-and-salts",
+      "title": "Acids, bases and salts"
+    },
+    {
+      "code": "redox-and-electrochemistry",
+      "title": "Redox and electrochemistry"
+    },
+    {
+      "code": "rates-and-equilibrium",
+      "title": "Rates and equilibrium"
+    },
+    {
+      "code": "organic-chemistry",
+      "title": "Organic chemistry"
+    },
+    {
+      "code": "practical-chemistry",
+      "title": "Practical chemistry"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

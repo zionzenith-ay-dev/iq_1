@@ -1,0 +1,50 @@
+{
+  "level": "elementary",
+  "subject": "basic-science-technology",
+  "title": "Basic Science and Technology",
+  "status": "outline",
+  "summary": "Living things, plants and animals, the body and health, materials, energy, weather, simple machines and first computer skills for Primary 1–6, taught through things children see every day.",
+  "outcomes": [
+    "Sort living and non-living things and describe plants, animals and the human body",
+    "Describe materials, energy, light, sound and simple machines",
+    "Use a computer safely for simple tasks"
+  ],
+  "exams": [
+    "Common Entrance"
+  ],
+  "topics": [
+    {
+      "code": "living-and-non-living-things",
+      "title": "Living and non-living things"
+    },
+    {
+      "code": "plants-and-animals",
+      "title": "Plants and animals"
+    },
+    {
+      "code": "the-human-body-and-health",
+      "title": "The human body and health"
+    },
+    {
+      "code": "materials",
+      "title": "Materials"
+    },
+    {
+      "code": "energy-light-and-sound",
+      "title": "Energy, light and sound"
+    },
+    {
+      "code": "weather-and-the-environment",
+      "title": "Weather and the environment"
+    },
+    {
+      "code": "simple-machines",
+      "title": "Simple machines"
+    },
+    {
+      "code": "basic-computer-studies",
+      "title": "Basic computer studies"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

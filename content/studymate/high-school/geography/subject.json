@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "geography",
+  "title": "Geography",
+  "status": "outline",
+  "summary": "Map reading, physical geography, climate and vegetation, population, economic geography and the geography of Nigeria and Africa for SSS 1–3.",
+  "outcomes": [
+    "Read and interpret topographic maps",
+    "Explain landforms, climate and vegetation",
+    "Describe population and economic activities in Nigeria and Africa"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "map-reading",
+      "title": "Map reading"
+    },
+    {
+      "code": "physical-geography",
+      "title": "Physical geography"
+    },
+    {
+      "code": "climate-and-vegetation",
+      "title": "Climate and vegetation"
+    },
+    {
+      "code": "population",
+      "title": "Population"
+    },
+    {
+      "code": "economic-geography",
+      "title": "Economic geography"
+    },
+    {
+      "code": "geography-of-nigeria-and-africa",
+      "title": "Geography of Nigeria and Africa"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

@@ -1,0 +1,533 @@
+{
+  "slug": "web-design",
+  "title": "Web Design and Development",
+  "status": "full",
+  "modules": [
+    {
+      "code": "how-the-web-works",
+      "title": "How the web works",
+      "minutes": 30,
+      "lessons": [
+        {
+          "heading": "Browsers, servers and URLs",
+          "body": [
+            "When you type a URL like https://iqskool.com/pricing, your browser asks a server for that page over the internet.",
+            "The server sends back files: HTML (structure), CSS (style) and JavaScript (behaviour). The browser turns them into the page you see."
+          ]
+        },
+        {
+          "heading": "Domains and hosting",
+          "body": [
+            "A domain name (iqskool.com) is a friendly name for a server’s IP address. DNS is the internet’s phone book that looks it up.",
+            "HTTPS means the connection is encrypted, so others can’t read what you send."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Map a web request",
+        "steps": [
+          "Open any website and look at its address bar.",
+          "Write down: the protocol (https), the domain and the path.",
+          "Right-click → View page source and find the <title> tag.",
+          "Draw a diagram: you → browser → DNS → server → files → browser."
+        ],
+        "check": "Your diagram shows each step in order and labels the HTML, CSS and JavaScript files."
+      },
+      "quiz": [
+        {
+          "q": "What does a web server send to your browser?",
+          "options": [
+            "Only pictures",
+            "Files like HTML, CSS and JavaScript",
+            "Your password",
+            "Nothing"
+          ],
+          "answer": 1,
+          "explain": "Pages are built from HTML, CSS and JS files."
+        },
+        {
+          "q": "What does DNS do?",
+          "options": [
+            "Encrypts data",
+            "Turns domain names into IP addresses",
+            "Designs pages",
+            "Stores passwords"
+          ],
+          "answer": 1,
+          "explain": "DNS looks up the address of a domain."
+        },
+        {
+          "q": "What does the “S” in HTTPS stand for?",
+          "options": [
+            "Speed",
+            "Secure",
+            "Server",
+            "Simple"
+          ],
+          "answer": 1,
+          "explain": "HTTPS is the secure, encrypted version of HTTP."
+        }
+      ]
+    },
+    {
+      "code": "html-structure-and-semantics",
+      "title": "HTML structure and semantics",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Elements and tags",
+          "body": [
+            "HTML uses tags to mark up content: <h1> for the main heading, <p> for paragraphs, <a href> for links, <img src alt> for images.",
+            "Most tags open and close: <p>Hello</p>. Every page has <html>, <head> (title, settings) and <body> (what you see)."
+          ]
+        },
+        {
+          "heading": "Semantic HTML",
+          "body": [
+            "Semantic tags describe meaning: <header>, <nav>, <main>, <section>, <article>, <footer>. They help screen readers and search engines.",
+            "Always give images alt text that describes them."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Build an “About me” page",
+        "steps": [
+          "Create index.html with a <header> and an <h1> with your first name (no surname or address).",
+          "Add a <main> with two <section>s: hobbies (a <ul> list) and favourite websites (links).",
+          "Add an <img> with alt text and a <footer>."
+        ],
+        "check": "The page opens in a browser, uses at least five different semantic tags and every image has alt text."
+      },
+      "quiz": [
+        {
+          "q": "Which tag makes the biggest heading?",
+          "options": [
+            "<h6>",
+            "<head>",
+            "<h1>",
+            "<header>"
+          ],
+          "answer": 2,
+          "explain": "<h1> is the top-level heading."
+        },
+        {
+          "q": "What is the alt attribute for?",
+          "options": [
+            "Changing colour",
+            "Describing an image for people who can’t see it",
+            "Making links",
+            "Adding sound"
+          ],
+          "answer": 1,
+          "explain": "Screen readers read alt text aloud."
+        },
+        {
+          "q": "Which is a semantic tag?",
+          "options": [
+            "<div>",
+            "<span>",
+            "<nav>",
+            "<b>"
+          ],
+          "answer": 2,
+          "explain": "<nav> says “this is navigation”."
+        }
+      ]
+    },
+    {
+      "code": "css-basics-colour-type-box-model",
+      "title": "CSS basics: colour, type, box model",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Selectors and properties",
+          "body": [
+            "CSS styles HTML. A rule has a selector and declarations: p { color: navy; font-size: 18px; }.",
+            "Select by tag (p), class (.card) or id (#top). Link a stylesheet with <link rel=\"stylesheet\" href=\"style.css\">."
+          ]
+        },
+        {
+          "heading": "The box model",
+          "body": [
+            "Every element is a box: content, then padding (inside space), border, then margin (outside space).",
+            "box-sizing: border-box makes width include padding and border, which is easier to work with."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Style your About page",
+        "steps": [
+          "Create style.css and link it.",
+          "Set a font-family and line-height for the body.",
+          "Make a .card class with padding, a border, border-radius and margin, and use it on both sections.",
+          "Choose text and background colours with good contrast."
+        ],
+        "check": "Both sections look like cards with space inside and between them, and the text is easy to read."
+      },
+      "quiz": [
+        {
+          "q": "Which selector targets class=\"card\"?",
+          "options": [
+            "#card",
+            ".card",
+            "card",
+            "*card"
+          ],
+          "answer": 1,
+          "explain": "Classes use a dot."
+        },
+        {
+          "q": "Padding is the space…",
+          "options": [
+            "outside the border",
+            "inside the border, around the content",
+            "between letters",
+            "above the page"
+          ],
+          "answer": 1,
+          "explain": "Padding sits between the content and the border."
+        },
+        {
+          "q": "Which property changes text colour?",
+          "options": [
+            "background",
+            "color",
+            "font-color",
+            "text-style"
+          ],
+          "answer": 1,
+          "explain": "In CSS it is “color”."
+        }
+      ]
+    },
+    {
+      "code": "layouts-flexbox-and-grid",
+      "title": "Layouts: flexbox and grid",
+      "minutes": 45,
+      "lessons": [
+        {
+          "heading": "Flexbox",
+          "body": [
+            "display: flex lines children up in a row (or a column with flex-direction: column).",
+            "justify-content spaces items along the row; align-items lines them up across it; gap adds space between them."
+          ]
+        },
+        {
+          "heading": "Grid",
+          "body": [
+            "display: grid makes rows and columns. grid-template-columns: repeat(3, 1fr) gives three equal columns.",
+            "Use flexbox for one direction (a navbar) and grid for two directions (a gallery)."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Product gallery",
+        "steps": [
+          "Make a nav bar with flexbox: logo on the left, links on the right.",
+          "Below it, make a grid of six product cards (e.g. school items with prices in ₦).",
+          "Use gap for spacing."
+        ],
+        "check": "The navbar has the logo and links on opposite sides, and the cards form an even 3 × 2 grid."
+      },
+      "quiz": [
+        {
+          "q": "Which line makes a flex container?",
+          "options": [
+            "display: block",
+            "display: flex",
+            "float: left",
+            "position: flex"
+          ],
+          "answer": 1,
+          "explain": "display: flex turns on flexbox."
+        },
+        {
+          "q": "What does repeat(3, 1fr) create?",
+          "options": [
+            "3 rows",
+            "3 equal columns",
+            "3 pixels",
+            "1 column"
+          ],
+          "answer": 1,
+          "explain": "fr shares the space equally."
+        },
+        {
+          "q": "Best tool for a two-dimensional photo gallery?",
+          "options": [
+            "Grid",
+            "Flexbox only",
+            "Tables",
+            "Floats"
+          ],
+          "answer": 0,
+          "explain": "Grid handles rows and columns together."
+        }
+      ]
+    },
+    {
+      "code": "responsive-design-for-phones",
+      "title": "Responsive design for phones",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Mobile first",
+          "body": [
+            "Most Nigerians browse on phones. Design for small screens first, then add styles for bigger screens.",
+            "Add <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> so phones don’t zoom out."
+          ]
+        },
+        {
+          "heading": "Media queries and flexible units",
+          "body": [
+            "@media (min-width: 768px) { … } applies styles only on wider screens.",
+            "Use %, rem and max-width: 100% for images so things shrink to fit."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Make the gallery responsive",
+        "steps": [
+          "Start with one column on phones.",
+          "At 600px, switch to two columns; at 900px, three.",
+          "Make images max-width: 100%.",
+          "Test with the browser’s device toolbar at 360px width."
+        ],
+        "check": "At 360px there is one column and no sideways scrolling; at 1000px there are three columns."
+      },
+      "quiz": [
+        {
+          "q": "What does the viewport meta tag do?",
+          "options": [
+            "Adds colour",
+            "Makes the page fit the phone’s width",
+            "Loads JavaScript",
+            "Hides images"
+          ],
+          "answer": 1,
+          "explain": "Without it, phones show a zoomed-out desktop page."
+        },
+        {
+          "q": "@media (min-width: 768px) styles apply…",
+          "options": [
+            "On screens 768px and wider",
+            "Only on phones",
+            "Always",
+            "Never"
+          ],
+          "answer": 0,
+          "explain": "min-width means “at least this wide”."
+        },
+        {
+          "q": "Which keeps an image inside its box?",
+          "options": [
+            "width: 2000px",
+            "max-width: 100%",
+            "float: right",
+            "display: none"
+          ],
+          "answer": 1,
+          "explain": "The image never grows wider than its container."
+        }
+      ]
+    },
+    {
+      "code": "javascript-basics-and-the-dom",
+      "title": "JavaScript basics and the DOM",
+      "minutes": 45,
+      "lessons": [
+        {
+          "heading": "JavaScript basics",
+          "body": [
+            "JavaScript adds behaviour. Variables: let count = 0; const name = \"Ada\";. Functions: function greet() { … }.",
+            "Load it at the end of the body with <script src=\"app.js\"></script>."
+          ]
+        },
+        {
+          "heading": "The DOM and events",
+          "body": [
+            "The DOM is the page as objects JavaScript can change. document.querySelector(\"#total\") finds an element.",
+            "addEventListener(\"click\", fn) runs code when something happens; element.textContent changes the text."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Like counter",
+        "steps": [
+          "Add a button and a span showing 0 likes.",
+          "In app.js, find both with querySelector.",
+          "On each click, add 1 and update the span.",
+          "Bonus: change the button colour after 10 likes."
+        ],
+        "check": "Each click increases the number by exactly one and the colour changes at 10."
+      },
+      "quiz": [
+        {
+          "q": "Which finds the element with id=\"total\"?",
+          "options": [
+            "document.find(\"total\")",
+            "document.querySelector(\"#total\")",
+            "getTotal()",
+            "select(total)"
+          ],
+          "answer": 1,
+          "explain": "# selects by id, like in CSS."
+        },
+        {
+          "q": "What does addEventListener(\"click\", fn) do?",
+          "options": [
+            "Runs fn when clicked",
+            "Deletes the element",
+            "Adds CSS",
+            "Reloads the page"
+          ],
+          "answer": 0,
+          "explain": "It listens for the click event."
+        },
+        {
+          "q": "Which keyword makes a value that should not be reassigned?",
+          "options": [
+            "let",
+            "var",
+            "const",
+            "fixed"
+          ],
+          "answer": 2,
+          "explain": "const is for constants."
+        }
+      ]
+    },
+    {
+      "code": "forms-and-accessibility",
+      "title": "Forms and accessibility",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Forms",
+          "body": [
+            "A <form> collects input: <label for=\"email\">Email</label> <input id=\"email\" type=\"email\" required>.",
+            "Types like email, number and date give the right phone keyboard and basic checks. Never collect real personal data in practice projects."
+          ]
+        },
+        {
+          "heading": "Accessibility",
+          "body": [
+            "Accessible sites work for everyone, including people using screen readers or keyboards.",
+            "Every input needs a label; colour contrast must be strong; you should be able to reach everything with the Tab key."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Accessible feedback form",
+        "steps": [
+          "Build a form with name (first name only), a rating 1–5, and a comment.",
+          "Link every label to its input with for/id.",
+          "Use required and a submit button.",
+          "Test using only the keyboard (Tab, Enter)."
+        ],
+        "check": "You can fill and submit the form using only the keyboard, and every field has a visible label."
+      },
+      "quiz": [
+        {
+          "q": "Why link a label to an input?",
+          "options": [
+            "It looks nicer",
+            "Screen readers read it and clicking the label focuses the input",
+            "It sends email",
+            "It hides the field"
+          ],
+          "answer": 1,
+          "explain": "Labels make forms accessible."
+        },
+        {
+          "q": "Which input type shows a number keypad on phones?",
+          "options": [
+            "text",
+            "number",
+            "color",
+            "file"
+          ],
+          "answer": 1,
+          "explain": "type=\"number\" brings up the number keypad."
+        },
+        {
+          "q": "Which key moves between form fields?",
+          "options": [
+            "Esc",
+            "Tab",
+            "Shift",
+            "Ctrl"
+          ],
+          "answer": 1,
+          "explain": "Tab moves focus to the next control."
+        }
+      ]
+    },
+    {
+      "code": "publishing-and-portfolio",
+      "title": "Publishing and portfolio",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Getting online",
+          "body": [
+            "A static site (HTML, CSS, JS) can be hosted for free on services like GitHub Pages or Netlify with a grown-up’s help.",
+            "Name the home page index.html, keep files in folders (css/, js/, images/), and use relative links."
+          ]
+        },
+        {
+          "heading": "Your portfolio",
+          "body": [
+            "A portfolio shows your best work: each project gets a screenshot, what it does, what you learned, and a link.",
+            "In IQSkool your portfolio is private until a guardian approves sharing."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Portfolio site (final project)",
+        "steps": [
+          "Combine your About page, gallery and like counter into one site with a shared navbar.",
+          "Make it responsive and accessible.",
+          "Add a projects page describing each project and what you learned.",
+          "Check it at 360px and with the keyboard before submitting."
+        ],
+        "check": "The site has at least three linked pages, works on a phone, passes a keyboard test and describes each project."
+      },
+      "quiz": [
+        {
+          "q": "What should the home page file be called?",
+          "options": [
+            "home.htm",
+            "index.html",
+            "main.css",
+            "start.js"
+          ],
+          "answer": 1,
+          "explain": "Servers look for index.html by default."
+        },
+        {
+          "q": "What makes a good portfolio entry?",
+          "options": [
+            "Only the code",
+            "A screenshot, what it does and what you learned",
+            "Your home address",
+            "Your password"
+          ],
+          "answer": 1,
+          "explain": "Explain the project and your learning."
+        },
+        {
+          "q": "Which is a relative link?",
+          "options": [
+            "https://example.com/about.html",
+            "about.html",
+            "C:/site/about.html",
+            "mailto:me"
+          ],
+          "answer": 1,
+          "explain": "Relative links point to files in your own site."
+        }
+      ]
+    }
+  ]
+}

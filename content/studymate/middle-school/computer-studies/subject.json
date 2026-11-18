@@ -1,0 +1,42 @@
+{
+  "level": "middle-school",
+  "subject": "computer-studies",
+  "title": "Computer Studies",
+  "status": "outline",
+  "summary": "Computer parts, operating systems, word processing, spreadsheets, internet safety and first programming for JSS 1–3.",
+  "outcomes": [
+    "Name computer parts and use an operating system",
+    "Create documents and spreadsheets",
+    "Use the internet safely and write first simple programs"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "topics": [
+    {
+      "code": "computer-parts",
+      "title": "Computer parts"
+    },
+    {
+      "code": "operating-systems",
+      "title": "Operating systems"
+    },
+    {
+      "code": "word-processing",
+      "title": "Word processing"
+    },
+    {
+      "code": "spreadsheets",
+      "title": "Spreadsheets"
+    },
+    {
+      "code": "internet-and-safety",
+      "title": "Internet and safety"
+    },
+    {
+      "code": "introduction-to-programming",
+      "title": "Introduction to programming"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

@@ -1,0 +1,835 @@
+{
+  "level": "elementary",
+  "subject": "english-language",
+  "title": "English Language",
+  "status": "full",
+  "summary": "Phonics, vocabulary, grammar, punctuation, reading comprehension, spelling, writing and speaking for Primary 1–6, built around Nigerian stories and everyday situations.",
+  "outcomes": [
+    "Read new words by sounding them out and understand what they read",
+    "Use parts of speech, punctuation and spelling rules correctly",
+    "Plan and write stories, descriptions and friendly and formal letters",
+    "Listen carefully and speak clearly in class and in groups"
+  ],
+  "exams": [
+    "Common Entrance",
+    "Primary school promotion exams"
+  ],
+  "topics": [
+    {
+      "code": "phonics-and-reading",
+      "title": "Phonics and reading",
+      "summary": "Letter sounds, blends and digraphs, and reading new words by sounding them out.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Phonics links the letters we see to the sounds we say. When you know the sounds, you can read words you have never seen before.",
+        "sections": [
+          {
+            "heading": "Sounds and blends",
+            "body": [
+              "Each letter has a sound: /b/ in bat, /s/ in sun. Blend the sounds together to read: c-a-t → cat.",
+              "Blends keep both sounds: “bl” in black, “st” in stop."
+            ]
+          },
+          {
+            "heading": "Digraphs and long vowels",
+            "body": [
+              "A digraph is two letters that make one sound: “sh” in ship, “ch” in chair, “th” in this, “ph” in phone.",
+              "A silent “e” at the end often makes the vowel say its name: hop → hope, cap → cape."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Read the word “shine”. How many sounds does it have?",
+          "steps": [
+            "“sh” is one sound.",
+            "“i” with the silent “e” says its name /ie/.",
+            "“n” is one sound; the final “e” is silent.",
+            "sh – ie – n."
+          ],
+          "answer": "3 sounds"
+        },
+        "key_points": [
+          "Blend sounds left to right.",
+          "Two letters can make one sound (digraph).",
+          "Silent e makes the vowel say its name."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word starts with the same sound as “phone”?",
+          "options": [
+            "Pen",
+            "Fish",
+            "Hen",
+            "Pot"
+          ],
+          "answer": 1,
+          "hint": "“ph” makes the /f/ sound.",
+          "explain": "“ph” sounds like /f/, so “fish” matches."
+        },
+        {
+          "q": "Which word has a digraph?",
+          "options": [
+            "Cat",
+            "Ship",
+            "Dog",
+            "Bed"
+          ],
+          "answer": 1,
+          "hint": "Look for two letters that make one sound.",
+          "explain": "“sh” in ship is a digraph."
+        },
+        {
+          "q": "Add a silent “e” to “kit”. What word do you get?",
+          "options": [
+            "Kitten",
+            "Kite",
+            "Kits",
+            "Kitty"
+          ],
+          "answer": 1,
+          "hint": "The vowel will say its name.",
+          "explain": "kit + e = kite, where the i says its name."
+        },
+        {
+          "q": "Which pair of letters is a blend (both sounds heard)?",
+          "options": [
+            "sh",
+            "th",
+            "st",
+            "ch"
+          ],
+          "answer": 2,
+          "hint": "Say each one slowly.",
+          "explain": "In “st” you hear /s/ and /t/; the others make one new sound."
+        },
+        {
+          "q": "How many sounds are in “chat”?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "“ch” is one sound.",
+          "explain": "ch – a – t: three sounds."
+        }
+      ]
+    },
+    {
+      "code": "vocabulary",
+      "title": "Vocabulary",
+      "summary": "Grow your word bank with synonyms, antonyms, prefixes, suffixes and words in context.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Vocabulary is the store of words you know. The more words you know, the better you understand what you read and the better you write.",
+        "sections": [
+          {
+            "heading": "Synonyms and antonyms",
+            "body": [
+              "A synonym means the same or nearly the same: big → large, happy → glad.",
+              "An antonym means the opposite: hot → cold, early → late."
+            ]
+          },
+          {
+            "heading": "Building and guessing words",
+            "body": [
+              "A prefix goes at the start and changes the meaning: un + happy = unhappy (not happy), re + write = rewrite (write again).",
+              "A suffix goes at the end: help + ful = helpful, kind + ness = kindness.",
+              "When you meet a new word, read the sentence around it for clues."
+            ]
+          }
+        ],
+        "example": {
+          "question": "“The path was so narrow that only one person could pass.” What does “narrow” mean?",
+          "steps": [
+            "Clue: only one person could pass.",
+            "So the path was not wide."
+          ],
+          "answer": "Not wide; thin"
+        },
+        "key_points": [
+          "Synonym = same meaning; antonym = opposite.",
+          "Prefixes change meaning at the start.",
+          "Use the sentence for clues."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word is a synonym of “begin”?",
+          "options": [
+            "End",
+            "Start",
+            "Stop",
+            "Finish"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "“Start” means the same as “begin”."
+        },
+        {
+          "q": "What is the antonym of “ancient”?",
+          "options": [
+            "Old",
+            "Modern",
+            "Broken",
+            "Large"
+          ],
+          "answer": 1,
+          "hint": "Opposite meaning.",
+          "explain": "Ancient means very old; modern means new."
+        },
+        {
+          "q": "What does “unkind” mean?",
+          "options": [
+            "Very kind",
+            "Kind again",
+            "Not kind",
+            "Kind before"
+          ],
+          "answer": 2,
+          "hint": "The prefix “un” means not.",
+          "explain": "un + kind = not kind."
+        },
+        {
+          "q": "Add a suffix to “care” to mean “full of care”.",
+          "options": [
+            "Careless",
+            "Careful",
+            "Recare",
+            "Caring"
+          ],
+          "answer": 1,
+          "hint": "“-ful” means full of.",
+          "explain": "care + ful = careful."
+        },
+        {
+          "q": "“The weary farmer sat down after working all day.” “Weary” means:",
+          "options": [
+            "Tired",
+            "Angry",
+            "Happy",
+            "Rich"
+          ],
+          "answer": 0,
+          "hint": "What do you feel after working all day?",
+          "explain": "After a long day of work he was tired."
+        }
+      ]
+    },
+    {
+      "code": "grammar-parts-of-speech",
+      "title": "Grammar: parts of speech",
+      "summary": "Nouns, pronouns, verbs, adjectives, adverbs, prepositions and conjunctions.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Every word in a sentence has a job. Knowing the jobs — the parts of speech — helps you build clear, correct sentences.",
+        "sections": [
+          {
+            "heading": "Naming and doing words",
+            "body": [
+              "A noun names a person, place, animal or thing: Abuja, teacher, goat, book.",
+              "A pronoun replaces a noun: he, she, it, they, we.",
+              "A verb is an action or being word: run, eat, is, was."
+            ]
+          },
+          {
+            "heading": "Describing and joining words",
+            "body": [
+              "An adjective describes a noun: a red car, a tall tree.",
+              "An adverb describes a verb, often ending in -ly: she sang sweetly.",
+              "A preposition shows position: on, under, beside. A conjunction joins: and, but, because."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the part of speech of each word: “The small dog barked loudly.”",
+          "steps": [
+            "The — a determiner (article).",
+            "small — adjective (describes dog).",
+            "dog — noun.",
+            "barked — verb.",
+            "loudly — adverb (describes barked)."
+          ],
+          "answer": "adjective, noun, verb, adverb"
+        },
+        "key_points": [
+          "Nouns name; verbs do.",
+          "Adjectives describe nouns; adverbs describe verbs.",
+          "Conjunctions join ideas."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word is a noun? “The girl ran fast.”",
+          "options": [
+            "ran",
+            "fast",
+            "girl",
+            "the"
+          ],
+          "answer": 2,
+          "hint": "A noun names a person, place or thing.",
+          "explain": "“Girl” names a person."
+        },
+        {
+          "q": "Which word is an adjective? “He wore a blue shirt.”",
+          "options": [
+            "He",
+            "wore",
+            "blue",
+            "shirt"
+          ],
+          "answer": 2,
+          "hint": "Which word describes the shirt?",
+          "explain": "“Blue” describes the shirt."
+        },
+        {
+          "q": "Choose the pronoun to replace “Musa”: “Musa is my friend.”",
+          "options": [
+            "She",
+            "He",
+            "They",
+            "It"
+          ],
+          "answer": 1,
+          "hint": "Musa is a boy.",
+          "explain": "“He is my friend.”"
+        },
+        {
+          "q": "Which word is a conjunction? “I was tired but I finished.”",
+          "options": [
+            "tired",
+            "but",
+            "finished",
+            "was"
+          ],
+          "answer": 1,
+          "hint": "Which word joins the two ideas?",
+          "explain": "“But” joins the two parts of the sentence."
+        },
+        {
+          "q": "Which word is an adverb? “The baby slept peacefully.”",
+          "options": [
+            "baby",
+            "slept",
+            "peacefully",
+            "the"
+          ],
+          "answer": 2,
+          "hint": "It tells how the baby slept.",
+          "explain": "“Peacefully” describes the verb “slept”."
+        }
+      ]
+    },
+    {
+      "code": "punctuation",
+      "title": "Punctuation",
+      "summary": "Capital letters, full stops, question and exclamation marks, commas and apostrophes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Punctuation marks are signals that tell the reader where to pause, stop and how to read a sentence.",
+        "sections": [
+          {
+            "heading": "Starting and ending sentences",
+            "body": [
+              "Start every sentence and every name with a capital letter: Lagos, Monday, Mrs Bello.",
+              "End a statement with a full stop (.), a question with a question mark (?) and a strong feeling with an exclamation mark (!)."
+            ]
+          },
+          {
+            "heading": "Commas and apostrophes",
+            "body": [
+              "Use commas to separate items in a list: rice, beans, yam and plantain.",
+              "An apostrophe shows ownership (Tolu’s bag) or a missing letter (do not → don’t)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct the sentence: “where is emekas pencil”",
+          "steps": [
+            "Start with a capital W.",
+            "Emeka is a name: capital E.",
+            "The pencil belongs to Emeka: Emeka’s.",
+            "It is a question: end with ?"
+          ],
+          "answer": "Where is Emeka’s pencil?"
+        },
+        "key_points": [
+          "Capitals start sentences and names.",
+          "Questions end with ?",
+          "Apostrophes show ownership or missing letters."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "we went to kano.",
+            "We went to Kano.",
+            "We went to kano",
+            "we went to Kano?"
+          ],
+          "answer": 1,
+          "hint": "Check capitals and the end mark.",
+          "explain": "Capital W, capital K for a place, and a full stop."
+        },
+        {
+          "q": "Which mark ends “What time is it”?",
+          "options": [
+            ".",
+            "!",
+            "?",
+            ","
+          ],
+          "answer": 2,
+          "hint": "It is asking something.",
+          "explain": "Questions end with a question mark."
+        },
+        {
+          "q": "Which shows the book belongs to Ngozi?",
+          "options": [
+            "Ngozis book",
+            "Ngozi’s book",
+            "Ngozis’ book",
+            "Ngozi book’s"
+          ],
+          "answer": 1,
+          "hint": "Apostrophe before the s for one owner.",
+          "explain": "Ngozi’s book."
+        },
+        {
+          "q": "What is the short form of “cannot”?",
+          "options": [
+            "cann’t",
+            "can’t",
+            "cant’",
+            "ca’nt"
+          ],
+          "answer": 1,
+          "hint": "The apostrophe replaces the missing letters.",
+          "explain": "can + not → can’t."
+        },
+        {
+          "q": "Where should the commas go? “I bought pens pencils and erasers.”",
+          "options": [
+            "After pens",
+            "After pencils",
+            "After pens and pencils",
+            "After bought"
+          ],
+          "answer": 0,
+          "hint": "Commas separate items in a list, but not before “and” here.",
+          "explain": "“I bought pens, pencils and erasers.”"
+        }
+      ]
+    },
+    {
+      "code": "comprehension",
+      "title": "Comprehension",
+      "summary": "Read a passage, find facts, make inferences and work out the main idea.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Comprehension means understanding what you read. Good readers find facts, read between the lines and sum up the main idea.",
+        "sections": [
+          {
+            "heading": "Finding facts and inferring",
+            "body": [
+              "Some answers are written in the passage: find the sentence and read it again.",
+              "Others need you to infer: use clues in the text plus what you already know."
+            ]
+          },
+          {
+            "heading": "Main idea",
+            "body": [
+              "The main idea is what the whole passage is mostly about. The title and first sentence often help."
+            ]
+          },
+          {
+            "heading": "Passage for practice",
+            "body": [
+              "Read this: “Every Saturday, Bisi helps her grandmother at the market in Ibadan. They wake before sunrise to set up the stall of tomatoes and peppers. By noon Bisi is tired, but she smiles when Grandma says the stall did well because of her help.”"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does Bisi smile at noon?",
+          "steps": [
+            "Find the sentence about noon.",
+            "Grandma says the stall did well because of her help.",
+            "So Bisi is pleased she helped."
+          ],
+          "answer": "She is proud that her help made the stall do well."
+        },
+        "key_points": [
+          "Look back in the text for facts.",
+          "Use clues to infer.",
+          "The main idea sums up the whole passage."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Where is the market in the passage?",
+          "options": [
+            "Lagos",
+            "Ibadan",
+            "Kano",
+            "Enugu"
+          ],
+          "answer": 1,
+          "hint": "Read the first sentence.",
+          "explain": "“…at the market in Ibadan.”"
+        },
+        {
+          "q": "What do they sell?",
+          "options": [
+            "Yam and rice",
+            "Tomatoes and peppers",
+            "Fish and bread",
+            "Cloth"
+          ],
+          "answer": 1,
+          "hint": "Look for the word “stall”.",
+          "explain": "They set up a stall of tomatoes and peppers."
+        },
+        {
+          "q": "Why do they wake before sunrise?",
+          "options": [
+            "To go to school",
+            "To set up the stall early",
+            "To cook breakfast",
+            "To travel"
+          ],
+          "answer": 1,
+          "hint": "What do they do after waking?",
+          "explain": "They wake early to set up the stall."
+        },
+        {
+          "q": "How does Bisi feel at noon?",
+          "options": [
+            "Tired but happy",
+            "Angry",
+            "Bored",
+            "Scared"
+          ],
+          "answer": 0,
+          "hint": "Two feelings are mentioned.",
+          "explain": "She is tired, but she smiles."
+        },
+        {
+          "q": "What is the main idea of the passage?",
+          "options": [
+            "Ibadan is a big city",
+            "Bisi helps her grandmother at the market",
+            "Tomatoes are red",
+            "Saturdays are long"
+          ],
+          "answer": 1,
+          "hint": "What is the whole passage about?",
+          "explain": "It is mostly about Bisi helping at Grandma’s stall."
+        }
+      ]
+    },
+    {
+      "code": "spelling",
+      "title": "Spelling",
+      "summary": "Spelling rules for plurals, -ing and -ed endings, and common tricky words.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Spelling rules help you spell many words correctly without memorising each one.",
+        "sections": [
+          {
+            "heading": "Plurals",
+            "body": [
+              "Most nouns add -s: book → books. Words ending in s, x, ch, sh add -es: box → boxes, church → churches.",
+              "Consonant + y: change y to i and add -es: baby → babies. Vowel + y just adds -s: boy → boys."
+            ]
+          },
+          {
+            "heading": "Adding -ing and -ed",
+            "body": [
+              "Short words with one vowel and one final consonant double the consonant: run → running, stop → stopped.",
+              "Words ending in silent e drop the e: make → making, hope → hoped."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write the plural of “city”.",
+          "steps": [
+            "“city” ends in consonant + y.",
+            "Change y to i and add -es."
+          ],
+          "answer": "cities"
+        },
+        "key_points": [
+          "s, x, ch, sh → add -es.",
+          "Consonant + y → -ies.",
+          "Drop silent e before -ing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Plural of “fox”?",
+          "options": [
+            "foxs",
+            "foxes",
+            "foxies",
+            "foxen"
+          ],
+          "answer": 1,
+          "hint": "Ends in x.",
+          "explain": "Words ending in x add -es: foxes."
+        },
+        {
+          "q": "Plural of “lady”?",
+          "options": [
+            "ladys",
+            "ladies",
+            "ladyes",
+            "ladis"
+          ],
+          "answer": 1,
+          "hint": "Consonant + y.",
+          "explain": "Change y to i and add -es: ladies."
+        },
+        {
+          "q": "Add -ing to “swim”.",
+          "options": [
+            "swiming",
+            "swimming",
+            "swimeing",
+            "swimmming"
+          ],
+          "answer": 1,
+          "hint": "One vowel, one final consonant: double it.",
+          "explain": "swim → swimming."
+        },
+        {
+          "q": "Add -ing to “write”.",
+          "options": [
+            "writeing",
+            "writting",
+            "writing",
+            "writng"
+          ],
+          "answer": 2,
+          "hint": "Drop the silent e.",
+          "explain": "write → writing."
+        },
+        {
+          "q": "Which word is spelt correctly?",
+          "options": [
+            "Becaus",
+            "Becuase",
+            "Because",
+            "Beacause"
+          ],
+          "answer": 2,
+          "hint": "Say it in parts: be-cause.",
+          "explain": "“Because” is the correct spelling."
+        }
+      ]
+    },
+    {
+      "code": "composition-and-letter-writing",
+      "title": "Composition and letter writing",
+      "summary": "Plan and write stories, descriptions and friendly and formal letters.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Good writing is planned. A composition has a beginning, a middle and an end; a letter follows a set layout.",
+        "sections": [
+          {
+            "heading": "Stories and essays",
+            "body": [
+              "Plan first: who, where, what happens, how it ends.",
+              "Use paragraphs: introduction, two or three body paragraphs, conclusion. Use describing words to paint a picture."
+            ]
+          },
+          {
+            "heading": "Letters",
+            "body": [
+              "An informal (friendly) letter has your address and date at the top right, “Dear …,” then the body, and ends “Your loving friend,” with your first name.",
+              "A formal letter has two addresses (yours and the receiver’s), a date, a title (e.g. “Request for a library card”), “Dear Sir/Madam,” and ends “Yours faithfully,” with your full name."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What goes at the very top right of a friendly letter?",
+          "steps": [
+            "Look at the layout rule for informal letters.",
+            "Your address comes first, then the date below it."
+          ],
+          "answer": "The writer’s address and the date"
+        },
+        "key_points": [
+          "Plan before you write.",
+          "Use paragraphs for each main idea.",
+          "Formal letters end “Yours faithfully”."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How should a letter to your cousin end?",
+          "options": [
+            "Yours faithfully",
+            "Your loving cousin",
+            "Dear Sir",
+            "Thank you, Sir"
+          ],
+          "answer": 1,
+          "hint": "It is an informal letter.",
+          "explain": "Friendly letters end warmly, e.g. “Your loving cousin”."
+        },
+        {
+          "q": "Which letter needs a title (heading)?",
+          "options": [
+            "A letter to a friend",
+            "A letter to your principal",
+            "A note to your sister",
+            "A birthday card"
+          ],
+          "answer": 1,
+          "hint": "Formal letters have a title.",
+          "explain": "A letter to a principal is formal and needs a title."
+        },
+        {
+          "q": "What should a good story have?",
+          "options": [
+            "Only a beginning",
+            "A beginning, middle and end",
+            "Only dialogue",
+            "A list of words"
+          ],
+          "answer": 1,
+          "hint": "Think of the shape of a story.",
+          "explain": "Stories have a beginning, a middle and an end."
+        },
+        {
+          "q": "Why do we use paragraphs?",
+          "options": [
+            "To fill the page",
+            "To group each main idea",
+            "To use more ink",
+            "To end the letter"
+          ],
+          "answer": 1,
+          "hint": "Each paragraph has one job.",
+          "explain": "Each paragraph holds one main idea, which makes writing clear."
+        },
+        {
+          "q": "Which is the best opening for a formal letter?",
+          "options": [
+            "Hi there,",
+            "Dear Sir/Madam,",
+            "Hey!",
+            "My dear friend,"
+          ],
+          "answer": 1,
+          "hint": "Formal means polite and standard.",
+          "explain": "“Dear Sir/Madam,” is the formal greeting."
+        }
+      ]
+    },
+    {
+      "code": "speaking-and-listening",
+      "title": "Speaking and listening",
+      "summary": "Listen carefully, follow instructions, take turns and speak clearly to an audience.",
+      "minutes": 15,
+      "lesson": {
+        "intro": "Speaking and listening are the skills we use most every day — in class, at home and with friends.",
+        "sections": [
+          {
+            "heading": "Good listening",
+            "body": [
+              "Look at the speaker, keep still, and think about what is said. Ask a question if you don’t understand.",
+              "When following instructions, listen for order words: first, next, then, finally."
+            ]
+          },
+          {
+            "heading": "Good speaking",
+            "body": [
+              "Speak clearly and loudly enough for everyone to hear. Plan what you will say: a beginning, the main points and an ending.",
+              "Take turns in a discussion and respond politely: “I agree with Ada because…” or “I see it differently…”."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your teacher says: “First write your name, then draw a tree, finally colour it green.” What do you do second?",
+          "steps": [
+            "Listen for the order words.",
+            "First = write your name; then = draw a tree."
+          ],
+          "answer": "Draw a tree"
+        },
+        "key_points": [
+          "Look at the speaker and listen to the end.",
+          "Order words show the steps.",
+          "Take turns and reply politely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is a sign of good listening?",
+          "options": [
+            "Talking at the same time",
+            "Looking at the speaker",
+            "Playing with a pencil",
+            "Looking out of the window"
+          ],
+          "answer": 1,
+          "hint": "Think about attention.",
+          "explain": "Looking at the speaker shows you are paying attention."
+        },
+        {
+          "q": "In a class debate, what should you do when someone else is speaking?",
+          "options": [
+            "Interrupt them",
+            "Wait for your turn",
+            "Leave the room",
+            "Shout your point"
+          ],
+          "answer": 1,
+          "hint": "Discussions need turns.",
+          "explain": "Waiting for your turn is respectful and lets everyone be heard."
+        },
+        {
+          "q": "Which is a polite way to disagree?",
+          "options": [
+            "You are wrong!",
+            "That is silly.",
+            "I see it differently because…",
+            "Be quiet."
+          ],
+          "answer": 2,
+          "hint": "Give a reason kindly.",
+          "explain": "Polite disagreement gives a reason without being rude."
+        },
+        {
+          "q": "Which word tells you the last step?",
+          "options": [
+            "First",
+            "Next",
+            "Then",
+            "Finally"
+          ],
+          "answer": 3,
+          "hint": "Think of the end.",
+          "explain": "“Finally” introduces the last step."
+        },
+        {
+          "q": "What helps when giving a short talk to the class?",
+          "options": [
+            "Speaking very softly",
+            "Planning your main points",
+            "Reading with your back to the class",
+            "Speaking as fast as possible"
+          ],
+          "answer": 1,
+          "hint": "Preparation matters.",
+          "explain": "Planning a beginning, main points and an ending makes a clear talk."
+        }
+      ]
+    }
+  ]
+}

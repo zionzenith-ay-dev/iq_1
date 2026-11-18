@@ -1,0 +1,38 @@
+{
+  "level": "a-level",
+  "subject": "further-mathematics",
+  "title": "Further Mathematics",
+  "status": "outline",
+  "summary": "Complex numbers, matrices, further calculus, differential equations and further statistics and mechanics (AS and A2).",
+  "outcomes": [
+    "Work with complex numbers and matrices",
+    "Solve differential equations",
+    "Apply further statistics and mechanics"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)"
+  ],
+  "topics": [
+    {
+      "code": "complex-numbers",
+      "title": "Complex numbers"
+    },
+    {
+      "code": "matrices",
+      "title": "Matrices"
+    },
+    {
+      "code": "further-calculus",
+      "title": "Further calculus"
+    },
+    {
+      "code": "differential-equations",
+      "title": "Differential equations"
+    },
+    {
+      "code": "further-statistics-and-mechanics",
+      "title": "Further statistics and mechanics"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

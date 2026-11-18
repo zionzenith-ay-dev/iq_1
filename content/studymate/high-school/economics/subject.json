@@ -1,0 +1,52 @@
+{
+  "level": "high-school",
+  "subject": "economics",
+  "title": "Economics",
+  "status": "outline",
+  "summary": "Basic concepts, demand and supply, production, markets, money and banking, national income, public finance and trade for SSS 1–3.",
+  "outcomes": [
+    "Use demand and supply to explain prices",
+    "Compare market structures and production costs",
+    "Explain money, banking, national income, public finance and trade"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "basic-concepts",
+      "title": "Basic concepts"
+    },
+    {
+      "code": "demand-and-supply",
+      "title": "Demand and supply"
+    },
+    {
+      "code": "production-and-costs",
+      "title": "Production and costs"
+    },
+    {
+      "code": "market-structures",
+      "title": "Market structures"
+    },
+    {
+      "code": "money-and-banking",
+      "title": "Money and banking"
+    },
+    {
+      "code": "national-income",
+      "title": "National income"
+    },
+    {
+      "code": "public-finance",
+      "title": "Public finance"
+    },
+    {
+      "code": "international-trade",
+      "title": "International trade"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

@@ -1,0 +1,43 @@
+{
+  "level": "elementary",
+  "subject": "verbal-reasoning",
+  "title": "Verbal Reasoning",
+  "status": "outline",
+  "summary": "Word analogies, odd one out, codes, synonyms, sentence completion and letter sequences — practice for Common Entrance and school placement tests.",
+  "outcomes": [
+    "Solve word analogies and odd-one-out questions",
+    "Crack letter and word codes and sequences",
+    "Build vocabulary for sentence completion"
+  ],
+  "exams": [
+    "Common Entrance",
+    "School placement tests"
+  ],
+  "topics": [
+    {
+      "code": "analogies",
+      "title": "Analogies"
+    },
+    {
+      "code": "odd-one-out",
+      "title": "Odd one out"
+    },
+    {
+      "code": "word-codes",
+      "title": "Word codes"
+    },
+    {
+      "code": "synonyms-and-antonyms",
+      "title": "Synonyms and antonyms"
+    },
+    {
+      "code": "sentence-completion",
+      "title": "Sentence completion"
+    },
+    {
+      "code": "sequences-of-letters",
+      "title": "Sequences of letters"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

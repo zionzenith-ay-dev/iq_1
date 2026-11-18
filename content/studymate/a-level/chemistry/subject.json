@@ -1,0 +1,40 @@
+{
+  "level": "a-level",
+  "subject": "chemistry",
+  "title": "Chemistry",
+  "status": "outline",
+  "summary": "Physical, inorganic and organic chemistry, analysis and spectroscopy and practical skills (AS and A2).",
+  "outcomes": [
+    "Solve physical-chemistry calculations",
+    "Explain inorganic trends and organic mechanisms",
+    "Interpret spectra and practical results"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB",
+    "IJMB"
+  ],
+  "topics": [
+    {
+      "code": "physical-chemistry",
+      "title": "Physical chemistry"
+    },
+    {
+      "code": "inorganic-chemistry",
+      "title": "Inorganic chemistry"
+    },
+    {
+      "code": "organic-chemistry",
+      "title": "Organic chemistry"
+    },
+    {
+      "code": "analysis-and-spectroscopy",
+      "title": "Analysis and spectroscopy"
+    },
+    {
+      "code": "practical-skills",
+      "title": "Practical skills"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

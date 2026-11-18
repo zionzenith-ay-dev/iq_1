@@ -1,0 +1,39 @@
+{
+  "level": "elementary",
+  "subject": "quantitative-reasoning",
+  "title": "Quantitative Reasoning",
+  "status": "outline",
+  "summary": "Number patterns, missing numbers, analogies and shape puzzles — the reasoning skills tested in Common Entrance and school placement tests.",
+  "outcomes": [
+    "Spot and continue number and shape patterns",
+    "Find missing numbers and solve number analogies",
+    "Work through timed reasoning puzzles accurately"
+  ],
+  "exams": [
+    "Common Entrance",
+    "School placement tests"
+  ],
+  "topics": [
+    {
+      "code": "number-patterns",
+      "title": "Number patterns"
+    },
+    {
+      "code": "missing-numbers",
+      "title": "Missing numbers"
+    },
+    {
+      "code": "number-analogies",
+      "title": "Number analogies"
+    },
+    {
+      "code": "simple-operations-puzzles",
+      "title": "Simple operations puzzles"
+    },
+    {
+      "code": "shape-patterns",
+      "title": "Shape patterns"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

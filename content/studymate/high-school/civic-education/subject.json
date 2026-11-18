@@ -1,0 +1,43 @@
+{
+  "level": "high-school",
+  "subject": "civic-education",
+  "title": "Civic Education",
+  "status": "outline",
+  "summary": "Values and citizenship, human rights, rule of law, democracy, national consciousness and social issues for SSS 1–3.",
+  "outcomes": [
+    "Explain citizenship, values and human rights",
+    "Describe the rule of law and democracy in Nigeria",
+    "Discuss drug abuse and other social issues"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO"
+  ],
+  "topics": [
+    {
+      "code": "values-and-citizenship",
+      "title": "Values and citizenship"
+    },
+    {
+      "code": "human-rights",
+      "title": "Human rights"
+    },
+    {
+      "code": "rule-of-law",
+      "title": "Rule of law"
+    },
+    {
+      "code": "democracy",
+      "title": "Democracy"
+    },
+    {
+      "code": "national-consciousness",
+      "title": "National consciousness"
+    },
+    {
+      "code": "drug-abuse-and-social-issues",
+      "title": "Drug abuse and social issues"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

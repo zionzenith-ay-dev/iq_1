@@ -1,0 +1,469 @@
+{
+  "slug": "data-analysis",
+  "title": "Data Analysis",
+  "status": "full",
+  "modules": [
+    {
+      "code": "data-around-us",
+      "title": "Data around us",
+      "minutes": 30,
+      "lessons": [
+        {
+          "heading": "What is data?",
+          "body": [
+            "Data is recorded facts: test scores, prices at the market, rainfall, football results. Analysing it helps us answer questions and make decisions.",
+            "Quantitative data is numbers (height, price). Qualitative data is categories or words (favourite subject, state of origin)."
+          ]
+        },
+        {
+          "heading": "Asking good questions",
+          "body": [
+            "Start with a question: “Which day does our school canteen sell the most?” Then decide what data to collect, how and from whom.",
+            "Keep data anonymous: collect first names or codes only, never addresses or phone numbers."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Class survey plan",
+        "steps": [
+          "Write one question you want to answer about your class.",
+          "List the data you need (e.g. favourite snack, minutes of reading per day).",
+          "Mark each item as quantitative or qualitative.",
+          "Collect answers from 10 classmates without names."
+        ],
+        "check": "You have a clear question, a table of 10 anonymous responses and each column is labelled as quantitative or qualitative."
+      },
+      "quiz": [
+        {
+          "q": "Which is quantitative data?",
+          "options": [
+            "Favourite colour",
+            "Height in cm",
+            "State of origin",
+            "Name of school"
+          ],
+          "answer": 1,
+          "explain": "Quantitative means numbers you can measure."
+        },
+        {
+          "q": "Why keep survey data anonymous?",
+          "options": [
+            "It is faster",
+            "To protect people’s privacy",
+            "Spreadsheets need it",
+            "To get more data"
+          ],
+          "answer": 1,
+          "explain": "Privacy keeps people safe."
+        },
+        {
+          "q": "What should you decide first?",
+          "options": [
+            "The chart colour",
+            "The question you want to answer",
+            "The font",
+            "The file name"
+          ],
+          "answer": 1,
+          "explain": "Good analysis starts with a question."
+        }
+      ]
+    },
+    {
+      "code": "spreadsheets-formulas-and-functions",
+      "title": "Spreadsheets: formulas and functions",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Cells, rows and columns",
+          "body": [
+            "A spreadsheet is a grid. Each cell has an address: column letter + row number (B3).",
+            "Formulas start with =. =B2*C2 multiplies the values in two cells and updates automatically when they change."
+          ]
+        },
+        {
+          "heading": "Useful functions",
+          "body": [
+            "=SUM(B2:B11) adds a range; =AVERAGE(B2:B11) finds the mean; =MAX and =MIN find the largest and smallest; =COUNT counts numbers.",
+            "=IF(B2>=50, \"Pass\", \"Retry\") gives one result when a condition is true and another when false."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Canteen sales sheet",
+        "steps": [
+          "Make columns: Item, Price (₦), Quantity sold, Total.",
+          "Enter 6 items. In Total, use =B2*C2 and fill down.",
+          "Add a grand total with SUM and the best-selling item’s quantity with MAX.",
+          "Add a column with IF: “Restock” when quantity > 40."
+        ],
+        "check": "Totals update automatically when you change a price, and the IF column flags the right items."
+      },
+      "quiz": [
+        {
+          "q": "What does =AVERAGE(A1:A4) do?",
+          "options": [
+            "Adds A1 to A4",
+            "Finds the mean of A1 to A4",
+            "Counts the cells",
+            "Finds the largest"
+          ],
+          "answer": 1,
+          "explain": "AVERAGE gives the mean."
+        },
+        {
+          "q": "Every formula starts with…",
+          "options": [
+            "#",
+            "=",
+            "$",
+            "+"
+          ],
+          "answer": 1,
+          "explain": "Formulas begin with an equals sign."
+        },
+        {
+          "q": "=IF(B2>=50,\"Pass\",\"Retry\") with B2 = 45 gives:",
+          "options": [
+            "Pass",
+            "Retry",
+            "45",
+            "Error"
+          ],
+          "answer": 1,
+          "explain": "45 is less than 50, so the false result."
+        }
+      ]
+    },
+    {
+      "code": "cleaning-data",
+      "title": "Cleaning data",
+      "minutes": 35,
+      "lessons": [
+        {
+          "heading": "Why clean data?",
+          "body": [
+            "Real data is messy: typos (“Lagso”), extra spaces, missing values, duplicates and mixed formats (“₦1,000” vs “1000”).",
+            "Dirty data gives wrong answers, so analysts often spend most of their time cleaning."
+          ]
+        },
+        {
+          "heading": "Cleaning tools",
+          "body": [
+            "TRIM removes extra spaces; PROPER fixes capitals; Find & Replace fixes repeated typos; Remove duplicates deletes repeated rows.",
+            "Decide what to do with missing values: leave blank, remove the row, or fill with a sensible value — and write down what you did."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Clean the survey",
+        "steps": [
+          "Use a provided messy list of 30 rows (states, ages, snack choices).",
+          "Fix spelling of states with Find & Replace.",
+          "Use TRIM and PROPER on names of snacks.",
+          "Remove duplicates and mark missing ages."
+        ],
+        "check": "The cleaned sheet has no duplicates, consistent spellings and a note describing every change."
+      },
+      "quiz": [
+        {
+          "q": "What does TRIM do?",
+          "options": [
+            "Deletes the cell",
+            "Removes extra spaces",
+            "Rounds numbers",
+            "Sorts data"
+          ],
+          "answer": 1,
+          "explain": "TRIM strips unwanted spaces."
+        },
+        {
+          "q": "“Abuja”, “abuja ” and “ABUJA” in one column are a problem because…",
+          "options": [
+            "They are counted as different values",
+            "They are too long",
+            "They are numbers",
+            "There is no problem"
+          ],
+          "answer": 0,
+          "explain": "Inconsistent text splits one category into several."
+        },
+        {
+          "q": "What should you do after cleaning?",
+          "options": [
+            "Nothing",
+            "Write down the changes you made",
+            "Delete the original",
+            "Add more errors"
+          ],
+          "answer": 1,
+          "explain": "Recording steps makes your work trustworthy."
+        }
+      ]
+    },
+    {
+      "code": "sorting-filtering-and-pivots",
+      "title": "Sorting, filtering and pivots",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Sort and filter",
+          "body": [
+            "Sorting puts rows in order (A→Z, largest→smallest). Filtering shows only rows that match, e.g. state = Kano.",
+            "Always select the whole table when sorting so rows stay together."
+          ]
+        },
+        {
+          "heading": "Pivot tables",
+          "body": [
+            "A pivot table summarises big tables: rows = category (snack), values = COUNT or SUM (number of pupils).",
+            "With one drag you can answer “How many pupils chose each snack in each class?”"
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Snack summary",
+        "steps": [
+          "Sort your cleaned survey by age.",
+          "Filter to show only JSS 2 pupils.",
+          "Make a pivot table counting each snack choice.",
+          "Write two sentences about what the pivot shows."
+        ],
+        "check": "The pivot table shows a count for every snack, and your sentences match the numbers."
+      },
+      "quiz": [
+        {
+          "q": "What does filtering do?",
+          "options": [
+            "Deletes rows forever",
+            "Shows only rows that match a rule",
+            "Adds rows",
+            "Changes colours"
+          ],
+          "answer": 1,
+          "explain": "Hidden rows come back when the filter is cleared."
+        },
+        {
+          "q": "Why select the whole table when sorting?",
+          "options": [
+            "To keep each row’s values together",
+            "To make it faster",
+            "To print it",
+            "It isn’t needed"
+          ],
+          "answer": 0,
+          "explain": "Sorting one column alone scrambles the data."
+        },
+        {
+          "q": "A pivot table is mainly used to…",
+          "options": [
+            "Draw pictures",
+            "Summarise data by category",
+            "Type text",
+            "Fix spelling"
+          ],
+          "answer": 1,
+          "explain": "Pivots group and count or add."
+        }
+      ]
+    },
+    {
+      "code": "charts-that-tell-the-truth",
+      "title": "Charts that tell the truth",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Choosing a chart",
+          "body": [
+            "Bar charts compare categories; line charts show change over time; pie charts show parts of a whole (use few slices); scatter plots show relationships."
+          ]
+        },
+        {
+          "heading": "Honest charts",
+          "body": [
+            "Start bar axes at zero, label axes and units, give a clear title and cite the data source.",
+            "Watch for tricks: a cut-off axis makes small differences look huge; 3D effects distort sizes."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Rainfall and snacks charts",
+        "steps": [
+          "Make a line chart of monthly rainfall for your town.",
+          "Make a bar chart of snack choices from your pivot.",
+          "Give each a title, axis labels and units.",
+          "Find one misleading chart online or in a newspaper and explain what is wrong."
+        ],
+        "check": "Both charts are labelled and honest, and you can explain one way the misleading chart tricks readers."
+      },
+      "quiz": [
+        {
+          "q": "Best chart for rainfall over 12 months?",
+          "options": [
+            "Pie chart",
+            "Line chart",
+            "Table only",
+            "Word cloud"
+          ],
+          "answer": 1,
+          "explain": "Line charts show change over time."
+        },
+        {
+          "q": "Why should a bar chart axis start at zero?",
+          "options": [
+            "It looks nicer",
+            "So bar lengths compare fairly",
+            "Software requires it",
+            "To save space"
+          ],
+          "answer": 1,
+          "explain": "Cutting the axis exaggerates differences."
+        },
+        {
+          "q": "What does every chart need?",
+          "options": [
+            "3D effects",
+            "A title and labelled axes",
+            "Many colours",
+            "Animation"
+          ],
+          "answer": 1,
+          "explain": "Labels make charts understandable."
+        }
+      ]
+    },
+    {
+      "code": "intro-to-python-for-data-14",
+      "title": "Intro to Python for data (14+)",
+      "minutes": 45,
+      "lessons": [
+        {
+          "heading": "Why code for data?",
+          "body": [
+            "Spreadsheets are great for small data; code repeats an analysis on thousands of rows in seconds and records every step.",
+            "Python’s pandas library loads tables as DataFrames."
+          ],
+          "code": "import pandas as pd\ndf = pd.read_csv(\"survey.csv\")\nprint(df.head())"
+        },
+        {
+          "heading": "Summaries with pandas",
+          "body": [
+            "df[\"age\"].mean() finds the mean; df[\"snack\"].value_counts() counts each category; df[df[\"class\"] == \"JSS2\"] filters rows."
+          ],
+          "code": "print(df[\"snack\"].value_counts())\nprint(df.groupby(\"class\")[\"minutes_reading\"].mean())"
+        }
+      ],
+      "challenge": {
+        "title": "Survey in Python",
+        "steps": [
+          "Export your cleaned survey as CSV.",
+          "Load it with pandas and print the first rows.",
+          "Print value counts for snacks and the mean reading minutes per class.",
+          "Compare with your spreadsheet results."
+        ],
+        "check": "Your Python results match the spreadsheet pivot and averages."
+      },
+      "quiz": [
+        {
+          "q": "What does df.head() show?",
+          "options": [
+            "The last rows",
+            "The first few rows",
+            "The column count",
+            "A chart"
+          ],
+          "answer": 1,
+          "explain": "head() previews the top rows."
+        },
+        {
+          "q": "Which counts how often each snack appears?",
+          "options": [
+            "df[\"snack\"].mean()",
+            "df[\"snack\"].value_counts()",
+            "df.sum()",
+            "len(df)"
+          ],
+          "answer": 1,
+          "explain": "value_counts() tallies categories."
+        },
+        {
+          "q": "A key advantage of code over manual spreadsheet work is…",
+          "options": [
+            "It is always prettier",
+            "Steps are recorded and can be re-run",
+            "It needs no data",
+            "It never has bugs"
+          ],
+          "answer": 1,
+          "explain": "Code makes analysis repeatable."
+        }
+      ]
+    },
+    {
+      "code": "presenting-insights",
+      "title": "Presenting insights",
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "From numbers to a story",
+          "body": [
+            "An insight answers your question: “Pupils read 12 more minutes a day in classes with a library period.”",
+            "Structure: question → what you did → key findings (2–3) → recommendation → limits of the data."
+          ]
+        },
+        {
+          "heading": "Presenting well",
+          "body": [
+            "Use one chart per point, large text, and plain words. Say what the chart means, don’t just show it.",
+            "Be honest about limits: a survey of 30 pupils can’t speak for the whole state."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Final project: data report",
+        "steps": [
+          "Choose a question about your school or community.",
+          "Collect or use provided anonymous data, clean it and analyse it.",
+          "Make two honest charts.",
+          "Write a one-page report or 5-slide talk with findings, a recommendation and limits."
+        ],
+        "check": "Your report answers the question with evidence, uses two labelled charts and states at least one limitation."
+      },
+      "quiz": [
+        {
+          "q": "What is an insight?",
+          "options": [
+            "A raw table",
+            "A clear answer to your question backed by data",
+            "A chart colour",
+            "A spreadsheet function"
+          ],
+          "answer": 1,
+          "explain": "Insights turn data into meaning."
+        },
+        {
+          "q": "Why mention the limits of your data?",
+          "options": [
+            "To fill space",
+            "So people don’t over-trust the findings",
+            "Because charts require it",
+            "To hide errors"
+          ],
+          "answer": 1,
+          "explain": "Honesty about limits builds trust."
+        },
+        {
+          "q": "A good slide usually has…",
+          "options": [
+            "Many charts and small text",
+            "One main point with a clear chart",
+            "No title",
+            "Only numbers"
+          ],
+          "answer": 1,
+          "explain": "One point per slide keeps it clear."
+        }
+      ]
+    }
+  ]
+}

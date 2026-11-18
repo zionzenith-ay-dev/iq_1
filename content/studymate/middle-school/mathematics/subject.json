@@ -1,0 +1,925 @@
+{
+  "level": "middle-school",
+  "subject": "mathematics",
+  "title": "Mathematics",
+  "status": "full",
+  "summary": "The JSS 1–3 course: number and number bases, fractions and percentages, ratio, algebra, equations, geometry, mensuration, statistics and everyday money maths — full lessons and BECE-style practice.",
+  "outcomes": [
+    "Work with factors, primes, number bases, fractions, decimals and percentages",
+    "Simplify expressions and solve linear equations and inequalities",
+    "Find angles, areas and volumes and construct basic angles",
+    "Summarise data, find probabilities and solve money problems (profit, interest, VAT)"
+  ],
+  "exams": [
+    "BECE (JSCE)",
+    "Common Entrance (upper primary)"
+  ],
+  "topics": [
+    {
+      "code": "whole-numbers-and-number-bases",
+      "title": "Whole numbers and number bases",
+      "summary": "Factors, multiples, primes, HCF and LCM, and converting between base ten and base two.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Whole numbers have structure: some divide others exactly, some are prime. We usually count in base ten, but computers count in base two.",
+        "sections": [
+          {
+            "heading": "Factors, primes, HCF and LCM",
+            "body": [
+              "A factor divides a number exactly; a multiple is in its times table. A prime has exactly two factors: 1 and itself (2, 3, 5, 7, 11…).",
+              "HCF (highest common factor) is the biggest factor two numbers share; LCM (lowest common multiple) is the smallest multiple they share.",
+              "Prime factors help: 12 = 2² × 3, 18 = 2 × 3². HCF = 2 × 3 = 6, LCM = 2² × 3² = 36."
+            ]
+          },
+          {
+            "heading": "Number bases",
+            "body": [
+              "In base ten the places are 1, 10, 100… In base two they are 1, 2, 4, 8, 16…",
+              "To convert 1011₂ to base ten: 1×8 + 0×4 + 1×2 + 1×1 = 11.",
+              "To convert 13 to base two, divide by 2 repeatedly and read the remainders from bottom to top: 13 → 1101₂."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the LCM of 4 and 6.",
+          "steps": [
+            "Multiples of 4: 4, 8, 12, 16…",
+            "Multiples of 6: 6, 12, 18…",
+            "The first one they share is 12."
+          ],
+          "answer": "12"
+        },
+        "key_points": [
+          "Primes have exactly two factors.",
+          "HCF ≤ smaller number; LCM ≥ larger number.",
+          "Base two places: 1, 2, 4, 8, 16…"
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which of these is a prime number?",
+          "options": [
+            "21",
+            "27",
+            "29",
+            "33"
+          ],
+          "answer": 2,
+          "hint": "Try dividing by 3 and 7.",
+          "explain": "21 = 3×7, 27 = 3×9, 33 = 3×11; 29 has only 1 and 29 as factors."
+        },
+        {
+          "q": "HCF of 24 and 36?",
+          "options": [
+            "6",
+            "8",
+            "12",
+            "72"
+          ],
+          "answer": 2,
+          "hint": "List the factors of each.",
+          "explain": "24 = 2³×3, 36 = 2²×3²; HCF = 2²×3 = 12."
+        },
+        {
+          "q": "Convert 110₂ to base ten.",
+          "options": [
+            "3",
+            "6",
+            "110",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "Places are 4, 2, 1.",
+          "explain": "1×4 + 1×2 + 0×1 = 6."
+        },
+        {
+          "q": "Write 9 in base two.",
+          "options": [
+            "1001",
+            "1010",
+            "1100",
+            "111"
+          ],
+          "answer": 0,
+          "hint": "Find which of 8, 4, 2, 1 add to 9.",
+          "explain": "9 = 8 + 1 → 1001₂."
+        },
+        {
+          "q": "LCM of 5 and 8?",
+          "options": [
+            "13",
+            "40",
+            "20",
+            "80"
+          ],
+          "answer": 1,
+          "hint": "They share no factors except 1.",
+          "explain": "With no common factor, LCM = 5 × 8 = 40."
+        }
+      ]
+    },
+    {
+      "code": "fractions-decimals-and-percentages",
+      "title": "Fractions, decimals and percentages",
+      "summary": "Operate with fractions, convert between forms and find percentages of amounts.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Fractions, decimals and percentages are three ways of writing the same part of a whole: 1/4 = 0.25 = 25%.",
+        "sections": [
+          {
+            "heading": "Operating with fractions",
+            "body": [
+              "To add or subtract, use a common denominator: 1/3 + 1/4 = 4/12 + 3/12 = 7/12.",
+              "To multiply, multiply tops and bottoms: 2/3 × 3/5 = 6/15 = 2/5. To divide, flip the second fraction and multiply."
+            ]
+          },
+          {
+            "heading": "Converting and percentages",
+            "body": [
+              "Per cent means “out of 100”. To change a fraction to a percentage, multiply by 100: 3/5 × 100 = 60%.",
+              "To find a percentage of an amount: 15% of ₦8,000 = 0.15 × 8,000 = ₦1,200."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ₦12,000 phone case is reduced by 25%. What is the new price?",
+          "steps": [
+            "25% of 12,000 = 12,000 ÷ 4 = 3,000.",
+            "New price = 12,000 − 3,000."
+          ],
+          "answer": "₦9,000"
+        },
+        "key_points": [
+          "Common denominators to add or subtract.",
+          "Flip and multiply to divide.",
+          "Percent = out of 100."
+        ]
+      },
+      "practice": [
+        {
+          "q": "2/5 + 1/3 = ?",
+          "options": [
+            "3/8",
+            "11/15",
+            "3/15",
+            "7/15"
+          ],
+          "answer": 1,
+          "hint": "Use 15 as the common denominator.",
+          "explain": "6/15 + 5/15 = 11/15."
+        },
+        {
+          "q": "3/4 ÷ 1/2 = ?",
+          "options": [
+            "3/8",
+            "1 1/2",
+            "2/3",
+            "1/4"
+          ],
+          "answer": 1,
+          "hint": "Flip 1/2 and multiply.",
+          "explain": "3/4 × 2/1 = 6/4 = 1 1/2."
+        },
+        {
+          "q": "Write 0.375 as a fraction in its lowest terms.",
+          "options": [
+            "3/8",
+            "375/100",
+            "3/75",
+            "37/50"
+          ],
+          "answer": 0,
+          "hint": "0.375 = 375/1000.",
+          "explain": "375/1000 ÷ 125 = 3/8."
+        },
+        {
+          "q": "What is 20% of 450?",
+          "options": [
+            "45",
+            "90",
+            "22.5",
+            "900"
+          ],
+          "answer": 1,
+          "hint": "20% = 1/5.",
+          "explain": "450 ÷ 5 = 90."
+        },
+        {
+          "q": "Express 7/20 as a percentage.",
+          "options": [
+            "7%",
+            "35%",
+            "20%",
+            "70%"
+          ],
+          "answer": 1,
+          "hint": "Multiply by 100.",
+          "explain": "7/20 × 100 = 35%."
+        }
+      ]
+    },
+    {
+      "code": "ratio-proportion-and-rates",
+      "title": "Ratio, proportion and rates",
+      "summary": "Simplify and share in ratios, use direct proportion and compute speed and unit rates.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "A ratio compares quantities. Proportion tells us how quantities change together. Rates compare different units, like kilometres per hour.",
+        "sections": [
+          {
+            "heading": "Ratio and sharing",
+            "body": [
+              "Simplify a ratio like a fraction: 12 : 18 = 2 : 3.",
+              "To share ₦600 in the ratio 1 : 2, add the parts (3), find one part (₦200), then multiply: ₦200 and ₦400."
+            ]
+          },
+          {
+            "heading": "Proportion and rates",
+            "body": [
+              "Direct proportion: if 3 pens cost ₦450, one costs ₦150, so 7 cost ₦1,050 (the unitary method).",
+              "Speed = distance ÷ time. A bus going 180 km in 3 hours travels at 60 km/h."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Share ₦5,000 between Ada and Tolu in the ratio 2 : 3.",
+          "steps": [
+            "Total parts: 2 + 3 = 5.",
+            "One part: 5,000 ÷ 5 = 1,000.",
+            "Ada: 2 × 1,000 = 2,000; Tolu: 3 × 1,000 = 3,000."
+          ],
+          "answer": "Ada ₦2,000, Tolu ₦3,000"
+        },
+        "key_points": [
+          "Simplify ratios by a common factor.",
+          "Find one part, then scale.",
+          "Speed = distance ÷ time."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify 15 : 25.",
+          "options": [
+            "3 : 5",
+            "5 : 3",
+            "1 : 5",
+            "15 : 5"
+          ],
+          "answer": 0,
+          "hint": "Divide both by 5.",
+          "explain": "15 ÷ 5 = 3, 25 ÷ 5 = 5."
+        },
+        {
+          "q": "If 4 notebooks cost ₦1,000, how much do 10 cost?",
+          "options": [
+            "₦2,000",
+            "₦2,500",
+            "₦4,000",
+            "₦1,400"
+          ],
+          "answer": 1,
+          "hint": "Find the cost of one first.",
+          "explain": "One costs ₦250, so ten cost ₦2,500."
+        },
+        {
+          "q": "A car travels 240 km in 4 hours. What is its average speed?",
+          "options": [
+            "60 km/h",
+            "80 km/h",
+            "960 km/h",
+            "40 km/h"
+          ],
+          "answer": 0,
+          "hint": "Distance ÷ time.",
+          "explain": "240 ÷ 4 = 60 km/h."
+        },
+        {
+          "q": "Divide 36 sweets in the ratio 1 : 3. What is the larger share?",
+          "options": [
+            "9",
+            "12",
+            "27",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "Total parts = 4.",
+          "explain": "One part = 9; larger share = 3 × 9 = 27."
+        },
+        {
+          "q": "At 50 km/h, how long does 125 km take?",
+          "options": [
+            "2 h",
+            "2.5 h",
+            "3 h",
+            "75 min"
+          ],
+          "answer": 1,
+          "hint": "Time = distance ÷ speed.",
+          "explain": "125 ÷ 50 = 2.5 hours."
+        }
+      ]
+    },
+    {
+      "code": "algebraic-expressions",
+      "title": "Algebraic expressions",
+      "summary": "Use letters for numbers, collect like terms, expand brackets and substitute values.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Algebra uses letters to stand for numbers we don’t know yet, so we can write rules that work for any number.",
+        "sections": [
+          {
+            "heading": "Terms and like terms",
+            "body": [
+              "In 3x + 5, “3x” means 3 × x and “5” is a constant.",
+              "Like terms have the same letter part: 4a + 2a = 6a, but 4a + 2b cannot be combined."
+            ]
+          },
+          {
+            "heading": "Brackets and substitution",
+            "body": [
+              "Expand by multiplying everything inside: 3(x + 4) = 3x + 12; −2(y − 5) = −2y + 10.",
+              "Substitute by replacing letters with numbers: if x = 3, then 2x + 7 = 2×3 + 7 = 13."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Simplify 5a + 3b − 2a + b.",
+          "steps": [
+            "Group like terms: (5a − 2a) + (3b + b).",
+            "3a + 4b."
+          ],
+          "answer": "3a + 4b"
+        },
+        "key_points": [
+          "Only like terms can be added.",
+          "Multiply every term inside the bracket.",
+          "Substitute carefully, then follow BODMAS."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify 7x − 3x + 2.",
+          "options": [
+            "4x + 2",
+            "6x",
+            "10x + 2",
+            "4x²"
+          ],
+          "answer": 0,
+          "hint": "Combine the x terms only.",
+          "explain": "7x − 3x = 4x, keep + 2."
+        },
+        {
+          "q": "Expand 4(2m − 3).",
+          "options": [
+            "8m − 3",
+            "8m − 12",
+            "6m − 7",
+            "8m + 12"
+          ],
+          "answer": 1,
+          "hint": "Multiply both terms by 4.",
+          "explain": "4 × 2m = 8m, 4 × −3 = −12."
+        },
+        {
+          "q": "If p = 5, find 3p − 4.",
+          "options": [
+            "11",
+            "19",
+            "1",
+            "35"
+          ],
+          "answer": 0,
+          "hint": "Replace p with 5.",
+          "explain": "3 × 5 − 4 = 11."
+        },
+        {
+          "q": "Which are like terms?",
+          "options": [
+            "3x and 3y",
+            "5ab and 2ba",
+            "x² and x",
+            "4 and 4x"
+          ],
+          "answer": 1,
+          "hint": "Same letters, same powers (order doesn’t matter).",
+          "explain": "ab and ba are the same product, so 5ab and 2ba are like terms."
+        },
+        {
+          "q": "Write an expression for “a number n doubled, then increased by 6”.",
+          "options": [
+            "n + 6",
+            "2(n + 6)",
+            "2n + 6",
+            "6n + 2"
+          ],
+          "answer": 2,
+          "hint": "Double first, then add.",
+          "explain": "Doubled: 2n; increased by 6: 2n + 6."
+        }
+      ]
+    },
+    {
+      "code": "linear-equations-and-inequalities",
+      "title": "Linear equations and inequalities",
+      "summary": "Solve one-step and two-step equations, form equations from words and solve simple inequalities.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "An equation is a balance: whatever you do to one side, do to the other. Solving it finds the value that makes both sides equal.",
+        "sections": [
+          {
+            "heading": "Solving equations",
+            "body": [
+              "To solve 3x + 4 = 19: subtract 4 from both sides (3x = 15), then divide both sides by 3 (x = 5).",
+              "Check by substituting: 3 × 5 + 4 = 19 ✓."
+            ]
+          },
+          {
+            "heading": "Word problems and inequalities",
+            "body": [
+              "Turn words into an equation: “I think of a number, multiply by 4 and subtract 7 to get 25” → 4n − 7 = 25 → n = 8.",
+              "Inequalities use <, >, ≤, ≥ and are solved the same way, but if you multiply or divide by a negative number, flip the sign."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve 5(x − 2) = 30.",
+          "steps": [
+            "Divide both sides by 5: x − 2 = 6.",
+            "Add 2 to both sides: x = 8.",
+            "Check: 5(8 − 2) = 30 ✓."
+          ],
+          "answer": "x = 8"
+        },
+        "key_points": [
+          "Keep the balance: same operation on both sides.",
+          "Undo operations in reverse order.",
+          "Flip an inequality when dividing by a negative."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solve x + 9 = 23.",
+          "options": [
+            "32",
+            "14",
+            "13",
+            "−14"
+          ],
+          "answer": 1,
+          "hint": "Subtract 9 from both sides.",
+          "explain": "x = 23 − 9 = 14."
+        },
+        {
+          "q": "Solve 4y − 5 = 27.",
+          "options": [
+            "8",
+            "5.5",
+            "7",
+            "32"
+          ],
+          "answer": 0,
+          "hint": "Add 5, then divide by 4.",
+          "explain": "4y = 32, y = 8."
+        },
+        {
+          "q": "Solve x/3 = 7.",
+          "options": [
+            "10",
+            "4",
+            "21",
+            "7/3"
+          ],
+          "answer": 2,
+          "hint": "Multiply both sides by 3.",
+          "explain": "x = 21."
+        },
+        {
+          "q": "Solve 2x + 3 > 11.",
+          "options": [
+            "x > 4",
+            "x > 7",
+            "x < 4",
+            "x > 8"
+          ],
+          "answer": 0,
+          "hint": "Subtract 3, then divide by 2.",
+          "explain": "2x > 8, so x > 4."
+        },
+        {
+          "q": "The sum of a number and 12 is 30. The number is:",
+          "options": [
+            "42",
+            "18",
+            "2.5",
+            "360"
+          ],
+          "answer": 1,
+          "hint": "n + 12 = 30.",
+          "explain": "n = 30 − 12 = 18."
+        }
+      ]
+    },
+    {
+      "code": "geometry-and-constructions",
+      "title": "Geometry and constructions",
+      "summary": "Angles on lines and in triangles, parallel lines, polygons and constructing with ruler and compasses.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Geometry is about shapes, angles and how lines meet. A few facts about angles let you find any missing angle.",
+        "sections": [
+          {
+            "heading": "Angle facts",
+            "body": [
+              "Angles on a straight line add up to 180°. Angles around a point add up to 360°. Vertically opposite angles are equal.",
+              "Angles in a triangle add to 180°; in a quadrilateral, 360°.",
+              "With parallel lines, alternate angles are equal and corresponding angles are equal."
+            ]
+          },
+          {
+            "heading": "Polygons and constructions",
+            "body": [
+              "The angles inside a polygon with n sides add up to (n − 2) × 180°. A hexagon: 4 × 180° = 720°.",
+              "With a ruler and compasses you can bisect a line or an angle, and construct 60° (equilateral triangle) and 90° angles."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two angles of a triangle are 48° and 77°. Find the third.",
+          "steps": [
+            "Angles in a triangle add to 180°.",
+            "180 − 48 − 77 = 55."
+          ],
+          "answer": "55°"
+        },
+        "key_points": [
+          "Straight line 180°, point 360°.",
+          "Triangle 180°, quadrilateral 360°.",
+          "Alternate and corresponding angles are equal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Angles on a straight line are x and 115°. Find x.",
+          "options": [
+            "65°",
+            "75°",
+            "245°",
+            "115°"
+          ],
+          "answer": 0,
+          "hint": "They add to 180°.",
+          "explain": "180 − 115 = 65°."
+        },
+        {
+          "q": "Sum of interior angles of a pentagon?",
+          "options": [
+            "360°",
+            "540°",
+            "720°",
+            "900°"
+          ],
+          "answer": 1,
+          "hint": "(n − 2) × 180 with n = 5.",
+          "explain": "3 × 180 = 540°."
+        },
+        {
+          "q": "Three angles of a quadrilateral are 90°, 85° and 100°. The fourth is:",
+          "options": [
+            "85°",
+            "95°",
+            "75°",
+            "105°"
+          ],
+          "answer": 0,
+          "hint": "They add to 360°.",
+          "explain": "360 − 275 = 85°."
+        },
+        {
+          "q": "Vertically opposite angles are:",
+          "options": [
+            "Always 90°",
+            "Equal",
+            "Add to 180°",
+            "Add to 360°"
+          ],
+          "answer": 1,
+          "hint": "Picture two crossing lines.",
+          "explain": "Vertically opposite angles are equal."
+        },
+        {
+          "q": "Which angle can be constructed by drawing an equilateral triangle?",
+          "options": [
+            "45°",
+            "60°",
+            "30°",
+            "90°"
+          ],
+          "answer": 1,
+          "hint": "All angles of an equilateral triangle are equal.",
+          "explain": "180° ÷ 3 = 60°."
+        }
+      ]
+    },
+    {
+      "code": "mensuration",
+      "title": "Mensuration",
+      "summary": "Perimeter and area of plane shapes, circles, and volume of cuboids and cylinders.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Mensuration is the maths of measuring: lengths around shapes, the space inside them and the space solids take up.",
+        "sections": [
+          {
+            "heading": "Areas and circles",
+            "body": [
+              "Rectangle: A = l × w. Triangle: A = ½ × base × height. Parallelogram: A = base × height. Trapezium: A = ½(a + b)h.",
+              "Circle: circumference C = 2πr (or πd); area A = πr². Use π ≈ 22/7 or 3.14."
+            ]
+          },
+          {
+            "heading": "Volume",
+            "body": [
+              "Volume measures space in cubic units. Cuboid: V = l × w × h.",
+              "Cylinder: V = πr²h (area of the circle × height)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the area of a circle of radius 7 cm (π = 22/7).",
+          "steps": [
+            "A = πr² = 22/7 × 7 × 7.",
+            "= 22 × 7 = 154."
+          ],
+          "answer": "154 cm²"
+        },
+        "key_points": [
+          "Area is in square units, volume in cubic units.",
+          "Triangle area = ½ × base × height.",
+          "Cylinder volume = πr²h."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Area of a triangle with base 10 cm and height 6 cm?",
+          "options": [
+            "60 cm²",
+            "30 cm²",
+            "16 cm²",
+            "36 cm²"
+          ],
+          "answer": 1,
+          "hint": "Half of base × height.",
+          "explain": "½ × 10 × 6 = 30 cm²."
+        },
+        {
+          "q": "Circumference of a circle of diameter 14 cm (π = 22/7)?",
+          "options": [
+            "22 cm",
+            "44 cm",
+            "88 cm",
+            "154 cm"
+          ],
+          "answer": 1,
+          "hint": "C = πd.",
+          "explain": "22/7 × 14 = 44 cm."
+        },
+        {
+          "q": "Volume of a cuboid 5 cm × 4 cm × 3 cm?",
+          "options": [
+            "12 cm³",
+            "60 cm³",
+            "47 cm³",
+            "20 cm³"
+          ],
+          "answer": 1,
+          "hint": "Multiply the three edges.",
+          "explain": "5 × 4 × 3 = 60 cm³."
+        },
+        {
+          "q": "A cylinder has radius 7 cm and height 10 cm. Volume (π = 22/7)?",
+          "options": [
+            "154 cm³",
+            "440 cm³",
+            "1,540 cm³",
+            "220 cm³"
+          ],
+          "answer": 2,
+          "hint": "πr² first, then × height.",
+          "explain": "πr² = 154; × 10 = 1,540 cm³."
+        },
+        {
+          "q": "Area of a trapezium with parallel sides 6 m and 10 m, height 4 m?",
+          "options": [
+            "32 m²",
+            "64 m²",
+            "40 m²",
+            "24 m²"
+          ],
+          "answer": 0,
+          "hint": "½(a + b)h.",
+          "explain": "½ × 16 × 4 = 32 m²."
+        }
+      ]
+    },
+    {
+      "code": "statistics-and-probability",
+      "title": "Statistics and probability",
+      "summary": "Mean, median, mode and range, frequency tables and simple probability.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Statistics helps us summarise data; probability measures how likely something is, from 0 (impossible) to 1 (certain).",
+        "sections": [
+          {
+            "heading": "Averages and spread",
+            "body": [
+              "Mean = total ÷ number of values. Median = middle value when sorted. Mode = most common value. Range = largest − smallest.",
+              "For 3, 5, 5, 8, 9: mean 6, median 5, mode 5, range 6."
+            ]
+          },
+          {
+            "heading": "Probability",
+            "body": [
+              "Probability = number of favourable outcomes ÷ total number of outcomes (when all are equally likely).",
+              "A fair die: P(rolling a 4) = 1/6; P(even) = 3/6 = 1/2. Probabilities of all outcomes add up to 1."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bag has 3 red and 5 blue balls. What is the probability of picking red?",
+          "steps": [
+            "Favourable outcomes: 3 red.",
+            "Total outcomes: 3 + 5 = 8."
+          ],
+          "answer": "3/8"
+        },
+        "key_points": [
+          "Sort data before finding the median.",
+          "Range shows spread.",
+          "Probability is between 0 and 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Median of 7, 2, 9, 4, 5?",
+          "options": [
+            "4",
+            "5",
+            "7",
+            "5.4"
+          ],
+          "answer": 1,
+          "hint": "Sort first: 2, 4, 5, 7, 9.",
+          "explain": "The middle value is 5."
+        },
+        {
+          "q": "Mode of 3, 6, 6, 2, 8, 6, 3?",
+          "options": [
+            "3",
+            "6",
+            "8",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "Which appears most often?",
+          "explain": "6 appears three times."
+        },
+        {
+          "q": "Mean of 10, 12, 14, 16?",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "52"
+          ],
+          "answer": 1,
+          "hint": "Total ÷ 4.",
+          "explain": "52 ÷ 4 = 13."
+        },
+        {
+          "q": "A fair coin is tossed. P(head) = ?",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Two equally likely outcomes.",
+          "explain": "One head out of two outcomes: 1/2."
+        },
+        {
+          "q": "P(rain) tomorrow is 0.3. What is P(no rain)?",
+          "options": [
+            "0.3",
+            "0.7",
+            "1.3",
+            "0.03"
+          ],
+          "answer": 1,
+          "hint": "Probabilities add to 1.",
+          "explain": "1 − 0.3 = 0.7."
+        }
+      ]
+    },
+    {
+      "code": "everyday-arithmetic",
+      "title": "Everyday arithmetic",
+      "summary": "Profit and loss, simple interest, discounts, VAT and household budgets in naira.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Everyday arithmetic is maths for money: shopping, saving, selling and budgeting.",
+        "sections": [
+          {
+            "heading": "Profit, loss and discounts",
+            "body": [
+              "Profit = selling price − cost price. Profit % = profit ÷ cost price × 100.",
+              "A 10% discount on ₦5,000 saves ₦500, so you pay ₦4,500."
+            ]
+          },
+          {
+            "heading": "Interest and VAT",
+            "body": [
+              "Simple interest I = P × R × T ÷ 100 (principal, rate % per year, time in years).",
+              "Nigeria’s VAT is 7.5%: a ₦20,000 item plus VAT costs 20,000 × 1.075 = ₦21,500."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the simple interest on ₦40,000 at 5% per year for 3 years.",
+          "steps": [
+            "I = P × R × T ÷ 100.",
+            "= 40,000 × 5 × 3 ÷ 100 = 6,000."
+          ],
+          "answer": "₦6,000"
+        },
+        "key_points": [
+          "Profit % uses the cost price.",
+          "I = PRT ÷ 100.",
+          "Add VAT by multiplying by 1.075."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A trader buys a bag for ₦8,000 and sells it for ₦10,000. Profit %?",
+          "options": [
+            "20%",
+            "25%",
+            "2%",
+            "80%"
+          ],
+          "answer": 1,
+          "hint": "Profit ÷ cost × 100.",
+          "explain": "2,000 ÷ 8,000 × 100 = 25%."
+        },
+        {
+          "q": "Simple interest on ₦10,000 at 10% for 2 years?",
+          "options": [
+            "₦1,000",
+            "₦2,000",
+            "₦12,000",
+            "₦200"
+          ],
+          "answer": 1,
+          "hint": "I = PRT ÷ 100.",
+          "explain": "10,000 × 10 × 2 ÷ 100 = ₦2,000."
+        },
+        {
+          "q": "A ₦15,000 shoe has a 20% discount. Sale price?",
+          "options": [
+            "₦3,000",
+            "₦12,000",
+            "₦13,000",
+            "₦18,000"
+          ],
+          "answer": 1,
+          "hint": "Find 20% and subtract.",
+          "explain": "20% of 15,000 = 3,000; 15,000 − 3,000 = ₦12,000."
+        },
+        {
+          "q": "Add 7.5% VAT to ₦4,000.",
+          "options": [
+            "₦4,300",
+            "₦4,075",
+            "₦4,750",
+            "₦3,700"
+          ],
+          "answer": 0,
+          "hint": "7.5% of 4,000 = 300.",
+          "explain": "4,000 + 300 = ₦4,300."
+        },
+        {
+          "q": "Selling price ₦900, loss ₦100. Cost price?",
+          "options": [
+            "₦800",
+            "₦1,000",
+            "₦900",
+            "₦1,100"
+          ],
+          "answer": 1,
+          "hint": "A loss means cost was higher.",
+          "explain": "Cost = 900 + 100 = ₦1,000."
+        }
+      ]
+    }
+  ]
+}

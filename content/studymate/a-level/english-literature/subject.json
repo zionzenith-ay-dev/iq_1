@@ -1,0 +1,43 @@
+{
+  "level": "a-level",
+  "subject": "english-literature",
+  "title": "English Literature",
+  "status": "outline",
+  "summary": "Drama, poetry, prose, unseen texts, literary criticism and coursework (AS and A2).",
+  "outcomes": [
+    "Analyse drama, poetry and prose closely",
+    "Respond to unseen texts and critical views",
+    "Plan and write coursework essays"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB"
+  ],
+  "topics": [
+    {
+      "code": "drama",
+      "title": "Drama"
+    },
+    {
+      "code": "poetry",
+      "title": "Poetry"
+    },
+    {
+      "code": "prose",
+      "title": "Prose"
+    },
+    {
+      "code": "unseen-texts",
+      "title": "Unseen texts"
+    },
+    {
+      "code": "literary-criticism",
+      "title": "Literary criticism"
+    },
+    {
+      "code": "coursework",
+      "title": "Coursework"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

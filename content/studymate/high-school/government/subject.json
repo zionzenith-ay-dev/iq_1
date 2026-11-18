@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "government",
+  "title": "Government",
+  "status": "outline",
+  "summary": "Concepts of government, constitutions, arms of government, parties and elections, Nigerian political history and international organisations for SSS 1–3.",
+  "outcomes": [
+    "Explain the basic concepts and arms of government",
+    "Trace Nigeria’s constitutional and political history",
+    "Describe elections, parties and international organisations"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "basic-concepts-of-government",
+      "title": "Basic concepts of government"
+    },
+    {
+      "code": "constitutions",
+      "title": "Constitutions"
+    },
+    {
+      "code": "arms-of-government",
+      "title": "Arms of government"
+    },
+    {
+      "code": "political-parties-and-elections",
+      "title": "Political parties and elections"
+    },
+    {
+      "code": "nigerian-political-history",
+      "title": "Nigerian political history"
+    },
+    {
+      "code": "international-organisations",
+      "title": "International organisations"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

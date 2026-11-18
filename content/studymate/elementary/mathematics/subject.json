@@ -1,0 +1,925 @@
+{
+  "level": "elementary",
+  "subject": "mathematics",
+  "title": "Mathematics",
+  "status": "full",
+  "summary": "Number sense, the four operations, fractions, money in naira, measurement, time, shapes and data for Primary 1–6, with every topic taught step by step and practised with instant feedback.",
+  "outcomes": [
+    "Read, compare and round numbers up to millions",
+    "Add, subtract, multiply and divide confidently, with and without remainders",
+    "Work with simple fractions, decimals, money and units of measure",
+    "Solve one- and two-step word problems from everyday life"
+  ],
+  "exams": [
+    "Common Entrance",
+    "Primary school promotion exams"
+  ],
+  "topics": [
+    {
+      "code": "numbers-and-place-value",
+      "title": "Numbers and place value",
+      "summary": "Read, write, compare and round whole numbers up to millions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every digit in a number has a value that depends on where it sits. Knowing place value helps you read big numbers, compare them and round them.",
+        "sections": [
+          {
+            "heading": "Ones, tens, hundreds and more",
+            "body": [
+              "In 4,752 the 4 means 4 thousands, the 7 means 7 hundreds, the 5 means 5 tens and the 2 means 2 ones.",
+              "Each place is ten times the place on its right: ones, tens, hundreds, thousands, ten thousands, hundred thousands, millions."
+            ]
+          },
+          {
+            "heading": "Comparing and rounding",
+            "body": [
+              "To compare two numbers, line up the digits from the left and compare the first place where they differ.",
+              "To round to the nearest ten, look at the ones digit: 5 or more rounds up, 4 or less rounds down. 347 → 350; 342 → 340."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the value of the digit 6 in 36,481?",
+          "steps": [
+            "Name the places from the right: 1 is ones, 8 is tens, 4 is hundreds, 6 is thousands, 3 is ten thousands.",
+            "So the 6 stands for 6 thousands."
+          ],
+          "answer": "6,000"
+        },
+        "key_points": [
+          "A digit’s value depends on its place.",
+          "Compare numbers from the left.",
+          "Round up when the next digit is 5 or more."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is the value of 7 in 2,750?",
+          "options": [
+            "7",
+            "70",
+            "700",
+            "7,000"
+          ],
+          "answer": 2,
+          "hint": "Count the places from the right: ones, tens, hundreds…",
+          "explain": "7 is in the hundreds place, so it is worth 700."
+        },
+        {
+          "q": "Which number is the largest?",
+          "options": [
+            "4,089",
+            "4,809",
+            "4,098",
+            "4,890"
+          ],
+          "answer": 3,
+          "hint": "All start with 4 thousand. Compare the hundreds next.",
+          "explain": "4,890 and 4,809 have 8 hundreds; 90 is more than 09, so 4,890 is largest."
+        },
+        {
+          "q": "Round 465 to the nearest ten.",
+          "options": [
+            "460",
+            "470",
+            "400",
+            "500"
+          ],
+          "answer": 1,
+          "hint": "Look at the ones digit.",
+          "explain": "The ones digit is 5, so round up to 470."
+        },
+        {
+          "q": "How do you write “three thousand and twelve” in figures?",
+          "options": [
+            "3,120",
+            "312",
+            "3,012",
+            "30,012"
+          ],
+          "answer": 2,
+          "hint": "Three thousands, no hundreds, one ten, two ones.",
+          "explain": "3 thousands + 0 hundreds + 1 ten + 2 ones = 3,012."
+        },
+        {
+          "q": "Which digit is in the ten-thousands place in 58,231?",
+          "options": [
+            "5",
+            "8",
+            "2",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "Ten thousands is the fifth place from the right.",
+          "explain": "From the right: 1 ones, 3 tens, 2 hundreds, 8 thousands, 5 ten thousands."
+        }
+      ]
+    },
+    {
+      "code": "addition-and-subtraction",
+      "title": "Addition and subtraction",
+      "summary": "Add and subtract multi-digit numbers with carrying and borrowing.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Adding puts amounts together; subtracting finds what is left or the difference. Lining digits up by place value keeps the working tidy.",
+        "sections": [
+          {
+            "heading": "Adding in columns",
+            "body": [
+              "Write the numbers so ones are under ones, tens under tens. Start adding from the ones column.",
+              "If a column adds up to 10 or more, write the ones digit and carry the ten to the next column."
+            ]
+          },
+          {
+            "heading": "Subtracting in columns",
+            "body": [
+              "Start from the ones. If the top digit is smaller, borrow 1 from the next column: it becomes 10 more in this column.",
+              "Check a subtraction by adding the answer to the number you took away: you should get the first number."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Work out 523 − 178.",
+          "steps": [
+            "Ones: 3 is less than 8, borrow from the tens: 13 − 8 = 5.",
+            "Tens: 1 is left; borrow from the hundreds: 11 − 7 = 4.",
+            "Hundreds: 4 − 1 = 3.",
+            "Check: 345 + 178 = 523."
+          ],
+          "answer": "345"
+        },
+        "key_points": [
+          "Line up digits by place.",
+          "Carry when a column makes 10 or more.",
+          "Check subtraction by adding back."
+        ]
+      },
+      "practice": [
+        {
+          "q": "468 + 257 = ?",
+          "options": [
+            "615",
+            "725",
+            "715",
+            "625"
+          ],
+          "answer": 1,
+          "hint": "Add the ones first: 8 + 7.",
+          "explain": "8+7=15 (write 5, carry 1); 6+5+1=12 (write 2, carry 1); 4+2+1=7 → 725."
+        },
+        {
+          "q": "900 − 356 = ?",
+          "options": [
+            "544",
+            "656",
+            "554",
+            "644"
+          ],
+          "answer": 0,
+          "hint": "You must borrow across the zeros.",
+          "explain": "900 − 356: 10−6=4, 9−5=4, 8−3=5 → 544. Check: 544 + 356 = 900."
+        },
+        {
+          "q": "Chidi had 1,250 naira and spent 475 naira. How much is left?",
+          "options": [
+            "875",
+            "775",
+            "725",
+            "1,725"
+          ],
+          "answer": 1,
+          "hint": "Left means subtract.",
+          "explain": "1,250 − 475 = 775 naira."
+        },
+        {
+          "q": "What number added to 380 makes 1,000?",
+          "options": [
+            "720",
+            "620",
+            "680",
+            "600"
+          ],
+          "answer": 1,
+          "hint": "Count on from 380 to 1,000, or work out 1,000 − 380.",
+          "explain": "1,000 − 380 = 620."
+        },
+        {
+          "q": "Which is the best estimate of 398 + 503?",
+          "options": [
+            "800",
+            "900",
+            "1,000",
+            "700"
+          ],
+          "answer": 1,
+          "hint": "Round each number to the nearest hundred.",
+          "explain": "398 ≈ 400 and 503 ≈ 500, so about 900."
+        }
+      ]
+    },
+    {
+      "code": "multiplication-and-division",
+      "title": "Multiplication and division",
+      "summary": "Times tables, multiplying by 2-digit numbers and sharing equally.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Multiplication is repeated addition: 4 × 3 means four groups of three. Division shares a number into equal groups, so it undoes multiplication.",
+        "sections": [
+          {
+            "heading": "Times tables and long multiplication",
+            "body": [
+              "Know tables up to 12 × 12 by heart; they make bigger sums quick.",
+              "To multiply 24 × 13, work out 24 × 10 = 240 and 24 × 3 = 72, then add: 312."
+            ]
+          },
+          {
+            "heading": "Division and remainders",
+            "body": [
+              "Division asks “how many groups?” 20 ÷ 4 = 5 because 5 × 4 = 20.",
+              "If it doesn’t share exactly, the amount left over is the remainder: 23 ÷ 4 = 5 remainder 3."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A box holds 12 eggs. How many eggs are in 15 boxes?",
+          "steps": [
+            "15 × 12 = 15 × 10 + 15 × 2.",
+            "150 + 30 = 180."
+          ],
+          "answer": "180 eggs"
+        },
+        "key_points": [
+          "Multiplication is repeated addition.",
+          "Division undoes multiplication.",
+          "Split big multiplications into tens and ones."
+        ]
+      },
+      "practice": [
+        {
+          "q": "7 × 8 = ?",
+          "options": [
+            "54",
+            "56",
+            "63",
+            "48"
+          ],
+          "answer": 1,
+          "hint": "Think 7 × 8 = 7 × 4 × 2.",
+          "explain": "7 × 4 = 28, doubled is 56."
+        },
+        {
+          "q": "36 ÷ 4 = ?",
+          "options": [
+            "8",
+            "9",
+            "7",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Which number times 4 is 36?",
+          "explain": "9 × 4 = 36, so 36 ÷ 4 = 9."
+        },
+        {
+          "q": "25 × 14 = ?",
+          "options": [
+            "300",
+            "350",
+            "325",
+            "375"
+          ],
+          "answer": 1,
+          "hint": "25 × 10 + 25 × 4.",
+          "explain": "250 + 100 = 350."
+        },
+        {
+          "q": "47 sweets are shared equally among 5 children. How many are left over?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "hint": "Find the biggest multiple of 5 below 47.",
+          "explain": "5 × 9 = 45, so each child gets 9 and 2 are left over."
+        },
+        {
+          "q": "A class has 6 rows of 7 desks. How many desks?",
+          "options": [
+            "13",
+            "42",
+            "48",
+            "36"
+          ],
+          "answer": 1,
+          "hint": "Rows times desks in each row.",
+          "explain": "6 × 7 = 42 desks."
+        }
+      ]
+    },
+    {
+      "code": "fractions-and-decimals",
+      "title": "Fractions and decimals",
+      "summary": "Understand halves, quarters and tenths; compare and add simple fractions; read decimals.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "A fraction is a part of a whole. The bottom number (denominator) says how many equal parts; the top number (numerator) says how many we have.",
+        "sections": [
+          {
+            "heading": "Fractions",
+            "body": [
+              "3/4 of an orange means it was cut into 4 equal parts and you have 3 of them.",
+              "Equivalent fractions are equal: 1/2 = 2/4 = 4/8. Multiply top and bottom by the same number.",
+              "To add fractions with the same denominator, add the tops: 1/5 + 2/5 = 3/5."
+            ]
+          },
+          {
+            "heading": "Decimals",
+            "body": [
+              "Decimals are another way to write tenths and hundredths: 0.5 = 5/10 = 1/2, 0.25 = 25/100 = 1/4.",
+              "Compare decimals like whole numbers, place by place after the point: 0.7 is bigger than 0.65 because 7 tenths > 6 tenths."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is 3/4 of 20?",
+          "steps": [
+            "Find 1/4 of 20 by dividing by 4: 5.",
+            "Three quarters is 3 × 5."
+          ],
+          "answer": "15"
+        },
+        "key_points": [
+          "Denominator = number of equal parts.",
+          "Equivalent fractions have the same value.",
+          "Tenths come straight after the decimal point."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which fraction is equal to 1/2?",
+          "options": [
+            "2/3",
+            "3/6",
+            "1/4",
+            "2/5"
+          ],
+          "answer": 1,
+          "hint": "Is the top half of the bottom?",
+          "explain": "3 is half of 6, so 3/6 = 1/2."
+        },
+        {
+          "q": "2/7 + 3/7 = ?",
+          "options": [
+            "5/14",
+            "5/7",
+            "6/7",
+            "1/7"
+          ],
+          "answer": 1,
+          "hint": "Same denominators: add the tops only.",
+          "explain": "2 + 3 = 5, keep the 7: 5/7."
+        },
+        {
+          "q": "Write 0.3 as a fraction.",
+          "options": [
+            "3/100",
+            "1/3",
+            "3/10",
+            "30/10"
+          ],
+          "answer": 2,
+          "hint": "The first place after the point is tenths.",
+          "explain": "0.3 is three tenths: 3/10."
+        },
+        {
+          "q": "Which is larger: 0.45 or 0.5?",
+          "options": [
+            "0.45",
+            "0.5",
+            "They are equal",
+            "You cannot tell"
+          ],
+          "answer": 1,
+          "hint": "Compare the tenths digit first.",
+          "explain": "0.5 has 5 tenths, 0.45 has 4 tenths, so 0.5 is larger."
+        },
+        {
+          "q": "What is 1/3 of 18?",
+          "options": [
+            "3",
+            "6",
+            "9",
+            "54"
+          ],
+          "answer": 1,
+          "hint": "Divide by the denominator.",
+          "explain": "18 ÷ 3 = 6."
+        }
+      ]
+    },
+    {
+      "code": "money-naira-and-measurement",
+      "title": "Money (₦) and measurement",
+      "summary": "Count naira and kobo, give change, and measure length, mass and capacity.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "We use the naira (₦) for money: ₦1 = 100 kobo. For measuring we use metres for length, kilograms for mass and litres for liquids.",
+        "sections": [
+          {
+            "heading": "Money",
+            "body": [
+              "Add prices to find a total; subtract from what you paid to find your change.",
+              "Example: bread ₦650 and milk ₦400 cost ₦1,050. Paying ₦2,000 gives ₦950 change."
+            ]
+          },
+          {
+            "heading": "Units of measure",
+            "body": [
+              "Length: 100 cm = 1 m, 1,000 m = 1 km.",
+              "Mass: 1,000 g = 1 kg.",
+              "Capacity: 1,000 ml = 1 litre.",
+              "To change a bigger unit to a smaller one, multiply; smaller to bigger, divide."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada buys 3 pencils at ₦150 each and pays with ₦500. What is her change?",
+          "steps": [
+            "3 × ₦150 = ₦450.",
+            "₦500 − ₦450 = ₦50."
+          ],
+          "answer": "₦50"
+        },
+        "key_points": [
+          "₦1 = 100 kobo.",
+          "Change = amount paid − total cost.",
+          "Multiply to go to a smaller unit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many centimetres are in 3 metres?",
+          "options": [
+            "30",
+            "300",
+            "3,000",
+            "0.3"
+          ],
+          "answer": 1,
+          "hint": "1 m = 100 cm.",
+          "explain": "3 × 100 = 300 cm."
+        },
+        {
+          "q": "A drink costs ₦350. How much do 4 drinks cost?",
+          "options": [
+            "₦1,200",
+            "₦1,400",
+            "₦1,350",
+            "₦1,050"
+          ],
+          "answer": 1,
+          "hint": "Multiply the price by 4.",
+          "explain": "₦350 × 4 = ₦1,400."
+        },
+        {
+          "q": "You pay ₦1,000 for items costing ₦735. What is your change?",
+          "options": [
+            "₦365",
+            "₦265",
+            "₦275",
+            "₦335"
+          ],
+          "answer": 1,
+          "hint": "Subtract the cost from ₦1,000.",
+          "explain": "₦1,000 − ₦735 = ₦265."
+        },
+        {
+          "q": "2.5 kg is how many grams?",
+          "options": [
+            "25 g",
+            "250 g",
+            "2,500 g",
+            "25,000 g"
+          ],
+          "answer": 2,
+          "hint": "1 kg = 1,000 g.",
+          "explain": "2.5 × 1,000 = 2,500 g."
+        },
+        {
+          "q": "Which is the best unit to measure water in a bucket?",
+          "options": [
+            "Kilometres",
+            "Litres",
+            "Grams",
+            "Centimetres"
+          ],
+          "answer": 1,
+          "hint": "Water is a liquid: think capacity.",
+          "explain": "Liquids are measured in litres (or millilitres)."
+        }
+      ]
+    },
+    {
+      "code": "time",
+      "title": "Time",
+      "summary": "Tell the time, use the 12- and 24-hour clock, and work out how long things take.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "There are 60 minutes in an hour and 24 hours in a day. Clocks show time in 12-hour form (with a.m. and p.m.) or in 24-hour form.",
+        "sections": [
+          {
+            "heading": "Reading the clock",
+            "body": [
+              "The short hand shows the hour, the long hand the minutes. Each number on the face is 5 minutes for the long hand.",
+              "a.m. is from midnight to noon, p.m. from noon to midnight. 3:00 p.m. is 15:00 in the 24-hour clock."
+            ]
+          },
+          {
+            "heading": "How long?",
+            "body": [
+              "To find how long something takes, count on from the start time to the end time.",
+              "Example: a lesson from 9:40 to 10:25. 9:40 → 10:00 is 20 minutes, 10:00 → 10:25 is 25 minutes, total 45 minutes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "School closes at 2:15 p.m. Lesson time ends 1 hour 50 minutes earlier. When does lesson time end?",
+          "steps": [
+            "2:15 − 1 hour = 1:15.",
+            "1:15 − 50 minutes = 12:25."
+          ],
+          "answer": "12:25 p.m."
+        },
+        "key_points": [
+          "60 minutes = 1 hour.",
+          "Add 12 to p.m. hours for the 24-hour clock.",
+          "Count on in steps to find a duration."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is 6:30 p.m. in the 24-hour clock?",
+          "options": [
+            "06:30",
+            "16:30",
+            "18:30",
+            "20:30"
+          ],
+          "answer": 2,
+          "hint": "Add 12 to the hour for p.m.",
+          "explain": "6 + 12 = 18, so 18:30."
+        },
+        {
+          "q": "How many minutes are in 2½ hours?",
+          "options": [
+            "120",
+            "130",
+            "150",
+            "250"
+          ],
+          "answer": 2,
+          "hint": "1 hour = 60 minutes.",
+          "explain": "2 × 60 + 30 = 150 minutes."
+        },
+        {
+          "q": "A film starts at 4:20 and ends at 5:55. How long is it?",
+          "options": [
+            "1 h 25 min",
+            "1 h 35 min",
+            "1 h 45 min",
+            "2 h 35 min"
+          ],
+          "answer": 1,
+          "hint": "Count on: 4:20 → 5:20 → 5:55.",
+          "explain": "1 hour to 5:20, then 35 minutes: 1 h 35 min."
+        },
+        {
+          "q": "What time is 20 minutes after 11:50 a.m.?",
+          "options": [
+            "12:10 p.m.",
+            "11:70 a.m.",
+            "12:20 p.m.",
+            "12:00 p.m."
+          ],
+          "answer": 0,
+          "hint": "11:50 + 10 minutes is noon.",
+          "explain": "Noon plus 10 more minutes is 12:10 p.m."
+        },
+        {
+          "q": "How many days are in 3 weeks?",
+          "options": [
+            "14",
+            "21",
+            "24",
+            "30"
+          ],
+          "answer": 1,
+          "hint": "1 week = 7 days.",
+          "explain": "3 × 7 = 21 days."
+        }
+      ]
+    },
+    {
+      "code": "shapes-and-geometry",
+      "title": "Shapes and geometry",
+      "summary": "Name 2D and 3D shapes, count sides and angles, find perimeter and area of rectangles.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Shapes are all around us: windows are rectangles, a football is a sphere. We describe shapes by their sides, corners (vertices) and angles.",
+        "sections": [
+          {
+            "heading": "2D and 3D shapes",
+            "body": [
+              "Triangle: 3 sides. Square: 4 equal sides and 4 right angles. Rectangle: opposite sides equal, 4 right angles. Pentagon: 5 sides, hexagon: 6.",
+              "3D shapes have faces, edges and vertices: a cube has 6 faces, 12 edges and 8 vertices."
+            ]
+          },
+          {
+            "heading": "Perimeter and area",
+            "body": [
+              "Perimeter is the distance around a shape: add all the sides.",
+              "Area is the space inside, in square units. For a rectangle, area = length × width."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A rectangular garden is 8 m long and 5 m wide. Find its perimeter and area.",
+          "steps": [
+            "Perimeter = 8 + 5 + 8 + 5 = 26 m.",
+            "Area = 8 × 5 = 40 square metres."
+          ],
+          "answer": "Perimeter 26 m, area 40 m²"
+        },
+        "key_points": [
+          "Perimeter: add the sides.",
+          "Area of a rectangle: length × width.",
+          "A right angle is a square corner (90°)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many sides does a hexagon have?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Think of a honeycomb cell.",
+          "explain": "A hexagon has 6 sides."
+        },
+        {
+          "q": "What is the perimeter of a square with sides of 7 cm?",
+          "options": [
+            "14 cm",
+            "21 cm",
+            "28 cm",
+            "49 cm"
+          ],
+          "answer": 2,
+          "hint": "A square has 4 equal sides.",
+          "explain": "4 × 7 = 28 cm."
+        },
+        {
+          "q": "Area of a rectangle 6 cm by 4 cm?",
+          "options": [
+            "10 cm²",
+            "20 cm²",
+            "24 cm²",
+            "12 cm²"
+          ],
+          "answer": 2,
+          "hint": "Multiply length by width.",
+          "explain": "6 × 4 = 24 cm²."
+        },
+        {
+          "q": "How many faces does a cube have?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "Think of a dice.",
+          "explain": "A cube (like a dice) has 6 faces."
+        },
+        {
+          "q": "Which shape has exactly 3 corners?",
+          "options": [
+            "Square",
+            "Circle",
+            "Triangle",
+            "Pentagon"
+          ],
+          "answer": 2,
+          "hint": "“Tri” means three.",
+          "explain": "A triangle has 3 sides and 3 corners."
+        }
+      ]
+    },
+    {
+      "code": "data-and-graphs",
+      "title": "Data and graphs",
+      "summary": "Collect data with tally charts, read bar charts and pictograms, and find the average.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Data is information we collect, like the favourite fruits in a class. Tables and graphs make it easy to see what the data says.",
+        "sections": [
+          {
+            "heading": "Tally charts, pictograms and bar charts",
+            "body": [
+              "A tally mark stands for 1; every fifth mark is drawn across the other four, making a gate that stands for 5.",
+              "In a pictogram a key tells you what one picture means, e.g. one mango = 2 pupils.",
+              "In a bar chart, read the height of each bar against the scale."
+            ]
+          },
+          {
+            "heading": "Average (mean)",
+            "body": [
+              "To find the mean, add all the values and divide by how many values there are.",
+              "Scores 4, 6 and 8: total 18, three scores, mean = 18 ÷ 3 = 6."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Kemi scored 7, 9, 6 and 10 in four spelling tests. What is her mean score?",
+          "steps": [
+            "Add the scores: 7 + 9 + 6 + 10 = 32.",
+            "Divide by 4 tests: 32 ÷ 4 = 8."
+          ],
+          "answer": "8"
+        },
+        "key_points": [
+          "Always read the key or scale first.",
+          "Mean = total ÷ number of values.",
+          "Tallies are counted in fives."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A pictogram key says one star = 4 pupils. How many pupils do 3 stars show?",
+          "options": [
+            "3",
+            "7",
+            "12",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Multiply stars by the key.",
+          "explain": "3 × 4 = 12 pupils."
+        },
+        {
+          "q": "What is the mean of 2, 4 and 9?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "15"
+          ],
+          "answer": 1,
+          "hint": "Add, then divide by 3.",
+          "explain": "2 + 4 + 9 = 15; 15 ÷ 3 = 5."
+        },
+        {
+          "q": "A tally shows two gates (crossed groups of five) and 3 single marks. What number is that?",
+          "options": [
+            "8",
+            "10",
+            "13",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Each crossed group is 5.",
+          "explain": "5 + 5 + 3 = 13."
+        },
+        {
+          "q": "In a bar chart, mango has 12 votes and orange has 8. How many more voted mango?",
+          "options": [
+            "4",
+            "8",
+            "12",
+            "20"
+          ],
+          "answer": 0,
+          "hint": "“How many more” means subtract.",
+          "explain": "12 − 8 = 4."
+        },
+        {
+          "q": "Which graph uses pictures to show data?",
+          "options": [
+            "Bar chart",
+            "Pictogram",
+            "Line graph",
+            "Pie chart"
+          ],
+          "answer": 1,
+          "hint": "“Picto” sounds like picture.",
+          "explain": "A pictogram uses pictures with a key."
+        }
+      ]
+    },
+    {
+      "code": "word-problems",
+      "title": "Word problems",
+      "summary": "Choose the right operation and solve one- and two-step problems from everyday life.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Word problems turn real situations into sums. The trick is to read carefully, find what is asked, and choose the right operation.",
+        "sections": [
+          {
+            "heading": "A four-step plan",
+            "body": [
+              "1. Read the problem twice. 2. Underline the numbers and the question. 3. Decide: add, subtract, multiply or divide? 4. Solve and check the answer makes sense.",
+              "Clue words: “altogether” and “total” often mean add; “left” and “difference” mean subtract; “each” and “groups of” mean multiply; “share” and “per” mean divide."
+            ]
+          },
+          {
+            "heading": "Two-step problems",
+            "body": [
+              "Some problems need two operations. Solve the first part, then use that answer for the second part.",
+              "Example: 3 bags of 25 oranges, 18 are sold. 3 × 25 = 75, then 75 − 18 = 57 left."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Tunde saves ₦250 a week. How many weeks to save ₦2,000?",
+          "steps": [
+            "The question is how many groups of ₦250 make ₦2,000: divide.",
+            "₦2,000 ÷ ₦250 = 8."
+          ],
+          "answer": "8 weeks"
+        },
+        "key_points": [
+          "Find what the question asks first.",
+          "Use clue words to choose the operation.",
+          "Check the answer makes sense."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A bus has 45 seats. 28 are taken. How many are empty?",
+          "options": [
+            "17",
+            "27",
+            "73",
+            "13"
+          ],
+          "answer": 0,
+          "hint": "“Empty” means what is left.",
+          "explain": "45 − 28 = 17."
+        },
+        {
+          "q": "Each pack has 6 biscuits. How many biscuits in 9 packs?",
+          "options": [
+            "15",
+            "45",
+            "54",
+            "63"
+          ],
+          "answer": 2,
+          "hint": "“Each” means multiply.",
+          "explain": "9 × 6 = 54."
+        },
+        {
+          "q": "₦1,200 is shared equally among 4 friends. How much each?",
+          "options": [
+            "₦200",
+            "₦300",
+            "₦400",
+            "₦4,800"
+          ],
+          "answer": 1,
+          "hint": "“Shared equally” means divide.",
+          "explain": "₦1,200 ÷ 4 = ₦300."
+        },
+        {
+          "q": "Amaka read 35 pages on Monday and 48 on Tuesday. How many pages altogether?",
+          "options": [
+            "73",
+            "83",
+            "13",
+            "93"
+          ],
+          "answer": 1,
+          "hint": "“Altogether” means add.",
+          "explain": "35 + 48 = 83."
+        },
+        {
+          "q": "A farmer has 4 crates of 30 eggs and breaks 7. How many good eggs are left?",
+          "options": [
+            "113",
+            "127",
+            "120",
+            "23"
+          ],
+          "answer": 0,
+          "hint": "Two steps: multiply, then subtract.",
+          "explain": "4 × 30 = 120; 120 − 7 = 113."
+        }
+      ]
+    }
+  ]
+}

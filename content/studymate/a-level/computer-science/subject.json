@@ -1,0 +1,46 @@
+{
+  "level": "a-level",
+  "subject": "computer-science",
+  "title": "Computer Science",
+  "status": "outline",
+  "summary": "Programming, data structures and algorithms, computer systems, networks, databases, theory of computation and the project (AS and A2).",
+  "outcomes": [
+    "Design and code solutions with appropriate data structures",
+    "Explain systems, networks and databases",
+    "Reason about computation and deliver a project"
+  ],
+  "exams": [
+    "A-Level (Cambridge, AQA)"
+  ],
+  "topics": [
+    {
+      "code": "programming",
+      "title": "Programming"
+    },
+    {
+      "code": "data-structures-and-algorithms",
+      "title": "Data structures and algorithms"
+    },
+    {
+      "code": "computer-systems",
+      "title": "Computer systems"
+    },
+    {
+      "code": "networks",
+      "title": "Networks"
+    },
+    {
+      "code": "databases",
+      "title": "Databases"
+    },
+    {
+      "code": "theory-of-computation",
+      "title": "Theory of computation"
+    },
+    {
+      "code": "project",
+      "title": "Project"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

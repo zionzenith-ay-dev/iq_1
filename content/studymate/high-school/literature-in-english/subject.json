@@ -1,0 +1,44 @@
+{
+  "level": "high-school",
+  "subject": "literature-in-english",
+  "title": "Literature in English",
+  "status": "outline",
+  "summary": "Prose, drama, poetry, literary terms, the current set texts and essay technique for SSS 1–3.",
+  "outcomes": [
+    "Analyse prose, drama and poetry",
+    "Use literary terms accurately",
+    "Write well-structured essays on the set texts"
+  ],
+  "exams": [
+    "WAEC (WASSCE)",
+    "NECO",
+    "JAMB (UTME)"
+  ],
+  "topics": [
+    {
+      "code": "prose",
+      "title": "Prose"
+    },
+    {
+      "code": "drama",
+      "title": "Drama"
+    },
+    {
+      "code": "poetry-african-and-non-african",
+      "title": "Poetry (African and non-African)"
+    },
+    {
+      "code": "literary-terms",
+      "title": "Literary terms"
+    },
+    {
+      "code": "set-texts-current-syllabus",
+      "title": "Set texts (current syllabus)"
+    },
+    {
+      "code": "essay-technique",
+      "title": "Essay technique"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

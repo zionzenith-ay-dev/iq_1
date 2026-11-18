@@ -1,0 +1,42 @@
+{
+  "level": "middle-school",
+  "subject": "social-studies",
+  "title": "Social Studies",
+  "status": "outline",
+  "summary": "Social environment, culture, citizenship and government, social issues, economic activities and national unity for JSS 1–3.",
+  "outcomes": [
+    "Describe culture, socialisation and the social environment",
+    "Explain citizenship, government and national unity",
+    "Discuss social issues and economic activities in Nigeria"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "topics": [
+    {
+      "code": "social-environment",
+      "title": "Social environment"
+    },
+    {
+      "code": "culture-and-socialisation",
+      "title": "Culture and socialisation"
+    },
+    {
+      "code": "citizenship-and-government",
+      "title": "Citizenship and government"
+    },
+    {
+      "code": "social-issues",
+      "title": "Social issues"
+    },
+    {
+      "code": "economic-activities",
+      "title": "Economic activities"
+    },
+    {
+      "code": "national-unity",
+      "title": "National unity"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

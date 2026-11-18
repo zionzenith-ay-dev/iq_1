@@ -1,0 +1,48 @@
+{
+  "level": "a-level",
+  "subject": "physics",
+  "title": "Physics",
+  "status": "outline",
+  "summary": "Mechanics, materials, waves, electricity, fields and nuclear and particle physics, with practical skills (AS and A2).",
+  "outcomes": [
+    "Solve mechanics, materials and wave problems",
+    "Explain electric, gravitational and magnetic fields",
+    "Describe nuclear and particle physics and analyse practicals"
+  ],
+  "exams": [
+    "A-Level (Cambridge, Pearson Edexcel)",
+    "JUPEB",
+    "IJMB"
+  ],
+  "topics": [
+    {
+      "code": "mechanics",
+      "title": "Mechanics"
+    },
+    {
+      "code": "materials",
+      "title": "Materials"
+    },
+    {
+      "code": "waves",
+      "title": "Waves"
+    },
+    {
+      "code": "electricity",
+      "title": "Electricity"
+    },
+    {
+      "code": "fields",
+      "title": "Fields"
+    },
+    {
+      "code": "nuclear-and-particle-physics",
+      "title": "Nuclear and particle physics"
+    },
+    {
+      "code": "practical-skills",
+      "title": "Practical skills"
+    }
+  ],
+  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+}

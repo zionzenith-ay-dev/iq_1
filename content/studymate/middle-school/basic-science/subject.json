@@ -1,0 +1,729 @@
+{
+  "level": "middle-school",
+  "subject": "basic-science",
+  "title": "Basic Science",
+  "status": "full",
+  "summary": "The JSS 1–3 Basic Science course: living things and cells, the human body, health and nutrition, matter, energy and forces, Earth and space, and the environment — explained with Nigerian examples and BECE-style practice.",
+  "outcomes": [
+    "Describe living things, cells and the main human body systems",
+    "Plan a balanced diet and explain how common diseases spread and are prevented",
+    "Explain states of matter, separation of mixtures, energy changes and forces",
+    "Describe the solar system, Nigerian seasons, food chains and how to protect the environment"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "topics": [
+    {
+      "code": "living-things-and-cells",
+      "title": "Living things and cells",
+      "summary": "Characteristics of living things, classification, and plant and animal cells.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Living things share seven life processes and are built from cells — the smallest units of life.",
+        "sections": [
+          {
+            "heading": "Characteristics of living things",
+            "body": [
+              "Remember MRS GREN: Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition.",
+              "Scientists classify living things into groups (kingdoms) such as plants, animals, fungi and bacteria by what they share."
+            ]
+          },
+          {
+            "heading": "Cells",
+            "body": [
+              "Animal cells have a nucleus (control centre), cytoplasm (where reactions happen) and a cell membrane (controls what enters and leaves).",
+              "Plant cells also have a cell wall (support), chloroplasts (photosynthesis) and a large vacuole (stores cell sap).",
+              "Cells group into tissues, tissues into organs, and organs into systems."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a leaf cell have chloroplasts but a cheek cell does not?",
+          "steps": [
+            "Chloroplasts trap sunlight for photosynthesis.",
+            "Leaf cells make food; animal cells get food by eating."
+          ],
+          "answer": "Plants make their own food by photosynthesis; animals do not."
+        },
+        "key_points": [
+          "MRS GREN lists the life processes.",
+          "Only plant cells have a cell wall and chloroplasts.",
+          "Cell → tissue → organ → system."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is NOT a characteristic of living things?",
+          "options": [
+            "Growth",
+            "Respiration",
+            "Rusting",
+            "Excretion"
+          ],
+          "answer": 2,
+          "hint": "Think MRS GREN.",
+          "explain": "Rusting is a chemical change in iron, not a life process."
+        },
+        {
+          "q": "Which part controls the activities of a cell?",
+          "options": [
+            "Cell wall",
+            "Nucleus",
+            "Vacuole",
+            "Cytoplasm"
+          ],
+          "answer": 1,
+          "hint": "It is the control centre.",
+          "explain": "The nucleus contains the instructions that control the cell."
+        },
+        {
+          "q": "Which structure is found in plant cells but not animal cells?",
+          "options": [
+            "Nucleus",
+            "Cell membrane",
+            "Cell wall",
+            "Cytoplasm"
+          ],
+          "answer": 2,
+          "hint": "It gives the plant support.",
+          "explain": "Only plant cells have a rigid cell wall."
+        },
+        {
+          "q": "Removing waste from the body is called:",
+          "options": [
+            "Nutrition",
+            "Excretion",
+            "Sensitivity",
+            "Movement"
+          ],
+          "answer": 1,
+          "hint": "The E in MRS GREN.",
+          "explain": "Excretion is getting rid of waste made by the body."
+        },
+        {
+          "q": "What is the correct order of organisation?",
+          "options": [
+            "Organ → cell → tissue",
+            "Cell → tissue → organ → system",
+            "Tissue → cell → system",
+            "System → cell → organ"
+          ],
+          "answer": 1,
+          "hint": "Start from the smallest.",
+          "explain": "Cells form tissues, tissues form organs, organs form systems."
+        }
+      ]
+    },
+    {
+      "code": "human-body-systems",
+      "title": "Human body systems",
+      "summary": "Digestive, respiratory, circulatory, skeletal and nervous systems and how they work together.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Your body is made of systems — groups of organs that work together to keep you alive.",
+        "sections": [
+          {
+            "heading": "Digestion and breathing",
+            "body": [
+              "Digestive system: mouth → oesophagus → stomach → small intestine (absorbs food) → large intestine (absorbs water).",
+              "Respiratory system: air enters through the nose, down the trachea into the lungs; oxygen passes into the blood and carbon dioxide leaves."
+            ]
+          },
+          {
+            "heading": "Blood, bones and nerves",
+            "body": [
+              "Circulatory system: the heart pumps blood through arteries (away from the heart) and veins (back to the heart).",
+              "Skeletal system: 206 bones support, protect (the skull protects the brain) and, with muscles, move the body.",
+              "Nervous system: the brain, spinal cord and nerves carry messages to control the body."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Trace a piece of bread from the mouth to where its nutrients enter the blood.",
+          "steps": [
+            "Mouth: chewed and mixed with saliva.",
+            "Oesophagus: pushed down to the stomach.",
+            "Stomach: mixed with acid and enzymes.",
+            "Small intestine: digested food is absorbed into the blood."
+          ],
+          "answer": "Mouth → oesophagus → stomach → small intestine"
+        },
+        "key_points": [
+          "The small intestine absorbs digested food.",
+          "Arteries carry blood away from the heart.",
+          "The skull protects the brain."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which organ pumps blood around the body?",
+          "options": [
+            "Lungs",
+            "Liver",
+            "Heart",
+            "Kidney"
+          ],
+          "answer": 2,
+          "hint": "It beats about 70 times a minute.",
+          "explain": "The heart is the pump of the circulatory system."
+        },
+        {
+          "q": "Where does gas exchange take place?",
+          "options": [
+            "Stomach",
+            "Lungs",
+            "Heart",
+            "Brain"
+          ],
+          "answer": 1,
+          "hint": "Oxygen in, carbon dioxide out.",
+          "explain": "Gas exchange happens in the tiny air sacs of the lungs."
+        },
+        {
+          "q": "Where is most digested food absorbed?",
+          "options": [
+            "Mouth",
+            "Stomach",
+            "Small intestine",
+            "Large intestine"
+          ],
+          "answer": 2,
+          "hint": "It is long and lined with villi.",
+          "explain": "The small intestine absorbs digested food into the blood."
+        },
+        {
+          "q": "Which bone protects the brain?",
+          "options": [
+            "Ribs",
+            "Skull",
+            "Femur",
+            "Spine"
+          ],
+          "answer": 1,
+          "hint": "It is in your head.",
+          "explain": "The skull surrounds and protects the brain."
+        },
+        {
+          "q": "Veins carry blood:",
+          "options": [
+            "Away from the heart",
+            "Back to the heart",
+            "Only to the lungs",
+            "Only to the brain"
+          ],
+          "answer": 1,
+          "hint": "Arteries carry it away.",
+          "explain": "Veins return blood to the heart."
+        }
+      ]
+    },
+    {
+      "code": "health-and-nutrition",
+      "title": "Health and nutrition",
+      "summary": "Classes of food, balanced diets, deficiency diseases, hygiene and common diseases.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Good health depends on what we eat, how clean we keep ourselves and our surroundings, and how we prevent disease.",
+        "sections": [
+          {
+            "heading": "Classes of food",
+            "body": [
+              "Carbohydrates (rice, yam, bread) give energy. Proteins (beans, fish, eggs) build the body. Fats and oils give stored energy.",
+              "Vitamins and minerals (fruit, vegetables) protect the body; water and fibre keep it working well.",
+              "A balanced diet has all the classes in the right amounts. Lack of a nutrient causes deficiency diseases: kwashiorkor (protein), scurvy (vitamin C), rickets (vitamin D)."
+            ]
+          },
+          {
+            "heading": "Hygiene and disease",
+            "body": [
+              "Wash hands with soap, drink clean water and keep surroundings clean to stop germs spreading.",
+              "Malaria is spread by female Anopheles mosquitoes: sleep under treated nets and clear stagnant water. Cholera spreads through dirty water and food."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a meal of rice and stew with chicken and a glass of water balanced? What could be added?",
+          "steps": [
+            "Rice: carbohydrate. Chicken: protein. Stew oil: fat. Water: yes.",
+            "Missing: vitamins and minerals from vegetables or fruit."
+          ],
+          "answer": "Nearly — add vegetables or fruit for vitamins and minerals."
+        },
+        "key_points": [
+          "Carbohydrates give energy; proteins build.",
+          "Deficiency diseases come from a missing nutrient.",
+          "Nets and clean water prevent malaria and cholera."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which food is rich in protein?",
+          "options": [
+            "Garri",
+            "Beans",
+            "Sugar",
+            "Palm oil"
+          ],
+          "answer": 1,
+          "hint": "Proteins are body-building foods.",
+          "explain": "Beans are a good source of protein."
+        },
+        {
+          "q": "Kwashiorkor is caused by a lack of:",
+          "options": [
+            "Vitamin C",
+            "Protein",
+            "Carbohydrate",
+            "Water"
+          ],
+          "answer": 1,
+          "hint": "Children with it have swollen bellies.",
+          "explain": "Kwashiorkor is a protein-deficiency disease."
+        },
+        {
+          "q": "Malaria is spread by:",
+          "options": [
+            "Houseflies",
+            "Female Anopheles mosquitoes",
+            "Dirty water",
+            "Rats"
+          ],
+          "answer": 1,
+          "hint": "An insect that bites at night.",
+          "explain": "The female Anopheles mosquito carries the malaria parasite."
+        },
+        {
+          "q": "Which food mainly gives energy?",
+          "options": [
+            "Yam",
+            "Fish",
+            "Oranges",
+            "Eggs"
+          ],
+          "answer": 0,
+          "hint": "Energy foods are carbohydrates.",
+          "explain": "Yam is a carbohydrate."
+        },
+        {
+          "q": "The best way to prevent cholera is to:",
+          "options": [
+            "Sleep under a net",
+            "Drink clean, safe water",
+            "Eat more sugar",
+            "Exercise daily"
+          ],
+          "answer": 1,
+          "hint": "It spreads through dirty water.",
+          "explain": "Clean water and good sanitation prevent cholera."
+        }
+      ]
+    },
+    {
+      "code": "matter-and-its-properties",
+      "title": "Matter and its properties",
+      "summary": "States of matter, changes of state, mixtures and separating them, and physical and chemical changes.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Matter is anything that has mass and takes up space. It exists as a solid, a liquid or a gas, and it can change.",
+        "sections": [
+          {
+            "heading": "States and changes of state",
+            "body": [
+              "Solids have a fixed shape; liquids flow and take the shape of their container; gases spread out to fill any space.",
+              "Melting: solid → liquid. Evaporation: liquid → gas. Condensation: gas → liquid. Freezing: liquid → solid. Water boils at 100 °C."
+            ]
+          },
+          {
+            "heading": "Mixtures and changes",
+            "body": [
+              "Mixtures can be separated: filtration (sand from water), evaporation (salt from salt water), decantation, magnetism (iron filings).",
+              "A physical change can be reversed and makes no new substance (melting ice). A chemical change makes a new substance (burning wood, rusting)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How would you get salt back from salty water?",
+          "steps": [
+            "Heat the salty water in a dish.",
+            "The water evaporates and the salt stays behind."
+          ],
+          "answer": "Evaporation"
+        },
+        "key_points": [
+          "Three states: solid, liquid, gas.",
+          "Condensation turns gas into liquid.",
+          "Chemical changes make new substances."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which state of matter has a fixed shape?",
+          "options": [
+            "Solid",
+            "Liquid",
+            "Gas",
+            "None"
+          ],
+          "answer": 0,
+          "hint": "Think of a stone.",
+          "explain": "Solids keep their shape."
+        },
+        {
+          "q": "Water droplets forming on a cold bottle is:",
+          "options": [
+            "Melting",
+            "Evaporation",
+            "Condensation",
+            "Freezing"
+          ],
+          "answer": 2,
+          "hint": "Gas turning to liquid.",
+          "explain": "Water vapour in the air condenses on the cold surface."
+        },
+        {
+          "q": "How can sand be separated from water?",
+          "options": [
+            "Magnetism",
+            "Filtration",
+            "Freezing",
+            "Burning"
+          ],
+          "answer": 1,
+          "hint": "Use filter paper.",
+          "explain": "Filtration lets water pass and traps the sand."
+        },
+        {
+          "q": "Which is a chemical change?",
+          "options": [
+            "Ice melting",
+            "Cutting paper",
+            "Burning firewood",
+            "Dissolving sugar"
+          ],
+          "answer": 2,
+          "hint": "Is a new substance made?",
+          "explain": "Burning makes ash and gases: new substances."
+        },
+        {
+          "q": "At what temperature does pure water boil at sea level?",
+          "options": [
+            "0 °C",
+            "37 °C",
+            "100 °C",
+            "212 °C"
+          ],
+          "answer": 2,
+          "hint": "Celsius scale.",
+          "explain": "Pure water boils at 100 °C at sea level."
+        }
+      ]
+    },
+    {
+      "code": "energy-and-forces",
+      "title": "Energy and forces",
+      "summary": "Forms of energy, energy conversion, forces, friction, simple machines and electricity.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Energy makes things happen; forces push or pull. Together they explain how everything moves and works.",
+        "sections": [
+          {
+            "heading": "Energy",
+            "body": [
+              "Forms include heat, light, sound, electrical, chemical (food, fuel), kinetic (movement) and potential (stored) energy.",
+              "Energy cannot be created or destroyed, only changed: a torch changes chemical energy (battery) to electrical, then to light and heat."
+            ]
+          },
+          {
+            "heading": "Forces and machines",
+            "body": [
+              "A force is a push or pull measured in newtons (N). Gravity pulls things down; friction slows moving things.",
+              "Simple machines make work easier: levers (see-saw), pulleys (raising a flag), inclined planes (ramps), wheel and axle.",
+              "A simple circuit needs a source (cell), wires, a switch and a load (bulb). A gap in the circuit stops the current."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What energy changes happen when you use a generator to power a bulb?",
+          "steps": [
+            "Fuel: chemical energy.",
+            "Engine: kinetic energy.",
+            "Generator: electrical energy.",
+            "Bulb: light and heat."
+          ],
+          "answer": "Chemical → kinetic → electrical → light and heat"
+        },
+        "key_points": [
+          "Energy changes form but is never lost.",
+          "Forces are measured in newtons.",
+          "A circuit must be complete for current to flow."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What form of energy is stored in food?",
+          "options": [
+            "Kinetic",
+            "Chemical",
+            "Sound",
+            "Light"
+          ],
+          "answer": 1,
+          "hint": "It is released when the body uses food.",
+          "explain": "Food stores chemical energy."
+        },
+        {
+          "q": "Which force slows a ball rolling on grass?",
+          "options": [
+            "Gravity",
+            "Friction",
+            "Magnetism",
+            "Upthrust"
+          ],
+          "answer": 1,
+          "hint": "It acts between surfaces.",
+          "explain": "Friction between the ball and grass slows it down."
+        },
+        {
+          "q": "A see-saw is an example of a:",
+          "options": [
+            "Pulley",
+            "Lever",
+            "Inclined plane",
+            "Screw"
+          ],
+          "answer": 1,
+          "hint": "It turns on a pivot.",
+          "explain": "A see-saw is a lever with the pivot in the middle."
+        },
+        {
+          "q": "The unit of force is the:",
+          "options": [
+            "Joule",
+            "Watt",
+            "Newton",
+            "Metre"
+          ],
+          "answer": 2,
+          "hint": "Named after Isaac Newton.",
+          "explain": "Force is measured in newtons (N)."
+        },
+        {
+          "q": "Why does a bulb go off when the switch is opened?",
+          "options": [
+            "The bulb is broken",
+            "The circuit is broken",
+            "The cell is full",
+            "The wire is too long"
+          ],
+          "answer": 1,
+          "hint": "Current needs a complete path.",
+          "explain": "Opening the switch makes a gap, so no current flows."
+        }
+      ]
+    },
+    {
+      "code": "earth-and-space",
+      "title": "Earth and space",
+      "summary": "The solar system, day and night, seasons in Nigeria, the moon and rocks and soil.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The Earth is one of eight planets orbiting the Sun. Its movements give us day and night and the seasons.",
+        "sections": [
+          {
+            "heading": "The solar system",
+            "body": [
+              "The planets in order from the Sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+              "The Earth spins on its axis once every 24 hours (day and night) and orbits the Sun once every 365¼ days (a year).",
+              "The Moon orbits the Earth about every 29.5 days; we see its phases because of how sunlight falls on it."
+            ]
+          },
+          {
+            "heading": "Weather, rocks and soil",
+            "body": [
+              "Nigeria has two main seasons: the rainy season (about April–October) and the dry season, with the dusty Harmattan wind from the Sahara around December–February.",
+              "Soil forms from weathered rock mixed with humus. Sandy soil drains fast, clay soil holds water, and loamy soil is best for farming."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is it day in Lagos while it is night in parts of America?",
+          "steps": [
+            "The Earth spins on its axis.",
+            "Only the half facing the Sun is lit.",
+            "Lagos faces the Sun when America faces away."
+          ],
+          "answer": "Because the Earth rotates, only the side facing the Sun has day."
+        },
+        "key_points": [
+          "Rotation gives day and night.",
+          "One orbit of the Sun takes a year.",
+          "Loamy soil is best for crops."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which planet is closest to the Sun?",
+          "options": [
+            "Venus",
+            "Mercury",
+            "Earth",
+            "Mars"
+          ],
+          "answer": 1,
+          "hint": "It is the smallest planet too.",
+          "explain": "Mercury is the closest planet to the Sun."
+        },
+        {
+          "q": "Day and night are caused by:",
+          "options": [
+            "The Earth orbiting the Sun",
+            "The Earth rotating on its axis",
+            "The Moon blocking the Sun",
+            "Clouds"
+          ],
+          "answer": 1,
+          "hint": "It happens every 24 hours.",
+          "explain": "The Earth’s rotation turns each place towards and away from the Sun."
+        },
+        {
+          "q": "The dry, dusty wind in Nigeria around December is the:",
+          "options": [
+            "Monsoon",
+            "Harmattan",
+            "Breeze",
+            "Typhoon"
+          ],
+          "answer": 1,
+          "hint": "It blows from the Sahara.",
+          "explain": "The Harmattan is a dry north-easterly wind from the Sahara."
+        },
+        {
+          "q": "Which soil is best for farming?",
+          "options": [
+            "Sandy",
+            "Clay",
+            "Loamy",
+            "Rocky"
+          ],
+          "answer": 2,
+          "hint": "It is a mixture of the others with humus.",
+          "explain": "Loamy soil holds enough water and air and is rich in humus."
+        },
+        {
+          "q": "How long does the Earth take to orbit the Sun?",
+          "options": [
+            "24 hours",
+            "29.5 days",
+            "About 365 days",
+            "12 hours"
+          ],
+          "answer": 2,
+          "hint": "That is one year.",
+          "explain": "One orbit takes about 365¼ days."
+        }
+      ]
+    },
+    {
+      "code": "environment-and-conservation",
+      "title": "Environment and conservation",
+      "summary": "Ecosystems, food chains, pollution, erosion and caring for the environment.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "All living things depend on each other and on their environment. Looking after the environment protects life, including ours.",
+        "sections": [
+          {
+            "heading": "Ecosystems and food chains",
+            "body": [
+              "A food chain shows who eats whom: grass → grasshopper → lizard → hawk. Producers (plants) make food; consumers eat.",
+              "Decomposers (fungi, bacteria) break down dead matter and return nutrients to the soil."
+            ]
+          },
+          {
+            "heading": "Pollution and conservation",
+            "body": [
+              "Pollution harms air (smoke, generator fumes), water (oil spills, refuse) and land (plastic, waste).",
+              "Erosion washes away topsoil; planting trees and grass and building drains reduce it.",
+              "Conservation: reduce, reuse and recycle; plant trees; protect forests and wildlife in parks like Yankari and Old Oyo."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In the chain grass → goat → lion, what happens if all the grass dies?",
+          "steps": [
+            "Goats lose their food and die or move away.",
+            "Lions then lose their food too."
+          ],
+          "answer": "Both goats and lions will decrease."
+        },
+        "key_points": [
+          "Every food chain starts with a producer.",
+          "Decomposers recycle nutrients.",
+          "Reduce, reuse, recycle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In a food chain, plants are called:",
+          "options": [
+            "Consumers",
+            "Producers",
+            "Decomposers",
+            "Predators"
+          ],
+          "answer": 1,
+          "hint": "They make their own food.",
+          "explain": "Plants produce food by photosynthesis, so they are producers."
+        },
+        {
+          "q": "Which organism is a decomposer?",
+          "options": [
+            "Grasshopper",
+            "Mushroom",
+            "Hawk",
+            "Maize"
+          ],
+          "answer": 1,
+          "hint": "It breaks down dead things.",
+          "explain": "Fungi like mushrooms are decomposers."
+        },
+        {
+          "q": "Which helps to reduce soil erosion?",
+          "options": [
+            "Cutting down trees",
+            "Planting trees and grass",
+            "Bush burning",
+            "Overgrazing"
+          ],
+          "answer": 1,
+          "hint": "Roots hold soil together.",
+          "explain": "Plant roots bind the soil and reduce erosion."
+        },
+        {
+          "q": "Oil spills in the Niger Delta are an example of:",
+          "options": [
+            "Air pollution",
+            "Water pollution",
+            "Noise pollution",
+            "Soil formation"
+          ],
+          "answer": 1,
+          "hint": "Oil spreads over rivers and creeks.",
+          "explain": "Oil spills pollute water and harm fish and farmland."
+        },
+        {
+          "q": "Which is an example of reusing?",
+          "options": [
+            "Burning plastic",
+            "Using a jam jar to store beads",
+            "Throwing bottles in the gutter",
+            "Buying more bags"
+          ],
+          "answer": 1,
+          "hint": "Use something again.",
+          "explain": "Using the jar again for another job is reusing."
+        }
+      ]
+    }
+  ]
+}
