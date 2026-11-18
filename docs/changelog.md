@@ -6,6 +6,10 @@
 ## Unreleased
 
 ### Added
+- **Sign-up and sign-in:** email + password with email verification; Google, Facebook and LinkedIn sign-in; students 13–17 approved by a parent by email; password reset; lockout and rate limits; two-step verification (authenticator app) for staff; local "Dev sign-in" for testing. Migrations 171–177.
+- **Dashboards for every role** (learner, parent, teacher, tutor, school or club, judge, sponsor, author, game manager, exam manager, admin, safeguarding, support, finance) with a premium sidebar, top bar, role switcher and 164 inner pages that show what each page will do; all from `config/dashboards.json`.
+- **Demo accounts** for every role (`seed-demo`), `scripts/auth-smoke.php`, `scripts/create-user.php`, Composer scripts (**Option C** local setup), Mailpit in the Docker stack by default.
+- `docs/efficiency-and-qa.md`: duplicates and overlaps to merge or rework, and the QA checks to run before every push.
 - **Public website** built: home, every module page, the Resource Hub catalogue, StudyMate levels, TechKids course library (23 courses), exam pages, pricing from the price book, audience pages, help centre, legal drafts, search, status, contact and school-demo forms.
 - **Database foundation:** 62 MariaDB tables, migrate and seed scripts, reference data (price book, levels and subjects, courses, exams, Resource Hub categories).
 - **Local development:** Docker stack, Makefile, dev router for PHP's built-in server, smoke test.
@@ -15,8 +19,9 @@
 - Landing page: bulk plans row (Family, Family Plus, Teacher Pro, School).
 
 ### Changed
+- Admin tools split into team dashboards: `/author` (was `/creator`, `/admin/content/*`), `/game-manager`, `/exam-manager`, `/safeguarding`, `/support`, `/finance`; `/parent/library` merged into `/library`.
 - Product renamed from IQBoom to **IQSkool**.
 - Landing page prices: Elite ₦6,500, Genius ₦9,000; FAQ ages 5–18; EdNet card.
 
 ### Known issues
-- Signed-in pages return "not built yet" (HTTP 501) until each step in `docs/a0_dev.md` is built; public pages are live.
+- Dashboard pages show their purpose and planned features until each step in `docs/a0_dev.md` builds the tools; checkout, API endpoints and handlers for later steps still return 501.

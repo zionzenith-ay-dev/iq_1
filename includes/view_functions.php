@@ -72,7 +72,28 @@ function form_fail(string $form, array $errors, array $old, string $redirect): n
 {
     session_boot();
     unset($old['_csrf'], $old['website']);
+    foreach (array_keys($old) as $k) {
+        if (preg_match('/password|code|token|secret/i', (string) $k)) {
+            unset($old[$k]);   // never keep secrets in the session for re-display
+        }
+    }
     $_SESSION['forms'][$form] = ['errors' => $errors, 'old' => $old];
     flash('error', t('common.validation.form_errors'));
     redirect($redirect);
+}
+
+/** Inline reference to a line icon in public/assets/img/icons.svg (decorative: hidden from screen readers). */
+function icon(string $name, string $class = ''): string
+{
+    $name = preg_replace('/[^a-z0-9-]/', '', $name) ?? '';
+    return '<svg class="icon' . ($class !== '' ? ' ' . e($class) : '') . '" aria-hidden="true" focusable="false"><use href="'
+        . e(asset('img/icons.svg')) . '#i-' . $name . '"></use></svg>';
+}
+
+/** Sign-in style page: public header/footer around a centred card with a side panel. */
+function auth_page(array $page, callable $body): void
+{
+    public_page($page + ['noindex' => true], function () use ($page, $body): void {
+        view('auth-layout', ['body' => $body, 'aside' => $page['aside'] ?? 'default']);
+    });
 }

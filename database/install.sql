@@ -922,3 +922,57 @@ CREATE TABLE IF NOT EXISTS rs_reading_progress (
   CONSTRAINT fk_rp_item FOREIGN KEY (item_id) REFERENCES rs_items(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 171_create_acc_staff_roles
+CREATE TABLE IF NOT EXISTS acc_staff_roles (
+  user_id UUID NOT NULL,
+  role VARCHAR(20) NOT NULL CHECK (role IN ('admin','game_manager','exam_manager','author','safeguarding','support','finance','ml')),
+  granted_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id, role),
+  CONSTRAINT fk_staff_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 172_create_acc_email_tokens
+CREATE TABLE IF NOT EXISTS acc_email_tokens (
+  id UUID PRIMARY KEY,
+  purpose VARCHAR(16) NOT NULL CHECK (purpose IN ('verify_email','reset_password','guardian_consent')),
+  user_id UUID NOT NULL,
+  email VARCHAR(254) NOT NULL,
+  token_hash BINARY(32) NOT NULL,
+  expires_at DATETIME(3) NOT NULL,
+  used_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_email_token (token_hash),
+  KEY ix_email_token_user (user_id, purpose),
+  CONSTRAINT fk_et_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 173_alter_acc_users_status
+ALTER TABLE acc_users
+  MODIFY status VARCHAR(24) NOT NULL DEFAULT 'pending_verification'
+    CHECK (status IN ('pending_verification','pending_consent','active','locked','deleted')),
+  ADD COLUMN birth_year SMALLINT NULL AFTER country,
+  ADD COLUMN birth_month TINYINT NULL AFTER birth_year,
+  ADD COLUMN terms_accepted_at DATETIME(3) NULL AFTER phone_verified_at;
+
+-- 174_alter_acc_oauth_identities_provider
+ALTER TABLE acc_oauth_identities
+  MODIFY provider VARCHAR(20) NOT NULL
+    CHECK (provider IN ('google','facebook','linkedin','apple','microsoft','school_sso','devmock')),
+  ADD COLUMN email VARCHAR(254) NULL AFTER provider_subject,
+  ADD COLUMN last_login_at DATETIME(3) NULL AFTER email;
+
+-- 175_alter_cns_consents_method
+ALTER TABLE cns_consents
+  MODIFY method VARCHAR(24) NOT NULL
+    CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link'));
+
+-- 176_alter_prf_learner_profiles_user
+ALTER TABLE prf_learner_profiles
+  ADD COLUMN user_id UUID NULL AFTER org_id,
+  ADD UNIQUE KEY uq_learner_user (user_id);
+
+-- 177_alter_acc_users_guardian_email
+ALTER TABLE acc_users
+  ADD COLUMN guardian_email VARCHAR(254) NULL AFTER birth_month;
+

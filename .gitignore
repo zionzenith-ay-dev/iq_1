@@ -6,3 +6,4 @@
 /storage/cache/*
 /storage/uploads/*
 !/storage/**/.gitkeep
+/storage/mail/*

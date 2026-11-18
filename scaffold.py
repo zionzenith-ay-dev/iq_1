@@ -217,141 +217,47 @@ for slug, title, classes, ages, _ in STUDYMATE_LEVELS:
 
 # Auth and checkout
 for url, purpose in [
-    ("/register", "Register: guardian, teacher, school, learner 13+"), ("/verify-email", "Email verification"),
+    ("/register", "Register: parent, student 13–18, teacher, tutor, school or club"), ("/verify-email", "Email verification"),
     ("/verify-phone", "Phone OTP (SMS/WhatsApp)"), ("/login", "Sign in (password or email code)"),
     ("/2fa", "Second factor"), ("/forgot-password", "Request password reset"),
     ("/reset-password", "Set new password"), ("/parent-consent", "Verifiable parental consent"),
     ("/children/add", "Guardian adds a child profile"), ("/child-login", "Profile picker + PIN/picture password"),
     ("/class-login", "Class code + picture password"),
+    ("/auth/oauth", "Start Google / Facebook / LinkedIn sign-in (state, nonce, PKCE)"),
+    ("/auth/oauth/callback", "Social sign-in callback: verify state, exchange code, sign in or link"),
+    ("/auth/social-complete", "Finish a new account after social sign-in (role, age, terms)"),
+    ("/dev/oauth", "LOCAL ONLY fake identity provider for testing social sign-in"),
 ]:
     P(url, "public", 0, "0.7", purpose, "docs/API.md §3")
 P("/checkout", "guardian, teacher, school_admin", 0, "0.9", "Checkout from the price book", "docs/ARCHITECTURE.md §9.4")
 P("/checkout/return", "guardian, teacher, school_admin", 0, "0.9", "Payment return and verification")
 
-# Account
-for url, purpose in [("/account/profile", "Profile"), ("/account/security", "Password, 2FA, sessions"),
-                     ("/account/devices", "Trusted devices"), ("/account/notifications", "Notification preferences"),
-                     ("/account/billing", "Plan, invoices, change or cancel"), ("/account/privacy", "Export, delete, consents"),
-                     ("/account/achievements", "Badges and certificates")]:
-    P(url, "all adults", 0, "0.8", purpose)
-P("/account/api-tokens", "adults", 2, "2.6", "App tokens (adults only)")
+# Signed-in dashboards: every role's sidebar and inner pages come from config/dashboards.json (single source of
+# truth shared with includes/dashboard_functions.php). Each page is generated as a working dashboard placeholder.
+DASHBOARDS = json.loads((ROOT / "config/dashboards.json").read_text(encoding="utf-8"))
+_dash_roles: dict[str, list[str]] = {}
+_dash_items: dict[str, dict] = {}
+for _role, _def in list(DASHBOARDS["roles"].items()) + [("all signed-in", DASHBOARDS["account"])]:
+    for _g in _def["groups"]:
+        for _it in _g["items"]:
+            _dash_items.setdefault(_it["path"], _it)
+            _dash_roles.setdefault(_it["path"], []).append(_role)
 
-# Learner
-P("/learn", "learner", 0, "0.8", "Learner home (shell in 0.8, content in 1.4): today's plan, continue, streak")
-for url, purpose in [("/learn/rewards", "XP, coins, badges, leagues"), ("/learn/assignments", "Assignments from teachers"),
-                     ("/notifications", "In-app notifications")]:
-    P(url, "learner", 1, "1.4", purpose)
-for url, purpose in [
-    ("/learn/studymate", "My subjects by level (Elementary, Middle School, High School, A-Level) and progress"),
-    ("/learn/studymate/subject", "Subject page (?code=): topics, mastery, next step"),
-    ("/learn/studymate/diagnostic", "Adaptive placement test"), ("/learn/studymate/roadmap", "Personal roadmap"),
-    ("/learn/studymate/lesson", "Lesson player (?id=), 240p option, read-aloud"),
-    ("/learn/studymate/practice", "Adaptive practice with hint ladder"), ("/learn/studymate/review", "Spaced-repetition review"),
-    ("/learn/studymate/labs", "Interactive labs and simulations"),
-]:
-    P(url, "learner", 1, "1.2", purpose, "docs/ARCHITECTURE.md §8.1")
-P("/learn/studymate/helper", "learner 13+ (guardian-enabled)", 2, "2.3", "Self-hosted AI Socratic tutor", "docs/ARCHITECTURE.md §11")
-for url, purpose in [("/learn/techkids", "My courses by plan tier"), ("/learn/techkids/course", "Course (?slug=): modules, progress"),
-                     ("/learn/techkids/lab", "Lab (?id=): Blockly, Scratch, Pyodide, HTML/JS sandbox"),
-                     ("/learn/techkids/project", "Project Kanban board (?id=)"), ("/learn/techkids/portfolio", "Portfolio")]:
-    P(url, "learner", 1, "1.3", purpose, "docs/ARCHITECTURE.md §8.2")
-for url, purpose in [("/learn/examprep", "My exams and readiness"), ("/learn/examprep/mocks", "Mock blueprints by exam"),
-                     ("/learn/examprep/cbt", "CBT simulator (?id=): server timer, navigator, autosave"),
-                     ("/learn/examprep/report", "Mock report (?id=): sections, gaps, add to roadmap")]:
-    P(url, "learner", 2, "2.1", purpose, "docs/ARCHITECTURE.md §8.3")
-for url, purpose in [("/play", "MindGames hub"), ("/play/chess", "Chess lobby: vs AI, casual, rated"),
-                     ("/play/chess/game", "Chess game (?id=) over WebSocket"), ("/play/chess/puzzles", "Daily and themed puzzles"),
-                     ("/play/qmaths", "Q-Maths Quest arcade and duels"), ("/play/leagues", "Weekly leagues"),
-                     ("/play/tournaments", "Tournaments")]:
-    P(url, "learner", 2, "2.2", purpose, "docs/ARCHITECTURE.md §8.5")
-for url, purpose in [("/play/qcode", "Q-Code Quest worlds and levels"), ("/play/words", "Original word-tile game"),
-                     ("/play/qlang", "Q-Lang: phonics, spelling, Yoruba, Igbo, Hausa, French")]:
-    P(url, "learner", 3, "3.3", purpose, "docs/ARCHITECTURE.md §8.5")
-for url, purpose in [("/learn/olympiad", "Daily challenge, my contests"), ("/learn/olympiad/contest", "Live contest (?id=), secure mode")]:
-    P(url, "learner", 3, "3.1", purpose, "docs/ARCHITECTURE.md §8.4")
 
-# Parent
-P("/parent", "guardian", 0, "0.8", "Parent home (shell in 0.8, content in 1.5)")
-for url, purpose in [("/parent/children", "Children list and add child"), ("/parent/child", "Child progress per module (?id=)"),
-                     ("/parent/reports", "Weekly reports"), ("/parent/consent", "Consents per child"),
-                     ("/parent/wellbeing", "Screen time, bedtime, chat settings"), ("/parent/approvals", "Portfolio, friends, events"),
-                     ("/parent/devices", "Trusted devices"), ("/parent/billing", "Family / Family Plus plan management")]:
-    P(url, "guardian", 1, "1.5", purpose)
-P("/parent/ai", "guardian", 2, "2.3", "Enable/disable AI tutor, usage")
-P("/parent/tutors", "guardian", 4, "4.x", "Find and book Ed-Connect tutors")
+def _step_phase(step: str) -> int:
+    return 1 if step == "L.1" else (4 if step.startswith("4") else int(step.split(".")[0]))
 
-# Teacher / EdNet
-P("/teach", "teacher", 0, "0.8", "Teacher / EdNet home (shell in 0.8)")
-for url, purpose in [("/teach/classes", "My classes"), ("/teach/class", "Class (?id=): roster, join code, progress"),
-                     ("/teach/assignments", "Cross-module assignments")]:
-    P(url, "teacher", 1, "1.7", purpose)
-P("/teach/mocks", "teacher", 2, "2.1", "Schedule class mocks")
-for url, purpose in [("/teach/resources", "Resource library"), ("/teach/resource", "Resource detail, download, assign (?id=)"),
-                     ("/teach/collections", "Collections"), ("/teach/planner", "Planner and timetable"),
-                     ("/teach/lesson-plans", "Lesson plans + AI draft"), ("/teach/ai/worksheet", "AI worksheet/quiz draft"),
-                     ("/teach/report-comments", "Report-card comment drafts"), ("/teach/gradebook", "Gradebook"),
-                     ("/teach/cpd", "CPD course catalogue"), ("/teach/cpd/course", "CPD course (?slug=)"),
-                     ("/teach/certificates", "My credentials"), ("/teach/growth", "Growth dashboard")]:
-    P(url, "teacher", 2, "2.4", purpose, "docs/ARCHITECTURE.md §8.6")
-for url, purpose in [("/teach/appraisal", "My appraisal: self-review, evidence, sign-off"), ("/teach/connect", "Communities"),
-                     ("/teach/mentoring", "Mentoring"), ("/teach/events", "Webinars and events"), ("/teach/jobs", "Job board"),
-                     ("/teach/profile", "Verified educator profile")]:
-    P(url, "teacher", 3, "3.4", purpose, "docs/ARCHITECTURE.md §8.6")
 
-# School
-P("/school", "school_admin", 0, "0.8", "School home (shell in 0.8)")
-for url, purpose in [("/school/classes", "Classes"), ("/school/teachers", "Teachers"), ("/school/roster-import", "CSV roster import")]:
-    P(url, "school_admin", 1, "1.7", purpose)
-for url, purpose in [("/school/seats", "Seats at ₦3,500 per learner per year"), ("/school/billing", "Invoices, PO, per-term billing"),
-                     ("/school/reports", "Reports by class and subject"), ("/school/data", "Exports and data-processing agreement")]:
-    P(url, "school_admin", 2, "2.5", purpose)
-P("/school/olympiad", "school_admin", 3, "3.1", "Olympiad teams and entries")
-for url, purpose in [("/school/appraisal/frameworks", "Appraisal frameworks"), ("/school/appraisal/cycles", "Appraisal cycles"),
-                     ("/school/appraisal/observe", "Lesson observation form (offline-capable)"), ("/school/staff-cpd", "Staff CPD")]:
-    P(url, "school_admin, appraiser", 3, "3.4", purpose)
+DASHBOARD_URLS = set(_dash_items)
+for _path, _it in _dash_items.items():
+    P(_path, ", ".join(sorted(set(_dash_roles[_path]))), _step_phase(_it["step"]), _it["step"], _it["summary"],
+      "config/dashboards.json · docs/roles.md")
 
-# Other roles
-for url, purpose in [("/judge", "Judge home"), ("/judge/papers", "Assigned papers"), ("/judge/marking", "Marking"),
-                     ("/judge/appeals", "Appeals")]:
-    P(url, "judge", 3, "3.1", purpose)
-P("/sponsor", "sponsor", 3, "3.1", "Funded seats and prizes, impact")
-for url, purpose in [("/tutor", "Tutor home"), ("/tutor/listing", "Marketplace listing"), ("/tutor/schedule", "Schedule"),
-                     ("/tutor/sessions", "Sessions"), ("/tutor/payouts", "Payouts")]:
-    P(url, "tutor", 4, "4.x", purpose)
-P("/creator", "creator", 4, "4.x", "Creator drafts, review status, sales")
+# Other signed-in and public pages that are not dashboard sidebar items
 P("/verify-certificate", "public", 2, "2.4", "Public certificate and credential verification")
-for url, roles, purpose in [("/library", "learner, guardian, teacher", "My library: eBooks, workbooks, software and tools I can use"),
-                            ("/library/read", "learner, guardian, teacher", "eBook reader (?id=): read-aloud, offline, progress"),
-                            ("/library/tool", "learner, guardian, teacher", "Launch a software or ed-tool item (?id=) with its licence"),
-                            ("/parent/library", "guardian", "Approve and buy Resource Hub items for each child")]:
-    P(url, roles, 2, "2.7", purpose, "docs/resource-hub.md")
-P("/admin/resource-hub", "staff (content)", 2, "2.7", "Resource Hub catalogue, safety review, licences", "docs/resource-hub.md")
-P("/admin/affiliates", "staff (finance)", 2, "2.7", "Affiliate partners, clicks, conversions, commission reconciliation", "docs/resource-hub.md")
 P("/olympiad/event", "public", 3, "3.1", "Public Olympiad event (?slug=)")
 P("/leaderboard", "public", 3, "3.1", "Public leaderboards (display names only)")
 P("/developers", "public", 3, "3.5", "Developer portal")
-
-# Admin
-for url, purpose in [("/admin", "Admin overview"), ("/admin/users", "Users and roles"), ("/admin/orgs", "Organisations and school verification"),
-                     ("/admin/catalog", "Products and price book"), ("/admin/orders", "Orders"), ("/admin/refunds", "Refunds"),
-                     ("/admin/features", "Feature switches and early access"), ("/admin/audit", "Audit log"),
-                     ("/admin/safeguarding", "Safeguarding queue"), ("/admin/support", "Support desk"),
-                     ("/admin/preview", "Preview any role"), ("/admin/ui", "Design-system gallery")]:
-    P(url, "staff", 0, "0.10" if url != "/admin/ui" else "0.5", purpose)
-for url, purpose in [("/admin/content/skills", "Skill graph"), ("/admin/content/lessons", "Lessons"),
-                     ("/admin/content/items", "Items (questions)"), ("/admin/content/labs", "Labs"),
-                     ("/admin/content/courses", "TechKids courses"), ("/admin/content/levels", "StudyMate levels and subjects")]:
-    P(url, "staff (content)", 1, "1.1", purpose)
-for url, purpose in [("/admin/broadcasts", "Broadcasts"), ("/admin/data-requests", "Export and deletion requests"),
-                     ("/admin/demo-pipeline", "End-to-end demo pipeline")]:
-    P(url, "staff", 1, "L.1", purpose)
-P("/admin/exams", "staff", 2, "2.1", "Exam blueprints")
-P("/admin/games", "staff (game master)", 2, "2.2", "Puzzles and tournaments")
-P("/admin/ai", "staff (ML)", 2, "2.3", "Model deployments, prompts, evals, safety review")
-P("/admin/ednet", "staff", 2, "2.4", "CPD courses, credentials, resource review")
-P("/admin/olympiad", "staff (game master)", 3, "3.1", "Seasons, contests, integrity review")
-P("/admin/quests", "staff", 3, "3.3", "Quest level editor")
-P("/admin/moderation", "staff (T&S)", 3, "3.4", "Ed-Connect moderation")
 
 # Errors and SEO
 for code in ["404", "403", "419", "500", "503"]:
@@ -382,8 +288,8 @@ for url, roles, phase, step, purpose, spec in PAGES:
 HANDLERS = {
     ("0.6", 0): ["contact-submit", "school-demo-request", "newsletter-subscribe"],
     ("0.7", 0): ["register", "verify-email", "verify-phone", "login", "logout", "two-factor", "forgot-password",
-                 "reset-password", "parent-consent", "add-child", "child-login", "class-login", "trust-device"],
-    ("0.8", 0): ["account-profile-save", "account-password-change", "account-2fa-setup", "account-notifications-save",
+                 "reset-password", "parent-consent", "add-child", "child-login", "class-login", "trust-device", "social-complete"],
+    ("0.8", 0): ["switch-role", "account-profile-save", "account-password-change", "account-2fa-setup", "account-notifications-save",
                  "account-export-request", "account-delete-request", "session-revoke"],
     ("0.9", 0): ["checkout-create", "subscription-change", "subscription-cancel", "invoice-download"],
     ("0.10", 0): ["admin-user-update", "admin-org-verify", "admin-price-save", "admin-refund", "admin-feature-toggle",
@@ -479,9 +385,12 @@ INCLUDES = [
     ("audit_functions.php", 0, "0.3", "audit() append-only"),
     ("features_functions.php", 0, "0.3", "Feature switches, dependencies, early access"),
     ("i18n_functions.php", 0, "0.3", "t(), currency (₦), number and date formats"),
-    ("view_functions.php", 0, "0.3", "view(), render(), url(), asset(), public_page()"),
+    ("view_functions.php", 0, "0.3", "view(), render(), url(), asset(), icon(), public_page(), auth_page()"),
     ("api_functions.php", 0, "0.3", "api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json"),
-    ("auth_functions.php", 0, "0.7", "Accounts, Argon2id, sessions, OTP, child PIN, devices, 2FA"),
+    ("auth_functions.php", 0, "0.7", "Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset"),
+    ("oauth_functions.php", 0, "0.7", "Google / Facebook / LinkedIn sign-in (OAuth 2.0 + PKCE, OIDC) and local devmock provider"),
+    ("mail_functions.php", 0, "0.7", "Email without libraries: log driver (.eml files) and SMTP (STARTTLS, AUTH)"),
+    ("dashboard_functions.php", 0, "0.8", "Role dashboards from config/dashboards.json: sidebar, access, placeholder pages"),
     ("authz_functions.php", 0, "0.7", "require_role(), can(): role, relationship, entitlement, consent"),
     ("org_functions.php", 0, "0.7", "Organisations, memberships, join codes, seats"),
     ("profile_functions.php", 0, "0.7", "Learner profile, curriculum profile, age band (5–7, 8–11, 12–14, 15–18)"),
@@ -533,12 +442,17 @@ for f, phase, step, desc in INCLUDES:
 # --------------------------------------------------------------------------------------
 for t in ["header", "footer", "cookie-notice", "dashboard-layout", "dashboard-sidebar", "dashboard-topbar", "auth-layout"]:
     add(f"templates/{t}.php", "template", 0, "0.5", f"Layout: {t}")
-add("templates/menus.php", "template", 0, "0.8", "Per-role menu arrays (learner, parent, teacher, school, tutor, judge, admin)")
+for t, desc in [("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
+                ("social-buttons", "Google / Facebook / LinkedIn sign-in buttons"),
+                ("register-fields", "Registration fields shared by /register and /auth/social-complete")]:
+    add(f"templates/partials/{t}.php", "template", 0, "0.7" if t != "dashboard-placeholder" else "0.8", f"Partial: {desc}")
 for t in ["button", "card", "module-card", "price-card", "progress-ring", "badge", "tabs", "stepper", "table",
           "form-field", "modal", "toast", "empty-state", "alert", "pagination", "breadcrumbs", "band-theme",
           "course-card", "level-card"]:
     add(f"templates/partials/{t}.php", "template", 0, "0.5", f"Partial: {t}")
-for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0), ("otp", "0.7", 0), ("receipt", "0.9", 0),
+for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0), ("otp", "0.7", 0),
+                       ("guardian-consent", "0.7", 0), ("account-exists", "0.7", 0), ("account-approved", "0.7", 0),
+                       ("password-changed", "0.7", 0), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
                        ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
@@ -546,7 +460,7 @@ for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0),
 for c in ["tokens", "base", "components", "bands", "dashboard", "marketing", "print"]:
     add(f"public/assets/css/{c}.css", "css", 0, "0.5", f"Stylesheet: {c}")
 for j, phase, step, desc in [
-    ("app", 0, "0.5", "Small progressive enhancements"), ("api", 0, "0.5", "fetch helper with CSRF header"),
+    ("app", 0, "0.5", "Small progressive enhancements"), ("dashboard", 0, "0.8", "Dashboard sidebar, menus, role switcher"), ("api", 0, "0.5", "fetch helper with CSRF header"),
     ("forms", 0, "0.5", "Form helpers"), ("offline-sync", 1, "1.6", "IndexedDB answer queue + sync"),
     ("lesson-player", 1, "1.2", "Lesson player, read-aloud, 240p"), ("practice", 1, "1.2", "Practice autosave and hints"),
     ("blockly-loader", 1, "1.3", "Load Blockly"), ("pyodide-runner", 1, "1.3", "Run Python in a Web Worker"),
@@ -557,11 +471,12 @@ for j, phase, step, desc in [
     ("observation-offline", 3, "3.4", "Offline observation form"), ("qcode", 3, "3.3", "Q-Code level UI and interpreter"),
     ("words", 3, "3.3", "Word-tile game UI"), ("qlang", 3, "3.3", "Q-Lang UI"), ("contest", 3, "3.1", "Live contest UI")]:
     add(f"public/assets/js/{j}.js", "js", phase, step, desc)
+add("public/assets/img/icons.svg", "text", 0, "0.8", "Line-icon sprite used by icon()")
 for d in ["img", "fonts", "audio"]:
     add(f"public/assets/{d}/.gitkeep", "keep", 0, "0.5", f"{d} assets")
 
 for loc in LOCALES:
-    for ns in ["common", "auth", "learner", "parent", "teach", "school", "admin", "bands", "marketing", "legal", "help"]:
+    for ns in ["common", "auth", "dashboard", "learner", "parent", "teach", "school", "admin", "bands", "marketing", "legal", "help"]:
         add(f"lang/{loc}/{ns}.php", "lang", 0 if loc == "en" else 3, "0.3" if loc == "en" else "3.5",
             f"Translations ({loc}) — {ns}", locale=loc)
 
@@ -570,8 +485,9 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("mail", "Email transport"), ("messaging", "SMS (Termii) and WhatsApp"), ("features", "Default feature switches"),
                 ("ai", "Internal self-hosted AI gateway endpoint only — no third-party AI APIs"),
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
-                ("security", "CSP, session, rate limits")]:
+                ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
+add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 
 # --------------------------------------------------------------------------------------
 # 6. Database: migrations and seeds
@@ -625,6 +541,14 @@ for step, phase, tables in MIGRATIONS:
     for t in tables:
         _n += 1
         add(f"database/migrations/{_n:03d}_create_{t}.sql", "migration", phase, step, f"Create table {t}", table=t)
+for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML"),
+                ("172_create_acc_email_tokens", "Single-use hashed email tokens: verify, reset, guardian consent"),
+                ("173_alter_acc_users_status", "Account status lifecycle + birth month/year + terms accepted"),
+                ("174_alter_acc_oauth_identities_provider", "Social providers: Google, Facebook, LinkedIn (+ devmock)"),
+                ("175_alter_cns_consents_method", "Consent method guardian_email_link"),
+                ("176_alter_prf_learner_profiles_user", "Link a learner profile to a learner's own account"),
+                ("177_alter_acc_users_guardian_email", "Pending guardian email for students 13–17")]:
+    add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
         add(f"database/migrations_ai/{i:03d}_create_{t}.sql", "migration", phase, step,
@@ -736,6 +660,15 @@ add("scripts/dev-router.php", "script", 0, "0.2", "Router for the PHP built-in s
 add("scripts/smoke-test.php", "script", 0, "0.6", "Requests every public URL and checks status and title")
 add("Makefile", "text", 0, "0.2", "Shortcuts: up, down, migrate, seed, smoke, lint")
 add("scripts/md-to-docx.js", "js", 3, "3.6", "Build Word versions of business docs")
+add("scripts/create-user.php", "script", 0, "0.7", "Create invited accounts (staff, judges, sponsors, authors) from the CLI")
+add("scripts/dev/totp.php", "script", 0, "0.7", "LOCAL ONLY: enrol/print TOTP codes for demo staff accounts")
+add("scripts/dev/mail-last.php", "script", 0, "0.7", "LOCAL ONLY: print the newest email written by the log mail driver")
+add("scripts/dev/setup-env.php", "script", 0, "0.2", "composer setup: create .env with a random APP_KEY")
+add("scripts/auth-smoke.php", "script", 0, "0.7", "End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)")
+for g in ["build_dashboards_json", "gen_migrations", "gen_seeds", "content_gen", "content_tk", "gen_pages"]:
+    add(f"scripts/dev/generators/{g}.py", "text", 0, "0.1", f"One-off generator (reference only): {g}")
+add("scripts/dev/generators/README.md", "doc", 0, "0.1", "What each one-off generator produced; do not re-run")
+add("storage/mail/.gitkeep", "keep", 0, "0.7", "storage/mail (log mail driver output, git-ignored)")
 
 # Tests: one unit test per includes file, one feature test per page, one per API group
 def class_name(path: str, suffix: str) -> str:
@@ -750,7 +683,7 @@ def class_name(path: str, suffix: str) -> str:
 for f, phase, step, _ in INCLUDES:
     cls = class_name(Path(f).stem.replace("_functions", ""), "FunctionsTest")
     add(f"tests/Unit/{cls}.php", "test", phase, step, f"Unit tests for includes/{f}", cls=cls, suite="Unit")
-for e in [e for e in ENTRIES if e.kind == "page" and e.path.endswith(".php")]:
+for e in [e for e in ENTRIES if e.kind == "page" and e.path.endswith(".php") and e.meta.get("url") not in DASHBOARD_URLS]:
     rel = e.path[len("public/"):-len(".php")]
     cls = class_name("Home" if rel == "index" else rel, "PageTest")
     add(f"tests/Feature/Pages/{cls}.php", "test", e.phase, e.step, f"Feature test for {e.meta.get('url', rel)}",
@@ -767,6 +700,9 @@ for j, phase, step in [("signup-consent-pay", 0, "0.9"), ("studymate-practice", 
                        ("offline-sync", 1, "1.6"), ("cbt-mock", 2, "2.1"), ("chess-game", 2, "2.2"),
                        ("ednet-lesson-plan", 2, "2.4"), ("olympiad-contest", 3, "3.1")]:
     add(f"tests/E2E/{j}.spec.js", "js", phase, step, f"Playwright journey: {j}")
+add("tests/Feature/DashboardPagesTest.php", "include", 0, "0.8",
+    "Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)")
+add("tests/Feature/AuthFlowTest.php", "include", 0, "0.7", "Register → verify → login → 2FA → consent → reset flows")
 add("tests/fixtures/.gitkeep", "keep", 0, "0.3", "Test fixtures")
 add("tests/bootstrap.php", "include", 0, "0.2", "PHPUnit bootstrap")
 
@@ -810,7 +746,8 @@ for f, phase, step, desc in [
     ("privacy-engineering.md", 3, "3.6", "Privacy engineering (P17)"), ("billing.md", 0, "0.9", "Billing (P18)"),
     ("tracking-plan.md", 1, "1.4", "Tracking plan (P19)"), ("integrations.md", 3, "3.5", "Integrations (P20)"),
     ("localisation.md", 0, "0.3", "Localisation"), ("local-setup.md", 0, "0.2", "Local setup and how to test"),
-    ("resource-hub.md", 2, "2.7", "Resource Hub module and affiliate policy"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
+    ("resource-hub.md", 2, "2.7", "Resource Hub module and affiliate policy"),
+    ("efficiency-and-qa.md", 0, "0.8", "Duplicates and overlaps to merge or rework; QA checks"), ("cost-and-capacity.md", 3, "3.6", "Cost and capacity (P20)"),
     ("events/README.md", 0, "0.3", "Domain event payloads"), ("business/README.md", 0, "0.1", "Business docs (BZ prompts)"),
     ("decisions/ADR-000-template.md", 0, "0.1", "ADR template"), ("decisions/ADR-001-php-mariadb.md", 0, "0.1", "ADR-001"),
     ("decisions/ADR-002-payments.md", 0, "0.1", "ADR-002"), ("decisions/ADR-003-self-hosted-ai.md", 0, "0.1", "ADR-003"),
@@ -893,6 +830,16 @@ def render(e: Entry) -> str:
     k, ext = e.kind, Path(e.path).suffix
     if k == "keep":
         return ""
+    if k == "page" and ext == ".php" and e.meta.get("url") in DASHBOARD_URLS:
+        depth = e.path.count("/")
+        root = "__DIR__ . '" + "/.." * depth + "/includes/bootstrap.php'"
+        return ("<?php\n/**\n" + "\n".join((" * " + l).rstrip() for l in header_lines(e)[:-1]) + "\n"
+                " * STATUS:  DASHBOARD PLACEHOLDER — generated by scaffold.py from config/dashboards.json.\n"
+                " *          Sign-in, role check, sidebar and a placeholder panel (purpose + planned features) already work.\n"
+                " *          To build the page: pass a body callback, e.g. dashboard_page('" + e.meta["url"] + "', function (array $user): void { ... });\n"
+                " */\ndeclare(strict_types=1);\n\n"
+                f"require {root};\n\n"
+                f"dashboard_page('{e.meta['url']}');\n")
     if k in ("page",) and ext == ".php":
         url = e.meta.get("url", "")
         return ("<?php\n" + php_comment(e) + "declare(strict_types=1);\n\n"
@@ -1086,6 +1033,10 @@ def main() -> int:
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--phase", type=int, default=4)
+    ap.add_argument("--refresh-placeholders", action="store_true",
+                    help="regenerate dashboard pages that are still untouched scaffold placeholders")
+    ap.add_argument("--orphans", action="store_true",
+                    help="list untouched placeholder files that are no longer in the plan (safe to delete)")
     args = ap.parse_args()
 
     paths = [e.path for e in ENTRIES]
@@ -1095,6 +1046,24 @@ def main() -> int:
         return 2
 
     selected = [e for e in ENTRIES if e.phase <= args.phase]
+    marker = "STATUS:  PLACEHOLDER — generated by scaffold.py"
+    if args.orphans:
+        planned = {e.path for e in ENTRIES}
+        for base in ["public", "tests/Feature/Pages", "templates"]:
+            for f in sorted((ROOT / base).rglob("*.php")):
+                rel = f.relative_to(ROOT).as_posix()
+                if rel not in planned and marker in f.read_text(encoding="utf-8", errors="ignore"):
+                    print(rel)
+        return 0
+    if args.refresh_placeholders:
+        n = 0
+        for e in selected:
+            target = ROOT / e.path
+            if (e.kind == "page" and e.meta.get("url") in DASHBOARD_URLS and target.exists()
+                    and marker in target.read_text(encoding="utf-8") and "http_response_code(501)" in target.read_text(encoding="utf-8")):
+                target.write_text(render(e), encoding="utf-8")
+                n += 1
+        print(f"Refreshed {n} placeholder dashboard pages.")
     if args.list:
         for e in sorted(selected, key=lambda e: e.path):
             print(f"{e.phase}  {e.step:<5} {e.path}")

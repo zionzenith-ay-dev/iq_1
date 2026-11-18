@@ -1,15 +1,71 @@
 {
   "name": "iqskool/iqskool",
-  "description": "IQSkool \u2014 PLACEHOLDER (plain PHP, no framework)",
+  "description": "IQSkool — EdTech SaaS for learners aged 5–18 and their educators. Plain PHP 8.3 + MariaDB, no framework.",
   "type": "project",
   "license": "proprietary",
   "require": {
-    "php": "^8.3"
+    "php": "^8.3",
+    "ext-pdo_mysql": "*",
+    "ext-sodium": "*",
+    "ext-mbstring": "*",
+    "ext-curl": "*",
+    "ext-json": "*"
   },
-  "require-dev": {},
+  "require-dev": {
+    "phpunit/phpunit": "^11.5"
+  },
   "autoload-dev": {
     "psr-4": {
       "IQSkool\\Tests\\": "tests/"
     }
+  },
+  "config": {
+    "sort-packages": true,
+    "process-timeout": 600
+  },
+  "scripts": {
+    "setup": [
+      "@php scripts/dev/setup-env.php",
+      "@migrate",
+      "@seed-demo"
+    ],
+    "serve": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php -S localhost:8080 -t public scripts/dev-router.php"
+    ],
+    "migrate": "@php scripts/db-migrate.php",
+    "migrate:status": "@php scripts/db-migrate.php --status",
+    "seed": "@php scripts/db-seed.php",
+    "seed-demo": "@php scripts/db-seed.php --demo",
+    "smoke": "@php scripts/smoke-test.php",
+    "smoke:auth": "@php scripts/auth-smoke.php",
+    "test": "phpunit",
+    "lint": "find public includes templates scripts config lang tests -name '*.php' -print0 | xargs -0 -n1 -P4 php -l > /dev/null",
+    "check": [
+      "@lint",
+      "python3 scaffold.py --check",
+      "@test"
+    ],
+    "totp": "@php scripts/dev/totp.php",
+    "mail:last": "@php scripts/dev/mail-last.php",
+    "user:create": "@php scripts/create-user.php",
+    "env": "@php scripts/dev/setup-env.php"
+  },
+  "scripts-descriptions": {
+    "setup": "First run: create .env with a random APP_KEY, migrate, load reference + demo data",
+    "serve": "Run the site at http://localhost:8080 with PHP's built-in server",
+    "migrate": "Apply database migrations",
+    "migrate:status": "List applied and pending migrations",
+    "seed": "Load reference data",
+    "seed-demo": "Load reference + demo data (demo accounts for every role)",
+    "smoke": "Check every public URL and that dashboards require sign-in (site must be running)",
+    "smoke:auth": "End-to-end sign-up, email verification, consent, 2FA, reset and role checks (site must be running)",
+    "test": "Run PHPUnit",
+    "lint": "php -l every PHP file",
+    "check": "Lint, scaffold check and tests",
+    "totp": "LOCAL ONLY: print the 2FA code for a demo staff account, e.g. composer totp -- admin@demo.iqskool.test",
+    "mail:last": "LOCAL ONLY: show the newest email from storage/mail (MAIL_DRIVER=log)",
+    "user:create": "Create an invited account, e.g. composer user:create -- --email=a@b.com --name=\"Ada\" --role=staff --staff=admin",
+    "env": "Create .env from .env.example with a random APP_KEY (no database needed)"
   }
 }

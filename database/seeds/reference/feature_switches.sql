@@ -12,7 +12,7 @@ INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('site.blog
   ON DUPLICATE KEY UPDATE description = VALUES(description);
 INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('site.contact_form', 'Contact and demo forms', 1)
   ON DUPLICATE KEY UPDATE description = VALUES(description);
-INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('auth.registration', 'Sign-up and sign-in (step 0.7)', 0)
+INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('auth.registration', 'Sign-up and sign-in (step 0.7)', 1)
   ON DUPLICATE KEY UPDATE description = VALUES(description);
 INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('pay.paystack', 'Paystack checkout (step 0.9)', 0)
   ON DUPLICATE KEY UPDATE description = VALUES(description);

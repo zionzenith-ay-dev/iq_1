@@ -14,6 +14,7 @@ $base = rtrim($argv[1] ?? (string) config('app.url'), '/');
 $urls = site_public_urls();
 $urls[] = '/sitemap.xml';
 $urls[] = '/robots.txt';
+array_push($urls, '/login', '/register', '/forgot-password', '/verify-email');   // sign-in pages (noindex, not in the sitemap)
 $fail = 0;
 
 function fetch(string $url): array
@@ -45,7 +46,7 @@ foreach ($urls as $path) {
         if (str_contains($body, 'uncaught') || str_contains($body, 'Fatal error') || str_contains($body, 'Warning:')) {
             $problems[] = 'PHP error in page';
         }
-        if (preg_match('/\b(marketing|common|legal|help)\.[a-z_]+\.[a-z_]/', strip_tags($body), $tm)) {
+        if (preg_match('/\b(marketing|common|legal|help|auth|dashboard)\.[a-z_]+\.[a-z_]/', strip_tags($body), $tm)) {
             $problems[] = 'untranslated key ' . $tm[0];
         }
     }
@@ -57,6 +58,25 @@ foreach ($urls as $path) {
 [$status] = fetch($base . '/this-page-does-not-exist');
 printf("%-60s %s\n", '/this-page-does-not-exist (expect 404)', $status === 404 ? 'OK' : "FAIL: status $status");
 $fail += $status === 404 ? 0 : 1;
+
+// Every dashboard page must send visitors to /login (never 200, 500 or source code).
+$dashboards = json_decode((string) file_get_contents(IQS_ROOT . '/config/dashboards.json'), true);
+$dashFail = 0;
+$dashCount = 0;
+foreach (array_merge(array_values($dashboards['roles']), [$dashboards['account']]) as $def) {
+    foreach ($def['groups'] as $g) {
+        foreach ($g['items'] as $item) {
+            $dashCount++;
+            [$status, , $headers] = fetch($base . $item['path']);
+            if ($status !== 303 || !preg_grep('#^Location: /login#i', $headers)) {
+                printf("%-60s %s\n", $item['path'] . ' (signed out)', "FAIL: status $status");
+                $dashFail++;
+            }
+        }
+    }
+}
+printf("%-60s %s\n", "$dashCount dashboard pages redirect visitors to /login", $dashFail === 0 ? 'OK' : "FAIL ($dashFail)");
+$fail += $dashFail;
 
 // Returning visitors: pages must also work when a session cookie is present (sessions start before output).
 [, , $contactHeaders] = fetch($base . '/contact');

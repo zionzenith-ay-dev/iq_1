@@ -5,7 +5,7 @@
 
 | # | Work | Owner | Priority | Status |
 |---|---|---|---|---|
-| 1 | Build phase 0–1 per [a0_dev.md](./a0_dev.md): public site and database foundation done; auth, dashboards, billing next | Engineering | P0 | In progress |
+| 1 | Build phase 0–1 per [a0_dev.md](./a0_dev.md): public site, database, sign-in and dashboard shells done; child login, billing, dashboard tools next | Engineering | P0 | In progress |
 | 2 | Write README, move legacy pages, fill ADR details (step 0.1) | Tech lead | P0 | Done |
 | 3 | Decide non-NGN prices (D-02) | Client | P1 | Open |
 | 4 | Decide CPD course and exam fees; Olympiad entry fees | Client | P1 | Open |
@@ -24,3 +24,6 @@
 | 17 | Resource Hub: plan inclusion and one-off prices (D-14); first affiliate partners (D-15) | Client | P1 | Open |
 | 18 | Unit tests for core includes; copy CI template to `.github/workflows/` | Engineering | P0 | Open |
 | 19 | Legal review of the draft legal pages before launch | Client / legal | P0 | Open |
+| 20 | Create Google, Meta (Facebook) and LinkedIn OAuth apps for staging and production; verify the Meta app | Client / Ops | P1 | Open |
+| 21 | Transactional email provider (SMTP) and sending domain with SPF, DKIM, DMARC | Ops | P0 | Open |
+| 22 | Close the P1 items in [efficiency-and-qa.md](./efficiency-and-qa.md) | Engineering | P1 | Open |

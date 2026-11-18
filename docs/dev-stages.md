@@ -8,7 +8,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** scaffold.py creates the skeleton; README links every doc; ADRs 001–003 exist
 
-19 files:
+26 files:
 
 - `docs/build-guide.md` — Build guide and conventions (D11)
 - `docs/business-plan.md` — Business plan (D26)
@@ -26,6 +26,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `docs/value-pathways.md` — Value pathways (D07)
 - `legacy/.gitkeep` — legacy
 - `legacy/README.md` — Legacy pages (index_ok2.php, nav.php) move here in step 0.1
+- `scripts/dev/generators/README.md` — What each one-off generator produced; do not re-run
+- `scripts/dev/generators/build_dashboards_json.py` — One-off generator (reference only): build_dashboards_json
+- `scripts/dev/generators/content_gen.py` — One-off generator (reference only): content_gen
+- `scripts/dev/generators/content_tk.py` — One-off generator (reference only): content_tk
+- `scripts/dev/generators/gen_migrations.py` — One-off generator (reference only): gen_migrations
+- `scripts/dev/generators/gen_pages.py` — One-off generator (reference only): gen_pages
+- `scripts/dev/generators/gen_seeds.py` — One-off generator (reference only): gen_seeds
 - `storage/cache/.gitkeep` — storage/cache
 - `storage/logs/.gitkeep` — storage/logs
 - `storage/uploads/.gitkeep` — storage/uploads
@@ -34,7 +41,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** docker compose serves a page on localhost:8080; CI green
 
-42 files:
+44 files:
 
 - `.editorconfig` — Editor settings
 - `.env.example` — Environment variables (no secrets)
@@ -44,6 +51,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `composer.json` — PHP dependencies (no framework)
 - `config/ai.php` — Internal self-hosted AI gateway endpoint only — no third-party AI APIs
 - `config/app.php` — App name, URLs, environment
+- `config/auth.php` — Sign-in rules, token lifetimes, OAuth providers
 - `config/bands.php` — Age bands 5–7, 8–11, 12–14, 15–18
 - `config/database.php` — MariaDB primary/replica
 - `config/features.php` — Default feature switches
@@ -76,6 +84,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `phpunit.xml.dist` — PHPUnit configuration
 - `scripts/backup.sh` — Nightly mariabackup + off-site copy
 - `scripts/dev-router.php` — Router for the PHP built-in server (no-Docker local option)
+- `scripts/dev/setup-env.php` — composer setup: create .env with a random APP_KEY
 - `services/supervisor/iqskool.conf` — Supervisor programs: workers, realtime
 - `tests/bootstrap.php` — PHPUnit bootstrap
 
@@ -83,7 +92,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-38 files:
+39 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -97,11 +106,12 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/i18n_functions.php` — t(), currency (₦), number and date formats
 - `includes/security_functions.php` — e(), CSRF, require_post(), rate limits, signed links
 - `includes/validate_functions.php` — Rules-array validation
-- `includes/view_functions.php` — view(), render(), url(), asset(), public_page()
+- `includes/view_functions.php` — view(), render(), url(), asset(), icon(), public_page(), auth_page()
 - `lang/en/admin.php` — Translations (en) — admin
 - `lang/en/auth.php` — Translations (en) — auth
 - `lang/en/bands.php` — Translations (en) — bands
 - `lang/en/common.php` — Translations (en) — common
+- `lang/en/dashboard.php` — Translations (en) — dashboard
 - `lang/en/help.php` — Translations (en) — help
 - `lang/en/learner.php` — Translations (en) — learner
 - `lang/en/legal.php` — Translations (en) — legal
@@ -178,7 +188,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Gallery shows every component in every band; no axe violations
 
-43 files:
+42 files:
 
 - `docs/accessibility.md` — Accessibility (D21)
 - `docs/brand-and-design-system.md` — Brand and design system (D08)
@@ -222,7 +232,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `templates/partials/table.php` — Partial: table
 - `templates/partials/tabs.php` — Partial: tabs
 - `templates/partials/toast.php` — Partial: toast
-- `tests/Feature/Pages/Admin_UiPageTest.php` — Feature test for /admin/ui
 
 ## Step 0.6 — Public website
 
@@ -334,12 +343,21 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-75 files:
+107 files:
 
+- `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
+- `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
+- `database/migrations/173_alter_acc_users_status.sql` — Account status lifecycle + birth month/year + terms accepted
+- `database/migrations/174_alter_acc_oauth_identities_provider.sql` — Social providers: Google, Facebook, LinkedIn (+ devmock)
+- `database/migrations/175_alter_cns_consents_method.sql` — Consent method guardian_email_link
+- `database/migrations/176_alter_prf_learner_profiles_user.sql` — Link a learner profile to a learner's own account
+- `database/migrations/177_alter_acc_users_guardian_email.sql` — Pending guardian email for students 13–17
 - `docs/auth-guide.md` — Auth guide (D13)
-- `includes/auth_functions.php` — Accounts, Argon2id, sessions, OTP, child PIN, devices, 2FA
+- `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
 - `includes/consent_functions.php` — Verifiable parental consent
+- `includes/mail_functions.php` — Email without libraries: log driver (.eml files) and SMTP (STARTTLS, AUTH)
+- `includes/oauth_functions.php` — Google / Facebook / LinkedIn sign-in (OAuth 2.0 + PKCE, OIDC) and local devmock provider
 - `includes/org_functions.php` — Organisations, memberships, join codes, seats
 - `includes/profile_functions.php` — Learner profile, curriculum profile, age band (5–7, 8–11, 12–14, 15–18)
 - `public/2fa.php` — Second factor
@@ -363,9 +381,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/me.php` — JSON endpoint: v1/me
 - `public/api/v1/orgs/learners.php` — JSON endpoint: orgs/learners
 - `public/api/v1/orgs/members.php` — JSON endpoint: orgs/members
+- `public/auth/oauth/callback.php` — Social sign-in callback: verify state, exchange code, sign in or link
+- `public/auth/oauth/index.php` — Start Google / Facebook / LinkedIn sign-in (state, nonce, PKCE)
+- `public/auth/social-complete.php` — Finish a new account after social sign-in (role, age, terms)
 - `public/child-login.php` — Profile picker + PIN/picture password
 - `public/children/add.php` — Guardian adds a child profile
 - `public/class-login.php` — Class code + picture password
+- `public/dev/oauth.php` — LOCAL ONLY fake identity provider for testing social sign-in
 - `public/forgot-password.php` — Request password reset
 - `public/handlers/add-child.php` — POST handler: add child
 - `public/handlers/child-login.php` — POST handler: child login
@@ -376,28 +398,45 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/parent-consent.php` — POST handler: parent consent
 - `public/handlers/register.php` — POST handler: register
 - `public/handlers/reset-password.php` — POST handler: reset password
+- `public/handlers/social-complete.php` — POST handler: social complete
 - `public/handlers/trust-device.php` — POST handler: trust device
 - `public/handlers/two-factor.php` — POST handler: two factor
 - `public/handlers/verify-email.php` — POST handler: verify email
 - `public/handlers/verify-phone.php` — POST handler: verify phone
 - `public/login.php` — Sign in (password or email code)
 - `public/parent-consent.php` — Verifiable parental consent
-- `public/register.php` — Register: guardian, teacher, school, learner 13+
+- `public/register.php` — Register: parent, student 13–18, teacher, tutor, school or club
 - `public/reset-password.php` — Set new password
 - `public/verify-email.php` — Email verification
 - `public/verify-phone.php` — Phone OTP (SMS/WhatsApp)
 - `public/webhooks/termii.php` — Inbound termii webhook (verify signature, store raw, process idempotently)
+- `scripts/auth-smoke.php` — End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)
+- `scripts/create-user.php` — Create invited accounts (staff, judges, sponsors, authors) from the CLI
+- `scripts/dev/mail-last.php` — LOCAL ONLY: print the newest email written by the log mail driver
+- `scripts/dev/totp.php` — LOCAL ONLY: enrol/print TOTP codes for demo staff accounts
+- `storage/mail/.gitkeep` — storage/mail (log mail driver output, git-ignored)
+- `templates/emails/account-approved.php` — Email template: account-approved
+- `templates/emails/account-exists.php` — Email template: account-exists
+- `templates/emails/guardian-consent.php` — Email template: guardian-consent
 - `templates/emails/otp.php` — Email template: otp
+- `templates/emails/password-changed.php` — Email template: password-changed
 - `templates/emails/password-reset.php` — Email template: password-reset
 - `templates/emails/verify-email.php` — Email template: verify-email
+- `templates/partials/register-fields.php` — Partial: Registration fields shared by /register and /auth/social-complete
+- `templates/partials/social-buttons.php` — Partial: Google / Facebook / LinkedIn sign-in buttons
 - `tests/Feature/Api/Api_V1ApiTest.php` — Feature tests for public/api/v1/*
 - `tests/Feature/Api/Api_V1_AuthApiTest.php` — Feature tests for public/api/v1/auth/*
 - `tests/Feature/Api/Api_V1_JoinCodesApiTest.php` — Feature tests for public/api/v1/join-codes/*
 - `tests/Feature/Api/Api_V1_LearnersApiTest.php` — Feature tests for public/api/v1/learners/*
 - `tests/Feature/Api/Api_V1_OrgsApiTest.php` — Feature tests for public/api/v1/orgs/*
+- `tests/Feature/AuthFlowTest.php` — Register → verify → login → 2FA → consent → reset flows
+- `tests/Feature/Pages/Auth_Oauth_CallbackPageTest.php` — Feature test for /auth/oauth/callback
+- `tests/Feature/Pages/Auth_Oauth_IndexPageTest.php` — Feature test for /auth/oauth
+- `tests/Feature/Pages/Auth_SocialCompletePageTest.php` — Feature test for /auth/social-complete
 - `tests/Feature/Pages/ChildLoginPageTest.php` — Feature test for /child-login
 - `tests/Feature/Pages/Children_AddPageTest.php` — Feature test for /children/add
 - `tests/Feature/Pages/ClassLoginPageTest.php` — Feature test for /class-login
+- `tests/Feature/Pages/Dev_OauthPageTest.php` — Feature test for /dev/oauth
 - `tests/Feature/Pages/ForgotPasswordPageTest.php` — Feature test for /forgot-password
 - `tests/Feature/Pages/LoginPageTest.php` — Feature test for /login
 - `tests/Feature/Pages/Page2faPageTest.php` — Feature test for /2fa
@@ -409,6 +448,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/Unit/AuthFunctionsTest.php` — Unit tests for includes/auth_functions.php
 - `tests/Unit/AuthzFunctionsTest.php` — Unit tests for includes/authz_functions.php
 - `tests/Unit/ConsentFunctionsTest.php` — Unit tests for includes/consent_functions.php
+- `tests/Unit/MailFunctionsTest.php` — Unit tests for includes/mail_functions.php
+- `tests/Unit/OauthFunctionsTest.php` — Unit tests for includes/oauth_functions.php
 - `tests/Unit/OrgFunctionsTest.php` — Unit tests for includes/org_functions.php
 - `tests/Unit/ProfileFunctionsTest.php` — Unit tests for includes/profile_functions.php
 
@@ -416,15 +457,20 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Each role sees only its menu; wrong role gets 403
 
-30 files:
+27 files:
 
+- `config/dashboards.json` — Roles → sidebar groups → dashboard pages (single source of truth)
+- `docs/efficiency-and-qa.md` — Duplicates and overlaps to merge or rework; QA checks
+- `includes/dashboard_functions.php` — Role dashboards from config/dashboards.json: sidebar, access, placeholder pages
 - `public/account/achievements.php` — Badges and certificates
 - `public/account/billing.php` — Plan, invoices, change or cancel
 - `public/account/devices.php` — Trusted devices
 - `public/account/notifications.php` — Notification preferences
 - `public/account/privacy.php` — Export, delete, consents
 - `public/account/profile.php` — Profile
-- `public/account/security.php` — Password, 2FA, sessions
+- `public/account/security.php` — Password, two-factor and sessions
+- `public/assets/img/icons.svg` — Line-icon sprite used by icon()
+- `public/assets/js/dashboard.js` — Dashboard sidebar, menus, role switcher
 - `public/handlers/account-2fa-setup.php` — POST handler: account 2fa setup
 - `public/handlers/account-delete-request.php` — POST handler: account delete request
 - `public/handlers/account-export-request.php` — POST handler: account export request
@@ -432,22 +478,14 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/account-password-change.php` — POST handler: account password change
 - `public/handlers/account-profile-save.php` — POST handler: account profile save
 - `public/handlers/session-revoke.php` — POST handler: session revoke
-- `public/learn/index.php` — Learner home (shell in 0.8, content in 1.4): today's plan, continue, streak
-- `public/parent/index.php` — Parent home (shell in 0.8, content in 1.5)
-- `public/school/index.php` — School home (shell in 0.8)
-- `public/teach/index.php` — Teacher / EdNet home (shell in 0.8)
-- `templates/menus.php` — Per-role menu arrays (learner, parent, teacher, school, tutor, judge, admin)
-- `tests/Feature/Pages/Account_AchievementsPageTest.php` — Feature test for /account/achievements
-- `tests/Feature/Pages/Account_BillingPageTest.php` — Feature test for /account/billing
-- `tests/Feature/Pages/Account_DevicesPageTest.php` — Feature test for /account/devices
-- `tests/Feature/Pages/Account_NotificationsPageTest.php` — Feature test for /account/notifications
-- `tests/Feature/Pages/Account_PrivacyPageTest.php` — Feature test for /account/privacy
-- `tests/Feature/Pages/Account_ProfilePageTest.php` — Feature test for /account/profile
-- `tests/Feature/Pages/Account_SecurityPageTest.php` — Feature test for /account/security
-- `tests/Feature/Pages/Learn_IndexPageTest.php` — Feature test for /learn
-- `tests/Feature/Pages/Parent_IndexPageTest.php` — Feature test for /parent
-- `tests/Feature/Pages/School_IndexPageTest.php` — Feature test for /school
-- `tests/Feature/Pages/Teach_IndexPageTest.php` — Feature test for /teach
+- `public/handlers/switch-role.php` — POST handler: switch role
+- `public/learn/index.php` — Today's plan, continue where you left off, streak and goals
+- `public/parent/index.php` — Family overview: each child's week at a glance
+- `public/school/index.php` — School or club home: seats, usage, alerts
+- `public/teach/index.php` — Teacher / EdNet home: classes, tasks, growth
+- `templates/partials/dashboard-placeholder.php` — Partial: Placeholder body for dashboard pages not built yet
+- `tests/Feature/DashboardPagesTest.php` — Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)
+- `tests/Unit/DashboardFunctionsTest.php` — Unit tests for includes/dashboard_functions.php
 
 ## Step 0.9 — Billing and entitlements
 
@@ -508,7 +546,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Every admin action audited; safeguarding SLA timers
 
-49 files:
+45 files:
 
 - `database/migrations/043_create_sg_reports.sql` — Create table sg_reports
 - `database/migrations/044_create_sg_cases.sql` — Create table sg_cases
@@ -526,16 +564,15 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/admin/audit.php` — Audit log
 - `public/admin/catalog.php` — Products and price book
 - `public/admin/features.php` — Feature switches and early access
-- `public/admin/index.php` — Admin overview
-- `public/admin/orders.php` — Orders
+- `public/admin/index.php` — Platform overview: health, sign-ups, queues
 - `public/admin/orgs.php` — Organisations and school verification
-- `public/admin/preview.php` — Preview any role
-- `public/admin/refunds.php` — Refunds
-- `public/admin/safeguarding.php` — Safeguarding queue
-- `public/admin/support.php` — Support desk
-- `public/admin/users.php` — Users and roles
+- `public/admin/preview.php` — Preview any role's dashboard with demo data
+- `public/admin/users.php` — Users, staff roles and invitations
 - `public/api/v1/safety/blocks.php` — JSON endpoint: safety/blocks
 - `public/api/v1/safety/reports.php` — JSON endpoint: safety/reports
+- `public/finance/index.php` — Revenue, MRR, failed payments
+- `public/finance/orders.php` — Orders
+- `public/finance/refunds.php` — Refunds
 - `public/handlers/admin-feature-toggle.php` — POST handler: admin feature toggle
 - `public/handlers/admin-org-verify.php` — POST handler: admin org verify
 - `public/handlers/admin-price-save.php` — POST handler: admin price save
@@ -544,19 +581,16 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/safeguarding-action.php` — POST handler: safeguarding action
 - `public/handlers/safety-report.php` — POST handler: safety report
 - `public/handlers/support-reply.php` — POST handler: support reply
+- `public/safeguarding/consents.php` — Consent records and disputes
+- `public/safeguarding/incidents.php` — Incident log and referrals
+- `public/safeguarding/index.php` — Safeguarding queue (SLA timers)
+- `public/safeguarding/reports.php` — Safety reports from users
+- `public/support/help-articles.php` — Help centre articles
+- `public/support/index.php` — Support desk
+- `public/support/schools.php` — School onboarding and verification help
+- `public/support/users.php` — Find an account (read-only, audited)
 - `tests/Feature/Api/Admin_Api_V1ApiTest.php` — Feature tests for public/admin/api/v1/*
 - `tests/Feature/Api/Api_V1_SafetyApiTest.php` — Feature tests for public/api/v1/safety/*
-- `tests/Feature/Pages/Admin_AuditPageTest.php` — Feature test for /admin/audit
-- `tests/Feature/Pages/Admin_CatalogPageTest.php` — Feature test for /admin/catalog
-- `tests/Feature/Pages/Admin_FeaturesPageTest.php` — Feature test for /admin/features
-- `tests/Feature/Pages/Admin_IndexPageTest.php` — Feature test for /admin
-- `tests/Feature/Pages/Admin_OrdersPageTest.php` — Feature test for /admin/orders
-- `tests/Feature/Pages/Admin_OrgsPageTest.php` — Feature test for /admin/orgs
-- `tests/Feature/Pages/Admin_PreviewPageTest.php` — Feature test for /admin/preview
-- `tests/Feature/Pages/Admin_RefundsPageTest.php` — Feature test for /admin/refunds
-- `tests/Feature/Pages/Admin_SafeguardingPageTest.php` — Feature test for /admin/safeguarding
-- `tests/Feature/Pages/Admin_SupportPageTest.php` — Feature test for /admin/support
-- `tests/Feature/Pages/Admin_UsersPageTest.php` — Feature test for /admin/users
 - `tests/Unit/SafeguardingFunctionsTest.php` — Unit tests for includes/safeguarding_functions.php
 - `tests/Unit/SupportFunctionsTest.php` — Unit tests for includes/support_functions.php
 
@@ -564,7 +598,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Author publishes a lesson and 20 items through review
 
-62 files:
+58 files:
 
 - `content/curriculum/skill-graph/README.md` — Unified skill graph and framework mappings
 - `content/studymate/a-level/README.md` — StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
@@ -609,23 +643,19 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/content_functions.php` — Lessons, items, labs, review workflow, content packs
 - `includes/curriculum_functions.php` — Skill graph, frameworks, StudyMate levels
 - `public/admin/api/v1/content.php` — JSON endpoint: v1/content
-- `public/admin/content/courses.php` — TechKids courses
-- `public/admin/content/items.php` — Items (questions)
-- `public/admin/content/labs.php` — Labs
-- `public/admin/content/lessons.php` — Lessons
-- `public/admin/content/levels.php` — StudyMate levels and subjects
-- `public/admin/content/skills.php` — Skill graph
+- `public/author/courses.php` — TechKids courses
+- `public/author/index.php` — Author home: drafts, reviews, publishing
+- `public/author/items.php` — Items (questions)
+- `public/author/labs.php` — Labs
+- `public/author/lessons.php` — Lessons
+- `public/author/levels.php` — StudyMate levels and subjects
+- `public/author/review.php` — Content waiting for review (reviewers) or my items in review
+- `public/author/skills.php` — Skill graph
 - `public/handlers/content-approve.php` — POST handler: content approve
 - `public/handlers/content-publish.php` — POST handler: content publish
 - `public/handlers/content-save-draft.php` — POST handler: content save draft
 - `public/handlers/content-submit-review.php` — POST handler: content submit review
 - `scripts/docs-workflow.php` — Generate workflow diagrams and sitemap
-- `tests/Feature/Pages/Admin_Content_CoursesPageTest.php` — Feature test for /admin/content/courses
-- `tests/Feature/Pages/Admin_Content_ItemsPageTest.php` — Feature test for /admin/content/items
-- `tests/Feature/Pages/Admin_Content_LabsPageTest.php` — Feature test for /admin/content/labs
-- `tests/Feature/Pages/Admin_Content_LessonsPageTest.php` — Feature test for /admin/content/lessons
-- `tests/Feature/Pages/Admin_Content_LevelsPageTest.php` — Feature test for /admin/content/levels
-- `tests/Feature/Pages/Admin_Content_SkillsPageTest.php` — Feature test for /admin/content/skills
 - `tests/Unit/ContentFunctionsTest.php` — Unit tests for includes/content_functions.php
 - `tests/Unit/CurriculumFunctionsTest.php` — Unit tests for includes/curriculum_functions.php
 
@@ -633,7 +663,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Diagnostic → roadmap → practice works on a 2 GB phone on 3G; mastery tested
 
-39 files:
+31 files:
 
 - `database/migrations/066_create_sm_roadmaps.sql` — Create table sm_roadmaps
 - `database/migrations/067_create_sm_roadmap_steps.sql` — Create table sm_roadmap_steps
@@ -655,31 +685,23 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/lesson-player.js` — Lesson player, read-aloud, 240p
 - `public/assets/js/practice.js` — Practice autosave and hints
 - `public/learn/studymate/diagnostic.php` — Adaptive placement test
-- `public/learn/studymate/index.php` — My subjects by level (Elementary, Middle School, High School, A-Level) and progress
+- `public/learn/studymate/index.php` — My subjects by level and progress
 - `public/learn/studymate/labs.php` — Interactive labs and simulations
-- `public/learn/studymate/lesson.php` — Lesson player (?id=), 240p option, read-aloud
+- `public/learn/studymate/lesson.php` — Lesson player with 240p option and read-aloud
 - `public/learn/studymate/practice.php` — Adaptive practice with hint ladder
 - `public/learn/studymate/review.php` — Spaced-repetition review
-- `public/learn/studymate/roadmap.php` — Personal roadmap
-- `public/learn/studymate/subject.php` — Subject page (?code=): topics, mastery, next step
+- `public/learn/studymate/roadmap.php` — Personal learning roadmap
+- `public/learn/studymate/subject.php` — Subject page: topics, mastery, next step
 - `scripts/partition-maintenance.php` — Add next month's partitions; archive old
 - `tests/E2E/studymate-practice.spec.js` — Playwright journey: studymate-practice
 - `tests/Feature/Api/Api_V1_StudymateApiTest.php` — Feature tests for public/api/v1/studymate/*
-- `tests/Feature/Pages/Learn_Studymate_DiagnosticPageTest.php` — Feature test for /learn/studymate/diagnostic
-- `tests/Feature/Pages/Learn_Studymate_IndexPageTest.php` — Feature test for /learn/studymate
-- `tests/Feature/Pages/Learn_Studymate_LabsPageTest.php` — Feature test for /learn/studymate/labs
-- `tests/Feature/Pages/Learn_Studymate_LessonPageTest.php` — Feature test for /learn/studymate/lesson
-- `tests/Feature/Pages/Learn_Studymate_PracticePageTest.php` — Feature test for /learn/studymate/practice
-- `tests/Feature/Pages/Learn_Studymate_ReviewPageTest.php` — Feature test for /learn/studymate/review
-- `tests/Feature/Pages/Learn_Studymate_RoadmapPageTest.php` — Feature test for /learn/studymate/roadmap
-- `tests/Feature/Pages/Learn_Studymate_SubjectPageTest.php` — Feature test for /learn/studymate/subject
 - `tests/Unit/StudymateFunctionsTest.php` — Unit tests for includes/studymate_functions.php
 
 ## Step 1.3 — TechKids
 
 **Done when:** Learner finishes Scratch and Python exercises offline; project submitted; portfolio approved
 
-54 files:
+49 files:
 
 - `content/techkids/app-design/README.md` — TechKids course: App Design (UI/UX and prototyping)
 - `content/techkids/business-development/README.md` — TechKids course: Business Development and Entrepreneurship
@@ -720,27 +742,22 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/pyodide-runner.js` — Run Python in a Web Worker
 - `public/assets/js/sandbox-preview.js` — HTML/JS sandbox iframe
 - `public/handlers/portfolio-visibility.php` — POST handler: portfolio visibility
-- `public/learn/techkids/course.php` — Course (?slug=): modules, progress
-- `public/learn/techkids/index.php` — My courses by plan tier
-- `public/learn/techkids/lab.php` — Lab (?id=): Blockly, Scratch, Pyodide, HTML/JS sandbox
-- `public/learn/techkids/portfolio.php` — Portfolio
-- `public/learn/techkids/project.php` — Project Kanban board (?id=)
+- `public/learn/techkids/course.php` — Course modules and progress
+- `public/learn/techkids/index.php` — My TechKids courses by plan tier
+- `public/learn/techkids/lab.php` — Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
+- `public/learn/techkids/portfolio.php` — My portfolio of projects
+- `public/learn/techkids/project.php` — Project Kanban board
 - `services/workers/grading_worker.php` — Grading jobs
 - `tests/E2E/techkids-lab.spec.js` — Playwright journey: techkids-lab
 - `tests/Feature/Api/Api_V1_PublicApiTest.php` — Feature tests for public/api/v1/public/*
 - `tests/Feature/Api/Api_V1_TechkidsApiTest.php` — Feature tests for public/api/v1/techkids/*
-- `tests/Feature/Pages/Learn_Techkids_CoursePageTest.php` — Feature test for /learn/techkids/course
-- `tests/Feature/Pages/Learn_Techkids_IndexPageTest.php` — Feature test for /learn/techkids
-- `tests/Feature/Pages/Learn_Techkids_LabPageTest.php` — Feature test for /learn/techkids/lab
-- `tests/Feature/Pages/Learn_Techkids_PortfolioPageTest.php` — Feature test for /learn/techkids/portfolio
-- `tests/Feature/Pages/Learn_Techkids_ProjectPageTest.php` — Feature test for /learn/techkids/project
 - `tests/Unit/TechkidsFunctionsTest.php` — Unit tests for includes/techkids_functions.php
 
 ## Step 1.4 — Learner home, gamification, notifications
 
 **Done when:** Rewards idempotent; no direct notifications to under-13s
 
-38 files:
+35 files:
 
 - `database/migrations/083_create_gm_xp_ledger.sql` — Create table gm_xp_ledger
 - `database/migrations/084_create_gm_coin_ledger.sql` — Create table gm_coin_ledger
@@ -770,13 +787,10 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/progress.php` — JSON endpoint: v1/progress
 - `public/api/v1/rewards.php` — JSON endpoint: v1/rewards
 - `public/api/v1/stream.php` — JSON endpoint: v1/stream
-- `public/learn/assignments.php` — Assignments from teachers
-- `public/learn/rewards.php` — XP, coins, badges, leagues
+- `public/learn/assignments.php` — Work set by your teachers across all modules
+- `public/learn/rewards.php` — XP, coins, badges and leagues
 - `public/notifications.php` — In-app notifications
 - `scripts/analytics-nightly.php` — Analytics summaries and item stats
-- `tests/Feature/Pages/Learn_AssignmentsPageTest.php` — Feature test for /learn/assignments
-- `tests/Feature/Pages/Learn_RewardsPageTest.php` — Feature test for /learn/rewards
-- `tests/Feature/Pages/NotificationsPageTest.php` — Feature test for /notifications
 - `tests/Unit/GamificationFunctionsTest.php` — Unit tests for includes/gamification_functions.php
 - `tests/Unit/NotifyFunctionsTest.php` — Unit tests for includes/notify_functions.php
 - `tests/Unit/ProgressFunctionsTest.php` — Unit tests for includes/progress_functions.php
@@ -785,32 +799,24 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Correct progress for 2 children; report sent via WhatsApp
 
-25 files:
+17 files:
 
 - `includes/parent_functions.php` — Parent dashboard data, weekly report
 - `public/assets/js/charts.js` — Progress charts
 - `public/handlers/parent-approval.php` — POST handler: parent approval
 - `public/handlers/parent-consent-revoke.php` — POST handler: parent consent revoke
 - `public/handlers/parent-wellbeing-save.php` — POST handler: parent wellbeing save
-- `public/parent/approvals.php` — Portfolio, friends, events
+- `public/parent/approvals.php` — Portfolio, friends and events to approve
 - `public/parent/billing.php` — Family / Family Plus plan management
-- `public/parent/child.php` — Child progress per module (?id=)
-- `public/parent/children.php` — Children list and add child
+- `public/parent/child.php` — One child's progress per module
+- `public/parent/children.php` — Children list and add a child
 - `public/parent/consent.php` — Consents per child
 - `public/parent/devices.php` — Trusted devices
 - `public/parent/reports.php` — Weekly reports
-- `public/parent/wellbeing.php` — Screen time, bedtime, chat settings
+- `public/parent/wellbeing.php` — Screen time, bedtime and chat settings
 - `public/webhooks/whatsapp.php` — Inbound whatsapp webhook (verify signature, store raw, process idempotently)
 - `scripts/weekly-parent-report.php` — Weekly parent report
 - `templates/emails/weekly-report.php` — Email template: weekly-report
-- `tests/Feature/Pages/Parent_ApprovalsPageTest.php` — Feature test for /parent/approvals
-- `tests/Feature/Pages/Parent_BillingPageTest.php` — Feature test for /parent/billing
-- `tests/Feature/Pages/Parent_ChildPageTest.php` — Feature test for /parent/child
-- `tests/Feature/Pages/Parent_ChildrenPageTest.php` — Feature test for /parent/children
-- `tests/Feature/Pages/Parent_ConsentPageTest.php` — Feature test for /parent/consent
-- `tests/Feature/Pages/Parent_DevicesPageTest.php` — Feature test for /parent/devices
-- `tests/Feature/Pages/Parent_ReportsPageTest.php` — Feature test for /parent/reports
-- `tests/Feature/Pages/Parent_WellbeingPageTest.php` — Feature test for /parent/wellbeing
 - `tests/Unit/ParentFunctionsTest.php` — Unit tests for includes/parent_functions.php
 
 ## Step 1.6 — PWA, offline and Android wrapper
@@ -835,7 +841,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Teacher sees results of a code-joined class within 1 minute
 
-29 files:
+23 files:
 
 - `database/migrations/097_create_cls_classes.sql` — Create table cls_classes
 - `database/migrations/098_create_cls_class_members.sql` — Create table cls_class_members
@@ -855,23 +861,17 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/school/roster-import.php` — CSV roster import
 - `public/school/teachers.php` — Teachers
 - `public/teach/assignments.php` — Cross-module assignments
-- `public/teach/class.php` — Class (?id=): roster, join code, progress
+- `public/teach/class.php` — Class roster, join code and progress
 - `public/teach/classes.php` — My classes
 - `templates/emails/assignment-new.php` — Email template: assignment-new
 - `tests/Feature/Api/Api_V1_ClassesApiTest.php` — Feature tests for public/api/v1/classes/*
-- `tests/Feature/Pages/School_ClassesPageTest.php` — Feature test for /school/classes
-- `tests/Feature/Pages/School_RosterImportPageTest.php` — Feature test for /school/roster-import
-- `tests/Feature/Pages/School_TeachersPageTest.php` — Feature test for /school/teachers
-- `tests/Feature/Pages/Teach_AssignmentsPageTest.php` — Feature test for /teach/assignments
-- `tests/Feature/Pages/Teach_ClassPageTest.php` — Feature test for /teach/class
-- `tests/Feature/Pages/Teach_ClassesPageTest.php` — Feature test for /teach/classes
 - `tests/Unit/ClassroomFunctionsTest.php` — Unit tests for includes/classroom_functions.php
 
 ## Step L.1 — Hardening (launch)
 
 **Done when:** No Sev-1/2; pen-test highs fixed; restore within RPO/RTO
 
-10 files:
+7 files:
 
 - `docs/launch-checklist.md` — Launch checklist (D25)
 - `docs/qa-guide.md` — QA guide (D20)
@@ -880,15 +880,12 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/admin/broadcasts.php` — Broadcasts
 - `public/admin/data-requests.php` — Export and deletion requests
 - `public/admin/demo-pipeline.php` — End-to-end demo pipeline
-- `tests/Feature/Pages/Admin_BroadcastsPageTest.php` — Feature test for /admin/broadcasts
-- `tests/Feature/Pages/Admin_DataRequestsPageTest.php` — Feature test for /admin/data-requests
-- `tests/Feature/Pages/Admin_DemoPipelinePageTest.php` — Feature test for /admin/demo-pipeline
 
 ## Step 2.1 — ExamPrep
 
 **Done when:** 1,000 simulated candidates; autosave p95 < 250 ms
 
-65 files:
+64 files:
 
 - `content/examprep/a-level/README.md` — ExamPrep exam: A-Level (StudyMate level: a-level)
 - `content/examprep/bece/README.md` — ExamPrep exam: BECE (StudyMate level: middle-school)
@@ -928,7 +925,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/105_create_ep_score_predictions.sql` — Create table ep_score_predictions
 - `database/seeds/reference/exams.sql` — ExamPrep exams
 - `includes/examprep_functions.php` — Item bank, CBT state machine, mocks, predictions
-- `public/admin/exams.php` — Exam blueprints
 - `public/api/v1/examprep/blueprints.php` — JSON endpoint: examprep/blueprints
 - `public/api/v1/examprep/cbt-report.php` — JSON endpoint: examprep/cbt-report
 - `public/api/v1/examprep/cbt-responses.php` — JSON endpoint: examprep/cbt-responses
@@ -940,27 +936,27 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/examprep/predictions.php` — JSON endpoint: examprep/predictions
 - `public/api/v1/examprep/remediate.php` — JSON endpoint: examprep/remediate
 - `public/assets/js/cbt.js` — CBT timer, navigator, autosave
+- `public/exam-manager/blueprints.php` — Mock blueprints
+- `public/exam-manager/exams.php` — Exams (WAEC, NECO, JAMB, BECE, IGCSE…)
+- `public/exam-manager/index.php` — ExamPrep overview: exams, item bank health, results
+- `public/exam-manager/item-bank.php` — Exam item bank
+- `public/exam-manager/mocks.php` — Scheduled national mocks
+- `public/exam-manager/results.php` — Results and item analysis
 - `public/handlers/mock-schedule.php` — POST handler: mock schedule
-- `public/learn/examprep/cbt.php` — CBT simulator (?id=): server timer, navigator, autosave
+- `public/learn/examprep/cbt.php` — CBT simulator with server timer and autosave
 - `public/learn/examprep/index.php` — My exams and readiness
 - `public/learn/examprep/mocks.php` — Mock blueprints by exam
-- `public/learn/examprep/report.php` — Mock report (?id=): sections, gaps, add to roadmap
+- `public/learn/examprep/report.php` — Mock report: sections, gaps, add to roadmap
 - `public/teach/mocks.php` — Schedule class mocks
 - `tests/E2E/cbt-mock.spec.js` — Playwright journey: cbt-mock
 - `tests/Feature/Api/Api_V1_ExamprepApiTest.php` — Feature tests for public/api/v1/examprep/*
-- `tests/Feature/Pages/Admin_ExamsPageTest.php` — Feature test for /admin/exams
-- `tests/Feature/Pages/Learn_Examprep_CbtPageTest.php` — Feature test for /learn/examprep/cbt
-- `tests/Feature/Pages/Learn_Examprep_IndexPageTest.php` — Feature test for /learn/examprep
-- `tests/Feature/Pages/Learn_Examprep_MocksPageTest.php` — Feature test for /learn/examprep/mocks
-- `tests/Feature/Pages/Learn_Examprep_ReportPageTest.php` — Feature test for /learn/examprep/report
-- `tests/Feature/Pages/Teach_MocksPageTest.php` — Feature test for /teach/mocks
 - `tests/Unit/ExamprepFunctionsTest.php` — Unit tests for includes/examprep_functions.php
 
 ## Step 2.2 — Realtime server and MindGames v1
 
 **Done when:** 500 concurrent games; server rejects illegal moves
 
-48 files:
+43 files:
 
 - `content/mindgames/chess/README.md` — MindGames content: Chess
 - `content/mindgames/qmaths/README.md` — MindGames content: Q-Maths Quest
@@ -975,7 +971,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/games/chess_functions.php` — Chess rules (server-authoritative)
 - `includes/games/qmaths_functions.php` — Q-Maths Quest rules
 - `includes/mindgames_functions.php` — Ratings (Glicko-2), games, puzzles, tournaments, matchmaking
-- `public/admin/games.php` — Puzzles and tournaments
 - `public/api/v1/mindgames/game-ticket.php` — JSON endpoint: mindgames/game-ticket
 - `public/api/v1/mindgames/games.php` — JSON endpoint: mindgames/games
 - `public/api/v1/mindgames/matchmaking-tickets.php` — JSON endpoint: mindgames/matchmaking-tickets
@@ -986,7 +981,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/chess-board.js` — Chess board UI
 - `public/assets/js/qmaths.js` — Q-Maths UI
 - `public/assets/js/realtime-client.js` — WebSocket client
-- `public/play/chess/game.php` — Chess game (?id=) over WebSocket
+- `public/game-manager/index.php` — Games and competitions overview
+- `public/game-manager/leagues.php` — Weekly leagues
+- `public/game-manager/puzzles.php` — Chess puzzles and daily puzzles
+- `public/game-manager/tournaments.php` — Tournaments
+- `public/play/chess/game.php` — Live chess game over WebSocket
 - `public/play/chess/index.php` — Chess lobby: vs AI, casual, rated
 - `public/play/chess/puzzles.php` — Daily and themed puzzles
 - `public/play/index.php` — MindGames hub
@@ -999,14 +998,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `services/realtime/server.php` — PHP Workerman WebSocket server entry point
 - `tests/E2E/chess-game.spec.js` — Playwright journey: chess-game
 - `tests/Feature/Api/Api_V1_MindgamesApiTest.php` — Feature tests for public/api/v1/mindgames/*
-- `tests/Feature/Pages/Admin_GamesPageTest.php` — Feature test for /admin/games
-- `tests/Feature/Pages/Play_Chess_GamePageTest.php` — Feature test for /play/chess/game
-- `tests/Feature/Pages/Play_Chess_IndexPageTest.php` — Feature test for /play/chess
-- `tests/Feature/Pages/Play_Chess_PuzzlesPageTest.php` — Feature test for /play/chess/puzzles
-- `tests/Feature/Pages/Play_IndexPageTest.php` — Feature test for /play
-- `tests/Feature/Pages/Play_LeaguesPageTest.php` — Feature test for /play/leagues
-- `tests/Feature/Pages/Play_QmathsPageTest.php` — Feature test for /play/qmaths
-- `tests/Feature/Pages/Play_TournamentsPageTest.php` — Feature test for /play/tournaments
 - `tests/Unit/ChessFunctionsTest.php` — Unit tests for includes/games/chess_functions.php
 - `tests/Unit/MindgamesFunctionsTest.php` — Unit tests for includes/mindgames_functions.php
 - `tests/Unit/QmathsFunctionsTest.php` — Unit tests for includes/games/qmaths_functions.php
@@ -1015,7 +1006,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Eval gate passed; AI off during CBT/contests; egress blocked
 
-63 files:
+61 files:
 
 - `ai-gateway/evals/african-languages/README.md` — Eval set: african-languages
 - `ai-gateway/evals/answer-leak/README.md` — Eval set: answer-leak
@@ -1065,27 +1056,25 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations_ai/003_create_rag_eval_runs.sql` — Create table rag_eval_runs in the iqskool_ai database (VECTOR)
 - `docs/ai-integration.md` — Self-hosted AI integration (D19)
 - `includes/ai_functions.php` — Calls to the internal self-hosted AI gateway only
-- `public/admin/ai.php` — Model deployments, prompts, evals, safety review
+- `public/admin/ai.php` — Self-hosted model deployments, prompts, evals
 - `public/admin/api/v1/ai.php` — JSON endpoint: v1/ai
 - `public/api/v1/ai/tutor-conversations.php` — JSON endpoint: ai/tutor-conversations
 - `public/api/v1/ai/tutor-messages.php` — JSON endpoint: ai/tutor-messages
 - `public/api/v1/studymate/homework-scans.php` — JSON endpoint: studymate/homework-scans
 - `public/api/v1/techkids/code-feedback.php` — JSON endpoint: techkids/code-feedback
 - `public/assets/js/ai-stream.js` — SSE client for AI replies
-- `public/learn/studymate/helper.php` — Self-hosted AI Socratic tutor
-- `public/parent/ai.php` — Enable/disable AI tutor, usage
+- `public/learn/studymate/helper.php` — Self-hosted Socratic AI tutor (13+, guardian-enabled)
+- `public/parent/ai.php` — Turn the AI study helper on or off, see usage
+- `public/safeguarding/ai-review.php` — AI tutor safety flags
 - `services/workers/ai_batch_worker.php` — Nightly AI batch jobs
 - `tests/Feature/Api/Api_V1_AiApiTest.php` — Feature tests for public/api/v1/ai/*
-- `tests/Feature/Pages/Admin_AiPageTest.php` — Feature test for /admin/ai
-- `tests/Feature/Pages/Learn_Studymate_HelperPageTest.php` — Feature test for /learn/studymate/helper
-- `tests/Feature/Pages/Parent_AiPageTest.php` — Feature test for /parent/ai
 - `tests/Unit/AiFunctionsTest.php` — Unit tests for includes/ai_functions.php
 
 ## Step 2.4 — EdNet v1
 
 **Done when:** Plan with AI, assign resource, approve report comments, verify certificate
 
-83 files:
+71 files:
 
 - `content/ednet/cpd/ai-in-the-classroom/README.md` — EdNet CPD course: Ai In The Classroom
 - `content/ednet/cpd/assessment-and-marking/README.md` — EdNet CPD course: Assessment And Marking
@@ -1129,42 +1118,30 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/ednet/resource-assign.php` — JSON endpoint: ednet/resource-assign
 - `public/api/v1/ednet/resources.php` — JSON endpoint: ednet/resources
 - `public/api/v1/public/credential-verify.php` — JSON endpoint: public/credential-verify
+- `public/author/ednet.php` — CPD courses and teacher resources
 - `public/handlers/cpd-enrol.php` — POST handler: cpd enrol
 - `public/handlers/lesson-plan-save.php` — POST handler: lesson plan save
 - `public/handlers/practicum-submit.php` — POST handler: practicum submit
 - `public/handlers/report-comment-approve.php` — POST handler: report comment approve
 - `public/handlers/resource-assign.php` — POST handler: resource assign
 - `public/handlers/resource-contribute.php` — POST handler: resource contribute
-- `public/teach/ai/worksheet.php` — AI worksheet/quiz draft
+- `public/teach/ai/worksheet.php` — AI worksheet and quiz draft
 - `public/teach/certificates.php` — My credentials
-- `public/teach/collections.php` — Collections
-- `public/teach/cpd/course.php` — CPD course (?slug=)
+- `public/teach/collections.php` — My collections
+- `public/teach/cpd/course.php` — CPD course
 - `public/teach/cpd/index.php` — CPD course catalogue
 - `public/teach/gradebook.php` — Gradebook
 - `public/teach/growth.php` — Growth dashboard
-- `public/teach/lesson-plans.php` — Lesson plans + AI draft
+- `public/teach/lesson-plans.php` — Lesson plans with self-hosted AI draft
 - `public/teach/planner.php` — Planner and timetable
 - `public/teach/report-comments.php` — Report-card comment drafts
-- `public/teach/resource.php` — Resource detail, download, assign (?id=)
+- `public/teach/resource.php` — Resource detail, download and assign
 - `public/teach/resources.php` — Resource library
 - `public/verify-certificate.php` — Public certificate and credential verification
 - `scripts/credential-expiry.php` — Credential expiry reminders
 - `templates/emails/certificate-issued.php` — Email template: certificate-issued
 - `tests/E2E/ednet-lesson-plan.spec.js` — Playwright journey: ednet-lesson-plan
 - `tests/Feature/Api/Api_V1_EdnetApiTest.php` — Feature tests for public/api/v1/ednet/*
-- `tests/Feature/Pages/Admin_EdnetPageTest.php` — Feature test for /admin/ednet
-- `tests/Feature/Pages/Teach_Ai_WorksheetPageTest.php` — Feature test for /teach/ai/worksheet
-- `tests/Feature/Pages/Teach_CertificatesPageTest.php` — Feature test for /teach/certificates
-- `tests/Feature/Pages/Teach_CollectionsPageTest.php` — Feature test for /teach/collections
-- `tests/Feature/Pages/Teach_Cpd_CoursePageTest.php` — Feature test for /teach/cpd/course
-- `tests/Feature/Pages/Teach_Cpd_IndexPageTest.php` — Feature test for /teach/cpd
-- `tests/Feature/Pages/Teach_GradebookPageTest.php` — Feature test for /teach/gradebook
-- `tests/Feature/Pages/Teach_GrowthPageTest.php` — Feature test for /teach/growth
-- `tests/Feature/Pages/Teach_LessonPlansPageTest.php` — Feature test for /teach/lesson-plans
-- `tests/Feature/Pages/Teach_PlannerPageTest.php` — Feature test for /teach/planner
-- `tests/Feature/Pages/Teach_ReportCommentsPageTest.php` — Feature test for /teach/report-comments
-- `tests/Feature/Pages/Teach_ResourcePageTest.php` — Feature test for /teach/resource
-- `tests/Feature/Pages/Teach_ResourcesPageTest.php` — Feature test for /teach/resources
 - `tests/Feature/Pages/VerifyCertificatePageTest.php` — Feature test for /verify-certificate
 - `tests/Unit/EdnetCpdFunctionsTest.php` — Unit tests for includes/ednet_cpd_functions.php
 - `tests/Unit/EdnetCredentialsFunctionsTest.php` — Unit tests for includes/ednet_credentials_functions.php
@@ -1175,24 +1152,21 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 600-learner school invoiced ₦2,100,000/year; seats reassignable
 
-18 files:
+15 files:
 
 - `includes/payments/flutterwave_functions.php` — Flutterwave adapter
 - `includes/school_functions.php` — Seats, school billing, reports
 - `public/api/v1/school/invoices.php` — JSON endpoint: school/invoices
 - `public/api/v1/school/seats.php` — JSON endpoint: school/seats
+- `public/finance/invoices.php` — School invoices and purchase orders
 - `public/handlers/school-quote-request.php` — POST handler: school quote request
 - `public/handlers/seats-assign.php` — POST handler: seats assign
-- `public/school/billing.php` — Invoices, PO, per-term billing
+- `public/school/billing.php` — Invoices, purchase orders, per-term billing
 - `public/school/data.php` — Exports and data-processing agreement
 - `public/school/reports.php` — Reports by class and subject
-- `public/school/seats.php` — Seats at ₦3,500 per learner per year
+- `public/school/seats.php` — Seats at the school price per learner per year
 - `public/webhooks/flutterwave.php` — Inbound flutterwave webhook (verify signature, store raw, process idempotently)
 - `tests/Feature/Api/Api_V1_SchoolApiTest.php` — Feature tests for public/api/v1/school/*
-- `tests/Feature/Pages/School_BillingPageTest.php` — Feature test for /school/billing
-- `tests/Feature/Pages/School_DataPageTest.php` — Feature test for /school/data
-- `tests/Feature/Pages/School_ReportsPageTest.php` — Feature test for /school/reports
-- `tests/Feature/Pages/School_SeatsPageTest.php` — Feature test for /school/seats
 - `tests/Unit/FlutterwaveFunctionsTest.php` — Unit tests for includes/payments/flutterwave_functions.php
 - `tests/Unit/SchoolFunctionsTest.php` — Unit tests for includes/school_functions.php
 
@@ -1200,7 +1174,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Every endpoint tested against openapi.yaml
 
-9 files:
+8 files:
 
 - `database/migrations/129_create_acc_api_tokens.sql` — Create table acc_api_tokens
 - `database/migrations/130_create_sys_webhook_subscriptions.sql` — Create table sys_webhook_subscriptions
@@ -1210,13 +1184,12 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/account/api-tokens.php` — App tokens (adults only)
 - `public/api/v1/auth/app-tokens.php` — JSON endpoint: auth/app-tokens
 - `public/api/v1/webhook-subscriptions.php` — JSON endpoint: v1/webhook-subscriptions
-- `tests/Feature/Pages/Account_ApiTokensPageTest.php` — Feature test for /account/api-tokens
 
 ## Step 2.7 — Resource Hub (eBooks, software, ed-tools; own and affiliate)
 
 **Done when:** Own eBooks readable offline; affiliate catalogue with disclosures; affiliate links shown to adults only; commissions reconciled
 
-41 files:
+35 files:
 
 - `content/resource-hub/README.md` — Resource Hub catalogue policy
 - `content/resource-hub/affiliates/README.md` — Affiliate partner programme
@@ -1232,39 +1205,33 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/170_create_rs_reading_progress.sql` — Create table rs_reading_progress
 - `docs/resource-hub.md` — Resource Hub module and affiliate policy
 - `includes/affiliate_functions.php` — Affiliate partners, adult-only click tracking, conversions, commissions
-- `public/admin/affiliates.php` — Affiliate partners, clicks, conversions, commission reconciliation
-- `public/admin/resource-hub.php` — Resource Hub catalogue, safety review, licences
+- `public/admin/resource-hub.php` — Catalogue, safety review and licences
 - `public/api/v1/resource-hub/affiliate-click.php` — JSON endpoint: resource-hub/affiliate-click
 - `public/api/v1/resource-hub/item.php` — JSON endpoint: resource-hub/item
 - `public/api/v1/resource-hub/items.php` — JSON endpoint: resource-hub/items
 - `public/api/v1/resource-hub/library.php` — JSON endpoint: resource-hub/library
 - `public/api/v1/resource-hub/licence-keys.php` — JSON endpoint: resource-hub/licence-keys
 - `public/api/v1/resource-hub/reading-progress.php` — JSON endpoint: resource-hub/reading-progress
+- `public/author/ebooks.php` — eBooks and workbooks for the Resource Hub
+- `public/finance/affiliates.php` — Affiliate partners, clicks, conversions, commission
 - `public/handlers/affiliate-conversions-import.php` — POST handler: affiliate conversions import
 - `public/handlers/affiliate-partner-save.php` — POST handler: affiliate partner save
 - `public/handlers/library-grant.php` — POST handler: library grant
 - `public/handlers/resource-item-review.php` — POST handler: resource item review
 - `public/handlers/resource-item-save.php` — POST handler: resource item save
 - `public/handlers/resource-purchase.php` — POST handler: resource purchase
-- `public/library/index.php` — My library: eBooks, workbooks, software and tools I can use
-- `public/library/read.php` — eBook reader (?id=): read-aloud, offline, progress
-- `public/library/tool.php` — Launch a software or ed-tool item (?id=) with its licence
-- `public/parent/library.php` — Approve and buy Resource Hub items for each child
+- `public/library/index.php` — eBooks, workbooks, software and tools I can use
+- `public/library/read.php` — eBook reader with read-aloud and offline
+- `public/library/tool.php` — Launch a software or ed-tool item with its licence
 - `public/webhooks/affiliate-postback.php` — Inbound affiliate-postback webhook (verify signature, store raw, process idempotently)
 - `tests/Feature/Api/Api_V1_ResourceHubApiTest.php` — Feature tests for public/api/v1/resource-hub/*
-- `tests/Feature/Pages/Admin_AffiliatesPageTest.php` — Feature test for /admin/affiliates
-- `tests/Feature/Pages/Admin_ResourceHubPageTest.php` — Feature test for /admin/resource-hub
-- `tests/Feature/Pages/Library_IndexPageTest.php` — Feature test for /library
-- `tests/Feature/Pages/Library_ReadPageTest.php` — Feature test for /library/read
-- `tests/Feature/Pages/Library_ToolPageTest.php` — Feature test for /library/tool
-- `tests/Feature/Pages/Parent_LibraryPageTest.php` — Feature test for /parent/library
 - `tests/Unit/AffiliateFunctionsTest.php` — Unit tests for includes/affiliate_functions.php
 
 ## Step 3.1 — Olympiad
 
 **Done when:** Season 1 end to end; 10,000 contestants in load test
 
-56 files:
+53 files:
 
 - `content/olympiad/README.md` — Olympiad seasons, problem sets and rules
 - `database/migrations/132_create_ol_seasons.sql` — Create table ol_seasons
@@ -1281,7 +1248,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/143_create_ol_sponsors.sql` — Create table ol_sponsors
 - `includes/olympiad_functions.php` — Contests, registrations, submissions, results, integrity, certificates
 - `public/admin/api/v1/olympiad.php` — JSON endpoint: v1/olympiad
-- `public/admin/olympiad.php` — Seasons, contests, integrity review
 - `public/api/v1/olympiad/certificates.php` — JSON endpoint: olympiad/certificates
 - `public/api/v1/olympiad/contests.php` — JSON endpoint: olympiad/contests
 - `public/api/v1/olympiad/daily-challenge.php` — JSON endpoint: olympiad/daily-challenge
@@ -1293,34 +1259,32 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/olympiad/teams.php` — JSON endpoint: olympiad/teams
 - `public/api/v1/public/certificate-verify.php` — JSON endpoint: public/certificate-verify
 - `public/assets/js/contest.js` — Live contest UI
+- `public/game-manager/contests.php` — Contests
+- `public/game-manager/integrity.php` — Fair-play and integrity review
+- `public/game-manager/ratings.php` — Ratings and leaderboards
+- `public/game-manager/seasons.php` — Olympiad seasons
 - `public/handlers/appeal-submit.php` — POST handler: appeal submit
 - `public/handlers/judge-mark.php` — POST handler: judge mark
 - `public/handlers/olympiad-register.php` — POST handler: olympiad register
 - `public/judge/appeals.php` — Appeals
-- `public/judge/index.php` — Judge home
-- `public/judge/marking.php` — Marking
-- `public/judge/papers.php` — Assigned papers
+- `public/judge/index.php` — Judge home: assigned contests and deadlines
+- `public/judge/marking.php` — Marking with rubric
+- `public/judge/papers.php` — Assigned papers (anonymised)
 - `public/leaderboard.php` — Public leaderboards (display names only)
-- `public/learn/olympiad/contest.php` — Live contest (?id=), secure mode
-- `public/learn/olympiad/index.php` — Daily challenge, my contests
+- `public/learn/olympiad/contest.php` — Live contest in secure mode
+- `public/learn/olympiad/index.php` — Daily challenge and my contests
 - `public/olympiad/event.php` — Public Olympiad event (?slug=)
 - `public/school/olympiad.php` — Olympiad teams and entries
-- `public/sponsor.php` — Funded seats and prizes, impact
+- `public/sponsor/impact.php` — Impact report (aggregated, no child data)
+- `public/sponsor/index.php` — Funded seats, prizes and impact
+- `public/sponsor/prizes.php` — Olympiad prizes
+- `public/sponsor/seats.php` — Seats you fund and where they go
 - `services/realtime/rooms/contest_room.php` — Live contest room
 - `templates/emails/contest-result.php` — Email template: contest-result
 - `tests/E2E/olympiad-contest.spec.js` — Playwright journey: olympiad-contest
 - `tests/Feature/Api/Api_V1_OlympiadApiTest.php` — Feature tests for public/api/v1/olympiad/*
-- `tests/Feature/Pages/Admin_OlympiadPageTest.php` — Feature test for /admin/olympiad
-- `tests/Feature/Pages/Judge_AppealsPageTest.php` — Feature test for /judge/appeals
-- `tests/Feature/Pages/Judge_IndexPageTest.php` — Feature test for /judge
-- `tests/Feature/Pages/Judge_MarkingPageTest.php` — Feature test for /judge/marking
-- `tests/Feature/Pages/Judge_PapersPageTest.php` — Feature test for /judge/papers
 - `tests/Feature/Pages/LeaderboardPageTest.php` — Feature test for /leaderboard
-- `tests/Feature/Pages/Learn_Olympiad_ContestPageTest.php` — Feature test for /learn/olympiad/contest
-- `tests/Feature/Pages/Learn_Olympiad_IndexPageTest.php` — Feature test for /learn/olympiad
 - `tests/Feature/Pages/Olympiad_EventPageTest.php` — Feature test for /olympiad/event
-- `tests/Feature/Pages/School_OlympiadPageTest.php` — Feature test for /school/olympiad
-- `tests/Feature/Pages/SponsorPageTest.php` — Feature test for /sponsor
 - `tests/Unit/OlympiadFunctionsTest.php` — Unit tests for includes/olympiad_functions.php
 
 ## Step 3.2 — Code runner and TechKids Elite/Genius
@@ -1348,7 +1312,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Server replay for stars; tile bag never sent to client
 
-30 files:
+27 files:
 
 - `content/mindgames/qcode/README.md` — MindGames content: Q-Code Quest
 - `content/mindgames/qlang/README.md` — MindGames content: Q-Lang
@@ -1360,7 +1324,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/games/qcode_functions.php` — Q-Code interpreter for server replay
 - `includes/games/qlang_functions.php` — Q-Lang decks and scoring
 - `includes/games/wordtile_functions.php` — Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon
-- `public/admin/quests.php` — Quest level editor
 - `public/api/v1/mindgames/qlang-decks.php` — JSON endpoint: mindgames/qlang-decks
 - `public/api/v1/mindgames/qlang-pronunciation.php` — JSON endpoint: mindgames/qlang-pronunciation
 - `public/api/v1/mindgames/quest-levels.php` — JSON endpoint: mindgames/quest-levels
@@ -1369,14 +1332,12 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/qcode.js` — Q-Code level UI and interpreter
 - `public/assets/js/qlang.js` — Q-Lang UI
 - `public/assets/js/words.js` — Word-tile game UI
+- `public/game-manager/quests.php` — Q-Maths, Q-Code and Q-Lang level editor
+- `public/game-manager/words.php` — Word-tile dictionaries per band
 - `public/play/qcode.php` — Q-Code Quest worlds and levels
-- `public/play/qlang.php` — Q-Lang: phonics, spelling, Yoruba, Igbo, Hausa, French
-- `public/play/words.php` — Original word-tile game
+- `public/play/qlang.php` — Phonics, spelling, Yoruba, Igbo, Hausa, French
+- `public/play/words.php` — Original IQSkool word-tile game
 - `services/realtime/rooms/words_room.php` — Word-tile game room
-- `tests/Feature/Pages/Admin_QuestsPageTest.php` — Feature test for /admin/quests
-- `tests/Feature/Pages/Play_QcodePageTest.php` — Feature test for /play/qcode
-- `tests/Feature/Pages/Play_QlangPageTest.php` — Feature test for /play/qlang
-- `tests/Feature/Pages/Play_WordsPageTest.php` — Feature test for /play/words
 - `tests/Unit/QcodeFunctionsTest.php` — Unit tests for includes/games/qcode_functions.php
 - `tests/Unit/QlangFunctionsTest.php` — Unit tests for includes/games/qlang_functions.php
 - `tests/Unit/WordtileFunctionsTest.php` — Unit tests for includes/games/wordtile_functions.php
@@ -1385,7 +1346,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 5 schools complete an appraisal cycle; learners blocked from Ed-Connect
 
-63 files:
+52 files:
 
 - `ai-gateway/prompts/ednet.appraisal_summary.txt` — Prompt template ednet.appraisal_summary (text in docs/PROMPT_LOG.md Part B)
 - `database/migrations/148_create_en_appraisal_frameworks.sql` — Create table en_appraisal_frameworks
@@ -1402,7 +1363,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/159_create_en_applications.sql` — Create table en_applications
 - `includes/ednet_appraisal_functions.php` — Frameworks, cycles, observations, sign-off (no automated scoring)
 - `includes/ednet_connect_functions.php` — Profiles, communities, mentoring, events, jobs
-- `public/admin/moderation.php` — Ed-Connect moderation
 - `public/api/v1/ednet/appeals.php` — JSON endpoint: ednet/appeals
 - `public/api/v1/ednet/appraisal-cycles.php` — JSON endpoint: ednet/appraisal-cycles
 - `public/api/v1/ednet/appraisal-frameworks.php` — JSON endpoint: ednet/appraisal-frameworks
@@ -1427,6 +1387,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/mentorship-request.php` — POST handler: mentorship request
 - `public/handlers/observation-save.php` — POST handler: observation save
 - `public/handlers/post-create.php` — POST handler: post create
+- `public/safeguarding/moderation.php` — Ed-Connect and chat moderation
 - `public/school/appraisal/cycles.php` — Appraisal cycles
 - `public/school/appraisal/frameworks.php` — Appraisal frameworks
 - `public/school/appraisal/observe.php` — Lesson observation form (offline-capable)
@@ -1437,17 +1398,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/teach/jobs.php` — Job board
 - `public/teach/mentoring.php` — Mentoring
 - `public/teach/profile.php` — Verified educator profile
-- `tests/Feature/Pages/Admin_ModerationPageTest.php` — Feature test for /admin/moderation
-- `tests/Feature/Pages/School_Appraisal_CyclesPageTest.php` — Feature test for /school/appraisal/cycles
-- `tests/Feature/Pages/School_Appraisal_FrameworksPageTest.php` — Feature test for /school/appraisal/frameworks
-- `tests/Feature/Pages/School_Appraisal_ObservePageTest.php` — Feature test for /school/appraisal/observe
-- `tests/Feature/Pages/School_StaffCpdPageTest.php` — Feature test for /school/staff-cpd
-- `tests/Feature/Pages/Teach_AppraisalPageTest.php` — Feature test for /teach/appraisal
-- `tests/Feature/Pages/Teach_ConnectPageTest.php` — Feature test for /teach/connect
-- `tests/Feature/Pages/Teach_EventsPageTest.php` — Feature test for /teach/events
-- `tests/Feature/Pages/Teach_JobsPageTest.php` — Feature test for /teach/jobs
-- `tests/Feature/Pages/Teach_MentoringPageTest.php` — Feature test for /teach/mentoring
-- `tests/Feature/Pages/Teach_ProfilePageTest.php` — Feature test for /teach/profile
 - `tests/Unit/EdnetAppraisalFunctionsTest.php` — Unit tests for includes/ednet_appraisal_functions.php
 - `tests/Unit/EdnetConnectFunctionsTest.php` — Unit tests for includes/ednet_connect_functions.php
 
@@ -1455,7 +1405,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Partner roster sync works; GBP/USD checkout works
 
-80 files:
+86 files:
 
 - `docs/integrations.md` — Integrations (P20)
 - `includes/partner_functions.php` — Partner tokens, OneRoster, LTI
@@ -1464,6 +1414,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/fr/auth.php` — Translations (fr) — auth
 - `lang/fr/bands.php` — Translations (fr) — bands
 - `lang/fr/common.php` — Translations (fr) — common
+- `lang/fr/dashboard.php` — Translations (fr) — dashboard
 - `lang/fr/help.php` — Translations (fr) — help
 - `lang/fr/learner.php` — Translations (fr) — learner
 - `lang/fr/legal.php` — Translations (fr) — legal
@@ -1475,6 +1426,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/ha/auth.php` — Translations (ha) — auth
 - `lang/ha/bands.php` — Translations (ha) — bands
 - `lang/ha/common.php` — Translations (ha) — common
+- `lang/ha/dashboard.php` — Translations (ha) — dashboard
 - `lang/ha/help.php` — Translations (ha) — help
 - `lang/ha/learner.php` — Translations (ha) — learner
 - `lang/ha/legal.php` — Translations (ha) — legal
@@ -1486,6 +1438,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/ig/auth.php` — Translations (ig) — auth
 - `lang/ig/bands.php` — Translations (ig) — bands
 - `lang/ig/common.php` — Translations (ig) — common
+- `lang/ig/dashboard.php` — Translations (ig) — dashboard
 - `lang/ig/help.php` — Translations (ig) — help
 - `lang/ig/learner.php` — Translations (ig) — learner
 - `lang/ig/legal.php` — Translations (ig) — legal
@@ -1497,6 +1450,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/pcm/auth.php` — Translations (pcm) — auth
 - `lang/pcm/bands.php` — Translations (pcm) — bands
 - `lang/pcm/common.php` — Translations (pcm) — common
+- `lang/pcm/dashboard.php` — Translations (pcm) — dashboard
 - `lang/pcm/help.php` — Translations (pcm) — help
 - `lang/pcm/learner.php` — Translations (pcm) — learner
 - `lang/pcm/legal.php` — Translations (pcm) — legal
@@ -1508,6 +1462,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/sw/auth.php` — Translations (sw) — auth
 - `lang/sw/bands.php` — Translations (sw) — bands
 - `lang/sw/common.php` — Translations (sw) — common
+- `lang/sw/dashboard.php` — Translations (sw) — dashboard
 - `lang/sw/help.php` — Translations (sw) — help
 - `lang/sw/learner.php` — Translations (sw) — learner
 - `lang/sw/legal.php` — Translations (sw) — legal
@@ -1519,6 +1474,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/yo/auth.php` — Translations (yo) — auth
 - `lang/yo/bands.php` — Translations (yo) — bands
 - `lang/yo/common.php` — Translations (yo) — common
+- `lang/yo/dashboard.php` — Translations (yo) — dashboard
 - `lang/yo/help.php` — Translations (yo) — help
 - `lang/yo/learner.php` — Translations (yo) — learner
 - `lang/yo/legal.php` — Translations (yo) — legal
@@ -1559,7 +1515,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Per-feature gates
 
-27 files:
+23 files:
 
 - `database/migrations/160_create_en_tutors.sql` — Create table en_tutors
 - `database/migrations/161_create_en_bookings.sql` — Create table en_bookings
@@ -1571,20 +1527,16 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/ednet/payouts.php` — JSON endpoint: ednet/payouts
 - `public/api/v1/ednet/tutor-listing.php` — JSON endpoint: ednet/tutor-listing
 - `public/api/v1/ednet/tutors.php` — JSON endpoint: ednet/tutors
-- `public/creator.php` — Creator drafts, review status, sales
+- `public/author/earnings.php` — Royalties and sales
+- `public/finance/payouts.php` — Tutor and author payouts
 - `public/handlers/booking-create.php` — POST handler: booking create
 - `public/handlers/tutor-listing-save.php` — POST handler: tutor listing save
 - `public/parent/tutors.php` — Find and book Ed-Connect tutors
-- `public/tutor/index.php` — Tutor home
+- `public/tutor/index.php` — Tutor home: bookings, earnings, reviews
 - `public/tutor/listing.php` — Marketplace listing
 - `public/tutor/payouts.php` — Payouts
-- `public/tutor/schedule.php` — Schedule
+- `public/tutor/reviews.php` — Ratings and reviews from parents
+- `public/tutor/schedule.php` — Availability and schedule
 - `public/tutor/sessions.php` — Sessions
-- `tests/Feature/Pages/CreatorPageTest.php` — Feature test for /creator
-- `tests/Feature/Pages/Parent_TutorsPageTest.php` — Feature test for /parent/tutors
-- `tests/Feature/Pages/Tutor_IndexPageTest.php` — Feature test for /tutor
-- `tests/Feature/Pages/Tutor_ListingPageTest.php` — Feature test for /tutor/listing
-- `tests/Feature/Pages/Tutor_PayoutsPageTest.php` — Feature test for /tutor/payouts
-- `tests/Feature/Pages/Tutor_SchedulePageTest.php` — Feature test for /tutor/schedule
-- `tests/Feature/Pages/Tutor_SessionsPageTest.php` — Feature test for /tutor/sessions
+- `public/tutor/students.php` — Learners I teach (guardian-approved)
 - `tests/Unit/EdnetMarketplaceFunctionsTest.php` — Unit tests for includes/ednet_marketplace_functions.php

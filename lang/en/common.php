@@ -9,7 +9,7 @@ return [
     'nav' => [
         'label' => 'Main navigation', 'menu' => 'Menu', 'products' => 'Products', 'pricing' => 'Pricing',
         'parents' => 'For parents', 'schools' => 'For schools', 'teachers' => 'For teachers',
-        'login' => 'Log in', 'start' => 'Start free', 'waitlist' => 'Join the pilot', 'search' => 'Search',
+        'login' => 'Log in', 'dashboard' => 'My dashboard', 'start' => 'Start free', 'waitlist' => 'Join the pilot', 'search' => 'Search',
     ],
     'modules' => [
         'studymate' => ['name' => 'StudyMate', 'tagline' => 'Top your class', 'description' => 'Personalised practice for Elementary, Middle School, High School and A-Level.'],

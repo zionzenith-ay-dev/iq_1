@@ -13,4 +13,9 @@
 <?php foreach (['/pricing' => 'pricing', '/parents' => 'parents', '/schools' => 'schools', '/teachers' => 'teachers', '/search' => 'search'] as $href => $key): ?>
   <a href="<?= e($href) ?>"<?= current_path() === $href ? ' aria-current="page"' : '' ?>><?= e(t("common.nav.$key")) ?></a>
 <?php endforeach; ?>
-<a class="btn btn--primary site-nav__cta" href="<?= e($ctaUrl) ?>"><?= e($ctaLabel) ?></a>
+<?php if (($navUser = current_user()) !== null): ?>
+  <a class="btn btn--primary site-nav__cta" href="<?= e(auth_home_path()) ?>"><?= e(t('common.nav.dashboard')) ?></a>
+<?php else: ?>
+  <a href="/login"<?= current_path() === '/login' ? ' aria-current="page"' : '' ?>><?= e(t('common.nav.login')) ?></a>
+  <a class="btn btn--primary site-nav__cta" href="<?= e($ctaUrl) ?>"><?= e($ctaLabel) ?></a>
+<?php endif; ?>

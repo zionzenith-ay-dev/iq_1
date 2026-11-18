@@ -4,7 +4,7 @@
 
 IQSkool is an EdTech SaaS for learners aged **5–18** in Nigeria, the rest of Africa and the diaspora, and for the educators who teach them. It brings together personal study paths, real tech projects, exam practice, brain games, competitions, teacher growth tools and a library of trusted learning resources.
 
-> **Status (November 2026):** pre-launch. The public website, database foundation and local development stack are built and tested. Signed-in areas (learning, dashboards, payments) are being built step by step; their pages answer *501 "not built yet"* until then. Launch in Nigeria is planned for **19 April 2027** — see [docs/a0_dev.md](docs/a0_dev.md).
+> **Status (November 2026):** pre-launch. The public website, database foundation, local development stack, **secure sign-up and sign-in** (email verification, Google / Facebook / LinkedIn, guardian approval, staff 2FA) and **dashboards for every role** (164 pages with a premium sidebar) are built and tested. The tools inside each dashboard page are built step by step; until then each page shows its purpose and planned features. Launch in Nigeria is planned for **19 April 2027** — see [docs/a0_dev.md](docs/a0_dev.md).
 
 ## Modules
 
@@ -35,7 +35,7 @@ PHP 8.3 + MariaDB 11.8, server-rendered pages, **no framework** · Redis · Ngin
 
 ## Quick start (Docker)
 
-You need Git, Docker with Compose v2, and `make`. Full guide, the no-Docker option and a 10-minute manual test plan: **[docs/local-setup.md](docs/local-setup.md)**.
+You need Git, Docker with Compose v2, and `make`. Full guide, the no-Docker option (B), the **Composer option (C)** and a manual test plan: **[docs/local-setup.md](docs/local-setup.md)**.
 
 ```bash
 git clone https://github.com/zionzenith-ay-dev/iq_1.git iqskool
@@ -63,9 +63,29 @@ Open **http://localhost:8080**, then check every public page automatically:
 make smoke
 ```
 
-Expected: `All checks passed (70 URLs).` Other commands: `make help`.
+Expected: `All checks passed (74 URLs).` Emails the site sends (verification, reset, guardian approval) appear in Mailpit at **http://localhost:8025**. Other commands: `make help`.
 
-**Demo logins:** none yet — sign-in arrives in step 0.7. Demo seeds currently add sample Resource Hub items (clearly marked "Sample") so the catalogue can be tested.
+## Quick start (Composer, no Docker)
+
+With PHP 8.3, MariaDB 11.8 and Composer 2 (create the `iqskool` database and user first — see local-setup §3):
+
+```bash
+composer install
+```
+
+```bash
+composer setup
+```
+
+```bash
+composer serve
+```
+
+Then `composer smoke`, `composer smoke:auth` and `composer test` in another terminal. All scripts: `composer list` or local-setup §3a.
+
+## Demo logins
+
+After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.test`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.test`. Full table: [local-setup §5](docs/local-setup.md).
 
 ## Project structure
 
@@ -76,7 +96,8 @@ templates/     Layouts and partials
 lang/          Translations (en first; pcm, yo, ig, ha, fr, sw later)
 config/        Settings read from environment variables
 database/      migrations/ (numbered SQL), seeds/ (reference, demo), generated schema/install/upgrade SQL
-scripts/       db-migrate.php, db-seed.php, smoke-test.php, dev-router.php, …
+config/dashboards.json  Every role's sidebar and dashboard pages (single source for PHP and scaffold.py)
+scripts/       db-migrate.php, db-seed.php, smoke-test.php, auth-smoke.php, create-user.php, dev-router.php, dev/ (local helpers)
 services/      Realtime server, workers, code runner (later steps)
 ai-gateway/    Self-hosted AI gateway, prompts, serving configs, evals (step 2.3)
 content/       Curriculum, course, exam and Resource Hub outlines
@@ -95,6 +116,7 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 | [local-setup.md](docs/local-setup.md) | Run and test IQSkool locally |
 | [build-guide.md](docs/build-guide.md) | Conventions and how to add pages, handlers, migrations, modules |
 | [CLIENT_REQUIREMENTS.md](docs/CLIENT_REQUIREMENTS.md) | Requirements, KPIs, pricing, risks, open decisions |
+| [efficiency-and-qa.md](docs/efficiency-and-qa.md) | Duplicates and overlaps to merge or rework; QA checks before every push |
 
 | Product | Architecture and build | Quality and ops | Business |
 |---|---|---|---|
@@ -119,7 +141,8 @@ Prompt history: [PROMPT_LOG.md](docs/PROMPT_LOG.md) · [prompt-feedback.md](docs
 3. Never edit an applied migration — add the next number.
 4. User-facing text goes in `lang/`, prices in the price book.
 5. Children first: follow [safeguarding-and-child-safety.md](docs/safeguarding-and-child-safety.md) for anything a learner can see.
-6. Update the docs a change touches in the same commit; run `make smoke` and `python3 scaffold.py --check` before pushing.
+6. Update the docs a change touches in the same commit; run `make smoke` (or `composer check`) and `python3 scaffold.py --check` before pushing.
+7. One source per fact (prices, dashboards, courses, steps) — see [efficiency-and-qa.md](docs/efficiency-and-qa.md).
 
 ## Licence
 

@@ -48,3 +48,26 @@
 - Wrong role → 403; not related → 404 (don't reveal existence).
 - Demo logins exist **only** on local and staging (`database/seeds/demo/users_per_role.sql`); listed in README.
 - Impersonation by staff is read-only, needs a reason and is audited.
+
+## 5. Dashboards (built in step 0.8)
+
+Every role has its own dashboard with a sidebar; the single source is [`config/dashboards.json`](../config/dashboards.json) (`includes/dashboard_functions.php` renders it; `scaffold.py` generates one page file per entry). People with more than one role switch with **Viewing as** in the sidebar. Account pages (`/account/*`, `/notifications`) are shared by every role; billing and app tokens are adults-only.
+
+| Dashboard role | Home | Sidebar sections | Who |
+|---|---|---|---|
+| Learner | `/learn` | Overview · Learn (StudyMate, TechKids, ExamPrep) · Play and compete · Library | Learners 5–18 |
+| Parent | `/parent` | Overview · Safety and control · Learning extras | Guardians |
+| Teacher | `/teach` | Overview · Classroom · Plan and resources · Growth (EdNet) · Ed-Connect | Teachers |
+| Tutor | `/tutor` | Overview · Marketplace · Teaching tools | Private tutors |
+| School or club | `/school` | Overview · People · Programmes · Billing and data | School admins, club leads |
+| Judge | `/judge` | Olympiad judging | Invited judges |
+| Sponsor | `/sponsor` | Sponsorship | Invited sponsors |
+| Author | `/author` | Overview · Curriculum · Publishing | Content authors (replaces `/creator` and `/admin/content/*`) |
+| Game manager | `/game-manager` | Overview · MindGames · Olympiad | Staff (replaces `/admin/games`, `/admin/olympiad`, `/admin/quests`) |
+| Exam manager | `/exam-manager` | Overview · ExamPrep | Staff (replaces `/admin/exams`) |
+| Safeguarding | `/safeguarding` | Queue, reports, moderation, AI safety, consents, incidents | Staff (DSL team) |
+| Support | `/support` | Tickets, user lookup, schools, help articles | Staff |
+| Finance | `/finance` | Overview, orders, invoices, refunds, payouts, affiliates | Staff |
+| Admin | `/admin` | Overview · People · Catalogue · Platform | Platform admins |
+
+Demo accounts for each: [local-setup.md §5](./local-setup.md).

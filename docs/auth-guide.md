@@ -7,12 +7,14 @@
 
 | Who | Sign-up | Sign-in | Pages |
 |---|---|---|---|
-| Guardian | Email + password or phone OTP (SMS/WhatsApp); verify | Password, email code or phone OTP; optional 2FA | `/register`, `/verify-email`, `/verify-phone`, `/login` |
-| Teacher | Same as guardian; school invite optional | Same | Same |
-| School admin | Register + school verification by staff; **2FA required** | Password + 2FA | `/register`, `/2fa` |
+| Parent / guardian | Email + password then email link, or Google / Facebook / LinkedIn; phone OTP later | Password or social; optional 2FA | `/register`, `/verify-email`, `/login`, `/auth/oauth` |
+| Teacher, private tutor | Same as parent (role chosen on `/register`); school invite optional | Same | Same |
+| School or club admin | Register (organisation name) + verification by staff before seats are sold | Password or social (2FA required before go-live, step 0.10) | `/register`, `/2fa` |
 | Learner 5–12 | Created by guardian (`/children/add`) or school roster | Profile picker + PIN or picture password on a **trusted device**; or class code + picture password | `/child-login`, `/class-login` |
-| Learner 13–18 | Created by guardian/school, or self-register with consent rules | Username + password, or school SSO | `/login` |
-| Staff | Created by admin | SSO + hardware-key 2FA, IP allow-list | `/login` (staff) |
+| Learner 13–17 | Created by guardian/school, or **self-register naming a guardian**: email link, then the guardian approves on `/parent-consent` (creates or confirms the parent account) | Email + password or social, after approval | `/register`, `/parent-consent`, `/login` |
+| Learner 18 | Self-register (no guardian step) | Same | Same |
+| Under 13 | **Cannot self-register**; added by a parent or school | Child login (step 0.7b) | `/children/add`, `/child-login` |
+| Staff, judge, sponsor, author | Invited: `scripts/create-user.php` (later `/admin/users`); never self-registered | Password + **TOTP 2FA required for staff**; no social sign-in for staff | `/login`, `/2fa` |
 | Partner system | Client credentials issued by staff | OAuth2 client credentials → partner token | `/api/partner/v1/oauth-token` |
 
 ## 2. Passwords and secrets
@@ -47,6 +49,26 @@ Google and Apple for adults (OIDC with PKCE). Never for learners under 13.
 
 Sign-ins, failed sign-ins, password/2FA changes, device trust, consent changes and impersonation are written to `aud_audit_log`.
 
-## 10. Not built yet
+## 10. What is built (step 0.7, 18 Nov 2026)
 
-Everything above is planned for step 0.7 ([a0_dev.md](./a0_dev.md)); school SSO in step 2.5; staff WebAuthn in step 0.10.
+| Part | Where | Notes |
+|---|---|---|
+| Registration (parent, student 13–18, teacher, tutor, school, club) | `/register` → `handlers/register.php` → `auth_register()` | Honeypot, rate limit, password rules, terms acceptance, household / tutor / school / club organisation created with the account. An already-registered email gets an "account exists" email instead of an error (no enumeration) |
+| Email verification | `/verify-email`, `acc_email_tokens` | 64-hex token, only its SHA-256 stored, single use, 24 h; resend form |
+| Guardian approval (13–17) | `/parent-consent`, `cns_consents` method `guardian_email_link` | 7-day link; creates or confirms the guardian's account, links `prf_guardian_links`, activates the learner, emails the learner |
+| Sign-in | `/login` → `auth_attempt_login()` | Same response for unknown email and wrong password; one Argon2id verify either way; 8 failures → 15-minute lock; per-IP and per-email limits; rehash on login |
+| Sessions | `auth_login_user()`, `current_user()` | New session ID and CSRF token on sign-in, 2FA and role switch; idle timeout 30 min staff / 12 h others; `after_login` return path (local only) |
+| Staff 2FA | `/2fa`, `acc_mfa_factors` | TOTP (RFC 6238, ±30 s), secret encrypted with libsodium using a key derived from `APP_KEY`; first sign-in shows the setup key; 5 wrong codes → signed out |
+| Password reset | `/forgot-password`, `/reset-password` | Same answer for any email; 30-minute single-use link; clears lockout; "password changed" email |
+| Social sign-in | `/auth/oauth`, `/auth/oauth/callback`, `/auth/social-complete` | Google, Facebook, LinkedIn (OAuth 2.0 code + PKCE, `state`, OIDC `nonce`); a verified provider email links to an existing account; unverified matches must use the password; staff can't use social; new users choose a role and accept terms. Buttons show only when keys are configured. `devmock` provider for local tests |
+| Roles and dashboards | `auth_user_roles()`, `require_role()`, `config/dashboards.json` | Staff roles in `acc_staff_roles`; customer roles from `role_primary` + memberships; role switcher for people with several roles |
+| Email | `includes/mail_functions.php`, `templates/emails/*` | `log` driver (files) or SMTP (Mailpit locally); header-injection checks |
+| Tests | `tests/Feature/AuthFlowTest.php`, `scripts/auth-smoke.php` | Unit checks (TOTP vectors, encryption, password rules) and a full HTTP journey |
+
+**Still to build:** phone OTP and child PIN / picture login (step 0.7b), trusted devices, remember-me, `/account/security` session list, WebAuthn and IP allow-list for staff (0.10), school SSO (2.5), Apple sign-in, Cloudflare Turnstile.
+
+### Decisions taken while building
+
+- Students may self-register from **13** (not only via a guardian), but only become active after guardian approval if under 18 — this keeps teen sign-up simple and consent verifiable (consent method recorded).
+- Facebook and LinkedIn were added at the client's request alongside Google; they are adult-oriented, so a learner who signs up with them still goes through the age and guardian rules.
+- Staff 2FA is TOTP now (works on any phone); WebAuthn follows in step 0.10.

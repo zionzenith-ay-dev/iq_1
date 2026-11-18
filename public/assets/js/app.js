@@ -21,3 +21,21 @@
     toggle.hidden = false;
   });
 })();
+
+/*
+ * Registration: show only the fields for the chosen role (all fields stay visible without JavaScript).
+ */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-register-form]').forEach(function (form) {
+    function update() {
+      var checked = form.querySelector('input[name="role"]:checked');
+      var role = checked ? checked.value : '';
+      form.querySelectorAll('[data-for-roles]').forEach(function (block) {
+        block.hidden = block.getAttribute('data-for-roles').split(' ').indexOf(role) === -1;
+      });
+    }
+    form.addEventListener('change', function (e) { if (e.target.name === 'role') { update(); } });
+    update();
+  });
+})();

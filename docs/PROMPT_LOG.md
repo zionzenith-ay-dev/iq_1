@@ -240,6 +240,28 @@
 
 ---
 
+#### PL-010 — Secure sign-in with email verification and social login; dashboards for every role; efficiency and QA doc; Composer setup
+
+**Prompt (verbatim):**
+
+> Now ensure the login and register pages are functional in a secured format with reg email verification or Gmail, Facebook, LinkedIn to register or login then add the ideal dashboard with premium sidebar nav for all users from admin, stud, tutor, gameMgr, examMgr, author, parent-or-sch-club, and any other users. Ensure you add all the inner user pages with placeholders for every user activity and functionality. Then add an efficiency and QA doc to the doc with all possible duplicate files or close functionalities that require merging them or reworking them both in docs and or main files. Then add option C : for composer to be local setup file in the doc
+
+**Interpretation and assumptions**
+- "Functional in a secured format": real accounts in MariaDB with Argon2id, CSRF, rate limits, lockout, single-use hashed email tokens, no account enumeration, session regeneration, audit log, and TOTP two-step verification for staff. "Gmail" = Google sign-in (OIDC + PKCE); Facebook and LinkedIn added the same way; a provider shows only when its keys are configured, and a local-only Dev provider lets the flow be tested without keys.
+- Child safety rules from the safeguarding doc still apply: students can self-register from 13; under 18 needs guardian approval by email; under-13s are added by a parent or school. Staff can't use social sign-in.
+- "All users": learner, parent, teacher, tutor, school-or-club (one dashboard; the organisation type differs), judge, sponsor, author, game manager, exam manager, admin, plus safeguarding, support and finance staff (split out of admin). "Inner pages with placeholders": every page a role needs, each checking sign-in and role and showing its purpose, planned features and build step. One JSON file drives sidebars, access and page generation.
+- Efficiency doc: list duplicates in docs and code with an action and priority, and apply the quick wins now (admin split, merged pages, data-driven tests, generators moved into the repo).
+- "Option C: composer": Composer scripts for setup, serve, migrate, seed, tests and helpers, documented next to Docker (A) and plain PHP (B). Composer only adds PHPUnit for development; the app stays framework-free.
+
+**Verification**
+- Migrations 171–177 applied on MariaDB 11.8; demo seeds for every role loaded.
+- `scripts/auth-smoke.php` passed every check (52): parent sign-up → email link → sign-in → dashboard → 403s → sign-out; student 13–17 → guardian approval → sign-in; under-13 refused; reset; 15 demo accounts incl. staff 2FA; role switcher; Dev social sign-up and return; forged OAuth state rejected.
+- `scripts/smoke-test.php` passed (74 URLs + all dashboard pages redirect visitors to sign-in); PHPUnit via `composer test`; `scaffold.py --check` and `--orphans` clean; dashboards checked in Chromium at desktop and phone sizes.
+
+**Outputs:** see the commit messages after `3c18405`
+
+---
+
 ## Part B — Product prompt registry (self-hosted AI)
 
 These are the prompt templates the IQSkool platform sends to its **self-hosted** models through the AI gateway (API.md §10). They're stored in the prompt registry (`rag_prompt_templates`, DATABASE.md §10) and changed only through the AI model pipeline (OPERATIONS.md P6). The text below is the **v1 baseline**; the registry is the source of truth once it exists.
