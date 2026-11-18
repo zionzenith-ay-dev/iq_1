@@ -267,7 +267,7 @@ Each requirement links to the design in ARCHITECTURE.md, DATABASE.md and API.md.
 
 | ID | Requirement | Priority | Acceptance criteria |
 |---|---|---|---|
-| FR-TK-01 | Course catalogue with Free / Pro / Elite / Genius tiers and age limits | M | The course list from the current site is migrated as data |
+| FR-TK-01 | Course catalogue with Free / Pro / Elite / Genius tiers and age limits | M | The client's course list is stored as data: Scratch, Python, Web Design, App Design, Java, Graphics Design, Media Production, Data Science, AI Engineering, Cloud Computing, Cybersecurity, SysAdmin, Web3, Game Development and more (ARCHITECTURE.md §8.2) |
 | FR-TK-02 | Block coding (Blockly / Scratch) and in-browser Python and HTML/JS labs | M | Works offline once downloaded; instant feedback from visible tests |
 | FR-TK-03 | Auto-graded exercises, re-run on the server for anything awarding certificates | M | Hidden tests can't be read by the client |
 | FR-TK-04 | Kanban project boards with milestones | M | Drag and drop works on mobile; teacher can see all boards in a class |

@@ -20,7 +20,8 @@
 | PL-003 | 2026-11-17 | Client / product owner | Client request document + full ops stages and pipeline guide + prompt log | `docs/CLIENT_REQUIREMENTS.md`, `docs/OPERATIONS.md`, `docs/PROMPT_LOG.md` | `59f01fb` |
 | PL-004 | 2026-11-17 | Client / product owner | Create a PR for all docs; rename IQBoom → IQSkool everywhere; add EdNet as a core module | PR #1 updated; all `docs/*.md`, `index_ok2.php` | `7cfed80` |
 | PL-005 | 2026-11-18 | Client / product owner | Confirm understanding of `docs/new-saas-doc-guide.md` | Answer only (no files); listed conflicts with existing docs | — |
-| PL-006 | 2026-11-18 | Client / product owner | Apply fixed decisions (PHP + MariaDB, self-hosted AI, names, ages 5–18, new pricing) to all files; write the dev timeline `a0_dev.md` | All `docs/*.md`, `index_ok2.php`, new `docs/a0_dev.md` | Commit that adds this entry |
+| PL-006 | 2026-11-18 | Client / product owner | Apply fixed decisions (PHP + MariaDB, self-hosted AI, names, ages 5–18, new pricing) to all files; write the dev timeline `a0_dev.md` | All `docs/*.md`, `index_ok2.php`, new `docs/a0_dev.md` | `8e9506f` |
+| PL-007 | 2026-11-18 | Client / product owner | Write and run `scaffold.py` (placeholders only); TechKids course list; StudyMate levels Elementary → A-Level | `scaffold.py` + 1,276 placeholder files, 4 generated docs | Commit that adds this entry |
 
 ### A.2 Entries
 
@@ -157,7 +158,30 @@
 - ARCHITECTURE.md §5–7, 9.4, 10, 11.3, 14, 17, 18 and ADRs rewritten for PHP + MariaDB; ADR-017 records the price book.
 - DATABASE.md rewritten as MariaDB DDL with table prefixes; API.md, OPERATIONS.md, CLIENT_REQUIREMENTS.md updated; both guides updated; landing page prices (Elite ₦6,500, Genius ₦9,000), bulk plans row and FAQ ages 5–18.
 
-**Outputs:** all `docs/*.md`, `index_ok2.php`, `docs/a0_dev.md` · **Commit:** the commit that adds this entry
+**Outputs:** all `docs/*.md`, `index_ok2.php`, `docs/a0_dev.md` · **Commit:** `8e9506f`
+
+---
+
+#### PL-007 — Scaffold the whole SaaS with placeholders
+
+**Prompt (verbatim):**
+
+> now write the scafold.py to generate the complete files needed in this saas with all the needed placeholders not the actual content then run the scaffold. Note that the
+>
+> Techkids courses are - Python, scratch, wed design, App Design, Java, Graphics Design, Media Production, Data Science, AI engr., Cloud Computing, Cybersec, SysAdm, web3, game dev and so on and then the studymate is for elementary, mid school, high school and a-level - as well as exam prep
+
+**Interpretation and assumptions**
+- `scaffold.py` is the single source of truth for the file tree (as the New SaaS Doc Guide requires). Every file gets a header (purpose, URL, roles, phase, step, spec) and `{{PLACEHOLDER}}` markers. No real implementation code is written. Existing files are never overwritten; `docs/file-structure.md`, `docs/dev-stages.md`, `docs/dashboards.csv` and `docs/dashboards-backend.csv` are regenerated on every run.
+- Placeholder PHP is valid PHP: pages return HTTP 501 "not built yet", tests are marked incomplete, config and language files return empty arrays.
+- "and so on" for TechKids: the client's 14 courses plus four from the current site (Computer Literacy and Microsoft Office, Digital Marketing, Mobile App Development, Robotics). Tiers and ages are proposals.
+- StudyMate levels: Elementary (Nursery 3 – Primary 6, ages 5–11), Middle School (JSS 1–3), High School (SSS 1–3), A-Level, each with its own subjects; ExamPrep exams are linked to levels (Common Entrance, BECE, WAEC, NECO, JAMB UTME, Post-UTME, IGCSE, A-Level, SAT).
+- A GitHub Actions workflow is generated as `infra/github/ci.yml.template`, not in `.github/workflows/`, so an empty workflow doesn't fail on every push.
+
+**Key outputs**
+- `scaffold.py` with `--dry-run`, `--check`, `--list` and `--phase`; run once: 1,276 files (186 pages, 68 handlers, 153 API endpoints, 5 webhooks, 56 include files, 165 migrations, 19 seeds, 256 test files, 81 content folders, 63 docs, 56 language files and more). All 858 PHP files pass `php -l`.
+- ARCHITECTURE.md §8.1 (StudyMate levels) and §8.2 (TechKids catalogue), CLIENT_REQUIREMENTS.md FR-TK-01 and a0_dev.md step 0.1 updated.
+
+**Outputs:** `scaffold.py`, generated tree, `docs/*.md` updates · **Commit:** the commit that adds this entry
 
 ---
 

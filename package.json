@@ -1,0 +1,6 @@
+{
+  "name": "iqskool-dev-tools",
+  "private": true,
+  "description": "PLACEHOLDER \u2014 dev tools only (Playwright, Lighthouse CI)",
+  "devDependencies": {}
+}

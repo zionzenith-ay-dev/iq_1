@@ -1,0 +1,15 @@
+{
+  "name": "iqskool/iqskool",
+  "description": "IQSkool \u2014 PLACEHOLDER (plain PHP, no framework)",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": "^8.3"
+  },
+  "require-dev": {},
+  "autoload-dev": {
+    "psr-4": {
+      "IQSkool\\Tests\\": "tests/"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "IQSkool",
+  "short_name": "IQSkool",
+  "start_url": "/learn",
+  "display": "standalone",
+  "description": "PLACEHOLDER",
+  "icons": []
+}

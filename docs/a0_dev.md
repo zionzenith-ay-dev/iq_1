@@ -92,7 +92,7 @@ gantt
 | | |
 |---|---|
 | **Prompts** | D01–D03, D29, D30 (doc guide); BZ01 (business guide) |
-| **Do** | Write `docs/product-brief.md` from the fixed decisions (§1). Create `scaffold.py` with the full tree (ARCHITECTURE.md §17.1) and generate `docs/file-structure.md` and `docs/dev-stages.md`. Write `README.md` (what it is, quick start, demo logins, doc index). Move `index_ok2.php` and `nav.php` to `legacy/`. Start `docs/decisions/` with ADR-001 (PHP + MariaDB, no framework), ADR-002 (Paystack), ADR-003 (self-hosted AI). Install the prompt and reply log hooks |
+| **Do** | Write `docs/product-brief.md` from the fixed decisions (§1). Run `scaffold.py` (done 2026-11-18: 1,276 placeholder files) to create the full tree (ARCHITECTURE.md §17.1) and generate `docs/file-structure.md` and `docs/dev-stages.md`. Write `README.md` (what it is, quick start, demo logins, doc index). Move `index_ok2.php` and `nav.php` to `legacy/`. Start `docs/decisions/` with ADR-001 (PHP + MariaDB, no framework), ADR-002 (Paystack), ADR-003 (self-hosted AI). Install the prompt and reply log hooks |
 | **Done when** | `python scaffold.py` creates the skeleton without overwriting files; README links every doc; ADRs 001–003 exist |
 
 ### Step 0.2 — Development environment and CI (weeks 1–2)
@@ -588,7 +588,7 @@ A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
 
 | Step | Status | Notes |
 |---|---|---|
-| 0.1 Docs and repo | ☐ Not started | |
+| 0.1 Docs and repo | ◐ In progress | `scaffold.py` written and run (1,276 placeholder files); README, legacy move and ADR text still to do |
 | 0.2 Environment and CI | ☐ | |
 | 0.3 Core includes | ☐ | |
 | 0.4 Foundation database | ☐ | |
