@@ -36,4 +36,4 @@ $_SESSION['last_seen'] = time();
 audit('auth.2fa_passed', 'staff', $uid, 'user', $uid);
 $after = $_SESSION['after_login'] ?? null;
 unset($_SESSION['after_login']);
-redirect(is_string($after) && str_starts_with($after, '/') && !str_starts_with($after, '//') ? $after : auth_home_path());
+redirect(is_string($after) && str_starts_with($after, '/') ? $after : auth_home_path());

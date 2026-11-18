@@ -70,7 +70,9 @@ function mail_log_send(string $raw): bool
     if (!is_dir($dir)) {
         mkdir($dir, 0775, true);
     }
-    return file_put_contents($dir . '/' . gmdate('Ymd-His') . '-' . bin2hex(random_bytes(3)) . '.eml', $raw) !== false;
+    // Names sort in sending order (microseconds), so "newest" is simply the last file name.
+    $name = (new DateTimeImmutable('now', new DateTimeZone('UTC')))->format('Ymd-His-u') . '-' . bin2hex(random_bytes(3)) . '.eml';
+    return file_put_contents("$dir/$name", $raw) !== false;
 }
 
 function mail_smtp_send(string $to, string $raw): bool

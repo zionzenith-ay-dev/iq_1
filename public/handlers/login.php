@@ -36,4 +36,4 @@ if ($next !== auth_home_path()) {
     redirect($next);
 }
 flash('success', t('auth.login.welcome', ['name' => strtok((string) $result['user']['display_name'], ' ')]));
-redirect(is_string($after) && str_starts_with($after, '/') && !str_starts_with($after, '//') ? $after : $next);
+redirect(is_string($after) && str_starts_with($after, '/') ? $after : $next);

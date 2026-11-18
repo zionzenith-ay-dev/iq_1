@@ -254,7 +254,7 @@
 - "Option C: composer": Composer scripts for setup, serve, migrate, seed, tests and helpers, documented next to Docker (A) and plain PHP (B). Composer only adds PHPUnit for development; the app stays framework-free.
 
 **Verification**
-- Migrations 171–177 applied on MariaDB 11.8; demo seeds for every role loaded.
+- Migrations 171–178 applied on MariaDB 11.8 (PHP built-in server and the Docker stack with Nginx + Mailpit); demo seeds for every role loaded.
 - `scripts/auth-smoke.php` passed every check (52): parent sign-up → email link → sign-in → dashboard → 403s → sign-out; student 13–17 → guardian approval → sign-in; under-13 refused; reset; 15 demo accounts incl. staff 2FA; role switcher; Dev social sign-up and return; forged OAuth state rejected.
 - `scripts/smoke-test.php` passed (74 URLs + all dashboard pages redirect visitors to sign-in); PHPUnit via `composer test`; `scaffold.py --check` and `--orphans` clean; dashboards checked in Chromium at desktop and phone sizes.
 

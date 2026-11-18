@@ -136,7 +136,7 @@ function flash_take(): array
 /** Redirect to a local path only (prevents open redirects). */
 function redirect(string $path): never
 {
-    if (!str_starts_with($path, '/') || str_starts_with($path, '//')) {
+    if (!str_starts_with($path, '/') || str_starts_with($path, '//') || str_starts_with($path, '/\\') || preg_match('/[\r\n]/', $path)) {
         $path = '/';
     }
     header('Location: ' . $path, true, 303);

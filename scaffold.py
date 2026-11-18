@@ -547,7 +547,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("174_alter_acc_oauth_identities_provider", "Social providers: Google, Facebook, LinkedIn (+ devmock)"),
                 ("175_alter_cns_consents_method", "Consent method guardian_email_link"),
                 ("176_alter_prf_learner_profiles_user", "Link a learner profile to a learner's own account"),
-                ("177_alter_acc_users_guardian_email", "Pending guardian email for students 13–17")]:
+                ("177_alter_acc_users_guardian_email", "Pending guardian email for students 13–17"),
+                ("178_enable_auth_registration", "Data: switch on sign-up and sign-in (step 0.7 shipped)")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):

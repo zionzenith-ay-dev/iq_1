@@ -198,6 +198,10 @@ foreach ($staff as $who => $home) {
         $secret = str_replace(' ', '', $m[1] ?? '');
     } else {
         $secret = (string) auth_decrypt((string) $factor['secret_enc']);
+        // Codes are single use: if this step's code was already used (an earlier run), wait for the next one.
+        if ($factor['last_used_at'] !== null && intdiv(time(), 30) <= intdiv((int) strtotime($factor['last_used_at'] . ' UTC'), 30)) {
+            sleep(30 - time() % 30 + 1);
+        }
     }
     $r = submit('/2fa', '/handlers/two-factor', ['code' => totp_code($secret)]);
     check("$who@demo passes 2FA → $home", $r['location'] === $home && get($home)['status'] === 200, (string) $r['location']);

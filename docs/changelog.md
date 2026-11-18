@@ -6,7 +6,7 @@
 ## Unreleased
 
 ### Added
-- **Sign-up and sign-in:** email + password with email verification; Google, Facebook and LinkedIn sign-in; students 13–17 approved by a parent by email; password reset; lockout and rate limits; two-step verification (authenticator app) for staff; local "Dev sign-in" for testing. Migrations 171–177.
+- **Sign-up and sign-in:** email + password with email verification; Google, Facebook and LinkedIn sign-in; students 13–17 approved by a parent by email; password reset; lockout and rate limits; two-step verification (authenticator app) for staff; local "Dev sign-in" for testing. Migrations 171–178.
 - **Dashboards for every role** (learner, parent, teacher, tutor, school or club, judge, sponsor, author, game manager, exam manager, admin, safeguarding, support, finance) with a premium sidebar, top bar, role switcher and 164 inner pages that show what each page will do; all from `config/dashboards.json`.
 - **Demo accounts** for every role (`seed-demo`), `scripts/auth-smoke.php`, `scripts/create-user.php`, Composer scripts (**Option C** local setup), Mailpit in the Docker stack by default.
 - `docs/efficiency-and-qa.md`: duplicates and overlaps to merge or rework, and the QA checks to run before every push.

@@ -550,15 +550,22 @@ function totp_code(string $secretB32, ?int $time = null): string
     return str_pad((string) ($value % 1000000), 6, '0', STR_PAD_LEFT);
 }
 
-function totp_verify(string $secretB32, string $code): bool
+/** The 30-second time step a code belongs to (current ±1 step for clock drift), or null if it doesn't match. */
+function totp_match(string $secretB32, string $code): ?int
 {
     $code = preg_replace('/\D/', '', $code) ?? '';
     for ($w = -1; $w <= 1; $w++) {
-        if (hash_equals(totp_code($secretB32, time() + $w * 30), $code)) {
-            return true;
+        $t = time() + $w * 30;
+        if (hash_equals(totp_code($secretB32, $t), $code)) {
+            return intdiv($t, 30);
         }
     }
-    return false;
+    return null;
+}
+
+function totp_verify(string $secretB32, string $code): bool
+{
+    return totp_match($secretB32, $code) !== null;
 }
 
 /** Encryption key for secrets at rest, derived from APP_KEY. */
@@ -605,11 +612,14 @@ function auth_check_totp(string $userId, string $code): bool
 {
     $factor = auth_mfa_factor($userId);
     $secret = $factor ? auth_decrypt((string) $factor['secret_enc']) : null;
-    if ($secret === null || !totp_verify($secret, $code)) {
+    $step = $secret !== null ? totp_match($secret, $code) : null;
+    // A code can be used once: reject a step at or before the last one accepted (stops replay of an observed code).
+    $lastStep = $factor && $factor['last_used_at'] !== null ? intdiv((int) strtotime($factor['last_used_at'] . ' UTC'), 30) : -1;
+    if ($step === null || $step <= $lastStep) {
         audit('auth.2fa_failed', 'user', $userId, 'user', $userId);
         return false;
     }
-    db_exec('UPDATE acc_mfa_factors SET last_used_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$factor['id']]);
+    db_exec('UPDATE acc_mfa_factors SET last_used_at = ? WHERE id = ?', [gmdate('Y-m-d H:i:s', $step * 30), $factor['id']]);
     return true;
 }
 

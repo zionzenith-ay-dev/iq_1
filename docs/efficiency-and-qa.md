@@ -35,7 +35,7 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | ID | Files | Overlap | Action | Pri | Status |
 |---|---|---|---|---|---|
 | D-01 | `ARCHITECTURE.md` (1,100 lines) · `system-design.md` | Both describe the components, data flow and scaling | **Rework**: ARCHITECTURE is canonical. Cut system-design to a one-page diagram + links to ARCHITECTURE sections | P2 | ☐ |
-| D-02 | `DATABASE.md` §5 DDL · `database/migrations/*` · `database/schema.sql` | Table definitions typed twice; they drift (e.g. migrations 171–177 added columns DATABASE.md doesn't show yet) | **Generate**: keep the design notes in DATABASE.md, replace DDL listings with the generated data dictionary (`scripts/db-docs.php`, step 0.4) | P1 | ☐ |
+| D-02 | `DATABASE.md` §5 DDL · `database/migrations/*` · `database/schema.sql` | Table definitions typed twice; they drift (e.g. migrations 171–178 are only in an addendum, not in §5) | **Generate**: keep the design notes in DATABASE.md, replace DDL listings with the generated data dictionary (`scripts/db-docs.php`, step 0.4) | P1 | ☐ |
 | D-03 | `OPERATIONS.md` · `devops-guide.md` · `devops-roadmap.md` · `deployment.md` · `cicd-guide.md` · `release-management.md` · `observability.md` · `runbooks/` | Deploy steps, release gates and monitoring repeated | **Merge** devops-guide + devops-roadmap into one `devops-guide.md`. **Rework** OPERATIONS as the overview that links to each deep-dive (no copied steps) | P2 | ☐ |
 | D-04 | `launch-checklist.md` · `OPERATIONS.md` §6.3 · `release-management.md` checklist · `qa-guide.md` release gates | Four go-live checklists | **Merge** into `launch-checklist.md` (launch) and `release-management.md` (every release); the others link | P1 | ☐ |
 | D-05 | `remaining-work.md` · `a0_dev.md` status tracker · `changelog.md` | What is done / left is tracked twice | **Generate** remaining-work from the a0_dev tracker (or delete it and link the tracker) | P2 | ☐ |
@@ -70,7 +70,7 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | F-12 | Scaffold `STEPS` table · `a0_dev.md` steps | Step names and dates typed twice | **Generate** one from the other | P3 | ☐ |
 | F-13 | 64 remaining one-per-page placeholder tests (public, auth, checkout) + 56 one-per-include unit tests | Same pattern C-06 removed for dashboards | **Rework**: replace with data-driven tests per area as each step is built; don't add new per-file placeholders | P2 | ◐ |
 | F-14 | 78 empty locale files (`lang/{pcm,yo,ig,ha,fr,sw}/*.php`) | Files that only say "placeholder" | **Rework**: create a locale's files when translation starts (step 3.5); `t()` already falls back to English | P3 | ☐ |
-| F-15 | 108 placeholder migrations with reserved numbers | Numbers reserved for future tables | **Keep**: numbers are reserved so phase plans stay readable; new changes always take the next free number (now 178). Never renumber | — | ✅ |
+| F-15 | 108 placeholder migrations with reserved numbers | Numbers reserved for future tables | **Keep**: numbers are reserved so phase plans stay readable; new changes always take the next free number (now 179). Never renumber | — | ✅ |
 | F-16 | `scripts/smoke-test.php` · `scripts/auth-smoke.php` · `tests/E2E/*.spec.js` (placeholders) | Three end-to-end layers | **Keep** the two PHP smoke scripts as fast checks (no Node needed); Playwright specs cover browser-only behaviour (JS, offline, accessibility) | — | ✅ |
 | F-17 | Email: `templates/emails/otp.php` (placeholder) · `verify-email.php` | Phone OTP vs email link | **Keep** (different channel, step 0.7 phone). Reuse `mail_html_layout()` for every email | — | ✅ |
 | F-18 | `.brand` styles in `marketing.css` and `dashboard.css` | Same component | **Merge** into `components.css` | P3 | ☐ |
@@ -82,10 +82,10 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | PHP syntax | `composer lint` | no output | ✅ |
 | File plan matches the tree | `python3 scaffold.py --check` | `N/N planned files present` | ✅ 1312/1312 |
 | No stale placeholders | `python3 scaffold.py --orphans` | empty | ✅ |
-| Unit + feature tests | `composer test` | no failures | ✅ (see changelog for counts) |
+| Unit + feature tests | `composer test` | no failures | ✅ 479 tests: 337 pass, 142 incomplete placeholders, 0 failures |
 | Public pages, dashboards need sign-in | `composer smoke` (site running) | `All checks passed` | ✅ 74 URLs + 166 dashboard entries |
 | Sign-up, verification, consent, 2FA, reset, roles, social | `composer smoke:auth` (site + demo data) | `All auth checks passed.` | ✅ 52 checks |
-| Migrations apply on a clean database | `make fresh` or `composer migrate` on an empty DB | no errors | ✅ 177 → 69 applied, 108 placeholders skipped |
+| Migrations apply on a clean database | `make fresh` or `composer migrate` on an empty DB | no errors | ✅ 178 files → 70 applied, 108 placeholders skipped |
 
 ### Review checklist for every pull request
 

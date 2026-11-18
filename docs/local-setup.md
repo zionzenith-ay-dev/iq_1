@@ -8,7 +8,7 @@
 - The public website (home, all module pages including the Resource Hub, pricing from the database, StudyMate levels, 23 TechKids courses, exams, help, legal, contact and school-demo forms).
 - **Working sign-up and sign-in:** email + password with email verification, Google / Facebook / LinkedIn (when keys are set), a local "Dev sign-in" provider for testing social sign-in, guardian approval for students aged 13–17, password reset, account lockout, and two-step verification (authenticator app) for staff.
 - **Dashboards for every role** with a premium sidebar: learner, parent, teacher, tutor, school or club, judge, sponsor, author, game manager, exam manager, admin, safeguarding, support and finance, plus shared account pages — 164 pages in all. Each inner page already checks sign-in and role and shows its purpose and planned features; the tools themselves arrive in the steps of [a0_dev.md](./a0_dev.md).
-- The database (69 tables) with reference data and **demo accounts for every role** (section 5), and tools to migrate, seed and test.
+- The database (64 tables) with reference data and **demo accounts for every role** (section 5), and tools to migrate, seed and test.
 
 ## 2. Option A — Docker (recommended)
 
@@ -40,7 +40,7 @@ make migrate
 make seed-demo
 ```
 
-Expected: "ran 69 … placeholders skipped 108" and "Seeding complete." Then open **http://localhost:8080**.
+Expected: "ran 70 … placeholders skipped 108" and "Seeding complete." Then open **http://localhost:8080**.
 
 ```bash
 make smoke
@@ -271,6 +271,6 @@ App logs (JSON lines with request IDs) are in `storage/logs/app-YYYY-MM-DD.log`.
 
 ## 7. How this was verified
 
-On 2026-11-18 (sign-in and dashboards): migrations 171–177 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed every check (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors.
+On 2026-11-18 (sign-in and dashboards): migrations 171–178 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed every check (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors. The Docker stack (Nginx, PHP-FPM, MariaDB, Redis, Mailpit) passed `make smoke` and `make smoke-auth` the same day, with emails read from Mailpit.
 
 Earlier on 2026-11-18 the stack was started with Docker Compose. It ran `make migrate`, `make seed-demo`, `make smoke` (70 URLs, including returning visitors with a session cookie), `make fresh`, and Option B with the PHP built-in server. Pages were also rendered in Chromium at desktop and phone sizes with no console errors. In that sandbox, image builds couldn't reach Debian's package mirror or PECL, so it used a test image with the same PHP version and settings. On a normal network, `make up` builds `infra/docker/php/Dockerfile` as written.

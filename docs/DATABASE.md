@@ -1365,3 +1365,18 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 **Erasure flow:** guardian request → `learner.erasure_requested` event → each module's PHP listener deletes or anonymises its rows (keyed by `learner_id`) and confirms → object storage prefix delete → analytics rows are re-keyed to a tombstone pseudo-id → completion recorded in `aud_audit_log`.
 
 **Residency:** `organizations.data_region` decides where a tenant's data lives. Default is the primary region. A Nigeria-hosted cluster (local data centre) can be added for schools or government contracts that require it. Because AI is self-hosted (see ARCHITECTURE.md §11), AI processing can follow the same region rule.
+
+## Addendum — sign-in and roles (migrations 171–178, step 0.7, 18 Nov 2026)
+
+| Migration | Change | Why |
+|---|---|---|
+| 171 `acc_staff_roles` | `(user_id, role)` with role in admin, game_manager, exam_manager, author, safeguarding, support, finance, ml | Staff can hold several team roles; each maps to a dashboard (`config/dashboards.json`) |
+| 172 `acc_email_tokens` | `purpose` (verify_email, reset_password, guardian_consent), `token_hash BINARY(32)` unique, `expires_at`, `used_at` | Single-use email links; only the SHA-256 of the token is stored |
+| 173 `acc_users` | `status` adds `pending_verification`, `pending_consent`; new `birth_year`, `birth_month`, `terms_accepted_at` | Account lifecycle and age rules for self-registered students |
+| 174 `acc_oauth_identities` | providers add facebook, linkedin, devmock; new `email`, `last_login_at` | Social sign-in |
+| 175 `cns_consents` | method adds `guardian_email_link` | Guardian approval by emailed link |
+| 176 `prf_learner_profiles` | `user_id` (nullable, unique) | Link a 13+ learner's own account to their profile |
+| 177 `acc_users` | `guardian_email` (cleared after consent) | Where to send the approval request |
+| 178 data | `auth.registration` switch on | Step 0.7 shipped |
+
+Until the generated data dictionary replaces §5 (see [efficiency-and-qa.md](./efficiency-and-qa.md) D-02), this table is the reference for these changes; the DDL is in the migration files.

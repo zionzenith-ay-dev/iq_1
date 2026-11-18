@@ -976,3 +976,7 @@ ALTER TABLE prf_learner_profiles
 ALTER TABLE acc_users
   ADD COLUMN guardian_email VARCHAR(254) NULL AFTER birth_month;
 
+-- 178_enable_auth_registration
+INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('auth.registration', 'Sign-up and sign-in (step 0.7)', 1)
+  ON DUPLICATE KEY UPDATE enabled = 1;
+

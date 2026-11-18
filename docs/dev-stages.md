@@ -343,7 +343,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-107 files:
+108 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -352,6 +352,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/175_alter_cns_consents_method.sql` — Consent method guardian_email_link
 - `database/migrations/176_alter_prf_learner_profiles_user.sql` — Link a learner profile to a learner's own account
 - `database/migrations/177_alter_acc_users_guardian_email.sql` — Pending guardian email for students 13–17
+- `database/migrations/178_enable_auth_registration.sql` — Data: switch on sign-up and sign-in (step 0.7 shipped)
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent

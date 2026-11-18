@@ -13,7 +13,7 @@ if ($files === []) {
     fwrite(STDERR, "No emails in storage/mail yet (MAIL_DRIVER=log). With Docker, open Mailpit at http://localhost:8025.\n");
     exit(1);
 }
-usort($files, fn ($a, $b) => filemtime($b) <=> filemtime($a));
+rsort($files);   // file names start with the send time (microseconds), newest last
 $raw = (string) file_get_contents($files[0]);
 [$headers, $body] = array_pad(explode("\r\n\r\n", $raw, 2), 2, '');
 preg_match('/^To: (.*)$/mi', $headers, $to);
