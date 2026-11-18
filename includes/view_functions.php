@@ -176,3 +176,11 @@ function svg_line_chart(array $points, string $title): string
           . '<text class="chart__axis" x="' . $w . '" y="' . ($h - 4) . '" text-anchor="end">' . e($points[$n - 1][0]) . '</text>';
     return $out . '</svg>';
 }
+
+/** A slim progress bar (SVG, so it works under the strict CSP with no inline styles). */
+function svg_progress(float $pct, string $label): string
+{
+    $pct = max(0, min(100, $pct));
+    return '<svg class="progress" viewBox="0 0 100 6" preserveAspectRatio="none" role="img" aria-label="' . e($label) . '">'
+         . '<rect class="chart__track" width="100" height="6" rx="3"/><rect class="chart__bar" width="' . round($pct, 1) . '" height="6" rx="3"/></svg>';
+}

@@ -28,6 +28,8 @@
 | Genius | Full | Full | Full | All, incl. finals | Tutor subjects; **10% off live tutoring**; price lock |
 | Family / Family Plus | Pro level for each covered child | Pro | Pro | Monthly | Family Plus: tutor subjects |
 
+**StudyMate and TechKids inside a page:** on Free, the first topic of every StudyMate subject and Module 1 of every TechKids course are open as tasters; Pro, Elite and Genius open every StudyMate topic, and a TechKids course is fully open when the plan reaches the course's tier (`tk_courses.tier`). The lesson, practice and quiz handlers check the same rule (`sm_can_open()`, `techkids_can_open()`), so a locked topic can't be submitted directly. `/learn/techkids` and `/learn/techkids/course` therefore no longer declare `requires`.
+
 Learner pages declare `requires` in `config/dashboards.json`; `dashboard_page()` shows an upgrade panel instead of the page when the learner's plan is lower (children are told to ask a parent). The learner's plan and end date show in the top bar.
 
 ### 1b. One-off items (all time-limited)

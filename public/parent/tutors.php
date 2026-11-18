@@ -52,4 +52,23 @@ dashboard_page('/parent/tutors', function (array $user): void {
           <?php if ($b['status'] === 'pending_payment'): ?> <a class="btn btn--primary btn--sm" href="/checkout?type=tutoring&amp;booking=<?= e($b['id']) ?>"><?= e(t('market.pay_now')) ?></a><?php endif; ?></span></li>
       <?php endforeach; ?></ul></section>
   <?php endif; ?>
+  <?php $sessions = tutoring_for_guardian($user['id']); if ($sessions !== []): ?>
+    <section class="panel" id="sessions"><h2 class="panel__title"><?= e(t('tutoring.family_sessions')) ?></h2><ul class="list-plain">
+      <?php foreach ($sessions as $s): $future = strtotime($s['starts_at'] . ' UTC') > time(); ?>
+        <li class="row-card row-card--block"><p><strong><?= e(tutoring_local($s['starts_at'])) ?></strong> · <?= e($s['learner_name']) ?> · <?= e($s['topic']) ?> — <?= e($s['tutor_name']) ?>
+          <span class="chip"><?= e(t('tutoring.statuses.' . $s['status'])) ?></span></p>
+          <?php if ($s['status'] === 'scheduled' && $future): ?><div class="topic-row__actions">
+            <?php if ($s['meeting_link']): ?><a class="btn btn--primary btn--sm" href="<?= e($s['meeting_link']) ?>" rel="noopener" target="_blank"><?= e(t('tutoring.join')) ?></a><?php endif; ?>
+            <form method="post" action="/handlers/tutor-session-cancel"><?= csrf_field() ?><input type="hidden" name="id" value="<?= e($s['id']) ?>"><button class="btn btn--ghost btn--sm" type="submit"><?= e(t('tutoring.cancel')) ?></button></form></div>
+          <?php elseif ($s['status'] === 'completed'): ?>
+            <p><strong><?= e(t('tutoring.notes_label')) ?>:</strong> <?= e((string) $s['tutor_notes']) ?></p>
+            <?php if ($s['homework']): ?><p><strong><?= e(t('tutoring.homework_label')) ?>:</strong> <?= e($s['homework']) ?></p><?php endif; ?>
+            <?php if ($s['rating']): ?><p class="muted"><?= e(t('tutoring.your_rating', ['n' => $s['rating']])) ?> <span class="stars"><?= e(str_repeat('★', (int) $s['rating'])) ?></span></p>
+            <?php else: ?><form class="inline-form" method="post" action="/handlers/tutor-session-rate"><?= csrf_field() ?><input type="hidden" name="id" value="<?= e($s['id']) ?>">
+              <fieldset class="rating-scale"><legend class="visually-hidden"><?= e(t('tutoring.rate')) ?></legend><?php for ($n = 1; $n <= 5; $n++): ?><label class="rating-scale__opt"><input type="radio" name="rating" value="<?= e($n) ?>" required><span><?= e($n) ?></span><span class="visually-hidden"><?= e(t('tutoring.stars', ['n' => $n])) ?></span></label><?php endfor; ?></fieldset>
+              <div class="field"><label for="rv-<?= e($s['id']) ?>"><?= e(t('tutoring.review')) ?></label><input id="rv-<?= e($s['id']) ?>" name="review" maxlength="500"></div>
+              <button class="btn btn--primary btn--sm" type="submit"><?= e(t('tutoring.rate')) ?></button></form><?php endif; ?>
+          <?php endif; ?></li>
+      <?php endforeach; ?></ul></section>
+  <?php endif; ?>
 <?php });

@@ -488,9 +488,87 @@ check('receipt listed in billing', str_contains(get('/account/billing')['body'],
     $roy = market_run_royalties(gmdate('Y-m'));
     check('monthly royalties computed for tutor subjects', $roy['lines'] >= 1 && $roy['total_minor'] > 0, json_encode($roy));
     check('earnings page lists tutoring and royalties', str_contains($e = get('/tutor/payouts')['body'], 'Live tutoring') && str_contains($e, 'Subject royalty'));
+    check('tutor sees the learner\'s study progress', str_contains(get("/tutor/students?learner=$kid")['body'], 'learning progress'));
+
+    // 14. Live tutoring sessions: schedule (with validation), complete with notes, rate, cancel, schedule and reviews
+    echo "Live tutoring sessions\n";
+    $day = (new DateTimeImmutable('+2 days', new DateTimeZone('Africa/Lagos')))->format('Y-m-d');
+    $form = ['booking_id' => $booking, 'date' => $day, 'time' => '10:00', 'minutes' => 60, 'topic' => "Quadratics $run", 'meeting_link' => 'https://meet.example.com/smoke'];
+    submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['meeting_link' => 'http://not-secure.example.com'] + $form);
+    check('meeting links must be https', db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Quadratics $run"]) === null);
+    submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['date' => '2020-01-01'] + $form);
+    check('sessions cannot be scheduled in the past', db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Quadratics $run"]) === null);
+    submit('/tutor/sessions', '/handlers/tutor-session-schedule', $form);
+    $ses = db_one('SELECT * FROM en_tutor_sessions WHERE topic = ?', ["Quadratics $run"]);
+    check('tutor schedules a session (stored in UTC)', $ses !== null && $ses['starts_at'] === "$day 09:00:00.000");
+    submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['topic' => "Overlap $run"] + $form);
+    check('overlapping sessions are refused', db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Overlap $run"]) === null);
+    check('week schedule shows the session', str_contains(get("/tutor/schedule?week=$day")['body'], "Quadratics $run"));
+    submit('/tutor/sessions', '/handlers/tutor-session-complete', ['id' => $ses['id'], 'notes' => 'Covered factorising and the formula.']);
+    check('a future session cannot be completed yet', db_one('SELECT status FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['status'] === 'scheduled');
+    db_exec('UPDATE en_tutor_sessions SET starts_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 2 HOUR) WHERE id = ?', [$ses['id']]);   // the session has now happened
+    submit('/tutor/sessions', '/handlers/tutor-session-complete', ['id' => $ses['id'], 'notes' => 'Covered factorising and the quadratic formula; strong on both.', 'homework' => 'Five past questions']);
+    check('tutor completes the session with notes', db_one('SELECT status FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['status'] === 'completed');
+    submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['topic' => "Cancel me $run"] + $form);
+    $cancel = db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Cancel me $run"])['id'] ?? '';
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('family sees tutor notes and homework', str_contains($p = get('/parent/tutors')['body'], 'strong on both') && str_contains($p, 'Five past questions'));
+    submit('/parent/tutors', '/handlers/tutor-session-rate', ['id' => $ses['id'], 'rating' => 9]);
+    check('ratings must be 1–5', db_one('SELECT rating FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['rating'] === null);
+    submit('/parent/tutors', '/handlers/tutor-session-rate', ['id' => $ses['id'], 'rating' => 5, 'review' => "Smoke review $run"]);
+    check('parent rates the completed session', (int) db_one('SELECT rating FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['rating'] === 5);
+    submit('/parent/tutors', '/handlers/tutor-session-cancel', ['id' => $cancel]);
+    check('parent cancels an upcoming session', db_one('SELECT status FROM en_tutor_sessions WHERE id = ?', [$cancel])['status'] === 'cancelled');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('tutor sees the review', str_contains(get('/tutor/reviews')['body'], "Smoke review $run"));
     // Keep the demo tutor's capacity free for the next run (local test data only).
     db_exec("UPDATE en_bookings SET status = 'completed' WHERE id = ?", [$booking]);
+    db_exec('DELETE FROM en_tutor_sessions WHERE booking_id = ?', [$booking]);   // keep the demo schedule and ratings clean
     db_exec("UPDATE en_tutor_subjects SET status = 'retired' WHERE id = ?", [$sid]);
+}
+
+// 15. Learner StudyMate and TechKids: Free taster vs paid plan, lessons, practice and mastery, module quizzes
+if (db_available()) {
+    echo "Learner StudyMate and TechKids\n";
+    $subj = sm_subject('middle-school', 'mathematics');
+    $answers = fn (array $topic): array => array_map(fn ($q) => (string) $q['answer'], $topic['practice']);
+    $t0 = $subj['topics'][0];
+    $t1 = $subj['topics'][1];
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
+    check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
+    check('subjects list full and outline subjects', str_contains($l = get('/learn/studymate?level=high-school')['body'], 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
+    $base0 = ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $t0['code']];
+    $r = submit(sm_url('lesson', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-lesson-complete', $base0);
+    check('Free learner reads the first topic', str_contains((string) $r['location'], '/learn/studymate/practice'));
+    $wrong = $answers($t0);
+    $wrong[0] = (string) (((int) $wrong[0] + 1) % 4);
+    $wrong[1] = (string) (((int) $wrong[1] + 1) % 4);
+    submit(sm_url('practice', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-practice-submit', $base0 + ['a' => $wrong]);
+    check('60% does not master the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'You got 3 of 5 (60%)'));
+    submit(sm_url('practice', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-practice-submit', $base0 + ['a' => $answers($t0)]);
+    check('100% masters the topic', str_contains(get(sm_url('practice', 'middle-school', 'mathematics', $t0['code']))['body'], 'Topic mastered'));
+    check('topic 2 is locked on Free', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $t1['code']))['body'], 'included in Pro'));
+    submit(sm_url('subject', 'middle-school', 'mathematics'), '/handlers/studymate-practice-submit', ['topic' => $t1['code']] + $base0 + ['a' => $answers($t1)]);
+    $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
+    check('locked topic practice is refused', db_one('SELECT 1 AS x FROM sm_topic_progress WHERE learner_id = ? AND topic_code = ?', [$prof['id'], $t1['code']]) === null);
+    $py = techkids_content('python');
+    $quiz = fn (int $m): array => array_map(fn ($q) => (string) $q['answer'], $py['modules'][$m]['quiz']);
+    check('TechKids module 1 is a free taster', str_contains(get('/learn/techkids/course?slug=python&m=0')['body'], 'Quick quiz'));
+    submit('/learn/techkids/course?slug=python&m=0', '/handlers/techkids-quiz-submit', ['slug' => 'python', 'm' => 0, 'a' => $quiz(0)]);
+    check('Free learner passes module 1', str_contains(get('/learn/techkids/course?slug=python&m=0')['body'], 'Module passed'));
+    check('module 2 needs the course plan', str_contains(get('/learn/techkids/course?slug=python&m=1')['body'], 'included in the Pro plan'));
+    submit('/learn/techkids/course?slug=python', '/handlers/techkids-quiz-submit', ['slug' => 'python', 'm' => 1, 'a' => $quiz(1)]);
+    check('locked module quiz is refused', count(json_decode((string) db_one("SELECT completed_modules FROM tk_enrollments e JOIN tk_courses c ON c.id = e.course_id WHERE e.learner_id = ? AND c.slug = 'python'", [$prof['id']])['completed_modules'], true)) === 1);
+    check('home shows the course in progress', str_contains(get('/learn')['body'], 'Python Programming'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('Elite learner opens every topic', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'], 'Worked example'));
+    check('Elite learner opens every module', str_contains(get('/learn/techkids/course?slug=web-design&m=5')['body'], 'Quick quiz'));
+    check('demo progress shows mastered topics', str_contains(get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'topics mastered'));
+    check('demo learner sees upcoming live sessions', str_contains(get('/learn')['body'], 'BECE mock paper review'));
 }
 
 @unlink($jar);

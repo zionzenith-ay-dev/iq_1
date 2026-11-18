@@ -32,8 +32,12 @@ foreach (glob(IQS_ROOT . '/database/seeds/reference/*.sql') ?: [] as $f) {
     }
 }
 if ($demo) {
+    // Accounts and learner profiles first; the other demo seeds refer to them.
+    $files[] = IQS_ROOT . '/database/seeds/demo/users_per_role.sql';
     foreach (glob(IQS_ROOT . '/database/seeds/demo/*.sql') ?: [] as $f) {
-        $files[] = $f;
+        if (!in_array($f, $files, true)) {
+            $files[] = $f;
+        }
     }
 }
 

@@ -313,6 +313,26 @@
 
 ---
 
+#### PL-014 — Option B for Nginx and XAMPP; learner and tutor dashboards with demo content
+
+**Prompt:** make local setup Option B clear for Nginx and XAMPP so it can be tested locally; make sure the student and tutor dashboards have core components to test with seed and demo content — at least 4 full courses and 4 full subjects, and enough information on all other courses and subjects for subscription (their content can come later).
+
+**Interpretation and assumptions**
+- Option B = no Docker: B1 Nginx + PHP-FPM, B2 XAMPP or any Apache (`public/.htaccess` mirrors the Nginx rules), B3 PHP built-in server. XAMPP's bundled MariaDB 10.4 can't run the schema (UUID type needs 10.7+), so MariaDB 11.8 is installed separately; XAMPP builds with PHP 8.2 are noted as untested.
+- "Courses" = TechKids courses and "subjects" = StudyMate subjects for learners. Full = every topic/module has a lesson, an example and practice. The four of each chosen cover both learner levels in the demo (Elementary for Ada and Kemi, Middle School for Tolu) and the most-bought TechKids paths.
+- "Enough info for effective subscription" = summary, outcomes, exams covered and the full topic or module list, with a clear "lessons coming" status.
+- Free plan: first topic of each subject and Module 1 of each course open as tasters (matches "limited" in the price book).
+- Tutor core = sessions inside paid bookings (schedule, complete with notes and homework, cancel), week schedule, learners' progress while the booking is active, and parent ratings.
+
+**Verification**
+- Apache 2.4 + mod_php 8.3 and Nginx + PHP-FPM 8.3 in the sandbox: `smoke-test.php` (74 URLs, partials and `.env` not served) and `auth-smoke.php` pass on both.
+- `auth-smoke.php`: 153 checks pass on repeat runs (adds Free vs Elite gating, lesson, practice and mastery, module quizzes, session scheduling rules, completion, rating and cancellation).
+- PHPUnit 540 tests (content validation for every subject and course file, Lagos/UTC times); `scaffold.py --check/--orphans`; Chromium screenshots at desktop and phone width with no console errors and no sideways scroll.
+
+**Outputs:** see the commit messages after `f7aef26`
+
+---
+
 #### PL-013 — Comparison of Bipnov and IQSkool
 
 **Prompt (summary; the full Bipnov System Design Document was pasted with it):** write the comparison of the two SaaS products, Bipnov and IQSkool: stack, development cost, operating cost and revenue for the first 3 years, with a clear value and impact assessment and the complementary features.

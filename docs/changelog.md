@@ -6,6 +6,13 @@
 ## Unreleased
 
 ### Added
+- **Learner dashboard core:** `/learn` home (plan, streak, minutes, accuracy, continue where you left off, subjects, courses, live sessions); StudyMate subjects by level, topic lessons with worked examples, practice with hints and explanations, mastery at 80%; TechKids catalogue for the learner's age, course pages and modules with code, a challenge and a quiz. Free opens the first topic and Module 1 everywhere.
+- **Content:** 4 full StudyMate subjects (Elementary Mathematics and English, Middle School Mathematics and Basic Science: 33 topics, 165 practice questions) and 4 full TechKids courses (Scratch, Python, Web Design, Data Analysis: 29 modules, 87 quiz questions); summary, outcomes, exams and topics for the other 32 subjects.
+- **Tutor dashboard core:** schedule, complete (notes, homework) and cancel live sessions; week schedule; learners' 30-day progress; reviews and ratings from parents. Migrations 074, 185, 186 and demo seeds.
+- **Local setup Option B:** Nginx + PHP-FPM (`infra/nginx/iqskool-local.conf`) and XAMPP/Apache (`public/.htaccess`, `infra/apache/iqskool-local.conf`) configs, tested on real Apache and Nginx.
+
+### Fixed
+- Coloured chips (plan tier, results, medals) were overridden by the base chip style and showed grey.
 - **Billing and Paystack checkout (step 0.9):** every plan, course, Resource Hub item and tutoring booking is bought for 3, 6 or 12 months (tutoring 3 or 6), paid upfront with no auto-renewal; Paystack verify + signed webhook, idempotent confirmation, ledger, receipts, billing pages; local mock gateway.
 - **Plans now control access** to StudyMate, ExamPrep, MindGames, Olympiad and TechKids pages (upgrade panel when the plan is too low; plan and end date in the top bar).
 - **Courses are booked individually** with an access end date; **eBooks and software** are one-off purchases for a child or an adult.

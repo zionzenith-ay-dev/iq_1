@@ -190,25 +190,25 @@
        "label": "TechKids",
        "icon": "code",
        "step": "1.3",
-       "summary": "My TechKids courses by plan tier",
+       "summary": "TechKids courses: module 1 free, full courses in the plan tier",
        "features": [
-        "Enrolled courses",
-        "Recommended next course"
-       ],
-       "requires": "pro"
+        "My courses and progress",
+        "Courses for my age",
+        "Plan tier and free first module"
+       ]
       },
       {
        "path": "/learn/techkids/course",
        "label": "Course",
        "icon": "code",
        "step": "1.3",
-       "summary": "Course modules and progress",
+       "summary": "Course modules: lessons, challenge and quiz",
        "features": [
-        "Modules and lessons",
-        "Project milestones"
+        "Modules with lessons and code",
+        "Challenge and quiz",
+        "Progress and completion"
        ],
-       "hidden": true,
-       "requires": "pro"
+       "hidden": true
       },
       {
        "path": "/learn/techkids/lab",

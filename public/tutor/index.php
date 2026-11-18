@@ -11,7 +11,9 @@ dashboard_page('/tutor', function (array $user): void {
     $e = market_refresh_tutor($user['id']);
     $pending = (int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS s FROM en_payouts WHERE tutor_user_id = ? AND status IN ('pending','approved')", [$user['id']])['s'] ?? 0);
     $published = (int) (db_one("SELECT COUNT(*) AS n FROM en_tutor_subjects WHERE tutor_user_id = ? AND status = 'published'", [$user['id']])['n'] ?? 0);
-    $catalog = cpd_catalog(); ?>
+    $catalog = cpd_catalog();
+    $upcoming = tutoring_upcoming_for_tutor($user['id']);
+    $reviews = tutoring_reviews($user['id']); ?>
   <section class="panel panel--hero">
     <div><p class="eyebrow"><?= e(t('market.home_title')) ?></p>
       <h2 class="panel__title"><?= e($e['eligible'] ? t('market.eligible', ['tier' => t('market.tiers.' . $e['tier'])]) : t('market.not_eligible')) ?></h2>
@@ -22,7 +24,12 @@ dashboard_page('/tutor', function (array $user): void {
     <div class="stat"><p class="stat__label"><?= e(t('market.stats_learners')) ?></p><p class="stat__value"><?= e(count(market_active_bookings($user['id']))) ?></p></div>
     <div class="stat"><p class="stat__label"><?= e(t('market.stats_subjects')) ?></p><p class="stat__value"><?= e($published) ?></p></div>
     <div class="stat"><p class="stat__label"><?= e(t('market.stats_pending')) ?></p><p class="stat__value"><?= e(format_money($pending)) ?></p></div>
+    <div class="stat"><p class="stat__label"><?= e(t('tutoring.stats_upcoming')) ?></p><p class="stat__value"><?= e(count($upcoming)) ?></p></div>
+    <div class="stat"><p class="stat__label"><?= e(t('tutoring.stats_rating')) ?></p><p class="stat__value"><?= e($reviews['average'] === null ? '—' : $reviews['average'] . ' / 5') ?></p></div>
   </section>
+  <?php if ($upcoming): ?><section class="panel"><h2 class="panel__title"><?= e(t('tutoring.upcoming')) ?></h2><ul class="list-plain">
+    <?php foreach (array_slice($upcoming, 0, 4) as $s): ?><li class="row-card"><span><strong><?= e(tutoring_local($s['starts_at'])) ?></strong> · <?= e($s['learner_name']) ?> · <?= e($s['topic']) ?></span><a class="btn btn--secondary btn--sm" href="/tutor/sessions"><?= e(t('tutoring.sessions_title')) ?></a></li><?php endforeach; ?>
+  </ul></section><?php endif; ?>
   <section class="panel">
     <h2 class="panel__title"><?= e(t('market.criteria')) ?></h2>
     <ul class="criteria">

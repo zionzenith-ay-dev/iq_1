@@ -765,6 +765,23 @@ CREATE TABLE IF NOT EXISTS tk_courses (
   FULLTEXT KEY ft_course (title, summary)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 074_create_tk_enrollments
+CREATE TABLE IF NOT EXISTS tk_enrollments (
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  course_id UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed','paused','dropped')),
+  progress_pct FLOAT NOT NULL DEFAULT 0,
+  completed_modules JSON NOT NULL DEFAULT '{}',
+  started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  completed_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, course_id),
+  KEY ix_te_recent (learner_id, updated_at),
+  CONSTRAINT fk_te_course FOREIGN KEY (course_id) REFERENCES tk_courses(id),
+  CONSTRAINT fk_te_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 094_create_an_learning_events
 CREATE TABLE IF NOT EXISTS an_learning_events (
   id UUID NOT NULL,
@@ -1456,5 +1473,52 @@ CREATE TABLE IF NOT EXISTS en_royalty_lines (
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_royalty (period, subject_id),
   KEY ix_royalty_tutor (tutor_user_id, period)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 185_create_sm_topic_progress
+CREATE TABLE IF NOT EXISTS sm_topic_progress (
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  topic_code VARCHAR(60) NOT NULL,
+  lesson_done_at DATETIME(3) NULL,
+  attempts SMALLINT NOT NULL DEFAULT 0,
+  best_pct TINYINT UNSIGNED NULL,
+  last_pct TINYINT UNSIGNED NULL,
+  mastered_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, level_code, subject_code, topic_code),
+  KEY ix_stp_recent (learner_id, updated_at),
+  CONSTRAINT fk_stp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 186_create_en_tutor_sessions
+CREATE TABLE IF NOT EXISTS en_tutor_sessions (
+  id UUID PRIMARY KEY,
+  booking_id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  starts_at DATETIME(3) NOT NULL,
+  minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
+  topic VARCHAR(160) NOT NULL,
+  meeting_link VARCHAR(300) NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled','missed')),
+  tutor_notes VARCHAR(1000) NULL,
+  homework VARCHAR(500) NULL,
+  cancelled_by UUID NULL,
+  cancel_reason VARCHAR(300) NULL,
+  rating TINYINT NULL CHECK (rating BETWEEN 1 AND 5),
+  review VARCHAR(500) NULL,
+  rated_by UUID NULL,
+  rated_at DATETIME(3) NULL,
+  completed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_ts_tutor (tutor_user_id, starts_at),
+  KEY ix_ts_learner (learner_id, starts_at),
+  KEY ix_ts_booking (booking_id),
+  CONSTRAINT fk_ts_booking FOREIGN KEY (booking_id) REFERENCES en_bookings(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 

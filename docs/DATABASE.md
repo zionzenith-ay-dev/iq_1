@@ -552,6 +552,13 @@ CREATE TABLE cnt_lessons (
 ### 5.6 StudyMate (`sm_`)
 
 ```sql
+CREATE TABLE sm_topic_progress (                       -- migration 185: drives the learner dashboard now
+  learner_id UUID, org_id UUID, level_code VARCHAR(20), subject_code VARCHAR(40), topic_code VARCHAR(60),
+  lesson_done_at DATETIME(3) NULL, attempts SMALLINT, best_pct TINYINT NULL, last_pct TINYINT NULL,
+  mastered_at DATETIME(3) NULL,                         -- first practice set scoring >= 80%
+  PRIMARY KEY (learner_id, level_code, subject_code, topic_code)
+);
+
 CREATE TABLE sm_mastery_states (
   org_id           UUID NOT NULL,
   learner_id       UUID NOT NULL,
@@ -629,12 +636,13 @@ CREATE TABLE tk_courses (
   status           VARCHAR(10) NOT NULL DEFAULT 'published'
 );
 
-CREATE TABLE tk_enrollments (
+CREATE TABLE tk_enrollments (                          -- migration 074 (written 2026-11-18)
   org_id           UUID NOT NULL,
   learner_id       UUID NOT NULL,
   course_id        UUID NOT NULL,
   status           VARCHAR(10) NOT NULL CHECK (status IN ('active','completed','paused','dropped')),
   progress_pct     FLOAT NOT NULL DEFAULT 0,
+  completed_modules JSON NOT NULL,                      -- {"index": {"score", "at"}}; 2 of 3 quiz questions passes a module
   completed_at     DATETIME(3) NULL,
   PRIMARY KEY (learner_id, course_id),
   CONSTRAINT fk_te_course FOREIGN KEY (course_id) REFERENCES tk_courses(id)
@@ -837,6 +845,15 @@ CREATE TABLE mg_quest_progress (
 Adult educator data only. Appraisal tables belong to the **school tenant** (`org_id`); CPD records, credentials and portfolio belong to the **educator** and stay with them when they change schools.
 
 ```sql
+CREATE TABLE en_tutor_sessions (                       -- migration 186: live sessions inside an active en_bookings row
+  id UUID PRIMARY KEY, booking_id UUID, tutor_user_id UUID, learner_id UUID,
+  starts_at DATETIME(3),                                -- UTC; entered and shown in Africa/Lagos
+  minutes SMALLINT, topic VARCHAR(160), meeting_link VARCHAR(300) NULL,
+  status VARCHAR(12),                                   -- scheduled, completed, cancelled, missed
+  tutor_notes, homework, cancelled_by, cancel_reason,
+  rating TINYINT NULL, review VARCHAR(500) NULL, rated_by UUID NULL   -- guardian, once, after completion
+);
+
 CREATE TABLE en_educator_profiles (
   id               UUID PRIMARY KEY,                    -- = acc_users.id
   headline         VARCHAR(160) NULL,
