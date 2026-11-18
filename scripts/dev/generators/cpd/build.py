@@ -40,6 +40,22 @@ for i, c in enumerate(courses):
     creds.append(f"INSERT INTO en_credential_definitions (id, code, title, criteria, validity_months, issuer_key_id) VALUES ({q(U('cred:cpd.' + c['slug']))}, {q('cpd.' + c['slug'])}, "
                  f"{q(json.dumps({'en': 'Certificate of completion: ' + c['title']}, ensure_ascii=False))}, {q(json.dumps({'complete_all_modules': True, 'quiz_pass': '2 of 3 per module', 'cpd_hours': c['hours']}))}, NULL, 'iqskool-ednet-1')\n"
                  f"  ON DUPLICATE KEY UPDATE title = VALUES(title), criteria = VALUES(criteria);")
+# Courses are booked one at a time for 3, 6 or 12 months (provisional prices, decision D-16):
+# base 3-month price by audience; 6 months = 2 × base −10%; 12 months = 4 × base −20% (same rule as plans).
+BASE = {"educators": 500000, "school_leaders": 500000, "management": 500000, "parents": 300000, "childrens_homes": 300000, "special_needs": 300000}
+seed.append("")
+seed.append("-- Course products for checkout (kind cpd_course, code course.<slug>)")
+for i, c in enumerate(courses):
+    pid = U("product:course." + c["slug"])
+    base = BASE[c["audience"]]
+    seed.append(f"INSERT INTO cat_products (id, code, kind, tier, name, summary, features, sort_order, active) VALUES ({q(pid)}, {q('course.' + c['slug'])}, 'cpd_course', NULL, {q(c['title'][:80])}, {q(c['summary'][:255])}, "
+                f"{q(json.dumps({'course': c['slug'], 'cpd_hours': c['hours']}))}, {500 + i}, {1 if c['status'] == 'published' else 0})\n"
+                f"  ON DUPLICATE KEY UPDATE name = VALUES(name), summary = VALUES(summary), features = VALUES(features), active = VALUES(active);")
+    for months, amount, bps in [(3, base, 0), (6, base * 2 * 9 // 10, 1000), (12, base * 4 * 8 // 10, 2000)]:
+        seed.append(f"INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES "
+                    f"({q(U('price:course.' + c['slug'] + ':' + str(months)))}, {q(pid)}, 'NG', 'NGN', {amount}, 'month', {months}, 'educator', {bps}, '2026-11-18 00:00:00')\n"
+                    f"  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), discount_bps = VALUES(discount_bps);")
+    seed.append(f"UPDATE en_cpd_courses SET product_code = {q('course.' + c['slug'])} WHERE slug = {q(c['slug'])};")
 (ROOT / "database/seeds/reference/ednet_cpd_courses.sql").write_text("\n".join(seed) + "\n", encoding="utf-8")
 (ROOT / "database/seeds/reference/credential_definitions.sql").write_text("\n".join(creds) + "\n", encoding="utf-8")
 print(f"{len(courses)} courses written")

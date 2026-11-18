@@ -15,6 +15,9 @@ declare(strict_types=1);
     <?= icon('search') ?>
     <input id="dash-q" type="search" name="q" placeholder="<?= e(t('dashboard.search_placeholder')) ?>">
   </form>
+  <?php if ($role === 'learner' && ($lp = current_learner_profile()) !== null): $plan = learner_plan($lp['id']); ?>
+    <span class="chip chip--plan chip--<?= e($plan['tier']) ?>"><?= icon('star') ?> <?= e($plan['expires_at'] ? t('billing.plan_chip_until', ['plan' => $plan['name'], 'date' => format_date($plan['expires_at'])]) : t('billing.plan_chip', ['plan' => $plan['name']])) ?></span>
+  <?php endif; ?>
   <div class="topbar__actions">
     <a class="topbar__icon" href="/notifications" aria-label="<?= e(t('dashboard.notifications')) ?>"><?= icon('bell') ?></a>
     <a class="topbar__icon" href="/help" aria-label="<?= e(t('dashboard.help')) ?>"><?= icon('help') ?></a>

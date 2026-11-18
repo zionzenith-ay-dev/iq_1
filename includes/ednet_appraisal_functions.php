@@ -41,7 +41,7 @@ function appraisal_indicator_codes(array $framework): array
 function appraisal_admin_orgs(string $userId): array
 {
     return db_all("SELECT o.id, o.name FROM org_organizations o JOIN org_memberships m ON m.org_id = o.id
-                   WHERE m.user_id = ? AND m.role = 'school_admin' AND m.status = 'active' AND o.type IN ('school','club') ORDER BY o.name", [$userId]);
+                   WHERE m.user_id = ? AND m.role = 'school_admin' AND m.status = 'active' AND o.type IN ('school','club','tutor_org') ORDER BY o.name", [$userId]);
 }
 
 /** One appraisal with cycle, framework, people and decoded ratings. */
@@ -115,7 +115,8 @@ function appraisal_observable_for_admin(string $userId): array
 }
 
 /**
- * A school or club admin opens a cycle; every active teacher in the organisation gets an appraisal with the admin as appraiser.
+ * A school, club or tutor-network admin opens a cycle; every active teacher (or tutor) in the organisation gets an
+ * appraisal with the admin as appraiser. Tutor-network appraisals feed the marketplace ranking (marketplace_functions.php).
  * @return array{ok:bool, errors?:array, cycle_id?:string, count?:int}
  */
 function appraisal_cycle_create(string $adminId, array $input): array
@@ -140,7 +141,7 @@ function appraisal_cycle_create(string $adminId, array $input): array
         return ['ok' => false, 'errors' => $errors];
     }
     $cycleId = uuid7();
-    $teachers = db_all("SELECT DISTINCT user_id FROM org_memberships WHERE org_id = ? AND role IN ('teacher','appraiser') AND status = 'active' AND user_id <> ?",
+    $teachers = db_all("SELECT DISTINCT user_id FROM org_memberships WHERE org_id = ? AND role IN ('teacher','appraiser','tutor') AND status = 'active' AND user_id <> ?",
         [$clean['org_id'], $adminId]);
     db_tx(function () use ($cycleId, $clean, $framework, $adminId, $teachers): void {
         db_exec("INSERT INTO en_appraisal_cycles (id, org_id, framework_id, name, kind, opens_on, closes_on, status, created_by) VALUES (?, ?, ?, ?, 'school', ?, ?, 'open', ?)",

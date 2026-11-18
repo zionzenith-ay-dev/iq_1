@@ -227,6 +227,7 @@ for url, purpose in [
     ("/auth/oauth/callback", "Social sign-in callback: verify state, exchange code, sign in or link"),
     ("/auth/social-complete", "Finish a new account after social sign-in (role, age, terms)"),
     ("/dev/oauth", "LOCAL ONLY fake identity provider for testing social sign-in"),
+    ("/dev/paystack", "LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)"),
 ]:
     P(url, "public", 0, "0.7", purpose, "docs/API.md §3")
 P("/checkout", "guardian, teacher, school_admin", 0, "0.9", "Checkout from the price book", "docs/ARCHITECTURE.md §9.4")
@@ -310,7 +311,7 @@ HANDLERS = {
     ("3.4", 3): ["appraisal-cycle-create", "observation-save", "appraisal-sign-off", "appraisal-self-start", "appraisal-self-save",
                  "appraisal-manager-save", "appraisal-evidence-add", "appraisal-goal-add", "post-create", "mentorship-request",
                  "job-post-create", "job-apply"],
-    ("4.x", 4): ["tutor-listing-save", "booking-create"],
+    ("4.x", 4): ["tutor-listing-save", "booking-create", "tutor-subject-save", "tutor-subject-review", "tutor-unit-complete", "royalties-run"],
 }
 HANDLERS[("0.10", 0)].append("safety-report")
 for (step, phase), names in HANDLERS.items():
@@ -436,7 +437,7 @@ INCLUDES = [
     ("ednet_appraisal_functions.php", 3, "3.4", "Frameworks, cycles, observations, sign-off (no automated scoring)"),
     ("ednet_connect_functions.php", 3, "3.4", "Profiles, communities, mentoring, events, jobs"),
     ("partner_functions.php", 3, "3.5", "Partner tokens, OneRoster, LTI"),
-    ("ednet_marketplace_functions.php", 4, "4.x", "Tutor listings, bookings, payouts"),
+    ("marketplace_functions.php", 4, "4.x", "Tutor marketplace: eligibility tiers, listings, matching, bookings, payouts, tutor subjects, royalties"),
 ]
 for f, phase, step, desc in INCLUDES:
     add(f"includes/{f}", "include", phase, step, desc)
@@ -449,6 +450,7 @@ for t in ["header", "footer", "cookie-notice", "dashboard-layout", "dashboard-si
 for t, desc in [("child-secret", "PIN and picture-password inputs"), ("report", "Study / MindGames / Olympiad report"),
                 ("report-controls", "Report picker"), ("appraisal-ratings", "Appraisal ratings grid"), ("appraisal-extras", "Appraisal evidence, goals, observations"),
                 ("appraisal-compare", "Self vs appraiser averages"), ("certificates-list", "My certificates and CPD hours"),
+                ("plan-gate", "Upgrade panel on learner pages that need a higher plan"), ("earnings", "Tutor payouts table"),
                 ("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
                 ("social-buttons", "Google / Facebook / LinkedIn sign-in buttons"),
                 ("register-fields", "Registration fields shared by /register and /auth/social-complete")]:
@@ -460,7 +462,7 @@ for t in ["button", "card", "module-card", "price-card", "progress-ring", "badge
 for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0), ("otp", "0.7", 0),
                        ("guardian-consent", "0.7", 0), ("account-exists", "0.7", 0), ("account-approved", "0.7", 0),
                        ("password-changed", "0.7", 0), ("child-locked", "0.7", 0), ("appraisal-opened", "3.4", 3),
-                       ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("receipt", "0.9", 0),
+                       ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("tutoring-booked", "4.x", 4), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
                        ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
@@ -495,7 +497,7 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
                 ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
-for ns in ["child", "report", "appraisal", "cpd"]:
+for ns in ["child", "report", "appraisal", "cpd", "billing", "market"]:
     add(f"lang/en/{ns}.php", "lang", 0, "0.3", f"Translations (en) — {ns}", locale="en")
 add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 
@@ -561,7 +563,10 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("178_enable_auth_registration", "Data: switch on sign-up and sign-in (step 0.7 shipped)"),
                 ("179_create_rpt_share_links", "Read-only report share links (hashed token, expiry, revoke)"),
                 ("180_alter_cns_consents_method_guardian_account", "Consent method guardian_account (guardian adds a child)"),
-                ("181_alter_ol_results_award", "Widen ol_results.award")]:
+                ("181_alter_ol_results_award", "Widen ol_results.award"),
+                ("182_alter_bil_checkout", "Checkout details on invoices, lines and entitlements"),
+                ("183_create_en_tutor_subjects", "StudyMate subjects by top-appraised tutors"),
+                ("184_create_en_royalty_lines", "Monthly tutor-subject royalties")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -583,6 +588,7 @@ for f, phase, step, desc in [
     ("resource_categories", 0, "0.6", "Resource Hub categories"),
     ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)")]:
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
+add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
 for f in ["users_per_role", "household_two_children", "school_two_classes", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
@@ -680,6 +686,7 @@ add("scripts/dev-router.php", "script", 0, "0.2", "Router for the PHP built-in s
 add("scripts/smoke-test.php", "script", 0, "0.6", "Requests every public URL and checks status and title")
 add("Makefile", "text", 0, "0.2", "Shortcuts: up, down, migrate, seed, smoke, lint")
 add("scripts/md-to-docx.js", "js", 3, "3.6", "Build Word versions of business docs")
+add("scripts/royalties-run.php", "script", 4, "4.x", "Monthly tutor-subject royalties (cron on the 1st)")
 add("scripts/oauth-check.php", "script", 0, "0.7", "Check social sign-in config, redirect URI and provider discovery documents")
 add("scripts/create-user.php", "script", 0, "0.7", "Create invited accounts (staff, judges, sponsors, authors) from the CLI")
 add("scripts/dev/totp.php", "script", 0, "0.7", "LOCAL ONLY: enrol/print TOTP codes for demo staff accounts")
@@ -725,6 +732,7 @@ for j, phase, step in [("signup-consent-pay", 0, "0.9"), ("studymate-practice", 
     add(f"tests/E2E/{j}.spec.js", "js", phase, step, f"Playwright journey: {j}")
 add("tests/Feature/DashboardPagesTest.php", "include", 0, "0.8",
     "Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)")
+add("tests/Feature/BillingRulesTest.php", "include", 0, "0.9", "Term pricing, month arithmetic, webhook signatures, tier thresholds")
 add("tests/Feature/OauthIdTokenTest.php", "include", 0, "0.7", "OIDC ID-token verification (signature, issuer, audience, nonce, expiry)")
 add("tests/Feature/CoursesAndCredentialsTest.php", "include", 2, "2.4", "Course content structure and signed certificate checks")
 add("tests/Feature/AuthFlowTest.php", "include", 0, "0.7", "Register → verify → login → 2FA → consent → reset flows")

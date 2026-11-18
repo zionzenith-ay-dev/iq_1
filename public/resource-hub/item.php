@@ -31,7 +31,10 @@ public_page(['key' => 'resource-item', 'title' => $item['title'] . ' — Resourc
   </tbody></table>
   <?php if (!$isAffiliate && $item['status'] === 'published'): ?>
     <?php if ($item['included_in_tier']): ?><p><strong><?= e(t('marketing.resources.included', ['tier' => t('common.tiers.' . $item['included_in_tier'])])) ?></strong></p><?php endif; ?>
-    <?php if ($item['price_minor'] !== null): ?><p><strong><?= e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong></p><?php endif; ?>
+    <?php if ($item['price_minor'] !== null): ?><p><strong><?= e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong> <span class="muted">(<?= e(t('billing.term_short.3')) ?>)</span></p>
+      <p class="muted"><?= e(t('billing.buy_resource')) ?>: <?php foreach (billing_terms() as $m): ?><?= e(t('billing.term_short.' . $m) . ' ' . format_money(billing_term_amount((int) $item['price_minor'], $m))) ?><?= $m !== 12 ? ' · ' : '' ?><?php endforeach; ?></p>
+      <a class="btn btn--primary" href="<?= e(current_user() ? '/checkout?type=resource&slug=' . rawurlencode($item['slug']) . '&months=3' : '/login') ?>"><?= e(t('billing.buy')) ?></a>
+    <?php endif; ?>
   <?php endif; ?>
   <?php if ($isAffiliate): ?>
     <p class="disclosure"><?= e(t('marketing.resources.disclosure')) ?></p>

@@ -180,10 +180,10 @@ return [
     'pricing' => [
         'meta' => ['title' => 'Pricing — IQSkool plans in naira', 'description' => 'Pro ₦4,500, Elite ₦6,500 and Genius ₦9,000 per learner; Family ₦7,500; Family Plus ₦12,500; Teacher Pro ₦5,000; School ₦3,500 per learner per year.'],
         'title' => 'Simple prices in naira', 'intro' => 'Save 10% on 6 months and 20% on 12 months. Cancel any time.',
-        'tenure' => ['label' => 'Billing period', 'month' => 'Monthly', 'six' => '6 months (−10%)', 'twelve' => '12 months (−20%)'],
+        'tenure' => ['label' => 'Access period', 'month' => 'Monthly', 'three' => '3 months', 'six' => '6 months (−10%)', 'twelve' => '12 months (−20%)'],
         'individual' => 'For one learner', 'bulk' => 'For families, teachers and schools',
-        'per_month' => '/month', 'per_learner_year' => 'per learner / year', 'billed' => 'billed {total} every {n} months', 'unavailable' => 'Prices are temporarily unavailable. Please try again shortly.',
-        'cta' => 'Join the pilot', 'school_cta' => 'Request a school quote',
+        'per_month' => '/month', 'per_learner_year' => 'per learner / year', 'billed' => '{total} for {n} months · no auto-renewal', 'unavailable' => 'Prices are temporarily unavailable. Please try again shortly.',
+        'cta' => 'Join the pilot', 'buy_cta' => 'Choose this plan', 'school_cta' => 'Request a school quote',
         'plans' => [
             'plan.free' => ['tagline' => 'Try IQSkool', 'features' => ['StudyMate: 1 subject', 'TechKids taster lessons', '2 mock exams a month', 'Daily puzzles']],
             'plan.pro' => ['tagline' => 'Most families start here', 'features' => ['All StudyMate subjects', 'TechKids Pro courses', 'Unlimited mocks', 'MindGames and Olympiad challenges']],

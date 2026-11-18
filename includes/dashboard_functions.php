@@ -113,6 +113,15 @@ function dashboard_page(string $path, ?callable $body = null): void
         $user = require_role(...$match['roles']);
     }
     $role = (string) $user['active_role'];
+    // Learner pages that need a paid plan show an upgrade panel instead (docs/billing.md §1).
+    if ($role === 'learner' && !empty($match['item']['requires'])) {
+        $profile = current_learner_profile();
+        if (!learner_has_tier($profile['id'] ?? null, (string) $match['item']['requires'])) {
+            $body = function (array $u) use ($match, $profile): void {
+                view('partials/plan-gate', ['user' => $u, 'item' => $match['item'], 'plan' => learner_plan($profile['id'] ?? null), 'profile' => $profile]);
+            };
+        }
+    }
     view('dashboard-layout', [
         'user' => $user, 'role' => $role, 'item' => $match['item'], 'nav' => dashboard_nav($role),
         'current' => current_path(), 'home' => dashboard_home_url($role), 'body' => $body,

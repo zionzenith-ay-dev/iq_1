@@ -240,7 +240,7 @@ if (isset(oauth_providers()['devmock'])) {
 // 7. Child PIN / picture sign-in on a trusted device (step 0.7b)
 echo "Child sign-in\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => $parent, 'password' => $new]);   // this run's parent, so demo data stays clean
 $r = submit('/children/add', '/handlers/add-child', ['name' => 'Kid', 'birth_year' => (int) gmdate('Y') - 7, 'birth_month' => 1,
     'method' => 'pin', 'pin' => '1234', 'consent' => '1']);
 check('easy PIN refused', $r['location'] === '/children/add');
@@ -253,7 +253,7 @@ $html = get('/child-login')['body'];
 preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Kid' . $run . '#u', $html, $m);
 check('trusted device shows the child', isset($m[1]));
 $kid = $m[1] ?? '';
-preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Ada<#u', $html, $ma);
+
 $html = get('/parent')['body'];
 preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
 http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? '']);
@@ -266,10 +266,16 @@ check('child cannot open adult-only account pages', get('/account/billing')['sta
 $html = get('/learn')['body'];
 preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
 check('child sign-out returns to child sign-in', http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? ''])['location'] === '/child-login');
-if (isset($ma[1])) {
-    $r = submit("/child-login?child={$ma[1]}", '/handlers/child-login', ['child' => $ma[1], 'pic1' => 'lion', 'pic2' => 'moon', 'pic3' => 'star', 'pic4' => 'ball']);
-    check('Ada (demo) signs in with pictures', $r['location'] === '/learn', (string) $r['location']);
-}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/parent/devices', '/handlers/trust-device', ['label' => 'Smoke test device']);
+preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Ada<#u', get('/child-login')['body'], $ma);
+$html = get('/parent')['body'];
+preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
+http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? '']);
+$r = submit('/child-login?child=' . ($ma[1] ?? ''), '/handlers/child-login', ['child' => $ma[1] ?? '', 'pic1' => 'lion', 'pic2' => 'moon', 'pic3' => 'star', 'pic4' => 'ball']);
+check('Ada (demo) signs in with pictures', $r['location'] === '/learn', (string) $r['location']);
+
 
 // 8. Link and unlink a social sign-in from /account/security
 if (isset(oauth_providers()['devmock'])) {
@@ -319,7 +325,7 @@ check('Olympiad certificate verifies', str_contains(get('/verify-certificate?cod
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
 $r = submit('/courses/course?slug=supporting-learning-at-home', '/handlers/cpd-enrol', ['slug' => 'supporting-learning-at-home']);
-check('parents can take parent courses', str_starts_with((string) $r['location'], '/courses/lesson'), (string) $r['location']);
+check('parents can book parent courses', str_starts_with((string) $r['location'], '/checkout?type=course&slug=supporting-learning-at-home'), (string) $r['location']);
 
 // 10. Report sharing
 echo "Report sharing\n";
@@ -385,6 +391,107 @@ $r = submit('/teach/appraisal', '/handlers/appraisal-self-start', []);
 preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $am);
 submit('/teach/appraisal?id=' . ($am[1] ?? ''), '/handlers/appraisal-self-save', ['id' => $am[1] ?? '', 'action' => 'submit', 'r' => $ratings]);
 check('tutor completes a self-appraisal', (db_one('SELECT status FROM en_appraisals WHERE id = ?', [$am[1] ?? ''])['status'] ?? '') === 'signed_off');
+
+// 12. Billing: plan gates, Paystack checkout (test mode or local mock), courses, Resource Hub, failed payments, webhook
+/** Pay an invoice we were redirected to: mock gateway locally; with real Paystack keys this step needs a browser. */
+function pay_redirect(?string $location, bool $succeed = true): ?string
+{
+    if ($location === null || !str_starts_with($location, '/dev/paystack')) {
+        return $location;
+    }
+    $r = submit($location, $location, ['outcome' => $succeed ? 'success' : 'failed']);
+    if ($r['location'] !== null) {
+        get(local($r['location']));   // back on /checkout/return, which verifies and confirms the payment
+    }
+    return $r['location'];
+}
+if (paystack_mode() === 'mock') {
+    echo "Billing and Paystack checkout (mock gateway)\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
+    check('Free learner sees a plan gate on Pro pages', str_contains(get('/learn/examprep/mocks')['body'], 'This needs the Pro plan'));
+    check('Free learner can open StudyMate', !str_contains(get('/learn/studymate')['body'], 'This needs the'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $b = get('/learn/techkids')['body'];
+    check('Elite learner passes the gate and sees the plan chip', !str_contains($b, 'This needs the') && str_contains($b, 'Elite'));
+    check('Elite learner sees tutor subjects', str_contains(get('/learn/studymate/tutor-subjects')['body'], 'WAEC Mathematics: exam techniques'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $ada = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
+    $page = get("/checkout?type=plan&code=plan.pro&months=6&learner[]=$ada");
+    check('checkout shows the 6-month Pro price', str_contains($page['body'], '₦24,300'));
+    $countPlans = fn () => (int) db_one("SELECT COUNT(*) AS n FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan'", [$ada])['n'];
+    $before = $countPlans();
+    $expiryBefore = learner_plan($ada)['expires_at'];
+    $r = submit("/checkout?type=plan&code=plan.pro&months=6&learner[]=$ada", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 6, 'learner' => [$ada]]);
+    $ret = pay_redirect($r['location'], false);
+    check('failed payment grants nothing', str_contains(get(local((string) $ret))['body'], 'didn’t go through') && $countPlans() === $before);
+    $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada]]);
+    $ret = pay_redirect($r['location']);
+    $retPage = get(local((string) $ret));
+    check('successful payment confirms the order', str_contains($retPage['body'], 'Payment received'));
+    $plan = learner_plan($ada);
+    check('child now has Pro, 3 more months (renewals extend the end date)', $plan['tier'] === 'pro'
+        && $plan['expires_at'] >= billing_add_months($expiryBefore && $expiryBefore > gmdate('Y-m-d H:i:s') ? $expiryBefore : gmdate('Y-m-d H:i:s'), 3) && $plan['expires_at'] > gmdate('Y-m-d', strtotime('+85 days')));
+    check('returning to the page again does not double-grant', get(local((string) $ret))['status'] === 200 && $countPlans() === $before + 1);
+    $ledger = db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = (SELECT id FROM bil_invoices WHERE checkout_ref = ?)", [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
+    check('ledger balances to zero', (int) ($ledger['s'] ?? 1) === 0);
+    $inv = db_one("SELECT id, number FROM bil_invoices WHERE checkout_ref = ?", [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
+check('receipt listed in billing', str_contains(get('/account/billing')['body'], (string) $inv['number']) && str_contains(get('/account/billing?invoice=' . $inv['id'])['body'], 'Pro plan, 3 months'));
+    $r = submit("/checkout?type=resource&slug=sample-jss1-maths-workbook&months=6&learner[]=$kid", '/handlers/checkout-create', ['type' => 'resource', 'slug' => 'sample-jss1-maths-workbook', 'months' => 6, 'learner' => [$kid]]);
+    pay_redirect($r['location']);
+    check('Resource Hub workbook bought for 6 months', db_one("SELECT expires_at FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ? ORDER BY li.created_at DESC LIMIT 1", [$kid]) !== null);
+    $wh = http('POST', "$base/webhooks/paystack", ['event' => 'charge.success']);
+    check('webhook without a valid signature is rejected', $wh['status'] === 401);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $hadAccess = course_access_until(auth_find_user_by_email('teacher@demo.iqskool.test')['id'], 'classroom-management');
+    check('unbooked course shows booking prices', $hadAccess !== null || str_contains(get('/courses/course?slug=classroom-management')['body'], '₦5,000'));
+    $r = submit('/checkout?type=course&slug=classroom-management&months=3', '/handlers/checkout-create', ['type' => 'course', 'slug' => 'classroom-management', 'months' => 3]);
+    pay_redirect($r['location']);
+    check('booked course shows access end date', str_contains(get('/courses/course?slug=classroom-management')['body'], 'Your access runs until'));
+
+    // 13. Tutor marketplace: eligibility, listing, matching, booking, payouts, subjects, review, royalties
+    echo "Tutor marketplace\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('top-appraised tutor with required courses is Platinum', str_contains(get('/tutor')['body'], 'You are eligible: Platinum'));
+    $r = submit('/tutor/subjects', '/handlers/tutor-subject-save', ['title' => "JAMB Physics booster $run", 'level_code' => 'high-school', 'exam_code' => 'jamb-utme',
+        'summary' => 'Short, focused units on the JAMB Physics topics that appear every year, with worked examples.', 'units' => "Motion\nWaves\nElectricity\nModern physics", 'action' => 'submit']);
+    check('eligible tutor submits a subject for review', db_one("SELECT status FROM en_tutor_subjects WHERE title = ?", ["JAMB Physics booster $run"])['status'] === 'review');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $sid = db_one("SELECT id FROM en_tutor_subjects WHERE title = ?", ["JAMB Physics booster $run"])['id'];
+    submit('/author/review', '/handlers/tutor-subject-review', ['id' => $sid, 'decision' => 'approve', 'note' => 'Looks good']);
+    check('author publishes the subject', db_one('SELECT status FROM en_tutor_subjects WHERE id = ?', [$sid])['status'] === 'published');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $m = get("/parent/tutors?child=$kid&exam=waec-wassce&subject=Mathematics&months=3")['body'];
+    check('matching finds the tutor for WAEC', str_contains($m, 'WAEC and JAMB Mathematics specialist'));
+    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.test')['id'];
+    $r = submit("/parent/tutors?child=$kid&exam=waec-wassce&months=3", '/handlers/booking-create', ['tutor' => $tutorId, 'learner' => $kid, 'exam' => 'waec-wassce', 'subject' => 'Mathematics', 'months' => 3]);
+    preg_match('/booking=([0-9a-f-]+)/', (string) $r['location'], $bm);
+    $booking = $bm[1] ?? '';
+    check('booking waits for payment', (db_one('SELECT status FROM en_bookings WHERE id = ?', [$booking])['status'] ?? '') === 'pending_payment');
+    $r = submit(local((string) $r['location']), '/handlers/checkout-create', ['type' => 'tutoring', 'booking' => $booking]);
+    pay_redirect($r['location']);
+    $bk = db_one('SELECT * FROM en_bookings WHERE id = ?', [$booking]);
+    check('payment activates the booking for 3 months', $bk['status'] === 'active' && $bk['ends_on'] > gmdate('Y-m-d', strtotime('+85 days')));
+    $payouts = db_all("SELECT amount_minor FROM en_payouts WHERE source_type = 'booking' AND source_id = ?", [$booking]);
+    check('tutor share scheduled monthly (3 payouts, platform fee kept)', count($payouts) === 3 && array_sum(array_column($payouts, 'amount_minor')) === (int) $bk['total_minor'] - intdiv((int) $bk['total_minor'] * (int) $bk['platform_fee_bps'], 10000));
+    $r = submit("/parent/tutors?child=$kid", '/handlers/booking-create', ['tutor' => $tutorId, 'learner' => $kid, 'exam' => 'waec-wassce', 'months' => 12]);
+    check('tutoring tenure must be 3 or 6 months', $r['location'] === '/parent/tutors');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('tutor sees the new learner', str_contains(get('/tutor/students')['body'], 'Tolu'));
+    $roy = market_run_royalties(gmdate('Y-m'));
+    check('monthly royalties computed for tutor subjects', $roy['lines'] >= 1 && $roy['total_minor'] > 0, json_encode($roy));
+    check('earnings page lists tutoring and royalties', str_contains($e = get('/tutor/payouts')['body'], 'Live tutoring') && str_contains($e, 'Subject royalty'));
+    // Keep the demo tutor's capacity free for the next run (local test data only).
+    db_exec("UPDATE en_bookings SET status = 'completed' WHERE id = ?", [$booking]);
+    db_exec("UPDATE en_tutor_subjects SET status = 'retired' WHERE id = ?", [$sid]);
+}
 
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";

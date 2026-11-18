@@ -66,3 +66,31 @@ INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, bil
   ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
 INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('9d11fe89-1296-530e-9d1a-b536bd9b2504', '15e8597c-0ca2-5c94-9a24-d869ae7dfd64', 'NG', 'NGN', 350000, 'year', 1, 'learner', 0, '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+
+-- ---------------------------------------------------------------------------------------------------------------
+-- Step 0.9 additions (2026-11-18): every purchase is for a fixed term of 3, 6 or 12 months.
+-- 3 months = 3 × monthly price (no discount); 6 months −10%; 12 months −20% (rows above). Monthly rows stay as the
+-- list price shown on the pricing page but are not sold at checkout. Module access per plan is in features.modules:
+-- full | limited (Free) | olympiad: daily | monthly | qualifier | all. Applied with JSON_MERGE_PATCH so the rows above stay as written.
+-- Generator note: scripts/dev/generators/gen_seeds.py does not know these rows; edit this file directly from now on.
+
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('a647bdc9-6c07-5784-92b6-5783b9fc9fbc', '28bc025f-5156-594c-a415-731061b58b49', 'NG', 'NGN', 1350000, 'month', 3, 'learner', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('39de7f61-a817-5a3d-b5df-ea4589b86f1d', '678fcb39-04f5-5daf-9058-154fce3d5835', 'NG', 'NGN', 1950000, 'month', 3, 'learner', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('01322ee8-a180-5ffd-aa70-79a3dd9bf3a1', '79a68bed-5044-556c-93dc-331e8e8bc3d2', 'NG', 'NGN', 2700000, 'month', 3, 'learner', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('8302e887-51e8-51ea-b266-56fe48e42496', '8e80d6e6-3acf-57f2-bd86-529ab58c5207', 'NG', 'NGN', 2250000, 'month', 3, 'account', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('b5476327-7678-5eda-8a19-e94988ecd880', '334c1462-58e6-520d-bc15-d4da9fee04ef', 'NG', 'NGN', 3750000, 'month', 3, 'account', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+INSERT INTO cat_prices (id, product_id, region_code, currency, amount_minor, billing_interval, interval_count, unit, discount_bps, active_from) VALUES ('9846daa0-ccd0-5db6-a2d8-6ddc9bb60cf2', '9dd2cbf6-38ab-5d60-b63e-1f3b233ded51', 'NG', 'NGN', 1500000, 'month', 3, 'educator', 0, '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE amount_minor = VALUES(amount_minor), unit = VALUES(unit), discount_bps = VALUES(discount_bps);
+
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "limited", "examprep": "limited", "mindgames": "limited", "olympiad": "daily"}}') WHERE code = 'plan.free';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "monthly"}}') WHERE code = 'plan.pro';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "qualifier"}, "tutor_subjects": true}') WHERE code = 'plan.elite';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "all"}, "tutor_subjects": true, "tutoring_discount_bps": 1000}') WHERE code = 'plan.genius';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "monthly"}}') WHERE code = 'bulk.family';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "monthly"}, "tutor_subjects": true}') WHERE code = 'bulk.family_plus';
+UPDATE cat_products SET features = JSON_MERGE_PATCH(features, '{"modules": {"studymate": "full", "examprep": "full", "mindgames": "full", "olympiad": "monthly"}}') WHERE code = 'seat.school';

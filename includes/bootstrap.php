@@ -85,7 +85,7 @@ ini_set('display_errors', config('app.debug') ? '1' : '0');
 error_reporting(E_ALL);
 
 foreach (['db', 'security', 'i18n', 'view', 'features', 'validate', 'audit', 'events', 'catalog', 'site',
-          'curriculum', 'techkids', 'examprep', 'resourcehub', 'mail', 'auth', 'oauth', 'dashboard', 'profile', 'mindgames', 'olympiad', 'progress', 'ednet_appraisal', 'ednet_cpd', 'ednet_credentials'] as $lib) {
+          'curriculum', 'techkids', 'examprep', 'resourcehub', 'mail', 'auth', 'oauth', 'dashboard', 'profile', 'mindgames', 'olympiad', 'progress', 'ednet_appraisal', 'ednet_cpd', 'ednet_credentials', 'billing', 'payments/paystack', 'marketplace'] as $lib) {
     require_once IQS_ROOT . "/includes/{$lib}_functions.php";
 }
 

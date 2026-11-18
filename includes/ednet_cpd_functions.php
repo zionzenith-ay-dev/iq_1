@@ -4,6 +4,8 @@
  * signed certificates. Courses serve educators, parents, school leaders, children's homes, special-needs carers
  * and managers. Content lives in content/ednet/cpd/<slug>/course.json; progress in en_cpd_enrollments.
  * A module counts as complete when its quiz is passed (2 of 3 correct); finishing every module issues a certificate.
+ * Courses are booked one at a time for 3, 6 or 12 months (checkout type=course); access ends at the expiry date and
+ * progress is kept, so booking again continues where the learner stopped.
  * Spec: docs/ARCHITECTURE.md §8.6 · docs/DATABASE.md §5.11 · content/ednet/cpd/
  */
 declare(strict_types=1);
@@ -69,10 +71,11 @@ function cpd_enrollments_for(string $userId): array
     return $bySlug;
 }
 
+/** Enrol after a paid booking (billing_fulfil_line) or when access already exists. */
 function cpd_enroll(array $user, string $slug): bool
 {
     $c = cpd_course($slug);
-    if ($c === null || $c['status'] !== 'published' || !empty($user['is_child'])) {
+    if ($c === null || $c['status'] !== 'published' || !empty($user['is_child']) || course_access_until($user['id'], $slug) === null) {
         return false;
     }
     $org = db_one("SELECT org_id FROM org_memberships WHERE user_id = ? AND status = 'active' ORDER BY role = 'teacher' DESC LIMIT 1", [$user['id']]);
@@ -96,6 +99,9 @@ function cpd_submit_quiz(array $user, string $slug, int $moduleIndex, array $ans
     $module = $c['modules'][$moduleIndex] ?? null;
     if ($c === null || $e === null || $module === null) {
         return ['ok' => false, 'error' => t('cpd.not_enrolled')];
+    }
+    if (course_access_until($user['id'], $slug) === null) {
+        return ['ok' => false, 'error' => t('billing.access_expired')];
     }
     $results = [];
     $correct = 0;

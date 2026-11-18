@@ -20,7 +20,7 @@ public_page(['key' => 'pricing', 'title' => t('marketing.pricing.meta.title'), '
     <?php view('partials/empty-state', ['text' => t('marketing.pricing.unavailable')]); ?>
   <?php else: ?>
     <div class="tenure-toggle" data-tenure-toggle role="group" aria-label="<?= e(t('marketing.pricing.tenure.label')) ?>" hidden>
-      <button type="button" data-tenure="1" aria-pressed="true"><?= e(t('marketing.pricing.tenure.month')) ?></button>
+      <button type="button" data-tenure="3" aria-pressed="true"><?= e(t('marketing.pricing.tenure.three')) ?></button>
       <button type="button" data-tenure="6" aria-pressed="false"><?= e(t('marketing.pricing.tenure.six')) ?></button>
       <button type="button" data-tenure="12" aria-pressed="false"><?= e(t('marketing.pricing.tenure.twelve')) ?></button>
     </div>

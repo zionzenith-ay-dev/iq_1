@@ -11,6 +11,7 @@ dashboard_page('/courses/course', function (array $user): void {
         return;
     }
     $e = cpd_enrollment($user['id'], $c['id']);
+    $until = course_access_until($user['id'], $c['slug']);
     $done = $e['completed_modules'] ?? [];
     $next = 0;
     foreach (array_keys($c['modules']) as $i) { if (!isset($done[(string) $i])) { $next = $i; break; } }
@@ -24,11 +25,17 @@ dashboard_page('/courses/course', function (array $user): void {
     <div>
       <?php if ($c['status'] !== 'published'): ?><span class="chip"><?= e(t('cpd.coming_soon')) ?></span>
       <?php elseif ($cert): ?><a class="btn btn--primary" href="/certificate?code=<?= e($cert) ?>"><?= icon('medal') ?> <?= e(t('cpd.view_certificate')) ?></a>
-      <?php elseif ($e): ?><a class="btn btn--primary" href="/courses/lesson?slug=<?= e($c['slug']) ?>&amp;m=<?= e($next) ?>"><?= e(t('cpd.continue')) ?></a>
-        <p class="muted"><?= e(t('cpd.progress', ['n' => (int) $e['progress_pct']])) ?></p>
-      <?php else: ?>
+      <?php elseif ($e && $until): ?><a class="btn btn--primary" href="/courses/lesson?slug=<?= e($c['slug']) ?>&amp;m=<?= e($next) ?>"><?= e(t('cpd.continue')) ?></a>
+        <p class="muted"><?= e(t('cpd.progress', ['n' => (int) $e['progress_pct']])) ?> · <?= e(t('billing.access_until', ['date' => format_date($until)])) ?></p>
+      <?php elseif ($until): ?>
         <form method="post" action="/handlers/cpd-enrol"><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($c['slug']) ?>">
           <button class="btn btn--primary" type="submit"><?= e(t('cpd.start')) ?></button></form>
+      <?php else: ?>
+        <?php if ($e): ?><p class="alert alert--warning"><?= e(t('billing.access_expired')) ?></p><?php endif; ?>
+        <p class="muted"><?= e(t('billing.book_lead')) ?></p>
+        <div class="form-actions"><?php foreach (billing_terms() as $m): $pr = billing_price('course.' . $c['slug'], $m); if (!$pr) { continue; } ?>
+          <a class="btn btn--<?= $m === 3 ? 'primary' : 'secondary' ?>" href="/checkout?type=course&amp;slug=<?= e($c['slug']) ?>&amp;months=<?= e($m) ?>"><?= e(t('billing.term_short.' . $m)) ?> · <?= e(format_money((int) $pr['amount_minor'])) ?></a>
+        <?php endforeach; ?></div>
       <?php endif; ?>
     </div>
   </section>
@@ -42,7 +49,7 @@ dashboard_page('/courses/course', function (array $user): void {
         <?php foreach ($c['modules'] as $i => $m): $isDone = isset($done[(string) $i]); ?>
           <li class="row-card"><span><strong><?= e(t('cpd.lesson', ['n' => $i + 1])) ?>: <?= e($m['title']) ?></strong><br><small class="muted"><?= e($m['summary']) ?></small></span>
             <span><?= $isDone ? '<span class="chip chip--win">' . e(t('cpd.done')) . '</span> ' : '' ?><small class="muted"><?= e(t('cpd.minutes', ['n' => $m['minutes']])) ?></small>
-              <?php if ($e): ?> <a class="btn btn--secondary btn--sm" href="/courses/lesson?slug=<?= e($c['slug']) ?>&amp;m=<?= e($i) ?>"><?= e(t('cpd.continue')) ?></a><?php endif; ?></span></li>
+              <?php if ($e && $until): ?> <a class="btn btn--secondary btn--sm" href="/courses/lesson?slug=<?= e($c['slug']) ?>&amp;m=<?= e($i) ?>"><?= e(t('cpd.continue')) ?></a><?php endif; ?></span></li>
         <?php endforeach; ?>
       </ol></section>
   <?php endif; ?>

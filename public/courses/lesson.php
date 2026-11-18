@@ -9,6 +9,9 @@ dashboard_page('/courses/lesson', function (array $user): void {
     $i = (int) ($_GET['m'] ?? 0);
     $e = $c ? cpd_enrollment($user['id'], $c['id']) : null;
     $m = $c['modules'][$i] ?? null;
+    if ($c !== null && $e !== null && course_access_until($user['id'], $c['slug']) === null) {
+        $e = null;   // access ended: show the course page with booking options
+    }
     if ($c === null || $m === null || $e === null) {
         echo '<section class="panel"><p>' . e(t($c === null || $m === null ? 'cpd.not_found' : 'cpd.not_enrolled')) . '</p><a class="btn btn--secondary" href="/courses' . ($c ? '/course?slug=' . e($c['slug']) : '') . '">' . e(t('cpd.back_course')) . '</a></section>';
         return;

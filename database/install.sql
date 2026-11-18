@@ -1111,6 +1111,70 @@ CREATE TABLE IF NOT EXISTS en_development_goals (
   KEY ix_goal_educator (educator_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 160_create_en_tutors
+CREATE TABLE IF NOT EXISTS en_tutors (
+  user_id UUID PRIMARY KEY,
+  headline VARCHAR(160) NOT NULL DEFAULT '',
+  bio TEXT NULL,
+  exams JSON NOT NULL DEFAULT '[]',
+  subjects JSON NOT NULL DEFAULT '[]',
+  monthly_rate_minor BIGINT NOT NULL DEFAULT 0 CHECK (monthly_rate_minor >= 0),
+  sessions_per_week TINYINT NOT NULL DEFAULT 2,
+  max_students SMALLINT NOT NULL DEFAULT 10,
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','active','paused','suspended')),
+  tier VARCHAR(10) NULL CHECK (tier IN ('platinum','gold','silver')),
+  score DECIMAL(4,2) NULL,
+  percentile DECIMAL(5,2) NULL,
+  eligibility_checked_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_tutor_status (status, tier)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 161_create_en_bookings
+CREATE TABLE IF NOT EXISTS en_bookings (
+  id UUID PRIMARY KEY,
+  tutor_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  guardian_user_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  exam_code VARCHAR(30) NOT NULL,
+  subject VARCHAR(60) NULL,
+  tenure_months TINYINT NOT NULL CHECK (tenure_months IN (3,6)),
+  sessions_per_week TINYINT NOT NULL DEFAULT 2,
+  monthly_rate_minor BIGINT NOT NULL,
+  total_minor BIGINT NOT NULL,
+  platform_fee_bps INT NOT NULL,
+  invoice_id UUID NULL,
+  starts_on DATE NULL,
+  ends_on DATE NULL,
+  status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','completed','cancelled')),
+  notes VARCHAR(500) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_booking_tutor (tutor_user_id, status),
+  KEY ix_booking_learner (learner_id),
+  KEY ix_booking_invoice (invoice_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 162_create_en_payouts
+CREATE TABLE IF NOT EXISTS en_payouts (
+  id UUID PRIMARY KEY,
+  tutor_user_id UUID NOT NULL,
+  source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment')),
+  source_id UUID NOT NULL,
+  period CHAR(7) NOT NULL,
+  amount_minor BIGINT NOT NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'NGN',
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','paid','held')),
+  paid_at DATETIME(3) NULL,
+  provider_ref VARCHAR(100) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_payout_source (source_type, source_id, period),
+  KEY ix_payout_tutor (tutor_user_id, status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 163_create_rs_categories
 CREATE TABLE IF NOT EXISTS rs_categories (
   code VARCHAR(30) PRIMARY KEY,
@@ -1338,4 +1402,59 @@ ALTER TABLE cns_consents
 -- 181_alter_ol_results_award
 ALTER TABLE ol_results
   MODIFY award VARCHAR(16) NULL CHECK (award IN ('gold','silver','bronze','merit','participation'));
+
+-- 182_alter_bil_checkout
+ALTER TABLE bil_invoices
+  ADD COLUMN buyer_user_id UUID NULL AFTER org_id,
+  ADD COLUMN checkout_ref VARCHAR(100) NULL AFTER po_number,
+  ADD UNIQUE KEY uq_invoice_checkout_ref (checkout_ref);
+
+ALTER TABLE bil_invoice_lines
+  ADD COLUMN item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring')) AFTER description,
+  ADD COLUMN item_ref VARCHAR(100) NULL AFTER item_type,
+  ADD COLUMN learner_id UUID NULL AFTER item_ref,
+  ADD COLUMN term_months TINYINT NULL AFTER learner_id,
+  ADD COLUMN fulfilled_at DATETIME(3) NULL AFTER amount_minor;
+
+ALTER TABLE bil_entitlements
+  ADD COLUMN invoice_id UUID NULL AFTER source,
+  ADD KEY ix_ent_learner (learner_id, feature, expires_at),
+  ADD KEY ix_ent_educator (educator_id, feature, expires_at);
+
+-- 183_create_en_tutor_subjects
+CREATE TABLE IF NOT EXISTS en_tutor_subjects (
+  id UUID PRIMARY KEY,
+  tutor_user_id UUID NOT NULL,
+  code VARCHAR(80) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  exam_code VARCHAR(30) NULL,
+  summary VARCHAR(500) NOT NULL,
+  units JSON NOT NULL DEFAULT '[]',
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','rejected','retired')),
+  review_note VARCHAR(500) NULL,
+  reviewed_by UUID NULL,
+  published_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tutor_subject_code (code),
+  KEY ix_tutor_subject_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 184_create_en_royalty_lines
+CREATE TABLE IF NOT EXISTS en_royalty_lines (
+  id UUID PRIMARY KEY,
+  period CHAR(7) NOT NULL,
+  subject_id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  learners INT NOT NULL,
+  learner_minutes INT NOT NULL,
+  revenue_base_minor BIGINT NOT NULL,
+  share_bps INT NOT NULL,
+  amount_minor BIGINT NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_royalty (period, subject_id),
+  KEY ix_royalty_tutor (tutor_user_id, period)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 

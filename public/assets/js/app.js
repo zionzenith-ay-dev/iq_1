@@ -14,7 +14,7 @@
           var options = card.querySelectorAll('.price-card__price[data-tenure]');
           if (!options.length) { return; }
           var match = card.querySelector('.price-card__price[data-tenure="' + n + '"]');
-          options.forEach(function (p) { p.hidden = match ? p !== match : p.getAttribute('data-tenure') !== '1'; });
+          options.forEach(function (p) { p.hidden = match ? p !== match : p.getAttribute('data-tenure') !== '3'; });
         });
       });
     });

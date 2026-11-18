@@ -92,7 +92,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-43 files:
+45 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -111,6 +111,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/appraisal.php` — Translations (en) — appraisal
 - `lang/en/auth.php` — Translations (en) — auth
 - `lang/en/bands.php` — Translations (en) — bands
+- `lang/en/billing.php` — Translations (en) — billing
 - `lang/en/child.php` — Translations (en) — child
 - `lang/en/common.php` — Translations (en) — common
 - `lang/en/cpd.php` — Translations (en) — cpd
@@ -118,6 +119,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/help.php` — Translations (en) — help
 - `lang/en/learner.php` — Translations (en) — learner
 - `lang/en/legal.php` — Translations (en) — legal
+- `lang/en/market.php` — Translations (en) — market
 - `lang/en/marketing.php` — Translations (en) — marketing
 - `lang/en/parent.php` — Translations (en) — parent
 - `lang/en/report.php` — Translations (en) — report
@@ -347,7 +349,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-124 files:
+131 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -360,6 +362,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/179_create_rpt_share_links.sql` — Read-only report share links (hashed token, expiry, revoke)
 - `database/migrations/180_alter_cns_consents_method_guardian_account.sql` — Consent method guardian_account (guardian adds a child)
 - `database/migrations/181_alter_ol_results_award.sql` — Widen ol_results.award
+- `database/migrations/182_alter_bil_checkout.sql` — Checkout details on invoices, lines and entitlements
+- `database/migrations/183_create_en_tutor_subjects.sql` — StudyMate subjects by top-appraised tutors
+- `database/migrations/184_create_en_royalty_lines.sql` — Monthly tutor-subject royalties
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -396,6 +401,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/children/add.php` — Add a child with a PIN or picture sign-in, or change a child's sign-in
 - `public/class-login.php` — Class code + picture password
 - `public/dev/oauth.php` — LOCAL ONLY fake identity provider for testing social sign-in
+- `public/dev/paystack.php` — LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
 - `public/forgot-password.php` — Request password reset
 - `public/handlers/add-child.php` — POST handler: add child
 - `public/handlers/child-login.php` — POST handler: child login
@@ -441,6 +447,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `templates/partials/appraisal-ratings.php` — Partial: Appraisal ratings grid
 - `templates/partials/certificates-list.php` — Partial: My certificates and CPD hours
 - `templates/partials/child-secret.php` — Partial: PIN and picture-password inputs
+- `templates/partials/earnings.php` — Partial: Tutor payouts table
+- `templates/partials/plan-gate.php` — Partial: Upgrade panel on learner pages that need a higher plan
 - `templates/partials/register-fields.php` — Partial: Registration fields shared by /register and /auth/social-complete
 - `templates/partials/report-controls.php` — Partial: Report picker
 - `templates/partials/report.php` — Partial: Study / MindGames / Olympiad report
@@ -458,6 +466,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/Feature/Pages/ChildLoginPageTest.php` — Feature test for /child-login
 - `tests/Feature/Pages/ClassLoginPageTest.php` — Feature test for /class-login
 - `tests/Feature/Pages/Dev_OauthPageTest.php` — Feature test for /dev/oauth
+- `tests/Feature/Pages/Dev_PaystackPageTest.php` — Feature test for /dev/paystack
 - `tests/Feature/Pages/ForgotPasswordPageTest.php` — Feature test for /forgot-password
 - `tests/Feature/Pages/LoginPageTest.php` — Feature test for /login
 - `tests/Feature/Pages/Page2faPageTest.php` — Feature test for /2fa
@@ -512,7 +521,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Paid/failed/duplicate/refund/renewal/family-limit tests pass; reconciliation = 0
 
-48 files:
+51 files:
 
 - `database/migrations/028_create_cat_regions.sql` — Create table cat_regions
 - `database/migrations/029_create_cat_products.sql` — Create table cat_products
@@ -529,6 +538,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/040_create_bil_provider_events.sql` — Create table bil_provider_events
 - `database/migrations/041_create_bil_ledger_entries.sql` — Create table bil_ledger_entries
 - `database/migrations/042_create_bil_entitlements.sql` — Create table bil_entitlements
+- `database/seeds/demo/billing_samples.sql` — Demo plans, invoice, tutor network appraisal, tutor listing and subject
 - `database/seeds/reference/price_book.sql` — Products and NGN prices
 - `docs/billing.md` — Billing (P18)
 - `includes/billing_functions.php` — Checkout, subscriptions, invoices, ledger, dunning, entitlements
@@ -547,6 +557,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/invoice-download.php` — POST handler: invoice download
 - `public/handlers/subscription-cancel.php` — POST handler: subscription cancel
 - `public/handlers/subscription-change.php` — POST handler: subscription change
+- `public/parent/billing.php` — Plans for each child: Pro, Elite, Genius, Family bundles — 3, 6 or 12 months
 - `public/webhooks/paystack.php` — Inbound paystack webhook (verify signature, store raw, process idempotently)
 - `scripts/reconcile-payments.php` — Daily payment reconciliation
 - `scripts/renewals.php` — Renewals, reminders, dunning
@@ -557,6 +568,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/E2E/signup-consent-pay.spec.js` — Playwright journey: signup-consent-pay
 - `tests/Feature/Api/Api_V1_BillingApiTest.php` — Feature tests for public/api/v1/billing/*
 - `tests/Feature/Api/Api_V1_CatalogApiTest.php` — Feature tests for public/api/v1/catalog/*
+- `tests/Feature/BillingRulesTest.php` — Term pricing, month arithmetic, webhook signatures, tier thresholds
 - `tests/Feature/Pages/Checkout_IndexPageTest.php` — Feature test for /checkout
 - `tests/Feature/Pages/Checkout_ReturnPageTest.php` — Feature test for /checkout/return
 - `tests/Unit/BillingFunctionsTest.php` — Unit tests for includes/billing_functions.php
@@ -670,7 +682,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/author/labs.php` — Labs
 - `public/author/lessons.php` — Lessons
 - `public/author/levels.php` — StudyMate levels and subjects
-- `public/author/review.php` — Content waiting for review (reviewers) or my items in review
+- `public/author/review.php` — Review queue: tutor StudyMate subjects and content waiting for approval
 - `public/author/skills.php` — Skill graph
 - `public/handlers/content-approve.php` — POST handler: content approve
 - `public/handlers/content-publish.php` — POST handler: content publish
@@ -820,7 +832,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Correct progress for 2 children; report sent via WhatsApp
 
-21 files:
+20 files:
 
 - `database/seeds/demo/activity_samples.sql` — Demo learning, MindGames and Olympiad activity for reports
 - `includes/parent_functions.php` — Parent dashboard data, weekly report
@@ -832,7 +844,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/report-share.php` — POST handler: report share
 - `public/learn/reports.php` — My study, MindGames and Olympiad reports
 - `public/parent/approvals.php` — Portfolio, friends and events to approve
-- `public/parent/billing.php` — Family / Family Plus plan management
 - `public/parent/child.php` — One child's progress per module
 - `public/parent/consent.php` — Consents per child
 - `public/parent/reports.php` — Study, MindGames and Olympiad reports for each child, with print and share links
@@ -1593,12 +1604,12 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Per-feature gates
 
-23 files:
+31 files:
 
 - `database/migrations/160_create_en_tutors.sql` — Create table en_tutors
 - `database/migrations/161_create_en_bookings.sql` — Create table en_bookings
 - `database/migrations/162_create_en_payouts.sql` — Create table en_payouts
-- `includes/ednet_marketplace_functions.php` — Tutor listings, bookings, payouts
+- `includes/marketplace_functions.php` — Tutor marketplace: eligibility tiers, listings, matching, bookings, payouts, tutor subjects, royalties
 - `public/api/v1/ednet/booking-reviews.php` — JSON endpoint: ednet/booking-reviews
 - `public/api/v1/ednet/booking-ticket.php` — JSON endpoint: ednet/booking-ticket
 - `public/api/v1/ednet/bookings.php` — JSON endpoint: ednet/bookings
@@ -1606,15 +1617,23 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/ednet/tutor-listing.php` — JSON endpoint: ednet/tutor-listing
 - `public/api/v1/ednet/tutors.php` — JSON endpoint: ednet/tutors
 - `public/author/earnings.php` — Royalties and sales
-- `public/finance/payouts.php` — Tutor and author payouts
+- `public/finance/payouts.php` — Tutor payouts: live tutoring and royalties; run monthly royalties
 - `public/handlers/booking-create.php` — POST handler: booking create
+- `public/handlers/royalties-run.php` — POST handler: royalties run
 - `public/handlers/tutor-listing-save.php` — POST handler: tutor listing save
-- `public/parent/tutors.php` — Find and book Ed-Connect tutors
-- `public/tutor/index.php` — Tutor home: bookings, earnings, reviews
-- `public/tutor/listing.php` — Marketplace listing
-- `public/tutor/payouts.php` — Payouts
+- `public/handlers/tutor-subject-review.php` — POST handler: tutor subject review
+- `public/handlers/tutor-subject-save.php` — POST handler: tutor subject save
+- `public/handlers/tutor-unit-complete.php` — POST handler: tutor unit complete
+- `public/learn/studymate/tutor-subjects.php` — StudyMate subjects created by IQSkool's top-appraised tutors
+- `public/parent/tutors.php` — Match your child with a top-appraised tutor for any exam, for 3 or 6 months
+- `public/tutor/index.php` — Tutor home: marketplace eligibility, learners, earnings
+- `public/tutor/listing.php` — Live tutoring listing: exams, subjects, monthly rate, capacity
+- `public/tutor/payouts.php` — Earnings from live tutoring and subject royalties
 - `public/tutor/reviews.php` — Ratings and reviews from parents
 - `public/tutor/schedule.php` — Availability and schedule
 - `public/tutor/sessions.php` — Sessions
 - `public/tutor/students.php` — Learners I teach (guardian-approved)
-- `tests/Unit/EdnetMarketplaceFunctionsTest.php` — Unit tests for includes/ednet_marketplace_functions.php
+- `public/tutor/subjects.php` — Create StudyMate subjects and earn royalties (top-appraised tutors)
+- `scripts/royalties-run.php` — Monthly tutor-subject royalties (cron on the 1st)
+- `templates/emails/tutoring-booked.php` — Email template: tutoring-booked
+- `tests/Unit/MarketplaceFunctionsTest.php` — Unit tests for includes/marketplace_functions.php

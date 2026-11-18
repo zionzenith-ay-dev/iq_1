@@ -108,7 +108,8 @@
        "features": [
         "Weekly plan",
         "Gaps from mocks added automatically"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/studymate/lesson",
@@ -144,7 +145,8 @@
        "features": [
         "Due cards today",
         "Confidence rating"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/studymate/labs",
@@ -155,7 +157,20 @@
        "features": [
         "Science and maths simulations",
         "Offline-capable labs"
-       ]
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/learn/studymate/tutor-subjects",
+       "label": "Tutor subjects",
+       "icon": "star",
+       "step": "4.x",
+       "summary": "StudyMate subjects created by IQSkool's top-appraised tutors",
+       "features": [
+        "Reviewed before publishing",
+        "Track your units"
+       ],
+       "requires": "elite"
       },
       {
        "path": "/learn/studymate/helper",
@@ -167,7 +182,8 @@
         "Socratic hints, never answers",
         "Safety filter and logging",
         "Guardian can switch off"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/techkids",
@@ -178,7 +194,8 @@
        "features": [
         "Enrolled courses",
         "Recommended next course"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/techkids/course",
@@ -190,7 +207,8 @@
         "Modules and lessons",
         "Project milestones"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       },
       {
        "path": "/learn/techkids/lab",
@@ -203,7 +221,8 @@
         "Autosave",
         "Share to portfolio"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       },
       {
        "path": "/learn/techkids/project",
@@ -215,7 +234,8 @@
         "To do / doing / done",
         "Mentor feedback"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       },
       {
        "path": "/learn/techkids/portfolio",
@@ -226,7 +246,8 @@
        "features": [
         "Guardian-approved sharing",
         "Certificates"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/examprep",
@@ -248,7 +269,8 @@
        "features": [
         "Full and sectional mocks",
         "Past attempts"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/examprep/cbt",
@@ -261,7 +283,8 @@
         "Server-side timer",
         "Autosave and resume"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       },
       {
        "path": "/learn/examprep/report",
@@ -273,7 +296,8 @@
         "Score by section",
         "Gaps to roadmap"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       }
      ]
     },
@@ -347,7 +371,8 @@
        "features": [
         "Worlds and levels",
         "Hints"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/play/words",
@@ -358,7 +383,8 @@
        "features": [
         "Daily board",
         "Play a friend"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/play/qlang",
@@ -369,7 +395,8 @@
        "features": [
         "Language tracks",
         "Speaking practice"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/play/leagues",
@@ -380,7 +407,8 @@
        "features": [
         "League table",
         "Promotion and relegation"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/play/tournaments",
@@ -391,7 +419,8 @@
        "features": [
         "Upcoming",
         "My results"
-       ]
+       ],
+       "requires": "pro"
       },
       {
        "path": "/learn/olympiad",
@@ -415,7 +444,8 @@
         "Secure mode",
         "Timer"
        ],
-       "hidden": true
+       "hidden": true,
+       "requires": "pro"
       }
      ]
     },
@@ -612,7 +642,7 @@
        "label": "Find a tutor",
        "icon": "search",
        "step": "4.x",
-       "summary": "Find and book Ed-Connect tutors",
+       "summary": "Match your child with a top-appraised tutor for any exam, for 3 or 6 months",
        "features": [
         "Verified tutors",
         "Book and pay"
@@ -622,8 +652,8 @@
        "path": "/parent/billing",
        "label": "Family plan",
        "icon": "wallet",
-       "step": "1.5",
-       "summary": "Family / Family Plus plan management",
+       "step": "0.9",
+       "summary": "Plans for each child: Pro, Elite, Genius, Family bundles — 3, 6 or 12 months",
        "features": [
         "Change plan",
         "Invoices",
@@ -1003,7 +1033,7 @@
        "label": "Home",
        "icon": "home",
        "step": "4.x",
-       "summary": "Tutor home: bookings, earnings, reviews",
+       "summary": "Tutor home: marketplace eligibility, learners, earnings",
        "features": [
         "Upcoming sessions",
         "Earnings this month",
@@ -1031,10 +1061,21 @@
        "label": "My listing",
        "icon": "badge",
        "step": "4.x",
-       "summary": "Marketplace listing",
+       "summary": "Live tutoring listing: exams, subjects, monthly rate, capacity",
        "features": [
         "Subjects and rates",
         "Verification status"
+       ]
+      },
+      {
+       "path": "/tutor/subjects",
+       "label": "My StudyMate subjects",
+       "icon": "book",
+       "step": "4.x",
+       "summary": "Create StudyMate subjects and earn royalties (top-appraised tutors)",
+       "features": [
+        "Draft, submit for review",
+        "Royalties by usage"
        ]
       },
       {
@@ -1075,7 +1116,7 @@
        "label": "Payouts",
        "icon": "wallet",
        "step": "4.x",
-       "summary": "Payouts",
+       "summary": "Earnings from live tutoring and subject royalties",
        "features": [
         "Bank details",
         "Payout history"
@@ -1526,7 +1567,7 @@
        "label": "Review queue",
        "icon": "check",
        "step": "1.1",
-       "summary": "Content waiting for review (reviewers) or my items in review",
+       "summary": "Review queue: tutor StudyMate subjects and content waiting for approval",
        "features": [
         "Approve or request changes",
         "Safety checklist"
@@ -2058,7 +2099,7 @@
        "label": "Payouts",
        "icon": "wallet",
        "step": "4.x",
-       "summary": "Tutor and author payouts",
+       "summary": "Tutor payouts: live tutoring and royalties; run monthly royalties",
        "features": [
         "Batches",
         "Statements"

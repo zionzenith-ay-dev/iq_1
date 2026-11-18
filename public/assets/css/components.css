@@ -207,3 +207,19 @@ a.card:hover { border-color: var(--c-primary); }
 .certificate__name { font-size: var(--fs-3xl); margin: var(--sp-3) 0; }
 .certificate__course { font-size: var(--fs-xl); margin: var(--sp-2) 0 var(--sp-4); }
 .certificate__code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+/* --- Billing (step 0.9) ----------------------------------------------------------------------------------------- */
+.order { margin-top: var(--sp-5); }
+.order .num, .table .num { text-align: right; white-space: nowrap; }
+.order__total th { font-size: var(--fs-lg); border-top: 2px solid var(--c-text); }
+.chip--plan { white-space: nowrap; }
+.chip--pro { background: #dbeafe; color: #1e3a8a; } .chip--elite { background: #ede9fe; color: #4c1d95; } .chip--genius { background: #fef3c7; color: #78350f; }
+.chip--free { background: var(--c-surface-2); color: var(--c-muted); }
+.chip--platinum { background: #e0e7ff; color: #312e81; }
+.receipt { max-width: 760px; }
+.tutor-card { display: grid; gap: var(--sp-2); }
+.tutor-card__head { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; justify-content: space-between; }
+.criteria { list-style: none; padding: 0; display: grid; gap: var(--sp-2); }
+.criteria li { display: flex; gap: var(--sp-2); align-items: flex-start; }
+.criteria .is-met { color: var(--c-success); } .criteria .is-missing { color: var(--c-warning); }
+@media (max-width: 1023px) { .topbar .chip--plan { order: 4; } }

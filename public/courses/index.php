@@ -30,7 +30,7 @@ dashboard_page('/courses', function (array $user): void {
       <a class="tile course-tile" href="/courses/course?slug=<?= e($c['slug']) ?>">
         <span class="tile__icon"><?= icon(['educators' => 'award', 'parents' => 'heart', 'school_leaders' => 'building', 'childrens_homes' => 'home', 'special_needs' => 'users', 'management' => 'trend'][$c['audience']]) ?></span>
         <span><small class="muted"><?= e(t('cpd.audiences.' . $c['audience'])) ?></small><strong><?= e($c['title']) ?></strong><small class="muted"><?= e($c['summary']) ?></small>
-          <small><?= e(t('cpd.hours', ['n' => $c['hours']])) ?><?= $c['modules'] ? ' · ' . e(t('cpd.modules', ['n' => count($c['modules'])])) : '' ?></small>
+          <small><?= e(t('cpd.hours', ['n' => $c['hours']])) ?><?= $c['modules'] ? ' · ' . e(t('cpd.modules', ['n' => count($c['modules'])])) : '' ?><?php $pr = billing_price('course.' . $c['slug'], 3); ?><?= $pr && $c['status'] === 'published' ? ' · ' . e(t('billing.from', ['amount' => format_money((int) $pr['amount_minor'])])) : '' ?></small>
           <?php if ($c['status'] !== 'published'): ?><span class="chip"><?= e(t('cpd.coming_soon')) ?></span>
           <?php elseif ($e && $e['status'] === 'completed'): ?><span class="chip chip--win"><?= e(t('cpd.completed')) ?></span>
           <?php elseif ($e): ?><span class="chip"><?= e(t('cpd.progress', ['n' => (int) $e['progress_pct']])) ?></span><?php endif; ?></span>
