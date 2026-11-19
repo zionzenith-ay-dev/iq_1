@@ -101,10 +101,17 @@ jobs:
         run: php scripts/smoke-test.php http://localhost:8080
       - name: End-to-end journeys (sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate, TechKids)
         run: php scripts/auth-smoke.php http://localhost:8080
+      - name: Cache the Playwright browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
       - name: Accessibility (axe-core on public, learner, parent, tutor and staff pages; light, dark, phone)
+        timeout-minutes: 10
+        # No --with-deps: the ubuntu-24.04 image already has Chromium's libraries, and apt mirrors can time out.
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
-          npx playwright install --with-deps chromium
+          npx playwright install chromium
           npm run a11y -- http://localhost:8080
       - name: Logs on failure
         if: failure()
