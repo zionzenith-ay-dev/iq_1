@@ -1,0 +1,88 @@
+/**
+ * IQSkool — accessibility check (step 0.5): runs axe-core (WCAG 2.2 A/AA rules) on key public, learner, parent, tutor
+ * and staff pages, including the /admin/ui gallery with all four age-band themes, at desktop and phone widths and in
+ * dark mode.
+ * Exit code 1 if any violation is found. The site must be running with the demo seed loaded.
+ *
+ * Usage: node scripts/a11y-check.js [base-url]        (default http://localhost:8080)   ·   npm run a11y
+ * Spec: docs/accessibility.md · docs/brand-and-design-system.md §5
+ */
+'use strict';
+const { chromium } = require('playwright');
+const { execFileSync } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+
+const base = (process.argv[2] || 'http://localhost:8080').replace(/\/$/, '');
+const axeSource = fs.readFileSync(require.resolve('axe-core/axe.min.js'), 'utf8');
+const password = 'IQSkool-Demo-2026';
+const root = path.resolve(__dirname, '..');
+
+const groups = [
+  { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help'] },
+  { who: 'learner@demo.iqskool.test', pages: ['/learn', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
+      '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
+      '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
+      '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports'] },
+  { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security'] },
+  { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes'] },
+  { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews'] },
+  { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui'] },
+];
+
+/** Current TOTP code for a demo staff account (waits if the code is about to change). */
+function totp(email) {
+  for (;;) {
+    const out = execFileSync('php', [path.join(root, 'scripts/dev/totp.php'), email], { encoding: 'utf8' });
+    const m = out.match(/Current code: (\d{6}) \(valid for (\d+)s\)/);
+    if (!m) { throw new Error('No TOTP code: ' + out); }
+    if (Number(m[2]) >= 5) { return m[1]; }
+    execFileSync('sleep', [String(Number(m[2]) + 1)]);
+  }
+}
+
+async function signIn(page, group) {
+  await page.goto(base + '/login');
+  await page.fill('#f-email', group.who);
+  await page.fill('#f-password', password);
+  await Promise.all([page.waitForLoadState('networkidle'), page.click('button[type=submit].btn--primary')]);
+  if (group.staff && page.url().includes('/2fa')) {
+    await page.fill('input[name=code]', totp(group.who));
+    await Promise.all([page.waitForLoadState('networkidle'), page.click('form button[type=submit]')]);
+  }
+}
+
+(async () => {
+  const browser = await chromium.launch();
+  let total = 0;
+  let pages = 0;
+  for (const [viewport, colorScheme] of [[{ width: 1366, height: 900 }, 'light'], [{ width: 390, height: 844 }, 'light'], [{ width: 1366, height: 900 }, 'dark']]) {
+    for (const group of groups) {
+      const context = await browser.newContext({ viewport, colorScheme, deviceScaleFactor: 1, bypassCSP: true });   // lets the test inject axe; the site's CSP stays strict
+      const page = await context.newPage();
+      if (group.who) { await signIn(page, group); }
+      for (const p of group.pages) {
+        const res = await page.goto(base + p, { waitUntil: 'networkidle' });
+        if (!res || res.status() >= 400) { console.log(`FAIL ${p}: HTTP ${res ? res.status() : 'no response'}`); total++; continue; }
+        if (new URL(page.url()).pathname !== new URL(base + p).pathname) { console.log(`FAIL ${p}: redirected to ${page.url()}`); total++; continue; }
+        await page.addScriptTag({ content: axeSource });
+        const result = await page.evaluate(async () => window.axe.run(document, {
+          runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] },
+          resultTypes: ['violations'],
+        }));
+        pages++;
+        const label = `${viewport.width}px ${colorScheme} ${group.who ? group.who.split('@')[0] : 'visitor'} ${p}`;
+        if (result.violations.length === 0) { console.log(`ok   ${label}`); continue; }
+        total += result.violations.length;
+        console.log(`FAIL ${label}`);
+        for (const v of result.violations) {
+          console.log(`     [${v.impact}] ${v.id}: ${v.help} (${v.nodes.length}) — e.g. ${v.nodes[0].target.join(' ')}`);
+        }
+      }
+      await context.close();
+    }
+  }
+  await browser.close();
+  console.log(total === 0 ? `\nAccessibility check passed (${pages} page views, axe ${require('axe-core/package.json').version}).` : `\n${total} accessibility problem(s).`);
+  process.exit(total === 0 ? 0 : 1);
+})().catch((e) => { console.error(e); process.exit(1); });

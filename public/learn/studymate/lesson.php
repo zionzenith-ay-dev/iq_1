@@ -17,7 +17,8 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
     $s = $r['subject'];
     $tp = $r['topic'];
     $l = $tp['lesson']; ?>
-  <article class="panel lesson-body">
+  <article class="panel lesson-body" id="lesson">
+    <?php view('partials/band-theme', ['target' => '#lesson']); ?>
     <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a> · <?= e(t('learner.topics')) ?> <?= e($r['index'] + 1) ?>/<?= e(count($s['topics'])) ?> · <?= e(t('learner.minutes', ['n' => $tp['minutes']])) ?></p>
     <h2 class="panel__title"><?= e($tp['title']) ?></h2>
     <p class="lead"><?= e($l['intro']) ?></p>

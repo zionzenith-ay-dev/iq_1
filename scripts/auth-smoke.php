@@ -572,6 +572,77 @@ if (db_available()) {
     check('demo learner sees upcoming live sessions', str_contains(get('/learn')['body'], 'BECE mock paper review'));
 }
 
+// 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
+if (db_available()) {
+    echo "Phone codes and class sign-in\n";
+    $smsCode = function (string $phone): ?string {
+        $files = glob(IQS_ROOT . '/storage/sms/*.txt') ?: [];
+        rsort($files);
+        foreach ($files as $f) {
+            $t = (string) file_get_contents($f);
+            if (str_starts_with($t, "To: $phone\n") && preg_match('/code is (\d{6})/', $t, $m)) {
+                return $m[1];
+            }
+        }
+        return null;
+    };
+    $phone = '+23490' . str_pad((string) random_int(0, 99999999), 8, '0', STR_PAD_LEFT);
+    $local = '0' . substr($phone, 4);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/verify-phone', '/handlers/verify-phone', ['action' => 'start', 'phone' => 'not a number']);
+    check('invalid phone numbers are refused', str_contains(get('/verify-phone')['body'], 'Enter a valid phone number'));
+    submit('/verify-phone', '/handlers/verify-phone', ['action' => 'start', 'phone' => $local]);
+    $code = $smsCode($phone);
+    check('a 6-digit code is texted (local 080… numbers become +234)', $code !== null);
+    submit('/verify-phone', '/handlers/verify-phone', ['action' => 'confirm', 'code' => $code === '000000' ? '111111' : '000000']);
+    check('a wrong code does not verify the number', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.test')['id']) !== $phone);
+    submit('/verify-phone', '/handlers/verify-phone', ['action' => 'confirm', 'code' => (string) $code]);
+    check('the right code verifies the number (stored encrypted)', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.test')['id']) === $phone
+        && db_one('SELECT phone_enc FROM acc_users WHERE email = ?', ['parent@demo.iqskool.test'])['phone_enc'] !== $phone);
+    fresh_session();
+    get('/login?with=phone');
+    submit('/login?with=phone', '/handlers/login-phone', ['action' => 'start', 'phone' => '+2349099999999']);
+    check('unknown numbers get the same answer and no code', str_contains(get('/login?with=phone')['body'], 'If +23490') && $smsCode('+2349099999999') === null);
+    fresh_session();
+    submit('/login?with=phone', '/handlers/login-phone', ['action' => 'start', 'phone' => $phone]);
+    $code = $smsCode($phone);
+    $r = submit('/login?with=phone', '/handlers/login-phone', ['action' => 'verify', 'code' => (string) $code]);
+    check('parent signs in with a code sent to the verified phone', str_contains((string) $r['location'], '/parent'), (string) $r['location']);
+    db_exec('UPDATE acc_users SET phone_enc = NULL, phone_hash = NULL, phone_verified_at = NULL WHERE email = ?', ['parent@demo.iqskool.test']);   // local test data only
+
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $r = submit('/teach/classes', '/handlers/class-create', ['org_id' => '9018cd13-4567-5ccd-aefe-ab505e34eea2', 'name' => "Smoke class $run", 'class_level' => 'elementary']);
+    preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $cm);
+    $classId = $cm[1] ?? '';
+    $code = db_one('SELECT code FROM org_join_codes WHERE class_id = ?', [$classId])['code'] ?? '';
+    check('teacher creates a class with a join code', $classId !== '' && preg_match('/^[A-Z2-9]{3}-[A-Z2-9]{3}$/', $code) === 1);
+    $pics = ['pic1' => 'moon', 'pic2' => 'star', 'pic3' => 'car', 'pic4' => 'fish'];
+    $ifeName = 'Ife' . strtr($run, '0123456789', 'abcdefghij');   // names are letters only
+    submit("/teach/class?id=$classId", '/handlers/class-learner-add', ['class_id' => $classId, 'name' => $ifeName, 'birth_year' => (int) gmdate('Y') - 9, 'birth_month' => 1] + $pics);
+    $ife = db_one("SELECT p.id FROM cls_class_members m JOIN prf_learner_profiles p ON p.id = m.member_id WHERE m.class_id = ? AND p.display_name = ?", [$classId, $ifeName]);
+    check('teacher adds a learner with a picture password and school-agent consent', $ife !== null
+        && db_one("SELECT method FROM cns_consents WHERE learner_id = ?", [$ife['id']])['method'] === 'school_agent');
+    fresh_session();
+    submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => 'ZZZ-ZZZ']);
+    check('an unknown class code is refused', str_contains(get('/class-login')['body'], 'find that class code'));
+    submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => strtolower(str_replace('-', ' ', $code))]);
+    check('the class code works typed in lower case without the dash', str_contains(get('/class-login')['body'], $ifeName));
+    submit("/class-login?learner={$ife['id']}", '/handlers/class-login', ['step' => 'pictures', 'learner' => $ife['id'], 'pic1' => 'lion', 'pic2' => 'star', 'pic3' => 'car', 'pic4' => 'fish']);
+    check('wrong pictures are refused', str_contains(get("/class-login?learner={$ife['id']}")['body'], 'aren’t right'));
+    $r = submit("/class-login?learner={$ife['id']}", '/handlers/class-login', ['step' => 'pictures', 'learner' => $ife['id']] + $pics);
+    check('learner signs in with the class code, name and pictures', $r['location'] === '/learn' || str_ends_with((string) $r['location'], '/learn'));
+    check('learner pages use the age-band theme (Junior Builders)', str_contains(get('/learn')['body'], 'band-junior'));
+    check('a school learner can study the free taster (consent recorded)', str_contains(get(sm_url('lesson', 'elementary', 'mathematics', 'numbers-and-place-value'))['body'], 'Worked example'));
+    fresh_session();
+    submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => 'DEM-P4B']);
+    $bisi = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Bisi' AND org_id = '9018cd13-4567-5ccd-aefe-ab505e34eea2'")['id'] ?? '';
+    $r = submit("/class-login?learner=$bisi", '/handlers/class-login', ['step' => 'pictures', 'learner' => $bisi, 'pic1' => 'star', 'pic2' => 'ball', 'pic3' => 'moon', 'pic4' => 'lion']);
+    check('demo learner Bisi signs in with class code DEM-P4B', str_ends_with((string) $r['location'], '/learn'));
+    db_exec("UPDATE cls_classes SET status = 'archived' WHERE id = ?", [$classId]);   // local test data only
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

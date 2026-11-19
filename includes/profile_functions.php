@@ -248,6 +248,17 @@ function child_attempt_login(array $device, string $learnerId, array $input): ar
     if ($profile === null) {
         return ['ok' => false, 'error' => 'device'];
     }
+    return child_check_secret($profile, $input);
+}
+
+/**
+ * Check a learner's PIN or picture password with lockout (shared by family-device and class-code sign-in).
+ * $profile: prf_learner_profiles row joined with acc_learner_logins (method, secret_hash, failed_attempts, locked_until).
+ * @return array{ok:bool, error?:string, profile?:array}
+ */
+function child_check_secret(array $profile, array $input): array
+{
+    $learnerId = (string) $profile['id'];
     if ($profile['locked_until'] !== null && strtotime($profile['locked_until'] . ' UTC') > time()) {
         return ['ok' => false, 'error' => 'locked'];
     }

@@ -36,6 +36,7 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
     unset($_SESSION['sm_result'][$key]);
     $nextTopic = $s['topics'][$r['index'] + 1] ?? null; ?>
   <section class="panel" id="practice">
+    <?php view('partials/band-theme', ['target' => '#practice form']); ?>
     <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a> · <a href="<?= e(sm_url('lesson', $level, $subject, $topic)) ?>"><?= e(t('learner.open_lesson')) ?></a></p>
     <h2 class="panel__title"><?= e(t('learner.practice_title', ['topic' => $tp['title']])) ?></h2>
     <?php if ($result): ?>

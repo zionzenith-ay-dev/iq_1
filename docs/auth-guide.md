@@ -7,7 +7,7 @@
 
 | Who | Sign-up | Sign-in | Pages |
 |---|---|---|---|
-| Parent / guardian | Email + password then email link, or Google / Facebook / LinkedIn; phone OTP later | Password or social; optional 2FA | `/register`, `/verify-email`, `/login`, `/auth/oauth` |
+| Parent / guardian | Email + password then email link, or Google / Facebook / LinkedIn | Password, social, or a **code texted to a verified phone** (`/login?with=phone`); optional 2FA | `/register`, `/verify-email`, `/login`, `/auth/oauth` |
 | Teacher, private tutor | Same as parent (role chosen on `/register`); school invite optional | Same | Same |
 | School or club admin | Register (organisation name) + verification by staff before seats are sold | Password or social (2FA required before go-live, step 0.10) | `/register`, `/2fa` |
 | Learner 5–12 | Created by guardian (`/children/add`) or school roster | Profile picker + PIN or picture password on a **trusted device**; or class code + picture password | `/child-login`, `/class-login` |
@@ -83,6 +83,20 @@ Sign-ins, failed sign-ins, password/2FA changes, device trust, consent changes a
 - **Google and LinkedIn:** the ID token is verified (RS256 signature against the provider's JWKS, cached 1 h; issuer; audience; expiry; nonce) before any account is touched. **Facebook:** Graph calls carry `appsecret_proof`.
 - **Linking:** signed-in adults link or unlink providers on `/account/security`; a provider identity can belong to one account only; you can't unlink the last way to sign in; staff can't link.
 - **Go-live check:** `php scripts/oauth-check.php --online` prints the redirect URI and compares config with each provider's discovery document.
+
+### Phone codes (step 0.7, built 19 Nov 2026)
+
+- **Verify a number** on `/verify-phone` (linked from `/account/security`): adults enter a number (Nigerian `080…` or `+234…`; other countries with `+` and the country code), receive a 6-digit code by SMS and confirm it. The number is stored encrypted (`phone_enc`, libsodium) with a keyed lookup hash (`phone_hash`, unique per account); screens show it masked (`+23480… 4567`). Children can't add numbers (SG-06).
+- **Sign in with a code** on `/login?with=phone`: the code is sent only if an active account has that verified number, and the answer is the same either way (no account discovery). Staff still complete 2FA afterwards.
+- **Codes** (`acc_otp_challenges`): 6 digits, hashed, valid 10 minutes, void after 5 wrong tries; one code per number per minute and 5 per hour; asking again voids the previous code. Settings: `config/messaging.php`.
+- **SMS driver:** `SMS_DRIVER=log` writes each message to `storage/sms/` (read the newest with `composer sms:last`); `termii` sends through Termii (`TERMII_API_KEY`, `TERMII_SENDER_ID`; channel `dnd` for transactional delivery to do-not-disturb numbers). Production defaults to `termii`.
+
+### Class-code sign-in (step 0.7, built 19 Nov 2026)
+
+- **Teachers** create a class on `/teach/classes` (in a school or club where they are a teacher or school admin) and get a join code like `QX7-4KD` (no look-alike characters; valid 180 days; **Make a new code** retires the old one at once).
+- **Adding a learner** on `/teach/class`: first name, birth month and year, and a 4-picture password. The school records consent as the guardian's agent (`school_agent`, SG-02); the learner is school-provisioned until a parent links them.
+- **Learners** sign in on any school device at `/class-login`: type the code (case and dash don't matter) → tap their name → tap their 4 pictures. Wrong pictures count towards the same lockout as family sign-in (5 tries, 15 minutes); codes and attempts are rate-limited per device.
+- Demo: class codes `DEM-P4B` (Bisi: star, ball, moon, lion) and `DEM-J2G` (Zainab: sunflower, orange, turtle, star) — see local-setup.md §5.
 
 ### Decisions taken while building
 

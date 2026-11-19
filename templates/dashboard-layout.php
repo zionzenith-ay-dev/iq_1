@@ -19,10 +19,11 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <link rel="stylesheet" href="<?= e(asset('css/base.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/components.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/dashboard.css')) ?>">
+  <link rel="stylesheet" href="<?= e(asset('css/bands.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
 </head>
-<body class="dash dash--<?= e($role) ?>">
+<body class="dash dash--<?= e($role) ?> <?= e(band_class($role)) ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
 <div class="dash__shell">
   <?php view('dashboard-sidebar', ['user' => $user, 'role' => $role, 'nav' => $nav, 'current' => $current, 'home' => $home]); ?>

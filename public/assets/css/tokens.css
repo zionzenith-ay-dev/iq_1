@@ -19,6 +19,7 @@
     --c-primary: #f06bbf; --c-primary-strong: #f48fcd; --c-primary-ink: #1a0b14;
     --c-bg: #0f1115; --c-surface: #171a21; --c-surface-2: #1e222b; --c-border: #2b303b;
     --c-text: #f3f4f6; --c-muted: #a3aab8; --c-focus: #93c5fd; --c-info: #93c5fd;
+    --c-danger: #fca5a5; --c-success: #86efac; --c-warning: #fcd34d;
     --c-studymate: #60a5fa; --c-techkids: #a78bfa; --c-examprep: #22d3ee; --c-mindgames: #4ade80;
     --c-olympiad: #facc15; --c-ednet: #2dd4bf; --c-resources: #fb923c;
   }

@@ -26,7 +26,7 @@
 
 ## 3. How we test
 
-Automated axe checks in feature tests and CI on every page; Lighthouse accessibility ≥ 95; manual keyboard pass and screen-reader pass (TalkBack on Android, NVDA on Windows, VoiceOver on iOS) on key journeys each release; yearly external audit.
+Automated **axe-core** checks (`npm run a11y`, `scripts/a11y-check.js`, in CI): WCAG 2.2 A/AA rules on public, learner, parent, teacher, tutor and staff pages — including the `/admin/ui` gallery with all four age-band themes — at desktop and phone widths and in dark mode (105 page views, no violations on 19 Nov 2026); Lighthouse accessibility ≥ 95; manual keyboard pass and screen-reader pass (TalkBack on Android, NVDA on Windows, VoiceOver on iOS) on key journeys each release; yearly external audit.
 
 ## 4. Known gaps
 

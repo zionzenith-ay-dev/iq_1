@@ -1,6 +1,12 @@
 {
   "name": "iqskool-dev-tools",
   "private": true,
-  "description": "PLACEHOLDER \u2014 dev tools only (Playwright, Lighthouse CI)",
-  "devDependencies": {}
+  "description": "IQSkool dev tools only (never shipped to production): accessibility checks with axe-core in Playwright (scripts/a11y-check.js).",
+  "scripts": {
+    "a11y": "node scripts/a11y-check.js"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2",
+    "playwright": "1.63.0"
+  }
 }

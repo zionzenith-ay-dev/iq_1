@@ -189,3 +189,13 @@ function svg_progress(float $pct, string $label): string
     return '<svg class="progress" viewBox="0 0 100 6" preserveAspectRatio="none" role="img" aria-label="' . e($label) . '">'
          . '<rect class="chart__track" width="100" height="6" rx="3"/><rect class="chart__bar" width="' . round($pct, 1) . '" height="6" rx="3"/></svg>';
 }
+
+/** Age-band theme class for a page body: learners get band-<band> from their profile (docs/brand-and-design-system.md §5). */
+function band_class(string $role): string
+{
+    if ($role !== 'learner') {
+        return '';
+    }
+    $band = (string) (current_learner_profile()['band'] ?? '');
+    return in_array($band, ['little', 'junior', 'teen', 'senior'], true) ? 'band-' . $band : '';
+}

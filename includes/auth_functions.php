@@ -591,8 +591,14 @@ function auth_encrypt(string $plain): string
 
 function auth_decrypt(string $cipher): ?string
 {
-    $nonce = substr($cipher, 0, SODIUM_CRYPTO_SECRETBOX_NONCEBYTES);
-    $plain = sodium_crypto_secretbox_open(substr($cipher, SODIUM_CRYPTO_SECRETBOX_NONCEBYTES), $nonce, auth_secret_key());
+    if (strlen($cipher) < SODIUM_CRYPTO_SECRETBOX_NONCEBYTES + SODIUM_CRYPTO_SECRETBOX_MACBYTES) {
+        return null;   // truncated or not our cipher text
+    }
+    try {
+        $plain = sodium_crypto_secretbox_open(substr($cipher, SODIUM_CRYPTO_SECRETBOX_NONCEBYTES), substr($cipher, 0, SODIUM_CRYPTO_SECRETBOX_NONCEBYTES), auth_secret_key());
+    } catch (SodiumException) {
+        return null;
+    }
     return $plain === false ? null : $plain;
 }
 
@@ -672,4 +678,145 @@ function auth_reset_password(string $raw, string $password, string $confirm): ar
         mail_send_template((string) $user['email'], 'password-changed', ['name' => $user['display_name'], 'reset_url' => url('/forgot-password')]);
     }
     return ['ok' => true];
+}
+
+/* --- Phone numbers and one-time codes (step 0.7) ---------------------------------------------------------------- */
+
+/** Normalise a phone number to E.164 (+2348012345678). Nigerian local numbers (080…) get +234. Null if invalid. */
+function phone_normalise(string $input): ?string
+{
+    $digits = preg_replace('/\D/', '', $input) ?? '';
+    $plus = str_starts_with(trim($input), '+');
+    $cc = (string) config('messaging.otp.default_country', '234');
+    if (!$plus && str_starts_with($digits, '0') && strlen($digits) === 11) {
+        $digits = $cc . substr($digits, 1);
+    } elseif (!$plus && strlen($digits) === 10 && $digits[0] !== '0') {
+        $digits = $cc . $digits;
+    }
+    if (strlen($digits) < 10 || strlen($digits) > 15 || $digits[0] === '0') {
+        return null;
+    }
+    if (str_starts_with($digits, '234') && strlen($digits) !== 13) {
+        return null;   // Nigerian numbers have 10 digits after +234
+    }
+    return '+' . $digits;
+}
+
+/** Keyed hash of a phone number for lookups and uniqueness (the number itself is stored encrypted). */
+function phone_hash(string $e164): string
+{
+    return hash_hmac('sha256', 'phone:' . $e164, auth_secret_key(), true);
+}
+
+/** Masked number for screens: +234 80• ••• 4567. */
+function phone_mask(string $e164): string
+{
+    return substr($e164, 0, 6) . str_repeat('•', max(0, strlen($e164) - 10)) . ' ' . substr($e164, -4);
+}
+
+/**
+ * Send a one-time code to a number. Old codes for the same number and purpose stop working.
+ * @return array{ok:bool, error?:string}
+ */
+function otp_issue(string $purpose, string $e164, string $channel = 'sms'): array
+{
+    $c = (array) config('messaging.otp');
+    $dest = phone_hash($e164);
+    $recent = db_one('SELECT created_at FROM acc_otp_challenges WHERE destination_hash = ? AND purpose = ? ORDER BY created_at DESC LIMIT 1', [$dest, $purpose]);
+    if ($recent !== null && strtotime($recent['created_at'] . ' UTC') > time() - (int) $c['resend_seconds']) {
+        return ['ok' => false, 'error' => 'wait'];
+    }
+    $lastHour = (int) (db_one('SELECT COUNT(*) AS n FROM acc_otp_challenges WHERE destination_hash = ? AND created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 HOUR)', [$dest])['n'] ?? 0);
+    if ($lastHour >= (int) $c['per_number_per_hour']) {
+        return ['ok' => false, 'error' => 'too_many'];
+    }
+    $code = str_pad((string) random_int(0, 10 ** (int) $c['length'] - 1), (int) $c['length'], '0', STR_PAD_LEFT);
+    db_exec('UPDATE acc_otp_challenges SET consumed_at = CURRENT_TIMESTAMP(3) WHERE destination_hash = ? AND purpose = ? AND consumed_at IS NULL', [$dest, $purpose]);
+    db_exec('INSERT INTO acc_otp_challenges (id, purpose, destination_hash, channel, code_hash, expires_at) VALUES (?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? SECOND))',
+        [uuid7(), $purpose, $dest, $channel, password_hash($code, PASSWORD_DEFAULT), (int) $c['ttl_seconds']]);
+    $sent = sms_send($e164, t('auth.phone.sms', ['code' => $code, 'minutes' => intdiv((int) $c['ttl_seconds'], 60)]));
+    return $sent ? ['ok' => true] : ['ok' => false, 'error' => 'send_failed'];
+}
+
+/** Check a code. Each wrong try counts; after max_attempts the code is void. */
+function otp_check(string $purpose, string $e164, string $code): bool
+{
+    $code = preg_replace('/\D/', '', $code) ?? '';
+    $row = db_one('SELECT * FROM acc_otp_challenges WHERE destination_hash = ? AND purpose = ? AND consumed_at IS NULL AND expires_at > UTC_TIMESTAMP(3)
+                   ORDER BY created_at DESC LIMIT 1', [phone_hash($e164), $purpose]);
+    if ($row === null || (int) $row['attempts'] >= (int) config('messaging.otp.max_attempts') || $code === '') {
+        return false;
+    }
+    if (!password_verify($code, (string) $row['code_hash'])) {
+        db_exec('UPDATE acc_otp_challenges SET attempts = attempts + 1 WHERE id = ?', [$row['id']]);
+        return false;
+    }
+    db_exec('UPDATE acc_otp_challenges SET consumed_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$row['id']]);
+    return true;
+}
+
+/** Start verifying a phone number for a signed-in adult. @return array{ok:bool, error?:string, phone?:string} */
+function auth_phone_start(array $user, string $input): array
+{
+    if (!empty($user['is_child'])) {
+        return ['ok' => false, 'error' => 'not_allowed'];
+    }
+    $e164 = phone_normalise($input);
+    if ($e164 === null) {
+        return ['ok' => false, 'error' => 'invalid'];
+    }
+    $owner = db_one('SELECT id FROM acc_users WHERE phone_hash = ?', [phone_hash($e164)]);
+    if ($owner !== null && $owner['id'] !== $user['id']) {
+        return ['ok' => false, 'error' => 'taken'];
+    }
+    $r = otp_issue('verify_phone', $e164);
+    return $r['ok'] ? ['ok' => true, 'phone' => $e164] : $r;
+}
+
+/** Confirm the code and save the verified number (encrypted, with a lookup hash). */
+function auth_phone_confirm(array $user, string $e164, string $code): bool
+{
+    if (!otp_check('verify_phone', $e164, $code)) {
+        return false;
+    }
+    db_exec('UPDATE acc_users SET phone_enc = ?, phone_hash = ?, phone_verified_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [auth_encrypt($e164), phone_hash($e164), $user['id']]);
+    audit('auth.phone_verified', 'user', $user['id'], 'user', $user['id']);
+    return true;
+}
+
+/** The signed-in user's verified number, if any. */
+function auth_phone_of(string $userId): ?string
+{
+    $u = db_one('SELECT phone_enc, phone_verified_at FROM acc_users WHERE id = ?', [$userId]);
+    return $u && $u['phone_enc'] !== null && $u['phone_verified_at'] !== null ? auth_decrypt((string) $u['phone_enc']) : null;
+}
+
+/** Phone sign-in step 1: send a code if an active account has this verified number. The answer never reveals which. */
+function auth_phone_login_start(string $input): array
+{
+    $e164 = phone_normalise($input);
+    if ($e164 === null) {
+        return ['ok' => false, 'error' => 'invalid'];
+    }
+    $u = db_one("SELECT id FROM acc_users WHERE phone_hash = ? AND phone_verified_at IS NOT NULL AND status = 'active'", [phone_hash($e164)]);
+    if ($u !== null) {
+        $r = otp_issue('login', $e164);
+        if (!$r['ok'] && $r['error'] !== 'send_failed') {
+            return $r + ['phone' => $e164];
+        }
+    }
+    return ['ok' => true, 'phone' => $e164];
+}
+
+/** Phone sign-in step 2: the account for a correct code, or null. */
+function auth_phone_login(string $e164, string $code): ?array
+{
+    if (!otp_check('login', $e164, $code)) {
+        return null;
+    }
+    $u = db_one("SELECT * FROM acc_users WHERE phone_hash = ? AND phone_verified_at IS NOT NULL AND status = 'active'", [phone_hash($e164)]);
+    if ($u !== null) {
+        audit('auth.login_phone_code', 'user', $u['id'], 'user', $u['id']);
+    }
+    return $u;
 }

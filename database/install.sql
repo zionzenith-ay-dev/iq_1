@@ -812,6 +812,33 @@ PARTITION BY RANGE COLUMNS (event_time) (
   PARTITION pmax VALUES LESS THAN (MAXVALUE)
 );
 
+-- 097_create_cls_classes
+CREATE TABLE IF NOT EXISTS cls_classes (
+  id UUID PRIMARY KEY,
+  org_id UUID NOT NULL,
+  name VARCHAR(80) NOT NULL,
+  class_level VARCHAR(20) NULL,
+  academic_year VARCHAR(9) NULL,
+  created_by UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_cls_org (org_id, status),
+  CONSTRAINT fk_cls_org FOREIGN KEY (org_id) REFERENCES org_organizations(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 098_create_cls_class_members
+CREATE TABLE IF NOT EXISTS cls_class_members (
+  class_id UUID NOT NULL,
+  member_type VARCHAR(8) NOT NULL CHECK (member_type IN ('teacher','learner')),
+  member_id UUID NOT NULL,
+  guardian_approved BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (class_id, member_type, member_id),
+  KEY ix_cm_member (member_id),
+  CONSTRAINT fk_cm_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 101_create_ep_exams
 CREATE TABLE IF NOT EXISTS ep_exams (
   code VARCHAR(30) PRIMARY KEY,

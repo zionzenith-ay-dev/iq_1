@@ -41,6 +41,9 @@ Spacing 4-px grid (4, 8, 12, 16, 24, 32, 48). Radius 8 (inputs), 16 (cards), 999
 
 ## 5. Age-band themes (`bands.css`, `body.band-<name>`)
 
+Built 19 Nov 2026: learner pages get `band-little`, `band-junior`, `band-teen` or `band-senior` from the learner's age band; the same classes on any wrapper preview a band (the `/admin/ui` gallery shows all four). Little Explorers and Junior Builders also get a **Read aloud** button on lessons and practice (the browser's own speech engine; nothing leaves the device). A mascot waits for the new identity (D-12).
+
+
 | Band | Visual rules |
 |---|---|
 | Little Explorers (5–7) | Larger type and tap targets (≥ 48 px), icons with every label, mascot, read-aloud button on every text, no small print |

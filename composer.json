@@ -51,7 +51,8 @@
         "mail:last": "@php scripts/dev/mail-last.php",
         "user:create": "@php scripts/create-user.php",
         "env": "@php scripts/dev/setup-env.php",
-        "arch": "@php scripts/check-architecture.php"
+        "arch": "@php scripts/check-architecture.php",
+        "sms:last": "@php scripts/dev/sms-last.php"
     },
     "scripts-descriptions": {
         "setup": "First run: create .env with a random APP_KEY, migrate, load reference + demo data",
@@ -69,6 +70,7 @@
         "mail:last": "LOCAL ONLY: show the newest email from storage/mail (MAIL_DRIVER=log)",
         "user:create": "Create an invited account, e.g. composer user:create -- --email=a@b.com --name=\"Ada\" --role=staff --staff=admin",
         "env": "Create .env from .env.example with a random APP_KEY (no database needed)",
-        "arch": "Module rules: SQL only in includes/, table prefixes, ? placeholders, WHERE on UPDATE/DELETE (add -- --base=origin/main to check migrations)"
+        "arch": "Module rules: SQL only in includes/, table prefixes, ? placeholders, WHERE on UPDATE/DELETE (add -- --base=origin/main to check migrations)",
+        "sms:last": "LOCAL ONLY: show the newest SMS from storage/sms (SMS_DRIVER=log), e.g. a phone sign-in code"
     }
 }

@@ -6,6 +6,7 @@
 /storage/cache/*
 /storage/uploads/*
 /storage/mail/*
+/storage/sms/*
 !/storage/**/.gitkeep
 
 # Python bytecode

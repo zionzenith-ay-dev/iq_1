@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Age-band themes (step 0.5):** learner pages adapt to Little Explorers, Junior Builders, Teen Innovators and Senior Achievers (larger type and tap targets, read-aloud for ages 5–11); `/admin/ui` design-system gallery; automated axe-core accessibility check in CI (light, dark and phone, no violations).
+- **Phone codes (step 0.7):** adults verify a phone number by SMS code and can sign in with a texted code; numbers stored encrypted; Termii in production, a log driver locally.
+- **Class-code sign-in (step 0.7):** teachers create classes with join codes and add learners with picture passwords (school-agent consent); learners sign in at `/class-login` on any school device.
+
+### Fixed
+- `auth_decrypt()` returned an error instead of "no value" for damaged cipher text; dark-mode contrast of the pre-launch bar and form errors.
 - **CI on every pull request and push** (`.github/workflows/ci.yml`): syntax, architecture check, scaffold check, dependency audit, fresh MariaDB migrate and seed, data-dictionary check, PHPUnit, smoke and end-to-end journeys.
 - **Authorisation in one place:** `can()` checks role → relationship → entitlement → consent for StudyMate, TechKids, reports, billing and tutoring; minors need active guardian consent to study.
 - **Architecture check** (`composer arch`) and unit tests for every core include; generated data dictionary (`docs/data-dictionary.md`).

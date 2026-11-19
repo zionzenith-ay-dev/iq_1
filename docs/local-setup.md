@@ -322,6 +322,12 @@ Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in
 
 **Children without email (step 0.7b):** Ada (6) and Kemi (8). Sign in as `parent@demo…` (Ada) or `teacher@demo…` (Kemi), open **Devices** and choose **Trust this device**, sign out, then open `/child-login`: Ada taps **lion, moon, star, football**; Kemi's PIN is **4826**.
 
+**Class sign-in (step 0.7):** open `/class-login` on any device and type `DEM-P4B` (Primary 4 Blue) → tap **Bisi** → star, ball, moon, lion; or `DEM-J2G` → **Zainab** → sunflower, orange, turtle, star. `teacher@demo…` manages both classes under **Classes** (add learners, make a new code).
+
+**Phone codes:** signed in as an adult, open **Security → Verify your phone number**; the SMS is written to `storage/sms/` — read it with `composer sms:last`. Then `/login?with=phone` signs in with a texted code.
+
+**Age-band themes:** Bisi (Junior Builders) and Ada (Little Explorers) see larger, friendlier pages with **Read aloud**; staff see every band at `/admin/ui` (`admin@demo…`).
+
 **Payments (mock):** without `PAYSTACK_SECRET`, checkout sends you to a local **Paystack test checkout** (`/dev/paystack`) where you choose success or failure — no money moves. With Paystack test keys (`sk_test_…`) you get Paystack's real hosted test checkout (test cards in Paystack's docs). Tolu has Elite for 12 months; Ada and Kemi are on Free, so their Pro pages show an upgrade panel.
 
 **Tutor marketplace:** `tutor@demo…` is a Platinum tutor (appraised by `school@demo…` in the Demo Tutor Network, with the required courses) with a live WAEC/JAMB/BECE/NECO listing and one published subject. As `parent@demo…` open **Find a tutor**, pick WAEC, book 3 or 6 months and pay. `author@demo…` reviews tutor subjects under **Review queue**.

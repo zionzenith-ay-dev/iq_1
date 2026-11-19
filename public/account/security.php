@@ -47,4 +47,10 @@ dashboard_page('/account/security', function (array $user): void {
     <h2 class="panel__title"><?= e(t('auth.security.twofa')) ?></h2>
     <p><?= icon($factor ? 'shield' : 'alert') ?> <?= e(t($factor ? 'auth.security.twofa_on' : 'auth.security.twofa_off')) ?></p>
   </section>
+  <?php $phone = auth_phone_of($user['id']); ?>
+  <section class="panel">
+    <h2 class="panel__title"><?= e(t('auth.phone.number')) ?></h2>
+    <p><?= icon($phone ? 'check' : 'device') ?> <?= e($phone ? t('auth.phone.current', ['phone' => phone_mask($phone)]) : t('auth.phone.verify_lead')) ?></p>
+    <a class="btn btn--secondary" href="/verify-phone"><?= e($phone ? t('auth.phone.change') : t('auth.phone.verify_title')) ?></a>
+  </section>
 <?php });

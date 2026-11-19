@@ -26,6 +26,22 @@
     g.addEventListener('toggle', function () { store.set(key, g.open ? 'open' : 'closed'); });
   });
 
+  // Read aloud (Little Explorers and Junior Builders): the browser's own speech engine, nothing leaves the device.
+  if ('speechSynthesis' in window) {
+    document.querySelectorAll('[data-read-aloud]').forEach(function (btn) {
+      var target = document.querySelector(btn.getAttribute('data-read-aloud'));
+      if (!target) { return; }
+      btn.hidden = false;
+      btn.addEventListener('click', function () {
+        if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); return; }
+        var u = new SpeechSynthesisUtterance(target.innerText);
+        u.lang = document.documentElement.lang || 'en';
+        u.rate = 0.9;
+        window.speechSynthesis.speak(u);
+      });
+    });
+  }
+
   document.querySelectorAll('form[data-autosubmit] select').forEach(function (s) {
     s.addEventListener('change', function () { s.form.submit(); });
     var btn = s.form.querySelector('button[type="submit"]');

@@ -29,7 +29,8 @@ dashboard_page('/learn/techkids/course', function (array $user): void {
         $result = $_SESSION['tk_result'][$slug][$m] ?? null;
         unset($_SESSION['tk_result'][$slug][$m]);
         $hasNext = isset($content['modules'][$m + 1]); ?>
-  <article class="panel lesson-body">
+  <article class="panel lesson-body" id="lesson">
+    <?php view('partials/band-theme', ['target' => '#lesson']); ?>
     <p class="eyebrow"><a href="/learn/techkids/course?slug=<?= e($slug) ?>"><?= e($c['title']) ?></a> · <?= e(t('learner.module_n', ['n' => $m + 1])) ?> · <?= e(t('learner.minutes', ['n' => $module['minutes']])) ?></p>
     <h2 class="panel__title"><?= e($module['title']) ?></h2>
     <?php foreach ($module['lessons'] as $l): ?><h3><?= e($l['heading']) ?></h3><?php foreach ($l['body'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>

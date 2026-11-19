@@ -99,6 +99,11 @@ jobs:
         run: php scripts/smoke-test.php http://localhost:8080
       - name: End-to-end journeys (sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate, TechKids)
         run: php scripts/auth-smoke.php http://localhost:8080
+      - name: Accessibility (axe-core on public, learner, parent, tutor and staff pages; light, dark, phone)
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          npm run a11y -- http://localhost:8080
       - name: Logs on failure
         if: failure()
         run: tail -n 200 storage/logs/*.log || true
