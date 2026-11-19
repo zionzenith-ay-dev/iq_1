@@ -1,16 +1,16 @@
 # IQSkool — Deployment
 
 > Owner: DevOps/SRE · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: how IQSkool is installed, configured, released and rolled back, plus every cron job. Related: [devops-guide.md](./devops-guide.md) · [cicd-guide.md](./cicd-guide.md) · [cpanel-guide.md](./cpanel-guide.md) · [cpanel-vps-setup-guide.md](./cpanel-vps-setup-guide.md)
+> Purpose: how IQSkool is installed, configured, released and rolled back, plus every cron job. Related: [devops-guide.md](./devops-guide.md) · [release-management.md](./release-management.md) · [hosting-guide.md](./hosting-guide.md)
 
 ## 1. Hosting options
 
 | Option | Use | Guide |
 |---|---|---|
-| Docker Compose | Local development, CI, previews | [build-guide.md §5](./build-guide.md) |
+| Docker, Nginx, XAMPP or the PHP server on your own machine | Local development and testing | [local-setup.md](./local-setup.md) |
 | Cloud VMs (production) | Nginx + PHP-FPM 8.3 app servers, MariaDB 11.8 + MaxScale, Redis, workers, realtime, GPU servers | This doc + [devops-guide.md](./devops-guide.md) |
-| Single VPS | Small schools or a Nigerian data-centre deployment | [cpanel-vps-setup-guide.md](./cpanel-vps-setup-guide.md) |
-| cPanel shared hosting | Marketing site / demo only (no realtime, workers or AI) | [cpanel-guide.md](./cpanel-guide.md) |
+| Single VPS | Small schools or a Nigerian data-centre deployment | [hosting-guide.md §1](./hosting-guide.md) |
+| cPanel shared hosting | Marketing site / demo only (no realtime, workers or AI) | [hosting-guide.md §2](./hosting-guide.md) |
 
 ## 2. Production layout
 

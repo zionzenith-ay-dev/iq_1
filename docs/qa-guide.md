@@ -1,7 +1,7 @@
 # IQSkool — QA Guide
 
 > Owner: QA engineer · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: the quality bar, test matrices, regression pack and release checklist. Related: [tdd-guide.md](./tdd-guide.md) · [launch-checklist.md](./launch-checklist.md) · [release-management.md](./release-management.md)
+> Purpose: **what is checked before a release** — the quality bar, device and role matrices, special areas and the regression pack. How to write tests: tdd-guide.md; the release checklist: release-management.md §8. Related: [tdd-guide.md](./tdd-guide.md) · [launch-checklist.md](./launch-checklist.md) · [release-management.md](./release-management.md)
 
 ## 1. Quality bar
 
@@ -9,7 +9,7 @@ No open Sev-1/Sev-2 bugs at release · all automated suites green · accessibili
 
 ## 2. Environments
 
-Local (Docker, demo data) → CI (fresh DB per run) → preview per PR → staging (synthetic data, Paystack test mode, AI on staging GPUs) → production.
+Local → CI → preview → staging → production; what each holds is in [devops-guide.md §2](./devops-guide.md). QA uses staging with synthetic data, Paystack test mode and AI on staging GPUs.
 
 ## 3. Device and network matrix
 
@@ -38,7 +38,7 @@ Local (Docker, demo data) → CI (fresh DB per run) → preview per PR → stagi
 | Area | Tests |
 |---|---|
 | Security | CSRF on every form, escaping, access per role, tenant leakage, rate limits, file uploads, sandbox escape (code runner) |
-| Money | Paid, failed, duplicate webhook, refund, renewal, dunning, proration, Family/Family Plus limits, VAT, school seats |
+| Money | Paid, failed, duplicate webhook, refund, buying again extends the term, end-date expiry, renewal reminders, Family/Family Plus limits, VAT, school seats |
 | Privacy | Export, deletion, consent revoke, retention jobs |
 | Accessibility | axe on every page, keyboard path, screen reader on key journeys |
 | Offline | Practice offline, sync without duplicates, pack expiry |
@@ -55,9 +55,4 @@ Sign-up → add 2 children → consent → Family payment · child PIN login · 
 
 ## 8. Release checklist
 
-- [ ] Regression pack passed on staging
-- [ ] Migrations rehearsed on a production-size copy
-- [ ] Feature switches set as agreed
-- [ ] Changelog and in-app notes written
-- [ ] No release in a freeze window ([release-management.md](./release-management.md))
-- [ ] Rollback plan confirmed
+Moved to [release-management.md §8](./release-management.md) so there is one checklist for every release. The regression pack above (§7) is its first item.

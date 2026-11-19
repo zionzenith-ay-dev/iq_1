@@ -1,18 +1,18 @@
-# IQSkool — SaaS Review
+# IQSkool — SaaS Review and Project Rating
 
-> Owner: Lead Product Developer · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: an honest product and market review. Related: [project-rating.md](./project-rating.md) · [remaining-work.md](./remaining-work.md)
+> Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: an honest product and market review, and a readiness rating by layer, updated at each phase gate. The former project-rating.md is merged in (§6). What is built step by step: [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026); open non-engineering items: [remaining-work.md](./remaining-work.md).
 
-## 1. Built vs proven (today)
+## 1. Built vs proven (19 Nov 2026)
 
 | Layer | Built | Proven |
 |---|---|---|
-| Strategy and requirements | Complete docs, decisions recorded | Not yet validated with paying customers |
-| Architecture and data | Complete design (PHP + MariaDB, self-hosted AI) | Not load-tested |
-| Code | Placeholder tree only (1,276 files from `scaffold.py`); legacy landing page | Nothing in production |
-| Content | Structure and placeholders | No lessons or items yet |
-| Operations | Processes, runbooks, checklists written | Not rehearsed |
-| Market | Pricing set; channels planned | No pilots yet |
+| Strategy and requirements | Complete docs, 20 ADRs, open decisions listed | Not yet validated with paying customers |
+| Architecture and data | PHP 8.3 + MariaDB 11.8 modular monolith; 101 migrations; `can()` authorisation; CI with module rules | Not load-tested |
+| Code | Public site; sign-in (email, Google/Facebook/LinkedIn, child PIN/picture); 14 role dashboards; Paystack checkout for prepaid terms; reports; EdNet appraisal and 17 courses; tutor marketplace with sessions; StudyMate and TechKids learner core | Tested end to end in CI (153 journey checks, 566 unit tests) and on Apache and Nginx; nothing in production |
+| Content | 4 full StudyMate subjects (165 practice items), 4 full TechKids courses (87 quiz items), 17 EdNet courses; every other subject and course described with topics or modules and prices | Not yet reviewed by subject experts or used by learners |
+| Operations | Processes, runbooks, checklists written; CI live | Not rehearsed |
+| Market | Price book set; channels planned | No pilots yet |
 
 ## 2. Strengths
 
@@ -35,4 +35,28 @@ Large, young, mobile-first population; strong demand for exam success; growing i
 
 ## 5. Recommendation
 
-Proceed with phase 0 immediately; secure pilot schools and content production in parallel; measure activation, mastery gains and willingness to pay in the closed beta before scaling marketing spend.
+Hold the step order in a0_dev.md: finish phase 0 (admin, safeguarding and support; refunds and reconciliation), then the StudyMate and TechKids MVP. Secure pilot schools and subject-expert review in parallel; measure activation, mastery gains and willingness to pay in the closed beta before scaling marketing spend.
+
+## 6. Readiness rating by layer
+
+Scale: 0 not started · 1 planned · 2 designed · 3 built · 4 tested · 5 proven in production.
+
+| Layer | Today | Standard project at launch | Exceptional project at launch | Next action |
+|---|---|---|---|---|
+| Product definition | 3 | 3 | 4 | Validate with pilot schools |
+| Architecture | 4 | 3 | 4 | Load test before the beta |
+| Frontend | 3 | 4 | 5 | Band themes; accessibility audit (step 0.5) |
+| Backend | 3 | 4 | 5 | Admin, safeguarding, support (0.10); StudyMate and TechKids depth (1.2–1.3) |
+| Database | 4 | 4 | 5 | Generated data dictionary |
+| API | 2 | 3 | 4 | Step 2.6 |
+| AI (self-hosted) | 2 | — | 4 | Phase 2 |
+| Security | 3 | 4 | 5 | Pen test before GA |
+| Child safety | 3 | 4 | 5 | DSL appointed; safeguarding queue (0.10) |
+| Content | 2 | 4 | 5 | Expert review; MVP subjects completed |
+| Operations | 2 | 4 | 5 | Staging, on-call, restore tests |
+| Business and go-to-market | 2 | 3 | 4 | Pilot contracts |
+| Documentation | 4 | 3 | 4 | Keep in sync with code (one canonical doc per topic) |
+
+**Overall today: 2.8 / 5 — "core built and tested, not yet proven".** Target at GA: ≥ 4 on every launch-critical layer (frontend, backend, database, security, safety, content, operations).
+
+**Launch phases:** closed beta (weeks 17–20) → GA Nigeria (19 April 2027) → phase 2 and 3 expansions per [a0_dev.md](./a0_dev.md).

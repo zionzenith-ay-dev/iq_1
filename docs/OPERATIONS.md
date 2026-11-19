@@ -139,7 +139,7 @@ Three rules hold across all stages:
 | 3 | **DataOps** | Trustworthy data | Event tracking, the analytics tables in MariaDB (on a replica), data quality, dashboards, retention jobs | Daily data-quality checks | Pipeline freshness < 15 min, data-quality test pass rate |
 | 4 | **MLOps** (self-hosted AI) | Safe, useful, affordable AI | Model serving, GPU capacity, evals, fine-tuning, prompt registry, AI safety review | Daily GPU review, per-change eval gate | Helpfulness ≥ 80%, safety violations, TTFT p95, GPU cost/learner |
 | 5 | **ContentOps** | Accurate, licensed, localised content | Authoring, review, localisation, media, item calibration, content packs | Weekly content release | Items published, error reports per 1,000 items, review cycle time |
-| 6 | **RevOps / Billing Ops** | Get paid correctly | Price book, payment providers, dunning, refunds, invoices, reconciliation, tax | Daily reconciliation, monthly close | Payment success, involuntary churn, DSO for schools |
+| 6 | **RevOps / Billing Ops** | Get paid correctly | Price book, payment providers, renewal reminders, refunds, invoices, reconciliation, tax | Daily reconciliation, monthly close | Payment success, involuntary churn, DSO for schools |
 | 7 | **Customer Success** | Help schools and families get value | School onboarding, teacher training, health scores, renewals, impact reports | Termly school reviews | Seat utilisation, renewal rate, NPS |
 | 8 | **Support** | Solve problems fast | Help centre, tickets, chat, WhatsApp support, bug triage | Daily queue review | First response time, resolution time, CSAT |
 | 9 | **Trust & Safety** | Protect children | Moderation, safeguarding cases, reporting tools, policy, law-enforcement liaison | Daily queue, monthly policy review | Reports triaged within SLA, repeat offences |
@@ -392,7 +392,7 @@ flowchart LR
 2. Customer pays via Paystack / Flutterwave / Stripe (card, transfer, USSD, mobile money).
 3. **Webhook** received → stored raw → verified with the provider's API.
 4. Subscription activated → entitlements written → cache invalidated → receipt sent.
-5. Renewal: reminder 3 days before → charge or invoice → **dunning** (retry day 1, 3, 7) → grace period (7 days) → downgrade to Free (progress kept).
+5. Renewal: everything is prepaid per term with no auto-renewal ([billing.md §2–3](./billing.md)) → reminders 14 and 3 days before the end date (schools: next-term invoice 30 days before) → at the end date access returns to Free (progress kept).
 6. **Daily reconciliation** of provider settlements against payments; mismatches create finance tickets.
 7. Refunds: self-serve within 7 days of first payment; otherwise via support with approval.
 8. Monthly close: revenue recognition, VAT returns, school AR ageing.
@@ -555,18 +555,7 @@ Any safeguarding concern **immediately suspends** a listing pending the P13 proc
 
 ### 6.3 Launch checklist (GA)
 
-- [ ] All phase "Must" requirements accepted; UAT signed off
-- [ ] SLO dashboards and alerts live; on-call rota staffed
-- [ ] Pen test highs fixed; secrets rotated; MFA enforced for staff
-- [ ] DPIA approved; privacy notices (per age band) published; consent flows tested
-- [ ] Safeguarding process live with named DSL; moderation queue staffed
-- [ ] Payment providers in live mode; reconciliation job running; refund policy published
-- [ ] Help centre published; support team trained; macros ready
-- [ ] Status page live
-- [ ] App store listings approved (Families policy compliance)
-- [ ] Backups verified with a restore drill
-- [ ] Marketing claims checked against real data
-- [ ] Rollback plan rehearsed
+The single go-live checklist is [launch-checklist.md](./launch-checklist.md); the checklist for every release is in [release-management.md §8](./release-management.md). (Merged 19 Nov 2026 so there is one list each.)
 
 ### 6.4 Exam-season readiness checklist (run T−4 weeks)
 
@@ -611,7 +600,7 @@ Any safeguarding concern **immediately suspends** a listing pending the P13 proc
 | **EdNet** | Educator Programmes, schools | Active educators, course completions, certificates issued, appraisal cycle progress, resources assigned, hours saved, tutor verification queue |
 | **Reliability** | SRE | SLOs, error budgets, latency by country/network/device, deploys, incidents |
 | **AI** | MLOps | Requests by feature, TTFT, helpfulness, safety flags, GPU utilisation, cost per AI-active learner |
-| **Revenue ops** | Finance | Payment success by provider and method, dunning recovery, refunds, reconciliation breaks |
+| **Revenue ops** | Finance | Payment success by provider and method, renewal rate after reminders, refunds, reconciliation breaks |
 | **Support & safety** | Ops, T&S | Ticket volume and SLA, CSAT, safety cases by type and SLA |
 | **School** | School admins (in product) | Class usage, assignment completion, mastery by class |
 

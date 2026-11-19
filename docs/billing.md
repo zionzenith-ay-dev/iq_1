@@ -50,13 +50,13 @@ Learner pages declare `requires` in `config/dashboards.json`; `dashboard_page()`
 
 Go-live: set `PAYSTACK_SECRET` (`sk_test_…` first, then `sk_live_…`), register the webhook URL `<APP_URL>/webhooks/paystack` in the Paystack dashboard, and run a ₦100 live test.
 
-## 2. Subscriptions
+## 2. Terms instead of subscriptions ([ADR-020](./decisions/ADR-020-prepaid-terms.md))
 
-States: `trialing → active → past_due → grace → canceled/expired`. Upgrades take effect immediately with proration credit; downgrades at period end. Family plans enforce child counts when adding children. Cancel in ≤ 3 taps; access continues to period end.
+Nothing renews automatically. Every plan, course, Resource Hub item and tutoring booking is **prepaid for a term** (3, 6 or 12 months; tutoring 3 or 6) and recorded as an entitlement with a start and end date in `bil_entitlements`. Buying the same item again **extends** the end date. A higher plan bought mid-term starts at once and runs alongside the old one (the best active plan applies; no proration). Family plans enforce child counts when children are covered. At the end date access returns to Free; progress is never deleted.
 
-## 3. Dunning
+## 3. Renewal reminders (replaces dunning)
 
-Reminder 3 days before renewal → charge → on failure retry day 1, 3, 7 (SMS/WhatsApp/email with bank transfer and USSD options) → 7-day grace → Free plan. Progress is never deleted.
+Because nothing is charged automatically, there are no failed renewals to retry. `scripts/renewals.php` (hourly, step 0.9 — still to build) sends a reminder 14 and 3 days before each end date by email, and by WhatsApp or SMS where the guardian opted in, with a link to buy the next term by card, transfer or USSD. Schools get an invoice for the next term 30 days before the end date.
 
 ## 4. Invoices, receipts and tax
 

@@ -105,6 +105,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Analytics | `an_` | `an_learning_events` (partitioned), `an_daily_learner_activity`, `an_item_stats` |
 | Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |
 | Platform | `sys_` | `sys_outbox`, `sys_inbox_dedup`, `sys_idempotency_keys`, `sys_feature_switches`, `sys_jobs_failed`, `sys_migrations` |
+| Report sharing | `rpt_` | `rpt_share_links` (expiring read-only links to study, MindGames and Olympiad reports) |
 | AI retrieval (`iqskool_ai` database) | `rag_` | `rag_chunks`, `rag_prompt_templates`, `rag_eval_runs` |
 
 ---
@@ -207,6 +208,8 @@ erDiagram
 ---
 
 ## 5. Table definitions (MariaDB DDL)
+
+> **Design intent, not the built schema.** The DDL below explains the design of each module, including tables still to be written. The columns, types and indexes **as built** are in the generated [data-dictionary.md](./data-dictionary.md) (`php scripts/db-docs.php`, checked in CI against a freshly migrated database). When the two differ, the migrations and the data dictionary win (efficiency-and-qa.md D-02).
 
 These are the core tables of each module, written as they appear in `database/migrations/`. Column comments are kept short; `created_at` / `updated_at` are omitted (§2).
 

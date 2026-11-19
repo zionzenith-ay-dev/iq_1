@@ -1,16 +1,17 @@
 # IQSkool — Test-Driven Development Guide
 
 > Owner: Tech lead · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: how we write tests first in plain PHP. Related: [qa-guide.md](./qa-guide.md) · [build-guide.md](./build-guide.md) · `phpunit.xml.dist` · `tests/`
+> Purpose: **how to write tests** — test types, the test-first loop, fixtures and commands. What is checked before a release (quality bar, matrices, regression pack) is in qa-guide.md; the CI checks are in release-management.md §0. Related: [qa-guide.md](./qa-guide.md) · [build-guide.md](./build-guide.md) · `phpunit.xml.dist` · `tests/`
 
 ## 1. Test types
 
 | Type | Folder | What | Runs |
 |---|---|---|---|
-| Unit | `tests/Unit/` | One function in `includes/` with a real test database where SQL is involved | Every push |
-| Feature (pages) | `tests/Feature/Pages/` | Real HTTP request to a page: status, title, sections, access per role | Every push |
-| Feature (API) | `tests/Feature/Api/` | Endpoint responses validated against `openapi.yaml`; errors; rate limits; idempotency | Every push |
-| E2E | `tests/E2E/*.spec.js` | Playwright journeys (pay, practice, CBT, chess, offline sync) | Every PR |
+| Unit | `tests/Unit/` | One function in `includes/`; tests needing the database skip when it is down. Includes content validation for every StudyMate subject and TechKids course | Every push (CI) — live |
+| Journeys | `scripts/smoke-test.php`, `scripts/auth-smoke.php` | Every public page and asset, sign-in redirects, hidden files; sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate and TechKids over real HTTP | Every push (CI) — live |
+| Feature (pages) | `tests/Feature/Pages/` | Real HTTP request to a page: status, title, sections, access per role | Every push — placeholders, planned |
+| Feature (API) | `tests/Feature/Api/` | Endpoint responses validated against `openapi.yaml`; errors; rate limits; idempotency | Every push — planned (step 2.6) |
+| E2E | `tests/E2E/*.spec.js` | Playwright browser journeys (pay, practice, CBT, chess, offline sync) | Every PR — placeholders, planned |
 | Eval | `ai-gateway/evals/` | AI quality and safety thresholds | On AI changes |
 | Load | `infra/load-tests/` | Exam-season and contest peaks | Before releases and seasons |
 
@@ -47,7 +48,7 @@ Then implement `billing_can_add_child()` in `includes/billing_functions.php`.
 
 ## 4. Fixtures and data
 
-Each test run uses a fresh MariaDB schema (`iqskool_test`) built from `install.sql`; fixture helpers in `tests/fixtures/`; no production data, ever; demo seeds are for local and staging only.
+CI builds a fresh MariaDB 11.8 database per run with `db-migrate.php` and loads the demo seeds (locally, use any database that `.env` points to); fixture helpers in `tests/fixtures/`; no production data, ever; demo seeds are for local and staging only.
 
 ## 5. What every feature PR must test
 
@@ -56,13 +57,17 @@ Happy path · validation errors · every role denied that should be · cross-ten
 ## 6. Commands
 
 ```bash
-vendor/bin/phpunit
+composer check
+```
+
+(lint, architecture check, scaffold check, PHPUnit — the same as CI's first job)
+
+```bash
+vendor/bin/phpunit --filter Studymate
 ```
 
 ```bash
-vendor/bin/phpunit --testsuite Unit --filter Billing
+composer smoke && composer smoke:auth
 ```
 
-```bash
-npx playwright test --trace off
-```
+(with the site running; Docker: `make smoke smoke-auth`)

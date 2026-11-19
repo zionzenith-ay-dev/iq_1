@@ -6,6 +6,13 @@
 ## Unreleased
 
 ### Added
+- **CI on every pull request and push** (`.github/workflows/ci.yml`): syntax, architecture check, scaffold check, dependency audit, fresh MariaDB migrate and seed, data-dictionary check, PHPUnit, smoke and end-to-end journeys.
+- **Authorisation in one place:** `can()` checks role → relationship → entitlement → consent for StudyMate, TechKids, reports, billing and tutoring; minors need active guardian consent to study.
+- **Architecture check** (`composer arch`) and unit tests for every core include; generated data dictionary (`docs/data-dictionary.md`).
+- **Docs consolidated:** one doc per topic — hosting-guide (VPS + cPanel), release-management (branches, CI, releases), devops-guide (with roadmap), saas-review (with rating); 20 ADR files; safeguarding rule IDs (SG-01–SG-14); docs that quote prices or course counts are tested against the sources.
+
+### Changed
+- Billing docs now describe prepaid terms with renewal reminders everywhere (they still described auto-renewal and dunning).
 - **Every subject and course is ready to subscribe to:** all 200+ topics of the 32 outline subjects and all 140 modules of the 19 outline TechKids courses have a description and time estimate. Subject and course pages show the price and access panel (Free taster, plan prices for 3/6/12 months, family plans) and what comes later (lessons, labs, activities, quizzes). Public level and course pages list topics and modules with descriptions.
 - **Build status, step by step:** `docs/a0_dev.md` §2b lists every step in order, marked done, partly done or not started, with what is built and what is left.
 - **Learner dashboard core:** `/learn` home (plan, streak, minutes, accuracy, continue where you left off, subjects, courses, live sessions); StudyMate subjects by level, topic lessons with worked examples, practice with hints and explanations, mastery at 80%; TechKids catalogue for the learner's age, course pages and modules with code, a challenge and a quiz. Free opens the first topic and Module 1 everywhere.

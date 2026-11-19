@@ -3,6 +3,27 @@
 > Owner: Designated Safeguarding Lead (DSL) + DPO · Last reviewed: 2026-11-18 · Status: Current
 > Purpose: the rules for any feature a learner under 18 can see. Every PR touching learner features must pass the checklist in §10. Related: [privacy-engineering.md](./privacy-engineering.md) · [OPERATIONS.md P13](./OPERATIONS.md) · [ARCHITECTURE.md §12](./ARCHITECTURE.md)
 
+## 0. Rule index (quote these IDs elsewhere)
+
+These rules are canonical here; other documents (ARCHITECTURE, CLIENT_REQUIREMENTS, security, content-guide, resource-hub) quote the ID instead of rewording the rule (efficiency-and-qa.md D-09, 19 Nov 2026).
+
+| ID | Rule | Detail |
+|---|---|---|
+| SG-01 | Under-13s never self-register; a guardian or school creates the account; no email; PIN or picture password on a trusted device | §2 · ADR-006 |
+| SG-02 | Verifiable parental consent is recorded with policy version, method and time, per scope, and is revocable; learning features for minors need active consent (`can()`) | §2 |
+| SG-03 | 13–17s may hold their own login with guardian approval | §2 |
+| SG-04 | Data minimisation: first name or nickname, birth year and month only, no child photos by default, no precise location, pseudonymous IDs in analytics and AI | §3 |
+| SG-05 | Social, AI and leaderboard features follow the age-band table | §4 |
+| SG-06 | No private messages between unrelated users; no way to find a child by searching | §5 |
+| SG-07 | Adult–child contact only through booked, platform-hosted sessions with verified tutors or school teachers; meeting links go to guardians and learners 13+ | §5 · billing.md §9c · includes/tutoring_functions.php |
+| SG-08 | Ed-Connect and all EdNet pages are adults only | §5 · ADR-015 |
+| SG-09 | Children never see shopping or affiliate links; affiliate links only to adults, with disclosure; every item reviewed | §5b · ADR-018 |
+| SG-10 | No ads and no third-party trackers on learner pages | §3 |
+| SG-11 | Text filters and a Report button on all user-generated content; reports go to the safeguarding queue with the response times in §7 | §6–§7 |
+| SG-12 | Staff, tutors and judges: background checks where lawful, safeguarding training, logged access; tutors list only with the safeguarding course and a cleared check | §8 |
+| SG-13 | AI: self-hosted only, hints not answers, off in assessments, no training on learner data without separate consent, disclosures escalate to the DSL | §9 · ADR-003 |
+| SG-14 | Every PR touching learner features passes the feature safety checklist | §10 |
+
 ## 1. Principles
 
 1. The child's best interests come first.

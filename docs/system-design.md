@@ -1,24 +1,9 @@
-# IQSkool — System Design
+# IQSkool — System Design (one-page overview)
 
-> Owner: Tech lead · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: requirements and design decisions in one place. Related: [ARCHITECTURE.md](./ARCHITECTURE.md) (detail) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [security.md](./security.md)
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: the system on one page: targets, how a request flows, and where each topic is specified. The detail lives in one place per topic (links below); this page doesn't repeat it. Reworked 19 Nov 2026 (efficiency-and-qa.md D-01).
 
-## 1. Functional requirements (summary)
-
-The full list with acceptance criteria is in [CLIENT_REQUIREMENTS.md §8](./CLIENT_REQUIREMENTS.md). Groups:
-
-| Group | Requirements |
-|---|---|
-| Accounts | Guardian sign-up (email/phone OTP), up to 6 children, PIN/picture login for under-13s, school rosters, 2FA for staff, export/delete |
-| StudyMate | Four levels, diagnostic, roadmap, lessons, adaptive practice, SRS, labs, AI study buddy (13+) |
-| TechKids | 18 courses, labs (Blockly, Scratch, Pyodide, HTML/JS sandbox, server runner), projects, portfolio |
-| ExamPrep | Item bank, CBT simulator, mocks, gap analysis, predicted score, class mocks |
-| MindGames | Chess, Q-Maths, Q-Code, word-tile game, Q-Lang; ratings, leagues, tournaments |
-| Olympiad | Challenge ladder, live contests, integrity review, ratings, certificates |
-| EdNet | Appraisal, CPD, certification, resources, Ed-Connect, productivity |
-| Platform | Price book, billing, entitlements, notifications, gamification, offline, admin, safeguarding |
-
-## 2. Non-functional requirements
+## 1. Non-functional targets
 
 | Area | Target |
 |---|---|
@@ -31,11 +16,7 @@ The full list with acceptance criteria is in [CLIENT_REQUIREMENTS.md §8](./CLIE
 | Accessibility | WCAG 2.2 AA |
 | Recoverability | RPO ≤ 15 min, RTO ≤ 4 h |
 
-## 3. Architecture
-
-Plain PHP 8.3 modular monolith on Nginx + PHP-FPM; MariaDB 11.8 primary + replicas via MaxScale; Redis; object storage; PHP Workerman realtime server; PHP queue workers under Supervisor; isolate-based code runner; self-hosted AI platform (PHP gateway + vLLM on own GPUs). Diagram and containers: [ARCHITECTURE.md §5](./ARCHITECTURE.md).
-
-## 4. Request lifecycle
+## 2. How a request flows
 
 ```text
 Browser → Cloudflare (TLS, WAF, cache) → load balancer → Nginx
@@ -46,51 +27,25 @@ Browser → Cloudflare (TLS, WAF, cache) → load balancer → Nginx
  → templates/ + partials/ with e() escaping → HTML (or api_json() for /api)
 ```
 
-## 5. Data model overview
+## 3. Where each topic is specified
 
-One MariaDB database (`iqskool`) with a table prefix per module (`acc_`, `org_`, `prf_`, `cns_`, `cat_`, `bil_`, `cur_`, `cnt_`, `sm_`, `tk_`, `ep_`, `ol_`, `mg_`, `en_`, `gm_`, `cls_`, `ntf_`, `sg_`, `ai_`, `an_`, `aud_`, `sys_`) and a separate `iqskool_ai` database for retrieval vectors. All tables and DDL: [DATABASE.md](./DATABASE.md).
+| Topic | Canonical document |
+|---|---|
+| Functional requirements and acceptance criteria | [CLIENT_REQUIREMENTS.md §8](./CLIENT_REQUIREMENTS.md) |
+| Components, modules, AI, offline, scaling path | [ARCHITECTURE.md](./ARCHITECTURE.md) (§5 containers, §7 backend, §8 modules, §11 AI, §13 Africa-first, §14 infrastructure) |
+| Decisions and their reasons | [decisions/](./decisions/) (ADR-001–020, index in ARCHITECTURE.md §19) |
+| Tables, prefixes, partitions, scaling triggers | [DATABASE.md](./DATABASE.md) |
+| Endpoints, errors, rate limits, webhooks | [API.md](./API.md) · [openapi.yaml](./openapi.yaml) · [api-guide.md](./api-guide.md) |
+| Who may do what (`can()`) | [roles.md](./roles.md) · `includes/authz_functions.php` |
+| Sign-in flows | [auth-guide.md](./auth-guide.md) · controls: [security.md](./security.md) |
+| Money: prepaid terms, Paystack, ledger, entitlements | [billing.md](./billing.md) |
+| Children's safety and privacy | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md) · [privacy-engineering.md](./privacy-engineering.md) |
+| Notifications, search, files, caching | [ARCHITECTURE.md §9](./ARCHITECTURE.md) |
+| Background jobs and cron | [deployment.md §7](./deployment.md) |
+| Logs, alerts, SLOs | [observability.md](./observability.md) · [devops-guide.md §5](./devops-guide.md) |
+| Build order and status | [a0_dev.md](./a0_dev.md) (§2b) |
 
-## 6. Money flows
-
-```text
-Checkout (price from cat_prices) → Paystack/Flutterwave/Stripe → webhook (signature, store raw)
- → verify with provider API → bil_payments + ledger entries (double entry) → bil_subscriptions
- → bil_entitlements → Redis cache → can() checks everywhere
-Renewal → reminder (3 days) → charge → dunning (day 1, 3, 7) → 7-day grace → Free plan (progress kept)
-Refund → approval → provider refund → reversing ledger entries
-```
-
-Detail: [billing.md](./billing.md).
-
-## 7. Notifications
-
-In-app first; email, SMS (Termii), WhatsApp Business and web push. Preferences per channel and topic, quiet hours, no direct messages to under-13s outside the app, parent copies for child notifications. Queue with retries in Redis.
-
-## 8. Search
-
-MariaDB FULLTEXT on catalogue, lessons, resources and help articles, filtered by band and entitlement. Dedicated search engine only if needed.
-
-## 9. Files and media
-
-Object storage (S3/R2): public media behind the CDN, private files (submissions, certificates, exports) via signed URLs. Uploads are virus-scanned; video transcoded to an HLS ladder including 240p/360p.
-
-## 10. Caching
-
-Cloudflare for public pages and assets; Redis for sessions, entitlements (10 min), rate limits, leaderboards, rendered fragments; OPcache for PHP; HTTP `ETag` on JSON.
-
-## 11. Background jobs
-
-Supervisor workers (outbox relay, notifications, grading, AI batch) and cron jobs (renewals, reconciliation, reports, partitions, retention). List: [a0_dev.md §12](./a0_dev.md).
-
-## 12. Observability
-
-Request IDs in every log line, structured JSON logs, error tracking, uptime checks from two regions, business alerts (payments, sign-ups, queues, AI cost). See [observability.md](./observability.md).
-
-## 13. Scaling path
-
-Add PHP app servers → add replicas → separate realtime/worker/code-runner servers → GPU servers on queue depth → move a hot module's tables to its own MariaDB cluster → regional clusters for residency. Triggers: [DATABASE.md §12](./DATABASE.md), [cost-and-capacity.md](./cost-and-capacity.md).
-
-## 14. Risks and mitigations
+## 4. Top risks
 
 | Risk | Mitigation |
 |---|---|

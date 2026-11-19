@@ -9,7 +9,7 @@ PHP 8.3 + MariaDB 11.8, server-rendered pages, **no framework**. Composer only f
 
 **Standing rules (every change):**
 1. `declare(strict_types=1);` in every PHP file.
-2. **SQL only in `includes/`**, with `?` placeholders. Tenant tables only through `tenant_select()` / `tenant_update()`.
+2. **SQL only in `includes/`**, with `?` placeholders. Tenant tables only through `tenant_select()` / `tenant_update()`; object access through `can()` (`includes/authz_functions.php`). CI enforces the SQL rules (`scripts/check-architecture.php`).
 3. Escape every output with `e()`. No inline JS or CSS (strict CSP).
 4. Every form has a CSRF token; handlers are POST-only and redirect (post/redirect/get).
 5. Tests with every change: unit test per function, feature test per page/handler/endpoint.
@@ -55,19 +55,7 @@ Files `kebab-case.php` for pages/handlers, `snake_case_functions.php` for includ
 
 ## 5. Local development
 
-```bash
-docker compose -f infra/compose.yml up -d
-```
-
-```bash
-docker compose -f infra/compose.yml exec app php scripts/db-migrate.php
-```
-
-```bash
-docker compose -f infra/compose.yml exec app php scripts/db-seed.php --demo
-```
-
-Open `http://localhost:8080`; mail at `http://localhost:8025` (Mailpit). Demo logins are in the README.
+Every way to run IQSkool on your machine (Docker, Nginx + PHP-FPM, XAMPP/Apache, the PHP built-in server, Composer), with demo accounts and checks: [local-setup.md](./local-setup.md). Before a PR: `composer check`.
 
 ## 6. Backend notes per module
 

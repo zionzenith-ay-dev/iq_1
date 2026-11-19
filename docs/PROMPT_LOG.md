@@ -313,6 +313,22 @@
 
 ---
 
+#### PL-016 — Next steps of 0.2 and 0.3; resolve overlapping documents
+
+**Prompt:** now build the next undone steps in 0.2 and 0.3, then for efficiency in the doc folder, ensure overlapping documents are resolved.
+
+**Interpretation and assumptions**
+- 0.2 left: the CI workflow. 0.3 left: `authz_functions.php` (`can()`), `scripts/check-architecture.php`, unit tests for each core include (from a0_dev.md §2b).
+- CI runs what exists today (lint, module rules, scaffold, audit, fresh-database migrate and seed, PHPUnit, smoke and journeys); PHPStan, style, secret scanning, OpenAPI diff and Playwright are listed as planned stages rather than added half-configured.
+- The architecture check found SQL in 12 page, handler and webhook files; it was moved into `includes/` functions so the rule holds from now on.
+- "Overlapping documents" = the register in efficiency-and-qa.md §3 (D-01–D-17) plus new overlaps found while working (D-18–D-22). Merged files are removed and every link updated; the generic New SaaS guides are left unchanged.
+
+**Verification:** the CI test job replayed locally against an empty database (migrate ×2, seed, 566 tests, smoke, 153 journey checks); `composer check`; architecture check with `--base=origin/main`; link check across docs; `scaffold.py --check` (1,408 planned files after the merges).
+
+**Outputs:** see the commits after `33403d3`
+
+---
+
 #### PL-015 — Free taster, described topics and modules with prices, sequential build status
 
 **Prompt:** keep the taster topic per subject for Free; make sure all other topics still exist for their content to come later, with descriptions, price and any initial info supplied with the modules (labs, activities and exams or quizzes come later); make sure completed dev stages are marked and the undone stages are clear in sequential format.

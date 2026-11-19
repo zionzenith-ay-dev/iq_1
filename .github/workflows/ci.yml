@@ -85,6 +85,8 @@ jobs:
         run: |
           php scripts/db-migrate.php
           php scripts/db-migrate.php
+      - name: Data dictionary matches the migrations
+        run: php scripts/db-docs.php --check
       - name: Seed reference and demo data
         run: php scripts/db-seed.php --demo
       - name: PHPUnit

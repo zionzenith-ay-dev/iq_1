@@ -90,7 +90,7 @@ Every step in build order. **✅ Done** = its "Done when" checks pass. **◐ Par
 
 | # | Step | Status | Built and tested | Still to do |
 |---|---|---|---|---|
-| 1 | 0.1 Docs and repository | ✅ Done | Every doc written; `scaffold.py` file plan (1,412 files, `--check`, `--orphans`); README; ADR-001–003 | — |
+| 1 | 0.1 Docs and repository | ✅ Done | Every doc written; `scaffold.py` file plan (1,412 files, `--check`, `--orphans`); README; ADR-001–020 | — |
 | 2 | 0.2 Environment and CI | ✅ Done | Docker stack (Nginx, PHP-FPM, MariaDB 11.8, Redis, Mailpit), Makefile, Composer scripts, Option B for Nginx + PHP-FPM, XAMPP/Apache and the built-in server (all tested); **CI** (`.github/workflows/ci.yml`): `php -l`, architecture check (migrations compared with the PR base), scaffold check, `composer audit`, fresh MariaDB 11.8 migrate ×2 + seed, PHPUnit, smoke and end-to-end journeys | Later CI stages from OPERATIONS.md P2 as their tools arrive: PHPStan, code style, Semgrep/gitleaks, OpenAPI diff, Playwright and Lighthouse, release build |
 | 3 | 0.3 Core includes | ✅ Done | bootstrap, db, security, i18n, view, features, validate, audit, events; **`authz_functions.php`**: `can()` / `authorize()` (role → relationship → entitlement → consent) used by StudyMate, TechKids, reports, billing and tutoring; **`scripts/check-architecture.php`** (SQL only in `includes/`, table prefixes, `?` placeholders, WHERE on UPDATE/DELETE, applied migrations unchanged) in CI; unit tests for every core include | — |
 | 4 | 0.4 Foundation database | ✅ Done | 101 migrations applied (to 186), migrate/seed scripts with checksums, reference and demo seeds | — |
@@ -428,7 +428,7 @@ Build in this order (prompts F02–F25). Every page: server-rendered, design sys
 | P15 | `docs/release-management.md`: environments, PR template, weekly release train, exam-season freezes, rehearsed rollback |
 | P16 | `docs/observability.md` + `docs/runbooks/`: SLOs, alerts, on-call, mock incident |
 | P17 | `docs/privacy-engineering.md`: data inventory from schema, retention jobs, export/delete tested |
-| P18 | `docs/billing.md`: proration, dunning, reconciliation, MRR report signed off by Finance |
+| P18 | `docs/billing.md`: term renewals and reminders, reconciliation, MRR report signed off by Finance |
 | P19 | `docs/tracking-plan.md`: events, KPI dashboards, experiments table |
 | P20 | `docs/cost-and-capacity.md`: load tests, Web Vitals, cost per active learner (hosting, GPU, messaging, payments) |
 
@@ -599,7 +599,7 @@ All are PHP CLI scripts in `scripts/` or `services/workers/`, run by cron or Sup
 |---|---|---|
 | Outbox relay (events → listeners) | Continuous (Supervisor) | 0.3 |
 | Email / SMS / WhatsApp sender with retries | Continuous | 0.9 |
-| Subscription renewals, reminders, dunning | Hourly | 0.9 |
+| Renewal reminders before each term ends (no auto-renewal) | Hourly | 0.9 |
 | Payment reconciliation | Daily 02:00 WAT | 0.9 |
 | Partition maintenance (add next month, archive old) | Monthly | 1.2 |
 | SRS due-review refresh and streak rollover | Daily 00:05 learner time zone | 1.2, 1.4 |

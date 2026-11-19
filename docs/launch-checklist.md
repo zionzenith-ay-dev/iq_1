@@ -1,7 +1,7 @@
 # IQSkool — Launch Checklist
 
 > Owner: Lead Product Developer · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: everything that must be true before charging customers (general availability, Monday 19 April 2027). Related: [OPERATIONS.md §6.3](./OPERATIONS.md) · [remaining-work.md](./remaining-work.md)
+> Purpose: everything that must be true before charging customers (general availability, Monday 19 April 2027). Related: [release-management.md §8](./release-management.md) (every release) · [remaining-work.md](./remaining-work.md)
 
 ## Product
 
@@ -12,7 +12,7 @@
 ## Money
 
 - [ ] Paystack live mode; settlement account verified
-- [ ] Price book seeded: Pro ₦4,500, Elite ₦6,500, Genius ₦9,000; Family ₦7,500; Family Plus ₦12,500; Teacher Pro ₦5,000; School ₦3,500 per learner per year
+- [ ] Live price book matches [billing.md §1](./billing.md) (the only source: `database/seeds/reference/price_book.sql`, ADR-017)
 - [ ] Receipts with VAT; refund policy published; reconciliation job running with zero differences
 
 ## Security and privacy
@@ -28,14 +28,14 @@
 
 ## Content
 
-- [ ] MVP content reviewed and licensed (StudyMate Elementary + Middle School Maths and English; TechKids Pro courses)
+- [ ] MVP content reviewed by subject experts and licensed (done in draft: 4 full StudyMate subjects and 4 full TechKids courses; see a0_dev.md §2b step 1.1 for the rest)
 - [ ] Offline packs built
 
 ## Operations
 
-- [ ] Monitoring, alerts and on-call rota live; status page live
+- [ ] SLO dashboards, monitoring, alerts and on-call rota live; status page live
 - [ ] Backups verified by a restore test; rollback rehearsed
-- [ ] Support team trained; help centre published; WhatsApp support line ready
+- [ ] Support team trained with macros; help centre published; WhatsApp support line ready
 
 ## Legal and marketing
 

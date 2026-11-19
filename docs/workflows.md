@@ -46,7 +46,7 @@ Teacher: resource library → assign to class → lesson plan (AI draft) → rep
 
 ### A8. Billing
 
-Checkout → provider → webhook → verify → subscription → entitlements → renewal → dunning → grace → downgrade. Detail: [billing.md](./billing.md).
+Checkout → provider → webhook → verify → entitlements for the term → reminders before the end date → buy again to extend, or return to Free at the end date. Detail: [billing.md](./billing.md).
 
 ### A9. Safeguarding
 

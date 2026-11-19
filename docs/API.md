@@ -99,15 +99,17 @@ Every App, Admin and Partner request goes through these stages in order:
 
 ### 3.1 Flows by actor
 
+The sign-in flows as built for the web (and their rules) are canonical in [auth-guide.md](./auth-guide.md); the security controls in [security.md](./security.md). This table is the API view of the same flows (D-12).
+
 | Actor | Flow | Endpoint(s) |
 |---|---|---|
 | Guardian / teacher (email) | Password (Argon2id) → optional TOTP | `POST /v1/auth/login`, `POST /v1/auth/mfa/verify` |
 | Guardian (phone) | OTP via SMS or WhatsApp | `POST /v1/auth/otp/start`, `POST /v1/auth/otp/verify` |
-| Guardian (social) | OIDC with Google / Apple (PKCE) | `GET /v1/auth/oidc/{provider}/start`, `GET /v1/auth/oidc/{provider}/callback` |
+| Guardian (social) | OIDC with Google and LinkedIn (verified ID tokens), OAuth with Facebook (`appsecret_proof`); Apple later | `GET /v1/auth/oidc/{provider}/start`, `GET /v1/auth/oidc/{provider}/callback` |
 | Learner on a family device | Device trusted by guardian → pick profile → PIN / picture password | `POST /v1/auth/learner/pin-login` (requires `device_token`) |
 | Learner in a classroom | Class join code → picture password | `POST /v1/auth/learner/class-login` |
 | Learner 13+ (own login) | Username + password, or school SSO | `POST /v1/auth/learner/login`, `GET /v1/auth/sso/{school}/start` |
-| Staff | Corporate SSO (OIDC) + hardware MFA | Admin host only |
+| Staff | Password + authenticator-app 2FA (TOTP, built); corporate SSO + hardware keys later | Admin host only |
 | Partner system | OAuth2 client credentials | `POST /partner/oauth/token` |
 
 ### 3.2 Sessions and tokens

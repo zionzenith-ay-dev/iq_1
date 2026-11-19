@@ -123,15 +123,15 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 |---|---|---|---|
 | [product-brief](docs/product-brief.md) | [ARCHITECTURE](docs/ARCHITECTURE.md) | [qa-guide](docs/qa-guide.md) | [business-plan](docs/business-plan.md) |
 | [roles](docs/roles.md) | [system-design](docs/system-design.md) | [tdd-guide](docs/tdd-guide.md) | [ceo-roadmap](docs/ceo-roadmap.md) |
-| [value-pathways](docs/value-pathways.md) | [DATABASE](docs/DATABASE.md) | [security](docs/security.md) | [saas-review](docs/saas-review.md) |
-| [brand-and-design-system](docs/brand-and-design-system.md) | [API](docs/API.md) · [openapi.yaml](docs/openapi.yaml) | [privacy-engineering](docs/privacy-engineering.md) | [project-rating](docs/project-rating.md) |
+| [value-pathways](docs/value-pathways.md) | [DATABASE](docs/DATABASE.md) | [security](docs/security.md) | [saas-review](docs/saas-review.md) (review and rating) |
+| [brand-and-design-system](docs/brand-and-design-system.md) | [API](docs/API.md) · [openapi.yaml](docs/openapi.yaml) | [privacy-engineering](docs/privacy-engineering.md) | |
 | [content-guide](docs/content-guide.md) | [api-guide](docs/api-guide.md) | [accessibility](docs/accessibility.md) | [business/](docs/business/README.md) |
 | [safeguarding-and-child-safety](docs/safeguarding-and-child-safety.md) | [auth-guide](docs/auth-guide.md) | [OPERATIONS](docs/OPERATIONS.md) | [new-saas-business-guide](docs/new-saas-business-guide.md) |
 | [resource-hub](docs/resource-hub.md) | [ai-integration](docs/ai-integration.md) | [deployment](docs/deployment.md) · [devops-guide](docs/devops-guide.md) | |
-| [user-guide](docs/user-guide.md) | [billing](docs/billing.md) · [integrations](docs/integrations.md) | [cicd-guide](docs/cicd-guide.md) · [release-management](docs/release-management.md) | |
+| [user-guide](docs/user-guide.md) | [billing](docs/billing.md) · [integrations](docs/integrations.md) | [release-management](docs/release-management.md) (branches, CI, releases) | |
 | [workflows](docs/workflows.md) · [page-features](docs/page-features.md) | [localisation](docs/localisation.md) · [tracking-plan](docs/tracking-plan.md) | [observability](docs/observability.md) · [runbooks](docs/runbooks/README.md) | |
 | [launch-checklist](docs/launch-checklist.md) | [events](docs/events/README.md) · [decisions](docs/decisions/) | [cost-and-capacity](docs/cost-and-capacity.md) | |
-| [remaining-work](docs/remaining-work.md) · [changelog](docs/changelog.md) | [file-structure](docs/file-structure.md) · [dev-stages](docs/dev-stages.md) | [cpanel-guide](docs/cpanel-guide.md) · [VPS guide](docs/cpanel-vps-setup-guide.md) | [new-saas-doc-guide](docs/new-saas-doc-guide.md) |
+| [build status](docs/a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) · [remaining-work](docs/remaining-work.md) (non-engineering) · [changelog](docs/changelog.md) | [file-structure](docs/file-structure.md) · [dev-stages](docs/dev-stages.md) | [hosting-guide](docs/hosting-guide.md) (VPS and cPanel) · [local-setup](docs/local-setup.md) | [new-saas-doc-guide](docs/new-saas-doc-guide.md) |
 
 Prompt history: [PROMPT_LOG.md](docs/PROMPT_LOG.md) · [prompt-feedback.md](docs/prompt-feedback.md).
 

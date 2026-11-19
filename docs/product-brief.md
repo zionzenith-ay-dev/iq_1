@@ -48,16 +48,7 @@ Study and pass · Learn and build · Think and compete · Teach and grow — see
 
 ## 7. Business model and prices (NGN)
 
-| Plan | Price |
-|---|---|
-| Free | ₦0 |
-| Pro (per learner) | ₦4,500 / month |
-| Elite (per learner) | ₦6,500 / month |
-| Genius (per learner) | ₦9,000 / month |
-| Family (2 children) | ₦7,500 / month |
-| Family Plus (3–5 children) | ₦12,500 / month |
-| Teacher Pro | ₦5,000 / month |
-| School | ₦3,500 per learner per year |
+Free, Pro, Elite and Genius per learner; Family (2 children) and Family Plus (3–5); Teacher Pro; School per learner per year. Amounts: [billing.md §1](./billing.md) (the price book is the only source).
 
 6 months −10%, 12 months −20%. Other revenue: Olympiad entries, CPD and certification fees, Resource Hub one-off items and affiliate commissions, sponsorships, marketplace commissions (phase 4).
 
