@@ -744,6 +744,91 @@ CREATE TABLE IF NOT EXISTS cur_subjects (
   CONSTRAINT fk_subject_level FOREIGN KEY (level_code) REFERENCES cur_levels(code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 066_create_sm_roadmaps
+CREATE TABLE IF NOT EXISTS sm_roadmaps (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  source VARCHAR(12) NOT NULL DEFAULT 'subject' CHECK (source IN ('diagnostic','subject','teacher')),
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
+  assigned_by UUID NULL,
+  version INT NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_rm_learner (learner_id, status, level_code, subject_code),
+  CONSTRAINT fk_rm_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 067_create_sm_roadmap_steps
+CREATE TABLE IF NOT EXISTS sm_roadmap_steps (
+  roadmap_id UUID NOT NULL,
+  position INT NOT NULL,
+  kind VARCHAR(10) NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
+  topic_code VARCHAR(60) NOT NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'todo' CHECK (status IN ('todo','in_progress','done','skipped')),
+  due_on DATE NULL,
+  PRIMARY KEY (roadmap_id, position),
+  CONSTRAINT fk_rs_rm FOREIGN KEY (roadmap_id) REFERENCES sm_roadmaps(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 069_create_sm_practice_sessions
+CREATE TABLE IF NOT EXISTS sm_practice_sessions (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  kind VARCHAR(12) NOT NULL CHECK (kind IN ('practice','review','diagnostic','assignment')),
+  level_code VARCHAR(20) NULL,
+  subject_code VARCHAR(40) NULL,
+  topic_code VARCHAR(60) NULL,
+  total SMALLINT NOT NULL,
+  correct SMALLINT NOT NULL,
+  pct TINYINT UNSIGNED NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_sps_learner (learner_id, kind, created_at),
+  CONSTRAINT fk_sps_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 070_create_sm_attempts
+CREATE TABLE IF NOT EXISTS sm_attempts (
+  id UUID NOT NULL PRIMARY KEY,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  session_id UUID NULL,
+  item_ref VARCHAR(140) NOT NULL,
+  context VARCHAR(12) NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
+  given TINYINT NULL,
+  is_correct BOOLEAN NOT NULL,
+  hints_used TINYINT NOT NULL DEFAULT 0,
+  client_id VARCHAR(40) NULL,
+  KEY ix_att_learner (learner_id, created_at),
+  KEY ix_att_item (item_ref),
+  KEY ix_att_session (session_id),
+  CONSTRAINT fk_att_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 071_create_sm_srs_cards
+CREATE TABLE IF NOT EXISTS sm_srs_cards (
+  learner_id UUID NOT NULL,
+  item_ref VARCHAR(140) NOT NULL,
+  org_id UUID NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  topic_code VARCHAR(60) NOT NULL,
+  item_index SMALLINT NOT NULL,
+  box TINYINT UNSIGNED NOT NULL DEFAULT 1 CHECK (box BETWEEN 1 AND 5),
+  due_at DATETIME(3) NOT NULL,
+  reviews INT NOT NULL DEFAULT 0,
+  lapses INT NOT NULL DEFAULT 0,
+  last_correct BOOLEAN NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, item_ref),
+  KEY ix_srs_due (learner_id, due_at),
+  CONSTRAINT fk_srs_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 072_create_tk_courses
 CREATE TABLE IF NOT EXISTS tk_courses (
   id UUID PRIMARY KEY,

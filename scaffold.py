@@ -292,14 +292,16 @@ HANDLERS = {
     ("0.6", 0): ["contact-submit", "school-demo-request", "newsletter-subscribe"],
     ("0.7", 0): ["register", "verify-email", "verify-phone", "login", "logout", "two-factor", "forgot-password",
                  "reset-password", "parent-consent", "add-child", "child-login", "class-login", "trust-device", "social-complete",
-                 "device-revoke", "social-unlink"],
+                 "device-revoke", "social-unlink", "login-phone", "class-learner-add"],
     ("0.8", 0): ["switch-role", "account-profile-save", "account-password-change", "account-2fa-setup", "account-notifications-save",
                  "account-export-request", "account-delete-request", "session-revoke"],
     ("0.9", 0): ["checkout-create", "subscription-change", "subscription-cancel", "invoice-download"],
     ("0.10", 0): ["admin-user-update", "admin-org-verify", "admin-price-save", "admin-refund", "admin-feature-toggle",
                   "safeguarding-action", "support-reply"],
     ("1.1", 1): ["content-save-draft", "content-submit-review", "content-approve", "content-publish"],
-    ("1.3", 1): ["portfolio-visibility"],
+    ("1.2", 1): ["studymate-lesson-complete", "studymate-practice-submit", "studymate-diagnostic-submit", "studymate-review-submit",
+                 "studymate-roadmap-create"],
+    ("1.3", 1): ["portfolio-visibility", "techkids-quiz-submit"],
     ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
     ("2.1", 2): ["mock-schedule"],
@@ -311,7 +313,8 @@ HANDLERS = {
     ("3.4", 3): ["appraisal-cycle-create", "observation-save", "appraisal-sign-off", "appraisal-self-start", "appraisal-self-save",
                  "appraisal-manager-save", "appraisal-evidence-add", "appraisal-goal-add", "post-create", "mentorship-request",
                  "job-post-create", "job-apply"],
-    ("4.x", 4): ["tutor-listing-save", "booking-create", "tutor-subject-save", "tutor-subject-review", "tutor-unit-complete", "royalties-run"],
+    ("4.x", 4): ["tutor-listing-save", "booking-create", "tutor-subject-save", "tutor-subject-review", "tutor-unit-complete", "royalties-run",
+                 "tutor-session-schedule", "tutor-session-complete", "tutor-session-cancel", "tutor-session-rate"],
 }
 HANDLERS[("0.10", 0)].append("safety-report")
 for (step, phase), names in HANDLERS.items():

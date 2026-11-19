@@ -6,11 +6,16 @@
  * every topic; "outline" subjects list their topics, outcomes and exams until lessons are published).
  * Plans: Free opens the first topic of every subject (taster); Pro, Elite and Genius open every topic.
  * Progress: sm_topic_progress; every lesson and practice answer is also logged to an_learning_events for reports.
+ * Placement test, roadmaps and spaced review (step 1.2): sm_roadmaps, sm_roadmap_steps, sm_practice_sessions, sm_attempts and
+ * sm_srs_cards (Leitner boxes) — topic-level until the skill graph arrives (step 1.1).
  * Spec: docs/ARCHITECTURE.md §8.1 · docs/billing.md §1 · content/studymate/
  */
 declare(strict_types=1);
 
 const SM_MASTERY_PCT = 80;
+const SM_SRS_DAYS = [1 => 1, 2 => 3, 3 => 7, 4 => 14, 5 => 30];   // Leitner box => days until the card is due again
+const SM_DIAGNOSTIC_MAX = 12;                                   // placement test: one question per lesson topic, at most this many
+const SM_REVIEW_SET = 10;
 const SM_BAND_LEVEL = ['little' => 'elementary', 'junior' => 'elementary', 'teen' => 'middle-school', 'senior' => 'high-school'];
 
 /** The StudyMate level for a learner's age band. */
@@ -212,9 +217,12 @@ function sm_submit_practice(?array $profile, string $level, string $subject, str
                  ON DUPLICATE KEY UPDATE attempts = attempts + 1, best_pct = GREATEST(COALESCE(best_pct, 0), VALUES(best_pct)), last_pct = VALUES(last_pct),
                                          mastered_at = COALESCE(mastered_at, VALUES(mastered_at))',
             [$profile['id'], $profile['org_id'], $level, $subject, $topic, $pct, $pct]);
+        $answers = [];
         foreach ($items as $i => $q) {
             learning_event($profile, 'studymate', 'attempted', 'item', "$subject:$topic:$i", $results[$i]['correct'], null, 45000, ['subject' => $subject, 'level' => $level]);
+            $answers[] = ['level' => $level, 'subject' => $subject, 'topic' => $topic, 'index' => $i, 'given' => $results[$i]['given'], 'correct' => $results[$i]['correct']];
         }
+        sm_record_answers($profile, 'practice', $answers, ['level' => $level, 'subject' => $subject, 'topic' => $topic]);
         if ($newly) {
             learning_event($profile, 'studymate', 'mastered', 'topic', "$subject:$topic", true, (float) $pct, 0, ['subject' => $subject, 'level' => $level, 'title' => $r['topic']['title']]);
         }
@@ -286,4 +294,295 @@ function sm_mastered_count(string $learnerId): int
 function sm_practice_queue(string $learnerId, int $limit = 12): array
 {
     return db_all('SELECT * FROM sm_topic_progress WHERE learner_id = ? ORDER BY mastered_at IS NOT NULL, updated_at DESC LIMIT ' . max(1, $limit), [$learnerId]);
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Answers, spaced review, placement test and roadmaps (step 1.2)
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/** Stable reference for a question in a content file: "<level>/<subject>/<topic>#<index>". */
+function sm_item_ref(string $level, string $subject, string $topic, int $index): string
+{
+    return "$level/$subject/$topic#$index";
+}
+
+/** Next Leitner box and days until due. Right: up one box (max 5). Wrong: box 1, due now after practice, tomorrow after review. */
+function sm_srs_next(int $box, bool $correct, string $context = 'practice'): array
+{
+    if (!$correct) {
+        return [1, $context === 'review' ? SM_SRS_DAYS[1] : 0];
+    }
+    $next = min(5, max(1, $box) + 1);
+    return [$next, SM_SRS_DAYS[$next]];
+}
+
+/**
+ * Record answered questions: one session row, one attempt per answer and (except for placement tests) the review cards.
+ * Call inside the caller's transaction. Each answer: level, subject, topic, index, given, correct.
+ */
+function sm_record_answers(array $profile, string $kind, array $answers, array $scope = []): string
+{
+    $id = uuid7();
+    $correct = count(array_filter($answers, fn ($a) => $a['correct']));
+    $total = count($answers);
+    db_exec('INSERT INTO sm_practice_sessions (id, org_id, learner_id, kind, level_code, subject_code, topic_code, total, correct, pct) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $profile['org_id'], $profile['id'], $kind, $scope['level'] ?? null, $scope['subject'] ?? null, $scope['topic'] ?? null, $total, $correct,
+         $total ? (int) round(100 * $correct / $total) : 0]);
+    foreach ($answers as $a) {
+        $ref = sm_item_ref($a['level'], $a['subject'], $a['topic'], (int) $a['index']);
+        db_exec('INSERT INTO sm_attempts (id, org_id, learner_id, session_id, item_ref, context, given, is_correct) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+            [uuid7(), $profile['org_id'], $profile['id'], $id, $ref, $kind, $a['given'], (int) $a['correct']]);
+        if ($kind === 'diagnostic') {
+            continue;   // a placement test only places the learner; cards start when they practise
+        }
+        $card = db_one('SELECT box FROM sm_srs_cards WHERE learner_id = ? AND item_ref = ? FOR UPDATE', [$profile['id'], $ref]);
+        [$box, $days] = sm_srs_next($card === null ? ($a['correct'] ? 1 : 0) : (int) $card['box'], (bool) $a['correct'], $kind);
+        db_exec('INSERT INTO sm_srs_cards (learner_id, item_ref, org_id, level_code, subject_code, topic_code, item_index, box, due_at, reviews, lapses, last_correct)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? DAY), ?, ?, ?)
+                 ON DUPLICATE KEY UPDATE box = VALUES(box), due_at = VALUES(due_at), reviews = reviews + VALUES(reviews), lapses = lapses + VALUES(lapses), last_correct = VALUES(last_correct)',
+            [$profile['id'], $ref, $profile['org_id'], $a['level'], $a['subject'], $a['topic'], (int) $a['index'], $box, $days,
+             $kind === 'review' ? 1 : 0, $a['correct'] ? 0 : 1, (int) $a['correct']]);
+    }
+    return $id;
+}
+
+/** Does this learner (profile) have active consent and a relationship to study? Uses the always-open first topic. */
+function sm_may_study(?array $profile): bool
+{
+    return $profile !== null && can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => 0]);
+}
+
+/** Subjects that have lessons, for the placement test and roadmaps: [level => [subject code => title]]. */
+function sm_live_subjects(): array
+{
+    $out = [];
+    foreach (['elementary', 'middle-school', 'high-school', 'a-level'] as $level) {
+        foreach (glob(IQS_ROOT . "/content/studymate/$level/*/subject.json") ?: [] as $f) {
+            $s = sm_subject($level, basename(dirname($f)));
+            if ($s !== null && array_filter($s['topics'], 'sm_topic_has_content') !== []) {
+                $out[$level][$s['subject']] = $s['title'];
+            }
+        }
+        if (isset($out[$level])) {
+            asort($out[$level]);
+        }
+    }
+    return $out;
+}
+
+/** Placement-test questions: one per lesson topic (the second question, so it differs from the first one practised). */
+function sm_diagnostic_items(array $subject): array
+{
+    $out = [];
+    foreach ($subject['topics'] as $i => $t) {
+        if (!sm_topic_has_content($t)) {
+            continue;
+        }
+        $qi = min(1, count($t['practice']) - 1);
+        $out[] = ['topic_index' => $i, 'topic' => $t, 'item_index' => $qi, 'q' => $t['practice'][$qi]];
+        if (count($out) >= SM_DIAGNOSTIC_MAX) {
+            break;
+        }
+    }
+    return $out;
+}
+
+/**
+ * Mark a placement test and build the learner's roadmap for the subject: topics answered right are marked as known.
+ * @return array{ok:bool, error?:string, correct?:int, total?:int, pct?:int, known?:list<string>, gaps?:list<string>, results?:array, roadmap_id?:string}
+ */
+function sm_submit_diagnostic(?array $profile, string $level, string $subject, array $answers): array
+{
+    $s = sm_subject($level, $subject);
+    if ($profile === null) {
+        return ['ok' => false, 'error' => t('learner.no_profile')];
+    }
+    if ($s === null || ($items = sm_diagnostic_items($s)) === []) {
+        return ['ok' => false, 'error' => t('learner.topic_missing')];
+    }
+    if (!sm_may_study($profile)) {
+        return ['ok' => false, 'error' => t('learner.no_consent')];
+    }
+    if (count(array_filter($answers, fn ($a) => $a !== '' && $a !== null)) < count($items)) {
+        return ['ok' => false, 'error' => t('learner.answer_all')];
+    }
+    $results = [];
+    $known = [];
+    $gaps = [];
+    $rows = [];
+    foreach ($items as $k => $it) {
+        $given = (int) ($answers[$k] ?? -1);
+        $ok = $given === (int) $it['q']['answer'];
+        $results[$k] = ['given' => $given, 'correct' => $ok];
+        if ($ok) {
+            $known[] = $it['topic']['code'];
+        } else {
+            $gaps[] = $it['topic']['code'];
+        }
+        $rows[] = ['level' => $level, 'subject' => $subject, 'topic' => $it['topic']['code'], 'index' => $it['item_index'], 'given' => $given, 'correct' => $ok];
+    }
+    $roadmap = '';
+    db_tx(function () use ($profile, $level, $subject, $rows, $known, &$roadmap): void {
+        sm_record_answers($profile, 'diagnostic', $rows, ['level' => $level, 'subject' => $subject]);
+        $roadmap = sm_roadmap_build($profile, $level, $subject, $known, 'diagnostic');
+    });
+    $correct = count($known);
+    learning_event($profile, 'studymate', 'completed', 'diagnostic', "$level:$subject", true, (float) round(100 * $correct / count($items)), 0, ['subject' => $subject, 'level' => $level]);
+    return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => (int) round(100 * $correct / count($items)),
+            'known' => $known, 'gaps' => $gaps, 'results' => $results, 'roadmap_id' => $roadmap];
+}
+
+/**
+ * Build (or rebuild) the active roadmap for a subject. Known topics get one skipped practice step (the learner can still
+ * practise them); every other lesson topic gets a lesson step then a practice step. Call inside a transaction.
+ */
+function sm_roadmap_build(array $profile, string $level, string $subject, array $known, string $source): string
+{
+    $s = sm_subject($level, $subject) ?? ['topics' => []];
+    $old = db_one("SELECT id, version FROM sm_roadmaps WHERE learner_id = ? AND level_code = ? AND subject_code = ? AND status = 'active'", [$profile['id'], $level, $subject]);
+    if ($old !== null) {
+        db_exec("UPDATE sm_roadmaps SET status = 'archived' WHERE id = ?", [$old['id']]);
+    }
+    $id = uuid7();
+    db_exec('INSERT INTO sm_roadmaps (id, org_id, learner_id, level_code, subject_code, source, version) VALUES (?, ?, ?, ?, ?, ?, ?)',
+        [$id, $profile['org_id'], $profile['id'], $level, $subject, $source, $old === null ? 1 : (int) $old['version'] + 1]);
+    $pos = 0;
+    foreach ($s['topics'] as $t) {
+        if (!sm_topic_has_content($t)) {
+            continue;
+        }
+        if (in_array($t['code'], $known, true)) {
+            db_exec("INSERT INTO sm_roadmap_steps (roadmap_id, position, kind, topic_code, status) VALUES (?, ?, 'practice', ?, 'skipped')", [$id, ++$pos, $t['code']]);
+            continue;
+        }
+        db_exec("INSERT INTO sm_roadmap_steps (roadmap_id, position, kind, topic_code) VALUES (?, ?, 'lesson', ?)", [$id, ++$pos, $t['code']]);
+        db_exec("INSERT INTO sm_roadmap_steps (roadmap_id, position, kind, topic_code) VALUES (?, ?, 'practice', ?)", [$id, ++$pos, $t['code']]);
+    }
+    return $id;
+}
+
+/** Make a roadmap from the subject's topic order (no placement test). */
+function sm_roadmap_create(?array $profile, string $level, string $subject): array
+{
+    $live = sm_live_subjects();
+    if ($profile === null || !isset($live[$level][$subject])) {
+        return ['ok' => false, 'error' => t('learner.topic_missing')];
+    }
+    if (!sm_may_study($profile)) {
+        return ['ok' => false, 'error' => t('learner.no_consent')];
+    }
+    if (!learner_has_tier($profile['id'], 'pro')) {
+        return ['ok' => false, 'error' => t('learner.topic_locked')];
+    }
+    $id = '';
+    db_tx(function () use ($profile, $level, $subject, &$id): void {
+        $id = sm_roadmap_build($profile, $level, $subject, [], 'subject');
+    });
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Step state from progress: skipped stays skipped; a lesson is done once read; practice once the topic is mastered. */
+function sm_step_state(array $step, array $progress): string
+{
+    if ($step['status'] === 'skipped') {
+        return 'skipped';
+    }
+    $p = $progress[$step['topic_code']] ?? null;
+    $done = $step['kind'] === 'lesson' ? ($p['lesson_done_at'] ?? null) !== null : ($p['mastered_at'] ?? null) !== null;
+    return $done ? 'done' : 'todo';
+}
+
+/**
+ * The learner's active roadmaps with each step's state, the next step and progress.
+ * @return list<array{id:string, level:string, subject:array, source:string, steps:list<array>, next:?array, done:int, total:int}>
+ */
+function sm_roadmaps(array $profile): array
+{
+    $out = [];
+    foreach (db_all("SELECT * FROM sm_roadmaps WHERE learner_id = ? AND status = 'active' ORDER BY updated_at DESC", [$profile['id']]) as $rm) {
+        $s = sm_subject($rm['level_code'], $rm['subject_code']);
+        if ($s === null) {
+            continue;
+        }
+        $progress = sm_progress($profile['id'], $rm['level_code'], $rm['subject_code']);
+        $steps = [];
+        $next = null;
+        $done = 0;
+        foreach (db_all('SELECT * FROM sm_roadmap_steps WHERE roadmap_id = ? ORDER BY position', [$rm['id']]) as $st) {
+            [$i, $t] = sm_topic($s, $st['topic_code']);
+            if ($t === null) {
+                continue;
+            }
+            $state = sm_step_state($st, $progress);
+            $done += $state === 'todo' ? 0 : 1;
+            $row = ['kind' => $st['kind'], 'topic' => $t, 'index' => $i, 'state' => $state, 'open' => sm_can_open($profile, $i),
+                    'url' => sm_url($st['kind'] === 'lesson' ? 'lesson' : 'practice', $rm['level_code'], $rm['subject_code'], $t['code'])];
+            if ($state === 'todo' && $next === null) {
+                $row['state'] = 'next';
+                $next = $row;
+            }
+            $steps[] = $row;
+        }
+        $out[] = ['id' => $rm['id'], 'level' => $rm['level_code'], 'subject' => $s, 'source' => $rm['source'], 'steps' => $steps, 'next' => $next,
+                  'done' => $done, 'total' => count($steps)];
+    }
+    return $out;
+}
+
+/** Review cards due now that the learner can still open, with their questions (at most $limit). */
+function sm_review_due(array $profile, int $limit = SM_REVIEW_SET): array
+{
+    $out = [];
+    foreach (db_all('SELECT * FROM sm_srs_cards WHERE learner_id = ? AND due_at <= UTC_TIMESTAMP(3) ORDER BY box, due_at LIMIT 50', [$profile['id']]) as $c) {
+        $s = sm_subject($c['level_code'], $c['subject_code']);
+        [$i, $t] = $s ? sm_topic($s, $c['topic_code']) : [null, null];
+        $q = $t['practice'][(int) $c['item_index']] ?? null;
+        if ($q === null || !sm_can_open($profile, (int) $i)) {
+            continue;
+        }
+        $out[] = ['ref' => $c['item_ref'], 'box' => (int) $c['box'], 'level' => $c['level_code'], 'subject' => $s, 'topic' => $t, 'index' => (int) $c['item_index'], 'q' => $q];
+        if (count($out) >= $limit) {
+            break;
+        }
+    }
+    return $out;
+}
+
+/** How many review cards are due now (for the learner home and the review page). */
+function sm_review_due_count(string $learnerId): int
+{
+    return (int) (db_one('SELECT COUNT(*) AS n FROM sm_srs_cards WHERE learner_id = ? AND due_at <= UTC_TIMESTAMP(3)', [$learnerId])['n'] ?? 0);
+}
+
+/**
+ * Mark a review set. Answers are keyed by item_ref; only the learner's own due cards count.
+ * @return array{ok:bool, error?:string, correct?:int, total?:int, results?:array}
+ */
+function sm_submit_review(?array $profile, array $answers): array
+{
+    if (!sm_may_study($profile)) {
+        return ['ok' => false, 'error' => t($profile === null ? 'learner.no_profile' : 'learner.no_consent')];
+    }
+    if (!learner_has_tier($profile['id'], 'pro')) {
+        return ['ok' => false, 'error' => t('learner.topic_locked')];
+    }
+    $due = array_column(sm_review_due($profile, 50), null, 'ref');
+    $rows = [];
+    $results = [];
+    foreach ($answers as $ref => $given) {
+        if (!isset($due[$ref]) || $given === '' || $given === null) {
+            continue;
+        }
+        $c = $due[$ref];
+        $ok = (int) $given === (int) $c['q']['answer'];
+        $results[$ref] = ['given' => (int) $given, 'correct' => $ok, 'card' => $c];
+        $rows[] = ['level' => $c['level'], 'subject' => $c['subject']['subject'], 'topic' => $c['topic']['code'], 'index' => $c['index'], 'given' => (int) $given, 'correct' => $ok];
+    }
+    if ($rows === []) {
+        return ['ok' => false, 'error' => t('learner.answer_all')];
+    }
+    db_tx(fn () => sm_record_answers($profile, 'review', $rows));
+    $correct = count(array_filter($results, fn ($r) => $r['correct']));
+    learning_event($profile, 'studymate', 'completed', 'review', 'review', true, (float) round(100 * $correct / count($rows)), count($rows) * 30000, []);
+    return ['ok' => true, 'correct' => $correct, 'total' => count($rows), 'results' => $results];
 }

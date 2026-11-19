@@ -92,4 +92,46 @@ final class StudymateFunctionsTest extends TestCase
         $mastered = [$first => ['lesson_done_at' => '2026-11-01 10:00:00', 'mastered_at' => '2026-11-01 10:10:00']];
         $this->assertSame(14, sm_subject_pct($s, $mastered));   // 1 of 7 topics
     }
+    public function test_leitner_boxes(): void
+    {
+        $this->assertSame([2, 3], sm_srs_next(1, true));
+        $this->assertSame([5, 30], sm_srs_next(5, true), 'box 5 is the top');
+        $this->assertSame([1, 0], sm_srs_next(4, false, 'practice'), 'a wrong practice answer is due straight away');
+        $this->assertSame([1, 1], sm_srs_next(4, false, 'review'), 'a wrong review answer comes back tomorrow');
+        $this->assertSame([2, 3], sm_srs_next(0, true), 'a new card answered right starts in box 2');
+        $this->assertSame('middle-school/mathematics/ratio#2', sm_item_ref('middle-school', 'mathematics', 'ratio', 2));
+    }
+
+    public function test_placement_test_takes_one_question_per_lesson_topic(): void
+    {
+        $s = sm_subject('middle-school', 'mathematics');
+        $items = sm_diagnostic_items($s);
+        $live = array_filter($s['topics'], 'sm_topic_has_content');
+        $this->assertCount(min(SM_DIAGNOSTIC_MAX, count($live)), $items);
+        $this->assertSame(array_values(array_unique(array_column(array_column($items, 'topic'), 'code'))), array_column(array_column($items, 'topic'), 'code'));
+        foreach ($items as $it) {
+            $this->assertSame($it['topic']['practice'][$it['item_index']], $it['q']);
+        }
+        $this->assertSame([], sm_diagnostic_items(sm_subject('high-school', 'physics') ?? ['topics' => []]), 'no lessons, no placement test');
+    }
+
+    public function test_roadmap_step_state_follows_progress(): void
+    {
+        $lesson = ['kind' => 'lesson', 'topic_code' => 'a', 'status' => 'todo'];
+        $practice = ['kind' => 'practice', 'topic_code' => 'a', 'status' => 'todo'];
+        $this->assertSame('todo', sm_step_state($lesson, []));
+        $read = ['a' => ['lesson_done_at' => '2026-11-19 10:00:00', 'mastered_at' => null]];
+        $this->assertSame('done', sm_step_state($lesson, $read));
+        $this->assertSame('todo', sm_step_state($practice, $read));
+        $this->assertSame('done', sm_step_state($practice, ['a' => ['lesson_done_at' => null, 'mastered_at' => '2026-11-19 10:00:00']]));
+        $this->assertSame('skipped', sm_step_state(['status' => 'skipped'] + $practice, []));
+    }
+
+    public function test_live_subjects_are_those_with_lessons(): void
+    {
+        $live = sm_live_subjects();
+        $this->assertArrayHasKey('mathematics', $live['elementary']);
+        $this->assertArrayHasKey('basic-science', $live['middle-school']);
+        $this->assertArrayNotHasKey('high-school', $live, 'no High School subject has lessons yet');
+    }
 }

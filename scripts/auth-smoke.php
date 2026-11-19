@@ -572,6 +572,47 @@ if (db_available()) {
     check('demo learner sees upcoming live sessions', str_contains(get('/learn')['body'], 'BECE mock paper review'));
 }
 
+// 15b. Placement test, roadmaps and spaced review (step 1.2)
+if (db_available()) {
+    echo "Placement test, roadmap and review\n";
+    $subj = sm_subject('elementary', 'mathematics');
+    $items = sm_diagnostic_items($subj);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
+    check('placement test lists subjects with lessons', str_contains(get('/learn/studymate/diagnostic')['body'], 'Take the placement test'));
+    $diag = [];
+    foreach ($items as $k => $it) {
+        $diag[$k] = (string) ($k < 3 ? $it['q']['answer'] : ((int) $it['q']['answer'] + 1) % count($it['q']['options']));
+    }
+    $r = submit('/learn/studymate/diagnostic?level=elementary&subject=mathematics', '/handlers/studymate-diagnostic-submit', ['level' => 'elementary', 'subject' => 'mathematics', 'a' => $diag]);
+    check('Free learner finishes a placement test', str_contains($d = get(local((string) $r['location']))['body'], 'You got 3 of ' . count($items)) && str_contains($d, 'You already know'));
+    $prof = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
+    $rm = db_one("SELECT id FROM sm_roadmaps WHERE learner_id = ? AND subject_code = 'mathematics' AND status = 'active'", [$prof['id']]);
+    check('the placement test builds a roadmap with known topics skipped', $rm !== null
+        && (int) db_one("SELECT COUNT(*) AS n FROM sm_roadmap_steps WHERE roadmap_id = ? AND status = 'skipped'", [$rm['id']])['n'] === 3);
+    check('roadmap and review need Pro', str_contains(get('/learn/studymate/roadmap')['body'], 'This needs the') && str_contains(get('/learn/studymate/review')['body'], 'This needs the'));
+    submit('/learn/studymate/roadmap', '/handlers/studymate-roadmap-create', ['subject' => 'elementary/mathematics']);
+    check('Free learner cannot make a roadmap directly', db_one('SELECT status FROM sm_roadmaps WHERE id = ?', [$rm['id']])['status'] === 'active');
+    check('practised questions become review cards (right answers move up a box)', (int) db_one('SELECT COUNT(*) AS n FROM sm_srs_cards WHERE learner_id = ? AND box >= 2', [$prof['id']])['n'] >= 5);
+
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+    $r = submit('/learn/studymate/roadmap', '/handlers/studymate-roadmap-create', ['subject' => 'middle-school/basic-science']);
+    check('Elite learner makes a roadmap', str_contains($p = get('/learn/studymate/roadmap')['body'], 'Your roadmap is ready.') && str_contains($p, 'Basic Science') && str_contains($p, 'Next'));
+    $t = sm_subject('middle-school', 'basic-science')['topics'][2];
+    $wrong = array_map(fn ($q) => (string) $q['answer'], $t['practice']);
+    $wrong[0] = (string) (((int) $wrong[0] + 1) % count($t['practice'][0]['options']));
+    submit(sm_url('practice', 'middle-school', 'basic-science', $t['code']), '/handlers/studymate-practice-submit',
+        ['level' => 'middle-school', 'subject' => 'basic-science', 'topic' => $t['code'], 'a' => $wrong]);
+    $ref = sm_item_ref('middle-school', 'basic-science', $t['code'], 0);
+    check('the missed question is due for review', str_contains(get('/learn/studymate/review')['body'], e($t['practice'][0]['q'])));
+    submit('/learn/studymate/review', '/handlers/studymate-review-submit', ['a' => [$ref => (string) $t['practice'][0]['answer']]]);
+    check('the review is marked', str_contains(get('/learn/studymate/review')['body'], 'You got 1 of 1 right'));
+    $card = db_one('SELECT box, due_at > UTC_TIMESTAMP(3) AS later FROM sm_srs_cards WHERE learner_id = ? AND item_ref = ?', [$demo['id'], $ref]);
+    check('a right review answer moves the card to box 2, due later', (int) $card['box'] === 2 && (int) $card['later'] === 1);
+}
+
 // 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
 if (db_available()) {
     echo "Phone codes and class sign-in\n";

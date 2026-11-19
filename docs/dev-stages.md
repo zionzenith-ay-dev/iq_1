@@ -351,7 +351,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-131 files:
+133 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -407,9 +407,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/forgot-password.php` — Request password reset
 - `public/handlers/add-child.php` — POST handler: add child
 - `public/handlers/child-login.php` — POST handler: child login
+- `public/handlers/class-learner-add.php` — POST handler: class learner add
 - `public/handlers/class-login.php` — POST handler: class login
 - `public/handlers/device-revoke.php` — POST handler: device revoke
 - `public/handlers/forgot-password.php` — POST handler: forgot password
+- `public/handlers/login-phone.php` — POST handler: login phone
 - `public/handlers/login.php` — POST handler: login
 - `public/handlers/logout.php` — POST handler: logout
 - `public/handlers/parent-consent.php` — POST handler: parent consent
@@ -699,7 +701,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Diagnostic → roadmap → practice works on a 2 GB phone on 3G; mastery tested
 
-31 files:
+36 files:
 
 - `database/migrations/066_create_sm_roadmaps.sql` — Create table sm_roadmaps
 - `database/migrations/067_create_sm_roadmap_steps.sql` — Create table sm_roadmap_steps
@@ -720,6 +722,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/studymate/roadmaps.php` — JSON endpoint: studymate/roadmaps
 - `public/assets/js/lesson-player.js` — Lesson player, read-aloud, 240p
 - `public/assets/js/practice.js` — Practice autosave and hints
+- `public/handlers/studymate-diagnostic-submit.php` — POST handler: studymate diagnostic submit
+- `public/handlers/studymate-lesson-complete.php` — POST handler: studymate lesson complete
+- `public/handlers/studymate-practice-submit.php` — POST handler: studymate practice submit
+- `public/handlers/studymate-review-submit.php` — POST handler: studymate review submit
+- `public/handlers/studymate-roadmap-create.php` — POST handler: studymate roadmap create
 - `public/learn/studymate/diagnostic.php` — Adaptive placement test
 - `public/learn/studymate/index.php` — My subjects by level and progress
 - `public/learn/studymate/labs.php` — Interactive labs and simulations
@@ -737,7 +744,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Learner finishes Scratch and Python exercises offline; project submitted; portfolio approved
 
-49 files:
+50 files:
 
 - `content/techkids/app-design/README.md` — TechKids course: App Design (UI/UX and prototyping)
 - `content/techkids/business-development/README.md` — TechKids course: Business Development and Entrepreneurship
@@ -778,6 +785,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/pyodide-runner.js` — Run Python in a Web Worker
 - `public/assets/js/sandbox-preview.js` — HTML/JS sandbox iframe
 - `public/handlers/portfolio-visibility.php` — POST handler: portfolio visibility
+- `public/handlers/techkids-quiz-submit.php` — POST handler: techkids quiz submit
 - `public/learn/techkids/course.php` — Course modules: lessons, challenge and quiz
 - `public/learn/techkids/index.php` — TechKids courses: module 1 free, full courses in the plan tier
 - `public/learn/techkids/lab.php` — Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
@@ -1629,7 +1637,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Per-feature gates
 
-31 files:
+35 files:
 
 - `database/migrations/160_create_en_tutors.sql` — Create table en_tutors
 - `database/migrations/161_create_en_bookings.sql` — Create table en_bookings
@@ -1646,6 +1654,10 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/booking-create.php` — POST handler: booking create
 - `public/handlers/royalties-run.php` — POST handler: royalties run
 - `public/handlers/tutor-listing-save.php` — POST handler: tutor listing save
+- `public/handlers/tutor-session-cancel.php` — POST handler: tutor session cancel
+- `public/handlers/tutor-session-complete.php` — POST handler: tutor session complete
+- `public/handlers/tutor-session-rate.php` — POST handler: tutor session rate
+- `public/handlers/tutor-session-schedule.php` — POST handler: tutor session schedule
 - `public/handlers/tutor-subject-review.php` — POST handler: tutor subject review
 - `public/handlers/tutor-subject-save.php` — POST handler: tutor subject save
 - `public/handlers/tutor-unit-complete.php` — POST handler: tutor unit complete

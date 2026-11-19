@@ -113,7 +113,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PB-03 | Dashboards for every role — built: shells, menus and plan gates; left: account profile, notifications, data pages | ◐ | 0.8 | `config/dashboards.json` · `includes/dashboard_functions.php` |
 | PB-04 | Prepaid billing — left: refunds, VAT, reconciliation, reminders | ◐ | 0.9 | `includes/billing_functions.php` |
 | PB-05 | Admin, safeguarding and support consoles | ☐ | 0.10 | `includes/safeguarding_functions.php` · `includes/support_functions.php` |
-| PB-06 | StudyMate — left: diagnostic, roadmap, skill mastery, review, labs | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
+| PB-06 | StudyMate — built: lessons, practice, placement test, roadmaps, spaced review; left: skill mastery, labs, end-of-topic quizzes | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
 | PB-07 | TechKids — left: code labs, projects, portfolio, certificates | ◐ | 1.3 | `includes/techkids_functions.php` · `public/learn/techkids/course.php` |
 | PB-08 | Learner home and rewards — left: XP, badges, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` |
 | PB-09 | Parent dashboard and reports — left: overview, consent page, limits, weekly report | ◐ | 1.5 | `public/parent/children.php` · `public/parent/reports.php` · `includes/progress_functions.php` |
