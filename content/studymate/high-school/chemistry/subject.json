@@ -14,38 +14,60 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "particulate-nature-of-matter",
-      "title": "Particulate nature of matter"
+      "title": "Particulate nature of matter",
+      "summary": "States of matter, kinetic theory, separation techniques and gas laws.",
+      "minutes": 30
     },
     {
       "code": "atomic-structure-and-bonding",
-      "title": "Atomic structure and bonding"
+      "title": "Atomic structure and bonding",
+      "summary": "Atomic structure, the periodic table, and ionic, covalent and metallic bonding.",
+      "minutes": 30
     },
     {
       "code": "stoichiometry",
-      "title": "Stoichiometry"
+      "title": "Stoichiometry",
+      "summary": "The mole, chemical equations, reacting masses and volumes, and concentration.",
+      "minutes": 30
     },
     {
       "code": "acids-bases-and-salts",
-      "title": "Acids, bases and salts"
+      "title": "Acids, bases and salts",
+      "summary": "Properties of acids, bases and salts, pH, neutralisation and preparing salts.",
+      "minutes": 30
     },
     {
       "code": "redox-and-electrochemistry",
-      "title": "Redox and electrochemistry"
+      "title": "Redox and electrochemistry",
+      "summary": "Oxidation and reduction, electrolysis and electrochemical cells.",
+      "minutes": 30
     },
     {
       "code": "rates-and-equilibrium",
-      "title": "Rates and equilibrium"
+      "title": "Rates and equilibrium",
+      "summary": "Rates of reaction, energy changes and chemical equilibrium (Le Chatelier).",
+      "minutes": 30
     },
     {
       "code": "organic-chemistry",
-      "title": "Organic chemistry"
+      "title": "Organic chemistry",
+      "summary": "Hydrocarbons, functional groups, petroleum, polymers and simple organic reactions.",
+      "minutes": 30
     },
     {
       "code": "practical-chemistry",
-      "title": "Practical chemistry"
+      "title": "Practical chemistry",
+      "summary": "Titration, qualitative analysis and practical techniques for the practical paper.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

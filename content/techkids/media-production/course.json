@@ -1,0 +1,55 @@
+{
+  "slug": "media-production",
+  "title": "Media Production (video, audio, animation)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "storytelling-and-scripts",
+      "title": "Storytelling and scripts",
+      "summary": "Finding a story, writing a script and planning shots.",
+      "minutes": 40
+    },
+    {
+      "code": "phone-filming-basics",
+      "title": "Phone filming basics",
+      "summary": "Framing, light and steady filming with a phone.",
+      "minutes": 40
+    },
+    {
+      "code": "editing-video",
+      "title": "Editing video",
+      "summary": "Cutting, transitions, titles and pacing in a video editor.",
+      "minutes": 40
+    },
+    {
+      "code": "audio-recording-and-podcasts",
+      "title": "Audio recording and podcasts",
+      "summary": "Recording clean audio and producing a short podcast.",
+      "minutes": 40
+    },
+    {
+      "code": "animation-basics",
+      "title": "Animation basics",
+      "summary": "Stop-motion and simple 2D animation.",
+      "minutes": 40
+    },
+    {
+      "code": "explainer-videos",
+      "title": "Explainer videos",
+      "summary": "Making a clear explainer video on a school topic.",
+      "minutes": 40
+    },
+    {
+      "code": "online-safety-and-copyright",
+      "title": "Online safety and copyright",
+      "summary": "Consent, privacy, copyright and safe sharing of media.",
+      "minutes": 40
+    }
+  ]
+}

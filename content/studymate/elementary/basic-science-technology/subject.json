@@ -12,38 +12,60 @@
   "exams": [
     "Common Entrance"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "living-and-non-living-things",
-      "title": "Living and non-living things"
+      "title": "Living and non-living things",
+      "summary": "Tell living from non-living things using the signs of life: moving, feeding, growing and breathing.",
+      "minutes": 20
     },
     {
       "code": "plants-and-animals",
-      "title": "Plants and animals"
+      "title": "Plants and animals",
+      "summary": "Parts of plants and what they do, groups of animals, and how plants and animals depend on each other.",
+      "minutes": 20
     },
     {
       "code": "the-human-body-and-health",
-      "title": "The human body and health"
+      "title": "The human body and health",
+      "summary": "Body parts and senses, keeping clean, eating well and staying safe from common illnesses.",
+      "minutes": 20
     },
     {
       "code": "materials",
-      "title": "Materials"
+      "title": "Materials",
+      "summary": "Wood, metal, plastic, glass and fabric: their properties and the best material for each job.",
+      "minutes": 20
     },
     {
       "code": "energy-light-and-sound",
-      "title": "Energy, light and sound"
+      "title": "Energy, light and sound",
+      "summary": "Sources of energy, how light travels and makes shadows, and how sounds are made and heard.",
+      "minutes": 20
     },
     {
       "code": "weather-and-the-environment",
-      "title": "Weather and the environment"
+      "title": "Weather and the environment",
+      "summary": "Rainy and dry seasons, reading the weather, and caring for our surroundings.",
+      "minutes": 20
     },
     {
       "code": "simple-machines",
-      "title": "Simple machines"
+      "title": "Simple machines",
+      "summary": "Levers, wheels, pulleys and ramps that make work easier at home and on the farm.",
+      "minutes": 20
     },
     {
       "code": "basic-computer-studies",
-      "title": "Basic computer studies"
+      "title": "Basic computer studies",
+      "summary": "Parts of a computer, using a mouse and keyboard, and using devices safely.",
+      "minutes": 20
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -13,26 +13,42 @@
     "Common Entrance",
     "School placement tests"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "number-patterns",
-      "title": "Number patterns"
+      "title": "Number patterns",
+      "summary": "Find the rule in a number sequence and work out the next numbers.",
+      "minutes": 20
     },
     {
       "code": "missing-numbers",
-      "title": "Missing numbers"
+      "title": "Missing numbers",
+      "summary": "Find the missing number in boxes, grids and number sentences.",
+      "minutes": 20
     },
     {
       "code": "number-analogies",
-      "title": "Number analogies"
+      "title": "Number analogies",
+      "summary": "Spot how one pair of numbers is related and apply the same rule to a new pair.",
+      "minutes": 20
     },
     {
       "code": "simple-operations-puzzles",
-      "title": "Simple operations puzzles"
+      "title": "Simple operations puzzles",
+      "summary": "Solve puzzles that combine adding, subtracting, multiplying and dividing.",
+      "minutes": 20
     },
     {
       "code": "shape-patterns",
-      "title": "Shape patterns"
+      "title": "Shape patterns",
+      "summary": "Continue and complete patterns of shapes that turn, grow or repeat.",
+      "minutes": 20
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

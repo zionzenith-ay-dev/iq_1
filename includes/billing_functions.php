@@ -418,3 +418,20 @@ function billing_active_access(string $userId): array
     }
     return $rows;
 }
+
+/** Plan prices for showing on subject and course pages: monthly, and the 3/6/12-month totals. Null if not priced. */
+function plan_price_summary(string $tier): ?array
+{
+    $monthly = billing_price("plan.$tier", 1);
+    if ($monthly === null) {
+        return null;
+    }
+    $terms = [];
+    foreach ([3, 6, 12] as $m) {
+        $p = billing_price("plan.$tier", $m);
+        if ($p !== null) {
+            $terms[$m] = (int) $p['amount_minor'];
+        }
+    }
+    return ['tier' => $tier, 'name' => (string) $monthly['name'], 'monthly' => (int) $monthly['amount_minor'], 'terms' => $terms];
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "app-design",
+  "title": "App Design (UI/UX and prototyping)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "design-thinking",
+      "title": "Design thinking",
+      "summary": "Empathise, define, ideate, prototype and test: the design-thinking cycle.",
+      "minutes": 40
+    },
+    {
+      "code": "user-research-and-personas",
+      "title": "User research and personas",
+      "summary": "Interviewing users safely and turning findings into personas and needs.",
+      "minutes": 40
+    },
+    {
+      "code": "sketching-and-wireframes",
+      "title": "Sketching and wireframes",
+      "summary": "From paper sketches to low-fidelity wireframes for each screen.",
+      "minutes": 40
+    },
+    {
+      "code": "ui-basics-colour-type-icons",
+      "title": "UI basics: colour, type, icons",
+      "summary": "Colour, typography, icons and spacing that make screens clear.",
+      "minutes": 40
+    },
+    {
+      "code": "prototyping-flows",
+      "title": "Prototyping flows",
+      "summary": "Linking screens into clickable prototypes of real user journeys.",
+      "minutes": 40
+    },
+    {
+      "code": "usability-testing",
+      "title": "Usability testing",
+      "summary": "Running a usability test, observing problems and improving the design.",
+      "minutes": 40
+    },
+    {
+      "code": "accessibility-in-design",
+      "title": "Accessibility in design",
+      "summary": "Contrast, text size, touch targets and designing for every user.",
+      "minutes": 40
+    }
+  ]
+}

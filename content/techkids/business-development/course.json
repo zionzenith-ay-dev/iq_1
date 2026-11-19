@@ -1,0 +1,61 @@
+{
+  "slug": "business-development",
+  "title": "Business Development and Entrepreneurship",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "entrepreneurial-mindset",
+      "title": "Entrepreneurial mindset",
+      "summary": "Thinking like an entrepreneur: opportunity, resilience and learning from failure.",
+      "minutes": 40
+    },
+    {
+      "code": "finding-problems-worth-solving",
+      "title": "Finding problems worth solving",
+      "summary": "Spotting real problems in your school or community and checking they matter.",
+      "minutes": 40
+    },
+    {
+      "code": "customers-and-value",
+      "title": "Customers and value",
+      "summary": "Who the customer is, what they value and how to talk to them.",
+      "minutes": 40
+    },
+    {
+      "code": "business-model-canvas",
+      "title": "Business model canvas",
+      "summary": "Mapping a business idea on one page with the business model canvas.",
+      "minutes": 40
+    },
+    {
+      "code": "pricing-and-simple-finance-naira",
+      "title": "Pricing and simple finance (₦)",
+      "summary": "Costs, prices, profit and a simple cash plan in naira.",
+      "minutes": 40
+    },
+    {
+      "code": "sales-and-partnerships",
+      "title": "Sales and partnerships",
+      "summary": "Finding first customers, selling honestly and working with partners.",
+      "minutes": 40
+    },
+    {
+      "code": "pitching",
+      "title": "Pitching",
+      "summary": "Telling the story of your idea in a short, clear pitch.",
+      "minutes": 40
+    },
+    {
+      "code": "ethics-and-the-law",
+      "title": "Ethics and the law",
+      "summary": "Honest business, contracts, consumer rights and registering a business in Nigeria.",
+      "minutes": 40
+    }
+  ]
+}

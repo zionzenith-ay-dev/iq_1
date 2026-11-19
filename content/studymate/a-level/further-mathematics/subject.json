@@ -12,26 +12,42 @@
   "exams": [
     "A-Level (Cambridge, Pearson Edexcel)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "complex-numbers",
-      "title": "Complex numbers"
+      "title": "Complex numbers",
+      "summary": "Complex numbers, Argand diagrams, polar form and roots of unity.",
+      "minutes": 40
     },
     {
       "code": "matrices",
-      "title": "Matrices"
+      "title": "Matrices",
+      "summary": "Matrix transformations, determinants, inverses and eigen-style problems.",
+      "minutes": 40
     },
     {
       "code": "further-calculus",
-      "title": "Further calculus"
+      "title": "Further calculus",
+      "summary": "Further integration, series, polar coordinates and hyperbolic functions.",
+      "minutes": 40
     },
     {
       "code": "differential-equations",
-      "title": "Differential equations"
+      "title": "Differential equations",
+      "summary": "First- and second-order differential equations and modelling.",
+      "minutes": 40
     },
     {
       "code": "further-statistics-and-mechanics",
-      "title": "Further statistics and mechanics"
+      "title": "Further statistics and mechanics",
+      "summary": "Further probability distributions, hypothesis tests, momentum and circular motion.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -1,0 +1,55 @@
+{
+  "slug": "digital-marketing",
+  "title": "Digital Marketing for Young Entrepreneurs",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "marketing-basics",
+      "title": "Marketing basics",
+      "summary": "What marketing is, the marketing mix and customer journeys.",
+      "minutes": 40
+    },
+    {
+      "code": "brand-and-audience",
+      "title": "Brand and audience",
+      "summary": "Defining a brand, its voice and the audience it serves.",
+      "minutes": 40
+    },
+    {
+      "code": "content-planning",
+      "title": "Content planning",
+      "summary": "Planning content with a calendar and clear goals.",
+      "minutes": 40
+    },
+    {
+      "code": "social-media-simulated-safe",
+      "title": "Social media (simulated, safe)",
+      "summary": "Creating social posts in a safe, simulated environment with no real accounts.",
+      "minutes": 40
+    },
+    {
+      "code": "seo-basics",
+      "title": "SEO basics",
+      "summary": "How search engines rank pages and writing for search.",
+      "minutes": 40
+    },
+    {
+      "code": "measuring-results",
+      "title": "Measuring results",
+      "summary": "Reach, engagement and conversion: measuring what works.",
+      "minutes": 40
+    },
+    {
+      "code": "pitching",
+      "title": "Pitching",
+      "summary": "Presenting a marketing plan for a school or community project.",
+      "minutes": 40
+    }
+  ]
+}

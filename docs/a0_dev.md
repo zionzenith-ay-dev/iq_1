@@ -11,7 +11,7 @@
 ## Contents
 
 1. [Fixed decisions](#1-fixed-decisions-apply-to-every-step)
-2. [Timeline at a glance](#2-timeline-at-a-glance)
+2. [Timeline at a glance](#2-timeline-at-a-glance) and [build status, step by step](#2b-build-status-step-by-step-updated-19-nov-2026)
 3. [Phase 0 — Foundation (weeks 1–8)](#3-phase-0--foundation-weeks-18)
 4. [Phase 1 — MVP: StudyMate, TechKids, parents (weeks 9–20)](#4-phase-1--mvp-studymate-techkids-parents-weeks-920)
 5. [Launch — closed beta to general availability (weeks 17–22)](#5-launch--closed-beta-to-general-availability-weeks-1722)
@@ -83,6 +83,48 @@ gantt
 | 2 Exams, games, AI, EdNet v1 | 21–34 | 12 Apr – 18 Jul 2027 | ExamPrep mock improvement measurable; AI tutor passes the eval gate; EdNet v1 used by pilot schools |
 | 3 Compete and expand | 35–52 | 19 Jul – 21 Nov 2027 | Olympiad season 1 completed with integrity review; ≥ 5 schools complete an EdNet appraisal cycle |
 | 4 Ecosystem | Year 2 | From Nov 2027 | Per-feature gates |
+
+### 2b. Build status, step by step (updated 19 Nov 2026)
+
+Every step in build order. **✅ Done** = its "Done when" checks pass. **◐ Partly done** = usable parts are built and tested; the "Still to do" column is what remains. **☐ Not started** = only scaffold placeholders exist. Steps from later phases that were brought forward are shown in their own place in the order, marked *(brought forward)*. The next step to work on is the first one that is not ✅.
+
+| # | Step | Status | Built and tested | Still to do |
+|---|---|---|---|---|
+| 1 | 0.1 Docs and repository | ✅ Done | Every doc written; `scaffold.py` file plan (1,412 files, `--check`, `--orphans`); README; ADR-001–003 | — |
+| 2 | 0.2 Environment and CI | ◐ Partly done | Docker stack (Nginx, PHP-FPM, MariaDB 11.8, Redis, Mailpit), Makefile, Composer scripts, Option B for Nginx + PHP-FPM, XAMPP/Apache and the built-in server (all tested); smoke and end-to-end scripts | CI workflow (lint, PHPUnit, smoke on every PR) |
+| 3 | 0.3 Core includes | ◐ Partly done | bootstrap, db, security, i18n, view, features, validate, audit, events | `authz_functions.php` (`can()`), `scripts/check-architecture.php`, unit tests for each include |
+| 4 | 0.4 Foundation database | ✅ Done | 101 migrations applied (to 186), migrate/seed scripts with checksums, reference and demo seeds | — |
+| 5 | 0.5 Design system | ◐ Partly done | Tokens, components, public and dashboard layouts, SVG charts (strict CSP) | Band themes for ages 5–7 and 8–11, `/admin/ui` gallery, axe accessibility run |
+| 6 | 0.6 Public website | ✅ Done | All public pages, forms, SEO files; subject and course pages show topics, module descriptions and prices | — |
+| 7 | 0.7 Auth and consent | ◐ Nearly done | Email + password with verification, Google/Facebook/LinkedIn, guardian approval 13–17, reset, lockout, staff 2FA, child PIN/picture sign-in on trusted devices | Phone OTP; class-code sign-in (needs step 1.7) |
+| 8 | 0.8 Dashboards and account | ◐ Partly done | 14 role dashboards from `config/dashboards.json`, role switcher, account security, billing and achievements pages | Account profile, notifications, data export/delete pages; the remaining role pages (each built in its own step below) |
+| 9 | 0.9 Billing and entitlements | ◐ Nearly done | 3/6/12-month terms, Paystack initialise/verify/webhook, idempotent fulfilment, ledger, receipts, plan gates, course bookings, one-off items, mock gateway | Refunds, VAT lines, daily reconciliation job, renewal reminders |
+| 10 | 0.10 Admin, safeguarding, support | ☐ Not started | — | Admin users, orgs, catalogue, orders, refunds, feature switches; safeguarding queue; support desk |
+| 11 | 1.1 Curriculum and authoring studio | ◐ Partly done | Levels and subjects in the database; content as reviewed JSON files: 36 subjects (4 full, 32 with described topics), 23 TechKids courses (4 full, 19 with described modules); content validation tests | Skill graph and prerequisites, authoring studio with review workflow, item bank, licence checks; lessons for the outline subjects and courses |
+| 12 | 1.2 StudyMate | ◐ Partly done | Subjects by level, topic status, lessons with worked examples, practice with hints and explanations, mastery at 80%, Free taster (first topic of every subject) | Diagnostic, roadmap, BKT skill mastery, spaced review, labs, end-of-topic quizzes, AI helper (needs 2.3) |
+| 13 | 1.3 TechKids | ◐ Partly done | Catalogue for the learner's age, course pages, modules with lessons, code, challenge and quiz, progress and completion, Module 1 free | Code labs (Blockly, Scratch embed, Pyodide), projects and reviews, portfolio, certificates |
+| 14 | 1.4 Learner home, rewards, notifications | ◐ Partly done | `/learn` home: plan, streak, minutes, accuracy, continue, subjects, courses, live sessions | XP, coins and badges, weekly leagues, assignments page, notification centre and templates |
+| 15 | 1.5 Parent dashboard and weekly report | ◐ Partly done | Children, devices, reports with share links, billing, find-a-tutor and sessions | `/parent` overview and child page, consent page, wellbeing limits, weekly report job |
+| 16 | 1.6 PWA, offline, Android | ☐ Not started | — | Service worker, offline packs, sync API, Android wrapper |
+| 17 | 1.7 Classroom basics | ☐ Not started | — | Teacher classes, join codes, assignments, school home |
+| 18 | L.1–L.4 Launch (closed beta → GA, 19 Apr 2027) | ☐ Not started | — | Hardening and pen test, closed beta, launch checklist, general availability |
+| 19 | 2.1 ExamPrep | ☐ Not started | Public exam pages only | Mocks, CBT simulator, readiness report |
+| 20 | 2.2 Realtime and MindGames v1 | ◐ Started | Game and rating tables; MindGames reports read them | Realtime server, chess, Q-Maths, leagues, tournaments |
+| 21 | 2.3 Self-hosted AI platform | ☐ Not started | — | GPU servers, vLLM, safety classifier, AI tutor, eval gate |
+| 22 | 2.4 EdNet v1 | ◐ Partly done | 17 courses with quizzes, Ed25519-signed certificates, CPD log, staff progress, public verification | Teaching resources library, planner, lesson plans with AI, report comments, Teacher Pro |
+| 23 | 2.5 Schools at scale and bulk plans | ☐ Not started | Family plans sold through checkout | Seats, school invoicing, Flutterwave, school SSO |
+| 24 | 2.6 App and partner API | ☐ Not started | — | API helpers, tokens, OpenAPI, webhooks |
+| 25 | 2.7 Resource Hub | ◐ Started | One-off purchase of IQSkool eBooks and software | Library, reader, licence keys, affiliates |
+| 26 | 3.1 Olympiad | ◐ Started | Results tables, Olympiad reports, certificate verification | Registrations, contests, leaderboards, judging |
+| 27 | 3.2 Code runner and TechKids Elite/Genius | ☐ Not started | — | Sandboxed runner; lessons for Elite and Genius courses |
+| 28 | 3.3 Q-Code, word-tile game, Q-Lang | ☐ Not started | — | All three games |
+| 29 | 3.4 EdNet v2: appraisal and Ed-Connect | ◐ Partly done | Appraisal: framework, school cycles, self-review, evidence, goals, observations, sign-off, self-appraisal | Ed-Connect communities, mentoring, events, job board |
+| 30 | 3.5 Partner API and regional content | ☐ Not started | — | OneRoster, LTI, developer portal, other curricula, non-NGN prices |
+| 31 | 3.6 Production areas | ☐ Not started | Docs written | Release, observability, privacy, billing and capacity checks recorded |
+| 32 | 4.1 Tutor marketplace *(brought forward)* | ◐ Mostly done | Top 3/10/20% eligibility, listings, matching, 3/6-month bookings, monthly payouts, tutor StudyMate subjects with review and royalties, sessions (schedule, complete, cancel), week schedule, learner progress, ratings | Video sessions, payouts through Paystack Transfers, tutor KYC, reminders |
+| 33 | 4.2–4.8 Ecosystem | ☐ Not started | — | Creator marketplace, CPD accreditation, eBook Hub, Multi-Student Hub, offline hub, learned recommendations, scale-outs |
+
+**Plan rule (decided 19 Nov 2026):** on Free, the first topic of every StudyMate subject and Module 1 of every TechKids course are open as tasters. Paid plans open the rest (StudyMate from Pro; TechKids at the course's tier). Labs, activities and end-of-topic quizzes are added later to the same topics and modules.
 
 ---
 
@@ -601,20 +643,4 @@ A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
 
 ### Status tracker
 
-| Step | Status | Notes |
-|---|---|---|
-| 0.1 Docs and repo | ✅ Done | `scaffold.py` (1,360 files), every doc filled, README, legacy pages in `legacy/`, ADR-001–003 |
-| 0.2 Environment and CI | ◐ In progress | Docker stack, Makefile, dev router, smoke test done ([local-setup.md](./local-setup.md)); CI workflow still a template |
-| 0.3 Core includes | ◐ In progress | bootstrap, db, security, i18n, view, features, validate, audit, events done; unit tests to write |
-| 0.4 Foundation database | ✅ Done | 62 migrations applied on MariaDB 11.8; migrate/seed scripts; reference seeds |
-| 0.5 Design system | ◐ In progress | Tokens, components and public layouts done; band themes and `/admin/ui` gallery to do |
-| 0.6 Public website | ✅ Done | All public pages, contact and school-demo forms; smoke test passes (74 URLs incl. sign-in pages) |
-| 0.7 Auth and consent | ◐ Nearly done | Email + password with verification; Google/Facebook/LinkedIn with verified ID tokens, account linking; guardian approval (13–17); reset; lockout; staff TOTP 2FA; **0.7b child PIN/picture sign-in on trusted devices**; demo accounts. Phone OTP and class-code login (needs 1.7 classes) to do |
-| 0.8 Dashboards and account | ◐ In progress | Premium sidebar dashboards for 14 roles + account pages (164 pages from `config/dashboards.json`), role switcher; page tools to build |
-| 0.9 Billing and entitlements | ◐ Nearly done | 3/6/12-month terms, Paystack checkout (initialise, verify, signed webhook, idempotent), ledger, receipts, plan gates for StudyMate/ExamPrep/MindGames/Olympiad/TechKids, paid course bookings, one-off Resource Hub items, billing pages, local mock gateway. Refunds, VAT lines and reconciliation job to do |
-| 0.10 Admin, safeguarding, support | ☐ | |
-| 1.1–1.7 MVP | ◐ Started | 1.5: study, MindGames and Olympiad **reports** with print and expiring share links (reading demo activity until modules write events) |
-| L.1–L.4 Launch | ☐ | |
-| 2.1–2.7 Phase 2 | ◐ Started | 2.4: **EdNet courses** — 17 live courses (educators, parents, school leaders, children’s homes, special needs, management), quizzes, signed certificates, CPD log, public verification. Resource Hub library and affiliates (2.7) to do |
-| 4.x Tutor marketplace | ◐ Brought forward | Top 3/10/20% appraised tutors with required courses: live tutoring matching and 3/6-month bookings, monthly payouts, tutor StudyMate subjects with review and royalties. Session scheduling and payouts via Paystack Transfers to do |
-| 3.1–3.6 Phase 3 | ◐ Started | 3.4: **EdNet appraisal** — framework, school cycles, self-review, evidence, goals, observations, appraiser sign-off, self-appraisal. 3.1 Olympiad results read for reports and certificate verification |
+The status of every step, in build order, is in [§2b](#2b-build-status-step-by-step-updated-19-nov-2026). Update it in the same pull request that finishes a step.

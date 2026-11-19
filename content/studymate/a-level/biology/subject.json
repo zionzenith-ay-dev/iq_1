@@ -14,34 +14,54 @@
     "JUPEB",
     "IJMB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "biological-molecules",
-      "title": "Biological molecules"
+      "title": "Biological molecules",
+      "summary": "Carbohydrates, lipids, proteins, enzymes and nucleic acids.",
+      "minutes": 40
     },
     {
       "code": "cells",
-      "title": "Cells"
+      "title": "Cells",
+      "summary": "Cell ultrastructure, membranes, transport and the cell cycle.",
+      "minutes": 40
     },
     {
       "code": "exchange-and-transport",
-      "title": "Exchange and transport"
+      "title": "Exchange and transport",
+      "summary": "Gas exchange, mass transport in plants and animals, and the heart.",
+      "minutes": 40
     },
     {
       "code": "genetics-and-evolution",
-      "title": "Genetics and evolution"
+      "title": "Genetics and evolution",
+      "summary": "DNA, protein synthesis, inheritance, natural selection and speciation.",
+      "minutes": 40
     },
     {
       "code": "energy-transfers",
-      "title": "Energy transfers"
+      "title": "Energy transfers",
+      "summary": "Photosynthesis, respiration and energy flow through ecosystems.",
+      "minutes": 40
     },
     {
       "code": "ecology",
-      "title": "Ecology"
+      "title": "Ecology",
+      "summary": "Populations, succession, nutrient cycles and conservation.",
+      "minutes": 40
     },
     {
       "code": "practical-skills",
-      "title": "Practical skills"
+      "title": "Practical skills",
+      "summary": "Required practicals, investigation design and statistical tests.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

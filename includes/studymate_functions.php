@@ -241,6 +241,9 @@ function sm_validate_content(): array
             $problems[] = "$name: duplicate topic codes";
         }
         foreach ($d['topics'] as $t) {
+            if (mb_strlen((string) ($t['summary'] ?? '')) < 20 || empty($t['minutes'])) {
+                $problems[] = "$name/{$t['code']}: every topic needs a description and minutes";
+            }
             if ($d['status'] === 'full' && !sm_topic_has_content($t)) {
                 $problems[] = "$name/{$t['code']}: full subject topic without lesson and practice";
             }

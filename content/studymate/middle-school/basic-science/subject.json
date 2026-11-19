@@ -13,6 +13,11 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
+  ],
   "topics": [
     {
       "code": "living-things-and-cells",

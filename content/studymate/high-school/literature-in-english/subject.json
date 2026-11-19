@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "prose",
-      "title": "Prose"
+      "title": "Prose",
+      "summary": "Plot, character, setting, theme and narrative technique in novels and short stories.",
+      "minutes": 30
     },
     {
       "code": "drama",
-      "title": "Drama"
+      "title": "Drama",
+      "summary": "Types of drama, dramatic techniques and analysing plays.",
+      "minutes": 30
     },
     {
       "code": "poetry-african-and-non-african",
-      "title": "Poetry (African and non-African)"
+      "title": "Poetry (African and non-African)",
+      "summary": "Reading African and non-African poems for theme, imagery, sound and form.",
+      "minutes": 30
     },
     {
       "code": "literary-terms",
-      "title": "Literary terms"
+      "title": "Literary terms",
+      "summary": "Figures of speech and literary terms with examples for the objective paper.",
+      "minutes": 30
     },
     {
       "code": "set-texts-current-syllabus",
-      "title": "Set texts (current syllabus)"
+      "title": "Set texts (current syllabus)",
+      "summary": "Close study of the prose, drama and poetry set for the current WAEC and NECO syllabus.",
+      "minutes": 30
     },
     {
       "code": "essay-technique",
-      "title": "Essay technique"
+      "title": "Essay technique",
+      "summary": "Planning and writing literature essays with quotations and analysis.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -13,38 +13,60 @@
     "WAEC (WASSCE)",
     "NECO"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "sets-and-logic",
-      "title": "Sets and logic"
+      "title": "Sets and logic",
+      "summary": "Set operations, Venn diagrams, logic statements and truth tables.",
+      "minutes": 30
     },
     {
       "code": "functions",
-      "title": "Functions"
+      "title": "Functions",
+      "summary": "Domain, range, composite and inverse functions and their graphs.",
+      "minutes": 30
     },
     {
       "code": "polynomials",
-      "title": "Polynomials"
+      "title": "Polynomials",
+      "summary": "Remainder and factor theorems, roots of polynomials and partial fractions.",
+      "minutes": 30
     },
     {
       "code": "matrices-and-determinants",
-      "title": "Matrices and determinants"
+      "title": "Matrices and determinants",
+      "summary": "Matrix operations, determinants, inverses and solving simultaneous equations.",
+      "minutes": 30
     },
     {
       "code": "vectors",
-      "title": "Vectors"
+      "title": "Vectors",
+      "summary": "Vectors in two dimensions, scalar product and applications to geometry.",
+      "minutes": 30
     },
     {
       "code": "calculus",
-      "title": "Calculus"
+      "title": "Calculus",
+      "summary": "Differentiation and integration with applications to rates, maxima and areas.",
+      "minutes": 30
     },
     {
       "code": "statics-and-dynamics",
-      "title": "Statics and dynamics"
+      "title": "Statics and dynamics",
+      "summary": "Forces in equilibrium, moments, motion in a straight line and Newton’s laws.",
+      "minutes": 30
     },
     {
       "code": "probability-distributions",
-      "title": "Probability distributions"
+      "title": "Probability distributions",
+      "summary": "Binomial and normal distributions, permutations and combinations.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

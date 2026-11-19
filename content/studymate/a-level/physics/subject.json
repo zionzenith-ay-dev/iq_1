@@ -14,34 +14,54 @@
     "JUPEB",
     "IJMB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "mechanics",
-      "title": "Mechanics"
+      "title": "Mechanics",
+      "summary": "Kinematics, dynamics, momentum, energy and circular motion.",
+      "minutes": 40
     },
     {
       "code": "materials",
-      "title": "Materials"
+      "title": "Materials",
+      "summary": "Stress, strain, the Young modulus and material properties.",
+      "minutes": 40
     },
     {
       "code": "waves",
-      "title": "Waves"
+      "title": "Waves",
+      "summary": "Progressive and stationary waves, interference, diffraction and optics.",
+      "minutes": 40
     },
     {
       "code": "electricity",
-      "title": "Electricity"
+      "title": "Electricity",
+      "summary": "Circuits, resistivity, internal resistance and capacitors.",
+      "minutes": 40
     },
     {
       "code": "fields",
-      "title": "Fields"
+      "title": "Fields",
+      "summary": "Gravitational, electric and magnetic fields and electromagnetic induction.",
+      "minutes": 40
     },
     {
       "code": "nuclear-and-particle-physics",
-      "title": "Nuclear and particle physics"
+      "title": "Nuclear and particle physics",
+      "summary": "Radioactivity, nuclear energy, particles and fundamental forces.",
+      "minutes": 40
     },
     {
       "code": "practical-skills",
-      "title": "Practical skills"
+      "title": "Practical skills",
+      "summary": "Required practicals, uncertainties and graph analysis.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -14,34 +14,54 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "measurement-and-units",
-      "title": "Measurement and units"
+      "title": "Measurement and units",
+      "summary": "Fundamental and derived quantities, units, dimensions and measuring instruments.",
+      "minutes": 30
     },
     {
       "code": "motion-and-forces",
-      "title": "Motion and forces"
+      "title": "Motion and forces",
+      "summary": "Motion graphs, equations of motion, Newton’s laws, momentum and projectiles.",
+      "minutes": 30
     },
     {
       "code": "work-energy-and-power",
-      "title": "Work, energy and power"
+      "title": "Work, energy and power",
+      "summary": "Work, kinetic and potential energy, power, machines and efficiency.",
+      "minutes": 30
     },
     {
       "code": "heat",
-      "title": "Heat"
+      "title": "Heat",
+      "summary": "Temperature, thermal expansion, heat capacity, latent heat and gas laws.",
+      "minutes": 30
     },
     {
       "code": "waves-light-and-sound",
-      "title": "Waves, light and sound"
+      "title": "Waves, light and sound",
+      "summary": "Wave properties, reflection and refraction of light, lenses, sound and resonance.",
+      "minutes": 30
     },
     {
       "code": "electricity-and-magnetism",
-      "title": "Electricity and magnetism"
+      "title": "Electricity and magnetism",
+      "summary": "Current electricity, Ohm’s law, magnetism and electromagnetic induction.",
+      "minutes": 30
     },
     {
       "code": "modern-physics",
-      "title": "Modern physics"
+      "title": "Modern physics",
+      "summary": "The atom, radioactivity, nuclear reactions, the photoelectric effect and electronics basics.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -1,0 +1,55 @@
+{
+  "slug": "graphics-design",
+  "title": "Graphics Design",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "design-principles",
+      "title": "Design principles",
+      "summary": "Balance, contrast, alignment, repetition and white space.",
+      "minutes": 40
+    },
+    {
+      "code": "colour-theory",
+      "title": "Colour theory",
+      "summary": "The colour wheel, palettes and colour meaning.",
+      "minutes": 40
+    },
+    {
+      "code": "typography",
+      "title": "Typography",
+      "summary": "Choosing and pairing fonts for readable designs.",
+      "minutes": 40
+    },
+    {
+      "code": "shapes-and-vector-drawing",
+      "title": "Shapes and vector drawing",
+      "summary": "Drawing with shapes, paths and vectors.",
+      "minutes": 40
+    },
+    {
+      "code": "images-and-photo-editing",
+      "title": "Images and photo editing",
+      "summary": "Cropping, adjusting and retouching photos responsibly.",
+      "minutes": 40
+    },
+    {
+      "code": "branding-and-logos",
+      "title": "Branding and logos",
+      "summary": "Designing a logo and simple brand guide.",
+      "minutes": 40
+    },
+    {
+      "code": "posters-and-social-media-graphics",
+      "title": "Posters and social media graphics",
+      "summary": "Posters, flyers and social graphics for a real cause.",
+      "minutes": 40
+    }
+  ]
+}

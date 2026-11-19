@@ -14,46 +14,72 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "number-and-numeration",
-      "title": "Number and numeration"
+      "title": "Number and numeration",
+      "summary": "Number bases, fractions, decimals, approximation, standard form and modular arithmetic.",
+      "minutes": 30
     },
     {
       "code": "indices-and-logarithms",
-      "title": "Indices and logarithms"
+      "title": "Indices and logarithms",
+      "summary": "Laws of indices, logarithms and surds.",
+      "minutes": 30
     },
     {
       "code": "algebra-equations-quadratics-inequalities",
-      "title": "Algebra: equations, quadratics, inequalities"
+      "title": "Algebra: equations, quadratics, inequalities",
+      "summary": "Linear, quadratic and simultaneous equations, and inequalities with graphs.",
+      "minutes": 30
     },
     {
       "code": "sequences-and-series",
-      "title": "Sequences and series"
+      "title": "Sequences and series",
+      "summary": "Arithmetic and geometric progressions and their sums.",
+      "minutes": 30
     },
     {
       "code": "coordinate-geometry",
-      "title": "Coordinate geometry"
+      "title": "Coordinate geometry",
+      "summary": "Gradient, distance, midpoint and the equation of a straight line.",
+      "minutes": 30
     },
     {
       "code": "trigonometry",
-      "title": "Trigonometry"
+      "title": "Trigonometry",
+      "summary": "Trigonometric ratios, bearings, angles of elevation and depression, sine and cosine rules.",
+      "minutes": 30
     },
     {
       "code": "mensuration",
-      "title": "Mensuration"
+      "title": "Mensuration",
+      "summary": "Areas and volumes of plane shapes and solids, arcs, sectors and the earth as a sphere.",
+      "minutes": 30
     },
     {
       "code": "statistics-and-probability",
-      "title": "Statistics and probability"
+      "title": "Statistics and probability",
+      "summary": "Measures of centre and spread, frequency graphs and probability.",
+      "minutes": 30
     },
     {
       "code": "vectors-and-matrices-intro",
-      "title": "Vectors and matrices (intro)"
+      "title": "Vectors and matrices (intro)",
+      "summary": "Introduction to vectors and matrices: addition, scalar multiplication and determinants.",
+      "minutes": 30
     },
     {
       "code": "calculus-intro",
-      "title": "Calculus (intro)"
+      "title": "Calculus (intro)",
+      "summary": "Introduction to differentiation and its use for gradients and turning points.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

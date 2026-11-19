@@ -37,6 +37,16 @@ public_page(['key' => 'studymate-level', 'title' => $title . ' | IQSkool', 'desc
     <?php view('partials/section-head', ['title' => t('marketing.module.how_title')]); view('partials/steps', ['items' => t_list('marketing.studymate.how')]); ?>
   </div>
 </div></section>
+<section class="section"><div class="container">
+  <?php view('partials/section-head', ['title' => t('marketing.level.subject_details')]); ?>
+  <div class="grid grid--3"><?php foreach ($level['subjects'] as $sub): $c = sm_subject($level['code'], $sub['code']); if ($c === null) { continue; } ?>
+    <details class="card"><summary><strong><?= e($c['title']) ?></strong> <span class="badge badge--<?= $c['status'] === 'full' ? 'own' : 'muted' ?>"><?= e(t('learner.status_' . $c['status'])) ?></span>
+      <br><span class="muted"><?= e($c['summary']) ?></span></summary>
+      <ol><?php foreach ($c['topics'] as $tp): ?><li><strong><?= e($tp['title']) ?></strong><?= !empty($tp['summary']) ? ' — ' . e($tp['summary']) : '' ?></li><?php endforeach; ?></ol>
+    </details>
+  <?php endforeach; ?></div>
+  <p class="muted"><?= e(t('learner.price_free') . ' ' . t('learner.price_free_subject')) ?> <?= e(t('learner.price_family')) ?> <a href="/pricing"><?= e(t('marketing.level.see_prices')) ?></a></p>
+</div></section>
 <?php endif;
     view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
 });

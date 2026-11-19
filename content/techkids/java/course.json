@@ -1,0 +1,61 @@
+{
+  "slug": "java",
+  "title": "Java Programming",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "java-setup-and-syntax",
+      "title": "Java setup and syntax",
+      "summary": "Installing tools, the structure of a Java program and printing output.",
+      "minutes": 40
+    },
+    {
+      "code": "variables-types-and-control-flow",
+      "title": "Variables, types and control flow",
+      "summary": "Types, variables, operators, if statements and loops.",
+      "minutes": 40
+    },
+    {
+      "code": "methods",
+      "title": "Methods",
+      "summary": "Writing and calling methods with parameters and return values.",
+      "minutes": 40
+    },
+    {
+      "code": "classes-and-objects",
+      "title": "Classes and objects",
+      "summary": "Designing classes, creating objects and encapsulation.",
+      "minutes": 40
+    },
+    {
+      "code": "inheritance-and-interfaces",
+      "title": "Inheritance and interfaces",
+      "summary": "Reusing code with inheritance, polymorphism and interfaces.",
+      "minutes": 40
+    },
+    {
+      "code": "collections",
+      "title": "Collections",
+      "summary": "Lists, maps and sets from the collections framework.",
+      "minutes": 40
+    },
+    {
+      "code": "exceptions-and-testing",
+      "title": "Exceptions and testing",
+      "summary": "Handling errors with exceptions and testing with JUnit.",
+      "minutes": 40
+    },
+    {
+      "code": "mini-project",
+      "title": "Mini project",
+      "summary": "A small console or desktop application built end to end.",
+      "minutes": 40
+    }
+  ]
+}

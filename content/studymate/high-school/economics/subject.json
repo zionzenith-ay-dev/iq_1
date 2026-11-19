@@ -14,38 +14,60 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "basic-concepts",
-      "title": "Basic concepts"
+      "title": "Basic concepts",
+      "summary": "Scarcity, choice, opportunity cost, economic systems and basic tools of analysis.",
+      "minutes": 30
     },
     {
       "code": "demand-and-supply",
-      "title": "Demand and supply"
+      "title": "Demand and supply",
+      "summary": "Demand, supply, equilibrium price, elasticity and price control.",
+      "minutes": 30
     },
     {
       "code": "production-and-costs",
-      "title": "Production and costs"
+      "title": "Production and costs",
+      "summary": "Factors of production, costs, revenue and the theory of the firm.",
+      "minutes": 30
     },
     {
       "code": "market-structures",
-      "title": "Market structures"
+      "title": "Market structures",
+      "summary": "Perfect competition, monopoly and other market structures.",
+      "minutes": 30
     },
     {
       "code": "money-and-banking",
-      "title": "Money and banking"
+      "title": "Money and banking",
+      "summary": "Functions of money, inflation, commercial and central banks and the money market.",
+      "minutes": 30
     },
     {
       "code": "national-income",
-      "title": "National income"
+      "title": "National income",
+      "summary": "Measuring national income, GDP, and the uses and limits of national income data.",
+      "minutes": 30
     },
     {
       "code": "public-finance",
-      "title": "Public finance"
+      "title": "Public finance",
+      "summary": "Government revenue, expenditure, taxation, budgets and public debt.",
+      "minutes": 30
     },
     {
       "code": "international-trade",
-      "title": "International trade"
+      "title": "International trade",
+      "summary": "Why countries trade, balance of payments, exchange rates and trade organisations.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

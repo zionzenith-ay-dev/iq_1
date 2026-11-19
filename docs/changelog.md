@@ -6,6 +6,8 @@
 ## Unreleased
 
 ### Added
+- **Every subject and course is ready to subscribe to:** all 200+ topics of the 32 outline subjects and all 140 modules of the 19 outline TechKids courses have a description and time estimate. Subject and course pages show the price and access panel (Free taster, plan prices for 3/6/12 months, family plans) and what comes later (lessons, labs, activities, quizzes). Public level and course pages list topics and modules with descriptions.
+- **Build status, step by step:** `docs/a0_dev.md` §2b lists every step in order, marked done, partly done or not started, with what is built and what is left.
 - **Learner dashboard core:** `/learn` home (plan, streak, minutes, accuracy, continue where you left off, subjects, courses, live sessions); StudyMate subjects by level, topic lessons with worked examples, practice with hints and explanations, mastery at 80%; TechKids catalogue for the learner's age, course pages and modules with code, a challenge and a quiz. Free opens the first topic and Module 1 everywhere.
 - **Content:** 4 full StudyMate subjects (Elementary Mathematics and English, Middle School Mathematics and Basic Science: 33 topics, 165 practice questions) and 4 full TechKids courses (Scratch, Python, Web Design, Data Analysis: 29 modules, 87 quiz questions); summary, outcomes, exams and topics for the other 32 subjects.
 - **Tutor dashboard core:** schedule, complete (notes, homework) and cancel live sessions; week schedule; learners' 30-day progress; reviews and ratings from parents. Migrations 074, 185, 186 and demo seeds.

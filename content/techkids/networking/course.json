@@ -1,0 +1,61 @@
+{
+  "slug": "networking",
+  "title": "Computer Networking",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "how-data-travels",
+      "title": "How data travels",
+      "summary": "Packets, the OSI and TCP/IP models and how data travels.",
+      "minutes": 40
+    },
+    {
+      "code": "network-devices",
+      "title": "Network devices",
+      "summary": "Hubs, switches, routers, access points and what each does.",
+      "minutes": 40
+    },
+    {
+      "code": "ip-addressing-and-subnetting",
+      "title": "IP addressing and subnetting",
+      "summary": "IPv4 addresses, subnet masks and subnetting practice.",
+      "minutes": 40
+    },
+    {
+      "code": "switching-and-routing",
+      "title": "Switching and routing",
+      "summary": "How switches forward frames and routers choose paths.",
+      "minutes": 40
+    },
+    {
+      "code": "wi-fi-and-wireless-security",
+      "title": "Wi-Fi and wireless security",
+      "summary": "Wireless standards, coverage and securing Wi-Fi.",
+      "minutes": 40
+    },
+    {
+      "code": "dns-dhcp-and-web-services",
+      "title": "DNS, DHCP and web services",
+      "summary": "How DNS, DHCP and web servers make the internet usable.",
+      "minutes": 40
+    },
+    {
+      "code": "troubleshooting-tools",
+      "title": "Troubleshooting tools",
+      "summary": "Ping, traceroute and other tools to find and fix faults.",
+      "minutes": 40
+    },
+    {
+      "code": "network-security-basics",
+      "title": "Network security basics",
+      "summary": "Firewalls, segmentation and protecting a small network.",
+      "minutes": 40
+    }
+  ]
+}

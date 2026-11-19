@@ -1,0 +1,61 @@
+{
+  "slug": "ai-engineering",
+  "title": "AI Engineering",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "what-is-ai",
+      "title": "What is AI",
+      "summary": "What AI is and isn’t, where it is used in Nigeria and the world, and how machines learn from examples.",
+      "minutes": 40
+    },
+    {
+      "code": "data-for-ai",
+      "title": "Data for AI",
+      "summary": "Collecting, labelling and splitting data; why data quality decides model quality.",
+      "minutes": 40
+    },
+    {
+      "code": "classical-ml",
+      "title": "Classical ML",
+      "summary": "Decision trees, k-nearest neighbours and linear models trained on small datasets.",
+      "minutes": 40
+    },
+    {
+      "code": "neural-networks-basics",
+      "title": "Neural networks basics",
+      "summary": "Neurons, layers, training and overfitting, with a small image classifier.",
+      "minutes": 40
+    },
+    {
+      "code": "language-models-and-prompts-self-hosted",
+      "title": "Language models and prompts (self-hosted)",
+      "summary": "How language models work, writing good prompts and using IQSkool’s self-hosted models safely.",
+      "minutes": 40
+    },
+    {
+      "code": "evaluation-and-bias",
+      "title": "Evaluation and bias",
+      "summary": "Measuring accuracy, testing for bias and fairness across groups.",
+      "minutes": 40
+    },
+    {
+      "code": "responsible-ai",
+      "title": "Responsible AI",
+      "summary": "Privacy, consent, safety and the rules for building AI responsibly.",
+      "minutes": 40
+    },
+    {
+      "code": "capstone",
+      "title": "Capstone",
+      "summary": "Plan, build, evaluate and present a small AI project.",
+      "minutes": 40
+    }
+  ]
+}

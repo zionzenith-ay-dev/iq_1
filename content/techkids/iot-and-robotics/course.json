@@ -1,0 +1,67 @@
+{
+  "slug": "iot-and-robotics",
+  "title": "IoT and Robotics (virtual and kits)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "what-is-a-robot-what-is-iot",
+      "title": "What is a robot; what is IoT",
+      "summary": "What robots and connected devices are and how they sense, decide and act.",
+      "minutes": 40
+    },
+    {
+      "code": "microcontrollers-and-circuits-simulated-first",
+      "title": "Microcontrollers and circuits (simulated first)",
+      "summary": "Microcontrollers, LEDs, resistors and circuits, built in a simulator first.",
+      "minutes": 40
+    },
+    {
+      "code": "motors-and-movement",
+      "title": "Motors and movement",
+      "summary": "Controlling DC and servo motors to make things move.",
+      "minutes": 40
+    },
+    {
+      "code": "sensors-and-data",
+      "title": "Sensors and data",
+      "summary": "Reading light, distance and temperature sensors and logging the data.",
+      "minutes": 40
+    },
+    {
+      "code": "algorithms-line-following-obstacle-avoidance",
+      "title": "Algorithms: line following, obstacle avoidance",
+      "summary": "Programming line following and obstacle avoidance.",
+      "minutes": 40
+    },
+    {
+      "code": "connecting-devices-wi-fi-mqtt-basics",
+      "title": "Connecting devices: Wi-Fi, MQTT basics",
+      "summary": "Sending sensor readings over Wi-Fi with MQTT.",
+      "minutes": 40
+    },
+    {
+      "code": "dashboards-for-sensor-data",
+      "title": "Dashboards for sensor data",
+      "summary": "Showing live sensor data on a simple dashboard.",
+      "minutes": 40
+    },
+    {
+      "code": "iot-safety-and-privacy",
+      "title": "IoT safety and privacy",
+      "summary": "Keeping devices and their data safe and private.",
+      "minutes": 40
+    },
+    {
+      "code": "robot-and-iot-challenge",
+      "title": "Robot and IoT challenge",
+      "summary": "A final robot or IoT build that solves a real problem.",
+      "minutes": 40
+    }
+  ]
+}

@@ -22,7 +22,7 @@
 
 | Plan | StudyMate | ExamPrep | MindGames | Olympiad | Also |
 |---|---|---|---|---|---|
-| Free | Limited (1 subject; practice, diagnostic) | Limited (overview, 2 mocks/month later) | Limited (chess, Q-Maths) | Daily challenge | — |
+| Free | Taster: the first topic of every subject (lesson and practice) — decided 19 Nov 2026 | Limited (overview, 2 mocks/month later) | Limited (chess, Q-Maths) | Daily challenge | — |
 | Pro | Full (roadmap, review, labs, AI helper) | Full (mocks, CBT, reports) | Full (leagues, tournaments, Q-Code, word tiles, Q-Lang) | Monthly contests | TechKids Pro courses |
 | Elite | Full | Full | Full | + qualifiers | **Tutor StudyMate subjects** |
 | Genius | Full | Full | Full | All, incl. finals | Tutor subjects; **10% off live tutoring**; price lock |

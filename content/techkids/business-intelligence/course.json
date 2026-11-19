@@ -1,0 +1,55 @@
+{
+  "slug": "business-intelligence",
+  "title": "Business Intelligence (Power BI-style dashboards)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "what-is-bi",
+      "title": "What is BI",
+      "summary": "How organisations use data to decide, and the BI workflow from data to decision.",
+      "minutes": 40
+    },
+    {
+      "code": "data-sources-and-modelling",
+      "title": "Data sources and modelling",
+      "summary": "Where data comes from, tables, relationships and simple data models.",
+      "minutes": 40
+    },
+    {
+      "code": "sql-basics",
+      "title": "SQL basics",
+      "summary": "SELECT, WHERE, GROUP BY and JOIN to answer business questions.",
+      "minutes": 40
+    },
+    {
+      "code": "measures-and-kpis",
+      "title": "Measures and KPIs",
+      "summary": "Choosing measures and KPIs that track what matters.",
+      "minutes": 40
+    },
+    {
+      "code": "dashboard-design",
+      "title": "Dashboard design",
+      "summary": "Laying out dashboards that are clear, honest and quick to read.",
+      "minutes": 40
+    },
+    {
+      "code": "storytelling-with-data",
+      "title": "Storytelling with data",
+      "summary": "Turning a dashboard into a story with a clear recommendation.",
+      "minutes": 40
+    },
+    {
+      "code": "capstone-dashboard",
+      "title": "Capstone dashboard",
+      "summary": "Build and present a dashboard for a real-style business dataset.",
+      "minutes": 40
+    }
+  ]
+}

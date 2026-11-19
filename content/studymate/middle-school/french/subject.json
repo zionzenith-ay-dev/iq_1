@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "greetings-and-introductions",
-      "title": "Greetings and introductions"
+      "title": "Greetings and introductions",
+      "summary": "Saying hello and goodbye, introducing yourself and others, and polite phrases.",
+      "minutes": 25
     },
     {
       "code": "numbers-and-time",
-      "title": "Numbers and time"
+      "title": "Numbers and time",
+      "summary": "Numbers, telling the time, days, months and dates.",
+      "minutes": 25
     },
     {
       "code": "family-and-school",
-      "title": "Family and school"
+      "title": "Family and school",
+      "summary": "Talking about your family, your school, school subjects and the classroom.",
+      "minutes": 25
     },
     {
       "code": "daily-routines",
-      "title": "Daily routines"
+      "title": "Daily routines",
+      "summary": "Describing your day using common verbs in the present tense.",
+      "minutes": 25
     },
     {
       "code": "food-and-shopping",
-      "title": "Food and shopping"
+      "title": "Food and shopping",
+      "summary": "Food and drink, quantities, prices and shopping at the market.",
+      "minutes": 25
     },
     {
       "code": "simple-writing",
-      "title": "Simple writing"
+      "title": "Simple writing",
+      "summary": "Writing short notes, postcards and descriptions in simple French.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

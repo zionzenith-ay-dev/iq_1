@@ -2,6 +2,11 @@
   "slug": "scratch",
   "title": "Scratch Programming",
   "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
   "modules": [
     {
       "code": "meet-scratch-sprites-stage-blocks",
@@ -68,7 +73,8 @@
           "answer": 1,
           "explain": "Scratch runs a script from the top block down."
         }
-      ]
+      ],
+      "summary": "Find your way around Scratch: the stage, sprites and blocks, and build a first talking sprite."
     },
     {
       "code": "motion-and-looks-animate-a-character",
@@ -136,7 +142,8 @@
           "answer": 1,
           "explain": "“glide” moves smoothly over a set time."
         }
-      ]
+      ],
+      "summary": "Move sprites around the stage with x and y, glide, and animate them with costumes."
     },
     {
       "code": "events-and-loops",
@@ -203,7 +210,8 @@
           "answer": 0,
           "explain": "Loops repeat instructions efficiently."
         }
-      ]
+      ],
+      "summary": "Start scripts with events and repeat actions with loops; control a sprite with the arrow keys."
     },
     {
       "code": "sound-and-storytelling",
@@ -271,7 +279,8 @@
           "answer": 1,
           "explain": "Backdrops are the scenery of the stage."
         }
-      ]
+      ],
+      "summary": "Add sounds and voices and tell a story with backdrops and broadcast messages."
     },
     {
       "code": "variables-and-scores",
@@ -337,7 +346,8 @@
           "answer": 1,
           "explain": "It is like rolling a dice."
         }
-      ]
+      ],
+      "summary": "Keep score with variables and place things at random positions."
     },
     {
       "code": "conditions-and-simple-games",
@@ -405,7 +415,8 @@
           "answer": 1,
           "explain": "“stop all” stops every script."
         }
-      ]
+      ],
+      "summary": "Use if/then conditions to make a complete catch-the-mango game you can win or lose."
     }
   ]
 }

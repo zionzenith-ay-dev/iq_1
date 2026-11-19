@@ -2,6 +2,11 @@
   "slug": "web-design",
   "title": "Web Design and Development",
   "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
   "modules": [
     {
       "code": "how-the-web-works",
@@ -67,7 +72,8 @@
           "answer": 1,
           "explain": "HTTPS is the secure, encrypted version of HTTP."
         }
-      ]
+      ],
+      "summary": "How browsers, servers, URLs and DNS turn a web address into a page."
     },
     {
       "code": "html-structure-and-semantics",
@@ -132,7 +138,8 @@
           "answer": 2,
           "explain": "<nav> says “this is navigation”."
         }
-      ]
+      ],
+      "summary": "Structure pages with HTML elements and meaningful, accessible semantic tags."
     },
     {
       "code": "css-basics-colour-type-box-model",
@@ -198,7 +205,8 @@
           "answer": 1,
           "explain": "In CSS it is “color”."
         }
-      ]
+      ],
+      "summary": "Style pages with CSS selectors, colour, fonts and the box model."
     },
     {
       "code": "layouts-flexbox-and-grid",
@@ -263,7 +271,8 @@
           "answer": 0,
           "explain": "Grid handles rows and columns together."
         }
-      ]
+      ],
+      "summary": "Lay out pages with flexbox for rows and grid for galleries."
     },
     {
       "code": "responsive-design-for-phones",
@@ -329,7 +338,8 @@
           "answer": 1,
           "explain": "The image never grows wider than its container."
         }
-      ]
+      ],
+      "summary": "Make pages work on phones first with the viewport tag, media queries and flexible images."
     },
     {
       "code": "javascript-basics-and-the-dom",
@@ -395,7 +405,8 @@
           "answer": 2,
           "explain": "const is for constants."
         }
-      ]
+      ],
+      "summary": "Add behaviour with JavaScript: variables, functions, the DOM and click events."
     },
     {
       "code": "forms-and-accessibility",
@@ -461,7 +472,8 @@
           "answer": 1,
           "explain": "Tab moves focus to the next control."
         }
-      ]
+      ],
+      "summary": "Build forms with labels and input types, and test accessibility with the keyboard."
     },
     {
       "code": "publishing-and-portfolio",
@@ -527,7 +539,8 @@
           "answer": 1,
           "explain": "Relative links point to files in your own site."
         }
-      ]
+      ],
+      "summary": "Combine your projects into a responsive portfolio site and prepare it for publishing."
     }
   ]
 }

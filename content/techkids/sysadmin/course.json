@@ -1,0 +1,55 @@
+{
+  "slug": "sysadmin",
+  "title": "System Administration (Linux and servers)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "linux-basics",
+      "title": "Linux basics",
+      "summary": "The Linux shell, navigation and essential commands.",
+      "minutes": 40
+    },
+    {
+      "code": "files-and-permissions",
+      "title": "Files and permissions",
+      "summary": "Files, ownership and permissions.",
+      "minutes": 40
+    },
+    {
+      "code": "users-and-processes",
+      "title": "Users and processes",
+      "summary": "Managing users, groups and running processes.",
+      "minutes": 40
+    },
+    {
+      "code": "services-and-logs",
+      "title": "Services and logs",
+      "summary": "Starting services and reading system logs.",
+      "minutes": 40
+    },
+    {
+      "code": "web-and-database-servers",
+      "title": "Web and database servers",
+      "summary": "Setting up a web server and a database server.",
+      "minutes": 40
+    },
+    {
+      "code": "scripting-and-automation",
+      "title": "Scripting and automation",
+      "summary": "Shell scripts and scheduled jobs to automate tasks.",
+      "minutes": 40
+    },
+    {
+      "code": "backups-and-monitoring",
+      "title": "Backups and monitoring",
+      "summary": "Backups, restores and monitoring server health.",
+      "minutes": 40
+    }
+  ]
+}

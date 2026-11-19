@@ -1,0 +1,61 @@
+{
+  "slug": "cloud-computing",
+  "title": "Cloud Computing",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "cloud-concepts",
+      "title": "Cloud concepts",
+      "summary": "What the cloud is: IaaS, PaaS, SaaS, regions and shared responsibility.",
+      "minutes": 40
+    },
+    {
+      "code": "servers-and-containers",
+      "title": "Servers and containers",
+      "summary": "Virtual machines, containers and when to use each.",
+      "minutes": 40
+    },
+    {
+      "code": "storage",
+      "title": "Storage",
+      "summary": "Object, block and file storage and choosing the right one.",
+      "minutes": 40
+    },
+    {
+      "code": "databases",
+      "title": "Databases",
+      "summary": "Managed databases, backups and scaling.",
+      "minutes": 40
+    },
+    {
+      "code": "networking",
+      "title": "Networking",
+      "summary": "Virtual networks, load balancers and DNS in the cloud.",
+      "minutes": 40
+    },
+    {
+      "code": "security-and-identity",
+      "title": "Security and identity",
+      "summary": "Users, roles, keys and keeping cloud accounts secure.",
+      "minutes": 40
+    },
+    {
+      "code": "cost-and-monitoring",
+      "title": "Cost and monitoring",
+      "summary": "Estimating cost, budgets, alerts and monitoring a service.",
+      "minutes": 40
+    },
+    {
+      "code": "deploy-a-project",
+      "title": "Deploy a project",
+      "summary": "Deploy a small web project in a sandbox account and document it.",
+      "minutes": 40
+    }
+  ]
+}

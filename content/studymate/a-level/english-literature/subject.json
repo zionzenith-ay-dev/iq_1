@@ -13,30 +13,48 @@
     "A-Level (Cambridge, Pearson Edexcel)",
     "JUPEB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "drama",
-      "title": "Drama"
+      "title": "Drama",
+      "summary": "Studying set plays, including Shakespeare, for context, structure and dramatic method.",
+      "minutes": 40
     },
     {
       "code": "poetry",
-      "title": "Poetry"
+      "title": "Poetry",
+      "summary": "Comparing poetry collections and analysing poetic method.",
+      "minutes": 40
     },
     {
       "code": "prose",
-      "title": "Prose"
+      "title": "Prose",
+      "summary": "Studying set novels for narrative, style and context.",
+      "minutes": 40
     },
     {
       "code": "unseen-texts",
-      "title": "Unseen texts"
+      "title": "Unseen texts",
+      "summary": "Responding analytically to unseen prose and poetry.",
+      "minutes": 40
     },
     {
       "code": "literary-criticism",
-      "title": "Literary criticism"
+      "title": "Literary criticism",
+      "summary": "Applying critical perspectives and comparing interpretations.",
+      "minutes": 40
     },
     {
       "code": "coursework",
-      "title": "Coursework"
+      "title": "Coursework",
+      "summary": "Planning and writing the independent coursework essay.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

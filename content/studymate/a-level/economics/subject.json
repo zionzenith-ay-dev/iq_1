@@ -14,26 +14,42 @@
     "JUPEB",
     "IJMB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "microeconomics",
-      "title": "Microeconomics"
+      "title": "Microeconomics",
+      "summary": "Price determination, elasticities, costs, firms and market structures.",
+      "minutes": 40
     },
     {
       "code": "market-failure",
-      "title": "Market failure"
+      "title": "Market failure",
+      "summary": "Externalities, public goods, information failure and government intervention.",
+      "minutes": 40
     },
     {
       "code": "macroeconomics",
-      "title": "Macroeconomics"
+      "title": "Macroeconomics",
+      "summary": "AD/AS, growth, unemployment, inflation, and fiscal and monetary policy.",
+      "minutes": 40
     },
     {
       "code": "international-economics",
-      "title": "International economics"
+      "title": "International economics",
+      "summary": "Trade, exchange rates, the balance of payments and globalisation.",
+      "minutes": 40
     },
     {
       "code": "development-economics",
-      "title": "Development economics"
+      "title": "Development economics",
+      "summary": "Measuring development, barriers to growth and development strategies.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -1,0 +1,61 @@
+{
+  "slug": "cybersecurity",
+  "title": "Cybersecurity",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "cyber-safety-basics",
+      "title": "Cyber safety basics",
+      "summary": "Common online threats, scams and how to stay safe.",
+      "minutes": 40
+    },
+    {
+      "code": "passwords-and-authentication",
+      "title": "Passwords and authentication",
+      "summary": "Strong passwords, password managers and two-step verification.",
+      "minutes": 40
+    },
+    {
+      "code": "networks",
+      "title": "Networks",
+      "summary": "How networks work and where attackers look for weaknesses.",
+      "minutes": 40
+    },
+    {
+      "code": "web-security",
+      "title": "Web security",
+      "summary": "How websites are attacked (phishing, injection, XSS) and defended.",
+      "minutes": 40
+    },
+    {
+      "code": "cryptography-basics",
+      "title": "Cryptography basics",
+      "summary": "Hashing, encryption and keys explained with simple ciphers.",
+      "minutes": 40
+    },
+    {
+      "code": "ethical-hacking-and-the-law",
+      "title": "Ethical hacking and the law",
+      "summary": "Ethical hacking, permission and Nigerian cybercrime law.",
+      "minutes": 40
+    },
+    {
+      "code": "incident-response",
+      "title": "Incident response",
+      "summary": "What to do when something goes wrong: detect, contain, recover, report.",
+      "minutes": 40
+    },
+    {
+      "code": "ctf-challenge",
+      "title": "CTF challenge",
+      "summary": "A capture-the-flag challenge in a safe practice environment.",
+      "minutes": 40
+    }
+  ]
+}

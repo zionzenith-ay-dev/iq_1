@@ -14,38 +14,60 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "cell-biology",
-      "title": "Cell biology"
+      "title": "Cell biology",
+      "summary": "Cell structure, cell organelles, diffusion, osmosis and cell division.",
+      "minutes": 30
     },
     {
       "code": "classification",
-      "title": "Classification"
+      "title": "Classification",
+      "summary": "Classifying living things from viruses and bacteria to plants and animals.",
+      "minutes": 30
     },
     {
       "code": "nutrition",
-      "title": "Nutrition"
+      "title": "Nutrition",
+      "summary": "Photosynthesis, food classes, digestion in humans and types of nutrition.",
+      "minutes": 30
     },
     {
       "code": "transport-and-respiration",
-      "title": "Transport and respiration"
+      "title": "Transport and respiration",
+      "summary": "Transport in plants and animals, aerobic and anaerobic respiration.",
+      "minutes": 30
     },
     {
       "code": "reproduction",
-      "title": "Reproduction"
+      "title": "Reproduction",
+      "summary": "Reproduction in plants and animals, including human reproduction and development.",
+      "minutes": 30
     },
     {
       "code": "genetics-and-evolution",
-      "title": "Genetics and evolution"
+      "title": "Genetics and evolution",
+      "summary": "Mendel’s laws, inheritance, variation and the theory of evolution.",
+      "minutes": 30
     },
     {
       "code": "ecology",
-      "title": "Ecology"
+      "title": "Ecology",
+      "summary": "Ecosystems, food webs, population, nutrient cycles and conservation.",
+      "minutes": 30
     },
     {
       "code": "practical-biology",
-      "title": "Practical biology"
+      "title": "Practical biology",
+      "summary": "Practical skills: microscope work, drawings, specimens and data analysis for the practical paper.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

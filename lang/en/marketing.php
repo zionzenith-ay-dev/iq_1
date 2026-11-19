@@ -266,6 +266,6 @@ return [
                     'entries' => [['date' => 'November 2026', 'items' => ['New IQSkool website with all modules and the Resource Hub', 'Pricing in naira for learners, families, teachers and schools', '23 TechKids courses including data analysis, networking, IoT and robotics, project management, business development and business intelligence']]]],
     'course' => ['ages' => 'Ages', 'duration' => 'Duration', 'weeks' => '{n} weeks', 'runtime' => 'How it runs', 'plan' => 'Plan', 'not_found' => 'Course not found.',
                  'filter_all' => 'All plans', 'category' => 'Category', 'filter_age' => 'Child’s age', 'filter' => 'Filter', 'categories' => ['coding' => 'Coding', 'design' => 'Design', 'media' => 'Media', 'data' => 'Data', 'business' => 'Business', 'infrastructure' => 'Infrastructure', 'hardware' => 'Hardware', 'digital-skills' => 'Digital skills']],
-    'level' => ['subjects' => 'Subjects', 'exams' => 'Exams this level prepares for', 'classes' => 'Classes', 'ages' => 'Ages'],
+    'level' => ['subjects' => 'Subjects', 'exams' => 'Exams this level prepares for', 'classes' => 'Classes', 'ages' => 'Ages', 'subject_details' => 'Subjects in detail', 'see_prices' => 'See all prices'],
     'exam' => ['candidates' => 'Candidates', 'format' => 'Format', 'level' => 'StudyMate level', 'cbt' => 'Computer-based (CBT simulator)', 'not_found' => 'Exam not found.'],
 ];

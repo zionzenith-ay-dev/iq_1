@@ -47,5 +47,11 @@ return [
     'quiz_lead' => 'Get 2 of 3 right to pass the module.', 'quiz_passed' => 'Module passed — {correct} of {total}.', 'quiz_failed' => '{correct} of {total}. Read the explanations and try again.',
     'course_done' => 'You finished the whole course! It now shows in your reports.', 'next_module' => 'Next module', 'back_course' => 'Back to course',
     'outline_course' => 'The course outline, outcomes and projects are ready. Lessons are being written and appear module by module; subscribers get each one as soon as it is published.',
+    'price_title' => 'Price and access', 'price_free' => 'Free:', 'price_free_subject' => 'the first topic of every subject, with its lesson and practice.',
+    'price_free_course' => 'Module 1 of every course.', 'price_monthly' => '{amount} a month', 'price_term' => '{n} months {amount}',
+    'price_opens_subject' => 'Opens every topic in every StudyMate subject, plus ExamPrep, MindGames and more.',
+    'price_opens_course' => 'Opens this course and every other TechKids course at this tier.',
+    'price_family' => 'Family (2 children) ₦7,500 a month and Family Plus (3–5 children) ₦12,500 a month cover each child at Pro level. Pay for 3, 6 or 12 months; 6 months saves 10% and 12 months saves 20%.',
+    'coming_later' => 'Coming later', 'topic_desc_minutes' => 'About {n} min',
     'upgrade_child' => 'Ask your parent or guardian to choose a plan.', 'upgrade' => 'See plans',
 ];

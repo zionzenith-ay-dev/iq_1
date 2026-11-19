@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "social-environment",
-      "title": "Social environment"
+      "title": "Social environment",
+      "summary": "Our physical and social environment and how people adapt to it.",
+      "minutes": 25
     },
     {
       "code": "culture-and-socialisation",
-      "title": "Culture and socialisation"
+      "title": "Culture and socialisation",
+      "summary": "How culture is passed on through the family, school, religion and media.",
+      "minutes": 25
     },
     {
       "code": "citizenship-and-government",
-      "title": "Citizenship and government"
+      "title": "Citizenship and government",
+      "summary": "Citizenship, rights and duties, levels of government and how they serve citizens.",
+      "minutes": 25
     },
     {
       "code": "social-issues",
-      "title": "Social issues"
+      "title": "Social issues",
+      "summary": "Drug abuse, cultism, examination malpractice, corruption and how to resist them.",
+      "minutes": 25
     },
     {
       "code": "economic-activities",
-      "title": "Economic activities"
+      "title": "Economic activities",
+      "summary": "Occupations, production, trade and the role of money in the economy.",
+      "minutes": 25
     },
     {
       "code": "national-unity",
-      "title": "National unity"
+      "title": "National unity",
+      "summary": "Symbols of unity, the value of diversity and building peace in Nigeria.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

@@ -26,9 +26,12 @@ def T(title, summary, minutes, intro, sections, example, key_points, practice):
     }
 
 
-def write_subject(level, subject, title, summary, outcomes, exams, topics, status='full', note=''):
+FULL_COMING = ['Labs and simulations where useful', 'End-of-topic quiz (8–10 items)', 'More practice items (40+ per topic) and spaced review']
+
+
+def write_subject(level, subject, title, summary, outcomes, exams, topics, status='full', note='', coming=None):
     d = {'level': level, 'subject': subject, 'title': title, 'status': status, 'summary': summary,
-         'outcomes': outcomes, 'exams': exams, 'topics': topics}
+         'outcomes': outcomes, 'exams': exams, 'coming_later': coming if coming is not None else FULL_COMING, 'topics': topics}
     if note:
         d['note'] = note
     path = f'{ROOT}/content/studymate/{level}/{subject}/subject.json'
@@ -44,7 +47,13 @@ def write_course(slug_, title, modules):
         assert len(m['quiz']) >= 3, m['title']
         for q in m['quiz']:
             assert 0 <= q['answer'] < len(q['options']), q
-    d = {'slug': slug_, 'title': title, 'status': 'full', 'modules': modules}
+    from module_summaries import FULL
+    assert len(FULL[slug_]) == len(modules), slug_
+    for m, summary in zip(modules, FULL[slug_]):
+        m['summary'] = summary
+    d = {'slug': slug_, 'title': title, 'status': 'full',
+         'coming_later': ['Interactive labs in the browser with automatic checks', 'Projects with rubric review and portfolio', 'Verifiable course certificate'],
+         'modules': modules}
     path = f'{ROOT}/content/techkids/{slug_}/course.json'
     with open(path, 'w') as f:
         json.dump(d, f, ensure_ascii=False, indent=2)

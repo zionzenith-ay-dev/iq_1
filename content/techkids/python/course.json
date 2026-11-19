@@ -2,6 +2,11 @@
   "slug": "python",
   "title": "Python Programming",
   "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
   "modules": [
     {
       "code": "hello-python-print-input-variables",
@@ -69,7 +74,8 @@
           "answer": 1,
           "explain": "input() always gives text; int() converts it."
         }
-      ]
+      ],
+      "summary": "Write your first programs with print(), store values in variables and read input()."
     },
     {
       "code": "decisions-if-elif-else",
@@ -134,7 +140,8 @@
           "answer": 1,
           "explain": "65 is not ≥ 70 but is ≥ 60, so “B”."
         }
-      ]
+      ],
+      "summary": "Compare values and make decisions with if, elif and else."
     },
     {
       "code": "loops-for-and-while",
@@ -199,7 +206,8 @@
           "answer": 1,
           "explain": "If nothing changes the condition, it never stops."
         }
-      ]
+      ],
+      "summary": "Repeat work with for and while loops, from times tables to savings goals."
     },
     {
       "code": "functions-and-modules",
@@ -264,7 +272,8 @@
           "answer": 0,
           "explain": "The square root of 49 is 7."
         }
-      ]
+      ],
+      "summary": "Package code into reusable functions and use modules such as random and math."
     },
     {
       "code": "lists-and-dictionaries",
@@ -331,7 +340,8 @@
           "answer": 1,
           "explain": "The key \"beans\" maps to 900."
         }
-      ]
+      ],
+      "summary": "Store many values in lists and look things up with dictionaries."
     },
     {
       "code": "strings-and-files",
@@ -398,7 +408,8 @@
           "answer": 1,
           "explain": "split breaks a string into a list."
         }
-      ]
+      ],
+      "summary": "Clean and format text and read and write files."
     },
     {
       "code": "mini-data-analysis",
@@ -464,7 +475,8 @@
           "answer": 1,
           "explain": "Multiplying a string repeats it."
         }
-      ]
+      ],
+      "summary": "Load a CSV file and summarise real data such as monthly rainfall."
     },
     {
       "code": "problem-solving-and-debugging",
@@ -530,7 +542,8 @@
           "answer": 1,
           "explain": "Pseudocode plans the logic in everyday language."
         }
-      ]
+      ],
+      "summary": "Plan with pseudocode, read error messages and debug a quiz program."
     }
   ]
 }

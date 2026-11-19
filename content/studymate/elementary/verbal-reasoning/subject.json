@@ -13,30 +13,48 @@
     "Common Entrance",
     "School placement tests"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "analogies",
-      "title": "Analogies"
+      "title": "Analogies",
+      "summary": "Find the word that completes a pair in the same way: hand is to glove as foot is to …",
+      "minutes": 20
     },
     {
       "code": "odd-one-out",
-      "title": "Odd one out"
+      "title": "Odd one out",
+      "summary": "Pick the word that does not belong with the others and say why.",
+      "minutes": 20
     },
     {
       "code": "word-codes",
-      "title": "Word codes"
+      "title": "Word codes",
+      "summary": "Crack codes where letters or numbers stand for other letters.",
+      "minutes": 20
     },
     {
       "code": "synonyms-and-antonyms",
-      "title": "Synonyms and antonyms"
+      "title": "Synonyms and antonyms",
+      "summary": "Choose words with the same or opposite meaning under time pressure.",
+      "minutes": 20
     },
     {
       "code": "sentence-completion",
-      "title": "Sentence completion"
+      "title": "Sentence completion",
+      "summary": "Pick the word that best completes a sentence so it makes sense.",
+      "minutes": 20
     },
     {
       "code": "sequences-of-letters",
-      "title": "Sequences of letters"
+      "title": "Sequences of letters",
+      "summary": "Find the pattern in a series of letters and continue it.",
+      "minutes": 20
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

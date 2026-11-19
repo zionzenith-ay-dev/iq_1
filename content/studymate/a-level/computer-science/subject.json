@@ -12,34 +12,54 @@
   "exams": [
     "A-Level (Cambridge, AQA)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "programming",
-      "title": "Programming"
+      "title": "Programming",
+      "summary": "Programming concepts, paradigms and object-oriented design in a high-level language.",
+      "minutes": 40
     },
     {
       "code": "data-structures-and-algorithms",
-      "title": "Data structures and algorithms"
+      "title": "Data structures and algorithms",
+      "summary": "Stacks, queues, trees, graphs, searching, sorting and algorithm complexity.",
+      "minutes": 40
     },
     {
       "code": "computer-systems",
-      "title": "Computer systems"
+      "title": "Computer systems",
+      "summary": "Processor architecture, memory, operating systems and logic gates.",
+      "minutes": 40
     },
     {
       "code": "networks",
-      "title": "Networks"
+      "title": "Networks",
+      "summary": "Network models, protocols, the internet and security.",
+      "minutes": 40
     },
     {
       "code": "databases",
-      "title": "Databases"
+      "title": "Databases",
+      "summary": "Relational databases, normalisation and SQL.",
+      "minutes": 40
     },
     {
       "code": "theory-of-computation",
-      "title": "Theory of computation"
+      "title": "Theory of computation",
+      "summary": "Finite state machines, regular languages, Turing machines and computability.",
+      "minutes": 40
     },
     {
       "code": "project",
-      "title": "Project"
+      "title": "Project",
+      "summary": "Planning, building, testing and writing up the non-exam assessment project.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

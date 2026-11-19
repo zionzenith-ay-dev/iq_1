@@ -2,6 +2,11 @@
   "slug": "data-analysis",
   "title": "Data Analysis",
   "status": "full",
+  "coming_later": [
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
+  ],
   "modules": [
     {
       "code": "data-around-us",
@@ -67,7 +72,8 @@
           "answer": 1,
           "explain": "Good analysis starts with a question."
         }
-      ]
+      ],
+      "summary": "What data is, the difference between numbers and categories, and planning a fair survey."
     },
     {
       "code": "spreadsheets-formulas-and-functions",
@@ -133,7 +139,8 @@
           "answer": 1,
           "explain": "45 is less than 50, so the false result."
         }
-      ]
+      ],
+      "summary": "Spreadsheet formulas and functions: SUM, AVERAGE, MAX, MIN and IF."
     },
     {
       "code": "cleaning-data",
@@ -199,7 +206,8 @@
           "answer": 1,
           "explain": "Recording steps makes your work trustworthy."
         }
-      ]
+      ],
+      "summary": "Fix typos, spaces, duplicates and missing values, and record what you changed."
     },
     {
       "code": "sorting-filtering-and-pivots",
@@ -265,7 +273,8 @@
           "answer": 1,
           "explain": "Pivots group and count or add."
         }
-      ]
+      ],
+      "summary": "Sort and filter tables and summarise them with pivot tables."
     },
     {
       "code": "charts-that-tell-the-truth",
@@ -330,7 +339,8 @@
           "answer": 1,
           "explain": "Labels make charts understandable."
         }
-      ]
+      ],
+      "summary": "Choose the right chart and make charts that tell the truth."
     },
     {
       "code": "intro-to-python-for-data-14",
@@ -397,7 +407,8 @@
           "answer": 1,
           "explain": "Code makes analysis repeatable."
         }
-      ]
+      ],
+      "summary": "Use Python and pandas to repeat a spreadsheet analysis in a few lines (ages 14+)."
     },
     {
       "code": "presenting-insights",
@@ -463,7 +474,8 @@
           "answer": 1,
           "explain": "One point per slide keeps it clear."
         }
-      ]
+      ],
+      "summary": "Turn findings into a clear, honest report or short talk with a recommendation."
     }
   ]
 }

@@ -1,0 +1,61 @@
+{
+  "slug": "data-science",
+  "title": "Data Science",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "data-and-questions",
+      "title": "Data and questions",
+      "summary": "Asking answerable questions and finding suitable, ethical data.",
+      "minutes": 40
+    },
+    {
+      "code": "python-for-data-pandas",
+      "title": "Python for data (pandas)",
+      "summary": "Loading, exploring and summarising data with Python and pandas.",
+      "minutes": 40
+    },
+    {
+      "code": "cleaning-data",
+      "title": "Cleaning data",
+      "summary": "Handling missing values, duplicates and errors in real data.",
+      "minutes": 40
+    },
+    {
+      "code": "visualisation",
+      "title": "Visualisation",
+      "summary": "Charts with matplotlib that reveal patterns honestly.",
+      "minutes": 40
+    },
+    {
+      "code": "statistics",
+      "title": "Statistics",
+      "summary": "Averages, spread, correlation and simple hypothesis testing.",
+      "minutes": 40
+    },
+    {
+      "code": "intro-to-machine-learning",
+      "title": "Intro to machine learning",
+      "summary": "Training and evaluating a first prediction model.",
+      "minutes": 40
+    },
+    {
+      "code": "ethics-and-privacy",
+      "title": "Ethics and privacy",
+      "summary": "Privacy, consent and fairness when working with people’s data.",
+      "minutes": 40
+    },
+    {
+      "code": "capstone",
+      "title": "Capstone",
+      "summary": "An end-to-end analysis project presented as a short report.",
+      "minutes": 40
+    }
+  ]
+}

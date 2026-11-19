@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "principles-of-book-keeping",
-      "title": "Principles of book-keeping"
+      "title": "Principles of book-keeping",
+      "summary": "The accounting equation, source documents, books of original entry and double entry.",
+      "minutes": 30
     },
     {
       "code": "ledgers-and-trial-balance",
-      "title": "Ledgers and trial balance"
+      "title": "Ledgers and trial balance",
+      "summary": "Posting to the ledger, balancing accounts and extracting a trial balance.",
+      "minutes": 30
     },
     {
       "code": "final-accounts",
-      "title": "Final accounts"
+      "title": "Final accounts",
+      "summary": "Trading, profit and loss accounts and balance sheets, with adjustments.",
+      "minutes": 30
     },
     {
       "code": "control-accounts",
-      "title": "Control accounts"
+      "title": "Control accounts",
+      "summary": "Sales and purchases ledger control accounts for checking and finding errors.",
+      "minutes": 30
     },
     {
       "code": "partnership-accounts",
-      "title": "Partnership accounts"
+      "title": "Partnership accounts",
+      "summary": "Partnership agreements, appropriation accounts, current and capital accounts.",
+      "minutes": 30
     },
     {
       "code": "public-sector-accounting-basics",
-      "title": "Public sector accounting basics"
+      "title": "Public sector accounting basics",
+      "summary": "Government accounting basics: the consolidated fund, budgets and public accountability.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

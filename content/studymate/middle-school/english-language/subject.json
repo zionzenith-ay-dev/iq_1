@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "comprehension-and-summary",
-      "title": "Comprehension and summary"
+      "title": "Comprehension and summary",
+      "summary": "Reading passages for facts and inference, and summarising them in your own words.",
+      "minutes": 25
     },
     {
       "code": "grammar-and-usage",
-      "title": "Grammar and usage"
+      "title": "Grammar and usage",
+      "summary": "Tenses, concord, pronouns, prepositions and sentence types used correctly.",
+      "minutes": 25
     },
     {
       "code": "vocabulary-development",
-      "title": "Vocabulary development"
+      "title": "Vocabulary development",
+      "summary": "Word families, synonyms, antonyms, idioms and words used in context.",
+      "minutes": 25
     },
     {
       "code": "essay-and-letter-writing",
-      "title": "Essay and letter writing"
+      "title": "Essay and letter writing",
+      "summary": "Narrative, descriptive and argumentative essays, and formal and informal letters.",
+      "minutes": 25
     },
     {
       "code": "oral-english-sounds-and-stress",
-      "title": "Oral English: sounds and stress"
+      "title": "Oral English: sounds and stress",
+      "summary": "Vowel and consonant sounds, word stress and intonation in spoken English.",
+      "minutes": 25
     },
     {
       "code": "literature-prose-poetry-drama",
-      "title": "Literature: prose, poetry, drama"
+      "title": "Literature: prose, poetry, drama",
+      "summary": "Reading and responding to prose, poetry and drama, including the recommended texts.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

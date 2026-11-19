@@ -12,30 +12,48 @@
   "exams": [
     "Common Entrance"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "family-and-community",
-      "title": "Family and community"
+      "title": "Family and community",
+      "summary": "Members of the family and community, their roles, and how we help one another.",
+      "minutes": 20
     },
     {
       "code": "culture-and-festivals",
-      "title": "Culture and festivals"
+      "title": "Culture and festivals",
+      "summary": "Nigerian cultures, languages, foods, dress and festivals such as Eid, Christmas, Argungu and Durbar.",
+      "minutes": 20
     },
     {
       "code": "nigeria-states-and-symbols",
-      "title": "Nigeria: states and symbols"
+      "title": "Nigeria: states and symbols",
+      "summary": "The 36 states and the FCT, Abuja, the flag, coat of arms, anthem and pledge.",
+      "minutes": 20
     },
     {
       "code": "rights-and-responsibilities",
-      "title": "Rights and responsibilities"
+      "title": "Rights and responsibilities",
+      "summary": "Children’s rights and our duties at home, at school and in the community.",
+      "minutes": 20
     },
     {
       "code": "transport-and-communication",
-      "title": "Transport and communication"
+      "title": "Transport and communication",
+      "summary": "Ways people and goods travel and how messages are sent, from town criers to mobile phones.",
+      "minutes": 20
     },
     {
       "code": "safety-at-home-and-school",
-      "title": "Safety at home and school"
+      "title": "Safety at home and school",
+      "summary": "Road safety, fire safety, safe and unsafe touch, and who to tell when something is wrong.",
+      "minutes": 20
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

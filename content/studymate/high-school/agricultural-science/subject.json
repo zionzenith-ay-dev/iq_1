@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "agricultural-ecology",
-      "title": "Agricultural ecology"
+      "title": "Agricultural ecology",
+      "summary": "Agricultural ecosystems, climate and how living and non-living factors affect farming.",
+      "minutes": 30
     },
     {
       "code": "soil-science",
-      "title": "Soil science"
+      "title": "Soil science",
+      "summary": "Soil formation, composition, fertility, and soil and water conservation.",
+      "minutes": 30
     },
     {
       "code": "crop-production",
-      "title": "Crop production"
+      "title": "Crop production",
+      "summary": "Crop classification, husbandry of major crops, pests, diseases and their control.",
+      "minutes": 30
     },
     {
       "code": "animal-production",
-      "title": "Animal production"
+      "title": "Animal production",
+      "summary": "Livestock types, housing, feeding, breeding and animal health.",
+      "minutes": 30
     },
     {
       "code": "farm-mechanisation",
-      "title": "Farm mechanisation"
+      "title": "Farm mechanisation",
+      "summary": "Farm tools, tractors and implements: uses, care and maintenance.",
+      "minutes": 30
     },
     {
       "code": "agricultural-economics",
-      "title": "Agricultural economics"
+      "title": "Agricultural economics",
+      "summary": "Farm records, costs and returns, marketing and agricultural finance.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

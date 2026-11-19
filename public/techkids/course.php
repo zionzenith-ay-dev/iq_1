@@ -29,9 +29,23 @@ public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — Tec
   </tbody></table>
 </div></section>
 <section class="section"><div class="container grid grid--3">
-  <?php foreach (['Learning outcomes', 'Modules', 'Projects (Kanban milestones)'] as $section): if (empty($outline[$section])) { continue; } ?>
+  <?php foreach (['Learning outcomes', 'Projects (Kanban milestones)'] as $section): if (empty($outline[$section])) { continue; } ?>
     <div class="card card--feature"><h2 class="card__title"><?= e($section) ?></h2><?php view('partials/checklist', ['items' => $outline[$section]]); ?></div>
   <?php endforeach; ?>
+  <?php $price = $course['tier'] === 'free' ? null : site_safe(fn () => plan_price_summary((string) $course['tier']), null); if ($price): ?>
+    <div class="card card--feature"><h2 class="card__title"><?= e(t('learner.price_title')) ?></h2>
+      <p><strong><?= e($price['name']) ?></strong> — <?= e(t('learner.price_monthly', ['amount' => format_money($price['monthly'])])) ?></p>
+      <p class="muted"><?= e(implode(' · ', array_map(fn ($m, $a) => t('learner.price_term', ['n' => $m, 'amount' => format_money($a)]), array_keys($price['terms']), $price['terms']))) ?></p>
+      <p><?= e(t('learner.price_free') . ' ' . t('learner.price_free_course')) ?></p></div>
+  <?php endif; ?>
 </div></section>
+<?php $mods = techkids_modules($course['slug']); if ($mods['modules']): ?>
+<section class="section"><div class="container"><h2><?= e(t('learner.modules')) ?> <span class="badge badge--<?= $mods['status'] === 'full' ? 'own' : 'muted' ?>"><?= e(t($mods['status'] === 'full' ? 'learner.tk_full' : 'learner.tk_outline')) ?></span></h2>
+  <ol class="list-plain"><?php foreach ($mods['modules'] as $i => $m): ?>
+    <li class="row-card row-card--block"><strong><?= e(($i + 1) . '. ' . $m['title']) ?></strong><?php if (!empty($m['summary'])): ?><br><span class="muted"><?= e($m['summary']) ?></span><?php endif; ?></li>
+  <?php endforeach; ?></ol>
+  <?php if ($mods['coming_later']): ?><p class="muted"><?= e(t('learner.coming_later')) ?>: <?= e(implode(' · ', $mods['coming_later'])) ?></p><?php endif; ?>
+</div></section>
+<?php endif; ?>
 <?php view('partials/cta', ['title' => t('marketing.home.cta_title'), 'text' => t('marketing.home.cta_text')]);
 });

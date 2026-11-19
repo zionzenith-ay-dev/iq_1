@@ -14,26 +14,42 @@
     "JUPEB",
     "IJMB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "pure-algebra-and-functions",
-      "title": "Pure: algebra and functions"
+      "title": "Pure: algebra and functions",
+      "summary": "Proof, algebra, functions, coordinate geometry and exponentials and logarithms.",
+      "minutes": 40
     },
     {
       "code": "pure-calculus",
-      "title": "Pure: calculus"
+      "title": "Pure: calculus",
+      "summary": "Differentiation and integration techniques with applications.",
+      "minutes": 40
     },
     {
       "code": "pure-trigonometry-and-series",
-      "title": "Pure: trigonometry and series"
+      "title": "Pure: trigonometry and series",
+      "summary": "Trigonometric identities, equations, radians, sequences and series.",
+      "minutes": 40
     },
     {
       "code": "statistics",
-      "title": "Statistics"
+      "title": "Statistics",
+      "summary": "Sampling, data presentation, probability, distributions and hypothesis testing.",
+      "minutes": 40
     },
     {
       "code": "mechanics",
-      "title": "Mechanics"
+      "title": "Mechanics",
+      "summary": "Kinematics, forces, Newton’s laws, moments and projectiles.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

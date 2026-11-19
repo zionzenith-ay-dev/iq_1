@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "comprehension",
-      "title": "Comprehension"
+      "title": "Comprehension",
+      "summary": "Answering WAEC-style comprehension questions: facts, inference, vocabulary and grammar.",
+      "minutes": 30
     },
     {
       "code": "summary",
-      "title": "Summary"
+      "title": "Summary",
+      "summary": "Writing a precise summary in the required number of sentences.",
+      "minutes": 30
     },
     {
       "code": "essay-writing-argumentative-narrative-letters-ar",
-      "title": "Essay writing (argumentative, narrative, letters, articles)"
+      "title": "Essay writing (argumentative, narrative, letters, articles)",
+      "summary": "Argumentative, narrative and descriptive essays, letters, articles and speeches.",
+      "minutes": 30
     },
     {
       "code": "lexis-and-structure",
-      "title": "Lexis and structure"
+      "title": "Lexis and structure",
+      "summary": "Vocabulary, idioms, concord, tenses and sentence structure in objective questions.",
+      "minutes": 30
     },
     {
       "code": "oral-english",
-      "title": "Oral English"
+      "title": "Oral English",
+      "summary": "Vowels, consonants, stress and intonation for the oral English paper.",
+      "minutes": 30
     },
     {
       "code": "register",
-      "title": "Register"
+      "title": "Register",
+      "summary": "Choosing words and style for formal, informal and specialist registers.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

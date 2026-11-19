@@ -1,0 +1,55 @@
+{
+  "slug": "project-management",
+  "title": "Project Management",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "what-is-a-project",
+      "title": "What is a project",
+      "summary": "What makes a project and the project life cycle.",
+      "minutes": 40
+    },
+    {
+      "code": "goals-and-scope",
+      "title": "Goals and scope",
+      "summary": "Setting SMART goals and agreeing scope.",
+      "minutes": 40
+    },
+    {
+      "code": "planning-tasks-timelines-gantt",
+      "title": "Planning: tasks, timelines, Gantt",
+      "summary": "Breaking work into tasks, estimating and drawing a Gantt chart.",
+      "minutes": 40
+    },
+    {
+      "code": "agile-and-kanban",
+      "title": "Agile and Kanban",
+      "summary": "Sprints, stand-ups and Kanban boards for flexible work.",
+      "minutes": 40
+    },
+    {
+      "code": "teams-and-communication",
+      "title": "Teams and communication",
+      "summary": "Roles, meetings and communicating clearly in a team.",
+      "minutes": 40
+    },
+    {
+      "code": "budgets-and-risks",
+      "title": "Budgets and risks",
+      "summary": "Simple budgets in naira and a risk register.",
+      "minutes": 40
+    },
+    {
+      "code": "closing-and-reflection",
+      "title": "Closing and reflection",
+      "summary": "Finishing well: handover, lessons learned and celebrating.",
+      "minutes": 40
+    }
+  ]
+}

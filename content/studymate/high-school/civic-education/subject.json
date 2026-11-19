@@ -13,30 +13,48 @@
     "WAEC (WASSCE)",
     "NECO"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "values-and-citizenship",
-      "title": "Values and citizenship"
+      "title": "Values and citizenship",
+      "summary": "Values such as honesty, discipline and respect, and the duties of a good citizen.",
+      "minutes": 30
     },
     {
       "code": "human-rights",
-      "title": "Human rights"
+      "title": "Human rights",
+      "summary": "Human rights, their sources, violations and how to protect them.",
+      "minutes": 30
     },
     {
       "code": "rule-of-law",
-      "title": "Rule of law"
+      "title": "Rule of law",
+      "summary": "The rule of law, the constitution and the role of the courts.",
+      "minutes": 30
     },
     {
       "code": "democracy",
-      "title": "Democracy"
+      "title": "Democracy",
+      "summary": "Principles of democracy, elections, voting and political participation.",
+      "minutes": 30
     },
     {
       "code": "national-consciousness",
-      "title": "National consciousness"
+      "title": "National consciousness",
+      "summary": "National identity, patriotism and commitment to national development.",
+      "minutes": 30
     },
     {
       "code": "drug-abuse-and-social-issues",
-      "title": "Drug abuse and social issues"
+      "title": "Drug abuse and social issues",
+      "summary": "Drug abuse, human trafficking, cultism and other social problems and how to prevent them.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

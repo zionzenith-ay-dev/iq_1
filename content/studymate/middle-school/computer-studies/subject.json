@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "computer-parts",
-      "title": "Computer parts"
+      "title": "Computer parts",
+      "summary": "Input, output, processing and storage devices, and how a computer system works.",
+      "minutes": 25
     },
     {
       "code": "operating-systems",
-      "title": "Operating systems"
+      "title": "Operating systems",
+      "summary": "What an operating system does, files and folders, and managing a desktop.",
+      "minutes": 25
     },
     {
       "code": "word-processing",
-      "title": "Word processing"
+      "title": "Word processing",
+      "summary": "Creating, editing, formatting and printing documents in a word processor.",
+      "minutes": 25
     },
     {
       "code": "spreadsheets",
-      "title": "Spreadsheets"
+      "title": "Spreadsheets",
+      "summary": "Entering data, simple formulas and charts in a spreadsheet.",
+      "minutes": 25
     },
     {
       "code": "internet-and-safety",
-      "title": "Internet and safety"
+      "title": "Internet and safety",
+      "summary": "Browsing and searching the web, email, and staying safe and kind online.",
+      "minutes": 25
     },
     {
       "code": "introduction-to-programming",
-      "title": "Introduction to programming"
+      "title": "Introduction to programming",
+      "summary": "Algorithms, flowcharts and first programs with sequence, selection and loops.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

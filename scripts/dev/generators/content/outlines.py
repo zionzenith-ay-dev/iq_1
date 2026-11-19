@@ -2,6 +2,11 @@
 Topics come from each README (teaching order); summary, outcomes and exams are written here."""
 import re
 from common import *
+from topic_summaries import TOPICS
+
+MINUTES = {'elementary': 20, 'middle-school': 25, 'high-school': 30, 'a-level': 40}
+COMING = ['Lessons with worked examples and read-aloud', 'Practice: 40+ items per topic with hints and worked solutions',
+          'Labs and simulations where useful', 'End-of-topic quiz (8–10 items)']
 
 INFO = {
  'elementary/basic-science-technology': ('Basic Science and Technology',
@@ -111,7 +116,9 @@ for key, (title, summary, outcomes, exams) in INFO.items():
     block = readme.split('## Topics', 1)[1].split('## Per', 1)[0]
     titles = [re.sub(r'^\d+\.\s*', '', l).strip() for l in block.splitlines() if re.match(r'^\d+\.', l)]
     assert titles, key
-    topics = [{'code': slug(t), 'title': t} for t in titles]
-    write_subject(level, subject, title, summary, outcomes, exams, topics, status='outline', note=NOTE)
+    sums = TOPICS[key]
+    assert len(sums) == len(titles), (key, len(sums), len(titles))
+    topics = [{'code': slug(t), 'title': t, 'summary': d, 'minutes': MINUTES[level]} for t, d in zip(titles, sums)]
+    write_subject(level, subject, title, summary, outcomes, exams, topics, status='outline', note=NOTE, coming=COMING)
     n += 1
 print('outlines', n)

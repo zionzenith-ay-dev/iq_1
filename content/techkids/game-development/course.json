@@ -1,0 +1,55 @@
+{
+  "slug": "game-development",
+  "title": "Game Development",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "game-design-basics",
+      "title": "Game design basics",
+      "summary": "Goals, rules, challenge and fun: designing a game on paper first.",
+      "minutes": 40
+    },
+    {
+      "code": "sprites-and-movement",
+      "title": "Sprites and movement",
+      "summary": "Drawing sprites and moving them with the keyboard.",
+      "minutes": 40
+    },
+    {
+      "code": "collisions-and-physics",
+      "title": "Collisions and physics",
+      "summary": "Detecting collisions, gravity and simple physics.",
+      "minutes": 40
+    },
+    {
+      "code": "scoring-and-levels",
+      "title": "Scoring and levels",
+      "summary": "Scores, lives, levels and difficulty that grows.",
+      "minutes": 40
+    },
+    {
+      "code": "sound-and-art",
+      "title": "Sound and art",
+      "summary": "Adding sound effects, music and original art.",
+      "minutes": 40
+    },
+    {
+      "code": "playtesting",
+      "title": "Playtesting",
+      "summary": "Testing with players and improving from their feedback.",
+      "minutes": 40
+    },
+    {
+      "code": "publishing-to-the-portfolio",
+      "title": "Publishing to the portfolio",
+      "summary": "Packaging the finished game for your private portfolio.",
+      "minutes": 40
+    }
+  ]
+}

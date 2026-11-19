@@ -14,26 +14,42 @@
     "JUPEB",
     "IJMB"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "physical-chemistry",
-      "title": "Physical chemistry"
+      "title": "Physical chemistry",
+      "summary": "Atomic structure, the mole, bonding, energetics, kinetics and equilibria.",
+      "minutes": 40
     },
     {
       "code": "inorganic-chemistry",
-      "title": "Inorganic chemistry"
+      "title": "Inorganic chemistry",
+      "summary": "Periodicity, group chemistry and transition metals.",
+      "minutes": 40
     },
     {
       "code": "organic-chemistry",
-      "title": "Organic chemistry"
+      "title": "Organic chemistry",
+      "summary": "Organic mechanisms, isomerism, functional groups and synthesis routes.",
+      "minutes": 40
     },
     {
       "code": "analysis-and-spectroscopy",
-      "title": "Analysis and spectroscopy"
+      "title": "Analysis and spectroscopy",
+      "summary": "Mass spectrometry, IR and NMR spectroscopy and chromatography.",
+      "minutes": 40
     },
     {
       "code": "practical-skills",
-      "title": "Practical skills"
+      "title": "Practical skills",
+      "summary": "Required practicals, uncertainties and evaluating experiments.",
+      "minutes": 40
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

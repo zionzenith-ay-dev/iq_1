@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "basic-concepts-of-government",
-      "title": "Basic concepts of government"
+      "title": "Basic concepts of government",
+      "summary": "Power, authority, sovereignty, legitimacy and forms of government.",
+      "minutes": 30
     },
     {
       "code": "constitutions",
-      "title": "Constitutions"
+      "title": "Constitutions",
+      "summary": "Types and features of constitutions, federalism and separation of powers.",
+      "minutes": 30
     },
     {
       "code": "arms-of-government",
-      "title": "Arms of government"
+      "title": "Arms of government",
+      "summary": "The legislature, executive and judiciary and how they check each other.",
+      "minutes": 30
     },
     {
       "code": "political-parties-and-elections",
-      "title": "Political parties and elections"
+      "title": "Political parties and elections",
+      "summary": "Political parties, pressure groups, electoral systems and electoral bodies.",
+      "minutes": 30
     },
     {
       "code": "nigerian-political-history",
-      "title": "Nigerian political history"
+      "title": "Nigerian political history",
+      "summary": "Pre-colonial systems, colonial rule, independence and Nigeria’s republics.",
+      "minutes": 30
     },
     {
       "code": "international-organisations",
-      "title": "International organisations"
+      "title": "International organisations",
+      "summary": "The UN, AU, ECOWAS, the Commonwealth and Nigeria’s foreign policy.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

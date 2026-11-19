@@ -313,6 +313,21 @@
 
 ---
 
+#### PL-015 — Free taster, described topics and modules with prices, sequential build status
+
+**Prompt:** keep the taster topic per subject for Free; make sure all other topics still exist for their content to come later, with descriptions, price and any initial info supplied with the modules (labs, activities and exams or quizzes come later); make sure completed dev stages are marked and the undone stages are clear in sequential format.
+
+**Interpretation and assumptions**
+- Free stays as one taster topic per subject (and Module 1 per TechKids course); recorded as the plan rule in a0_dev.md §2b and billing.md §1a.
+- "Initial info" = for every topic and module: title in teaching order, a one-line description and a time estimate; for every subject and course: summary, outcomes, exams or projects, the price and access panel, and a list of what arrives later.
+- "Sequential format" = one table of every step from 0.1 to Phase 4 in build order, each marked ✅ / ◐ / ☐ with what is built and what remains.
+
+**Verification:** PHPUnit (content validation now requires a description and minutes for every topic and module, and a course file for every TechKids course); smoke and auth-smoke pass on Apache and Nginx; Chromium screenshots of outline course and subject pages with no console errors.
+
+**Outputs:** see the commit after `89e0c85`
+
+---
+
 #### PL-014 — Option B for Nginx and XAMPP; learner and tutor dashboards with demo content
 
 **Prompt:** make local setup Option B clear for Nginx and XAMPP so it can be tested locally; make sure the student and tutor dashboards have core components to test with seed and demo content — at least 4 full courses and 4 full subjects, and enough information on all other courses and subjects for subscription (their content can come later).

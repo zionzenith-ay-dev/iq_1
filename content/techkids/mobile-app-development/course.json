@@ -1,0 +1,55 @@
+{
+  "slug": "mobile-app-development",
+  "title": "Mobile App Development",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "mobile-app-fundamentals",
+      "title": "Mobile app fundamentals",
+      "summary": "How mobile apps work, platforms and the development tools.",
+      "minutes": 40
+    },
+    {
+      "code": "ui-layouts",
+      "title": "UI layouts",
+      "summary": "Building screens with layouts, text, images and buttons.",
+      "minutes": 40
+    },
+    {
+      "code": "navigation",
+      "title": "Navigation",
+      "summary": "Moving between screens and passing data.",
+      "minutes": 40
+    },
+    {
+      "code": "state-and-data",
+      "title": "State and data",
+      "summary": "Managing state and saving data on the device.",
+      "minutes": 40
+    },
+    {
+      "code": "apis-and-offline",
+      "title": "APIs and offline",
+      "summary": "Calling web APIs and making the app work offline.",
+      "minutes": 40
+    },
+    {
+      "code": "device-features-and-permissions",
+      "title": "Device features and permissions",
+      "summary": "Camera, location and notifications with proper permissions.",
+      "minutes": 40
+    },
+    {
+      "code": "testing-and-publishing",
+      "title": "Testing and publishing",
+      "summary": "Testing on devices and preparing a store-ready build.",
+      "minutes": 40
+    }
+  ]
+}

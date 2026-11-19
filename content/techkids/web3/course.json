@@ -1,0 +1,55 @@
+{
+  "slug": "web3",
+  "title": "Web3 (blockchain, smart contracts, dApps)",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "money-ledgers-and-trust",
+      "title": "Money, ledgers and trust",
+      "summary": "How money and ledgers work and the problem of trust.",
+      "minutes": 40
+    },
+    {
+      "code": "blockchain-basics",
+      "title": "Blockchain basics",
+      "summary": "Blocks, hashes, consensus and how a blockchain records data.",
+      "minutes": 40
+    },
+    {
+      "code": "wallets-and-keys-test-only",
+      "title": "Wallets and keys (test only)",
+      "summary": "Wallets, public and private keys on a test network only, no real money.",
+      "minutes": 40
+    },
+    {
+      "code": "smart-contracts",
+      "title": "Smart contracts",
+      "summary": "Writing and testing a simple smart contract.",
+      "minutes": 40
+    },
+    {
+      "code": "dapps",
+      "title": "dApps",
+      "summary": "How decentralised apps connect to smart contracts.",
+      "minutes": 40
+    },
+    {
+      "code": "risks-scams-and-the-law",
+      "title": "Risks, scams and the law",
+      "summary": "Scams, volatility, regulation and Nigerian law on digital assets.",
+      "minutes": 40
+    },
+    {
+      "code": "capstone",
+      "title": "Capstone",
+      "summary": "Build and present a small test-network project.",
+      "minutes": 40
+    }
+  ]
+}

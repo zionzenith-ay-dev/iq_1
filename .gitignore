@@ -7,3 +7,7 @@
 /storage/uploads/*
 !/storage/**/.gitkeep
 /storage/mail/*
+
+# Python bytecode
+__pycache__/
+*.pyc

@@ -33,6 +33,22 @@ final class TechkidsFunctionsTest extends TestCase
         }
     }
 
+    public function test_every_course_has_described_modules_and_what_comes_later(): void
+    {
+        $readmes = glob(IQS_ROOT . '/content/techkids/*/README.md') ?: [];
+        $this->assertCount(count($readmes), glob(IQS_ROOT . '/content/techkids/*/course.json'));
+        $full = 0;
+        foreach ($readmes as $f) {
+            $slug = basename(dirname($f));
+            $m = techkids_modules($slug);
+            $full += $m['status'] === 'full' ? 1 : 0;
+            $this->assertSame(techkids_outline($slug)['Modules'], array_column($m['modules'], 'title'), $slug);
+            $this->assertNotEmpty($m['coming_later'], $slug);
+        }
+        $this->assertSame(4, $full);
+        $this->assertNull(techkids_content('java'), 'outline courses are not treated as full');
+    }
+
     public function test_first_module_is_a_free_taster(): void
     {
         $this->assertTrue(techkids_can_open(null, ['tier' => 'genius'], 0));

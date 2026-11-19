@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "commerce-basics",
-      "title": "Commerce basics"
+      "title": "Commerce basics",
+      "summary": "Trade, aids to trade (banking, transport, insurance, advertising) and channels of distribution.",
+      "minutes": 25
     },
     {
       "code": "office-practice",
-      "title": "Office practice"
+      "title": "Office practice",
+      "summary": "The office, its departments, office equipment, mail handling and filing.",
+      "minutes": 25
     },
     {
       "code": "book-keeping",
-      "title": "Book-keeping"
+      "title": "Book-keeping",
+      "summary": "Source documents, the cash book and ledger entries for a small business.",
+      "minutes": 25
     },
     {
       "code": "keyboarding",
-      "title": "Keyboarding"
+      "title": "Keyboarding",
+      "summary": "Touch typing: home keys, speed and accuracy, and formatting simple documents.",
+      "minutes": 25
     },
     {
       "code": "consumer-education",
-      "title": "Consumer education"
+      "title": "Consumer education",
+      "summary": "Rights and duties of consumers, comparing prices and avoiding fake products.",
+      "minutes": 25
     },
     {
       "code": "entrepreneurship",
-      "title": "Entrepreneurship"
+      "title": "Entrepreneurship",
+      "summary": "Spotting business opportunities, planning a small enterprise and basic record keeping.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

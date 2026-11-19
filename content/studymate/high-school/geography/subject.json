@@ -14,30 +14,48 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "map-reading",
-      "title": "Map reading"
+      "title": "Map reading",
+      "summary": "Scale, direction, contours, relief and interpreting topographic maps.",
+      "minutes": 30
     },
     {
       "code": "physical-geography",
-      "title": "Physical geography"
+      "title": "Physical geography",
+      "summary": "The earth’s structure, rocks, landforms and the work of rivers, wind and the sea.",
+      "minutes": 30
     },
     {
       "code": "climate-and-vegetation",
-      "title": "Climate and vegetation"
+      "title": "Climate and vegetation",
+      "summary": "Climate elements, climate types and the world’s vegetation belts.",
+      "minutes": 30
     },
     {
       "code": "population",
-      "title": "Population"
+      "title": "Population",
+      "summary": "Population size, distribution, growth, migration and urbanisation.",
+      "minutes": 30
     },
     {
       "code": "economic-geography",
-      "title": "Economic geography"
+      "title": "Economic geography",
+      "summary": "Agriculture, mining, manufacturing, transport and trade.",
+      "minutes": 30
     },
     {
       "code": "geography-of-nigeria-and-africa",
-      "title": "Geography of Nigeria and Africa"
+      "title": "Geography of Nigeria and Africa",
+      "summary": "Relief, climate, resources, population and economic activities of Nigeria and Africa.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

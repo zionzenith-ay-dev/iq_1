@@ -67,7 +67,18 @@ function techkids_content(string $slug): ?array
         $d = is_file($file) ? json_decode((string) file_get_contents($file), true) : null;
         $cache[$slug] = is_array($d) && ($d['slug'] ?? '') === $slug && !empty($d['modules']) ? $d : null;
     }
-    return $cache[$slug];
+    return ($cache[$slug]['status'] ?? '') === 'full' ? $cache[$slug] : null;
+}
+
+/** Every course's module list (full or outline): code, title, summary, minutes; plus what arrives later. */
+function techkids_modules(string $slug): array
+{
+    $file = IQS_ROOT . '/content/techkids/' . basename($slug) . '/course.json';
+    $d = is_file($file) ? json_decode((string) file_get_contents($file), true) : null;
+    if (!is_array($d) || empty($d['modules'])) {
+        return ['status' => 'outline', 'modules' => array_map(fn ($t) => ['title' => $t, 'summary' => '', 'minutes' => null], techkids_outline($slug)['Modules'] ?? []), 'coming_later' => []];
+    }
+    return ['status' => (string) $d['status'], 'modules' => $d['modules'], 'coming_later' => $d['coming_later'] ?? []];
 }
 
 /** Can the learner open module $index? Module 1 is a free taster; the rest need the course's plan tier. */
@@ -163,8 +174,16 @@ function techkids_validate_content(): array
     foreach (glob(IQS_ROOT . '/content/techkids/*/course.json') ?: [] as $file) {
         $slug = basename(dirname($file));
         $d = json_decode((string) file_get_contents($file), true);
-        if (!is_array($d) || ($d['slug'] ?? '') !== $slug || empty($d['modules'])) {
+        if (!is_array($d) || ($d['slug'] ?? '') !== $slug || empty($d['modules']) || !in_array($d['status'] ?? '', ['full', 'outline'], true)) {
             $problems[] = "$slug: invalid course.json";
+            continue;
+        }
+        foreach ($d['modules'] as $i => $m) {
+            if (empty($m['title']) || mb_strlen((string) ($m['summary'] ?? '')) < 20 || empty($m['minutes'])) {
+                $problems[] = "$slug#$i: every module needs a title, a description and minutes";
+            }
+        }
+        if ($d['status'] === 'outline') {
             continue;
         }
         foreach ($d['modules'] as $i => $m) {

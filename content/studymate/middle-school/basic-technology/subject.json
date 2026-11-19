@@ -12,30 +12,48 @@
   "exams": [
     "BECE (JSCE)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "safety-in-workshops",
-      "title": "Safety in workshops"
+      "title": "Safety in workshops",
+      "summary": "Workshop rules, protective clothing, safety signs and first aid for common accidents.",
+      "minutes": 25
     },
     {
       "code": "materials-and-their-uses",
-      "title": "Materials and their uses"
+      "title": "Materials and their uses",
+      "summary": "Properties and uses of wood, metals, ceramics, plastics and rubber.",
+      "minutes": 25
     },
     {
       "code": "technical-drawing-basics",
-      "title": "Technical drawing basics"
+      "title": "Technical drawing basics",
+      "summary": "Drawing instruments, lines, lettering and drawing simple plane figures to scale.",
+      "minutes": 25
     },
     {
       "code": "simple-tools-and-machines",
-      "title": "Simple tools and machines"
+      "title": "Simple tools and machines",
+      "summary": "Hand tools for marking, cutting and joining, and simple machines with their mechanical advantage.",
+      "minutes": 25
     },
     {
       "code": "electricity-basics",
-      "title": "Electricity basics"
+      "title": "Electricity basics",
+      "summary": "Circuits, conductors and insulators, cells, switches and safe use of electricity at home.",
+      "minutes": 25
     },
     {
       "code": "maintenance",
-      "title": "Maintenance"
+      "title": "Maintenance",
+      "summary": "Caring for tools and machines: cleaning, oiling, storing and spotting faults early.",
+      "minutes": 25
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."

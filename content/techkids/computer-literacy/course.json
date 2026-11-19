@@ -1,0 +1,55 @@
+{
+  "slug": "computer-literacy",
+  "title": "Computer Literacy and Microsoft Office",
+  "status": "outline",
+  "coming_later": [
+    "Short lessons for each module",
+    "Guided exercises and labs with automatic checks",
+    "Module quiz and badge",
+    "Projects with rubric review"
+  ],
+  "modules": [
+    {
+      "code": "computer-basics-and-typing",
+      "title": "Computer basics and typing",
+      "summary": "Parts of a computer, switching on and off safely, and touch typing practice.",
+      "minutes": 40
+    },
+    {
+      "code": "files-and-folders",
+      "title": "Files and folders",
+      "summary": "Creating, naming, moving and backing up files and folders.",
+      "minutes": 40
+    },
+    {
+      "code": "word-processing",
+      "title": "Word processing",
+      "summary": "Writing, formatting and printing letters and reports.",
+      "minutes": 40
+    },
+    {
+      "code": "spreadsheets",
+      "title": "Spreadsheets",
+      "summary": "Tables, formulas and charts for everyday calculations.",
+      "minutes": 40
+    },
+    {
+      "code": "presentations",
+      "title": "Presentations",
+      "summary": "Building and presenting clear slide shows.",
+      "minutes": 40
+    },
+    {
+      "code": "internet-email-and-online-safety",
+      "title": "Internet, email and online safety",
+      "summary": "Searching well, using email, and protecting yourself and others online.",
+      "minutes": 40
+    },
+    {
+      "code": "certification-practice-14",
+      "title": "Certification practice (14+)",
+      "summary": "Practice for digital-skills certificates for learners aged 14 and over.",
+      "minutes": 40
+    }
+  ]
+}

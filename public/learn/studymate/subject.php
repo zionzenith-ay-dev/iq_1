@@ -29,15 +29,13 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.outcomes')) ?></h2>
     <ul class="feature-list"><?php foreach ($s['outcomes'] as $o): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($o) ?></span></li><?php endforeach; ?></ul>
     <?php if (!empty($s['note'])): ?><div class="callout"><h3><?= e(t('learner.outline_note')) ?></h3><p><?= e($s['note']) ?></p></div><?php endif; ?>
-    <?php if (!$isPaid && $s['status'] === 'full'): ?><p class="alert alert--warning"><?= e(t('learner.free_note')) ?>
-      <?php if ($upgrade): ?> <a class="btn btn--primary btn--sm" href="<?= e($upgrade) ?>"><?= e(t('learner.upgrade')) ?></a><?php else: ?> <?= e(t('learner.upgrade_child')) ?><?php endif; ?></p><?php endif; ?>
   </section>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.topics')) ?></h2>
     <ol class="list-plain">
     <?php foreach ($s['topics'] as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i); ?>
       <li class="topic-row"><span class="topic-row__num<?= $p && $p['mastered_at'] ? ' is-met' : '' ?>"><?= $p && $p['mastered_at'] ? icon('check') : e($i + 1) ?></span>
         <div class="topic-row__body"><div><h3><?= e($tp['title']) ?></h3>
-          <?php if (!empty($tp['summary'])): ?><small class="muted"><?= e($tp['summary']) ?></small><?php endif; ?></div>
+          <?php if (!empty($tp['summary'])): ?><small class="muted"><?= e($tp['summary']) ?><?= !empty($tp['minutes']) ? ' · ' . e(t('learner.topic_desc_minutes', ['n' => $tp['minutes']])) : '' ?></small><?php endif; ?></div>
           <div class="topic-row__actions">
           <?php if (!$has): ?><span class="chip chip--draw"><?= e(t('learner.topic_soon')) ?></span>
           <?php elseif (!$open): ?><span class="chip chip--pro"><?= icon('lock') ?> <?= e(t('learner.locked')) ?></span>
@@ -48,4 +46,5 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
           <?php endif; ?></div></div></li>
     <?php endforeach; ?></ol>
   </section>
+  <?php view('partials/plan-includes', ['tier' => 'pro', 'kind' => 'subject', 'upgrade' => $upgrade, 'included' => $isPaid, 'coming' => $s['coming_later'] ?? []]); ?>
 <?php });

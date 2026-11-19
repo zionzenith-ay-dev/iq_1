@@ -14,34 +14,54 @@
     "NECO",
     "JAMB (UTME)"
   ],
+  "coming_later": [
+    "Lessons with worked examples and read-aloud",
+    "Practice: 40+ items per topic with hints and worked solutions",
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)"
+  ],
   "topics": [
     {
       "code": "computer-systems",
-      "title": "Computer systems"
+      "title": "Computer systems",
+      "summary": "Hardware, software, the CPU, memory, storage and computer generations.",
+      "minutes": 30
     },
     {
       "code": "data-representation",
-      "title": "Data representation"
+      "title": "Data representation",
+      "summary": "Number systems, binary arithmetic, characters, images and sound as data.",
+      "minutes": 30
     },
     {
       "code": "algorithms-and-flowcharts",
-      "title": "Algorithms and flowcharts"
+      "title": "Algorithms and flowcharts",
+      "summary": "Problem solving with algorithms, pseudocode and flowcharts.",
+      "minutes": 30
     },
     {
       "code": "programming-python",
-      "title": "Programming (Python)"
+      "title": "Programming (Python)",
+      "summary": "Variables, selection, loops, functions and lists in Python.",
+      "minutes": 30
     },
     {
       "code": "databases",
-      "title": "Databases"
+      "title": "Databases",
+      "summary": "Tables, records, keys and simple SQL queries in a database.",
+      "minutes": 30
     },
     {
       "code": "networks-and-the-internet",
-      "title": "Networks and the internet"
+      "title": "Networks and the internet",
+      "summary": "Network types, topologies, the internet, the web and online security.",
+      "minutes": 30
     },
     {
       "code": "computer-ethics",
-      "title": "Computer ethics"
+      "title": "Computer ethics",
+      "summary": "Responsible use, data privacy, intellectual property and cybercrime.",
+      "minutes": 30
     }
   ],
   "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
