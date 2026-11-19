@@ -6,7 +6,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $user = require_login();
-$profile = db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [(string) ($_POST['child'] ?? '')]);
+$profile = authz_profile((string) ($_POST['child'] ?? ''));
 if ($profile === null || !report_can_share($user, $profile)) {
     flash('error', t('report.cannot_share'));
     redirect(auth_home_path());

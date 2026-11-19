@@ -15,8 +15,8 @@ dashboard_page('/parent/reports', function (array $user): void {
         return;
     }
     $childId = (string) ($_GET['child'] ?? $children[0]['id']);
-    $profile = in_array($childId, array_column($children, 'id'), true) ? db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$childId]) : null;
-    $profile ??= db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$children[0]['id']]);
+    $profile = in_array($childId, array_column($children, 'id'), true) ? authz_profile($childId) : null;
+    $profile ??= authz_profile($children[0]['id']);
     $type = in_array($_GET['type'] ?? '', REPORT_TYPES, true) ? (string) $_GET['type'] : 'study';
     $days = (int) ($_GET['days'] ?? 30);
     $report = report_build($type, $profile, $days);

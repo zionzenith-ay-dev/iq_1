@@ -372,3 +372,34 @@ function market_earnings(string $tutorId): array
     return ['payouts' => db_all('SELECT * FROM en_payouts WHERE tutor_user_id = ? ORDER BY period DESC, source_type', [$tutorId]),
             'royalties' => db_all('SELECT r.*, s.title FROM en_royalty_lines r JOIN en_tutor_subjects s ON s.id = r.subject_id WHERE r.tutor_user_id = ? ORDER BY r.period DESC', [$tutorId])];
 }
+
+/** Tutor home figures: payouts not yet paid, and published subjects. */
+function market_tutor_totals(string $tutorId): array
+{
+    return [
+        'pending_minor' => (int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS s FROM en_payouts WHERE tutor_user_id = ? AND status IN ('pending','approved')", [$tutorId])['s'] ?? 0),
+        'published' => (int) (db_one("SELECT COUNT(*) AS n FROM en_tutor_subjects WHERE tutor_user_id = ? AND status = 'published'", [$tutorId])['n'] ?? 0),
+    ];
+}
+
+/** A tutor's own subject that can still be edited (draft or rejected). */
+function market_subject_editable(string $tutorId, string $id): ?array
+{
+    return db_one("SELECT * FROM en_tutor_subjects WHERE id = ? AND tutor_user_id = ? AND status IN ('draft','rejected')", [$id, $tutorId]);
+}
+
+/** Units of tutor subjects a learner has completed, as "code:unit" => true. */
+function market_units_done(array $profile): array
+{
+    $done = [];
+    foreach (db_all("SELECT object_id FROM an_learning_events WHERE subject_pseudo_id = ? AND JSON_VALUE(props, '$.tutor_subject') = 'true'", [$profile['pseudo_id']]) as $r) {
+        $done[$r['object_id']] = true;
+    }
+    return $done;
+}
+
+/** All tutor payouts for Finance (newest period first). */
+function market_all_payouts(int $limit = 200): array
+{
+    return db_all('SELECT p.*, u.display_name AS tutor_name FROM en_payouts p JOIN acc_users u ON u.id = p.tutor_user_id ORDER BY p.period DESC, u.display_name LIMIT ' . max(1, $limit));
+}

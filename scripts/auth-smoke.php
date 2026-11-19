@@ -439,6 +439,7 @@ if (paystack_mode() === 'mock') {
     check('ledger balances to zero', (int) ($ledger['s'] ?? 1) === 0);
     $inv = db_one("SELECT id, number FROM bil_invoices WHERE checkout_ref = ?", [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
 check('receipt listed in billing', str_contains(get('/account/billing')['body'], (string) $inv['number']) && str_contains(get('/account/billing?invoice=' . $inv['id'])['body'], 'Pro plan, 3 months'));
+    db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan'", [$ada]);   // keep Ada on Free for the demo (local test data only)
     $r = submit("/checkout?type=resource&slug=sample-jss1-maths-workbook&months=6&learner[]=$kid", '/handlers/checkout-create', ['type' => 'resource', 'slug' => 'sample-jss1-maths-workbook', 'months' => 6, 'learner' => [$kid]]);
     pay_redirect($r['location']);
     check('Resource Hub workbook bought for 6 months', db_one("SELECT expires_at FROM rs_library_items li JOIN rs_items i ON i.id = li.item_id WHERE i.slug = 'sample-jss1-maths-workbook' AND li.learner_id = ? ORDER BY li.created_at DESC LIMIT 1", [$kid]) !== null);

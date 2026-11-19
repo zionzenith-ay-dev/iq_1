@@ -9,10 +9,10 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 $user = require_login();
 $reference = (string) ($_GET['reference'] ?? $_GET['trxref'] ?? '');
-$invoice = db_one('SELECT * FROM bil_invoices WHERE checkout_ref = ? AND buyer_user_id = ?', [$reference, $user['id']]);
+$invoice = billing_invoice_by_ref($user['id'], $reference);
 $status = $invoice ? billing_confirm($reference) : 'unknown';
 $status = $status === 'already_paid' ? 'paid' : $status;
-$invoice = $invoice ? db_one('SELECT * FROM bil_invoices WHERE id = ?', [$invoice['id']]) : null;
+$invoice = $invoice ? billing_invoice_by_id($invoice['id']) : null;
 auth_page(['key' => 'checkout-return', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($status, $invoice): void { ?>
   <p class="eyebrow"><?= icon($status === 'paid' ? 'check' : ($status === 'pending' ? 'clock' : 'alert')) ?></p>
   <h1><?= e(t('billing.return_' . $status)) ?></h1>

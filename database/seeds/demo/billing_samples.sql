@@ -8,6 +8,9 @@
 -- and a live listing for WAEC, JAMB and BECE, plus one published StudyMate subject. teacher@demo has a 3.0 appraisal
 -- (not in the top 20% here). Dates are relative to the seed run. Load with: php scripts/db-seed.php --demo
 
+-- Ada and Kemi stay on Free (remove plans that test runs may have bought for them).
+DELETE FROM bil_entitlements WHERE feature = 'plan' AND learner_id IN ('a76c91a4-d21e-50cb-86f7-7015496d4949', '6addea38-579d-5659-9cc8-f215565eab70');
+
 INSERT INTO org_organizations (id, type, name) VALUES ('2e3e417a-d523-5def-9178-afbfc78a4fa1', 'tutor_org', 'Demo Tutor Network (IQSkool)') ON DUPLICATE KEY UPDATE name = VALUES(name);
 INSERT IGNORE INTO org_memberships (org_id, user_id, role) VALUES ('2e3e417a-d523-5def-9178-afbfc78a4fa1', '18dcd5d7-38c1-59fc-97f6-9cdced21f1c2', 'school_admin'), ('2e3e417a-d523-5def-9178-afbfc78a4fa1', '1533af1b-75e5-5c26-ab50-3e02e777aaf3', 'tutor');
 INSERT INTO en_appraisal_cycles (id, org_id, framework_id, name, kind, opens_on, closes_on, status, created_by) VALUES ('c32e0033-34d3-5520-a19b-c3ddd5d98fa1', '2e3e417a-d523-5def-9178-afbfc78a4fa1', '77e49ab0-c27f-5b50-92eb-bcab53626e86', '2026 annual appraisal (demo)', 'school', DATE_SUB(CURRENT_DATE, INTERVAL 60 DAY), DATE_ADD(CURRENT_DATE, INTERVAL 30 DAY), 'open', '18dcd5d7-38c1-59fc-97f6-9cdced21f1c2') ON DUPLICATE KEY UPDATE name = VALUES(name);

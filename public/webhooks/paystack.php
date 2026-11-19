@@ -23,7 +23,7 @@ if (!paystack_signature_valid($raw, (string) ($_SERVER['HTTP_X_PAYSTACK_SIGNATUR
 $event = json_decode($raw, true);
 $reference = (string) ($event['data']['reference'] ?? '');
 $eventId = (string) (($event['event'] ?? 'unknown') . ':' . ($event['data']['id'] ?? $reference));
-$new = db_exec("INSERT IGNORE INTO bil_provider_events (id, provider, provider_event_id, payload) VALUES (?, 'paystack', ?, ?)", [uuid7(), $eventId, $raw]) > 0;
+$new = billing_webhook_store('paystack', $eventId, $raw);
 http_response_code(200);
 echo 'ok';
 if (function_exists('fastcgi_finish_request')) {
@@ -34,9 +34,9 @@ if (!$new) {
 }
 try {
     $outcome = ($event['event'] ?? '') === 'charge.success' && $reference !== '' ? billing_confirm($reference) : 'ignored';
-    db_exec("UPDATE bil_provider_events SET processed_at = CURRENT_TIMESTAMP(3) WHERE provider = 'paystack' AND provider_event_id = ?", [$eventId]);
+    billing_webhook_done('paystack', $eventId);
     app_log('info', 'paystack_webhook', ['event' => $event['event'] ?? '', 'outcome' => $outcome]);
 } catch (Throwable $e) {
-    db_exec("UPDATE bil_provider_events SET error = ? WHERE provider = 'paystack' AND provider_event_id = ?", [mb_substr($e->getMessage(), 0, 500), $eventId]);
+    billing_webhook_done('paystack', $eventId, $e->getMessage());
     app_log('error', 'paystack_webhook_failed', ['message' => $e->getMessage()]);
 }

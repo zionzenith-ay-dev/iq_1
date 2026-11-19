@@ -22,7 +22,12 @@ function view(string $__template, array $__data = []): void
 function render(string $template, array $data = []): string
 {
     ob_start();
-    view($template, $data);
+    try {
+        view($template, $data);
+    } catch (Throwable $e) {
+        ob_end_clean();
+        throw $e;
+    }
     return (string) ob_get_clean();
 }
 

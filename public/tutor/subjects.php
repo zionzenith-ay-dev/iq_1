@@ -7,7 +7,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 dashboard_page('/tutor/subjects', function (array $user): void {
     $e = market_eligibility($user['id']);
     [$errors, $old] = form_state('subject');
-    $editing = isset($_GET['id']) ? db_one("SELECT * FROM en_tutor_subjects WHERE id = ? AND tutor_user_id = ? AND status IN ('draft','rejected')", [(string) $_GET['id'], $user['id']]) : null;
+    $editing = isset($_GET['id']) ? market_subject_editable($user['id'], (string) $_GET['id']) : null;
     if ($editing) {
         $old += ['id' => $editing['id'], 'title' => $editing['title'], 'level_code' => $editing['level_code'], 'exam_code' => $editing['exam_code'], 'summary' => $editing['summary'],
                  'units' => implode("\n", array_column(json_decode((string) $editing['units'], true) ?: [], 'title'))];

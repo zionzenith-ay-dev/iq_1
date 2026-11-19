@@ -17,7 +17,7 @@ dashboard_page('/learn', function (array $user): void {
     $level = sm_level_for_band($profile['band']);
     $levelRow = curriculum_level($level);
     $week = report_study($profile, 7)['totals'];
-    $mastered = (int) (db_one('SELECT COUNT(*) AS n FROM sm_topic_progress WHERE learner_id = ? AND mastered_at IS NOT NULL', [$profile['id']])['n'] ?? 0);
+    $mastered = sm_mastered_count($profile['id']);
     $continue = sm_continue($profile);
     $summary = sm_progress_summary($profile['id']);
     $subjects = array_values(array_filter(sm_subjects($level), fn ($s) => $s['status'] === 'full' || isset($summary["$level/{$s['code']}"])));

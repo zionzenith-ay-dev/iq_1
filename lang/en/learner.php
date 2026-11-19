@@ -53,5 +53,6 @@ return [
     'price_opens_course' => 'Opens this course and every other TechKids course at this tier.',
     'price_family' => 'Family (2 children) ₦7,500 a month and Family Plus (3–5 children) ₦12,500 a month cover each child at Pro level. Pay for 3, 6 or 12 months; 6 months saves 10% and 12 months saves 20%.',
     'coming_later' => 'Coming later', 'topic_desc_minutes' => 'About {n} min',
+    'no_consent' => 'A parent or guardian needs to give consent before this learner can study. They can do this from their dashboard.',
     'upgrade_child' => 'Ask your parent or guardian to choose a plan.', 'upgrade' => 'See plans',
 ];

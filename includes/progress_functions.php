@@ -17,28 +17,16 @@ function report_subject_name(string $code): string
     return ucwords(str_replace(['-', '_'], ' ', $code));
 }
 
-/** Who may see a learner's reports: their linked guardians and the learner themselves. */
+/** Who may see a learner's reports: the learner, linked guardians, and a tutor with an active booking (authz learner.view). */
 function report_can_view(array $user, string $learnerId): bool
 {
-    if (!empty($user['learner_id'])) {
-        return $user['learner_id'] === $learnerId;
-    }
-    if (db_one('SELECT 1 AS x FROM prf_learner_profiles WHERE id = ? AND user_id = ?', [$learnerId, $user['id']]) !== null) {
-        return true;
-    }
-    return db_one('SELECT 1 AS x FROM prf_guardian_links WHERE learner_id = ? AND guardian_user_id = ?', [$learnerId, $user['id']]) !== null;
+    return can($user, 'learner.view', ['learner' => $learnerId]);
 }
 
 /** Who may create share links: guardians, or a learner who is 18. Children never share their own reports. */
 function report_can_share(array $user, array $profile): bool
 {
-    if (!empty($user['is_child'])) {
-        return false;
-    }
-    if ($profile['user_id'] === $user['id']) {
-        return auth_age((int) $profile['birth_year'], (int) $profile['birth_month']) >= (int) config('auth.adult_age');
-    }
-    return db_one('SELECT 1 AS x FROM prf_guardian_links WHERE learner_id = ? AND guardian_user_id = ?', [$profile['id'], $user['id']]) !== null;
+    return can($user, 'report.share', ['learner' => (string) $profile['id']]);
 }
 
 function report_since(int $days): string
@@ -245,4 +233,10 @@ function report_share_revoke(array $user, string $shareId): bool
     db_exec('UPDATE rpt_share_links SET revoked_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$shareId]);
     audit('report.share_revoked', 'user', $user['id'], 'learner', $share['pid'], [], $share['porg']);
     return true;
+}
+
+/** The active learner profile behind an open share link. */
+function report_share_profile(array $share): ?array
+{
+    return db_one("SELECT * FROM prf_learner_profiles WHERE id = ? AND status = 'active'", [$share['learner_id']]);
 }

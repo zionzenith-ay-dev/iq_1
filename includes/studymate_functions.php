@@ -156,8 +156,8 @@ function sm_resolve(?array $profile, string $level, string $subject, string $top
     if ($s === null || $t === null || !sm_topic_has_content($t)) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];
     }
-    if (!sm_can_open($profile, $i)) {
-        return ['ok' => false, 'error' => t('learner.topic_locked')];
+    if (!can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => $i])) {
+        return ['ok' => false, 'error' => t(authz_has_consent($profile) ? 'learner.topic_locked' : 'learner.no_consent')];
     }
     return ['ok' => true, 'subject' => $s, 'index' => $i, 'topic' => $t];
 }
@@ -274,4 +274,16 @@ function learner_upgrade_url(array $user, ?array $profile, string $tier): ?strin
 function learner_age(array $profile): int
 {
     return auth_age((int) $profile['birth_year'], (int) $profile['birth_month']);
+}
+
+/** Number of topics a learner has mastered (all subjects). */
+function sm_mastered_count(string $learnerId): int
+{
+    return (int) (db_one('SELECT COUNT(*) AS n FROM sm_topic_progress WHERE learner_id = ? AND mastered_at IS NOT NULL', [$learnerId])['n'] ?? 0);
+}
+
+/** Topics to practise next: not yet mastered first, then most recent. */
+function sm_practice_queue(string $learnerId, int $limit = 12): array
+{
+    return db_all('SELECT * FROM sm_topic_progress WHERE learner_id = ? ORDER BY mastered_at IS NOT NULL, updated_at DESC LIMIT ' . max(1, $limit), [$learnerId]);
 }

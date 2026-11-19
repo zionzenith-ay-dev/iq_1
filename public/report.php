@@ -12,7 +12,7 @@ header('Referrer-Policy: no-referrer');
 $share = report_share_open((string) ($_GET['t'] ?? ''));
 $report = null;
 if ($share !== null) {
-    $profile = db_one("SELECT * FROM prf_learner_profiles WHERE id = ? AND status = 'active'", [$share['learner_id']]);
+    $profile = report_share_profile($share);
     $report = $profile ? report_build($share['report_type'], $profile, (int) $share['period_days']) : null;
 }
 if ($report === null) {

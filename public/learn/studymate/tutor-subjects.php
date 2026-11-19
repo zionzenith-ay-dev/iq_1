@@ -7,12 +7,7 @@ require __DIR__ . '/../../../includes/bootstrap.php';
 dashboard_page('/learn/studymate/tutor-subjects', function (array $user): void {
     $profile = current_learner_profile();
     $subjects = market_published_subjects();
-    $done = [];
-    if ($profile) {
-        foreach (db_all("SELECT object_id FROM an_learning_events WHERE subject_pseudo_id = ? AND JSON_VALUE(props, '$.tutor_subject') = 'true'", [$profile['pseudo_id']]) as $r) {
-            $done[$r['object_id']] = true;
-        }
-    } ?>
+    $done = $profile ? market_units_done($profile) : []; ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('market.learn_title')) ?></h2><p class="muted"><?= e(t('market.learn_lead')) ?></p>
     <?php if ($subjects === []): ?><p class="muted"><?= e(t('market.none_published')) ?></p><?php endif; ?></section>
   <?php foreach ($subjects as $s): ?>

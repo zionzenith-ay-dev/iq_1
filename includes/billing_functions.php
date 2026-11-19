@@ -136,17 +136,7 @@ function billing_quote(array $user, array $item): array
 /** Adults pay: a guardian for their child, or a learner aged 18 for themselves. */
 function billing_can_pay_for(array $user, string $learnerId): bool
 {
-    if (!empty($user['is_child'])) {
-        return false;
-    }
-    $p = db_one('SELECT user_id, birth_year, birth_month FROM prf_learner_profiles WHERE id = ?', [$learnerId]);
-    if ($p === null) {
-        return false;
-    }
-    if ($p['user_id'] === $user['id']) {
-        return auth_age((int) $p['birth_year'], (int) $p['birth_month']) >= (int) config('auth.adult_age');
-    }
-    return db_one('SELECT 1 AS x FROM prf_guardian_links WHERE learner_id = ? AND guardian_user_id = ?', [$learnerId, $user['id']]) !== null;
+    return can($user, 'learner.pay', ['learner' => $learnerId]);
 }
 
 function billing_learner_name(string $learnerId): string
@@ -434,4 +424,34 @@ function plan_price_summary(string $tier): ?array
         }
     }
     return ['tier' => $tier, 'name' => (string) $monthly['name'], 'monthly' => (int) $monthly['amount_minor'], 'terms' => $terms];
+}
+
+/** The buyer's invoice for a checkout reference (optionally only while still open). */
+function billing_invoice_by_ref(string $userId, string $reference, bool $openOnly = false): ?array
+{
+    return db_one('SELECT * FROM bil_invoices WHERE checkout_ref = ? AND buyer_user_id = ?' . ($openOnly ? " AND status = 'open'" : ''), [$reference, $userId]);
+}
+
+function billing_invoice_by_id(string $invoiceId): ?array
+{
+    return db_one('SELECT * FROM bil_invoices WHERE id = ?', [$invoiceId]);
+}
+
+/** Display name of a purchased item for billing pages. */
+function billing_item_title(string $kind, string $ref): string
+{
+    return $kind === 'course' ? (cpd_course($ref)['title'] ?? $ref) : (db_one('SELECT title FROM rs_items WHERE slug = ?', [$ref])['title'] ?? $ref);
+}
+
+/** Record a provider webhook once. Returns false when the event was already stored (a retry). */
+function billing_webhook_store(string $provider, string $eventId, string $raw): bool
+{
+    return db_exec('INSERT IGNORE INTO bil_provider_events (id, provider, provider_event_id, payload) VALUES (?, ?, ?, ?)', [uuid7(), $provider, $eventId, $raw]) > 0;
+}
+
+function billing_webhook_done(string $provider, string $eventId, ?string $error = null): void
+{
+    $error === null
+        ? db_exec('UPDATE bil_provider_events SET processed_at = CURRENT_TIMESTAMP(3) WHERE provider = ? AND provider_event_id = ?', [$provider, $eventId])
+        : db_exec('UPDATE bil_provider_events SET error = ? WHERE provider = ? AND provider_event_id = ?', [mb_substr($error, 0, 500), $provider, $eventId]);
 }

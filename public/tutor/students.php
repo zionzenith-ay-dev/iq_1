@@ -15,7 +15,7 @@ dashboard_page('/tutor/students', function (array $user): void {
     }
     $learnerId = (string) ($_GET['learner'] ?? '');
     if ($learnerId !== '') {
-        $profile = tutoring_teaches($user['id'], $learnerId) ? db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$learnerId]) : null;
+        $profile = tutoring_teaches($user['id'], $learnerId) && can($user, 'learner.view', ['learner' => $learnerId]) ? authz_profile($learnerId) : null;
         if ($profile === null) {
             echo '<p class="alert alert--warning">' . e(t('tutoring.progress_denied')) . '</p>';
         } else {

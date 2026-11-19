@@ -125,7 +125,7 @@ function techkids_submit_quiz(?array $profile, string $slug, int $index, array $
     if ($course === null || $module === null || $courseId === null) {
         return ['ok' => false, 'error' => t('learner.course_missing')];
     }
-    if (!techkids_can_open($profile, $course, $index)) {
+    if (!can(current_user(), 'techkids.module', ['learner' => $profile['id'], 'course' => $course, 'index' => $index])) {
         return ['ok' => false, 'error' => t('learner.module_locked', ['tier' => ucfirst((string) $course['tier'])])];
     }
     if (count(array_filter($answers, fn ($a) => $a !== '' && $a !== null)) < count($module['quiz'])) {

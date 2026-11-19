@@ -9,8 +9,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/tutor', function (array $user): void {
     $e = market_refresh_tutor($user['id']);
-    $pending = (int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS s FROM en_payouts WHERE tutor_user_id = ? AND status IN ('pending','approved')", [$user['id']])['s'] ?? 0);
-    $published = (int) (db_one("SELECT COUNT(*) AS n FROM en_tutor_subjects WHERE tutor_user_id = ? AND status = 'published'", [$user['id']])['n'] ?? 0);
+    ['pending_minor' => $pending, 'published' => $published] = market_tutor_totals($user['id']);
     $catalog = cpd_catalog();
     $upcoming = tutoring_upcoming_for_tutor($user['id']);
     $reviews = tutoring_reviews($user['id']); ?>

@@ -139,7 +139,7 @@ function tutoring_sessions(string $where, array $params, string $order = 's.star
 {
     return db_all("SELECT s.*, p.display_name AS learner_name, b.exam_code, b.subject, b.guardian_user_id, u.display_name AS tutor_name
                    FROM en_tutor_sessions s JOIN en_bookings b ON b.id = s.booking_id JOIN prf_learner_profiles p ON p.id = s.learner_id
-                   JOIN acc_users u ON u.id = s.tutor_user_id WHERE $where ORDER BY $order", $params);
+                   JOIN acc_users u ON u.id = s.tutor_user_id WHERE $where ORDER BY $order", $params);   // sql: fixed fragment
 }
 
 function tutoring_upcoming_for_tutor(string $tutorId, int $limit = 50): array

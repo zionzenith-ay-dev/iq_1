@@ -1,0 +1,102 @@
+# IQSkool — CI (docs/a0_dev.md step 0.2 · docs/OPERATIONS.md P2). Runs on every pull request and every push.
+# Job "checks": syntax, module rules (SQL placement, table prefixes, placeholders, applied migrations unchanged),
+#               file plan and dependency audit. Job "tests": fresh MariaDB 11.8 → migrate → seed → PHPUnit →
+#               smoke and end-to-end journeys against the PHP built-in server with the dev router.
+# Same commands locally: composer check · php scripts/check-architecture.php · composer test · composer smoke · composer smoke:auth
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, 'claude/**']
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Lint and module rules
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, sodium, curl, intl
+          coverage: none
+      - name: Install dev tools
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: PHP syntax (php -l)
+        run: composer lint
+      - name: Architecture check
+        run: |
+          if [ -n "${{ github.base_ref }}" ]; then
+            php scripts/check-architecture.php --base=origin/${{ github.base_ref }}
+          else
+            php scripts/check-architecture.php
+          fi
+      - name: File plan (scaffold.py --check)
+        run: python3 scaffold.py --check
+      - name: Dependency audit
+        run: composer audit --no-interaction
+
+  tests:
+    name: PHPUnit, smoke and end-to-end
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      mariadb:
+        image: mariadb:11.8
+        env:
+          MARIADB_ROOT_PASSWORD: ci-root
+          MARIADB_DATABASE: iqskool
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="healthcheck.sh --connect --innodb_initialized"
+          --health-interval=5s --health-timeout=5s --health-retries=20
+    env:
+      APP_ENV: local
+      APP_URL: http://localhost:8080
+      APP_KEY: ci-only-key-not-secret-0123456789abcdef
+      DB_HOST: 127.0.0.1
+      DB_PORT: '3306'
+      DB_NAME: iqskool
+      DB_USER: root
+      DB_PASS: ci-root
+      MAIL_DRIVER: log
+      AUTH_DEVMOCK: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, sodium, curl, intl
+          coverage: none
+      - name: Install dev tools
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: Migrate a fresh database (twice, to prove it is idempotent)
+        run: |
+          php scripts/db-migrate.php
+          php scripts/db-migrate.php
+      - name: Seed reference and demo data
+        run: php scripts/db-seed.php --demo
+      - name: PHPUnit
+        run: vendor/bin/phpunit --colors=never
+      - name: Start the site (built-in server + dev router)
+        run: |
+          PHP_CLI_SERVER_WORKERS=4 php -S localhost:8080 -t public scripts/dev-router.php > storage/logs/ci-server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8080/ && break; sleep 1; done
+      - name: Smoke test (public pages, sign-in redirects, hidden files)
+        run: php scripts/smoke-test.php http://localhost:8080
+      - name: End-to-end journeys (sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate, TechKids)
+        run: php scripts/auth-smoke.php http://localhost:8080
+      - name: Logs on failure
+        if: failure()
+        run: tail -n 200 storage/logs/*.log || true

@@ -13,7 +13,7 @@ dashboard_page('/learn/studymate/practice', function (array $user): void {
     $subject = (string) ($_GET['subject'] ?? '');
     $topic = (string) ($_GET['topic'] ?? '');
     if ($topic === '') {
-        $rows = $profile ? db_all('SELECT * FROM sm_topic_progress WHERE learner_id = ? ORDER BY mastered_at IS NOT NULL, updated_at DESC LIMIT 12', [$profile['id']]) : []; ?>
+        $rows = $profile ? sm_practice_queue($profile['id']) : []; ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.practice_pick')) ?></h2><p class="muted"><?= e(t('learner.practice_pick_lead')) ?></p>
     <?php if ($rows === []): ?><p class="muted"><?= e(t('learner.practice_none')) ?></p><a class="btn btn--primary" href="/learn/studymate"><?= e(t('learner.all_subjects')) ?></a><?php else: ?>
     <ul class="list-plain"><?php foreach ($rows as $row): $s = sm_subject($row['level_code'], $row['subject_code']); [, $tp] = $s ? sm_topic($s, $row['topic_code']) : [null, null]; if (!$tp) { continue; } ?>

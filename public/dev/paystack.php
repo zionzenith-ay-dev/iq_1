@@ -15,7 +15,7 @@ if (paystack_mode() !== 'mock') {
 }
 $user = require_login();
 $reference = (string) ($_GET['reference'] ?? '');
-$invoice = db_one("SELECT * FROM bil_invoices WHERE checkout_ref = ? AND buyer_user_id = ? AND status = 'open'", [$reference, $user['id']]);
+$invoice = billing_invoice_by_ref($user['id'], $reference, true);
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     require_post();
     if ($invoice) {
