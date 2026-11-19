@@ -119,7 +119,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PB-09 | Parent dashboard and reports — left: overview, consent page, limits, weekly report | ◐ | 1.5 | `public/parent/children.php` · `public/parent/reports.php` · `includes/progress_functions.php` |
 | PB-10 | PWA, offline and Android wrapper | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
 | PB-11 | Classroom — built: classes, join codes, class sign-in, assignments; left: class progress, school home | ◐ | 1.7 | `includes/classroom_functions.php` · `public/teach/classes.php` · `public/teach/assignments.php` |
-| PB-12 | ExamPrep mocks and CBT | ☐ | 2.1 | `includes/examprep_functions.php` |
+| PB-12 | ExamPrep — built: mocks, CBT simulator, mock report; left: item bank and blueprints per exam, predicted score | ◐ | 2.1 | `includes/examprep_functions.php` · `public/learn/examprep/cbt.php` |
 | PB-13 | MindGames — built: tables and reports; left: realtime and the games | ◐ | 2.2 | `includes/mindgames_functions.php` |
 | PB-14 | Self-hosted AI tutor | ☐ | 2.3 | `includes/ai_functions.php` |
 | PB-15 | EdNet v1 — built: 17 courses, certificates, CPD log; left: resources, planner, Teacher Pro | ◐ | 2.4 | `includes/ednet_cpd_functions.php` · `includes/ednet_credentials_functions.php` |

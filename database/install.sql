@@ -1010,6 +1010,39 @@ CREATE TABLE IF NOT EXISTS ep_exams (
   FULLTEXT KEY ft_exam (name, full_name)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 103_create_ep_cbt_sessions
+CREATE TABLE IF NOT EXISTS ep_cbt_sessions (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  exam_code VARCHAR(30) NOT NULL,
+  item_refs JSON NOT NULL,
+  minutes SMALLINT NOT NULL,
+  started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  deadline_at DATETIME(3) NOT NULL,
+  submitted_at DATETIME(3) NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'in_progress' CHECK (status IN ('in_progress','submitted','expired')),
+  correct SMALLINT NULL,
+  total SMALLINT NOT NULL,
+  pct TINYINT UNSIGNED NULL,
+  by_subject JSON NULL,
+  KEY ix_cbt_learner (learner_id, exam_code, status),
+  CONSTRAINT fk_cbt_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,
+  CONSTRAINT fk_cbt_exam FOREIGN KEY (exam_code) REFERENCES ep_exams(code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 104_create_ep_cbt_responses
+CREATE TABLE IF NOT EXISTS ep_cbt_responses (
+  session_id UUID NOT NULL,
+  position SMALLINT NOT NULL,
+  item_ref VARCHAR(140) NOT NULL,
+  given TINYINT NULL,
+  flagged BOOLEAN NOT NULL DEFAULT FALSE,
+  answered_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (session_id, position),
+  CONSTRAINT fk_cbtr_session FOREIGN KEY (session_id) REFERENCES ep_cbt_sessions(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 106_create_mg_ratings
 CREATE TABLE IF NOT EXISTS mg_ratings (
   learner_id UUID NOT NULL,

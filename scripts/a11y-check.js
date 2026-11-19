@@ -24,7 +24,11 @@ const groups = [
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports',
-      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards'] },
+      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards',
+      '/learn/examprep', '/learn/examprep/mocks?exam=bece',
+      // Steps that need a sitting: click Start (starts or resumes a mock), then open a report from the history list.
+      { from: '/learn/examprep/mocks?exam=bece', click: 'form[action="/handlers/examprep-cbt-start"] button', expect: '/learn/examprep/cbt' },
+      { from: '/learn/examprep/mocks?exam=bece', follow: 'a[href*="/learn/examprep/report"]', expect: '/learn/examprep/report' }] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security'] },
   { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews'] },
@@ -62,10 +66,24 @@ async function signIn(page, group) {
       const context = await browser.newContext({ viewport, colorScheme, deviceScaleFactor: 1, bypassCSP: true });   // lets the test inject axe; the site's CSP stays strict
       const page = await context.newPage();
       if (group.who) { await signIn(page, group); }
-      for (const p of group.pages) {
-        const res = await page.goto(base + p, { waitUntil: 'networkidle' });
-        if (!res || res.status() >= 400) { console.log(`FAIL ${p}: HTTP ${res ? res.status() : 'no response'}`); total++; continue; }
-        if (new URL(page.url()).pathname !== new URL(base + p).pathname) { console.log(`FAIL ${p}: redirected to ${page.url()}`); total++; continue; }
+      for (const entry of group.pages) {
+        let p = entry;
+        if (typeof entry === 'object') {   // an action: click a button or follow a link, then check the page it lands on
+          await page.goto(base + entry.from, { waitUntil: 'networkidle' });
+          const target = page.locator(entry.click || entry.follow).first();
+          if (await target.count() === 0) { console.log(`skip ${entry.expect}: nothing to ${entry.click ? 'click' : 'follow'} on ${entry.from}`); continue; }
+          if (entry.click) {
+            await Promise.all([page.waitForLoadState('networkidle'), target.click()]);
+          } else {
+            await page.goto(new URL(await target.getAttribute('href'), base).href, { waitUntil: 'networkidle' });
+          }
+          p = new URL(page.url()).pathname + new URL(page.url()).search;
+          if (!p.startsWith(entry.expect)) { console.log(`FAIL ${entry.expect}: landed on ${page.url()}`); total++; continue; }
+        } else {
+          const res = await page.goto(base + p, { waitUntil: 'networkidle' });
+          if (!res || res.status() >= 400) { console.log(`FAIL ${p}: HTTP ${res ? res.status() : 'no response'}`); total++; continue; }
+          if (new URL(page.url()).pathname !== new URL(base + p).pathname) { console.log(`FAIL ${p}: redirected to ${page.url()}`); total++; continue; }
+        }
         await page.addScriptTag({ content: axeSource });
         const result = await page.evaluate(async () => window.axe.run(document, {
           runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'] },

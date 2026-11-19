@@ -94,7 +94,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-45 files:
+48 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -115,9 +115,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/bands.php` — Translations (en) — bands
 - `lang/en/billing.php` — Translations (en) — billing
 - `lang/en/child.php` — Translations (en) — child
+- `lang/en/classroom.php` — Translations (en) — classroom
 - `lang/en/common.php` — Translations (en) — common
 - `lang/en/cpd.php` — Translations (en) — cpd
 - `lang/en/dashboard.php` — Translations (en) — dashboard
+- `lang/en/examprep.php` — Translations (en) — examprep
 - `lang/en/help.php` — Translations (en) — help
 - `lang/en/learner.php` — Translations (en) — learner
 - `lang/en/legal.php` — Translations (en) — legal
@@ -127,6 +129,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/report.php` — Translations (en) — report
 - `lang/en/school.php` — Translations (en) — school
 - `lang/en/teach.php` — Translations (en) — teach
+- `lang/en/tutoring.php` — Translations (en) — tutoring
 - `scripts/check-architecture.php` — CI: SQL only in includes/, table prefixes, tenant helper
 - `scripts/docs-drift.php` — CI: generated docs up to date
 - `services/workers/outbox_relay.php` — Outbox relay: events → listeners
@@ -933,7 +936,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 1,000 simulated candidates; autosave p95 < 250 ms
 
-64 files:
+66 files:
 
 - `content/examprep/a-level/README.md` — ExamPrep exam: A-Level (StudyMate level: a-level)
 - `content/examprep/bece/README.md` — ExamPrep exam: BECE (StudyMate level: middle-school)
@@ -990,6 +993,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/exam-manager/item-bank.php` — Exam item bank
 - `public/exam-manager/mocks.php` — Scheduled national mocks
 - `public/exam-manager/results.php` — Results and item analysis
+- `public/handlers/examprep-cbt-save.php` — POST handler: examprep cbt save
+- `public/handlers/examprep-cbt-start.php` — POST handler: examprep cbt start
 - `public/handlers/mock-schedule.php` — POST handler: mock schedule
 - `public/learn/examprep/cbt.php` — CBT simulator with server timer and autosave
 - `public/learn/examprep/index.php` — My exams and readiness

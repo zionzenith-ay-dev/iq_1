@@ -134,3 +134,15 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 /* Without JavaScript the <details> stays closed; dashboard.js opens it on desktop. Browsers with ::details-content
    show the sidebar on desktop even when closed. */
 @media (min-width: 1024px) { .dash__nav-toggle::details-content { content-visibility: visible; display: contents; } }
+
+/* CBT simulator (/learn/examprep/cbt) */
+.cbt__bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s-2, .5rem); }
+.cbt__timer { font-variant-numeric: tabular-nums; margin: 0; }
+.cbt__timer .is-low { color: var(--c-danger); }
+.cbt__nav { display: flex; flex-wrap: wrap; gap: .375rem; margin-top: 1rem; }
+.cbt__nav p { flex-basis: 100%; margin: 0; }
+.cbt__num { min-width: 2.75rem; min-height: 2.75rem; border: 1px solid var(--c-border, #cbd5e1); border-radius: .5rem; background: var(--c-surface); color: var(--c-text); font: inherit; cursor: pointer; }
+.cbt__num.is-answered { background: var(--c-primary); border-color: var(--c-primary); color: var(--c-primary-ink); }
+.cbt__num.is-flagged { outline: 3px solid var(--c-warning); outline-offset: 1px; }
+.cbt__num[aria-current="step"] { box-shadow: 0 0 0 3px var(--c-info); }
+.cbt__num:focus-visible { outline: 3px solid var(--c-info); outline-offset: 2px; }

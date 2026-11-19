@@ -304,7 +304,7 @@ HANDLERS = {
     ("1.3", 1): ["portfolio-visibility", "techkids-quiz-submit"],
     ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
-    ("2.1", 2): ["mock-schedule"],
+    ("2.1", 2): ["mock-schedule", "examprep-cbt-start", "examprep-cbt-save"],
     ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol", "cpd-quiz-submit",
                  "practicum-submit"],
     ("2.5", 2): ["seats-assign", "school-quote-request"],
@@ -500,7 +500,7 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
                 ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
-for ns in ["child", "report", "appraisal", "cpd", "billing", "market"]:
+for ns in ["child", "report", "appraisal", "cpd", "billing", "market", "classroom", "tutoring", "examprep"]:
     add(f"lang/en/{ns}.php", "lang", 0, "0.3", f"Translations (en) — {ns}", locale="en")
 add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 

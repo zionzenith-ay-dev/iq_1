@@ -108,7 +108,7 @@ Content and page counts (live, described, shell, not built) are generated in [fu
 | 16 | 1.6 PWA, offline, Android | ☐ Not started | — | Service worker, offline packs, sync API, Android wrapper |
 | 17 | 1.7 Classroom basics | ◐ Partly done | Teacher classes, join codes and class-code sign-in (built with step 0.7); **assignments**: teachers set a StudyMate topic or TechKids module, learners' best score and completion are recorded automatically | Class progress dashboard, school home, roster import |
 | 18 | L.1–L.4 Launch (closed beta → GA, 19 Apr 2027) | ☐ Not started | — | Hardening and pen test, closed beta, launch checklist, general availability |
-| 19 | 2.1 ExamPrep | ☐ Not started | Public exam pages only | Mocks, CBT simulator, readiness report |
+| 19 | 2.1 ExamPrep | ◐ Partly done | Public exam pages; **mocks** for every exam whose subjects have lessons (BECE, Common Entrance today), drawn from reviewed questions; **CBT simulator** (one question at a time, navigator, flags, server deadline, autosave, resume, expiry); **mock report** (score, readiness, by subject, topics to revise, every answer explained) | ExamPrep item bank and mock blueprints per exam (WAEC, JAMB need High School content), essay feedback (needs 2.3), predicted score |
 | 20 | 2.2 Realtime and MindGames v1 | ◐ Started | Game and rating tables; MindGames reports read them | Realtime server, chess, Q-Maths, leagues, tournaments |
 | 21 | 2.3 Self-hosted AI platform | ☐ Not started | — | GPU servers, vLLM, safety classifier, AI tutor, eval gate |
 | 22 | 2.4 EdNet v1 | ◐ Partly done | 17 courses with quizzes, Ed25519-signed certificates, CPD log, staff progress, public verification | Teaching resources library, planner, lesson plans with AI, report comments, Teacher Pro |
