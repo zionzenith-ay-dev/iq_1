@@ -1,7 +1,7 @@
 # IQSkool — Business Plan
 
 > Owner: Founder / CEO · Last reviewed: 2026-11-18 · Status: Current (planning assumptions; Finance replaces them with the financial model from business-guide prompt BZ31)
-> Purpose: business, financial and marketing plan on one page set. Related: [product-brief.md](./product-brief.md) · [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [new-saas-business-guide.md](./new-saas-business-guide.md)
+> Purpose: business, financial and marketing plan on one page set. Related: [product-brief.md](./product-brief.md) · [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [a0_saas_biz.md](./a0_saas_biz.md)
 
 ## 1. Business plan
 

@@ -1,7 +1,7 @@
 # IQSkool — CEO Roadmap
 
 > Owner: Founder / CEO · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: five-year direction, operating rhythm, delegation, controls and the first 100 days. Related: [business-plan.md](./business-plan.md) · [new-saas-business-guide.md](./new-saas-business-guide.md)
+> Purpose: five-year direction, operating rhythm, delegation, controls and the first 100 days. Related: [business-plan.md](./business-plan.md) · [a0_saas_biz.md](./a0_saas_biz.md)
 
 ## 1. Five-year roadmap
 

@@ -1,178 +1,152 @@
-# New SaaS Business Guide: The complete business, operations and management system for any new SaaS
+# a0_saas_biz — The SaaS Business Guide (IQSkool edition)
 
-Worked example: IQSkool (EdTech) · Companion to the New SaaS Doc Guide · Every department and division, from day one to scale (November 2026)
+> Owner: Founder / CEO + Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current (replaces `new-saas-business-guide.md`)
+> Purpose: the one guide to start, run and grow the company around this SaaS — company design, the operating rhythm, every department's manual, metrics, pricing, go-to-market, finance, legal, people, risk and the board — and **how each business process runs in the product as built**. Product and engineering work is in the companion guide [a0_saas_dev.md](./a0_saas_dev.md). Numbers live in [business-plan.md](./business-plan.md) and prices in [billing.md](./billing.md); this guide links to them and never restates them.
 
-This guide is the business twin of the **New SaaS Doc Guide** (`docs/new-saas-doc-guide.md`). That guide tells a team how to specify, build, test, document and ship the product. This one tells the team how to **start, run and grow the company around it**. It covers every department and division, the operating rhythm, metrics, money, legal, people, risk and the playbook for each stage of growth. Like the dev guide, it gives a business doc file structure, a filled brief, step-by-step prompts with `{{placeholders}}`, templates, checklists and calendars. IQSkool, an EdTech platform, is the worked example throughout. Replace the placeholders to run any other SaaS.
+**Reading order.** Part 0 (how to use) → Part 2 (the brief) → Part 15 (how each process runs today) → the department manual you own (Part 5). Parts 6–13 are the reference; Part 16 is the prompt pack; Parts 17–19 are templates, calendars and checklists.
 
-**A complete filled example** for a real product (Bipnov) is in `docs/business/` (start at `docs/business/README.md`): every BZ prompt run once, with a formula-driven financial model.
+## Part 0. How to use this guide
 
-Use the two guides together. The dev guide's Track 1 (D01–D30) produces the product docs. This guide's Track BZ (BZ01–BZ45) produces the business docs and the department playbooks. Both feed the same launch gates.
+### 0.1 The workflow
 
-## Part 0. The original prompt and how to use this guide
+1. **Agree the briefs.** The business brief (Part 2) and the product brief ([a0_saas_dev.md](./a0_saas_dev.md) Stage 0) are filled on the same day and must agree on customers, modules, markets and prices.
+2. **Design the company** (Part 3): entity, governance, divisions and who owns what at each stage.
+3. **Install the operating system** (Part 4): the rhythm, goals, the KPI tree and decision rights.
+4. **Map every process to the product** (Part 15): who does each step, which screen or job does it, and which measure tells you it works.
+5. **Hand each department its manual** (Part 5) and run the BZ prompts (Part 16) in number order; each writes one doc into `docs/business/`.
+6. **Run the stage playbook** (Part 14) for where the company is; do not start the next stage until its gate passes.
+7. **Review monthly** with the monthly business review (17.2): KPIs against target, the risk register, and the open items in [remaining-work.md](./remaining-work.md).
 
-### 0.1 The prompt that produced this guide (kept word for word)
+### 0.2 How the two guides divide the work
 
-```text
-Now write the complete business guide doc that can also be used just like this saas guide in a new project also
-for the ops in every dept and division and add any other areas and info needed to manage a new saas to completene
-the saas dev guide . Ensure the 2 files are complete and can be used to start any saas and operate it
-successfully - make them the ultimate guides
-```
-
-### 0.2 How to use this guide
-
-1. **Fill in the business brief** (Part 2). IQSkool's is already filled in (2.2). Do this on the same day as the product brief in the dev guide (Part 2 there). The two briefs must agree.
-2. **Create the business doc structure** (Part 1) by running the BZ prompts in number order (Part 16). Each prompt writes one doc or one department playbook.
-3. **Design the company** (Part 3): legal entity, governance, divisions and departments, and who owns what at each stage of growth.
-4. **Install the operating system** (Part 4): the yearly, quarterly, monthly, weekly and daily rhythm, the KPI tree and decision rights.
-5. **Hand each department its manual** (Part 5). Every manual has the same shape: mission, owner, KPIs, rhythm, core processes, tools, docs, the first 90 days, when to hire and a checklist.
-6. **Run the stage playbook** (Part 14) that matches where the company is now. Do not start the next stage until its gate passes.
-7. **Review monthly.** The monthly business review (template 17.2) checks every department's KPIs against target and updates the risk register.
+| Question | Answered in a0_saas_dev.md | Answered here |
+|---|---|---|
+| What to build, in what order | Stages 0–10, a0_dev.md steps | — |
+| Who does the work | Product roles inside the software | Departments, owners and decision rights |
+| How work is done | Standing rules, CI, definition of done | Operating rhythm, policies, playbooks |
+| How we know it works | Tests, accessibility, SLOs | KPIs, unit economics, customer health, financial close |
+| Launch | Technical readiness (launch-checklist.md) | Commercial readiness (19.1) |
+| Prompts | D01–D30, F01–F25, B01–B20, A01–A10, P0–P20 | BZ01–BZ45 |
 
 ### 0.3 Placeholders used in the prompts
 
 | Placeholder | Meaning | IQSkool value |
 |---|---|---|
 | `{{SAAS_NAME}}` | Company and product name | IQSkool |
-| `{{LEGAL_NAME}}` | Registered company | IQSkool Technologies Ltd |
-| `{{HQ}}` | Head office country and city | Lagos, Nigeria |
-| `{{MARKETS}}` | Launch markets, then expansion | Nigeria (₦) first; Ghana, Kenya and the diaspora ($) from year 2 |
-| `{{SEGMENTS}}` | Customer segments | Families (B2C), schools (B2B), teachers and tutors (prosumer), sponsors and partners (B2B2C) |
-| `{{ICP}}` | Ideal customer profile | Private secondary school, 300–1,500 students, fees ₦300k–₦1.5m a term, in Lagos, Abuja or Port Harcourt |
-| `{{MODEL}}` | Revenue model | Freemium + family plans + per-student school licences + Olympiad entry fees + sponsorship + marketplace commission |
-| `{{STAGE}}` | Current company stage | Stage 2: MVP and pilots (Part 14) |
-| `{{TEAM_SIZE}}` | People today | 6 (2 founders, 3 engineers, 1 curriculum lead) |
-| `{{RUNWAY}}` | Months of cash | 14 months |
+| `{{LEGAL_NAME}}` | Registered company | IQSkool Technologies Ltd (to confirm at registration) |
+| `{{HQ}}` | Head office | Lagos, Nigeria |
+| `{{MARKETS}}` | Launch markets, then expansion | Nigeria (NGN) first; Ghana, Kenya and the diaspora later (prices: decision D-02) |
+| `{{SEGMENTS}}` | Customer segments | Families (B2C), schools and clubs (B2B), teachers and tutors (prosumer), sponsors and partners (B2B2C) |
+| `{{ICP}}` | Ideal first customer | Private school in Lagos, Abuja or Port Harcourt, 300–1,500 learners, owner-led |
+| `{{MODEL}}` | Revenue model | Prepaid plans per learner and per family, school licences per learner per year, Teacher Pro, EdNet courses per term, Resource Hub one-offs, live-tutoring commission, Olympiad entries and sponsorship |
+| `{{STAGE}}` | Company stage | Stage 2: MVP and pilots (Part 14) — GA planned 19 April 2027 |
 | `{{NORTH_STAR}}` | North Star metric | Weekly active learners who complete at least 3 learning activities |
-| `{{CURRENCY}}` | Reporting currency | NGN, with USD shown for investors |
-
-### 0.4 How the two guides fit together
-
-| Need | Dev guide (`new-saas-doc-guide.md`) | Business guide (this file) |
-|---|---|---|
-| What to build and why | Product brief, system design, modules | Business brief, market, segments, pricing logic |
-| Who does it | Roles inside the product | Departments and people in the company |
-| How work is done | Build stages, standing rules, tests, docs | Operating rhythm, decision rights, policies, playbooks |
-| How we know it works | Tests, QA, monitoring, SLOs | KPIs, unit economics, customer health, financial close |
-| Launch | Technical launch checklist | Commercial launch: pilots, pricing, sales, support, legal |
-| After launch | Continuous improvement prompts | Monthly business review, quarterly planning, board packs |
-| Prompts | D01–D30, F01–F25, B01–B20, A01–A10, P0–P20 | BZ01–BZ45 |
+| `{{CURRENCY}}` | Reporting currency | NGN (USD for investors) |
 
 ## Part 1. The business doc file structure
 
-All business docs live in `docs/business/` (or in `docs/` for small teams). Each has one owner, a review cadence and a "Last reviewed" date. Docs marked *Board* are shared with the board every quarter.
+All business docs live in `docs/business/` (index: [business/README.md](./business/README.md)); the few company-wide ones already written live in `docs/`. Every doc has one owner, a review cadence and a "Last reviewed" date.
 
-### 1.1 Folder layout
+### 1.1 What exists today and where
 
-```text
-docs/business/
-├── 00-business-brief.md          ← One page: who we serve, why we win, how we make money (Part 2)
-├── strategy/                     ← Vision, strategy, annual plan, OKRs, competitive analysis, market sizing
-├── company/                      ← Org design, RACI, decision rights, operating rhythm, policies index
-├── departments/                  ← One playbook per department (Part 5), same template for all
-├── finance/                      ← Financial model, budget, unit economics, close checklist, pricing book
-├── gtm/                          ← ICP, personas, messaging, launch plans, sales playbook, partner playbook
-├── customers/                    ← Onboarding, success plans, health score, support policy, voice of customer
-├── legal/                        ← Contracts register, privacy programme, compliance calendar, IP register
-├── people/                       ← Handbook, hiring plan, job descriptions, levels, compensation bands, reviews
-├── risk/                         ← Risk register, business continuity, incident and crisis playbooks
-├── board/                        ← Board packs, minutes, resolutions, cap table summary, investor updates
-└── templates/                    ← Every template in Part 17
-```
+| Doc | Purpose | Owner | Status |
+|---|---|---|---|
+| [business-plan.md](./business-plan.md) | The numbers: revenue model, scenarios, unit-economics targets, costs, marketing plan | CEO / Finance | Current (planning assumptions) |
+| [ceo-roadmap.md](./ceo-roadmap.md) | Five-year direction, operating rhythm, delegation, controls, hiring triggers, first 100 days | CEO | Current |
+| [bipnov-vs-iqskool.md](./bipnov-vs-iqskool.md) | Group view: costs, revenue, value and shared services with Bipnov | CEO / Finance | Planning |
+| [saas-review.md](./saas-review.md) | Honest review and readiness rating by layer | Lead Product Developer | Updated at each phase gate |
+| [remaining-work.md](./remaining-work.md) | Open client decisions and non-engineering work | Lead Product Developer | Weekly |
+| [launch-checklist.md](./launch-checklist.md) | Go-live checklist (product, money, safety, operations, legal) | Lead Product Developer | Before GA |
+| [OPERATIONS.md](./OPERATIONS.md) | Operations model: stages, functions, pipelines, runbooks | Operations | Current |
+| [billing.md](./billing.md) | Price book, prepaid terms, checkout, tutoring fees and royalties | Finance + Tech lead | Current |
+| [functionality-summary.md](./functionality-summary.md) | What customers can use today (generated) | — | Generated |
+| `business/*` | The BZ docs below, one by one | Per doc | See business/README.md |
 
-### 1.2 The business docs, by group
+### 1.2 The BZ docs (written by the prompts in Part 16)
 
 | Group | File | Purpose | Owner | Review | Prompt |
 |---|---|---|---|---|---|
-| Strategy | `00-business-brief.md` | One-page truth about the business | CEO | Quarterly | BZ01 |
+| Strategy | `00-business-brief.md` | One-page truth about the business (Part 2) | CEO | Quarterly | BZ01 |
 | Strategy | `strategy/vision-mission-values.md` | Why we exist, where we are going, how we behave | CEO | Yearly | BZ02 |
-| Strategy | `strategy/market-and-competition.md` | Market size (TAM/SAM/SOM), competitors, positioning | CEO / Product | Half-yearly | BZ03 |
-| Strategy | `strategy/business-model.md` | Revenue lines, cost structure, unit economics logic | CEO / Finance | Half-yearly | BZ04 |
+| Strategy | `strategy/market-and-competition.md` | TAM/SAM/SOM, competitors, positioning | CEO / Product | Half-yearly | BZ03 |
+| Strategy | `strategy/business-model.md` | Revenue lines, cost structure, unit economics logic (numbers from business-plan.md) | CEO / Finance | Half-yearly | BZ04 |
 | Strategy | `strategy/annual-plan.md` + `okrs.md` | Yearly goals, quarterly OKRs per department | CEO | Quarterly | BZ05 |
 | Company | `company/org-design.md` | Divisions, departments, reporting lines by stage | CEO / People | Half-yearly | BZ06 |
 | Company | `company/raci-and-decision-rights.md` | Who decides, who is consulted, approval limits | CEO | Yearly | BZ07 |
-| Company | `company/operating-rhythm.md` | Meetings, reviews, reports and their owners | COO | Yearly | BZ08 |
-| Company | `company/kpi-tree.md` | North Star and the metrics under it, by department | COO / Data | Quarterly | BZ09 |
-| Company | `company/policies-index.md` | Every policy, its owner and review date (Part 12) | COO / Legal | Yearly | BZ10 |
+| Company | `company/operating-rhythm.md` | Meetings, reviews, reports and owners | COO | Yearly | BZ08 |
+| Company | `company/kpi-tree.md` | North Star and drivers by department (events: tracking-plan.md) | COO / Data | Quarterly | BZ09 |
+| Company | `company/policies-index.md` | Every policy, owner and review date (Part 12) | COO / Legal | Yearly | BZ10 |
 | Departments | `departments/<dept>.md` | One playbook per department (Part 5) | Department head | Quarterly | BZ11–BZ30 |
-| Finance | `finance/financial-model.xlsx` + `.md` | Three-statement model, scenarios, runway | Finance | Monthly | BZ31 |
-| Finance | `finance/budget.md` | Budget by department and month; approval limits | Finance | Monthly | BZ32 |
-| Finance | `finance/pricing-book.md` | Plans, prices, discounts, approval rules | CEO / Finance | Quarterly | BZ33 |
-| Finance | `finance/month-end-close.md` | Close checklist, reconciliations, revenue recognition | Finance | Monthly | BZ34 |
-| GTM | `gtm/icp-and-personas.md` | Who buys, who uses, what they need | Marketing | Half-yearly | BZ35 |
-| GTM | `gtm/messaging-and-positioning.md` | Promise, proof, objections, voice | Marketing | Half-yearly | BZ35 |
+| Finance | `finance/financial-model.xlsx` + `.md` | Three-statement model and scenarios; feeds business-plan.md | Finance | Monthly | BZ31 |
+| Finance | `finance/budget.md` | Budget by department and month | Finance | Monthly | BZ32 |
+| Finance | `finance/pricing-rules.md` | Discount and approval rules (prices themselves: billing.md) | CEO / Finance | Quarterly | BZ33 |
+| Finance | `finance/month-end-close.md` | Close checklist, Paystack reconciliation, revenue recognition | Finance | Monthly | BZ34 |
+| GTM | `gtm/icp-and-personas.md`, `gtm/messaging-and-positioning.md` | Who buys and uses; promise, proof, objections | Marketing | Half-yearly | BZ35 |
 | GTM | `gtm/launch-plan.md` | Waves, channels, pilots, targets | Marketing / Sales | Per launch | BZ36 |
-| GTM | `gtm/sales-playbook.md` | Stages, scripts, proposals, pricing rules | Sales | Quarterly | BZ37 |
-| Customers | `customers/success-playbook.md` | Onboarding, health score, renewals, expansion | Customer Success | Quarterly | BZ38 |
-| Customers | `customers/support-policy.md` | Channels, hours, response targets, escalation | Support | Half-yearly | BZ38 |
-| Legal | `legal/compliance-register.md` | Laws, licences, filings and their dates | Legal | Quarterly | BZ39 |
-| Legal | `legal/privacy-programme.md` | Data inventory, lawful bases, rights requests, DPIAs | DPO | Half-yearly | BZ39 |
-| Legal | `legal/contracts-register.md` | Every contract, renewal and notice date | Legal | Monthly | BZ39 |
-| People | `people/handbook.md` | How we work, benefits, leave, conduct | People | Yearly | BZ40 |
-| People | `people/hiring-plan.md` + `levels.md` | Who we hire, when, at what level and pay band | People / CEO | Quarterly | BZ40 |
-| Risk | `risk/risk-register.md` | Top risks, owners, controls, triggers | COO | Monthly | BZ41 |
-| Risk | `risk/business-continuity.md` | What we do when people, systems or money fail | COO | Yearly + test | BZ41 |
-| Board | `board/board-pack-YYYY-QN.md` | Quarterly report to the board | CEO | Quarterly | BZ42 |
-| Board | `board/investor-update-YYYY-MM.md` | Monthly investor update | CEO | Monthly | BZ42 |
-| Funding | `board/data-room-index.md` | Everything an investor asks for, in one place | CEO / Finance | Before a raise | BZ43 |
-| Review | `strategy/business-review-YYYY-MM.md` | Monthly business review (template 17.2) | COO | Monthly | BZ44 |
-| History | `docs/prompts.md`, `docs/prompt-feedback.md` | Every prompt and reply (shared with the dev guide) | Everyone | Always | Hooks |
+| GTM | `gtm/sales-playbook.md` | Stages, scripts, proposals, pilot terms | Sales | Quarterly | BZ37 |
+| Customers | `customers/success-playbook.md`, `customers/support-policy.md` | Onboarding, health score, renewals; channels and response targets | CS / Support | Quarterly | BZ38 |
+| Legal | `legal/compliance-register.md`, `legal/privacy-programme.md`, `legal/contracts-register.md` | Laws and filings; data inventory and rights requests; contracts and notice dates | Legal / DPO | Quarterly | BZ39 |
+| People | `people/handbook.md`, `people/hiring-plan.md`, `people/levels.md` | How we work; who we hire and when | People / CEO | Quarterly | BZ40 |
+| Risk | `risk/risk-register.md`, `risk/business-continuity.md` | Top risks and controls; what we do when people, systems or money fail | COO | Monthly | BZ41 |
+| Board | `board/board-pack-YYYY-QN.md`, `board/investor-update-YYYY-MM.md` | Quarterly board pack; monthly investor update | CEO | Quarterly / monthly | BZ42 |
+| Funding | `board/data-room-index.md` | Everything an investor asks for | CEO / Finance | Before a raise | BZ43 |
+| Review | `strategy/business-review-YYYY-MM.md`, yearly refresh | Monthly business review; yearly strategy refresh | COO | Monthly / yearly | BZ44–BZ45 |
 
-### 1.3 Rules that keep business docs useful
+### 1.3 Rules that keep business docs reliable
 
-- **One owner, one date.** Every doc names its owner and its "Last reviewed" date. A doc not reviewed in two cycles is marked *Stale* in the monthly review.
-- **Numbers come from one source.** Revenue, customers and churn come from the billing system and the metrics handbook (Part 6), never from memory or a slide.
-- **Decisions are written down.** Every decision above a department head's limit gets a one-paragraph decision record (template 17.10) linked from the doc it changes.
-- **Plain English.** Short sentences, tables for anything with more than three attributes, a clear "so what" at the top.
-- **No secrets.** Bank details, passwords, salaries of named people and personal data stay out of shared docs; they live in the finance and HR systems with access control.
+- **One owner, one date.** A doc not reviewed for two cycles is marked *Stale* in the monthly review.
+- **One source per number.** Revenue, customers and renewals come from the billing system (`bil_*` tables, Paystack) and the metrics handbook (Part 6); prices from the price book (billing.md); plan numbers from business-plan.md. Other docs link; they do not copy.
+- **Decisions are written down.** Anything above a department head's limit gets a decision record (17.10); product and technology decisions get an ADR in `docs/decisions/`.
+- **Plain English**, tables for anything with more than three attributes, the "so what" at the top.
+- **No secrets or personal data** in shared docs; bank details, salaries and personal data stay in finance and HR systems with access control.
 
-## Part 2. The business brief template (fill this in first)
+## Part 2. The business brief
 
-### 2.1 Blank template
+### 2.1 Template
 
 | # | Section | What to write |
 |---|---|---|
-| 1 | Company | `{{LEGAL_NAME}}`, country, date founded, founders and their roles |
-| 2 | Mission | One sentence: who we help and the change we make |
-| 3 | Customer problem | The painful, frequent, expensive problem, with evidence (interviews, data) |
-| 4 | Segments and ICP | Who pays, who uses, the ideal first customer in detail |
-| 5 | Solution and modules | What the product does for each segment; the "aha" moment |
-| 6 | Why now | Market, technology or regulation shifts that open the door |
-| 7 | Market size | TAM, SAM, SOM with the method (bottom-up preferred) |
-| 8 | Competition and alternatives | Direct competitors, substitutes, "do nothing"; our edge |
-| 9 | Business model | Revenue lines, pricing, who pays, payment terms |
-| 10 | Go-to-market | Channels, sales motion (self-serve, inside sales, field, partners), first 100 customers plan |
-| 11 | Unit economics targets | ARPA, gross margin, CAC, payback, LTV:CAC, churn |
-| 12 | Team and hiring | Who we have, the next five hires and why |
-| 13 | Funding and runway | Cash, burn, runway, next raise (amount, timing, milestones) |
-| 14 | Milestones (12 months) | Five dated milestones that prove the business |
-| 15 | Risks | Top five risks and how each is handled |
-| 16 | Legal and compliance | Licences, data protection, sector rules, contracts needed |
-| 17 | North Star and KPIs | The one metric and the five that drive it |
-| 18 | Exit or long-term shape | What the company looks like in 5–10 years |
+| 1 | Company | Legal name, country, founding date, founders and roles |
+| 2 | Mission | Who we help and the change we make, in one sentence |
+| 3 | Customer problem | The frequent, expensive problem, with evidence |
+| 4 | Segments and ICP | Who pays, who uses, the ideal first customer |
+| 5 | Solution and modules | What each segment gets; the "aha" moment |
+| 6 | Why now | Shifts that open the door |
+| 7 | Market size | TAM, SAM, SOM, bottom-up |
+| 8 | Competition and alternatives | Competitors, substitutes, "do nothing"; our edge |
+| 9 | Business model | Revenue lines and who pays (prices: link the price book) |
+| 10 | Go-to-market | Channels, sales motion, first 100 customers |
+| 11 | Unit economics targets | Link the financial plan |
+| 12 | Team and hiring | Today and the next five hires |
+| 13 | Funding and runway | Cash, burn, runway, next raise |
+| 14 | Milestones | Five dated milestones |
+| 15 | Risks | Top five and how each is handled |
+| 16 | Legal and compliance | Licences, data protection, sector rules |
+| 17 | North Star and KPIs | The one metric and its drivers |
+| 18 | Long-term shape | The company in 5–10 years |
 
-### 2.2 Filled brief: IQSkool (ideal example)
+### 2.2 IQSkool brief
 
 | # | Section | IQSkool |
 |---|---|---|
-| 1 | Company | IQSkool Technologies Ltd, registered with the Corporate Affairs Commission (CAC), Lagos, Nigeria. Founded 2026. CEO (product and growth), CTO (engineering and data), Head of Learning (curriculum and safeguarding). |
-| 2 | Mission | Help every African child learn, practise, compete and grow, and help every teacher teach better, in one safe account. |
-| 3 | Customer problem | Parents pay for lessons, past questions and tutoring from five or more sources and still cannot see progress. Teachers lose 6–10 hours a week to marking and lesson prep. Schools cannot prove learning outcomes to parents. Evidence: 60 parent interviews, 25 teacher interviews, 8 school owner interviews (2026). |
-| 4 | Segments and ICP | **Families** (parents of 5–18 year olds, middle-income, urban). **Schools** (ICP: private secondary, 300–1,500 students, fees ₦300k–₦1.5m a term, Lagos/Abuja/Port Harcourt, owner-led). **Teachers and tutors** (EdNet). **Sponsors** (banks, telcos, foundations for Olympiad). |
-| 5 | Solution and modules | TechKids (coding and digital skills), StudyMate (homework help and study plans), ExamPrep (WAEC, NECO, JAMB, Common Entrance, IGCSE practice with analytics), MindGames (chess, scrabble, logic games), Olympiad (national competitions), EdNet (teacher productivity and growth). Aha moment: a parent sees a weekly progress report with the child's weak topics and a plan, within 7 days of sign-up. |
-| 6 | Why now | Smartphone and data costs falling; JAMB and WAEC moving to computer-based tests; AI tutoring now affordable at scale; parents spending more on supplementary learning; schools competing on results. |
-| 7 | Market size | Bottom-up. SAM: 2.1m students in ~9,000 urban private secondary schools + 4m urban families with children 5–18. SOM year 3: 600 schools × 600 students × ₦3,500/student/year ≈ ₦1.26bn, plus 40,000 paying families × ₦72,000/year (Family plan, annual) ≈ ₦2.9bn. |
-| 8 | Competition and alternatives | ExamPrep apps (single exam, no parent view), coding schools (offline, expensive), WhatsApp tutor groups, printed past questions, global platforms (not local curricula). Edge: local curricula, all-in-one family account, Olympiad community, teacher tools, works on low data. |
-| 9 | Business model | Freemium. Individual learner plans Pro ₦4,500, Elite ₦6,500, Genius ₦9,000 per month (6 months −10%, 12 months −20%). Family (2 children) ₦7,500/month; Family Plus (3–5 children) ₦12,500/month. School licence ₦3,500 per learner per year (billed per term). Teacher Pro ₦5,000/month. Olympiad entry ₦3,000–₦5,000 per student. Sponsorships ₦5m–₦50m per season. Tutor marketplace: 20% commission. |
-| 10 | Go-to-market | Schools first (field sales + school owner events) because each school brings 300+ families. Families through the school, referrals, WhatsApp communities, parent influencers and exam-season campaigns. Olympiad as the national brand moment. First 100 customers: 10 pilot schools → 50 paying schools → their families. |
-| 11 | Unit economics targets | Gross margin ≥ 75%. School: ARPA ₦2.1m/year (600 learners × ₦3,500), CAC ≤ ₦600k, payback ≤ 6 months. Family: ARPA ₦72k–₦90k/year, CAC ≤ ₦6k, monthly churn ≤ 5%. LTV:CAC ≥ 3. Net revenue retention (schools) ≥ 110%. |
-| 12 | Team and hiring | Today: 6. Next five: school sales lead, customer success manager, content producer (ExamPrep), mobile/frontend engineer, support and safeguarding officer. |
-| 13 | Funding and runway | ₦180m pre-seed raised; burn ₦12m/month; runway 14 months. Next: $1.5m seed in month 12 on 50 paying schools and ₦25m ARR. |
-| 14 | Milestones (12 months) | M3: 10 pilot schools live. M6: 25 paying schools, 2,000 paying families. M8: first Olympiad (10,000 entrants, 2 sponsors). M10: EdNet with 5,000 teachers. M12: ₦25m ARR, seed closed. |
-| 15 | Risks | Slow school sales cycles (start pilots before term starts; sell in term breaks). Child safety incident (safeguarding programme, Part 5.12). Cash collection from schools (termly prepay, Paystack, deposit). Content quality (subject-expert review, item analysis). Key-person risk (documented processes, two people per critical task). |
-| 16 | Legal and compliance | CAC registration, TIN and VAT registration (FIRS), NDPA 2023 compliance and NDPC registration as a data controller of major importance if thresholds are met, parental consent for minors, Terms, Privacy Notice, Child Safety Policy, School Data Processing Agreement, trademark for IQSkool and Olympiad, competition rules and prize terms. |
-| 17 | North Star and KPIs | North Star: weekly active learners with 3+ completed activities. Drivers: activation in 7 days, weekly parent report opens, school seat utilisation, paid conversion, net revenue retention. |
-| 18 | Long-term shape | The default learning account for African families and schools in 10 countries; strategic exit to a global education group, or independent growth to IPO on a regional exchange. |
+| 1 | Company | IQSkool, Lagos, Nigeria (entity details at registration). Founders: CEO (product and growth), CTO (engineering and data), Head of Learning (curriculum and safeguarding). |
+| 2 | Mission | Help every African child learn, practise, compete and grow — and help every educator teach better — in one safe account. |
+| 3 | Customer problem | Parents pay for lessons, past questions and tutoring from many sources and still can't see progress; teachers lose hours to marking and planning; schools can't show learning outcomes to parents. Evidence: [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) and pilot interviews (to record in BZ03). |
+| 4 | Segments and ICP | **Families** (parents of 5–18 year olds, urban). **Schools and clubs** (ICP above). **Teachers and tutors** (EdNet, tutor marketplace). **Sponsors** (Olympiad). |
+| 5 | Solution and modules | StudyMate (subjects by level, lessons, practice, mastery), TechKids (coding and digital-skills courses by age and tier), ExamPrep (WAEC, NECO, JAMB, BECE, Common Entrance and more), MindGames (chess and learning games), Olympiad (competitions), EdNet (courses, appraisal, tools for educators), Resource Hub (eBooks and software). Built today: [functionality-summary.md](./functionality-summary.md). Aha moment: a parent sees a progress report with strengths, focus topics and the next step within the first week. |
+| 6 | Why now | Cheaper smartphones and data; computer-based exams; affordable self-hosted AI; families spending on supplementary learning; schools competing on results. |
+| 7 | Market size | Bottom-up sizing in BZ03 (urban private schools and families with children 5–18). |
+| 8 | Competition | Single-exam apps, offline coding schools, WhatsApp tutor groups, printed past questions, global platforms without local curricula. Edge: local curricula, one family account across modules, children's safety by design, works on low data, teacher tools. |
+| 9 | Business model | Prepaid terms (3, 6 or 12 months; −10% / −20%), no auto-renewal (ADR-020): learner plans (Pro, Elite, Genius), Family and Family Plus, School per learner per year, Teacher Pro, EdNet courses per term, Resource Hub one-offs, live-tutoring platform fee (15–25% by tutor tier) and StudyMate royalties to top tutors, Olympiad entries and sponsorship. Free: one taster topic per subject and Module 1 per course (ADR-019). Amounts: [billing.md](./billing.md). |
+| 10 | Go-to-market | Schools first (each brings hundreds of families), then families through schools, referrals, WhatsApp communities and exam-season campaigns; Olympiad as the national brand moment; tutors through the marketplace. |
+| 11 | Unit economics targets | [business-plan.md §3](./business-plan.md) (gross margin, CAC, LTV:CAC, payback, churn targets). |
+| 12 | Team and hiring | [CLIENT_REQUIREMENTS.md §15](./CLIENT_REQUIREMENTS.md) and the hiring triggers in [ceo-roadmap.md §5](./ceo-roadmap.md). |
+| 13 | Funding and runway | Finance records actuals in `finance/financial-model` (BZ31); the board pack reports them. |
+| 14 | Milestones | Build and launch steps: [a0_dev.md §2](./a0_dev.md) (GA 19 April 2027). Commercial: base case month 12 after GA in business-plan.md §3. |
+| 15 | Risks | School sales cycles (sell in term breaks; pilots before term); a child-safety incident (SG rules, DSL, Part 5.12); collecting school payments (termly prepay, invoices, Paystack); content quality (subject-expert review — remaining-work.md #8); key-person risk (documented processes). Full register: BZ41. |
+| 16 | Legal and compliance | Company and tax registration; NDPA 2023 (and NDPC registration if thresholds apply); parental consent for minors; Terms, Privacy, Children's Privacy, Refunds and Acceptable Use (`/legal/*`, legal review pending); school data-processing agreement; trademark; competition rules. |
+| 17 | North Star and KPIs | North Star above. Drivers: activation in 7 days, weekly report opens, school seat use, paid conversion, term renewal rate, net revenue retention. |
+| 18 | Long-term shape | The default learning account for African families and schools in several countries ([ceo-roadmap.md §1](./ceo-roadmap.md)). |
 
 ## Part 3. Company design: structure, divisions and governance
 
@@ -298,7 +272,7 @@ R = does the work, A = accountable (one only), C = consulted, I = informed.
 |---|---|---|---|
 | Vision | 10 years | CEO | The default learning account for African families and schools |
 | Strategy | 3 years | CEO + board | Win private secondary schools in Nigeria, then expand to Ghana and Kenya |
-| Annual goals (3–5) | 1 year | Leadership | ₦25m ARR; 50 paying schools; first national Olympiad |
+| Annual goals (3–5) | 1 year | Leadership | Base-case MRR at month 12 after GA (business-plan.md §3); 40 paying schools; first national Olympiad |
 | OKRs | Quarter | Each department | O: Make schools succeed in their first term. KR1: 90% of seats activated in 30 days. KR2: 80% of teachers use EdNet weekly. KR3: zero P1 incidents in exam weeks |
 | Projects | Weeks | Team leads | School onboarding wizard; parent weekly report |
 | Tasks | Days | Individuals | Tracked in the project tool, linked to the project |
@@ -369,12 +343,12 @@ Every department manual has the same ten parts so anyone can read any department
 | Owner | CTO; engineering managers from Stage 4. |
 | KPIs | Deployment frequency (daily is the goal); lead time for changes (< 2 days); change failure rate (< 15%); time to restore (< 1 hour); uptime (99.9%); P1 incidents per quarter; test suite green; security findings fixed within SLA. |
 | Rhythm | Daily stand-up; fortnightly sprint; weekly on-call hand-over; monthly tech-debt and dependency review; quarterly architecture review and disaster-recovery test. |
-| Core processes | Everything in the New SaaS Doc Guide: standing rules, build stages, definition of done, code review, CI/CD, releases with feature switches, on-call, incident management, postmortems, security patching, backups. |
+| Core processes | Everything in [a0_saas_dev.md](./a0_saas_dev.md): standing rules, build stages, definition of done, code review, CI/CD, releases with feature switches, on-call, incident management, postmortems, security patching, backups. |
 | Tools | Git host, CI/CD, error tracking, uptime monitoring, logs, project tool, password manager, cloud console. |
-| Docs owned | Every build doc in the dev guide (system design, architecture, build guide, database, API, QA, deployment, DevOps, runbooks). |
-| First 90 days | Dev guide Tracks 1–3; CI green; staging and production; backups with a restore test; monitoring with alerts to a person; on-call rota. |
+| Docs owned | Every build doc in [a0_saas_dev.md §3.1](./a0_saas_dev.md) (architecture, database, API, QA, deployment, DevOps, runbooks). |
+| First 90 days | a0_saas_dev.md Stages 1–5; CI green; staging and production; backups with a restore test; monitoring with alerts to a person; on-call rota. |
 | When to hire | When the roadmap is blocked by engineering capacity for two quarters in a row. Add an engineering manager at 6–8 engineers; a dedicated SRE/platform engineer at ~15. |
-| Checklist | Dev guide Part 9 definition of done on every change · Restore test monthly · Dependencies updated monthly · Postmortem within 5 days of every P1 · No one has production access they do not need. |
+| Checklist | a0_saas_dev.md §9.3 definition of done on every change · Restore test monthly · Dependencies updated monthly · Postmortem within 5 days of every P1 · No one has production access they do not need. |
 
 ### 5.4 Design and user research
 
@@ -511,7 +485,7 @@ Every SaaS has a domain team that makes the product's content or service right: 
 | Docs owned | Child safety and safeguarding policy, community guidelines, moderation procedures, incident log (restricted), vetting procedure. |
 | First 90 days | Named safeguarding officer; policy approved by the board; reporting flow live; moderators trained; vetting for every tutor and staff member who can reach children. |
 | When to hire | Dedicated T&S staff when reports exceed what the officer can close in 24 hours, or before any feature lets users message each other. |
-| Checklist | Safeguarding check (dev guide 7.1) on every learner-facing release · Serious incidents to CEO and board · Evidence preserved · Lessons fed into product rules. |
+| Checklist | Safeguarding checklist (safeguarding-and-child-safety.md §10, rules SG-01–SG-14) on every learner-facing release · Serious incidents to CEO and board · Evidence preserved · Lessons fed into product rules. |
 
 ### 5.13 Finance
 
@@ -521,7 +495,7 @@ Every SaaS has a domain team that makes the product's content or service right: 
 | Owner | CEO + outsourced bookkeeper/accountant at first; finance manager at Stage 3; CFO at Stage 5 (or before a large raise). |
 | KPIs | Books closed by working day 5; runway; burn vs budget (±10%); cash collection (DSO < 30 days); gross margin; CAC payback; budget accuracy; filings on time (100%); audit with no material findings. |
 | Rhythm | Weekly cash position; monthly close and management accounts; monthly budget vs actual; quarterly forecast update; yearly budget, audit and tax returns. |
-| Core processes | **Accounting** (chart of accounts, bookkeeping, month-end close, 17.6). **Billing and collections** (invoices, payment provider reconciliation, dunning, refunds, credit notes). **Revenue recognition** (subscriptions recognised over the service period; deferred revenue for annual and term plans). **FP&A** (financial model, budget, forecast, scenario planning, unit economics). **Treasury** (bank accounts, FX, cash buffer, four-eyes payments). **Payroll** (with People). **Tax** (VAT, company income tax, PAYE, withholding tax, education tax/levies, transfer pricing if cross-border). **Procurement controls** (purchase approval, vendor onboarding). |
+| Core processes | **Accounting** (chart of accounts, bookkeeping, month-end close, 17.6). **Billing and collections** (prepaid terms with renewal reminders — no auto-renewal or dunning, ADR-020; school invoices per term; Paystack reconciliation; refunds; credit notes; tutor payouts). **Revenue recognition** (subscriptions recognised over the service period; deferred revenue for annual and term plans). **FP&A** (financial model, budget, forecast, scenario planning, unit economics). **Treasury** (bank accounts, FX, cash buffer, four-eyes payments). **Payroll** (with People). **Tax** (VAT, company income tax, PAYE, withholding tax, education tax/levies, transfer pricing if cross-border). **Procurement controls** (purchase approval, vendor onboarding). |
 | Tools | Accounting software, payment provider dashboard, expense tool, payroll, spreadsheet model, bank portals. |
 | Docs owned | Financial model, budget, pricing book (with CEO), month-end close checklist, finance policies (expenses, purchasing, signatories), tax calendar. |
 | First 90 days | Separate business bank account; accounting software with a chart of accounts; billing reconciled monthly; first budget; tax registrations; two-signatory rule. |
@@ -579,7 +553,7 @@ Every SaaS has a domain team that makes the product's content or service right: 
 |---|---|
 | Mission | Win distribution, content, technology and funding partners that grow the business faster than we could alone. |
 | Owner | CEO at first; partnerships manager at Stage 4. |
-| KPIs | Partner-sourced revenue and pipeline; active partners; sponsorship revenue (IQSkool: ₦50m in season 1 of Olympiad); partner satisfaction; cost of partner channel. |
+| KPIs | Partner-sourced revenue and pipeline; active partners; sponsorship revenue (IQSkool target: financial model, BZ31); partner satisfaction; cost of partner channel. |
 | Rhythm | Monthly partner pipeline review; quarterly partner business reviews. |
 | Core processes | Partner map (distribution: school associations, telcos, banks; content: publishers, exam bodies; technology: device makers, payment providers; impact: foundations, government) → qualification → pilot → agreement (revenue share, co-marketing, data rules) → enablement → joint planning → review. Sponsorship sales with clear packages and reporting. |
 | Tools | CRM (partner pipeline), partner portal or shared folder, contract templates. |
@@ -641,15 +615,16 @@ One definition per metric, used by every department, the board and investors. Th
 
 | Metric | Definition and formula | Good benchmark | IQSkool target (month 12) |
 |---|---|---|---|
-| MRR | Monthly recurring revenue: sum of active subscriptions normalised to a month (annual ÷ 12; term ÷ months in term). Excludes one-off fees | — | ₦2.1m |
-| ARR | MRR × 12 | — | ₦25m |
+| MRR | Monthly recurring revenue: active prepaid terms normalised to a month (term amount ÷ months in the term; school licences ÷ 12). Excludes one-off fees (Resource Hub, Olympiad entries) | — | business-plan.md §3 (base ₦14.0m) |
+| ARR | MRR × 12 (run rate) | — | business-plan.md §3 (base ₦168m) |
 | New MRR | MRR from new customers this month | — | — |
 | Expansion MRR | Extra MRR from existing customers (more seats, upgrades, add-ons) | ≥ 20% of new MRR at Stage 4 | — |
 | Contraction MRR | MRR lost from downgrades | — | — |
-| Churned MRR | MRR lost from cancellations | — | — |
+| Churned MRR | MRR lost when a term ends without a new term (prepaid model: no cancellations mid-term) | — | — |
+| Term renewal rate | Terms renewed within 14 days of their end date ÷ terms that ended | ≥ 70% families, ≥ 90% schools | — |
 | Net new MRR | New + expansion − contraction − churned | Positive every month | — |
-| ARPA | Average revenue per account: MRR ÷ paying accounts | Rising | School ₦175k/month; family ₦7.5k/month |
-| Non-recurring revenue | Olympiad fees, sponsorships, services, set-up fees (reported separately) | < 30% of revenue | ₦50m (sponsorship) |
+| ARPA | Average revenue per account: MRR ÷ paying accounts | Rising | By segment, from the financial model (BZ31) |
+| Non-recurring revenue | Olympiad fees, sponsorships, Resource Hub one-offs, services (reported separately) | < 30% of revenue | Financial model (BZ31) |
 | Bookings | Value of contracts signed in the period (may be multi-year) | — | — |
 | Billings | Amount invoiced in the period | — | — |
 | Deferred revenue | Billed but not yet earned (annual and term prepayments) | — | — |
@@ -720,7 +695,7 @@ One definition per metric, used by every department, the board and investors. Th
 1. **Charge for the value metric** customers understand and that grows with value (IQSkool: children for families, students for schools, entrants for Olympiad).
 2. **Three plans** at most per segment, plus Free and a custom plan for large customers.
 3. **Free has a purpose**: it proves value fast and feeds paid plans; it must not satisfy the paying customer completely.
-4. **Annual and termly prepay** with a discount (15–20%) to improve cash and retention.
+4. **Prepay per term** (3, 6 or 12 months) with a discount for longer terms (IQSkool: −10% and −20%) to improve cash and retention; remind before each end date instead of charging automatically.
 5. **Local prices** in local currency; regional pricing for other markets (purchasing power, not FX conversion).
 6. **Discounts have rules** (3.4) and expiry dates; never discount the list price on the website.
 7. **Grandfather** existing customers for at least one renewal cycle when prices rise; give 60 days' notice.
@@ -737,15 +712,21 @@ One definition per metric, used by every department, the board and investors. Th
 | Support | Help centre | Email | Priority | Named CSM, SLA |
 | Price (monthly / yearly) | ₦0 | | | Quote |
 
-### 7.3 IQSkool price book (starting hypotheses)
+### 7.3 IQSkool packaging (as built)
+
+Prices are in [billing.md §1](./billing.md) (source: the price book seed, ADR-017); this table shows **what each package gives**, not the amounts.
 
 | Segment | Free | Paid | Business |
 |---|---|---|---|
-| Individual learners | 1 subject; 20 practice questions a day; MindGames basic | Pro ₦4,500/mo · Elite ₦6,500/mo · Genius ₦9,000/mo (6 months −10%, 12 months −20%) | — |
-| Families | Free plan per child | Family ₦7,500/mo: 2 children, all learner modules, weekly parent reports, AI study help | Family Plus ₦12,500/mo: 3–5 children, live clubs, tutor review credits |
-| Teachers | EdNet basic: lesson planner, 10 AI-assisted plans/month | Teacher Pro ₦5,000/mo: unlimited plans, marking assistant, report comments, portfolio, CPD courses | — |
-| Schools | 30-day pilot: one class | School ₦3,500/learner/year: all modules, EdNet for teachers, admin and teacher dashboards, parent reports | School Group: custom quote (analytics across campuses, SSO, onboarding team, SLA) |
-| Competitions | Practice rounds | Olympiad entry ₦3,000–₦5,000/student | Sponsorship packages ₦5m / ₦15m / ₦50m |
+| Learners | First topic of every StudyMate subject (lesson and practice); Module 1 of every TechKids course; limited ExamPrep and MindGames; daily Olympiad challenge (ADR-019) | **Pro**: every StudyMate topic, TechKids Pro courses, full ExamPrep and MindGames. **Elite**: + Elite courses, tutor StudyMate subjects, Olympiad qualifiers. **Genius**: + Genius courses, finals, tutoring discount | — |
+| Families | Free per child | **Family** (2 children) and **Family Plus** (3–5 children) at Pro level per child; Family Plus adds tutor subjects | — |
+| Teachers | Account, appraisal, certificates | **Teacher Pro** (EdNet tools); **EdNet courses** booked one at a time per term, with signed certificates | — |
+| Schools and clubs | Classes with join codes and class sign-in; pilot terms in the sales playbook | **School** licence per learner per year, billed per term | Group terms by quote |
+| Tutors | Listing after appraisal ranking and the required courses | Live tutoring for 3 or 6 months (platform fee 15–25% by tier); StudyMate subjects that earn royalties (50/40/30% share by tier) | — |
+| Resource Hub | Catalogue | IQSkool eBooks and software bought per term for a child or an adult; affiliate links only for adults (SG-09) | — |
+| Competitions | Practice rounds | Olympiad entries (fees: decision pending, remaining-work.md #13) | Sponsorship packages |
+
+Every purchase is prepaid for 3, 6 or 12 months (tutoring 3 or 6), with −10% for 6 months and −20% for 12; buying again extends the end date; nothing renews automatically (ADR-020). Open price decisions: D-02 (non-NGN), D-16 (courses), D-17 (tutoring fee and royalties), D-18 (payout method).
 
 ### 7.4 Pricing review checklist (quarterly)
 
@@ -788,12 +769,14 @@ Win/loss reasons mention price? · Discount rate rising? · ARPA by segment vs t
 
 ### 8.4 IQSkool launch waves
 
-| Wave | When | Modules | Segments | Main channel |
+Waves follow the build plan in [a0_dev.md §2](./a0_dev.md); a wave starts only when its modules are **Live** in [functionality-summary.md](./functionality-summary.md).
+
+| Wave | When | What is sold | Segments | Main channel |
 |---|---|---|---|---|
-| 1 | Months 1–3 | StudyMate, ExamPrep, EdNet basic | 10 pilot schools and their families | Founder-led, school owner events |
-| 2 | Months 4–6 | TechKids, parent reports, Family plan | Families and paying schools | Referrals, WhatsApp communities, exam-season campaigns |
-| 3 | Months 7–9 | MindGames, Olympiad season 1 | National | Sponsors, media, school associations |
-| 4 | Months 10–12 | EdNet Pro, tutor marketplace, School Group plan | Teachers, school groups | Teacher circles, field sales |
+| Closed beta | Weeks 17–20 (Mar–Apr 2027) | StudyMate and TechKids for the subjects and courses that are live; parent reports; class sign-in; EdNet courses | 5 pilot schools and their families (≥ 500 learners) | Founder-led, school owner events |
+| GA Nigeria | 19 April 2027 | Full NGN price book; Family plans; tutor marketplace | Families, paying schools, tutors | Referrals, WhatsApp communities, exam-season campaigns |
+| Phase 2 | Apr–Jul 2027 | ExamPrep mocks, MindGames (chess, Q-Maths), AI study helper, EdNet v1, school seats | National; schools at scale | Field sales, school associations |
+| Phase 3 | Jul–Nov 2027 | Olympiad season 1, Q-Code, word game, Q-Lang, EdNet v2 | National; sponsors | Sponsors, media, partners |
 
 ## Part 9. Finance: model, budget, unit economics and controls
 
@@ -976,7 +959,7 @@ Choose one tool per job, give it an owner, connect it to single sign-on when pos
 | Everyone | Chat and video | Slack or Teams; Google Meet or Zoom | — |
 | Everyone | Password manager and 2FA | Bitwarden or 1Password | — |
 | Everyone | Project and task tracking | Linear, Jira, Trello or GitHub Projects | When teams need cross-team roadmaps |
-| Product / Eng | Code, CI/CD, issues | GitHub or GitLab | — |
+| Product / Eng | Code, CI/CD, issues | GitHub with Actions (`.github/workflows/ci.yml`) | — |
 | Product / Eng | Error tracking, uptime, logs | Sentry, an uptime monitor, server logs | Centralised logging at Stage 4 |
 | Product | Product analytics and feature switches | Built-in event table + BI; admin feature switches | Dedicated analytics at Stage 4 |
 | Design | Design and prototypes | Figma | — |
@@ -984,9 +967,10 @@ Choose one tool per job, give it an owner, connect it to single sign-on when pos
 | Marketing | Website, email, social, ads | Product site, email platform (Brevo, Mailchimp), WhatsApp Business, ad managers | Marketing automation at Stage 4 |
 | Sales / CS / RevOps | CRM | HubSpot (free) or Pipedrive | When forecasting and routing become complex |
 | Sales | Proposals and e-signature | Docs templates + an e-signature tool | — |
-| Support | Help desk and help centre | Built-in support tickets and help centre, or Freshdesk / Zendesk | When volume > 1,000 tickets a month |
+| Support | Help desk and help centre | Built-in help centre (`/help`) and support desk (`/support`, step 0.10), or Freshdesk / Zendesk | When volume > 1,000 tickets a month |
 | Finance | Accounting, expenses, payroll | Cloud accounting (QuickBooks, Xero, Zoho Books), expense cards, payroll provider | ERP at Stage 5 |
-| Finance | Payments | Paystack / Flutterwave (Africa), Stripe (international) | Second provider for continuity |
+| Finance | Payments | Paystack (built: checkout, verify, webhooks; Transfers for tutor payouts next), Flutterwave (mobile money, step 2.5), Stripe (diaspora, step 3.5) | Second provider for continuity |
+| Product / Eng | Messaging | SMTP provider for email; Termii for SMS codes; WhatsApp Business (step 1.4) | Dedicated CPaaS at scale |
 | Legal | Contracts and signatures | Templates folder + contracts register + e-signature | Contract management at Stage 4 |
 | People | Hiring and HR records | Simple applicant tracker, HR system | HRIS at ~25 people |
 | Security / IT | Device management, SSO | Workspace device management, SSO | MDM and SIEM at Stage 4 |
@@ -998,7 +982,7 @@ Choose one tool per job, give it an owner, connect it to single sign-on when pos
 |---|---|---|---|---|
 | **0. Idea** | Find a real problem | 50+ customer interviews per segment; write the business brief; small paid tests (landing page, pre-sales) | Build a big product; hire; raise large money | 10+ people would pay or pre-pay; problem is frequent and expensive |
 | **1. Validation** | Prove someone pays for the solution | Prototype or concierge service; 5–10 design partners; founders' agreement; entity and bank | Scale marketing; complex pricing | Design partners use it weekly; first payments |
-| **2. MVP and pilots** | Prove value and retention | Dev guide Tracks 1–3; paid pilots with success criteria; activation metric; support and safety basics; legal pages | Build every module at once; enterprise features | 40%+ of users "very disappointed" without it; pilot-to-paid ≥ 60%; cohort retention flattens |
+| **2. MVP and pilots** | Prove value and retention | a0_saas_dev.md Stages 1–7; paid pilots with success criteria; activation metric; support and safety basics; legal pages | Build every module at once; enterprise features | 40%+ of users "very disappointed" without it; pilot-to-paid ≥ 60%; cohort retention flattens |
 | **3. Product-market fit** | Find one repeatable growth channel | Founder-led sales → playbook; first sales, CS and support hires; pricing tests; MBR and OKRs; finance basics | Expand to new markets or segments | One channel with CAC payback within target for 3 months; NRR ≥ 100% |
 | **4. Scale** | Grow fast and efficiently | Department heads; layered management; data team; security programme; second and third channels; partnerships | Lose unit economics; hire ahead of revenue without a plan | Rule of 40 path; burn multiple < 2; leaders in every department |
 | **5. Expansion** | New markets, segments and products | Country playbook (legal entity, payments, pricing, partners, local team); new product lines from the same customers | Copy-paste the home market without research | Each new market hits its own stage gates |
@@ -1024,6 +1008,30 @@ The handoffs between departments are where companies fail. Each workflow has one
 | **Record to report** | Transactions (all) → bookkeeping (Finance) → reconciliations → close (5 days) → management accounts → MBR → board pack → statutory accounts | Finance | Close days; audit findings |
 | **Plan to review** | Strategy (CEO) → annual plan and budget (Leadership, Finance) → OKRs (departments) → weekly scorecard → MBR → quarterly review → board | CEO / COO | OKR score; plan vs actual |
 
+### 15.1 How each process runs in the product today
+
+The owner runs the process; the product does the steps marked as built. "Measure" names where the number comes from.
+
+| Process | Steps in the product | Built? | Owner | Measure (source) |
+|---|---|---|---|---|
+| Family sign-up | `/register` → email verification → add children (`/children/add`, consent recorded) → trust a device → child signs in with PIN or pictures | ✅ | Growth | Sign-ups, verified %, children added (`acc_users`, `prf_learner_profiles`) |
+| Teen sign-up | Self-register 13–17 naming a guardian → guardian approves by email (`/parent-consent`) | ✅ | Growth | Approval rate |
+| School onboarding | School admin account → staff verification (step 0.10) → teacher creates classes and join codes (`/teach/classes`) → adds learners (school-agent consent) → learners use `/class-login` | ◐ (verification console next) | Sales → CS | Classes, learners per class, weekly active per class |
+| Selling a plan | `/pricing` → `/checkout` (price from the price book) → Paystack → verified payment → entitlement for the term → receipt email | ✅ | RevOps | Paid invoices, conversion, term mix (`bil_invoices`, `bil_entitlements`) |
+| Renewal | Reminders before the end date → buy again to extend; access returns to Free at the end date | ◐ (reminder job next) | CS / RevOps | Term renewal rate |
+| Refund | Request → approval within limits → provider refund → reversing ledger entries | ☐ (step 0.9) | Finance | Refunds by reason |
+| Course booking (educators, parents) | `/courses` → book for a term → lessons and checks → signed certificate → public verification | ✅ | Educator programmes | Bookings, completions, certificates (`en_cpd_*`, `en_credentials`) |
+| Tutor onboarding | Appraisal by a school or the tutor network → required courses → top 3/10/20% tier → listing (`/tutor/listing`) | ✅ | Tutor network | Eligible tutors by tier |
+| Live tutoring | Parent finds a tutor (`/parent/tutors`) → books 3 or 6 months → pays → tutor schedules sessions → notes and homework → parent rates | ✅ (video and Paystack Transfers payouts next) | Tutor network | Bookings, sessions completed, average rating (`en_bookings`, `en_tutor_sessions`) |
+| Tutor royalties | Tutor submits a StudyMate subject → author review → published → monthly royalty run (`scripts/royalties-run.php`) → payouts | ✅ (payout transfers next) | Finance | Royalty lines per month (`en_royalty_lines`) |
+| Content production | Write content files → subject-expert review → validation tests → publish → `composer summary` | ◐ (authoring studio: step 1.1) | Head of Learning | Live share in functionality-summary.md |
+| Progress reporting | Learning events → study, MindGames and Olympiad reports → parent shares an expiring link | ✅ (weekly WhatsApp report: step 1.5) | CS | Reports viewed, links shared |
+| Support | Help centre → support desk (step 0.10) | ◐ | Support | First response time |
+| Safeguarding | Report button → queue → triage within SLA → actions recorded | ☐ (step 0.10) | DSL | Time to triage (SG-11) |
+| Account security | Lockouts (parents emailed for children), 2FA for staff, phone codes | ✅ | Security | Lockouts, 2FA coverage |
+
+Status words as in [functionality-summary.md](./functionality-summary.md): ✅ built and tested end to end · ◐ partly built · ☐ not built yet.
+
 ## Part 16. The business prompt pack (BZ01–BZ45)
 
 Run the prompts **in number order**. Each writes one business doc or one department playbook into `docs/business/`. Replace the `{{placeholders}}` from the filled brief (2.2) and append the business standing rules (16.1). Each prompt ends with a *Done when* check; do not move on until it passes. The prompts work for an AI assistant or a human team.
@@ -1044,7 +1052,7 @@ BUSINESS STANDING RULES
 - Children and personal data: follow the child safety policy and privacy programme for anything that touches users.
 - No secrets, bank details, salaries of named people or personal data in shared docs.
 - Update every related doc (index, KPI tree, risk register, policies index) in the same change; log the prompt
-  and the reply in docs/prompts.md and docs/prompt-feedback.md.
+  and the reply in docs/PROMPT_LOG.md and docs/prompt-feedback.md.
 - End with: what was written, open questions, decisions needed and who should approve.
 ```
 
@@ -1161,7 +1169,7 @@ this doc alone, and its KPIs appear in the KPI tree.
 |---|---|---|---|---|
 | BZ11 | Executive office and strategy | `executive` | 5.1 | Include the board calendar and the CEO's weekly time split |
 | BZ12 | Product management | `product` | 5.2 | Include the PRD template, RICE scoring sheet and the feedback loop |
-| BZ13 | Engineering | `engineering` | 5.3 | Link every process to the dev guide instead of repeating it; add on-call and DORA metrics |
+| BZ13 | Engineering | `engineering` | 5.3 | Link every process to a0_saas_dev.md instead of repeating it; add on-call and DORA metrics |
 | BZ14 | Design and research | `design-research` | 5.4 | Include the research consent form and usability test script |
 | BZ15 | Data and analytics | `data` | 5.5 | Include the tracking plan and dashboard catalogue |
 | BZ16 | IT, security and infrastructure | `security-it` | 5.6 | Include joiner/mover/leaver checklists and the security questionnaire answer bank |
@@ -1303,7 +1311,7 @@ updates, risks, asks and decisions needed. Done when: the board pack can be prod
 
 ```prompt
 Write docs/business/board/data-room-index.md (template 17.12) and fill it: company documents, cap table, financials
-and model, metrics and cohorts, customer contracts summary, product and technology overview (from the dev guide docs),
+and model, metrics and cohorts, customer contracts summary, product and technology overview (from the a0_saas_dev.md docs, functionality-summary.md),
 security and privacy, team and HR, legal and IP, and the pitch deck outline. Mark each item ready / in progress /
 missing. Done when: every "missing" item has an owner and a date before the raise starts.
 ```
@@ -1491,7 +1499,7 @@ Alternatives considered · Risk of not doing it · Approver (per 3.4)
 
 ### 18.1 The first 90 days of a new SaaS company
 
-| Week | Business (this guide) | Product (dev guide) |
+| Week | Business (this guide) | Product (a0_saas_dev.md) |
 |---|---|---|
 | 1 | Business brief (BZ01); founders' agreement; entity, bank, tax registration | Product brief; doc tree (D01–D05) |
 | 2 | Vision and values (BZ02); market and competition (BZ03); 20 customer interviews | System design, roles, value pathways (D06–D12) |
@@ -1546,7 +1554,7 @@ Add the seasons of your market: for IQSkool, term starts (September, January, Ap
 
 | Area | Must be true |
 |---|---|
-| Product | Dev guide launch checklist signed; feature switches set; status page live |
+| Product | [launch-checklist.md](./launch-checklist.md) signed; feature switches set; status page live |
 | Pricing and billing | Pricing book approved; billing tested end to end (pay, renew, refund, invoice, receipt) |
 | Legal | Terms, privacy, cookies, child safety, refund policy published; customer agreement and DPA ready |
 | Safety | Safeguarding officer named; reporting flow tested; moderators trained |
@@ -1593,3 +1601,24 @@ Cap table clean and matching legal records · All staff and contractors have IP 
 | Design partner | Early customer who shapes the product in return for early access or a lower price |
 | Four-eyes | Two people needed to complete a sensitive action (payments, data exports) |
 | North Star | The one metric that best captures the value customers get |
+
+## Part 21. Prompt history
+
+The prompts that produced and reshaped this guide, kept word for word. Full history with interpretations: [PROMPT_LOG.md](./PROMPT_LOG.md).
+
+```text
+Now write the complete business guide doc that can also be used just like this saas guide in a new project also
+for the ops in every dept and division and add any other areas and info needed to manage a new saas to completene
+the saas dev guide . Ensure the 2 files are complete and can be used to start any saas and operate it
+successfully - make them the ultimate guides
+```
+
+```text
+Now update the new_saas_dev_guide and new_saas_business_guide doc (rename them into a0_saas_dev, a0_saas_biz) and
+then ensure they integrate all modifications in this saas so that the guide wil be a reliable guide to be used to
+start this saas anytime there is need for it - for docs, scafold, frontend, backend, api and all functionalities or
+integrated services and business process.
+- ensure the files are professional enough for premium saas with clear workflow. Avoid all overlaps and any
+  ambiguity and foluc on the existing tech stack and deployment for local- cpanel vps-docker and even cloud options.
+```
+

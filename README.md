@@ -126,12 +126,12 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 | [value-pathways](docs/value-pathways.md) | [DATABASE](docs/DATABASE.md) | [security](docs/security.md) | [saas-review](docs/saas-review.md) (review and rating) |
 | [brand-and-design-system](docs/brand-and-design-system.md) | [API](docs/API.md) · [openapi.yaml](docs/openapi.yaml) | [privacy-engineering](docs/privacy-engineering.md) | |
 | [content-guide](docs/content-guide.md) | [api-guide](docs/api-guide.md) | [accessibility](docs/accessibility.md) | [business/](docs/business/README.md) |
-| [safeguarding-and-child-safety](docs/safeguarding-and-child-safety.md) | [auth-guide](docs/auth-guide.md) | [OPERATIONS](docs/OPERATIONS.md) | [new-saas-business-guide](docs/new-saas-business-guide.md) |
+| [safeguarding-and-child-safety](docs/safeguarding-and-child-safety.md) | [auth-guide](docs/auth-guide.md) | [OPERATIONS](docs/OPERATIONS.md) | [a0_saas_biz](docs/a0_saas_biz.md) (business guide) |
 | [resource-hub](docs/resource-hub.md) | [ai-integration](docs/ai-integration.md) | [deployment](docs/deployment.md) · [devops-guide](docs/devops-guide.md) | |
 | [user-guide](docs/user-guide.md) | [billing](docs/billing.md) · [integrations](docs/integrations.md) | [release-management](docs/release-management.md) (branches, CI, releases) | |
 | [workflows](docs/workflows.md) · [page-features](docs/page-features.md) | [localisation](docs/localisation.md) · [tracking-plan](docs/tracking-plan.md) | [observability](docs/observability.md) · [runbooks](docs/runbooks/README.md) | |
 | [launch-checklist](docs/launch-checklist.md) | [events](docs/events/README.md) · [decisions](docs/decisions/) | [cost-and-capacity](docs/cost-and-capacity.md) | |
-| [build status](docs/a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) · [remaining-work](docs/remaining-work.md) (non-engineering) · [changelog](docs/changelog.md) | [file-structure](docs/file-structure.md) · [dev-stages](docs/dev-stages.md) | [hosting-guide](docs/hosting-guide.md) (VPS and cPanel) · [local-setup](docs/local-setup.md) | [new-saas-doc-guide](docs/new-saas-doc-guide.md) |
+| [build status](docs/a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) · [remaining-work](docs/remaining-work.md) (non-engineering) · [changelog](docs/changelog.md) | [file-structure](docs/file-structure.md) · [dev-stages](docs/dev-stages.md) | [hosting-guide](docs/hosting-guide.md) (VPS and cPanel) · [local-setup](docs/local-setup.md) | [a0_saas_dev](docs/a0_saas_dev.md) (development guide) |
 
 Prompt history: [PROMPT_LOG.md](docs/PROMPT_LOG.md) · [prompt-feedback.md](docs/prompt-feedback.md).
 

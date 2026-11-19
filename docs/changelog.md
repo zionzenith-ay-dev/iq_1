@@ -6,6 +6,8 @@
 ## Unreleased
 
 ### Added
+- **Functionality summary** (`docs/functionality-summary.md`, generated): live, described, shell and unbuilt counts for content, catalogue, pages, handlers and API.
+- **a0_saas_dev.md and a0_saas_biz.md** replace the New SaaS guides: one workflow from brief to launch, a canonical-doc map, every integrated service with its local stand-in, every deployment option, and how each business process runs in the product.
 - **Age-band themes (step 0.5):** learner pages adapt to Little Explorers, Junior Builders, Teen Innovators and Senior Achievers (larger type and tap targets, read-aloud for ages 5–11); `/admin/ui` design-system gallery; automated axe-core accessibility check in CI (light, dark and phone, no violations).
 - **Phone codes (step 0.7):** adults verify a phone number by SMS code and can sign in with a texted code; numbers stored encrypted; Termii in production, a log driver locally.
 - **Class-code sign-in (step 0.7):** teachers create classes with join codes and add learners with picture passwords (school-agent consent); learners sign in at `/class-login` on any school device.

@@ -1020,7 +1020,7 @@ iq_1/
 ├─ infra/                      # Terraform, Ansible, monitoring, load tests
 ├─ content/                    # seed curricula, skill graph, sample items (non-licensed)
 ├─ docs/                       # a0_dev.md, ARCHITECTURE.md, DATABASE.md, API.md, CLIENT_REQUIREMENTS.md,
-│                              # OPERATIONS.md, PROMPT_LOG.md, new-saas-doc-guide.md, new-saas-business-guide.md, decisions/
+│                              # OPERATIONS.md, PROMPT_LOG.md, a0_saas_dev.md, a0_saas_biz.md, decisions/
 └─ legacy/                     # index_ok2.php, nav.php (until replaced)
 ```
 

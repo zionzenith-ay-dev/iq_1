@@ -4,7 +4,7 @@
 >
 > **Owner:** Lead Product Developer · **Last reviewed:** 2026-11-18 · **Status:** Current
 >
-> **Related:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md) · [new-saas-doc-guide.md](./new-saas-doc-guide.md) (prompt codes D, F, B, A, P) · [new-saas-business-guide.md](./new-saas-business-guide.md) (prompt codes BZ)
+> **Related:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md) · [a0_saas_dev.md](./a0_saas_dev.md) (prompt codes D, F, B, A, P) · [a0_saas_biz.md](./a0_saas_biz.md) (prompt codes BZ)
 
 ---
 
@@ -38,7 +38,7 @@
 | **Individual learner pricing** (per learner, per month) | Free ₦0 · **Pro ₦4,500** · **Elite ₦6,500** · **Genius ₦9,000** · 6 months −10%, 12 months −20% |
 | **Bulk pricing** | **Family** (2 children) ₦7,500/month · **Family Plus** (3–5 children) ₦12,500/month · **Teacher Pro** ₦5,000/month · **School** ₦3,500 per learner per year |
 | **Payments** | Paystack first (cards, bank transfer, USSD); Flutterwave (mobile money) in phase 2; Stripe for diaspora when non-NGN prices are decided |
-| **Standing rules** | The New SaaS Doc Guide's standing rules (§5.1) apply to every step: escape output, CSRF on every form, `?` placeholders, strict CSP (no inline JS/CSS), tests with every change, docs updated in the same commit, never edit an applied migration |
+| **Standing rules** | The standing rules in [a0_saas_dev.md](./a0_saas_dev.md) Part 1 apply to every step: escape output, CSRF on every form, `?` placeholders, strict CSP (no inline JS/CSS), tests with every change, docs updated in the same commit, never edit an applied migration |
 
 **Calendar:** week 1 starts **Monday 23 November 2026**. Weeks 5–6 (21 Dec – 3 Jan) are a planned low-capacity holiday period; the plan already allows for it.
 
@@ -616,7 +616,7 @@ All are PHP CLI scripts in `scripts/` or `services/workers/`, run by cron or Sup
 
 ## 13. Definition of done for every step
 
-A step is done only when all of these are true (New SaaS Doc Guide, Part 9):
+A step is done only when all of these are true ([a0_saas_dev.md §9.3](./a0_saas_dev.md)):
 
 - [ ] Every page in the step renders for the right roles and returns 403/404 for others (feature tests).
 - [ ] Unit tests for every new function; feature tests for every page, handler and endpoint; full suite green.

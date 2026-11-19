@@ -1,7 +1,7 @@
 # IQSkool — Business Docs
 
 > Owner: Founder / CEO · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: index of the business system produced by the business-guide prompts (BZ01–BZ45). Related: [../new-saas-business-guide.md](../new-saas-business-guide.md) · [../business-plan.md](../business-plan.md)
+> Purpose: index of the business system produced by the business-guide prompts (BZ01–BZ45). Related: [../a0_saas_biz.md](../a0_saas_biz.md) · [../business-plan.md](../business-plan.md)
 
 | Doc | Prompt | Status |
 |---|---|---|

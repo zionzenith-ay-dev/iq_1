@@ -757,7 +757,7 @@ for f, kind, phase, step, desc in [
 ]:
     add(f, kind, phase, step, desc)
 
-# Docs from the New SaaS Doc Guide Part 1.2 that don't exist yet (existing ones are kept)
+# Docs from the development guide (docs/a0_saas_dev.md §3.1) that don't exist yet (existing ones are kept)
 for f, phase, step, desc in [
     ("product-brief.md", 0, "0.1", "Product brief (D02)"), ("system-design.md", 0, "0.1", "System design (D04)"),
     ("roles.md", 0, "0.1", "Roles and permissions matrix (D06)"), ("value-pathways.md", 0, "0.1", "Value pathways (D07)"),
