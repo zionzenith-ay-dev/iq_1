@@ -2,7 +2,7 @@
 /**
  * IQSkool — ideal file set: every file the complete SaaS needs, from the file plan (scaffold.py → docs/file-plan.tsv),
  * with each file's real status — built, working shell, placeholder (planned, not written yet) or missing — grouped by
- * role and area, and the files still needed listed with their build step and purpose. Also lists files that exist but
+ * role and area, the files still needed grouped into ideal build stages (BUILD_STAGES), and each listed with its step and purpose. Also lists files that exist but
  * are not in the plan, so the plan stays complete. No database needed.
  *
  * Usage: php scripts/ideal-file-set.php            writes docs/ideal-file-set.md
@@ -98,6 +98,77 @@ foreach (['public', 'includes', 'templates', 'scripts', 'services', 'ai-gateway'
 }
 sort($unplanned);
 
+
+/* ---------------------------------------------------------------- build stages ----------------------------------- */
+/**
+ * The ideal order to create the files still needed. Each stage is cohesive and depends only on stages before it.
+ * A file belongs to the first stage whose rule matches (stage_of() below).
+ */
+const BUILD_STAGES = [
+    1 => ['Foundation complete', 'Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use.', '—'],
+    2 => ['Quality and design system', 'The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style.', '1'],
+    3 => ['Learning core to launch', 'The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home.', '1, 2'],
+    4 => ['Production operations', 'Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening.', '1–3'],
+    5 => ['App and partner API', 'API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access.', '1, 4'],
+    6 => ['ExamPrep and Resource Hub', 'Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates.', '1–5'],
+    7 => ['Realtime and MindGames', 'The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang.', '1–5'],
+    8 => ['Self-hosted AI platform', 'The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only.', '1–5'],
+    9 => ['EdNet and schools at scale', 'Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools.', '1–5'],
+    10 => ['Olympiad and code runner', 'Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius.', '1–5, 7'],
+    11 => ['Regional and ecosystem', 'Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4.', 'all'],
+];
+
+/** Files that Stage 1 needs from earlier steps (the foundation's own functions, copy, emails and seeds). */
+const STAGE1_EXTRAS = [
+    'includes/consent_functions.php', 'includes/org_functions.php', 'tests/Unit/ConsentFunctionsTest.php', 'tests/Unit/OrgFunctionsTest.php',
+    'templates/emails/otp.php', 'public/webhooks/termii.php', 'lang/en/admin.php', 'lang/en/parent.php', 'lang/en/school.php', 'lang/en/bands.php',
+    'database/seeds/reference/bands.sql', 'database/seeds/demo/household_two_children.sql',
+];
+
+function stage_of(array $f): int
+{
+    $p = $f['path'];
+    $st = $f['step'];
+    $major = (int) explode('.', $st)[0];
+    if (in_array($p, STAGE1_EXTRAS, true)) {
+        return 1;
+    }
+    if ($f['kind'] === 'api' || str_starts_with($p, 'tests/Feature/Api/') || $st === '2.6' || in_array($p, ['includes/api_functions.php', 'tests/Unit/ApiFunctionsTest.php', 'includes/partner_functions.php', 'tests/Unit/PartnerFunctionsTest.php'], true)) {
+        return 5;
+    }
+    if ($st === '2.3' || str_starts_with($p, 'ai-gateway/') || $p === 'config/ai.php') {
+        return 8;
+    }
+    if (str_starts_with($p, 'lang/') && !str_starts_with($p, 'lang/en/')) {
+        return 11;
+    }
+    if (in_array($st, ['0.8', '0.9', '0.10'], true) && !str_starts_with($p, 'services/') && !str_starts_with($p, 'tests/E2E/')) {
+        return 1;
+    }
+    if (str_starts_with($p, 'tests/E2E/') || in_array($p, ['phpstan.neon', '.php-cs-fixer.dist.php', 'scripts/docs-drift.php', 'scripts/docs-pages.php'], true)
+        || in_array($st, ['0.5', '0.6'], true) || ($f['kind'] === 'test' && $major === 0)) {
+        return 2;
+    }
+    if (str_starts_with($p, 'infra/') || str_starts_with($p, 'services/workers/') || str_starts_with($p, 'services/supervisor/') || $p === 'scripts/backup.sh'
+        || in_array($st, ['0.2', '0.3', '0.4', '3.6'], true) || str_starts_with($st, 'L.')) {
+        return 4;
+    }
+    if ($major === 1) {
+        return 3;
+    }
+    if (str_starts_with($p, 'services/code-runner/') || in_array($st, ['3.1', '3.2'], true)) {
+        return 10;
+    }
+    if (str_starts_with($p, 'services/realtime/') || in_array($st, ['2.2', '3.3'], true)) {
+        return 7;
+    }
+    return match ($st) {
+        '2.1', '2.7' => 6,
+        '2.4', '2.5', '3.4' => 9,
+        default => 11,
+    };
+}
+
 /* ---------------------------------------------------------------- write --------------------------------------- */
 $count = fn (array $files, string $st): int => count(array_filter($files, fn ($f) => $f['status'] === $st));
 $all = array_values($plan);
@@ -144,9 +215,46 @@ foreach ($first as $name) {
 }
 $md[] = '';
 
-$md[] = '## 3. Files still needed, by area';
+$byStage = [];
+foreach ($all as $f) {
+    if ($f['status'] !== 'built') {
+        $byStage[stage_of($f)][] = $f;
+    }
+}
+ksort($byStage);
+$md[] = '## 3. Build stages: the order to create what is still needed';
 $md[] = '';
-$md[] = 'Every file that is not built yet, outside the learner and tutor pages: path, build step and what it is for. Open an area to see its list.';
+$md[] = 'Every file still needed belongs to one stage. A stage is cohesive (a reviewer can test it as a whole) and depends only on stages before it. Build them in order; within a stage, follow the build step.';
+$md[] = '';
+$md[] = '| Stage | Goal | Depends on | Files | Of which shells to finish |';
+$md[] = '|---|---|---|---|---|';
+foreach (BUILD_STAGES as $n => [$name, $goal, $deps]) {
+    $files = $byStage[$n] ?? [];
+    $md[] = $row(["**$n. $name**", $goal, $deps, count($files), $count($files, 'shell') ?: '—']);
+}
+$md[] = $row(['**All stages**', '', '', '**' . array_sum(array_map('count', $byStage)) . '**', '']);
+$md[] = '';
+foreach (BUILD_STAGES as $n => [$name]) {
+    $files = $byStage[$n] ?? [];
+    if ($files === []) {
+        continue;
+    }
+    usort($files, fn ($a, $b) => strnatcmp($a['step'] . ' ' . $a['path'], $b['step'] . ' ' . $b['path']));
+    $md[] = '<details><summary><b>Stage ' . $n . ' — ' . htmlspecialchars($name, ENT_NOQUOTES) . '</b> · ' . count($files) . ' files</summary>';
+    $md[] = '';
+    $md[] = '| File | Status | Step | Purpose |';
+    $md[] = '|---|---|---|---|';
+    foreach ($files as $f) {
+        $md[] = $row(['`' . $f['path'] . '`', ['shell' => '🟦 Shell', 'placeholder' => '⬜ Placeholder', 'missing' => '❌ Missing'][$f['status']], $f['step'], $f['purpose']]);
+    }
+    $md[] = '';
+    $md[] = '</details>';
+    $md[] = '';
+}
+
+$md[] = '## 4. Files still needed, by area';
+$md[] = '';
+$md[] = 'The same files grouped by role and area (outside the learner and tutor pages): path, build step and what it is for.';
 $md[] = '';
 foreach ($byArea as $name => $files) {
     if (in_array($name, $first, true)) {
@@ -169,7 +277,7 @@ foreach ($byArea as $name => $files) {
     $md[] = '';
 }
 
-$md[] = '## 4. Still needed, by build step';
+$md[] = '## 5. Still needed, by build step';
 $md[] = '';
 $md[] = '| Step | Files still needed | Of which working shells |';
 $md[] = '|---|---|---|';
@@ -187,7 +295,7 @@ foreach ($steps as $step => $c) {
 }
 $md[] = '';
 
-$md[] = '## 5. Built outside the plan';
+$md[] = '## 6. Built outside the plan';
 $md[] = '';
 if ($unplanned === []) {
     $md[] = 'None — every file in the code folders is in the plan.';
@@ -199,7 +307,7 @@ if ($unplanned === []) {
     }
 }
 $md[] = '';
-$md[] = '## 6. Keeping this current';
+$md[] = '## 7. Keeping this current';
 $md[] = '';
 $md[] = '1. A new file goes into `scaffold.py` first; run `python3 scaffold.py` (writes the placeholder and `docs/file-plan.tsv`).';
 $md[] = '2. Write the file; its status changes from ⬜ to ✅ by itself (the scaffold\'s `STATUS: PLACEHOLDER` header line is gone).';
