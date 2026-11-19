@@ -5,8 +5,8 @@
 /storage/logs/*
 /storage/cache/*
 /storage/uploads/*
-!/storage/**/.gitkeep
 /storage/mail/*
+!/storage/**/.gitkeep
 
 # Python bytecode
 __pycache__/
