@@ -745,6 +745,46 @@ if (db_available()) {
     check('projects need Pro', db_one('SELECT 1 AS x FROM tk_projects WHERE title = ?', ["Free project $run"]) === null);
 }
 
+// 15f. Teaching tools for teachers and tutors: lesson plans and resources (step 2.4)
+if (db_available()) {
+    echo "Lesson plans and resources\n";
+    $topic = sm_subject('middle-school', 'mathematics')['topics'][0];
+    $ref = 'middle-school/mathematics/' . $topic['code'];
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('a plan starts from a StudyMate topic, drafted from the lesson', str_contains($d = get('/teach/lesson-plans?from=' . rawurlencode($ref))['body'], 'Drafted from the StudyMate lesson')
+        && str_contains($d, 'Exit ticket') && str_contains($d, e($topic['title'])));
+    $draft = en_lp_from_topic('middle-school', 'mathematics', $topic['code']);
+    $r = submit('/teach/lesson-plans?from=' . rawurlencode($ref), '/handlers/lesson-plan-save', ['action' => 'save', 'topic' => "Smoke plan $run", 'minutes' => 40,
+        'class_level' => 'middle-school', 'subject' => 'mathematics', 'source' => $ref] + $draft['body']);
+    $lp = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+    check('the plan is saved and printable', $lp !== '' && str_contains($v = get("/teach/lesson-plans?id=$lp&view=1")['body'], "Smoke plan $run") && str_contains($v, 'Learning objectives') && str_contains($v, 'data-print'));
+    submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'save', 'topic' => 'x', 'minutes' => 40, 'objectives' => '']);
+    check('a plan without objectives is refused', str_contains(get("/teach/lesson-plans?id=$lp")['body'], 'Write at least one learning objective'));
+    submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'share', 'topic' => "Smoke plan $run", 'minutes' => 40, 'class_level' => 'middle-school', 'subject' => 'mathematics'] + $draft['body']);
+    check('resources list worksheets for every lesson topic', str_contains($res = get('/teach/resources?level=middle-school&kind=worksheet')['body'], e(t('teach.res_worksheet_title', ['topic' => $topic['title']]))));
+    check('a worksheet prints questions with an answer page', str_contains($w = get('/teach/resources?ws=' . rawurlencode($ref))['body'], 'Answers') && str_contains($w, 'page-break') && str_contains($w, e($topic['practice'][0]['q'])));
+    $cls = classes_for(auth_find_user_by_email('teacher@demo.iqskool.test')['id']);
+    if ($cls !== []) {
+        submit('/teach/resources?ws=' . rawurlencode($ref), '/handlers/resource-assign', ['ref' => $ref, 'class_id' => $cls[0]['id']]);
+        $aid = db_one("SELECT id FROM cls_assignments WHERE class_id = ? AND ref = ? ORDER BY created_at DESC LIMIT 1", [$cls[0]['id'], $ref]);
+        check('a worksheet topic is assigned to a class', $aid !== null);
+        if ($aid) {
+            db_exec('DELETE FROM cls_assignments WHERE id = ?', [$aid['id']]);   // local test data only
+        }
+    }
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('a tutor finds the shared plan in resources', str_contains(get('/teach/resources?q=' . rawurlencode("Smoke plan $run"))['body'], "Smoke plan $run")
+        && str_contains(get("/teach/resources?plan=$lp")['body'], 'Learning objectives'));
+    check('a tutor can’t edit someone else’s plan', str_contains(get("/teach/lesson-plans?id=$lp")['body'], 'couldn’t find that lesson plan'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'delete']);
+    check('deleting a plan removes it from resources too', db_one('SELECT 1 AS x FROM en_lesson_plans WHERE id = ?', [$lp]) === null
+        && db_one("SELECT status FROM en_resources WHERE ref = ?", [$lp])['status'] === 'removed');
+}
+
 // 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
 if (db_available()) {
     echo "Phone codes and class sign-in\n";

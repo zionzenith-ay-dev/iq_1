@@ -454,7 +454,7 @@ for t in ["header", "footer", "cookie-notice", "dashboard-layout", "dashboard-si
 for t, desc in [("child-secret", "PIN and picture-password inputs"), ("report", "Study / MindGames / Olympiad report"),
                 ("report-controls", "Report picker"), ("appraisal-ratings", "Appraisal ratings grid"), ("appraisal-extras", "Appraisal evidence, goals, observations"),
                 ("appraisal-compare", "Self vs appraiser averages"), ("certificates-list", "My certificates and CPD hours"),
-                ("plan-gate", "Upgrade panel on learner pages that need a higher plan"), ("chess-board", "Chess board without JavaScript (links, buttons, spoken labels)"), ("earnings", "Tutor payouts table"),
+                ("plan-gate", "Upgrade panel on learner pages that need a higher plan"), ("chess-board", "Chess board without JavaScript (links, buttons, spoken labels)"), ("lesson-plan-view", "Printable lesson plan"), ("earnings", "Tutor payouts table"),
                 ("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
                 ("social-buttons", "Google / Facebook / LinkedIn sign-in buttons"),
                 ("register-fields", "Registration fields shared by /register and /auth/social-complete")]:

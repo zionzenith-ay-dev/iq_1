@@ -36,7 +36,8 @@ const groups = [
       { from: '/learn/techkids/project', follow: 'a[href*="/learn/techkids/project?id="]', expect: '/learn/techkids/project' }] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security'] },
   { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes', '/teach/assignments'] },
-  { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews'] },
+  { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
+      '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
   { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui'] },
 ];
 

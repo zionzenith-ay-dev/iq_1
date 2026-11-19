@@ -61,7 +61,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Account (all adults) | 9 | 3 | 6 | 0 | 33% | 3 | — |
 | Learner dashboard | 38 | 28 | 10 | 0 | 74% | 27 | 17 |
 | Parent dashboard | 15 | 9 | 6 | 0 | 60% | 9 | — |
-| Teacher dashboard | 21 | 5 | 16 | 0 | 24% | 4 | — |
+| Teacher dashboard | 21 | 7 | 14 | 0 | 33% | 6 | — |
 | Tutor dashboard | 8 | 8 | 0 | 0 | 100% | 7 | — |
 | School dashboard | 14 | 5 | 9 | 0 | 36% | 3 | — |
 | Judge dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
@@ -73,13 +73,13 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Support dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
 | Finance dashboard | 6 | 1 | 5 | 0 | 17% | 0 | — |
 | Admin dashboard | 14 | 1 | 13 | 0 | 7% | 1 | — |
-| **All pages** | **229** | **117** | **109** | **3** | **51%** | **104** |  |
+| **All pages** | **229** | **119** | **107** | **3** | **52%** | **106** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 111 | 63 | 48 | 57% |
+| Form handlers (`/handlers/*`) | 111 | 65 | 46 | 59% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
 | Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
 
@@ -90,7 +90,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Account (all adults):** `/account/achievements` · `/account/billing` · `/account/security`
 - **Learner dashboard:** `/learn` · `/learn/assignments` · `/learn/examprep` · `/learn/examprep/cbt` · `/learn/examprep/mocks` · `/learn/examprep/report` · `/learn/reports` · `/learn/rewards` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course` · `/learn/techkids/portfolio` · `/learn/techkids/project` · `/library` · `/library/read` · `/library/tool` · `/play` · `/play/chess` · `/play/chess/game` · `/play/chess/puzzles` · `/play/qmaths`
 - **Parent dashboard:** `/children/add` · `/courses` · `/courses/course` · `/courses/lesson` · `/parent/billing` · `/parent/children` · `/parent/devices` · `/parent/reports` · `/parent/tutors`
-- **Teacher dashboard:** `/teach/appraisal` · `/teach/assignments` · `/teach/certificates` · `/teach/class` · `/teach/classes`
+- **Teacher dashboard:** `/teach/appraisal` · `/teach/assignments` · `/teach/certificates` · `/teach/class` · `/teach/classes` · `/teach/lesson-plans` · `/teach/resources`
 - **Tutor dashboard:** `/tutor` · `/tutor/listing` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
 - **School dashboard:** `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/staff-cpd`
 - **Author dashboard:** `/author/review`

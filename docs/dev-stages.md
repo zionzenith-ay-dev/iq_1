@@ -356,7 +356,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-137 files:
+138 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -461,6 +461,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `templates/partials/chess-board.php` — Partial: Chess board without JavaScript (links, buttons, spoken labels)
 - `templates/partials/child-secret.php` — Partial: PIN and picture-password inputs
 - `templates/partials/earnings.php` — Partial: Tutor payouts table
+- `templates/partials/lesson-plan-view.php` — Partial: Printable lesson plan
 - `templates/partials/plan-gate.php` — Partial: Upgrade panel on learner pages that need a higher plan
 - `templates/partials/register-fields.php` — Partial: Registration fields shared by /register and /auth/social-complete
 - `templates/partials/report-controls.php` — Partial: Report picker

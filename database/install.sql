@@ -1157,6 +1157,53 @@ CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
   CONSTRAINT fk_pa_puzzle FOREIGN KEY (puzzle_code) REFERENCES mg_puzzles(code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 119_create_en_resources
+CREATE TABLE IF NOT EXISTS en_resources (
+  id UUID NOT NULL PRIMARY KEY,
+  owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
+  owner_id UUID NULL,
+  org_id UUID NULL,
+  kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
+  title VARCHAR(200) NOT NULL,
+  summary VARCHAR(500) NULL,
+  ref VARCHAR(140) NULL,
+  framework_code VARCHAR(20) NULL,
+  class_level VARCHAR(20) NULL,
+  subject VARCHAR(40) NULL,
+  term TINYINT NULL,
+  week TINYINT NULL,
+  licence VARCHAR(20) NOT NULL DEFAULT 'cc-by-4.0',
+  current_version INT NOT NULL DEFAULT 1,
+  status VARCHAR(10) NOT NULL DEFAULT 'published' CHECK (status IN ('draft','in_review','published','removed')),
+  rating_avg FLOAT NULL,
+  rating_count INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_res_browse (status, class_level, subject, kind),
+  UNIQUE KEY uq_res_ref (owner_type, kind, ref)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 121_create_en_lesson_plans
+CREATE TABLE IF NOT EXISTS en_lesson_plans (
+  id UUID NOT NULL PRIMARY KEY,
+  educator_id UUID NOT NULL,
+  org_id UUID NULL,
+  framework_code VARCHAR(20) NULL,
+  class_level VARCHAR(20) NULL,
+  subject VARCHAR(40) NULL,
+  topic VARCHAR(200) NOT NULL,
+  minutes SMALLINT NOT NULL DEFAULT 40,
+  body JSON NOT NULL,
+  source VARCHAR(140) NULL,
+  ai_assisted BOOLEAN NOT NULL DEFAULT FALSE,
+  shared BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_lp_educator (educator_id, updated_at),
+  KEY ix_lp_shared (shared, class_level, subject),
+  CONSTRAINT fk_lp_educator FOREIGN KEY (educator_id) REFERENCES acc_users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 123_create_en_cpd_courses
 CREATE TABLE IF NOT EXISTS en_cpd_courses (
   id UUID PRIMARY KEY,
