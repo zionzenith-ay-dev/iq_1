@@ -654,6 +654,53 @@ if (db_available()) {
         return str_contains(get("/learn/examprep/report?session=$sid")['body'], 'couldn’t find that mock') || str_contains(get("/learn/examprep/report?session=$sid")['body'], 'This needs the'); })());
 }
 
+// 15d. MindGames single-player: chess against the computer, puzzles, Q-Maths Quest (step 2.2)
+if (db_available()) {
+    echo "MindGames: chess, puzzles, Q-Maths\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('MindGames hub offers chess, puzzles and Q-Maths', str_contains($h = get('/play')['body'], 'Chess puzzles') && str_contains($h, 'Q-Maths Quest') && str_contains($h, 'Coming with'));
+    $r = submit('/play/chess', '/handlers/chess-new', ['level' => 1, 'color' => 'w']);
+    $gid = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+    check('a game against the computer starts', $gid !== '' && str_contains($b = get("/play/chess/game?id=$gid")['body'], 'select white pawn on e2'));
+    check('choosing a piece shows its legal squares', str_contains($b = get("/play/chess/game?id=$gid&from=e2")['body'], 'value="e4"') && str_contains($b, 'value="e3"') && !str_contains($b, 'value="e5"'));
+    submit("/play/chess/game?id=$gid&from=e2", '/handlers/chess-move', ['id' => $gid, 'from' => 'e2', 'to' => 'e4']);
+    $st = db_one('SELECT moves, fen FROM mg_game_states WHERE game_id = ?', [$gid]);
+    check('the move is played and the computer replies', str_starts_with($st['moves'], 'e2e4 ') && count(explode(' ', $st['moves'])) === 2 && str_contains($st['fen'], ' w '));
+    submit("/play/chess/game?id=$gid", '/handlers/chess-move', ['id' => $gid, 'move' => 'e4e6']);
+    check('an illegal move is refused', str_contains(get("/play/chess/game?id=$gid")['body'], 'That move isn’t allowed') && count(explode(' ', db_one('SELECT moves FROM mg_game_states WHERE game_id = ?', [$gid])['moves'])) === 2);
+    db_exec("UPDATE mg_game_states SET fen = '6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 30' WHERE game_id = ?", [$gid]);   // a won position for the test
+    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']])['id'];
+    $before = (float) (db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$demoId, MG_CHESS_POOL])['rating'] ?? 1000);
+    submit("/play/chess/game?id=$gid", '/handlers/chess-move', ['id' => $gid, 'move' => 'd1d8']);
+    check('checkmate wins the game and raises the rating', str_contains(get("/play/chess/game?id=$gid")['body'], 'Checkmate — you won!')
+        && db_one('SELECT result FROM mg_games WHERE id = ?', [$gid])['result'] === 'won'
+        && (float) db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$demoId, MG_CHESS_POOL])['rating'] > $before);
+    $r = submit('/play/chess', '/handlers/chess-new', ['level' => 2, 'color' => 'b']);
+    $gid2 = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+    check('playing black, the computer moves first', count(explode(' ', db_one('SELECT moves FROM mg_game_states WHERE game_id = ?', [$gid2])['moves'])) === 1);
+    submit("/play/chess/game?id=$gid2", '/handlers/chess-resign', ['id' => $gid2]);
+    check('a game can be resigned', db_one('SELECT result FROM mg_games WHERE id = ?', [$gid2])['result'] === 'resigned');
+    submit('/play/chess/puzzles?code=mate-back-rank', '/handlers/chess-puzzle-try', ['code' => 'mate-back-rank', 'move' => 'g1f1']);
+    check('a move that is not mate does not solve the puzzle', str_contains(get('/play/chess/puzzles?code=mate-back-rank')['body'], 'Not checkmate'));
+    submit('/play/chess/puzzles?code=mate-back-rank&from=d1', '/handlers/chess-puzzle-try', ['code' => 'mate-back-rank', 'from' => 'd1', 'to' => 'd8']);
+    check('the mating move solves the puzzle', str_contains(get('/play/chess/puzzles?code=mate-back-rank')['body'], 'Puzzle solved')
+        && db_one('SELECT solved_at FROM mg_puzzle_attempts WHERE learner_id = ? AND puzzle_code = ?', [$demoId, 'mate-back-rank'])['solved_at'] !== null);
+    db_exec("DELETE FROM mg_quest_progress WHERE learner_id = ? AND level_code LIKE 'qmaths:add:%'", [$demoId]);   // a clean start for this test
+    check('level 2 is locked until level 1 has a star', str_contains(get('/play/qmaths?world=add&level=2')['body'], 'Locked'));
+    preg_match_all('/(\d+)\.  (\d+) \+ (\d+) =/u', get('/play/qmaths?world=add&level=1')['body'], $qs, PREG_SET_ORDER);
+    $ans = [];
+    foreach ($qs as [, $n, $a, $b]) {
+        $ans[(int) $n - 1] = (string) ((int) $a + (int) $b);
+    }
+    $ans[9] = '-1';   // one wrong: 9 of 10 = two stars
+    submit('/play/qmaths?world=add&level=1', '/handlers/qmaths-submit', ['world' => 'add', 'level' => 1, 'a' => $ans]);
+    check('a Q-Maths round is marked with stars', count($qs) === 10 && str_contains($q = get('/play/qmaths?world=add&level=1')['body'], '9 of 10 right — 2 stars') && str_contains($q, 'Next level unlocked'));
+    check('the next level opens', !str_contains(get('/play/qmaths?world=add&level=2')['body'], 'Locked —'));
+    submit('/play', '/handlers/qmaths-submit', ['world' => 'add', 'level' => 1, 'a' => $ans]);   // same answers again, without opening a new round
+    check('answers are only marked once per round', str_contains(get('/play/qmaths')['body'], 'That round has ended'));
+}
+
 // 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
 if (db_available()) {
     echo "Phone codes and class sign-in\n";

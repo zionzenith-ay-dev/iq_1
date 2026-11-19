@@ -305,6 +305,7 @@ HANDLERS = {
     ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
     ("2.1", 2): ["mock-schedule", "examprep-cbt-start", "examprep-cbt-save"],
+    ("2.2", 2): ["chess-new", "chess-move", "chess-resign", "chess-puzzle-try", "qmaths-submit"],
     ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol", "cpd-quiz-submit",
                  "practicum-submit"],
     ("2.5", 2): ["seats-assign", "school-quote-request"],
@@ -453,7 +454,7 @@ for t in ["header", "footer", "cookie-notice", "dashboard-layout", "dashboard-si
 for t, desc in [("child-secret", "PIN and picture-password inputs"), ("report", "Study / MindGames / Olympiad report"),
                 ("report-controls", "Report picker"), ("appraisal-ratings", "Appraisal ratings grid"), ("appraisal-extras", "Appraisal evidence, goals, observations"),
                 ("appraisal-compare", "Self vs appraiser averages"), ("certificates-list", "My certificates and CPD hours"),
-                ("plan-gate", "Upgrade panel on learner pages that need a higher plan"), ("earnings", "Tutor payouts table"),
+                ("plan-gate", "Upgrade panel on learner pages that need a higher plan"), ("chess-board", "Chess board without JavaScript (links, buttons, spoken labels)"), ("earnings", "Tutor payouts table"),
                 ("dashboard-placeholder", "Placeholder body for dashboard pages not built yet"),
                 ("social-buttons", "Google / Facebook / LinkedIn sign-in buttons"),
                 ("register-fields", "Registration fields shared by /register and /auth/social-complete")]:
@@ -500,7 +501,7 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
                 ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
-for ns in ["child", "report", "appraisal", "cpd", "billing", "market", "classroom", "tutoring", "examprep"]:
+for ns in ["child", "report", "appraisal", "cpd", "billing", "market", "classroom", "tutoring", "examprep", "mindgames"]:
     add(f"lang/en/{ns}.php", "lang", 0, "0.3", f"Translations (en) — {ns}", locale="en")
 add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 
@@ -569,7 +570,10 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("181_alter_ol_results_award", "Widen ol_results.award"),
                 ("182_alter_bil_checkout", "Checkout details on invoices, lines and entitlements"),
                 ("183_create_en_tutor_subjects", "StudyMate subjects by top-appraised tutors"),
-                ("184_create_en_royalty_lines", "Monthly tutor-subject royalties")]:
+                ("184_create_en_royalty_lines", "Monthly tutor-subject royalties"),
+                ("185_create_sm_topic_progress", "StudyMate progress per topic (lesson read, best score, mastered)"),
+                ("186_create_en_tutor_sessions", "Scheduled live tutoring sessions"),
+                ("187_create_mg_game_states", "Live position of games against the computer")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -586,7 +590,7 @@ for f, phase, step, desc in [
     ("price_book", 0, "0.9", "Products and NGN prices"), ("feature_switches", 0, "0.4", "Default feature switches"),
     ("studymate_levels", 1, "1.1", "StudyMate levels and subjects"), ("tk_courses", 1, "1.3", "TechKids courses"),
     ("badges", 1, "1.4", "Badge definitions"), ("notification_templates", 1, "1.4", "Notification templates"),
-    ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"),
+    ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"), ("chess_puzzles", 2, "2.2", "Chess puzzles (mate in one)"),
     ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials"),
     ("resource_categories", 0, "0.6", "Resource Hub categories"),
     ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)")]:

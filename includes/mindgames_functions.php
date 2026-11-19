@@ -26,3 +26,237 @@ function mindgames_ratings(string $learnerId): array
 {
     return db_all('SELECT pool, rating, peak_rating, games FROM mg_ratings WHERE learner_id = ? ORDER BY games DESC', [$learnerId]);
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Single-player play (step 2.2): chess against the computer, chess puzzles and Q-Maths Quest. Server-authoritative:
+ * every chess move is checked by includes/games/chess_functions.php; Q-Maths answers stay on the server until marked.
+ * Live games against people, leagues and tournaments need the realtime server (the rest of 2.2).
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const MG_CHESS_POOL = 'chess:vs_ai';
+
+/** May this learner play (consent and relationship)? Games are free; consent is still needed for a minor. */
+function mg_may_play(?array $profile): bool
+{
+    return $profile !== null && authz_has_consent($profile);
+}
+
+/** Start a game against the computer. Returns the game ID (the computer moves first when the learner plays black). */
+function mg_chess_new(array $profile, int $level, string $color): ?string
+{
+    if (!mg_may_play($profile) || !isset(CHESS_LEVELS[$level]) || !in_array($color, ['w', 'b'], true)) {
+        return null;
+    }
+    $id = uuid7();
+    db_tx(function () use ($profile, $level, $color, $id): void {
+        db_exec("INSERT INTO mg_games (id, title, mode, started_at) VALUES (?, 'chess', 'vs_ai', UTC_TIMESTAMP(3))", [$id]);
+        db_exec('INSERT INTO mg_game_participants (game_id, seat, learner_id, ai_level) VALUES (?, ?, ?, NULL)', [$id, $color === 'w' ? 0 : 1, $profile['id']]);
+        db_exec('INSERT INTO mg_game_participants (game_id, seat, learner_id, ai_level) VALUES (?, ?, NULL, ?)', [$id, $color === 'w' ? 1 : 0, $level]);
+        $s = chess_parse(CHESS_START);
+        $moves = [];
+        $last = null;
+        if ($color === 'b') {
+            $m = chess_ai_move($s, $level);
+            $s = chess_make($s, $m);
+            $moves[] = $last = chess_move_str($m);
+        }
+        db_exec('INSERT INTO mg_game_states (game_id, fen, moves, learner_color, last_move) VALUES (?, ?, ?, ?, ?)', [$id, chess_fen($s), implode(' ', $moves), $color, $last]);
+    });
+    return $id;
+}
+
+/** A game the learner played, with its position, or null (not theirs → callers show "not found"). */
+function mg_chess_game(array $profile, string $id): ?array
+{
+    $g = db_one('SELECT g.*, s.fen, s.moves, s.learner_color, s.last_move, a.ai_level
+                 FROM mg_games g JOIN mg_game_states s ON s.game_id = g.id
+                 JOIN mg_game_participants me ON me.game_id = g.id AND me.learner_id = ?
+                 JOIN mg_game_participants a ON a.game_id = g.id AND a.ai_level IS NOT NULL
+                 WHERE g.id = ?', [$profile['id'], $id]);
+    if ($g === null) {
+        return null;
+    }
+    $g['state'] = chess_parse($g['fen']);
+    $g['move_list'] = $g['moves'] === '' ? [] : explode(' ', $g['moves']);
+    return $g;
+}
+
+/** The learner's recent chess games, newest first. */
+function mg_chess_games(array $profile, int $limit = 20): array
+{
+    return db_all('SELECT g.id, g.result, g.started_at, g.finished_at, me.score, a.ai_level, s.learner_color
+                   FROM mg_game_participants me JOIN mg_games g ON g.id = me.game_id JOIN mg_game_states s ON s.game_id = g.id
+                   JOIN mg_game_participants a ON a.game_id = g.id AND a.ai_level IS NOT NULL
+                   WHERE me.learner_id = ? AND g.title = \'chess\' ORDER BY g.started_at DESC LIMIT ' . max(1, $limit), [$profile['id']]);
+}
+
+/** Finish a game: result, scores, the learner's rating against the computer, a learning event. $score: 1 win, 0.5 draw, 0 loss. */
+function mg_chess_finish(array $profile, array $g, string $result, float $score): void
+{
+    $n = db_exec('UPDATE mg_games SET result = ?, finished_at = UTC_TIMESTAMP(3) WHERE id = ? AND finished_at IS NULL', [$result, $g['id']]);
+    if ($n !== 1) {
+        return;
+    }
+    $r = db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$profile['id'], MG_CHESS_POOL]);
+    $rating = (float) ($r['rating'] ?? 1000);
+    $delta = mg_elo_delta($rating, (float) CHESS_LEVELS[(int) $g['ai_level']]['rating'], $score);
+    db_exec('UPDATE mg_game_participants SET score = ?, rating_delta = ? WHERE game_id = ? AND learner_id = ?', [$score, $delta, $g['id'], $profile['id']]);
+    db_exec('UPDATE mg_game_participants SET score = ? WHERE game_id = ? AND ai_level IS NOT NULL', [1 - $score, $g['id']]);
+    db_exec('INSERT INTO mg_ratings (learner_id, pool, rating, games, peak_rating) VALUES (?, ?, ?, 1, ?)
+             ON DUPLICATE KEY UPDATE rating = rating + ?, games = games + 1, peak_rating = GREATEST(peak_rating, rating)',
+        [$profile['id'], MG_CHESS_POOL, 1000 + $delta, 1000 + $delta, $delta]);
+    learning_event($profile, 'mindgames', 'finished', 'game', 'chess:' . $g['id'], $score > 0, $score, 0, ['title' => 'chess', 'result' => $result, 'ai_level' => (int) $g['ai_level']]);
+}
+
+/** Elo change against a fixed opponent rating (K = 32). */
+function mg_elo_delta(float $rating, float $opponent, float $score): float
+{
+    $expected = 1 / (1 + 10 ** (($opponent - $rating) / 400));
+    return round(32 * ($score - $expected), 1);
+}
+
+/**
+ * Play the learner's move, then the computer's reply. Returns ['ok', 'error'?, 'status'?].
+ * Statuses: 'playing', 'won', 'lost', 'draw'.
+ */
+function mg_chess_move(array $profile, string $id, string $move): array
+{
+    $g = mg_chess_game($profile, $id);
+    if ($g === null || $g['finished_at'] !== null) {
+        return ['ok' => false, 'error' => t('mindgames.game_over')];
+    }
+    $s = $g['state'];
+    if ($s['turn'] !== $g['learner_color']) {
+        return ['ok' => false, 'error' => t('mindgames.not_your_turn')];
+    }
+    $m = chess_find_move($s, $move);
+    if ($m === null) {
+        return ['ok' => false, 'error' => t('mindgames.illegal')];
+    }
+    $moves = $g['move_list'];
+    $s = chess_make($s, $m);
+    $moves[] = $last = chess_move_str($m);
+    $status = chess_status($s);
+    $outcome = 'playing';
+    if ($status === 'checkmate') {
+        $outcome = 'won';
+    } elseif ($status !== 'playing') {
+        $outcome = 'draw';
+    } else {
+        $reply = chess_ai_move($s, (int) $g['ai_level']);
+        $s = chess_make($s, $reply);
+        $moves[] = $last = chess_move_str($reply);
+        $status = chess_status($s);
+        $outcome = $status === 'checkmate' ? 'lost' : ($status === 'playing' ? 'playing' : 'draw');
+    }
+    db_exec('UPDATE mg_game_states SET fen = ?, moves = ?, last_move = ? WHERE game_id = ?', [chess_fen($s), implode(' ', $moves), $last, $id]);
+    if ($outcome !== 'playing') {
+        mg_chess_finish($profile, $g, $outcome === 'draw' ? 'draw:' . $status : $outcome, ['won' => 1.0, 'draw' => 0.5, 'lost' => 0.0][$outcome]);
+    }
+    return ['ok' => true, 'status' => $outcome];
+}
+
+function mg_chess_resign(array $profile, string $id): bool
+{
+    $g = mg_chess_game($profile, $id);
+    if ($g === null || $g['finished_at'] !== null) {
+        return false;
+    }
+    mg_chess_finish($profile, $g, 'resigned', 0.0);
+    return true;
+}
+
+/** Puzzles with the learner's state (solved, attempts). */
+function mg_puzzles(array $profile): array
+{
+    return db_all('SELECT p.*, a.attempts, a.solved_at FROM mg_puzzles p LEFT JOIN mg_puzzle_attempts a ON a.puzzle_code = p.code AND a.learner_id = ?
+                   WHERE p.active = 1 ORDER BY p.sort_order', [$profile['id']]);
+}
+
+/** Try a move on a puzzle: any legal move that gives checkmate solves it. @return array{ok:bool, solved?:bool, error?:string} */
+function mg_puzzle_try(array $profile, string $code, string $move): array
+{
+    if (!mg_may_play($profile)) {
+        return ['ok' => false, 'error' => t('learner.no_consent')];
+    }
+    $p = db_one('SELECT * FROM mg_puzzles WHERE code = ? AND active = 1', [$code]);
+    if ($p === null) {
+        return ['ok' => false, 'error' => t('mindgames.not_found')];
+    }
+    $s = chess_parse($p['fen']);
+    $m = chess_find_move($s, $move);
+    if ($m === null) {
+        return ['ok' => false, 'error' => t('mindgames.illegal')];
+    }
+    $solved = chess_status(chess_make($s, $m)) === 'checkmate';
+    $before = db_one('SELECT solved_at FROM mg_puzzle_attempts WHERE learner_id = ? AND puzzle_code = ?', [$profile['id'], $code]);
+    db_exec('INSERT INTO mg_puzzle_attempts (learner_id, puzzle_code, org_id, attempts, solved_at) VALUES (?, ?, ?, 1, ' . ($solved ? 'UTC_TIMESTAMP(3)' : 'NULL') . ')
+             ON DUPLICATE KEY UPDATE attempts = attempts + 1, solved_at = COALESCE(solved_at, VALUES(solved_at))', [$profile['id'], $code, $profile['org_id']]);
+    if ($solved && ($before === null || $before['solved_at'] === null)) {
+        learning_event($profile, 'mindgames', 'solved', 'puzzle', $code, true, (float) $p['rating'], 60000, ['title' => 'chess', 'theme' => $p['theme']]);
+    }
+    return ['ok' => true, 'solved' => $solved];
+}
+
+/** Quest progress for Q-Maths: level_code => row. */
+function qm_progress(array $profile): array
+{
+    return array_column(db_all("SELECT * FROM mg_quest_progress WHERE learner_id = ? AND level_code LIKE 'qmaths:%'", [$profile['id']]), null, 'level_code');
+}
+
+/** Is a level open? Level 1 of every world always is; others need a star on the level before. */
+function qm_is_open(array $progress, string $world, int $level): bool
+{
+    return $level === 1 || (int) ($progress[qm_level_code($world, $level - 1)]['stars'] ?? 0) > 0;
+}
+
+/** Start a round, or return the unfinished one (so a refresh doesn't change the questions). Answers stay in the session. */
+function qm_start(array $profile, string $world, int $level): ?array
+{
+    if (!mg_may_play($profile) || !qm_valid($world, $level) || !qm_is_open(qm_progress($profile), $world, $level)) {
+        return null;
+    }
+    $code = qm_level_code($world, $level);
+    $open = $_SESSION['qm'][$code] ?? null;
+    if ($open !== null && time() - (int) $open['at'] < 1800) {
+        return $open['qs'];
+    }
+    $qs = qm_generate($world, $level, $profile['band'] ?? null);
+    $_SESSION['qm'][$code] = ['qs' => $qs, 'at' => time()];
+    return $qs;
+}
+
+/** Mark a round. @return array{ok:bool, error?:string, right?:int, stars?:int, results?:array, unlocked?:bool} */
+function qm_submit(array $profile, string $world, int $level, array $answers): array
+{
+    $code = qm_level_code($world, $level);
+    $round = $_SESSION['qm'][$code] ?? null;
+    unset($_SESSION['qm'][$code]);
+    if ($round === null || !mg_may_play($profile)) {
+        return ['ok' => false, 'error' => t('mindgames.round_expired')];
+    }
+    $right = 0;
+    $results = [];
+    foreach ($round['qs'] as $i => $q) {
+        $raw = trim((string) ($answers[$i] ?? ''));
+        $ok = $raw !== '' && preg_match('/^-?\d+$/', $raw) === 1 && (int) $raw === $q['a'];
+        $right += $ok ? 1 : 0;
+        $results[] = $q + ['given' => $raw, 'correct' => $ok];
+    }
+    $stars = qm_stars($right);
+    $before = qm_progress($profile)[$code]['stars'] ?? 0;
+    db_exec('INSERT INTO mg_quest_progress (learner_id, level_code, org_id, stars, best_score, attempts, completed_at) VALUES (?, ?, ?, ?, ?, 1, ' . ($stars > 0 ? 'UTC_TIMESTAMP(3)' : 'NULL') . ')
+             ON DUPLICATE KEY UPDATE stars = GREATEST(stars, VALUES(stars)), best_score = GREATEST(best_score, VALUES(best_score)), attempts = attempts + 1,
+                                     completed_at = COALESCE(completed_at, VALUES(completed_at))',
+        [$profile['id'], $code, $profile['org_id'], $stars, $right]);
+    learning_event($profile, 'mindgames', 'completed', 'quest', $code, $stars > 0, (float) $right, (int) (time() - $round['at']) * 1000, ['title' => 'qmaths', 'stars' => $stars]);
+    return ['ok' => true, 'right' => $right, 'total' => count($round['qs']), 'stars' => $stars, 'results' => $results,
+            'unlocked' => $stars > 0 && (int) $before === 0 && $level < QM_LEVELS];
+}
+
+/** The learner's rating against the computer, or null before their first finished game. */
+function mg_chess_rating(array $profile): ?int
+{
+    $r = db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$profile['id'], MG_CHESS_POOL]);
+    return $r === null ? null : (int) round((float) $r['rating']);
+}

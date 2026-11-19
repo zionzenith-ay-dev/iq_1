@@ -28,7 +28,10 @@ const groups = [
       '/learn/examprep', '/learn/examprep/mocks?exam=bece',
       // Steps that need a sitting: click Start (starts or resumes a mock), then open a report from the history list.
       { from: '/learn/examprep/mocks?exam=bece', click: 'form[action="/handlers/examprep-cbt-start"] button', expect: '/learn/examprep/cbt' },
-      { from: '/learn/examprep/mocks?exam=bece', follow: 'a[href*="/learn/examprep/report"]', expect: '/learn/examprep/report' }] },
+      { from: '/learn/examprep/mocks?exam=bece', follow: 'a[href*="/learn/examprep/report"]', expect: '/learn/examprep/report' },
+      '/play', '/play/chess', '/play/chess/puzzles', '/play/chess/puzzles?code=mate-back-rank', '/play/qmaths', '/play/qmaths?world=add&level=1',
+      { from: '/play/chess', click: 'form[action="/handlers/chess-new"] button', expect: '/play/chess/game' },
+      { from: '/play/chess/puzzles?code=mate-scholars', follow: 'a.is-movable', expect: '/play/chess/puzzles' }] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security'] },
   { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews'] },

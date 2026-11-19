@@ -1087,6 +1087,32 @@ CREATE TABLE IF NOT EXISTS mg_game_participants (
   CONSTRAINT fk_gp_game FOREIGN KEY (game_id) REFERENCES mg_games(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 109_create_mg_puzzles
+CREATE TABLE IF NOT EXISTS mg_puzzles (
+  code VARCHAR(40) NOT NULL PRIMARY KEY,
+  title VARCHAR(8) NOT NULL DEFAULT 'chess' CHECK (title IN ('chess')),
+  fen VARCHAR(100) NOT NULL,
+  goal VARCHAR(12) NOT NULL DEFAULT 'mate_in_1' CHECK (goal IN ('mate_in_1')),
+  theme VARCHAR(40) NOT NULL,
+  hint VARCHAR(200) NOT NULL,
+  rating SMALLINT NOT NULL DEFAULT 800,
+  sort_order INT NOT NULL DEFAULT 0,
+  active BOOLEAN NOT NULL DEFAULT TRUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 110_create_mg_puzzle_attempts
+CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
+  learner_id UUID NOT NULL,
+  puzzle_code VARCHAR(40) NOT NULL,
+  org_id UUID NOT NULL,
+  attempts SMALLINT NOT NULL DEFAULT 0,
+  solved_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, puzzle_code),
+  CONSTRAINT fk_pa_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,
+  CONSTRAINT fk_pa_puzzle FOREIGN KEY (puzzle_code) REFERENCES mg_puzzles(code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 123_create_en_cpd_courses
 CREATE TABLE IF NOT EXISTS en_cpd_courses (
   id UUID PRIMARY KEY,
@@ -1236,6 +1262,20 @@ CREATE TABLE IF NOT EXISTS ol_results (
   UNIQUE KEY uq_result_cert (certificate_code),
   KEY ix_result_learner (learner_id),
   CONSTRAINT fk_result_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 146_create_mg_quest_progress
+CREATE TABLE IF NOT EXISTS mg_quest_progress (
+  learner_id UUID NOT NULL,
+  level_code VARCHAR(60) NOT NULL,
+  org_id UUID NOT NULL,
+  stars TINYINT NOT NULL DEFAULT 0 CHECK (stars BETWEEN 0 AND 3),
+  best_score SMALLINT NOT NULL DEFAULT 0,
+  attempts SMALLINT NOT NULL DEFAULT 0,
+  completed_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, level_code),
+  CONSTRAINT fk_qp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 148_create_en_appraisal_frameworks
@@ -1735,5 +1775,16 @@ CREATE TABLE IF NOT EXISTS en_tutor_sessions (
   KEY ix_ts_learner (learner_id, starts_at),
   KEY ix_ts_booking (booking_id),
   CONSTRAINT fk_ts_booking FOREIGN KEY (booking_id) REFERENCES en_bookings(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 187_create_mg_game_states
+CREATE TABLE IF NOT EXISTS mg_game_states (
+  game_id UUID NOT NULL PRIMARY KEY,
+  fen VARCHAR(100) NOT NULL,
+  moves TEXT NOT NULL,
+  learner_color CHAR(1) NOT NULL CHECK (learner_color IN ('w','b')),
+  last_move VARCHAR(6) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  CONSTRAINT fk_gs_game FOREIGN KEY (game_id) REFERENCES mg_games(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 

@@ -146,3 +146,22 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .cbt__num.is-flagged { outline: 3px solid var(--c-warning); outline-offset: 1px; }
 .cbt__num[aria-current="step"] { box-shadow: 0 0 0 3px var(--c-info); }
 .cbt__num:focus-visible { outline: 3px solid var(--c-info); outline-offset: 2px; }
+
+/* Chess board (templates/partials/chess-board.php): fixed board colours so pieces keep their contrast in dark mode */
+.chess-wrap { max-width: 28rem; }
+.chess { display: grid; grid-template-columns: repeat(8, 1fr); aspect-ratio: 1; border: 2px solid #5b3a1e; border-radius: .25rem; overflow: hidden; }
+.chess__sq { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; font-size: clamp(1.4rem, 7vw, 2.4rem); line-height: 1; color: #111827;
+  text-decoration: none; border: 0; padding: 0; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "DejaVu Sans", serif; }
+.chess__sq.is-light { background: #f0d9b5; }
+.chess__sq.is-dark { background: #c39b72; }
+.chess__sq.is-last { box-shadow: inset 0 0 0 9999px rgba(250, 204, 21, .35); }
+.chess__sq.is-selected { box-shadow: inset 0 0 0 4px #1e3a8a; }
+.chess__sq.is-movable, .chess__sq.is-target { cursor: pointer; }
+.chess__sq.is-target { box-shadow: inset 0 0 0 3px #166534; }
+.chess__sq:focus-visible { outline: 3px solid #1e3a8a; outline-offset: -3px; }
+.chess__dot { width: 28%; height: 28%; border-radius: 50%; background: #166534; opacity: .7; }
+.chess__files { display: grid; grid-template-columns: repeat(8, 1fr); margin: .25rem 0 0; text-align: center; font-size: .875rem; color: var(--c-muted); }
+.qm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .5rem; }
+.qm-q { display: flex; align-items: center; gap: .75rem; }
+.qm-q .field__input { max-width: 8rem; }
+.stars { letter-spacing: .1em; color: var(--c-text); }

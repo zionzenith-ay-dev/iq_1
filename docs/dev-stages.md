@@ -94,7 +94,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-48 files:
+49 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -125,6 +125,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/legal.php` — Translations (en) — legal
 - `lang/en/market.php` — Translations (en) — market
 - `lang/en/marketing.php` — Translations (en) — marketing
+- `lang/en/mindgames.php` — Translations (en) — mindgames
 - `lang/en/parent.php` — Translations (en) — parent
 - `lang/en/report.php` — Translations (en) — report
 - `lang/en/school.php` — Translations (en) — school
@@ -355,7 +356,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-133 files:
+137 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -371,6 +372,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/182_alter_bil_checkout.sql` — Checkout details on invoices, lines and entitlements
 - `database/migrations/183_create_en_tutor_subjects.sql` — StudyMate subjects by top-appraised tutors
 - `database/migrations/184_create_en_royalty_lines.sql` — Monthly tutor-subject royalties
+- `database/migrations/185_create_sm_topic_progress.sql` — StudyMate progress per topic (lesson read, best score, mastered)
+- `database/migrations/186_create_en_tutor_sessions.sql` — Scheduled live tutoring sessions
+- `database/migrations/187_create_mg_game_states.sql` — Live position of games against the computer
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -454,6 +458,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `templates/partials/appraisal-extras.php` — Partial: Appraisal evidence, goals, observations
 - `templates/partials/appraisal-ratings.php` — Partial: Appraisal ratings grid
 - `templates/partials/certificates-list.php` — Partial: My certificates and CPD hours
+- `templates/partials/chess-board.php` — Partial: Chess board without JavaScript (links, buttons, spoken labels)
 - `templates/partials/child-secret.php` — Partial: PIN and picture-password inputs
 - `templates/partials/earnings.php` — Partial: Tutor payouts table
 - `templates/partials/plan-gate.php` — Partial: Upgrade panel on learner pages that need a higher plan
@@ -1009,7 +1014,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 500 concurrent games; server rejects illegal moves
 
-43 files:
+49 files:
 
 - `content/mindgames/chess/README.md` — MindGames content: Chess
 - `content/mindgames/qmaths/README.md` — MindGames content: Q-Maths Quest
@@ -1020,6 +1025,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/110_create_mg_puzzle_attempts.sql` — Create table mg_puzzle_attempts
 - `database/migrations/111_create_mg_tournaments.sql` — Create table mg_tournaments
 - `database/migrations/112_create_mg_tournament_pairings.sql` — Create table mg_tournament_pairings
+- `database/seeds/reference/chess_puzzles.sql` — Chess puzzles (mate in one)
 - `database/seeds/reference/mindgames_titles.sql` — MindGames titles
 - `includes/games/chess_functions.php` — Chess rules (server-authoritative)
 - `includes/games/qmaths_functions.php` — Q-Maths Quest rules
@@ -1038,6 +1044,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/game-manager/leagues.php` — Weekly leagues
 - `public/game-manager/puzzles.php` — Chess puzzles and daily puzzles
 - `public/game-manager/tournaments.php` — Tournaments
+- `public/handlers/chess-move.php` — POST handler: chess move
+- `public/handlers/chess-new.php` — POST handler: chess new
+- `public/handlers/chess-puzzle-try.php` — POST handler: chess puzzle try
+- `public/handlers/chess-resign.php` — POST handler: chess resign
+- `public/handlers/qmaths-submit.php` — POST handler: qmaths submit
 - `public/play/chess/game.php` — Live chess game over WebSocket
 - `public/play/chess/index.php` — Chess lobby: vs AI, casual, rated
 - `public/play/chess/puzzles.php` — Daily and themed puzzles
