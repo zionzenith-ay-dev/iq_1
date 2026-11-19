@@ -43,7 +43,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** docker compose serves a page on localhost:8080; CI green
 
-43 files:
+44 files:
 
 - `.editorconfig` — Editor settings
 - `.env.example` — Environment variables (no secrets)
@@ -85,6 +85,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/backup.sh` — Nightly mariabackup + off-site copy
 - `scripts/dev-router.php` — Router for the PHP built-in server (no-Docker local option)
 - `scripts/dev/setup-env.php` — composer setup: create .env with a random APP_KEY
+- `scripts/functionality-summary.php` — Generate the functionality summary (content, pages, spec coverage)
 - `services/supervisor/iqskool.conf` — Supervisor programs: workers, realtime
 - `tests/Unit/DocsFunctionsTest.php` — Unit tests for includes/docs_functions.php
 - `tests/bootstrap.php` — PHPUnit bootstrap
@@ -632,7 +633,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Author publishes a lesson and 20 items through review
 
-58 files:
+59 files:
 
 - `content/curriculum/skill-graph/README.md` — Unified skill graph and framework mappings
 - `content/studymate/a-level/README.md` — StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
@@ -689,6 +690,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/content-publish.php` — POST handler: content publish
 - `public/handlers/content-save-draft.php` — POST handler: content save draft
 - `public/handlers/content-submit-review.php` — POST handler: content submit review
+- `scripts/content-tracker.php` — Generate the content tracker (every module's titles and completeness)
 - `scripts/docs-workflow.php` — Generate workflow diagrams and sitemap
 - `tests/Unit/ContentFunctionsTest.php` — Unit tests for includes/content_functions.php
 - `tests/Unit/CurriculumFunctionsTest.php` — Unit tests for includes/curriculum_functions.php

@@ -94,6 +94,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 | Client requirements, acceptance criteria, open decisions (D-xx) | [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) | No |
 | Build order, step status | [a0_dev.md](./a0_dev.md) (§2b) | No |
 | What is live / described / not built | [functionality-summary.md](./functionality-summary.md) | **Yes** (`composer summary`) |
+| Content titles and completeness per module | [content-tracker.md](./content-tracker.md) | **Yes** (`composer content`) |
 | Architecture | [ARCHITECTURE.md](./ARCHITECTURE.md) · one-page view: [system-design.md](./system-design.md) | No |
 | Decisions | [decisions/ADR-001–020](./decisions/) (index: ARCHITECTURE §19) | No |
 | Database design and conventions | [DATABASE.md](./DATABASE.md) | No |
@@ -130,7 +131,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 ### 3.2 Rules
 
 1. Every doc starts with the header in Part 13.1 (owner, last reviewed, status, purpose, related).
-2. **Generated docs are never edited by hand**; CI fails when the data dictionary or the functionality summary is out of date, and `scaffold.py --check` fails when a planned file is missing.
+2. **Generated docs are never edited by hand**; CI fails when the data dictionary, the functionality summary or the content tracker is out of date, and `scaffold.py --check` fails when a planned file is missing.
 3. Facts that live in data (prices, course lists, counts) are linked, not copied. Where a summary must quote them, `tests/Unit/DocsConsistencyTest.php` checks them against the source.
 4. Every prompt is logged in PROMPT_LOG.md (interpretation, assumptions, verification, outputs) and its reply summarised in prompt-feedback.md.
 5. A decision that changes Part 1 gets an ADR before the code changes.
@@ -289,8 +290,8 @@ Browser → Cloudflare → Nginx/Apache → public/<page>.php
 |---|---|---|---|
 | Accounts, consent, children, classes | `auth_`, `profile_`, `classroom_`, `oauth_`, `authz_` | `/register`, `/login`, `/child-login`, `/class-login`, `/parent/*`, `/teach/classes` | auth-guide.md |
 | Billing and catalogue | `billing_`, `catalog_`, `payments/paystack_` | `/pricing`, `/checkout`, `/account/billing`, `/parent/billing` | billing.md |
-| StudyMate | `studymate_`, `curriculum_` | `/learn/studymate/*` | functionality-summary §1 |
-| TechKids | `techkids_` | `/learn/techkids/*`, `/techkids/*` | functionality-summary §1 |
+| StudyMate | `studymate_`, `curriculum_` | `/learn/studymate/*` | content-tracker §2 |
+| TechKids | `techkids_` | `/learn/techkids/*`, `/techkids/*` | content-tracker §3 |
 | Reports | `progress_` | `/learn/reports`, `/parent/reports`, `/report` | a0_dev step 1.5 |
 | EdNet courses, appraisal, credentials | `ednet_cpd_`, `ednet_appraisal_`, `ednet_credentials_` | `/courses/*`, `/teach/appraisal`, `/school/appraisal/*`, `/verify-certificate` | a0_dev steps 2.4, 3.4 |
 | Tutor marketplace and sessions | `marketplace_`, `tutoring_` | `/tutor/*`, `/parent/tutors` | billing.md §9c |
@@ -347,14 +348,14 @@ Before turning a service on in production: keys in the secret manager (never in 
 | Smoke | `composer smoke` | Every public URL, sign-in redirects, hidden files never served |
 | Journeys | `composer smoke:auth` | Sign-up, consent, child and class sign-in, phone codes, checkout, courses, tutoring, StudyMate, TechKids |
 | Accessibility | `npm run a11y` | axe-core WCAG 2.2 AA on key pages at desktop, phone and dark |
-| Generated docs | `php scripts/db-docs.php --check`, `php scripts/functionality-summary.php --check` | Docs match the database and the code |
+| Generated docs | `php scripts/db-docs.php --check`, `php scripts/functionality-summary.php --check`, `php scripts/content-tracker.php --check` | Docs match the database and the code |
 
 `composer check` runs lint, module rules, the scaffold check and unit tests. Journeys need a running site with demo data.
 
 ### 9.2 CI pipeline (`.github/workflows/ci.yml`)
 
 1. **Checks job:** lint → architecture check against the PR base → scaffold check → `composer audit`.
-2. **Tests job:** MariaDB 11.8 service → migrate twice → data-dictionary check → seed demo → functionality-summary check → PHPUnit → built-in server → smoke → journeys → accessibility.
+2. **Tests job:** MariaDB 11.8 service → migrate twice → data-dictionary check → seed demo → functionality-summary and content-tracker checks → PHPUnit → built-in server → smoke → journeys → accessibility.
 
 Planned stages (added when their tools are adopted): PHPStan, code style, secret scanning, OpenAPI diff, Playwright journeys, Lighthouse — listed in [release-management.md §0](./release-management.md).
 

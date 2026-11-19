@@ -667,7 +667,7 @@ for f, phase, step, desc in [
     ("check-architecture.php", 0, "0.3", "CI: SQL only in includes/, table prefixes, tenant helper"),
     ("docs-drift.php", 0, "0.3", "CI: generated docs up to date"),
     ("docs-pages.php", 0, "0.6", "Generate docs/page-features.md from page headers"),
-    ("db-docs.php", 0, "0.4", "Generate the data dictionary"),
+    ("db-docs.php", 0, "0.4", "Generate the data dictionary"), ("functionality-summary.php", 0, "0.2", "Generate the functionality summary (content, pages, spec coverage)"), ("content-tracker.php", 1, "1.1", "Generate the content tracker (every module's titles and completeness)"),
     ("docs-workflow.php", 1, "1.1", "Generate workflow diagrams and sitemap"),
     ("reconcile-payments.php", 0, "0.9", "Daily payment reconciliation"),
     ("renewals.php", 0, "0.9", "Renewal reminders before each term ends"),

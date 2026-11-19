@@ -316,6 +316,22 @@
 
 ---
 
+#### PL-019 — Content tracking doc
+
+**Prompt:** now write the content tracking doc — ensure all modules are included with the current content titles and the level of completeness, in a clean, clear format.
+
+**Interpretation and assumptions**
+- "Current" = generated from `content/` and the reference seeds by `scripts/content-tracker.php`, with a CI check, so it changes when content changes and can't drift. No database needed, so it is the same on every machine.
+- "All modules" = StudyMate (every subject and topic by level), TechKids (every course and module, with tier and ages), EdNet courses (every module), ExamPrep exams, MindGames games, Olympiad, Resource Hub, EdNet resources and the skill graph.
+- "Level of completeness" uses four marks with fixed rules: ✅ Complete (a topic has a lesson and 5+ practice questions; a module has lessons, a challenge and a quiz; an EdNet module has key points, an activity and a quiz), 🟡 Partial, 📝 Described (title, description, time and price only), 📄 Outline (approved structure only).
+- "Clean, clear" = one overview table with progress bars, one table per level or module, and every topic list folded in an expandable section so the page stays short.
+
+**Verification:** tracker generated and `--check` passes; PHPUnit; functionality-summary, data-dictionary and scaffold checks; link check across docs.
+
+**Outputs:** `docs/content-tracker.md`, `scripts/content-tracker.php`, `composer content`, CI step
+
+---
+
 #### PL-018 — Complete the canonical docs in a0_saas_dev.md §3.1 as build specs
 
 **Prompt:** now can you generate the assumed doc expected in 3.1 "One canonical document per topic" of the a0_saas_dev file, knowing you can and will create all components needed in the SaaS to meet the docs.

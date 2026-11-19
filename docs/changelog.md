@@ -6,6 +6,7 @@
 ## Unreleased
 
 ### Added
+- **Content tracker** (`docs/content-tracker.md`, generated): every subject, course, topic and module with its current title and how complete it is, for all modules; updated with `composer content` and checked in CI.
 - **Build maps in the spec docs:** each canonical spec doc ends with its requirements, marked built, partly built or planned with the build step and the files that deliver them; a test keeps every "built" claim true, and the functionality summary shows spec coverage per doc.
 - **Runbooks** for every alert and routine task (23 files in `docs/runbooks/`).
 - **Functionality summary** (`docs/functionality-summary.md`, generated): live, described, shell and unbuilt counts for content, catalogue, pages, handlers and API.
