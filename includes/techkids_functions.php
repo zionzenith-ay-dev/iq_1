@@ -200,3 +200,173 @@ function techkids_validate_content(): array
     }
     return $problems;
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Projects and portfolio (step 1.3): a learner plans their own project on a board (to do, doing, done) and moves cards
+ * with buttons, so the board works by keyboard and screen reader (accessibility.md AX-11). Finished projects and
+ * completed courses can go in the portfolio, seen by the learner and their adults (class visibility adds teachers).
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const TK_COLUMNS = ['todo', 'doing', 'done'];
+const TK_STARTER_TASKS = ['Decide what your project will do', 'Build a first small version', 'Test it with someone', 'Improve it from what you learned', 'Show it to your family or class'];
+
+function tk_projects_for(array $profile): array
+{
+    return db_all("SELECT p.*, (SELECT COUNT(*) FROM tk_project_tasks t WHERE t.project_id = p.id) AS tasks,
+                          (SELECT COUNT(*) FROM tk_project_tasks t WHERE t.project_id = p.id AND t.column_code = 'done') AS done_tasks
+                   FROM tk_projects p WHERE p.learner_id = ? AND p.status <> 'archived' ORDER BY p.status, p.updated_at DESC", [$profile['id']]);
+}
+
+/** One of the learner's projects with its tasks by column, or null. */
+function tk_project(array $profile, string $id): ?array
+{
+    $p = db_one('SELECT * FROM tk_projects WHERE id = ? AND learner_id = ?', [$id, $profile['id']]);
+    if ($p === null) {
+        return null;
+    }
+    $p['columns'] = array_fill_keys(TK_COLUMNS, []);
+    foreach (db_all('SELECT * FROM tk_project_tasks WHERE project_id = ? ORDER BY position, created_at', [$id]) as $t) {
+        $p['columns'][$t['column_code']][] = $t;
+    }
+    return $p;
+}
+
+/** @return array{ok:bool, errors?:array, id?:string} */
+function tk_project_create(array $profile, array $input): array
+{
+    $title = trim((string) ($input['title'] ?? ''));
+    $goal = trim((string) ($input['goal'] ?? ''));
+    $course = (string) ($input['course'] ?? '');
+    $errors = [];
+    if (mb_strlen($title) < 3 || mb_strlen($title) > 120) {
+        $errors['title'] = t('learner.project_err_title');
+    }
+    if (mb_strlen($goal) > 500) {
+        $errors['goal'] = t('learner.project_err_goal');
+    }
+    if ($course !== '' && techkids_course($course) === null) {
+        $course = '';
+    }
+    if (!authz_has_consent($profile)) {
+        $errors['title'] = t('learner.no_consent');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $id = uuid7();
+    db_tx(function () use ($profile, $id, $title, $goal, $course): void {
+        db_exec('INSERT INTO tk_projects (id, org_id, learner_id, course_slug, title, goal) VALUES (?, ?, ?, ?, ?, ?)',
+            [$id, $profile['org_id'], $profile['id'], $course ?: null, $title, $goal ?: null]);
+        foreach (TK_STARTER_TASKS as $i => $task) {
+            db_exec("INSERT INTO tk_project_tasks (id, project_id, title, column_code, position) VALUES (?, ?, ?, 'todo', ?)", [uuid7(), $id, $task, $i]);
+        }
+    });
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Next position at the end of a column. */
+function tk_next_position(string $projectId, string $column): int
+{
+    return (int) (db_one('SELECT COALESCE(MAX(position), -1) + 1 AS n FROM tk_project_tasks WHERE project_id = ? AND column_code = ?', [$projectId, $column])['n'] ?? 0);
+}
+
+/**
+ * Change a project board. Actions: add (title), left / right / up / down / delete (task), done, reopen.
+ * @return array{ok:bool, error?:string}
+ */
+function tk_project_update(array $profile, string $projectId, string $action, array $input): array
+{
+    $p = tk_project($profile, $projectId);
+    if ($p === null) {
+        return ['ok' => false, 'error' => t('learner.project_missing')];
+    }
+    $task = null;
+    if (in_array($action, ['left', 'right', 'up', 'down', 'delete'], true)) {
+        $task = db_one('SELECT * FROM tk_project_tasks WHERE id = ? AND project_id = ?', [(string) ($input['task'] ?? ''), $projectId]);
+        if ($task === null) {
+            return ['ok' => false, 'error' => t('learner.project_missing')];
+        }
+    }
+    switch ($action) {
+        case 'add':
+            $title = trim((string) ($input['title'] ?? ''));
+            if (mb_strlen($title) < 2 || mb_strlen($title) > 140) {
+                return ['ok' => false, 'error' => t('learner.project_err_task')];
+            }
+            db_exec("INSERT INTO tk_project_tasks (id, project_id, title, column_code, position) VALUES (?, ?, ?, 'todo', ?)", [uuid7(), $projectId, $title, tk_next_position($projectId, 'todo')]);
+            break;
+        case 'left':
+        case 'right':
+            $i = array_search($task['column_code'], TK_COLUMNS, true) + ($action === 'right' ? 1 : -1);
+            if (isset(TK_COLUMNS[$i])) {
+                db_exec('UPDATE tk_project_tasks SET column_code = ?, position = ? WHERE id = ?', [TK_COLUMNS[$i], tk_next_position($projectId, TK_COLUMNS[$i]), $task['id']]);
+            }
+            break;
+        case 'up':
+        case 'down':
+            $col = array_values($p['columns'][$task['column_code']]);
+            $k = array_search($task['id'], array_column($col, 'id'), true);
+            $j = $k + ($action === 'down' ? 1 : -1);
+            if ($k !== false && isset($col[$j])) {
+                db_tx(function () use ($col, $k, $j): void {
+                    db_exec('UPDATE tk_project_tasks SET position = ? WHERE id = ?', [$j, $col[$k]['id']]);
+                    db_exec('UPDATE tk_project_tasks SET position = ? WHERE id = ?', [$k, $col[$j]['id']]);
+                });
+            }
+            break;
+        case 'delete':
+            db_exec('DELETE FROM tk_project_tasks WHERE id = ?', [$task['id']]);
+            break;
+        case 'done':
+            if ($p['status'] !== 'done') {
+                db_exec("UPDATE tk_projects SET status = 'done', done_at = UTC_TIMESTAMP(3) WHERE id = ?", [$projectId]);
+                learning_event($profile, 'techkids', 'completed', 'project', $projectId, true, null, 0, ['title' => $p['title'], 'course' => $p['course_slug']]);
+            }
+            break;
+        case 'reopen':
+            db_exec("UPDATE tk_projects SET status = 'active' WHERE id = ?", [$projectId]);
+            break;
+        case 'visibility':
+            db_exec('UPDATE tk_projects SET visibility = ? WHERE id = ?', [($input['visibility'] ?? '') === 'class' ? 'class' : 'private', $projectId]);
+            break;
+        default:
+            return ['ok' => false, 'error' => t('learner.project_missing')];
+    }
+    db_exec('UPDATE tk_projects SET updated_at = UTC_TIMESTAMP(3) WHERE id = ?', [$projectId]);
+    return ['ok' => true];
+}
+
+/** Portfolio items, plus what could be added: finished projects and completed courses not yet in it. */
+function tk_portfolio(array $profile): array
+{
+    $items = db_all('SELECT * FROM tk_portfolio_items WHERE learner_id = ? ORDER BY created_at DESC', [$profile['id']]);
+    $have = array_flip(array_map(fn ($i) => $i['kind'] . ':' . $i['ref'], $items));
+    $suggest = [];
+    foreach (db_all("SELECT id, title FROM tk_projects WHERE learner_id = ? AND status = 'done'", [$profile['id']]) as $p) {
+        if (!isset($have['project:' . $p['id']])) {
+            $suggest[] = ['kind' => 'project', 'ref' => $p['id'], 'title' => $p['title']];
+        }
+    }
+    foreach (db_all("SELECT c.slug, c.title FROM tk_enrollments e JOIN tk_courses c ON c.id = e.course_id WHERE e.learner_id = ? AND e.status = 'completed'", [$profile['id']]) as $c) {
+        if (!isset($have['course:' . $c['slug']])) {
+            $suggest[] = ['kind' => 'course', 'ref' => $c['slug'], 'title' => $c['title']];
+        }
+    }
+    return ['items' => $items, 'suggest' => $suggest];
+}
+
+/** Add a finished project or completed course to the portfolio, or remove an item. */
+function tk_portfolio_change(array $profile, string $action, string $kind, string $ref, string $note = ''): bool
+{
+    if ($action === 'remove') {
+        return db_exec('DELETE FROM tk_portfolio_items WHERE learner_id = ? AND kind = ? AND ref = ?', [$profile['id'], $kind, $ref]) > 0;
+    }
+    foreach (tk_portfolio($profile)['suggest'] as $s) {
+        if ($s['kind'] === $kind && $s['ref'] === $ref) {
+            db_exec('INSERT IGNORE INTO tk_portfolio_items (id, org_id, learner_id, kind, ref, title, note) VALUES (?, ?, ?, ?, ?, ?, ?)',
+                [uuid7(), $profile['org_id'], $profile['id'], $kind, $ref, $s['title'], mb_substr(trim($note), 0, 500) ?: null]);
+            return true;
+        }
+    }
+    return false;
+}

@@ -301,7 +301,7 @@ HANDLERS = {
     ("1.1", 1): ["content-save-draft", "content-submit-review", "content-approve", "content-publish"],
     ("1.2", 1): ["studymate-lesson-complete", "studymate-practice-submit", "studymate-diagnostic-submit", "studymate-review-submit",
                  "studymate-roadmap-create"],
-    ("1.3", 1): ["portfolio-visibility", "techkids-quiz-submit"],
+    ("1.3", 1): ["portfolio-visibility", "techkids-quiz-submit", "techkids-project-create", "techkids-project-update"],
     ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
     ("2.1", 2): ["mock-schedule", "examprep-cbt-start", "examprep-cbt-save"],
@@ -597,7 +597,7 @@ for f, phase, step, desc in [
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
 add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
-for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
+for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "techkids_projects", "resource_hub_samples", "resource_hub_library"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
         "0.4" if f.startswith(("users", "household", "school")) else "1.1", f"Demo data: {f.replace('_', ' ')} (never in production)",
         seed=f)
@@ -632,6 +632,8 @@ add("content/ednet/resources/README.md", "content", 2, "2.4", "EdNet resource li
 for f, d in [("README", "Resource Hub catalogue policy"), ("ebooks/README", "IQSkool eBooks and eWorkbooks plan"),
              ("software/README", "Software and ed-tools (own and affiliate)"), ("affiliates/README", "Affiliate partner programme")]:
     add(f"content/resource-hub/{f}.md", "content", 2, "2.7", d)
+for f, d in [("ebooks/sample-times-tables-adventure", "Sample eBook: Times Tables Adventure"), ("eworkbooks/sample-jss1-maths-workbook", "Sample eWorkbook: JSS 1 Mathematics")]:
+    add(f"content/resource-hub/{f}/book.json", "content", 2, "2.7", d)
 add("content/curriculum/skill-graph/README.md", "content", 1, "1.1", "Unified skill graph and framework mappings")
 
 # --------------------------------------------------------------------------------------

@@ -867,6 +867,50 @@ CREATE TABLE IF NOT EXISTS tk_enrollments (
   CONSTRAINT fk_te_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 077_create_tk_projects
+CREATE TABLE IF NOT EXISTS tk_projects (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  course_slug VARCHAR(60) NULL,
+  title VARCHAR(120) NOT NULL,
+  goal VARCHAR(500) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','done','archived')),
+  visibility VARCHAR(10) NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','class')),
+  done_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_tkp_learner (learner_id, status),
+  CONSTRAINT fk_tkp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 078_create_tk_project_tasks
+CREATE TABLE IF NOT EXISTS tk_project_tasks (
+  id UUID NOT NULL PRIMARY KEY,
+  project_id UUID NOT NULL,
+  title VARCHAR(140) NOT NULL,
+  column_code VARCHAR(6) NOT NULL DEFAULT 'todo' CHECK (column_code IN ('todo','doing','done')),
+  position INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_tkt_project (project_id, column_code, position),
+  CONSTRAINT fk_tkt_project FOREIGN KEY (project_id) REFERENCES tk_projects(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 081_create_tk_portfolio_items
+CREATE TABLE IF NOT EXISTS tk_portfolio_items (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  kind VARCHAR(10) NOT NULL CHECK (kind IN ('project','course')),
+  ref VARCHAR(80) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  note VARCHAR(500) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tkpi (learner_id, kind, ref),
+  CONSTRAINT fk_tkpi_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 083_create_gm_xp_ledger
 CREATE TABLE IF NOT EXISTS gm_xp_ledger (
   id UUID NOT NULL PRIMARY KEY,

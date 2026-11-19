@@ -45,3 +45,71 @@ function rh_can_see_affiliate_links(): bool
     $role = $_SESSION['role'] ?? null;
     return in_array($role, ['guardian', 'teacher', 'school_admin'], true);
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * The learner's library and reader (step 2.7): items granted to them (purchase, school, guardian) until their end date,
+ * plus IQSkool items their plan includes for their age. eBooks and eWorkbooks are read on /library/read from
+ * content/resource-hub/<category>/<slug>/book.json; reading progress is saved per chapter. Children never see shopping
+ * or affiliate items here (SG-09): only own items for learners.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/** Book content for an item (chapters with paragraphs and "try it" questions), or null. */
+function rh_book(array $item): ?array
+{
+    if (!preg_match('/^[a-z0-9-]{2,100}$/', (string) $item['slug']) || !preg_match('/^[a-z-]{2,30}$/', (string) $item['category_code'])) {
+        return null;
+    }
+    $f = IQS_ROOT . '/content/resource-hub/' . $item['category_code'] . '/' . $item['slug'] . '/book.json';
+    $d = is_file($f) ? json_decode((string) file_get_contents($f), true) : null;
+    return is_array($d) && !empty($d['chapters']) ? $d : null;
+}
+
+/** Library items for a learner: granted ones first, then plan-included own items for their age. Each with progress. */
+function rh_library(array $profile): array
+{
+    $age = learner_age($profile);
+    $out = [];
+    foreach (db_all("SELECT i.*, l.source, l.expires_at FROM rs_library_items l JOIN rs_items i ON i.id = l.item_id
+                     WHERE l.learner_id = ? AND (l.expires_at IS NULL OR l.expires_at > UTC_TIMESTAMP(3)) AND i.status = 'published' AND i.ownership = 'own'
+                     ORDER BY l.granted_at DESC", [$profile['id']]) as $r) {
+        $out[$r['id']] = $r;
+    }
+    foreach (db_all("SELECT i.*, 'plan' AS source, NULL AS expires_at FROM rs_items i
+                     WHERE i.status = 'published' AND i.ownership = 'own' AND i.audience = 'learner' AND i.included_in_tier IS NOT NULL
+                       AND (i.min_age IS NULL OR i.min_age <= ?) AND (i.max_age IS NULL OR i.max_age >= ?) ORDER BY i.sort_order, i.title", [$age, $age]) as $r) {
+        if (!isset($out[$r['id']]) && learner_has_tier($profile['id'], (string) $r['included_in_tier'])) {
+            $out[$r['id']] = $r;
+        }
+    }
+    $progress = $out === [] ? [] : array_column(db_all('SELECT item_id, percent, position, last_read_at FROM rs_reading_progress WHERE learner_id = ?', [$profile['id']]), null, 'item_id');
+    foreach ($out as $id => &$r) {
+        $r['progress'] = $progress[$id] ?? null;
+        $r['kind'] = in_array($r['category_code'], ['ebooks', 'eworkbooks'], true) ? 'book' : 'tool';
+        $r['readable'] = $r['kind'] === 'book' && rh_book($r) !== null;
+    }
+    return array_values($out);
+}
+
+/** One item from the learner's library by slug, or null (not in their library → not found). */
+function rh_library_item(array $profile, string $slug): ?array
+{
+    foreach (rh_library($profile) as $item) {
+        if ($item['slug'] === $slug) {
+            return $item;
+        }
+    }
+    return null;
+}
+
+/** Save reading progress when a chapter is opened (furthest chapter and percent). */
+function rh_record_reading(array $profile, array $item, int $chapter, int $chapters): void
+{
+    $pct = (int) round(100 * ($chapter + 1) / max(1, $chapters));
+    $before = db_one('SELECT percent FROM rs_reading_progress WHERE learner_id = ? AND item_id = ?', [$profile['id'], $item['id']]);
+    db_exec('INSERT INTO rs_reading_progress (learner_id, item_id, org_id, position, percent, minutes_read, last_read_at) VALUES (?, ?, ?, ?, ?, 2, UTC_TIMESTAMP(3))
+             ON DUPLICATE KEY UPDATE position = VALUES(position), percent = GREATEST(percent, VALUES(percent)), minutes_read = minutes_read + 2, last_read_at = VALUES(last_read_at)',
+        [$profile['id'], $item['id'], $profile['org_id'], (string) $chapter, $pct]);
+    if ($pct === 100 && ($before === null || (int) $before['percent'] < 100)) {
+        learning_event($profile, 'library', 'completed', 'book', $item['slug'], true, null, 0, ['title' => $item['title']]);
+    }
+}

@@ -1,0 +1,110 @@
+{
+ "slug": "sample-jss1-maths-workbook",
+ "title": "JSS 1 Mathematics eWorkbook",
+ "creator": "IQSkool",
+ "level": "middle-school",
+ "minutes": 60,
+ "summary": "Four practice sections with a worked example each and exercises with answers, matched to StudyMate Middle School Mathematics.",
+ "chapters": [
+  {
+   "title": "Whole numbers and place value",
+   "body": [
+    "Worked example: write 4,507,213 in words. Split it into groups of three from the right: 4 | 507 | 213. Four million, five hundred and seven thousand, two hundred and thirteen.",
+    "Remember: each place is ten times the place to its right."
+   ],
+   "try": [
+    {
+     "q": "What is the value of the 7 in 372,145?",
+     "a": "70,000 (seven ten-thousands)"
+    },
+    {
+     "q": "Round 48,652 to the nearest thousand.",
+     "a": "49,000"
+    },
+    {
+     "q": "Write sixty thousand and forty in figures.",
+     "a": "60,040"
+    },
+    {
+     "q": "Arrange in order, smallest first: 9,099; 9,909; 9,990.",
+     "a": "9,099; 9,909; 9,990"
+    }
+   ]
+  },
+  {
+   "title": "Fractions",
+   "body": [
+    "Worked example: 2/3 + 1/4. The lowest common denominator of 3 and 4 is 12. 2/3 = 8/12 and 1/4 = 3/12, so the sum is 11/12.",
+    "To divide by a fraction, multiply by its reciprocal: 3/5 ÷ 1/2 = 3/5 × 2/1 = 6/5 = 1 1/5."
+   ],
+   "try": [
+    {
+     "q": "Simplify 18/24.",
+     "a": "3/4"
+    },
+    {
+     "q": "1/2 + 1/3 = ?",
+     "a": "5/6"
+    },
+    {
+     "q": "3/4 × 8 = ?",
+     "a": "6"
+    },
+    {
+     "q": "2/3 ÷ 4 = ?",
+     "a": "1/6"
+    }
+   ]
+  },
+  {
+   "title": "Algebraic expressions",
+   "body": [
+    "Worked example: simplify 3x + 5 + 2x − 1. Collect like terms: (3x + 2x) + (5 − 1) = 5x + 4.",
+    "Substitution: if a = 2 and b = 5, then 3a + b = 3 × 2 + 5 = 11."
+   ],
+   "try": [
+    {
+     "q": "Simplify 4y + 3y − 2y.",
+     "a": "5y"
+    },
+    {
+     "q": "If x = 3, find 2x + 7.",
+     "a": "13"
+    },
+    {
+     "q": "Simplify 5a + 2b − 3a + b.",
+     "a": "2a + 3b"
+    },
+    {
+     "q": "Solve x + 9 = 15.",
+     "a": "x = 6"
+    }
+   ]
+  },
+  {
+   "title": "Shapes and angles",
+   "body": [
+    "Worked example: two angles of a triangle are 50° and 60°. The angles of a triangle add up to 180°, so the third angle is 180° − 110° = 70°.",
+    "Angles on a straight line add up to 180°; angles at a point add up to 360°."
+   ],
+   "try": [
+    {
+     "q": "Find the third angle of a triangle with angles 90° and 35°.",
+     "a": "55°"
+    },
+    {
+     "q": "One angle on a straight line is 125°. Find the other.",
+     "a": "55°"
+    },
+    {
+     "q": "What is the perimeter of a rectangle 7 cm by 4 cm?",
+     "a": "22 cm"
+    },
+    {
+     "q": "What is the area of that rectangle?",
+     "a": "28 cm²"
+    }
+   ]
+  }
+ ]
+}

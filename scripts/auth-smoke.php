@@ -701,6 +701,50 @@ if (db_available()) {
     check('answers are only marked once per round', str_contains(get('/play/qmaths')['body'], 'That round has ended'));
 }
 
+// 15e. Library and reader (step 2.7); TechKids project board and portfolio (step 1.3)
+if (db_available()) {
+    echo "Library, projects and portfolio\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']])['id'];
+    db_exec("DELETE p FROM rs_reading_progress p JOIN rs_items i ON i.id = p.item_id WHERE p.learner_id = ? AND i.slug = 'sample-jss1-maths-workbook'", [$demoId]);
+    check('the library lists the workbook added for the learner', str_contains($l = get('/library')['body'], 'JSS 1 Mathematics eWorkbook') && !str_contains($l, 'Partner coding robot kit'));
+    check('the reader opens chapter 1 with try-it answers', str_contains($r = get('/library/read?item=sample-jss1-maths-workbook')['body'], 'Whole numbers and place value') && str_contains($r, 'Show the answer'));
+    check('finishing the last chapter is recorded', str_contains(get('/library/read?item=sample-jss1-maths-workbook&ch=3')['body'], 'You finished this book')
+        && (int) db_one("SELECT p.percent FROM rs_reading_progress p JOIN rs_items i ON i.id = p.item_id WHERE p.learner_id = ? AND i.slug = 'sample-jss1-maths-workbook'", [$demoId])['percent'] === 100);
+    check('a book outside the library is not shown', str_contains(get('/library/read?item=sample-times-tables-adventure')['body'], 'isn’t in your library'));
+
+    $r = submit('/learn/techkids/project', '/handlers/techkids-project-create', ['title' => "Smoke game $run", 'goal' => 'A quiz game', 'course' => 'python']);
+    $pid = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+    check('a project starts with five starter cards', $pid !== '' && (int) db_one('SELECT COUNT(*) AS n FROM tk_project_tasks WHERE project_id = ?', [$pid])['n'] === 5
+        && str_contains(get("/learn/techkids/project?id=$pid")['body'], 'Move Decide what your project will do forward'));
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'add', 'title' => 'Write the questions']);
+    $first = db_one("SELECT id FROM tk_project_tasks WHERE project_id = ? AND title = 'Decide what your project will do'", [$pid])['id'];
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'right', 'task' => $first]);
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'right', 'task' => $first]);
+    check('cards are added and moved with buttons', db_one('SELECT column_code FROM tk_project_tasks WHERE id = ?', [$first])['column_code'] === 'done'
+        && db_one("SELECT 1 AS x FROM tk_project_tasks WHERE project_id = ? AND title = 'Write the questions'", [$pid]) !== null);
+    $last = db_one("SELECT id FROM tk_project_tasks WHERE project_id = ? AND title = 'Write the questions'", [$pid])['id'];
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'up', 'task' => $last]);
+    $todo = array_column(db_all("SELECT title FROM tk_project_tasks WHERE project_id = ? AND column_code = 'todo' ORDER BY position", [$pid]), 'title');
+    check('a card moves up its column', ($todo[count($todo) - 2] ?? '') === 'Write the questions');
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'delete', 'task' => $last]);
+    submit("/learn/techkids/project?id=$pid", '/handlers/techkids-project-update', ['project' => $pid, 'action' => 'done']);
+    check('a card is deleted and the project finished', db_one('SELECT 1 AS x FROM tk_project_tasks WHERE id = ?', [$last]) === null && db_one('SELECT status FROM tk_projects WHERE id = ?', [$pid])['status'] === 'done');
+    check('the finished project is ready for the portfolio', str_contains(get('/learn/techkids/portfolio')['body'], "Smoke game $run"));
+    submit('/learn/techkids/portfolio', '/handlers/portfolio-visibility', ['action' => 'add', 'kind' => 'project', 'ref' => $pid, 'note' => 'My first game']);
+    check('it is added to the portfolio with a note', db_one('SELECT note FROM tk_portfolio_items WHERE learner_id = ? AND ref = ?', [$demoId, $pid])['note'] === 'My first game');
+    submit('/learn/techkids/portfolio', '/handlers/portfolio-visibility', ['action' => 'add', 'kind' => 'project', 'ref' => '00000000-0000-0000-0000-000000000000']);
+    check('only your own finished work can be added', (int) db_one('SELECT COUNT(*) AS n FROM tk_portfolio_items WHERE learner_id = ?', [$demoId])['n'] >= 1
+        && db_one("SELECT 1 AS x FROM tk_portfolio_items WHERE ref = '00000000-0000-0000-0000-000000000000'") === null);
+    db_exec("UPDATE tk_projects SET status = 'archived' WHERE id = ?", [$pid]);   // keep the demo board tidy
+    db_exec('DELETE FROM tk_portfolio_items WHERE learner_id = ? AND ref = ?', [$demoId, $pid]);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
+    submit('/learn/techkids/project', '/handlers/techkids-project-create', ['title' => "Free project $run"]);
+    check('projects need Pro', db_one('SELECT 1 AS x FROM tk_projects WHERE title = ?', ["Free project $run"]) === null);
+}
+
 // 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
 if (db_available()) {
     echo "Phone codes and class sign-in\n";

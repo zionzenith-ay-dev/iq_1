@@ -644,7 +644,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Author publishes a lesson and 20 items through review
 
-59 files:
+61 files:
 
 - `content/curriculum/skill-graph/README.md` — Unified skill graph and framework mappings
 - `content/studymate/a-level/README.md` — StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
@@ -681,8 +681,10 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/063_create_cnt_labs.sql` — Create table cnt_labs
 - `database/migrations/064_create_cnt_media_assets.sql` — Create table cnt_media_assets
 - `database/migrations/065_create_cnt_content_packs.sql` — Create table cnt_content_packs
+- `database/seeds/demo/resource_hub_library.sql` — Demo data: resource hub library (never in production)
 - `database/seeds/demo/resource_hub_samples.sql` — Demo data: resource hub samples (never in production)
 - `database/seeds/demo/studymate_sample.sql` — Demo data: studymate sample (never in production)
+- `database/seeds/demo/techkids_projects.sql` — Demo data: techkids projects (never in production)
 - `database/seeds/demo/techkids_sample.sql` — Demo data: techkids sample (never in production)
 - `database/seeds/reference/studymate_levels.sql` — StudyMate levels and subjects
 - `docs/content-guide.md` — Content guide (D09)
@@ -753,7 +755,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Learner finishes Scratch and Python exercises offline; project submitted; portfolio approved
 
-50 files:
+52 files:
 
 - `content/techkids/app-design/README.md` — TechKids course: App Design (UI/UX and prototyping)
 - `content/techkids/business-development/README.md` — TechKids course: Business Development and Entrepreneurship
@@ -794,6 +796,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/pyodide-runner.js` — Run Python in a Web Worker
 - `public/assets/js/sandbox-preview.js` — HTML/JS sandbox iframe
 - `public/handlers/portfolio-visibility.php` — POST handler: portfolio visibility
+- `public/handlers/techkids-project-create.php` — POST handler: techkids project create
+- `public/handlers/techkids-project-update.php` — POST handler: techkids project update
 - `public/handlers/techkids-quiz-submit.php` — POST handler: techkids quiz submit
 - `public/learn/techkids/course.php` — Course modules: lessons, challenge and quiz
 - `public/learn/techkids/index.php` — TechKids courses: module 1 free, full courses in the plan tier
@@ -1296,11 +1300,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Own eBooks readable offline; affiliate catalogue with disclosures; affiliate links shown to adults only; commissions reconciled
 
-35 files:
+37 files:
 
 - `content/resource-hub/README.md` — Resource Hub catalogue policy
 - `content/resource-hub/affiliates/README.md` — Affiliate partner programme
 - `content/resource-hub/ebooks/README.md` — IQSkool eBooks and eWorkbooks plan
+- `content/resource-hub/ebooks/sample-times-tables-adventure/book.json` — Sample eBook: Times Tables Adventure
+- `content/resource-hub/eworkbooks/sample-jss1-maths-workbook/book.json` — Sample eWorkbook: JSS 1 Mathematics
 - `content/resource-hub/software/README.md` — Software and ed-tools (own and affiliate)
 - `database/migrations/163_create_rs_categories.sql` — Create table rs_categories
 - `database/migrations/164_create_rs_items.sql` — Create table rs_items

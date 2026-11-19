@@ -165,3 +165,12 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .qm-q { display: flex; align-items: center; gap: .75rem; }
 .qm-q .field__input { max-width: 8rem; }
 .stars { letter-spacing: .1em; color: var(--c-text); }
+
+/* TechKids project board (/learn/techkids/project): three columns; cards move with buttons (keyboard and screen reader) */
+.kanban { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 1rem 0; }
+.kanban__col { background: var(--c-surface-2); border-radius: .75rem; padding: .75rem; }
+.kanban__col h3 { margin-top: 0; font-size: 1rem; }
+.kanban__card { display: flex; flex-direction: column; gap: .5rem; background: var(--c-bg); border: 1px solid var(--c-border); border-radius: .5rem; padding: .625rem; margin-bottom: .5rem; }
+.kanban__acts { display: flex; flex-wrap: wrap; gap: .25rem; }
+.kanban__act { display: inline; margin: 0; }
+.kanban__act .btn { min-width: 2.75rem; min-height: 2.75rem; }
