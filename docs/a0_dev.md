@@ -86,7 +86,7 @@ gantt
 
 ### 2b. Build status, step by step (updated 19 Nov 2026)
 
-Every step in build order. **✅ Done** = its "Done when" checks pass. **◐ Partly done** = usable parts are built and tested; the "Still to do" column is what remains. **☐ Not started** = only scaffold placeholders exist. Steps from later phases that were brought forward are shown in their own place in the order, marked *(brought forward)*. The next step to work on is the first one that is not ✅.
+Content and page counts (live, described, shell, not built) are generated in [functionality-summary.md](./functionality-summary.md). Every step in build order. **✅ Done** = its "Done when" checks pass. **◐ Partly done** = usable parts are built and tested; the "Still to do" column is what remains. **☐ Not started** = only scaffold placeholders exist. Steps from later phases that were brought forward are shown in their own place in the order, marked *(brought forward)*. The next step to work on is the first one that is not ✅.
 
 | # | Step | Status | Built and tested | Still to do |
 |---|---|---|---|---|

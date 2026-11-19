@@ -89,6 +89,8 @@ jobs:
         run: php scripts/db-docs.php --check
       - name: Seed reference and demo data
         run: php scripts/db-seed.php --demo
+      - name: Functionality summary matches content and pages
+        run: php scripts/functionality-summary.php --check
       - name: PHPUnit
         run: vendor/bin/phpunit --colors=never
       - name: Start the site (built-in server + dev router)
