@@ -195,3 +195,126 @@ function class_attempt_login(array $class, string $learnerId, array $input): arr
     }
     return child_check_secret($profile, $input);
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Assignments (step 1.7): a teacher sets a StudyMate topic or a TechKids module for a class; each learner's best result
+ * is recorded when they practise it, and it is complete when they pass it (StudyMate: mastery at 80%; TechKids: the module quiz). Learners see open work on /learn/assignments.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/** Work a teacher can set: ['studymate' => [ref => label], 'techkids' => [ref => label]] (only content with lessons). */
+function class_assignable(): array
+{
+    $out = ['studymate' => [], 'techkids' => []];
+    $levels = array_column(curriculum_levels(), 'name', 'code');
+    foreach (sm_live_subjects() as $level => $subjects) {
+        foreach ($subjects as $code => $title) {
+            foreach (sm_subject($level, $code)['topics'] as $t) {
+                if (sm_topic_has_content($t)) {
+                    $out['studymate']["$level/$code/{$t['code']}"] = ($levels[$level] ?? $level) . " · $title · {$t['title']}";
+                }
+            }
+        }
+    }
+    foreach (glob(IQS_ROOT . '/content/techkids/*/course.json') ?: [] as $f) {
+        $c = techkids_content(basename(dirname($f)));
+        if (($c['status'] ?? '') !== 'full') {
+            continue;
+        }
+        foreach ($c['modules'] as $i => $m) {
+            $out['techkids'][$c['slug'] . '#' . $i] = $c['title'] . ' · ' . t('classroom.module_n', ['n' => $i + 1]) . ': ' . $m['title'];
+        }
+    }
+    return $out;
+}
+
+/** Where a learner opens an assignment. */
+function class_assignment_url(string $module, string $ref): string
+{
+    if ($module === 'techkids') {
+        [$slug, $i] = array_pad(explode('#', $ref, 2), 2, '0');
+        return '/learn/techkids/course?slug=' . rawurlencode($slug) . '&m=' . (int) $i;
+    }
+    [$level, $subject, $topic] = array_pad(explode('/', $ref, 3), 3, '');
+    return sm_url('practice', $level, $subject, $topic);
+}
+
+/** @return array{ok:bool, errors?:array, id?:string} */
+function class_assignment_create(array $user, array $input): array
+{
+    $class = class_for_user($user['id'], (string) ($input['class_id'] ?? ''));
+    [$module, $ref] = array_pad(explode(':', (string) ($input['work'] ?? ''), 2), 2, '');
+    $work = class_assignable();
+    $errors = [];
+    if ($class === null) {
+        $errors['class_id'] = t('classroom.err_class');
+    }
+    if (!isset($work[$module][$ref])) {
+        $errors['work'] = t('classroom.err_work');
+    }
+    $due = trim((string) ($input['due_on'] ?? ''));
+    if ($due !== '' && (!preg_match('/^\d{4}-\d{2}-\d{2}$/', $due) || $due < gmdate('Y-m-d'))) {
+        $errors['due_on'] = t('classroom.err_due');
+    }
+    $note = trim((string) ($input['note'] ?? ''));
+    if (mb_strlen($note) > 500) {
+        $errors['note'] = t('classroom.err_note');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $id = uuid7();
+    $title = mb_substr($work[$module][$ref], 0, 160);
+    db_exec('INSERT INTO cls_assignments (id, org_id, class_id, module, ref, title, note, due_at, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $class['org_id'], $class['id'], $module, $ref, $title, $note ?: null, $due === '' ? null : "$due 23:59:59", $user['id']]);
+    audit('class.assignment_created', 'user', $user['id'], 'assignment', $id, ['class' => $class['id'], 'ref' => "$module:$ref"], $class['org_id']);
+    emit_event('assignment.created', 'assignment', $id, ['class_id' => $class['id']], $class['org_id']);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** A class's assignments with how many learners have completed each. */
+function class_assignments(string $classId): array
+{
+    return db_all("SELECT a.*, (SELECT COUNT(*) FROM cls_assignment_results r WHERE r.assignment_id = a.id AND r.completed_at IS NOT NULL) AS done,
+                          (SELECT COUNT(*) FROM cls_class_members m WHERE m.class_id = a.class_id AND m.member_type = 'learner') AS learners
+                   FROM cls_assignments a WHERE a.class_id = ? ORDER BY a.status, a.due_at IS NULL, a.due_at, a.created_at DESC", [$classId]);
+}
+
+/** Each learner in the class with their result on one assignment. */
+function class_assignment_results(string $assignmentId): array
+{
+    return db_all("SELECT p.id, p.display_name, r.attempts, r.best_pct, r.completed_at
+                   FROM cls_assignments a JOIN cls_class_members m ON m.class_id = a.class_id AND m.member_type = 'learner'
+                   JOIN prf_learner_profiles p ON p.id = m.member_id LEFT JOIN cls_assignment_results r ON r.assignment_id = a.id AND r.learner_id = p.id
+                   WHERE a.id = ? ORDER BY p.display_name", [$assignmentId]);
+}
+
+/** Open and recent assignments for a learner (every class they belong to), with their own result. */
+function learner_assignments(array $profile): array
+{
+    $rows = db_all("SELECT a.*, c.name AS class_name, r.best_pct, r.completed_at, r.attempts
+                    FROM cls_class_members m JOIN cls_assignments a ON a.class_id = m.class_id JOIN cls_classes c ON c.id = a.class_id
+                    LEFT JOIN cls_assignment_results r ON r.assignment_id = a.id AND r.learner_id = m.member_id
+                    WHERE m.member_type = 'learner' AND m.member_id = ? AND a.status = 'open'
+                    ORDER BY r.completed_at IS NOT NULL, a.due_at IS NULL, a.due_at, a.created_at DESC", [$profile['id']]);
+    foreach ($rows as &$r) {
+        $r['url'] = class_assignment_url($r['module'], $r['ref']);
+        $r['overdue'] = $r['completed_at'] === null && $r['due_at'] !== null && $r['due_at'] < gmdate('Y-m-d H:i:s');
+    }
+    return $rows;
+}
+
+/** Record a learner's score on any open assignments for this work (called after practice or a module quiz). */
+function class_assignment_record(array $profile, string $module, string $ref, int $pct, bool $passed): void
+{
+    $open = db_all("SELECT a.id FROM cls_assignments a JOIN cls_class_members m ON m.class_id = a.class_id AND m.member_type = 'learner' AND m.member_id = ?
+                    WHERE a.module = ? AND a.ref = ? AND a.status = 'open'", [$profile['id'], $module, $ref]);
+    foreach ($open as $a) {
+        $before = db_one('SELECT completed_at FROM cls_assignment_results WHERE assignment_id = ? AND learner_id = ?', [$a['id'], $profile['id']]);
+        db_exec('INSERT INTO cls_assignment_results (assignment_id, learner_id, org_id, attempts, best_pct, completed_at) VALUES (?, ?, ?, 1, ?, ' . ($passed ? 'CURRENT_TIMESTAMP(3)' : 'NULL') . ')
+                 ON DUPLICATE KEY UPDATE attempts = attempts + 1, best_pct = GREATEST(COALESCE(best_pct, 0), VALUES(best_pct)), completed_at = COALESCE(completed_at, VALUES(completed_at))',
+            [$a['id'], $profile['id'], $profile['org_id'], $pct]);
+        if ($passed && ($before === null || $before['completed_at'] === null)) {
+            learning_event($profile, $module, 'completed', 'assignment', $a['id'], true, (float) $pct, 0, ['assignment' => true]);   // logged under its own module (an_learning_events.module CHECK)
+        }
+    }
+}

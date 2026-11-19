@@ -33,4 +33,21 @@ final class ClassroomFunctionsTest extends TestCase
         $this->assertNull(class_by_code('ZZZ-ZZZ'));
         $this->assertNull(class_by_code(''));
     }
+    public function test_assignable_work_is_content_with_lessons(): void
+    {
+        $w = class_assignable();
+        $this->assertArrayHasKey('elementary/mathematics/' . sm_subject('elementary', 'mathematics')['topics'][0]['code'], $w['studymate']);
+        $this->assertArrayHasKey('python#0', $w['techkids']);
+        foreach (array_keys($w['studymate']) as $ref) {
+            [$level, $subject, $topic] = explode('/', $ref);
+            [, $t] = sm_topic(sm_subject($level, $subject), $topic);
+            $this->assertTrue(sm_topic_has_content($t), $ref);
+        }
+    }
+
+    public function test_assignment_urls(): void
+    {
+        $this->assertSame('/learn/techkids/course?slug=python&m=2', class_assignment_url('techkids', 'python#2'));
+        $this->assertSame(sm_url('practice', 'elementary', 'mathematics', 'time'), class_assignment_url('studymate', 'elementary/mathematics/time'));
+    }
 }

@@ -593,7 +593,7 @@ for f, phase, step, desc in [
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
 add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
-for f in ["users_per_role", "household_two_children", "school_two_classes", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
+for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "resource_hub_samples"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
         "0.4" if f.startswith(("users", "household", "school")) else "1.1", f"Demo data: {f.replace('_', ' ')} (never in production)",
         seed=f)

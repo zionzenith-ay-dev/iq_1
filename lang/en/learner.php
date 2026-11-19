@@ -74,4 +74,16 @@ return [
     'review_due' => '{n} questions due today', 'review_none' => 'Nothing due right now. Practise a topic and its questions will come back here to review.',
     'review_submit' => 'Check my answers', 'review_result' => 'You got {correct} of {total} right.', 'review_more' => 'Review more',
     'review_box' => 'Level {box} of 5', 'review_card_count' => 'Review ({n} due)',
+    // Assignments and rewards (steps 1.4, 1.7)
+    'assignments_title' => 'Assignments', 'assignments_lead' => 'Work your teacher has set. Pass it to complete it — your best score is saved.',
+    'assignments_none' => 'No assignments right now. When your teacher sets work for your class, it shows here.',
+    'assignment_open' => 'Start', 'assignment_again' => 'Practise again', 'assignment_done' => 'Done', 'assignment_overdue' => 'Overdue',
+    'assignment_due' => 'Due {date}', 'assignment_best' => 'Best {pct}%', 'assignment_from' => 'From {class}',
+    'rewards_title' => 'My rewards', 'rewards_level' => 'Level {n}', 'rewards_xp' => '{xp} XP', 'rewards_next' => '{n} XP to level {level}',
+    'rewards_max' => 'Top level reached!', 'rewards_week' => 'This week', 'rewards_badges' => 'Badges', 'rewards_badges_count' => '{n} of {total} earned',
+    'rewards_how' => 'How you earn XP', 'rewards_new' => 'New badge: {names}', 'rewards_earned_on' => 'Earned {date}', 'rewards_progress' => '{value} of {threshold}',
+    'rewards_private' => 'Your rewards are private to you and your parent or teacher — there are no public leaderboards.',
+    'xp_lesson' => 'Read a lesson', 'xp_item' => 'Right answer in practice or review', 'xp_mastery' => 'Master a topic', 'xp_review' => 'Finish a review set',
+    'xp_diagnostic' => 'Take a placement test', 'xp_module' => 'Pass a TechKids module', 'xp_course' => 'Finish a TechKids course', 'xp_assignment' => 'Finish an assignment',
+    'xp_puzzle' => 'Solve a puzzle', 'xp_mock' => 'Finish a mock exam', 'stat_level' => 'Level',
 ];

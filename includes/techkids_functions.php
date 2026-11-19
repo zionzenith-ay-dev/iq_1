@@ -161,6 +161,7 @@ function techkids_submit_quiz(?array $profile, string $slug, int $index, array $
             learning_event($profile, 'techkids', 'completed', 'course', $slug, true, 100.0, 0, ['subject' => 'techkids', 'title' => $course['title']]);
         }
     });
+    class_assignment_record($profile, 'techkids', "$slug#$index", (int) round(100 * $correct / count($module['quiz'])), $passed);
     if ($courseDone) {
         emit_event('techkids.course_completed', 'tk_course', $courseId, ['slug' => $slug], $profile['org_id']);
     }

@@ -59,9 +59,9 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Public website | 46 | 43 | 0 | 3 | 93% | 36 | — |
 | Sign-in and consent | 13 | 13 | 0 | 0 | 100% | 13 | — |
 | Account (all adults) | 9 | 3 | 6 | 0 | 33% | 3 | — |
-| Learner dashboard | 38 | 12 | 26 | 0 | 32% | 12 | 17 |
+| Learner dashboard | 38 | 14 | 24 | 0 | 37% | 14 | 17 |
 | Parent dashboard | 15 | 9 | 6 | 0 | 60% | 9 | — |
-| Teacher dashboard | 21 | 4 | 17 | 0 | 19% | 3 | — |
+| Teacher dashboard | 21 | 5 | 16 | 0 | 24% | 4 | — |
 | Tutor dashboard | 8 | 8 | 0 | 0 | 100% | 7 | — |
 | School dashboard | 14 | 5 | 9 | 0 | 36% | 3 | — |
 | Judge dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
@@ -73,13 +73,13 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Support dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
 | Finance dashboard | 6 | 1 | 5 | 0 | 17% | 0 | — |
 | Admin dashboard | 14 | 1 | 13 | 0 | 7% | 1 | — |
-| **All pages** | **229** | **100** | **126** | **3** | **44%** | **88** |  |
+| **All pages** | **229** | **103** | **123** | **3** | **45%** | **91** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 102 | 52 | 50 | 51% |
+| Form handlers (`/handlers/*`) | 102 | 53 | 49 | 52% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
 | Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
 
@@ -88,9 +88,9 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/ednet` · `/examprep` · `/examprep/exam` · `/help` · `/help/article` · `/how-it-works` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/olympiad` · `/parents` · `/pricing` · `/report` · `/resource-hub` · `/resource-hub/item` · `/schools` · `/search` · `/sitemap.xml` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
 - **Sign-in and consent:** `/2fa` · `/auth/oauth` · `/auth/oauth/callback` · `/auth/social-complete` · `/child-login` · `/class-login` · `/forgot-password` · `/login` · `/parent-consent` · `/register` · `/reset-password` · `/verify-email` · `/verify-phone`
 - **Account (all adults):** `/account/achievements` · `/account/billing` · `/account/security`
-- **Learner dashboard:** `/learn` · `/learn/reports` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course`
+- **Learner dashboard:** `/learn` · `/learn/assignments` · `/learn/reports` · `/learn/rewards` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course`
 - **Parent dashboard:** `/children/add` · `/courses` · `/courses/course` · `/courses/lesson` · `/parent/billing` · `/parent/children` · `/parent/devices` · `/parent/reports` · `/parent/tutors`
-- **Teacher dashboard:** `/teach/appraisal` · `/teach/certificates` · `/teach/class` · `/teach/classes`
+- **Teacher dashboard:** `/teach/appraisal` · `/teach/assignments` · `/teach/certificates` · `/teach/class` · `/teach/classes`
 - **Tutor dashboard:** `/tutor` · `/tutor/listing` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
 - **School dashboard:** `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/staff-cpd`
 - **Author dashboard:** `/author/review`

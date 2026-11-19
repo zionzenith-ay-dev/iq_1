@@ -681,6 +681,27 @@ if (db_available()) {
     $bisi = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Bisi' AND org_id = '9018cd13-4567-5ccd-aefe-ab505e34eea2'")['id'] ?? '';
     $r = submit("/class-login?learner=$bisi", '/handlers/class-login', ['step' => 'pictures', 'learner' => $bisi, 'pic1' => 'star', 'pic2' => 'ball', 'pic3' => 'moon', 'pic4' => 'lion']);
     check('demo learner Bisi signs in with class code DEM-P4B', str_ends_with((string) $r['location'], '/learn'));
+
+    echo "Assignments and rewards\n";
+    $topic = sm_subject('elementary', 'mathematics')['topics'][0];
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit("/teach/assignments?class=$classId", '/handlers/assignment-create', ['class_id' => $classId, 'work' => 'studymate:elementary/mathematics/' . $topic['code'], 'due_on' => gmdate('Y-m-d', time() + 7 * 86400), 'note' => "Smoke note $run"]);
+    check('teacher sets an assignment for the class', str_contains($p = get("/teach/assignments?class=$classId")['body'], "Smoke note $run") && str_contains($p, '0 of 1 done'));
+    submit("/teach/assignments?class=$classId", '/handlers/assignment-create', ['class_id' => $classId, 'work' => 'studymate:no/such/topic']);
+    check('unknown work is refused', str_contains(get("/teach/assignments?class=$classId")['body'], 'Choose the topic or module to set.'));
+    fresh_session();
+    submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => $code]);
+    submit("/class-login?learner={$ife['id']}", '/handlers/class-login', ['step' => 'pictures', 'learner' => $ife['id']] + $pics);
+    check('the learner sees the assignment', str_contains($a = get('/learn/assignments')['body'], $topic['title']) && str_contains($a, "Smoke note $run"));
+    submit(sm_url('practice', 'elementary', 'mathematics', $topic['code']), '/handlers/studymate-practice-submit',
+        ['level' => 'elementary', 'subject' => 'mathematics', 'topic' => $topic['code'], 'a' => array_map(fn ($q) => (string) $q['answer'], $topic['practice'])]);
+    check('passing the topic completes the assignment', str_contains(get('/learn/assignments')['body'], 'Done'));
+    check('rewards show XP and the homework badge', str_contains($rw = get('/learn/rewards')['body'], 'Homework hero') && str_contains($rw, 'Earned') && (int) db_one('SELECT COALESCE(SUM(amount), 0) AS n FROM gm_xp_ledger WHERE learner_id = ?', [$ife['id']])['n'] >= 85);
+    check('XP is not counted twice', (function () use ($ife): bool { $before = gm_total_xp($ife['id']); get('/learn/rewards'); return gm_total_xp($ife['id']) === $before; })());
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('teacher sees the result', str_contains($p = get("/teach/assignments?class=$classId")['body'], '1 of 1 done') && str_contains($p, '100%'));
     db_exec("UPDATE cls_classes SET status = 'archived' WHERE id = ?", [$classId]);   // local test data only
 }
 

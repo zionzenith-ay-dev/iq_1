@@ -41,7 +41,7 @@ WHERE t.learner_id IN ('2461c84f-ba83-566a-882b-0a9db2d7a100', '6addea38-579d-56
 
 -- Five practice answers per practised topic: correct answers in proportion to the last score.
 INSERT INTO an_learning_events (id, event_time, org_id, subject_pseudo_id, band, country, module, verb, object_type, object_id, success, score, duration_ms, props)
-SELECT UUID(), DATE_SUB(t.lesson_done_at, INTERVAL (10 - n.i) MINUTE), p.org_id, p.pseudo_id, p.band, 'NG', 'studymate', 'attempted', 'item',
+SELECT UUID(), DATE_SUB(COALESCE(t.lesson_done_at, t.updated_at), INTERVAL (10 - n.i) MINUTE), p.org_id, p.pseudo_id, p.band, 'NG', 'studymate', 'attempted', 'item',
        CONCAT(t.subject_code, ':', t.topic_code, ':', n.i), IF(n.i < ROUND(t.last_pct / 20), 1, 0), NULL, 45000,
        JSON_OBJECT('subject', t.subject_code, 'level', t.level_code, 'demo', 'studymate')
 FROM sm_topic_progress t JOIN prf_learner_profiles p ON p.id = t.learner_id

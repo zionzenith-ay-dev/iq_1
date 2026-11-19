@@ -24,9 +24,9 @@ const groups = [
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports',
-      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review'] },
+      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards'] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security'] },
-  { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes'] },
+  { who: 'teacher@demo.iqskool.test', pages: ['/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews'] },
   { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui'] },
 ];

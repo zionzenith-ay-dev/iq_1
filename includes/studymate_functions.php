@@ -227,6 +227,7 @@ function sm_submit_practice(?array $profile, string $level, string $subject, str
             learning_event($profile, 'studymate', 'mastered', 'topic', "$subject:$topic", true, (float) $pct, 0, ['subject' => $subject, 'level' => $level, 'title' => $r['topic']['title']]);
         }
     });
+    class_assignment_record($profile, 'studymate', "$level/$subject/$topic", $pct, $mastered);
     return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => $pct, 'mastered' => $mastered, 'newly_mastered' => $newly, 'results' => $results];
 }
 

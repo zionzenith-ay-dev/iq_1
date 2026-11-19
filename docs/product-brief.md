@@ -115,10 +115,10 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PB-05 | Admin, safeguarding and support consoles | ☐ | 0.10 | `includes/safeguarding_functions.php` · `includes/support_functions.php` |
 | PB-06 | StudyMate — built: lessons, practice, placement test, roadmaps, spaced review; left: skill mastery, labs, end-of-topic quizzes | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
 | PB-07 | TechKids — left: code labs, projects, portfolio, certificates | ◐ | 1.3 | `includes/techkids_functions.php` · `public/learn/techkids/course.php` |
-| PB-08 | Learner home and rewards — left: XP, badges, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` |
+| PB-08 | Learner home and rewards — built: XP, levels, badges, assignments; left: coins, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` · `public/learn/rewards.php` · `includes/gamification_functions.php` |
 | PB-09 | Parent dashboard and reports — left: overview, consent page, limits, weekly report | ◐ | 1.5 | `public/parent/children.php` · `public/parent/reports.php` · `includes/progress_functions.php` |
 | PB-10 | PWA, offline and Android wrapper | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
-| PB-11 | Classroom — built: classes, join codes, class sign-in; left: assignments, school home | ◐ | 1.7 | `includes/classroom_functions.php` · `public/teach/classes.php` |
+| PB-11 | Classroom — built: classes, join codes, class sign-in, assignments; left: class progress, school home | ◐ | 1.7 | `includes/classroom_functions.php` · `public/teach/classes.php` · `public/teach/assignments.php` |
 | PB-12 | ExamPrep mocks and CBT | ☐ | 2.1 | `includes/examprep_functions.php` |
 | PB-13 | MindGames — built: tables and reports; left: realtime and the games | ◐ | 2.2 | `includes/mindgames_functions.php` |
 | PB-14 | Self-hosted AI tutor | ☐ | 2.3 | `includes/ai_functions.php` |

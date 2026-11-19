@@ -47,6 +47,7 @@ dashboard_page('/learn', function (array $user): void {
     <div class="stat"><p class="stat__label"><?= e(t('learner.stat_minutes')) ?></p><p class="stat__value"><?= e($week['minutes']) ?></p></div>
     <div class="stat"><p class="stat__label"><?= e(t('learner.stat_accuracy')) ?></p><p class="stat__value"><?= e($week['accuracy'] === null ? t('learner.stat_none') : $week['accuracy'] . '%') ?></p></div>
     <div class="stat"><p class="stat__label"><?= e(t('learner.stat_mastered')) ?></p><p class="stat__value"><?= e($mastered) ?></p></div>
+    <?php if ($profile): gm_sync_xp($profile); $lvl = gm_level(gm_total_xp($profile['id'])); ?><div class="stat"><p class="stat__label"><a href="/learn/rewards"><?= e(t('learner.stat_level')) ?></a></p><p class="stat__value"><?= e($lvl['level']) ?> <small class="muted"><?= e(t('learner.rewards_xp', ['xp' => number_format($lvl['xp'])])) ?></small></p></div><?php endif; ?>
   </section>
   <section class="panel">
     <h2 class="panel__title"><?= e(t($continue && empty($continue['fresh']) ? 'learner.continue_title' : 'learner.start_title')) ?></h2>

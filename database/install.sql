@@ -867,6 +867,43 @@ CREATE TABLE IF NOT EXISTS tk_enrollments (
   CONSTRAINT fk_te_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 083_create_gm_xp_ledger
+CREATE TABLE IF NOT EXISTS gm_xp_ledger (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  amount INT NOT NULL,
+  reason VARCHAR(40) NOT NULL,
+  source_event_id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_xp_event (source_event_id),
+  KEY ix_xp_learner (learner_id, created_at),
+  CONSTRAINT fk_xp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 086_create_gm_badges
+CREATE TABLE IF NOT EXISTS gm_badges (
+  code VARCHAR(40) NOT NULL PRIMARY KEY,
+  name VARCHAR(80) NOT NULL,
+  description VARCHAR(200) NOT NULL,
+  icon VARCHAR(20) NOT NULL DEFAULT 'star',
+  metric VARCHAR(20) NOT NULL CHECK (metric IN ('lessons','mastered','reviews','diagnostics','modules','courses','streak','xp','assignments')),
+  threshold INT NOT NULL,
+  sort_order INT NOT NULL DEFAULT 0,
+  active BOOLEAN NOT NULL DEFAULT TRUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 087_create_gm_learner_badges
+CREATE TABLE IF NOT EXISTS gm_learner_badges (
+  learner_id UUID NOT NULL,
+  badge_code VARCHAR(40) NOT NULL,
+  org_id UUID NOT NULL,
+  awarded_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, badge_code),
+  CONSTRAINT fk_lb_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,
+  CONSTRAINT fk_lb_badge FOREIGN KEY (badge_code) REFERENCES gm_badges(code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 094_create_an_learning_events
 CREATE TABLE IF NOT EXISTS an_learning_events (
   id UUID NOT NULL,
@@ -922,6 +959,39 @@ CREATE TABLE IF NOT EXISTS cls_class_members (
   PRIMARY KEY (class_id, member_type, member_id),
   KEY ix_cm_member (member_id),
   CONSTRAINT fk_cm_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 099_create_cls_assignments
+CREATE TABLE IF NOT EXISTS cls_assignments (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  class_id UUID NOT NULL,
+  module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet')),
+  ref VARCHAR(140) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  note VARCHAR(500) NULL,
+  opens_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  due_at DATETIME(3) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','closed')),
+  created_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_as_class (class_id, status, due_at),
+  CONSTRAINT fk_as_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 100_create_cls_assignment_results
+CREATE TABLE IF NOT EXISTS cls_assignment_results (
+  assignment_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  attempts SMALLINT NOT NULL DEFAULT 0,
+  best_pct TINYINT UNSIGNED NULL,
+  completed_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (assignment_id, learner_id),
+  KEY ix_ar_learner (learner_id),
+  CONSTRAINT fk_ar_assignment FOREIGN KEY (assignment_id) REFERENCES cls_assignments(id) ON DELETE CASCADE,
+  CONSTRAINT fk_ar_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 101_create_ep_exams

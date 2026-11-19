@@ -21,4 +21,14 @@ return [
     'is_locked' => 'Too many tries. Ask your teacher, or try again in 15 minutes.', 'family' => 'Signing in at home with a family device?',
     'err_org' => 'Choose your school or club.', 'err_name' => 'Enter a class name (2–80 characters).', 'err_level' => 'Choose a level from the list.',
     'err_class' => 'That class isn’t available.', 'err_learner_name' => 'Use a first name or nickname (letters only).', 'err_duplicate' => 'There is already a learner with that name in this class — add an initial.',
+    // Assignments (step 1.7)
+    'module_n' => 'Module {n}', 'err_work' => 'Choose the topic or module to set.', 'err_due' => 'Choose a due date from today on, or leave it empty.',
+    'err_note' => 'Keep the note under 500 characters.', 'assignments_title' => 'Assignments',
+    'assignments_lead' => 'Set a StudyMate topic or a TechKids module for a class. A learner completes it by passing it (StudyMate: 80% in practice; TechKids: the module quiz); their best score shows here.',
+    'assign_class' => 'Class', 'assign_work' => 'Work', 'assign_due' => 'Due date (optional)', 'assign_note' => 'Note for learners (optional)',
+    'assign_submit' => 'Set the assignment', 'assign_created' => 'Assignment set. Your learners see it on their Assignments page.',
+    'assign_none' => 'No assignments yet for this class.', 'assign_no_classes' => 'Create a class first, then set work for it.',
+    'assign_done' => '{done} of {n} done', 'assign_due_on' => 'Due {date}', 'assign_no_due' => 'No due date', 'assign_learner' => 'Learner',
+    'assign_best' => 'Best score', 'assign_status' => 'Status', 'assign_complete' => 'Done', 'assign_started' => 'Started', 'assign_not_started' => 'Not started',
+    'assign_group_studymate' => 'StudyMate topics', 'assign_group_techkids' => 'TechKids modules', 'assign_results' => 'Results for {title}',
 ];
