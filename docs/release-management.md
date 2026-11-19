@@ -82,7 +82,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 |---|---|---|---|---|
 | RM-01 | CI checks: lint, module rules, file plan, dependency audit | ✅ | 0.2 | `.github/workflows/ci.yml` · `scripts/check-architecture.php` |
 | RM-02 | Applied migrations can't change (compared with the PR base) | ✅ | 0.3 | `scripts/check-architecture.php` |
-| RM-03 | Generated docs must be current | ✅ | 0.2 | `scripts/db-docs.php` · `scripts/functionality-summary.php` · `scripts/content-tracker.php` |
+| RM-03 | Generated docs must be current | ✅ | 0.2 | `scripts/db-docs.php` · `scripts/functionality-summary.php` · `scripts/content-tracker.php` · `scripts/ideal-file-set.php` |
 | RM-04 | Tests, journeys and accessibility on every pull request | ✅ | 0.5 | `scripts/smoke-test.php` · `scripts/auth-smoke.php` · `scripts/a11y-check.js` |
 | RM-05 | Docs build maps tell the truth | ✅ | 0.2 | `tests/Unit/DocsBuildMapTest.php` · `includes/docs_functions.php` |
 | RM-06 | Feature switches with `feature_on()` | ✅ | 0.3 | `includes/features_functions.php` · `database/seeds/reference/feature_switches.sql` |

@@ -6,6 +6,13 @@
 ## Unreleased
 
 ### Added
+- **StudyMate:** placement test that builds your roadmap; roadmaps that tick off as you learn; spaced review that brings questions back before you forget them.
+- **Assignments and rewards:** teachers set topics or modules for a class and see each learner's best score; learners see their work, XP, level and badges.
+- **ExamPrep mocks:** timed CBT practice that feels like the real thing (one question at a time, flags, autosave, server clock) with a report of what to revise.
+- **MindGames:** chess against the computer at three levels, checkmate puzzles, and Q-Maths Quest — no chat, no strangers.
+- **Library and reader**, **TechKids project boards** and **portfolio**.
+- **Lesson plans and resources** for teachers and tutors: plans drafted from any StudyMate topic, and printable worksheets for every lesson.
+- **Ideal file set** (`docs/ideal-file-set.md`, generated): every planned file with its status and the files still needed.
 - **Content tracker** (`docs/content-tracker.md`, generated): every subject, course, topic and module with its current title and how complete it is, for all modules; updated with `composer content` and checked in CI.
 - **Build maps in the spec docs:** each canonical spec doc ends with its requirements, marked built, partly built or planned with the build step and the files that deliver them; a test keeps every "built" claim true, and the functionality summary shows spec coverage per doc.
 - **Runbooks** for every alert and routine task (23 files in `docs/runbooks/`).

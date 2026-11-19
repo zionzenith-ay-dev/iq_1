@@ -316,6 +316,23 @@
 
 ---
 
+#### PL-020 — Student and tutor files for all activities; the ideal file set
+
+**Prompt:** now ensure you create all the needed student and tutor files for all activities, and then list all other files needed in the ideal doc. *(Clarified: build every learner and tutor activity that works on today's stack; keep the ones that need new servers as clear "coming" pages; write a new generated ideal-file-set doc.)*
+
+**Interpretation and assumptions**
+- Every activity already had its planned files as scaffold placeholders, so "create the files" = make them real: pages, handlers, functions, tables (placeholder migrations filled), copy, tests and journeys.
+- Built in build order, one push each: StudyMate placement test, roadmaps and spaced review (1.2); assignments, XP, levels and badges (1.4, 1.7); ExamPrep mocks, CBT simulator and report (2.1); chess against the computer, puzzles and Q-Maths Quest (2.2); library and reader, project boards and portfolio (2.7, 1.3); lesson plans and resources for tutors and teachers (2.4).
+- Kept as working "coming" pages because they need infrastructure or content not yet built: AI helper (2.3), labs and code lab (content and sandbox), leagues and tournaments (realtime), Q-Code, word tiles, Q-Lang (3.3), Olympiad contests (3.1).
+- Designs follow the stack: server-authoritative and no-JavaScript-first (the chess board, CBT and project board work by keyboard and screen reader); topic-level tables until the skill graph exists, with each deviation from DATABASE.md written in the migration header.
+- "The ideal doc" = `docs/ideal-file-set.md`, generated from the plan (`scaffold.py` → `docs/file-plan.tsv`) and the files on disk: every file by role and area with its real status, the files still needed with step and purpose, and files that exist outside the plan (82 found and added to the plan).
+
+**Verification:** PHPUnit 610+ tests (chess perft against published counts; every seeded puzzle checked by the engine); journey checks for every new activity; accessibility 189 page views; architecture check; scaffold 1,553/1,553; all generated-doc checks; CI green after each push.
+
+**Outputs:** commits `2013a5b` … this one
+
+---
+
 #### PL-019 — Content tracking doc
 
 **Prompt:** now write the content tracking doc — ensure all modules are included with the current content titles and the level of completeness, in a clean, clear format.

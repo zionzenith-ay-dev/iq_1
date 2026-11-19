@@ -55,10 +55,12 @@
         "sms:last": "@php scripts/dev/sms-last.php",
         "summary": "@php scripts/functionality-summary.php",
         "content": "@php scripts/content-tracker.php",
+        "files": "@php scripts/ideal-file-set.php",
         "docs:generated": [
             "@php scripts/db-docs.php",
             "@php scripts/functionality-summary.php",
-            "@php scripts/content-tracker.php"
+            "@php scripts/content-tracker.php",
+            "@php scripts/ideal-file-set.php"
         ]
     },
     "scripts-descriptions": {
@@ -79,6 +81,7 @@
         "env": "Create .env from .env.example with a random APP_KEY (no database needed)",
         "arch": "Module rules: SQL only in includes/, table prefixes, ? placeholders, WHERE on UPDATE/DELETE (add -- --base=origin/main to check migrations)",
         "sms:last": "LOCAL ONLY: show the newest SMS from storage/sms (SMS_DRIVER=log), e.g. a phone sign-in code",
+        "files": "Regenerate docs/ideal-file-set.md (every planned file, its status, and what is still needed) — run after python3 scaffold.py",
         "content": "Regenerate docs/content-tracker.md (every module's titles and how complete each is) — run after adding content",
         "summary": "Regenerate docs/functionality-summary.md (content, catalogue and page status counts) — run after adding content or pages",
         "docs:generated": "Regenerate the data dictionary and functionality summary from a freshly migrated and seeded database"

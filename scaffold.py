@@ -7,7 +7,7 @@ It creates every folder and file the SaaS needs, each filled with a PLACEHOLDER
 markers), never real implementation code. Existing files are never overwritten.
 
 Generated docs (always rewritten, never edit by hand):
-  docs/file-structure.md, docs/dev-stages.md,
+  docs/file-plan.tsv, docs/file-structure.md, docs/dev-stages.md,
   docs/dashboards.csv, docs/dashboards-backend.csv
 
 Usage:
@@ -635,6 +635,38 @@ for f, d in [("README", "Resource Hub catalogue policy"), ("ebooks/README", "IQS
 for f, d in [("ebooks/sample-times-tables-adventure", "Sample eBook: Times Tables Adventure"), ("eworkbooks/sample-jss1-maths-workbook", "Sample eWorkbook: JSS 1 Mathematics")]:
     add(f"content/resource-hub/{f}/book.json", "content", 2, "2.7", d)
 add("content/curriculum/skill-graph/README.md", "content", 1, "1.1", "Unified skill graph and framework mappings")
+for _sj in sorted((ROOT / "content/studymate").glob("*/*/subject.json")):
+    add(_sj.relative_to(ROOT).as_posix(), "content", 1, "1.1", f"StudyMate subject: {_sj.parent.parent.name} / {_sj.parent.name.replace('-', ' ')}")
+for _tj in sorted((ROOT / "content/techkids").glob("*/course.json")):
+    add(_tj.relative_to(ROOT).as_posix(), "content", 1, "1.3", f"TechKids course: {_tj.parent.name.replace('-', ' ')}")
+
+# Files built after the first plan (kept here so the plan stays complete; docs/ideal-file-set.md lists any that are not)
+for path, kind, phase, step, desc in [
+    ("database/seeds/demo/tutoring_samples.sql", "seed", 4, "4.x", "Demo tutoring bookings, sessions and reviews"),
+    ("includes/tutoring_functions.php", "include", 4, "4.x", "Live tutoring sessions: schedule, complete, cancel, rate"),
+    ("public/errors/_error.php", "template", 0, "0.5", "Shared error page layout (403, 404, 419, 500, 503)"),
+    ("public/legal/_legal.php", "template", 0, "0.6", "Shared legal page layout"),
+    ("public/studymate/_level.php", "template", 0, "0.6", "Shared StudyMate level page"),
+    ("scripts/a11y-check.js", "script", 0, "0.5", "Accessibility check (axe-core in Playwright): roles, phone width, dark mode"),
+    ("scripts/dev/sms-last.php", "script", 0, "0.7", "Show the newest SMS from the local log driver"),
+    ("scripts/ideal-file-set.php", "script", 0, "0.2", "Generate the ideal file set (every planned file and its status)"),
+    ("templates/partials/audience.php", "template", 0, "0.6", "Who a page is for"),
+    ("templates/partials/checklist.php", "template", 0, "0.6", "Tick list"),
+    ("templates/partials/cta.php", "template", 0, "0.6", "Call to action band"),
+    ("templates/partials/faq.php", "template", 0, "0.6", "Questions and answers"),
+    ("templates/partials/feature-grid.php", "template", 0, "0.6", "Feature grid"),
+    ("templates/partials/field.php", "template", 0, "0.5", "Form field with label, hint and error"),
+    ("templates/partials/nav-links.php", "template", 0, "0.6", "Navigation links"),
+    ("templates/partials/plan-includes.php", "template", 0, "0.9", "What a plan includes"),
+    ("templates/partials/resource-card.php", "template", 0, "0.6", "Resource Hub item card"),
+    ("templates/partials/section-head.php", "template", 0, "0.6", "Section heading with lead"),
+    ("templates/partials/steps.php", "template", 0, "0.6", "Numbered steps"),
+    ("templates/sections/module-landing.php", "template", 0, "0.6", "Module landing page layout"),
+    ("tests/Unit/DocsBuildMapTest.php", "test", 0, "0.2", "Build maps in the spec docs match the code"),
+    ("tests/Unit/DocsConsistencyTest.php", "test", 0, "0.2", "Docs match the price book, course counts and the header rule"),
+    ("tests/Unit/TutoringFunctionsTest.php", "test", 4, "4.x", "Unit tests for tutoring sessions"),
+]:
+    add(path, kind, phase, step, desc)
 
 # --------------------------------------------------------------------------------------
 # 8. Services, AI gateway, scripts, tests, infra, docs, root files
@@ -1061,7 +1093,16 @@ def gen_dashboards(backend: bool) -> str:
     return "\n".join(rows) + "\n"
 
 
+def gen_file_plan() -> str:
+    """Machine-readable plan for scripts/ideal-file-set.php: path, kind, phase, step, purpose (tab-separated)."""
+    rows = ["path\tkind\tphase\tstep\tpurpose"]
+    for e in sorted(ENTRIES, key=lambda e: e.path):
+        rows.append("\t".join([e.path, e.kind, str(e.phase), e.step, e.desc.replace("\t", " ").replace("\n", " ")]))
+    return "\n".join(rows) + "\n"
+
+
 GENERATED = {
+    "docs/file-plan.tsv": gen_file_plan,
     "docs/file-structure.md": gen_file_structure,
     "docs/dev-stages.md": gen_dev_stages,
     "docs/dashboards.csv": lambda: gen_dashboards(False),

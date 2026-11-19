@@ -1,0 +1,1554 @@
+path	kind	phase	step	purpose
+.editorconfig	editorconfig	0	0.2	Editor settings
+.env.example	env	0	0.2	Environment variables (no secrets)
+.gitignore	gitignore	0	0.2	Git ignore rules
+.php-cs-fixer.dist.php	include	0	0.2	Code style configuration
+Makefile	text	0	0.2	Shortcuts: up, down, migrate, seed, smoke, lint
+ai-gateway/evals/african-languages/README.md	doc	2	2.3	Eval set: african-languages
+ai-gateway/evals/answer-leak/README.md	doc	2	2.3	Eval set: answer-leak
+ai-gateway/evals/code-feedback/README.md	doc	2	2.3	Eval set: code-feedback
+ai-gateway/evals/hint-quality/README.md	doc	2	2.3	Eval set: hint-quality
+ai-gateway/evals/safety-core/README.md	doc	2	2.3	Eval set: safety-core
+ai-gateway/evals/tutor-eng/README.md	doc	2	2.3	Eval set: tutor-eng
+ai-gateway/evals/tutor-math/README.md	doc	2	2.3	Eval set: tutor-math
+ai-gateway/finetune/README.md	doc	2	2.3	LoRA / DPO fine-tuning pipeline (no learner data by default)
+ai-gateway/includes/guard_functions.php	include	2	2.3	Input/output safety guards
+ai-gateway/includes/metering_functions.php	include	2	2.3	Quotas and ai_usage
+ai-gateway/includes/prompt_functions.php	include	2	2.3	Render versioned prompt templates
+ai-gateway/includes/rag_functions.php	include	2	2.3	Retrieval from MariaDB VECTOR
+ai-gateway/includes/router_functions.php	include	2	2.3	Route feature → self-hosted model deployment
+ai-gateway/prompts/code.feedback.txt	prompt	2	2.3	Prompt template code.feedback (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/content.distractors.txt	prompt	2	2.3	Prompt template content.distractors (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/content.item_draft.txt	prompt	2	2.3	Prompt template content.item_draft (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/ednet.appraisal_summary.txt	prompt	2	3.4	Prompt template ednet.appraisal_summary (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/ednet.lesson_plan.txt	prompt	2	2.3	Prompt template ednet.lesson_plan (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/ednet.report_comment.txt	prompt	2	2.3	Prompt template ednet.report_comment (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/essay.feedback.txt	prompt	2	2.3	Prompt template essay.feedback (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/hint.ladder.txt	prompt	2	2.3	Prompt template hint.ladder (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/homework.explain.txt	prompt	2	2.3	Prompt template homework.explain (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/qlang.coach.txt	prompt	2	2.3	Prompt template qlang.coach (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/report.parent_weekly.txt	prompt	2	2.3	Prompt template report.parent_weekly (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/safety.classify.txt	prompt	2	2.3	Prompt template safety.classify (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/safety.supportive_reply.txt	prompt	2	2.3	Prompt template safety.supportive_reply (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/sys.base_child_safety.txt	prompt	2	2.3	Prompt template sys.base_child_safety (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/translate.draft.txt	prompt	2	2.3	Prompt template translate.draft (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/prompts/tutor.socratic.txt	prompt	2	2.3	Prompt template tutor.socratic (text in docs/PROMPT_LOG.md Part B)
+ai-gateway/public/index.php	service	2	2.3	AI gateway entry (private network only)
+ai-gateway/serving/code-llm.yaml	yaml	2	2.3	vLLM / model-server config: code-llm (open-weight, licence in register)
+ai-gateway/serving/embeddings.yaml	yaml	2	2.3	vLLM / model-server config: embeddings (open-weight, licence in register)
+ai-gateway/serving/fast-llm.yaml	yaml	2	2.3	vLLM / model-server config: fast-llm (open-weight, licence in register)
+ai-gateway/serving/licence-register.md	doc	2	2.3	Model licence register (commercial use only)
+ai-gateway/serving/safety-classifier.yaml	yaml	2	2.3	vLLM / model-server config: safety-classifier (open-weight, licence in register)
+ai-gateway/serving/speech-to-text.yaml	yaml	2	2.3	vLLM / model-server config: speech-to-text (open-weight, licence in register)
+ai-gateway/serving/text-to-speech.yaml	yaml	2	2.3	vLLM / model-server config: text-to-speech (open-weight, licence in register)
+ai-gateway/serving/tutor-llm.yaml	yaml	2	2.3	vLLM / model-server config: tutor-llm (open-weight, licence in register)
+ai-gateway/serving/vision-ocr.yaml	yaml	2	2.3	vLLM / model-server config: vision-ocr (open-weight, licence in register)
+composer.json	composer	0	0.2	PHP dependencies (no framework)
+config/ai.php	config	0	0.2	Internal self-hosted AI gateway endpoint only — no third-party AI APIs
+config/app.php	config	0	0.2	App name, URLs, environment
+config/auth.php	config	0	0.2	Sign-in rules, token lifetimes, OAuth providers
+config/bands.php	config	0	0.2	Age bands 5–7, 8–11, 12–14, 15–18
+config/dashboards.json	json	0	0.8	Roles → sidebar groups → dashboard pages (single source of truth)
+config/database.php	config	0	0.2	MariaDB primary/replica
+config/features.php	config	0	0.2	Default feature switches
+config/mail.php	config	0	0.2	Email transport
+config/messaging.php	config	0	0.2	SMS (Termii) and WhatsApp
+config/payments.php	config	0	0.2	Paystack, Flutterwave, Stripe keys (env only)
+config/redis.php	config	0	0.2	Redis
+config/roles.php	config	0	0.2	Roles and permissions
+config/security.php	config	0	0.2	CSP, session, rate limits
+config/storage.php	config	0	0.2	Object storage buckets
+content/curriculum/skill-graph/README.md	content	1	1.1	Unified skill graph and framework mappings
+content/ednet/cpd/ai-in-the-classroom/README.md	content	2	2.4	EdNet CPD course: Ai In The Classroom
+content/ednet/cpd/ai-in-the-classroom/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/assessment-and-marking/README.md	content	2	2.4	EdNet CPD course: Assessment And Marking
+content/ednet/cpd/assessment-and-marking/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/classroom-management/README.md	content	2	2.4	EdNet CPD course: Classroom Management
+content/ednet/cpd/classroom-management/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/differentiated-instruction/README.md	content	2	2.4	EdNet CPD course: Differentiated Instruction
+content/ednet/cpd/differentiated-instruction/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/effective-management-essentials/README.md	content	2	2.4	EdNet course: Effective Management Essentials
+content/ednet/cpd/effective-management-essentials/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/effective-school-leadership/README.md	content	2	2.4	EdNet course: Effective School Leadership
+content/ednet/cpd/effective-school-leadership/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/inclusive-classroom-strategies/README.md	content	2	2.4	EdNet course: Inclusive Classroom Strategies
+content/ednet/cpd/inclusive-classroom-strategies/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/lesson-planning-that-works/README.md	content	2	2.4	EdNet course: Lesson Planning That Works
+content/ednet/cpd/lesson-planning-that-works/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/online-safety-for-families/README.md	content	2	2.4	EdNet course: Online Safety For Families
+content/ednet/cpd/online-safety-for-families/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/positive-discipline-at-home/README.md	content	2	2.4	EdNet course: Positive Discipline At Home
+content/ednet/cpd/positive-discipline-at-home/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/running-a-safe-childrens-home/README.md	content	2	2.4	EdNet course: Running A Safe Childrens Home
+content/ednet/cpd/running-a-safe-childrens-home/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/safeguarding-essentials/README.md	content	2	2.4	EdNet CPD course: Safeguarding Essentials
+content/ednet/cpd/safeguarding-essentials/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/school-operations-and-finance/README.md	content	2	2.4	EdNet course: School Operations And Finance
+content/ednet/cpd/school-operations-and-finance/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/staff-appraisal-and-development/README.md	content	2	2.4	EdNet course: Staff Appraisal And Development
+content/ednet/cpd/staff-appraisal-and-development/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/supporting-autism-and-adhd/README.md	content	2	2.4	EdNet course: Supporting Autism And Adhd
+content/ednet/cpd/supporting-autism-and-adhd/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/supporting-learning-at-home/README.md	content	2	2.4	EdNet course: Supporting Learning At Home
+content/ednet/cpd/supporting-learning-at-home/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/teacher-productivity/README.md	content	2	2.4	EdNet course: Teacher Productivity
+content/ednet/cpd/teacher-productivity/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/teaching-coding/README.md	content	2	2.4	EdNet CPD course: Teaching Coding
+content/ednet/cpd/teaching-coding/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/trauma-informed-care/README.md	content	2	2.4	EdNet course: Trauma Informed Care
+content/ednet/cpd/trauma-informed-care/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/cpd/understanding-sen/README.md	content	2	2.4	EdNet course: Understanding Sen
+content/ednet/cpd/understanding-sen/course.json	text	2	2.4	EdNet course content (lessons, quizzes)
+content/ednet/resources/README.md	content	2	2.4	EdNet resource library structure
+content/examprep/a-level/README.md	content	2	2.1	ExamPrep exam: A-Level (StudyMate level: a-level)
+content/examprep/bece/README.md	content	2	2.1	ExamPrep exam: BECE (StudyMate level: middle-school)
+content/examprep/common-entrance/README.md	content	2	2.1	ExamPrep exam: Common Entrance (NCEE) (StudyMate level: elementary)
+content/examprep/igcse/README.md	content	2	2.1	ExamPrep exam: IGCSE / GCSE (StudyMate level: high-school)
+content/examprep/jamb-utme/README.md	content	2	2.1	ExamPrep exam: JAMB UTME (CBT) (StudyMate level: high-school)
+content/examprep/neco-ssce/README.md	content	2	2.1	ExamPrep exam: NECO SSCE (StudyMate level: high-school)
+content/examprep/post-utme/README.md	content	2	2.1	ExamPrep exam: Post-UTME (StudyMate level: high-school)
+content/examprep/sat/README.md	content	2	2.1	ExamPrep exam: SAT (StudyMate level: high-school)
+content/examprep/waec-wassce/README.md	content	2	2.1	ExamPrep exam: WAEC WASSCE (StudyMate level: high-school)
+content/mindgames/chess/README.md	content	2	2.2	MindGames content: Chess
+content/mindgames/qcode/README.md	content	3	3.3	MindGames content: Q-Code Quest
+content/mindgames/qlang/README.md	content	3	3.3	MindGames content: Q-Lang
+content/mindgames/qmaths/README.md	content	2	2.2	MindGames content: Q-Maths Quest
+content/mindgames/words/README.md	content	3	3.3	MindGames content: Word-tile game (original IQSkool game)
+content/olympiad/README.md	content	3	3.1	Olympiad seasons, problem sets and rules
+content/resource-hub/README.md	content	2	2.7	Resource Hub catalogue policy
+content/resource-hub/affiliates/README.md	content	2	2.7	Affiliate partner programme
+content/resource-hub/ebooks/README.md	content	2	2.7	IQSkool eBooks and eWorkbooks plan
+content/resource-hub/ebooks/sample-times-tables-adventure/book.json	content	2	2.7	Sample eBook: Times Tables Adventure
+content/resource-hub/eworkbooks/sample-jss1-maths-workbook/book.json	content	2	2.7	Sample eWorkbook: JSS 1 Mathematics
+content/resource-hub/software/README.md	content	2	2.7	Software and ed-tools (own and affiliate)
+content/studymate/a-level/README.md	content	1	1.1	StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
+content/studymate/a-level/biology/README.md	content	2	2.1	StudyMate A-Level subject: Biology
+content/studymate/a-level/biology/subject.json	content	1	1.1	StudyMate subject: a-level / biology
+content/studymate/a-level/chemistry/README.md	content	2	2.1	StudyMate A-Level subject: Chemistry
+content/studymate/a-level/chemistry/subject.json	content	1	1.1	StudyMate subject: a-level / chemistry
+content/studymate/a-level/computer-science/README.md	content	2	2.1	StudyMate A-Level subject: Computer Science
+content/studymate/a-level/computer-science/subject.json	content	1	1.1	StudyMate subject: a-level / computer science
+content/studymate/a-level/economics/README.md	content	2	2.1	StudyMate A-Level subject: Economics
+content/studymate/a-level/economics/subject.json	content	1	1.1	StudyMate subject: a-level / economics
+content/studymate/a-level/english-literature/README.md	content	2	2.1	StudyMate A-Level subject: English Literature
+content/studymate/a-level/english-literature/subject.json	content	1	1.1	StudyMate subject: a-level / english literature
+content/studymate/a-level/further-mathematics/README.md	content	2	2.1	StudyMate A-Level subject: Further Mathematics
+content/studymate/a-level/further-mathematics/subject.json	content	1	1.1	StudyMate subject: a-level / further mathematics
+content/studymate/a-level/mathematics/README.md	content	2	2.1	StudyMate A-Level subject: Mathematics
+content/studymate/a-level/mathematics/subject.json	content	1	1.1	StudyMate subject: a-level / mathematics
+content/studymate/a-level/physics/README.md	content	2	2.1	StudyMate A-Level subject: Physics
+content/studymate/a-level/physics/subject.json	content	1	1.1	StudyMate subject: a-level / physics
+content/studymate/elementary/README.md	content	1	1.1	StudyMate level: Elementary (Nursery 3 – Primary 6, ages 5–11)
+content/studymate/elementary/basic-science-technology/README.md	content	1	1.1	StudyMate Elementary subject: Basic Science Technology
+content/studymate/elementary/basic-science-technology/subject.json	content	1	1.1	StudyMate subject: elementary / basic science technology
+content/studymate/elementary/english-language/README.md	content	1	1.1	StudyMate Elementary subject: English Language
+content/studymate/elementary/english-language/subject.json	content	1	1.1	StudyMate subject: elementary / english language
+content/studymate/elementary/mathematics/README.md	content	1	1.1	StudyMate Elementary subject: Mathematics
+content/studymate/elementary/mathematics/subject.json	content	1	1.1	StudyMate subject: elementary / mathematics
+content/studymate/elementary/quantitative-reasoning/README.md	content	1	1.1	StudyMate Elementary subject: Quantitative Reasoning
+content/studymate/elementary/quantitative-reasoning/subject.json	content	1	1.1	StudyMate subject: elementary / quantitative reasoning
+content/studymate/elementary/social-studies/README.md	content	1	1.1	StudyMate Elementary subject: Social Studies
+content/studymate/elementary/social-studies/subject.json	content	1	1.1	StudyMate subject: elementary / social studies
+content/studymate/elementary/verbal-reasoning/README.md	content	1	1.1	StudyMate Elementary subject: Verbal Reasoning
+content/studymate/elementary/verbal-reasoning/subject.json	content	1	1.1	StudyMate subject: elementary / verbal reasoning
+content/studymate/high-school/README.md	content	1	1.1	StudyMate level: High School (SSS 1–3, ages 14–18)
+content/studymate/high-school/accounting/README.md	content	2	2.1	StudyMate High School subject: Accounting
+content/studymate/high-school/accounting/subject.json	content	1	1.1	StudyMate subject: high-school / accounting
+content/studymate/high-school/agricultural-science/README.md	content	2	2.1	StudyMate High School subject: Agricultural Science
+content/studymate/high-school/agricultural-science/subject.json	content	1	1.1	StudyMate subject: high-school / agricultural science
+content/studymate/high-school/biology/README.md	content	2	2.1	StudyMate High School subject: Biology
+content/studymate/high-school/biology/subject.json	content	1	1.1	StudyMate subject: high-school / biology
+content/studymate/high-school/chemistry/README.md	content	2	2.1	StudyMate High School subject: Chemistry
+content/studymate/high-school/chemistry/subject.json	content	1	1.1	StudyMate subject: high-school / chemistry
+content/studymate/high-school/civic-education/README.md	content	2	2.1	StudyMate High School subject: Civic Education
+content/studymate/high-school/civic-education/subject.json	content	1	1.1	StudyMate subject: high-school / civic education
+content/studymate/high-school/computer-science/README.md	content	2	2.1	StudyMate High School subject: Computer Science
+content/studymate/high-school/computer-science/subject.json	content	1	1.1	StudyMate subject: high-school / computer science
+content/studymate/high-school/economics/README.md	content	2	2.1	StudyMate High School subject: Economics
+content/studymate/high-school/economics/subject.json	content	1	1.1	StudyMate subject: high-school / economics
+content/studymate/high-school/english-language/README.md	content	2	2.1	StudyMate High School subject: English Language
+content/studymate/high-school/english-language/subject.json	content	1	1.1	StudyMate subject: high-school / english language
+content/studymate/high-school/further-mathematics/README.md	content	2	2.1	StudyMate High School subject: Further Mathematics
+content/studymate/high-school/further-mathematics/subject.json	content	1	1.1	StudyMate subject: high-school / further mathematics
+content/studymate/high-school/geography/README.md	content	2	2.1	StudyMate High School subject: Geography
+content/studymate/high-school/geography/subject.json	content	1	1.1	StudyMate subject: high-school / geography
+content/studymate/high-school/government/README.md	content	2	2.1	StudyMate High School subject: Government
+content/studymate/high-school/government/subject.json	content	1	1.1	StudyMate subject: high-school / government
+content/studymate/high-school/literature-in-english/README.md	content	2	2.1	StudyMate High School subject: Literature In English
+content/studymate/high-school/literature-in-english/subject.json	content	1	1.1	StudyMate subject: high-school / literature in english
+content/studymate/high-school/mathematics/README.md	content	2	2.1	StudyMate High School subject: Mathematics
+content/studymate/high-school/mathematics/subject.json	content	1	1.1	StudyMate subject: high-school / mathematics
+content/studymate/high-school/physics/README.md	content	2	2.1	StudyMate High School subject: Physics
+content/studymate/high-school/physics/subject.json	content	1	1.1	StudyMate subject: high-school / physics
+content/studymate/middle-school/README.md	content	1	1.1	StudyMate level: Middle School (JSS 1–3, ages 11–14)
+content/studymate/middle-school/basic-science/README.md	content	1	1.1	StudyMate Middle School subject: Basic Science
+content/studymate/middle-school/basic-science/subject.json	content	1	1.1	StudyMate subject: middle-school / basic science
+content/studymate/middle-school/basic-technology/README.md	content	1	1.1	StudyMate Middle School subject: Basic Technology
+content/studymate/middle-school/basic-technology/subject.json	content	1	1.1	StudyMate subject: middle-school / basic technology
+content/studymate/middle-school/business-studies/README.md	content	1	1.1	StudyMate Middle School subject: Business Studies
+content/studymate/middle-school/business-studies/subject.json	content	1	1.1	StudyMate subject: middle-school / business studies
+content/studymate/middle-school/computer-studies/README.md	content	1	1.1	StudyMate Middle School subject: Computer Studies
+content/studymate/middle-school/computer-studies/subject.json	content	1	1.1	StudyMate subject: middle-school / computer studies
+content/studymate/middle-school/english-language/README.md	content	1	1.1	StudyMate Middle School subject: English Language
+content/studymate/middle-school/english-language/subject.json	content	1	1.1	StudyMate subject: middle-school / english language
+content/studymate/middle-school/french/README.md	content	1	1.1	StudyMate Middle School subject: French
+content/studymate/middle-school/french/subject.json	content	1	1.1	StudyMate subject: middle-school / french
+content/studymate/middle-school/mathematics/README.md	content	1	1.1	StudyMate Middle School subject: Mathematics
+content/studymate/middle-school/mathematics/subject.json	content	1	1.1	StudyMate subject: middle-school / mathematics
+content/studymate/middle-school/social-studies/README.md	content	1	1.1	StudyMate Middle School subject: Social Studies
+content/studymate/middle-school/social-studies/subject.json	content	1	1.1	StudyMate subject: middle-school / social studies
+content/techkids/ai-engineering/README.md	content	3	3.2	TechKids course: AI Engineering
+content/techkids/ai-engineering/course.json	content	1	1.3	TechKids course: ai engineering
+content/techkids/app-design/README.md	content	1	1.3	TechKids course: App Design (UI/UX and prototyping)
+content/techkids/app-design/course.json	content	1	1.3	TechKids course: app design
+content/techkids/business-development/README.md	content	1	1.3	TechKids course: Business Development and Entrepreneurship
+content/techkids/business-development/course.json	content	1	1.3	TechKids course: business development
+content/techkids/business-intelligence/README.md	content	3	3.2	TechKids course: Business Intelligence (Power BI-style dashboards)
+content/techkids/business-intelligence/course.json	content	1	1.3	TechKids course: business intelligence
+content/techkids/cloud-computing/README.md	content	3	3.2	TechKids course: Cloud Computing
+content/techkids/cloud-computing/course.json	content	1	1.3	TechKids course: cloud computing
+content/techkids/computer-literacy/README.md	content	1	1.3	TechKids course: Computer Literacy and Microsoft Office
+content/techkids/computer-literacy/course.json	content	1	1.3	TechKids course: computer literacy
+content/techkids/cybersecurity/README.md	content	3	3.2	TechKids course: Cybersecurity
+content/techkids/cybersecurity/course.json	content	1	1.3	TechKids course: cybersecurity
+content/techkids/data-analysis/README.md	content	1	1.3	TechKids course: Data Analysis (spreadsheets to dashboards)
+content/techkids/data-analysis/course.json	content	1	1.3	TechKids course: data analysis
+content/techkids/data-science/README.md	content	3	3.2	TechKids course: Data Science
+content/techkids/data-science/course.json	content	1	1.3	TechKids course: data science
+content/techkids/digital-marketing/README.md	content	1	1.3	TechKids course: Digital Marketing for Young Entrepreneurs
+content/techkids/digital-marketing/course.json	content	1	1.3	TechKids course: digital marketing
+content/techkids/game-development/README.md	content	3	3.2	TechKids course: Game Development
+content/techkids/game-development/course.json	content	1	1.3	TechKids course: game development
+content/techkids/graphics-design/README.md	content	1	1.3	TechKids course: Graphics Design
+content/techkids/graphics-design/course.json	content	1	1.3	TechKids course: graphics design
+content/techkids/iot-and-robotics/README.md	content	3	3.2	TechKids course: IoT and Robotics (virtual and kits)
+content/techkids/iot-and-robotics/course.json	content	1	1.3	TechKids course: iot and robotics
+content/techkids/java/README.md	content	3	3.2	TechKids course: Java Programming
+content/techkids/java/course.json	content	1	1.3	TechKids course: java
+content/techkids/media-production/README.md	content	1	1.3	TechKids course: Media Production (video, audio, animation)
+content/techkids/media-production/course.json	content	1	1.3	TechKids course: media production
+content/techkids/mobile-app-development/README.md	content	3	3.2	TechKids course: Mobile App Development
+content/techkids/mobile-app-development/course.json	content	1	1.3	TechKids course: mobile app development
+content/techkids/networking/README.md	content	3	3.2	TechKids course: Computer Networking
+content/techkids/networking/course.json	content	1	1.3	TechKids course: networking
+content/techkids/project-management/README.md	content	1	1.3	TechKids course: Project Management
+content/techkids/project-management/course.json	content	1	1.3	TechKids course: project management
+content/techkids/python/README.md	content	1	1.3	TechKids course: Python Programming
+content/techkids/python/course.json	content	1	1.3	TechKids course: python
+content/techkids/scratch/README.md	content	1	1.3	TechKids course: Scratch Programming
+content/techkids/scratch/course.json	content	1	1.3	TechKids course: scratch
+content/techkids/sysadmin/README.md	content	3	3.2	TechKids course: System Administration (Linux and servers)
+content/techkids/sysadmin/course.json	content	1	1.3	TechKids course: sysadmin
+content/techkids/web-design/README.md	content	1	1.3	TechKids course: Web Design (HTML, CSS, JavaScript)
+content/techkids/web-design/course.json	content	1	1.3	TechKids course: web design
+content/techkids/web3/README.md	content	3	3.2	TechKids course: Web3 (blockchain, smart contracts, dApps)
+content/techkids/web3/course.json	content	1	1.3	TechKids course: web3
+database/install.sql	sqlgen	0	0.4	Generated install script
+database/migrations/001_create_sys_migrations.sql	migration	0	0.4	Create table sys_migrations
+database/migrations/002_create_sys_outbox.sql	migration	0	0.4	Create table sys_outbox
+database/migrations/003_create_sys_inbox_dedup.sql	migration	0	0.4	Create table sys_inbox_dedup
+database/migrations/004_create_sys_idempotency_keys.sql	migration	0	0.4	Create table sys_idempotency_keys
+database/migrations/005_create_sys_feature_switches.sql	migration	0	0.4	Create table sys_feature_switches
+database/migrations/006_create_sys_jobs_failed.sql	migration	0	0.4	Create table sys_jobs_failed
+database/migrations/007_create_aud_audit_log.sql	migration	0	0.4	Create table aud_audit_log
+database/migrations/008_create_acc_users.sql	migration	0	0.4	Create table acc_users
+database/migrations/009_create_acc_credentials.sql	migration	0	0.4	Create table acc_credentials
+database/migrations/010_create_acc_oauth_identities.sql	migration	0	0.4	Create table acc_oauth_identities
+database/migrations/011_create_acc_learner_logins.sql	migration	0	0.4	Create table acc_learner_logins
+database/migrations/012_create_acc_devices.sql	migration	0	0.4	Create table acc_devices
+database/migrations/013_create_acc_otp_challenges.sql	migration	0	0.4	Create table acc_otp_challenges
+database/migrations/014_create_acc_mfa_factors.sql	migration	0	0.4	Create table acc_mfa_factors
+database/migrations/015_create_org_organizations.sql	migration	0	0.4	Create table org_organizations
+database/migrations/016_create_org_memberships.sql	migration	0	0.4	Create table org_memberships
+database/migrations/017_create_org_invitations.sql	migration	0	0.4	Create table org_invitations
+database/migrations/018_create_org_join_codes.sql	migration	0	0.4	Create table org_join_codes
+database/migrations/019_create_org_seat_allocations.sql	migration	0	0.4	Create table org_seat_allocations
+database/migrations/020_create_prf_learner_profiles.sql	migration	0	0.4	Create table prf_learner_profiles
+database/migrations/021_create_prf_curriculum_profiles.sql	migration	0	0.4	Create table prf_curriculum_profiles
+database/migrations/022_create_prf_guardian_links.sql	migration	0	0.4	Create table prf_guardian_links
+database/migrations/023_create_prf_accessibility_settings.sql	migration	0	0.4	Create table prf_accessibility_settings
+database/migrations/024_create_prf_wellbeing_settings.sql	migration	0	0.4	Create table prf_wellbeing_settings
+database/migrations/025_create_cns_policy_versions.sql	migration	0	0.4	Create table cns_policy_versions
+database/migrations/026_create_cns_consents.sql	migration	0	0.4	Create table cns_consents
+database/migrations/027_create_cns_consent_events.sql	migration	0	0.4	Create table cns_consent_events
+database/migrations/028_create_cat_regions.sql	migration	0	0.9	Create table cat_regions
+database/migrations/029_create_cat_products.sql	migration	0	0.9	Create table cat_products
+database/migrations/030_create_cat_prices.sql	migration	0	0.9	Create table cat_prices
+database/migrations/031_create_cat_tax_rates.sql	migration	0	0.9	Create table cat_tax_rates
+database/migrations/032_create_cat_promotions.sql	migration	0	0.9	Create table cat_promotions
+database/migrations/033_create_bil_customers.sql	migration	0	0.9	Create table bil_customers
+database/migrations/034_create_bil_subscriptions.sql	migration	0	0.9	Create table bil_subscriptions
+database/migrations/035_create_bil_subscription_items.sql	migration	0	0.9	Create table bil_subscription_items
+database/migrations/036_create_bil_invoices.sql	migration	0	0.9	Create table bil_invoices
+database/migrations/037_create_bil_invoice_lines.sql	migration	0	0.9	Create table bil_invoice_lines
+database/migrations/038_create_bil_payments.sql	migration	0	0.9	Create table bil_payments
+database/migrations/039_create_bil_refunds.sql	migration	0	0.9	Create table bil_refunds
+database/migrations/040_create_bil_provider_events.sql	migration	0	0.9	Create table bil_provider_events
+database/migrations/041_create_bil_ledger_entries.sql	migration	0	0.9	Create table bil_ledger_entries
+database/migrations/042_create_bil_entitlements.sql	migration	0	0.9	Create table bil_entitlements
+database/migrations/043_create_sg_reports.sql	migration	0	0.10	Create table sg_reports
+database/migrations/044_create_sg_cases.sql	migration	0	0.10	Create table sg_cases
+database/migrations/045_create_sg_case_actions.sql	migration	0	0.10	Create table sg_case_actions
+database/migrations/046_create_sg_blocks.sql	migration	0	0.10	Create table sg_blocks
+database/migrations/047_create_sg_moderation_queue.sql	migration	0	0.10	Create table sg_moderation_queue
+database/migrations/048_create_sup_tickets.sql	migration	0	0.10	Create table sup_tickets
+database/migrations/049_create_sup_ticket_messages.sql	migration	0	0.10	Create table sup_ticket_messages
+database/migrations/050_create_cur_frameworks.sql	migration	1	1.1	Create table cur_frameworks
+database/migrations/051_create_cur_levels.sql	migration	1	1.1	Create table cur_levels
+database/migrations/052_create_cur_subjects.sql	migration	1	1.1	Create table cur_subjects
+database/migrations/053_create_cur_skills.sql	migration	1	1.1	Create table cur_skills
+database/migrations/054_create_cur_skill_prerequisites.sql	migration	1	1.1	Create table cur_skill_prerequisites
+database/migrations/055_create_cur_skill_framework_map.sql	migration	1	1.1	Create table cur_skill_framework_map
+database/migrations/056_create_cur_exam_specs.sql	migration	1	1.1	Create table cur_exam_specs
+database/migrations/057_create_cnt_lessons.sql	migration	1	1.1	Create table cnt_lessons
+database/migrations/058_create_cnt_lesson_versions.sql	migration	1	1.1	Create table cnt_lesson_versions
+database/migrations/059_create_cnt_items.sql	migration	1	1.1	Create table cnt_items
+database/migrations/060_create_cnt_item_versions.sql	migration	1	1.1	Create table cnt_item_versions
+database/migrations/061_create_cnt_item_skills.sql	migration	1	1.1	Create table cnt_item_skills
+database/migrations/062_create_cnt_item_exam_tags.sql	migration	1	1.1	Create table cnt_item_exam_tags
+database/migrations/063_create_cnt_labs.sql	migration	1	1.1	Create table cnt_labs
+database/migrations/064_create_cnt_media_assets.sql	migration	1	1.1	Create table cnt_media_assets
+database/migrations/065_create_cnt_content_packs.sql	migration	1	1.1	Create table cnt_content_packs
+database/migrations/066_create_sm_roadmaps.sql	migration	1	1.2	Create table sm_roadmaps
+database/migrations/067_create_sm_roadmap_steps.sql	migration	1	1.2	Create table sm_roadmap_steps
+database/migrations/068_create_sm_mastery_states.sql	migration	1	1.2	Create table sm_mastery_states
+database/migrations/069_create_sm_practice_sessions.sql	migration	1	1.2	Create table sm_practice_sessions
+database/migrations/070_create_sm_attempts.sql	migration	1	1.2	Create table sm_attempts
+database/migrations/071_create_sm_srs_cards.sql	migration	1	1.2	Create table sm_srs_cards
+database/migrations/072_create_tk_courses.sql	migration	1	1.3	Create table tk_courses
+database/migrations/073_create_tk_course_modules.sql	migration	1	1.3	Create table tk_course_modules
+database/migrations/074_create_tk_enrollments.sql	migration	1	1.3	Create table tk_enrollments
+database/migrations/075_create_tk_exercises.sql	migration	1	1.3	Create table tk_exercises
+database/migrations/076_create_tk_lab_runs.sql	migration	1	1.3	Create table tk_lab_runs
+database/migrations/077_create_tk_projects.sql	migration	1	1.3	Create table tk_projects
+database/migrations/078_create_tk_project_tasks.sql	migration	1	1.3	Create table tk_project_tasks
+database/migrations/079_create_tk_submissions.sql	migration	1	1.3	Create table tk_submissions
+database/migrations/080_create_tk_reviews.sql	migration	1	1.3	Create table tk_reviews
+database/migrations/081_create_tk_portfolio_items.sql	migration	1	1.3	Create table tk_portfolio_items
+database/migrations/082_create_tk_certificates.sql	migration	1	1.3	Create table tk_certificates
+database/migrations/083_create_gm_xp_ledger.sql	migration	1	1.4	Create table gm_xp_ledger
+database/migrations/084_create_gm_coin_ledger.sql	migration	1	1.4	Create table gm_coin_ledger
+database/migrations/085_create_gm_streaks.sql	migration	1	1.4	Create table gm_streaks
+database/migrations/086_create_gm_badges.sql	migration	1	1.4	Create table gm_badges
+database/migrations/087_create_gm_learner_badges.sql	migration	1	1.4	Create table gm_learner_badges
+database/migrations/088_create_gm_leagues.sql	migration	1	1.4	Create table gm_leagues
+database/migrations/089_create_gm_league_members.sql	migration	1	1.4	Create table gm_league_members
+database/migrations/090_create_gm_rules.sql	migration	1	1.4	Create table gm_rules
+database/migrations/091_create_ntf_templates.sql	migration	1	1.4	Create table ntf_templates
+database/migrations/092_create_ntf_preferences.sql	migration	1	1.4	Create table ntf_preferences
+database/migrations/093_create_ntf_deliveries.sql	migration	1	1.4	Create table ntf_deliveries
+database/migrations/094_create_an_learning_events.sql	migration	1	1.4	Create table an_learning_events
+database/migrations/095_create_an_daily_learner_activity.sql	migration	1	1.4	Create table an_daily_learner_activity
+database/migrations/096_create_an_item_stats.sql	migration	1	1.4	Create table an_item_stats
+database/migrations/097_create_cls_classes.sql	migration	1	1.7	Create table cls_classes
+database/migrations/098_create_cls_class_members.sql	migration	1	1.7	Create table cls_class_members
+database/migrations/099_create_cls_assignments.sql	migration	1	1.7	Create table cls_assignments
+database/migrations/100_create_cls_assignment_results.sql	migration	1	1.7	Create table cls_assignment_results
+database/migrations/101_create_ep_exams.sql	migration	2	2.1	Create table ep_exams
+database/migrations/102_create_ep_mock_blueprints.sql	migration	2	2.1	Create table ep_mock_blueprints
+database/migrations/103_create_ep_cbt_sessions.sql	migration	2	2.1	Create table ep_cbt_sessions
+database/migrations/104_create_ep_cbt_responses.sql	migration	2	2.1	Create table ep_cbt_responses
+database/migrations/105_create_ep_score_predictions.sql	migration	2	2.1	Create table ep_score_predictions
+database/migrations/106_create_mg_ratings.sql	migration	2	2.2	Create table mg_ratings
+database/migrations/107_create_mg_games.sql	migration	2	2.2	Create table mg_games
+database/migrations/108_create_mg_game_participants.sql	migration	2	2.2	Create table mg_game_participants
+database/migrations/109_create_mg_puzzles.sql	migration	2	2.2	Create table mg_puzzles
+database/migrations/110_create_mg_puzzle_attempts.sql	migration	2	2.2	Create table mg_puzzle_attempts
+database/migrations/111_create_mg_tournaments.sql	migration	2	2.2	Create table mg_tournaments
+database/migrations/112_create_mg_tournament_pairings.sql	migration	2	2.2	Create table mg_tournament_pairings
+database/migrations/113_create_ai_conversations.sql	migration	2	2.3	Create table ai_conversations
+database/migrations/114_create_ai_messages.sql	migration	2	2.3	Create table ai_messages
+database/migrations/115_create_ai_usage.sql	migration	2	2.3	Create table ai_usage
+database/migrations/116_create_ai_feedback.sql	migration	2	2.3	Create table ai_feedback
+database/migrations/117_create_ai_safety_events.sql	migration	2	2.3	Create table ai_safety_events
+database/migrations/118_create_en_educator_profiles.sql	migration	2	2.4	Create table en_educator_profiles
+database/migrations/119_create_en_resources.sql	migration	2	2.4	Create table en_resources
+database/migrations/120_create_en_collections.sql	migration	2	2.4	Create table en_collections
+database/migrations/121_create_en_lesson_plans.sql	migration	2	2.4	Create table en_lesson_plans
+database/migrations/122_create_en_report_comments.sql	migration	2	2.4	Create table en_report_comments
+database/migrations/123_create_en_cpd_courses.sql	migration	2	2.4	Create table en_cpd_courses
+database/migrations/124_create_en_cpd_enrollments.sql	migration	2	2.4	Create table en_cpd_enrollments
+database/migrations/125_create_en_cpd_log.sql	migration	2	2.4	Create table en_cpd_log
+database/migrations/126_create_en_credential_definitions.sql	migration	2	2.4	Create table en_credential_definitions
+database/migrations/127_create_en_credentials.sql	migration	2	2.4	Create table en_credentials
+database/migrations/128_create_en_time_saved_log.sql	migration	2	2.4	Create table en_time_saved_log
+database/migrations/129_create_acc_api_tokens.sql	migration	2	2.6	Create table acc_api_tokens
+database/migrations/130_create_sys_webhook_subscriptions.sql	migration	2	2.6	Create table sys_webhook_subscriptions
+database/migrations/131_create_sys_webhook_deliveries.sql	migration	2	2.6	Create table sys_webhook_deliveries
+database/migrations/132_create_ol_seasons.sql	migration	3	3.1	Create table ol_seasons
+database/migrations/133_create_ol_contests.sql	migration	3	3.1	Create table ol_contests
+database/migrations/134_create_ol_contest_problems.sql	migration	3	3.1	Create table ol_contest_problems
+database/migrations/135_create_ol_registrations.sql	migration	3	3.1	Create table ol_registrations
+database/migrations/136_create_ol_submissions.sql	migration	3	3.1	Create table ol_submissions
+database/migrations/137_create_ol_results.sql	migration	3	3.1	Create table ol_results
+database/migrations/138_create_ol_teams.sql	migration	3	3.1	Create table ol_teams
+database/migrations/139_create_ol_integrity_flags.sql	migration	3	3.1	Create table ol_integrity_flags
+database/migrations/140_create_ol_judges.sql	migration	3	3.1	Create table ol_judges
+database/migrations/141_create_ol_marks.sql	migration	3	3.1	Create table ol_marks
+database/migrations/142_create_ol_appeals.sql	migration	3	3.1	Create table ol_appeals
+database/migrations/143_create_ol_sponsors.sql	migration	3	3.1	Create table ol_sponsors
+database/migrations/144_create_mg_quest_worlds.sql	migration	3	3.3	Create table mg_quest_worlds
+database/migrations/145_create_mg_quest_levels.sql	migration	3	3.3	Create table mg_quest_levels
+database/migrations/146_create_mg_quest_progress.sql	migration	3	3.3	Create table mg_quest_progress
+database/migrations/147_create_mg_word_lists.sql	migration	3	3.3	Create table mg_word_lists
+database/migrations/148_create_en_appraisal_frameworks.sql	migration	3	3.4	Create table en_appraisal_frameworks
+database/migrations/149_create_en_appraisal_cycles.sql	migration	3	3.4	Create table en_appraisal_cycles
+database/migrations/150_create_en_appraisals.sql	migration	3	3.4	Create table en_appraisals
+database/migrations/151_create_en_observations.sql	migration	3	3.4	Create table en_observations
+database/migrations/152_create_en_appraisal_evidence.sql	migration	3	3.4	Create table en_appraisal_evidence
+database/migrations/153_create_en_development_goals.sql	migration	3	3.4	Create table en_development_goals
+database/migrations/154_create_en_communities.sql	migration	3	3.4	Create table en_communities
+database/migrations/155_create_en_posts.sql	migration	3	3.4	Create table en_posts
+database/migrations/156_create_en_mentorships.sql	migration	3	3.4	Create table en_mentorships
+database/migrations/157_create_en_events.sql	migration	3	3.4	Create table en_events
+database/migrations/158_create_en_job_posts.sql	migration	3	3.4	Create table en_job_posts
+database/migrations/159_create_en_applications.sql	migration	3	3.4	Create table en_applications
+database/migrations/160_create_en_tutors.sql	migration	4	4.x	Create table en_tutors
+database/migrations/161_create_en_bookings.sql	migration	4	4.x	Create table en_bookings
+database/migrations/162_create_en_payouts.sql	migration	4	4.x	Create table en_payouts
+database/migrations/163_create_rs_categories.sql	migration	2	2.7	Create table rs_categories
+database/migrations/164_create_rs_items.sql	migration	2	2.7	Create table rs_items
+database/migrations/165_create_rs_affiliate_partners.sql	migration	2	2.7	Create table rs_affiliate_partners
+database/migrations/166_create_rs_affiliate_clicks.sql	migration	2	2.7	Create table rs_affiliate_clicks
+database/migrations/167_create_rs_affiliate_conversions.sql	migration	2	2.7	Create table rs_affiliate_conversions
+database/migrations/168_create_rs_library_items.sql	migration	2	2.7	Create table rs_library_items
+database/migrations/169_create_rs_licence_keys.sql	migration	2	2.7	Create table rs_licence_keys
+database/migrations/170_create_rs_reading_progress.sql	migration	2	2.7	Create table rs_reading_progress
+database/migrations/171_create_acc_staff_roles.sql	migration	0	0.7	Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
+database/migrations/172_create_acc_email_tokens.sql	migration	0	0.7	Single-use hashed email tokens: verify, reset, guardian consent
+database/migrations/173_alter_acc_users_status.sql	migration	0	0.7	Account status lifecycle + birth month/year + terms accepted
+database/migrations/174_alter_acc_oauth_identities_provider.sql	migration	0	0.7	Social providers: Google, Facebook, LinkedIn (+ devmock)
+database/migrations/175_alter_cns_consents_method.sql	migration	0	0.7	Consent method guardian_email_link
+database/migrations/176_alter_prf_learner_profiles_user.sql	migration	0	0.7	Link a learner profile to a learner's own account
+database/migrations/177_alter_acc_users_guardian_email.sql	migration	0	0.7	Pending guardian email for students 13–17
+database/migrations/178_enable_auth_registration.sql	migration	0	0.7	Data: switch on sign-up and sign-in (step 0.7 shipped)
+database/migrations/179_create_rpt_share_links.sql	migration	0	0.7	Read-only report share links (hashed token, expiry, revoke)
+database/migrations/180_alter_cns_consents_method_guardian_account.sql	migration	0	0.7	Consent method guardian_account (guardian adds a child)
+database/migrations/181_alter_ol_results_award.sql	migration	0	0.7	Widen ol_results.award
+database/migrations/182_alter_bil_checkout.sql	migration	0	0.7	Checkout details on invoices, lines and entitlements
+database/migrations/183_create_en_tutor_subjects.sql	migration	0	0.7	StudyMate subjects by top-appraised tutors
+database/migrations/184_create_en_royalty_lines.sql	migration	0	0.7	Monthly tutor-subject royalties
+database/migrations/185_create_sm_topic_progress.sql	migration	0	0.7	StudyMate progress per topic (lesson read, best score, mastered)
+database/migrations/186_create_en_tutor_sessions.sql	migration	0	0.7	Scheduled live tutoring sessions
+database/migrations/187_create_mg_game_states.sql	migration	0	0.7	Live position of games against the computer
+database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
+database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
+database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
+database/schema.sql	sqlgen	0	0.4	Generated full schema
+database/seeds/demo/activity_samples.sql	seed	1	1.5	Demo learning, MindGames and Olympiad activity for reports
+database/seeds/demo/billing_samples.sql	seed	0	0.9	Demo plans, invoice, tutor network appraisal, tutor listing and subject
+database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
+database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
+database/seeds/demo/resource_hub_samples.sql	seed	1	1.1	Demo data: resource hub samples (never in production)
+database/seeds/demo/school_two_classes.sql	seed	0	0.4	Demo data: school two classes (never in production)
+database/seeds/demo/school_two_classes_assignments.sql	seed	0	0.4	Demo data: school two classes assignments (never in production)
+database/seeds/demo/studymate_sample.sql	seed	1	1.1	Demo data: studymate sample (never in production)
+database/seeds/demo/techkids_projects.sql	seed	1	1.1	Demo data: techkids projects (never in production)
+database/seeds/demo/techkids_sample.sql	seed	1	1.1	Demo data: techkids sample (never in production)
+database/seeds/demo/tutoring_samples.sql	seed	4	4.x	Demo tutoring bookings, sessions and reviews
+database/seeds/demo/users_per_role.sql	seed	0	0.4	Demo data: users per role (never in production)
+database/seeds/reference/appraisal_frameworks.sql	seed	3	3.4	IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)
+database/seeds/reference/badges.sql	seed	1	1.4	Badge definitions
+database/seeds/reference/bands.sql	seed	0	0.4	Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18
+database/seeds/reference/chess_puzzles.sql	seed	2	2.2	Chess puzzles (mate in one)
+database/seeds/reference/credential_definitions.sql	seed	2	2.4	EdNet credentials
+database/seeds/reference/ednet_cpd_courses.sql	seed	2	2.4	EdNet CPD courses
+database/seeds/reference/exams.sql	seed	2	2.1	ExamPrep exams
+database/seeds/reference/feature_switches.sql	seed	0	0.4	Default feature switches
+database/seeds/reference/frameworks.sql	seed	0	0.4	Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)
+database/seeds/reference/mindgames_titles.sql	seed	2	2.2	MindGames titles
+database/seeds/reference/notification_templates.sql	seed	1	1.4	Notification templates
+database/seeds/reference/policy_versions.sql	seed	0	0.4	Privacy/terms/consent policy versions
+database/seeds/reference/price_book.sql	seed	0	0.9	Products and NGN prices
+database/seeds/reference/regions.sql	seed	0	0.4	Price-book regions (NG first)
+database/seeds/reference/resource_categories.sql	seed	0	0.6	Resource Hub categories
+database/seeds/reference/studymate_levels.sql	seed	1	1.1	StudyMate levels and subjects
+database/seeds/reference/tk_courses.sql	seed	1	1.3	TechKids courses
+database/upgrade.sql	sqlgen	0	0.4	Generated upgrade script
+docs/accessibility.md	doc	0	0.5	Accessibility (D21)
+docs/ai-integration.md	doc	2	2.3	Self-hosted AI integration (D19)
+docs/api-guide.md	doc	2	2.6	API developer guide (D18)
+docs/auth-guide.md	doc	0	0.7	Auth guide (D13)
+docs/billing.md	doc	0	0.9	Billing (P18)
+docs/bipnov-vs-iqskool.md	doc	0	0.1	Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features
+docs/brand-and-design-system.md	doc	0	0.5	Brand and design system (D08)
+docs/build-guide.md	doc	0	0.1	Build guide and conventions (D11)
+docs/business-plan.md	doc	0	0.1	Business plan (D26)
+docs/business/README.md	doc	0	0.1	Business docs (BZ prompts)
+docs/ceo-roadmap.md	doc	3	3.6	CEO roadmap (D27)
+docs/changelog.md	doc	0	0.1	Changelog (D30)
+docs/content-guide.md	doc	1	1.1	Content guide (D09)
+docs/cost-and-capacity.md	doc	3	3.6	Cost and capacity (P20)
+docs/decisions/ADR-000-template.md	doc	0	0.1	ADR template
+docs/decisions/ADR-001-php-mariadb.md	doc	0	0.1	ADR-001
+docs/decisions/ADR-002-payments.md	doc	0	0.1	ADR-002
+docs/decisions/ADR-003-self-hosted-ai.md	doc	0	0.1	ADR-003
+docs/deployment.md	doc	0	0.2	Deployment (D22)
+docs/devops-guide.md	doc	0	0.2	DevOps guide and roadmap (D23; merged 2026-11-19)
+docs/efficiency-and-qa.md	doc	0	0.8	Duplicates and overlaps to merge or rework; QA checks
+docs/events/README.md	doc	0	0.3	Domain event payloads
+docs/hosting-guide.md	doc	0	0.2	Single-server and cPanel hosting (D22; merged 2026-11-19)
+docs/integrations.md	doc	3	3.5	Integrations (P20)
+docs/launch-checklist.md	doc	1	L.1	Launch checklist (D25)
+docs/local-setup.md	doc	0	0.2	Local setup and how to test
+docs/localisation.md	doc	0	0.3	Localisation
+docs/observability.md	doc	3	3.6	Observability (P16)
+docs/openapi.yaml	yaml	2	2.6	OpenAPI 3.1 contract
+docs/page-features.md	doc	0	0.6	Generated by scripts/docs-pages.php (D15)
+docs/privacy-engineering.md	doc	3	3.6	Privacy engineering (P17)
+docs/product-brief.md	doc	0	0.1	Product brief (D02)
+docs/prompt-feedback.md	doc	0	0.1	Final replies per prompt (D29)
+docs/qa-guide.md	doc	1	L.1	QA guide (D20)
+docs/release-management.md	doc	3	3.6	Release management (P15)
+docs/remaining-work.md	doc	1	L.1	Remaining work (D25)
+docs/resource-hub.md	doc	2	2.7	Resource Hub module and affiliate policy
+docs/roles.md	doc	0	0.1	Roles and permissions matrix (D06)
+docs/runbooks/README.md	doc	3	3.6	Runbooks index (P16)
+docs/runbooks/add-app-server.md	doc	3	3.6	Runbook: add app server (P16)
+docs/runbooks/add-gpu-server.md	doc	3	3.6	Runbook: add gpu server (P16)
+docs/runbooks/ai-safety-spike.md	doc	3	3.6	Runbook: ai safety spike (P16)
+docs/runbooks/ai-saturation.md	doc	3	3.6	Runbook: ai saturation (P16)
+docs/runbooks/backup-failed.md	doc	3	3.6	Runbook: backup failed (P16)
+docs/runbooks/block-ip-range.md	doc	3	3.6	Runbook: block ip range (P16)
+docs/runbooks/code-runner-abuse.md	doc	3	3.6	Runbook: code runner abuse (P16)
+docs/runbooks/data-breach.md	doc	3	3.6	Runbook: data breach (P16)
+docs/runbooks/db-primary-down.md	doc	3	3.6	Runbook: db primary down (P16)
+docs/runbooks/db-replication-lag.md	doc	3	3.6	Runbook: db replication lag (P16)
+docs/runbooks/dr-drill.md	doc	3	3.6	Runbook: dr drill (P16)
+docs/runbooks/exam-season.md	doc	3	3.6	Runbook: exam season (P16)
+docs/runbooks/high-5xx.md	doc	3	3.6	Runbook: high 5xx (P16)
+docs/runbooks/open-partitions.md	doc	3	3.6	Runbook: open partitions (P16)
+docs/runbooks/payment-success-low.md	doc	3	3.6	Runbook: payment success low (P16)
+docs/runbooks/queue-backlog.md	doc	3	3.6	Runbook: queue backlog (P16)
+docs/runbooks/realtime-overload.md	doc	3	3.6	Runbook: realtime overload (P16)
+docs/runbooks/redis-down.md	doc	3	3.6	Runbook: redis down (P16)
+docs/runbooks/restore-backup.md	doc	3	3.6	Runbook: restore backup (P16)
+docs/runbooks/rotate-secrets.md	doc	3	3.6	Runbook: rotate secrets (P16)
+docs/runbooks/safeguarding-sla-breach.md	doc	3	3.6	Runbook: safeguarding sla breach (P16)
+docs/runbooks/slow-pages.md	doc	3	3.6	Runbook: slow pages (P16)
+docs/runbooks/webhook-backlog.md	doc	3	3.6	Runbook: webhook backlog (P16)
+docs/saas-review.md	doc	3	3.6	SaaS review and project rating (D28; merged 2026-11-19)
+docs/safeguarding-and-child-safety.md	doc	0	0.1	Safeguarding and child safety (D10)
+docs/security.md	doc	0	0.10	Security (D21)
+docs/system-design.md	doc	0	0.1	System design (D04)
+docs/tdd-guide.md	doc	0	0.3	TDD recipes (D20)
+docs/tracking-plan.md	doc	1	1.4	Tracking plan (P19)
+docs/user-guide.md	doc	1	1.4	User guide per role (D24)
+docs/value-pathways.md	doc	0	0.1	Value pathways (D07)
+docs/workflows.md	doc	0	0.6	Workflows and sitemap (D14)
+includes/affiliate_functions.php	include	2	2.7	Affiliate partners, adult-only click tracking, conversions, commissions
+includes/ai_functions.php	include	2	2.3	Calls to the internal self-hosted AI gateway only
+includes/api_functions.php	include	0	0.3	api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json
+includes/audit_functions.php	include	0	0.3	audit() append-only
+includes/auth_functions.php	include	0	0.7	Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
+includes/authz_functions.php	include	0	0.7	require_role(), can(): role, relationship, entitlement, consent
+includes/billing_functions.php	include	0	0.9	Checkout, prepaid terms, invoices, ledger, entitlements
+includes/bootstrap.php	include	0	0.3	Config, errors, request ID, security headers (CSP), Redis sessions, autoload
+includes/catalog_functions.php	include	0	0.9	Products and price book (Pro/Elite/Genius, Family, Family Plus, Teacher Pro, School)
+includes/classroom_functions.php	include	1	1.7	Classes, assignments, gradebook
+includes/consent_functions.php	include	0	0.7	Verifiable parental consent
+includes/content_functions.php	include	1	1.1	Lessons, items, labs, review workflow, content packs
+includes/curriculum_functions.php	include	1	1.1	Skill graph, frameworks, StudyMate levels
+includes/dashboard_functions.php	include	0	0.8	Role dashboards from config/dashboards.json: sidebar, access, placeholder pages
+includes/db_functions.php	include	0	0.3	PDO, transactions, UUIDv7, tenant_select()/tenant_update()
+includes/docs_functions.php	include	0	0.2	Build maps in the spec docs: parse, check, count (a0_saas_dev.md §3.2 rule 6)
+includes/ednet_appraisal_functions.php	include	3	3.4	Frameworks, cycles, observations, sign-off (no automated scoring)
+includes/ednet_connect_functions.php	include	3	3.4	Profiles, communities, mentoring, events, jobs
+includes/ednet_cpd_functions.php	include	2	2.4	CPD courses, enrolments, CPD log
+includes/ednet_credentials_functions.php	include	2	2.4	Certification exams, signed verifiable credentials
+includes/ednet_resources_functions.php	include	2	2.4	Resource library, collections, assign to class
+includes/ednet_workspace_functions.php	include	2	2.4	Planner, lesson plans, report comments, marking assist, growth
+includes/events_functions.php	include	0	0.3	emit_event() to sys_outbox; listener registry
+includes/examprep_functions.php	include	2	2.1	Item bank, CBT state machine, mocks, predictions
+includes/features_functions.php	include	0	0.3	Feature switches, dependencies, early access
+includes/games/chess_functions.php	include	2	2.2	Chess rules (server-authoritative)
+includes/games/qcode_functions.php	include	3	3.3	Q-Code interpreter for server replay
+includes/games/qlang_functions.php	include	3	3.3	Q-Lang decks and scoring
+includes/games/qmaths_functions.php	include	2	2.2	Q-Maths Quest rules
+includes/games/wordtile_functions.php	include	3	3.3	Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon
+includes/gamification_functions.php	include	1	1.4	XP/coin ledgers, streaks, badges, leagues
+includes/i18n_functions.php	include	0	0.3	t(), currency (₦), number and date formats
+includes/mail_functions.php	include	0	0.7	Email without libraries: log driver (.eml files) and SMTP (STARTTLS, AUTH)
+includes/marketplace_functions.php	include	4	4.x	Tutor marketplace: eligibility tiers, listings, matching, bookings, payouts, tutor subjects, royalties
+includes/mindgames_functions.php	include	2	2.2	Ratings (Glicko-2), games, puzzles, tournaments, matchmaking
+includes/notify_functions.php	include	1	1.4	In-app, email, SMS, WhatsApp, push; quiet hours; parent copies
+includes/oauth_functions.php	include	0	0.7	Google / Facebook / LinkedIn sign-in (OAuth 2.0 + PKCE, OIDC) and local devmock provider
+includes/olympiad_functions.php	include	3	3.1	Contests, registrations, submissions, results, integrity, certificates
+includes/org_functions.php	include	0	0.7	Organisations, memberships, join codes, seats
+includes/parent_functions.php	include	1	1.5	Parent dashboard data, weekly report
+includes/partner_functions.php	include	3	3.5	Partner tokens, OneRoster, LTI
+includes/payments/flutterwave_functions.php	include	2	2.5	Flutterwave adapter
+includes/payments/paystack_functions.php	include	0	0.9	Paystack adapter
+includes/payments/stripe_functions.php	include	3	3.5	Stripe adapter
+includes/profile_functions.php	include	0	0.7	Learner profile, curriculum profile, age band (5–7, 8–11, 12–14, 15–18)
+includes/progress_functions.php	include	1	1.4	Learning events, home feed, reports
+includes/resourcehub_functions.php	include	0	0.6	Resource Hub catalogue (public listing in 0.6; library, reader, purchases in 2.7)
+includes/safeguarding_functions.php	include	0	0.10	Reports, moderation queue, cases
+includes/school_functions.php	include	2	2.5	Seats, school billing, reports
+includes/security_functions.php	include	0	0.3	e(), CSRF, require_post(), rate limits, signed links
+includes/site_functions.php	include	0	0.6	Public-site helpers: page meta, module data, sitemap, contact/demo requests
+includes/studymate_functions.php	include	1	1.2	Levels, diagnostics, roadmaps, BKT mastery, practice, SRS
+includes/support_functions.php	include	0	0.10	Tickets
+includes/sync_functions.php	include	1	1.6	Offline batches, content packs
+includes/techkids_functions.php	include	1	1.3	Courses, labs, projects, portfolio, tier checks
+includes/tutoring_functions.php	include	4	4.x	Live tutoring sessions: schedule, complete, cancel, rate
+includes/validate_functions.php	include	0	0.3	Rules-array validation
+includes/view_functions.php	include	0	0.3	view(), render(), url(), asset(), icon(), public_page(), auth_page()
+infra/android-twa/README.md	doc	1	1.6	Trusted Web Activity wrapper
+infra/ansible/roles/README.md	doc	0	0.2	Roles: php, nginx, mariadb, redis, supervisor, gpu
+infra/ansible/site.yml	yaml	0	0.2	Server configuration (Ansible)
+infra/compose.ci.yml	yaml	0	0.2	CI stack for E2E
+infra/compose.yml	yaml	0	0.2	Local stack: Nginx, PHP-FPM 8.3, MariaDB 11.8, Redis 7, Mailpit
+infra/docker/nginx/default.conf	text	0	0.2	Nginx: clean URLs rewritten to PHP-FPM, partials denied, security headers
+infra/docker/php/Dockerfile	docker	0	0.2	PHP-FPM 8.3 image (pdo_mysql, redis, sodium, intl, opcache)
+infra/docker/php/php.ini	text	0	0.2	PHP settings for the image (UTC, limits, sessions, OPcache)
+infra/github/ci.yml.template	yaml	0	0.2	CI workflow template (copy to .github/workflows/ci.yml when tests exist)
+infra/load-tests/README.md	doc	1	L.1	Load-test plans (exam season, contests)
+infra/monitoring/README.md	doc	3	3.6	Dashboards and alerts
+infra/terraform/README.md	doc	0	0.2	Terraform layout
+infra/terraform/main.tf	text	0	0.2	Cloud resources (Terraform)
+lang/en/admin.php	lang	0	0.3	Translations (en) — admin
+lang/en/appraisal.php	lang	0	0.3	Translations (en) — appraisal
+lang/en/auth.php	lang	0	0.3	Translations (en) — auth
+lang/en/bands.php	lang	0	0.3	Translations (en) — bands
+lang/en/billing.php	lang	0	0.3	Translations (en) — billing
+lang/en/child.php	lang	0	0.3	Translations (en) — child
+lang/en/classroom.php	lang	0	0.3	Translations (en) — classroom
+lang/en/common.php	lang	0	0.3	Translations (en) — common
+lang/en/cpd.php	lang	0	0.3	Translations (en) — cpd
+lang/en/dashboard.php	lang	0	0.3	Translations (en) — dashboard
+lang/en/examprep.php	lang	0	0.3	Translations (en) — examprep
+lang/en/help.php	lang	0	0.3	Translations (en) — help
+lang/en/learner.php	lang	0	0.3	Translations (en) — learner
+lang/en/legal.php	lang	0	0.3	Translations (en) — legal
+lang/en/market.php	lang	0	0.3	Translations (en) — market
+lang/en/marketing.php	lang	0	0.3	Translations (en) — marketing
+lang/en/mindgames.php	lang	0	0.3	Translations (en) — mindgames
+lang/en/parent.php	lang	0	0.3	Translations (en) — parent
+lang/en/report.php	lang	0	0.3	Translations (en) — report
+lang/en/school.php	lang	0	0.3	Translations (en) — school
+lang/en/teach.php	lang	0	0.3	Translations (en) — teach
+lang/en/tutoring.php	lang	0	0.3	Translations (en) — tutoring
+lang/fr/admin.php	lang	3	3.5	Translations (fr) — admin
+lang/fr/auth.php	lang	3	3.5	Translations (fr) — auth
+lang/fr/bands.php	lang	3	3.5	Translations (fr) — bands
+lang/fr/common.php	lang	3	3.5	Translations (fr) — common
+lang/fr/dashboard.php	lang	3	3.5	Translations (fr) — dashboard
+lang/fr/help.php	lang	3	3.5	Translations (fr) — help
+lang/fr/learner.php	lang	3	3.5	Translations (fr) — learner
+lang/fr/legal.php	lang	3	3.5	Translations (fr) — legal
+lang/fr/marketing.php	lang	3	3.5	Translations (fr) — marketing
+lang/fr/parent.php	lang	3	3.5	Translations (fr) — parent
+lang/fr/school.php	lang	3	3.5	Translations (fr) — school
+lang/fr/teach.php	lang	3	3.5	Translations (fr) — teach
+lang/ha/admin.php	lang	3	3.5	Translations (ha) — admin
+lang/ha/auth.php	lang	3	3.5	Translations (ha) — auth
+lang/ha/bands.php	lang	3	3.5	Translations (ha) — bands
+lang/ha/common.php	lang	3	3.5	Translations (ha) — common
+lang/ha/dashboard.php	lang	3	3.5	Translations (ha) — dashboard
+lang/ha/help.php	lang	3	3.5	Translations (ha) — help
+lang/ha/learner.php	lang	3	3.5	Translations (ha) — learner
+lang/ha/legal.php	lang	3	3.5	Translations (ha) — legal
+lang/ha/marketing.php	lang	3	3.5	Translations (ha) — marketing
+lang/ha/parent.php	lang	3	3.5	Translations (ha) — parent
+lang/ha/school.php	lang	3	3.5	Translations (ha) — school
+lang/ha/teach.php	lang	3	3.5	Translations (ha) — teach
+lang/ig/admin.php	lang	3	3.5	Translations (ig) — admin
+lang/ig/auth.php	lang	3	3.5	Translations (ig) — auth
+lang/ig/bands.php	lang	3	3.5	Translations (ig) — bands
+lang/ig/common.php	lang	3	3.5	Translations (ig) — common
+lang/ig/dashboard.php	lang	3	3.5	Translations (ig) — dashboard
+lang/ig/help.php	lang	3	3.5	Translations (ig) — help
+lang/ig/learner.php	lang	3	3.5	Translations (ig) — learner
+lang/ig/legal.php	lang	3	3.5	Translations (ig) — legal
+lang/ig/marketing.php	lang	3	3.5	Translations (ig) — marketing
+lang/ig/parent.php	lang	3	3.5	Translations (ig) — parent
+lang/ig/school.php	lang	3	3.5	Translations (ig) — school
+lang/ig/teach.php	lang	3	3.5	Translations (ig) — teach
+lang/pcm/admin.php	lang	3	3.5	Translations (pcm) — admin
+lang/pcm/auth.php	lang	3	3.5	Translations (pcm) — auth
+lang/pcm/bands.php	lang	3	3.5	Translations (pcm) — bands
+lang/pcm/common.php	lang	3	3.5	Translations (pcm) — common
+lang/pcm/dashboard.php	lang	3	3.5	Translations (pcm) — dashboard
+lang/pcm/help.php	lang	3	3.5	Translations (pcm) — help
+lang/pcm/learner.php	lang	3	3.5	Translations (pcm) — learner
+lang/pcm/legal.php	lang	3	3.5	Translations (pcm) — legal
+lang/pcm/marketing.php	lang	3	3.5	Translations (pcm) — marketing
+lang/pcm/parent.php	lang	3	3.5	Translations (pcm) — parent
+lang/pcm/school.php	lang	3	3.5	Translations (pcm) — school
+lang/pcm/teach.php	lang	3	3.5	Translations (pcm) — teach
+lang/sw/admin.php	lang	3	3.5	Translations (sw) — admin
+lang/sw/auth.php	lang	3	3.5	Translations (sw) — auth
+lang/sw/bands.php	lang	3	3.5	Translations (sw) — bands
+lang/sw/common.php	lang	3	3.5	Translations (sw) — common
+lang/sw/dashboard.php	lang	3	3.5	Translations (sw) — dashboard
+lang/sw/help.php	lang	3	3.5	Translations (sw) — help
+lang/sw/learner.php	lang	3	3.5	Translations (sw) — learner
+lang/sw/legal.php	lang	3	3.5	Translations (sw) — legal
+lang/sw/marketing.php	lang	3	3.5	Translations (sw) — marketing
+lang/sw/parent.php	lang	3	3.5	Translations (sw) — parent
+lang/sw/school.php	lang	3	3.5	Translations (sw) — school
+lang/sw/teach.php	lang	3	3.5	Translations (sw) — teach
+lang/yo/admin.php	lang	3	3.5	Translations (yo) — admin
+lang/yo/auth.php	lang	3	3.5	Translations (yo) — auth
+lang/yo/bands.php	lang	3	3.5	Translations (yo) — bands
+lang/yo/common.php	lang	3	3.5	Translations (yo) — common
+lang/yo/dashboard.php	lang	3	3.5	Translations (yo) — dashboard
+lang/yo/help.php	lang	3	3.5	Translations (yo) — help
+lang/yo/learner.php	lang	3	3.5	Translations (yo) — learner
+lang/yo/legal.php	lang	3	3.5	Translations (yo) — legal
+lang/yo/marketing.php	lang	3	3.5	Translations (yo) — marketing
+lang/yo/parent.php	lang	3	3.5	Translations (yo) — parent
+lang/yo/school.php	lang	3	3.5	Translations (yo) — school
+lang/yo/teach.php	lang	3	3.5	Translations (yo) — teach
+legacy/.gitkeep	keep	0	0.1	legacy
+legacy/README.md	doc	0	0.1	Legacy pages (index_ok2.php, nav.php) move here in step 0.1
+package.json	npmpkg	0	0.2	Dev tools only (Playwright, Lighthouse CI)
+phpstan.neon	neon	0	0.2	PHPStan configuration
+phpunit.xml.dist	phpunit	0	0.2	PHPUnit configuration
+public/2fa.php	page	0	0.7	Second factor
+public/about.php	page	0	0.6	Mission, team, partners
+public/account/achievements.php	page	0	0.8	Badges and certificates
+public/account/api-tokens.php	page	2	2.6	App tokens (adults only)
+public/account/billing.php	page	0	0.8	Plan, invoices, change or cancel
+public/account/devices.php	page	0	0.8	Trusted devices
+public/account/notifications.php	page	0	0.8	Notification preferences
+public/account/privacy.php	page	0	0.8	Export, delete, consents
+public/account/profile.php	page	0	0.8	Profile
+public/account/security.php	page	0	0.8	Password, two-factor and sessions
+public/admin/ai.php	page	2	2.3	Self-hosted model deployments, prompts, evals
+public/admin/api/v1/ai.php	api	2	2.3	JSON endpoint: v1/ai
+public/admin/api/v1/catalog.php	api	0	0.10	JSON endpoint: v1/catalog
+public/admin/api/v1/content.php	api	1	1.1	JSON endpoint: v1/content
+public/admin/api/v1/olympiad.php	api	3	3.1	JSON endpoint: v1/olympiad
+public/admin/api/v1/refunds.php	api	0	0.10	JSON endpoint: v1/refunds
+public/admin/api/v1/safety-cases.php	api	0	0.10	JSON endpoint: v1/safety-cases
+public/admin/audit.php	page	0	0.10	Audit log
+public/admin/broadcasts.php	page	1	L.1	Broadcasts
+public/admin/catalog.php	page	0	0.10	Products and price book
+public/admin/data-requests.php	page	1	L.1	Export and deletion requests
+public/admin/demo-pipeline.php	page	1	L.1	End-to-end demo pipeline
+public/admin/ednet.php	page	2	2.4	CPD courses, credentials, resource review
+public/admin/features.php	page	0	0.10	Feature switches and early access
+public/admin/index.php	page	0	0.10	Platform overview: health, sign-ups, queues
+public/admin/orgs.php	page	0	0.10	Organisations and school verification
+public/admin/preview.php	page	0	0.10	Preview any role's dashboard with demo data
+public/admin/resource-hub.php	page	2	2.7	Catalogue, safety review and licences
+public/admin/ui.php	page	0	0.5	Design-system gallery
+public/admin/users.php	page	0	0.10	Users, staff roles and invitations
+public/api/partner/v1/lti-launch.php	api	3	3.5	JSON endpoint: v1/lti-launch
+public/api/partner/v1/oauth-token.php	api	3	3.5	JSON endpoint: v1/oauth-token
+public/api/partner/v1/oneroster.php	api	3	3.5	JSON endpoint: v1/oneroster
+public/api/partner/v1/results.php	api	3	3.5	JSON endpoint: v1/results
+public/api/partner/v1/webhook-endpoints.php	api	3	3.5	JSON endpoint: v1/webhook-endpoints
+public/api/v1/ai/tutor-conversations.php	api	2	2.3	JSON endpoint: ai/tutor-conversations
+public/api/v1/ai/tutor-messages.php	api	2	2.3	JSON endpoint: ai/tutor-messages
+public/api/v1/auth/app-tokens.php	api	2	2.6	JSON endpoint: auth/app-tokens
+public/api/v1/auth/learner-class-login.php	api	0	0.7	JSON endpoint: auth/learner-class-login
+public/api/v1/auth/learner-pin-login.php	api	0	0.7	JSON endpoint: auth/learner-pin-login
+public/api/v1/auth/login.php	api	0	0.7	JSON endpoint: auth/login
+public/api/v1/auth/logout.php	api	0	0.7	JSON endpoint: auth/logout
+public/api/v1/auth/mfa-verify.php	api	0	0.7	JSON endpoint: auth/mfa-verify
+public/api/v1/auth/otp-start.php	api	0	0.7	JSON endpoint: auth/otp-start
+public/api/v1/auth/otp-verify.php	api	0	0.7	JSON endpoint: auth/otp-verify
+public/api/v1/auth/signup.php	api	0	0.7	JSON endpoint: auth/signup
+public/api/v1/billing/checkout-sessions.php	api	0	0.9	JSON endpoint: billing/checkout-sessions
+public/api/v1/billing/entitlements.php	api	0	0.9	JSON endpoint: billing/entitlements
+public/api/v1/billing/invoices.php	api	0	0.9	JSON endpoint: billing/invoices
+public/api/v1/billing/school-quotes.php	api	0	0.9	JSON endpoint: billing/school-quotes
+public/api/v1/billing/subscriptions.php	api	0	0.9	JSON endpoint: billing/subscriptions
+public/api/v1/catalog/courses.php	api	0	0.9	JSON endpoint: catalog/courses
+public/api/v1/catalog/plans.php	api	0	0.9	JSON endpoint: catalog/plans
+public/api/v1/classes/analytics.php	api	1	1.7	JSON endpoint: classes/analytics
+public/api/v1/classes/assignments.php	api	1	1.7	JSON endpoint: classes/assignments
+public/api/v1/classes/index.php	api	1	1.7	JSON endpoint: classes/index
+public/api/v1/classes/join-codes.php	api	1	1.7	JSON endpoint: classes/join-codes
+public/api/v1/classes/roster-imports.php	api	1	1.7	JSON endpoint: classes/roster-imports
+public/api/v1/content-packs.php	api	1	1.6	JSON endpoint: v1/content-packs
+public/api/v1/devices.php	api	0	0.7	JSON endpoint: v1/devices
+public/api/v1/ednet/ai-lesson-plan.php	api	2	2.4	JSON endpoint: ednet/ai-lesson-plan
+public/api/v1/ednet/ai-worksheet.php	api	2	2.4	JSON endpoint: ednet/ai-worksheet
+public/api/v1/ednet/appeals.php	api	3	3.4	JSON endpoint: ednet/appeals
+public/api/v1/ednet/appraisal-cycles.php	api	3	3.4	JSON endpoint: ednet/appraisal-cycles
+public/api/v1/ednet/appraisal-frameworks.php	api	3	3.4	JSON endpoint: ednet/appraisal-frameworks
+public/api/v1/ednet/appraisals.php	api	3	3.4	JSON endpoint: ednet/appraisals
+public/api/v1/ednet/booking-reviews.php	api	4	4.x	JSON endpoint: ednet/booking-reviews
+public/api/v1/ednet/booking-ticket.php	api	4	4.x	JSON endpoint: ednet/booking-ticket
+public/api/v1/ednet/bookings.php	api	4	4.x	JSON endpoint: ednet/bookings
+public/api/v1/ednet/certification-exams.php	api	2	2.4	JSON endpoint: ednet/certification-exams
+public/api/v1/ednet/collections.php	api	2	2.4	JSON endpoint: ednet/collections
+public/api/v1/ednet/communities.php	api	3	3.4	JSON endpoint: ednet/communities
+public/api/v1/ednet/courses.php	api	2	2.4	JSON endpoint: ednet/courses
+public/api/v1/ednet/cpd-log.php	api	2	2.4	JSON endpoint: ednet/cpd-log
+public/api/v1/ednet/credentials.php	api	2	2.4	JSON endpoint: ednet/credentials
+public/api/v1/ednet/development-goals.php	api	3	3.4	JSON endpoint: ednet/development-goals
+public/api/v1/ednet/enrollments.php	api	2	2.4	JSON endpoint: ednet/enrollments
+public/api/v1/ednet/events.php	api	3	3.4	JSON endpoint: ednet/events
+public/api/v1/ednet/evidence-summary.php	api	3	3.4	JSON endpoint: ednet/evidence-summary
+public/api/v1/ednet/evidence.php	api	3	3.4	JSON endpoint: ednet/evidence
+public/api/v1/ednet/growth.php	api	2	2.4	JSON endpoint: ednet/growth
+public/api/v1/ednet/jobs.php	api	3	3.4	JSON endpoint: ednet/jobs
+public/api/v1/ednet/lesson-plans.php	api	2	2.4	JSON endpoint: ednet/lesson-plans
+public/api/v1/ednet/marking-assist.php	api	2	2.4	JSON endpoint: ednet/marking-assist
+public/api/v1/ednet/mentorships.php	api	3	3.4	JSON endpoint: ednet/mentorships
+public/api/v1/ednet/observations.php	api	3	3.4	JSON endpoint: ednet/observations
+public/api/v1/ednet/payouts.php	api	4	4.x	JSON endpoint: ednet/payouts
+public/api/v1/ednet/planner.php	api	2	2.4	JSON endpoint: ednet/planner
+public/api/v1/ednet/posts.php	api	3	3.4	JSON endpoint: ednet/posts
+public/api/v1/ednet/practicum.php	api	2	2.4	JSON endpoint: ednet/practicum
+public/api/v1/ednet/profile.php	api	3	3.4	JSON endpoint: ednet/profile
+public/api/v1/ednet/report-comments.php	api	2	2.4	JSON endpoint: ednet/report-comments
+public/api/v1/ednet/resource-assign.php	api	2	2.4	JSON endpoint: ednet/resource-assign
+public/api/v1/ednet/resources.php	api	2	2.4	JSON endpoint: ednet/resources
+public/api/v1/ednet/sign-off.php	api	3	3.4	JSON endpoint: ednet/sign-off
+public/api/v1/ednet/tutor-listing.php	api	4	4.x	JSON endpoint: ednet/tutor-listing
+public/api/v1/ednet/tutors.php	api	4	4.x	JSON endpoint: ednet/tutors
+public/api/v1/ednet/verifications.php	api	3	3.4	JSON endpoint: ednet/verifications
+public/api/v1/events.php	api	1	1.4	JSON endpoint: v1/events
+public/api/v1/examprep/blueprints.php	api	2	2.1	JSON endpoint: examprep/blueprints
+public/api/v1/examprep/cbt-report.php	api	2	2.1	JSON endpoint: examprep/cbt-report
+public/api/v1/examprep/cbt-responses.php	api	2	2.1	JSON endpoint: examprep/cbt-responses
+public/api/v1/examprep/cbt-sessions.php	api	2	2.1	JSON endpoint: examprep/cbt-sessions
+public/api/v1/examprep/cbt-start.php	api	2	2.1	JSON endpoint: examprep/cbt-start
+public/api/v1/examprep/cbt-submit.php	api	2	2.1	JSON endpoint: examprep/cbt-submit
+public/api/v1/examprep/essay-feedback.php	api	2	2.1	JSON endpoint: examprep/essay-feedback
+public/api/v1/examprep/exams.php	api	2	2.1	JSON endpoint: examprep/exams
+public/api/v1/examprep/predictions.php	api	2	2.1	JSON endpoint: examprep/predictions
+public/api/v1/examprep/remediate.php	api	2	2.1	JSON endpoint: examprep/remediate
+public/api/v1/home.php	api	1	1.4	JSON endpoint: v1/home
+public/api/v1/join-codes/redeem.php	api	0	0.7	JSON endpoint: join-codes/redeem
+public/api/v1/leaderboards.php	api	1	1.4	JSON endpoint: v1/leaderboards
+public/api/v1/learners/consents.php	api	0	0.7	JSON endpoint: learners/consents
+public/api/v1/learners/curriculum.php	api	0	0.7	JSON endpoint: learners/curriculum
+public/api/v1/learners/erasure.php	api	0	0.7	JSON endpoint: learners/erasure
+public/api/v1/learners/exports.php	api	0	0.7	JSON endpoint: learners/exports
+public/api/v1/learners/pin.php	api	0	0.7	JSON endpoint: learners/pin
+public/api/v1/learners/profile.php	api	0	0.7	JSON endpoint: learners/profile
+public/api/v1/learners/wellbeing.php	api	0	0.7	JSON endpoint: learners/wellbeing
+public/api/v1/me.php	api	0	0.7	JSON endpoint: v1/me
+public/api/v1/mindgames/game-ticket.php	api	2	2.2	JSON endpoint: mindgames/game-ticket
+public/api/v1/mindgames/games.php	api	2	2.2	JSON endpoint: mindgames/games
+public/api/v1/mindgames/matchmaking-tickets.php	api	2	2.2	JSON endpoint: mindgames/matchmaking-tickets
+public/api/v1/mindgames/puzzles.php	api	2	2.2	JSON endpoint: mindgames/puzzles
+public/api/v1/mindgames/qlang-decks.php	api	3	3.3	JSON endpoint: mindgames/qlang-decks
+public/api/v1/mindgames/qlang-pronunciation.php	api	3	3.3	JSON endpoint: mindgames/qlang-pronunciation
+public/api/v1/mindgames/quest-levels.php	api	3	3.3	JSON endpoint: mindgames/quest-levels
+public/api/v1/mindgames/quest-solutions.php	api	3	3.3	JSON endpoint: mindgames/quest-solutions
+public/api/v1/mindgames/quest-worlds.php	api	3	3.3	JSON endpoint: mindgames/quest-worlds
+public/api/v1/mindgames/ratings.php	api	2	2.2	JSON endpoint: mindgames/ratings
+public/api/v1/mindgames/titles.php	api	2	2.2	JSON endpoint: mindgames/titles
+public/api/v1/mindgames/tournaments.php	api	2	2.2	JSON endpoint: mindgames/tournaments
+public/api/v1/notifications.php	api	1	1.4	JSON endpoint: v1/notifications
+public/api/v1/olympiad/certificates.php	api	3	3.1	JSON endpoint: olympiad/certificates
+public/api/v1/olympiad/contests.php	api	3	3.1	JSON endpoint: olympiad/contests
+public/api/v1/olympiad/daily-challenge.php	api	3	3.1	JSON endpoint: olympiad/daily-challenge
+public/api/v1/olympiad/enter.php	api	3	3.1	JSON endpoint: olympiad/enter
+public/api/v1/olympiad/leaderboard.php	api	3	3.1	JSON endpoint: olympiad/leaderboard
+public/api/v1/olympiad/ratings.php	api	3	3.1	JSON endpoint: olympiad/ratings
+public/api/v1/olympiad/registrations.php	api	3	3.1	JSON endpoint: olympiad/registrations
+public/api/v1/olympiad/submissions.php	api	3	3.1	JSON endpoint: olympiad/submissions
+public/api/v1/olympiad/teams.php	api	3	3.1	JSON endpoint: olympiad/teams
+public/api/v1/orgs/learners.php	api	0	0.7	JSON endpoint: orgs/learners
+public/api/v1/orgs/members.php	api	0	0.7	JSON endpoint: orgs/members
+public/api/v1/progress.php	api	1	1.4	JSON endpoint: v1/progress
+public/api/v1/public/certificate-verify.php	api	3	3.1	JSON endpoint: public/certificate-verify
+public/api/v1/public/credential-verify.php	api	2	2.4	JSON endpoint: public/credential-verify
+public/api/v1/public/portfolio.php	api	1	1.3	JSON endpoint: public/portfolio
+public/api/v1/resource-hub/affiliate-click.php	api	2	2.7	JSON endpoint: resource-hub/affiliate-click
+public/api/v1/resource-hub/item.php	api	2	2.7	JSON endpoint: resource-hub/item
+public/api/v1/resource-hub/items.php	api	2	2.7	JSON endpoint: resource-hub/items
+public/api/v1/resource-hub/library.php	api	2	2.7	JSON endpoint: resource-hub/library
+public/api/v1/resource-hub/licence-keys.php	api	2	2.7	JSON endpoint: resource-hub/licence-keys
+public/api/v1/resource-hub/reading-progress.php	api	2	2.7	JSON endpoint: resource-hub/reading-progress
+public/api/v1/rewards.php	api	1	1.4	JSON endpoint: v1/rewards
+public/api/v1/safety/blocks.php	api	0	0.10	JSON endpoint: safety/blocks
+public/api/v1/safety/reports.php	api	0	0.10	JSON endpoint: safety/reports
+public/api/v1/school/invoices.php	api	2	2.5	JSON endpoint: school/invoices
+public/api/v1/school/seats.php	api	2	2.5	JSON endpoint: school/seats
+public/api/v1/stream.php	api	1	1.4	JSON endpoint: v1/stream
+public/api/v1/studymate/answers.php	api	1	1.2	JSON endpoint: studymate/answers
+public/api/v1/studymate/diagnostics.php	api	1	1.2	JSON endpoint: studymate/diagnostics
+public/api/v1/studymate/hints.php	api	1	1.2	JSON endpoint: studymate/hints
+public/api/v1/studymate/homework-scans.php	api	2	2.3	JSON endpoint: studymate/homework-scans
+public/api/v1/studymate/lessons.php	api	1	1.2	JSON endpoint: studymate/lessons
+public/api/v1/studymate/levels.php	api	1	1.2	JSON endpoint: studymate/levels
+public/api/v1/studymate/mastery.php	api	1	1.2	JSON endpoint: studymate/mastery
+public/api/v1/studymate/next-item.php	api	1	1.2	JSON endpoint: studymate/next-item
+public/api/v1/studymate/practice-sessions.php	api	1	1.2	JSON endpoint: studymate/practice-sessions
+public/api/v1/studymate/roadmap-steps.php	api	1	1.2	JSON endpoint: studymate/roadmap-steps
+public/api/v1/studymate/roadmaps.php	api	1	1.2	JSON endpoint: studymate/roadmaps
+public/api/v1/sync/batches.php	api	1	1.6	JSON endpoint: sync/batches
+public/api/v1/techkids/code-feedback.php	api	2	2.3	JSON endpoint: techkids/code-feedback
+public/api/v1/techkids/courses.php	api	1	1.3	JSON endpoint: techkids/courses
+public/api/v1/techkids/enrollments.php	api	1	1.3	JSON endpoint: techkids/enrollments
+public/api/v1/techkids/exercises.php	api	1	1.3	JSON endpoint: techkids/exercises
+public/api/v1/techkids/portfolio.php	api	1	1.3	JSON endpoint: techkids/portfolio
+public/api/v1/techkids/project-board.php	api	1	1.3	JSON endpoint: techkids/project-board
+public/api/v1/techkids/projects.php	api	1	1.3	JSON endpoint: techkids/projects
+public/api/v1/techkids/reviews.php	api	1	1.3	JSON endpoint: techkids/reviews
+public/api/v1/techkids/runs.php	api	1	1.3	JSON endpoint: techkids/runs
+public/api/v1/techkids/submissions.php	api	1	1.3	JSON endpoint: techkids/submissions
+public/api/v1/webhook-subscriptions.php	api	2	2.6	JSON endpoint: v1/webhook-subscriptions
+public/assets/audio/.gitkeep	keep	0	0.5	audio assets
+public/assets/css/bands.css	css	0	0.5	Stylesheet: bands
+public/assets/css/base.css	css	0	0.5	Stylesheet: base
+public/assets/css/components.css	css	0	0.5	Stylesheet: components
+public/assets/css/dashboard.css	css	0	0.5	Stylesheet: dashboard
+public/assets/css/marketing.css	css	0	0.5	Stylesheet: marketing
+public/assets/css/print.css	css	0	0.5	Stylesheet: print
+public/assets/css/tokens.css	css	0	0.5	Stylesheet: tokens
+public/assets/fonts/.gitkeep	keep	0	0.5	fonts assets
+public/assets/img/.gitkeep	keep	0	0.5	img assets
+public/assets/img/icons.svg	text	0	0.8	Line-icon sprite used by icon()
+public/assets/js/ai-stream.js	js	2	2.3	SSE client for AI replies
+public/assets/js/api.js	js	0	0.5	fetch helper with CSRF header
+public/assets/js/app.js	js	0	0.5	Small progressive enhancements
+public/assets/js/blockly-loader.js	js	1	1.3	Load Blockly
+public/assets/js/cbt.js	js	2	2.1	CBT timer, navigator, autosave
+public/assets/js/charts.js	js	1	1.5	Progress charts
+public/assets/js/chess-board.js	js	2	2.2	Chess board UI
+public/assets/js/contest.js	js	3	3.1	Live contest UI
+public/assets/js/dashboard.js	js	0	0.8	Dashboard sidebar, menus, role switcher
+public/assets/js/forms.js	js	0	0.5	Form helpers
+public/assets/js/kanban.js	js	1	1.3	Project board drag and drop
+public/assets/js/lesson-player.js	js	1	1.2	Lesson player, read-aloud, 240p
+public/assets/js/observation-offline.js	js	3	3.4	Offline observation form
+public/assets/js/offline-sync.js	js	1	1.6	IndexedDB answer queue + sync
+public/assets/js/practice.js	js	1	1.2	Practice autosave and hints
+public/assets/js/pyodide-runner.js	js	1	1.3	Run Python in a Web Worker
+public/assets/js/qcode.js	js	3	3.3	Q-Code level UI and interpreter
+public/assets/js/qlang.js	js	3	3.3	Q-Lang UI
+public/assets/js/qmaths.js	js	2	2.2	Q-Maths UI
+public/assets/js/realtime-client.js	js	2	2.2	WebSocket client
+public/assets/js/sandbox-preview.js	js	1	1.3	HTML/JS sandbox iframe
+public/assets/js/words.js	js	3	3.3	Word-tile game UI
+public/auth/oauth/callback.php	page	0	0.7	Social sign-in callback: verify state, exchange code, sign in or link
+public/auth/oauth/index.php	page	0	0.7	Start Google / Facebook / LinkedIn sign-in (state, nonce, PKCE)
+public/auth/social-complete.php	page	0	0.7	Finish a new account after social sign-in (role, age, terms)
+public/author/courses.php	page	1	1.1	TechKids courses
+public/author/earnings.php	page	4	4.x	Royalties and sales
+public/author/ebooks.php	page	2	2.7	eBooks and workbooks for the Resource Hub
+public/author/ednet.php	page	2	2.4	CPD courses and teacher resources
+public/author/index.php	page	1	1.1	Author home: drafts, reviews, publishing
+public/author/items.php	page	1	1.1	Items (questions)
+public/author/labs.php	page	1	1.1	Labs
+public/author/lessons.php	page	1	1.1	Lessons
+public/author/levels.php	page	1	1.1	StudyMate levels and subjects
+public/author/review.php	page	1	1.1	Review queue: tutor StudyMate subjects and content waiting for approval
+public/author/skills.php	page	1	1.1	Skill graph
+public/blog/index.php	page	0	0.6	Blog list
+public/blog/post.php	page	0	0.6	Blog post (?slug=)
+public/careers.php	page	0	0.6	Open roles
+public/certificate.php	page	2	2.4	Printable signed EdNet course certificate (?code=)
+public/changelog.php	page	0	0.6	Release notes
+public/checkout/index.php	page	0	0.9	Checkout from the price book
+public/checkout/return.php	page	0	0.9	Payment return and verification
+public/child-login.php	page	0	0.7	Child sign-in on a trusted device: profile picker + PIN or picture password
+public/children/add.php	page	0	0.7	Add a child with a PIN or picture sign-in, or change a child's sign-in
+public/class-login.php	page	0	0.7	Class code + picture password
+public/contact.php	page	0	0.6	Contact and sales form
+public/courses/course.php	page	2	2.4	Course overview, lessons and progress
+public/courses/index.php	page	2	2.4	Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
+public/courses/lesson.php	page	2	2.4	Course lesson with a three-question check
+public/dev/oauth.php	page	0	0.7	LOCAL ONLY fake identity provider for testing social sign-in
+public/dev/paystack.php	page	0	0.7	LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
+public/developers.php	page	3	3.5	Developer portal
+public/ednet.php	page	0	0.6	EdNet landing page for educators and schools
+public/errors/403.php	page	0	0.6	Branded 403 error page
+public/errors/404.php	page	0	0.6	Branded 404 error page
+public/errors/419.php	page	0	0.6	Branded 419 error page
+public/errors/500.php	page	0	0.6	Branded 500 error page
+public/errors/503.php	page	0	0.6	Branded 503 error page
+public/errors/_error.php	template	0	0.5	Shared error page layout (403, 404, 419, 500, 503)
+public/exam-manager/blueprints.php	page	2	2.1	Mock blueprints
+public/exam-manager/exams.php	page	2	2.1	Exams (WAEC, NECO, JAMB, BECE, IGCSE…)
+public/exam-manager/index.php	page	2	2.1	ExamPrep overview: exams, item bank health, results
+public/exam-manager/item-bank.php	page	2	2.1	Exam item bank
+public/exam-manager/mocks.php	page	2	2.1	Scheduled national mocks
+public/exam-manager/results.php	page	2	2.1	Results and item analysis
+public/examprep/exam.php	page	0	0.6	Public exam page (?slug=): format, syllabus, sample, plans
+public/examprep/index.php	page	0	0.6	ExamPrep landing page
+public/finance/affiliates.php	page	2	2.7	Affiliate partners, clicks, conversions, commission
+public/finance/index.php	page	0	0.10	Revenue, MRR, failed payments
+public/finance/invoices.php	page	2	2.5	School invoices and purchase orders
+public/finance/orders.php	page	0	0.10	Orders
+public/finance/payouts.php	page	4	4.x	Tutor payouts: live tutoring and royalties; run monthly royalties
+public/finance/refunds.php	page	0	0.10	Refunds
+public/forgot-password.php	page	0	0.7	Request password reset
+public/game-manager/contests.php	page	3	3.1	Contests
+public/game-manager/index.php	page	2	2.2	Games and competitions overview
+public/game-manager/integrity.php	page	3	3.1	Fair-play and integrity review
+public/game-manager/leagues.php	page	2	2.2	Weekly leagues
+public/game-manager/puzzles.php	page	2	2.2	Chess puzzles and daily puzzles
+public/game-manager/quests.php	page	3	3.3	Q-Maths, Q-Code and Q-Lang level editor
+public/game-manager/ratings.php	page	3	3.1	Ratings and leaderboards
+public/game-manager/seasons.php	page	3	3.1	Olympiad seasons
+public/game-manager/tournaments.php	page	2	2.2	Tournaments
+public/game-manager/words.php	page	3	3.3	Word-tile dictionaries per band
+public/handlers/account-2fa-setup.php	handler	0	0.8	POST handler: account 2fa setup
+public/handlers/account-delete-request.php	handler	0	0.8	POST handler: account delete request
+public/handlers/account-export-request.php	handler	0	0.8	POST handler: account export request
+public/handlers/account-notifications-save.php	handler	0	0.8	POST handler: account notifications save
+public/handlers/account-password-change.php	handler	0	0.8	POST handler: account password change
+public/handlers/account-profile-save.php	handler	0	0.8	POST handler: account profile save
+public/handlers/add-child.php	handler	0	0.7	POST handler: add child
+public/handlers/admin-feature-toggle.php	handler	0	0.10	POST handler: admin feature toggle
+public/handlers/admin-org-verify.php	handler	0	0.10	POST handler: admin org verify
+public/handlers/admin-price-save.php	handler	0	0.10	POST handler: admin price save
+public/handlers/admin-refund.php	handler	0	0.10	POST handler: admin refund
+public/handlers/admin-user-update.php	handler	0	0.10	POST handler: admin user update
+public/handlers/affiliate-conversions-import.php	handler	2	2.7	POST handler: affiliate conversions import
+public/handlers/affiliate-partner-save.php	handler	2	2.7	POST handler: affiliate partner save
+public/handlers/appeal-submit.php	handler	3	3.1	POST handler: appeal submit
+public/handlers/appraisal-cycle-create.php	handler	3	3.4	POST handler: appraisal cycle create
+public/handlers/appraisal-evidence-add.php	handler	3	3.4	POST handler: appraisal evidence add
+public/handlers/appraisal-goal-add.php	handler	3	3.4	POST handler: appraisal goal add
+public/handlers/appraisal-manager-save.php	handler	3	3.4	POST handler: appraisal manager save
+public/handlers/appraisal-self-save.php	handler	3	3.4	POST handler: appraisal self save
+public/handlers/appraisal-self-start.php	handler	3	3.4	POST handler: appraisal self start
+public/handlers/appraisal-sign-off.php	handler	3	3.4	POST handler: appraisal sign off
+public/handlers/assignment-create.php	handler	1	1.7	POST handler: assignment create
+public/handlers/booking-create.php	handler	4	4.x	POST handler: booking create
+public/handlers/checkout-create.php	handler	0	0.9	POST handler: checkout create
+public/handlers/chess-move.php	handler	2	2.2	POST handler: chess move
+public/handlers/chess-new.php	handler	2	2.2	POST handler: chess new
+public/handlers/chess-puzzle-try.php	handler	2	2.2	POST handler: chess puzzle try
+public/handlers/chess-resign.php	handler	2	2.2	POST handler: chess resign
+public/handlers/child-login.php	handler	0	0.7	POST handler: child login
+public/handlers/class-create.php	handler	1	1.7	POST handler: class create
+public/handlers/class-learner-add.php	handler	0	0.7	POST handler: class learner add
+public/handlers/class-login.php	handler	0	0.7	POST handler: class login
+public/handlers/contact-submit.php	handler	0	0.6	POST handler: contact submit
+public/handlers/content-approve.php	handler	1	1.1	POST handler: content approve
+public/handlers/content-publish.php	handler	1	1.1	POST handler: content publish
+public/handlers/content-save-draft.php	handler	1	1.1	POST handler: content save draft
+public/handlers/content-submit-review.php	handler	1	1.1	POST handler: content submit review
+public/handlers/cpd-enrol.php	handler	2	2.4	POST handler: cpd enrol
+public/handlers/cpd-quiz-submit.php	handler	2	2.4	POST handler: cpd quiz submit
+public/handlers/device-revoke.php	handler	0	0.7	POST handler: device revoke
+public/handlers/examprep-cbt-save.php	handler	2	2.1	POST handler: examprep cbt save
+public/handlers/examprep-cbt-start.php	handler	2	2.1	POST handler: examprep cbt start
+public/handlers/forgot-password.php	handler	0	0.7	POST handler: forgot password
+public/handlers/invoice-download.php	handler	0	0.9	POST handler: invoice download
+public/handlers/job-apply.php	handler	3	3.4	POST handler: job apply
+public/handlers/job-post-create.php	handler	3	3.4	POST handler: job post create
+public/handlers/join-code-create.php	handler	1	1.7	POST handler: join code create
+public/handlers/judge-mark.php	handler	3	3.1	POST handler: judge mark
+public/handlers/lesson-plan-save.php	handler	2	2.4	POST handler: lesson plan save
+public/handlers/library-grant.php	handler	2	2.7	POST handler: library grant
+public/handlers/login-phone.php	handler	0	0.7	POST handler: login phone
+public/handlers/login.php	handler	0	0.7	POST handler: login
+public/handlers/logout.php	handler	0	0.7	POST handler: logout
+public/handlers/mentorship-request.php	handler	3	3.4	POST handler: mentorship request
+public/handlers/mock-schedule.php	handler	2	2.1	POST handler: mock schedule
+public/handlers/newsletter-subscribe.php	handler	0	0.6	POST handler: newsletter subscribe
+public/handlers/observation-save.php	handler	3	3.4	POST handler: observation save
+public/handlers/olympiad-register.php	handler	3	3.1	POST handler: olympiad register
+public/handlers/parent-approval.php	handler	1	1.5	POST handler: parent approval
+public/handlers/parent-consent-revoke.php	handler	1	1.5	POST handler: parent consent revoke
+public/handlers/parent-consent.php	handler	0	0.7	POST handler: parent consent
+public/handlers/parent-wellbeing-save.php	handler	1	1.5	POST handler: parent wellbeing save
+public/handlers/portfolio-visibility.php	handler	1	1.3	POST handler: portfolio visibility
+public/handlers/post-create.php	handler	3	3.4	POST handler: post create
+public/handlers/practicum-submit.php	handler	2	2.4	POST handler: practicum submit
+public/handlers/qmaths-submit.php	handler	2	2.2	POST handler: qmaths submit
+public/handlers/register.php	handler	0	0.7	POST handler: register
+public/handlers/report-comment-approve.php	handler	2	2.4	POST handler: report comment approve
+public/handlers/report-share-revoke.php	handler	1	1.5	POST handler: report share revoke
+public/handlers/report-share.php	handler	1	1.5	POST handler: report share
+public/handlers/reset-password.php	handler	0	0.7	POST handler: reset password
+public/handlers/resource-assign.php	handler	2	2.4	POST handler: resource assign
+public/handlers/resource-contribute.php	handler	2	2.4	POST handler: resource contribute
+public/handlers/resource-item-review.php	handler	2	2.7	POST handler: resource item review
+public/handlers/resource-item-save.php	handler	2	2.7	POST handler: resource item save
+public/handlers/resource-purchase.php	handler	2	2.7	POST handler: resource purchase
+public/handlers/roster-import.php	handler	1	1.7	POST handler: roster import
+public/handlers/royalties-run.php	handler	4	4.x	POST handler: royalties run
+public/handlers/safeguarding-action.php	handler	0	0.10	POST handler: safeguarding action
+public/handlers/safety-report.php	handler	0	0.10	POST handler: safety report
+public/handlers/school-demo-request.php	handler	0	0.6	POST handler: school demo request
+public/handlers/school-quote-request.php	handler	2	2.5	POST handler: school quote request
+public/handlers/seats-assign.php	handler	2	2.5	POST handler: seats assign
+public/handlers/session-revoke.php	handler	0	0.8	POST handler: session revoke
+public/handlers/social-complete.php	handler	0	0.7	POST handler: social complete
+public/handlers/social-unlink.php	handler	0	0.7	POST handler: social unlink
+public/handlers/studymate-diagnostic-submit.php	handler	1	1.2	POST handler: studymate diagnostic submit
+public/handlers/studymate-lesson-complete.php	handler	1	1.2	POST handler: studymate lesson complete
+public/handlers/studymate-practice-submit.php	handler	1	1.2	POST handler: studymate practice submit
+public/handlers/studymate-review-submit.php	handler	1	1.2	POST handler: studymate review submit
+public/handlers/studymate-roadmap-create.php	handler	1	1.2	POST handler: studymate roadmap create
+public/handlers/subscription-cancel.php	handler	0	0.9	POST handler: subscription cancel
+public/handlers/subscription-change.php	handler	0	0.9	POST handler: subscription change
+public/handlers/support-reply.php	handler	0	0.10	POST handler: support reply
+public/handlers/switch-role.php	handler	0	0.8	POST handler: switch role
+public/handlers/techkids-project-create.php	handler	1	1.3	POST handler: techkids project create
+public/handlers/techkids-project-update.php	handler	1	1.3	POST handler: techkids project update
+public/handlers/techkids-quiz-submit.php	handler	1	1.3	POST handler: techkids quiz submit
+public/handlers/trust-device.php	handler	0	0.7	POST handler: trust device
+public/handlers/tutor-listing-save.php	handler	4	4.x	POST handler: tutor listing save
+public/handlers/tutor-session-cancel.php	handler	4	4.x	POST handler: tutor session cancel
+public/handlers/tutor-session-complete.php	handler	4	4.x	POST handler: tutor session complete
+public/handlers/tutor-session-rate.php	handler	4	4.x	POST handler: tutor session rate
+public/handlers/tutor-session-schedule.php	handler	4	4.x	POST handler: tutor session schedule
+public/handlers/tutor-subject-review.php	handler	4	4.x	POST handler: tutor subject review
+public/handlers/tutor-subject-save.php	handler	4	4.x	POST handler: tutor subject save
+public/handlers/tutor-unit-complete.php	handler	4	4.x	POST handler: tutor unit complete
+public/handlers/two-factor.php	handler	0	0.7	POST handler: two factor
+public/handlers/verify-email.php	handler	0	0.7	POST handler: verify email
+public/handlers/verify-phone.php	handler	0	0.7	POST handler: verify phone
+public/help/article.php	page	0	0.6	Help article (?slug=)
+public/help/index.php	page	0	0.6	Help centre home with search
+public/how-it-works.php	page	0	0.6	Journeys per audience
+public/index.php	page	0	0.6	Home: hero, six modules, value pathways, pricing preview (individual + bulk), FAQ
+public/judge/appeals.php	page	3	3.1	Appeals
+public/judge/index.php	page	3	3.1	Judge home: assigned contests and deadlines
+public/judge/marking.php	page	3	3.1	Marking with rubric
+public/judge/papers.php	page	3	3.1	Assigned papers (anonymised)
+public/leaderboard.php	page	3	3.1	Public leaderboards (display names only)
+public/learn/assignments.php	page	1	1.4	Work set by your teachers across all modules
+public/learn/examprep/cbt.php	page	2	2.1	CBT simulator with server timer and autosave
+public/learn/examprep/index.php	page	2	2.1	My exams and readiness
+public/learn/examprep/mocks.php	page	2	2.1	Mock blueprints by exam
+public/learn/examprep/report.php	page	2	2.1	Mock report: sections, gaps, add to roadmap
+public/learn/index.php	page	0	0.8	Today's plan, continue where you left off, streak and goals
+public/learn/olympiad/contest.php	page	3	3.1	Live contest in secure mode
+public/learn/olympiad/index.php	page	3	3.1	Daily challenge and my contests
+public/learn/reports.php	page	1	1.5	My study, MindGames and Olympiad reports
+public/learn/rewards.php	page	1	1.4	XP, coins, badges and leagues
+public/learn/studymate/diagnostic.php	page	1	1.2	Adaptive placement test
+public/learn/studymate/helper.php	page	2	2.3	Self-hosted Socratic AI tutor (13+, guardian-enabled)
+public/learn/studymate/index.php	page	1	1.2	My subjects by level and progress
+public/learn/studymate/labs.php	page	1	1.2	Interactive labs and simulations
+public/learn/studymate/lesson.php	page	1	1.2	Lesson player with 240p option and read-aloud
+public/learn/studymate/practice.php	page	1	1.2	Adaptive practice with hint ladder
+public/learn/studymate/review.php	page	1	1.2	Spaced-repetition review
+public/learn/studymate/roadmap.php	page	1	1.2	Personal learning roadmap
+public/learn/studymate/subject.php	page	1	1.2	Subject page: topics, mastery, next step
+public/learn/studymate/tutor-subjects.php	page	4	4.x	StudyMate subjects created by IQSkool's top-appraised tutors
+public/learn/techkids/course.php	page	1	1.3	Course modules: lessons, challenge and quiz
+public/learn/techkids/index.php	page	1	1.3	TechKids courses: module 1 free, full courses in the plan tier
+public/learn/techkids/lab.php	page	1	1.3	Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
+public/learn/techkids/portfolio.php	page	1	1.3	My portfolio of projects
+public/learn/techkids/project.php	page	1	1.3	Project Kanban board
+public/legal/_legal.php	template	0	0.6	Shared legal page layout
+public/legal/acceptable-use.php	page	0	0.6	Acceptable use policy
+public/legal/children-privacy.php	page	0	0.6	Children's privacy notice for parents
+public/legal/cookies.php	page	0	0.6	Cookie notice
+public/legal/privacy.php	page	0	0.6	Privacy notice
+public/legal/refunds.php	page	0	0.6	Refund policy
+public/legal/terms.php	page	0	0.6	Terms of service
+public/library/index.php	page	2	2.7	eBooks, workbooks, software and tools I can use
+public/library/read.php	page	2	2.7	eBook reader with read-aloud and offline
+public/library/tool.php	page	2	2.7	Launch a software or ed-tool item with its licence
+public/login.php	page	0	0.7	Sign in (password or email code)
+public/manifest.webmanifest	json	1	1.6	PWA manifest
+public/mindgames.php	page	0	0.6	MindGames landing page
+public/notifications.php	page	1	1.4	In-app notifications
+public/olympiad/event.php	page	3	3.1	Public Olympiad event (?slug=)
+public/olympiad/index.php	page	0	0.6	Olympiad landing page
+public/parent-consent.php	page	0	0.7	Verifiable parental consent
+public/parent/ai.php	page	2	2.3	Turn the AI study helper on or off, see usage
+public/parent/approvals.php	page	1	1.5	Portfolio, friends and events to approve
+public/parent/billing.php	page	0	0.9	Plans for each child: Pro, Elite, Genius, Family bundles — 3, 6 or 12 months
+public/parent/child.php	page	1	1.5	One child's progress per module
+public/parent/children.php	page	0	0.7	Your children: add a child, change PIN or pictures, open reports
+public/parent/consent.php	page	1	1.5	Consents per child
+public/parent/devices.php	page	0	0.7	Trusted devices where your children can sign in
+public/parent/index.php	page	0	0.8	Family overview: each child's week at a glance
+public/parent/reports.php	page	1	1.5	Study, MindGames and Olympiad reports for each child, with print and share links
+public/parent/tutors.php	page	4	4.x	Match your child with a top-appraised tutor for any exam, for 3 or 6 months
+public/parent/wellbeing.php	page	1	1.5	Screen time, bedtime and chat settings
+public/parents.php	page	0	0.6	Audience page for parents
+public/play/chess/game.php	page	2	2.2	Live chess game over WebSocket
+public/play/chess/index.php	page	2	2.2	Chess lobby: vs AI, casual, rated
+public/play/chess/puzzles.php	page	2	2.2	Daily and themed puzzles
+public/play/index.php	page	2	2.2	MindGames hub
+public/play/leagues.php	page	2	2.2	Weekly leagues
+public/play/qcode.php	page	3	3.3	Q-Code Quest worlds and levels
+public/play/qlang.php	page	3	3.3	Phonics, spelling, Yoruba, Igbo, Hausa, French
+public/play/qmaths.php	page	2	2.2	Q-Maths Quest arcade and duels
+public/play/tournaments.php	page	2	2.2	Tournaments
+public/play/words.php	page	3	3.3	Original IQSkool word-tile game
+public/pricing.php	page	0	0.6	Pricing tabs: individual (Pro/Elite/Genius), families, teachers, schools — from cat_prices
+public/register.php	page	0	0.7	Register: parent, student 13–18, teacher, tutor, school or club
+public/report.php	page	1	1.5	Read-only shared progress report (?t=), first name only, expiring link
+public/reset-password.php	page	0	0.7	Set new password
+public/resource-hub/index.php	page	0	0.6	Resource Hub: eBooks, software and ed-tools (IQSkool and partner picks)
+public/resource-hub/item.php	page	0	0.6	Resource detail (?slug=): own item or affiliate pick with disclosure
+public/robots.txt	text	0	0.6	robots.txt
+public/safeguarding/ai-review.php	page	2	2.3	AI tutor safety flags
+public/safeguarding/consents.php	page	0	0.10	Consent records and disputes
+public/safeguarding/incidents.php	page	0	0.10	Incident log and referrals
+public/safeguarding/index.php	page	0	0.10	Safeguarding queue (SLA timers)
+public/safeguarding/moderation.php	page	3	3.4	Ed-Connect and chat moderation
+public/safeguarding/reports.php	page	0	0.10	Safety reports from users
+public/school/appraisal/cycles.php	page	3	3.4	Appraisal cycles
+public/school/appraisal/frameworks.php	page	3	3.4	Appraisal frameworks
+public/school/appraisal/observe.php	page	3	3.4	Lesson observation form (offline-capable)
+public/school/appraisal/review.php	page	3	3.4	Appraiser review: ratings, observations, evidence, summary and sign-off
+public/school/billing.php	page	2	2.5	Invoices, purchase orders, per-term billing
+public/school/classes.php	page	1	1.7	Classes
+public/school/data.php	page	2	2.5	Exports and data-processing agreement
+public/school/index.php	page	0	0.8	School or club home: seats, usage, alerts
+public/school/olympiad.php	page	3	3.1	Olympiad teams and entries
+public/school/reports.php	page	2	2.5	Reports by class and subject
+public/school/roster-import.php	page	1	1.7	CSV roster import
+public/school/seats.php	page	2	2.5	Seats at the school price per learner per year
+public/school/staff-cpd.php	page	3	3.4	Staff course progress, completions and CPD hours
+public/school/teachers.php	page	1	1.7	Teachers
+public/schools.php	page	0	0.6	Audience page for schools + demo request form
+public/search.php	page	0	0.6	Site search (MariaDB FULLTEXT)
+public/sitemap.xml.php	page	0	0.6	Generated sitemap.xml
+public/sponsor/impact.php	page	3	3.1	Impact report (aggregated, no child data)
+public/sponsor/index.php	page	3	3.1	Funded seats, prizes and impact
+public/sponsor/prizes.php	page	3	3.1	Olympiad prizes
+public/sponsor/seats.php	page	3	3.1	Seats you fund and where they go
+public/status.php	page	0	0.6	Service status
+public/studymate/_level.php	template	0	0.6	Shared StudyMate level page
+public/studymate/a-level.php	page	0	0.6	StudyMate A-Level (A-Level (AS and A2), ages 16–18) public page
+public/studymate/elementary.php	page	0	0.6	StudyMate Elementary (Nursery 3 – Primary 6, ages 5–11) public page
+public/studymate/high-school.php	page	0	0.6	StudyMate High School (SSS 1–3, ages 14–18) public page
+public/studymate/index.php	page	0	0.6	StudyMate landing page (Elementary, Middle School, High School, A-Level)
+public/studymate/middle-school.php	page	0	0.6	StudyMate Middle School (JSS 1–3, ages 11–14) public page
+public/support/help-articles.php	page	0	0.10	Help centre articles
+public/support/index.php	page	0	0.10	Support desk
+public/support/schools.php	page	0	0.10	School onboarding and verification help
+public/support/users.php	page	0	0.10	Find an account (read-only, audited)
+public/sw.js	js	1	1.6	Service worker: shell cache, content packs, offline answer queue
+public/teach/ai/worksheet.php	page	2	2.4	AI worksheet and quiz draft
+public/teach/appraisal.php	page	3	3.4	My appraisal: self-review against standards, evidence, goals, sign-off — or a private self-appraisal
+public/teach/assignments.php	page	1	1.7	Cross-module assignments
+public/teach/certificates.php	page	2	2.4	My certificates and CPD hours
+public/teach/class.php	page	1	1.7	Class roster, join code and progress
+public/teach/classes.php	page	1	1.7	My classes
+public/teach/collections.php	page	2	2.4	My collections
+public/teach/connect.php	page	3	3.4	Communities
+public/teach/events.php	page	3	3.4	Webinars and events
+public/teach/gradebook.php	page	2	2.4	Gradebook
+public/teach/growth.php	page	2	2.4	Growth dashboard
+public/teach/index.php	page	0	0.8	Teacher / EdNet home: classes, tasks, growth
+public/teach/jobs.php	page	3	3.4	Job board
+public/teach/lesson-plans.php	page	2	2.4	Lesson plans with self-hosted AI draft
+public/teach/mentoring.php	page	3	3.4	Mentoring
+public/teach/mocks.php	page	2	2.1	Schedule class mocks
+public/teach/planner.php	page	2	2.4	Planner and timetable
+public/teach/profile.php	page	3	3.4	Verified educator profile
+public/teach/report-comments.php	page	2	2.4	Report-card comment drafts
+public/teach/resource.php	page	2	2.4	Resource detail, download and assign
+public/teach/resources.php	page	2	2.4	Resource library
+public/teachers.php	page	0	0.6	Audience page for teachers + sign-up
+public/techkids/course.php	page	0	0.6	Public course detail (?slug=)
+public/techkids/courses.php	page	0	0.6	TechKids course library by tier and age, from tk_courses
+public/techkids/index.php	page	0	0.6	TechKids landing page
+public/tutor/index.php	page	4	4.x	Tutor home: marketplace eligibility, learners, earnings
+public/tutor/listing.php	page	4	4.x	Live tutoring listing: exams, subjects, monthly rate, capacity
+public/tutor/payouts.php	page	4	4.x	Earnings from live tutoring and subject royalties
+public/tutor/reviews.php	page	4	4.x	Ratings and reviews from parents
+public/tutor/schedule.php	page	4	4.x	Availability and schedule
+public/tutor/sessions.php	page	4	4.x	Sessions
+public/tutor/students.php	page	4	4.x	Learners I teach (guardian-approved)
+public/tutor/subjects.php	page	4	4.x	Create StudyMate subjects and earn royalties (top-appraised tutors)
+public/verify-certificate.php	page	2	2.4	Public certificate verification (EdNet IQS- codes, Olympiad OL- codes)
+public/verify-email.php	page	0	0.7	Email verification
+public/verify-phone.php	page	0	0.7	Phone OTP (SMS/WhatsApp)
+public/webhooks/affiliate-postback.php	webhook	2	2.7	Inbound affiliate-postback webhook (verify signature, store raw, process idempotently)
+public/webhooks/flutterwave.php	webhook	2	2.5	Inbound flutterwave webhook (verify signature, store raw, process idempotently)
+public/webhooks/paystack.php	webhook	0	0.9	Inbound paystack webhook (verify signature, store raw, process idempotently)
+public/webhooks/stripe.php	webhook	3	3.5	Inbound stripe webhook (verify signature, store raw, process idempotently)
+public/webhooks/termii.php	webhook	0	0.7	Inbound termii webhook (verify signature, store raw, process idempotently)
+public/webhooks/whatsapp.php	webhook	1	1.5	Inbound whatsapp webhook (verify signature, store raw, process idempotently)
+scripts/a11y-check.js	script	0	0.5	Accessibility check (axe-core in Playwright): roles, phone width, dark mode
+scripts/analytics-nightly.php	script	1	1.4	Analytics summaries and item stats
+scripts/auth-smoke.php	script	0	0.7	End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)
+scripts/backup.sh	shell	0	0.2	Nightly mariabackup + off-site copy
+scripts/build-content-packs.php	script	1	1.6	Build signed offline content packs
+scripts/check-architecture.php	script	0	0.3	CI: SQL only in includes/, table prefixes, tenant helper
+scripts/content-tracker.php	script	1	1.1	Generate the content tracker (every module's titles and completeness)
+scripts/create-user.php	script	0	0.7	Create invited accounts (staff, judges, sponsors, authors) from the CLI
+scripts/credential-expiry.php	script	2	2.4	Credential expiry reminders
+scripts/db-docs.php	script	0	0.4	Generate the data dictionary
+scripts/db-migrate.php	script	0	0.4	Apply migrations, record checksums, regenerate schema/install/upgrade SQL
+scripts/db-seed.php	script	0	0.4	Load reference (and demo) seeds
+scripts/dev-router.php	script	0	0.2	Router for the PHP built-in server (no-Docker local option)
+scripts/dev/generators/README.md	doc	0	0.1	What each one-off generator produced; do not re-run
+scripts/dev/generators/build_dashboards_json.py	text	0	0.1	One-off generator (reference only): build_dashboards_json
+scripts/dev/generators/comparison/model.py	text	0	0.1	Planning model behind docs/bipnov-vs-iqskool.md
+scripts/dev/generators/content_gen.py	text	0	0.1	One-off generator (reference only): content_gen
+scripts/dev/generators/content_tk.py	text	0	0.1	One-off generator (reference only): content_tk
+scripts/dev/generators/cpd/build.py	text	2	2.4	Course content generator (reference only): cpd/build
+scripts/dev/generators/cpd/c1.py	text	2	2.4	Course content generator (reference only): cpd/c1
+scripts/dev/generators/cpd/c2.py	text	2	2.4	Course content generator (reference only): cpd/c2
+scripts/dev/generators/cpd/c3.py	text	2	2.4	Course content generator (reference only): cpd/c3
+scripts/dev/generators/gen_migrations.py	text	0	0.1	One-off generator (reference only): gen_migrations
+scripts/dev/generators/gen_pages.py	text	0	0.1	One-off generator (reference only): gen_pages
+scripts/dev/generators/gen_seeds.py	text	0	0.1	One-off generator (reference only): gen_seeds
+scripts/dev/mail-last.php	script	0	0.7	LOCAL ONLY: print the newest email written by the log mail driver
+scripts/dev/setup-env.php	script	0	0.2	composer setup: create .env with a random APP_KEY
+scripts/dev/sms-last.php	script	0	0.7	Show the newest SMS from the local log driver
+scripts/dev/totp.php	script	0	0.7	LOCAL ONLY: enrol/print TOTP codes for demo staff accounts
+scripts/docs-drift.php	script	0	0.3	CI: generated docs up to date
+scripts/docs-pages.php	script	0	0.6	Generate docs/page-features.md from page headers
+scripts/docs-workflow.php	script	1	1.1	Generate workflow diagrams and sitemap
+scripts/functionality-summary.php	script	0	0.2	Generate the functionality summary (content, pages, spec coverage)
+scripts/ideal-file-set.php	script	0	0.2	Generate the ideal file set (every planned file and its status)
+scripts/leaderboard-snapshot.php	script	2	2.2	Snapshot Redis leaderboards
+scripts/md-to-docx.js	js	3	3.6	Build Word versions of business docs
+scripts/oauth-check.php	script	0	0.7	Check social sign-in config, redirect URI and provider discovery documents
+scripts/partition-maintenance.php	script	1	1.2	Add next month's partitions; archive old
+scripts/reconcile-payments.php	script	0	0.9	Daily payment reconciliation
+scripts/renewals.php	script	0	0.9	Renewal reminders before each term ends
+scripts/retention-cleanup.php	script	0	0.4	Retention and anonymisation
+scripts/royalties-run.php	script	4	4.x	Monthly tutor-subject royalties (cron on the 1st)
+scripts/smoke-test.php	script	0	0.6	Requests every public URL and checks status and title
+scripts/sql_functions.php	script	0	0.4	SQL helpers shared by db-migrate.php and db-seed.php
+scripts/weekly-parent-report.php	script	1	1.5	Weekly parent report
+services/code-runner/sandbox/README.md	doc	3	3.2	Sandbox images and limits
+services/code-runner/worker.php	service	3	3.2	Code runner worker (isolate sandboxes, no network)
+services/realtime/rooms/chess_room.php	service	2	2.2	Chess room
+services/realtime/rooms/contest_room.php	service	3	3.1	Live contest room
+services/realtime/rooms/qmaths_duel_room.php	service	2	2.2	Q-Maths duel room
+services/realtime/rooms/words_room.php	service	3	3.3	Word-tile game room
+services/realtime/server.php	service	2	2.2	PHP Workerman WebSocket server entry point
+services/supervisor/iqskool.conf	text	0	0.2	Supervisor programs: workers, realtime
+services/workers/ai_batch_worker.php	service	2	2.3	Nightly AI batch jobs
+services/workers/grading_worker.php	service	1	1.3	Grading jobs
+services/workers/notifications_sender.php	service	0	0.9	Email/SMS/WhatsApp sender with retries
+services/workers/outbox_relay.php	service	0	0.3	Outbox relay: events → listeners
+storage/cache/.gitkeep	keep	0	0.1	storage/cache
+storage/logs/.gitkeep	keep	0	0.1	storage/logs
+storage/mail/.gitkeep	keep	0	0.7	storage/mail (log mail driver output, git-ignored)
+storage/uploads/.gitkeep	keep	0	0.1	storage/uploads
+templates/auth-layout.php	template	0	0.5	Layout: auth-layout
+templates/cookie-notice.php	template	0	0.5	Layout: cookie-notice
+templates/dashboard-layout.php	template	0	0.5	Layout: dashboard-layout
+templates/dashboard-sidebar.php	template	0	0.5	Layout: dashboard-sidebar
+templates/dashboard-topbar.php	template	0	0.5	Layout: dashboard-topbar
+templates/emails/account-approved.php	template	0	0.7	Email template: account-approved
+templates/emails/account-exists.php	template	0	0.7	Email template: account-exists
+templates/emails/appraisal-opened.php	template	3	3.4	Email template: appraisal-opened
+templates/emails/appraisal-ready.php	template	3	3.4	Email template: appraisal-ready
+templates/emails/appraisal-signed.php	template	3	3.4	Email template: appraisal-signed
+templates/emails/assignment-new.php	template	1	1.7	Email template: assignment-new
+templates/emails/certificate-issued.php	template	2	2.4	Email template: certificate-issued
+templates/emails/child-locked.php	template	0	0.7	Email template: child-locked
+templates/emails/contest-result.php	template	3	3.1	Email template: contest-result
+templates/emails/guardian-consent.php	template	0	0.7	Email template: guardian-consent
+templates/emails/otp.php	template	0	0.7	Email template: otp
+templates/emails/password-changed.php	template	0	0.7	Email template: password-changed
+templates/emails/password-reset.php	template	0	0.7	Email template: password-reset
+templates/emails/payment-failed.php	template	0	0.9	Email template: payment-failed
+templates/emails/receipt.php	template	0	0.9	Email template: receipt
+templates/emails/renewal-reminder.php	template	0	0.9	Email template: renewal-reminder
+templates/emails/tutoring-booked.php	template	4	4.x	Email template: tutoring-booked
+templates/emails/verify-email.php	template	0	0.7	Email template: verify-email
+templates/emails/weekly-report.php	template	1	1.5	Email template: weekly-report
+templates/footer.php	template	0	0.5	Layout: footer
+templates/header.php	template	0	0.5	Layout: header
+templates/partials/alert.php	template	0	0.5	Partial: alert
+templates/partials/appraisal-compare.php	template	0	0.7	Partial: Self vs appraiser averages
+templates/partials/appraisal-extras.php	template	0	0.7	Partial: Appraisal evidence, goals, observations
+templates/partials/appraisal-ratings.php	template	0	0.7	Partial: Appraisal ratings grid
+templates/partials/audience.php	template	0	0.6	Who a page is for
+templates/partials/badge.php	template	0	0.5	Partial: badge
+templates/partials/band-theme.php	template	0	0.5	Partial: band-theme
+templates/partials/breadcrumbs.php	template	0	0.5	Partial: breadcrumbs
+templates/partials/button.php	template	0	0.5	Partial: button
+templates/partials/card.php	template	0	0.5	Partial: card
+templates/partials/certificates-list.php	template	0	0.7	Partial: My certificates and CPD hours
+templates/partials/checklist.php	template	0	0.6	Tick list
+templates/partials/chess-board.php	template	0	0.7	Partial: Chess board without JavaScript (links, buttons, spoken labels)
+templates/partials/child-secret.php	template	0	0.7	Partial: PIN and picture-password inputs
+templates/partials/course-card.php	template	0	0.5	Partial: course-card
+templates/partials/cta.php	template	0	0.6	Call to action band
+templates/partials/dashboard-placeholder.php	template	0	0.8	Partial: Placeholder body for dashboard pages not built yet
+templates/partials/earnings.php	template	0	0.7	Partial: Tutor payouts table
+templates/partials/empty-state.php	template	0	0.5	Partial: empty-state
+templates/partials/faq.php	template	0	0.6	Questions and answers
+templates/partials/feature-grid.php	template	0	0.6	Feature grid
+templates/partials/field.php	template	0	0.5	Form field with label, hint and error
+templates/partials/form-field.php	template	0	0.5	Partial: form-field
+templates/partials/lesson-plan-view.php	template	0	0.7	Partial: Printable lesson plan
+templates/partials/level-card.php	template	0	0.5	Partial: level-card
+templates/partials/modal.php	template	0	0.5	Partial: modal
+templates/partials/module-card.php	template	0	0.5	Partial: module-card
+templates/partials/nav-links.php	template	0	0.6	Navigation links
+templates/partials/pagination.php	template	0	0.5	Partial: pagination
+templates/partials/plan-gate.php	template	0	0.7	Partial: Upgrade panel on learner pages that need a higher plan
+templates/partials/plan-includes.php	template	0	0.9	What a plan includes
+templates/partials/price-card.php	template	0	0.5	Partial: price-card
+templates/partials/progress-ring.php	template	0	0.5	Partial: progress-ring
+templates/partials/register-fields.php	template	0	0.7	Partial: Registration fields shared by /register and /auth/social-complete
+templates/partials/report-controls.php	template	0	0.7	Partial: Report picker
+templates/partials/report.php	template	0	0.7	Partial: Study / MindGames / Olympiad report
+templates/partials/resource-card.php	template	0	0.6	Resource Hub item card
+templates/partials/section-head.php	template	0	0.6	Section heading with lead
+templates/partials/social-buttons.php	template	0	0.7	Partial: Google / Facebook / LinkedIn sign-in buttons
+templates/partials/stepper.php	template	0	0.5	Partial: stepper
+templates/partials/steps.php	template	0	0.6	Numbered steps
+templates/partials/table.php	template	0	0.5	Partial: table
+templates/partials/tabs.php	template	0	0.5	Partial: tabs
+templates/partials/toast.php	template	0	0.5	Partial: toast
+templates/sections/module-landing.php	template	0	0.6	Module landing page layout
+tests/E2E/cbt-mock.spec.js	js	2	2.1	Playwright journey: cbt-mock
+tests/E2E/chess-game.spec.js	js	2	2.2	Playwright journey: chess-game
+tests/E2E/ednet-lesson-plan.spec.js	js	2	2.4	Playwright journey: ednet-lesson-plan
+tests/E2E/offline-sync.spec.js	js	1	1.6	Playwright journey: offline-sync
+tests/E2E/olympiad-contest.spec.js	js	3	3.1	Playwright journey: olympiad-contest
+tests/E2E/signup-consent-pay.spec.js	js	0	0.9	Playwright journey: signup-consent-pay
+tests/E2E/studymate-practice.spec.js	js	1	1.2	Playwright journey: studymate-practice
+tests/E2E/techkids-lab.spec.js	js	1	1.3	Playwright journey: techkids-lab
+tests/Feature/Api/Admin_Api_V1ApiTest.php	test	0	0.10	Feature tests for public/admin/api/v1/*
+tests/Feature/Api/Api_Partner_V1ApiTest.php	test	3	3.5	Feature tests for public/api/partner/v1/*
+tests/Feature/Api/Api_V1ApiTest.php	test	0	0.7	Feature tests for public/api/v1/*
+tests/Feature/Api/Api_V1_AiApiTest.php	test	2	2.3	Feature tests for public/api/v1/ai/*
+tests/Feature/Api/Api_V1_AuthApiTest.php	test	0	0.7	Feature tests for public/api/v1/auth/*
+tests/Feature/Api/Api_V1_BillingApiTest.php	test	0	0.9	Feature tests for public/api/v1/billing/*
+tests/Feature/Api/Api_V1_CatalogApiTest.php	test	0	0.9	Feature tests for public/api/v1/catalog/*
+tests/Feature/Api/Api_V1_ClassesApiTest.php	test	1	1.7	Feature tests for public/api/v1/classes/*
+tests/Feature/Api/Api_V1_EdnetApiTest.php	test	2	2.4	Feature tests for public/api/v1/ednet/*
+tests/Feature/Api/Api_V1_ExamprepApiTest.php	test	2	2.1	Feature tests for public/api/v1/examprep/*
+tests/Feature/Api/Api_V1_JoinCodesApiTest.php	test	0	0.7	Feature tests for public/api/v1/join-codes/*
+tests/Feature/Api/Api_V1_LearnersApiTest.php	test	0	0.7	Feature tests for public/api/v1/learners/*
+tests/Feature/Api/Api_V1_MindgamesApiTest.php	test	2	2.2	Feature tests for public/api/v1/mindgames/*
+tests/Feature/Api/Api_V1_OlympiadApiTest.php	test	3	3.1	Feature tests for public/api/v1/olympiad/*
+tests/Feature/Api/Api_V1_OrgsApiTest.php	test	0	0.7	Feature tests for public/api/v1/orgs/*
+tests/Feature/Api/Api_V1_PublicApiTest.php	test	1	1.3	Feature tests for public/api/v1/public/*
+tests/Feature/Api/Api_V1_ResourceHubApiTest.php	test	2	2.7	Feature tests for public/api/v1/resource-hub/*
+tests/Feature/Api/Api_V1_SafetyApiTest.php	test	0	0.10	Feature tests for public/api/v1/safety/*
+tests/Feature/Api/Api_V1_SchoolApiTest.php	test	2	2.5	Feature tests for public/api/v1/school/*
+tests/Feature/Api/Api_V1_StudymateApiTest.php	test	1	1.2	Feature tests for public/api/v1/studymate/*
+tests/Feature/Api/Api_V1_SyncApiTest.php	test	1	1.6	Feature tests for public/api/v1/sync/*
+tests/Feature/Api/Api_V1_TechkidsApiTest.php	test	1	1.3	Feature tests for public/api/v1/techkids/*
+tests/Feature/AuthFlowTest.php	include	0	0.7	Register → verify → login → 2FA → consent → reset flows
+tests/Feature/BillingRulesTest.php	include	0	0.9	Term pricing, month arithmetic, webhook signatures, tier thresholds
+tests/Feature/CoursesAndCredentialsTest.php	include	2	2.4	Course content structure and signed certificate checks
+tests/Feature/DashboardPagesTest.php	include	0	0.8	Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)
+tests/Feature/OauthIdTokenTest.php	include	0	0.7	OIDC ID-token verification (signature, issuer, audience, nonce, expiry)
+tests/Feature/Pages/AboutPageTest.php	test	0	0.6	Feature test for /about
+tests/Feature/Pages/Auth_Oauth_CallbackPageTest.php	test	0	0.7	Feature test for /auth/oauth/callback
+tests/Feature/Pages/Auth_Oauth_IndexPageTest.php	test	0	0.7	Feature test for /auth/oauth
+tests/Feature/Pages/Auth_SocialCompletePageTest.php	test	0	0.7	Feature test for /auth/social-complete
+tests/Feature/Pages/Blog_IndexPageTest.php	test	0	0.6	Feature test for /blog
+tests/Feature/Pages/Blog_PostPageTest.php	test	0	0.6	Feature test for /blog/post
+tests/Feature/Pages/CareersPageTest.php	test	0	0.6	Feature test for /careers
+tests/Feature/Pages/CertificatePageTest.php	test	2	2.4	Feature test for /certificate
+tests/Feature/Pages/ChangelogPageTest.php	test	0	0.6	Feature test for /changelog
+tests/Feature/Pages/Checkout_IndexPageTest.php	test	0	0.9	Feature test for /checkout
+tests/Feature/Pages/Checkout_ReturnPageTest.php	test	0	0.9	Feature test for /checkout/return
+tests/Feature/Pages/ChildLoginPageTest.php	test	0	0.7	Feature test for /child-login
+tests/Feature/Pages/ClassLoginPageTest.php	test	0	0.7	Feature test for /class-login
+tests/Feature/Pages/ContactPageTest.php	test	0	0.6	Feature test for /contact
+tests/Feature/Pages/Dev_OauthPageTest.php	test	0	0.7	Feature test for /dev/oauth
+tests/Feature/Pages/Dev_PaystackPageTest.php	test	0	0.7	Feature test for /dev/paystack
+tests/Feature/Pages/DevelopersPageTest.php	test	3	3.5	Feature test for /developers
+tests/Feature/Pages/EdnetPageTest.php	test	0	0.6	Feature test for /ednet
+tests/Feature/Pages/Errors_403PageTest.php	test	0	0.6	Feature test for (error 403)
+tests/Feature/Pages/Errors_404PageTest.php	test	0	0.6	Feature test for (error 404)
+tests/Feature/Pages/Errors_419PageTest.php	test	0	0.6	Feature test for (error 419)
+tests/Feature/Pages/Errors_500PageTest.php	test	0	0.6	Feature test for (error 500)
+tests/Feature/Pages/Errors_503PageTest.php	test	0	0.6	Feature test for (error 503)
+tests/Feature/Pages/Examprep_ExamPageTest.php	test	0	0.6	Feature test for /examprep/exam
+tests/Feature/Pages/Examprep_IndexPageTest.php	test	0	0.6	Feature test for /examprep
+tests/Feature/Pages/ForgotPasswordPageTest.php	test	0	0.7	Feature test for /forgot-password
+tests/Feature/Pages/Help_ArticlePageTest.php	test	0	0.6	Feature test for /help/article
+tests/Feature/Pages/Help_IndexPageTest.php	test	0	0.6	Feature test for /help
+tests/Feature/Pages/HomePageTest.php	test	0	0.6	Feature test for /
+tests/Feature/Pages/HowItWorksPageTest.php	test	0	0.6	Feature test for /how-it-works
+tests/Feature/Pages/LeaderboardPageTest.php	test	3	3.1	Feature test for /leaderboard
+tests/Feature/Pages/Legal_AcceptableUsePageTest.php	test	0	0.6	Feature test for /legal/acceptable-use
+tests/Feature/Pages/Legal_ChildrenPrivacyPageTest.php	test	0	0.6	Feature test for /legal/children-privacy
+tests/Feature/Pages/Legal_CookiesPageTest.php	test	0	0.6	Feature test for /legal/cookies
+tests/Feature/Pages/Legal_PrivacyPageTest.php	test	0	0.6	Feature test for /legal/privacy
+tests/Feature/Pages/Legal_RefundsPageTest.php	test	0	0.6	Feature test for /legal/refunds
+tests/Feature/Pages/Legal_TermsPageTest.php	test	0	0.6	Feature test for /legal/terms
+tests/Feature/Pages/LoginPageTest.php	test	0	0.7	Feature test for /login
+tests/Feature/Pages/MindgamesPageTest.php	test	0	0.6	Feature test for /mindgames
+tests/Feature/Pages/Olympiad_EventPageTest.php	test	3	3.1	Feature test for /olympiad/event
+tests/Feature/Pages/Olympiad_IndexPageTest.php	test	0	0.6	Feature test for /olympiad
+tests/Feature/Pages/Page2faPageTest.php	test	0	0.7	Feature test for /2fa
+tests/Feature/Pages/ParentConsentPageTest.php	test	0	0.7	Feature test for /parent-consent
+tests/Feature/Pages/ParentsPageTest.php	test	0	0.6	Feature test for /parents
+tests/Feature/Pages/PricingPageTest.php	test	0	0.6	Feature test for /pricing
+tests/Feature/Pages/RegisterPageTest.php	test	0	0.7	Feature test for /register
+tests/Feature/Pages/ReportPageTest.php	test	1	1.5	Feature test for /report
+tests/Feature/Pages/ResetPasswordPageTest.php	test	0	0.7	Feature test for /reset-password
+tests/Feature/Pages/ResourceHub_IndexPageTest.php	test	0	0.6	Feature test for /resource-hub
+tests/Feature/Pages/ResourceHub_ItemPageTest.php	test	0	0.6	Feature test for /resource-hub/item
+tests/Feature/Pages/SchoolsPageTest.php	test	0	0.6	Feature test for /schools
+tests/Feature/Pages/SearchPageTest.php	test	0	0.6	Feature test for /search
+tests/Feature/Pages/SitemapXmlPageTest.php	test	0	0.6	Feature test for /sitemap.xml
+tests/Feature/Pages/StatusPageTest.php	test	0	0.6	Feature test for /status
+tests/Feature/Pages/Studymate_ALevelPageTest.php	test	0	0.6	Feature test for /studymate/a-level
+tests/Feature/Pages/Studymate_ElementaryPageTest.php	test	0	0.6	Feature test for /studymate/elementary
+tests/Feature/Pages/Studymate_HighSchoolPageTest.php	test	0	0.6	Feature test for /studymate/high-school
+tests/Feature/Pages/Studymate_IndexPageTest.php	test	0	0.6	Feature test for /studymate
+tests/Feature/Pages/Studymate_MiddleSchoolPageTest.php	test	0	0.6	Feature test for /studymate/middle-school
+tests/Feature/Pages/TeachersPageTest.php	test	0	0.6	Feature test for /teachers
+tests/Feature/Pages/Techkids_CoursePageTest.php	test	0	0.6	Feature test for /techkids/course
+tests/Feature/Pages/Techkids_CoursesPageTest.php	test	0	0.6	Feature test for /techkids/courses
+tests/Feature/Pages/Techkids_IndexPageTest.php	test	0	0.6	Feature test for /techkids
+tests/Feature/Pages/VerifyCertificatePageTest.php	test	2	2.4	Feature test for /verify-certificate
+tests/Feature/Pages/VerifyEmailPageTest.php	test	0	0.7	Feature test for /verify-email
+tests/Feature/Pages/VerifyPhonePageTest.php	test	0	0.7	Feature test for /verify-phone
+tests/Unit/AffiliateFunctionsTest.php	test	2	2.7	Unit tests for includes/affiliate_functions.php
+tests/Unit/AiFunctionsTest.php	test	2	2.3	Unit tests for includes/ai_functions.php
+tests/Unit/ApiFunctionsTest.php	test	0	0.3	Unit tests for includes/api_functions.php
+tests/Unit/AuditFunctionsTest.php	test	0	0.3	Unit tests for includes/audit_functions.php
+tests/Unit/AuthFunctionsTest.php	test	0	0.7	Unit tests for includes/auth_functions.php
+tests/Unit/AuthzFunctionsTest.php	test	0	0.7	Unit tests for includes/authz_functions.php
+tests/Unit/BillingFunctionsTest.php	test	0	0.9	Unit tests for includes/billing_functions.php
+tests/Unit/BootstrapFunctionsTest.php	test	0	0.3	Unit tests for includes/bootstrap.php
+tests/Unit/CatalogFunctionsTest.php	test	0	0.9	Unit tests for includes/catalog_functions.php
+tests/Unit/ChessFunctionsTest.php	test	2	2.2	Unit tests for includes/games/chess_functions.php
+tests/Unit/ClassroomFunctionsTest.php	test	1	1.7	Unit tests for includes/classroom_functions.php
+tests/Unit/ConsentFunctionsTest.php	test	0	0.7	Unit tests for includes/consent_functions.php
+tests/Unit/ContentFunctionsTest.php	test	1	1.1	Unit tests for includes/content_functions.php
+tests/Unit/CurriculumFunctionsTest.php	test	1	1.1	Unit tests for includes/curriculum_functions.php
+tests/Unit/DashboardFunctionsTest.php	test	0	0.8	Unit tests for includes/dashboard_functions.php
+tests/Unit/DbFunctionsTest.php	test	0	0.3	Unit tests for includes/db_functions.php
+tests/Unit/DocsBuildMapTest.php	test	0	0.2	Build maps in the spec docs match the code
+tests/Unit/DocsConsistencyTest.php	test	0	0.2	Docs match the price book, course counts and the header rule
+tests/Unit/DocsFunctionsTest.php	test	0	0.2	Unit tests for includes/docs_functions.php
+tests/Unit/EdnetAppraisalFunctionsTest.php	test	3	3.4	Unit tests for includes/ednet_appraisal_functions.php
+tests/Unit/EdnetConnectFunctionsTest.php	test	3	3.4	Unit tests for includes/ednet_connect_functions.php
+tests/Unit/EdnetCpdFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_cpd_functions.php
+tests/Unit/EdnetCredentialsFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_credentials_functions.php
+tests/Unit/EdnetResourcesFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_resources_functions.php
+tests/Unit/EdnetWorkspaceFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_workspace_functions.php
+tests/Unit/EventsFunctionsTest.php	test	0	0.3	Unit tests for includes/events_functions.php
+tests/Unit/ExamprepFunctionsTest.php	test	2	2.1	Unit tests for includes/examprep_functions.php
+tests/Unit/FeaturesFunctionsTest.php	test	0	0.3	Unit tests for includes/features_functions.php
+tests/Unit/FlutterwaveFunctionsTest.php	test	2	2.5	Unit tests for includes/payments/flutterwave_functions.php
+tests/Unit/GamificationFunctionsTest.php	test	1	1.4	Unit tests for includes/gamification_functions.php
+tests/Unit/I18nFunctionsTest.php	test	0	0.3	Unit tests for includes/i18n_functions.php
+tests/Unit/MailFunctionsTest.php	test	0	0.7	Unit tests for includes/mail_functions.php
+tests/Unit/MarketplaceFunctionsTest.php	test	4	4.x	Unit tests for includes/marketplace_functions.php
+tests/Unit/MindgamesFunctionsTest.php	test	2	2.2	Unit tests for includes/mindgames_functions.php
+tests/Unit/NotifyFunctionsTest.php	test	1	1.4	Unit tests for includes/notify_functions.php
+tests/Unit/OauthFunctionsTest.php	test	0	0.7	Unit tests for includes/oauth_functions.php
+tests/Unit/OlympiadFunctionsTest.php	test	3	3.1	Unit tests for includes/olympiad_functions.php
+tests/Unit/OrgFunctionsTest.php	test	0	0.7	Unit tests for includes/org_functions.php
+tests/Unit/ParentFunctionsTest.php	test	1	1.5	Unit tests for includes/parent_functions.php
+tests/Unit/PartnerFunctionsTest.php	test	3	3.5	Unit tests for includes/partner_functions.php
+tests/Unit/PaystackFunctionsTest.php	test	0	0.9	Unit tests for includes/payments/paystack_functions.php
+tests/Unit/ProfileFunctionsTest.php	test	0	0.7	Unit tests for includes/profile_functions.php
+tests/Unit/ProgressFunctionsTest.php	test	1	1.4	Unit tests for includes/progress_functions.php
+tests/Unit/QcodeFunctionsTest.php	test	3	3.3	Unit tests for includes/games/qcode_functions.php
+tests/Unit/QlangFunctionsTest.php	test	3	3.3	Unit tests for includes/games/qlang_functions.php
+tests/Unit/QmathsFunctionsTest.php	test	2	2.2	Unit tests for includes/games/qmaths_functions.php
+tests/Unit/ResourcehubFunctionsTest.php	test	0	0.6	Unit tests for includes/resourcehub_functions.php
+tests/Unit/SafeguardingFunctionsTest.php	test	0	0.10	Unit tests for includes/safeguarding_functions.php
+tests/Unit/SchoolFunctionsTest.php	test	2	2.5	Unit tests for includes/school_functions.php
+tests/Unit/SecurityFunctionsTest.php	test	0	0.3	Unit tests for includes/security_functions.php
+tests/Unit/SiteFunctionsTest.php	test	0	0.6	Unit tests for includes/site_functions.php
+tests/Unit/StripeFunctionsTest.php	test	3	3.5	Unit tests for includes/payments/stripe_functions.php
+tests/Unit/StudymateFunctionsTest.php	test	1	1.2	Unit tests for includes/studymate_functions.php
+tests/Unit/SupportFunctionsTest.php	test	0	0.10	Unit tests for includes/support_functions.php
+tests/Unit/SyncFunctionsTest.php	test	1	1.6	Unit tests for includes/sync_functions.php
+tests/Unit/TechkidsFunctionsTest.php	test	1	1.3	Unit tests for includes/techkids_functions.php
+tests/Unit/TutoringFunctionsTest.php	test	4	4.x	Unit tests for tutoring sessions
+tests/Unit/ValidateFunctionsTest.php	test	0	0.3	Unit tests for includes/validate_functions.php
+tests/Unit/ViewFunctionsTest.php	test	0	0.3	Unit tests for includes/view_functions.php
+tests/Unit/WordtileFunctionsTest.php	test	3	3.3	Unit tests for includes/games/wordtile_functions.php
+tests/bootstrap.php	include	0	0.2	PHPUnit bootstrap
+tests/fixtures/.gitkeep	keep	0	0.3	Test fixtures

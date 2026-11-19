@@ -57,19 +57,31 @@ function docs_looks_like_path(string $token): bool
     return (bool) preg_match('#^(public|includes|templates|config|database|lang|scripts|services|ai-gateway|tests|content|infra|docs|\.github)/[\w./-]*(\.[a-z]{2,8}|/)$#', $token);
 }
 
-/** True when the file exists and is not a scaffold placeholder. */
-function docs_path_is_built(string $relPath): bool
+/**
+ * Build status of a repository file: 'missing', 'placeholder' (a scaffold file not written yet), 'shell' (a signed-in
+ * page that works but shows its tools as coming) or 'built'. The scaffold writes its marker as a header comment line
+ * (" * STATUS:  PLACEHOLDER —", "-- STATUS: …" in SQL, "# STATUS: …" in shell scripts); files that merely search for the
+ * marker contain it inside a string, which does not count.
+ */
+function file_build_status(string $relPath): string
 {
     $full = IQS_ROOT . '/' . rtrim($relPath, '/');
     if (is_dir($full)) {
-        return true;
+        return 'built';
     }
     if (!is_file($full)) {
-        return false;
+        return 'missing';
     }
-    // The scaffold writes the marker as a header comment line (" * STATUS:  PLACEHOLDER —", "# STATUS: ..." in shell
-    // scripts); scripts that merely search for the marker contain it inside a string, which does not count.
-    return !preg_match('/^\s*(\*|#)\s*STATUS:\s+(DASHBOARD )?PLACEHOLDER\b/m', (string) file_get_contents($full));
+    if (!preg_match('/^\s*(?:\*|#|--|\/\/)\s*STATUS:\s+(DASHBOARD )?PLACEHOLDER\b/m', (string) file_get_contents($full), $m)) {
+        return 'built';
+    }
+    return ($m[1] ?? '') !== '' ? 'shell' : 'placeholder';
+}
+
+/** True when the file exists and is real code (not a placeholder or a dashboard shell). */
+function docs_path_is_built(string $relPath): bool
+{
+    return file_build_status($relPath) === 'built';
 }
 
 /** Counts per doc: ['docs/x.md' => ['built' => n, 'partly' => n, 'planned' => n]]. */

@@ -44,6 +44,8 @@ jobs:
           fi
       - name: File plan (scaffold.py --check)
         run: python3 scaffold.py --check
+      - name: Ideal file set matches the plan and the files
+        run: php scripts/ideal-file-set.php --check
       - name: Dependency audit
         run: composer audit --no-interaction
 

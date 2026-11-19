@@ -100,6 +100,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 | Database design and conventions | [DATABASE.md](./DATABASE.md) | No |
 | Built tables and columns | [data-dictionary.md](./data-dictionary.md) | **Yes** (`php scripts/db-docs.php`) |
 | Files per step and per phase | [dev-stages.md](./dev-stages.md), [file-structure.md](./file-structure.md) | **Yes** (`python3 scaffold.py`) |
+| Every planned file with its real status, and the files still needed | [ideal-file-set.md](./ideal-file-set.md) (plan: `docs/file-plan.tsv`) | **Yes** (`composer files`) |
 | Pages and dashboards | `config/dashboards.json` → [page-features.md](./page-features.md), [dashboards.csv](./dashboards.csv) | **Yes** |
 | Roles and permissions | [roles.md](./roles.md) · code: `includes/authz_functions.php` | No |
 | Sign-in flows | [auth-guide.md](./auth-guide.md) | No |
@@ -131,7 +132,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 ### 3.2 Rules
 
 1. Every doc starts with the header in Part 13.1 (owner, last reviewed, status, purpose, related).
-2. **Generated docs are never edited by hand**; CI fails when the data dictionary, the functionality summary or the content tracker is out of date, and `scaffold.py --check` fails when a planned file is missing.
+2. **Generated docs are never edited by hand**; CI fails when the data dictionary, the functionality summary, the content tracker or the ideal file set is out of date, and `scaffold.py --check` fails when a planned file is missing.
 3. Facts that live in data (prices, course lists, counts) are linked, not copied. Where a summary must quote them, `tests/Unit/DocsConsistencyTest.php` checks them against the source.
 4. Every prompt is logged in PROMPT_LOG.md (interpretation, assumptions, verification, outputs) and its reply summarised in prompt-feedback.md.
 5. A decision that changes Part 1 gets an ADR before the code changes.
