@@ -61,4 +61,24 @@ final class DocsConsistencyTest extends TestCase
             }
         }
     }
+
+    /** a0_saas_dev.md §3.2 rule 1: every canonical doc in the §3.1 table starts with the standard header (Part 13.1). */
+    public function test_canonical_docs_have_the_standard_header(): void
+    {
+        $guide = (string) file_get_contents(IQS_ROOT . '/docs/a0_saas_dev.md');
+        $section = substr($guide, (int) strpos($guide, '### 3.1'), (int) strpos($guide, '### 3.2') - (int) strpos($guide, '### 3.1'));
+        preg_match_all('/\]\(\.\/([\w\/.-]+\.md)\)/', $section, $m);
+        $docs = array_unique($m[1]);
+        $this->assertGreaterThan(30, count($docs), 'the §3.1 table lists the canonical docs');
+        foreach ($docs as $doc) {
+            $text = (string) file_get_contents(IQS_ROOT . '/docs/' . $doc);
+            if (str_contains(substr($text, 0, 400), 'GENERATED')) {
+                continue;   // generated docs carry their own notice instead
+            }
+            $head = implode("\n", array_slice(explode("\n", $text), 0, 8));
+            $this->assertStringStartsWith('# ', $text, "$doc starts with a title");
+            $this->assertMatchesRegularExpression('/^> Owner: .+ · Last reviewed: \d{4}-\d{2}-\d{2} · Status: \w+/m', $head, "$doc has the Owner · Last reviewed · Status line");
+            $this->assertStringNotContainsString('SmartKids', strtok($text, "\n"), "$doc title uses the one product name (ADR-016)");
+        }
+    }
 }

@@ -1,4 +1,7 @@
-# IQSkool SmartKids — Client Request and Requirements Document
+# IQSkool — Client Request and Requirements Document
+
+> Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: the client's requirements, acceptance criteria and open decisions (D-xx) — what IQSkool must do and how we know it does. Related: [product-brief.md](./product-brief.md) · [a0_dev.md](./a0_dev.md) · [functionality-summary.md](./functionality-summary.md)
 
 > **Document type:** Client Request / Business and Product Requirements Document (BRD + PRD)
 > **Prepared by:** Core Business Consultant and Lead Product Developer, on behalf of the IQSkool client
@@ -58,7 +61,7 @@
 
 ## 2. Executive summary
 
-IQSkool wants to build **IQSkool SmartKids**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**, and for the **educators** who teach them. It has six core modules plus the Resource Hub:
+IQSkool wants to build **IQSkool**, a subscription learning platform (SaaS) for **students aged 5–18 in Nigeria, the rest of Africa and the African diaspora**, and for the **educators** who teach them. It has six core modules plus the Resource Hub:
 
 | Module | One-line promise |
 |---|---|
@@ -626,7 +629,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-06 | Content licensing route for past questions (exam bodies, publishers, or original-only) | Original items + licensed sets where affordable | M0 |
 | D-07 | Launch languages beyond English | Pidgin and Yoruba first (UI), Q-Lang content for Yoruba, Igbo, Hausa | M2 |
 | D-08 | Pilot schools list | 5–10 schools across 3 cities | M1 |
-| D-09 | Brand naming: "IQSkool SmartKids" and module names | Legal clearance (trademark search for IQSkool) before launch | M0 |
+| D-09 | Brand naming: "IQSkool" (one name, ADR-016) and module names | Legal clearance (trademark search for IQSkool) before launch | M0 |
 | D-10 | EdNet pricing | **Decided 2026-11-18:** Teacher Pro ₦5,000/month; School plan (₦3,500 per learner per year) includes EdNet for the school's teachers. Still open: CPD course and exam fees | M1 |
 | D-11 | Pursue CPD accreditation (e.g. TRCN) for EdNet courses | Yes, start with the safeguarding and teaching-coding courses | Month 3 |
 | D-12 | New IQSkool logo and visual identity (current logo images still show the old brand) | Commission before public launch | M1 |

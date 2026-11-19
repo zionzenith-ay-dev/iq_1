@@ -43,7 +43,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** docker compose serves a page on localhost:8080; CI green
 
-44 files:
+43 files:
 
 - `.editorconfig` — Editor settings
 - `.env.example` — Environment variables (no secrets)
@@ -64,13 +64,11 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `config/roles.php` — Roles and permissions
 - `config/security.php` — CSP, session, rate limits
 - `config/storage.php` — Object storage buckets
-- `docs/cicd-guide.md` — CI/CD guide (D23)
-- `docs/cpanel-guide.md` — cPanel hosting (D22)
-- `docs/cpanel-vps-setup-guide.md` — VPS setup (D22)
 - `docs/deployment.md` — Deployment (D22)
-- `docs/devops-guide.md` — DevOps guide (D23)
-- `docs/devops-roadmap.md` — DevOps roadmap (D23)
+- `docs/devops-guide.md` — DevOps guide and roadmap (D23; merged 2026-11-19)
+- `docs/hosting-guide.md` — Single-server and cPanel hosting (D22; merged 2026-11-19)
 - `docs/local-setup.md` — Local setup and how to test
+- `includes/docs_functions.php` — Build maps in the spec docs: parse, check, count (a0_saas_dev.md §3.2 rule 6)
 - `infra/ansible/roles/README.md` — Roles: php, nginx, mariadb, redis, supervisor, gpu
 - `infra/ansible/site.yml` — Server configuration (Ansible)
 - `infra/compose.ci.yml` — CI stack for E2E
@@ -88,6 +86,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/dev-router.php` — Router for the PHP built-in server (no-Docker local option)
 - `scripts/dev/setup-env.php` — composer setup: create .env with a random APP_KEY
 - `services/supervisor/iqskool.conf` — Supervisor programs: workers, realtime
+- `tests/Unit/DocsFunctionsTest.php` — Unit tests for includes/docs_functions.php
 - `tests/bootstrap.php` — PHPUnit bootstrap
 
 ## Step 0.3 — Core includes
@@ -543,7 +542,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/seeds/demo/billing_samples.sql` — Demo plans, invoice, tutor network appraisal, tutor listing and subject
 - `database/seeds/reference/price_book.sql` — Products and NGN prices
 - `docs/billing.md` — Billing (P18)
-- `includes/billing_functions.php` — Checkout, subscriptions, invoices, ledger, dunning, entitlements
+- `includes/billing_functions.php` — Checkout, prepaid terms, invoices, ledger, entitlements
 - `includes/catalog_functions.php` — Products and price book (Pro/Elite/Genius, Family, Family Plus, Teacher Pro, School)
 - `includes/payments/paystack_functions.php` — Paystack adapter
 - `public/api/v1/billing/checkout-sessions.php` — JSON endpoint: billing/checkout-sessions
@@ -562,7 +561,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/parent/billing.php` — Plans for each child: Pro, Elite, Genius, Family bundles — 3, 6 or 12 months
 - `public/webhooks/paystack.php` — Inbound paystack webhook (verify signature, store raw, process idempotently)
 - `scripts/reconcile-payments.php` — Daily payment reconciliation
-- `scripts/renewals.php` — Renewals, reminders, dunning
+- `scripts/renewals.php` — Renewal reminders before each term ends
 - `services/workers/notifications_sender.php` — Email/SMS/WhatsApp sender with retries
 - `templates/emails/payment-failed.php` — Email template: payment-failed
 - `templates/emails/receipt.php` — Email template: receipt
@@ -777,8 +776,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/pyodide-runner.js` — Run Python in a Web Worker
 - `public/assets/js/sandbox-preview.js` — HTML/JS sandbox iframe
 - `public/handlers/portfolio-visibility.php` — POST handler: portfolio visibility
-- `public/learn/techkids/course.php` — Course modules and progress
-- `public/learn/techkids/index.php` — My TechKids courses by plan tier
+- `public/learn/techkids/course.php` — Course modules: lessons, challenge and quiz
+- `public/learn/techkids/index.php` — TechKids courses: module 1 free, full courses in the plan tier
 - `public/learn/techkids/lab.php` — Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
 - `public/learn/techkids/portfolio.php` — My portfolio of projects
 - `public/learn/techkids/project.php` — Project Kanban board
@@ -1589,16 +1588,38 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** All P15–P20 done-when checks recorded
 
-10 files:
+32 files:
 
 - `docs/ceo-roadmap.md` — CEO roadmap (D27)
 - `docs/cost-and-capacity.md` — Cost and capacity (P20)
 - `docs/observability.md` — Observability (P16)
 - `docs/privacy-engineering.md` — Privacy engineering (P17)
-- `docs/project-rating.md` — Project rating (D28)
 - `docs/release-management.md` — Release management (P15)
 - `docs/runbooks/README.md` — Runbooks index (P16)
-- `docs/saas-review.md` — SaaS review (D28)
+- `docs/runbooks/add-app-server.md` — Runbook: add app server (P16)
+- `docs/runbooks/add-gpu-server.md` — Runbook: add gpu server (P16)
+- `docs/runbooks/ai-safety-spike.md` — Runbook: ai safety spike (P16)
+- `docs/runbooks/ai-saturation.md` — Runbook: ai saturation (P16)
+- `docs/runbooks/backup-failed.md` — Runbook: backup failed (P16)
+- `docs/runbooks/block-ip-range.md` — Runbook: block ip range (P16)
+- `docs/runbooks/code-runner-abuse.md` — Runbook: code runner abuse (P16)
+- `docs/runbooks/data-breach.md` — Runbook: data breach (P16)
+- `docs/runbooks/db-primary-down.md` — Runbook: db primary down (P16)
+- `docs/runbooks/db-replication-lag.md` — Runbook: db replication lag (P16)
+- `docs/runbooks/dr-drill.md` — Runbook: dr drill (P16)
+- `docs/runbooks/exam-season.md` — Runbook: exam season (P16)
+- `docs/runbooks/high-5xx.md` — Runbook: high 5xx (P16)
+- `docs/runbooks/open-partitions.md` — Runbook: open partitions (P16)
+- `docs/runbooks/payment-success-low.md` — Runbook: payment success low (P16)
+- `docs/runbooks/queue-backlog.md` — Runbook: queue backlog (P16)
+- `docs/runbooks/realtime-overload.md` — Runbook: realtime overload (P16)
+- `docs/runbooks/redis-down.md` — Runbook: redis down (P16)
+- `docs/runbooks/restore-backup.md` — Runbook: restore backup (P16)
+- `docs/runbooks/rotate-secrets.md` — Runbook: rotate secrets (P16)
+- `docs/runbooks/safeguarding-sla-breach.md` — Runbook: safeguarding sla breach (P16)
+- `docs/runbooks/slow-pages.md` — Runbook: slow pages (P16)
+- `docs/runbooks/webhook-backlog.md` — Runbook: webhook backlog (P16)
+- `docs/saas-review.md` — SaaS review and project rating (D28; merged 2026-11-19)
 - `infra/monitoring/README.md` — Dashboards and alerts
 - `scripts/md-to-docx.js` — Build Word versions of business docs
 

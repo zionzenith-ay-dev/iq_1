@@ -1,4 +1,7 @@
-# IQSkool SmartKids — Database Architecture (MariaDB)
+# IQSkool — Database Architecture (MariaDB)
+
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: data stores, conventions, table prefixes, designs, tenant isolation, scaling and lifecycle. The built tables and columns are generated in [data-dictionary.md](./data-dictionary.md). Related: [ARCHITECTURE.md](./ARCHITECTURE.md) · [privacy-engineering.md](./privacy-engineering.md)
 
 > Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md). This document defines the data stores, conventions, table prefixes, table designs (MariaDB DDL), tenant isolation, scaling and lifecycle rules for the platform.
 >

@@ -101,3 +101,15 @@ Public pages, sign-up, StudyMate and TechKids browser labs (demo), Paystack test
 ### Upgrades and rollback
 
 Upload the new release to a new folder, run migrations, switch the document root to the new folder; switch back to roll back.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| HG-01 | Apache rules for cPanel (rewrite to `.php`, deny dotfiles and partials) | ✅ | 0.2 | `public/.htaccess` |
+| HG-02 | Nginx + PHP-FPM site file for a single VPS | ✅ | 0.2 | `infra/nginx/iqskool-local.conf` · `infra/docker/nginx/default.conf` |
+| HG-03 | Environment file wizard | ✅ | 0.2 | `scripts/dev/setup-env.php` |
+| HG-04 | Install rehearsed on a real cPanel account and a fresh VPS, with timings | ☐ | L.1 | `docs/hosting-guide.md` |
+| HG-05 | One-command VPS provisioning (Ansible single-host play) | ☐ | L.1 | `infra/ansible/` |

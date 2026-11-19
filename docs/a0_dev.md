@@ -2,7 +2,7 @@
 
 > **What this is:** the single, ordered sequence of steps to build and launch IQSkool. It covers every page, every backend part, the database, the API, self-hosted AI, operations and launch. Work top to bottom. Don't start a step until the previous step's **Done when** check passes.
 >
-> **Owner:** Lead Product Developer · **Last reviewed:** 2026-11-18 · **Status:** Current
+> Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
 >
 > **Related:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [OPERATIONS.md](./OPERATIONS.md) · [PROMPT_LOG.md](./PROMPT_LOG.md) · [a0_saas_dev.md](./a0_saas_dev.md) (prompt codes D, F, B, A, P) · [a0_saas_biz.md](./a0_saas_biz.md) (prompt codes BZ)
 
@@ -106,7 +106,7 @@ Content and page counts (live, described, shell, not built) are generated in [fu
 | 14 | 1.4 Learner home, rewards, notifications | ◐ Partly done | `/learn` home: plan, streak, minutes, accuracy, continue, subjects, courses, live sessions | XP, coins and badges, weekly leagues, assignments page, notification centre and templates |
 | 15 | 1.5 Parent dashboard and weekly report | ◐ Partly done | Children, devices, reports with share links, billing, find-a-tutor and sessions | `/parent` overview and child page, consent page, wellbeing limits, weekly report job |
 | 16 | 1.6 PWA, offline, Android | ☐ Not started | — | Service worker, offline packs, sync API, Android wrapper |
-| 17 | 1.7 Classroom basics | ☐ Not started | — | Teacher classes, join codes, assignments, school home |
+| 17 | 1.7 Classroom basics | ◐ Started | Teacher classes, join codes and class-code sign-in (built with step 0.7) | Assignments, class progress, school home |
 | 18 | L.1–L.4 Launch (closed beta → GA, 19 Apr 2027) | ☐ Not started | — | Hardening and pen test, closed beta, launch checklist, general availability |
 | 19 | 2.1 ExamPrep | ☐ Not started | Public exam pages only | Mocks, CBT simulator, readiness report |
 | 20 | 2.2 Realtime and MindGames v1 | ◐ Started | Game and rating tables; MindGames reports read them | Realtime server, chess, Q-Maths, leagues, tournaments |

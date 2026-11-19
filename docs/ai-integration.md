@@ -1,6 +1,6 @@
 # IQSkool — AI Integration (self-hosted only)
 
-> Owner: ML engineer · Last reviewed: 2026-11-18 · Status: Current
+> Owner: ML engineer · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: every AI feature, how it is built safely, and how we measure it. Related: [ARCHITECTURE.md §11](./ARCHITECTURE.md) · [PROMPT_LOG.md Part B](./PROMPT_LOG.md) · [OPERATIONS.md P6](./OPERATIONS.md) · `ai-gateway/`
 
 ## 1. Policy
@@ -47,3 +47,22 @@ Eval sets in `ai-gateway/evals/` (correctness per subject, answer-leak, safety, 
 ## 8. Roadmap
 
 Phase 2: gateway, hints, tutor beta, code and essay feedback, EdNet drafts. Phase 3: appraisal summaries, pronunciation, fine-tuned adapters. Later: on-device speech models for offline Q-Lang.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| AI-01 | Pre-authored hints and worked solutions come first (no AI needed) | ✅ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/practice.php` |
+| AI-02 | Read-aloud uses the device's own speech engine; nothing leaves the device | ✅ | 0.5 | `public/assets/js/dashboard.js` |
+| AI-03 | App client for the gateway (mTLS, pseudonymous IDs, quotas) | ☐ | 2.3 | `includes/ai_functions.php` · `config/ai.php` |
+| AI-04 | Gateway pipeline: quota → input guard → retrieval → prompt → model route → output guard → metering → stream | ☐ | 2.3 | `ai-gateway/public/index.php` · `ai-gateway/includes/router_functions.php` |
+| AI-05 | Input and output guards (PII scrub, safety, reading level, answer leak, maths check) | ☐ | 2.3 | `ai-gateway/includes/guard_functions.php` |
+| AI-06 | Retrieval over reviewed content | ☐ | 2.3 | `ai-gateway/includes/rag_functions.php` |
+| AI-07 | Versioned prompts and metering per plan | ☐ | 2.3 | `ai-gateway/includes/prompt_functions.php` · `ai-gateway/includes/metering_functions.php` |
+| AI-08 | Eval sets that gate every model or prompt change | ☐ | 2.3 | `ai-gateway/evals/` |
+| AI-09 | Consent scope `ai_tutor` checked by `can()` | ☐ | 2.3 | `includes/authz_functions.php` |
+| AI-10 | Capacity fallback to pre-authored content (never an external API) | ☐ | 2.3 | `includes/ai_functions.php` · `docs/runbooks/ai-saturation.md` |
+| AI-11 | Nightly batch jobs (report narratives, drafts) | ☐ | 2.4 | `services/workers/ai_batch_worker.php` |
+| AI-12 | Streaming client in the browser | ☐ | 2.3 | `public/assets/js/ai-stream.js` |

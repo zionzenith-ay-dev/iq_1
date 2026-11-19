@@ -241,6 +241,27 @@ foreach ($order as $a) {
 }
 $md[] = '';
 
+// 4. Spec coverage: the Build map at the end of each canonical spec doc (a0_saas_dev.md §3.2 rule 6).
+require_once "$root/includes/docs_functions.php";
+$cov = docs_build_coverage();
+$md[] = '## 4. Spec coverage (build maps)';
+$md[] = '';
+$md[] = 'Each spec doc ends with a **Build map**: one row per requirement, marked ✅ built, ◐ partly built or ☐ planned with its build step. `tests/Unit/DocsBuildMapTest.php` checks that every ✅ row names real code.';
+$md[] = '';
+$md[] = '| Doc | Requirements | Built | Partly | Planned | Built share |';
+$md[] = '|---|---|---|---|---|---|';
+$ct = ['built' => 0, 'partly' => 0, 'planned' => 0];
+foreach ($cov as $doc => $c) {
+    $n = array_sum($c);
+    $md[] = $row(['[' . basename($doc) . '](./' . substr($doc, 5) . '#build-map)', $n, $c['built'], $c['partly'], $c['planned'], $pct($c['built'], $n)]);
+    foreach ($c as $k => $v) {
+        $ct[$k] += $v;
+    }
+}
+$cn = array_sum($ct);
+$md[] = $row(['**All spec docs**', "**$cn**", "**{$ct['built']}**", "**{$ct['partly']}**", "**{$ct['planned']}**", '**' . $pct($ct['built'], $cn) . '**']);
+$md[] = '';
+
 $out = implode("\n", $md) . "\n";
 $file = "$root/docs/functionality-summary.md";
 if ($check) {

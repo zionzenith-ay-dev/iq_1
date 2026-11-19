@@ -1,7 +1,7 @@
 # IQSkool — Roles and Permissions
 
-> Owner: Tech lead · Last reviewed: 2026-11-18 · Status: Current
-> Purpose: every role, its home, what it can and can never do, and how it's granted. Related: [auth-guide.md](./auth-guide.md) · [API.md §4](./API.md) · `config/roles.php` · `templates/menus.php`
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: every role, its home, what it can and can never do, and how it's granted. Related: [auth-guide.md](./auth-guide.md) · [API.md §4](./API.md) · roles, homes and menus: `config/dashboards.json` (read by `includes/dashboard_functions.php`) · a person's roles: `auth_user_roles()` in `includes/auth_functions.php`
 
 ## 1. Customer roles
 
@@ -71,3 +71,24 @@ Every role has its own dashboard with a sidebar; the single source is [`config/d
 | Admin | `/admin` | Overview · People · Catalogue · Platform | Platform admins |
 
 Demo accounts for each: [local-setup.md §5](./local-setup.md).
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| RL-01 | One list of roles, homes and menus | ✅ | 0.8 | `config/dashboards.json` · `includes/dashboard_functions.php` · `includes/auth_functions.php` · `tests/Unit/DashboardFunctionsTest.php` |
+| RL-02 | Every page declares its roles; wrong role → 403, visitor → sign-in | ✅ | 0.8 | `includes/auth_functions.php` · `tests/Feature/DashboardPagesTest.php` · `scripts/smoke-test.php` |
+| RL-03 | `can()`: role → relationship → entitlement → consent; not related → 404 | ✅ | 0.3 | `includes/authz_functions.php` · `tests/Unit/AuthzFunctionsTest.php` |
+| RL-04 | "Viewing as" switch for people with several roles | ✅ | 0.8 | `public/handlers/switch-role.php` · `templates/dashboard-sidebar.php` |
+| RL-05 | Staff are invited, never self-registered, and need 2FA | ✅ | 0.7 | `scripts/create-user.php` · `public/2fa.php` |
+| RL-06 | Demo logins for every role on local and staging only | ✅ | 0.4 | `database/seeds/demo/users_per_role.sql` · `scripts/db-seed.php` |
+| RL-07 | Teachers manage only their classes; school admins see their school's classes | ✅ | 0.7 | `includes/classroom_functions.php` · `public/teach/classes.php` · `public/teach/class.php` |
+| RL-08 | Tutors see only learners they have an active booking with | ✅ | 4.1 | `includes/tutoring_functions.php` · `public/tutor/students.php` |
+| RL-09 | Appraisers see only the appraisals they are assigned — built: access per appraisal and cycle; left: assigning the appraiser role on `/school/teachers` | ◐ | 3.4 | `includes/ednet_appraisal_functions.php` |
+| RL-10 | Staff manage users, roles and organisations in the admin console | ☐ | 0.10 | `public/admin/users.php` · `public/handlers/admin-user-update.php` · `public/handlers/admin-org-verify.php` |
+| RL-11 | Read-only impersonation with a reason, audited | ☐ | 0.10 | `includes/support_functions.php` |
+| RL-12 | Staff IP allow-list | ☐ | 0.10 | `config/security.php` |
+| RL-13 | Judge and sponsor tools behind their dashboards | ☐ | 3.1 | `config/dashboards.json` |
+| RL-14 | Quarterly access review report for staff roles | ☐ | 3.6 | `public/admin/audit.php` |

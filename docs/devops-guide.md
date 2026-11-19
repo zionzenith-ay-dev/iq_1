@@ -1,6 +1,6 @@
 # IQSkool — DevOps Guide
 
-> Owner: DevOps/SRE · Last reviewed: 2026-11-18 · Status: Current
+> Owner: DevOps/SRE · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: infrastructure as code, environments, monitoring, backups and SLOs. Related: [deployment.md](./deployment.md) · [release-management.md](./release-management.md) · [observability.md](./observability.md)
 
 ## 1. Infrastructure as code
@@ -61,3 +61,20 @@ One per alert in [runbooks/](./runbooks/README.md).
 | Phase 2 (weeks 21–34) | Realtime server, GPU servers (isolated subnet, no egress), AI metrics, KEDA-style scaler script for GPUs, Flutterwave monitoring | 500 concurrent games; AI p95 TTFT < 1.5 s |
 | Phase 3 (weeks 35–52) | Code-runner servers, contest scaling, partner API monitoring, DR drill to af-south-1, cost dashboards (P20) | DR drill within RPO/RTO; cost per learner tracked |
 | Year 2 | Regional database clusters for residency, Nigerian colocation option, columnar analytics store if needed | Triggers in DATABASE.md §12 met |
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| DV-01 | Docker stack for local work (Nginx, PHP-FPM, MariaDB 11.8, Redis, Mailpit) | ✅ | 0.2 | `infra/compose.yml` · `infra/docker/php/Dockerfile` |
+| DV-02 | CI with a fresh MariaDB per run | ✅ | 0.2 | `.github/workflows/ci.yml` |
+| DV-03 | Staging and production with Terraform | ☐ | L.1 | `infra/terraform/` |
+| DV-04 | Server configuration with Ansible (PHP-FPM, Nginx, MariaDB, Redis, Supervisor, cron, firewall) | ☐ | L.1 | `infra/ansible/` |
+| DV-05 | Preview stack per pull request | ☐ | L.1 | `infra/compose.ci.yml` |
+| DV-06 | Backups, restore tests and DR drills (RPO ≤ 15 min, RTO ≤ 4 h) | ☐ | 3.6 | `scripts/backup.sh` · `docs/runbooks/dr-drill.md` |
+| DV-07 | SLO monitoring and alerts | ☐ | L.1 | `infra/monitoring/` |
+| DV-08 | Load tests for exam season and contests | ☐ | L.1 | `infra/load-tests/` |
+| DV-09 | GPU servers on an isolated subnet with no egress | ☐ | 2.3 | `infra/terraform/` |
+| DV-10 | Android TWA wrapper build | ☐ | 1.6 | `infra/android-twa/` |

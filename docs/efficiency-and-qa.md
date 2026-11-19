@@ -1,6 +1,6 @@
-# Efficiency and QA review: duplicates, overlaps and what to merge
+# IQSkool — Efficiency and QA review: duplicates, overlaps and what to merge
 
-> Owner: Lead product developer · Last reviewed: 19 Nov 2026 · Status: Active (review again at the end of every phase)
+> Owner: Lead product developer · Last reviewed: 2026-11-19 · Status: Current (review again at the end of every phase)
 > Purpose: list every place where files, docs or features repeat or overlap, decide whether to **merge**, **rework**,
 > **generate** or **keep**, and record the QA checks that keep the codebase lean. Built in step 0.8 — see [a0_dev.md](a0_dev.md).
 

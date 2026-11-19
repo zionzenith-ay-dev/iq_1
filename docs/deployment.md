@@ -1,6 +1,6 @@
 # IQSkool — Deployment
 
-> Owner: DevOps/SRE · Last reviewed: 2026-11-18 · Status: Current
+> Owner: DevOps/SRE · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: how IQSkool is installed, configured, released and rolled back, plus every cron job. Related: [devops-guide.md](./devops-guide.md) · [release-management.md](./release-management.md) · [hosting-guide.md](./hosting-guide.md)
 
 ## 1. Hosting options
@@ -64,3 +64,26 @@ Cloudflare in front (Full Strict TLS, origin certificates). Email domain with SP
 | `scripts/leaderboard-snapshot.php` | Every 10 minutes | Worker server |
 | `scripts/credential-expiry.php` | Daily | Worker server |
 | `scripts/backup.sh` | Nightly 01:30 WAT; restore test monthly | Database server |
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| DP-01 | Nginx rules: static files direct, PHP through FPM, never PHP source | ✅ | 0.2 | `infra/docker/nginx/default.conf` · `infra/nginx/iqskool-local.conf` · `scripts/smoke-test.php` |
+| DP-02 | Apache and cPanel rules | ✅ | 0.2 | `public/.htaccess` · `infra/apache/iqskool-local.conf` |
+| DP-03 | Migrations with checksums, safe to run twice | ✅ | 0.4 | `scripts/db-migrate.php` · `.github/workflows/ci.yml` |
+| DP-04 | Seeds: reference everywhere, demo only on local and staging | ✅ | 0.4 | `scripts/db-seed.php` · `database/seeds/reference/price_book.sql` |
+| DP-05 | Smoke and journey tests after each deploy | ✅ | 0.2 | `scripts/smoke-test.php` · `scripts/auth-smoke.php` |
+| DP-06 | Monthly royalties run | ✅ | 4.1 | `scripts/royalties-run.php` |
+| DP-07 | Release layout with `current` symlink, rolling switch and rollback (Ansible) | ☐ | L.1 | `infra/ansible/` |
+| DP-08 | Nightly encrypted backups and monthly restore test | ☐ | L.1 | `scripts/backup.sh` · `docs/runbooks/restore-backup.md` |
+| DP-09 | Hourly renewal reminders and daily reconciliation | ☐ | 0.9 | `scripts/renewals.php` · `scripts/reconcile-payments.php` |
+| DP-10 | Outbox relay and notification workers (Supervisor) | ☐ | 1.4 | `services/workers/outbox_relay.php` · `services/workers/notifications_sender.php` |
+| DP-11 | Weekly parent report and nightly analytics | ☐ | 1.5 | `scripts/weekly-parent-report.php` · `scripts/analytics-nightly.php` |
+| DP-12 | Content packs nightly and on publish | ☐ | 1.6 | `scripts/build-content-packs.php` |
+| DP-13 | Grading worker | ☐ | 2.1 | `services/workers/grading_worker.php` |
+| DP-14 | Realtime server and leaderboard snapshots | ☐ | 2.2 | `services/realtime/server.php` · `scripts/leaderboard-snapshot.php` |
+| DP-15 | Credential expiry reminders | ☐ | 2.4 | `scripts/credential-expiry.php` |
+| DP-16 | Retention clean-up and monthly partitions | ☐ | 3.6 | `scripts/retention-cleanup.php` · `scripts/partition-maintenance.php` |

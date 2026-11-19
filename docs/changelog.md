@@ -1,11 +1,13 @@
 # IQSkool — Changelog
 
-> Owner: Tech lead · Status: Current
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: what changed in each release, in plain words. Format: [release-management.md](./release-management.md). Newest first.
 
 ## Unreleased
 
 ### Added
+- **Build maps in the spec docs:** each canonical spec doc ends with its requirements, marked built, partly built or planned with the build step and the files that deliver them; a test keeps every "built" claim true, and the functionality summary shows spec coverage per doc.
+- **Runbooks** for every alert and routine task (23 files in `docs/runbooks/`).
 - **Functionality summary** (`docs/functionality-summary.md`, generated): live, described, shell and unbuilt counts for content, catalogue, pages, handlers and API.
 - **a0_saas_dev.md and a0_saas_biz.md** replace the New SaaS guides: one workflow from brief to launch, a canonical-doc map, every integrated service with its local stand-in, every deployment option, and how each business process runs in the product.
 - **Age-band themes (step 0.5):** learner pages adapt to Little Explorers, Junior Builders, Teen Innovators and Senior Achievers (larger type and tap targets, read-aloud for ages 5–11); `/admin/ui` design-system gallery; automated axe-core accessibility check in CI (light, dark and phone, no violations).
@@ -16,7 +18,7 @@
 - `auth_decrypt()` returned an error instead of "no value" for damaged cipher text; dark-mode contrast of the pre-launch bar and form errors.
 - **CI on every pull request and push** (`.github/workflows/ci.yml`): syntax, architecture check, scaffold check, dependency audit, fresh MariaDB migrate and seed, data-dictionary check, PHPUnit, smoke and end-to-end journeys.
 - **Authorisation in one place:** `can()` checks role → relationship → entitlement → consent for StudyMate, TechKids, reports, billing and tutoring; minors need active guardian consent to study.
-- **Architecture check** (`composer arch`) and unit tests for every core include; generated data dictionary (`docs/data-dictionary.md`).
+- **Architecture check** (`composer arch`) and unit tests for the core includes (bootstrap, database, security, validation, translation, views, features, audit, events, authorisation); generated data dictionary (`docs/data-dictionary.md`).
 - **Docs consolidated:** one doc per topic — hosting-guide (VPS + cPanel), release-management (branches, CI, releases), devops-guide (with roadmap), saas-review (with rating); 20 ADR files; safeguarding rule IDs (SG-01–SG-14); docs that quote prices or course counts are tested against the sources.
 
 ### Changed

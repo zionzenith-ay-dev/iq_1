@@ -1,6 +1,6 @@
 # IQSkool — Billing
 
-> Owner: Finance lead + Tech lead · Last reviewed: 2026-11-18 · Status: Current
+> Owner: Finance lead + Tech lead · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: plans, subscriptions, invoices, tax, refunds, ledger and reconciliation. Related: [ARCHITECTURE.md §9.4](./ARCHITECTURE.md) · [DATABASE.md §5.4](./DATABASE.md) · [OPERATIONS.md P10](./OPERATIONS.md) · `includes/billing_functions.php`
 
 ## 1. Price book (NGN)
@@ -80,12 +80,12 @@ Daily 02:00 WAT: provider settlements vs `bil_payments` vs ledger; differences o
 
 ## 9. Metrics for Finance
 
-MRR movements (new, expansion, contraction, churn, reactivation), ARPA by plan, involuntary churn, payment success by method — definitions in the business guide Part 6.
+Term revenue booked and recognised monthly over the term, **term renewal rate** (learners who buy the next term within 14 days of the end date), expansion (a higher plan bought mid-term), ARPA by plan, and payment success by method. There is no MRR or involuntary churn: nothing renews automatically (ADR-020). Definitions: [a0_saas_biz.md Part 6](./a0_saas_biz.md).
 
 ## 9b. Resource Hub revenue
 
 - **Own items:** included in a plan tier (`rs_items.included_in_tier`) or sold one-off as `cat_products` kind `resource`; one-off purchases use the normal checkout, create ledger entries and grant `rs_library_items`.
-- **Affiliate commissions:** non-recurring revenue recorded from `rs_affiliate_conversions` when approved; reconciled monthly against partner statements; reversals create reversing ledger entries. Reported separately from MRR.
+- **Affiliate commissions:** non-recurring revenue recorded from `rs_affiliate_conversions` when approved; reconciled monthly against partner statements; reversals create reversing ledger entries. Reported separately from plan and course revenue.
 - Decisions: which items each plan includes and one-off prices (D-14); partner terms (D-15).
 
 ## 9c. Tutor marketplace (step 4.x, brought forward)
@@ -99,4 +99,33 @@ MRR movements (new, expansion, contraction, churn, reactivation), ARPA by plan, 
 
 ## 10. Tests required
 
-Built and passing (`scripts/auth-smoke.php`, `tests/Feature/BillingRulesTest.php`): paid, failed, repeated confirmation (no double grant), invalid webhook signature, ledger balances, renewal extends the end date, course booking with access end date, Resource Hub one-off purchase, plan gates by tier, tutoring booking → payouts, royalties. Still to write: refund, renewal, Resource Hub one-off purchase and affiliate conversion reversal, dunning to grace to Free, upgrade with proration, Family child limit, school seats reassignment, VAT on invoice.
+Built and passing (`scripts/auth-smoke.php`, `tests/Feature/BillingRulesTest.php`): paid, failed, repeated confirmation (no double grant), invalid webhook signature, ledger balances, renewal extends the end date, course booking with access end date, Resource Hub one-off purchase, plan gates by tier, tutoring booking → payouts, royalties. Still to write (with the work in the [Build map](#build-map)): refund and credit note, renewal reminder timing, affiliate conversion reversal, access returning to Free at the end date, a higher plan bought mid-term running alongside the old one, Family child limit, school seat reassignment, VAT on the invoice.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| BL-01 | The price book is the only source of prices; docs are checked against it | ✅ | 0.9 | `database/seeds/reference/price_book.sql` · `tests/Unit/DocsConsistencyTest.php` |
+| BL-02 | 3, 6 and 12-month prepaid terms with 10% and 20% discounts | ✅ | 0.9 | `includes/billing_functions.php` · `tests/Feature/BillingRulesTest.php` |
+| BL-03 | Checkout: quote, invoice, lines and Paystack hosted payment | ✅ | 0.9 | `public/checkout/index.php` · `public/handlers/checkout-create.php` · `includes/payments/paystack_functions.php` |
+| BL-04 | Return page and signed webhook both confirm through `transaction/verify`, once | ✅ | 0.9 | `public/checkout/return.php` · `public/webhooks/paystack.php` · `includes/billing_functions.php` |
+| BL-05 | Mock gateway for machines without a Paystack key | ✅ | 0.9 | `public/dev/paystack.php` |
+| BL-06 | Entitlements with start and end dates; buying again extends; best active plan applies | ✅ | 0.9 | `includes/billing_functions.php` |
+| BL-07 | Double-entry ledger per transaction | ✅ | 0.9 | `includes/billing_functions.php` · `tests/Feature/BillingRulesTest.php` |
+| BL-08 | Receipt email | ✅ | 0.9 | `templates/emails/receipt.php` |
+| BL-09 | Plan gates on learner pages and inside StudyMate and TechKids | ✅ | 0.9 | `includes/dashboard_functions.php` · `includes/studymate_functions.php` · `includes/techkids_functions.php` · `templates/partials/plan-gate.php` |
+| BL-10 | EdNet course bookings with access end dates | ✅ | 2.4 | `includes/ednet_cpd_functions.php` · `public/handlers/cpd-enrol.php` |
+| BL-11 | Live tutoring bookings, monthly payouts and royalties | ✅ | 4.1 | `includes/marketplace_functions.php` · `scripts/royalties-run.php` · `public/finance/payouts.php` |
+| BL-12 | Billing pages for adults and parents | ✅ | 0.8 | `public/account/billing.php` · `public/parent/billing.php` |
+| BL-13 | Renewal reminders 14 and 3 days before the end date (email, then WhatsApp or SMS) | ☐ | 0.9 | `scripts/renewals.php` · `templates/emails/renewal-reminder.php` |
+| BL-14 | Sequential invoice numbers and 7.5% VAT lines | ☐ | 0.9 | `includes/billing_functions.php` |
+| BL-15 | Invoice and receipt PDF download | ☐ | 0.9 | `public/handlers/invoice-download.php` |
+| BL-16 | Refunds: self-serve within 7 days, finance approval above the support limit, credit notes | ☐ | 0.9 | `public/finance/refunds.php` · `public/handlers/admin-refund.php` |
+| BL-17 | Daily reconciliation and a nightly ledger balance check | ☐ | 0.9 | `scripts/reconcile-payments.php` · `docs/runbooks/webhook-backlog.md` |
+| BL-18 | School seats, per-learner yearly invoices and PO numbers | ☐ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` |
+| BL-19 | Flutterwave as the second gateway | ☐ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
+| BL-20 | Resource Hub library grants and affiliate commissions | ☐ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` |
+| BL-21 | Tutor payouts through Paystack Transfers with KYC (D-18) | ☐ | 4.1 | `includes/marketplace_functions.php` |
+| BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) | ☐ | 3.5 | `includes/payments/stripe_functions.php` |

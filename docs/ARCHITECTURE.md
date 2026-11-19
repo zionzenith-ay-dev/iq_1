@@ -1,6 +1,9 @@
-# IQSkool SmartKids — SaaS Architecture
+# IQSkool — SaaS Architecture
 
-> **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQSkool SmartKids, a learning SaaS for Nigerian, African and diaspora students aged **5–18**, and for the educators who teach them.
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: how the whole system is built — modules, request flow, data, AI, infrastructure, security and delivery. Decisions: [decisions/](./decisions/). Related: [system-design.md](./system-design.md) · [DATABASE.md](./DATABASE.md) · [API.md](./API.md) · [a0_saas_dev.md](./a0_saas_dev.md)
+
+> **Scope:** End-to-end product, frontend, backend, data, AI, infrastructure, security and delivery architecture for IQSkool, a learning SaaS for Nigerian, African and diaspora students aged **5–18**, and for the educators who teach them.
 >
 > **Core modules:** **TechKids** · **StudyMate** · **ExamPrep** · **Olympiad** · **MindGames** (Chess, Scrabble-style word game, Q-Code Quest, Q-Maths Quest, Q-Lang) · **EdNet** (educator appraisal, short courses, certification, resources, Ed-Connect, growth and productivity) · **Resource Hub** (eBooks, software and ed-tools — own and affiliate)
 >
@@ -43,7 +46,7 @@
 16. [Observability and reliability](#16-observability-and-reliability)
 17. [Repository layout and engineering workflow](#17-repository-layout-and-engineering-workflow)
 18. [Delivery roadmap](#18-delivery-roadmap)
-19. [Architecture decision records](#19-architecture-decision-records-summary)
+19. [Architecture decision records](#19-architecture-decision-records)
 
 ---
 
@@ -142,7 +145,7 @@ flowchart LR
     GM[Game Master / Content Team]
   end
 
-  IQ[[IQSkool SmartKids Platform<br/>incl. self-hosted AI on own GPUs]]
+  IQ[[IQSkool Platform<br/>incl. self-hosted AI on own GPUs]]
 
   L -->|learn, play, compete| IQ
   G -->|consent, pay, monitor| IQ

@@ -97,3 +97,30 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Finance dashboard:** `/finance/payouts`
 - **Admin dashboard:** `/admin/ui`
 
+## 4. Spec coverage (build maps)
+
+Each spec doc ends with a **Build map**: one row per requirement, marked ✅ built, ◐ partly built or ☐ planned with its build step. `tests/Unit/DocsBuildMapTest.php` checks that every ✅ row names real code.
+
+| Doc | Requirements | Built | Partly | Planned | Built share |
+|---|---|---|---|---|---|
+| [API.md](./API.md#build-map) | 11 | 3 | 1 | 7 | 27% |
+| [accessibility.md](./accessibility.md#build-map) | 13 | 6 | 0 | 7 | 46% |
+| [ai-integration.md](./ai-integration.md#build-map) | 12 | 2 | 0 | 10 | 17% |
+| [auth-guide.md](./auth-guide.md#build-map) | 24 | 15 | 1 | 8 | 63% |
+| [billing.md](./billing.md#build-map) | 22 | 12 | 0 | 10 | 55% |
+| [brand-and-design-system.md](./brand-and-design-system.md#build-map) | 11 | 8 | 0 | 3 | 73% |
+| [content-guide.md](./content-guide.md#build-map) | 13 | 5 | 1 | 7 | 38% |
+| [deployment.md](./deployment.md#build-map) | 16 | 6 | 0 | 10 | 38% |
+| [devops-guide.md](./devops-guide.md#build-map) | 10 | 2 | 0 | 8 | 20% |
+| [hosting-guide.md](./hosting-guide.md#build-map) | 5 | 3 | 0 | 2 | 60% |
+| [local-setup.md](./local-setup.md#build-map) | 5 | 5 | 0 | 0 | 100% |
+| [observability.md](./observability.md#build-map) | 11 | 4 | 0 | 7 | 36% |
+| [privacy-engineering.md](./privacy-engineering.md#build-map) | 11 | 4 | 1 | 6 | 36% |
+| [product-brief.md](./product-brief.md#build-map) | 23 | 2 | 13 | 8 | 9% |
+| [qa-guide.md](./qa-guide.md#build-map) | 11 | 4 | 0 | 7 | 36% |
+| [release-management.md](./release-management.md#build-map) | 13 | 7 | 0 | 6 | 54% |
+| [roles.md](./roles.md#build-map) | 14 | 8 | 1 | 5 | 57% |
+| [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 12 | 1 | 6 | 63% |
+| [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
+| **All spec docs** | **264** | **122** | **19** | **123** | **46%** |
+

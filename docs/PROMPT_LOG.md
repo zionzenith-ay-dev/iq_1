@@ -1,4 +1,7 @@
-# IQSkool SmartKids — Prompt Log
+# IQSkool — Prompt Log
+
+> Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: every project prompt (Part A), the product's own self-hosted AI prompt templates (Part B) and the logging rules (Part C). Related: [prompt-feedback.md](./prompt-feedback.md) · [ai-integration.md](./ai-integration.md)
 
 > **Purpose:** a complete, auditable record of every prompt used in this SaaS project.
 > - **Part A: Project prompt log.** The prompts the client gave the AI assistant to produce the project's documents, and what each produced.
@@ -313,6 +316,23 @@
 
 ---
 
+#### PL-018 — Complete the canonical docs in a0_saas_dev.md §3.1 as build specs
+
+**Prompt:** now can you generate the assumed doc expected in 3.1 "One canonical document per topic" of the a0_saas_dev file, knowing you can and will create all components needed in the SaaS to meet the docs.
+
+**Interpretation and assumptions**
+- Every doc in the §3.1 table already exists, so "generate the assumed doc" = make each canonical doc the complete spec the code will be built to: correct where it no longer matches the code, follow the standard header, and say exactly which components deliver each requirement and when.
+- Added a **Build map** to 19 spec docs: 264 requirements, each with an ID, status (✅ built, ◐ partly, ☐ planned), build step and the files that deliver it. Planned rows name the files the step will fill in, so building a step = turning its rows to ✅.
+- Claims are tested, not trusted: `tests/Unit/DocsBuildMapTest.php` fails if a ✅ row names a missing or placeholder file. It found one false claim straight away (a placeholder dashboard test), which was then written for real.
+- The runbooks index promised one file per alert; the 23 runbooks are written now, each saying when it applies, so alerts and runbooks ship together.
+- Fixed contradictions with the built system: auth-guide (sessions, 2FA, lockout numbers, social providers, "still to build"), billing (MRR and dunning wording under prepaid terms), accessibility (a gap already closed), roles (the role config lives in dashboards.json), a0_dev step 1.7 (classes already built). Seven early docs got the standard header and the single product name (ADR-016).
+
+**Verification:** PHPUnit 587+ tests (new: build-map, docs-functions, dashboard-functions and canonical-header tests); smoke 74 URLs and 168 journey checks on Apache; architecture check against `origin/main`; scaffold 1,433/1,433; data dictionary and functionality summary checks; link check across all docs.
+
+**Outputs:** see the commits after `305f61b`
+
+---
+
 #### PL-017 — Functionality summary; a0_saas_dev and a0_saas_biz; steps 0.5 and 0.7
 
 **Prompt (summary):** write a functionality summary (content statistics for fully functional, active and other statuses, and the same for pages) that is updated as content is added; rename the New SaaS guides to `a0_saas_dev` and `a0_saas_biz` and rewrite them so they integrate every change in this SaaS and can restart it any time — docs, scaffold, frontend, backend, API, integrated services and business processes — professionally, with a clear workflow, no overlap or ambiguity, and the real stack and deployment options (local, cPanel, VPS, Docker, cloud); then build the next undone steps of 0.5 and 0.7.
@@ -427,7 +447,7 @@ Variables use `{{double_braces}}`. The gateway fills them; learners never see te
 ### B.2 `sys.base_child_safety` — shared preamble
 
 ```text
-You are Skooly, the learning helper inside IQSkool SmartKids, an education app for children
+You are Skooly, the learning helper inside IQSkool, an education app for children
 and teenagers aged 5 to 18 in Nigeria, across Africa and in the diaspora.
 
 You are talking with a learner in the "{{band}}" age band (age about {{age_range}}).
@@ -611,7 +631,7 @@ Recognition confidence: {{ocr_confidence}}
 
 ```text
 Classify the following text written {{direction}} (by a learner aged {{age_range}} | by the AI to a learner)
-in the IQSkool SmartKids learning app.
+in the IQSkool learning app.
 
 Text:
 <<<

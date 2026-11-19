@@ -134,6 +134,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 3. Facts that live in data (prices, course lists, counts) are linked, not copied. Where a summary must quote them, `tests/Unit/DocsConsistencyTest.php` checks them against the source.
 4. Every prompt is logged in PROMPT_LOG.md (interpretation, assumptions, verification, outputs) and its reply summarised in prompt-feedback.md.
 5. A decision that changes Part 1 gets an ADR before the code changes.
+6. **Every spec doc ends with a Build map**: one row per requirement with an ID (`AU-01`), status (✅ built · ◐ partly · ☐ planned), the build step, and the files that deliver it. `tests/Unit/DocsBuildMapTest.php` fails if a ✅ row names a missing or placeholder file, or a ◐ row names no real file; [functionality-summary.md §4](./functionality-summary.md) counts the rows per doc. When a step ships, its rows move to ✅ in the same commit — the docs never claim more than the code does.
 
 ---
 

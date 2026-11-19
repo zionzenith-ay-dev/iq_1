@@ -1,4 +1,7 @@
-# IQSkool SmartKids — SaaS API Architecture
+# IQSkool — API Reference
+
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and lifecycle. Developer how-to: [api-guide.md](./api-guide.md); contract: [openapi.yaml](./openapi.yaml). Related: [ARCHITECTURE.md](./ARCHITECTURE.md) · [auth-guide.md](./auth-guide.md) · [security.md](./security.md)
 
 > Companion to [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md) and [DATABASE.md](./DATABASE.md). This document defines the API surfaces, request pipeline, authentication, conventions, endpoint catalogue, realtime protocol, webhooks and API lifecycle.
 
@@ -757,3 +760,21 @@ Content-Type: application/problem+json
   "title": "This course is in the Genius tier",
   "upgradeOptions": [{ "product": "plan.genius", "priceId": "pri_genius_NG_month_1" }] }
 ```
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| AP-01 | Web forms post to handlers with CSRF; JSON writes send the CSRF header | ✅ | 0.3 | `includes/security_functions.php` |
+| AP-02 | Public status endpoint | ✅ | 0.6 | `public/status.php` · `includes/site_functions.php` |
+| AP-03 | Paystack webhook | ✅ | 0.9 | `public/webhooks/paystack.php` |
+| AP-04 | OpenAPI contract — built: first draft; left: every v1 endpoint, examples and error codes | ◐ | 2.6 | `docs/openapi.yaml` |
+| AP-05 | API helpers: token auth, rate limits with headers, idempotency keys, problem+json errors | ☐ | 2.6 | `includes/api_functions.php` |
+| AP-06 | v1 endpoints for the app (auth, learner, parent, practice sync) | ☐ | 2.6 | `public/api/v1/` |
+| AP-07 | Staff admin API | ☐ | 0.10 | `public/admin/api/` |
+| AP-08 | Contract tests in CI: Redocly lint and oasdiff | ☐ | 2.6 | `tests/Feature/Api/` |
+| AP-09 | Partner OAuth client credentials, scopes and signed webhooks | ☐ | 3.5 | `includes/partner_functions.php` |
+| AP-10 | OneRoster 1.2 and LTI 1.3 | ☐ | 3.5 | `includes/partner_functions.php` |
+| AP-11 | Termii and WhatsApp delivery webhooks | ☐ | 1.4 | `public/webhooks/termii.php` · `public/webhooks/whatsapp.php` |

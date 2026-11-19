@@ -1,6 +1,6 @@
 # IQSkool — Security
 
-> Owner: Tech lead (security owner) · Last reviewed: 2026-11-18 · Status: Current
+> Owner: Tech lead (security owner) · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: threat model, controls, secrets, incident steps and review checklist. Sign-in flows are canonical in [auth-guide.md](./auth-guide.md); child-safety rules in [safeguarding-and-child-safety.md §0](./safeguarding-and-child-safety.md) (SG-IDs). Related: [ARCHITECTURE.md §15](./ARCHITECTURE.md) · [privacy-engineering.md](./privacy-engineering.md) · [observability.md](./observability.md)
 
 ## 1. Threat model (top risks)
@@ -58,3 +58,30 @@ Detect → triage severity → contain (rotate keys, block, feature switch off) 
 ## 7. Programme
 
 Pen test before GA and yearly; responsible disclosure page (`/security`) and later a bug bounty; quarterly access reviews; staff security training at onboarding and yearly.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| SE-01 | Argon2id passwords, PINs and picture passwords; rehash on login | ✅ | 0.7 | `includes/auth_functions.php` · `includes/profile_functions.php` |
+| SE-02 | Sessions: HttpOnly, SameSite=Lax, Secure on HTTPS, ID rotation, idle timeouts | ✅ | 0.3 | `includes/security_functions.php` · `config/auth.php` |
+| SE-03 | CSRF token on every form; handlers are POST-only and redirect | ✅ | 0.3 | `includes/security_functions.php` · `tests/Unit/SecurityFunctionsTest.php` |
+| SE-04 | Escape every output; strict CSP with no inline scripts or styles | ✅ | 0.3 | `includes/security_functions.php` · `config/security.php` · `includes/view_functions.php` |
+| SE-05 | Security headers: CSP, nosniff, Referrer-Policy, Permissions-Policy, frame DENY, HSTS in production | ✅ | 0.3 | `includes/security_functions.php` |
+| SE-06 | SQL only in `includes/`, `?` placeholders, WHERE on every UPDATE and DELETE — enforced in CI | ✅ | 0.3 | `scripts/check-architecture.php` · `.github/workflows/ci.yml` |
+| SE-07 | Tenant-scoped query helpers | ✅ | 0.3 | `includes/db_functions.php` · `tests/Unit/DbFunctionsTest.php` |
+| SE-08 | Rate limits (Redis, or the session when Redis is absent) | ✅ | 0.3 | `includes/security_functions.php` |
+| SE-09 | Field encryption with libsodium and keyed lookup hashes (phone numbers, TOTP secrets) | ✅ | 0.7 | `includes/auth_functions.php` |
+| SE-10 | Payment webhooks: signature check, raw event stored once, server-to-server verify, idempotent fulfilment | ✅ | 0.9 | `public/webhooks/paystack.php` · `includes/payments/paystack_functions.php` · `includes/billing_functions.php` · `tests/Feature/BillingRulesTest.php` |
+| SE-11 | Dotfiles, partials and PHP source are never served | ✅ | 0.2 | `infra/docker/nginx/default.conf` · `public/.htaccess` · `scripts/smoke-test.php` |
+| SE-12 | No stack traces to users; error pages carry the request ID; JSON logs without secrets | ✅ | 0.3 | `includes/bootstrap.php` · `public/errors/_error.php` |
+| SE-13 | Dependency audit on every pull request | ✅ | 0.2 | `.github/workflows/ci.yml` |
+| SE-14 | Uploads: type and size checks, virus scan, private bucket with signed URLs | ☐ | 1.1 | `config/storage.php` |
+| SE-15 | Learner HTML and JS run only on a separate domain in a sandboxed iframe | ☐ | 1.3 | `public/assets/js/sandbox-preview.js` |
+| SE-16 | Code runner in gVisor sandboxes: no network, CPU and memory limits, separate subnet | ☐ | 3.2 | `services/code-runner/worker.php` |
+| SE-17 | Secret scanning (gitleaks), SAST (Semgrep) and PHPStan level 8 in CI | ☐ | L.1 | `.github/workflows/ci.yml` |
+| SE-18 | Staff WebAuthn and IP allow-list | ☐ | 0.10 | `config/security.php` |
+| SE-19 | Pen test before GA; `/security` responsible-disclosure page | ☐ | L.1 | `public/security.php` |
+| SE-20 | Secret rotation and incident runbooks | ✅ | 3.6 | `docs/runbooks/rotate-secrets.md` · `docs/runbooks/data-breach.md` |

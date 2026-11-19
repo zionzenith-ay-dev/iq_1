@@ -1,6 +1,6 @@
 # IQSkool — Brand and Design System
 
-> Owner: Product designer · Last reviewed: 2026-11-18 · Status: Current (colours provisional until the new identity, D-12)
+> Owner: Product designer · Last reviewed: 2026-11-19 · Status: Current (colours provisional until the new identity, D-12)
 > Purpose: one visual language for every page and age band. Related: [accessibility.md](./accessibility.md) · `public/assets/css/` · `templates/partials/` · `/admin/ui`
 
 ## 1. Personality and tone
@@ -81,3 +81,21 @@ Visible focus ring (2 px, `--c-info`), labels on every input, errors described i
 | Wrong answer | "Nearly! Let's look at step 2 together." | — |
 | Streak lost | "New week, new streak. You've got this!" | "Tobi missed 2 days. A 10-minute session tonight restarts the streak." |
 | Payment failed | — | "Your payment didn't go through. Try bank transfer or USSD — your child's progress is safe." |
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| DS-01 | Colour, type, spacing and motion tokens with dark and higher-contrast modes | ✅ | 0.5 | `public/assets/css/tokens.css` · `public/assets/css/base.css` |
+| DS-02 | Components: buttons, chips, badges, alerts, callouts, fields, cards, tiles, tables, tabs | ✅ | 0.5 | `public/assets/css/components.css` · `templates/partials/field.php` · `templates/partials/empty-state.php` |
+| DS-03 | Public and dashboard layouts | ✅ | 0.5 | `templates/header.php` · `templates/footer.php` · `templates/dashboard-layout.php` · `public/assets/css/dashboard.css` |
+| DS-04 | Four age-band themes | ✅ | 0.5 | `public/assets/css/bands.css` · `config/bands.php` · `templates/partials/band-theme.php` |
+| DS-05 | SVG charts and progress (no chart library, CSP-safe) | ✅ | 0.5 | `includes/view_functions.php` |
+| DS-06 | PIN pad and picture-password grid | ✅ | 0.7 | `templates/partials/child-secret.php` |
+| DS-07 | Gallery of every component and band | ✅ | 0.5 | `public/admin/ui.php` |
+| DS-08 | Print styles for reports and certificates | ✅ | 0.5 | `public/assets/css/print.css` |
+| DS-09 | Toast, modal, stepper, pagination and table partials | ☐ | 1.4 | `templates/partials/toast.php` · `templates/partials/modal.php` · `templates/partials/pagination.php` |
+| DS-10 | Dyslexia-friendly font setting | ☐ | 0.8 | `public/account/profile.php` |
+| DS-11 | Mascot and new identity (D-12) | ☐ | L.3 | `public/assets/css/tokens.css` |

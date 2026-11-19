@@ -1,6 +1,6 @@
 # IQSkool — Safeguarding and Child Safety
 
-> Owner: Designated Safeguarding Lead (DSL) + DPO · Last reviewed: 2026-11-18 · Status: Current
+> Owner: Designated Safeguarding Lead (DSL) + DPO · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: the rules for any feature a learner under 18 can see. Every PR touching learner features must pass the checklist in §10. Related: [privacy-engineering.md](./privacy-engineering.md) · [OPERATIONS.md P13](./OPERATIONS.md) · [ARCHITECTURE.md §12](./ARCHITECTURE.md)
 
 ## 0. Rule index (quote these IDs elsewhere)
@@ -107,3 +107,29 @@ Nigeria Data Protection Act 2023 · UK GDPR and Age Appropriate Design Code · E
 ## 12. Incident steps
 
 Contain → preserve evidence → DSL decision → inform guardian/school as appropriate → report to authorities/regulator when required (NDPC within 72 h for personal-data breaches) → post-incident review within 5 business days.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| SF-01 | SG-01: under-13s never self-register; created by a guardian or school; PIN or pictures on a trusted device | ✅ | 0.7 | `config/auth.php` · `includes/profile_functions.php` · `includes/classroom_functions.php` |
+| SF-02 | SG-02: consent recorded with policy version, method and time; minors need active consent to study | ✅ | 0.7 | `includes/authz_functions.php` · `includes/auth_functions.php` · `tests/Unit/AuthzFunctionsTest.php` |
+| SF-03 | SG-02: school-as-agent consent when a school provisions a learner | ✅ | 0.7 | `includes/classroom_functions.php` |
+| SF-04 | SG-02: guardians see and revoke each consent scope; features switch off at once | ☐ | 1.5 | `public/parent/consent.php` · `public/handlers/parent-consent-revoke.php` |
+| SF-05 | SG-03: 13–17s hold their own login after guardian approval | ✅ | 0.7 | `public/parent-consent.php` · `public/handlers/parent-consent.php` |
+| SF-06 | SG-04: first name, birth year and month, curated avatars, pseudonymous IDs | ✅ | 0.7 | `includes/profile_functions.php` |
+| SF-07 | SG-05: learner pages follow the age band (type size, targets, read-aloud) | ✅ | 0.5 | `config/bands.php` · `public/assets/css/bands.css` · `templates/partials/band-theme.php` |
+| SF-08 | SG-05: social, AI and leaderboard rules per band | ☐ | 2.2 | `includes/gamification_functions.php` |
+| SF-09 | SG-06: children can't add phone numbers or be found by search | ✅ | 0.7 | `includes/auth_functions.php` · `includes/site_functions.php` |
+| SF-10 | SG-07: adult–child contact only in booked sessions; meeting links to guardians and learners 13+ | ✅ | 4.1 | `includes/tutoring_functions.php` · `includes/marketplace_functions.php` |
+| SF-11 | SG-08: EdNet pages are adults only | ✅ | 2.4 | `config/dashboards.json` · `includes/ednet_cpd_functions.php` |
+| SF-12 | SG-09: affiliate links only for signed-in adults | ✅ | 2.7 | `includes/resourcehub_functions.php` |
+| SF-13 | SG-10: no ads or third-party trackers (CSP allows only our own scripts) | ✅ | 0.3 | `config/security.php` |
+| SF-14 | SG-11: Report button on user content; reports open safeguarding cases | ☐ | 0.10 | `includes/safeguarding_functions.php` · `public/handlers/safety-report.php` |
+| SF-15 | SG-11: safeguarding queue with 1 h / 4 h / 24 h response times and paging | ☐ | 0.10 | `public/handlers/safeguarding-action.php` · `docs/runbooks/safeguarding-sla-breach.md` |
+| SF-16 | SG-12: tutors list only with the safeguarding course — built: required courses and tiers; left: recording a cleared background check | ◐ | 4.1 | `includes/marketplace_functions.php` |
+| SF-17 | SG-13: AI rules (self-hosted, hints not answers, off in assessments, disclosures to the DSL) | ☐ | 2.3 | `includes/ai_functions.php` |
+| SF-18 | SG-14: safeguarding checklist in the pull request template | ☐ | L.1 | `.github/pull_request_template.md` |
+| SF-19 | Lockouts and sign-in alerts reach guardians | ✅ | 0.7 | `includes/profile_functions.php` · `templates/emails/child-locked.php` |

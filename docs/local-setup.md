@@ -1,6 +1,6 @@
 # IQSkool — Local Setup and How to Test
 
-> Owner: Tech lead · Last reviewed: 2026-11-18 · Status: Current (steps verified on 2026-11-18)
+> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current (steps verified on 2026-11-18)
 > Purpose: run IQSkool on your own computer and check that it works. Three ways: **A** Docker, **B** plain PHP + MariaDB, **C** Composer scripts. Related: [README](../README.md) · [build-guide.md](./build-guide.md) · [qa-guide.md](./qa-guide.md)
 
 ## 1. What you get today
@@ -394,3 +394,15 @@ On 2026-11-18 (Option B): the site was served by real **Apache 2.4 + mod_php 8.3
 On 2026-11-18 (sign-in and dashboards): migrations 171–178 applied on MariaDB 11.8, `seed-demo` loaded, the site ran with the PHP built-in server and dev router, `scripts/smoke-test.php` passed (74 URLs + 166 dashboard entries), `scripts/auth-smoke.php` passed all 98 checks (parent sign-up and email verification, wrong password, role 403s, student + guardian approval, under-13 refusal, password reset, all 15 demo accounts including staff 2FA, role switcher, Dev sign-in and account linking, child PIN and picture sign-in, courses and certificates, report sharing, appraisal), `composer install` + `composer test` ran PHPUnit, and dashboards were checked in Chromium at desktop and phone sizes with no console errors. The Docker stack (Nginx, PHP-FPM, MariaDB, Redis, Mailpit) passed `make smoke` and `make smoke-auth` the same day, with emails read from Mailpit.
 
 Earlier on 2026-11-18 the stack was started with Docker Compose. It ran `make migrate`, `make seed-demo`, `make smoke` (70 URLs, including returning visitors with a session cookie), `make fresh`, and Option B with the PHP built-in server. Pages were also rendered in Chromium at desktop and phone sizes with no console errors. In that sandbox, image builds couldn't reach Debian's package mirror or PECL, so it used a test image with the same PHP version and settings. On a normal network, `make up` builds `infra/docker/php/Dockerfile` as written.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| LS-01 | Option A: Docker stack with Makefile targets | ✅ | 0.2 | `infra/compose.yml` · `infra/docker/php/php.ini` |
+| LS-02 | Option B: Nginx + PHP-FPM, XAMPP/Apache and the PHP built-in server | ✅ | 0.2 | `infra/nginx/iqskool-local.conf` · `infra/apache/iqskool-local.conf` · `scripts/dev-router.php` |
+| LS-03 | Option C: Composer scripts for every check | ✅ | 0.2 | `scripts/db-migrate.php` · `scripts/db-seed.php` · `scripts/smoke-test.php` |
+| LS-04 | Local stand-ins: mail log, SMS log, Paystack mock, social sign-in mock | ✅ | 0.7 | `scripts/dev/mail-last.php` · `scripts/dev/sms-last.php` · `public/dev/paystack.php` · `public/dev/oauth.php` |
+| LS-05 | Demo accounts for every role | ✅ | 0.4 | `database/seeds/demo/users_per_role.sql` |

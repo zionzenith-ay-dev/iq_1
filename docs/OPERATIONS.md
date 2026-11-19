@@ -1,7 +1,10 @@
-# IQSkool SmartKids — SaaS Operations Stages and Complete Pipeline Guide
+# IQSkool — Operations Stages and Pipeline Guide
+
+> Owner: Head of Operations · Last reviewed: 2026-11-19 · Status: Current
+> Purpose: how IQSkool runs as a business — every kind of work through a defined pipeline (P1–P20), incidents, support and seasonal playbooks. Related: [observability.md](./observability.md) · [runbooks/README.md](./runbooks/README.md) · [a0_saas_biz.md](./a0_saas_biz.md)
 
 > Companion to [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) (requirements OR-01 to OR-07) and [ARCHITECTURE.md](./ARCHITECTURE.md) · dev timeline: [a0_dev.md](./a0_dev.md).
-> **Purpose:** how IQSkool SmartKids is taken from idea to a running, growing, safe SaaS business, and how every kind of work flows through a defined pipeline.
+> **Purpose:** how IQSkool is taken from idea to a running, growing, safe SaaS business, and how every kind of work flows through a defined pipeline.
 > **Version:** 1.0 · **Date:** 2026-11-17
 
 ---

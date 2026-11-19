@@ -1,6 +1,6 @@
 # IQSkool — Product Brief
 
-> Owner: Lead Product Developer · Last reviewed: 2026-11-18 · Status: Current
+> Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: the single input every other doc and prompt reads. Related: [CLIENT_REQUIREMENTS.md](./CLIENT_REQUIREMENTS.md) · [a0_dev.md](./a0_dev.md) · [value-pathways.md](./value-pathways.md)
 
 ## 1. Name, domain and promise
@@ -101,3 +101,33 @@ Native iOS app (PWA first), live video classes at scale, university courses, rea
 ## Decisions still open
 
 D-02 non-NGN prices · CPD and exam fees · Olympiad entry fees · D-11 CPD accreditation · D-12 logo · D-13 mailbox · TechKids tiers and ages per course.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| PB-01 | Public website with pricing, module pages, legal pages and help | ✅ | 0.6 | `public/index.php` · `public/pricing.php` · `includes/site_functions.php` |
+| PB-02 | Accounts and sign-in for every kind of user | ✅ | 0.7 | `includes/auth_functions.php` · `includes/profile_functions.php` · `includes/classroom_functions.php` |
+| PB-03 | Dashboards for every role — built: shells, menus and plan gates; left: account profile, notifications, data pages | ◐ | 0.8 | `config/dashboards.json` · `includes/dashboard_functions.php` |
+| PB-04 | Prepaid billing — left: refunds, VAT, reconciliation, reminders | ◐ | 0.9 | `includes/billing_functions.php` |
+| PB-05 | Admin, safeguarding and support consoles | ☐ | 0.10 | `includes/safeguarding_functions.php` · `includes/support_functions.php` |
+| PB-06 | StudyMate — left: diagnostic, roadmap, skill mastery, review, labs | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
+| PB-07 | TechKids — left: code labs, projects, portfolio, certificates | ◐ | 1.3 | `includes/techkids_functions.php` · `public/learn/techkids/course.php` |
+| PB-08 | Learner home and rewards — left: XP, badges, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` |
+| PB-09 | Parent dashboard and reports — left: overview, consent page, limits, weekly report | ◐ | 1.5 | `public/parent/children.php` · `public/parent/reports.php` · `includes/progress_functions.php` |
+| PB-10 | PWA, offline and Android wrapper | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
+| PB-11 | Classroom — built: classes, join codes, class sign-in; left: assignments, school home | ◐ | 1.7 | `includes/classroom_functions.php` · `public/teach/classes.php` |
+| PB-12 | ExamPrep mocks and CBT | ☐ | 2.1 | `includes/examprep_functions.php` |
+| PB-13 | MindGames — built: tables and reports; left: realtime and the games | ◐ | 2.2 | `includes/mindgames_functions.php` |
+| PB-14 | Self-hosted AI tutor | ☐ | 2.3 | `includes/ai_functions.php` |
+| PB-15 | EdNet v1 — built: 17 courses, certificates, CPD log; left: resources, planner, Teacher Pro | ◐ | 2.4 | `includes/ednet_cpd_functions.php` · `includes/ednet_credentials_functions.php` |
+| PB-16 | Schools at scale: seats, invoicing, SSO | ☐ | 2.5 | `includes/school_functions.php` |
+| PB-17 | App and partner API | ☐ | 2.6 | `includes/api_functions.php` |
+| PB-18 | Resource Hub — built: catalogue and one-off purchase; left: library, reader, affiliates | ◐ | 2.7 | `includes/resourcehub_functions.php` |
+| PB-19 | Olympiad — built: results, reports, certificate check; left: contests, judging | ◐ | 3.1 | `includes/olympiad_functions.php` |
+| PB-20 | Code runner and TechKids Elite and Genius | ☐ | 3.2 | `services/code-runner/worker.php` |
+| PB-21 | Q-Code, word-tile game and Q-Lang | ☐ | 3.3 | `includes/games/qcode_functions.php` |
+| PB-22 | EdNet appraisal — left: Ed-Connect | ◐ | 3.4 | `includes/ednet_appraisal_functions.php` |
+| PB-23 | Tutor marketplace — left: video sessions, Paystack Transfers payouts | ◐ | 4.1 | `includes/marketplace_functions.php` · `includes/tutoring_functions.php` |

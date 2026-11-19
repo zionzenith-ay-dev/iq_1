@@ -1,6 +1,6 @@
 # IQSkool — Content Guide
 
-> Owner: Head of Curriculum · Last reviewed: 2026-11-18 · Status: Current
+> Owner: Head of Curriculum · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: how lessons, questions, projects, games, competitions and teacher resources are written, reviewed and published. Related: [OPERATIONS.md P5](./OPERATIONS.md) · `content/` · `/admin/content/*`
 
 ## 1. Structure of each content type
@@ -63,3 +63,23 @@ Published versions are immutable; edits create a new version. Wrong answers repo
 - [ ] Accessible (alt text, captions, read-aloud script)
 - [ ] Source and licence recorded
 - [ ] Renders correctly on a 360 px phone and offline pack
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| CN-01 | StudyMate lessons and practice as reviewed JSON, validated by tests | ✅ | 1.1 | `content/studymate/` · `includes/studymate_functions.php` · `tests/Unit/StudymateFunctionsTest.php` |
+| CN-02 | TechKids courses and modules, validated by tests | ✅ | 1.1 | `content/techkids/` · `includes/techkids_functions.php` · `tests/Unit/TechkidsFunctionsTest.php` |
+| CN-03 | EdNet courses with lessons and quizzes | ✅ | 2.4 | `content/ednet/cpd/` · `includes/ednet_cpd_functions.php` · `tests/Feature/CoursesAndCredentialsTest.php` |
+| CN-04 | Every outline topic and module has a description, time and price | ✅ | 1.1 | `content/studymate/` · `content/techkids/` · `scripts/functionality-summary.php` |
+| CN-05 | Content counts by status, regenerated and checked in CI | ✅ | 1.1 | `scripts/functionality-summary.php` · `docs/functionality-summary.md` |
+| CN-06 | Review workflow — built: tutor-subject review by authors; left: authoring studio for IQSkool content with draft → review → publish | ◐ | 1.1 | `public/author/review.php` · `includes/marketplace_functions.php` |
+| CN-07 | Skill codes from the skill graph on every lesson and item | ☐ | 1.1 | `content/curriculum/` |
+| CN-08 | Licence recorded per item; unlicensed items can't publish; versions immutable | ☐ | 1.1 | `includes/content_functions.php` |
+| CN-09 | Report a wrong answer; fixed within 24 hours | ☐ | 0.10 | `public/handlers/safety-report.php` |
+| CN-10 | Labs and end-of-topic quizzes | ☐ | 1.2 | `public/assets/js/practice.js` |
+| CN-11 | Code labs (Blockly, Pyodide) and projects | ☐ | 1.3 | `public/assets/js/pyodide-runner.js` · `public/assets/js/blockly-loader.js` |
+| CN-12 | Offline content packs | ☐ | 1.6 | `scripts/build-content-packs.php` |
+| CN-13 | Mock blueprints and item bank | ☐ | 2.1 | `content/examprep/` |

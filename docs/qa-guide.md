@@ -1,6 +1,6 @@
 # IQSkool — QA Guide
 
-> Owner: QA engineer · Last reviewed: 2026-11-18 · Status: Current
+> Owner: QA engineer · Last reviewed: 2026-11-19 · Status: Current
 > Purpose: **what is checked before a release** — the quality bar, device and role matrices, special areas and the regression pack. How to write tests: tdd-guide.md; the release checklist: release-management.md §8. Related: [tdd-guide.md](./tdd-guide.md) · [launch-checklist.md](./launch-checklist.md) · [release-management.md](./release-management.md)
 
 ## 1. Quality bar
@@ -56,3 +56,21 @@ Sign-up → add 2 children → consent → Family payment · child PIN login · 
 ## 8. Release checklist
 
 Moved to [release-management.md §8](./release-management.md) so there is one checklist for every release. The regression pack above (§7) is its first item.
+
+## Build map
+
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+
+| ID | Requirement | Status | Step | Delivered by |
+|---|---|---|---|---|
+| QA-01 | Access per role: visitors to sign-in, wrong role 403, unrelated 404 | ✅ | 0.8 | `tests/Feature/DashboardPagesTest.php` · `scripts/smoke-test.php` · `scripts/auth-smoke.php` |
+| QA-02 | Money: paid, failed, repeated confirmation, bad signature, ledger balance, extend term | ✅ | 0.9 | `tests/Feature/BillingRulesTest.php` · `scripts/auth-smoke.php` |
+| QA-03 | Accessibility on every key page | ✅ | 0.5 | `scripts/a11y-check.js` |
+| QA-04 | Content validation for every live subject, course and EdNet course | ✅ | 1.1 | `tests/Unit/StudymateFunctionsTest.php` · `tests/Unit/TechkidsFunctionsTest.php` · `tests/Feature/CoursesAndCredentialsTest.php` |
+| QA-05 | Money still to test: refund, VAT, reminders, Family child limit, school seats | ☐ | 0.9 | `tests/Feature/BillingRulesTest.php` |
+| QA-06 | Privacy: export, deletion, consent revoke, retention | ☐ | 0.8 | `tests/Feature/Pages/` |
+| QA-07 | Regression pack as browser journeys | ☐ | L.1 | `tests/E2E/` |
+| QA-08 | Offline practice and sync without duplicates | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
+| QA-09 | Realtime reconnect, illegal moves, clocks | ☐ | 2.2 | `services/realtime/server.php` |
+| QA-10 | AI answer-leak, unsafe input, off during CBT, fallback | ☐ | 2.3 | `ai-gateway/evals/` |
+| QA-11 | Device and network matrix on real phones | ☐ | L.2 | `docs/qa-guide.md` |
