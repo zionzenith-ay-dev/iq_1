@@ -263,3 +263,16 @@ a.card:hover { border-color: var(--c-primary); }
 .week__session.is-done { background: #dcfce7; }
 @media (max-width: 900px) { .week { grid-template-columns: 1fr; } .week__day { min-height: 0; } }
 .stars { color: #b45309; letter-spacing: 1px; white-space: nowrap; }
+
+/* Safeguarding and support consoles (step 0.10) */
+.sg-row--urgent { border-left: 4px solid var(--c-danger); }
+.sg-row--high { border-left: 4px solid var(--c-warning); }
+.timeline { margin: 0; padding-left: var(--sp-5); display: grid; gap: var(--sp-3); }
+.quote { margin: var(--sp-3) 0; padding: var(--sp-3) var(--sp-4); border-left: 4px solid var(--c-border); background: var(--c-surface); border-radius: var(--radius-sm); white-space: normal; }
+.report-concern > summary { cursor: pointer; font-weight: 700; color: var(--c-primary-strong); }
+.report-concern[open] > summary { margin-bottom: var(--sp-3); }
+.ticket-msg { padding: var(--sp-3) var(--sp-4); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
+.ticket-msg--internal { background: var(--c-surface-2); border-style: dashed; }
+.stack { display: grid; gap: var(--sp-3); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: var(--sp-3); margin: var(--sp-3) 0; }
+.facts dt { font-size: var(--fs-sm); color: var(--c-muted); } .facts dd { margin: 0; font-weight: 700; }

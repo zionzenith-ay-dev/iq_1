@@ -23,7 +23,7 @@
 | Admin pages | 14 | 8 | 6 | 0 | 0 | 57% |
 | App and partner API | 153 | 0 | 0 | 153 | 0 | 0% |
 | Author pages | 11 | 1 | 10 | 0 | 0 | 9% |
-| Back-end functions (includes) | 60 | 42 | 0 | 18 | 0 | 70% |
+| Back-end functions (includes) | 60 | 44 | 0 | 16 | 0 | 73% |
 | Configuration | 14 | 11 | 0 | 3 | 0 | 79% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
 | Database migrations | 189 | 127 | 0 | 62 | 0 | 67% |
@@ -31,7 +31,7 @@
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 111 | 80 | 0 | 31 | 0 | 72% |
+| Form handlers | 111 | 83 | 0 | 28 | 0 | 75% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -40,7 +40,7 @@
 | Parent pages | 15 | 10 | 5 | 0 | 0 | 67% |
 | Public website | 53 | 49 | 0 | 4 | 0 | 92% |
 | Repository root | 15 | 13 | 0 | 2 | 0 | 87% |
-| Safeguarding pages | 6 | 0 | 6 | 0 | 0 | 0% |
+| Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 6 | 8 | 0 | 0 | 43% |
 | Scripts and scheduled jobs | 45 | 33 | 0 | 12 | 0 | 73% |
 | Seeds (reference and demo) | 29 | 25 | 0 | 4 | 0 | 86% |
@@ -49,13 +49,13 @@
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
 | Sponsor pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
-| Support pages | 4 | 0 | 4 | 0 | 0 | 0% |
+| Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
-| Templates and emails | 71 | 51 | 0 | 20 | 0 | 72% |
-| Tests | 165 | 40 | 0 | 125 | 0 | 24% |
-| Translations | 95 | 22 | 0 | 73 | 0 | 23% |
+| Templates and emails | 73 | 53 | 0 | 20 | 0 | 73% |
+| Tests | 165 | 42 | 0 | 123 | 0 | 25% |
+| Translations | 97 | 24 | 0 | 73 | 0 | 25% |
 | Webhooks | 6 | 1 | 0 | 5 | 0 | 17% |
-| **All files** | **1560** | **901** | **90** | **569** | **0** | **58%** |
+| **All files** | **1564** | **920** | **82** | **562** | **0** | **59%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -82,7 +82,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 | Stage | Goal | Depends on | Files | Of which shells to finish |
 |---|---|---|---|---|
-| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 23 | 8 |
+| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 8 | — |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 81 | 17 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 15 | 3 |
@@ -93,9 +93,9 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 56 | 20 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **659** |  |
+| **All stages** |  |  | **644** |  |
 
-<details><summary><b>Stage 1 — Foundation complete</b> · 23 files</summary>
+<details><summary><b>Stage 1 — Foundation complete</b> · 8 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -107,21 +107,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `templates/emails/otp.php` | ⬜ Placeholder | 0.7 | Email template: otp |
 | `tests/Unit/ConsentFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/consent_functions.php |
 | `tests/Unit/OrgFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/org_functions.php |
-| `includes/safeguarding_functions.php` | ⬜ Placeholder | 0.10 | Reports, moderation queue, cases |
-| `includes/support_functions.php` | ⬜ Placeholder | 0.10 | Tickets |
-| `public/handlers/safeguarding-action.php` | ⬜ Placeholder | 0.10 | POST handler: safeguarding action |
-| `public/handlers/safety-report.php` | ⬜ Placeholder | 0.10 | POST handler: safety report |
-| `public/handlers/support-reply.php` | ⬜ Placeholder | 0.10 | POST handler: support reply |
-| `public/safeguarding/consents.php` | 🟦 Shell | 0.10 | Consent records and disputes |
-| `public/safeguarding/incidents.php` | 🟦 Shell | 0.10 | Incident log and referrals |
-| `public/safeguarding/index.php` | 🟦 Shell | 0.10 | Safeguarding queue (SLA timers) |
-| `public/safeguarding/reports.php` | 🟦 Shell | 0.10 | Safety reports from users |
-| `public/support/help-articles.php` | 🟦 Shell | 0.10 | Help centre articles |
-| `public/support/index.php` | 🟦 Shell | 0.10 | Support desk |
-| `public/support/schools.php` | 🟦 Shell | 0.10 | School onboarding and verification help |
-| `public/support/users.php` | 🟦 Shell | 0.10 | Find an account (read-only, audited) |
-| `tests/Unit/SafeguardingFunctionsTest.php` | ⬜ Placeholder | 0.10 | Unit tests for includes/safeguarding_functions.php |
-| `tests/Unit/SupportFunctionsTest.php` | ⬜ Placeholder | 0.10 | Unit tests for includes/support_functions.php |
 
 </details>
 
@@ -1034,12 +1019,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Back-end functions (includes)</b> — 18 still needed of 60</summary>
+<details><summary><b>Back-end functions (includes)</b> — 16 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `includes/safeguarding_functions.php` | ⬜ Placeholder | 0.10 | Reports, moderation queue, cases |
-| `includes/support_functions.php` | ⬜ Placeholder | 0.10 | Tickets |
 | `includes/api_functions.php` | ⬜ Placeholder | 0.3 | api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json |
 | `includes/consent_functions.php` | ⬜ Placeholder | 0.7 | Verifiable parental consent |
 | `includes/content_functions.php` | ⬜ Placeholder | 1.1 | Lessons, items, labs, review workflow, content packs |
@@ -1170,13 +1153,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 31 still needed of 111</summary>
+<details><summary><b>Form handlers</b> — 28 still needed of 111</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/handlers/safeguarding-action.php` | ⬜ Placeholder | 0.10 | POST handler: safeguarding action |
-| `public/handlers/safety-report.php` | ⬜ Placeholder | 0.10 | POST handler: safety report |
-| `public/handlers/support-reply.php` | ⬜ Placeholder | 0.10 | POST handler: support reply |
 | `public/handlers/newsletter-subscribe.php` | ⬜ Placeholder | 0.6 | POST handler: newsletter subscribe |
 | `public/handlers/content-approve.php` | ⬜ Placeholder | 1.1 | POST handler: content approve |
 | `public/handlers/content-publish.php` | ⬜ Placeholder | 1.1 | POST handler: content publish |
@@ -1305,14 +1285,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Safeguarding pages</b> — 6 still needed of 6</summary>
+<details><summary><b>Safeguarding pages</b> — 2 still needed of 6</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/safeguarding/consents.php` | 🟦 Shell | 0.10 | Consent records and disputes |
-| `public/safeguarding/incidents.php` | 🟦 Shell | 0.10 | Incident log and referrals |
-| `public/safeguarding/index.php` | 🟦 Shell | 0.10 | Safeguarding queue (SLA timers) |
-| `public/safeguarding/reports.php` | 🟦 Shell | 0.10 | Safety reports from users |
 | `public/safeguarding/ai-review.php` | 🟦 Shell | 2.3 | AI tutor safety flags |
 | `public/safeguarding/moderation.php` | 🟦 Shell | 3.4 | Ed-Connect and chat moderation |
 
@@ -1426,17 +1402,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Support pages</b> — 4 still needed of 4</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/support/help-articles.php` | 🟦 Shell | 0.10 | Help centre articles |
-| `public/support/index.php` | 🟦 Shell | 0.10 | Support desk |
-| `public/support/schools.php` | 🟦 Shell | 0.10 | School onboarding and verification help |
-| `public/support/users.php` | 🟦 Shell | 0.10 | Find an account (read-only, audited) |
-
-</details>
-
 <details><summary><b>Teacher pages</b> — 13 still needed of 21</summary>
 
 | File | Status | Step | Purpose |
@@ -1457,7 +1422,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Templates and emails</b> — 20 still needed of 71</summary>
+<details><summary><b>Templates and emails</b> — 20 still needed of 73</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1484,14 +1449,12 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 125 still needed of 165</summary>
+<details><summary><b>Tests</b> — 123 still needed of 165</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `tests/Feature/Api/Admin_Api_V1ApiTest.php` | ⬜ Placeholder | 0.10 | Feature tests for public/admin/api/v1/* |
 | `tests/Feature/Api/Api_V1_SafetyApiTest.php` | ⬜ Placeholder | 0.10 | Feature tests for public/api/v1/safety/* |
-| `tests/Unit/SafeguardingFunctionsTest.php` | ⬜ Placeholder | 0.10 | Unit tests for includes/safeguarding_functions.php |
-| `tests/Unit/SupportFunctionsTest.php` | ⬜ Placeholder | 0.10 | Unit tests for includes/support_functions.php |
 | `tests/Unit/ApiFunctionsTest.php` | ⬜ Placeholder | 0.3 | Unit tests for includes/api_functions.php |
 | `tests/Feature/Pages/AboutPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /about |
 | `tests/Feature/Pages/Blog_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /blog |
@@ -1616,7 +1579,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 73 still needed of 95</summary>
+<details><summary><b>Translations</b> — 73 still needed of 97</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1719,7 +1682,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 0.6 | 46 | — |
 | 0.7 | 48 | — |
 | 0.9 | 11 | — |
-| 0.10 | 22 | 8 |
+| 0.10 | 7 | — |
 | 1.1 | 29 | 7 |
 | 1.2 | 17 | 1 |
 | 1.3 | 25 | 1 |

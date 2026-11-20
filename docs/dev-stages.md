@@ -97,7 +97,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Unit tests cover every helper; architecture check runs in CI
 
-49 files:
+51 files:
 
 - `docs/events/README.md` — Domain event payloads
 - `docs/localisation.md` — Localisation
@@ -131,7 +131,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `lang/en/mindgames.php` — Translations (en) — mindgames
 - `lang/en/parent.php` — Translations (en) — parent
 - `lang/en/report.php` — Translations (en) — report
+- `lang/en/safety.php` — Translations (en) — safety
 - `lang/en/school.php` — Translations (en) — school
+- `lang/en/support.php` — Translations (en) — support
 - `lang/en/teach.php` — Translations (en) — teach
 - `lang/en/tutoring.php` — Translations (en) — tutoring
 - `scripts/check-architecture.php` — CI: SQL only in includes/, table prefixes, tenant helper
@@ -618,7 +620,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Every admin action audited; safeguarding SLA timers
 
-47 files:
+49 files:
 
 - `database/migrations/043_create_sg_reports.sql` — Create table sg_reports
 - `database/migrations/044_create_sg_cases.sql` — Create table sg_cases
@@ -662,6 +664,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/support/index.php` — Support desk
 - `public/support/schools.php` — School onboarding and verification help
 - `public/support/users.php` — Find an account (read-only, audited)
+- `templates/partials/report-concern.php` — Report a concern form (children and adults) → safety queue
+- `templates/partials/sg-queue.php` — Safeguarding queue with response-time timers
 - `tests/Feature/Api/Admin_Api_V1ApiTest.php` — Feature tests for public/admin/api/v1/*
 - `tests/Feature/Api/Api_V1_SafetyApiTest.php` — Feature tests for public/api/v1/safety/*
 - `tests/Unit/AdminFunctionsTest.php` — Unit tests for admin functions

@@ -501,7 +501,7 @@ for c, desc in [("app", "App name, URLs, environment"), ("database", "MariaDB pr
                 ("storage", "Object storage buckets"), ("bands", "Age bands 5–7, 8–11, 12–14, 15–18"),
                 ("security", "CSP, session, rate limits"), ("auth", "Sign-in rules, token lifetimes, OAuth providers")]:
     add(f"config/{c}.php", "config", 0, "0.2", desc)
-for ns in ["child", "report", "appraisal", "cpd", "billing", "market", "classroom", "tutoring", "examprep", "mindgames"]:
+for ns in ["child", "report", "appraisal", "cpd", "billing", "market", "classroom", "tutoring", "examprep", "mindgames", "safety", "support"]:
     add(f"lang/en/{ns}.php", "lang", 0, "0.3", f"Translations (en) — {ns}", locale="en")
 add("config/dashboards.json", "json", 0, "0.8", "Roles → sidebar groups → dashboard pages (single source of truth)")
 
@@ -672,6 +672,8 @@ for path, kind, phase, step, desc in [
     ("lang/en/account.php", "lang", 0, "0.8", "Translations (en) — account"),
     ("includes/admin_functions.php", "include", 0, "0.10", "Admin and finance consoles: overview, users and staff roles, price book, feature switches, audit"),
     ("tests/Unit/AdminFunctionsTest.php", "test", 0, "0.10", "Unit tests for admin functions"),
+    ("templates/partials/report-concern.php", "template", 0, "0.10", "Report a concern form (children and adults) → safety queue"),
+    ("templates/partials/sg-queue.php", "template", 0, "0.10", "Safeguarding queue with response-time timers"),
 ]:
     add(path, kind, phase, step, desc)
 

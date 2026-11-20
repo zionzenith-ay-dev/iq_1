@@ -69,17 +69,17 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Author dashboard | 11 | 1 | 10 | 0 | 9% | 1 | — |
 | Game Manager dashboard | 10 | 0 | 10 | 0 | 0% | 0 | — |
 | Exam Manager dashboard | 6 | 0 | 6 | 0 | 0% | 0 | — |
-| Safeguarding dashboard | 6 | 0 | 6 | 0 | 0% | 0 | — |
-| Support dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
+| Safeguarding dashboard | 6 | 4 | 2 | 0 | 67% | 4 | — |
+| Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 6 | 4 | 2 | 0 | 67% | 3 | — |
 | Admin dashboard | 14 | 8 | 6 | 0 | 57% | 8 | — |
-| **All pages** | **229** | **136** | **90** | **3** | **59%** | **123** |  |
+| **All pages** | **229** | **144** | **82** | **3** | **63%** | **131** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 111 | 80 | 31 | 72% |
+| Form handlers (`/handlers/*`) | 111 | 83 | 28 | 75% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
 | Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
 
@@ -94,6 +94,8 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Tutor dashboard:** `/tutor` · `/tutor/listing` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
 - **School dashboard:** `/school` · `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/staff-cpd`
 - **Author dashboard:** `/author/review`
+- **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/reports`
+- **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
 - **Finance dashboard:** `/finance` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
 - **Admin dashboard:** `/admin` · `/admin/audit` · `/admin/catalog` · `/admin/features` · `/admin/orgs` · `/admin/preview` · `/admin/ui` · `/admin/users`
 

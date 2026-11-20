@@ -631,7 +631,9 @@ lang/en/marketing.php	lang	0	0.3	Translations (en) — marketing
 lang/en/mindgames.php	lang	0	0.3	Translations (en) — mindgames
 lang/en/parent.php	lang	0	0.3	Translations (en) — parent
 lang/en/report.php	lang	0	0.3	Translations (en) — report
+lang/en/safety.php	lang	0	0.3	Translations (en) — safety
 lang/en/school.php	lang	0	0.3	Translations (en) — school
+lang/en/support.php	lang	0	0.3	Translations (en) — support
 lang/en/teach.php	lang	0	0.3	Translations (en) — teach
 lang/en/tutoring.php	lang	0	0.3	Translations (en) — tutoring
 lang/fr/admin.php	lang	3	3.5	Translations (fr) — admin
@@ -1383,10 +1385,12 @@ templates/partials/plan-includes.php	template	0	0.9	What a plan includes
 templates/partials/price-card.php	template	0	0.5	Partial: price-card
 templates/partials/progress-ring.php	template	0	0.5	Partial: progress-ring
 templates/partials/register-fields.php	template	0	0.7	Partial: Registration fields shared by /register and /auth/social-complete
+templates/partials/report-concern.php	template	0	0.10	Report a concern form (children and adults) → safety queue
 templates/partials/report-controls.php	template	0	0.7	Partial: Report picker
 templates/partials/report.php	template	0	0.7	Partial: Study / MindGames / Olympiad report
 templates/partials/resource-card.php	template	0	0.6	Resource Hub item card
 templates/partials/section-head.php	template	0	0.6	Section heading with lead
+templates/partials/sg-queue.php	template	0	0.10	Safeguarding queue with response-time timers
 templates/partials/social-buttons.php	template	0	0.7	Partial: Google / Facebook / LinkedIn sign-in buttons
 templates/partials/stepper.php	template	0	0.5	Partial: stepper
 templates/partials/steps.php	template	0	0.6	Numbered steps

@@ -90,4 +90,5 @@ dashboard_page('/learn', function (array $user): void {
         <?php elseif ($s['meeting_link']): ?><small class="muted"><?= e(t('learner.join_parent')) ?></small><?php endif; ?></li>
     <?php endforeach; ?></ul><?php endif; ?>
   </section>
+  <?php view('partials/report-concern', ['return' => '/learn', 'child' => !empty($user['is_child'])]); ?>
 <?php });

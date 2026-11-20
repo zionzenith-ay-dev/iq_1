@@ -1085,6 +1085,67 @@ check('the audit log exports as CSV', str_starts_with($csv['body'], 'at,actor_ty
 check('the role preview shows which pages are built', str_contains($pv = get('/admin/preview?role=parent')['body'], '/parent/children') && str_contains($pv, 'Built'));
 }
 
+// 20. Safeguarding and support (step 0.10): reports from children and adults, queue with timers, case actions, consents, support desk
+if ($localSite) {
+    echo "Safeguarding and support\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('learners see "Report a concern" on their home', str_contains(get('/learn')['body'], 'Report a concern'));
+    $r = submit('/learn', '/handlers/safety-report', ['return' => '/learn', 'category' => 'bullying', 'target_type' => 'other', 'details' => "Smoke $run: unkind messages in a game"]);
+    $kidReport = db_one('SELECT * FROM sg_reports WHERE details = ?', ["Smoke $run: unkind messages in a game"]);
+    check('a learner files a report (high risk, 4-hour target)', $kidReport !== null && $kidReport['risk_level'] === 'high' && str_contains(get('/learn')['body'], 'Thank you for telling us'));
+    $r = submit('/learn', '/handlers/safety-report', ['return' => 'https://evil.example/', 'category' => 'other', 'details' => '']);
+    check('reports need detail for "something else" and never redirect off-site', !str_contains((string) $r['location'], 'evil.example'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
+    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.test')['id'];
+    submit('/parent', '/handlers/safety-report', ['return' => '/parent', 'category' => 'grooming', 'target_type' => 'user', 'target_id' => $tutorId, 'details' => "Smoke $run: asked for a private number"]);
+    $urgent = db_one('SELECT r.*, c.status AS case_status FROM sg_reports r LEFT JOIN sg_cases c ON c.id = r.case_id WHERE r.details = ?', ["Smoke $run: asked for a private number"]);
+    check('an adult’s grooming report is urgent with an escalated case and a 1-hour target', $urgent !== null && $urgent['risk_level'] === 'urgent' && $urgent['case_status'] === 'escalated'
+        && strtotime($urgent['due_at'] . ' UTC') - strtotime($urgent['created_at'] . ' UTC') <= 3601);
+    check('the safeguarding team is paged by email', mail_link('safeguarding@demo.iqskool.test', '/safeguarding/reports?id=' . $urgent['id']) !== null);
+    staff_sign_in('support@demo.iqskool.test');
+    check('support staff cannot open safeguarding pages', get('/safeguarding')['status'] === 403);
+    $tid = site_create_ticket('support', ['name' => "Ada $run", 'email' => "ada.$run@example.test", 'subject' => "Smoke $run cannot sign in", 'message' => 'I never got the email.']);
+    check('the desk lists new tickets', str_contains(get('/support')['body'], "Smoke $run cannot sign in"));
+    submit('/support?id=' . $tid, '/handlers/support-reply', ['ticket' => $tid, 'macro' => 'verify_email', 'body' => '', 'status' => 'pending']);
+    $t = sup_ticket($tid);
+    check('a canned reply is sent and the ticket waits for the customer', $t['status'] === 'pending' && count($t['messages']) === 1 && str_contains($t['messages'][0]['body'], 'verification link')
+        && $t['assigned_to'] === auth_find_user_by_email('support@demo.iqskool.test')['id']);
+    submit('/support?id=' . $tid, '/handlers/support-reply', ['ticket' => $tid, 'body' => 'Checked: email bounced once.', 'internal' => '1', 'status' => 'closed']);
+    $t = sup_ticket($tid);
+    check('internal notes are kept and not emailed', (int) $t['messages'][1]['internal'] === 1 && $t['status'] === 'closed' && str_contains(get('/support?id=' . $tid)['body'], 'Internal note'));
+    check('account look-up is read-only and recorded', str_contains(get('/support/users?q=' . rawurlencode($parent))['body'], 'Two-step verification')
+        && db_one("SELECT 1 AS x FROM aud_audit_log WHERE action = 'support.lookup' AND at > UTC_TIMESTAMP() - INTERVAL 5 MINUTE") !== null);
+    check('school onboarding and help articles open', get('/support/schools')['status'] === 200 && str_contains(get('/support/help-articles')['body'], 'How does IQSkool keep children safe?'));
+    staff_sign_in('safeguarding@demo.iqskool.test');
+    $q = get('/safeguarding')['body'];
+    check('the queue shows urgent reports first with timers', str_contains($q, 'Safeguarding queue') && strpos($q, 'An adult is asking for private contact') < strpos($q, 'Bullying or unkind messages') && str_contains($q, 'Due in'));
+    $rid = $urgent['id'];
+    submit('/safeguarding/reports?id=' . $rid, '/handlers/safeguarding-action', ['report' => $rid, 'action' => 'triage', 'notes' => '']);
+    submit('/safeguarding/reports?id=' . $rid, '/handlers/safeguarding-action', ['report' => $rid, 'action' => 'contact_guardian', 'notes' => 'Called the parent; screenshots received.']);
+    submit('/safeguarding/reports?id=' . $rid, '/handlers/safeguarding-action', ['report' => $rid, 'action' => 'note', 'notes' => '']);
+    $acts = sg_case_actions((string) db_one('SELECT case_id FROM sg_reports WHERE id = ?', [$rid])['case_id']);
+    check('actions are recorded in order and notes are required where needed', array_column($acts, 'action') === ['triage', 'contact_guardian']);
+    submit('/safeguarding/reports?id=' . $rid, '/handlers/safeguarding-action', ['report' => $rid, 'action' => 'close', 'notes' => '']);
+    check('closing needs an outcome', db_one('SELECT c.status FROM sg_cases c JOIN sg_reports r ON r.case_id = c.id WHERE r.id = ?', [$rid])['status'] !== 'closed');
+    submit('/safeguarding/reports?id=' . $rid, '/handlers/safeguarding-action', ['report' => $rid, 'action' => 'close', 'notes' => 'Advice given to the family.', 'outcome' => 'advice_given']);
+    check('the case closes with its outcome and shows in incidents', str_contains(get('/safeguarding/incidents?status=closed')['body'], 'Advice given')
+        && str_contains(get('/safeguarding/reports?id=' . $rid)['body'], 'Contacted the guardian or school'));
+    $sus = sg_report_create(null, 'inappropriate', 'user', auth_find_user_by_email($parent)['id'], "Smoke $run: test of suspension");
+    submit('/safeguarding/reports?id=' . $sus['id'], '/handlers/safeguarding-action', ['report' => $sus['id'], 'action' => 'suspend', 'notes' => 'Test suspension']);
+    check('a reported adult account can be suspended', auth_find_user_by_email($parent)['status'] === 'locked');
+    db_exec("UPDATE acc_users SET status = 'active' WHERE email = ?", [$parent]);   // undo for later checks (local test data only)
+    $cons = get('/safeguarding/consents?q=' . rawurlencode($parent))['body'];
+    $consent = db_one('SELECT c.id FROM cns_consents c JOIN acc_users g ON g.id = c.guardian_user_id WHERE g.email = ? AND c.revoked_at IS NULL LIMIT 1', [$parent]);
+    check('consents can be looked up by the guardian’s email', $consent !== null && str_contains($cons, 'Withdraw consent'));
+    if ($consent !== null) {
+        submit('/safeguarding/consents?q=' . rawurlencode($parent), '/handlers/safeguarding-action', ['action' => 'revoke_consent', 'consent' => $consent['id'], 'q' => $parent, 'reason' => 'Smoke test: dispute']);
+        check('a consent can be withdrawn with a reason', db_one('SELECT revoked_at FROM cns_consents WHERE id = ?', [$consent['id']])['revoked_at'] !== null
+            && db_one("SELECT 1 AS x FROM cns_consent_events WHERE consent_id = ? AND event = 'revoked'", [$consent['id']]) !== null);
+    }
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

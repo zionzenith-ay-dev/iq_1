@@ -41,6 +41,10 @@ const groups = [
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
   { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds'] },
   { who: 'finance@demo.iqskool.test', staff: true, pages: ['/finance', '/finance/orders'] },
+  { who: 'safeguarding@demo.iqskool.test', staff: true, pages: ['/safeguarding', '/safeguarding/reports', '/safeguarding/incidents', '/safeguarding/consents?q=parent%40demo.iqskool.test',
+      { from: '/safeguarding', follow: 'a[href*="/safeguarding/reports?id="]', expect: '/safeguarding/reports' }] },
+  { who: 'support@demo.iqskool.test', staff: true, pages: ['/support', '/support/users?q=parent%40demo.iqskool.test', '/support/schools', '/support/help-articles',
+      { from: '/support?status=all', follow: 'a[href*="/support?id="]', expect: '/support' }] },
 ];
 
 /** Current TOTP code for a demo staff account (waits if the code is about to change). */
