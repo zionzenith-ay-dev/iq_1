@@ -46,6 +46,22 @@ dashboard_page('/account/security', function (array $user): void {
   <section class="panel">
     <h2 class="panel__title"><?= e(t('auth.security.twofa')) ?></h2>
     <p><?= icon($factor ? 'shield' : 'alert') ?> <?= e(t($factor ? 'auth.security.twofa_on' : 'auth.security.twofa_off')) ?></p>
+    <p class="muted"><?= e(t('account.twofa_lead')) ?></p>
+    <?php $pending = $_SESSION['acct_mfa_secret'] ?? null; ?>
+    <?php if ($user['is_staff']): ?><p class="muted"><?= e(t('account.twofa_staff')) ?></p>
+    <?php elseif (!$factor && is_string($pending)): ?>
+      <p><?= e(t('account.twofa_key')) ?></p><p><code class="secret-key"><?= e(trim(chunk_split($pending, 4, ' '))) ?></code></p>
+      <p class="muted"><small><?= e(t('account.twofa_uri')) ?> <code><?= e('otpauth://totp/IQSkool:' . rawurlencode($user['email']) . '?secret=' . $pending . '&issuer=IQSkool') ?></code></small></p>
+      <form class="form form--inline" method="post" action="/handlers/account-2fa-setup"><?= csrf_field() ?>
+        <div class="field"><label for="tfa-code"><?= e(t('account.twofa_code')) ?></label><input id="tfa-code" name="code" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" required></div>
+        <div class="form-actions"><button class="btn btn--primary" type="submit" name="action" value="confirm"><?= e(t('account.twofa_confirm')) ?></button></div></form>
+    <?php elseif (!$factor): ?>
+      <form method="post" action="/handlers/account-2fa-setup" class="form-actions"><?= csrf_field() ?><button class="btn btn--primary" type="submit" name="action" value="start"><?= e(t('account.twofa_start')) ?></button></form>
+    <?php else: ?>
+      <form class="form form--inline" method="post" action="/handlers/account-2fa-setup"><?= csrf_field() ?>
+        <div class="field"><label for="tfa-off"><?= e(t('account.twofa_code')) ?></label><input id="tfa-off" name="code" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" required></div>
+        <div class="form-actions"><button class="btn btn--ghost" type="submit" name="action" value="disable"><?= e(t('account.twofa_disable')) ?></button></div></form>
+    <?php endif; ?>
   </section>
   <?php $phone = auth_phone_of($user['id']); ?>
   <section class="panel">

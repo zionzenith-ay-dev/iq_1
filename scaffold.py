@@ -573,7 +573,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("184_create_en_royalty_lines", "Monthly tutor-subject royalties"),
                 ("185_create_sm_topic_progress", "StudyMate progress per topic (lesson read, best score, mastered)"),
                 ("186_create_en_tutor_sessions", "Scheduled live tutoring sessions"),
-                ("187_create_mg_game_states", "Live position of games against the computer")]:
+                ("187_create_mg_game_states", "Live position of games against the computer"),
+                ("188_alter_acc_users_sessions_deletion", "Sign out everywhere; account deletion requests")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -665,6 +666,9 @@ for path, kind, phase, step, desc in [
     ("tests/Unit/DocsBuildMapTest.php", "test", 0, "0.2", "Build maps in the spec docs match the code"),
     ("tests/Unit/DocsConsistencyTest.php", "test", 0, "0.2", "Docs match the price book, course counts and the header rule"),
     ("tests/Unit/TutoringFunctionsTest.php", "test", 4, "4.x", "Unit tests for tutoring sessions"),
+    ("includes/account_functions.php", "include", 0, "0.8", "Account pages: profile, password, 2FA, notifications, sign-ins, export, deletion"),
+    ("tests/Unit/AccountFunctionsTest.php", "test", 0, "0.8", "Unit tests for account functions"),
+    ("lang/en/account.php", "lang", 0, "0.8", "Translations (en) — account"),
 ]:
     add(path, kind, phase, step, desc)
 

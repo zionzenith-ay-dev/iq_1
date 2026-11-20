@@ -22,4 +22,10 @@ return [
     'res_assign' => 'Assign the topic to a class', 'res_assign_class' => 'Class', 'res_assign_submit' => 'Assign', 'res_assigned' => 'Assigned. Learners see it on their Assignments page.',
     'ws_name' => 'Name: ____________________   Class: ________   Date: __________', 'ws_key' => 'Key points', 'ws_questions' => 'Questions',
     'ws_answers' => 'Answers', 'ws_back' => 'Back to resources',
+    // Teacher home (step 0.8)
+    'home_title' => 'Your teaching', 'home_lead' => 'Your classes, the work you set, and your own growth.',
+    'home_classes' => 'My classes', 'home_no_classes' => 'No classes yet. Create one and share its join code with your learners.', 'home_new_class' => 'Create a class',
+    'home_learners' => '{n} learners', 'home_code' => 'Code {code}', 'home_assignments' => 'Open assignments', 'home_no_assignments' => 'No open assignments.',
+    'home_done' => '{done} of {n} done', 'home_plans' => 'Recent lesson plans', 'home_no_plans' => 'No lesson plans yet.', 'home_growth' => 'My growth',
+    'home_cpd' => '{h} CPD hours logged', 'home_appraisal' => 'Appraisal', 'home_set_work' => 'Set work', 'home_new_plan' => 'New lesson plan',
 ];

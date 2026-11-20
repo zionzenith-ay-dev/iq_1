@@ -1,8 +1,8 @@
 <?php
 /**
- * IQSkool — second step for staff sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time.
+ * IQSkool — second step at sign-in (/2fa): enter a TOTP code, or set up an authenticator app the first time.
  * Only reachable after a correct password (session has uid but not mfa_ok). Posts to /handlers/two-factor.
- * Roles: staff (signed in, 2FA pending) · Step 0.7 · docs/auth-guide.md §5 · docs/security.md
+ * Roles: staff, and adults who turned on two-step verification (signed in, 2FA pending) · Steps 0.7, 0.8 · docs/auth-guide.md §5
  */
 declare(strict_types=1);
 

@@ -406,7 +406,7 @@ function auth_attempt_login(string $email, string $password): array
     return ['ok' => true, 'user' => $user];
 }
 
-/** Start a fresh session for the user. Staff who must use 2FA get a "2FA pending" session until they pass it. */
+/** Start a fresh session for the user. Staff, and adults who turned on 2FA, get a "2FA pending" session until they pass it. */
 function auth_login_user(array $user, string $method = 'password'): string
 {
     session_boot();
@@ -422,9 +422,10 @@ function auth_login_user(array $user, string $method = 'password'): string
     $_SESSION['role'] = dashboard_session_role($_SESSION['active_role']);
     $_SESSION['org_ids'] = array_column(db_all("SELECT org_id FROM org_memberships WHERE user_id = ? AND status = 'active'", [$user['id']]), 'org_id');
     $_SESSION['is_staff'] = $isStaff;
-    $_SESSION['auth_at'] = time();
+    $_SESSION['auth_at'] = microtime(true);   // sub-second, so a sign-out-everywhere in the same second is still seen
     $_SESSION['last_seen'] = time();
-    $_SESSION['mfa_ok'] = !($isStaff && config('auth.staff_2fa_required'));
+    // Staff must use two-step verification; any adult who turned it on (/account/security) is asked for a code too.
+    $_SESSION['mfa_ok'] = !($isStaff && config('auth.staff_2fa_required')) && auth_mfa_factor($user['id']) === null;
     db_exec('UPDATE acc_users SET last_login_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$user['id']]);
     audit('auth.login', 'user', $user['id'], 'user', $user['id'], ['method' => $method]);
     return $_SESSION['mfa_ok'] ? auth_home_path() : (auth_mfa_factor($user['id']) ? '/2fa' : '/2fa?setup=1');
@@ -457,6 +458,10 @@ function current_user(): ?array
         return null;
     }
     $_SESSION['last_seen'] = time();
+    if (empty($_SESSION['is_child']) && function_exists('account_session_revoked') && account_session_revoked((string) $_SESSION['uid'])) {
+        auth_logout();   // signed out from another device, or the password changed
+        return null;
+    }
     if (empty($_SESSION['mfa_ok'])) {
         return null;
     }

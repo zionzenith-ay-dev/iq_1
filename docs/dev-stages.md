@@ -374,7 +374,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-139 files:
+140 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -393,6 +393,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/185_create_sm_topic_progress.sql` — StudyMate progress per topic (lesson read, best score, mastered)
 - `database/migrations/186_create_en_tutor_sessions.sql` — Scheduled live tutoring sessions
 - `database/migrations/187_create_mg_game_states.sql` — Live position of games against the computer
+- `database/migrations/188_alter_acc_users_sessions_deletion.sql` — Sign out everywhere; account deletion requests
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -520,11 +521,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Each role sees only its menu; wrong role gets 403
 
-27 files:
+30 files:
 
 - `config/dashboards.json` — Roles → sidebar groups → dashboard pages (single source of truth)
 - `docs/efficiency-and-qa.md` — Duplicates and overlaps to merge or rework; QA checks
+- `includes/account_functions.php` — Account pages: profile, password, 2FA, notifications, sign-ins, export, deletion
 - `includes/dashboard_functions.php` — Role dashboards from config/dashboards.json: sidebar, access, placeholder pages
+- `lang/en/account.php` — Translations (en) — account
 - `public/account/achievements.php` — Badges and certificates
 - `public/account/billing.php` — Plan, invoices, change or cancel
 - `public/account/devices.php` — Trusted devices
@@ -548,6 +551,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/teach/index.php` — Teacher / EdNet home: classes, tasks, growth
 - `templates/partials/dashboard-placeholder.php` — Partial: Placeholder body for dashboard pages not built yet
 - `tests/Feature/DashboardPagesTest.php` — Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)
+- `tests/Unit/AccountFunctionsTest.php` — Unit tests for account functions
 - `tests/Unit/DashboardFunctionsTest.php` — Unit tests for includes/dashboard_functions.php
 
 ## Step 0.9 — Billing and entitlements

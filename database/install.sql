@@ -948,6 +948,17 @@ CREATE TABLE IF NOT EXISTS gm_learner_badges (
   CONSTRAINT fk_lb_badge FOREIGN KEY (badge_code) REFERENCES gm_badges(code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 092_create_ntf_preferences
+CREATE TABLE IF NOT EXISTS ntf_preferences (
+  user_id UUID NOT NULL,
+  topic VARCHAR(30) NOT NULL,
+  channel VARCHAR(10) NOT NULL CHECK (channel IN ('email','sms','whatsapp','in_app')),
+  enabled BOOLEAN NOT NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id, topic, channel),
+  CONSTRAINT fk_np_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 094_create_an_learning_events
 CREATE TABLE IF NOT EXISTS an_learning_events (
   id UUID NOT NULL,
@@ -1878,4 +1889,10 @@ CREATE TABLE IF NOT EXISTS mg_game_states (
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   CONSTRAINT fk_gs_game FOREIGN KEY (game_id) REFERENCES mg_games(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 188_alter_acc_users_sessions_deletion
+ALTER TABLE acc_users
+  ADD COLUMN IF NOT EXISTS sessions_valid_after DATETIME(3) NULL,
+  ADD COLUMN IF NOT EXISTS deletion_requested_at DATETIME(3) NULL,
+  ADD COLUMN IF NOT EXISTS deletion_due_at DATETIME(3) NULL;
 

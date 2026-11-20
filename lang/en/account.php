@@ -1,0 +1,38 @@
+<?php
+/** IQSkool — account pages for every adult: profile, password, two-step verification, notifications, sign-ins, privacy (step 0.8). */
+declare(strict_types=1);
+
+return [
+    'profile_title' => 'Profile', 'profile_lead' => 'Your name and country as IQSkool shows them. Your email is your sign-in.',
+    'display_name' => 'Your name', 'country' => 'Country', 'email' => 'Email', 'email_note' => 'To change your email, contact support.',
+    'save' => 'Save', 'saved' => 'Saved.', 'err_name' => 'Use 2 to 80 characters, without < > " or \\.', 'err_country' => 'Choose a country.',
+    'password_title' => 'Password', 'password_lead' => 'Changing your password signs you out on every other device.', 'password_none' => 'You sign in with Google, Facebook, LinkedIn or a phone code. You can add a password too.',
+    'current_password' => 'Current password', 'new_password' => 'New password', 'confirm_password' => 'Type the new password again', 'password_hint' => 'At least 10 characters. Avoid common passwords.',
+    'change_password' => 'Change password', 'password_changed' => 'Password changed. Other devices have been signed out.',
+    'err_current' => 'That isn’t your current password.', 'err_confirm' => 'The two new passwords don’t match.',
+    'twofa_title' => 'Two-step verification', 'twofa_lead' => 'After your password, enter a 6-digit code from an authenticator app (Google Authenticator, Microsoft Authenticator, Authy).',
+    'twofa_on' => 'Two-step verification is on.', 'twofa_off' => 'Two-step verification is off.', 'twofa_start' => 'Turn it on',
+    'twofa_key' => 'Add this key to your authenticator app, then type the 6-digit code it shows.', 'twofa_uri' => 'Or open this link on the phone with the app:',
+    'twofa_code' => '6-digit code', 'twofa_confirm' => 'Confirm and turn on', 'twofa_enabled' => 'Two-step verification is on. You’ll be asked for a code when you sign in.',
+    'twofa_disable' => 'Turn it off', 'twofa_disabled' => 'Two-step verification is off.', 'twofa_staff' => 'Staff accounts always use two-step verification.',
+    'err_code' => 'That code didn’t work. Check the time on your phone and try the newest code.', 'err_staff_2fa' => 'Staff accounts can’t turn off two-step verification.',
+    'notify_title' => 'Notifications', 'notify_lead' => 'Choose what we tell you about and how. Security messages and receipts always come by email.',
+    'notify_topic' => 'Message', 'notify_save' => 'Save choices', 'notify_saved' => 'Your choices are saved.', 'notify_always' => 'Always sent',
+    'ch_email' => 'Email', 'ch_sms' => 'SMS', 'ch_whatsapp' => 'WhatsApp', 'ch_in_app' => 'In the app',
+    'topic_security' => 'Sign-in and security alerts', 'topic_receipts' => 'Receipts and invoices', 'topic_renewals' => 'Reminders before a plan or course ends',
+    'topic_weekly_report' => 'Weekly learning report', 'topic_tutoring' => 'Tutoring bookings and sessions', 'topic_assignments' => 'Class assignments (teachers)',
+    'topic_product_news' => 'News about new IQSkool features',
+    'devices_title' => 'Sign-ins and devices', 'devices_lead' => 'Recent sign-ins to your account. If you don’t recognise one, sign out everywhere else and change your password.',
+    'devices_none' => 'No sign-ins recorded yet.', 'col_when' => 'When', 'col_what' => 'What', 'col_where' => 'Network (shortened)',
+    'act_login' => 'Signed in', 'act_login_phone_code' => 'Signed in with a phone code', 'act_sessions_revoked' => 'Signed out other devices', 'act_logout' => 'Signed out',
+    'sign_out_others' => 'Sign out of all other devices', 'signed_out_others' => 'All other devices have been signed out.',
+    'child_devices' => 'Devices your children sign in on are on the Devices page of your parent dashboard.', 'child_devices_link' => 'Children’s devices',
+    'privacy_title' => 'Your data', 'privacy_lead' => 'Download a copy of what IQSkool holds about you and the children you look after, or delete your account.',
+    'export_title' => 'Download your data', 'export_lead' => 'A JSON file with your account, your children’s profiles, progress and consents, invoices, notification choices and recent sign-ins. Passwords and secret keys are never included.',
+    'export' => 'Download my data',
+    'delete_title' => 'Delete your account', 'delete_lead' => 'Your account and the profiles of children only you look after are deleted after 14 days. You can cancel until then. Invoices are kept for 7 years because tax law requires it.',
+    'delete_password' => 'Your password, to confirm', 'delete_email' => 'Type your email, to confirm', 'delete' => 'Delete my account',
+    'delete_requested' => 'Your account will be deleted on {date}. Changed your mind? Cancel below.', 'delete_cancel' => 'Cancel deletion', 'delete_cancelled' => 'Deletion cancelled.',
+    'err_confirm_delete' => 'That doesn’t match, so nothing was deleted.', 'err_staff_delete' => 'Staff accounts are closed by an administrator.',
+    'child_note' => 'Your parent, guardian or school looks after your account.', 'too_many' => 'Too many tries. Wait a while and try again.',
+];

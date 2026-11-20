@@ -431,6 +431,7 @@ database/migrations/184_create_en_royalty_lines.sql	migration	0	0.7	Monthly tuto
 database/migrations/185_create_sm_topic_progress.sql	migration	0	0.7	StudyMate progress per topic (lesson read, best score, mastered)
 database/migrations/186_create_en_tutor_sessions.sql	migration	0	0.7	Scheduled live tutoring sessions
 database/migrations/187_create_mg_game_states.sql	migration	0	0.7	Live position of games against the computer
+database/migrations/188_alter_acc_users_sessions_deletion.sql	migration	0	0.7	Sign out everywhere; account deletion requests
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -536,6 +537,7 @@ docs/tracking-plan.md	doc	1	1.4	Tracking plan (P19)
 docs/user-guide.md	doc	1	1.4	User guide per role (D24)
 docs/value-pathways.md	doc	0	0.1	Value pathways (D07)
 docs/workflows.md	doc	0	0.6	Workflows and sitemap (D14)
+includes/account_functions.php	include	0	0.8	Account pages: profile, password, 2FA, notifications, sign-ins, export, deletion
 includes/affiliate_functions.php	include	2	2.7	Affiliate partners, adult-only click tracking, conversions, commissions
 includes/ai_functions.php	include	2	2.3	Calls to the internal self-hosted AI gateway only
 includes/api_functions.php	include	0	0.3	api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json
@@ -607,6 +609,7 @@ infra/load-tests/README.md	doc	1	L.1	Load-test plans (exam season, contests)
 infra/monitoring/README.md	doc	3	3.6	Dashboards and alerts
 infra/terraform/README.md	doc	0	0.2	Terraform layout
 infra/terraform/main.tf	text	0	0.2	Cloud resources (Terraform)
+lang/en/account.php	lang	0	0.8	Translations (en) — account
 lang/en/admin.php	lang	0	0.3	Translations (en) — admin
 lang/en/appraisal.php	lang	0	0.3	Translations (en) — appraisal
 lang/en/auth.php	lang	0	0.3	Translations (en) — auth
@@ -1490,6 +1493,7 @@ tests/Feature/Pages/Techkids_IndexPageTest.php	test	0	0.6	Feature test for /tech
 tests/Feature/Pages/VerifyCertificatePageTest.php	test	2	2.4	Feature test for /verify-certificate
 tests/Feature/Pages/VerifyEmailPageTest.php	test	0	0.7	Feature test for /verify-email
 tests/Feature/Pages/VerifyPhonePageTest.php	test	0	0.7	Feature test for /verify-phone
+tests/Unit/AccountFunctionsTest.php	test	0	0.8	Unit tests for account functions
 tests/Unit/AffiliateFunctionsTest.php	test	2	2.7	Unit tests for includes/affiliate_functions.php
 tests/Unit/AiFunctionsTest.php	test	2	2.3	Unit tests for includes/ai_functions.php
 tests/Unit/ApiFunctionsTest.php	test	0	0.3	Unit tests for includes/api_functions.php

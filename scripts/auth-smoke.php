@@ -877,6 +877,68 @@ if (db_available()) {
     db_exec("UPDATE cls_classes SET status = 'archived' WHERE id = ?", [$classId]);   // local test data only
 }
 
+// 17. Account pages and role homes (step 0.8) — on this run's own parent account
+if (db_available()) {
+    echo "Account pages and role homes\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $parent, 'password' => $new]);
+    check('the parent home shows the family overview', str_contains($h = get('/parent')['body'], 'Your family') && (str_contains($h, 'Needs you') || str_contains($h, 'Add your first child')));
+    submit('/account/profile', '/handlers/account-profile-save', ['display_name' => "Ngozi $run", 'country' => 'GH']);
+    check('profile name and country are saved', str_contains(get('/account/profile')['body'], "Ngozi $run") && db_one('SELECT country FROM acc_users WHERE email = ?', [$parent])['country'] === 'GH');
+    submit('/account/profile', '/handlers/account-profile-save', ['display_name' => 'x', 'country' => 'XX']);
+    check('a bad profile is refused', str_contains(get('/account/profile')['body'], 'Choose a country'));
+    submit('/account/profile', '/handlers/account-password-change', ['current_password' => 'not it', 'new_password' => 'Jollof rice on Sundays', 'confirm_password' => 'Jollof rice on Sundays']);
+    check('a wrong current password is refused', str_contains(get('/account/profile')['body'], 'current password'));
+    // A second device signed in to the same account, to prove "sign out everywhere".
+    $mainJar = $jar;
+    $jar = tempnam(sys_get_temp_dir(), 'iqs2');
+    submit('/login', '/handlers/login', ['email' => $parent, 'password' => $new]);
+    check('a second device is signed in', get('/parent')['status'] === 200);
+    $otherJar = $jar;
+    $jar = $mainJar;
+    $pw3 = 'Jollof rice on Sundays';
+    submit('/account/profile', '/handlers/account-password-change', ['current_password' => $new, 'new_password' => $pw3, 'confirm_password' => $pw3]);
+    check('the password is changed and this device stays signed in', str_contains(get('/account/profile')['body'], 'Other devices have been signed out') && get('/parent')['status'] === 200);
+    $jar = $otherJar;
+    check('the other device is signed out', get('/parent')['location'] === '/login');
+    @unlink($otherJar);
+    $jar = $mainJar;
+    check('sign-ins are listed', str_contains(get('/account/devices')['body'], 'Signed in'));
+    submit('/account/security', '/handlers/account-2fa-setup', ['action' => 'start']);
+    preg_match('/<code class="secret-key">([A-Z2-7 ]+)<\/code>/', get('/account/security')['body'], $km);
+    $secret = str_replace(' ', '', $km[1] ?? '');
+    submit('/account/security', '/handlers/account-2fa-setup', ['action' => 'confirm', 'code' => $secret !== '' ? totp_code($secret) : '000000']);
+    check('an adult turns on two-step verification', $secret !== '' && str_contains(get('/account/security')['body'], 'Two-step verification is on.'));
+    fresh_session();
+    $r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
+    check('signing in now asks for a code', str_ends_with((string) $r['location'], '/2fa'));
+    $r = submit('/2fa', '/handlers/two-factor', ['code' => totp_code($secret, time() + 30)]);
+    check('the code completes sign-in', get('/parent')['status'] === 200);
+    db_exec("UPDATE acc_mfa_factors SET last_used_at = NULL WHERE user_id = ?", [auth_find_user_by_email($parent)['id']]);   // test only: a person would wait for the next code
+    submit('/account/security', '/handlers/account-2fa-setup', ['action' => 'disable', 'code' => totp_code($secret)]);
+    check('two-step verification can be turned off with a code', auth_mfa_factor(auth_find_user_by_email($parent)['id']) === null);
+    submit('/account/notifications', '/handlers/account-notifications-save', ['n' => ['renewals' => ['email' => '1', 'sms' => '1'], 'product_news' => ['email' => '1']]]);
+    $uid = auth_find_user_by_email($parent)['id'];
+    check('notification choices are saved', account_wants($uid, 'renewals', 'sms') && account_wants($uid, 'product_news') && !account_wants($uid, 'weekly_report') && account_wants($uid, 'security'));
+    $page = get('/account/privacy')['body'];
+    preg_match('/name="_csrf" value="([^"]+)"/', $page, $cm);
+    $ex = http('POST', "$base/handlers/account-export-request", ['_csrf' => $cm[1] ?? '']);
+    $data = json_decode($ex['body'], true);
+    check('the data export downloads as JSON without secrets', is_array($data) && ($data['account']['email'] ?? '') === $parent && !str_contains($ex['body'], 'password_hash') && !str_contains($ex['body'], 'secret'));
+    submit('/account/privacy', '/handlers/account-delete-request', ['action' => 'request', 'password' => 'wrong']);
+    check('deletion needs the password', db_one('SELECT deletion_due_at FROM acc_users WHERE id = ?', [$uid])['deletion_due_at'] === null);
+    submit('/account/privacy', '/handlers/account-delete-request', ['action' => 'request', 'password' => $pw3]);
+    check('deletion is scheduled after 14 days', str_contains(get('/account/privacy')['body'], 'will be deleted on') && db_one('SELECT deletion_due_at FROM acc_users WHERE id = ?', [$uid])['deletion_due_at'] !== null);
+    submit('/account/privacy', '/handlers/account-delete-request', ['action' => 'cancel']);
+    check('deletion can be cancelled', db_one('SELECT deletion_due_at FROM acc_users WHERE id = ?', [$uid])['deletion_due_at'] === null);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('the teacher home shows classes, assignments and growth', str_contains($t = get('/teach')['body'], 'Your teaching') && str_contains($t, 'My classes') && str_contains($t, 'CPD hours'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('the school home shows counts and staff', str_contains($sch = get('/school')['body'], 'Your school') && (str_contains($sch, 'Learners in classes') || str_contains($sch, 'administrator of a school')));
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);
