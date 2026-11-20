@@ -670,6 +670,8 @@ for path, kind, phase, step, desc in [
     ("includes/account_functions.php", "include", 0, "0.8", "Account pages: profile, password, 2FA, notifications, sign-ins, export, deletion"),
     ("tests/Unit/AccountFunctionsTest.php", "test", 0, "0.8", "Unit tests for account functions"),
     ("lang/en/account.php", "lang", 0, "0.8", "Translations (en) — account"),
+    ("includes/admin_functions.php", "include", 0, "0.10", "Admin and finance consoles: overview, users and staff roles, price book, feature switches, audit"),
+    ("tests/Unit/AdminFunctionsTest.php", "test", 0, "0.10", "Unit tests for admin functions"),
 ]:
     add(path, kind, phase, step, desc)
 

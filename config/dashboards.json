@@ -2228,6 +2228,17 @@
         "Courses",
         "Credentials"
        ]
+      },
+      {
+       "path": "/finance/refunds",
+       "label": "Refunds to approve",
+       "icon": "repeat",
+       "step": "0.10",
+       "summary": "Approve refunds that finance requested (two-person rule)",
+       "features": [
+        "Approve",
+        "History"
+       ]
       }
      ]
     },

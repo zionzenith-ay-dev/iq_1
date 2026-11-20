@@ -539,6 +539,7 @@ docs/user-guide.md	doc	1	1.4	User guide per role (D24)
 docs/value-pathways.md	doc	0	0.1	Value pathways (D07)
 docs/workflows.md	doc	0	0.6	Workflows and sitemap (D14)
 includes/account_functions.php	include	0	0.8	Account pages: profile, password, 2FA, notifications, sign-ins, export, deletion
+includes/admin_functions.php	include	0	0.10	Admin and finance consoles: overview, users and staff roles, price book, feature switches, audit
 includes/affiliate_functions.php	include	2	2.7	Affiliate partners, adult-only click tracking, conversions, commissions
 includes/ai_functions.php	include	2	2.3	Calls to the internal self-hosted AI gateway only
 includes/api_functions.php	include	0	0.3	api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json
@@ -1495,6 +1496,7 @@ tests/Feature/Pages/VerifyCertificatePageTest.php	test	2	2.4	Feature test for /v
 tests/Feature/Pages/VerifyEmailPageTest.php	test	0	0.7	Feature test for /verify-email
 tests/Feature/Pages/VerifyPhonePageTest.php	test	0	0.7	Feature test for /verify-phone
 tests/Unit/AccountFunctionsTest.php	test	0	0.8	Unit tests for account functions
+tests/Unit/AdminFunctionsTest.php	test	0	0.10	Unit tests for admin functions
 tests/Unit/AffiliateFunctionsTest.php	test	2	2.7	Unit tests for includes/affiliate_functions.php
 tests/Unit/AiFunctionsTest.php	test	2	2.3	Unit tests for includes/ai_functions.php
 tests/Unit/ApiFunctionsTest.php	test	0	0.3	Unit tests for includes/api_functions.php

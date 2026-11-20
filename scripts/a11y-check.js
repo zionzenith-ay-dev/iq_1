@@ -39,7 +39,8 @@ const groups = [
   { who: 'teacher@demo.iqskool.test', pages: ['/teach', '/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
-  { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui'] },
+  { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds'] },
+  { who: 'finance@demo.iqskool.test', staff: true, pages: ['/finance', '/finance/orders'] },
 ];
 
 /** Current TOTP code for a demo staff account (waits if the code is about to change). */

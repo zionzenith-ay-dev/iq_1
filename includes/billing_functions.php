@@ -624,8 +624,10 @@ function billing_reconcile(int $maxAgeDays = 7): array
                      WHERE i.status = 'paid' AND l.fulfilled_at IS NULL GROUP BY i.number") as $r) {
         $out['problems'][] = "invoice {$r['number']} is paid but {$r['n']} line(s) were not fulfilled";
     }
-    foreach (db_all("SELECT i.number, -SUM(le.amount_minor) AS owed FROM bil_ledger_entries le JOIN bil_invoices i ON i.id = le.source_id
-                     WHERE le.account = 'payable:refunds' AND le.source_type = 'invoice' GROUP BY i.number HAVING SUM(le.amount_minor) < 0") as $r) {
+    foreach (db_all("SELECT i.number, -SUM(le.amount_minor) AS owed FROM bil_ledger_entries le
+                     JOIN bil_invoices i ON (le.source_type = 'invoice' AND i.id = le.source_id)
+                       OR (le.source_type = 'refund' AND le.source_id IN (SELECT r.id FROM bil_refunds r JOIN bil_payments p ON p.id = r.payment_id WHERE p.invoice_id = i.id))
+                     WHERE le.account = 'payable:refunds' GROUP BY i.number HAVING SUM(le.amount_minor) < 0") as $r) {
         $out['problems'][] = "invoice {$r['number']}: " . format_money((int) $r['owed']) . ' was paid for something that could not be granted — refund due';
     }
     foreach (db_all("SELECT provider, provider_event_id, error FROM bil_provider_events WHERE error IS NOT NULL AND processed_at IS NULL
@@ -649,4 +651,124 @@ function billing_receipt_document(array $invoice, string $buyerName): string
         . '<table><thead><tr><th>' . e(t('billing.item')) . '</th><th>' . e(t('billing.amount')) . "</th></tr></thead><tbody>\n" . $rows
         . '<tr><th>' . e(t('billing.total')) . '</th><th>' . e(format_money((int) $invoice['total_minor'])) . "</th></tr></tbody></table>\n"
         . '<p>' . e(t('billing.no_renew')) . "</p>\n<p>IQSkool · iqboom@bipnov.com</p>\n</body></html>\n";
+}
+
+// --- refunds (step 0.10): requested by finance or support, approved by a second person, then sent to Paystack ------
+
+/**
+ * Refunds, newest first. Filters: invoice (id), status.
+ * @return list<array>
+ */
+function billing_refunds(array $filters = [], int $limit = 100): array
+{
+    $where = ['1 = 1'];
+    $params = [];
+    if (($filters['invoice'] ?? '') !== '') {
+        $where[] = 'p.invoice_id = ?';
+        $params[] = $filters['invoice'];
+    }
+    if (in_array($filters['status'] ?? '', ['requested', 'approved', 'rejected', 'processed'], true)) {
+        $where[] = 'r.status = ?';
+        $params[] = $filters['status'];
+    }
+    $sql = 'SELECT r.*, i.id AS invoice_id, i.number, i.total_minor, rq.display_name AS requested_name, ap.display_name AS approved_name
+            FROM bil_refunds r JOIN bil_payments p ON p.id = r.payment_id JOIN bil_invoices i ON i.id = p.invoice_id
+            LEFT JOIN acc_users rq ON rq.id = r.requested_by LEFT JOIN acc_users ap ON ap.id = r.approved_by
+            WHERE ' . implode(' AND ', $where) . ' ORDER BY r.created_at DESC LIMIT ' . max(1, min(500, $limit));   // sql: fixed fragment
+    return db_all($sql, $params);
+}
+
+/** How much of an invoice's payment can still be refunded (paid minus refunds requested, approved or processed). */
+function billing_refundable(string $invoiceId): int
+{
+    $p = db_one("SELECT id, amount_minor FROM bil_payments WHERE invoice_id = ? AND status = 'succeeded' ORDER BY created_at DESC LIMIT 1", [$invoiceId]);
+    if ($p === null) {
+        return 0;
+    }
+    $taken = (int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS n FROM bil_refunds WHERE payment_id = ? AND status <> 'rejected'", [$p['id']])['n'] ?? 0);
+    return max(0, (int) $p['amount_minor'] - $taken);
+}
+
+/**
+ * Ask for a refund on a paid invoice (finance, support or admin). It waits for a second person to approve it.
+ * @return array{ok:bool, error?:string, id?:string}
+ */
+function billing_refund_request(array $staff, string $invoiceId, int $amountMinor, string $reason): array
+{
+    $reason = trim($reason);
+    $max = billing_refundable($invoiceId);
+    if ($max <= 0) {
+        return ['ok' => false, 'error' => t('admin.refund_nothing')];
+    }
+    if ($amountMinor <= 0 || $amountMinor > $max) {
+        return ['ok' => false, 'error' => t('admin.refund_amount', ['max' => format_money($max)])];
+    }
+    if (mb_strlen($reason) < 5) {
+        return ['ok' => false, 'error' => t('admin.refund_reason')];
+    }
+    $payment = db_one("SELECT id FROM bil_payments WHERE invoice_id = ? AND status = 'succeeded' ORDER BY created_at DESC LIMIT 1", [$invoiceId]);
+    $id = uuid7();
+    db_exec("INSERT INTO bil_refunds (id, payment_id, amount_minor, reason, requested_by, status) VALUES (?, ?, ?, ?, ?, 'requested')",
+        [$id, $payment['id'], $amountMinor, mb_substr($reason, 0, 255), $staff['id']]);
+    audit('billing.refund_requested', 'staff', $staff['id'], 'refund', $id, ['invoice' => $invoiceId, 'amount' => $amountMinor]);
+    return ['ok' => true, 'id' => $id];
+}
+
+/**
+ * Approve or reject a requested refund. The approver must not be the person who asked (two-person rule). Approval
+ * sends it to Paystack, books it in the ledger and, for a full refund, ends the access the invoice granted.
+ * An approved refund whose provider call failed can be approved again to retry.
+ * @return array{ok:bool, error?:string, status?:string}
+ */
+function billing_refund_decide(array $staff, string $refundId, bool $approve): array
+{
+    $r = db_one('SELECT r.*, p.invoice_id, p.provider_ref AS payment_ref, p.amount_minor AS paid FROM bil_refunds r JOIN bil_payments p ON p.id = r.payment_id WHERE r.id = ?', [$refundId]);
+    if ($r === null || !in_array($r['status'], ['requested', 'approved'], true)) {
+        return ['ok' => false, 'error' => t('admin.refund_missing')];
+    }
+    if ($r['requested_by'] === $staff['id']) {
+        return ['ok' => false, 'error' => t('admin.refund_two_people')];
+    }
+    if (!$approve) {
+        db_exec("UPDATE bil_refunds SET status = 'rejected', approved_by = ? WHERE id = ? AND status = 'requested'", [$staff['id'], $refundId]);
+        audit('billing.refund_rejected', 'staff', $staff['id'], 'refund', $refundId);
+        return ['ok' => true, 'status' => 'rejected'];
+    }
+    db_exec("UPDATE bil_refunds SET status = 'approved', approved_by = ? WHERE id = ?", [$staff['id'], $refundId]);
+    try {
+        $providerRef = paystack_refund((string) $r['payment_ref'], (int) $r['amount_minor']);
+    } catch (Throwable $e) {
+        audit('billing.refund_provider_failed', 'staff', $staff['id'], 'refund', $refundId);
+        return ['ok' => false, 'error' => t('admin.refund_provider')];
+    }
+    $invoice = billing_invoice_by_id((string) $r['invoice_id']);
+    db_tx(function () use ($r, $refundId, $providerRef, $invoice): void {
+        $locked = db_one('SELECT status FROM bil_refunds WHERE id = ? FOR UPDATE', [$refundId]);
+        if ($locked['status'] === 'processed') {
+            return;
+        }
+        db_exec("UPDATE bil_refunds SET status = 'processed', provider_ref = ? WHERE id = ?", [$providerRef, $refundId]);
+        $amount = (int) $r['amount_minor'];
+        // Pay back what was already owed to the buyer first, then the rest comes out of revenue.
+        $owed = max(0, -(int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS n FROM bil_ledger_entries WHERE account = 'payable:refunds' AND source_type = 'invoice' AND source_id = ?",
+            [$invoice['id']])['n'] ?? 0) - (int) (db_one("SELECT COALESCE(SUM(amount_minor), 0) AS n FROM bil_ledger_entries WHERE account = 'payable:refunds' AND source_type = 'refund'
+            AND source_id IN (SELECT r2.id FROM bil_refunds r2 JOIN bil_payments p2 ON p2.id = r2.payment_id WHERE p2.invoice_id = ?)", [$invoice['id']])['n'] ?? 0));
+        $fromOwed = min($owed, $amount);
+        $txn = uuid7();
+        foreach ([['cash:paystack', -$amount], ['payable:refunds', $fromOwed], ['revenue:sales', $amount - $fromOwed]] as [$account, $amt]) {
+            if ($amt !== 0) {
+                db_exec("INSERT INTO bil_ledger_entries (id, txn_id, account, org_id, amount_minor, currency, source_type, source_id) VALUES (?, ?, ?, ?, ?, 'NGN', 'refund', ?)",
+                    [uuid7(), $txn, $account, $invoice['org_id'], $amt, $refundId]);
+            }
+        }
+        if (billing_refundable($invoice['id']) === 0 && $fromOwed < $amount) {
+            // Full refund of something that was granted: the access it bought ends now.
+            db_exec('UPDATE bil_entitlements SET expires_at = UTC_TIMESTAMP(3) WHERE invoice_id = ? AND expires_at > UTC_TIMESTAMP(3)', [$invoice['id']]);
+            db_exec("UPDATE bil_subscriptions SET status = 'canceled' WHERE provider_ref = ? AND status = 'active'", [$invoice['checkout_ref']]);
+            db_exec("UPDATE bil_invoices SET status = 'void' WHERE id = ?", [$invoice['id']]);
+        }
+        emit_event('payment.refunded', 'invoice', $invoice['id'], ['amount' => $amount], $invoice['org_id']);
+    });
+    audit('billing.refund_processed', 'staff', $staff['id'], 'refund', $refundId, ['amount' => (int) $r['amount_minor'], 'invoice' => $r['invoice_id']]);
+    return ['ok' => true, 'status' => 'processed'];
 }

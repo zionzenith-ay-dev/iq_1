@@ -8,7 +8,7 @@ B006,/admin/preview,public/admin/preview.php,"admin",0,0.10,placeholder,"Preview
 B007,/admin/users,public/admin/users.php,"admin",0,0.10,placeholder,"Users, staff roles and invitations"
 B008,/finance,public/finance/index.php,"finance",0,0.10,placeholder,"Revenue, MRR, failed payments"
 B009,/finance/orders,public/finance/orders.php,"finance",0,0.10,placeholder,"Orders"
-B010,/finance/refunds,public/finance/refunds.php,"finance",0,0.10,placeholder,"Refunds"
+B010,/finance/refunds,public/finance/refunds.php,"admin, finance",0,0.10,placeholder,"Refunds"
 B011,/safeguarding/consents,public/safeguarding/consents.php,"safeguarding",0,0.10,placeholder,"Consent records and disputes"
 B012,/safeguarding/incidents,public/safeguarding/incidents.php,"safeguarding",0,0.10,placeholder,"Incident log and referrals"
 B013,/safeguarding,public/safeguarding/index.php,"safeguarding",0,0.10,placeholder,"Safeguarding queue (SLA timers)"

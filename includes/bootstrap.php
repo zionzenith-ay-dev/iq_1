@@ -85,7 +85,7 @@ ini_set('display_errors', config('app.debug') ? '1' : '0');
 error_reporting(E_ALL);
 
 foreach (['db', 'security', 'i18n', 'view', 'features', 'validate', 'audit', 'events', 'catalog', 'site',
-          'curriculum', 'studymate', 'techkids', 'examprep', 'resourcehub', 'mail', 'auth', 'oauth', 'dashboard', 'profile', 'mindgames', 'olympiad', 'progress', 'ednet_appraisal', 'ednet_cpd', 'ednet_credentials', 'billing', 'payments/paystack', 'marketplace', 'tutoring', 'authz', 'notify', 'classroom', 'org', 'gamification', 'games/chess', 'games/qmaths', 'ednet_resources', 'account'] as $lib) {
+          'curriculum', 'studymate', 'techkids', 'examprep', 'resourcehub', 'mail', 'auth', 'oauth', 'dashboard', 'profile', 'mindgames', 'olympiad', 'progress', 'ednet_appraisal', 'ednet_cpd', 'ednet_credentials', 'billing', 'payments/paystack', 'marketplace', 'tutoring', 'authz', 'notify', 'classroom', 'org', 'gamification', 'games/chess', 'games/qmaths', 'ednet_resources', 'account', 'admin'] as $lib) {
     require_once IQS_ROOT . "/includes/{$lib}_functions.php";
 }
 

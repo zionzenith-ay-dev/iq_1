@@ -90,3 +90,16 @@ function paystack_mock_record(string $reference, bool $success): void
              ON DUPLICATE KEY UPDATE payload = VALUES(payload)",
         [uuid7(), $reference, json_encode(['status' => $success ? 'success' : 'failed', 'amount' => (int) $inv['total_minor'], 'currency' => $inv['currency'], 'channel' => 'card'])]);
 }
+
+/**
+ * Refund all or part of a payment. Returns the provider's refund reference. In mock mode (local) nothing is sent.
+ * Paystack: POST /refund {transaction, amount} — amount in kobo.
+ */
+function paystack_refund(string $reference, int $amountMinor): string
+{
+    if (paystack_mode() !== 'live') {
+        return 'mock-refund-' . substr(bin2hex(random_bytes(6)), 0, 12);
+    }
+    $data = paystack_request('POST', '/refund', ['transaction' => $reference, 'amount' => $amountMinor]);
+    return (string) ($data['id'] ?? $data['transaction']['reference'] ?? $reference);
+}

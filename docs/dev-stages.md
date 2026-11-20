@@ -618,7 +618,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Every admin action audited; safeguarding SLA timers
 
-45 files:
+47 files:
 
 - `database/migrations/043_create_sg_reports.sql` — Create table sg_reports
 - `database/migrations/044_create_sg_cases.sql` — Create table sg_cases
@@ -628,6 +628,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/048_create_sup_tickets.sql` — Create table sup_tickets
 - `database/migrations/049_create_sup_ticket_messages.sql` — Create table sup_ticket_messages
 - `docs/security.md` — Security (D21)
+- `includes/admin_functions.php` — Admin and finance consoles: overview, users and staff roles, price book, feature switches, audit
 - `includes/safeguarding_functions.php` — Reports, moderation queue, cases
 - `includes/support_functions.php` — Tickets
 - `public/admin/api/v1/catalog.php` — JSON endpoint: v1/catalog
@@ -663,6 +664,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/support/users.php` — Find an account (read-only, audited)
 - `tests/Feature/Api/Admin_Api_V1ApiTest.php` — Feature tests for public/admin/api/v1/*
 - `tests/Feature/Api/Api_V1_SafetyApiTest.php` — Feature tests for public/api/v1/safety/*
+- `tests/Unit/AdminFunctionsTest.php` — Unit tests for admin functions
 - `tests/Unit/SafeguardingFunctionsTest.php` — Unit tests for includes/safeguarding_functions.php
 - `tests/Unit/SupportFunctionsTest.php` — Unit tests for includes/support_functions.php
 

@@ -20,18 +20,18 @@
 | **Learner pages** | 38 | 28 | 10 | 0 | 0 | 74% |
 | **Tutor pages** | 8 | 8 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 7 | 2 | 0 | 0 | 78% |
-| Admin pages | 14 | 1 | 13 | 0 | 0 | 7% |
+| Admin pages | 14 | 8 | 6 | 0 | 0 | 57% |
 | App and partner API | 153 | 0 | 0 | 153 | 0 | 0% |
 | Author pages | 11 | 1 | 10 | 0 | 0 | 9% |
-| Back-end functions (includes) | 59 | 41 | 0 | 18 | 0 | 69% |
+| Back-end functions (includes) | 60 | 42 | 0 | 18 | 0 | 70% |
 | Configuration | 14 | 11 | 0 | 3 | 0 | 79% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
 | Database migrations | 189 | 127 | 0 | 62 | 0 | 67% |
 | Documentation | 71 | 71 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
-| Finance pages | 6 | 1 | 5 | 0 | 0 | 17% |
-| Form handlers | 111 | 75 | 0 | 36 | 0 | 68% |
+| Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
+| Form handlers | 111 | 80 | 0 | 31 | 0 | 72% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -52,10 +52,10 @@
 | Support pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
 | Templates and emails | 71 | 51 | 0 | 20 | 0 | 72% |
-| Tests | 164 | 39 | 0 | 125 | 0 | 24% |
-| Translations | 95 | 21 | 0 | 74 | 0 | 22% |
+| Tests | 165 | 40 | 0 | 125 | 0 | 24% |
+| Translations | 95 | 22 | 0 | 73 | 0 | 23% |
 | Webhooks | 6 | 1 | 0 | 5 | 0 | 17% |
-| **All files** | **1558** | **883** | **100** | **575** | **0** | **57%** |
+| **All files** | **1560** | **901** | **90** | **569** | **0** | **58%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -82,7 +82,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 | Stage | Goal | Depends on | Files | Of which shells to finish |
 |---|---|---|---|---|
-| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 39 | 18 |
+| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 23 | 8 |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 81 | 17 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 15 | 3 |
@@ -93,13 +93,12 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 56 | 20 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **675** |  |
+| **All stages** |  |  | **659** |  |
 
-<details><summary><b>Stage 1 — Foundation complete</b> · 39 files</summary>
+<details><summary><b>Stage 1 — Foundation complete</b> · 23 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `lang/en/admin.php` | ⬜ Placeholder | 0.3 | Translations (en) — admin |
 | `lang/en/bands.php` | ⬜ Placeholder | 0.3 | Translations (en) — bands |
 | `database/seeds/demo/household_two_children.sql` | ⬜ Placeholder | 0.4 | Demo data: household two children (never in production) |
 | `database/seeds/reference/bands.sql` | ⬜ Placeholder | 0.4 | Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18 |
@@ -110,21 +109,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `tests/Unit/OrgFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/org_functions.php |
 | `includes/safeguarding_functions.php` | ⬜ Placeholder | 0.10 | Reports, moderation queue, cases |
 | `includes/support_functions.php` | ⬜ Placeholder | 0.10 | Tickets |
-| `public/admin/audit.php` | 🟦 Shell | 0.10 | Audit log |
-| `public/admin/catalog.php` | 🟦 Shell | 0.10 | Products and price book |
-| `public/admin/features.php` | 🟦 Shell | 0.10 | Feature switches and early access |
-| `public/admin/index.php` | 🟦 Shell | 0.10 | Platform overview: health, sign-ups, queues |
-| `public/admin/orgs.php` | 🟦 Shell | 0.10 | Organisations and school verification |
-| `public/admin/preview.php` | 🟦 Shell | 0.10 | Preview any role's dashboard with demo data |
-| `public/admin/users.php` | 🟦 Shell | 0.10 | Users, staff roles and invitations |
-| `public/finance/index.php` | 🟦 Shell | 0.10 | Revenue, MRR, failed payments |
-| `public/finance/orders.php` | 🟦 Shell | 0.10 | Orders |
-| `public/finance/refunds.php` | 🟦 Shell | 0.10 | Refunds |
-| `public/handlers/admin-feature-toggle.php` | ⬜ Placeholder | 0.10 | POST handler: admin feature toggle |
-| `public/handlers/admin-org-verify.php` | ⬜ Placeholder | 0.10 | POST handler: admin org verify |
-| `public/handlers/admin-price-save.php` | ⬜ Placeholder | 0.10 | POST handler: admin price save |
-| `public/handlers/admin-refund.php` | ⬜ Placeholder | 0.10 | POST handler: admin refund |
-| `public/handlers/admin-user-update.php` | ⬜ Placeholder | 0.10 | POST handler: admin user update |
 | `public/handlers/safeguarding-action.php` | ⬜ Placeholder | 0.10 | POST handler: safeguarding action |
 | `public/handlers/safety-report.php` | ⬜ Placeholder | 0.10 | POST handler: safety report |
 | `public/handlers/support-reply.php` | ⬜ Placeholder | 0.10 | POST handler: support reply |
@@ -860,17 +844,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Admin pages</b> — 13 still needed of 14</summary>
+<details><summary><b>Admin pages</b> — 6 still needed of 14</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/admin/audit.php` | 🟦 Shell | 0.10 | Audit log |
-| `public/admin/catalog.php` | 🟦 Shell | 0.10 | Products and price book |
-| `public/admin/features.php` | 🟦 Shell | 0.10 | Feature switches and early access |
-| `public/admin/index.php` | 🟦 Shell | 0.10 | Platform overview: health, sign-ups, queues |
-| `public/admin/orgs.php` | 🟦 Shell | 0.10 | Organisations and school verification |
-| `public/admin/preview.php` | 🟦 Shell | 0.10 | Preview any role's dashboard with demo data |
-| `public/admin/users.php` | 🟦 Shell | 0.10 | Users, staff roles and invitations |
 | `public/admin/ai.php` | 🟦 Shell | 2.3 | Self-hosted model deployments, prompts, evals |
 | `public/admin/ednet.php` | 🟦 Shell | 2.4 | CPD courses, credentials, resource review |
 | `public/admin/resource-hub.php` | 🟦 Shell | 2.7 | Catalogue, safety review and licences |
@@ -1057,7 +1034,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Back-end functions (includes)</b> — 18 still needed of 59</summary>
+<details><summary><b>Back-end functions (includes)</b> — 18 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1184,27 +1161,19 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Finance pages</b> — 5 still needed of 6</summary>
+<details><summary><b>Finance pages</b> — 2 still needed of 6</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/finance/index.php` | 🟦 Shell | 0.10 | Revenue, MRR, failed payments |
-| `public/finance/orders.php` | 🟦 Shell | 0.10 | Orders |
-| `public/finance/refunds.php` | 🟦 Shell | 0.10 | Refunds |
 | `public/finance/invoices.php` | 🟦 Shell | 2.5 | School invoices and purchase orders |
 | `public/finance/affiliates.php` | 🟦 Shell | 2.7 | Affiliate partners, clicks, conversions, commission |
 
 </details>
 
-<details><summary><b>Form handlers</b> — 36 still needed of 111</summary>
+<details><summary><b>Form handlers</b> — 31 still needed of 111</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/handlers/admin-feature-toggle.php` | ⬜ Placeholder | 0.10 | POST handler: admin feature toggle |
-| `public/handlers/admin-org-verify.php` | ⬜ Placeholder | 0.10 | POST handler: admin org verify |
-| `public/handlers/admin-price-save.php` | ⬜ Placeholder | 0.10 | POST handler: admin price save |
-| `public/handlers/admin-refund.php` | ⬜ Placeholder | 0.10 | POST handler: admin refund |
-| `public/handlers/admin-user-update.php` | ⬜ Placeholder | 0.10 | POST handler: admin user update |
 | `public/handlers/safeguarding-action.php` | ⬜ Placeholder | 0.10 | POST handler: safeguarding action |
 | `public/handlers/safety-report.php` | ⬜ Placeholder | 0.10 | POST handler: safety report |
 | `public/handlers/support-reply.php` | ⬜ Placeholder | 0.10 | POST handler: support reply |
@@ -1515,7 +1484,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 125 still needed of 164</summary>
+<details><summary><b>Tests</b> — 125 still needed of 165</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1647,11 +1616,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 74 still needed of 95</summary>
+<details><summary><b>Translations</b> — 73 still needed of 95</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `lang/en/admin.php` | ⬜ Placeholder | 0.3 | Translations (en) — admin |
 | `lang/en/bands.php` | ⬜ Placeholder | 0.3 | Translations (en) — bands |
 | `lang/fr/admin.php` | ⬜ Placeholder | 3.5 | Translations (fr) — admin |
 | `lang/fr/auth.php` | ⬜ Placeholder | 3.5 | Translations (fr) — auth |
@@ -1745,13 +1713,13 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | Step | Files still needed | Of which working shells |
 |---|---|---|
 | 0.2 | 10 | — |
-| 0.3 | 6 | — |
+| 0.3 | 5 | — |
 | 0.4 | 3 | — |
 | 0.5 | 17 | — |
 | 0.6 | 46 | — |
 | 0.7 | 48 | — |
 | 0.9 | 11 | — |
-| 0.10 | 37 | 18 |
+| 0.10 | 22 | 8 |
 | 1.1 | 29 | 7 |
 | 1.2 | 17 | 1 |
 | 1.3 | 25 | 1 |

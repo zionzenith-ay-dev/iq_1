@@ -71,15 +71,15 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Exam Manager dashboard | 6 | 0 | 6 | 0 | 0% | 0 | — |
 | Safeguarding dashboard | 6 | 0 | 6 | 0 | 0% | 0 | — |
 | Support dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
-| Finance dashboard | 6 | 1 | 5 | 0 | 17% | 0 | — |
-| Admin dashboard | 14 | 1 | 13 | 0 | 7% | 1 | — |
-| **All pages** | **229** | **126** | **100** | **3** | **55%** | **113** |  |
+| Finance dashboard | 6 | 4 | 2 | 0 | 67% | 3 | — |
+| Admin dashboard | 14 | 8 | 6 | 0 | 57% | 8 | — |
+| **All pages** | **229** | **136** | **90** | **3** | **59%** | **123** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 111 | 75 | 36 | 68% |
+| Form handlers (`/handlers/*`) | 111 | 80 | 31 | 72% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
 | Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
 
@@ -94,8 +94,8 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Tutor dashboard:** `/tutor` · `/tutor/listing` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
 - **School dashboard:** `/school` · `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/staff-cpd`
 - **Author dashboard:** `/author/review`
-- **Finance dashboard:** `/finance/payouts`
-- **Admin dashboard:** `/admin/ui`
+- **Finance dashboard:** `/finance` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
+- **Admin dashboard:** `/admin` · `/admin/audit` · `/admin/catalog` · `/admin/features` · `/admin/orgs` · `/admin/preview` · `/admin/ui` · `/admin/users`
 
 ## 4. Spec coverage (build maps)
 
@@ -110,7 +110,7 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [billing.md](./billing.md#build-map) | 22 | 12 | 0 | 10 | 55% |
 | [brand-and-design-system.md](./brand-and-design-system.md#build-map) | 11 | 8 | 0 | 3 | 73% |
 | [content-guide.md](./content-guide.md#build-map) | 14 | 6 | 1 | 7 | 43% |
-| [deployment.md](./deployment.md#build-map) | 16 | 6 | 0 | 10 | 38% |
+| [deployment.md](./deployment.md#build-map) | 16 | 7 | 0 | 9 | 44% |
 | [devops-guide.md](./devops-guide.md#build-map) | 10 | 2 | 0 | 8 | 20% |
 | [hosting-guide.md](./hosting-guide.md#build-map) | 5 | 3 | 0 | 2 | 60% |
 | [local-setup.md](./local-setup.md#build-map) | 5 | 5 | 0 | 0 | 100% |
@@ -122,5 +122,5 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [roles.md](./roles.md#build-map) | 14 | 8 | 1 | 5 | 57% |
 | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 12 | 1 | 6 | 63% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **265** | **123** | **20** | **122** | **46%** |
+| **All spec docs** | **265** | **124** | **20** | **121** | **47%** |
 

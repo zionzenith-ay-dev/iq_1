@@ -986,6 +986,105 @@ if (paystack_mode() === 'mock') {
     db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan'", [$ada]);   // keep Ada on Free for the demo (local test data only)
 }
 
+// 19. Admin and finance consoles (step 0.10): users and roles, organisations, price book, feature switches, audit, refunds
+/** Sign a demo staff member in with password and two-step code (local stacks only; the code is computed from the database). */
+function staff_sign_in(string $email): void
+{
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => $email, 'password' => 'IQSkool-Demo-2026']);
+    $u = auth_find_user_by_email($email);
+    $factor = auth_mfa_factor($u['id']);
+    if ($factor === null) {
+        preg_match('/class="code-box">([A-Z2-7 ]+)</', get('/2fa?setup=1')['body'], $m);
+        $secret = str_replace(' ', '', $m[1] ?? '');
+    } else {
+        $secret = (string) auth_decrypt((string) $factor['secret_enc']);
+        db_exec('UPDATE acc_mfa_factors SET last_used_at = NULL WHERE user_id = ?', [$u['id']]);   // test only: a person would wait for the next code
+    }
+    submit('/2fa', '/handlers/two-factor', ['code' => totp_code($secret)]);
+}
+if ($localSite) {
+echo "Admin and finance consoles\n";
+staff_sign_in('finance@demo.iqskool.test');
+check('finance staff cannot open admin pages', get('/admin/users')['status'] === 403);
+check('the finance home shows revenue and failed payments', str_contains($fin = get('/finance')['body'], 'Finance overview') && str_contains($fin, 'Monthly plan revenue'));
+$parentDemo = auth_find_user_by_email('parent@demo.iqskool.test')['id'];
+$paid = db_one("SELECT i.id, i.number FROM bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.status = 'succeeded'
+                WHERE i.buyer_user_id = ? AND i.status = 'paid' AND i.total_minor > 200000 ORDER BY i.paid_at DESC LIMIT 1", [$parentDemo]);
+if ($paid !== null) {
+    check('orders can be found by invoice number', str_contains(get('/finance/orders?q=' . rawurlencode($paid['number']))['body'], $paid['number']));
+    $before = billing_refundable($paid['id']);
+    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '1000', 'reason' => "Smoke test $run partial refund"]);
+    $ref = db_one("SELECT r.id, r.status FROM bil_refunds r WHERE r.reason = ?", ["Smoke test $run partial refund"]);
+    check('finance requests a partial refund', $ref !== null && $ref['status'] === 'requested' && billing_refundable($paid['id']) === $before - 100000);
+    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id'] ?? '']);
+    check('the requester cannot approve their own refund', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'requested');
+    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '999999999', 'reason' => 'too much']);
+    check('a refund above what was paid is refused', db_one('SELECT COUNT(*) AS n FROM bil_refunds WHERE reason = ?', ['too much'])['n'] == 0);
+    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '500', 'reason' => "Smoke test $run to reject"]);
+}
+staff_sign_in('admin@demo.iqskool.test');
+check('the admin home shows queues and health', str_contains($ad = get('/admin')['body'], 'Queues by team') && str_contains($ad, 'Health'));
+if ($paid !== null) {
+    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
+    check('a second person approves and the refund is processed', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'processed');
+    $bal = db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_type = 'refund' AND source_id = ?", [$ref['id']]);
+    check('the refund is booked and balances', (int) $bal['s'] === 0 && str_contains(get('/finance/refunds')['body'], "Smoke test $run partial refund"));
+    $rej = db_one('SELECT id FROM bil_refunds WHERE reason = ?', ["Smoke test $run to reject"]);
+    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'reject', 'refund' => $rej['id'] ?? '']);
+    check('a refund can be rejected', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$rej['id'] ?? ''])['status'] === 'rejected');
+}
+$runParent = auth_find_user_by_email($parent);
+check('users can be searched', str_contains(get('/admin/users?q=' . rawurlencode($parent))['body'], $parent));
+submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'grant', 'role' => 'support']);
+check('an admin grants a staff role', in_array('support', auth_user_roles($runParent['id']), true));
+submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'revoke', 'role' => 'support']);
+check('and removes it', !in_array('support', auth_user_roles($runParent['id']), true));
+submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'lock']);
+$adminJar = file_get_contents($jar);
+fresh_session();
+$r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
+check('a locked account cannot sign in', get('/parent')['status'] !== 200);
+file_put_contents($jar, $adminJar);
+submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'unlock']);
+check('unlocking restores the account', auth_find_user($runParent['id'])['status'] === 'active');
+$me = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
+submit('/admin/users?id=' . $me, '/handlers/admin-user-update', ['id' => $me, 'action' => 'revoke', 'role' => 'admin']);
+check('an admin cannot remove their own admin role', in_array('admin', auth_user_roles($me), true));
+$school = db_one("SELECT o.id FROM org_organizations o WHERE o.type = 'school' ORDER BY o.created_at LIMIT 1");
+if ($school !== null) {
+    $was = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
+    submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '0']);
+    $off = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
+    submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '1']);
+    check('a school can be verified and unverified', $off === null && db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'] !== null
+        && str_contains(get('/admin/orgs?unverified=0&type=school')['body'], 'Remove verification'));
+    if ($was === null) {
+        db_exec('UPDATE org_organizations SET verified_at = NULL WHERE id = ?', [$school['id']]);   // put the demo school back as it was (local test data only)
+    }
+}
+$price = billing_price('plan.pro', 3);
+$amount = (int) $price['amount_minor'];
+submit('/admin/catalog', '/handlers/admin-price-save', ['price' => $price['price_id'], 'naira' => (string) (intdiv($amount, 100) + 1)]);
+check('a price change starts a new price row', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount + 100
+    && db_one('SELECT active_to FROM cat_prices WHERE id = ?', [$price['price_id']])['active_to'] !== null);
+submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => (string) intdiv($amount, 100)]);
+check('and can be changed back', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount && str_contains(get('/admin/catalog')['body'], 'Price book'));
+submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => '0']);
+check('a zero price is refused', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount);
+$sw = db_one('SELECT code, enabled, early_access_org_ids FROM sys_feature_switches ORDER BY code LIMIT 1');
+if ($sw !== null) {
+    submit('/admin/features', '/handlers/admin-feature-toggle', ['code' => $sw['code'], 'enabled' => $sw['enabled'] ? '' : '1', 'early' => ($school['id'] ?? '') . ', not-an-org']);
+    $now = db_one('SELECT enabled, early_access_org_ids FROM sys_feature_switches WHERE code = ?', [$sw['code']]);
+    check('a feature switch flips and keeps only real organisations', (int) $now['enabled'] === ($sw['enabled'] ? 0 : 1) && !str_contains($now['early_access_org_ids'], 'not-an-org'));
+    db_exec('UPDATE sys_feature_switches SET enabled = ?, early_access_org_ids = ? WHERE code = ?', [$sw['enabled'], $sw['early_access_org_ids'], $sw['code']]);   // restore (local test data only)
+}
+check('the audit log lists staff actions', str_contains(get('/admin/audit?action=admin.')['body'], 'admin.price_changed'));
+$csv = get('/admin/audit?action=admin.&format=csv');
+check('the audit log exports as CSV', str_starts_with($csv['body'], 'at,actor_type,actor,action') && str_contains($csv['body'], 'admin.user_grant'));
+check('the role preview shows which pages are built', str_contains($pv = get('/admin/preview?role=parent')['body'], '/parent/children') && str_contains($pv, 'Built'));
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);
