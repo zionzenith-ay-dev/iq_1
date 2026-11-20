@@ -341,16 +341,11 @@ function auth_complete_guardian_consent(string $raw, array $input): array
                 [$guardianId, auth_hash_password((string) $input['password'])]);
         });
     }
-    $policy = db_one("SELECT id FROM cns_policy_versions WHERE policy = 'privacy' ORDER BY published_at DESC LIMIT 1");
-    db_tx(function () use ($token, $learner, $profile, $guardianId, $policy): void {
+    db_tx(function () use ($token, $learner, $profile, $guardianId): void {
         auth_consume_token($token['id']);
         db_exec("INSERT IGNORE INTO org_memberships (org_id, user_id, role) VALUES (?, ?, 'guardian')", [$profile['org_id'], $guardianId]);
         db_exec("INSERT IGNORE INTO prf_guardian_links (guardian_user_id, learner_id, relationship, is_primary) VALUES (?, ?, 'parent', 1)", [$guardianId, $profile['id']]);
-        if ($policy !== null) {
-            db_exec("INSERT INTO cns_consents (id, org_id, learner_id, guardian_user_id, scope, policy_version_id, method, granted_at)
-                     VALUES (?, ?, ?, ?, 'account', ?, 'guardian_email_link', CURRENT_TIMESTAMP(3))",
-                [uuid7(), $profile['org_id'], $profile['id'], $guardianId, $policy['id']]);
-        }
+        consent_grant($profile['id'], $profile['org_id'], $guardianId, 'guardian_email_link');
         db_exec("UPDATE acc_users SET status = 'active', guardian_email = NULL WHERE id = ? AND status = 'pending_consent'", [$learner['id']]);
         emit_event('consent.granted', 'learner', $profile['id'], ['scope' => 'account', 'method' => 'guardian_email_link'], $profile['org_id']);
     });
@@ -720,10 +715,11 @@ function phone_mask(string $e164): string
 }
 
 /**
- * Send a one-time code to a number. Old codes for the same number and purpose stop working.
- * @return array{ok:bool, error?:string}
+ * Send a one-time code to a number. Old codes for the same number and purpose stop working. When the SMS can't be
+ * sent and $fallbackEmail is given (the verified email of the account that owns the number), the code is emailed.
+ * @return array{ok:bool, error?:string, channel?:string}
  */
-function otp_issue(string $purpose, string $e164, string $channel = 'sms'): array
+function otp_issue(string $purpose, string $e164, string $channel = 'sms', ?string $fallbackEmail = null): array
 {
     $c = (array) config('messaging.otp');
     $dest = phone_hash($e164);
@@ -739,8 +735,17 @@ function otp_issue(string $purpose, string $e164, string $channel = 'sms'): arra
     db_exec('UPDATE acc_otp_challenges SET consumed_at = CURRENT_TIMESTAMP(3) WHERE destination_hash = ? AND purpose = ? AND consumed_at IS NULL', [$dest, $purpose]);
     db_exec('INSERT INTO acc_otp_challenges (id, purpose, destination_hash, channel, code_hash, expires_at) VALUES (?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? SECOND))',
         [uuid7(), $purpose, $dest, $channel, password_hash($code, PASSWORD_DEFAULT), (int) $c['ttl_seconds']]);
-    $sent = sms_send($e164, t('auth.phone.sms', ['code' => $code, 'minutes' => intdiv((int) $c['ttl_seconds'], 60)]));
-    return $sent ? ['ok' => true] : ['ok' => false, 'error' => 'send_failed'];
+    $minutes = intdiv((int) $c['ttl_seconds'], 60);
+    if (sms_send($e164, t('auth.phone.sms', ['code' => $code, 'minutes' => $minutes]))) {
+        return ['ok' => true, 'channel' => 'sms'];
+    }
+    if ($fallbackEmail !== null && filter_var($fallbackEmail, FILTER_VALIDATE_EMAIL)
+        && mail_send_template($fallbackEmail, 'otp', ['code' => $code, 'minutes' => $minutes, 'purpose' => $purpose, 'phone' => phone_mask($e164)])) {
+        db_exec("UPDATE acc_otp_challenges SET channel = 'email' WHERE destination_hash = ? AND purpose = ? AND consumed_at IS NULL", [$dest, $purpose]);
+        app_log('warning', 'otp_sms_failed_email_sent', ['purpose' => $purpose]);
+        return ['ok' => true, 'channel' => 'email'];
+    }
+    return ['ok' => false, 'error' => 'send_failed'];
 }
 
 /** Check a code. Each wrong try counts; after max_attempts the code is void. */
@@ -803,9 +808,9 @@ function auth_phone_login_start(string $input): array
     if ($e164 === null) {
         return ['ok' => false, 'error' => 'invalid'];
     }
-    $u = db_one("SELECT id FROM acc_users WHERE phone_hash = ? AND phone_verified_at IS NOT NULL AND status = 'active'", [phone_hash($e164)]);
+    $u = db_one("SELECT id, email, email_verified_at FROM acc_users WHERE phone_hash = ? AND phone_verified_at IS NOT NULL AND status = 'active'", [phone_hash($e164)]);
     if ($u !== null) {
-        $r = otp_issue('login', $e164);
+        $r = otp_issue('login', $e164, 'sms', $u['email_verified_at'] !== null ? $u['email'] : null);   // SMS down: the code goes to the account's verified email
         if (!$r['ok'] && $r['error'] !== 'send_failed') {
             return $r + ['phone' => $e164];
         }

@@ -19,6 +19,7 @@ dashboard_page('/account/billing', function (array $user): void {
         <table class="table"><thead><tr><th><?= e(t('billing.item')) ?></th><th class="num"><?= e(t('billing.amount')) ?></th></tr></thead><tbody>
           <?php foreach ($inv['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= (int) $l['amount_minor'] > 0 ? e(format_money((int) $l['amount_minor'])) : '' ?></td></tr><?php endforeach; ?>
           <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= e(format_money((int) $inv['total_minor'])) ?></th></tr>
+          <?php if ((int) $inv['tax_minor'] > 0): ?><tr><td><?= e(t('billing.vat')) ?></td><td class="num"><?= e(format_money((int) $inv['tax_minor'])) ?></td></tr><?php endif; ?>
         </tbody></table>
         <p class="field__hint"><?= e(t('billing.no_renew')) ?></p>
       </section>

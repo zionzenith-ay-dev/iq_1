@@ -14,6 +14,7 @@ return [
             'sender_id' => env('TERMII_SENDER_ID', 'IQSkool'),
             'url' => env('TERMII_URL', 'https://api.ng.termii.com/api/sms/send'),
             'channel' => env('TERMII_CHANNEL', 'dnd'),   // "dnd" reaches numbers on Nigeria's do-not-disturb list (transactional)
+            'webhook_secret' => env('TERMII_SECRET_KEY', ''),   // signs delivery reports sent to /webhooks/termii (X-Termii-Signature)
         ],
     ],
     'otp' => [

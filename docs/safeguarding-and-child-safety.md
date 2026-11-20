@@ -115,7 +115,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
 | SF-01 | SG-01: under-13s never self-register; created by a guardian or school; PIN or pictures on a trusted device | ✅ | 0.7 | `config/auth.php` · `includes/profile_functions.php` · `includes/classroom_functions.php` |
-| SF-02 | SG-02: consent recorded with policy version, method and time; minors need active consent to study | ✅ | 0.7 | `includes/authz_functions.php` · `includes/auth_functions.php` · `tests/Unit/AuthzFunctionsTest.php` |
+| SF-02 | SG-02: consent recorded with policy version, method, time and a granted/withdrawn trail; minors need active consent to study | ✅ | 0.7 | `includes/consent_functions.php` · `includes/authz_functions.php` · `tests/Unit/ConsentFunctionsTest.php` |
 | SF-03 | SG-02: school-as-agent consent when a school provisions a learner | ✅ | 0.7 | `includes/classroom_functions.php` |
 | SF-04 | SG-02: guardians see and revoke each consent scope; features switch off at once | ☐ | 1.5 | `public/parent/consent.php` · `public/handlers/parent-consent-revoke.php` |
 | SF-05 | SG-03: 13–17s hold their own login after guardian approval | ✅ | 0.7 | `public/parent-consent.php` · `public/handlers/parent-consent.php` |
@@ -127,8 +127,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | SF-11 | SG-08: EdNet pages are adults only | ✅ | 2.4 | `config/dashboards.json` · `includes/ednet_cpd_functions.php` |
 | SF-12 | SG-09: affiliate links only for signed-in adults | ✅ | 2.7 | `includes/resourcehub_functions.php` |
 | SF-13 | SG-10: no ads or third-party trackers (CSP allows only our own scripts) | ✅ | 0.3 | `config/security.php` |
-| SF-14 | SG-11: Report button on user content; reports open safeguarding cases | ☐ | 0.10 | `includes/safeguarding_functions.php` · `public/handlers/safety-report.php` |
-| SF-15 | SG-11: safeguarding queue with 1 h / 4 h / 24 h response times and paging | ☐ | 0.10 | `public/handlers/safeguarding-action.php` · `docs/runbooks/safeguarding-sla-breach.md` |
+| SF-14 | SG-11: Report a concern (children and adults); reports open safeguarding cases | ✅ | 0.10 | `includes/safeguarding_functions.php` · `public/handlers/safety-report.php` · `templates/partials/report-concern.php` |
+| SF-15 | SG-11: safeguarding queue with 1 h / 4 h / 24 h response times and paging | ✅ | 0.10 | `public/handlers/safeguarding-action.php` · `public/safeguarding/index.php` · `docs/runbooks/safeguarding-sla-breach.md` |
 | SF-16 | SG-12: tutors list only with the safeguarding course — built: required courses and tiers; left: recording a cleared background check | ◐ | 4.1 | `includes/marketplace_functions.php` |
 | SF-17 | SG-13: AI rules (self-hosted, hints not answers, off in assessments, disclosures to the DSL) | ☐ | 2.3 | `includes/ai_functions.php` |
 | SF-18 | SG-14: safeguarding checklist in the pull request template | ☐ | L.1 | `.github/pull_request_template.md` |

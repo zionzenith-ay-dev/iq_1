@@ -36,3 +36,38 @@ function sms_send(string $e164, string $text): bool
     $file = $dir . '/' . sprintf('%.6f', microtime(true)) . '-' . substr(hash('sha256', $e164), 0, 8) . '.txt';
     return @file_put_contents($file, "To: $e164\nDate: " . gmdate('c') . "\n\n$text\n") !== false;
 }
+
+/** Termii signs delivery reports with HMAC-SHA512 of the raw body using the account's secret key (X-Termii-Signature). */
+function termii_signature_valid(string $rawBody, string $signature): bool
+{
+    $secret = (string) config('messaging.sms.termii.webhook_secret');
+    return $secret !== '' && $signature !== '' && hash_equals(hash_hmac('sha512', $rawBody, $secret), strtolower(trim($signature)));
+}
+
+/**
+ * Handle one SMS delivery report. Each (message, status) pair is processed once (sys_inbox_dedup). Failed deliveries
+ * are logged as warnings (masked number) so on-call can see when one-time codes stop reaching people.
+ * @return string delivered | failed | pending | duplicate | ignored
+ */
+function sms_delivery_report(array $event): string
+{
+    $messageId = (string) ($event['message_id'] ?? $event['id'] ?? '');
+    $status = strtolower(trim((string) ($event['status'] ?? '')));
+    if ($messageId === '' || $status === '') {
+        return 'ignored';
+    }
+    $h = sha1('termii|' . $messageId . '|' . $status);
+    $eventId = substr($h, 0, 8) . '-' . substr($h, 8, 4) . '-5' . substr($h, 13, 3) . '-8' . substr($h, 17, 3) . '-' . substr($h, 20, 12);
+    if (db_exec("INSERT IGNORE INTO sys_inbox_dedup (consumer, event_id) VALUES ('termii_dlr', ?)", [$eventId]) === 0) {
+        return 'duplicate';
+    }
+    $to = (string) ($event['receiver'] ?? '');
+    $masked = $to !== '' ? substr($to, 0, 6) . '…' : '';
+    $outcome = match (true) {
+        str_contains($status, 'deliver') => 'delivered',
+        str_contains($status, 'fail') || str_contains($status, 'reject') || str_contains($status, 'dnd') || str_contains($status, 'expire') => 'failed',
+        default => 'pending',
+    };
+    app_log($outcome === 'failed' ? 'warning' : 'info', 'sms_delivery_' . $outcome, ['provider' => 'termii', 'status' => mb_substr($status, 0, 40), 'to' => $masked]);
+    return $outcome;
+}

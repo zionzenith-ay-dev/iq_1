@@ -136,17 +136,12 @@ function class_add_learner(array $user, string $classId, array $input): array
         return ['ok' => false, 'errors' => $errors];
     }
     $id = uuid7();
-    $policy = db_one("SELECT id FROM cns_policy_versions WHERE policy = 'children_privacy' ORDER BY published_at DESC LIMIT 1")
-        ?? db_one("SELECT id FROM cns_policy_versions WHERE policy = 'privacy' ORDER BY published_at DESC LIMIT 1");
-    db_tx(function () use ($id, $class, $name, $year, $month, $age, $secret, $user, $classId, $policy): void {
+    db_tx(function () use ($id, $class, $name, $year, $month, $age, $secret, $user, $classId): void {
         db_exec('INSERT INTO prf_learner_profiles (id, org_id, user_id, pseudo_id, display_name, birth_year, birth_month, band) VALUES (?, ?, NULL, ?, ?, ?, ?, ?)',
             [$id, $class['org_id'], uuid7(), $name, $year, $month, auth_band($age)]);
         db_exec("INSERT INTO acc_learner_logins (learner_id, org_id, method, secret_hash) VALUES (?, ?, 'picture', ?)", [$id, $class['org_id'], password_hash($secret, PASSWORD_ARGON2ID)]);
         db_exec("INSERT INTO cls_class_members (class_id, member_type, member_id, guardian_approved) VALUES (?, 'learner', ?, 0)", [$classId, $id]);
-        if ($policy !== null) {
-            db_exec("INSERT INTO cns_consents (id, org_id, learner_id, guardian_user_id, scope, policy_version_id, method, granted_at) VALUES (?, ?, ?, ?, 'account', ?, 'school_agent', CURRENT_TIMESTAMP(3))",
-                [uuid7(), $class['org_id'], $id, $user['id'], $policy['id']]);
-        }
+        consent_grant($id, $class['org_id'], $user['id'], 'school_agent');
     });
     audit('class.learner_added', 'user', $user['id'], 'learner', $id, ['class' => $classId, 'consent' => 'school_agent'], $class['org_id']);
     return ['ok' => true, 'id' => $id];

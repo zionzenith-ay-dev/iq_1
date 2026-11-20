@@ -20,6 +20,17 @@ final class BillingFunctionsTest extends TestCase
         $this->assertSame(43200_00, billing_term_amount(13500_00, 12), '12 months: 4× base −20%');
     }
 
+    public function test_vat_is_the_included_part_of_the_total(): void
+    {
+        $this->assertSame(750, (int) config('payments.vat_bps'));
+        $this->assertSame(94186, billing_vat_included(1350000), '₦13,500 includes ₦941.86 VAT');
+        $this->assertSame(0, billing_vat_included(0));
+        foreach ([100, 999, 1350000, 4050000] as $total) {
+            $vat = billing_vat_included($total);
+            $this->assertEqualsWithDelta($total * 0.075 / 1.075, $vat, 0.5, "rounded to the nearest kobo for $total");
+        }
+    }
+
     public function test_months_are_added_in_utc(): void
     {
         $this->assertSame('2027-02-20 10:00:00', billing_add_months('2026-11-20 10:00:00', 3));

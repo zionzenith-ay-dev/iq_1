@@ -24,6 +24,13 @@ function billing_term_amount(int $base3Minor, int $months): int
     return intdiv($base3Minor * intdiv($months, 3) * (10000 - $bps), 10000);
 }
 
+/** The VAT part of a VAT-inclusive total, rounded to the nearest kobo: total × rate ÷ (1 + rate). */
+function billing_vat_included(int $totalMinor): int
+{
+    $bps = (int) config('payments.vat_bps', 0);
+    return $bps <= 0 ? 0 : intdiv($totalMinor * $bps + intdiv(10000 + $bps, 2), 10000 + $bps);
+}
+
 function billing_add_months(string $fromUtc, int $months): string
 {
     return (new DateTimeImmutable($fromUtc, new DateTimeZone('UTC')))->modify("+$months months")->format('Y-m-d H:i:s');
@@ -183,8 +190,9 @@ function checkout_create(array $user, array $item): array
     db_tx(function () use ($invoiceId, $org, $user, $number, $reference, $q): void {
         db_exec("INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE billing_email = VALUES(billing_email)",
             [$org, $user['email'], $user['name']]);
-        db_exec("INSERT INTO bil_invoices (id, org_id, buyer_user_id, number, status, currency, subtotal_minor, total_minor, checkout_ref, issued_at)
-                 VALUES (?, ?, ?, ?, 'open', 'NGN', ?, ?, ?, CURRENT_TIMESTAMP(3))", [$invoiceId, $org, $user['id'], $number, $q['total'], $q['total'], $reference]);
+        $vat = billing_vat_included((int) $q['total']);
+        db_exec("INSERT INTO bil_invoices (id, org_id, buyer_user_id, number, status, currency, subtotal_minor, tax_minor, total_minor, checkout_ref, issued_at)
+                 VALUES (?, ?, ?, ?, 'open', 'NGN', ?, ?, ?, ?, CURRENT_TIMESTAMP(3))", [$invoiceId, $org, $user['id'], $number, $q['total'] - $vat, $vat, $q['total'], $reference]);
         foreach ($q['lines'] as $l) {
             db_exec('INSERT INTO bil_invoice_lines (id, invoice_id, description, item_type, item_ref, learner_id, term_months, price_id, quantity, unit_amount_minor, amount_minor)
                      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
@@ -650,6 +658,7 @@ function billing_receipt_document(array $invoice, string $buyerName): string
         . '<p>' . e($date) . ' · ' . e(t('billing.statuses.' . $invoice['status'])) . ' · ' . e($buyerName) . "</p>\n"
         . '<table><thead><tr><th>' . e(t('billing.item')) . '</th><th>' . e(t('billing.amount')) . "</th></tr></thead><tbody>\n" . $rows
         . '<tr><th>' . e(t('billing.total')) . '</th><th>' . e(format_money((int) $invoice['total_minor'])) . "</th></tr></tbody></table>\n"
+        . ((int) ($invoice['tax_minor'] ?? 0) > 0 ? '<p>' . e(t('billing.vat_included', ['amount' => format_money((int) $invoice['tax_minor'])])) . "</p>\n" : '')
         . '<p>' . e(t('billing.no_renew')) . "</p>\n<p>IQSkool · iqboom@bipnov.com</p>\n</body></html>\n";
 }
 

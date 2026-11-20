@@ -45,4 +45,5 @@ return [
     'change_note' => 'A new plan starts when you pay. A higher plan applies straight away; the current plan keeps running to its end date.',
     'change_invalid' => 'That plan change isn’t available. Choose a plan and term from the list.', 'download' => 'Download receipt',
     'receipt_missing' => 'We couldn’t find that receipt.',
+    'vat_included' => 'Includes VAT (7.5%): {amount}', 'vat' => 'VAT (7.5%, included)',
 ];

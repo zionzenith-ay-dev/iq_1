@@ -451,7 +451,6 @@ database/seeds/demo/tutoring_samples.sql	seed	4	4.x	Demo tutoring bookings, sess
 database/seeds/demo/users_per_role.sql	seed	0	0.4	Demo data: users per role (never in production)
 database/seeds/reference/appraisal_frameworks.sql	seed	3	3.4	IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)
 database/seeds/reference/badges.sql	seed	1	1.4	Badge definitions
-database/seeds/reference/bands.sql	seed	0	0.4	Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18
 database/seeds/reference/chess_puzzles.sql	seed	2	2.2	Chess puzzles (mate in one)
 database/seeds/reference/credential_definitions.sql	seed	2	2.4	EdNet credentials
 database/seeds/reference/ednet_cpd_courses.sql	seed	2	2.4	EdNet CPD courses

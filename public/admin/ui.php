@@ -72,7 +72,7 @@ dashboard_page('/admin/ui', function (array $user): void {
   <section class="panel" aria-labelledby="g-bands"><h2 class="panel__title" id="g-bands">Age-band themes</h2>
     <p class="muted">The same sample in each band. Learners see their own band automatically.</p>
     <?php foreach ($bands as $code => $b): ?>
-      <div class="band-preview band-<?= e($code) ?>" id="band-<?= e($code) ?>"><p class="eyebrow"><?= e($b['name']) ?> (<?= e($b['min']) ?>–<?= e($b['max']) ?>)</p>
+      <div class="band-preview band-<?= e($code) ?>" id="band-<?= e($code) ?>"><p class="eyebrow"><?= e(t('bands.names.' . $code)) ?> (<?= e(t('bands.ages', ['min' => $b['min'], 'max' => $b['max']])) ?>)</p><p class="muted"><?= e(t('bands.about.' . $code)) ?></p>
         <?php view('partials/band-theme', ['target' => '#band-' . $code]); ?>
         <?php $sample($code); ?></div>
     <?php endforeach; ?></section>

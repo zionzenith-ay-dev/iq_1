@@ -23,7 +23,7 @@
 | Admin pages | 14 | 8 | 6 | 0 | 0 | 57% |
 | App and partner API | 153 | 0 | 0 | 153 | 0 | 0% |
 | Author pages | 11 | 1 | 10 | 0 | 0 | 9% |
-| Back-end functions (includes) | 60 | 44 | 0 | 16 | 0 | 73% |
+| Back-end functions (includes) | 60 | 45 | 0 | 15 | 0 | 75% |
 | Configuration | 14 | 11 | 0 | 3 | 0 | 79% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
 | Database migrations | 189 | 127 | 0 | 62 | 0 | 67% |
@@ -43,7 +43,7 @@
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 6 | 8 | 0 | 0 | 43% |
 | Scripts and scheduled jobs | 45 | 33 | 0 | 12 | 0 | 73% |
-| Seeds (reference and demo) | 29 | 25 | 0 | 4 | 0 | 86% |
+| Seeds (reference and demo) | 28 | 26 | 0 | 2 | 0 | 93% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
@@ -51,11 +51,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
-| Templates and emails | 73 | 53 | 0 | 20 | 0 | 73% |
-| Tests | 165 | 42 | 0 | 123 | 0 | 25% |
-| Translations | 97 | 24 | 0 | 73 | 0 | 25% |
-| Webhooks | 6 | 1 | 0 | 5 | 0 | 17% |
-| **All files** | **1564** | **920** | **82** | **562** | **0** | **59%** |
+| Templates and emails | 73 | 54 | 0 | 19 | 0 | 74% |
+| Tests | 165 | 44 | 0 | 121 | 0 | 27% |
+| Translations | 97 | 25 | 0 | 72 | 0 | 26% |
+| Webhooks | 6 | 2 | 0 | 4 | 0 | 33% |
+| **All files** | **1563** | **927** | **82** | **554** | **0** | **59%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -82,7 +82,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 | Stage | Goal | Depends on | Files | Of which shells to finish |
 |---|---|---|---|---|
-| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 8 | — |
+| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | ✅ Done | — |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 81 | 17 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 15 | 3 |
@@ -93,22 +93,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 56 | 20 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **644** |  |
-
-<details><summary><b>Stage 1 — Foundation complete</b> · 8 files</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `lang/en/bands.php` | ⬜ Placeholder | 0.3 | Translations (en) — bands |
-| `database/seeds/demo/household_two_children.sql` | ⬜ Placeholder | 0.4 | Demo data: household two children (never in production) |
-| `database/seeds/reference/bands.sql` | ⬜ Placeholder | 0.4 | Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18 |
-| `includes/consent_functions.php` | ⬜ Placeholder | 0.7 | Verifiable parental consent |
-| `public/webhooks/termii.php` | ⬜ Placeholder | 0.7 | Inbound termii webhook (verify signature, store raw, process idempotently) |
-| `templates/emails/otp.php` | ⬜ Placeholder | 0.7 | Email template: otp |
-| `tests/Unit/ConsentFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/consent_functions.php |
-| `tests/Unit/OrgFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/org_functions.php |
-
-</details>
+| **All stages** |  |  | **636** |  |
 
 <details><summary><b>Stage 2 — Quality and design system</b> · 92 files</summary>
 
@@ -1019,12 +1004,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Back-end functions (includes)</b> — 16 still needed of 60</summary>
+<details><summary><b>Back-end functions (includes)</b> — 15 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `includes/api_functions.php` | ⬜ Placeholder | 0.3 | api_auth(), api_rate_limit(), api_idempotency(), api_validate(), api_json(), problem+json |
-| `includes/consent_functions.php` | ⬜ Placeholder | 0.7 | Verifiable parental consent |
 | `includes/content_functions.php` | ⬜ Placeholder | 1.1 | Lessons, items, labs, review workflow, content packs |
 | `includes/parent_functions.php` | ⬜ Placeholder | 1.5 | Parent dashboard data, weekly report |
 | `includes/sync_functions.php` | ⬜ Placeholder | 1.6 | Offline batches, content packs |
@@ -1328,12 +1312,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Seeds (reference and demo)</b> — 4 still needed of 29</summary>
+<details><summary><b>Seeds (reference and demo)</b> — 2 still needed of 28</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/seeds/demo/household_two_children.sql` | ⬜ Placeholder | 0.4 | Demo data: household two children (never in production) |
-| `database/seeds/reference/bands.sql` | ⬜ Placeholder | 0.4 | Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18 |
 | `database/seeds/reference/notification_templates.sql` | ⬜ Placeholder | 1.4 | Notification templates |
 | `database/seeds/reference/mindgames_titles.sql` | ⬜ Placeholder | 2.2 | MindGames titles |
 
@@ -1422,7 +1404,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Templates and emails</b> — 20 still needed of 73</summary>
+<details><summary><b>Templates and emails</b> — 19 still needed of 73</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1441,7 +1423,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `templates/partials/table.php` | ⬜ Placeholder | 0.5 | Partial: table |
 | `templates/partials/tabs.php` | ⬜ Placeholder | 0.5 | Partial: tabs |
 | `templates/partials/toast.php` | ⬜ Placeholder | 0.5 | Partial: toast |
-| `templates/emails/otp.php` | ⬜ Placeholder | 0.7 | Email template: otp |
 | `templates/emails/weekly-report.php` | ⬜ Placeholder | 1.5 | Email template: weekly-report |
 | `templates/emails/assignment-new.php` | ⬜ Placeholder | 1.7 | Email template: assignment-new |
 | `templates/emails/certificate-issued.php` | ⬜ Placeholder | 2.4 | Email template: certificate-issued |
@@ -1449,7 +1430,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 123 still needed of 165</summary>
+<details><summary><b>Tests</b> — 121 still needed of 165</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1520,10 +1501,8 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/Feature/Pages/ResetPasswordPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /reset-password |
 | `tests/Feature/Pages/VerifyEmailPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-email |
 | `tests/Feature/Pages/VerifyPhonePageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-phone |
-| `tests/Unit/ConsentFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/consent_functions.php |
 | `tests/Unit/MailFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/mail_functions.php |
 | `tests/Unit/OauthFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/oauth_functions.php |
-| `tests/Unit/OrgFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/org_functions.php |
 | `tests/Unit/ProfileFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/profile_functions.php |
 | `tests/E2E/signup-consent-pay.spec.js` | ⬜ Placeholder | 0.9 | Playwright journey: signup-consent-pay |
 | `tests/Feature/Api/Api_V1_BillingApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/billing/* |
@@ -1579,11 +1558,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 73 still needed of 97</summary>
+<details><summary><b>Translations</b> — 72 still needed of 97</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `lang/en/bands.php` | ⬜ Placeholder | 0.3 | Translations (en) — bands |
 | `lang/fr/admin.php` | ⬜ Placeholder | 3.5 | Translations (fr) — admin |
 | `lang/fr/auth.php` | ⬜ Placeholder | 3.5 | Translations (fr) — auth |
 | `lang/fr/bands.php` | ⬜ Placeholder | 3.5 | Translations (fr) — bands |
@@ -1659,11 +1637,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Webhooks</b> — 5 still needed of 6</summary>
+<details><summary><b>Webhooks</b> — 4 still needed of 6</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/webhooks/termii.php` | ⬜ Placeholder | 0.7 | Inbound termii webhook (verify signature, store raw, process idempotently) |
 | `public/webhooks/whatsapp.php` | ⬜ Placeholder | 1.5 | Inbound whatsapp webhook (verify signature, store raw, process idempotently) |
 | `public/webhooks/flutterwave.php` | ⬜ Placeholder | 2.5 | Inbound flutterwave webhook (verify signature, store raw, process idempotently) |
 | `public/webhooks/affiliate-postback.php` | ⬜ Placeholder | 2.7 | Inbound affiliate-postback webhook (verify signature, store raw, process idempotently) |
@@ -1676,11 +1653,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | Step | Files still needed | Of which working shells |
 |---|---|---|
 | 0.2 | 10 | — |
-| 0.3 | 5 | — |
-| 0.4 | 3 | — |
+| 0.3 | 4 | — |
+| 0.4 | 1 | — |
 | 0.5 | 17 | — |
 | 0.6 | 46 | — |
-| 0.7 | 48 | — |
+| 0.7 | 43 | — |
 | 0.9 | 11 | — |
 | 0.10 | 7 | — |
 | 1.1 | 29 | 7 |

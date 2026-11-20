@@ -111,8 +111,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PB-01 | Public website with pricing, module pages, legal pages and help | ✅ | 0.6 | `public/index.php` · `public/pricing.php` · `includes/site_functions.php` |
 | PB-02 | Accounts and sign-in for every kind of user | ✅ | 0.7 | `includes/auth_functions.php` · `includes/profile_functions.php` · `includes/classroom_functions.php` |
 | PB-03 | Dashboards for every role — built: shells, menus and plan gates; left: account profile, notifications, data pages | ◐ | 0.8 | `config/dashboards.json` · `includes/dashboard_functions.php` |
-| PB-04 | Prepaid billing — left: refunds, VAT, reconciliation, reminders | ◐ | 0.9 | `includes/billing_functions.php` |
-| PB-05 | Admin, safeguarding and support consoles | ☐ | 0.10 | `includes/safeguarding_functions.php` · `includes/support_functions.php` |
+| PB-04 | Prepaid billing — built: checkout, reminders, VAT, refunds, reconciliation; left: sequential invoice numbers, credit notes, self-serve refunds | ◐ | 0.9 | `includes/billing_functions.php` · `scripts/renewals.php` · `scripts/reconcile-payments.php` |
+| PB-05 | Admin, finance, safeguarding and support consoles | ✅ | 0.10 | `includes/admin_functions.php` · `includes/safeguarding_functions.php` · `includes/support_functions.php` |
 | PB-06 | StudyMate — built: lessons, practice, placement test, roadmaps, spaced review; left: skill mastery, labs, end-of-topic quizzes | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
 | PB-07 | TechKids — built: courses, modules, project boards, portfolio; left: code labs, certificates | ◐ | 1.3 | `includes/techkids_functions.php` · `public/learn/techkids/course.php` |
 | PB-08 | Learner home and rewards — built: XP, levels, badges, assignments; left: coins, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` · `public/learn/rewards.php` · `includes/gamification_functions.php` |

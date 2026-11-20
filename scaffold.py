@@ -585,7 +585,6 @@ for f, desc in [("schema.sql", "Generated full schema"), ("install.sql", "Genera
                 ("upgrade.sql", "Generated upgrade script")]:
     add(f"database/{f}", "sqlgen", 0, "0.4", desc)
 for f, phase, step, desc in [
-    ("bands", 0, "0.4", "Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18"),
     ("regions", 0, "0.4", "Price-book regions (NG first)"),
     ("frameworks", 0, "0.4", "Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)"),
     ("policy_versions", 0, "0.4", "Privacy/terms/consent policy versions"),

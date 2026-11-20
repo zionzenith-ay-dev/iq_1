@@ -36,7 +36,7 @@ dashboard_page('/parent', function (array $user): void {
     <ul class="list-plain"><?php foreach ($alerts as [$text, $href, $action]): ?><li class="row-card"><span><?= icon('alert') ?> <?= e($text) ?></span><a class="btn btn--primary btn--sm" href="<?= e($href) ?>"><?= e($action) ?></a></li><?php endforeach; ?></ul><?php endif; ?></section>
   <div class="grid grid--2">
     <?php foreach ($cards as ['child' => $c, 'plan' => $plan, 'week' => $w]): ?>
-      <section class="panel" aria-labelledby="ph-<?= e($c['id']) ?>"><p class="eyebrow"><?= e($bands[$c['band']]['name'] ?? '') ?></p>
+      <section class="panel" aria-labelledby="ph-<?= e($c['id']) ?>"><p class="eyebrow"><?= e(isset($bands[$c['band']]) ? t('bands.names.' . $c['band']) : '') ?></p>
         <h2 class="panel__title" id="ph-<?= e($c['id']) ?>"><?= e($c['display_name']) ?></h2>
         <p><span class="chip"><?= e(t('parent.plan', ['plan' => $plan['name']])) ?><?= $plan['expires_at'] ? ' · ' . e(t('parent.plan_until', ['date' => format_date(substr($plan['expires_at'], 0, 10))])) : '' ?></span></p>
         <div class="stats stats--small">

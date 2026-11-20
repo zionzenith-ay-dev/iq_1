@@ -155,7 +155,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Fresh install from install.sql works; seeds load; data dictionary generated
 
-44 files:
+43 files:
 
 - `database/install.sql` — Generated install script
 - `database/migrations/001_create_sys_migrations.sql` — Create table sys_migrations
@@ -190,7 +190,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/seeds/demo/school_two_classes.sql` — Demo data: school two classes (never in production)
 - `database/seeds/demo/school_two_classes_assignments.sql` — Demo data: school two classes assignments (never in production)
 - `database/seeds/demo/users_per_role.sql` — Demo data: users per role (never in production)
-- `database/seeds/reference/bands.sql` — Age bands: little 5–7, junior 8–11, teen 12–14, senior 15–18
 - `database/seeds/reference/feature_switches.sql` — Default feature switches
 - `database/seeds/reference/frameworks.sql` — Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)
 - `database/seeds/reference/policy_versions.sql` — Privacy/terms/consent policy versions

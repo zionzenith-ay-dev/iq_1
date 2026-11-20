@@ -135,9 +135,9 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | AU-14 | Class-code sign-in for school-provisioned learners | ✅ | 0.7 | `public/class-login.php` · `public/handlers/class-login.php` · `includes/classroom_functions.php` · `tests/Unit/ClassroomFunctionsTest.php` |
 | AU-15 | Role switch with a new session ID | ✅ | 0.8 | `public/handlers/switch-role.php` · `includes/dashboard_functions.php` |
 | AU-16 | Every sign-in event in the audit log — built: sign-in, sign-out, register, reset, phone, social, child sign-in and lockout, role switch; left: failed adult sign-ins, password and 2FA changes | ◐ | 0.10 | `includes/audit_functions.php` · `includes/auth_functions.php` |
-| AU-17 | Remember me (30 days, adults) and a session list with sign-out per session | ☐ | 0.8 | `public/handlers/session-revoke.php` |
-| AU-18 | Change password while signed in; "password changed" email | ☐ | 0.8 | `public/handlers/account-password-change.php` |
-| AU-19 | Optional TOTP for every adult, required for school admins, backup codes shown once | ☐ | 0.8 | `public/handlers/account-2fa-setup.php` |
+| AU-17 | Session list with sign-out per device — built: sign-ins list and sign out of other devices (checked on every request); left: remember me (30 days, adults) | ◐ | 0.8 | `public/handlers/session-revoke.php` · `includes/account_functions.php` |
+| AU-18 | Change password while signed in; "password changed" email | ✅ | 0.8 | `public/handlers/account-password-change.php` · `includes/account_functions.php` |
+| AU-19 | TOTP for adults — built: optional two-step verification for every adult (set up, sign in, turn off with a code); left: required for school admins, backup codes shown once | ◐ | 0.8 | `public/handlers/account-2fa-setup.php` · `public/account/security.php` |
 | AU-20 | Staff WebAuthn security keys and IP allow-list | ☐ | 0.10 | `includes/auth_functions.php` |
 | AU-21 | Cloudflare Turnstile on adult sign-up; production cookie name `__Host-iqs` | ☐ | L.1 | `config/security.php` |
 | AU-22 | App sign-in and app tokens for the Android wrapper (adults only, 90 days, hashed) | ☐ | 2.6 | `public/account/api-tokens.php` · `includes/api_functions.php` |

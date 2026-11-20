@@ -62,6 +62,8 @@ Because nothing is charged automatically, there are no failed renewals to retry.
 
 Sequential invoice numbers per entity; VAT 7.5% in Nigeria (UK VAT etc. per market); receipts emailed; school invoices with PO numbers and bank details; credit notes for refunds.
 
+**Built (step 0.9):** advertised prices include VAT, so each invoice records the VAT part of its total (`tax_minor` = total × 7.5 ÷ 107.5, rounded to the kobo; `subtotal_minor` = total − VAT) and receipts show "Includes VAT (7.5%)". *Assumption to confirm with the accountant:* consumer prices are VAT-inclusive ([D-21](./CLIENT_REQUIREMENTS.md)); if not, change `config/payments.php` `vat_bps` handling to add VAT on top. Sequential numbering per legal entity and credit notes follow with the entity set-up (L.1).
+
 ## 5. Refunds
 
 Self-serve within 7 days of the first payment; otherwise support request with reason; refunds above the support limit need finance approval; reversing ledger entries; provider refund confirmed by webhook.
@@ -119,11 +121,11 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-10 | EdNet course bookings with access end dates | ✅ | 2.4 | `includes/ednet_cpd_functions.php` · `public/handlers/cpd-enrol.php` |
 | BL-11 | Live tutoring bookings, monthly payouts and royalties | ✅ | 4.1 | `includes/marketplace_functions.php` · `scripts/royalties-run.php` · `public/finance/payouts.php` |
 | BL-12 | Billing pages for adults and parents | ✅ | 0.8 | `public/account/billing.php` · `public/parent/billing.php` |
-| BL-13 | Renewal reminders 14 and 3 days before the end date (email, then WhatsApp or SMS) | ☐ | 0.9 | `scripts/renewals.php` · `templates/emails/renewal-reminder.php` |
-| BL-14 | Sequential invoice numbers and 7.5% VAT lines | ☐ | 0.9 | `includes/billing_functions.php` |
-| BL-15 | Invoice and receipt PDF download | ☐ | 0.9 | `public/handlers/invoice-download.php` |
-| BL-16 | Refunds: self-serve within 7 days, finance approval above the support limit, credit notes | ☐ | 0.9 | `public/finance/refunds.php` · `public/handlers/admin-refund.php` |
-| BL-17 | Daily reconciliation and a nightly ledger balance check | ☐ | 0.9 | `scripts/reconcile-payments.php` · `docs/runbooks/webhook-backlog.md` |
+| BL-13 | Renewal reminders 14 and 3 days before the end date — built: email, once each, grouped per buyer, can be switched off per plan; left: WhatsApp or SMS (with 1.4) | ◐ | 0.9 | `scripts/renewals.php` · `templates/emails/renewal-reminder.php` |
+| BL-14 | Sequential invoice numbers and 7.5% VAT lines — built: VAT included in every price is recorded on the invoice and shown on receipts; left: sequential numbers per legal entity | ◐ | 0.9 | `includes/billing_functions.php` · `config/payments.php` |
+| BL-15 | Invoice and receipt download — built: standalone receipt file (print or save as PDF); left: generated PDF | ◐ | 0.9 | `public/handlers/invoice-download.php` |
+| BL-16 | Refunds — built: finance requests with a reason, a second person approves, Paystack refund, ledger entries, a full refund ends the access; left: self-serve within 7 days, credit notes | ◐ | 0.9 | `public/finance/refunds.php` · `public/handlers/admin-refund.php` · `includes/billing_functions.php` |
+| BL-17 | Daily reconciliation and a ledger balance check (pending payments re-verified; unbalanced, unfulfilled, refund-due and failed-webhook problems reported) | ✅ | 0.9 | `scripts/reconcile-payments.php` · `includes/billing_functions.php` |
 | BL-18 | School seats, per-learner yearly invoices and PO numbers | ☐ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` |
 | BL-19 | Flutterwave as the second gateway | ☐ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
 | BL-20 | Resource Hub library grants and affiliate commissions | ☐ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` |

@@ -87,7 +87,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | RL-07 | Teachers manage only their classes; school admins see their school's classes | ✅ | 0.7 | `includes/classroom_functions.php` · `public/teach/classes.php` · `public/teach/class.php` |
 | RL-08 | Tutors see only learners they have an active booking with | ✅ | 4.1 | `includes/tutoring_functions.php` · `public/tutor/students.php` |
 | RL-09 | Appraisers see only the appraisals they are assigned — built: access per appraisal and cycle; left: assigning the appraiser role on `/school/teachers` | ◐ | 3.4 | `includes/ednet_appraisal_functions.php` |
-| RL-10 | Staff manage users, roles and organisations in the admin console | ☐ | 0.10 | `public/admin/users.php` · `public/handlers/admin-user-update.php` · `public/handlers/admin-org-verify.php` |
+| RL-10 | Staff manage users, roles and organisations in the admin console | ✅ | 0.10 | `public/admin/users.php` · `public/handlers/admin-user-update.php` · `public/handlers/admin-org-verify.php` |
 | RL-11 | Read-only impersonation with a reason, audited | ☐ | 0.10 | `includes/support_functions.php` |
 | RL-12 | Staff IP allow-list | ☐ | 0.10 | `config/security.php` |
 | RL-13 | Judge and sponsor tools behind their dashboards | ☐ | 3.1 | `config/dashboards.json` |

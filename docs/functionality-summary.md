@@ -81,7 +81,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 |---|---|---|---|---|
 | Form handlers (`/handlers/*`) | 111 | 83 | 28 | 75% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
-| Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
+| Webhooks (`/webhooks/*`) | 6 | 2 | 4 | 33% |
 
 ### Live pages by area
 
@@ -108,8 +108,8 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [API.md](./API.md#build-map) | 11 | 3 | 1 | 7 | 27% |
 | [accessibility.md](./accessibility.md#build-map) | 13 | 6 | 0 | 7 | 46% |
 | [ai-integration.md](./ai-integration.md#build-map) | 12 | 2 | 0 | 10 | 17% |
-| [auth-guide.md](./auth-guide.md#build-map) | 24 | 15 | 1 | 8 | 63% |
-| [billing.md](./billing.md#build-map) | 22 | 12 | 0 | 10 | 55% |
+| [auth-guide.md](./auth-guide.md#build-map) | 24 | 16 | 3 | 5 | 67% |
+| [billing.md](./billing.md#build-map) | 22 | 13 | 4 | 5 | 59% |
 | [brand-and-design-system.md](./brand-and-design-system.md#build-map) | 11 | 8 | 0 | 3 | 73% |
 | [content-guide.md](./content-guide.md#build-map) | 14 | 6 | 1 | 7 | 43% |
 | [deployment.md](./deployment.md#build-map) | 16 | 7 | 0 | 9 | 44% |
@@ -117,12 +117,12 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [hosting-guide.md](./hosting-guide.md#build-map) | 5 | 3 | 0 | 2 | 60% |
 | [local-setup.md](./local-setup.md#build-map) | 5 | 5 | 0 | 0 | 100% |
 | [observability.md](./observability.md#build-map) | 11 | 4 | 0 | 7 | 36% |
-| [privacy-engineering.md](./privacy-engineering.md#build-map) | 11 | 4 | 1 | 6 | 36% |
-| [product-brief.md](./product-brief.md#build-map) | 23 | 2 | 14 | 7 | 9% |
-| [qa-guide.md](./qa-guide.md#build-map) | 11 | 4 | 0 | 7 | 36% |
-| [release-management.md](./release-management.md#build-map) | 13 | 7 | 0 | 6 | 54% |
-| [roles.md](./roles.md#build-map) | 14 | 8 | 1 | 5 | 57% |
-| [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 12 | 1 | 6 | 63% |
+| [privacy-engineering.md](./privacy-engineering.md#build-map) | 11 | 4 | 4 | 3 | 36% |
+| [product-brief.md](./product-brief.md#build-map) | 23 | 3 | 14 | 6 | 13% |
+| [qa-guide.md](./qa-guide.md#build-map) | 11 | 4 | 2 | 5 | 36% |
+| [release-management.md](./release-management.md#build-map) | 13 | 8 | 0 | 5 | 62% |
+| [roles.md](./roles.md#build-map) | 14 | 9 | 1 | 4 | 64% |
+| [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 14 | 1 | 4 | 74% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **265** | **124** | **20** | **121** | **47%** |
+| **All spec docs** | **265** | **131** | **31** | **103** | **49%** |
 

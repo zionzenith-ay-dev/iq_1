@@ -963,6 +963,9 @@ if (paystack_mode() === 'mock') {
     preg_match('/name="_csrf" value="([^"]+)"/', $page, $cm);
     $dl = http('POST', "$base/handlers/invoice-download", ['_csrf' => $cm[1] ?? '', 'invoice' => $inv['id']]);
     check('the receipt downloads as a file', $dl['status'] === 200 && str_contains($dl['body'], (string) $inv['number']) && str_contains($dl['body'], 'Pro plan, 3 months'));
+    $vatRow = db_one('SELECT subtotal_minor, tax_minor, total_minor FROM bil_invoices WHERE id = ?', [$inv['id']]);
+    check('the invoice records the 7.5% VAT included in the price', (int) $vatRow['tax_minor'] === billing_vat_included((int) $vatRow['total_minor'])
+        && (int) $vatRow['subtotal_minor'] + (int) $vatRow['tax_minor'] === (int) $vatRow['total_minor'] && str_contains($dl['body'], 'Includes VAT (7.5%)'));
     $other = db_one("SELECT id FROM bil_invoices WHERE buyer_user_id <> ? AND status = 'paid' LIMIT 1", [auth_find_user_by_email('parent@demo.iqskool.test')['id']]);
     $dl2 = $other ? http('POST', "$base/handlers/invoice-download", ['_csrf' => $cm[1] ?? '', 'invoice' => $other['id']]) : ['body' => ''];
     check('someone else’s receipt cannot be downloaded', !str_contains($dl2['body'], '<!doctype html>'));
@@ -1145,6 +1148,19 @@ if ($localSite) {
             && db_one("SELECT 1 AS x FROM cns_consent_events WHERE consent_id = ? AND event = 'revoked'", [$consent['id']]) !== null);
     }
 }
+
+// 21. Foundation extras: two-child family on the Family bundle, consent trail, Termii delivery reports
+echo "Family household, consent trail, SMS delivery reports\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$fh = get('/parent')['body'];
+check('the two-child demo family sees both children with their bands', str_contains($fh, 'Chidi') && str_contains($fh, 'Zainab') && str_contains($fh, 'Junior Builders') && str_contains($fh, 'Teen Innovators'));
+check('both children are on the Family plan, ending soon', learner_plan(db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Zainab' AND user_id IS NULL")['id'])['product'] === 'bulk.family'
+    && str_contains(get('/account/billing')['body'], 'Family for Chidi'));
+$runKid = db_one('SELECT c.id FROM cns_consents c JOIN acc_users g ON g.id = c.guardian_user_id WHERE g.email = ? ORDER BY c.granted_at DESC LIMIT 1', [$parent]);
+check('adding a child records consent with a "granted" event', $runKid !== null && db_one("SELECT 1 AS x FROM cns_consent_events WHERE consent_id = ? AND event = 'granted'", [$runKid['id']]) !== null);
+$tw = http('POST', "$base/webhooks/termii", ['message_id' => 'x', 'status' => 'Delivered']);
+check('Termii delivery reports without a valid signature are rejected', $tw['status'] === 401);
 
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";

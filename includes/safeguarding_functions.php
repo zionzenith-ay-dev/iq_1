@@ -243,10 +243,9 @@ function sg_consent_revoke(array $staff, string $consentId, string $reason): arr
     if ($c === null || $c['revoked_at'] !== null) {
         return ['ok' => false, 'error' => t('safety.consent_missing')];
     }
-    db_tx(function () use ($staff, $consentId): void {
-        db_exec('UPDATE cns_consents SET revoked_at = UTC_TIMESTAMP(3) WHERE id = ? AND revoked_at IS NULL', [$consentId]);
-        db_exec("INSERT INTO cns_consent_events (id, consent_id, event, actor_user_id) VALUES (?, ?, 'revoked', ?)", [uuid7(), $consentId, $staff['id']]);
-    });
+    if (!db_tx(fn (): bool => consent_revoke($consentId, $staff['id']))) {
+        return ['ok' => false, 'error' => t('safety.consent_missing')];
+    }
     audit('safety.consent_revoked', 'staff', $staff['id'], 'consent', $consentId, ['learner' => $c['learner_id'], 'reason' => mb_substr($reason, 0, 200)]);
     return ['ok' => true];
 }

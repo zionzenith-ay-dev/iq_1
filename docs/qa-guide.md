@@ -67,8 +67,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | QA-02 | Money: paid, failed, repeated confirmation, bad signature, ledger balance, extend term | ✅ | 0.9 | `tests/Feature/BillingRulesTest.php` · `scripts/auth-smoke.php` |
 | QA-03 | Accessibility on every key page | ✅ | 0.5 | `scripts/a11y-check.js` |
 | QA-04 | Content validation for every live subject, course and EdNet course | ✅ | 1.1 | `tests/Unit/StudymateFunctionsTest.php` · `tests/Unit/TechkidsFunctionsTest.php` · `tests/Feature/CoursesAndCredentialsTest.php` |
-| QA-05 | Money still to test: refund, VAT, reminders, Family child limit, school seats | ☐ | 0.9 | `tests/Feature/BillingRulesTest.php` |
-| QA-06 | Privacy: export, deletion, consent revoke, retention | ☐ | 0.8 | `tests/Feature/Pages/` |
+| QA-05 | Money tests — built: refund (two-person rule), VAT, renewal reminders, failed-payment email, reconciliation; left: Family child limit, school seats | ◐ | 0.9 | `scripts/auth-smoke.php` · `tests/Unit/BillingFunctionsTest.php` |
+| QA-06 | Privacy tests — built: export, deletion request and cancel, consent withdrawal; left: retention | ◐ | 0.8 | `scripts/auth-smoke.php` · `tests/Unit/ConsentFunctionsTest.php` |
 | QA-07 | Regression pack as browser journeys | ☐ | L.1 | `tests/E2E/` |
 | QA-08 | Offline practice and sync without duplicates | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
 | QA-09 | Realtime reconnect, illegal moves, clocks | ☐ | 2.2 | `services/realtime/server.php` |

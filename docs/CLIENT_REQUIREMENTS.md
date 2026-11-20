@@ -636,6 +636,12 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-13 | Contact email: the site still uses `iqboom@bipnnov.com` until an IQSkool mailbox exists | Create the IQSkool mailbox, then update the site | M1 |
 | D-14 | Resource Hub own items: which items each plan includes and one-off prices | Include level eWorkbooks in Pro+, storybooks in Elite+, sell premium titles one-off | Month 6 |
 | D-15 | First Resource Hub affiliate partners (bookshops, kit sellers, software) and commission terms | Start with 3–5 partners that pass the privacy review | Month 6 |
+| D-16 | EdNet course prices (booked one at a time for 3, 6 or 12 months) | ₦5,000 for 3 months for educator, school-leader and management courses; ₦3,000 for parent, children's-home and special-needs courses ([billing.md §1](./billing.md)) | M1 |
+| D-17 | Live tutoring platform fee and tutor-subject royalty percentages | Fee 15% / 20% / 25% by tutor tier (Platinum / Gold / Silver); royalties as proposed in [billing.md](./billing.md) | M1 |
+| D-18 | Tutor payout method and tutor KYC | Paystack Transfers with KYC before the first payout | Month 3 |
+| D-19 | Group structure with Bipnov (one company with two brands, or two companies with a services agreement) | See [bipnov-vs-iqskool.md](./bipnov-vs-iqskool.md) | M1 |
+| D-20 | Data-sharing basis between the products (graduation hand-over at 18) | Consent at age 18 only | M2 |
+| D-21 | Do advertised consumer prices include VAT (7.5%)? Receipts currently show the VAT included in the price | Yes, VAT-inclusive (simplest for parents); confirm with the accountant | M1 |
 
 ---
 

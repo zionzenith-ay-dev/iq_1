@@ -114,18 +114,13 @@ function child_add(string $guardianId, array $input): array
         return ['ok' => false, 'errors' => $errors];
     }
     $learnerId = uuid7();
-    $policy = db_one("SELECT id FROM cns_policy_versions WHERE policy = 'children_privacy' ORDER BY published_at DESC LIMIT 1")
-        ?? db_one("SELECT id FROM cns_policy_versions WHERE policy = 'privacy' ORDER BY published_at DESC LIMIT 1");
     $orgId = '';
-    db_tx(function () use ($guardianId, $clean, $age, $secret, $learnerId, $policy, &$orgId): void {
+    db_tx(function () use ($guardianId, $clean, $age, $secret, $learnerId, &$orgId): void {
         $orgId = child_household_for($guardianId);
         db_exec('INSERT INTO prf_learner_profiles (id, org_id, pseudo_id, display_name, birth_year, birth_month, band) VALUES (?, ?, ?, ?, ?, ?, ?)',
             [$learnerId, $orgId, uuid7(), $clean['name'], $clean['birth_year'], $clean['birth_month'], auth_band((int) $age)]);
         db_exec("INSERT INTO prf_guardian_links (guardian_user_id, learner_id, relationship, is_primary) VALUES (?, ?, 'parent', 1)", [$guardianId, $learnerId]);
-        if ($policy !== null) {
-            db_exec("INSERT INTO cns_consents (id, org_id, learner_id, guardian_user_id, scope, policy_version_id, method, granted_at)
-                     VALUES (?, ?, ?, ?, 'account', ?, 'guardian_account', CURRENT_TIMESTAMP(3))", [uuid7(), $orgId, $learnerId, $guardianId, $policy['id']]);
-        }
+        consent_grant($learnerId, $orgId, $guardianId, 'guardian_account');
         db_exec('INSERT INTO acc_learner_logins (learner_id, org_id, method, secret_hash) VALUES (?, ?, ?, ?)',
             [$learnerId, $orgId, $clean['method'], password_hash($secret, PASSWORD_ARGON2ID)]);
         emit_event('learner.added', 'learner', $learnerId, ['band' => auth_band((int) $age), 'login' => $clean['method']], $orgId);

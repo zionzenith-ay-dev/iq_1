@@ -19,6 +19,8 @@ return [
         'mock' => env('APP_ENV', 'local') === 'local' && env('PAYSTACK_MOCK', '1') === '1',
     ],
     'invoice_prefix' => 'IQS',
+    // VAT 7.5% (Nigeria). Advertised prices include VAT: invoices record the VAT part of the total (docs/billing.md §4).
+    'vat_bps' => 750,
     // Live tutoring: platform fee by tutor tier (the rest is paid to the tutor monthly).
     'tutoring_fee_bps' => ['platinum' => 1500, 'gold' => 2000, 'silver' => 2500],
     'tutoring_rate_min_minor' => 1000000,          // ₦10,000 per month

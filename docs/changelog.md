@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Stage 1 (foundation) complete:**
+  - **Account pages:** profile, password change, optional two-step verification for every adult, notification choices, sign-ins with "sign out of other devices", data export, account deletion with a 14-day grace period; home pages for parents, teachers and schools.
+  - **Billing operations:** see each plan period on the billing page, switch renewal reminders off or on, extend or change plan, download receipts; reminders 14 and 3 days before a plan ends; an email when a payment fails; daily reconciliation; VAT (7.5%) shown on every receipt.
+  - **Admin and finance consoles:** users and staff roles, school verification, price book with history, feature switches, audit log search and export, role preview; finance overview, orders and refunds that need a second person to approve.
+  - **Safeguarding and support:** "Report a concern" for children and adults; a safeguarding queue with 1-hour, 4-hour and 24-hour targets and paging for urgent reports; case actions and incidents; consent look-up and withdrawal; a support desk with replies, notes and canned answers, account look-up and school onboarding.
+  - **Foundation extras:** one consent module with a granted/withdrawn trail; sign-in codes by email when an SMS can't be sent; Termii delivery reports; age-band names and descriptions; a two-child demo family on the Family bundle.
 - **StudyMate:** placement test that builds your roadmap; roadmaps that tick off as you learn; spaced review that brings questions back before you forget them.
 - **Assignments and rewards:** teachers set topics or modules for a class and see each learner's best score; learners see their work, XP, level and badges.
 - **ExamPrep mocks:** timed CBT practice that feels like the real thing (one question at a time, flags, autosave, server clock) with a report of what to revise.
@@ -23,6 +29,8 @@
 - **Class-code sign-in (step 0.7):** teachers create classes with join codes and add learners with picture passwords (school-agent consent); learners sign in at `/class-login` on any school device.
 
 ### Fixed
+- Money paid for something that could not be granted (for example a tutoring booking already paid on another invoice) is now booked as a refund due, so the ledger always balances and finance sees it.
+- A price changed twice in the same second no longer fails; new prices apply straight away.
 - `auth_decrypt()` returned an error instead of "no value" for damaged cipher text; dark-mode contrast of the pre-launch bar and form errors.
 - **CI on every pull request and push** (`.github/workflows/ci.yml`): syntax, architecture check, scaffold check, dependency audit, fresh MariaDB migrate and seed, data-dictionary check, PHPUnit, smoke and end-to-end journeys.
 - **Authorisation in one place:** `can()` checks role → relationship → entitlement → consent for StudyMate, TechKids, reports, billing and tutoring; minors need active guardian consent to study.

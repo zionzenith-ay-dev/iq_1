@@ -91,5 +91,5 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | RM-09 | PHPStan level 8, code style, gitleaks and Semgrep in CI | ☐ | L.1 | `.github/workflows/ci.yml` |
 | RM-10 | Docs drift check | ☐ | L.1 | `scripts/docs-drift.php` |
 | RM-11 | Automatic staging deploy from `main`; weekly production train | ☐ | L.1 | `infra/ansible/` |
-| RM-12 | Feature switch admin page | ☐ | 0.10 | `public/admin/features.php` · `public/handlers/admin-feature-toggle.php` |
+| RM-12 | Feature switch admin page (global and early access per organisation) | ✅ | 0.10 | `public/admin/features.php` · `public/handlers/admin-feature-toggle.php` |
 | RM-13 | Tagged semantic-version releases | ☐ | L.4 | `docs/changelog.md` |

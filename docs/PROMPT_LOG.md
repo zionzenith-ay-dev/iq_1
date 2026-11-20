@@ -316,6 +316,25 @@
 
 ---
 
+#### PL-021 — Group the files still needed into build stages; build Stage 1
+
+**Prompt:** now ensure you group the files needed into ideal stages for you, and create them for stage 1.
+
+**Interpretation and assumptions**
+- "Ideal stages" = an order to build the remaining planned files in, from foundation to ecosystem, chosen so each stage only needs what earlier stages built: 11 stages in `docs/ideal-file-set.md` §3 (`BUILD_STAGES` in `scripts/ideal-file-set.php`).
+- "Create them for stage 1" = build every Stage 1 file for real (not placeholders), with tests and journeys, in five pushes: 1a account pages and role homes (0.8); 1b billing operations (0.9); 1c admin and finance consoles (0.10); 1d safeguarding and support (0.10); 1e foundation extras.
+- Prepaid terms (ADR-020) change the meaning of the planned "subscription change/cancel" files: change plan = checkout for the same child; cancel = switch off renewal reminders (access runs to its end date).
+- Refunds follow a two-person rule (the requester can't approve). Admins see "Refunds to approve" in their sidebar.
+- Prices are treated as VAT-inclusive; invoices record the VAT part. Logged as decision D-21 for the accountant; D-16 to D-20 (already cited in other docs) were added to the decisions table.
+- `database/seeds/reference/bands.sql` was dropped from the plan: bands live in `config/bands.php` and there is no bands table.
+- Fixes found while testing: money for a line that couldn't be granted is booked as a refund due (the ledger always balances); same-second price changes; staff 2FA in journeys.
+
+**Verification:** PHPUnit 630+ tests; 21 journey sections in `scripts/auth-smoke.php` (about 90 new checks); accessibility 267 page views (light, dark, phone); architecture check; scaffold and every generated-doc check; CI after each push.
+
+**Outputs:** commits `314aac5` (stages), `04fa0dd` (1a), Stage 1b–1e commits; `docs/ideal-file-set.md` shows Stage 1 with no files left.
+
+---
+
 #### PL-020 — Student and tutor files for all activities; the ideal file set
 
 **Prompt:** now ensure you create all the needed student and tutor files for all activities, and then list all other files needed in the ideal doc. *(Clarified: build every learner and tutor activity that works on today's stack; keep the ones that need new servers as clear "coming" pages; write a new generated ideal-file-set doc.)*

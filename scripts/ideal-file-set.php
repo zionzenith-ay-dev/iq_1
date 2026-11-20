@@ -122,7 +122,7 @@ const BUILD_STAGES = [
 const STAGE1_EXTRAS = [
     'includes/consent_functions.php', 'includes/org_functions.php', 'tests/Unit/ConsentFunctionsTest.php', 'tests/Unit/OrgFunctionsTest.php',
     'templates/emails/otp.php', 'public/webhooks/termii.php', 'lang/en/admin.php', 'lang/en/parent.php', 'lang/en/school.php', 'lang/en/bands.php',
-    'database/seeds/reference/bands.sql', 'database/seeds/demo/household_two_children.sql',
+    'database/seeds/demo/household_two_children.sql',
 ];
 
 function stage_of(array $f): int
@@ -230,7 +230,7 @@ $md[] = '| Stage | Goal | Depends on | Files | Of which shells to finish |';
 $md[] = '|---|---|---|---|---|';
 foreach (BUILD_STAGES as $n => [$name, $goal, $deps]) {
     $files = $byStage[$n] ?? [];
-    $md[] = $row(["**$n. $name**", $goal, $deps, count($files), $count($files, 'shell') ?: '—']);
+    $md[] = $row(["**$n. $name**", $goal, $deps, $files === [] ? '✅ Done' : count($files), $count($files, 'shell') ?: '—']);
 }
 $md[] = $row(['**All stages**', '', '', '**' . array_sum(array_map('count', $byStage)) . '**', '']);
 $md[] = '';

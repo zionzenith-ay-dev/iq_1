@@ -37,7 +37,7 @@ dashboard_page('/learn', function (array $user): void {
         }
     } ?>
   <section class="panel panel--hero">
-    <div><p class="eyebrow"><?= e(t('learner.level', ['level' => $levelRow['name'] ?? $level])) ?> · <?= e((string) config("bands.{$profile['band']}.name")) ?></p>
+    <div><p class="eyebrow"><?= e(t('learner.level', ['level' => $levelRow['name'] ?? $level])) ?> · <?= e(t('bands.names.' . $profile['band'])) ?></p>
       <h2 class="panel__title"><?= e(t('learner.hello', ['name' => strtok((string) $profile['display_name'], ' ')])) ?></h2>
       <p class="muted"><?= e(t('learner.home_lead')) ?></p></div>
     <span class="chip chip--plan chip--<?= e($plan['tier']) ?>"><?= e(t('learner.plan', ['plan' => $plan['name']])) ?><?= $plan['expires_at'] ? ' · ' . e(t('learner.plan_until', ['date' => format_date($plan['expires_at'])])) : '' ?></span>

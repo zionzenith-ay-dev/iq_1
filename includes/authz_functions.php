@@ -64,7 +64,7 @@ function authz_has_consent(array $profile, string $scope = 'account'): bool
     if (authz_is_adult($profile)) {
         return true;
     }
-    return db_one('SELECT 1 AS x FROM cns_consents WHERE learner_id = ? AND scope = ? AND revoked_at IS NULL', [$profile['id'], $scope]) !== null;
+    return consent_active((string) $profile['id'], $scope) !== null;
 }
 
 /** May $user do $ability? See the file header for abilities and context keys. */
