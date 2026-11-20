@@ -36,4 +36,13 @@ return [
     'buy' => 'Buy', 'book' => 'Book this course', 'book_lead' => 'Choose how long you want access. Lessons, quizzes and the certificate are included.',
     'access_until' => 'Your access runs until {date}.', 'access_expired' => 'Your access to this course has ended. Book again to continue where you left off.',
     'buy_resource' => 'Buy for 3, 6 or 12 months', 'resource_for' => 'For', 'myself' => 'Myself',
+    // plan periods, reminders, plan changes, receipt download (step 0.9)
+    'periods' => 'Plans you pay for', 'periods_lead' => 'Plans are paid for 3, 6 or 12 months and never renew on their own. We email you 14 and 3 days before one ends.',
+    'period_line' => '{plan} for {name}', 'period_until' => 'Ends {date}', 'extended_until' => 'Already extended to {date}',
+    'reminders_on' => 'Reminders on', 'reminders_off' => 'Reminders off', 'stop_reminders' => 'Stop reminders', 'resume_reminders' => 'Turn reminders back on',
+    'reminders_stopped' => 'Reminders switched off for that plan. Access still runs to its end date.', 'reminders_resumed' => 'Reminders switched back on.',
+    'change_plan' => 'Change plan', 'change_to' => 'New plan', 'change_term' => 'For', 'change_go' => 'Continue to checkout',
+    'change_note' => 'A new plan starts when you pay. A higher plan applies straight away; the current plan keeps running to its end date.',
+    'change_invalid' => 'That plan change isn’t available. Choose a plan and term from the list.', 'download' => 'Download receipt',
+    'receipt_missing' => 'We couldn’t find that receipt.',
 ];

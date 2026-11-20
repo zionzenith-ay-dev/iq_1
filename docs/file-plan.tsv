@@ -432,6 +432,7 @@ database/migrations/185_create_sm_topic_progress.sql	migration	0	0.7	StudyMate p
 database/migrations/186_create_en_tutor_sessions.sql	migration	0	0.7	Scheduled live tutoring sessions
 database/migrations/187_create_mg_game_states.sql	migration	0	0.7	Live position of games against the computer
 database/migrations/188_alter_acc_users_sessions_deletion.sql	migration	0	0.7	Sign out everywhere; account deletion requests
+database/migrations/189_alter_bil_subscriptions_reminders.sql	migration	0	0.7	Renewal reminders sent per plan period
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)

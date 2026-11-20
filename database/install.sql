@@ -1896,3 +1896,8 @@ ALTER TABLE acc_users
   ADD COLUMN IF NOT EXISTS deletion_requested_at DATETIME(3) NULL,
   ADD COLUMN IF NOT EXISTS deletion_due_at DATETIME(3) NULL;
 
+-- 189_alter_bil_subscriptions_reminders
+ALTER TABLE bil_subscriptions
+  ADD COLUMN IF NOT EXISTS reminded_14_at DATETIME(3) NULL,
+  ADD COLUMN IF NOT EXISTS reminded_3_at DATETIME(3) NULL;
+

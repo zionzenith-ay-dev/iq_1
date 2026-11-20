@@ -79,7 +79,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 111 | 72 | 39 | 65% |
+| Form handlers (`/handlers/*`) | 111 | 75 | 36 | 68% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 0 | 159 | 0% |
 | Webhooks (`/webhooks/*`) | 6 | 1 | 5 | 17% |
 

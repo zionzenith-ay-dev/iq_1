@@ -26,12 +26,12 @@
 | Back-end functions (includes) | 59 | 41 | 0 | 18 | 0 | 69% |
 | Configuration | 14 | 11 | 0 | 3 | 0 | 79% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 188 | 126 | 0 | 62 | 0 | 67% |
+| Database migrations | 189 | 127 | 0 | 62 | 0 | 67% |
 | Documentation | 71 | 71 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 1 | 5 | 0 | 0 | 17% |
-| Form handlers | 111 | 72 | 0 | 39 | 0 | 65% |
+| Form handlers | 111 | 75 | 0 | 36 | 0 | 68% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -42,7 +42,7 @@
 | Repository root | 15 | 13 | 0 | 2 | 0 | 87% |
 | Safeguarding pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | School and club pages | 14 | 6 | 8 | 0 | 0 | 43% |
-| Scripts and scheduled jobs | 45 | 31 | 0 | 14 | 0 | 69% |
+| Scripts and scheduled jobs | 45 | 33 | 0 | 12 | 0 | 73% |
 | Seeds (reference and demo) | 29 | 25 | 0 | 4 | 0 | 86% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
@@ -51,11 +51,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
-| Templates and emails | 71 | 49 | 0 | 22 | 0 | 69% |
-| Tests | 164 | 34 | 0 | 130 | 0 | 21% |
+| Templates and emails | 71 | 51 | 0 | 20 | 0 | 72% |
+| Tests | 164 | 39 | 0 | 125 | 0 | 24% |
 | Translations | 95 | 21 | 0 | 74 | 0 | 22% |
 | Webhooks | 6 | 1 | 0 | 5 | 0 | 17% |
-| **All files** | **1557** | **870** | **100** | **587** | **0** | **56%** |
+| **All files** | **1558** | **883** | **100** | **575** | **0** | **57%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -82,7 +82,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 | Stage | Goal | Depends on | Files | Of which shells to finish |
 |---|---|---|---|---|
-| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 51 | 18 |
+| **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | 39 | 18 |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 81 | 17 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 15 | 3 |
@@ -93,9 +93,9 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 56 | 20 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **687** |  |
+| **All stages** |  |  | **675** |  |
 
-<details><summary><b>Stage 1 — Foundation complete</b> · 51 files</summary>
+<details><summary><b>Stage 1 — Foundation complete</b> · 39 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -108,18 +108,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `templates/emails/otp.php` | ⬜ Placeholder | 0.7 | Email template: otp |
 | `tests/Unit/ConsentFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/consent_functions.php |
 | `tests/Unit/OrgFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/org_functions.php |
-| `public/handlers/invoice-download.php` | ⬜ Placeholder | 0.9 | POST handler: invoice download |
-| `public/handlers/subscription-cancel.php` | ⬜ Placeholder | 0.9 | POST handler: subscription cancel |
-| `public/handlers/subscription-change.php` | ⬜ Placeholder | 0.9 | POST handler: subscription change |
-| `scripts/reconcile-payments.php` | ⬜ Placeholder | 0.9 | Daily payment reconciliation |
-| `scripts/renewals.php` | ⬜ Placeholder | 0.9 | Renewal reminders before each term ends |
-| `templates/emails/payment-failed.php` | ⬜ Placeholder | 0.9 | Email template: payment-failed |
-| `templates/emails/renewal-reminder.php` | ⬜ Placeholder | 0.9 | Email template: renewal-reminder |
-| `tests/Feature/Pages/Checkout_IndexPageTest.php` | ⬜ Placeholder | 0.9 | Feature test for /checkout |
-| `tests/Feature/Pages/Checkout_ReturnPageTest.php` | ⬜ Placeholder | 0.9 | Feature test for /checkout/return |
-| `tests/Unit/BillingFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/billing_functions.php |
-| `tests/Unit/CatalogFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/catalog_functions.php |
-| `tests/Unit/PaystackFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/payments/paystack_functions.php |
 | `includes/safeguarding_functions.php` | ⬜ Placeholder | 0.10 | Reports, moderation queue, cases |
 | `includes/support_functions.php` | ⬜ Placeholder | 0.10 | Tickets |
 | `public/admin/audit.php` | 🟦 Shell | 0.10 | Audit log |
@@ -1114,7 +1102,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 62 still needed of 188</summary>
+<details><summary><b>Database migrations</b> — 62 still needed of 189</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1208,7 +1196,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 39 still needed of 111</summary>
+<details><summary><b>Form handlers</b> — 36 still needed of 111</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1221,9 +1209,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `public/handlers/safety-report.php` | ⬜ Placeholder | 0.10 | POST handler: safety report |
 | `public/handlers/support-reply.php` | ⬜ Placeholder | 0.10 | POST handler: support reply |
 | `public/handlers/newsletter-subscribe.php` | ⬜ Placeholder | 0.6 | POST handler: newsletter subscribe |
-| `public/handlers/invoice-download.php` | ⬜ Placeholder | 0.9 | POST handler: invoice download |
-| `public/handlers/subscription-cancel.php` | ⬜ Placeholder | 0.9 | POST handler: subscription cancel |
-| `public/handlers/subscription-change.php` | ⬜ Placeholder | 0.9 | POST handler: subscription change |
 | `public/handlers/content-approve.php` | ⬜ Placeholder | 1.1 | POST handler: content approve |
 | `public/handlers/content-publish.php` | ⬜ Placeholder | 1.1 | POST handler: content publish |
 | `public/handlers/content-save-draft.php` | ⬜ Placeholder | 1.1 | POST handler: content save draft |
@@ -1379,7 +1364,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 14 still needed of 45</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 12 still needed of 45</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1387,8 +1372,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `scripts/docs-drift.php` | ⬜ Placeholder | 0.3 | CI: generated docs up to date |
 | `scripts/retention-cleanup.php` | ⬜ Placeholder | 0.4 | Retention and anonymisation |
 | `scripts/docs-pages.php` | ⬜ Placeholder | 0.6 | Generate docs/page-features.md from page headers |
-| `scripts/reconcile-payments.php` | ⬜ Placeholder | 0.9 | Daily payment reconciliation |
-| `scripts/renewals.php` | ⬜ Placeholder | 0.9 | Renewal reminders before each term ends |
 | `scripts/docs-workflow.php` | ⬜ Placeholder | 1.1 | Generate workflow diagrams and sitemap |
 | `scripts/partition-maintenance.php` | ⬜ Placeholder | 1.2 | Add next month's partitions; archive old |
 | `scripts/analytics-nightly.php` | ⬜ Placeholder | 1.4 | Analytics summaries and item stats |
@@ -1505,7 +1488,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Templates and emails</b> — 22 still needed of 71</summary>
+<details><summary><b>Templates and emails</b> — 20 still needed of 71</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1525,8 +1508,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `templates/partials/tabs.php` | ⬜ Placeholder | 0.5 | Partial: tabs |
 | `templates/partials/toast.php` | ⬜ Placeholder | 0.5 | Partial: toast |
 | `templates/emails/otp.php` | ⬜ Placeholder | 0.7 | Email template: otp |
-| `templates/emails/payment-failed.php` | ⬜ Placeholder | 0.9 | Email template: payment-failed |
-| `templates/emails/renewal-reminder.php` | ⬜ Placeholder | 0.9 | Email template: renewal-reminder |
 | `templates/emails/weekly-report.php` | ⬜ Placeholder | 1.5 | Email template: weekly-report |
 | `templates/emails/assignment-new.php` | ⬜ Placeholder | 1.7 | Email template: assignment-new |
 | `templates/emails/certificate-issued.php` | ⬜ Placeholder | 2.4 | Email template: certificate-issued |
@@ -1534,7 +1515,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 130 still needed of 164</summary>
+<details><summary><b>Tests</b> — 125 still needed of 164</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1615,11 +1596,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/E2E/signup-consent-pay.spec.js` | ⬜ Placeholder | 0.9 | Playwright journey: signup-consent-pay |
 | `tests/Feature/Api/Api_V1_BillingApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/billing/* |
 | `tests/Feature/Api/Api_V1_CatalogApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/catalog/* |
-| `tests/Feature/Pages/Checkout_IndexPageTest.php` | ⬜ Placeholder | 0.9 | Feature test for /checkout |
-| `tests/Feature/Pages/Checkout_ReturnPageTest.php` | ⬜ Placeholder | 0.9 | Feature test for /checkout/return |
-| `tests/Unit/BillingFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/billing_functions.php |
-| `tests/Unit/CatalogFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/catalog_functions.php |
-| `tests/Unit/PaystackFunctionsTest.php` | ⬜ Placeholder | 0.9 | Unit tests for includes/payments/paystack_functions.php |
 | `tests/Unit/ContentFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/content_functions.php |
 | `tests/Unit/CurriculumFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/curriculum_functions.php |
 | `tests/E2E/studymate-practice.spec.js` | ⬜ Placeholder | 1.2 | Playwright journey: studymate-practice |
@@ -1774,7 +1750,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 0.5 | 17 | — |
 | 0.6 | 46 | — |
 | 0.7 | 48 | — |
-| 0.9 | 23 | — |
+| 0.9 | 11 | — |
 | 0.10 | 37 | 18 |
 | 1.1 | 29 | 7 |
 | 1.2 | 17 | 1 |

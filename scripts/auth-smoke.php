@@ -939,6 +939,53 @@ if (db_available()) {
     check('the school home shows counts and staff', str_contains($sch = get('/school')['body'], 'Your school') && (str_contains($sch, 'Learners in classes') || str_contains($sch, 'administrator of a school')));
 }
 
+// 18. Billing operations (step 0.9): plan periods, reminders on/off, plan change, receipt download, renewal emails, failed payments
+if (paystack_mode() === 'mock') {
+    echo "Billing operations\n";
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    $ada = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
+    $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada]]);
+    $ret = (string) pay_redirect($r['location']);
+    $ref = (string) preg_replace('/.*reference=([^&]+).*/', '$1', $ret);
+    $inv = db_one('SELECT id, number FROM bil_invoices WHERE checkout_ref = ?', [$ref]);
+    $sub = db_one('SELECT id, current_period_end FROM bil_subscriptions WHERE provider_ref = ?', [$ref]);
+    check('the paid plan is listed with its end date and reminders on', $sub !== null && str_contains($b = get('/account/billing')['body'], 'Plans you pay for') && str_contains($b, 'Reminders on'));
+    submit('/account/billing', '/handlers/subscription-cancel', ['subscription' => $sub['id'] ?? '', 'action' => 'stop']);
+    check('reminders can be switched off (access unchanged)', (int) db_one('SELECT cancel_at_period_end AS c FROM bil_subscriptions WHERE id = ?', [$sub['id']])['c'] === 1 && learner_plan($ada)['tier'] === 'pro');
+    submit('/account/billing', '/handlers/subscription-cancel', ['subscription' => $sub['id'], 'action' => 'resume']);
+    check('and back on', (int) db_one('SELECT cancel_at_period_end AS c FROM bil_subscriptions WHERE id = ?', [$sub['id']])['c'] === 0);
+    $ch = submit('/account/billing', '/handlers/subscription-change', ['subscription' => $sub['id'], 'code' => 'plan.elite', 'months' => 6]);
+    check('changing plan goes to checkout for the same child', str_contains((string) $ch['location'], 'code=plan.elite') && str_contains((string) $ch['location'], rawurlencode($ada)));
+    $bad = submit('/account/billing', '/handlers/subscription-change', ['subscription' => $sub['id'], 'code' => 'plan.free', 'months' => 6]);
+    check('an invalid plan change is refused', str_ends_with((string) $bad['location'], '/account/billing'));
+    $page = get('/account/billing?invoice=' . $inv['id'])['body'];
+    preg_match('/name="_csrf" value="([^"]+)"/', $page, $cm);
+    $dl = http('POST', "$base/handlers/invoice-download", ['_csrf' => $cm[1] ?? '', 'invoice' => $inv['id']]);
+    check('the receipt downloads as a file', $dl['status'] === 200 && str_contains($dl['body'], (string) $inv['number']) && str_contains($dl['body'], 'Pro plan, 3 months'));
+    $other = db_one("SELECT id FROM bil_invoices WHERE buyer_user_id <> ? AND status = 'paid' LIMIT 1", [auth_find_user_by_email('parent@demo.iqskool.test')['id']]);
+    $dl2 = $other ? http('POST', "$base/handlers/invoice-download", ['_csrf' => $cm[1] ?? '', 'invoice' => $other['id']]) : ['body' => ''];
+    check('someone else’s receipt cannot be downloaded', !str_contains($dl2['body'], '<!doctype html>'));
+    $end = (string) $sub['current_period_end'];
+    billing_send_renewal_reminders(gmdate('Y-m-d H:i:s', strtotime("$end UTC") - 10 * 86400));
+    $row = db_one('SELECT reminded_14_at, reminded_3_at FROM bil_subscriptions WHERE id = ?', [$sub['id']]);
+    check('the 14-day renewal reminder is emailed once', $row['reminded_14_at'] !== null && $row['reminded_3_at'] === null && mail_link('parent@demo.iqskool.test', '/account/billing') !== null);
+    $again = db_one('SELECT reminded_14_at FROM bil_subscriptions WHERE id = ?', [$sub['id']])['reminded_14_at'];
+    billing_send_renewal_reminders(gmdate('Y-m-d H:i:s', strtotime("$end UTC") - 9 * 86400));
+    check('re-running does not send it again', db_one('SELECT reminded_14_at FROM bil_subscriptions WHERE id = ?', [$sub['id']])['reminded_14_at'] === $again);
+    submit('/account/billing', '/handlers/subscription-cancel', ['subscription' => $sub['id'], 'action' => 'stop']);
+    billing_send_renewal_reminders(gmdate('Y-m-d H:i:s', strtotime("$end UTC") - 2 * 86400));
+    check('no 3-day reminder after reminders were switched off', db_one('SELECT reminded_3_at FROM bil_subscriptions WHERE id = ?', [$sub['id']])['reminded_3_at'] === null);
+    $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada]]);
+    $ret = (string) pay_redirect($r['location'], false);
+    get(local($ret));
+    $failedInv = db_one('SELECT id FROM bil_invoices WHERE checkout_ref = ?', [(string) preg_replace('/.*reference=([^&]+).*/', '$1', $ret)]);
+    check('a failed payment emails the buyer once', (int) db_one("SELECT COUNT(*) AS n FROM aud_audit_log WHERE action = 'billing.payment_failed' AND target_id = ?", [$failedInv['id'] ?? ''])['n'] === 1);
+    $rec = billing_reconcile();
+    check('reconciliation runs and the ledger balances', is_array($rec['problems']) && !array_filter($rec['problems'], fn ($p) => str_contains($p, 'out of balance')));
+    db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan'", [$ada]);   // keep Ada on Free for the demo (local test data only)
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

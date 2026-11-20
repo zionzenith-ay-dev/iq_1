@@ -12,6 +12,7 @@ dashboard_page('/account/billing', function (array $user): void {
     if ($inv !== null): ?>
       <section class="panel receipt">
         <p class="no-print"><a href="/account/billing">← <?= e(t('billing.back')) ?></a> <button class="btn btn--secondary btn--sm" type="button" data-print><?= e(t('billing.print')) ?></button></p>
+        <form method="post" action="/handlers/invoice-download" class="no-print form-actions"><?= csrf_field() ?><input type="hidden" name="invoice" value="<?= e($inv['id']) ?>"><button class="btn btn--secondary btn--sm" type="submit"><?= e(t('billing.download')) ?></button></form>
         <p class="eyebrow">IQSkool</p>
         <h2 class="panel__title"><?= e(t('billing.receipt', ['number' => $inv['number']])) ?></h2>
         <p class="muted"><?= e(format_date((string) ($inv['paid_at'] ?? $inv['issued_at']))) ?> · <span class="chip"><?= e(t('billing.statuses.' . $inv['status'])) ?></span> · <?= e($user['name']) ?></p>
@@ -23,7 +24,36 @@ dashboard_page('/account/billing', function (array $user): void {
       </section>
     <?php return; endif;
     $access = billing_active_access($user['id']);
-    $invoices = billing_invoices_for($user['id']); ?>
+    $invoices = billing_invoices_for($user['id']);
+    $periods = billing_plan_periods($user['id']);
+    $plans = ['plan.pro' => 'Pro', 'plan.elite' => 'Elite', 'plan.genius' => 'Genius']; ?>
+  <?php if ($periods !== []): ?>
+  <section class="panel">
+    <h2 class="panel__title"><?= icon('calendar') ?> <?= e(t('billing.periods')) ?></h2>
+    <p class="muted"><?= e(t('billing.periods_lead')) ?></p>
+    <ul class="list-plain"><?php foreach ($periods as $p): $off = (int) $p['cancel_at_period_end'] === 1; $extended = $p['plan_until'] !== null && $p['plan_until'] > $p['current_period_end']; ?>
+      <li class="row-card">
+        <span><strong><?= e(t('billing.period_line', ['plan' => $p['name'], 'name' => (string) $p['learner_name']])) ?></strong>
+          <br><small class="muted"><?= e(t('billing.period_until', ['date' => format_date($p['current_period_end'])])) ?>
+          · <?= e($extended ? t('billing.extended_until', ['date' => format_date((string) $p['plan_until'])]) : t($off ? 'billing.reminders_off' : 'billing.reminders_on')) ?></small></span>
+        <span class="row-card__actions">
+          <form method="post" action="/handlers/subscription-cancel"><?= csrf_field() ?><input type="hidden" name="subscription" value="<?= e($p['id']) ?>">
+            <button class="btn btn--secondary btn--sm" type="submit" name="action" value="<?= $off ? 'resume' : 'stop' ?>"><?= e(t($off ? 'billing.resume_reminders' : 'billing.stop_reminders')) ?></button></form>
+          <a class="btn btn--primary btn--sm" href="/checkout?<?= e(http_build_query(['type' => 'plan', 'code' => $p['code'], 'months' => (int) $p['months'], 'learner' => [$p['learner_id']]])) ?>"><?= e(t('billing.renew')) ?></a>
+        </span>
+        <details class="row-card__more"><summary><?= e(t('billing.change_plan')) ?></summary>
+          <form class="form" method="post" action="/handlers/subscription-change"><?= csrf_field() ?><input type="hidden" name="subscription" value="<?= e($p['id']) ?>">
+            <div class="field"><label class="field__label" for="code-<?= e($p['id']) ?>"><?= e(t('billing.change_to')) ?></label>
+              <select class="field__input" id="code-<?= e($p['id']) ?>" name="code"><?php foreach ($plans as $code => $label): ?><option value="<?= e($code) ?>"<?= $code === $p['code'] ? ' selected' : '' ?>><?= e($label) ?></option><?php endforeach; ?></select></div>
+            <div class="field"><label class="field__label" for="months-<?= e($p['id']) ?>"><?= e(t('billing.change_term')) ?></label>
+              <select class="field__input" id="months-<?= e($p['id']) ?>" name="months"><?php foreach (billing_terms() as $m): ?><option value="<?= (int) $m ?>"><?= e(t('billing.terms.' . $m)) ?></option><?php endforeach; ?></select></div>
+            <p class="field__hint"><?= e(t('billing.change_note')) ?></p>
+            <button class="btn btn--primary btn--sm" type="submit"><?= e(t('billing.change_go')) ?></button>
+          </form></details>
+      </li>
+    <?php endforeach; ?></ul>
+  </section>
+  <?php endif; ?>
   <section class="panel">
     <h2 class="panel__title"><?= icon('check') ?> <?= e(t('billing.active_access')) ?></h2>
     <?php if ($access === []): ?><p class="muted"><?= e(t('billing.none_active')) ?></p><?php endif; ?>

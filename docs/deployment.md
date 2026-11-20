@@ -65,6 +65,8 @@ Cloudflare in front (Full Strict TLS, origin certificates). Email domain with SP
 | `scripts/credential-expiry.php` | Daily | Worker server |
 | `scripts/backup.sh` | Nightly 01:30 WAT; restore test monthly | Database server |
 
+Renewal reminders go 14 and 3 days before a prepaid plan ends, once each (`bil_subscriptions.reminded_14_at` / `reminded_3_at`), so the hourly run is safe. Reconciliation exits 2 when it finds a problem (unbalanced ledger, paid but unfulfilled, refund due, failed webhook) so the cron wrapper alerts finance.
+
 ## Build map
 
 How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
@@ -79,7 +81,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | DP-06 | Monthly royalties run | ✅ | 4.1 | `scripts/royalties-run.php` |
 | DP-07 | Release layout with `current` symlink, rolling switch and rollback (Ansible) | ☐ | L.1 | `infra/ansible/` |
 | DP-08 | Nightly encrypted backups and monthly restore test | ☐ | L.1 | `scripts/backup.sh` · `docs/runbooks/restore-backup.md` |
-| DP-09 | Hourly renewal reminders and daily reconciliation | ☐ | 0.9 | `scripts/renewals.php` · `scripts/reconcile-payments.php` |
+| DP-09 | Hourly renewal reminders and daily reconciliation | ✅ | 0.9 | `scripts/renewals.php` · `scripts/reconcile-payments.php` |
 | DP-10 | Outbox relay and notification workers (Supervisor) | ☐ | 1.4 | `services/workers/outbox_relay.php` · `services/workers/notifications_sender.php` |
 | DP-11 | Weekly parent report and nightly analytics | ☐ | 1.5 | `scripts/weekly-parent-report.php` · `scripts/analytics-nightly.php` |
 | DP-12 | Content packs nightly and on publish | ☐ | 1.6 | `scripts/build-content-packs.php` |

@@ -183,6 +183,10 @@ a.card:hover { border-color: var(--c-primary); }
 .form-actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); margin-top: var(--sp-4); }
 .inline-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--sp-3); align-items: end; margin-top: var(--sp-4); }
 .row-card--block { display: block; }
+.row-card__more { flex-basis: 100%; }
+.row-card__more > summary { cursor: pointer; color: var(--c-primary-strong); }
+.row-card__more .form { margin-top: var(--sp-3); max-width: 28rem; }
+.row-card__actions { display: flex; flex-wrap: wrap; gap: var(--sp-2); align-items: center; }
 .chips .chip { margin-bottom: var(--sp-1); }
 
 /* --- EdNet courses and certificates (step 2.4) ------------------------------------------------------------------- */

@@ -224,7 +224,9 @@ function billing_confirm(string $reference): string
     }
     if ($v['status'] !== 'success') {
         if (in_array($v['status'], ['failed', 'abandoned', 'reversed'], true)) {
-            db_exec("UPDATE bil_payments SET status = 'failed' WHERE provider = 'paystack' AND provider_ref = ? AND status = 'pending'", [$reference]);
+            if (db_exec("UPDATE bil_payments SET status = 'failed' WHERE provider = 'paystack' AND provider_ref = ? AND status = 'pending'", [$reference]) > 0) {
+                billing_payment_failed_notify($invoice);   // once: only the call that marks it failed sends the email
+            }
             return 'failed';
         }
         return 'pending';
@@ -254,6 +256,13 @@ function billing_confirm(string $reference): string
         $entries = [['cash:paystack', (int) $invoice['total_minor']], ['revenue:sales', -$platform]];
         if ($tutor > 0) {
             $entries[] = ['payable:tutors', -$tutor];
+        }
+        // Money for a line that could not be granted (e.g. a tutoring booking already paid on another invoice) is owed
+        // back to the buyer: book it so the ledger balances, and flag it for finance (reconciliation lists it).
+        $unallocated = (int) $invoice['total_minor'] - $platform - $tutor;
+        if ($unallocated > 0) {
+            $entries[] = ['payable:refunds', -$unallocated];
+            audit('billing.refund_due', 'system', null, 'invoice', $invoice['id'], ['amount' => $unallocated], $invoice['org_id']);
         }
         foreach ($entries as [$account, $amount]) {
             if ($amount !== 0) {
@@ -454,4 +463,190 @@ function billing_webhook_done(string $provider, string $eventId, ?string $error 
     $error === null
         ? db_exec('UPDATE bil_provider_events SET processed_at = CURRENT_TIMESTAMP(3) WHERE provider = ? AND provider_event_id = ?', [$provider, $eventId])
         : db_exec('UPDATE bil_provider_events SET error = ? WHERE provider = ? AND provider_event_id = ?', [mb_substr($error, 0, 500), $provider, $eventId]);
+}
+
+// --- billing operations (step 0.9): plans and reminders, renewal reminders, failed payments, reconciliation -------
+
+const BILLING_REMINDER_DAYS = [14, 3];
+
+/**
+ * Plan periods the user paid for that have not ended, newest end first: learner, plan, end date, whether reminders
+ * are on, and whether a later purchase already extends it.
+ * @return list<array>
+ */
+function billing_plan_periods(string $userId): array
+{
+    return db_all("SELECT s.id, s.current_period_start, s.current_period_end, s.cancel_at_period_end, si.learner_id, p.code, p.name, p.tier, pr.interval_count AS months,
+                          lp.display_name AS learner_name,
+                          (SELECT MAX(e.expires_at) FROM bil_entitlements e WHERE e.learner_id = si.learner_id AND e.feature = 'plan'
+                             AND JSON_VALUE(e.limits, '$.product') = p.code) AS plan_until
+                   FROM bil_subscriptions s
+                   JOIN bil_invoices i ON i.checkout_ref = s.provider_ref AND i.status = 'paid'
+                   JOIN bil_subscription_items si ON si.subscription_id = s.id
+                   JOIN cat_prices pr ON pr.id = si.price_id JOIN cat_products p ON p.id = pr.product_id
+                   LEFT JOIN prf_learner_profiles lp ON lp.id = si.learner_id
+                   WHERE i.buyer_user_id = ? AND s.status = 'active' AND s.current_period_end > UTC_TIMESTAMP()
+                   ORDER BY s.current_period_end DESC LIMIT 50", [$userId]);
+}
+
+/** One plan period, only if this user paid for it. */
+function billing_plan_period(string $userId, string $subscriptionId): ?array
+{
+    foreach (billing_plan_periods($userId) as $p) {
+        if ($p['id'] === $subscriptionId) {
+            return $p;
+        }
+    }
+    return null;
+}
+
+/**
+ * Prepaid terms have nothing to cancel: "stop" switches off the renewal reminders for a period (access still runs to
+ * its end date), "resume" switches them back on. Audited.
+ */
+function billing_reminders_set(array $user, string $subscriptionId, bool $on): bool
+{
+    $p = billing_plan_period($user['id'], $subscriptionId);
+    if ($p === null) {
+        return false;
+    }
+    db_exec('UPDATE bil_subscriptions SET cancel_at_period_end = ?, version = version + 1 WHERE id = ?', [$on ? 0 : 1, $subscriptionId]);
+    audit($on ? 'billing.reminders_on' : 'billing.reminders_off', 'user', $user['id'], 'subscription', $subscriptionId, ['plan' => $p['code']]);
+    return true;
+}
+
+/**
+ * Where "change plan" goes: checkout for the new plan and term, for the same child. The new plan starts when it is paid
+ * (the higher tier applies at once); the old one runs to its end date. Null when the plan or term is not on sale.
+ */
+function billing_change_url(array $user, string $subscriptionId, string $code, int $months): ?string
+{
+    $p = billing_plan_period($user['id'], $subscriptionId);
+    if ($p === null || $p['learner_id'] === null || !in_array($code, ['plan.pro', 'plan.elite', 'plan.genius'], true)
+        || !in_array($months, billing_terms(), true) || billing_price($code, $months) === null) {
+        return null;
+    }
+    return '/checkout?' . http_build_query(['type' => 'plan', 'code' => $code, 'months' => $months, 'learner' => [$p['learner_id']]]);
+}
+
+/**
+ * Send renewal reminders 14 and 3 days before a plan period ends (or later if a run was missed), once each, grouped
+ * into one email per buyer and end date. Skipped when reminders are off, the plan was already extended, or the buyer
+ * switched renewal emails off. Returns the number of emails sent.
+ */
+function billing_send_renewal_reminders(?string $nowUtc = null): int
+{
+    $now = $nowUtc ?? gmdate('Y-m-d H:i:s');
+    $groups = [];
+    foreach (BILLING_REMINDER_DAYS as $days) {
+        $col = $days === 14 ? 'reminded_14_at' : 'reminded_3_at';
+        $rows = db_all("SELECT s.id, s.current_period_end, i.buyer_user_id, si.learner_id, p.code, p.name, lp.display_name AS learner_name
+                        FROM bil_subscriptions s
+                        JOIN bil_invoices i ON i.checkout_ref = s.provider_ref AND i.status = 'paid'
+                        JOIN bil_subscription_items si ON si.subscription_id = s.id
+                        JOIN cat_prices pr ON pr.id = si.price_id JOIN cat_products p ON p.id = pr.product_id
+                        LEFT JOIN prf_learner_profiles lp ON lp.id = si.learner_id
+                        WHERE s.status = 'active' AND s.cancel_at_period_end = 0 AND s.$col IS NULL
+                          AND s.current_period_end > ? AND s.current_period_end <= DATE_ADD(?, INTERVAL $days DAY)
+                          AND NOT EXISTS (SELECT 1 FROM bil_entitlements e WHERE e.learner_id = si.learner_id AND e.feature = 'plan'
+                                          AND JSON_VALUE(e.limits, '$.product') = p.code AND e.expires_at > s.current_period_end)", [$now, $now]);   // sql: fixed fragment
+        foreach ($rows as $r) {
+            if ($days === 14 && strtotime($r['current_period_end'] . ' UTC') - strtotime($now . ' UTC') <= 3 * 86400) {
+                db_exec('UPDATE bil_subscriptions SET reminded_14_at = ? WHERE id = ?', [$now, $r['id']]);   // too late for the 14-day one; the 3-day one covers it
+                continue;
+            }
+            $key = $r['buyer_user_id'] . '|' . substr($r['current_period_end'], 0, 10);
+            $groups[$key]['rows'][] = $r + ['col' => $col];
+        }
+    }
+    $sent = 0;
+    foreach ($groups as $g) {
+        $first = $g['rows'][0];
+        $buyer = auth_find_user($first['buyer_user_id']);
+        $wants = $buyer !== null && $buyer['status'] === 'active' && account_wants($buyer['id'], 'renewals', 'email');
+        if ($wants) {
+            $daysLeft = max(1, (int) ceil((strtotime($first['current_period_end'] . ' UTC') - strtotime($now . ' UTC')) / 86400));
+            $items = array_values(array_unique(array_map(fn ($r) => $r['name'] . ' — ' . ($r['learner_name'] ?? ''), $g['rows'])));
+            if (mail_send_template((string) $buyer['email'], 'renewal-reminder', ['name' => $buyer['display_name'], 'days' => $daysLeft,
+                'date' => format_date($first['current_period_end']), 'items' => $items, 'url' => url('/account/billing')])) {
+                $sent++;
+            }
+        }
+        foreach ($g['rows'] as $r) {
+            db_exec("UPDATE bil_subscriptions SET {$r['col']} = ? WHERE id = ?", [$now, $r['id']]);   // sql: fixed fragment
+        }
+    }
+    return $sent;
+}
+
+/** Tell the buyer a payment did not go through (called once, when a pending payment is first marked failed). */
+function billing_payment_failed_notify(array $invoice): void
+{
+    $buyer = $invoice['buyer_user_id'] ? auth_find_user($invoice['buyer_user_id']) : null;
+    if ($buyer === null) {
+        return;
+    }
+    mail_send_template((string) $buyer['email'], 'payment-failed', ['name' => $buyer['display_name'], 'number' => $invoice['number'],
+        'total' => format_money((int) $invoice['total_minor']), 'url' => url('/account/billing')]);
+    audit('billing.payment_failed', 'system', null, 'invoice', $invoice['id'], ['total' => (int) $invoice['total_minor']], $invoice['org_id']);
+}
+
+/**
+ * Daily reconciliation. Re-checks pending payments with Paystack (missed webhooks and closed tabs), then looks for
+ * problems: paid invoices without a succeeded payment, ledger transactions that don't balance, paid lines not
+ * fulfilled, and webhook events that failed. Returns counts and the problems found (empty list = all good).
+ * @return array{checked:int, confirmed:int, failed:int, problems:list<string>}
+ */
+function billing_reconcile(int $maxAgeDays = 7): array
+{
+    $out = ['checked' => 0, 'confirmed' => 0, 'failed' => 0, 'problems' => []];
+    $pending = db_all("SELECT provider_ref FROM bil_payments WHERE provider = 'paystack' AND status = 'pending'
+                       AND created_at < UTC_TIMESTAMP() - INTERVAL 15 MINUTE AND created_at > UTC_TIMESTAMP() - INTERVAL ? DAY", [$maxAgeDays]);
+    foreach ($pending as $p) {
+        $out['checked']++;
+        $r = billing_confirm((string) $p['provider_ref']);
+        if ($r === 'paid') {
+            $out['confirmed']++;
+        } elseif ($r === 'failed') {
+            $out['failed']++;
+        } elseif ($r === 'mismatch') {
+            $out['problems'][] = "amount mismatch on payment {$p['provider_ref']}";
+        }
+    }
+    foreach (db_all("SELECT i.number FROM bil_invoices i WHERE i.status = 'paid' AND i.total_minor > 0
+                     AND NOT EXISTS (SELECT 1 FROM bil_payments p WHERE p.invoice_id = i.id AND p.status = 'succeeded')") as $r) {
+        $out['problems'][] = "invoice {$r['number']} is paid but has no succeeded payment";
+    }
+    foreach (db_all('SELECT txn_id, SUM(amount_minor) AS s FROM bil_ledger_entries GROUP BY txn_id HAVING SUM(amount_minor) <> 0 LIMIT 50') as $r) {
+        $out['problems'][] = "ledger transaction {$r['txn_id']} is out of balance by {$r['s']}";
+    }
+    foreach (db_all("SELECT i.number, COUNT(*) AS n FROM bil_invoice_lines l JOIN bil_invoices i ON i.id = l.invoice_id
+                     WHERE i.status = 'paid' AND l.fulfilled_at IS NULL GROUP BY i.number") as $r) {
+        $out['problems'][] = "invoice {$r['number']} is paid but {$r['n']} line(s) were not fulfilled";
+    }
+    foreach (db_all("SELECT i.number, -SUM(le.amount_minor) AS owed FROM bil_ledger_entries le JOIN bil_invoices i ON i.id = le.source_id
+                     WHERE le.account = 'payable:refunds' AND le.source_type = 'invoice' GROUP BY i.number HAVING SUM(le.amount_minor) < 0") as $r) {
+        $out['problems'][] = "invoice {$r['number']}: " . format_money((int) $r['owed']) . ' was paid for something that could not be granted — refund due';
+    }
+    foreach (db_all("SELECT provider, provider_event_id, error FROM bil_provider_events WHERE error IS NOT NULL AND processed_at IS NULL
+                     AND received_at > UTC_TIMESTAMP() - INTERVAL ? DAY", [$maxAgeDays]) as $r) {
+        $out['problems'][] = "webhook {$r['provider']}:{$r['provider_event_id']} failed: {$r['error']}";
+    }
+    return $out;
+}
+
+/** A receipt as a standalone HTML document for download (no scripts, no external files). */
+function billing_receipt_document(array $invoice, string $buyerName): string
+{
+    $rows = '';
+    foreach ($invoice['lines'] as $l) {
+        $rows .= '<tr><td>' . e($l['description']) . '</td><td>' . ((int) $l['amount_minor'] > 0 ? e(format_money((int) $l['amount_minor'])) : '') . "</td></tr>\n";
+    }
+    $date = format_date((string) ($invoice['paid_at'] ?? $invoice['issued_at']));
+    return "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>" . e(t('billing.receipt', ['number' => $invoice['number']])) . "</title></head><body>\n"
+        . '<h1>IQSkool — ' . e(t('billing.receipt', ['number' => $invoice['number']])) . "</h1>\n"
+        . '<p>' . e($date) . ' · ' . e(t('billing.statuses.' . $invoice['status'])) . ' · ' . e($buyerName) . "</p>\n"
+        . '<table><thead><tr><th>' . e(t('billing.item')) . '</th><th>' . e(t('billing.amount')) . "</th></tr></thead><tbody>\n" . $rows
+        . '<tr><th>' . e(t('billing.total')) . '</th><th>' . e(format_money((int) $invoice['total_minor'])) . "</th></tr></tbody></table>\n"
+        . '<p>' . e(t('billing.no_renew')) . "</p>\n<p>IQSkool · iqboom@bipnov.com</p>\n</body></html>\n";
 }

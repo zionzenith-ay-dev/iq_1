@@ -574,7 +574,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("185_create_sm_topic_progress", "StudyMate progress per topic (lesson read, best score, mastered)"),
                 ("186_create_en_tutor_sessions", "Scheduled live tutoring sessions"),
                 ("187_create_mg_game_states", "Live position of games against the computer"),
-                ("188_alter_acc_users_sessions_deletion", "Sign out everywhere; account deletion requests")]:
+                ("188_alter_acc_users_sessions_deletion", "Sign out everywhere; account deletion requests"),
+                ("189_alter_bil_subscriptions_reminders", "Renewal reminders sent per plan period")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):

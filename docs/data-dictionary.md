@@ -356,6 +356,8 @@ Keys: index `fk_ref_payment` (payment_id) · PK (id)
 | `version` | int(11) |  | 1 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
+| `reminded_14_at` | datetime(3) | yes |  |  |
+| `reminded_3_at` | datetime(3) | yes |  |  |
 
 Keys: index `ix_sub_org` (org_id,status) · PK (id)
 

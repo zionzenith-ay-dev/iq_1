@@ -38,7 +38,7 @@ function catalog_plans(string $region = 'NG', array $kinds = ['plan', 'bulk_plan
     return array_values($plans);
 }
 
-/** The price row for a plan code, interval and count, or null. */
+/** The price row for an interval and count; falls back to the first price (null only when the plan has no prices). */
 function catalog_price(array $plan, string $interval = 'month', int $count = 1): ?array
 {
     foreach ($plan['prices'] as $p) {
