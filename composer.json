@@ -56,11 +56,16 @@
         "summary": "@php scripts/functionality-summary.php",
         "content": "@php scripts/content-tracker.php",
         "files": "@php scripts/ideal-file-set.php",
+        "pages": "@php scripts/docs-pages.php",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "docs:check": "@php scripts/docs-drift.php --with-db",
         "docs:generated": [
             "@php scripts/db-docs.php",
             "@php scripts/functionality-summary.php",
             "@php scripts/content-tracker.php",
-            "@php scripts/ideal-file-set.php"
+            "@php scripts/ideal-file-set.php",
+            "@php scripts/docs-pages.php"
         ]
     },
     "scripts-descriptions": {
@@ -82,6 +87,10 @@
         "arch": "Module rules: SQL only in includes/, table prefixes, ? placeholders, WHERE on UPDATE/DELETE (add -- --base=origin/main to check migrations)",
         "sms:last": "LOCAL ONLY: show the newest SMS from storage/sms (SMS_DRIVER=log), e.g. a phone sign-in code",
         "files": "Regenerate docs/ideal-file-set.md (every planned file, its status, and what is still needed) — run after python3 scaffold.py",
+        "analyse": "Static analysis with PHPStan (phpstan.neon; install phpstan first)",
+        "cs": "Check code style with PHP-CS-Fixer (.php-cs-fixer.dist.php; install php-cs-fixer first)",
+        "pages": "Regenerate docs/page-features.md from the page files (what each page does, who opens it, its building blocks)",
+        "docs:check": "Check every generated doc is up to date (needs a freshly migrated and seeded database)",
         "content": "Regenerate docs/content-tracker.md (every module's titles and how complete each is) — run after adding content",
         "summary": "Regenerate docs/functionality-summary.md (content, catalogue and page status counts) — run after adding content or pages",
         "docs:generated": "Regenerate the data dictionary and functionality summary from a freshly migrated and seeded database"

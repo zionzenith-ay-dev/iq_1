@@ -316,6 +316,21 @@
 
 ---
 
+#### PL-023 — Build Stage 2 of the ideal file set (quality and design system)
+
+**Prompt:** now build stage 2 from the ideal file set
+
+**Interpretation and assumptions**
+- Stage 2 = the 92 files listed under "Stage 2 — Quality and design system" in `docs/ideal-file-set.md` §3: feature tests for every public and sign-in page, unit tests for the site, mail, OAuth and profile includes, the design-system partials and cookie notice, `api.js` and `forms.js`, the newsletter handler, the two doc scripts, PHPStan and code-style configs, and the eight Playwright journeys. Each is built for real, not as a placeholder.
+- Page tests render the real page in its own PHP process (new `tests/Support/PageClient.php` and `PageTestCase.php`), so they check the actual HTML: status, redirect target, layout, one h1, strict CSP, CSRF on every form and page-specific content. `redirect()` reports its target to that client only in the CLI under `IQS_PAGE_CLIENT=1`.
+- Newsletter: a newsletter sign-up is not a support ticket. It got its own table (migration 195, new `mkt_` prefix), adults only (18+ box), double opt-in. Confirm and unsubscribe happen only by button on `/newsletter?token=`, never by opening the link. It has its own retention rules. The form lives on `/newsletter` (linked from the footer) because a form in the footer would start a session on every public page.
+- The modal partial uses `<details>`, so it works without JavaScript. One-time messages never disappear on a timer.
+- PHPStan and PHP-CS-Fixer could not be downloaded in the build sandbox (GitHub downloads refused there). The configs are real and CI installs both tools with setup-php in a report-only job; it becomes blocking once the first baseline is reviewed.
+- The offline-sync journey tests what exists now (installable app, every step works without JavaScript, nothing lost when the connection drops). The service-worker sync test is marked fixme until step 1.6 (Stage 3) builds it.
+- The contact mailbox spelling `iqboom@bipnnov.com` matches the client's original site (D-13); tests read it from config.
+
+**Verification:** PHPUnit 712 tests; 8 Playwright journeys (14 runs on desktop and phone, 1 pending); smoke 75 URLs; 27 journey sections; accessibility 399 page views; architecture, lint and every generated-doc check (`composer docs:check`).
+
 #### PL-022 — Build the remaining learner, tutor, admin, author, configuration and account pages; list the progress docs
 
 **Prompt:** now can you create the remaining pages for the student, tutor, admin, author, configuration and account pages and their functionalities, then update the ideal file set and any other doc, and list the docs that can be used to track the progress of the SaaS development (dev stages, ideal file set or any other doc).

@@ -99,3 +99,95 @@ function docs_build_coverage(): array
     }
     return $out;
 }
+
+// --- Page features (scripts/docs-pages.php → docs/page-features.md) ------------------------------------------------
+
+/** Sections of docs/page-features.md, by the first part of the URL. */
+const DOCS_PAGE_SECTIONS = [
+    'Public, sign-in and checkout' => ['', 'auth', 'checkout', 'children', 'dev', 'legal', 'help', 'blog', 'studymate', 'techkids', 'examprep',
+                                       'olympiad', 'resource-hub', 'courses'],
+    'Account' => ['account', 'notifications'], 'Learner' => ['learn', 'library'], 'MindGames' => ['play'], 'Parent' => ['parent'],
+    'Teacher and EdNet' => ['teach'], 'School' => ['school'], 'Tutor' => ['tutor'], 'Author' => ['author'], 'Judge' => ['judge'],
+    'Sponsor' => ['sponsor'], 'Staff' => ['admin', 'finance', 'support', 'safeguarding', 'exam-manager', 'game-manager'], 'Errors' => ['errors'],
+];
+
+/** Every page file under public/ (not handlers, API, webhooks, assets or shared includes such as _legal.php). @return list<string> repo-relative */
+function docs_page_files(): array
+{
+    $out = [];
+    $it = new RecursiveIteratorIterator(new RecursiveDirectoryIterator(IQS_ROOT . '/public', FilesystemIterator::SKIP_DOTS));
+    foreach ($it as $f) {
+        $rel = substr($f->getPathname(), strlen(IQS_ROOT) + 1);
+        if (!str_ends_with($rel, '.php') || str_starts_with(basename($rel), '_')
+            || preg_match('#^public/(handlers|api|webhooks|assets)/#', $rel) || $rel === 'public/sitemap.xml.php') {
+            continue;
+        }
+        $out[] = $rel;
+    }
+    sort($out);
+    return $out;
+}
+
+/** /a/b for public/a/b.php or public/a/b/index.php. */
+function docs_page_url(string $rel): string
+{
+    $url = preg_replace('#^public|\.php$#', '', $rel);
+    $url = (string) preg_replace('#/index$#', '', (string) $url);
+    return $url === '' ? '/' : $url;
+}
+
+/**
+ * What a page file says about itself and what it is built from.
+ * @return array{url:string, file:string, status:string, summary:string, roles:string, step:string, layout:string, blocks:list<string>, posts:list<string>}
+ */
+function docs_page_info(string $rel): array
+{
+    $src = (string) file_get_contents(IQS_ROOT . '/' . $rel);
+    $url = docs_page_url($rel);
+    $doc = preg_match('#/\*\*(.*?)\*/#s', $src, $m) ? $m[1] : '';
+    $lines = array_map(static fn (string $l): string => trim(ltrim(trim($l), '*')), explode("\n", $doc));
+    $doc = trim((string) preg_replace('/\s+/', ' ', implode(' ', $lines)));
+    $step = preg_match('/\bStep\s+([0-9]\.[0-9x]+|L\.\d)/', $doc, $s) ? $s[1] : '';
+    $roles = preg_match('/Roles?:\s*(.+?)\s*(?:·|\.\s|\bPhase:|\bStep\b|\bFile:|$)/u', $doc, $r) ? trim($r[1]) : '';
+    $summary = (string) preg_replace(['/^IQSkool\s+—\s+/u', '/\s*(Roles?:|Step\s+[0-9L]|Spec:|Data:|Copy:|Posts to|STATUS:|File:|Phase:).*$/su'], '', $doc);
+    $summary = rtrim(trim($summary), ' .·');
+    $summary = mb_strtoupper(mb_substr($summary, 0, 1)) . mb_substr($summary, 1);
+    $dash = null;
+    if (str_contains($src, 'dashboard_page(')) {
+        $layout = 'dashboard';
+        $dash = function_exists('dashboard_find') ? dashboard_find($url) : null;
+        if ($dash !== null) {
+            $roles = implode(', ', $dash['roles'] ?? []);
+            $step = $step !== '' ? $step : (string) ($dash['step'] ?? '');
+            $summary = $summary !== '' ? $summary : (string) ($dash['summary'] ?? '');
+        }
+    } elseif (str_contains($src, 'auth_page(')) {
+        $layout = 'sign-in';
+    } elseif (str_contains($src, 'public_page(') || str_contains($src, '_legal.php') || str_contains($src, '_level.php')) {
+        $layout = 'public';
+    } elseif (str_starts_with($rel, 'public/errors/')) {
+        $layout = 'error';
+    } else {
+        $layout = 'own';
+    }
+    preg_match_all("#view\\('(?:partials|sections)/([a-z0-9-]+)'#", $src, $v);
+    preg_match_all('#action="(/handlers/[a-z0-9-]+)#', $src, $p);
+    $blocks = array_values(array_unique($v[1]));
+    sort($blocks);
+    $posts = array_values(array_unique($p[1]));
+    sort($posts);
+    return ['url' => $url, 'file' => $rel, 'status' => file_build_status($rel), 'summary' => $summary, 'roles' => $roles !== '' ? $roles : ($layout === 'dashboard' ? 'signed in' : 'public'),
+            'step' => $step, 'layout' => $layout, 'blocks' => $blocks, 'posts' => $posts];
+}
+
+/** Section of page-features.md a URL belongs to. */
+function docs_page_section(string $url): string
+{
+    $first = explode('/', trim($url, '/'))[0];
+    foreach (DOCS_PAGE_SECTIONS as $section => $prefixes) {
+        if (in_array($first, $prefixes, true)) {
+            return $section;
+        }
+    }
+    return 'Public, sign-in and checkout';
+}

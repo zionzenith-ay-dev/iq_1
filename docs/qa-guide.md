@@ -51,7 +51,7 @@ Title · environment and version · role and band · device and network · steps
 
 ## 7. Regression pack (run before every production release)
 
-Sign-up → add 2 children → consent → Family payment · child PIN login · StudyMate practice with hint · TechKids Python lab offline · parent weekly report preview · teacher class + join code + assignment · CBT mock with disconnect/resume · chess game vs AI · admin refund · safeguarding report flow · data export.
+Automated now: `npm run e2e` (tests/E2E, desktop and phone) and `composer smoke:auth`. By hand on real phones (§3) before a release: sign-up → add 2 children → consent → Family payment · child PIN login · StudyMate practice with hint · TechKids Python lab offline · parent weekly report preview · teacher class + join code + assignment · CBT mock with disconnect/resume · chess game vs AI · admin refund · safeguarding report flow · data export.
 
 ## 8. Release checklist
 
@@ -68,8 +68,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | QA-03 | Accessibility on every key page | ✅ | 0.5 | `scripts/a11y-check.js` |
 | QA-04 | Content validation for every live subject, course and EdNet course | ✅ | 1.1 | `tests/Unit/StudymateFunctionsTest.php` · `tests/Unit/TechkidsFunctionsTest.php` · `tests/Feature/CoursesAndCredentialsTest.php` |
 | QA-05 | Money tests — built: refund (two-person rule), VAT, renewal reminders, failed-payment email, reconciliation; left: Family child limit, school seats | ◐ | 0.9 | `scripts/auth-smoke.php` · `tests/Unit/BillingFunctionsTest.php` |
-| QA-06 | Privacy tests — built: export, deletion request and cancel, consent withdrawal; left: retention | ◐ | 0.8 | `scripts/auth-smoke.php` · `tests/Unit/ConsentFunctionsTest.php` |
-| QA-07 | Regression pack as browser journeys | ☐ | L.1 | `tests/E2E/` |
+| QA-06 | Privacy tests — export, deletion request and cancel, consent withdrawal, retention (notifications, study helper, newsletter) | ✅ | 0.8 | `scripts/auth-smoke.php` · `tests/Unit/ConsentFunctionsTest.php` · `tests/Unit/SiteFunctionsTest.php` · `tests/Unit/AiFunctionsTest.php` |
+| QA-07 | Regression pack as browser journeys — built: 8 Playwright journeys (desktop and phone) in CI; left: more journeys as features land | ◐ | L.1 | `tests/E2E/` · `playwright.config.js` |
 | QA-08 | Offline practice and sync without duplicates | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
 | QA-09 | Realtime reconnect, illegal moves, clocks | ☐ | 2.2 | `services/realtime/server.php` |
 | QA-10 | AI answer-leak, unsafe input, off during CBT, fallback | ☐ | 2.3 | `ai-gateway/evals/` |

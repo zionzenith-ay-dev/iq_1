@@ -140,5 +140,8 @@ function redirect(string $path): never
         $path = '/';
     }
     header('Location: ' . $path, true, 303);
+    if (PHP_SAPI === 'cli' && getenv('IQS_PAGE_CLIENT') === '1') {
+        fwrite(STDERR, "\nIQS_LOCATION:$path\n");   // feature tests (tests/Support/PageClient.php): CLI has no response headers
+    }
     exit;
 }

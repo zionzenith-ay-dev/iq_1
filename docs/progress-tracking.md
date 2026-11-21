@@ -11,6 +11,7 @@
 | 2 | [ideal-file-set.md](./ideal-file-set.md) | Every file the finished SaaS needs, by role and area: **built, shell or placeholder**; the **build stages** (the order to create what is still needed); what is left per build step. | **Generated** by `composer files` (`scripts/ideal-file-set.php`) from the file plan and the files on disk | `php scripts/ideal-file-set.php --check` |
 | 3 | [functionality-summary.md](./functionality-summary.md) | Counts of what works today: live pages per role, handlers, tables, seeded content, tests. | **Generated** by `composer summary` from the code and a freshly seeded database | `scripts/functionality-summary.php --check` |
 | 4 | [content-tracker.md](./content-tracker.md) | Every learning module (subjects, topics, courses, modules, games, exams) with its title and how complete it is: **complete, partial, described, outline**. | **Generated** by `composer content` from `content/` and the seeds | `scripts/content-tracker.php --check` |
+| 4b | [page-features.md](./page-features.md) | Every page: built, working shell or placeholder; what it does, who can open it, its layout, the partials it uses and the handlers it posts to. | **Generated** by `composer pages` (`scripts/docs-pages.php`) from the page files | `scripts/docs-pages.php --check` |
 | 5 | Build maps (`## Build map` in the spec docs: auth-guide, billing, security, safeguarding, roles, privacy-engineering, ai-integration, API, content-guide, deployment, product-brief and others) | Per requirement (AU-01, BL-04, SF-17 …): ☐ / ◐ / ✅, the build step and the files that deliver it. | Hand-written next to the spec | `DocsBuildMapTest`: a ✅ row may only name real code, a ◐ row at least one real file |
 | 6 | [dev-stages.md](./dev-stages.md) | Every planned file grouped by build step, with its purpose. | **Generated** by `python3 scaffold.py` | `python3 scaffold.py --check` |
 | 7 | [file-plan.tsv](./file-plan.tsv) · [file-structure.md](./file-structure.md) | The full file plan as data (path, kind, phase, step, description) and as a tree. Feeds the ideal file set. | **Generated** by `python3 scaffold.py` | `python3 scaffold.py --check` |
@@ -28,7 +29,7 @@
 |---|---|
 | How far along is the whole project? | a0_dev.md §2b |
 | Which pages or files are still missing, and in what order should they be built? | ideal-file-set.md §2–§5 |
-| What can a learner, parent, tutor, author or admin actually use today? | functionality-summary.md |
+| What can a learner, parent, tutor, author or admin actually use today? | functionality-summary.md, page-features.md |
 | How much content is written? | content-tracker.md |
 | Is a specific requirement (security, billing, safeguarding …) done? | The **Build map** in that spec doc |
 | What does step 2.3 involve, file by file? | dev-stages.md |
@@ -37,7 +38,7 @@
 
 ## 3. Regenerating the generated docs
 
-Run after any change to code, the file plan, migrations or content (needs a freshly migrated and seeded database for 3 and 8):
+Run after any change to code, the file plan, migrations or content (needs a freshly migrated and seeded database for 3, 4 and 8):
 
 ```bash
 python3 scaffold.py
@@ -47,4 +48,10 @@ python3 scaffold.py
 composer docs:generated
 ```
 
-CI fails if any generated doc is out of date, so the numbers in docs 2, 3, 4, 6, 7 and 8 always match the code on the branch.
+Then check them all in one go (the same checks CI runs):
+
+```bash
+composer docs:check
+```
+
+CI fails if any generated doc is out of date, so the numbers in docs 2, 3, 4, 4b, 6, 7 and 8 always match the code on the branch.

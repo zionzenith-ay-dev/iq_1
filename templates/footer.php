@@ -3,11 +3,13 @@
 declare(strict_types=1);
 ?>
 </main>
+<?php view('cookie-notice'); ?>
 <footer class="site-footer">
   <div class="container site-footer__grid">
     <div>
       <a class="brand brand--footer" href="/"><span class="brand__mark" aria-hidden="true">IQ</span><span class="brand__name"><?= e(t('common.brand')) ?></span></a>
       <p class="muted"><?= e(t('common.footer.note')) ?></p>
+      <p><a href="/newsletter"><?= e(t('marketing.newsletter.footer_title')) ?></a> <span class="muted">· <?= e(t('marketing.newsletter.footer_text')) ?></span></p>
     </div>
     <nav aria-label="<?= e(t('common.footer.products')) ?>">
       <h2 class="site-footer__heading"><?= e(t('common.footer.products')) ?></h2>

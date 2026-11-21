@@ -1,7 +1,8 @@
 # IQSkool — CI (docs/a0_dev.md step 0.2 · docs/OPERATIONS.md P2). Runs on every pull request and every push.
 # Job "checks": syntax, module rules (SQL placement, table prefixes, placeholders, applied migrations unchanged),
 #               file plan and dependency audit. Job "tests": fresh MariaDB 11.8 → migrate → seed → PHPUnit →
-#               smoke and end-to-end journeys against the PHP built-in server with the dev router.
+#               smoke and end-to-end journeys against the PHP built-in server with the dev router, accessibility,
+#               and Playwright browser journeys. Job "static": PHPStan and code style (report only for now).
 # Same commands locally: composer check · php scripts/check-architecture.php · composer test · composer smoke · composer smoke:auth
 name: CI
 
@@ -18,6 +19,28 @@ permissions:
   contents: read
 
 jobs:
+  static:
+    name: Static analysis and code style (report only)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # Report-only while the first baseline is reviewed (docs/qa-guide.md): findings show in the log and the job summary
+    # but do not fail the pull request. Remove continue-on-error once the baseline is clean.
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v5
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, sodium, curl, intl
+          coverage: none
+          tools: phpstan, php-cs-fixer
+      - name: Install dependencies
+        run: composer install --no-interaction --no-progress --prefer-dist
+      - name: PHPStan (phpstan.neon)
+        run: mkdir -p storage/cache && phpstan analyse --no-progress --memory-limit=1G --error-format=github
+      - name: Code style (.php-cs-fixer.dist.php)
+        run: php-cs-fixer fix --dry-run --diff --show-progress=none
+
   checks:
     name: Lint and module rules
     runs-on: ubuntu-24.04
@@ -46,6 +69,8 @@ jobs:
         run: python3 scaffold.py --check
       - name: Ideal file set matches the plan and the files
         run: php scripts/ideal-file-set.php --check
+      - name: Page features doc matches the page files
+        run: php scripts/docs-pages.php --check
       - name: Dependency audit
         run: composer audit --no-interaction
 
@@ -117,6 +142,11 @@ jobs:
           npm ci --ignore-scripts --no-audit --no-fund
           npx playwright install chromium
           npm run a11y -- http://localhost:8080
+      - name: Browser journeys (Playwright, tests/E2E — desktop and phone)
+        timeout-minutes: 10
+        env:
+          E2E_BASE_URL: http://localhost:8080
+        run: npx playwright test --trace off
       - name: Logs on failure
         if: failure()
         run: tail -n 200 storage/logs/*.log || true

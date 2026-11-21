@@ -1419,6 +1419,24 @@ check('finishing marks everything: full marks, gold and a certificate code', $re
     && str_contains(get('/learn/olympiad/contest?id=' . $cid)['body'], '10% of 80 is 8'));
 check('the certificate verifies publicly', str_contains(get('/verify-certificate?code=' . $res['certificate_code'])['body'], 'December Maths Challenge'));
 
+// 27. Newsletter: adults only, double opt-in, confirm and unsubscribe only by button (step 0.6)
+echo "Newsletter\n";
+fresh_session();
+$nl = "news.$run@example.test";
+$r = submit('/newsletter', '/handlers/newsletter-subscribe', ['action' => 'subscribe', 'email' => $nl, 'return' => '/newsletter']);
+check('without the 18+ box nothing is stored', $r['location'] === '/newsletter' && db_one('SELECT 1 AS x FROM mkt_newsletter_subscribers WHERE email = ?', [$nl]) === null);
+submit('/newsletter', '/handlers/newsletter-subscribe', ['action' => 'subscribe', 'email' => $nl, 'adult' => '1', 'return' => '/newsletter']);
+$link = mail_link($nl, '/newsletter?token=');
+check('a sign-up is pending until confirmed, with a confirmation email', $link !== null && db_one('SELECT status FROM mkt_newsletter_subscribers WHERE email = ?', [$nl])['status'] === 'pending');
+$page = get(local((string) $link));
+check('opening the link changes nothing (mail scanners)', str_contains($page['body'], 'value="confirm"') && db_one('SELECT status FROM mkt_newsletter_subscribers WHERE email = ?', [$nl])['status'] === 'pending');
+$token = (string) preg_replace('/.*token=([a-f0-9]+).*/', '$1', (string) $link);
+submit(local((string) $link), '/handlers/newsletter-subscribe', ['action' => 'confirm', 'token' => $token]);
+check('the confirm button confirms', db_one('SELECT status FROM mkt_newsletter_subscribers WHERE email = ?', [$nl])['status'] === 'confirmed');
+submit(local((string) $link), '/handlers/newsletter-subscribe', ['action' => 'unsubscribe', 'token' => $token]);
+check('unsubscribe works from the same link', db_one('SELECT status FROM mkt_newsletter_subscribers WHERE email = ?', [$nl])['status'] === 'unsubscribed');
+db_exec('DELETE FROM mkt_newsletter_subscribers WHERE email = ?', [$nl]);   // test data only
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

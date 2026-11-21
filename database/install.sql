@@ -2228,3 +2228,20 @@ ALTER TABLE ol_registrations
   ADD COLUMN IF NOT EXISTS started_at DATETIME(3) NULL,
   ADD COLUMN IF NOT EXISTS finished_at DATETIME(3) NULL;
 
+-- 195_create_mkt_newsletter_subscribers
+CREATE TABLE IF NOT EXISTS mkt_newsletter_subscribers (
+  id UUID NOT NULL PRIMARY KEY,
+  email VARCHAR(254) NOT NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','confirmed','unsubscribed')),
+  token_hash BINARY(32) NOT NULL,
+  source VARCHAR(32) NOT NULL DEFAULT 'footer',
+  consent_text VARCHAR(255) NOT NULL,
+  ip_hash BINARY(32) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  confirmed_at DATETIME(3) NULL,
+  unsubscribed_at DATETIME(3) NULL,
+  UNIQUE KEY ux_nl_email (email),
+  UNIQUE KEY ux_nl_token (token_hash),
+  KEY ix_nl_status (status, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

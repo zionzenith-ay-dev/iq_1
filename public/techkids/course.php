@@ -17,8 +17,8 @@ if ($course === null) {
 $outline = techkids_outline($course['slug']);
 public_page(['key' => 'techkids-course', 'title' => $course['title'] . ' — TechKids | IQSkool', 'description' => $course['summary']], function () use ($course, $outline): void { ?>
 <section class="hero hero--module hero--techkids"><div class="container">
-  <p class="eyebrow"><a href="/techkids/courses">TechKids</a></p>
-  <span class="badge badge--<?= e($course['tier']) ?>"><?= e(t('common.tiers.' . $course['tier'])) ?></span>
+  <?php view('partials/breadcrumbs', ['items' => [['TechKids', '/techkids'], [t('marketing.techkids.courses_title'), '/techkids/courses'], [$course['title']]]]); ?>
+  <?php view('partials/badge', ['label' => t('common.tiers.' . $course['tier']), 'variant' => $course['tier'], 'srPrefix' => t('marketing.course.plan')]); ?>
   <h1><?= e($course['title']) ?></h1>
   <p class="lead"><?= e($course['summary']) ?></p>
   <table class="table"><tbody>

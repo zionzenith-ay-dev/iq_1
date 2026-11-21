@@ -69,6 +69,28 @@ dashboard_page('/admin/ui', function (array $user): void {
     <div class="report__block"><?= svg_bar_chart([['Mon', 20], ['Tue', 35], ['Wed', 15], ['Thu', 40]], 'Minutes per day', 'min') ?></div>
     <div class="report__block"><?= svg_hbar_chart([['Mathematics', 82], ['Basic Science', 64]], 'Accuracy by subject') ?></div></section>
 
+  <section class="panel" aria-labelledby="g-parts"><h2 class="panel__title" id="g-parts">Partials (templates/partials)</h2>
+    <p class="muted">Reusable pieces: call them with <code>view('partials/&lt;name&gt;', [...])</code>. Each escapes its input and needs no inline script or style.</p>
+    <?php view('partials/breadcrumbs', ['items' => [['Learn', '/learn'], ['StudyMate', '/learn/studymate'], ['Ratio']]]); ?>
+    <?php view('partials/stepper', ['steps' => ['Your details', 'Choose a plan', 'Pay', 'Start learning'], 'current' => 1]); ?>
+    <?php view('partials/alert', ['type' => 'info', 'title' => 'Information', 'message' => 'Alerts take a title and a message.']); ?>
+    <?php view('partials/toast', ['messages' => [['type' => 'success', 'message' => 'Saved. One-time messages appear like this after a form.']]]); ?>
+    <p><?php view('partials/badge', ['label' => 'Elite', 'variant' => 'elite', 'srPrefix' => 'Plan:']); ?> <?php view('partials/button', ['label' => 'Button link', 'href' => '#g-parts', 'variant' => 'secondary', 'size' => 'sm']); ?> <?php view('partials/button', ['label' => 'Button', 'type' => 'button', 'size' => 'sm']); ?></p>
+    <div class="grid grid--3">
+      <?php view('partials/card', ['title' => 'Card partial', 'text' => 'Title, text, eyebrow and meta.', 'eyebrow' => 'StudyMate', 'meta' => '12 topics', 'variant' => 'studymate', 'href' => '#g-parts']); ?>
+      <?php view('partials/level-card', ['level' => ['code' => 'middle-school', 'name' => 'Middle school', 'classes' => 'JSS 1–3', 'min_age' => 11, 'max_age' => 14, 'summary' => 'Level card for StudyMate levels.', 'subjects' => [1, 2, 3]], 'href' => '#g-parts', 'current' => true]); ?>
+      <div class="card"><?php view('partials/progress-ring', ['pct' => 72, 'label' => 'Topics mastered', 'variant' => 'success']); ?></div>
+    </div>
+    <?php view('partials/tabs', ['items' => [['All', '/admin/ui', 12], ['Open', '/admin/ui?tab=open', 3]], 'current' => '/admin/ui', 'label' => 'Example tabs (partial)']); ?>
+    <?php view('partials/table', ['caption' => 'Table partial', 'columns' => ['name' => 'Learner', 'score' => ['Score', 'num']], 'rowHeader' => 'name', 'rows' => [['name' => 'Tolu', 'score' => '92%'], ['name' => 'Kemi', 'score' => '81%']]]); ?>
+    <form class="form" action="#g-parts" method="get">
+      <?php view('partials/form-field', ['name' => 'g_band', 'label' => 'Age band', 'type' => 'radio', 'options' => ['little' => '5–7', 'junior' => '8–11', 'teen' => '12–14'], 'errors' => [], 'old' => ['g_band' => 'junior'], 'inline' => true]); ?>
+      <?php view('partials/form-field', ['name' => 'g_ok', 'label' => 'I agree to the terms', 'type' => 'checkbox', 'errors' => ['g_ok' => 'Tick to continue.'], 'old' => []]); ?>
+    </form>
+    <?php view('partials/modal', ['id' => 'g-modal', 'trigger' => 'Open a modal', 'title' => 'Modal partial', 'body' => function (): void { ?><p>Works without JavaScript; Escape and the backdrop close it when scripts run.</p><?php }]); ?>
+    <?php view('partials/pagination', ['page' => 3, 'pages' => 9, 'url' => '/admin/ui#g-parts']); ?>
+  </section>
+
   <section class="panel" aria-labelledby="g-bands"><h2 class="panel__title" id="g-bands">Age-band themes</h2>
     <p class="muted">The same sample in each band. Learners see their own band automatically.</p>
     <?php foreach ($bands as $code => $b): ?>

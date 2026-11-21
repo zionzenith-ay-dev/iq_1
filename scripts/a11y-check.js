@@ -19,7 +19,7 @@ const password = 'IQSkool-Demo-2026';
 const root = path.resolve(__dirname, '..');
 
 const groups = [
-  { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help'] },
+  { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help', '/newsletter', '/help/article?slug=child-safety', '/examprep/exam?slug=bece'] },
   { who: 'learner@demo.iqskool.test', pages: ['/learn', '/play/leagues', '/play/tournaments', '/play/qcode', '/play/qcode?world=lagoon&level=1', '/play/words', '/play/qlang', '/play/qlang?deck=fr-basics', '/learn/studymate/labs', '/learn/studymate/labs?lab=straight-line-graph', '/learn/studymate/labs?lab=balance-equation', '/learn/studymate/helper', '/learn/techkids/lab', '/learn/techkids/lab?new=1', '/learn/olympiad', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',

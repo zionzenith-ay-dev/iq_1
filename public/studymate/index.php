@@ -15,12 +15,7 @@ public_page(['key' => 'studymate', 'title' => t('marketing.studymate.meta.title'
   <?php if ($levels === []): view('partials/empty-state', ['text' => t('common.db_down')]); else: ?>
   <div class="grid grid--4">
     <?php foreach ($levels as $level): ?>
-      <a class="card" href="/studymate/<?= e($level['code']) ?>">
-        <h3 class="card__title"><?= e($level['name']) ?></h3>
-        <p class="card__eyebrow"><?= e($level['classes']) ?> · <?= e(t('common.ages', ['min' => $level['min_age'], 'max' => $level['max_age']])) ?></p>
-        <p><?= e($level['summary']) ?></p>
-        <p class="card__meta muted"><?= e(count($level['subjects'])) ?> <?= e(strtolower(t('marketing.level.subjects'))) ?></p>
-      </a>
+      <?php view('partials/level-card', ['level' => $level]); ?>
     <?php endforeach; ?>
   </div>
   <?php endif; ?>

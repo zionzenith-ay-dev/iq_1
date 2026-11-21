@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Stage 2 — quality and design system:**
+  - **Tests:** every public and sign-in page is rendered and checked in a test (layout, headings, security rules, forms, content); new unit tests for search, email, social sign-in and child PIN rules; 8 browser journeys on desktop and phone run on every change.
+  - **Design system:** ready-made pieces for alerts, badges, breadcrumbs, buttons, cards, choice fields, level cards, pop-up panels that work without JavaScript, page numbers, progress rings, steppers, tables, tabs and one-time messages; a short cookie notice (only essential cookies).
+  - **Forms:** no more double submits, focus moves to the first mistake, character counters.
+  - **Newsletter** for parents and educators (`/newsletter`): adults only, confirm by email, unsubscribe any time, unconfirmed sign-ups deleted after 30 days.
+  - **Docs:** `page-features.md` now built from the pages themselves; `composer docs:check` checks every generated doc at once.
 - **Remaining role pages:**
   - **Account:** a notification centre with an unread count on the bell; app tokens for adults (scoped, expiring, revocable) and the first API endpoint.
   - **Admin configuration:** data requests, broadcasts (scheduled, by audience), AI settings, Resource Hub review, EdNet catalogue and credentials, demo pipeline; a daily retention job.

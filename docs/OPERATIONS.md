@@ -204,7 +204,8 @@ flowchart LR
 
 | Stage | Tooling | Blocking? |
 |---|---|---|
-| Syntax, static analysis, style | `php -l`, **PHPStan** (level 8), **PHP-CS-Fixer** | Yes |
+| Syntax, static analysis, style | `php -l` (blocking now), **PHPStan** (`phpstan.neon`, level 3 → 8 step by step), **PHP-CS-Fixer** (`.php-cs-fixer.dist.php`) | `php -l` yes; PHPStan and style report-only until the first baseline is clean |
+| Browser journeys | **Playwright** (`tests/E2E`, `playwright.config.js`; desktop and phone) and **axe-core** (`scripts/a11y-check.js`) | Yes |
 | Unit and feature tests | **PHPUnit** (unit tests per function; feature tests over real HTTP against a fresh MariaDB per run) | Yes |
 | Module rules | Small PHP scripts: SQL only in `includes/`, table prefixes respected, tenant helper used, migrations unchanged | Yes |
 | Security scans | Semgrep (PHP rules), `composer audit`, gitleaks, Trivy (images) | Yes for high/critical |

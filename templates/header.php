@@ -31,6 +31,7 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   <?php foreach ((array) ($page['css'] ?? []) as $extraCss): ?><link rel="stylesheet" href="<?= e(asset('css/' . basename((string) $extraCss) . '.css')) ?>">
   <?php endforeach; ?><link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
   <script src="<?= e(asset('js/app.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
 </head>
 <body class="page-<?= e($page['key'] ?? 'default') ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
@@ -52,6 +53,4 @@ $ctaLabel = $signupOpen ? t('common.nav.start') : t('common.nav.waitlist');
   </div>
 </header>
 <main id="main" tabindex="-1">
-<?php foreach (flash_take() as $f): ?>
-  <div class="container"><div class="alert alert--<?= e($f['type']) ?>" role="status"><?= e($f['message']) ?></div></div>
-<?php endforeach; ?>
+<?php if (($__flash = flash_take()) !== []): ?><div class="container"><?php view('partials/toast', ['messages' => $__flash]); ?></div><?php endif; ?>

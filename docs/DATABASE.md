@@ -104,6 +104,7 @@ Every table below also has `created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIME
 | Safeguarding | `sg_` | `sg_reports`, `sg_cases`, `sg_case_actions`, `sg_blocks`, `sg_moderation_queue` |
 | Resource Hub | `rs_` | `rs_categories`, `rs_items`, `rs_affiliate_partners`, `rs_affiliate_clicks`, `rs_affiliate_conversions`, `rs_library_items`, `rs_licence_keys`, `rs_reading_progress` |
 | Support | `sup_` | `sup_tickets`, `sup_ticket_messages` |
+| Marketing | `mkt_` | `mkt_newsletter_subscribers` (adults only, double opt-in; unconfirmed rows deleted after 30 days) |
 | AI usage | `ai_` | `ai_conversations`, `ai_messages`, `ai_usage` (partitioned), `ai_feedback`, `ai_safety_events` |
 | Analytics | `an_` | `an_learning_events` (partitioned), `an_daily_learner_activity`, `an_item_stats` |
 | Audit | `aud_` | `aud_audit_log` (partitioned, insert-only) |

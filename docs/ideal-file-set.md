@@ -26,23 +26,23 @@
 | Back-end functions (includes) | 60 | 51 | 0 | 9 | 0 | 85% |
 | Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 194 | 150 | 0 | 44 | 0 | 77% |
+| Database migrations | 195 | 151 | 0 | 44 | 0 | 77% |
 | Documentation | 72 | 72 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 127 | 106 | 0 | 21 | 0 | 83% |
-| Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
+| Form handlers | 127 | 107 | 0 | 20 | 0 | 84% |
+| Front-end assets (CSS, JS, images) | 33 | 15 | 0 | 18 | 0 | 45% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
 | Judge pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Learning content | 188 | 188 | 0 | 0 | 0 | 100% |
 | Parent pages | 15 | 10 | 5 | 0 | 0 | 67% |
-| Public website | 54 | 50 | 0 | 4 | 0 | 93% |
-| Repository root | 15 | 13 | 0 | 2 | 0 | 87% |
+| Public website | 55 | 51 | 0 | 4 | 0 | 93% |
+| Repository root | 16 | 16 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 6 | 8 | 0 | 0 | 43% |
-| Scripts and scheduled jobs | 46 | 35 | 0 | 11 | 0 | 76% |
+| Scripts and scheduled jobs | 46 | 37 | 0 | 9 | 0 | 80% |
 | Seeds (reference and demo) | 30 | 28 | 0 | 2 | 0 | 93% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
@@ -51,11 +51,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
-| Templates and emails | 75 | 56 | 0 | 19 | 0 | 75% |
-| Tests | 166 | 52 | 0 | 114 | 0 | 31% |
+| Templates and emails | 76 | 72 | 0 | 4 | 0 | 95% |
+| Tests | 170 | 126 | 0 | 44 | 0 | 74% |
 | Translations | 103 | 31 | 0 | 72 | 0 | 30% |
 | Webhooks | 6 | 2 | 0 | 4 | 0 | 33% |
-| **All files** | **1601** | **1034** | **54** | **513** | **0** | **65%** |
+| **All files** | **1609** | **1134** | **54** | **421** | **0** | **70%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -73,7 +73,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | Stage | Goal | Depends on | Files | Of which shells to finish |
 |---|---|---|---|---|
 | **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | ✅ Done | — |
-| **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
+| **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | ✅ Done | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 54 | 7 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 11 | — |
 | **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 184 | — |
@@ -83,106 +83,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 54 | 18 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 29 | 13 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 78 | — |
-| **All stages** |  |  | **567** |  |
-
-<details><summary><b>Stage 2 — Quality and design system</b> · 92 files</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `.php-cs-fixer.dist.php` | ⬜ Placeholder | 0.2 | Code style configuration |
-| `phpstan.neon` | ⬜ Placeholder | 0.2 | PHPStan configuration |
-| `scripts/docs-drift.php` | ⬜ Placeholder | 0.3 | CI: generated docs up to date |
-| `public/assets/js/api.js` | ⬜ Placeholder | 0.5 | fetch helper with CSRF header |
-| `public/assets/js/forms.js` | ⬜ Placeholder | 0.5 | Form helpers |
-| `templates/cookie-notice.php` | ⬜ Placeholder | 0.5 | Layout: cookie-notice |
-| `templates/partials/alert.php` | ⬜ Placeholder | 0.5 | Partial: alert |
-| `templates/partials/badge.php` | ⬜ Placeholder | 0.5 | Partial: badge |
-| `templates/partials/breadcrumbs.php` | ⬜ Placeholder | 0.5 | Partial: breadcrumbs |
-| `templates/partials/button.php` | ⬜ Placeholder | 0.5 | Partial: button |
-| `templates/partials/card.php` | ⬜ Placeholder | 0.5 | Partial: card |
-| `templates/partials/form-field.php` | ⬜ Placeholder | 0.5 | Partial: form-field |
-| `templates/partials/level-card.php` | ⬜ Placeholder | 0.5 | Partial: level-card |
-| `templates/partials/modal.php` | ⬜ Placeholder | 0.5 | Partial: modal |
-| `templates/partials/pagination.php` | ⬜ Placeholder | 0.5 | Partial: pagination |
-| `templates/partials/progress-ring.php` | ⬜ Placeholder | 0.5 | Partial: progress-ring |
-| `templates/partials/stepper.php` | ⬜ Placeholder | 0.5 | Partial: stepper |
-| `templates/partials/table.php` | ⬜ Placeholder | 0.5 | Partial: table |
-| `templates/partials/tabs.php` | ⬜ Placeholder | 0.5 | Partial: tabs |
-| `templates/partials/toast.php` | ⬜ Placeholder | 0.5 | Partial: toast |
-| `public/handlers/newsletter-subscribe.php` | ⬜ Placeholder | 0.6 | POST handler: newsletter subscribe |
-| `scripts/docs-pages.php` | ⬜ Placeholder | 0.6 | Generate docs/page-features.md from page headers |
-| `tests/Feature/Pages/AboutPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /about |
-| `tests/Feature/Pages/Blog_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /blog |
-| `tests/Feature/Pages/Blog_PostPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /blog/post |
-| `tests/Feature/Pages/CareersPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /careers |
-| `tests/Feature/Pages/ChangelogPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /changelog |
-| `tests/Feature/Pages/ContactPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /contact |
-| `tests/Feature/Pages/EdnetPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /ednet |
-| `tests/Feature/Pages/Errors_403PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 403) |
-| `tests/Feature/Pages/Errors_404PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 404) |
-| `tests/Feature/Pages/Errors_419PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 419) |
-| `tests/Feature/Pages/Errors_500PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 500) |
-| `tests/Feature/Pages/Errors_503PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 503) |
-| `tests/Feature/Pages/Examprep_ExamPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /examprep/exam |
-| `tests/Feature/Pages/Examprep_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /examprep |
-| `tests/Feature/Pages/Help_ArticlePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /help/article |
-| `tests/Feature/Pages/Help_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /help |
-| `tests/Feature/Pages/HomePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for / |
-| `tests/Feature/Pages/HowItWorksPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /how-it-works |
-| `tests/Feature/Pages/Legal_AcceptableUsePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/acceptable-use |
-| `tests/Feature/Pages/Legal_ChildrenPrivacyPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/children-privacy |
-| `tests/Feature/Pages/Legal_CookiesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/cookies |
-| `tests/Feature/Pages/Legal_PrivacyPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/privacy |
-| `tests/Feature/Pages/Legal_RefundsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/refunds |
-| `tests/Feature/Pages/Legal_TermsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/terms |
-| `tests/Feature/Pages/MindgamesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /mindgames |
-| `tests/Feature/Pages/Olympiad_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /olympiad |
-| `tests/Feature/Pages/ParentsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /parents |
-| `tests/Feature/Pages/PricingPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /pricing |
-| `tests/Feature/Pages/ResourceHub_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /resource-hub |
-| `tests/Feature/Pages/ResourceHub_ItemPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /resource-hub/item |
-| `tests/Feature/Pages/SchoolsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /schools |
-| `tests/Feature/Pages/SearchPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /search |
-| `tests/Feature/Pages/SitemapXmlPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /sitemap.xml |
-| `tests/Feature/Pages/StatusPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /status |
-| `tests/Feature/Pages/Studymate_ALevelPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/a-level |
-| `tests/Feature/Pages/Studymate_ElementaryPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/elementary |
-| `tests/Feature/Pages/Studymate_HighSchoolPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/high-school |
-| `tests/Feature/Pages/Studymate_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate |
-| `tests/Feature/Pages/Studymate_MiddleSchoolPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/middle-school |
-| `tests/Feature/Pages/TeachersPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /teachers |
-| `tests/Feature/Pages/Techkids_CoursePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids/course |
-| `tests/Feature/Pages/Techkids_CoursesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids/courses |
-| `tests/Feature/Pages/Techkids_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids |
-| `tests/Unit/SiteFunctionsTest.php` | ⬜ Placeholder | 0.6 | Unit tests for includes/site_functions.php |
-| `tests/Feature/Pages/Auth_Oauth_CallbackPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/oauth/callback |
-| `tests/Feature/Pages/Auth_Oauth_IndexPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/oauth |
-| `tests/Feature/Pages/Auth_SocialCompletePageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/social-complete |
-| `tests/Feature/Pages/ChildLoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /child-login |
-| `tests/Feature/Pages/ClassLoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /class-login |
-| `tests/Feature/Pages/Dev_OauthPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /dev/oauth |
-| `tests/Feature/Pages/Dev_PaystackPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /dev/paystack |
-| `tests/Feature/Pages/ForgotPasswordPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /forgot-password |
-| `tests/Feature/Pages/LoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /login |
-| `tests/Feature/Pages/Page2faPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /2fa |
-| `tests/Feature/Pages/ParentConsentPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /parent-consent |
-| `tests/Feature/Pages/RegisterPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /register |
-| `tests/Feature/Pages/ResetPasswordPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /reset-password |
-| `tests/Feature/Pages/VerifyEmailPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-email |
-| `tests/Feature/Pages/VerifyPhonePageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-phone |
-| `tests/Unit/MailFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/mail_functions.php |
-| `tests/Unit/OauthFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/oauth_functions.php |
-| `tests/Unit/ProfileFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/profile_functions.php |
-| `tests/E2E/signup-consent-pay.spec.js` | ⬜ Placeholder | 0.9 | Playwright journey: signup-consent-pay |
-| `tests/E2E/studymate-practice.spec.js` | ⬜ Placeholder | 1.2 | Playwright journey: studymate-practice |
-| `tests/E2E/techkids-lab.spec.js` | ⬜ Placeholder | 1.3 | Playwright journey: techkids-lab |
-| `tests/E2E/offline-sync.spec.js` | ⬜ Placeholder | 1.6 | Playwright journey: offline-sync |
-| `tests/E2E/cbt-mock.spec.js` | ⬜ Placeholder | 2.1 | Playwright journey: cbt-mock |
-| `tests/E2E/chess-game.spec.js` | ⬜ Placeholder | 2.2 | Playwright journey: chess-game |
-| `tests/E2E/ednet-lesson-plan.spec.js` | ⬜ Placeholder | 2.4 | Playwright journey: ednet-lesson-plan |
-| `tests/E2E/olympiad-contest.spec.js` | ⬜ Placeholder | 3.1 | Playwright journey: olympiad-contest |
-
-</details>
+| **All stages** |  |  | **475** |  |
 
 <details><summary><b>Stage 3 — Learning core to launch</b> · 54 files</summary>
 
@@ -920,7 +821,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 44 still needed of 194</summary>
+<details><summary><b>Database migrations</b> — 44 still needed of 195</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -993,11 +894,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 21 still needed of 127</summary>
+<details><summary><b>Form handlers</b> — 20 still needed of 127</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/handlers/newsletter-subscribe.php` | ⬜ Placeholder | 0.6 | POST handler: newsletter subscribe |
 | `public/handlers/parent-approval.php` | ⬜ Placeholder | 1.5 | POST handler: parent approval |
 | `public/handlers/parent-consent-revoke.php` | ⬜ Placeholder | 1.5 | POST handler: parent consent revoke |
 | `public/handlers/parent-wellbeing-save.php` | ⬜ Placeholder | 1.5 | POST handler: parent wellbeing save |
@@ -1021,12 +921,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Front-end assets (CSS, JS, images)</b> — 20 still needed of 33</summary>
+<details><summary><b>Front-end assets (CSS, JS, images)</b> — 18 still needed of 33</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/assets/js/api.js` | ⬜ Placeholder | 0.5 | fetch helper with CSRF header |
-| `public/assets/js/forms.js` | ⬜ Placeholder | 0.5 | Form helpers |
 | `public/assets/js/lesson-player.js` | ⬜ Placeholder | 1.2 | Lesson player, read-aloud, 240p |
 | `public/assets/js/practice.js` | ⬜ Placeholder | 1.2 | Practice autosave and hints |
 | `public/assets/js/blockly-loader.js` | ⬜ Placeholder | 1.3 | Load Blockly |
@@ -1098,7 +996,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Public website</b> — 4 still needed of 54</summary>
+<details><summary><b>Public website</b> — 4 still needed of 55</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1106,15 +1004,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `public/leaderboard.php` | ⬜ Placeholder | 3.1 | Public leaderboards (display names only) |
 | `public/olympiad/event.php` | ⬜ Placeholder | 3.1 | Public Olympiad event (?slug=) |
 | `public/developers.php` | ⬜ Placeholder | 3.5 | Developer portal |
-
-</details>
-
-<details><summary><b>Repository root</b> — 2 still needed of 15</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `.php-cs-fixer.dist.php` | ⬜ Placeholder | 0.2 | Code style configuration |
-| `phpstan.neon` | ⬜ Placeholder | 0.2 | PHPStan configuration |
 
 </details>
 
@@ -1142,13 +1031,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 11 still needed of 46</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 9 still needed of 46</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `scripts/backup.sh` | ⬜ Placeholder | 0.2 | Nightly mariabackup + off-site copy |
-| `scripts/docs-drift.php` | ⬜ Placeholder | 0.3 | CI: generated docs up to date |
-| `scripts/docs-pages.php` | ⬜ Placeholder | 0.6 | Generate docs/page-features.md from page headers |
 | `scripts/docs-workflow.php` | ⬜ Placeholder | 1.1 | Generate workflow diagrams and sitemap |
 | `scripts/partition-maintenance.php` | ⬜ Placeholder | 1.2 | Add next month's partitions; archive old |
 | `scripts/analytics-nightly.php` | ⬜ Placeholder | 1.4 | Analytics summaries and item stats |
@@ -1252,25 +1139,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Templates and emails</b> — 19 still needed of 75</summary>
+<details><summary><b>Templates and emails</b> — 4 still needed of 76</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `templates/cookie-notice.php` | ⬜ Placeholder | 0.5 | Layout: cookie-notice |
-| `templates/partials/alert.php` | ⬜ Placeholder | 0.5 | Partial: alert |
-| `templates/partials/badge.php` | ⬜ Placeholder | 0.5 | Partial: badge |
-| `templates/partials/breadcrumbs.php` | ⬜ Placeholder | 0.5 | Partial: breadcrumbs |
-| `templates/partials/button.php` | ⬜ Placeholder | 0.5 | Partial: button |
-| `templates/partials/card.php` | ⬜ Placeholder | 0.5 | Partial: card |
-| `templates/partials/form-field.php` | ⬜ Placeholder | 0.5 | Partial: form-field |
-| `templates/partials/level-card.php` | ⬜ Placeholder | 0.5 | Partial: level-card |
-| `templates/partials/modal.php` | ⬜ Placeholder | 0.5 | Partial: modal |
-| `templates/partials/pagination.php` | ⬜ Placeholder | 0.5 | Partial: pagination |
-| `templates/partials/progress-ring.php` | ⬜ Placeholder | 0.5 | Partial: progress-ring |
-| `templates/partials/stepper.php` | ⬜ Placeholder | 0.5 | Partial: stepper |
-| `templates/partials/table.php` | ⬜ Placeholder | 0.5 | Partial: table |
-| `templates/partials/tabs.php` | ⬜ Placeholder | 0.5 | Partial: tabs |
-| `templates/partials/toast.php` | ⬜ Placeholder | 0.5 | Partial: toast |
 | `templates/emails/weekly-report.php` | ⬜ Placeholder | 1.5 | Email template: weekly-report |
 | `templates/emails/assignment-new.php` | ⬜ Placeholder | 1.7 | Email template: assignment-new |
 | `templates/emails/certificate-issued.php` | ⬜ Placeholder | 2.4 | Email template: certificate-issued |
@@ -1278,102 +1150,33 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 114 still needed of 166</summary>
+<details><summary><b>Tests</b> — 44 still needed of 170</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `tests/Feature/Api/Admin_Api_V1ApiTest.php` | ⬜ Placeholder | 0.10 | Feature tests for public/admin/api/v1/* |
 | `tests/Feature/Api/Api_V1_SafetyApiTest.php` | ⬜ Placeholder | 0.10 | Feature tests for public/api/v1/safety/* |
-| `tests/Feature/Pages/AboutPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /about |
-| `tests/Feature/Pages/Blog_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /blog |
-| `tests/Feature/Pages/Blog_PostPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /blog/post |
-| `tests/Feature/Pages/CareersPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /careers |
-| `tests/Feature/Pages/ChangelogPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /changelog |
-| `tests/Feature/Pages/ContactPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /contact |
-| `tests/Feature/Pages/EdnetPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /ednet |
-| `tests/Feature/Pages/Errors_403PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 403) |
-| `tests/Feature/Pages/Errors_404PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 404) |
-| `tests/Feature/Pages/Errors_419PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 419) |
-| `tests/Feature/Pages/Errors_500PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 500) |
-| `tests/Feature/Pages/Errors_503PageTest.php` | ⬜ Placeholder | 0.6 | Feature test for (error 503) |
-| `tests/Feature/Pages/Examprep_ExamPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /examprep/exam |
-| `tests/Feature/Pages/Examprep_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /examprep |
-| `tests/Feature/Pages/Help_ArticlePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /help/article |
-| `tests/Feature/Pages/Help_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /help |
-| `tests/Feature/Pages/HomePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for / |
-| `tests/Feature/Pages/HowItWorksPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /how-it-works |
-| `tests/Feature/Pages/Legal_AcceptableUsePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/acceptable-use |
-| `tests/Feature/Pages/Legal_ChildrenPrivacyPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/children-privacy |
-| `tests/Feature/Pages/Legal_CookiesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/cookies |
-| `tests/Feature/Pages/Legal_PrivacyPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/privacy |
-| `tests/Feature/Pages/Legal_RefundsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/refunds |
-| `tests/Feature/Pages/Legal_TermsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /legal/terms |
-| `tests/Feature/Pages/MindgamesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /mindgames |
-| `tests/Feature/Pages/Olympiad_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /olympiad |
-| `tests/Feature/Pages/ParentsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /parents |
-| `tests/Feature/Pages/PricingPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /pricing |
-| `tests/Feature/Pages/ResourceHub_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /resource-hub |
-| `tests/Feature/Pages/ResourceHub_ItemPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /resource-hub/item |
-| `tests/Feature/Pages/SchoolsPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /schools |
-| `tests/Feature/Pages/SearchPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /search |
-| `tests/Feature/Pages/SitemapXmlPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /sitemap.xml |
-| `tests/Feature/Pages/StatusPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /status |
-| `tests/Feature/Pages/Studymate_ALevelPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/a-level |
-| `tests/Feature/Pages/Studymate_ElementaryPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/elementary |
-| `tests/Feature/Pages/Studymate_HighSchoolPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/high-school |
-| `tests/Feature/Pages/Studymate_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate |
-| `tests/Feature/Pages/Studymate_MiddleSchoolPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /studymate/middle-school |
-| `tests/Feature/Pages/TeachersPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /teachers |
-| `tests/Feature/Pages/Techkids_CoursePageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids/course |
-| `tests/Feature/Pages/Techkids_CoursesPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids/courses |
-| `tests/Feature/Pages/Techkids_IndexPageTest.php` | ⬜ Placeholder | 0.6 | Feature test for /techkids |
-| `tests/Unit/SiteFunctionsTest.php` | ⬜ Placeholder | 0.6 | Unit tests for includes/site_functions.php |
 | `tests/Feature/Api/Api_V1ApiTest.php` | ⬜ Placeholder | 0.7 | Feature tests for public/api/v1/* |
 | `tests/Feature/Api/Api_V1_AuthApiTest.php` | ⬜ Placeholder | 0.7 | Feature tests for public/api/v1/auth/* |
 | `tests/Feature/Api/Api_V1_JoinCodesApiTest.php` | ⬜ Placeholder | 0.7 | Feature tests for public/api/v1/join-codes/* |
 | `tests/Feature/Api/Api_V1_LearnersApiTest.php` | ⬜ Placeholder | 0.7 | Feature tests for public/api/v1/learners/* |
 | `tests/Feature/Api/Api_V1_OrgsApiTest.php` | ⬜ Placeholder | 0.7 | Feature tests for public/api/v1/orgs/* |
-| `tests/Feature/Pages/Auth_Oauth_CallbackPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/oauth/callback |
-| `tests/Feature/Pages/Auth_Oauth_IndexPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/oauth |
-| `tests/Feature/Pages/Auth_SocialCompletePageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /auth/social-complete |
-| `tests/Feature/Pages/ChildLoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /child-login |
-| `tests/Feature/Pages/ClassLoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /class-login |
-| `tests/Feature/Pages/Dev_OauthPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /dev/oauth |
-| `tests/Feature/Pages/Dev_PaystackPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /dev/paystack |
-| `tests/Feature/Pages/ForgotPasswordPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /forgot-password |
-| `tests/Feature/Pages/LoginPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /login |
-| `tests/Feature/Pages/Page2faPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /2fa |
-| `tests/Feature/Pages/ParentConsentPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /parent-consent |
-| `tests/Feature/Pages/RegisterPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /register |
-| `tests/Feature/Pages/ResetPasswordPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /reset-password |
-| `tests/Feature/Pages/VerifyEmailPageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-email |
-| `tests/Feature/Pages/VerifyPhonePageTest.php` | ⬜ Placeholder | 0.7 | Feature test for /verify-phone |
-| `tests/Unit/MailFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/mail_functions.php |
-| `tests/Unit/OauthFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/oauth_functions.php |
-| `tests/Unit/ProfileFunctionsTest.php` | ⬜ Placeholder | 0.7 | Unit tests for includes/profile_functions.php |
-| `tests/E2E/signup-consent-pay.spec.js` | ⬜ Placeholder | 0.9 | Playwright journey: signup-consent-pay |
 | `tests/Feature/Api/Api_V1_BillingApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/billing/* |
 | `tests/Feature/Api/Api_V1_CatalogApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/catalog/* |
 | `tests/Unit/CurriculumFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/curriculum_functions.php |
-| `tests/E2E/studymate-practice.spec.js` | ⬜ Placeholder | 1.2 | Playwright journey: studymate-practice |
 | `tests/Feature/Api/Api_V1_StudymateApiTest.php` | ⬜ Placeholder | 1.2 | Feature tests for public/api/v1/studymate/* |
-| `tests/E2E/techkids-lab.spec.js` | ⬜ Placeholder | 1.3 | Playwright journey: techkids-lab |
 | `tests/Feature/Api/Api_V1_PublicApiTest.php` | ⬜ Placeholder | 1.3 | Feature tests for public/api/v1/public/* |
 | `tests/Feature/Api/Api_V1_TechkidsApiTest.php` | ⬜ Placeholder | 1.3 | Feature tests for public/api/v1/techkids/* |
 | `tests/Unit/ProgressFunctionsTest.php` | ⬜ Placeholder | 1.4 | Unit tests for includes/progress_functions.php |
 | `tests/Feature/Pages/ReportPageTest.php` | ⬜ Placeholder | 1.5 | Feature test for /report |
 | `tests/Unit/ParentFunctionsTest.php` | ⬜ Placeholder | 1.5 | Unit tests for includes/parent_functions.php |
-| `tests/E2E/offline-sync.spec.js` | ⬜ Placeholder | 1.6 | Playwright journey: offline-sync |
 | `tests/Feature/Api/Api_V1_SyncApiTest.php` | ⬜ Placeholder | 1.6 | Feature tests for public/api/v1/sync/* |
 | `tests/Unit/SyncFunctionsTest.php` | ⬜ Placeholder | 1.6 | Unit tests for includes/sync_functions.php |
 | `tests/Feature/Api/Api_V1_ClassesApiTest.php` | ⬜ Placeholder | 1.7 | Feature tests for public/api/v1/classes/* |
-| `tests/E2E/cbt-mock.spec.js` | ⬜ Placeholder | 2.1 | Playwright journey: cbt-mock |
 | `tests/Feature/Api/Api_V1_ExamprepApiTest.php` | ⬜ Placeholder | 2.1 | Feature tests for public/api/v1/examprep/* |
-| `tests/E2E/chess-game.spec.js` | ⬜ Placeholder | 2.2 | Playwright journey: chess-game |
 | `tests/Feature/Api/Api_V1_MindgamesApiTest.php` | ⬜ Placeholder | 2.2 | Feature tests for public/api/v1/mindgames/* |
 | `tests/Unit/MindgamesFunctionsTest.php` | ⬜ Placeholder | 2.2 | Unit tests for includes/mindgames_functions.php |
 | `tests/Feature/Api/Api_V1_AiApiTest.php` | ⬜ Placeholder | 2.3 | Feature tests for public/api/v1/ai/* |
-| `tests/E2E/ednet-lesson-plan.spec.js` | ⬜ Placeholder | 2.4 | Playwright journey: ednet-lesson-plan |
 | `tests/Feature/Api/Api_V1_EdnetApiTest.php` | ⬜ Placeholder | 2.4 | Feature tests for public/api/v1/ednet/* |
 | `tests/Feature/Pages/CertificatePageTest.php` | ⬜ Placeholder | 2.4 | Feature test for /certificate |
 | `tests/Feature/Pages/VerifyCertificatePageTest.php` | ⬜ Placeholder | 2.4 | Feature test for /verify-certificate |
@@ -1385,7 +1188,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/Unit/SchoolFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/school_functions.php |
 | `tests/Feature/Api/Api_V1_ResourceHubApiTest.php` | ⬜ Placeholder | 2.7 | Feature tests for public/api/v1/resource-hub/* |
 | `tests/Unit/AffiliateFunctionsTest.php` | ⬜ Placeholder | 2.7 | Unit tests for includes/affiliate_functions.php |
-| `tests/E2E/olympiad-contest.spec.js` | ⬜ Placeholder | 3.1 | Playwright journey: olympiad-contest |
 | `tests/Feature/Api/Api_V1_OlympiadApiTest.php` | ⬜ Placeholder | 3.1 | Feature tests for public/api/v1/olympiad/* |
 | `tests/Feature/Pages/LeaderboardPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /leaderboard |
 | `tests/Feature/Pages/Olympiad_EventPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /olympiad/event |
@@ -1493,28 +1295,26 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 | Step | Files still needed | Of which working shells |
 |---|---|---|
-| 0.2 | 9 | — |
-| 0.3 | 2 | — |
-| 0.5 | 17 | — |
-| 0.6 | 46 | — |
-| 0.7 | 43 | — |
-| 0.9 | 11 | — |
+| 0.2 | 7 | — |
+| 0.3 | 1 | — |
+| 0.7 | 25 | — |
+| 0.9 | 10 | — |
 | 0.10 | 7 | — |
 | 1.1 | 9 | — |
-| 1.2 | 16 | — |
-| 1.3 | 23 | — |
+| 1.2 | 15 | — |
+| 1.3 | 22 | — |
 | 1.4 | 15 | — |
 | 1.5 | 14 | 4 |
-| 1.6 | 9 | — |
+| 1.6 | 8 | — |
 | 1.7 | 11 | 3 |
-| 2.1 | 23 | 7 |
-| 2.2 | 23 | 4 |
+| 2.1 | 22 | 7 |
+| 2.2 | 22 | 4 |
 | 2.3 | 29 | 2 |
-| 2.4 | 41 | 7 |
+| 2.4 | 40 | 7 |
 | 2.5 | 15 | 5 |
 | 2.6 | 4 | — |
 | 2.7 | 15 | 1 |
-| 3.1 | 41 | 13 |
+| 3.1 | 40 | 13 |
 | 3.2 | 1 | — |
 | 3.3 | 14 | 2 |
 | 3.4 | 36 | 6 |

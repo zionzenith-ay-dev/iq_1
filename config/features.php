@@ -6,4 +6,5 @@ return [
     'site.resource_hub' => true,
     'site.blog'         => true,
     'site.contact_form' => true,
+    'site.newsletter'   => true,
 ];

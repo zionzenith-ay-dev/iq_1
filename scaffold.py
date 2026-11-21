@@ -210,6 +210,7 @@ for url, purpose in [
     ("/search", "Site search (MariaDB FULLTEXT)"),
     ("/status", "Service status"),
     ("/changelog", "Release notes"),
+    ("/newsletter", "Newsletter: confirm or unsubscribe from the emailed link (double opt-in, adults only)"),
 ]:
     P(url, "public", 0, "0.6", purpose, "docs/ARCHITECTURE.md §6")
 for slug, title, classes, ages, _ in STUDYMATE_LEVELS:
@@ -478,7 +479,8 @@ for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0),
                        ("password-changed", "0.7", 0), ("child-locked", "0.7", 0), ("appraisal-opened", "3.4", 3),
                        ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("tutoring-booked", "4.x", 4), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
-                       ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3)]:
+                       ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3),
+                       ("newsletter-confirm", "0.6", 0)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
 
 for c in ["tokens", "base", "components", "bands", "dashboard", "marketing", "print"]:
@@ -590,7 +592,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("191_alter_rs_items_author", "Author of IQSkool-owned Resource Hub items"),
                 ("192_create_mg_tournament_entries", "Tournament entries (score and time)"),
                 ("193_create_mg_word_finds", "Words found on daily word-tile boards"),
-                ("194_alter_ol_registrations_times", "When a learner started and finished a contest")]:
+                ("194_alter_ol_registrations_times", "When a learner started and finished a contest"),
+                ("195_create_mkt_newsletter_subscribers", "Newsletter sign-ups with double opt-in")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -688,6 +691,10 @@ for path, kind, phase, step, desc in [
     ("tests/Unit/AdminFunctionsTest.php", "test", 0, "0.10", "Unit tests for admin functions"),
     ("templates/partials/report-concern.php", "template", 0, "0.10", "Report a concern form (children and adults) → safety queue"),
     ("templates/partials/sg-queue.php", "template", 0, "0.10", "Safeguarding queue with response-time timers"),
+    ("tests/Support/PageClient.php", "test", 0, "0.6", "Renders a real page in a separate PHP process for feature tests"),
+    ("tests/Support/PageTestCase.php", "test", 0, "0.6", "Base class for page feature tests: shared layout, CSP and form checks"),
+    ("tests/E2E/helpers.js", "test", 0, "0.2", "Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)"),
+    ("playwright.config.js", "config", 0, "0.2", "Playwright configuration for the browser journeys (desktop and phone)"),
     ("scripts/broadcasts-send.php", "script", 0, "L.1", "Send scheduled broadcasts (every 5 minutes)"),
     ("templates/partials/content-review.php", "template", 1, "1.1", "Review actions for studio lessons, questions and labs"),
     ("templates/partials/lab.php", "template", 1, "1.1", "Interactive lab drawn on the server (works without JavaScript)"),

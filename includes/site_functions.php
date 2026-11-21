@@ -95,7 +95,7 @@ function site_public_urls(): array
 {
     $urls = ['/', '/studymate', '/techkids', '/techkids/courses', '/examprep', '/olympiad', '/mindgames', '/ednet',
              '/resource-hub', '/pricing', '/how-it-works', '/parents', '/schools', '/teachers', '/about', '/careers',
-             '/contact', '/help', '/blog', '/search', '/status', '/changelog',
+             '/contact', '/help', '/blog', '/search', '/status', '/changelog', '/newsletter',
              '/legal/terms', '/legal/privacy', '/legal/cookies', '/legal/children-privacy', '/legal/refunds', '/legal/acceptable-use'];
     foreach (site_safe(fn () => curriculum_levels(), []) as $l) {
         $urls[] = '/studymate/' . $l['code'];
@@ -110,4 +110,83 @@ function site_public_urls(): array
         $urls[] = '/resource-hub/item?slug=' . $i['slug'];
     }
     return $urls;
+}
+
+// --- Newsletter (adults only, double opt-in) -----------------------------------------------------------------------
+
+const NEWSLETTER_PENDING_DAYS = 30;
+
+/**
+ * Sign an adult up (or re-send the confirmation). Always looks the same from outside, so the form never reveals
+ * whether an address is already on the list. A confirmed address is left alone; an unsubscribed one starts again as
+ * pending. Sends one email with a confirm link. @return string the raw link token (tests), '' when nothing was sent.
+ */
+function newsletter_subscribe(string $email, string $source = 'footer'): string
+{
+    $email = mb_strtolower(trim($email));
+    $row = db_one('SELECT id, status FROM mkt_newsletter_subscribers WHERE email = ?', [$email]);
+    if ($row !== null && $row['status'] === 'confirmed') {
+        return '';
+    }
+    $raw = bin2hex(random_bytes(32));
+    $hash = hash('sha256', $raw, true);
+    $consent = t('marketing.newsletter.consent');
+    $id = $row['id'] ?? uuid7();
+    if ($row === null) {
+        db_exec('INSERT INTO mkt_newsletter_subscribers (id, email, token_hash, source, consent_text, ip_hash) VALUES (?, ?, ?, ?, ?, ?)',
+            [$id, $email, $hash, mb_substr($source, 0, 32), $consent, client_ip_hash()]);
+    } else {
+        db_exec("UPDATE mkt_newsletter_subscribers SET status = 'pending', token_hash = ?, consent_text = ?, ip_hash = ?, created_at = CURRENT_TIMESTAMP(3),
+                 confirmed_at = NULL, unsubscribed_at = NULL WHERE id = ?", [$hash, $consent, client_ip_hash(), $row['id']]);
+    }
+    mail_send_template($email, 'newsletter-confirm', ['url' => url('/newsletter?token=' . $raw)]);
+    emit_event('newsletter.subscribed', 'newsletter', $id, ['source' => $source]);
+    return $raw;
+}
+
+/** The sign-up a link token belongs to, or null. */
+function newsletter_find(string $raw): ?array
+{
+    if (!preg_match('/^[a-f0-9]{64}$/', $raw)) {
+        return null;
+    }
+    return db_one('SELECT id, email, status, created_at FROM mkt_newsletter_subscribers WHERE token_hash = ?', [hash('sha256', $raw, true)]);
+}
+
+/** Confirm from the emailed link (pending links expire after NEWSLETTER_PENDING_DAYS). */
+function newsletter_confirm(string $raw): bool
+{
+    $row = newsletter_find($raw);
+    if ($row === null || $row['status'] === 'unsubscribed') {
+        return false;
+    }
+    if ($row['status'] === 'confirmed') {
+        return true;
+    }
+    return db_exec("UPDATE mkt_newsletter_subscribers SET status = 'confirmed', confirmed_at = CURRENT_TIMESTAMP(3)
+                    WHERE id = ? AND status = 'pending' AND created_at > DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL ? DAY)",
+        [$row['id'], NEWSLETTER_PENDING_DAYS]) > 0;
+}
+
+/** Unsubscribe from the link in any newsletter email. Works at any time, needs no sign-in. */
+function newsletter_unsubscribe(string $raw): bool
+{
+    $row = newsletter_find($raw);
+    if ($row === null) {
+        return false;
+    }
+    db_exec("UPDATE mkt_newsletter_subscribers SET status = 'unsubscribed', unsubscribed_at = COALESCE(unsubscribed_at, CURRENT_TIMESTAMP(3)) WHERE id = ?", [$row['id']]);
+    return true;
+}
+
+/**
+ * Retention: delete sign-ups never confirmed within NEWSLETTER_PENDING_DAYS, and replace the address of anyone who
+ * unsubscribed more than 30 days ago with a one-way hash (kept only so a re-subscribe starts fresh). Returns rows changed.
+ */
+function newsletter_retention(): int
+{
+    $n = db_exec("DELETE FROM mkt_newsletter_subscribers WHERE status = 'pending' AND created_at < DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL ? DAY)", [NEWSLETTER_PENDING_DAYS]);
+    $n += db_exec("UPDATE mkt_newsletter_subscribers SET email = CONCAT('erased:', SHA2(email, 256)), ip_hash = NULL
+                   WHERE status = 'unsubscribed' AND unsubscribed_at < DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 30 DAY) AND email NOT LIKE 'erased:%'");
+    return $n;
 }

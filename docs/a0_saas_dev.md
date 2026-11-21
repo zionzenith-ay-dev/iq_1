@@ -101,7 +101,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 | Built tables and columns | [data-dictionary.md](./data-dictionary.md) | **Yes** (`php scripts/db-docs.php`) |
 | Files per step and per phase | [dev-stages.md](./dev-stages.md), [file-structure.md](./file-structure.md) | **Yes** (`python3 scaffold.py`) |
 | Every planned file with its real status, and the files still needed | [ideal-file-set.md](./ideal-file-set.md) (plan: `docs/file-plan.tsv`) | **Yes** (`composer files`) |
-| Pages and dashboards | `config/dashboards.json` → [page-features.md](./page-features.md), [dashboards.csv](./dashboards.csv) | **Yes** |
+| Pages and dashboards | The page files and `config/dashboards.json` → [page-features.md](./page-features.md) (`composer pages`), [dashboards.csv](./dashboards.csv) | **Yes** (CI-checked) |
 | Roles and permissions | [roles.md](./roles.md) · code: `includes/authz_functions.php` | No |
 | Sign-in flows | [auth-guide.md](./auth-guide.md) | No |
 | Security controls | [security.md](./security.md) | No |
@@ -349,7 +349,9 @@ Before turning a service on in production: keys in the secret manager (never in 
 | Smoke | `composer smoke` | Every public URL, sign-in redirects, hidden files never served |
 | Journeys | `composer smoke:auth` | Sign-up, consent, child and class sign-in, phone codes, checkout, courses, tutoring, StudyMate, TechKids |
 | Accessibility | `npm run a11y` | axe-core WCAG 2.2 AA on key pages at desktop, phone and dark |
-| Generated docs | `php scripts/db-docs.php --check`, `php scripts/functionality-summary.php --check`, `php scripts/content-tracker.php --check` | Docs match the database and the code |
+| Generated docs | `composer docs:check` (`scripts/docs-drift.php --with-db`: scaffold, ideal file set, page features, data dictionary, functionality summary, content tracker) | Docs match the database and the code |
+| Browser journeys | `npm run e2e` (Playwright, `tests/E2E`) | Sign-up to payment, learning, games and teaching journeys work in a real browser on desktop and phone |
+| Static analysis and style | `composer analyse`, `composer cs` (PHPStan, PHP-CS-Fixer; report-only in CI for now) | No type errors or style drift |
 
 `composer check` runs lint, module rules, the scaffold check and unit tests. Journeys need a running site with demo data.
 
@@ -441,7 +443,7 @@ children's safety rules SG-01–SG-14 apply.
 | D12 | `DATABASE.md` + generated `data-dictionary.md` | `db-docs.php --check` green |
 | D13 | `auth-guide.md` | Every flow has a journey check |
 | D14 | `workflows.md` | Every journey ends somewhere real |
-| D15 | `page-features.md` (generated) | Regenerated from page headers |
+| D15 | `page-features.md` (generated) | Regenerated from the page files by `scripts/docs-pages.php`; CI checks it |
 | D16 | `dashboards.csv`, `dashboards-backend.csv` | Generated from `dashboards.json` |
 | D17 | `API.md` | Matches `openapi.yaml` |
 | D18 | `api-guide.md` | Quick start runs against staging |

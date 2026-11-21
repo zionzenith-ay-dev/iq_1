@@ -9,9 +9,9 @@
 |---|---|---|---|
 | Unit | `tests/Unit/` | One function in `includes/`; tests needing the database skip when it is down. Includes content validation for every StudyMate subject and TechKids course | Every push (CI) — live |
 | Journeys | `scripts/smoke-test.php`, `scripts/auth-smoke.php` | Every public page and asset, sign-in redirects, hidden files; sign-up, consent, child sign-in, checkout, courses, tutoring, StudyMate and TechKids over real HTTP | Every push (CI) — live |
-| Feature (pages) | `tests/Feature/Pages/` | Real HTTP request to a page: status, title, sections, access per role | Every push — placeholders, planned |
+| Feature (pages) | `tests/Feature/Pages/` | The real page rendered in its own PHP process (`tests/Support/PageClient.php`, base class `PageTestCase`): status, redirect target, one h1, landmarks, strict CSP, CSRF on every POST form, labels tied to fields, page-specific content | Every push (CI) — live for every public and sign-in page; dashboard pages also in `tests/Feature/DashboardPagesTest.php` |
 | Feature (API) | `tests/Feature/Api/` | Endpoint responses validated against `openapi.yaml`; errors; rate limits; idempotency | Every push — planned (step 2.6) |
-| E2E | `tests/E2E/*.spec.js` | Playwright browser journeys (pay, practice, CBT, chess, offline sync) | Every PR — placeholders, planned |
+| E2E | `tests/E2E/*.spec.js` | Playwright browser journeys on desktop and phone (`playwright.config.js`): sign-up → consent → pay, StudyMate practice, code lab, CBT mock, chess, lesson plan, Olympiad, low-connection use (offline sync turns on with step 1.6) | Every push (CI) — live |
 | Eval | `ai-gateway/evals/` | AI quality and safety thresholds | On AI changes |
 | Load | `infra/load-tests/` | Exam-season and contest peaks | Before releases and seasons |
 
@@ -71,3 +71,15 @@ composer smoke && composer smoke:auth
 ```
 
 (with the site running; Docker: `make smoke smoke-auth`)
+
+```bash
+E2E_BASE_URL=http://localhost:8080 npm run e2e
+```
+
+(browser journeys with the site running and the demo seed loaded)
+
+```bash
+composer docs:check
+```
+
+(every generated doc matches the code; needs a freshly migrated and seeded database)

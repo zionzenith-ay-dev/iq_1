@@ -16,7 +16,7 @@ if ($exam === null) {
 }
 public_page(['key' => 'exam', 'title' => $exam['name'] . ' practice — ExamPrep | IQSkool', 'description' => $exam['full_name'] . ': ' . t('marketing.examprep.hero.subtitle')], function () use ($exam): void { ?>
 <section class="hero hero--module hero--examprep"><div class="container">
-  <p class="eyebrow"><a href="/examprep">ExamPrep</a></p>
+  <?php view('partials/breadcrumbs', ['items' => [['ExamPrep', '/examprep'], [$exam['name']]]]); ?>
   <h1><?= e($exam['name']) ?></h1>
   <p class="lead"><?= e($exam['full_name']) ?></p>
   <table class="table"><tbody>

@@ -12,7 +12,7 @@ if ($article === null) {
 }
 public_page(['key' => 'help-article', 'title' => $article['title'] . ' — ' . t('help.title') . ' | IQSkool', 'description' => $article['body'][0]], function () use ($article): void { ?>
 <section class="section"><div class="container prose">
-  <p class="eyebrow"><a href="/help"><?= e(t('help.title')) ?></a></p>
+  <?php view('partials/breadcrumbs', ['items' => [[t('help.title'), '/help'], [$article['title']]]]); ?>
   <h1><?= e($article['title']) ?></h1>
   <?php foreach ($article['body'] as $p): ?><p><?= e($p) ?></p><?php endforeach; ?>
   <?php if ($article['category'] === 'safety' && ($me = current_user()) !== null): view('partials/report-concern', ['return' => '/help/article?slug=' . rawurlencode((string) $_GET['slug']), 'child' => !empty($me['is_child'])]); endif; ?>

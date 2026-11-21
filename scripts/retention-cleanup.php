@@ -2,7 +2,8 @@
 /**
  * IQSkool — daily retention job: erases every adult account whose 14-day deletion grace period has ended
  * (account_erase(): personal data removed, children with no other guardian anonymised, invoices and audit kept),
- * removes in-app notifications older than 180 days and study-helper conversations older than 30 days.
+ * removes in-app notifications older than 180 days and study-helper conversations older than 30 days, deletes newsletter
+ * sign-ups never confirmed within 30 days and anonymises addresses unsubscribed for over 30 days.
  *
  * Usage:   php scripts/retention-cleanup.php [--dry-run]
  * Exit:    0 done · 1 error
@@ -24,7 +25,8 @@ try {
     }
     $old = $dry ? 0 : retention_purge_notifications(180);
     $ai = $dry ? 0 : ai_retention();
-    echo ($dry ? '[dry run] ' : '') . 'Accounts due for erasure: ' . count($due) . " · erased: $erased · old notifications removed: $old · helper conversations removed: $ai\n";
+    $nl = $dry ? 0 : newsletter_retention();
+    echo ($dry ? '[dry run] ' : '') . 'Accounts due for erasure: ' . count($due) . " · erased: $erased · old notifications removed: $old · helper conversations removed: $ai · newsletter rows cleaned: $nl\n";
     exit(0);
 } catch (Throwable $e) {
     app_log('error', 'retention_failed', ['error' => $e->getMessage()]);

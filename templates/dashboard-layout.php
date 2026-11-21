@@ -21,7 +21,10 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <link rel="stylesheet" href="<?= e(asset('css/dashboard.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/bands.css')) ?>">
   <link rel="stylesheet" href="<?= e(asset('css/print.css')) ?>" media="print">
+  <meta name="csrf-token" content="<?= e(csrf_token()) ?>">
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
+  <script src="<?= e(asset('js/api.js')) ?>" defer></script>
 </head>
 <body class="dash dash--<?= e($role) ?> <?= e(band_class($role)) ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>
@@ -30,9 +33,7 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <div class="dash__main">
     <?php view('dashboard-topbar', ['user' => $user, 'role' => $role, 'item' => $item]); ?>
     <main id="main" class="dash__content" tabindex="-1">
-      <?php foreach (flash_take() as $f): ?>
-        <div class="alert alert--<?= e($f['type']) ?>" role="status"><?= e($f['message']) ?></div>
-      <?php endforeach; ?>
+      <?php view('partials/toast', ['messages' => flash_take()]); ?>
       <?php if ($body !== null): $body($user); else: view('partials/dashboard-placeholder', ['item' => $item, 'role' => $role, 'user' => $user, 'nav' => $nav, 'home' => $home]); endif; ?>
     </main>
     <footer class="dash__footer muted">

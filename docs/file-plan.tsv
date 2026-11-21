@@ -441,6 +441,7 @@ database/migrations/191_alter_rs_items_author.sql	migration	0	0.7	Author of IQSk
 database/migrations/192_create_mg_tournament_entries.sql	migration	0	0.7	Tournament entries (score and time)
 database/migrations/193_create_mg_word_finds.sql	migration	0	0.7	Words found on daily word-tile boards
 database/migrations/194_alter_ol_registrations_times.sql	migration	0	0.7	When a learner started and finished a contest
+database/migrations/195_create_mkt_newsletter_subscribers.sql	migration	0	0.7	Newsletter sign-ups with double opt-in
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -729,6 +730,7 @@ legacy/README.md	doc	0	0.1	Legacy pages (index_ok2.php, nav.php) move here in st
 package.json	npmpkg	0	0.2	Dev tools only (Playwright, Lighthouse CI)
 phpstan.neon	neon	0	0.2	PHPStan configuration
 phpunit.xml.dist	phpunit	0	0.2	PHPUnit configuration
+playwright.config.js	config	0	0.2	Playwright configuration for the browser journeys (desktop and phone)
 public/2fa.php	page	0	0.7	Second factor
 public/about.php	page	0	0.6	Mission, team, partners
 public/account/achievements.php	page	0	0.8	Badges and certificates
@@ -1183,6 +1185,7 @@ public/library/tool.php	page	2	2.7	Launch a software or ed-tool item with its li
 public/login.php	page	0	0.7	Sign in (password or email code)
 public/manifest.webmanifest	json	1	1.6	PWA manifest
 public/mindgames.php	page	0	0.6	MindGames landing page
+public/newsletter.php	page	0	0.6	Newsletter: confirm or unsubscribe from the emailed link (double opt-in, adults only)
 public/notifications.php	page	1	1.4	In-app notifications
 public/olympiad/event.php	page	3	3.1	Public Olympiad event (?slug=)
 public/olympiad/index.php	page	0	0.6	Olympiad landing page
@@ -1374,6 +1377,7 @@ templates/emails/certificate-issued.php	template	2	2.4	Email template: certifica
 templates/emails/child-locked.php	template	0	0.7	Email template: child-locked
 templates/emails/contest-result.php	template	3	3.1	Email template: contest-result
 templates/emails/guardian-consent.php	template	0	0.7	Email template: guardian-consent
+templates/emails/newsletter-confirm.php	template	0	0.6	Email template: newsletter-confirm
 templates/emails/otp.php	template	0	0.7	Email template: otp
 templates/emails/password-changed.php	template	0	0.7	Email template: password-changed
 templates/emails/password-reset.php	template	0	0.7	Email template: password-reset
@@ -1437,6 +1441,7 @@ templates/sections/module-landing.php	template	0	0.6	Module landing page layout
 tests/E2E/cbt-mock.spec.js	js	2	2.1	Playwright journey: cbt-mock
 tests/E2E/chess-game.spec.js	js	2	2.2	Playwright journey: chess-game
 tests/E2E/ednet-lesson-plan.spec.js	js	2	2.4	Playwright journey: ednet-lesson-plan
+tests/E2E/helpers.js	test	0	0.2	Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)
 tests/E2E/offline-sync.spec.js	js	1	1.6	Playwright journey: offline-sync
 tests/E2E/olympiad-contest.spec.js	js	3	3.1	Playwright journey: olympiad-contest
 tests/E2E/signup-consent-pay.spec.js	js	0	0.9	Playwright journey: signup-consent-pay
@@ -1509,6 +1514,7 @@ tests/Feature/Pages/Legal_RefundsPageTest.php	test	0	0.6	Feature test for /legal
 tests/Feature/Pages/Legal_TermsPageTest.php	test	0	0.6	Feature test for /legal/terms
 tests/Feature/Pages/LoginPageTest.php	test	0	0.7	Feature test for /login
 tests/Feature/Pages/MindgamesPageTest.php	test	0	0.6	Feature test for /mindgames
+tests/Feature/Pages/NewsletterPageTest.php	test	0	0.6	Feature test for /newsletter
 tests/Feature/Pages/Olympiad_EventPageTest.php	test	3	3.1	Feature test for /olympiad/event
 tests/Feature/Pages/Olympiad_IndexPageTest.php	test	0	0.6	Feature test for /olympiad
 tests/Feature/Pages/Page2faPageTest.php	test	0	0.7	Feature test for /2fa
@@ -1536,6 +1542,8 @@ tests/Feature/Pages/Techkids_IndexPageTest.php	test	0	0.6	Feature test for /tech
 tests/Feature/Pages/VerifyCertificatePageTest.php	test	2	2.4	Feature test for /verify-certificate
 tests/Feature/Pages/VerifyEmailPageTest.php	test	0	0.7	Feature test for /verify-email
 tests/Feature/Pages/VerifyPhonePageTest.php	test	0	0.7	Feature test for /verify-phone
+tests/Support/PageClient.php	test	0	0.6	Renders a real page in a separate PHP process for feature tests
+tests/Support/PageTestCase.php	test	0	0.6	Base class for page feature tests: shared layout, CSP and form checks
 tests/Unit/AccountFunctionsTest.php	test	0	0.8	Unit tests for account functions
 tests/Unit/AdminFunctionsTest.php	test	0	0.10	Unit tests for admin functions
 tests/Unit/AffiliateFunctionsTest.php	test	2	2.7	Unit tests for includes/affiliate_functions.php
