@@ -1,6 +1,6 @@
 # MindGames: Chess
 
-> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
+> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Partial (playable content is in the game engine — see [functionality-summary.md](/docs/functionality-summary.md); more is produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 ## Content
 

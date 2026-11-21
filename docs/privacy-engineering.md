@@ -74,7 +74,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PV-05 | Report share links: expiring, revocable, audited | ✅ | 1.5 | `includes/progress_functions.php` · `public/report.php` · `public/handlers/report-share-revoke.php` |
 | PV-06 | Data export — built: JSON download of the account, children, progress, consents and invoices (no secrets); left: PDF and a signed link for 7 days | ◐ | 0.8 | `public/account/privacy.php` · `public/handlers/account-export-request.php` |
 | PV-07 | Deletion — built: request with password, 14-day grace, cancel; left: OTP confirmation and the erasure job in every module | ◐ | 0.8 | `public/handlers/account-delete-request.php` · `includes/account_functions.php` |
-| PV-08 | Daily retention job | ☐ | 3.6 | `scripts/retention-cleanup.php` |
+| PV-08 | Daily retention job (account erasure after the grace period, notifications after 180 days, study-helper conversations after 30 days) | ✅ | 3.6 | `scripts/retention-cleanup.php` |
 | PV-09 | Staff views of child data audited — built: support account look-ups and safeguarding consent look-ups are audited; left: read-only impersonation with a reason | ◐ | 0.10 | `includes/support_functions.php` · `includes/safeguarding_functions.php` |
 | PV-10 | Partner APIs get pseudonymous IDs unless the school has consent to share names | ☐ | 3.5 | `includes/partner_functions.php` |
 | PV-11 | DPIA checklist in the pull request template | ☐ | L.1 | `.github/pull_request_template.md` |

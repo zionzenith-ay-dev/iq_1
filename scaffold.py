@@ -850,7 +850,7 @@ for f, phase, step, desc in [
     ("deployment.md", 0, "0.2", "Deployment (D22)"), ("hosting-guide.md", 0, "0.2", "Single-server and cPanel hosting (D22; merged 2026-11-19)"),
     ("devops-guide.md", 0, "0.2", "DevOps guide and roadmap (D23; merged 2026-11-19)"),
     ("user-guide.md", 1, "1.4", "User guide per role (D24)"), ("launch-checklist.md", 1, "L.1", "Launch checklist (D25)"),
-    ("remaining-work.md", 1, "L.1", "Remaining work (D25)"), ("business-plan.md", 0, "0.1", "Business plan (D26)"),
+    ("remaining-work.md", 1, "L.1", "Remaining work (D25)"), ("progress-tracking.md", 0, "0.1", "Index of the docs that track development progress"), ("business-plan.md", 0, "0.1", "Business plan (D26)"),
     ("ceo-roadmap.md", 3, "3.6", "CEO roadmap (D27)"), ("saas-review.md", 3, "3.6", "SaaS review and project rating (D28; merged 2026-11-19)"),
     ("prompt-feedback.md", 0, "0.1", "Final replies per prompt (D29)"),
     ("changelog.md", 0, "0.1", "Changelog (D30)"), ("release-management.md", 3, "3.6", "Release management (P15)"),

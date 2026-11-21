@@ -23,7 +23,7 @@
 | **TechKids** (courses) | 23 | 4 | 0 | 19 | 0 | 29 of 171 modules (17%) | `██░░░░░░░░` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
-| **MindGames** (games) | 5 | 0 | 0 | 0 | 5 | games with steps 2.2 and 3.3 | `░░░░░░░░░░` |
+| **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
 Practice and quiz questions written: **165** StudyMate practice · **87** TechKids quiz · **204** EdNet quiz.
@@ -1285,11 +1285,11 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 
 | Game | Status | Built in step |
 |---|---|---|
-| Chess | 📄 Outline | 2.2 |
-| Original word-tile game | 📄 Outline | 3.3 |
-| Q-Code Quest | 📄 Outline | 3.3 |
-| Q-Lang | 📄 Outline | 3.3 |
-| Q-Maths Quest | 📄 Outline | 2.2 |
+| Chess | 🟡 Partial | 2.2 |
+| Original word-tile game | 🟡 Partial | 3.3 |
+| Q-Code Quest | 🟡 Partial | 3.3 |
+| Q-Lang | 🟡 Partial | 3.3 |
+| Q-Maths Quest | 🟡 Partial | 2.2 |
 
 ## 6. Olympiad, resources and the skill graph
 

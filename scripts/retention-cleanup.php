@@ -6,7 +6,7 @@
  *
  * Usage:   php scripts/retention-cleanup.php [--dry-run]
  * Exit:    0 done · 1 error
- * Schedule: daily at 03:30 West Africa Time (docs/deployment.md §7). Safe to re-run.
+ * Schedule: daily at 04:00 West Africa Time (docs/deployment.md §7). Safe to re-run.
  * Step 0.4 / L.1 · docs/privacy-engineering.md §2–3
  */
 declare(strict_types=1);

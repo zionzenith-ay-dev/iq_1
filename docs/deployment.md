@@ -89,4 +89,4 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | DP-13 | Grading worker | ☐ | 2.1 | `services/workers/grading_worker.php` |
 | DP-14 | Realtime server and leaderboard snapshots | ☐ | 2.2 | `services/realtime/server.php` · `scripts/leaderboard-snapshot.php` |
 | DP-15 | Credential expiry reminders | ☐ | 2.4 | `scripts/credential-expiry.php` |
-| DP-16 | Retention clean-up and monthly partitions | ☐ | 3.6 | `scripts/retention-cleanup.php` · `scripts/partition-maintenance.php` |
+| DP-16 | Retention clean-up and monthly partitions — built: daily retention job; left: partition maintenance | ◐ | 3.6 | `scripts/retention-cleanup.php` · `scripts/partition-maintenance.php` |

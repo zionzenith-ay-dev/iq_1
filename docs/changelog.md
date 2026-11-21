@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Remaining role pages:**
+  - **Account:** a notification centre with an unread count on the bell; app tokens for adults (scoped, expiring, revocable) and the first API endpoint.
+  - **Admin configuration:** data requests, broadcasts (scheduled, by audience), AI settings, Resource Hub review, EdNet catalogue and credentials, demo pipeline; a daily retention job.
+  - **Authors:** an authoring studio for lessons, questions and labs with versions, a skill graph and a two-person review; eBook and course drafts; earnings.
+  - **Learners:** weekly leagues and tournaments, Q-Code Quest, a daily word-tile game, Q-Lang decks, StudyMate labs, a guided-hints study helper, a TechKids code lab, and the Olympiad daily challenge and contests with certificates.
+- **Progress tracking index** (`docs/progress-tracking.md`): which doc shows what is built, what is left and how each stays current.
 - **Stage 1 (foundation) complete:**
   - **Account pages:** profile, password change, optional two-step verification for every adult, notification choices, sign-ins with "sign out of other devices", data export, account deletion with a 14-day grace period; home pages for parents, teachers and schools.
   - **Billing operations:** see each plan period on the billing page, switch renewal reminders off or on, extend or change plan, download receipts; reminders 14 and 3 days before a plan ends; an email when a payment fails; daily reconciliation; VAT (7.5%) shown on every receipt.

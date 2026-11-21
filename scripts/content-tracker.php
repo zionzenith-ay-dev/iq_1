@@ -144,7 +144,8 @@ sort($exams);
 $gameStep = ['chess' => '2.2', 'qmaths' => '2.2', 'qcode' => '3.3', 'words' => '3.3', 'qlang' => '3.3'];
 $games = [];
 foreach (glob("$root/content/mindgames/*/README.md") ?: [] as $f) {
-    $games[] = [$cell($readmeTitle($f, 'MindGames: ')), MARK['outline'], $gameStep[basename(dirname($f))] ?? '—'];
+    $st = preg_match('/Status: (\w+)/', (string) file_get_contents($f), $m) ? strtolower($m[1]) : 'outline';
+    $games[] = [$cell($readmeTitle($f, 'MindGames: ')), MARK[$st] ?? MARK['outline'], $gameStep[basename(dirname($f))] ?? '—'];
 }
 sort($games);
 $other = [];
@@ -190,7 +191,8 @@ $md[] = $ov('**StudyMate** (subjects)', $smSubjects, $smTot, 'topics');
 $md[] = $ov('**TechKids** (courses)', $tk, $tkTot, 'modules');
 $md[] = $ov('**EdNet** (courses for adults)', $ed, $edTot, 'modules');   // courses without modules yet count as Outline courses, not parts
 $md[] = $row(['**ExamPrep** (exams)', count($exams), 0, 0, 0, count($exams), 'mocks and item bank with step 2.1', '`' . $bar(0, 1) . '`']);
-$md[] = $row(['**MindGames** (games)', count($games), 0, 0, 0, count($games), 'games with steps 2.2 and 3.3', '`' . $bar(0, 1) . '`']);
+$gp = count(array_filter($games, fn ($g) => $g[1] === MARK['partial']));
+$md[] = $row(['**MindGames** (games)', count($games), 0, $gp, 0, count($games) - $gp, "$gp of " . count($games) . ' playable (steps 2.2 and 3.3)', '`' . $bar(0, 1) . '`']);
 $md[] = $row(['**Olympiad, resources, skill graph**', count($other), 0, 0, 0, count($other), 'see §6', '`' . $bar(0, 1) . '`']);
 $md[] = '';
 $md[] = "Practice and quiz questions written: **$smItems** StudyMate practice · **$tkQuiz** TechKids quiz · **$edQuiz** EdNet quiz.";

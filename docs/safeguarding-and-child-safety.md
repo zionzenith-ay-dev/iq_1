@@ -121,7 +121,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | SF-05 | SG-03: 13–17s hold their own login after guardian approval | ✅ | 0.7 | `public/parent-consent.php` · `public/handlers/parent-consent.php` |
 | SF-06 | SG-04: first name, birth year and month, curated avatars, pseudonymous IDs | ✅ | 0.7 | `includes/profile_functions.php` |
 | SF-07 | SG-05: learner pages follow the age band (type size, targets, read-aloud) | ✅ | 0.5 | `config/bands.php` · `public/assets/css/bands.css` · `templates/partials/band-theme.php` |
-| SF-08 | SG-05: social, AI and leaderboard rules per band | ☐ | 2.2 | `includes/gamification_functions.php` |
+| SF-08 | SG-05: social, AI and leaderboard rules per band — built: leagues by band (none under 8, class table 8–11), AI helper questions only 12–17 with a guardian switch | ◐ | 2.2 | `includes/gamification_functions.php` |
 | SF-09 | SG-06: children can't add phone numbers or be found by search | ✅ | 0.7 | `includes/auth_functions.php` · `includes/site_functions.php` |
 | SF-10 | SG-07: adult–child contact only in booked sessions; meeting links to guardians and learners 13+ | ✅ | 4.1 | `includes/tutoring_functions.php` · `includes/marketplace_functions.php` |
 | SF-11 | SG-08: EdNet pages are adults only | ✅ | 2.4 | `config/dashboards.json` · `includes/ednet_cpd_functions.php` |
@@ -130,6 +130,6 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | SF-14 | SG-11: Report a concern (children and adults); reports open safeguarding cases | ✅ | 0.10 | `includes/safeguarding_functions.php` · `public/handlers/safety-report.php` · `templates/partials/report-concern.php` |
 | SF-15 | SG-11: safeguarding queue with 1 h / 4 h / 24 h response times and paging | ✅ | 0.10 | `public/handlers/safeguarding-action.php` · `public/safeguarding/index.php` · `docs/runbooks/safeguarding-sla-breach.md` |
 | SF-16 | SG-12: tutors list only with the safeguarding course — built: required courses and tiers; left: recording a cleared background check | ◐ | 4.1 | `includes/marketplace_functions.php` |
-| SF-17 | SG-13: AI rules (self-hosted, hints not answers, off in assessments, disclosures to the DSL) | ☐ | 2.3 | `includes/ai_functions.php` |
+| SF-17 | SG-13: AI rules (self-hosted, hints not answers, off in assessments, disclosures to the DSL) — built in the study helper; left: the safety classifier on the gateway | ◐ | 2.3 | `includes/ai_functions.php` |
 | SF-18 | SG-14: safeguarding checklist in the pull request template | ☐ | L.1 | `.github/pull_request_template.md` |
 | SF-19 | Lockouts and sign-in alerts reach guardians | ✅ | 0.7 | `includes/profile_functions.php` · `templates/emails/child-locked.php` |

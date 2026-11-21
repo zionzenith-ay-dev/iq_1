@@ -316,6 +316,19 @@
 
 ---
 
+#### PL-022 — Build the remaining learner, tutor, admin, author, configuration and account pages; list the progress docs
+
+**Prompt:** now can you create the remaining pages for the student, tutor, admin, author, configuration and account pages and their functionalities, then update the ideal file set and any other doc, and list the docs that can be used to track the progress of the SaaS development (dev stages, ideal file set or any other doc).
+
+**Interpretation and assumptions**
+- "Remaining pages" = every learner, tutor, admin (including configuration), author and account page in the plan that was not yet built. Built for real with their handlers, functions, migrations, copy and tests, in five pushes: A account (notification centre, app tokens, first API endpoint); B admin configuration (data requests, broadcasts, AI settings, Resource Hub review, EdNet catalogue, demo pipeline); C author studio (lessons, items, labs, skill graph, two-person review, catalogue drafts, earnings); D learner play (leagues, tournaments, Q-Code, word tiles, Q-Lang); E learner learning (labs, study helper, code lab, Olympiad daily challenge and contests).
+- Self-hosted AI only: the study helper gives guided hints from reviewed lesson content until the GPU gateway exists; questions are open only to 12–17s whose guardian switches it on; disclosures go to the safeguarding queue.
+- No realtime server yet, so games are against the computer or ranked asynchronously (weekly leagues and sprints). Leagues follow SG-05 per age band.
+- Heritage-language decks (Yoruba, Igbo, Hausa) are marked as awaiting native-speaker review.
+- "List the docs" = a new `docs/progress-tracking.md` naming each progress doc, what it answers, how it is kept current and how CI checks it.
+
+**Verification:** PHPUnit 653 tests; architecture, lint, scaffold and every generated-doc check; smoke (74 URLs); 26 journey sections; accessibility (390 page views); CI after each push.
+
 #### PL-021 — Group the files still needed into build stages; build Stage 1
 
 **Prompt:** now ensure you group the files needed into ideal stages for you, and create them for stage 1.

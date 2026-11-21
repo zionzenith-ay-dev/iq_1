@@ -8,7 +8,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** scaffold.py creates the skeleton; README links every doc; ADRs 001–003 exist
 
-28 files:
+29 files:
 
 - `docs/bipnov-vs-iqskool.md` — Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features
 - `docs/build-guide.md` — Build guide and conventions (D11)
@@ -20,6 +20,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `docs/decisions/ADR-002-payments.md` — ADR-002
 - `docs/decisions/ADR-003-self-hosted-ai.md` — ADR-003
 - `docs/product-brief.md` — Product brief (D02)
+- `docs/progress-tracking.md` — Index of the docs that track development progress
 - `docs/prompt-feedback.md` — Final replies per prompt (D29)
 - `docs/roles.md` — Roles and permissions matrix (D06)
 - `docs/safeguarding-and-child-safety.md` — Safeguarding and child safety (D10)

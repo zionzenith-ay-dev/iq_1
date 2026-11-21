@@ -56,7 +56,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 |---|---|---|---|---|
 | AI-01 | Pre-authored hints and worked solutions come first (no AI needed) | ✅ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/practice.php` |
 | AI-02 | Read-aloud uses the device's own speech engine; nothing leaves the device | ✅ | 0.5 | `public/assets/js/dashboard.js` |
-| AI-03 | App client for the gateway (mTLS, pseudonymous IDs, quotas) | ☐ | 2.3 | `includes/ai_functions.php` · `config/ai.php` |
+| AI-03 | App client for the gateway — built: client with pseudonymous IDs, personal details removed, gateway switch, model catalogue and prompt versions in `config/ai.php`; left: mTLS, quotas, the gateway itself | ◐ | 2.3 | `includes/ai_functions.php` · `config/ai.php` |
 | AI-04 | Gateway pipeline: quota → input guard → retrieval → prompt → model route → output guard → metering → stream | ☐ | 2.3 | `ai-gateway/public/index.php` · `ai-gateway/includes/router_functions.php` |
 | AI-05 | Input and output guards (PII scrub, safety, reading level, answer leak, maths check) | ☐ | 2.3 | `ai-gateway/includes/guard_functions.php` |
 | AI-06 | Retrieval over reviewed content | ☐ | 2.3 | `ai-gateway/includes/rag_functions.php` |

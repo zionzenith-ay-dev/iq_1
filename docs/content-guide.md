@@ -76,9 +76,9 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | CN-04 | Every outline topic and module has a description, time and price | ✅ | 1.1 | `content/studymate/` · `content/techkids/` · `scripts/functionality-summary.php` |
 | CN-05 | Content counts by status, regenerated and checked in CI | ✅ | 1.1 | `scripts/functionality-summary.php` · `docs/functionality-summary.md` |
 | CN-14 | Every module's titles with their completeness, regenerated and checked in CI | ✅ | 1.1 | `scripts/content-tracker.php` · `docs/content-tracker.md` |
-| CN-06 | Review workflow — built: tutor-subject review by authors; left: authoring studio for IQSkool content with draft → review → publish | ◐ | 1.1 | `public/author/review.php` · `includes/marketplace_functions.php` |
+| CN-06 | Review workflow — draft → review → publish with a two-person rule in the authoring studio, plus tutor-subject review | ✅ | 1.1 | `public/author/review.php` · `includes/content_functions.php` · `includes/marketplace_functions.php` |
 | CN-07 | Skill codes from the skill graph on every lesson and item | ☐ | 1.1 | `content/curriculum/` |
-| CN-08 | Licence recorded per item; unlicensed items can't publish; versions immutable | ☐ | 1.1 | `includes/content_functions.php` |
+| CN-08 | Licence recorded per item; unlicensed items can't publish; versions immutable — built: versions kept per save; left: licence field and publish check | ◐ | 1.1 | `includes/content_functions.php` |
 | CN-09 | Report a wrong answer; fixed within 24 hours | ☐ | 0.10 | `public/handlers/safety-report.php` |
 | CN-10 | Labs and end-of-topic quizzes | ☐ | 1.2 | `public/assets/js/practice.js` |
 | CN-11 | Code labs (Blockly, Pyodide) and projects | ☐ | 1.3 | `public/assets/js/pyodide-runner.js` · `public/assets/js/blockly-loader.js` |

@@ -771,8 +771,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | AP-02 | Public status endpoint | ✅ | 0.6 | `public/status.php` · `includes/site_functions.php` |
 | AP-03 | Paystack webhook | ✅ | 0.9 | `public/webhooks/paystack.php` |
 | AP-04 | OpenAPI contract — built: first draft; left: every v1 endpoint, examples and error codes | ◐ | 2.6 | `docs/openapi.yaml` |
-| AP-05 | API helpers: token auth, rate limits with headers, idempotency keys, problem+json errors | ☐ | 2.6 | `includes/api_functions.php` |
-| AP-06 | v1 endpoints for the app (auth, learner, parent, practice sync) | ☐ | 2.6 | `public/api/v1/` |
+| AP-05 | API helpers — built: bearer token auth with scopes, rate limit, problem+json errors; left: rate-limit headers, idempotency keys | ◐ | 2.6 | `includes/api_functions.php` |
+| AP-06 | v1 endpoints for the app — built: `GET /api/v1/notifications`; left: auth, learner, parent, practice sync | ◐ | 2.6 | `public/api/v1/` |
 | AP-07 | Staff admin API | ☐ | 0.10 | `public/admin/api/` |
 | AP-08 | Contract tests in CI: Redocly lint and oasdiff | ☐ | 2.6 | `tests/Feature/Api/` |
 | AP-09 | Partner OAuth client credentials, scopes and signed webhooks | ☐ | 3.5 | `includes/partner_functions.php` |

@@ -140,6 +140,6 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | AU-19 | TOTP for adults — built: optional two-step verification for every adult (set up, sign in, turn off with a code); left: required for school admins, backup codes shown once | ◐ | 0.8 | `public/handlers/account-2fa-setup.php` · `public/account/security.php` |
 | AU-20 | Staff WebAuthn security keys and IP allow-list | ☐ | 0.10 | `includes/auth_functions.php` |
 | AU-21 | Cloudflare Turnstile on adult sign-up; production cookie name `__Host-iqs` | ☐ | L.1 | `config/security.php` |
-| AU-22 | App sign-in and app tokens for the Android wrapper (adults only, 90 days, hashed) | ☐ | 2.6 | `public/account/api-tokens.php` · `includes/api_functions.php` |
+| AU-22 | App sign-in and app tokens — built: adult-only scoped tokens (30/90/365 days, hashed, shown once, revocable); left: app sign-in flow for the Android wrapper | ◐ | 2.6 | `public/account/api-tokens.php` · `includes/api_functions.php` |
 | AU-23 | School single sign-on (Google Workspace, Microsoft) | ☐ | 2.5 | `includes/oauth_functions.php` |
 | AU-24 | Sign in with Apple | ☐ | 3.5 | `config/auth.php` |
