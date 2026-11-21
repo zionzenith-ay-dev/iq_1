@@ -25,6 +25,7 @@ return (new PhpCsFixer\Config())
     ->setRules([
         '@PSR12' => true,
         'blank_line_after_opening_tag' => false,   // house style: the file's header comment follows <?php directly
+        'method_argument_space' => ['on_multiline' => 'ignore'],   // long SQL calls are wrapped by hand; reflowing them would move the "sql: fixed fragment" markers
         'declare_strict_types' => true,
         'array_syntax' => ['syntax' => 'short'],
         'single_quote' => true,
