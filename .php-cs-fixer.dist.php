@@ -7,7 +7,7 @@
  * CI:     job "static" reports differences (not yet blocking while existing files are brought in line).
  *
  * Templates and page bodies that mix PHP with HTML are left to their authors: the fixer can't reflow HTML safely.
- * House rules: strict types everywhere, short arrays, single quotes, no unused imports, trailing commas in multiline
+ * House rules: the header comment directly after <?php, strict types everywhere, short arrays, single quotes, no unused imports, trailing commas in multiline
  * arrays, and no closing tag in pure-PHP files.
  */
 declare(strict_types=1);
@@ -24,6 +24,7 @@ return (new PhpCsFixer\Config())
     ->setCacheFile(__DIR__ . '/storage/cache/php-cs-fixer.cache')
     ->setRules([
         '@PSR12' => true,
+        'blank_line_after_opening_tag' => false,   // house style: the file's header comment follows <?php directly
         'declare_strict_types' => true,
         'array_syntax' => ['syntax' => 'short'],
         'single_quote' => true,
