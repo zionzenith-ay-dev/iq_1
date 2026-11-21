@@ -46,6 +46,11 @@ INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
 INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('b501d248-0285-5e7d-8227-bb3bba0cd064', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash), failed_attempts = 0, locked_until = NULL;
+-- A second author, so studio work can be reviewed by someone other than its writer (two-person rule).
+INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('ade7a191-a3be-569a-8557-e3369f7ef9b7', 'editor@demo.iqskool.test', 'Funmi Editor', 'NG', NULL, NULL, 'creator', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
+INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('ade7a191-a3be-569a-8557-e3369f7ef9b7', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash), failed_attempts = 0, locked_until = NULL;
 INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('4186c326-04e9-5dd9-a0a2-d18feb627554', 'admin@demo.iqskool.test', 'Ada Admin', 'NG', NULL, NULL, 'staff', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
 INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('4186c326-04e9-5dd9-a0a2-d18feb627554', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')

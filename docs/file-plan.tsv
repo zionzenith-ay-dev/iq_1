@@ -434,6 +434,7 @@ database/migrations/187_create_mg_game_states.sql	migration	0	0.7	Live position 
 database/migrations/188_alter_acc_users_sessions_deletion.sql	migration	0	0.7	Sign out everywhere; account deletion requests
 database/migrations/189_alter_bil_subscriptions_reminders.sql	migration	0	0.7	Renewal reminders sent per plan period
 database/migrations/190_create_ntf_broadcasts.sql	migration	0	0.7	Staff announcements to an audience
+database/migrations/191_alter_rs_items_author.sql	migration	0	0.7	Author of IQSkool-owned Resource Hub items
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -615,6 +616,7 @@ lang/en/account.php	lang	0	0.8	Translations (en) — account
 lang/en/admin.php	lang	0	0.3	Translations (en) — admin
 lang/en/appraisal.php	lang	0	0.3	Translations (en) — appraisal
 lang/en/auth.php	lang	0	0.3	Translations (en) — auth
+lang/en/author.php	lang	1	1.1	Translations (en) — authoring studio
 lang/en/bands.php	lang	0	0.3	Translations (en) — bands
 lang/en/billing.php	lang	0	0.3	Translations (en) — billing
 lang/en/child.php	lang	0	0.3	Translations (en) — child
@@ -624,6 +626,7 @@ lang/en/cpd.php	lang	0	0.3	Translations (en) — cpd
 lang/en/dashboard.php	lang	0	0.3	Translations (en) — dashboard
 lang/en/examprep.php	lang	0	0.3	Translations (en) — examprep
 lang/en/help.php	lang	0	0.3	Translations (en) — help
+lang/en/labs.php	lang	1	1.2	Translations (en) — labs
 lang/en/learner.php	lang	0	0.3	Translations (en) — learner
 lang/en/legal.php	lang	0	0.3	Translations (en) — legal
 lang/en/market.php	lang	0	0.3	Translations (en) — market
@@ -1019,6 +1022,7 @@ public/handlers/appraisal-self-save.php	handler	3	3.4	POST handler: appraisal se
 public/handlers/appraisal-self-start.php	handler	3	3.4	POST handler: appraisal self start
 public/handlers/appraisal-sign-off.php	handler	3	3.4	POST handler: appraisal sign off
 public/handlers/assignment-create.php	handler	1	1.7	POST handler: assignment create
+public/handlers/author-catalog-save.php	handler	1	1.1	POST handler: author catalog save
 public/handlers/booking-create.php	handler	4	4.x	POST handler: booking create
 public/handlers/checkout-create.php	handler	0	0.9	POST handler: checkout create
 public/handlers/chess-move.php	handler	2	2.2	POST handler: chess move
@@ -1045,6 +1049,7 @@ public/handlers/job-apply.php	handler	3	3.4	POST handler: job apply
 public/handlers/job-post-create.php	handler	3	3.4	POST handler: job post create
 public/handlers/join-code-create.php	handler	1	1.7	POST handler: join code create
 public/handlers/judge-mark.php	handler	3	3.1	POST handler: judge mark
+public/handlers/lab-check.php	handler	1	1.1	POST handler: lab check
 public/handlers/lesson-plan-save.php	handler	2	2.4	POST handler: lesson plan save
 public/handlers/library-grant.php	handler	2	2.7	POST handler: library grant
 public/handlers/login-phone.php	handler	0	0.7	POST handler: login phone
@@ -1371,6 +1376,7 @@ templates/partials/certificates-list.php	template	0	0.7	Partial: My certificates
 templates/partials/checklist.php	template	0	0.6	Tick list
 templates/partials/chess-board.php	template	0	0.7	Partial: Chess board without JavaScript (links, buttons, spoken labels)
 templates/partials/child-secret.php	template	0	0.7	Partial: PIN and picture-password inputs
+templates/partials/content-review.php	template	1	1.1	Review actions for studio lessons, questions and labs
 templates/partials/course-card.php	template	0	0.5	Partial: course-card
 templates/partials/cta.php	template	0	0.6	Call to action band
 templates/partials/dashboard-placeholder.php	template	0	0.8	Partial: Placeholder body for dashboard pages not built yet
@@ -1380,6 +1386,7 @@ templates/partials/faq.php	template	0	0.6	Questions and answers
 templates/partials/feature-grid.php	template	0	0.6	Feature grid
 templates/partials/field.php	template	0	0.5	Form field with label, hint and error
 templates/partials/form-field.php	template	0	0.5	Partial: form-field
+templates/partials/lab.php	template	1	1.1	Interactive lab drawn on the server (works without JavaScript)
 templates/partials/lesson-plan-view.php	template	0	0.7	Partial: Printable lesson plan
 templates/partials/level-card.php	template	0	0.5	Partial: level-card
 templates/partials/modal.php	template	0	0.5	Partial: modal

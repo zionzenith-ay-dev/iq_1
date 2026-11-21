@@ -40,6 +40,7 @@ const groups = [
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
   { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds', '/admin/data-requests', '/admin/broadcasts', '/admin/ai', '/admin/resource-hub', '/admin/resource-hub?new=1', '/admin/ednet', '/admin/demo-pipeline'] },
+  { who: 'author@demo.iqskool.test', pages: ['/author', '/author/lessons', '/author/lessons?new=1', '/author/items', '/author/items?new=1', '/author/labs', '/author/labs?new=1&engine=fraction_bars', '/author/skills', '/author/levels', '/author/courses', '/author/ebooks', '/author/ebooks?new=1', '/author/ednet', '/author/ednet?new=1', '/author/earnings'] },
   { who: 'finance@demo.iqskool.test', staff: true, pages: ['/finance', '/finance/orders'] },
   { who: 'safeguarding@demo.iqskool.test', staff: true, pages: ['/safeguarding', '/safeguarding/reports', '/safeguarding/incidents', '/safeguarding/consents?q=parent%40demo.iqskool.test',
       { from: '/safeguarding', follow: 'a[href*="/safeguarding/reports?id="]', expect: '/safeguarding/reports' }] },

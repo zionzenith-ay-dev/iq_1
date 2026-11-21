@@ -744,6 +744,124 @@ CREATE TABLE IF NOT EXISTS cur_subjects (
   CONSTRAINT fk_subject_level FOREIGN KEY (level_code) REFERENCES cur_levels(code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 053_create_cur_skills
+CREATE TABLE IF NOT EXISTS cur_skills (
+  id UUID NOT NULL PRIMARY KEY,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  code VARCHAR(80) NOT NULL,
+  title VARCHAR(200) NOT NULL,
+  topic_code VARCHAR(60) NULL,
+  description VARCHAR(500) NOT NULL DEFAULT '',
+  sort_order INT NOT NULL DEFAULT 0,
+  created_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_skill_code (level_code, subject_code, code),
+  KEY ix_skill_topic (level_code, subject_code, topic_code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 054_create_cur_skill_prerequisites
+CREATE TABLE IF NOT EXISTS cur_skill_prerequisites (
+  skill_id UUID NOT NULL,
+  prerequisite_id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (skill_id, prerequisite_id),
+  KEY ix_pre_reverse (prerequisite_id),
+  CONSTRAINT ck_pre_self CHECK (skill_id <> prerequisite_id),
+  CONSTRAINT fk_pre_skill FOREIGN KEY (skill_id) REFERENCES cur_skills(id) ON DELETE CASCADE,
+  CONSTRAINT fk_pre_prereq FOREIGN KEY (prerequisite_id) REFERENCES cur_skills(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 057_create_cnt_lessons
+CREATE TABLE IF NOT EXISTS cnt_lessons (
+  id UUID NOT NULL PRIMARY KEY,
+  kind VARCHAR(12) NOT NULL DEFAULT 'studymate' CHECK (kind IN ('studymate')),
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  topic_code VARCHAR(60) NOT NULL,
+  title VARCHAR(200) NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
+  current_version INT NOT NULL DEFAULT 1,
+  published_version INT NULL,
+  author_id UUID NOT NULL,
+  reviewer_id UUID NULL,
+  review_note VARCHAR(500) NULL,
+  published_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_lesson_topic (kind, level_code, subject_code, topic_code),
+  KEY ix_lesson_status (status),
+  FULLTEXT KEY ft_lesson_title (title)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 058_create_cnt_lesson_versions
+CREATE TABLE IF NOT EXISTS cnt_lesson_versions (
+  lesson_id UUID NOT NULL,
+  version INT NOT NULL,
+  body JSON NOT NULL,
+  created_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (lesson_id, version),
+  CONSTRAINT fk_lv_lesson FOREIGN KEY (lesson_id) REFERENCES cnt_lessons(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 059_create_cnt_items
+CREATE TABLE IF NOT EXISTS cnt_items (
+  id UUID NOT NULL PRIMARY KEY,
+  type VARCHAR(14) NOT NULL DEFAULT 'mcq' CHECK (type IN ('mcq')),
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  topic_code VARCHAR(60) NOT NULL,
+  skill_id UUID NULL,
+  source VARCHAR(80) NOT NULL DEFAULT 'original',
+  licence VARCHAR(40) NOT NULL DEFAULT 'iqskool',
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
+  current_version INT NOT NULL DEFAULT 1,
+  published_version INT NULL,
+  author_id UUID NOT NULL,
+  reviewer_id UUID NULL,
+  review_note VARCHAR(500) NULL,
+  published_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_item_topic (level_code, subject_code, topic_code, status),
+  KEY ix_item_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 060_create_cnt_item_versions
+CREATE TABLE IF NOT EXISTS cnt_item_versions (
+  item_id UUID NOT NULL,
+  version INT NOT NULL,
+  body JSON NOT NULL,
+  created_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (item_id, version),
+  CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 063_create_cnt_labs
+CREATE TABLE IF NOT EXISTS cnt_labs (
+  id UUID NOT NULL PRIMARY KEY,
+  slug VARCHAR(80) NOT NULL,
+  title VARCHAR(200) NOT NULL,
+  engine VARCHAR(20) NOT NULL CHECK (engine IN ('fraction_bars','number_line','graph_plot','balance','circuit')),
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NULL,
+  topic_code VARCHAR(60) NULL,
+  summary VARCHAR(500) NOT NULL DEFAULT '',
+  instructions VARCHAR(1000) NOT NULL DEFAULT '',
+  config JSON NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
+  author_id UUID NOT NULL,
+  reviewer_id UUID NULL,
+  published_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_lab_slug (slug),
+  KEY ix_lab_level (level_code, status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 066_create_sm_roadmaps
 CREATE TABLE IF NOT EXISTS sm_roadmaps (
   id UUID NOT NULL PRIMARY KEY,
@@ -1960,4 +2078,9 @@ CREATE TABLE IF NOT EXISTS ntf_broadcasts (
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_bc_due (status, scheduled_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 191_alter_rs_items_author
+ALTER TABLE rs_items
+  ADD COLUMN IF NOT EXISTS author_user_id UUID NULL,
+  ADD KEY IF NOT EXISTS ix_rs_author (author_user_id);
 

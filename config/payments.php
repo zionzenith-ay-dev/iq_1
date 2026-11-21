@@ -27,4 +27,6 @@ return [
     'tutoring_rate_max_minor' => 15000000,         // ₦150,000 per month
     // Royalties for tutor-created StudyMate subjects: tutor share of the usage-weighted plan revenue.
     'royalty_share_bps' => ['platinum' => 5000, 'gold' => 4000, 'silver' => 3000],
+    // Authors' share of sales of the Resource Hub eBooks and workbooks they wrote (proposal; decision D-17).
+    'author_share_bps' => 3000,
 ];

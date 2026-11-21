@@ -1243,6 +1243,84 @@ if ($localSite) {
     check('erasing removes personal data and keeps invoices', $gone['email'] === null && $gone['status'] === 'deleted');
 }
 
+// 24. Authoring studio (step 1.1): write, review by a second author, publish into StudyMate; skills, labs, catalogue
+echo "Authoring studio\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('the author home shows drafts and the review queue', str_contains(get('/author')['body'], 'Authoring studio'));
+$freeTopic = null;
+$studioSubject = null;
+foreach (array_keys(cnt_subject_options()) as $opt) {
+    [$lv, $sj] = cnt_split_subject($opt);
+    foreach (sm_subject_raw($lv, $sj)['topics'] as $t) {
+        if (!isset($t['lesson']) && db_one("SELECT id FROM cnt_lessons WHERE level_code = ? AND subject_code = ? AND topic_code = ?", [$lv, $sj, $t['code']]) === null) {
+            [$freeTopic, $studioSubject] = [$t['code'], $opt];
+            break 2;
+        }
+    }
+}
+if ($freeTopic !== null) {
+    submit('/author/lessons?new=1&subject=' . $studioSubject, '/handlers/content-save-draft', ['kind' => 'lesson', 'subject' => $studioSubject, 'topic' => $freeTopic,
+        'title' => "Smoke $run lesson", 'text' => "This lesson introduces the topic.\n\n## Key idea\nOne clear idea with an example."]);
+    $les = db_one('SELECT id, status FROM cnt_lessons WHERE title = ?', ["Smoke $run lesson"]);
+    check('an author saves a lesson draft for an outline topic', $les !== null && $les['status'] === 'draft');
+    submit('/author/lessons?id=' . $les['id'], '/handlers/content-submit-review', ['kind' => 'lesson', 'id' => $les['id']]);
+    submit('/author/items?new=1&subject=' . $studioSubject, '/handlers/content-save-draft', ['kind' => 'item', 'subject' => $studioSubject, 'topic' => $freeTopic,
+        'q' => "Smoke $run: which is a solid?", 'options' => ['Ice', 'Steam', 'Air', ''], 'answer' => '0', 'hint' => 'It keeps its shape.', 'explain' => 'Ice is water in its solid state.']);
+    $itm = db_one('SELECT i.id FROM cnt_items i JOIN cnt_item_versions v ON v.item_id = i.id WHERE JSON_VALUE(v.body, \'$.q\') = ?', ["Smoke $run: which is a solid?"]);
+    submit('/author/items?id=' . $itm['id'], '/handlers/content-submit-review', ['kind' => 'item', 'id' => $itm['id']]);
+    submit('/author/lessons?id=' . $les['id'], '/handlers/content-approve', ['kind' => 'lesson', 'id' => $les['id'], 'decision' => 'approve']);
+    check('an author can’t approve their own work', db_one('SELECT status FROM cnt_lessons WHERE id = ?', [$les['id']])['status'] === 'review');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'editor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    check('the second author sees it in their review queue', str_contains(get('/author')['body'], "Smoke $run lesson"));
+    submit('/author/items?id=' . $itm['id'], '/handlers/content-approve', ['kind' => 'item', 'id' => $itm['id'], 'decision' => 'changes', 'note' => '']);
+    check('asking for changes needs a note', db_one('SELECT status FROM cnt_items WHERE id = ?', [$itm['id']])['status'] === 'review');
+    submit('/author/lessons?id=' . $les['id'], '/handlers/content-approve', ['kind' => 'lesson', 'id' => $les['id'], 'decision' => 'approve']);
+    submit('/author/items?id=' . $itm['id'], '/handlers/content-approve', ['kind' => 'item', 'id' => $itm['id'], 'decision' => 'approve']);
+    check('a second author publishes both', db_one('SELECT status FROM cnt_lessons WHERE id = ?', [$les['id']])['status'] === 'published' && db_one('SELECT status FROM cnt_items WHERE id = ?', [$itm['id']])['status'] === 'published');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    [$lv, $sj] = cnt_split_subject($studioSubject);
+    $lp = get("/learn/studymate/lesson?level=$lv&subject=$sj&topic=$freeTopic");
+    [, $liveTopic] = sm_topic(cnt_overlay_subject(sm_subject_raw($lv, $sj)), $freeTopic);
+    check('the published lesson and question make the outline topic live in StudyMate', sm_topic_has_content($liveTopic) && $liveTopic['lesson']['intro'] === 'This lesson introduces the topic.'
+        && in_array($lp['status'], [200, 302], true));
+    // Clean up so the demo topic stays as reviewed content (local test data only).
+    db_exec('DELETE FROM cnt_lessons WHERE id = ?', [$les['id']]);
+    db_exec('DELETE FROM cnt_items WHERE id = ?', [$itm['id']]);
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/author/skills?subject=middle-school/basic-science', '/handlers/content-save-draft', ['kind' => 'skill', 'subject' => 'middle-school/basic-science', 'code' => "SMOKE.A$run", 'title' => 'Smoke skill A']);
+submit('/author/skills?subject=middle-school/basic-science', '/handlers/content-save-draft', ['kind' => 'skill', 'subject' => 'middle-school/basic-science', 'code' => "SMOKE.B$run", 'title' => 'Smoke skill B']);
+$sa = db_one('SELECT id FROM cur_skills WHERE code = ?', [strtoupper("SMOKE.A$run")])['id'] ?? '';
+$sb = db_one('SELECT id FROM cur_skills WHERE code = ?', [strtoupper("SMOKE.B$run")])['id'] ?? '';
+submit('/author/skills', '/handlers/content-save-draft', ['kind' => 'skill_link', 'subject' => 'middle-school/basic-science', 'skill' => $sb, 'prerequisite' => $sa]);
+submit('/author/skills', '/handlers/content-save-draft', ['kind' => 'skill_link', 'subject' => 'middle-school/basic-science', 'skill' => $sa, 'prerequisite' => $sb]);
+check('skills and prerequisites are added and circles refused', db_one('SELECT 1 AS x FROM cur_skill_prerequisites WHERE skill_id = ? AND prerequisite_id = ?', [$sb, $sa]) !== null
+    && db_one('SELECT 1 AS x FROM cur_skill_prerequisites WHERE skill_id = ? AND prerequisite_id = ?', [$sa, $sb]) === null);
+db_exec('DELETE FROM cur_skills WHERE id IN (?, ?)', [$sa, $sb]);
+submit('/author/labs?new=1', '/handlers/content-save-draft', ['kind' => 'lab', 'engine' => 'number_line', 'title' => "Smoke $run number line", 'slug' => "smoke-$run-line", 'level' => 'elementary',
+    'summary' => 'Find a number.', 'instructions' => 'Choose the number on the line.', 'config' => ['min' => -5, 'max' => 5, 'target' => 2]]);
+$lab = cnt_lab("smoke-$run-line");
+check('a lab is configured and previewed', $lab !== null && $lab['config']['target'] === 2 && str_contains(get('/author/labs?id=' . $lab['id'])['body'], 'Choose 2 on the number line'));
+submit('/author/labs?id=' . $lab['id'], '/handlers/lab-check', ['lab' => $lab['slug'], 'answer' => '2', 'return' => '/author/labs?id=' . $lab['id']]);
+check('the lab checks answers on the server', str_contains(get('/author/labs?id=' . $lab['id'])['body'], 'That’s right'));
+db_exec('DELETE FROM cnt_labs WHERE id = ?', [$lab['id']]);
+check('levels, courses, eBooks, EdNet and earnings pages open', str_contains(get('/author/levels')['body'], 'Levels and subjects') && str_contains(get('/author/courses')['body'], 'TechKids courses')
+    && get('/author/ebooks')['status'] === 200 && str_contains(get('/author/ednet')['body'], 'EdNet course builder') && str_contains(get('/author/earnings')['body'], 'Earnings'));
+submit('/author/ednet?new=1', '/handlers/author-catalog-save', ['kind' => 'ednet', 'slug' => "smoke-$run-cpd", 'title' => "Smoke $run CPD course", 'category' => 'ed-productivity', 'audience' => 'educators', 'cpd_hours' => '2', 'modules_count' => '4']);
+check('an author starts a CPD course draft', db_one('SELECT status FROM en_cpd_courses WHERE slug = ?', ["smoke-$run-cpd"])['status'] === 'draft');
+db_exec('DELETE FROM en_cpd_courses WHERE slug = ?', ["smoke-$run-cpd"]);
+submit('/author/ebooks?new=1', '/handlers/author-catalog-save', ['kind' => 'ebook', 'action' => 'save', 'title' => "Smoke $run workbook", 'slug' => "smoke-$run-book", 'summary' => 'A workbook.',
+    'category_code' => db_one('SELECT code FROM rs_categories LIMIT 1')['code'], 'format' => 'pdf', 'audience' => 'learner', 'min_age' => '8', 'max_age' => '11', 'licence' => 'iqskool']);
+$bk = db_one('SELECT id, status, author_user_id, ownership FROM rs_items WHERE slug = ?', ["smoke-$run-book"]);
+submit('/author/ebooks', '/handlers/author-catalog-save', ['kind' => 'ebook', 'action' => 'submit', 'id' => $bk['id'] ?? '']);
+check('an author drafts an eBook (IQSkool-owned) and sends it to admins', $bk !== null && $bk['ownership'] === 'own' && $bk['author_user_id'] === auth_find_user_by_email('author@demo.iqskool.test')['id']
+    && db_one('SELECT status FROM rs_items WHERE id = ?', [$bk['id']])['status'] === 'in_review');
+db_exec('DELETE FROM rs_items WHERE id = ?', [$bk['id']]);
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

@@ -25,7 +25,20 @@ function sm_level_for_band(?string $band): string
 }
 
 /** A subject's content (subject.json), or null. Level and subject codes are validated against the catalogue. */
+/** A subject as learners see it: the reviewed JSON plus lessons and questions published in the authoring studio. */
 function sm_subject(string $level, string $subject): ?array
+{
+    static $cache = [];
+    $key = "$level/$subject";
+    if (!array_key_exists($key, $cache)) {
+        $raw = sm_subject_raw($level, $subject);
+        $cache[$key] = $raw === null ? null : cnt_overlay_subject($raw);
+    }
+    return $cache[$key];
+}
+
+/** A subject exactly as reviewed in content/studymate/<level>/<subject>/subject.json (no studio content). */
+function sm_subject_raw(string $level, string $subject): ?array
 {
     static $cache = [];
     if (!preg_match('/^[a-z-]{2,40}$/', $level) || !preg_match('/^[a-z-]{2,40}$/', $subject)) {

@@ -375,7 +375,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-142 files:
+143 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -397,6 +397,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/188_alter_acc_users_sessions_deletion.sql` — Sign out everywhere; account deletion requests
 - `database/migrations/189_alter_bil_subscriptions_reminders.sql` — Renewal reminders sent per plan period
 - `database/migrations/190_create_ntf_broadcasts.sql` — Staff announcements to an audience
+- `database/migrations/191_alter_rs_items_author.sql` — Author of IQSkool-owned Resource Hub items
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -676,7 +677,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Author publishes a lesson and 20 items through review
 
-97 files:
+102 files:
 
 - `content/curriculum/skill-graph/README.md` — Unified skill graph and framework mappings
 - `content/studymate/a-level/README.md` — StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
@@ -758,6 +759,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `docs/content-guide.md` — Content guide (D09)
 - `includes/content_functions.php` — Lessons, items, labs, review workflow, content packs
 - `includes/curriculum_functions.php` — Skill graph, frameworks, StudyMate levels
+- `lang/en/author.php` — Translations (en) — authoring studio
 - `public/admin/api/v1/content.php` — JSON endpoint: v1/content
 - `public/author/courses.php` — TechKids courses
 - `public/author/index.php` — Author home: drafts, reviews, publishing
@@ -767,12 +769,16 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/author/levels.php` — StudyMate levels and subjects
 - `public/author/review.php` — Review queue: tutor StudyMate subjects and content waiting for approval
 - `public/author/skills.php` — Skill graph
+- `public/handlers/author-catalog-save.php` — POST handler: author catalog save
 - `public/handlers/content-approve.php` — POST handler: content approve
 - `public/handlers/content-publish.php` — POST handler: content publish
 - `public/handlers/content-save-draft.php` — POST handler: content save draft
 - `public/handlers/content-submit-review.php` — POST handler: content submit review
+- `public/handlers/lab-check.php` — POST handler: lab check
 - `scripts/content-tracker.php` — Generate the content tracker (every module's titles and completeness)
 - `scripts/docs-workflow.php` — Generate workflow diagrams and sitemap
+- `templates/partials/content-review.php` — Review actions for studio lessons, questions and labs
+- `templates/partials/lab.php` — Interactive lab drawn on the server (works without JavaScript)
 - `tests/Unit/ContentFunctionsTest.php` — Unit tests for includes/content_functions.php
 - `tests/Unit/CurriculumFunctionsTest.php` — Unit tests for includes/curriculum_functions.php
 
@@ -780,7 +786,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Diagnostic → roadmap → practice works on a 2 GB phone on 3G; mastery tested
 
-36 files:
+37 files:
 
 - `database/migrations/066_create_sm_roadmaps.sql` — Create table sm_roadmaps
 - `database/migrations/067_create_sm_roadmap_steps.sql` — Create table sm_roadmap_steps
@@ -789,6 +795,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/070_create_sm_attempts.sql` — Create table sm_attempts
 - `database/migrations/071_create_sm_srs_cards.sql` — Create table sm_srs_cards
 - `includes/studymate_functions.php` — Levels, diagnostics, roadmaps, BKT mastery, practice, SRS
+- `lang/en/labs.php` — Translations (en) — labs
 - `public/api/v1/studymate/answers.php` — JSON endpoint: studymate/answers
 - `public/api/v1/studymate/diagnostics.php` — JSON endpoint: studymate/diagnostics
 - `public/api/v1/studymate/hints.php` — JSON endpoint: studymate/hints

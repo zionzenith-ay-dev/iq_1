@@ -22,16 +22,16 @@
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 1 | 0 | 152 | 0 | 1% |
-| Author pages | 11 | 1 | 10 | 0 | 0 | 9% |
-| Back-end functions (includes) | 60 | 46 | 0 | 14 | 0 | 77% |
+| Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
+| Back-end functions (includes) | 60 | 47 | 0 | 13 | 0 | 78% |
 | Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 190 | 130 | 0 | 60 | 0 | 68% |
+| Database migrations | 191 | 138 | 0 | 53 | 0 | 72% |
 | Documentation | 71 | 71 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 116 | 90 | 0 | 26 | 0 | 78% |
+| Form handlers | 118 | 96 | 0 | 22 | 0 | 81% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -51,11 +51,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
-| Templates and emails | 73 | 54 | 0 | 19 | 0 | 74% |
-| Tests | 165 | 45 | 0 | 120 | 0 | 27% |
-| Translations | 97 | 25 | 0 | 72 | 0 | 26% |
+| Templates and emails | 75 | 56 | 0 | 19 | 0 | 75% |
+| Tests | 165 | 46 | 0 | 119 | 0 | 28% |
+| Translations | 99 | 27 | 0 | 72 | 0 | 27% |
 | Webhooks | 6 | 2 | 0 | 4 | 0 | 33% |
-| **All files** | **1570** | **951** | **74** | **545** | **0** | **61%** |
+| **All files** | **1577** | **981** | **64** | **532** | **0** | **62%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -84,16 +84,16 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 |---|---|---|---|---|
 | **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | ✅ Done | — |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
-| **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 79 | 16 |
+| **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 59 | 9 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 11 | — |
 | **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 184 | — |
-| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 20 | 9 |
+| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 19 | 8 |
 | **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 35 | 11 |
 | **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 29 | 3 |
-| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 55 | 19 |
+| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 54 | 18 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
-| **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **619** |  |
+| **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 78 | — |
+| **All stages** |  |  | **596** |  |
 
 <details><summary><b>Stage 2 — Quality and design system</b> · 92 files</summary>
 
@@ -194,37 +194,17 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 3 — Learning core to launch</b> · 79 files</summary>
+<details><summary><b>Stage 3 — Learning core to launch</b> · 59 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/053_create_cur_skills.sql` | ⬜ Placeholder | 1.1 | Create table cur_skills |
-| `database/migrations/054_create_cur_skill_prerequisites.sql` | ⬜ Placeholder | 1.1 | Create table cur_skill_prerequisites |
 | `database/migrations/055_create_cur_skill_framework_map.sql` | ⬜ Placeholder | 1.1 | Create table cur_skill_framework_map |
 | `database/migrations/056_create_cur_exam_specs.sql` | ⬜ Placeholder | 1.1 | Create table cur_exam_specs |
-| `database/migrations/057_create_cnt_lessons.sql` | ⬜ Placeholder | 1.1 | Create table cnt_lessons |
-| `database/migrations/058_create_cnt_lesson_versions.sql` | ⬜ Placeholder | 1.1 | Create table cnt_lesson_versions |
-| `database/migrations/059_create_cnt_items.sql` | ⬜ Placeholder | 1.1 | Create table cnt_items |
-| `database/migrations/060_create_cnt_item_versions.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_versions |
 | `database/migrations/061_create_cnt_item_skills.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_skills |
 | `database/migrations/062_create_cnt_item_exam_tags.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_exam_tags |
-| `database/migrations/063_create_cnt_labs.sql` | ⬜ Placeholder | 1.1 | Create table cnt_labs |
 | `database/migrations/064_create_cnt_media_assets.sql` | ⬜ Placeholder | 1.1 | Create table cnt_media_assets |
 | `database/migrations/065_create_cnt_content_packs.sql` | ⬜ Placeholder | 1.1 | Create table cnt_content_packs |
-| `includes/content_functions.php` | ⬜ Placeholder | 1.1 | Lessons, items, labs, review workflow, content packs |
-| `public/author/courses.php` | 🟦 Shell | 1.1 | TechKids courses |
-| `public/author/index.php` | 🟦 Shell | 1.1 | Author home: drafts, reviews, publishing |
-| `public/author/items.php` | 🟦 Shell | 1.1 | Items (questions) |
-| `public/author/labs.php` | 🟦 Shell | 1.1 | Labs |
-| `public/author/lessons.php` | 🟦 Shell | 1.1 | Lessons |
-| `public/author/levels.php` | 🟦 Shell | 1.1 | StudyMate levels and subjects |
-| `public/author/skills.php` | 🟦 Shell | 1.1 | Skill graph |
-| `public/handlers/content-approve.php` | ⬜ Placeholder | 1.1 | POST handler: content approve |
-| `public/handlers/content-publish.php` | ⬜ Placeholder | 1.1 | POST handler: content publish |
-| `public/handlers/content-save-draft.php` | ⬜ Placeholder | 1.1 | POST handler: content save draft |
-| `public/handlers/content-submit-review.php` | ⬜ Placeholder | 1.1 | POST handler: content submit review |
 | `scripts/docs-workflow.php` | ⬜ Placeholder | 1.1 | Generate workflow diagrams and sitemap |
-| `tests/Unit/ContentFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/content_functions.php |
 | `tests/Unit/CurriculumFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/curriculum_functions.php |
 | `database/migrations/068_create_sm_mastery_states.sql` | ⬜ Placeholder | 1.2 | Create table sm_mastery_states |
 | `public/assets/js/lesson-player.js` | ⬜ Placeholder | 1.2 | Lesson player, read-aloud, 240p |
@@ -489,7 +469,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 20 files</summary>
+<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 19 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -505,7 +485,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/handlers/mock-schedule.php` | ⬜ Placeholder | 2.1 | POST handler: mock schedule |
 | `public/teach/mocks.php` | 🟦 Shell | 2.1 | Schedule class mocks |
 | `includes/affiliate_functions.php` | ⬜ Placeholder | 2.7 | Affiliate partners, adult-only click tracking, conversions, commissions |
-| `public/author/ebooks.php` | 🟦 Shell | 2.7 | eBooks and workbooks for the Resource Hub |
 | `public/finance/affiliates.php` | 🟦 Shell | 2.7 | Affiliate partners, clicks, conversions, commission |
 | `public/handlers/affiliate-conversions-import.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate conversions import |
 | `public/handlers/affiliate-partner-save.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate partner save |
@@ -594,7 +573,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 55 files</summary>
+<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 54 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -603,7 +582,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `database/migrations/122_create_en_report_comments.sql` | ⬜ Placeholder | 2.4 | Create table en_report_comments |
 | `database/migrations/128_create_en_time_saved_log.sql` | ⬜ Placeholder | 2.4 | Create table en_time_saved_log |
 | `includes/ednet_workspace_functions.php` | ⬜ Placeholder | 2.4 | Planner, lesson plans, report comments, marking assist, growth |
-| `public/author/ednet.php` | 🟦 Shell | 2.4 | CPD courses and teacher resources |
 | `public/handlers/practicum-submit.php` | ⬜ Placeholder | 2.4 | POST handler: practicum submit |
 | `public/handlers/report-comment-approve.php` | ⬜ Placeholder | 2.4 | POST handler: report comment approve |
 | `public/handlers/resource-contribute.php` | ⬜ Placeholder | 2.4 | POST handler: resource contribute |
@@ -698,7 +676,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 11 — Regional and ecosystem</b> · 79 files</summary>
+<details><summary><b>Stage 11 — Regional and ecosystem</b> · 78 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -779,7 +757,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/webhooks/stripe.php` | ⬜ Placeholder | 3.5 | Inbound stripe webhook (verify signature, store raw, process idempotently) |
 | `tests/Feature/Pages/DevelopersPageTest.php` | ⬜ Placeholder | 3.5 | Feature test for /developers |
 | `tests/Unit/StripeFunctionsTest.php` | ⬜ Placeholder | 3.5 | Unit tests for includes/payments/stripe_functions.php |
-| `public/author/earnings.php` | 🟦 Shell | 4.x | Royalties and sales |
 | `tests/Unit/MarketplaceFunctionsTest.php` | ⬜ Placeholder | 4.x | Unit tests for includes/marketplace_functions.php |
 
 </details>
@@ -947,28 +924,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Author pages</b> — 10 still needed of 11</summary>
+<details><summary><b>Back-end functions (includes)</b> — 13 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `public/author/courses.php` | 🟦 Shell | 1.1 | TechKids courses |
-| `public/author/index.php` | 🟦 Shell | 1.1 | Author home: drafts, reviews, publishing |
-| `public/author/items.php` | 🟦 Shell | 1.1 | Items (questions) |
-| `public/author/labs.php` | 🟦 Shell | 1.1 | Labs |
-| `public/author/lessons.php` | 🟦 Shell | 1.1 | Lessons |
-| `public/author/levels.php` | 🟦 Shell | 1.1 | StudyMate levels and subjects |
-| `public/author/skills.php` | 🟦 Shell | 1.1 | Skill graph |
-| `public/author/ednet.php` | 🟦 Shell | 2.4 | CPD courses and teacher resources |
-| `public/author/ebooks.php` | 🟦 Shell | 2.7 | eBooks and workbooks for the Resource Hub |
-| `public/author/earnings.php` | 🟦 Shell | 4.x | Royalties and sales |
-
-</details>
-
-<details><summary><b>Back-end functions (includes)</b> — 14 still needed of 60</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `includes/content_functions.php` | ⬜ Placeholder | 1.1 | Lessons, items, labs, review workflow, content packs |
 | `includes/parent_functions.php` | ⬜ Placeholder | 1.5 | Parent dashboard data, weekly report |
 | `includes/sync_functions.php` | ⬜ Placeholder | 1.6 | Offline batches, content packs |
 | `includes/ai_functions.php` | ⬜ Placeholder | 2.3 | Calls to the internal self-hosted AI gateway only |
@@ -1004,21 +963,14 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 60 still needed of 190</summary>
+<details><summary><b>Database migrations</b> — 53 still needed of 191</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/053_create_cur_skills.sql` | ⬜ Placeholder | 1.1 | Create table cur_skills |
-| `database/migrations/054_create_cur_skill_prerequisites.sql` | ⬜ Placeholder | 1.1 | Create table cur_skill_prerequisites |
 | `database/migrations/055_create_cur_skill_framework_map.sql` | ⬜ Placeholder | 1.1 | Create table cur_skill_framework_map |
 | `database/migrations/056_create_cur_exam_specs.sql` | ⬜ Placeholder | 1.1 | Create table cur_exam_specs |
-| `database/migrations/057_create_cnt_lessons.sql` | ⬜ Placeholder | 1.1 | Create table cnt_lessons |
-| `database/migrations/058_create_cnt_lesson_versions.sql` | ⬜ Placeholder | 1.1 | Create table cnt_lesson_versions |
-| `database/migrations/059_create_cnt_items.sql` | ⬜ Placeholder | 1.1 | Create table cnt_items |
-| `database/migrations/060_create_cnt_item_versions.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_versions |
 | `database/migrations/061_create_cnt_item_skills.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_skills |
 | `database/migrations/062_create_cnt_item_exam_tags.sql` | ⬜ Placeholder | 1.1 | Create table cnt_item_exam_tags |
-| `database/migrations/063_create_cnt_labs.sql` | ⬜ Placeholder | 1.1 | Create table cnt_labs |
 | `database/migrations/064_create_cnt_media_assets.sql` | ⬜ Placeholder | 1.1 | Create table cnt_media_assets |
 | `database/migrations/065_create_cnt_content_packs.sql` | ⬜ Placeholder | 1.1 | Create table cnt_content_packs |
 | `database/migrations/068_create_sm_mastery_states.sql` | ⬜ Placeholder | 1.2 | Create table sm_mastery_states |
@@ -1093,15 +1045,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 26 still needed of 116</summary>
+<details><summary><b>Form handlers</b> — 22 still needed of 118</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `public/handlers/newsletter-subscribe.php` | ⬜ Placeholder | 0.6 | POST handler: newsletter subscribe |
-| `public/handlers/content-approve.php` | ⬜ Placeholder | 1.1 | POST handler: content approve |
-| `public/handlers/content-publish.php` | ⬜ Placeholder | 1.1 | POST handler: content publish |
-| `public/handlers/content-save-draft.php` | ⬜ Placeholder | 1.1 | POST handler: content save draft |
-| `public/handlers/content-submit-review.php` | ⬜ Placeholder | 1.1 | POST handler: content submit review |
 | `public/handlers/parent-approval.php` | ⬜ Placeholder | 1.5 | POST handler: parent approval |
 | `public/handlers/parent-consent-revoke.php` | ⬜ Placeholder | 1.5 | POST handler: parent consent revoke |
 | `public/handlers/parent-wellbeing-save.php` | ⬜ Placeholder | 1.5 | POST handler: parent wellbeing save |
@@ -1357,7 +1305,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Templates and emails</b> — 19 still needed of 73</summary>
+<details><summary><b>Templates and emails</b> — 19 still needed of 75</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1383,7 +1331,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 120 still needed of 165</summary>
+<details><summary><b>Tests</b> — 119 still needed of 165</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1459,7 +1407,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/E2E/signup-consent-pay.spec.js` | ⬜ Placeholder | 0.9 | Playwright journey: signup-consent-pay |
 | `tests/Feature/Api/Api_V1_BillingApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/billing/* |
 | `tests/Feature/Api/Api_V1_CatalogApiTest.php` | ⬜ Placeholder | 0.9 | Feature tests for public/api/v1/catalog/* |
-| `tests/Unit/ContentFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/content_functions.php |
 | `tests/Unit/CurriculumFunctionsTest.php` | ⬜ Placeholder | 1.1 | Unit tests for includes/curriculum_functions.php |
 | `tests/E2E/studymate-practice.spec.js` | ⬜ Placeholder | 1.2 | Playwright journey: studymate-practice |
 | `tests/Feature/Api/Api_V1_StudymateApiTest.php` | ⬜ Placeholder | 1.2 | Feature tests for public/api/v1/studymate/* |
@@ -1510,7 +1457,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 72 still needed of 97</summary>
+<details><summary><b>Translations</b> — 72 still needed of 99</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1611,7 +1558,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 0.7 | 43 | — |
 | 0.9 | 11 | — |
 | 0.10 | 7 | — |
-| 1.1 | 29 | 7 |
+| 1.1 | 9 | — |
 | 1.2 | 17 | 1 |
 | 1.3 | 25 | 1 |
 | 1.4 | 17 | — |
@@ -1621,17 +1568,17 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 2.1 | 23 | 7 |
 | 2.2 | 26 | 6 |
 | 2.3 | 35 | 3 |
-| 2.4 | 42 | 8 |
+| 2.4 | 41 | 7 |
 | 2.5 | 15 | 5 |
 | 2.6 | 4 | — |
-| 2.7 | 16 | 2 |
+| 2.7 | 15 | 1 |
 | 3.1 | 47 | 15 |
 | 3.2 | 1 | — |
 | 3.3 | 23 | 5 |
 | 3.4 | 36 | 6 |
 | 3.5 | 85 | — |
 | 3.6 | 1 | — |
-| 4.x | 8 | 1 |
+| 4.x | 7 | — |
 
 ## 6. Built outside the plan
 

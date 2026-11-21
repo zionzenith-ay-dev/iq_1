@@ -277,3 +277,24 @@ a.card:hover { border-color: var(--c-primary); }
 .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: var(--sp-3); margin: var(--sp-3) 0; }
 .facts dt { font-size: var(--fs-sm); color: var(--c-muted); } .facts dd { margin: 0; font-weight: 700; }
 .row-card--new { border-left: 4px solid var(--c-primary); }
+
+/* Authoring studio and labs */
+.option-row { display: flex; align-items: center; gap: var(--sp-2); margin-bottom: var(--sp-2); }
+.input-wide { flex: 1; min-height: 44px; padding: var(--sp-2) var(--sp-3); font: inherit; color: var(--c-text); background: var(--c-bg); border: 1px solid var(--c-border); border-radius: var(--radius-sm); }
+.lab__bar { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; border: 0; padding: 0; margin: var(--sp-3) 0; max-width: 36rem; }
+.lab__cell { display: block; cursor: pointer; }
+.lab__cell input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.lab__cell::before { content: ""; display: block; height: 56px; border: 2px solid var(--c-primary-strong); border-radius: 4px; background: var(--c-bg); }
+.lab__cell:has(input:checked)::before { background: var(--c-primary-strong); }
+.lab__cell:has(input:focus-visible)::before { outline: 3px solid var(--c-primary); outline-offset: 2px; }
+.lab__line { display: flex; flex-wrap: wrap; gap: var(--sp-1); border: 0; padding: 0; margin: var(--sp-3) 0; }
+.lab__tick { display: grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--c-border); border-radius: var(--radius-sm); cursor: pointer; }
+.lab__tick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.lab__tick:has(input:checked) { background: var(--c-primary-strong); color: var(--c-primary-ink); border-color: var(--c-primary-strong); }
+.lab__tick:has(input:focus-visible) { outline: 3px solid var(--c-primary); outline-offset: 2px; }
+.lab__svg { width: 100%; max-width: 22rem; height: auto; margin: var(--sp-3) 0; }
+.lab__axis, .lab__wire { stroke: var(--c-muted); stroke-width: 2; fill: none; }
+.lab__plot { stroke: var(--c-primary-strong); stroke-width: 3; fill: none; }
+.lab__weight { fill: var(--c-primary-strong); } .lab__unknown { fill: none; stroke: var(--c-primary-strong); stroke-width: 2; stroke-dasharray: 4 3; }
+.lab__label { fill: var(--c-text); font-size: 12px; font-weight: 700; } .lab__weight + .lab__label { fill: var(--c-primary-ink); }
+.lab__bulb { fill: var(--c-accent); stroke: var(--c-text); stroke-width: 1.5; }

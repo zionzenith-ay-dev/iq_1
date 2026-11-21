@@ -66,20 +66,20 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | School dashboard | 14 | 6 | 8 | 0 | 43% | 4 | — |
 | Judge dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
 | Sponsor dashboard | 4 | 0 | 4 | 0 | 0% | 0 | — |
-| Author dashboard | 11 | 1 | 10 | 0 | 9% | 1 | — |
+| Author dashboard | 11 | 11 | 0 | 0 | 100% | 11 | — |
 | Game Manager dashboard | 10 | 0 | 10 | 0 | 0% | 0 | — |
 | Exam Manager dashboard | 6 | 0 | 6 | 0 | 0% | 0 | — |
 | Safeguarding dashboard | 6 | 4 | 2 | 0 | 67% | 4 | — |
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 6 | 4 | 2 | 0 | 67% | 3 | — |
 | Admin dashboard | 14 | 14 | 0 | 0 | 100% | 14 | — |
-| **All pages** | **229** | **152** | **74** | **3** | **66%** | **139** |  |
+| **All pages** | **229** | **162** | **64** | **3** | **71%** | **149** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 116 | 90 | 26 | 78% |
+| Form handlers (`/handlers/*`) | 118 | 96 | 22 | 81% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 1 | 158 | 1% |
 | Webhooks (`/webhooks/*`) | 6 | 2 | 4 | 33% |
 
@@ -93,7 +93,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Teacher dashboard:** `/teach` · `/teach/appraisal` · `/teach/assignments` · `/teach/certificates` · `/teach/class` · `/teach/classes` · `/teach/lesson-plans` · `/teach/resources`
 - **Tutor dashboard:** `/tutor` · `/tutor/listing` · `/tutor/payouts` · `/tutor/reviews` · `/tutor/schedule` · `/tutor/sessions` · `/tutor/students` · `/tutor/subjects`
 - **School dashboard:** `/school` · `/school/appraisal/cycles` · `/school/appraisal/frameworks` · `/school/appraisal/observe` · `/school/appraisal/review` · `/school/staff-cpd`
-- **Author dashboard:** `/author/review`
+- **Author dashboard:** `/author` · `/author/courses` · `/author/earnings` · `/author/ebooks` · `/author/ednet` · `/author/items` · `/author/labs` · `/author/lessons` · `/author/levels` · `/author/review` · `/author/skills`
 - **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/reports`
 - **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
 - **Finance dashboard:** `/finance` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
