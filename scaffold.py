@@ -325,6 +325,9 @@ HANDLERS[("2.4", 2)].append("admin-ednet-action")
 HANDLERS[("1.1", 1)].extend(["author-catalog-save", "lab-check"])
 HANDLERS[("2.2", 2)].append("tournament-sprint")
 HANDLERS.setdefault(("3.3", 3), []).extend(["qcode-submit", "words-try", "qlang-submit"])
+HANDLERS.setdefault(("2.3", 2), []).extend(["ai-helper", "parent-ai-helper"])
+HANDLERS[("1.3", 1)].append("tk-lab-save")
+HANDLERS[("3.1", 3)].extend(["olympiad-contest", "olympiad-daily"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
         add(f"public/handlers/{n}.php", "handler", phase, step, f"POST handler: {n.replace('-', ' ')}")
@@ -586,7 +589,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("190_create_ntf_broadcasts", "Staff announcements to an audience"),
                 ("191_alter_rs_items_author", "Author of IQSkool-owned Resource Hub items"),
                 ("192_create_mg_tournament_entries", "Tournament entries (score and time)"),
-                ("193_create_mg_word_finds", "Words found on daily word-tile boards")]:
+                ("193_create_mg_word_finds", "Words found on daily word-tile boards"),
+                ("194_alter_ol_registrations_times", "When a learner started and finished a contest")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -693,6 +697,12 @@ for path, kind, phase, step, desc in [
     ("content/mindgames/qcode/levels.json", "content", 3, "3.3", "Q-Code Quest worlds and levels (each replayed by tests)"),
     ("content/mindgames/qlang/decks.json", "content", 3, "3.3", "Q-Lang starter decks (yo/ig/ha awaiting native-speaker review)"),
     ("content/mindgames/words/words-en.txt", "content", 3, "3.3", "Word-tile list: common, child-safe English words"),
+    ("public/learn/techkids/lab-preview.php", "page", 1, "1.3", "Code-lab preview: the learner's page with no scripts (sandboxed frame)"),
+    ("database/seeds/reference/labs.sql", "seed", 1, "1.2", "Starter labs, one set per StudyMate level"),
+    ("database/seeds/demo/olympiad_contests.sql", "seed", 3, "3.1", "Demo: contests open now for 8–11 and 12–14 (never in production)"),
+    ("lang/en/techkids.php", "lang", 1, "1.3", "Translations (en) — TechKids code lab"),
+    ("lang/en/ai.php", "lang", 2, "2.3", "Translations (en) — study helper"),
+    ("lang/en/olympiad.php", "lang", 3, "3.1", "Translations (en) — Olympiad for learners"),
 ]:
     add(path, kind, phase, step, desc)
 

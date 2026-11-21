@@ -440,6 +440,7 @@ database/migrations/190_create_ntf_broadcasts.sql	migration	0	0.7	Staff announce
 database/migrations/191_alter_rs_items_author.sql	migration	0	0.7	Author of IQSkool-owned Resource Hub items
 database/migrations/192_create_mg_tournament_entries.sql	migration	0	0.7	Tournament entries (score and time)
 database/migrations/193_create_mg_word_finds.sql	migration	0	0.7	Words found on daily word-tile boards
+database/migrations/194_alter_ol_registrations_times.sql	migration	0	0.7	When a learner started and finished a contest
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -447,6 +448,7 @@ database/schema.sql	sqlgen	0	0.4	Generated full schema
 database/seeds/demo/activity_samples.sql	seed	1	1.5	Demo learning, MindGames and Olympiad activity for reports
 database/seeds/demo/billing_samples.sql	seed	0	0.9	Demo plans, invoice, tutor network appraisal, tutor listing and subject
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
+database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
 database/seeds/demo/resource_hub_samples.sql	seed	1	1.1	Demo data: resource hub samples (never in production)
 database/seeds/demo/school_two_classes.sql	seed	0	0.4	Demo data: school two classes (never in production)
@@ -464,6 +466,7 @@ database/seeds/reference/ednet_cpd_courses.sql	seed	2	2.4	EdNet CPD courses
 database/seeds/reference/exams.sql	seed	2	2.1	ExamPrep exams
 database/seeds/reference/feature_switches.sql	seed	0	0.4	Default feature switches
 database/seeds/reference/frameworks.sql	seed	0	0.4	Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)
+database/seeds/reference/labs.sql	seed	1	1.2	Starter labs, one set per StudyMate level
 database/seeds/reference/mindgames_titles.sql	seed	2	2.2	MindGames titles
 database/seeds/reference/notification_templates.sql	seed	1	1.4	Notification templates
 database/seeds/reference/policy_versions.sql	seed	0	0.4	Privacy/terms/consent policy versions
@@ -619,6 +622,7 @@ infra/terraform/README.md	doc	0	0.2	Terraform layout
 infra/terraform/main.tf	text	0	0.2	Cloud resources (Terraform)
 lang/en/account.php	lang	0	0.8	Translations (en) — account
 lang/en/admin.php	lang	0	0.3	Translations (en) — admin
+lang/en/ai.php	lang	2	2.3	Translations (en) — study helper
 lang/en/appraisal.php	lang	0	0.3	Translations (en) — appraisal
 lang/en/auth.php	lang	0	0.3	Translations (en) — auth
 lang/en/author.php	lang	1	1.1	Translations (en) — authoring studio
@@ -637,6 +641,7 @@ lang/en/legal.php	lang	0	0.3	Translations (en) — legal
 lang/en/market.php	lang	0	0.3	Translations (en) — market
 lang/en/marketing.php	lang	0	0.3	Translations (en) — marketing
 lang/en/mindgames.php	lang	0	0.3	Translations (en) — mindgames
+lang/en/olympiad.php	lang	3	3.1	Translations (en) — Olympiad for learners
 lang/en/parent.php	lang	0	0.3	Translations (en) — parent
 lang/en/play.php	lang	2	2.2	Translations (en) — leagues, tournaments, Q-Code, word tiles, Q-Lang
 lang/en/report.php	lang	0	0.3	Translations (en) — report
@@ -644,6 +649,7 @@ lang/en/safety.php	lang	0	0.3	Translations (en) — safety
 lang/en/school.php	lang	0	0.3	Translations (en) — school
 lang/en/support.php	lang	0	0.3	Translations (en) — support
 lang/en/teach.php	lang	0	0.3	Translations (en) — teach
+lang/en/techkids.php	lang	1	1.3	Translations (en) — TechKids code lab
 lang/en/tutoring.php	lang	0	0.3	Translations (en) — tutoring
 lang/fr/admin.php	lang	3	3.5	Translations (fr) — admin
 lang/fr/auth.php	lang	3	3.5	Translations (fr) — auth
@@ -1018,6 +1024,7 @@ public/handlers/admin-refund.php	handler	0	0.10	POST handler: admin refund
 public/handlers/admin-user-update.php	handler	0	0.10	POST handler: admin user update
 public/handlers/affiliate-conversions-import.php	handler	2	2.7	POST handler: affiliate conversions import
 public/handlers/affiliate-partner-save.php	handler	2	2.7	POST handler: affiliate partner save
+public/handlers/ai-helper.php	handler	2	2.3	POST handler: ai helper
 public/handlers/api-token-save.php	handler	2	2.6	POST handler: api token save
 public/handlers/appeal-submit.php	handler	3	3.1	POST handler: appeal submit
 public/handlers/appraisal-cycle-create.php	handler	3	3.4	POST handler: appraisal cycle create
@@ -1066,7 +1073,10 @@ public/handlers/mock-schedule.php	handler	2	2.1	POST handler: mock schedule
 public/handlers/newsletter-subscribe.php	handler	0	0.6	POST handler: newsletter subscribe
 public/handlers/notification-read.php	handler	1	1.4	POST handler: notification read
 public/handlers/observation-save.php	handler	3	3.4	POST handler: observation save
+public/handlers/olympiad-contest.php	handler	3	3.1	POST handler: olympiad contest
+public/handlers/olympiad-daily.php	handler	3	3.1	POST handler: olympiad daily
 public/handlers/olympiad-register.php	handler	3	3.1	POST handler: olympiad register
+public/handlers/parent-ai-helper.php	handler	2	2.3	POST handler: parent ai helper
 public/handlers/parent-approval.php	handler	1	1.5	POST handler: parent approval
 public/handlers/parent-consent-revoke.php	handler	1	1.5	POST handler: parent consent revoke
 public/handlers/parent-consent.php	handler	0	0.7	POST handler: parent consent
@@ -1109,6 +1119,7 @@ public/handlers/switch-role.php	handler	0	0.8	POST handler: switch role
 public/handlers/techkids-project-create.php	handler	1	1.3	POST handler: techkids project create
 public/handlers/techkids-project-update.php	handler	1	1.3	POST handler: techkids project update
 public/handlers/techkids-quiz-submit.php	handler	1	1.3	POST handler: techkids quiz submit
+public/handlers/tk-lab-save.php	handler	1	1.3	POST handler: tk lab save
 public/handlers/tournament-sprint.php	handler	2	2.2	POST handler: tournament sprint
 public/handlers/trust-device.php	handler	0	0.7	POST handler: trust device
 public/handlers/tutor-listing-save.php	handler	4	4.x	POST handler: tutor listing save
@@ -1154,6 +1165,7 @@ public/learn/studymate/subject.php	page	1	1.2	Subject page: topics, mastery, nex
 public/learn/studymate/tutor-subjects.php	page	4	4.x	StudyMate subjects created by IQSkool's top-appraised tutors
 public/learn/techkids/course.php	page	1	1.3	Course modules: lessons, challenge and quiz
 public/learn/techkids/index.php	page	1	1.3	TechKids courses: module 1 free, full courses in the plan tier
+public/learn/techkids/lab-preview.php	page	1	1.3	Code-lab preview: the learner's page with no scripts (sandboxed frame)
 public/learn/techkids/lab.php	page	1	1.3	Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
 public/learn/techkids/portfolio.php	page	1	1.3	My portfolio of projects
 public/learn/techkids/project.php	page	1	1.3	Project Kanban board
@@ -1487,6 +1499,7 @@ tests/Feature/Pages/Help_IndexPageTest.php	test	0	0.6	Feature test for /help
 tests/Feature/Pages/HomePageTest.php	test	0	0.6	Feature test for /
 tests/Feature/Pages/HowItWorksPageTest.php	test	0	0.6	Feature test for /how-it-works
 tests/Feature/Pages/LeaderboardPageTest.php	test	3	3.1	Feature test for /leaderboard
+tests/Feature/Pages/Learn_Techkids_LabPreviewPageTest.php	test	1	1.3	Feature test for learn/techkids/lab-preview
 tests/Feature/Pages/Legal_AcceptableUsePageTest.php	test	0	0.6	Feature test for /legal/acceptable-use
 tests/Feature/Pages/Legal_ChildrenPrivacyPageTest.php	test	0	0.6	Feature test for /legal/children-privacy
 tests/Feature/Pages/Legal_CookiesPageTest.php	test	0	0.6	Feature test for /legal/cookies

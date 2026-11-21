@@ -20,7 +20,7 @@ const root = path.resolve(__dirname, '..');
 
 const groups = [
   { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help'] },
-  { who: 'learner@demo.iqskool.test', pages: ['/learn', '/play/leagues', '/play/tournaments', '/play/qcode', '/play/qcode?world=lagoon&level=1', '/play/words', '/play/qlang', '/play/qlang?deck=fr-basics', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
+  { who: 'learner@demo.iqskool.test', pages: ['/learn', '/play/leagues', '/play/tournaments', '/play/qcode', '/play/qcode?world=lagoon&level=1', '/play/words', '/play/qlang', '/play/qlang?deck=fr-basics', '/learn/studymate/labs', '/learn/studymate/labs?lab=straight-line-graph', '/learn/studymate/labs?lab=balance-equation', '/learn/studymate/helper', '/learn/techkids/lab', '/learn/techkids/lab?new=1', '/learn/olympiad', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports',
@@ -33,7 +33,10 @@ const groups = [
       { from: '/play/chess', click: 'form[action="/handlers/chess-new"] button', expect: '/play/chess/game' },
       { from: '/play/chess/puzzles?code=mate-scholars', follow: 'a.is-movable', expect: '/play/chess/puzzles' },
       '/library', '/library/read?item=sample-jss1-maths-workbook', '/learn/techkids/project', '/learn/techkids/portfolio',
-      { from: '/learn/techkids/project', follow: 'a[href*="/learn/techkids/project?id="]', expect: '/learn/techkids/project' }] },
+      { from: '/learn/techkids/project', follow: 'a[href*="/learn/techkids/project?id="]', expect: '/learn/techkids/project' },
+      { from: '/learn/studymate/helper', click: 'form[action="/learn/studymate/helper"] button', expect: '/learn/studymate/helper' },
+      { from: '/learn/techkids/lab', follow: 'a[href*="/learn/techkids/lab?id="]', expect: '/learn/techkids/lab' },
+      { from: '/learn/olympiad', follow: 'a[href*="/learn/olympiad/contest?id="]', expect: '/learn/olympiad/contest' }] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security',
       '/account/profile', '/account/notifications', '/account/privacy', '/account/devices', '/account/billing', '/notifications', '/account/api-tokens'] },
   { who: 'teacher@demo.iqskool.test', pages: ['/teach', '/teach/classes', '/teach/assignments'] },

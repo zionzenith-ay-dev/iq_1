@@ -370,3 +370,70 @@ function tk_portfolio_change(array $profile, string $action, string $kind, strin
     }
     return false;
 }
+
+// --- code lab: HTML and CSS projects with a script-free preview (step 1.3) -------------------------------------------
+
+const TK_LAB_MAX = 20000;
+const TK_LAB_STARTER = "<h1>My first page</h1>\n<p>Hello! Change this text.</p>\n\n<style>\n  body { font-family: sans-serif; background: #fff7fb; }\n  h1 { color: #b51f7d; }\n</style>";
+
+function tk_lab_projects(array $profile): array
+{
+    return db_all('SELECT id, title, language, shared_at, updated_at FROM tk_lab_runs WHERE learner_id = ? ORDER BY updated_at DESC LIMIT 50', [$profile['id']]);
+}
+
+function tk_lab_project(array $profile, string $id): ?array
+{
+    return db_one('SELECT * FROM tk_lab_runs WHERE id = ? AND learner_id = ?', [$id, $profile['id']]);
+}
+
+/** Create or save a project (the learner's own only). @return array{ok:bool, error?:string, id?:string} */
+function tk_lab_save(array $profile, string $title, string $code, ?string $id = null): array
+{
+    $title = trim($title) === '' ? t('techkids.lab_untitled') : mb_substr(trim($title), 0, 120);
+    if (strlen($code) > TK_LAB_MAX) {
+        return ['ok' => false, 'error' => 'too_long'];
+    }
+    if ($id === null) {
+        if ((int) (db_one('SELECT COUNT(*) AS n FROM tk_lab_runs WHERE learner_id = ?', [$profile['id']])['n'] ?? 0) >= 50) {
+            return ['ok' => false, 'error' => 'too_many'];
+        }
+        $id = uuid7();
+        db_exec("INSERT INTO tk_lab_runs (id, learner_id, org_id, title, language, code) VALUES (?, ?, ?, ?, 'html', ?)", [$id, $profile['id'], $profile['org_id'], $title, $code]);
+        learning_event($profile, 'techkids', 'started', 'lab_project', $id);
+    } elseif (db_exec('UPDATE tk_lab_runs SET title = ?, code = ? WHERE id = ? AND learner_id = ?', [$title, $code, $id, $profile['id']]) === 0
+              && tk_lab_project($profile, $id) === null) {
+        return ['ok' => false, 'error' => 'missing'];
+    }
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Share a project to the learner's private portfolio (once). */
+function tk_lab_share(array $profile, string $id): bool
+{
+    $p = tk_lab_project($profile, $id);
+    if ($p === null || $p['shared_at'] !== null) {
+        return false;
+    }
+    db_tx(function () use ($profile, $p): void {
+        db_exec("INSERT INTO tk_portfolio_items (id, org_id, learner_id, kind, ref, title, note) VALUES (?, ?, ?, 'project', ?, ?, ?)",
+            [uuid7(), $profile['org_id'], $profile['id'], 'lab:' . $p['id'], mb_substr($p['title'], 0, 160), t('techkids.lab_portfolio_note')]);
+        db_exec('UPDATE tk_lab_runs SET shared_at = UTC_TIMESTAMP(3) WHERE id = ?', [$p['id']]);
+    });
+    learning_event($profile, 'techkids', 'completed', 'lab_project', $id, true);
+    return true;
+}
+
+/**
+ * The learner's page as a standalone document for the preview frame. Scripts, event handlers, embedded frames and
+ * javascript: links are removed (the preview also runs in a sandbox with a CSP that allows no scripts at all).
+ */
+function tk_lab_document(string $code): string
+{
+    $clean = preg_replace([
+        '#<\s*(script|iframe|object|embed|frame|frameset|base|meta|link)\b[^>]*>.*?<\s*/\s*\1\s*>#is',
+        '#<\s*(script|iframe|object|embed|frame|frameset|base|meta|link)\b[^>]*/?>#is',
+        '#\son[a-z]+\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)#i',
+        '#(href|src|action)\s*=\s*(["\']?)\s*javascript:[^"\'\s>]*\2#i',
+    ], ['', '', '', '$1="#"'], $code) ?? '';
+    return "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><title>Preview</title></head><body>\n" . $clean . "\n</body></html>\n";
+}

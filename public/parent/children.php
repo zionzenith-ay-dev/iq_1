@@ -26,6 +26,12 @@ dashboard_page('/parent/children', function (array $user): void {
         <p class="muted"><?= e(t('child.age', ['n' => $age])) ?> · <?= e(config("bands.{$c['band']}.name")) ?> ·
           <?= e(t('child.login')) ?>: <?= e($c['user_id'] ? t('child.own_account') : t('child.login_' . ($c['login_method'] ?? 'pin'))) ?></p>
         <?php if ($locked): ?><span class="chip"><?= icon('lock') ?> <?= e(t('child.locked_badge')) ?></span><?php endif; ?>
+        <?php if (in_array($c['band'], ['teen', 'senior'], true) && $age < 18): $aiOn = consent_active((string) $c['id'], 'ai_helper') !== null; ?>
+          <form class="inline-ai" method="post" action="/handlers/parent-ai-helper"><?= csrf_field() ?><input type="hidden" name="child" value="<?= e($c['id']) ?>"><input type="hidden" name="on" value="<?= $aiOn ? '0' : '1' ?>">
+            <small><strong><?= e(t('ai.guardian_title')) ?>:</strong> <?= e($aiOn ? t('ai.guardian_on', ['name' => $c['display_name']]) : t('ai.guardian_off')) ?></small>
+            <button class="btn btn--secondary btn--sm" type="submit"><?= e(t($aiOn ? 'ai.guardian_disable' : 'ai.guardian_enable')) ?><span class="visually-hidden"> — <?= e($c['display_name']) ?></span></button>
+            <small class="muted"><?= e(t('ai.guardian_note')) ?></small></form>
+        <?php endif; ?>
       </div>
       <div class="child-card__actions">
         <a class="btn btn--secondary btn--sm" href="/parent/reports?child=<?= e($c['id']) ?>"><?= icon('chart') ?> <?= e(t('child.reports')) ?></a>

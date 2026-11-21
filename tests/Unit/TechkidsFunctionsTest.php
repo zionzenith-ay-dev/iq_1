@@ -54,4 +54,14 @@ final class TechkidsFunctionsTest extends TestCase
         $this->assertTrue(techkids_can_open(null, ['tier' => 'genius'], 0));
         $this->assertNull(techkids_content('../../config'));
     }
+
+    public function test_code_lab_document_and_limits(): void
+    {
+        $this->assertSame(20000, TK_LAB_MAX);
+        $doc = tk_lab_document(TK_LAB_STARTER);
+        $this->assertStringStartsWith('<!doctype html>', $doc);
+        $this->assertStringContainsString('My first page', $doc);
+        $this->assertStringNotContainsString('<script', tk_lab_document('<SCRIPT src=x></SCRIPT><img src=x onerror=alert(1)>'));
+        $this->assertStringNotContainsString('onerror', tk_lab_document('<img src=x onerror=alert(1)>'));
+    }
 }

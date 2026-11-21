@@ -321,7 +321,7 @@ check('certificate page verifies', str_contains(get("/certificate?code=$code")['
 check('public verification works', str_contains(get("/verify-certificate?code=$code")['body'], 'Valid certificate'));
 check('unknown code is rejected', str_contains(get('/verify-certificate?code=IQS-AAAA-BBBB')['body'], 'No certificate found'));
 check('achievements list the certificate', str_contains(get('/account/achievements')['body'], $code));
-check('Olympiad certificate verifies', str_contains(get('/verify-certificate?code=' . (db_one('SELECT certificate_code FROM ol_results WHERE certificate_code IS NOT NULL LIMIT 1')['certificate_code'] ?? 'none'))['body'], 'Valid certificate'));
+check('Olympiad certificate verifies', str_contains(get('/verify-certificate?code=' . (db_one('SELECT certificate_code FROM ol_results WHERE certificate_code LIKE \'OL-%\' LIMIT 1')['certificate_code'] ?? 'none'))['body'], 'Valid certificate'));
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
 $r = submit('/courses/course?slug=supporting-learning-at-home', '/handlers/cpd-enrol', ['slug' => 'supporting-learning-at-home']);
@@ -1364,6 +1364,60 @@ preg_match('/name="seed" value="(\d+)"/', $ql, $sm);
 $round = ql_round(ql_deck('yo-basics'), (int) ($sm[1] ?? 0));
 submit('/play/qlang?deck=yo-basics', '/handlers/qlang-submit', ['deck' => 'yo-basics', 'seed' => $sm[1] ?? '0', 'a' => array_map(fn ($q) => $q['answer'], $round)]);
 check('a Q-Lang round is checked on the server and the draft deck is labelled', str_contains($qp = get('/play/qlang?deck=yo-basics')['body'], 'You got 8 of 8 right') && str_contains($qp, 'native speaker'));
+
+// 26. Labs, study helper, code lab, Olympiad (steps 1.2, 1.3, 2.3, 3.1) — Tolu (14, Elite) and her parent
+echo "Labs, study helper, code lab and Olympiad\n";
+$toluUser = auth_find_user_by_email('learner@demo.iqskool.test');
+$tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [$toluUser['id']]);
+$aiConsent = consent_active((string) $tolu['id'], 'ai_helper');
+if ($aiConsent !== null) {
+    consent_revoke((string) $aiConsent['id'], (string) $toluUser['id']);   // test only: start with the helper's questions off
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('labs for the learner’s level are listed', str_contains($lb = get('/learn/studymate/labs')['body'], 'Reading a straight-line graph') && !str_contains($lb, 'Shade three quarters'));
+submit('/learn/studymate/labs?lab=straight-line-graph', '/handlers/lab-check', ['lab' => 'straight-line-graph', 'answer' => '5', 'return' => '/learn/studymate/labs?lab=straight-line-graph']);
+check('a lab answer is checked on the server', str_contains(get('/learn/studymate/labs?lab=straight-line-graph')['body'], 'That’s right'));
+$hsub = sm_subject('middle-school', 'basic-science');
+$htopic = '';
+foreach ($hsub['topics'] as $t) { if (sm_topic_has_content($t)) { $htopic = $t['code']; break; } }
+$hp = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic . '&q=0&step=2')['body'];
+check('the helper gives hints without the answer, and asks for a guardian before questions', str_contains($hp, 'Hint 2 of 3') && str_contains($hp, 'a parent or guardian needs to switch it on')
+    && !str_contains($hp, (string) $hsub['topics'][0]['practice'][0]['explain']));
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('the guardian sees the study-helper switch for a 12–17-year-old', str_contains(get('/parent/children')['body'], 'Study helper questions'));
+submit('/parent/children', '/handlers/parent-ai-helper', ['child' => $tolu['id'], 'on' => '1']);
+check('the guardian switches questions on (recorded as consent)', consent_active((string) $tolu['id'], 'ai_helper') !== null);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/learn/studymate/helper?subject=basic-science&topic=' . $htopic, '/handlers/ai-helper', ['subject' => 'basic-science', 'topic' => $htopic, 'text' => 'Can you explain this? My email is tolu@example.com']);
+$hc = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic)['body'];
+check('a question gets a guided reply and personal details are removed', str_contains($hc, 'What do you think the next step is?') || str_contains($hc, 'Which part feels tricky?'));
+check('…and the email address never reaches the conversation', !str_contains($hc, 'tolu@example.com') && str_contains($hc, '[email removed]'));
+submit('/learn/techkids/lab?new=1', '/handlers/tk-lab-save', ['action' => 'save', 'title' => "Smoke $run page", 'html' => '<h1>Hi</h1><script>alert(1)</script><style>h1{color:green}</style>']);
+$labp = db_one('SELECT id FROM tk_lab_runs WHERE learner_id = ? AND title = ?', [$tolu['id'], "Smoke $run page"]);
+$pv = get('/learn/techkids/lab-preview?id=' . ($labp['id'] ?? ''));
+check('a code-lab page saves and previews with no scripts', $labp !== null && str_contains($pv['body'], '<h1>Hi</h1>') && !str_contains($pv['body'], '<script'));
+submit('/learn/techkids/lab?id=' . $labp['id'], '/handlers/tk-lab-save', ['action' => 'share', 'id' => $labp['id']]);
+check('it can be added to the portfolio', db_one('SELECT 1 AS x FROM tk_portfolio_items WHERE learner_id = ? AND ref = ?', [$tolu['id'], 'lab:' . $labp['id']]) !== null);
+db_exec("DELETE FROM an_learning_events WHERE subject_pseudo_id = ? AND module = 'olympiad' AND object_type = 'daily_challenge' AND object_id = ?", [$tolu['pseudo_id'], gmdate('Y-m-d')]);   // test only
+$dq = ol_daily_question('middle-school', gmdate('Y-m-d'));
+submit('/learn/olympiad', '/handlers/olympiad-daily', ['choice' => (string) $dq['answer']]);
+check('the daily challenge is answered once and scored', str_contains(get('/learn/olympiad')['body'], 'You got today’s challenge right'));
+$cid = db_one("SELECT id FROM ol_contests WHERE name = 'December Maths Challenge (demo)'")['id'];
+foreach (['ol_submissions', 'ol_results', 'ol_registrations'] as $tbl) { db_exec("DELETE FROM $tbl WHERE contest_id = ? AND learner_id = ?", [$cid, $tolu['id']]); }   // test only
+submit('/learn/olympiad', '/handlers/olympiad-register', ['contest' => $cid]);
+submit('/learn/olympiad/contest?id=' . $cid, '/handlers/olympiad-contest', ['contest' => $cid, 'action' => 'start']);
+$runner = get('/learn/olympiad/contest?id=' . $cid)['body'];
+check('the contest runs in secure mode with a server timer and no answers on the page', str_contains($runner, 'Time left') && !str_contains($runner, 'explain') && !str_contains($runner, '10% of 80 is 8'));
+$ans = [];
+foreach (ol_problems($cid, true) as $pr) { $ans[$pr['position']] = (string) $pr['answer']; }
+submit('/learn/olympiad/contest?id=' . $cid, '/handlers/olympiad-contest', ['contest' => $cid, 'action' => 'finish', 'a' => $ans]);
+$res = db_one('SELECT score, award, certificate_code FROM ol_results WHERE contest_id = ? AND learner_id = ?', [$cid, $tolu['id']]);
+check('finishing marks everything: full marks, gold and a certificate code', $res !== null && (float) $res['score'] === 9.0 && $res['award'] === 'gold' && $res['certificate_code'] !== null
+    && str_contains(get('/learn/olympiad/contest?id=' . $cid)['body'], '10% of 80 is 8'));
+check('the certificate verifies publicly', str_contains(get('/verify-certificate?code=' . $res['certificate_code'])['body'], 'December Maths Challenge'));
 
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";

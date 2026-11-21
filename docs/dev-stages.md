@@ -375,7 +375,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-145 files:
+146 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -400,6 +400,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/191_alter_rs_items_author.sql` — Author of IQSkool-owned Resource Hub items
 - `database/migrations/192_create_mg_tournament_entries.sql` — Tournament entries (score and time)
 - `database/migrations/193_create_mg_word_finds.sql` — Words found on daily word-tile boards
+- `database/migrations/194_alter_ol_registrations_times.sql` — When a learner started and finished a contest
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -788,7 +789,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Diagnostic → roadmap → practice works on a 2 GB phone on 3G; mastery tested
 
-37 files:
+38 files:
 
 - `database/migrations/066_create_sm_roadmaps.sql` — Create table sm_roadmaps
 - `database/migrations/067_create_sm_roadmap_steps.sql` — Create table sm_roadmap_steps
@@ -796,6 +797,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/069_create_sm_practice_sessions.sql` — Create table sm_practice_sessions
 - `database/migrations/070_create_sm_attempts.sql` — Create table sm_attempts
 - `database/migrations/071_create_sm_srs_cards.sql` — Create table sm_srs_cards
+- `database/seeds/reference/labs.sql` — Starter labs, one set per StudyMate level
 - `includes/studymate_functions.php` — Levels, diagnostics, roadmaps, BKT mastery, practice, SRS
 - `lang/en/labs.php` — Translations (en) — labs
 - `public/api/v1/studymate/answers.php` — JSON endpoint: studymate/answers
@@ -832,7 +834,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Learner finishes Scratch and Python exercises offline; project submitted; portfolio approved
 
-75 files:
+79 files:
 
 - `content/techkids/ai-engineering/course.json` — TechKids course: ai engineering
 - `content/techkids/app-design/README.md` — TechKids course: App Design (UI/UX and prototyping)
@@ -881,6 +883,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/082_create_tk_certificates.sql` — Create table tk_certificates
 - `database/seeds/reference/tk_courses.sql` — TechKids courses
 - `includes/techkids_functions.php` — Courses, labs, projects, portfolio, tier checks
+- `lang/en/techkids.php` — Translations (en) — TechKids code lab
 - `public/api/v1/public/portfolio.php` — JSON endpoint: public/portfolio
 - `public/api/v1/techkids/courses.php` — JSON endpoint: techkids/courses
 - `public/api/v1/techkids/enrollments.php` — JSON endpoint: techkids/enrollments
@@ -899,8 +902,10 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/techkids-project-create.php` — POST handler: techkids project create
 - `public/handlers/techkids-project-update.php` — POST handler: techkids project update
 - `public/handlers/techkids-quiz-submit.php` — POST handler: techkids quiz submit
+- `public/handlers/tk-lab-save.php` — POST handler: tk lab save
 - `public/learn/techkids/course.php` — Course modules: lessons, challenge and quiz
 - `public/learn/techkids/index.php` — TechKids courses: module 1 free, full courses in the plan tier
+- `public/learn/techkids/lab-preview.php` — Code-lab preview: the learner's page with no scripts (sandboxed frame)
 - `public/learn/techkids/lab.php` — Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox
 - `public/learn/techkids/portfolio.php` — My portfolio of projects
 - `public/learn/techkids/project.php` — Project Kanban board
@@ -908,6 +913,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/E2E/techkids-lab.spec.js` — Playwright journey: techkids-lab
 - `tests/Feature/Api/Api_V1_PublicApiTest.php` — Feature tests for public/api/v1/public/*
 - `tests/Feature/Api/Api_V1_TechkidsApiTest.php` — Feature tests for public/api/v1/techkids/*
+- `tests/Feature/Pages/Learn_Techkids_LabPreviewPageTest.php` — Feature test for learn/techkids/lab-preview
 - `tests/Unit/TechkidsFunctionsTest.php` — Unit tests for includes/techkids_functions.php
 
 ## Step 1.4 — Learner home, gamification, notifications
@@ -1180,7 +1186,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Eval gate passed; AI off during CBT/contests; egress blocked
 
-61 files:
+64 files:
 
 - `ai-gateway/evals/african-languages/README.md` — Eval set: african-languages
 - `ai-gateway/evals/answer-leak/README.md` — Eval set: answer-leak
@@ -1230,6 +1236,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations_ai/003_create_rag_eval_runs.sql` — Create table rag_eval_runs in the iqskool_ai database (VECTOR)
 - `docs/ai-integration.md` — Self-hosted AI integration (D19)
 - `includes/ai_functions.php` — Calls to the internal self-hosted AI gateway only
+- `lang/en/ai.php` — Translations (en) — study helper
 - `public/admin/ai.php` — Self-hosted model deployments, prompts, evals
 - `public/admin/api/v1/ai.php` — JSON endpoint: v1/ai
 - `public/api/v1/ai/tutor-conversations.php` — JSON endpoint: ai/tutor-conversations
@@ -1237,6 +1244,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/studymate/homework-scans.php` — JSON endpoint: studymate/homework-scans
 - `public/api/v1/techkids/code-feedback.php` — JSON endpoint: techkids/code-feedback
 - `public/assets/js/ai-stream.js` — SSE client for AI replies
+- `public/handlers/ai-helper.php` — POST handler: ai helper
+- `public/handlers/parent-ai-helper.php` — POST handler: parent ai helper
 - `public/learn/studymate/helper.php` — Self-hosted Socratic AI tutor (13+, guardian-enabled)
 - `public/parent/ai.php` — Turn the AI study helper on or off, see usage
 - `public/safeguarding/ai-review.php` — AI tutor safety flags
@@ -1452,7 +1461,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Season 1 end to end; 10,000 contestants in load test
 
-53 files:
+57 files:
 
 - `content/olympiad/README.md` — Olympiad seasons, problem sets and rules
 - `database/migrations/132_create_ol_seasons.sql` — Create table ol_seasons
@@ -1467,7 +1476,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/141_create_ol_marks.sql` — Create table ol_marks
 - `database/migrations/142_create_ol_appeals.sql` — Create table ol_appeals
 - `database/migrations/143_create_ol_sponsors.sql` — Create table ol_sponsors
+- `database/seeds/demo/olympiad_contests.sql` — Demo: contests open now for 8–11 and 12–14 (never in production)
 - `includes/olympiad_functions.php` — Contests, registrations, submissions, results, integrity, certificates
+- `lang/en/olympiad.php` — Translations (en) — Olympiad for learners
 - `public/admin/api/v1/olympiad.php` — JSON endpoint: v1/olympiad
 - `public/api/v1/olympiad/certificates.php` — JSON endpoint: olympiad/certificates
 - `public/api/v1/olympiad/contests.php` — JSON endpoint: olympiad/contests
@@ -1486,6 +1497,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/game-manager/seasons.php` — Olympiad seasons
 - `public/handlers/appeal-submit.php` — POST handler: appeal submit
 - `public/handlers/judge-mark.php` — POST handler: judge mark
+- `public/handlers/olympiad-contest.php` — POST handler: olympiad contest
+- `public/handlers/olympiad-daily.php` — POST handler: olympiad daily
 - `public/handlers/olympiad-register.php` — POST handler: olympiad register
 - `public/judge/appeals.php` — Appeals
 - `public/judge/index.php` — Judge home: assigned contests and deadlines

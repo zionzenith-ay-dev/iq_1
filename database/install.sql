@@ -985,6 +985,20 @@ CREATE TABLE IF NOT EXISTS tk_enrollments (
   CONSTRAINT fk_te_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 076_create_tk_lab_runs
+CREATE TABLE IF NOT EXISTS tk_lab_runs (
+  id UUID NOT NULL PRIMARY KEY,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  title VARCHAR(120) NOT NULL,
+  language VARCHAR(10) NOT NULL DEFAULT 'html' CHECK (language IN ('html')),
+  code MEDIUMTEXT NOT NULL,
+  shared_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_lab_learner (learner_id, updated_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 077_create_tk_projects
 CREATE TABLE IF NOT EXISTS tk_projects (
   id UUID NOT NULL PRIMARY KEY,
@@ -1354,6 +1368,41 @@ CREATE TABLE IF NOT EXISTS mg_tournaments (
   KEY ix_tournament_time (band, ends_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 113_create_ai_conversations
+CREATE TABLE IF NOT EXISTS ai_conversations (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  subject_pseudo_id UUID NOT NULL,
+  feature VARCHAR(24) NOT NULL CHECK (feature IN ('tutor','hint','code_feedback','essay_feedback','ednet_lesson_plan')),
+  context_ref JSON NULL,
+  model_deployment VARCHAR(60) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_aic_subject (subject_pseudo_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 114_create_ai_messages
+CREATE TABLE IF NOT EXISTS ai_messages (
+  id UUID NOT NULL PRIMARY KEY,
+  conversation_id UUID NOT NULL,
+  role VARCHAR(10) NOT NULL CHECK (role IN ('learner','helper','system')),
+  body TEXT NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_aim_conv (conversation_id, created_at),
+  CONSTRAINT fk_aim_conv FOREIGN KEY (conversation_id) REFERENCES ai_conversations(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 117_create_ai_safety_events
+CREATE TABLE IF NOT EXISTS ai_safety_events (
+  id UUID NOT NULL PRIMARY KEY,
+  conversation_id UUID NOT NULL,
+  stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
+  category VARCHAR(30) NOT NULL,
+  action VARCHAR(10) NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_aise_conv (conversation_id),
+  CONSTRAINT fk_aise_conv FOREIGN KEY (conversation_id) REFERENCES ai_conversations(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 119_create_en_resources
 CREATE TABLE IF NOT EXISTS en_resources (
   id UUID NOT NULL PRIMARY KEY,
@@ -1534,6 +1583,17 @@ CREATE TABLE IF NOT EXISTS ol_contests (
   CONSTRAINT fk_contest_season FOREIGN KEY (season_id) REFERENCES ol_seasons(id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 134_create_ol_contest_problems
+CREATE TABLE IF NOT EXISTS ol_contest_problems (
+  contest_id UUID NOT NULL,
+  position TINYINT NOT NULL,
+  kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric')),
+  body JSON NOT NULL,
+  points SMALLINT NOT NULL DEFAULT 1,
+  PRIMARY KEY (contest_id, position),
+  CONSTRAINT fk_ocp_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 135_create_ol_registrations
 CREATE TABLE IF NOT EXISTS ol_registrations (
   contest_id UUID NOT NULL,
@@ -1547,6 +1607,19 @@ CREATE TABLE IF NOT EXISTS ol_registrations (
   PRIMARY KEY (contest_id, learner_id),
   KEY ix_reg_learner (learner_id),
   CONSTRAINT fk_reg_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 136_create_ol_submissions
+CREATE TABLE IF NOT EXISTS ol_submissions (
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  position TINYINT NOT NULL,
+  answer VARCHAR(200) NOT NULL,
+  correct BOOLEAN NOT NULL,
+  points SMALLINT NOT NULL DEFAULT 0,
+  submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (contest_id, learner_id, position),
+  CONSTRAINT fk_os_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 137_create_ol_results
@@ -2149,4 +2222,9 @@ CREATE TABLE IF NOT EXISTS mg_word_finds (
   found_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (learner_id, board_date, word)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 194_alter_ol_registrations_times
+ALTER TABLE ol_registrations
+  ADD COLUMN IF NOT EXISTS started_at DATETIME(3) NULL,
+  ADD COLUMN IF NOT EXISTS finished_at DATETIME(3) NULL;
 
