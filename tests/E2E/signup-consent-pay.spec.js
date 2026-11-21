@@ -66,6 +66,9 @@ test('parent signs up, adds a child with consent and pays for Pro @phone', async
   await expect(page.getByText('Pro — Chidi')).toBeVisible();
   const receipt = page.getByRole('row', { name: /IQS-\d{6}-[0-9A-F]+ .* Paid/ }).first();
   await expect(receipt).toBeVisible();
-  await receipt.getByRole('link', { name: 'View receipt' }).click();
+  // Open the receipt by its link (on phones the receipts table scrolls sideways, so the link can sit off-screen)
+  const href = await receipt.getByRole('link', { name: 'View receipt' }).getAttribute('href');
+  expect(href).toMatch(/invoice=/);
+  await page.goto(href);
   await expect(page.getByText(/Pro plan, 3 months/).first()).toBeVisible();
 });
