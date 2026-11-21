@@ -8,6 +8,12 @@ DirectoryIndex index.php
 # Folders such as /studymate are pages, not directory listings: don't redirect /studymate to /studymate/
 DirectorySlash Off
 
+# Pass the Authorization header to PHP (app tokens on /api/v1). Apache drops it for PHP-FPM and CGI by default.
+<IfModule mod_setenvif.c>
+    SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
+</IfModule>
+CGIPassAuth On
+
 <IfModule mod_rewrite.c>
     RewriteEngine On
 

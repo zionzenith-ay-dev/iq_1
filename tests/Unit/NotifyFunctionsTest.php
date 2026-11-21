@@ -52,4 +52,28 @@ final class NotifyFunctionsTest extends TestCase
         $this->assertStringContainsString('482913', $m['text']);
         $this->assertStringContainsString('10 minutes', $m['text']);
     }
+
+    public function test_notification_centre(): void
+    {
+        if (!db_available()) {
+            $this->markTestSkipped('database not available');
+        }
+        $u = db_one("SELECT id FROM acc_users WHERE role_primary = 'guardian' AND status = 'active' LIMIT 1");
+        if ($u === null) {
+            $this->markTestSkipped('no active adult');
+        }
+        $user = ['id' => $u['id'], 'is_child' => false, 'learner_id' => null];
+        $key = 'unit:' . bin2hex(random_bytes(6));
+        $this->assertFalse(notify_in_app('nobody', $u['id'], 'support', 'x'));
+        $before = notify_unread_count($user);
+        $this->assertTrue(notify_in_app('user', $u['id'], 'support', 'Unit test notification', 'Body', 'https://evil.example/', $key));
+        $this->assertFalse(notify_in_app('user', $u['id'], 'support', 'Unit test notification', '', null, $key), 'the same dedupe key is sent once');
+        $this->assertSame($before + 1, notify_unread_count($user));
+        $mine = array_values(array_filter(notify_list($user, true), fn ($n) => $n['title'] === 'Unit test notification'));
+        $this->assertNull($mine[0]['link'], 'off-site links are dropped');
+        $this->assertSame(0, notify_mark_read(['id' => '00000000-0000-7000-8000-000000000000', 'is_child' => false], $mine[0]['id']), 'only the recipient can mark it');
+        $this->assertSame(1, notify_mark_read($user, $mine[0]['id']));
+        $this->assertSame($before, notify_unread_count($user));
+        $this->assertSame(['learner', 'abc'], notify_recipient(['id' => 'u', 'is_child' => true, 'learner_id' => 'abc']));
+    }
 }

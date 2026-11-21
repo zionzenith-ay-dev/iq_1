@@ -35,7 +35,7 @@ const groups = [
       '/library', '/library/read?item=sample-jss1-maths-workbook', '/learn/techkids/project', '/learn/techkids/portfolio',
       { from: '/learn/techkids/project', follow: 'a[href*="/learn/techkids/project?id="]', expect: '/learn/techkids/project' }] },
   { who: 'parent@demo.iqskool.test', pages: ['/parent', '/parent/children', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security',
-      '/account/profile', '/account/notifications', '/account/privacy', '/account/devices', '/account/billing'] },
+      '/account/profile', '/account/notifications', '/account/privacy', '/account/devices', '/account/billing', '/notifications', '/account/api-tokens'] },
   { who: 'teacher@demo.iqskool.test', pages: ['/teach', '/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },

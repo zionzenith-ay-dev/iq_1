@@ -85,6 +85,9 @@ function sup_reply(array $staff, string $ticketId, string $body, bool $internal,
         $emailed = mail_send((string) $t['email'], 'Re: ' . $t['subject'], implode("\n\n", $lines) . "\n\nReply to this email to continue.",
             mail_html_layout('Reply from IQSkool support', $lines));
     }
+    if (!$internal && $t['user_id']) {
+        notify_in_app('user', (string) $t['user_id'], 'support', t('account.n_support', ['subject' => $t['subject']]), mb_substr($body, 0, 200));
+    }
     audit($internal ? 'support.note' : 'support.reply', 'staff', $staff['id'], 'ticket', $t['id'], ['status' => $status, 'emailed' => $emailed]);
     return ['ok' => true, 'emailed' => $emailed];
 }

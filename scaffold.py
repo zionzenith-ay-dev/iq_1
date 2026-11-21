@@ -318,6 +318,8 @@ HANDLERS = {
                  "tutor-session-schedule", "tutor-session-complete", "tutor-session-cancel", "tutor-session-rate"],
 }
 HANDLERS[("0.10", 0)].append("safety-report")
+HANDLERS.setdefault(("1.4", 1), []).append("notification-read")
+HANDLERS.setdefault(("2.6", 2), []).append("api-token-save")
 for (step, phase), names in HANDLERS.items():
     for n in names:
         add(f"public/handlers/{n}.php", "handler", phase, step, f"POST handler: {n.replace('-', ' ')}")

@@ -110,6 +110,7 @@ function gm_rewards(array $profile): array
             db_exec('INSERT IGNORE INTO gm_learner_badges (learner_id, badge_code, org_id) VALUES (?, ?, ?)', [$profile['id'], $b['code'], $profile['org_id']]);
             $have[$b['code']] = gmdate('Y-m-d H:i:s');
             $new[] = $b['name'];
+            notify_in_app('learner', (string) $profile['id'], 'rewards', t('account.n_badge', ['badge' => $b['name']]), '', '/learn/rewards', 'badge:' . $b['code']);
         }
         $badges[] = $b + ['earned_at' => $have[$b['code']] ?? null, 'value' => min($value, (int) $b['threshold'])];
     }

@@ -1005,6 +1005,7 @@ public/handlers/admin-refund.php	handler	0	0.10	POST handler: admin refund
 public/handlers/admin-user-update.php	handler	0	0.10	POST handler: admin user update
 public/handlers/affiliate-conversions-import.php	handler	2	2.7	POST handler: affiliate conversions import
 public/handlers/affiliate-partner-save.php	handler	2	2.7	POST handler: affiliate partner save
+public/handlers/api-token-save.php	handler	2	2.6	POST handler: api token save
 public/handlers/appeal-submit.php	handler	3	3.1	POST handler: appeal submit
 public/handlers/appraisal-cycle-create.php	handler	3	3.4	POST handler: appraisal cycle create
 public/handlers/appraisal-evidence-add.php	handler	3	3.4	POST handler: appraisal evidence add
@@ -1048,6 +1049,7 @@ public/handlers/logout.php	handler	0	0.7	POST handler: logout
 public/handlers/mentorship-request.php	handler	3	3.4	POST handler: mentorship request
 public/handlers/mock-schedule.php	handler	2	2.1	POST handler: mock schedule
 public/handlers/newsletter-subscribe.php	handler	0	0.6	POST handler: newsletter subscribe
+public/handlers/notification-read.php	handler	1	1.4	POST handler: notification read
 public/handlers/observation-save.php	handler	3	3.4	POST handler: observation save
 public/handlers/olympiad-register.php	handler	3	3.1	POST handler: olympiad register
 public/handlers/parent-approval.php	handler	1	1.5	POST handler: parent approval

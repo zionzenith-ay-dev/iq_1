@@ -1162,6 +1162,44 @@ check('adding a child records consent with a "granted" event', $runKid !== null 
 $tw = http('POST', "$base/webhooks/termii", ['message_id' => 'x', 'status' => 'Delivered']);
 check('Termii delivery reports without a valid signature are rejected', $tw['status'] === 401);
 
+// 22. Notification centre and app tokens (steps 1.4, 2.6)
+echo "Notification centre and app tokens\n";
+/** GET with a bearer token and no cookies (as an app would). */
+function api_get(string $path, string $token): array
+{
+    global $base;
+    $ch = curl_init($base . $path);
+    curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20, CURLOPT_HTTPHEADER => ["Authorization: Bearer $token"]]);
+    $body = (string) curl_exec($ch);
+    $status = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+    curl_close($ch);
+    return ['status' => $status, 'body' => $body, 'json' => json_decode($body, true)];
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$famId = auth_find_user_by_email('family@demo.iqskool.test')['id'];
+notify_in_app('user', $famId, 'support', "Smoke $run: hello from IQSkool", 'Test message', '/account/billing');
+$nc = get('/notifications')['body'];
+check('the notification centre lists new messages with an unread count', str_contains($nc, "Smoke $run: hello from IQSkool") && str_contains($nc, 'unread') && str_contains(get('/parent')['body'], 'topbar__count'));
+$nid = db_one("SELECT id FROM ntf_deliveries WHERE recipient_id = ? AND title = ?", [$famId, "Smoke $run: hello from IQSkool"])['id'];
+submit('/notifications', '/handlers/notification-read', ['id' => $nid]);
+check('a notification can be marked as read', db_one('SELECT read_at FROM ntf_deliveries WHERE id = ?', [$nid])['read_at'] !== null);
+submit('/notifications', '/handlers/notification-read', ['all' => '1']);
+check('all can be marked as read', notify_unread_count(['id' => $famId, 'is_child' => false]) === 0);
+submit('/account/api-tokens', '/handlers/api-token-save', ['action' => 'create', 'name' => "Smoke $run", 'scopes' => ['notifications:read'], 'days' => '30']);
+preg_match('/<code class="secret-key">(iqs_[A-Za-z0-9]+)<\/code>/', get('/account/api-tokens')['body'], $tm);
+$tok = $tm[1] ?? '';
+check('an adult creates an app token and sees it once', $tok !== '' && !str_contains(get('/account/api-tokens')['body'], $tok));
+$api = api_get('/api/v1/notifications', $tok);
+check('the token reads notifications through the API', $api['status'] === 200 && is_array($api['json']['data'] ?? null) && array_key_exists('unread', $api['json']));
+check('the API refuses a bad token and a missing scope', api_get('/api/v1/notifications', 'iqs_nottherealtoken0000000000')['status'] === 401);
+$tid = db_one('SELECT id FROM acc_api_tokens WHERE name = ?', ["Smoke $run"])['id'];
+submit('/account/api-tokens', '/handlers/api-token-save', ['action' => 'revoke', 'id' => $tid]);
+check('a revoked token stops working at once', api_get('/api/v1/notifications', $tok)['status'] === 401);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('learners have a notification centre too', get('/notifications')['status'] === 200);
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

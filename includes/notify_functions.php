@@ -71,3 +71,61 @@ function sms_delivery_report(array $event): string
     app_log($outcome === 'failed' ? 'warning' : 'info', 'sms_delivery_' . $outcome, ['provider' => 'termii', 'status' => mb_substr($status, 0, 40), 'to' => $masked]);
     return $outcome;
 }
+
+// --- in-app notification centre (/notifications) --------------------------------------------------------------------
+
+const NOTIFY_PAGE_SIZE = 30;
+
+/**
+ * Put a notification in someone's notification centre. $recipientType 'user' (adult) or 'learner' (a child's profile;
+ * never contains anything a child shouldn't see — callers pass child-safe text). $dedupeKey stops repeats (e.g. one
+ * renewal reminder per plan period). Adults who switched the topic off for in-app don't get it.
+ */
+function notify_in_app(string $recipientType, string $recipientId, string $topic, string $title, string $body = '', ?string $link = null, ?string $dedupeKey = null): bool
+{
+    if (!in_array($recipientType, ['user', 'learner'], true) || $recipientId === '') {
+        return false;
+    }
+    if ($recipientType === 'user' && isset(ACCOUNT_NOTIFY_TOPICS[$topic]) && ACCOUNT_NOTIFY_TOPICS[$topic][2]
+        && (db_one("SELECT enabled FROM ntf_preferences WHERE user_id = ? AND topic = ? AND channel = 'in_app'", [$recipientId, $topic])['enabled'] ?? 1) == 0) {
+        return false;
+    }
+    if ($dedupeKey !== null && db_one('SELECT 1 AS x FROM ntf_deliveries WHERE dedupe_key = ? AND recipient_id = ? LIMIT 1', [$dedupeKey, $recipientId]) !== null) {
+        return false;
+    }
+    $link = $link !== null && preg_match('#^/[A-Za-z0-9/_\-?=&.%]*$#', $link) ? $link : null;
+    db_exec("INSERT INTO ntf_deliveries (id, recipient_type, recipient_id, topic, channel, title, body, link, status, dedupe_key) VALUES (?, ?, ?, ?, 'in_app', ?, ?, ?, 'sent', ?)",
+        [uuid7(), $recipientType, $recipientId, mb_substr($topic, 0, 30), mb_substr($title, 0, 160), mb_substr($body, 0, 500), $link, $dedupeKey]);
+    return true;
+}
+
+/** Who the signed-in person is for notifications: [type, id]. Children read their learner profile's notifications. */
+function notify_recipient(array $user): array
+{
+    return !empty($user['is_child']) && !empty($user['learner_id']) ? ['learner', (string) $user['learner_id']] : ['user', (string) $user['id']];
+}
+
+/** Notifications for the signed-in person, newest first (last 90 days). Filter: unread only. */
+function notify_list(array $user, bool $unreadOnly = false, int $limit = NOTIFY_PAGE_SIZE): array
+{
+    [$type, $id] = notify_recipient($user);
+    return db_all("SELECT id, created_at, topic, title, body, link, status, read_at FROM ntf_deliveries
+                   WHERE recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND created_at > UTC_TIMESTAMP() - INTERVAL 90 DAY"
+                   . ($unreadOnly ? ' AND read_at IS NULL' : '') . ' ORDER BY created_at DESC LIMIT ' . max(1, min(200, $limit)), [$type, $id]);   // sql: fixed fragment
+}
+
+function notify_unread_count(array $user): int
+{
+    [$type, $id] = notify_recipient($user);
+    return (int) (db_one("SELECT COUNT(*) AS n FROM ntf_deliveries WHERE recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND read_at IS NULL
+                          AND created_at > UTC_TIMESTAMP() - INTERVAL 90 DAY", [$type, $id])['n'] ?? 0);
+}
+
+/** Mark one notification (or all, when $id is null) as read. Only the recipient's own. Returns how many changed. */
+function notify_mark_read(array $user, ?string $id = null): int
+{
+    [$type, $rid] = notify_recipient($user);
+    return $id === null
+        ? db_exec("UPDATE ntf_deliveries SET read_at = UTC_TIMESTAMP(3), status = 'read' WHERE recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND read_at IS NULL", [$type, $rid])
+        : db_exec("UPDATE ntf_deliveries SET read_at = UTC_TIMESTAMP(3), status = 'read' WHERE id = ? AND recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND read_at IS NULL", [$id, $type, $rid]);
+}

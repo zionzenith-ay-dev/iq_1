@@ -904,7 +904,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Rewards idempotent; no direct notifications to under-13s
 
-35 files:
+36 files:
 
 - `database/migrations/083_create_gm_xp_ledger.sql` — Create table gm_xp_ledger
 - `database/migrations/084_create_gm_coin_ledger.sql` — Create table gm_coin_ledger
@@ -934,6 +934,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/api/v1/progress.php` — JSON endpoint: v1/progress
 - `public/api/v1/rewards.php` — JSON endpoint: v1/rewards
 - `public/api/v1/stream.php` — JSON endpoint: v1/stream
+- `public/handlers/notification-read.php` — POST handler: notification read
 - `public/learn/assignments.php` — Work set by your teachers across all modules
 - `public/learn/rewards.php` — XP, coins, badges and leagues
 - `public/notifications.php` — In-app notifications
@@ -1375,7 +1376,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Every endpoint tested against openapi.yaml
 
-8 files:
+9 files:
 
 - `database/migrations/129_create_acc_api_tokens.sql` — Create table acc_api_tokens
 - `database/migrations/130_create_sys_webhook_subscriptions.sql` — Create table sys_webhook_subscriptions
@@ -1385,6 +1386,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/account/api-tokens.php` — App tokens (adults only)
 - `public/api/v1/auth/app-tokens.php` — JSON endpoint: auth/app-tokens
 - `public/api/v1/webhook-subscriptions.php` — JSON endpoint: v1/webhook-subscriptions
+- `public/handlers/api-token-save.php` — POST handler: api token save
 
 ## Step 2.7 — Resource Hub (eBooks, software, ed-tools; own and affiliate)
 

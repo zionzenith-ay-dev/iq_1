@@ -35,4 +35,22 @@ return [
     'delete_requested' => 'Your account will be deleted on {date}. Changed your mind? Cancel below.', 'delete_cancel' => 'Cancel deletion', 'delete_cancelled' => 'Deletion cancelled.',
     'err_confirm_delete' => 'That doesn’t match, so nothing was deleted.', 'err_staff_delete' => 'Staff accounts are closed by an administrator.',
     'child_note' => 'Your parent, guardian or school looks after your account.', 'too_many' => 'Too many tries. Wait a while and try again.',
+    // notification centre
+    'nc_title' => 'Notifications', 'nc_lead' => 'Messages from IQSkool from the last 90 days. Choose what you hear about on the Notifications settings page.',
+    'nc_child_lead' => 'Your new badges, homework and messages.', 'nc_unread' => '{n} unread', 'nc_none' => 'Nothing new. You’re all caught up.',
+    'nc_all' => 'All', 'nc_unread_only' => 'Unread', 'nc_mark_all' => 'Mark all as read', 'nc_mark' => 'Mark as read', 'nc_open' => 'Open', 'nc_new' => 'New',
+    'nc_settings' => 'Notification settings', 'nc_marked' => 'Marked as read.',
+    'n_assignment' => 'New work: {title}', 'n_due' => 'Due {date}', 'n_badge' => 'You earned a badge: {badge}', 'n_paid' => 'Payment received for {number}',
+    'n_failed' => 'Payment not completed ({number})', 'n_failed_body' => 'You haven’t been charged. You can try again from Billing.',
+    'n_renewal' => 'A plan ends on {date}', 'n_refund' => 'Refund of {amount} sent for {number}', 'n_support' => 'Support replied: {subject}',
+    // app tokens
+    'tokens_title' => 'App tokens', 'tokens_lead' => 'Tokens let the IQSkool app or your own scripts read your account through the API. Treat a token like a password: anyone who has it can read what its scopes allow.',
+    'tokens_none' => 'No app tokens yet.', 'token_new' => 'Create a token', 'token_name_label' => 'Name (where you’ll use it)', 'token_scopes_label' => 'What it can read',
+    'token_days_label' => 'Expires after', 'token_days_n' => '{n} days', 'token_create' => 'Create token', 'token_revoke' => 'Revoke', 'token_revoked' => 'Token revoked. It stops working at once.',
+    'token_created' => 'Copy this token now — it won’t be shown again:', 'token_prefix' => 'Starts with', 'token_expires' => 'Expires', 'token_last_used' => 'Last used', 'token_never' => 'Never',
+    'token_status_revoked' => 'Revoked', 'token_status_expired' => 'Expired', 'token_status_active' => 'Active', 'token_example' => 'Try it',
+    'tokens_adults' => 'App tokens are for adults only.', 'token_name' => 'Give the token a name (2–60 characters).', 'token_scopes' => 'Choose at least one thing it can read.',
+    'token_days' => 'Choose 30, 90 or 365 days.', 'token_max' => 'You can have up to {n} active tokens. Revoke one first.',
+    'scopes' => ['profile:read' => 'Your profile', 'children:read' => 'Your children’s names and plans', 'progress:read' => 'Learning progress',
+                 'notifications:read' => 'Notifications', 'billing:read' => 'Receipts and active plans'],
 ];

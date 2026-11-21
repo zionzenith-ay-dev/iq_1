@@ -285,6 +285,8 @@ function billing_confirm(string $reference): string
         audit('billing.paid', 'system', null, 'invoice', $invoice['id'], ['total' => (int) $invoice['total_minor']], $invoice['org_id']);
         $buyer = $invoice['buyer_user_id'] ? auth_find_user($invoice['buyer_user_id']) : null;
         if ($buyer) {
+            notify_in_app('user', (string) $buyer['id'], 'receipts', t('account.n_paid', ['number' => $invoice['number']]), format_money((int) $invoice['total_minor']),
+                '/account/billing?invoice=' . $invoice['id'], 'paid:' . $invoice['id']);
             mail_send_template((string) $buyer['email'], 'receipt', ['name' => $buyer['display_name'], 'number' => $invoice['number'],
                 'total' => format_money((int) $invoice['total_minor']), 'lines' => array_column(db_all('SELECT description FROM bil_invoice_lines WHERE invoice_id = ?', [$invoice['id']]), 'description'),
                 'url' => url('/account/billing?invoice=' . $invoice['id'])]);
@@ -572,6 +574,10 @@ function billing_send_renewal_reminders(?string $nowUtc = null): int
         $first = $g['rows'][0];
         $buyer = auth_find_user($first['buyer_user_id']);
         $wants = $buyer !== null && $buyer['status'] === 'active' && account_wants($buyer['id'], 'renewals', 'email');
+        if ($buyer !== null) {
+            notify_in_app('user', (string) $buyer['id'], 'renewals', t('account.n_renewal', ['date' => format_date($first['current_period_end'])]),
+                implode('; ', array_unique(array_map(fn ($r) => $r['name'] . ' — ' . ($r['learner_name'] ?? ''), $g['rows']))), '/account/billing', 'renew:' . $first['id'] . ':' . $first['col']);
+        }
         if ($wants) {
             $daysLeft = max(1, (int) ceil((strtotime($first['current_period_end'] . ' UTC') - strtotime($now . ' UTC')) / 86400));
             $items = array_values(array_unique(array_map(fn ($r) => $r['name'] . ' — ' . ($r['learner_name'] ?? ''), $g['rows'])));
@@ -594,6 +600,7 @@ function billing_payment_failed_notify(array $invoice): void
     if ($buyer === null) {
         return;
     }
+    notify_in_app('user', (string) $buyer['id'], 'receipts', t('account.n_failed', ['number' => $invoice['number']]), t('account.n_failed_body'), '/account/billing', 'failed:' . $invoice['id']);
     mail_send_template((string) $buyer['email'], 'payment-failed', ['name' => $buyer['display_name'], 'number' => $invoice['number'],
         'total' => format_money((int) $invoice['total_minor']), 'url' => url('/account/billing')]);
     audit('billing.payment_failed', 'system', null, 'invoice', $invoice['id'], ['total' => (int) $invoice['total_minor']], $invoice['org_id']);
@@ -778,6 +785,9 @@ function billing_refund_decide(array $staff, string $refundId, bool $approve): a
         }
         emit_event('payment.refunded', 'invoice', $invoice['id'], ['amount' => $amount], $invoice['org_id']);
     });
+    if ($invoice['buyer_user_id']) {
+        notify_in_app('user', (string) $invoice['buyer_user_id'], 'receipts', t('account.n_refund', ['amount' => format_money((int) $r['amount_minor']), 'number' => $invoice['number']]), '', '/account/billing', "refund:$refundId");
+    }
     audit('billing.refund_processed', 'staff', $staff['id'], 'refund', $refundId, ['amount' => (int) $r['amount_minor'], 'invoice' => $r['invoice_id']]);
     return ['ok' => true, 'status' => 'processed'];
 }

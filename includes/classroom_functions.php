@@ -263,6 +263,9 @@ function class_assignment_create(array $user, array $input): array
         [$id, $class['org_id'], $class['id'], $module, $ref, $title, $note ?: null, $due === '' ? null : "$due 23:59:59", $user['id']]);
     audit('class.assignment_created', 'user', $user['id'], 'assignment', $id, ['class' => $class['id'], 'ref' => "$module:$ref"], $class['org_id']);
     emit_event('assignment.created', 'assignment', $id, ['class_id' => $class['id']], $class['org_id']);
+    foreach (db_all("SELECT member_id FROM cls_class_members WHERE class_id = ? AND member_type = 'learner'", [$class['id']]) as $m) {
+        notify_in_app('learner', (string) $m['member_id'], 'assignments', t('account.n_assignment', ['title' => $title]), $due === '' ? '' : t('account.n_due', ['date' => format_date($due)]), '/learn/assignments', "assignment:$id");
+    }
     return ['ok' => true, 'id' => $id];
 }
 

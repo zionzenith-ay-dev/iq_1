@@ -19,7 +19,8 @@ declare(strict_types=1);
     <span class="chip chip--plan chip--<?= e($plan['tier']) ?>"><?= icon('star') ?> <?= e($plan['expires_at'] ? t('billing.plan_chip_until', ['plan' => $plan['name'], 'date' => format_date($plan['expires_at'])]) : t('billing.plan_chip', ['plan' => $plan['name']])) ?></span>
   <?php endif; ?>
   <div class="topbar__actions">
-    <a class="topbar__icon" href="/notifications" aria-label="<?= e(t('dashboard.notifications')) ?>"><?= icon('bell') ?></a>
+    <?php $unread = (function () use ($user): int { try { return notify_unread_count($user); } catch (Throwable $e) { return 0; } })(); ?>
+    <a class="topbar__icon topbar__icon--badge" href="/notifications" aria-label="<?= e($unread > 0 ? t('dashboard.notifications_unread', ['n' => $unread]) : t('dashboard.notifications')) ?>"><?= icon('bell') ?><?php if ($unread > 0): ?><span class="topbar__count" aria-hidden="true"><?= e($unread > 9 ? '9+' : (string) $unread) ?></span><?php endif; ?></a>
     <a class="topbar__icon" href="/help" aria-label="<?= e(t('dashboard.help')) ?>"><?= icon('help') ?></a>
     <details class="topbar__menu">
       <summary class="topbar__user" aria-label="<?= e(t('dashboard.account_menu')) ?>">

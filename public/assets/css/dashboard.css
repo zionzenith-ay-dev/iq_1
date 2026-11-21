@@ -83,6 +83,8 @@ body.dash { background: var(--c-surface); min-height: 100vh; }
 .topbar__actions { display: flex; align-items: center; gap: var(--sp-2); }
 .topbar__icon { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; color: var(--c-text); border: 1px solid var(--c-border); background: var(--c-bg); }
 .topbar__icon:hover { border-color: var(--c-primary); }
+.topbar__icon--badge { position: relative; }
+.topbar__count { position: absolute; top: -4px; right: -4px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 10px; background: #b91c1c; color: #fff; font-size: 12px; font-weight: 700; line-height: 20px; text-align: center; }
 .topbar__menu { position: relative; }
 .topbar__user { display: flex; align-items: center; gap: var(--sp-1); list-style: none; cursor: pointer; padding: 4px; border-radius: var(--radius-pill); border: 1px solid var(--c-border); }
 .topbar__user::-webkit-details-marker { display: none; }

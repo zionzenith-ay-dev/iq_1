@@ -959,6 +959,33 @@ CREATE TABLE IF NOT EXISTS ntf_preferences (
   CONSTRAINT fk_np_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 093_create_ntf_deliveries
+CREATE TABLE IF NOT EXISTS ntf_deliveries (
+  id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  recipient_type VARCHAR(8) NOT NULL CHECK (recipient_type IN ('user','learner')),
+  recipient_id UUID NOT NULL,
+  topic VARCHAR(30) NOT NULL,
+  channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
+  title VARCHAR(160) NOT NULL,
+  body VARCHAR(500) NOT NULL DEFAULT '',
+  link VARCHAR(255) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'sent' CHECK (status IN ('queued','sent','failed','read')),
+  read_at DATETIME(3) NULL,
+  dedupe_key VARCHAR(80) NULL,
+  PRIMARY KEY (id, created_at),
+  KEY ix_nd_recipient (recipient_type, recipient_id, channel, created_at),
+  KEY ix_nd_dedupe (dedupe_key)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+PARTITION BY RANGE COLUMNS (created_at) (
+  PARTITION p2026_11 VALUES LESS THAN ('2026-12-01'),
+  PARTITION p2026_12 VALUES LESS THAN ('2027-01-01'),
+  PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'),
+  PARTITION p2027_02 VALUES LESS THAN ('2027-03-01'),
+  PARTITION p2027_03 VALUES LESS THAN ('2027-04-01'),
+  PARTITION pmax VALUES LESS THAN (MAXVALUE)
+);
+
 -- 094_create_an_learning_events
 CREATE TABLE IF NOT EXISTS an_learning_events (
   id UUID NOT NULL,
@@ -1295,6 +1322,23 @@ CREATE TABLE IF NOT EXISTS en_credentials (
   UNIQUE KEY uq_cred_code (verification_code),
   UNIQUE KEY uq_cred_holder (definition_id, educator_id),
   CONSTRAINT fk_cr_def FOREIGN KEY (definition_id) REFERENCES en_credential_definitions(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 129_create_acc_api_tokens
+CREATE TABLE IF NOT EXISTS acc_api_tokens (
+  id UUID NOT NULL PRIMARY KEY,
+  owner_type VARCHAR(10) NOT NULL CHECK (owner_type IN ('user','org','partner')),
+  owner_id UUID NOT NULL,
+  name VARCHAR(60) NOT NULL,
+  prefix CHAR(8) NOT NULL,
+  token_hash BINARY(32) NOT NULL,
+  scopes JSON NOT NULL,
+  expires_at DATETIME(3) NOT NULL,
+  last_used_at DATETIME(3) NULL,
+  revoked_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_token_hash (token_hash),
+  KEY ix_token_owner (owner_type, owner_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 132_create_ol_seasons
