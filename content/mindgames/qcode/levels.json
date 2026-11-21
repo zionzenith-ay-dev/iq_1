@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "note": "Original IQSkool levels. The robot starts on S facing east; # is a wall; reach G. Commands: F forward, L turn left, R turn right; in Sahel Skies and after, 3F repeats F three times and 2(FR) repeats a group. Stars: solved = 1, within par + 3 characters = 2, within par = 3. Every level is replayed by tests/Unit/QcodeFunctionsTest.php with its sample solution.",
+  "worlds": [
+    {"code": "lagoon", "title": "Lagos Lagoon", "skill": "Sequences", "repeat": false, "levels": [
+      {"title": "Paddle across", "grid": ["S..G"], "par": 3, "solution": "FFF"},
+      {"title": "Down to the jetty", "grid": ["S.#", "..#", "G.."], "par": 3, "solution": "RFF"},
+      {"title": "Round the reeds", "grid": ["S...", "##..", "G..."], "par": 8, "solution": "FFRFFRFF"},
+      {"title": "Market boats", "grid": ["S.#G", "..#.", "...."], "par": 10, "solution": "RFFLFFFLFF"}
+    ]},
+    {"code": "sahel", "title": "Sahel Skies", "skill": "Loops", "repeat": true, "levels": [
+      {"title": "Long glide", "grid": ["S.....G"], "par": 2, "solution": "6F"},
+      {"title": "Turn at the well", "grid": ["S....", ".....", "....G"], "par": 5, "solution": "4FR2F"},
+      {"title": "Dune staircase", "grid": ["S.##", "#..#", "##..", "###G"], "par": 7, "solution": "3(FRFL)"},
+      {"title": "Round the oasis", "grid": ["S...", "###.", "###.", "G..."], "par": 8, "solution": "2(3FR)3F"}
+    ]},
+    {"code": "kilimanjaro", "title": "Kilimanjaro Climb", "skill": "Planning and debugging", "repeat": true, "levels": [
+      {"title": "Switchbacks", "grid": ["S#...", ".#.#.", "...#G"], "par": 15, "solution": "R2FL2FL2FR2FR2F"},
+      {"title": "Ridge path", "grid": ["S.......", "#######.", "G......."], "par": 8, "solution": "7FR2FR7F"},
+      {"title": "Summit steps", "grid": ["S..#....", "##.#.##.", "#..#..#.", "#.##.#..", "#....#G#"], "par": 26, "solution": "2FR2FRFL2FL3FL4FR3FR3FRFLF"}
+    ]}
+  ]
+}

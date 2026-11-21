@@ -298,3 +298,16 @@ a.card:hover { border-color: var(--c-primary); }
 .lab__weight { fill: var(--c-primary-strong); } .lab__unknown { fill: none; stroke: var(--c-primary-strong); stroke-width: 2; stroke-dasharray: 4 3; }
 .lab__label { fill: var(--c-text); font-size: 12px; font-weight: 700; } .lab__weight + .lab__label { fill: var(--c-primary-ink); }
 .lab__bulb { fill: var(--c-accent); stroke: var(--c-text); stroke-width: 1.5; }
+
+/* Leagues, tournaments, Q-Code, word tiles */
+.league__me { font-weight: 700; background: var(--c-surface-2); }
+.league__up td:first-child { border-left: 4px solid var(--c-success); }
+.league__down td:first-child { border-left: 4px solid var(--c-danger); }
+.qcode-grid { border-collapse: collapse; margin: var(--sp-3) 0; }
+.qcode-grid__cell { width: 44px; height: 44px; border: 1px solid var(--c-border); text-align: center; font-size: 1.25rem; font-weight: 700; color: var(--c-text); }
+.qcode-grid__cell--wall { background: var(--c-muted); }
+.qcode-grid__cell--goal { background: var(--c-surface-2); color: var(--c-success); }
+.qcode-grid__cell--path { background: var(--c-primary-strong); color: var(--c-primary-ink); }
+.code-input { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 0.05em; }
+.tiles { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin: var(--sp-3) 0; }
+.tile { display: grid; place-items: center; width: 52px; height: 52px; border-radius: var(--radius-sm); background: var(--c-primary-strong); color: var(--c-primary-ink); font-size: 1.5rem; font-weight: 800; }

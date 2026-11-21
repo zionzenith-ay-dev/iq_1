@@ -1066,6 +1066,32 @@ CREATE TABLE IF NOT EXISTS gm_learner_badges (
   CONSTRAINT fk_lb_badge FOREIGN KEY (badge_code) REFERENCES gm_badges(code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 088_create_gm_leagues
+CREATE TABLE IF NOT EXISTS gm_leagues (
+  id UUID NOT NULL PRIMARY KEY,
+  week CHAR(8) NOT NULL,
+  band VARCHAR(8) NOT NULL CHECK (band IN ('teen','senior')),
+  tier TINYINT NOT NULL CHECK (tier BETWEEN 1 AND 4),
+  closed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_league_week (week, band, tier)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 089_create_gm_league_members
+CREATE TABLE IF NOT EXISTS gm_league_members (
+  league_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  week CHAR(8) NOT NULL,
+  org_id UUID NOT NULL,
+  final_xp INT NULL,
+  final_rank SMALLINT NULL,
+  outcome VARCHAR(10) NULL CHECK (outcome IN ('promoted','stayed','relegated')),
+  joined_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (league_id, learner_id),
+  UNIQUE KEY uq_member_week (learner_id, week),
+  CONSTRAINT fk_lm_league FOREIGN KEY (league_id) REFERENCES gm_leagues(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 092_create_ntf_preferences
 CREATE TABLE IF NOT EXISTS ntf_preferences (
   user_id UUID NOT NULL,
@@ -1311,6 +1337,21 @@ CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
   PRIMARY KEY (learner_id, puzzle_code),
   CONSTRAINT fk_pa_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,
   CONSTRAINT fk_pa_puzzle FOREIGN KEY (puzzle_code) REFERENCES mg_puzzles(code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 111_create_mg_tournaments
+CREATE TABLE IF NOT EXISTS mg_tournaments (
+  id UUID NOT NULL PRIMARY KEY,
+  code VARCHAR(40) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  kind VARCHAR(16) NOT NULL CHECK (kind IN ('qmaths_sprint','chess_arena')),
+  band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
+  seed INT NOT NULL,
+  starts_at DATETIME(3) NOT NULL,
+  ends_at DATETIME(3) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tournament_code (code, band),
+  KEY ix_tournament_time (band, ends_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 119_create_en_resources
@@ -2083,4 +2124,29 @@ CREATE TABLE IF NOT EXISTS ntf_broadcasts (
 ALTER TABLE rs_items
   ADD COLUMN IF NOT EXISTS author_user_id UUID NULL,
   ADD KEY IF NOT EXISTS ix_rs_author (author_user_id);
+
+-- 192_create_mg_tournament_entries
+CREATE TABLE IF NOT EXISTS mg_tournament_entries (
+  tournament_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  submitted_at DATETIME(3) NULL,
+  score SMALLINT NULL,
+  duration_ms INT NULL,
+  PRIMARY KEY (tournament_id, learner_id),
+  KEY ix_entry_rank (tournament_id, score, duration_ms),
+  CONSTRAINT fk_te_tournament FOREIGN KEY (tournament_id) REFERENCES mg_tournaments(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 193_create_mg_word_finds
+CREATE TABLE IF NOT EXISTS mg_word_finds (
+  learner_id UUID NOT NULL,
+  board_date DATE NOT NULL,
+  word VARCHAR(16) NOT NULL,
+  points SMALLINT NOT NULL,
+  org_id UUID NOT NULL,
+  found_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, board_date, word)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 

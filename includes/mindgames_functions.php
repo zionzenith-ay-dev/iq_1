@@ -260,3 +260,89 @@ function mg_chess_rating(array $profile): ?int
     $r = db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$profile['id'], MG_CHESS_POOL]);
     return $r === null ? null : (int) round((float) $r['rating']);
 }
+
+// --- weekly tournaments: a Q-Maths sprint per age band ---------------------------------------------------------------
+
+const MG_SPRINT_MINUTES = 10;
+
+/** This week's Q-Maths sprint for a band (created on first visit). */
+function mg_tournament_current(string $band): array
+{
+    $week = gm_week();
+    $code = "qm-sprint-$week";
+    $t = db_one('SELECT * FROM mg_tournaments WHERE code = ? AND band = ?', [$code, $band]);
+    if ($t === null) {
+        [$a, $b] = gm_week_bounds($week);
+        db_exec("INSERT IGNORE INTO mg_tournaments (id, code, title, kind, band, seed, starts_at, ends_at) VALUES (?, ?, ?, 'qmaths_sprint', ?, ?, ?, ?)",
+            [uuid7(), $code, t('play.sprint_title', ['week' => substr($week, 6)]), $band, crc32("$code:$band") & 0x7fffffff, $a, $b]);
+        $t = db_one('SELECT * FROM mg_tournaments WHERE code = ? AND band = ?', [$code, $band]);
+    }
+    return $t;
+}
+
+/** The sprint's ten questions: the same for everyone in the band (seeded). */
+function mg_sprint_questions(array $t): array
+{
+    mt_srand((int) $t['seed']);
+    $qs = qm_generate('mixed', 3, (string) $t['band'], fn (int $min, int $max): int => mt_rand($min, $max));
+    mt_srand();
+    return $qs;
+}
+
+function mg_tournament_entry(array $profile, string $tournamentId): ?array
+{
+    return db_one('SELECT * FROM mg_tournament_entries WHERE tournament_id = ? AND learner_id = ?', [$tournamentId, $profile['id']]);
+}
+
+/** Start the sprint (the server clock begins now). One entry per learner; returns the questions or null. */
+function mg_tournament_start(array $profile, array $t): ?array
+{
+    if ($t['band'] !== ($profile['band'] ?? null) || $t['ends_at'] <= gmdate('Y-m-d H:i:s')) {
+        return null;
+    }
+    db_exec('INSERT IGNORE INTO mg_tournament_entries (tournament_id, learner_id, org_id) VALUES (?, ?, ?)', [$t['id'], $profile['id'], $profile['org_id']]);
+    $e = mg_tournament_entry($profile, (string) $t['id']);
+    return $e !== null && $e['submitted_at'] === null ? mg_sprint_questions($t) : null;
+}
+
+/**
+ * Hand in sprint answers once. Late hand-ins (after MG_SPRINT_MINUTES) still count but answers after the limit are
+ * not accepted: the score is computed only if within time + 30 s grace.
+ * @return array{ok:bool, error?:string, score?:int, duration_ms?:int}
+ */
+function mg_tournament_submit(array $profile, array $t, array $answers): array
+{
+    $e = mg_tournament_entry($profile, (string) $t['id']);
+    if ($e === null || $e['submitted_at'] !== null) {
+        return ['ok' => false, 'error' => 'done'];
+    }
+    $ms = (int) round((microtime(true) - (float) strtotime($e['started_at'] . ' UTC')) * 1000);
+    $late = $ms > (MG_SPRINT_MINUTES * 60 + 30) * 1000;
+    $score = 0;
+    foreach (mg_sprint_questions($t) as $i => $q) {
+        $score += !$late && trim((string) ($answers[$i] ?? '')) !== '' && (int) $answers[$i] === (int) $q['a'] ? 1 : 0;
+    }
+    db_exec('UPDATE mg_tournament_entries SET submitted_at = UTC_TIMESTAMP(3), score = ?, duration_ms = ? WHERE tournament_id = ? AND learner_id = ? AND submitted_at IS NULL',
+        [$score, max(0, $ms), $t['id'], $profile['id']]);
+    learning_event($profile, 'mindgames', 'completed', 'tournament', (string) $t['code'], $score >= 6, $score / 10, max(0, $ms), ['kind' => 'qmaths_sprint']);
+    return ['ok' => true, 'score' => $score, 'duration_ms' => max(0, $ms), 'late' => $late];
+}
+
+/** Standings (first names only). Ages 5–7 see only their own result (no public ranking, SG-05). */
+function mg_tournament_standings(array $profile, array $t, int $limit = 20): array
+{
+    $rows = db_all('SELECT e.learner_id, e.score, e.duration_ms, p.display_name FROM mg_tournament_entries e JOIN prf_learner_profiles p ON p.id = e.learner_id
+                    WHERE e.tournament_id = ? AND e.submitted_at IS NOT NULL ORDER BY e.score DESC, e.duration_ms LIMIT ' . max(1, min(100, $limit)), [$t['id']]);   // sql: fixed fragment
+    $rows = array_map(fn ($r, $i) => ['rank' => $i + 1, 'name' => $r['display_name'], 'score' => (int) $r['score'], 'seconds' => round((int) $r['duration_ms'] / 1000), 'me' => $r['learner_id'] === $profile['id']],
+        $rows, array_keys($rows));
+    return ($profile['band'] ?? '') === 'little' ? array_values(array_filter($rows, fn ($r) => $r['me'])) : $rows;
+}
+
+/** The learner's past tournament results, newest first. */
+function mg_tournament_history(array $profile): array
+{
+    return db_all('SELECT t.title, t.ends_at, e.score, e.duration_ms,
+                          (SELECT COUNT(*) + 1 FROM mg_tournament_entries o WHERE o.tournament_id = e.tournament_id AND o.submitted_at IS NOT NULL
+                             AND (o.score > e.score OR (o.score = e.score AND o.duration_ms < e.duration_ms))) AS rank_pos
+                   FROM mg_tournament_entries e JOIN mg_tournaments t ON t.id = e.tournament_id WHERE e.learner_id = ? AND e.submitted_at IS NOT NULL ORDER BY t.ends_at DESC LIMIT 10', [$profile['id']]);
+}

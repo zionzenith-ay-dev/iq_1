@@ -49,4 +49,18 @@ final class GamificationFunctionsTest extends TestCase
             $this->assertGreaterThan(0, (int) $threshold);
         }
     }
+
+    public function test_league_rules_follow_the_age_bands(): void
+    {
+        $this->assertSame('private', gm_league_mode('little'), 'no public rankings for 5–7');
+        $this->assertSame('class', gm_league_mode('junior'), 'class only for 8–11');
+        $this->assertSame('league', gm_league_mode('teen'));
+        $this->assertSame('league', gm_league_mode('senior'));
+        $this->assertSame('private', gm_league_mode(null));
+        $this->assertMatchesRegularExpression('/^\d{4}-W\d{2}$/', gm_week());
+        [$a, $b] = gm_week_bounds('2026-W48');
+        $this->assertSame('2026-11-23 00:00:00', $a, 'weeks start on Monday');
+        $this->assertSame('2026-11-30 00:00:00', $b);
+        $this->assertCount(4, GM_LEAGUE_TIERS);
+    }
 }

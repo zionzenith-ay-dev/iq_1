@@ -375,7 +375,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-143 files:
+145 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -398,6 +398,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/189_alter_bil_subscriptions_reminders.sql` — Renewal reminders sent per plan period
 - `database/migrations/190_create_ntf_broadcasts.sql` — Staff announcements to an audience
 - `database/migrations/191_alter_rs_items_author.sql` — Author of IQSkool-owned Resource Hub items
+- `database/migrations/192_create_mg_tournament_entries.sql` — Tournament entries (score and time)
+- `database/migrations/193_create_mg_word_finds.sql` — Words found on daily word-tile boards
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1120,7 +1122,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 500 concurrent games; server rejects illegal moves
 
-49 files:
+51 files:
 
 - `content/mindgames/chess/README.md` — MindGames content: Chess
 - `content/mindgames/qmaths/README.md` — MindGames content: Q-Maths Quest
@@ -1136,6 +1138,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/games/chess_functions.php` — Chess rules (server-authoritative)
 - `includes/games/qmaths_functions.php` — Q-Maths Quest rules
 - `includes/mindgames_functions.php` — Ratings (Glicko-2), games, puzzles, tournaments, matchmaking
+- `lang/en/play.php` — Translations (en) — leagues, tournaments, Q-Code, word tiles, Q-Lang
 - `public/api/v1/mindgames/game-ticket.php` — JSON endpoint: mindgames/game-ticket
 - `public/api/v1/mindgames/games.php` — JSON endpoint: mindgames/games
 - `public/api/v1/mindgames/matchmaking-tickets.php` — JSON endpoint: mindgames/matchmaking-tickets
@@ -1155,6 +1158,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/chess-puzzle-try.php` — POST handler: chess puzzle try
 - `public/handlers/chess-resign.php` — POST handler: chess resign
 - `public/handlers/qmaths-submit.php` — POST handler: qmaths submit
+- `public/handlers/tournament-sprint.php` — POST handler: tournament sprint
 - `public/play/chess/game.php` — Live chess game over WebSocket
 - `public/play/chess/index.php` — Chess lobby: vs AI, casual, rated
 - `public/play/chess/puzzles.php` — Daily and themed puzzles
@@ -1529,11 +1533,14 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Server replay for stars; tile bag never sent to client
 
-27 files:
+33 files:
 
 - `content/mindgames/qcode/README.md` — MindGames content: Q-Code Quest
+- `content/mindgames/qcode/levels.json` — Q-Code Quest worlds and levels (each replayed by tests)
 - `content/mindgames/qlang/README.md` — MindGames content: Q-Lang
+- `content/mindgames/qlang/decks.json` — Q-Lang starter decks (yo/ig/ha awaiting native-speaker review)
 - `content/mindgames/words/README.md` — MindGames content: Word-tile game (original IQSkool game)
+- `content/mindgames/words/words-en.txt` — Word-tile list: common, child-safe English words
 - `database/migrations/144_create_mg_quest_worlds.sql` — Create table mg_quest_worlds
 - `database/migrations/145_create_mg_quest_levels.sql` — Create table mg_quest_levels
 - `database/migrations/146_create_mg_quest_progress.sql` — Create table mg_quest_progress
@@ -1551,6 +1558,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/assets/js/words.js` — Word-tile game UI
 - `public/game-manager/quests.php` — Q-Maths, Q-Code and Q-Lang level editor
 - `public/game-manager/words.php` — Word-tile dictionaries per band
+- `public/handlers/qcode-submit.php` — POST handler: qcode submit
+- `public/handlers/qlang-submit.php` — POST handler: qlang submit
+- `public/handlers/words-try.php` — POST handler: words try
 - `public/play/qcode.php` — Q-Code Quest worlds and levels
 - `public/play/qlang.php` — Phonics, spelling, Yoruba, Igbo, Hausa, French
 - `public/play/words.php` — Original IQSkool word-tile game

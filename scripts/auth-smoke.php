@@ -1321,6 +1321,50 @@ check('an author drafts an eBook (IQSkool-owned) and sends it to admins', $bk !=
     && db_one('SELECT status FROM rs_items WHERE id = ?', [$bk['id']])['status'] === 'in_review');
 db_exec('DELETE FROM rs_items WHERE id = ?', [$bk['id']]);
 
+// 25. Leagues, tournaments, Q-Code, word tiles, Q-Lang (steps 1.4, 2.2, 3.3) — the demo learner is 14 (leagues apply)
+echo "Leagues, tournaments and more MindGames\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+$tolu = db_one("SELECT * FROM prf_learner_profiles WHERE user_id = ?", [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+$lg = get('/play/leagues')['body'];
+check('a 14-year-old is placed in a weekly league with first names only', str_contains($lg, 'Bronze league') || str_contains($lg, 'Silver league') || str_contains($lg, 'Gold league') || str_contains($lg, 'Diamond league'));
+check('they are a member of exactly one league this week', (int) db_one('SELECT COUNT(*) AS n FROM gm_league_members WHERE learner_id = ? AND week = ?', [$tolu['id'], gm_week()])['n'] === 1);
+$tour = mg_tournament_current((string) $tolu['band']);
+db_exec('DELETE FROM mg_tournament_entries WHERE tournament_id = ? AND learner_id = ?', [$tour['id'], $tolu['id']]);   // test only: replay this week's sprint
+submit('/play/tournaments', '/handlers/tournament-sprint', ['action' => 'start']);
+$answers = array_map(fn ($q) => (string) $q['a'], mg_sprint_questions($tour));
+$answers[9] = '-1';
+submit('/play/tournaments', '/handlers/tournament-sprint', ['action' => 'submit', 'a' => $answers]);
+$entry = mg_tournament_entry($tolu, (string) $tour['id']);
+check('the weekly sprint is scored on the server (9 of 10)', $entry !== null && (int) $entry['score'] === 9 && str_contains(get('/play/tournaments')['body'], 'You scored 9 of 10'));
+submit('/play/tournaments', '/handlers/tournament-sprint', ['action' => 'submit', 'a' => array_map(fn ($q) => (string) $q['a'], mg_sprint_questions($tour))]);
+check('a sprint can only be handed in once', (int) mg_tournament_entry($tolu, (string) $tour['id'])['score'] === 9);
+db_exec("DELETE FROM mg_quest_progress WHERE learner_id = ? AND level_code LIKE 'qcode:%'", [$tolu['id']]);   // test only: start Q-Code afresh
+submit('/play/qcode?world=lagoon&level=2', '/handlers/qcode-submit', ['world' => 'lagoon', 'level' => '2', 'program' => 'RFF']);
+check('later Q-Code levels stay locked until the one before is solved', db_one("SELECT stars FROM mg_quest_progress WHERE learner_id = ? AND level_code = 'qcode:lagoon:2'", [$tolu['id']]) === null);
+submit('/play/qcode?world=lagoon&level=1', '/handlers/qcode-submit', ['world' => 'lagoon', 'level' => '1', 'program' => 'FFL']);
+$qcb = get('/play/qcode?world=lagoon&level=1')['body'];
+check('a wrong program is replayed and reported', str_contains($qcb, 'hit a wall') || str_contains($qcb, 'stopped before'));
+submit('/play/qcode?world=lagoon&level=1', '/handlers/qcode-submit', ['world' => 'lagoon', 'level' => '1', 'program' => 'FFF']);
+check('the right program earns three stars and opens the next level', (int) db_one("SELECT stars FROM mg_quest_progress WHERE learner_id = ? AND level_code = 'qcode:lagoon:1'", [$tolu['id']])['stars'] === 3
+    && str_contains(get('/play/qcode')['body'], 'href="/play/qcode?world=lagoon&amp;level=2"'));
+submit('/play/qcode?world=lagoon&level=2', '/handlers/qcode-submit', ['world' => 'lagoon', 'level' => '2', 'program' => '2F']);
+check('loops are refused in the first world', str_contains(get('/play/qcode?world=lagoon&level=2')['body'], 'Loops open in Sahel Skies'));
+$today = gmdate('Y-m-d');
+db_exec('DELETE FROM mg_word_finds WHERE learner_id = ? AND board_date = ?', [$tolu['id'], $today]);   // test only
+$board = wt_board($today);
+submit('/play/words', '/handlers/words-try', ['word' => $board['answers'][0]]);
+check('a seven-letter word on today’s tiles scores 10', str_contains(get('/play/words')['body'], '10 points'));
+submit('/play/words', '/handlers/words-try', ['word' => $board['answers'][0]]);
+check('the same word can’t score twice', str_contains(get('/play/words')['body'], 'already found'));
+submit('/play/words', '/handlers/words-try', ['word' => 'zzz']);
+check('words not on the tiles are refused', str_contains(get('/play/words')['body'], 'tiles you don') && (int) db_one('SELECT COUNT(*) AS n FROM mg_word_finds WHERE learner_id = ? AND board_date = ?', [$tolu['id'], $today])['n'] === 1);
+$ql = get('/play/qlang?deck=yo-basics')['body'];
+preg_match('/name="seed" value="(\d+)"/', $ql, $sm);
+$round = ql_round(ql_deck('yo-basics'), (int) ($sm[1] ?? 0));
+submit('/play/qlang?deck=yo-basics', '/handlers/qlang-submit', ['deck' => 'yo-basics', 'seed' => $sm[1] ?? '0', 'a' => array_map(fn ($q) => $q['answer'], $round)]);
+check('a Q-Lang round is checked on the server and the draft deck is labelled', str_contains($qp = get('/play/qlang?deck=yo-basics')['body'], 'You got 8 of 8 right') && str_contains($qp, 'native speaker'));
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

@@ -20,7 +20,7 @@ const root = path.resolve(__dirname, '..');
 
 const groups = [
   { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help'] },
-  { who: 'learner@demo.iqskool.test', pages: ['/learn', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
+  { who: 'learner@demo.iqskool.test', pages: ['/learn', '/play/leagues', '/play/tournaments', '/play/qcode', '/play/qcode?world=lagoon&level=1', '/play/words', '/play/qlang', '/play/qlang?deck=fr-basics', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports',

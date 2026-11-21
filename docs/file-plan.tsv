@@ -111,9 +111,12 @@ content/examprep/sat/README.md	content	2	2.1	ExamPrep exam: SAT (StudyMate level
 content/examprep/waec-wassce/README.md	content	2	2.1	ExamPrep exam: WAEC WASSCE (StudyMate level: high-school)
 content/mindgames/chess/README.md	content	2	2.2	MindGames content: Chess
 content/mindgames/qcode/README.md	content	3	3.3	MindGames content: Q-Code Quest
+content/mindgames/qcode/levels.json	content	3	3.3	Q-Code Quest worlds and levels (each replayed by tests)
 content/mindgames/qlang/README.md	content	3	3.3	MindGames content: Q-Lang
+content/mindgames/qlang/decks.json	content	3	3.3	Q-Lang starter decks (yo/ig/ha awaiting native-speaker review)
 content/mindgames/qmaths/README.md	content	2	2.2	MindGames content: Q-Maths Quest
 content/mindgames/words/README.md	content	3	3.3	MindGames content: Word-tile game (original IQSkool game)
+content/mindgames/words/words-en.txt	content	3	3.3	Word-tile list: common, child-safe English words
 content/olympiad/README.md	content	3	3.1	Olympiad seasons, problem sets and rules
 content/resource-hub/README.md	content	2	2.7	Resource Hub catalogue policy
 content/resource-hub/affiliates/README.md	content	2	2.7	Affiliate partner programme
@@ -435,6 +438,8 @@ database/migrations/188_alter_acc_users_sessions_deletion.sql	migration	0	0.7	Si
 database/migrations/189_alter_bil_subscriptions_reminders.sql	migration	0	0.7	Renewal reminders sent per plan period
 database/migrations/190_create_ntf_broadcasts.sql	migration	0	0.7	Staff announcements to an audience
 database/migrations/191_alter_rs_items_author.sql	migration	0	0.7	Author of IQSkool-owned Resource Hub items
+database/migrations/192_create_mg_tournament_entries.sql	migration	0	0.7	Tournament entries (score and time)
+database/migrations/193_create_mg_word_finds.sql	migration	0	0.7	Words found on daily word-tile boards
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -633,6 +638,7 @@ lang/en/market.php	lang	0	0.3	Translations (en) — market
 lang/en/marketing.php	lang	0	0.3	Translations (en) — marketing
 lang/en/mindgames.php	lang	0	0.3	Translations (en) — mindgames
 lang/en/parent.php	lang	0	0.3	Translations (en) — parent
+lang/en/play.php	lang	2	2.2	Translations (en) — leagues, tournaments, Q-Code, word tiles, Q-Lang
 lang/en/report.php	lang	0	0.3	Translations (en) — report
 lang/en/safety.php	lang	0	0.3	Translations (en) — safety
 lang/en/school.php	lang	0	0.3	Translations (en) — school
@@ -1068,6 +1074,8 @@ public/handlers/parent-wellbeing-save.php	handler	1	1.5	POST handler: parent wel
 public/handlers/portfolio-visibility.php	handler	1	1.3	POST handler: portfolio visibility
 public/handlers/post-create.php	handler	3	3.4	POST handler: post create
 public/handlers/practicum-submit.php	handler	2	2.4	POST handler: practicum submit
+public/handlers/qcode-submit.php	handler	3	3.3	POST handler: qcode submit
+public/handlers/qlang-submit.php	handler	3	3.3	POST handler: qlang submit
 public/handlers/qmaths-submit.php	handler	2	2.2	POST handler: qmaths submit
 public/handlers/register.php	handler	0	0.7	POST handler: register
 public/handlers/report-comment-approve.php	handler	2	2.4	POST handler: report comment approve
@@ -1101,6 +1109,7 @@ public/handlers/switch-role.php	handler	0	0.8	POST handler: switch role
 public/handlers/techkids-project-create.php	handler	1	1.3	POST handler: techkids project create
 public/handlers/techkids-project-update.php	handler	1	1.3	POST handler: techkids project update
 public/handlers/techkids-quiz-submit.php	handler	1	1.3	POST handler: techkids quiz submit
+public/handlers/tournament-sprint.php	handler	2	2.2	POST handler: tournament sprint
 public/handlers/trust-device.php	handler	0	0.7	POST handler: trust device
 public/handlers/tutor-listing-save.php	handler	4	4.x	POST handler: tutor listing save
 public/handlers/tutor-session-cancel.php	handler	4	4.x	POST handler: tutor session cancel
@@ -1113,6 +1122,7 @@ public/handlers/tutor-unit-complete.php	handler	4	4.x	POST handler: tutor unit c
 public/handlers/two-factor.php	handler	0	0.7	POST handler: two factor
 public/handlers/verify-email.php	handler	0	0.7	POST handler: verify email
 public/handlers/verify-phone.php	handler	0	0.7	POST handler: verify phone
+public/handlers/words-try.php	handler	3	3.3	POST handler: words try
 public/help/article.php	page	0	0.6	Help article (?slug=)
 public/help/index.php	page	0	0.6	Help centre home with search
 public/how-it-works.php	page	0	0.6	Journeys per audience

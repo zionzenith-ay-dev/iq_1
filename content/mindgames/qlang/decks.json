@@ -1,0 +1,32 @@
+{
+  "status": "partial",
+  "note": "Starter decks. English and French reviewed by the content team; Yoruba, Igbo and Hausa decks are drafts awaiting native-speaker review (shown to learners). Native-speaker audio and speaking practice come with the self-hosted speech models (step 2.3 / 3.3).",
+  "decks": [
+    {"code": "en-phonics", "title": "English: blend the sounds", "language": "en", "bands": ["little", "junior"], "reviewed": true,
+     "prompt": "Blend the sounds. Which word is it?",
+     "cards": [["c-a-t", "cat"], ["d-o-g", "dog"], ["s-u-n", "sun"], ["b-e-d", "bed"], ["p-i-g", "pig"], ["h-a-t", "hat"], ["f-i-sh", "fish"], ["sh-i-p", "ship"], ["ch-i-n", "chin"], ["m-oo-n", "moon"], ["b-u-s", "bus"], ["l-e-g", "leg"]]},
+    {"code": "en-spelling", "title": "English: spelling", "language": "en", "bands": ["junior", "teen"], "reviewed": true,
+     "prompt": "Which spelling is right?",
+     "cards": [["a place where you learn", "school", ["scool", "skool", "schol"]], ["the day after today", "tomorrow", ["tommorow", "tomorow", "tommorrow"]],
+               ["very nice or wonderful", "beautiful", ["beautifull", "beutiful", "beatiful"]], ["a person you like and trust", "friend", ["freind", "frend", "friendd"]],
+               ["to get something you were given", "receive", ["recieve", "receeve", "resieve"]], ["for sure; without doubt", "definitely", ["definately", "definitly", "defanitely"]],
+               ["the second month", "February", ["Febuary", "Febrary", "Februery"]], ["something you must do", "necessary", ["neccessary", "necesary", "neccesary"]],
+               ["happening every week", "weekly", ["weakly", "weekley", "weekely"]], ["a building for books", "library", ["libary", "librery", "liberry"]]]},
+    {"code": "fr-basics", "title": "French: first words", "language": "fr", "bands": ["junior", "teen", "senior"], "reviewed": true,
+     "prompt": "What does this mean in English?",
+     "cards": [["Bonjour", "Hello"], ["Merci", "Thank you"], ["Oui", "Yes"], ["Non", "No"], ["Au revoir", "Goodbye"], ["Un", "One"], ["Deux", "Two"], ["Trois", "Three"],
+               ["L'eau", "Water"], ["La maison", "House"], ["La mère", "Mother"], ["Le père", "Father"]]},
+    {"code": "yo-basics", "title": "Yoruba: greetings and first words", "language": "yo", "bands": ["little", "junior", "teen", "senior"], "reviewed": false,
+     "prompt": "What does this mean in English?",
+     "cards": [["Ẹ káàárọ̀", "Good morning"], ["Ẹ káàsán", "Good afternoon"], ["Ẹ kú alẹ́", "Good evening"], ["Ẹ ṣé", "Thank you"], ["Bẹ́ẹ̀ni", "Yes"], ["Rárá", "No"],
+               ["Ọ̀kan", "One"], ["Èjì", "Two"], ["Ẹ̀ta", "Three"], ["Omi", "Water"], ["Ilé", "House"], ["Ìyá", "Mother"], ["Bàbá", "Father"]]},
+    {"code": "ig-basics", "title": "Igbo: greetings and first words", "language": "ig", "bands": ["little", "junior", "teen", "senior"], "reviewed": false,
+     "prompt": "What does this mean in English?",
+     "cards": [["Ndewo", "Hello"], ["Ụtụtụ ọma", "Good morning"], ["Daalụ", "Thank you"], ["Ee", "Yes"], ["Mba", "No"], ["Otu", "One"], ["Abụọ", "Two"], ["Atọ", "Three"],
+               ["Mmiri", "Water"], ["Ụlọ", "House"], ["Nne", "Mother"], ["Nna", "Father"]]},
+    {"code": "ha-basics", "title": "Hausa: greetings and first words", "language": "ha", "bands": ["little", "junior", "teen", "senior"], "reviewed": false,
+     "prompt": "What does this mean in English?",
+     "cards": [["Sannu", "Hello"], ["Ina kwana", "Good morning"], ["Na gode", "Thank you"], ["Ee", "Yes"], ["A'a", "No"], ["Ɗaya", "One"], ["Biyu", "Two"], ["Uku", "Three"],
+               ["Ruwa", "Water"], ["Gida", "House"], ["Uwa", "Mother"], ["Uba", "Father"]]}
+  ]
+}

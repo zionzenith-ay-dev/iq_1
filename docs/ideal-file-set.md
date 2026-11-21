@@ -17,26 +17,26 @@
 
 | Area | Planned | ✅ Built | 🟦 Shell | ⬜ Placeholder | ❌ Missing | Built share |
 |---|---|---|---|---|---|---|
-| **Learner pages** | 38 | 28 | 10 | 0 | 0 | 74% |
+| **Learner pages** | 38 | 33 | 5 | 0 | 0 | 87% |
 | **Tutor pages** | 8 | 8 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 1 | 0 | 152 | 0 | 1% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 60 | 47 | 0 | 13 | 0 | 78% |
+| Back-end functions (includes) | 60 | 50 | 0 | 10 | 0 | 83% |
 | Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 191 | 138 | 0 | 53 | 0 | 72% |
+| Database migrations | 193 | 143 | 0 | 50 | 0 | 74% |
 | Documentation | 71 | 71 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 118 | 96 | 0 | 22 | 0 | 81% |
+| Form handlers | 122 | 100 | 0 | 22 | 0 | 82% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
 | Judge pages | 4 | 0 | 4 | 0 | 0 | 0% |
-| Learning content | 185 | 185 | 0 | 0 | 0 | 100% |
+| Learning content | 188 | 188 | 0 | 0 | 0 | 100% |
 | Parent pages | 15 | 10 | 5 | 0 | 0 | 67% |
 | Public website | 53 | 49 | 0 | 4 | 0 | 92% |
 | Repository root | 15 | 13 | 0 | 2 | 0 | 87% |
@@ -52,10 +52,10 @@
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
 | Templates and emails | 75 | 56 | 0 | 19 | 0 | 75% |
-| Tests | 165 | 46 | 0 | 119 | 0 | 28% |
-| Translations | 99 | 27 | 0 | 72 | 0 | 27% |
+| Tests | 165 | 49 | 0 | 116 | 0 | 30% |
+| Translations | 100 | 28 | 0 | 72 | 0 | 28% |
 | Webhooks | 6 | 2 | 0 | 4 | 0 | 33% |
-| **All files** | **1577** | **981** | **64** | **532** | **0** | **62%** |
+| **All files** | **1587** | **1005** | **59** | **523** | **0** | **63%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -70,11 +70,6 @@ Every learner and tutor activity that runs on today's stack is built. The pages 
 | `public/learn/studymate/helper.php` | 🟦 Shell | 2.3 | Self-hosted Socratic AI tutor (13+, guardian-enabled) |
 | `public/learn/studymate/labs.php` | 🟦 Shell | 1.2 | Interactive labs and simulations |
 | `public/learn/techkids/lab.php` | 🟦 Shell | 1.3 | Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox |
-| `public/play/leagues.php` | 🟦 Shell | 2.2 | Weekly leagues |
-| `public/play/qcode.php` | 🟦 Shell | 3.3 | Q-Code Quest worlds and levels |
-| `public/play/qlang.php` | 🟦 Shell | 3.3 | Phonics, spelling, Yoruba, Igbo, Hausa, French |
-| `public/play/tournaments.php` | 🟦 Shell | 2.2 | Tournaments |
-| `public/play/words.php` | 🟦 Shell | 3.3 | Original IQSkool word-tile game |
 
 ## 3. Build stages: the order to create what is still needed
 
@@ -84,16 +79,16 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 |---|---|---|---|---|
 | **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | ✅ Done | — |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
-| **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 59 | 9 |
+| **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 57 | 9 |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 11 | — |
 | **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 184 | — |
 | **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 19 | 8 |
-| **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 35 | 11 |
+| **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 23 | 6 |
 | **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 29 | 3 |
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 54 | 18 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 78 | — |
-| **All stages** |  |  | **596** |  |
+| **All stages** |  |  | **582** |  |
 
 <details><summary><b>Stage 2 — Quality and design system</b> · 92 files</summary>
 
@@ -194,7 +189,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 3 — Learning core to launch</b> · 59 files</summary>
+<details><summary><b>Stage 3 — Learning core to launch</b> · 57 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -224,8 +219,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/learn/techkids/lab.php` | 🟦 Shell | 1.3 | Blockly, Scratch, Python (Pyodide) and HTML/JS sandbox |
 | `database/migrations/084_create_gm_coin_ledger.sql` | ⬜ Placeholder | 1.4 | Create table gm_coin_ledger |
 | `database/migrations/085_create_gm_streaks.sql` | ⬜ Placeholder | 1.4 | Create table gm_streaks |
-| `database/migrations/088_create_gm_leagues.sql` | ⬜ Placeholder | 1.4 | Create table gm_leagues |
-| `database/migrations/089_create_gm_league_members.sql` | ⬜ Placeholder | 1.4 | Create table gm_league_members |
 | `database/migrations/090_create_gm_rules.sql` | ⬜ Placeholder | 1.4 | Create table gm_rules |
 | `database/migrations/091_create_ntf_templates.sql` | ⬜ Placeholder | 1.4 | Create table ntf_templates |
 | `database/migrations/095_create_an_daily_learner_activity.sql` | ⬜ Placeholder | 1.4 | Create table an_daily_learner_activity |
@@ -495,11 +488,10 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 7 — Realtime and MindGames</b> · 35 files</summary>
+<details><summary><b>Stage 7 — Realtime and MindGames</b> · 23 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/111_create_mg_tournaments.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournaments |
 | `database/migrations/112_create_mg_tournament_pairings.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournament_pairings |
 | `database/seeds/reference/mindgames_titles.sql` | ⬜ Placeholder | 2.2 | MindGames titles |
 | `public/assets/js/chess-board.js` | ⬜ Placeholder | 2.2 | Chess board UI |
@@ -509,8 +501,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/game-manager/leagues.php` | 🟦 Shell | 2.2 | Weekly leagues |
 | `public/game-manager/puzzles.php` | 🟦 Shell | 2.2 | Chess puzzles and daily puzzles |
 | `public/game-manager/tournaments.php` | 🟦 Shell | 2.2 | Tournaments |
-| `public/play/leagues.php` | 🟦 Shell | 2.2 | Weekly leagues |
-| `public/play/tournaments.php` | 🟦 Shell | 2.2 | Tournaments |
 | `scripts/leaderboard-snapshot.php` | ⬜ Placeholder | 2.2 | Snapshot Redis leaderboards |
 | `services/realtime/rooms/chess_room.php` | ⬜ Placeholder | 2.2 | Chess room |
 | `services/realtime/rooms/qmaths_duel_room.php` | ⬜ Placeholder | 2.2 | Q-Maths duel room |
@@ -519,21 +509,12 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `database/migrations/144_create_mg_quest_worlds.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_worlds |
 | `database/migrations/145_create_mg_quest_levels.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_levels |
 | `database/migrations/147_create_mg_word_lists.sql` | ⬜ Placeholder | 3.3 | Create table mg_word_lists |
-| `includes/games/qcode_functions.php` | ⬜ Placeholder | 3.3 | Q-Code interpreter for server replay |
-| `includes/games/qlang_functions.php` | ⬜ Placeholder | 3.3 | Q-Lang decks and scoring |
-| `includes/games/wordtile_functions.php` | ⬜ Placeholder | 3.3 | Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon |
 | `public/assets/js/qcode.js` | ⬜ Placeholder | 3.3 | Q-Code level UI and interpreter |
 | `public/assets/js/qlang.js` | ⬜ Placeholder | 3.3 | Q-Lang UI |
 | `public/assets/js/words.js` | ⬜ Placeholder | 3.3 | Word-tile game UI |
 | `public/game-manager/quests.php` | 🟦 Shell | 3.3 | Q-Maths, Q-Code and Q-Lang level editor |
 | `public/game-manager/words.php` | 🟦 Shell | 3.3 | Word-tile dictionaries per band |
-| `public/play/qcode.php` | 🟦 Shell | 3.3 | Q-Code Quest worlds and levels |
-| `public/play/qlang.php` | 🟦 Shell | 3.3 | Phonics, spelling, Yoruba, Igbo, Hausa, French |
-| `public/play/words.php` | 🟦 Shell | 3.3 | Original IQSkool word-tile game |
 | `services/realtime/rooms/words_room.php` | ⬜ Placeholder | 3.3 | Word-tile game room |
-| `tests/Unit/QcodeFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/qcode_functions.php |
-| `tests/Unit/QlangFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/qlang_functions.php |
-| `tests/Unit/WordtileFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/wordtile_functions.php |
 
 </details>
 
@@ -924,7 +905,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Back-end functions (includes)</b> — 13 still needed of 60</summary>
+<details><summary><b>Back-end functions (includes)</b> — 10 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -935,9 +916,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `includes/payments/flutterwave_functions.php` | ⬜ Placeholder | 2.5 | Flutterwave adapter |
 | `includes/school_functions.php` | ⬜ Placeholder | 2.5 | Seats, school billing, reports |
 | `includes/affiliate_functions.php` | ⬜ Placeholder | 2.7 | Affiliate partners, adult-only click tracking, conversions, commissions |
-| `includes/games/qcode_functions.php` | ⬜ Placeholder | 3.3 | Q-Code interpreter for server replay |
-| `includes/games/qlang_functions.php` | ⬜ Placeholder | 3.3 | Q-Lang decks and scoring |
-| `includes/games/wordtile_functions.php` | ⬜ Placeholder | 3.3 | Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon |
 | `includes/ednet_connect_functions.php` | ⬜ Placeholder | 3.4 | Profiles, communities, mentoring, events, jobs |
 | `includes/partner_functions.php` | ⬜ Placeholder | 3.5 | Partner tokens, OneRoster, LTI |
 | `includes/payments/stripe_functions.php` | ⬜ Placeholder | 3.5 | Stripe adapter |
@@ -963,7 +941,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 53 still needed of 191</summary>
+<details><summary><b>Database migrations</b> — 50 still needed of 193</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -982,15 +960,12 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `database/migrations/082_create_tk_certificates.sql` | ⬜ Placeholder | 1.3 | Create table tk_certificates |
 | `database/migrations/084_create_gm_coin_ledger.sql` | ⬜ Placeholder | 1.4 | Create table gm_coin_ledger |
 | `database/migrations/085_create_gm_streaks.sql` | ⬜ Placeholder | 1.4 | Create table gm_streaks |
-| `database/migrations/088_create_gm_leagues.sql` | ⬜ Placeholder | 1.4 | Create table gm_leagues |
-| `database/migrations/089_create_gm_league_members.sql` | ⬜ Placeholder | 1.4 | Create table gm_league_members |
 | `database/migrations/090_create_gm_rules.sql` | ⬜ Placeholder | 1.4 | Create table gm_rules |
 | `database/migrations/091_create_ntf_templates.sql` | ⬜ Placeholder | 1.4 | Create table ntf_templates |
 | `database/migrations/095_create_an_daily_learner_activity.sql` | ⬜ Placeholder | 1.4 | Create table an_daily_learner_activity |
 | `database/migrations/096_create_an_item_stats.sql` | ⬜ Placeholder | 1.4 | Create table an_item_stats |
 | `database/migrations/102_create_ep_mock_blueprints.sql` | ⬜ Placeholder | 2.1 | Create table ep_mock_blueprints |
 | `database/migrations/105_create_ep_score_predictions.sql` | ⬜ Placeholder | 2.1 | Create table ep_score_predictions |
-| `database/migrations/111_create_mg_tournaments.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournaments |
 | `database/migrations/112_create_mg_tournament_pairings.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournament_pairings |
 | `database/migrations/113_create_ai_conversations.sql` | ⬜ Placeholder | 2.3 | Create table ai_conversations |
 | `database/migrations/114_create_ai_messages.sql` | ⬜ Placeholder | 2.3 | Create table ai_messages |
@@ -1045,7 +1020,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 22 still needed of 118</summary>
+<details><summary><b>Form handlers</b> — 22 still needed of 122</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1331,7 +1306,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 119 still needed of 165</summary>
+<details><summary><b>Tests</b> — 116 still needed of 165</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1444,9 +1419,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/Feature/Pages/LeaderboardPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /leaderboard |
 | `tests/Feature/Pages/Olympiad_EventPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /olympiad/event |
 | `tests/Unit/OlympiadFunctionsTest.php` | ⬜ Placeholder | 3.1 | Unit tests for includes/olympiad_functions.php |
-| `tests/Unit/QcodeFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/qcode_functions.php |
-| `tests/Unit/QlangFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/qlang_functions.php |
-| `tests/Unit/WordtileFunctionsTest.php` | ⬜ Placeholder | 3.3 | Unit tests for includes/games/wordtile_functions.php |
 | `tests/Unit/EdnetAppraisalFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_appraisal_functions.php |
 | `tests/Unit/EdnetConnectFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_connect_functions.php |
 | `tests/Feature/Api/Api_Partner_V1ApiTest.php` | ⬜ Placeholder | 3.5 | Feature tests for public/api/partner/v1/* |
@@ -1457,7 +1429,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 72 still needed of 99</summary>
+<details><summary><b>Translations</b> — 72 still needed of 100</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1561,12 +1533,12 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 1.1 | 9 | — |
 | 1.2 | 17 | 1 |
 | 1.3 | 25 | 1 |
-| 1.4 | 17 | — |
+| 1.4 | 15 | — |
 | 1.5 | 14 | 4 |
 | 1.6 | 9 | — |
 | 1.7 | 11 | 3 |
 | 2.1 | 23 | 7 |
-| 2.2 | 26 | 6 |
+| 2.2 | 23 | 4 |
 | 2.3 | 35 | 3 |
 | 2.4 | 41 | 7 |
 | 2.5 | 15 | 5 |
@@ -1574,7 +1546,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 2.7 | 15 | 1 |
 | 3.1 | 47 | 15 |
 | 3.2 | 1 | — |
-| 3.3 | 23 | 5 |
+| 3.3 | 14 | 2 |
 | 3.4 | 36 | 6 |
 | 3.5 | 85 | — |
 | 3.6 | 1 | — |

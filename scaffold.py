@@ -323,6 +323,8 @@ HANDLERS.setdefault(("2.6", 2), []).append("api-token-save")
 HANDLERS.setdefault(("L.1", 0), []).extend(["admin-data-request", "admin-broadcast"])
 HANDLERS[("2.4", 2)].append("admin-ednet-action")
 HANDLERS[("1.1", 1)].extend(["author-catalog-save", "lab-check"])
+HANDLERS[("2.2", 2)].append("tournament-sprint")
+HANDLERS.setdefault(("3.3", 3), []).extend(["qcode-submit", "words-try", "qlang-submit"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
         add(f"public/handlers/{n}.php", "handler", phase, step, f"POST handler: {n.replace('-', ' ')}")
@@ -582,7 +584,9 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("188_alter_acc_users_sessions_deletion", "Sign out everywhere; account deletion requests"),
                 ("189_alter_bil_subscriptions_reminders", "Renewal reminders sent per plan period"),
                 ("190_create_ntf_broadcasts", "Staff announcements to an audience"),
-                ("191_alter_rs_items_author", "Author of IQSkool-owned Resource Hub items")]:
+                ("191_alter_rs_items_author", "Author of IQSkool-owned Resource Hub items"),
+                ("192_create_mg_tournament_entries", "Tournament entries (score and time)"),
+                ("193_create_mg_word_finds", "Words found on daily word-tile boards")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -685,6 +689,10 @@ for path, kind, phase, step, desc in [
     ("templates/partials/lab.php", "template", 1, "1.1", "Interactive lab drawn on the server (works without JavaScript)"),
     ("lang/en/author.php", "lang", 1, "1.1", "Translations (en) — authoring studio"),
     ("lang/en/labs.php", "lang", 1, "1.2", "Translations (en) — labs"),
+    ("lang/en/play.php", "lang", 2, "2.2", "Translations (en) — leagues, tournaments, Q-Code, word tiles, Q-Lang"),
+    ("content/mindgames/qcode/levels.json", "content", 3, "3.3", "Q-Code Quest worlds and levels (each replayed by tests)"),
+    ("content/mindgames/qlang/decks.json", "content", 3, "3.3", "Q-Lang starter decks (yo/ig/ha awaiting native-speaker review)"),
+    ("content/mindgames/words/words-en.txt", "content", 3, "3.3", "Word-tile list: common, child-safe English words"),
 ]:
     add(path, kind, phase, step, desc)
 
