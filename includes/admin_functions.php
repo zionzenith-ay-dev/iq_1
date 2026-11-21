@@ -357,7 +357,7 @@ const ADMIN_BROADCAST_AUDIENCES = ['adults', 'parents', 'teachers', 'tutors', 's
 
 /**
  * Schedule an announcement (or send it now when $when is empty). Messages to learners must be ticked as child-safe.
- * @return array{ok:bool, error?:string, id?:string, sent?:int}
+ * @return array{ok:bool, errors?:array<string,string>, id?:string, sent?:int}
  */
 function admin_broadcast_create(array $staff, array $input): array
 {

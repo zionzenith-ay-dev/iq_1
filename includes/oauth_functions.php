@@ -67,7 +67,7 @@ function oauth_start(string $provider, string $intent): string
 
 /**
  * Handle the callback: check state, exchange the code, fetch the profile.
- * @return array{provider:string, subject:string, email:?string, email_verified:bool, name:string, intent:string}
+ * @return array{provider:string, subject:string, email:?string, email_verified:bool, name:string, intent:string, link_user:?string}  link_user: who started a "link" sign-in
  */
 function oauth_callback(string $provider, array $query): array
 {

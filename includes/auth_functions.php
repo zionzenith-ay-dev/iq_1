@@ -148,7 +148,8 @@ function auth_band(int $age): string
 /**
  * Validate and create an account. $data keys: role, name, email, password (optional for social), organisation,
  * birth_year, birth_month, guardian_email, terms. $social = verified provider profile or null.
- * @return array{ok:bool, errors?:array<string,string>, user_id?:string, needs_verification?:bool, needs_consent?:bool}
+ * @return array{ok:bool, errors?:array<string,string>, user_id?:?string, needs_verification?:bool, needs_consent?:bool}  user_id is null when the email
+ *         already has an account (the owner is told by email; the form never reveals it)
  */
 function auth_register(array $data, ?array $social = null): array
 {

@@ -102,6 +102,7 @@ function local(string $url): string { return (string) preg_replace('#^https?://[
 
 $run = bin2hex(random_bytes(3));
 $pw = 'Plantain and eggs at 7am';
+$pw3 = 'Jollof rice on Sundays';   // the parent's password after §17 changes it
 echo "IQSkool auth smoke test against $base (run $run)\n";
 
 // 1. Parent registers, verifies email, signs in, sees the parent dashboard, signs out
@@ -896,7 +897,6 @@ if (db_available()) {
     check('a second device is signed in', get('/parent')['status'] === 200);
     $otherJar = $jar;
     $jar = $mainJar;
-    $pw3 = 'Jollof rice on Sundays';
     submit('/account/profile', '/handlers/account-password-change', ['current_password' => $new, 'new_password' => $pw3, 'confirm_password' => $pw3]);
     check('the password is changed and this device stays signed in', str_contains(get('/account/profile')['body'], 'Other devices have been signed out') && get('/parent')['status'] === 200);
     $jar = $otherJar;

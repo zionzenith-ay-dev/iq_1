@@ -148,7 +148,7 @@ function techkids_submit_quiz(?array $profile, string $slug, int $index, array $
     }
     $pct = round(100 * count($done) / count($content['modules']), 1);
     $courseDone = count($done) >= count($content['modules']) && ($e['status'] ?? '') !== 'completed';
-    db_tx(function () use ($profile, $courseId, $done, $pct, $courseDone, $passed, $wasDone, $slug, $index, $module, $course, $correct): void {
+    db_tx(function () use ($profile, $courseId, $done, $pct, $courseDone, $passed, $slug, $index, $module, $course, $correct): void {
         db_exec("INSERT INTO tk_enrollments (org_id, learner_id, course_id, status, progress_pct, completed_modules) VALUES (?, ?, ?, 'active', ?, ?)
                  ON DUPLICATE KEY UPDATE progress_pct = VALUES(progress_pct), completed_modules = VALUES(completed_modules), updated_at = CURRENT_TIMESTAMP(3)",
             [$profile['org_id'], $profile['id'], $courseId, $pct, json_encode($done, JSON_FORCE_OBJECT)]);

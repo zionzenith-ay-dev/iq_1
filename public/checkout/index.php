@@ -21,7 +21,7 @@ $item = ['type' => $type, 'code' => (string) ($_GET['code'] ?? ''), 'slug' => (s
          'months' => $months, 'learners' => $learnersChosen];
 $quote = empty($user['is_child']) ? billing_quote($user, $item) : ['ok' => false, 'error' => t('billing.ask_parent')];
 
-auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($user, $type, $months, $item, $quote, $payable, $learnersChosen): void { ?>
+auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool', 'aside' => 'none'], function () use ($type, $months, $item, $quote, $payable, $learnersChosen): void { ?>
   <h1><?= e(t('billing.checkout')) ?></h1>
   <p class="muted"><?= e(t('billing.checkout_lead')) ?></p>
   <form class="form" method="get" action="/checkout">

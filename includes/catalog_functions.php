@@ -7,7 +7,7 @@ declare(strict_types=1);
 
 /**
  * Active plans for a region with their prices, ordered for display.
- * @return list<array{code:string,name:string,kind:string,tier:?string,summary:string,features:array,prices:array}>
+ * @return list<array{code:string,name:string,kind:string,tier:?string,summary:string,features:array,min_learners:?int,max_learners:?int,prices:array}>
  */
 function catalog_plans(string $region = 'NG', array $kinds = ['plan', 'bulk_plan', 'seat_license']): array
 {
