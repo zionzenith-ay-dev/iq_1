@@ -26,7 +26,7 @@ final class DocsFunctionsTest extends TestCase
     public function test_placeholder_detection_ignores_scripts_that_search_for_the_marker(): void
     {
         $this->assertFalse(docs_path_is_built('includes/partner_functions.php'), 'scaffold placeholder (step 3.5)');
-        $this->assertFalse(docs_path_is_built('public/learn/studymate/labs.php'), 'dashboard shell');
+        $this->assertFalse(docs_path_is_built('public/parent/wellbeing.php'), 'dashboard shell');
         $this->assertFalse(docs_path_is_built('scripts/backup.sh'), 'shell-script placeholder');
         $this->assertFalse(docs_path_is_built('includes/no_such_file.php'), 'missing');
         $this->assertTrue(docs_path_is_built('scripts/functionality-summary.php'), 'contains the marker only as a search string');
