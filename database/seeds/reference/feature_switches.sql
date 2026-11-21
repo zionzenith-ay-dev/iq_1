@@ -32,3 +32,11 @@ INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('module.ol
   ON DUPLICATE KEY UPDATE description = VALUES(description);
 INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('ai.tutor', 'Self-hosted AI tutor (step 2.3)', 0)
   ON DUPLICATE KEY UPDATE description = VALUES(description);
+INSERT INTO sys_feature_switches (code, description, enabled, depends_on) VALUES ('ai.hints', 'AI hints on practice (step 2.3)', 0, '["ai.tutor"]')
+  ON DUPLICATE KEY UPDATE description = VALUES(description);
+INSERT INTO sys_feature_switches (code, description, enabled, depends_on) VALUES ('ai.code_feedback', 'TechKids code feedback (step 2.3)', 0, '["ai.tutor"]')
+  ON DUPLICATE KEY UPDATE description = VALUES(description);
+INSERT INTO sys_feature_switches (code, description, enabled, depends_on) VALUES ('ai.essay_feedback', 'Essay feedback (step 2.3)', 0, '["ai.tutor"]')
+  ON DUPLICATE KEY UPDATE description = VALUES(description);
+INSERT INTO sys_feature_switches (code, description, enabled, depends_on) VALUES ('ai.ednet_drafts', 'EdNet drafts for educators (step 2.3)', 0, '["ai.tutor"]')
+  ON DUPLICATE KEY UPDATE description = VALUES(description);

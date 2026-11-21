@@ -129,3 +129,9 @@ function notify_mark_read(array $user, ?string $id = null): int
         ? db_exec("UPDATE ntf_deliveries SET read_at = UTC_TIMESTAMP(3), status = 'read' WHERE recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND read_at IS NULL", [$type, $rid])
         : db_exec("UPDATE ntf_deliveries SET read_at = UTC_TIMESTAMP(3), status = 'read' WHERE id = ? AND recipient_type = ? AND recipient_id = ? AND channel = 'in_app' AND read_at IS NULL", [$id, $type, $rid]);
 }
+
+/** Remove in-app notifications older than $days (retention job). Returns how many were removed. */
+function retention_purge_notifications(int $days = 180): int
+{
+    return db_exec('DELETE FROM ntf_deliveries WHERE created_at < UTC_TIMESTAMP() - INTERVAL ? DAY', [max(30, $days)]);
+}

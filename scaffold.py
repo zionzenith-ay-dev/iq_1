@@ -320,6 +320,8 @@ HANDLERS = {
 HANDLERS[("0.10", 0)].append("safety-report")
 HANDLERS.setdefault(("1.4", 1), []).append("notification-read")
 HANDLERS.setdefault(("2.6", 2), []).append("api-token-save")
+HANDLERS.setdefault(("L.1", 0), []).extend(["admin-data-request", "admin-broadcast"])
+HANDLERS[("2.4", 2)].append("admin-ednet-action")
 for (step, phase), names in HANDLERS.items():
     for n in names:
         add(f"public/handlers/{n}.php", "handler", phase, step, f"POST handler: {n.replace('-', ' ')}")
@@ -577,7 +579,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("186_create_en_tutor_sessions", "Scheduled live tutoring sessions"),
                 ("187_create_mg_game_states", "Live position of games against the computer"),
                 ("188_alter_acc_users_sessions_deletion", "Sign out everywhere; account deletion requests"),
-                ("189_alter_bil_subscriptions_reminders", "Renewal reminders sent per plan period")]:
+                ("189_alter_bil_subscriptions_reminders", "Renewal reminders sent per plan period"),
+                ("190_create_ntf_broadcasts", "Staff announcements to an audience")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -675,6 +678,7 @@ for path, kind, phase, step, desc in [
     ("tests/Unit/AdminFunctionsTest.php", "test", 0, "0.10", "Unit tests for admin functions"),
     ("templates/partials/report-concern.php", "template", 0, "0.10", "Report a concern form (children and adults) → safety queue"),
     ("templates/partials/sg-queue.php", "template", 0, "0.10", "Safeguarding queue with response-time timers"),
+    ("scripts/broadcasts-send.php", "script", 0, "L.1", "Send scheduled broadcasts (every 5 minutes)"),
 ]:
     add(path, kind, phase, step, desc)
 

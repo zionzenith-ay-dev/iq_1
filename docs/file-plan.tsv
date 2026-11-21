@@ -433,6 +433,7 @@ database/migrations/186_create_en_tutor_sessions.sql	migration	0	0.7	Scheduled l
 database/migrations/187_create_mg_game_states.sql	migration	0	0.7	Live position of games against the computer
 database/migrations/188_alter_acc_users_sessions_deletion.sql	migration	0	0.7	Sign out everywhere; account deletion requests
 database/migrations/189_alter_bil_subscriptions_reminders.sql	migration	0	0.7	Renewal reminders sent per plan period
+database/migrations/190_create_ntf_broadcasts.sql	migration	0	0.7	Staff announcements to an audience
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -998,6 +999,9 @@ public/handlers/account-notifications-save.php	handler	0	0.8	POST handler: accou
 public/handlers/account-password-change.php	handler	0	0.8	POST handler: account password change
 public/handlers/account-profile-save.php	handler	0	0.8	POST handler: account profile save
 public/handlers/add-child.php	handler	0	0.7	POST handler: add child
+public/handlers/admin-broadcast.php	handler	0	L.1	POST handler: admin broadcast
+public/handlers/admin-data-request.php	handler	0	L.1	POST handler: admin data request
+public/handlers/admin-ednet-action.php	handler	2	2.4	POST handler: admin ednet action
 public/handlers/admin-feature-toggle.php	handler	0	0.10	POST handler: admin feature toggle
 public/handlers/admin-org-verify.php	handler	0	0.10	POST handler: admin org verify
 public/handlers/admin-price-save.php	handler	0	0.10	POST handler: admin price save
@@ -1269,6 +1273,7 @@ scripts/a11y-check.js	script	0	0.5	Accessibility check (axe-core in Playwright):
 scripts/analytics-nightly.php	script	1	1.4	Analytics summaries and item stats
 scripts/auth-smoke.php	script	0	0.7	End-to-end sign-in test (sign-up, verify, consent, 2FA, reset, roles, social)
 scripts/backup.sh	shell	0	0.2	Nightly mariabackup + off-site copy
+scripts/broadcasts-send.php	script	0	L.1	Send scheduled broadcasts (every 5 minutes)
 scripts/build-content-packs.php	script	1	1.6	Build signed offline content packs
 scripts/check-architecture.php	script	0	0.3	CI: SQL only in includes/, table prefixes, tenant helper
 scripts/content-tracker.php	script	1	1.1	Generate the content tracker (every module's titles and completeness)

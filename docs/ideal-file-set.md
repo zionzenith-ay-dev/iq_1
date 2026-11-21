@@ -20,18 +20,18 @@
 | **Learner pages** | 38 | 28 | 10 | 0 | 0 | 74% |
 | **Tutor pages** | 8 | 8 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
-| Admin pages | 14 | 8 | 6 | 0 | 0 | 57% |
+| Admin pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 1 | 0 | 152 | 0 | 1% |
 | Author pages | 11 | 1 | 10 | 0 | 0 | 9% |
 | Back-end functions (includes) | 60 | 46 | 0 | 14 | 0 | 77% |
-| Configuration | 14 | 11 | 0 | 3 | 0 | 79% |
+| Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 189 | 129 | 0 | 60 | 0 | 68% |
+| Database migrations | 190 | 130 | 0 | 60 | 0 | 68% |
 | Documentation | 71 | 71 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 113 | 85 | 0 | 28 | 0 | 75% |
+| Form handlers | 116 | 90 | 0 | 26 | 0 | 78% |
 | Front-end assets (CSS, JS, images) | 33 | 13 | 0 | 20 | 0 | 39% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -42,7 +42,7 @@
 | Repository root | 15 | 13 | 0 | 2 | 0 | 87% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 6 | 8 | 0 | 0 | 43% |
-| Scripts and scheduled jobs | 45 | 33 | 0 | 12 | 0 | 73% |
+| Scripts and scheduled jobs | 46 | 35 | 0 | 11 | 0 | 76% |
 | Seeds (reference and demo) | 28 | 26 | 0 | 2 | 0 | 93% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
@@ -55,7 +55,7 @@
 | Tests | 165 | 45 | 0 | 120 | 0 | 27% |
 | Translations | 97 | 25 | 0 | 72 | 0 | 26% |
 | Webhooks | 6 | 2 | 0 | 4 | 0 | 33% |
-| **All files** | **1565** | **936** | **80** | **549** | **0** | **60%** |
+| **All files** | **1570** | **951** | **74** | **545** | **0** | **61%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -85,15 +85,15 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **1. Foundation complete** | Account pages and role homes, billing operations (refunds, invoices, reminders, reconciliation), and the staff consoles — admin, finance, safeguarding, support — with the consent and organisation functions they use. | — | ✅ Done | — |
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 92 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 79 | 16 |
-| **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 15 | 3 |
+| **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 11 | — |
 | **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 184 | — |
-| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 23 | 10 |
+| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 20 | 9 |
 | **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 35 | 11 |
-| **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 31 | 4 |
-| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 56 | 20 |
+| **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 29 | 3 |
+| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 55 | 19 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 35 | 15 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 79 | 1 |
-| **All stages** |  |  | **629** |  |
+| **All stages** |  |  | **619** |  |
 
 <details><summary><b>Stage 2 — Quality and design system</b> · 92 files</summary>
 
@@ -280,7 +280,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 4 — Production operations</b> · 15 files</summary>
+<details><summary><b>Stage 4 — Production operations</b> · 11 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -292,13 +292,9 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `scripts/backup.sh` | ⬜ Placeholder | 0.2 | Nightly mariabackup + off-site copy |
 | `services/supervisor/iqskool.conf` | ⬜ Placeholder | 0.2 | Supervisor programs: workers, realtime |
 | `services/workers/outbox_relay.php` | ⬜ Placeholder | 0.3 | Outbox relay: events → listeners |
-| `scripts/retention-cleanup.php` | ⬜ Placeholder | 0.4 | Retention and anonymisation |
 | `services/workers/notifications_sender.php` | ⬜ Placeholder | 0.9 | Email/SMS/WhatsApp sender with retries |
 | `services/workers/grading_worker.php` | ⬜ Placeholder | 1.3 | Grading jobs |
 | `scripts/md-to-docx.js` | ⬜ Placeholder | 3.6 | Build Word versions of business docs |
-| `public/admin/broadcasts.php` | 🟦 Shell | L.1 | Broadcasts |
-| `public/admin/data-requests.php` | 🟦 Shell | L.1 | Export and deletion requests |
-| `public/admin/demo-pipeline.php` | 🟦 Shell | L.1 | End-to-end demo pipeline |
 
 </details>
 
@@ -493,7 +489,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 23 files</summary>
+<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 20 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -509,14 +505,11 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/handlers/mock-schedule.php` | ⬜ Placeholder | 2.1 | POST handler: mock schedule |
 | `public/teach/mocks.php` | 🟦 Shell | 2.1 | Schedule class mocks |
 | `includes/affiliate_functions.php` | ⬜ Placeholder | 2.7 | Affiliate partners, adult-only click tracking, conversions, commissions |
-| `public/admin/resource-hub.php` | 🟦 Shell | 2.7 | Catalogue, safety review and licences |
 | `public/author/ebooks.php` | 🟦 Shell | 2.7 | eBooks and workbooks for the Resource Hub |
 | `public/finance/affiliates.php` | 🟦 Shell | 2.7 | Affiliate partners, clicks, conversions, commission |
 | `public/handlers/affiliate-conversions-import.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate conversions import |
 | `public/handlers/affiliate-partner-save.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate partner save |
 | `public/handlers/library-grant.php` | ⬜ Placeholder | 2.7 | POST handler: library grant |
-| `public/handlers/resource-item-review.php` | ⬜ Placeholder | 2.7 | POST handler: resource item review |
-| `public/handlers/resource-item-save.php` | ⬜ Placeholder | 2.7 | POST handler: resource item save |
 | `public/handlers/resource-purchase.php` | ⬜ Placeholder | 2.7 | POST handler: resource purchase |
 | `public/webhooks/affiliate-postback.php` | ⬜ Placeholder | 2.7 | Inbound affiliate-postback webhook (verify signature, store raw, process idempotently) |
 | `tests/Unit/AffiliateFunctionsTest.php` | ⬜ Placeholder | 2.7 | Unit tests for includes/affiliate_functions.php |
@@ -565,11 +558,10 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 8 — Self-hosted AI platform</b> · 31 files</summary>
+<details><summary><b>Stage 8 — Self-hosted AI platform</b> · 29 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `config/ai.php` | ⬜ Placeholder | 0.2 | Internal self-hosted AI gateway endpoint only — no third-party AI APIs |
 | `ai-gateway/includes/guard_functions.php` | ⬜ Placeholder | 2.3 | Input/output safety guards |
 | `ai-gateway/includes/metering_functions.php` | ⬜ Placeholder | 2.3 | Quotas and ai_usage |
 | `ai-gateway/includes/prompt_functions.php` | ⬜ Placeholder | 2.3 | Render versioned prompt templates |
@@ -593,7 +585,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `database/migrations_ai/002_create_rag_prompt_templates.sql` | ⬜ Placeholder | 2.3 | Create table rag_prompt_templates in the iqskool_ai database (VECTOR) |
 | `database/migrations_ai/003_create_rag_eval_runs.sql` | ⬜ Placeholder | 2.3 | Create table rag_eval_runs in the iqskool_ai database (VECTOR) |
 | `includes/ai_functions.php` | ⬜ Placeholder | 2.3 | Calls to the internal self-hosted AI gateway only |
-| `public/admin/ai.php` | 🟦 Shell | 2.3 | Self-hosted model deployments, prompts, evals |
 | `public/assets/js/ai-stream.js` | ⬜ Placeholder | 2.3 | SSE client for AI replies |
 | `public/learn/studymate/helper.php` | 🟦 Shell | 2.3 | Self-hosted Socratic AI tutor (13+, guardian-enabled) |
 | `public/parent/ai.php` | 🟦 Shell | 2.3 | Turn the AI study helper on or off, see usage |
@@ -603,7 +594,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 56 files</summary>
+<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 55 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -612,7 +603,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `database/migrations/122_create_en_report_comments.sql` | ⬜ Placeholder | 2.4 | Create table en_report_comments |
 | `database/migrations/128_create_en_time_saved_log.sql` | ⬜ Placeholder | 2.4 | Create table en_time_saved_log |
 | `includes/ednet_workspace_functions.php` | ⬜ Placeholder | 2.4 | Planner, lesson plans, report comments, marking assist, growth |
-| `public/admin/ednet.php` | 🟦 Shell | 2.4 | CPD courses, credentials, resource review |
 | `public/author/ednet.php` | 🟦 Shell | 2.4 | CPD courses and teacher resources |
 | `public/handlers/practicum-submit.php` | ⬜ Placeholder | 2.4 | POST handler: practicum submit |
 | `public/handlers/report-comment-approve.php` | ⬜ Placeholder | 2.4 | POST handler: report comment approve |
@@ -797,19 +787,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 ## 4. Files still needed, by area
 
 The same files grouped by role and area (outside the learner and tutor pages): path, build step and what it is for.
-
-<details><summary><b>Admin pages</b> — 6 still needed of 14</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/admin/ai.php` | 🟦 Shell | 2.3 | Self-hosted model deployments, prompts, evals |
-| `public/admin/ednet.php` | 🟦 Shell | 2.4 | CPD courses, credentials, resource review |
-| `public/admin/resource-hub.php` | 🟦 Shell | 2.7 | Catalogue, safety review and licences |
-| `public/admin/broadcasts.php` | 🟦 Shell | L.1 | Broadcasts |
-| `public/admin/data-requests.php` | 🟦 Shell | L.1 | Export and deletion requests |
-| `public/admin/demo-pipeline.php` | 🟦 Shell | L.1 | End-to-end demo pipeline |
-
-</details>
 
 <details><summary><b>App and partner API</b> — 152 still needed of 153</summary>
 
@@ -1008,11 +985,10 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Configuration</b> — 3 still needed of 14</summary>
+<details><summary><b>Configuration</b> — 2 still needed of 14</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `config/ai.php` | ⬜ Placeholder | 0.2 | Internal self-hosted AI gateway endpoint only — no third-party AI APIs |
 | `config/roles.php` | ⬜ Placeholder | 0.2 | Roles and permissions |
 | `config/storage.php` | ⬜ Placeholder | 0.2 | Object storage buckets |
 
@@ -1028,7 +1004,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 60 still needed of 189</summary>
+<details><summary><b>Database migrations</b> — 60 still needed of 190</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1117,7 +1093,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 28 still needed of 113</summary>
+<details><summary><b>Form handlers</b> — 26 still needed of 116</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1139,8 +1115,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `public/handlers/affiliate-conversions-import.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate conversions import |
 | `public/handlers/affiliate-partner-save.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate partner save |
 | `public/handlers/library-grant.php` | ⬜ Placeholder | 2.7 | POST handler: library grant |
-| `public/handlers/resource-item-review.php` | ⬜ Placeholder | 2.7 | POST handler: resource item review |
-| `public/handlers/resource-item-save.php` | ⬜ Placeholder | 2.7 | POST handler: resource item save |
 | `public/handlers/resource-purchase.php` | ⬜ Placeholder | 2.7 | POST handler: resource purchase |
 | `public/handlers/appeal-submit.php` | ⬜ Placeholder | 3.1 | POST handler: appeal submit |
 | `public/handlers/judge-mark.php` | ⬜ Placeholder | 3.1 | POST handler: judge mark |
@@ -1273,13 +1247,12 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 12 still needed of 45</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 11 still needed of 46</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `scripts/backup.sh` | ⬜ Placeholder | 0.2 | Nightly mariabackup + off-site copy |
 | `scripts/docs-drift.php` | ⬜ Placeholder | 0.3 | CI: generated docs up to date |
-| `scripts/retention-cleanup.php` | ⬜ Placeholder | 0.4 | Retention and anonymisation |
 | `scripts/docs-pages.php` | ⬜ Placeholder | 0.6 | Generate docs/page-features.md from page headers |
 | `scripts/docs-workflow.php` | ⬜ Placeholder | 1.1 | Generate workflow diagrams and sitemap |
 | `scripts/partition-maintenance.php` | ⬜ Placeholder | 1.2 | Add next month's partitions; archive old |
@@ -1631,9 +1604,8 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 | Step | Files still needed | Of which working shells |
 |---|---|---|
-| 0.2 | 10 | — |
+| 0.2 | 9 | — |
 | 0.3 | 2 | — |
-| 0.4 | 1 | — |
 | 0.5 | 17 | — |
 | 0.6 | 46 | — |
 | 0.7 | 43 | — |
@@ -1646,14 +1618,13 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 1.5 | 14 | 4 |
 | 1.6 | 9 | — |
 | 1.7 | 11 | 3 |
-| L.1 | 3 | 3 |
 | 2.1 | 23 | 7 |
 | 2.2 | 26 | 6 |
-| 2.3 | 36 | 4 |
-| 2.4 | 43 | 9 |
+| 2.3 | 35 | 3 |
+| 2.4 | 42 | 8 |
 | 2.5 | 15 | 5 |
 | 2.6 | 4 | — |
-| 2.7 | 19 | 3 |
+| 2.7 | 16 | 2 |
 | 3.1 | 47 | 15 |
 | 3.2 | 1 | — |
 | 3.3 | 23 | 5 |

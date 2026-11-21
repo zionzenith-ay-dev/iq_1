@@ -55,6 +55,7 @@ Cloudflare in front (Full Strict TLS, origin certificates). Email domain with SP
 | `services/workers/ai_batch_worker.php` | Nightly | GPU batch server |
 | `services/realtime/server.php` | Continuous | Realtime server |
 | `scripts/renewals.php` | Hourly | Worker server |
+| `scripts/broadcasts-send.php` | Every 5 minutes | Worker server |
 | `scripts/reconcile-payments.php` | Daily 02:00 WAT | Worker server |
 | `scripts/analytics-nightly.php` | Daily 03:00 WAT (replica) | Worker server |
 | `scripts/retention-cleanup.php` | Daily 04:00 WAT | Worker server |

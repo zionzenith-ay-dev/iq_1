@@ -224,3 +224,49 @@ function account_delete_cancel(array $user): void
     db_exec('UPDATE acc_users SET deletion_requested_at = NULL, deletion_due_at = NULL WHERE id = ?', [$user['id']]);
     audit('account.deletion_cancelled', 'user', $user['id'], 'user', $user['id']);
 }
+
+/**
+ * Erase an adult account after its deletion grace period (privacy-engineering.md §3). Personal data is removed or
+ * anonymised; records the law requires us to keep (invoices, payments, the audit log) stay, linked to an anonymous
+ * account. Children who have no other guardian are anonymised too and their sign-ins and consents end.
+ * Staff accounts are closed by an administrator, not here. Returns false when the account isn't due (unless forced).
+ */
+function account_erase(string $userId, string $actorType = 'system', ?string $actorId = null, bool $force = false): bool
+{
+    $u = db_one('SELECT id, status, deletion_due_at FROM acc_users WHERE id = ?', [$userId]);
+    if ($u === null || $u['status'] === 'deleted' || auth_is_staff($userId)) {
+        return false;
+    }
+    if (!$force && ($u['deletion_due_at'] === null || $u['deletion_due_at'] > gmdate('Y-m-d H:i:s'))) {
+        return false;
+    }
+    $children = db_all('SELECT learner_id FROM prf_guardian_links WHERE guardian_user_id = ?', [$userId]);
+    db_tx(function () use ($userId, $children): void {
+        foreach ($children as $c) {
+            db_exec('DELETE FROM prf_guardian_links WHERE guardian_user_id = ? AND learner_id = ?', [$userId, $c['learner_id']]);
+            if (db_one('SELECT 1 AS x FROM prf_guardian_links WHERE learner_id = ? LIMIT 1', [$c['learner_id']]) === null) {
+                db_exec("UPDATE prf_learner_profiles SET display_name = 'Learner' WHERE id = ? AND user_id IS NULL", [$c['learner_id']]);
+                db_exec('DELETE FROM acc_learner_logins WHERE learner_id = ?', [$c['learner_id']]);
+                foreach (db_all('SELECT id FROM cns_consents WHERE learner_id = ? AND revoked_at IS NULL', [$c['learner_id']]) as $cons) {
+                    consent_revoke((string) $cons['id'], $userId);
+                }
+            }
+        }
+        foreach (['acc_credentials', 'acc_oauth_identities', 'acc_mfa_factors', 'acc_email_tokens', 'ntf_preferences'] as $table) {
+            db_exec("DELETE FROM $table WHERE user_id = ?", [$userId]);   // sql: fixed fragment
+        }
+        db_exec("UPDATE acc_api_tokens SET revoked_at = UTC_TIMESTAMP(3) WHERE owner_type = 'user' AND owner_id = ? AND revoked_at IS NULL", [$userId]);
+        db_exec("DELETE FROM ntf_deliveries WHERE recipient_type = 'user' AND recipient_id = ?", [$userId]);
+        db_exec("UPDATE org_memberships SET status = 'removed' WHERE user_id = ?", [$userId]);
+        db_exec("UPDATE acc_users SET email = NULL, phone_enc = NULL, phone_hash = NULL, display_name = 'Deleted account', birth_year = NULL, birth_month = NULL,
+                 guardian_email = NULL, status = 'deleted', deletion_requested_at = NULL, deletion_due_at = NULL, sessions_valid_after = UTC_TIMESTAMP(3) WHERE id = ?", [$userId]);
+    });
+    audit('account.erased', in_array($actorType, ['user', 'staff', 'system'], true) ? $actorType : 'system', $actorId, 'user', $userId, ['children' => count($children)]);
+    return true;
+}
+
+/** Accounts whose deletion grace period has ended (the daily retention job erases them). */
+function account_erasures_due(): array
+{
+    return array_column(db_all("SELECT id FROM acc_users WHERE deletion_due_at IS NOT NULL AND deletion_due_at <= UTC_TIMESTAMP() AND status <> 'deleted'"), 'id');
+}

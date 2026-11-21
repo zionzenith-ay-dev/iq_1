@@ -375,7 +375,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-141 files:
+142 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -396,6 +396,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/187_create_mg_game_states.sql` — Live position of games against the computer
 - `database/migrations/188_alter_acc_users_sessions_deletion.sql` — Sign out everywhere; account deletion requests
 - `database/migrations/189_alter_bil_subscriptions_reminders.sql` — Renewal reminders sent per plan period
+- `database/migrations/190_create_ntf_broadcasts.sql` — Staff announcements to an audience
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1022,7 +1023,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** No Sev-1/2; pen-test highs fixed; restore within RPO/RTO
 
-7 files:
+10 files:
 
 - `docs/launch-checklist.md` — Launch checklist (D25)
 - `docs/qa-guide.md` — QA guide (D20)
@@ -1031,6 +1032,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/admin/broadcasts.php` — Broadcasts
 - `public/admin/data-requests.php` — Export and deletion requests
 - `public/admin/demo-pipeline.php` — End-to-end demo pipeline
+- `public/handlers/admin-broadcast.php` — POST handler: admin broadcast
+- `public/handlers/admin-data-request.php` — POST handler: admin data request
+- `scripts/broadcasts-send.php` — Send scheduled broadcasts (every 5 minutes)
 
 ## Step 2.1 — ExamPrep
 
@@ -1233,7 +1237,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Plan with AI, assign resource, approve report comments, verify certificate
 
-114 files:
+115 files:
 
 - `content/ednet/cpd/ai-in-the-classroom/README.md` — EdNet CPD course: Ai In The Classroom
 - `content/ednet/cpd/ai-in-the-classroom/course.json` — EdNet course content (lessons, quizzes)
@@ -1316,6 +1320,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/courses/course.php` — Course overview, lessons and progress
 - `public/courses/index.php` — Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
 - `public/courses/lesson.php` — Course lesson with a three-question check
+- `public/handlers/admin-ednet-action.php` — POST handler: admin ednet action
 - `public/handlers/cpd-enrol.php` — POST handler: cpd enrol
 - `public/handlers/cpd-quiz-submit.php` — POST handler: cpd quiz submit
 - `public/handlers/lesson-plan-save.php` — POST handler: lesson plan save

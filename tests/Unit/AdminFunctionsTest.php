@@ -59,4 +59,41 @@ final class AdminFunctionsTest extends TestCase
         $this->assertFalse(billing_refund_request($staff, 'missing', 100, 'test reason')['ok']);
         $this->assertFalse(billing_refund_decide($staff, 'missing', true)['ok']);
     }
+
+    public function test_configuration_consoles(): void
+    {
+        $this->assertContains('learners', ADMIN_BROADCAST_AUDIENCES);
+        $this->assertSame(30, ADMIN_DELETION_DEADLINE_DAYS);
+        $ai = (array) config('ai');
+        $this->assertArrayHasKey('tutor.socratic', $ai['prompts']);
+        foreach ($ai['models'] as $m) {
+            $this->assertDoesNotMatchRegularExpression('/non-commercial|CC-BY-NC/i', $m['licence'], 'only commercially licensed weights');
+        }
+        foreach (array_keys($ai['features']) as $code) {
+            $this->assertStringStartsWith('ai.', $code);
+        }
+        if (!db_available()) {
+            return;
+        }
+        $staff = ['id' => '00000000-0000-7000-8000-00000000abcd'];
+        $r = admin_broadcast_create($staff, ['title' => 'Hi', 'audience' => 'learners', 'link' => 'https://evil.example', 'when' => '2000-01-01T00:00']);
+        $this->assertFalse($r['ok']);
+        $this->assertSame(['title', 'audience', 'link', 'when'], array_keys($r['errors']), 'short title, learners without child-safe tick, off-site link, past time');
+        $this->assertSame([], admin_broadcast_recipients('nobody'));
+        $bad = admin_rs_item_save($staff, ['title' => 'Kit', 'slug' => 'Bad Slug', 'ownership' => 'affiliate', 'audience' => 'learner', 'affiliate_url' => 'http://x', 'format' => 'x', 'min_age' => 9, 'max_age' => 6]);
+        $this->assertFalse($bad['ok']);
+        foreach (['slug', 'category_code', 'format', 'min_age', 'affiliate_url', 'audience'] as $k) {
+            $this->assertArrayHasKey($k, $bad['errors'], $k);
+        }
+        $this->assertFalse(admin_rs_review($staff, 'missing', 'approve'));
+        $this->assertFalse(admin_ednet_course_status($staff, 'x', 'not-a-status'));
+        $this->assertFalse(admin_ednet_credential_revoke($staff, 'missing', 'short'));
+        $this->assertFalse(admin_ednet_resource_status($staff, 'missing', 'draft'));
+        $ov = admin_ai_overview(false);
+        $this->assertNull($ov['gateway']['reachable'], 'not probed');
+        $checks = admin_demo_checks();
+        $this->assertNotEmpty($checks);
+        $this->assertTrue($checks[0]['ok'], 'database reachable');
+        $this->assertArrayHasKey('deletions', admin_data_requests());
+    }
 }

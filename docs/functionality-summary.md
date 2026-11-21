@@ -72,14 +72,14 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Safeguarding dashboard | 6 | 4 | 2 | 0 | 67% | 4 | — |
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 6 | 4 | 2 | 0 | 67% | 3 | — |
-| Admin dashboard | 14 | 8 | 6 | 0 | 57% | 8 | — |
-| **All pages** | **229** | **146** | **80** | **3** | **64%** | **133** |  |
+| Admin dashboard | 14 | 14 | 0 | 0 | 100% | 14 | — |
+| **All pages** | **229** | **152** | **74** | **3** | **66%** | **139** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 113 | 85 | 28 | 75% |
+| Form handlers (`/handlers/*`) | 116 | 90 | 26 | 78% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 1 | 158 | 1% |
 | Webhooks (`/webhooks/*`) | 6 | 2 | 4 | 33% |
 
@@ -97,7 +97,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/reports`
 - **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
 - **Finance dashboard:** `/finance` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
-- **Admin dashboard:** `/admin` · `/admin/audit` · `/admin/catalog` · `/admin/features` · `/admin/orgs` · `/admin/preview` · `/admin/ui` · `/admin/users`
+- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/features` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/ui` · `/admin/users`
 
 ## 4. Spec coverage (build maps)
 

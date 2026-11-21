@@ -39,7 +39,7 @@ const groups = [
   { who: 'teacher@demo.iqskool.test', pages: ['/teach', '/teach/classes', '/teach/assignments'] },
   { who: 'tutor@demo.iqskool.test', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
-  { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds'] },
+  { who: 'admin@demo.iqskool.test', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds', '/admin/data-requests', '/admin/broadcasts', '/admin/ai', '/admin/resource-hub', '/admin/resource-hub?new=1', '/admin/ednet', '/admin/demo-pipeline'] },
   { who: 'finance@demo.iqskool.test', staff: true, pages: ['/finance', '/finance/orders'] },
   { who: 'safeguarding@demo.iqskool.test', staff: true, pages: ['/safeguarding', '/safeguarding/reports', '/safeguarding/incidents', '/safeguarding/consents?q=parent%40demo.iqskool.test',
       { from: '/safeguarding', follow: 'a[href*="/safeguarding/reports?id="]', expect: '/safeguarding/reports' }] },

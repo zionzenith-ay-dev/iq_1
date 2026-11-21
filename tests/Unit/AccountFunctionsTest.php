@@ -32,4 +32,25 @@ final class AccountFunctionsTest extends TestCase
         $this->assertArrayHasKey('NG', ACCOUNT_COUNTRIES);
         $this->assertSame(14, ACCOUNT_DELETE_DAYS);
     }
+
+    public function test_erasure_waits_for_the_grace_period_and_removes_personal_data(): void
+    {
+        if (!db_available()) {
+            $this->markTestSkipped('database not available');
+        }
+        $id = uuid7();
+        $email = 'erase.' . bin2hex(random_bytes(4)) . '@example.test';
+        db_exec("INSERT INTO acc_users (id, email, display_name, role_primary, status, deletion_requested_at, deletion_due_at)
+                 VALUES (?, ?, 'Erase Me', 'guardian', 'active', UTC_TIMESTAMP(3), UTC_TIMESTAMP(3) + INTERVAL 1 DAY)", [$id, $email]);
+        db_exec("INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES (?, 'x', UTC_TIMESTAMP(3))", [$id]);
+        $this->assertFalse(account_erase($id), 'still in its grace period');
+        $this->assertNotContains($id, account_erasures_due());
+        db_exec('UPDATE acc_users SET deletion_due_at = UTC_TIMESTAMP(3) - INTERVAL 1 MINUTE WHERE id = ?', [$id]);
+        $this->assertContains($id, account_erasures_due());
+        $this->assertTrue(account_erase($id));
+        $u = db_one('SELECT email, display_name, status FROM acc_users WHERE id = ?', [$id]);
+        $this->assertSame([null, 'Deleted account', 'deleted'], [$u['email'], $u['display_name'], $u['status']]);
+        $this->assertNull(db_one('SELECT user_id FROM acc_credentials WHERE user_id = ?', [$id]));
+        $this->assertFalse(account_erase($id, 'system', null, true), 'already erased');
+    }
 }

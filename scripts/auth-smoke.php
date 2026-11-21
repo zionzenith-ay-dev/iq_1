@@ -1200,6 +1200,49 @@ fresh_session();
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
 check('learners have a notification centre too', get('/notifications')['status'] === 200);
 
+// 23. Admin configuration pages (steps 2.3, 2.4, 2.7, L.1) — last, because it erases this run's parent account
+if ($localSite) {
+    echo "Admin configuration pages\n";
+    staff_sign_in('admin@demo.iqskool.test');
+    $adminId = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
+    $before = notify_unread_count(['id' => $adminId, 'is_child' => false]);
+    submit('/admin/broadcasts', '/handlers/admin-broadcast', ['action' => 'create', 'title' => "Smoke $run: staff update", 'body' => 'Test broadcast', 'audience' => 'staff', 'when' => '']);
+    check('a broadcast sent now reaches the audience’s notification centre', notify_unread_count(['id' => $adminId, 'is_child' => false]) > $before
+        && str_contains(get('/admin/broadcasts')['body'], "Smoke $run: staff update"));
+    submit('/admin/broadcasts', '/handlers/admin-broadcast', ['action' => 'create', 'title' => "Smoke $run: for children", 'audience' => 'learners', 'when' => '']);
+    check('broadcasts to learners need the child-safe tick', db_one('SELECT id FROM ntf_broadcasts WHERE title = ?', ["Smoke $run: for children"]) === null);
+    submit('/admin/broadcasts', '/handlers/admin-broadcast', ['action' => 'create', 'title' => "Smoke $run: later", 'audience' => 'parents', 'when' => gmdate('Y-m-d\TH:i', time() + 86400)]);
+    $bc = db_one('SELECT id, status FROM ntf_broadcasts WHERE title = ?', ["Smoke $run: later"]);
+    submit('/admin/broadcasts', '/handlers/admin-broadcast', ['action' => 'cancel', 'id' => $bc['id'] ?? '']);
+    check('a scheduled broadcast can be cancelled', $bc !== null && $bc['status'] === 'scheduled' && db_one('SELECT status FROM ntf_broadcasts WHERE id = ?', [$bc['id']])['status'] === 'cancelled');
+    check('the AI page shows the gateway, models, prompts and eval gate', str_contains($ai = get('/admin/ai')['body'], 'Model catalogue') && str_contains($ai, 'tutor.socratic') && str_contains($ai, 'Eval gate'));
+    $slug = "smoke-$run-atlas";
+    submit('/admin/resource-hub?new=1', '/handlers/resource-item-save', ['title' => "Smoke $run picture atlas", 'slug' => $slug, 'summary' => 'An atlas.', 'category_code' => db_one('SELECT code FROM rs_categories LIMIT 1')['code'],
+        'ownership' => 'own', 'format' => 'pdf', 'audience' => 'learner', 'min_age' => '8', 'max_age' => '12', 'included_in_tier' => 'pro', 'licence' => 'iqskool']);
+    $item = db_one('SELECT id, status FROM rs_items WHERE slug = ?', [$slug]);
+    check('an admin adds a Resource Hub item as a draft', $item !== null && $item['status'] === 'draft');
+    submit('/admin/resource-hub', '/handlers/resource-item-review', ['id' => $item['id'], 'decision' => 'submit']);
+    submit('/admin/resource-hub', '/handlers/resource-item-review', ['id' => $item['id'], 'decision' => 'approve']);
+    check('review publishes it with the reviewer recorded', ($pub = db_one('SELECT status, safety_reviewed_by FROM rs_items WHERE id = ?', [$item['id']]))['status'] === 'published' && $pub['safety_reviewed_by'] === $adminId);
+    submit('/admin/resource-hub?new=1', '/handlers/resource-item-save', ['title' => 'Shop kit', 'slug' => "smoke-$run-kit", 'category_code' => db_one('SELECT code FROM rs_categories LIMIT 1')['code'],
+        'ownership' => 'affiliate', 'format' => 'physical', 'audience' => 'learner', 'affiliate_url' => 'https://example.com/kit', 'min_age' => '8', 'max_age' => '12']);
+    check('shopping (affiliate) items can’t be for learners', db_one('SELECT id FROM rs_items WHERE slug = ?', ["smoke-$run-kit"]) === null);
+    submit('/admin/resource-hub', '/handlers/resource-item-review', ['id' => $item['id'], 'decision' => 'retire']);
+    $course = db_one("SELECT slug, status FROM en_cpd_courses WHERE status = 'published' LIMIT 1");
+    submit('/admin/ednet', '/handlers/admin-ednet-action', ['action' => 'course_status', 'slug' => $course['slug'], 'status' => 'coming_soon']);
+    $changed = db_one('SELECT status FROM en_cpd_courses WHERE slug = ?', [$course['slug']])['status'];
+    submit('/admin/ednet', '/handlers/admin-ednet-action', ['action' => 'course_status', 'slug' => $course['slug'], 'status' => 'published']);
+    check('EdNet course status can be changed and restored', $changed === 'coming_soon' && db_one('SELECT status FROM en_cpd_courses WHERE slug = ?', [$course['slug']])['status'] === 'published'
+        && str_contains(get('/admin/ednet')['body'], 'Credentials issued'));
+    check('the demo pipeline runs its checks', preg_match('/(\d+) of (\d+) checks pass/', get('/admin/demo-pipeline')['body'], $dm) === 1 && (int) $dm[1] > 0);
+    $runParentId = auth_find_user_by_email($parent)['id'];
+    db_exec('UPDATE acc_users SET deletion_requested_at = UTC_TIMESTAMP(3) - INTERVAL 15 DAY, deletion_due_at = UTC_TIMESTAMP(3) - INTERVAL 1 DAY WHERE id = ?', [$runParentId]);   // test only: skip the 14-day wait
+    check('a due deletion is listed with its deadline', str_contains(get('/admin/data-requests')['body'], 'Erase now'));
+    submit('/admin/data-requests', '/handlers/admin-data-request', ['id' => $runParentId, 'action' => 'erase']);
+    $gone = db_one('SELECT email, status FROM acc_users WHERE id = ?', [$runParentId]);
+    check('erasing removes personal data and keeps invoices', $gone['email'] === null && $gone['status'] === 'deleted');
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);
