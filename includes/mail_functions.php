@@ -48,7 +48,7 @@ function mail_build_message(string $to, string $subject, string $text, ?string $
         'From: ' . mb_encode_mimeheader($fromName) . " <$from>",
         "To: <$to>",
         'Subject: ' . mb_encode_mimeheader($subject, 'UTF-8'),
-        'Message-ID: <' . bin2hex(random_bytes(16)) . '@' . (parse_url((string) config('app.url'), PHP_URL_HOST) ?: 'iqskool.local') . '>',
+        'Message-ID: <' . bin2hex(random_bytes(16)) . '@' . (parse_url((string) config('app.url'), PHP_URL_HOST) ?: 'iqskool.com') . '>',
         'MIME-Version: 1.0',
         'Auto-Submitted: auto-generated',
     ];

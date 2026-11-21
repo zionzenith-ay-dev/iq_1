@@ -100,7 +100,7 @@ Native iOS app (PWA first), live video classes at scale, university courses, rea
 
 ## Decisions still open
 
-D-02 non-NGN prices · CPD and exam fees · Olympiad entry fees · D-11 CPD accreditation · D-12 logo · D-13 mailbox · TechKids tiers and ages per course.
+D-02 non-NGN prices · CPD and exam fees · Olympiad entry fees · D-11 CPD accreditation · D-12 logo · D-13 iqskool.com mailboxes · TechKids tiers and ages per course.
 
 ## Build map
 

@@ -264,7 +264,7 @@ Build in this order (prompts F02–F25). Every page: server-rendered, design sys
 | | |
 |---|---|
 | **Prompt** | B09 (TechKids), P4 |
-| **Pages** | `/learn/techkids` (my courses, by plan tier), `/learn/techkids/course?slug=`, `/learn/techkids/lab?id=` (Blockly, Scratch embed, Pyodide Python, HTML/JS in a sandboxed iframe on `run.iqskoolusercontent.com`), `/learn/techkids/project?id=` (Kanban board, drag and drop), `/learn/techkids/portfolio` |
+| **Pages** | `/learn/techkids` (my courses, by plan tier), `/learn/techkids/course?slug=`, `/learn/techkids/lab?id=` (Blockly, Scratch embed, Pyodide Python, HTML/JS in a sandboxed iframe on `run.usercontent.iqskool.com`), `/learn/techkids/project?id=` (Kanban board, drag and drop), `/learn/techkids/portfolio` |
 | **Backend** | `techkids_functions.php`: tier check (Pro/Elite/Genius tracks included in the matching plan), exercises with visible and hidden tests, lab-run records, project boards (optimistic locking), submissions, portfolio visibility (public needs guardian approval) |
 | **Done when** | Learner finishes a Scratch and a Python exercise offline, submits a project, and the parent approves a portfolio item |
 

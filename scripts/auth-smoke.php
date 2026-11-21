@@ -188,7 +188,7 @@ $demo = ['learner' => '/learn', 'parent' => '/parent', 'teacher' => '/teach', 't
          'judge' => '/judge', 'sponsor' => '/sponsor', 'author' => '/author'];
 foreach ($demo as $who => $home) {
     fresh_session();
-    $r = submit('/login', '/handlers/login', ['email' => "$who@demo.iqskool.test", 'password' => 'IQSkool-Demo-2026']);
+    $r = submit('/login', '/handlers/login', ['email' => "$who@demo.iqskool.com", 'password' => 'IQSkool-Demo-2026']);
     $ok = $r['location'] === $home && get($home)['status'] === 200;
     check("$who@demo → $home", $ok, (string) $r['location']);
 }
@@ -197,13 +197,13 @@ $staff = ['admin' => '/admin', 'gamemgr' => '/game-manager', 'exammgr' => '/exam
 $localSite = config('app.env') === 'local';   // 2FA codes are computed from the database, so only on local stacks
 foreach ($staff as $who => $home) {
     fresh_session();
-    $r = submit('/login', '/handlers/login', ['email' => "$who@demo.iqskool.test", 'password' => 'IQSkool-Demo-2026']);
+    $r = submit('/login', '/handlers/login', ['email' => "$who@demo.iqskool.com", 'password' => 'IQSkool-Demo-2026']);
     check("$who@demo must pass 2FA", str_starts_with((string) $r['location'], '/2fa'), (string) $r['location']);
     check("$who@demo blocked from $home before 2FA", get($home)['location'] === '/2fa');
     if (!$localSite) {
         continue;
     }
-    $user = auth_find_user_by_email("$who@demo.iqskool.test");
+    $user = auth_find_user_by_email("$who@demo.iqskool.com");
     $factor = auth_mfa_factor($user['id']);
     if ($factor === null) {
         $html = get('/2fa?setup=1')['body'];
@@ -223,7 +223,7 @@ foreach ($staff as $who => $home) {
 // 5. Teacher with two roles can switch dashboards
 echo "Role switcher\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $r = submit('/teach', '/handlers/switch-role', ['role' => 'parent']);
 check('teacher switches to parent dashboard', $r['location'] === '/parent' && get('/parent')['status'] === 200, (string) $r['location']);
 
@@ -279,7 +279,7 @@ $html = get('/learn')['body'];
 preg_match('/name="_csrf" value="([^"]+)"/', $html, $cm);
 check('child sign-out returns to child sign-in', http('POST', "$base/handlers/logout", ['_csrf' => $cm[1] ?? ''])['location'] === '/child-login');
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 submit('/parent/devices', '/handlers/trust-device', ['label' => 'Smoke test device']);
 preg_match('#href="/child-login\?child=([0-9a-f-]+)"><span[^>]*>[^<]*</span>Ada<#u', get('/child-login')['body'], $ma);
 $html = get('/parent')['body'];
@@ -293,7 +293,7 @@ check('Ada (demo) signs in with pictures', $r['location'] === '/learn', (string)
 if (isset(oauth_providers()['devmock'])) {
     echo "Link a social account\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $r = get('/auth/oauth?provider=devmock&intent=link');
     preg_match('/state=([^&]+)/', (string) $r['location'], $m);
     $r = get((string) get('/dev/oauth?state=' . ($m[1] ?? '') . '&email=' . rawurlencode("tutor.link.$run@example.test") . '&name=Tutor&verified=1')['location']);
@@ -306,7 +306,7 @@ if (isset(oauth_providers()['devmock'])) {
 // 9. EdNet courses, lesson checks and signed certificates
 echo "EdNet courses and certificates\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('course catalogue lists courses', str_contains(get('/courses')['body'], 'Classroom Management Essentials'));
 check('audience filter works', str_contains(get('/courses?audience=special_needs')['body'], 'Supporting Children with Autism and ADHD'));
 $course = json_decode((string) file_get_contents(IQS_ROOT . '/content/ednet/cpd/teacher-productivity/course.json'), true);
@@ -335,7 +335,7 @@ check('unknown code is rejected', str_contains(get('/verify-certificate?code=IQS
 check('achievements list the certificate', str_contains(get('/account/achievements')['body'], $code));
 check('Olympiad certificate verifies', str_contains(get('/verify-certificate?code=' . (db_one('SELECT certificate_code FROM ol_results WHERE certificate_code LIKE \'OL-%\' LIMIT 1')['certificate_code'] ?? 'none'))['body'], 'Valid certificate'));
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $r = submit('/courses/course?slug=supporting-learning-at-home', '/handlers/cpd-enrol', ['slug' => 'supporting-learning-at-home']);
 check('parents can book parent courses', str_starts_with((string) $r['location'], '/checkout?type=course&slug=supporting-learning-at-home'), (string) $r['location']);
 
@@ -351,21 +351,21 @@ $anonJar = $jar;
 fresh_session();
 $pub = get($shareUrl);
 check('shared link opens without signing in', $pub['status'] === 200 && str_contains($pub['body'], 'MindGames report for Tolu'));
-check('shared page hides the surname and email', !str_contains($pub['body'], 'Learner') && !str_contains($pub['body'], '@demo.iqskool.test'));
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+check('shared page hides the surname and email', !str_contains($pub['body'], 'Learner') && !str_contains($pub['body'], '@demo.iqskool.com'));
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $sid = db_one('SELECT id FROM rpt_share_links WHERE learner_id = ? AND revoked_at IS NULL ORDER BY created_at DESC LIMIT 1', [$kid])['id'] ?? '';
 submit("/parent/reports?child=$kid", '/handlers/report-share-revoke', ['id' => $sid, 'back' => "/parent/reports?child=$kid"]);
 fresh_session();
 check('turned-off link stops working', get($shareUrl)['status'] === 404);
-submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('learner sees own reports', str_contains(get('/learn/reports')['body'], 'Study report for Tolu'));
 $r = submit('/learn/reports', '/handlers/report-share', ['child' => $kid, 'type' => 'study', 'days' => 30, 'expires' => 7]);
-check('a 14-year-old cannot share their own report', !db_one('SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ?', [$kid, auth_find_user_by_email('learner@demo.iqskool.test')['id']]));
+check('a 14-year-old cannot share their own report', !db_one('SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ?', [$kid, auth_find_user_by_email('learner@demo.iqskool.com')['id']]));
 
 // 11. EdNet appraisal: school cycle, self-review, observation, appraiser sign, educator sign-off; and self-appraisal
 echo "EdNet appraisal\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $org = db_one("SELECT id FROM org_organizations WHERE name = 'Demo Academy, Lagos'")['id'];
 $r = submit('/school/appraisal/cycles', '/handlers/appraisal-cycle-create', ['org_id' => $org, 'name' => "Smoke cycle $run", 'opens_on' => gmdate('Y-m-d'), 'closes_on' => gmdate('Y-m-d', time() + 30 * 86400)]);
 check('school admin opens a cycle', str_starts_with((string) $r['location'], '/school/appraisal/cycles?id='), (string) $r['location']);
@@ -377,7 +377,7 @@ $r = submit("/school/appraisal/observe?id=$ap", '/handlers/observation-save', ['
     'r' => ['D3.1' => 3, 'D3.2' => 2, 'D4.1' => 3], 'strengths' => 'Clear modelling', 'next_steps' => 'More whole-class questioning']);
 check('appraiser records an observation', $r['location'] === "/school/appraisal/review?id=$ap", (string) $r['location']);
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('teacher sees the appraisal', str_contains(get('/teach/appraisal')['body'], "Smoke cycle $run"));
 submit("/teach/appraisal?id=$ap", '/handlers/appraisal-evidence-add', ['id' => $ap, 'kind' => 'lesson_plan', 'title' => 'Fractions unit plan', 'ref' => 'https://example.com/plan']);
 submit("/teach/appraisal?id=$ap", '/handlers/appraisal-goal-add', ['id' => $ap, 'title' => 'Use hinge questions weekly', 'success_measure' => 'Observed in 3 lessons', 'course' => 'assessment-and-marking']);
@@ -386,19 +386,19 @@ check('incomplete self-review cannot be submitted', db_one('SELECT self_submitte
 submit("/teach/appraisal?id=$ap", '/handlers/appraisal-self-save', ['id' => $ap, 'action' => 'submit', 'r' => $ratings, 'note' => ['D1' => 'Strong subject knowledge']]);
 check('self-review submitted', db_one('SELECT status FROM en_appraisals WHERE id = ?', [$ap])['status'] === 'manager_review');
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('appraiser sees evidence and goals', str_contains($b = get("/school/appraisal/review?id=$ap")['body'], 'Fractions unit plan') && str_contains($b, 'Use hinge questions weekly'));
 submit("/school/appraisal/review?id=$ap", '/handlers/appraisal-manager-save', ['id' => $ap, 'action' => 'sign', 'r' => $ratings, 'summary' => 'Consistently clear teaching; next step is more questioning.']);
 check('appraiser signs the review', db_one('SELECT manager_signed_at FROM en_appraisals WHERE id = ?', [$ap])['manager_signed_at'] !== null);
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 submit("/teach/appraisal?id=$ap", '/handlers/appraisal-sign-off', ['id' => $ap, 'comment' => 'Agreed, thank you.']);
 check('teacher acknowledges: signed off', db_one('SELECT status FROM en_appraisals WHERE id = ?', [$ap])['status'] === 'signed_off');
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('other users cannot open the appraisal', get("/teach/appraisal?id=$ap")['status'] === 403);
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $r = submit('/teach/appraisal', '/handlers/appraisal-self-start', []);
 preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $am);
 submit('/teach/appraisal?id=' . ($am[1] ?? ''), '/handlers/appraisal-self-save', ['id' => $am[1] ?? '', 'action' => 'submit', 'r' => $ratings]);
@@ -424,12 +424,12 @@ if (paystack_mode() === 'mock') {
     check('Free learner sees a plan gate on Pro pages', str_contains(get('/learn/examprep/mocks')['body'], 'This needs the Pro plan'));
     check('Free learner can open StudyMate', !str_contains(get('/learn/studymate')['body'], 'This needs the'));
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $b = get('/learn/techkids')['body'];
     check('Elite learner passes the gate and sees the plan chip', !str_contains($b, 'This needs the') && str_contains($b, 'Elite'));
     check('Elite learner sees tutor subjects', str_contains(get('/learn/studymate/tutor-subjects')['body'], 'WAEC Mathematics: exam techniques'));
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $ada = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
     $page = get("/checkout?type=plan&code=plan.pro&months=6&learner[]=$ada");
     check('checkout shows the 6-month Pro price', str_contains($page['body'], '₦24,300'));
@@ -458,8 +458,8 @@ if (paystack_mode() === 'mock') {
     $wh = http('POST', "$base/webhooks/paystack", ['event' => 'charge.success']);
     check('webhook without a valid signature is rejected', $wh['status'] === 401);
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-    $hadAccess = course_access_until(auth_find_user_by_email('teacher@demo.iqskool.test')['id'], 'classroom-management');
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $hadAccess = course_access_until(auth_find_user_by_email('teacher@demo.iqskool.com')['id'], 'classroom-management');
     check('unbooked course shows booking prices', $hadAccess !== null || str_contains(get('/courses/course?slug=classroom-management')['body'], '₦5,000'));
     $r = submit('/checkout?type=course&slug=classroom-management&months=3', '/handlers/checkout-create', ['type' => 'course', 'slug' => 'classroom-management', 'months' => 3]);
     pay_redirect($r['location']);
@@ -468,21 +468,21 @@ if (paystack_mode() === 'mock') {
     // 13. Tutor marketplace: eligibility, listing, matching, booking, payouts, subjects, review, royalties
     echo "Tutor marketplace\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('top-appraised tutor with required courses is Platinum', str_contains(get('/tutor')['body'], 'You are eligible: Platinum'));
     $r = submit('/tutor/subjects', '/handlers/tutor-subject-save', ['title' => "JAMB Physics booster $run", 'level_code' => 'high-school', 'exam_code' => 'jamb-utme',
         'summary' => 'Short, focused units on the JAMB Physics topics that appear every year, with worked examples.', 'units' => "Motion\nWaves\nElectricity\nModern physics", 'action' => 'submit']);
     check('eligible tutor submits a subject for review', db_one('SELECT status FROM en_tutor_subjects WHERE title = ?', ["JAMB Physics booster $run"])['status'] === 'review');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $sid = db_one('SELECT id FROM en_tutor_subjects WHERE title = ?', ["JAMB Physics booster $run"])['id'];
     submit('/author/review', '/handlers/tutor-subject-review', ['id' => $sid, 'decision' => 'approve', 'note' => 'Looks good']);
     check('author publishes the subject', db_one('SELECT status FROM en_tutor_subjects WHERE id = ?', [$sid])['status'] === 'published');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $m = get("/parent/tutors?child=$kid&exam=waec-wassce&subject=Mathematics&months=3")['body'];
     check('matching finds the tutor for WAEC', str_contains($m, 'WAEC and JAMB Mathematics specialist'));
-    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.test')['id'];
+    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.com')['id'];
     $r = submit("/parent/tutors?child=$kid&exam=waec-wassce&months=3", '/handlers/booking-create', ['tutor' => $tutorId, 'learner' => $kid, 'exam' => 'waec-wassce', 'subject' => 'Mathematics', 'months' => 3]);
     preg_match('/booking=([0-9a-f-]+)/', (string) $r['location'], $bm);
     $booking = $bm[1] ?? '';
@@ -496,7 +496,7 @@ if (paystack_mode() === 'mock') {
     $r = submit("/parent/tutors?child=$kid", '/handlers/booking-create', ['tutor' => $tutorId, 'learner' => $kid, 'exam' => 'waec-wassce', 'months' => 12]);
     check('tutoring tenure must be 3 or 6 months', $r['location'] === '/parent/tutors');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('tutor sees the new learner', str_contains(get('/tutor/students')['body'], 'Tolu'));
     $roy = market_run_royalties(gmdate('Y-m'));
     check('monthly royalties computed for tutor subjects', $roy['lines'] >= 1 && $roy['total_minor'] > 0, json_encode($roy));
@@ -506,7 +506,7 @@ if (paystack_mode() === 'mock') {
     // 14. Live tutoring sessions: schedule (with validation), complete with notes, rate, cancel, schedule and reviews
     echo "Live tutoring sessions\n";
     $day = (new DateTimeImmutable('+2 days', new DateTimeZone('Africa/Lagos')))->format('Y-m-d');
-    $form = ['booking_id' => $booking, 'date' => $day, 'time' => '10:00', 'minutes' => 60, 'topic' => "Quadratics $run", 'meeting_link' => 'https://meet.example.com/smoke'];
+    $form = ['booking_id' => $booking, 'date' => $day, 'time' => '10:00', 'minutes' => 60, 'topic' => "Quadratics $run", 'meeting_link' => 'https://meet.iqskool.com/smoke'];
     submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['meeting_link' => 'http://not-secure.example.com'] + $form);
     check('meeting links must be https', db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Quadratics $run"]) === null);
     submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['date' => '2020-01-01'] + $form);
@@ -525,7 +525,7 @@ if (paystack_mode() === 'mock') {
     submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['topic' => "Cancel me $run"] + $form);
     $cancel = db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Cancel me $run"])['id'] ?? '';
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('family sees tutor notes and homework', str_contains($p = get('/parent/tutors')['body'], 'strong on both') && str_contains($p, 'Five past questions'));
     submit('/parent/tutors', '/handlers/tutor-session-rate', ['id' => $ses['id'], 'rating' => 9]);
     check('ratings must be 1–5', db_one('SELECT rating FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['rating'] === null);
@@ -534,7 +534,7 @@ if (paystack_mode() === 'mock') {
     submit('/parent/tutors', '/handlers/tutor-session-cancel', ['id' => $cancel]);
     check('parent cancels an upcoming session', db_one('SELECT status FROM en_tutor_sessions WHERE id = ?', [$cancel])['status'] === 'cancelled');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('tutor sees the review', str_contains(get('/tutor/reviews')['body'], "Smoke review $run"));
     // Keep the demo tutor's capacity free for the next run (local test data only).
     db_exec("UPDATE en_bookings SET status = 'completed' WHERE id = ?", [$booking]);
@@ -577,7 +577,7 @@ if (db_available()) {
     check('locked module quiz is refused', count(json_decode((string) db_one("SELECT completed_modules FROM tk_enrollments e JOIN tk_courses c ON c.id = e.course_id WHERE e.learner_id = ? AND c.slug = 'python'", [$prof['id']])['completed_modules'], true)) === 1);
     check('home shows the course in progress', str_contains(get('/learn')['body'], 'Python Programming'));
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('Elite learner opens every topic', str_contains(get(sm_url('lesson', 'middle-school', 'mathematics', $subj['topics'][6]['code']))['body'], 'Worked example'));
     check('Elite learner opens every module', str_contains(get('/learn/techkids/course?slug=web-design&m=5')['body'], 'Quick quiz'));
     check('demo progress shows mastered topics', str_contains(get(sm_url('subject', 'middle-school', 'mathematics'))['body'], 'topics mastered'));
@@ -608,8 +608,8 @@ if (db_available()) {
     check('practised questions become review cards (right answers move up a box)', (int) db_one('SELECT COUNT(*) AS n FROM sm_srs_cards WHERE learner_id = ? AND box >= 2', [$prof['id']])['n'] >= 5);
 
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-    $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
     $r = submit('/learn/studymate/roadmap', '/handlers/studymate-roadmap-create', ['subject' => 'middle-school/basic-science']);
     check('Elite learner makes a roadmap', str_contains($p = get('/learn/studymate/roadmap')['body'], 'Your roadmap is ready.') && str_contains($p, 'Basic Science') && str_contains($p, 'Next'));
     $t = sm_subject('middle-school', 'basic-science')['topics'][2];
@@ -636,8 +636,8 @@ if (db_available()) {
     check('a Free learner cannot start a mock', db_one('SELECT 1 AS x FROM ep_cbt_sessions WHERE learner_id = ?', [$free['id']]) === null);
 
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-    $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $demo = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
     db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$demo['id']]);   // a clean start
     $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     $sid = (string) (preg_match('/session=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
@@ -674,7 +674,7 @@ if (db_available()) {
 if (db_available()) {
     echo "MindGames: chess, puzzles, Q-Maths\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('MindGames hub offers chess, puzzles and Q-Maths', str_contains($h = get('/play')['body'], 'Chess puzzles') && str_contains($h, 'Q-Maths Quest') && str_contains($h, 'Coming with'));
     $r = submit('/play/chess', '/handlers/chess-new', ['level' => 1, 'color' => 'w']);
     $gid = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
@@ -686,7 +686,7 @@ if (db_available()) {
     submit("/play/chess/game?id=$gid", '/handlers/chess-move', ['id' => $gid, 'move' => 'e4e6']);
     check('an illegal move is refused', str_contains(get("/play/chess/game?id=$gid")['body'], 'That move isn’t allowed') && count(explode(' ', db_one('SELECT moves FROM mg_game_states WHERE game_id = ?', [$gid])['moves'])) === 2);
     db_exec("UPDATE mg_game_states SET fen = '6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 30' WHERE game_id = ?", [$gid]);   // a won position for the test
-    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']])['id'];
+    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']])['id'];
     $before = (float) (db_one('SELECT rating FROM mg_ratings WHERE learner_id = ? AND pool = ?', [$demoId, MG_CHESS_POOL])['rating'] ?? 1000);
     submit("/play/chess/game?id=$gid", '/handlers/chess-move', ['id' => $gid, 'move' => 'd1d8']);
     check('checkmate wins the game and raises the rating', str_contains(get("/play/chess/game?id=$gid")['body'], 'Checkmate — you won!')
@@ -721,8 +721,8 @@ if (db_available()) {
 if (db_available()) {
     echo "Library, projects and portfolio\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']])['id'];
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $demoId = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']])['id'];
     db_exec("DELETE p FROM rs_reading_progress p JOIN rs_items i ON i.id = p.item_id WHERE p.learner_id = ? AND i.slug = 'sample-jss1-maths-workbook'", [$demoId]);
     check('the library lists the workbook added for the learner', str_contains($l = get('/library')['body'], 'JSS 1 Mathematics eWorkbook') && !str_contains($l, 'Partner coding robot kit'));
     check('the reader opens chapter 1 with try-it answers', str_contains($r = get('/library/read?item=sample-jss1-maths-workbook')['body'], 'Whole numbers and place value') && str_contains($r, 'Show the answer'));
@@ -767,7 +767,7 @@ if (db_available()) {
     $topic = sm_subject('middle-school', 'mathematics')['topics'][0];
     $ref = 'middle-school/mathematics/' . $topic['code'];
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('a plan starts from a StudyMate topic, drafted from the lesson', str_contains($d = get('/teach/lesson-plans?from=' . rawurlencode($ref))['body'], 'Drafted from the StudyMate lesson')
         && str_contains($d, 'Exit ticket') && str_contains($d, e($topic['title'])));
     $draft = en_lp_from_topic('middle-school', 'mathematics', $topic['code']);
@@ -780,7 +780,7 @@ if (db_available()) {
     submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'share', 'topic' => "Smoke plan $run", 'minutes' => 40, 'class_level' => 'middle-school', 'subject' => 'mathematics'] + $draft['body']);
     check('resources list worksheets for every lesson topic', str_contains($res = get('/teach/resources?level=middle-school&kind=worksheet')['body'], e(t('teach.res_worksheet_title', ['topic' => $topic['title']]))));
     check('a worksheet prints questions with an answer page', str_contains($w = get('/teach/resources?ws=' . rawurlencode($ref))['body'], 'Answers') && str_contains($w, 'page-break') && str_contains($w, e($topic['practice'][0]['q'])));
-    $cls = classes_for(auth_find_user_by_email('teacher@demo.iqskool.test')['id']);
+    $cls = classes_for(auth_find_user_by_email('teacher@demo.iqskool.com')['id']);
     if ($cls !== []) {
         submit('/teach/resources?ws=' . rawurlencode($ref), '/handlers/resource-assign', ['ref' => $ref, 'class_id' => $cls[0]['id']]);
         $aid = db_one('SELECT id FROM cls_assignments WHERE class_id = ? AND ref = ? ORDER BY created_at DESC LIMIT 1', [$cls[0]['id'], $ref]);
@@ -790,12 +790,12 @@ if (db_available()) {
         }
     }
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('a tutor finds the shared plan in resources', str_contains(get('/teach/resources?q=' . rawurlencode("Smoke plan $run"))['body'], "Smoke plan $run")
         && str_contains(get("/teach/resources?plan=$lp")['body'], 'Learning objectives'));
     check('a tutor can’t edit someone else’s plan', str_contains(get("/teach/lesson-plans?id=$lp")['body'], 'couldn’t find that lesson plan'));
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'delete']);
     check('deleting a plan removes it from resources too', db_one('SELECT 1 AS x FROM en_lesson_plans WHERE id = ?', [$lp]) === null
         && db_one('SELECT status FROM en_resources WHERE ref = ?', [$lp])['status'] === 'removed');
@@ -818,17 +818,17 @@ if (db_available()) {
     $phone = '+23490' . str_pad((string) random_int(0, 99999999), 8, '0', STR_PAD_LEFT);
     $local = '0' . substr($phone, 4);
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     submit('/verify-phone', '/handlers/verify-phone', ['action' => 'start', 'phone' => 'not a number']);
     check('invalid phone numbers are refused', str_contains(get('/verify-phone')['body'], 'Enter a valid phone number'));
     submit('/verify-phone', '/handlers/verify-phone', ['action' => 'start', 'phone' => $local]);
     $code = $smsCode($phone);
     check('a 6-digit code is texted (local 080… numbers become +234)', $code !== null);
     submit('/verify-phone', '/handlers/verify-phone', ['action' => 'confirm', 'code' => $code === '000000' ? '111111' : '000000']);
-    check('a wrong code does not verify the number', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.test')['id']) !== $phone);
+    check('a wrong code does not verify the number', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.com')['id']) !== $phone);
     submit('/verify-phone', '/handlers/verify-phone', ['action' => 'confirm', 'code' => (string) $code]);
-    check('the right code verifies the number (stored encrypted)', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.test')['id']) === $phone
-        && db_one('SELECT phone_enc FROM acc_users WHERE email = ?', ['parent@demo.iqskool.test'])['phone_enc'] !== $phone);
+    check('the right code verifies the number (stored encrypted)', auth_phone_of(auth_find_user_by_email('parent@demo.iqskool.com')['id']) === $phone
+        && db_one('SELECT phone_enc FROM acc_users WHERE email = ?', ['parent@demo.iqskool.com'])['phone_enc'] !== $phone);
     fresh_session();
     get('/login?with=phone');
     submit('/login?with=phone', '/handlers/login-phone', ['action' => 'start', 'phone' => '+2349099999999']);
@@ -838,10 +838,10 @@ if (db_available()) {
     $code = $smsCode($phone);
     $r = submit('/login?with=phone', '/handlers/login-phone', ['action' => 'verify', 'code' => (string) $code]);
     check('parent signs in with a code sent to the verified phone', str_contains((string) $r['location'], '/parent'), (string) $r['location']);
-    db_exec('UPDATE acc_users SET phone_enc = NULL, phone_hash = NULL, phone_verified_at = NULL WHERE email = ?', ['parent@demo.iqskool.test']);   // local test data only
+    db_exec('UPDATE acc_users SET phone_enc = NULL, phone_hash = NULL, phone_verified_at = NULL WHERE email = ?', ['parent@demo.iqskool.com']);   // local test data only
 
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $r = submit('/teach/classes', '/handlers/class-create', ['org_id' => '9018cd13-4567-5ccd-aefe-ab505e34eea2', 'name' => "Smoke class $run", 'class_level' => 'elementary']);
     preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $cm);
     $classId = $cm[1] ?? '';
@@ -873,7 +873,7 @@ if (db_available()) {
     echo "Assignments and rewards\n";
     $topic = sm_subject('elementary', 'mathematics')['topics'][0];
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     submit("/teach/assignments?class=$classId", '/handlers/assignment-create', ['class_id' => $classId, 'work' => 'studymate:elementary/mathematics/' . $topic['code'], 'due_on' => gmdate('Y-m-d', time() + 7 * 86400), 'note' => "Smoke note $run"]);
     check('teacher sets an assignment for the class', str_contains($p = get("/teach/assignments?class=$classId")['body'], "Smoke note $run") && str_contains($p, '0 of 1 done'));
     submit("/teach/assignments?class=$classId", '/handlers/assignment-create', ['class_id' => $classId, 'work' => 'studymate:no/such/topic']);
@@ -892,7 +892,7 @@ if (db_available()) {
         return gm_total_xp($ife['id']) === $before;
     })());
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('teacher sees the result', str_contains($p = get("/teach/assignments?class=$classId")['body'], '1 of 1 done') && str_contains($p, '100%'));
     db_exec("UPDATE cls_classes SET status = 'archived' WHERE id = ?", [$classId]);   // local test data only
 }
@@ -951,10 +951,10 @@ if (db_available()) {
     submit('/account/privacy', '/handlers/account-delete-request', ['action' => 'cancel']);
     check('deletion can be cancelled', db_one('SELECT deletion_due_at FROM acc_users WHERE id = ?', [$uid])['deletion_due_at'] === null);
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('the teacher home shows classes, assignments and growth', str_contains($t = get('/teach')['body'], 'Your teaching') && str_contains($t, 'My classes') && str_contains($t, 'CPD hours'));
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('the school home shows counts and staff', str_contains($sch = get('/school')['body'], 'Your school') && (str_contains($sch, 'Learners in classes') || str_contains($sch, 'administrator of a school')));
 }
 
@@ -962,7 +962,7 @@ if (db_available()) {
 if (paystack_mode() === 'mock') {
     echo "Billing operations\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     $ada = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
     $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada]]);
     $ret = (string) pay_redirect($r['location']);
@@ -985,13 +985,13 @@ if (paystack_mode() === 'mock') {
     $vatRow = db_one('SELECT subtotal_minor, tax_minor, total_minor FROM bil_invoices WHERE id = ?', [$inv['id']]);
     check('the invoice records the 7.5% VAT included in the price', (int) $vatRow['tax_minor'] === billing_vat_included((int) $vatRow['total_minor'])
         && (int) $vatRow['subtotal_minor'] + (int) $vatRow['tax_minor'] === (int) $vatRow['total_minor'] && str_contains($dl['body'], 'Includes VAT (7.5%)'));
-    $other = db_one("SELECT id FROM bil_invoices WHERE buyer_user_id <> ? AND status = 'paid' LIMIT 1", [auth_find_user_by_email('parent@demo.iqskool.test')['id']]);
+    $other = db_one("SELECT id FROM bil_invoices WHERE buyer_user_id <> ? AND status = 'paid' LIMIT 1", [auth_find_user_by_email('parent@demo.iqskool.com')['id']]);
     $dl2 = $other ? http('POST', "$base/handlers/invoice-download", ['_csrf' => $cm[1] ?? '', 'invoice' => $other['id']]) : ['body' => ''];
     check('someone else’s receipt cannot be downloaded', !str_contains($dl2['body'], '<!doctype html>'));
     $end = (string) $sub['current_period_end'];
     billing_send_renewal_reminders(gmdate('Y-m-d H:i:s', strtotime("$end UTC") - 10 * 86400));
     $row = db_one('SELECT reminded_14_at, reminded_3_at FROM bil_subscriptions WHERE id = ?', [$sub['id']]);
-    check('the 14-day renewal reminder is emailed once', $row['reminded_14_at'] !== null && $row['reminded_3_at'] === null && mail_link('parent@demo.iqskool.test', '/account/billing') !== null);
+    check('the 14-day renewal reminder is emailed once', $row['reminded_14_at'] !== null && $row['reminded_3_at'] === null && mail_link('parent@demo.iqskool.com', '/account/billing') !== null);
     $again = db_one('SELECT reminded_14_at FROM bil_subscriptions WHERE id = ?', [$sub['id']])['reminded_14_at'];
     billing_send_renewal_reminders(gmdate('Y-m-d H:i:s', strtotime("$end UTC") - 9 * 86400));
     check('re-running does not send it again', db_one('SELECT reminded_14_at FROM bil_subscriptions WHERE id = ?', [$sub['id']])['reminded_14_at'] === $again);
@@ -1027,10 +1027,10 @@ function staff_sign_in(string $email): void
 }
 if ($localSite) {
     echo "Admin and finance consoles\n";
-    staff_sign_in('finance@demo.iqskool.test');
+    staff_sign_in('finance@demo.iqskool.com');
     check('finance staff cannot open admin pages', get('/admin/users')['status'] === 403);
     check('the finance home shows revenue and failed payments', str_contains($fin = get('/finance')['body'], 'Finance overview') && str_contains($fin, 'Monthly plan revenue'));
-    $parentDemo = auth_find_user_by_email('parent@demo.iqskool.test')['id'];
+    $parentDemo = auth_find_user_by_email('parent@demo.iqskool.com')['id'];
     $paid = db_one("SELECT i.id, i.number FROM bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.status = 'succeeded'
                 WHERE i.buyer_user_id = ? AND i.status = 'paid' AND i.total_minor > 200000 ORDER BY i.paid_at DESC LIMIT 1", [$parentDemo]);
     if ($paid !== null) {
@@ -1045,7 +1045,7 @@ if ($localSite) {
         check('a refund above what was paid is refused', db_one('SELECT COUNT(*) AS n FROM bil_refunds WHERE reason = ?', ['too much'])['n'] == 0);
         submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '500', 'reason' => "Smoke test $run to reject"]);
     }
-    staff_sign_in('admin@demo.iqskool.test');
+    staff_sign_in('admin@demo.iqskool.com');
     check('the admin home shows queues and health', str_contains($ad = get('/admin')['body'], 'Queues by team') && str_contains($ad, 'Health'));
     if ($paid !== null) {
         submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
@@ -1070,7 +1070,7 @@ if ($localSite) {
     file_put_contents($jar, $adminJar);
     submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'unlock']);
     check('unlocking restores the account', auth_find_user($runParent['id'])['status'] === 'active');
-    $me = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
+    $me = auth_find_user_by_email('admin@demo.iqskool.com')['id'];
     submit('/admin/users?id=' . $me, '/handlers/admin-user-update', ['id' => $me, 'action' => 'revoke', 'role' => 'admin']);
     check('an admin cannot remove their own admin role', in_array('admin', auth_user_roles($me), true));
     $school = db_one("SELECT o.id FROM org_organizations o WHERE o.type = 'school' ORDER BY o.created_at LIMIT 1");
@@ -1111,7 +1111,7 @@ if ($localSite) {
 if ($localSite) {
     echo "Safeguarding and support\n";
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('learners see "Report a concern" on their home', str_contains(get('/learn')['body'], 'Report a concern'));
     $r = submit('/learn', '/handlers/safety-report', ['return' => '/learn', 'category' => 'bullying', 'target_type' => 'other', 'details' => "Smoke $run: unkind messages in a game"]);
     $kidReport = db_one('SELECT * FROM sg_reports WHERE details = ?', ["Smoke $run: unkind messages in a game"]);
@@ -1120,27 +1120,27 @@ if ($localSite) {
     check('reports need detail for "something else" and never redirect off-site', !str_contains((string) $r['location'], 'evil.example'));
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
-    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.test')['id'];
+    $tutorId = auth_find_user_by_email('tutor@demo.iqskool.com')['id'];
     submit('/parent', '/handlers/safety-report', ['return' => '/parent', 'category' => 'grooming', 'target_type' => 'user', 'target_id' => $tutorId, 'details' => "Smoke $run: asked for a private number"]);
     $urgent = db_one('SELECT r.*, c.status AS case_status FROM sg_reports r LEFT JOIN sg_cases c ON c.id = r.case_id WHERE r.details = ?', ["Smoke $run: asked for a private number"]);
     check('an adult’s grooming report is urgent with an escalated case and a 1-hour target', $urgent !== null && $urgent['risk_level'] === 'urgent' && $urgent['case_status'] === 'escalated'
         && strtotime($urgent['due_at'] . ' UTC') - strtotime($urgent['created_at'] . ' UTC') <= 3601);
-    check('the safeguarding team is paged by email', mail_link('safeguarding@demo.iqskool.test', '/safeguarding/reports?id=' . $urgent['id']) !== null);
-    staff_sign_in('support@demo.iqskool.test');
+    check('the safeguarding team is paged by email', mail_link('safeguarding@demo.iqskool.com', '/safeguarding/reports?id=' . $urgent['id']) !== null);
+    staff_sign_in('support@demo.iqskool.com');
     check('support staff cannot open safeguarding pages', get('/safeguarding')['status'] === 403);
     $tid = site_create_ticket('support', ['name' => "Ada $run", 'email' => "ada.$run@example.test", 'subject' => "Smoke $run cannot sign in", 'message' => 'I never got the email.']);
     check('the desk lists new tickets', str_contains(get('/support')['body'], "Smoke $run cannot sign in"));
     submit('/support?id=' . $tid, '/handlers/support-reply', ['ticket' => $tid, 'macro' => 'verify_email', 'body' => '', 'status' => 'pending']);
     $t = sup_ticket($tid);
     check('a canned reply is sent and the ticket waits for the customer', $t['status'] === 'pending' && count($t['messages']) === 1 && str_contains($t['messages'][0]['body'], 'verification link')
-        && $t['assigned_to'] === auth_find_user_by_email('support@demo.iqskool.test')['id']);
+        && $t['assigned_to'] === auth_find_user_by_email('support@demo.iqskool.com')['id']);
     submit('/support?id=' . $tid, '/handlers/support-reply', ['ticket' => $tid, 'body' => 'Checked: email bounced once.', 'internal' => '1', 'status' => 'closed']);
     $t = sup_ticket($tid);
     check('internal notes are kept and not emailed', (int) $t['messages'][1]['internal'] === 1 && $t['status'] === 'closed' && str_contains(get('/support?id=' . $tid)['body'], 'Internal note'));
     check('account look-up is read-only and recorded', str_contains(get('/support/users?q=' . rawurlencode($parent))['body'], 'Two-step verification')
         && db_one("SELECT 1 AS x FROM aud_audit_log WHERE action = 'support.lookup' AND at > UTC_TIMESTAMP() - INTERVAL 5 MINUTE") !== null);
     check('school onboarding and help articles open', get('/support/schools')['status'] === 200 && str_contains(get('/support/help-articles')['body'], 'How does IQSkool keep children safe?'));
-    staff_sign_in('safeguarding@demo.iqskool.test');
+    staff_sign_in('safeguarding@demo.iqskool.com');
     $q = get('/safeguarding')['body'];
     check('the queue shows urgent reports first with timers', str_contains($q, 'Safeguarding queue') && strpos($q, 'An adult is asking for private contact') < strpos($q, 'Bullying or unkind messages') && str_contains($q, 'Due in'));
     $rid = $urgent['id'];
@@ -1171,7 +1171,7 @@ if ($localSite) {
 // 21. Foundation extras: two-child family on the Family bundle, consent trail, Termii delivery reports
 echo "Family household, consent trail, SMS delivery reports\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 $fh = get('/parent')['body'];
 check('the two-child demo family sees both children with their bands', str_contains($fh, 'Chidi') && str_contains($fh, 'Zainab') && str_contains($fh, 'Junior Builders') && str_contains($fh, 'Teen Innovators'));
 check('both children are on the Family plan, ending soon', learner_plan(db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Zainab' AND user_id IS NULL")['id'])['product'] === 'bulk.family'
@@ -1195,8 +1195,8 @@ function api_get(string $path, string $token): array
     return ['status' => $status, 'body' => $body, 'json' => json_decode($body, true)];
 }
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-$famId = auth_find_user_by_email('family@demo.iqskool.test')['id'];
+submit('/login', '/handlers/login', ['email' => 'family@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$famId = auth_find_user_by_email('family@demo.iqskool.com')['id'];
 notify_in_app('user', $famId, 'support', "Smoke $run: hello from IQSkool", 'Test message', '/account/billing');
 $nc = get('/notifications')['body'];
 check('the notification centre lists new messages with an unread count', str_contains($nc, "Smoke $run: hello from IQSkool") && str_contains($nc, 'unread') && str_contains(get('/parent')['body'], 'topbar__count'));
@@ -1216,14 +1216,14 @@ $tid = db_one('SELECT id FROM acc_api_tokens WHERE name = ?', ["Smoke $run"])['i
 submit('/account/api-tokens', '/handlers/api-token-save', ['action' => 'revoke', 'id' => $tid]);
 check('a revoked token stops working at once', api_get('/api/v1/notifications', $tok)['status'] === 401);
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('learners have a notification centre too', get('/notifications')['status'] === 200);
 
 // 23. Admin configuration pages (steps 2.3, 2.4, 2.7, L.1) — last, because it erases this run's parent account
 if ($localSite) {
     echo "Admin configuration pages\n";
-    staff_sign_in('admin@demo.iqskool.test');
-    $adminId = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
+    staff_sign_in('admin@demo.iqskool.com');
+    $adminId = auth_find_user_by_email('admin@demo.iqskool.com')['id'];
     $before = notify_unread_count(['id' => $adminId, 'is_child' => false]);
     submit('/admin/broadcasts', '/handlers/admin-broadcast', ['action' => 'create', 'title' => "Smoke $run: staff update", 'body' => 'Test broadcast', 'audience' => 'staff', 'when' => '']);
     check('a broadcast sent now reaches the audience’s notification centre', notify_unread_count(['id' => $adminId, 'is_child' => false]) > $before
@@ -1265,7 +1265,7 @@ if ($localSite) {
 // 24. Authoring studio (step 1.1): write, review by a second author, publish into StudyMate; skills, labs, catalogue
 echo "Authoring studio\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('the author home shows drafts and the review queue', str_contains(get('/author')['body'], 'Authoring studio'));
 $freeTopic = null;
 $studioSubject = null;
@@ -1291,7 +1291,7 @@ if ($freeTopic !== null) {
     submit('/author/lessons?id=' . $les['id'], '/handlers/content-approve', ['kind' => 'lesson', 'id' => $les['id'], 'decision' => 'approve']);
     check('an author can’t approve their own work', db_one('SELECT status FROM cnt_lessons WHERE id = ?', [$les['id']])['status'] === 'review');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'editor@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'editor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('the second author sees it in their review queue', str_contains(get('/author')['body'], "Smoke $run lesson"));
     submit('/author/items?id=' . $itm['id'], '/handlers/content-approve', ['kind' => 'item', 'id' => $itm['id'], 'decision' => 'changes', 'note' => '']);
     check('asking for changes needs a note', db_one('SELECT status FROM cnt_items WHERE id = ?', [$itm['id']])['status'] === 'review');
@@ -1299,7 +1299,7 @@ if ($freeTopic !== null) {
     submit('/author/items?id=' . $itm['id'], '/handlers/content-approve', ['kind' => 'item', 'id' => $itm['id'], 'decision' => 'approve']);
     check('a second author publishes both', db_one('SELECT status FROM cnt_lessons WHERE id = ?', [$les['id']])['status'] === 'published' && db_one('SELECT status FROM cnt_items WHERE id = ?', [$itm['id']])['status'] === 'published');
     fresh_session();
-    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     [$lv, $sj] = cnt_split_subject($studioSubject);
     $lp = get("/learn/studymate/lesson?level=$lv&subject=$sj&topic=$freeTopic");
     [, $liveTopic] = sm_topic(cnt_overlay_subject(sm_subject_raw($lv, $sj)), $freeTopic);
@@ -1310,7 +1310,7 @@ if ($freeTopic !== null) {
     db_exec('DELETE FROM cnt_items WHERE id = ?', [$itm['id']]);
 }
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 submit('/author/skills?subject=middle-school/basic-science', '/handlers/content-save-draft', ['kind' => 'skill', 'subject' => 'middle-school/basic-science', 'code' => "SMOKE.A$run", 'title' => 'Smoke skill A']);
 submit('/author/skills?subject=middle-school/basic-science', '/handlers/content-save-draft', ['kind' => 'skill', 'subject' => 'middle-school/basic-science', 'code' => "SMOKE.B$run", 'title' => 'Smoke skill B']);
 $sa = db_one('SELECT id FROM cur_skills WHERE code = ?', [strtoupper("SMOKE.A$run")])['id'] ?? '';
@@ -1336,15 +1336,15 @@ submit('/author/ebooks?new=1', '/handlers/author-catalog-save', ['kind' => 'eboo
     'category_code' => db_one('SELECT code FROM rs_categories LIMIT 1')['code'], 'format' => 'pdf', 'audience' => 'learner', 'min_age' => '8', 'max_age' => '11', 'licence' => 'iqskool']);
 $bk = db_one('SELECT id, status, author_user_id, ownership FROM rs_items WHERE slug = ?', ["smoke-$run-book"]);
 submit('/author/ebooks', '/handlers/author-catalog-save', ['kind' => 'ebook', 'action' => 'submit', 'id' => $bk['id'] ?? '']);
-check('an author drafts an eBook (IQSkool-owned) and sends it to admins', $bk !== null && $bk['ownership'] === 'own' && $bk['author_user_id'] === auth_find_user_by_email('author@demo.iqskool.test')['id']
+check('an author drafts an eBook (IQSkool-owned) and sends it to admins', $bk !== null && $bk['ownership'] === 'own' && $bk['author_user_id'] === auth_find_user_by_email('author@demo.iqskool.com')['id']
     && db_one('SELECT status FROM rs_items WHERE id = ?', [$bk['id']])['status'] === 'in_review');
 db_exec('DELETE FROM rs_items WHERE id = ?', [$bk['id']]);
 
 // 25. Leagues, tournaments, Q-Code, word tiles, Q-Lang (steps 1.4, 2.2, 3.3) — the demo learner is 14 (leagues apply)
 echo "Leagues, tournaments and more MindGames\n";
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-$tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
 $lg = get('/play/leagues')['body'];
 check('a 14-year-old is placed in a weekly league with first names only', str_contains($lg, 'Bronze league') || str_contains($lg, 'Silver league') || str_contains($lg, 'Gold league') || str_contains($lg, 'Diamond league'));
 check('they are a member of exactly one league this week', (int) db_one('SELECT COUNT(*) AS n FROM gm_league_members WHERE learner_id = ? AND week = ?', [$tolu['id'], gm_week()])['n'] === 1);
@@ -1386,14 +1386,14 @@ check('a Q-Lang round is checked on the server and the draft deck is labelled', 
 
 // 26. Labs, study helper, code lab, Olympiad (steps 1.2, 1.3, 2.3, 3.1) — Tolu (14, Elite) and her parent
 echo "Labs, study helper, code lab and Olympiad\n";
-$toluUser = auth_find_user_by_email('learner@demo.iqskool.test');
+$toluUser = auth_find_user_by_email('learner@demo.iqskool.com');
 $tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [$toluUser['id']]);
 $aiConsent = consent_active((string) $tolu['id'], 'ai_helper');
 if ($aiConsent !== null) {
     consent_revoke((string) $aiConsent['id'], (string) $toluUser['id']);   // test only: start with the helper's questions off
 }
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('labs for the learner’s level are listed', str_contains($lb = get('/learn/studymate/labs')['body'], 'Reading a straight-line graph') && !str_contains($lb, 'Shade three quarters'));
 submit('/learn/studymate/labs?lab=straight-line-graph', '/handlers/lab-check', ['lab' => 'straight-line-graph', 'answer' => '5', 'return' => '/learn/studymate/labs?lab=straight-line-graph']);
 check('a lab answer is checked on the server', str_contains(get('/learn/studymate/labs?lab=straight-line-graph')['body'], 'That’s right'));
@@ -1409,12 +1409,12 @@ $hp = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic . '&q
 check('the helper gives hints without the answer, and asks for a guardian before questions', str_contains($hp, 'Hint 2 of 3') && str_contains($hp, 'a parent or guardian needs to switch it on')
     && !str_contains($hp, (string) $hsub['topics'][0]['practice'][0]['explain']));
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 check('the guardian sees the study-helper switch for a 12–17-year-old', str_contains(get('/parent/children')['body'], 'Study helper questions'));
 submit('/parent/children', '/handlers/parent-ai-helper', ['child' => $tolu['id'], 'on' => '1']);
 check('the guardian switches questions on (recorded as consent)', consent_active((string) $tolu['id'], 'ai_helper') !== null);
 fresh_session();
-submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
 submit('/learn/studymate/helper?subject=basic-science&topic=' . $htopic, '/handlers/ai-helper', ['subject' => 'basic-science', 'topic' => $htopic, 'text' => 'Can you explain this? My email is tolu@example.com']);
 $hc = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic)['body'];
 check('a question gets a guided reply and personal details are removed', str_contains($hc, 'What do you think the next step is?') || str_contains($hc, 'Which part feels tricky?'));

@@ -8,7 +8,7 @@
 | Ages | 10–18 (shown to learners in this range; band-adapted UI) |
 | Plan | Included in **Pro** (₦4,500/month); taster lessons free |
 | Duration | About 10 weeks at 2–3 sessions a week |
-| Runtime | Sandboxed iframe (HTML/CSS/JS) on iqskoolusercontent.com |
+| Runtime | Sandboxed iframe (HTML/CSS/JS) on usercontent.iqskool.com |
 | Certificate | IQSkool TechKids certificate (verifiable) on passing the final project |
 
 ## Learning outcomes

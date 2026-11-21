@@ -80,7 +80,7 @@
         "test": "Run PHPUnit",
         "lint": "php -l every PHP file",
         "check": "Lint, architecture check, scaffold check and tests (what CI runs before the database jobs)",
-        "totp": "LOCAL ONLY: print the 2FA code for a demo staff account, e.g. composer totp -- admin@demo.iqskool.test",
+        "totp": "LOCAL ONLY: print the 2FA code for a demo staff account, e.g. composer totp -- admin@demo.iqskool.com",
         "mail:last": "LOCAL ONLY: show the newest email from storage/mail (MAIL_DRIVER=log)",
         "user:create": "Create an invited account, e.g. composer user:create -- --email=a@b.com --name=\"Ada\" --role=staff --staff=admin",
         "env": "Create .env from .env.example with a random APP_KEY (no database needed)",

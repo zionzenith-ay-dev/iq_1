@@ -3,13 +3,13 @@
 -- File:    database/seeds/demo/household_two_children.sql
 -- Step:    0.4 demo data · 0.9 billing (docs/a0_dev.md)
 --
--- family@demo.iqskool.test (Bola Family, password IQSkool-Demo-2026) looks after Chidi (10, Junior Builders, PIN 4826)
+-- family@demo.iqskool.com (Bola Family, password IQSkool-Demo-2026) looks after Chidi (10, Junior Builders, PIN 4826)
 -- and Zainab (14, Teen Innovators, pictures lion, moon, star, football). Both are covered by one Family bundle bought
 -- for 6 months that ends in about 10 days — so the parent home, billing page, renewal reminders and the finance
 -- "plans ending in 14 days" figure all have something to show. The invoice, payment and ledger balance like a real
 -- checkout. Dates are relative to the seed run. Load with: php scripts/db-seed.php --demo
 
-INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('a22dba31-dbc3-5046-aa7b-b0536b483b0d', 'family@demo.iqskool.test', 'Bola Family', 'NG', NULL, NULL, 'guardian', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
+INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('a22dba31-dbc3-5046-aa7b-b0536b483b0d', 'family@demo.iqskool.com', 'Bola Family', 'NG', NULL, NULL, 'guardian', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
 INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('a22dba31-dbc3-5046-aa7b-b0536b483b0d', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash), failed_attempts = 0, locked_until = NULL;
@@ -37,7 +37,7 @@ INSERT INTO acc_learner_logins (learner_id, org_id, method, secret_hash) VALUES
   ON DUPLICATE KEY UPDATE method = VALUES(method), secret_hash = VALUES(secret_hash), failed_attempts = 0, locked_until = NULL;
 
 -- Family bundle, 6 months (₦40,500), paid 172 days ago: one header line with the price, one ₦0 line per child.
-INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES ('9c63e68b-fc80-52d5-ba2d-f41c47056a3a', 'family@demo.iqskool.test', 'Bola Family') ON DUPLICATE KEY UPDATE billing_name = VALUES(billing_name);
+INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES ('9c63e68b-fc80-52d5-ba2d-f41c47056a3a', 'family@demo.iqskool.com', 'Bola Family') ON DUPLICATE KEY UPDATE billing_name = VALUES(billing_name);
 INSERT INTO bil_invoices (id, org_id, buyer_user_id, number, status, currency, subtotal_minor, total_minor, checkout_ref, issued_at, paid_at) VALUES ('ad9a1b2b-95ea-584d-afe3-7ebba8c59245', '9c63e68b-fc80-52d5-ba2d-f41c47056a3a', 'a22dba31-dbc3-5046-aa7b-b0536b483b0d', 'IQS-DEMO-000002', 'paid', 'NGN', 4050000, 4050000, 'iqs_demo_family_bundle', DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 172 DAY), DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 172 DAY))
   ON DUPLICATE KEY UPDATE status = 'paid', issued_at = VALUES(issued_at), paid_at = VALUES(paid_at);
 INSERT INTO bil_invoice_lines (id, invoice_id, description, item_type, item_ref, learner_id, term_months, quantity, unit_amount_minor, amount_minor, price_id, fulfilled_at) VALUES

@@ -76,8 +76,8 @@ final class ProfileFunctionsTest extends TestCase
         if (!db_available()) {
             $this->markTestSkipped('Database not available');
         }
-        $parent = auth_find_user_by_email('parent@demo.iqskool.test');
-        $other = auth_find_user_by_email('teacher@demo.iqskool.test');
+        $parent = auth_find_user_by_email('parent@demo.iqskool.com');
+        $other = auth_find_user_by_email('teacher@demo.iqskool.com');
         $this->assertNotNull($parent, 'demo data loaded');
         $r = child_add($parent['id'], ['name' => 'Unit Kid', 'birth_year' => (int) gmdate('Y') - 7, 'birth_month' => 1, 'method' => 'pin', 'pin' => '3851', 'consent' => '1']);
         $this->assertTrue($r['ok'], json_encode($r['errors'] ?? []));

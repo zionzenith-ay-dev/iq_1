@@ -47,7 +47,7 @@ Create `/srv/iqskool/{releases,shared}`, deploy as in [deployment.md §3](./depl
 ```nginx
 server {
     listen 443 ssl http2;
-    server_name iqskool.example;
+    server_name iqskool.com www.iqskool.com;
     root /srv/iqskool/current/public;
     location ~ /[._] { return 404; }    # partials and dotfiles
     location = /sitemap.xml { rewrite ^ /sitemap.xml.php last; }

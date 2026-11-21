@@ -11,7 +11,7 @@ test('learner builds a page in the code lab and shares it to the portfolio', asy
   const title = `My E2E page ${runId()}`;
   let alerted = false;
   page.on('dialog', async (d) => { alerted = true; await d.dismiss(); });
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
 
   await page.goto('/learn/techkids/lab?new=1');
   await page.locator('form[action="/handlers/tk-lab-save"] input[name=title]').fill(title);

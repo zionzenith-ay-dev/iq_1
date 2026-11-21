@@ -10,10 +10,10 @@ const { signIn, php, acceptDialogs } = require('./helpers');
 
 test('learner sits a BECE mock in the CBT simulator and reads the report', async ({ page }) => {
   // Test set-up: close any sitting left open by an earlier run, so this run starts a new one.
-  php(`$p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+  php(`$p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
     db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$p['id']]);`);
   acceptDialogs(page);
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
 
   await page.goto('/learn/examprep/mocks?exam=bece');
   await page.locator('form[action="/handlers/examprep-cbt-start"] button[type=submit]').first().click();

@@ -14,7 +14,7 @@
 | CSRF | State changes | Token on every form and JSON write |
 | Payment fraud / webhook spoofing | Revenue | Signature check, store raw, server-to-server verification, idempotency |
 | Untrusted learner code | Servers | isolate sandboxes in gVisor, no network, limits, separate subnet |
-| User HTML/JS (TechKids web labs) | App origin | Served only from `iqskoolusercontent.com` in a sandboxed iframe |
+| User HTML/JS (TechKids web labs) | App origin | Served only from `usercontent.iqskool.com` in a sandboxed iframe |
 | AI prompt injection / data exfiltration | Learner data | Self-hosted only, no egress, input/output guards, pseudonymous IDs |
 | Insider misuse | Learner data | Least privilege, audited access, break-glass, quarterly access review |
 | Ransomware / data loss | Database | Encrypted off-site backups, monthly restore tests |

@@ -488,7 +488,7 @@ More courses are added as data, without code changes. Content folders: `content/
 |---|---|---|
 | Blockly, Scratch | Browser | Zero server cost, works offline |
 | Python (beginner–intermediate) | **Pyodide** in a Web Worker | Offline-capable, no server load |
-| HTML/CSS/JS | Sandboxed `iframe` (`sandbox`, CSP, separate origin `run.iqskoolusercontent.com`) | Instant preview, isolated from the app origin |
+| HTML/CSS/JS | Sandboxed `iframe` (`sandbox`, CSP, separate origin `run.usercontent.iqskool.com`) | Instant preview, isolated from the app origin |
 | Python (data science), Node, Java, C++, SQL | **Code Runner service**: gVisor/Firecracker micro-VMs, no network, CPU/mem/time/output limits, read-only base images | Untrusted code, heavier libraries, official grading |
 | Notebooks (Data Science/ML) | Ephemeral JupyterLite (browser) → server kernels for Genius tier | Cost control by tier |
 
@@ -969,7 +969,7 @@ A home-feed ranker across modules combines due SRS reviews, roadmap next steps, 
 - **AppSec:** SAST (Semgrep), dependency scanning (Dependabot / OSV), container scanning (Trivy), DAST on staging, signed images (cosign), SBOMs.
 - **Runtime:** WAF, rate limiting per IP / account / learner, Turnstile on signups, anomaly detection on logins.
 - **Sandbox security:** code runner VMs have no network, ephemeral filesystems, seccomp, cgroups limits, and are separated from core VPC subnets.
-- **Content isolation:** user-generated HTML/JS is served only from a separate registrable domain (`iqskoolusercontent.com`).
+- **Content isolation:** user-generated HTML/JS is served only from its own origin, `usercontent.iqskool.com`, in a sandboxed iframe without `allow-same-origin`. The app's cookies are host-only (no `Domain` attribute), so they never reach that subdomain; every IQSkool address stays under `iqskool.com`.
 - **Access:** least-privilege IAM, SSO + MFA for staff, just-in-time production access, all admin actions in the immutable audit log.
 - **Payments:** PCI scope minimised (hosted checkout / provider SDKs; card data never touches IQSkool servers), webhook signature verification, idempotent processing.
 - **Programme:** annual pen test, bug bounty (post-launch), incident response runbook, tabletop exercises.

@@ -29,7 +29,7 @@ test.describe('with JavaScript switched off', () => {
   test('a learner signs in, practises and gets marked @phone', async ({ page }) => {
     const t = JSON.parse(php(`$t = sm_subject('middle-school', 'mathematics')['topics'][1];
       echo json_encode(['code' => $t['code'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
-    await signIn(page, 'learner@demo.iqskool.test');
+    await signIn(page, 'learner@demo.iqskool.com');
     await page.goto(`/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${t.code}`);
     for (const [i, a] of t.answers.entries()) { await page.locator(`input[name="a[${i}]"][value="${a}"]`).check(); }
     await page.locator('form[action="/handlers/studymate-practice-submit"] button[type=submit]').click();
@@ -41,7 +41,7 @@ test('going offline mid-practice keeps the saved result', async ({ page, context
   const t = JSON.parse(php(`$t = sm_subject('middle-school', 'mathematics')['topics'][0];
     echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
   const url = `/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${t.code}`;
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
   await page.goto(url);
   for (const [i, a] of t.answers.entries()) { await page.locator(`input[name="a[${i}]"][value="${a}"]`).check(); }
   await page.locator('form[action="/handlers/studymate-practice-submit"] button[type=submit]').click();
@@ -56,7 +56,7 @@ test('going offline mid-practice keeps the saved result', async ({ page, context
 const swBuilt = !/STATUS:\s+PLACEHOLDER/.test(fs.readFileSync(path.join(root, 'public/sw.js'), 'utf8'));
 test('answers made offline are queued and synced when back online (step 1.6)', async ({ page, context }) => {
   test.fixme(!swBuilt, 'Offline sync arrives with the service worker in step 1.6 (Stage 3)');
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
   await page.goto('/learn');
   await page.waitForFunction(() => navigator.serviceWorker && navigator.serviceWorker.controller);
   await context.setOffline(true);

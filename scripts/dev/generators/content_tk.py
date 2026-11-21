@@ -6,7 +6,7 @@ TK = {
 "python": (12, "Pyodide in the browser; server runner for graded runs", ["Write and run Python programs", "Use variables, conditions, loops and functions", "Work with lists, dictionaries and files", "Solve problems step by step and debug"],
   ["Hello Python: print, input, variables", "Decisions: if, elif, else", "Loops: for and while", "Functions and modules", "Lists and dictionaries", "Strings and files", "Mini data analysis", "Problem-solving and debugging"],
   ["Naira budget calculator", "Quiz game for your class", "Weather or school-results analyser"]),
-"web-design": (10, "Sandboxed iframe (HTML/CSS/JS) on iqskoolusercontent.com", ["Structure pages with semantic HTML", "Style responsive layouts with CSS", "Add interactivity with JavaScript", "Publish an accessible website"],
+"web-design": (10, "Sandboxed iframe (HTML/CSS/JS) on usercontent.iqskool.com", ["Structure pages with semantic HTML", "Style responsive layouts with CSS", "Add interactivity with JavaScript", "Publish an accessible website"],
   ["How the web works", "HTML structure and semantics", "CSS basics: colour, type, box model", "Layouts: flexbox and grid", "Responsive design for phones", "JavaScript basics and the DOM", "Forms and accessibility", "Publishing and portfolio"],
   ["Personal profile page", "Responsive school club website", "Interactive quiz page"]),
 "app-design": (10, "Browser prototyping tools; design files as uploads", ["Understand users and their problems", "Sketch, wireframe and prototype apps", "Apply UI and UX principles", "Test designs with real users"],

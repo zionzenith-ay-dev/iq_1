@@ -685,9 +685,9 @@ function admin_demo_checks(): array
     $add('platform', 'Storage writable', is_writable(IQS_ROOT . '/storage'));
     $demo = config('app.env') !== 'production';
     foreach (['parent', 'learner', 'teacher', 'tutor', 'school', 'author', 'admin', 'finance', 'safeguarding', 'support', 'family'] as $who) {
-        $u = db_one('SELECT u.id, u.status, c.password_hash FROM acc_users u LEFT JOIN acc_credentials c ON c.user_id = u.id WHERE u.email = ?', ["$who@demo.iqskool.test"]);
+        $u = db_one('SELECT u.id, u.status, c.password_hash FROM acc_users u LEFT JOIN acc_credentials c ON c.user_id = u.id WHERE u.email = ?', ["$who@demo.iqskool.com"]);
         $ok = $u !== null && $u['status'] === 'active' && ($demo ? password_verify('IQSkool-Demo-2026', (string) $u['password_hash']) : true);
-        $add('accounts', "$who@demo.iqskool.test", $ok, $u === null ? 'missing — run php scripts/db-seed.php --demo' : $u['status']);
+        $add('accounts', "$who@demo.iqskool.com", $ok, $u === null ? 'missing — run php scripts/db-seed.php --demo' : $u['status']);
     }
     $add('content', 'StudyMate subjects', ($s = $n('SELECT COUNT(*) AS n FROM cur_subjects WHERE active = 1')) > 0, "$s subjects");
     $add('content', 'TechKids courses', ($c = $n("SELECT COUNT(*) AS n FROM tk_courses WHERE status = 'published'")) > 0, "$c published");

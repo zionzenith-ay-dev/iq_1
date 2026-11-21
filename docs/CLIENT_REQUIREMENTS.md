@@ -633,7 +633,7 @@ R = Responsible · A = Accountable · C = Consulted · I = Informed.
 | D-10 | EdNet pricing | **Decided 2026-11-18:** Teacher Pro ₦5,000/month; School plan (₦3,500 per learner per year) includes EdNet for the school's teachers. Still open: CPD course and exam fees | M1 |
 | D-11 | Pursue CPD accreditation (e.g. TRCN) for EdNet courses | Yes, start with the safeguarding and teaching-coding courses | Month 3 |
 | D-12 | New IQSkool logo and visual identity (current logo images still show the old brand) | Commission before public launch | M1 |
-| D-13 | Contact email: the site still uses `iqboom@bipnnov.com` until an IQSkool mailbox exists | Create the IQSkool mailbox, then update the site | M1 |
+| D-13 | Domain and email: **decided 2026-11-21** — the site is `iqskool.com` and every address uses it (`support@iqskool.com` for contact and support, `no-reply@iqskool.com` for system email; subdomains such as `api.`, `rt.`, `staging.` and `usercontent.iqskool.com`) | Create the mailboxes and set SPF, DKIM and DMARC for iqskool.com (remaining-work.md #2, #6) | M1 |
 | D-14 | Resource Hub own items: which items each plan includes and one-off prices | Include level eWorkbooks in Pro+, storybooks in Elite+, sell premium titles one-off | Month 6 |
 | D-15 | First Resource Hub affiliate partners (bookshops, kit sellers, software) and commission terms | Start with 3–5 partners that pass the privacy review | Month 6 |
 | D-16 | EdNet course prices (booked one at a time for 3, 6 or 12 months) | ₦5,000 for 3 months for educator, school-leader and management courses; ₦3,000 for parent, children's-home and special-needs courses ([billing.md §1](./billing.md)) | M1 |

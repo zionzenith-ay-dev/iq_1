@@ -13,11 +13,11 @@ const CONTEST = 'December Maths Challenge (demo)';
 test('learner enters a contest, finishes it and gets a certificate', async ({ page, context }) => {
   // Test set-up: the demo learner may have sat this contest in an earlier run; one attempt is the rule, so clear it.
   const setup = JSON.parse(php(`$c = db_one("SELECT id FROM ol_contests WHERE name = ?", [${JSON.stringify(CONTEST)}]);
-    $p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+    $p = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
     foreach (['ol_submissions', 'ol_results', 'ol_registrations'] as $t) { db_exec("DELETE FROM $t WHERE contest_id = ? AND learner_id = ?", [$c['id'], $p['id']]); }
     $a = []; foreach (ol_problems($c['id'], true) as $pr) { $a[$pr['position']] = ['kind' => $pr['kind'], 'answer' => (string) $pr['answer']]; }
     echo json_encode(['id' => $c['id'], 'answers' => $a]);`));
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
 
   await page.goto('/learn/olympiad');
   const card = page.locator('li, article, .row-card').filter({ hasText: CONTEST }).first();

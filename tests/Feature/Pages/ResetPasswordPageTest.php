@@ -24,7 +24,7 @@ final class ResetPasswordPageTest extends PageTestCase
     public function test_valid_link_shows_the_form(): void
     {
         $this->needsDatabase();
-        $user = auth_find_user_by_email('parent@demo.iqskool.test');
+        $user = auth_find_user_by_email('parent@demo.iqskool.com');
         $this->assertNotNull($user, 'demo data loaded');
         $raw = auth_issue_token('reset_password', $user['id'], $user['email']);
         try {

@@ -80,7 +80,7 @@ M('Publishing and portfolio', 35,
    'The site has at least three linked pages, works on a phone, passes a keyboard test and describes each project.'),
   [('What should the home page file be called?', ['home.htm', 'index.html', 'main.css', 'start.js'], 1, 'Servers look for index.html by default.'),
    ('What makes a good portfolio entry?', ['Only the code', 'A screenshot, what it does and what you learned', 'Your home address', 'Your password'], 1, 'Explain the project and your learning.'),
-   ('Which is a relative link?', ['https://example.com/about.html', 'about.html', 'C:/site/about.html', 'mailto:me'], 1, 'Relative links point to files in your own site.')]),
+   ('Which is a relative link?', ['https://iqskool.com/about.html', 'about.html', 'C:/site/about.html', 'mailto:me'], 1, 'Relative links point to files in your own site.')]),
 ]
 write_course('web-design', 'Web Design and Development', modules)
 print('ok')

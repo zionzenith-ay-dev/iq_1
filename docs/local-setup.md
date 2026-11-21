@@ -251,7 +251,7 @@ composer test
 | `composer test` | `vendor/bin/phpunit` | Unit and feature tests (no database needed) |
 | `composer lint` / `check` | `make lint` | Syntax check / lint + scaffold check + tests |
 | `composer mail:last` | `php scripts/dev/mail-last.php` | Show the newest email and its links (`MAIL_DRIVER=log`) |
-| `composer totp -- admin@demo.iqskool.test` | `php scripts/dev/totp.php …` | Local only: the 2FA code for a demo staff account |
+| `composer totp -- admin@demo.iqskool.com` | `php scripts/dev/totp.php …` | Local only: the 2FA code for a demo staff account |
 | `composer user:create -- --email=… --name=… --role=staff --staff=admin` | `php scripts/create-user.php …` | Create an invited account (staff, judge, sponsor, author) |
 
 Arguments after `--` are passed to the script.
@@ -281,8 +281,8 @@ Arguments after `--` are passed to the script.
 | 20 | `/register` → student born 10 years ago | "Students under 13 are added by a parent…" — no account created |
 | 21 | **Forgot your password?** → email → link → new password | Old password stops working; new one works; a "password changed" email arrives |
 | 22 | Wrong password 8 times | Account paused for 15 minutes (generic message) |
-| 23 | Sign in as `admin@demo.iqskool.test` | Asked for a 6-digit code. Run `composer totp -- admin@demo.iqskool.test` (or scan the setup key on screen) |
-| 24 | Sign in as `teacher@demo.iqskool.test` | Sidebar shows **Viewing as**: switch to Parent and back |
+| 23 | Sign in as `admin@demo.iqskool.com` | Asked for a 6-digit code. Run `composer totp -- admin@demo.iqskool.com` (or scan the setup key on screen) |
+| 24 | Sign in as `teacher@demo.iqskool.com` | Sidebar shows **Viewing as**: switch to Parent and back |
 | 25 | **Continue with Dev sign-in** on `/register` | Fake provider form → choose role → signed in (local only; real Google / Facebook / LinkedIn need keys — section 5b) |
 | 26 | Phone-sized window on any dashboard | **Menu** button opens the sidebar over the page; Escape closes it |
 | 27 | `parent@demo` → **Add a child** with a picture password → **Devices** → **Trust this device** → sign out → `/child-login` | The child appears; tapping the 4 pictures opens the learner home; 5 wrong tries lock it and email the parent |
@@ -304,21 +304,21 @@ Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in
 
 | Email | Dashboard | Notes |
 |---|---|---|
-| `learner@demo.iqskool.test` | `/learn` | Tolu, 14, linked to the demo parent with consent |
-| `parent@demo.iqskool.test` | `/parent` | Parent of Tolu |
-| `teacher@demo.iqskool.test` | `/teach` | Also a parent (shows the role switcher); teacher at Demo Academy |
-| `tutor@demo.iqskool.test` | `/tutor` | Private tutor |
-| `school@demo.iqskool.test` | `/school` | Admin of Demo Academy, Lagos |
-| `club@demo.iqskool.test` | `/school` | Lead of Demo Coding & Chess Club |
-| `judge@demo.iqskool.test` | `/judge` | Olympiad judge |
-| `sponsor@demo.iqskool.test` | `/sponsor` | Sponsor |
-| `author@demo.iqskool.test` | `/author` | Content author |
-| `admin@demo.iqskool.test` | `/admin` | Staff: two-step verification required |
-| `gamemgr@demo.iqskool.test` | `/game-manager` | Staff: MindGames and Olympiad |
-| `exammgr@demo.iqskool.test` | `/exam-manager` | Staff: ExamPrep |
-| `safeguarding@demo.iqskool.test` | `/safeguarding` | Staff: safeguarding lead |
-| `support@demo.iqskool.test` | `/support` | Staff: support desk |
-| `finance@demo.iqskool.test` | `/finance` | Staff: finance |
+| `learner@demo.iqskool.com` | `/learn` | Tolu, 14, linked to the demo parent with consent |
+| `parent@demo.iqskool.com` | `/parent` | Parent of Tolu |
+| `teacher@demo.iqskool.com` | `/teach` | Also a parent (shows the role switcher); teacher at Demo Academy |
+| `tutor@demo.iqskool.com` | `/tutor` | Private tutor |
+| `school@demo.iqskool.com` | `/school` | Admin of Demo Academy, Lagos |
+| `club@demo.iqskool.com` | `/school` | Lead of Demo Coding & Chess Club |
+| `judge@demo.iqskool.com` | `/judge` | Olympiad judge |
+| `sponsor@demo.iqskool.com` | `/sponsor` | Sponsor |
+| `author@demo.iqskool.com` | `/author` | Content author |
+| `admin@demo.iqskool.com` | `/admin` | Staff: two-step verification required |
+| `gamemgr@demo.iqskool.com` | `/game-manager` | Staff: MindGames and Olympiad |
+| `exammgr@demo.iqskool.com` | `/exam-manager` | Staff: ExamPrep |
+| `safeguarding@demo.iqskool.com` | `/safeguarding` | Staff: safeguarding lead |
+| `support@demo.iqskool.com` | `/support` | Staff: support desk |
+| `finance@demo.iqskool.com` | `/finance` | Staff: finance |
 
 **Children without email (step 0.7b):** Ada (6) and Kemi (8). Sign in as `parent@demo…` (Ada) or `teacher@demo…` (Kemi), open **Devices** and choose **Trust this device**, sign out, then open `/child-login`: Ada taps **lion, moon, star, football**; Kemi's PIN is **4826**.
 
@@ -363,7 +363,7 @@ The same URI works for all three. Then run `php scripts/oauth-check.php --online
 | `make fresh` | Drop and rebuild the database with demo data |
 | `make smoke` | Check every public URL and that dashboards require sign-in |
 | `make smoke-auth` | Sign-up, email links, consent, 2FA, reset, every role, social (Dev provider) |
-| `make totp EMAIL=admin@demo.iqskool.test` | Local only: current 2FA code for a demo staff account |
+| `make totp EMAIL=admin@demo.iqskool.com` | Local only: current 2FA code for a demo staff account |
 | `make lint` | Syntax-check all PHP |
 | `make logs` / `make shell` | Follow logs / open a shell in the PHP container |
 | `python3 scaffold.py --check` | Confirm every planned file exists |

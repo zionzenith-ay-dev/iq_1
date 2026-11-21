@@ -21,7 +21,7 @@ final class ParentConsentPageTest extends PageTestCase
     public function test_valid_link_shows_the_approval_form(): void
     {
         $this->needsDatabase();
-        $child = auth_find_user_by_email('learner@demo.iqskool.test');
+        $child = auth_find_user_by_email('learner@demo.iqskool.com');
         $this->assertNotNull($child, 'demo data loaded');
         $raw = auth_issue_token('guardian_consent', $child['id'], 'guardian-test@example.com');
         try {

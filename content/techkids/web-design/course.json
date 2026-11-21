@@ -531,7 +531,7 @@
         {
           "q": "Which is a relative link?",
           "options": [
-            "https://example.com/about.html",
+            "https://iqskool.com/about.html",
             "about.html",
             "C:/site/about.html",
             "mailto:me"

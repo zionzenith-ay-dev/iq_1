@@ -35,7 +35,7 @@ smoke:           ## Request every public URL and check status, title and headers
 smoke-auth:      ## Sign-up, email links, guardian approval, 2FA, reset and every role (needs seed-demo)
 	$(PHP) scripts/auth-smoke.php http://web --mailpit=http://mailpit:8025
 
-totp:            ## Print a staff demo 2FA code: make totp EMAIL=admin@demo.iqskool.test
+totp:            ## Print a staff demo 2FA code: make totp EMAIL=admin@demo.iqskool.com
 	$(PHP) scripts/dev/totp.php $(EMAIL)
 
 lint:            ## Syntax-check every PHP file

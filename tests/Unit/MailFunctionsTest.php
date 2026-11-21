@@ -54,10 +54,10 @@ final class MailFunctionsTest extends TestCase
 
     public function test_html_layout_escapes_input(): void
     {
-        $html = mail_html_layout('<b>Hi</b>', ['Tom & <Jerry>'], 'https://iqskool.test/a?x=1&y=2', 'Go');
+        $html = mail_html_layout('<b>Hi</b>', ['Tom & <Jerry>'], 'https://iqskool.com/a?x=1&y=2', 'Go');
         $this->assertStringContainsString('&lt;b&gt;Hi&lt;/b&gt;', $html);
         $this->assertStringContainsString('Tom &amp; &lt;Jerry&gt;', $html);
-        $this->assertStringContainsString('href="https://iqskool.test/a?x=1&amp;y=2"', $html);
+        $this->assertStringContainsString('href="https://iqskool.com/a?x=1&amp;y=2"', $html);
         $this->assertStringContainsString('<html lang="en">', $html);
     }
 
@@ -66,8 +66,8 @@ final class MailFunctionsTest extends TestCase
         $vars = ['name' => 'Ada', 'child' => 'Tolu', 'learner' => 'Tolu', 'educator' => 'Mrs Bello', 'appraiser' => 'Mr Okafor',
                  'code' => '123456', 'cycle' => '2026/27', 'date' => '1 Dec 2026', 'closes' => '8 Dec 2026', 'days' => 3, 'minutes' => 10,
                  'exam' => 'WAEC', 'months' => 3, 'number' => 'IQS-0001', 'total' => '₦5,000', 'phone' => '+2348000000000',
-                 'items' => ['StudyMate'], 'lines' => ['StudyMate — 3 months'], 'url' => 'https://iqskool.test/x',
-                 'login_url' => 'https://iqskool.test/login', 'reset_url' => 'https://iqskool.test/reset-password?token=abc'];
+                 'items' => ['StudyMate'], 'lines' => ['StudyMate — 3 months'], 'url' => 'https://iqskool.com/x',
+                 'login_url' => 'https://iqskool.com/login', 'reset_url' => 'https://iqskool.com/reset-password?token=abc'];
         $checked = 0;
         foreach (glob(IQS_ROOT . '/templates/emails/*.php') ?: [] as $file) {
             if (str_contains((string) file_get_contents($file), 'PLACEHOLDER')) {

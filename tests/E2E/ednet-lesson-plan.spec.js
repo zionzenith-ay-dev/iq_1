@@ -10,7 +10,7 @@ const { signIn, acceptDialogs, runId } = require('./helpers');
 test('teacher drafts, saves, shares, prints and deletes a lesson plan', async ({ page }) => {
   const name = `E2E plan ${runId()}`;
   acceptDialogs(page);
-  await signIn(page, 'teacher@demo.iqskool.test');
+  await signIn(page, 'teacher@demo.iqskool.com');
   await page.goto('/teach/lesson-plans');
 
   // Start from the first StudyMate topic offered

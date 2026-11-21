@@ -9,7 +9,7 @@ const { signIn, acceptDialogs } = require('./helpers');
 
 test('learner plays chess against the computer @phone', async ({ page }) => {
   acceptDialogs(page);
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
   await page.goto('/play/chess');
   await page.locator('input[name=level][value="1"]').check();
   await page.locator('input[name=color][value=w]').check();

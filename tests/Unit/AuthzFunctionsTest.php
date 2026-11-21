@@ -27,22 +27,22 @@ final class AuthzFunctionsTest extends TestCase
     public function test_deny_by_default(): void
     {
         $this->assertFalse(can(null, 'role:parent'));
-        $this->assertFalse(can($this->user('parent@demo.iqskool.test'), 'no.such.ability', ['learner' => self::TOLU]));
-        $this->assertFalse(can($this->user('parent@demo.iqskool.test'), 'learner.view', ['learner' => '00000000-0000-7000-8000-000000000000']));
+        $this->assertFalse(can($this->user('parent@demo.iqskool.com'), 'no.such.ability', ['learner' => self::TOLU]));
+        $this->assertFalse(can($this->user('parent@demo.iqskool.com'), 'learner.view', ['learner' => '00000000-0000-7000-8000-000000000000']));
     }
 
     public function test_roles(): void
     {
-        $this->assertTrue(can($this->user('parent@demo.iqskool.test'), 'role:parent'));
-        $this->assertFalse(can($this->user('parent@demo.iqskool.test'), 'role:admin'));
+        $this->assertTrue(can($this->user('parent@demo.iqskool.com'), 'role:parent'));
+        $this->assertFalse(can($this->user('parent@demo.iqskool.com'), 'role:admin'));
     }
 
     public function test_relationships(): void
     {
-        $parent = $this->user('parent@demo.iqskool.test');
-        $teacher = $this->user('teacher@demo.iqskool.test');
-        $tutor = $this->user('tutor@demo.iqskool.test');
-        $tolu = $this->user('learner@demo.iqskool.test');
+        $parent = $this->user('parent@demo.iqskool.com');
+        $teacher = $this->user('teacher@demo.iqskool.com');
+        $tutor = $this->user('tutor@demo.iqskool.com');
+        $tolu = $this->user('learner@demo.iqskool.com');
         $this->assertSame('guardian', authz_relation($parent, self::TOLU));
         $this->assertSame('self', authz_relation($tolu, self::TOLU));
         $this->assertSame('tutor', authz_relation($tutor, self::TOLU));
@@ -55,8 +55,8 @@ final class AuthzFunctionsTest extends TestCase
 
     public function test_only_adults_pay_and_share(): void
     {
-        $parent = $this->user('parent@demo.iqskool.test');
-        $tolu = $this->user('learner@demo.iqskool.test');
+        $parent = $this->user('parent@demo.iqskool.com');
+        $tolu = $this->user('learner@demo.iqskool.com');
         $this->assertTrue(can($parent, 'learner.pay', ['learner' => self::TOLU]));
         $this->assertFalse(can($tolu, 'learner.pay', ['learner' => self::TOLU]), 'Tolu is 14');
         $this->assertFalse(can($tolu, 'report.share', ['learner' => self::TOLU]));
@@ -67,7 +67,7 @@ final class AuthzFunctionsTest extends TestCase
 
     public function test_entitlements_follow_the_plan(): void
     {
-        $parent = $this->user('parent@demo.iqskool.test');
+        $parent = $this->user('parent@demo.iqskool.com');
         $this->assertTrue(can($parent, 'plan:elite', ['learner' => self::TOLU]));
         $this->assertFalse(can($parent, 'plan:pro', ['learner' => self::ADA]));
         $this->assertTrue(can($parent, 'studymate.topic', ['learner' => self::ADA, 'index' => 0]), 'Free taster');
@@ -77,7 +77,7 @@ final class AuthzFunctionsTest extends TestCase
         $java = ['tier' => 'elite'];
         $this->assertTrue(can($parent, 'techkids.module', ['learner' => self::TOLU, 'course' => $java, 'index' => 3]));
         $this->assertFalse(can($parent, 'techkids.module', ['learner' => self::ADA, 'course' => $java, 'index' => 3]));
-        $this->assertFalse(can($this->user('tutor@demo.iqskool.test'), 'plan:elite', ['learner' => self::TOLU]), 'tutors view, never act as the learner');
+        $this->assertFalse(can($this->user('tutor@demo.iqskool.com'), 'plan:elite', ['learner' => self::TOLU]), 'tutors view, never act as the learner');
     }
 
     public function test_consent_is_required_for_minors(): void

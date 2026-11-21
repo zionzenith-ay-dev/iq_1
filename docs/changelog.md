@@ -50,6 +50,7 @@
 - **Docs consolidated:** one doc per topic — hosting-guide (VPS + cPanel), release-management (branches, CI, releases), devops-guide (with roadmap), saas-review (with rating); 20 ADR files; safeguarding rule IDs (SG-01–SG-14); docs that quote prices or course counts are tested against the sources.
 
 ### Changed
+- **One domain: iqskool.com.** Contact and support email is support@iqskool.com (site, receipts, config); demo accounts use @demo.iqskool.com; user-made pages are served from usercontent.iqskool.com.
 - Billing docs now describe prepaid terms with renewal reminders everywhere (they still described auto-renewal and dunning).
 - **Every subject and course is ready to subscribe to:** all 200+ topics of the 32 outline subjects and all 140 modules of the 19 outline TechKids courses have a description and time estimate. Subject and course pages show the price and access panel (Free taster, plan prices for 3/6/12 months, family plans) and what comes later (lessons, labs, activities, quizzes). Public level and course pages list topics and modules with descriptions.
 - **Build status, step by step:** `docs/a0_dev.md` §2b lists every step in order, marked done, partly done or not started, with what is built and what is left.

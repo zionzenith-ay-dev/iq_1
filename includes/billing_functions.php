@@ -668,7 +668,7 @@ function billing_receipt_document(array $invoice, string $buyerName): string
         . '<table><thead><tr><th>' . e(t('billing.item')) . '</th><th>' . e(t('billing.amount')) . "</th></tr></thead><tbody>\n" . $rows
         . '<tr><th>' . e(t('billing.total')) . '</th><th>' . e(format_money((int) $invoice['total_minor'])) . "</th></tr></tbody></table>\n"
         . ((int) ($invoice['tax_minor'] ?? 0) > 0 ? '<p>' . e(t('billing.vat_included', ['amount' => format_money((int) $invoice['tax_minor'])])) . "</p>\n" : '')
-        . '<p>' . e(t('billing.no_renew')) . "</p>\n<p>IQSkool · iqboom@bipnov.com</p>\n</body></html>\n";
+        . '<p>' . e(t('billing.no_renew')) . "</p>\n<p>IQSkool · " . e((string) config('app.support_email')) . "</p>\n</body></html>\n";
 }
 
 // --- refunds (step 0.10): requested by finance or support, approved by a second person, then sent to Paystack ------

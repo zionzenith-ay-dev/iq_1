@@ -85,7 +85,7 @@ Then `composer smoke`, `composer smoke:auth` and `composer test` in another term
 
 ## Demo logins
 
-After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.test`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.test`. Full table: [local-setup §5](docs/local-setup.md).
+After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.com`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.com`. Full table: [local-setup §5](docs/local-setup.md).
 
 ## Project structure
 

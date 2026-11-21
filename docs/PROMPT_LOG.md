@@ -316,6 +316,19 @@
 
 ---
 
+#### PL-024 — Use iqskool.com for the domain and every email address
+
+**Prompt:** Note that this site will have its domain as iqskool.com and the email and all references should use this not any other domain
+
+**Interpretation and assumptions**
+- Every IQSkool address is on `iqskool.com` (decision D-13 closed). Contact and support: `support@iqskool.com` (config `app.support_email`, `.env.example`, the receipt footer now reads the config). System email: `no-reply@iqskool.com` (unchanged).
+- Demo accounts move from `@demo.iqskool.test` to `@demo.iqskool.com` (seeds, journeys, browser tests, docs). Test URLs use `https://iqskool.com`; the mail Message-ID fallback host is `iqskool.com`.
+- The separate user-content domain becomes the subdomain `usercontent.iqskool.com`. That is safe because the app's cookies are host-only (no `Domain` attribute), so they never reach it, and previews stay in a sandboxed iframe without `allow-same-origin`.
+- The hosting guide's example server name is `iqskool.com www.iqskool.com`. Demo meeting links and the TechKids link example use `iqskool.com`.
+- Left unchanged on purpose: the reserved test domains (`example.com`, `example.test`, `evil.example`) used for made-up people and attackers in tests, and for the made-up affiliate partner. Using iqskool.com there would wrongly suggest IQSkool owns those addresses. Real third-party services (Paystack, Termii, Google, Meta, LinkedIn) and the archived original site in `legacy/` are also unchanged. Earlier prompt-log entries keep their history.
+
+**Verification:** both local databases recreated with the new demo emails; PHPUnit 712; smoke 75 URLs; 27 journey sections; Playwright 14 passed (1 pending); accessibility 399 page views; architecture, lint and every generated-doc check.
+
 #### PL-023 — Build Stage 2 of the ideal file set (quality and design system)
 
 **Prompt:** now build stage 2 from the ideal file set

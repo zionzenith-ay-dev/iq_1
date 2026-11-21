@@ -11,7 +11,7 @@ test('learner practises a topic and masters it @phone', async ({ page }) => {
   const topic = JSON.parse(php(`$s = sm_subject('middle-school', 'mathematics'); $t = $s['topics'][2];
     echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
   const url = `/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${topic.code}`;
-  await signIn(page, 'learner@demo.iqskool.test');
+  await signIn(page, 'learner@demo.iqskool.com');
 
   await page.goto(`/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=${topic.code}`);
   await expect(page.getByRole('heading', { name: topic.title }).first()).toBeVisible();

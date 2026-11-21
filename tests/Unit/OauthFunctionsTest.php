@@ -96,9 +96,9 @@ final class OauthFunctionsTest extends TestCase
         $this->assertSame('profile', oauth_resolve($this->profile(['subject' => '']))['reason']);
         $this->assertSame('no_email', oauth_resolve($this->profile([]))['reason']);
         $this->assertSame('complete', oauth_resolve($this->profile(['email' => 'nobody-' . bin2hex(random_bytes(4)) . '@example.com']))['action'], 'new people finish sign-up');
-        $this->assertSame('unverified_match', oauth_resolve($this->profile(['email' => 'parent@demo.iqskool.test', 'email_verified' => false]))['reason'],
+        $this->assertSame('unverified_match', oauth_resolve($this->profile(['email' => 'parent@demo.iqskool.com', 'email_verified' => false]))['reason'],
             'an unverified provider email never takes over an account');
-        $this->assertSame('staff', oauth_resolve($this->profile(['email' => 'admin@demo.iqskool.test']))['reason'], 'staff use password and 2FA');
+        $this->assertSame('staff', oauth_resolve($this->profile(['email' => 'admin@demo.iqskool.com']))['reason'], 'staff use password and 2FA');
     }
 
     public function test_link_resolve_and_unlink(): void
@@ -106,14 +106,14 @@ final class OauthFunctionsTest extends TestCase
         if (!db_available()) {
             $this->markTestSkipped('Database not available');
         }
-        $user = auth_find_user_by_email('parent@demo.iqskool.test');
+        $user = auth_find_user_by_email('parent@demo.iqskool.com');
         $this->assertNotNull($user, 'demo data loaded');
         $p = $this->profile(['provider' => 'linkedin', 'email' => $user['email']]);
         try {
             $this->assertSame('', oauth_link($user['id'], $p));
             $this->assertSame('', oauth_link($user['id'], $p), 'linking twice is fine');
             $this->assertContains('linkedin', array_column(oauth_identities($user['id']), 'provider'));
-            $other = auth_find_user_by_email('teacher@demo.iqskool.test');
+            $other = auth_find_user_by_email('teacher@demo.iqskool.com');
             $this->assertSame('linked_elsewhere', oauth_link($other['id'], $p));
             $r = oauth_resolve($p);
             $this->assertSame('login', $r['action']);
@@ -123,6 +123,6 @@ final class OauthFunctionsTest extends TestCase
         } finally {
             db_exec('DELETE FROM acc_oauth_identities WHERE provider_subject = ?', [$p['subject']]);
         }
-        $this->assertSame('staff', oauth_link(auth_find_user_by_email('admin@demo.iqskool.test')['id'], $this->profile([])));
+        $this->assertSame('staff', oauth_link(auth_find_user_by_email('admin@demo.iqskool.com')['id'], $this->profile([])));
     }
 }
