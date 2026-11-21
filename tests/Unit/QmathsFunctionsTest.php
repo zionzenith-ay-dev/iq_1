@@ -20,7 +20,9 @@ final class QmathsFunctionsTest extends TestCase
                     foreach ($qs as $q) {
                         $expr = str_replace(['−', '×', '÷'], ['-', '*', '/'], $q['q']);
                         [$a, $op, $b] = explode(' ', $expr);
-                        $want = match ($op) { '+' => $a + $b, '-' => $a - $b, '*' => $a * $b, '/' => intdiv((int) $a, (int) $b) };
+                        $want = match ($op) {
+                            '+' => $a + $b, '-' => $a - $b, '*' => $a * $b, '/' => intdiv((int) $a, (int) $b)
+                        };
                         $this->assertSame((int) $want, $q['a'], "$world $level $band: {$q['q']}");
                         $this->assertGreaterThanOrEqual(0, $q['a'], 'no negative answers');
                         if ($op === '/') {

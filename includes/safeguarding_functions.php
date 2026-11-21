@@ -82,10 +82,10 @@ function sg_queue(array $filters = [], int $limit = 100): array
         $where[] = 'r.risk_level = ?';
         $params[] = $filters['risk'];
     }
-    $sql = "SELECT r.*, c.status AS case_status, c.owner_staff_id, o.display_name AS owner_name, TIMESTAMPDIFF(MINUTE, UTC_TIMESTAMP(), r.due_at) AS minutes_left,
+    $sql = 'SELECT r.*, c.status AS case_status, c.owner_staff_id, o.display_name AS owner_name, TIMESTAMPDIFF(MINUTE, UTC_TIMESTAMP(), r.due_at) AS minutes_left,
                    (SELECT COUNT(*) FROM sg_case_actions a WHERE a.case_id = r.case_id) AS actions
             FROM sg_reports r LEFT JOIN sg_cases c ON c.id = r.case_id LEFT JOIN acc_users o ON o.id = c.owner_staff_id
-            WHERE " . implode(' AND ', $where) . " ORDER BY FIELD(r.risk_level, 'urgent', 'high', 'normal'), r.due_at LIMIT " . max(1, min(500, $limit));   // sql: fixed fragment
+            WHERE ' . implode(' AND ', $where) . " ORDER BY FIELD(r.risk_level, 'urgent', 'high', 'normal'), r.due_at LIMIT " . max(1, min(500, $limit));   // sql: fixed fragment
     return db_all($sql, $params);
 }
 

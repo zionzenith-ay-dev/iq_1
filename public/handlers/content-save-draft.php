@@ -13,7 +13,9 @@ $kind = (string) ($_POST['kind'] ?? '');
 $id = ($_POST['id'] ?? '') !== '' ? (string) $_POST['id'] : null;
 $pages = ['lesson' => '/author/lessons', 'item' => '/author/items', 'lab' => '/author/labs'];
 if (isset($pages[$kind])) {
-    $r = match ($kind) { 'lesson' => cnt_lesson_save($user, $_POST, $id), 'item' => cnt_item_save($user, $_POST, $id), default => cnt_lab_save($user, $_POST, $id) };
+    $r = match ($kind) {
+        'lesson' => cnt_lesson_save($user, $_POST, $id), 'item' => cnt_item_save($user, $_POST, $id), default => cnt_lab_save($user, $_POST, $id)
+    };
     if (!$r['ok']) {
         form_fail("cnt-$kind", $r['errors'], $_POST, $pages[$kind] . ($id ? '?id=' . rawurlencode($id) : '?new=1'));
     }

@@ -48,7 +48,11 @@ function http(string $method, string $url, array $form = []): array
     return ['status' => $status, 'location' => isset($m[1]) ? trim($m[1]) : null, 'body' => substr($res, $size)];
 }
 
-function get(string $path): array { global $base; return http('GET', str_starts_with($path, 'http') ? $path : $base . $path); }
+function get(string $path): array
+{
+    global $base;
+    return http('GET', str_starts_with($path, 'http') ? $path : $base . $path);
+}
 
 /** GET a page, take its CSRF token, POST the form; follow one redirect when asked. */
 function submit(string $page, string $action, array $fields): array
@@ -62,11 +66,15 @@ function submit(string $page, string $action, array $fields): array
 function check(string $label, bool $ok, string $detail = ''): void
 {
     global $fails;
-    echo ($ok ? "  ok    " : "  FAIL  ") . $label . ($ok || $detail === '' ? '' : "  ($detail)") . "\n";
+    echo ($ok ? '  ok    ' : '  FAIL  ') . $label . ($ok || $detail === '' ? '' : "  ($detail)") . "\n";
     $fails += $ok ? 0 : 1;
 }
 
-function fresh_session(): void { global $jar; file_put_contents($jar, ''); }
+function fresh_session(): void
+{
+    global $jar;
+    file_put_contents($jar, '');
+}
 
 /** Newest link in the newest email to $to that contains $needle. */
 function mail_link(string $to, string $needle): ?string
@@ -98,7 +106,10 @@ function mail_link(string $to, string $needle): ?string
     return null;
 }
 
-function local(string $url): string { return (string) preg_replace('#^https?://[^/]+#', '', $url); }
+function local(string $url): string
+{
+    return (string) preg_replace('#^https?://[^/]+#', '', $url);
+}
 
 $run = bin2hex(random_bytes(3));
 $pw = 'Plantain and eggs at 7am';
@@ -342,14 +353,14 @@ $pub = get($shareUrl);
 check('shared link opens without signing in', $pub['status'] === 200 && str_contains($pub['body'], 'MindGames report for Tolu'));
 check('shared page hides the surname and email', !str_contains($pub['body'], 'Learner') && !str_contains($pub['body'], '@demo.iqskool.test'));
 submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-$sid = db_one("SELECT id FROM rpt_share_links WHERE learner_id = ? AND revoked_at IS NULL ORDER BY created_at DESC LIMIT 1", [$kid])['id'] ?? '';
+$sid = db_one('SELECT id FROM rpt_share_links WHERE learner_id = ? AND revoked_at IS NULL ORDER BY created_at DESC LIMIT 1', [$kid])['id'] ?? '';
 submit("/parent/reports?child=$kid", '/handlers/report-share-revoke', ['id' => $sid, 'back' => "/parent/reports?child=$kid"]);
 fresh_session();
 check('turned-off link stops working', get($shareUrl)['status'] === 404);
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
 check('learner sees own reports', str_contains(get('/learn/reports')['body'], 'Study report for Tolu'));
 $r = submit('/learn/reports', '/handlers/report-share', ['child' => $kid, 'type' => 'study', 'days' => 30, 'expires' => 7]);
-check('a 14-year-old cannot share their own report', !db_one("SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ?", [$kid, auth_find_user_by_email('learner@demo.iqskool.test')['id']]));
+check('a 14-year-old cannot share their own report', !db_one('SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ?', [$kid, auth_find_user_by_email('learner@demo.iqskool.test')['id']]));
 
 // 11. EdNet appraisal: school cycle, self-review, observation, appraiser sign, educator sign-off; and self-appraisal
 echo "EdNet appraisal\n";
@@ -358,7 +369,7 @@ submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.test', 'pas
 $org = db_one("SELECT id FROM org_organizations WHERE name = 'Demo Academy, Lagos'")['id'];
 $r = submit('/school/appraisal/cycles', '/handlers/appraisal-cycle-create', ['org_id' => $org, 'name' => "Smoke cycle $run", 'opens_on' => gmdate('Y-m-d'), 'closes_on' => gmdate('Y-m-d', time() + 30 * 86400)]);
 check('school admin opens a cycle', str_starts_with((string) $r['location'], '/school/appraisal/cycles?id='), (string) $r['location']);
-$ap = db_one("SELECT a.id FROM en_appraisals a JOIN en_appraisal_cycles c ON c.id = a.cycle_id WHERE c.name = ?", ["Smoke cycle $run"])['id'] ?? '';
+$ap = db_one('SELECT a.id FROM en_appraisals a JOIN en_appraisal_cycles c ON c.id = a.cycle_id WHERE c.name = ?', ["Smoke cycle $run"])['id'] ?? '';
 check('teacher got an appraisal', $ap !== '');
 $codes = appraisal_indicator_codes(appraisal_framework());
 $ratings = array_fill_keys($codes, 3);
@@ -436,10 +447,10 @@ if (paystack_mode() === 'mock') {
     check('child now has Pro, 3 more months (renewals extend the end date)', $plan['tier'] === 'pro'
         && $plan['expires_at'] >= billing_add_months($expiryBefore && $expiryBefore > gmdate('Y-m-d H:i:s') ? $expiryBefore : gmdate('Y-m-d H:i:s'), 3) && $plan['expires_at'] > gmdate('Y-m-d', strtotime('+85 days')));
     check('returning to the page again does not double-grant', get(local((string) $ret))['status'] === 200 && $countPlans() === $before + 1);
-    $ledger = db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = (SELECT id FROM bil_invoices WHERE checkout_ref = ?)", [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
+    $ledger = db_one('SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = (SELECT id FROM bil_invoices WHERE checkout_ref = ?)', [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
     check('ledger balances to zero', (int) ($ledger['s'] ?? 1) === 0);
-    $inv = db_one("SELECT id, number FROM bil_invoices WHERE checkout_ref = ?", [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
-check('receipt listed in billing', str_contains(get('/account/billing')['body'], (string) $inv['number']) && str_contains(get('/account/billing?invoice=' . $inv['id'])['body'], 'Pro plan, 3 months'));
+    $inv = db_one('SELECT id, number FROM bil_invoices WHERE checkout_ref = ?', [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
+    check('receipt listed in billing', str_contains(get('/account/billing')['body'], (string) $inv['number']) && str_contains(get('/account/billing?invoice=' . $inv['id'])['body'], 'Pro plan, 3 months'));
     db_exec("DELETE FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan'", [$ada]);   // keep Ada on Free for the demo (local test data only)
     $r = submit("/checkout?type=resource&slug=sample-jss1-maths-workbook&months=6&learner[]=$kid", '/handlers/checkout-create', ['type' => 'resource', 'slug' => 'sample-jss1-maths-workbook', 'months' => 6, 'learner' => [$kid]]);
     pay_redirect($r['location']);
@@ -461,10 +472,10 @@ check('receipt listed in billing', str_contains(get('/account/billing')['body'],
     check('top-appraised tutor with required courses is Platinum', str_contains(get('/tutor')['body'], 'You are eligible: Platinum'));
     $r = submit('/tutor/subjects', '/handlers/tutor-subject-save', ['title' => "JAMB Physics booster $run", 'level_code' => 'high-school', 'exam_code' => 'jamb-utme',
         'summary' => 'Short, focused units on the JAMB Physics topics that appear every year, with worked examples.', 'units' => "Motion\nWaves\nElectricity\nModern physics", 'action' => 'submit']);
-    check('eligible tutor submits a subject for review', db_one("SELECT status FROM en_tutor_subjects WHERE title = ?", ["JAMB Physics booster $run"])['status'] === 'review');
+    check('eligible tutor submits a subject for review', db_one('SELECT status FROM en_tutor_subjects WHERE title = ?', ["JAMB Physics booster $run"])['status'] === 'review');
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-    $sid = db_one("SELECT id FROM en_tutor_subjects WHERE title = ?", ["JAMB Physics booster $run"])['id'];
+    $sid = db_one('SELECT id FROM en_tutor_subjects WHERE title = ?', ["JAMB Physics booster $run"])['id'];
     submit('/author/review', '/handlers/tutor-subject-review', ['id' => $sid, 'decision' => 'approve', 'note' => 'Looks good']);
     check('author publishes the subject', db_one('SELECT status FROM en_tutor_subjects WHERE id = ?', [$sid])['status'] === 'published');
     fresh_session();
@@ -651,8 +662,12 @@ if (db_available()) {
     db_exec('UPDATE ep_cbt_sessions SET deadline_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 MINUTE) WHERE id = ?', [$sid2]);
     check('a sitting past its deadline is marked with the answers saved', str_contains(get("/learn/examprep/cbt?session=$sid2")['body'], 'This mock has finished.')
         && db_one('SELECT status FROM ep_cbt_sessions WHERE id = ?', [$sid2])['status'] === 'expired');
-    check('another learner can’t open the report', (function () use ($sid): bool { fresh_session(); global $student, $pw; submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
-        return str_contains(get("/learn/examprep/report?session=$sid")['body'], 'couldn’t find that mock') || str_contains(get("/learn/examprep/report?session=$sid")['body'], 'This needs the'); })());
+    check('another learner can’t open the report', (function () use ($sid): bool {
+        fresh_session();
+        global $student, $pw;
+        submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
+        return str_contains(get("/learn/examprep/report?session=$sid")['body'], 'couldn’t find that mock') || str_contains(get("/learn/examprep/report?session=$sid")['body'], 'This needs the');
+    })());
 }
 
 // 15d. MindGames single-player: chess against the computer, puzzles, Q-Maths Quest (step 2.2)
@@ -768,7 +783,7 @@ if (db_available()) {
     $cls = classes_for(auth_find_user_by_email('teacher@demo.iqskool.test')['id']);
     if ($cls !== []) {
         submit('/teach/resources?ws=' . rawurlencode($ref), '/handlers/resource-assign', ['ref' => $ref, 'class_id' => $cls[0]['id']]);
-        $aid = db_one("SELECT id FROM cls_assignments WHERE class_id = ? AND ref = ? ORDER BY created_at DESC LIMIT 1", [$cls[0]['id'], $ref]);
+        $aid = db_one('SELECT id FROM cls_assignments WHERE class_id = ? AND ref = ? ORDER BY created_at DESC LIMIT 1', [$cls[0]['id'], $ref]);
         check('a worksheet topic is assigned to a class', $aid !== null);
         if ($aid) {
             db_exec('DELETE FROM cls_assignments WHERE id = ?', [$aid['id']]);   // local test data only
@@ -783,7 +798,7 @@ if (db_available()) {
     submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
     submit("/teach/lesson-plans?id=$lp", '/handlers/lesson-plan-save', ['id' => $lp, 'action' => 'delete']);
     check('deleting a plan removes it from resources too', db_one('SELECT 1 AS x FROM en_lesson_plans WHERE id = ?', [$lp]) === null
-        && db_one("SELECT status FROM en_resources WHERE ref = ?", [$lp])['status'] === 'removed');
+        && db_one('SELECT status FROM en_resources WHERE ref = ?', [$lp])['status'] === 'removed');
 }
 
 // 16. Phone codes and class-code sign-in (step 0.7); age-band themes (step 0.5)
@@ -835,9 +850,9 @@ if (db_available()) {
     $pics = ['pic1' => 'moon', 'pic2' => 'star', 'pic3' => 'car', 'pic4' => 'fish'];
     $ifeName = 'Ife' . strtr($run, '0123456789', 'abcdefghij');   // names are letters only
     submit("/teach/class?id=$classId", '/handlers/class-learner-add', ['class_id' => $classId, 'name' => $ifeName, 'birth_year' => (int) gmdate('Y') - 9, 'birth_month' => 1] + $pics);
-    $ife = db_one("SELECT p.id FROM cls_class_members m JOIN prf_learner_profiles p ON p.id = m.member_id WHERE m.class_id = ? AND p.display_name = ?", [$classId, $ifeName]);
+    $ife = db_one('SELECT p.id FROM cls_class_members m JOIN prf_learner_profiles p ON p.id = m.member_id WHERE m.class_id = ? AND p.display_name = ?', [$classId, $ifeName]);
     check('teacher adds a learner with a picture password and school-agent consent', $ife !== null
-        && db_one("SELECT method FROM cns_consents WHERE learner_id = ?", [$ife['id']])['method'] === 'school_agent');
+        && db_one('SELECT method FROM cns_consents WHERE learner_id = ?', [$ife['id']])['method'] === 'school_agent');
     fresh_session();
     submit('/class-login', '/handlers/class-login', ['step' => 'code', 'code' => 'ZZZ-ZZZ']);
     check('an unknown class code is refused', str_contains(get('/class-login')['body'], 'find that class code'));
@@ -871,7 +886,11 @@ if (db_available()) {
         ['level' => 'elementary', 'subject' => 'mathematics', 'topic' => $topic['code'], 'a' => array_map(fn ($q) => (string) $q['answer'], $topic['practice'])]);
     check('passing the topic completes the assignment', str_contains(get('/learn/assignments')['body'], 'Done'));
     check('rewards show XP and the homework badge', str_contains($rw = get('/learn/rewards')['body'], 'Homework hero') && str_contains($rw, 'Earned') && (int) db_one('SELECT COALESCE(SUM(amount), 0) AS n FROM gm_xp_ledger WHERE learner_id = ?', [$ife['id']])['n'] >= 85);
-    check('XP is not counted twice', (function () use ($ife): bool { $before = gm_total_xp($ife['id']); get('/learn/rewards'); return gm_total_xp($ife['id']) === $before; })());
+    check('XP is not counted twice', (function () use ($ife): bool {
+        $before = gm_total_xp($ife['id']);
+        get('/learn/rewards');
+        return gm_total_xp($ife['id']) === $before;
+    })());
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
     check('teacher sees the result', str_contains($p = get("/teach/assignments?class=$classId")['body'], '1 of 1 done') && str_contains($p, '100%'));
@@ -914,7 +933,7 @@ if (db_available()) {
     check('signing in now asks for a code', str_ends_with((string) $r['location'], '/2fa'));
     $r = submit('/2fa', '/handlers/two-factor', ['code' => totp_code($secret, time() + 30)]);
     check('the code completes sign-in', get('/parent')['status'] === 200);
-    db_exec("UPDATE acc_mfa_factors SET last_used_at = NULL WHERE user_id = ?", [auth_find_user_by_email($parent)['id']]);   // test only: a person would wait for the next code
+    db_exec('UPDATE acc_mfa_factors SET last_used_at = NULL WHERE user_id = ?', [auth_find_user_by_email($parent)['id']]);   // test only: a person would wait for the next code
     submit('/account/security', '/handlers/account-2fa-setup', ['action' => 'disable', 'code' => totp_code($secret)]);
     check('two-step verification can be turned off with a code', auth_mfa_factor(auth_find_user_by_email($parent)['id']) === null);
     submit('/account/notifications', '/handlers/account-notifications-save', ['n' => ['renewals' => ['email' => '1', 'sms' => '1'], 'product_news' => ['email' => '1']]]);
@@ -1007,85 +1026,85 @@ function staff_sign_in(string $email): void
     submit('/2fa', '/handlers/two-factor', ['code' => totp_code($secret)]);
 }
 if ($localSite) {
-echo "Admin and finance consoles\n";
-staff_sign_in('finance@demo.iqskool.test');
-check('finance staff cannot open admin pages', get('/admin/users')['status'] === 403);
-check('the finance home shows revenue and failed payments', str_contains($fin = get('/finance')['body'], 'Finance overview') && str_contains($fin, 'Monthly plan revenue'));
-$parentDemo = auth_find_user_by_email('parent@demo.iqskool.test')['id'];
-$paid = db_one("SELECT i.id, i.number FROM bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.status = 'succeeded'
+    echo "Admin and finance consoles\n";
+    staff_sign_in('finance@demo.iqskool.test');
+    check('finance staff cannot open admin pages', get('/admin/users')['status'] === 403);
+    check('the finance home shows revenue and failed payments', str_contains($fin = get('/finance')['body'], 'Finance overview') && str_contains($fin, 'Monthly plan revenue'));
+    $parentDemo = auth_find_user_by_email('parent@demo.iqskool.test')['id'];
+    $paid = db_one("SELECT i.id, i.number FROM bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.status = 'succeeded'
                 WHERE i.buyer_user_id = ? AND i.status = 'paid' AND i.total_minor > 200000 ORDER BY i.paid_at DESC LIMIT 1", [$parentDemo]);
-if ($paid !== null) {
-    check('orders can be found by invoice number', str_contains(get('/finance/orders?q=' . rawurlencode($paid['number']))['body'], $paid['number']));
-    $before = billing_refundable($paid['id']);
-    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '1000', 'reason' => "Smoke test $run partial refund"]);
-    $ref = db_one("SELECT r.id, r.status FROM bil_refunds r WHERE r.reason = ?", ["Smoke test $run partial refund"]);
-    check('finance requests a partial refund', $ref !== null && $ref['status'] === 'requested' && billing_refundable($paid['id']) === $before - 100000);
-    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id'] ?? '']);
-    check('the requester cannot approve their own refund', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'requested');
-    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '999999999', 'reason' => 'too much']);
-    check('a refund above what was paid is refused', db_one('SELECT COUNT(*) AS n FROM bil_refunds WHERE reason = ?', ['too much'])['n'] == 0);
-    submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '500', 'reason' => "Smoke test $run to reject"]);
-}
-staff_sign_in('admin@demo.iqskool.test');
-check('the admin home shows queues and health', str_contains($ad = get('/admin')['body'], 'Queues by team') && str_contains($ad, 'Health'));
-if ($paid !== null) {
-    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
-    check('a second person approves and the refund is processed', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'processed');
-    $bal = db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_type = 'refund' AND source_id = ?", [$ref['id']]);
-    check('the refund is booked and balances', (int) $bal['s'] === 0 && str_contains(get('/finance/refunds')['body'], "Smoke test $run partial refund"));
-    $rej = db_one('SELECT id FROM bil_refunds WHERE reason = ?', ["Smoke test $run to reject"]);
-    submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'reject', 'refund' => $rej['id'] ?? '']);
-    check('a refund can be rejected', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$rej['id'] ?? ''])['status'] === 'rejected');
-}
-$runParent = auth_find_user_by_email($parent);
-check('users can be searched', str_contains(get('/admin/users?q=' . rawurlencode($parent))['body'], $parent));
-submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'grant', 'role' => 'support']);
-check('an admin grants a staff role', in_array('support', auth_user_roles($runParent['id']), true));
-submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'revoke', 'role' => 'support']);
-check('and removes it', !in_array('support', auth_user_roles($runParent['id']), true));
-submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'lock']);
-$adminJar = file_get_contents($jar);
-fresh_session();
-$r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
-check('a locked account cannot sign in', get('/parent')['status'] !== 200);
-file_put_contents($jar, $adminJar);
-submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'unlock']);
-check('unlocking restores the account', auth_find_user($runParent['id'])['status'] === 'active');
-$me = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
-submit('/admin/users?id=' . $me, '/handlers/admin-user-update', ['id' => $me, 'action' => 'revoke', 'role' => 'admin']);
-check('an admin cannot remove their own admin role', in_array('admin', auth_user_roles($me), true));
-$school = db_one("SELECT o.id FROM org_organizations o WHERE o.type = 'school' ORDER BY o.created_at LIMIT 1");
-if ($school !== null) {
-    $was = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
-    submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '0']);
-    $off = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
-    submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '1']);
-    check('a school can be verified and unverified', $off === null && db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'] !== null
-        && str_contains(get('/admin/orgs?unverified=0&type=school')['body'], 'Remove verification'));
-    if ($was === null) {
-        db_exec('UPDATE org_organizations SET verified_at = NULL WHERE id = ?', [$school['id']]);   // put the demo school back as it was (local test data only)
+    if ($paid !== null) {
+        check('orders can be found by invoice number', str_contains(get('/finance/orders?q=' . rawurlencode($paid['number']))['body'], $paid['number']));
+        $before = billing_refundable($paid['id']);
+        submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '1000', 'reason' => "Smoke test $run partial refund"]);
+        $ref = db_one('SELECT r.id, r.status FROM bil_refunds r WHERE r.reason = ?', ["Smoke test $run partial refund"]);
+        check('finance requests a partial refund', $ref !== null && $ref['status'] === 'requested' && billing_refundable($paid['id']) === $before - 100000);
+        submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id'] ?? '']);
+        check('the requester cannot approve their own refund', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'requested');
+        submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '999999999', 'reason' => 'too much']);
+        check('a refund above what was paid is refused', db_one('SELECT COUNT(*) AS n FROM bil_refunds WHERE reason = ?', ['too much'])['n'] == 0);
+        submit('/finance/orders?invoice=' . $paid['id'], '/handlers/admin-refund', ['action' => 'request', 'invoice' => $paid['id'], 'naira' => '500', 'reason' => "Smoke test $run to reject"]);
     }
-}
-$price = billing_price('plan.pro', 3);
-$amount = (int) $price['amount_minor'];
-submit('/admin/catalog', '/handlers/admin-price-save', ['price' => $price['price_id'], 'naira' => (string) (intdiv($amount, 100) + 1)]);
-check('a price change starts a new price row', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount + 100
-    && db_one('SELECT active_to FROM cat_prices WHERE id = ?', [$price['price_id']])['active_to'] !== null);
-submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => (string) intdiv($amount, 100)]);
-check('and can be changed back', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount && str_contains(get('/admin/catalog')['body'], 'Price book'));
-submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => '0']);
-check('a zero price is refused', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount);
-$sw = db_one('SELECT code, enabled, early_access_org_ids FROM sys_feature_switches ORDER BY code LIMIT 1');
-if ($sw !== null) {
-    submit('/admin/features', '/handlers/admin-feature-toggle', ['code' => $sw['code'], 'enabled' => $sw['enabled'] ? '' : '1', 'early' => ($school['id'] ?? '') . ', not-an-org']);
-    $now = db_one('SELECT enabled, early_access_org_ids FROM sys_feature_switches WHERE code = ?', [$sw['code']]);
-    check('a feature switch flips and keeps only real organisations', (int) $now['enabled'] === ($sw['enabled'] ? 0 : 1) && !str_contains($now['early_access_org_ids'], 'not-an-org'));
-    db_exec('UPDATE sys_feature_switches SET enabled = ?, early_access_org_ids = ? WHERE code = ?', [$sw['enabled'], $sw['early_access_org_ids'], $sw['code']]);   // restore (local test data only)
-}
-check('the audit log lists staff actions', str_contains(get('/admin/audit?action=admin.')['body'], 'admin.price_changed'));
-$csv = get('/admin/audit?action=admin.&format=csv');
-check('the audit log exports as CSV', str_starts_with($csv['body'], 'at,actor_type,actor,action') && str_contains($csv['body'], 'admin.user_grant'));
-check('the role preview shows which pages are built', str_contains($pv = get('/admin/preview?role=parent')['body'], '/parent/children') && str_contains($pv, 'Built'));
+    staff_sign_in('admin@demo.iqskool.test');
+    check('the admin home shows queues and health', str_contains($ad = get('/admin')['body'], 'Queues by team') && str_contains($ad, 'Health'));
+    if ($paid !== null) {
+        submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'approve', 'refund' => $ref['id']]);
+        check('a second person approves and the refund is processed', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$ref['id']])['status'] === 'processed');
+        $bal = db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_type = 'refund' AND source_id = ?", [$ref['id']]);
+        check('the refund is booked and balances', (int) $bal['s'] === 0 && str_contains(get('/finance/refunds')['body'], "Smoke test $run partial refund"));
+        $rej = db_one('SELECT id FROM bil_refunds WHERE reason = ?', ["Smoke test $run to reject"]);
+        submit('/finance/refunds', '/handlers/admin-refund', ['action' => 'reject', 'refund' => $rej['id'] ?? '']);
+        check('a refund can be rejected', db_one('SELECT status FROM bil_refunds WHERE id = ?', [$rej['id'] ?? ''])['status'] === 'rejected');
+    }
+    $runParent = auth_find_user_by_email($parent);
+    check('users can be searched', str_contains(get('/admin/users?q=' . rawurlencode($parent))['body'], $parent));
+    submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'grant', 'role' => 'support']);
+    check('an admin grants a staff role', in_array('support', auth_user_roles($runParent['id']), true));
+    submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'revoke', 'role' => 'support']);
+    check('and removes it', !in_array('support', auth_user_roles($runParent['id']), true));
+    submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'lock']);
+    $adminJar = file_get_contents($jar);
+    fresh_session();
+    $r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw3]);
+    check('a locked account cannot sign in', get('/parent')['status'] !== 200);
+    file_put_contents($jar, $adminJar);
+    submit('/admin/users?id=' . $runParent['id'], '/handlers/admin-user-update', ['id' => $runParent['id'], 'action' => 'unlock']);
+    check('unlocking restores the account', auth_find_user($runParent['id'])['status'] === 'active');
+    $me = auth_find_user_by_email('admin@demo.iqskool.test')['id'];
+    submit('/admin/users?id=' . $me, '/handlers/admin-user-update', ['id' => $me, 'action' => 'revoke', 'role' => 'admin']);
+    check('an admin cannot remove their own admin role', in_array('admin', auth_user_roles($me), true));
+    $school = db_one("SELECT o.id FROM org_organizations o WHERE o.type = 'school' ORDER BY o.created_at LIMIT 1");
+    if ($school !== null) {
+        $was = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
+        submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '0']);
+        $off = db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'];
+        submit('/admin/orgs', '/handlers/admin-org-verify', ['id' => $school['id'], 'verified' => '1']);
+        check('a school can be verified and unverified', $off === null && db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$school['id']])['verified_at'] !== null
+            && str_contains(get('/admin/orgs?unverified=0&type=school')['body'], 'Remove verification'));
+        if ($was === null) {
+            db_exec('UPDATE org_organizations SET verified_at = NULL WHERE id = ?', [$school['id']]);   // put the demo school back as it was (local test data only)
+        }
+    }
+    $price = billing_price('plan.pro', 3);
+    $amount = (int) $price['amount_minor'];
+    submit('/admin/catalog', '/handlers/admin-price-save', ['price' => $price['price_id'], 'naira' => (string) (intdiv($amount, 100) + 1)]);
+    check('a price change starts a new price row', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount + 100
+        && db_one('SELECT active_to FROM cat_prices WHERE id = ?', [$price['price_id']])['active_to'] !== null);
+    submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => (string) intdiv($amount, 100)]);
+    check('and can be changed back', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount && str_contains(get('/admin/catalog')['body'], 'Price book'));
+    submit('/admin/catalog', '/handlers/admin-price-save', ['price' => billing_price('plan.pro', 3)['price_id'], 'naira' => '0']);
+    check('a zero price is refused', (int) billing_price('plan.pro', 3)['amount_minor'] === $amount);
+    $sw = db_one('SELECT code, enabled, early_access_org_ids FROM sys_feature_switches ORDER BY code LIMIT 1');
+    if ($sw !== null) {
+        submit('/admin/features', '/handlers/admin-feature-toggle', ['code' => $sw['code'], 'enabled' => $sw['enabled'] ? '' : '1', 'early' => ($school['id'] ?? '') . ', not-an-org']);
+        $now = db_one('SELECT enabled, early_access_org_ids FROM sys_feature_switches WHERE code = ?', [$sw['code']]);
+        check('a feature switch flips and keeps only real organisations', (int) $now['enabled'] === ($sw['enabled'] ? 0 : 1) && !str_contains($now['early_access_org_ids'], 'not-an-org'));
+        db_exec('UPDATE sys_feature_switches SET enabled = ?, early_access_org_ids = ? WHERE code = ?', [$sw['enabled'], $sw['early_access_org_ids'], $sw['code']]);   // restore (local test data only)
+    }
+    check('the audit log lists staff actions', str_contains(get('/admin/audit?action=admin.')['body'], 'admin.price_changed'));
+    $csv = get('/admin/audit?action=admin.&format=csv');
+    check('the audit log exports as CSV', str_starts_with($csv['body'], 'at,actor_type,actor,action') && str_contains($csv['body'], 'admin.user_grant'));
+    check('the role preview shows which pages are built', str_contains($pv = get('/admin/preview?role=parent')['body'], '/parent/children') && str_contains($pv, 'Built'));
 }
 
 // 20. Safeguarding and support (step 0.10): reports from children and adults, queue with timers, case actions, consents, support desk
@@ -1181,7 +1200,7 @@ $famId = auth_find_user_by_email('family@demo.iqskool.test')['id'];
 notify_in_app('user', $famId, 'support', "Smoke $run: hello from IQSkool", 'Test message', '/account/billing');
 $nc = get('/notifications')['body'];
 check('the notification centre lists new messages with an unread count', str_contains($nc, "Smoke $run: hello from IQSkool") && str_contains($nc, 'unread') && str_contains(get('/parent')['body'], 'topbar__count'));
-$nid = db_one("SELECT id FROM ntf_deliveries WHERE recipient_id = ? AND title = ?", [$famId, "Smoke $run: hello from IQSkool"])['id'];
+$nid = db_one('SELECT id FROM ntf_deliveries WHERE recipient_id = ? AND title = ?', [$famId, "Smoke $run: hello from IQSkool"])['id'];
 submit('/notifications', '/handlers/notification-read', ['id' => $nid]);
 check('a notification can be marked as read', db_one('SELECT read_at FROM ntf_deliveries WHERE id = ?', [$nid])['read_at'] !== null);
 submit('/notifications', '/handlers/notification-read', ['all' => '1']);
@@ -1253,7 +1272,7 @@ $studioSubject = null;
 foreach (array_keys(cnt_subject_options()) as $opt) {
     [$lv, $sj] = cnt_split_subject($opt);
     foreach (sm_subject_raw($lv, $sj)['topics'] as $t) {
-        if (!isset($t['lesson']) && db_one("SELECT id FROM cnt_lessons WHERE level_code = ? AND subject_code = ? AND topic_code = ?", [$lv, $sj, $t['code']]) === null) {
+        if (!isset($t['lesson']) && db_one('SELECT id FROM cnt_lessons WHERE level_code = ? AND subject_code = ? AND topic_code = ?', [$lv, $sj, $t['code']]) === null) {
             [$freeTopic, $studioSubject] = [$t['code'], $opt];
             break 2;
         }
@@ -1325,7 +1344,7 @@ db_exec('DELETE FROM rs_items WHERE id = ?', [$bk['id']]);
 echo "Leagues, tournaments and more MindGames\n";
 fresh_session();
 submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.test', 'password' => 'IQSkool-Demo-2026']);
-$tolu = db_one("SELECT * FROM prf_learner_profiles WHERE user_id = ?", [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
+$tolu = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.test')['id']]);
 $lg = get('/play/leagues')['body'];
 check('a 14-year-old is placed in a weekly league with first names only', str_contains($lg, 'Bronze league') || str_contains($lg, 'Silver league') || str_contains($lg, 'Gold league') || str_contains($lg, 'Diamond league'));
 check('they are a member of exactly one league this week', (int) db_one('SELECT COUNT(*) AS n FROM gm_league_members WHERE learner_id = ? AND week = ?', [$tolu['id'], gm_week()])['n'] === 1);
@@ -1380,7 +1399,12 @@ submit('/learn/studymate/labs?lab=straight-line-graph', '/handlers/lab-check', [
 check('a lab answer is checked on the server', str_contains(get('/learn/studymate/labs?lab=straight-line-graph')['body'], 'That’s right'));
 $hsub = sm_subject('middle-school', 'basic-science');
 $htopic = '';
-foreach ($hsub['topics'] as $t) { if (sm_topic_has_content($t)) { $htopic = $t['code']; break; } }
+foreach ($hsub['topics'] as $t) {
+    if (sm_topic_has_content($t)) {
+        $htopic = $t['code'];
+        break;
+    }
+}
 $hp = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic . '&q=0&step=2')['body'];
 check('the helper gives hints without the answer, and asks for a guardian before questions', str_contains($hp, 'Hint 2 of 3') && str_contains($hp, 'a parent or guardian needs to switch it on')
     && !str_contains($hp, (string) $hsub['topics'][0]['practice'][0]['explain']));
@@ -1406,13 +1430,17 @@ $dq = ol_daily_question('middle-school', gmdate('Y-m-d'));
 submit('/learn/olympiad', '/handlers/olympiad-daily', ['choice' => (string) $dq['answer']]);
 check('the daily challenge is answered once and scored', str_contains(get('/learn/olympiad')['body'], 'You got today’s challenge right'));
 $cid = db_one("SELECT id FROM ol_contests WHERE name = 'December Maths Challenge (demo)'")['id'];
-foreach (['ol_submissions', 'ol_results', 'ol_registrations'] as $tbl) { db_exec("DELETE FROM $tbl WHERE contest_id = ? AND learner_id = ?", [$cid, $tolu['id']]); }   // test only
+foreach (['ol_submissions', 'ol_results', 'ol_registrations'] as $tbl) {
+    db_exec("DELETE FROM $tbl WHERE contest_id = ? AND learner_id = ?", [$cid, $tolu['id']]);
+}   // test only
 submit('/learn/olympiad', '/handlers/olympiad-register', ['contest' => $cid]);
 submit('/learn/olympiad/contest?id=' . $cid, '/handlers/olympiad-contest', ['contest' => $cid, 'action' => 'start']);
 $runner = get('/learn/olympiad/contest?id=' . $cid)['body'];
 check('the contest runs in secure mode with a server timer and no answers on the page', str_contains($runner, 'Time left') && !str_contains($runner, 'explain') && !str_contains($runner, '10% of 80 is 8'));
 $ans = [];
-foreach (ol_problems($cid, true) as $pr) { $ans[$pr['position']] = (string) $pr['answer']; }
+foreach (ol_problems($cid, true) as $pr) {
+    $ans[$pr['position']] = (string) $pr['answer'];
+}
 submit('/learn/olympiad/contest?id=' . $cid, '/handlers/olympiad-contest', ['contest' => $cid, 'action' => 'finish', 'a' => $ans]);
 $res = db_one('SELECT score, award, certificate_code FROM ol_results WHERE contest_id = ? AND learner_id = ?', [$cid, $tolu['id']]);
 check('finishing marks everything: full marks, gold and a certificate code', $res !== null && (float) $res['score'] === 9.0 && $res['award'] === 'gold' && $res['certificate_code'] !== null

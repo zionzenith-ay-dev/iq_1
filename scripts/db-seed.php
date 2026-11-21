@@ -52,7 +52,7 @@ foreach ($files as $file) {
     preg_match_all('/INSERT\s+(?:IGNORE\s+)?INTO\s+`?(\w+)`?/i', $sql, $m);
     $missing = array_diff(array_unique($m[1]), $tables);
     if ($missing !== []) {
-        echo "skip (no table " . implode(', ', $missing) . ")  $label\n";
+        echo 'skip (no table ' . implode(', ', $missing) . ")  $label\n";
         continue;
     }
     db_tx(function () use ($sql): void {

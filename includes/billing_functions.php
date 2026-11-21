@@ -182,13 +182,15 @@ function checkout_create(array $user, array $item): array
         return $q;
     }
     $learner = $q['lines'][0]['learner_id'] ?? null;
-    foreach ($q['lines'] as $l) { $learner ??= $l['learner_id']; }
+    foreach ($q['lines'] as $l) {
+        $learner ??= $l['learner_id'];
+    }
     $org = $learner ? db_one('SELECT org_id FROM prf_learner_profiles WHERE id = ?', [$learner])['org_id'] : child_household_for($user['id']);
     $invoiceId = uuid7();
     $reference = 'iqs_' . bin2hex(random_bytes(10));
     $number = config('payments.invoice_prefix') . '-' . gmdate('Ym') . '-' . strtoupper(substr(bin2hex(random_bytes(4)), 0, 6));
     db_tx(function () use ($invoiceId, $org, $user, $number, $reference, $q): void {
-        db_exec("INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE billing_email = VALUES(billing_email)",
+        db_exec('INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE billing_email = VALUES(billing_email)',
             [$org, $user['email'], $user['name']]);
         $vat = billing_vat_included((int) $q['total']);
         db_exec("INSERT INTO bil_invoices (id, org_id, buyer_user_id, number, status, currency, subtotal_minor, tax_minor, total_minor, checkout_ref, issued_at)
@@ -336,7 +338,7 @@ function billing_fulfil_line(array $invoice, array $line): array
             return [$amount, 0];
         case 'course':
             $c = cpd_course((string) $line['item_ref']);
-            $current = db_one("SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE educator_id = ? AND feature = ? AND expires_at > ?", [$invoice['buyer_user_id'], 'course:' . $line['item_ref'], $now]);
+            $current = db_one('SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE educator_id = ? AND feature = ? AND expires_at > ?', [$invoice['buyer_user_id'], 'course:' . $line['item_ref'], $now]);
             $start = $current['e'] ?? $now;
             db_exec("INSERT INTO bil_entitlements (id, org_id, educator_id, feature, limits, source, invoice_id, starts_at, expires_at) VALUES (?, ?, ?, ?, '{}', 'purchase', ?, ?, ?)",
                 [uuid7(), $invoice['org_id'], $invoice['buyer_user_id'], 'course:' . $line['item_ref'], $invoice['id'], $start, billing_add_months($start, $months)]);
@@ -398,7 +400,7 @@ function learner_has_tier(?string $learnerId, string $required): bool
 /** Active, unexpired course access for a user. Returns the expiry or null. */
 function course_access_until(string $userId, string $slug): ?string
 {
-    return db_one("SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE educator_id = ? AND feature = ? AND starts_at <= UTC_TIMESTAMP() AND expires_at > UTC_TIMESTAMP()",
+    return db_one('SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE educator_id = ? AND feature = ? AND starts_at <= UTC_TIMESTAMP() AND expires_at > UTC_TIMESTAMP()',
         [$userId, 'course:' . $slug])['e'] ?? null;
 }
 
@@ -645,8 +647,8 @@ function billing_reconcile(int $maxAgeDays = 7): array
                      WHERE le.account = 'payable:refunds' GROUP BY i.number HAVING SUM(le.amount_minor) < 0") as $r) {
         $out['problems'][] = "invoice {$r['number']}: " . format_money((int) $r['owed']) . ' was paid for something that could not be granted — refund due';
     }
-    foreach (db_all("SELECT provider, provider_event_id, error FROM bil_provider_events WHERE error IS NOT NULL AND processed_at IS NULL
-                     AND received_at > UTC_TIMESTAMP() - INTERVAL ? DAY", [$maxAgeDays]) as $r) {
+    foreach (db_all('SELECT provider, provider_event_id, error FROM bil_provider_events WHERE error IS NOT NULL AND processed_at IS NULL
+                     AND received_at > UTC_TIMESTAMP() - INTERVAL ? DAY', [$maxAgeDays]) as $r) {
         $out['problems'][] = "webhook {$r['provider']}:{$r['provider_event_id']} failed: {$r['error']}";
     }
     return $out;

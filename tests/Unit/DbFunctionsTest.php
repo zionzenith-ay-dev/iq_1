@@ -39,7 +39,9 @@ final class DbFunctionsTest extends TestCase
         $this->assertNull(db_one('SELECT 1 AS x FROM acc_users WHERE id = ?', ['00000000-0000-7000-8000-000000000000']));
         $this->assertSame(7, db_tx(fn () => 7));
         try {
-            db_tx(function (): void { throw new \RuntimeException('roll back'); });
+            db_tx(function (): void {
+                throw new \RuntimeException('roll back');
+            });
             $this->fail('exception expected');
         } catch (\RuntimeException $e) {
             $this->assertFalse(db()->inTransaction());

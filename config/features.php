@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 return [
     'site.resource_hub' => true,
-    'site.blog'         => true,
+    'site.blog' => true,
     'site.contact_form' => true,
-    'site.newsletter'   => true,
+    'site.newsletter' => true,
 ];

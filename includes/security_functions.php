@@ -46,8 +46,8 @@ function session_boot(): void
     session_name((string) config('security.session_name'));
     session_set_cookie_params([
         'lifetime' => 0,
-        'path'     => '/',
-        'secure'   => str_starts_with((string) config('app.url'), 'https://'),
+        'path' => '/',
+        'secure' => str_starts_with((string) config('app.url'), 'https://'),
         'httponly' => true,
         'samesite' => 'Lax',
     ]);

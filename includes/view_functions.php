@@ -111,7 +111,11 @@ function auth_page(array $page, callable $body): void
 /** Vertical bars. $points: list of [label, value]. */
 function svg_bar_chart(array $points, string $title, string $unit = ''): string
 {
-    $w = 640; $h = 200; $padL = 36; $padB = 24; $padT = 10;
+    $w = 640;
+    $h = 200;
+    $padL = 36;
+    $padB = 24;
+    $padT = 10;
     $max = max(1, ...array_map(fn ($p) => (float) $p[1], $points ?: [[0, 1]]));
     $n = max(1, count($points));
     $slot = ($w - $padL) / $n;
@@ -156,12 +160,17 @@ function svg_hbar_chart(array $rows, string $title): string
 /** Line over time, e.g. a rating. $points: list of [label, value]. */
 function svg_line_chart(array $points, string $title): string
 {
-    $w = 640; $h = 180; $padL = 44; $padB = 22; $padT = 12;
+    $w = 640;
+    $h = 180;
+    $padL = 44;
+    $padB = 22;
+    $padT = 12;
     if (count($points) < 2) {
         return '';
     }
     $vals = array_map(fn ($p) => (float) $p[1], $points);
-    $min = floor(min($vals) / 10) * 10 - 10; $max = ceil(max($vals) / 10) * 10 + 10;
+    $min = floor(min($vals) / 10) * 10 - 10;
+    $max = ceil(max($vals) / 10) * 10 + 10;
     $n = count($points);
     $xy = [];
     foreach ($points as $i => [$label, $v]) {

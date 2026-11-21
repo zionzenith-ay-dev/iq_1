@@ -47,10 +47,10 @@ function appraisal_admin_orgs(string $userId): array
 /** One appraisal with cycle, framework, people and decoded ratings. */
 function appraisal_get(string $id): ?array
 {
-    $a = db_one("SELECT a.*, c.name AS cycle_name, c.kind AS cycle_kind, c.opens_on, c.closes_on, c.status AS cycle_status, c.framework_id,
+    $a = db_one('SELECT a.*, c.name AS cycle_name, c.kind AS cycle_kind, c.opens_on, c.closes_on, c.status AS cycle_status, c.framework_id,
                         o.name AS org_name, e.display_name AS educator_name, e.email AS educator_email, r.display_name AS appraiser_name
                  FROM en_appraisals a JOIN en_appraisal_cycles c ON c.id = a.cycle_id JOIN org_organizations o ON o.id = a.org_id
-                 JOIN acc_users e ON e.id = a.educator_id JOIN acc_users r ON r.id = a.appraiser_id WHERE a.id = ?", [$id]);
+                 JOIN acc_users e ON e.id = a.educator_id JOIN acc_users r ON r.id = a.appraiser_id WHERE a.id = ?', [$id]);
     if ($a === null) {
         return null;
     }
@@ -74,9 +74,9 @@ function appraisal_access(array $user, array $a): ?string
 /** Appraisals where the user is the educator. */
 function appraisal_list_for_educator(string $userId): array
 {
-    return db_all("SELECT a.id, a.status, a.manager_signed_at, a.signed_off_at, c.name AS cycle_name, c.kind, c.closes_on, o.name AS org_name, r.display_name AS appraiser_name
+    return db_all('SELECT a.id, a.status, a.manager_signed_at, a.signed_off_at, c.name AS cycle_name, c.kind, c.closes_on, o.name AS org_name, r.display_name AS appraiser_name
                    FROM en_appraisals a JOIN en_appraisal_cycles c ON c.id = a.cycle_id JOIN org_organizations o ON o.id = a.org_id
-                   JOIN acc_users r ON r.id = a.appraiser_id WHERE a.educator_id = ? ORDER BY c.opens_on DESC", [$userId]);
+                   JOIN acc_users r ON r.id = a.appraiser_id WHERE a.educator_id = ? ORDER BY c.opens_on DESC', [$userId]);
 }
 
 /** Cycles in the admin's organisations with progress counts. */
@@ -96,9 +96,9 @@ function appraisal_cycles_for_admin(string $userId): array
 
 function appraisal_list_for_cycle(string $cycleId): array
 {
-    return db_all("SELECT a.id, a.status, a.manager_signed_at, a.self_submitted_at, u.display_name AS educator_name,
+    return db_all('SELECT a.id, a.status, a.manager_signed_at, a.self_submitted_at, u.display_name AS educator_name,
                           (SELECT COUNT(*) FROM en_observations ob WHERE ob.appraisal_id = a.id) AS observations
-                   FROM en_appraisals a JOIN acc_users u ON u.id = a.educator_id WHERE a.cycle_id = ? ORDER BY u.display_name", [$cycleId]);
+                   FROM en_appraisals a JOIN acc_users u ON u.id = a.educator_id WHERE a.cycle_id = ? ORDER BY u.display_name', [$cycleId]);
 }
 
 /** Open school appraisals an admin can observe (for the observation form's picker). */

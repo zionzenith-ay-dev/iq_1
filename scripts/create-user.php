@@ -21,7 +21,7 @@ $validRoles = ['guardian', 'teacher', 'tutor', 'school_admin', 'judge', 'creator
 $validStaff = ['admin', 'game_manager', 'exam_manager', 'author', 'safeguarding', 'support', 'finance', 'ml'];
 $staff = array_filter(explode(',', (string) ($opt['staff'] ?? '')));
 if (!filter_var($email, FILTER_VALIDATE_EMAIL) || $name === '' || !in_array($role, $validRoles, true) || array_diff($staff, $validStaff)) {
-    fwrite(STDERR, "Usage: php scripts/create-user.php --email=... --name=... --role=" . implode('|', $validRoles) . " [--staff=" . implode(',', $validStaff) . "] [--password=...]\n");
+    fwrite(STDERR, 'Usage: php scripts/create-user.php --email=... --name=... --role=' . implode('|', $validRoles) . ' [--staff=' . implode(',', $validStaff) . "] [--password=...]\n");
     exit(2);
 }
 if (isset($opt['password']) && ($p = auth_password_problems((string) $opt['password'], $email)) !== []) {

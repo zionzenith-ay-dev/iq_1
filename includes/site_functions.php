@@ -11,11 +11,11 @@ function site_modules(): array
 {
     return [
         'studymate' => ['url' => '/studymate', 'icon' => '📘', 'color' => 'studymate'],
-        'techkids'  => ['url' => '/techkids',  'icon' => '💻', 'color' => 'techkids'],
-        'examprep'  => ['url' => '/examprep',  'icon' => '📝', 'color' => 'examprep'],
+        'techkids' => ['url' => '/techkids',  'icon' => '💻', 'color' => 'techkids'],
+        'examprep' => ['url' => '/examprep',  'icon' => '📝', 'color' => 'examprep'],
         'mindgames' => ['url' => '/mindgames', 'icon' => '♟️', 'color' => 'mindgames'],
-        'olympiad'  => ['url' => '/olympiad',  'icon' => '🏆', 'color' => 'olympiad'],
-        'ednet'     => ['url' => '/ednet',     'icon' => '🎓', 'color' => 'ednet'],
+        'olympiad' => ['url' => '/olympiad',  'icon' => '🏆', 'color' => 'olympiad'],
+        'ednet' => ['url' => '/ednet',     'icon' => '🎓', 'color' => 'ednet'],
         'resources' => ['url' => '/resource-hub', 'icon' => '📚', 'color' => 'resources'],
     ];
 }

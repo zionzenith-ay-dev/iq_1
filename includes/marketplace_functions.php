@@ -180,8 +180,8 @@ function market_booking_create(array $user, array $input): array
     $total -= intdiv($total * $discount, 10000);
     $org = db_one('SELECT org_id FROM prf_learner_profiles WHERE id = ?', [$learner])['org_id'];
     $id = uuid7();
-    db_exec("INSERT INTO en_bookings (id, tutor_user_id, learner_id, guardian_user_id, org_id, exam_code, subject, tenure_months, sessions_per_week, monthly_rate_minor, total_minor, platform_fee_bps, notes)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+    db_exec('INSERT INTO en_bookings (id, tutor_user_id, learner_id, guardian_user_id, org_id, exam_code, subject, tenure_months, sessions_per_week, monthly_rate_minor, total_minor, platform_fee_bps, notes)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
         [$id, $tutorId, $learner, $user['id'], $org, $exam, mb_substr(trim((string) ($input['subject'] ?? '')), 0, 60) ?: null, $months, (int) $t['sessions_per_week'], $rate, $total,
          (int) config('payments.tutoring_fee_bps.' . $t['tier']), mb_substr(trim((string) ($input['notes'] ?? '')), 0, 500) ?: null]);
     audit('market.booking_requested', 'user', $user['id'], 'booking', $id, ['months' => $months, 'exam' => $exam], $org);
@@ -218,9 +218,9 @@ function marketplace_activate_booking(string $bookingId, array $invoice): array
 /** Bookings a guardian made. */
 function market_bookings_for_guardian(string $guardianId): array
 {
-    return db_all("SELECT b.*, p.display_name AS learner_name, u.display_name AS tutor_name FROM en_bookings b
+    return db_all('SELECT b.*, p.display_name AS learner_name, u.display_name AS tutor_name FROM en_bookings b
                    JOIN prf_learner_profiles p ON p.id = b.learner_id JOIN acc_users u ON u.id = b.tutor_user_id
-                   WHERE b.guardian_user_id = ? ORDER BY b.created_at DESC", [$guardianId]);
+                   WHERE b.guardian_user_id = ? ORDER BY b.created_at DESC', [$guardianId]);
 }
 
 // --- tutor-created StudyMate subjects and royalties ------------------------------------------------------------------

@@ -106,7 +106,9 @@ function auth_user_roles(string $userId): array
         $roles[] = $map[$user['role_primary']];
     }
     foreach (db_all("SELECT DISTINCT role FROM org_memberships WHERE user_id = ? AND status = 'active'", [$userId]) as $m) {
-        $roles[] = match ($m['role']) { 'owner', 'guardian' => 'parent', 'teacher', 'appraiser' => 'teacher', 'school_admin' => 'school', 'tutor' => 'tutor', default => null };
+        $roles[] = match ($m['role']) {
+            'owner', 'guardian' => 'parent', 'teacher', 'appraiser' => 'teacher', 'school_admin' => 'school', 'tutor' => 'tutor', default => null
+        };
     }
     if ($user['role_primary'] === 'learner') {
         $roles = array_values(array_diff($roles, ['parent']));   // a learner owns their household org but is not its parent
@@ -224,11 +226,17 @@ function auth_register(array $data, ?array $social = null): array
             db_exec('INSERT INTO acc_oauth_identities (id, user_id, provider, provider_subject, email, last_login_at) VALUES (?, ?, ?, ?, ?, CURRENT_TIMESTAMP(3))',
                 [uuid7(), $userId, $social['provider'], $social['subject'], $social['email'] ?? null]);
         }
-        $orgType = match ($role) { 'parent', 'student' => 'household', 'school' => 'school', 'club' => 'club', default => 'tutor_org' };
-        $orgName = match ($role) { 'school', 'club' => (string) $clean['organisation'], 'parent', 'student' => $clean['name'] . "'s family", default => $clean['name'] };
+        $orgType = match ($role) {
+            'parent', 'student' => 'household', 'school' => 'school', 'club' => 'club', default => 'tutor_org'
+        };
+        $orgName = match ($role) {
+            'school', 'club' => (string) $clean['organisation'], 'parent', 'student' => $clean['name'] . "'s family", default => $clean['name']
+        };
         $orgId = uuid7();
         db_exec('INSERT INTO org_organizations (id, type, name) VALUES (?, ?, ?)', [$orgId, $orgType, $orgName]);
-        $membership = match ($role) { 'parent' => 'owner', 'student' => 'owner', 'teacher' => 'teacher', 'tutor' => 'tutor', default => 'school_admin' };
+        $membership = match ($role) {
+            'parent' => 'owner', 'student' => 'owner', 'teacher' => 'teacher', 'tutor' => 'tutor', default => 'school_admin'
+        };
         db_exec('INSERT INTO org_memberships (org_id, user_id, role) VALUES (?, ?, ?)', [$orgId, $userId, $membership]);
         if ($role === 'student') {
             db_exec('INSERT INTO prf_learner_profiles (id, org_id, user_id, pseudo_id, display_name, birth_year, birth_month, band) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',

@@ -131,7 +131,7 @@ final class SiteFunctionsTest extends TestCase
             $this->assertSame('unsubscribed', newsletter_find($again)['status']);
             $this->assertFalse(newsletter_confirm($again), 'an unsubscribed link cannot re-confirm');
 
-            db_exec("UPDATE mkt_newsletter_subscribers SET unsubscribed_at = DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 31 DAY) WHERE email = ?", [$email]);
+            db_exec('UPDATE mkt_newsletter_subscribers SET unsubscribed_at = DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 31 DAY) WHERE email = ?', [$email]);
             $this->assertGreaterThanOrEqual(1, newsletter_retention());
             $this->assertStringStartsWith('erased:', (string) newsletter_find($again)['email'], 'old unsubscribes are anonymised');
         } finally {
@@ -146,7 +146,7 @@ final class SiteFunctionsTest extends TestCase
         }
         $email = 'nl-' . bin2hex(random_bytes(4)) . '@example.com';
         $raw = newsletter_subscribe($email);
-        db_exec("UPDATE mkt_newsletter_subscribers SET created_at = DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 31 DAY) WHERE email = ?", [$email]);
+        db_exec('UPDATE mkt_newsletter_subscribers SET created_at = DATE_SUB(CURRENT_TIMESTAMP(3), INTERVAL 31 DAY) WHERE email = ?', [$email]);
         $this->assertFalse(newsletter_confirm($raw), 'links expire after 30 days');
         newsletter_retention();
         $this->assertNull(newsletter_find($raw), 'and the sign-up is deleted');

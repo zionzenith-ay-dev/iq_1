@@ -41,7 +41,7 @@ final class DashboardPagesTest extends TestCase
     public function test_page_file_renders_its_dashboard_entry(string $path, array $item): void
     {
         $file = self::pageFile($path);
-        $this->assertFileExists($file, "Run: python3 scaffold.py");
+        $this->assertFileExists($file, 'Run: python3 scaffold.py');
         $src = (string) file_get_contents($file);
         $this->assertStringContainsString("dashboard_page('$path'", $src, "$file must call dashboard_page('$path')");
         $this->assertNotSame('', trim($item['label']));

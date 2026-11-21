@@ -141,7 +141,9 @@ function gm_week_bounds(string $week): array
 /** What a learner sees on the leagues page for their band: private, class or league. */
 function gm_league_mode(?string $band): string
 {
-    return match ($band) { 'teen', 'senior' => 'league', 'junior' => 'class', default => 'private' };
+    return match ($band) {
+        'teen', 'senior' => 'league', 'junior' => 'class', default => 'private'
+    };
 }
 
 function gm_xp_in(string $learnerId, string $week): int
@@ -157,7 +159,9 @@ function gm_league_tier(string $learnerId): int
     if ($last === null) {
         return 1;
     }
-    return max(1, min(4, (int) $last['tier'] + match ($last['outcome']) { 'promoted' => 1, 'relegated' => -1, default => 0 }));
+    return max(1, min(4, (int) $last['tier'] + match ($last['outcome']) {
+        'promoted' => 1, 'relegated' => -1, default => 0
+    }));
 }
 
 /** Settle every league from past weeks: final XP and rank, then promotion and relegation. Returns leagues closed. */

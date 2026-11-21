@@ -8,15 +8,15 @@ declare(strict_types=1);
 return [
     // Roles people may choose when they register themselves. Staff, judges, sponsors and authors are invited.
     'registerable_roles' => ['parent', 'student', 'teacher', 'tutor', 'school', 'club'],
-    'min_student_age'    => 13,        // under-13s are added by a parent or school, never self-registered
-    'adult_age'          => 18,        // students under 18 need guardian consent by email
-    'password_min'       => 10,
-    'password_max'       => 128,
-    'max_failed_logins'  => 8,         // then the account is locked for lockout_minutes
-    'lockout_minutes'    => 15,
-    'login_rate_limit'   => [10, 900], // per IP + email per 15 minutes
-    'register_rate_limit'=> [5, 3600], // per IP per hour
-    'rate_limit_scale'   => env('APP_ENV', 'production') === 'local' ? 10 : 1,   // looser limits for local testing only
+    'min_student_age' => 13,        // under-13s are added by a parent or school, never self-registered
+    'adult_age' => 18,        // students under 18 need guardian consent by email
+    'password_min' => 10,
+    'password_max' => 128,
+    'max_failed_logins' => 8,         // then the account is locked for lockout_minutes
+    'lockout_minutes' => 15,
+    'login_rate_limit' => [10, 900], // per IP + email per 15 minutes
+    'register_rate_limit' => [5, 3600], // per IP per hour
+    'rate_limit_scale' => env('APP_ENV', 'production') === 'local' ? 10 : 1,   // looser limits for local testing only
     'token_ttl' => ['verify_email' => 86400, 'reset_password' => 1800, 'guardian_consent' => 7 * 86400],
     'staff_2fa_required' => env('STAFF_2FA_REQUIRED', '1') === '1',
     'session_idle_minutes' => ['staff' => 30, 'default' => 720, 'child' => 60],

@@ -7,12 +7,12 @@
 declare(strict_types=1);
 
 return [
-    'driver'     => env('MAIL_DRIVER', 'log'),
-    'host'       => env('MAIL_HOST', '127.0.0.1'),
-    'port'       => (int) env('MAIL_PORT', '1025'),
+    'driver' => env('MAIL_DRIVER', 'log'),
+    'host' => env('MAIL_HOST', '127.0.0.1'),
+    'port' => (int) env('MAIL_PORT', '1025'),
     'encryption' => env('MAIL_ENCRYPTION', ''),        // '' | 'tls' (STARTTLS) | 'ssl'
-    'username'   => env('MAIL_USERNAME', ''),
-    'password'   => env('MAIL_PASSWORD', ''),
-    'from'       => env('MAIL_FROM', 'no-reply@iqskool.com'),
-    'from_name'  => env('MAIL_FROM_NAME', 'IQSkool'),
+    'username' => env('MAIL_USERNAME', ''),
+    'password' => env('MAIL_PASSWORD', ''),
+    'from' => env('MAIL_FROM', 'no-reply@iqskool.com'),
+    'from_name' => env('MAIL_FROM_NAME', 'IQSkool'),
 ];

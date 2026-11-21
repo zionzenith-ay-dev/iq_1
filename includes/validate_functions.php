@@ -27,10 +27,10 @@ function validate(array $input, array $rules): array
             $failed = match ($name) {
                 'email' => filter_var($value, FILTER_VALIDATE_EMAIL) === false,
                 'phone' => !preg_match('/^\+?[0-9 ()-]{7,20}$/', $value),
-                'int'   => filter_var($value, FILTER_VALIDATE_INT) === false,
-                'min'   => mb_strlen($value) < (int) $arg,
-                'max'   => mb_strlen($value) > (int) $arg,
-                'in'    => !in_array($value, explode(',', (string) $arg), true),
+                'int' => filter_var($value, FILTER_VALIDATE_INT) === false,
+                'min' => mb_strlen($value) < (int) $arg,
+                'max' => mb_strlen($value) > (int) $arg,
+                'in' => !in_array($value, explode(',', (string) $arg), true),
                 default => false,
             };
             if ($failed) {

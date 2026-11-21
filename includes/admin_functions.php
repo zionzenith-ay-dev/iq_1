@@ -136,11 +136,11 @@ function admin_user_update(array $staff, string $userId, string $action, string 
 /** Products with their current prices (all regions), in display order. */
 function admin_price_book(): array
 {
-    $rows = db_all("SELECT p.code, p.name, p.kind, p.tier, p.active, pr.id AS price_id, pr.region_code, pr.currency, pr.amount_minor, pr.billing_interval,
+    $rows = db_all('SELECT p.code, p.name, p.kind, p.tier, p.active, pr.id AS price_id, pr.region_code, pr.currency, pr.amount_minor, pr.billing_interval,
                            pr.interval_count, pr.active_from
                     FROM cat_products p LEFT JOIN cat_prices pr ON pr.product_id = p.id AND pr.active_from <= UTC_TIMESTAMP()
                          AND (pr.active_to IS NULL OR pr.active_to > UTC_TIMESTAMP())
-                    ORDER BY p.sort_order, p.code, pr.region_code, pr.interval_count");
+                    ORDER BY p.sort_order, p.code, pr.region_code, pr.interval_count');
     $out = [];
     foreach ($rows as $r) {
         $out[$r['code']] ??= ['code' => $r['code'], 'name' => $r['name'], 'kind' => $r['kind'], 'tier' => $r['tier'], 'active' => (int) $r['active'], 'prices' => []];
@@ -341,9 +341,9 @@ const ADMIN_DELETION_DEADLINE_DAYS = 30;
 /** Deletion requests waiting (soonest first, with days left and whether past the legal deadline) and recent data exports. */
 function admin_data_requests(): array
 {
-    $deletions = db_all("SELECT id, display_name, email, deletion_requested_at, deletion_due_at,
+    $deletions = db_all('SELECT id, display_name, email, deletion_requested_at, deletion_due_at,
                                 DATEDIFF(deletion_due_at, UTC_TIMESTAMP()) AS days_to_due,
-                                DATEDIFF(deletion_requested_at + INTERVAL " . ADMIN_DELETION_DEADLINE_DAYS . " DAY, UTC_TIMESTAMP()) AS days_to_deadline
+                                DATEDIFF(deletion_requested_at + INTERVAL ' . ADMIN_DELETION_DEADLINE_DAYS . " DAY, UTC_TIMESTAMP()) AS days_to_deadline
                          FROM acc_users WHERE deletion_due_at IS NOT NULL AND status <> 'deleted' ORDER BY deletion_due_at LIMIT 200");   // sql: fixed fragment
     $exports = db_all("SELECT a.at, a.actor_id, u.display_name, u.email FROM aud_audit_log a LEFT JOIN acc_users u ON u.id = a.actor_id
                        WHERE a.action = 'account.exported' AND a.at > UTC_TIMESTAMP() - INTERVAL 90 DAY ORDER BY a.at DESC LIMIT 100");
@@ -513,20 +513,43 @@ function admin_rs_item_save(array $staff, array $input, ?string $id = null): arr
           'included_in_tier' => (string) ($input['included_in_tier'] ?? ''), 'price' => trim((string) ($input['price'] ?? '')), 'affiliate_url' => trim((string) ($input['affiliate_url'] ?? '')),
           'licence' => trim((string) ($input['licence'] ?? 'iqskool')), 'creator' => trim((string) ($input['creator'] ?? ''))];
     $e = [];
-    if (mb_strlen($v['title']) < 3) { $e['title'] = t('admin.rs_err_title'); }
-    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,99}$/', $v['slug'])) { $e['slug'] = t('admin.rs_err_slug'); }
-    elseif (db_one('SELECT id FROM rs_items WHERE slug = ? AND id <> ?', [$v['slug'], $id ?? '']) !== null) { $e['slug'] = t('admin.rs_err_slug_taken'); }
-    if (db_one('SELECT code FROM rs_categories WHERE code = ?', [$v['category_code']]) === null) { $e['category_code'] = t('admin.rs_err_category'); }
-    if (!in_array($v['ownership'], ['own', 'affiliate'], true)) { $e['ownership'] = t('admin.rs_err_category'); }
-    if (!in_array($v['format'], ADMIN_RS_FORMATS, true)) { $e['format'] = t('admin.rs_err_format'); }
-    if ($v['min_age'] < 5 || $v['max_age'] > 18 || $v['min_age'] > $v['max_age']) { $e['min_age'] = t('admin.rs_err_ages'); }
-    if (!in_array($v['audience'], ['learner', 'parent', 'teacher', 'school'], true)) { $e['audience'] = t('admin.rs_err_category'); }
-    if ($v['ownership'] === 'affiliate') {
-        if (!preg_match('#^https://#', $v['affiliate_url'])) { $e['affiliate_url'] = t('admin.rs_err_affiliate'); }
-        if ($v['audience'] === 'learner') { $e['audience'] = t('admin.rs_err_affiliate_adults'); }
+    if (mb_strlen($v['title']) < 3) {
+        $e['title'] = t('admin.rs_err_title');
     }
-    if ($v['included_in_tier'] !== '' && !in_array($v['included_in_tier'], ['free', 'pro', 'elite', 'genius'], true)) { $e['included_in_tier'] = t('admin.rs_err_category'); }
-    if ($v['price'] !== '' && (!ctype_digit($v['price']) || (int) $v['price'] < 1 || (int) $v['price'] > 1000000)) { $e['price'] = t('admin.bad_price'); }
+    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,99}$/', $v['slug'])) {
+        $e['slug'] = t('admin.rs_err_slug');
+    } elseif (db_one('SELECT id FROM rs_items WHERE slug = ? AND id <> ?', [$v['slug'], $id ?? '']) !== null) {
+        $e['slug'] = t('admin.rs_err_slug_taken');
+    }
+    if (db_one('SELECT code FROM rs_categories WHERE code = ?', [$v['category_code']]) === null) {
+        $e['category_code'] = t('admin.rs_err_category');
+    }
+    if (!in_array($v['ownership'], ['own', 'affiliate'], true)) {
+        $e['ownership'] = t('admin.rs_err_category');
+    }
+    if (!in_array($v['format'], ADMIN_RS_FORMATS, true)) {
+        $e['format'] = t('admin.rs_err_format');
+    }
+    if ($v['min_age'] < 5 || $v['max_age'] > 18 || $v['min_age'] > $v['max_age']) {
+        $e['min_age'] = t('admin.rs_err_ages');
+    }
+    if (!in_array($v['audience'], ['learner', 'parent', 'teacher', 'school'], true)) {
+        $e['audience'] = t('admin.rs_err_category');
+    }
+    if ($v['ownership'] === 'affiliate') {
+        if (!preg_match('#^https://#', $v['affiliate_url'])) {
+            $e['affiliate_url'] = t('admin.rs_err_affiliate');
+        }
+        if ($v['audience'] === 'learner') {
+            $e['audience'] = t('admin.rs_err_affiliate_adults');
+        }
+    }
+    if ($v['included_in_tier'] !== '' && !in_array($v['included_in_tier'], ['free', 'pro', 'elite', 'genius'], true)) {
+        $e['included_in_tier'] = t('admin.rs_err_category');
+    }
+    if ($v['price'] !== '' && (!ctype_digit($v['price']) || (int) $v['price'] < 1 || (int) $v['price'] > 1000000)) {
+        $e['price'] = t('admin.bad_price');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }
@@ -655,14 +678,14 @@ function admin_demo_checks(): array
     $n = fn (string $sql): int => (int) (db_one($sql)['n'] ?? 0);
     $add('platform', 'Database reachable', db_available());
     $add('platform', 'Migrations applied', ($m = $n('SELECT COUNT(*) AS n FROM sys_migrations')) > 100, "$m applied");
-    $add('platform', 'Price book loaded', ($p = $n("SELECT COUNT(*) AS n FROM cat_prices WHERE active_to IS NULL")) > 0, "$p prices");
+    $add('platform', 'Price book loaded', ($p = $n('SELECT COUNT(*) AS n FROM cat_prices WHERE active_to IS NULL')) > 0, "$p prices");
     $add('platform', 'Children’s privacy policy published', consent_policy_id() !== null);
     $add('platform', 'Payments', paystack_mode() !== 'off', paystack_mode());
     $add('platform', 'Email driver', (string) config('mail.driver', '') !== '', (string) config('mail.driver', ''));
     $add('platform', 'Storage writable', is_writable(IQS_ROOT . '/storage'));
     $demo = config('app.env') !== 'production';
     foreach (['parent', 'learner', 'teacher', 'tutor', 'school', 'author', 'admin', 'finance', 'safeguarding', 'support', 'family'] as $who) {
-        $u = db_one("SELECT u.id, u.status, c.password_hash FROM acc_users u LEFT JOIN acc_credentials c ON c.user_id = u.id WHERE u.email = ?", ["$who@demo.iqskool.test"]);
+        $u = db_one('SELECT u.id, u.status, c.password_hash FROM acc_users u LEFT JOIN acc_credentials c ON c.user_id = u.id WHERE u.email = ?', ["$who@demo.iqskool.test"]);
         $ok = $u !== null && $u['status'] === 'active' && ($demo ? password_verify('IQSkool-Demo-2026', (string) $u['password_hash']) : true);
         $add('accounts', "$who@demo.iqskool.test", $ok, $u === null ? 'missing — run php scripts/db-seed.php --demo' : $u['status']);
     }

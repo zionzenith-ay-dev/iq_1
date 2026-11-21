@@ -132,9 +132,14 @@ function cnt_lesson_save(array $user, array $input, ?string $id = null): array
     $e = [];
     $title = trim((string) ($input['title'] ?? ''));
     $body = cnt_parse_lesson((string) ($input['text'] ?? ''), (string) ($input['low_data'] ?? ''));
-    if (mb_strlen($title) < 3 || mb_strlen($title) > 200) { $e['title'] = t('author.err_title'); }
-    if (mb_strlen($body['intro']) < 10) { $e['text'] = t('author.err_intro'); }
-    elseif (count($body['sections']) < 1) { $e['text'] = t('author.err_sections'); }
+    if (mb_strlen($title) < 3 || mb_strlen($title) > 200) {
+        $e['title'] = t('author.err_title');
+    }
+    if (mb_strlen($body['intro']) < 10) {
+        $e['text'] = t('author.err_intro');
+    } elseif (count($body['sections']) < 1) {
+        $e['text'] = t('author.err_sections');
+    }
     if ($id === null) {
         $split = cnt_split_subject((string) ($input['subject'] ?? ''));
         $topic = (string) ($input['topic'] ?? '');
@@ -145,8 +150,11 @@ function cnt_lesson_save(array $user, array $input, ?string $id = null): array
         }
     } else {
         $l = db_one('SELECT * FROM cnt_lessons WHERE id = ?', [$id]);
-        if ($l === null || $l['status'] === 'retired') { $e['title'] = t('author.err_missing'); }
-        elseif ($l['status'] === 'review') { $e['title'] = t('author.err_in_review'); }
+        if ($l === null || $l['status'] === 'retired') {
+            $e['title'] = t('author.err_missing');
+        } elseif ($l['status'] === 'review') {
+            $e['title'] = t('author.err_in_review');
+        }
     }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
@@ -209,21 +217,38 @@ function cnt_item_save(array $user, array $input, ?string $id = null): array
     $options = array_values(array_filter(array_map('trim', array_map('strval', (array) ($input['options'] ?? []))), fn ($o) => $o !== ''));
     $answer = (int) ($input['answer'] ?? -1);
     $body = ['q' => trim((string) ($input['q'] ?? '')), 'options' => $options, 'answer' => $answer, 'hint' => trim((string) ($input['hint'] ?? '')), 'explain' => trim((string) ($input['explain'] ?? ''))];
-    if (mb_strlen($body['q']) < 5) { $e['q'] = t('author.err_question'); }
-    if (count($options) < 2 || count($options) > 5 || count(array_unique(array_map('mb_strtolower', $options))) !== count($options)) { $e['options'] = t('author.err_options'); }
-    if ($answer < 0 || $answer >= count($options)) { $e['answer'] = t('author.err_answer'); }
-    if (mb_strlen($body['hint']) < 3) { $e['hint'] = t('author.err_hint'); }
-    if (mb_strlen($body['explain']) < 5) { $e['explain'] = t('author.err_explain'); }
+    if (mb_strlen($body['q']) < 5) {
+        $e['q'] = t('author.err_question');
+    }
+    if (count($options) < 2 || count($options) > 5 || count(array_unique(array_map('mb_strtolower', $options))) !== count($options)) {
+        $e['options'] = t('author.err_options');
+    }
+    if ($answer < 0 || $answer >= count($options)) {
+        $e['answer'] = t('author.err_answer');
+    }
+    if (mb_strlen($body['hint']) < 3) {
+        $e['hint'] = t('author.err_hint');
+    }
+    if (mb_strlen($body['explain']) < 5) {
+        $e['explain'] = t('author.err_explain');
+    }
     $skill = (string) ($input['skill_id'] ?? '');
     if ($id === null) {
         $split = cnt_split_subject((string) ($input['subject'] ?? ''));
-        if ($split === null || !isset(cnt_topics($split[0], $split[1])[(string) ($input['topic'] ?? '')])) { $e['topic'] = t('author.err_topic'); }
+        if ($split === null || !isset(cnt_topics($split[0], $split[1])[(string) ($input['topic'] ?? '')])) {
+            $e['topic'] = t('author.err_topic');
+        }
     } else {
         $row = db_one('SELECT status FROM cnt_items WHERE id = ?', [$id]);
-        if ($row === null || $row['status'] === 'retired') { $e['q'] = t('author.err_missing'); }
-        elseif ($row['status'] === 'review') { $e['q'] = t('author.err_in_review'); }
+        if ($row === null || $row['status'] === 'retired') {
+            $e['q'] = t('author.err_missing');
+        } elseif ($row['status'] === 'review') {
+            $e['q'] = t('author.err_in_review');
+        }
     }
-    if ($skill !== '' && db_one('SELECT id FROM cur_skills WHERE id = ?', [$skill]) === null) { $e['skill_id'] = t('author.err_topic'); }
+    if ($skill !== '' && db_one('SELECT id FROM cur_skills WHERE id = ?', [$skill]) === null) {
+        $e['skill_id'] = t('author.err_topic');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }
@@ -300,13 +325,26 @@ function cnt_lab_save(array $user, array $input, ?string $id = null): array
     $e = [];
     $v = ['title' => trim((string) ($input['title'] ?? '')), 'slug' => strtolower(trim((string) ($input['slug'] ?? ''))), 'engine' => (string) ($input['engine'] ?? ''),
           'level' => (string) ($input['level'] ?? ''), 'summary' => trim((string) ($input['summary'] ?? '')), 'instructions' => trim((string) ($input['instructions'] ?? ''))];
-    if (mb_strlen($v['title']) < 3) { $e['title'] = t('author.err_title'); }
-    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,79}$/', $v['slug'])) { $e['slug'] = t('admin.rs_err_slug'); }
-    elseif (db_one('SELECT id FROM cnt_labs WHERE slug = ? AND id <> ?', [$v['slug'], $id ?? '']) !== null) { $e['slug'] = t('admin.rs_err_slug_taken'); }
-    if (!isset(CNT_LAB_ENGINES[$v['engine']])) { $e['engine'] = t('author.err_engine'); }
-    if (curriculum_level($v['level']) === null) { $e['level'] = t('author.err_topic'); }
-    if (mb_strlen($v['instructions']) < 10) { $e['instructions'] = t('author.err_instructions'); }
-    if ($id !== null && (($row = db_one('SELECT status FROM cnt_labs WHERE id = ?', [$id])) === null || $row['status'] === 'review')) { $e['title'] = t('author.err_in_review'); }
+    if (mb_strlen($v['title']) < 3) {
+        $e['title'] = t('author.err_title');
+    }
+    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,79}$/', $v['slug'])) {
+        $e['slug'] = t('admin.rs_err_slug');
+    } elseif (db_one('SELECT id FROM cnt_labs WHERE slug = ? AND id <> ?', [$v['slug'], $id ?? '']) !== null) {
+        $e['slug'] = t('admin.rs_err_slug_taken');
+    }
+    if (!isset(CNT_LAB_ENGINES[$v['engine']])) {
+        $e['engine'] = t('author.err_engine');
+    }
+    if (curriculum_level($v['level']) === null) {
+        $e['level'] = t('author.err_topic');
+    }
+    if (mb_strlen($v['instructions']) < 10) {
+        $e['instructions'] = t('author.err_instructions');
+    }
+    if ($id !== null && (($row = db_one('SELECT status FROM cnt_labs WHERE id = ?', [$id])) === null || $row['status'] === 'review')) {
+        $e['title'] = t('author.err_in_review');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }
@@ -326,7 +364,10 @@ function cnt_lab_save(array $user, array $input, ?string $id = null): array
 /** Published labs for a level (learner page). */
 function cnt_labs_published(string $level): array
 {
-    return array_map(function ($l) { $l['config'] = json_decode((string) $l['config'], true) ?: []; return $l; },
+    return array_map(function ($l) {
+        $l['config'] = json_decode((string) $l['config'], true) ?: [];
+        return $l;
+    },
         db_all("SELECT * FROM cnt_labs WHERE level_code = ? AND status = 'published' ORDER BY title", [$level]));
 }
 
@@ -458,11 +499,21 @@ function cnt_skill_save(array $user, array $input): array
     $title = trim((string) ($input['title'] ?? ''));
     $topic = (string) ($input['topic'] ?? '');
     $e = [];
-    if ($split === null) { $e['subject'] = t('author.err_topic'); }
-    if (!preg_match('/^[A-Z0-9][A-Z0-9._]{1,79}$/', $code)) { $e['code'] = t('author.err_skill_code'); }
-    if (mb_strlen($title) < 3) { $e['title'] = t('author.err_title'); }
-    if ($split !== null && $topic !== '' && !isset(cnt_topics($split[0], $split[1])[$topic])) { $e['topic'] = t('author.err_topic'); }
-    if ($split !== null && $e === [] && db_one('SELECT id FROM cur_skills WHERE level_code = ? AND subject_code = ? AND code = ?', [$split[0], $split[1], $code]) !== null) { $e['code'] = t('author.err_skill_taken'); }
+    if ($split === null) {
+        $e['subject'] = t('author.err_topic');
+    }
+    if (!preg_match('/^[A-Z0-9][A-Z0-9._]{1,79}$/', $code)) {
+        $e['code'] = t('author.err_skill_code');
+    }
+    if (mb_strlen($title) < 3) {
+        $e['title'] = t('author.err_title');
+    }
+    if ($split !== null && $topic !== '' && !isset(cnt_topics($split[0], $split[1])[$topic])) {
+        $e['topic'] = t('author.err_topic');
+    }
+    if ($split !== null && $e === [] && db_one('SELECT id FROM cur_skills WHERE level_code = ? AND subject_code = ? AND code = ?', [$split[0], $split[1], $code]) !== null) {
+        $e['code'] = t('author.err_skill_taken');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }
@@ -532,13 +583,13 @@ function cnt_overlay_subject(array $subject): array
         $lessons = [];
         foreach (db_all("SELECT l.topic_code, v.body FROM cnt_lessons l JOIN cnt_lesson_versions v ON v.lesson_id = l.id AND v.version = l.published_version
                          WHERE l.kind = 'studymate' AND l.level_code = ? AND l.subject_code = ? AND l.status IN ('published', 'draft', 'review') AND l.published_version IS NOT NULL",
-                         [$subject['level'], $subject['subject']]) as $r) {
+            [$subject['level'], $subject['subject']]) as $r) {
             $lessons[$r['topic_code']] = json_decode((string) $r['body'], true) ?: null;
         }
         $items = [];
         foreach (db_all("SELECT i.topic_code, v.body FROM cnt_items i JOIN cnt_item_versions v ON v.item_id = i.id AND v.version = i.published_version
                          WHERE i.level_code = ? AND i.subject_code = ? AND i.status IN ('published', 'draft', 'review') AND i.published_version IS NOT NULL ORDER BY i.published_at, i.id",
-                         [$subject['level'], $subject['subject']]) as $r) {
+            [$subject['level'], $subject['subject']]) as $r) {
             $items[$r['topic_code']][] = json_decode((string) $r['body'], true);
         }
     } catch (Throwable $e) {
@@ -574,10 +625,18 @@ function author_tk_course_save(array $user, string $slug, array $input): array
     $max = (int) ($input['max_age'] ?? 0);
     $status = (string) ($input['status'] ?? '');
     $e = [];
-    if ($c === null) { $e['summary'] = t('author.err_missing'); }
-    if (mb_strlen($summary) < 20 || mb_strlen($summary) > 400) { $e['summary'] = t('author.err_summary'); }
-    if ($min < 5 || $max > 18 || $min > $max) { $e['min_age'] = t('admin.rs_err_ages'); }
-    if (!in_array($status, ['draft', 'published', 'retired'], true)) { $e['status'] = t('author.err_topic'); }
+    if ($c === null) {
+        $e['summary'] = t('author.err_missing');
+    }
+    if (mb_strlen($summary) < 20 || mb_strlen($summary) > 400) {
+        $e['summary'] = t('author.err_summary');
+    }
+    if ($min < 5 || $max > 18 || $min > $max) {
+        $e['min_age'] = t('admin.rs_err_ages');
+    }
+    if (!in_array($status, ['draft', 'published', 'retired'], true)) {
+        $e['status'] = t('author.err_topic');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }
@@ -632,15 +691,31 @@ function author_ednet_save(array $user, array $input, ?string $slug = null): arr
     $v = ['slug' => strtolower(trim((string) ($input['slug'] ?? $slug ?? ''))), 'title' => trim((string) ($input['title'] ?? '')), 'category' => strtolower(trim((string) ($input['category'] ?? ''))),
           'audience' => (string) ($input['audience'] ?? ''), 'hours' => (float) ($input['cpd_hours'] ?? 0), 'modules' => (int) ($input['modules_count'] ?? 0)];
     $e = [];
-    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,79}$/', $v['slug'])) { $e['slug'] = t('admin.rs_err_slug'); }
-    if (mb_strlen($v['title']) < 5) { $e['title'] = t('author.err_title'); }
-    if (!preg_match('/^[a-z][a-z-]{2,29}$/', $v['category'])) { $e['category'] = t('author.err_topic'); }
-    if (!in_array($v['audience'], ['educators', 'parents', 'school_leaders', 'childrens_homes', 'special_needs', 'management'], true)) { $e['audience'] = t('author.err_topic'); }
-    if ($v['hours'] < 0.5 || $v['hours'] > 60) { $e['cpd_hours'] = t('author.err_hours'); }
-    if ($v['modules'] < 1 || $v['modules'] > 20) { $e['modules_count'] = t('author.err_modules'); }
+    if (!preg_match('/^[a-z0-9][a-z0-9-]{2,79}$/', $v['slug'])) {
+        $e['slug'] = t('admin.rs_err_slug');
+    }
+    if (mb_strlen($v['title']) < 5) {
+        $e['title'] = t('author.err_title');
+    }
+    if (!preg_match('/^[a-z][a-z-]{2,29}$/', $v['category'])) {
+        $e['category'] = t('author.err_topic');
+    }
+    if (!in_array($v['audience'], ['educators', 'parents', 'school_leaders', 'childrens_homes', 'special_needs', 'management'], true)) {
+        $e['audience'] = t('author.err_topic');
+    }
+    if ($v['hours'] < 0.5 || $v['hours'] > 60) {
+        $e['cpd_hours'] = t('author.err_hours');
+    }
+    if ($v['modules'] < 1 || $v['modules'] > 20) {
+        $e['modules_count'] = t('author.err_modules');
+    }
     $existing = db_one('SELECT id, status FROM en_cpd_courses WHERE slug = ?', [$v['slug']]);
-    if ($slug === null && $existing !== null) { $e['slug'] = t('admin.rs_err_slug_taken'); }
-    if ($slug !== null && ($existing === null || !in_array($existing['status'], ['draft', 'coming_soon'], true))) { $e['title'] = t('author.err_course_live'); }
+    if ($slug === null && $existing !== null) {
+        $e['slug'] = t('admin.rs_err_slug_taken');
+    }
+    if ($slug !== null && ($existing === null || !in_array($existing['status'], ['draft', 'coming_soon'], true))) {
+        $e['title'] = t('author.err_course_live');
+    }
     if ($e !== []) {
         return ['ok' => false, 'errors' => $e];
     }

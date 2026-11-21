@@ -63,14 +63,14 @@ function tutoring_session_schedule(array $tutor, array $input): array
     }
     if ($errors === [] && db_one("SELECT id FROM en_tutor_sessions WHERE tutor_user_id = ? AND status = 'scheduled'
                                   AND starts_at < DATE_ADD(?, INTERVAL ? MINUTE) AND DATE_ADD(starts_at, INTERVAL minutes MINUTE) > ?",
-                                 [$tutor['id'], $startsAt, $minutes, $startsAt]) !== null) {
+        [$tutor['id'], $startsAt, $minutes, $startsAt]) !== null) {
         $errors['time'] = t('tutoring.err_overlap');
     }
     if ($errors !== []) {
         return ['ok' => false, 'errors' => $errors];
     }
     $id = uuid7();
-    db_exec("INSERT INTO en_tutor_sessions (id, booking_id, tutor_user_id, learner_id, starts_at, minutes, topic, meeting_link) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+    db_exec('INSERT INTO en_tutor_sessions (id, booking_id, tutor_user_id, learner_id, starts_at, minutes, topic, meeting_link) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
         [$id, $b['id'], $tutor['id'], $b['learner_id'], $startsAt, $minutes, $topic, $link ?: null]);
     audit('tutoring.session_scheduled', 'user', $tutor['id'], 'tutor_session', $id, ['booking' => $b['id'], 'starts_at' => $startsAt]);
     emit_event('tutoring.session_scheduled', 'tutor_session', $id, ['booking' => $b['id'], 'starts_at' => $startsAt], $b['org_id']);
@@ -80,7 +80,7 @@ function tutoring_session_schedule(array $tutor, array $input): array
 /** Complete a session that has started, with notes and homework for the family. */
 function tutoring_session_complete(array $tutor, string $id, string $notes, string $homework): array
 {
-    $s = db_one("SELECT * FROM en_tutor_sessions WHERE id = ? AND tutor_user_id = ?", [$id, $tutor['id']]);
+    $s = db_one('SELECT * FROM en_tutor_sessions WHERE id = ? AND tutor_user_id = ?', [$id, $tutor['id']]);
     $notes = trim($notes);
     if ($s === null || $s['status'] !== 'scheduled') {
         return ['ok' => false, 'error' => t('tutoring.err_not_found')];
@@ -104,7 +104,7 @@ function tutoring_session_complete(array $tutor, string $id, string $notes, stri
 /** Cancel an upcoming session (the tutor, or a guardian of the learner). */
 function tutoring_session_cancel(array $user, string $id, string $reason): array
 {
-    $s = db_one("SELECT s.*, b.guardian_user_id FROM en_tutor_sessions s JOIN en_bookings b ON b.id = s.booking_id WHERE s.id = ?", [$id]);
+    $s = db_one('SELECT s.*, b.guardian_user_id FROM en_tutor_sessions s JOIN en_bookings b ON b.id = s.booking_id WHERE s.id = ?', [$id]);
     if ($s === null || $s['status'] !== 'scheduled' || ($s['tutor_user_id'] !== $user['id'] && $s['guardian_user_id'] !== $user['id'])) {
         return ['ok' => false, 'error' => t('tutoring.err_not_found')];
     }
@@ -119,7 +119,7 @@ function tutoring_session_cancel(array $user, string $id, string $reason): array
 /** A guardian rates a completed session once (1–5, optional review). */
 function tutoring_session_rate(array $user, string $id, int $rating, string $review): array
 {
-    $s = db_one("SELECT s.* FROM en_tutor_sessions s JOIN en_bookings b ON b.id = s.booking_id WHERE s.id = ? AND b.guardian_user_id = ?", [$id, $user['id']]);
+    $s = db_one('SELECT s.* FROM en_tutor_sessions s JOIN en_bookings b ON b.id = s.booking_id WHERE s.id = ? AND b.guardian_user_id = ?', [$id, $user['id']]);
     if ($s === null || $s['status'] !== 'completed') {
         return ['ok' => false, 'error' => t('tutoring.err_not_found')];
     }
@@ -163,7 +163,7 @@ function tutoring_week(string $tutorId, DateTimeImmutable $monday): array
         $days[$from->modify("+$i days")->format('Y-m-d')] = [];
     }
     foreach (tutoring_sessions("s.tutor_user_id = ? AND s.status <> 'cancelled' AND s.starts_at >= ? AND s.starts_at < ?",
-                               [$tutorId, $from->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s'), $to->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s')]) as $s) {
+        [$tutorId, $from->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s'), $to->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s')]) as $s) {
         $days[tutoring_local($s['starts_at'], 'Y-m-d')][] = $s;
     }
     return $days;

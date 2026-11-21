@@ -76,8 +76,12 @@ final class ContentFunctionsTest extends TestCase
             [, $t2] = sm_topic(cnt_overlay_subject($raw), $topic);
             $this->assertSame('An introduction sentence.', $t2['lesson']['intro'], 'a new draft doesn’t change what learners see');
         } finally {
-            if (isset($ids['lesson'])) { db_exec('DELETE FROM cnt_lessons WHERE id = ?', [$ids['lesson']]); }
-            if (isset($ids['item'])) { db_exec('DELETE FROM cnt_items WHERE id = ?', [$ids['item']]); }
+            if (isset($ids['lesson'])) {
+                db_exec('DELETE FROM cnt_lessons WHERE id = ?', [$ids['lesson']]);
+            }
+            if (isset($ids['item'])) {
+                db_exec('DELETE FROM cnt_items WHERE id = ?', [$ids['item']]);
+            }
         }
     }
 
