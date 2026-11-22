@@ -190,8 +190,8 @@ function parent_time_check(string $learnerId, ?int $nowTs = null): array
     }
     if ($w['daily_minutes_limit'] !== null) {
         $profile = authz_profile($learnerId);
-        $today = $profile ? (int) (db_one("SELECT COALESCE(SUM(duration_ms), 0) / 60000 AS m FROM an_learning_events
-                                            WHERE subject_pseudo_id = ? AND event_time >= ?", [$profile['pseudo_id'], $now->setTime(0, 0)->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s')])['m'] ?? 0) : 0;
+        $today = $profile ? (int) (db_one('SELECT COALESCE(SUM(duration_ms), 0) / 60000 AS m FROM an_learning_events
+                                            WHERE subject_pseudo_id = ? AND event_time >= ?', [$profile['pseudo_id'], $now->setTime(0, 0)->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s')])['m'] ?? 0) : 0;
         if ($today >= $w['daily_minutes_limit']) {
             return ['ok' => false, 'reason' => 'limit'];
         }

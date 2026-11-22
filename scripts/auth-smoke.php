@@ -1509,7 +1509,7 @@ if ($sorg !== null) {
     check('a CSV roster adds learners with picture passwords and lists the failed line', str_contains($ri, 'Amara') && str_contains($ri, 'Kelechi') && str_contains($ri, 'Line 4'));
     check('the printed passwords are shown once only', !str_contains(get('/school/roster-import?org=' . $sorg['id'])['body'], 'Amara'));
     @unlink($csv);
-    $newClass = db_one("SELECT id FROM cls_classes WHERE org_id = ? AND name = ?", [$sorg['id'], "Smoke roster $run"]);
+    $newClass = db_one('SELECT id FROM cls_classes WHERE org_id = ? AND name = ?', [$sorg['id'], "Smoke roster $run"]);
     check('a class named in the roster is created', $newClass !== null);
     submit('/school/classes?org=' . $sorg['id'], '/handlers/school-staff', ['action' => 'archive_class', 'org' => $sorg['id'], 'class' => $newClass['id'] ?? '']);
     check('a class can be archived', db_one('SELECT status FROM cls_classes WHERE id = ?', [$newClass['id'] ?? ''])['status'] === 'archived');
@@ -1573,7 +1573,7 @@ $resPage = get('/teach/resource?key=' . rawurlencode("worksheet:$wsRef"));
 check('a resource page offers its collections', $resPage['status'] === 200 && str_contains($resPage['body'], 'Add to a collection') && str_contains($resPage['body'], "Smoke unit $run"));
 check('a collection is created with a worksheet in it', str_contains($colPage, "Smoke unit $run") && str_contains($colPage, rawurlencode("worksheet:$wsRef")));
 submit('/teach/resource?contribute=1', '/handlers/resource-contribute', ['title' => "Smoke rubric $run", 'kind' => 'rubric', 'body' => str_repeat('Clear criteria for each level of a written answer. ', 4), 'licence' => '1']);
-check('a contributed resource waits for review', db_one("SELECT status FROM en_resources WHERE title = ?", ["Smoke rubric $run"])['status'] === 'in_review');
+check('a contributed resource waits for review', db_one('SELECT status FROM en_resources WHERE title = ?', ["Smoke rubric $run"])['status'] === 'in_review');
 [$wl, $wsj, $wtp] = explode('/', $wsRef);
 $sheet = get("/teach/ai/worksheet?level=$wl&subject=$wsj&build=1&count=5&topics%5B%5D=$wtp")['body'];
 check('the worksheet builder makes a paper with answers', str_contains($sheet, 'Answers') && str_contains($sheet, 'data-print'));
@@ -1592,8 +1592,8 @@ if ($tclass !== null) {
 submit('/teach/connect?c=maths-teachers', '/handlers/post-create', ['c' => 'maths-teachers', 'body' => "Smoke tip $run: a number line on the floor helps."]);
 check('a community post appears', str_contains(get('/teach/connect?c=maths-teachers')['body'], "Smoke tip $run"));
 submit('/teach/connect?c=maths-teachers', '/handlers/post-create', ['c' => 'maths-teachers', 'body' => "Smoke link $run see www.example.com"]);
-$held = db_one("SELECT p.id, p.moderation FROM en_posts p WHERE p.body = ?", ["Smoke link $run see www.example.com"]);
-check('a post with a link waits for review', ($held['moderation'] ?? '') === 'pending' && db_one("SELECT 1 AS x FROM sg_moderation_queue WHERE content_id = ?", [$held['id'] ?? ''])  !== null);
+$held = db_one('SELECT p.id, p.moderation FROM en_posts p WHERE p.body = ?', ["Smoke link $run see www.example.com"]);
+check('a post with a link waits for review', ($held['moderation'] ?? '') === 'pending' && db_one('SELECT 1 AS x FROM sg_moderation_queue WHERE content_id = ?', [$held['id'] ?? '']) !== null);
 $mentor = auth_find_user_by_email('tutor@demo.iqskool.com');
 db_exec("UPDATE en_mentorships SET status = 'ended' WHERE mentor_id = ? AND mentee_id = ? AND status IN ('proposed', 'active')", [$mentor['id'], $teacher['id']]);   // test data only
 submit('/teach/mentoring?ask=' . $mentor['id'], '/handlers/mentorship-request', ['action' => 'request', 'mentor' => $mentor['id'], 'goals' => "Smoke goals $run: planning lessons that build to exam questions."]);
@@ -1627,6 +1627,61 @@ if ($job !== null) {
     check('the school sees the applicant on its vacancies', str_contains($vac, 'Emeka Teacher') && str_contains($vac, e($job['title'])));
     submit('/school/teachers?org=' . $job['org_id'], '/handlers/job-post-create', ['action' => 'status', 'org_id' => $job['org_id'], 'job' => $job['id'], 'application' => $app['id'] ?? '', 'status' => 'shortlisted']);
     check('the school shortlists an applicant', db_one('SELECT status FROM en_applications WHERE id = ?', [$app['id'] ?? ''])['status'] === 'shortlisted');
+}
+
+// 30. School billing and seats, finance invoices, reports and data, affiliates, payment webhooks (steps 2.5-2.7, 3.5)
+echo "School billing, seats, data and affiliates\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$sadmin = auth_find_user_by_email('school@demo.iqskool.com') + ['roles' => ['school']];
+$sorg2 = school_orgs($sadmin)[0];
+db_exec('UPDATE org_organizations SET verified_at = COALESCE(verified_at, UTC_TIMESTAMP(3)) WHERE id = ?', [$sorg2['id']]);   // demo school is verified
+db_exec("UPDATE bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.provider = 'invoice' SET i.status = 'void' WHERE i.org_id = ? AND i.status = 'open'", [$sorg2['id']]);   // test data only
+foreach (['/school/billing', '/school/seats', '/school/reports', '/school/data'] as $sp) {
+    $pg = get($sp . '?org=' . $sorg2['id']);
+    check("$sp loads", $pg['status'] === 200 && !str_contains($pg['body'], 'Warning:'), (string) $pg['status']);
+}
+$r = submit('/school/billing?org=' . $sorg2['id'], '/handlers/school-quote-request', ['org' => $sorg2['id'], 'seats' => '3']);
+check('too few seats are refused', str_contains(get('/school/billing?org=' . $sorg2['id'])['body'], 'at least 10'));
+$r = submit('/school/billing?org=' . $sorg2['id'], '/handlers/school-quote-request', ['org' => $sorg2['id'], 'seats' => '10', 'po' => "PO-$run"]);
+$inv = db_one('SELECT id, number, total_minor FROM bil_invoices WHERE po_number = ?', ["PO-$run"]);
+check('a school gets an invoice for seats', $inv !== null && (int) $inv['total_minor'] === 10 * (int) billing_seat_price()['amount_minor']);
+check('the invoice page shows how to pay', str_contains(get((string) $r['location'])['body'], e($inv['number'] ?? 'x')) && mail_link('school@demo.iqskool.com', '/school/billing') !== null);
+fresh_session();
+staff_sign_in('finance@demo.iqskool.com');
+check('finance sees the school invoice', str_contains(get('/finance/invoices')['body'], e($inv['number'] ?? 'x')));
+submit('/finance/invoices', '/handlers/finance-invoice', ['action' => 'paid', 'invoice' => $inv['id'] ?? '', 'bank_ref' => "TRF$run"]);
+check('recording the transfer opens 10 seats', (int) (db_one('SELECT COUNT(*) AS n FROM org_seat_allocations a JOIN bil_subscriptions s ON s.id = a.subscription_id WHERE s.provider_ref = ?', [$inv['number'] ?? ''])['n'] ?? 0) === 10);
+check('the ledger balances', db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = ?", [$inv['id'] ?? ''])['s'] == 0);
+check('finance pages load', get('/finance/affiliates')['status'] === 200);
+submit('/finance/affiliates', '/handlers/affiliate-partner-save', ['name' => "Smoke Partner $run", 'commission_pct' => '7.5', 'cookie_days' => '30', 'status' => 'active', 'privacy_reviewed' => '1']);
+check('a reviewed affiliate partner goes live', (db_one('SELECT status FROM rs_affiliate_partners WHERE name = ?', ["Smoke Partner $run"])['status'] ?? '') === 'active');
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$seatLearner = school_learner_ids($sorg2['id'])[0] ?? null;
+if ($seatLearner !== null) {
+    db_exec("UPDATE bil_entitlements SET expires_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND source LIKE 'seat:%'", [$seatLearner]);
+    db_exec('UPDATE org_seat_allocations SET learner_id = NULL WHERE learner_id = ?', [$seatLearner]);   // test data only
+    submit('/school/seats?org=' . $sorg2['id'], '/handlers/seats-assign', ['org' => $sorg2['id'], 'action' => 'assign', 'learners' => [$seatLearner]]);
+    check('a seat gives the learner the school plan', learner_plan($seatLearner)['product'] === 'seat.school');
+    $rel = submit('/school/seats?org=' . $sorg2['id'], '/handlers/seats-assign', ['org' => $sorg2['id'], 'action' => 'release', 'learners' => [$seatLearner]]);
+    check('freeing the seat ends it', $rel['status'] === 303 && learner_plan($seatLearner)['product'] !== 'seat.school');
+}
+$csvR = get('/school/reports?org=' . $sorg2['id'] . '&export=csv');
+check('the class report downloads', str_starts_with($csvR['body'], 'Class,Level'));
+check('learners export as CSV without secrets', str_starts_with(get('/school/data?org=' . $sorg2['id'] . '&export=learners')['body'], 'Learner,Class'));
+check('the OneRoster package downloads', str_starts_with(get('/school/data?org=' . $sorg2['id'] . '&export=oneroster')['body'], 'PK'));
+db_exec("UPDATE org_organizations SET settings = JSON_REMOVE(settings, '$.dpa') WHERE id = ?", [$sorg2['id']]);   // test data only
+submit('/school/data?org=' . $sorg2['id'], '/handlers/school-data', ['org' => $sorg2['id'], 'action' => 'dpa', 'role' => 'Proprietor', 'agree' => '1']);
+check('the data-processing agreement is accepted', school_dpa_status($sorg2['id'])['accepted']);
+submit('/school/data?org=' . $sorg2['id'], '/handlers/school-data', ['org' => $sorg2['id'], 'action' => 'webhook_add', 'url' => 'https://127.0.0.1/hook', 'events' => ['class.created']]);
+check('webhooks to private addresses are refused', webhook_subscriptions($sorg2['id']) === [] || !in_array('https://127.0.0.1/hook', array_column(webhook_subscriptions($sorg2['id']), 'url'), true));
+check('the agreement is published', get('/legal/dpa')['status'] === 200);
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+check('learners never reach affiliate links', get('/api/v1/resource-hub/affiliate-click?item=anything')['status'] === 403);
+foreach (['flutterwave', 'stripe', 'affiliate-postback'] as $hook) {
+    check("the $hook webhook refuses unsigned calls", http('POST', "$base/webhooks/$hook", ['x' => '1'])['status'] === 401);
 }
 
 @unlink($jar);

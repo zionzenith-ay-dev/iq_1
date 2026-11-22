@@ -25,7 +25,22 @@ final class DocsFunctionsTest extends TestCase
 
     public function test_placeholder_detection_ignores_scripts_that_search_for_the_marker(): void
     {
-        $this->assertFalse(docs_path_is_built('includes/partner_functions.php'), 'scaffold placeholder (step 3.5)');
+        $placeholder = null;   // any planned file still carrying the scaffold marker (they get built over time)
+        foreach (glob(IQS_ROOT . '/includes/*.php') ?: [] as $f) {
+            if (str_contains((string) file_get_contents($f), '// {{PLACEHOLDER}}')) {
+                $placeholder = 'includes/' . basename($f);
+                break;
+            }
+        }
+        foreach ($placeholder === null ? glob(IQS_ROOT . '/database/migrations/*.sql') ?: [] : [] as $f) {
+            if (str_contains((string) file_get_contents($f), '{{PLACEHOLDER}} CREATE TABLE')) {
+                $placeholder = 'database/migrations/' . basename($f);
+                break;
+            }
+        }
+        if ($placeholder !== null) {
+            $this->assertFalse(docs_path_is_built($placeholder), "scaffold placeholder ($placeholder)");
+        }
         $this->assertFalse(docs_path_is_built('public/game-manager/index.php'), 'dashboard shell');
         $this->assertFalse(docs_path_is_built('scripts/backup.sh'), 'shell-script placeholder');
         $this->assertFalse(docs_path_is_built('includes/no_such_file.php'), 'missing');

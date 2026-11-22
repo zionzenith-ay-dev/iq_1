@@ -113,3 +113,40 @@ function rh_record_reading(array $profile, array $item, int $chapter, int $chapt
         learning_event($profile, 'library', 'completed', 'book', $item['slug'], true, null, 0, ['title' => $item['title']]);
     }
 }
+
+/**
+ * A school gives an IQSkool item to every learner in one of its classes (step 2.7). Only own, published learner items
+ * that are free or included in the school plan's tier; learners outside the item's ages are skipped. Grants already
+ * held are kept. @return array{ok:bool, error?:string, granted?:int, skipped?:int}
+ */
+function rh_library_grant(array $user, string $orgId, string $slug, string $classId): array
+{
+    if (school_for_admin($user, $orgId) === null) {
+        return ['ok' => false, 'error' => t('school.no_org')];
+    }
+    $item = db_one("SELECT id, title, min_age, max_age, included_in_tier, price_minor FROM rs_items WHERE slug = ? AND ownership = 'own' AND status = 'published' AND audience = 'learner'", [$slug]);
+    $seatTier = (string) (json_decode((string) (billing_seat_price()['features'] ?? '{}'), true)['learner_tier'] ?? 'pro');
+    if ($item === null || ($item['included_in_tier'] === null && (int) $item['price_minor'] > 0)
+        || ($item['included_in_tier'] !== null && BILLING_TIER_RANK[$item['included_in_tier']] > BILLING_TIER_RANK[$seatTier])) {
+        return ['ok' => false, 'error' => t('school.lg_err_item')];
+    }
+    if (db_one("SELECT id FROM cls_classes WHERE id = ? AND org_id = ? AND status = 'active'", [$classId, $orgId]) === null) {
+        return ['ok' => false, 'error' => t('classroom.err_class')];
+    }
+    $granted = 0;
+    $skipped = 0;
+    foreach (class_learners($classId) as $l) {
+        $age = learner_age($l);
+        if ($age < (int) $item['min_age'] || $age > (int) $item['max_age']) {
+            $skipped++;
+            continue;
+        }
+        if (db_one('SELECT id FROM rs_library_items WHERE learner_id = ? AND item_id = ? AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(3))', [$l['id'], $item['id']]) !== null) {
+            continue;
+        }
+        db_exec("INSERT INTO rs_library_items (id, org_id, learner_id, item_id, source, granted_by) VALUES (?, ?, ?, ?, 'school', ?)", [uuid7(), $orgId, $l['id'], $item['id'], $user['id']]);
+        $granted++;
+    }
+    audit('resourcehub.library_granted', 'user', $user['id'], 'rs_item', $item['id'], ['class' => $classId, 'granted' => $granted], $orgId);
+    return ['ok' => true, 'granted' => $granted, 'skipped' => $skipped];
+}

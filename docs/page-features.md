@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**243 pages:** 200 ✅ built · 34 ◐ working shell (tools coming) · 9 ⬜ placeholder.
+**244 pages:** 207 ✅ built · 28 ◐ working shell (tools coming) · 9 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (65)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (66)
 - [Account](#account) (9)
 - [Learner](#learner) (29)
 - [MindGames](#mindgames) (10)
@@ -62,6 +62,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/legal/acceptable-use` | ✅ | Legal page (/legal/acceptable-use). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/children-privacy` | ✅ | Legal page (/legal/children-privacy). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/cookies` | ✅ | Legal page (/legal/cookies). DRAFT pending legal review | public | public | — | — | 0.6 |
+| `/legal/dpa` | ✅ | Legal page (/legal/dpa): data-processing agreement for schools. DRAFT pending legal review | public | public | — | — | 2.5 |
 | `/legal/privacy` | ✅ | Legal page (/legal/privacy). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/refunds` | ✅ | Legal page (/legal/refunds). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/terms` | ✅ | Legal page (/legal/terms). DRAFT pending legal review | public | public | — | — | 0.6 |
@@ -77,7 +78,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/report` | ✅ | Public read-only shared report (/report?t=…). Opened from a link a guardian created; shows first name and age band only; noindex; expires; can be turned off | public (link holder) | public | report | — | 1.5 |
 | `/reset-password` | ✅ | Choose a new password from the emailed link (/reset-password?token=) | public | sign-in | field | `/handlers/reset-password` | 0.7 |
 | `/resource-hub` | ✅ | Resource Hub catalogue (/resource-hub): eBooks, eWorkbooks, software, ed-tools and kits — IQSkool's own items and partner picks. Filters by category and ownership (GET, no JS). Rules: partner (affiliate) links are never shown here; detail pages show them to signed-in adults only | public | public | empty-state, module-landing, resource-card, section-head | — | 0.6 |
-| `/resource-hub/item` | ✅ | Resource Hub item (/resource-hub/item?slug=). Own items: plan inclusion or price. Partner picks: disclosure always; the partner link only for signed-in adults (never learners or visitors), through /api/v1/resource-hub/affiliate-click (step 2.7) so clicks are tracked without personal data | public | public | cta | — | 0.6 |
+| `/resource-hub/item` | ✅ | Resource Hub item (/resource-hub/item?slug=). Own items: plan inclusion or price. Partner picks: disclosure always; the partner link only for signed-in adults (never learners or visitors), through /api/v1/resource-hub/affiliate-click (step 2.7) so clicks are tracked without personal data | public | public | cta | `/handlers/library-grant`, `/handlers/resource-purchase` | 0.6 |
 | `/schools` | ✅ | Schools page (/schools) with the school demo request form (posts to /handlers/school-demo-request) | public | public | audience, field | `/handlers/school-demo-request` | 0.6 |
 | `/search` | ✅ | Search (/search?q=): courses, subjects, exams, Resource Hub items | public | public | — | — | 0.6 |
 | `/status` | ✅ | Service status (/status): live checks of web, database and cache. Returns 503 when a dependency is down | public | public | — | — | 0.6 |
@@ -208,13 +209,13 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/school/appraisal/frameworks` | ✅ | Appraisal framework (/school/appraisal/frameworks): the standards, indicators and rating levels in use | school | dashboard | — | — | 3.4 |
 | `/school/appraisal/observe` | ✅ | Lesson observation (/school/appraisal/observe?id=…): pick an educator in an open cycle and rate only what was seen, with strengths and next steps | school | dashboard | appraisal-ratings, field | `/handlers/observation-save` | 3.4 |
 | `/school/appraisal/review` | ✅ | Appraiser review (/school/appraisal/review?id=…): read the educator's self-review, observations and evidence, enter appraiser ratings and a summary, sign the review | school | dashboard | appraisal-compare, appraisal-extras, appraisal-ratings, field | `/handlers/appraisal-manager-save` | 3.4 |
-| `/school/billing` | ◐ | Invoices, purchase orders, per-term billing | school | dashboard | — | — | 2.5 |
+| `/school/billing` | ✅ | School billing (/school/billing?org=&invoice=): ask for an invoice for seats (one learner for a year at the school price, paid by bank transfer, purchase-order number optional); see invoices and their status; open one to print it with the bank details | school | dashboard | field | `/handlers/school-quote-request` | 2.5 |
 | `/school/classes` | ✅ | School classes (/school/classes?org=): every active class with its teachers, learners and join code; create a class; archive one | school | dashboard | field, tabs | `/handlers/class-create`, `/handlers/school-staff` | 1.7 |
-| `/school/data` | ◐ | Exports and data-processing agreement | school | dashboard | — | — | 2.5 |
+| `/school/data` | ✅ | School data (/school/data?org=): download learners, classes and results as CSV or a OneRoster 1.1 package (&export=learners\|classes\|results\|oneroster; every export is logged); accept the data-processing agreement; manage signed webhooks for the school's systems | school | dashboard | field, form-field | `/handlers/school-data` | — |
 | `/school/olympiad` | ◐ | Olympiad teams and entries | school | dashboard | — | — | 3.1 |
-| `/school/reports` | ◐ | Reports by class and subject | school | dashboard | — | — | 2.5 |
+| `/school/reports` | ✅ | School reports (/school/reports?org=): by class (learners, active this week, assignments, completion, average best score) and by StudyMate subject (learners practising, average best score, topics mastered); download the class report as CSV (&export=csv) | school | dashboard | — | — | 2.5 |
 | `/school/roster-import` | ✅ | CSV roster import (/school/roster-import?org=): upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each. After an import the page shows, once, the printable sheet of picture passwords and any lines that failed | school | dashboard | table | `/handlers/roster-import` | 1.7 |
-| `/school/seats` | ◐ | Seats at the school price per learner per year | school | dashboard | — | — | 2.5 |
+| `/school/seats` | ✅ | Seats (/school/seats?org=): seats bought (per invoice and period), how many are free, and every learner in the school's classes; tick learners to give them a seat (the school plan until the seat's period ends) or to free their seat | school | dashboard | — | `/handlers/seats-assign` | 2.5 |
 | `/school/staff-cpd` | ✅ | Staff courses (/school/staff-cpd): each teacher's course progress, completions and CPD hours | school | dashboard | — | — | 3.4 |
 | `/school/teachers` | ✅ | School staff (/school/teachers?org=): teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator). Vacancies: post a job on EdNet (verified schools), review applicants (/handlers/job-post-create) | school | dashboard | field, form-field | `/handlers/job-post-create`, `/handlers/school-staff` | 1.7 |
 
@@ -296,8 +297,8 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/exam-manager/mocks` | ◐ | Scheduled national mocks | exam-manager | dashboard | — | — | 2.1 |
 | `/exam-manager/results` | ◐ | Results and item analysis | exam-manager | dashboard | — | — | 2.1 |
 | `/finance` | ✅ | Finance home (/finance): cash in, monthly plan revenue, failed payments, refunds, plans ending soon | finance | dashboard | — | — | 0.10 |
-| `/finance/affiliates` | ◐ | Affiliate partners, clicks, conversions, commission | finance | dashboard | — | — | 2.7 |
-| `/finance/invoices` | ◐ | School invoices and purchase orders | finance | dashboard | — | — | 2.5 |
+| `/finance/affiliates` | ✅ | Affiliates (/finance/affiliates, ?partner=<id> to edit): partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid | finance | dashboard | field, form-field | `/handlers/affiliate-conversions-import`, `/handlers/affiliate-partner-save` | 2.7 |
+| `/finance/invoices` | ✅ | School invoices (/finance/invoices?status=open\|paid\|void\|all): invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error. Overdue invoices are flagged | finance | dashboard | — | `/handlers/finance-invoice` | 2.5 |
 | `/finance/orders` | ✅ | Orders (/finance/orders, ?invoice=… for one): search invoices, see payment and refunds, request a refund | finance | dashboard | field | `/handlers/admin-refund` | 0.10 |
 | `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and review pending payouts | finance | dashboard | earnings | `/handlers/royalties-run` | 4.x |
 | `/finance/refunds` | ✅ | Refunds (/finance/refunds): approve or reject refunds someone else requested; history | finance, admin | dashboard | — | `/handlers/admin-refund` | 0.10 |

@@ -1883,6 +1883,42 @@ CREATE TABLE IF NOT EXISTS acc_api_tokens (
   KEY ix_token_owner (owner_type, owner_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 130_create_sys_webhook_subscriptions
+CREATE TABLE IF NOT EXISTS sys_webhook_subscriptions (
+  id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  created_by UUID NOT NULL,
+  url VARCHAR(500) NOT NULL,
+  events JSON NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','disabled')),
+  failures INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_whs_org (org_id, status),
+  CHECK (JSON_VALID(events)),
+  CONSTRAINT fk_whs_org FOREIGN KEY (org_id) REFERENCES org_organizations (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 131_create_sys_webhook_deliveries
+CREATE TABLE IF NOT EXISTS sys_webhook_deliveries (
+  id UUID NOT NULL PRIMARY KEY,
+  subscription_id UUID NOT NULL,
+  event_id UUID NOT NULL,
+  event_type VARCHAR(60) NOT NULL,
+  payload JSON NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','delivered','failed')),
+  attempts SMALLINT NOT NULL DEFAULT 0,
+  last_status_code SMALLINT NULL,
+  next_attempt_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  delivered_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_whd_event (subscription_id, event_id),
+  KEY ix_whd_due (status, next_attempt_at),
+  CHECK (JSON_VALID(payload)),
+  CONSTRAINT fk_whd_sub FOREIGN KEY (subscription_id) REFERENCES sys_webhook_subscriptions (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 132_create_ol_seasons
 CREATE TABLE IF NOT EXISTS ol_seasons (
   id UUID PRIMARY KEY,
@@ -2718,4 +2754,8 @@ CREATE TABLE IF NOT EXISTS en_planner_entries (
 
 -- 199_alter_en_resources_body
 ALTER TABLE en_resources ADD COLUMN IF NOT EXISTS body MEDIUMTEXT NULL AFTER summary;
+
+-- 200_alter_bil_invoice_lines_seat
+ALTER TABLE bil_invoice_lines
+  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat'));
 

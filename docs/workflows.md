@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (65)
+### Public, sign-in and checkout (66)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -107,6 +107,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/legal/acceptable-use` | public | Legal page |
 | ✅ | `/legal/children-privacy` | public | Legal page |
 | ✅ | `/legal/cookies` | public | Legal page |
+| ✅ | `/legal/dpa` | public | Legal page: data-processing agreement for schools |
 | ✅ | `/legal/privacy` | public | Legal page |
 | ✅ | `/legal/refunds` | public | Legal page |
 | ✅ | `/legal/terms` | public | Legal page |
@@ -253,13 +254,13 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/school/appraisal/frameworks` | school | Appraisal framework: the standards, indicators and rating levels in use |
 | ✅ | `/school/appraisal/observe` | school | Lesson observation: pick an educator in an open cycle and rate only what was seen, with strengths and next steps |
 | ✅ | `/school/appraisal/review` | school | Appraiser review: read the educator's self-review, observations and evidence, enter appraiser ratings and a summary, sign the review |
-| ◐ | `/school/billing` | school | Invoices, purchase orders, per-term billing |
+| ✅ | `/school/billing` | school | School billing: ask for an invoice for seats (one learner for a year at the school price, paid by bank transfer, purchase-order number optional); see invoices and their status; open one to print it with the bank details |
 | ✅ | `/school/classes` | school | School classes: every active class with its teachers, learners and join code; create a class; archive one |
-| ◐ | `/school/data` | school | Exports and data-processing agreement |
+| ✅ | `/school/data` | school | School data: download learners, classes and results as CSV or a OneRoster 1.1 package (&export=learners\|classes\|results\|oneroster; every export is logged); accept the data-processing agreement; manage signed webhooks for the school's systems |
 | ◐ | `/school/olympiad` | school | Olympiad teams and entries |
-| ◐ | `/school/reports` | school | Reports by class and subject |
+| ✅ | `/school/reports` | school | School reports: by class (learners, active this week, assignments, completion, average best score) and by StudyMate subject (learners practising, average best score, topics mastered); download the class report as CSV (&export=csv) |
 | ✅ | `/school/roster-import` | school | CSV roster import: upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each |
-| ◐ | `/school/seats` | school | Seats at the school price per learner per year |
+| ✅ | `/school/seats` | school | Seats: seats bought (per invoice and period), how many are free, and every learner in the school's classes; tick learners to give them a seat (the school plan until the seat's period ends) or to free their seat |
 | ✅ | `/school/staff-cpd` | school | Staff courses: each teacher's course progress, completions and CPD hours |
 | ✅ | `/school/teachers` | school | School staff: teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator) |
 
@@ -341,8 +342,8 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ◐ | `/exam-manager/mocks` | exam-manager | Scheduled national mocks |
 | ◐ | `/exam-manager/results` | exam-manager | Results and item analysis |
 | ✅ | `/finance` | finance | Finance home: cash in, monthly plan revenue, failed payments, refunds, plans ending soon |
-| ◐ | `/finance/affiliates` | finance | Affiliate partners, clicks, conversions, commission |
-| ◐ | `/finance/invoices` | finance | School invoices and purchase orders |
+| ✅ | `/finance/affiliates` | finance | Affiliates: partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid |
+| ✅ | `/finance/invoices` | finance | School invoices: invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error |
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
 | ✅ | `/finance/payouts` | finance | Finance: tutor payouts: calculate monthly royalties and review pending payouts |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |

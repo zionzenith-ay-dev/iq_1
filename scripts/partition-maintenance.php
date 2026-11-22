@@ -34,7 +34,9 @@ function period_start(DateTimeImmutable $d, string $g): DateTimeImmutable
 
 function period_next(DateTimeImmutable $d, string $g): DateTimeImmutable
 {
-    return $d->modify(match ($g) { 'month' => '+1 month', 'half' => '+6 months', default => '+1 year' });
+    return $d->modify(match ($g) {
+        'month' => '+1 month', 'half' => '+6 months', default => '+1 year'
+    });
 }
 
 function period_name(DateTimeImmutable $start, string $g): string
@@ -50,8 +52,8 @@ $dry = in_array('--dry-run', $argv ?? [], true);
 $utc = new DateTimeZone('UTC');
 try {
     foreach (PARTITIONED as $table => [$column, $g, $ahead]) {
-        $parts = db_all("SELECT PARTITION_NAME AS name, PARTITION_DESCRIPTION AS bound, TABLE_ROWS AS est FROM information_schema.PARTITIONS
-                         WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ? AND PARTITION_NAME IS NOT NULL ORDER BY PARTITION_ORDINAL_POSITION", [$table]);
+        $parts = db_all('SELECT PARTITION_NAME AS name, PARTITION_DESCRIPTION AS bound, TABLE_ROWS AS est FROM information_schema.PARTITIONS
+                         WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = ? AND PARTITION_NAME IS NOT NULL ORDER BY PARTITION_ORDINAL_POSITION', [$table]);
         if ($parts === [] || end($parts)['name'] !== 'pmax') {
             echo "$table: not partitioned with a pmax partition — skipped\n";
             continue;
@@ -73,7 +75,7 @@ try {
         }
         // sql: fixed fragment (table and partition names come from the PARTITIONED constant and dates, never from input)
         $sql = "ALTER TABLE `$table` REORGANIZE PARTITION pmax INTO (" . implode(', ', $new) . ', PARTITION pmax VALUES LESS THAN (MAXVALUE))';
-        echo ($dry ? '  [dry run] ' : '  ') . "adding " . count($new) . ' partition(s) up to ' . $horizon->format('Y-m-d') . "\n";
+        echo ($dry ? '  [dry run] ' : '  ') . 'adding ' . count($new) . ' partition(s) up to ' . $horizon->format('Y-m-d') . "\n";
         if (!$dry) {
             db_exec($sql);
         }

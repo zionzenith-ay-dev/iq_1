@@ -406,12 +406,12 @@ function ws_worksheet_build(array $user, array $input, bool $logTime = true): ar
 function ws_growth(string $userId): array
 {
     $year = gmdate('Y') . '-01-01';
-    $byTool = db_all("SELECT tool, SUM(minutes_saved) AS m FROM en_time_saved_log WHERE educator_id = ? AND occurred_on >= UTC_DATE() - INTERVAL 90 DAY GROUP BY tool ORDER BY m DESC", [$userId]);
+    $byTool = db_all('SELECT tool, SUM(minutes_saved) AS m FROM en_time_saved_log WHERE educator_id = ? AND occurred_on >= UTC_DATE() - INTERVAL 90 DAY GROUP BY tool ORDER BY m DESC', [$userId]);
     return [
         'cpd_hours' => cpd_hours($userId),
         'cpd_year' => (float) (db_one('SELECT COALESCE(SUM(hours), 0) AS h FROM en_cpd_log WHERE educator_id = ? AND occurred_on >= ?', [$userId, $year])['h'] ?? 0),
         'cpd_recent' => db_all('SELECT source, title, hours, occurred_on FROM en_cpd_log WHERE educator_id = ? ORDER BY occurred_on DESC LIMIT 8', [$userId]),
-        'certificates' => (int) (db_one("SELECT COUNT(*) AS n FROM en_credentials WHERE educator_id = ? AND revoked_at IS NULL AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP())", [$userId])['n'] ?? 0),
+        'certificates' => (int) (db_one('SELECT COUNT(*) AS n FROM en_credentials WHERE educator_id = ? AND revoked_at IS NULL AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP())', [$userId])['n'] ?? 0),
         'time_saved' => (int) (db_one('SELECT COALESCE(SUM(minutes_saved), 0) AS m FROM en_time_saved_log WHERE educator_id = ?', [$userId])['m'] ?? 0),
         'time_by_tool' => array_map(fn ($r) => ['tool' => $r['tool'], 'minutes' => (int) $r['m']], $byTool),
         'goals' => db_all("SELECT title, status, updated_at FROM en_development_goals WHERE educator_id = ? ORDER BY status = 'achieved', updated_at DESC LIMIT 10", [$userId]),

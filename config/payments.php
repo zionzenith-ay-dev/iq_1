@@ -3,6 +3,8 @@
  * IQSkool — payment providers. Secrets come from the environment only (never committed).
  * Paystack mode: "live" when PAYSTACK_SECRET is set (sk_test_… for Paystack test mode, sk_live_… for real money);
  * "mock" on local machines without a key (a fake checkout page at /dev/paystack); otherwise "off".
+ * PAYMENT_PROVIDER picks who takes new payments: paystack (default), flutterwave (step 2.5) or stripe (international,
+ * step 3.5). A provider without its key is off, and checkout falls back to Paystack.
  * Spec: docs/billing.md · ADR-002
  */
 declare(strict_types=1);
@@ -18,6 +20,24 @@ return [
         'channels' => ['card', 'bank', 'ussd', 'bank_transfer'],
         'mock' => env('APP_ENV', 'local') === 'local' && env('PAYSTACK_MOCK', '1') === '1',
     ],
+    'provider' => env('PAYMENT_PROVIDER', 'paystack'),
+    'flutterwave' => [
+        'secret' => env('FLUTTERWAVE_SECRET', ''),
+        'webhook_hash' => env('FLUTTERWAVE_WEBHOOK_HASH', ''),
+        'base_url' => 'https://api.flutterwave.com',
+    ],
+    'stripe' => [
+        'secret' => env('STRIPE_SECRET', ''),
+        'webhook_secret' => env('STRIPE_WEBHOOK_SECRET', ''),
+        'base_url' => 'https://api.stripe.com',
+        'api_version' => '2024-06-20',
+    ],
+    // Schools pay seats by bank transfer against an invoice (purchase order allowed), due in 30 days.
+    'school_invoice_days' => 30,
+    'school_min_seats' => 10,
+    'bank_transfer' => ['bank' => env('BANK_NAME', ''), 'account_name' => env('BANK_ACCOUNT_NAME', 'IQSkool'), 'account_number' => env('BANK_ACCOUNT_NUMBER', '')],
+    // Affiliate postbacks are signed with HMAC-SHA256 of the raw body (header X-IQS-Signature).
+    'affiliate_postback_secret' => env('AFFILIATE_POSTBACK_SECRET', ''),
     'invoice_prefix' => 'IQS',
     // VAT 7.5% (Nigeria). Advertised prices include VAT: invoices record the VAT part of the total (docs/billing.md §4).
     'vat_bps' => 750,

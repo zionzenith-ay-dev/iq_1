@@ -20,14 +20,17 @@ switch ($action) {
         }
         flash('success', t('school.st_sent'));
         redirect('/school/teachers?org=' . rawurlencode($org));
+        // no break
     case 'cancel':
         school_invite_cancel($user, $org, (string) ($_POST['invite'] ?? ''));
         flash('success', t('school.st_cancelled'));
         redirect('/school/teachers?org=' . rawurlencode($org));
+        // no break
     case 'remove':
         $ok = school_staff_remove($user, $org, (string) ($_POST['user'] ?? ''), (string) ($_POST['role'] ?? ''));
         flash($ok ? 'success' : 'error', t($ok ? 'school.st_removed' : 'school.st_remove_failed'));
         redirect('/school/teachers?org=' . rawurlencode($org));
+        // no break
     case 'archive_class':
         $ok = school_class_archive($user, $org, (string) ($_POST['class'] ?? ''));
         flash($ok ? 'success' : 'error', t($ok ? 'school.cl_archived' : 'school.err_not_admin'));

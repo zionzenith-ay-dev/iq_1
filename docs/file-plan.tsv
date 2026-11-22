@@ -446,6 +446,7 @@ database/migrations/196_create_en_cpd_practicums.sql	migration	0	0.7	What an edu
 database/migrations/197_create_en_event_registrations.sql	migration	0	0.7	Educator places at EdNet events (attendance counts as CPD)
 database/migrations/198_create_en_planner_entries.sql	migration	0	0.7	Teacher weekly planner slots
 database/migrations/199_alter_en_resources_body.sql	migration	0	0.7	Text of teacher-contributed resources
+database/migrations/200_alter_bil_invoice_lines_seat.sql	migration	0	0.7	School seat lines on invoices
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -1068,6 +1069,7 @@ public/handlers/educator-profile-save.php	handler	2	2.4	POST handler: educator p
 public/handlers/event-register.php	handler	2	2.4	POST handler: event register
 public/handlers/examprep-cbt-save.php	handler	2	2.1	POST handler: examprep cbt save
 public/handlers/examprep-cbt-start.php	handler	2	2.1	POST handler: examprep cbt start
+public/handlers/finance-invoice.php	handler	2	2.5	POST handler: finance invoice
 public/handlers/forgot-password.php	handler	0	0.7	POST handler: forgot password
 public/handlers/invoice-download.php	handler	0	0.9	POST handler: invoice download
 public/handlers/job-apply.php	handler	3	3.4	POST handler: job apply
@@ -1114,6 +1116,7 @@ public/handlers/roster-import.php	handler	1	1.7	POST handler: roster import
 public/handlers/royalties-run.php	handler	4	4.x	POST handler: royalties run
 public/handlers/safeguarding-action.php	handler	0	0.10	POST handler: safeguarding action
 public/handlers/safety-report.php	handler	0	0.10	POST handler: safety report
+public/handlers/school-data.php	handler	2	2.5	POST handler: school data
 public/handlers/school-demo-request.php	handler	0	0.6	POST handler: school demo request
 public/handlers/school-invite-answer.php	handler	1	1.7	POST handler: school invite answer
 public/handlers/school-quote-request.php	handler	2	2.5	POST handler: school quote request
@@ -1188,6 +1191,7 @@ public/legal/_legal.php	template	0	0.6	Shared legal page layout
 public/legal/acceptable-use.php	page	0	0.6	Acceptable use policy
 public/legal/children-privacy.php	page	0	0.6	Children's privacy notice for parents
 public/legal/cookies.php	page	0	0.6	Cookie notice
+public/legal/dpa.php	page	0	0.6	Data-processing agreement for schools (accepted on /school/data)
 public/legal/privacy.php	page	0	0.6	Privacy notice
 public/legal/refunds.php	page	0	0.6	Refund policy
 public/legal/terms.php	page	0	0.6	Terms of service
@@ -1357,6 +1361,7 @@ scripts/retention-cleanup.php	script	0	0.4	Retention and anonymisation
 scripts/royalties-run.php	script	4	4.x	Monthly tutor-subject royalties (cron on the 1st)
 scripts/smoke-test.php	script	0	0.6	Requests every public URL and checks status and title
 scripts/sql_functions.php	script	0	0.4	SQL helpers shared by db-migrate.php and db-seed.php
+scripts/webhooks-deliver.php	script	2	2.6	Queue and send signed outbound webhooks
 scripts/weekly-parent-report.php	script	1	1.5	Weekly parent report
 services/code-runner/sandbox/README.md	doc	3	3.2	Sandbox images and limits
 services/code-runner/worker.php	service	3	3.2	Code runner worker (isolate sandboxes, no network)
@@ -1397,6 +1402,7 @@ templates/emails/payment-failed.php	template	0	0.9	Email template: payment-faile
 templates/emails/receipt.php	template	0	0.9	Email template: receipt
 templates/emails/renewal-reminder.php	template	0	0.9	Email template: renewal-reminder
 templates/emails/school-invite.php	template	1	1.7	Email template: school-invite
+templates/emails/school-invoice.php	template	2	2.5	Email template: school-invoice
 templates/emails/tutoring-booked.php	template	4	4.x	Email template: tutoring-booked
 templates/emails/verify-email.php	template	0	0.7	Email template: verify-email
 templates/emails/weekly-report.php	template	1	1.5	Email template: weekly-report
@@ -1523,6 +1529,7 @@ tests/Feature/Pages/Learn_Techkids_LabPreviewPageTest.php	test	1	1.3	Feature tes
 tests/Feature/Pages/Legal_AcceptableUsePageTest.php	test	0	0.6	Feature test for /legal/acceptable-use
 tests/Feature/Pages/Legal_ChildrenPrivacyPageTest.php	test	0	0.6	Feature test for /legal/children-privacy
 tests/Feature/Pages/Legal_CookiesPageTest.php	test	0	0.6	Feature test for /legal/cookies
+tests/Feature/Pages/Legal_DpaPageTest.php	test	0	0.6	Feature test for /legal/dpa
 tests/Feature/Pages/Legal_PrivacyPageTest.php	test	0	0.6	Feature test for /legal/privacy
 tests/Feature/Pages/Legal_RefundsPageTest.php	test	0	0.6	Feature test for /legal/refunds
 tests/Feature/Pages/Legal_TermsPageTest.php	test	0	0.6	Feature test for /legal/terms

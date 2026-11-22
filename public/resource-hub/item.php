@@ -33,7 +33,19 @@ public_page(['key' => 'resource-item', 'title' => $item['title'] . ' — Resourc
     <?php if ($item['included_in_tier']): ?><p><strong><?= e(t('marketing.resources.included', ['tier' => t('common.tiers.' . $item['included_in_tier'])])) ?></strong></p><?php endif; ?>
     <?php if ($item['price_minor'] !== null): ?><p><strong><?= e(t('marketing.resources.price', ['price' => format_money((int) $item['price_minor'], (string) $item['currency'])])) ?></strong> <span class="muted">(<?= e(t('billing.term_short.3')) ?>)</span></p>
       <p class="muted"><?= e(t('billing.buy_resource')) ?>: <?php foreach (billing_terms() as $m): ?><?= e(t('billing.term_short.' . $m) . ' ' . format_money(billing_term_amount((int) $item['price_minor'], $m))) ?><?= $m !== 12 ? ' · ' : '' ?><?php endforeach; ?></p>
-      <a class="btn btn--primary" href="<?= e(current_user() ? '/checkout?type=resource&slug=' . rawurlencode($item['slug']) . '&months=3' : '/login') ?>"><?= e(t('billing.buy')) ?></a>
+      <?php if (current_user()): ?>
+      <form class="form form--inline" method="post" action="/handlers/resource-purchase"><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($item['slug']) ?>">
+        <div class="field"><label for="rp-months"><?= e(t('billing.term')) ?></label><select id="rp-months" name="months"><?php foreach (billing_terms() as $m): ?><option value="<?= e((string) $m) ?>"><?= e(t('billing.term_short.' . $m)) ?></option><?php endforeach; ?></select></div>
+        <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t('billing.buy')) ?></button></div></form>
+      <?php else: ?><a class="btn btn--primary" href="/login"><?= e(t('billing.buy')) ?></a><?php endif; ?>
+    <?php endif; ?>
+    <?php $me = current_user(); $schools = $me && in_array('school', $me['roles'], true) && $item['audience'] === 'learner' ? school_orgs($me) : [];
+    if ($schools !== [] && ($item['included_in_tier'] !== null || $item['price_minor'] === null)): $classes = []; foreach ($schools as $o) { foreach (school_classes($o['id']) as $c) { $classes[$o['id'] . '|' . $c['id']] = $o['name'] . ' — ' . $c['name']; } } ?>
+      <?php if ($classes !== []): ?>
+      <form class="form form--inline" method="post" action="/handlers/library-grant"><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($item['slug']) ?>">
+        <div class="field"><label for="lg-class"><?= e(t('school.lg_class')) ?></label><select id="lg-class" name="class"><?php foreach ($classes as $k => $label): ?><option value="<?= e($k) ?>"><?= e($label) ?></option><?php endforeach; ?></select></div>
+        <div class="form-actions"><button class="btn btn--secondary" type="submit"><?= e(t('school.lg_give')) ?></button></div></form>
+      <?php endif; ?>
     <?php endif; ?>
   <?php endif; ?>
   <?php if ($isAffiliate): ?>

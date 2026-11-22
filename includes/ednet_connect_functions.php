@@ -322,8 +322,8 @@ function connect_jobs(string $userId, string $subject = ''): array
 /** The educator's active credentials (to choose which to share with an application). */
 function connect_my_credentials(string $userId): array
 {
-    $rows = db_all("SELECT c.id, c.verification_code, c.issued_at, d.code, d.title FROM en_credentials c JOIN en_credential_definitions d ON d.id = c.definition_id
-                   WHERE c.educator_id = ? AND c.revoked_at IS NULL AND (c.expires_at IS NULL OR c.expires_at > UTC_TIMESTAMP()) ORDER BY c.issued_at DESC", [$userId]);
+    $rows = db_all('SELECT c.id, c.verification_code, c.issued_at, d.code, d.title FROM en_credentials c JOIN en_credential_definitions d ON d.id = c.definition_id
+                   WHERE c.educator_id = ? AND c.revoked_at IS NULL AND (c.expires_at IS NULL OR c.expires_at > UTC_TIMESTAMP()) ORDER BY c.issued_at DESC', [$userId]);
     foreach ($rows as &$r) {
         $r['name'] = json_decode((string) $r['title'], true)['en'] ?? $r['code'];
     }

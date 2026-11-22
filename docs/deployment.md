@@ -60,6 +60,7 @@ Cloudflare in front (Full Strict TLS, origin certificates). Email domain with SP
 | `scripts/analytics-nightly.php` | Daily 03:00 WAT (replica) | Worker server |
 | `scripts/retention-cleanup.php` | Daily 04:00 WAT | Worker server |
 | `scripts/weekly-parent-report.php` | Sundays 18:00 WAT | Worker server |
+| `scripts/webhooks-deliver.php` | Every minute | Worker server |
 | `scripts/build-content-packs.php` | Nightly + on publish | Worker server |
 | `scripts/partition-maintenance.php` | Monthly, 1st 01:00 | Worker server |
 | `scripts/leaderboard-snapshot.php` | Every 10 minutes | Worker server |

@@ -11,6 +11,8 @@
 declare(strict_types=1);
 
 const BILLING_TIER_RANK = ['free' => 0, 'pro' => 1, 'elite' => 2, 'genius' => 3];
+/** Card and bank-app payment providers (bank-transfer invoices use provider "invoice"). */
+const PAYMENT_PROVIDERS = ['paystack', 'flutterwave', 'stripe'];
 
 function billing_terms(): array
 {
@@ -165,6 +167,52 @@ function billing_payable_learners(array $user): array
     return $out;
 }
 
+/** The provider that takes new payments: the configured one when it has a key, else Paystack. */
+function payment_provider(): string
+{
+    $p = (string) config('payments.provider', 'paystack');
+    return in_array($p, PAYMENT_PROVIDERS, true) && payment_mode($p) !== 'off' ? $p : 'paystack';
+}
+
+/** live | mock | off for a provider. */
+function payment_mode(string $provider): string
+{
+    return match ($provider) {
+        'flutterwave' => flutterwave_mode(),
+        'stripe' => stripe_mode(),
+        default => paystack_mode(),
+    };
+}
+
+function payment_initialize(string $provider, array $invoice, string $email, string $callbackUrl): string
+{
+    return match ($provider) {
+        'flutterwave' => flutterwave_initialize($invoice, $email, $callbackUrl),
+        'stripe' => stripe_initialize($invoice, $email, $callbackUrl),
+        default => paystack_initialize($invoice, $email, $callbackUrl),
+    };
+}
+
+/** @return array{status:string, amount:int, currency:string, channel:?string, id:string} */
+function payment_verify(string $provider, string $reference): array
+{
+    return match ($provider) {
+        'flutterwave' => flutterwave_verify($reference),
+        'stripe' => stripe_verify($reference),
+        default => paystack_verify($reference),
+    };
+}
+
+function payment_refund(string $provider, string $reference, int $amountMinor): string
+{
+    return match ($provider) {
+        'flutterwave' => flutterwave_refund($reference, $amountMinor),
+        'stripe' => stripe_refund($reference, $amountMinor),
+        default => paystack_refund($reference, $amountMinor),
+    };
+}
+
+
 /**
  * Create an open invoice and start payment with Paystack.
  * @return array{ok:bool, error?:string, redirect?:string, reference?:string}
@@ -174,7 +222,8 @@ function checkout_create(array $user, array $item): array
     if (!empty($user['is_child'])) {
         return ['ok' => false, 'error' => t('billing.ask_parent')];
     }
-    if (paystack_mode() === 'off') {
+    $provider = payment_provider();
+    if (payment_mode($provider) === 'off') {
         return ['ok' => false, 'error' => t('billing.payments_off')];
     }
     $q = billing_quote($user, $item);
@@ -189,7 +238,7 @@ function checkout_create(array $user, array $item): array
     $invoiceId = uuid7();
     $reference = 'iqs_' . bin2hex(random_bytes(10));
     $number = config('payments.invoice_prefix') . '-' . gmdate('Ym') . '-' . strtoupper(substr(bin2hex(random_bytes(4)), 0, 6));
-    db_tx(function () use ($invoiceId, $org, $user, $number, $reference, $q): void {
+    db_tx(function () use ($invoiceId, $org, $user, $number, $reference, $q, $provider): void {
         db_exec('INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE billing_email = VALUES(billing_email)',
             [$org, $user['email'], $user['name']]);
         $vat = billing_vat_included((int) $q['total']);
@@ -201,13 +250,13 @@ function checkout_create(array $user, array $item): array
                 [uuid7(), $invoiceId, mb_substr($l['description'], 0, 200), $l['item_type'], $l['item_ref'], $l['learner_id'], $l['term_months'], $l['price_id'],
                  $l['quantity'], $l['unit'], $l['unit'] * $l['quantity']]);
         }
-        db_exec("INSERT INTO bil_payments (id, org_id, invoice_id, provider, provider_ref, amount_minor, currency, status) VALUES (?, ?, ?, 'paystack', ?, ?, 'NGN', 'pending')",
-            [uuid7(), $org, $invoiceId, $reference, $q['total']]);
+        db_exec("INSERT INTO bil_payments (id, org_id, invoice_id, provider, provider_ref, amount_minor, currency, status) VALUES (?, ?, ?, ?, ?, ?, 'NGN', 'pending')",
+            [uuid7(), $org, $invoiceId, $provider, $reference, $q['total']]);
     });
     audit('billing.checkout_started', 'user', $user['id'], 'invoice', $invoiceId, ['total' => $q['total'], 'type' => $item['type']], $org);
     $invoice = db_one('SELECT * FROM bil_invoices WHERE id = ?', [$invoiceId]);
     try {
-        $redirect = paystack_initialize($invoice, (string) $user['email'], url('/checkout/return'));
+        $redirect = payment_initialize($provider, $invoice, (string) $user['email'], url('/checkout/return'));
     } catch (Throwable $e) {
         return ['ok' => false, 'error' => t('billing.provider_down')];
     }
@@ -227,14 +276,18 @@ function billing_confirm(string $reference): string
     if ($invoice['status'] === 'paid') {
         return 'already_paid';
     }
+    $provider = (string) (db_one('SELECT provider FROM bil_payments WHERE invoice_id = ? AND provider_ref = ?', [$invoice['id'], $reference])['provider'] ?? 'paystack');
+    if (!in_array($provider, PAYMENT_PROVIDERS, true)) {
+        return 'pending';   // bank-transfer invoices are confirmed by finance (finance_invoice_mark_paid)
+    }
     try {
-        $v = paystack_verify($reference);
+        $v = payment_verify($provider, $reference);
     } catch (Throwable $e) {
         return 'pending';
     }
     if ($v['status'] !== 'success') {
         if (in_array($v['status'], ['failed', 'abandoned', 'reversed'], true)) {
-            if (db_exec("UPDATE bil_payments SET status = 'failed' WHERE provider = 'paystack' AND provider_ref = ? AND status = 'pending'", [$reference]) > 0) {
+            if (db_exec("UPDATE bil_payments SET status = 'failed' WHERE provider = ? AND provider_ref = ? AND status = 'pending'", [$provider, $reference]) > 0) {
                 billing_payment_failed_notify($invoice);   // once: only the call that marks it failed sends the email
             }
             return 'failed';
@@ -246,13 +299,13 @@ function billing_confirm(string $reference): string
         audit('billing.amount_mismatch', 'system', null, 'invoice', $invoice['id'], ['expected' => (int) $invoice['total_minor'], 'got' => $v['amount']], $invoice['org_id']);
         return 'mismatch';
     }
-    $result = db_tx(function () use ($invoice, $v): string {
+    $result = db_tx(function () use ($invoice, $v, $provider): string {
         $locked = db_one('SELECT status FROM bil_invoices WHERE id = ? FOR UPDATE', [$invoice['id']]);
         if ($locked['status'] === 'paid') {
             return 'already_paid';
         }
         db_exec("UPDATE bil_invoices SET status = 'paid', paid_at = CURRENT_TIMESTAMP(3) WHERE id = ?", [$invoice['id']]);
-        db_exec("UPDATE bil_payments SET status = 'succeeded', method = ? WHERE provider = 'paystack' AND provider_ref = ?", [$v['channel'], $invoice['checkout_ref']]);
+        db_exec("UPDATE bil_payments SET status = 'succeeded', method = ? WHERE provider = ? AND provider_ref = ?", [$v['channel'], $provider, $invoice['checkout_ref']]);
         $platform = 0;
         $tutor = 0;
         foreach (db_all('SELECT * FROM bil_invoice_lines WHERE invoice_id = ? AND fulfilled_at IS NULL', [$invoice['id']]) as $line) {
@@ -263,7 +316,7 @@ function billing_confirm(string $reference): string
         }
         // Double-entry ledger: cash in = platform revenue + amounts owed to tutors.
         $txn = uuid7();
-        $entries = [['cash:paystack', (int) $invoice['total_minor']], ['revenue:sales', -$platform]];
+        $entries = [['cash:' . $provider, (int) $invoice['total_minor']], ['revenue:sales', -$platform]];
         if ($tutor > 0) {
             $entries[] = ['payable:tutors', -$tutor];
         }
@@ -297,6 +350,12 @@ function billing_confirm(string $reference): string
     return $result;
 }
 
+/** The provider an invoice was (or is being) paid through: paystack, flutterwave, stripe or invoice (bank transfer). */
+function billing_invoice_provider(string $invoiceId): string
+{
+    return (string) (db_one('SELECT provider FROM bil_payments WHERE invoice_id = ? ORDER BY created_at DESC LIMIT 1', [$invoiceId])['provider'] ?? 'paystack');
+}
+
 /**
  * Grant what a paid line bought. Returns [platform revenue, tutor share] in kobo.
  * @return array{0:int,1:int}
@@ -307,6 +366,17 @@ function billing_fulfil_line(array $invoice, array $line): array
     $amount = (int) $line['amount_minor'];
     $now = gmdate('Y-m-d H:i:s');
     switch ($line['item_type']) {
+        case 'seat':
+            // A school's seats: one subscription for the term with that many unassigned seats (school_seat_assign()).
+            $subId = uuid7();
+            $end = billing_add_months($now, max(1, $months));
+            db_exec("INSERT INTO bil_subscriptions (id, org_id, status, provider, provider_ref, current_period_start, current_period_end) VALUES (?, ?, 'active', ?, ?, ?, ?)",
+                [$subId, $invoice['org_id'], billing_invoice_provider($invoice['id']), $invoice['number'], $now, $end]);
+            db_exec('INSERT INTO bil_subscription_items (id, subscription_id, price_id, quantity) VALUES (?, ?, ?, ?)', [uuid7(), $subId, $line['price_id'], (int) $line['quantity']]);
+            for ($i = 0; $i < (int) $line['quantity']; $i++) {
+                db_exec('INSERT INTO org_seat_allocations (id, org_id, subscription_id) VALUES (?, ?, ?)', [uuid7(), $invoice['org_id'], $subId]);
+            }
+            return [$amount, 0];
         case 'plan':
             if ($line['learner_id'] === null) {
                 return [$amount, 0];   // bulk plan header line; the child lines carry the access
@@ -330,8 +400,8 @@ function billing_fulfil_line(array $invoice, array $line): array
                 [uuid7(), $invoice['org_id'], $line['learner_id'], json_encode(['product' => $product['code'], 'name' => $product['name'], 'tier' => $tier,
                  'modules' => $features['modules'] ?? [], 'tutor_subjects' => !empty($features['tutor_subjects']), 'monthly_revenue_minor' => $monthly]), $invoice['id'], $start, $end]);
             $subId = uuid7();
-            db_exec("INSERT INTO bil_subscriptions (id, org_id, status, provider, provider_ref, current_period_start, current_period_end) VALUES (?, ?, 'active', 'paystack', ?, ?, ?)",
-                [$subId, $invoice['org_id'], $invoice['checkout_ref'], $start, $end]);
+            db_exec("INSERT INTO bil_subscriptions (id, org_id, status, provider, provider_ref, current_period_start, current_period_end) VALUES (?, ?, 'active', ?, ?, ?, ?)",
+                [$subId, $invoice['org_id'], billing_invoice_provider($invoice['id']), $invoice['checkout_ref'], $start, $end]);
             if ($line['price_id'] !== null) {
                 db_exec('INSERT INTO bil_subscription_items (id, subscription_id, price_id, quantity, learner_id) VALUES (?, ?, ?, 1, ?)', [uuid7(), $subId, $line['price_id'], $line['learner_id']]);
             }
@@ -375,7 +445,7 @@ function learner_plan(?string $learnerId): array
         return $free;
     }
     $best = $free;
-    foreach (db_all("SELECT limits, expires_at FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND starts_at <= UTC_TIMESTAMP() AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP())", [$learnerId]) as $e) {
+    foreach (db_all("SELECT limits, expires_at FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND starts_at <= UTC_TIMESTAMP(3) AND (expires_at IS NULL OR expires_at > UTC_TIMESTAMP(3))", [$learnerId]) as $e) {
         $l = json_decode((string) $e['limits'], true) ?: [];
         $tier = (string) ($l['tier'] ?? 'pro');
         if (BILLING_TIER_RANK[$tier] > BILLING_TIER_RANK[$best['tier']] || ($tier === $best['tier'] && $e['expires_at'] > $best['expires_at'])) {
@@ -385,7 +455,7 @@ function learner_plan(?string $learnerId): array
     }
     // A plan bought from a later start date (renewal) extends the same plan: report the furthest expiry.
     if ($best['tier'] !== 'free') {
-        $furthest = db_one("SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND JSON_VALUE(limits, '$.product') = ? AND expires_at > UTC_TIMESTAMP()", [$learnerId, $best['product']]);
+        $furthest = db_one("SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE learner_id = ? AND feature = 'plan' AND JSON_VALUE(limits, '$.product') = ? AND expires_at > UTC_TIMESTAMP(3)", [$learnerId, $best['product']]);
         $best['expires_at'] = $furthest['e'] ?? $best['expires_at'];
     }
     return $best;
@@ -609,7 +679,7 @@ function billing_payment_failed_notify(array $invoice): void
 }
 
 /**
- * Daily reconciliation. Re-checks pending payments with Paystack (missed webhooks and closed tabs), then looks for
+ * Daily reconciliation. Re-checks pending card payments with their provider (missed webhooks and closed tabs), then looks for
  * problems: paid invoices without a succeeded payment, ledger transactions that don't balance, paid lines not
  * fulfilled, and webhook events that failed. Returns counts and the problems found (empty list = all good).
  * @return array{checked:int, confirmed:int, failed:int, problems:list<string>}
@@ -617,7 +687,7 @@ function billing_payment_failed_notify(array $invoice): void
 function billing_reconcile(int $maxAgeDays = 7): array
 {
     $out = ['checked' => 0, 'confirmed' => 0, 'failed' => 0, 'problems' => []];
-    $pending = db_all("SELECT provider_ref FROM bil_payments WHERE provider = 'paystack' AND status = 'pending'
+    $pending = db_all("SELECT provider_ref FROM bil_payments WHERE provider IN ('paystack', 'flutterwave', 'stripe') AND status = 'pending'
                        AND created_at < UTC_TIMESTAMP() - INTERVAL 15 MINUTE AND created_at > UTC_TIMESTAMP() - INTERVAL ? DAY", [$maxAgeDays]);
     foreach ($pending as $p) {
         $out['checked']++;
@@ -740,7 +810,7 @@ function billing_refund_request(array $staff, string $invoiceId, int $amountMino
  */
 function billing_refund_decide(array $staff, string $refundId, bool $approve): array
 {
-    $r = db_one('SELECT r.*, p.invoice_id, p.provider_ref AS payment_ref, p.amount_minor AS paid FROM bil_refunds r JOIN bil_payments p ON p.id = r.payment_id WHERE r.id = ?', [$refundId]);
+    $r = db_one('SELECT r.*, p.invoice_id, p.provider, p.provider_ref AS payment_ref, p.amount_minor AS paid FROM bil_refunds r JOIN bil_payments p ON p.id = r.payment_id WHERE r.id = ?', [$refundId]);
     if ($r === null || !in_array($r['status'], ['requested', 'approved'], true)) {
         return ['ok' => false, 'error' => t('admin.refund_missing')];
     }
@@ -754,7 +824,7 @@ function billing_refund_decide(array $staff, string $refundId, bool $approve): a
     }
     db_exec("UPDATE bil_refunds SET status = 'approved', approved_by = ? WHERE id = ?", [$staff['id'], $refundId]);
     try {
-        $providerRef = paystack_refund((string) $r['payment_ref'], (int) $r['amount_minor']);
+        $providerRef = $r['provider'] === 'invoice' ? 'bank-' . substr(bin2hex(random_bytes(6)), 0, 12) : payment_refund((string) $r['provider'], (string) $r['payment_ref'], (int) $r['amount_minor']);
     } catch (Throwable $e) {
         audit('billing.refund_provider_failed', 'staff', $staff['id'], 'refund', $refundId);
         return ['ok' => false, 'error' => t('admin.refund_provider')];
@@ -773,7 +843,7 @@ function billing_refund_decide(array $staff, string $refundId, bool $approve): a
             AND source_id IN (SELECT r2.id FROM bil_refunds r2 JOIN bil_payments p2 ON p2.id = r2.payment_id WHERE p2.invoice_id = ?)", [$invoice['id']])['n'] ?? 0));
         $fromOwed = min($owed, $amount);
         $txn = uuid7();
-        foreach ([['cash:paystack', -$amount], ['payable:refunds', $fromOwed], ['revenue:sales', $amount - $fromOwed]] as [$account, $amt]) {
+        foreach ([['cash:' . $r['provider'], -$amount], ['payable:refunds', $fromOwed], ['revenue:sales', $amount - $fromOwed]] as [$account, $amt]) {
             if ($amt !== 0) {
                 db_exec("INSERT INTO bil_ledger_entries (id, txn_id, account, org_id, amount_minor, currency, source_type, source_id) VALUES (?, ?, ?, ?, ?, 'NGN', 'refund', ?)",
                     [uuid7(), $txn, $account, $invoice['org_id'], $amt, $refundId]);
@@ -792,4 +862,155 @@ function billing_refund_decide(array $staff, string $refundId, bool $approve): a
     }
     audit('billing.refund_processed', 'staff', $staff['id'], 'refund', $refundId, ['amount' => (int) $r['amount_minor'], 'invoice' => $r['invoice_id']]);
     return ['ok' => true, 'status' => 'processed'];
+}
+
+// --- School invoices (bank transfer against a purchase order, step 2.5) ---------------------------------------------
+
+/** The school seat price (per learner per year) from the price book. */
+function billing_seat_price(): ?array
+{
+    return db_one("SELECT pr.id AS price_id, pr.amount_minor, pr.currency, p.code, p.name, p.features FROM cat_prices pr JOIN cat_products p ON p.id = pr.product_id
+                   WHERE p.code = 'seat.school' AND p.active = 1 AND pr.region_code = 'NG' AND pr.active_from <= UTC_TIMESTAMP() ORDER BY pr.active_from DESC LIMIT 1");
+}
+
+/**
+ * Issue an open invoice for N school seats for a year, payable by bank transfer within the configured days. The
+ * school's administrator is the buyer; a purchase-order number is optional. @return array{ok:bool, error?:string, invoice?:array}
+ */
+function billing_school_invoice(array $user, array $org, int $seats, string $po = ''): array
+{
+    $price = billing_seat_price();
+    $min = (int) config('payments.school_min_seats', 10);
+    if ($price === null) {
+        return ['ok' => false, 'error' => t('billing.not_for_sale')];
+    }
+    if ((db_one('SELECT verified_at FROM org_organizations WHERE id = ?', [$org['id']])['verified_at'] ?? null) === null) {
+        return ['ok' => false, 'error' => t('school.bl_err_verified')];
+    }
+    if ($seats < $min || $seats > 5000) {
+        return ['ok' => false, 'error' => t('school.bl_err_seats', ['min' => $min])];
+    }
+    $po = trim($po);
+    if ($po !== '' && !preg_match('/^[A-Za-z0-9 ._\/-]{1,60}$/', $po)) {
+        return ['ok' => false, 'error' => t('school.bl_err_po'), 'field' => 'po'];
+    }
+    $open = (int) (db_one("SELECT COUNT(*) AS n FROM bil_invoices i JOIN bil_invoice_lines l ON l.invoice_id = i.id AND l.item_type = 'seat' WHERE i.org_id = ? AND i.status = 'open'", [$org['id']])['n'] ?? 0);
+    if ($open >= 3) {
+        return ['ok' => false, 'error' => t('school.bl_err_open')];
+    }
+    $total = (int) $price['amount_minor'] * $seats;
+    $vat = billing_vat_included($total);
+    $id = uuid7();
+    $number = config('payments.invoice_prefix') . '-' . gmdate('Ym') . '-S' . strtoupper(substr(bin2hex(random_bytes(4)), 0, 6));
+    $reference = 'iqs_school_' . bin2hex(random_bytes(8));
+    db_tx(function () use ($id, $org, $user, $number, $reference, $total, $vat, $po, $price, $seats): void {
+        db_exec('INSERT INTO bil_customers (org_id, billing_email, billing_name) VALUES (?, ?, ?) ON DUPLICATE KEY UPDATE billing_email = VALUES(billing_email), billing_name = VALUES(billing_name)',
+            [$org['id'], $user['email'], $org['name']]);
+        db_exec("INSERT INTO bil_invoices (id, org_id, buyer_user_id, number, status, currency, subtotal_minor, tax_minor, total_minor, po_number, checkout_ref, issued_at, due_at)
+                 VALUES (?, ?, ?, ?, 'open', 'NGN', ?, ?, ?, ?, ?, UTC_TIMESTAMP(3), UTC_TIMESTAMP(3) + INTERVAL ? DAY)",
+            [$id, $org['id'], $user['id'], $number, $total - $vat, $vat, $total, $po ?: null, $reference, (int) config('payments.school_invoice_days', 30)]);
+        db_exec("INSERT INTO bil_invoice_lines (id, invoice_id, description, item_type, item_ref, term_months, price_id, quantity, unit_amount_minor, amount_minor)
+                 VALUES (?, ?, ?, 'seat', 'seat.school', 12, ?, ?, ?, ?)",
+            [uuid7(), $id, t('school.bl_line', ['n' => $seats]), $price['price_id'], $seats, (int) $price['amount_minor'], $total]);
+        db_exec("INSERT INTO bil_payments (id, org_id, invoice_id, provider, provider_ref, method, amount_minor, currency, status) VALUES (?, ?, ?, 'invoice', ?, 'bank_transfer', ?, 'NGN', 'pending')",
+            [uuid7(), $org['id'], $id, $reference, $total]);
+    });
+    audit('billing.school_invoice_issued', 'user', $user['id'], 'invoice', $id, ['seats' => $seats, 'total' => $total], $org['id']);
+    emit_event('invoice.issued', 'invoice', $id, ['seats' => $seats, 'total' => $total], $org['id']);
+    $invoice = billing_invoice_by_id($id);
+    mail_send_template((string) $user['email'], 'school-invoice', ['name' => $user['name'], 'school' => $org['name'], 'number' => $number, 'seats' => $seats,
+        'total' => format_money($total), 'due' => format_date(substr((string) $invoice['due_at'], 0, 10)), 'po' => $po,
+        'bank' => config('payments.bank_transfer'), 'url' => url('/school/billing?org=' . $org['id'] . '&invoice=' . $id)]);
+    return ['ok' => true, 'invoice' => $invoice];
+}
+
+/** The lines of an invoice, in order. */
+function billing_invoice_lines(string $invoiceId): array
+{
+    return db_all('SELECT description, item_type, quantity, unit_amount_minor, amount_minor FROM bil_invoice_lines WHERE invoice_id = ? ORDER BY created_at, id', [$invoiceId]);
+}
+
+/** A school's invoices (newest first) with their seat count. */
+function billing_school_invoices(string $orgId): array
+{
+    return db_all("SELECT i.*, (SELECT COALESCE(SUM(quantity), 0) FROM bil_invoice_lines l WHERE l.invoice_id = i.id AND l.item_type = 'seat') AS seats
+                   FROM bil_invoices i WHERE i.org_id = ? ORDER BY i.created_at DESC LIMIT 100", [$orgId]);
+}
+
+/** Invoices for finance: school (bank-transfer) invoices by status, with the school name and seats. */
+function finance_school_invoices(string $status = 'open', int $limit = 100): array
+{
+    $status = in_array($status, ['open', 'paid', 'void', 'all'], true) ? $status : 'open';
+    return db_all("SELECT i.id, i.number, i.status, i.total_minor, i.tax_minor, i.po_number, i.issued_at, i.due_at, i.paid_at, o.name AS school, o.id AS org_id,
+                   (SELECT COALESCE(SUM(quantity), 0) FROM bil_invoice_lines l WHERE l.invoice_id = i.id AND l.item_type = 'seat') AS seats,
+                   i.due_at < UTC_TIMESTAMP(3) AND i.status = 'open' AS overdue
+                   FROM bil_invoices i JOIN org_organizations o ON o.id = i.org_id
+                   JOIN bil_payments p ON p.invoice_id = i.id AND p.provider = 'invoice'
+                   WHERE (? = 'all' OR i.status = ?) ORDER BY i.status = 'open' DESC, i.due_at, i.created_at DESC LIMIT " . max(1, min(500, $limit)), [$status, $status]);
+}
+
+/**
+ * Finance records a bank transfer against an open school invoice: the invoice is paid, its seats open, and the
+ * ledger books cash at the bank against revenue. Idempotent. @return array{ok:bool, error?:string}
+ */
+function finance_invoice_mark_paid(array $staff, string $invoiceId, string $bankRef): array
+{
+    $bankRef = trim($bankRef);
+    if (!preg_match('/^[A-Za-z0-9 ._\/-]{4,60}$/', $bankRef)) {
+        return ['ok' => false, 'error' => t('admin.fin_err_bank_ref')];
+    }
+    $invoice = db_one("SELECT i.* FROM bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.provider = 'invoice' WHERE i.id = ?", [$invoiceId]);
+    if ($invoice === null || $invoice['status'] !== 'open') {
+        return ['ok' => false, 'error' => t('admin.fin_err_invoice')];
+    }
+    $done = db_tx(function () use ($invoice): bool {
+        $locked = db_one('SELECT status FROM bil_invoices WHERE id = ? FOR UPDATE', [$invoice['id']]);
+        if ($locked['status'] !== 'open') {
+            return false;
+        }
+        db_exec("UPDATE bil_invoices SET status = 'paid', paid_at = UTC_TIMESTAMP(3) WHERE id = ?", [$invoice['id']]);
+        db_exec("UPDATE bil_payments SET status = 'succeeded', method = 'bank_transfer' WHERE invoice_id = ? AND provider = 'invoice'", [$invoice['id']]);   // the bank reference is in the audit log
+        $platform = 0;
+        foreach (db_all('SELECT * FROM bil_invoice_lines WHERE invoice_id = ? AND fulfilled_at IS NULL', [$invoice['id']]) as $line) {
+            [$p] = billing_fulfil_line($invoice, $line);
+            $platform += $p;
+            db_exec('UPDATE bil_invoice_lines SET fulfilled_at = UTC_TIMESTAMP(3) WHERE id = ?', [$line['id']]);
+        }
+        $txn = uuid7();
+        foreach ([['cash:bank', (int) $invoice['total_minor']], ['revenue:sales', -$platform], ['payable:refunds', $platform - (int) $invoice['total_minor']]] as [$account, $amount]) {
+            if ($amount !== 0) {
+                db_exec("INSERT INTO bil_ledger_entries (id, txn_id, account, org_id, amount_minor, currency, source_type, source_id) VALUES (?, ?, ?, ?, ?, 'NGN', 'invoice', ?)",
+                    [uuid7(), $txn, $account, $invoice['org_id'], $amount, $invoice['id']]);
+            }
+        }
+        emit_event('payment.succeeded', 'invoice', $invoice['id'], ['total' => (int) $invoice['total_minor'], 'method' => 'bank_transfer'], $invoice['org_id']);
+        return true;
+    });
+    if (!$done) {
+        return ['ok' => false, 'error' => t('admin.fin_err_invoice')];
+    }
+    audit('billing.invoice_marked_paid', 'staff', $staff['id'], 'invoice', $invoice['id'], ['bank_ref' => $bankRef, 'total' => (int) $invoice['total_minor']], $invoice['org_id']);
+    if ($invoice['buyer_user_id'] && ($buyer = auth_find_user($invoice['buyer_user_id']))) {
+        notify_in_app('user', (string) $buyer['id'], 'receipts', t('account.n_paid', ['number' => $invoice['number']]), format_money((int) $invoice['total_minor']),
+            '/school/billing?org=' . $invoice['org_id'], 'paid:' . $invoice['id']);
+        mail_send_template((string) $buyer['email'], 'receipt', ['name' => $buyer['display_name'], 'number' => $invoice['number'], 'total' => format_money((int) $invoice['total_minor']),
+            'lines' => array_column(db_all('SELECT description FROM bil_invoice_lines WHERE invoice_id = ?', [$invoice['id']]), 'description'), 'url' => url('/school/billing?org=' . $invoice['org_id'])]);
+    }
+    return ['ok' => true];
+}
+
+/** Finance voids an open school invoice (raised in error or replaced). */
+function finance_invoice_void(array $staff, string $invoiceId, string $reason): array
+{
+    $reason = trim($reason);
+    if (mb_strlen($reason) < 5) {
+        return ['ok' => false, 'error' => t('admin.fin_err_reason')];
+    }
+    $n = db_exec("UPDATE bil_invoices i JOIN bil_payments p ON p.invoice_id = i.id AND p.provider = 'invoice' SET i.status = 'void', p.status = 'failed'
+                  WHERE i.id = ? AND i.status = 'open'", [$invoiceId]);
+    if ($n === 0) {
+        return ['ok' => false, 'error' => t('admin.fin_err_invoice')];
+    }
+    audit('billing.invoice_voided', 'staff', $staff['id'], 'invoice', $invoiceId, ['reason' => mb_substr($reason, 0, 200)]);
+    return ['ok' => true];
 }

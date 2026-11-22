@@ -207,6 +207,7 @@ for url, purpose in [
     ("/legal/children-privacy", "Children's privacy notice for parents"),
     ("/legal/refunds", "Refund policy"),
     ("/legal/acceptable-use", "Acceptable use policy"),
+    ("/legal/dpa", "Data-processing agreement for schools (accepted on /school/data)"),
     ("/search", "Site search (MariaDB FULLTEXT)"),
     ("/status", "Service status"),
     ("/changelog", "Release notes"),
@@ -330,6 +331,7 @@ HANDLERS.setdefault(("2.3", 2), []).extend(["ai-helper", "parent-ai-helper"])
 HANDLERS[("1.3", 1)].append("tk-lab-save")
 HANDLERS.setdefault(("1.7", 1), []).extend(["school-staff", "school-invite-answer"])
 HANDLERS[("2.4", 2)].extend(["educator-profile-save", "collection-save", "planner-save", "event-register"])
+HANDLERS.setdefault(("2.5", 2), []).extend(["school-data", "finance-invoice"])
 HANDLERS[("3.1", 3)].extend(["olympiad-contest", "olympiad-daily"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
@@ -482,7 +484,7 @@ for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0),
                        ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("tutoring-booked", "4.x", 4), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
                        ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3),
-                       ("newsletter-confirm", "0.6", 0), ("school-invite", "1.7", 1)]:
+                       ("newsletter-confirm", "0.6", 0), ("school-invite", "1.7", 1), ("school-invoice", "2.5", 2)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
 
 for c in ["tokens", "base", "components", "bands", "dashboard", "marketing", "print"]:
@@ -599,7 +601,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("196_create_en_cpd_practicums", "What an educator did when trying a CPD module's activity"),
                 ("197_create_en_event_registrations", "Educator places at EdNet events (attendance counts as CPD)"),
                 ("198_create_en_planner_entries", "Teacher weekly planner slots"),
-                ("199_alter_en_resources_body", "Text of teacher-contributed resources")]:
+                ("199_alter_en_resources_body", "Text of teacher-contributed resources"),
+                ("200_alter_bil_invoice_lines_seat", "School seat lines on invoices")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -772,6 +775,7 @@ for f, phase, step, desc in [
     ("analytics-nightly.php", 1, "1.4", "Analytics summaries and item stats"),
     ("leaderboard-snapshot.php", 2, "2.2", "Snapshot Redis leaderboards"),
     ("credential-expiry.php", 2, "2.4", "Credential expiry reminders"),
+    ("webhooks-deliver.php", 2, "2.6", "Queue and send signed outbound webhooks"),
     ("retention-cleanup.php", 0, "0.4", "Retention and anonymisation"),
 ]:
     add(f"scripts/{f}", "script", phase, step, desc)

@@ -57,7 +57,7 @@ final class EdnetConnectFunctionsTest extends TestCase
 
     public function test_mentoring_rules(): void
     {
-        db_exec("DELETE FROM en_mentorships WHERE mentor_id = ? AND mentee_id = ?", [$this->tutor['id'], $this->teacher['id']]);
+        db_exec('DELETE FROM en_mentorships WHERE mentor_id = ? AND mentee_id = ?', [$this->tutor['id'], $this->teacher['id']]);
         $this->assertFalse(connect_mentor_request($this->teacher, $this->teacher['id'], str_repeat('goal ', 10))['ok'], 'not yourself');
         $this->assertFalse(connect_mentor_request($this->teacher, $this->tutor['id'], 'short')['ok']);
         $r = connect_mentor_request($this->teacher, $this->tutor['id'], 'Help me plan lessons that build up to exam questions.');
@@ -71,8 +71,8 @@ final class EdnetConnectFunctionsTest extends TestCase
         $this->assertEqualsWithDelta($before[0] + 1.5, cpd_hours($this->teacher['id']), 0.01);
         $this->assertEqualsWithDelta($before[1] + 1.5, cpd_hours($this->tutor['id']), 0.01);
         $this->assertFalse(connect_mentorship_respond($this->tutor, $r['id'], 'end')['ok'], 'finished mentorships stay finished');
-        db_exec("DELETE FROM en_cpd_log WHERE ref_id = ?", [$r['id']]);
-        db_exec("DELETE FROM en_mentorships WHERE id = ?", [$r['id']]);
+        db_exec('DELETE FROM en_cpd_log WHERE ref_id = ?', [$r['id']]);
+        db_exec('DELETE FROM en_mentorships WHERE id = ?', [$r['id']]);
     }
 
     public function test_events_and_attendance(): void
