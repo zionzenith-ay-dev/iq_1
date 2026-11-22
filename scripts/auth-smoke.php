@@ -37,7 +37,8 @@ function http(string $method, string $url, array $form = []): array
         CURLOPT_COOKIEJAR => $jar, CURLOPT_COOKIEFILE => $jar, CURLOPT_TIMEOUT => 20]);
     if ($method === 'POST') {
         curl_setopt($ch, CURLOPT_POST, true);
-        curl_setopt($ch, CURLOPT_POSTFIELDS, http_build_query($form));
+        $multipart = array_filter($form, fn ($v) => $v instanceof CURLFile) !== [];
+        curl_setopt($ch, CURLOPT_POSTFIELDS, $multipart ? $form : http_build_query($form));
     }
     $res = (string) curl_exec($ch);
     $size = curl_getinfo($ch, CURLINFO_HEADER_SIZE);
@@ -445,7 +446,7 @@ if (paystack_mode() === 'mock') {
     check('successful payment confirms the order', str_contains($retPage['body'], 'Payment received'));
     $plan = learner_plan($ada);
     check('child now has Pro, 3 more months (renewals extend the end date)', $plan['tier'] === 'pro'
-        && $plan['expires_at'] >= billing_add_months($expiryBefore && $expiryBefore > gmdate('Y-m-d H:i:s') ? $expiryBefore : gmdate('Y-m-d H:i:s'), 3) && $plan['expires_at'] > gmdate('Y-m-d', strtotime('+85 days')));
+        && $plan['expires_at'] >= billing_add_months($expiryBefore && $expiryBefore > gmdate('Y-m-d H:i:s') ? $expiryBefore : gmdate('Y-m-d H:i:s', time() - 60), 3) && $plan['expires_at'] > gmdate('Y-m-d', strtotime('+85 days')));   // 60 s: the grant ran a few seconds before this check
     check('returning to the page again does not double-grant', get(local((string) $ret))['status'] === 200 && $countPlans() === $before + 1);
     $ledger = db_one('SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = (SELECT id FROM bil_invoices WHERE checkout_ref = ?)', [(string) preg_replace('/.*reference=([^&]+).*/', '$1', (string) $ret)]);
     check('ledger balances to zero', (int) ($ledger['s'] ?? 1) === 0);
@@ -1464,6 +1465,91 @@ check('the confirm button confirms', db_one('SELECT status FROM mkt_newsletter_s
 submit(local((string) $link), '/handlers/newsletter-subscribe', ['action' => 'unsubscribe', 'token' => $token]);
 check('unsubscribe works from the same link', db_one('SELECT status FROM mkt_newsletter_subscribers WHERE email = ?', [$nl])['status'] === 'unsubscribed');
 db_exec('DELETE FROM mkt_newsletter_subscribers WHERE email = ?', [$nl]);   // test data only
+
+// 28. Parent pages, school classes and staff, roster import, offline sync (steps 1.5, 1.6, 1.7)
+echo "Parent pages, school administration and offline sync\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$pkid = child_list_for_guardian(auth_find_user_by_email('parent@demo.iqskool.com')['id'])[0];
+check('a parent sees one child across every module', str_contains($pc = get('/parent/child?id=' . $pkid['id'])['body'], e($pkid['display_name'])) && str_contains($pc, 'StudyMate subjects') && str_contains($pc, 'TechKids courses'));
+check('consents are listed per child', str_contains(get('/parent/consent')['body'], 'IQSkool account'));
+submit('/parent/wellbeing?child=' . $pkid['id'], '/handlers/parent-wellbeing-save', ['child' => $pkid['id'], 'daily_minutes_limit' => '60', 'bedtime_start' => '21:00', 'bedtime_end' => '']);
+check('a half-set bedtime is refused', str_contains(get('/parent/wellbeing?child=' . $pkid['id'])['body'], 'Set both bedtime times'));
+submit('/parent/wellbeing?child=' . $pkid['id'], '/handlers/parent-wellbeing-save', ['child' => $pkid['id'], 'daily_minutes_limit' => '90', 'bedtime_start' => '21:30', 'bedtime_end' => '06:30', 'leaderboards_visible' => '1']);
+check('wellbeing settings are saved', parent_wellbeing((string) $pkid['id'])['daily_minutes_limit'] === 90 && parent_wellbeing((string) $pkid['id'])['bedtime_start'] === '21:30');
+db_exec('DELETE FROM prf_wellbeing_settings WHERE learner_id = ?', [$pkid['id']]);   // test data only
+check('the AI helper page lists children aged 12–17', str_contains(get('/parent/ai')['body'], 'AI study helper'));
+$tclass = classes_for(auth_find_user_by_email('teacher@demo.iqskool.com')['id'])[0] ?? null;
+if ($tclass !== null) {
+    db_exec("DELETE FROM cls_class_members WHERE class_id = ? AND member_id = ? AND member_type = 'learner'", [$tclass['id'], $pkid['id']]);
+    db_exec("INSERT INTO cls_class_members (class_id, member_type, member_id, guardian_approved) VALUES (?, 'learner', ?, 0)", [$tclass['id'], $pkid['id']]);   // a teacher added the child
+    check('a class that added the child waits for the parent', str_contains(get('/parent/approvals')['body'], e($tclass['name'])));
+    submit('/parent/approvals', '/handlers/parent-approval', ['class' => $tclass['id'], 'child' => $pkid['id'], 'decision' => 'approve']);
+    check('approving links the child and records consent', (int) db_one("SELECT guardian_approved FROM cls_class_members WHERE class_id = ? AND member_id = ? AND member_type = 'learner'", [$tclass['id'], $pkid['id']])['guardian_approved'] === 1
+        && consent_active((string) $pkid['id'], 'class_link') !== null);
+    $cl = consent_active((string) $pkid['id'], 'class_link');
+    submit('/parent/consent', '/handlers/parent-consent-revoke', ['id' => $cl['id']]);
+    check('withdrawing the class consent unlinks the child', consent_active((string) $pkid['id'], 'class_link') === null
+        && (int) db_one("SELECT guardian_approved FROM cls_class_members WHERE class_id = ? AND member_id = ? AND member_type = 'learner'", [$tclass['id'], $pkid['id']])['guardian_approved'] === 0);
+    db_exec("DELETE FROM cls_class_members WHERE class_id = ? AND member_id = ? AND member_type = 'learner'", [$tclass['id'], $pkid['id']]);   // test data only
+}
+$schoolAdmin = auth_find_user_by_email('school@demo.iqskool.com');
+$sorg = school_orgs($schoolAdmin + ['roles' => ['school']])[0] ?? null;
+if ($sorg !== null) {
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    submit('/school/classes?org=' . $sorg['id'], '/handlers/class-create', ['org_id' => $sorg['id'], 'name' => "Smoke class $run", 'return' => '/school/classes?org=' . $sorg['id']]);
+    check('a school administrator creates a class', str_contains(get('/school/classes?org=' . $sorg['id'])['body'], "Smoke class $run"));
+    $csv = tempnam(sys_get_temp_dir(), 'roster');
+    file_put_contents($csv, "first_name,birth_year,birth_month,class\nAmara,2016,3,Smoke class $run\nKelechi,2015,11,Smoke roster $run\nX,2016,1,Smoke class $run\n");
+    $page = get('/school/roster-import?org=' . $sorg['id'])['body'];
+    preg_match('/name="_csrf" value="([^"]+)"/', $page, $cm);
+    http('POST', "$base/handlers/roster-import", ['_csrf' => $cm[1] ?? '', 'org' => $sorg['id'], 'roster' => new CURLFile($csv, 'text/csv', 'roster.csv')]);
+    $ri = get('/school/roster-import?org=' . $sorg['id'])['body'];
+    check('a CSV roster adds learners with picture passwords and lists the failed line', str_contains($ri, 'Amara') && str_contains($ri, 'Kelechi') && str_contains($ri, 'Line 4'));
+    check('the printed passwords are shown once only', !str_contains(get('/school/roster-import?org=' . $sorg['id'])['body'], 'Amara'));
+    @unlink($csv);
+    $newClass = db_one("SELECT id FROM cls_classes WHERE org_id = ? AND name = ?", [$sorg['id'], "Smoke roster $run"]);
+    check('a class named in the roster is created', $newClass !== null);
+    submit('/school/classes?org=' . $sorg['id'], '/handlers/school-staff', ['action' => 'archive_class', 'org' => $sorg['id'], 'class' => $newClass['id'] ?? '']);
+    check('a class can be archived', db_one('SELECT status FROM cls_classes WHERE id = ?', [$newClass['id'] ?? ''])['status'] === 'archived');
+    submit('/school/teachers?org=' . $sorg['id'], '/handlers/school-staff', ['action' => 'invite', 'org' => $sorg['id'], 'email' => 'teacher@demo.iqskool.com', 'role' => 'appraiser']);
+    check('staff are invited by email', mail_link('teacher@demo.iqskool.com', '/login') !== null && str_contains(get('/school/teachers?org=' . $sorg['id'])['body'], 'teacher@demo.iqskool.com'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $inv = school_invitations_for(auth_find_user_by_email('teacher@demo.iqskool.com'))[0] ?? null;
+    check('the invitation shows on the invitee’s pages', $inv !== null && str_contains(get('/teach')['body'], e($sorg['name'])));
+    submit('/teach', '/handlers/school-invite-answer', ['invite' => $inv['id'] ?? '', 'answer' => 'accept']);
+    $tid = auth_find_user_by_email('teacher@demo.iqskool.com')['id'];
+    check('accepting adds the role in the school', db_one("SELECT 1 AS x FROM org_memberships WHERE org_id = ? AND user_id = ? AND role = 'appraiser' AND status = 'active'", [$sorg['id'], $tid]) !== null);
+    db_exec("DELETE FROM org_memberships WHERE org_id = ? AND user_id = ? AND role = 'appraiser'", [$sorg['id'], $tid]);   // test data only
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+pack_build('middle-school', 'mathematics');
+$packs = json_decode(get('/api/v1/content-packs')['body'], true);
+check('a learner lists offline packs for their level', in_array('mathematics', array_column($packs['data'] ?? [], 'subject'), true));
+$home = get('/learn')['body'];
+preg_match('/<meta name="csrf-token" content="([^"]+)"/', $home, $tm);
+check('learner pages load the offline script with the learner tag', str_contains($home, 'offline-sync.js') && str_contains($home, 'name="iqs-learner"'));
+$otopic = sm_subject('middle-school', 'mathematics')['topics'][0];
+$batch = ['items' => [['client_id' => "smoke_$run" . '_01', 'level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $otopic['code'],
+    'answers' => array_map(fn ($q) => (int) $q['answer'], $otopic['practice']), 'answered_at' => gmdate('c')]]];
+$post = function (array $body, string $csrf) use ($base): array {
+    global $jar;
+    $ch = curl_init("$base/api/v1/sync/batches");
+    curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_POST => true, CURLOPT_POSTFIELDS => json_encode($body), CURLOPT_COOKIEJAR => $jar, CURLOPT_COOKIEFILE => $jar,
+        CURLOPT_HTTPHEADER => ['Content-Type: application/json', 'X-CSRF-Token: ' . $csrf]]);
+    $res = (string) curl_exec($ch);
+    $code = (int) curl_getinfo($ch, CURLINFO_RESPONSE_CODE);
+    curl_close($ch);
+    return ['status' => $code, 'json' => json_decode($res, true)];
+};
+check('offline answers without the CSRF header are refused', $post($batch, 'wrong')['status'] === 403);
+$s1 = $post($batch, $tm[1] ?? '');
+check('offline answers are marked on the server', ($s1['json']['data'][0]['status'] ?? '') === 'applied' && ($s1['json']['data'][0]['pct'] ?? 0) === 100);
+check('sending the same batch again counts nothing twice', ($post($batch, $tm[1] ?? '')['json']['data'][0]['status'] ?? '') === 'duplicate');
+check('the WhatsApp webhook refuses unsigned calls', http('POST', "$base/webhooks/whatsapp", ['x' => '1'])['status'] === 401);
 
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";

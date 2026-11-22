@@ -17,6 +17,14 @@ return [
             'webhook_secret' => env('TERMII_SECRET_KEY', ''),   // signs delivery reports sent to /webhooks/termii (X-Termii-Signature)
         ],
     ],
+    // WhatsApp Business (Meta Cloud API): templated messages to adults who opt in; delivery reports and STOP replies
+    // arrive at /webhooks/whatsapp. Register that URL and the verify token in the Meta app dashboard.
+    'whatsapp' => [
+        'phone_number_id' => env('WHATSAPP_PHONE_NUMBER_ID', ''),
+        'access_token' => env('WHATSAPP_ACCESS_TOKEN', ''),
+        'app_secret' => env('WHATSAPP_APP_SECRET', ''),      // signs webhook calls (X-Hub-Signature-256)
+        'verify_token' => env('WHATSAPP_VERIFY_TOKEN', ''),  // echoed back once when Meta checks the webhook URL
+    ],
     'otp' => [
         'length' => 6,
         'ttl_seconds' => 600,          // 10 minutes

@@ -21,13 +21,17 @@ dashboard_page('/learn/studymate/lesson', function (array $user): void {
     <?php view('partials/band-theme', ['target' => '#lesson']); ?>
     <p class="eyebrow"><a href="<?= e($back) ?>"><?= e($s['title']) ?></a> · <?= e(t('learner.topics')) ?> <?= e($r['index'] + 1) ?>/<?= e(count($s['topics'])) ?> · <?= e(t('learner.minutes', ['n' => $tp['minutes']])) ?></p>
     <h2 class="panel__title"><?= e($tp['title']) ?></h2>
-    <p class="lead"><?= e($l['intro']) ?></p>
-    <?php foreach ($l['sections'] as $sec): ?><h3><?= e($sec['heading']) ?></h3><?php foreach ($sec['body'] as $para): ?><p><?= e($para) ?></p><?php endforeach; ?><?php endforeach; ?>
+    <p class="lead"><?= e($l['intro'] ?? '') ?></p>
+    <?php foreach ($l['sections'] ?? [] as $sec): ?><h3><?= e($sec['heading']) ?></h3><?php foreach ($sec['body'] as $para): ?><p><?= e($para) ?></p><?php endforeach; ?><?php endforeach; ?>
+    <?php if (!empty($l['example']['question'])): // lessons written in the authoring studio may have no worked example ?>
     <div class="callout"><h3><?= icon('edit') ?> <?= e(t('learner.worked_example')) ?></h3><p><strong><?= e($l['example']['question']) ?></strong></p>
-      <ol class="lesson-steps"><?php foreach ($l['example']['steps'] as $st): ?><li><?= e($st) ?></li><?php endforeach; ?></ol>
-      <p><strong><?= e(t('learner.answer')) ?>:</strong> <?= e($l['example']['answer']) ?></p></div>
+      <ol class="lesson-steps"><?php foreach ($l['example']['steps'] ?? [] as $st): ?><li><?= e($st) ?></li><?php endforeach; ?></ol>
+      <?php if (isset($l['example']['answer'])): ?><p><strong><?= e(t('learner.answer')) ?>:</strong> <?= e($l['example']['answer']) ?></p><?php endif; ?></div>
+    <?php endif; ?>
+    <?php if (!empty($l['key_points'])): ?>
     <div class="callout callout--soft"><h3><?= icon('star') ?> <?= e(t('learner.key_points')) ?></h3>
       <ul class="feature-list"><?php foreach ($l['key_points'] as $kp): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($kp) ?></span></li><?php endforeach; ?></ul></div>
+    <?php endif; ?>
     <form class="form-actions" method="post" action="/handlers/studymate-lesson-complete"><?= csrf_field() ?>
       <input type="hidden" name="level" value="<?= e($level) ?>"><input type="hidden" name="subject" value="<?= e($subject) ?>"><input type="hidden" name="topic" value="<?= e($tp['code']) ?>">
       <button class="btn btn--primary" type="submit"><?= e(t('learner.lesson_done')) ?></button>

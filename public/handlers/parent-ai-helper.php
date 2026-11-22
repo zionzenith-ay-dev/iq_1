@@ -10,4 +10,4 @@ if (empty($user['is_child'])) {
     ai_guardian_set($user, (string) ($_POST['child'] ?? ''), ($_POST['on'] ?? '') === '1');
     flash('success', t('ai.guardian_saved'));
 }
-redirect('/parent/children');
+redirect(in_array($_POST['return'] ?? '', ['/parent/ai', '/parent/children'], true) ? (string) $_POST['return'] : '/parent/children');

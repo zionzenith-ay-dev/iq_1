@@ -20,6 +20,7 @@ dashboard_page('/teach', function (array $user): void {
     $plans = array_slice(en_lesson_plans_for($user['id']), 0, 3);
     $appraisals = appraisal_list_for_educator($user['id']); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('teach.home_title')) ?></h2><p class="muted"><?= e(t('teach.home_lead')) ?></p></section>
+  <?php view('partials/school-invitations', ['user' => $user]); ?>
   <div class="grid grid--2">
     <section class="panel" aria-labelledby="th-classes"><h2 class="panel__title" id="th-classes"><?= e(t('teach.home_classes')) ?></h2>
       <?php if ($classes === []): ?><p class="muted"><?= e(t('teach.home_no_classes')) ?></p><?php else: ?>

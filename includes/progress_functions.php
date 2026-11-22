@@ -240,3 +240,86 @@ function report_share_profile(array $share): ?array
 {
     return db_one("SELECT * FROM prf_learner_profiles WHERE id = ? AND status = 'active'", [$share['learner_id']]);
 }
+
+// --- Nightly summaries (scripts/analytics-nightly.php, step 1.4) ----------------------------------------------------
+
+/**
+ * Rebuild an_daily_learner_activity for Lagos dates $from..$to (inclusive, Y-m-d) from an_learning_events: minutes,
+ * events, questions and correct answers per learner, day and module. Re-running a day replaces its rows. Returns rows written.
+ */
+function analytics_daily_build(string $from, string $to): int
+{
+    $tz = new DateTimeZone('Africa/Lagos');
+    $start = (new DateTimeImmutable($from, $tz))->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s');
+    $end = (new DateTimeImmutable($to, $tz))->modify('+1 day')->setTimezone(new DateTimeZone('UTC'))->format('Y-m-d H:i:s');
+    return db_tx(function () use ($from, $to, $start, $end): int {
+        db_exec('DELETE FROM an_daily_learner_activity WHERE activity_date BETWEEN ? AND ?', [$from, $to]);
+        return db_exec("INSERT INTO an_daily_learner_activity (activity_date, subject_pseudo_id, org_id, module, minutes, events, questions, correct)
+                        SELECT DATE(CONVERT_TZ(event_time, '+00:00', '+01:00')), subject_pseudo_id, MIN(org_id), module,
+                               ROUND(COALESCE(SUM(duration_ms), 0) / 60000), COUNT(*),
+                               SUM(object_type = 'item'), SUM(object_type = 'item' AND success = 1)
+                        FROM an_learning_events WHERE event_time >= ? AND event_time < ?
+                        GROUP BY DATE(CONVERT_TZ(event_time, '+00:00', '+01:00')), subject_pseudo_id, module", [$start, $end]);
+    });
+}
+
+/**
+ * Rebuild an_item_stats from every StudyMate answer: attempts, share right, and the point-biserial discrimination
+ * (does getting this question right go with doing well overall?). Questions answered 20+ times that almost everyone
+ * gets right or wrong (outside 10–95%) or that discriminate negatively are flagged for review. Returns questions written.
+ */
+function analytics_item_stats(): int
+{
+    $rows = db_all('SELECT a.item_ref, COUNT(*) AS n, SUM(a.is_correct) AS c,
+                           AVG(CASE WHEN a.is_correct = 1 THEN l.acc END) AS acc_right, AVG(CASE WHEN a.is_correct = 0 THEN l.acc END) AS acc_wrong,
+                           STDDEV_POP(l.acc) AS sd
+                    FROM sm_attempts a
+                    JOIN (SELECT learner_id, AVG(is_correct) AS acc FROM sm_attempts GROUP BY learner_id) l ON l.learner_id = a.learner_id
+                    GROUP BY a.item_ref');
+    foreach ($rows as $r) {
+        $n = (int) $r['n'];
+        $p = $n ? (int) $r['c'] / $n : null;
+        $disc = ($p !== null && $p > 0 && $p < 1 && (float) $r['sd'] > 0 && $r['acc_right'] !== null && $r['acc_wrong'] !== null)
+            ? (((float) $r['acc_right'] - (float) $r['acc_wrong']) / (float) $r['sd']) * sqrt($p * (1 - $p)) : null;
+        $flag = $n >= 20 && ($p < 0.10 || $p > 0.95 || ($disc !== null && $disc < 0));
+        db_exec('INSERT INTO an_item_stats (item_ref, attempts, correct, p_correct, discrimination, flagged) VALUES (?, ?, ?, ?, ?, ?)
+                 ON DUPLICATE KEY UPDATE attempts = VALUES(attempts), correct = VALUES(correct), p_correct = VALUES(p_correct),
+                 discrimination = VALUES(discrimination), flagged = VALUES(flagged)',
+            [$r['item_ref'], $n, (int) $r['c'], $p === null ? null : round($p, 4), $disc === null ? null : round($disc, 4), (int) $flag]);
+    }
+    return count($rows);
+}
+
+/**
+ * Update gm_streaks from the daily summary: consecutive Lagos days with any activity, ending today or yesterday,
+ * and the longest run ever kept. Returns learners updated.
+ */
+function analytics_streaks(?string $today = null): int
+{
+    $today ??= (new DateTimeImmutable('now', new DateTimeZone('Africa/Lagos')))->format('Y-m-d');
+    $n = 0;
+    foreach (db_all("SELECT p.id, p.pseudo_id, s.longest_days FROM prf_learner_profiles p LEFT JOIN gm_streaks s ON s.learner_id = p.id WHERE p.status = 'active'") as $p) {
+        $days = array_column(db_all('SELECT DISTINCT activity_date FROM an_daily_learner_activity WHERE subject_pseudo_id = ? AND activity_date <= ?
+                                     ORDER BY activity_date DESC LIMIT 400', [$p['pseudo_id'], $today]), 'activity_date');
+        if ($days === [] && $p['longest_days'] === null) {
+            continue;
+        }
+        $run = 0;
+        $expect = new DateTimeImmutable($today);
+        if ($days !== [] && $days[0] !== $today) {
+            $expect = $expect->modify('-1 day');   // a streak survives until the end of the next day
+        }
+        foreach ($days as $d) {
+            if ($d !== $expect->format('Y-m-d')) {
+                break;
+            }
+            $run++;
+            $expect = $expect->modify('-1 day');
+        }
+        db_exec('INSERT INTO gm_streaks (learner_id, current_days, longest_days, last_active_on) VALUES (?, ?, ?, ?)
+                 ON DUPLICATE KEY UPDATE current_days = VALUES(current_days), longest_days = GREATEST(longest_days, VALUES(longest_days)), last_active_on = VALUES(last_active_on)',
+            [$p['id'], $run, max($run, (int) $p['longest_days']), $days[0] ?? null]);
+        $n++;
+    }
+    return $n;
+}

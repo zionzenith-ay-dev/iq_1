@@ -1017,7 +1017,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Teacher sees results of a code-joined class within 1 minute
 
-23 files:
+27 files:
 
 - `database/migrations/097_create_cls_classes.sql` — Create table cls_classes
 - `database/migrations/098_create_cls_class_members.sql` — Create table cls_class_members
@@ -1033,6 +1033,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/class-create.php` — POST handler: class create
 - `public/handlers/join-code-create.php` — POST handler: join code create
 - `public/handlers/roster-import.php` — POST handler: roster import
+- `public/handlers/school-invite-answer.php` — POST handler: school invite answer
+- `public/handlers/school-staff.php` — POST handler: school staff
 - `public/school/classes.php` — Classes
 - `public/school/roster-import.php` — CSV roster import
 - `public/school/teachers.php` — Teachers
@@ -1040,6 +1042,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/teach/class.php` — Class roster, join code and progress
 - `public/teach/classes.php` — My classes
 - `templates/emails/assignment-new.php` — Email template: assignment-new
+- `templates/emails/school-invite.php` — Email template: school-invite
+- `templates/partials/school-invitations.php` — Staff invitations for the signed-in adult, with accept and decline
 - `tests/Feature/Api/Api_V1_ClassesApiTest.php` — Feature tests for public/api/v1/classes/*
 - `tests/Unit/ClassroomFunctionsTest.php` — Unit tests for includes/classroom_functions.php
 

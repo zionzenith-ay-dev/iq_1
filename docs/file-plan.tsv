@@ -1105,7 +1105,9 @@ public/handlers/royalties-run.php	handler	4	4.x	POST handler: royalties run
 public/handlers/safeguarding-action.php	handler	0	0.10	POST handler: safeguarding action
 public/handlers/safety-report.php	handler	0	0.10	POST handler: safety report
 public/handlers/school-demo-request.php	handler	0	0.6	POST handler: school demo request
+public/handlers/school-invite-answer.php	handler	1	1.7	POST handler: school invite answer
 public/handlers/school-quote-request.php	handler	2	2.5	POST handler: school quote request
+public/handlers/school-staff.php	handler	1	1.7	POST handler: school staff
 public/handlers/seats-assign.php	handler	2	2.5	POST handler: seats assign
 public/handlers/session-revoke.php	handler	0	0.8	POST handler: session revoke
 public/handlers/social-complete.php	handler	0	0.7	POST handler: social complete
@@ -1384,6 +1386,7 @@ templates/emails/password-reset.php	template	0	0.7	Email template: password-rese
 templates/emails/payment-failed.php	template	0	0.9	Email template: payment-failed
 templates/emails/receipt.php	template	0	0.9	Email template: receipt
 templates/emails/renewal-reminder.php	template	0	0.9	Email template: renewal-reminder
+templates/emails/school-invite.php	template	1	1.7	Email template: school-invite
 templates/emails/tutoring-booked.php	template	4	4.x	Email template: tutoring-booked
 templates/emails/verify-email.php	template	0	0.7	Email template: verify-email
 templates/emails/weekly-report.php	template	1	1.5	Email template: weekly-report
@@ -1429,6 +1432,7 @@ templates/partials/report-concern.php	template	0	0.10	Report a concern form (chi
 templates/partials/report-controls.php	template	0	0.7	Partial: Report picker
 templates/partials/report.php	template	0	0.7	Partial: Study / MindGames / Olympiad report
 templates/partials/resource-card.php	template	0	0.6	Resource Hub item card
+templates/partials/school-invitations.php	template	1	1.7	Staff invitations for the signed-in adult, with accept and decline
 templates/partials/section-head.php	template	0	0.6	Section heading with lead
 templates/partials/sg-queue.php	template	0	0.10	Safeguarding queue with response-time timers
 templates/partials/social-buttons.php	template	0	0.7	Partial: Google / Facebook / LinkedIn sign-in buttons

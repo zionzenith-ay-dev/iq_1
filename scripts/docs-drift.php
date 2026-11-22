@@ -6,7 +6,7 @@
  *
  * Usage:   php scripts/docs-drift.php [--with-db]      (composer docs:check)
  * Exit:    0 all up to date · 1 one or more docs are stale
- * Checks:  file plan (scaffold.py) · ideal-file-set.md · page-features.md · data-dictionary.md · functionality-summary.md
+ * Checks:  file plan (scaffold.py) · ideal-file-set.md · page-features.md · workflows.md sitemap · data-dictionary.md · functionality-summary.md
  *          · content-tracker.md. Step 0.3 · docs/progress-tracking.md §3
  */
 declare(strict_types=1);
@@ -18,6 +18,7 @@ $checks = [
     ['File plan and generated plan docs', 'python3 scaffold.py --check', 'python3 scaffold.py', false],
     ['docs/ideal-file-set.md', "$php scripts/ideal-file-set.php --check", 'composer files', false],
     ['docs/page-features.md', "$php scripts/docs-pages.php --check", 'composer pages', false],
+    ['docs/workflows.md (sitemap)', "$php scripts/docs-workflow.php --check", 'php scripts/docs-workflow.php', false],
     ['docs/data-dictionary.md', "$php scripts/db-docs.php --check", 'composer docs:generated', true],
     ['docs/functionality-summary.md', "$php scripts/functionality-summary.php --check", 'composer summary', true],
     ['docs/content-tracker.md', "$php scripts/content-tracker.php --check", 'composer content', true],

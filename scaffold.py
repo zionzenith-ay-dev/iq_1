@@ -328,6 +328,7 @@ HANDLERS[("2.2", 2)].append("tournament-sprint")
 HANDLERS.setdefault(("3.3", 3), []).extend(["qcode-submit", "words-try", "qlang-submit"])
 HANDLERS.setdefault(("2.3", 2), []).extend(["ai-helper", "parent-ai-helper"])
 HANDLERS[("1.3", 1)].append("tk-lab-save")
+HANDLERS.setdefault(("1.7", 1), []).extend(["school-staff", "school-invite-answer"])
 HANDLERS[("3.1", 3)].extend(["olympiad-contest", "olympiad-daily"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
@@ -480,7 +481,7 @@ for t, step, phase in [("verify-email", "0.7", 0), ("password-reset", "0.7", 0),
                        ("appraisal-ready", "3.4", 3), ("appraisal-signed", "3.4", 3), ("tutoring-booked", "4.x", 4), ("receipt", "0.9", 0),
                        ("renewal-reminder", "0.9", 0), ("payment-failed", "0.9", 0), ("weekly-report", "1.5", 1),
                        ("assignment-new", "1.7", 1), ("certificate-issued", "2.4", 2), ("contest-result", "3.1", 3),
-                       ("newsletter-confirm", "0.6", 0)]:
+                       ("newsletter-confirm", "0.6", 0), ("school-invite", "1.7", 1)]:
     add(f"templates/emails/{t}.php", "template", phase, step, f"Email template: {t}")
 
 for c in ["tokens", "base", "components", "bands", "dashboard", "marketing", "print"]:
@@ -691,6 +692,7 @@ for path, kind, phase, step, desc in [
     ("tests/Unit/AdminFunctionsTest.php", "test", 0, "0.10", "Unit tests for admin functions"),
     ("templates/partials/report-concern.php", "template", 0, "0.10", "Report a concern form (children and adults) → safety queue"),
     ("templates/partials/sg-queue.php", "template", 0, "0.10", "Safeguarding queue with response-time timers"),
+    ("templates/partials/school-invitations.php", "template", 1, "1.7", "Staff invitations for the signed-in adult, with accept and decline"),
     ("tests/Support/PageClient.php", "test", 0, "0.6", "Renders a real page in a separate PHP process for feature tests"),
     ("tests/Support/PageTestCase.php", "test", 0, "0.6", "Base class for page feature tests: shared layout, CSP and form checks"),
     ("tests/E2E/helpers.js", "test", 0, "0.2", "Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)"),

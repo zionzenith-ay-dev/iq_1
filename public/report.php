@@ -24,6 +24,7 @@ public_page(['key' => 'shared-report', 'title' => t('report.shared_title') . ' |
     <div class="prose"><h1><?= e(t('report.shared_title')) ?></h1><p class="lead"><?= e(t('report.shared_invalid')) ?></p>
       <p><a class="btn btn--primary" href="/"><?= e(t('report.shared_cta')) ?></a></p></div>
   <?php else: ?>
+    <h1 class="visually-hidden"><?= e(t('report.shared_title')) ?></h1>
     <p class="alert"><?= icon('shield') ?> <?= e(t('report.shared_by')) ?></p>
     <div class="panel report-public"><?php view('partials/report', ['report' => $report, 'public' => true]); ?></div>
   <?php endif; ?>

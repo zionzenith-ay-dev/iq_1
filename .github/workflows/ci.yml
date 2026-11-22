@@ -71,6 +71,8 @@ jobs:
         run: php scripts/ideal-file-set.php --check
       - name: Page features doc matches the page files
         run: php scripts/docs-pages.php --check
+      - name: Workflows sitemap matches the page files
+        run: php scripts/docs-workflow.php --check
       - name: Dependency audit
         run: composer audit --no-interaction
 

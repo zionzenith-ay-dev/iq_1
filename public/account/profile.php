@@ -12,6 +12,7 @@ dashboard_page('/account/profile', function (array $user): void {
         echo '<section class="panel"><p>' . e(t('account.child_note')) . '</p></section>';
         return;
     }
+    view('partials/school-invitations', ['user' => $user]);
     $a = account_get($user['id']);
     [$pe, $po] = form_state('account-profile');
     [$we] = form_state('account-password'); ?>

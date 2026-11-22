@@ -201,7 +201,7 @@ function sm_complete_lesson(?array $profile, string $level, string $subject, str
  * Mark a practice set. Every answer is logged (for accuracy in reports); ≥ 80% masters the topic.
  * @return array{ok:bool, error?:string, correct?:int, total?:int, pct?:int, mastered?:bool, newly_mastered?:bool, results?:array}
  */
-function sm_submit_practice(?array $profile, string $level, string $subject, string $topic, array $answers): array
+function sm_submit_practice(?array $profile, string $level, string $subject, string $topic, array $answers, ?string $clientId = null): array
 {
     $r = sm_resolve($profile, $level, $subject, $topic);
     if (!$r['ok']) {
@@ -224,7 +224,7 @@ function sm_submit_practice(?array $profile, string $level, string $subject, str
     $mastered = $pct >= SM_MASTERY_PCT;
     $before = db_one('SELECT mastered_at FROM sm_topic_progress WHERE learner_id = ? AND level_code = ? AND subject_code = ? AND topic_code = ?', [$profile['id'], $level, $subject, $topic]);
     $newly = $mastered && ($before === null || $before['mastered_at'] === null);
-    db_tx(function () use ($profile, $level, $subject, $topic, $pct, $mastered, $items, $results, $newly, $r): void {
+    db_tx(function () use ($profile, $level, $subject, $topic, $pct, $mastered, $items, $results, $newly, $r, $clientId): void {
         db_exec('INSERT INTO sm_topic_progress (learner_id, org_id, level_code, subject_code, topic_code, attempts, best_pct, last_pct, mastered_at)
                  VALUES (?, ?, ?, ?, ?, 1, ?, ?, ' . ($mastered ? 'CURRENT_TIMESTAMP(3)' : 'NULL') . ')
                  ON DUPLICATE KEY UPDATE attempts = attempts + 1, best_pct = GREATEST(COALESCE(best_pct, 0), VALUES(best_pct)), last_pct = VALUES(last_pct),
@@ -235,7 +235,7 @@ function sm_submit_practice(?array $profile, string $level, string $subject, str
             learning_event($profile, 'studymate', 'attempted', 'item', "$subject:$topic:$i", $results[$i]['correct'], null, 45000, ['subject' => $subject, 'level' => $level]);
             $answers[] = ['level' => $level, 'subject' => $subject, 'topic' => $topic, 'index' => $i, 'given' => $results[$i]['given'], 'correct' => $results[$i]['correct']];
         }
-        sm_record_answers($profile, 'practice', $answers, ['level' => $level, 'subject' => $subject, 'topic' => $topic]);
+        sm_record_answers($profile, 'practice', $answers, ['level' => $level, 'subject' => $subject, 'topic' => $topic, 'client_id' => $clientId]);
         if ($newly) {
             learning_event($profile, 'studymate', 'mastered', 'topic', "$subject:$topic", true, (float) $pct, 0, ['subject' => $subject, 'level' => $level, 'title' => $r['topic']['title']]);
         }
@@ -332,7 +332,7 @@ function sm_srs_next(int $box, bool $correct, string $context = 'practice'): arr
 
 /**
  * Record answered questions: one session row, one attempt per answer and (except for placement tests) the review cards.
- * Call inside the caller's transaction. Each answer: level, subject, topic, index, given, correct.
+ * Call inside the caller's transaction. Each answer: level, subject, topic, index, given, correct. $scope: level, subject, topic, client_id (offline sync).
  */
 function sm_record_answers(array $profile, string $kind, array $answers, array $scope = []): string
 {
@@ -344,8 +344,8 @@ function sm_record_answers(array $profile, string $kind, array $answers, array $
          $total ? (int) round(100 * $correct / $total) : 0]);
     foreach ($answers as $a) {
         $ref = sm_item_ref($a['level'], $a['subject'], $a['topic'], (int) $a['index']);
-        db_exec('INSERT INTO sm_attempts (id, org_id, learner_id, session_id, item_ref, context, given, is_correct) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
-            [uuid7(), $profile['org_id'], $profile['id'], $id, $ref, $kind, $a['given'], (int) $a['correct']]);
+        db_exec('INSERT INTO sm_attempts (id, org_id, learner_id, session_id, item_ref, context, given, is_correct, client_id) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [uuid7(), $profile['org_id'], $profile['id'], $id, $ref, $kind, $a['given'], (int) $a['correct'], $scope['client_id'] ?? null]);
         if ($kind === 'diagnostic') {
             continue;   // a placement test only places the learner; cards start when they practise
         }

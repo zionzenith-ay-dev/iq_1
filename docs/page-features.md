@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**243 pages:** 180 ✅ built · 54 ◐ working shell (tools coming) · 9 ⬜ placeholder.
+**243 pages:** 188 ✅ built · 46 ◐ working shell (tools coming) · 9 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -104,7 +104,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/account/devices` | ✅ | Sign-ins and devices (/account/devices): recent sign-ins from the audit log and "sign out of all other devices". Children's trusted devices are managed on /parent/devices | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | — | `/handlers/session-revoke` | 0.8 |
 | `/account/notifications` | ✅ | Notification choices (/account/notifications): each topic by email, SMS or WhatsApp; security messages and receipts always go. Senders check account_wants() | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | — | `/handlers/account-notifications-save` | 0.8 |
 | `/account/privacy` | ✅ | Your data (/account/privacy): download everything held about you and the children you look after (JSON), or ask to delete the account (14-day grace, can be cancelled) | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | — | `/handlers/account-delete-request`, `/handlers/account-export-request` | 0.8 |
-| `/account/profile` | ✅ | Profile (/account/profile): name and country, and the password (change it, or add one after signing up with a social account or phone) | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | field | `/handlers/account-password-change`, `/handlers/account-profile-save` | 0.8 |
+| `/account/profile` | ✅ | Profile (/account/profile): name and country, and the password (change it, or add one after signing up with a social account or phone) | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | field, school-invitations | `/handlers/account-password-change`, `/handlers/account-profile-save` | 0.8 |
 | `/account/security` | ✅ | Account security (/account/security): linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | — | `/handlers/account-2fa-setup`, `/handlers/forgot-password`, `/handlers/social-unlink` | 0.7 |
 | `/notifications` | ✅ | Notification centre (/notifications, ?filter=unread): in-app messages for adults and children, mark as read | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | dashboard | — | `/handlers/notification-read` | 1.4 |
 
@@ -162,22 +162,22 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
 | `/parent` | ✅ | Parent home (/parent): each child's plan, this week's learning (minutes, streak, topics mastered) and anything that needs the parent — missing consent, a plan ending soon, a locked sign-in | parent | dashboard | report-concern | — | 0.8 |
-| `/parent/ai` | ◐ | Turn the AI study helper on or off, see usage | parent | dashboard | — | — | 2.3 |
-| `/parent/approvals` | ◐ | Portfolio, friends and events to approve | parent | dashboard | — | — | 1.5 |
+| `/parent/ai` | ✅ | AI study helper (/parent/ai): for each child aged 12–17, whether the helper may answer their questions and how much they used it in the last 30 days. The switch posts to /handlers/parent-ai-helper (records or withdraws the ai_helper consent). Younger children only get teacher-written hints | parent | dashboard | — | `/handlers/parent-ai-helper` | 2.3 |
+| `/parent/approvals` | ✅ | Approvals (/parent/approvals): classes that added the parent's child and wait for the parent. Approving lets the teacher see the child's progress (and records a class_link consent); declining removes the child from the class | parent | dashboard | — | `/handlers/parent-approval` | 1.5 |
 | `/parent/billing` | ✅ | Parent: plans for each child (/parent/billing): current plan and end date, buy or extend Pro / Elite / Genius for 3, 6 or 12 months, or a Family / Family Plus bundle | parent | dashboard | — | — | 0.9 |
-| `/parent/child` | ◐ | One child's progress per module | parent | dashboard | — | — | 1.5 |
+| `/parent/child` | ✅ | One child's progress (/parent/child?id=): plan, this week's minutes, active days, accuracy and topics mastered, then each module — StudyMate subjects, TechKids courses, ExamPrep mocks, MindGames, Olympiad, rewards. Only children linked to this parent | parent | dashboard | — | — | 1.5 |
 | `/parent/children` | ✅ | Parent: children list (/parent/children). Add a child, change PIN/pictures (also unlocks), open reports | parent | dashboard | — | `/handlers/parent-ai-helper` | 0.7 |
-| `/parent/consent` | ◐ | Consents per child | parent | dashboard | — | — | 1.5 |
+| `/parent/consent` | ✅ | Consents (/parent/consent): every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it (posts to /handlers/parent-consent-revoke) | parent | dashboard | — | `/handlers/parent-consent-revoke` | 1.5 |
 | `/parent/devices` | ✅ | Parent: trusted devices for child sign-in (/parent/devices). Trust this browser, see and remove devices | parent | dashboard | field | `/handlers/device-revoke`, `/handlers/trust-device` | 0.7 |
 | `/parent/reports` | ✅ | Parent reports (/parent/reports?child=&type=study\|mindgames\|olympiad&days=): view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links | parent | dashboard | field, report, report-controls | `/handlers/report-share`, `/handlers/report-share-revoke` | 1.5 |
 | `/parent/tutors` | ✅ | Find a tutor (/parent/tutors?child=&exam=&subject=&months=): match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings | parent | dashboard | field | `/handlers/booking-create`, `/handlers/tutor-session-cancel`, `/handlers/tutor-session-rate` | 4.x |
-| `/parent/wellbeing` | ◐ | Screen time, bedtime and chat settings | parent | dashboard | — | — | 1.5 |
+| `/parent/wellbeing` | ✅ | Wellbeing settings (/parent/wellbeing?child=): daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over | parent | dashboard | field, form-field, tabs | `/handlers/parent-wellbeing-save` | 1.5 |
 
 ## Teacher and EdNet
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/teach` | ✅ | Teacher home (/teach): classes with learner counts and join codes, open assignments with completion, recent lesson plans, CPD hours and appraisal | teacher | dashboard | — | — | 0.8 |
+| `/teach` | ✅ | Teacher home (/teach): classes with learner counts and join codes, open assignments with completion, recent lesson plans, CPD hours and appraisal | teacher | dashboard | school-invitations | — | 0.8 |
 | `/teach/ai/worksheet` | ◐ | AI worksheet and quiz draft | teacher | dashboard | — | — | 2.4 |
 | `/teach/appraisal` | ✅ | EdNet: my appraisal (/teach/appraisal, /teach/appraisal?id=…). Educators see their appraisals, write their self-review against the framework, add evidence and development goals, read the appraiser's signed review and acknowledge it. Anyone can start a private self-appraisal | teacher, tutor | dashboard | appraisal-compare, appraisal-extras, appraisal-ratings, field | `/handlers/appraisal-self-save`, `/handlers/appraisal-self-start`, `/handlers/appraisal-sign-off` | 3.4 |
 | `/teach/assignments` | ✅ | Class assignments (/teach/assignments?class=): set a StudyMate topic or TechKids module for a class and see each learner's best score and completion | teacher | dashboard | field | `/handlers/assignment-create` | 1.7 |
@@ -209,14 +209,14 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/school/appraisal/observe` | ✅ | Lesson observation (/school/appraisal/observe?id=…): pick an educator in an open cycle and rate only what was seen, with strengths and next steps | school | dashboard | appraisal-ratings, field | `/handlers/observation-save` | 3.4 |
 | `/school/appraisal/review` | ✅ | Appraiser review (/school/appraisal/review?id=…): read the educator's self-review, observations and evidence, enter appraiser ratings and a summary, sign the review | school | dashboard | appraisal-compare, appraisal-extras, appraisal-ratings, field | `/handlers/appraisal-manager-save` | 3.4 |
 | `/school/billing` | ◐ | Invoices, purchase orders, per-term billing | school | dashboard | — | — | 2.5 |
-| `/school/classes` | ◐ | Classes | school | dashboard | — | — | 1.7 |
+| `/school/classes` | ✅ | School classes (/school/classes?org=): every active class with its teachers, learners and join code; create a class; archive one | school | dashboard | field, tabs | `/handlers/class-create`, `/handlers/school-staff` | 1.7 |
 | `/school/data` | ◐ | Exports and data-processing agreement | school | dashboard | — | — | 2.5 |
 | `/school/olympiad` | ◐ | Olympiad teams and entries | school | dashboard | — | — | 3.1 |
 | `/school/reports` | ◐ | Reports by class and subject | school | dashboard | — | — | 2.5 |
-| `/school/roster-import` | ◐ | CSV roster import | school | dashboard | — | — | 1.7 |
+| `/school/roster-import` | ✅ | CSV roster import (/school/roster-import?org=): upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each. After an import the page shows, once, the printable sheet of picture passwords and any lines that failed | school | dashboard | table | `/handlers/roster-import` | 1.7 |
 | `/school/seats` | ◐ | Seats at the school price per learner per year | school | dashboard | — | — | 2.5 |
 | `/school/staff-cpd` | ✅ | Staff courses (/school/staff-cpd): each teacher's course progress, completions and CPD hours | school | dashboard | — | — | 3.4 |
-| `/school/teachers` | ◐ | Teachers | school | dashboard | — | — | 1.7 |
+| `/school/teachers` | ✅ | School staff (/school/teachers?org=): teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator) | school | dashboard | field, form-field | `/handlers/school-staff` | 1.7 |
 
 ## Tutor
 

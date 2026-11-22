@@ -266,6 +266,16 @@ function class_assignment_create(array $user, array $input): array
     foreach (db_all("SELECT member_id FROM cls_class_members WHERE class_id = ? AND member_type = 'learner'", [$class['id']]) as $m) {
         notify_in_app('learner', (string) $m['member_id'], 'assignments', t('account.n_assignment', ['title' => $title]), $due === '' ? '' : t('account.n_due', ['date' => format_date($due)]), '/learn/assignments', "assignment:$id");
     }
+    // Parents who linked their child to this class and want assignment emails
+    foreach (db_all("SELECT u.id, u.email, u.display_name, p.id AS learner_id, p.display_name AS child FROM cls_class_members m
+                     JOIN prf_guardian_links g ON g.learner_id = m.member_id JOIN acc_users u ON u.id = g.guardian_user_id AND u.status = 'active'
+                     JOIN prf_learner_profiles p ON p.id = m.member_id
+                     WHERE m.class_id = ? AND m.member_type = 'learner' AND m.guardian_approved = 1", [$class['id']]) as $g) {
+        if ($g['email'] && account_wants((string) $g['id'], 'assignments', 'email')) {
+            mail_send_template((string) $g['email'], 'assignment-new', ['name' => $g['display_name'], 'child' => $g['child'], 'title' => $title, 'class' => $class['name'],
+                'due' => $due === '' ? '' : format_date($due), 'url' => url('/parent/child?id=' . $g['learner_id'])]);
+        }
+    }
     return ['ok' => true, 'id' => $id];
 }
 

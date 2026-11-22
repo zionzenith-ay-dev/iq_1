@@ -773,6 +773,37 @@ CREATE TABLE IF NOT EXISTS cur_skill_prerequisites (
   CONSTRAINT fk_pre_prereq FOREIGN KEY (prerequisite_id) REFERENCES cur_skills(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 055_create_cur_skill_framework_map
+CREATE TABLE IF NOT EXISTS cur_skill_framework_map (
+skill_id UUID NOT NULL,
+  framework_code VARCHAR(20) NOT NULL,
+  class_level VARCHAR(12) NOT NULL,
+  term TINYINT NULL CHECK (term BETWEEN 1 AND 3),
+  external_ref VARCHAR(60) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (skill_id, framework_code, class_level),
+  KEY ix_sfm_level (framework_code, class_level, term),
+  CONSTRAINT fk_sfm_skill FOREIGN KEY (skill_id) REFERENCES cur_skills (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 056_create_cur_exam_specs
+CREATE TABLE IF NOT EXISTS cur_exam_specs (
+id UUID NOT NULL PRIMARY KEY,
+  exam_code VARCHAR(30) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  paper VARCHAR(40) NOT NULL DEFAULT 'objective',
+  minutes SMALLINT NOT NULL DEFAULT 60,
+  questions SMALLINT NOT NULL DEFAULT 50,
+  topic_weights JSON NOT NULL,
+  notes VARCHAR(500) NULL,
+  syllabus_year SMALLINT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_es (exam_code, subject_code, paper),
+  CHECK (JSON_VALID(topic_weights))
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 057_create_cnt_lessons
 CREATE TABLE IF NOT EXISTS cnt_lessons (
   id UUID NOT NULL PRIMARY KEY,
@@ -840,6 +871,26 @@ CREATE TABLE IF NOT EXISTS cnt_item_versions (
   CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 061_create_cnt_item_skills
+CREATE TABLE IF NOT EXISTS cnt_item_skills (
+item_id UUID NOT NULL,
+  skill_id UUID NOT NULL,
+  weight TINYINT NOT NULL DEFAULT 1,
+  PRIMARY KEY (item_id, skill_id),
+  KEY ix_is_skill (skill_id, item_id),
+  CONSTRAINT fk_is_item FOREIGN KEY (item_id) REFERENCES cnt_items (id) ON DELETE CASCADE,
+  CONSTRAINT fk_is_skill FOREIGN KEY (skill_id) REFERENCES cur_skills (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 062_create_cnt_item_exam_tags
+CREATE TABLE IF NOT EXISTS cnt_item_exam_tags (
+item_id UUID NOT NULL,
+  exam_tag VARCHAR(40) NOT NULL,
+  PRIMARY KEY (item_id, exam_tag),
+  KEY ix_iet_tag (exam_tag, item_id),
+  CONSTRAINT fk_iet_item FOREIGN KEY (item_id) REFERENCES cnt_items (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 063_create_cnt_labs
 CREATE TABLE IF NOT EXISTS cnt_labs (
   id UUID NOT NULL PRIMARY KEY,
@@ -860,6 +911,45 @@ CREATE TABLE IF NOT EXISTS cnt_labs (
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_lab_slug (slug),
   KEY ix_lab_level (level_code, status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 064_create_cnt_media_assets
+CREATE TABLE IF NOT EXISTS cnt_media_assets (
+id UUID NOT NULL PRIMARY KEY,
+  storage_key VARCHAR(255) NOT NULL,
+  kind VARCHAR(8) NOT NULL CHECK (kind IN ('image','audio','video','file')),
+  mime VARCHAR(80) NOT NULL,
+  bytes INT UNSIGNED NOT NULL,
+  width SMALLINT UNSIGNED NULL,
+  height SMALLINT UNSIGNED NULL,
+  duration_s SMALLINT UNSIGNED NULL,
+  alt_text VARCHAR(300) NULL,
+  captions_key VARCHAR(255) NULL,
+  licence VARCHAR(60) NOT NULL DEFAULT 'iqskool-owned',
+  sha256 BINARY(32) NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'review' CHECK (status IN ('review','approved','rejected')),
+  uploaded_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_ma_key (storage_key),
+  KEY ix_ma_sha (sha256),
+  KEY ix_ma_status (status, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 065_create_cnt_content_packs
+CREATE TABLE IF NOT EXISTS cnt_content_packs (
+id UUID NOT NULL PRIMARY KEY,
+  level_code VARCHAR(20) NOT NULL,
+  subject_code VARCHAR(40) NOT NULL,
+  version INT UNSIGNED NOT NULL,
+  topics SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  bytes INT UNSIGNED NOT NULL,
+  sha256 CHAR(64) NOT NULL,
+  signature CHAR(64) NOT NULL,
+  path VARCHAR(255) NOT NULL,
+  is_current TINYINT(1) NOT NULL DEFAULT 1,
+  built_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_cp (level_code, subject_code, version),
+  KEY ix_cp_current (is_current, level_code, subject_code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 066_create_sm_roadmaps
@@ -889,6 +979,22 @@ CREATE TABLE IF NOT EXISTS sm_roadmap_steps (
   due_on DATE NULL,
   PRIMARY KEY (roadmap_id, position),
   CONSTRAINT fk_rs_rm FOREIGN KEY (roadmap_id) REFERENCES sm_roadmaps(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 068_create_sm_mastery_states
+CREATE TABLE IF NOT EXISTS sm_mastery_states (
+org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  skill_id UUID NOT NULL,
+  p_mastery FLOAT NOT NULL DEFAULT 0.1,
+  attempts INT NOT NULL DEFAULT 0,
+  correct INT NOT NULL DEFAULT 0,
+  last_attempt_at DATETIME(3) NULL,
+  next_review_at DATETIME(3) NULL,
+  PRIMARY KEY (learner_id, skill_id),
+  KEY ix_ms_review (learner_id, next_review_at),
+  CONSTRAINT fk_ms_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE,
+  CONSTRAINT fk_ms_skill FOREIGN KEY (skill_id) REFERENCES cur_skills (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 069_create_sm_practice_sessions
@@ -968,6 +1074,20 @@ CREATE TABLE IF NOT EXISTS tk_courses (
   FULLTEXT KEY ft_course (title, summary)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 073_create_tk_course_modules
+CREATE TABLE IF NOT EXISTS tk_course_modules (
+id UUID NOT NULL PRIMARY KEY,
+  course_id UUID NOT NULL,
+  position SMALLINT NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  minutes SMALLINT NOT NULL DEFAULT 30,
+  is_free TINYINT(1) NOT NULL DEFAULT 0,
+  has_quiz TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tcm (course_id, position),
+  CONSTRAINT fk_tcm_course FOREIGN KEY (course_id) REFERENCES tk_courses (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 074_create_tk_enrollments
 CREATE TABLE IF NOT EXISTS tk_enrollments (
   org_id UUID NOT NULL,
@@ -983,6 +1103,23 @@ CREATE TABLE IF NOT EXISTS tk_enrollments (
   KEY ix_te_recent (learner_id, updated_at),
   CONSTRAINT fk_te_course FOREIGN KEY (course_id) REFERENCES tk_courses(id),
   CONSTRAINT fk_te_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 075_create_tk_exercises
+CREATE TABLE IF NOT EXISTS tk_exercises (
+id UUID NOT NULL PRIMARY KEY,
+  module_id UUID NOT NULL,
+  position SMALLINT NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  runtime VARCHAR(10) NOT NULL CHECK (runtime IN ('blocks','html','python','scratch')),
+  prompt TEXT NOT NULL,
+  starter_code TEXT NULL,
+  checks JSON NOT NULL,
+  points SMALLINT NOT NULL DEFAULT 10,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_tex (module_id, position),
+  CHECK (JSON_VALID(checks)),
+  CONSTRAINT fk_tex_module FOREIGN KEY (module_id) REFERENCES tk_course_modules (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 076_create_tk_lab_runs
@@ -1029,6 +1166,40 @@ CREATE TABLE IF NOT EXISTS tk_project_tasks (
   CONSTRAINT fk_tkt_project FOREIGN KEY (project_id) REFERENCES tk_projects(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 079_create_tk_submissions
+CREATE TABLE IF NOT EXISTS tk_submissions (
+id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  exercise_id UUID NULL,
+  project_id UUID NULL,
+  lab_run_id UUID NULL,
+  code MEDIUMTEXT NULL,
+  auto_passed TINYINT(1) NULL,
+  auto_report JSON NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted','reviewed','returned')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_tsub_learner (learner_id, created_at),
+  KEY ix_tsub_status (status, created_at),
+  CHECK (exercise_id IS NOT NULL OR project_id IS NOT NULL OR lab_run_id IS NOT NULL),
+  CONSTRAINT fk_tsub_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 080_create_tk_reviews
+CREATE TABLE IF NOT EXISTS tk_reviews (
+id UUID NOT NULL PRIMARY KEY,
+  submission_id UUID NOT NULL,
+  reviewer_user_id UUID NOT NULL,
+  rubric JSON NULL,
+  score TINYINT UNSIGNED NULL,
+  feedback VARCHAR(2000) NOT NULL,
+  visible TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_trev_submission (submission_id),
+  CONSTRAINT fk_trev_submission FOREIGN KEY (submission_id) REFERENCES tk_submissions (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 081_create_tk_portfolio_items
 CREATE TABLE IF NOT EXISTS tk_portfolio_items (
   id UUID NOT NULL PRIMARY KEY,
@@ -1043,6 +1214,22 @@ CREATE TABLE IF NOT EXISTS tk_portfolio_items (
   CONSTRAINT fk_tkpi_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 082_create_tk_certificates
+CREATE TABLE IF NOT EXISTS tk_certificates (
+id UUID NOT NULL PRIMARY KEY,
+  code VARCHAR(24) NOT NULL,
+  learner_id UUID NOT NULL,
+  course_id UUID NOT NULL,
+  display_name VARCHAR(80) NOT NULL,
+  issued_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  signature CHAR(64) NOT NULL,
+  revoked_at DATETIME(3) NULL,
+  UNIQUE KEY uq_tcert_code (code),
+  UNIQUE KEY uq_tcert_once (learner_id, course_id),
+  CONSTRAINT fk_tcert_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE,
+  CONSTRAINT fk_tcert_course FOREIGN KEY (course_id) REFERENCES tk_courses (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 083_create_gm_xp_ledger
 CREATE TABLE IF NOT EXISTS gm_xp_ledger (
   id UUID NOT NULL PRIMARY KEY,
@@ -1055,6 +1242,31 @@ CREATE TABLE IF NOT EXISTS gm_xp_ledger (
   UNIQUE KEY uq_xp_event (source_event_id),
   KEY ix_xp_learner (learner_id, created_at),
   CONSTRAINT fk_xp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 084_create_gm_coin_ledger
+CREATE TABLE IF NOT EXISTS gm_coin_ledger (
+id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  amount INT NOT NULL,
+  reason VARCHAR(40) NOT NULL,
+  source_ref VARCHAR(80) NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_coin_source (learner_id, source_ref),
+  KEY ix_coin_learner (learner_id, created_at),
+  CONSTRAINT fk_coin_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 085_create_gm_streaks
+CREATE TABLE IF NOT EXISTS gm_streaks (
+learner_id UUID NOT NULL PRIMARY KEY,
+  current_days INT NOT NULL DEFAULT 0,
+  longest_days INT NOT NULL DEFAULT 0,
+  last_active_on DATE NULL,
+  freezes_left TINYINT NOT NULL DEFAULT 2,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  CONSTRAINT fk_str_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 086_create_gm_badges
@@ -1104,6 +1316,35 @@ CREATE TABLE IF NOT EXISTS gm_league_members (
   PRIMARY KEY (league_id, learner_id),
   UNIQUE KEY uq_member_week (learner_id, week),
   CONSTRAINT fk_lm_league FOREIGN KEY (league_id) REFERENCES gm_leagues(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 090_create_gm_rules
+CREATE TABLE IF NOT EXISTS gm_rules (
+id UUID NOT NULL PRIMARY KEY,
+  module VARCHAR(10) NOT NULL,
+  verb VARCHAR(20) NOT NULL,
+  object_type VARCHAR(20) NOT NULL,
+  xp SMALLINT NOT NULL DEFAULT 0,
+  coins SMALLINT NOT NULL DEFAULT 0,
+  daily_cap SMALLINT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  updated_by UUID NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_rule (module, verb, object_type)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 091_create_ntf_templates
+CREATE TABLE IF NOT EXISTS ntf_templates (
+id UUID NOT NULL PRIMARY KEY,
+  topic VARCHAR(30) NOT NULL,
+  channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
+  locale VARCHAR(5) NOT NULL DEFAULT 'en',
+  title VARCHAR(160) NOT NULL,
+  body VARCHAR(1000) NOT NULL,
+  provider_template VARCHAR(80) NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_ntpl (topic, channel, locale)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 092_create_ntf_preferences
@@ -1173,6 +1414,33 @@ PARTITION BY RANGE COLUMNS (event_time) (
   PARTITION p2027_h2 VALUES LESS THAN ('2028-01-01'),
   PARTITION pmax VALUES LESS THAN (MAXVALUE)
 );
+
+-- 095_create_an_daily_learner_activity
+CREATE TABLE IF NOT EXISTS an_daily_learner_activity (
+activity_date DATE NOT NULL,
+  subject_pseudo_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  module VARCHAR(10) NOT NULL,
+  minutes INT NOT NULL DEFAULT 0,
+  events INT NOT NULL DEFAULT 0,
+  questions INT NOT NULL DEFAULT 0,
+  correct INT NOT NULL DEFAULT 0,
+  PRIMARY KEY (subject_pseudo_id, activity_date, module),
+  KEY ix_dla_org (org_id, activity_date)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 096_create_an_item_stats
+CREATE TABLE IF NOT EXISTS an_item_stats (
+item_ref VARCHAR(120) NOT NULL PRIMARY KEY,
+  attempts INT NOT NULL DEFAULT 0,
+  correct INT NOT NULL DEFAULT 0,
+  p_correct FLOAT NULL,
+  avg_ms INT NULL,
+  discrimination FLOAT NULL,
+  flagged TINYINT(1) NOT NULL DEFAULT 0,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_is_flagged (flagged, p_correct)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 097_create_cls_classes
 CREATE TABLE IF NOT EXISTS cls_classes (

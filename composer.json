@@ -65,7 +65,8 @@
             "@php scripts/functionality-summary.php",
             "@php scripts/content-tracker.php",
             "@php scripts/ideal-file-set.php",
-            "@php scripts/docs-pages.php"
+            "@php scripts/docs-pages.php",
+            "@php scripts/docs-workflow.php"
         ]
     },
     "scripts-descriptions": {

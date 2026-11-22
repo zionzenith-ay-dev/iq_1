@@ -135,3 +135,70 @@ function retention_purge_notifications(int $days = 180): int
 {
     return db_exec('DELETE FROM ntf_deliveries WHERE created_at < UTC_TIMESTAMP() - INTERVAL ? DAY', [max(30, $days)]);
 }
+
+/**
+ * A message template for a topic and channel (ntf_templates, seeded by database/seeds/reference/notification_templates.sql)
+ * with {placeholders} filled from $vars. Null when there is no active template.
+ * @return array{title:string, body:string, provider_template:?string}|null
+ */
+function notify_template(string $topic, string $channel, array $vars = [], string $locale = 'en'): ?array
+{
+    $row = db_one('SELECT title, body, provider_template FROM ntf_templates WHERE topic = ? AND channel = ? AND locale = ? AND active = 1', [$topic, $channel, $locale]);
+    if ($row === null) {
+        return null;
+    }
+    $fill = static fn (string $s): string => (string) preg_replace_callback('/\{([a-z_]+)\}/', static fn ($m) => array_key_exists($m[1], $vars) ? (string) $vars[$m[1]] : $m[0], $s);
+    return ['title' => $fill((string) $row['title']), 'body' => $fill((string) $row['body']), 'provider_template' => $row['provider_template']];
+}
+
+// --- WhatsApp (Meta Cloud API) webhook ------------------------------------------------------------------------------
+
+/** Is a webhook body really from Meta? X-Hub-Signature-256 = "sha256=" + HMAC-SHA256(raw body, app secret). */
+function whatsapp_signature_valid(string $rawBody, string $header): bool
+{
+    $secret = (string) config('messaging.whatsapp.app_secret');
+    return $secret !== '' && str_starts_with($header, 'sha256=')
+        && hash_equals(hash_hmac('sha256', $rawBody, $secret), substr($header, 7));
+}
+
+/**
+ * Process one webhook payload: delivery statuses are logged once each (sys_inbox_dedup); a reply of STOP, UNSUBSCRIBE
+ * or "STOP ALL" from a number on an account turns WhatsApp off for every topic of that account. Nothing else in a
+ * message changes an account. Returns counts. @return array{statuses:int, stops:int, duplicates:int}
+ */
+function whatsapp_webhook(array $payload): array
+{
+    $out = ['statuses' => 0, 'stops' => 0, 'duplicates' => 0];
+    foreach ((array) ($payload['entry'] ?? []) as $entry) {
+        foreach ((array) ($entry['changes'] ?? []) as $change) {
+            $value = (array) ($change['value'] ?? []);
+            foreach ((array) ($value['statuses'] ?? []) as $st) {
+                $key = substr(hash('sha256', 'wa|' . ($st['id'] ?? '') . '|' . ($st['status'] ?? '')), 0, 32);
+                $eventId = substr($key, 0, 8) . '-' . substr($key, 8, 4) . '-5' . substr($key, 13, 3) . '-8' . substr($key, 17, 3) . '-' . substr($key, 20, 12);
+                if (db_exec("INSERT IGNORE INTO sys_inbox_dedup (consumer, event_id) VALUES ('whatsapp_status', ?)", [$eventId]) === 0) {
+                    $out['duplicates']++;
+                    continue;
+                }
+                $status = strtolower((string) ($st['status'] ?? ''));
+                app_log($status === 'failed' ? 'warning' : 'info', 'whatsapp_' . preg_replace('/[^a-z]/', '', $status), ['code' => (string) ($st['errors'][0]['code'] ?? '')]);
+                $out['statuses']++;
+            }
+            foreach ((array) ($value['messages'] ?? []) as $msg) {
+                $text = strtoupper(trim((string) ($msg['text']['body'] ?? '')));
+                if (!in_array($text, ['STOP', 'UNSUBSCRIBE', 'STOP ALL'], true)) {
+                    continue;
+                }
+                $e164 = phone_normalise('+' . preg_replace('/\D/', '', (string) ($msg['from'] ?? '')));
+                $user = $e164 ? db_one('SELECT id FROM acc_users WHERE phone_hash = ?', [phone_hash($e164)]) : null;
+                if ($user !== null) {
+                    foreach (array_keys(ACCOUNT_NOTIFY_TOPICS) as $topic) {
+                        db_exec("INSERT INTO ntf_preferences (user_id, topic, channel, enabled) VALUES (?, ?, 'whatsapp', 0) ON DUPLICATE KEY UPDATE enabled = 0", [$user['id'], $topic]);
+                    }
+                    audit('notify.whatsapp_stopped', 'user', (string) $user['id'], 'user', (string) $user['id']);
+                    $out['stops']++;
+                }
+            }
+        }
+    }
+    return $out;
+}

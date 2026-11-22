@@ -67,7 +67,11 @@ final class MailFunctionsTest extends TestCase
                  'code' => '123456', 'cycle' => '2026/27', 'date' => '1 Dec 2026', 'closes' => '8 Dec 2026', 'days' => 3, 'minutes' => 10,
                  'exam' => 'WAEC', 'months' => 3, 'number' => 'IQS-0001', 'total' => '₦5,000', 'phone' => '+2348000000000',
                  'items' => ['StudyMate'], 'lines' => ['StudyMate — 3 months'], 'url' => 'https://iqskool.com/x',
-                 'login_url' => 'https://iqskool.com/login', 'reset_url' => 'https://iqskool.com/reset-password?token=abc'];
+                 'login_url' => 'https://iqskool.com/login', 'reset_url' => 'https://iqskool.com/reset-password?token=abc',
+                 'title' => 'Fractions practice', 'class' => 'JSS 1A', 'due' => '5 Dec 2026', 'school' => 'Bright Stars School', 'inviter' => 'Mrs Bello',
+                 'role' => 'Teacher', 'week' => '2026-W48',
+                 'children' => [['name' => 'Tolu', 'totals' => ['minutes' => 45, 'active_days' => 3, 'accuracy' => 80, 'mastered' => 2], 'strengths' => ['Mathematics'], 'focus' => []],
+                                ['name' => 'Ada', 'totals' => ['minutes' => 0, 'active_days' => 0, 'accuracy' => null, 'mastered' => 0], 'strengths' => [], 'focus' => []]]];
         $checked = 0;
         foreach (glob(IQS_ROOT . '/templates/emails/*.php') ?: [] as $file) {
             if (str_contains((string) file_get_contents($file), 'PLACEHOLDER')) {

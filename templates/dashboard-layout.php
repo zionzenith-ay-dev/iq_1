@@ -25,6 +25,10 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
   <script src="<?= e(asset('js/api.js')) ?>" defer></script>
+  <?php if ($role === 'learner' && ($__lp = current_learner_profile()) !== null): ?>
+  <meta name="iqs-learner" content="<?= e($__lp['pseudo_id']) ?>">
+  <script src="<?= e(asset('js/offline-sync.js')) ?>" defer></script>
+  <?php endif; ?>
 </head>
 <body class="dash dash--<?= e($role) ?> <?= e(band_class($role)) ?>">
 <a class="skip-link" href="#main"><?= e(t('common.skip_to_content')) ?></a>

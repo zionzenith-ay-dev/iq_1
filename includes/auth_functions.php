@@ -410,6 +410,16 @@ function auth_attempt_login(string $email, string $password): array
     return ['ok' => true, 'user' => $user];
 }
 
+/** Reload the signed-in user's roles and organisations into the session (after joining a school, for example). */
+function auth_refresh_roles(string $userId): void
+{
+    if (($_SESSION['uid'] ?? null) !== $userId) {
+        return;
+    }
+    $_SESSION['roles'] = auth_user_roles($userId);
+    $_SESSION['org_ids'] = array_column(db_all("SELECT org_id FROM org_memberships WHERE user_id = ? AND status = 'active'", [$userId]), 'org_id');
+}
+
 /** Start a fresh session for the user. Staff, and adults who turned on 2FA, get a "2FA pending" session until they pass it. */
 function auth_login_user(array $user, string $method = 'password'): string
 {
