@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection and a three-question check. Step 2.4 */
+/** IQSkool — course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection, practicum (what you did) and a three-question check. Step 2.4 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
@@ -27,6 +27,13 @@ dashboard_page('/courses/lesson', function (array $user): void {
     <ul class="feature-list"><?php foreach ($m['key_points'] as $p): ?><li class="feature-list__item"><?= icon('check') ?><span><?= e($p) ?></span></li><?php endforeach; ?></ul>
     <div class="callout"><h3><?= icon('edit') ?> <?= e(t('cpd.activity')) ?></h3><p><?= e($m['activity']) ?></p></div>
     <div class="callout callout--soft"><h3><?= icon('message') ?> <?= e(t('cpd.reflection')) ?></h3><p><?= e($m['reflection']) ?></p></div>
+  </section>
+  <section class="panel" id="practicum" aria-labelledby="pr-h"><h2 class="panel__title" id="pr-h"><?= e(t('teach.pr_title')) ?></h2><p class="muted"><?= e(t('teach.pr_lead')) ?></p>
+    <?php $pr = ws_practicum($user['id'], (string) $c['id'], $i); [$prErrors, $prOld] = form_state('practicum'); ?>
+    <?php if ($pr): ?><p class="alert alert--success" role="status"><?= e(t('teach.pr_saved_on', ['date' => format_date(substr((string) $pr['updated_at'], 0, 10))])) ?></p><?php endif; ?>
+    <form class="form" method="post" action="/handlers/practicum-submit" novalidate><?= csrf_field() ?><input type="hidden" name="slug" value="<?= e($c['slug']) ?>"><input type="hidden" name="m" value="<?= e($i) ?>">
+      <?php view('partials/field', ['name' => 'response', 'label' => t('teach.pr_response'), 'type' => 'textarea', 'errors' => $prErrors, 'old' => $prOld ?: ['response' => $pr['response'] ?? ''], 'hint' => t('teach.pr_hint')]); ?>
+      <p class="form-actions"><button class="btn btn--secondary" type="submit"><?= e(t($pr ? 'teach.pr_update' : 'teach.pr_submit')) ?></button></p></form>
   </section>
   <section class="panel" id="check">
     <h2 class="panel__title"><?= e(t('cpd.check')) ?></h2>

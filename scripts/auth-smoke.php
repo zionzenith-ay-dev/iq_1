@@ -1551,6 +1551,84 @@ check('offline answers are marked on the server', ($s1['json']['data'][0]['statu
 check('sending the same batch again counts nothing twice', ($post($batch, $tm[1] ?? '')['json']['data'][0]['status'] ?? '') === 'duplicate');
 check('the WhatsApp webhook refuses unsigned calls', http('POST', "$base/webhooks/whatsapp", ['x' => '1'])['status'] === 401);
 
+// 29. Teacher workspace and EdNet connect (step 2.4)
+echo "Teacher workspace and EdNet connect\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$teacher = auth_find_user_by_email('teacher@demo.iqskool.com');
+foreach (['/teach/profile', '/teach/resource?contribute=1', '/teach/collections', '/teach/planner', '/teach/gradebook', '/teach/report-comments',
+          '/teach/ai/worksheet', '/teach/growth', '/teach/connect', '/teach/mentoring', '/teach/events', '/teach/jobs'] as $tp) {
+    $pg = get($tp);
+    check("$tp loads", $pg['status'] === 200 && !str_contains($pg['body'], 'Warning:') && !str_contains($pg['body'], 'Fatal'), (string) $pg['status']);
+}
+submit('/teach/profile', '/handlers/educator-profile-save', ['headline' => "Smoke headline $run", 'subjects' => 'Mathematics, Physics', 'years_teaching' => '4', 'visibility' => 'network']);
+check('the educator profile saves', str_contains(get('/teach/profile')['body'], "Smoke headline $run"));
+$monday = ws_monday();
+submit('/teach/planner', '/handlers/planner-save', ['lesson_date' => $monday, 'period' => '2', 'subject' => "Smoke maths $run", 'action' => 'save']);
+check('a planner slot saves and shows on the week', str_contains(get("/teach/planner?week=$monday")['body'], "Smoke maths $run"));
+$wsRef = array_key_first(en_worksheets());
+submit('/teach/collections', '/handlers/collection-save', ['action' => 'create', 'name' => "Smoke unit $run", 'key' => "worksheet:$wsRef"]);
+$colPage = get('/teach/collections')['body'];
+$resPage = get('/teach/resource?key=' . rawurlencode("worksheet:$wsRef"));
+check('a resource page offers its collections', $resPage['status'] === 200 && str_contains($resPage['body'], 'Add to a collection') && str_contains($resPage['body'], "Smoke unit $run"));
+check('a collection is created with a worksheet in it', str_contains($colPage, "Smoke unit $run") && str_contains($colPage, rawurlencode("worksheet:$wsRef")));
+submit('/teach/resource?contribute=1', '/handlers/resource-contribute', ['title' => "Smoke rubric $run", 'kind' => 'rubric', 'body' => str_repeat('Clear criteria for each level of a written answer. ', 4), 'licence' => '1']);
+check('a contributed resource waits for review', db_one("SELECT status FROM en_resources WHERE title = ?", ["Smoke rubric $run"])['status'] === 'in_review');
+[$wl, $wsj, $wtp] = explode('/', $wsRef);
+$sheet = get("/teach/ai/worksheet?level=$wl&subject=$wsj&build=1&count=5&topics%5B%5D=$wtp")['body'];
+check('the worksheet builder makes a paper with answers', str_contains($sheet, 'Answers') && str_contains($sheet, 'data-print'));
+$tclass = classes_for($teacher['id'])[0] ?? null;
+if ($tclass !== null) {
+    $csv = get('/teach/gradebook?class=' . $tclass['id'] . '&export=csv');
+    check('the gradebook downloads as CSV', $csv['status'] === 200 && str_contains($csv['body'], 'Learner,'));
+    $term = ws_term();
+    submit('/teach/report-comments?class=' . $tclass['id'], '/handlers/report-comment-approve', ['action' => 'draft', 'class' => $tclass['id'], 'term' => $term]);
+    $drafts = db_all('SELECT learner_id, draft FROM en_report_comments WHERE class_id = ? AND term = ?', [$tclass['id'], $term]);
+    check('report comments are drafted for the class', $drafts !== [] && strlen((string) $drafts[0]['draft']) > 20);
+    submit('/teach/report-comments?class=' . $tclass['id'], '/handlers/report-comment-approve', ['action' => 'approve', 'class' => $tclass['id'], 'term' => $term,
+        'learner' => $drafts[0]['learner_id'] ?? '', 'text' => 'Works carefully and asks good questions. Next step: show working in every answer.']);
+    check('a comment is approved', db_one('SELECT approved_at FROM en_report_comments WHERE class_id = ? AND term = ? AND learner_id = ?', [$tclass['id'], $term, $drafts[0]['learner_id'] ?? ''])['approved_at'] !== null);
+}
+submit('/teach/connect?c=maths-teachers', '/handlers/post-create', ['c' => 'maths-teachers', 'body' => "Smoke tip $run: a number line on the floor helps."]);
+check('a community post appears', str_contains(get('/teach/connect?c=maths-teachers')['body'], "Smoke tip $run"));
+submit('/teach/connect?c=maths-teachers', '/handlers/post-create', ['c' => 'maths-teachers', 'body' => "Smoke link $run see www.example.com"]);
+$held = db_one("SELECT p.id, p.moderation FROM en_posts p WHERE p.body = ?", ["Smoke link $run see www.example.com"]);
+check('a post with a link waits for review', ($held['moderation'] ?? '') === 'pending' && db_one("SELECT 1 AS x FROM sg_moderation_queue WHERE content_id = ?", [$held['id'] ?? ''])  !== null);
+$mentor = auth_find_user_by_email('tutor@demo.iqskool.com');
+db_exec("UPDATE en_mentorships SET status = 'ended' WHERE mentor_id = ? AND mentee_id = ? AND status IN ('proposed', 'active')", [$mentor['id'], $teacher['id']]);   // test data only
+submit('/teach/mentoring?ask=' . $mentor['id'], '/handlers/mentorship-request', ['action' => 'request', 'mentor' => $mentor['id'], 'goals' => "Smoke goals $run: planning lessons that build to exam questions."]);
+$ms = db_one("SELECT id FROM en_mentorships WHERE mentor_id = ? AND mentee_id = ? AND status = 'proposed'", [$mentor['id'], $teacher['id']]);
+check('a mentoring request is sent', $ms !== null);
+connect_mentorship_respond($mentor, $ms['id'] ?? '', 'accept');
+$cpdBefore = cpd_hours($teacher['id']);
+connect_mentorship_respond($mentor, $ms['id'] ?? '', 'complete', 2);
+check('completing mentoring logs CPD hours for the mentee', abs(cpd_hours($teacher['id']) - $cpdBefore - 2) < 0.01);
+$ev = connect_events($teacher['id'])[0] ?? null;
+if ($ev !== null) {
+    submit('/teach/events', '/handlers/event-register', ['event' => $ev['id'], 'action' => 'register']);
+    check('a teacher registers for an event', db_one('SELECT status FROM en_event_registrations WHERE event_id = ? AND educator_id = ?', [$ev['id'], $teacher['id']])['status'] === 'registered');
+    submit('/teach/events', '/handlers/event-register', ['event' => $ev['id'], 'action' => 'cancel']);
+    check('and can give up the place', db_one('SELECT status FROM en_event_registrations WHERE event_id = ? AND educator_id = ?', [$ev['id'], $teacher['id']])['status'] === 'cancelled');
+}
+$job = connect_jobs($teacher['id'])[0] ?? null;
+if ($job !== null) {
+    db_exec('DELETE FROM en_applications WHERE job_id = ? AND educator_id = ?', [$job['id'], $teacher['id']]);   // test data only
+    submit('/teach/jobs?job=' . $job['id'], '/handlers/job-apply', ['job' => $job['id'], 'note' => "Smoke application $run. I have taught junior secondary maths for four years and use weekly practice."]);
+    $app = db_one('SELECT id, status FROM en_applications WHERE job_id = ? AND educator_id = ?', [$job['id'], $teacher['id']]);
+    check('a teacher applies for a job', ($app['status'] ?? '') === 'submitted');
+}
+$practice = 'I tried the weekly review with my JSS2 class. Three learners finished early, so next time I will add a challenge question for them.';
+submit('/courses/lesson?slug=teacher-productivity&m=0', '/handlers/practicum-submit', ['slug' => 'teacher-productivity', 'm' => 0, 'response' => $practice]);
+check('a CPD practicum saves on the lesson page', str_contains(get('/courses/lesson?slug=teacher-productivity&m=0')['body'], e($practice)));
+if ($job !== null) {
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $vac = get('/school/teachers?org=' . $job['org_id'])['body'];
+    check('the school sees the applicant on its vacancies', str_contains($vac, 'Emeka Teacher') && str_contains($vac, e($job['title'])));
+    submit('/school/teachers?org=' . $job['org_id'], '/handlers/job-post-create', ['action' => 'status', 'org_id' => $job['org_id'], 'job' => $job['id'], 'application' => $app['id'] ?? '', 'status' => 'shortlisted']);
+    check('the school shortlists an applicant', db_one('SELECT status FROM en_applications WHERE id = ?', [$app['id'] ?? ''])['status'] === 'shortlisted');
+}
+
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

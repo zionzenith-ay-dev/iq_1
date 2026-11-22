@@ -23,15 +23,15 @@
 | Admin pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 3 | 0 | 150 | 0 | 2% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 60 | 54 | 0 | 6 | 0 | 90% |
+| Back-end functions (includes) | 60 | 56 | 0 | 4 | 0 | 93% |
 | Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 195 | 169 | 0 | 26 | 0 | 87% |
+| Database migrations | 199 | 183 | 0 | 16 | 0 | 92% |
 | Documentation | 72 | 72 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
 | Finance pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| Form handlers | 129 | 113 | 0 | 16 | 0 | 88% |
+| Form handlers | 133 | 124 | 0 | 9 | 0 | 93% |
 | Front-end assets (CSS, JS, images) | 33 | 16 | 0 | 17 | 0 | 48% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
@@ -43,19 +43,19 @@
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 9 | 5 | 0 | 0 | 64% |
 | Scripts and scheduled jobs | 46 | 42 | 0 | 4 | 0 | 91% |
-| Seeds (reference and demo) | 30 | 29 | 0 | 1 | 0 | 97% |
+| Seeds (reference and demo) | 32 | 31 | 0 | 1 | 0 | 97% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
 | Sponsor pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
-| Teacher pages | 21 | 8 | 13 | 0 | 0 | 38% |
+| Teacher pages | 21 | 20 | 1 | 0 | 0 | 95% |
 | Templates and emails | 78 | 76 | 0 | 2 | 0 | 97% |
-| Tests | 170 | 131 | 0 | 39 | 0 | 77% |
+| Tests | 170 | 133 | 0 | 37 | 0 | 78% |
 | Translations | 103 | 31 | 0 | 72 | 0 | 30% |
 | Webhooks | 6 | 3 | 0 | 3 | 0 | 50% |
-| **All files** | **1613** | **1189** | **46** | **378** | **0** | **74%** |
+| **All files** | **1623** | **1232** | **34** | **357** | **0** | **76%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -80,10 +80,10 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 19 | 8 |
 | **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 23 | 6 |
 | **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 22 | 1 |
-| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 53 | 18 |
+| **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 20 | 6 |
 | **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 29 | 13 |
 | **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 78 | — |
-| **All stages** |  |  | **424** |  |
+| **All stages** |  |  | **391** |  |
 
 <details><summary><b>Stage 3 — Learning core to launch</b> · 7 files</summary>
 
@@ -391,32 +391,16 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 53 files</summary>
+<details><summary><b>Stage 9 — EdNet and schools at scale</b> · 20 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/118_create_en_educator_profiles.sql` | ⬜ Placeholder | 2.4 | Create table en_educator_profiles |
-| `database/migrations/120_create_en_collections.sql` | ⬜ Placeholder | 2.4 | Create table en_collections |
-| `database/migrations/122_create_en_report_comments.sql` | ⬜ Placeholder | 2.4 | Create table en_report_comments |
-| `database/migrations/128_create_en_time_saved_log.sql` | ⬜ Placeholder | 2.4 | Create table en_time_saved_log |
-| `includes/ednet_workspace_functions.php` | ⬜ Placeholder | 2.4 | Planner, lesson plans, report comments, marking assist, growth |
-| `public/handlers/practicum-submit.php` | ⬜ Placeholder | 2.4 | POST handler: practicum submit |
-| `public/handlers/report-comment-approve.php` | ⬜ Placeholder | 2.4 | POST handler: report comment approve |
-| `public/handlers/resource-contribute.php` | ⬜ Placeholder | 2.4 | POST handler: resource contribute |
-| `public/teach/ai/worksheet.php` | 🟦 Shell | 2.4 | AI worksheet and quiz draft |
-| `public/teach/collections.php` | 🟦 Shell | 2.4 | My collections |
-| `public/teach/gradebook.php` | 🟦 Shell | 2.4 | Gradebook |
-| `public/teach/growth.php` | 🟦 Shell | 2.4 | Growth dashboard |
-| `public/teach/planner.php` | 🟦 Shell | 2.4 | Planner and timetable |
-| `public/teach/report-comments.php` | 🟦 Shell | 2.4 | Report-card comment drafts |
-| `public/teach/resource.php` | 🟦 Shell | 2.4 | Resource detail, download and assign |
 | `scripts/credential-expiry.php` | ⬜ Placeholder | 2.4 | Credential expiry reminders |
 | `templates/emails/certificate-issued.php` | ⬜ Placeholder | 2.4 | Email template: certificate-issued |
 | `tests/Feature/Pages/CertificatePageTest.php` | ⬜ Placeholder | 2.4 | Feature test for /certificate |
 | `tests/Feature/Pages/VerifyCertificatePageTest.php` | ⬜ Placeholder | 2.4 | Feature test for /verify-certificate |
 | `tests/Unit/EdnetCpdFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_cpd_functions.php |
 | `tests/Unit/EdnetCredentialsFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_credentials_functions.php |
-| `tests/Unit/EdnetWorkspaceFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_workspace_functions.php |
 | `includes/payments/flutterwave_functions.php` | ⬜ Placeholder | 2.5 | Flutterwave adapter |
 | `public/finance/invoices.php` | 🟦 Shell | 2.5 | School invoices and purchase orders |
 | `public/handlers/school-quote-request.php` | ⬜ Placeholder | 2.5 | POST handler: school quote request |
@@ -428,26 +412,9 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/webhooks/flutterwave.php` | ⬜ Placeholder | 2.5 | Inbound flutterwave webhook (verify signature, store raw, process idempotently) |
 | `tests/Unit/FlutterwaveFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/payments/flutterwave_functions.php |
 | `tests/Unit/SchoolFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/school_functions.php |
-| `database/migrations/154_create_en_communities.sql` | ⬜ Placeholder | 3.4 | Create table en_communities |
-| `database/migrations/155_create_en_posts.sql` | ⬜ Placeholder | 3.4 | Create table en_posts |
-| `database/migrations/156_create_en_mentorships.sql` | ⬜ Placeholder | 3.4 | Create table en_mentorships |
-| `database/migrations/157_create_en_events.sql` | ⬜ Placeholder | 3.4 | Create table en_events |
-| `database/migrations/158_create_en_job_posts.sql` | ⬜ Placeholder | 3.4 | Create table en_job_posts |
-| `database/migrations/159_create_en_applications.sql` | ⬜ Placeholder | 3.4 | Create table en_applications |
-| `includes/ednet_connect_functions.php` | ⬜ Placeholder | 3.4 | Profiles, communities, mentoring, events, jobs |
 | `public/assets/js/observation-offline.js` | ⬜ Placeholder | 3.4 | Offline observation form |
-| `public/handlers/job-apply.php` | ⬜ Placeholder | 3.4 | POST handler: job apply |
-| `public/handlers/job-post-create.php` | ⬜ Placeholder | 3.4 | POST handler: job post create |
-| `public/handlers/mentorship-request.php` | ⬜ Placeholder | 3.4 | POST handler: mentorship request |
-| `public/handlers/post-create.php` | ⬜ Placeholder | 3.4 | POST handler: post create |
 | `public/safeguarding/moderation.php` | 🟦 Shell | 3.4 | Ed-Connect and chat moderation |
-| `public/teach/connect.php` | 🟦 Shell | 3.4 | Communities |
-| `public/teach/events.php` | 🟦 Shell | 3.4 | Webinars and events |
-| `public/teach/jobs.php` | 🟦 Shell | 3.4 | Job board |
-| `public/teach/mentoring.php` | 🟦 Shell | 3.4 | Mentoring |
-| `public/teach/profile.php` | 🟦 Shell | 3.4 | Verified educator profile |
 | `tests/Unit/EdnetAppraisalFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_appraisal_functions.php |
-| `tests/Unit/EdnetConnectFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_connect_functions.php |
 
 </details>
 
@@ -733,14 +700,12 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Back-end functions (includes)</b> — 6 still needed of 60</summary>
+<details><summary><b>Back-end functions (includes)</b> — 4 still needed of 60</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `includes/ednet_workspace_functions.php` | ⬜ Placeholder | 2.4 | Planner, lesson plans, report comments, marking assist, growth |
 | `includes/payments/flutterwave_functions.php` | ⬜ Placeholder | 2.5 | Flutterwave adapter |
 | `includes/affiliate_functions.php` | ⬜ Placeholder | 2.7 | Affiliate partners, adult-only click tracking, conversions, commissions |
-| `includes/ednet_connect_functions.php` | ⬜ Placeholder | 3.4 | Profiles, communities, mentoring, events, jobs |
 | `includes/partner_functions.php` | ⬜ Placeholder | 3.5 | Partner tokens, OneRoster, LTI |
 | `includes/payments/stripe_functions.php` | ⬜ Placeholder | 3.5 | Stripe adapter |
 
@@ -765,7 +730,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 26 still needed of 195</summary>
+<details><summary><b>Database migrations</b> — 16 still needed of 199</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -774,10 +739,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `database/migrations/112_create_mg_tournament_pairings.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournament_pairings |
 | `database/migrations/115_create_ai_usage.sql` | ⬜ Placeholder | 2.3 | Create table ai_usage |
 | `database/migrations/116_create_ai_feedback.sql` | ⬜ Placeholder | 2.3 | Create table ai_feedback |
-| `database/migrations/118_create_en_educator_profiles.sql` | ⬜ Placeholder | 2.4 | Create table en_educator_profiles |
-| `database/migrations/120_create_en_collections.sql` | ⬜ Placeholder | 2.4 | Create table en_collections |
-| `database/migrations/122_create_en_report_comments.sql` | ⬜ Placeholder | 2.4 | Create table en_report_comments |
-| `database/migrations/128_create_en_time_saved_log.sql` | ⬜ Placeholder | 2.4 | Create table en_time_saved_log |
 | `database/migrations/130_create_sys_webhook_subscriptions.sql` | ⬜ Placeholder | 2.6 | Create table sys_webhook_subscriptions |
 | `database/migrations/131_create_sys_webhook_deliveries.sql` | ⬜ Placeholder | 2.6 | Create table sys_webhook_deliveries |
 | `database/migrations/138_create_ol_teams.sql` | ⬜ Placeholder | 3.1 | Create table ol_teams |
@@ -789,12 +750,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `database/migrations/144_create_mg_quest_worlds.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_worlds |
 | `database/migrations/145_create_mg_quest_levels.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_levels |
 | `database/migrations/147_create_mg_word_lists.sql` | ⬜ Placeholder | 3.3 | Create table mg_word_lists |
-| `database/migrations/154_create_en_communities.sql` | ⬜ Placeholder | 3.4 | Create table en_communities |
-| `database/migrations/155_create_en_posts.sql` | ⬜ Placeholder | 3.4 | Create table en_posts |
-| `database/migrations/156_create_en_mentorships.sql` | ⬜ Placeholder | 3.4 | Create table en_mentorships |
-| `database/migrations/157_create_en_events.sql` | ⬜ Placeholder | 3.4 | Create table en_events |
-| `database/migrations/158_create_en_job_posts.sql` | ⬜ Placeholder | 3.4 | Create table en_job_posts |
-| `database/migrations/159_create_en_applications.sql` | ⬜ Placeholder | 3.4 | Create table en_applications |
 
 </details>
 
@@ -820,14 +775,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Form handlers</b> — 16 still needed of 129</summary>
+<details><summary><b>Form handlers</b> — 9 still needed of 133</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `public/handlers/mock-schedule.php` | ⬜ Placeholder | 2.1 | POST handler: mock schedule |
-| `public/handlers/practicum-submit.php` | ⬜ Placeholder | 2.4 | POST handler: practicum submit |
-| `public/handlers/report-comment-approve.php` | ⬜ Placeholder | 2.4 | POST handler: report comment approve |
-| `public/handlers/resource-contribute.php` | ⬜ Placeholder | 2.4 | POST handler: resource contribute |
 | `public/handlers/school-quote-request.php` | ⬜ Placeholder | 2.5 | POST handler: school quote request |
 | `public/handlers/seats-assign.php` | ⬜ Placeholder | 2.5 | POST handler: seats assign |
 | `public/handlers/affiliate-conversions-import.php` | ⬜ Placeholder | 2.7 | POST handler: affiliate conversions import |
@@ -836,10 +788,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `public/handlers/resource-purchase.php` | ⬜ Placeholder | 2.7 | POST handler: resource purchase |
 | `public/handlers/appeal-submit.php` | ⬜ Placeholder | 3.1 | POST handler: appeal submit |
 | `public/handlers/judge-mark.php` | ⬜ Placeholder | 3.1 | POST handler: judge mark |
-| `public/handlers/job-apply.php` | ⬜ Placeholder | 3.4 | POST handler: job apply |
-| `public/handlers/job-post-create.php` | ⬜ Placeholder | 3.4 | POST handler: job post create |
-| `public/handlers/mentorship-request.php` | ⬜ Placeholder | 3.4 | POST handler: mentorship request |
-| `public/handlers/post-create.php` | ⬜ Placeholder | 3.4 | POST handler: post create |
 
 </details>
 
@@ -947,7 +895,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Seeds (reference and demo)</b> — 1 still needed of 30</summary>
+<details><summary><b>Seeds (reference and demo)</b> — 1 still needed of 32</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1018,23 +966,11 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Teacher pages</b> — 13 still needed of 21</summary>
+<details><summary><b>Teacher pages</b> — 1 still needed of 21</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
 | `public/teach/mocks.php` | 🟦 Shell | 2.1 | Schedule class mocks |
-| `public/teach/ai/worksheet.php` | 🟦 Shell | 2.4 | AI worksheet and quiz draft |
-| `public/teach/collections.php` | 🟦 Shell | 2.4 | My collections |
-| `public/teach/gradebook.php` | 🟦 Shell | 2.4 | Gradebook |
-| `public/teach/growth.php` | 🟦 Shell | 2.4 | Growth dashboard |
-| `public/teach/planner.php` | 🟦 Shell | 2.4 | Planner and timetable |
-| `public/teach/report-comments.php` | 🟦 Shell | 2.4 | Report-card comment drafts |
-| `public/teach/resource.php` | 🟦 Shell | 2.4 | Resource detail, download and assign |
-| `public/teach/connect.php` | 🟦 Shell | 3.4 | Communities |
-| `public/teach/events.php` | 🟦 Shell | 3.4 | Webinars and events |
-| `public/teach/jobs.php` | 🟦 Shell | 3.4 | Job board |
-| `public/teach/mentoring.php` | 🟦 Shell | 3.4 | Mentoring |
-| `public/teach/profile.php` | 🟦 Shell | 3.4 | Verified educator profile |
 
 </details>
 
@@ -1047,7 +983,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 39 still needed of 170</summary>
+<details><summary><b>Tests</b> — 37 still needed of 170</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1074,7 +1010,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/Feature/Pages/VerifyCertificatePageTest.php` | ⬜ Placeholder | 2.4 | Feature test for /verify-certificate |
 | `tests/Unit/EdnetCpdFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_cpd_functions.php |
 | `tests/Unit/EdnetCredentialsFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_credentials_functions.php |
-| `tests/Unit/EdnetWorkspaceFunctionsTest.php` | ⬜ Placeholder | 2.4 | Unit tests for includes/ednet_workspace_functions.php |
 | `tests/Feature/Api/Api_V1_SchoolApiTest.php` | ⬜ Placeholder | 2.5 | Feature tests for public/api/v1/school/* |
 | `tests/Unit/FlutterwaveFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/payments/flutterwave_functions.php |
 | `tests/Unit/SchoolFunctionsTest.php` | ⬜ Placeholder | 2.5 | Unit tests for includes/school_functions.php |
@@ -1084,7 +1019,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `tests/Feature/Pages/LeaderboardPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /leaderboard |
 | `tests/Feature/Pages/Olympiad_EventPageTest.php` | ⬜ Placeholder | 3.1 | Feature test for /olympiad/event |
 | `tests/Unit/EdnetAppraisalFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_appraisal_functions.php |
-| `tests/Unit/EdnetConnectFunctionsTest.php` | ⬜ Placeholder | 3.4 | Unit tests for includes/ednet_connect_functions.php |
 | `tests/Feature/Api/Api_Partner_V1ApiTest.php` | ⬜ Placeholder | 3.5 | Feature tests for public/api/partner/v1/* |
 | `tests/Feature/Pages/DevelopersPageTest.php` | ⬜ Placeholder | 3.5 | Feature test for /developers |
 | `tests/Unit/PartnerFunctionsTest.php` | ⬜ Placeholder | 3.5 | Unit tests for includes/partner_functions.php |
@@ -1201,14 +1135,14 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 2.1 | 22 | 7 |
 | 2.2 | 22 | 4 |
 | 2.3 | 28 | 1 |
-| 2.4 | 40 | 7 |
+| 2.4 | 24 | — |
 | 2.5 | 14 | 5 |
 | 2.6 | 4 | — |
 | 2.7 | 15 | 1 |
 | 3.1 | 40 | 13 |
 | 3.2 | 1 | — |
 | 3.3 | 14 | 2 |
-| 3.4 | 36 | 6 |
+| 3.4 | 19 | 1 |
 | 3.5 | 85 | — |
 | 3.6 | 1 | — |
 | 4.x | 7 | — |

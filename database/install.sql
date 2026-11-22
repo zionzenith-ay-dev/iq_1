@@ -1671,6 +1671,27 @@ CREATE TABLE IF NOT EXISTS ai_safety_events (
   CONSTRAINT fk_aise_conv FOREIGN KEY (conversation_id) REFERENCES ai_conversations(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 118_create_en_educator_profiles
+CREATE TABLE IF NOT EXISTS en_educator_profiles (
+id UUID NOT NULL PRIMARY KEY,
+  headline VARCHAR(160) NULL,
+  bio VARCHAR(1000) NULL,
+  subjects JSON NOT NULL,
+  levels JSON NOT NULL,
+  country CHAR(2) NOT NULL DEFAULT 'NG',
+  state_region VARCHAR(60) NULL,
+  years_teaching TINYINT UNSIGNED NULL,
+  registration_no_enc VARBINARY(255) NULL,
+  verification VARCHAR(20) NOT NULL DEFAULT 'none' CHECK (verification IN ('none','id_verified','credential_verified','background_checked')),
+  visibility VARCHAR(8) NOT NULL DEFAULT 'network' CHECK (visibility IN ('private','network','public')),
+  mentor_available TINYINT(1) NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_ep_mentor (mentor_available, visibility),
+  CHECK (JSON_VALID(subjects) AND JSON_VALID(levels)),
+  CONSTRAINT fk_ep_user FOREIGN KEY (id) REFERENCES acc_users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 119_create_en_resources
 CREATE TABLE IF NOT EXISTS en_resources (
   id UUID NOT NULL PRIMARY KEY,
@@ -1697,6 +1718,20 @@ CREATE TABLE IF NOT EXISTS en_resources (
   UNIQUE KEY uq_res_ref (owner_type, kind, ref)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 120_create_en_collections
+CREATE TABLE IF NOT EXISTS en_collections (
+id UUID NOT NULL PRIMARY KEY,
+  owner_id UUID NOT NULL,
+  name VARCHAR(120) NOT NULL,
+  items JSON NOT NULL,
+  shared_with_org UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_col_owner (owner_id, updated_at),
+  CHECK (JSON_VALID(items)),
+  CONSTRAINT fk_col_owner FOREIGN KEY (owner_id) REFERENCES acc_users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 121_create_en_lesson_plans
 CREATE TABLE IF NOT EXISTS en_lesson_plans (
   id UUID NOT NULL PRIMARY KEY,
@@ -1716,6 +1751,26 @@ CREATE TABLE IF NOT EXISTS en_lesson_plans (
   KEY ix_lp_educator (educator_id, updated_at),
   KEY ix_lp_shared (shared, class_level, subject),
   CONSTRAINT fk_lp_educator FOREIGN KEY (educator_id) REFERENCES acc_users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 122_create_en_report_comments
+CREATE TABLE IF NOT EXISTS en_report_comments (
+id UUID NOT NULL PRIMARY KEY,
+  educator_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  class_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  term VARCHAR(12) NOT NULL,
+  draft TEXT NULL,
+  final_text TEXT NULL,
+  ai_assisted TINYINT(1) NOT NULL DEFAULT 0,
+  approved_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_rc (class_id, learner_id, term),
+  KEY ix_rc_educator (educator_id, term),
+  CONSTRAINT fk_rc_class FOREIGN KEY (class_id) REFERENCES cls_classes (id) ON DELETE CASCADE,
+  CONSTRAINT fk_rc_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 123_create_en_cpd_courses
@@ -1798,6 +1853,17 @@ CREATE TABLE IF NOT EXISTS en_credentials (
   UNIQUE KEY uq_cred_code (verification_code),
   UNIQUE KEY uq_cred_holder (definition_id, educator_id),
   CONSTRAINT fk_cr_def FOREIGN KEY (definition_id) REFERENCES en_credential_definitions(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 128_create_en_time_saved_log
+CREATE TABLE IF NOT EXISTS en_time_saved_log (
+id UUID NOT NULL PRIMARY KEY,
+  educator_id UUID NOT NULL,
+  tool VARCHAR(30) NOT NULL,
+  minutes_saved INT NOT NULL,
+  occurred_on DATE NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_ts_educator (educator_id, occurred_on)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 129_create_acc_api_tokens
@@ -2027,6 +2093,102 @@ CREATE TABLE IF NOT EXISTS en_development_goals (
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_goal_educator (educator_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 154_create_en_communities
+CREATE TABLE IF NOT EXISTS en_communities (
+id UUID NOT NULL PRIMARY KEY,
+  slug VARCHAR(60) NOT NULL,
+  name VARCHAR(120) NOT NULL,
+  topic VARCHAR(60) NOT NULL,
+  description VARCHAR(500) NULL,
+  region VARCHAR(40) NULL,
+  visibility VARCHAR(8) NOT NULL DEFAULT 'members' CHECK (visibility IN ('members','invite')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_comm_slug (slug)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 155_create_en_posts
+CREATE TABLE IF NOT EXISTS en_posts (
+id UUID NOT NULL PRIMARY KEY,
+  community_id UUID NOT NULL,
+  author_id UUID NOT NULL,
+  parent_id UUID NULL,
+  body TEXT NOT NULL,
+  moderation VARCHAR(10) NOT NULL DEFAULT 'approved' CHECK (moderation IN ('pending','approved','removed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_post_comm (community_id, moderation, created_at),
+  KEY ix_post_parent (parent_id),
+  CONSTRAINT fk_post_comm FOREIGN KEY (community_id) REFERENCES en_communities (id) ON DELETE CASCADE,
+  CONSTRAINT fk_post_author FOREIGN KEY (author_id) REFERENCES acc_users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 156_create_en_mentorships
+CREATE TABLE IF NOT EXISTS en_mentorships (
+id UUID NOT NULL PRIMARY KEY,
+  mentor_id UUID NOT NULL,
+  mentee_id UUID NOT NULL,
+  goals TEXT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'proposed' CHECK (status IN ('proposed','active','declined','completed','ended')),
+  hours DECIMAL(5,2) NULL,
+  started_on DATE NULL,
+  ended_on DATE NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_ment_mentor (mentor_id, status),
+  KEY ix_ment_mentee (mentee_id, status),
+  CHECK (mentor_id <> mentee_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 157_create_en_events
+CREATE TABLE IF NOT EXISTS en_events (
+id UUID NOT NULL PRIMARY KEY,
+  title VARCHAR(160) NOT NULL,
+  summary VARCHAR(600) NOT NULL,
+  host VARCHAR(120) NOT NULL,
+  starts_at DATETIME(3) NOT NULL,
+  minutes SMALLINT NOT NULL DEFAULT 60,
+  location VARCHAR(255) NOT NULL,
+  online TINYINT(1) NOT NULL DEFAULT 1,
+  capacity SMALLINT NULL,
+  cpd_hours DECIMAL(4,2) NOT NULL DEFAULT 1.00,
+  status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','cancelled','held')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_ev_when (status, starts_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 158_create_en_job_posts
+CREATE TABLE IF NOT EXISTS en_job_posts (
+id UUID NOT NULL PRIMARY KEY,
+  org_id UUID NOT NULL,
+  posted_by UUID NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  description TEXT NOT NULL,
+  location VARCHAR(120) NULL,
+  subjects JSON NOT NULL,
+  required_credentials JSON NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','closed')),
+  closes_on DATE NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_job_open (status, closes_on),
+  CHECK (JSON_VALID(subjects) AND JSON_VALID(required_credentials)),
+  CONSTRAINT fk_job_org FOREIGN KEY (org_id) REFERENCES org_organizations (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 159_create_en_applications
+CREATE TABLE IF NOT EXISTS en_applications (
+id UUID NOT NULL PRIMARY KEY,
+  job_id UUID NOT NULL,
+  educator_id UUID NOT NULL,
+  cover_note TEXT NOT NULL,
+  shared_credentials JSON NOT NULL,
+  status VARCHAR(12) NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted','shortlisted','declined','withdrawn','hired')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_app (job_id, educator_id),
+  CHECK (JSON_VALID(shared_credentials)),
+  CONSTRAINT fk_app_job FOREIGN KEY (job_id) REFERENCES en_job_posts (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 160_create_en_tutors
@@ -2512,4 +2674,48 @@ CREATE TABLE IF NOT EXISTS mkt_newsletter_subscribers (
   UNIQUE KEY ux_nl_token (token_hash),
   KEY ix_nl_status (status, created_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 196_create_en_cpd_practicums
+CREATE TABLE IF NOT EXISTS en_cpd_practicums (
+  educator_id UUID NOT NULL,
+  course_id UUID NOT NULL,
+  module_index SMALLINT NOT NULL,
+  response TEXT NOT NULL,
+  submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (educator_id, course_id, module_index),
+  CONSTRAINT fk_prac_course FOREIGN KEY (course_id) REFERENCES en_cpd_courses (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 197_create_en_event_registrations
+CREATE TABLE IF NOT EXISTS en_event_registrations (
+  event_id UUID NOT NULL,
+  educator_id UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'registered' CHECK (status IN ('registered','cancelled','attended')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (event_id, educator_id),
+  KEY ix_er_educator (educator_id, status),
+  CONSTRAINT fk_er_event FOREIGN KEY (event_id) REFERENCES en_events (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 198_create_en_planner_entries
+CREATE TABLE IF NOT EXISTS en_planner_entries (
+  id UUID NOT NULL PRIMARY KEY,
+  educator_id UUID NOT NULL,
+  lesson_date DATE NOT NULL,
+  period TINYINT UNSIGNED NOT NULL,
+  class_id UUID NULL,
+  subject VARCHAR(60) NOT NULL,
+  lesson_plan_id UUID NULL,
+  note VARCHAR(300) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_plan_slot (educator_id, lesson_date, period),
+  CHECK (period BETWEEN 1 AND 12),
+  CONSTRAINT fk_plan_user FOREIGN KEY (educator_id) REFERENCES acc_users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 199_alter_en_resources_body
+ALTER TABLE en_resources ADD COLUMN IF NOT EXISTS body MEDIUMTEXT NULL AFTER summary;
 

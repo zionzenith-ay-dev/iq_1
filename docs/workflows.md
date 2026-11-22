@@ -92,7 +92,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/contact` | public | Contact page: waitlist/pilot, partnerships, questions, privacy requests |
 | ✅ | `/courses` | parent, teacher, tutor, school | Course catalogue: EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours |
 | ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate |
-| ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection and a three-question check |
+| ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ⬜ | `/developers` | public | Developer portal |
@@ -223,25 +223,25 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | | URL | Who | What it is for |
 |---|---|---|---|
 | ✅ | `/teach` | teacher | Teacher home: classes with learner counts and join codes, open assignments with completion, recent lesson plans, CPD hours and appraisal |
-| ◐ | `/teach/ai/worksheet` | teacher | AI worksheet and quiz draft |
+| ✅ | `/teach/ai/worksheet` | teacher | Worksheet and quiz builder: pick topics and a length; the paper is assembled from reviewed StudyMate practice questions with an answer page, ready to print |
 | ✅ | `/teach/appraisal` | teacher, tutor | EdNet: my appraisal |
 | ✅ | `/teach/assignments` | teacher | Class assignments: set a StudyMate topic or TechKids module for a class and see each learner's best score and completion |
 | ✅ | `/teach/certificates` | teacher, tutor | EdNet: my credentials: course certificates and CPD hours |
 | ✅ | `/teach/class` | teacher | One class: join code and how learners sign in, roster, add a learner with a picture password (school-as-agent consent), make a new code |
 | ✅ | `/teach/classes` | teacher | Teacher classes: classes with learner counts and join codes; create a class |
-| ◐ | `/teach/collections` | teacher | My collections |
-| ◐ | `/teach/connect` | teacher | Communities |
-| ◐ | `/teach/events` | teacher | Webinars and events |
-| ◐ | `/teach/gradebook` | teacher | Gradebook |
-| ◐ | `/teach/growth` | teacher | Growth dashboard |
-| ◐ | `/teach/jobs` | teacher | Job board |
+| ✅ | `/teach/collections` | teacher | Collections: named lists of resources (worksheets, lesson plans, shared resources) for a unit or a class, up to 50 each |
+| ✅ | `/teach/connect` | teacher | Communities: subject and regional groups for educators; start a thread or reply |
+| ✅ | `/teach/events` | teacher | Events: upcoming webinars and meet-ups for educators; register or cancel |
+| ✅ | `/teach/gradebook` | teacher | Gradebook: learners × assignments with each best score and an average; download as CSV (?class=&export=csv) |
+| ✅ | `/teach/growth` | teacher | My growth: CPD hours (all time and this year, recent activity), certificates, time saved by IQSkool tools, and development goals from appraisal |
+| ✅ | `/teach/jobs` | teacher | Jobs: vacancies from verified schools; apply with a cover note and choose which IQSkool certificates to share; follow or withdraw your applications |
 | ✅ | `/teach/lesson-plans` | teacher, tutor | Lesson plans: a structured template; start blank or from a StudyMate topic (drafted from the reviewed lesson); edit, print, share in Resources, delete |
-| ◐ | `/teach/mentoring` | teacher | Mentoring |
+| ✅ | `/teach/mentoring` | teacher | Mentoring: find an educator who offers mentoring and ask them, answer requests, end or complete a mentorship (completing logs CPD hours for both) |
 | ◐ | `/teach/mocks` | teacher | Schedule class mocks |
-| ◐ | `/teach/planner` | teacher | Planner and timetable |
-| ◐ | `/teach/profile` | teacher | Verified educator profile |
-| ◐ | `/teach/report-comments` | teacher | Report-card comment drafts |
-| ◐ | `/teach/resource` | teacher | Resource detail, download and assign |
+| ✅ | `/teach/planner` | teacher | Weekly planner: Monday to Friday by period; each slot holds a subject, class, linked lesson plan and a note |
+| ✅ | `/teach/profile` | teacher | Educator profile: headline, bio, subjects, levels, years teaching, who can see it, and whether you offer mentoring |
+| ✅ | `/teach/report-comments` | teacher | Report-card comments: draft a comment for every learner from their last 90 days and class work (rule-based, from real progress — no third-party AI), edit, save and approve |
+| ✅ | `/teach/resource` | teacher | One resource: what it is, open or print it, add it to a collection |
 | ✅ | `/teach/resources` | teacher, tutor | Resources: printable worksheets from every lesson topic and lesson plans other educators shared; search and filter; teachers can assign a worksheet's topic to a class |
 
 ### School (14)

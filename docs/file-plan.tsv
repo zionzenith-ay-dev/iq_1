@@ -442,12 +442,17 @@ database/migrations/192_create_mg_tournament_entries.sql	migration	0	0.7	Tournam
 database/migrations/193_create_mg_word_finds.sql	migration	0	0.7	Words found on daily word-tile boards
 database/migrations/194_alter_ol_registrations_times.sql	migration	0	0.7	When a learner started and finished a contest
 database/migrations/195_create_mkt_newsletter_subscribers.sql	migration	0	0.7	Newsletter sign-ups with double opt-in
+database/migrations/196_create_en_cpd_practicums.sql	migration	0	0.7	What an educator did when trying a CPD module's activity
+database/migrations/197_create_en_event_registrations.sql	migration	0	0.7	Educator places at EdNet events (attendance counts as CPD)
+database/migrations/198_create_en_planner_entries.sql	migration	0	0.7	Teacher weekly planner slots
+database/migrations/199_alter_en_resources_body.sql	migration	0	0.7	Text of teacher-contributed resources
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
 database/schema.sql	sqlgen	0	0.4	Generated full schema
 database/seeds/demo/activity_samples.sql	seed	1	1.5	Demo learning, MindGames and Olympiad activity for reports
 database/seeds/demo/billing_samples.sql	seed	0	0.9	Demo plans, invoice, tutor network appraisal, tutor listing and subject
+database/seeds/demo/ednet_events.sql	seed	2	2.4	Demo EdNet events, mentor profile and job post (never in production)
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
 database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
@@ -463,6 +468,7 @@ database/seeds/reference/appraisal_frameworks.sql	seed	3	3.4	IQSkool Educator St
 database/seeds/reference/badges.sql	seed	1	1.4	Badge definitions
 database/seeds/reference/chess_puzzles.sql	seed	2	2.2	Chess puzzles (mate in one)
 database/seeds/reference/credential_definitions.sql	seed	2	2.4	EdNet credentials
+database/seeds/reference/ednet_communities.sql	seed	2	2.4	EdNet communities by subject and region
 database/seeds/reference/ednet_cpd_courses.sql	seed	2	2.4	EdNet CPD courses
 database/seeds/reference/exams.sql	seed	2	2.1	ExamPrep exams
 database/seeds/reference/feature_switches.sql	seed	0	0.4	Default feature switches
@@ -1049,6 +1055,7 @@ public/handlers/child-login.php	handler	0	0.7	POST handler: child login
 public/handlers/class-create.php	handler	1	1.7	POST handler: class create
 public/handlers/class-learner-add.php	handler	0	0.7	POST handler: class learner add
 public/handlers/class-login.php	handler	0	0.7	POST handler: class login
+public/handlers/collection-save.php	handler	2	2.4	POST handler: collection save
 public/handlers/contact-submit.php	handler	0	0.6	POST handler: contact submit
 public/handlers/content-approve.php	handler	1	1.1	POST handler: content approve
 public/handlers/content-publish.php	handler	1	1.1	POST handler: content publish
@@ -1057,6 +1064,8 @@ public/handlers/content-submit-review.php	handler	1	1.1	POST handler: content su
 public/handlers/cpd-enrol.php	handler	2	2.4	POST handler: cpd enrol
 public/handlers/cpd-quiz-submit.php	handler	2	2.4	POST handler: cpd quiz submit
 public/handlers/device-revoke.php	handler	0	0.7	POST handler: device revoke
+public/handlers/educator-profile-save.php	handler	2	2.4	POST handler: educator profile save
+public/handlers/event-register.php	handler	2	2.4	POST handler: event register
 public/handlers/examprep-cbt-save.php	handler	2	2.1	POST handler: examprep cbt save
 public/handlers/examprep-cbt-start.php	handler	2	2.1	POST handler: examprep cbt start
 public/handlers/forgot-password.php	handler	0	0.7	POST handler: forgot password
@@ -1084,6 +1093,7 @@ public/handlers/parent-approval.php	handler	1	1.5	POST handler: parent approval
 public/handlers/parent-consent-revoke.php	handler	1	1.5	POST handler: parent consent revoke
 public/handlers/parent-consent.php	handler	0	0.7	POST handler: parent consent
 public/handlers/parent-wellbeing-save.php	handler	1	1.5	POST handler: parent wellbeing save
+public/handlers/planner-save.php	handler	2	2.4	POST handler: planner save
 public/handlers/portfolio-visibility.php	handler	1	1.3	POST handler: portfolio visibility
 public/handlers/post-create.php	handler	3	3.4	POST handler: post create
 public/handlers/practicum-submit.php	handler	2	2.4	POST handler: practicum submit

@@ -383,7 +383,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-147 files:
+151 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -410,6 +410,10 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/193_create_mg_word_finds.sql` — Words found on daily word-tile boards
 - `database/migrations/194_alter_ol_registrations_times.sql` — When a learner started and finished a contest
 - `database/migrations/195_create_mkt_newsletter_subscribers.sql` — Newsletter sign-ups with double opt-in
+- `database/migrations/196_create_en_cpd_practicums.sql` — What an educator did when trying a CPD module's activity
+- `database/migrations/197_create_en_event_registrations.sql` — Educator places at EdNet events (attendance counts as CPD)
+- `database/migrations/198_create_en_planner_entries.sql` — Teacher weekly planner slots
+- `database/migrations/199_alter_en_resources_body.sql` — Text of teacher-contributed resources
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1270,7 +1274,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Plan with AI, assign resource, approve report comments, verify certificate
 
-115 files:
+121 files:
 
 - `content/ednet/cpd/ai-in-the-classroom/README.md` — EdNet CPD course: Ai In The Classroom
 - `content/ednet/cpd/ai-in-the-classroom/course.json` — EdNet course content (lessons, quizzes)
@@ -1324,7 +1328,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/126_create_en_credential_definitions.sql` — Create table en_credential_definitions
 - `database/migrations/127_create_en_credentials.sql` — Create table en_credentials
 - `database/migrations/128_create_en_time_saved_log.sql` — Create table en_time_saved_log
+- `database/seeds/demo/ednet_events.sql` — Demo EdNet events, mentor profile and job post (never in production)
 - `database/seeds/reference/credential_definitions.sql` — EdNet credentials
+- `database/seeds/reference/ednet_communities.sql` — EdNet communities by subject and region
 - `database/seeds/reference/ednet_cpd_courses.sql` — EdNet CPD courses
 - `includes/ednet_cpd_functions.php` — CPD courses, enrolments, CPD log
 - `includes/ednet_credentials_functions.php` — Certification exams, signed verifiable credentials
@@ -1354,9 +1360,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/courses/index.php` — Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
 - `public/courses/lesson.php` — Course lesson with a three-question check
 - `public/handlers/admin-ednet-action.php` — POST handler: admin ednet action
+- `public/handlers/collection-save.php` — POST handler: collection save
 - `public/handlers/cpd-enrol.php` — POST handler: cpd enrol
 - `public/handlers/cpd-quiz-submit.php` — POST handler: cpd quiz submit
+- `public/handlers/educator-profile-save.php` — POST handler: educator profile save
+- `public/handlers/event-register.php` — POST handler: event register
 - `public/handlers/lesson-plan-save.php` — POST handler: lesson plan save
+- `public/handlers/planner-save.php` — POST handler: planner save
 - `public/handlers/practicum-submit.php` — POST handler: practicum submit
 - `public/handlers/report-comment-approve.php` — POST handler: report comment approve
 - `public/handlers/resource-assign.php` — POST handler: resource assign

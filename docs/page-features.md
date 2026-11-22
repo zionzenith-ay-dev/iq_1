@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**243 pages:** 188 ✅ built · 46 ◐ working shell (tools coming) · 9 ⬜ placeholder.
+**243 pages:** 200 ✅ built · 34 ◐ working shell (tools coming) · 9 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -47,7 +47,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/contact` | ✅ | Contact page (/contact): waitlist/pilot, partnerships, questions, privacy requests. Form posts to /handlers/contact-submit. ?topic= preselects a topic | public | public | field | `/handlers/contact-submit` | 0.6 |
 | `/courses` | ✅ | Course catalogue (/courses?audience=…): EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours | parent, teacher, tutor, school | dashboard | — | — | 2.4 |
 | `/courses/course` | ✅ | Course page (/courses/course?slug=…): outcomes, lessons with progress, enrol or continue, certificate | parent, teacher, tutor, school | dashboard | — | `/handlers/cpd-enrol` | 2.4 |
-| `/courses/lesson` | ✅ | Course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection and a three-question check | parent, teacher, tutor, school | dashboard | — | `/handlers/cpd-quiz-submit` | 2.4 |
+| `/courses/lesson` | ✅ | Course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection, practicum (what you did) and a three-question check | parent, teacher, tutor, school | dashboard | field | `/handlers/cpd-quiz-submit`, `/handlers/practicum-submit` | 2.4 |
 | `/dev/oauth` | ✅ | LOCAL ONLY fake identity provider (/dev/oauth) for testing social sign-in without real keys. Enabled only when APP_ENV=local and AUTH_DEVMOCK=1; otherwise 404. Returns a signed, 2-minute code to the callback | public | sign-in | field | — | 0.7 |
 | `/dev/paystack` | ✅ | LOCAL ONLY Paystack test checkout (/dev/paystack?reference=…). Used when no PAYSTACK_SECRET is set and APP_ENV=local: records a success or failure for the reference, then returns to /checkout/return like Paystack does. 404 everywhere else | public | sign-in | — | — | 0.9 |
 | `/developers` | ⬜ | Developer portal | public | own | — | — | 3.5 |
@@ -178,25 +178,25 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
 | `/teach` | ✅ | Teacher home (/teach): classes with learner counts and join codes, open assignments with completion, recent lesson plans, CPD hours and appraisal | teacher | dashboard | school-invitations | — | 0.8 |
-| `/teach/ai/worksheet` | ◐ | AI worksheet and quiz draft | teacher | dashboard | — | — | 2.4 |
+| `/teach/ai/worksheet` | ✅ | Worksheet and quiz builder (/teach/ai/worksheet?level=&subject=&topics[]=&count=&shuffle=): pick topics and a length; the paper is assembled from reviewed StudyMate practice questions with an answer page, ready to print. The same choices give the same paper. Generated questions arrive with the self-hosted IQSkool AI platform (never a third-party service) | teacher | dashboard | — | — | 2.4 |
 | `/teach/appraisal` | ✅ | EdNet: my appraisal (/teach/appraisal, /teach/appraisal?id=…). Educators see their appraisals, write their self-review against the framework, add evidence and development goals, read the appraiser's signed review and acknowledge it. Anyone can start a private self-appraisal | teacher, tutor | dashboard | appraisal-compare, appraisal-extras, appraisal-ratings, field | `/handlers/appraisal-self-save`, `/handlers/appraisal-self-start`, `/handlers/appraisal-sign-off` | 3.4 |
 | `/teach/assignments` | ✅ | Class assignments (/teach/assignments?class=): set a StudyMate topic or TechKids module for a class and see each learner's best score and completion | teacher | dashboard | field | `/handlers/assignment-create` | 1.7 |
 | `/teach/certificates` | ✅ | EdNet: my credentials (/teach/certificates): course certificates and CPD hours | teacher, tutor | dashboard | certificates-list | — | 2.4 |
 | `/teach/class` | ✅ | One class (/teach/class?id=): join code and how learners sign in, roster, add a learner with a picture password (school-as-agent consent), make a new code | teacher | dashboard | child-secret, field | `/handlers/class-learner-add`, `/handlers/join-code-create` | — |
 | `/teach/classes` | ✅ | Teacher classes (/teach/classes): classes with learner counts and join codes; create a class | teacher | dashboard | field | `/handlers/class-create` | — |
-| `/teach/collections` | ◐ | My collections | teacher | dashboard | — | — | 2.4 |
-| `/teach/connect` | ◐ | Communities | teacher | dashboard | — | — | 3.4 |
-| `/teach/events` | ◐ | Webinars and events | teacher | dashboard | — | — | 3.4 |
-| `/teach/gradebook` | ◐ | Gradebook | teacher | dashboard | — | — | 2.4 |
-| `/teach/growth` | ◐ | Growth dashboard | teacher | dashboard | — | — | 2.4 |
-| `/teach/jobs` | ◐ | Job board | teacher | dashboard | — | — | 3.4 |
+| `/teach/collections` | ✅ | Collections (/teach/collections): named lists of resources (worksheets, lesson plans, shared resources) for a unit or a class, up to 50 each. Add from any resource page | teacher | dashboard | — | `/handlers/collection-save` | 2.4 |
+| `/teach/connect` | ✅ | Communities (/teach/connect, /teach/connect?c=<slug>): subject and regional groups for educators; start a thread or reply. Posts with links, phone numbers or email addresses wait for review before others see them | teacher | dashboard | report-concern | `/handlers/post-create` | 2.4 |
+| `/teach/events` | ✅ | Events (/teach/events): upcoming webinars and meet-ups for educators; register or cancel. Attending counts towards CPD (hours shown on each event, logged when the host marks attendance). Past events you registered for are listed below | teacher | dashboard | — | `/handlers/event-register` | 2.4 |
+| `/teach/gradebook` | ✅ | Gradebook (/teach/gradebook?class=): learners × assignments with each best score and an average; download as CSV (?class=&export=csv) | teacher | dashboard | — | — | 2.4 |
+| `/teach/growth` | ✅ | My growth (/teach/growth): CPD hours (all time and this year, recent activity), certificates, time saved by IQSkool tools, and development goals from appraisal | teacher | dashboard | — | — | 2.4 |
+| `/teach/jobs` | ✅ | Jobs (/teach/jobs, ?job=<id> to read and apply): vacancies from verified schools; apply with a cover note and choose which IQSkool certificates to share; follow or withdraw your applications. Schools post vacancies from /school/teachers | teacher | dashboard | field, form-field | `/handlers/job-apply` | 2.4 |
 | `/teach/lesson-plans` | ✅ | Lesson plans (/teach/lesson-plans?id=&view=&from=): a structured template; start blank or from a StudyMate topic (drafted from the reviewed lesson); edit, print, share in Resources, delete | teacher, tutor | dashboard | field, lesson-plan-view | `/handlers/lesson-plan-save` | 2.4 |
-| `/teach/mentoring` | ◐ | Mentoring | teacher | dashboard | — | — | 3.4 |
+| `/teach/mentoring` | ✅ | Mentoring (/teach/mentoring): find an educator who offers mentoring and ask them, answer requests, end or complete a mentorship (completing logs CPD hours for both). Offer mentoring from your profile | teacher | dashboard | field | `/handlers/mentorship-request` | 2.4 |
 | `/teach/mocks` | ◐ | Schedule class mocks | teacher | dashboard | — | — | 2.1 |
-| `/teach/planner` | ◐ | Planner and timetable | teacher | dashboard | — | — | 2.4 |
-| `/teach/profile` | ◐ | Verified educator profile | teacher | dashboard | — | — | 3.4 |
-| `/teach/report-comments` | ◐ | Report-card comment drafts | teacher | dashboard | — | — | 2.4 |
-| `/teach/resource` | ◐ | Resource detail, download and assign | teacher | dashboard | — | — | 2.4 |
+| `/teach/planner` | ✅ | Weekly planner (/teach/planner?week=YYYY-MM-DD): Monday to Friday by period; each slot holds a subject, class, linked lesson plan and a note. Edit a slot with ?edit=<date>:<period>. Prints as a timetable | teacher | dashboard | field | `/handlers/planner-save` | 2.4 |
+| `/teach/profile` | ✅ | Educator profile (/teach/profile): headline, bio, subjects, levels, years teaching, who can see it, and whether you offer mentoring | teacher | dashboard | field, form-field | `/handlers/educator-profile-save` | 2.4 |
+| `/teach/report-comments` | ✅ | Report-card comments (/teach/report-comments?class=&term=): draft a comment for every learner from their last 90 days and class work (rule-based, from real progress — no third-party AI), edit, save and approve. Approved comments are final for the term | teacher | dashboard | — | `/handlers/report-comment-approve` | 2.4 |
+| `/teach/resource` | ✅ | One resource (/teach/resource?key=worksheet:<ref>\|plan:<id>\|res:<id>): what it is, open or print it, add it to a collection. /teach/resource?contribute=1 shares your own worksheet, notes, scheme of work, rubric or question set (reviewed before others see it; CC BY 4.0) | teacher | dashboard | field, form-field, lesson-plan-view | `/handlers/collection-save`, `/handlers/resource-contribute` | 2.4 |
 | `/teach/resources` | ✅ | Resources (/teach/resources?q=&level=&kind=&ws=&plan=): printable worksheets from every lesson topic and lesson plans other educators shared; search and filter; teachers can assign a worksheet's topic to a class | teacher, tutor | dashboard | lesson-plan-view | `/handlers/resource-assign` | 2.4 |
 
 ## School
@@ -216,7 +216,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/school/roster-import` | ✅ | CSV roster import (/school/roster-import?org=): upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each. After an import the page shows, once, the printable sheet of picture passwords and any lines that failed | school | dashboard | table | `/handlers/roster-import` | 1.7 |
 | `/school/seats` | ◐ | Seats at the school price per learner per year | school | dashboard | — | — | 2.5 |
 | `/school/staff-cpd` | ✅ | Staff courses (/school/staff-cpd): each teacher's course progress, completions and CPD hours | school | dashboard | — | — | 3.4 |
-| `/school/teachers` | ✅ | School staff (/school/teachers?org=): teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator) | school | dashboard | field, form-field | `/handlers/school-staff` | 1.7 |
+| `/school/teachers` | ✅ | School staff (/school/teachers?org=): teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator). Vacancies: post a job on EdNet (verified schools), review applicants (/handlers/job-post-create) | school | dashboard | field, form-field | `/handlers/job-post-create`, `/handlers/school-staff` | 1.7 |
 
 ## Tutor
 

@@ -39,7 +39,7 @@ const groups = [
       { from: '/learn/olympiad', follow: 'a[href*="/learn/olympiad/contest?id="]', expect: '/learn/olympiad/contest' }] },
   { who: 'parent@demo.iqskool.com', pages: ['/parent', '/parent/children', '/parent/child', '/parent/approvals', '/parent/consent', '/parent/wellbeing', '/parent/ai', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security',
       '/account/profile', '/account/notifications', '/account/privacy', '/account/devices', '/account/billing', '/notifications', '/account/api-tokens'] },
-  { who: 'teacher@demo.iqskool.com', pages: ['/teach', '/teach/classes', '/teach/assignments'] },
+  { who: 'teacher@demo.iqskool.com', pages: ['/teach', '/teach/classes', '/teach/assignments', '/teach/profile', '/teach/resource?contribute=1', '/teach/collections', '/teach/planner', '/teach/gradebook', '/teach/report-comments', '/teach/ai/worksheet', '/teach/growth', '/teach/connect', '/teach/connect?c=maths-teachers', '/teach/mentoring', '/teach/events', '/teach/jobs', '/courses/lesson?slug=teacher-productivity&m=0'] },
   { who: 'school@demo.iqskool.com', pages: ['/school', '/school/classes', '/school/teachers', '/school/roster-import'] },
   { who: 'tutor@demo.iqskool.com', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },

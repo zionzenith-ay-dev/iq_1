@@ -329,6 +329,7 @@ HANDLERS.setdefault(("3.3", 3), []).extend(["qcode-submit", "words-try", "qlang-
 HANDLERS.setdefault(("2.3", 2), []).extend(["ai-helper", "parent-ai-helper"])
 HANDLERS[("1.3", 1)].append("tk-lab-save")
 HANDLERS.setdefault(("1.7", 1), []).extend(["school-staff", "school-invite-answer"])
+HANDLERS[("2.4", 2)].extend(["educator-profile-save", "collection-save", "planner-save", "event-register"])
 HANDLERS[("3.1", 3)].extend(["olympiad-contest", "olympiad-daily"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
@@ -594,7 +595,11 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("192_create_mg_tournament_entries", "Tournament entries (score and time)"),
                 ("193_create_mg_word_finds", "Words found on daily word-tile boards"),
                 ("194_alter_ol_registrations_times", "When a learner started and finished a contest"),
-                ("195_create_mkt_newsletter_subscribers", "Newsletter sign-ups with double opt-in")]:
+                ("195_create_mkt_newsletter_subscribers", "Newsletter sign-ups with double opt-in"),
+                ("196_create_en_cpd_practicums", "What an educator did when trying a CPD module's activity"),
+                ("197_create_en_event_registrations", "Educator places at EdNet events (attendance counts as CPD)"),
+                ("198_create_en_planner_entries", "Teacher weekly planner slots"),
+                ("199_alter_en_resources_body", "Text of teacher-contributed resources")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -613,9 +618,11 @@ for f, phase, step, desc in [
     ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"), ("chess_puzzles", 2, "2.2", "Chess puzzles (mate in one)"),
     ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials"),
     ("resource_categories", 0, "0.6", "Resource Hub categories"),
-    ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)")]:
+    ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)"),
+    ("ednet_communities", 2, "2.4", "EdNet communities by subject and region")]:
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
 add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
+add("database/seeds/demo/ednet_events.sql", "seed", 2, "2.4", "Demo EdNet events, mentor profile and job post (never in production)", seed="ednet_events")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
 for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "techkids_projects", "resource_hub_samples", "resource_hub_library"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
