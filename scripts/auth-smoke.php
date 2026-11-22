@@ -1652,7 +1652,7 @@ staff_sign_in('finance@demo.iqskool.com');
 check('finance sees the school invoice', str_contains(get('/finance/invoices')['body'], e($inv['number'] ?? 'x')));
 submit('/finance/invoices', '/handlers/finance-invoice', ['action' => 'paid', 'invoice' => $inv['id'] ?? '', 'bank_ref' => "TRF$run"]);
 check('recording the transfer opens 10 seats', (int) (db_one('SELECT COUNT(*) AS n FROM org_seat_allocations a JOIN bil_subscriptions s ON s.id = a.subscription_id WHERE s.provider_ref = ?', [$inv['number'] ?? ''])['n'] ?? 0) === 10);
-check('the ledger balances', db_one("SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = ?", [$inv['id'] ?? ''])['s'] == 0);
+check('the ledger balances', db_one('SELECT SUM(amount_minor) AS s FROM bil_ledger_entries WHERE source_id = ?', [$inv['id'] ?? ''])['s'] == 0);
 check('finance pages load', get('/finance/affiliates')['status'] === 200);
 submit('/finance/affiliates', '/handlers/affiliate-partner-save', ['name' => "Smoke Partner $run", 'commission_pct' => '7.5', 'cookie_days' => '30', 'status' => 'active', 'privacy_reviewed' => '1']);
 check('a reviewed affiliate partner goes live', (db_one('SELECT status FROM rs_affiliate_partners WHERE name = ?', ["Smoke Partner $run"])['status'] ?? '') === 'active');
