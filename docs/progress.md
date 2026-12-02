@@ -9,23 +9,23 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
   - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
 - **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
-- **Done:** 12 subjects, 80 topics (32%), 400 practice questions. Elementary 100%, Middle School 58%, High School and A-Level 0%.
+- **Done:** 20 subjects, 134 topics (54%), 670 practice questions. Elementary 100%, Middle School 100%, High School 31% (Mathematics, English, Biology, Civic Education), A-Level 0%.
 - **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
-- **Next:** finish the last 4 Middle School subjects, then the WAEC/NECO/JAMB core subjects in High School, then A-Level.
+- **Next:** the other High School subjects (Physics, Chemistry, Economics, Government, Literature and more), then A-Level.
 
 **2. TechKids (coding and digital skills)**
 - **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
 - **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
-- **Done:** 6 courses, 43 modules (25%): Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design.
+- **Done:** 8 courses, 57 modules (33%): Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design, App Design, Digital Marketing.
 - **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
 - **Next:** finish the other Pro courses, then the Elite and Genius courses.
 
 **3. ExamPrep (exam practice)**
 - **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
 - **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
-- **Done:** the engine works. Mocks run only for Common Entrance (60 questions) and BECE (50), built from StudyMate questions.
+- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (40 each) and JAMB (30), built from StudyMate questions.
 - **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
-- **Next:** this module fills up as the High School and A-Level StudyMate subjects are written.
+- **Next:** this module grows as more High School and A-Level StudyMate subjects are written.
 
 **4. MindGames, including the IQSkool Olympiad**
 - **Features:**

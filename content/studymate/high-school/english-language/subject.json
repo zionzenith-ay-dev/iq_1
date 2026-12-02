@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "english-language",
   "title": "English Language",
-  "status": "outline",
+  "status": "full",
   "summary": "Comprehension, summary, essay writing, lexis and structure, oral English and register for SSS 1–3 — the core paper for every exam.",
   "outcomes": [
     "Answer comprehension and summary questions precisely",
@@ -15,48 +15,609 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "comprehension",
       "title": "Comprehension",
       "summary": "Answering WAEC-style comprehension questions: facts, inference, vocabulary and grammar.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "WAEC comprehension tests what the passage says, what it implies, the meaning of words in context and grammatical functions.",
+        "sections": [
+          {
+            "heading": "Reading strategy",
+            "body": [
+              "Read the questions first, then the passage twice. Underline the sentence each answer comes from.",
+              "Answer in your own words unless asked to quote; keep answers short and in complete sentences."
+            ]
+          },
+          {
+            "heading": "Vocabulary and grammar questions",
+            "body": [
+              "For “replace the word with another that means the same as used in the passage”, the replacement must fit the same grammar (verb for verb, plural for plural).",
+              "Grammatical name and function: e.g. “that he would come” is a noun clause, object of the verb “said”."
+            ]
+          }
+        ],
+        "example": {
+          "question": "“The minister’s promise was hollow.” Replace “hollow” with a word with the same meaning as used here.",
+          "steps": [
+            "Hollow here is not about an empty container.",
+            "A promise that is hollow means nothing; it is insincere."
+          ],
+          "answer": "Empty / insincere"
+        },
+        "key_points": [
+          "Read the questions before the passage.",
+          "Replacement words must fit the sentence grammatically.",
+          "Name the clause and its function."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In “The boy who won the prize is my cousin”, “who won the prize” is a…",
+          "options": [
+            "Main clause",
+            "Adjectival clause",
+            "Noun clause",
+            "Adverbial clause"
+          ],
+          "answer": 1,
+          "hint": "It describes the boy.",
+          "explain": "It qualifies “boy”, so it is an adjectival clause."
+        },
+        {
+          "q": "“She said that she was tired.” The clause “that she was tired” functions as…",
+          "options": [
+            "Object of the verb “said”",
+            "Subject of the sentence",
+            "Adverb of time",
+            "Complement of “she”"
+          ],
+          "answer": 0,
+          "hint": "What did she say?",
+          "explain": "It is a noun clause, object of “said”."
+        },
+        {
+          "q": "The best way to answer “in your own words” questions is to…",
+          "options": [
+            "Copy the sentence exactly",
+            "Write one word",
+            "Quote the title",
+            "Rephrase the idea without copying"
+          ],
+          "answer": 3,
+          "hint": "Show understanding.",
+          "explain": "Examiners penalise copying."
+        },
+        {
+          "q": "“The market was thronged with buyers.” “Thronged” means…",
+          "options": [
+            "Closed",
+            "Dirty",
+            "Crowded",
+            "Empty"
+          ],
+          "answer": 2,
+          "hint": "Many buyers.",
+          "explain": "Thronged = crowded."
+        },
+        {
+          "q": "An inference question asks you to…",
+          "options": [
+            "Find the title",
+            "Work out what the writer suggests",
+            "Copy a fact",
+            "Count words"
+          ],
+          "answer": 1,
+          "hint": "Read between the lines.",
+          "explain": "Inference means drawing a conclusion."
+        }
+      ]
     },
     {
       "code": "summary",
       "title": "Summary",
       "summary": "Writing a precise summary in the required number of sentences.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The WAEC summary asks for a fixed number of points in a fixed number of sentences.",
+        "sections": [
+          {
+            "heading": "Finding the points",
+            "body": [
+              "Read the question carefully: it names exactly what to summarise (e.g. “the problems farmers face”). Look only for those points.",
+              "Leave out examples, figures, illustrations and repetition."
+            ]
+          },
+          {
+            "heading": "Writing the points",
+            "body": [
+              "Write one point per sentence, in your own words, each sentence complete with a subject and a verb.",
+              "Do not write introductions or conclusions; extra or merged points lose marks."
+            ]
+          }
+        ],
+        "example": {
+          "question": "“The roads are bad, so farmers cannot carry crops to market; for example, last year tomatoes rotted on the farms.” Summarise the problem in one sentence.",
+          "steps": [
+            "The point is poor roads stop farmers reaching markets.",
+            "The tomato example is left out."
+          ],
+          "answer": "Bad roads prevent farmers from taking their produce to market."
+        },
+        "key_points": [
+          "Summarise only what the question asks.",
+          "One point per complete sentence.",
+          "Leave out examples and repetition."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In a summary you should NOT include…",
+          "options": [
+            "Main points",
+            "Complete sentences",
+            "Your own words",
+            "Examples and illustrations"
+          ],
+          "answer": 3,
+          "hint": "Keep it brief.",
+          "explain": "Examples are left out."
+        },
+        {
+          "q": "If asked for four points in four sentences, you should write…",
+          "options": [
+            "A paragraph with an introduction",
+            "Six sentences",
+            "Four separate complete sentences",
+            "One long sentence"
+          ],
+          "answer": 2,
+          "hint": "Follow the instruction.",
+          "explain": "One point per sentence."
+        },
+        {
+          "q": "A summary sentence must have…",
+          "options": [
+            "Numbers",
+            "A subject and a verb",
+            "A quotation",
+            "A heading"
+          ],
+          "answer": 1,
+          "hint": "Complete sentence.",
+          "explain": "Every point must be a complete sentence."
+        },
+        {
+          "q": "Copying whole sentences from the passage…",
+          "options": [
+            "Loses marks for expression",
+            "Earns extra marks",
+            "Is always required",
+            "Is ignored"
+          ],
+          "answer": 0,
+          "hint": "Use your own words.",
+          "explain": "Lifting loses expression marks."
+        },
+        {
+          "q": "Before writing, the first step is to…",
+          "options": [
+            "Count the words in the passage",
+            "Write an introduction",
+            "Copy the title",
+            "Read the question to know what to summarise"
+          ],
+          "answer": 3,
+          "hint": "Know the target.",
+          "explain": "The question tells you what points to find."
+        }
+      ]
     },
     {
       "code": "essay-writing-argumentative-narrative-letters-ar",
       "title": "Essay writing (argumentative, narrative, letters, articles)",
       "summary": "Argumentative, narrative and descriptive essays, letters, articles and speeches.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Continuous writing (Paper 2, Section A) is marked for content, organisation, expression and mechanical accuracy.",
+        "sections": [
+          {
+            "heading": "Essay types",
+            "body": [
+              "Argumentative and debate: take a clear side, give reasons with evidence, answer the other side. Debates and speeches address the audience (“The chairman, panel of judges …”).",
+              "Narrative tells a story in order; descriptive paints a picture; articles have a title and the writer’s name."
+            ]
+          },
+          {
+            "heading": "Letters",
+            "body": [
+              "Formal: two addresses, date, salutation (Dear Sir), title, body, “Yours faithfully”, signature, full name. Informal: one address, date, “Dear Tolu”, friendly tone, “Yours sincerely” or similar, first name.",
+              "Semi-formal letters go to people you know in a formal role (e.g. your uncle who is a doctor): “Dear Uncle Bayo”, respectful tone, “Yours sincerely”."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You are writing to the editor of a newspaper. Which ending do you use?",
+          "steps": [
+            "The editor is addressed as “Dear Sir” — a formal letter.",
+            "Formal letters end “Yours faithfully”."
+          ],
+          "answer": "Yours faithfully, then signature and full name"
+        },
+        "key_points": [
+          "Plan: introduction, 4–5 body paragraphs, conclusion.",
+          "Match the format and tone to the task.",
+          "Proofread for spelling and punctuation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which essay type requires taking a side?",
+          "options": [
+            "Argumentative",
+            "Narrative",
+            "Descriptive",
+            "Expository only"
+          ],
+          "answer": 0,
+          "hint": "For or against.",
+          "explain": "Argumentative essays take a stand."
+        },
+        {
+          "q": "A speech usually begins by…",
+          "options": [
+            "Writing two addresses",
+            "Stating the date",
+            "Using “Dear Sir”",
+            "Addressing the audience"
+          ],
+          "answer": 3,
+          "hint": "Speak to the listeners.",
+          "explain": "Speeches open with a salutation to the audience."
+        },
+        {
+          "q": "An informal letter ends with…",
+          "options": [
+            "No name",
+            "A signature and stamp",
+            "Your first name",
+            "Your full name and title"
+          ],
+          "answer": 2,
+          "hint": "Friendly.",
+          "explain": "Informal letters end with your first name."
+        },
+        {
+          "q": "A letter to your principal requesting a transfer is…",
+          "options": [
+            "A narrative",
+            "Formal",
+            "Informal",
+            "Semi-formal to a friend"
+          ],
+          "answer": 1,
+          "hint": "Official purpose.",
+          "explain": "It is a formal letter."
+        },
+        {
+          "q": "Marks for “mechanical accuracy” are about…",
+          "options": [
+            "Spelling, punctuation and grammar",
+            "Handwriting colour",
+            "Length only",
+            "Number of paragraphs"
+          ],
+          "answer": 0,
+          "hint": "Mechanics of writing.",
+          "explain": "Mechanical accuracy covers spelling, punctuation and grammar."
+        }
+      ]
     },
     {
       "code": "lexis-and-structure",
       "title": "Lexis and structure",
       "summary": "Vocabulary, idioms, concord, tenses and sentence structure in objective questions.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Lexis and structure tests vocabulary, idioms and grammar in objective questions.",
+        "sections": [
+          {
+            "heading": "Vocabulary and idioms",
+            "body": [
+              "Synonyms (nearest in meaning), antonyms (opposite), and idioms: “to burn the midnight oil” (study late), “to take the bull by the horns” (face a problem bravely), “a storm in a teacup” (fuss over nothing)."
+            ]
+          },
+          {
+            "heading": "Structure",
+            "body": [
+              "Concord: “Neither the teacher nor the students were present” (verb agrees with the nearer subject). “One of the boys is absent.”",
+              "Question tags: “You are coming, aren’t you?” “He hardly works, does he?” (negative words like hardly take positive tags)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Complete: “He seldom comes late, ___?”",
+          "steps": [
+            "“Seldom” is negative in meaning.",
+            "A negative statement takes a positive tag: does he?"
+          ],
+          "answer": "does he?"
+        },
+        "key_points": [
+          "Learn common idioms by meaning.",
+          "With neither/nor, the verb agrees with the nearer subject.",
+          "Negative statements take positive question tags."
+        ]
+      },
+      "practice": [
+        {
+          "q": "“To burn the midnight oil” means to…",
+          "options": [
+            "Waste fuel",
+            "Start a fire",
+            "Sleep early",
+            "Work or study late into the night"
+          ],
+          "answer": 3,
+          "hint": "Lamps at night.",
+          "explain": "It means studying late."
+        },
+        {
+          "q": "One of the students ___ absent.",
+          "options": [
+            "were",
+            "have been",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "hint": "Subject is “one”.",
+          "explain": "“One” is singular."
+        },
+        {
+          "q": "Neither the principal nor the teachers ___ in the hall.",
+          "options": [
+            "has been",
+            "were",
+            "was",
+            "is"
+          ],
+          "answer": 1,
+          "hint": "Nearer subject is plural.",
+          "explain": "“Teachers” is plural → were."
+        },
+        {
+          "q": "She hardly eats rice, ___?",
+          "options": [
+            "does she",
+            "doesn’t she",
+            "isn’t it",
+            "did she"
+          ],
+          "answer": 0,
+          "hint": "“Hardly” is negative.",
+          "explain": "Negative statement → positive tag."
+        },
+        {
+          "q": "Choose the antonym of “frugal”.",
+          "options": [
+            "Thrifty",
+            "Careful",
+            "Economical",
+            "Extravagant"
+          ],
+          "answer": 3,
+          "hint": "Frugal = careful with money.",
+          "explain": "The opposite is extravagant."
+        }
+      ]
     },
     {
       "code": "oral-english",
       "title": "Oral English",
       "summary": "Vowels, consonants, stress and intonation for the oral English paper.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The test of orals covers vowels, consonants, stress and intonation, mostly in objective questions.",
+        "sections": [
+          {
+            "heading": "Vowels and consonants",
+            "body": [
+              "English has 12 pure vowels (e.g. /iː/ in “seat”, /ɪ/ in “sit”) and 8 diphthongs (e.g. /eɪ/ “day”, /aɪ/ “my”, /ɔɪ/ “boy”). There are 24 consonants, including /θ/ “think” and /ð/ “this”.",
+              "Silent letters: the b in “doubt”, the k in “knee”, the w in “wrist”."
+            ]
+          },
+          {
+            "heading": "Stress and intonation",
+            "body": [
+              "Two-syllable nouns often stress the first syllable (PROduce) and verbs the second (proDUCE). Many words ending in -tion stress the syllable before it (eduCAtion).",
+              "Emphatic stress shows meaning: “JOHN broke the cup” answers “Who broke the cup?”"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word has the same vowel sound as “seat”: sit, key, set, sat?",
+          "steps": [
+            "“Seat” has the long vowel /iː/.",
+            "“Key” is /kiː/."
+          ],
+          "answer": "key"
+        },
+        "key_points": [
+          "Learn the 12 vowels, 8 diphthongs and 24 consonants.",
+          "Watch for silent letters.",
+          "Noun/verb pairs shift stress; emphatic stress answers the question asked."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word contains the diphthong /ɔɪ/?",
+          "options": [
+            "Boy",
+            "Bay",
+            "Buy",
+            "Bow"
+          ],
+          "answer": 0,
+          "hint": "As in toy.",
+          "explain": "“Boy” has /ɔɪ/."
+        },
+        {
+          "q": "In which word is “b” silent?",
+          "options": [
+            "Bubble",
+            "Bright",
+            "Robe",
+            "Doubt"
+          ],
+          "answer": 3,
+          "hint": "Not pronounced.",
+          "explain": "The b in “doubt” is silent."
+        },
+        {
+          "q": "Which word is stressed on the third syllable?",
+          "options": [
+            "TEACHer",
+            "proDUCE",
+            "eduCAtion",
+            "EDucate"
+          ],
+          "answer": 2,
+          "hint": "-tion words.",
+          "explain": "Stress falls before -tion: e-du-CA-tion."
+        },
+        {
+          "q": "“MARY bought the book.” This answers…",
+          "options": [
+            "When did Mary buy it?",
+            "Who bought the book?",
+            "What did Mary buy?",
+            "Did Mary borrow it?"
+          ],
+          "answer": 1,
+          "hint": "Emphasis on the person.",
+          "explain": "Stressing “Mary” answers “who”."
+        },
+        {
+          "q": "The “th” in “this” is…",
+          "options": [
+            "/ð/",
+            "/θ/",
+            "/t/",
+            "/d/"
+          ],
+          "answer": 0,
+          "hint": "Voiced.",
+          "explain": "“This” has the voiced /ð/."
+        }
+      ]
     },
     {
       "code": "register",
       "title": "Register",
       "summary": "Choosing words and style for formal, informal and specialist registers.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A register is the special vocabulary of a field: medicine, law, sport, religion, agriculture, journalism and more.",
+        "sections": [
+          {
+            "heading": "Common registers",
+            "body": [
+              "Medicine: diagnosis, prescription, ward, surgeon, theatre. Law: plaintiff, defendant, verdict, adjourn, bail. Sport: referee, penalty, linesman, tackle.",
+              "Agriculture: harvest, fertiliser, tractor, irrigation. Journalism: editor, headline, scoop, columnist. Religion: congregation, sermon, sacrament."
+            ]
+          },
+          {
+            "heading": "Choosing the right word",
+            "body": [
+              "In the exam, a sentence describes a situation; pick the word from the right field. “The judge ___ the case till Monday” → adjourned.",
+              "Formal and informal registers also differ: “purchase” (formal) and “buy” (everyday)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "“The patient was taken to the ___ for the operation.” Choose: stadium, theatre, studio, court.",
+          "steps": [
+            "An operation is surgery.",
+            "Surgery takes place in an operating theatre."
+          ],
+          "answer": "theatre"
+        },
+        "key_points": [
+          "Learn word groups by field.",
+          "Read the situation, then choose the field.",
+          "Distinguish formal and informal words."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The person who brings a case to court is the…",
+          "options": [
+            "Plaintiff",
+            "Defendant",
+            "Witness",
+            "Jury"
+          ],
+          "answer": 0,
+          "hint": "The one complaining.",
+          "explain": "The plaintiff sues."
+        },
+        {
+          "q": "A doctor writes a ___ for medicine.",
+          "options": [
+            "Verdict",
+            "Headline",
+            "Sermon",
+            "Prescription"
+          ],
+          "answer": 3,
+          "hint": "For the pharmacy.",
+          "explain": "A prescription orders medicine."
+        },
+        {
+          "q": "The official who controls a football match is the…",
+          "options": [
+            "Judge",
+            "Coach",
+            "Referee",
+            "Umpire in tennis"
+          ],
+          "answer": 2,
+          "hint": "Whistle.",
+          "explain": "The referee controls football."
+        },
+        {
+          "q": "Supplying water to crops by channels is…",
+          "options": [
+            "Germination",
+            "Irrigation",
+            "Fertilisation",
+            "Harvesting"
+          ],
+          "answer": 1,
+          "hint": "Water for farms.",
+          "explain": "That is irrigation."
+        },
+        {
+          "q": "A newspaper story no one else has yet is a…",
+          "options": [
+            "Scoop",
+            "Column",
+            "Caption",
+            "Byline"
+          ],
+          "answer": 0,
+          "hint": "Exclusive.",
+          "explain": "A scoop is an exclusive story."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

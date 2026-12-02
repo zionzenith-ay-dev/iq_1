@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 12 | 0 | 26 | 0 | 80 of 249 topics (32%) | `███░░░░░░░` |
-| **TechKids** (courses) | 23 | 6 | 0 | 17 | 0 | 43 of 171 modules (25%) | `███░░░░░░░` |
+| **StudyMate** (subjects) | 38 | 20 | 0 | 18 | 0 | 134 of 249 topics (54%) | `█████░░░░░` |
+| **TechKids** (courses) | 23 | 8 | 0 | 15 | 0 | 57 of 171 modules (33%) | `███░░░░░░░` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **400** StudyMate practice · **129** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **670** StudyMate practice · **171** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -152,19 +152,19 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### Middle School — 9 subjects, 33 of 57 topics complete
+### Middle School — 9 subjects, 57 of 57 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Mathematics** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
 | **Basic Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Basic Technology** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Business Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Computer Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **French** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
-| **Basic Technology** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Business Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **French** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Social Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 
 <details><summary><b>Mathematics</b> (Middle School) — ✅ Complete · 9 topics</summary>
 
@@ -200,6 +200,36 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Basic Technology</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Safety in workshops | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Materials and their uses | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Technical drawing basics | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Simple tools and machines | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Electricity basics | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Maintenance | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Business Studies</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Commerce basics | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Office practice | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Book-keeping | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Keyboarding | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Consumer education | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Entrepreneurship | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Computer Studies</b> (Middle School) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -230,6 +260,36 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>French</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Greetings and introductions | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Numbers and time | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Family and school | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Daily routines | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Food and shopping | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Simple writing | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Social Studies</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Social environment | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Culture and socialisation | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Citizenship and government | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Social issues | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Economic activities | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | National unity | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Civic Education</b> (Middle School) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -244,84 +304,90 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-<details><summary><b>Basic Technology</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Safety in workshops | 25 min | — | — | 📝 Described |
-| 2 | Materials and their uses | 25 min | — | — | 📝 Described |
-| 3 | Technical drawing basics | 25 min | — | — | 📝 Described |
-| 4 | Simple tools and machines | 25 min | — | — | 📝 Described |
-| 5 | Electricity basics | 25 min | — | — | 📝 Described |
-| 6 | Maintenance | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Business Studies</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Commerce basics | 25 min | — | — | 📝 Described |
-| 2 | Office practice | 25 min | — | — | 📝 Described |
-| 3 | Book-keeping | 25 min | — | — | 📝 Described |
-| 4 | Keyboarding | 25 min | — | — | 📝 Described |
-| 5 | Consumer education | 25 min | — | — | 📝 Described |
-| 6 | Entrepreneurship | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>French</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Greetings and introductions | 25 min | — | — | 📝 Described |
-| 2 | Numbers and time | 25 min | — | — | 📝 Described |
-| 3 | Family and school | 25 min | — | — | 📝 Described |
-| 4 | Daily routines | 25 min | — | — | 📝 Described |
-| 5 | Food and shopping | 25 min | — | — | 📝 Described |
-| 6 | Simple writing | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Social Studies</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Social environment | 25 min | — | — | 📝 Described |
-| 2 | Culture and socialisation | 25 min | — | — | 📝 Described |
-| 3 | Citizenship and government | 25 min | — | — | 📝 Described |
-| 4 | Social issues | 25 min | — | — | 📝 Described |
-| 5 | Economic activities | 25 min | — | — | 📝 Described |
-| 6 | National unity | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-### High School — 14 subjects, 0 of 98 topics complete
+### High School — 14 subjects, 30 of 98 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
+| **Mathematics** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
+| **Biology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Agricultural Science** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Biology** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Chemistry** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Civic Education** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Computer Science** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Economics** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **English Language** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Financial Accounting** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Further Mathematics** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Geography** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Government** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Literature in English** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Mathematics** | 📝 Described | 10 | 0 | 10 | — | `░░░░░░░░░░` 0% |
 | **Physics** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
+
+<details><summary><b>Mathematics</b> (High School) — ✅ Complete · 10 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Number and numeration | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Indices and logarithms | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Algebra: equations, quadratics, inequalities | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Sequences and series | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Coordinate geometry | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Trigonometry | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Mensuration | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Statistics and probability | 30 min | ✅ | 5 | ✅ Complete |
+| 9 | Vectors and matrices (intro) | 30 min | ✅ | 5 | ✅ Complete |
+| 10 | Calculus (intro) | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Biology</b> (High School) — ✅ Complete · 8 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Cell biology | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Classification | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Nutrition | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Transport and respiration | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Reproduction | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Genetics and evolution | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Ecology | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Practical biology | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Civic Education</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Values and citizenship | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Human rights | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Rule of law | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Democracy | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | National consciousness | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>English Language</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Comprehension | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Summary | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Lexis and structure | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Oral English | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Register | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
 
 <details><summary><b>Agricultural Science</b> (High School) — 📝 Described · 6 topics</summary>
 
@@ -333,23 +399,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 4 | Animal production | 30 min | — | — | 📝 Described |
 | 5 | Farm mechanisation | 30 min | — | — | 📝 Described |
 | 6 | Agricultural economics | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Biology</b> (High School) — 📝 Described · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Cell biology | 30 min | — | — | 📝 Described |
-| 2 | Classification | 30 min | — | — | 📝 Described |
-| 3 | Nutrition | 30 min | — | — | 📝 Described |
-| 4 | Transport and respiration | 30 min | — | — | 📝 Described |
-| 5 | Reproduction | 30 min | — | — | 📝 Described |
-| 6 | Genetics and evolution | 30 min | — | — | 📝 Described |
-| 7 | Ecology | 30 min | — | — | 📝 Described |
-| 8 | Practical biology | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -367,21 +416,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 6 | Rates and equilibrium | 30 min | — | — | 📝 Described |
 | 7 | Organic chemistry | 30 min | — | — | 📝 Described |
 | 8 | Practical chemistry | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Civic Education</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Values and citizenship | 30 min | — | — | 📝 Described |
-| 2 | Human rights | 30 min | — | — | 📝 Described |
-| 3 | Rule of law | 30 min | — | — | 📝 Described |
-| 4 | Democracy | 30 min | — | — | 📝 Described |
-| 5 | National consciousness | 30 min | — | — | 📝 Described |
-| 6 | Drug abuse and social issues | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -415,21 +449,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 6 | National income | 30 min | — | — | 📝 Described |
 | 7 | Public finance | 30 min | — | — | 📝 Described |
 | 8 | International trade | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>English Language</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Comprehension | 30 min | — | — | 📝 Described |
-| 2 | Summary | 30 min | — | — | 📝 Described |
-| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | — | — | 📝 Described |
-| 4 | Lexis and structure | 30 min | — | — | 📝 Described |
-| 5 | Oral English | 30 min | — | — | 📝 Described |
-| 6 | Register | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -507,25 +526,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 4 | Literary terms | 30 min | — | — | 📝 Described |
 | 5 | Set texts (current syllabus) | 30 min | — | — | 📝 Described |
 | 6 | Essay technique | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Mathematics</b> (High School) — 📝 Described · 10 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Number and numeration | 30 min | — | — | 📝 Described |
-| 2 | Indices and logarithms | 30 min | — | — | 📝 Described |
-| 3 | Algebra: equations, quadratics, inequalities | 30 min | — | — | 📝 Described |
-| 4 | Sequences and series | 30 min | — | — | 📝 Described |
-| 5 | Coordinate geometry | 30 min | — | — | 📝 Described |
-| 6 | Trigonometry | 30 min | — | — | 📝 Described |
-| 7 | Mensuration | 30 min | — | — | 📝 Described |
-| 8 | Statistics and probability | 30 min | — | — | 📝 Described |
-| 9 | Vectors and matrices (intro) | 30 min | — | — | 📝 Described |
-| 10 | Calculus (intro) | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -687,13 +687,13 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 |---|---|---|---|---|---|---|---|---|
 | **Python Programming** | Pro | 9–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Web Design and Development** | Pro | 10–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **App Design (UI/UX and prototyping)** | Pro | 11–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Computer Literacy and Microsoft Office** | Pro | 8–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Data Analysis** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Digital Marketing for Young Entrepreneurs** | Pro | 14–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Graphics Design** | Pro | 10–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
-| **App Design (UI/UX and prototyping)** | Pro | 11–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Business Development and Entrepreneurship** | Pro | 14–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Digital Marketing for Young Entrepreneurs** | Pro | 14–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Media Production (video, audio, animation)** | Pro | 12–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Project Management** | Pro | 13–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
@@ -743,6 +743,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>App Design (UI/UX and prototyping)</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Design thinking | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | User research and personas | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Sketching and wireframes | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 4 | UI basics: colour, type, icons | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 5 | Prototyping flows | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Usability testing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 7 | Accessibility in design | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Computer Literacy and Microsoft Office</b> (Pro) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -770,6 +786,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 5 | Charts that tell the truth | 40 min | 2 | ✅ | 3 | ✅ Complete |
 | 6 | Intro to Python for data (14+) | 45 min | 2 | ✅ | 3 | ✅ Complete |
 | 7 | Presenting insights | 40 min | 2 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Digital Marketing for Young Entrepreneurs</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Marketing basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Brand and audience | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Content planning | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Social media (simulated, safe) | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | SEO basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Measuring results | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Pitching | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
@@ -806,22 +838,6 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>App Design (UI/UX and prototyping)</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Design thinking | 40 min | — | — | — | 📝 Described |
-| 2 | User research and personas | 40 min | — | — | — | 📝 Described |
-| 3 | Sketching and wireframes | 40 min | — | — | — | 📝 Described |
-| 4 | UI basics: colour, type, icons | 40 min | — | — | — | 📝 Described |
-| 5 | Prototyping flows | 40 min | — | — | — | 📝 Described |
-| 6 | Usability testing | 40 min | — | — | — | 📝 Described |
-| 7 | Accessibility in design | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
 <details><summary><b>Business Development and Entrepreneurship</b> (Pro) — 📝 Described · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -834,22 +850,6 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 | 6 | Sales and partnerships | 40 min | — | — | — | 📝 Described |
 | 7 | Pitching | 40 min | — | — | — | 📝 Described |
 | 8 | Ethics and the law | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Digital Marketing for Young Entrepreneurs</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Marketing basics | 40 min | — | — | — | 📝 Described |
-| 2 | Brand and audience | 40 min | — | — | — | 📝 Described |
-| 3 | Content planning | 40 min | — | — | — | 📝 Described |
-| 4 | Social media (simulated, safe) | 40 min | — | — | — | 📝 Described |
-| 5 | SEO basics | 40 min | — | — | — | 📝 Described |
-| 6 | Measuring results | 40 min | — | — | — | 📝 Described |
-| 7 | Pitching | 40 min | — | — | — | 📝 Described |
 
 _Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
 

@@ -641,7 +641,8 @@ if (db_available()) {
     echo "ExamPrep mocks and CBT\n";
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
-    check('ExamPrep hub shows mocks only where lessons exist', str_contains($h = get('/learn/examprep')['body'], '50 questions · 50 minutes') && str_contains($h, 'Mocks start when lessons'));
+    $beceN = ep_blueprint(['code' => 'bece', 'name' => 'BECE', 'level_code' => 'middle-school'])['items'];   // 10 per prepared BECE subject
+    check('ExamPrep hub shows mocks only where lessons exist', str_contains($h = get('/learn/examprep')['body'], "$beceN questions · $beceN minutes") && str_contains($h, 'Mocks start when lessons'));
     submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     $free = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email($student)['id']]);
     check('a Free learner cannot start a mock', db_one('SELECT 1 AS x FROM ep_cbt_sessions WHERE learner_id = ?', [$free['id']]) === null);
@@ -652,22 +653,22 @@ if (db_available()) {
     db_exec("UPDATE ep_cbt_sessions SET status = 'submitted', correct = 0, pct = 0, submitted_at = UTC_TIMESTAMP(3) WHERE learner_id = ? AND status = 'in_progress'", [$demo['id']]);   // a clean start
     $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     $sid = (string) (preg_match('/session=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
-    check('Elite learner starts a BECE mock', $sid !== '' && str_contains($c = get("/learn/examprep/cbt?session=$sid")['body'], 'question 1 of 50') && str_contains($c, 'data-countdown'));
+    check('Elite learner starts a BECE mock', $sid !== '' && str_contains($c = get("/learn/examprep/cbt?session=$sid")['body'], "question 1 of $beceN") && str_contains($c, 'data-countdown'));
     $r2 = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     check('starting again resumes the same sitting', str_contains((string) $r2['location'], $sid));
     $refs = json_decode((string) db_one('SELECT item_refs FROM ep_cbt_sessions WHERE id = ?', [$sid])['item_refs'], true);
-    check('a mock has 10 questions from each subject', count($refs) === 50 && count(array_filter($refs, fn ($x) => str_starts_with($x, 'middle-school/mathematics/'))) === 10);
+    check('a mock has 10 questions from each subject', count($refs) === $beceN && count(array_filter($refs, fn ($x) => str_starts_with($x, 'middle-school/mathematics/'))) === 10);
     foreach ($refs as $i => $ref) {
         $ans = $i === 0 ? null : (string) ep_item($ref)['q']['answer'];   // leave question 1 unanswered
         submit("/learn/examprep/cbt?session=$sid&q=$i", '/handlers/examprep-cbt-save', ['session' => $sid, 'pos' => $i, 'go' => $i + 1] + ($ans === null ? ['flag' => '1'] : ['a' => $ans]));
     }
-    check('answers autosave and the flag is kept', (int) db_one('SELECT COUNT(*) AS n FROM ep_cbt_responses WHERE session_id = ? AND given IS NOT NULL', [$sid])['n'] === 49
+    check('answers autosave and the flag is kept', (int) db_one('SELECT COUNT(*) AS n FROM ep_cbt_responses WHERE session_id = ? AND given IS NOT NULL', [$sid])['n'] === $beceN - 1
         && (int) db_one('SELECT flagged FROM ep_cbt_responses WHERE session_id = ? AND position = 0', [$sid])['flagged'] === 1);
-    $r = submit("/learn/examprep/cbt?session=$sid&q=49", '/handlers/examprep-cbt-save', ['session' => $sid, 'pos' => 49, 'submit' => '1']);
-    check('submitting marks the mock and opens the report', str_contains($rep = get(local((string) $r['location']))['body'], 'You scored 49 of 50 (98%)') && str_contains($rep, 'Ready'));
-    check('the report lists the topic to revise and every question', str_contains($rep, 'Topics to revise') && str_contains($rep, 'Not answered') && substr_count($rep, 'Right answer:') === 50);
+    $r = submit("/learn/examprep/cbt?session=$sid&q=" . ($beceN - 1), '/handlers/examprep-cbt-save', ['session' => $sid, 'pos' => $beceN - 1, 'submit' => '1']);
+    check('submitting marks the mock and opens the report', str_contains($rep = get(local((string) $r['location']))['body'], 'You scored ' . ($beceN - 1) . " of $beceN (" . (int) round(100 * ($beceN - 1) / $beceN) . '%)') && str_contains($rep, 'Ready'));
+    check('the report lists the topic to revise and every question', str_contains($rep, 'Topics to revise') && str_contains($rep, 'Not answered') && substr_count($rep, 'Right answer:') === $beceN);
     submit("/learn/examprep/cbt?session=$sid&q=1", '/handlers/examprep-cbt-save', ['session' => $sid, 'pos' => 1, 'a' => '0', 'go' => 2]);
-    check('answers can’t change after submitting', (int) db_one('SELECT pct FROM ep_cbt_sessions WHERE id = ?', [$sid])['pct'] === 98);
+    check('answers can’t change after submitting', (int) db_one('SELECT pct FROM ep_cbt_sessions WHERE id = ?', [$sid])['pct'] === (int) round(100 * ($beceN - 1) / $beceN));
     $r = submit('/learn/examprep/mocks?exam=bece', '/handlers/examprep-cbt-start', ['exam' => 'bece']);
     $sid2 = (string) (preg_match('/session=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
     db_exec('UPDATE ep_cbt_sessions SET deadline_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 MINUTE) WHERE id = ?', [$sid2]);

@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "civic-education",
   "title": "Civic Education",
-  "status": "outline",
+  "status": "full",
   "summary": "Values and citizenship, human rights, rule of law, democracy, national consciousness and social issues for SSS 1–3.",
   "outcomes": [
     "Explain citizenship, values and human rights",
@@ -14,48 +14,610 @@
     "NECO"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "values-and-citizenship",
       "title": "Values and citizenship",
       "summary": "Values such as honesty, discipline and respect, and the duties of a good citizen.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Values guide behaviour; good citizens live them out in duties to the nation.",
+        "sections": [
+          {
+            "heading": "Values",
+            "body": [
+              "Honesty, integrity, discipline, respect, tolerance, hard work, courage, contentment and cooperation.",
+              "Values are learned from the family, school, religion and community, and shown by actions."
+            ]
+          },
+          {
+            "heading": "Citizenship",
+            "body": [
+              "A citizen is a legal member of a state. Nigerian citizenship comes by birth, registration or naturalisation (1999 Constitution, Chapter III).",
+              "Duties: obey laws, pay taxes, vote, defend the nation, respect national symbols and others’ rights, protect public property."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A public servant returns money mistakenly paid into her account. Which value does she show?",
+          "steps": [
+            "Keeping it would be dishonest.",
+            "Returning it shows honesty and integrity."
+          ],
+          "answer": "Integrity (honesty)"
+        },
+        "key_points": [
+          "Values shape conduct.",
+          "Citizenship by birth, registration or naturalisation.",
+          "Duties: laws, taxes, voting, defence, respect."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which chapter of the 1999 Constitution deals with citizenship?",
+          "options": [
+            "Chapter II",
+            "Chapter VIII",
+            "Chapter III",
+            "Chapter IV"
+          ],
+          "answer": 2,
+          "hint": "Comes before rights.",
+          "explain": "Chapter III covers citizenship."
+        },
+        {
+          "q": "Accepting people of other religions is…",
+          "options": [
+            "Contentment",
+            "Tolerance",
+            "Discipline",
+            "Courage"
+          ],
+          "answer": 1,
+          "hint": "Living with differences.",
+          "explain": "That is tolerance."
+        },
+        {
+          "q": "Which is a civic duty?",
+          "options": [
+            "Voting in elections",
+            "Evading tax",
+            "Damaging public property",
+            "Ignoring laws"
+          ],
+          "answer": 0,
+          "hint": "Participation.",
+          "explain": "Voting is a civic duty."
+        },
+        {
+          "q": "Citizenship by long residence and approval is…",
+          "options": [
+            "Birth",
+            "Registration by marriage",
+            "Honorary",
+            "Naturalisation"
+          ],
+          "answer": 3,
+          "hint": "For foreigners who settle.",
+          "explain": "That is naturalisation."
+        },
+        {
+          "q": "Discipline means…",
+          "options": [
+            "Fighting for rights only",
+            "Avoiding work",
+            "Self-control and obeying rules",
+            "Being rich"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Discipline is self-control and order."
+        }
+      ]
     },
     {
       "code": "human-rights",
       "title": "Human rights",
       "summary": "Human rights, their sources, violations and how to protect them.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Human rights are basic freedoms that belong to every person.",
+        "sections": [
+          {
+            "heading": "Sources and types",
+            "body": [
+              "Sources: the 1999 Constitution (Chapter IV), the Universal Declaration of Human Rights (1948), the African Charter on Human and Peoples’ Rights and the Child’s Rights Act.",
+              "Types: civil and political (life, fair hearing, expression), economic, social and cultural (education, work), and collective rights (peace, development)."
+            ]
+          },
+          {
+            "heading": "Abuses and protection",
+            "body": [
+              "Abuses: torture, unlawful detention, child labour, trafficking, discrimination.",
+              "Protection: courts, the National Human Rights Commission, NGOs, the press and an informed public."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which international document was adopted by the UN in 1948?",
+          "steps": [
+            "It lists rights for all people.",
+            "It is the Universal Declaration of Human Rights."
+          ],
+          "answer": "The Universal Declaration of Human Rights"
+        },
+        "key_points": [
+          "Chapter IV of the Constitution lists fundamental rights.",
+          "UDHR (1948) and the African Charter are international sources.",
+          "Courts and the NHRC protect rights."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The UDHR was adopted in…",
+          "options": [
+            "1948",
+            "1960",
+            "1999",
+            "1979"
+          ],
+          "answer": 0,
+          "hint": "After World War II.",
+          "explain": "In 1948."
+        },
+        {
+          "q": "Which is a civil right?",
+          "options": [
+            "Right to development",
+            "Right to peace",
+            "Right to a clean environment",
+            "Freedom of expression"
+          ],
+          "answer": 3,
+          "hint": "Individual liberty.",
+          "explain": "Freedom of expression is civil and political."
+        },
+        {
+          "q": "Forcing a child to work instead of going to school is…",
+          "options": [
+            "Volunteering",
+            "Discipline",
+            "Child labour",
+            "Apprenticeship"
+          ],
+          "answer": 2,
+          "hint": "Abuse of the child.",
+          "explain": "It is child labour."
+        },
+        {
+          "q": "Which body investigates human rights abuses in Nigeria?",
+          "options": [
+            "NNPC",
+            "National Human Rights Commission",
+            "NAFDAC",
+            "CBN"
+          ],
+          "answer": 1,
+          "hint": "Its name says it.",
+          "explain": "The NHRC."
+        },
+        {
+          "q": "Rights may be limited when…",
+          "options": [
+            "Needed for public safety, order or others’ rights, by law",
+            "A neighbour wishes",
+            "Anyone feels like it",
+            "Never"
+          ],
+          "answer": 0,
+          "hint": "Constitution allows limits.",
+          "explain": "Section 45 allows lawful limits for public safety and others’ rights."
+        }
+      ]
     },
     {
       "code": "rule-of-law",
       "title": "Rule of law",
       "summary": "The rule of law, the constitution and the role of the courts.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The rule of law means the law, not individuals, governs everyone equally.",
+        "sections": [
+          {
+            "heading": "Principles",
+            "body": [
+              "Supremacy of the law, equality before the law, and respect for fundamental rights (including fair hearing). A.V. Dicey set out these principles.",
+              "The constitution is the supreme law; any law inconsistent with it is void."
+            ]
+          },
+          {
+            "heading": "The courts",
+            "body": [
+              "Courts interpret laws and settle disputes. Nigerian courts: Supreme Court (highest), Court of Appeal, Federal and State High Courts, and lower courts.",
+              "Judicial independence (secure tenure, adequate pay) lets courts check abuses of power."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A state law conflicts with the Constitution. What happens?",
+          "steps": [
+            "The Constitution is supreme.",
+            "The conflicting law is void to the extent of the inconsistency."
+          ],
+          "answer": "The law is void where it conflicts"
+        },
+        "key_points": [
+          "Supremacy, equality and rights.",
+          "The constitution is the supreme law.",
+          "An independent judiciary protects the rule of law."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Who is credited with the principles of the rule of law?",
+          "options": [
+            "Montesquieu",
+            "John Locke",
+            "Karl Marx",
+            "A.V. Dicey"
+          ],
+          "answer": 3,
+          "hint": "British jurist.",
+          "explain": "A.V. Dicey."
+        },
+        {
+          "q": "The highest court in Nigeria is the…",
+          "options": [
+            "High Court",
+            "Magistrate Court",
+            "Supreme Court",
+            "Court of Appeal"
+          ],
+          "answer": 2,
+          "hint": "Final appeal.",
+          "explain": "The Supreme Court."
+        },
+        {
+          "q": "Equality before the law means…",
+          "options": [
+            "Judges make all laws",
+            "Everyone is subject to the same law",
+            "Leaders are above the law",
+            "Only the poor obey laws"
+          ],
+          "answer": 1,
+          "hint": "No one above it.",
+          "explain": "The same law applies to all."
+        },
+        {
+          "q": "A law that conflicts with the constitution is…",
+          "options": [
+            "Void",
+            "Supreme",
+            "Optional",
+            "Always valid"
+          ],
+          "answer": 0,
+          "hint": "Constitution prevails.",
+          "explain": "It is void to the extent of inconsistency."
+        },
+        {
+          "q": "Judicial independence helps by…",
+          "options": [
+            "Making judges politicians",
+            "Ending elections",
+            "Removing rights",
+            "Letting courts check abuse of power"
+          ],
+          "answer": 3,
+          "hint": "Free from pressure.",
+          "explain": "Independent courts can rule against the powerful."
+        }
+      ]
     },
     {
       "code": "democracy",
       "title": "Democracy",
       "summary": "Principles of democracy, elections, voting and political participation.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Democracy is government by the people, through representatives chosen in free and fair elections.",
+        "sections": [
+          {
+            "heading": "Principles",
+            "body": [
+              "Popular participation, periodic elections, majority rule with minority rights, rule of law, separation of powers and a free press.",
+              "Types: direct democracy (citizens vote on decisions) and representative democracy (citizens elect representatives)."
+            ]
+          },
+          {
+            "heading": "Elections and participation",
+            "body": [
+              "INEC conducts elections; citizens 18 and over register and vote. Political parties present candidates and policies.",
+              "Participation also includes peaceful protest, joining civil society, writing to representatives and following public debate."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Nigerians vote for senators who make laws for them. What type of democracy is this?",
+          "steps": [
+            "Citizens choose representatives.",
+            "Representatives decide on their behalf."
+          ],
+          "answer": "Representative (indirect) democracy"
+        },
+        "key_points": [
+          "Periodic elections, majority rule, minority rights.",
+          "INEC conducts elections; voting age is 18.",
+          "Participation is more than voting."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which body conducts general elections in Nigeria?",
+          "options": [
+            "NBC",
+            "INEC",
+            "EFCC",
+            "NJC"
+          ],
+          "answer": 1,
+          "hint": "Electoral Commission.",
+          "explain": "INEC."
+        },
+        {
+          "q": "A system where citizens elect people to make laws for them is…",
+          "options": [
+            "Representative democracy",
+            "Direct democracy",
+            "Monarchy",
+            "Dictatorship"
+          ],
+          "answer": 0,
+          "hint": "Through representatives.",
+          "explain": "Representative democracy."
+        },
+        {
+          "q": "Which is a feature of democracy?",
+          "options": [
+            "One-party rule forever",
+            "Censorship of the press",
+            "Rule by decree",
+            "Periodic free elections"
+          ],
+          "answer": 3,
+          "hint": "Regular votes.",
+          "explain": "Periodic elections."
+        },
+        {
+          "q": "Majority rule must respect…",
+          "options": [
+            "Single party",
+            "Censorship",
+            "Minority rights",
+            "Military rule"
+          ],
+          "answer": 2,
+          "hint": "Protect the few.",
+          "explain": "Minority rights."
+        },
+        {
+          "q": "Which is a peaceful form of political participation?",
+          "options": [
+            "Thuggery",
+            "Writing to a representative",
+            "Ballot snatching",
+            "Vote buying"
+          ],
+          "answer": 1,
+          "hint": "Lawful and peaceful.",
+          "explain": "Writing to your representative is legitimate participation."
+        }
+      ]
     },
     {
       "code": "national-consciousness",
       "title": "National consciousness",
       "summary": "National identity, patriotism and commitment to national development.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "National consciousness is citizens’ awareness of their shared identity and commitment to the nation’s progress.",
+        "sections": [
+          {
+            "heading": "Identity and patriotism",
+            "body": [
+              "National identity is shown in symbols (flag, coat of arms, anthem, pledge), shared history and institutions.",
+              "Patriotism is love and loyalty shown in actions: honesty in public service, buying made-in-Nigeria goods, protecting public property."
+            ]
+          },
+          {
+            "heading": "Building national development",
+            "body": [
+              "Obstacles: corruption, tribalism, religious intolerance, poor leadership.",
+              "Remedies: good governance, value education, fair representation (federal character) and active, informed citizens."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can students show patriotism in school?",
+          "steps": [
+            "Patriotism is shown by actions, not words.",
+            "Examples: respecting the anthem, avoiding exam malpractice, caring for school property."
+          ],
+          "answer": "By honest, responsible actions that serve the community"
+        },
+        "key_points": [
+          "National symbols express identity.",
+          "Patriotism is shown in deeds.",
+          "Corruption and tribalism block development."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Love and loyalty to one’s country is…",
+          "options": [
+            "Nepotism",
+            "Apathy",
+            "Patriotism",
+            "Tribalism"
+          ],
+          "answer": 2,
+          "hint": "Patria.",
+          "explain": "Patriotism."
+        },
+        {
+          "q": "Favouring relatives in appointments is…",
+          "options": [
+            "Tolerance",
+            "Nepotism",
+            "Patriotism",
+            "Federalism"
+          ],
+          "answer": 1,
+          "hint": "Family favours.",
+          "explain": "Nepotism."
+        },
+        {
+          "q": "Buying locally made goods helps…",
+          "options": [
+            "National development",
+            "Corruption",
+            "Tribalism",
+            "Smuggling"
+          ],
+          "answer": 0,
+          "hint": "Supports local industry.",
+          "explain": "It supports national development."
+        },
+        {
+          "q": "The federal character principle aims at…",
+          "options": [
+            "Rule by one tribe",
+            "Ending elections",
+            "Military rule",
+            "Fair representation of all states"
+          ],
+          "answer": 3,
+          "hint": "Spread of appointments.",
+          "explain": "It ensures fair representation."
+        },
+        {
+          "q": "Which is a national symbol?",
+          "options": [
+            "A company brand",
+            "A football club badge",
+            "The national pledge",
+            "A political party logo"
+          ],
+          "answer": 2,
+          "hint": "Recited at school.",
+          "explain": "The pledge is a national symbol."
+        }
+      ]
     },
     {
       "code": "drug-abuse-and-social-issues",
       "title": "Drug abuse and social issues",
       "summary": "Drug abuse, human trafficking, cultism and other social problems and how to prevent them.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Drug abuse, human trafficking, cultism and other social problems harm young people and the nation.",
+        "sections": [
+          {
+            "heading": "Drug abuse",
+            "body": [
+              "Causes: peer pressure, curiosity, stress, easy availability. Effects: addiction, mental illness, crime, school dropout, death.",
+              "Prevention: education, good friends, counselling, enforcement by NDLEA, rehabilitation for users."
+            ]
+          },
+          {
+            "heading": "Trafficking, cultism and others",
+            "body": [
+              "Human trafficking moves people by force or deception for exploitation; NAPTIP fights it. Warning signs: unrealistic job offers abroad, confiscated passports.",
+              "Cultism brings violence to campuses. Other issues: examination malpractice, internet fraud, gender-based violence. Report to trusted adults or authorities."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A stranger offers a girl a well-paid job abroad and says she must hand over her passport on arrival. What risk is this?",
+          "steps": [
+            "Taking documents is a sign of control.",
+            "Unrealistic offers plus confiscated documents point to trafficking."
+          ],
+          "answer": "Human trafficking"
+        },
+        "key_points": [
+          "Drug abuse has causes, effects and prevention.",
+          "NAPTIP fights trafficking; NDLEA fights drugs.",
+          "Report risks to trusted adults or authorities."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which agency fights human trafficking in Nigeria?",
+          "options": [
+            "NAPTIP",
+            "NDLEA",
+            "NAFDAC",
+            "FRSC"
+          ],
+          "answer": 0,
+          "hint": "Prohibition of Trafficking.",
+          "explain": "NAPTIP."
+        },
+        {
+          "q": "A common cause of drug abuse among youths is…",
+          "options": [
+            "Regular exercise",
+            "Balanced diet",
+            "Good grades",
+            "Peer pressure"
+          ],
+          "answer": 3,
+          "hint": "Influence of friends.",
+          "explain": "Peer pressure."
+        },
+        {
+          "q": "Which is a warning sign of trafficking?",
+          "options": [
+            "Help from your embassy",
+            "A job interview at a known company",
+            "An agent keeps your passport",
+            "A signed contract you can read"
+          ],
+          "answer": 2,
+          "hint": "Loss of documents.",
+          "explain": "Confiscating documents is a sign of trafficking."
+        },
+        {
+          "q": "Treatment for people addicted to drugs is called…",
+          "options": [
+            "Reformation of law",
+            "Rehabilitation",
+            "Recreation",
+            "Registration"
+          ],
+          "answer": 1,
+          "hint": "Recovery programmes.",
+          "explain": "Rehabilitation."
+        },
+        {
+          "q": "Which helps prevent cultism in schools?",
+          "options": [
+            "Orientation, clubs and reporting",
+            "Secret meetings",
+            "Ignoring threats",
+            "Carrying weapons"
+          ],
+          "answer": 0,
+          "hint": "Positive activities.",
+          "explain": "Awareness, healthy clubs and reporting help."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

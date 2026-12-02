@@ -6,6 +6,14 @@
 ## Unreleased
 
 ### Added
+- **More content for everyday use:**
+  - **Middle School complete:** all 9 subjects are now complete; Basic Technology, Business Studies, French and Social Studies were added.
+  - **High School:** Mathematics, English Language, Biology and Civic Education are complete. That makes 20 complete subjects and 670 practice questions with hints.
+  - **TechKids:** App Design and Digital Marketing are complete, for 8 complete courses.
+  - **Exam mocks:** WAEC, NECO and JAMB mocks now work, built from the High School subjects. BECE mocks cover all 9 Middle School subjects.
+
+### Fixed
+- High School mocks were never offered: exam names such as "WAEC WASSCE" did not match subject labels such as "WAEC (WASSCE)". They now match whatever the punctuation.
 - **Every learner has a class:** families that buy a plan directly (no eTutor link needed; every plan is still on sale at `/pricing`) are placed in an IQSkool Academy class for their plan tier and level. The IQSkool lead tutor teaches those classes, setting work and following progress with the usual class tools. A learner taught by a school class or an eTutor educator moves to that educator's class, and comes back if they leave.
 - **The Olympiad is part of MindGames:**
   - The MindGames hub leads with the Olympiad (daily streak, contests for you, latest result) and links every game.

@@ -28,7 +28,7 @@
 
 ## Content
 
-- [ ] MVP content reviewed by subject experts and licensed (done in draft: 12 full StudyMate subjects and 6 full TechKids courses; see a0_dev.md §2b step 1.1 for the rest)
+- [ ] MVP content reviewed by subject experts and licensed (done in draft: 20 full StudyMate subjects and 8 full TechKids courses; see a0_dev.md §2b step 1.1 for the rest)
 - [ ] Offline packs built
 
 ## Operations

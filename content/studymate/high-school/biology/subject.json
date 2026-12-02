@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "biology",
   "title": "Biology",
-  "status": "outline",
+  "status": "full",
   "summary": "Cells, classification, nutrition, transport, reproduction, genetics and ecology with practical biology for SSS 1–3.",
   "outcomes": [
     "Explain cell structure, nutrition, transport and respiration",
@@ -15,60 +15,810 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "cell-biology",
       "title": "Cell biology",
       "summary": "Cell structure, cell organelles, diffusion, osmosis and cell division.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The cell is the basic unit of life. Its parts work together, and substances move in and out by diffusion, osmosis and active transport.",
+        "sections": [
+          {
+            "heading": "Cell structure",
+            "body": [
+              "Both plant and animal cells have a cell membrane, cytoplasm, nucleus, mitochondria and ribosomes. Plant cells also have a cell wall (cellulose), chloroplasts and a large sap vacuole.",
+              "Mitochondria release energy in respiration; ribosomes make proteins; the nucleus controls the cell and carries DNA."
+            ]
+          },
+          {
+            "heading": "Movement and division",
+            "body": [
+              "Diffusion: movement of particles from high to low concentration. Osmosis: movement of water across a partially permeable membrane from a dilute to a concentrated solution. Active transport uses energy to move against a gradient.",
+              "Mitosis gives two identical cells for growth and repair; meiosis gives four cells with half the chromosomes, for gametes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A plant cell is placed in concentrated salt solution. What happens?",
+          "steps": [
+            "Water leaves the cell by osmosis into the more concentrated solution.",
+            "The vacuole shrinks and the membrane pulls away from the wall."
+          ],
+          "answer": "It loses water and becomes plasmolysed"
+        },
+        "key_points": [
+          "Plant cells: wall, chloroplasts, large vacuole.",
+          "Osmosis is the movement of water across a membrane.",
+          "Mitosis for growth; meiosis for gametes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which organelle releases energy?",
+          "options": [
+            "Mitochondrion",
+            "Ribosome",
+            "Chloroplast",
+            "Vacuole"
+          ],
+          "answer": 0,
+          "hint": "Powerhouse.",
+          "explain": "Mitochondria carry out respiration."
+        },
+        {
+          "q": "Which structure is found in plant but not animal cells?",
+          "options": [
+            "Nucleus",
+            "Cell membrane",
+            "Cytoplasm",
+            "Cell wall"
+          ],
+          "answer": 3,
+          "hint": "Made of cellulose.",
+          "explain": "Only plant cells have a cellulose wall."
+        },
+        {
+          "q": "Movement of water across a partially permeable membrane is…",
+          "options": [
+            "Active transport",
+            "Transpiration",
+            "Osmosis",
+            "Diffusion of gases"
+          ],
+          "answer": 2,
+          "hint": "Water only.",
+          "explain": "That is osmosis."
+        },
+        {
+          "q": "Cell division that halves the chromosome number is…",
+          "options": [
+            "Budding",
+            "Meiosis",
+            "Mitosis",
+            "Binary fission"
+          ],
+          "answer": 1,
+          "hint": "Gametes.",
+          "explain": "Meiosis halves the chromosome number."
+        },
+        {
+          "q": "Active transport differs from diffusion because it…",
+          "options": [
+            "Uses energy",
+            "Needs no membrane",
+            "Only moves water",
+            "Is faster always"
+          ],
+          "answer": 0,
+          "hint": "Against the gradient.",
+          "explain": "Active transport needs energy."
+        }
+      ]
     },
     {
       "code": "classification",
       "title": "Classification",
       "summary": "Classifying living things from viruses and bacteria to plants and animals.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Classification groups living things by shared features, from kingdom down to species.",
+        "sections": [
+          {
+            "heading": "Hierarchy and naming",
+            "body": [
+              "Kingdom, phylum, class, order, family, genus, species. Binomial names use genus + species in italics: Homo sapiens.",
+              "Five kingdoms: Monera (bacteria), Protoctista (amoeba, algae), Fungi (mushrooms, moulds), Plantae, Animalia. Viruses are not placed in a kingdom: they only reproduce inside living cells."
+            ]
+          },
+          {
+            "heading": "Plants and animals",
+            "body": [
+              "Plants: algae, mosses, ferns, conifers (gymnosperms) and flowering plants (angiosperms: monocots and dicots).",
+              "Animals: invertebrates (insects have 3 body parts and 6 legs; spiders 2 parts and 8 legs) and vertebrates (fish, amphibians, reptiles, birds, mammals)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A small animal has 8 legs and 2 body parts. Is it an insect?",
+          "steps": [
+            "Insects have 6 legs and 3 body parts.",
+            "8 legs and 2 body parts belong to arachnids (spiders)."
+          ],
+          "answer": "No — it is an arachnid"
+        },
+        "key_points": [
+          "K-P-C-O-F-G-S.",
+          "Binomial name: Genus species.",
+          "Insects: 6 legs; arachnids: 8 legs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The scientific name of humans is…",
+          "options": [
+            "Rattus rattus",
+            "Zea mays",
+            "Homo sapiens",
+            "Felis domesticus"
+          ],
+          "answer": 2,
+          "hint": "Genus Homo.",
+          "explain": "Homo sapiens."
+        },
+        {
+          "q": "Bacteria belong to the kingdom…",
+          "options": [
+            "Plantae",
+            "Monera",
+            "Fungi",
+            "Protoctista"
+          ],
+          "answer": 1,
+          "hint": "No true nucleus.",
+          "explain": "Bacteria are Monera."
+        },
+        {
+          "q": "Mushrooms are…",
+          "options": [
+            "Fungi",
+            "Plants",
+            "Bacteria",
+            "Animals"
+          ],
+          "answer": 0,
+          "hint": "No chlorophyll.",
+          "explain": "Mushrooms are fungi."
+        },
+        {
+          "q": "Which group of vertebrates has feathers?",
+          "options": [
+            "Reptiles",
+            "Mammals",
+            "Amphibians",
+            "Birds"
+          ],
+          "answer": 3,
+          "hint": "They fly.",
+          "explain": "Birds have feathers."
+        },
+        {
+          "q": "Plants whose seeds are enclosed in fruits are…",
+          "options": [
+            "Ferns",
+            "Mosses",
+            "Angiosperms",
+            "Gymnosperms"
+          ],
+          "answer": 2,
+          "hint": "Flowering plants.",
+          "explain": "Angiosperms produce fruits."
+        }
+      ]
     },
     {
       "code": "nutrition",
       "title": "Nutrition",
       "summary": "Photosynthesis, food classes, digestion in humans and types of nutrition.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Nutrition is how organisms obtain and use food.",
+        "sections": [
+          {
+            "heading": "Photosynthesis",
+            "body": [
+              "Green plants make food: carbon dioxide + water → glucose + oxygen, using light energy absorbed by chlorophyll.",
+              "Factors: light intensity, carbon dioxide concentration and temperature. Test a leaf for starch with iodine (blue-black)."
+            ]
+          },
+          {
+            "heading": "Human nutrition",
+            "body": [
+              "Food classes: carbohydrates, proteins, fats and oils, vitamins, minerals, water and roughage. Deficiencies: kwashiorkor (protein), scurvy (vitamin C), rickets (vitamin D).",
+              "Digestion: mouth (amylase on starch), stomach (pepsin on protein), small intestine (pancreatic and intestinal enzymes; absorption through villi), large intestine (water absorption)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which test shows that a leaf has made starch?",
+          "steps": [
+            "Boil the leaf in water, then in alcohol to remove chlorophyll.",
+            "Add iodine solution; a blue-black colour shows starch."
+          ],
+          "answer": "The iodine test (blue-black)"
+        },
+        "key_points": [
+          "Photosynthesis needs light, CO₂, water and chlorophyll.",
+          "Seven food classes; know deficiency diseases.",
+          "Most digestion and absorption happen in the small intestine."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The gas released in photosynthesis is…",
+          "options": [
+            "Hydrogen",
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen"
+          ],
+          "answer": 1,
+          "hint": "We breathe it.",
+          "explain": "Oxygen is released."
+        },
+        {
+          "q": "Lack of vitamin C causes…",
+          "options": [
+            "Scurvy",
+            "Rickets",
+            "Kwashiorkor",
+            "Beriberi"
+          ],
+          "answer": 0,
+          "hint": "Bleeding gums.",
+          "explain": "Scurvy."
+        },
+        {
+          "q": "Protein digestion begins in the…",
+          "options": [
+            "Mouth",
+            "Large intestine",
+            "Oesophagus",
+            "Stomach"
+          ],
+          "answer": 3,
+          "hint": "Pepsin.",
+          "explain": "Pepsin starts protein digestion in the stomach."
+        },
+        {
+          "q": "Most digested food is absorbed in the…",
+          "options": [
+            "Large intestine",
+            "Mouth",
+            "Small intestine",
+            "Stomach"
+          ],
+          "answer": 2,
+          "hint": "Villi.",
+          "explain": "Villi in the small intestine absorb food."
+        },
+        {
+          "q": "Iodine turns blue-black in the presence of…",
+          "options": [
+            "Glucose",
+            "Starch",
+            "Protein",
+            "Fat"
+          ],
+          "answer": 1,
+          "hint": "Leaf test.",
+          "explain": "Iodine detects starch."
+        }
+      ]
     },
     {
       "code": "transport-and-respiration",
       "title": "Transport and respiration",
       "summary": "Transport in plants and animals, aerobic and anaerobic respiration.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Transport systems carry materials round the body; respiration releases energy from food.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "Plants: xylem carries water and minerals up from roots; phloem carries sugars (translocation). Transpiration pulls water up the xylem.",
+              "Humans: the heart pumps blood; arteries carry blood away from the heart, veins back to it, capillaries exchange materials. Red cells carry oxygen (haemoglobin), white cells fight infection, platelets clot blood."
+            ]
+          },
+          {
+            "heading": "Respiration",
+            "body": [
+              "Aerobic: glucose + oxygen → carbon dioxide + water + much energy. Anaerobic in muscles: glucose → lactic acid + little energy; in yeast: glucose → ethanol + carbon dioxide (fermentation).",
+              "Breathing (gaseous exchange) brings in oxygen and removes carbon dioxide through the alveoli of the lungs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do muscles ache after a sprint?",
+          "steps": [
+            "During hard exercise, oxygen runs short.",
+            "Muscles respire anaerobically, producing lactic acid, which causes the ache."
+          ],
+          "answer": "Lactic acid from anaerobic respiration"
+        },
+        "key_points": [
+          "Xylem: water up; phloem: food.",
+          "Arteries away, veins back to the heart.",
+          "Aerobic gives more energy than anaerobic."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which vessel carries water in plants?",
+          "options": [
+            "Artery",
+            "Xylem",
+            "Phloem",
+            "Vein"
+          ],
+          "answer": 1,
+          "hint": "From roots up.",
+          "explain": "Xylem carries water."
+        },
+        {
+          "q": "The blood vessels that carry blood away from the heart are…",
+          "options": [
+            "Arteries",
+            "Veins",
+            "Capillaries",
+            "Lymph vessels"
+          ],
+          "answer": 0,
+          "hint": "Away = arteries.",
+          "explain": "Arteries."
+        },
+        {
+          "q": "Haemoglobin is found in…",
+          "options": [
+            "White blood cells",
+            "Platelets",
+            "Plasma only",
+            "Red blood cells"
+          ],
+          "answer": 3,
+          "hint": "Carries oxygen.",
+          "explain": "Red blood cells."
+        },
+        {
+          "q": "Anaerobic respiration in yeast produces…",
+          "options": [
+            "Oxygen and water",
+            "Starch",
+            "Ethanol and carbon dioxide",
+            "Lactic acid"
+          ],
+          "answer": 2,
+          "hint": "Fermentation.",
+          "explain": "Ethanol and CO₂."
+        },
+        {
+          "q": "Gaseous exchange in the lungs occurs in the…",
+          "options": [
+            "Diaphragm",
+            "Alveoli",
+            "Trachea",
+            "Bronchi"
+          ],
+          "answer": 1,
+          "hint": "Tiny air sacs.",
+          "explain": "In the alveoli."
+        }
+      ]
     },
     {
       "code": "reproduction",
       "title": "Reproduction",
       "summary": "Reproduction in plants and animals, including human reproduction and development.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Reproduction produces new individuals: asexually (one parent, identical offspring) or sexually (two gametes, variation).",
+        "sections": [
+          {
+            "heading": "Plants",
+            "body": [
+              "Flower parts: sepals, petals, stamens (anther and filament, male), carpel (stigma, style, ovary, female). Pollination transfers pollen from anther to stigma by insects or wind.",
+              "After fertilisation the ovule becomes the seed and the ovary the fruit. Asexual methods: cuttings (cassava), tubers (yam), suckers (banana)."
+            ]
+          },
+          {
+            "heading": "Humans",
+            "body": [
+              "Male: testes make sperm; female: ovaries release eggs about every 28 days. Fertilisation happens in the oviduct; the embryo implants in the uterus.",
+              "The placenta exchanges food, oxygen and waste between mother and fetus. Sexually transmitted infections, including HIV, are prevented by abstinence and protection."
+            ]
+          }
+        ],
+        "example": {
+          "question": "After fertilisation, what does the ovary of a flower become?",
+          "steps": [
+            "The ovule becomes the seed.",
+            "The ovary around it develops into the fruit."
+          ],
+          "answer": "The fruit"
+        },
+        "key_points": [
+          "Stamen is male; carpel is female.",
+          "Ovule → seed; ovary → fruit.",
+          "The placenta links mother and fetus."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The male part of a flower is the…",
+          "options": [
+            "Stamen",
+            "Carpel",
+            "Sepal",
+            "Petal"
+          ],
+          "answer": 0,
+          "hint": "Anther and filament.",
+          "explain": "The stamen."
+        },
+        {
+          "q": "Yam is propagated using…",
+          "options": [
+            "Seeds only",
+            "Suckers",
+            "Spores",
+            "Tubers"
+          ],
+          "answer": 3,
+          "hint": "Underground stem pieces.",
+          "explain": "Yam is grown from tubers."
+        },
+        {
+          "q": "In humans fertilisation normally occurs in the…",
+          "options": [
+            "Ovary",
+            "Vagina",
+            "Oviduct",
+            "Uterus"
+          ],
+          "answer": 2,
+          "hint": "Fallopian tube.",
+          "explain": "In the oviduct."
+        },
+        {
+          "q": "The organ that supplies the fetus with food and oxygen is the…",
+          "options": [
+            "Amnion",
+            "Placenta",
+            "Umbilical cord only",
+            "Uterus wall"
+          ],
+          "answer": 1,
+          "hint": "Exchange organ.",
+          "explain": "The placenta."
+        },
+        {
+          "q": "Transfer of pollen from anther to stigma is…",
+          "options": [
+            "Pollination",
+            "Fertilisation",
+            "Germination",
+            "Dispersal"
+          ],
+          "answer": 0,
+          "hint": "Comes before fertilisation.",
+          "explain": "Pollination."
+        }
+      ]
     },
     {
       "code": "genetics-and-evolution",
       "title": "Genetics and evolution",
       "summary": "Mendel’s laws, inheritance, variation and the theory of evolution.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Genetics explains how characteristics are inherited; evolution explains how species change over time.",
+        "sections": [
+          {
+            "heading": "Mendel and inheritance",
+            "body": [
+              "Genes come in alleles: dominant (A) and recessive (a). Genotype is the allele pair (AA, Aa, aa); phenotype is the visible trait.",
+              "Crossing two heterozygotes (Aa × Aa) gives a 3 : 1 ratio of dominant to recessive phenotypes. Sex: XX female, XY male."
+            ]
+          },
+          {
+            "heading": "Variation and evolution",
+            "body": [
+              "Variation is continuous (height) or discontinuous (blood group). Causes: genes, environment and mutation.",
+              "Darwin’s natural selection: individuals vary, more are born than survive, the best-adapted survive and pass on their genes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two carriers of sickle cell (AS × AS) have a child. What is the chance it is SS?",
+          "steps": [
+            "Gametes from each parent: A or S.",
+            "Offspring: AA, AS, AS, SS → 1 in 4."
+          ],
+          "answer": "1/4 (25%)"
+        },
+        "key_points": [
+          "Dominant alleles mask recessive ones.",
+          "Aa × Aa gives a 3 : 1 ratio.",
+          "Natural selection favours the best adapted."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An organism with two identical alleles (AA) is…",
+          "options": [
+            "Recessive",
+            "A mutant",
+            "Homozygous",
+            "Heterozygous"
+          ],
+          "answer": 2,
+          "hint": "Same alleles.",
+          "explain": "Homozygous."
+        },
+        {
+          "q": "A cross Aa × Aa gives a phenotype ratio of…",
+          "options": [
+            "2 : 1",
+            "3 : 1",
+            "1 : 1",
+            "1 : 2 : 1"
+          ],
+          "answer": 1,
+          "hint": "Dominant to recessive.",
+          "explain": "3 dominant : 1 recessive."
+        },
+        {
+          "q": "Human males have the sex chromosomes…",
+          "options": [
+            "XY",
+            "XX",
+            "YY",
+            "XO"
+          ],
+          "answer": 0,
+          "hint": "Different pair.",
+          "explain": "XY."
+        },
+        {
+          "q": "Blood group is an example of…",
+          "options": [
+            "Continuous variation",
+            "Acquired trait",
+            "Mutation only",
+            "Discontinuous variation"
+          ],
+          "answer": 3,
+          "hint": "Clear categories.",
+          "explain": "It falls into distinct groups."
+        },
+        {
+          "q": "Natural selection was proposed by…",
+          "options": [
+            "Louis Pasteur",
+            "Robert Hooke",
+            "Charles Darwin",
+            "Gregor Mendel"
+          ],
+          "answer": 2,
+          "hint": "On the Origin of Species.",
+          "explain": "Charles Darwin."
+        }
+      ]
     },
     {
       "code": "ecology",
       "title": "Ecology",
       "summary": "Ecosystems, food webs, population, nutrient cycles and conservation.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Ecology studies how organisms interact with each other and with their environment.",
+        "sections": [
+          {
+            "heading": "Ecosystems and feeding",
+            "body": [
+              "An ecosystem is a community plus its physical environment. Producers (plants) make food; consumers eat others; decomposers (bacteria, fungi) break down dead matter.",
+              "Food chain: grass → grasshopper → lizard → hawk. Energy is lost at each step, so pyramids of numbers and energy narrow upwards."
+            ]
+          },
+          {
+            "heading": "Cycles, populations and conservation",
+            "body": [
+              "Carbon cycle (photosynthesis takes CO₂ in; respiration and burning return it); nitrogen cycle (nitrogen-fixing bacteria in legume root nodules, nitrifying and denitrifying bacteria).",
+              "Population size depends on food, space, disease, predators and migration. Conservation: game reserves (Yankari), afforestation, laws against poaching."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In grass → grasshopper → lizard → hawk, which is the secondary consumer?",
+          "steps": [
+            "Grass is the producer; grasshopper the primary consumer.",
+            "The lizard eats the primary consumer."
+          ],
+          "answer": "The lizard"
+        },
+        "key_points": [
+          "Producers, consumers, decomposers.",
+          "Energy decreases along a food chain.",
+          "Legumes fix nitrogen with root bacteria."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Organisms that break down dead matter are…",
+          "options": [
+            "Producers",
+            "Herbivores",
+            "Predators",
+            "Decomposers"
+          ],
+          "answer": 3,
+          "hint": "Bacteria and fungi.",
+          "explain": "Decomposers."
+        },
+        {
+          "q": "In a food chain the producer is usually a…",
+          "options": [
+            "Carnivore",
+            "Decomposer",
+            "Green plant",
+            "Herbivore"
+          ],
+          "answer": 2,
+          "hint": "Makes its own food.",
+          "explain": "Green plants."
+        },
+        {
+          "q": "Nitrogen-fixing bacteria live in the root nodules of…",
+          "options": [
+            "Palms",
+            "Legumes",
+            "Grasses",
+            "Cassava"
+          ],
+          "answer": 1,
+          "hint": "Beans and groundnuts.",
+          "explain": "Legumes."
+        },
+        {
+          "q": "Burning fossil fuels adds which gas to the air?",
+          "options": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Nitrogen",
+            "Argon"
+          ],
+          "answer": 0,
+          "hint": "Carbon cycle.",
+          "explain": "Carbon dioxide."
+        },
+        {
+          "q": "Yankari is an example of…",
+          "options": [
+            "A desert",
+            "A river",
+            "A factory",
+            "A game reserve"
+          ],
+          "answer": 3,
+          "hint": "Conservation area.",
+          "explain": "Yankari Game Reserve in Bauchi State."
+        }
+      ]
     },
     {
       "code": "practical-biology",
       "title": "Practical biology",
       "summary": "Practical skills: microscope work, drawings, specimens and data analysis for the practical paper.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The practical paper tests observation, drawing, measurement and handling data from specimens.",
+        "sections": [
+          {
+            "heading": "The microscope and drawings",
+            "body": [
+              "Magnification = eyepiece × objective (10 × 40 = ×400). Focus with low power first, then high power.",
+              "Drawings: sharp pencil, clean single lines, no shading, label lines ruled and not crossing, a title and the magnification (drawing size ÷ actual size)."
+            ]
+          },
+          {
+            "heading": "Specimens and data",
+            "body": [
+              "Identify specimens by their observable features and state adaptations (e.g. the streamlined body of a fish).",
+              "Present data in tables with units in headings; plot graphs with labelled axes; identify the independent and dependent variables."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A drawing of a leaf is 12 cm long; the real leaf is 4 cm. What is the magnification?",
+          "steps": [
+            "Magnification = drawing size ÷ actual size.",
+            "12 ÷ 4 = 3."
+          ],
+          "answer": "×3"
+        },
+        "key_points": [
+          "Magnification = eyepiece × objective, or drawing ÷ actual.",
+          "Clean lines, ruled labels, no shading.",
+          "Units in table headings; label graph axes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Eyepiece ×10 and objective ×40 give…",
+          "options": [
+            "×30",
+            "×400",
+            "×50",
+            "×4"
+          ],
+          "answer": 1,
+          "hint": "Multiply.",
+          "explain": "10 × 40 = 400."
+        },
+        {
+          "q": "A good biological drawing…",
+          "options": [
+            "Has clean lines and ruled labels",
+            "Is heavily shaded",
+            "Has no title",
+            "Uses colour pens"
+          ],
+          "answer": 0,
+          "hint": "Clarity.",
+          "explain": "Clean lines and ruled labels."
+        },
+        {
+          "q": "Drawing 18 cm, specimen 6 cm. Magnification?",
+          "options": [
+            "×12",
+            "×24",
+            "×108",
+            "×3"
+          ],
+          "answer": 3,
+          "hint": "Divide.",
+          "explain": "18 ÷ 6 = 3."
+        },
+        {
+          "q": "When focusing, you should start with…",
+          "options": [
+            "Oil immersion",
+            "No light",
+            "Low power",
+            "High power"
+          ],
+          "answer": 2,
+          "hint": "Wider view first.",
+          "explain": "Begin with low power."
+        },
+        {
+          "q": "The variable you change in an experiment is the…",
+          "options": [
+            "Constant",
+            "Independent variable",
+            "Dependent variable",
+            "Control"
+          ],
+          "answer": 1,
+          "hint": "You set it.",
+          "explain": "The independent variable."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

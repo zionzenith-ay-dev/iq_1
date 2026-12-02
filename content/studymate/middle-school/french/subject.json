@@ -2,7 +2,7 @@
   "level": "middle-school",
   "subject": "french",
   "title": "French",
-  "status": "outline",
+  "status": "full",
   "summary": "Greetings, numbers and time, family and school, daily routines, food and shopping, and simple writing in French for JSS 1–3.",
   "outcomes": [
     "Greet, introduce yourself and talk about family and school",
@@ -13,48 +13,610 @@
     "BECE (JSCE)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "greetings-and-introductions",
       "title": "Greetings and introductions",
       "summary": "Saying hello and goodbye, introducing yourself and others, and polite phrases.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "French greetings change with the time of day and with how well you know someone.",
+        "sections": [
+          {
+            "heading": "Saying hello and goodbye",
+            "body": [
+              "Bonjour (good morning/hello), Bonsoir (good evening), Salut (hi/bye, to friends), Au revoir (goodbye), À demain (see you tomorrow), Bonne nuit (good night).",
+              "Comment allez-vous ? (How are you? — polite) / Ça va ? (How are things? — friendly). Answer: Ça va bien, merci."
+            ]
+          },
+          {
+            "heading": "Introducing yourself",
+            "body": [
+              "Je m’appelle Ada. (My name is Ada.) J’ai douze ans. (I am twelve.) J’habite à Lagos. (I live in Lagos.) Je suis nigériane / nigérian.",
+              "Polite words: s’il vous plaît (please), merci (thank you), de rien (you’re welcome), excusez-moi (excuse me)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you say “My name is Musa and I am thirteen”?",
+          "steps": [
+            "My name is … = Je m’appelle …",
+            "I am thirteen = J’ai treize ans (French uses “to have” for age)."
+          ],
+          "answer": "Je m’appelle Musa et j’ai treize ans."
+        },
+        "key_points": [
+          "Bonjour by day, bonsoir in the evening.",
+          "Je m’appelle … = My name is …",
+          "Age uses avoir: J’ai … ans."
+        ]
+      },
+      "practice": [
+        {
+          "q": "“Good evening” in French is…",
+          "options": [
+            "Bonjour",
+            "Bonsoir",
+            "Bonne nuit",
+            "Salut"
+          ],
+          "answer": 1,
+          "hint": "Soir means evening.",
+          "explain": "Bonsoir is used in the evening."
+        },
+        {
+          "q": "“Merci” means…",
+          "options": [
+            "Please",
+            "Thank you",
+            "Sorry",
+            "Goodbye"
+          ],
+          "answer": 1,
+          "hint": "You say it after receiving something.",
+          "explain": "Merci = thank you."
+        },
+        {
+          "q": "How do you say “I am twelve years old”?",
+          "options": [
+            "Je suis douze ans",
+            "J’ai douze ans",
+            "Je m’appelle douze",
+            "J’habite douze"
+          ],
+          "answer": 1,
+          "hint": "French uses avoir for age.",
+          "explain": "J’ai douze ans."
+        },
+        {
+          "q": "The polite way to ask “How are you?” is…",
+          "options": [
+            "Ça va ?",
+            "Comment allez-vous ?",
+            "Salut !",
+            "Au revoir"
+          ],
+          "answer": 1,
+          "hint": "Used with adults.",
+          "explain": "Comment allez-vous ? is polite."
+        },
+        {
+          "q": "“J’habite à Abuja” means…",
+          "options": [
+            "I like Abuja",
+            "I live in Abuja",
+            "I am going to Abuja",
+            "I am from Abuja"
+          ],
+          "answer": 1,
+          "hint": "Habiter = to live.",
+          "explain": "J’habite à = I live in."
+        }
+      ]
     },
     {
       "code": "numbers-and-time",
       "title": "Numbers and time",
       "summary": "Numbers, telling the time, days, months and dates.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Numbers, days, months and time are used every day in French conversation.",
+        "sections": [
+          {
+            "heading": "Numbers",
+            "body": [
+              "1–10: un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix. 11–20: onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt.",
+              "Tens: trente (30), quarante (40), cinquante (50), soixante (60), soixante-dix (70), quatre-vingts (80), quatre-vingt-dix (90), cent (100)."
+            ]
+          },
+          {
+            "heading": "Days, months and time",
+            "body": [
+              "Days: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Months: janvier … décembre (no capital letters).",
+              "Quelle heure est-il ? — Il est trois heures (3:00), trois heures et demie (3:30), trois heures et quart (3:15), quatre heures moins le quart (3:45)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say the date “Monday 5 March” in French.",
+          "steps": [
+            "Day: lundi. Number: cinq. Month: mars.",
+            "French puts the article first: le."
+          ],
+          "answer": "Lundi 5 mars (le lundi cinq mars)"
+        },
+        "key_points": [
+          "70 = soixante-dix; 80 = quatre-vingts; 90 = quatre-vingt-dix.",
+          "Days and months take no capital letter.",
+          "Il est … heures = It is … o’clock."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is “quinze”?",
+          "options": [
+            "5",
+            "15",
+            "50",
+            "14"
+          ],
+          "answer": 1,
+          "hint": "Between quatorze and seize.",
+          "explain": "Quinze = 15."
+        },
+        {
+          "q": "80 in French is…",
+          "options": [
+            "huitante",
+            "quatre-vingts",
+            "soixante",
+            "octante"
+          ],
+          "answer": 1,
+          "hint": "Four twenties.",
+          "explain": "Quatre-vingts = 80."
+        },
+        {
+          "q": "“Mercredi” is…",
+          "options": [
+            "Monday",
+            "Wednesday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": 1,
+          "hint": "Mid-week.",
+          "explain": "Mercredi = Wednesday."
+        },
+        {
+          "q": "“Il est deux heures et demie” means…",
+          "options": [
+            "2:00",
+            "2:30",
+            "2:15",
+            "1:30"
+          ],
+          "answer": 1,
+          "hint": "Demie = half.",
+          "explain": "Half past two = 2:30."
+        },
+        {
+          "q": "Which is written correctly in French?",
+          "options": [
+            "Janvier",
+            "janvier",
+            "JANVIER",
+            "January"
+          ],
+          "answer": 1,
+          "hint": "Months are not capitalised.",
+          "explain": "French months take lower case: janvier."
+        }
+      ]
     },
     {
       "code": "family-and-school",
       "title": "Family and school",
       "summary": "Talking about your family, your school, school subjects and the classroom.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Learn to talk about your family and your school life.",
+        "sections": [
+          {
+            "heading": "La famille",
+            "body": [
+              "le père (father), la mère (mother), le frère (brother), la sœur (sister), le grand-père, la grand-mère, l’oncle, la tante, le cousin, la cousine.",
+              "Possessives agree with the noun: mon père, ma mère, mes parents. J’ai deux frères et une sœur."
+            ]
+          },
+          {
+            "heading": "L’école",
+            "body": [
+              "Subjects: les mathématiques, l’anglais, le français, les sciences, l’informatique. Classroom: le livre, le cahier, le stylo, la règle, le tableau.",
+              "J’aime les maths (I like maths). Je n’aime pas … (I don’t like …). Ma matière préférée est …"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Translate: “My sister likes French.”",
+          "steps": [
+            "Sister is feminine: ma sœur.",
+            "Likes = aime; French (subject) = le français."
+          ],
+          "answer": "Ma sœur aime le français."
+        },
+        "key_points": [
+          "mon (masc.), ma (fem.), mes (plural).",
+          "J’aime … / Je n’aime pas …",
+          "Learn subjects with their article."
+        ]
+      },
+      "practice": [
+        {
+          "q": "“La mère” means…",
+          "options": [
+            "Sister",
+            "Mother",
+            "Grandmother",
+            "Aunt"
+          ],
+          "answer": 1,
+          "hint": "Parent.",
+          "explain": "La mère = mother."
+        },
+        {
+          "q": "Choose the correct form: ___ frère",
+          "options": [
+            "ma",
+            "mon",
+            "mes",
+            "me"
+          ],
+          "answer": 1,
+          "hint": "Frère is masculine.",
+          "explain": "Mon frère."
+        },
+        {
+          "q": "“Le cahier” is a…",
+          "options": [
+            "Pen",
+            "Exercise book",
+            "Ruler",
+            "Board"
+          ],
+          "answer": 1,
+          "hint": "You write in it.",
+          "explain": "Le cahier = exercise book."
+        },
+        {
+          "q": "“Je n’aime pas les sciences” means…",
+          "options": [
+            "I like science",
+            "I don’t like science",
+            "I teach science",
+            "I study science"
+          ],
+          "answer": 1,
+          "hint": "Ne … pas = not.",
+          "explain": "It is negative: I don’t like science."
+        },
+        {
+          "q": "Plural of “my” for “parents”:",
+          "options": [
+            "mon parents",
+            "ma parents",
+            "mes parents",
+            "me parents"
+          ],
+          "answer": 2,
+          "hint": "Plural possessive.",
+          "explain": "Mes parents."
+        }
+      ]
     },
     {
       "code": "daily-routines",
       "title": "Daily routines",
       "summary": "Describing your day using common verbs in the present tense.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Describe your day with present-tense verbs, including reflexive verbs.",
+        "sections": [
+          {
+            "heading": "Present tense of -er verbs",
+            "body": [
+              "Parler: je parle, tu parles, il/elle parle, nous parlons, vous parlez, ils/elles parlent.",
+              "Other -er verbs: manger (eat), regarder (watch), écouter (listen), jouer (play), travailler (work)."
+            ]
+          },
+          {
+            "heading": "Reflexive verbs and time words",
+            "body": [
+              "Se lever (to get up): je me lève; se laver (wash): je me lave; s’habiller (dress): je m’habille; se coucher (go to bed): je me couche.",
+              "Time words: d’abord (first), ensuite (then), puis (next), enfin (finally), le matin, l’après-midi, le soir."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write “First I get up at six, then I eat.”",
+          "steps": [
+            "First = d’abord; I get up = je me lève; at six = à six heures.",
+            "Then = ensuite; I eat = je mange."
+          ],
+          "answer": "D’abord je me lève à six heures, ensuite je mange."
+        },
+        "key_points": [
+          "-er verbs: -e, -es, -e, -ons, -ez, -ent.",
+          "Reflexive verbs use me, te, se, nous, vous, se.",
+          "Sequence words: d’abord, ensuite, puis, enfin."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nous ___ (parler) français.",
+          "options": [
+            "parle",
+            "parlons",
+            "parlez",
+            "parlent"
+          ],
+          "answer": 1,
+          "hint": "Nous ending -ons.",
+          "explain": "Nous parlons."
+        },
+        {
+          "q": "“Je me couche” means…",
+          "options": [
+            "I get up",
+            "I go to bed",
+            "I wash",
+            "I eat"
+          ],
+          "answer": 1,
+          "hint": "Coucher = lie down.",
+          "explain": "Je me couche = I go to bed."
+        },
+        {
+          "q": "Ils ___ (jouer) au football.",
+          "options": [
+            "joue",
+            "jouons",
+            "jouent",
+            "jouez"
+          ],
+          "answer": 2,
+          "hint": "Ils ending -ent.",
+          "explain": "Ils jouent."
+        },
+        {
+          "q": "“Enfin” means…",
+          "options": [
+            "First",
+            "Then",
+            "Finally",
+            "Never"
+          ],
+          "answer": 2,
+          "hint": "The last step.",
+          "explain": "Enfin = finally."
+        },
+        {
+          "q": "Which is reflexive?",
+          "options": [
+            "Je mange",
+            "Je m’habille",
+            "Je regarde",
+            "Je travaille"
+          ],
+          "answer": 1,
+          "hint": "It has me/m’.",
+          "explain": "S’habiller is reflexive."
+        }
+      ]
     },
     {
       "code": "food-and-shopping",
       "title": "Food and shopping",
       "summary": "Food and drink, quantities, prices and shopping at the market.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Talk about food and drink, ask for things politely and understand prices.",
+        "sections": [
+          {
+            "heading": "Food and quantities",
+            "body": [
+              "le pain (bread), le riz (rice), le poulet (chicken), le poisson (fish), les fruits, l’eau (water), le jus (juice).",
+              "Partitive articles: du pain, de la viande, de l’eau, des fruits. Quantities: un kilo de, une bouteille de, un paquet de (after quantities use de)."
+            ]
+          },
+          {
+            "heading": "At the market",
+            "body": [
+              "Je voudrais un kilo de tomates, s’il vous plaît. (I would like a kilo of tomatoes, please.)",
+              "C’est combien ? / Ça coûte combien ? (How much is it?) — C’est cinq cents nairas."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ask politely for a bottle of water.",
+          "steps": [
+            "I would like = Je voudrais.",
+            "A bottle of water = une bouteille d’eau (de becomes d’ before a vowel)."
+          ],
+          "answer": "Je voudrais une bouteille d’eau, s’il vous plaît."
+        },
+        "key_points": [
+          "du / de la / de l’ / des = some.",
+          "After a quantity, use de: un kilo de riz.",
+          "Je voudrais … s’il vous plaît; C’est combien ?"
+        ]
+      },
+      "practice": [
+        {
+          "q": "“Le poisson” is…",
+          "options": [
+            "Chicken",
+            "Fish",
+            "Bread",
+            "Rice"
+          ],
+          "answer": 1,
+          "hint": "It swims.",
+          "explain": "Le poisson = fish."
+        },
+        {
+          "q": "I would like some bread: Je voudrais ___ pain.",
+          "options": [
+            "de la",
+            "du",
+            "des",
+            "le"
+          ],
+          "answer": 1,
+          "hint": "Pain is masculine.",
+          "explain": "Du pain."
+        },
+        {
+          "q": "A kilo of rice:",
+          "options": [
+            "un kilo du riz",
+            "un kilo de riz",
+            "un kilo des riz",
+            "un kilo le riz"
+          ],
+          "answer": 1,
+          "hint": "After a quantity, de.",
+          "explain": "Un kilo de riz."
+        },
+        {
+          "q": "“C’est combien ?” means…",
+          "options": [
+            "Where is it?",
+            "How much is it?",
+            "What is it?",
+            "Who is it?"
+          ],
+          "answer": 1,
+          "hint": "Asking a price.",
+          "explain": "It asks the price."
+        },
+        {
+          "q": "Some water:",
+          "options": [
+            "du eau",
+            "de l’eau",
+            "des eau",
+            "de la eau"
+          ],
+          "answer": 1,
+          "hint": "Before a vowel.",
+          "explain": "De l’eau."
+        }
+      ]
     },
     {
       "code": "simple-writing",
       "title": "Simple writing",
       "summary": "Writing short notes, postcards and descriptions in simple French.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Short French writing tasks: notes, postcards and descriptions, with correct greetings, endings and agreement.",
+        "sections": [
+          {
+            "heading": "Notes and postcards",
+            "body": [
+              "Start: Cher Paul, / Chère Amina, (Dear …). End: À bientôt ! Bises, Amitiés, then your name.",
+              "Postcard ideas: where you are (Je suis à Calabar), the weather (Il fait chaud / Il pleut), what you do (Je visite …), how you feel (C’est super !)."
+            ]
+          },
+          {
+            "heading": "Describing people",
+            "body": [
+              "Adjectives agree: il est grand / elle est grande; ils sont petits / elles sont petites.",
+              "Useful adjectives: grand, petit, gentil (gentille), intelligent(e), sympa, drôle."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Start a postcard to your friend Amina and say it is hot.",
+          "steps": [
+            "Amina is female: Chère Amina,",
+            "It is hot = Il fait chaud."
+          ],
+          "answer": "Chère Amina, il fait chaud ici !"
+        },
+        "key_points": [
+          "Cher (m.) / Chère (f.) to begin.",
+          "End with À bientôt, Bises or Amitiés.",
+          "Adjectives agree with the noun."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Dear (to a girl named Bisi):",
+          "options": [
+            "Cher Bisi",
+            "Chère Bisi",
+            "Chers Bisi",
+            "Chères Bisi"
+          ],
+          "answer": 1,
+          "hint": "Feminine form.",
+          "explain": "Chère is used for a female."
+        },
+        {
+          "q": "“Il pleut” means…",
+          "options": [
+            "It is hot",
+            "It is raining",
+            "It is cold",
+            "It is sunny"
+          ],
+          "answer": 1,
+          "hint": "Think umbrella.",
+          "explain": "Il pleut = it is raining."
+        },
+        {
+          "q": "Elle est ___ (intelligent).",
+          "options": [
+            "intelligent",
+            "intelligente",
+            "intelligents",
+            "intelligentes"
+          ],
+          "answer": 1,
+          "hint": "Feminine singular adds -e.",
+          "explain": "Intelligente."
+        },
+        {
+          "q": "A friendly way to end a note:",
+          "options": [
+            "Bonjour",
+            "À bientôt",
+            "Merci beaucoup",
+            "Excusez-moi"
+          ],
+          "answer": 1,
+          "hint": "See you soon.",
+          "explain": "À bientôt = see you soon."
+        },
+        {
+          "q": "Ils sont ___ (petit).",
+          "options": [
+            "petit",
+            "petite",
+            "petits",
+            "petites"
+          ],
+          "answer": 2,
+          "hint": "Masculine plural adds -s.",
+          "explain": "Petits."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

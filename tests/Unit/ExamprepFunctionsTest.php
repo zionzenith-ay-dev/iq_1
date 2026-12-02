@@ -14,21 +14,24 @@ final class ExamprepFunctionsTest extends TestCase
     private const BECE = ['code' => 'bece', 'name' => 'BECE', 'level_code' => 'middle-school'];
     private const CE = ['code' => 'common-entrance', 'name' => 'Common Entrance (NCEE)', 'level_code' => 'elementary'];
     private const JAMB = ['code' => 'jamb-utme', 'name' => 'JAMB UTME (CBT)', 'level_code' => 'high-school'];
+    private const SAT = ['code' => 'sat', 'name' => 'SAT', 'level_code' => 'high-school'];
 
     public function test_mock_subjects_match_level_and_exam_name(): void
     {
-        $this->assertSame(['basic-science', 'civic-education', 'computer-studies', 'english-language', 'mathematics'], array_column(ep_mock_subjects(self::BECE), 'subject'));
+        $this->assertSame(['basic-science', 'basic-technology', 'business-studies', 'civic-education', 'computer-studies', 'english-language', 'french', 'mathematics', 'social-studies'],
+            array_column(ep_mock_subjects(self::BECE), 'subject'), 'every Middle School subject prepares for BECE');
         $this->assertSame(['basic-science-technology', 'english-language', 'mathematics', 'quantitative-reasoning', 'social-studies', 'verbal-reasoning'],
             array_column(ep_mock_subjects(self::CE), 'subject'), 'JSS Mathematics also names Common Entrance but is the wrong level; Creative Arts is not a Common Entrance paper');
-        $this->assertSame([], ep_mock_subjects(self::JAMB), 'no High School subject has lessons yet');
+        $this->assertSame(['biology', 'english-language', 'mathematics'], array_column(ep_mock_subjects(self::JAMB), 'subject'), '"JAMB UTME (CBT)" matches the label "JAMB (UTME)"');
+        $this->assertSame([], ep_mock_subjects(self::SAT), 'no SAT subject has lessons yet');
     }
 
     public function test_blueprint(): void
     {
         $bp = ep_blueprint(self::BECE);
-        $this->assertSame(50, $bp['items'], '10 questions from each of the 5 prepared BECE subjects');
-        $this->assertSame(50, $bp['minutes'], 'one minute per question');
-        $this->assertNull(ep_blueprint(self::JAMB));
+        $this->assertSame(10 * count(ep_mock_subjects(self::BECE)), $bp['items'], '10 questions from each prepared BECE subject');
+        $this->assertSame($bp['items'], $bp['minutes'], 'one minute per question');
+        $this->assertNull(ep_blueprint(self::SAT));
     }
 
     public function test_picked_questions_are_real_and_unique(): void

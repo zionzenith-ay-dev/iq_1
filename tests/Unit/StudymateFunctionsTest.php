@@ -132,6 +132,8 @@ final class StudymateFunctionsTest extends TestCase
         $live = sm_live_subjects();
         $this->assertArrayHasKey('mathematics', $live['elementary']);
         $this->assertArrayHasKey('basic-science', $live['middle-school']);
-        $this->assertArrayNotHasKey('high-school', $live, 'no High School subject has lessons yet');
+        $this->assertArrayHasKey('mathematics', $live['high-school']);
+        $this->assertArrayNotHasKey('physics', $live['high-school'], 'subjects with only described topics are not live');
+        $this->assertArrayNotHasKey('a-level', $live, 'no A-Level subject has lessons yet');
     }
 }

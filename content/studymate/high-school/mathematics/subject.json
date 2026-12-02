@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "mathematics",
   "title": "Mathematics",
-  "status": "outline",
+  "status": "full",
   "summary": "Number, indices and logarithms, algebra, sequences, coordinate geometry, trigonometry, mensuration, statistics and an introduction to vectors and calculus for SSS 1–3.",
   "outcomes": [
     "Solve equations, quadratics and inequalities",
@@ -15,72 +15,1009 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "number-and-numeration",
       "title": "Number and numeration",
       "summary": "Number bases, fractions, decimals, approximation, standard form and modular arithmetic.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Number work underpins every WAEC paper: bases, approximation, standard form and modular arithmetic.",
+        "sections": [
+          {
+            "heading": "Number bases",
+            "body": [
+              "To convert to base 10, multiply each digit by the base raised to its place: 213₄ = 2×16 + 1×4 + 3 = 39.",
+              "To convert from base 10, divide repeatedly by the new base and read the remainders upwards: 13 in base 2 = 1101₂."
+            ]
+          },
+          {
+            "heading": "Approximation, standard form, modular arithmetic",
+            "body": [
+              "Standard form: A × 10ⁿ with 1 ≤ A < 10, e.g. 0.00045 = 4.5 × 10⁻⁴. Significant figures count from the first non-zero digit.",
+              "Modulo arithmetic uses remainders: 17 ≡ 2 (mod 5) because 17 ÷ 5 leaves 2."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Convert 101101₂ to base 10.",
+          "steps": [
+            "Place values from the right: 1, 2, 4, 8, 16, 32.",
+            "32 + 0 + 8 + 4 + 0 + 1 = 45."
+          ],
+          "answer": "45"
+        },
+        "key_points": [
+          "Multiply by powers of the base to get base 10.",
+          "Standard form: 1 ≤ A < 10.",
+          "mod n gives the remainder after dividing by n."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Convert 23₅ to base 10.",
+          "options": [
+            "10",
+            "13",
+            "11",
+            "15"
+          ],
+          "answer": 1,
+          "hint": "2×5 + 3.",
+          "explain": "2×5 + 3 = 13."
+        },
+        {
+          "q": "Write 0.00072 in standard form.",
+          "options": [
+            "7.2 × 10⁻⁴",
+            "72 × 10⁻⁵",
+            "7.2 × 10⁻³",
+            "0.72 × 10⁻³"
+          ],
+          "answer": 0,
+          "hint": "Move the point 4 places.",
+          "explain": "0.00072 = 7.2 × 10⁻⁴."
+        },
+        {
+          "q": "Round 0.004736 to 2 significant figures.",
+          "options": [
+            "0.0048",
+            "0.00474",
+            "0.005",
+            "0.0047"
+          ],
+          "answer": 3,
+          "hint": "Start counting at 4.",
+          "explain": "0.004736 → 0.0047 (next digit 3)."
+        },
+        {
+          "q": "Find 29 (mod 6).",
+          "options": [
+            "3",
+            "2",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Divide by 6.",
+          "explain": "29 = 4×6 + 5."
+        },
+        {
+          "q": "Convert 10 to base 2.",
+          "options": [
+            "0101₂",
+            "1010₂",
+            "1100₂",
+            "1001₂"
+          ],
+          "answer": 1,
+          "hint": "Repeated division by 2.",
+          "explain": "10 = 8 + 2 = 1010₂."
+        }
+      ]
     },
     {
       "code": "indices-and-logarithms",
       "title": "Indices and logarithms",
       "summary": "Laws of indices, logarithms and surds.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Indices, logarithms and surds are three ways of handling powers and roots.",
+        "sections": [
+          {
+            "heading": "Laws of indices",
+            "body": [
+              "aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1; a⁻ⁿ = 1/aⁿ; a^(1/n) = ⁿ√a.",
+              "Example: 8^(2/3) = (∛8)² = 2² = 4."
+            ]
+          },
+          {
+            "heading": "Logarithms and surds",
+            "body": [
+              "log_a x = y means aʸ = x. Laws: log(xy) = log x + log y; log(x/y) = log x − log y; log xⁿ = n log x.",
+              "Surds: √(ab) = √a × √b; rationalise 1/√2 = √2/2."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Simplify log₂ 8 + log₂ 4.",
+          "steps": [
+            "log₂ 8 = 3 because 2³ = 8; log₂ 4 = 2.",
+            "3 + 2 = 5 (or log₂ 32 = 5)."
+          ],
+          "answer": "5"
+        },
+        "key_points": [
+          "Add powers when multiplying; subtract when dividing.",
+          "a⁰ = 1 and a⁻ⁿ = 1/aⁿ.",
+          "log of a product = sum of logs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify 2³ × 2⁴.",
+          "options": [
+            "4⁷",
+            "2¹",
+            "2⁷",
+            "2¹²"
+          ],
+          "answer": 2,
+          "hint": "Add the powers.",
+          "explain": "3 + 4 = 7."
+        },
+        {
+          "q": "Evaluate 27^(2/3).",
+          "options": [
+            "6",
+            "9",
+            "18",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "Cube root first.",
+          "explain": "∛27 = 3; 3² = 9."
+        },
+        {
+          "q": "Evaluate log₃ 81.",
+          "options": [
+            "4",
+            "3",
+            "27",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "3 to what power is 81?",
+          "explain": "3⁴ = 81."
+        },
+        {
+          "q": "Simplify √50.",
+          "options": [
+            "2√5",
+            "25√2",
+            "10√5",
+            "5√2"
+          ],
+          "answer": 3,
+          "hint": "50 = 25 × 2.",
+          "explain": "√25 × √2 = 5√2."
+        },
+        {
+          "q": "Evaluate 5⁻².",
+          "options": [
+            "−10",
+            "25",
+            "1/25",
+            "−25"
+          ],
+          "answer": 2,
+          "hint": "Negative power is a reciprocal.",
+          "explain": "5⁻² = 1/25."
+        }
+      ]
     },
     {
       "code": "algebra-equations-quadratics-inequalities",
       "title": "Algebra: equations, quadratics, inequalities",
       "summary": "Linear, quadratic and simultaneous equations, and inequalities with graphs.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Solving equations and inequalities is the core skill of algebra.",
+        "sections": [
+          {
+            "heading": "Linear and simultaneous equations",
+            "body": [
+              "Solve linear equations by doing the same to both sides. Solve simultaneous equations by substitution or elimination.",
+              "Example: x + y = 7 and x − y = 1 → adding gives 2x = 8, so x = 4 and y = 3."
+            ]
+          },
+          {
+            "heading": "Quadratics and inequalities",
+            "body": [
+              "Solve ax² + bx + c = 0 by factorising, completing the square or the formula x = (−b ± √(b² − 4ac)) / 2a.",
+              "In inequalities, multiplying or dividing by a negative number reverses the sign: −2x > 6 → x < −3."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve x² − 5x + 6 = 0.",
+          "steps": [
+            "Find two numbers that multiply to 6 and add to −5: −2 and −3.",
+            "(x − 2)(x − 3) = 0, so x = 2 or x = 3."
+          ],
+          "answer": "x = 2 or x = 3"
+        },
+        "key_points": [
+          "Do the same to both sides.",
+          "Factorise or use the formula for quadratics.",
+          "Reverse the inequality sign when multiplying or dividing by a negative."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solve 3x − 5 = 16.",
+          "options": [
+            "3",
+            "7",
+            "11/3",
+            "21"
+          ],
+          "answer": 1,
+          "hint": "Add 5, then divide by 3.",
+          "explain": "3x = 21, x = 7."
+        },
+        {
+          "q": "Solve x² − 9 = 0.",
+          "options": [
+            "x = ±3",
+            "x = 3 only",
+            "x = 9",
+            "x = ±9"
+          ],
+          "answer": 0,
+          "hint": "Difference of two squares.",
+          "explain": "(x − 3)(x + 3) = 0."
+        },
+        {
+          "q": "If 2x + y = 10 and x − y = 2, find x.",
+          "options": [
+            "3",
+            "6",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Add the equations.",
+          "explain": "3x = 12, x = 4."
+        },
+        {
+          "q": "Solve −3x ≤ 12.",
+          "options": [
+            "x ≥ 4",
+            "x ≤ 4",
+            "x ≥ −4",
+            "x ≤ −4"
+          ],
+          "answer": 2,
+          "hint": "Divide by −3 and reverse.",
+          "explain": "x ≥ −4."
+        },
+        {
+          "q": "The roots of x² + x − 12 = 0 are…",
+          "options": [
+            "−6 and 2",
+            "3 and −4",
+            "−3 and 4",
+            "6 and −2"
+          ],
+          "answer": 1,
+          "hint": "Multiply to −12, add to 1.",
+          "explain": "(x + 4)(x − 3) = 0."
+        }
+      ]
     },
     {
       "code": "sequences-and-series",
       "title": "Sequences and series",
       "summary": "Arithmetic and geometric progressions and their sums.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A sequence follows a rule. Arithmetic progressions add a common difference; geometric progressions multiply by a common ratio.",
+        "sections": [
+          {
+            "heading": "Arithmetic progression (AP)",
+            "body": [
+              "nth term: Tₙ = a + (n − 1)d. Sum of n terms: Sₙ = n/2 [2a + (n − 1)d].",
+              "Example: 3, 7, 11, … has a = 3, d = 4; T₁₀ = 3 + 9×4 = 39."
+            ]
+          },
+          {
+            "heading": "Geometric progression (GP)",
+            "body": [
+              "nth term: Tₙ = arⁿ⁻¹. Sum: Sₙ = a(rⁿ − 1)/(r − 1) for r > 1. Sum to infinity (|r| < 1): S∞ = a/(1 − r).",
+              "Example: 2, 6, 18, … has a = 2, r = 3; T₅ = 2 × 3⁴ = 162."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the sum of the first 20 terms of 2, 5, 8, …",
+          "steps": [
+            "a = 2, d = 3, n = 20.",
+            "S₂₀ = 20/2 [2×2 + 19×3] = 10 × (4 + 57) = 610."
+          ],
+          "answer": "610"
+        },
+        "key_points": [
+          "AP: Tₙ = a + (n − 1)d.",
+          "GP: Tₙ = arⁿ⁻¹.",
+          "S∞ = a/(1 − r) when |r| < 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The 8th term of 5, 9, 13, … is…",
+          "options": [
+            "33",
+            "37",
+            "29",
+            "32"
+          ],
+          "answer": 0,
+          "hint": "a = 5, d = 4.",
+          "explain": "5 + 7×4 = 33."
+        },
+        {
+          "q": "The common ratio of 3, −6, 12, … is…",
+          "options": [
+            "2",
+            "−3",
+            "3",
+            "−2"
+          ],
+          "answer": 3,
+          "hint": "Divide a term by the one before.",
+          "explain": "−6 ÷ 3 = −2."
+        },
+        {
+          "q": "Sum to infinity of 8, 4, 2, …",
+          "options": [
+            "12",
+            "∞",
+            "16",
+            "14"
+          ],
+          "answer": 2,
+          "hint": "a = 8, r = 1/2.",
+          "explain": "8 ÷ (1 − 1/2) = 16."
+        },
+        {
+          "q": "The 4th term of a GP with a = 5 and r = 2 is…",
+          "options": [
+            "10",
+            "40",
+            "20",
+            "80"
+          ],
+          "answer": 1,
+          "hint": "5 × 2³.",
+          "explain": "5 × 8 = 40."
+        },
+        {
+          "q": "Sum of the first 10 terms of 1, 2, 3, …",
+          "options": [
+            "55",
+            "50",
+            "45",
+            "100"
+          ],
+          "answer": 0,
+          "hint": "n/2 (first + last).",
+          "explain": "10/2 × (1 + 10) = 55."
+        }
+      ]
     },
     {
       "code": "coordinate-geometry",
       "title": "Coordinate geometry",
       "summary": "Gradient, distance, midpoint and the equation of a straight line.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Coordinate geometry describes lines and points with algebra.",
+        "sections": [
+          {
+            "heading": "Gradient, distance and midpoint",
+            "body": [
+              "Gradient m = (y₂ − y₁)/(x₂ − x₁). Distance = √[(x₂ − x₁)² + (y₂ − y₁)²]. Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2)."
+            ]
+          },
+          {
+            "heading": "Equation of a line",
+            "body": [
+              "y = mx + c, where c is the y-intercept. Through (x₁, y₁) with gradient m: y − y₁ = m(x − x₁).",
+              "Parallel lines have equal gradients; perpendicular lines have gradients whose product is −1."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the equation of the line through (1, 2) and (3, 8).",
+          "steps": [
+            "m = (8 − 2)/(3 − 1) = 3.",
+            "y − 2 = 3(x − 1) → y = 3x − 1."
+          ],
+          "answer": "y = 3x − 1"
+        },
+        "key_points": [
+          "m = rise ÷ run.",
+          "y = mx + c.",
+          "Perpendicular gradients multiply to −1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gradient of the line through (2, 3) and (6, 11):",
+          "options": [
+            "4",
+            "1/2",
+            "8",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "(11 − 3)/(6 − 2).",
+          "explain": "8/4 = 2."
+        },
+        {
+          "q": "Distance between (0, 0) and (3, 4):",
+          "options": [
+            "25",
+            "1",
+            "5",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "Pythagoras.",
+          "explain": "√(9 + 16) = 5."
+        },
+        {
+          "q": "Midpoint of (2, 4) and (8, 10):",
+          "options": [
+            "(3, 3)",
+            "(5, 7)",
+            "(6, 6)",
+            "(10, 14)"
+          ],
+          "answer": 1,
+          "hint": "Average each coordinate.",
+          "explain": "((2+8)/2, (4+10)/2) = (5, 7)."
+        },
+        {
+          "q": "The y-intercept of y = 4x − 7 is…",
+          "options": [
+            "−7",
+            "4",
+            "7",
+            "−4"
+          ],
+          "answer": 0,
+          "hint": "c in y = mx + c.",
+          "explain": "c = −7."
+        },
+        {
+          "q": "A line perpendicular to y = 2x + 1 has gradient…",
+          "options": [
+            "2",
+            "1/2",
+            "−2",
+            "−1/2"
+          ],
+          "answer": 3,
+          "hint": "Product of gradients = −1.",
+          "explain": "2 × (−1/2) = −1."
+        }
+      ]
     },
     {
       "code": "trigonometry",
       "title": "Trigonometry",
       "summary": "Trigonometric ratios, bearings, angles of elevation and depression, sine and cosine rules.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Trigonometry links angles and sides of triangles and solves problems on heights, distances and bearings.",
+        "sections": [
+          {
+            "heading": "Ratios",
+            "body": [
+              "SOH CAH TOA: sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.",
+              "Special values: sin 30° = 1/2, cos 60° = 1/2, tan 45° = 1, sin 60° = √3/2."
+            ]
+          },
+          {
+            "heading": "Elevation, bearings, sine and cosine rules",
+            "body": [
+              "Angles of elevation are measured up from the horizontal; depression down from the horizontal. Bearings are measured clockwise from north as three figures (e.g. 045°).",
+              "Sine rule: a/sin A = b/sin B. Cosine rule: a² = b² + c² − 2bc cos A."
+            ]
+          }
+        ],
+        "example": {
+          "question": "From 20 m away, the angle of elevation of a tower top is 45°. How tall is the tower?",
+          "steps": [
+            "tan 45° = height ÷ 20.",
+            "tan 45° = 1, so height = 20 m."
+          ],
+          "answer": "20 m"
+        },
+        "key_points": [
+          "SOH CAH TOA.",
+          "Bearings: clockwise from north, three figures.",
+          "Use the cosine rule with two sides and the included angle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "sin 30° = ?",
+          "options": [
+            "1/2",
+            "√3/2",
+            "1",
+            "0"
+          ],
+          "answer": 0,
+          "hint": "Special angle.",
+          "explain": "sin 30° = 0.5."
+        },
+        {
+          "q": "In a right triangle, opposite = 3 and hypotenuse = 5. sin θ = ?",
+          "options": [
+            "4/5",
+            "3/4",
+            "5/3",
+            "3/5"
+          ],
+          "answer": 3,
+          "hint": "SOH.",
+          "explain": "sin θ = 3/5."
+        },
+        {
+          "q": "A bearing of due east is…",
+          "options": [
+            "270°",
+            "000°",
+            "090°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "Clockwise from north.",
+          "explain": "East is 090°."
+        },
+        {
+          "q": "tan θ = 1 when θ = ?",
+          "options": [
+            "90°",
+            "45°",
+            "30°",
+            "60°"
+          ],
+          "answer": 1,
+          "hint": "Opposite equals adjacent.",
+          "explain": "tan 45° = 1."
+        },
+        {
+          "q": "b = 3, c = 4, A = 90°. Find a.",
+          "options": [
+            "5",
+            "7",
+            "25",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "Cosine rule with cos 90° = 0.",
+          "explain": "a² = 9 + 16 = 25, a = 5."
+        }
+      ]
     },
     {
       "code": "mensuration",
       "title": "Mensuration",
       "summary": "Areas and volumes of plane shapes and solids, arcs, sectors and the earth as a sphere.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Mensuration measures lengths, areas and volumes.",
+        "sections": [
+          {
+            "heading": "Plane shapes, arcs and sectors",
+            "body": [
+              "Circle: area πr², circumference 2πr. Arc length = (θ/360) × 2πr. Sector area = (θ/360) × πr².",
+              "Trapezium area = ½(a + b)h."
+            ]
+          },
+          {
+            "heading": "Solids",
+            "body": [
+              "Cylinder: volume πr²h, curved surface 2πrh. Cone: volume ⅓πr²h, curved surface πrl. Sphere: volume ⁴⁄₃πr³, surface 4πr².",
+              "Prism volume = area of cross-section × length."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the volume of a cylinder of radius 7 cm and height 10 cm (π = 22/7).",
+          "steps": [
+            "V = πr²h = 22/7 × 49 × 10.",
+            "22 × 7 × 10 = 1,540."
+          ],
+          "answer": "1,540 cm³"
+        },
+        "key_points": [
+          "Area of circle πr²; circumference 2πr.",
+          "Arc and sector use θ/360.",
+          "Cone = ⅓ of the cylinder with the same base and height."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Area of a circle of radius 7 cm (π = 22/7):",
+          "options": [
+            "44 cm²",
+            "49 cm²",
+            "308 cm²",
+            "154 cm²"
+          ],
+          "answer": 3,
+          "hint": "πr².",
+          "explain": "22/7 × 49 = 154."
+        },
+        {
+          "q": "Arc length for θ = 90°, r = 14 cm (π = 22/7):",
+          "options": [
+            "88 cm",
+            "11 cm",
+            "22 cm",
+            "44 cm"
+          ],
+          "answer": 2,
+          "hint": "¼ of 2πr.",
+          "explain": "¼ × 2 × 22/7 × 14 = 22."
+        },
+        {
+          "q": "Volume of a cone with r = 3 and h = 7 (π = 22/7):",
+          "options": [
+            "132",
+            "66",
+            "198",
+            "22"
+          ],
+          "answer": 1,
+          "hint": "⅓πr²h.",
+          "explain": "⅓ × 22/7 × 9 × 7 = 66."
+        },
+        {
+          "q": "Surface area of a sphere of radius r:",
+          "options": [
+            "4πr²",
+            "πr²",
+            "⁴⁄₃πr³",
+            "2πr"
+          ],
+          "answer": 0,
+          "hint": "Four great circles.",
+          "explain": "Surface area = 4πr²."
+        },
+        {
+          "q": "Area of a trapezium with parallel sides 6 and 10 and height 4:",
+          "options": [
+            "64",
+            "40",
+            "24",
+            "32"
+          ],
+          "answer": 3,
+          "hint": "½(a + b)h.",
+          "explain": "½ × 16 × 4 = 32."
+        }
+      ]
     },
     {
       "code": "statistics-and-probability",
       "title": "Statistics and probability",
       "summary": "Measures of centre and spread, frequency graphs and probability.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Statistics summarises data; probability measures how likely events are.",
+        "sections": [
+          {
+            "heading": "Measures of centre and spread",
+            "body": [
+              "Mean = sum ÷ number; median = middle value when ordered; mode = most frequent. Range = highest − lowest.",
+              "For grouped data, mean = Σfx ÷ Σf. Variance is the average of squared deviations; standard deviation is its square root."
+            ]
+          },
+          {
+            "heading": "Probability",
+            "body": [
+              "P(event) = favourable outcomes ÷ total outcomes, between 0 and 1. P(not A) = 1 − P(A).",
+              "Independent events: P(A and B) = P(A) × P(B). Mutually exclusive: P(A or B) = P(A) + P(B)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bag has 3 red and 5 blue balls. One is picked. What is P(red)?",
+          "steps": [
+            "Favourable: 3. Total: 8.",
+            "P(red) = 3/8."
+          ],
+          "answer": "3/8"
+        },
+        "key_points": [
+          "Mean, median, mode, range.",
+          "Mean of grouped data = Σfx ÷ Σf.",
+          "P(not A) = 1 − P(A); multiply for independent events."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Mean of 4, 6, 8, 10, 12:",
+          "options": [
+            "10",
+            "40",
+            "8",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Sum ÷ 5.",
+          "explain": "40 ÷ 5 = 8."
+        },
+        {
+          "q": "Median of 3, 9, 4, 7, 5:",
+          "options": [
+            "9",
+            "5",
+            "4",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "Order first.",
+          "explain": "3, 4, 5, 7, 9 → 5."
+        },
+        {
+          "q": "A die is thrown. P(even number) = ?",
+          "options": [
+            "1/2",
+            "1/3",
+            "1/6",
+            "2/3"
+          ],
+          "answer": 0,
+          "hint": "2, 4, 6.",
+          "explain": "3/6 = 1/2."
+        },
+        {
+          "q": "P(rain) = 0.3. P(no rain) = ?",
+          "options": [
+            "0.3",
+            "1.3",
+            "0",
+            "0.7"
+          ],
+          "answer": 3,
+          "hint": "1 − P(rain).",
+          "explain": "1 − 0.3 = 0.7."
+        },
+        {
+          "q": "Two coins are tossed. P(two heads) = ?",
+          "options": [
+            "3/4",
+            "1/3",
+            "1/4",
+            "1/2"
+          ],
+          "answer": 2,
+          "hint": "Independent events.",
+          "explain": "1/2 × 1/2 = 1/4."
+        }
+      ]
     },
     {
       "code": "vectors-and-matrices-intro",
       "title": "Vectors and matrices (intro)",
       "summary": "Introduction to vectors and matrices: addition, scalar multiplication and determinants.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Vectors have size and direction; matrices are tables of numbers used in many calculations.",
+        "sections": [
+          {
+            "heading": "Vectors",
+            "body": [
+              "A column vector (x, y) moves x across and y up. Add vectors by adding components. Magnitude |(x, y)| = √(x² + y²).",
+              "Scalar multiplication: 3(2, −1) = (6, −3)."
+            ]
+          },
+          {
+            "heading": "Matrices",
+            "body": [
+              "Add matrices of the same order element by element. Multiply a matrix by a scalar by multiplying every element.",
+              "Determinant of [[a, b], [c, d]] = ad − bc. A matrix with determinant 0 has no inverse."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the determinant of [[3, 2], [1, 4]].",
+          "steps": [
+            "ad − bc = 3×4 − 2×1.",
+            "12 − 2 = 10."
+          ],
+          "answer": "10"
+        },
+        "key_points": [
+          "Add vectors component by component.",
+          "|(x, y)| = √(x² + y²).",
+          "det = ad − bc."
+        ]
+      },
+      "practice": [
+        {
+          "q": "(2, 3) + (4, −1) = ?",
+          "options": [
+            "(−2, 4)",
+            "(6, 4)",
+            "(6, 2)",
+            "(8, −3)"
+          ],
+          "answer": 2,
+          "hint": "Add components.",
+          "explain": "(2 + 4, 3 − 1)."
+        },
+        {
+          "q": "Magnitude of (6, 8):",
+          "options": [
+            "100",
+            "10",
+            "14",
+            "48"
+          ],
+          "answer": 1,
+          "hint": "Pythagoras.",
+          "explain": "√(36 + 64) = 10."
+        },
+        {
+          "q": "Determinant of [[5, 2], [3, 1]]:",
+          "options": [
+            "−1",
+            "11",
+            "1",
+            "−11"
+          ],
+          "answer": 0,
+          "hint": "ad − bc.",
+          "explain": "5 − 6 = −1."
+        },
+        {
+          "q": "2 × [[1, 0], [3, 2]] = ?",
+          "options": [
+            "[[3, 2], [5, 4]]",
+            "[[2, 0], [3, 2]]",
+            "[[1, 0], [6, 4]]",
+            "[[2, 0], [6, 4]]"
+          ],
+          "answer": 3,
+          "hint": "Multiply every element.",
+          "explain": "Each element doubles."
+        },
+        {
+          "q": "A matrix has no inverse when its determinant is…",
+          "options": [
+            "negative",
+            "positive",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Cannot divide by it.",
+          "explain": "A zero determinant means no inverse."
+        }
+      ]
     },
     {
       "code": "calculus-intro",
       "title": "Calculus (intro)",
       "summary": "Introduction to differentiation and its use for gradients and turning points.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Differentiation finds the rate of change (gradient) of a curve.",
+        "sections": [
+          {
+            "heading": "Differentiating powers",
+            "body": [
+              "If y = axⁿ, then dy/dx = naxⁿ⁻¹. The derivative of a constant is 0.",
+              "Example: y = 3x² + 5x − 4 gives dy/dx = 6x + 5."
+            ]
+          },
+          {
+            "heading": "Gradients and turning points",
+            "body": [
+              "The gradient at a point is dy/dx evaluated there.",
+              "At a turning point dy/dx = 0. Check d²y/dx²: positive → minimum, negative → maximum."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the turning point of y = x² − 6x + 5.",
+          "steps": [
+            "dy/dx = 2x − 6 = 0 → x = 3.",
+            "y = 9 − 18 + 5 = −4. d²y/dx² = 2 > 0, so it is a minimum."
+          ],
+          "answer": "Minimum at (3, −4)"
+        },
+        "key_points": [
+          "d/dx (axⁿ) = naxⁿ⁻¹.",
+          "Turning points where dy/dx = 0.",
+          "Second derivative > 0 means minimum."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If y = x³, dy/dx = ?",
+          "options": [
+            "3x³",
+            "2x³",
+            "3x²",
+            "x²"
+          ],
+          "answer": 2,
+          "hint": "Bring the power down.",
+          "explain": "3x²."
+        },
+        {
+          "q": "Differentiate y = 4x² − 3x + 7.",
+          "options": [
+            "8x",
+            "8x − 3",
+            "8x + 7",
+            "4x − 3"
+          ],
+          "answer": 1,
+          "hint": "Term by term.",
+          "explain": "8x − 3."
+        },
+        {
+          "q": "Gradient of y = x² at x = 5:",
+          "options": [
+            "10",
+            "25",
+            "5",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "dy/dx = 2x.",
+          "explain": "2 × 5 = 10."
+        },
+        {
+          "q": "y = x² − 4x has a turning point at x = ?",
+          "options": [
+            "4",
+            "−2",
+            "0",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "Set 2x − 4 = 0.",
+          "explain": "x = 2."
+        },
+        {
+          "q": "If d²y/dx² < 0 at a turning point, it is a…",
+          "options": [
+            "Point of inflection",
+            "Root",
+            "Maximum",
+            "Minimum"
+          ],
+          "answer": 2,
+          "hint": "Concave down.",
+          "explain": "Negative second derivative → maximum."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

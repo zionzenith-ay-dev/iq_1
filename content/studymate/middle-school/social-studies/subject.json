@@ -2,7 +2,7 @@
   "level": "middle-school",
   "subject": "social-studies",
   "title": "Social Studies",
-  "status": "outline",
+  "status": "full",
   "summary": "Social environment, culture, citizenship and government, social issues, economic activities and national unity for JSS 1–3.",
   "outcomes": [
     "Describe culture, socialisation and the social environment",
@@ -13,48 +13,608 @@
     "BECE (JSCE)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "social-environment",
       "title": "Social environment",
       "summary": "Our physical and social environment and how people adapt to it.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Our environment is everything around us. The physical environment is natural; the social environment is made by people.",
+        "sections": [
+          {
+            "heading": "Physical and social environment",
+            "body": [
+              "Physical: land, rivers, climate, vegetation, soil and minerals. Social: family, school, markets, religious places, roads and laws.",
+              "Nigeria’s vegetation runs from mangrove and rainforest in the south to guinea and Sudan savanna, and Sahel savanna in the far north."
+            ]
+          },
+          {
+            "heading": "Adapting to the environment",
+            "body": [
+              "People adapt how they build, dress, eat and work: houses on stilts in swamps, loose clothes in hot areas, fishing near rivers, cattle rearing in grasslands.",
+              "Human activities such as bush burning, deforestation and dumping refuse damage the environment; tree planting and good waste disposal protect it."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are many houses in the Niger Delta built on stilts?",
+          "steps": [
+            "The area is swampy and floods.",
+            "Stilts keep homes above the water."
+          ],
+          "answer": "To adapt to swampy, flood-prone land"
+        },
+        "key_points": [
+          "Physical environment is natural; social environment is human-made.",
+          "Vegetation zones change from south to north.",
+          "People adapt to and can damage their environment."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is part of the physical environment?",
+          "options": [
+            "Market",
+            "River",
+            "School",
+            "Church"
+          ],
+          "answer": 1,
+          "hint": "Natural feature.",
+          "explain": "A river is natural."
+        },
+        {
+          "q": "Which vegetation zone is found in the far north of Nigeria?",
+          "options": [
+            "Mangrove",
+            "Rainforest",
+            "Sahel savanna",
+            "Guinea savanna"
+          ],
+          "answer": 2,
+          "hint": "Driest zone.",
+          "explain": "Sahel savanna is in the far north."
+        },
+        {
+          "q": "Which activity damages the environment?",
+          "options": [
+            "Tree planting",
+            "Bush burning",
+            "Proper waste disposal",
+            "Recycling"
+          ],
+          "answer": 1,
+          "hint": "Fire destroys plants.",
+          "explain": "Bush burning destroys vegetation and soil."
+        },
+        {
+          "q": "The social environment includes…",
+          "options": [
+            "Climate",
+            "Laws and institutions",
+            "Soil",
+            "Minerals"
+          ],
+          "answer": 1,
+          "hint": "Made by people.",
+          "explain": "Laws and institutions are social."
+        },
+        {
+          "q": "Cattle rearing is common in…",
+          "options": [
+            "Mangrove swamps",
+            "Savanna grasslands",
+            "Rainforests",
+            "Lagoons"
+          ],
+          "answer": 1,
+          "hint": "Grass for grazing.",
+          "explain": "Grasslands provide pasture."
+        }
+      ]
     },
     {
       "code": "culture-and-socialisation",
       "title": "Culture and socialisation",
       "summary": "How culture is passed on through the family, school, religion and media.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Culture is a people’s total way of life. Socialisation is how a person learns that way of life.",
+        "sections": [
+          {
+            "heading": "Culture",
+            "body": [
+              "Material culture: things people make (clothes, tools, houses, food). Non-material culture: beliefs, values, language, music, customs.",
+              "Culture is learned, shared and passed from one generation to the next; it changes over time."
+            ]
+          },
+          {
+            "heading": "Agents of socialisation",
+            "body": [
+              "The family (first and most important), the school, peer groups, religious bodies and the mass media (radio, TV, internet).",
+              "Socialisation teaches roles, rules and values, helping people live together."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is the Yoruba “aso-oke” cloth material or non-material culture?",
+          "steps": [
+            "It is a physical object people make.",
+            "Physical objects are material culture."
+          ],
+          "answer": "Material culture"
+        },
+        "key_points": [
+          "Material vs non-material culture.",
+          "The family is the first agent of socialisation.",
+          "Culture is learned, shared and changes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is non-material culture?",
+          "options": [
+            "Pottery",
+            "Language",
+            "Drums",
+            "Houses"
+          ],
+          "answer": 1,
+          "hint": "Not a physical object.",
+          "explain": "Language is non-material."
+        },
+        {
+          "q": "The first agent of socialisation is the…",
+          "options": [
+            "School",
+            "Family",
+            "Media",
+            "Peer group"
+          ],
+          "answer": 1,
+          "hint": "Where a child starts.",
+          "explain": "The family socialises the child first."
+        },
+        {
+          "q": "Friends of the same age form a…",
+          "options": [
+            "Peer group",
+            "Family",
+            "Government",
+            "Clan"
+          ],
+          "answer": 0,
+          "hint": "Same age.",
+          "explain": "They are a peer group."
+        },
+        {
+          "q": "Culture is passed on through…",
+          "options": [
+            "Learning",
+            "Blood only",
+            "Weather",
+            "Luck"
+          ],
+          "answer": 0,
+          "hint": "It is not inborn.",
+          "explain": "Culture is learned."
+        },
+        {
+          "q": "Radio, TV and the internet are…",
+          "options": [
+            "Mass media",
+            "Peer groups",
+            "Families",
+            "Religious bodies"
+          ],
+          "answer": 0,
+          "hint": "They reach many people.",
+          "explain": "They are mass media."
+        }
+      ]
     },
     {
       "code": "citizenship-and-government",
       "title": "Citizenship and government",
       "summary": "Citizenship, rights and duties, levels of government and how they serve citizens.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "A citizen belongs to a country with rights and duties. Government provides services and keeps order.",
+        "sections": [
+          {
+            "heading": "Citizens",
+            "body": [
+              "Rights include life, freedom of speech and religion, education and fair hearing. Duties include obeying laws, paying taxes, voting and protecting public property."
+            ]
+          },
+          {
+            "heading": "Levels of government",
+            "body": [
+              "Federal (whole country, led by the President), state (led by the Governor) and local government (led by the chairman; 774 in Nigeria).",
+              "Services: federal — defence, foreign affairs, currency; state — secondary schools, state roads; local — markets, primary health care, birth registration."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which level of government registers births and runs local markets?",
+          "steps": [
+            "These are local services close to people.",
+            "They are handled by local government councils."
+          ],
+          "answer": "Local government"
+        },
+        "key_points": [
+          "Rights come with duties.",
+          "Three levels: federal, state, local.",
+          "Each level provides different services."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The head of a state government is the…",
+          "options": [
+            "President",
+            "Governor",
+            "Chairman",
+            "Senator"
+          ],
+          "answer": 1,
+          "hint": "State level.",
+          "explain": "The Governor leads a state."
+        },
+        {
+          "q": "Which is a duty of a citizen?",
+          "options": [
+            "Paying taxes",
+            "Breaking laws",
+            "Destroying property",
+            "Avoiding voting"
+          ],
+          "answer": 0,
+          "hint": "Funds government.",
+          "explain": "Paying taxes is a duty."
+        },
+        {
+          "q": "Defence of the country is the job of the…",
+          "options": [
+            "Local government",
+            "State government",
+            "Federal government",
+            "Market women"
+          ],
+          "answer": 2,
+          "hint": "National matter.",
+          "explain": "Defence is federal."
+        },
+        {
+          "q": "How many local government areas are in Nigeria?",
+          "options": [
+            "36",
+            "774",
+            "109",
+            "360"
+          ],
+          "answer": 1,
+          "hint": "Many hundreds.",
+          "explain": "There are 774."
+        },
+        {
+          "q": "Freedom of religion is a…",
+          "options": [
+            "Duty",
+            "Right",
+            "Tax",
+            "Crime"
+          ],
+          "answer": 1,
+          "hint": "It belongs to every citizen.",
+          "explain": "It is a fundamental right."
+        }
+      ]
     },
     {
       "code": "social-issues",
       "title": "Social issues",
       "summary": "Drug abuse, cultism, examination malpractice, corruption and how to resist them.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Social issues are problems that harm individuals and society. Knowing them helps us resist them.",
+        "sections": [
+          {
+            "heading": "Common social issues",
+            "body": [
+              "Drug abuse (misusing drugs such as tramadol, codeine, cannabis), cultism (secret violent groups), examination malpractice (cheating), and corruption (bribery, fraud, misuse of public money).",
+              "Effects: poor health, violence, school failure, loss of trust, poverty and a bad image for the country."
+            ]
+          },
+          {
+            "heading": "Resisting them",
+            "body": [
+              "Say no, choose good friends, report wrongdoing to trusted adults, join clubs and sports, and keep to values like honesty and hard work.",
+              "Agencies: NDLEA (drugs), EFCC and ICPC (corruption), WAEC/NECO (exam malpractice)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A classmate offers you answers before an exam. What should you do?",
+          "steps": [
+            "Using leaked answers is examination malpractice.",
+            "It can lead to cancelled results or worse."
+          ],
+          "answer": "Refuse and report it to a teacher"
+        },
+        "key_points": [
+          "Drug abuse, cultism, exam malpractice and corruption harm society.",
+          "Say no, choose good friends, report wrongdoing.",
+          "NDLEA, EFCC and ICPC fight these problems."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cheating in an examination is called…",
+          "options": [
+            "Examination malpractice",
+            "Revision",
+            "Group study",
+            "Tutoring"
+          ],
+          "answer": 0,
+          "hint": "Breaking exam rules.",
+          "explain": "It is examination malpractice."
+        },
+        {
+          "q": "Which agency fights financial crimes and corruption?",
+          "options": [
+            "EFCC",
+            "NAFDAC",
+            "FRSC",
+            "NIMET"
+          ],
+          "answer": 0,
+          "hint": "Economic and Financial Crimes.",
+          "explain": "EFCC fights financial crimes."
+        },
+        {
+          "q": "A secret group that uses violence in schools is a…",
+          "options": [
+            "Cult",
+            "Club",
+            "Choir",
+            "Debate team"
+          ],
+          "answer": 0,
+          "hint": "Secret oaths.",
+          "explain": "That describes a cult."
+        },
+        {
+          "q": "Which helps a young person avoid drugs?",
+          "options": [
+            "Bad company",
+            "Joining sports and clubs",
+            "Skipping school",
+            "Hiding problems"
+          ],
+          "answer": 1,
+          "hint": "Positive activities.",
+          "explain": "Healthy activities and good friends help."
+        },
+        {
+          "q": "Giving money to an official to break a rule is…",
+          "options": [
+            "Bribery",
+            "Saving",
+            "Tax",
+            "Charity"
+          ],
+          "answer": 0,
+          "hint": "A form of corruption.",
+          "explain": "That is bribery."
+        }
+      ]
     },
     {
       "code": "economic-activities",
       "title": "Economic activities",
       "summary": "Occupations, production, trade and the role of money in the economy.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Economic activities are what people do to earn a living by producing goods and services.",
+        "sections": [
+          {
+            "heading": "Occupations and production",
+            "body": [
+              "Primary occupations take from nature (farming, fishing, mining); secondary turn raw materials into goods (manufacturing, building); tertiary provide services (trading, teaching, banking, transport).",
+              "Factors of production: land, labour, capital and the entrepreneur."
+            ]
+          },
+          {
+            "heading": "Trade and money",
+            "body": [
+              "Before money, people used trade by barter (exchanging goods directly), which needs a “double coincidence of wants”.",
+              "Money is a medium of exchange, a measure of value, a store of value and a standard of deferred payment."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a bread factory a primary, secondary or tertiary occupation?",
+          "steps": [
+            "It turns flour (raw material) into bread (finished goods).",
+            "Manufacturing is secondary production."
+          ],
+          "answer": "Secondary"
+        },
+        "key_points": [
+          "Primary, secondary and tertiary occupations.",
+          "Land, labour, capital, entrepreneur.",
+          "Money solves the problems of barter."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Fishing is a… occupation",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary",
+            "Domestic"
+          ],
+          "answer": 0,
+          "hint": "It takes from nature.",
+          "explain": "Fishing is primary."
+        },
+        {
+          "q": "Teaching is a… occupation",
+          "options": [
+            "Primary",
+            "Secondary",
+            "Tertiary",
+            "Extractive"
+          ],
+          "answer": 2,
+          "hint": "A service.",
+          "explain": "Teaching provides a service."
+        },
+        {
+          "q": "Exchanging goods for goods is…",
+          "options": [
+            "Barter",
+            "Banking",
+            "Saving",
+            "Taxation"
+          ],
+          "answer": 0,
+          "hint": "No money used.",
+          "explain": "That is barter."
+        },
+        {
+          "q": "Which is a factor of production?",
+          "options": [
+            "Labour",
+            "Profit",
+            "Tax",
+            "Price"
+          ],
+          "answer": 0,
+          "hint": "Human effort.",
+          "explain": "Labour is a factor of production."
+        },
+        {
+          "q": "Money used to buy goods is acting as a…",
+          "options": [
+            "Medium of exchange",
+            "Store of value",
+            "Barter",
+            "Loan"
+          ],
+          "answer": 0,
+          "hint": "It is exchanged.",
+          "explain": "That is money as a medium of exchange."
+        }
+      ]
     },
     {
       "code": "national-unity",
       "title": "National unity",
       "summary": "Symbols of unity, the value of diversity and building peace in Nigeria.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "National unity means people of different groups living and working together as one nation.",
+        "sections": [
+          {
+            "heading": "Symbols and institutions of unity",
+            "body": [
+              "Symbols: the flag, coat of arms, national anthem and pledge. Institutions: NYSC (graduates serve in other states), unity schools, national sports teams, the federal character principle."
+            ]
+          },
+          {
+            "heading": "Diversity and peace",
+            "body": [
+              "Nigeria’s many ethnic groups, languages and religions are a strength when we respect one another.",
+              "Threats to unity: tribalism, religious intolerance and hate speech. Peace-building: dialogue, tolerance, fairness and inter-group friendships."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does the NYSC scheme promote unity?",
+          "steps": [
+            "Corps members serve for a year in states other than their own.",
+            "They learn other cultures and make friends across groups."
+          ],
+          "answer": "By mixing young Nigerians across states and cultures"
+        },
+        "key_points": [
+          "National symbols and institutions unite us.",
+          "Diversity is a strength with respect.",
+          "Tribalism and hate speech threaten unity."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which programme sends graduates to serve in other states?",
+          "options": [
+            "NYSC",
+            "NAFDAC",
+            "INEC",
+            "NDLEA"
+          ],
+          "answer": 0,
+          "hint": "National Youth Service.",
+          "explain": "NYSC promotes unity."
+        },
+        {
+          "q": "Which threatens national unity?",
+          "options": [
+            "Tolerance",
+            "Tribalism",
+            "Dialogue",
+            "Fairness"
+          ],
+          "answer": 1,
+          "hint": "Favouring one’s tribe.",
+          "explain": "Tribalism divides people."
+        },
+        {
+          "q": "Unity schools are…",
+          "options": [
+            "Federal government colleges for students from all states",
+            "Private schools",
+            "Only for one tribe",
+            "Universities"
+          ],
+          "answer": 0,
+          "hint": "Mixed students.",
+          "explain": "They admit students from all states."
+        },
+        {
+          "q": "Respecting other people’s religion shows…",
+          "options": [
+            "Intolerance",
+            "Tolerance",
+            "Hatred",
+            "Tribalism"
+          ],
+          "answer": 1,
+          "hint": "Accepting differences.",
+          "explain": "That is tolerance."
+        },
+        {
+          "q": "Which is a national symbol?",
+          "options": [
+            "The coat of arms",
+            "A football club",
+            "A market",
+            "A bank"
+          ],
+          "answer": 0,
+          "hint": "Official emblem.",
+          "explain": "The coat of arms is a national symbol."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

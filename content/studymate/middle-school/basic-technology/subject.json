@@ -2,7 +2,7 @@
   "level": "middle-school",
   "subject": "basic-technology",
   "title": "Basic Technology",
-  "status": "outline",
+  "status": "full",
   "summary": "Workshop safety, materials, technical drawing, tools and machines, electricity and maintenance for JSS 1–3.",
   "outcomes": [
     "Work safely in a workshop and choose materials for a job",
@@ -13,48 +13,610 @@
     "BECE (JSCE)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "safety-in-workshops",
       "title": "Safety in workshops",
       "summary": "Workshop rules, protective clothing, safety signs and first aid for common accidents.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "A workshop has sharp tools, heavy materials and machines. Rules keep everyone safe.",
+        "sections": [
+          {
+            "heading": "Workshop rules and protective clothing",
+            "body": [
+              "Never run or play in the workshop. Use a tool only after you have been shown how, and only with the teacher present.",
+              "Wear an overall or apron, safety goggles for cutting and grinding, gloves for rough or hot materials, and covered shoes. Tie back long hair and remove loose jewellery."
+            ]
+          },
+          {
+            "heading": "Safety signs and first aid",
+            "body": [
+              "Red circles mean something is forbidden; blue circles are instructions (wear goggles); yellow triangles warn of danger; green signs show safe exits and first aid.",
+              "For a small cut: wash it, press a clean cloth on it and cover it. For a burn: cool it under running water for 10 minutes. Always report every accident to the teacher."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why should you wear goggles when using a grinder?",
+          "steps": [
+            "Grinding throws off tiny hot pieces of metal.",
+            "They can fly into the eyes and cause serious injury."
+          ],
+          "answer": "To protect the eyes from flying particles"
+        },
+        "key_points": [
+          "Follow workshop rules and the teacher’s instructions.",
+          "Wear the right protective clothing.",
+          "Know the safety signs; report every accident."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which item protects your eyes?",
+          "options": [
+            "Apron",
+            "Goggles",
+            "Gloves",
+            "Boots"
+          ],
+          "answer": 1,
+          "hint": "Think of what covers the eyes.",
+          "explain": "Goggles protect the eyes."
+        },
+        {
+          "q": "A blue circular sign means…",
+          "options": [
+            "Danger",
+            "Something you must do",
+            "Fire exit",
+            "Something forbidden"
+          ],
+          "answer": 1,
+          "hint": "Blue = instruction.",
+          "explain": "Blue circles are mandatory instructions."
+        },
+        {
+          "q": "First aid for a small burn is to…",
+          "options": [
+            "Apply oil",
+            "Cool it under running water",
+            "Burst the blister",
+            "Cover with sand"
+          ],
+          "answer": 1,
+          "hint": "Cool it down.",
+          "explain": "Cool a burn under running water for about 10 minutes."
+        },
+        {
+          "q": "Why should long hair be tied back in a workshop?",
+          "options": [
+            "To look neat",
+            "So it is not caught in machines",
+            "To keep cool",
+            "It is not necessary"
+          ],
+          "answer": 1,
+          "hint": "Think of rotating machines.",
+          "explain": "Loose hair can be caught in moving parts."
+        },
+        {
+          "q": "A green sign usually shows…",
+          "options": [
+            "Danger",
+            "A safe exit or first aid",
+            "A ban",
+            "An instruction"
+          ],
+          "answer": 1,
+          "hint": "Green means safe.",
+          "explain": "Green signs show safe conditions like exits and first aid."
+        }
+      ]
     },
     {
       "code": "materials-and-their-uses",
       "title": "Materials and their uses",
       "summary": "Properties and uses of wood, metals, ceramics, plastics and rubber.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Engineers choose a material because of its properties: strength, hardness, weight, cost and how it reacts to heat, water and electricity.",
+        "sections": [
+          {
+            "heading": "Common materials",
+            "body": [
+              "Wood is easy to work and a good insulator; hardwoods (mahogany, iroko) are strong, softwoods (pine) are light. Metals are strong and conduct heat and electricity; ferrous metals contain iron and rust, non-ferrous ones (aluminium, copper) do not.",
+              "Ceramics (clay, porcelain) are hard, heat-resistant and brittle. Plastics are light, waterproof and insulate. Rubber is elastic and waterproof."
+            ]
+          },
+          {
+            "heading": "Matching material to use",
+            "body": [
+              "Electric cables use copper inside (conducts) and plastic outside (insulates). Roofing sheets use aluminium or galvanised iron because they resist rust.",
+              "Car tyres use rubber because it grips the road and absorbs shocks."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are electric wires made of copper covered with plastic?",
+          "steps": [
+            "Copper conducts electricity well.",
+            "Plastic is an insulator, so it stops shocks."
+          ],
+          "answer": "Copper carries current; plastic keeps it safe"
+        },
+        "key_points": [
+          "Ferrous metals contain iron and rust.",
+          "Plastics and rubber insulate and are waterproof.",
+          "Choose a material for its properties."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a ferrous metal?",
+          "options": [
+            "Copper",
+            "Aluminium",
+            "Steel",
+            "Lead"
+          ],
+          "answer": 2,
+          "hint": "Ferrous means it contains iron.",
+          "explain": "Steel is mainly iron."
+        },
+        {
+          "q": "Which material is elastic?",
+          "options": [
+            "Glass",
+            "Rubber",
+            "Clay",
+            "Iron"
+          ],
+          "answer": 1,
+          "hint": "It stretches and returns.",
+          "explain": "Rubber is elastic."
+        },
+        {
+          "q": "Iroko and mahogany are…",
+          "options": [
+            "Softwoods",
+            "Hardwoods",
+            "Plastics",
+            "Metals"
+          ],
+          "answer": 1,
+          "hint": "Strong tropical timbers.",
+          "explain": "They are hardwoods."
+        },
+        {
+          "q": "Why are cooking pot handles made of plastic?",
+          "options": [
+            "It conducts heat",
+            "It is a poor conductor of heat",
+            "It is heavy",
+            "It rusts"
+          ],
+          "answer": 1,
+          "hint": "The hand must stay cool.",
+          "explain": "Plastic insulates against heat."
+        },
+        {
+          "q": "Ceramics are…",
+          "options": [
+            "Soft and bendy",
+            "Hard and brittle",
+            "Magnetic",
+            "Elastic"
+          ],
+          "answer": 1,
+          "hint": "Think of a plate breaking.",
+          "explain": "Ceramics are hard but brittle."
+        }
+      ]
     },
     {
       "code": "technical-drawing-basics",
       "title": "Technical drawing basics",
       "summary": "Drawing instruments, lines, lettering and drawing simple plane figures to scale.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Technical drawing communicates exact shapes and sizes so that anyone can make an object from the drawing.",
+        "sections": [
+          {
+            "heading": "Instruments and lines",
+            "body": [
+              "Instruments: drawing board, T-square, set squares (45° and 30°/60°), compass, protractor, pencils (H for construction, HB for outlines) and eraser.",
+              "Line types: thick continuous outlines, thin construction lines, dashed hidden lines, and chain (long-short) centre lines."
+            ]
+          },
+          {
+            "heading": "Lettering and scale",
+            "body": [
+              "Use neat upright capital letters of equal height.",
+              "A scale shows how drawing size relates to real size. 1:2 means the drawing is half the real size; 2:1 means it is twice the real size."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A table is 1,200 mm long. How long is it on a drawing at scale 1:10?",
+          "steps": [
+            "Scale 1:10 means divide real size by 10.",
+            "1,200 ÷ 10 = 120."
+          ],
+          "answer": "120 mm"
+        },
+        "key_points": [
+          "T-square for horizontal lines; set squares for angles.",
+          "Dashed lines show hidden edges; chain lines show centres.",
+          "Scale 1:n means drawing = real ÷ n."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which instrument draws horizontal lines?",
+          "options": [
+            "Compass",
+            "T-square",
+            "Protractor",
+            "Divider"
+          ],
+          "answer": 1,
+          "hint": "It slides along the board edge.",
+          "explain": "The T-square guides horizontal lines."
+        },
+        {
+          "q": "Hidden edges are shown with…",
+          "options": [
+            "Thick lines",
+            "Dashed lines",
+            "Chain lines",
+            "Wavy lines"
+          ],
+          "answer": 1,
+          "hint": "Short dashes.",
+          "explain": "Hidden details use dashed lines."
+        },
+        {
+          "q": "At scale 1:2, a 100 mm line on the object is drawn…",
+          "options": [
+            "200 mm",
+            "50 mm",
+            "100 mm",
+            "2 mm"
+          ],
+          "answer": 1,
+          "hint": "Half size.",
+          "explain": "100 ÷ 2 = 50 mm."
+        },
+        {
+          "q": "Which instrument draws circles?",
+          "options": [
+            "Compass",
+            "T-square",
+            "Set square",
+            "Ruler"
+          ],
+          "answer": 0,
+          "hint": "It has a point and a pencil.",
+          "explain": "A compass draws circles and arcs."
+        },
+        {
+          "q": "A chain line (long and short dashes) shows…",
+          "options": [
+            "Outlines",
+            "Centre lines",
+            "Hidden edges",
+            "Shading"
+          ],
+          "answer": 1,
+          "hint": "Used for the centre of circles.",
+          "explain": "Chain lines show centres."
+        }
+      ]
     },
     {
       "code": "simple-tools-and-machines",
       "title": "Simple tools and machines",
       "summary": "Hand tools for marking, cutting and joining, and simple machines with their mechanical advantage.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Hand tools mark, cut, shape and join materials. Machines make work easier by changing the size or direction of a force.",
+        "sections": [
+          {
+            "heading": "Hand tools",
+            "body": [
+              "Marking: rule, try square, marking gauge, scriber. Cutting: hand saw, hacksaw (metal), chisel, file. Joining: hammer and nails, screwdriver and screws, glue.",
+              "Holding: vice and G-clamp hold work steady while you cut."
+            ]
+          },
+          {
+            "heading": "Mechanical advantage",
+            "body": [
+              "Mechanical advantage (MA) = load ÷ effort. A lever that lifts a 600 N load with 200 N effort has MA = 3.",
+              "Velocity ratio (VR) = distance moved by effort ÷ distance moved by load. Efficiency = MA ÷ VR × 100%."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A machine lifts a load of 900 N with an effort of 300 N. Its velocity ratio is 4. Find its efficiency.",
+          "steps": [
+            "MA = 900 ÷ 300 = 3.",
+            "Efficiency = MA ÷ VR × 100% = 3 ÷ 4 × 100% = 75%."
+          ],
+          "answer": "75%"
+        },
+        "key_points": [
+          "Choose the right tool for marking, cutting, holding and joining.",
+          "MA = load ÷ effort.",
+          "Efficiency = MA ÷ VR × 100%."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which saw is used to cut metal?",
+          "options": [
+            "Rip saw",
+            "Hacksaw",
+            "Tenon saw",
+            "Coping saw"
+          ],
+          "answer": 1,
+          "hint": "It has a fine blade in a frame.",
+          "explain": "A hacksaw cuts metal."
+        },
+        {
+          "q": "Which tool checks that an edge is at 90°?",
+          "options": [
+            "Try square",
+            "Hammer",
+            "File",
+            "Chisel"
+          ],
+          "answer": 0,
+          "hint": "It is L-shaped.",
+          "explain": "A try square checks right angles."
+        },
+        {
+          "q": "A load of 400 N is moved by an effort of 100 N. MA = ?",
+          "options": [
+            "4",
+            "0.25",
+            "300",
+            "500"
+          ],
+          "answer": 0,
+          "hint": "Load ÷ effort.",
+          "explain": "400 ÷ 100 = 4."
+        },
+        {
+          "q": "MA = 2 and VR = 4. Efficiency = ?",
+          "options": [
+            "50%",
+            "200%",
+            "8%",
+            "25%"
+          ],
+          "answer": 0,
+          "hint": "MA ÷ VR × 100.",
+          "explain": "2 ÷ 4 × 100 = 50%."
+        },
+        {
+          "q": "Which tool holds work firmly on a bench?",
+          "options": [
+            "Vice",
+            "Scriber",
+            "Screwdriver",
+            "Rule"
+          ],
+          "answer": 0,
+          "hint": "It has jaws.",
+          "explain": "A bench vice grips the work."
+        }
+      ]
     },
     {
       "code": "electricity-basics",
       "title": "Electricity basics",
       "summary": "Circuits, conductors and insulators, cells, switches and safe use of electricity at home.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Electricity flows round a complete circuit from a source, through wires and devices, and back.",
+        "sections": [
+          {
+            "heading": "Circuits",
+            "body": [
+              "A simple circuit has a source (cell or battery), conductors (wires), a switch and a load (bulb). An open switch breaks the circuit and the bulb goes off.",
+              "In series, components are in one loop: if one bulb fails, all go off. In parallel, each has its own branch: one can fail while others stay on — houses are wired in parallel."
+            ]
+          },
+          {
+            "heading": "Conductors, insulators and safety",
+            "body": [
+              "Conductors (copper, aluminium) let current pass; insulators (rubber, plastic, dry wood) do not.",
+              "Never touch switches with wet hands, never overload sockets, and use the right fuse. A fuse melts and breaks the circuit when too much current flows."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are houses wired in parallel?",
+          "steps": [
+            "In parallel each appliance has its own branch.",
+            "If one is switched off or fails, the others still work, and each gets the full voltage."
+          ],
+          "answer": "So appliances work independently"
+        },
+        "key_points": [
+          "A circuit must be complete for current to flow.",
+          "Series: one path; parallel: separate branches.",
+          "A fuse protects against too much current."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a good conductor?",
+          "options": [
+            "Rubber",
+            "Copper",
+            "Plastic",
+            "Glass"
+          ],
+          "answer": 1,
+          "hint": "Used inside cables.",
+          "explain": "Copper conducts electricity well."
+        },
+        {
+          "q": "What does a switch do in a circuit?",
+          "options": [
+            "Stores energy",
+            "Opens or closes the circuit",
+            "Measures current",
+            "Changes voltage"
+          ],
+          "answer": 1,
+          "hint": "On and off.",
+          "explain": "A switch makes or breaks the circuit."
+        },
+        {
+          "q": "In a series circuit, if one bulb blows…",
+          "options": [
+            "Others get brighter",
+            "All go off",
+            "Nothing happens",
+            "Only that one goes off"
+          ],
+          "answer": 1,
+          "hint": "There is only one path.",
+          "explain": "The single path is broken, so all go off."
+        },
+        {
+          "q": "A fuse protects a circuit by…",
+          "options": [
+            "Storing charge",
+            "Melting when current is too high",
+            "Increasing voltage",
+            "Cooling wires"
+          ],
+          "answer": 1,
+          "hint": "It has a thin wire.",
+          "explain": "The fuse wire melts and breaks the circuit."
+        },
+        {
+          "q": "Which is unsafe?",
+          "options": [
+            "Dry hands on switches",
+            "Overloading a socket with many plugs",
+            "Using the right fuse",
+            "Switching off before repair"
+          ],
+          "answer": 1,
+          "hint": "Too many appliances on one socket.",
+          "explain": "Overloading can overheat and cause fire."
+        }
+      ]
     },
     {
       "code": "maintenance",
       "title": "Maintenance",
       "summary": "Caring for tools and machines: cleaning, oiling, storing and spotting faults early.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Maintenance keeps tools and machines working safely and makes them last longer.",
+        "sections": [
+          {
+            "heading": "Types of maintenance",
+            "body": [
+              "Preventive maintenance is done regularly before faults appear: cleaning, oiling, tightening and checking. Corrective maintenance repairs a fault after it happens.",
+              "A maintenance schedule lists what to do daily, weekly and monthly."
+            ]
+          },
+          {
+            "heading": "Caring for tools",
+            "body": [
+              "Clean tools after use, oil metal parts to stop rust, keep cutting edges sharp and covered, and store tools in racks.",
+              "Report damaged tools, such as loose hammer heads or frayed cables, and never use them."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A school generator is oiled and its filters checked every month. What kind of maintenance is this?",
+          "steps": [
+            "It is planned and done before a fault appears.",
+            "That is preventive maintenance."
+          ],
+          "answer": "Preventive maintenance"
+        },
+        "key_points": [
+          "Preventive: before faults. Corrective: after faults.",
+          "Clean, oil, sharpen and store tools properly.",
+          "Never use damaged tools."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Oiling a bicycle chain every week is…",
+          "options": [
+            "Corrective maintenance",
+            "Preventive maintenance",
+            "Breakdown",
+            "Design"
+          ],
+          "answer": 1,
+          "hint": "Done before a fault.",
+          "explain": "Regular care is preventive maintenance."
+        },
+        {
+          "q": "Why do we oil metal tools?",
+          "options": [
+            "To make them heavier",
+            "To prevent rust",
+            "To blunt them",
+            "To colour them"
+          ],
+          "answer": 1,
+          "hint": "Iron and moisture.",
+          "explain": "Oil keeps moisture away, preventing rust."
+        },
+        {
+          "q": "Repairing a broken machine is…",
+          "options": [
+            "Preventive maintenance",
+            "Corrective maintenance",
+            "Lubrication",
+            "Storage"
+          ],
+          "answer": 1,
+          "hint": "After the fault.",
+          "explain": "Fixing a fault is corrective maintenance."
+        },
+        {
+          "q": "A hammer with a loose head should be…",
+          "options": [
+            "Used carefully",
+            "Reported and not used",
+            "Thrown at a target",
+            "Painted"
+          ],
+          "answer": 1,
+          "hint": "The head could fly off.",
+          "explain": "Damaged tools must be reported and not used."
+        },
+        {
+          "q": "A maintenance schedule shows…",
+          "options": [
+            "Exam dates",
+            "What to check and when",
+            "Prices of tools",
+            "Workshop rules"
+          ],
+          "answer": 1,
+          "hint": "Daily, weekly, monthly tasks.",
+          "explain": "It lists maintenance tasks and their timing."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

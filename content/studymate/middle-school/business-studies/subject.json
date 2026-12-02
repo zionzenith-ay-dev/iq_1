@@ -2,7 +2,7 @@
   "level": "middle-school",
   "subject": "business-studies",
   "title": "Business Studies",
-  "status": "outline",
+  "status": "full",
   "summary": "Commerce, office practice, book-keeping, keyboarding, consumer education and entrepreneurship for JSS 1–3.",
   "outcomes": [
     "Explain trade, commerce and how an office works",
@@ -13,48 +13,609 @@
     "BECE (JSCE)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "commerce-basics",
       "title": "Commerce basics",
       "summary": "Trade, aids to trade (banking, transport, insurance, advertising) and channels of distribution.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Commerce is all the activities that move goods and services from producers to consumers: trade plus the aids to trade.",
+        "sections": [
+          {
+            "heading": "Trade",
+            "body": [
+              "Home trade happens inside a country: wholesale (buying in bulk from producers) and retail (selling small quantities to consumers). Foreign trade is import, export and entrepôt (re-export)."
+            ]
+          },
+          {
+            "heading": "Aids to trade and distribution",
+            "body": [
+              "Aids to trade: banking (payment and loans), transport (moving goods), insurance (cover against risk), advertising (informing buyers), warehousing (storage) and communication.",
+              "Channels of distribution: producer → wholesaler → retailer → consumer, or shorter: producer → retailer → consumer, or producer → consumer directly."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A cocoa farmer in Ondo sells to a company in the Netherlands. What kind of trade is this?",
+          "steps": [
+            "The goods leave Nigeria for another country.",
+            "Selling abroad is exporting, which is foreign trade."
+          ],
+          "answer": "Export (foreign trade)"
+        },
+        "key_points": [
+          "Commerce = trade + aids to trade.",
+          "Wholesalers buy in bulk; retailers sell to consumers.",
+          "Banking, transport, insurance, advertising, warehousing, communication."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is an aid to trade?",
+          "options": [
+            "Farming",
+            "Insurance",
+            "Mining",
+            "Fishing"
+          ],
+          "answer": 1,
+          "hint": "It supports trade.",
+          "explain": "Insurance protects traders against risk."
+        },
+        {
+          "q": "A trader who buys in large quantities from manufacturers is a…",
+          "options": [
+            "Retailer",
+            "Wholesaler",
+            "Consumer",
+            "Hawker"
+          ],
+          "answer": 1,
+          "hint": "Bulk buying.",
+          "explain": "Wholesalers buy in bulk."
+        },
+        {
+          "q": "Buying goods from another country is called…",
+          "options": [
+            "Export",
+            "Import",
+            "Retail",
+            "Barter"
+          ],
+          "answer": 1,
+          "hint": "Goods come in.",
+          "explain": "Bringing goods in is importing."
+        },
+        {
+          "q": "Which aid to trade stores goods until needed?",
+          "options": [
+            "Warehousing",
+            "Advertising",
+            "Banking",
+            "Transport"
+          ],
+          "answer": 0,
+          "hint": "Storage.",
+          "explain": "Warehousing stores goods."
+        },
+        {
+          "q": "The shortest channel of distribution is…",
+          "options": [
+            "Producer → consumer",
+            "Producer → wholesaler → retailer → consumer",
+            "Wholesaler → retailer",
+            "Retailer → wholesaler"
+          ],
+          "answer": 0,
+          "hint": "No middlemen.",
+          "explain": "Direct selling has no middlemen."
+        }
+      ]
     },
     {
       "code": "office-practice",
       "title": "Office practice",
       "summary": "The office, its departments, office equipment, mail handling and filing.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "An office is where the records and paperwork of an organisation are handled.",
+        "sections": [
+          {
+            "heading": "Departments and equipment",
+            "body": [
+              "Common departments: administration, accounts, sales, purchasing and human resources.",
+              "Office equipment: computers, printers, photocopiers, scanners, telephones, franking machines and shredders."
+            ]
+          },
+          {
+            "heading": "Mail and filing",
+            "body": [
+              "Incoming mail is opened, date-stamped, recorded in the incoming mail register and sent to the right department. Outgoing mail is recorded, stamped or franked, and posted.",
+              "Filing keeps documents safe and easy to find: alphabetical, numerical, geographical, subject and chronological methods."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A clerk files customers’ letters under A, B, C … by surname. Which method is this?",
+          "steps": [
+            "The order follows letters of the alphabet.",
+            "That is alphabetical filing."
+          ],
+          "answer": "Alphabetical filing"
+        },
+        "key_points": [
+          "Departments share the organisation’s work.",
+          "Record incoming and outgoing mail in registers.",
+          "Filing methods: alphabetical, numerical, geographical, subject, chronological."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which department pays salaries and keeps money records?",
+          "options": [
+            "Sales",
+            "Accounts",
+            "Purchasing",
+            "Security"
+          ],
+          "answer": 1,
+          "hint": "It handles money.",
+          "explain": "The accounts department handles finances."
+        },
+        {
+          "q": "A machine that destroys confidential papers is a…",
+          "options": [
+            "Photocopier",
+            "Shredder",
+            "Scanner",
+            "Printer"
+          ],
+          "answer": 1,
+          "hint": "It cuts paper into strips.",
+          "explain": "A shredder destroys documents."
+        },
+        {
+          "q": "Filing by date order is…",
+          "options": [
+            "Alphabetical",
+            "Chronological",
+            "Geographical",
+            "Numerical"
+          ],
+          "answer": 1,
+          "hint": "Chronos means time.",
+          "explain": "Chronological filing is by date."
+        },
+        {
+          "q": "The first thing done to incoming mail is…",
+          "options": [
+            "Throw away envelopes",
+            "Open and date-stamp it",
+            "Frank it",
+            "Shred it"
+          ],
+          "answer": 1,
+          "hint": "Record when it arrived.",
+          "explain": "Incoming mail is opened and date-stamped."
+        },
+        {
+          "q": "Filing by state or region is…",
+          "options": [
+            "Subject",
+            "Geographical",
+            "Numerical",
+            "Alphabetical"
+          ],
+          "answer": 1,
+          "hint": "Geography = places.",
+          "explain": "Geographical filing groups by place."
+        }
+      ]
     },
     {
       "code": "book-keeping",
       "title": "Book-keeping",
       "summary": "Source documents, the cash book and ledger entries for a small business.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Book-keeping records a business’s money in and money out, so the owner knows how the business is doing.",
+        "sections": [
+          {
+            "heading": "Source documents",
+            "body": [
+              "Invoice (bill for goods sold on credit), receipt (proof of payment), credit note (for goods returned), cheque and cash/payment vouchers."
+            ]
+          },
+          {
+            "heading": "Cash book and ledger",
+            "body": [
+              "The cash book records cash received on the debit (left) side and cash paid on the credit (right) side. The balance is the difference.",
+              "In the ledger, each transaction is recorded twice (double entry): one account is debited and another credited by the same amount."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada starts the week with ₦5,000 cash, sells goods for ₦3,000 and pays ₦1,500 for transport. What is her cash balance?",
+          "steps": [
+            "Debit (in): 5,000 + 3,000 = 8,000.",
+            "Credit (out): 1,500.",
+            "Balance = 8,000 − 1,500."
+          ],
+          "answer": "₦6,500"
+        },
+        "key_points": [
+          "Source documents are evidence of transactions.",
+          "Cash book: receipts on the debit side, payments on the credit side.",
+          "Double entry: every debit has an equal credit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A document showing that payment has been received is a…",
+          "options": [
+            "Invoice",
+            "Receipt",
+            "Credit note",
+            "Order"
+          ],
+          "answer": 1,
+          "hint": "Proof of payment.",
+          "explain": "A receipt confirms payment."
+        },
+        {
+          "q": "Cash received is entered on which side of the cash book?",
+          "options": [
+            "Debit",
+            "Credit",
+            "Both",
+            "Neither"
+          ],
+          "answer": 0,
+          "hint": "Money in.",
+          "explain": "Receipts go on the debit side."
+        },
+        {
+          "q": "A document sent when a customer returns goods is a…",
+          "options": [
+            "Receipt",
+            "Credit note",
+            "Cheque",
+            "Invoice"
+          ],
+          "answer": 1,
+          "hint": "It reduces what they owe.",
+          "explain": "A credit note records returned goods."
+        },
+        {
+          "q": "Opening cash ₦2,000; received ₦4,000; paid ₦1,000. Balance?",
+          "options": [
+            "₦7,000",
+            "₦5,000",
+            "₦3,000",
+            "₦6,000"
+          ],
+          "answer": 1,
+          "hint": "In minus out.",
+          "explain": "2,000 + 4,000 − 1,000 = 5,000."
+        },
+        {
+          "q": "Recording every transaction twice is called…",
+          "options": [
+            "Single entry",
+            "Double entry",
+            "Balancing",
+            "Filing"
+          ],
+          "answer": 1,
+          "hint": "Debit and credit.",
+          "explain": "This is the double-entry principle."
+        }
+      ]
     },
     {
       "code": "keyboarding",
       "title": "Keyboarding",
       "summary": "Touch typing: home keys, speed and accuracy, and formatting simple documents.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Keyboarding is touch typing: typing fast and accurately without looking at the keys.",
+        "sections": [
+          {
+            "heading": "Home keys and posture",
+            "body": [
+              "Left fingers rest on A S D F and right on J K L ;. Thumbs work the space bar.",
+              "Sit upright, feet flat, wrists level, eyes on the copy or screen — not on the keyboard."
+            ]
+          },
+          {
+            "heading": "Speed, accuracy and layout",
+            "body": [
+              "Speed is measured in words per minute (wpm): characters typed ÷ 5 ÷ minutes. Accuracy comes first; speed follows practice.",
+              "A typed letter has margins, the date, addresses, salutation, body, complimentary close and signature block."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You typed 1,000 characters in 5 minutes. What is your speed in wpm?",
+          "steps": [
+            "One “word” is 5 characters: 1,000 ÷ 5 = 200 words.",
+            "200 words ÷ 5 minutes = 40."
+          ],
+          "answer": "40 wpm"
+        },
+        "key_points": [
+          "Home row: ASDF and JKL;.",
+          "Eyes on the copy, not the keys.",
+          "wpm = characters ÷ 5 ÷ minutes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which keys are the left-hand home keys?",
+          "options": [
+            "QWER",
+            "ASDF",
+            "ZXCV",
+            "JKL;"
+          ],
+          "answer": 1,
+          "hint": "Middle row, left side.",
+          "explain": "A S D F are the left home keys."
+        },
+        {
+          "q": "The space bar is pressed with the…",
+          "options": [
+            "Little finger",
+            "Thumb",
+            "Index finger",
+            "Palm"
+          ],
+          "answer": 1,
+          "hint": "Below the keys.",
+          "explain": "Thumbs press the space bar."
+        },
+        {
+          "q": "500 characters in 2 minutes = ? wpm",
+          "options": [
+            "50",
+            "100",
+            "250",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "Divide by 5, then by minutes.",
+          "explain": "500 ÷ 5 = 100 words; ÷ 2 = 50 wpm."
+        },
+        {
+          "q": "Good typing posture includes…",
+          "options": [
+            "Looking at the keys",
+            "Feet flat and back straight",
+            "Wrists resting on the desk edge",
+            "Slouching"
+          ],
+          "answer": 1,
+          "hint": "Sit upright.",
+          "explain": "Upright posture prevents strain."
+        },
+        {
+          "q": "When learning to type, you should first aim for…",
+          "options": [
+            "Speed",
+            "Accuracy",
+            "Loud typing",
+            "Using two fingers"
+          ],
+          "answer": 1,
+          "hint": "Errors waste time.",
+          "explain": "Accuracy first, then speed."
+        }
+      ]
     },
     {
       "code": "consumer-education",
       "title": "Consumer education",
       "summary": "Rights and duties of consumers, comparing prices and avoiding fake products.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "A consumer buys goods and services for personal use. Consumer education helps people buy wisely and know their rights.",
+        "sections": [
+          {
+            "heading": "Rights and duties",
+            "body": [
+              "Rights: safety, information, choice, being heard, redress (getting a refund or repair) and education.",
+              "Duties: check expiry dates and labels, keep receipts, use products as instructed and report fake or dangerous goods."
+            ]
+          },
+          {
+            "heading": "Protecting consumers",
+            "body": [
+              "Agencies: NAFDAC (food, drugs, cosmetics), SON (Standards Organisation of Nigeria) and the Federal Competition and Consumer Protection Commission (FCCPC).",
+              "Compare prices and quality before buying, and look for the NAFDAC number on food and drugs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Kemi buys a phone charger that burns out on the first day. Which consumer right lets her ask for a replacement?",
+          "steps": [
+            "The product was faulty.",
+            "Getting a refund, repair or replacement is the right to redress."
+          ],
+          "answer": "The right to redress"
+        },
+        "key_points": [
+          "Consumer rights: safety, information, choice, voice, redress, education.",
+          "Check labels, expiry dates and NAFDAC numbers.",
+          "Keep receipts; report fake products."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which agency controls food and drug quality in Nigeria?",
+          "options": [
+            "NAFDAC",
+            "INEC",
+            "FRSC",
+            "NDLEA"
+          ],
+          "answer": 0,
+          "hint": "Food and Drug.",
+          "explain": "NAFDAC regulates food and drugs."
+        },
+        {
+          "q": "Getting a refund for a faulty product is the right to…",
+          "options": [
+            "Choice",
+            "Redress",
+            "Information",
+            "Safety"
+          ],
+          "answer": 1,
+          "hint": "Putting things right.",
+          "explain": "Redress means compensation or repair."
+        },
+        {
+          "q": "A good consumer habit is to…",
+          "options": [
+            "Ignore expiry dates",
+            "Keep receipts",
+            "Buy without comparing",
+            "Throw away labels"
+          ],
+          "answer": 1,
+          "hint": "Proof of purchase.",
+          "explain": "Receipts help when you need a refund."
+        },
+        {
+          "q": "SON stands for…",
+          "options": [
+            "Standards Organisation of Nigeria",
+            "Society of Nurses",
+            "State Office of News",
+            "Students of Nigeria"
+          ],
+          "answer": 0,
+          "hint": "It sets product standards.",
+          "explain": "SON sets and enforces standards."
+        },
+        {
+          "q": "Being told the ingredients and price of a product is the right to…",
+          "options": [
+            "Information",
+            "Redress",
+            "Be heard",
+            "Safety"
+          ],
+          "answer": 0,
+          "hint": "Knowing facts.",
+          "explain": "That is the right to information."
+        }
+      ]
     },
     {
       "code": "entrepreneurship",
       "title": "Entrepreneurship",
       "summary": "Spotting business opportunities, planning a small enterprise and basic record keeping.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "An entrepreneur spots a need, takes a risk and organises resources to start a business that meets it.",
+        "sections": [
+          {
+            "heading": "Opportunities and qualities",
+            "body": [
+              "Opportunities come from problems people have: no clean water seller near school, phones that need charging, children who need tutoring.",
+              "Good entrepreneurs are creative, hardworking, willing to take careful risks, honest and good with people."
+            ]
+          },
+          {
+            "heading": "Planning and records",
+            "body": [
+              "A simple business plan covers: the product, customers, price, costs, where to sell and how to advertise.",
+              "Profit = sales (revenue) − costs. Keep simple records of every sale and every expense."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Tunde sells 50 cups of zobo at ₦100 each. Ingredients and cups cost ₦3,000. What is his profit?",
+          "steps": [
+            "Sales = 50 × 100 = ₦5,000.",
+            "Profit = 5,000 − 3,000."
+          ],
+          "answer": "₦2,000"
+        },
+        "key_points": [
+          "Business ideas come from people’s needs.",
+          "Profit = revenue − costs.",
+          "Plan before starting; keep records."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An entrepreneur is someone who…",
+          "options": [
+            "Only works for others",
+            "Starts and runs a business, taking risks",
+            "Avoids all risks",
+            "Only buys goods"
+          ],
+          "answer": 1,
+          "hint": "Business owner.",
+          "explain": "Entrepreneurs start businesses and take risks."
+        },
+        {
+          "q": "Sales ₦8,000; costs ₦5,500. Profit?",
+          "options": [
+            "₦13,500",
+            "₦2,500",
+            "₦3,500",
+            "₦5,500"
+          ],
+          "answer": 1,
+          "hint": "Sales minus costs.",
+          "explain": "8,000 − 5,500 = 2,500."
+        },
+        {
+          "q": "A good source of business ideas is…",
+          "options": [
+            "People’s problems and needs",
+            "Copying a busy shop next door",
+            "Ignoring customers",
+            "Guessing"
+          ],
+          "answer": 0,
+          "hint": "Meet a need.",
+          "explain": "Solving real needs creates opportunities."
+        },
+        {
+          "q": "Which is part of a simple business plan?",
+          "options": [
+            "Target customers",
+            "Favourite colour",
+            "Football team",
+            "Holiday plans"
+          ],
+          "answer": 0,
+          "hint": "Who will buy?",
+          "explain": "A plan identifies the customers."
+        },
+        {
+          "q": "Why keep business records?",
+          "options": [
+            "To know if you are making profit",
+            "To waste paper",
+            "Because it is fun",
+            "To hide money"
+          ],
+          "answer": 0,
+          "hint": "Track money.",
+          "explain": "Records show profit or loss."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

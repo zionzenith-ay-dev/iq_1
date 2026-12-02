@@ -37,10 +37,14 @@ const EP_NEARLY_PCT = 50;
 function ep_mock_subjects(array $exam): array
 {
     $out = [];
-    $short = strtolower(trim((string) preg_replace('/\s*\(.*$/', '', (string) $exam['name'])));
+    // Compare letters and digits only, either way round: "WAEC WASSCE" matches "WAEC (WASSCE)", "NECO SSCE" matches
+    // "NECO", "JAMB UTME (CBT)" matches "JAMB (UTME)", "Common Entrance (NCEE)" matches "Common Entrance".
+    $norm = fn (string $s): string => (string) preg_replace('/[^a-z0-9]/', '', strtolower($s));
+    $short = $norm((string) preg_replace('/\s*\(.*$/', '', (string) $exam['name']));
     foreach (sm_live_subjects()[$exam['level_code']] ?? [] as $code => $title) {
         foreach (sm_subject($exam['level_code'], $code)['exams'] ?? [] as $label) {
-            if ($short !== '' && str_starts_with(strtolower((string) $label), $short)) {
+            $l = $norm((string) preg_replace('/\s*\(.*$/', '', (string) $label)) ?: $norm((string) $label);
+            if ($short !== '' && $l !== '' && (str_starts_with($l, $short) || str_starts_with($short, $l))) {
                 $out[] = ['level' => $exam['level_code'], 'subject' => $code, 'title' => $title];
                 break;
             }

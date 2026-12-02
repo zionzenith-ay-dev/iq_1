@@ -316,6 +316,27 @@
 
 ---
 
+#### PL-033 — PR description updated; more courses and subjects
+
+**Prompt (verbatim):**
+
+> yes, update the PR description . Then ensure you add more courses and subjects for the content scope to increase for more reliable usage even at the current dev stage
+
+**Interpretation and assumptions**
+- **PR description:** rewritten to cover everything since Stage 3: content, eTutor, IQSkool Academy classes, the Olympiad inside MindGames, and the CI time limits.
+- **More content for reliable use now:**
+  - The remaining 4 Middle School subjects (Basic Technology, Business Studies, French, Social Studies), so every Middle School subject is complete.
+  - The four most-taken High School exam subjects (Mathematics, English Language, Biology, Civic Education).
+  - Two more Pro TechKids courses (App Design, Digital Marketing).
+  - Each topic has a lesson and 5 practice questions with hints; each module has lessons, a challenge and a quiz.
+  - Answer positions are spread across options so they can't be guessed.
+- **Bug found:** High School subjects never fed WAEC, NECO or JAMB mocks, because exam names and subject labels were spelled differently. Matching now ignores punctuation, and mock-size tests read the size from the blueprint, so adding content no longer breaks them.
+
+**Verification:**
+- Content validation and PHPUnit.
+- PHP journeys, Playwright and smoke tests.
+- Accessibility, the architecture check, lint and every generated-doc check.
+
 #### PL-032 — Direct plans kept, IQSkool Academy default classes, no repeated features, Olympiad inside MindGames
 
 **Prompt (verbatim):**
