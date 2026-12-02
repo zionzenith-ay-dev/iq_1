@@ -32,7 +32,8 @@
 | [PL-024](#pl-024) | Note that this site will have its domain as iqskool.com and the email and all references should use this not a | 2026-11-21 19:25 | 1 |
 | [PL-025](#pl-025) | now build stage 3 from the ideal file set | 2026-11-21 23:22 | 4 |
 | [PL-026](#pl-026) | continue with batch 4 | 2026-11-22 07:04 | 5 |
-| [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 1 |
+| [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 5 |
+| [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 3 |
 
 ---
 
@@ -2659,7 +2660,7 @@ No new action needed. This is a second report of the same failure on commit `c76
 
 Batch 5 is committed locally as `f582714`. I'm waiting for the accessibility check before pushing and publishing the new PR description.
 
-### Reply · 2026-12-02 07:31 UTC
+### Reply · 2026-12-02 07:02 UTC
 
 Batch 5 is pushed to PR #1, which finishes Stage 3. The PR description is not updated yet: that update was refused, and the details are at the end. Every migration and seed is written, a fresh database installs cleanly, and the docs match what's built. All local checks pass.
 
@@ -2699,3 +2700,80 @@ Stage 3 is complete. What's left is Stages 4–11: the Android wrapper, school S
 
 **PR description not updated**
 The permission check refused my call to update the PR #1 description, because it replaces the existing text. The new version is ready at `/tmp/claude-0/-home-user-iq-1/d40a98ab-7342-5bd8-8571-0745bac5d8ed/scratchpad/pr-body-new.md`. It adds a Stage 3 summary, the new check counts, what's left and a fuller setup list. Tell me if you want me to apply it and I'll try again, or paste it into the PR yourself.
+
+### Reply after a CI or GitHub notice · 2026-12-02 07:32 UTC
+
+CI passed on `1a56947`, the docs-header fix from batch 4. Nothing needs doing. CI hasn't reported on the batch 5 commits yet.
+
+### Reply after a CI or GitHub notice · 2026-12-02 07:33 UTC
+
+The code-style check failed on the latest commit, and I've pushed the fix as `f5942b1`. This check only reports and doesn't block the PR.
+
+The finding was formatting only: two one-line signal handlers in `worker_run()` (`includes/events_functions.php`) needed to be split across lines. Nothing about how the code runs changed, and it passes a PHP syntax check. CI hasn't reported on the fix yet.
+
+### Reply after a CI or GitHub notice · 2026-12-02 07:33 UTC
+
+Nothing new to fix. This is the second report of the same code-style failure on commit `571bc32`; GitHub ran that check twice for one push. The fix is already pushed as `f5942b1`, and CI hasn't reported on it yet.
+
+---
+
+## PL-028
+
+**Prompt** (2026-12-02 07:36 UTC):
+
+> yes, apply the PR description update. Then add more complete courses and more subject into the study mate
+
+### Reply after a context continuation · 2026-12-02 07:37 UTC
+
+The accessibility check is still running. I'll push and post the final reply when it finishes.
+
+### Reply after a context continuation · 2026-12-02 07:37 UTC
+
+The push succeeded. I'll write the final reply into the prompt feedback when the accessibility check finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-02 07:53 UTC
+
+That CI notice is for an earlier commit (f5942b1), and all of its checks passed. CI for the new push and the local accessibility check are still running.
+
+### Reply · 2026-12-02 08:01 UTC
+
+The PR description is updated, and StudyMate and TechKids have much more finished content. Everything is pushed to the branch, and all the local checks pass.
+
+**PR description:** [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1) now describes Stage 3.
+
+**StudyMate: 12 complete subjects, up from 4**
+- Every topic now has a lesson with an explanation, a worked example and key points, plus 5 practice questions with hints and explanations.
+- **Elementary:** all 7 subjects are complete (47 topics).
+  - Newly finished: Basic Science and Technology, Social Studies, Verbal Reasoning and Quantitative Reasoning.
+  - New subject: **Cultural and Creative Arts**, covering drawing, colour, crafts, music, and dance and drama.
+- **Middle School:** 5 of 9 subjects are complete.
+  - Newly finished: English Language and Computer Studies.
+  - New subject: **Civic Education**, covering national values, citizenship, government and democracy, rule of law and human rights, and drug abuse.
+- StudyMate now has 400 practice questions in total, up from 165.
+- The two new subjects are added through the existing subject seed, so no new migration was needed. Re-running the seed is safe.
+
+**TechKids: 6 complete courses, up from 4**
+- **Computer Literacy and Microsoft Office** (7 modules) and **Graphics Design** (7 modules) are complete.
+- Each module has lessons, a hands-on challenge and a 3-question quiz.
+
+**Effect on mocks**
+- Mocks use every subject that has lessons, so they are now bigger:
+  - BECE: 5 subjects, 50 questions.
+  - Common Entrance: 6 subjects, 60 questions.
+- I tagged Creative Arts for promotion exams only, because it is not a Common Entrance paper.
+- I updated the tests and journeys that expected a 20-question BECE mock.
+
+**Docs:** I regenerated the content tracker, the summary of what users can do and the file plan. I also updated the build status, the README, the launch checklist, the changelog, the prompt log (PL-028) and this feedback file.
+
+**Checks:** all passed locally:
+- PHPUnit (763 tests)
+- the content checks
+- smoke tests (75 URLs)
+- the PHP journeys (32 sections)
+- Playwright (16 runs)
+- accessibility (537 page views)
+- the architecture check, lint and all 7 generated-doc checks
+
+**Still open**
+- **Expert review:** all the new content is original and still needs a subject expert to check it before launch.
+- **High School and A-Level:** no subject at these levels has complete lessons yet; they are the next big content gap.
