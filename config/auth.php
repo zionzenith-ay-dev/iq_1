@@ -19,6 +19,9 @@ return [
     'rate_limit_scale' => env('APP_ENV', 'production') === 'local' ? 10 : 1,   // looser limits for local testing only
     'token_ttl' => ['verify_email' => 86400, 'reset_password' => 1800, 'guardian_consent' => 7 * 86400],
     'staff_2fa_required' => env('STAFF_2FA_REQUIRED', '1') === '1',
+    // Demo one-click sign-in (/dev/login) for the seeded @demo.iqskool.com accounts only: on by default on local
+    // machines, opt-in on staging (DEMO_QUICK_LOGIN=1), and always off in production whatever the variable says.
+    'demo_quick_login' => env('APP_ENV', 'production') !== 'production' && (((string) env('DEMO_QUICK_LOGIN', '')) ?: (env('APP_ENV', 'production') === 'local' ? '1' : '0')) === '1',
     'session_idle_minutes' => ['staff' => 30, 'default' => 720, 'child' => 60],
     // Child login (step 0.7b): children under 13 sign in on a guardian-trusted device with a PIN or picture password.
     'child' => [

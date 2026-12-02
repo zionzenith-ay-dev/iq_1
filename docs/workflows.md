@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (67)
+### Public, sign-in and checkout (68)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -93,6 +93,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/courses` | parent, teacher, tutor, school | Course catalogue: EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours |
 | ✅ | `/courses/course` | parent, teacher, tutor, school | Course page: outcomes, lessons with progress, enrol or continue, certificate |
 | ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
+| ✅ | `/dev/login` | public | DEMO one-click sign-in: local and staging only |
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |

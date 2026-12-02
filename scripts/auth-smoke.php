@@ -1431,6 +1431,9 @@ submit('/learn/studymate/helper?subject=basic-science&topic=' . $htopic, '/handl
 $hc = get('/learn/studymate/helper?subject=basic-science&topic=' . $htopic)['body'];
 check('a question gets a guided reply and personal details are removed', str_contains($hc, 'What do you think the next step is?') || str_contains($hc, 'Which part feels tricky?'));
 check('…and the email address never reaches the conversation', !str_contains($hc, 'tolu@example.com') && str_contains($hc, '[email removed]'));
+// Test only: remove this script's projects from earlier runs, so the 50-project limit is never reached on a reused database.
+db_exec("DELETE FROM tk_portfolio_items WHERE learner_id = ? AND ref IN (SELECT CONCAT('lab:', id) FROM tk_lab_runs WHERE learner_id = ? AND title LIKE 'Smoke % page')", [$tolu['id'], $tolu['id']]);
+db_exec("DELETE FROM tk_lab_runs WHERE learner_id = ? AND title LIKE 'Smoke % page'", [$tolu['id']]);
 submit('/learn/techkids/lab?new=1', '/handlers/tk-lab-save', ['action' => 'save', 'title' => "Smoke $run page", 'html' => '<h1>Hi</h1><script>alert(1)</script><style>h1{color:green}</style>']);
 $labp = db_one('SELECT id FROM tk_lab_runs WHERE learner_id = ? AND title = ?', [$tolu['id'], "Smoke $run page"]);
 $pv = get('/learn/techkids/lab-preview?id=' . ($labp['id'] ?? ''));
@@ -1981,6 +1984,52 @@ if (paystack_mode() === 'mock') {
     check('the MindGames hub leads with the Olympiad and links every game', str_contains($hub = get('/play')['body'], 'The IQSkool Olympiad') && str_contains($hub, 'href="/learn/olympiad"')
         && str_contains($hub, 'href="/play/qcode"') && !str_contains($hub, 'Coming with'));
     check('the public MindGames page includes the Olympiad', str_contains(get('/mindgames')['body'], 'href="/olympiad"') && str_contains(get('/olympiad')['body'], 'href="/mindgames"'));
+}
+
+// 35. Demo one-click sign-in for every demo account, and the two Paystack demo families (local and staging only)
+if (demo_quick_login_enabled()) {
+    echo "Demo one-click sign-in and Paystack demo families\n";
+    fresh_session();
+    $dl = get('/dev/login')['body'];
+    check('the demo sign-in page lists every role, the children and the Paystack families', str_contains($dl, 'admin@demo.iqskool.com') && str_contains($dl, 'learner@demo.iqskool.com')
+        && str_contains($dl, 'Chioma Okafor') && str_contains($dl, 'Ibrahim Bello') && str_contains($dl, 'Kemi') && str_contains($dl, 'name="_csrf"'));
+    $bad = [];
+    foreach (demo_accounts()['adults'] as $a) {
+        fresh_session();
+        get('/dev/login');
+        $r = submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => $a['email']]);
+        $home = (string) $r['location'];
+        if (!str_starts_with($home, '/') || str_starts_with($home, '/2fa') || str_starts_with($home, '/login') || get($home)['status'] !== 200) {
+            $bad[] = $a['email'] . ' → ' . $home;
+        }
+    }
+    check('every demo account signs in with one click and opens its home (staff without a 2FA code)', $bad === [], implode(', ', $bad));
+    fresh_session();
+    get('/dev/login');
+    submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => 'admin@demo.iqskool.com']);
+    check('a demo staff session reaches staff pages', get('/admin/users')['status'] === 200);
+    fresh_session();
+    get('/dev/login');
+    $r = submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => $parent]);
+    check('a non-demo account cannot use one-click sign-in', $r['location'] === '/dev/login' && get('/learn')['location'] !== null);
+    $kemi = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Kemi' AND user_id IS NULL")['id'] ?? '';
+    fresh_session();
+    get('/dev/login');
+    $r = submit('/dev/login', '/dev/login', ['kind' => 'child', 'id' => $kemi]);
+    check('a demo child signs in to the learner home', $r['location'] === '/learn' && str_contains(get('/learn')['body'], 'Kemi'));
+    if (paystack_mode() === 'mock') {
+        foreach (DEMO_PAY_FAMILIES as $email => $f) {
+            fresh_session();
+            get('/dev/login');
+            $r = submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => $email, 'pay' => $email]);
+            $child = db_one('SELECT p.id FROM prf_learner_profiles p JOIN prf_guardian_links g ON g.learner_id = p.id JOIN acc_users u ON u.id = g.guardian_user_id WHERE u.email = ?', [$email])['id'];
+            $co = (string) $r['location'];
+            $pay = submit($co, '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$child]]);
+            pay_redirect($pay['location']);
+            check("Paystack demo: {$f['parent']} pays for Pro and {$f['child']} gets it", str_starts_with($co, '/checkout?type=plan&code=plan.pro') && learner_plan($child)['tier'] === 'pro'
+                && class_default_for($child)['id'] === class_default_id('pro', sm_level_for_band(db_one('SELECT band FROM prf_learner_profiles WHERE id = ?', [$child])['band'])));
+        }
+    }
 }
 
 $crashes = crash_count() - $crashesBefore;

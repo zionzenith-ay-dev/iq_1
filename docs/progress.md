@@ -53,3 +53,142 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - **Full:** a catalogue of eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
 
 **Every module:** all content needs a subject expert to review it before launch.
+
+## Courses and subjects (simple list)
+
+✅ = complete (lessons and practice ready to use) · 📝 = topics described, lessons coming. Counts and topic-level detail: [content-tracker.md](./content-tracker.md).
+
+### StudyMate subjects
+
+**Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete
+- ✅ Basic Science and Technology (8 topics)
+- ✅ Cultural and Creative Arts (5 topics)
+- ✅ English Language (8 topics)
+- ✅ Mathematics (9 topics)
+- ✅ Quantitative Reasoning (5 topics)
+- ✅ Social Studies (6 topics)
+- ✅ Verbal Reasoning (6 topics)
+
+**Middle School (JSS 1–3, ages 11–14)** — 9 of 9 complete
+- ✅ Basic Science (7 topics)
+- ✅ Basic Technology (6 topics)
+- ✅ Business Studies (6 topics)
+- ✅ Civic Education (5 topics)
+- ✅ Computer Studies (6 topics)
+- ✅ English Language (6 topics)
+- ✅ French (6 topics)
+- ✅ Mathematics (9 topics)
+- ✅ Social Studies (6 topics)
+
+**High School (SSS 1–3, ages 14–18)** — 4 of 14 complete
+- ✅ Biology (8 topics)
+- ✅ Civic Education (6 topics)
+- ✅ English Language (6 topics)
+- ✅ Mathematics (10 topics)
+- 📝 Agricultural Science (6 topics)
+- 📝 Chemistry (8 topics)
+- 📝 Computer Science (7 topics)
+- 📝 Economics (8 topics)
+- 📝 Financial Accounting (6 topics)
+- 📝 Further Mathematics (8 topics)
+- 📝 Geography (6 topics)
+- 📝 Government (6 topics)
+- 📝 Literature in English (6 topics)
+- 📝 Physics (7 topics)
+
+**A-Level (ages 16–18)** — 0 of 8 complete
+- 📝 Biology (7 topics)
+- 📝 Chemistry (5 topics)
+- 📝 Computer Science (7 topics)
+- 📝 Economics (5 topics)
+- 📝 English Literature (6 topics)
+- 📝 Further Mathematics (5 topics)
+- 📝 Mathematics (5 topics)
+- 📝 Physics (7 topics)
+
+### TechKids courses
+
+8 of 23 complete.
+
+**Pro plan**
+- ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
+- ✅ Computer Literacy and Microsoft Office (ages 8–18, 7 modules)
+- ✅ Data Analysis (ages 12–18, 7 modules)
+- ✅ Digital Marketing for Young Entrepreneurs (ages 14–18, 7 modules)
+- ✅ Graphics Design (ages 10–18, 7 modules)
+- ✅ Python Programming (ages 9–18, 8 modules)
+- ✅ Scratch Programming (ages 5–11, 6 modules)
+- ✅ Web Design and Development (ages 10–18, 8 modules)
+- 📝 Business Development and Entrepreneurship (ages 14–18, 8 modules)
+- 📝 Media Production (video, audio, animation) (ages 12–18, 7 modules)
+- 📝 Project Management (ages 13–18, 7 modules)
+
+**Elite plan**
+- 📝 Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
+- 📝 Computer Networking (ages 13–18, 8 modules)
+- 📝 Game Development (ages 12–18, 7 modules)
+- 📝 IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
+- 📝 Java Programming (ages 13–18, 8 modules)
+- 📝 Mobile App Development (ages 13–18, 7 modules)
+
+**Genius plan**
+- 📝 AI Engineering (ages 15–18, 8 modules)
+- 📝 Cloud Computing (ages 15–18, 8 modules)
+- 📝 Cybersecurity (ages 14–18, 8 modules)
+- 📝 Data Science (ages 15–18, 8 modules)
+- 📝 System Administration (Linux and servers) (ages 15–18, 7 modules)
+- 📝 Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
+
+### EdNet courses (adults)
+
+17 of 20 complete.
+
+- ✅ Assessment for Learning and Smarter Marking
+- ✅ Classroom Management Essentials
+- ✅ Effective Management Essentials
+- ✅ Effective School Leadership
+- ✅ Inclusive Classroom Strategies
+- ✅ Lesson Planning that Works
+- ✅ Online Safety and Screen Time for Families
+- ✅ Positive Discipline at Home
+- ✅ Running a Safe and Caring Children's Home
+- ✅ Safeguarding Essentials for Educators and Carers
+- ✅ School Operations and Finance Basics
+- ✅ Staff Appraisal and Development
+- ✅ Supporting Children with Autism and ADHD
+- ✅ Supporting Your Child's Learning at Home
+- ✅ Teacher Productivity: Plan, Prioritise and Protect Your Time
+- ✅ Trauma-Informed Care for Children
+- ✅ Understanding Special Educational Needs (SEN)
+- 📝 AI in the Classroom, Safely
+- 📝 Differentiated Instruction in Large Classes
+- 📝 Teaching Coding with Confidence
+
+### ExamPrep mocks
+
+- ✅ Common Entrance: 60 questions from 6 Elementary subjects
+- ✅ BECE: 90 questions from all 9 Middle School subjects
+- ✅ WAEC WASSCE and NECO SSCE: 40 questions each (Mathematics, English Language, Biology, Civic Education)
+- ✅ JAMB UTME: 30 questions (Mathematics, English Language, Biology)
+- 📝 IGCSE, A-Level, SAT, Post-UTME: start when their subjects have lessons
+
+### MindGames and the Olympiad
+
+- ✅ Chess (against the computer, puzzles), Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments
+- ✅ Olympiad: daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)
+
+## Try it: demo sign-in and the Paystack demo
+
+These work on local and staging machines only; production never has them.
+- **One-click sign-in for every account:** open `/dev/login` (also linked from the sign-in page). Every seeded `@demo.iqskool.com` account is listed, and one click signs you in.
+  - **Accounts covered:** learners, parents, teachers, tutors, the lead tutor, schools, clubs, judges, sponsors, authors and staff, plus the demo children.
+  - **Same as a real sign-in:** the same dashboards, roles and permissions, minus the password and the staff two-step code.
+  - **Only demo accounts:** the page refuses every other account.
+- **Normal sign-in still works:** every demo account's password is `IQSkool-Demo-2026`. Staff codes: `composer totp -- admin@demo.iqskool.com`. Children use PIN 4826 (Kemi, Ebuka, Fatima) or their pictures (Ada).
+- **Paystack demo, two families on the Free plan:**
+  - **Chioma Okafor** (`paydemo1@demo.iqskool.com`) with Ebuka, 9.
+  - **Ibrahim Bello** (`paydemo2@demo.iqskool.com`) with Fatima, 14.
+  - **"Sign in and pay for Pro (3 months)":** this button on `/dev/login` signs the parent in and opens the Pro checkout for their child.
+    - **No Paystack key:** the local test checkout opens; choose "Payment succeeds".
+    - **Paystack TEST key** (`PAYSTACK_SECRET=sk_test_…`): the real Paystack test checkout opens. Test card: 4084 0840 8408 4081, any future expiry, CVV 408, PIN 0000, OTP 123456.
+  - **After paying:** the child has Pro and moves to the IQSkool Pro class for their level. Paying again extends the plan.

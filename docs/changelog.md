@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Demo one-click sign-in** (`/dev/login`, local and staging only, never production): sign in as any demo account (learners, parents, educators, the lead tutor, schools, judges, sponsors, authors, staff) or demo child in one click, with the same dashboards and permissions as a real sign-in.
+- **Paystack demo:** two new demo families on the Free plan, Chioma Okafor with Ebuka and Ibrahim Bello with Fatima. One button signs the parent in and opens a Pro checkout, completed by the local test checkout or Paystack test mode.
+- **`docs/progress.md`** now lists every StudyMate subject, TechKids course, EdNet course, mock and game with its status.
 - **More content for everyday use:**
   - **Middle School complete:** all 9 subjects are now complete; Basic Technology, Business Studies, French and Social Studies were added.
   - **High School:** Mathematics, English Language, Biology and Civic Education are complete. That makes 20 complete subjects and 670 practice questions with hints.

@@ -302,6 +302,12 @@ docker compose -f infra/compose.yml exec db mariadb -uiqskool -piqskool iqskool 
 
 Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in local and staging databases.
 
+**One-click sign-in:** open **`/dev/login`**, which is also linked from the sign-in page. Every demo account below is listed, plus the demo children; one click signs you in.
+- **Same as a real sign-in:** the same session, roles, dashboards and permissions, minus the password and the staff two-step code.
+- **Only demo accounts:** `@demo.iqskool.com` addresses and the demo children. The page refuses every other account.
+- **Where it is on:** by default on local machines (`APP_ENV=local`); opt-in on staging with `DEMO_QUICK_LOGIN=1`.
+- **Never in production:** `config auth.demo_quick_login` is false there whatever the variable says, and the page returns 404.
+
 | Email | Dashboard | Notes |
 |---|---|---|
 | `learner@demo.iqskool.com` | `/learn` | Tolu, 14, linked to the demo parent with consent |
@@ -319,6 +325,17 @@ Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in
 | `safeguarding@demo.iqskool.com` | `/safeguarding` | Staff: safeguarding lead |
 | `support@demo.iqskool.com` | `/support` | Staff: support desk |
 | `finance@demo.iqskool.com` | `/finance` | Staff: finance |
+| `leadtutor@demo.iqskool.com` | `/teach` | IQSkool lead tutor: teacher of every IQSkool Academy class |
+| `paydemo1@demo.iqskool.com` | `/parent` | Chioma Okafor, parent of Ebuka (9), Free plan: Paystack demo |
+| `paydemo2@demo.iqskool.com` | `/parent` | Ibrahim Bello, parent of Fatima (14), Free plan: Paystack demo |
+
+**Paystack demo (two unique families):** on `/dev/login`, **Sign in and pay for Pro (3 months)** signs in Chioma Okafor or Ibrahim Bello and opens the Pro checkout for their child.
+- **No `PAYSTACK_SECRET`:** the local test checkout `/dev/paystack` opens; choose **Payment succeeds**.
+- **A Paystack TEST secret key (`sk_test_…`):** Paystack's own test checkout opens. Use test card **4084 0840 8408 4081**, any future expiry, CVV **408**, PIN **0000**, OTP **123456**.
+- **Afterwards:** the child has Pro and moves to the IQSkool Pro class for their level. Paying again extends the plan, so the demo can be repeated.
+- **Never use live keys** for the demo.
+
+**Children for one-click sign-in:** Ebuka and Fatima sign in with PIN **4826**, like Kemi.
 
 **Children without email (step 0.7b):** Ada (6) and Kemi (8). Sign in as `parent@demo…` (Ada) or `teacher@demo…` (Kemi), open **Devices** and choose **Trust this device**, sign out, then open `/child-login`: Ada taps **lion, moon, star, football**; Kemi's PIN is **4826**.
 

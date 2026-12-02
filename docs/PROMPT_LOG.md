@@ -316,6 +316,29 @@
 
 ---
 
+#### PL-034 — Course and subject list; one-click demo sign-in; Paystack demo families
+
+**Prompt (verbatim):**
+
+> Add the simple list of the course and subjects to the progress md file then ensure there is a sample quick login for all user without restrictions as obtained in the real authentication. Also add the paystack demo for 2 unique sample users . Then update the progress md file and all other docs
+
+**Interpretation and assumptions**
+- **Simple list:** `docs/progress.md` gets a plain list of every StudyMate subject by level, every TechKids course by plan, every EdNet course, the mocks and the games, each marked complete or described. It was built from the content files.
+- **Quick login "without restrictions as in real authentication":**
+  - `/dev/login` signs in as any demo account in one click, skipping the password and the staff two-step code.
+  - The resulting session is identical to a real sign-in, so the same dashboards, roles and permissions apply. Roles, consent and plan gates are deliberately kept, because removing them would make the demo misrepresent the product.
+  - **Safety:** it accepts only `@demo.iqskool.com` accounts and demo children. It is on by default only on local machines, opt-in on staging, and impossible in production.
+- **Paystack demo for 2 unique users:**
+  - Two new demo parents, each with one child on the Free plan: Chioma Okafor with Ebuka, and Ibrahim Bello with Fatima.
+  - One button signs the parent in and opens a Pro checkout. It completes in the local test checkout, or in Paystack test mode with an `sk_test_` key (test card documented).
+- **Docs:** progress.md, local-setup §5, README, roles.md, changelog, a0_dev and this log.
+
+**Verification:**
+- PHPUnit, including a new page test proving `/dev/login` is a 404 in production even with the switch on.
+- Journey section 35: every demo account signs in with one click and opens its home, staff without a code; non-demo accounts are refused; both families pay.
+- Playwright, smoke tests and accessibility.
+- The architecture check, lint and every generated-doc check.
+
 #### PL-033 — PR description updated; more courses and subjects
 
 **Prompt (verbatim):**

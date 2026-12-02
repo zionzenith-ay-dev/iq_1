@@ -387,7 +387,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-163 files:
+165 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -465,6 +465,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/child-login.php` — Child sign-in on a trusted device: profile picker + PIN or picture password
 - `public/children/add.php` — Add a child with a PIN or picture sign-in, or change a child's sign-in
 - `public/class-login.php` — Class code + picture password
+- `public/dev/login.php` — DEMO one-click sign-in for every demo account and the Paystack demo families (local and staging only)
 - `public/dev/oauth.php` — LOCAL ONLY fake identity provider for testing social sign-in
 - `public/dev/paystack.php` — LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
 - `public/forgot-password.php` — Request password reset
@@ -535,6 +536,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/Feature/Pages/Auth_SocialCompletePageTest.php` — Feature test for /auth/social-complete
 - `tests/Feature/Pages/ChildLoginPageTest.php` — Feature test for /child-login
 - `tests/Feature/Pages/ClassLoginPageTest.php` — Feature test for /class-login
+- `tests/Feature/Pages/Dev_LoginPageTest.php` — Feature test for /dev/login
 - `tests/Feature/Pages/Dev_OauthPageTest.php` — Feature test for /dev/oauth
 - `tests/Feature/Pages/Dev_PaystackPageTest.php` — Feature test for /dev/paystack
 - `tests/Feature/Pages/ForgotPasswordPageTest.php` — Feature test for /forgot-password
@@ -594,7 +596,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Paid/failed/duplicate/refund/renewal/family-limit tests pass; reconciliation = 0
 
-52 files:
+53 files:
 
 - `database/migrations/028_create_cat_regions.sql` — Create table cat_regions
 - `database/migrations/029_create_cat_products.sql` — Create table cat_products
@@ -612,6 +614,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/041_create_bil_ledger_entries.sql` — Create table bil_ledger_entries
 - `database/migrations/042_create_bil_entitlements.sql` — Create table bil_entitlements
 - `database/seeds/demo/billing_samples.sql` — Demo plans, invoice, tutor network appraisal, tutor listing and subject
+- `database/seeds/demo/paystack_demo_families.sql` — Demo: two Free-plan families for trying a Paystack payment (never in production)
 - `database/seeds/reference/price_book.sql` — Products and NGN prices
 - `docs/billing.md` — Billing (P18)
 - `includes/billing_functions.php` — Checkout, prepaid terms, invoices, ledger, entitlements

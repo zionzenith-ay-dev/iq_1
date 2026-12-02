@@ -14,6 +14,17 @@ return [
         'mismatch' => "The two passwords don't match.",
         'hint' => 'At least 10 characters. A short sentence is strong and easy to remember.',
     ],
+    'demo' => [
+        'title' => 'Demo sign-in', 'warning' => 'Demo data only. This page exists on local and staging machines and never in production.',
+        'lead' => 'Sign in as any demo account in one click: the same dashboards, roles and permissions as a real sign-in, without the password or the staff two-step code. The password for every demo account is IQSkool-Demo-2026; demo children use PIN 4826 or their pictures.',
+        'pay_title' => 'Try a Paystack payment', 'pay_button' => 'Sign in and pay for Pro (3 months)', 'sign_in' => 'Sign in', 'child' => 'child: {name}, Free plan',
+        'pay_mock' => 'No Paystack key is set, so the local test checkout opens: choose “Payment succeeds” and the child gets Pro. No real money moves.',
+        'pay_live' => 'A Paystack key is set. Use only a TEST key (sk_test_…): you go to Paystack’s test checkout.',
+        'test_card' => 'Paystack test card: 4084 0840 8408 4081 · expiry any future date · CVV 408 · PIN 0000 · OTP 123456.',
+        'group_learners' => 'Learners (13+)', 'group_adults' => 'Parents, educators, schools, judges, sponsors and authors', 'group_staff' => 'IQSkool staff', 'group_children' => 'Children (added by a parent)',
+        'child_of' => 'child of {email} · signs in with {method}', 'not_demo' => 'Only demo accounts can use one-click sign-in.', 'normal_login' => 'Use the normal sign-in instead',
+        'link' => 'Demo: sign in as any account in one click',
+    ],
     'login' => [
         'title' => 'Sign in', 'meta' => 'Sign in to IQSkool.', 'heading' => 'Welcome back',
         'lead' => 'Sign in to continue learning, teaching or managing your family account.',

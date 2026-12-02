@@ -47,6 +47,8 @@
 - Every check runs through `require_role()` and `can()` in `includes/authz_functions.php`: **role → relationship → entitlement → consent**.
 - Wrong role → 403; not related → 404 (don't reveal existence).
 - Demo logins exist **only** on local and staging (`database/seeds/demo/users_per_role.sql`); listed in README.
+  - The one-click demo sign-in (`/dev/login`) accepts only `@demo.iqskool.com` accounts and demo children. It skips the password and staff 2FA but nothing else, so roles, relationships and consent still apply.
+  - It is off in production whatever `DEMO_QUICK_LOGIN` says.
 - Impersonation by staff is read-only, needs a reason and is audited.
 
 ## 4b. Default classes (IQSkool Academy)

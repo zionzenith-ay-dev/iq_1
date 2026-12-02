@@ -230,6 +230,7 @@ for url, purpose in [
     ("/auth/social-complete", "Finish a new account after social sign-in (role, age, terms)"),
     ("/dev/oauth", "LOCAL ONLY fake identity provider for testing social sign-in"),
     ("/dev/paystack", "LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)"),
+    ("/dev/login", "DEMO one-click sign-in for every demo account and the Paystack demo families (local and staging only)"),
 ]:
     P(url, "public", 0, "0.7", purpose, "docs/API.md §3")
 P("/checkout", "guardian, teacher, school_admin", 0, "0.9", "Checkout from the price book", "docs/ARCHITECTURE.md §9.4")
@@ -640,6 +641,7 @@ for f, phase, step, desc in [
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
 add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
 add("database/seeds/demo/ednet_events.sql", "seed", 2, "2.4", "Demo EdNet events, mentor profile and job post (never in production)", seed="ednet_events")
+add("database/seeds/demo/paystack_demo_families.sql", "seed", 0, "0.9", "Demo: two Free-plan families for trying a Paystack payment (never in production)", seed="paystack_demo_families")
 add("database/seeds/demo/etutor_samples.sql", "seed", 2, "2.4", "Demo eTutor link and open direct eTutoring class (never in production)", seed="etutor_samples")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
 for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "techkids_projects", "resource_hub_samples", "resource_hub_library"]:

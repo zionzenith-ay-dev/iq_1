@@ -472,6 +472,7 @@ database/seeds/demo/ednet_events.sql	seed	2	2.4	Demo EdNet events, mentor profil
 database/seeds/demo/etutor_samples.sql	seed	2	2.4	Demo eTutor link and open direct eTutoring class (never in production)
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
 database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
+database/seeds/demo/paystack_demo_families.sql	seed	0	0.9	Demo: two Free-plan families for trying a Paystack payment (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
 database/seeds/demo/resource_hub_samples.sql	seed	1	1.1	Demo data: resource hub samples (never in production)
 database/seeds/demo/school_two_classes.sql	seed	0	0.4	Demo data: school two classes (never in production)
@@ -1001,6 +1002,7 @@ public/contact.php	page	0	0.6	Contact and sales form
 public/courses/course.php	page	2	2.4	Course overview, lessons and progress
 public/courses/index.php	page	2	2.4	Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
 public/courses/lesson.php	page	2	2.4	Course lesson with a three-question check
+public/dev/login.php	page	0	0.7	DEMO one-click sign-in for every demo account and the Paystack demo families (local and staging only)
 public/dev/oauth.php	page	0	0.7	LOCAL ONLY fake identity provider for testing social sign-in
 public/dev/paystack.php	page	0	0.7	LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
 public/developers.php	page	3	3.5	Developer portal
@@ -1551,6 +1553,7 @@ tests/Feature/Pages/Checkout_ReturnPageTest.php	test	0	0.9	Feature test for /che
 tests/Feature/Pages/ChildLoginPageTest.php	test	0	0.7	Feature test for /child-login
 tests/Feature/Pages/ClassLoginPageTest.php	test	0	0.7	Feature test for /class-login
 tests/Feature/Pages/ContactPageTest.php	test	0	0.6	Feature test for /contact
+tests/Feature/Pages/Dev_LoginPageTest.php	test	0	0.7	Feature test for /dev/login
 tests/Feature/Pages/Dev_OauthPageTest.php	test	0	0.7	Feature test for /dev/oauth
 tests/Feature/Pages/Dev_PaystackPageTest.php	test	0	0.7	Feature test for /dev/paystack
 tests/Feature/Pages/DevelopersPageTest.php	test	3	3.5	Feature test for /developers

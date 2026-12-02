@@ -845,3 +845,78 @@ function auth_phone_login(string $e164, string $code): ?array
     }
     return $u;
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Demo one-click sign-in (/dev/login): local and staging only, for seeded @demo.iqskool.com accounts and their
+ * children. It signs in exactly as a real sign-in does (same session, roles and home page) but skips the password and
+ * the staff 2FA code, so every role can be tried in one click. Never available in production (config
+ * auth.demo_quick_login is false there whatever the environment says). Spec: docs/local-setup.md §5
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const DEMO_EMAIL_DOMAIN = '@demo.iqskool.com';
+// Two families on the Free plan for trying a Paystack payment (database/seeds/demo/paystack_demo_families.sql).
+const DEMO_PAY_FAMILIES = [
+    'paydemo1@demo.iqskool.com' => ['parent' => 'Chioma Okafor', 'child' => 'Ebuka'],
+    'paydemo2@demo.iqskool.com' => ['parent' => 'Ibrahim Bello', 'child' => 'Fatima'],
+];
+
+function demo_quick_login_enabled(): bool
+{
+    return (bool) config('auth.demo_quick_login') && config('app.env') !== 'production';
+}
+
+/** Demo accounts by group: adults (with their roles) and the children of demo parents. */
+function demo_accounts(): array
+{
+    $adults = [];
+    foreach (db_all("SELECT id, email, display_name, role_primary FROM acc_users WHERE email LIKE ? AND status = 'active' ORDER BY role_primary, email", ['%' . DEMO_EMAIL_DOMAIN]) as $u) {
+        $u['roles'] = auth_user_roles($u['id']);
+        $u['staff'] = auth_is_staff($u['id']);
+        $adults[] = $u;
+    }
+    $children = db_all("SELECT p.id, p.display_name, p.band, u.email AS guardian_email, l.method
+                        FROM prf_learner_profiles p JOIN prf_guardian_links g ON g.learner_id = p.id JOIN acc_users u ON u.id = g.guardian_user_id
+                        JOIN acc_learner_logins l ON l.learner_id = p.id
+                        WHERE p.user_id IS NULL AND p.status = 'active' AND u.email LIKE ? GROUP BY p.id ORDER BY p.display_name", ['%' . DEMO_EMAIL_DOMAIN]);
+    return ['adults' => $adults, 'children' => $children];
+}
+
+/** For a Paystack demo family that is signed in: the Pro checkout for their child (3 months), else null. */
+function demo_pay_checkout(string $email): ?string
+{
+    $user = current_user();
+    if (!isset(DEMO_PAY_FAMILIES[$email]) || $user === null || ($user['email'] ?? '') !== $email) {
+        return null;
+    }
+    $child = array_key_first(billing_payable_learners($user));
+    return $child === null ? null : '/checkout?' . http_build_query(['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$child]]);
+}
+
+/**
+ * Sign in as a demo account (kind "user" with an email, or "child" with a learner id). Returns the page to go to,
+ * or null when quick sign-in is off or the account is not a demo account.
+ */
+function demo_quick_login(string $kind, string $id): ?string
+{
+    if (!demo_quick_login_enabled()) {
+        return null;
+    }
+    if ($kind === 'child') {
+        foreach (demo_accounts()['children'] as $c) {
+            if ($c['id'] === $id) {
+                $p = db_one('SELECT p.*, l.method FROM prf_learner_profiles p JOIN acc_learner_logins l ON l.learner_id = p.id WHERE p.id = ?', [$id]);
+                child_login_session($p);
+                return '/learn';
+            }
+        }
+        return null;
+    }
+    $email = mb_strtolower(trim($id));
+    $user = str_ends_with($email, DEMO_EMAIL_DOMAIN) ? auth_find_user_by_email($email) : null;
+    if ($user === null || $user['status'] !== 'active') {
+        return null;
+    }
+    auth_login_user($user, 'demo_quick');
+    $_SESSION['mfa_ok'] = true;   // demo only: no 2FA code (real staff sign-in still requires it)
+    return auth_home_path();
+}
