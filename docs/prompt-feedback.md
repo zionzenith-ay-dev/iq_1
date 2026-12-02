@@ -2661,7 +2661,7 @@ Batch 5 is committed locally as `f582714`. I'm waiting for the accessibility che
 
 ### Reply · 2026-12-02 07:31 UTC
 
-Batch 5 is pushed to PR #1, which finishes Stage 3. Every migration and seed is written, a fresh database installs cleanly, and the docs match what's built. All local checks pass.
+Batch 5 is pushed to PR #1, which finishes Stage 3. The PR description is not updated yet: that update was refused, and the details are at the end. Every migration and seed is written, a fresh database installs cleanly, and the docs match what's built. All local checks pass.
 
 **Front-end scripts (17)**
 - **Optional by design:** every page still works without JavaScript. Each script adds extras only on the pages that use it. On-screen text comes from the lang files, not the code.
@@ -2688,7 +2688,7 @@ Batch 5 is pushed to PR #1, which finishes Stage 3. Every migration and seed is 
 **Docs updated**
 - **Build status:** the step-by-step table in `a0_dev.md` §2b. Steps 1.5, 1.7, 2.4, 2.7 and 3.4 are now done; 1.6, 2.1, 2.5 and 3.1 are mostly done.
 - **Spec docs:** 24 build-map rows updated.
-- **Guides and logs:** the database and deployment guides, the changelog, the progress index and every generated doc. This prompt is logged as PL-027, and the PR description is updated.
+- **Guides and logs:** the database and deployment guides, the changelog, the progress index and every generated doc. This prompt is logged as PL-027.
 
 **Bug found and fixed**
 The new journey check found that parents would never have been told their child's Olympiad result. The notice's dedupe key was longer than its 80-character column. It's now a short hash.
@@ -2696,3 +2696,6 @@ The new journey check found that parents would never have been told their child'
 **Checks:** 763 unit tests; smoke test (75 URLs); 32 journey sections with the crash check; 16 Playwright journeys, including a new one for the page scripts; accessibility (537 page views); architecture, lint and every generated-doc check.
 
 Stage 3 is complete. What's left is Stages 4–11: the Android wrapper, school SSO, the rest of the app API, the realtime server, the AI gateway and regional content.
+
+**PR description not updated**
+The permission check refused my call to update the PR #1 description, because it replaces the existing text. The new version is ready at `/tmp/claude-0/-home-user-iq-1/d40a98ab-7342-5bd8-8571-0745bac5d8ed/scratchpad/pr-body-new.md`. It adds a Stage 3 summary, the new check counts, what's left and a fuller setup list. Tell me if you want me to apply it and I'll try again, or paste it into the PR yourself.
