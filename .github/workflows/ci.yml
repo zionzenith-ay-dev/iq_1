@@ -138,7 +138,7 @@ jobs:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
       - name: Accessibility (axe-core on public, learner, parent, tutor and staff pages; light, dark, phone)
-        timeout-minutes: 10
+        timeout-minutes: 20   # 561 page views (light, dark, phone) take about 11 minutes
         # No --with-deps: the ubuntu-24.04 image already has Chromium's libraries, and apt mirrors can time out.
         run: |
           npm ci --ignore-scripts --no-audit --no-fund
