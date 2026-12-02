@@ -41,7 +41,8 @@
 | [PL-033](#pl-033) | yes, update the PR description . Then ensure you add more courses and subjects for the content scope to increa | 2026-12-02 18:10 | 1 |
 | [PL-034](#pl-034) | Add the simple list of the course and subjects to the progress md file then ensure there is a sample quick log | 2026-12-02 18:25 | 2 |
 | [PL-035](#pl-035) | Now write out the progress doc content here | 2026-12-02 18:39 | 3 |
-| [PL-036](#pl-036) | add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make | 2026-12-02 18:47 | 0 |
+| [PL-036](#pl-036) | add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make | 2026-12-02 18:47 | 3 |
+| [PL-037](#pl-037) | Now add more courses content to ensure more content are available for the app to be more ready for use | 2026-12-02 22:05 | 0 |
 
 ---
 
@@ -3261,9 +3262,7 @@ Everything is pushed. CI passed on GitHub for the earlier content commit; the ru
 
 > add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make league tournament a major feature for weekly tournament
 
-_No finished reply recorded._
-
-### Reply · 2026-12-02 19:15 UTC
+### Reply after a context continuation · 2026-12-02 19:02 UTC
 
 All three parts are done and pushed in commit `76ffcdb` on PR #1.
 
@@ -3298,3 +3297,58 @@ All three parts are done and pushed in commit `76ffcdb` on PR #1.
 **Still to do:**
 - **Content:** 5 High School subjects (Further Maths, Literature, Geography, Agricultural Science, Accounting) and 12 TechKids courses for younger tiers.
 - **PR description:** its counts are now out of date. Say the word and I'll update it.
+
+### Reply after a CI or GitHub notice · 2026-12-02 19:15 UTC
+
+Two CI notices came in, both for earlier commits (`b75eb95` and `160812f`), and both passed. CI for the latest push (the Word Grid and Weekly Cup commit plus the reply record) hasn't reported yet. Nothing needs action for now.
+
+### Reply after a CI or GitHub notice · 2026-12-02 19:32 UTC
+
+CI passed on the latest commit, `1f9b29c`. That covers the five new High School subjects, the three Pro courses, Word Grid and the Weekly Cup. All three jobs succeeded: PHPUnit with smoke and browser tests, lint and module rules, and the report-only static analysis.
+
+The PR description still shows the old counts (20 complete subjects, 8 courses). I'll leave it until you say to update it.
+
+---
+
+## PL-037
+
+**Prompt** (2026-12-02 22:05 UTC):
+
+> Now add more courses content to ensure more content are available for the app to be more ready for use
+
+_No finished reply recorded._
+
+### Reply · 2026-12-02 22:29 UTC
+
+I added 11 complete courses and subjects, pushed in commit `ec633b8`.
+
+**StudyMate: High School is now complete (all 14 subjects).** Five new subjects: Further Mathematics, Literature in English, Geography, Agricultural Science and Financial Accounting.
+- **Each topic:** a lesson with sections, a worked example and key points, and 5 practice questions with hints and explanations.
+- **Overall:** 30 of 38 subjects are complete, with 202 topics and 1,010 practice questions. Elementary, Middle School and High School are all at 100%.
+- **Literature:** it teaches how to study set texts, and tells learners to check the current WAEC, NECO and JAMB list, because the set texts change each year.
+- **Mocks** grew with the new subjects: WAEC and NECO now have 140 questions from all 14 subjects, and JAMB 120 from 12.
+
+**TechKids: six more courses complete.**
+- **Elite:** Java Programming, Game Development, Mobile App Development and Computer Networking.
+- **Genius:** Cybersecurity and Data Science.
+- **Each module:** lessons (with code where useful), a hands-on challenge with a success check, and a 3-question quiz.
+- **Overall:** 17 of 23 courses are complete, with 125 modules and 375 quiz questions.
+- **Safety in the lessons:**
+  - **Cybersecurity:** test only with written permission; the Nigerian Cybercrimes Act; practise only in labs and CTFs.
+  - **Data Science:** the Data Protection Act 2023.
+  - **Apps and games:** a parent's permission before publishing.
+
+**Verified locally:**
+- 788 PHPUnit tests and content validation pass.
+- Journeys, 75 smoke URLs, 17 Playwright runs and accessibility (567 page views) all pass. Accessibility was run on its own.
+- Lint, the architecture check and every generated-doc check pass.
+- **Test updates:** some tests used Geography or Java as examples of unwritten content. They now use A-Level Physics and Web3.
+
+**Docs updated:** progress.md (the list and figures, plus a corrected TechKids list by plan), a0_dev, README, the launch checklist, remaining work, the SaaS review, the changelog, and PROMPT_LOG PL-037.
+
+**Still to write:**
+- **StudyMate:** the 8 A-Level subjects.
+- **TechKids:** IoT and Robotics and Business Intelligence (Elite), and AI Engineering, Cloud Computing, System Administration and Web3 (Genius).
+- **Deeper practice:** banks of 40+ questions per topic.
+
+The PR description still shows older counts. Say the word and I'll update it.
