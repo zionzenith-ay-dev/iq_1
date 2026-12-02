@@ -9,30 +9,31 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
   - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
 - **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
-- **Done:** 20 subjects, 134 topics (54%), 670 practice questions. Elementary 100%, Middle School 100%, High School 31% (Mathematics, English, Biology, Civic Education), A-Level 0%.
+- **Done:** 25 subjects, 170 topics (68%), 850 practice questions. Elementary 100%, Middle School 100%, High School 67% (9 of 14 subjects), A-Level 0%.
 - **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
-- **Next:** the other High School subjects (Physics, Chemistry, Economics, Government, Literature and more), then A-Level.
+- **Next:** the last 5 High School subjects (Agricultural Science, Financial Accounting, Further Mathematics, Geography, Literature in English), then A-Level.
 
 **2. TechKids (coding and digital skills)**
 - **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
 - **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
-- **Done:** 8 courses, 57 modules (33%): Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design, App Design, Digital Marketing.
+- **Done:** 11 courses, 79 modules (46%): every Pro course — Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design, App Design, Digital Marketing, Business Development, Media Production and Project Management.
 - **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
-- **Next:** finish the other Pro courses, then the Elite and Genius courses.
+- **Next:** the Elite courses, then the Genius courses.
 
 **3. ExamPrep (exam practice)**
 - **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
 - **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
-- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (40 each) and JAMB (30), built from StudyMate questions.
+- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (90 each) and JAMB (80), built from StudyMate questions.
 - **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
 - **Next:** this module grows as more High School and A-Level StudyMate subjects are written.
 
-**4. MindGames, including the IQSkool Olympiad**
+**4. MindGames, including the Weekly Cup and the IQSkool Olympiad**
 - **Features:**
-  - Games: chess against the computer, puzzles, Q-Maths Quest, word tiles, Q-Code, Q-Lang, leagues.
+  - Games: chess against the computer, puzzles, Q-Maths Quest, word tiles, **Word Grid** (IQSkool’s own word board game), Q-Code, Q-Lang.
+  - The **Weekly Cup** as a lead feature: a tournament every week for each age group (Q-Maths sprint, Word Grid cup board, chess puzzles), combined standings, and gold, silver and bronze with bonus XP. Weekly XP leagues sit alongside it.
   - The **Olympiad** as MindGames' lead feature: daily challenge, contests by age division, written answers marked by judges, appeals, leaderboards, teams, certificates.
-- **Scope:** 5 games and the Olympiad divisions by age band.
-- **Done:** all 5 games are playable with starter content; the Olympiad engine works with one demo contest.
+- **Scope:** 6 games, the Weekly Cup, and the Olympiad divisions by age band.
+- **Done:** all 6 games are playable with starter content. The Weekly Cup runs every week. The Olympiad engine works with one demo contest.
 - **Full:**
   - Games: levelled puzzle packs per age band, live play against other learners (needs the realtime server), and seasonal leagues.
   - Olympiad: a problem set for each division every season, with practice rounds, finals and model solutions.
@@ -80,21 +81,21 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - ✅ Mathematics (9 topics)
 - ✅ Social Studies (6 topics)
 
-**High School (SSS 1–3, ages 14–18)** — 4 of 14 complete
+**High School (SSS 1–3, ages 14–18)** — 9 of 14 complete
 - ✅ Biology (8 topics)
+- ✅ Chemistry (8 topics)
 - ✅ Civic Education (6 topics)
+- ✅ Computer Science (7 topics)
+- ✅ Economics (8 topics)
 - ✅ English Language (6 topics)
+- ✅ Government (6 topics)
 - ✅ Mathematics (10 topics)
+- ✅ Physics (7 topics)
 - 📝 Agricultural Science (6 topics)
-- 📝 Chemistry (8 topics)
-- 📝 Computer Science (7 topics)
-- 📝 Economics (8 topics)
 - 📝 Financial Accounting (6 topics)
 - 📝 Further Mathematics (8 topics)
 - 📝 Geography (6 topics)
-- 📝 Government (6 topics)
 - 📝 Literature in English (6 topics)
-- 📝 Physics (7 topics)
 
 **A-Level (ages 16–18)** — 0 of 8 complete
 - 📝 Biology (7 topics)
@@ -108,20 +109,20 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 ### TechKids courses
 
-8 of 23 complete.
+11 of 23 complete.
 
 **Pro plan**
 - ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
+- ✅ Business Development and Entrepreneurship (ages 14–18, 8 modules)
 - ✅ Computer Literacy and Microsoft Office (ages 8–18, 7 modules)
 - ✅ Data Analysis (ages 12–18, 7 modules)
 - ✅ Digital Marketing for Young Entrepreneurs (ages 14–18, 7 modules)
 - ✅ Graphics Design (ages 10–18, 7 modules)
+- ✅ Media Production (video, audio, animation) (ages 12–18, 7 modules)
+- ✅ Project Management (ages 13–18, 7 modules)
 - ✅ Python Programming (ages 9–18, 8 modules)
 - ✅ Scratch Programming (ages 5–11, 6 modules)
 - ✅ Web Design and Development (ages 10–18, 8 modules)
-- 📝 Business Development and Entrepreneurship (ages 14–18, 8 modules)
-- 📝 Media Production (video, audio, animation) (ages 12–18, 7 modules)
-- 📝 Project Management (ages 13–18, 7 modules)
 
 **Elite plan**
 - 📝 Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
@@ -168,14 +169,16 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 - ✅ Common Entrance: 60 questions from 6 Elementary subjects
 - ✅ BECE: 90 questions from all 9 Middle School subjects
-- ✅ WAEC WASSCE and NECO SSCE: 40 questions each (Mathematics, English Language, Biology, Civic Education)
-- ✅ JAMB UTME: 30 questions (Mathematics, English Language, Biology)
+- ✅ WAEC WASSCE and NECO SSCE: 90 questions each from 9 High School subjects (Mathematics, English, Physics, Chemistry, Biology, Economics, Government, Computer Science, Civic Education)
+- ✅ JAMB UTME: 80 questions from 8 subjects (all of the above except Civic Education)
 - 📝 IGCSE, A-Level, SAT, Post-UTME: start when their subjects have lessons
 
-### MindGames and the Olympiad
+### MindGames, the Weekly Cup and the Olympiad
 
-- ✅ Chess (against the computer, puzzles), Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments
-- ✅ Olympiad: daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)
+- ✅ Games: chess (against the computer, puzzles), Q-Maths Quest, Q-Code Quest, word tiles, **Word Grid** (new: IQSkool’s own word board game), Q-Lang
+- ✅ **Weekly Cup** (lead feature): a tournament every week for each age group — Q-Maths sprint, Word Grid cup board and chess puzzles — with combined standings and gold, silver and bronze
+- ✅ Leagues: weekly XP leagues from Bronze to Diamond (ages 12+)
+- ✅ Olympiad (lead feature): daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)
 
 ## Try it: demo sign-in and the Paystack demo
 

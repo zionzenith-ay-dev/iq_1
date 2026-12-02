@@ -3,13 +3,15 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'Brain games that build real skills, and the IQSkool Olympiad they lead up to — no chat, no strangers.',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Brain games that build real skills, the Weekly Cup every week and the IQSkool Olympiad they lead up to — no chat, no strangers.',
     'olympiad' => 'The IQSkool Olympiad', 'olympiad_lead' => 'Answer the daily challenge, enter timed contests for your age division, and earn places on the leaderboard and certificates.',
     'olympiad_stats' => 'Daily streak: {streak} · contests for you: {n}', 'olympiad_latest' => 'latest: {name} ({score} points)', 'olympiad_open' => 'Go to the Olympiad',
     'games' => 'Games', 'qcode' => 'Q-Code Quest', 'qcode_lead' => 'Guide the robot with commands; worlds get harder as you learn loops.',
     'words' => 'Word tiles', 'words_lead' => 'Find words on today’s board to build spelling and vocabulary.',
     'qlang' => 'Q-Lang', 'qlang_lead' => 'Flashcards for phonics, French, Yoruba, Igbo and Hausa.',
-    'leagues' => 'Leagues and tournaments', 'leagues_lead' => 'Weekly leagues and sprint tournaments with learners your age.',
+    'leagues' => 'Leagues', 'leagues_lead' => 'Weekly XP leagues with learners your age: move up from Bronze to Diamond.',
+    'wordgrid_lead' => 'IQSkool’s own word board game: build words across and down from seven tiles.',
+    'cup_lead' => 'The weekly tournament for your age group: Q-Maths sprint, Word Grid cup board and chess puzzles. Top three win gold, silver and bronze.', 'cup_open' => 'Go to the Weekly Cup',
     'chess' => 'Chess', 'chess_lead' => 'Play the computer at your level and solve checkmate puzzles.', 'puzzles' => 'Chess puzzles',
     'qmaths' => 'Q-Maths Quest', 'qmaths_lead' => 'Quick mental maths in five worlds. Earn stars to open the next level.',
     'play' => 'Play', 'coming' => 'Coming with {step}', 'coming_live' => 'Live games, leagues and tournaments arrive with the realtime server.',

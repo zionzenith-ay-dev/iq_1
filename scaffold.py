@@ -308,7 +308,7 @@ HANDLERS = {
     ("1.5", 1): ["parent-wellbeing-save", "parent-approval", "parent-consent-revoke", "report-share", "report-share-revoke"],
     ("1.7", 1): ["class-create", "join-code-create", "assignment-create", "roster-import"],
     ("2.1", 2): ["mock-schedule", "examprep-cbt-start", "examprep-cbt-save"],
-    ("2.2", 2): ["chess-new", "chess-move", "chess-resign", "chess-puzzle-try", "qmaths-submit"],
+    ("2.2", 2): ["chess-new", "chess-move", "chess-resign", "chess-puzzle-try", "qmaths-submit", "wordgrid-play"],
     ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol", "cpd-quiz-submit",
                  "practicum-submit", "etutor-link", "etutor-offer", "etutor-student", "etutor-join", "etutor-subscribe", "etutor-lesson",
                  "etutor-lesson-join", "etutor-payouts-run"],
@@ -617,7 +617,10 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("208_create_en_etutor_lessons", "Live classroom lessons of eTutoring classes"),
                 ("209_create_en_etutor_attendance", "Attendance in live eTutoring lessons"),
                 ("210_alter_bil_invoice_lines_etutoring", "eTutoring invoice lines"),
-                ("211_alter_en_payouts_etutor", "eTutor class and referral payouts")]:
+                ("211_alter_en_payouts_etutor", "eTutor class and referral payouts"),
+                ("212_create_mg_wordgrid_games", "Word Grid games (practice and the weekly Cup board)"),
+                ("213_create_mg_wordgrid_moves", "Word Grid moves"),
+                ("214_create_mg_cup_results", "Weekly Cup final places and awards")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -743,6 +746,8 @@ for path, kind, phase, step, desc in [
     ("lang/en/techkids.php", "lang", 1, "1.3", "Translations (en) — TechKids code lab"),
     ("lang/en/ai.php", "lang", 2, "2.3", "Translations (en) — study helper"),
     ("lang/en/olympiad.php", "lang", 3, "3.1", "Translations (en) — Olympiad for learners"),
+    ("includes/games/wordgrid_functions.php", "include", 2, "2.2", "Word Grid: IQSkool's own word board game (rules, scoring, practice and Cup boards)"),
+    ("tests/Unit/WordgridFunctionsTest.php", "test", 2, "2.2", "Unit tests for the Word Grid rules"),
     ("includes/etutor_functions.php", "include", 2, "2.4", "eTutor: registration links, students, direct eTutoring classes, live classroom, referral and class payouts"),
     ("lang/en/etutor.php", "lang", 2, "2.4", "Translations (en) — eTutor"),
     ("public/etutor/join.php", "page", 2, "2.4", "Join an educator through their eTutor link: sign up or sign in, choose the learner, go to the plan or class checkout"),

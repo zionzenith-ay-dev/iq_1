@@ -354,6 +354,32 @@
        "requires": "pro"
       },
       {
+       "path": "/play/tournaments",
+       "label": "Weekly Cup",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze",
+       "features": [
+        "Three events a week",
+        "Combined standings (first names only)",
+        "Gold, silver and bronze with bonus XP",
+        "My past Cup results"
+       ],
+       "requires": "pro"
+      },
+      {
+       "path": "/play/leagues",
+       "label": "Leagues",
+       "icon": "trophy",
+       "step": "2.2",
+       "summary": "Weekly leagues",
+       "features": [
+        "League table",
+        "Promotion and relegation"
+       ],
+       "requires": "pro"
+      },
+      {
        "path": "/play/chess",
        "label": "Chess",
        "icon": "chess",
@@ -425,6 +451,20 @@
        "requires": "pro"
       },
       {
+       "path": "/play/wordgrid",
+       "label": "Word Grid",
+       "icon": "grid",
+       "step": "2.2",
+       "requires": "pro",
+       "summary": "Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board",
+       "features": [
+        "11 × 11 board",
+        "Every word checked on the server",
+        "Practice games",
+        "Weekly Cup board"
+       ]
+      },
+      {
        "path": "/play/qlang",
        "label": "Q-Lang",
        "icon": "globe",
@@ -433,30 +473,6 @@
        "features": [
         "Language tracks",
         "Speaking practice"
-       ],
-       "requires": "pro"
-      },
-      {
-       "path": "/play/leagues",
-       "label": "Leagues",
-       "icon": "trophy",
-       "step": "2.2",
-       "summary": "Weekly leagues",
-       "features": [
-        "League table",
-        "Promotion and relegation"
-       ],
-       "requires": "pro"
-      },
-      {
-       "path": "/play/tournaments",
-       "label": "Tournaments",
-       "icon": "flag",
-       "step": "2.2",
-       "summary": "Tournaments",
-       "features": [
-        "Upcoming",
-        "My results"
        ],
        "requires": "pro"
       }

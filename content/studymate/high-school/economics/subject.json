@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "economics",
   "title": "Economics",
-  "status": "outline",
+  "status": "full",
   "summary": "Basic concepts, demand and supply, production, markets, money and banking, national income, public finance and trade for SSS 1–3.",
   "outcomes": [
     "Use demand and supply to explain prices",
@@ -15,60 +15,808 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "basic-concepts",
       "title": "Basic concepts",
       "summary": "Scarcity, choice, opportunity cost, economic systems and basic tools of analysis.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Economics studies how people use scarce resources to satisfy unlimited wants.",
+        "sections": [
+          {
+            "heading": "Scarcity, choice and opportunity cost",
+            "body": [
+              "Resources are scarce relative to wants, so we must choose. The opportunity cost of a choice is the next best alternative given up.",
+              "A scale of preference ranks wants in order of importance."
+            ]
+          },
+          {
+            "heading": "Economic systems and tools",
+            "body": [
+              "Capitalist (market), socialist (command) and mixed economies differ in who owns resources and decides what to produce.",
+              "Tools of analysis: tables, graphs, charts, and measures such as mean, median and mode."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada has ₦2,000 and can buy a textbook or a pair of shoes. She buys the textbook. What is her opportunity cost?",
+          "steps": [
+            "The opportunity cost is the next best alternative given up.",
+            "She gave up the shoes."
+          ],
+          "answer": "The pair of shoes"
+        },
+        "key_points": [
+          "Scarcity forces choice.",
+          "Opportunity cost = next best alternative forgone.",
+          "Nigeria runs a mixed economy."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Opportunity cost is…",
+          "options": [
+            "The total cost",
+            "A tax",
+            "The next best alternative forgone",
+            "The money price"
+          ],
+          "answer": 2,
+          "hint": "What you give up.",
+          "explain": "The forgone alternative."
+        },
+        {
+          "q": "An economy where government owns most resources is…",
+          "options": [
+            "Traditional only",
+            "Socialist (command)",
+            "Capitalist",
+            "Barter"
+          ],
+          "answer": 1,
+          "hint": "Central planning.",
+          "explain": "A command economy."
+        },
+        {
+          "q": "Nigeria’s economy is best described as…",
+          "options": [
+            "Mixed",
+            "Purely capitalist",
+            "Purely socialist",
+            "Barter"
+          ],
+          "answer": 0,
+          "hint": "Public and private sectors.",
+          "explain": "A mixed economy."
+        },
+        {
+          "q": "A list of wants in order of importance is a…",
+          "options": [
+            "Budget",
+            "Demand schedule",
+            "Balance sheet",
+            "Scale of preference"
+          ],
+          "answer": 3,
+          "hint": "Ranking.",
+          "explain": "Scale of preference."
+        },
+        {
+          "q": "The basic economic problem is…",
+          "options": [
+            "Unemployment",
+            "Taxation",
+            "Scarcity",
+            "Inflation"
+          ],
+          "answer": 2,
+          "hint": "Limited resources.",
+          "explain": "Scarcity."
+        }
+      ]
     },
     {
       "code": "demand-and-supply",
       "title": "Demand and supply",
       "summary": "Demand, supply, equilibrium price, elasticity and price control.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Prices are set where demand meets supply.",
+        "sections": [
+          {
+            "heading": "Demand and supply",
+            "body": [
+              "Law of demand: as price rises, quantity demanded falls. Law of supply: as price rises, quantity supplied rises.",
+              "Equilibrium price is where quantity demanded equals quantity supplied. Shifts come from income, tastes, prices of related goods, costs and technology."
+            ]
+          },
+          {
+            "heading": "Elasticity and price control",
+            "body": [
+              "Price elasticity of demand = % change in quantity demanded ÷ % change in price. Elastic if > 1, inelastic if < 1.",
+              "A maximum price below equilibrium causes shortages; a minimum price above equilibrium causes surpluses."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Price rises by 10% and quantity demanded falls by 20%. Find the elasticity.",
+          "steps": [
+            "PED = 20% ÷ 10%.",
+            "= 2 (ignoring the sign), so demand is elastic."
+          ],
+          "answer": "2 (elastic)"
+        },
+        "key_points": [
+          "Demand slopes down; supply slopes up.",
+          "Equilibrium: demand = supply.",
+          "PED > 1 elastic; < 1 inelastic."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If price falls, quantity demanded usually…",
+          "options": [
+            "Becomes zero",
+            "Rises",
+            "Falls",
+            "Stays the same"
+          ],
+          "answer": 1,
+          "hint": "Law of demand.",
+          "explain": "It rises."
+        },
+        {
+          "q": "A government-fixed maximum price below equilibrium causes…",
+          "options": [
+            "Shortage",
+            "Surplus",
+            "Equilibrium",
+            "Deflation"
+          ],
+          "answer": 0,
+          "hint": "Demand exceeds supply.",
+          "explain": "A shortage."
+        },
+        {
+          "q": "Price falls 5%, quantity demanded rises 2%. Demand is…",
+          "options": [
+            "Elastic",
+            "Unitary",
+            "Perfectly elastic",
+            "Inelastic"
+          ],
+          "answer": 3,
+          "hint": "2 ÷ 5 = 0.4.",
+          "explain": "Inelastic (< 1)."
+        },
+        {
+          "q": "Goods used together (car and fuel) are…",
+          "options": [
+            "Inferior goods",
+            "Free goods",
+            "Complements",
+            "Substitutes"
+          ],
+          "answer": 2,
+          "hint": "Joint demand.",
+          "explain": "Complementary goods."
+        },
+        {
+          "q": "A rise in production costs shifts supply…",
+          "options": [
+            "Upward along the curve only",
+            "To the left",
+            "To the right",
+            "Not at all"
+          ],
+          "answer": 1,
+          "hint": "Less supplied.",
+          "explain": "Supply decreases (left)."
+        }
+      ]
     },
     {
       "code": "production-and-costs",
       "title": "Production and costs",
       "summary": "Factors of production, costs, revenue and the theory of the firm.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Production turns inputs into goods and services; firms watch costs and revenue.",
+        "sections": [
+          {
+            "heading": "Factors of production",
+            "body": [
+              "Land (rent), labour (wages), capital (interest) and entrepreneurship (profit). Division of labour raises output but can cause boredom.",
+              "Law of diminishing returns: adding more of a variable factor to a fixed one eventually adds less output."
+            ]
+          },
+          {
+            "heading": "Costs and revenue",
+            "body": [
+              "Fixed costs do not change with output (rent); variable costs do (raw materials). Total cost = fixed + variable; average cost = total cost ÷ output.",
+              "Total revenue = price × quantity; profit = total revenue − total cost."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Fixed costs are ₦10,000 and variable cost is ₦50 per unit. What is the total cost of 200 units?",
+          "steps": [
+            "Variable cost = 200 × 50 = 10,000.",
+            "Total = 10,000 + 10,000."
+          ],
+          "answer": "₦20,000"
+        },
+        "key_points": [
+          "Four factors and their rewards.",
+          "TC = FC + VC; AC = TC ÷ Q.",
+          "Profit = TR − TC."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The reward for capital is…",
+          "options": [
+            "Interest",
+            "Rent",
+            "Wages",
+            "Profit"
+          ],
+          "answer": 0,
+          "hint": "Lending money.",
+          "explain": "Interest."
+        },
+        {
+          "q": "Rent of a factory is a…",
+          "options": [
+            "Variable cost",
+            "Marginal cost",
+            "Revenue",
+            "Fixed cost"
+          ],
+          "answer": 3,
+          "hint": "Does not change with output.",
+          "explain": "A fixed cost."
+        },
+        {
+          "q": "TR = ₦50,000 and TC = ₦35,000. Profit = ?",
+          "options": [
+            "₦35,000",
+            "₦50,000",
+            "₦15,000",
+            "₦85,000"
+          ],
+          "answer": 2,
+          "hint": "TR − TC.",
+          "explain": "₦15,000."
+        },
+        {
+          "q": "TC = ₦12,000 for 400 units. Average cost = ?",
+          "options": [
+            "₦48",
+            "₦30",
+            "₦300",
+            "₦3"
+          ],
+          "answer": 1,
+          "hint": "TC ÷ Q.",
+          "explain": "12,000 ÷ 400 = 30."
+        },
+        {
+          "q": "Diminishing returns occur when…",
+          "options": [
+            "Extra units of a variable factor add less output",
+            "All factors increase",
+            "Prices fall",
+            "Demand rises"
+          ],
+          "answer": 0,
+          "hint": "Fixed factor limits.",
+          "explain": "Marginal product falls."
+        }
+      ]
     },
     {
       "code": "market-structures",
       "title": "Market structures",
       "summary": "Perfect competition, monopoly and other market structures.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Market structure describes how many firms compete and how much power they have over price.",
+        "sections": [
+          {
+            "heading": "Perfect competition",
+            "body": [
+              "Many buyers and sellers, identical products, free entry and exit, perfect information. Firms are price takers and earn normal profit in the long run."
+            ]
+          },
+          {
+            "heading": "Monopoly and others",
+            "body": [
+              "A monopoly is a single seller with barriers to entry; it is a price maker and may earn abnormal profit. Natural monopolies arise where one firm is most efficient (e.g. water supply).",
+              "Monopolistic competition: many firms with differentiated products. Oligopoly: a few large firms (e.g. telecoms)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is a firm in perfect competition a “price taker”?",
+          "steps": [
+            "There are many firms selling identical products.",
+            "If it charged more, buyers would go elsewhere; so it accepts the market price."
+          ],
+          "answer": "Many identical sellers mean it cannot influence the price"
+        },
+        "key_points": [
+          "Perfect competition: many firms, identical products.",
+          "Monopoly: one firm, barriers to entry, price maker.",
+          "Oligopoly: a few large firms."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A market with a single seller is a…",
+          "options": [
+            "Duopoly",
+            "Monopoly",
+            "Oligopoly",
+            "Perfect competition"
+          ],
+          "answer": 1,
+          "hint": "Mono = one.",
+          "explain": "Monopoly."
+        },
+        {
+          "q": "A few large firms dominating a market is…",
+          "options": [
+            "Oligopoly",
+            "Monopoly",
+            "Perfect competition",
+            "Barter"
+          ],
+          "answer": 0,
+          "hint": "Like mobile networks.",
+          "explain": "Oligopoly."
+        },
+        {
+          "q": "In perfect competition firms are…",
+          "options": [
+            "Price makers",
+            "Monopolies",
+            "Government-owned",
+            "Price takers"
+          ],
+          "answer": 3,
+          "hint": "Accept market price.",
+          "explain": "Price takers."
+        },
+        {
+          "q": "Which is a barrier to entry?",
+          "options": [
+            "Identical products",
+            "Many buyers",
+            "A patent",
+            "Free information"
+          ],
+          "answer": 2,
+          "hint": "Legal protection.",
+          "explain": "Patents block entry."
+        },
+        {
+          "q": "Product differentiation is a feature of…",
+          "options": [
+            "Barter",
+            "Monopolistic competition",
+            "Perfect competition",
+            "Pure monopoly only"
+          ],
+          "answer": 1,
+          "hint": "Brands differ.",
+          "explain": "Monopolistic competition."
+        }
+      ]
     },
     {
       "code": "money-and-banking",
       "title": "Money and banking",
       "summary": "Functions of money, inflation, commercial and central banks and the money market.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Money makes exchange easy; banks keep and lend it.",
+        "sections": [
+          {
+            "heading": "Money and inflation",
+            "body": [
+              "Functions: medium of exchange, measure of value, store of value, standard of deferred payment. Qualities: acceptability, durability, portability, divisibility, scarcity.",
+              "Inflation is a persistent rise in the general price level; causes include excess demand (demand-pull) and rising costs (cost-push)."
+            ]
+          },
+          {
+            "heading": "Banks",
+            "body": [
+              "Commercial banks accept deposits, give loans and transfer money. The Central Bank of Nigeria issues currency, is banker to government and banks, and controls money supply.",
+              "Monetary tools: the monetary policy rate, cash reserve ratio and open market operations."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which body issues the naira and regulates commercial banks?",
+          "steps": [
+            "Currency issue and supervision are central-bank functions.",
+            "In Nigeria this is the CBN."
+          ],
+          "answer": "The Central Bank of Nigeria"
+        },
+        "key_points": [
+          "Four functions of money.",
+          "Demand-pull and cost-push inflation.",
+          "The CBN controls money supply."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Money used to buy goods acts as a…",
+          "options": [
+            "Barter",
+            "Medium of exchange",
+            "Store of value",
+            "Standard of deferred payment"
+          ],
+          "answer": 1,
+          "hint": "Exchange.",
+          "explain": "Medium of exchange."
+        },
+        {
+          "q": "A persistent rise in the general price level is…",
+          "options": [
+            "Inflation",
+            "Deflation",
+            "Recession",
+            "Devaluation"
+          ],
+          "answer": 0,
+          "hint": "Prices up.",
+          "explain": "Inflation."
+        },
+        {
+          "q": "The bankers’ bank in Nigeria is the…",
+          "options": [
+            "First Bank",
+            "Bank of Industry",
+            "Stock Exchange",
+            "Central Bank of Nigeria"
+          ],
+          "answer": 3,
+          "hint": "Apex bank.",
+          "explain": "The CBN."
+        },
+        {
+          "q": "Raising the cash reserve ratio tends to…",
+          "options": [
+            "Increase exports",
+            "Reduce taxes",
+            "Reduce money supply",
+            "Increase money supply"
+          ],
+          "answer": 2,
+          "hint": "Banks lend less.",
+          "explain": "It reduces lending."
+        },
+        {
+          "q": "Inflation caused by rising production costs is…",
+          "options": [
+            "Hyper",
+            "Cost-push",
+            "Demand-pull",
+            "Imported only"
+          ],
+          "answer": 1,
+          "hint": "Costs push prices.",
+          "explain": "Cost-push inflation."
+        }
+      ]
     },
     {
       "code": "national-income",
       "title": "National income",
       "summary": "Measuring national income, GDP, and the uses and limits of national income data.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "National income measures the total value of goods and services an economy produces.",
+        "sections": [
+          {
+            "heading": "Measures",
+            "body": [
+              "Gross Domestic Product (GDP): value of final goods and services produced within a country in a year. GNP adds net income from abroad.",
+              "Methods: output (value added), income and expenditure (C + I + G + X − M). Per capita income = national income ÷ population."
+            ]
+          },
+          {
+            "heading": "Uses and limits",
+            "body": [
+              "Uses: comparing living standards over time and between countries, and planning.",
+              "Limits: the informal sector and home production are missed, prices change, and income distribution is hidden."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A country’s GDP is ₦500 billion and its population is 10 million. Find GDP per capita.",
+          "steps": [
+            "Per capita = GDP ÷ population.",
+            "500,000,000,000 ÷ 10,000,000 = 50,000."
+          ],
+          "answer": "₦50,000"
+        },
+        "key_points": [
+          "GDP counts production within a country.",
+          "Expenditure method: C + I + G + X − M.",
+          "Per capita = national income ÷ population."
+        ]
+      },
+      "practice": [
+        {
+          "q": "GDP measures output produced…",
+          "options": [
+            "By citizens abroad only",
+            "By government only",
+            "In one firm",
+            "Within a country"
+          ],
+          "answer": 3,
+          "hint": "Domestic.",
+          "explain": "Within the country’s borders."
+        },
+        {
+          "q": "In C + I + G + (X − M), M stands for…",
+          "options": [
+            "Manufacturing",
+            "Market price",
+            "Imports",
+            "Money"
+          ],
+          "answer": 2,
+          "hint": "Subtracted.",
+          "explain": "Imports."
+        },
+        {
+          "q": "GDP ₦200 bn, population 4 m. Per capita income:",
+          "options": [
+            "₦500",
+            "₦50,000",
+            "₦5,000",
+            "₦800,000"
+          ],
+          "answer": 1,
+          "hint": "Divide.",
+          "explain": "200,000,000,000 ÷ 4,000,000."
+        },
+        {
+          "q": "A limitation of national income data is…",
+          "options": [
+            "It misses the informal sector",
+            "It counts every activity perfectly",
+            "It shows income distribution",
+            "It never changes"
+          ],
+          "answer": 0,
+          "hint": "Unrecorded work.",
+          "explain": "Informal activity is often missed."
+        },
+        {
+          "q": "GNP = GDP plus…",
+          "options": [
+            "Imports",
+            "Depreciation",
+            "Taxes",
+            "Net income from abroad"
+          ],
+          "answer": 3,
+          "hint": "Citizens’ earnings abroad.",
+          "explain": "Net factor income from abroad."
+        }
+      ]
     },
     {
       "code": "public-finance",
       "title": "Public finance",
       "summary": "Government revenue, expenditure, taxation, budgets and public debt.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Public finance covers how government raises and spends money.",
+        "sections": [
+          {
+            "heading": "Revenue and taxes",
+            "body": [
+              "Revenue: taxes, oil revenue, fees, fines, grants and loans. Direct taxes are paid by the person taxed (personal income tax, company tax); indirect taxes are on spending (VAT, customs duties).",
+              "Progressive taxes take a higher percentage from higher incomes; regressive taxes take a higher percentage from lower incomes."
+            ]
+          },
+          {
+            "heading": "Budgets and debt",
+            "body": [
+              "A balanced budget has revenue = expenditure; a deficit spends more than it raises; a surplus raises more than it spends.",
+              "Public debt is money government owes; it may be internal or external."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Government plans revenue of ₦10 trillion and spending of ₦13 trillion. What kind of budget is this?",
+          "steps": [
+            "Spending exceeds revenue.",
+            "That is a deficit budget of ₦3 trillion."
+          ],
+          "answer": "A deficit budget"
+        },
+        "key_points": [
+          "Direct vs indirect taxes.",
+          "Progressive takes more from higher incomes.",
+          "Deficit: spending > revenue."
+        ]
+      },
+      "practice": [
+        {
+          "q": "VAT is an example of…",
+          "options": [
+            "A grant",
+            "A fine",
+            "An indirect tax",
+            "A direct tax"
+          ],
+          "answer": 2,
+          "hint": "On spending.",
+          "explain": "Indirect tax."
+        },
+        {
+          "q": "A tax that takes a higher percentage from the rich is…",
+          "options": [
+            "Indirect",
+            "Progressive",
+            "Regressive",
+            "Proportional"
+          ],
+          "answer": 1,
+          "hint": "Rate rises with income.",
+          "explain": "Progressive."
+        },
+        {
+          "q": "When revenue exceeds expenditure, the budget is in…",
+          "options": [
+            "Surplus",
+            "Deficit",
+            "Balance",
+            "Debt"
+          ],
+          "answer": 0,
+          "hint": "More in than out.",
+          "explain": "Surplus."
+        },
+        {
+          "q": "Company income tax is a…",
+          "options": [
+            "Indirect tax",
+            "Customs duty",
+            "Excise duty",
+            "Direct tax"
+          ],
+          "answer": 3,
+          "hint": "Paid by the taxed firm.",
+          "explain": "Direct tax."
+        },
+        {
+          "q": "Money a government borrows from foreign lenders is…",
+          "options": [
+            "Revenue",
+            "A surplus",
+            "External debt",
+            "Internal debt"
+          ],
+          "answer": 2,
+          "hint": "From abroad.",
+          "explain": "External debt."
+        }
+      ]
     },
     {
       "code": "international-trade",
       "title": "International trade",
       "summary": "Why countries trade, balance of payments, exchange rates and trade organisations.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Countries trade because they can produce different goods at different costs.",
+        "sections": [
+          {
+            "heading": "Why trade",
+            "body": [
+              "Comparative advantage: a country should specialise in goods it produces at lower opportunity cost. Nigeria exports crude oil and cocoa and imports machinery and refined fuels."
+            ]
+          },
+          {
+            "heading": "Balance of payments and exchange rates",
+            "body": [
+              "The balance of trade = visible exports − visible imports. The balance of payments records all transactions (current and capital accounts).",
+              "Exchange rates may be fixed, floating or managed. Devaluation makes exports cheaper and imports dearer. Organisations: WTO, ECOWAS, AfCFTA, OPEC."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Nigeria’s visible exports are ₦9 trillion and visible imports ₦7 trillion. Find the balance of trade.",
+          "steps": [
+            "Balance of trade = exports − imports.",
+            "9 − 7 = 2."
+          ],
+          "answer": "A surplus of ₦2 trillion"
+        },
+        "key_points": [
+          "Specialise by comparative advantage.",
+          "Balance of trade counts visible goods only.",
+          "Devaluation makes exports cheaper."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Trade based on lower opportunity cost follows the principle of…",
+          "options": [
+            "Absolute poverty",
+            "Monopoly",
+            "Inflation",
+            "Comparative advantage"
+          ],
+          "answer": 3,
+          "hint": "Ricardo.",
+          "explain": "Comparative advantage."
+        },
+        {
+          "q": "Balance of trade = ?",
+          "options": [
+            "Imports − exports",
+            "GDP − GNP",
+            "Visible exports − visible imports",
+            "All receipts − payments"
+          ],
+          "answer": 2,
+          "hint": "Goods only.",
+          "explain": "Visible exports minus visible imports."
+        },
+        {
+          "q": "Devaluation tends to make exports…",
+          "options": [
+            "Unchanged",
+            "Cheaper abroad",
+            "More expensive abroad",
+            "Illegal"
+          ],
+          "answer": 1,
+          "hint": "Weaker currency.",
+          "explain": "Cheaper for foreign buyers."
+        },
+        {
+          "q": "Nigeria belongs to which oil producers’ organisation?",
+          "options": [
+            "OPEC",
+            "NATO",
+            "EU",
+            "ASEAN"
+          ],
+          "answer": 0,
+          "hint": "Petroleum exporters.",
+          "explain": "OPEC."
+        },
+        {
+          "q": "The African Continental Free Trade Area is abbreviated…",
+          "options": [
+            "ECOWAS",
+            "AU",
+            "WTO",
+            "AfCFTA"
+          ],
+          "answer": 3,
+          "hint": "Continent-wide trade.",
+          "explain": "AfCFTA."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

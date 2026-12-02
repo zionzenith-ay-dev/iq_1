@@ -6,6 +6,18 @@
 ## Unreleased
 
 ### Added
+- **More content:**
+  - **High School:** Physics, Chemistry, Economics, Government and Computer Science are complete. That makes 9 of 14 High School subjects, 25 complete subjects and 850 practice questions.
+  - **TechKids:** every Pro course is now complete (Business Development, Media Production and Project Management were added), for 11 complete courses.
+  - **Mocks:** WAEC and NECO mocks now have 90 questions and JAMB 80.
+- **Word Grid:** IQSkool's own word board game in MindGames (Pro).
+  - Build words across and down an 11 × 11 board from a rack of seven tiles, crossing the words already there.
+  - Every word, including any formed sideways, is checked against the reviewed word list.
+  - It has its own letter values, and practice games are unlimited.
+- **The Weekly Cup:** MindGames' weekly tournament for each age group, now a lead feature on the MindGames hub and in the menu.
+  - **Three events:** the Q-Maths sprint, the week's Word Grid cup board (the same tiles for everyone in the age group) and chess puzzles solved that week.
+  - **Standings:** combined, first names only; ages 5–7 see only their own points.
+  - **Prizes:** each Monday the top three win gold, silver and bronze with bonus XP. Results and history are kept.
 - **Demo one-click sign-in** (`/dev/login`, local and staging only, never production): sign in as any demo account (learners, parents, educators, the lead tutor, schools, judges, sponsors, authors, staff) or demo child in one click, with the same dashboards and permissions as a real sign-in.
 - **Paystack demo:** two new demo families on the Free plan, Chioma Okafor with Ebuka and Ibrahim Bello with Fatima. One button signs the parent in and opens a Pro checkout, completed by the local test checkout or Paystack test mode.
 - **`docs/progress.md`** now lists every StudyMate subject, TechKids course, EdNet course, mock and game with its status.

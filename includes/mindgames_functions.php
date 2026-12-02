@@ -346,3 +346,123 @@ function mg_tournament_history(array $profile): array
                              AND (o.score > e.score OR (o.score = e.score AND o.duration_ms < e.duration_ms))) AS rank_pos
                    FROM mg_tournament_entries e JOIN mg_tournaments t ON t.id = e.tournament_id WHERE e.learner_id = ? AND e.submitted_at IS NOT NULL ORDER BY t.ends_at DESC LIMIT 10', [$profile['id']]);
 }
+
+// --- the Weekly Cup: MindGames' weekly tournament per age band ------------------------------------------------------
+// Three events count each ISO week (Monday 00:00 UTC to the next Monday): the Q-Maths sprint (10 points a right answer),
+// the week's Word Grid cup board (its score, up to 200) and chess puzzles solved that week (10 points each, up to 100).
+// Standings show first names only; ages 5–7 see only their own points (SG-05). When the week closes the final places
+// are stored and the top three in each band win gold, silver and bronze with bonus XP.
+
+const MG_CUP_WORDGRID_MAX = 200;
+const MG_CUP_PUZZLES_MAX = 100;
+const MG_CUP_AWARDS = [1 => ['gold', 150], 2 => ['silver', 100], 3 => ['bronze', 50]];   // place => [award, bonus XP]
+
+/** Every learner's Cup points in a band for a week: learner_id => [name, sprint, wordgrid, puzzles, points]. */
+function mg_cup_points(string $band, string $week): array
+{
+    [$a, $b] = gm_week_bounds($week);
+    $rows = [];
+    $add = function (string $id, string $name, string $k, int $v) use (&$rows): void {
+        $rows[$id] ??= ['learner_id' => $id, 'name' => $name, 'sprint' => 0, 'wordgrid' => 0, 'puzzles' => 0];
+        $rows[$id][$k] = $v;
+    };
+    foreach (db_all('SELECT e.learner_id, p.display_name, e.score FROM mg_tournament_entries e JOIN mg_tournaments t ON t.id = e.tournament_id
+                     JOIN prf_learner_profiles p ON p.id = e.learner_id WHERE t.code = ? AND t.band = ? AND e.submitted_at IS NOT NULL', ["qm-sprint-$week", $band]) as $r) {
+        $add((string) $r['learner_id'], (string) $r['display_name'], 'sprint', (int) $r['score'] * 10);
+    }
+    foreach (db_all("SELECT g.learner_id, p.display_name, g.score FROM mg_wordgrid_games g JOIN prf_learner_profiles p ON p.id = g.learner_id
+                     WHERE g.mode = 'cup' AND g.week = ? AND g.band = ?", [$week, $band]) as $r) {
+        $add((string) $r['learner_id'], (string) $r['display_name'], 'wordgrid', min(MG_CUP_WORDGRID_MAX, (int) $r['score']));
+    }
+    foreach (db_all('SELECT a.learner_id, p.display_name, COUNT(*) AS n FROM mg_puzzle_attempts a JOIN prf_learner_profiles p ON p.id = a.learner_id
+                     WHERE p.band = ? AND a.solved_at >= ? AND a.solved_at < ? GROUP BY a.learner_id, p.display_name', [$band, $a, $b]) as $r) {
+        $add((string) $r['learner_id'], (string) $r['display_name'], 'puzzles', min(MG_CUP_PUZZLES_MAX, (int) $r['n'] * 10));
+    }
+    foreach ($rows as &$r) {
+        $r['points'] = $r['sprint'] + $r['wordgrid'] + $r['puzzles'];
+    }
+    unset($r);
+    uasort($rows, fn ($x, $y) => [$y['points'], $x['name']] <=> [$x['points'], $y['name']]);
+    return $rows;
+}
+
+/** This week's standings for the learner's band (first names; ages 5–7 see only themselves). */
+function mg_cup_standings(array $profile, ?string $week = null, int $limit = 20): array
+{
+    $out = [];
+    $i = 0;
+    foreach (mg_cup_points((string) $profile['band'], $week ?? gm_week()) as $id => $r) {
+        $out[] = $r + ['rank' => ++$i, 'me' => $id === $profile['id']];
+    }
+    if (($profile['band'] ?? '') === 'little') {
+        return array_values(array_filter($out, fn ($r) => $r['me']));
+    }
+    $mine = array_values(array_filter($out, fn ($r) => $r['me']));
+    $top = array_slice($out, 0, $limit);
+    if ($mine !== [] && $mine[0]['rank'] > $limit) {
+        $top[] = $mine[0];   // always show where I am
+    }
+    return $top;
+}
+
+/** The learner's own Cup line this week (zeros before they play). */
+function mg_cup_me(array $profile): array
+{
+    foreach (mg_cup_standings($profile, null, 1000) as $r) {
+        if ($r['me']) {
+            return $r;
+        }
+    }
+    return ['sprint' => 0, 'wordgrid' => 0, 'puzzles' => 0, 'points' => 0, 'rank' => null];
+}
+
+/** Close every finished week that has no results yet: store places and award gold, silver and bronze. Returns weeks closed. */
+function mg_cup_close_due(): int
+{
+    $weeks = array_column(db_all("SELECT DISTINCT week FROM mg_wordgrid_games WHERE mode = 'cup' AND week < ?
+                                  UNION SELECT DISTINCT SUBSTRING(code, 11) FROM mg_tournaments WHERE kind = 'qmaths_sprint' AND code LIKE 'qm-sprint-%' AND ends_at <= UTC_TIMESTAMP(3)", [gm_week()]), 'week');
+    $closed = 0;
+    foreach ($weeks as $week) {
+        if ($week >= gm_week() || db_one('SELECT 1 AS x FROM mg_cup_results WHERE week = ? LIMIT 1', [$week]) !== null) {
+            continue;
+        }
+        db_tx(function () use ($week): void {
+            foreach (['little', 'junior', 'teen', 'senior'] as $band) {
+                $place = 0;
+                foreach (mg_cup_points($band, $week) as $id => $r) {
+                    if ($r['points'] <= 0) {
+                        continue;
+                    }
+                    $place++;
+                    $p = db_one('SELECT id, org_id, pseudo_id FROM prf_learner_profiles WHERE id = ?', [$id]);
+                    $award = MG_CUP_AWARDS[$place][0] ?? null;
+                    db_exec('INSERT IGNORE INTO mg_cup_results (week, learner_id, band, org_id, points, rank_pos, award) VALUES (?, ?, ?, ?, ?, ?, ?)',
+                        [$week, $id, $band, $p['org_id'], $r['points'], $place, $award]);
+                    if ($award !== null) {
+                        $xp = MG_CUP_AWARDS[$place][1];
+                        $src = uuid7();
+                        db_exec("INSERT IGNORE INTO gm_xp_ledger (id, org_id, learner_id, amount, reason, source_event_id) VALUES (?, ?, ?, ?, 'weekly_cup', ?)",
+                            [uuid7(), $p['org_id'], $id, $xp, $src]);
+                        notify_in_app('learner', $id, 'rewards', t('play.cup_award_title', ['award' => t('play.cup_awards.' . $award)]),
+                            t('play.cup_award_body', ['week' => substr($week, 6), 'xp' => $xp]), '/play/tournaments', "cup:$week:$id");
+                    }
+                }
+            }
+        });
+        $closed++;
+    }
+    return $closed;
+}
+
+/** Last week's podium for a band (first names), and the learner's own past Cup results. */
+function mg_cup_podium(string $band, ?string $week = null): array
+{
+    $week ??= gm_week(time() - 7 * 86400);
+    return db_all('SELECT r.rank_pos, r.award, r.points, p.display_name FROM mg_cup_results r JOIN prf_learner_profiles p ON p.id = r.learner_id
+                   WHERE r.week = ? AND r.band = ? AND r.award IS NOT NULL ORDER BY r.rank_pos', [$week, $band]);
+}
+
+function mg_cup_history(array $profile): array
+{
+    return db_all('SELECT week, points, rank_pos, award FROM mg_cup_results WHERE learner_id = ? ORDER BY week DESC LIMIT 10', [$profile['id']]);
+}

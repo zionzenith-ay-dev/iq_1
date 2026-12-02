@@ -22,7 +22,10 @@ final class ExamprepFunctionsTest extends TestCase
             array_column(ep_mock_subjects(self::BECE), 'subject'), 'every Middle School subject prepares for BECE');
         $this->assertSame(['basic-science-technology', 'english-language', 'mathematics', 'quantitative-reasoning', 'social-studies', 'verbal-reasoning'],
             array_column(ep_mock_subjects(self::CE), 'subject'), 'JSS Mathematics also names Common Entrance but is the wrong level; Creative Arts is not a Common Entrance paper');
-        $this->assertSame(['biology', 'english-language', 'mathematics'], array_column(ep_mock_subjects(self::JAMB), 'subject'), '"JAMB UTME (CBT)" matches the label "JAMB (UTME)"');
+        $jamb = array_column(ep_mock_subjects(self::JAMB), 'subject');
+        $this->assertContains('mathematics', $jamb, '"JAMB UTME (CBT)" matches the label "JAMB (UTME)"');
+        $this->assertContains('physics', $jamb);
+        $this->assertNotContains('civic-education', $jamb, 'Civic Education is not a JAMB subject');
         $this->assertSame([], ep_mock_subjects(self::SAT), 'no SAT subject has lessons yet');
     }
 

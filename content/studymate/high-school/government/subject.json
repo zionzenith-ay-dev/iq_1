@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "government",
   "title": "Government",
-  "status": "outline",
+  "status": "full",
   "summary": "Concepts of government, constitutions, arms of government, parties and elections, Nigerian political history and international organisations for SSS 1–3.",
   "outcomes": [
     "Explain the basic concepts and arms of government",
@@ -15,48 +15,607 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "basic-concepts-of-government",
       "title": "Basic concepts of government",
       "summary": "Power, authority, sovereignty, legitimacy and forms of government.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Government is the machinery through which a state makes and enforces decisions.",
+        "sections": [
+          {
+            "heading": "Key concepts",
+            "body": [
+              "Power is the ability to make others act as you wish; authority is power accepted as rightful; legitimacy is the people’s acceptance of a government’s right to rule.",
+              "Sovereignty is supreme power within a state, free from outside control. Political culture and socialisation shape how citizens see government."
+            ]
+          },
+          {
+            "heading": "Forms of government",
+            "body": [
+              "Democracy, monarchy, aristocracy, oligarchy, military rule and totalitarianism. Unitary systems concentrate power at the centre; federal systems share it between levels; confederations keep power with member states."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A coup leader controls the army but citizens refuse to obey him. What does his rule lack?",
+          "steps": [
+            "He has force (power).",
+            "Without acceptance by the people, his rule lacks legitimacy."
+          ],
+          "answer": "Legitimacy"
+        },
+        "key_points": [
+          "Power, authority, legitimacy, sovereignty.",
+          "Unitary, federal and confederal systems.",
+          "Legitimacy comes from acceptance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Supreme power of a state within its territory is…",
+          "options": [
+            "Sovereignty",
+            "Legitimacy",
+            "Influence",
+            "Delegation"
+          ],
+          "answer": 0,
+          "hint": "Independence from outside control.",
+          "explain": "Sovereignty."
+        },
+        {
+          "q": "Power accepted as rightful is…",
+          "options": [
+            "Force",
+            "Coercion",
+            "Propaganda",
+            "Authority"
+          ],
+          "answer": 3,
+          "hint": "Legitimate power.",
+          "explain": "Authority."
+        },
+        {
+          "q": "Nigeria’s system of sharing power between levels is…",
+          "options": [
+            "Confederal",
+            "Monarchical",
+            "Federal",
+            "Unitary"
+          ],
+          "answer": 2,
+          "hint": "Federal, state, local.",
+          "explain": "A federal system."
+        },
+        {
+          "q": "Rule by a few wealthy people is…",
+          "options": [
+            "Anarchy",
+            "Oligarchy",
+            "Democracy",
+            "Monarchy"
+          ],
+          "answer": 1,
+          "hint": "Oligo = few.",
+          "explain": "Oligarchy."
+        },
+        {
+          "q": "A government whose right to rule is accepted by the people has…",
+          "options": [
+            "Legitimacy",
+            "Sovereignty only",
+            "Military backing",
+            "A monarch"
+          ],
+          "answer": 0,
+          "hint": "Acceptance.",
+          "explain": "Legitimacy."
+        }
+      ]
     },
     {
       "code": "constitutions",
       "title": "Constitutions",
       "summary": "Types and features of constitutions, federalism and separation of powers.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A constitution is the body of rules that sets out how a country is governed.",
+        "sections": [
+          {
+            "heading": "Types and features",
+            "body": [
+              "Written or unwritten (the UK’s is largely unwritten); rigid (hard to amend, like Nigeria’s) or flexible.",
+              "Sources: conventions, statutes, judicial precedents, customs and the work of jurists."
+            ]
+          },
+          {
+            "heading": "Federalism and separation of powers",
+            "body": [
+              "Federalism shares powers through exclusive (federal only), concurrent (federal and state) and residual (state) lists.",
+              "Separation of powers (Montesquieu) divides legislative, executive and judicial powers; checks and balances let each limit the others."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Defence appears only on the Exclusive Legislative List. Who can make laws on it?",
+          "steps": [
+            "The exclusive list belongs to the federal government.",
+            "Only the National Assembly may legislate on it."
+          ],
+          "answer": "Only the federal legislature (National Assembly)"
+        },
+        "key_points": [
+          "Written/unwritten, rigid/flexible constitutions.",
+          "Exclusive, concurrent and residual lists.",
+          "Separation of powers with checks and balances."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A constitution that is difficult to amend is…",
+          "options": [
+            "Customary",
+            "Rigid",
+            "Flexible",
+            "Unwritten"
+          ],
+          "answer": 1,
+          "hint": "Special procedure.",
+          "explain": "A rigid constitution."
+        },
+        {
+          "q": "The theory of separation of powers is linked to…",
+          "options": [
+            "Montesquieu",
+            "Karl Marx",
+            "Plato",
+            "Lenin"
+          ],
+          "answer": 0,
+          "hint": "French philosopher.",
+          "explain": "Baron de Montesquieu."
+        },
+        {
+          "q": "Matters on which both federal and state governments legislate are on the…",
+          "options": [
+            "Exclusive list",
+            "Residual list",
+            "Supplementary list",
+            "Concurrent list"
+          ],
+          "answer": 3,
+          "hint": "Shared.",
+          "explain": "Concurrent list."
+        },
+        {
+          "q": "Which country has a largely unwritten constitution?",
+          "options": [
+            "USA",
+            "Ghana",
+            "United Kingdom",
+            "Nigeria"
+          ],
+          "answer": 2,
+          "hint": "Conventions and statutes.",
+          "explain": "The UK."
+        },
+        {
+          "q": "Residual matters belong to…",
+          "options": [
+            "The courts",
+            "State governments",
+            "Federal government",
+            "Local governments only"
+          ],
+          "answer": 1,
+          "hint": "Left over.",
+          "explain": "States (in Nigeria)."
+        }
+      ]
     },
     {
       "code": "arms-of-government",
       "title": "Arms of government",
       "summary": "The legislature, executive and judiciary and how they check each other.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Government has three arms: the legislature makes laws, the executive carries them out and the judiciary interprets them.",
+        "sections": [
+          {
+            "heading": "The three arms",
+            "body": [
+              "Legislature: Nigeria’s National Assembly has the Senate (109) and House of Representatives (360). It makes laws, approves budgets and checks the executive.",
+              "Executive: President, Vice-President, ministers and the civil service. Judiciary: courts headed by the Supreme Court."
+            ]
+          },
+          {
+            "heading": "Checks and balances",
+            "body": [
+              "The President can veto bills; the legislature can override a veto with a two-thirds majority and can impeach; courts can declare laws or actions unconstitutional (judicial review)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can the legislature pass a bill the President has vetoed?",
+          "steps": [
+            "A veto can be overridden.",
+            "Both houses must pass it again by a two-thirds majority."
+          ],
+          "answer": "By a two-thirds majority in both houses"
+        },
+        "key_points": [
+          "Senate 109; House of Representatives 360.",
+          "Executive implements; judiciary interprets.",
+          "Veto, override, impeachment and judicial review."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many senators are in Nigeria’s Senate?",
+          "options": [
+            "36",
+            "774",
+            "109",
+            "360"
+          ],
+          "answer": 2,
+          "hint": "3 per state + 1 FCT.",
+          "explain": "109."
+        },
+        {
+          "q": "Which arm interprets laws?",
+          "options": [
+            "Civil service",
+            "Judiciary",
+            "Legislature",
+            "Executive"
+          ],
+          "answer": 1,
+          "hint": "Courts.",
+          "explain": "The judiciary."
+        },
+        {
+          "q": "Removing a President through the legislature is…",
+          "options": [
+            "Impeachment",
+            "Veto",
+            "Referendum",
+            "Recall of judges"
+          ],
+          "answer": 0,
+          "hint": "Formal charges.",
+          "explain": "Impeachment."
+        },
+        {
+          "q": "The power of courts to declare a law unconstitutional is…",
+          "options": [
+            "Veto",
+            "Delegation",
+            "Ratification",
+            "Judicial review"
+          ],
+          "answer": 3,
+          "hint": "Courts review laws.",
+          "explain": "Judicial review."
+        },
+        {
+          "q": "The civil service belongs to the…",
+          "options": [
+            "Judiciary",
+            "Electoral body",
+            "Executive",
+            "Legislature"
+          ],
+          "answer": 2,
+          "hint": "Implements policy.",
+          "explain": "The executive arm."
+        }
+      ]
     },
     {
       "code": "political-parties-and-elections",
       "title": "Political parties and elections",
       "summary": "Political parties, pressure groups, electoral systems and electoral bodies.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Political parties compete for power; pressure groups influence policy without seeking office.",
+        "sections": [
+          {
+            "heading": "Parties and pressure groups",
+            "body": [
+              "Political parties aggregate interests, present candidates and form governments or oppositions. Party systems: one-party, two-party, multi-party.",
+              "Pressure groups (e.g. NLC, NBA, ASUU) influence government through lobbying, strikes, petitions and media."
+            ]
+          },
+          {
+            "heading": "Elections",
+            "body": [
+              "Electoral systems: simple majority (first-past-the-post), absolute majority, and proportional representation.",
+              "INEC registers parties and voters and conducts elections; free and fair elections need an independent electoral body, secret ballot and impartial courts."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the main difference between a political party and a pressure group?",
+          "steps": [
+            "Both seek to influence government.",
+            "Only a political party seeks to win elections and form a government."
+          ],
+          "answer": "A party seeks to control government; a pressure group only influences it"
+        },
+        "key_points": [
+          "Parties seek power; pressure groups seek influence.",
+          "Simple majority, absolute majority, proportional representation.",
+          "INEC conducts elections."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The NLC is an example of a…",
+          "options": [
+            "Political party",
+            "Court",
+            "Ministry",
+            "Pressure group"
+          ],
+          "answer": 3,
+          "hint": "Labour union.",
+          "explain": "A pressure group."
+        },
+        {
+          "q": "A system where seats match each party’s share of votes is…",
+          "options": [
+            "Absolute majority",
+            "Run-off only",
+            "Proportional representation",
+            "Simple majority"
+          ],
+          "answer": 2,
+          "hint": "Shares of votes.",
+          "explain": "Proportional representation."
+        },
+        {
+          "q": "Which body registers political parties in Nigeria?",
+          "options": [
+            "CBN",
+            "INEC",
+            "NBA",
+            "NLC"
+          ],
+          "answer": 1,
+          "hint": "Electoral commission.",
+          "explain": "INEC."
+        },
+        {
+          "q": "A secret ballot helps to…",
+          "options": [
+            "Prevent intimidation of voters",
+            "Count votes faster",
+            "Reduce turnout",
+            "Choose judges"
+          ],
+          "answer": 0,
+          "hint": "Privacy of choice.",
+          "explain": "Voters cannot be intimidated."
+        },
+        {
+          "q": "A country with many competing parties has a…",
+          "options": [
+            "One-party system",
+            "Two-party system",
+            "Monarchy",
+            "Multi-party system"
+          ],
+          "answer": 3,
+          "hint": "Many parties.",
+          "explain": "Multi-party system."
+        }
+      ]
     },
     {
       "code": "nigerian-political-history",
       "title": "Nigerian political history",
       "summary": "Pre-colonial systems, colonial rule, independence and Nigeria’s republics.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Nigeria’s political history runs from pre-colonial states through colonial rule to independence and several republics.",
+        "sections": [
+          {
+            "heading": "Pre-colonial and colonial",
+            "body": [
+              "Pre-colonial systems: the Hausa-Fulani emirates (centralised), the Yoruba Oyo empire (Alaafin with checks by the Oyo Mesi) and Igbo village democracies.",
+              "Britain used indirect rule through traditional rulers. Lagos became a colony in 1861; the north and south were amalgamated in 1914 by Lord Lugard."
+            ]
+          },
+          {
+            "heading": "Independence and republics",
+            "body": [
+              "Independence: 1 October 1960; republic: 1963. Military rule from 1966, with civilian republics in 1979–1983 and from 29 May 1999 (Fourth Republic).",
+              "Constitutions: Clifford (1922), Richards (1946), Macpherson (1951), Lyttleton (1954), and the 1960, 1963, 1979 and 1999 constitutions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In what year were the Northern and Southern Protectorates amalgamated, and by whom?",
+          "steps": [
+            "The amalgamation created modern Nigeria.",
+            "It was done in 1914 by Lord Lugard."
+          ],
+          "answer": "1914, by Lord Frederick Lugard"
+        },
+        "key_points": [
+          "Indirect rule used traditional rulers.",
+          "Amalgamation in 1914; independence in 1960.",
+          "The Fourth Republic began on 29 May 1999."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria became a republic in…",
+          "options": [
+            "1966",
+            "1979",
+            "1963",
+            "1960"
+          ],
+          "answer": 2,
+          "hint": "Three years after independence.",
+          "explain": "1963."
+        },
+        {
+          "q": "The colonial policy of ruling through traditional rulers was…",
+          "options": [
+            "Federalism",
+            "Indirect rule",
+            "Assimilation",
+            "Apartheid"
+          ],
+          "answer": 1,
+          "hint": "Lugard’s system.",
+          "explain": "Indirect rule."
+        },
+        {
+          "q": "The Fourth Republic began on…",
+          "options": [
+            "29 May 1999",
+            "1 October 1960",
+            "1 October 1979",
+            "12 June 1993"
+          ],
+          "answer": 0,
+          "hint": "Democracy Day.",
+          "explain": "29 May 1999."
+        },
+        {
+          "q": "Which constitution introduced the elective principle in 1922?",
+          "options": [
+            "Richards",
+            "Macpherson",
+            "Lyttleton",
+            "Clifford"
+          ],
+          "answer": 3,
+          "hint": "Elections in Lagos and Calabar.",
+          "explain": "The Clifford Constitution."
+        },
+        {
+          "q": "The Igbo pre-colonial political system was largely…",
+          "options": [
+            "An emirate",
+            "A monarchy like Oyo",
+            "Decentralised (village democracy)",
+            "A centralised empire"
+          ],
+          "answer": 2,
+          "hint": "Councils of elders.",
+          "explain": "Decentralised and republican."
+        }
+      ]
     },
     {
       "code": "international-organisations",
       "title": "International organisations",
       "summary": "The UN, AU, ECOWAS, the Commonwealth and Nigeria’s foreign policy.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "International organisations help states cooperate on peace, development and trade.",
+        "sections": [
+          {
+            "heading": "Key organisations",
+            "body": [
+              "United Nations (1945): General Assembly, Security Council (five permanent members with veto), Secretariat, International Court of Justice.",
+              "African Union (OAU 1963, AU 2002), ECOWAS (1975, Lagos Treaty), the Commonwealth (former British territories), OPEC."
+            ]
+          },
+          {
+            "heading": "Nigeria’s foreign policy",
+            "body": [
+              "Africa as the centrepiece: decolonisation, peacekeeping (ECOMOG in Liberia and Sierra Leone), non-alignment and good-neighbourliness."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which treaty created ECOWAS, and when?",
+          "steps": [
+            "ECOWAS was founded by West African states to promote economic integration.",
+            "It was created by the Treaty of Lagos in 1975."
+          ],
+          "answer": "The Treaty of Lagos, 1975"
+        },
+        "key_points": [
+          "UN 1945; Security Council permanent members have a veto.",
+          "OAU 1963 → AU 2002; ECOWAS 1975.",
+          "Africa is the centrepiece of Nigeria’s foreign policy."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many permanent members does the UN Security Council have?",
+          "options": [
+            "10",
+            "15",
+            "193",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "With veto power.",
+          "explain": "Five."
+        },
+        {
+          "q": "The OAU was replaced by the AU in…",
+          "options": [
+            "1975",
+            "1999",
+            "2002",
+            "1963"
+          ],
+          "answer": 2,
+          "hint": "Early 2000s.",
+          "explain": "2002."
+        },
+        {
+          "q": "ECOMOG was the military force of…",
+          "options": [
+            "OPEC",
+            "ECOWAS",
+            "The UN",
+            "The Commonwealth"
+          ],
+          "answer": 1,
+          "hint": "West African.",
+          "explain": "ECOWAS Monitoring Group."
+        },
+        {
+          "q": "The UN’s principal judicial organ is the…",
+          "options": [
+            "International Court of Justice",
+            "Security Council",
+            "General Assembly",
+            "Secretariat"
+          ],
+          "answer": 0,
+          "hint": "At The Hague.",
+          "explain": "The ICJ."
+        },
+        {
+          "q": "The centrepiece of Nigeria’s foreign policy is…",
+          "options": [
+            "Europe",
+            "Asia",
+            "The Americas",
+            "Africa"
+          ],
+          "answer": 3,
+          "hint": "Our continent.",
+          "explain": "Africa."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "physics",
   "title": "Physics",
-  "status": "outline",
+  "status": "full",
   "summary": "Measurement, motion and forces, energy and power, heat, waves, electricity and magnetism and modern physics for SSS 1–3.",
   "outcomes": [
     "Apply the equations of motion and Newton’s laws",
@@ -15,54 +15,710 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "measurement-and-units",
       "title": "Measurement and units",
       "summary": "Fundamental and derived quantities, units, dimensions and measuring instruments.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Physics measures the world precisely, using agreed units.",
+        "sections": [
+          {
+            "heading": "Quantities and units",
+            "body": [
+              "Fundamental quantities and SI units: length (metre, m), mass (kilogram, kg), time (second, s), current (ampere, A), temperature (kelvin, K), amount (mole), luminous intensity (candela).",
+              "Derived quantities combine them: speed (m/s), force (newton, N = kg m/s²), pressure (pascal, Pa = N/m²). Dimensions: force has dimensions MLT⁻²."
+            ]
+          },
+          {
+            "heading": "Instruments and accuracy",
+            "body": [
+              "Metre rule (to 1 mm), vernier calipers (to 0.1 mm), micrometer screw gauge (to 0.01 mm), stopwatch, beam and spring balances.",
+              "Reduce errors by repeating readings and averaging, reading scales at eye level (avoiding parallax) and checking zero error."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What are the dimensions of pressure?",
+          "steps": [
+            "Pressure = force ÷ area.",
+            "Force = MLT⁻² and area = L², so pressure = MLT⁻² ÷ L²."
+          ],
+          "answer": "ML⁻¹T⁻²"
+        },
+        "key_points": [
+          "Seven SI base units; others are derived.",
+          "Micrometer reads to 0.01 mm; vernier to 0.1 mm.",
+          "Repeat readings and avoid parallax."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The SI unit of mass is the…",
+          "options": [
+            "Pound",
+            "Kilogram",
+            "Gram",
+            "Newton"
+          ],
+          "answer": 1,
+          "hint": "Base unit.",
+          "explain": "The kilogram (kg)."
+        },
+        {
+          "q": "Which instrument measures the diameter of a thin wire most accurately?",
+          "options": [
+            "Micrometer screw gauge",
+            "Metre rule",
+            "Tape measure",
+            "Vernier calipers"
+          ],
+          "answer": 0,
+          "hint": "Reads to 0.01 mm.",
+          "explain": "The micrometer screw gauge."
+        },
+        {
+          "q": "The newton is equivalent to…",
+          "options": [
+            "kg m s⁻¹",
+            "kg m² s⁻²",
+            "kg s⁻²",
+            "kg m s⁻²"
+          ],
+          "answer": 3,
+          "hint": "F = ma.",
+          "explain": "1 N = 1 kg m/s²."
+        },
+        {
+          "q": "Which is a derived quantity?",
+          "options": [
+            "Time",
+            "Length",
+            "Velocity",
+            "Mass"
+          ],
+          "answer": 2,
+          "hint": "Combines base quantities.",
+          "explain": "Velocity = length ÷ time."
+        },
+        {
+          "q": "Reading a scale at an angle causes…",
+          "options": [
+            "No error",
+            "Parallax error",
+            "Zero error",
+            "Random error only"
+          ],
+          "answer": 1,
+          "hint": "Eye position.",
+          "explain": "Parallax error."
+        }
+      ]
     },
     {
       "code": "motion-and-forces",
       "title": "Motion and forces",
       "summary": "Motion graphs, equations of motion, Newton’s laws, momentum and projectiles.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Motion is described by distance, speed, velocity and acceleration; forces change motion.",
+        "sections": [
+          {
+            "heading": "Equations of motion",
+            "body": [
+              "For uniform acceleration: v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t.",
+              "On a velocity–time graph, the gradient is acceleration and the area under the line is distance."
+            ]
+          },
+          {
+            "heading": "Newton’s laws and momentum",
+            "body": [
+              "First law: a body stays at rest or in uniform motion unless a resultant force acts. Second: F = ma (rate of change of momentum). Third: action and reaction are equal and opposite.",
+              "Momentum p = mv; in a collision with no external force, total momentum is conserved."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A car accelerates from rest at 2 m/s² for 5 s. Find its final velocity and distance.",
+          "steps": [
+            "v = u + at = 0 + 2 × 5 = 10 m/s.",
+            "s = ut + ½at² = 0 + ½ × 2 × 25 = 25 m."
+          ],
+          "answer": "10 m/s and 25 m"
+        },
+        "key_points": [
+          "Four equations of motion for uniform acceleration.",
+          "Gradient of v–t = acceleration; area = distance.",
+          "F = ma; momentum is conserved."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 2 kg mass accelerates at 3 m/s². The force is…",
+          "options": [
+            "0.67 N",
+            "6 N",
+            "1.5 N",
+            "5 N"
+          ],
+          "answer": 1,
+          "hint": "F = ma.",
+          "explain": "2 × 3 = 6 N."
+        },
+        {
+          "q": "Momentum of a 1,000 kg car at 20 m/s:",
+          "options": [
+            "20,000 kg m/s",
+            "50 kg m/s",
+            "1,020 kg m/s",
+            "200 kg m/s"
+          ],
+          "answer": 0,
+          "hint": "p = mv.",
+          "explain": "1,000 × 20."
+        },
+        {
+          "q": "The area under a velocity–time graph gives…",
+          "options": [
+            "Acceleration",
+            "Force",
+            "Momentum",
+            "Distance"
+          ],
+          "answer": 3,
+          "hint": "Velocity × time.",
+          "explain": "Area = distance travelled."
+        },
+        {
+          "q": "A ball starts from rest and falls for 2 s (g = 10 m/s²). Its speed is…",
+          "options": [
+            "40 m/s",
+            "5 m/s",
+            "20 m/s",
+            "10 m/s"
+          ],
+          "answer": 2,
+          "hint": "v = u + at.",
+          "explain": "0 + 10 × 2 = 20 m/s."
+        },
+        {
+          "q": "Newton’s third law states that…",
+          "options": [
+            "Energy is conserved",
+            "Action and reaction are equal and opposite",
+            "F = ma",
+            "Bodies keep moving unless acted on"
+          ],
+          "answer": 1,
+          "hint": "Pairs of forces.",
+          "explain": "Every action has an equal and opposite reaction."
+        }
+      ]
     },
     {
       "code": "work-energy-and-power",
       "title": "Work, energy and power",
       "summary": "Work, kinetic and potential energy, power, machines and efficiency.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Work is done when a force moves its point of application; energy is the capacity to do work.",
+        "sections": [
+          {
+            "heading": "Work and energy",
+            "body": [
+              "Work W = F × d (in the direction of the force), unit joule (J). Kinetic energy = ½mv²; gravitational potential energy = mgh.",
+              "Energy is conserved: it changes form but the total stays the same."
+            ]
+          },
+          {
+            "heading": "Power and machines",
+            "body": [
+              "Power = work ÷ time, unit watt (W). Efficiency = useful output ÷ input × 100%.",
+              "For machines: MA = load ÷ effort; VR = effort distance ÷ load distance; efficiency = MA ÷ VR × 100%."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 50 kg student climbs 4 m of stairs in 8 s. Find the power (g = 10 m/s²).",
+          "steps": [
+            "Work = mgh = 50 × 10 × 4 = 2,000 J.",
+            "Power = 2,000 ÷ 8 = 250 W."
+          ],
+          "answer": "250 W"
+        },
+        "key_points": [
+          "W = Fd; KE = ½mv²; PE = mgh.",
+          "Power = work ÷ time.",
+          "Efficiency = MA ÷ VR × 100%."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Work done lifting 20 N through 3 m:",
+          "options": [
+            "17 J",
+            "60 J",
+            "23 J",
+            "6.7 J"
+          ],
+          "answer": 1,
+          "hint": "W = Fd.",
+          "explain": "20 × 3 = 60 J."
+        },
+        {
+          "q": "KE of a 2 kg ball moving at 3 m/s:",
+          "options": [
+            "9 J",
+            "6 J",
+            "18 J",
+            "3 J"
+          ],
+          "answer": 0,
+          "hint": "½mv².",
+          "explain": "½ × 2 × 9 = 9 J."
+        },
+        {
+          "q": "The unit of power is the…",
+          "options": [
+            "Joule",
+            "Newton",
+            "Pascal",
+            "Watt"
+          ],
+          "answer": 3,
+          "hint": "J/s.",
+          "explain": "The watt."
+        },
+        {
+          "q": "PE of 5 kg at 2 m height (g = 10):",
+          "options": [
+            "50 J",
+            "20 J",
+            "100 J",
+            "10 J"
+          ],
+          "answer": 2,
+          "hint": "mgh.",
+          "explain": "5 × 10 × 2 = 100 J."
+        },
+        {
+          "q": "MA = 4, VR = 5. Efficiency = ?",
+          "options": [
+            "9%",
+            "80%",
+            "125%",
+            "20%"
+          ],
+          "answer": 1,
+          "hint": "MA ÷ VR × 100.",
+          "explain": "4 ÷ 5 × 100 = 80%."
+        }
+      ]
     },
     {
       "code": "heat",
       "title": "Heat",
       "summary": "Temperature, thermal expansion, heat capacity, latent heat and gas laws.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Heat is energy transferred because of a temperature difference.",
+        "sections": [
+          {
+            "heading": "Temperature and heat capacity",
+            "body": [
+              "Kelvin = °C + 273. Heat Q = mcΔθ, where c is specific heat capacity (water: 4,200 J/kg K).",
+              "Latent heat is absorbed or released during a change of state without a change in temperature: Q = mL."
+            ]
+          },
+          {
+            "heading": "Expansion and gas laws",
+            "body": [
+              "Solids, liquids and gases expand when heated; gaps in railway lines allow for expansion.",
+              "Gas laws: Boyle (pV constant at fixed T), Charles (V/T constant at fixed p), pressure law (p/T constant at fixed V). General: pV/T constant."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How much heat raises 2 kg of water from 20 °C to 70 °C? (c = 4,200 J/kg K)",
+          "steps": [
+            "Q = mcΔθ.",
+            "2 × 4,200 × 50 = 420,000 J."
+          ],
+          "answer": "420,000 J (420 kJ)"
+        },
+        "key_points": [
+          "K = °C + 273.",
+          "Q = mcΔθ; Q = mL for a change of state.",
+          "pV/T is constant for a fixed mass of gas."
+        ]
+      },
+      "practice": [
+        {
+          "q": "27 °C in kelvin is…",
+          "options": [
+            "300 K",
+            "246 K",
+            "27 K",
+            "327 K"
+          ],
+          "answer": 0,
+          "hint": "Add 273.",
+          "explain": "27 + 273 = 300 K."
+        },
+        {
+          "q": "Heat for 1 kg of water, rise 10 K (c = 4,200):",
+          "options": [
+            "4,200 J",
+            "420 J",
+            "420,000 J",
+            "42,000 J"
+          ],
+          "answer": 3,
+          "hint": "mcΔθ.",
+          "explain": "1 × 4,200 × 10."
+        },
+        {
+          "q": "During melting, temperature…",
+          "options": [
+            "Falls",
+            "Doubles",
+            "Stays constant",
+            "Rises steadily"
+          ],
+          "answer": 2,
+          "hint": "Latent heat.",
+          "explain": "Energy breaks bonds; temperature stays the same."
+        },
+        {
+          "q": "Boyle’s law relates pressure and…",
+          "options": [
+            "Density only",
+            "Volume at constant temperature",
+            "Temperature at constant volume",
+            "Mass"
+          ],
+          "answer": 1,
+          "hint": "pV constant.",
+          "explain": "Pressure and volume at fixed temperature."
+        },
+        {
+          "q": "Gaps are left in railway lines because of…",
+          "options": [
+            "Thermal expansion",
+            "Rust",
+            "Friction",
+            "Magnetism"
+          ],
+          "answer": 0,
+          "hint": "Hot days.",
+          "explain": "Rails expand when heated."
+        }
+      ]
     },
     {
       "code": "waves-light-and-sound",
       "title": "Waves, light and sound",
       "summary": "Wave properties, reflection and refraction of light, lenses, sound and resonance.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Waves carry energy without carrying matter.",
+        "sections": [
+          {
+            "heading": "Wave properties",
+            "body": [
+              "v = fλ (speed = frequency × wavelength). Transverse waves (light, water) vibrate at right angles to travel; longitudinal waves (sound) vibrate along it.",
+              "Sound needs a medium and cannot travel in a vacuum; echoes are reflected sound. Resonance occurs when a forcing frequency equals the natural frequency."
+            ]
+          },
+          {
+            "heading": "Light",
+            "body": [
+              "Reflection: angle of incidence = angle of reflection. Refraction bends light between media; refractive index n = sin i ÷ sin r.",
+              "Convex (converging) lenses form real images used in cameras and the eye; concave lenses diverge light. Lens formula: 1/f = 1/u + 1/v; magnification = v/u."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A wave has frequency 50 Hz and wavelength 4 m. Find its speed.",
+          "steps": [
+            "v = fλ.",
+            "50 × 4 = 200."
+          ],
+          "answer": "200 m/s"
+        },
+        "key_points": [
+          "v = fλ.",
+          "Sound is longitudinal and needs a medium.",
+          "n = sin i ÷ sin r; 1/f = 1/u + 1/v."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A wave of 10 Hz and 3 m wavelength travels at…",
+          "options": [
+            "0.3 m/s",
+            "30 m/s",
+            "3.3 m/s",
+            "13 m/s"
+          ],
+          "answer": 1,
+          "hint": "v = fλ.",
+          "explain": "10 × 3 = 30 m/s."
+        },
+        {
+          "q": "Sound cannot travel through…",
+          "options": [
+            "A vacuum",
+            "Water",
+            "Steel",
+            "Air"
+          ],
+          "answer": 0,
+          "hint": "Needs particles.",
+          "explain": "There is no medium in a vacuum."
+        },
+        {
+          "q": "Sound waves are…",
+          "options": [
+            "Transverse",
+            "Electromagnetic",
+            "Stationary only",
+            "Longitudinal"
+          ],
+          "answer": 3,
+          "hint": "Compressions and rarefactions.",
+          "explain": "Sound is longitudinal."
+        },
+        {
+          "q": "The angle of incidence equals the angle of…",
+          "options": [
+            "Deviation",
+            "Dispersion",
+            "Reflection",
+            "Refraction"
+          ],
+          "answer": 2,
+          "hint": "Law of reflection.",
+          "explain": "Angle of reflection."
+        },
+        {
+          "q": "A converging lens is…",
+          "options": [
+            "Cylindrical only",
+            "Convex",
+            "Concave",
+            "Plane"
+          ],
+          "answer": 1,
+          "hint": "Thicker in the middle.",
+          "explain": "Convex lenses converge light."
+        }
+      ]
     },
     {
       "code": "electricity-and-magnetism",
       "title": "Electricity and magnetism",
       "summary": "Current electricity, Ohm’s law, magnetism and electromagnetic induction.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Electric current is the flow of charge; currents and magnets interact.",
+        "sections": [
+          {
+            "heading": "Current electricity",
+            "body": [
+              "Ohm’s law: V = IR (at constant temperature). Series: R = R₁ + R₂; parallel: 1/R = 1/R₁ + 1/R₂.",
+              "Power P = IV = I²R; electrical energy = Pt, billed in kilowatt-hours (kWh)."
+            ]
+          },
+          {
+            "heading": "Magnetism and induction",
+            "body": [
+              "A current produces a magnetic field; a current-carrying conductor in a field feels a force (motor effect).",
+              "A changing magnetic field induces a voltage (Faraday): the basis of generators and transformers. Transformer: Vs/Vp = Ns/Np."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two 6 Ω resistors are connected in parallel. What is the total resistance?",
+          "steps": [
+            "1/R = 1/6 + 1/6 = 2/6.",
+            "R = 3 Ω."
+          ],
+          "answer": "3 Ω"
+        },
+        "key_points": [
+          "V = IR.",
+          "Series adds; parallel adds reciprocals.",
+          "Changing fields induce voltages; Vs/Vp = Ns/Np."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 12 V supply drives 2 A. The resistance is…",
+          "options": [
+            "14 Ω",
+            "6 Ω",
+            "24 Ω",
+            "10 Ω"
+          ],
+          "answer": 1,
+          "hint": "R = V/I.",
+          "explain": "12 ÷ 2 = 6 Ω."
+        },
+        {
+          "q": "Resistors 4 Ω and 6 Ω in series give…",
+          "options": [
+            "10 Ω",
+            "2.4 Ω",
+            "24 Ω",
+            "2 Ω"
+          ],
+          "answer": 0,
+          "hint": "Add them.",
+          "explain": "4 + 6 = 10 Ω."
+        },
+        {
+          "q": "A 2 kW heater used for 3 hours uses…",
+          "options": [
+            "0.67 kWh",
+            "5 kWh",
+            "6,000 kWh",
+            "6 kWh"
+          ],
+          "answer": 3,
+          "hint": "Energy = Pt.",
+          "explain": "2 × 3 = 6 kWh."
+        },
+        {
+          "q": "A transformer with Np = 100, Ns = 50 and Vp = 240 V gives Vs = ?",
+          "options": [
+            "240 V",
+            "50 V",
+            "120 V",
+            "480 V"
+          ],
+          "answer": 2,
+          "hint": "Vs/Vp = Ns/Np.",
+          "explain": "240 × 50/100 = 120 V."
+        },
+        {
+          "q": "Electromagnetic induction is used in…",
+          "options": [
+            "Barometers",
+            "Generators",
+            "Thermometers",
+            "Lenses"
+          ],
+          "answer": 1,
+          "hint": "Moving magnets and coils.",
+          "explain": "Generators induce voltage."
+        }
+      ]
     },
     {
       "code": "modern-physics",
       "title": "Modern physics",
       "summary": "The atom, radioactivity, nuclear reactions, the photoelectric effect and electronics basics.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Modern physics explains atoms, nuclei and light as particles.",
+        "sections": [
+          {
+            "heading": "Radioactivity",
+            "body": [
+              "Alpha (helium nuclei, stopped by paper), beta (electrons, stopped by aluminium), gamma (electromagnetic, reduced by thick lead).",
+              "Half-life is the time for half the nuclei to decay. After n half-lives, 1/2ⁿ remains. Uses: medicine, dating, smoke detectors; handle with shielding."
+            ]
+          },
+          {
+            "heading": "Photoelectric effect and electronics",
+            "body": [
+              "Light above a threshold frequency ejects electrons from metals: energy of a photon E = hf. This shows light behaves as particles (photons).",
+              "Diodes let current flow one way (rectification); semiconductors (silicon) are the basis of transistors and chips."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A sample of 80 g has a half-life of 2 days. How much remains after 6 days?",
+          "steps": [
+            "6 days = 3 half-lives.",
+            "80 → 40 → 20 → 10."
+          ],
+          "answer": "10 g"
+        },
+        "key_points": [
+          "Alpha, beta, gamma have different penetrating powers.",
+          "After n half-lives, (1/2)ⁿ remains.",
+          "E = hf; diodes rectify."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which radiation is stopped by paper?",
+          "options": [
+            "Gamma",
+            "X-rays",
+            "Alpha",
+            "Beta"
+          ],
+          "answer": 2,
+          "hint": "Heaviest particle.",
+          "explain": "Alpha particles."
+        },
+        {
+          "q": "After 2 half-lives, the fraction left is…",
+          "options": [
+            "0",
+            "1/4",
+            "1/2",
+            "1/8"
+          ],
+          "answer": 1,
+          "hint": "(1/2)².",
+          "explain": "One quarter."
+        },
+        {
+          "q": "Gamma rays are…",
+          "options": [
+            "Electromagnetic waves",
+            "Helium nuclei",
+            "Electrons",
+            "Protons"
+          ],
+          "answer": 0,
+          "hint": "No mass or charge.",
+          "explain": "Gamma rays are electromagnetic."
+        },
+        {
+          "q": "A diode is used to…",
+          "options": [
+            "Store charge",
+            "Measure voltage",
+            "Increase resistance",
+            "Allow current in one direction"
+          ],
+          "answer": 3,
+          "hint": "Rectification.",
+          "explain": "It conducts one way."
+        },
+        {
+          "q": "Photon energy is given by…",
+          "options": [
+            "E = IV",
+            "E = mgh",
+            "E = hf",
+            "E = mc"
+          ],
+          "answer": 2,
+          "hint": "Planck.",
+          "explain": "E = hf."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

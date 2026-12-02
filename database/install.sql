@@ -3137,3 +3137,57 @@ ALTER TABLE bil_invoice_lines
 ALTER TABLE en_payouts
   MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));
 
+-- 212_create_mg_wordgrid_games
+CREATE TABLE IF NOT EXISTS mg_wordgrid_games (
+  id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  mode VARCHAR(10) NOT NULL CHECK (mode IN ('practice','cup')),
+  week CHAR(8) NULL,
+  band VARCHAR(8) NOT NULL,
+  seed INT NOT NULL,
+  board CHAR(121) NOT NULL,
+  rack VARCHAR(7) NOT NULL,
+  bag VARCHAR(120) NOT NULL,
+  turn TINYINT NOT NULL DEFAULT 0,
+  score INT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','finished')),
+  started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  finished_at DATETIME(3) NULL,
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_wg_cup (learner_id, mode, week),
+  KEY ix_wg_learner (learner_id, status),
+  KEY ix_wg_week (week, band, mode),
+  CONSTRAINT fk_wg_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 213_create_mg_wordgrid_moves
+CREATE TABLE IF NOT EXISTS mg_wordgrid_moves (
+  game_id UUID NOT NULL,
+  turn TINYINT NOT NULL,
+  kind VARCHAR(6) NOT NULL CHECK (kind IN ('play','swap')),
+  word VARCHAR(11) NULL,
+  row_no TINYINT NULL,
+  col_no TINYINT NULL,
+  dir CHAR(1) NULL CHECK (dir IN ('a','d')),
+  points INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (game_id, turn),
+  CONSTRAINT fk_wgm_game FOREIGN KEY (game_id) REFERENCES mg_wordgrid_games (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 214_create_mg_cup_results
+CREATE TABLE IF NOT EXISTS mg_cup_results (
+  week CHAR(8) NOT NULL,
+  learner_id UUID NOT NULL,
+  band VARCHAR(8) NOT NULL,
+  org_id UUID NOT NULL,
+  points INT NOT NULL,
+  rank_pos INT NOT NULL,
+  award VARCHAR(6) NULL CHECK (award IN ('gold','silver','bronze')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (week, learner_id),
+  KEY ix_cup_band (week, band, rank_pos),
+  CONSTRAINT fk_cup_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

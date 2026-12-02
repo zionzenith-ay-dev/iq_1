@@ -387,7 +387,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-165 files:
+168 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -430,6 +430,9 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/209_create_en_etutor_attendance.sql` — Attendance in live eTutoring lessons
 - `database/migrations/210_alter_bil_invoice_lines_etutoring.sql` — eTutoring invoice lines
 - `database/migrations/211_alter_en_payouts_etutor.sql` — eTutor class and referral payouts
+- `database/migrations/212_create_mg_wordgrid_games.sql` — Word Grid games (practice and the weekly Cup board)
+- `database/migrations/213_create_mg_wordgrid_moves.sql` — Word Grid moves
+- `database/migrations/214_create_mg_cup_results.sql` — Weekly Cup final places and awards
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1172,7 +1175,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 500 concurrent games; server rejects illegal moves
 
-50 files:
+54 files:
 
 - `content/mindgames/chess/README.md` — MindGames content: Chess
 - `content/mindgames/qmaths/README.md` — MindGames content: Q-Maths Quest
@@ -1186,6 +1189,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/seeds/reference/chess_puzzles.sql` — Chess puzzles (mate in one)
 - `includes/games/chess_functions.php` — Chess rules (server-authoritative)
 - `includes/games/qmaths_functions.php` — Q-Maths Quest rules
+- `includes/games/wordgrid_functions.php` — Word Grid: IQSkool's own word board game (rules, scoring, practice and Cup boards)
 - `includes/mindgames_functions.php` — Ratings (Glicko-2), games, puzzles, tournaments, matchmaking
 - `lang/en/play.php` — Translations (en) — leagues, tournaments, Q-Code, word tiles, Q-Lang
 - `public/api/v1/mindgames/game-ticket.php` — JSON endpoint: mindgames/game-ticket
@@ -1208,13 +1212,15 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/chess-resign.php` — POST handler: chess resign
 - `public/handlers/qmaths-submit.php` — POST handler: qmaths submit
 - `public/handlers/tournament-sprint.php` — POST handler: tournament sprint
+- `public/handlers/wordgrid-play.php` — POST handler: wordgrid play
 - `public/play/chess/game.php` — Live chess game over WebSocket
 - `public/play/chess/index.php` — Chess lobby: vs AI, casual, rated
 - `public/play/chess/puzzles.php` — Daily and themed puzzles
 - `public/play/index.php` — MindGames hub
 - `public/play/leagues.php` — Weekly leagues
 - `public/play/qmaths.php` — Q-Maths Quest arcade and duels
-- `public/play/tournaments.php` — Tournaments
+- `public/play/tournaments.php` — The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze
+- `public/play/wordgrid.php` — Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board
 - `scripts/leaderboard-snapshot.php` — Snapshot Redis leaderboards
 - `services/realtime/rooms/chess_room.php` — Chess room
 - `services/realtime/rooms/qmaths_duel_room.php` — Q-Maths duel room
@@ -1224,6 +1230,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `tests/Unit/ChessFunctionsTest.php` — Unit tests for includes/games/chess_functions.php
 - `tests/Unit/MindgamesFunctionsTest.php` — Unit tests for includes/mindgames_functions.php
 - `tests/Unit/QmathsFunctionsTest.php` — Unit tests for includes/games/qmaths_functions.php
+- `tests/Unit/WordgridFunctionsTest.php` — Unit tests for the Word Grid rules
 
 ## Step 2.3 — Self-hosted AI platform and AI tutor beta
 

@@ -316,6 +316,34 @@
 
 ---
 
+#### PL-036 — More High School subjects and Pro courses; a word board game; the Weekly Cup
+
+**Prompt (verbatim):**
+
+> add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make league tournament a major feature for weekly tournament
+
+**Interpretation and assumptions**
+- **More High School subjects:** Physics, Chemistry, Economics, Government and Computer Science are complete, each topic with a lesson and 5 practice questions with hints. High School is now 9 of 14.
+- **Remaining Pro courses:** Business Development, Media Production and Project Management, so every Pro course is complete.
+- **"Scrabble":** Scrabble is a trademarked game with its own board, premium squares and tile values, and copying it isn't allowed. So the request became **Word Grid**, IQSkool's own board word game in the same family:
+  - an 11 × 11 board with no premium squares;
+  - IQSkool letter values and a tile mix taken from the reviewed word list;
+  - every word, including any formed sideways, checked on the server;
+  - an 8-turn game with a bonus for using all seven tiles;
+  - unlimited practice games, plus one weekly Cup board with the same tiles for everyone in an age group.
+- **League tournament as a major weekly feature:** the Tournaments page became the **Weekly Cup**.
+  - **Events:** three per week for each age group — the Q-Maths sprint, the Word Grid cup board and chess puzzles.
+  - **Standings:** combined, first names only; ages 5–7 see only themselves.
+  - **Prizes:** at week close the top three win gold, silver and bronze with bonus XP. Results and history are stored, and the close runs nightly and on the page.
+  - **Placement:** it is a lead feature next to the Olympiad on the MindGames hub and in the menu. XP leagues stay alongside it.
+- New migrations: 212–214.
+
+**Verification:**
+- Content validation and PHPUnit, including new Word Grid rule tests.
+- Journey section 36: practice game, legal and illegal moves, the Cup board, standings, week close with awards.
+- Playwright, smoke tests and accessibility.
+- The architecture check, lint and every generated-doc check.
+
 #### PL-035 — Show the progress doc
 
 **Prompt (verbatim):**

@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 20 | 0 | 18 | 0 | 134 of 249 topics (54%) | `█████░░░░░` |
-| **TechKids** (courses) | 23 | 8 | 0 | 15 | 0 | 57 of 171 modules (33%) | `███░░░░░░░` |
+| **StudyMate** (subjects) | 38 | 25 | 0 | 13 | 0 | 170 of 249 topics (68%) | `███████░░░` |
+| **TechKids** (courses) | 23 | 11 | 0 | 12 | 0 | 79 of 171 modules (46%) | `█████░░░░░` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **670** StudyMate practice · **171** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **850** StudyMate practice · **237** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -304,24 +304,24 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### High School — 14 subjects, 30 of 98 topics complete
+### High School — 14 subjects, 66 of 98 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Mathematics** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
 | **Biology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Economics** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Physics** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Government** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Agricultural Science** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Chemistry** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Computer Science** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Economics** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Financial Accounting** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Further Mathematics** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Geography** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Government** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Literature in English** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Physics** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 
 <details><summary><b>Mathematics</b> (High School) — ✅ Complete · 10 topics</summary>
 
@@ -359,6 +359,72 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Chemistry</b> (High School) — ✅ Complete · 8 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Particulate nature of matter | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Atomic structure and bonding | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Stoichiometry | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Acids, bases and salts | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Redox and electrochemistry | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Rates and equilibrium | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Organic chemistry | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Practical chemistry | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Economics</b> (High School) — ✅ Complete · 8 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Basic concepts | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Demand and supply | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Production and costs | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Market structures | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Money and banking | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | National income | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Public finance | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | International trade | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Computer Science</b> (High School) — ✅ Complete · 7 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Computer systems | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Data representation | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Algorithms and flowcharts | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Programming (Python) | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Databases | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Networks and the internet | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Computer ethics | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Physics</b> (High School) — ✅ Complete · 7 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Measurement and units | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Motion and forces | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Work, energy and power | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Heat | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Waves, light and sound | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Electricity and magnetism | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Modern physics | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Civic Education</b> (High School) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -389,6 +455,21 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Government</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Basic concepts of government | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Constitutions | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Arms of government | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Political parties and elections | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Nigerian political history | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | International organisations | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Agricultural Science</b> (High School) — 📝 Described · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -399,56 +480,6 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 4 | Animal production | 30 min | — | — | 📝 Described |
 | 5 | Farm mechanisation | 30 min | — | — | 📝 Described |
 | 6 | Agricultural economics | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Chemistry</b> (High School) — 📝 Described · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Particulate nature of matter | 30 min | — | — | 📝 Described |
-| 2 | Atomic structure and bonding | 30 min | — | — | 📝 Described |
-| 3 | Stoichiometry | 30 min | — | — | 📝 Described |
-| 4 | Acids, bases and salts | 30 min | — | — | 📝 Described |
-| 5 | Redox and electrochemistry | 30 min | — | — | 📝 Described |
-| 6 | Rates and equilibrium | 30 min | — | — | 📝 Described |
-| 7 | Organic chemistry | 30 min | — | — | 📝 Described |
-| 8 | Practical chemistry | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Computer Science</b> (High School) — 📝 Described · 7 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Computer systems | 30 min | — | — | 📝 Described |
-| 2 | Data representation | 30 min | — | — | 📝 Described |
-| 3 | Algorithms and flowcharts | 30 min | — | — | 📝 Described |
-| 4 | Programming (Python) | 30 min | — | — | 📝 Described |
-| 5 | Databases | 30 min | — | — | 📝 Described |
-| 6 | Networks and the internet | 30 min | — | — | 📝 Described |
-| 7 | Computer ethics | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Economics</b> (High School) — 📝 Described · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts | 30 min | — | — | 📝 Described |
-| 2 | Demand and supply | 30 min | — | — | 📝 Described |
-| 3 | Production and costs | 30 min | — | — | 📝 Described |
-| 4 | Market structures | 30 min | — | — | 📝 Described |
-| 5 | Money and banking | 30 min | — | — | 📝 Described |
-| 6 | National income | 30 min | — | — | 📝 Described |
-| 7 | Public finance | 30 min | — | — | 📝 Described |
-| 8 | International trade | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -501,21 +532,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 
 </details>
 
-<details><summary><b>Government</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts of government | 30 min | — | — | 📝 Described |
-| 2 | Constitutions | 30 min | — | — | 📝 Described |
-| 3 | Arms of government | 30 min | — | — | 📝 Described |
-| 4 | Political parties and elections | 30 min | — | — | 📝 Described |
-| 5 | Nigerian political history | 30 min | — | — | 📝 Described |
-| 6 | International organisations | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
 <details><summary><b>Literature in English</b> (High School) — 📝 Described · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -526,22 +542,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 4 | Literary terms | 30 min | — | — | 📝 Described |
 | 5 | Set texts (current syllabus) | 30 min | — | — | 📝 Described |
 | 6 | Essay technique | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Physics</b> (High School) — 📝 Described · 7 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Measurement and units | 30 min | — | — | 📝 Described |
-| 2 | Motion and forces | 30 min | — | — | 📝 Described |
-| 3 | Work, energy and power | 30 min | — | — | 📝 Described |
-| 4 | Heat | 30 min | — | — | 📝 Described |
-| 5 | Waves, light and sound | 30 min | — | — | 📝 Described |
-| 6 | Electricity and magnetism | 30 min | — | — | 📝 Described |
-| 7 | Modern physics | 30 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -685,6 +685,7 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 
 | Course | Tier | Ages | Status | Modules | ✅ | 📝 | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|---|
+| **Business Development and Entrepreneurship** | Pro | 14–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Python Programming** | Pro | 9–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Web Design and Development** | Pro | 10–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **App Design (UI/UX and prototyping)** | Pro | 11–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
@@ -692,10 +693,9 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 | **Data Analysis** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Digital Marketing for Young Entrepreneurs** | Pro | 14–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Graphics Design** | Pro | 10–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Media Production (video, audio, animation)** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Project Management** | Pro | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
-| **Business Development and Entrepreneurship** | Pro | 14–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Media Production (video, audio, animation)** | Pro | 12–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Project Management** | Pro | 13–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Computer Networking** | Elite | 13–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Game Development** | Elite | 12–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
@@ -708,6 +708,23 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 | **Data Science** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **System Administration (Linux and servers)** | Genius | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Web3 (blockchain, smart contracts, dApps)** | Genius | 16–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
+
+<details><summary><b>Business Development and Entrepreneurship</b> (Pro) — ✅ Complete · 8 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Entrepreneurial mindset | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Finding problems worth solving | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Customers and value | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Business model canvas | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Pricing and simple finance (₦) | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 6 | Sales and partnerships | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Pitching | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Ethics and the law | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
 
 <details><summary><b>Python Programming</b> (Pro) — ✅ Complete · 8 modules</summary>
 
@@ -823,6 +840,38 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>Media Production (video, audio, animation)</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Storytelling and scripts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Phone filming basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Editing video | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Audio recording and podcasts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Animation basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Explainer videos | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Online safety and copyright | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Project Management</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | What is a project | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Goals and scope | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Planning: tasks, timelines, Gantt | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Agile and Kanban | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Teams and communication | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Budgets and risks | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Closing and reflection | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Scratch Programming</b> (Pro) — ✅ Complete · 6 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -835,55 +884,6 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 6 | Conditions and simple games | 45 min | 2 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
-
-</details>
-
-<details><summary><b>Business Development and Entrepreneurship</b> (Pro) — 📝 Described · 8 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Entrepreneurial mindset | 40 min | — | — | — | 📝 Described |
-| 2 | Finding problems worth solving | 40 min | — | — | — | 📝 Described |
-| 3 | Customers and value | 40 min | — | — | — | 📝 Described |
-| 4 | Business model canvas | 40 min | — | — | — | 📝 Described |
-| 5 | Pricing and simple finance (₦) | 40 min | — | — | — | 📝 Described |
-| 6 | Sales and partnerships | 40 min | — | — | — | 📝 Described |
-| 7 | Pitching | 40 min | — | — | — | 📝 Described |
-| 8 | Ethics and the law | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Media Production (video, audio, animation)</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Storytelling and scripts | 40 min | — | — | — | 📝 Described |
-| 2 | Phone filming basics | 40 min | — | — | — | 📝 Described |
-| 3 | Editing video | 40 min | — | — | — | 📝 Described |
-| 4 | Audio recording and podcasts | 40 min | — | — | — | 📝 Described |
-| 5 | Animation basics | 40 min | — | — | — | 📝 Described |
-| 6 | Explainer videos | 40 min | — | — | — | 📝 Described |
-| 7 | Online safety and copyright | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Project Management</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | What is a project | 40 min | — | — | — | 📝 Described |
-| 2 | Goals and scope | 40 min | — | — | — | 📝 Described |
-| 3 | Planning: tasks, timelines, Gantt | 40 min | — | — | — | 📝 Described |
-| 4 | Agile and Kanban | 40 min | — | — | — | 📝 Described |
-| 5 | Teams and communication | 40 min | — | — | — | 📝 Described |
-| 6 | Budgets and risks | 40 min | — | — | — | 📝 Described |
-| 7 | Closing and reflection | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
 
 </details>
 

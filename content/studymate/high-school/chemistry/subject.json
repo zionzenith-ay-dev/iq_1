@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "chemistry",
   "title": "Chemistry",
-  "status": "outline",
+  "status": "full",
   "summary": "Matter, atomic structure and bonding, stoichiometry, acids and salts, redox, rates and equilibrium and organic chemistry for SSS 1–3.",
   "outcomes": [
     "Explain atomic structure and bonding",
@@ -15,60 +15,808 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "particulate-nature-of-matter",
       "title": "Particulate nature of matter",
       "summary": "States of matter, kinetic theory, separation techniques and gas laws.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "All matter is made of tiny particles in constant motion.",
+        "sections": [
+          {
+            "heading": "Kinetic theory and states",
+            "body": [
+              "Solids: particles vibrate in fixed positions. Liquids: particles move past each other. Gases: particles move fast and randomly, far apart.",
+              "Diffusion (spreading of particles) and Brownian motion (random movement of pollen in water) are evidence for moving particles."
+            ]
+          },
+          {
+            "heading": "Separation techniques",
+            "body": [
+              "Filtration (insoluble solid from liquid), evaporation and crystallisation (dissolved solid), distillation (liquid from solution), fractional distillation (miscible liquids, e.g. crude oil), chromatography (dyes), separating funnel (immiscible liquids), magnet (iron filings)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How would you obtain pure water from salt water?",
+          "steps": [
+            "Water boils off and is condensed; salt stays behind.",
+            "This is simple distillation."
+          ],
+          "answer": "Simple distillation"
+        },
+        "key_points": [
+          "Particles move faster as temperature rises.",
+          "Diffusion is evidence of particle motion.",
+          "Choose the separation method from the mixture type."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which separates the dyes in ink?",
+          "options": [
+            "Chromatography",
+            "Filtration",
+            "Distillation",
+            "Decantation"
+          ],
+          "answer": 0,
+          "hint": "Dyes move different distances.",
+          "explain": "Paper chromatography."
+        },
+        {
+          "q": "Crude oil fractions are separated by…",
+          "options": [
+            "Filtration",
+            "Crystallisation",
+            "Magnetism",
+            "Fractional distillation"
+          ],
+          "answer": 3,
+          "hint": "Different boiling points.",
+          "explain": "Fractional distillation."
+        },
+        {
+          "q": "In which state are particles closest together?",
+          "options": [
+            "Gas",
+            "Plasma",
+            "Solid",
+            "Liquid"
+          ],
+          "answer": 2,
+          "hint": "Fixed positions.",
+          "explain": "Solids."
+        },
+        {
+          "q": "Oil and water are separated using a…",
+          "options": [
+            "Crucible",
+            "Separating funnel",
+            "Filter paper",
+            "Condenser"
+          ],
+          "answer": 1,
+          "hint": "Immiscible liquids.",
+          "explain": "A separating funnel."
+        },
+        {
+          "q": "The smell of perfume spreading through a room shows…",
+          "options": [
+            "Diffusion",
+            "Condensation",
+            "Sublimation",
+            "Melting"
+          ],
+          "answer": 0,
+          "hint": "Particles spreading.",
+          "explain": "Diffusion."
+        }
+      ]
     },
     {
       "code": "atomic-structure-and-bonding",
       "title": "Atomic structure and bonding",
       "summary": "Atomic structure, the periodic table, and ionic, covalent and metallic bonding.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Atoms contain protons, neutrons and electrons; how electrons are shared or transferred decides bonding.",
+        "sections": [
+          {
+            "heading": "Atoms and the periodic table",
+            "body": [
+              "Atomic number = protons; mass number = protons + neutrons. Isotopes have the same protons but different neutrons (e.g. ¹²C and ¹⁴C).",
+              "Electron shells fill 2, 8, 8 … Elements in the same group have the same number of outer electrons and similar properties."
+            ]
+          },
+          {
+            "heading": "Bonding",
+            "body": [
+              "Ionic bonding: electrons transferred from metal to non-metal (NaCl); high melting points, conduct when molten or dissolved.",
+              "Covalent bonding: electrons shared between non-metals (H₂O, CH₄). Metallic bonding: positive ions in a sea of delocalised electrons, so metals conduct."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Sodium has atomic number 11 and mass number 23. How many neutrons does it have?",
+          "steps": [
+            "Neutrons = mass number − atomic number.",
+            "23 − 11 = 12."
+          ],
+          "answer": "12"
+        },
+        "key_points": [
+          "Atomic number = protons.",
+          "Groups share outer-electron numbers.",
+          "Ionic (transfer), covalent (sharing), metallic (sea of electrons)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Isotopes differ in the number of…",
+          "options": [
+            "Neutrons",
+            "Protons",
+            "Electrons in a neutral atom",
+            "Shells"
+          ],
+          "answer": 0,
+          "hint": "Same element.",
+          "explain": "Neutrons."
+        },
+        {
+          "q": "The electron arrangement of magnesium (Z = 12) is…",
+          "options": [
+            "2, 10",
+            "2, 8, 8",
+            "8, 2, 2",
+            "2, 8, 2"
+          ],
+          "answer": 3,
+          "hint": "2, 8, …",
+          "explain": "2, 8, 2."
+        },
+        {
+          "q": "Sodium chloride is held together by…",
+          "options": [
+            "Metallic bonds",
+            "Hydrogen bonds only",
+            "Ionic bonds",
+            "Covalent bonds"
+          ],
+          "answer": 2,
+          "hint": "Metal + non-metal.",
+          "explain": "Ionic bonding."
+        },
+        {
+          "q": "Water molecules contain…",
+          "options": [
+            "No bonds",
+            "Covalent bonds",
+            "Ionic bonds",
+            "Metallic bonds"
+          ],
+          "answer": 1,
+          "hint": "Non-metals sharing.",
+          "explain": "Covalent bonds."
+        },
+        {
+          "q": "Metals conduct electricity because of…",
+          "options": [
+            "Delocalised electrons",
+            "Free protons",
+            "Neutrons",
+            "Ions in solution"
+          ],
+          "answer": 0,
+          "hint": "Sea of electrons.",
+          "explain": "Delocalised electrons carry charge."
+        }
+      ]
     },
     {
       "code": "stoichiometry",
       "title": "Stoichiometry",
       "summary": "The mole, chemical equations, reacting masses and volumes, and concentration.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Stoichiometry uses the mole to calculate amounts in reactions.",
+        "sections": [
+          {
+            "heading": "The mole",
+            "body": [
+              "1 mole contains 6.02 × 10²³ particles (Avogadro’s number). Moles = mass ÷ molar mass. Molar mass of H₂O = 2 + 16 = 18 g/mol.",
+              "At s.t.p., one mole of any gas occupies 22.4 dm³."
+            ]
+          },
+          {
+            "heading": "Equations and concentration",
+            "body": [
+              "Balanced equations give mole ratios: 2H₂ + O₂ → 2H₂O.",
+              "Concentration (mol/dm³) = moles ÷ volume in dm³."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many moles are in 36 g of water?",
+          "steps": [
+            "Molar mass of H₂O = 18 g/mol.",
+            "36 ÷ 18 = 2."
+          ],
+          "answer": "2 mol"
+        },
+        "key_points": [
+          "moles = mass ÷ molar mass.",
+          "22.4 dm³ per mole of gas at s.t.p.",
+          "Use mole ratios from balanced equations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Molar mass of CO₂ (C = 12, O = 16):",
+          "options": [
+            "60 g/mol",
+            "44 g/mol",
+            "28 g/mol",
+            "32 g/mol"
+          ],
+          "answer": 1,
+          "hint": "12 + 2 × 16.",
+          "explain": "44 g/mol."
+        },
+        {
+          "q": "Moles in 4 g of NaOH (molar mass 40):",
+          "options": [
+            "0.1 mol",
+            "10 mol",
+            "0.4 mol",
+            "4 mol"
+          ],
+          "answer": 0,
+          "hint": "mass ÷ molar mass.",
+          "explain": "4 ÷ 40 = 0.1."
+        },
+        {
+          "q": "Volume of 2 moles of gas at s.t.p.:",
+          "options": [
+            "22.4 dm³",
+            "11.2 dm³",
+            "2 dm³",
+            "44.8 dm³"
+          ],
+          "answer": 3,
+          "hint": "22.4 × 2.",
+          "explain": "44.8 dm³."
+        },
+        {
+          "q": "In 2H₂ + O₂ → 2H₂O, moles of O₂ needed for 4 mol H₂:",
+          "options": [
+            "1 mol",
+            "8 mol",
+            "2 mol",
+            "4 mol"
+          ],
+          "answer": 2,
+          "hint": "Ratio 2 : 1.",
+          "explain": "4 ÷ 2 = 2 mol."
+        },
+        {
+          "q": "0.5 mol dissolved in 250 cm³ gives a concentration of…",
+          "options": [
+            "125 mol/dm³",
+            "2 mol/dm³",
+            "0.125 mol/dm³",
+            "0.5 mol/dm³"
+          ],
+          "answer": 1,
+          "hint": "250 cm³ = 0.25 dm³.",
+          "explain": "0.5 ÷ 0.25 = 2."
+        }
+      ]
     },
     {
       "code": "acids-bases-and-salts",
       "title": "Acids, bases and salts",
       "summary": "Properties of acids, bases and salts, pH, neutralisation and preparing salts.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Acids, bases and salts are everywhere: in the stomach, in soil and in the kitchen.",
+        "sections": [
+          {
+            "heading": "Acids and bases",
+            "body": [
+              "Acids give H⁺ ions in water, turn blue litmus red, have pH < 7. Bases neutralise acids; soluble bases (alkalis) give OH⁻ ions and have pH > 7.",
+              "Neutralisation: acid + base → salt + water."
+            ]
+          },
+          {
+            "heading": "Salts",
+            "body": [
+              "Acid + metal → salt + hydrogen; acid + carbonate → salt + water + carbon dioxide.",
+              "Soluble salts are made by titration or by adding excess insoluble base and filtering; insoluble salts by precipitation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the salt formed when hydrochloric acid reacts with sodium hydroxide.",
+          "steps": [
+            "HCl + NaOH → NaCl + H₂O.",
+            "The salt is sodium chloride."
+          ],
+          "answer": "Sodium chloride"
+        },
+        "key_points": [
+          "pH < 7 acidic, 7 neutral, > 7 alkaline.",
+          "Acid + base → salt + water.",
+          "Carbonates give off carbon dioxide with acids."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A solution with pH 2 is…",
+          "options": [
+            "Strongly alkaline",
+            "Strongly acidic",
+            "Neutral",
+            "Weakly alkaline"
+          ],
+          "answer": 1,
+          "hint": "Far below 7.",
+          "explain": "Strongly acidic."
+        },
+        {
+          "q": "Acid + carbonate produces salt, water and…",
+          "options": [
+            "Carbon dioxide",
+            "Hydrogen",
+            "Oxygen",
+            "Ammonia"
+          ],
+          "answer": 0,
+          "hint": "Fizzing gas turns limewater milky.",
+          "explain": "Carbon dioxide."
+        },
+        {
+          "q": "Alkalis turn red litmus…",
+          "options": [
+            "Green",
+            "Colourless",
+            "Red",
+            "Blue"
+          ],
+          "answer": 3,
+          "hint": "Opposite of acids.",
+          "explain": "Blue."
+        },
+        {
+          "q": "The ion that makes solutions acidic is…",
+          "options": [
+            "Na⁺",
+            "Cl⁻",
+            "H⁺",
+            "OH⁻"
+          ],
+          "answer": 2,
+          "hint": "Hydrogen ion.",
+          "explain": "H⁺."
+        },
+        {
+          "q": "Insoluble salts are prepared by…",
+          "options": [
+            "Electrolysis",
+            "Precipitation",
+            "Titration",
+            "Distillation"
+          ],
+          "answer": 1,
+          "hint": "Mix two solutions.",
+          "explain": "Precipitation."
+        }
+      ]
     },
     {
       "code": "redox-and-electrochemistry",
       "title": "Redox and electrochemistry",
       "summary": "Oxidation and reduction, electrolysis and electrochemical cells.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Redox reactions involve transfer of electrons; electricity can drive or come from them.",
+        "sections": [
+          {
+            "heading": "Oxidation and reduction",
+            "body": [
+              "OIL RIG: oxidation is loss of electrons, reduction is gain. Oxidation also means gain of oxygen or increase in oxidation number.",
+              "An oxidising agent is itself reduced; a reducing agent is itself oxidised."
+            ]
+          },
+          {
+            "heading": "Electrolysis and cells",
+            "body": [
+              "In electrolysis, cations go to the cathode (reduced), anions to the anode (oxidised). Uses: extracting aluminium, electroplating, purifying copper.",
+              "Electrochemical cells turn chemical energy into electrical energy; the more reactive metal is the negative electrode."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In Zn + Cu²⁺ → Zn²⁺ + Cu, which species is oxidised?",
+          "steps": [
+            "Zinc loses two electrons to become Zn²⁺.",
+            "Loss of electrons is oxidation."
+          ],
+          "answer": "Zinc"
+        },
+        "key_points": [
+          "OIL RIG.",
+          "Cathode: reduction; anode: oxidation.",
+          "More reactive metal is the negative pole of a cell."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Oxidation is…",
+          "options": [
+            "Gain of hydrogen",
+            "Loss of oxygen",
+            "Loss of electrons",
+            "Gain of electrons"
+          ],
+          "answer": 2,
+          "hint": "OIL RIG.",
+          "explain": "Loss of electrons."
+        },
+        {
+          "q": "In electrolysis, positive ions move to the…",
+          "options": [
+            "Voltmeter",
+            "Cathode",
+            "Anode",
+            "Salt bridge"
+          ],
+          "answer": 1,
+          "hint": "Opposites attract.",
+          "explain": "The negative cathode."
+        },
+        {
+          "q": "Aluminium is extracted from its ore by…",
+          "options": [
+            "Electrolysis",
+            "Heating with carbon",
+            "Filtration",
+            "Distillation"
+          ],
+          "answer": 0,
+          "hint": "Very reactive metal.",
+          "explain": "Electrolysis of molten bauxite."
+        },
+        {
+          "q": "A reducing agent is itself…",
+          "options": [
+            "Reduced",
+            "Unchanged",
+            "Neutralised",
+            "Oxidised"
+          ],
+          "answer": 3,
+          "hint": "It gives electrons.",
+          "explain": "It is oxidised."
+        },
+        {
+          "q": "Coating a spoon with silver by electricity is…",
+          "options": [
+            "Distillation",
+            "Cracking",
+            "Electroplating",
+            "Galvanising"
+          ],
+          "answer": 2,
+          "hint": "Plating with a current.",
+          "explain": "Electroplating."
+        }
+      ]
     },
     {
       "code": "rates-and-equilibrium",
       "title": "Rates and equilibrium",
       "summary": "Rates of reaction, energy changes and chemical equilibrium (Le Chatelier).",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Reaction rates depend on conditions; reversible reactions reach equilibrium.",
+        "sections": [
+          {
+            "heading": "Rates and energy",
+            "body": [
+              "Rate increases with temperature, concentration (or pressure for gases), surface area and catalysts, because particles collide more often or with more energy.",
+              "Exothermic reactions release heat (ΔH negative); endothermic reactions absorb it (ΔH positive)."
+            ]
+          },
+          {
+            "heading": "Equilibrium",
+            "body": [
+              "In a closed system, a reversible reaction reaches dynamic equilibrium: forward and backward rates are equal.",
+              "Le Chatelier: if conditions change, the equilibrium shifts to oppose the change. Haber process: N₂ + 3H₂ ⇌ 2NH₃ (exothermic), favoured by high pressure."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does powdered marble react faster with acid than a single lump?",
+          "steps": [
+            "Powder has a much larger surface area.",
+            "More particles are exposed, so there are more collisions per second."
+          ],
+          "answer": "Larger surface area gives more collisions"
+        },
+        "key_points": [
+          "Temperature, concentration, surface area and catalysts raise rates.",
+          "Exothermic: ΔH negative.",
+          "Le Chatelier: equilibria oppose change."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A catalyst speeds up a reaction by…",
+          "options": [
+            "Changing the products",
+            "Lowering the activation energy",
+            "Raising the temperature",
+            "Being used up"
+          ],
+          "answer": 1,
+          "hint": "Easier pathway.",
+          "explain": "It lowers activation energy."
+        },
+        {
+          "q": "An exothermic reaction has ΔH that is…",
+          "options": [
+            "Negative",
+            "Positive",
+            "Zero",
+            "Always 100"
+          ],
+          "answer": 0,
+          "hint": "Heat released.",
+          "explain": "Negative."
+        },
+        {
+          "q": "Increasing pressure in N₂ + 3H₂ ⇌ 2NH₃ shifts equilibrium…",
+          "options": [
+            "To the left",
+            "Not at all",
+            "To produce N₂",
+            "To the right (more NH₃)"
+          ],
+          "answer": 3,
+          "hint": "Fewer gas molecules on the right.",
+          "explain": "Towards fewer moles: more ammonia."
+        },
+        {
+          "q": "Dynamic equilibrium means…",
+          "options": [
+            "Only products exist",
+            "Only reactants exist",
+            "Forward and backward rates are equal",
+            "The reaction has stopped"
+          ],
+          "answer": 2,
+          "hint": "Still reacting.",
+          "explain": "Rates are equal."
+        },
+        {
+          "q": "Which increases the rate of reaction?",
+          "options": [
+            "Cooling",
+            "Raising the temperature",
+            "Using larger lumps",
+            "Diluting the acid"
+          ],
+          "answer": 1,
+          "hint": "More energetic collisions.",
+          "explain": "Higher temperature."
+        }
+      ]
     },
     {
       "code": "organic-chemistry",
       "title": "Organic chemistry",
       "summary": "Hydrocarbons, functional groups, petroleum, polymers and simple organic reactions.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Organic chemistry studies carbon compounds, from fuels to plastics.",
+        "sections": [
+          {
+            "heading": "Hydrocarbons",
+            "body": [
+              "Alkanes (CₙH₂ₙ₊₂, single bonds, e.g. methane CH₄) are saturated; alkenes (CₙH₂ₙ, a C=C double bond, e.g. ethene) are unsaturated and decolourise bromine water.",
+              "Crude oil is separated by fractional distillation; cracking breaks long chains into useful shorter ones."
+            ]
+          },
+          {
+            "heading": "Functional groups and polymers",
+            "body": [
+              "Alkanols (–OH, e.g. ethanol) and alkanoic acids (–COOH) form esters (sweet smells).",
+              "Addition polymers form from alkenes (polyethene from ethene); condensation polymers include nylon."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which test distinguishes ethene from ethane?",
+          "steps": [
+            "Ethene has a C=C double bond; ethane does not.",
+            "Ethene decolourises orange bromine water."
+          ],
+          "answer": "Bromine water: ethene decolourises it"
+        },
+        "key_points": [
+          "Alkanes saturated; alkenes unsaturated.",
+          "Bromine water tests for C=C.",
+          "Alkenes make addition polymers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The general formula of alkanes is…",
+          "options": [
+            "CₙHₙ",
+            "CₙH₂ₙ₊₂",
+            "CₙH₂ₙ",
+            "CₙH₂ₙ₋₂"
+          ],
+          "answer": 1,
+          "hint": "Saturated.",
+          "explain": "CₙH₂ₙ₊₂."
+        },
+        {
+          "q": "The simplest alkane is…",
+          "options": [
+            "Methane",
+            "Ethene",
+            "Ethanol",
+            "Propene"
+          ],
+          "answer": 0,
+          "hint": "One carbon.",
+          "explain": "Methane, CH₄."
+        },
+        {
+          "q": "Breaking long hydrocarbons into shorter ones is…",
+          "options": [
+            "Polymerisation",
+            "Esterification",
+            "Fermentation",
+            "Cracking"
+          ],
+          "answer": 3,
+          "hint": "Makes petrol.",
+          "explain": "Cracking."
+        },
+        {
+          "q": "Polyethene is made from…",
+          "options": [
+            "Ethanol",
+            "Ethanoic acid",
+            "Ethene",
+            "Ethane"
+          ],
+          "answer": 2,
+          "hint": "Addition polymer.",
+          "explain": "Ethene."
+        },
+        {
+          "q": "The functional group of alkanols is…",
+          "options": [
+            "–NH₂",
+            "–OH",
+            "–COOH",
+            "C=C"
+          ],
+          "answer": 1,
+          "hint": "Alcohols.",
+          "explain": "The hydroxyl group –OH."
+        }
+      ]
     },
     {
       "code": "practical-chemistry",
       "title": "Practical chemistry",
       "summary": "Titration, qualitative analysis and practical techniques for the practical paper.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The practical paper tests titration, salt analysis and careful observation.",
+        "sections": [
+          {
+            "heading": "Titration",
+            "body": [
+              "Rinse the burette with the acid and the pipette with the base. Use an indicator (methyl orange, phenolphthalein). Record readings to two decimal places; use concordant titres (within 0.10 cm³) for the average."
+            ]
+          },
+          {
+            "heading": "Qualitative analysis",
+            "body": [
+              "Tests: CO₂ turns limewater milky; H₂ gives a “pop” with a lighted splint; O₂ relights a glowing splint; NH₃ turns damp red litmus blue.",
+              "Cations by sodium hydroxide: Cu²⁺ gives a blue precipitate, Fe²⁺ green, Fe³⁺ reddish-brown."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Titres of 24.10, 24.30 and 24.20 cm³ were recorded. What is the average titre?",
+          "steps": [
+            "All are within 0.20 cm³; the concordant pair 24.10 and 24.20 (or all three) is used.",
+            "Average of all three: (24.10 + 24.30 + 24.20) ÷ 3 = 24.20 cm³."
+          ],
+          "answer": "24.20 cm³"
+        },
+        "key_points": [
+          "Rinse apparatus correctly; read to two decimal places.",
+          "Know the gas tests.",
+          "NaOH precipitates identify cations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A gas that relights a glowing splint is…",
+          "options": [
+            "Hydrogen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "answer": 3,
+          "hint": "Supports burning.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "Limewater turning milky shows…",
+          "options": [
+            "Ammonia",
+            "Chlorine",
+            "Carbon dioxide",
+            "Oxygen"
+          ],
+          "answer": 2,
+          "hint": "Calcium carbonate forms.",
+          "explain": "Carbon dioxide."
+        },
+        {
+          "q": "Cu²⁺ with sodium hydroxide gives a…",
+          "options": [
+            "Brown precipitate",
+            "Blue precipitate",
+            "White precipitate",
+            "Green precipitate"
+          ],
+          "answer": 1,
+          "hint": "Copper hydroxide.",
+          "explain": "Blue precipitate."
+        },
+        {
+          "q": "The burette should be rinsed with…",
+          "options": [
+            "The solution it will hold",
+            "Distilled water only",
+            "The other reactant",
+            "Nothing"
+          ],
+          "answer": 0,
+          "hint": "Avoid dilution.",
+          "explain": "Rinse with the solution it will contain."
+        },
+        {
+          "q": "A gas that gives a squeaky pop is…",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Ammonia",
+            "Hydrogen"
+          ],
+          "answer": 3,
+          "hint": "Burns with a pop.",
+          "explain": "Hydrogen."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

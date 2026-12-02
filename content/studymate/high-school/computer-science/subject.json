@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "computer-science",
   "title": "Computer Science",
-  "status": "outline",
+  "status": "full",
   "summary": "Computer systems, data representation, algorithms, Python programming, databases, networks and ethics for SSS 1–3.",
   "outcomes": [
     "Explain computer systems and data representation",
@@ -15,54 +15,709 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "computer-systems",
       "title": "Computer systems",
       "summary": "Hardware, software, the CPU, memory, storage and computer generations.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A computer system is hardware and software working together.",
+        "sections": [
+          {
+            "heading": "Hardware and the CPU",
+            "body": [
+              "The CPU has the control unit, the ALU and registers; it runs the fetch–decode–execute cycle. Clock speed is measured in GHz.",
+              "Primary memory: RAM (volatile) and ROM (non-volatile). Secondary storage: HDD, SSD, optical discs, flash. Cache is fast memory close to the CPU."
+            ]
+          },
+          {
+            "heading": "Software and generations",
+            "body": [
+              "System software (operating systems, utilities, translators) and application software (word processors, games).",
+              "Generations: vacuum tubes (1st), transistors (2nd), integrated circuits (3rd), microprocessors (4th), AI and parallel processing (5th)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which memory keeps the start-up instructions when the power is off?",
+          "steps": [
+            "Start-up instructions must survive power loss.",
+            "Non-volatile read-only memory holds them."
+          ],
+          "answer": "ROM"
+        },
+        "key_points": [
+          "CPU: control unit, ALU, registers.",
+          "RAM volatile; ROM non-volatile.",
+          "System vs application software."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The cycle the CPU repeats is…",
+          "options": [
+            "Fetch–decode–execute",
+            "Input–output",
+            "Save–load",
+            "Boot–shutdown"
+          ],
+          "answer": 0,
+          "hint": "Three steps.",
+          "explain": "Fetch, decode, execute."
+        },
+        {
+          "q": "Transistors were used in which generation?",
+          "options": [
+            "First",
+            "Third",
+            "Fifth",
+            "Second"
+          ],
+          "answer": 3,
+          "hint": "After vacuum tubes.",
+          "explain": "Second generation."
+        },
+        {
+          "q": "A compiler is an example of…",
+          "options": [
+            "Hardware",
+            "Firmware only",
+            "System software",
+            "Application software"
+          ],
+          "answer": 2,
+          "hint": "Translator.",
+          "explain": "System software (a translator)."
+        },
+        {
+          "q": "Which is fastest?",
+          "options": [
+            "Hard disk",
+            "Cache",
+            "RAM",
+            "SSD"
+          ],
+          "answer": 1,
+          "hint": "Closest to CPU.",
+          "explain": "Cache memory."
+        },
+        {
+          "q": "Clock speed is measured in…",
+          "options": [
+            "GHz",
+            "GB",
+            "Mbps",
+            "dpi"
+          ],
+          "answer": 0,
+          "hint": "Cycles per second.",
+          "explain": "Gigahertz."
+        }
+      ]
     },
     {
       "code": "data-representation",
       "title": "Data representation",
       "summary": "Number systems, binary arithmetic, characters, images and sound as data.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Computers store everything as binary: numbers, text, images and sound.",
+        "sections": [
+          {
+            "heading": "Number systems",
+            "body": [
+              "Binary (base 2), octal (base 8), decimal (base 10), hexadecimal (base 16, digits 0–9 and A–F). 1011₂ = 8 + 2 + 1 = 11.",
+              "Binary addition: 0+0=0, 0+1=1, 1+1=10 (carry 1). A byte is 8 bits; 1 KB = 1,024 bytes."
+            ]
+          },
+          {
+            "heading": "Text, images and sound",
+            "body": [
+              "Characters use codes such as ASCII (A = 65) and Unicode. Images are pixels with colour depth (bits per pixel); sound is sampled (sample rate × bit depth)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Convert 2F₁₆ to decimal.",
+          "steps": [
+            "2F = 2 × 16 + F.",
+            "F = 15, so 32 + 15 = 47."
+          ],
+          "answer": "47"
+        },
+        "key_points": [
+          "Place values double in binary.",
+          "Hex digits A–F mean 10–15.",
+          "ASCII “A” = 65."
+        ]
+      },
+      "practice": [
+        {
+          "q": "1101₂ in decimal is…",
+          "options": [
+            "11",
+            "14",
+            "9",
+            "13"
+          ],
+          "answer": 3,
+          "hint": "8 + 4 + 1.",
+          "explain": "13."
+        },
+        {
+          "q": "How many bits are in a byte?",
+          "options": [
+            "16",
+            "1,024",
+            "8",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Standard unit.",
+          "explain": "8 bits."
+        },
+        {
+          "q": "The hexadecimal digit B means…",
+          "options": [
+            "13",
+            "11",
+            "12",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "A = 10.",
+          "explain": "B = 11."
+        },
+        {
+          "q": "101₂ + 11₂ = ?",
+          "options": [
+            "1000₂",
+            "110₂",
+            "111₂",
+            "1010₂"
+          ],
+          "answer": 0,
+          "hint": "5 + 3.",
+          "explain": "8 = 1000₂."
+        },
+        {
+          "q": "A code that gives “A” the value 65 is…",
+          "options": [
+            "JPEG",
+            "MP3",
+            "HTML",
+            "ASCII"
+          ],
+          "answer": 3,
+          "hint": "Character set.",
+          "explain": "ASCII."
+        }
+      ]
     },
     {
       "code": "algorithms-and-flowcharts",
       "title": "Algorithms and flowcharts",
       "summary": "Problem solving with algorithms, pseudocode and flowcharts.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "An algorithm is a clear, finite set of steps to solve a problem.",
+        "sections": [
+          {
+            "heading": "Designing algorithms",
+            "body": [
+              "Good algorithms are precise, finite and effective. Express them as pseudocode or flowcharts (oval start/stop, parallelogram input/output, rectangle process, diamond decision).",
+              "Constructs: sequence, selection (IF … ELSE) and iteration (FOR, WHILE)."
+            ]
+          },
+          {
+            "heading": "Searching and sorting",
+            "body": [
+              "Linear search checks items one by one; binary search halves a sorted list each step.",
+              "Bubble sort swaps adjacent items repeatedly until sorted."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write pseudocode to print the larger of two numbers.",
+          "steps": [
+            "INPUT a, b.",
+            "IF a > b THEN OUTPUT a ELSE OUTPUT b."
+          ],
+          "answer": "INPUT a, b; IF a > b THEN OUTPUT a ELSE OUTPUT b"
+        },
+        "key_points": [
+          "Sequence, selection, iteration.",
+          "Diamond = decision in flowcharts.",
+          "Binary search needs a sorted list."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which search requires a sorted list?",
+          "options": [
+            "Bubble search",
+            "Binary search",
+            "Linear search",
+            "Random search"
+          ],
+          "answer": 1,
+          "hint": "Halving.",
+          "explain": "Binary search."
+        },
+        {
+          "q": "A WHILE loop is an example of…",
+          "options": [
+            "Iteration",
+            "Selection",
+            "Sequence",
+            "Input"
+          ],
+          "answer": 0,
+          "hint": "Repeating.",
+          "explain": "Iteration."
+        },
+        {
+          "q": "In a flowchart, a decision is drawn as a…",
+          "options": [
+            "Rectangle",
+            "Oval",
+            "Parallelogram",
+            "Diamond"
+          ],
+          "answer": 3,
+          "hint": "Yes/no exits.",
+          "explain": "Diamond."
+        },
+        {
+          "q": "Bubble sort works by…",
+          "options": [
+            "Picking random items",
+            "Counting items",
+            "Swapping adjacent items repeatedly",
+            "Splitting the list in half"
+          ],
+          "answer": 2,
+          "hint": "Neighbours swap.",
+          "explain": "Repeated adjacent swaps."
+        },
+        {
+          "q": "A property of a good algorithm is that it…",
+          "options": [
+            "Needs no input ever",
+            "Finishes after a finite number of steps",
+            "Runs forever",
+            "Is vague"
+          ],
+          "answer": 1,
+          "hint": "Finiteness.",
+          "explain": "It is finite."
+        }
+      ]
     },
     {
       "code": "programming-python",
       "title": "Programming (Python)",
       "summary": "Variables, selection, loops, functions and lists in Python.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Python is a readable language for writing programs with variables, decisions, loops and functions.",
+        "sections": [
+          {
+            "heading": "Basics",
+            "body": [
+              "Variables store values: age = 15. Types: int, float, str, bool. input() reads text; int() converts it to a number.",
+              "Selection: if marks >= 50: print(\"Pass\") else: print(\"Fail\"). Indentation defines blocks."
+            ]
+          },
+          {
+            "heading": "Loops, functions and lists",
+            "body": [
+              "for i in range(1, 6): print(i) prints 1 to 5. while count < 10: … repeats while true.",
+              "def area(l, w): return l * w defines a function. Lists hold items: scores = [70, 85, 90]; len(scores) is 3; scores[0] is 70."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does this print? total = 0; for n in [2, 4, 6]: total += n; print(total)",
+          "steps": [
+            "total becomes 2, then 6, then 12.",
+            "After the loop it prints 12."
+          ],
+          "answer": "12"
+        },
+        "key_points": [
+          "Indentation defines blocks.",
+          "range(a, b) stops before b.",
+          "Lists are indexed from 0."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What does print(len([3, 5, 7, 9])) show?",
+          "options": [
+            "9",
+            "24",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Count items.",
+          "explain": "4."
+        },
+        {
+          "q": "range(1, 4) produces…",
+          "options": [
+            "4",
+            "1, 2, 3",
+            "1, 2, 3, 4",
+            "0, 1, 2, 3"
+          ],
+          "answer": 1,
+          "hint": "Stops before 4.",
+          "explain": "1, 2, 3."
+        },
+        {
+          "q": "For x = [10, 20, 30], x[1] is…",
+          "options": [
+            "20",
+            "10",
+            "30",
+            "Error"
+          ],
+          "answer": 0,
+          "hint": "Index from 0.",
+          "explain": "20."
+        },
+        {
+          "q": "Which keyword defines a function?",
+          "options": [
+            "func",
+            "function",
+            "define",
+            "def"
+          ],
+          "answer": 3,
+          "hint": "Short for define.",
+          "explain": "def."
+        },
+        {
+          "q": "int(\"7\") + 3 gives…",
+          "options": [
+            "Error",
+            "7",
+            "10",
+            "\"73\""
+          ],
+          "answer": 2,
+          "hint": "Converted to a number.",
+          "explain": "10."
+        }
+      ]
     },
     {
       "code": "databases",
       "title": "Databases",
       "summary": "Tables, records, keys and simple SQL queries in a database.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A database stores organised data so it can be searched and updated reliably.",
+        "sections": [
+          {
+            "heading": "Tables and keys",
+            "body": [
+              "A table has records (rows) and fields (columns). A primary key uniquely identifies each record; a foreign key links to another table’s primary key.",
+              "A DBMS (e.g. MySQL, MariaDB) manages the data, security and backups."
+            ]
+          },
+          {
+            "heading": "Simple SQL",
+            "body": [
+              "SELECT name, score FROM students WHERE score > 70 ORDER BY score DESC;",
+              "INSERT adds rows, UPDATE changes them, DELETE removes them."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write SQL to list the names of students in class \"SS2\".",
+          "steps": [
+            "Choose the column: name.",
+            "Filter the rows: WHERE class = 'SS2'."
+          ],
+          "answer": "SELECT name FROM students WHERE class = 'SS2';"
+        },
+        "key_points": [
+          "Records are rows; fields are columns.",
+          "Primary keys are unique; foreign keys link tables.",
+          "SELECT … FROM … WHERE … ORDER BY."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A field that uniquely identifies a record is the…",
+          "options": [
+            "Query",
+            "Primary key",
+            "Foreign key",
+            "Index card"
+          ],
+          "answer": 1,
+          "hint": "Unique.",
+          "explain": "Primary key."
+        },
+        {
+          "q": "Which SQL command retrieves data?",
+          "options": [
+            "SELECT",
+            "INSERT",
+            "DELETE",
+            "DROP"
+          ],
+          "answer": 0,
+          "hint": "Read data.",
+          "explain": "SELECT."
+        },
+        {
+          "q": "A row in a table is called a…",
+          "options": [
+            "Field",
+            "Key",
+            "Schema",
+            "Record"
+          ],
+          "answer": 3,
+          "hint": "One entity.",
+          "explain": "A record."
+        },
+        {
+          "q": "Which clause filters rows?",
+          "options": [
+            "FROM",
+            "GROUP",
+            "WHERE",
+            "ORDER BY"
+          ],
+          "answer": 2,
+          "hint": "Conditions.",
+          "explain": "WHERE."
+        },
+        {
+          "q": "A foreign key…",
+          "options": [
+            "Deletes tables",
+            "Links to a primary key in another table",
+            "Encrypts data",
+            "Sorts records"
+          ],
+          "answer": 1,
+          "hint": "Relationships.",
+          "explain": "It links tables."
+        }
+      ]
     },
     {
       "code": "networks-and-the-internet",
       "title": "Networks and the internet",
       "summary": "Network types, topologies, the internet, the web and online security.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Networks connect computers to share resources and information.",
+        "sections": [
+          {
+            "heading": "Network types and topologies",
+            "body": [
+              "LAN (a building), WAN (wide area, e.g. the internet), PAN (personal devices). Topologies: star (central switch), bus, ring, mesh.",
+              "Devices: router (between networks), switch (within a LAN), modem, access point."
+            ]
+          },
+          {
+            "heading": "The internet and security",
+            "body": [
+              "The internet uses TCP/IP; the web is pages linked by HTTP/HTTPS. DNS turns names (iqskool.com) into IP addresses.",
+              "Threats: malware, phishing, hacking. Protection: strong passwords, updates, firewalls, antivirus, encryption (HTTPS) and two-step verification."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does DNS do when you type iqskool.com?",
+          "steps": [
+            "Computers find each other by IP address.",
+            "DNS looks up the name and returns its IP address."
+          ],
+          "answer": "It translates the domain name into an IP address"
+        },
+        "key_points": [
+          "LAN, WAN, PAN; star topology uses a central switch.",
+          "TCP/IP; HTTP(S); DNS.",
+          "Updates, firewalls, encryption and 2-step verification protect you."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A network inside one school building is a…",
+          "options": [
+            "Internet",
+            "LAN",
+            "WAN",
+            "MAN only"
+          ],
+          "answer": 1,
+          "hint": "Local.",
+          "explain": "A LAN."
+        },
+        {
+          "q": "Which device forwards data between different networks?",
+          "options": [
+            "Router",
+            "Switch",
+            "Monitor",
+            "Printer"
+          ],
+          "answer": 0,
+          "hint": "Routes packets.",
+          "explain": "A router."
+        },
+        {
+          "q": "HTTPS differs from HTTP because it is…",
+          "options": [
+            "Faster always",
+            "Offline",
+            "For email only",
+            "Encrypted"
+          ],
+          "answer": 3,
+          "hint": "Secure.",
+          "explain": "Encrypted."
+        },
+        {
+          "q": "In a star topology, devices connect to a…",
+          "options": [
+            "Backbone bus",
+            "Satellite only",
+            "Central switch or hub",
+            "Single cable loop"
+          ],
+          "answer": 2,
+          "hint": "Centre.",
+          "explain": "A central switch."
+        },
+        {
+          "q": "A fake email asking for passwords is…",
+          "options": [
+            "Routing",
+            "Phishing",
+            "Spam filtering",
+            "Encryption"
+          ],
+          "answer": 1,
+          "hint": "Fishing for details.",
+          "explain": "Phishing."
+        }
+      ]
     },
     {
       "code": "computer-ethics",
       "title": "Computer ethics",
       "summary": "Responsible use, data privacy, intellectual property and cybercrime.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Computer ethics is about using technology responsibly, legally and kindly.",
+        "sections": [
+          {
+            "heading": "Privacy and property",
+            "body": [
+              "Protect personal data; Nigeria’s Data Protection Act (2023) governs how organisations collect and use it.",
+              "Intellectual property: software, music and writing are protected by copyright; use licensed or open-licence materials and credit creators. Software piracy is illegal."
+            ]
+          },
+          {
+            "heading": "Cybercrime and responsible use",
+            "body": [
+              "Cybercrimes include hacking, identity theft, online fraud and cyberbullying (the Cybercrimes Act 2015).",
+              "Be respectful online, think before posting, report abuse, and keep a healthy balance of screen time."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A student copies a paid app and shares it with friends. What is this?",
+          "steps": [
+            "The app is protected by copyright and a licence.",
+            "Copying and sharing it without permission is software piracy."
+          ],
+          "answer": "Software piracy, which breaks copyright"
+        },
+        "key_points": [
+          "Protect personal data (Data Protection Act 2023).",
+          "Respect copyright and licences.",
+          "Report cyberbullying and cybercrime."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Using software without a licence is…",
+          "options": [
+            "Open source",
+            "Freeware",
+            "Backup",
+            "Piracy"
+          ],
+          "answer": 3,
+          "hint": "Illegal copying.",
+          "explain": "Software piracy."
+        },
+        {
+          "q": "Which law in Nigeria deals with online crimes?",
+          "options": [
+            "Child’s Rights Act only",
+            "Electoral Act",
+            "Cybercrimes Act 2015",
+            "Land Use Act"
+          ],
+          "answer": 2,
+          "hint": "Cyber.",
+          "explain": "The Cybercrimes (Prohibition, Prevention, etc.) Act 2015."
+        },
+        {
+          "q": "Stealing someone’s identity online to take money is…",
+          "options": [
+            "Blogging",
+            "Identity theft",
+            "Netiquette",
+            "Encryption"
+          ],
+          "answer": 1,
+          "hint": "Pretending to be them.",
+          "explain": "Identity theft."
+        },
+        {
+          "q": "Giving credit to the creator of an image you use respects…",
+          "options": [
+            "Intellectual property",
+            "Phishing",
+            "Malware",
+            "Bandwidth"
+          ],
+          "answer": 0,
+          "hint": "Creator’s rights.",
+          "explain": "Intellectual property."
+        },
+        {
+          "q": "If you are bullied online, you should…",
+          "options": [
+            "Reply with insults",
+            "Share your password",
+            "Ignore your safety",
+            "Block, report and tell a trusted adult"
+          ],
+          "answer": 3,
+          "hint": "Get help.",
+          "explain": "Block, report and tell someone."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

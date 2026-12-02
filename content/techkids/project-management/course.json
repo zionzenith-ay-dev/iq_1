@@ -1,55 +1,421 @@
 {
   "slug": "project-management",
   "title": "Project Management",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "what-is-a-project",
       "title": "What is a project",
       "summary": "What makes a project and the project life cycle.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Projects",
+          "body": [
+            "A project is temporary work with a clear goal, a start and an end, and limited resources. Life cycle: initiate, plan, execute, monitor, close."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Spot the projects",
+        "steps": [
+          "List five activities at school.",
+          "Mark which are projects and which are routine work.",
+          "For one project, name its goal, start, end and resources."
+        ],
+        "check": "Five activities correctly sorted and one project described with goal, dates and resources."
+      },
+      "quiz": [
+        {
+          "q": "A project differs from routine work because it…",
+          "options": [
+            "Needs no resources",
+            "Has a start and an end",
+            "Never finishes",
+            "Has no goal"
+          ],
+          "answer": 1,
+          "explain": "Temporary."
+        },
+        {
+          "q": "The first phase of the project life cycle is…",
+          "options": [
+            "Closing",
+            "Executing",
+            "Monitoring",
+            "Initiating"
+          ],
+          "answer": 3,
+          "explain": "Start with the idea."
+        },
+        {
+          "q": "Which is a project?",
+          "options": [
+            "Morning greetings",
+            "Organising the inter-house sports day",
+            "Daily assembly",
+            "Weekly cleaning"
+          ],
+          "answer": 1,
+          "explain": "One-off with a goal."
+        }
+      ]
     },
     {
       "code": "goals-and-scope",
       "title": "Goals and scope",
       "summary": "Setting SMART goals and agreeing scope.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "SMART goals and scope",
+          "body": [
+            "SMART: specific, measurable, achievable, relevant, time-bound. Scope lists what is in and out of the project to avoid “scope creep”."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Set the goal",
+        "steps": [
+          "Write a SMART goal for a class project.",
+          "List five things in scope and three out of scope."
+        ],
+        "check": "A SMART goal and a clear in/out scope list."
+      },
+      "quiz": [
+        {
+          "q": "Which goal is SMART?",
+          "options": [
+            "Do better",
+            "Be famous",
+            "Help somehow",
+            "Raise ₦20,000 for library books by 30 June"
+          ],
+          "answer": 3,
+          "explain": "Specific, measured, dated."
+        },
+        {
+          "q": "Scope creep means…",
+          "options": [
+            "Good planning",
+            "Uncontrolled growth in what the project includes",
+            "Finishing early",
+            "Saving money"
+          ],
+          "answer": 1,
+          "explain": "More and more work."
+        },
+        {
+          "q": "The T in SMART stands for…",
+          "options": [
+            "Talented",
+            "Tested",
+            "Typed",
+            "Time-bound"
+          ],
+          "answer": 3,
+          "explain": "Has a deadline."
+        }
+      ]
     },
     {
       "code": "planning-tasks-timelines-gantt",
       "title": "Planning: tasks, timelines, Gantt",
       "summary": "Breaking work into tasks, estimating and drawing a Gantt chart.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Planning",
+          "body": [
+            "Break the work into tasks (a work breakdown structure), estimate how long each takes, note which depend on others, and draw a Gantt chart with tasks as bars across dates."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Gantt your project",
+        "steps": [
+          "List at least eight tasks for your project.",
+          "Estimate durations and dependencies.",
+          "Draw a Gantt chart in a spreadsheet."
+        ],
+        "check": "Eight tasks with durations and dependencies shown on a Gantt chart."
+      },
+      "quiz": [
+        {
+          "q": "A Gantt chart shows…",
+          "options": [
+            "Team photos",
+            "Customer reviews",
+            "Tasks against time",
+            "Profit and loss"
+          ],
+          "answer": 2,
+          "explain": "Bars over dates."
+        },
+        {
+          "q": "A task that cannot start until another finishes has a…",
+          "options": [
+            "Dependency",
+            "Budget",
+            "Risk only",
+            "Bonus"
+          ],
+          "answer": 0,
+          "explain": "Linked tasks."
+        },
+        {
+          "q": "Breaking work into smaller tasks is called a…",
+          "options": [
+            "Retrospective",
+            "Pitch",
+            "Work breakdown structure",
+            "Risk register"
+          ],
+          "answer": 2,
+          "explain": "WBS."
+        }
+      ]
     },
     {
       "code": "agile-and-kanban",
       "title": "Agile and Kanban",
       "summary": "Sprints, stand-ups and Kanban boards for flexible work.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Agile ways of working",
+          "body": [
+            "Agile delivers in short sprints (1–2 weeks), with a quick daily stand-up: what I did, what I will do, what blocks me.",
+            "A Kanban board has columns To do, Doing, Done; limit work in progress so tasks finish."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Run a mini sprint",
+        "steps": [
+          "Put your tasks on a Kanban board (IQSkool project board).",
+          "Plan a one-week sprint.",
+          "Hold three stand-ups and move cards.",
+          "Review what got done."
+        ],
+        "check": "A board used for a one-week sprint with stand-up notes and a review."
+      },
+      "quiz": [
+        {
+          "q": "A Kanban board’s basic columns are…",
+          "options": [
+            "To do, Doing, Done",
+            "Red, Green, Blue",
+            "Start, Stop",
+            "Yes, No"
+          ],
+          "answer": 0,
+          "explain": "Flow of work."
+        },
+        {
+          "q": "A daily stand-up asks what you did, what you will do and…",
+          "options": [
+            "Your grades",
+            "Your salary",
+            "What blocks you",
+            "Your favourite food"
+          ],
+          "answer": 2,
+          "explain": "Remove blockers."
+        },
+        {
+          "q": "Limiting work in progress helps teams…",
+          "options": [
+            "Finish tasks before starting new ones",
+            "Start everything at once",
+            "Avoid planning",
+            "Work alone"
+          ],
+          "answer": 0,
+          "explain": "Flow."
+        }
+      ]
     },
     {
       "code": "teams-and-communication",
       "title": "Teams and communication",
       "summary": "Roles, meetings and communicating clearly in a team.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Working in teams",
+          "body": [
+            "Give clear roles (leader, timekeeper, note-taker), agree team rules, and keep everyone updated. Short meetings with an agenda and action points work best.",
+            "Disagree with ideas, not people; listen fully before replying."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Team charter",
+        "steps": [
+          "Agree roles for each member.",
+          "Write five team rules.",
+          "Hold a 10-minute meeting with an agenda and record action points."
+        ],
+        "check": "Roles, five rules and meeting notes with owners and dates for each action."
+      },
+      "quiz": [
+        {
+          "q": "Action points from a meeting should have…",
+          "options": [
+            "No names",
+            "Only ideas",
+            "Long speeches",
+            "An owner and a deadline"
+          ],
+          "answer": 3,
+          "explain": "Accountability."
+        },
+        {
+          "q": "Healthy disagreement focuses on…",
+          "options": [
+            "Winning",
+            "Ideas, not people",
+            "Personal attacks",
+            "Silence"
+          ],
+          "answer": 1,
+          "explain": "Respect."
+        },
+        {
+          "q": "A meeting agenda…",
+          "options": [
+            "Lists absent people only",
+            "Is optional always",
+            "Replaces notes",
+            "Lists topics to cover"
+          ],
+          "answer": 3,
+          "explain": "Plan the meeting."
+        }
+      ]
     },
     {
       "code": "budgets-and-risks",
       "title": "Budgets and risks",
       "summary": "Simple budgets in naira and a risk register.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Budgets and risks",
+          "body": [
+            "A budget lists expected costs in naira and where money comes from; track actual spending against it.",
+            "A risk register lists what could go wrong, how likely and how serious it is, and the plan to reduce it."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Budget and risk register",
+        "steps": [
+          "Make a budget for your project with at least six lines.",
+          "List five risks with likelihood, impact and a response."
+        ],
+        "check": "A six-line budget with totals and a five-risk register with responses."
+      },
+      "quiz": [
+        {
+          "q": "A risk register records…",
+          "options": [
+            "Final grades",
+            "Possible problems and responses",
+            "Only expenses",
+            "Team birthdays"
+          ],
+          "answer": 1,
+          "explain": "Plan for trouble."
+        },
+        {
+          "q": "Budgeted ₦15,000, spent ₦18,000. The project is…",
+          "options": [
+            "Under budget",
+            "On budget",
+            "Profitable",
+            "Over budget by ₦3,000"
+          ],
+          "answer": 3,
+          "explain": "18,000 − 15,000."
+        },
+        {
+          "q": "Risk = likelihood combined with…",
+          "options": [
+            "Location only",
+            "Impact",
+            "Colour",
+            "Font"
+          ],
+          "answer": 1,
+          "explain": "How bad it would be."
+        }
+      ]
     },
     {
       "code": "closing-and-reflection",
       "title": "Closing and reflection",
       "summary": "Finishing well: handover, lessons learned and celebrating.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Finishing well",
+          "body": [
+            "Hand over results and documents, thank everyone, and hold a retrospective: what went well, what to improve, what we learned.",
+            "Celebrate success and record lessons for the next project."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Close your project",
+        "steps": [
+          "Write a one-page handover.",
+          "Run a 15-minute retrospective with your team.",
+          "Record three lessons learned."
+        ],
+        "check": "A handover page, retrospective notes and three lessons learned."
+      },
+      "quiz": [
+        {
+          "q": "A retrospective asks what went well and…",
+          "options": [
+            "Who is absent",
+            "How to avoid work",
+            "What to improve",
+            "Who to blame"
+          ],
+          "answer": 2,
+          "explain": "Continuous improvement."
+        },
+        {
+          "q": "Why record lessons learned?",
+          "options": [
+            "So the next project goes better",
+            "To fill paper",
+            "To punish people",
+            "It is not useful"
+          ],
+          "answer": 0,
+          "explain": "Learning."
+        },
+        {
+          "q": "Closing a project includes…",
+          "options": [
+            "Hiding documents",
+            "Ignoring the team",
+            "Handing over results",
+            "Starting new tasks"
+          ],
+          "answer": 2,
+          "explain": "Proper handover."
+        }
+      ]
     }
   ]
 }

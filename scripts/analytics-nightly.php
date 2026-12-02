@@ -26,7 +26,8 @@ try {
     $items = analytics_item_stats();
     $streaks = analytics_streaks($to);
     $classes = class_default_sync_all();
-    echo "Daily activity $from..$to: $daily rows · questions with stats: $items · streaks updated: $streaks · Academy classes changed: $classes\n";
+    $cups = mg_cup_close_due();   // Weekly Cup: store last week's places and award gold, silver and bronze
+    echo "Daily activity $from..$to: $daily rows · questions with stats: $items · streaks updated: $streaks · Academy classes changed: $classes · Weekly Cups closed: $cups\n";
     exit(0);
 } catch (Throwable $e) {
     app_log('error', 'analytics_nightly_failed', ['error' => $e->getMessage()]);

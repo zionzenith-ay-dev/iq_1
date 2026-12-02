@@ -2032,6 +2032,86 @@ if (demo_quick_login_enabled()) {
     }
 }
 
+// 36. Word Grid (original word board game) and the Weekly Cup (step 2.2)
+echo "Word Grid and the Weekly Cup\n";
+/** Test only: find a legal move for a Word Grid game (or null). */
+function wg_find_move(array $g): ?array
+{
+    foreach (array_keys(wt_words()) as $w) {
+        for ($r = 0; $r < WG_SIZE; $r++) {
+            for ($c = 0; $c < WG_SIZE; $c++) {
+                foreach (['d', 'a'] as $dir) {
+                    if (wg_check($g['board'], $g['rack'], $w, $r, $c, $dir)['ok']) {
+                        return ['word' => $w, 'row' => $r + 1, 'col' => $c + 1, 'dir' => $dir];
+                    }
+                }
+            }
+        }
+    }
+    return null;
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$wgLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+$hub36 = get('/play')['body'];
+check('the MindGames hub leads with the Olympiad and the Weekly Cup and links Word Grid', str_contains($hub36, 'The IQSkool Olympiad') && str_contains($hub36, 'href="/play/tournaments"') && str_contains($hub36, 'href="/play/wordgrid"'));
+$r = submit('/play/wordgrid', '/handlers/wordgrid-play', ['action' => 'new', 'mode' => 'practice']);
+$gid36 = (string) (preg_match('/game=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+$g36 = db_one('SELECT * FROM mg_wordgrid_games WHERE id = ?', [$gid36]);
+check('a practice game starts with an opening word and seven tiles', $g36 !== null && strlen($g36['rack']) === 7 && substr_count($g36['board'], '.') === 121 - 5
+    && str_contains(get('/play/wordgrid?game=' . $gid36)['body'], 'class="wg-grid"'));
+$bad = submit('/play/wordgrid?game=' . $gid36, '/handlers/wordgrid-play', ['action' => 'play', 'game' => $gid36, 'word' => 'zzq', 'row' => 1, 'col' => 1, 'dir' => 'a']);
+check('a word not in the list is refused and the turn is not used', str_contains(get(local((string) $bad['location']))['body'], 'isn’t in our word list')
+    && (int) db_one('SELECT turn FROM mg_wordgrid_games WHERE id = ?', [$gid36])['turn'] === 0);
+$mv = wg_find_move($g36);
+for ($tries = 0; $mv === null && $tries < 3; $tries++) {   // no word fits this rack: swap and look again
+    submit('/play/wordgrid?game=' . $gid36, '/handlers/wordgrid-play', ['action' => 'swap', 'game' => $gid36]);
+    $g36 = db_one('SELECT * FROM mg_wordgrid_games WHERE id = ?', [$gid36]);
+    $mv = wg_find_move($g36);
+}
+$before = (int) $g36['turn'];
+submit('/play/wordgrid?game=' . $gid36, '/handlers/wordgrid-play', ['action' => 'play', 'game' => $gid36] + (array) $mv);
+$after = db_one('SELECT * FROM mg_wordgrid_games WHERE id = ?', [$gid36]);
+check('a legal word scores its letter values and the rack is refilled', $mv !== null && (int) $after['turn'] === $before + 1 && (int) $after['score'] >= wg_word_points($mv['word'])
+    && strlen($after['rack']) === 7 && db_one('SELECT word FROM mg_wordgrid_moves WHERE game_id = ? AND turn = ?', [$gid36, $before + 1])['word'] === $mv['word'], json_encode($mv));
+submit('/play/wordgrid?game=' . $gid36, '/handlers/wordgrid-play', ['action' => 'finish', 'game' => $gid36]);
+check('ending the game keeps the score', db_one('SELECT status FROM mg_wordgrid_games WHERE id = ?', [$gid36])['status'] === 'finished');
+// The Cup board: one per week, the same tiles for the whole age group.
+db_exec("DELETE FROM mg_wordgrid_games WHERE learner_id = ? AND mode = 'cup' AND week = ?", [$wgLearner['id'], gm_week()]);   // test only: a fresh Cup board
+$r = submit('/play/tournaments', '/handlers/wordgrid-play', ['action' => 'new', 'mode' => 'cup']);
+$cup36 = wg_cup_game($wgLearner);
+$r2 = submit('/play/tournaments', '/handlers/wordgrid-play', ['action' => 'new', 'mode' => 'cup']);
+check('the Cup board is one per week with the same seed for the age group', $cup36 !== null && str_contains((string) $r2['location'], $cup36['id'])
+    && (int) $cup36['seed'] === wg_cup_seed(gm_week(), (string) $wgLearner['band']));
+$mv = wg_find_move($cup36);
+if ($mv !== null) {
+    submit('/play/wordgrid?game=' . $cup36['id'], '/handlers/wordgrid-play', ['action' => 'play', 'game' => $cup36['id']] + $mv);
+}
+$cupScore = (int) db_one('SELECT score FROM mg_wordgrid_games WHERE id = ?', [$cup36['id']])['score'];
+$wc = get('/play/tournaments')['body'];
+check('the Weekly Cup page shows the three events and counts the Cup board', str_contains($wc, 'Weekly Cup') && str_contains($wc, 'Q-Maths sprint') && str_contains($wc, 'Word Grid cup board')
+    && str_contains($wc, 'Chess puzzles') && mg_cup_me($wgLearner)['wordgrid'] === min(MG_CUP_WORDGRID_MAX, $cupScore));
+// Closing a week stores places and gives gold, silver and bronze with bonus XP (test only: a past week with three players).
+$pastWeek = gm_week(time() - 21 * 86400);
+db_exec('DELETE FROM mg_cup_results WHERE week = ?', [$pastWeek]);
+$teens = db_all("SELECT id, org_id FROM prf_learner_profiles WHERE band = ? AND status = 'active' LIMIT 3", [$wgLearner['band']]);
+foreach ($teens as $i => $tp) {
+    db_exec("DELETE FROM mg_wordgrid_games WHERE learner_id = ? AND mode = 'cup' AND week = ?", [$tp['id'], $pastWeek]);
+    $st = wg_new_state(1);
+    db_exec("INSERT INTO mg_wordgrid_games (id, learner_id, org_id, mode, week, band, seed, board, rack, bag, turn, score, status) VALUES (?, ?, ?, 'cup', ?, ?, 1, ?, ?, ?, 8, ?, 'finished')",
+        [uuid7(), $tp['id'], $tp['org_id'], $pastWeek, $wgLearner['band'], $st['board'], $st['rack'], $st['bag'], 90 - 20 * $i]);
+}
+$xpBefore = gm_total_xp((string) $teens[0]['id']);
+mg_cup_close_due();
+$gold = db_one('SELECT award, rank_pos FROM mg_cup_results WHERE week = ? AND learner_id = ?', [$pastWeek, $teens[0]['id']]);
+check('closing a week gives first place gold and 150 bonus XP', $gold !== null && $gold['award'] === 'gold' && (int) $gold['rank_pos'] === 1
+    && gm_total_xp((string) $teens[0]['id']) >= $xpBefore + 150);
+if (count($teens) === 3) {
+    check('…and third place bronze', (db_one('SELECT award FROM mg_cup_results WHERE week = ? AND learner_id = ?', [$pastWeek, $teens[2]['id']])['award'] ?? null) === 'bronze');
+}
+check('closing again changes nothing', mg_cup_close_due() === 0);
+check('the public MindGames page shows Word Grid and the Weekly Cup', str_contains($mgp = get('/mindgames')['body'], 'Word Grid') && str_contains($mgp, 'Weekly Cup'));
+
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);

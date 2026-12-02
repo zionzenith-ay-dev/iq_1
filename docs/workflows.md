@@ -191,11 +191,11 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/library/read` | learner | Reader: one chapter at a time with contents, read-aloud for younger bands and "Try it" questions with answers to reveal; the furthest chapter is saved |
 | ✅ | `/library/tool` | learner | Tool launcher: a learning tool from the learner's library with what it does; it opens here once published (file_ref) |
 
-### MindGames (10)
+### MindGames (11)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub: the IQSkool Olympiad (daily challenge streak, contests for the learner's division, latest result) as the lead feature, then every game — chess and puzzles, Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments |
+| ✅ | `/play` | learner | MindGames hub: the two lead features — the IQSkool Olympiad (daily challenge streak, contests for the learner's division, latest result) and the Weekly Cup (this week's points and place) — then every game — chess and puzzles, Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |
@@ -203,7 +203,8 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/qcode` | learner | Q-Code Quest: program a robot with F, L, R and loops; the server replays every program |
 | ✅ | `/play/qlang` | learner | Q-Lang: language decks for the learner's band, eight-question rounds checked on the server |
 | ✅ | `/play/qmaths` | learner | Q-Maths Quest: five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level |
-| ✅ | `/play/tournaments` | learner | Tournaments: this week's Q-Maths sprint for the learner's band, standings and results |
+| ✅ | `/play/tournaments` | learner | The Weekly Cup: MindGames' weekly tournament for the learner's age group |
+| ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 
 ### Parent (12)

@@ -462,6 +462,9 @@ database/migrations/208_create_en_etutor_lessons.sql	migration	0	0.7	Live classr
 database/migrations/209_create_en_etutor_attendance.sql	migration	0	0.7	Attendance in live eTutoring lessons
 database/migrations/210_alter_bil_invoice_lines_etutoring.sql	migration	0	0.7	eTutoring invoice lines
 database/migrations/211_alter_en_payouts_etutor.sql	migration	0	0.7	eTutor class and referral payouts
+database/migrations/212_create_mg_wordgrid_games.sql	migration	0	0.7	Word Grid games (practice and the weekly Cup board)
+database/migrations/213_create_mg_wordgrid_moves.sql	migration	0	0.7	Word Grid moves
+database/migrations/214_create_mg_cup_results.sql	migration	0	0.7	Weekly Cup final places and awards
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -606,6 +609,7 @@ includes/games/chess_functions.php	include	2	2.2	Chess rules (server-authoritati
 includes/games/qcode_functions.php	include	3	3.3	Q-Code interpreter for server replay
 includes/games/qlang_functions.php	include	3	3.3	Q-Lang decks and scoring
 includes/games/qmaths_functions.php	include	2	2.2	Q-Maths Quest rules
+includes/games/wordgrid_functions.php	include	2	2.2	Word Grid: IQSkool's own word board game (rules, scoring, practice and Cup boards)
 includes/games/wordtile_functions.php	include	3	3.3	Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon
 includes/gamification_functions.php	include	1	1.4	XP/coin ledgers, streaks, badges, leagues
 includes/i18n_functions.php	include	0	0.3	t(), currency (₦), number and date formats
@@ -1183,6 +1187,7 @@ public/handlers/tutor-unit-complete.php	handler	4	4.x	POST handler: tutor unit c
 public/handlers/two-factor.php	handler	0	0.7	POST handler: two factor
 public/handlers/verify-email.php	handler	0	0.7	POST handler: verify email
 public/handlers/verify-phone.php	handler	0	0.7	POST handler: verify phone
+public/handlers/wordgrid-play.php	handler	2	2.2	POST handler: wordgrid play
 public/handlers/words-try.php	handler	3	3.3	POST handler: words try
 public/help/article.php	page	0	0.6	Help article (?slug=)
 public/help/index.php	page	0	0.6	Help centre home with search
@@ -1260,7 +1265,8 @@ public/play/leagues.php	page	2	2.2	Weekly leagues
 public/play/qcode.php	page	3	3.3	Q-Code Quest worlds and levels
 public/play/qlang.php	page	3	3.3	Phonics, spelling, Yoruba, Igbo, Hausa, French
 public/play/qmaths.php	page	2	2.2	Q-Maths Quest arcade and duels
-public/play/tournaments.php	page	2	2.2	Tournaments
+public/play/tournaments.php	page	2	2.2	The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze
+public/play/wordgrid.php	page	2	2.2	Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board
 public/play/words.php	page	3	3.3	Original IQSkool word-tile game
 public/pricing.php	page	0	0.6	Pricing tabs: individual (Pro/Elite/Genius), families, teachers, schools — from cat_prices
 public/register.php	page	0	0.7	Register: parent, student 13–18, teacher, tutor, school or club
@@ -1674,6 +1680,7 @@ tests/Unit/TechkidsFunctionsTest.php	test	1	1.3	Unit tests for includes/techkids
 tests/Unit/TutoringFunctionsTest.php	test	4	4.x	Unit tests for tutoring sessions
 tests/Unit/ValidateFunctionsTest.php	test	0	0.3	Unit tests for includes/validate_functions.php
 tests/Unit/ViewFunctionsTest.php	test	0	0.3	Unit tests for includes/view_functions.php
+tests/Unit/WordgridFunctionsTest.php	test	2	2.2	Unit tests for the Word Grid rules
 tests/Unit/WordtileFunctionsTest.php	test	3	3.3	Unit tests for includes/games/wordtile_functions.php
 tests/bootstrap.php	include	0	0.2	PHPUnit bootstrap
 tests/fixtures/.gitkeep	keep	0	0.3	Test fixtures
