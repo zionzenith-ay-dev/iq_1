@@ -122,7 +122,7 @@ return [
         'verify' => 'Exam formats change — we check each format with the exam body before every season.',
     ],
     'mindgames' => [
-        'meta' => ['title' => 'MindGames — safe brain games for ages 5–18', 'description' => 'Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game and Q-Lang, with ratings and leagues.'],
+        'meta' => ['title' => 'MindGames and the Olympiad — safe brain games for ages 5–18', 'description' => 'Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game and Q-Lang, with ratings, leagues and the IQSkool Olympiad.'],
         'hero' => ['title' => 'MindGames: play to think', 'subtitle' => 'Brain-training games that build maths, logic, language and strategy — safely, within your age group.'],
         'when' => 'mid-2027',
         'features' => [
@@ -132,7 +132,10 @@ return [
             ['title' => 'Word-tile game', 'text' => 'IQSkool’s own word game for spelling and vocabulary.'],
             ['title' => 'Q-Lang', 'text' => 'Phonics, spelling, Yoruba, Igbo, Hausa and French.'],
             ['title' => 'Leagues and tournaments', 'text' => 'Ratings, weekly leagues and school tournaments.'],
+            ['title' => 'The IQSkool Olympiad', 'text' => 'Timed contests by age division, written answers marked by judges, leaderboards, school teams and verifiable certificates.'],
         ],
+        'olympiad_title' => 'The IQSkool Olympiad', 'olympiad_text' => 'MindGames builds up to the Olympiad: practise with games and puzzles, then enter timed contests for your age division. Results, leaderboards and certificates are part of MindGames.',
+        'olympiad_cta' => 'See the Olympiad', 'olympiad_board' => 'Leaderboard',
         'how' => [['title' => 'Daily puzzle', 'text' => ''], ['title' => 'Play and earn ratings', 'text' => ''], ['title' => 'Qualify for Olympiad', 'text' => '']],
         'outcomes' => ['Sharper thinking', 'Healthy competition', 'Screen time that builds skills'],
         'plans' => 'Daily puzzles free · rated play on paid plans',

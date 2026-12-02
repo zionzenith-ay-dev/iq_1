@@ -686,7 +686,7 @@ if (db_available()) {
     echo "MindGames: chess, puzzles, Q-Maths\n";
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
-    check('MindGames hub offers chess, puzzles and Q-Maths', str_contains($h = get('/play')['body'], 'Chess puzzles') && str_contains($h, 'Q-Maths Quest') && str_contains($h, 'Coming with'));
+    check('MindGames hub offers chess, puzzles, Q-Maths and the Olympiad', str_contains($h = get('/play')['body'], 'Chess') && str_contains($h, 'Q-Maths Quest') && str_contains($h, 'The IQSkool Olympiad'));
     $r = submit('/play/chess', '/handlers/chess-new', ['level' => 1, 'color' => 'w']);
     $gid = (string) (preg_match('/id=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
     check('a game against the computer starts', $gid !== '' && str_contains($b = get("/play/chess/game?id=$gid")['body'], 'select white pawn on e2'));
@@ -1935,6 +1935,51 @@ if (paystack_mode() === 'mock') {
         return db_one('SELECT status FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ?', [$teacher33['id'], $ada33])['status'] === 'removed'
             && authz_relation($teacher33, $ada33) === null;
     })());
+}
+
+// 34. Families without an educator: plans bought directly, and the IQSkool Academy default class with the lead tutor (step 1.7)
+if (paystack_mode() === 'mock') {
+    echo "Direct plans and IQSkool Academy classes\n";
+    $direct = "direct.parent.$run@example.test";
+    fresh_session();
+    submit('/register', '/handlers/register', ['role' => 'parent', 'name' => 'Direct Family', 'email' => $direct, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1']);
+    get(local((string) mail_link($direct, '/verify-email?token=')));
+    submit('/login', '/handlers/login', ['email' => $direct, 'password' => $pw]);
+    submit('/children/add', '/handlers/add-child', ['name' => "Tobi$run", 'birth_year' => (int) gmdate('Y') - 9, 'birth_month' => 3, 'method' => 'pin', 'pin' => '5821', 'consent' => '1']);
+    $directUser = auth_find_user_by_email($direct);
+    $tobi = db_one('SELECT p.id FROM prf_learner_profiles p JOIN prf_guardian_links g ON g.learner_id = p.id WHERE g.guardian_user_id = ?', [$directUser['id']])['id'] ?? '';
+    $free34 = class_default_id('free', 'elementary');
+    check('a new child starts in the Free Academy class for their level', class_default_for($tobi)['id'] === $free34
+        && str_contains(class_default_for($tobi)['tutor_name'] ?? '', 'Lead Tutor'));
+    check('the plans page sells every plan without an educator link', str_contains($pp = get('/pricing')['body'], 'Pro') && str_contains($pp, 'Elite') && str_contains($pp, 'Genius')
+        && db_one('SELECT 1 AS x FROM en_etutor_referrals WHERE user_id = ?', [$directUser['id']]) === null);
+    $r = submit("/checkout?type=plan&code=plan.elite&months=3&learner[]=$tobi", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.elite', 'months' => 3, 'learner' => [$tobi]]);
+    pay_redirect($r['location']);
+    $line34 = db_one("SELECT l.id FROM bil_invoice_lines l JOIN bil_invoices i ON i.id = l.invoice_id WHERE i.buyer_user_id = ? AND l.item_type = 'plan' AND i.status = 'paid'", [$directUser['id']]);
+    check('a plan bought directly works and pays no referral', learner_plan($tobi)['tier'] === 'elite' && $line34 !== null
+        && db_one("SELECT 1 AS x FROM en_payouts WHERE source_type = 'referral' AND source_id = ?", [$line34['id']]) === null);
+    check('paying moves the child to the Elite Academy class', class_default_for($tobi)['id'] === class_default_id('elite', 'elementary')
+        && db_one("SELECT 1 AS x FROM cls_class_members WHERE class_id = ? AND member_type = 'learner' AND member_id = ?", [$free34, $tobi]) === null);
+    // The lead tutor teaches the Academy classes like any class: they see the class and can set work for it.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'leadtutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $elite34 = class_default_id('elite', 'elementary');
+    check('the lead tutor teaches every Academy class', str_contains(get('/teach/classes')['body'], 'IQSkool Elite · Elementary')
+        && class_for_user(auth_find_user_by_email('leadtutor@demo.iqskool.com')['id'], $elite34) !== null);
+    // Joining an educator takes the child out of the Academy; leaving brings them back.
+    $demoLink = etutor_link_by_code('DEMETUTRKS');
+    if ($demoLink !== null) {
+        $j34 = etutor_join($directUser + ['roles' => ['parent'], 'active_role' => 'parent'], 'DEMETUTRKS', $tobi);
+        $out = class_default_for($tobi) === null;
+        etutor_student_remove($directUser, $demoLink['educator_user_id'], $tobi);
+        check('a child taught by an eTutor leaves the Academy class and comes back after leaving', $j34['ok'] && $out && class_default_for($tobi)['id'] === $elite34);
+    }
+    // MindGames now leads with the Olympiad.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the MindGames hub leads with the Olympiad and links every game', str_contains($hub = get('/play')['body'], 'The IQSkool Olympiad') && str_contains($hub, 'href="/learn/olympiad"')
+        && str_contains($hub, 'href="/play/qcode"') && !str_contains($hub, 'Coming with'));
+    check('the public MindGames page includes the Olympiad', str_contains(get('/mindgames')['body'], 'href="/olympiad"') && str_contains(get('/olympiad')['body'], 'href="/mindgames"'));
 }
 
 $crashes = crash_count() - $crashesBefore;

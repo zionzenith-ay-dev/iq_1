@@ -481,6 +481,7 @@ database/seeds/demo/techkids_projects.sql	seed	1	1.1	Demo data: techkids project
 database/seeds/demo/techkids_sample.sql	seed	1	1.1	Demo data: techkids sample (never in production)
 database/seeds/demo/tutoring_samples.sql	seed	4	4.x	Demo tutoring bookings, sessions and reviews
 database/seeds/demo/users_per_role.sql	seed	0	0.4	Demo data: users per role (never in production)
+database/seeds/reference/academy_classes.sql	seed	1	1.7	IQSkool Academy: default classes per plan tier and level, taught by the lead tutor
 database/seeds/reference/appraisal_frameworks.sql	seed	3	3.4	IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)
 database/seeds/reference/badges.sql	seed	1	1.4	Badge definitions
 database/seeds/reference/chess_puzzles.sql	seed	2	2.2	Chess puzzles (mate in one)
@@ -1198,7 +1199,7 @@ public/learn/examprep/mocks.php	page	2	2.1	Mock blueprints by exam
 public/learn/examprep/report.php	page	2	2.1	Mock report: sections, gaps, add to roadmap
 public/learn/index.php	page	0	0.8	Today's plan, continue where you left off, streak and goals
 public/learn/olympiad/contest.php	page	3	3.1	Live contest in secure mode
-public/learn/olympiad/index.php	page	3	3.1	Daily challenge and my contests
+public/learn/olympiad/index.php	page	3	3.1	The IQSkool Olympiad in MindGames: contests for my age division, results and certificates
 public/learn/reports.php	page	1	1.5	My study, MindGames and Olympiad reports
 public/learn/rewards.php	page	1	1.4	XP, coins, badges and leagues
 public/learn/studymate/diagnostic.php	page	1	1.2	Adaptive placement test

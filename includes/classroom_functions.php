@@ -326,3 +326,113 @@ function class_assignment_record(array $profile, string $module, string $ref, in
         }
     }
 }
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * IQSkool Academy: default classes for self-paced learners. A learner who is not taught by a school class or an
+ * eTutor educator is in the Academy class for their plan tier and StudyMate level; the IQSkool lead tutor (config
+ * app.lead_tutor_email) teaches every Academy class, so these learners get assignments and a named tutor too. A learner
+ * who joins a school class or an eTutor educator leaves the Academy; one who leaves them comes back. Classes are
+ * reference data (database/seeds/reference/academy_classes.sql). Spec: docs/roles.md §Default classes
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const CLASS_ACADEMY_ORG = '27e19ba5-d0b0-5b5b-9dc9-0bf26544c131';
+const CLASS_ACADEMY = [
+    'free' => ['elementary' => '7eaeb6c9-a202-5009-ad22-1d134235de56', 'middle-school' => '6f250d8b-7a1b-56a1-9c59-61cf3830e340', 'high-school' => 'f6236dd3-94d5-5a4a-a11a-74a3f907db68'],
+    'pro' => ['elementary' => 'fac99d9e-f48c-5b78-a12d-91bf3129d7e4', 'middle-school' => '693ecd57-ee32-50ac-bbf7-8da161a44984', 'high-school' => '44e2fec1-eac6-59e4-8427-098217cf4e7f'],
+    'elite' => ['elementary' => '86cdc2ae-21c1-54a3-8dd1-46a29b8f8ad7', 'middle-school' => '7fad3010-aa16-5de4-94ef-d32fc08d78b4', 'high-school' => '68462954-717c-5e36-888a-aa26d153ca67'],
+    'genius' => ['elementary' => '6f764275-1353-50c1-9bce-a1bff35800e4', 'middle-school' => '01e467a8-2f64-52ad-a058-71182da12fa7', 'high-school' => '4554a941-a9c2-5b33-9b18-dfb82b5ce05d'],
+];
+
+/** The Academy class for a plan tier and StudyMate level. */
+function class_default_id(string $tier, string $level): ?string
+{
+    return CLASS_ACADEMY[$tier][$level] ?? null;
+}
+
+/** The lead tutor's account, or null when none is set up (outside production the demo lead tutor stands in). */
+function class_lead_tutor(): ?array
+{
+    $u = auth_find_user_by_email((string) config('app.lead_tutor_email'));
+    if ($u === null && config('app.env') !== 'production') {
+        $u = auth_find_user_by_email('leadtutor@demo.iqskool.com');
+    }
+    return $u !== null && $u['status'] === 'active' ? $u : null;
+}
+
+/** Make the lead tutor the teacher of every Academy class (safe to repeat). */
+function class_lead_tutor_sync(): void
+{
+    static $done = false;
+    $lead = $done ? null : class_lead_tutor();
+    $done = true;
+    if ($lead === null) {
+        return;
+    }
+    foreach (CLASS_ACADEMY as $levels) {
+        foreach ($levels as $classId) {
+            db_exec("INSERT IGNORE INTO cls_class_members (class_id, member_type, member_id) SELECT id, 'teacher', ? FROM cls_classes WHERE id = ?", [$lead['id'], $classId]);
+        }
+    }
+}
+
+/** Is the learner taught by a person: a school or club class, or an eTutor educator? */
+function class_has_own_teacher(string $learnerId): bool
+{
+    return db_one("SELECT 1 AS x FROM cls_class_members m JOIN cls_classes c ON c.id = m.class_id
+                   WHERE m.member_type = 'learner' AND m.member_id = ? AND c.status = 'active' AND c.org_id <> ?
+                   UNION SELECT 1 FROM en_etutor_students WHERE learner_id = ? AND status = 'active' LIMIT 1", [$learnerId, CLASS_ACADEMY_ORG, $learnerId]) !== null;
+}
+
+/**
+ * Put a learner in the right Academy class for their plan tier and level, or take them out when a school class or an
+ * eTutor educator teaches them. Called when a plan is paid, a learner joins or leaves an educator, and on the learner's
+ * home page (so a plan that ends moves them to the Free class). Returns the Academy class id, or null.
+ */
+function class_default_sync(string $learnerId): ?string
+{
+    $p = db_one('SELECT id, band, status FROM prf_learner_profiles WHERE id = ?', [$learnerId]);
+    if ($p === null || $p['status'] !== 'active') {
+        return null;
+    }
+    $want = class_has_own_teacher($learnerId) ? null : class_default_id(learner_plan($learnerId)['tier'], sm_level_for_band($p['band']));
+    $have = array_column(db_all("SELECT m.class_id FROM cls_class_members m JOIN cls_classes c ON c.id = m.class_id
+                                 WHERE m.member_type = 'learner' AND m.member_id = ? AND c.org_id = ?", [$learnerId, CLASS_ACADEMY_ORG]), 'class_id');
+    if ($have === [$want] || ($want === null && $have === [])) {
+        return $want;
+    }
+    // No transaction of its own: this runs inside payment fulfilment, and a half-done move is put right on the next sync.
+    foreach (array_diff($have, [$want]) as $old) {
+        db_exec("DELETE FROM cls_class_members WHERE class_id = ? AND member_type = 'learner' AND member_id = ?", [$old, $learnerId]);
+    }
+    if ($want !== null && !in_array($want, $have, true)) {
+        db_exec("INSERT IGNORE INTO cls_class_members (class_id, member_type, member_id, guardian_approved) SELECT id, 'learner', ?, 1 FROM cls_classes WHERE id = ?", [$learnerId, $want]);
+    }
+    class_lead_tutor_sync();
+    return $want;
+}
+
+/** Nightly: bring every active learner's Academy class up to date (plans that ended, new sign-ups). Returns how many changed. */
+function class_default_sync_all(): int
+{
+    $changed = 0;
+    $after = '00000000-0000-0000-0000-000000000000';   // UUID columns can't be compared with ''
+    do {
+        $rows = db_all("SELECT p.id, (SELECT m.class_id FROM cls_class_members m JOIN cls_classes c ON c.id = m.class_id
+                                       WHERE m.member_type = 'learner' AND m.member_id = p.id AND c.org_id = ? LIMIT 1) AS cls
+                        FROM prf_learner_profiles p WHERE p.status = 'active' AND p.id > ? ORDER BY p.id LIMIT 500", [CLASS_ACADEMY_ORG, $after]);
+        foreach ($rows as $r) {
+            $changed += class_default_sync($r['id']) !== $r['cls'] ? 1 : 0;
+            $after = $r['id'];
+        }
+    } while (count($rows) === 500);
+    return $changed;
+}
+
+/** The learner's Academy class with its lead tutor's name, or null. */
+function class_default_for(string $learnerId): ?array
+{
+    return db_one("SELECT c.id, c.name, (SELECT u.display_name FROM cls_class_members t JOIN acc_users u ON u.id = t.member_id
+                                         WHERE t.class_id = c.id AND t.member_type = 'teacher' LIMIT 1) AS tutor_name
+                   FROM cls_class_members m JOIN cls_classes c ON c.id = m.class_id
+                   WHERE m.member_type = 'learner' AND m.member_id = ? AND c.org_id = ? LIMIT 1", [$learnerId, CLASS_ACADEMY_ORG]);
+}

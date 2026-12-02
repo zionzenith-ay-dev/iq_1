@@ -16,7 +16,8 @@ final class SiteFunctionsTest extends TestCase
     public function test_modules_have_a_page_copy_and_colour(): void
     {
         $modules = site_modules();
-        $this->assertSame(['studymate', 'techkids', 'examprep', 'mindgames', 'olympiad', 'ednet', 'resources'], array_keys($modules));
+        $this->assertSame(['studymate', 'techkids', 'examprep', 'mindgames', 'ednet', 'resources'], array_keys($modules));
+        $this->assertSame('mindgames', site_module('olympiad')['parent'], 'the Olympiad is part of MindGames');
         foreach ($modules as $code => $m) {
             $file = IQS_ROOT . '/public' . $m['url'];
             $this->assertTrue(is_file("$file.php") || is_file("$file/index.php"), "$code page exists");

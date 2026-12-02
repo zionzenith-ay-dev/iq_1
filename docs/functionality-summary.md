@@ -123,8 +123,8 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [product-brief.md](./product-brief.md#build-map) | 23 | 4 | 18 | 1 | 17% |
 | [qa-guide.md](./qa-guide.md#build-map) | 11 | 6 | 2 | 3 | 55% |
 | [release-management.md](./release-management.md#build-map) | 13 | 8 | 0 | 5 | 62% |
-| [roles.md](./roles.md#build-map) | 14 | 9 | 2 | 3 | 64% |
+| [roles.md](./roles.md#build-map) | 15 | 10 | 2 | 3 | 67% |
 | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 14 | 3 | 2 | 74% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **267** | **146** | **48** | **73** | **55%** |
+| **All spec docs** | **268** | **147** | **48** | **73** | **55%** |
 

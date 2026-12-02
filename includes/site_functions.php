@@ -6,7 +6,7 @@
  */
 declare(strict_types=1);
 
-/** The six learner/educator modules plus the Resource Hub, in display order. */
+/** The learner and educator modules plus the Resource Hub, in display order. The Olympiad is part of MindGames. */
 function site_modules(): array
 {
     return [
@@ -14,10 +14,15 @@ function site_modules(): array
         'techkids' => ['url' => '/techkids',  'icon' => '💻', 'color' => 'techkids'],
         'examprep' => ['url' => '/examprep',  'icon' => '📝', 'color' => 'examprep'],
         'mindgames' => ['url' => '/mindgames', 'icon' => '♟️', 'color' => 'mindgames'],
-        'olympiad' => ['url' => '/olympiad',  'icon' => '🏆', 'color' => 'olympiad'],
         'ednet' => ['url' => '/ednet',     'icon' => '🎓', 'color' => 'ednet'],
         'resources' => ['url' => '/resource-hub', 'icon' => '📚', 'color' => 'resources'],
     ];
+}
+
+/** A module or a part of one (the Olympiad belongs to MindGames: 'parent' names the module it sits in). */
+function site_module(string $code): array
+{
+    return site_modules()[$code] ?? ['olympiad' => ['url' => '/olympiad', 'icon' => '🏆', 'color' => 'olympiad', 'parent' => 'mindgames']][$code];
 }
 
 /** Run a data loader; on database failure log it and return $default so the page still renders. */

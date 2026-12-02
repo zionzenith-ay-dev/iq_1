@@ -1,15 +1,15 @@
 <?php
 /**
- * Module landing page body (StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet, Resource Hub).
+ * Module landing page body (StudyMate, TechKids, ExamPrep, MindGames and its Olympiad, EdNet, Resource Hub).
  * Vars: $code (module), $copyKey (marketing.<key>), $extra (callable|null) rendered after the features.
  */
 declare(strict_types=1);
-$m = site_modules()[$code];
+$m = site_module($code);
 $k = 'marketing.' . $copyKey;
 ?>
 <section class="hero hero--module hero--<?= e($m['color']) ?>">
   <div class="container">
-    <p class="eyebrow"><span aria-hidden="true"><?= e($m['icon']) ?></span> <?= e(t("common.modules.$code.name")) ?> · <?= e(t('marketing.module.status', ['when' => t("$k.when")])) ?></p>
+    <p class="eyebrow"><span aria-hidden="true"><?= e($m['icon']) ?></span> <?php if (!empty($m['parent'])): ?><a href="<?= e(site_module($m['parent'])['url']) ?>"><?= e(t('common.modules.' . $m['parent'] . '.name')) ?></a> › <?php endif; ?><?= e(t("common.modules.$code.name")) ?> · <?= e(t('marketing.module.status', ['when' => t("$k.when")])) ?></p>
     <h1><?= e(t("$k.hero.title")) ?></h1>
     <p class="lead"><?= e(t("$k.hero.subtitle")) ?></p>
     <div class="hero__actions">

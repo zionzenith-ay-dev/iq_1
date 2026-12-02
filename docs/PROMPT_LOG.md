@@ -316,6 +316,39 @@
 
 ---
 
+#### PL-032 — Direct plans kept, IQSkool Academy default classes, no repeated features, Olympiad inside MindGames
+
+**Prompt (verbatim):**
+
+> ensure direct subscription for all plans is still available for regular smartkids that are not interested in eTutor. then ensure these students are in default classromms based on their subscription tier for all self-paced services and other things (assuming iqskool lead tutor wiill be their virtual tutor ) . then avoid over bloated featres or repeat of features.
+>
+> Add olympiad as a major feature in the mindgame and not just a stand alone
+
+**Interpretation and assumptions**
+- **Direct subscription:**
+  - Nothing about eTutor is required to buy a plan: `/pricing` and checkout sell every plan to any family.
+  - A new journey section checks a family with no link: the plan is granted and no referral is paid.
+- **Default classrooms:**
+  - "IQSkool Academy" is a platform organisation with one class per plan tier and StudyMate level: 4 tiers × 3 levels = 12. Learners are placed by age band, and no band maps to A-Level, so A-Level classes would sit empty and were left out.
+  - A learner is in their Academy class only when no school class or eTutor educator teaches them. Moves happen on adding a child, paying for a plan, and joining or leaving an educator, on the learner's home page, and nightly (so a plan that ends moves them back to Free).
+- **Lead tutor (virtual tutor):** `config app.lead_tutor_email` names the IQSkool lead tutor, who teaches every Academy class. The demo stand-in is `leadtutor@demo.iqskool.com`. They use the existing class tools (assignments, progress), so no new pages were added.
+- **Avoid bloat and repeats** (reviewed in efficiency-and-qa.md, F-30 to F-34):
+  - Academy classes reuse ordinary classes.
+  - Live lessons are merged into one list on the learner home, with one join rule.
+  - The marketplace and eTutor stay separate but share helpers and billing.
+  - The stale "coming" copy on the MindGames hub is fixed.
+- **Olympiad inside MindGames:**
+  - It is no longer a separate top-level module (header, footer and home cards).
+  - The MindGames hub leads with it, the MindGames page has an Olympiad section, `/olympiad` shows "MindGames ›", and the learner menu groups them as MindGames.
+  - URLs are unchanged.
+
+**Verification:**
+- PHPUnit.
+- PHP journeys, including new section 34 (direct plan, Academy classes, lead tutor, eTutor in and out, MindGames).
+- Playwright, smoke tests and accessibility.
+- The architecture check, lint and every generated-doc check.
+- Seeds re-run on both databases.
+
 #### PL-031 — eTutor in EdNet: registration links, direct eTutoring and a live classroom per month
 
 **Prompt (verbatim):**

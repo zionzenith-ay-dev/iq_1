@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — Olympiad landing page (/olympiad). Event pages (/olympiad/event) arrive in step 3.1.
+ * IQSkool — the IQSkool Olympiad (/olympiad), part of MindGames: contests by age division, event pages (/olympiad/event) and
+ * leaderboards.
  * Roles: public · Step 0.6 · Copy: lang/en/marketing.php (olympiad)
  */
 declare(strict_types=1);

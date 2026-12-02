@@ -1,6 +1,6 @@
 # IQSkool — Efficiency and QA review: duplicates, overlaps and what to merge
 
-> Owner: Lead product developer · Last reviewed: 2026-11-19 · Status: Current (review again at the end of every phase)
+> Owner: Lead product developer · Last reviewed: 2026-12-02 · Status: Current (review again at the end of every phase)
 > Purpose: list every place where files, docs or features repeat or overlap, decide whether to **merge**, **rework**,
 > **generate** or **keep**, and record the QA checks that keep the codebase lean. Built in step 0.8 — see [a0_dev.md](a0_dev.md).
 
@@ -101,6 +101,17 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | F-27 | `bil_entitlements` (plans, courses, resources) · `rs_library_items.expires_at` · `en_cpd_enrollments` | Access stored in three places for resources and courses | **Rework**: entitlements decide access; library and enrolment rows hold progress only | P2 | ◐ |
 | F-28 | Placeholder `includes/ednet_marketplace_functions.php` · new `marketplace_functions.php` | Same feature | **Merged** (placeholder removed) | — | ✅ |
 | F-29 | `en_appraisals` used for school appraisal **and** marketplace ranking | One record, two purposes | **Keep**, but document that marketplace uses only signed-off, non-self appraisals | — | ✅ |
+
+### Added 2 Dec 2026 (eTutor, IQSkool Academy classes, MindGames and the Olympiad)
+
+| ID | Files / URLs | Overlap | Action | Pri | Status |
+|---|---|---|---|---|---|
+| F-30 | eTutor students (`en_etutor_students`) · school classes (`cls_classes`) · default classes | Three ways a learner "has a teacher" | **One rule**: a learner is in an IQSkool Academy class only when no school class or eTutor educator teaches them (`class_default_sync()`). Academy classes are ordinary `cls_classes` rows, so the lead tutor uses the same class, assignment and progress tools; there are no new pages | — | ✅ |
+| F-31 | Learner home "Upcoming live sessions" (tutoring) · `/learn/etutoring` (class lessons) | Two lists of live lessons | **Merged**: the learner home lists tutoring sessions and eTutor lessons together, with one join rule (under-13s join with a parent, SG-05). `/learn/etutoring` stays for class details and homework | — | ✅ |
+| F-32 | Tutor marketplace bookings (`en_bookings`, `/parent/tutors`) · direct eTutoring classes (`en_etutor_offers`) | Two kinds of paid live teaching | **Keep both**: the marketplace matches a top-appraised tutor one-to-one for an exam; eTutor is an educator's own students and group classes. They share the time helpers (`tutoring_local*()`, `TUTORING_MINUTES`), checkout, ledger and `en_payouts`. Merge the two payout views into one earnings page when payout transfers arrive (BL-21) | P3 | ◐ |
+| F-33 | Olympiad as a separate module (`site_modules()`, header, footer, home cards, learner menu) · MindGames | The same audience and skills shown as two products | **Merged**: the Olympiad is part of MindGames. MindGames' landing page has an Olympiad section; `/olympiad` shows "MindGames ›"; in the learner menu the MindGames group starts with the hub, then the Olympiad; the `/play` hub leads with the Olympiad. The URLs stay the same | — | ✅ |
+| F-34 | `/play` hub said "Coming with step 3.3" for games that are built | Stale copy | **Fixed**: the hub links every built game | — | ✅ |
+
 
 ## 5. QA checks (run before every push)
 

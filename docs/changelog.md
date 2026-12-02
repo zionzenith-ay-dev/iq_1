@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Every learner has a class:** families that buy a plan directly (no eTutor link needed; every plan is still on sale at `/pricing`) are placed in an IQSkool Academy class for their plan tier and level. The IQSkool lead tutor teaches those classes, setting work and following progress with the usual class tools. A learner taught by a school class or an eTutor educator moves to that educator's class, and comes back if they leave.
+- **The Olympiad is part of MindGames:**
+  - The MindGames hub leads with the Olympiad (daily streak, contests for you, latest result) and links every game.
+  - The MindGames page has an Olympiad section, and the Olympiad page shows it belongs to MindGames.
+  - The learner menu groups them together.
+- **Live lessons in one list:** a learner's home page lists tutoring sessions and eTutor class lessons together. The same rule applies to both: under-13s join with a parent.
 - **eTutor in EdNet:** teachers and tutors can bring their own students.
   - **Registration links:** an educator shares a link. Families and students sign up or sign in, choose the learner, join the educator, and start any plan or one of the educator's live classes.
   - **Referral share:** plans a family buys in its first year through the link earn the educator a share.

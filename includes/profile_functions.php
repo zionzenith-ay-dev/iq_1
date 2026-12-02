@@ -126,6 +126,7 @@ function child_add(string $guardianId, array $input): array
         emit_event('learner.added', 'learner', $learnerId, ['band' => auth_band((int) $age), 'login' => $clean['method']], $orgId);
     });
     audit('learner.added', 'user', $guardianId, 'learner', $learnerId, ['method' => $clean['method']], $orgId);
+    class_default_sync($learnerId);   // every learner starts in the IQSkool Academy class for their level (Free)
     return ['ok' => true, 'learner_id' => $learnerId];
 }
 

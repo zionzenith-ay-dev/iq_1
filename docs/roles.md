@@ -49,13 +49,25 @@
 - Demo logins exist **only** on local and staging (`database/seeds/demo/users_per_role.sql`); listed in README.
 - Impersonation by staff is read-only, needs a reason and is audited.
 
+## 4b. Default classes (IQSkool Academy)
+
+Every learner is taught by someone:
+- **A teacher of their own:** a learner in a school or club class, or joined to an eTutor educator, is taught by that person.
+- **The Academy, otherwise:** any other learner, for example a family that buys a plan directly from `/pricing`, is in the IQSkool Academy class for their plan tier and StudyMate level, such as "IQSkool Pro · Middle School".
+  - There are 12 classes: Free, Pro, Elite and Genius for Elementary, Middle School and High School.
+- **The lead tutor:** set by `config app.lead_tutor_email`, the IQSkool lead tutor teaches every Academy class. They set assignments and see progress through the ordinary class tools (`/teach/classes`), so there are no separate Academy pages.
+- **Moving between classes:** `class_default_sync()` does it.
+  - It runs when a child is added, a plan is paid, or a learner joins or leaves an eTutor educator, and on the learner's home page.
+  - Every night it runs for all learners, so a plan that ends moves the learner back to the Free class.
+- **What the learner sees:** "Your class: … · your tutor is …, IQSkool lead tutor" on their home page.
+
 ## 5. Dashboards (built in step 0.8)
 
 Every role has its own dashboard with a sidebar; the single source is [`config/dashboards.json`](../config/dashboards.json) (`includes/dashboard_functions.php` renders it; `scaffold.py` generates one page file per entry). People with more than one role switch with **Viewing as** in the sidebar. Account pages (`/account/*`, `/notifications`) are shared by every role; billing and app tokens are adults-only.
 
 | Dashboard role | Home | Sidebar sections | Who |
 |---|---|---|---|
-| Learner | `/learn` | Overview · Learn (StudyMate, TechKids, ExamPrep) · Play and compete · Library | Learners 5–18 |
+| Learner | `/learn` | Overview · Learn (StudyMate, TechKids, ExamPrep, live lessons) · MindGames (games and the Olympiad) · Library | Learners 5–18 |
 | Parent | `/parent` | Overview · Safety and control · Learning extras | Guardians |
 | Teacher | `/teach` | Overview · Classroom · Plan and resources · Growth (EdNet) · Ed-Connect | Teachers |
 | Tutor | `/tutor` | Overview · Marketplace · Teaching tools | Private tutors |
@@ -92,3 +104,4 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | RL-12 | Staff IP allow-list | ☐ | 0.10 | `config/security.php` |
 | RL-13 | Judge and sponsor tools behind their dashboards — built: judge pages; left: sponsor tools | ◐ | 3.1 | `config/dashboards.json` · `public/judge/index.php` |
 | RL-14 | Quarterly access review report for staff roles | ☐ | 3.6 | `public/admin/audit.php` |
+| RL-15 | Every learner has a teacher: a school or club class, an eTutor educator, or else the IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor | ✅ | 1.7 | `includes/classroom_functions.php` (`class_default_sync()`) · `database/seeds/reference/academy_classes.sql` |

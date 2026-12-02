@@ -3,7 +3,13 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'Brain games that build real skills. Play against the computer and solve puzzles — no chat, no strangers.',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Brain games that build real skills, and the IQSkool Olympiad they lead up to — no chat, no strangers.',
+    'olympiad' => 'The IQSkool Olympiad', 'olympiad_lead' => 'Answer the daily challenge, enter timed contests for your age division, and earn places on the leaderboard and certificates.',
+    'olympiad_stats' => 'Daily streak: {streak} · contests for you: {n}', 'olympiad_latest' => 'latest: {name} ({score} points)', 'olympiad_open' => 'Go to the Olympiad',
+    'games' => 'Games', 'qcode' => 'Q-Code Quest', 'qcode_lead' => 'Guide the robot with commands; worlds get harder as you learn loops.',
+    'words' => 'Word tiles', 'words_lead' => 'Find words on today’s board to build spelling and vocabulary.',
+    'qlang' => 'Q-Lang', 'qlang_lead' => 'Flashcards for phonics, French, Yoruba, Igbo and Hausa.',
+    'leagues' => 'Leagues and tournaments', 'leagues_lead' => 'Weekly leagues and sprint tournaments with learners your age.',
     'chess' => 'Chess', 'chess_lead' => 'Play the computer at your level and solve checkmate puzzles.', 'puzzles' => 'Chess puzzles',
     'qmaths' => 'Q-Maths Quest', 'qmaths_lead' => 'Quick mental maths in five worlds. Earn stars to open the next level.',
     'play' => 'Play', 'coming' => 'Coming with {step}', 'coming_live' => 'Live games, leagues and tournaments arrive with the realtime server.',

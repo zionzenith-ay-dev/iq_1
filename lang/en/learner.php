@@ -13,7 +13,8 @@ return [
     'start_subject' => 'Start {subject} with the first topic: {topic}.',
     'all_done' => 'You have mastered every topic you can open. Pick another subject or try TechKids.',
     'my_subjects' => 'My StudyMate subjects', 'all_subjects' => 'All subjects', 'my_courses' => 'My TechKids courses', 'all_courses' => 'All courses',
-    'for_you' => 'Recommended for your age', 'upcoming' => 'Upcoming live sessions', 'no_upcoming' => 'No live tutoring sessions booked.',
+    'for_you' => 'Recommended for your age', 'upcoming' => 'Upcoming live lessons', 'no_upcoming' => 'No live lessons booked.',
+    'academy_class' => 'Your class: {class}', 'academy_tutor' => 'your tutor is {name}, IQSkool lead tutor',
     'with_tutor' => 'with {name}', 'join' => 'Join session', 'join_parent' => 'Your parent or guardian opens the session link.',
     'mastered_n' => '{n} of {total} topics mastered', 'progress_label' => '{pct}% mastered',
 

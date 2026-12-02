@@ -15,7 +15,7 @@ return [
         'studymate' => ['name' => 'StudyMate', 'tagline' => 'Top your class', 'description' => 'Personalised practice for Elementary, Middle School, High School and A-Level.'],
         'techkids'  => ['name' => 'TechKids', 'tagline' => 'Build real tech skills', 'description' => '23 project-based courses, from Scratch to AI engineering, IoT and business intelligence.'],
         'examprep'  => ['name' => 'ExamPrep', 'tagline' => 'Walk into the exam hall ready', 'description' => 'CBT simulator and mocks for Common Entrance, BECE, WAEC, NECO, JAMB, IGCSE, A-Level and SAT.'],
-        'mindgames' => ['name' => 'MindGames', 'tagline' => 'Play to think', 'description' => 'Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game and Q-Lang.'],
+        'mindgames' => ['name' => 'MindGames', 'tagline' => 'Play to think', 'description' => 'Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game, Q-Lang and the IQSkool Olympiad.'],
         'olympiad'  => ['name' => 'Olympiad', 'tagline' => 'Compete and get recognised', 'description' => 'Daily challenges to national finals, with ratings and verifiable certificates.'],
         'ednet'     => ['name' => 'EdNet', 'tagline' => 'Grow every educator', 'description' => 'Appraisal, short courses, certification, resources, Ed-Connect and time-saving tools for teachers.'],
         'resources' => ['name' => 'Resource Hub', 'tagline' => 'Books, software and ed-tools', 'description' => 'IQSkool eBooks and workbooks, learning software and trusted partner picks for families and schools.'],

@@ -43,7 +43,7 @@
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
 | Scripts and scheduled jobs | 49 | 46 | 0 | 3 | 0 | 94% |
-| Seeds (reference and demo) | 32 | 32 | 0 | 0 | 0 | 100% |
+| Seeds (reference and demo) | 33 | 33 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
 | Sign-in and consent pages | 13 | 13 | 0 | 0 | 0 | 100% |
@@ -55,7 +55,7 @@
 | Tests | 175 | 142 | 0 | 33 | 0 | 81% |
 | Translations | 104 | 32 | 0 | 72 | 0 | 31% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1674** | **1376** | **16** | **282** | **0** | **82%** |
+| **All files** | **1675** | **1377** | **16** | **282** | **0** | **82%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

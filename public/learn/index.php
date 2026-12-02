@@ -25,6 +25,10 @@ dashboard_page('/learn', function (array $user): void {
     $age = learner_age($profile);
     $courses = array_slice(array_filter(techkids_courses(null, $age), fn ($c) => !isset($enrolled[$c['slug']])), 0, 3);
     $sessions = tutoring_for_learner($profile['id']);
+    // Live lessons in one list: tutoring sessions and eTutor class lessons (no second "upcoming" panel).
+    $etLessons = array_filter(etutor_lessons_for_learner($profile['id'], etutor_period()), fn ($l) => in_array($l['status'], ['scheduled', 'live'], true));
+    class_default_sync($profile['id']);
+    $myClass = class_default_for($profile['id']);
     $showLinks = $age >= 13;
     if ($continue === null) {
         foreach ($subjects as $s) {
@@ -39,7 +43,8 @@ dashboard_page('/learn', function (array $user): void {
   <section class="panel panel--hero">
     <div><p class="eyebrow"><?= e(t('learner.level', ['level' => $levelRow['name'] ?? $level])) ?> · <?= e(t('bands.names.' . $profile['band'])) ?></p>
       <h2 class="panel__title"><?= e(t('learner.hello', ['name' => strtok((string) $profile['display_name'], ' ')])) ?></h2>
-      <p class="muted"><?= e(t('learner.home_lead')) ?></p></div>
+      <p class="muted"><?= e(t('learner.home_lead')) ?></p>
+      <?php if ($myClass): ?><p><small><?= icon('users') ?> <?= e(t('learner.academy_class', ['class' => $myClass['name']])) ?><?= $myClass['tutor_name'] ? ' · ' . e(t('learner.academy_tutor', ['name' => $myClass['tutor_name']])) : '' ?></small></p><?php endif; ?></div>
     <span class="chip chip--plan chip--<?= e($plan['tier']) ?>"><?= e(t('learner.plan', ['plan' => $plan['name']])) ?><?= $plan['expires_at'] ? ' · ' . e(t('learner.plan_until', ['date' => format_date($plan['expires_at'])])) : '' ?></span>
   </section>
   <section class="stats">
@@ -83,11 +88,15 @@ dashboard_page('/learn', function (array $user): void {
   </section>
   <section class="panel">
     <h2 class="panel__title"><?= e(t('learner.upcoming')) ?></h2>
-    <?php if ($sessions === []): ?><p class="muted"><?= e(t('learner.no_upcoming')) ?></p><?php else: ?>
+    <?php if ($sessions === [] && $etLessons === []): ?><p class="muted"><?= e(t('learner.no_upcoming')) ?></p><?php else: ?>
     <ul class="list-plain"><?php foreach ($sessions as $s): ?>
       <li class="row-card"><span><strong><?= e(tutoring_local($s['starts_at'])) ?></strong> · <?= e($s['topic']) ?><br><small class="muted"><?= e(t('learner.with_tutor', ['name' => $s['tutor_name']])) ?> · <?= e(t('tutoring.minutes_n', ['n' => $s['minutes']])) ?></small></span>
         <?php if ($s['meeting_link'] && $showLinks): ?><a class="btn btn--primary btn--sm" href="<?= e($s['meeting_link']) ?>" rel="noopener" target="_blank"><?= e(t('learner.join')) ?></a>
         <?php elseif ($s['meeting_link']): ?><small class="muted"><?= e(t('learner.join_parent')) ?></small><?php endif; ?></li>
+    <?php endforeach; foreach ($etLessons as $l): ?>
+      <li class="row-card"><span><strong><?= e(tutoring_local($l['starts_at'])) ?></strong> · <?= e($l['class_title']) ?> — <?= e($l['topic']) ?><br><small class="muted"><?= e(t('learner.with_tutor', ['name' => $l['educator_name']])) ?> · <?= e(t('tutoring.minutes_n', ['n' => $l['minutes']])) ?></small></span>
+        <?php if (etutor_can_join($profile['id'], $l) && $showLinks): ?><form class="form form--inline" method="post" action="/handlers/etutor-lesson-join"><?= csrf_field() ?><input type="hidden" name="lesson" value="<?= e($l['id']) ?>"><input type="hidden" name="learner" value="<?= e($profile['id']) ?>"><button class="btn btn--primary btn--sm" type="submit"><?= e(t('learner.join')) ?><span class="visually-hidden"> — <?= e($l['topic']) ?></span></button></form>
+        <?php elseif ($l['status'] === 'live'): ?><small class="muted"><?= e(t('learner.join_parent')) ?></small><?php endif; ?></li>
     <?php endforeach; ?></ul><?php endif; ?>
   </section>
   <?php view('partials/report-concern', ['return' => '/learn', 'child' => !empty($user['is_child'])]); ?>

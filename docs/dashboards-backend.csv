@@ -142,7 +142,7 @@ B140,/judge,public/judge/index.php,"judge",3,3.1,placeholder,"Judge home: assign
 B141,/judge/marking,public/judge/marking.php,"judge",3,3.1,placeholder,"Marking with rubric"
 B142,/judge/papers,public/judge/papers.php,"judge",3,3.1,placeholder,"Assigned papers (anonymised)"
 B143,/learn/olympiad/contest,public/learn/olympiad/contest.php,"learner",3,3.1,placeholder,"Live contest in secure mode"
-B144,/learn/olympiad,public/learn/olympiad/index.php,"learner",3,3.1,placeholder,"Daily challenge and my contests"
+B144,/learn/olympiad,public/learn/olympiad/index.php,"learner",3,3.1,placeholder,"The IQSkool Olympiad in MindGames: contests for my age division, results and certificates"
 B145,/school/olympiad,public/school/olympiad.php,"school",3,3.1,placeholder,"Olympiad teams and entries"
 B146,/sponsor/impact,public/sponsor/impact.php,"sponsor",3,3.1,placeholder,"Impact report (aggregated, no child data)"
 B147,/sponsor,public/sponsor/index.php,"sponsor",3,3.1,placeholder,"Funded seats, prizes and impact"

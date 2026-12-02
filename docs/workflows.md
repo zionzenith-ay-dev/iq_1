@@ -113,9 +113,9 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/legal/refunds` | public | Legal page |
 | ✅ | `/legal/terms` | public | Legal page |
 | ✅ | `/login` | public | Sign in: email + password, or Google / Facebook / LinkedIn when configured |
-| ✅ | `/mindgames` | public | Mindgames landing page |
+| ✅ | `/mindgames` | public | MindGames landing page, with the IQSkool Olympiad as part of MindGames |
 | ✅ | `/newsletter` | public | Newsletter link page: explains the newsletter and shows a button to confirm the sign-up or to unsubscribe |
-| ✅ | `/olympiad` | public | Olympiad landing page |
+| ✅ | `/olympiad` | public | The IQSkool Olympiad, part of MindGames: contests by age division, event pages and leaderboards |
 | ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Audience page: problems, how IQSkool helps, getting started |
@@ -194,7 +194,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ✅ | `/play` | learner | MindGames hub: chess against the computer, chess puzzles and Q-Maths Quest now; live games, leagues, tournaments, Q-Code, word tiles and Q-Lang show when they arrive |
+| ✅ | `/play` | learner | MindGames hub: the IQSkool Olympiad (daily challenge streak, contests for the learner's division, latest result) as the lead feature, then every game — chess and puzzles, Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments |
 | ✅ | `/play/chess` | learner | Chess: start a game against the computer (three levels, either colour), continue or review games, rating against the computer |
 | ✅ | `/play/chess/game` | learner | Chess game against the computer: the board from the learner's side, legal moves only (checked on the server), the move list and resign |
 | ✅ | `/play/chess/puzzles` | learner | Chess puzzles: checkmate in one; any mating move solves it |

@@ -1041,12 +1041,13 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Teacher sees results of a code-joined class within 1 minute
 
-27 files:
+28 files:
 
 - `database/migrations/097_create_cls_classes.sql` — Create table cls_classes
 - `database/migrations/098_create_cls_class_members.sql` — Create table cls_class_members
 - `database/migrations/099_create_cls_assignments.sql` — Create table cls_assignments
 - `database/migrations/100_create_cls_assignment_results.sql` — Create table cls_assignment_results
+- `database/seeds/reference/academy_classes.sql` — IQSkool Academy: default classes per plan tier and level, taught by the lead tutor
 - `includes/classroom_functions.php` — Classes, assignments, gradebook
 - `public/api/v1/classes/analytics.php` — JSON endpoint: classes/analytics
 - `public/api/v1/classes/assignments.php` — JSON endpoint: classes/assignments
@@ -1578,7 +1579,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/judge/papers.php` — Assigned papers (anonymised)
 - `public/leaderboard.php` — Public leaderboards (display names only)
 - `public/learn/olympiad/contest.php` — Live contest in secure mode
-- `public/learn/olympiad/index.php` — Daily challenge and my contests
+- `public/learn/olympiad/index.php` — The IQSkool Olympiad in MindGames: contests for my age division, results and certificates
 - `public/olympiad/event.php` — Public Olympiad event (?slug=)
 - `public/school/olympiad.php` — Olympiad teams and entries
 - `public/sponsor/impact.php` — Impact report (aggregated, no child data)

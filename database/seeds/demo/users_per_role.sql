@@ -22,6 +22,11 @@ INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
 INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('e2d8dde3-a2ed-57a7-94f3-9147679df535', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash), failed_attempts = 0, locked_until = NULL;
+-- The IQSkool lead tutor (demo): teacher of every IQSkool Academy class (database/seeds/reference/academy_classes.sql).
+INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('57a7cf17-2ffc-5188-8d35-d6325bcbe5e9', 'leadtutor@demo.iqskool.com', 'Funmi Lead Tutor', 'NG', NULL, NULL, 'teacher', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
+INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('57a7cf17-2ffc-5188-8d35-d6325bcbe5e9', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')
+  ON DUPLICATE KEY UPDATE password_hash = VALUES(password_hash), failed_attempts = 0, locked_until = NULL;
 INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, role_primary, status, email_verified_at, terms_accepted_at) VALUES ('1533af1b-75e5-5c26-ab50-3e02e777aaf3', 'tutor@demo.iqskool.com', 'Amina Tutor', 'NG', NULL, NULL, 'tutor', 'active', '2026-11-18 00:00:00', '2026-11-18 00:00:00')
   ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), status = 'active', email_verified_at = VALUES(email_verified_at);
 INSERT INTO acc_credentials (user_id, password_hash, password_set_at) VALUES ('1533af1b-75e5-5c26-ab50-3e02e777aaf3', '$argon2id$v=19$m=65536,t=4,p=1$RG9ZYi9FN1prSTV0ZC9VTg$MdV4X237glUTMo1crxbQQfFd3kKdksnqpHImGwgC7Qg', '2026-11-18 00:00:00')

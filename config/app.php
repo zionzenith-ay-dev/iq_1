@@ -18,4 +18,7 @@ return [
     'support_phone' => env('SUPPORT_PHONE', '+234 904 128 8005'),
     'whatsapp' => env('SUPPORT_WHATSAPP', '2349041288005'),
     'region' => env('APP_REGION', 'NG'),
+    // The IQSkool lead tutor: teacher of every IQSkool Academy class (the default classes for self-paced learners).
+    // Outside production the demo account is used when this one does not exist (database/seeds/demo/users_per_role.sql).
+    'lead_tutor_email' => env('LEAD_TUTOR_EMAIL', 'leadtutor@iqskool.com'),
 ];

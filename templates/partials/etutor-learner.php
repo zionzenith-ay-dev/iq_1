@@ -2,7 +2,8 @@
 /**
  * One learner's eTutoring: the educators they joined, their classes with this month's lessons delivered against those
  * promised, waiting places (pay or cancel when $canPay), the month's and upcoming lessons with a Join button while a
- * lesson is live, and the open classes of their educators. Vars: $learnerId, $name, $canPay (bool), $heading (bool)
+ * lesson is live (under-13s join with a parent, as for tutoring sessions), and the open classes of their educators.
+ * Vars: $learnerId, $name, $canPay (bool), $heading (bool: the parent view)
  */
 declare(strict_types=1);
 $period = etutor_period();
@@ -18,6 +19,8 @@ foreach ($educators as $ed) {
     }
 }
 $hid = 'et-' . substr(md5($learnerId), 0, 8);
+$profileRow = authz_profile($learnerId);
+$canJoin = !empty($heading) || ($profileRow !== null && learner_age($profileRow) >= 13);
 ?>
 <section class="panel" aria-labelledby="<?= e($hid) ?>">
   <h2 class="panel__title" id="<?= e($hid) ?>"><?= e(!empty($heading) ? t('etutor.family_for', ['name' => $name]) : t('etutor.my_classes')) ?></h2>
@@ -46,7 +49,8 @@ $hid = 'et-' . substr(md5($learnerId), 0, 8);
     <li class="row-card"><span><strong><?= e(tutoring_local($l['starts_at'])) ?></strong> · <?= e($l['class_title']) ?> — <?= e($l['topic']) ?>
       <span class="chip"><?= e(t('etutor.lesson_' . $l['status'])) ?></span><?= $l['attendance'] ? ' <span class="chip">' . e(t('etutor.att_' . $l['attendance'])) . '</span>' : '' ?>
       <?php if ($l['status'] === 'completed' && $l['homework']): ?><br><small><?= e(t('etutor.homework')) ?>: <?= e((string) $l['homework']) ?></small><?php endif; ?></span>
-      <?php if (etutor_can_join($learnerId, $l)): ?>
+      <?php if (etutor_can_join($learnerId, $l) && !$canJoin): ?><small class="muted"><?= e(t('learner.join_parent')) ?></small>
+      <?php elseif (etutor_can_join($learnerId, $l)): ?>
         <form class="form form--inline" method="post" action="/handlers/etutor-lesson-join"><?= csrf_field() ?><input type="hidden" name="lesson" value="<?= e($l['id']) ?>"><input type="hidden" name="learner" value="<?= e($learnerId) ?>">
           <button class="btn btn--primary btn--sm" type="submit"><?= e(t('etutor.join_lesson')) ?><span class="visually-hidden"> — <?= e($l['topic']) ?></span></button></form>
       <?php endif; ?></li>

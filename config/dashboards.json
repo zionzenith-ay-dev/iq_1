@@ -315,7 +315,7 @@
      ]
     },
     {
-     "label": "Play and compete",
+     "label": "MindGames",
      "items": [
       {
        "path": "/play",
@@ -327,6 +327,31 @@
         "Chess, Q-Maths, Q-Code, word-tile game, Q-Lang",
         "Daily puzzle"
        ]
+      },
+      {
+       "path": "/learn/olympiad",
+       "label": "Olympiad",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "The IQSkool Olympiad in MindGames: contests for my age division, results and certificates",
+       "features": [
+        "Daily challenge",
+        "Registered contests",
+        "Certificates"
+       ]
+      },
+      {
+       "path": "/learn/olympiad/contest",
+       "label": "Contest",
+       "icon": "medal",
+       "step": "3.1",
+       "summary": "Live contest in secure mode",
+       "features": [
+        "Secure mode",
+        "Timer"
+       ],
+       "hidden": true,
+       "requires": "pro"
       },
       {
        "path": "/play/chess",
@@ -433,31 +458,6 @@
         "Upcoming",
         "My results"
        ],
-       "requires": "pro"
-      },
-      {
-       "path": "/learn/olympiad",
-       "label": "Olympiad",
-       "icon": "medal",
-       "step": "3.1",
-       "summary": "Daily challenge and my contests",
-       "features": [
-        "Daily challenge",
-        "Registered contests",
-        "Certificates"
-       ]
-      },
-      {
-       "path": "/learn/olympiad/contest",
-       "label": "Contest",
-       "icon": "medal",
-       "step": "3.1",
-       "summary": "Live contest in secure mode",
-       "features": [
-        "Secure mode",
-        "Timer"
-       ],
-       "hidden": true,
        "requires": "pro"
       }
      ]

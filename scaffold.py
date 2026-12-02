@@ -736,6 +736,7 @@ for path, kind, phase, step, desc in [
     ("content/mindgames/words/words-en.txt", "content", 3, "3.3", "Word-tile list: common, child-safe English words"),
     ("public/learn/techkids/lab-preview.php", "page", 1, "1.3", "Code-lab preview: the learner's page with no scripts (sandboxed frame)"),
     ("database/seeds/reference/labs.sql", "seed", 1, "1.2", "Starter labs, one set per StudyMate level"),
+    ("database/seeds/reference/academy_classes.sql", "seed", 1, "1.7", "IQSkool Academy: default classes per plan tier and level, taught by the lead tutor"),
     ("database/seeds/demo/olympiad_contests.sql", "seed", 3, "3.1", "Demo: contests open now for 8–11 and 12–14 (never in production)"),
     ("lang/en/techkids.php", "lang", 1, "1.3", "Translations (en) — TechKids code lab"),
     ("lang/en/ai.php", "lang", 2, "2.3", "Translations (en) — study helper"),

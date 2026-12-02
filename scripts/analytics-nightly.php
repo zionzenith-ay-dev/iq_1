@@ -25,7 +25,8 @@ try {
     $daily = analytics_daily_build($from, $to);
     $items = analytics_item_stats();
     $streaks = analytics_streaks($to);
-    echo "Daily activity $from..$to: $daily rows · questions with stats: $items · streaks updated: $streaks\n";
+    $classes = class_default_sync_all();
+    echo "Daily activity $from..$to: $daily rows · questions with stats: $items · streaks updated: $streaks · Academy classes changed: $classes\n";
     exit(0);
 } catch (Throwable $e) {
     app_log('error', 'analytics_nightly_failed', ['error' => $e->getMessage()]);

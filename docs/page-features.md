@@ -68,9 +68,9 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/legal/refunds` | ✅ | Legal page (/legal/refunds). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/terms` | ✅ | Legal page (/legal/terms). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/login` | ✅ | Sign in (/login): email + password, or Google / Facebook / LinkedIn when configured | public | sign-in | field, social-buttons | `/handlers/login`, `/handlers/login-phone` | 0.7 |
-| `/mindgames` | ✅ | Mindgames landing page (/mindgames) | public | public | module-landing | — | 0.6 |
+| `/mindgames` | ✅ | MindGames landing page (/mindgames), with the IQSkool Olympiad as part of MindGames | public | public | module-landing | — | 0.6 |
 | `/newsletter` | ✅ | Newsletter link page (/newsletter?token=): explains the newsletter and shows a button to confirm the sign-up or to unsubscribe. Opening the link changes nothing; only the button does (posts to /handlers/newsletter-subscribe). Without a token it shows what the newsletter is and how to join from the footer | public | public | alert, checklist, field, form-field | `/handlers/newsletter-subscribe` | 0.6 |
-| `/olympiad` | ✅ | Olympiad landing page (/olympiad). Event pages (/olympiad/event) arrive in step 3.1 | public | public | module-landing | — | 0.6 |
+| `/olympiad` | ✅ | The IQSkool Olympiad (/olympiad), part of MindGames: contests by age division, event pages (/olympiad/event) and leaderboards | public | public | module-landing | — | 0.6 |
 | `/olympiad/event` | ✅ | Public Olympiad event (/olympiad/event?slug=): what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only). Sponsor links show only to signed-in adults (SG-09) | public | public | leaderboard | — | 3.1 |
 | `/parent-consent` | ✅ | Guardian approves a teenager's self-registered account (/parent-consent?token=). Explains what IQSkool does, records consent (cns_consents, method guardian_email_link) and creates or confirms the parent account | public (token holder) | sign-in | field | `/handlers/parent-consent` | 0.7 |
 | `/parents` | ✅ | Audience page (/parents): problems, how IQSkool helps, getting started | public | public | audience, cta | — | 0.6 |
@@ -114,7 +114,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/learn` | ✅ | Learner home (/learn): plan, streak and this week's minutes, continue where you left off, StudyMate subjects with mastery, TechKids courses and upcoming live tutoring sessions | learner | dashboard | report-concern | — | 1.4 |
+| `/learn` | ✅ | Learner home (/learn): plan, streak and this week's minutes, continue where you left off, StudyMate subjects with mastery, TechKids courses and upcoming live tutoring sessions | learner | dashboard | report-concern | `/handlers/etutor-lesson-join` | 1.4 |
 | `/learn/assignments` | ✅ | Assignments (/learn/assignments): work teachers have set for the learner's classes, with due dates, best score and completion | learner | dashboard | — | — | 1.4 |
 | `/learn/etutoring` | ✅ | My eTutoring (/learn/etutoring): the educators I joined through their links, my live classes with this month's lessons, a Join button while a lesson is live, homework, and a box to enter an educator's link code. Students under 18 ask for a place; their parent pays | learner | dashboard | etutor-learner | — | 2.4 |
 | `/learn/examprep` | ✅ | ExamPrep hub (/learn/examprep): exams for the learner's level first, whether a mock is ready for each, and the last score | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
@@ -149,7 +149,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/play` | ✅ | MindGames hub (/play): chess against the computer, chess puzzles and Q-Maths Quest now; live games, leagues, tournaments, Q-Code, word tiles and Q-Lang show when they arrive. No chat and no strangers (SG-05, SG-06) | learner | dashboard | — | — | 2.2 |
+| `/play` | ✅ | MindGames hub (/play): the IQSkool Olympiad (daily challenge streak, contests for the learner's division, latest result) as the lead feature, then every game — chess and puzzles, Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments. No chat and no strangers (SG-05, SG-06) | learner | dashboard | — | — | 2.2 |
 | `/play/chess` | ✅ | Chess (/play/chess): start a game against the computer (three levels, either colour), continue or review games, rating against the computer | learner | dashboard | — | `/handlers/chess-new` | 2.2 |
 | `/play/chess/game` | ✅ | Chess game against the computer (/play/chess/game?id=&from=): the board from the learner's side, legal moves only (checked on the server), the move list and resign | learner | dashboard | chess-board | `/handlers/chess-resign` | 2.2 |
 | `/play/chess/puzzles` | ✅ | Chess puzzles (/play/chess/puzzles?code=&from=): checkmate in one; any mating move solves it. List with solved state, then one puzzle at a time with a hint | learner | dashboard | chess-board | — | 2.2 |

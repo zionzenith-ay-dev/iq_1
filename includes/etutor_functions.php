@@ -200,6 +200,7 @@ function etutor_join(array $user, string $code, string $learnerId, int $months =
         return $was === null || $was['status'] !== 'active';
     });
     etutor_note_referral($user['id'], $link);
+    class_default_sync($learnerId);   // taught by this educator now, so out of the IQSkool Academy class
     if ($isNew) {
         audit('etutor.joined', 'user', $user['id'], 'learner', $learnerId, ['educator' => $link['educator_user_id'], 'link' => $link['id']]);
         notify_in_app('user', $link['educator_user_id'], 'tutoring', t('etutor.n_joined_title'), t('etutor.n_joined_body', ['name' => billing_learner_name($learnerId)]), '/teach/etutor');
@@ -252,6 +253,7 @@ function etutor_student_remove(array $user, string $educatorId, string $learnerI
     }
     $n = db_exec("UPDATE en_etutor_students SET status = 'removed' WHERE educator_user_id = ? AND learner_id = ? AND status = 'active'", [$educatorId, $learnerId]);
     if ($n > 0) {
+        class_default_sync($learnerId);   // back to the IQSkool Academy class when no one else teaches them
         audit('etutor.student_removed', 'user', $user['id'], 'learner', $learnerId, ['educator' => $educatorId, 'by' => $isEducator ? 'educator' : 'family']);
     }
     return $n > 0;
@@ -662,8 +664,13 @@ function etutor_can_join(string $learnerId, array $lesson): bool
 function etutor_join_lesson(array $user, string $learnerId, string $lessonId): ?string
 {
     $l = etutor_lesson($lessonId);
-    if ($l === null || !in_array(authz_relation($user, $learnerId), ['self', 'guardian'], true) || !etutor_can_join($learnerId, $l)) {
+    $rel = authz_relation($user, $learnerId);
+    if ($l === null || !in_array($rel, ['self', 'guardian'], true) || !etutor_can_join($learnerId, $l)) {
         return null;
+    }
+    $p = authz_profile($learnerId);
+    if ($rel === 'self' && $p !== null && learner_age($p) < 13) {
+        return null;   // same rule as tutoring sessions: under-13s open the room with a parent (SG-05)
     }
     db_exec('INSERT INTO en_etutor_attendance (lesson_id, learner_id, joined_at) VALUES (?, ?, UTC_TIMESTAMP(3)) ON DUPLICATE KEY UPDATE joined_at = COALESCE(joined_at, VALUES(joined_at))', [$lessonId, $learnerId]);
     return (string) $l['room_url'];

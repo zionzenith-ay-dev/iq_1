@@ -415,6 +415,7 @@ function billing_fulfil_line(array $invoice, array $line): array
             if ($line['price_id'] !== null) {
                 db_exec('INSERT INTO bil_subscription_items (id, subscription_id, price_id, quantity, learner_id) VALUES (?, ?, ?, 1, ?)', [uuid7(), $subId, $line['price_id'], $line['learner_id']]);
             }
+            class_default_sync((string) $line['learner_id']);   // move to the Academy class for the new tier
             $referral = etutor_referral_share($invoice, $line);   // an educator's eTutor link brought this family
             return [$amount - $referral, $referral];
         case 'course':
