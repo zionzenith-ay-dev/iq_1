@@ -1,55 +1,428 @@
 {
   "slug": "mobile-app-development",
   "title": "Mobile App Development",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "mobile-app-fundamentals",
       "title": "Mobile app fundamentals",
       "summary": "How mobile apps work, platforms and the development tools.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "How mobile apps work",
+          "body": [
+            "Native apps are built for one platform (Kotlin for Android, Swift for iOS); cross-platform tools (Flutter, React Native) share one codebase; progressive web apps run in the browser.",
+            "Phones have small screens, touch input, limited battery and patchy data. Design for one thumb and offline moments."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Choose your approach",
+        "steps": [
+          "Pick an app idea (homework tracker, water reminder).",
+          "List three must-have features.",
+          "Decide native, cross-platform or PWA and give two reasons."
+        ],
+        "check": "An app idea, three core features and a reasoned choice of approach."
+      },
+      "quiz": [
+        {
+          "q": "Flutter and React Native are…",
+          "options": [
+            "Operating systems",
+            "Databases",
+            "Phones",
+            "Cross-platform frameworks"
+          ],
+          "answer": 3,
+          "explain": "One codebase, many platforms."
+        },
+        {
+          "q": "Android apps are commonly written in…",
+          "options": [
+            "HTML only",
+            "Kotlin",
+            "Swift",
+            "SQL"
+          ],
+          "answer": 1,
+          "explain": "Google’s preferred language."
+        },
+        {
+          "q": "A key mobile constraint is…",
+          "options": [
+            "Unlimited screen space",
+            "Mouse input only",
+            "Constant fast internet",
+            "Limited battery and data"
+          ],
+          "answer": 3,
+          "explain": "Design for reality."
+        }
+      ]
     },
     {
       "code": "ui-layouts",
       "title": "UI layouts",
       "summary": "Building screens with layouts, text, images and buttons.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Building screens",
+          "body": [
+            "Screens are built from widgets or views arranged in rows, columns and stacks. Use padding and consistent spacing.",
+            "Touch targets should be at least 48 × 48 dp; text must stay readable when the user enlarges the font."
+          ],
+          "code": "Column(\n  children: [\n    Text(\"Today’s tasks\"),\n    ElevatedButton(onPressed: addTask, child: Text(\"Add task\")),\n  ],\n)"
+        }
+      ],
+      "challenge": {
+        "title": "Task screen",
+        "steps": [
+          "Build a screen with a title, a list area and an Add button.",
+          "Use a column layout with padding.",
+          "Check it with large text turned on."
+        ],
+        "check": "A tidy screen with 48 dp buttons that still works with large text."
+      },
+      "quiz": [
+        {
+          "q": "A comfortable minimum touch target is about…",
+          "options": [
+            "200 × 200 dp",
+            "1 × 1 dp",
+            "48 × 48 dp",
+            "10 × 10 dp"
+          ],
+          "answer": 2,
+          "explain": "Fingers need space."
+        },
+        {
+          "q": "Items stacked top to bottom are in a…",
+          "options": [
+            "Column",
+            "Row",
+            "Grid only",
+            "Table"
+          ],
+          "answer": 0,
+          "explain": "Vertical."
+        },
+        {
+          "q": "Supporting larger text helps…",
+          "options": [
+            "Nobody",
+            "Battery life",
+            "Users with low vision",
+            "Only developers"
+          ],
+          "answer": 2,
+          "explain": "Accessibility."
+        }
+      ]
     },
     {
       "code": "navigation",
       "title": "Navigation",
       "summary": "Moving between screens and passing data.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Moving between screens",
+          "body": [
+            "Apps use a navigation stack: pushing opens a new screen, popping returns. Tab bars switch between main sections.",
+            "Keep navigation predictable: a clear back action, at most five tabs, and the current screen highlighted."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Two-screen app",
+        "steps": [
+          "Add a details screen for each task.",
+          "Tap a task to open it; use back to return.",
+          "Add a bottom tab bar with Tasks and Settings."
+        ],
+        "check": "Tapping opens details, back returns, and tabs switch sections."
+      },
+      "quiz": [
+        {
+          "q": "Opening a new screen on a stack is called…",
+          "options": [
+            "Deleting",
+            "Compiling",
+            "Pushing",
+            "Popping"
+          ],
+          "answer": 2,
+          "explain": "Push onto the stack."
+        },
+        {
+          "q": "A bottom tab bar should usually have at most…",
+          "options": [
+            "Five tabs",
+            "Twenty tabs",
+            "One tab",
+            "Fifty tabs"
+          ],
+          "answer": 0,
+          "explain": "Keep it simple."
+        },
+        {
+          "q": "Going back to the previous screen is…",
+          "options": [
+            "Refreshing",
+            "Logging out",
+            "Popping",
+            "Pushing"
+          ],
+          "answer": 2,
+          "explain": "Pop off the stack."
+        }
+      ]
     },
     {
       "code": "state-and-data",
       "title": "State and data",
       "summary": "Managing state and saving data on the device.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "State and storage",
+          "body": [
+            "State is data that can change while the app runs (the task list). When state changes, the screen rebuilds to show it.",
+            "Save data on the device so it survives closing the app: key–value storage for settings, a local database (SQLite) for lists."
+          ],
+          "code": "setState(() {\n  tasks.add(newTask);\n});\nawait prefs.setBool(\"darkMode\", true);"
+        }
+      ],
+      "challenge": {
+        "title": "Remember my tasks",
+        "steps": [
+          "Keep tasks in state and update the list when one is added.",
+          "Save tasks to local storage.",
+          "Close and reopen the app to check they are still there."
+        ],
+        "check": "Tasks persist after restarting the app."
+      },
+      "quiz": [
+        {
+          "q": "Data that changes while an app runs is its…",
+          "options": [
+            "Licence",
+            "Store listing",
+            "State",
+            "Icon"
+          ],
+          "answer": 2,
+          "explain": "Changing data."
+        },
+        {
+          "q": "A good place to store a list of records on the phone is…",
+          "options": [
+            "A local SQLite database",
+            "The app icon",
+            "A screenshot",
+            "The splash screen"
+          ],
+          "answer": 0,
+          "explain": "Structured storage."
+        },
+        {
+          "q": "Without saving to storage, data is lost when…",
+          "options": [
+            "You press a button",
+            "Never",
+            "The app closes",
+            "The screen rotates only"
+          ],
+          "answer": 2,
+          "explain": "Memory clears."
+        }
+      ]
     },
     {
       "code": "apis-and-offline",
       "title": "APIs and offline",
       "summary": "Calling web APIs and making the app work offline.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Talking to servers",
+          "body": [
+            "Apps fetch data from web APIs, usually JSON over HTTPS. Show a loading state, handle errors and time-outs.",
+            "Offline-first: show saved data immediately, queue changes while offline and sync when the connection returns."
+          ],
+          "code": "final res = await http.get(Uri.parse(\"https://api.example.com/quotes\"));\nif (res.statusCode == 200) {\n  final data = jsonDecode(res.body);\n} else {\n  showError(\"Could not load quotes\");\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Quote of the day",
+        "steps": [
+          "Fetch a quote from a public practice API.",
+          "Show a spinner while loading and a friendly message on error.",
+          "Cache the last quote to show offline."
+        ],
+        "check": "The app loads, handles errors and shows the cached quote offline."
+      },
+      "quiz": [
+        {
+          "q": "Most web APIs return data as…",
+          "options": [
+            "JSON",
+            "MP3",
+            "PNG",
+            "EXE"
+          ],
+          "answer": 0,
+          "explain": "Text-based data."
+        },
+        {
+          "q": "An HTTP status of 200 means…",
+          "options": [
+            "Server error",
+            "Forbidden",
+            "OK",
+            "Not found"
+          ],
+          "answer": 2,
+          "explain": "Success."
+        },
+        {
+          "q": "Offline-first apps…",
+          "options": [
+            "Show saved data and sync later",
+            "Stop working offline",
+            "Delete data offline",
+            "Need constant internet"
+          ],
+          "answer": 0,
+          "explain": "Resilient."
+        }
+      ]
     },
     {
       "code": "device-features-and-permissions",
       "title": "Device features and permissions",
       "summary": "Camera, location and notifications with proper permissions.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Camera, location and privacy",
+          "body": [
+            "Apps ask permission before using the camera, microphone, location or contacts. Ask only when needed and explain why.",
+            "Collect the least data possible; never collect children’s location or photos without a guardian’s consent."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Privacy-first feature",
+        "steps": [
+          "Add a “take photo of homework” button.",
+          "Ask for camera permission only when tapped, with a clear reason.",
+          "Handle the user saying no without crashing."
+        ],
+        "check": "Permission requested in context with a reason; refusal handled gracefully."
+      },
+      "quiz": [
+        {
+          "q": "When should an app ask for camera permission?",
+          "options": [
+            "At first launch for everything",
+            "Never",
+            "After crashing",
+            "When the user tries to use the camera"
+          ],
+          "answer": 3,
+          "explain": "In context."
+        },
+        {
+          "q": "Collecting only the data you need is…",
+          "options": [
+            "Compiling",
+            "Data minimisation",
+            "Data mining",
+            "Caching"
+          ],
+          "answer": 1,
+          "explain": "Privacy principle."
+        },
+        {
+          "q": "If the user refuses a permission, the app should…",
+          "options": [
+            "Crash",
+            "Ask every second",
+            "Delete itself",
+            "Keep working without that feature"
+          ],
+          "answer": 3,
+          "explain": "Respect the choice."
+        }
+      ]
     },
     {
       "code": "testing-and-publishing",
       "title": "Testing and publishing",
       "summary": "Testing on devices and preparing a store-ready build.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Ship with care",
+          "body": [
+            "Test on small and large screens, with slow networks and with accessibility features on. Fix crashes first.",
+            "Publishing needs an icon, screenshots, a description and a privacy policy. Under-18s publish through a parent or school account."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Release checklist",
+        "steps": [
+          "Test on two screen sizes and in offline mode.",
+          "Create an icon and two screenshots.",
+          "Write a description and a simple privacy statement."
+        ],
+        "check": "A completed checklist with screenshots, description and privacy statement."
+      },
+      "quiz": [
+        {
+          "q": "Store listings need a…",
+          "options": [
+            "Password",
+            "Bank PIN",
+            "Privacy policy",
+            "Home address"
+          ],
+          "answer": 2,
+          "explain": "Required by stores."
+        },
+        {
+          "q": "Which bugs should be fixed first?",
+          "options": [
+            "Crashes",
+            "Colour tweaks",
+            "Typos in comments",
+            "Icon shade"
+          ],
+          "answer": 0,
+          "explain": "Biggest impact."
+        },
+        {
+          "q": "Under-18s usually publish apps through…",
+          "options": [
+            "Anonymous uploads",
+            "Nobody",
+            "A parent or school account",
+            "A stranger’s account"
+          ],
+          "answer": 2,
+          "explain": "Store rules."
+        }
+      ]
     }
   ]
 }

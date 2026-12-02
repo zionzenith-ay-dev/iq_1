@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "literature-in-english",
   "title": "Literature in English",
-  "status": "outline",
+  "status": "full",
   "summary": "Prose, drama, poetry, literary terms, the current set texts and essay technique for SSS 1–3.",
   "outcomes": [
     "Analyse prose, drama and poetry",
@@ -15,48 +15,610 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "prose",
       "title": "Prose",
       "summary": "Plot, character, setting, theme and narrative technique in novels and short stories.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Prose is ordinary written language in sentences and paragraphs: novels, novellas and short stories.",
+        "sections": [
+          {
+            "heading": "Elements of prose fiction",
+            "body": [
+              "Plot (the sequence of events: exposition, rising action, climax, falling action, resolution), setting, characters, theme, point of view and style.",
+              "Characters may be round (complex, changing) or flat (simple); the protagonist drives the story and the antagonist opposes them."
+            ]
+          },
+          {
+            "heading": "Point of view",
+            "body": [
+              "First person (“I”) gives one character’s view; third-person omniscient narration knows every character’s thoughts; third-person limited follows one character.",
+              "Chinua Achebe’s Things Fall Apart uses a third-person narrator to show Okonkwo and the clash of Igbo society with colonial rule."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify the point of view: “I had never seen my father so angry. I hid behind the door.”",
+          "steps": [
+            "The narrator uses “I” and takes part in the events.",
+            "So the story is told in the first person."
+          ],
+          "answer": "First-person point of view"
+        },
+        "key_points": [
+          "Plot, setting, character, theme, point of view, style.",
+          "Round characters change; flat characters do not.",
+          "First person uses “I”; omniscient knows all."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The turning point of highest tension in a plot is the…",
+          "options": [
+            "Prologue",
+            "Climax",
+            "Exposition",
+            "Resolution"
+          ],
+          "answer": 1,
+          "hint": "Peak.",
+          "explain": "The climax."
+        },
+        {
+          "q": "A narrator who knows the thoughts of all characters is…",
+          "options": [
+            "Omniscient",
+            "First-person",
+            "Unreliable only",
+            "Limited"
+          ],
+          "answer": 0,
+          "hint": "All-knowing.",
+          "explain": "Third-person omniscient."
+        },
+        {
+          "q": "A character who changes and grows is…",
+          "options": [
+            "Flat",
+            "Stock",
+            "Static",
+            "Round"
+          ],
+          "answer": 3,
+          "hint": "Complex.",
+          "explain": "A round (dynamic) character."
+        },
+        {
+          "q": "The time and place of a story is its…",
+          "options": [
+            "Plot",
+            "Tone",
+            "Setting",
+            "Theme"
+          ],
+          "answer": 2,
+          "hint": "Where and when.",
+          "explain": "The setting."
+        },
+        {
+          "q": "Who wrote Things Fall Apart?",
+          "options": [
+            "Buchi Emecheta",
+            "Chinua Achebe",
+            "Wole Soyinka",
+            "Ngũgĩ wa Thiong’o"
+          ],
+          "answer": 1,
+          "hint": "Nigerian novelist, 1958.",
+          "explain": "Chinua Achebe."
+        }
+      ]
     },
     {
       "code": "drama",
       "title": "Drama",
       "summary": "Types of drama, dramatic techniques and analysing plays.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Drama is literature written to be performed, told through dialogue and action on a stage.",
+        "sections": [
+          {
+            "heading": "Types of drama",
+            "body": [
+              "Tragedy shows the downfall of a protagonist, often through a tragic flaw (hamartia). Comedy is light and ends happily. Tragicomedy mixes both; farce uses exaggerated humour.",
+              "Wole Soyinka (Nobel Prize, 1986) wrote The Lion and the Jewel and Death and the King’s Horseman."
+            ]
+          },
+          {
+            "heading": "Dramatic devices",
+            "body": [
+              "Dialogue, monologue, soliloquy (a character alone speaking thoughts aloud), aside (a remark to the audience unheard by others).",
+              "Dramatic irony: the audience knows something a character does not. Stage directions tell actors how to move and speak."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a play, the audience knows the king’s drink is poisoned but he does not. What device is this?",
+          "steps": [
+            "The audience has knowledge the character lacks.",
+            "This creates suspense."
+          ],
+          "answer": "Dramatic irony"
+        },
+        "key_points": [
+          "Tragedy, comedy, tragicomedy, farce.",
+          "Soliloquy: alone; aside: to the audience.",
+          "Dramatic irony: audience knows more."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A speech by a character alone on stage revealing their thoughts is a…",
+          "options": [
+            "Epilogue",
+            "Soliloquy",
+            "Dialogue",
+            "Chorus"
+          ],
+          "answer": 1,
+          "hint": "Alone.",
+          "explain": "A soliloquy."
+        },
+        {
+          "q": "The tragic flaw of a hero is called…",
+          "options": [
+            "Hamartia",
+            "Catharsis",
+            "Hubris only",
+            "Denouement"
+          ],
+          "answer": 0,
+          "hint": "Greek term.",
+          "explain": "Hamartia."
+        },
+        {
+          "q": "Instructions to actors written in a script are…",
+          "options": [
+            "Asides",
+            "Footnotes",
+            "Prologues",
+            "Stage directions"
+          ],
+          "answer": 3,
+          "hint": "Often in italics.",
+          "explain": "Stage directions."
+        },
+        {
+          "q": "Who wrote The Lion and the Jewel?",
+          "options": [
+            "Ola Rotimi",
+            "Femi Osofisan",
+            "Wole Soyinka",
+            "J. P. Clark"
+          ],
+          "answer": 2,
+          "hint": "Nobel laureate.",
+          "explain": "Wole Soyinka."
+        },
+        {
+          "q": "A play with exaggerated, absurd humour is a…",
+          "options": [
+            "Epic",
+            "Farce",
+            "Tragedy",
+            "Elegy"
+          ],
+          "answer": 1,
+          "hint": "Slapstick.",
+          "explain": "A farce."
+        }
+      ]
     },
     {
       "code": "poetry-african-and-non-african",
       "title": "Poetry (African and non-African)",
       "summary": "Reading African and non-African poems for theme, imagery, sound and form.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Poetry uses compressed, musical language, sound and imagery to express ideas and feelings.",
+        "sections": [
+          {
+            "heading": "Forms and sound",
+            "body": [
+              "Forms: sonnet (14 lines), ballad, elegy (a lament for the dead), ode (praise), lyric, free verse (no regular rhyme or metre).",
+              "Sound devices: rhyme, rhythm, alliteration (repeated first consonants), assonance (repeated vowel sounds), onomatopoeia."
+            ]
+          },
+          {
+            "heading": "Analysing a poem",
+            "body": [
+              "Ask: what is the subject, who is the speaker, what is the tone, which images and figures of speech stand out, and how do form and sound support the meaning?",
+              "African poems often draw on oral tradition, nature and the colonial or post-colonial experience; non-African poems come from British, American and other traditions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the device: “Peter Piper picked a peck of pickled peppers.”",
+          "steps": [
+            "The /p/ sound repeats at the start of words.",
+            "Repeated initial consonants are alliteration."
+          ],
+          "answer": "Alliteration"
+        },
+        "key_points": [
+          "Sonnet 14 lines; elegy mourns; ode praises.",
+          "Alliteration: consonants; assonance: vowels.",
+          "Subject, speaker, tone, imagery, form."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A poem of 14 lines is a…",
+          "options": [
+            "Ballad",
+            "Limerick",
+            "Sonnet",
+            "Haiku"
+          ],
+          "answer": 2,
+          "hint": "Fourteen.",
+          "explain": "A sonnet."
+        },
+        {
+          "q": "A poem mourning the dead is an…",
+          "options": [
+            "Ballad",
+            "Elegy",
+            "Ode",
+            "Epic"
+          ],
+          "answer": 1,
+          "hint": "Lament.",
+          "explain": "An elegy."
+        },
+        {
+          "q": "“Buzz”, “hiss” and “bang” are examples of…",
+          "options": [
+            "Onomatopoeia",
+            "Metaphor",
+            "Assonance",
+            "Irony"
+          ],
+          "answer": 0,
+          "hint": "Sound words.",
+          "explain": "Onomatopoeia."
+        },
+        {
+          "q": "Poetry without regular rhyme or metre is…",
+          "options": [
+            "Blank verse",
+            "A sonnet",
+            "A couplet",
+            "Free verse"
+          ],
+          "answer": 3,
+          "hint": "Free.",
+          "explain": "Free verse."
+        },
+        {
+          "q": "The attitude of the poet towards the subject is the…",
+          "options": [
+            "Stanza",
+            "Metre",
+            "Tone",
+            "Rhyme"
+          ],
+          "answer": 2,
+          "hint": "Attitude.",
+          "explain": "Tone."
+        }
+      ]
     },
     {
       "code": "literary-terms",
       "title": "Literary terms",
       "summary": "Figures of speech and literary terms with examples for the objective paper.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Literary terms name the techniques writers use; knowing them lets you analyse texts precisely.",
+        "sections": [
+          {
+            "heading": "Figures of speech",
+            "body": [
+              "Simile compares using “like” or “as”; metaphor says one thing is another; personification gives human qualities to things.",
+              "Hyperbole exaggerates; euphemism softens; oxymoron joins opposites (“deafening silence”); paradox seems contradictory but holds a truth."
+            ]
+          },
+          {
+            "heading": "Other terms",
+            "body": [
+              "Irony: saying the opposite of what is meant, or an outcome opposite to expectations. Satire mocks folly to correct it.",
+              "Flashback goes back in time; foreshadowing hints at later events; symbolism uses an object to stand for an idea."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify the figure: “The wind whispered through the trees.”",
+          "steps": [
+            "Wind cannot literally whisper; a human action is given to it.",
+            "Giving human qualities to non-human things is personification."
+          ],
+          "answer": "Personification"
+        },
+        "key_points": [
+          "Simile uses like/as; metaphor does not.",
+          "Oxymoron joins opposites.",
+          "Foreshadowing hints; flashback goes back."
+        ]
+      },
+      "practice": [
+        {
+          "q": "“She is as brave as a lion” is a…",
+          "options": [
+            "Hyperbole",
+            "Oxymoron",
+            "Simile",
+            "Metaphor"
+          ],
+          "answer": 2,
+          "hint": "“as”.",
+          "explain": "A simile."
+        },
+        {
+          "q": "“I have told you a million times” is…",
+          "options": [
+            "Euphemism",
+            "Hyperbole",
+            "Litotes",
+            "Simile"
+          ],
+          "answer": 1,
+          "hint": "Exaggeration.",
+          "explain": "Hyperbole."
+        },
+        {
+          "q": "“Bitter sweet” is an example of…",
+          "options": [
+            "Oxymoron",
+            "Personification",
+            "Alliteration",
+            "Flashback"
+          ],
+          "answer": 0,
+          "hint": "Opposites together.",
+          "explain": "An oxymoron."
+        },
+        {
+          "q": "A hint early in a story of what will happen later is…",
+          "options": [
+            "Flashback",
+            "Satire",
+            "Climax",
+            "Foreshadowing"
+          ],
+          "answer": 3,
+          "hint": "Shadow before.",
+          "explain": "Foreshadowing."
+        },
+        {
+          "q": "“He passed away” instead of “he died” is a…",
+          "options": [
+            "Pun",
+            "Simile",
+            "Euphemism",
+            "Hyperbole"
+          ],
+          "answer": 2,
+          "hint": "Softened.",
+          "explain": "A euphemism."
+        }
+      ]
     },
     {
       "code": "set-texts-current-syllabus",
       "title": "Set texts (current syllabus)",
       "summary": "Close study of the prose, drama and poetry set for the current WAEC and NECO syllabus.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Exam bodies prescribe set texts in prose, drama and poetry; you must know each text’s plot, characters, themes and techniques.",
+        "sections": [
+          {
+            "heading": "How to study a set text",
+            "body": [
+              "Check the current WAEC, NECO and JAMB list each year, as texts change. Read each text in full at least twice.",
+              "Make notes on: a chapter or scene summary, each major character with quotes, themes with evidence, setting, and the writer’s techniques."
+            ]
+          },
+          {
+            "heading": "Working with quotations",
+            "body": [
+              "Learn short quotations (a few words) for each main character and theme.",
+              "Use PEE: make a Point, give Evidence (quote), Explain how it supports the point and what technique the writer uses."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Build a PEE sentence about Okonkwo’s fear of weakness in Things Fall Apart.",
+          "steps": [
+            "Point: Okonkwo is driven by fear of being seen as weak like his father.",
+            "Evidence and explanation: the narrator says his whole life was “dominated by fear… of failure and of weakness”, which explains his harshness."
+          ],
+          "answer": "Point, quoted evidence and explanation in one paragraph"
+        },
+        "key_points": [
+          "Check the current list every year.",
+          "Notes on plot, characters, themes, techniques.",
+          "Point, Evidence, Explain."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In PEE, the second E stands for…",
+          "options": [
+            "Ending",
+            "Evaluate the author’s life",
+            "Explain",
+            "Example only"
+          ],
+          "answer": 2,
+          "hint": "Point, Evidence, …",
+          "explain": "Explain."
+        },
+        {
+          "q": "The best quotations for exams are…",
+          "options": [
+            "From reviews only",
+            "Short and memorable",
+            "Whole pages",
+            "Invented"
+          ],
+          "answer": 1,
+          "hint": "Easy to recall.",
+          "explain": "Short, relevant quotes."
+        },
+        {
+          "q": "Set texts for exams…",
+          "options": [
+            "Change and must be checked each year",
+            "Never change",
+            "Are chosen by students",
+            "Are only poems"
+          ],
+          "answer": 0,
+          "hint": "Updated lists.",
+          "explain": "Exam bodies revise them."
+        },
+        {
+          "q": "A good character note includes…",
+          "options": [
+            "Only the name",
+            "The actor’s name",
+            "The price of the book",
+            "Traits with supporting quotes"
+          ],
+          "answer": 3,
+          "hint": "Evidence.",
+          "explain": "Traits with evidence."
+        },
+        {
+          "q": "Reading a set text in full, not only a summary, helps you…",
+          "options": [
+            "Skip themes",
+            "Avoid characters",
+            "Quote and analyse accurately",
+            "Finish faster"
+          ],
+          "answer": 2,
+          "hint": "Evidence.",
+          "explain": "Summaries miss detail and language."
+        }
+      ]
     },
     {
       "code": "essay-technique",
       "title": "Essay technique",
       "summary": "Planning and writing literature essays with quotations and analysis.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A literature essay argues a clear answer to the question, supported by evidence from the text.",
+        "sections": [
+          {
+            "heading": "Planning",
+            "body": [
+              "Underline the key words of the question. Decide your answer (thesis) and three or four points that support it.",
+              "Spend about 5 minutes planning; a planned essay is clearer and scores higher."
+            ]
+          },
+          {
+            "heading": "Writing",
+            "body": [
+              "Introduction: answer the question directly. Body: one point per paragraph using PEE. Conclusion: sum up and restate your answer.",
+              "Write in the present tense about the text (“Achebe shows…”), refer closely to it, and avoid retelling the story."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Question: “Discuss the theme of change in a novel you have studied.” What should your introduction do?",
+          "steps": [
+            "It should name the text and author.",
+            "It should state your main argument about change in one or two sentences."
+          ],
+          "answer": "Name the text and state a clear thesis about change"
+        },
+        "key_points": [
+          "Underline key words; plan for 5 minutes.",
+          "One point per paragraph.",
+          "Analyse, do not retell the story."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The main argument of an essay is its…",
+          "options": [
+            "Conclusion only",
+            "Title",
+            "Footnote",
+            "Thesis"
+          ],
+          "answer": 3,
+          "hint": "Central claim.",
+          "explain": "The thesis."
+        },
+        {
+          "q": "A common weakness in literature essays is…",
+          "options": [
+            "Planning",
+            "Answering the question",
+            "Retelling the story",
+            "Using quotes"
+          ],
+          "answer": 2,
+          "hint": "Narration.",
+          "explain": "Retelling instead of analysing."
+        },
+        {
+          "q": "Literature essays are usually written in the…",
+          "options": [
+            "Past perfect only",
+            "Present tense",
+            "Future tense",
+            "Second person"
+          ],
+          "answer": 1,
+          "hint": "“The writer shows…”.",
+          "explain": "The literary present."
+        },
+        {
+          "q": "Each body paragraph should contain…",
+          "options": [
+            "One main point with evidence",
+            "Every point",
+            "Only quotations",
+            "The conclusion"
+          ],
+          "answer": 0,
+          "hint": "Focus.",
+          "explain": "One point, supported."
+        },
+        {
+          "q": "Before writing, you should…",
+          "options": [
+            "Write the conclusion first",
+            "Copy the question twice",
+            "List every character",
+            "Underline the key words of the question"
+          ],
+          "answer": 3,
+          "hint": "Understand the task.",
+          "explain": "Identify exactly what is asked."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

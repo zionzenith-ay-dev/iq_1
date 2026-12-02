@@ -6,6 +6,10 @@
 ## Unreleased
 
 ### Added
+- **High School complete:** Further Mathematics, Literature in English, Geography, Agricultural Science and Financial Accounting.
+  - All 14 High School subjects now have lessons and practice: 30 complete subjects and 1,010 practice questions overall.
+  - Mocks now draw on all of them: WAEC and NECO 140 questions each, JAMB 120.
+- **Six more TechKids courses:** Java Programming, Game Development, Mobile App Development and Computer Networking (Elite), and Cybersecurity and Data Science (Genius). That makes 17 complete courses with 375 quiz questions.
 - **More content:**
   - **High School:** Physics, Chemistry, Economics, Government and Computer Science are complete. That makes 9 of 14 High School subjects, 25 complete subjects and 850 practice questions.
   - **TechKids:** every Pro course is now complete (Business Development, Media Production and Project Management were added), for 11 complete courses.

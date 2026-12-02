@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "agricultural-science",
   "title": "Agricultural Science",
-  "status": "outline",
+  "status": "full",
   "summary": "Agricultural ecology, soil science, crops, animals, farm mechanisation and agricultural economics for SSS 1–3.",
   "outcomes": [
     "Explain soils, ecology and crop and animal production",
@@ -15,48 +15,610 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "agricultural-ecology",
       "title": "Agricultural ecology",
       "summary": "Agricultural ecosystems, climate and how living and non-living factors affect farming.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Agricultural ecology studies how living things on the farm interact with each other and their environment.",
+        "sections": [
+          {
+            "heading": "Factors affecting production",
+            "body": [
+              "Climatic factors: rainfall, temperature, sunlight, wind, relative humidity. Edaphic (soil) factors: texture, pH, nutrients, water.",
+              "Biotic factors: pests, diseases, weeds, predators, pollinators and soil organisms such as earthworms."
+            ]
+          },
+          {
+            "heading": "Ecosystems and cycles",
+            "body": [
+              "Food chains pass energy from producers (plants) to consumers. Nutrients cycle: the nitrogen cycle uses nitrogen-fixing bacteria in legume root nodules; the carbon cycle links photosynthesis and respiration.",
+              "Good practice protects the ecosystem: crop rotation, cover crops and integrated pest management."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do farmers plant legumes such as cowpea before maize?",
+          "steps": [
+            "Bacteria (Rhizobium) in legume root nodules fix nitrogen from the air.",
+            "This adds nitrogen to the soil, which the next maize crop uses."
+          ],
+          "answer": "Legumes enrich the soil with fixed nitrogen"
+        },
+        "key_points": [
+          "Climatic, edaphic and biotic factors.",
+          "Rhizobium in legume nodules fixes nitrogen.",
+          "Crop rotation protects soil and breaks pest cycles."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Soil pH is an example of…",
+          "options": [
+            "An edaphic factor",
+            "A climatic factor",
+            "A biotic factor",
+            "An economic factor"
+          ],
+          "answer": 0,
+          "hint": "Soil-related.",
+          "explain": "An edaphic factor."
+        },
+        {
+          "q": "Nitrogen-fixing bacteria live in root nodules of…",
+          "options": [
+            "Grasses",
+            "Cassava",
+            "Yams",
+            "Legumes"
+          ],
+          "answer": 3,
+          "hint": "Beans and groundnut.",
+          "explain": "Legumes."
+        },
+        {
+          "q": "Pests and weeds are…",
+          "options": [
+            "Climatic factors",
+            "Abiotic factors",
+            "Biotic factors",
+            "Edaphic factors"
+          ],
+          "answer": 2,
+          "hint": "Living.",
+          "explain": "Biotic factors."
+        },
+        {
+          "q": "In a food chain, green plants are…",
+          "options": [
+            "Predators",
+            "Producers",
+            "Consumers",
+            "Decomposers"
+          ],
+          "answer": 1,
+          "hint": "Make food.",
+          "explain": "Producers."
+        },
+        {
+          "q": "Growing different crops on a plot in sequence is…",
+          "options": [
+            "Crop rotation",
+            "Monocropping",
+            "Shifting cultivation",
+            "Mulching"
+          ],
+          "answer": 0,
+          "hint": "Rotate.",
+          "explain": "Crop rotation."
+        }
+      ]
     },
     {
       "code": "soil-science",
       "title": "Soil science",
       "summary": "Soil formation, composition, fertility, and soil and water conservation.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Soil is the loose top layer of the Earth’s crust that supports plant growth; its type decides how crops grow.",
+        "sections": [
+          {
+            "heading": "Formation and texture",
+            "body": [
+              "Soil forms from the weathering of parent rock with climate, organisms, relief and time. A soil profile has horizons: topsoil (A), subsoil (B), weathered rock (C) and bedrock.",
+              "Sand drains fast and holds few nutrients; clay holds water and nutrients but drains poorly; loam (a mix with humus) is best for most crops."
+            ]
+          },
+          {
+            "heading": "Fertility",
+            "body": [
+              "Plants need macronutrients N, P and K (nitrogen for leaves, phosphorus for roots, potassium for fruits and disease resistance) and micronutrients.",
+              "Maintain fertility with organic manure, compost, fertilisers, crop rotation, cover crops and control of erosion and leaching."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A soil drains water almost immediately and crops wilt quickly. What type is it and how can it be improved?",
+          "steps": [
+            "Fast drainage and low water-holding point to a sandy soil.",
+            "Adding organic matter (manure, compost) helps it hold water and nutrients."
+          ],
+          "answer": "Sandy soil; add organic matter"
+        },
+        "key_points": [
+          "Topsoil A, subsoil B, weathered rock C.",
+          "Loam is best for most crops.",
+          "N leaves, P roots, K fruits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The best soil for most crops is…",
+          "options": [
+            "Loam",
+            "Sand",
+            "Clay",
+            "Gravel"
+          ],
+          "answer": 0,
+          "hint": "Balanced mix.",
+          "explain": "Loam."
+        },
+        {
+          "q": "Which nutrient mainly promotes leafy growth?",
+          "options": [
+            "Phosphorus",
+            "Potassium",
+            "Calcium",
+            "Nitrogen"
+          ],
+          "answer": 3,
+          "hint": "Green leaves.",
+          "explain": "Nitrogen."
+        },
+        {
+          "q": "The loss of nutrients washed down through the soil is…",
+          "options": [
+            "Weathering",
+            "Mulching",
+            "Leaching",
+            "Erosion"
+          ],
+          "answer": 2,
+          "hint": "Downward washing.",
+          "explain": "Leaching."
+        },
+        {
+          "q": "Clay soil…",
+          "options": [
+            "Contains no nutrients",
+            "Holds water but drains poorly",
+            "Drains very fast",
+            "Has large particles"
+          ],
+          "answer": 1,
+          "hint": "Tiny particles.",
+          "explain": "It is waterlogged easily."
+        },
+        {
+          "q": "The top, dark, fertile layer of soil is the…",
+          "options": [
+            "Topsoil (A horizon)",
+            "Bedrock",
+            "Subsoil (C horizon)",
+            "Parent rock"
+          ],
+          "answer": 0,
+          "hint": "Rich in humus.",
+          "explain": "Topsoil."
+        }
+      ]
     },
     {
       "code": "crop-production",
       "title": "Crop production",
       "summary": "Crop classification, husbandry of major crops, pests, diseases and their control.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Crop production covers choosing, planting, caring for, protecting and harvesting crops.",
+        "sections": [
+          {
+            "heading": "Classification and husbandry",
+            "body": [
+              "Crops are classified by use: cereals (maize, rice, sorghum), legumes (cowpea, groundnut, soya), roots and tubers (cassava, yam), cash crops (cocoa, oil palm, cotton), vegetables and fruits.",
+              "Husbandry practices: land preparation, choice of variety, planting at the right spacing and time, weeding, fertiliser, irrigation and harvesting at maturity."
+            ]
+          },
+          {
+            "heading": "Protection and storage",
+            "body": [
+              "Pests (insects, rodents, birds) and diseases (fungi, bacteria, viruses) reduce yield. Integrated pest management combines resistant varieties, crop rotation, biological and careful chemical control.",
+              "Proper drying and storage (hermetic bags, clean silos) prevent post-harvest losses to weevils and moulds."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Maize is planted at 75 cm between rows and 25 cm within rows, one seed per stand. How many plants per hectare (10,000 m²)?",
+          "steps": [
+            "Area per plant = 0.75 × 0.25 = 0.1875 m².",
+            "10,000 ÷ 0.1875 ≈ 53,333 plants."
+          ],
+          "answer": "About 53,333 plants per hectare"
+        },
+        "key_points": [
+          "Cereals, legumes, roots and tubers, cash crops.",
+          "Right spacing, variety and timing.",
+          "Integrated pest management and good storage."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cassava is classified as a…",
+          "options": [
+            "Cereal",
+            "Legume",
+            "Fibre crop",
+            "Root crop"
+          ],
+          "answer": 3,
+          "hint": "Underground storage.",
+          "explain": "A root (tuber) crop."
+        },
+        {
+          "q": "Cocoa is mainly grown in Nigeria as a…",
+          "options": [
+            "Cereal",
+            "Vegetable",
+            "Cash crop",
+            "Fodder crop"
+          ],
+          "answer": 2,
+          "hint": "Exported.",
+          "explain": "A cash crop."
+        },
+        {
+          "q": "Combining several methods to control pests is…",
+          "options": [
+            "Mixed farming",
+            "Integrated pest management",
+            "Monocropping",
+            "Bush burning"
+          ],
+          "answer": 1,
+          "hint": "IPM.",
+          "explain": "Integrated pest management."
+        },
+        {
+          "q": "Weevils mostly attack…",
+          "options": [
+            "Stored grains",
+            "Growing leaves",
+            "Roots underground",
+            "Flowers only"
+          ],
+          "answer": 0,
+          "hint": "Storage pests.",
+          "explain": "Stored grain."
+        },
+        {
+          "q": "Groundnut belongs to the…",
+          "options": [
+            "Cereals",
+            "Tubers",
+            "Beverages",
+            "Legumes"
+          ],
+          "answer": 3,
+          "hint": "Pods, nodules.",
+          "explain": "Legumes."
+        }
+      ]
     },
     {
       "code": "animal-production",
       "title": "Animal production",
       "summary": "Livestock types, housing, feeding, breeding and animal health.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Animal production is the rearing of livestock, poultry and fish for food, income and other products.",
+        "sections": [
+          {
+            "heading": "Livestock and poultry",
+            "body": [
+              "Ruminants (cattle, sheep, goats) have a four-chambered stomach and chew the cud; non-ruminants include pigs and poultry.",
+              "Poultry systems: extensive (free range), semi-intensive, and intensive (deep litter, battery cage). Broilers are raised for meat in about 6–8 weeks; layers for eggs."
+            ]
+          },
+          {
+            "heading": "Health and nutrition",
+            "body": [
+              "A balanced ration has carbohydrates, protein, fats, vitamins, minerals and water.",
+              "Diseases: Newcastle disease (poultry, viral), foot-and-mouth (cattle), trypanosomiasis (spread by tsetse flies). Control by vaccination, hygiene, quarantine and treating sick animals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A farmer’s poultry are vaccinated against Newcastle disease. Why is vaccination used rather than treatment?",
+          "steps": [
+            "Newcastle disease is caused by a virus.",
+            "Viral diseases have no reliable cure, so prevention by vaccination is the main control."
+          ],
+          "answer": "It is viral, so it is prevented by vaccination"
+        },
+        "key_points": [
+          "Ruminants have four stomach chambers.",
+          "Broilers for meat, layers for eggs.",
+          "Vaccinate, keep clean, quarantine."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which animal is a ruminant?",
+          "options": [
+            "Rabbit",
+            "Goat",
+            "Pig",
+            "Chicken"
+          ],
+          "answer": 1,
+          "hint": "Chews the cud.",
+          "explain": "The goat."
+        },
+        {
+          "q": "Trypanosomiasis is spread by…",
+          "options": [
+            "Tsetse flies",
+            "Mosquitoes",
+            "Ticks only",
+            "Houseflies"
+          ],
+          "answer": 0,
+          "hint": "Sleeping sickness.",
+          "explain": "Tsetse flies."
+        },
+        {
+          "q": "Chickens raised mainly for meat are…",
+          "options": [
+            "Layers",
+            "Cockerels for eggs",
+            "Turkeys",
+            "Broilers"
+          ],
+          "answer": 3,
+          "hint": "Fast-growing.",
+          "explain": "Broilers."
+        },
+        {
+          "q": "Keeping new animals apart before joining the herd is…",
+          "options": [
+            "Culling",
+            "Weaning",
+            "Quarantine",
+            "Vaccination"
+          ],
+          "answer": 2,
+          "hint": "Isolation.",
+          "explain": "Quarantine."
+        },
+        {
+          "q": "Newcastle disease affects…",
+          "options": [
+            "Pigs",
+            "Poultry",
+            "Cattle",
+            "Fish"
+          ],
+          "answer": 1,
+          "hint": "Birds.",
+          "explain": "Poultry."
+        }
+      ]
     },
     {
       "code": "farm-mechanisation",
       "title": "Farm mechanisation",
       "summary": "Farm tools, tractors and implements: uses, care and maintenance.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Farm mechanisation is the use of machines and tools to make farm work faster, easier and larger in scale.",
+        "sections": [
+          {
+            "heading": "Tools and machines",
+            "body": [
+              "Simple tools: hoe, cutlass, rake, spade. Machines: tractors with implements — ploughs (primary tillage), harrows (secondary tillage), ridgers, planters, sprayers and combine harvesters.",
+              "Routine maintenance: clean after use, oil moving parts, check tyres and fluids, and store under shelter."
+            ]
+          },
+          {
+            "heading": "Benefits and limits",
+            "body": [
+              "Benefits: more land cultivated, timely operations, less drudgery and higher output.",
+              "Limits in Nigeria: high cost, small and scattered farms, poor access to spare parts and skilled operators. Hiring services and cooperatives help small farmers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A farmer must plough, harrow and then ridge a field. Which implement does primary tillage?",
+          "steps": [
+            "Primary tillage breaks and turns the soil first.",
+            "That is done by the plough; harrows and ridgers come after."
+          ],
+          "answer": "The plough"
+        },
+        "key_points": [
+          "Ploughs: primary tillage; harrows: secondary.",
+          "Clean, oil and shelter machines.",
+          "Cost and small farms limit mechanisation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The implement that breaks clods after ploughing is the…",
+          "options": [
+            "Sprayer",
+            "Combine",
+            "Harrow",
+            "Plough"
+          ],
+          "answer": 2,
+          "hint": "Secondary tillage.",
+          "explain": "The harrow."
+        },
+        {
+          "q": "A machine that reaps and threshes grain together is a…",
+          "options": [
+            "Harrow",
+            "Combine harvester",
+            "Ridger",
+            "Planter"
+          ],
+          "answer": 1,
+          "hint": "Combines tasks.",
+          "explain": "A combine harvester."
+        },
+        {
+          "q": "A major limit to mechanisation in Nigeria is…",
+          "options": [
+            "Small, scattered farms",
+            "Too much flat land",
+            "Cheap tractors",
+            "Too many operators"
+          ],
+          "answer": 0,
+          "hint": "Fragmented holdings.",
+          "explain": "Small, scattered holdings."
+        },
+        {
+          "q": "Which is a good maintenance practice?",
+          "options": [
+            "Leaving it in the rain",
+            "Never cleaning it",
+            "Overloading it",
+            "Oiling moving parts"
+          ],
+          "answer": 3,
+          "hint": "Prevent wear.",
+          "explain": "Oiling moving parts."
+        },
+        {
+          "q": "A benefit of mechanisation is…",
+          "options": [
+            "Smaller farms",
+            "Higher labour use",
+            "Timely farm operations",
+            "More drudgery"
+          ],
+          "answer": 2,
+          "hint": "Speed.",
+          "explain": "Work is done on time."
+        }
+      ]
     },
     {
       "code": "agricultural-economics",
       "title": "Agricultural economics",
       "summary": "Farm records, costs and returns, marketing and agricultural finance.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Agricultural economics applies economic ideas to farming: managing resources, costs, prices, finance and marketing.",
+        "sections": [
+          {
+            "heading": "Farm management",
+            "body": [
+              "Factors of production: land, labour, capital and management (entrepreneur). Records (farm diary, input, production, sales, profit and loss) guide decisions.",
+              "Profit = total revenue − total cost. Fixed costs (land rent, machinery) do not change with output; variable costs (seed, feed, fertiliser) do."
+            ]
+          },
+          {
+            "heading": "Finance and marketing",
+            "body": [
+              "Sources of farm credit: savings, cooperatives, banks, government schemes such as the Bank of Agriculture.",
+              "Marketing moves produce from farm to consumer: assembling, grading, storage, processing, transport and selling. Middlemen add costs but also provide services."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A farmer sells 400 crates of eggs at ₦3,000 each. Feed costs ₦700,000 and other costs ₦200,000. Find the profit.",
+          "steps": [
+            "Revenue = 400 × 3,000 = ₦1,200,000.",
+            "Total cost = ₦900,000, so profit = ₦300,000."
+          ],
+          "answer": "₦300,000"
+        },
+        "key_points": [
+          "Land, labour, capital, management.",
+          "Profit = revenue − cost.",
+          "Fixed costs stay; variable costs change with output."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Fertiliser is a…",
+          "options": [
+            "Revenue",
+            "Profit",
+            "Variable cost",
+            "Fixed cost"
+          ],
+          "answer": 2,
+          "hint": "Changes with output.",
+          "explain": "A variable cost."
+        },
+        {
+          "q": "Revenue ₦500,000 and costs ₦350,000 give a profit of…",
+          "options": [
+            "₦50,000",
+            "₦150,000",
+            "₦850,000",
+            "₦350,000"
+          ],
+          "answer": 1,
+          "hint": "Subtract.",
+          "explain": "₦150,000."
+        },
+        {
+          "q": "Sorting produce by quality is…",
+          "options": [
+            "Grading",
+            "Assembling",
+            "Processing",
+            "Storage"
+          ],
+          "answer": 0,
+          "hint": "Grades.",
+          "explain": "Grading."
+        },
+        {
+          "q": "A group of farmers pooling resources is a…",
+          "options": [
+            "Monopoly",
+            "Bank",
+            "Ministry",
+            "Cooperative"
+          ],
+          "answer": 3,
+          "hint": "Working together.",
+          "explain": "A cooperative."
+        },
+        {
+          "q": "The person who organises the other factors of production is the…",
+          "options": [
+            "Landlord",
+            "Customer",
+            "Entrepreneur (manager)",
+            "Labourer"
+          ],
+          "answer": 2,
+          "hint": "Takes the risk.",
+          "explain": "The entrepreneur."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

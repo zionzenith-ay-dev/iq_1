@@ -9,23 +9,23 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
   - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
 - **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
-- **Done:** 25 subjects, 170 topics (68%), 850 practice questions. Elementary 100%, Middle School 100%, High School 67% (9 of 14 subjects), A-Level 0%.
+- **Done:** 30 subjects, 202 topics (81%), 1,010 practice questions. Elementary 100%, Middle School 100%, High School 100% (14 of 14 subjects), A-Level 0%.
 - **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
-- **Next:** the last 5 High School subjects (Agricultural Science, Financial Accounting, Further Mathematics, Geography, Literature in English), then A-Level.
+- **Next:** the 8 A-Level subjects, then deeper practice banks (40+ questions per topic).
 
 **2. TechKids (coding and digital skills)**
 - **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
 - **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
-- **Done:** 11 courses, 79 modules (46%): every Pro course — Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design, App Design, Digital Marketing, Business Development, Media Production and Project Management.
+- **Done:** 17 courses, 125 modules (73%), 375 quiz questions: all 11 Pro courses, 4 of 6 Elite courses (Java, Game Development, Mobile App Development, Computer Networking) and 2 of 6 Genius courses (Cybersecurity, Data Science).
 - **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
-- **Next:** the Elite courses, then the Genius courses.
+- **Next:** IoT and Robotics and Business Intelligence (Elite), then AI Engineering, Cloud Computing, System Administration and Web3 (Genius).
 
 **3. ExamPrep (exam practice)**
 - **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
 - **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
-- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (90 each) and JAMB (80), built from StudyMate questions.
+- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (140 each) and JAMB (120), built from StudyMate questions.
 - **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
-- **Next:** this module grows as more High School and A-Level StudyMate subjects are written.
+- **Next:** this module grows as the A-Level StudyMate subjects are written.
 
 **4. MindGames, including the Weekly Cup and the IQSkool Olympiad**
 - **Features:**
@@ -81,21 +81,21 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - ✅ Mathematics (9 topics)
 - ✅ Social Studies (6 topics)
 
-**High School (SSS 1–3, ages 14–18)** — 9 of 14 complete
+**High School (SSS 1–3, ages 14–18)** — 14 of 14 complete
+- ✅ Agricultural Science (6 topics)
 - ✅ Biology (8 topics)
 - ✅ Chemistry (8 topics)
 - ✅ Civic Education (6 topics)
 - ✅ Computer Science (7 topics)
 - ✅ Economics (8 topics)
 - ✅ English Language (6 topics)
+- ✅ Financial Accounting (6 topics)
+- ✅ Further Mathematics (8 topics)
+- ✅ Geography (6 topics)
 - ✅ Government (6 topics)
+- ✅ Literature in English (6 topics)
 - ✅ Mathematics (10 topics)
 - ✅ Physics (7 topics)
-- 📝 Agricultural Science (6 topics)
-- 📝 Financial Accounting (6 topics)
-- 📝 Further Mathematics (8 topics)
-- 📝 Geography (6 topics)
-- 📝 Literature in English (6 topics)
 
 **A-Level (ages 16–18)** — 0 of 8 complete
 - 📝 Biology (7 topics)
@@ -109,68 +109,43 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 ### TechKids courses
 
-11 of 23 complete.
+17 of 23 complete.
 
 **Pro plan**
 - ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
 - ✅ Business Development and Entrepreneurship (ages 14–18, 8 modules)
 - ✅ Computer Literacy and Microsoft Office (ages 8–18, 7 modules)
-- ✅ Data Analysis (ages 12–18, 7 modules)
+- ✅ Data Analysis (spreadsheets to dashboards) (ages 12–18, 7 modules)
 - ✅ Digital Marketing for Young Entrepreneurs (ages 14–18, 7 modules)
 - ✅ Graphics Design (ages 10–18, 7 modules)
 - ✅ Media Production (video, audio, animation) (ages 12–18, 7 modules)
 - ✅ Project Management (ages 13–18, 7 modules)
 - ✅ Python Programming (ages 9–18, 8 modules)
 - ✅ Scratch Programming (ages 5–11, 6 modules)
-- ✅ Web Design and Development (ages 10–18, 8 modules)
+- ✅ Web Design (HTML, CSS, JavaScript) (ages 10–18, 8 modules)
 
 **Elite plan**
+- ✅ Computer Networking (ages 13–18, 8 modules)
+- ✅ Game Development (ages 12–18, 7 modules)
+- ✅ Java Programming (ages 13–18, 8 modules)
+- ✅ Mobile App Development (ages 13–18, 7 modules)
 - 📝 Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
-- 📝 Computer Networking (ages 13–18, 8 modules)
-- 📝 Game Development (ages 12–18, 7 modules)
 - 📝 IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
-- 📝 Java Programming (ages 13–18, 8 modules)
-- 📝 Mobile App Development (ages 13–18, 7 modules)
 
 **Genius plan**
+- ✅ Cybersecurity (ages 14–18, 8 modules)
+- ✅ Data Science (ages 15–18, 8 modules)
 - 📝 AI Engineering (ages 15–18, 8 modules)
 - 📝 Cloud Computing (ages 15–18, 8 modules)
-- 📝 Cybersecurity (ages 14–18, 8 modules)
-- 📝 Data Science (ages 15–18, 8 modules)
 - 📝 System Administration (Linux and servers) (ages 15–18, 7 modules)
 - 📝 Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
-
-### EdNet courses (adults)
-
-17 of 20 complete.
-
-- ✅ Assessment for Learning and Smarter Marking
-- ✅ Classroom Management Essentials
-- ✅ Effective Management Essentials
-- ✅ Effective School Leadership
-- ✅ Inclusive Classroom Strategies
-- ✅ Lesson Planning that Works
-- ✅ Online Safety and Screen Time for Families
-- ✅ Positive Discipline at Home
-- ✅ Running a Safe and Caring Children's Home
-- ✅ Safeguarding Essentials for Educators and Carers
-- ✅ School Operations and Finance Basics
-- ✅ Staff Appraisal and Development
-- ✅ Supporting Children with Autism and ADHD
-- ✅ Supporting Your Child's Learning at Home
-- ✅ Teacher Productivity: Plan, Prioritise and Protect Your Time
-- ✅ Trauma-Informed Care for Children
-- ✅ Understanding Special Educational Needs (SEN)
-- 📝 AI in the Classroom, Safely
-- 📝 Differentiated Instruction in Large Classes
-- 📝 Teaching Coding with Confidence
 
 ### ExamPrep mocks
 
 - ✅ Common Entrance: 60 questions from 6 Elementary subjects
 - ✅ BECE: 90 questions from all 9 Middle School subjects
-- ✅ WAEC WASSCE and NECO SSCE: 90 questions each from 9 High School subjects (Mathematics, English, Physics, Chemistry, Biology, Economics, Government, Computer Science, Civic Education)
-- ✅ JAMB UTME: 80 questions from 8 subjects (all of the above except Civic Education)
+- ✅ WAEC WASSCE and NECO SSCE: 140 questions each from all 14 High School subjects
+- ✅ JAMB UTME: 120 questions from 12 subjects (all except Civic Education and Further Mathematics)
 - 📝 IGCSE, A-Level, SAT, Post-UTME: start when their subjects have lessons
 
 ### MindGames, the Weekly Cup and the Olympiad

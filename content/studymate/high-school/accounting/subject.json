@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "accounting",
   "title": "Financial Accounting",
-  "status": "outline",
+  "status": "full",
   "summary": "Book-keeping, ledgers and the trial balance, final accounts, control and partnership accounts and public-sector accounting for SSS 1–3.",
   "outcomes": [
     "Record transactions in books of original entry and ledgers",
@@ -15,48 +15,610 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "principles-of-book-keeping",
       "title": "Principles of book-keeping",
       "summary": "The accounting equation, source documents, books of original entry and double entry.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Book-keeping is the systematic recording of a business’s financial transactions.",
+        "sections": [
+          {
+            "heading": "The accounting equation",
+            "body": [
+              "Assets = Capital + Liabilities. Every transaction keeps the equation balanced.",
+              "Concepts: business entity (the business is separate from its owner), going concern, consistency, prudence and accruals."
+            ]
+          },
+          {
+            "heading": "Double entry and source documents",
+            "body": [
+              "Every transaction has two equal effects: a debit in one account and a credit in another.",
+              "Source documents include invoices, receipts, credit notes, debit notes and cheque counterfoils. They are first recorded in books of original entry (journals and the cash book)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A business has assets of ₦850,000 and liabilities of ₦230,000. What is the capital?",
+          "steps": [
+            "Capital = Assets − Liabilities.",
+            "850,000 − 230,000 = 620,000."
+          ],
+          "answer": "₦620,000"
+        },
+        "key_points": [
+          "Assets = Capital + Liabilities.",
+          "Every debit has an equal credit.",
+          "Source documents → books of original entry."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Assets ₦500,000, capital ₦380,000. Liabilities are…",
+          "options": [
+            "₦500,000",
+            "₦380,000",
+            "₦120,000",
+            "₦880,000"
+          ],
+          "answer": 2,
+          "hint": "A − C.",
+          "explain": "₦120,000."
+        },
+        {
+          "q": "The concept that the business is separate from its owner is…",
+          "options": [
+            "Consistency",
+            "Business entity",
+            "Going concern",
+            "Prudence"
+          ],
+          "answer": 1,
+          "hint": "Separate entity.",
+          "explain": "The business entity concept."
+        },
+        {
+          "q": "A document sent by a seller listing goods sold on credit is an…",
+          "options": [
+            "Invoice",
+            "Receipt",
+            "Credit note",
+            "Bank statement"
+          ],
+          "answer": 0,
+          "hint": "Bill.",
+          "explain": "An invoice."
+        },
+        {
+          "q": "In double entry, each transaction is recorded…",
+          "options": [
+            "Once",
+            "Three times",
+            "Only as a credit",
+            "Twice: one debit and one credit"
+          ],
+          "answer": 3,
+          "hint": "Two effects.",
+          "explain": "Twice, equally."
+        },
+        {
+          "q": "A document issued when goods are returned to a seller is a…",
+          "options": [
+            "Cheque",
+            "Receipt",
+            "Credit note",
+            "Invoice"
+          ],
+          "answer": 2,
+          "hint": "Reduces the debt.",
+          "explain": "A credit note."
+        }
+      ]
     },
     {
       "code": "ledgers-and-trial-balance",
       "title": "Ledgers and trial balance",
       "summary": "Posting to the ledger, balancing accounts and extracting a trial balance.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "The ledger holds every account; the trial balance checks that total debits equal total credits.",
+        "sections": [
+          {
+            "heading": "Ledger accounts",
+            "body": [
+              "Debit increases assets and expenses; credit increases liabilities, capital and income.",
+              "Balance each account: total both sides, find the difference, enter it as balance carried down (c/d), and bring it down (b/d) on the opposite side."
+            ]
+          },
+          {
+            "heading": "The trial balance",
+            "body": [
+              "A list of all ledger balances: debit balances (assets, expenses, drawings) in one column, credit balances (capital, liabilities, income) in the other.",
+              "Equal totals do not prove accuracy: errors of omission, commission, principle, original entry, complete reversal and compensating errors do not affect agreement."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Rent of ₦50,000 is paid in cash. Which accounts are debited and credited?",
+          "steps": [
+            "Rent is an expense, which increases: debit Rent.",
+            "Cash, an asset, decreases: credit Cash."
+          ],
+          "answer": "Debit Rent, credit Cash"
+        },
+        "key_points": [
+          "Debit: assets and expenses up.",
+          "Credit: liabilities, capital and income up.",
+          "A balanced trial balance can still hide errors."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Goods bought on credit from Ade: credit…",
+          "options": [
+            "Sales",
+            "Ade’s account",
+            "Purchases",
+            "Cash"
+          ],
+          "answer": 1,
+          "hint": "We owe Ade.",
+          "explain": "Ade (a creditor)."
+        },
+        {
+          "q": "Drawings appear in the trial balance as a…",
+          "options": [
+            "Debit balance",
+            "Credit balance",
+            "Liability",
+            "Income"
+          ],
+          "answer": 0,
+          "hint": "Reduces capital.",
+          "explain": "A debit balance."
+        },
+        {
+          "q": "A transaction left out of the books completely is an error of…",
+          "options": [
+            "Commission",
+            "Principle",
+            "Reversal",
+            "Omission"
+          ],
+          "answer": 3,
+          "hint": "Omitted.",
+          "explain": "Omission."
+        },
+        {
+          "q": "Sales are recorded on the…",
+          "options": [
+            "Debit side of capital",
+            "Credit side of cash",
+            "Credit side of the sales account",
+            "Debit side of the sales account"
+          ],
+          "answer": 2,
+          "hint": "Income.",
+          "explain": "Credit sales account."
+        },
+        {
+          "q": "Machinery recorded in the repairs account is an error of…",
+          "options": [
+            "Compensation",
+            "Principle",
+            "Omission",
+            "Original entry"
+          ],
+          "answer": 1,
+          "hint": "Capital vs revenue.",
+          "explain": "Principle."
+        }
+      ]
     },
     {
       "code": "final-accounts",
       "title": "Final accounts",
       "summary": "Trading, profit and loss accounts and balance sheets, with adjustments.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Final accounts show a business’s profit for the period and its financial position at the end of it.",
+        "sections": [
+          {
+            "heading": "Income statement (trading and profit and loss)",
+            "body": [
+              "Cost of sales = opening inventory + purchases − closing inventory. Gross profit = sales − cost of sales.",
+              "Net profit = gross profit + other income − expenses."
+            ]
+          },
+          {
+            "heading": "Statement of financial position and adjustments",
+            "body": [
+              "Lists non-current assets, current assets, current liabilities, non-current liabilities and capital (capital + net profit − drawings).",
+              "Adjustments: accruals and prepayments, depreciation (straight-line: (cost − residual value) ÷ useful life), and bad debts and allowances."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Sales ₦900,000; opening inventory ₦80,000; purchases ₦500,000; closing inventory ₦60,000; expenses ₦150,000. Find gross and net profit.",
+          "steps": [
+            "Cost of sales = 80,000 + 500,000 − 60,000 = 520,000; gross profit = 900,000 − 520,000 = 380,000.",
+            "Net profit = 380,000 − 150,000 = 230,000."
+          ],
+          "answer": "Gross profit ₦380,000; net profit ₦230,000"
+        },
+        "key_points": [
+          "Cost of sales = opening + purchases − closing inventory.",
+          "Net profit = gross profit − expenses.",
+          "Straight-line depreciation = (cost − residual) ÷ life."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Sales ₦400,000 and cost of sales ₦250,000 give a gross profit of…",
+          "options": [
+            "₦250,000",
+            "₦400,000",
+            "₦150,000",
+            "₦650,000"
+          ],
+          "answer": 2,
+          "hint": "Sales − cost of sales.",
+          "explain": "₦150,000."
+        },
+        {
+          "q": "A machine costing ₦1,000,000 with residual value ₦100,000 and life 5 years. Annual straight-line depreciation is…",
+          "options": [
+            "₦100,000",
+            "₦180,000",
+            "₦200,000",
+            "₦220,000"
+          ],
+          "answer": 1,
+          "hint": "(cost − residual) ÷ life.",
+          "explain": "900,000 ÷ 5 = 180,000."
+        },
+        {
+          "q": "Rent paid in advance is a…",
+          "options": [
+            "Prepayment (current asset)",
+            "Accrual (liability)",
+            "Non-current asset",
+            "Revenue"
+          ],
+          "answer": 0,
+          "hint": "Paid early.",
+          "explain": "A prepayment."
+        },
+        {
+          "q": "Which is a non-current asset?",
+          "options": [
+            "Inventory",
+            "Trade receivables",
+            "Cash at bank",
+            "Motor van"
+          ],
+          "answer": 3,
+          "hint": "Long-term use.",
+          "explain": "Motor van."
+        },
+        {
+          "q": "Closing capital = opening capital + net profit −…",
+          "options": [
+            "Purchases",
+            "Liabilities",
+            "Drawings",
+            "Sales"
+          ],
+          "answer": 2,
+          "hint": "Owner’s withdrawals.",
+          "explain": "Drawings."
+        }
+      ]
     },
     {
       "code": "control-accounts",
       "title": "Control accounts",
       "summary": "Sales and purchases ledger control accounts for checking and finding errors.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Control accounts summarise the sales and purchases ledgers to check their accuracy.",
+        "sections": [
+          {
+            "heading": "Sales ledger control account",
+            "body": [
+              "Debit side: opening receivables, credit sales, dishonoured cheques. Credit side: cash and cheques received, discounts allowed, returns inwards, bad debts, contra entries.",
+              "The closing balance should equal the total of the individual customer accounts."
+            ]
+          },
+          {
+            "heading": "Purchases ledger control account",
+            "body": [
+              "Credit side: opening payables, credit purchases. Debit side: payments made, discounts received, returns outwards, contra entries.",
+              "Benefits: locate errors faster, provide quick totals of receivables and payables, and deter fraud."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Opening receivables ₦40,000; credit sales ₦210,000; receipts ₦190,000; returns inwards ₦5,000; discounts allowed ₦3,000. Find closing receivables.",
+          "steps": [
+            "Debits: 40,000 + 210,000 = 250,000.",
+            "Credits: 190,000 + 5,000 + 3,000 = 198,000; balance 250,000 − 198,000 = 52,000."
+          ],
+          "answer": "₦52,000"
+        },
+        "key_points": [
+          "Sales ledger control: receivables summary.",
+          "Purchases ledger control: payables summary.",
+          "Control accounts help find errors and deter fraud."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Credit sales appear on which side of the sales ledger control account?",
+          "options": [
+            "Debit",
+            "Credit",
+            "Neither",
+            "Both"
+          ],
+          "answer": 0,
+          "hint": "Increase receivables.",
+          "explain": "Debit."
+        },
+        {
+          "q": "Discounts received appear in the…",
+          "options": [
+            "Sales ledger control (debit)",
+            "Sales ledger control (credit)",
+            "Cash book only",
+            "Purchases ledger control (debit)"
+          ],
+          "answer": 3,
+          "hint": "Reduce payables.",
+          "explain": "Debit of the purchases ledger control."
+        },
+        {
+          "q": "Bad debts written off are entered on the…",
+          "options": [
+            "Debit of purchases ledger control",
+            "Capital account",
+            "Credit side of sales ledger control",
+            "Debit side of sales ledger control"
+          ],
+          "answer": 2,
+          "hint": "Reduce receivables.",
+          "explain": "Credit sales ledger control."
+        },
+        {
+          "q": "Credit purchases are entered on the…",
+          "options": [
+            "Cash book debit",
+            "Credit side of purchases ledger control",
+            "Debit side of purchases ledger control",
+            "Sales ledger control"
+          ],
+          "answer": 1,
+          "hint": "Increase payables.",
+          "explain": "Credit side."
+        },
+        {
+          "q": "A main purpose of control accounts is to…",
+          "options": [
+            "Locate errors quickly",
+            "Pay wages",
+            "Calculate tax",
+            "Value inventory"
+          ],
+          "answer": 0,
+          "hint": "Check accuracy.",
+          "explain": "Find errors faster."
+        }
+      ]
     },
     {
       "code": "partnership-accounts",
       "title": "Partnership accounts",
       "summary": "Partnership agreements, appropriation accounts, current and capital accounts.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A partnership is owned by two or more people who share profits according to their agreement.",
+        "sections": [
+          {
+            "heading": "The partnership agreement",
+            "body": [
+              "It covers capital contributions, profit-sharing ratio, interest on capital and drawings, partners’ salaries and admission or retirement rules.",
+              "If there is no agreement, the Partnership Act applies: profits shared equally, no interest on capital, no salaries, and 5% interest on partners’ loans."
+            ]
+          },
+          {
+            "heading": "Appropriation account and current accounts",
+            "body": [
+              "Net profit + interest on drawings − interest on capital − salaries = residual profit, shared in the profit-sharing ratio.",
+              "Capital accounts usually stay fixed; current accounts record each partner’s share of profit, interest, salaries and drawings."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A and B share profits 3:2. Residual profit after interest and salaries is ₦250,000. Find each share.",
+          "steps": [
+            "Total ratio parts = 3 + 2 = 5.",
+            "A = 3/5 × 250,000 = 150,000; B = 2/5 × 250,000 = 100,000."
+          ],
+          "answer": "A ₦150,000; B ₦100,000"
+        },
+        "key_points": [
+          "The agreement sets ratios, interest and salaries.",
+          "No agreement: share equally, no interest on capital.",
+          "The appropriation account shares out net profit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Without an agreement, partners share profits…",
+          "options": [
+            "Equally",
+            "By capital",
+            "By age",
+            "By hours worked"
+          ],
+          "answer": 0,
+          "hint": "Partnership Act.",
+          "explain": "Equally."
+        },
+        {
+          "q": "Interest on capital is…",
+          "options": [
+            "An expense in the income statement",
+            "Added to sales",
+            "A liability",
+            "Deducted from net profit in the appropriation account"
+          ],
+          "answer": 3,
+          "hint": "Appropriation.",
+          "explain": "An appropriation of profit."
+        },
+        {
+          "q": "Profit ₦90,000 shared 2:1 gives the first partner…",
+          "options": [
+            "₦30,000",
+            "₦90,000",
+            "₦60,000",
+            "₦45,000"
+          ],
+          "answer": 2,
+          "hint": "2/3.",
+          "explain": "₦60,000."
+        },
+        {
+          "q": "Interest charged on partners’ drawings is…",
+          "options": [
+            "Ignored",
+            "Added to profit for appropriation",
+            "Paid to partners",
+            "An expense"
+          ],
+          "answer": 1,
+          "hint": "Increases profit to share.",
+          "explain": "Added to profit."
+        },
+        {
+          "q": "Partners’ shares of profit and drawings are recorded in their…",
+          "options": [
+            "Current accounts",
+            "Bank accounts",
+            "Sales accounts",
+            "Fixed asset accounts"
+          ],
+          "answer": 0,
+          "hint": "Changing balances.",
+          "explain": "Current accounts."
+        }
+      ]
     },
     {
       "code": "public-sector-accounting-basics",
       "title": "Public sector accounting basics",
       "summary": "Government accounting basics: the consolidated fund, budgets and public accountability.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Public sector accounting records how government raises and spends public money and accounts for it.",
+        "sections": [
+          {
+            "heading": "Sources of revenue and spending",
+            "body": [
+              "Revenue: taxes (company income tax, VAT, personal income tax), oil revenue, fees, fines and grants. In Nigeria, revenue goes into the Consolidated Revenue Fund.",
+              "Spending is recurrent (salaries, running costs) or capital (roads, schools, hospitals)."
+            ]
+          },
+          {
+            "heading": "Control and accountability",
+            "body": [
+              "The budget (Appropriation Act) authorises spending. The Accountant-General prepares government accounts; the Auditor-General audits them; the Public Accounts Committee of the legislature reviews them.",
+              "Government accounting traditionally uses the cash basis; Nigeria has adopted IPSAS (International Public Sector Accounting Standards), moving towards accruals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is building a new public hospital recurrent or capital expenditure?",
+          "steps": [
+            "It creates a long-lasting asset.",
+            "Spending on long-term assets is capital expenditure."
+          ],
+          "answer": "Capital expenditure"
+        },
+        "key_points": [
+          "Revenue enters the Consolidated Revenue Fund.",
+          "Recurrent vs capital expenditure.",
+          "Accountant-General prepares; Auditor-General audits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Paying civil servants’ salaries is…",
+          "options": [
+            "Capital expenditure",
+            "Revenue",
+            "A loan",
+            "Recurrent expenditure"
+          ],
+          "answer": 3,
+          "hint": "Recurring.",
+          "explain": "Recurrent expenditure."
+        },
+        {
+          "q": "The officer who audits government accounts is the…",
+          "options": [
+            "Minister of Finance",
+            "Governor of the CBN",
+            "Auditor-General",
+            "Accountant-General"
+          ],
+          "answer": 2,
+          "hint": "Audits.",
+          "explain": "The Auditor-General."
+        },
+        {
+          "q": "The law authorising government spending each year is the…",
+          "options": [
+            "Electoral Act",
+            "Appropriation Act",
+            "Companies Act",
+            "Partnership Act"
+          ],
+          "answer": 1,
+          "hint": "Budget law.",
+          "explain": "The Appropriation Act."
+        },
+        {
+          "q": "Most government revenue in Nigeria is paid into the…",
+          "options": [
+            "Consolidated Revenue Fund",
+            "Contingency Fund",
+            "Petty cash",
+            "Pension fund"
+          ],
+          "answer": 0,
+          "hint": "Main fund.",
+          "explain": "The Consolidated Revenue Fund."
+        },
+        {
+          "q": "IPSAS are standards for…",
+          "options": [
+            "Private company tax",
+            "School exams",
+            "Bank interest",
+            "Public sector accounting"
+          ],
+          "answer": 3,
+          "hint": "Public sector.",
+          "explain": "Public sector accounting."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

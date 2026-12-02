@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "geography",
   "title": "Geography",
-  "status": "outline",
+  "status": "full",
   "summary": "Map reading, physical geography, climate and vegetation, population, economic geography and the geography of Nigeria and Africa for SSS 1–3.",
   "outcomes": [
     "Read and interpret topographic maps",
@@ -15,48 +15,610 @@
     "JAMB (UTME)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "map-reading",
       "title": "Map reading",
       "summary": "Scale, direction, contours, relief and interpreting topographic maps.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Maps represent the Earth’s surface on paper using scale, symbols, grid references and contours.",
+        "sections": [
+          {
+            "heading": "Scale and distance",
+            "body": [
+              "Scale can be a ratio (1:50,000), a statement (1 cm represents 0.5 km) or a line. On 1:50,000, 1 cm on the map = 50,000 cm = 0.5 km on the ground.",
+              "Grid references: read eastings (across) first, then northings (up). A six-figure reference locates a point within a square."
+            ]
+          },
+          {
+            "heading": "Relief and direction",
+            "body": [
+              "Contours join points of equal height. Close contours mean a steep slope; widely spaced ones mean a gentle slope.",
+              "Bearings are measured clockwise from north in three figures (east is 090°)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "On a map of scale 1:50,000, two towns are 6 cm apart. How far apart are they on the ground?",
+          "steps": [
+            "1 cm represents 50,000 cm = 0.5 km.",
+            "6 × 0.5 = 3 km."
+          ],
+          "answer": "3 km"
+        },
+        "key_points": [
+          "Eastings before northings.",
+          "Close contours = steep slope.",
+          "Bearings: clockwise from north, three figures."
+        ]
+      },
+      "practice": [
+        {
+          "q": "On a 1:100,000 map, 4 cm represents…",
+          "options": [
+            "40 km",
+            "0.4 km",
+            "400 km",
+            "4 km"
+          ],
+          "answer": 3,
+          "hint": "1 cm = 1 km.",
+          "explain": "4 km."
+        },
+        {
+          "q": "Lines joining places of equal height are…",
+          "options": [
+            "Isotherms",
+            "Grid lines",
+            "Contours",
+            "Isobars"
+          ],
+          "answer": 2,
+          "hint": "Height.",
+          "explain": "Contours."
+        },
+        {
+          "q": "The bearing of due west is…",
+          "options": [
+            "360°",
+            "270°",
+            "090°",
+            "180°"
+          ],
+          "answer": 1,
+          "hint": "Clockwise from north.",
+          "explain": "270°."
+        },
+        {
+          "q": "Contours drawn very close together show a…",
+          "options": [
+            "Steep slope",
+            "Gentle slope",
+            "Flat plain",
+            "River"
+          ],
+          "answer": 0,
+          "hint": "Height changes quickly.",
+          "explain": "A steep slope."
+        },
+        {
+          "q": "In a grid reference, which is read first?",
+          "options": [
+            "Northings",
+            "Contours",
+            "Bearings",
+            "Eastings"
+          ],
+          "answer": 3,
+          "hint": "“Along the corridor, up the stairs.”",
+          "explain": "Eastings."
+        }
+      ]
     },
     {
       "code": "physical-geography",
       "title": "Physical geography",
       "summary": "The earth’s structure, rocks, landforms and the work of rivers, wind and the sea.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Physical geography studies the Earth’s structure, rocks, landforms and the processes that shape them.",
+        "sections": [
+          {
+            "heading": "The Earth and rocks",
+            "body": [
+              "The Earth has a crust, mantle and core. Plate movements cause earthquakes, volcanoes and fold mountains.",
+              "Rocks are igneous (cooled magma, e.g. granite), sedimentary (layers, e.g. sandstone, limestone) or metamorphic (changed by heat and pressure, e.g. marble)."
+            ]
+          },
+          {
+            "heading": "Landforms and processes",
+            "body": [
+              "Weathering breaks rocks in place; erosion removes and transports material by rivers, wind, waves and ice; deposition lays it down.",
+              "River features: V-shaped valleys and waterfalls (upper course), meanders and ox-bow lakes (middle and lower course), deltas at the mouth (e.g. the Niger Delta)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Explain how an ox-bow lake forms.",
+          "steps": [
+            "A meander’s neck narrows as the river erodes the outer banks.",
+            "In a flood the river cuts through the neck; deposition seals off the old loop, leaving an ox-bow lake."
+          ],
+          "answer": "A cut-off meander sealed by deposition"
+        },
+        "key_points": [
+          "Igneous, sedimentary, metamorphic rocks.",
+          "Weathering in place; erosion moves material.",
+          "Meanders, ox-bow lakes and deltas form in the lower course."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Granite is an example of…",
+          "options": [
+            "Metamorphic rock",
+            "Organic soil",
+            "Igneous rock",
+            "Sedimentary rock"
+          ],
+          "answer": 2,
+          "hint": "Cooled magma.",
+          "explain": "Igneous rock."
+        },
+        {
+          "q": "Marble forms from limestone by…",
+          "options": [
+            "Weathering",
+            "Metamorphism",
+            "Erosion",
+            "Deposition"
+          ],
+          "answer": 1,
+          "hint": "Heat and pressure.",
+          "explain": "Metamorphism."
+        },
+        {
+          "q": "A delta forms where a river…",
+          "options": [
+            "Deposits sediment at its mouth",
+            "Starts in the mountains",
+            "Flows over hard rock",
+            "Freezes"
+          ],
+          "answer": 0,
+          "hint": "Mouth.",
+          "explain": "Deposition at the mouth."
+        },
+        {
+          "q": "The breakdown of rocks in place is…",
+          "options": [
+            "Erosion",
+            "Transport",
+            "Deposition",
+            "Weathering"
+          ],
+          "answer": 3,
+          "hint": "No movement.",
+          "explain": "Weathering."
+        },
+        {
+          "q": "Earthquakes and volcanoes are mostly found…",
+          "options": [
+            "At the poles",
+            "In deserts",
+            "Along plate boundaries",
+            "In the middle of plates only"
+          ],
+          "answer": 2,
+          "hint": "Plate movement.",
+          "explain": "At plate boundaries."
+        }
+      ]
     },
     {
       "code": "climate-and-vegetation",
       "title": "Climate and vegetation",
       "summary": "Climate elements, climate types and the world’s vegetation belts.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Climate is the average weather of a place over about 30 years; it largely decides the natural vegetation.",
+        "sections": [
+          {
+            "heading": "Elements and controls",
+            "body": [
+              "Elements: temperature, rainfall, humidity, wind, pressure and sunshine. Controls: latitude, altitude, distance from the sea, ocean currents and winds.",
+              "Temperature falls about 6.5 °C for every 1,000 m of height."
+            ]
+          },
+          {
+            "heading": "Climate and vegetation in Nigeria",
+            "body": [
+              "Two air masses: the moist south-west (tropical maritime) wind brings the rainy season; the dry north-east trade wind (harmattan) brings the dry season.",
+              "Vegetation belts run from mangrove swamp and rainforest in the south through Guinea and Sudan savanna to Sahel savanna in the far north."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Jos is about 1,200 m above sea level. Why is it cooler than Lagos?",
+          "steps": [
+            "Temperature falls about 6.5 °C per 1,000 m.",
+            "At 1,200 m it is about 7–8 °C cooler than at sea level."
+          ],
+          "answer": "Because of its altitude"
+        },
+        "key_points": [
+          "Climate = average weather over ~30 years.",
+          "Altitude lowers temperature.",
+          "Vegetation: mangrove and rainforest south, savanna north."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The dry, dusty wind from the Sahara is the…",
+          "options": [
+            "Sea breeze",
+            "Chinook",
+            "Harmattan",
+            "Monsoon"
+          ],
+          "answer": 2,
+          "hint": "North-east trades.",
+          "explain": "The harmattan."
+        },
+        {
+          "q": "Temperature generally falls as altitude…",
+          "options": [
+            "Reverses",
+            "Increases",
+            "Decreases",
+            "Stays the same"
+          ],
+          "answer": 1,
+          "hint": "Higher is cooler.",
+          "explain": "Increases."
+        },
+        {
+          "q": "The vegetation belt in the far north of Nigeria is…",
+          "options": [
+            "Sahel savanna",
+            "Rainforest",
+            "Mangrove swamp",
+            "Montane forest"
+          ],
+          "answer": 0,
+          "hint": "Driest.",
+          "explain": "Sahel savanna."
+        },
+        {
+          "q": "Climate is weather averaged over about…",
+          "options": [
+            "1 week",
+            "1 year",
+            "300 years",
+            "30 years"
+          ],
+          "answer": 3,
+          "hint": "Long-term.",
+          "explain": "About 30 years."
+        },
+        {
+          "q": "Mangrove swamps grow along…",
+          "options": [
+            "High plateaus",
+            "Inland savanna",
+            "Coasts and creeks",
+            "Desert edges"
+          ],
+          "answer": 2,
+          "hint": "Salt water.",
+          "explain": "Coastal and creek areas."
+        }
+      ]
     },
     {
       "code": "population",
       "title": "Population",
       "summary": "Population size, distribution, growth, migration and urbanisation.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Population geography studies the number, distribution, growth and movement of people.",
+        "sections": [
+          {
+            "heading": "Growth and structure",
+            "body": [
+              "Natural increase = birth rate − death rate. Migration also changes population. Population density = people ÷ area.",
+              "A population pyramid shows age and sex structure: a wide base means many young people and a high birth rate."
+            ]
+          },
+          {
+            "heading": "Distribution and migration",
+            "body": [
+              "Dense populations gather where there is fertile land, water, jobs and good transport; sparse where it is too dry, cold or rugged.",
+              "Migration has push factors (unemployment, conflict) and pull factors (jobs, schools). Rural–urban migration feeds the growth of cities like Lagos."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A region of 2,000 km² has 500,000 people. Find the population density.",
+          "steps": [
+            "Density = population ÷ area.",
+            "500,000 ÷ 2,000 = 250."
+          ],
+          "answer": "250 people per km²"
+        },
+        "key_points": [
+          "Natural increase = births − deaths.",
+          "Density = people ÷ area.",
+          "Push and pull factors drive migration."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A population pyramid with a broad base shows…",
+          "options": [
+            "Low birth rate",
+            "Equal ages",
+            "Many young people",
+            "Many elderly"
+          ],
+          "answer": 2,
+          "hint": "Base = youngest.",
+          "explain": "A youthful population."
+        },
+        {
+          "q": "Birth rate 38 and death rate 12 per 1,000 give a natural increase of…",
+          "options": [
+            "3.2%",
+            "26 per 1,000",
+            "50 per 1,000",
+            "12 per 1,000"
+          ],
+          "answer": 1,
+          "hint": "Subtract.",
+          "explain": "38 − 12 = 26."
+        },
+        {
+          "q": "Lack of jobs in a village is a…",
+          "options": [
+            "Push factor",
+            "Pull factor",
+            "Natural increase",
+            "Density"
+          ],
+          "answer": 0,
+          "hint": "Drives people away.",
+          "explain": "A push factor."
+        },
+        {
+          "q": "Movement of people from villages to cities is…",
+          "options": [
+            "Emigration",
+            "Natural increase",
+            "Counter-urbanisation",
+            "Rural–urban migration"
+          ],
+          "answer": 3,
+          "hint": "Rural to urban.",
+          "explain": "Rural–urban migration."
+        },
+        {
+          "q": "Population density is measured in…",
+          "options": [
+            "Births per year",
+            "Percent",
+            "People per km²",
+            "km² per person"
+          ],
+          "answer": 2,
+          "hint": "People ÷ area.",
+          "explain": "People per square kilometre."
+        }
+      ]
     },
     {
       "code": "economic-geography",
       "title": "Economic geography",
       "summary": "Agriculture, mining, manufacturing, transport and trade.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Economic geography studies where and why people farm, mine, manufacture, trade and provide services.",
+        "sections": [
+          {
+            "heading": "Sectors of the economy",
+            "body": [
+              "Primary (agriculture, mining, fishing, forestry), secondary (manufacturing), tertiary (services), quaternary (information and research).",
+              "Nigeria’s main export is crude oil from the Niger Delta; other resources include tin (Jos), coal (Enugu), limestone and solid minerals."
+            ]
+          },
+          {
+            "heading": "Industry and transport",
+            "body": [
+              "Factors of industrial location: raw materials, power, labour, market, transport, capital and government policy.",
+              "Transport types: road (flexible, most used), rail (bulky goods), water (cheap for heavy cargo), air (fast, costly), pipeline (oil and gas)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are cement factories often built near limestone deposits?",
+          "steps": [
+            "Limestone is bulky and heavy.",
+            "Building near it reduces transport costs of raw material."
+          ],
+          "answer": "To cut the cost of transporting a bulky raw material"
+        },
+        "key_points": [
+          "Primary, secondary, tertiary, quaternary.",
+          "Location: raw materials, power, labour, market, transport.",
+          "Water is cheapest for heavy cargo; air is fastest."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Mining is in the…",
+          "options": [
+            "Tertiary sector",
+            "Quaternary sector",
+            "Primary sector",
+            "Secondary sector"
+          ],
+          "answer": 2,
+          "hint": "Extracting.",
+          "explain": "The primary sector."
+        },
+        {
+          "q": "Banking and teaching are in the…",
+          "options": [
+            "Mining sector",
+            "Tertiary sector",
+            "Primary sector",
+            "Secondary sector"
+          ],
+          "answer": 1,
+          "hint": "Services.",
+          "explain": "The tertiary sector."
+        },
+        {
+          "q": "Enugu is historically known for…",
+          "options": [
+            "Coal",
+            "Tin",
+            "Cocoa",
+            "Crude oil"
+          ],
+          "answer": 0,
+          "hint": "Coal City.",
+          "explain": "Coal mining."
+        },
+        {
+          "q": "The cheapest way to move heavy, bulky goods long distances is usually…",
+          "options": [
+            "Air transport",
+            "Motorcycle",
+            "Road only",
+            "Water transport"
+          ],
+          "answer": 3,
+          "hint": "Ships.",
+          "explain": "Water transport."
+        },
+        {
+          "q": "Crude oil and gas are often moved by…",
+          "options": [
+            "Cable car",
+            "Bicycle",
+            "Pipeline",
+            "Air"
+          ],
+          "answer": 2,
+          "hint": "Continuous flow.",
+          "explain": "Pipelines."
+        }
+      ]
     },
     {
       "code": "geography-of-nigeria-and-africa",
       "title": "Geography of Nigeria and Africa",
       "summary": "Relief, climate, resources, population and economic activities of Nigeria and Africa.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Regional geography applies physical and human geography to Nigeria and the wider African continent.",
+        "sections": [
+          {
+            "heading": "Nigeria",
+            "body": [
+              "Nigeria lies roughly between latitudes 4°N and 14°N, with 36 states and the FCT. The Niger and Benue rivers meet at Lokoja.",
+              "Relief includes the Jos Plateau, the Obudu and Mambilla plateaus, the Niger–Benue trough and coastal lowlands. Lake Chad lies in the north-east."
+            ]
+          },
+          {
+            "heading": "Africa",
+            "body": [
+              "Africa is the second-largest continent with 54 countries. Major rivers: the Nile (longest), Congo, Niger and Zambezi; the Sahara is the largest hot desert.",
+              "Regional groupings such as ECOWAS and the African Union promote trade and cooperation; the African Continental Free Trade Area (AfCFTA) aims to create one market."
+            ]
+          }
+        ],
+        "example": {
+          "question": "At which town do the Niger and Benue rivers meet?",
+          "steps": [
+            "The Benue flows west from Cameroon; the Niger flows south-east.",
+            "They meet at Lokoja in Kogi State."
+          ],
+          "answer": "Lokoja"
+        },
+        "key_points": [
+          "Niger and Benue meet at Lokoja.",
+          "Africa has 54 countries; the Nile is longest.",
+          "ECOWAS, AU and AfCFTA link African economies."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Niger–Benue confluence is at…",
+          "options": [
+            "Onitsha",
+            "Jebba",
+            "Makurdi",
+            "Lokoja"
+          ],
+          "answer": 3,
+          "hint": "Kogi State.",
+          "explain": "Lokoja."
+        },
+        {
+          "q": "The longest river in Africa is the…",
+          "options": [
+            "Niger",
+            "Zambezi",
+            "Nile",
+            "Congo"
+          ],
+          "answer": 2,
+          "hint": "Flows north into the Mediterranean.",
+          "explain": "The Nile."
+        },
+        {
+          "q": "The largest hot desert in the world is the…",
+          "options": [
+            "Gobi",
+            "Sahara",
+            "Kalahari",
+            "Namib"
+          ],
+          "answer": 1,
+          "hint": "North Africa.",
+          "explain": "The Sahara."
+        },
+        {
+          "q": "How many countries are in Africa?",
+          "options": [
+            "54",
+            "36",
+            "15",
+            "75"
+          ],
+          "answer": 0,
+          "hint": "African Union members.",
+          "explain": "54."
+        },
+        {
+          "q": "The plateau known for its cool climate and tin mining is…",
+          "options": [
+            "Udi Plateau",
+            "Obudu Plateau",
+            "Mambilla Plateau",
+            "Jos Plateau"
+          ],
+          "answer": 3,
+          "hint": "Plateau State.",
+          "explain": "The Jos Plateau."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

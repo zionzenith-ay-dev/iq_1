@@ -563,7 +563,7 @@ if (db_available()) {
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
-    check('subjects list full and outline subjects', str_contains($l = get('/learn/studymate?level=high-school')['body'], 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
+    check('subjects list full and outline subjects', str_contains($l = get('/learn/studymate?level=a-level')['body'], 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
     $base0 = ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $t0['code']];
     $r = submit(sm_url('lesson', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-lesson-complete', $base0);
     check('Free learner reads the first topic', str_contains((string) $r['location'], '/learn/studymate/practice'));

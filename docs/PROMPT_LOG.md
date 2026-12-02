@@ -316,6 +316,29 @@
 
 ---
 
+#### PL-037 — More course content for real use
+
+**Prompt (verbatim):**
+
+> Now add more courses content to ensure more content are available for the app to be more ready for use
+
+**Interpretation and assumptions**
+- **Most valuable gaps first:** I finished High School, which is the largest exam audience (WAEC, NECO, JAMB). Then I wrote the most-requested Elite and Genius TechKids courses.
+- **StudyMate:** Further Mathematics, Literature in English, Geography, Agricultural Science and Financial Accounting.
+  - Each topic has a lesson with sections, a worked example and key points, plus 5 practice questions with hints and explanations.
+  - All 14 High School subjects are now complete: 30 of 38 subjects and 1,010 questions in total.
+  - Literature points learners to the current exam set-text list rather than naming texts that change each year.
+- **TechKids:** Java, Game Development, Mobile App Development, Computer Networking, Cybersecurity and Data Science.
+  - Each module has lessons (with code where useful), a challenge with a success check, and a 3-question quiz. That makes 17 of 23 courses and 375 quiz questions.
+  - Safety notes are part of the lessons: written permission and the Nigerian Cybercrimes Act in Cybersecurity, the Data Protection Act 2023 in Data Science, and parental permission before publishing apps and games.
+- **Mocks:** they grew automatically from the new subjects — WAEC and NECO 140 questions, JAMB 120.
+- **Tests:** tests that used a High School subject or Java as an example of unwritten content now use A-Level Physics and Web3.
+
+**Verification**
+- Content validation and PHPUnit (788 tests).
+- Journeys, smoke tests, Playwright and accessibility.
+- The architecture check, lint and every generated-doc check.
+
 #### PL-036 — More High School subjects and Pro courses; a word board game; the Weekly Cup
 
 **Prompt (verbatim):**

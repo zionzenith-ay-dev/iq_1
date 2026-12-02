@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 25 | 0 | 13 | 0 | 170 of 249 topics (68%) | `███████░░░` |
-| **TechKids** (courses) | 23 | 11 | 0 | 12 | 0 | 79 of 171 modules (46%) | `█████░░░░░` |
+| **StudyMate** (subjects) | 38 | 30 | 0 | 8 | 0 | 202 of 249 topics (81%) | `████████░░` |
+| **TechKids** (courses) | 23 | 17 | 0 | 6 | 0 | 125 of 171 modules (73%) | `███████░░░` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **850** StudyMate practice · **237** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **1010** StudyMate practice · **375** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -304,7 +304,7 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### High School — 14 subjects, 66 of 98 topics complete
+### High School — 14 subjects, 98 of 98 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
@@ -312,16 +312,16 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | **Biology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
 | **Economics** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
 | **Physics** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Agricultural Science** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Financial Accounting** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Geography** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Government** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Agricultural Science** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Financial Accounting** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Further Mathematics** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Geography** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Literature in English** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
+| **Literature in English** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 
 <details><summary><b>Mathematics</b> (High School) — ✅ Complete · 10 topics</summary>
 
@@ -393,6 +393,23 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Further Mathematics</b> (High School) — ✅ Complete · 8 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Sets and logic | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Functions | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Polynomials | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Matrices and determinants | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Vectors | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Calculus | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Statics and dynamics | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Probability distributions | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Computer Science</b> (High School) — ✅ Complete · 7 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -420,6 +437,21 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 5 | Waves, light and sound | 30 min | ✅ | 5 | ✅ Complete |
 | 6 | Electricity and magnetism | 30 min | ✅ | 5 | ✅ Complete |
 | 7 | Modern physics | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Agricultural Science</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Agricultural ecology | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Soil science | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Crop production | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Animal production | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Farm mechanisation | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Agricultural economics | 30 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -455,6 +487,36 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Financial Accounting</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Principles of book-keeping | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Ledgers and trial balance | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Final accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Control accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Partnership accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Public sector accounting basics | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Geography</b> (High School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Map reading | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Physical geography | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Climate and vegetation | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Population | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Economic geography | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Government</b> (High School) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -470,80 +532,18 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-<details><summary><b>Agricultural Science</b> (High School) — 📝 Described · 6 topics</summary>
+<details><summary><b>Literature in English</b> (High School) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Agricultural ecology | 30 min | — | — | 📝 Described |
-| 2 | Soil science | 30 min | — | — | 📝 Described |
-| 3 | Crop production | 30 min | — | — | 📝 Described |
-| 4 | Animal production | 30 min | — | — | 📝 Described |
-| 5 | Farm mechanisation | 30 min | — | — | 📝 Described |
-| 6 | Agricultural economics | 30 min | — | — | 📝 Described |
+| 1 | Prose | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Drama | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Poetry (African and non-African) | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Literary terms | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Set texts (current syllabus) | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Essay technique | 30 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Financial Accounting</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Principles of book-keeping | 30 min | — | — | 📝 Described |
-| 2 | Ledgers and trial balance | 30 min | — | — | 📝 Described |
-| 3 | Final accounts | 30 min | — | — | 📝 Described |
-| 4 | Control accounts | 30 min | — | — | 📝 Described |
-| 5 | Partnership accounts | 30 min | — | — | 📝 Described |
-| 6 | Public sector accounting basics | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Further Mathematics</b> (High School) — 📝 Described · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Sets and logic | 30 min | — | — | 📝 Described |
-| 2 | Functions | 30 min | — | — | 📝 Described |
-| 3 | Polynomials | 30 min | — | — | 📝 Described |
-| 4 | Matrices and determinants | 30 min | — | — | 📝 Described |
-| 5 | Vectors | 30 min | — | — | 📝 Described |
-| 6 | Calculus | 30 min | — | — | 📝 Described |
-| 7 | Statics and dynamics | 30 min | — | — | 📝 Described |
-| 8 | Probability distributions | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Geography</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Map reading | 30 min | — | — | 📝 Described |
-| 2 | Physical geography | 30 min | — | — | 📝 Described |
-| 3 | Climate and vegetation | 30 min | — | — | 📝 Described |
-| 4 | Population | 30 min | — | — | 📝 Described |
-| 5 | Economic geography | 30 min | — | — | 📝 Described |
-| 6 | Geography of Nigeria and Africa | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Literature in English</b> (High School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Prose | 30 min | — | — | 📝 Described |
-| 2 | Drama | 30 min | — | — | 📝 Described |
-| 3 | Poetry (African and non-African) | 30 min | — | — | 📝 Described |
-| 4 | Literary terms | 30 min | — | — | 📝 Described |
-| 5 | Set texts (current syllabus) | 30 min | — | — | 📝 Described |
-| 6 | Essay technique | 30 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
@@ -696,16 +696,16 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 | **Media Production (video, audio, animation)** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Project Management** | Pro | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
+| **Computer Networking** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Java Programming** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Game Development** | Elite | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Mobile App Development** | Elite | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Computer Networking** | Elite | 13–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Game Development** | Elite | 12–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **IoT and Robotics (virtual and kits)** | Elite | 8–18 | 📝 Described | 9 | 0 | 9 | — | `░░░░░░░░░░` 0% |
-| **Java Programming** | Elite | 13–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Mobile App Development** | Elite | 13–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
+| **Cybersecurity** | Genius | 14–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Data Science** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **AI Engineering** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **Cloud Computing** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Cybersecurity** | Genius | 14–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Data Science** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
 | **System Administration (Linux and servers)** | Genius | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Web3 (blockchain, smart contracts, dApps)** | Genius | 16–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 
@@ -887,6 +887,72 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>Computer Networking</b> (Elite) — ✅ Complete · 8 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | How data travels | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Network devices | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | IP addressing and subnetting | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Switching and routing | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Wi-Fi and wireless security | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | DNS, DHCP and web services | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Troubleshooting tools | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Network security basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Java Programming</b> (Elite) — ✅ Complete · 8 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Java setup and syntax | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Variables, types and control flow | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Methods | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Classes and objects | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Inheritance and interfaces | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Collections | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Exceptions and testing | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Mini project | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Game Development</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Game design basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Sprites and movement | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Collisions and physics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Scoring and levels | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Sound and art | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Playtesting | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Publishing to the portfolio | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Mobile App Development</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Mobile app fundamentals | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | UI layouts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Navigation | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | State and data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | APIs and offline | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Device features and permissions | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Testing and publishing | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Business Intelligence (Power BI-style dashboards)</b> (Elite) — 📝 Described · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -898,39 +964,6 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 5 | Dashboard design | 40 min | — | — | — | 📝 Described |
 | 6 | Storytelling with data | 40 min | — | — | — | 📝 Described |
 | 7 | Capstone dashboard | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Computer Networking</b> (Elite) — 📝 Described · 8 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | How data travels | 40 min | — | — | — | 📝 Described |
-| 2 | Network devices | 40 min | — | — | — | 📝 Described |
-| 3 | IP addressing and subnetting | 40 min | — | — | — | 📝 Described |
-| 4 | Switching and routing | 40 min | — | — | — | 📝 Described |
-| 5 | Wi-Fi and wireless security | 40 min | — | — | — | 📝 Described |
-| 6 | DNS, DHCP and web services | 40 min | — | — | — | 📝 Described |
-| 7 | Troubleshooting tools | 40 min | — | — | — | 📝 Described |
-| 8 | Network security basics | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Game Development</b> (Elite) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Game design basics | 40 min | — | — | — | 📝 Described |
-| 2 | Sprites and movement | 40 min | — | — | — | 📝 Described |
-| 3 | Collisions and physics | 40 min | — | — | — | 📝 Described |
-| 4 | Scoring and levels | 40 min | — | — | — | 📝 Described |
-| 5 | Sound and art | 40 min | — | — | — | 📝 Described |
-| 6 | Playtesting | 40 min | — | — | — | 📝 Described |
-| 7 | Publishing to the portfolio | 40 min | — | — | — | 📝 Described |
 
 _Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
 
@@ -954,36 +987,37 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 
 </details>
 
-<details><summary><b>Java Programming</b> (Elite) — 📝 Described · 8 modules</summary>
+<details><summary><b>Cybersecurity</b> (Genius) — ✅ Complete · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Java setup and syntax | 40 min | — | — | — | 📝 Described |
-| 2 | Variables, types and control flow | 40 min | — | — | — | 📝 Described |
-| 3 | Methods | 40 min | — | — | — | 📝 Described |
-| 4 | Classes and objects | 40 min | — | — | — | 📝 Described |
-| 5 | Inheritance and interfaces | 40 min | — | — | — | 📝 Described |
-| 6 | Collections | 40 min | — | — | — | 📝 Described |
-| 7 | Exceptions and testing | 40 min | — | — | — | 📝 Described |
-| 8 | Mini project | 40 min | — | — | — | 📝 Described |
+| 1 | Cyber safety basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Passwords and authentication | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Networks | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Web security | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Cryptography basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Ethical hacking and the law | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Incident response | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | CTF challenge | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 
-<details><summary><b>Mobile App Development</b> (Elite) — 📝 Described · 7 modules</summary>
+<details><summary><b>Data Science</b> (Genius) — ✅ Complete · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Mobile app fundamentals | 40 min | — | — | — | 📝 Described |
-| 2 | UI layouts | 40 min | — | — | — | 📝 Described |
-| 3 | Navigation | 40 min | — | — | — | 📝 Described |
-| 4 | State and data | 40 min | — | — | — | 📝 Described |
-| 5 | APIs and offline | 40 min | — | — | — | 📝 Described |
-| 6 | Device features and permissions | 40 min | — | — | — | 📝 Described |
-| 7 | Testing and publishing | 40 min | — | — | — | 📝 Described |
+| 1 | Data and questions | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Python for data (pandas) | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Cleaning data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Visualisation | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Statistics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Intro to machine learning | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Ethics and privacy | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Capstone | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 
@@ -1016,40 +1050,6 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 | 6 | Security and identity | 40 min | — | — | — | 📝 Described |
 | 7 | Cost and monitoring | 40 min | — | — | — | 📝 Described |
 | 8 | Deploy a project | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Cybersecurity</b> (Genius) — 📝 Described · 8 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Cyber safety basics | 40 min | — | — | — | 📝 Described |
-| 2 | Passwords and authentication | 40 min | — | — | — | 📝 Described |
-| 3 | Networks | 40 min | — | — | — | 📝 Described |
-| 4 | Web security | 40 min | — | — | — | 📝 Described |
-| 5 | Cryptography basics | 40 min | — | — | — | 📝 Described |
-| 6 | Ethical hacking and the law | 40 min | — | — | — | 📝 Described |
-| 7 | Incident response | 40 min | — | — | — | 📝 Described |
-| 8 | CTF challenge | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Data Science</b> (Genius) — 📝 Described · 8 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Data and questions | 40 min | — | — | — | 📝 Described |
-| 2 | Python for data (pandas) | 40 min | — | — | — | 📝 Described |
-| 3 | Cleaning data | 40 min | — | — | — | 📝 Described |
-| 4 | Visualisation | 40 min | — | — | — | 📝 Described |
-| 5 | Statistics | 40 min | — | — | — | 📝 Described |
-| 6 | Intro to machine learning | 40 min | — | — | — | 📝 Described |
-| 7 | Ethics and privacy | 40 min | — | — | — | 📝 Described |
-| 8 | Capstone | 40 min | — | — | — | 📝 Described |
 
 _Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
 

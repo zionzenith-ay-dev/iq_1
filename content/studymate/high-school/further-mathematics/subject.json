@@ -2,7 +2,7 @@
   "level": "high-school",
   "subject": "further-mathematics",
   "title": "Further Mathematics",
-  "status": "outline",
+  "status": "full",
   "summary": "Sets and logic, functions, polynomials, matrices, vectors, calculus, mechanics and probability distributions for SSS 1–3.",
   "outcomes": [
     "Work with functions, polynomials, matrices and vectors",
@@ -14,60 +14,810 @@
     "NECO"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "sets-and-logic",
       "title": "Sets and logic",
       "summary": "Set operations, Venn diagrams, logic statements and truth tables.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Sets group objects; logic studies statements that are true or false and how they combine.",
+        "sections": [
+          {
+            "heading": "Sets",
+            "body": [
+              "Union A ∪ B, intersection A ∩ B, complement A′. For two sets n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+              "A set with n elements has 2ⁿ subsets. Venn diagrams show the regions."
+            ]
+          },
+          {
+            "heading": "Logic",
+            "body": [
+              "A statement p has a truth value. ¬p (not), p ∧ q (and), p ∨ q (or), p → q (if… then).",
+              "p → q is false only when p is true and q is false. Its contrapositive ¬q → ¬p is equivalent to it."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a class of 40, 25 study Physics, 20 study Chemistry and 8 study neither. How many study both?",
+          "steps": [
+            "Students studying at least one = 40 − 8 = 32.",
+            "32 = 25 + 20 − both, so both = 45 − 32 = 13."
+          ],
+          "answer": "13 students"
+        },
+        "key_points": [
+          "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "A set of n elements has 2ⁿ subsets.",
+          "p → q is equivalent to ¬q → ¬p."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many subsets has {a, b, c, d}?",
+          "options": [
+            "4",
+            "12",
+            "16",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "2ⁿ with n = 4.",
+          "explain": "2⁴ = 16."
+        },
+        {
+          "q": "If n(A) = 12, n(B) = 9, n(A ∩ B) = 4, find n(A ∪ B).",
+          "options": [
+            "13",
+            "17",
+            "21",
+            "25"
+          ],
+          "answer": 1,
+          "hint": "Add, then subtract the overlap.",
+          "explain": "12 + 9 − 4 = 17."
+        },
+        {
+          "q": "p → q is false when…",
+          "options": [
+            "p is true and q is false",
+            "p is false and q is true",
+            "both are true",
+            "both are false"
+          ],
+          "answer": 0,
+          "hint": "Only one case.",
+          "explain": "True premise, false conclusion."
+        },
+        {
+          "q": "The contrapositive of p → q is…",
+          "options": [
+            "q → p",
+            "¬p → ¬q",
+            "p ∧ q",
+            "¬q → ¬p"
+          ],
+          "answer": 3,
+          "hint": "Negate and swap.",
+          "explain": "¬q → ¬p."
+        },
+        {
+          "q": "p ∧ q is true when…",
+          "options": [
+            "both are false",
+            "p is false",
+            "both p and q are true",
+            "either is true"
+          ],
+          "answer": 2,
+          "hint": "“And”.",
+          "explain": "Only when both are true."
+        }
+      ]
     },
     {
       "code": "functions",
       "title": "Functions",
       "summary": "Domain, range, composite and inverse functions and their graphs.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A function maps every input in its domain to exactly one output.",
+        "sections": [
+          {
+            "heading": "Domain, range and types",
+            "body": [
+              "f: x ↦ 2x + 1. The domain is the set of inputs; the range is the set of outputs.",
+              "One-to-one (injective): different inputs give different outputs. Onto (surjective): every element of the codomain is reached."
+            ]
+          },
+          {
+            "heading": "Composite and inverse",
+            "body": [
+              "fg(x) = f(g(x)): apply g first.",
+              "To find f⁻¹: write y = f(x), make x the subject, then swap x and y. f⁻¹ exists only for one-to-one functions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "f(x) = 3x − 2 and g(x) = x². Find fg(2) and f⁻¹(x).",
+          "steps": [
+            "g(2) = 4, so fg(2) = f(4) = 12 − 2 = 10.",
+            "y = 3x − 2 ⇒ x = (y + 2)/3, so f⁻¹(x) = (x + 2)/3."
+          ],
+          "answer": "fg(2) = 10; f⁻¹(x) = (x + 2)/3"
+        },
+        "key_points": [
+          "fg(x) means apply g first, then f.",
+          "Swap x and y to find an inverse.",
+          "Only one-to-one functions have inverses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If f(x) = 2x + 5, f(3) =",
+          "options": [
+            "8",
+            "11",
+            "10",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "Substitute 3.",
+          "explain": "2(3) + 5 = 11."
+        },
+        {
+          "q": "If f(x) = x + 1 and g(x) = 2x, gf(3) =",
+          "options": [
+            "8",
+            "7",
+            "6",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "f first: f(3) = 4.",
+          "explain": "g(4) = 8."
+        },
+        {
+          "q": "The inverse of f(x) = (x − 4)/2 is…",
+          "options": [
+            "2x − 4",
+            "(x + 4)/2",
+            "x/2 + 4",
+            "2x + 4"
+          ],
+          "answer": 3,
+          "hint": "Make x the subject.",
+          "explain": "x = 2y + 4, so f⁻¹(x) = 2x + 4."
+        },
+        {
+          "q": "f(x) = x² on all real numbers is not one-to-one because…",
+          "options": [
+            "it is linear",
+            "f(0) = 0",
+            "f(2) = f(−2)",
+            "it has no range"
+          ],
+          "answer": 2,
+          "hint": "Two inputs, same output.",
+          "explain": "Both 2 and −2 give 4."
+        },
+        {
+          "q": "The set of all possible inputs of a function is its…",
+          "options": [
+            "Inverse",
+            "Domain",
+            "Range",
+            "Codomain image"
+          ],
+          "answer": 1,
+          "hint": "Inputs.",
+          "explain": "The domain."
+        }
+      ]
     },
     {
       "code": "polynomials",
       "title": "Polynomials",
       "summary": "Remainder and factor theorems, roots of polynomials and partial fractions.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A polynomial is a sum of terms axⁿ with whole-number powers; the remainder and factor theorems help us divide and factorise.",
+        "sections": [
+          {
+            "heading": "Remainder and factor theorems",
+            "body": [
+              "Remainder theorem: when P(x) is divided by (x − a), the remainder is P(a).",
+              "Factor theorem: (x − a) is a factor of P(x) if and only if P(a) = 0."
+            ]
+          },
+          {
+            "heading": "Roots of quadratics",
+            "body": [
+              "For ax² + bx + c = 0 with roots α, β: α + β = −b/a and αβ = c/a.",
+              "The discriminant b² − 4ac decides the roots: positive (two real), zero (equal), negative (no real roots)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Show that (x − 2) is a factor of P(x) = x³ − 3x² + 4 and find the other factors.",
+          "steps": [
+            "P(2) = 8 − 12 + 4 = 0, so (x − 2) is a factor.",
+            "Divide: P(x) = (x − 2)(x² − x − 2) = (x − 2)(x − 2)(x + 1)."
+          ],
+          "answer": "P(x) = (x − 2)²(x + 1)"
+        },
+        "key_points": [
+          "Remainder on dividing by (x − a) is P(a).",
+          "P(a) = 0 ⇔ (x − a) is a factor.",
+          "α + β = −b/a, αβ = c/a."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The remainder when x² + 3x − 1 is divided by (x − 2) is…",
+          "options": [
+            "7",
+            "11",
+            "1",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "Find P(2).",
+          "explain": "4 + 6 − 1 = 9."
+        },
+        {
+          "q": "(x + 1) is a factor of x³ + k. Find k.",
+          "options": [
+            "0",
+            "2",
+            "1",
+            "−1"
+          ],
+          "answer": 2,
+          "hint": "P(−1) = 0.",
+          "explain": "−1 + k = 0, so k = 1."
+        },
+        {
+          "q": "For 2x² − 6x + 3 = 0, the sum of the roots is…",
+          "options": [
+            "−6",
+            "3",
+            "−3",
+            "3/2"
+          ],
+          "answer": 1,
+          "hint": "−b/a.",
+          "explain": "6/2 = 3."
+        },
+        {
+          "q": "For x² − 5x + 6 = 0, the product of the roots is…",
+          "options": [
+            "6",
+            "5",
+            "−6",
+            "−5"
+          ],
+          "answer": 0,
+          "hint": "c/a.",
+          "explain": "6/1 = 6."
+        },
+        {
+          "q": "x² + 2x + 5 = 0 has…",
+          "options": [
+            "Two equal roots",
+            "Two real roots",
+            "One zero root",
+            "No real roots"
+          ],
+          "answer": 3,
+          "hint": "b² − 4ac = 4 − 20.",
+          "explain": "The discriminant −16 is negative."
+        }
+      ]
     },
     {
       "code": "matrices-and-determinants",
       "title": "Matrices and determinants",
       "summary": "Matrix operations, determinants, inverses and solving simultaneous equations.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A matrix is a rectangular array of numbers; determinants tell us whether a square matrix can be inverted.",
+        "sections": [
+          {
+            "heading": "Operations",
+            "body": [
+              "Add matrices of the same order entry by entry. Multiply AB when the columns of A equal the rows of B: row times column.",
+              "Matrix multiplication is generally not commutative: AB ≠ BA."
+            ]
+          },
+          {
+            "heading": "2 × 2 determinants and inverses",
+            "body": [
+              "For A = [a b; c d], det A = ad − bc. If det A ≠ 0, A⁻¹ = (1/det A)[d −b; −c a].",
+              "A matrix with determinant 0 is singular and has no inverse. Simultaneous equations can be solved with X = A⁻¹B."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the inverse of A = [3 1; 5 2].",
+          "steps": [
+            "det A = 3×2 − 1×5 = 1.",
+            "Swap a and d, change the signs of b and c: A⁻¹ = [2 −1; −5 3]."
+          ],
+          "answer": "A⁻¹ = [2 −1; −5 3]"
+        },
+        "key_points": [
+          "Multiply row by column.",
+          "det [a b; c d] = ad − bc.",
+          "A singular matrix (det 0) has no inverse."
+        ]
+      },
+      "practice": [
+        {
+          "q": "det [4 2; 3 5] =",
+          "options": [
+            "−14",
+            "14",
+            "26",
+            "22"
+          ],
+          "answer": 1,
+          "hint": "ad − bc.",
+          "explain": "20 − 6 = 14."
+        },
+        {
+          "q": "A 2×3 matrix times a 3×4 matrix gives a matrix of order…",
+          "options": [
+            "2×4",
+            "3×3",
+            "4×2",
+            "2×3"
+          ],
+          "answer": 0,
+          "hint": "Outer numbers.",
+          "explain": "Rows of the first, columns of the second."
+        },
+        {
+          "q": "[2 x; 4 6] is singular when x =",
+          "options": [
+            "2",
+            "4",
+            "12",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "Determinant 0.",
+          "explain": "12 − 4x = 0 ⇒ x = 3."
+        },
+        {
+          "q": "In general, matrix multiplication is…",
+          "options": [
+            "Undefined",
+            "Always zero",
+            "Not commutative",
+            "Commutative"
+          ],
+          "answer": 2,
+          "hint": "Order matters.",
+          "explain": "AB usually differs from BA."
+        },
+        {
+          "q": "The inverse of [1 0; 0 2] is…",
+          "options": [
+            "[0 1; 2 0]",
+            "[1 0; 0 ½]",
+            "[1 0; 0 2]",
+            "[2 0; 0 1]"
+          ],
+          "answer": 1,
+          "hint": "det = 2.",
+          "explain": "(1/2)[2 0; 0 1] = [1 0; 0 ½]."
+        }
+      ]
     },
     {
       "code": "vectors",
       "title": "Vectors",
       "summary": "Vectors in two dimensions, scalar product and applications to geometry.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A vector has magnitude and direction, written as a column or as xi + yj.",
+        "sections": [
+          {
+            "heading": "Magnitude and unit vectors",
+            "body": [
+              "For a = xi + yj, |a| = √(x² + y²). A unit vector in the direction of a is a/|a|.",
+              "Position vectors: AB = OB − OA."
+            ]
+          },
+          {
+            "heading": "Scalar (dot) product",
+            "body": [
+              "a · b = |a||b| cos θ = x₁x₂ + y₁y₂.",
+              "Two non-zero vectors are perpendicular when a · b = 0."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the angle between a = 3i + 4j and b = 4i + 3j.",
+          "steps": [
+            "a · b = 12 + 12 = 24; |a| = |b| = 5.",
+            "cos θ = 24/25 = 0.96, so θ ≈ 16.3°."
+          ],
+          "answer": "About 16.3°"
+        },
+        "key_points": [
+          "|xi + yj| = √(x² + y²).",
+          "AB = OB − OA.",
+          "a · b = 0 means perpendicular."
+        ]
+      },
+      "practice": [
+        {
+          "q": "|6i − 8j| =",
+          "options": [
+            "14",
+            "2",
+            "100",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "√(36 + 64).",
+          "explain": "√100 = 10."
+        },
+        {
+          "q": "OA = 2i + j and OB = 5i + 3j. AB =",
+          "options": [
+            "−3i − 2j",
+            "3i + 4j",
+            "3i + 2j",
+            "7i + 4j"
+          ],
+          "answer": 2,
+          "hint": "OB − OA.",
+          "explain": "(5 − 2)i + (3 − 1)j."
+        },
+        {
+          "q": "(2i + 3j) · (4i − j) =",
+          "options": [
+            "−3",
+            "5",
+            "11",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "x₁x₂ + y₁y₂.",
+          "explain": "8 − 3 = 5."
+        },
+        {
+          "q": "2i + kj is perpendicular to 3i − 6j when k =",
+          "options": [
+            "1",
+            "−1",
+            "2",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "Dot product 0.",
+          "explain": "6 − 6k = 0 ⇒ k = 1."
+        },
+        {
+          "q": "A unit vector has magnitude…",
+          "options": [
+            "0",
+            "any value",
+            "10",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "Unit.",
+          "explain": "Exactly 1."
+        }
+      ]
     },
     {
       "code": "calculus",
       "title": "Calculus",
       "summary": "Differentiation and integration with applications to rates, maxima and areas.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Calculus measures rates of change (differentiation) and accumulates quantities (integration).",
+        "sections": [
+          {
+            "heading": "Differentiation",
+            "body": [
+              "d/dx(xⁿ) = nxⁿ⁻¹. The derivative gives the gradient of a curve and rates of change.",
+              "Stationary points occur where dy/dx = 0; the second derivative tells a minimum (positive) from a maximum (negative)."
+            ]
+          },
+          {
+            "heading": "Integration",
+            "body": [
+              "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C, for n ≠ −1.",
+              "A definite integral ∫ₐᵇ f(x) dx gives the area under the curve between x = a and x = b (above the x-axis)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the minimum value of y = x² − 6x + 11.",
+          "steps": [
+            "dy/dx = 2x − 6 = 0 ⇒ x = 3.",
+            "d²y/dx² = 2 > 0, so it is a minimum; y = 9 − 18 + 11 = 2."
+          ],
+          "answer": "Minimum value 2 at x = 3"
+        },
+        "key_points": [
+          "d/dx(xⁿ) = nxⁿ⁻¹.",
+          "dy/dx = 0 at stationary points.",
+          "∫xⁿ dx = xⁿ⁺¹/(n + 1) + C."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If y = 4x³, dy/dx =",
+          "options": [
+            "12x²",
+            "4x²",
+            "12x³",
+            "x⁴"
+          ],
+          "answer": 0,
+          "hint": "Bring the power down.",
+          "explain": "3 × 4x² = 12x²."
+        },
+        {
+          "q": "The gradient of y = x² + 3x at x = 2 is…",
+          "options": [
+            "10",
+            "5",
+            "4",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "dy/dx = 2x + 3.",
+          "explain": "4 + 3 = 7."
+        },
+        {
+          "q": "∫ 6x² dx =",
+          "options": [
+            "6x³ + C",
+            "3x² + C",
+            "2x³ + C",
+            "12x + C"
+          ],
+          "answer": 2,
+          "hint": "Raise the power, divide.",
+          "explain": "6x³/3 = 2x³."
+        },
+        {
+          "q": "∫₀² 3x² dx =",
+          "options": [
+            "4",
+            "8",
+            "12",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "[x³] from 0 to 2.",
+          "explain": "8 − 0 = 8."
+        },
+        {
+          "q": "If d²y/dx² < 0 at a stationary point, it is a…",
+          "options": [
+            "Maximum",
+            "Minimum",
+            "Point of inflexion only",
+            "Root"
+          ],
+          "answer": 0,
+          "hint": "Curve bends down.",
+          "explain": "A maximum."
+        }
+      ]
     },
     {
       "code": "statics-and-dynamics",
       "title": "Statics and dynamics",
       "summary": "Forces in equilibrium, moments, motion in a straight line and Newton’s laws.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "Mechanics studies forces in balance (statics) and the motion they cause (dynamics).",
+        "sections": [
+          {
+            "heading": "Statics",
+            "body": [
+              "A particle is in equilibrium when the resultant force is zero: resolve forces horizontally and vertically.",
+              "Moments: moment = force × perpendicular distance. For a balanced body, clockwise moments = anticlockwise moments."
+            ]
+          },
+          {
+            "heading": "Dynamics",
+            "body": [
+              "Equations of motion for constant acceleration: v = u + at, s = ut + ½at², v² = u² + 2as.",
+              "Newton’s second law: F = ma. Momentum = mv, and it is conserved in collisions without external forces."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A car moving at 10 m/s accelerates at 2 m/s² for 5 s. Find its final speed and the distance covered.",
+          "steps": [
+            "v = u + at = 10 + 10 = 20 m/s.",
+            "s = ut + ½at² = 50 + 25 = 75 m."
+          ],
+          "answer": "20 m/s; 75 m"
+        },
+        "key_points": [
+          "Equilibrium: resultant force zero.",
+          "Clockwise moments = anticlockwise moments.",
+          "v = u + at, s = ut + ½at², v² = u² + 2as."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 4 kg body accelerates at 3 m/s². The resultant force is…",
+          "options": [
+            "12 N",
+            "7 N",
+            "1.33 N",
+            "0.75 N"
+          ],
+          "answer": 0,
+          "hint": "F = ma.",
+          "explain": "4 × 3 = 12 N."
+        },
+        {
+          "q": "A 20 N force acts 0.5 m from a pivot. Its moment is…",
+          "options": [
+            "40 Nm",
+            "20.5 Nm",
+            "0.025 Nm",
+            "10 Nm"
+          ],
+          "answer": 3,
+          "hint": "F × d.",
+          "explain": "20 × 0.5 = 10 Nm."
+        },
+        {
+          "q": "A body starts from rest and accelerates at 4 m/s² for 3 s. Distance =",
+          "options": [
+            "36 m",
+            "24 m",
+            "18 m",
+            "12 m"
+          ],
+          "answer": 2,
+          "hint": "s = ½at².",
+          "explain": "½ × 4 × 9 = 18 m."
+        },
+        {
+          "q": "Momentum of a 2 kg ball moving at 6 m/s is…",
+          "options": [
+            "36 kg m/s",
+            "12 kg m/s",
+            "3 kg m/s",
+            "8 kg m/s"
+          ],
+          "answer": 1,
+          "hint": "mv.",
+          "explain": "2 × 6 = 12."
+        },
+        {
+          "q": "A particle is in equilibrium when the resultant force is…",
+          "options": [
+            "Zero",
+            "Maximum",
+            "Equal to its weight",
+            "Upwards"
+          ],
+          "answer": 0,
+          "hint": "Balanced.",
+          "explain": "Zero."
+        }
+      ]
     },
     {
       "code": "probability-distributions",
       "title": "Probability distributions",
       "summary": "Binomial and normal distributions, permutations and combinations.",
-      "minutes": 30
+      "minutes": 30,
+      "lesson": {
+        "intro": "A probability distribution lists every outcome of a random variable with its probability.",
+        "sections": [
+          {
+            "heading": "Binomial distribution",
+            "body": [
+              "For n independent trials, each with success probability p: P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ.",
+              "Mean = np; variance = np(1 − p)."
+            ]
+          },
+          {
+            "heading": "Normal distribution",
+            "body": [
+              "A symmetric bell curve with mean μ and standard deviation σ. Standardise with z = (x − μ)/σ and use tables.",
+              "About 68% of values lie within 1σ of the mean, 95% within 2σ."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A fair coin is tossed 4 times. Find the probability of exactly 2 heads.",
+          "steps": [
+            "n = 4, r = 2, p = ½.",
+            "P = ⁴C₂(½)²(½)² = 6/16 = 3/8."
+          ],
+          "answer": "3/8"
+        },
+        "key_points": [
+          "P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ.",
+          "Binomial mean np, variance np(1 − p).",
+          "z = (x − μ)/σ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A binomial variable has n = 20, p = 0.3. Its mean is…",
+          "options": [
+            "0.3",
+            "6",
+            "14",
+            "4.2"
+          ],
+          "answer": 1,
+          "hint": "np.",
+          "explain": "20 × 0.3 = 6."
+        },
+        {
+          "q": "The variance of a binomial with n = 10, p = 0.5 is…",
+          "options": [
+            "2.5",
+            "5",
+            "0.25",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "np(1 − p).",
+          "explain": "10 × 0.5 × 0.5 = 2.5."
+        },
+        {
+          "q": "⁵C₂ =",
+          "options": [
+            "20",
+            "5",
+            "15",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "5!/(2!3!).",
+          "explain": "10."
+        },
+        {
+          "q": "Mean 60, σ = 5. The z-score of 70 is…",
+          "options": [
+            "10",
+            "−2",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "(x − μ)/σ.",
+          "explain": "10/5 = 2."
+        },
+        {
+          "q": "The normal distribution is…",
+          "options": [
+            "Flat",
+            "Symmetric about the mean",
+            "Skewed right",
+            "Only for whole numbers"
+          ],
+          "answer": 1,
+          "hint": "Bell-shaped.",
+          "explain": "Symmetric about μ."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

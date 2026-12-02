@@ -1,61 +1,484 @@
 {
   "slug": "networking",
   "title": "Computer Networking",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "how-data-travels",
       "title": "How data travels",
       "summary": "Packets, the OSI and TCP/IP models and how data travels.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Packets and layers",
+          "body": [
+            "Data is split into packets that travel separately and are reassembled. Models describe the layers: the TCP/IP model has application, transport, internet and link layers.",
+            "Bandwidth is how much data per second a link carries; latency is the delay."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Trace a web request",
+        "steps": [
+          "Draw the path from your phone to a website: Wi-Fi, router, ISP, internet, server.",
+          "Label which layer handles each step.",
+          "Run a speed test and note bandwidth and latency."
+        ],
+        "check": "A labelled diagram and measured bandwidth and latency."
+      },
+      "quiz": [
+        {
+          "q": "Data is sent across networks in small units called…",
+          "options": [
+            "Packets",
+            "Pixels",
+            "Pages",
+            "Ports"
+          ],
+          "answer": 0,
+          "explain": "Split and reassembled."
+        },
+        {
+          "q": "The delay before data arrives is…",
+          "options": [
+            "Voltage",
+            "Storage",
+            "Latency",
+            "Bandwidth"
+          ],
+          "answer": 2,
+          "explain": "Measured in ms."
+        },
+        {
+          "q": "HTTP works at which TCP/IP layer?",
+          "options": [
+            "Application",
+            "Link",
+            "Internet",
+            "Physical only"
+          ],
+          "answer": 0,
+          "explain": "Top layer."
+        }
+      ]
     },
     {
       "code": "network-devices",
       "title": "Network devices",
       "summary": "Hubs, switches, routers, access points and what each does.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "What each device does",
+          "body": [
+            "A switch connects devices on one local network using MAC addresses. A router connects different networks and forwards packets by IP address.",
+            "An access point provides Wi-Fi; a modem connects to the ISP; a firewall filters traffic."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Design a school lab network",
+        "steps": [
+          "Draw 20 computers, a switch, a router, an access point and the internet connection.",
+          "Label what each device does."
+        ],
+        "check": "A complete, labelled diagram with correct device roles."
+      },
+      "quiz": [
+        {
+          "q": "Which device connects different networks?",
+          "options": [
+            "Switch",
+            "Monitor",
+            "Keyboard",
+            "Router"
+          ],
+          "answer": 3,
+          "explain": "Routes between networks."
+        },
+        {
+          "q": "A switch forwards frames using…",
+          "options": [
+            "File names",
+            "MAC addresses",
+            "Email addresses",
+            "Phone numbers"
+          ],
+          "answer": 1,
+          "explain": "Layer 2."
+        },
+        {
+          "q": "Wi-Fi is provided by an…",
+          "options": [
+            "Printer",
+            "Hard drive",
+            "Speaker",
+            "Access point"
+          ],
+          "answer": 3,
+          "explain": "Wireless link."
+        }
+      ]
     },
     {
       "code": "ip-addressing-and-subnetting",
       "title": "IP addressing and subnetting",
       "summary": "IPv4 addresses, subnet masks and subnetting practice.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Addresses and subnets",
+          "body": [
+            "An IPv4 address has 32 bits written as four numbers (192.168.1.10). The subnet mask (/24 = 255.255.255.0) splits network and host parts.",
+            "A /24 network has 256 addresses and 254 usable hosts. Private ranges: 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16. IPv6 uses 128 bits."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Plan the addresses",
+        "steps": [
+          "Give the lab network 192.168.10.0/24.",
+          "Reserve .1 for the router and .2–.20 for printers.",
+          "Assign the rest to computers and say how many are left."
+        ],
+        "check": "A correct address plan with counts of used and free hosts."
+      },
+      "quiz": [
+        {
+          "q": "How many usable host addresses are in a /24 network?",
+          "options": [
+            "254",
+            "256",
+            "255",
+            "24"
+          ],
+          "answer": 0,
+          "explain": "Minus network and broadcast."
+        },
+        {
+          "q": "Which is a private IP address?",
+          "options": [
+            "41.58.1.1",
+            "1.1.1.1",
+            "192.168.1.5",
+            "8.8.8.8"
+          ],
+          "answer": 2,
+          "explain": "192.168.0.0/16."
+        },
+        {
+          "q": "An IPv4 address has how many bits?",
+          "options": [
+            "32",
+            "64",
+            "128",
+            "16"
+          ],
+          "answer": 0,
+          "explain": "Four 8-bit numbers."
+        }
+      ]
     },
     {
       "code": "switching-and-routing",
       "title": "Switching and routing",
       "summary": "How switches forward frames and routers choose paths.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Finding the way",
+          "body": [
+            "Switches learn which MAC address is on which port. Routers use routing tables to choose the next hop for each destination network.",
+            "The default gateway is the router a device sends traffic to when the destination is outside its own network."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Read a routing table",
+        "steps": [
+          "Study the sample routing table.",
+          "For four destination addresses, write the next hop.",
+          "Identify the default route."
+        ],
+        "check": "Correct next hops for all four destinations and the default route identified."
+      },
+      "quiz": [
+        {
+          "q": "The router a device uses to leave its own network is the…",
+          "options": [
+            "Access point",
+            "Default gateway",
+            "DNS server",
+            "Switch"
+          ],
+          "answer": 1,
+          "explain": "Way out."
+        },
+        {
+          "q": "Routers choose paths using…",
+          "options": [
+            "Font tables",
+            "Spreadsheets",
+            "Passwords",
+            "Routing tables"
+          ],
+          "answer": 3,
+          "explain": "Next hop."
+        },
+        {
+          "q": "A switch learns…",
+          "options": [
+            "Battery levels",
+            "Which MAC address is on which port",
+            "Users’ passwords",
+            "Website content"
+          ],
+          "answer": 1,
+          "explain": "MAC table."
+        }
+      ]
     },
     {
       "code": "wi-fi-and-wireless-security",
       "title": "Wi-Fi and wireless security",
       "summary": "Wireless standards, coverage and securing Wi-Fi.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Secure wireless",
+          "body": [
+            "Use WPA3 (or WPA2 at least) with a strong passphrase. Change default router passwords and keep firmware updated.",
+            "Guest networks keep visitors away from school or home devices. Wireless signals are weakened by walls and interference."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Secure the router",
+        "steps": [
+          "Using the practice router screen, change the admin password.",
+          "Set WPA3 with a long passphrase.",
+          "Create a guest network."
+        ],
+        "check": "Admin password changed, WPA3 set and a guest network created."
+      },
+      "quiz": [
+        {
+          "q": "The most secure common Wi-Fi standard is…",
+          "options": [
+            "WEP",
+            "Open network",
+            "WPS PIN only",
+            "WPA3"
+          ],
+          "answer": 3,
+          "explain": "Newest."
+        },
+        {
+          "q": "Why change the router’s default password?",
+          "options": [
+            "It is not needed",
+            "Defaults are publicly known",
+            "It speeds up Wi-Fi",
+            "It changes the colour"
+          ],
+          "answer": 1,
+          "explain": "Attackers know defaults."
+        },
+        {
+          "q": "A guest network…",
+          "options": [
+            "Is faster for everyone",
+            "Removes security",
+            "Needs no password ever",
+            "Separates visitors from your devices"
+          ],
+          "answer": 3,
+          "explain": "Isolation."
+        }
+      ]
     },
     {
       "code": "dns-dhcp-and-web-services",
       "title": "DNS, DHCP and web services",
       "summary": "How DNS, DHCP and web servers make the internet usable.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Names and automatic addresses",
+          "body": [
+            "DNS turns names (iqskool.com) into IP addresses. DHCP gives devices an IP address, mask, gateway and DNS server automatically.",
+            "Web services use HTTP/HTTPS; email uses SMTP to send and IMAP to read."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Look it up",
+        "steps": [
+          "Use nslookup or dig to find the IP of three websites.",
+          "Check your device’s DHCP-assigned address and gateway.",
+          "Explain what happens if DNS fails."
+        ],
+        "check": "Three lookups, your network settings and a clear explanation."
+      },
+      "quiz": [
+        {
+          "q": "DNS translates…",
+          "options": [
+            "Text into sound",
+            "Names into IP addresses",
+            "IP addresses into passwords",
+            "Files into images"
+          ],
+          "answer": 1,
+          "explain": "Phone book of the internet."
+        },
+        {
+          "q": "Which service gives devices an IP address automatically?",
+          "options": [
+            "DNS",
+            "SMTP",
+            "FTP",
+            "DHCP"
+          ],
+          "answer": 3,
+          "explain": "Dynamic configuration."
+        },
+        {
+          "q": "Email is sent using…",
+          "options": [
+            "ARP",
+            "SMTP",
+            "DHCP",
+            "DNS"
+          ],
+          "answer": 1,
+          "explain": "Simple Mail Transfer Protocol."
+        }
+      ]
     },
     {
       "code": "troubleshooting-tools",
       "title": "Troubleshooting tools",
       "summary": "Ping, traceroute and other tools to find and fix faults.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Finding faults",
+          "body": [
+            "Work bottom-up: cable or Wi-Fi, IP settings, gateway, DNS, then the application.",
+            "Tools: ping (is it reachable?), traceroute/tracert (which path?), ipconfig/ip addr (my settings), nslookup (does the name resolve?)."
+          ],
+          "code": "ping 192.168.1.1\ntracert iqskool.com\nipconfig /all\nnslookup iqskool.com"
+        }
+      ],
+      "challenge": {
+        "title": "Fix the broken lab PC",
+        "steps": [
+          "Follow the scenario: the PC cannot open websites.",
+          "Run each tool in order and record the result.",
+          "State the fault and the fix."
+        ],
+        "check": "A step-by-step log that identifies the fault and the fix."
+      },
+      "quiz": [
+        {
+          "q": "Which tool checks if a host is reachable?",
+          "options": [
+            "paint",
+            "ping",
+            "nslookup",
+            "notepad"
+          ],
+          "answer": 1,
+          "explain": "Echo request."
+        },
+        {
+          "q": "If ping 8.8.8.8 works but websites by name fail, the problem is likely…",
+          "options": [
+            "The cable",
+            "The monitor",
+            "The keyboard",
+            "DNS"
+          ],
+          "answer": 3,
+          "explain": "Names do not resolve."
+        },
+        {
+          "q": "traceroute shows…",
+          "options": [
+            "Battery health",
+            "The path packets take",
+            "Your password",
+            "Disk space"
+          ],
+          "answer": 1,
+          "explain": "Hop by hop."
+        }
+      ]
     },
     {
       "code": "network-security-basics",
       "title": "Network security basics",
       "summary": "Firewalls, segmentation and protecting a small network.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Protecting the network",
+          "body": [
+            "Layers of defence: firewalls, strong Wi-Fi security, updates, least privilege, network segmentation (separate staff, student and guest networks) and monitoring.",
+            "Common attacks: denial of service, man-in-the-middle on open Wi-Fi, and malware spreading across flat networks."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Secure the school network",
+        "steps": [
+          "Split the network into staff, student and guest segments.",
+          "Write three firewall rules between them.",
+          "List two monitoring checks to run weekly."
+        ],
+        "check": "A segmented design, three sensible rules and two monitoring checks."
+      },
+      "quiz": [
+        {
+          "q": "Splitting a network into separate parts is…",
+          "options": [
+            "Compression",
+            "Encryption",
+            "Compilation",
+            "Segmentation"
+          ],
+          "answer": 3,
+          "explain": "Limits spread."
+        },
+        {
+          "q": "A man-in-the-middle attack is most likely on…",
+          "options": [
+            "A locked drawer",
+            "Open public Wi-Fi",
+            "A switched-off laptop",
+            "A printed page"
+          ],
+          "answer": 1,
+          "explain": "Unencrypted traffic."
+        },
+        {
+          "q": "Giving users only the access they need is…",
+          "options": [
+            "Full access",
+            "Open policy",
+            "Guest mode",
+            "Least privilege"
+          ],
+          "answer": 3,
+          "explain": "Minimal rights."
+        }
+      ]
     }
   ]
 }
