@@ -40,7 +40,8 @@
 | [PL-032](#pl-032) | ensure direct subscription for all plans is still available for regular smartkids that are not interested in e | 2026-12-02 14:46 | 6 |
 | [PL-033](#pl-033) | yes, update the PR description . Then ensure you add more courses and subjects for the content scope to increa | 2026-12-02 18:10 | 1 |
 | [PL-034](#pl-034) | Add the simple list of the course and subjects to the progress md file then ensure there is a sample quick log | 2026-12-02 18:25 | 2 |
-| [PL-035](#pl-035) | Now write out the progress doc content here | 2026-12-02 18:39 | 0 |
+| [PL-035](#pl-035) | Now write out the progress doc content here | 2026-12-02 18:39 | 3 |
+| [PL-036](#pl-036) | add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make | 2026-12-02 18:47 | 0 |
 
 ---
 
@@ -3046,9 +3047,7 @@ Pushed. I'll write the reply and record it in the feedback file when the accessi
 
 > Now write out the progress doc content here
 
-_No finished reply recorded._
-
-### Reply · 2026-12-02 18:40 UTC
+### Reply · 2026-12-02 18:39 UTC
 
 Here is the full content of `docs/progress.md` as pushed to the branch:
 
@@ -3241,3 +3240,61 @@ These work on local and staging machines only; production never has them.
     - **No Paystack key:** the local test checkout opens; choose "Payment succeeds".
     - **Paystack TEST key** (`PAYSTACK_SECRET=sk_test_…`): the real Paystack test checkout opens. Test card: 4084 0840 8408 4081, any future expiry, CVV 408, PIN 0000, OTP 123456.
   - **After paying:** the child has Pro and moves to the IQSkool Pro class for their level. Paying again extends the plan.
+
+### Reply after a CI or GitHub notice · 2026-12-02 18:45 UTC
+
+CI passed on GitHub for the content commit (e83105f), which added the Middle School and High School subjects, the two TechKids courses and the mock fix. The newer commits are still in CI. The local accessibility check, now including the demo sign-in page, is still running; it has no failures so far.
+
+### Reply after a CI or GitHub notice · 2026-12-02 18:47 UTC
+
+The demo sign-in and Paystack demo work is finished, and every check passed locally:
+- **Accessibility:** 564 page views, now including `/dev/login`.
+- **Other checks:** PHPUnit (781 tests), the PHP journeys (including the new demo sign-in and Paystack checks), Playwright (17 runs), smoke tests (75 URLs), and the architecture, lint and generated-doc checks.
+
+Everything is pushed. CI passed on GitHub for the earlier content commit; the run for the latest commits is still going.
+
+---
+
+## PL-036
+
+**Prompt** (2026-12-02 18:47 UTC):
+
+> add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make league tournament a major feature for weekly tournament
+
+_No finished reply recorded._
+
+### Reply · 2026-12-02 19:15 UTC
+
+All three parts are done and pushed in commit `76ffcdb` on PR #1.
+
+**1. More High School subjects and the rest of the Pro courses**
+- **High School:** five more subjects are complete: Physics, Chemistry, Economics, Government and Computer Science. Each topic has a lesson with a worked example and 5 practice questions with hints. That makes 9 of 14 High School subjects, and 25 complete subjects with 850 practice questions overall.
+- **TechKids:** Business Development, Media Production and Project Management are complete, so **all 11 Pro courses** are now complete.
+- **Mocks:** WAEC and NECO mocks now have 90 questions and JAMB 80, drawn from the new subjects.
+
+**2. "Scrabble" in MindGames: delivered as Word Grid.** I can't copy Scrabble itself (its name, board, premium squares and tile values belong to its owners), so I built **Word Grid**, IQSkool's own word board game of the same kind, at `/play/wordgrid` (Pro).
+- **Board:** 11 × 11, with no premium squares. Letter values and the tile mix are IQSkool's own.
+- **Play:** build words across or down from a rack of 7 tiles, connecting to the words already on the board.
+- **Checks:** the server checks every word, including any formed sideways, against IQSkool's reviewed word list, and says why a move is refused.
+- **Game:** 8 turns, with a +15 bonus for using all 7 tiles.
+- **Practice and Cup:** practice is unlimited. Each week there is also one **cup board**: the same tiles for everyone in an age group, played once.
+
+**3. Weekly tournaments as a major feature: the Weekly Cup** (`/play/tournaments`)
+- **Events:** each week, each age group competes in three events: the Q-Maths sprint, the Word Grid cup board and chess puzzles solved that week.
+- **Scoring:** event scores are capped so no single game decides the Cup. Combined standings show first names only, and ages 5–7 see only their own points.
+- **Close:** on Monday the week closes, nightly and whenever the page is opened. The top three win **gold, silver and bronze** with 150, 100 or 50 bonus XP, and the podium and past results are kept.
+- **Placement:** it sits next to the Olympiad as a lead feature on the MindGames hub and in the menu. XP leagues stay alongside it.
+- **Reuse:** the Cup uses the existing sprint and puzzles rather than new copies of them, and Word Grid uses the same word list as word tiles (efficiency note F-35).
+- **New migrations:** 212–214.
+
+**Verified locally:**
+- 788 PHPUnit tests pass, including new Word Grid rule tests. Two older tests used Physics as an example of a subject with no lessons, so they now use Geography.
+- **Journeys:** all sections pass, including the new §36: a practice game, legal and refused moves, the cup board, standings, and closing a week with awards.
+- **Browser checks:** 17 Playwright runs, 75 smoke URLs, and accessibility across 567 page views, now including Word Grid.
+- The architecture check, lint, content validation and every generated-doc check pass.
+
+**Docs updated:** progress.md (the list and the numbers), a0_dev, README, the launch checklist, remaining work, the SaaS review, the changelog, the efficiency note, and PROMPT_LOG PL-036.
+
+**Still to do:**
+- **Content:** 5 High School subjects (Further Maths, Literature, Geography, Agricultural Science, Accounting) and 12 TechKids courses for younger tiers.
+- **PR description:** its counts are now out of date. Say the word and I'll update it.
