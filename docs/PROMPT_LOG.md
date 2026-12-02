@@ -342,7 +342,7 @@
 - PHPUnit with a new unit test and the join page test.
 - A 30-check eTutor journey section (§33).
 - Playwright: 17 runs, including the new eTutor journey.
-- Smoke tests, accessibility, the architecture check, lint and every generated-doc check.
+- Smoke tests, accessibility (561 page views, now including the eTutor pages), the architecture check, lint and every generated-doc check.
 - Migrations 203–211 and the demo seed applied to both databases.
 
 #### PL-030 — Module summary saved as progress.md

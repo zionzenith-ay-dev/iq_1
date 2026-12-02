@@ -35,7 +35,8 @@
 | [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 5 |
 | [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 4 |
 | [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 1 |
-| [PL-030](#pl-030) | Now put this output in an md file as progress.md | 2026-12-02 08:27 | 0 |
+| [PL-030](#pl-030) | Now put this output in an md file as progress.md | 2026-12-02 08:27 | 2 |
+| [PL-031](#pl-031) | Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard | 2026-12-02 08:32 | 2 |
 
 ---
 
@@ -2847,9 +2848,7 @@ Seven modules, from the content plan in `docs/content-tracker.md` and the subjec
 
 > Now put this output in an md file as progress.md
 
-_No finished reply recorded._
-
-### Reply · 2026-12-02 08:28 UTC
+### Reply · 2026-12-02 08:27 UTC
 
 I saved the module summary as [docs/progress.md](docs/progress.md) and pushed it to the branch.
 
@@ -2857,3 +2856,66 @@ I saved the module summary as [docs/progress.md](docs/progress.md) and pushed it
 - **Linked from:** row 14 of the progress index in `docs/progress-tracking.md`, so it can be found from there.
 - **Not generated:** unlike the content tracker, this page is written by hand. Its figures need updating when content is added.
 - **Checks:** the file plan, the 7 generated-doc checks, the docs tests and lint all pass.
+
+### Reply after a CI or GitHub notice · 2026-12-02 08:28 UTC
+
+CI passed on GitHub for commit 93993a1, which includes the new StudyMate and TechKids content and the 50-question BECE mock. That covers lint, PHPUnit with smoke and browser tests, and static analysis. CI for the latest commit (9cd410b, which adds `docs/progress.md`) is still running.
+
+---
+
+## PL-031
+
+**Prompt** (2026-12-02 08:32 UTC):
+
+> Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard them into any of the plans to use the study mate and other features. Then add a live classroom mgt feature to handle each eTutors lesson per month @ direct etutoring subscription.
+
+### Reply after a CI or GitHub notice · 2026-12-02 08:42 UTC
+
+The commit is in place. I'll push once the background accessibility check reports.
+
+### Reply after a CI or GitHub notice · 2026-12-02 08:42 UTC
+
+The accessibility check is now running on its own with the eTutor pages included. I'll push when it finishes.
+
+### Reply · 2026-12-02 13:05 UTC
+
+eTutor is now part of EdNet: educators can share sign-up links, sell their own live classes and run each class's lessons month by month. All local checks pass, and it is pushed to the branch.
+
+**1. Registration links**
+- **Making links:** teachers and tutors get a new eTutor section (`/teach/etutor`). A link can suggest a plan or point to one of the educator's classes, and can be limited by number of joins or by days. The educator can switch it off.
+- **Joining:** the link opens `/etutor/join`. Visitors sign up as a parent or as a student aged 13–18, or sign in. They choose which child (or themself) joins, then go straight to checkout for the suggested plan or class.
+  - Under-13s join through a parent's account, as everywhere else.
+  - A 13–17-year-old can join; their parent is asked to pay.
+- **What the educator sees:** their students' progress, through the same consent rules as a tutor with a booking. The family or the educator can end the link at any time.
+- **Referral share:** the first link an account comes through counts as its referral. Plans that family buys in its first year earn the educator 10%.
+
+**2. Direct eTutoring classes**
+- **Setting up a class:** the educator sets a monthly price, a number of live lessons a month, a lesson length, a class size and a meeting room link.
+- **Paying:** families prepay 1, 3 or 6 months through the existing checkout. The platform keeps 15%.
+- **Safeguarding first:** a class can only open to families once the educator has completed the Safeguarding Essentials course.
+
+**3. Live classroom, month by month** (`/teach/etutor/classroom`)
+- **Month view:** each class shows its lessons promised, scheduled and delivered.
+- **Scheduling:** the educator can never schedule more lessons in a month than the class promises; cancelling a lesson frees its slot. Families are told about new and cancelled lessons.
+- **Running a lesson:**
+  - The educator starts it, and families get a Join button while it is live. The time each learner joins is recorded.
+  - The educator marks attendance and completes the lesson with notes and homework, which families see.
+- **Monthly payouts:** on the 1st (automatically, or from Finance → Payouts), each educator is paid only for the lessons delivered that month. Any lessons not delivered are listed for finance as owed back to the family. The run is safe to repeat.
+
+**Checks:** all passed locally:
+- PHPUnit (779 tests, including new unit and join-page tests)
+- the PHP journeys, including a new eTutor section with 30 checks
+- Playwright (17 runs, including a new eTutor browser journey)
+- smoke tests (75 URLs)
+- accessibility (561 page views, now including the eTutor pages)
+- the architecture check, lint and all 7 generated-doc checks
+
+There are 9 new migrations (203–211), applied to both local databases. A demo seed adds a sample class and link: try `/etutor/join?code=DEMETUTRKS`.
+
+**Decisions for you** (recorded as D-22):
+- Are the 15% platform fee and the 10% referral share for a family's first year right?
+- Should lessons an educator doesn't deliver be refunded to the family or credited to them? Today they are only listed for finance.
+
+**Not built yet:** lessons happen in the educator's own meeting link. A built-in video room needs the realtime server, which is a later step. Payout transfers to educators also come later, together with the existing tutor payouts.
+
+The PR description doesn't mention eTutor yet; I can update it if you'd like.
