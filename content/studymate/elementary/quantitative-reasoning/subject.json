@@ -2,7 +2,7 @@
   "level": "elementary",
   "subject": "quantitative-reasoning",
   "title": "Quantitative Reasoning",
-  "status": "outline",
+  "status": "full",
   "summary": "Number patterns, missing numbers, analogies and shape puzzles — the reasoning skills tested in Common Entrance and school placement tests.",
   "outcomes": [
     "Spot and continue number and shape patterns",
@@ -14,42 +14,505 @@
     "School placement tests"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "number-patterns",
       "title": "Number patterns",
       "summary": "Find the rule in a number sequence and work out the next numbers.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A number pattern follows a rule. Find the rule, then use it to get the next numbers.",
+        "sections": [
+          {
+            "heading": "Finding the rule",
+            "body": [
+              "Look at the gap between each number and the next. 3, 7, 11, 15: each time add 4, so the next is 19.",
+              "Some patterns multiply: 2, 4, 8, 16 doubles each time, so the next is 32."
+            ]
+          },
+          {
+            "heading": "Patterns that change",
+            "body": [
+              "Sometimes the gap grows: 1, 2, 4, 7, 11 adds 1, then 2, then 3, then 4, so next add 5 to get 16."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What comes next: 5, 10, 20, 40, …?",
+          "steps": [
+            "10 ÷ 5 = 2, 20 ÷ 10 = 2: each number is doubled.",
+            "40 × 2 = 80."
+          ],
+          "answer": "80"
+        },
+        "key_points": [
+          "Check the differences first.",
+          "If differences do not match, try multiplying or dividing.",
+          "Check your rule works for every number."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What comes next: 2, 5, 8, 11, …?",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "How much is added each time?",
+          "explain": "Add 3 each time: 11 + 3 = 14."
+        },
+        {
+          "q": "What comes next: 3, 6, 12, 24, …?",
+          "options": [
+            "36",
+            "48",
+            "30",
+            "27"
+          ],
+          "answer": 1,
+          "hint": "Is it adding or doubling?",
+          "explain": "Each number doubles: 24 × 2 = 48."
+        },
+        {
+          "q": "What comes next: 50, 45, 40, 35, …?",
+          "options": [
+            "25",
+            "30",
+            "32",
+            "20"
+          ],
+          "answer": 1,
+          "hint": "The numbers are getting smaller.",
+          "explain": "Subtract 5: 35 − 5 = 30."
+        },
+        {
+          "q": "What comes next: 1, 3, 6, 10, …?",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Look at the gaps: 2, 3, 4, …",
+          "explain": "Add 5 next: 10 + 5 = 15."
+        },
+        {
+          "q": "What comes next: 81, 27, 9, 3, …?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Each number is a part of the one before.",
+          "explain": "Divide by 3: 3 ÷ 3 = 1."
+        }
+      ]
     },
     {
       "code": "missing-numbers",
       "title": "Missing numbers",
       "summary": "Find the missing number in boxes, grids and number sentences.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A missing-number question hides one number. Use the numbers you know and the opposite operation to find it.",
+        "sections": [
+          {
+            "heading": "Number sentences",
+            "body": [
+              "In 7 + ? = 15, take 7 from 15: the missing number is 8.",
+              "In ? × 6 = 42, divide: 42 ÷ 6 = 7."
+            ]
+          },
+          {
+            "heading": "Grids",
+            "body": [
+              "In a grid, each row or column often follows the same rule. Work out the rule from a complete row, then use it on the row with the gap."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the missing number: 36 ÷ ? = 4",
+          "steps": [
+            "Division asks how many groups: 36 shared into some groups gives 4 in each.",
+            "36 ÷ 4 = 9."
+          ],
+          "answer": "9"
+        },
+        "key_points": [
+          "Use the opposite operation: + ↔ −, × ↔ ÷.",
+          "Check by putting your answer back in.",
+          "In grids, find the rule from a full row first."
+        ]
+      },
+      "practice": [
+        {
+          "q": "15 + ? = 32",
+          "options": [
+            "15",
+            "17",
+            "18",
+            "47"
+          ],
+          "answer": 1,
+          "hint": "Take 15 from 32.",
+          "explain": "32 − 15 = 17."
+        },
+        {
+          "q": "? − 9 = 14",
+          "options": [
+            "5",
+            "23",
+            "21",
+            "24"
+          ],
+          "answer": 1,
+          "hint": "Add 9 to 14.",
+          "explain": "14 + 9 = 23."
+        },
+        {
+          "q": "8 × ? = 56",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "Divide 56 by 8.",
+          "explain": "56 ÷ 8 = 7."
+        },
+        {
+          "q": "A row reads 3, 6, 9. Another row reads 5, 10, ?. Using the same rule, find ?",
+          "options": [
+            "12",
+            "15",
+            "20",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "In the first row, how does each number compare with the first?",
+          "explain": "The rows go 1×, 2×, 3× the first number: 3 × 5 = 15."
+        },
+        {
+          "q": "? ÷ 5 = 12",
+          "options": [
+            "60",
+            "17",
+            "7",
+            "55"
+          ],
+          "answer": 0,
+          "hint": "Multiply 12 by 5.",
+          "explain": "12 × 5 = 60."
+        }
+      ]
     },
     {
       "code": "number-analogies",
       "title": "Number analogies",
       "summary": "Spot how one pair of numbers is related and apply the same rule to a new pair.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "In a number analogy, one pair follows a rule. Use the same rule on the second pair.",
+        "sections": [
+          {
+            "heading": "Reading an analogy",
+            "body": [
+              "3 : 9 as 5 : ? means \"3 goes to 9 in the same way as 5 goes to ?\".",
+              "Test rules: 3 + 6 = 9 gives 5 + 6 = 11; 3 × 3 = 9 gives 5 × 3 = 15. Check the options to see which rule the question wants."
+            ]
+          },
+          {
+            "heading": "Square numbers",
+            "body": [
+              "A number times itself is a square: 4 → 16, 6 → 36. Many analogies use squares."
+            ]
+          }
+        ],
+        "example": {
+          "question": "2 : 8 as 4 : ?  (multiply rule)",
+          "steps": [
+            "2 × 4 = 8, so the rule is \"multiply by 4\".",
+            "4 × 4 = 16."
+          ],
+          "answer": "16"
+        },
+        "key_points": [
+          "Find a rule that turns the first number into the second.",
+          "Try add, multiply, and square.",
+          "Apply exactly the same rule to the new pair."
+        ]
+      },
+      "practice": [
+        {
+          "q": "4 : 8 as 7 : ?",
+          "options": [
+            "11",
+            "14",
+            "12",
+            "49"
+          ],
+          "answer": 1,
+          "hint": "How does 4 become 8?",
+          "explain": "4 × 2 = 8, so 7 × 2 = 14."
+        },
+        {
+          "q": "5 : 25 as 6 : ?",
+          "options": [
+            "30",
+            "36",
+            "12",
+            "31"
+          ],
+          "answer": 1,
+          "hint": "Is 25 a square?",
+          "explain": "5 × 5 = 25, so 6 × 6 = 36."
+        },
+        {
+          "q": "10 : 7 as 20 : ?",
+          "options": [
+            "17",
+            "14",
+            "27",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "How do you get from 10 to 7?",
+          "explain": "10 − 3 = 7, so 20 − 3 = 17."
+        },
+        {
+          "q": "12 : 4 as 27 : ?",
+          "options": [
+            "9",
+            "8",
+            "24",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "Try dividing.",
+          "explain": "12 ÷ 3 = 4, so 27 ÷ 3 = 9."
+        },
+        {
+          "q": "3 : 10 as 5 : ?",
+          "options": [
+            "12",
+            "16",
+            "15",
+            "25"
+          ],
+          "answer": 1,
+          "hint": "Try \"multiply then add\".",
+          "explain": "3 × 3 + 1 = 10, so 5 × 3 + 1 = 16."
+        }
+      ]
     },
     {
       "code": "simple-operations-puzzles",
       "title": "Simple operations puzzles",
       "summary": "Solve puzzles that combine adding, subtracting, multiplying and dividing.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Operation puzzles mix +, −, × and ÷. Do them in the right order and work carefully.",
+        "sections": [
+          {
+            "heading": "Order of operations",
+            "body": [
+              "Do brackets first, then × and ÷, then + and −. 2 + 3 × 4 = 2 + 12 = 14, not 20."
+            ]
+          },
+          {
+            "heading": "Symbol puzzles",
+            "body": [
+              "If ★ means \"double and add 1\", then 3 ★ = 3 × 2 + 1 = 7.",
+              "If △ + △ = 12, each △ is 6. Use what you find to solve the next line."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If ■ + ■ + ■ = 18 and ■ + ● = 10, what is ●?",
+          "steps": [
+            "Three equal squares make 18, so ■ = 6.",
+            "6 + ● = 10, so ● = 4."
+          ],
+          "answer": "4"
+        },
+        "key_points": [
+          "Brackets, then × ÷, then + −.",
+          "Solve one symbol at a time.",
+          "Check your answer in every line."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is 4 + 6 × 2?",
+          "options": [
+            "20",
+            "16",
+            "14",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "Multiply before adding.",
+          "explain": "6 × 2 = 12, then 4 + 12 = 16."
+        },
+        {
+          "q": "What is (4 + 6) × 2?",
+          "options": [
+            "20",
+            "16",
+            "14",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Brackets first.",
+          "explain": "4 + 6 = 10, then 10 × 2 = 20."
+        },
+        {
+          "q": "If ▲ + ▲ = 14, what is ▲?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "28"
+          ],
+          "answer": 1,
+          "hint": "Two equal numbers make 14.",
+          "explain": "14 ÷ 2 = 7."
+        },
+        {
+          "q": "If ✿ means \"multiply by 3 then take 2\", what is 5 ✿?",
+          "options": [
+            "13",
+            "15",
+            "17",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "5 × 3 first.",
+          "explain": "5 × 3 = 15, 15 − 2 = 13."
+        },
+        {
+          "q": "20 − 12 ÷ 4 = ?",
+          "options": [
+            "2",
+            "17",
+            "8",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "Divide before subtracting.",
+          "explain": "12 ÷ 4 = 3, 20 − 3 = 17."
+        }
+      ]
     },
     {
       "code": "shape-patterns",
       "title": "Shape patterns",
       "summary": "Continue and complete patterns of shapes that turn, grow or repeat.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Shape patterns change in a regular way: they repeat, turn, grow or change colour.",
+        "sections": [
+          {
+            "heading": "Repeating and growing",
+            "body": [
+              "Circle, square, circle, square… repeats every two shapes.",
+              "A growing pattern adds the same amount each time: 1 dot, 3 dots, 5 dots, 7 dots."
+            ]
+          },
+          {
+            "heading": "Turning shapes",
+            "body": [
+              "An arrow may turn a quarter turn clockwise each time: up, right, down, left, then up again."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An arrow points up, then right, then down. Where does it point next?",
+          "steps": [
+            "Each step is a quarter turn clockwise.",
+            "After down comes left."
+          ],
+          "answer": "Left"
+        },
+        "key_points": [
+          "Find what changes: shape, number, colour or direction.",
+          "Repeating patterns have a unit that repeats.",
+          "A quarter turn clockwise: up → right → down → left."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Triangle, circle, triangle, circle, … What comes next?",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Star"
+          ],
+          "answer": 1,
+          "hint": "The pattern repeats every two.",
+          "explain": "After circle comes triangle."
+        },
+        {
+          "q": "A pattern has 2, 4, 6, 8 squares. How many in the next picture?",
+          "options": [
+            "9",
+            "10",
+            "12",
+            "16"
+          ],
+          "answer": 1,
+          "hint": "How many are added each time?",
+          "explain": "Add 2 each time: 8 + 2 = 10."
+        },
+        {
+          "q": "An arrow points left, then up, then right. Where next (quarter turn clockwise)?",
+          "options": [
+            "Left",
+            "Up",
+            "Down",
+            "Right"
+          ],
+          "answer": 2,
+          "hint": "Turn like a clock’s hands.",
+          "explain": "After right, a clockwise quarter turn points down."
+        },
+        {
+          "q": "Red, red, blue, red, red, blue, red, … What comes next?",
+          "options": [
+            "Blue",
+            "Red",
+            "Green",
+            "Yellow"
+          ],
+          "answer": 1,
+          "hint": "The unit is red, red, blue.",
+          "explain": "The unit restarts: red, red, blue, red, red…"
+        },
+        {
+          "q": "A shape has 3 sides, then 4, then 5. How many sides next?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "One side is added each time.",
+          "explain": "Triangle, square, pentagon, then hexagon (6)."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

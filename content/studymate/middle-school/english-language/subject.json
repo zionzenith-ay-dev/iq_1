@@ -2,7 +2,7 @@
   "level": "middle-school",
   "subject": "english-language",
   "title": "English Language",
-  "status": "outline",
+  "status": "full",
   "summary": "Comprehension and summary, grammar, vocabulary, essays and letters, oral English and literature for JSS 1–3.",
   "outcomes": [
     "Read for meaning and summarise passages",
@@ -13,48 +13,610 @@
     "BECE (JSCE)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "comprehension-and-summary",
       "title": "Comprehension and summary",
       "summary": "Reading passages for facts and inference, and summarising them in your own words.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Comprehension tests whether you understand a passage: what it says directly, and what it suggests. Summary tests whether you can give its main points briefly in your own words.",
+        "sections": [
+          {
+            "heading": "Facts and inference",
+            "body": [
+              "A fact question’s answer is written in the passage; find the sentence and read around it.",
+              "An inference question asks what the writer suggests. \"Chidi slammed the door and refused his dinner\" suggests he is angry, though the word \"angry\" never appears."
+            ]
+          },
+          {
+            "heading": "Writing a summary",
+            "body": [
+              "Underline the topic sentence of each paragraph. Leave out examples, figures and repetition.",
+              "Write each point as one complete sentence in your own words, and keep to the number of points asked for."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Passage: \"Although the rain had stopped, Amina still carried her umbrella, glancing often at the dark clouds.\" What can you infer?",
+          "steps": [
+            "She keeps her umbrella even after the rain stops.",
+            "She keeps looking at the dark clouds.",
+            "Together these suggest she expects more rain."
+          ],
+          "answer": "Amina thinks it may rain again."
+        },
+        "key_points": [
+          "Fact answers are in the passage; inference answers are suggested.",
+          "A summary keeps main points and drops examples.",
+          "Use your own words in complete sentences."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"The market was so crowded that Bola could hardly move.\" Which is a fact from the sentence?",
+          "options": [
+            "Bola was lost",
+            "The market was crowded",
+            "Bola was angry",
+            "It was raining"
+          ],
+          "answer": 1,
+          "hint": "Which is stated directly?",
+          "explain": "The sentence says the market was crowded."
+        },
+        {
+          "q": "\"Musa yawned for the fifth time and rubbed his eyes.\" You can infer that Musa is…",
+          "options": [
+            "Hungry",
+            "Tired",
+            "Happy",
+            "Cold"
+          ],
+          "answer": 1,
+          "hint": "Yawning and rubbing eyes…",
+          "explain": "These actions suggest tiredness."
+        },
+        {
+          "q": "In a summary you should leave out…",
+          "options": [
+            "Main points",
+            "Examples and repetition",
+            "Topic sentences",
+            "Complete sentences"
+          ],
+          "answer": 1,
+          "hint": "A summary is brief.",
+          "explain": "Drop examples, figures and repetition."
+        },
+        {
+          "q": "The topic sentence of a paragraph usually…",
+          "options": [
+            "Gives the main idea",
+            "Lists examples",
+            "Asks a question",
+            "Ends the essay"
+          ],
+          "answer": 0,
+          "hint": "It tells what the paragraph is about.",
+          "explain": "The topic sentence states the main idea."
+        },
+        {
+          "q": "A summary answer should be written…",
+          "options": [
+            "In single words",
+            "In complete sentences in your own words",
+            "By copying the passage",
+            "As a list of quotes"
+          ],
+          "answer": 1,
+          "hint": "Examiners check expression too.",
+          "explain": "Use complete sentences in your own words."
+        }
+      ]
     },
     {
       "code": "grammar-and-usage",
       "title": "Grammar and usage",
       "summary": "Tenses, concord, pronouns, prepositions and sentence types used correctly.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Good grammar makes your meaning clear. Focus on tense, concord (agreement), pronouns and prepositions.",
+        "sections": [
+          {
+            "heading": "Tense and concord",
+            "body": [
+              "Keep tenses consistent: \"She came in and sat down\", not \"She came in and sits down\".",
+              "A singular subject takes a singular verb: \"The box of pens is on the table\" (the subject is \"box\"). \"Each\", \"every\", \"either\" and \"neither\" are singular."
+            ]
+          },
+          {
+            "heading": "Pronouns and prepositions",
+            "body": [
+              "Use subject pronouns before the verb and object pronouns after it: \"He and I went\"; \"between you and me\".",
+              "Some words take fixed prepositions: \"interested in\", \"good at\", \"afraid of\", \"different from\", \"congratulate on\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct the sentence: \"Neither of the boys were present.\"",
+          "steps": [
+            "\"Neither\" is singular.",
+            "A singular subject takes \"was\"."
+          ],
+          "answer": "\"Neither of the boys was present.\""
+        },
+        "key_points": [
+          "Keep tenses consistent.",
+          "Find the true subject before choosing the verb.",
+          "Learn fixed prepositions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Choose the correct verb: \"The list of names ___ on the board.\"",
+          "options": [
+            "are",
+            "is",
+            "were",
+            "have been"
+          ],
+          "answer": 1,
+          "hint": "The subject is \"list\".",
+          "explain": "\"List\" is singular, so \"is\"."
+        },
+        {
+          "q": "Choose the correct pronoun: \"This is between you and ___.\"",
+          "options": [
+            "I",
+            "me",
+            "myself",
+            "mine"
+          ],
+          "answer": 1,
+          "hint": "\"Between\" needs an object pronoun.",
+          "explain": "After a preposition use \"me\"."
+        },
+        {
+          "q": "Choose the correct preposition: \"She is good ___ mathematics.\"",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "with"
+          ],
+          "answer": 1,
+          "hint": "Fixed expression.",
+          "explain": "We say \"good at\"."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": [
+            "Everyone have a book.",
+            "Everyone has a book.",
+            "Everyone are having books.",
+            "Everyone have books."
+          ],
+          "answer": 1,
+          "hint": "\"Everyone\" is singular.",
+          "explain": "Everyone has a book."
+        },
+        {
+          "q": "Choose the correct form: \"When I arrived, the film ___ already started.\"",
+          "options": [
+            "has",
+            "had",
+            "have",
+            "is"
+          ],
+          "answer": 1,
+          "hint": "An earlier past action.",
+          "explain": "The past perfect \"had started\" shows the earlier action."
+        }
+      ]
     },
     {
       "code": "vocabulary-development",
       "title": "Vocabulary development",
       "summary": "Word families, synonyms, antonyms, idioms and words used in context.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "A wide vocabulary helps you understand passages and write well. Learn words in families and from context.",
+        "sections": [
+          {
+            "heading": "Word families and context",
+            "body": [
+              "From \"decide\" come decision, decisive, indecisive. Knowing one helps you understand the rest.",
+              "Use context: \"The drought left the land arid and cracked\" — \"arid\" must mean very dry."
+            ]
+          },
+          {
+            "heading": "Idioms",
+            "body": [
+              "An idiom means something different from its words. \"To let the cat out of the bag\" is to reveal a secret. \"A piece of cake\" is something very easy. \"To bury the hatchet\" is to make peace."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does \"frugal\" mean in: \"Being frugal, she saved half of her pocket money every week\"?",
+          "steps": [
+            "She saved half of her money.",
+            "So she is careful not to waste money."
+          ],
+          "answer": "Careful with money; thrifty"
+        },
+        "key_points": [
+          "Learn words in families.",
+          "Use the sentence around a word to guess its meaning.",
+          "Idioms have special meanings—learn common ones."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"The test was a piece of cake.\" The test was…",
+          "options": [
+            "Delicious",
+            "Very easy",
+            "Very long",
+            "Unfair"
+          ],
+          "answer": 1,
+          "hint": "It’s an idiom.",
+          "explain": "\"A piece of cake\" means very easy."
+        },
+        {
+          "q": "Which word is a synonym of \"enormous\"?",
+          "options": [
+            "Tiny",
+            "Huge",
+            "Narrow",
+            "Quiet"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "Enormous means huge."
+        },
+        {
+          "q": "\"After years of quarrelling, the brothers buried the hatchet.\" They…",
+          "options": [
+            "Hid a tool",
+            "Made peace",
+            "Started a farm",
+            "Fought again"
+          ],
+          "answer": 1,
+          "hint": "It is an idiom.",
+          "explain": "To bury the hatchet is to make peace."
+        },
+        {
+          "q": "Choose the antonym of \"generous\".",
+          "options": [
+            "Kind",
+            "Mean",
+            "Giving",
+            "Open"
+          ],
+          "answer": 1,
+          "hint": "Opposite meaning.",
+          "explain": "A mean person is the opposite of generous."
+        },
+        {
+          "q": "\"The arid land produced no crops.\" \"Arid\" means…",
+          "options": [
+            "Wet",
+            "Very dry",
+            "Fertile",
+            "Cold"
+          ],
+          "answer": 1,
+          "hint": "Why would no crops grow?",
+          "explain": "Arid means very dry."
+        }
+      ]
     },
     {
       "code": "essay-and-letter-writing",
       "title": "Essay and letter writing",
       "summary": "Narrative, descriptive and argumentative essays, and formal and informal letters.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "BECE writing tests content, organisation, expression and mechanical accuracy (spelling and punctuation).",
+        "sections": [
+          {
+            "heading": "Kinds of essay",
+            "body": [
+              "Narrative essays tell a story in order. Descriptive essays paint a picture with the senses. Argumentative essays take a side and give reasons.",
+              "Plan before writing: an introduction, three or four body paragraphs each with one main idea, and a conclusion."
+            ]
+          },
+          {
+            "heading": "Letters",
+            "body": [
+              "A formal letter has two addresses (yours and the receiver’s), a date, \"Dear Sir/Madam\", a title, and ends \"Yours faithfully\" with your full name.",
+              "An informal letter has only your address and the date, \"Dear Ada\", friendly language, and ends \"Yours sincerely\" or \"Your loving friend\" with your first name."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your letter starts \"Dear Sir\". How should it end?",
+          "steps": [
+            "\"Dear Sir\" is formal and does not name the person.",
+            "Formal letters to an unnamed person end \"Yours faithfully\"."
+          ],
+          "answer": "\"Yours faithfully\", then your signature and full name"
+        },
+        "key_points": [
+          "Plan: introduction, body paragraphs, conclusion.",
+          "Formal letters: two addresses, a title, \"Yours faithfully\".",
+          "Informal letters: one address, friendly tone."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which essay type tries to persuade the reader?",
+          "options": [
+            "Narrative",
+            "Argumentative",
+            "Descriptive",
+            "Expository"
+          ],
+          "answer": 1,
+          "hint": "It takes a side.",
+          "explain": "An argumentative essay gives reasons for a view."
+        },
+        {
+          "q": "A formal letter to the principal ends with…",
+          "options": [
+            "Your loving friend",
+            "Yours faithfully",
+            "Cheers",
+            "Bye for now"
+          ],
+          "answer": 1,
+          "hint": "It is formal.",
+          "explain": "\"Yours faithfully\" ends a formal letter."
+        },
+        {
+          "q": "How many addresses does an informal letter have?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "hint": "Only the writer’s.",
+          "explain": "An informal letter has only the writer’s address."
+        },
+        {
+          "q": "Which element appears only in a formal letter?",
+          "options": [
+            "Date",
+            "A title (heading)",
+            "Writer’s address",
+            "Salutation"
+          ],
+          "answer": 1,
+          "hint": "It states the subject.",
+          "explain": "Formal letters have a title such as \"Request for a Transfer\"."
+        },
+        {
+          "q": "Each body paragraph of an essay should have…",
+          "options": [
+            "One main idea",
+            "No ideas",
+            "Five ideas",
+            "Only quotes"
+          ],
+          "answer": 0,
+          "hint": "Keep paragraphs focused.",
+          "explain": "One main idea per paragraph keeps essays clear."
+        }
+      ]
     },
     {
       "code": "oral-english-sounds-and-stress",
       "title": "Oral English: sounds and stress",
       "summary": "Vowel and consonant sounds, word stress and intonation in spoken English.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Oral English covers the sounds of English, which syllable is stressed in a word, and how the voice rises and falls.",
+        "sections": [
+          {
+            "heading": "Vowels and consonants",
+            "body": [
+              "English has 12 pure vowel sounds, 8 diphthongs (gliding vowels, as in \"boy\" /ɔɪ/) and 24 consonant sounds.",
+              "Spelling does not always match sound: \"ch\" is /k/ in \"chemist\", /ʃ/ in \"machine\" and /tʃ/ in \"church\"."
+            ]
+          },
+          {
+            "heading": "Stress and intonation",
+            "body": [
+              "Many two-syllable nouns stress the first syllable and verbs the second: a REcord / to reCORD; a PREsent / to preSENT.",
+              "Statements and wh-questions usually fall at the end; yes/no questions usually rise."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is the stress in \"export\" in \"Nigeria exports oil\"?",
+          "steps": [
+            "Here \"export\" is a verb.",
+            "Two-syllable verbs like this stress the second syllable."
+          ],
+          "answer": "exPORT"
+        },
+        "key_points": [
+          "Spelling and sound do not always match.",
+          "Noun–verb pairs: REcord (noun), reCORD (verb).",
+          "Yes/no questions rise; statements fall."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In which word is \"ch\" pronounced /k/?",
+          "options": [
+            "Chair",
+            "Chemist",
+            "Machine",
+            "Cheese"
+          ],
+          "answer": 1,
+          "hint": "Think of school subjects.",
+          "explain": "\"Chemist\" begins with /k/."
+        },
+        {
+          "q": "Which word has the stress on the second syllable?",
+          "options": [
+            "TAble",
+            "beGIN",
+            "WAter",
+            "MOther"
+          ],
+          "answer": 1,
+          "hint": "Say each aloud.",
+          "explain": "beGIN is stressed on the second syllable."
+        },
+        {
+          "q": "\"I will preSENT the award.\" Here \"present\" is a…",
+          "options": [
+            "Noun",
+            "Verb",
+            "Adjective",
+            "Adverb"
+          ],
+          "answer": 1,
+          "hint": "Stress on the second syllable.",
+          "explain": "Second-syllable stress marks the verb."
+        },
+        {
+          "q": "Which sound is a diphthong?",
+          "options": [
+            "The vowel in \"boy\"",
+            "The vowel in \"sit\"",
+            "The vowel in \"cat\"",
+            "The vowel in \"cup\""
+          ],
+          "answer": 0,
+          "hint": "A diphthong glides between two vowels.",
+          "explain": "\"Boy\" glides /ɔɪ/."
+        },
+        {
+          "q": "\"Are you coming?\" usually ends with a…",
+          "options": [
+            "Falling tone",
+            "Rising tone",
+            "Flat tone",
+            "Silent tone"
+          ],
+          "answer": 1,
+          "hint": "It is a yes/no question.",
+          "explain": "Yes/no questions usually rise."
+        }
+      ]
     },
     {
       "code": "literature-prose-poetry-drama",
       "title": "Literature: prose, poetry, drama",
       "summary": "Reading and responding to prose, poetry and drama, including the recommended texts.",
-      "minutes": 25
+      "minutes": 25,
+      "lesson": {
+        "intro": "Literature has three genres: prose, poetry and drama. Each uses its own tools to tell a story or share feelings.",
+        "sections": [
+          {
+            "heading": "The three genres",
+            "body": [
+              "Prose is written in sentences and paragraphs (novels, short stories). Poetry uses lines and stanzas, rhythm and imagery. Drama is written to be performed, with dialogue and stage directions.",
+              "Key terms: plot (what happens), setting (where and when), characters, theme (the main message) and point of view."
+            ]
+          },
+          {
+            "heading": "Figures of speech",
+            "body": [
+              "Simile compares using \"like\" or \"as\": \"as brave as a lion\". Metaphor says one thing is another: \"Time is a thief\".",
+              "Personification gives human qualities to things: \"The wind whispered\". Alliteration repeats the first sound: \"Big brown bags\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify the figure of speech: \"The classroom was a zoo.\"",
+          "steps": [
+            "It compares the classroom to a zoo.",
+            "It does not use \"like\" or \"as\", so it says the classroom IS a zoo."
+          ],
+          "answer": "Metaphor"
+        },
+        "key_points": [
+          "Prose, poetry, drama.",
+          "Plot, setting, character, theme, point of view.",
+          "Simile uses like/as; metaphor says one thing is another."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Her smile was like the sunrise\" is an example of…",
+          "options": [
+            "Metaphor",
+            "Simile",
+            "Alliteration",
+            "Hyperbole"
+          ],
+          "answer": 1,
+          "hint": "Look for \"like\".",
+          "explain": "A comparison with \"like\" is a simile."
+        },
+        {
+          "q": "The main message of a story is its…",
+          "options": [
+            "Plot",
+            "Setting",
+            "Theme",
+            "Title"
+          ],
+          "answer": 2,
+          "hint": "What the writer wants us to learn.",
+          "explain": "The theme is the central message."
+        },
+        {
+          "q": "Which genre is written mainly to be performed on stage?",
+          "options": [
+            "Prose",
+            "Poetry",
+            "Drama",
+            "Biography"
+          ],
+          "answer": 2,
+          "hint": "Actors perform it.",
+          "explain": "Drama is written for performance."
+        },
+        {
+          "q": "\"The trees danced in the wind\" is…",
+          "options": [
+            "Personification",
+            "Simile",
+            "Onomatopoeia",
+            "Alliteration"
+          ],
+          "answer": 0,
+          "hint": "Trees can’t really dance.",
+          "explain": "Giving trees a human action is personification."
+        },
+        {
+          "q": "A group of lines in a poem is called a…",
+          "options": [
+            "Paragraph",
+            "Stanza",
+            "Scene",
+            "Chapter"
+          ],
+          "answer": 1,
+          "hint": "Like a paragraph in poetry.",
+          "explain": "Poems are divided into stanzas."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

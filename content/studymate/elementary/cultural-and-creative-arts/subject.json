@@ -1,0 +1,523 @@
+{
+  "level": "elementary",
+  "subject": "cultural-and-creative-arts",
+  "title": "Cultural and Creative Arts",
+  "status": "full",
+  "summary": "Drawing, colour, crafts, music, dance and drama for Primary 1–6, rooted in Nigerian art and culture, with simple activities children can do at home with everyday materials.",
+  "outcomes": [
+    "Use lines, shapes and colours to draw and paint from observation and imagination",
+    "Make simple crafts such as weaving, modelling and collage from local materials",
+    "Recognise Nigerian musical instruments, sing in rhythm and take part in dance and drama",
+    "Describe and respect Nigerian arts, crafts and artists"
+  ],
+  "exams": [
+    "Primary school promotion exams"
+  ],
+  "coming_later": [
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
+  ],
+  "topics": [
+    {
+      "code": "drawing-lines-and-shapes",
+      "title": "Drawing: lines and shapes",
+      "summary": "Kinds of lines, basic shapes, and drawing everyday objects by looking closely.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every drawing is built from lines and shapes. Looking closely at an object helps you draw it well.",
+        "sections": [
+          {
+            "heading": "Kinds of lines",
+            "body": [
+              "Lines can be straight, curved, zigzag, wavy, thick, thin, dotted or broken. Horizontal lines lie flat; vertical lines stand up; diagonal lines slant.",
+              "Artists use lines to show edges, patterns and movement."
+            ]
+          },
+          {
+            "heading": "Shapes",
+            "body": [
+              "Basic shapes are the circle, square, triangle and rectangle. A pot is mostly a circle; a house is a square with a triangle roof.",
+              "Draw lightly first with a pencil, then darken the lines you want to keep."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which shapes would you use to draw a simple house?",
+          "steps": [
+            "The walls are a square or rectangle.",
+            "The roof is a triangle; the door and windows are small rectangles."
+          ],
+          "answer": "A square or rectangle and a triangle"
+        },
+        "key_points": [
+          "Lines: straight, curved, zigzag, wavy.",
+          "Big objects are made of simple shapes.",
+          "Sketch lightly, then darken."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A line that stands straight up is…",
+          "options": [
+            "Horizontal",
+            "Vertical",
+            "Diagonal",
+            "Curved"
+          ],
+          "answer": 1,
+          "hint": "Think of a flagpole.",
+          "explain": "Vertical lines go up and down."
+        },
+        {
+          "q": "Which shape is best for drawing the sun?",
+          "options": [
+            "Triangle",
+            "Circle",
+            "Square",
+            "Rectangle"
+          ],
+          "answer": 1,
+          "hint": "It is round.",
+          "explain": "The sun is drawn as a circle."
+        },
+        {
+          "q": "A line that goes up and down in sharp points is…",
+          "options": [
+            "Wavy",
+            "Zigzag",
+            "Straight",
+            "Dotted"
+          ],
+          "answer": 1,
+          "hint": "Like lightning.",
+          "explain": "A zigzag line has sharp points."
+        },
+        {
+          "q": "Why should you start a drawing with light pencil lines?",
+          "options": [
+            "So it looks dark",
+            "So mistakes are easy to rub out",
+            "To use less paper",
+            "Because pencils are weak"
+          ],
+          "answer": 1,
+          "hint": "You may change your mind.",
+          "explain": "Light lines are easy to correct."
+        },
+        {
+          "q": "The roof of a simple house drawing is often a…",
+          "options": [
+            "Circle",
+            "Triangle",
+            "Square",
+            "Oval"
+          ],
+          "answer": 1,
+          "hint": "It has three sides.",
+          "explain": "A triangle makes a sloping roof."
+        }
+      ]
+    },
+    {
+      "code": "colour-and-painting",
+      "title": "Colour and painting",
+      "summary": "Primary and secondary colours, mixing paints, and warm and cool colours.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Colours make pictures come alive. Some colours can be mixed to make new ones.",
+        "sections": [
+          {
+            "heading": "Primary and secondary colours",
+            "body": [
+              "The primary colours are red, yellow and blue. They cannot be made by mixing other colours.",
+              "Mixing two primaries makes a secondary colour: red + yellow = orange, yellow + blue = green, blue + red = purple."
+            ]
+          },
+          {
+            "heading": "Warm and cool colours",
+            "body": [
+              "Warm colours (red, orange, yellow) feel hot and lively, like fire and sunshine. Cool colours (blue, green, purple) feel calm, like water and leaves.",
+              "Add white to make a colour lighter (a tint) and black to make it darker (a shade). Wash brushes between colours."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What colour do you get by mixing yellow and blue?",
+          "steps": [
+            "Yellow and blue are both primary colours.",
+            "Mixed together they make green."
+          ],
+          "answer": "Green"
+        },
+        "key_points": [
+          "Primary: red, yellow, blue.",
+          "Secondary: orange, green, purple.",
+          "Warm colours feel hot; cool colours feel calm."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a primary colour?",
+          "options": [
+            "Green",
+            "Red",
+            "Orange",
+            "Purple"
+          ],
+          "answer": 1,
+          "hint": "It cannot be mixed from others.",
+          "explain": "Red is a primary colour."
+        },
+        {
+          "q": "Red + yellow = ?",
+          "options": [
+            "Purple",
+            "Green",
+            "Orange",
+            "Brown"
+          ],
+          "answer": 2,
+          "hint": "Think of an orange fruit.",
+          "explain": "Red and yellow make orange."
+        },
+        {
+          "q": "Which is a cool colour?",
+          "options": [
+            "Red",
+            "Orange",
+            "Blue",
+            "Yellow"
+          ],
+          "answer": 2,
+          "hint": "Think of water.",
+          "explain": "Blue is a cool colour."
+        },
+        {
+          "q": "Adding white to a colour makes it…",
+          "options": [
+            "Darker",
+            "Lighter",
+            "Warmer",
+            "Disappear"
+          ],
+          "answer": 1,
+          "hint": "White is light.",
+          "explain": "White makes a lighter tint."
+        },
+        {
+          "q": "Blue + red = ?",
+          "options": [
+            "Purple",
+            "Green",
+            "Orange",
+            "Yellow"
+          ],
+          "answer": 0,
+          "hint": "It’s a secondary colour.",
+          "explain": "Blue and red make purple."
+        }
+      ]
+    },
+    {
+      "code": "crafts-from-local-materials",
+      "title": "Crafts from local materials",
+      "summary": "Weaving, clay modelling, collage and recycling everyday materials into art.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Crafts are useful or beautiful things made by hand. Nigeria is famous for weaving, pottery, carving, beadwork and adire (tie-and-dye).",
+        "sections": [
+          {
+            "heading": "Making crafts",
+            "body": [
+              "Weaving crosses strips over and under each other: palm fronds make mats and baskets.",
+              "Clay modelling shapes soft clay into pots and figures, which are dried or fired. A collage sticks pieces of paper, cloth, seeds or leaves onto a surface to make a picture."
+            ]
+          },
+          {
+            "heading": "Recycling into art",
+            "body": [
+              "Bottle tops, old magazines, cartons and cloth scraps can become mosaics, pencil holders and puppets.",
+              "Use scissors and glue carefully, and tidy up when you finish."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you make a collage of a fish?",
+          "steps": [
+            "Draw the outline of a fish on card.",
+            "Glue pieces of coloured paper, seeds or cloth inside the outline."
+          ],
+          "answer": "Stick small pieces of material inside a fish outline."
+        },
+        "key_points": [
+          "Weaving: over and under.",
+          "Collage: pieces glued onto a surface.",
+          "Reuse waste materials to make art."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Weaving means passing strips…",
+          "options": [
+            "Over and under each other",
+            "Only on top",
+            "Through fire",
+            "Into water"
+          ],
+          "answer": 0,
+          "hint": "Think of a mat.",
+          "explain": "Weaving goes over and under."
+        },
+        {
+          "q": "Which material is used for pottery?",
+          "options": [
+            "Clay",
+            "Glass",
+            "Plastic bags",
+            "Paper"
+          ],
+          "answer": 0,
+          "hint": "It is soft when wet.",
+          "explain": "Pots are shaped from clay."
+        },
+        {
+          "q": "A picture made by gluing pieces of paper and cloth is a…",
+          "options": [
+            "Sculpture",
+            "Collage",
+            "Painting",
+            "Weaving"
+          ],
+          "answer": 1,
+          "hint": "Pieces are stuck together.",
+          "explain": "This is a collage."
+        },
+        {
+          "q": "Adire is a Yoruba craft of…",
+          "options": [
+            "Tie-and-dye cloth",
+            "Wood carving",
+            "Bead making",
+            "Pottery"
+          ],
+          "answer": 0,
+          "hint": "It is a blue cloth.",
+          "explain": "Adire is resist-dyed cloth, often indigo blue."
+        },
+        {
+          "q": "Which is a good use of empty bottle tops?",
+          "options": [
+            "Throw them in the drain",
+            "Make a mosaic",
+            "Burn them",
+            "Eat them"
+          ],
+          "answer": 1,
+          "hint": "Recycle into art.",
+          "explain": "Bottle tops make colourful mosaics."
+        }
+      ]
+    },
+    {
+      "code": "music-rhythm-and-instruments",
+      "title": "Music: rhythm and instruments",
+      "summary": "Beat and rhythm, singing together, and Nigerian instruments such as the talking drum, ichaka and gong.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Music is made of sounds arranged in time. Rhythm is the pattern of long and short sounds; the beat is the steady pulse.",
+        "sections": [
+          {
+            "heading": "Beat and rhythm",
+            "body": [
+              "Clap a steady beat while you sing: that is the pulse. The words of the song make a rhythm on top of the beat.",
+              "Tempo is how fast or slow music is; dynamics are how loud or soft."
+            ]
+          },
+          {
+            "heading": "Nigerian instruments",
+            "body": [
+              "Percussion instruments are struck or shaken: the talking drum (gangan or dundun), the gong (agogo), the ichaka or shekere (gourd rattle) and the udu (clay pot drum).",
+              "Wind instruments are blown, like the flute (algaita or oja). String instruments are plucked or bowed, like the goje (a one-string fiddle) and the kora."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which group does the shekere belong to?",
+          "steps": [
+            "A shekere is a gourd covered with beads.",
+            "You shake it to make sound, so it is percussion."
+          ],
+          "answer": "Percussion"
+        },
+        "key_points": [
+          "Beat = steady pulse; rhythm = pattern of sounds.",
+          "Tempo = speed; dynamics = loudness.",
+          "Percussion, wind and string instruments."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A drum is a … instrument.",
+          "options": [
+            "Wind",
+            "String",
+            "Percussion",
+            "Keyboard"
+          ],
+          "answer": 2,
+          "hint": "It is struck.",
+          "explain": "Drums are percussion."
+        },
+        {
+          "q": "How fast or slow music is played is its…",
+          "options": [
+            "Dynamics",
+            "Tempo",
+            "Pitch",
+            "Tone"
+          ],
+          "answer": 1,
+          "hint": "Think of speed.",
+          "explain": "Tempo is speed."
+        },
+        {
+          "q": "Which instrument can imitate the tones of speech?",
+          "options": [
+            "Talking drum",
+            "Piano",
+            "Flute",
+            "Guitar"
+          ],
+          "answer": 0,
+          "hint": "Its name says it.",
+          "explain": "The talking drum changes pitch like speech."
+        },
+        {
+          "q": "The goje is played by…",
+          "options": [
+            "Blowing",
+            "Bowing or plucking its string",
+            "Shaking",
+            "Striking with sticks"
+          ],
+          "answer": 1,
+          "hint": "It is a string instrument.",
+          "explain": "The goje is a one-string fiddle."
+        },
+        {
+          "q": "The steady pulse you clap to is the…",
+          "options": [
+            "Beat",
+            "Lyrics",
+            "Chorus",
+            "Dynamics"
+          ],
+          "answer": 0,
+          "hint": "It does not change.",
+          "explain": "The beat is the steady pulse."
+        }
+      ]
+    },
+    {
+      "code": "dance-and-drama",
+      "title": "Dance and drama",
+      "summary": "Traditional dances, miming and acting out stories, and how to be a good audience.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Dance tells stories and shows feelings with movement. Drama tells stories by acting them out.",
+        "sections": [
+          {
+            "heading": "Dance",
+            "body": [
+              "Nigerian dances include Bata (Yoruba), Atilogwu (Igbo), Swange (Tiv) and Koroso (Hausa). Dances are performed at festivals, weddings and celebrations.",
+              "Warm up before dancing, move to the beat, and use space safely around others."
+            ]
+          },
+          {
+            "heading": "Drama",
+            "body": [
+              "Drama has actors, a story (plot), a setting and an audience. Mime acts without words, using only face and body.",
+              "A good audience listens quietly, does not use phones during the show and claps at the end."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How would you mime eating a hot plate of food?",
+          "steps": [
+            "There are no words in mime.",
+            "Use your face and hands: blow on the spoon, fan your mouth, then smile as you eat."
+          ],
+          "answer": "Show it with actions and facial expressions only."
+        },
+        "key_points": [
+          "Dances belong to cultures and occasions.",
+          "Drama: actors, plot, setting, audience.",
+          "Mime uses no words; good audiences listen and clap."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Acting without words is called…",
+          "options": [
+            "Singing",
+            "Mime",
+            "Chorus",
+            "Painting"
+          ],
+          "answer": 1,
+          "hint": "Only actions.",
+          "explain": "Mime uses actions only."
+        },
+        {
+          "q": "Atilogwu is a dance from the…",
+          "options": [
+            "Igbo",
+            "Hausa",
+            "Tiv",
+            "Yoruba"
+          ],
+          "answer": 0,
+          "hint": "It is famous for acrobatics.",
+          "explain": "Atilogwu is an Igbo acrobatic dance."
+        },
+        {
+          "q": "A good audience should…",
+          "options": [
+            "Talk loudly",
+            "Watch quietly and clap at the end",
+            "Leave during the play",
+            "Play games on a phone"
+          ],
+          "answer": 1,
+          "hint": "Respect the actors.",
+          "explain": "Listen quietly and clap at the end."
+        },
+        {
+          "q": "Why warm up before dancing?",
+          "options": [
+            "To get tired",
+            "To prevent injury",
+            "To be late",
+            "To stop the music"
+          ],
+          "answer": 1,
+          "hint": "Muscles need to be ready.",
+          "explain": "Warming up prepares muscles and prevents injury."
+        },
+        {
+          "q": "The place and time where a play happens is its…",
+          "options": [
+            "Plot",
+            "Setting",
+            "Audience",
+            "Costume"
+          ],
+          "answer": 1,
+          "hint": "Where and when.",
+          "explain": "The setting is where and when."
+        }
+      ]
+    }
+  ]
+}

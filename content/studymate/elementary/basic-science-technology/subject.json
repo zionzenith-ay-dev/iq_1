@@ -2,7 +2,7 @@
   "level": "elementary",
   "subject": "basic-science-technology",
   "title": "Basic Science and Technology",
-  "status": "outline",
+  "status": "full",
   "summary": "Living things, plants and animals, the body and health, materials, energy, weather, simple machines and first computer skills for Primary 1–6, taught through things children see every day.",
   "outcomes": [
     "Sort living and non-living things and describe plants, animals and the human body",
@@ -13,60 +13,809 @@
     "Common Entrance"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "living-and-non-living-things",
       "title": "Living and non-living things",
       "summary": "Tell living from non-living things using the signs of life: moving, feeding, growing and breathing.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Everything around us is either living or non-living. Living things show signs of life; non-living things do not.",
+        "sections": [
+          {
+            "heading": "Signs of life",
+            "body": [
+              "Living things move, feed, breathe, grow, get rid of waste, respond to things around them and reproduce (make young ones).",
+              "A goat, a mango tree and you are living. A plant moves too: it turns its leaves towards the sun."
+            ]
+          },
+          {
+            "heading": "Non-living things",
+            "body": [
+              "A stone, a chair and a bucket do not feed, grow or breathe. They are non-living.",
+              "Some non-living things move, like a car, but only because something else makes them move."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a seed living or non-living?",
+          "steps": [
+            "A dry seed looks still, but plant it and give it water.",
+            "It grows into a new plant, so it carries life inside it."
+          ],
+          "answer": "Living"
+        },
+        "key_points": [
+          "Living things move, feed, breathe, grow, excrete, respond and reproduce.",
+          "Non-living things show none of these signs on their own.",
+          "Plants are living even though they stay in one place."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which of these is a living thing?",
+          "options": [
+            "Stone",
+            "Chair",
+            "Hen",
+            "Bucket"
+          ],
+          "answer": 2,
+          "hint": "Which one eats and grows?",
+          "explain": "A hen feeds, breathes, grows and lays eggs, so it is living."
+        },
+        {
+          "q": "Which is a sign of life?",
+          "options": [
+            "Being heavy",
+            "Growing",
+            "Being shiny",
+            "Being hard"
+          ],
+          "answer": 1,
+          "hint": "Think of what a baby does every year.",
+          "explain": "Growing is one of the signs of life."
+        },
+        {
+          "q": "A car moves. Why is it still non-living?",
+          "options": [
+            "It is made of metal",
+            "It cannot feed, grow or reproduce",
+            "It is too big",
+            "It has wheels"
+          ],
+          "answer": 1,
+          "hint": "Check the other signs of life.",
+          "explain": "A car moves only when driven; it does not feed, grow or reproduce."
+        },
+        {
+          "q": "Plants make young ones from…",
+          "options": [
+            "Stones",
+            "Seeds",
+            "Water only",
+            "Sand"
+          ],
+          "answer": 1,
+          "hint": "What do farmers plant?",
+          "explain": "Most plants reproduce through seeds."
+        },
+        {
+          "q": "Which group has only non-living things?",
+          "options": [
+            "Dog, table, cup",
+            "Pen, rock, spoon",
+            "Tree, fish, ant",
+            "Goat, chair, maize"
+          ],
+          "answer": 1,
+          "hint": "Look for the group with nothing that grows.",
+          "explain": "A pen, a rock and a spoon cannot feed, grow or breathe."
+        }
+      ]
     },
     {
       "code": "plants-and-animals",
       "title": "Plants and animals",
       "summary": "Parts of plants and what they do, groups of animals, and how plants and animals depend on each other.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Plants and animals are living things. Each part of a plant has a job, and animals can be grouped by how they live.",
+        "sections": [
+          {
+            "heading": "Parts of a plant",
+            "body": [
+              "Roots hold the plant in the soil and take in water. The stem carries water up and holds the plant upright.",
+              "Leaves make food for the plant using sunlight. Flowers make seeds, and fruits protect the seeds."
+            ]
+          },
+          {
+            "heading": "Groups of animals",
+            "body": [
+              "Domestic animals live with people (goat, dog, hen). Wild animals live in the bush (lion, monkey).",
+              "Animals that eat only plants are herbivores (cow). Those that eat other animals are carnivores (lion). Those that eat both are omnivores (people, pigs)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A cow eats grass and a lion eats the cow. What is the lion?",
+          "steps": [
+            "The lion eats another animal.",
+            "Animals that eat other animals are carnivores."
+          ],
+          "answer": "A carnivore"
+        },
+        "key_points": [
+          "Roots take in water; leaves make food; flowers make seeds.",
+          "Herbivores eat plants, carnivores eat animals, omnivores eat both.",
+          "Animals need plants for food and plants need animals to spread seeds."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which part of a plant makes its food?",
+          "options": [
+            "Root",
+            "Leaf",
+            "Stem",
+            "Seed"
+          ],
+          "answer": 1,
+          "hint": "It is usually green and faces the sun.",
+          "explain": "Leaves use sunlight to make food."
+        },
+        {
+          "q": "Which part holds the plant firmly in the soil?",
+          "options": [
+            "Flower",
+            "Fruit",
+            "Root",
+            "Leaf"
+          ],
+          "answer": 2,
+          "hint": "It is under the ground.",
+          "explain": "Roots anchor the plant and take in water."
+        },
+        {
+          "q": "A goat eats only grass and leaves. It is a…",
+          "options": [
+            "Carnivore",
+            "Herbivore",
+            "Omnivore",
+            "Predator"
+          ],
+          "answer": 1,
+          "hint": "Herb means plant.",
+          "explain": "An animal that eats only plants is a herbivore."
+        },
+        {
+          "q": "Which is a domestic animal?",
+          "options": [
+            "Lion",
+            "Hen",
+            "Crocodile",
+            "Elephant"
+          ],
+          "answer": 1,
+          "hint": "Which one lives with people at home?",
+          "explain": "Hens are kept by people for eggs and meat."
+        },
+        {
+          "q": "What protects the seeds of a mango?",
+          "options": [
+            "The fruit",
+            "The root",
+            "The stem",
+            "The bark"
+          ],
+          "answer": 0,
+          "hint": "It is the part we eat.",
+          "explain": "The juicy fruit surrounds and protects the seed."
+        }
+      ]
     },
     {
       "code": "the-human-body-and-health",
       "title": "The human body and health",
       "summary": "Body parts and senses, keeping clean, eating well and staying safe from common illnesses.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Your body has many parts that work together. Keeping clean and eating well keeps it healthy.",
+        "sections": [
+          {
+            "heading": "Body parts and senses",
+            "body": [
+              "We have five senses: sight (eyes), hearing (ears), smell (nose), taste (tongue) and touch (skin).",
+              "The heart pumps blood, the lungs help us breathe and the brain controls the whole body."
+            ]
+          },
+          {
+            "heading": "Staying healthy",
+            "body": [
+              "Wash your hands with soap after using the toilet and before eating. Brush your teeth twice a day.",
+              "Eat different foods: carbohydrates for energy (rice, yam), proteins for growth (beans, fish), and fruits and vegetables to protect the body. Sleep under a mosquito net to prevent malaria."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada eats only rice every day. What is missing from her meals?",
+          "steps": [
+            "Rice gives energy (carbohydrate).",
+            "She has no protein for growth and no fruit or vegetables for protection."
+          ],
+          "answer": "Protein, fruits and vegetables"
+        },
+        "key_points": [
+          "Five senses: sight, hearing, smell, taste, touch.",
+          "Wash hands with soap; brush teeth twice daily.",
+          "A balanced diet has energy, body-building and protective foods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which organ do we use to smell?",
+          "options": [
+            "Ear",
+            "Nose",
+            "Tongue",
+            "Skin"
+          ],
+          "answer": 1,
+          "hint": "It is in the middle of your face.",
+          "explain": "The nose is the organ of smell."
+        },
+        {
+          "q": "Which food helps the body to grow?",
+          "options": [
+            "Beans",
+            "Sugar",
+            "Cassava",
+            "Oil"
+          ],
+          "answer": 0,
+          "hint": "Body-building foods are proteins.",
+          "explain": "Beans are rich in protein, which builds the body."
+        },
+        {
+          "q": "When should you wash your hands?",
+          "options": [
+            "Only at night",
+            "After using the toilet",
+            "Once a week",
+            "Never"
+          ],
+          "answer": 1,
+          "hint": "Germs spread from dirty hands.",
+          "explain": "Washing after the toilet and before eating stops germs."
+        },
+        {
+          "q": "Which organ pumps blood around the body?",
+          "options": [
+            "Lungs",
+            "Brain",
+            "Heart",
+            "Stomach"
+          ],
+          "answer": 2,
+          "hint": "You can feel it beating.",
+          "explain": "The heart pumps blood."
+        },
+        {
+          "q": "How can you prevent malaria?",
+          "options": [
+            "Sleep under a treated mosquito net",
+            "Eat more sugar",
+            "Stay in the sun",
+            "Drink cold water"
+          ],
+          "answer": 0,
+          "hint": "Malaria is spread by mosquitoes.",
+          "explain": "A treated net stops mosquitoes biting you at night."
+        }
+      ]
     },
     {
       "code": "materials",
       "title": "Materials",
       "summary": "Wood, metal, plastic, glass and fabric: their properties and the best material for each job.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Things are made from materials such as wood, metal, plastic, glass and fabric. We choose a material because of its properties.",
+        "sections": [
+          {
+            "heading": "Properties of materials",
+            "body": [
+              "Metal is strong and hard, and heat passes through it. Glass is clear so we can see through it, but it breaks easily.",
+              "Plastic is light and waterproof. Wood is strong and easy to cut. Fabric is soft and bends."
+            ]
+          },
+          {
+            "heading": "The right material for the job",
+            "body": [
+              "A cooking pot is metal because heat must pass through it. Its handle is wood or plastic so it does not get too hot to hold.",
+              "A window is glass because light must pass through. A raincoat is plastic because it keeps water out."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is a pot handle often made of plastic or wood?",
+          "steps": [
+            "Metal lets heat pass through quickly.",
+            "Wood and plastic do not, so the handle stays cool."
+          ],
+          "answer": "They do not let heat through easily, so the handle stays safe to hold."
+        },
+        "key_points": [
+          "Every material has properties: hard, soft, clear, waterproof, strong.",
+          "Choose a material that suits the job.",
+          "Glass is clear but breaks; metal is strong and conducts heat."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which material is clear so we can see through it?",
+          "options": [
+            "Wood",
+            "Glass",
+            "Metal",
+            "Clay"
+          ],
+          "answer": 1,
+          "hint": "Think of a window.",
+          "explain": "Glass lets light through, so it is used for windows."
+        },
+        {
+          "q": "Which material is best for a raincoat?",
+          "options": [
+            "Paper",
+            "Plastic",
+            "Wood",
+            "Cotton wool"
+          ],
+          "answer": 1,
+          "hint": "It must keep water out.",
+          "explain": "Plastic is waterproof."
+        },
+        {
+          "q": "Why are cooking pots made of metal?",
+          "options": [
+            "Metal is soft",
+            "Heat passes through metal",
+            "Metal is clear",
+            "Metal floats"
+          ],
+          "answer": 1,
+          "hint": "The food inside must get hot.",
+          "explain": "Metal conducts heat to cook the food."
+        },
+        {
+          "q": "Which material is soft and used to make clothes?",
+          "options": [
+            "Fabric",
+            "Glass",
+            "Stone",
+            "Iron"
+          ],
+          "answer": 0,
+          "hint": "Your school uniform is made of it.",
+          "explain": "Fabric is soft and bends, good for clothes."
+        },
+        {
+          "q": "A chair made of glass would be a bad idea because glass…",
+          "options": [
+            "Is too light",
+            "Breaks easily",
+            "Is waterproof",
+            "Is shiny"
+          ],
+          "answer": 1,
+          "hint": "What happens if you drop a glass cup?",
+          "explain": "Glass is brittle and could break and cut someone."
+        }
+      ]
     },
     {
       "code": "energy-light-and-sound",
       "title": "Energy, light and sound",
       "summary": "Sources of energy, how light travels and makes shadows, and how sounds are made and heard.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Energy makes things work. Light helps us see and sound helps us hear.",
+        "sections": [
+          {
+            "heading": "Sources of energy",
+            "body": [
+              "The sun is our biggest source of energy. Food gives our bodies energy. Fuel, wind, flowing water and batteries also give energy.",
+              "Electricity can come from a generator, solar panels or the national grid."
+            ]
+          },
+          {
+            "heading": "Light and sound",
+            "body": [
+              "Light travels in straight lines. When an object blocks light, a shadow forms behind it.",
+              "Sound is made when something vibrates (shakes quickly), like a drum skin or a guitar string. Sound travels to our ears."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does your shadow form on the ground on a sunny day?",
+          "steps": [
+            "Light from the sun travels in straight lines.",
+            "Your body blocks the light, so a dark shape is left behind you."
+          ],
+          "answer": "Your body blocks the sunlight."
+        },
+        "key_points": [
+          "The sun is the main source of energy.",
+          "Light travels in straight lines; blocked light makes a shadow.",
+          "Sound is made by vibrations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is our main source of light and heat during the day?",
+          "options": [
+            "The moon",
+            "The sun",
+            "A torch",
+            "A candle"
+          ],
+          "answer": 1,
+          "hint": "It rises in the morning.",
+          "explain": "The sun gives Earth light and heat."
+        },
+        {
+          "q": "How is sound made?",
+          "options": [
+            "When things vibrate",
+            "When things are cold",
+            "When things are clear",
+            "When things float"
+          ],
+          "answer": 0,
+          "hint": "Touch your throat as you hum.",
+          "explain": "Sound comes from vibrations."
+        },
+        {
+          "q": "A shadow forms when…",
+          "options": [
+            "Light passes through glass",
+            "An object blocks light",
+            "It is very dark",
+            "Sound is loud"
+          ],
+          "answer": 1,
+          "hint": "Stand between a lamp and a wall.",
+          "explain": "A shadow is where blocked light cannot reach."
+        },
+        {
+          "q": "Which gives our bodies energy?",
+          "options": [
+            "Food",
+            "Stones",
+            "Plastic",
+            "Sand"
+          ],
+          "answer": 0,
+          "hint": "You feel weak when you are hungry.",
+          "explain": "Food is the body’s energy source."
+        },
+        {
+          "q": "Which of these uses the sun to make electricity?",
+          "options": [
+            "Solar panel",
+            "Drum",
+            "Mirror",
+            "Bucket"
+          ],
+          "answer": 0,
+          "hint": "Sol means sun.",
+          "explain": "Solar panels change sunlight into electricity."
+        }
+      ]
     },
     {
       "code": "weather-and-the-environment",
       "title": "Weather and the environment",
       "summary": "Rainy and dry seasons, reading the weather, and caring for our surroundings.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Weather is what the air is like each day: sunny, rainy, windy or cloudy. Nigeria has a rainy season and a dry season.",
+        "sections": [
+          {
+            "heading": "Seasons and weather",
+            "body": [
+              "The rainy season is roughly April to October; the dry season is roughly November to March. Harmattan brings dry, dusty, cool winds in the dry season.",
+              "A rain gauge measures rain, a thermometer measures how hot or cold it is, and a wind vane shows which way the wind blows."
+            ]
+          },
+          {
+            "heading": "Caring for the environment",
+            "body": [
+              "Put rubbish in a bin, do not block drains, and plant trees. Blocked drains cause flooding.",
+              "Reduce, reuse and recycle: use less, use things again, and turn waste into new things."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your street floods after every heavy rain. What is a likely cause?",
+          "steps": [
+            "Water should flow away through gutters.",
+            "If people dump rubbish in them, the water has nowhere to go."
+          ],
+          "answer": "Blocked drains"
+        },
+        "key_points": [
+          "Nigeria has rainy and dry seasons; harmattan comes in the dry season.",
+          "Rain gauge: rain; thermometer: temperature; wind vane: wind direction.",
+          "Keep drains clear, plant trees, reduce-reuse-recycle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which instrument measures how hot or cold it is?",
+          "options": [
+            "Rain gauge",
+            "Thermometer",
+            "Wind vane",
+            "Ruler"
+          ],
+          "answer": 1,
+          "hint": "Doctors use one too.",
+          "explain": "A thermometer measures temperature."
+        },
+        {
+          "q": "Harmattan happens during the…",
+          "options": [
+            "Rainy season",
+            "Dry season",
+            "Every night",
+            "Flood season"
+          ],
+          "answer": 1,
+          "hint": "It is dusty and dry.",
+          "explain": "Harmattan winds blow in the dry season."
+        },
+        {
+          "q": "What causes flooding in many towns?",
+          "options": [
+            "Planting trees",
+            "Blocked drains",
+            "Sweeping the floor",
+            "Sunshine"
+          ],
+          "answer": 1,
+          "hint": "Where does rain water go?",
+          "explain": "Rubbish in drains stops water flowing away."
+        },
+        {
+          "q": "Using an old bottle as a pencil holder is an example of…",
+          "options": [
+            "Reusing",
+            "Burning",
+            "Dumping",
+            "Polluting"
+          ],
+          "answer": 0,
+          "hint": "You use it again.",
+          "explain": "Using something again is reusing."
+        },
+        {
+          "q": "A wind vane shows…",
+          "options": [
+            "How much rain fell",
+            "The wind’s direction",
+            "The time",
+            "The temperature"
+          ],
+          "answer": 1,
+          "hint": "It turns to point into the wind.",
+          "explain": "A wind vane shows which way the wind blows."
+        }
+      ]
     },
     {
       "code": "simple-machines",
       "title": "Simple machines",
       "summary": "Levers, wheels, pulleys and ramps that make work easier at home and on the farm.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A simple machine makes work easier. It lets us lift, move or cut things with less effort.",
+        "sections": [
+          {
+            "heading": "Kinds of simple machines",
+            "body": [
+              "A lever is a bar that turns on a point called the fulcrum: a see-saw, a bottle opener or a crowbar.",
+              "A wheel and axle helps things roll (a wheelbarrow). A pulley lifts loads with a rope (a well). An inclined plane is a ramp. A wedge splits things (an axe or a knife)."
+            ]
+          },
+          {
+            "heading": "Using machines safely",
+            "body": [
+              "Keep fingers away from moving parts and blades. Oil machines so they work smoothly."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a farmer use a wheelbarrow instead of carrying yams on her head?",
+          "steps": [
+            "The wheel and axle let the load roll.",
+            "The handles act as a lever, so less effort lifts the load."
+          ],
+          "answer": "It makes moving the heavy load easier."
+        },
+        "key_points": [
+          "Simple machines make work easier.",
+          "Lever, wheel and axle, pulley, inclined plane, wedge and screw.",
+          "Use machines safely and keep them oiled."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A see-saw is an example of a…",
+          "options": [
+            "Pulley",
+            "Lever",
+            "Wedge",
+            "Screw"
+          ],
+          "answer": 1,
+          "hint": "It turns on a middle point.",
+          "explain": "A see-saw is a lever turning on a fulcrum."
+        },
+        {
+          "q": "Which simple machine is used to draw water from a well?",
+          "options": [
+            "Pulley",
+            "Ramp",
+            "Knife",
+            "Screw"
+          ],
+          "answer": 0,
+          "hint": "A rope runs over a wheel.",
+          "explain": "A pulley helps lift the bucket."
+        },
+        {
+          "q": "A ramp for wheelchairs is an…",
+          "options": [
+            "Inclined plane",
+            "Axle",
+            "Pulley",
+            "Lever"
+          ],
+          "answer": 0,
+          "hint": "It is a slope.",
+          "explain": "A ramp is an inclined plane."
+        },
+        {
+          "q": "An axe splits wood because it is a…",
+          "options": [
+            "Wedge",
+            "Pulley",
+            "Wheel",
+            "Ramp"
+          ],
+          "answer": 0,
+          "hint": "It is thick at one end and sharp at the other.",
+          "explain": "A wedge pushes material apart."
+        },
+        {
+          "q": "The turning point of a lever is called the…",
+          "options": [
+            "Load",
+            "Effort",
+            "Fulcrum",
+            "Axle"
+          ],
+          "answer": 2,
+          "hint": "It starts with F.",
+          "explain": "The fulcrum is the point a lever turns on."
+        }
+      ]
     },
     {
       "code": "basic-computer-studies",
       "title": "Basic computer studies",
       "summary": "Parts of a computer, using a mouse and keyboard, and using devices safely.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A computer is a machine that takes in data, works on it and gives out information.",
+        "sections": [
+          {
+            "heading": "Parts of a computer",
+            "body": [
+              "The monitor (screen) shows information. The keyboard is for typing and the mouse for pointing and clicking.",
+              "The system unit holds the brain of the computer, the CPU. A printer puts information on paper."
+            ]
+          },
+          {
+            "heading": "Using devices safely",
+            "body": [
+              "Sit up straight, keep the screen at eye level and rest your eyes every 20 minutes.",
+              "Keep food and water away from computers. Never share your password, and tell an adult if something online upsets you."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which part would you use to type your name?",
+          "steps": [
+            "Typing means pressing letters.",
+            "Letters are on the keyboard."
+          ],
+          "answer": "The keyboard"
+        },
+        "key_points": [
+          "Input: keyboard, mouse. Output: monitor, printer.",
+          "The CPU in the system unit is the computer’s brain.",
+          "Rest your eyes, keep drinks away, keep passwords secret."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which part shows pictures and words?",
+          "options": [
+            "Keyboard",
+            "Monitor",
+            "Mouse",
+            "Speaker"
+          ],
+          "answer": 1,
+          "hint": "You look at it.",
+          "explain": "The monitor displays information."
+        },
+        {
+          "q": "Which device do you use to point and click?",
+          "options": [
+            "Printer",
+            "Mouse",
+            "Monitor",
+            "Scanner"
+          ],
+          "answer": 1,
+          "hint": "It is named after a small animal.",
+          "explain": "The mouse moves the pointer."
+        },
+        {
+          "q": "What is called the brain of the computer?",
+          "options": [
+            "CPU",
+            "Printer",
+            "Speaker",
+            "Cable"
+          ],
+          "answer": 0,
+          "hint": "It is inside the system unit.",
+          "explain": "The CPU processes all the data."
+        },
+        {
+          "q": "What should you do with your password?",
+          "options": [
+            "Share it with friends",
+            "Keep it secret",
+            "Write it on the wall",
+            "Post it online"
+          ],
+          "answer": 1,
+          "hint": "It protects your account.",
+          "explain": "Keep passwords secret; you may tell a parent."
+        },
+        {
+          "q": "Which device puts information on paper?",
+          "options": [
+            "Printer",
+            "Mouse",
+            "Keyboard",
+            "Monitor"
+          ],
+          "answer": 0,
+          "hint": "It prints.",
+          "explain": "A printer is an output device that makes paper copies."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

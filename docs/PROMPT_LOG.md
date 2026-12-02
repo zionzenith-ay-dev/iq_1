@@ -316,6 +316,26 @@
 
 ---
 
+#### PL-028 — PR description applied; more complete StudyMate subjects and TechKids courses
+
+**Prompt (verbatim):**
+
+> yes, apply the PR description update. Then add more complete courses and more subject into the study mate
+
+**Interpretation and assumptions**
+- "Apply the PR description update" = replace the pull request description with the Stage 3 draft prepared after batch 5.
+- "More complete courses" = TechKids courses moved from described modules to full content (lessons, a challenge and a quiz per module): Computer Literacy and Microsoft Office, and Graphics Design (both Pro). That makes 6 of 23 complete.
+- "More subjects into StudyMate":
+  - Described subjects completed: Elementary Basic Science and Technology, Social Studies, Verbal Reasoning and Quantitative Reasoning (all 7 Elementary subjects are now complete), plus Middle School English Language and Computer Studies.
+  - Two new subjects added, both written in full: Elementary Cultural and Creative Arts, and Middle School Civic Education. Both are on the Nigerian curriculum.
+  - Each topic has a lesson (explanation, worked example, key points) and 5 practice questions with hints and explanations. That is 235 new questions; StudyMate now has 400 in total.
+- New subjects are added through the reference seed (idempotent upsert) and the file plan. No migration was needed.
+- Creative Arts is tagged for promotion exams, not Common Entrance, because it is not a Common Entrance paper.
+- Mocks are built from subjects that have lessons, so BECE mocks now have 5 subjects (50 questions) and Common Entrance mocks 6 (60 questions). Tests and journeys are updated to match.
+- The content is original and still needs review by subject experts before launch (launch checklist).
+
+**Verification:** content validation; PHPUnit; smoke; 32 journey sections; Playwright (16); accessibility; architecture, lint and every generated-doc check; seeds re-run on both databases.
+
 #### PL-027 — Batch 5 of Stage 3; migrations, seeds and docs brought up to date
 
 **Prompt (verbatim):**

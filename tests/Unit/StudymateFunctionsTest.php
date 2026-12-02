@@ -25,7 +25,7 @@ final class StudymateFunctionsTest extends TestCase
             }
         }
         $this->assertSame([], $missing);
-        $this->assertCount(36, glob(IQS_ROOT . '/content/studymate/*/*/subject.json'));
+        $this->assertCount(38, glob(IQS_ROOT . '/content/studymate/*/*/subject.json'));
     }
 
     public function test_at_least_four_full_subjects_with_lessons_and_practice(): void

@@ -17,23 +17,24 @@ final class ExamprepFunctionsTest extends TestCase
 
     public function test_mock_subjects_match_level_and_exam_name(): void
     {
-        $this->assertSame(['basic-science', 'mathematics'], array_column(ep_mock_subjects(self::BECE), 'subject'));
-        $this->assertSame(['english-language', 'mathematics'], array_column(ep_mock_subjects(self::CE), 'subject'), 'JSS Mathematics also names Common Entrance but is the wrong level');
+        $this->assertSame(['basic-science', 'civic-education', 'computer-studies', 'english-language', 'mathematics'], array_column(ep_mock_subjects(self::BECE), 'subject'));
+        $this->assertSame(['basic-science-technology', 'english-language', 'mathematics', 'quantitative-reasoning', 'social-studies', 'verbal-reasoning'],
+            array_column(ep_mock_subjects(self::CE), 'subject'), 'JSS Mathematics also names Common Entrance but is the wrong level; Creative Arts is not a Common Entrance paper');
         $this->assertSame([], ep_mock_subjects(self::JAMB), 'no High School subject has lessons yet');
     }
 
     public function test_blueprint(): void
     {
         $bp = ep_blueprint(self::BECE);
-        $this->assertSame(20, $bp['items']);
-        $this->assertSame(20, $bp['minutes'], 'one minute per question');
+        $this->assertSame(50, $bp['items'], '10 questions from each of the 5 prepared BECE subjects');
+        $this->assertSame(50, $bp['minutes'], 'one minute per question');
         $this->assertNull(ep_blueprint(self::JAMB));
     }
 
     public function test_picked_questions_are_real_and_unique(): void
     {
         $refs = ep_pick_items(ep_blueprint(self::CE));
-        $this->assertCount(20, $refs);
+        $this->assertCount(60, $refs);
         $this->assertSame($refs, array_values(array_unique($refs)));
         foreach ($refs as $ref) {
             $this->assertNotNull(ep_item($ref), $ref);

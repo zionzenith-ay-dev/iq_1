@@ -2,7 +2,7 @@
   "level": "elementary",
   "subject": "verbal-reasoning",
   "title": "Verbal Reasoning",
-  "status": "outline",
+  "status": "full",
   "summary": "Word analogies, odd one out, codes, synonyms, sentence completion and letter sequences — practice for Common Entrance and school placement tests.",
   "outcomes": [
     "Solve word analogies and odd-one-out questions",
@@ -14,48 +14,592 @@
     "School placement tests"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "analogies",
       "title": "Analogies",
       "summary": "Find the word that completes a pair in the same way: hand is to glove as foot is to …",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "An analogy compares two pairs of words that are linked in the same way.",
+        "sections": [
+          {
+            "heading": "Finding the link",
+            "body": [
+              "Hand is to glove as foot is to sock: a glove covers a hand, and a sock covers a foot.",
+              "Say the link as a sentence: \"A ___ is used for ___\", \"A ___ is a baby ___\", \"___ is the opposite of ___\"."
+            ]
+          },
+          {
+            "heading": "Common links",
+            "body": [
+              "Young ones: cat → kitten, dog → puppy, goat → kid. Homes: bird → nest, bee → hive. Workers and tools: tailor → needle, farmer → hoe."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Bird is to nest as bee is to …",
+          "steps": [
+            "A nest is where a bird lives.",
+            "A bee lives in a hive."
+          ],
+          "answer": "Hive"
+        },
+        "key_points": [
+          "Turn the first pair into a sentence.",
+          "Use the same sentence for the second pair.",
+          "Check every option, then choose."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cat is to kitten as dog is to …",
+          "options": [
+            "Calf",
+            "Puppy",
+            "Cub",
+            "Foal"
+          ],
+          "answer": 1,
+          "hint": "A kitten is a baby cat.",
+          "explain": "A puppy is a baby dog."
+        },
+        {
+          "q": "Teacher is to school as doctor is to …",
+          "options": [
+            "Market",
+            "Hospital",
+            "Farm",
+            "Church"
+          ],
+          "answer": 1,
+          "hint": "Where does each work?",
+          "explain": "A doctor works in a hospital."
+        },
+        {
+          "q": "Hot is to cold as tall is to …",
+          "options": [
+            "High",
+            "Short",
+            "Big",
+            "Long"
+          ],
+          "answer": 1,
+          "hint": "Hot and cold are opposites.",
+          "explain": "The opposite of tall is short."
+        },
+        {
+          "q": "Farmer is to hoe as tailor is to …",
+          "options": [
+            "Needle",
+            "Chalk",
+            "Pot",
+            "Car"
+          ],
+          "answer": 0,
+          "hint": "Which tool does each use?",
+          "explain": "A tailor sews with a needle."
+        },
+        {
+          "q": "Eye is to see as ear is to …",
+          "options": [
+            "Smell",
+            "Hear",
+            "Taste",
+            "Touch"
+          ],
+          "answer": 1,
+          "hint": "What does each organ do?",
+          "explain": "We hear with our ears."
+        }
+      ]
     },
     {
       "code": "odd-one-out",
       "title": "Odd one out",
       "summary": "Pick the word that does not belong with the others and say why.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "In an odd-one-out question, all the words but one belong to the same group. Find the group, then find the word that does not fit.",
+        "sections": [
+          {
+            "heading": "Naming the group",
+            "body": [
+              "Mango, orange, pawpaw, carrot: three are fruits; carrot is a vegetable, so it is the odd one out.",
+              "Groups can be about meaning (animals, colours), word type (verbs, nouns) or spelling (all start with the same letter)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which is the odd one out: red, blue, chair, green?",
+          "steps": [
+            "Red, blue and green are colours.",
+            "A chair is furniture."
+          ],
+          "answer": "Chair"
+        },
+        "key_points": [
+          "Name the group in your head.",
+          "Check each word against the group.",
+          "Only one word should not fit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Odd one out: lion, tiger, goat, leopard",
+          "options": [
+            "Lion",
+            "Tiger",
+            "Goat",
+            "Leopard"
+          ],
+          "answer": 2,
+          "hint": "Three are wild cats.",
+          "explain": "Lion, tiger and leopard are big cats; a goat is not."
+        },
+        {
+          "q": "Odd one out: run, jump, swim, table",
+          "options": [
+            "Run",
+            "Jump",
+            "Swim",
+            "Table"
+          ],
+          "answer": 3,
+          "hint": "Three are action words.",
+          "explain": "Table is a noun; the others are verbs."
+        },
+        {
+          "q": "Odd one out: Monday, Friday, April, Sunday",
+          "options": [
+            "Monday",
+            "Friday",
+            "April",
+            "Sunday"
+          ],
+          "answer": 2,
+          "hint": "Three are days.",
+          "explain": "April is a month."
+        },
+        {
+          "q": "Odd one out: shirt, trousers, spoon, cap",
+          "options": [
+            "Shirt",
+            "Trousers",
+            "Spoon",
+            "Cap"
+          ],
+          "answer": 2,
+          "hint": "Which can’t you wear?",
+          "explain": "A spoon is for eating; the others are clothes."
+        },
+        {
+          "q": "Odd one out: square, triangle, circle, eight",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Eight"
+          ],
+          "answer": 3,
+          "hint": "Three are shapes.",
+          "explain": "Eight is a number."
+        }
+      ]
     },
     {
       "code": "word-codes",
       "title": "Word codes",
       "summary": "Crack codes where letters or numbers stand for other letters.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "In a word code, each letter is swapped for another letter or a number. Find the rule, then use it.",
+        "sections": [
+          {
+            "heading": "Letter shifts",
+            "body": [
+              "If CAT is written DBU, each letter moves one place forward: C→D, A→B, T→U.",
+              "Write the alphabet across the top of your page so you can count places quickly."
+            ]
+          },
+          {
+            "heading": "Number codes",
+            "body": [
+              "If A = 1, B = 2, C = 3 …, then BAD = 2 1 4."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If DOG is written EPH, how is PIG written?",
+          "steps": [
+            "D→E, O→P, G→H: each letter moves one place forward.",
+            "P→Q, I→J, G→H."
+          ],
+          "answer": "QJH"
+        },
+        "key_points": [
+          "Compare each letter with its code letter.",
+          "Count the steps forward or back.",
+          "Apply the same step to every letter."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If BAT is written CBU, how is CAT written?",
+          "options": [
+            "DBU",
+            "DBT",
+            "CBU",
+            "DAU"
+          ],
+          "answer": 0,
+          "hint": "Each letter moves one forward.",
+          "explain": "C→D, A→B, T→U gives DBU."
+        },
+        {
+          "q": "If A = 1, B = 2, C = 3, what is CAB?",
+          "options": [
+            "312",
+            "321",
+            "123",
+            "213"
+          ],
+          "answer": 0,
+          "hint": "Write each letter’s number.",
+          "explain": "C = 3, A = 1, B = 2: 312."
+        },
+        {
+          "q": "If MAN is written NBO, how is SUN written?",
+          "options": [
+            "TVO",
+            "TUO",
+            "RTM",
+            "TVN"
+          ],
+          "answer": 0,
+          "hint": "One step forward.",
+          "explain": "S→T, U→V, N→O gives TVO."
+        },
+        {
+          "q": "If FISH is written EHRG, what rule is used?",
+          "options": [
+            "One letter forward",
+            "One letter back",
+            "Two letters forward",
+            "Letters reversed"
+          ],
+          "answer": 1,
+          "hint": "Compare F and E.",
+          "explain": "Each letter moves one place back."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what word is 2 5 4?",
+          "options": [
+            "BED",
+            "BAD",
+            "BEE",
+            "DEB"
+          ],
+          "answer": 0,
+          "hint": "B is 2, E is 5, D is 4.",
+          "explain": "2 5 4 = B E D."
+        }
+      ]
     },
     {
       "code": "synonyms-and-antonyms",
       "title": "Synonyms and antonyms",
       "summary": "Choose words with the same or opposite meaning under time pressure.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Synonyms are words with the same or nearly the same meaning. Antonyms are words with opposite meanings.",
+        "sections": [
+          {
+            "heading": "Synonyms",
+            "body": [
+              "Big and large are synonyms. Happy, glad and joyful are synonyms."
+            ]
+          },
+          {
+            "heading": "Antonyms",
+            "body": [
+              "Big and small are antonyms. Some antonyms add un-, dis- or im-: happy → unhappy, honest → dishonest, possible → impossible."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is an antonym of \"ancient\"?",
+          "steps": [
+            "Ancient means very old.",
+            "The opposite of very old is new or modern."
+          ],
+          "answer": "Modern"
+        },
+        "key_points": [
+          "Synonym = same meaning. Antonym = opposite meaning.",
+          "Use the word in a sentence to check.",
+          "Prefixes un-, dis-, im- can make antonyms."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A synonym of \"begin\" is …",
+          "options": [
+            "End",
+            "Start",
+            "Stop",
+            "Finish"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "Begin and start mean the same."
+        },
+        {
+          "q": "An antonym of \"brave\" is …",
+          "options": [
+            "Bold",
+            "Cowardly",
+            "Strong",
+            "Fearless"
+          ],
+          "answer": 1,
+          "hint": "Opposite meaning.",
+          "explain": "A coward is the opposite of brave."
+        },
+        {
+          "q": "A synonym of \"tiny\" is …",
+          "options": [
+            "Huge",
+            "Small",
+            "Tall",
+            "Wide"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "Tiny means very small."
+        },
+        {
+          "q": "An antonym of \"honest\" is …",
+          "options": [
+            "Unhonest",
+            "Dishonest",
+            "Imhonest",
+            "Nonhonest"
+          ],
+          "answer": 1,
+          "hint": "Which prefix fits honest?",
+          "explain": "Dishonest is the opposite of honest."
+        },
+        {
+          "q": "A synonym of \"difficult\" is …",
+          "options": [
+            "Easy",
+            "Hard",
+            "Simple",
+            "Quick"
+          ],
+          "answer": 1,
+          "hint": "Same meaning.",
+          "explain": "Difficult and hard mean the same."
+        }
+      ]
     },
     {
       "code": "sentence-completion",
       "title": "Sentence completion",
       "summary": "Pick the word that best completes a sentence so it makes sense.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "In sentence completion, choose the word that makes the sentence correct and sensible.",
+        "sections": [
+          {
+            "heading": "Use the clues",
+            "body": [
+              "Read the whole sentence first. Words like \"but\" show a contrast; \"because\" shows a reason; \"and\" adds a similar idea.",
+              "Check that the word fits the grammar: a verb where an action is needed, the right tense, and singular or plural."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose the word: \"The road was ___, so we drove slowly.\" (wide / slippery / new)",
+          "steps": [
+            "\"So we drove slowly\" gives a reason to be careful.",
+            "A slippery road is a reason to slow down."
+          ],
+          "answer": "Slippery"
+        },
+        "key_points": [
+          "Read the whole sentence.",
+          "Look for clue words: but, because, so, and.",
+          "Read it again with your answer."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"She was tired, ___ she went to bed early.\"",
+          "options": [
+            "but",
+            "so",
+            "or",
+            "although"
+          ],
+          "answer": 1,
+          "hint": "Being tired is the reason.",
+          "explain": "\"So\" shows the result of being tired."
+        },
+        {
+          "q": "\"The boys ___ playing football now.\"",
+          "options": [
+            "is",
+            "are",
+            "was",
+            "be"
+          ],
+          "answer": 1,
+          "hint": "\"Boys\" is plural.",
+          "explain": "Plural subjects take \"are\"."
+        },
+        {
+          "q": "\"He is rich, ___ he is not proud.\"",
+          "options": [
+            "because",
+            "so",
+            "but",
+            "and so"
+          ],
+          "answer": 2,
+          "hint": "The two ideas contrast.",
+          "explain": "\"But\" shows a contrast."
+        },
+        {
+          "q": "\"Water ___ at 100 °C.\"",
+          "options": [
+            "freeze",
+            "boils",
+            "boil",
+            "freezes"
+          ],
+          "answer": 1,
+          "hint": "Water is singular; what happens at 100 °C?",
+          "explain": "Water boils at 100 °C."
+        },
+        {
+          "q": "\"Yesterday, we ___ to the zoo.\"",
+          "options": [
+            "go",
+            "went",
+            "going",
+            "goes"
+          ],
+          "answer": 1,
+          "hint": "\"Yesterday\" means the past.",
+          "explain": "Past tense: went."
+        }
+      ]
     },
     {
       "code": "sequences-of-letters",
       "title": "Sequences of letters",
       "summary": "Find the pattern in a series of letters and continue it.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A letter sequence follows a rule, just like a number pattern. Use the place of each letter in the alphabet.",
+        "sections": [
+          {
+            "heading": "Counting steps",
+            "body": [
+              "A, C, E, G: skip one letter each time, so the next is I.",
+              "Number the letters (A = 1, B = 2 …) if it helps: 1, 3, 5, 7, 9."
+            ]
+          },
+          {
+            "heading": "Pairs of letters",
+            "body": [
+              "AB, CD, EF, …: each pair is the next two letters, so GH comes next.",
+              "Some sequences go backwards: Z, X, V, T, R."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What comes next: B, E, H, K, …?",
+          "steps": [
+            "B to E is 3 steps; E to H is 3; H to K is 3.",
+            "K + 3 steps = N."
+          ],
+          "answer": "N"
+        },
+        "key_points": [
+          "Count the steps between letters.",
+          "Write the alphabet out to check.",
+          "Look for pairs and backward patterns."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What comes next: A, C, E, G, …?",
+          "options": [
+            "H",
+            "I",
+            "J",
+            "K"
+          ],
+          "answer": 1,
+          "hint": "Skip one letter.",
+          "explain": "G + 2 = I."
+        },
+        {
+          "q": "What comes next: Z, Y, X, W, …?",
+          "options": [
+            "U",
+            "V",
+            "T",
+            "A"
+          ],
+          "answer": 1,
+          "hint": "Backwards one at a time.",
+          "explain": "Before W comes V."
+        },
+        {
+          "q": "What comes next: AB, CD, EF, …?",
+          "options": [
+            "FG",
+            "GH",
+            "HI",
+            "EG"
+          ],
+          "answer": 1,
+          "hint": "Pairs of letters in order.",
+          "explain": "After EF comes GH."
+        },
+        {
+          "q": "What comes next: C, F, I, L, …?",
+          "options": [
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "answer": 2,
+          "hint": "Count the steps from C to F.",
+          "explain": "Add 3 each time: L + 3 = O."
+        },
+        {
+          "q": "What comes next: A, B, D, G, …?",
+          "options": [
+            "J",
+            "K",
+            "H",
+            "I"
+          ],
+          "answer": 1,
+          "hint": "Gaps grow: 1, 2, 3 …",
+          "explain": "G + 4 = K."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

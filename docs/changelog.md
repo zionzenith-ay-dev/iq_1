@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **More learning content:**
+  - **StudyMate:** every Elementary subject is now complete with lessons and practice, including Basic Science and Technology, Social Studies, Verbal Reasoning and Quantitative Reasoning.
+  - **Middle School:** English Language and Computer Studies are complete.
+  - **New subjects:** Cultural and Creative Arts (Elementary) and Civic Education (Middle School). That is 12 complete subjects and 400 practice questions with hints.
+  - **TechKids:** Computer Literacy and Microsoft Office, and Graphics Design are complete (6 complete courses).
+  - **Mocks:** BECE and Common Entrance mocks now include every prepared subject.
 - **Stage 3 — learning core to launch and the rest of the role pages:**
   - **Parents:** a page per child, class approvals, consents, wellbeing limits, the AI helper switch, a weekly report email, and appeals against Olympiad results.
   - **Offline:** the app keeps working without a connection; practice answered offline is sent when the connection returns, never counted twice.

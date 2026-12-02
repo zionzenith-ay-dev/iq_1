@@ -19,29 +19,29 @@ test('learner sits a BECE mock in the CBT simulator and reads the report', async
   await page.locator('form[action="/handlers/examprep-cbt-start"] button[type=submit]').first().click();
   await expect(page).toHaveURL(/\/learn\/examprep\/cbt\?session=/);
   const session = new URL(page.url()).searchParams.get('session');
-  await expect(page.getByText(/question 1 of 20/i)).toBeVisible();
+  await expect(page.getByText(/question 1 of 50/i)).toBeVisible();
   await expect(page.locator('[data-countdown]')).toBeVisible();
 
   const answers = JSON.parse(php(`echo json_encode(array_map(fn ($r) => (int) ep_item($r)['q']['answer'],
     json_decode((string) db_one('SELECT item_refs FROM ep_cbt_sessions WHERE id = ?', [${JSON.stringify(session)}])['item_refs'], true)));`));
-  expect(answers).toHaveLength(20);
+  expect(answers).toHaveLength(50);   // 10 from each of the 5 prepared BECE subjects
 
   // Question 1: flag it and move on without answering
   await page.locator('input[name=flag]').check();
   await page.locator('button[name=go][value="1"]').first().click();
-  for (let i = 1; i < 20; i++) {
-    await expect(page.getByText(new RegExp(`question ${i + 1} of 20`, 'i'))).toBeVisible();
+  for (let i = 1; i < 50; i++) {
+    await expect(page.getByText(new RegExp(`question ${i + 1} of 50`, 'i'))).toBeVisible();
     await page.locator(`input[name=a][value="${answers[i]}"]`).check();
-    const next = i < 19 ? page.locator(`#cbt-form .form-actions button[name=go][value="${i + 1}"]`) : page.locator('#cbt-form .form-actions button[name=go]').last();
+    const next = i < 49 ? page.locator(`#cbt-form .form-actions button[name=go][value="${i + 1}"]`) : page.locator('#cbt-form .form-actions button[name=go]').last();
     await next.click();
   }
   // The grid shows question 1 as flagged and the others as answered
   await expect(page.locator('.cbt__num.is-flagged')).toHaveCount(1);
-  await expect(page.locator('.cbt__num.is-answered')).toHaveCount(19);
+  await expect(page.locator('.cbt__num.is-answered')).toHaveCount(49);
 
   await page.locator('button[name=submit]').click();   // confirm() accepted
   await expect(page).toHaveURL(/\/learn\/examprep\/report\?session=/);
-  await expect(page.getByText('You scored 19 of 20 (95%)')).toBeVisible();
+  await expect(page.getByText('You scored 49 of 50 (98%)')).toBeVisible();
   await expect(page.getByText('Topics to revise')).toBeVisible();
   await expect(page.getByText('Not answered').first()).toBeVisible();
 });

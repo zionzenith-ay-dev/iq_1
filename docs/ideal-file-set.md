@@ -36,7 +36,7 @@
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 13 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
-| Learning content | 188 | 188 | 0 | 0 | 0 | 100% |
+| Learning content | 192 | 192 | 0 | 0 | 0 | 100% |
 | Parent pages | 15 | 15 | 0 | 0 | 0 | 100% |
 | Public website | 56 | 56 | 0 | 0 | 0 | 100% |
 | Repository root | 16 | 16 | 0 | 0 | 0 | 100% |
@@ -55,7 +55,7 @@
 | Tests | 172 | 139 | 0 | 33 | 0 | 81% |
 | Translations | 103 | 31 | 0 | 72 | 0 | 30% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1638** | **1340** | **16** | **282** | **0** | **82%** |
+| **All files** | **1642** | **1344** | **16** | **282** | **0** | **82%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

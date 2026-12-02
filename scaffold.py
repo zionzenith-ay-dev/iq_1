@@ -105,10 +105,10 @@ TECHKIDS_COURSES = [
 STUDYMATE_LEVELS = [
     ("elementary", "Elementary", "Nursery 3 – Primary 6", "5–11",
      ["mathematics", "english-language", "basic-science-technology", "social-studies",
-      "verbal-reasoning", "quantitative-reasoning"]),
+      "verbal-reasoning", "quantitative-reasoning", "cultural-and-creative-arts"]),
     ("middle-school", "Middle School", "JSS 1–3", "11–14",
      ["mathematics", "english-language", "basic-science", "basic-technology", "social-studies",
-      "business-studies", "computer-studies", "french"]),
+      "business-studies", "computer-studies", "french", "civic-education"]),
     ("high-school", "High School", "SSS 1–3", "14–18",
      ["mathematics", "further-mathematics", "english-language", "physics", "chemistry", "biology",
       "economics", "government", "literature-in-english", "geography", "accounting",

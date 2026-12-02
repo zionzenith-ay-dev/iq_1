@@ -2,7 +2,7 @@
   "level": "elementary",
   "subject": "social-studies",
   "title": "Social Studies",
-  "status": "outline",
+  "status": "full",
   "summary": "Family and community, culture and festivals, Nigeria’s states and symbols, rights and responsibilities, transport and safety for Primary 1–6.",
   "outcomes": [
     "Describe the family, community and Nigeria’s cultures and festivals",
@@ -13,48 +13,610 @@
     "Common Entrance"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "family-and-community",
       "title": "Family and community",
       "summary": "Members of the family and community, their roles, and how we help one another.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "A family is a group of people related by birth, marriage or adoption. Families live together in communities.",
+        "sections": [
+          {
+            "heading": "Types of family",
+            "body": [
+              "A nuclear family is father, mother and children. An extended family also includes grandparents, uncles, aunts and cousins.",
+              "Every member has roles: parents provide and care, children help with chores and respect elders."
+            ]
+          },
+          {
+            "heading": "The community",
+            "body": [
+              "A community is people living in one area who share places like the market, school, clinic and place of worship.",
+              "Community helpers include teachers, nurses, farmers, police officers and traders. We help one another through communal work, such as clearing a road."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Tunde lives with his parents, sister and grandmother. What type of family is this?",
+          "steps": [
+            "A nuclear family is parents and children only.",
+            "Adding a grandmother makes it extended."
+          ],
+          "answer": "An extended family"
+        },
+        "key_points": [
+          "Nuclear: parents and children. Extended: also relatives.",
+          "Each family member has roles.",
+          "Community helpers serve everyone."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A family of father, mother and children only is a…",
+          "options": [
+            "Extended family",
+            "Nuclear family",
+            "Community",
+            "Clan"
+          ],
+          "answer": 1,
+          "hint": "It is the smallest family unit.",
+          "explain": "Parents and their children form a nuclear family."
+        },
+        {
+          "q": "Who looks after sick people in the community?",
+          "options": [
+            "Farmer",
+            "Nurse",
+            "Tailor",
+            "Driver"
+          ],
+          "answer": 1,
+          "hint": "They work in a clinic.",
+          "explain": "Nurses care for the sick."
+        },
+        {
+          "q": "Which is a good way to help your family?",
+          "options": [
+            "Refusing chores",
+            "Helping to sweep the house",
+            "Shouting at elders",
+            "Wasting food"
+          ],
+          "answer": 1,
+          "hint": "Think of chores.",
+          "explain": "Doing chores helps the family."
+        },
+        {
+          "q": "Your uncle’s child is your…",
+          "options": [
+            "Brother",
+            "Cousin",
+            "Nephew",
+            "Grandparent"
+          ],
+          "answer": 1,
+          "hint": "It is a relative in the extended family.",
+          "explain": "Your parent’s sibling’s child is your cousin."
+        },
+        {
+          "q": "People clearing a road together is called…",
+          "options": [
+            "Communal work",
+            "Trading",
+            "Farming",
+            "Schooling"
+          ],
+          "answer": 0,
+          "hint": "The whole community joins in.",
+          "explain": "Working together for the community is communal work."
+        }
+      ]
     },
     {
       "code": "culture-and-festivals",
       "title": "Culture and festivals",
       "summary": "Nigerian cultures, languages, foods, dress and festivals such as Eid, Christmas, Argungu and Durbar.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Culture is the way of life of a people: their language, food, dress, music and beliefs. Nigeria has many cultures.",
+        "sections": [
+          {
+            "heading": "Many peoples, one nation",
+            "body": [
+              "Nigeria has more than 250 ethnic groups. Three of the largest are Hausa, Igbo and Yoruba; others include Ijaw, Kanuri, Tiv, Ibibio and Edo.",
+              "Foods differ by area: tuwo shinkafa, ofe onugbu (bitter-leaf soup), amala and ewedu, edikang ikong and many more."
+            ]
+          },
+          {
+            "heading": "Festivals",
+            "body": [
+              "Religious festivals include Eid el-Fitr, Eid el-Kabir, Christmas and Easter.",
+              "Cultural festivals include the Argungu Fishing Festival (Kebbi), Durbar (northern emirates), the New Yam Festival (Igbo land), Osun-Osogbo (Osun) and the Calabar Carnival (Cross River)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which festival is famous for fishing competitions in Kebbi State?",
+          "steps": [
+            "The festival takes place in Argungu, Kebbi State.",
+            "Fishermen compete to catch the biggest fish."
+          ],
+          "answer": "The Argungu Fishing Festival"
+        },
+        "key_points": [
+          "Culture includes language, food, dress, music and beliefs.",
+          "Nigeria has 250+ ethnic groups.",
+          "We respect every culture and festival."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which festival is held in Kebbi State?",
+          "options": [
+            "Calabar Carnival",
+            "Argungu Fishing Festival",
+            "Osun-Osogbo",
+            "New Yam"
+          ],
+          "answer": 1,
+          "hint": "It is about fishing.",
+          "explain": "Argungu is in Kebbi State."
+        },
+        {
+          "q": "Which of these is part of a people’s culture?",
+          "options": [
+            "Their language",
+            "The weather",
+            "The sun",
+            "The sea"
+          ],
+          "answer": 0,
+          "hint": "People create it and pass it on.",
+          "explain": "Language is part of culture."
+        },
+        {
+          "q": "Durbar is a festival with…",
+          "options": [
+            "Horse riders",
+            "Fishing",
+            "Yam eating",
+            "Boat races only"
+          ],
+          "answer": 0,
+          "hint": "Think of decorated horses.",
+          "explain": "Durbar features colourful horse riders."
+        },
+        {
+          "q": "Which festival celebrates the first harvest of yams?",
+          "options": [
+            "Eid el-Kabir",
+            "New Yam Festival",
+            "Christmas",
+            "Argungu"
+          ],
+          "answer": 1,
+          "hint": "Yams are harvested…",
+          "explain": "The New Yam Festival celebrates the yam harvest."
+        },
+        {
+          "q": "How should we treat cultures that differ from ours?",
+          "options": [
+            "Laugh at them",
+            "Respect them",
+            "Ignore them",
+            "Ban them"
+          ],
+          "answer": 1,
+          "hint": "We are one nation.",
+          "explain": "Respecting other cultures keeps us united."
+        }
+      ]
     },
     {
       "code": "nigeria-states-and-symbols",
       "title": "Nigeria: states and symbols",
       "summary": "The 36 states and the FCT, Abuja, the flag, coat of arms, anthem and pledge.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria has 36 states and the Federal Capital Territory, Abuja. National symbols remind us that we are one country.",
+        "sections": [
+          {
+            "heading": "States and capital",
+            "body": [
+              "Abuja is the capital of Nigeria. Each state has its own capital, such as Ikeja (Lagos), Kano (Kano) and Enugu (Enugu).",
+              "Nigeria became independent on 1 October 1960."
+            ]
+          },
+          {
+            "heading": "National symbols",
+            "body": [
+              "The flag is green, white, green: green for agriculture and white for peace and unity.",
+              "Other symbols include the coat of arms, the national anthem and the national pledge. We stand still and respectful when the anthem is played."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does the white band on the Nigerian flag stand for?",
+          "steps": [
+            "The flag has two green bands and one white band.",
+            "Green stands for agriculture; white stands for peace and unity."
+          ],
+          "answer": "Peace and unity"
+        },
+        "key_points": [
+          "36 states plus the FCT; capital: Abuja.",
+          "Flag: green (agriculture), white (peace and unity).",
+          "Independence Day: 1 October 1960."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many states does Nigeria have?",
+          "options": [
+            "30",
+            "36",
+            "37",
+            "19"
+          ],
+          "answer": 1,
+          "hint": "The FCT is not a state.",
+          "explain": "Nigeria has 36 states plus the FCT."
+        },
+        {
+          "q": "What is the capital of Nigeria?",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Abuja",
+            "Ibadan"
+          ],
+          "answer": 2,
+          "hint": "It is in the FCT.",
+          "explain": "Abuja has been the capital since 1991."
+        },
+        {
+          "q": "The green on the flag stands for…",
+          "options": [
+            "Peace",
+            "Agriculture",
+            "Water",
+            "Strength"
+          ],
+          "answer": 1,
+          "hint": "Think of farms.",
+          "explain": "Green stands for Nigeria’s farmland."
+        },
+        {
+          "q": "When did Nigeria become independent?",
+          "options": [
+            "1 October 1960",
+            "29 May 1999",
+            "12 June 1993",
+            "1 January 1960"
+          ],
+          "answer": 0,
+          "hint": "We celebrate Independence Day in October.",
+          "explain": "Nigeria gained independence on 1 October 1960."
+        },
+        {
+          "q": "What should you do when the national anthem is played?",
+          "options": [
+            "Keep playing",
+            "Stand still and respectfully",
+            "Sit and chat",
+            "Walk away"
+          ],
+          "answer": 1,
+          "hint": "Show respect.",
+          "explain": "Stand still and respectful for the anthem."
+        }
+      ]
     },
     {
       "code": "rights-and-responsibilities",
       "title": "Rights and responsibilities",
       "summary": "Children’s rights and our duties at home, at school and in the community.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Rights are things every child should have. Responsibilities are the duties we carry out for others.",
+        "sections": [
+          {
+            "heading": "Children’s rights",
+            "body": [
+              "Every child has the right to life, a name, education, health care, food and shelter, play, and protection from harm.",
+              "In Nigeria these are written in the Child’s Rights Act (2003)."
+            ]
+          },
+          {
+            "heading": "Our responsibilities",
+            "body": [
+              "At home: obey parents, help with chores. At school: be punctual, respect teachers, keep the school clean.",
+              "In the community: obey laws, respect elders and others, keep the environment clean."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is going to school a right or a responsibility?",
+          "steps": [
+            "Every child should be able to go to school.",
+            "So education is a right; doing your homework is a responsibility."
+          ],
+          "answer": "A right (education)"
+        },
+        "key_points": [
+          "Rights: life, name, education, health, shelter, play, protection.",
+          "Responsibilities are duties to others.",
+          "Rights and responsibilities go together."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a child’s right?",
+          "options": [
+            "Education",
+            "Paying taxes",
+            "Driving a car",
+            "Voting"
+          ],
+          "answer": 0,
+          "hint": "Every child should have it.",
+          "explain": "Education is a right of every child."
+        },
+        {
+          "q": "Which is a responsibility of a pupil?",
+          "options": [
+            "Coming to school on time",
+            "Fighting classmates",
+            "Breaking chairs",
+            "Skipping classes"
+          ],
+          "answer": 0,
+          "hint": "What does a good pupil do?",
+          "explain": "Being punctual is a pupil’s duty."
+        },
+        {
+          "q": "Which law protects the rights of children in Nigeria?",
+          "options": [
+            "The Child’s Rights Act",
+            "The Traffic Act",
+            "The Tax Act",
+            "The Farming Act"
+          ],
+          "answer": 0,
+          "hint": "It is named after children.",
+          "explain": "The Child’s Rights Act (2003) protects children."
+        },
+        {
+          "q": "If an adult hurts a child, the child should…",
+          "options": [
+            "Keep it secret",
+            "Tell a trusted adult",
+            "Hurt someone else",
+            "Run from home"
+          ],
+          "answer": 1,
+          "hint": "Children have the right to protection.",
+          "explain": "Telling a trusted adult helps keep the child safe."
+        },
+        {
+          "q": "Keeping your environment clean is a responsibility to your…",
+          "options": [
+            "Community",
+            "Phone",
+            "Toy",
+            "Pet only"
+          ],
+          "answer": 0,
+          "hint": "Everyone shares it.",
+          "explain": "A clean environment helps the whole community."
+        }
+      ]
     },
     {
       "code": "transport-and-communication",
       "title": "Transport and communication",
       "summary": "Ways people and goods travel and how messages are sent, from town criers to mobile phones.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Transport moves people and goods. Communication sends messages from one person to another.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "Land: walking, bicycles, cars, buses, trains. Water: canoes, boats and ships. Air: aeroplanes and helicopters.",
+              "Long ago people walked and used animals such as horses, camels and donkeys."
+            ]
+          },
+          {
+            "heading": "Communication",
+            "body": [
+              "Old ways include the town crier, talking drums and messengers. Modern ways include letters, radio, television, telephones and the internet.",
+              "Use communication tools kindly and safely: never share personal details with strangers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A trader in Lagos wants to send cloth to London quickly. Which transport is best?",
+          "steps": [
+            "London is across the sea, very far away.",
+            "Air transport is the fastest over long distances."
+          ],
+          "answer": "An aeroplane (air transport)"
+        },
+        "key_points": [
+          "Transport: land, water, air.",
+          "Old communication: town crier, talking drum. Modern: phone, internet.",
+          "Keep personal details private."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is water transport?",
+          "options": [
+            "Bus",
+            "Canoe",
+            "Train",
+            "Aeroplane"
+          ],
+          "answer": 1,
+          "hint": "It floats.",
+          "explain": "A canoe moves on water."
+        },
+        {
+          "q": "Which is an old way of passing messages in a village?",
+          "options": [
+            "Town crier",
+            "Email",
+            "Text message",
+            "Television"
+          ],
+          "answer": 0,
+          "hint": "He walks round with a gong.",
+          "explain": "The town crier announces news to the village."
+        },
+        {
+          "q": "Which is the fastest way to travel from Lagos to Abuja?",
+          "options": [
+            "Walking",
+            "Aeroplane",
+            "Bicycle",
+            "Canoe"
+          ],
+          "answer": 1,
+          "hint": "It flies.",
+          "explain": "Air transport is fastest over long distances."
+        },
+        {
+          "q": "Which animal was used for transport in the desert?",
+          "options": [
+            "Camel",
+            "Goat",
+            "Cat",
+            "Dog"
+          ],
+          "answer": 0,
+          "hint": "It can go days without water.",
+          "explain": "Camels carried people and goods across the desert."
+        },
+        {
+          "q": "Someone you don’t know online asks for your home address. You should…",
+          "options": [
+            "Give it",
+            "Refuse and tell an adult",
+            "Send a photo too",
+            "Ask their address"
+          ],
+          "answer": 1,
+          "hint": "Keep personal details private.",
+          "explain": "Never share personal details; tell a trusted adult."
+        }
+      ]
     },
     {
       "code": "safety-at-home-and-school",
       "title": "Safety at home and school",
       "summary": "Road safety, fire safety, safe and unsafe touch, and who to tell when something is wrong.",
-      "minutes": 20
+      "minutes": 20,
+      "lesson": {
+        "intro": "Staying safe means knowing the dangers around us and what to do.",
+        "sections": [
+          {
+            "heading": "Road and fire safety",
+            "body": [
+              "Cross at a zebra crossing. Look right, look left, look right again, and cross when the road is clear. Never play on the road.",
+              "Keep away from fire, matches, gas cookers and naked wires. If there is a fire, shout for help, get out and stay out."
+            ]
+          },
+          {
+            "heading": "Your body is yours",
+            "body": [
+              "Safe touch makes you feel cared for, like a hug from a parent. Unsafe touch makes you feel scared or uncomfortable, or is on parts covered by underwear.",
+              "Say NO, get away, and tell a trusted adult. It is never your fault, and you should keep telling until someone helps."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You are about to cross a road. What do you do first?",
+          "steps": [
+            "Find a safe place like a zebra crossing.",
+            "Look right, left, then right again before crossing."
+          ],
+          "answer": "Stop at a safe place and look right, left, right."
+        },
+        "key_points": [
+          "Look right, left, right; use zebra crossings.",
+          "Keep away from fire and naked wires; get out and stay out.",
+          "Unsafe touch: say NO, go, tell."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Where is the safest place to cross a road?",
+          "options": [
+            "Between parked cars",
+            "At a zebra crossing",
+            "At a bend",
+            "Anywhere quickly"
+          ],
+          "answer": 1,
+          "hint": "It has black and white stripes.",
+          "explain": "Zebra crossings are made for people to cross."
+        },
+        {
+          "q": "If you see a naked electric wire, you should…",
+          "options": [
+            "Touch it",
+            "Keep away and tell an adult",
+            "Pull it",
+            "Step on it"
+          ],
+          "answer": 1,
+          "hint": "Electricity can kill.",
+          "explain": "Keep away and report it."
+        },
+        {
+          "q": "If someone touches you in a way that makes you uncomfortable, you should…",
+          "options": [
+            "Keep it a secret",
+            "Say NO, get away and tell a trusted adult",
+            "Blame yourself",
+            "Do nothing"
+          ],
+          "answer": 1,
+          "hint": "Say NO, go, tell.",
+          "explain": "Tell a trusted adult; it is never your fault."
+        },
+        {
+          "q": "During a fire, you should…",
+          "options": [
+            "Hide under the bed",
+            "Get out and stay out",
+            "Go back for toys",
+            "Open the gas"
+          ],
+          "answer": 1,
+          "hint": "Leave the building quickly.",
+          "explain": "Get out, stay out and call for help."
+        },
+        {
+          "q": "Which is a safe place to play?",
+          "options": [
+            "On the road",
+            "In the school field",
+            "Near the cooking gas",
+            "By a busy road"
+          ],
+          "answer": 1,
+          "hint": "Away from cars and fire.",
+          "explain": "A playground or field is safe for play."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

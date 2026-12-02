@@ -1,0 +1,523 @@
+{
+  "level": "middle-school",
+  "subject": "civic-education",
+  "title": "Civic Education",
+  "status": "full",
+  "summary": "Values, citizenship, rights and duties, government and the rule of law for JSS 1–3, with real Nigerian examples and BECE-style practice.",
+  "outcomes": [
+    "Explain national values such as honesty, cooperation and discipline, and show them in daily life",
+    "Describe the rights and duties of citizens and how to become a Nigerian citizen",
+    "Explain the arms and levels of government and how democracy and elections work",
+    "Describe the rule of law, human rights and how to stay away from drug abuse and other social problems"
+  ],
+  "exams": [
+    "BECE (JSCE)"
+  ],
+  "coming_later": [
+    "Labs and simulations where useful",
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
+  ],
+  "topics": [
+    {
+      "code": "national-values",
+      "title": "National values",
+      "summary": "Honesty, integrity, cooperation, discipline, contentment and patriotism, and why they matter.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Values are beliefs about what is right and good that guide how we behave. Nigeria’s national values help us live together in peace.",
+        "sections": [
+          {
+            "heading": "Key values",
+            "body": [
+              "Honesty: telling the truth and not cheating. Integrity: doing what is right even when no one is watching.",
+              "Cooperation: working together for a common goal. Discipline: self-control and obeying rules. Contentment: being satisfied with what you have legitimately earned. Patriotism: love and loyalty to your country."
+            ]
+          },
+          {
+            "heading": "Why values matter",
+            "body": [
+              "Values build trust, reduce corruption and conflict, and help the nation develop.",
+              "Examination malpractice, bribery and stealing public money are the opposite of honesty and integrity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A pupil finds ₦5,000 in the school field and hands it to the head teacher. Which value is shown?",
+          "steps": [
+            "The pupil could have kept the money unseen.",
+            "Returning it is truthful and right."
+          ],
+          "answer": "Honesty (and integrity)"
+        },
+        "key_points": [
+          "Honesty, integrity, cooperation, discipline, contentment, patriotism.",
+          "Values build trust and reduce corruption.",
+          "Exam malpractice breaks honesty."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Doing the right thing even when nobody is watching is…",
+          "options": [
+            "Integrity",
+            "Pride",
+            "Greed",
+            "Laziness"
+          ],
+          "answer": 0,
+          "hint": "It comes from inside.",
+          "explain": "That is integrity."
+        },
+        {
+          "q": "Working together to clean the school compound shows…",
+          "options": [
+            "Cooperation",
+            "Contentment",
+            "Selfishness",
+            "Patriotism only"
+          ],
+          "answer": 0,
+          "hint": "Working together…",
+          "explain": "Joint effort is cooperation."
+        },
+        {
+          "q": "Being satisfied with what you have honestly earned is…",
+          "options": [
+            "Greed",
+            "Contentment",
+            "Envy",
+            "Laziness"
+          ],
+          "answer": 1,
+          "hint": "Not wanting more at any cost.",
+          "explain": "That is contentment."
+        },
+        {
+          "q": "Which is the opposite of honesty?",
+          "options": [
+            "Truthfulness",
+            "Examination malpractice",
+            "Hard work",
+            "Punctuality"
+          ],
+          "answer": 1,
+          "hint": "It involves cheating.",
+          "explain": "Cheating in exams is dishonest."
+        },
+        {
+          "q": "Love and loyalty to one’s country is…",
+          "options": [
+            "Patriotism",
+            "Tribalism",
+            "Corruption",
+            "Indiscipline"
+          ],
+          "answer": 0,
+          "hint": "Patria means fatherland.",
+          "explain": "This is patriotism."
+        }
+      ]
+    },
+    {
+      "code": "citizenship",
+      "title": "Citizenship",
+      "summary": "Who a citizen is, ways of becoming a Nigerian citizen, and a citizen’s duties and obligations.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "A citizen is a full, legal member of a country, with rights and duties. Nigeria’s 1999 Constitution says how a person becomes a citizen.",
+        "sections": [
+          {
+            "heading": "Becoming a citizen",
+            "body": [
+              "By birth: born in or outside Nigeria to a parent or grandparent who is Nigerian.",
+              "By registration: for example, a foreign woman married to a Nigerian man. By naturalisation: a foreigner who has lived in Nigeria for a long time (at least 15 years) and meets the conditions."
+            ]
+          },
+          {
+            "heading": "Duties of a citizen",
+            "body": [
+              "Obey the laws, pay taxes, vote in elections, respect the national flag and anthem, protect public property, and help the police and other authorities.",
+              "Citizens may lose citizenship gained by registration or naturalisation for disloyalty or serious crimes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ama was born in Ghana to a Nigerian mother. Can she be a Nigerian citizen?",
+          "steps": [
+            "Citizenship by birth includes people born outside Nigeria.",
+            "At least one parent must be Nigerian; her mother is."
+          ],
+          "answer": "Yes, by birth"
+        },
+        "key_points": [
+          "Three ways: birth, registration, naturalisation.",
+          "Duties: obey laws, pay taxes, vote, protect public property.",
+          "Rights come with duties."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a duty of a citizen?",
+          "options": [
+            "Paying taxes",
+            "Destroying public property",
+            "Avoiding elections",
+            "Disobeying laws"
+          ],
+          "answer": 0,
+          "hint": "It funds government.",
+          "explain": "Paying taxes is a civic duty."
+        },
+        {
+          "q": "A foreigner who has lived in Nigeria for many years may become a citizen by…",
+          "options": [
+            "Birth",
+            "Naturalisation",
+            "Tourism",
+            "Marriage of a friend"
+          ],
+          "answer": 1,
+          "hint": "Long residence.",
+          "explain": "That is naturalisation."
+        },
+        {
+          "q": "Which document sets out the rules on Nigerian citizenship?",
+          "options": [
+            "The 1999 Constitution",
+            "A school timetable",
+            "A newspaper",
+            "A bank statement"
+          ],
+          "answer": 0,
+          "hint": "It is the highest law.",
+          "explain": "The Constitution sets out citizenship."
+        },
+        {
+          "q": "Protecting public property such as streetlights is…",
+          "options": [
+            "A duty of citizens",
+            "Only the police’s job",
+            "Not important",
+            "Against the law"
+          ],
+          "answer": 0,
+          "hint": "It belongs to all of us.",
+          "explain": "Every citizen should protect public property."
+        },
+        {
+          "q": "A foreign woman married to a Nigerian man can become a citizen by…",
+          "options": [
+            "Registration",
+            "Birth",
+            "Conquest",
+            "Election"
+          ],
+          "answer": 0,
+          "hint": "She applies after marriage.",
+          "explain": "This is citizenship by registration."
+        }
+      ]
+    },
+    {
+      "code": "government-and-democracy",
+      "title": "Government and democracy",
+      "summary": "The three arms and three tiers of government, democracy and how elections work.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Government is the body that makes, carries out and interprets laws for a country. Nigeria is a federal, democratic republic.",
+        "sections": [
+          {
+            "heading": "Arms and tiers",
+            "body": [
+              "Three arms: the legislature makes laws (National Assembly: Senate and House of Representatives); the executive carries them out (President, governors, ministers); the judiciary interprets laws (courts).",
+              "Three tiers (levels): federal, state and local government. Nigeria has 774 local government areas."
+            ]
+          },
+          {
+            "heading": "Democracy and elections",
+            "body": [
+              "Democracy is government of the people, by the people, for the people. Citizens choose leaders in free and fair elections.",
+              "INEC (the Independent National Electoral Commission) conducts federal and state elections. Citizens aged 18 and over can register and vote."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which arm of government would decide whether a new law breaks the Constitution?",
+          "steps": [
+            "Laws are interpreted by the courts.",
+            "The courts are the judiciary."
+          ],
+          "answer": "The judiciary"
+        },
+        "key_points": [
+          "Legislature makes, executive carries out, judiciary interprets.",
+          "Federal, state and local tiers; 774 LGAs.",
+          "INEC conducts elections; voting age is 18."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which arm of government makes laws?",
+          "options": [
+            "Executive",
+            "Legislature",
+            "Judiciary",
+            "Police"
+          ],
+          "answer": 1,
+          "hint": "The National Assembly.",
+          "explain": "The legislature makes laws."
+        },
+        {
+          "q": "How many local government areas does Nigeria have?",
+          "options": [
+            "36",
+            "774",
+            "109",
+            "360"
+          ],
+          "answer": 1,
+          "hint": "Far more than the states.",
+          "explain": "Nigeria has 774 LGAs."
+        },
+        {
+          "q": "Which body conducts general elections in Nigeria?",
+          "options": [
+            "INEC",
+            "NNPC",
+            "NAFDAC",
+            "WAEC"
+          ],
+          "answer": 0,
+          "hint": "Electoral Commission.",
+          "explain": "INEC conducts elections."
+        },
+        {
+          "q": "The minimum voting age in Nigeria is…",
+          "options": [
+            "16",
+            "18",
+            "21",
+            "25"
+          ],
+          "answer": 1,
+          "hint": "Adulthood.",
+          "explain": "Citizens aged 18 and above can vote."
+        },
+        {
+          "q": "\"Government of the people, by the people, for the people\" describes…",
+          "options": [
+            "Monarchy",
+            "Democracy",
+            "Military rule",
+            "Dictatorship"
+          ],
+          "answer": 1,
+          "hint": "Abraham Lincoln’s definition.",
+          "explain": "This defines democracy."
+        }
+      ]
+    },
+    {
+      "code": "rule-of-law-and-human-rights",
+      "title": "Rule of law and human rights",
+      "summary": "Equality before the law, fundamental human rights and where to seek help when they are abused.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "The rule of law means everyone, including leaders, is subject to the law. Human rights are freedoms every person has because they are human.",
+        "sections": [
+          {
+            "heading": "Rule of law",
+            "body": [
+              "Principles: supremacy of the law, equality before the law, and the right to a fair hearing.",
+              "No one should be punished except for breaking a law, after a fair trial in a court."
+            ]
+          },
+          {
+            "heading": "Fundamental human rights",
+            "body": [
+              "Chapter IV of the 1999 Constitution lists rights including life, dignity, personal liberty, fair hearing, privacy, freedom of thought and religion, expression, peaceful assembly, movement and freedom from discrimination.",
+              "When rights are abused, people can go to the courts, the National Human Rights Commission, legal aid or trusted NGOs. Children can tell a trusted adult or call a child helpline."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A rich man is arrested for theft and says the law should not apply to him. Which principle answers him?",
+          "steps": [
+            "The rule of law says the law is above everyone.",
+            "All persons are equal before the law."
+          ],
+          "answer": "Equality before the law"
+        },
+        "key_points": [
+          "Supremacy of law, equality before the law, fair hearing.",
+          "Rights are in Chapter IV of the 1999 Constitution.",
+          "Seek help from courts, NHRC, legal aid or a trusted adult."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Everyone is equal before the law\" is a principle of…",
+          "options": [
+            "Rule of law",
+            "Military rule",
+            "Federalism only",
+            "Taxation"
+          ],
+          "answer": 0,
+          "hint": "No one is above the law.",
+          "explain": "Equality before the law is part of the rule of law."
+        },
+        {
+          "q": "Which chapter of the 1999 Constitution lists fundamental rights?",
+          "options": [
+            "Chapter I",
+            "Chapter II",
+            "Chapter IV",
+            "Chapter VIII"
+          ],
+          "answer": 2,
+          "hint": "Chapter four.",
+          "explain": "Chapter IV lists fundamental human rights."
+        },
+        {
+          "q": "The right to be heard before judgement is…",
+          "options": [
+            "Right to fair hearing",
+            "Right to vote",
+            "Right to property",
+            "Right to movement"
+          ],
+          "answer": 0,
+          "hint": "Both sides are heard.",
+          "explain": "This is the right to a fair hearing."
+        },
+        {
+          "q": "Which body protects and promotes human rights in Nigeria?",
+          "options": [
+            "National Human Rights Commission",
+            "Nigerian Breweries",
+            "WAEC",
+            "NEPA"
+          ],
+          "answer": 0,
+          "hint": "Its name says it.",
+          "explain": "The NHRC handles human rights complaints."
+        },
+        {
+          "q": "Which is a fundamental human right?",
+          "options": [
+            "Right to life",
+            "Right to cheat",
+            "Right to steal",
+            "Right to bully"
+          ],
+          "answer": 0,
+          "hint": "It protects everyone.",
+          "explain": "The right to life is fundamental."
+        }
+      ]
+    },
+    {
+      "code": "drug-abuse-and-social-problems",
+      "title": "Drug abuse and social problems",
+      "summary": "Drug and substance abuse, cultism, human trafficking and how to stay safe and get help.",
+      "minutes": 25,
+      "lesson": {
+        "intro": "Drug abuse is using a drug or substance in a way or amount that harms the body or mind, or without a doctor’s advice.",
+        "sections": [
+          {
+            "heading": "Drug abuse",
+            "body": [
+              "Commonly abused substances include tramadol, codeine cough syrup, cannabis, alcohol, tobacco and solvents. Signs include withdrawal from friends, falling grades, mood swings and stealing money.",
+              "Effects include addiction, mental illness, organ damage, crime and school failure. NDLEA fights illegal drugs; NAFDAC controls food and drug quality."
+            ]
+          },
+          {
+            "heading": "Other social problems",
+            "body": [
+              "Cultism uses secret oaths and violence; human trafficking moves people by deceit for forced labour or exploitation (NAPTIP fights it).",
+              "Stay safe: say no to pressure, choose good friends, keep busy with sports and clubs, and talk to a parent, teacher or counsellor. Getting help early is brave, not shameful."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A friend offers you codeine syrup \"to feel high\". What should you do?",
+          "steps": [
+            "Codeine syrup is a medicine for prescription use only.",
+            "Using it to get high is drug abuse and can cause addiction."
+          ],
+          "answer": "Refuse firmly, walk away and tell a trusted adult."
+        },
+        "key_points": [
+          "Drug abuse harms body, mind and future.",
+          "NDLEA fights illegal drugs; NAPTIP fights human trafficking.",
+          "Say no, choose good friends, seek help early."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which agency fights illegal drugs in Nigeria?",
+          "options": [
+            "NDLEA",
+            "INEC",
+            "NAPTIP",
+            "FRSC"
+          ],
+          "answer": 0,
+          "hint": "Drug Law Enforcement.",
+          "explain": "NDLEA is the National Drug Law Enforcement Agency."
+        },
+        {
+          "q": "Which agency fights human trafficking?",
+          "options": [
+            "NAFDAC",
+            "NAPTIP",
+            "NDLEA",
+            "NHRC"
+          ],
+          "answer": 1,
+          "hint": "Prohibition of Trafficking in Persons.",
+          "explain": "NAPTIP fights human trafficking."
+        },
+        {
+          "q": "Which is a sign of drug abuse?",
+          "options": [
+            "Improved grades",
+            "Sudden mood swings and stealing money",
+            "Regular exercise",
+            "Healthy eating"
+          ],
+          "answer": 1,
+          "hint": "Changes in behaviour.",
+          "explain": "Mood swings and stealing can be signs."
+        },
+        {
+          "q": "The best way to handle peer pressure to try drugs is to…",
+          "options": [
+            "Try a little",
+            "Refuse, walk away and tell a trusted adult",
+            "Hide it from everyone",
+            "Pressure others"
+          ],
+          "answer": 1,
+          "hint": "Say no and get support.",
+          "explain": "Refuse firmly and get help."
+        },
+        {
+          "q": "Using a medicine without a doctor’s advice to get high is…",
+          "options": [
+            "Drug abuse",
+            "Good health care",
+            "A sport",
+            "Contentment"
+          ],
+          "answer": 0,
+          "hint": "It is misuse.",
+          "explain": "That is drug abuse."
+        }
+      ]
+    }
+  ]
+}

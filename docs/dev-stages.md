@@ -699,7 +699,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Author publishes a lesson and 20 items through review
 
-102 files:
+106 files:
 
 - `content/curriculum/skill-graph/README.md` — Unified skill graph and framework mappings
 - `content/studymate/a-level/README.md` — StudyMate level: A-Level (A-Level (AS and A2), ages 16–18)
@@ -714,6 +714,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `content/studymate/elementary/README.md` — StudyMate level: Elementary (Nursery 3 – Primary 6, ages 5–11)
 - `content/studymate/elementary/basic-science-technology/README.md` — StudyMate Elementary subject: Basic Science Technology
 - `content/studymate/elementary/basic-science-technology/subject.json` — StudyMate subject: elementary / basic science technology
+- `content/studymate/elementary/cultural-and-creative-arts/README.md` — StudyMate Elementary subject: Cultural And Creative Arts
+- `content/studymate/elementary/cultural-and-creative-arts/subject.json` — StudyMate subject: elementary / cultural and creative arts
 - `content/studymate/elementary/english-language/README.md` — StudyMate Elementary subject: English Language
 - `content/studymate/elementary/english-language/subject.json` — StudyMate subject: elementary / english language
 - `content/studymate/elementary/mathematics/README.md` — StudyMate Elementary subject: Mathematics
@@ -746,6 +748,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `content/studymate/middle-school/basic-technology/subject.json` — StudyMate subject: middle-school / basic technology
 - `content/studymate/middle-school/business-studies/README.md` — StudyMate Middle School subject: Business Studies
 - `content/studymate/middle-school/business-studies/subject.json` — StudyMate subject: middle-school / business studies
+- `content/studymate/middle-school/civic-education/README.md` — StudyMate Middle School subject: Civic Education
+- `content/studymate/middle-school/civic-education/subject.json` — StudyMate subject: middle-school / civic education
 - `content/studymate/middle-school/computer-studies/README.md` — StudyMate Middle School subject: Computer Studies
 - `content/studymate/middle-school/computer-studies/subject.json` — StudyMate subject: middle-school / computer studies
 - `content/studymate/middle-school/english-language/README.md` — StudyMate Middle School subject: English Language

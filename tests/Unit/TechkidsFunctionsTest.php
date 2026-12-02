@@ -45,7 +45,7 @@ final class TechkidsFunctionsTest extends TestCase
             $this->assertSame(techkids_outline($slug)['Modules'], array_column($m['modules'], 'title'), $slug);
             $this->assertNotEmpty($m['coming_later'], $slug);
         }
-        $this->assertSame(4, $full);
+        $this->assertSame(6, $full);
         $this->assertNull(techkids_content('java'), 'outline courses are not treated as full');
     }
 

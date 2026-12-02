@@ -6,7 +6,7 @@
 |---|---|
 | Classes | JSS 1–3 |
 | Ages | 11–14 |
-| Subjects | Mathematics, English Language, Basic Science, Basic Technology, Social Studies, Business Studies, Computer Studies, French |
+| Subjects | Mathematics, English Language, Basic Science, Basic Technology, Social Studies, Business Studies, Computer Studies, French, Civic Education |
 | Frameworks | NG-NERDC first; UK, Ghana (NaCCA), Kenya (CBC) and US mappings as packs |
 | Exams prepared for | BECE at the end of JSS 3 |
 
@@ -27,3 +27,4 @@
 - [Business Studies](./business-studies/README.md)
 - [Computer Studies](./computer-studies/README.md)
 - [French](./french/README.md)
+- [Civic Education](./civic-education/README.md)

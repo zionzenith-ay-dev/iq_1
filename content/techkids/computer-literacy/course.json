@@ -1,55 +1,481 @@
 {
   "slug": "computer-literacy",
   "title": "Computer Literacy and Microsoft Office",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "computer-basics-and-typing",
       "title": "Computer basics and typing",
       "summary": "Parts of a computer, switching on and off safely, and touch typing practice.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Parts of a computer",
+          "body": [
+            "A computer takes input (keyboard, mouse, microphone), processes it in the CPU, stores it (drive, memory) and gives output (screen, speakers, printer).",
+            "Switch on with the power button and wait for the desktop. Switch off from the Start menu (Shut down) so files are saved and nothing is damaged."
+          ]
+        },
+        {
+          "heading": "Touch typing",
+          "body": [
+            "Rest your fingers on the home row: left hand on A S D F, right hand on J K L ;. The bumps on F and J help you find them without looking.",
+            "Each finger has its own keys. Use your thumbs for the space bar. Aim for accuracy first; speed comes with practice."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Home-row warm-up",
+        "steps": [
+          "Open a text editor (Notepad, TextEdit or a Google Doc).",
+          "Place your fingers on the home row without looking down.",
+          "Type \"asdf jkl;\" five times, then \"a sad lad; a fall\" five times.",
+          "Count your mistakes and try once more to beat your score."
+        ],
+        "check": "You typed the home-row lines without looking at the keyboard, with fewer mistakes on the second try."
+      },
+      "quiz": [
+        {
+          "q": "Which device is an output device?",
+          "options": [
+            "Keyboard",
+            "Mouse",
+            "Printer",
+            "Microphone"
+          ],
+          "answer": 2,
+          "explain": "A printer gives results out on paper."
+        },
+        {
+          "q": "Where should your left-hand fingers rest when touch typing?",
+          "options": [
+            "Q W E R",
+            "A S D F",
+            "Z X C V",
+            "1 2 3 4"
+          ],
+          "answer": 1,
+          "explain": "A S D F is the left-hand home row."
+        },
+        {
+          "q": "What is the safest way to switch off a computer?",
+          "options": [
+            "Pull out the plug",
+            "Use Shut down from the Start menu",
+            "Hold the screen",
+            "Close the lid while saving"
+          ],
+          "answer": 1,
+          "explain": "Shutting down properly saves work and protects the system."
+        }
+      ]
     },
     {
       "code": "files-and-folders",
       "title": "Files and folders",
       "summary": "Creating, naming, moving and backing up files and folders.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Organising your work",
+          "body": [
+            "A file holds one piece of work, such as a letter or a photo. A folder groups files, and can hold other folders too.",
+            "Use clear names such as \"2026-science-project.docx\" rather than \"new document (3)\". The part after the dot (.docx, .jpg, .pdf) is the extension and shows the file type."
+          ]
+        },
+        {
+          "heading": "Copy, move and back up",
+          "body": [
+            "Copy (Ctrl+C) leaves the original where it is; Cut (Ctrl+X) then Paste (Ctrl+V) moves it. Deleted files go to the Recycle Bin until it is emptied.",
+            "Back up: keep a second copy of important files on a flash drive or cloud storage, so a broken or lost device does not lose your work."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Build a school folder",
+        "steps": [
+          "Create a folder called \"School\".",
+          "Inside it create three folders: \"English\", \"Maths\" and \"Science\".",
+          "Create a short text file in \"Science\" called \"my-first-note.txt\".",
+          "Copy that file into \"English\", then delete the copy from \"English\"."
+        ],
+        "check": "The School folder has three subfolders; Science holds my-first-note.txt; English is empty again."
+      },
+      "quiz": [
+        {
+          "q": "What does the extension \".jpg\" usually mean?",
+          "options": [
+            "A text document",
+            "A picture",
+            "A spreadsheet",
+            "A program"
+          ],
+          "answer": 1,
+          "explain": ".jpg files are photos and images."
+        },
+        {
+          "q": "Which keyboard shortcut pastes?",
+          "options": [
+            "Ctrl+C",
+            "Ctrl+X",
+            "Ctrl+V",
+            "Ctrl+P"
+          ],
+          "answer": 2,
+          "explain": "Ctrl+V pastes what you copied or cut."
+        },
+        {
+          "q": "Why should you back up files?",
+          "options": [
+            "To make them load faster",
+            "So you still have them if a device fails or is lost",
+            "To delete them",
+            "To change their names"
+          ],
+          "answer": 1,
+          "explain": "A backup is a second safe copy."
+        }
+      ]
     },
     {
       "code": "word-processing",
       "title": "Word processing",
       "summary": "Writing, formatting and printing letters and reports.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Writing and editing",
+          "body": [
+            "Type first, then format. Use Backspace to delete to the left and Delete to remove to the right. Ctrl+Z undoes a mistake.",
+            "Select text by dragging over it or double-clicking a word. Run spelling and grammar check (F7 in Word) before you finish."
+          ]
+        },
+        {
+          "heading": "Formatting a letter",
+          "body": [
+            "Use headings, bold for key words, and one or two clear fonts. Align your address to the right in a formal letter and the body to the left or justified.",
+            "Save with Ctrl+S, then check File › Print › Print Preview before printing so nothing is cut off."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Write a thank-you letter",
+        "steps": [
+          "Open a word processor and type a short thank-you letter to a teacher.",
+          "Make the heading bold and 16 pt; keep the body 12 pt.",
+          "Add a bulleted list of three things you learned this term.",
+          "Run spell check and save it as \"thank-you-letter\"."
+        ],
+        "check": "The letter has a bold heading, a bulleted list of three items, no spelling errors and is saved with the right name."
+      },
+      "quiz": [
+        {
+          "q": "Which shortcut saves a document?",
+          "options": [
+            "Ctrl+S",
+            "Ctrl+P",
+            "Ctrl+N",
+            "Ctrl+A"
+          ],
+          "answer": 0,
+          "explain": "Ctrl+S saves."
+        },
+        {
+          "q": "What should you check before printing?",
+          "options": [
+            "Print Preview",
+            "The Recycle Bin",
+            "The clock",
+            "The mouse"
+          ],
+          "answer": 0,
+          "explain": "Print Preview shows how pages will look on paper."
+        },
+        {
+          "q": "How do you quickly select a single word?",
+          "options": [
+            "Triple-click it",
+            "Double-click it",
+            "Press Enter",
+            "Right-click the desktop"
+          ],
+          "answer": 1,
+          "explain": "Double-clicking selects one word."
+        }
+      ]
     },
     {
       "code": "spreadsheets",
       "title": "Spreadsheets",
       "summary": "Tables, formulas and charts for everyday calculations.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Cells, rows and columns",
+          "body": [
+            "A spreadsheet is a grid. Columns are letters, rows are numbers, and each box is a cell named by both, such as B4.",
+            "Type labels in the first row (Item, Price, Quantity, Total) so your table is easy to read."
+          ]
+        },
+        {
+          "heading": "Formulas and charts",
+          "body": [
+            "Formulas start with =. =B2*C2 multiplies price by quantity. =SUM(D2:D6) adds a column. Drag the fill handle to copy a formula down.",
+            "Select your data and insert a chart: column charts compare, line charts show change over time, pie charts show parts of a whole."
+          ],
+          "code": "A1: Item   B1: Price (₦)   C1: Qty   D1: Total\nA2: Pen    B2: 200         C2: 3     D2: =B2*C2\nD7: =SUM(D2:D6)"
+        }
+      ],
+      "challenge": {
+        "title": "Plan a class party budget",
+        "steps": [
+          "Make columns Item, Price (₦), Quantity and Total.",
+          "Add five items with prices and quantities.",
+          "Use =B2*C2 in D2 and drag it down to D6.",
+          "Use =SUM(D2:D6) for the grand total, then insert a column chart of the totals."
+        ],
+        "check": "Each Total is price × quantity, the grand total uses SUM, and a column chart shows the five totals."
+      },
+      "quiz": [
+        {
+          "q": "What does =SUM(A1:A5) do?",
+          "options": [
+            "Multiplies A1 by A5",
+            "Adds the values in A1 to A5",
+            "Counts the letters in A1",
+            "Deletes A1 to A5"
+          ],
+          "answer": 1,
+          "explain": "SUM adds every value in the range."
+        },
+        {
+          "q": "Every formula starts with…",
+          "options": [
+            "#",
+            "=",
+            "+",
+            "$"
+          ],
+          "answer": 1,
+          "explain": "An equals sign tells the spreadsheet a formula follows."
+        },
+        {
+          "q": "Which chart is best for showing change over months?",
+          "options": [
+            "Pie chart",
+            "Line chart",
+            "Table",
+            "Map"
+          ],
+          "answer": 1,
+          "explain": "Line charts show trends over time."
+        }
+      ]
     },
     {
       "code": "presentations",
       "title": "Presentations",
       "summary": "Building and presenting clear slide shows.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Good slides",
+          "body": [
+            "One idea per slide, a clear title, and no more than about six short bullet points. Use large fonts (at least 24 pt) and strong contrast.",
+            "Pictures and charts often explain better than long text. Credit images that are not your own."
+          ]
+        },
+        {
+          "heading": "Presenting",
+          "body": [
+            "Practise aloud and time yourself. Look at your audience, not the screen, and speak slowly and clearly.",
+            "Start with what you will cover, end with a summary and invite questions. Use F5 to start the slide show and the arrow keys to move."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Present your favourite place",
+        "steps": [
+          "Make a five-slide presentation: title, three slides about the place, and a summary.",
+          "Use a picture on at least two slides and credit it.",
+          "Keep every slide to six bullets or fewer, 24 pt or larger.",
+          "Practise presenting it in under three minutes."
+        ],
+        "check": "Five slides with titles, at least two credited pictures, short bullets in large text, presented in under three minutes."
+      },
+      "quiz": [
+        {
+          "q": "About how many bullet points should a slide have at most?",
+          "options": [
+            "2",
+            "6",
+            "15",
+            "25"
+          ],
+          "answer": 1,
+          "explain": "Keep slides short: about six bullets at most."
+        },
+        {
+          "q": "Which key usually starts a slide show from the beginning?",
+          "options": [
+            "F1",
+            "F5",
+            "Esc",
+            "Tab"
+          ],
+          "answer": 1,
+          "explain": "F5 starts the slide show in most presentation apps."
+        },
+        {
+          "q": "While presenting you should mostly look at…",
+          "options": [
+            "The screen",
+            "Your shoes",
+            "Your audience",
+            "The ceiling"
+          ],
+          "answer": 2,
+          "explain": "Eye contact keeps your audience engaged."
+        }
+      ]
     },
     {
       "code": "internet-email-and-online-safety",
       "title": "Internet, email and online safety",
       "summary": "Searching well, using email, and protecting yourself and others online.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Searching well",
+          "body": [
+            "Use specific keywords: \"rainfall Lagos 2025 average\" works better than \"how much does it rain\". Use quotes for exact phrases.",
+            "Check who made a site, when it was updated, and whether other reliable sources agree."
+          ]
+        },
+        {
+          "heading": "Email and safety",
+          "body": [
+            "An email needs a recipient (To), a clear subject and a polite message. Use CC to copy someone in, and attach files with the paper-clip button.",
+            "Never share passwords. Be wary of messages that rush you or ask for details (phishing). Check links before you click, and tell a trusted adult about anything that worries you."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Spot the phishing",
+        "steps": [
+          "Read three example messages from your teacher or the lesson.",
+          "For each, note any warning signs: urgent threats, strange sender address, spelling mistakes, requests for passwords.",
+          "Write a polite email to your teacher with the subject \"Phishing check\" listing which message is phishing and why."
+        ],
+        "check": "Your email has a clear subject, names the phishing message and gives at least two warning signs."
+      },
+      "quiz": [
+        {
+          "q": "Which search is most likely to find useful results?",
+          "options": [
+            "stuff about rain",
+            "\"average rainfall\" Lagos 2025",
+            "rain?",
+            "tell me"
+          ],
+          "answer": 1,
+          "explain": "Specific keywords and exact phrases find better results."
+        },
+        {
+          "q": "What does CC mean in email?",
+          "options": [
+            "Copy someone in",
+            "Cancel the message",
+            "Check colours",
+            "Close the computer"
+          ],
+          "answer": 0,
+          "explain": "CC sends a copy to another person."
+        },
+        {
+          "q": "A message says \"Your account closes in 1 hour! Send your password now.\" This is…",
+          "options": [
+            "A real warning",
+            "Phishing",
+            "A newsletter",
+            "A birthday card"
+          ],
+          "answer": 1,
+          "explain": "Urgency plus a password request are classic phishing signs."
+        }
+      ]
     },
     {
       "code": "certification-practice-14",
       "title": "Certification practice (14+)",
       "summary": "Practice for digital-skills certificates for learners aged 14 and over.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Digital-skills certificates",
+          "body": [
+            "Many employers and schools value certificates that prove office skills. Common topics are file management, word processing, spreadsheets, presentations and online safety.",
+            "Tests are usually practical: you perform tasks in real software within a time limit."
+          ]
+        },
+        {
+          "heading": "How to prepare",
+          "body": [
+            "Practise tasks against the clock, learn keyboard shortcuts, and read each task fully before you start.",
+            "Check your work at the end: file names, saved locations, formatting and formula results."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Timed mock task (30 minutes)",
+        "steps": [
+          "Create a folder \"Mock-Exam\" with your name in the file names.",
+          "Write a one-page letter with a bold heading and a numbered list.",
+          "Make a spreadsheet of five items with a SUM total and a chart.",
+          "Make a three-slide presentation summarising the spreadsheet, then save all three files in the folder."
+        ],
+        "check": "All three files are saved in Mock-Exam with correct names, and the letter, spreadsheet formula and chart, and slides are complete within 30 minutes."
+      },
+      "quiz": [
+        {
+          "q": "What is the best first step in a practical test task?",
+          "options": [
+            "Start clicking quickly",
+            "Read the whole task carefully",
+            "Restart the computer",
+            "Skip to the last task"
+          ],
+          "answer": 1,
+          "explain": "Reading the whole task avoids costly mistakes."
+        },
+        {
+          "q": "Which helps you finish tasks faster?",
+          "options": [
+            "Keyboard shortcuts",
+            "Turning the screen off",
+            "Typing with one finger",
+            "Closing every program"
+          ],
+          "answer": 0,
+          "explain": "Shortcuts save time."
+        },
+        {
+          "q": "Before submitting, you should check…",
+          "options": [
+            "Only the colours",
+            "File names, save location, formatting and results",
+            "Nothing",
+            "Your social media"
+          ],
+          "answer": 1,
+          "explain": "A final check catches small errors that lose marks."
+        }
+      ]
     }
   ]
 }

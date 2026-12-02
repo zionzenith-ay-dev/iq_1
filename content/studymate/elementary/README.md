@@ -6,7 +6,7 @@
 |---|---|
 | Classes | Nursery 3 – Primary 6 |
 | Ages | 5–11 |
-| Subjects | Mathematics, English Language, Basic Science Technology, Social Studies, Verbal Reasoning, Quantitative Reasoning |
+| Subjects | Mathematics, English Language, Basic Science Technology, Social Studies, Verbal Reasoning, Quantitative Reasoning, Cultural and Creative Arts |
 | Frameworks | NG-NERDC first; UK, Ghana (NaCCA), Kenya (CBC) and US mappings as packs |
 | Exams prepared for | Common Entrance at the end of Primary 6 |
 
@@ -25,3 +25,4 @@
 - [Social Studies](./social-studies/README.md)
 - [Verbal Reasoning](./verbal-reasoning/README.md)
 - [Quantitative Reasoning](./quantitative-reasoning/README.md)
+- [Cultural and Creative Arts](./cultural-and-creative-arts/README.md)

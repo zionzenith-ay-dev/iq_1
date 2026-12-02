@@ -10,7 +10,7 @@
 | Strategy and requirements | Complete docs, 20 ADRs, open decisions listed | Not yet validated with paying customers |
 | Architecture and data | PHP 8.3 + MariaDB 11.8 modular monolith; 101 migrations; `can()` authorisation; CI with module rules | Not load-tested |
 | Code | Public site; sign-in (email, Google/Facebook/LinkedIn, child PIN/picture); 14 role dashboards; Paystack checkout for prepaid terms; reports; EdNet appraisal and 17 courses; tutor marketplace with sessions; StudyMate and TechKids learner core | Tested end to end in CI (153 journey checks, 566 unit tests) and on Apache and Nginx; nothing in production |
-| Content | 4 full StudyMate subjects (165 practice items), 4 full TechKids courses (87 quiz items), 17 EdNet courses; every other subject and course described with topics or modules and prices | Not yet reviewed by subject experts or used by learners |
+| Content | 12 full StudyMate subjects (400 practice items), 6 full TechKids courses (129 quiz items), 17 EdNet courses; every other subject and course described with topics or modules and prices | Not yet reviewed by subject experts or used by learners |
 | Operations | Processes, runbooks, checklists written; CI live | Not rehearsed |
 | Market | Price book set; channels planned | No pilots yet |
 

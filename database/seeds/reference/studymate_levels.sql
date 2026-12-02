@@ -27,6 +27,8 @@ INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('e
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('elementary', 'quantitative-reasoning', 'Quantitative Reasoning', 6, 1)
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
+INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('elementary', 'cultural-and-creative-arts', 'Cultural and Creative Arts', 7, 1)
+  ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('middle-school', 'mathematics', 'Mathematics', 1, 1)
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('middle-school', 'english-language', 'English Language', 2, 1)
@@ -42,6 +44,8 @@ INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('m
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('middle-school', 'computer-studies', 'Computer Studies', 7, 1)
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('middle-school', 'french', 'French', 8, 1)
+  ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
+INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('middle-school', 'civic-education', 'Civic Education', 9, 1)
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);
 INSERT INTO cur_subjects (level_code, code, name, sort_order, active) VALUES ('high-school', 'mathematics', 'Mathematics', 1, 1)
   ON DUPLICATE KEY UPDATE name = VALUES(name), sort_order = VALUES(sort_order), active = VALUES(active);

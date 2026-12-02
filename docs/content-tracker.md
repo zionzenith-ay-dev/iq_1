@@ -19,27 +19,28 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 36 | 4 | 0 | 32 | 0 | 33 of 239 topics (14%) | `█░░░░░░░░░` |
-| **TechKids** (courses) | 23 | 4 | 0 | 19 | 0 | 29 of 171 modules (17%) | `██░░░░░░░░` |
+| **StudyMate** (subjects) | 38 | 12 | 0 | 26 | 0 | 80 of 249 topics (32%) | `███░░░░░░░` |
+| **TechKids** (courses) | 23 | 6 | 0 | 17 | 0 | 43 of 171 modules (25%) | `███░░░░░░░` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **165** StudyMate practice · **87** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **400** StudyMate practice · **129** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
-### Elementary — 6 subjects, 17 of 42 topics complete
+### Elementary — 7 subjects, 47 of 47 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Mathematics** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Basic Science and Technology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
 | **English Language** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
-| **Basic Science and Technology** | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Quantitative Reasoning** | 📝 Described | 5 | 0 | 5 | — | `░░░░░░░░░░` 0% |
-| **Social Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Verbal Reasoning** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
+| **Social Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Verbal Reasoning** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
 
 <details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 9 topics</summary>
 
@@ -54,6 +55,23 @@ Practice and quiz questions written: **165** StudyMate practice · **87** TechKi
 | 7 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
 | 8 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
 | 9 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 8 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Living and non-living things | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | The human body and health | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Materials | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Basic computer studies | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -76,77 +94,75 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-<details><summary><b>Basic Science and Technology</b> (Elementary) — 📝 Described · 8 topics</summary>
+<details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Living and non-living things | 20 min | — | — | 📝 Described |
-| 2 | Plants and animals | 20 min | — | — | 📝 Described |
-| 3 | The human body and health | 20 min | — | — | 📝 Described |
-| 4 | Materials | 20 min | — | — | 📝 Described |
-| 5 | Energy, light and sound | 20 min | — | — | 📝 Described |
-| 6 | Weather and the environment | 20 min | — | — | 📝 Described |
-| 7 | Simple machines | 20 min | — | — | 📝 Described |
-| 8 | Basic computer studies | 20 min | — | — | 📝 Described |
+| 1 | Family and community | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Quantitative Reasoning</b> (Elementary) — 📝 Described · 5 topics</summary>
+<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Number patterns | 20 min | — | — | 📝 Described |
-| 2 | Missing numbers | 20 min | — | — | 📝 Described |
-| 3 | Number analogies | 20 min | — | — | 📝 Described |
-| 4 | Simple operations puzzles | 20 min | — | — | 📝 Described |
-| 5 | Shape patterns | 20 min | — | — | 📝 Described |
+| 1 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Social Studies</b> (Elementary) — 📝 Described · 6 topics</summary>
+<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Family and community | 20 min | — | — | 📝 Described |
-| 2 | Culture and festivals | 20 min | — | — | 📝 Described |
-| 3 | Nigeria: states and symbols | 20 min | — | — | 📝 Described |
-| 4 | Rights and responsibilities | 20 min | — | — | 📝 Described |
-| 5 | Transport and communication | 20 min | — | — | 📝 Described |
-| 6 | Safety at home and school | 20 min | — | — | 📝 Described |
+| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Verbal Reasoning</b> (Elementary) — 📝 Described · 6 topics</summary>
+<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Analogies | 20 min | — | — | 📝 Described |
-| 2 | Odd one out | 20 min | — | — | 📝 Described |
-| 3 | Word codes | 20 min | — | — | 📝 Described |
-| 4 | Synonyms and antonyms | 20 min | — | — | 📝 Described |
-| 5 | Sentence completion | 20 min | — | — | 📝 Described |
-| 6 | Sequences of letters | 20 min | — | — | 📝 Described |
+| 1 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-### Middle School — 8 subjects, 16 of 52 topics complete
+### Middle School — 9 subjects, 33 of 57 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Mathematics** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
 | **Basic Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Computer Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
 | **Basic Technology** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Business Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Computer Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **English Language** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **French** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 | **Social Studies** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
 
@@ -184,6 +200,50 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Computer Studies</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Computer parts | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Operating systems | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Word processing | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Spreadsheets | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Internet and safety | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Introduction to programming | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>English Language</b> (Middle School) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Comprehension and summary | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Grammar and usage | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Vocabulary development | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Essay and letter writing | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Oral English: sounds and stress | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Literature: prose, poetry, drama | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Civic Education</b> (Middle School) — ✅ Complete · 5 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | National values | 25 min | ✅ | 5 | ✅ Complete |
+| 2 | Citizenship | 25 min | ✅ | 5 | ✅ Complete |
+| 3 | Government and democracy | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Rule of law and human rights | 25 min | ✅ | 5 | ✅ Complete |
+| 5 | Drug abuse and social problems | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Basic Technology</b> (Middle School) — 📝 Described · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -209,36 +269,6 @@ _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ ite
 | 4 | Keyboarding | 25 min | — | — | 📝 Described |
 | 5 | Consumer education | 25 min | — | — | 📝 Described |
 | 6 | Entrepreneurship | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>Computer Studies</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Computer parts | 25 min | — | — | 📝 Described |
-| 2 | Operating systems | 25 min | — | — | 📝 Described |
-| 3 | Word processing | 25 min | — | — | 📝 Described |
-| 4 | Spreadsheets | 25 min | — | — | 📝 Described |
-| 5 | Internet and safety | 25 min | — | — | 📝 Described |
-| 6 | Introduction to programming | 25 min | — | — | 📝 Described |
-
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
-
-</details>
-
-<details><summary><b>English Language</b> (Middle School) — 📝 Described · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Comprehension and summary | 25 min | — | — | 📝 Described |
-| 2 | Grammar and usage | 25 min | — | — | 📝 Described |
-| 3 | Vocabulary development | 25 min | — | — | 📝 Described |
-| 4 | Essay and letter writing | 25 min | — | — | 📝 Described |
-| 5 | Oral English: sounds and stress | 25 min | — | — | 📝 Described |
-| 6 | Literature: prose, poetry, drama | 25 min | — | — | 📝 Described |
 
 _Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
 
@@ -657,13 +687,13 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 |---|---|---|---|---|---|---|---|---|
 | **Python Programming** | Pro | 9–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Web Design and Development** | Pro | 10–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Computer Literacy and Microsoft Office** | Pro | 8–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Data Analysis** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Graphics Design** | Pro | 10–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
 | **App Design (UI/UX and prototyping)** | Pro | 11–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Business Development and Entrepreneurship** | Pro | 14–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Computer Literacy and Microsoft Office** | Pro | 8–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Digital Marketing for Young Entrepreneurs** | Pro | 14–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Graphics Design** | Pro | 10–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Media Production (video, audio, animation)** | Pro | 12–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Project Management** | Pro | 13–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
 | **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
@@ -713,6 +743,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>Computer Literacy and Microsoft Office</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Computer basics and typing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 2 | Files and folders | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Word processing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 4 | Spreadsheets | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 5 | Presentations | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 6 | Internet, email and online safety | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 7 | Certification practice (14+) | 40 min | 2 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Data Analysis</b> (Pro) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -724,6 +770,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 5 | Charts that tell the truth | 40 min | 2 | ✅ | 3 | ✅ Complete |
 | 6 | Intro to Python for data (14+) | 45 min | 2 | ✅ | 3 | ✅ Complete |
 | 7 | Presenting insights | 40 min | 2 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Graphics Design</b> (Pro) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Design principles | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 2 | Colour theory | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 3 | Typography | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 4 | Shapes and vector drawing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 5 | Images and photo editing | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 6 | Branding and logos | 40 min | 2 | ✅ | 3 | ✅ Complete |
+| 7 | Posters and social media graphics | 40 min | 2 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
@@ -777,22 +839,6 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 
 </details>
 
-<details><summary><b>Computer Literacy and Microsoft Office</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Computer basics and typing | 40 min | — | — | — | 📝 Described |
-| 2 | Files and folders | 40 min | — | — | — | 📝 Described |
-| 3 | Word processing | 40 min | — | — | — | 📝 Described |
-| 4 | Spreadsheets | 40 min | — | — | — | 📝 Described |
-| 5 | Presentations | 40 min | — | — | — | 📝 Described |
-| 6 | Internet, email and online safety | 40 min | — | — | — | 📝 Described |
-| 7 | Certification practice (14+) | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
 <details><summary><b>Digital Marketing for Young Entrepreneurs</b> (Pro) — 📝 Described · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -804,22 +850,6 @@ _Coming later:_ Short lessons for each module · Guided exercises and labs with 
 | 5 | SEO basics | 40 min | — | — | — | 📝 Described |
 | 6 | Measuring results | 40 min | — | — | — | 📝 Described |
 | 7 | Pitching | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Graphics Design</b> (Pro) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Design principles | 40 min | — | — | — | 📝 Described |
-| 2 | Colour theory | 40 min | — | — | — | 📝 Described |
-| 3 | Typography | 40 min | — | — | — | 📝 Described |
-| 4 | Shapes and vector drawing | 40 min | — | — | — | 📝 Described |
-| 5 | Images and photo editing | 40 min | — | — | — | 📝 Described |
-| 6 | Branding and logos | 40 min | — | — | — | 📝 Described |
-| 7 | Posters and social media graphics | 40 min | — | — | — | 📝 Described |
 
 _Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
 
