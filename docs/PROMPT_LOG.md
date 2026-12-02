@@ -316,6 +316,18 @@
 
 ---
 
+#### PL-030 — Module summary saved as progress.md
+
+**Prompt (verbatim):**
+
+> Now put this output in an md file as progress.md
+
+**Interpretation and assumptions**
+- The PL-029 reply is saved word for word as `docs/progress.md`, with the standard owner and review header, next to the other progress docs.
+- It is listed as row 14 in `docs/progress-tracking.md` and added to the file plan. It is written by hand: its figures come from `content-tracker.md` and need updating when content changes.
+
+**Verification:** file plan (0 unplanned), all 7 generated-doc checks, docs tests, lint.
+
 #### PL-029 — Simple list of modules, features, content coverage and full-content targets
 
 **Prompt (verbatim):**

@@ -34,7 +34,8 @@
 | [PL-026](#pl-026) | continue with batch 4 | 2026-11-22 07:04 | 5 |
 | [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 5 |
 | [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 4 |
-| [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 0 |
+| [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 1 |
+| [PL-030](#pl-030) | Now put this output in an md file as progress.md | 2026-12-02 08:27 | 0 |
 
 ---
 
@@ -2787,8 +2788,6 @@ The PR description is updated, and StudyMate and TechKids have much more finishe
 
 > In the simplest format, list the modules and a their core features and the content scope coverage and expected content level for full implementation
 
-_No finished reply recorded._
-
 ### Reply · 2026-12-02 08:11 UTC
 
 Seven modules, from the content plan in `docs/content-tracker.md` and the subject and course READMEs. "Done" means content written and checked today. "Full" is the target for every subject or course; the "Next" lines show what is still missing.
@@ -2839,3 +2838,22 @@ Seven modules, from the content plan in `docs/content-tracker.md` and the subjec
 - **Full:** a catalogue of eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
 
 **Every module:** all content needs a subject expert to review it before launch.
+
+---
+
+## PL-030
+
+**Prompt** (2026-12-02 08:27 UTC):
+
+> Now put this output in an md file as progress.md
+
+_No finished reply recorded._
+
+### Reply · 2026-12-02 08:28 UTC
+
+I saved the module summary as [docs/progress.md](docs/progress.md) and pushed it to the branch.
+
+- **Location:** it is in `docs/`, next to the other progress docs. It has the same text as my last reply, with the standard owner and review header. If you want it at the repo root instead, I can move it.
+- **Linked from:** row 14 of the progress index in `docs/progress-tracking.md`, so it can be found from there.
+- **Not generated:** unlike the content tracker, this page is written by hand. Its figures need updating when content is added.
+- **Checks:** the file plan, the 7 generated-doc checks, the docs tests and lint all pass.
