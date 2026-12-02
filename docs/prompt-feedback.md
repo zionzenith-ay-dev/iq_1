@@ -36,7 +36,8 @@
 | [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 4 |
 | [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 1 |
 | [PL-030](#pl-030) | Now put this output in an md file as progress.md | 2026-12-02 08:27 | 2 |
-| [PL-031](#pl-031) | Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard | 2026-12-02 08:32 | 2 |
+| [PL-031](#pl-031) | Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard | 2026-12-02 08:32 | 4 |
+| [PL-032](#pl-032) | ensure direct subscription for all plans is still available for regular smartkids that are not interested in e | 2026-12-02 14:46 | 2 |
 
 ---
 
@@ -2877,7 +2878,7 @@ The commit is in place. I'll push once the background accessibility check report
 
 The accessibility check is now running on its own with the eTutor pages included. I'll push when it finishes.
 
-### Reply · 2026-12-02 13:05 UTC
+### Reply after a CI or GitHub notice · 2026-12-02 13:04 UTC
 
 eTutor is now part of EdNet: educators can share sign-up links, sell their own live classes and run each class's lessons month by month. All local checks pass, and it is pushed to the branch.
 
@@ -2919,3 +2920,67 @@ There are 9 new migrations (203–211), applied to both local databases. A demo 
 **Not built yet:** lessons happen in the educator's own meeting link. A built-in video room needs the realtime server, which is a later step. Payout transfers to educators also come later, together with the existing tutor payouts.
 
 The PR description doesn't mention eTutor yet; I can update it if you'd like.
+
+### Reply after a CI or GitHub notice · 2026-12-02 13:20 UTC
+
+CI passed on GitHub for the latest push (423bd08), which includes the eTutor feature: lint, the PHPUnit, smoke and browser tests, and static analysis all succeeded. Nothing new is waiting on my side; the two D-22 questions (the 15% fee and 10% referral share, and refund versus credit for undelivered lessons) are still yours to decide.
+
+---
+
+## PL-032
+
+**Prompt** (2026-12-02 14:46 UTC):
+
+> ensure direct subscription for all plans is still available for regular smartkids that are not interested in eTutor. then ensure these students are in default classromms based on their subscription tier for all self-paced services and other things (assuming iqskool lead tutor wiill be their virtual tutor ) . then avoid over bloated featres or repeat of features. 
+>
+> Add olympiad as a major feature in the mindgame and not just a stand alone
+
+### Reply · 2026-12-02 14:46 UTC
+
+The commit is in place. I'll push once the background accessibility check reports.
+
+### Reply · 2026-12-02 14:46 UTC
+
+Pushed. The accessibility check is still running; I'll write the reply and record it in the feedback file once it finishes.
+
+### Reply · 2026-12-02 15:11 UTC
+
+All four are done and pushed. All local checks pass.
+
+**1. Direct plans still work without eTutor.** Every plan is still on sale at `/pricing` and through checkout; eTutor links are optional. A new journey checks it: a family that never used a link buys a plan, the child gets it, and no educator is paid a referral.
+
+**2. Default classes with an IQSkool lead tutor**
+- **The classes:** "IQSkool Academy" has one class per plan tier and level, for example "IQSkool Pro · Middle School". That makes 12: Free, Pro, Elite and Genius for Elementary, Middle School and High School.
+  - Learners are placed by age band, and no age band maps to A-Level, so A-Level classes would stay empty. I left them out.
+- **Who goes in:** any learner not already taught by a school class or an eTutor educator.
+- **Moving between classes:** it happens automatically.
+  - Adding a child puts them in the Free class.
+  - Paying for a plan moves them to that tier.
+  - Joining an eTutor educator moves them out; leaving brings them back.
+  - A nightly run moves learners whose plan has ended back to Free.
+- **The lead tutor:** set the account in `LEAD_TUTOR_EMAIL` (default `leadtutor@iqskool.com`); the demo account is `leadtutor@demo.iqskool.com`. They teach every Academy class with the existing class tools (assignments, progress), so there are no new pages.
+- **What learners see:** "Your class: … · your tutor is …, IQSkool lead tutor" on their home page.
+- **To do before launch:** create the real lead tutor account. Until it exists in production, the Academy classes have no tutor.
+
+**3. Overlaps removed** (recorded in `docs/efficiency-and-qa.md`, F-30 to F-34)
+- **Default classes:** they are ordinary classes, not a new system.
+- **Live lessons:** the learner home now shows tutoring sessions and eTutor lessons in one list. The same join rule now covers both: under-13s join with a parent. Before, it only applied to tutoring sessions.
+- **MindGames hub:** it said games that are already built were "coming"; now it links every game.
+- **Marketplace vs eTutor, kept separate:**
+  - The tutor marketplace matches a top tutor one-to-one for an exam.
+  - eTutor is an educator's own students and group classes.
+  - They already share checkout, billing and time handling. Their two earnings views should merge when payout transfers are built.
+
+**4. Olympiad inside MindGames**
+- **No longer a separate product:** it no longer appears on its own in the site header, footer or home-page cards.
+- **On the site:** the MindGames page has an Olympiad section, and the Olympiad page shows "MindGames › Olympiad".
+- **For learners:** the MindGames hub leads with the Olympiad (daily streak, contests open to them, latest result), and the menu groups them as MindGames.
+- **Links:** all web addresses are unchanged, so existing links still work.
+
+**Checks:** all passed locally:
+- PHPUnit (779 tests)
+- the PHP journeys, including a new section for this work
+- Playwright (17 runs)
+- smoke tests (75 URLs)
+- accessibility (561 page views)
+- the architecture check, lint and all 7 generated-doc checks
