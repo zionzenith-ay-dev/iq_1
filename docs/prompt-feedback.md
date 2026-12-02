@@ -31,7 +31,8 @@
 | [PL-023](#pl-023) | now build stage 2 from the ideal file set | 2026-11-21 17:30 | 16 |
 | [PL-024](#pl-024) | Note that this site will have its domain as iqskool.com and the email and all references should use this not a | 2026-11-21 19:25 | 1 |
 | [PL-025](#pl-025) | now build stage 3 from the ideal file set | 2026-11-21 23:22 | 4 |
-| [PL-026](#pl-026) | continue with batch 4 | 2026-11-22 07:04 | 2 |
+| [PL-026](#pl-026) | continue with batch 4 | 2026-11-22 07:04 | 5 |
+| [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 1 |
 
 ---
 
@@ -2595,7 +2596,7 @@ The accessibility check is still running. I'll finish once it reports.
 
 Batch 4 is committed locally as `ac8d75e`. I'm waiting for the accessibility check to finish before pushing.
 
-### Reply · 2026-12-02 06:55 UTC
+### Reply after a CI or GitHub notice · 2026-12-02 06:54 UTC
 
 Batch 4 is built and pushed to PR #1, and the prompt feedback doc now holds every reply in full instead of a summary. All local checks pass.
 
@@ -2635,3 +2636,63 @@ Batch 4 is built and pushed to PR #1, and the prompt feedback doc now holds ever
 **Database:** filled the placeholder migrations 102, 105 and 138–143, and added 201 (written answers, event slugs) and 202 (scheduled mocks). The demo data now includes a judged contest, a head judge and a sponsor.
 
 Batch 5 is next: the remaining front-end scripts, migrations, configuration and infrastructure files.
+
+### Reply after a CI or GitHub notice · 2026-12-02 06:56 UTC
+
+The main CI job (PHPUnit, smoke and end-to-end) failed on the last push, and I've pushed a fix in `1a56947`.
+
+The cause was a docs check, not the new batch 4 features. Every standard doc must have a "Last reviewed" date in its header line, and the new `docs/prompt-feedback.md` didn't. The script that builds that doc now writes the date. I missed this locally because I ran the unit tests before generating the doc. All 758 unit tests now pass locally; CI hasn't reported on the fix yet.
+
+### Reply after a CI or GitHub notice · 2026-12-02 06:57 UTC
+
+No new action needed. This is a second report of the same failure on commit `c761221`, from the other CI run for that push. The fix is already pushed as `1a56947`, and CI hasn't reported on it yet.
+
+---
+
+## PL-027
+
+**Prompt** (2026-12-02 07:02 UTC):
+
+> continue with batch 5, then ensure all seed and migrate as well as doc are updated
+
+### Reply · 2026-12-02 07:02 UTC
+
+Batch 5 is committed locally as `f582714`. I'm waiting for the accessibility check before pushing and publishing the new PR description.
+
+### Reply · 2026-12-02 07:31 UTC
+
+Batch 5 is pushed to PR #1, which finishes Stage 3. Every migration and seed is written, a fresh database installs cleanly, and the docs match what's built. All local checks pass.
+
+**Front-end scripts (17)**
+- **Optional by design:** every page still works without JavaScript. Each script adds extras only on the pages that use it. On-screen text comes from the lang files, not the code.
+- **What they add:**
+  - CBT and contest timers with autosave; practice answers kept on reload
+  - read-aloud lessons; SVG charts on school reports and exam results
+  - drag-and-drop project boards; save-and-refresh for the code lab
+  - keyboard play on the chess board; tap-to-play word tiles; Q-Code command buttons; listen buttons in Q-Lang
+  - offline drafts for lesson observations
+  - clients for the realtime server and streamed AI replies, ready for when those exist
+- **Not active yet:** Python-in-the-browser (Pyodide) and block coding (Blockly) load only when their self-hosted bundles are installed. Python also needs a small change to the security policy on lab pages. Until then the plain editors stay as they are.
+
+**Migrations and seeds**
+- **No placeholders left:** all 202 main migrations are written, including the last six (tournament pairings, AI usage, AI feedback, quest worlds and levels, word lists). The AI database has 3 more (embeddings, prompt templates, eval runs), applied with the new `php scripts/db-migrate.php --ai`.
+- **Fresh install:** a new database now migrates and seeds (reference and demo) with nothing skipped. I checked this on both local databases.
+- **One seed removed:** I dropped the "MindGames titles" seed from the plan. Titles live in code and there's no table for them.
+
+**Configuration, workers and infrastructure**
+- **Config:** `config/roles.php` and `config/storage.php` are now read by the code.
+- **Workers:** an outbox relay sends events to listeners; its first listeners email certificates and parents' Olympiad results. A notifications sender delivers queued email and SMS. Both run under Supervisor.
+- **Infrastructure files:** a nightly backup script, an Ansible playbook, a CI compose stack and Terraform for buckets and DNS. Terraform isn't installed here, so `main.tf` hasn't been validated.
+- **Still to come, each with its own step:** the grading worker, realtime server, AI gateway and its model configs.
+
+**Docs updated**
+- **Build status:** the step-by-step table in `a0_dev.md` §2b. Steps 1.5, 1.7, 2.4, 2.7 and 3.4 are now done; 1.6, 2.1, 2.5 and 3.1 are mostly done.
+- **Spec docs:** 24 build-map rows updated.
+- **Guides and logs:** the database and deployment guides, the changelog, the progress index and every generated doc. This prompt is logged as PL-027, and the PR description is updated.
+
+**Bug found and fixed**
+The new journey check found that parents would never have been told their child's Olympiad result. The notice's dedupe key was longer than its 80-character column. It's now a short hash.
+
+**Checks:** 763 unit tests; smoke test (75 URLs); 32 journey sections with the crash check; 16 Playwright journeys, including a new one for the page scripts; accessibility (537 page views); architecture, lint and every generated-doc check.
+
+Stage 3 is complete. What's left is Stages 4–11: the Android wrapper, school SSO, the rest of the app API, the realtime server, the AI gateway and regional content.
