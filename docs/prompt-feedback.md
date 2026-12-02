@@ -33,7 +33,8 @@
 | [PL-025](#pl-025) | now build stage 3 from the ideal file set | 2026-11-21 23:22 | 4 |
 | [PL-026](#pl-026) | continue with batch 4 | 2026-11-22 07:04 | 5 |
 | [PL-027](#pl-027) | continue with batch 5, then ensure all seed and migrate as well as doc are updated | 2026-12-02 07:02 | 5 |
-| [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 3 |
+| [PL-028](#pl-028) | yes, apply the PR description update. Then add more complete courses and more subject into the study mate | 2026-12-02 07:36 | 4 |
+| [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 0 |
 
 ---
 
@@ -2735,7 +2736,7 @@ The push succeeded. I'll write the final reply into the prompt feedback when the
 
 That CI notice is for an earlier commit (f5942b1), and all of its checks passed. CI for the new push and the local accessibility check are still running.
 
-### Reply · 2026-12-02 08:01 UTC
+### Reply after a CI or GitHub notice · 2026-12-02 08:01 UTC
 
 The PR description is updated, and StudyMate and TechKids have much more finished content. Everything is pushed to the branch, and all the local checks pass.
 
@@ -2777,3 +2778,64 @@ The PR description is updated, and StudyMate and TechKids have much more finishe
 **Still open**
 - **Expert review:** all the new content is original and still needs a subject expert to check it before launch.
 - **High School and A-Level:** no subject at these levels has complete lessons yet; they are the next big content gap.
+
+---
+
+## PL-029
+
+**Prompt** (2026-12-02 08:11 UTC):
+
+> In the simplest format, list the modules and a their core features and the content scope coverage and expected content level for full implementation
+
+_No finished reply recorded._
+
+### Reply · 2026-12-02 08:11 UTC
+
+Seven modules, from the content plan in `docs/content-tracker.md` and the subject and course READMEs. "Done" means content written and checked today. "Full" is the target for every subject or course; the "Next" lines show what is still missing.
+
+**1. StudyMate (school subjects, ages 5–18)**
+- **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
+- **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
+- **Done:** 12 subjects, 80 topics (32%), 400 practice questions. Elementary 100%, Middle School 58%, High School and A-Level 0%.
+- **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
+- **Next:** finish the last 4 Middle School subjects, then the WAEC/NECO/JAMB core subjects in High School, then A-Level.
+
+**2. TechKids (coding and digital skills)**
+- **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
+- **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
+- **Done:** 6 courses, 43 modules (25%): Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design.
+- **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
+- **Next:** finish the other Pro courses, then the Elite and Genius courses.
+
+**3. ExamPrep (exam practice)**
+- **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
+- **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
+- **Done:** the engine works. Mocks run only for Common Entrance (60 questions) and BECE (50), built from StudyMate questions.
+- **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
+- **Next:** this module fills up as the High School and A-Level StudyMate subjects are written.
+
+**4. MindGames (thinking games)**
+- **Features:** chess against the computer, puzzles, Q-Maths Quest, word tiles, Q-Code, Q-Lang, leagues.
+- **Scope:** 5 games.
+- **Done:** all 5 are playable, with starter content.
+- **Full:** levelled puzzle packs per age band, live play against other learners (needs the realtime server), and seasonal leagues.
+
+**5. Olympiad (competitions)**
+- **Features:** contests, written answers marked by judges, appeals, leaderboards, teams, certificates.
+- **Scope:** divisions by age band.
+- **Done:** the engine works, with one demo contest.
+- **Full:** a problem set for each division every season, with practice rounds, finals and model solutions.
+
+**6. EdNet (teachers, parents and school leaders)**
+- **Features:** CPD courses, certificates, appraisal, planner, gradebook, communities, mentoring, jobs.
+- **Scope:** 20 adult courses, 68 modules.
+- **Done:** 17 courses (all their modules), 204 quiz questions.
+- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library.
+
+**7. Resource Hub**
+- **Features:** eBooks, workbooks, recommended software, partner picks (adults only).
+- **Scope:** 4 areas.
+- **Done:** the store and reader work; there is 1 sample eBook.
+- **Full:** a catalogue of eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
+
+**Every module:** all content needs a subject expert to review it before launch.

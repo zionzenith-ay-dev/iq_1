@@ -316,6 +316,18 @@
 
 ---
 
+#### PL-029 — Simple list of modules, features, content coverage and full-content targets
+
+**Prompt (verbatim):**
+
+> In the simplest format, list the modules and a their core features and the content scope coverage and expected content level for full implementation
+
+**Interpretation and assumptions**
+- Answer only; no code changes. "Modules" means the 7 product modules: StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet and Resource Hub.
+- Coverage figures come from `docs/content-tracker.md`. "Full implementation" targets come from each subject and course README (for example, 40+ practice questions per topic).
+
+**Verification:** figures checked against the generated content tracker.
+
 #### PL-028 — PR description applied; more complete StudyMate subjects and TechKids courses
 
 **Prompt (verbatim):**
