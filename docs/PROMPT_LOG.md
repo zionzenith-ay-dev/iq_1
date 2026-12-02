@@ -316,6 +316,17 @@
 
 ---
 
+#### PL-035 — Show the progress doc
+
+**Prompt (verbatim):**
+
+> Now write out the progress doc content here
+
+**Interpretation and assumptions**
+- Answer only, with no code changes: the reply is the current content of `docs/progress.md`, word for word.
+
+**Verification:** printed from the file on the branch.
+
 #### PL-034 — Course and subject list; one-click demo sign-in; Paystack demo families
 
 **Prompt (verbatim):**

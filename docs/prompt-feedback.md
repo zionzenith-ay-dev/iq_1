@@ -37,7 +37,10 @@
 | [PL-029](#pl-029) | In the simplest format, list the modules and a their core features and the content scope coverage and expected | 2026-12-02 08:11 | 1 |
 | [PL-030](#pl-030) | Now put this output in an md file as progress.md | 2026-12-02 08:27 | 2 |
 | [PL-031](#pl-031) | Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard | 2026-12-02 08:32 | 4 |
-| [PL-032](#pl-032) | ensure direct subscription for all plans is still available for regular smartkids that are not interested in e | 2026-12-02 14:46 | 2 |
+| [PL-032](#pl-032) | ensure direct subscription for all plans is still available for regular smartkids that are not interested in e | 2026-12-02 14:46 | 6 |
+| [PL-033](#pl-033) | yes, update the PR description . Then ensure you add more courses and subjects for the content scope to increa | 2026-12-02 18:10 | 1 |
+| [PL-034](#pl-034) | Add the simple list of the course and subjects to the progress md file then ensure there is a sample quick log | 2026-12-02 18:25 | 2 |
+| [PL-035](#pl-035) | Now write out the progress doc content here | 2026-12-02 18:39 | 0 |
 
 ---
 
@@ -2943,7 +2946,7 @@ The commit is in place. I'll push once the background accessibility check report
 
 Pushed. The accessibility check is still running; I'll write the reply and record it in the feedback file once it finishes.
 
-### Reply · 2026-12-02 15:11 UTC
+### Reply after a CI or GitHub notice · 2026-12-02 15:11 UTC
 
 All four are done and pushed. All local checks pass.
 
@@ -2984,3 +2987,257 @@ All four are done and pushed. All local checks pass.
 - smoke tests (75 URLs)
 - accessibility (561 page views)
 - the architecture check, lint and all 7 generated-doc checks
+
+### Reply after a CI or GitHub notice · 2026-12-02 15:24 UTC
+
+CI failed on the last push, but no test failed. The accessibility check passed in CI (561 page views), but it took about 11 minutes, just over its 10-minute step limit, because this round added the eTutor pages to it. The PHPUnit, smoke and journey checks in the same job all passed.
+
+I raised the accessibility step limit to 20 minutes and the whole test job's limit from 20 to 30, then pushed. The new CI run has started; I'll check the result when it finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-02 15:25 UTC
+
+That second failure notice is from the same commit (425eb55) and the same accessibility time limit, before my fix. The pushed fix covers it, so nothing else is needed until the new CI run reports.
+
+### Reply after a CI or GitHub notice · 2026-12-02 15:39 UTC
+
+CI passes again on the latest commit (2256767). The earlier failure came only from the time limit: the accessibility step needed about 11 minutes but was allowed 10. That step now has 20 minutes and the whole test job has 30, up from 20.
+
+That covers the four changes from your last message:
+- plans can still be bought directly, without eTutor
+- default IQSkool Academy classes per plan tier, run by the lead tutor
+- overlapping features removed
+- the Olympiad moved inside MindGames
+
+Before launch, one setup step remains: create the real lead tutor account (the address in `LEAD_TUTOR_EMAIL`, default `leadtutor@iqskool.com`). Until it exists in production, the Academy classes have no tutor.
+
+---
+
+## PL-033
+
+**Prompt** (2026-12-02 18:10 UTC):
+
+> yes, update the PR description . Then ensure you add more courses and subjects for the content scope to increase for more reliable usage even at the current dev stage
+
+### Reply · 2026-12-02 18:10 UTC
+
+Pushed. I'll write the reply and record it in the feedback file when the accessibility check finishes.
+
+---
+
+## PL-034
+
+**Prompt** (2026-12-02 18:25 UTC):
+
+> Add the simple list of the course and subjects to the progress md file then ensure there is a sample quick login for all user without restrictions as obtained in the real authentication. Also add the paystack demo for 2 unique sample users . Then update the progress md file and all other docs
+
+### Reply · 2026-12-02 18:25 UTC
+
+Committed locally. I'll push and write the reply once the background accessibility check reports.
+
+### Reply · 2026-12-02 18:25 UTC
+
+Pushed. I'll write the reply and record it in the feedback file when the accessibility check finishes.
+
+---
+
+## PL-035
+
+**Prompt** (2026-12-02 18:39 UTC):
+
+> Now write out the progress doc content here
+
+_No finished reply recorded._
+
+### Reply · 2026-12-02 18:40 UTC
+
+Here is the full content of `docs/progress.md` as pushed to the branch:
+
+Six modules (the Olympiad is part of MindGames), from the content plan in [content-tracker.md](./content-tracker.md) and the subject and course READMEs. "Done" means content written and checked today. "Full" is the target for every subject or course; the "Next" lines show what is still missing.
+
+**1. StudyMate (school subjects, ages 5–18)**
+- **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
+  - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
+- **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
+- **Done:** 20 subjects, 134 topics (54%), 670 practice questions. Elementary 100%, Middle School 100%, High School 31% (Mathematics, English, Biology, Civic Education), A-Level 0%.
+- **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
+- **Next:** the other High School subjects (Physics, Chemistry, Economics, Government, Literature and more), then A-Level.
+
+**2. TechKids (coding and digital skills)**
+- **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
+- **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
+- **Done:** 8 courses, 57 modules (33%): Python, Web Design, Data Analysis, Scratch, Computer Literacy, Graphics Design, App Design, Digital Marketing.
+- **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
+- **Next:** finish the other Pro courses, then the Elite and Genius courses.
+
+**3. ExamPrep (exam practice)**
+- **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
+- **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
+- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (40 each) and JAMB (30), built from StudyMate questions.
+- **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
+- **Next:** this module grows as more High School and A-Level StudyMate subjects are written.
+
+**4. MindGames, including the IQSkool Olympiad**
+- **Features:**
+  - Games: chess against the computer, puzzles, Q-Maths Quest, word tiles, Q-Code, Q-Lang, leagues.
+  - The **Olympiad** as MindGames' lead feature: daily challenge, contests by age division, written answers marked by judges, appeals, leaderboards, teams, certificates.
+- **Scope:** 5 games and the Olympiad divisions by age band.
+- **Done:** all 5 games are playable with starter content; the Olympiad engine works with one demo contest.
+- **Full:**
+  - Games: levelled puzzle packs per age band, live play against other learners (needs the realtime server), and seasonal leagues.
+  - Olympiad: a problem set for each division every season, with practice rounds, finals and model solutions.
+
+**5. EdNet (teachers, parents and school leaders)**
+- **Features:** CPD courses, certificates, appraisal, planner, gradebook, communities, mentoring, jobs.
+  - **eTutor:** registration links that onboard an educator's own students onto any plan, with a referral share.
+  - **Direct eTutoring classes:** a monthly price for a set number of live lessons.
+  - **Live classroom:** lessons per month promised, scheduled and delivered; attendance; homework; paid for lessons delivered.
+- **Scope:** 20 adult courses, 68 modules.
+- **Done:** 17 courses (all their modules), 204 quiz questions.
+- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library. For eTutor: a built-in video room instead of external meeting links (with the realtime server), automatic credits for lessons not delivered (D-22), and payout transfers.
+
+**6. Resource Hub**
+- **Features:** eBooks, workbooks, recommended software, partner picks (adults only).
+- **Scope:** 4 areas.
+- **Done:** the store and reader work; there is 1 sample eBook.
+- **Full:** a catalogue of eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
+
+**Every module:** all content needs a subject expert to review it before launch.
+
+## Courses and subjects (simple list)
+
+✅ = complete (lessons and practice ready to use) · 📝 = topics described, lessons coming. Counts and topic-level detail: [content-tracker.md](./content-tracker.md).
+
+### StudyMate subjects
+
+**Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete
+- ✅ Basic Science and Technology (8 topics)
+- ✅ Cultural and Creative Arts (5 topics)
+- ✅ English Language (8 topics)
+- ✅ Mathematics (9 topics)
+- ✅ Quantitative Reasoning (5 topics)
+- ✅ Social Studies (6 topics)
+- ✅ Verbal Reasoning (6 topics)
+
+**Middle School (JSS 1–3, ages 11–14)** — 9 of 9 complete
+- ✅ Basic Science (7 topics)
+- ✅ Basic Technology (6 topics)
+- ✅ Business Studies (6 topics)
+- ✅ Civic Education (5 topics)
+- ✅ Computer Studies (6 topics)
+- ✅ English Language (6 topics)
+- ✅ French (6 topics)
+- ✅ Mathematics (9 topics)
+- ✅ Social Studies (6 topics)
+
+**High School (SSS 1–3, ages 14–18)** — 4 of 14 complete
+- ✅ Biology (8 topics)
+- ✅ Civic Education (6 topics)
+- ✅ English Language (6 topics)
+- ✅ Mathematics (10 topics)
+- 📝 Agricultural Science (6 topics)
+- 📝 Chemistry (8 topics)
+- 📝 Computer Science (7 topics)
+- 📝 Economics (8 topics)
+- 📝 Financial Accounting (6 topics)
+- 📝 Further Mathematics (8 topics)
+- 📝 Geography (6 topics)
+- 📝 Government (6 topics)
+- 📝 Literature in English (6 topics)
+- 📝 Physics (7 topics)
+
+**A-Level (ages 16–18)** — 0 of 8 complete
+- 📝 Biology (7 topics)
+- 📝 Chemistry (5 topics)
+- 📝 Computer Science (7 topics)
+- 📝 Economics (5 topics)
+- 📝 English Literature (6 topics)
+- 📝 Further Mathematics (5 topics)
+- 📝 Mathematics (5 topics)
+- 📝 Physics (7 topics)
+
+### TechKids courses
+
+8 of 23 complete.
+
+**Pro plan**
+- ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
+- ✅ Computer Literacy and Microsoft Office (ages 8–18, 7 modules)
+- ✅ Data Analysis (ages 12–18, 7 modules)
+- ✅ Digital Marketing for Young Entrepreneurs (ages 14–18, 7 modules)
+- ✅ Graphics Design (ages 10–18, 7 modules)
+- ✅ Python Programming (ages 9–18, 8 modules)
+- ✅ Scratch Programming (ages 5–11, 6 modules)
+- ✅ Web Design and Development (ages 10–18, 8 modules)
+- 📝 Business Development and Entrepreneurship (ages 14–18, 8 modules)
+- 📝 Media Production (video, audio, animation) (ages 12–18, 7 modules)
+- 📝 Project Management (ages 13–18, 7 modules)
+
+**Elite plan**
+- 📝 Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
+- 📝 Computer Networking (ages 13–18, 8 modules)
+- 📝 Game Development (ages 12–18, 7 modules)
+- 📝 IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
+- 📝 Java Programming (ages 13–18, 8 modules)
+- 📝 Mobile App Development (ages 13–18, 7 modules)
+
+**Genius plan**
+- 📝 AI Engineering (ages 15–18, 8 modules)
+- 📝 Cloud Computing (ages 15–18, 8 modules)
+- 📝 Cybersecurity (ages 14–18, 8 modules)
+- 📝 Data Science (ages 15–18, 8 modules)
+- 📝 System Administration (Linux and servers) (ages 15–18, 7 modules)
+- 📝 Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
+
+### EdNet courses (adults)
+
+17 of 20 complete.
+
+- ✅ Assessment for Learning and Smarter Marking
+- ✅ Classroom Management Essentials
+- ✅ Effective Management Essentials
+- ✅ Effective School Leadership
+- ✅ Inclusive Classroom Strategies
+- ✅ Lesson Planning that Works
+- ✅ Online Safety and Screen Time for Families
+- ✅ Positive Discipline at Home
+- ✅ Running a Safe and Caring Children's Home
+- ✅ Safeguarding Essentials for Educators and Carers
+- ✅ School Operations and Finance Basics
+- ✅ Staff Appraisal and Development
+- ✅ Supporting Children with Autism and ADHD
+- ✅ Supporting Your Child's Learning at Home
+- ✅ Teacher Productivity: Plan, Prioritise and Protect Your Time
+- ✅ Trauma-Informed Care for Children
+- ✅ Understanding Special Educational Needs (SEN)
+- 📝 AI in the Classroom, Safely
+- 📝 Differentiated Instruction in Large Classes
+- 📝 Teaching Coding with Confidence
+
+### ExamPrep mocks
+
+- ✅ Common Entrance: 60 questions from 6 Elementary subjects
+- ✅ BECE: 90 questions from all 9 Middle School subjects
+- ✅ WAEC WASSCE and NECO SSCE: 40 questions each (Mathematics, English Language, Biology, Civic Education)
+- ✅ JAMB UTME: 30 questions (Mathematics, English Language, Biology)
+- 📝 IGCSE, A-Level, SAT, Post-UTME: start when their subjects have lessons
+
+### MindGames and the Olympiad
+
+- ✅ Chess (against the computer, puzzles), Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments
+- ✅ Olympiad: daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)
+
+## Try it: demo sign-in and the Paystack demo
+
+These work on local and staging machines only; production never has them.
+- **One-click sign-in for every account:** open `/dev/login` (also linked from the sign-in page). Every seeded `@demo.iqskool.com` account is listed, and one click signs you in.
+  - **Accounts covered:** learners, parents, teachers, tutors, the lead tutor, schools, clubs, judges, sponsors, authors and staff, plus the demo children.
+  - **Same as a real sign-in:** the same dashboards, roles and permissions, minus the password and the staff two-step code.
+  - **Only demo accounts:** the page refuses every other account.
+- **Normal sign-in still works:** every demo account's password is `IQSkool-Demo-2026`. Staff codes: `composer totp -- admin@demo.iqskool.com`. Children use PIN 4826 (Kemi, Ebuka, Fatima) or their pictures (Ada).
+- **Paystack demo, two families on the Free plan:**
+  - **Chioma Okafor** (`paydemo1@demo.iqskool.com`) with Ebuka, 9.
+  - **Ibrahim Bello** (`paydemo2@demo.iqskool.com`) with Fatima, 14.
+  - **"Sign in and pay for Pro (3 months)":** this button on `/dev/login` signs the parent in and opens the Pro checkout for their child.
+    - **No Paystack key:** the local test checkout opens; choose "Payment succeeds".
+    - **Paystack TEST key** (`PAYSTACK_SECRET=sk_test_…`): the real Paystack test checkout opens. Test card: 4084 0840 8408 4081, any future expiry, CVV 408, PIN 0000, OTP 123456.
+  - **After paying:** the child has Pro and moves to the IQSkool Pro class for their level. Paying again extends the plan.
