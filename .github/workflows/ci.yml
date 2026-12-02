@@ -79,7 +79,7 @@ jobs:
   tests:
     name: PHPUnit, smoke and end-to-end
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 30   # the accessibility step alone takes about 11 minutes
     services:
       mariadb:
         image: mariadb:11.8
