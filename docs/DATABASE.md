@@ -1351,6 +1351,8 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 
 **Migrations**
 - Plain SQL files in `database/migrations/` named `001_create_acc_users.sql`, `002_…`, applied in order by `scripts/db-migrate.php`, which records each file's checksum in `sys_migrations` and regenerates `schema.sql`, `install.sql` and `upgrade.sql`.
+- The AI database (`rag_chunks` with VECTOR embeddings, `rag_prompt_templates`, `rag_eval_runs`) has its own files in `database/migrations_ai/`, applied with `php scripts/db-migrate.php --ai` to `DB_AI_NAME` (default `iqskool_ai`, created if missing) with its own `sys_migrations`. It needs MariaDB 11.7 or later.
+- Status on 2 Dec 2026: 202 main migrations and 3 AI migrations written and applied; no placeholders remain. A fresh database migrates and seeds (reference and demo) with nothing skipped.
 - **Never edit an applied migration** (CI fails if a checksum changes). Fixes are new migrations.
 - **Expand → migrate → contract** for breaking changes: add the column, backfill in throttled batches from a PHP CLI job, switch reads, drop the old column one release later. Large `ALTER TABLE`s use `ALGORITHM=INSTANT` or `INPLACE, LOCK=NONE` where MariaDB supports it.
 - Seeds: `database/seeds/reference/*.sql` (subjects, exams, bands, price book) are separate from `database/seeds/demo/*.sql` (demo users per role), and demo seeds never run in production.

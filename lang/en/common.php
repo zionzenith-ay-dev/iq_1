@@ -54,4 +54,15 @@ return [
         '503' => ['title' => 'We’ll be right back', 'text' => 'IQSkool is being updated or is temporarily unavailable. Please try again shortly.'],
         'reference' => 'Reference: {id}',
     ],
+    // Strings for page scripts (public/assets/js), passed in <meta name="iqs-i18n">.
+    'js' => [
+        'saving' => 'Saving…', 'saved' => 'Saved', 'not_saved' => 'Not saved — use the button to save', 'offline_retry' => 'Offline — will try again',
+        'unanswered' => '{n} questions are not answered yet. Submit anyway?', 'show_hint' => 'Show a hint', 'read_aloud' => 'Read aloud',
+        'run' => 'Run', 'running' => 'Running…', 'too_long' => 'Stopped: it ran for more than 10 seconds.', 'runner_off' => 'Running Python is not available on this device.',
+        'add_letter' => 'Add letter', 'shuffle' => 'Shuffle', 'listen' => 'Listen', 'undo' => 'Undo', 'clear' => 'Clear',
+        'qc_forward' => 'Forward', 'qc_left' => 'Turn left', 'qc_right' => 'Turn right', 'qc_commands' => 'Commands', 'qc_length' => 'Length',
+        'draft_restored' => 'Your unsent notes were restored from this device.',
+        'offline_wait' => 'You are offline. Your notes are kept on this device; send them when you are back online.', 'back_online' => 'Back online — you can send now.',
+    ],
+    'open' => 'Open',
 ];

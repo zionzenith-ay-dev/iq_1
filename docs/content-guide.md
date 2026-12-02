@@ -66,7 +66,7 @@ Published versions are immutable; edits create a new version. Wrong answers repo
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -82,5 +82,5 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | CN-09 | Report a wrong answer; fixed within 24 hours | ☐ | 0.10 | `public/handlers/safety-report.php` |
 | CN-10 | Labs and end-of-topic quizzes | ☐ | 1.2 | `public/assets/js/practice.js` |
 | CN-11 | Code labs (Blockly, Pyodide) and projects | ☐ | 1.3 | `public/assets/js/pyodide-runner.js` · `public/assets/js/blockly-loader.js` |
-| CN-12 | Offline content packs | ☐ | 1.6 | `scripts/build-content-packs.php` |
-| CN-13 | Mock blueprints and item bank | ☐ | 2.1 | `content/examprep/` |
+| CN-12 | Offline content packs | ✅ | 1.6 | `scripts/build-content-packs.php` · `includes/sync_functions.php` |
+| CN-13 | Mock blueprints and item bank | ✅ | 2.1 | `includes/examprep_functions.php` · `public/exam-manager/blueprints.php` · `public/exam-manager/item-bank.php` |

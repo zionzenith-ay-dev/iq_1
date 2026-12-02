@@ -40,6 +40,12 @@ function load_env(string $file): void
 }
 
 /** Read config with dot notation: config('app.name'). */
+/** Absolute path of a local storage area from config/storage.php (logs, mail, sms, cache, packs). */
+function storage_path(string $area): string
+{
+    return IQS_ROOT . '/' . trim((string) config('storage.local.' . $area, 'storage/' . $area), '/');
+}
+
 function config(string $key, mixed $default = null): mixed
 {
     static $cache = [];
@@ -70,7 +76,7 @@ function app_log(string $level, string $message, array $context = []): void
 {
     $line = json_encode(['ts' => gmdate('c'), 'level' => $level, 'msg' => $message, 'request_id' => request_id()] + $context,
         JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
-    $dir = IQS_ROOT . '/storage/logs';
+    $dir = storage_path('logs');
     if (is_dir($dir) && is_writable($dir)) {
         @file_put_contents("$dir/app-" . gmdate('Y-m-d') . '.log', $line . PHP_EOL, FILE_APPEND | LOCK_EX);
     }

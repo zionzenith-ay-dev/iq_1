@@ -42,7 +42,12 @@ final class DocsFunctionsTest extends TestCase
             $this->assertFalse(docs_path_is_built($placeholder), "scaffold placeholder ($placeholder)");
         }
         $this->assertFalse(docs_path_is_built('public/game-manager/index.php'), 'dashboard shell');
-        $this->assertFalse(docs_path_is_built('scripts/backup.sh'), 'shell-script placeholder');
+        foreach (array_merge(glob(IQS_ROOT . '/scripts/*.sh') ?: [], glob(IQS_ROOT . '/scripts/*.js') ?: []) as $f) {
+            if (str_contains((string) file_get_contents($f), 'STATUS:  PLACEHOLDER')) {   // a script still waiting to be written
+                $this->assertFalse(docs_path_is_built('scripts/' . basename($f)), 'script placeholder');
+                break;
+            }
+        }
         $this->assertFalse(docs_path_is_built('includes/no_such_file.php'), 'missing');
         $this->assertTrue(docs_path_is_built('scripts/functionality-summary.php'), 'contains the marker only as a search string');
         $this->assertTrue(docs_path_is_built('includes/auth_functions.php'));

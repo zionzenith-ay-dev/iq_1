@@ -34,7 +34,7 @@ dashboard_page('/school/reports', function (array $user): void {
       <button class="btn btn--ghost btn--sm" type="button" data-print><?= e(t('teach.lp_print')) ?></button></p></section>
   <section class="panel" aria-labelledby="rp-classes"><h2 class="panel__title" id="rp-classes"><?= e(t('school.rp_classes')) ?></h2>
     <?php if ($r['classes'] === []): ?><p class="muted"><?= e(t('school.rp_no_classes')) ?></p><?php else: ?>
-    <div class="table-wrap"><table class="table"><caption class="visually-hidden"><?= e(t('school.rp_classes')) ?></caption>
+    <div class="table-wrap"><table class="table" data-chart data-chart-col="4" data-chart-max="100"><caption class="visually-hidden"><?= e(t('school.rp_classes')) ?></caption>
       <thead><tr><th scope="col"><?= e(t('school.rp_class')) ?></th><th scope="col"><?= e(t('school.rp_learners')) ?></th><th scope="col"><?= e(t('school.rp_active')) ?></th>
         <th scope="col"><?= e(t('school.rp_assignments')) ?></th><th scope="col"><?= e(t('school.rp_completion')) ?></th><th scope="col"><?= e(t('school.rp_avg')) ?></th></tr></thead>
       <tbody><?php foreach ($r['classes'] as $c): ?><tr><th scope="row"><?= e($c['name']) ?></th><td><?= e((string) $c['learners']) ?></td><td><?= e((string) $c['active_7d']) ?></td>

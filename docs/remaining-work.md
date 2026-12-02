@@ -1,7 +1,7 @@
 # IQSkool — Remaining Work outside engineering
 
 > Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
-> Purpose: open items that are **not engineering steps** — client decisions, content, legal, accounts and partners — with priority (P0 blocks launch, P1 needed soon after, P2 later). Engineering steps and their status are in [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) (one place only; reworked 19 Nov 2026, efficiency-and-qa.md D-05). Go-live list: [launch-checklist.md](./launch-checklist.md).
+> Purpose: open items that are **not engineering steps** — client decisions, content, legal, accounts and partners — with priority (P0 blocks launch, P1 needed soon after, P2 later). Engineering steps and their status are in [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026) (one place only; reworked 19 Nov 2026, efficiency-and-qa.md D-05). Go-live list: [launch-checklist.md](./launch-checklist.md).
 
 | # | Item | Owner | Priority | Status |
 |---|---|---|---|---|

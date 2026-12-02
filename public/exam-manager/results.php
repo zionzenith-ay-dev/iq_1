@@ -17,7 +17,7 @@ dashboard_page('/exam-manager/results', function (array $user): void {
   <section class="panel"><h2 class="panel__title"><?= e(t('examprep.em_results')) ?></h2><p class="muted"><?= e(t('examprep.em_results_lead')) ?></p>
     <nav class="chips" aria-label="<?= e(t('examprep.em_period')) ?>"><?php foreach ([30, 90, 365] as $d): ?><a class="chip<?= $d === $days ? ' chip--active' : '' ?>" href="/exam-manager/results?days=<?= e((string) $d) ?>"<?= $d === $days ? ' aria-current="page"' : '' ?>><?= e(t('examprep.em_days', ['n' => $d])) ?></a><?php endforeach; ?></nav>
     <?php if ($rows === []): ?><p class="muted"><?= e(t('examprep.em_no_results')) ?></p><?php else: ?>
-    <div class="table-wrap"><table class="table"><caption class="visually-hidden"><?= e(t('examprep.em_results')) ?></caption>
+    <div class="table-wrap"><table class="table" data-chart data-chart-col="3" data-chart-max="100"><caption class="visually-hidden"><?= e(t('examprep.em_results')) ?></caption>
       <thead><tr><th scope="col"><?= e(t('examprep.em_exam')) ?></th><th scope="col"><?= e(t('examprep.em_sittings_h')) ?></th><th scope="col"><?= e(t('examprep.em_learners')) ?></th>
         <th scope="col"><?= e(t('examprep.sm_average')) ?></th><th scope="col"><?= e(t('examprep.band_ready')) ?></th><th scope="col"><?= e(t('examprep.band_nearly')) ?></th><th scope="col"><?= e(t('examprep.band_not_yet')) ?></th><th scope="col"><?= e(t('examprep.em_predicted')) ?></th></tr></thead>
       <tbody><?php foreach ($rows as $r): ?><tr><th scope="row"><a href="/exam-manager/results?days=<?= e((string) $days) ?>&amp;exam=<?= e(rawurlencode($r['exam_code'])) ?>#em-items"><?= e($r['name']) ?></a></th>

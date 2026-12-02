@@ -1793,6 +1793,26 @@ submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'pass
 $sorg3 = school_orgs(auth_find_user_by_email('school@demo.iqskool.com') + ['roles' => ['school']])[0];
 check('/school/olympiad loads', get('/school/olympiad?org=' . $sorg3['id'])['status'] === 200);
 
+// 32. Workers and page scripts: the outbox relay emails certificates and Olympiad results; pages load their scripts (step 3.6 batch 5)
+echo "Workers and page scripts\n";
+$relayed = events_relay(1000);
+check('the outbox relay delivers pending events', $relayed >= 0 && (int) db_one('SELECT COUNT(*) AS n FROM sys_outbox WHERE published_at IS NULL')['n'] === 0);
+$cid32 = db_one("SELECT id FROM ol_contests WHERE slug = 'problem-solving-round-demo'")['id'] ?? null;
+if ($cid32 !== null && (db_one('SELECT status FROM ol_contests WHERE id = ?', [$cid32])['status'] ?? '') === 'published') {
+    $learner32 = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+    $parent32 = auth_find_user_by_email('parent@demo.iqskool.com');
+    $key32 = ol_result_notice_key($cid32, $learner32['id'], $parent32['id']);
+    db_exec('DELETE FROM ntf_deliveries WHERE dedupe_key = ?', [$key32]);   // test only: allow a fresh notice
+    listener_olympiad_results(['aggregate_id' => $cid32], []);
+    check('parents are told when results are final (in-app and email)', mail_link('parent@demo.iqskool.com', '/parent/child') !== null
+        && db_one('SELECT 1 AS x FROM ntf_deliveries WHERE dedupe_key = ?', [$key32]) !== null);
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$wordsPage = get('/play/words')['body'];
+check('pages load their own scripts and the script copy', str_contains($wordsPage, '/assets/js/words.js') && str_contains($wordsPage, 'name="iqs-i18n"')
+    && !str_contains(get('/learn')['body'], '/assets/js/words.js'));
+
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);

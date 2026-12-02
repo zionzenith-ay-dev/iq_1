@@ -1,7 +1,7 @@
 # IQSkool — SaaS Review and Project Rating
 
 > Owner: Lead Product Developer · Last reviewed: 2026-11-19 · Status: Current
-> Purpose: an honest product and market review, and a readiness rating by layer, updated at each phase gate. The former project-rating.md is merged in (§6). What is built step by step: [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026); open non-engineering items: [remaining-work.md](./remaining-work.md).
+> Purpose: an honest product and market review, and a readiness rating by layer, updated at each phase gate. The former project-rating.md is merged in (§6). What is built step by step: [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026); open non-engineering items: [remaining-work.md](./remaining-work.md).
 
 ## 1. Built vs proven (19 Nov 2026)
 

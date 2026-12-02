@@ -65,4 +65,25 @@ final class DashboardFunctionsTest extends TestCase
         $this->assertTrue(dashboard_is_current('/learn/studymate', '/learn/studymate/lesson', '/learn'));
         $this->assertFalse(dashboard_is_current('/learn', '/learn/studymate', '/learn'), 'home is not marked for child pages');
     }
+
+    public function test_page_scripts_exist_and_are_progressive(): void
+    {
+        foreach (DASH_PAGE_SCRIPTS as $path => $scripts) {
+            foreach ($scripts as $js) {
+                $file = IQS_ROOT . '/public/assets/js/' . $js;
+                $this->assertFileExists($file, "$path loads $js");
+                $src = (string) file_get_contents($file);
+                $this->assertStringNotContainsString('PLACEHOLDER', $src, $js);
+                $this->assertDoesNotMatchRegularExpression('/\beval\s*\(|new Function\s*\(|innerHTML\s*=/', $src, "$js avoids eval and innerHTML");
+            }
+        }
+        $this->assertSame(['cbt.js'], dashboard_page_scripts('/learn/examprep/cbt'));
+        $this->assertSame([], dashboard_page_scripts('/learn'));
+    }
+
+    public function test_storage_paths_come_from_config(): void
+    {
+        $this->assertSame(IQS_ROOT . '/storage/packs', storage_path('packs'));
+        $this->assertSame(IQS_ROOT . '/storage/mail', storage_path('mail'));
+    }
 }

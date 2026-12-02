@@ -66,7 +66,7 @@ function mail_build_message(string $to, string $subject, string $text, ?string $
 
 function mail_log_send(string $raw): bool
 {
-    $dir = IQS_ROOT . '/storage/mail';
+    $dir = storage_path('mail');
     if (!is_dir($dir)) {
         mkdir($dir, 0775, true);
     }

@@ -477,7 +477,6 @@ database/seeds/reference/exams.sql	seed	2	2.1	ExamPrep exams
 database/seeds/reference/feature_switches.sql	seed	0	0.4	Default feature switches
 database/seeds/reference/frameworks.sql	seed	0	0.4	Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)
 database/seeds/reference/labs.sql	seed	1	1.2	Starter labs, one set per StudyMate level
-database/seeds/reference/mindgames_titles.sql	seed	2	2.2	MindGames titles
 database/seeds/reference/notification_templates.sql	seed	1	1.4	Notification templates
 database/seeds/reference/policy_versions.sql	seed	0	0.4	Privacy/terms/consent policy versions
 database/seeds/reference/price_book.sql	seed	0	0.9	Products and NGN prices
@@ -1472,6 +1471,7 @@ tests/E2E/ednet-lesson-plan.spec.js	js	2	2.4	Playwright journey: ednet-lesson-pl
 tests/E2E/helpers.js	test	0	0.2	Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)
 tests/E2E/offline-sync.spec.js	js	1	1.6	Playwright journey: offline-sync
 tests/E2E/olympiad-contest.spec.js	js	3	3.1	Playwright journey: olympiad-contest
+tests/E2E/page-scripts.spec.js	js	3	3.3	Playwright journey: page-scripts
 tests/E2E/signup-consent-pay.spec.js	js	0	0.9	Playwright journey: signup-consent-pay
 tests/E2E/studymate-practice.spec.js	js	1	1.2	Playwright journey: studymate-practice
 tests/E2E/techkids-lab.spec.js	js	1	1.3	Playwright journey: techkids-lab

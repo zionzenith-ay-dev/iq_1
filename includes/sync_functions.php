@@ -62,8 +62,8 @@ function pack_build(string $level, string $subject): array
         return ['status' => 'unchanged', 'version' => (int) $cur['version']];
     }
     $version = (int) (db_one('SELECT MAX(version) AS v FROM cnt_content_packs WHERE level_code = ? AND subject_code = ?', [$level, $subject])['v'] ?? 0) + 1;
-    $rel = PACK_DIR . "/$level-$subject-v$version.json";
-    $dir = IQS_ROOT . '/' . PACK_DIR;
+    $rel = trim((string) config('storage.local.packs', PACK_DIR), '/') . "/$level-$subject-v$version.json";
+    $dir = storage_path('packs');
     if (!is_dir($dir)) {
         mkdir($dir, 0775, true);
     }

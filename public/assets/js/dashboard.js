@@ -4,6 +4,16 @@
  *  - remembers collapsed sidebar groups (localStorage, per browser only)
  *  - auto-submits the role switcher
  */
+/* Copy for scripts: IQS.t(key, fallback) reads the strings the page put in <meta name="iqs-i18n"> (lang/en/common.php js). */
+window.IQS = window.IQS || {};
+(function () {
+  'use strict';
+  var meta = document.querySelector('meta[name="iqs-i18n"]');
+  var strings = {};
+  try { strings = meta ? JSON.parse(meta.getAttribute('content')) : {}; } catch (e) { strings = {}; }
+  window.IQS.t = function (key, fallback) { return Object.prototype.hasOwnProperty.call(strings, key) ? strings[key] : fallback; };
+})();
+
 (function () {
   'use strict';
   var nav = document.querySelector('[data-dash-nav]');
@@ -66,30 +76,10 @@
   });
 })();
 
-/* CBT simulator: a countdown to the server deadline, a confirm before submitting, and an automatic submit at zero.
-   The server keeps the real clock; without JavaScript the page still works and the time shown is the time at load. */
+/* Confirm before destructive or final actions (data-confirm="question"). */
 (function () {
   'use strict';
   document.querySelectorAll('[data-confirm]').forEach(function (b) {
     b.addEventListener('click', function (e) { if (!window.confirm(b.getAttribute('data-confirm'))) { e.preventDefault(); } });
   });
-  var clock = document.querySelector('[data-countdown]');
-  if (!clock) { return; }
-  var left = parseInt(clock.getAttribute('data-countdown'), 10) || 0;
-  var end = Date.now() + left * 1000;
-  var form = clock.closest('section') ? clock.closest('section').querySelector('form') : null;
-  var tick = function () {
-    var s = Math.max(0, Math.round((end - Date.now()) / 1000));
-    clock.textContent = Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
-    if (s <= 60) { clock.classList.add('is-low'); }
-    if (s === 0 && form) {
-      var flag = document.createElement('input');
-      flag.type = 'hidden'; flag.name = 'submit'; flag.value = '1';
-      form.appendChild(flag);
-      form.submit();
-      return;
-    }
-    window.setTimeout(tick, 1000);
-  };
-  tick();
 })();

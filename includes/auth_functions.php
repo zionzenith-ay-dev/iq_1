@@ -92,10 +92,8 @@ function auth_user_roles(string $userId): array
     if ($user === null) {
         return [];
     }
-    $map = ['guardian' => 'parent', 'learner' => 'learner', 'teacher' => 'teacher', 'tutor' => 'tutor', 'school_admin' => 'school',
-            'judge' => 'judge', 'sponsor' => 'sponsor', 'creator' => 'author'];
-    $staffMap = ['admin' => 'admin', 'game_manager' => 'game-manager', 'exam_manager' => 'exam-manager', 'author' => 'author',
-                 'safeguarding' => 'safeguarding', 'support' => 'support', 'finance' => 'finance'];
+    $map = (array) config('roles.primary');
+    $staffMap = (array) config('roles.staff');
     $roles = [];
     foreach (db_all('SELECT role FROM acc_staff_roles WHERE user_id = ? ORDER BY role', [$userId]) as $r) {
         if (isset($staffMap[$r['role']])) {
@@ -106,15 +104,13 @@ function auth_user_roles(string $userId): array
         $roles[] = $map[$user['role_primary']];
     }
     foreach (db_all("SELECT DISTINCT role FROM org_memberships WHERE user_id = ? AND status = 'active'", [$userId]) as $m) {
-        $roles[] = match ($m['role']) {
-            'owner', 'guardian' => 'parent', 'teacher', 'appraiser' => 'teacher', 'school_admin' => 'school', 'tutor' => 'tutor', default => null
-        };
+        $roles[] = config('roles.membership')[$m['role']] ?? null;
     }
     if ($user['role_primary'] === 'learner') {
         $roles = array_values(array_diff($roles, ['parent']));   // a learner owns their household org but is not its parent
         array_unshift($roles, 'learner');
     }
-    $order = ['admin', 'safeguarding', 'support', 'finance', 'game-manager', 'exam-manager', 'author', 'school', 'teacher', 'tutor', 'judge', 'sponsor', 'parent', 'learner'];
+    $order = (array) config('roles.order');
     $roles = array_values(array_unique(array_filter($roles)));
     usort($roles, fn ($a, $b) => array_search($a, $order, true) <=> array_search($b, $order, true));
     return $roles;

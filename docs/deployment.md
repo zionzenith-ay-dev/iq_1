@@ -67,11 +67,13 @@ Cloudflare in front (Full Strict TLS, origin certificates). Email domain with SP
 | `scripts/credential-expiry.php` | Daily | Worker server |
 | `scripts/backup.sh` | Nightly 01:30 WAT; restore test monthly | Database server |
 
+Built and installed by [infra/ansible/site.yml](../infra/ansible/site.yml): the outbox relay and notifications sender run under Supervisor ([services/supervisor/iqskool.conf](../services/supervisor/iqskool.conf); each exits hourly and restarts with fresh code), the cron jobs above (times converted to UTC), and the nightly backup ([scripts/backup.sh](../scripts/backup.sh): mariabackup, prepared, zstd, checksum, optional copy to `BACKUP_REMOTE`, 14 days kept). Not yet built, so not installed: the grading worker (with the code runner, step 3.2), the realtime server (step 2.2), the AI batch worker (step 2.3), `leaderboard-snapshot.php` and `credential-expiry.php`. The CI stack for end-to-end tests is [infra/compose.ci.yml](../infra/compose.ci.yml); cloud buckets and DNS are [infra/terraform/main.tf](../infra/terraform/main.tf).
+
 Renewal reminders go 14 and 3 days before a prepaid plan ends, once each (`bil_subscriptions.reminded_14_at` / `reminded_3_at`), so the hourly run is safe. Reconciliation exits 2 when it finds a problem (unbalanced ledger, paid but unfulfilled, refund due, failed webhook) so the cron wrapper alerts finance.
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -82,12 +84,12 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | DP-05 | Smoke and journey tests after each deploy | ✅ | 0.2 | `scripts/smoke-test.php` · `scripts/auth-smoke.php` |
 | DP-06 | Monthly royalties run | ✅ | 4.1 | `scripts/royalties-run.php` |
 | DP-07 | Release layout with `current` symlink, rolling switch and rollback (Ansible) | ☐ | L.1 | `infra/ansible/` |
-| DP-08 | Nightly encrypted backups and monthly restore test | ☐ | L.1 | `scripts/backup.sh` · `docs/runbooks/restore-backup.md` |
+| DP-08 | Nightly encrypted backups and monthly restore test — built: nightly mariabackup with checksum and off-site copy (encrypted at rest in the backups bucket); left: the monthly restore test | ◐ | L.1 | `scripts/backup.sh` · `docs/runbooks/restore-backup.md` |
 | DP-09 | Hourly renewal reminders and daily reconciliation | ✅ | 0.9 | `scripts/renewals.php` · `scripts/reconcile-payments.php` |
-| DP-10 | Outbox relay and notification workers (Supervisor) | ☐ | 1.4 | `services/workers/outbox_relay.php` · `services/workers/notifications_sender.php` |
+| DP-10 | Outbox relay and notification workers (Supervisor) | ✅ | 1.4 | `services/workers/outbox_relay.php` · `services/workers/notifications_sender.php` · `services/supervisor/iqskool.conf` |
 | DP-11 | Weekly parent report and nightly analytics | ☐ | 1.5 | `scripts/weekly-parent-report.php` · `scripts/analytics-nightly.php` |
 | DP-12 | Content packs nightly and on publish | ☐ | 1.6 | `scripts/build-content-packs.php` |
 | DP-13 | Grading worker | ☐ | 2.1 | `services/workers/grading_worker.php` |
 | DP-14 | Realtime server and leaderboard snapshots | ☐ | 2.2 | `services/realtime/server.php` · `scripts/leaderboard-snapshot.php` |
 | DP-15 | Credential expiry reminders | ☐ | 2.4 | `scripts/credential-expiry.php` |
-| DP-16 | Retention clean-up and monthly partitions — built: daily retention job; left: partition maintenance | ◐ | 3.6 | `scripts/retention-cleanup.php` · `scripts/partition-maintenance.php` |
+| DP-16 | Retention clean-up and monthly partitions | ✅ | 3.6 | `scripts/retention-cleanup.php` · `scripts/partition-maintenance.php` |

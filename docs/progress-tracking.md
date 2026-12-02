@@ -7,7 +7,7 @@
 
 | # | Doc | Answers | Kept current by | Checked in CI |
 |---|---|---|---|---|
-| 1 | [a0_dev.md §2b — Build status, step by step](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) | For every build step (0.1 … 3.6, L.1): **not started / started / partly / mostly done / done**, what is built and what is left. The headline view. | Hand-written; updated with each batch of work | Indirectly (build maps below) |
+| 1 | [a0_dev.md §2b — Build status, step by step](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026) | For every build step (0.1 … 3.6, L.1): **not started / started / partly / mostly done / done**, what is built and what is left. The headline view. | Hand-written; updated with each batch of work | Indirectly (build maps below) |
 | 2 | [ideal-file-set.md](./ideal-file-set.md) | Every file the finished SaaS needs, by role and area: **built, shell or placeholder**; the **build stages** (the order to create what is still needed); what is left per build step. | **Generated** by `composer files` (`scripts/ideal-file-set.php`) from the file plan and the files on disk | `php scripts/ideal-file-set.php --check` |
 | 3 | [functionality-summary.md](./functionality-summary.md) | Counts of what works today: live pages per role, handlers, tables, seeded content, tests. | **Generated** by `composer summary` from the code and a freshly seeded database | `scripts/functionality-summary.php --check` |
 | 4 | [content-tracker.md](./content-tracker.md) | Every learning module (subjects, topics, courses, modules, games, exams) with its title and how complete it is: **complete, partial, described, outline**. | **Generated** by `composer content` from `content/` and the seeds | `scripts/content-tracker.php --check` |

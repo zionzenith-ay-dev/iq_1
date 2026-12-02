@@ -131,7 +131,7 @@ function cpd_submit_quiz(array $user, string $slug, int $moduleIndex, array $ans
     });
     audit($passed ? 'cpd.module_passed' : 'cpd.module_failed', 'user', $user['id'], 'cpd_course', $c['id'], ['module' => $moduleIndex, 'score' => $correct]);
     if ($courseDone) {
-        emit_event('cpd.completed', 'cpd_course', $c['id'], ['slug' => $c['slug'], 'hours' => $c['hours']]);
+        emit_event('cpd.completed', 'cpd_course', $c['id'], ['slug' => $c['slug'], 'hours' => $c['hours'], 'educator_id' => $user['id'], 'certificate' => $certificate]);
     }
     return ['ok' => true, 'correct' => $correct, 'total' => count($module['quiz']), 'passed' => $passed, 'results' => $results,
             'course_completed' => $courseDone, 'certificate' => $certificate];

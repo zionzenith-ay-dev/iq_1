@@ -25,6 +25,9 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <script src="<?= e(asset('js/dashboard.js')) ?>" defer></script>
   <script src="<?= e(asset('js/forms.js')) ?>" defer></script>
   <script src="<?= e(asset('js/api.js')) ?>" defer></script>
+  <meta name="iqs-i18n" content="<?= e((string) json_encode(t_list('common.js'), JSON_UNESCAPED_UNICODE)) ?>">
+  <?php foreach (dashboard_page_scripts((string) ($current ?? '')) as $__js): ?><script src="<?= e(asset('js/' . $__js)) ?>" defer></script>
+  <?php endforeach; ?>
   <?php if ($role === 'learner' && ($__lp = current_learner_profile()) !== null): ?>
   <meta name="iqs-learner" content="<?= e($__lp['pseudo_id']) ?>">
   <script src="<?= e(asset('js/offline-sync.js')) ?>" defer></script>

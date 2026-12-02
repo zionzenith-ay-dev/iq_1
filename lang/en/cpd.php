@@ -23,4 +23,5 @@ return [
     'achievements' => 'Achievements', 'no_certificates' => 'No certificates yet. Finish a course to earn one.', 'browse' => 'Browse courses',
     'staff_title' => 'Staff courses', 'staff_lead' => 'Courses your teachers and staff are taking, and CPD hours logged.', 'staff_member' => 'Staff member',
     'in_progress' => 'In progress', 'none_enrolled' => 'Not enrolled in any course yet.', 'no_staff' => 'No staff found. Invite teachers to your school first.',
+    'n_certificate' => 'Your certificate is ready',
 ];

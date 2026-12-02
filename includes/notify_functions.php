@@ -29,7 +29,7 @@ function sms_send(string $e164, string $text): bool
         app_log($ok ? 'info' : 'error', $ok ? 'sms_sent' : 'sms_failed', ['provider' => 'termii', 'status' => $code, 'to' => substr($e164, 0, 6) . '…']);
         return $ok && is_string($body);
     }
-    $dir = IQS_ROOT . '/storage/sms';
+    $dir = storage_path('sms');
     if (!is_dir($dir)) {
         @mkdir($dir, 0775, true);
     }
@@ -199,6 +199,36 @@ function whatsapp_webhook(array $payload): array
                 }
             }
         }
+    }
+    return $out;
+}
+
+/**
+ * Send queued email and SMS deliveries (ntf_deliveries with status "queued"), oldest first: email to the user's
+ * address, SMS to their verified phone. A delivery that cannot be sent is marked failed and recorded in
+ * sys_jobs_failed; in-app copies are untouched. @return array{sent:int, failed:int}
+ */
+function notify_send_queued(int $limit = 100): array
+{
+    $out = ['sent' => 0, 'failed' => 0];
+    foreach (db_all("SELECT id, created_at, recipient_type, recipient_id, channel, title, body, link FROM ntf_deliveries
+                     WHERE status = 'queued' AND channel IN ('email', 'sms') AND created_at > UTC_TIMESTAMP(3) - INTERVAL 2 DAY
+                     ORDER BY created_at LIMIT " . max(1, min(500, $limit))) as $d) {
+        $user = $d['recipient_type'] === 'user' ? auth_find_user((string) $d['recipient_id']) : null;
+        $link = $d['link'] ? url((string) $d['link']) : null;
+        $ok = false;
+        if ($user !== null && $d['channel'] === 'email') {
+            $ok = mail_send((string) $user['email'], (string) $d['title'], trim($d['body'] . ($link ? "\n\n$link" : '')) . "\n\n— IQSkool",
+                mail_html_layout((string) $d['title'], array_filter([(string) $d['body']]), $link, $link ? t('common.open') : null));
+        } elseif ($user !== null && $d['channel'] === 'sms' && ($phone = auth_phone_of((string) $user['id'])) !== null) {
+            $ok = sms_send($phone, mb_substr($d['title'] . ($link ? " $link" : ''), 0, 300));
+        }
+        db_exec('UPDATE ntf_deliveries SET status = ? WHERE id = ? AND created_at = ?', [$ok ? 'sent' : 'failed', $d['id'], $d['created_at']]);
+        if (!$ok) {
+            db_exec("INSERT INTO sys_jobs_failed (id, queue, payload, error) VALUES (?, 'notifications', ?, ?)",
+                [uuid7(), json_encode(['delivery' => $d['id'], 'channel' => $d['channel']]), $user === null ? 'no recipient' : 'send failed']);
+        }
+        $out[$ok ? 'sent' : 'failed']++;
     }
     return $out;
 }

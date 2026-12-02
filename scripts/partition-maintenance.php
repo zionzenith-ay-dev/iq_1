@@ -18,6 +18,7 @@ const PARTITIONED = [
     'ntf_deliveries' => ['created_at', 'month', 4],
     'an_learning_events' => ['event_time', 'half', 2],
     'aud_audit_log' => ['at', 'year', 2],
+    'ai_usage' => ['created_at', 'month', 3],
 ];
 
 /** Start of the period containing $d. */

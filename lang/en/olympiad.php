@@ -60,4 +60,5 @@ return [
     'award_gold' => 'Gold', 'award_silver' => 'Silver', 'award_bronze' => 'Bronze', 'award_merit' => 'Merit', 'award_participation' => 'Participation',
     'your_working' => 'Your answer and working', 'written_hint' => 'Explain your reasoning in words, numbers or algebra. Judges mark how you think, not only the final answer.',
     'written_marked' => 'Judged: {points} of {max} points', 'written_waiting' => 'Judges will mark this answer',
+    'n_result' => '{name}’s result in {contest} is final',
 ];

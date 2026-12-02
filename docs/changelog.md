@@ -1,11 +1,23 @@
 # IQSkool — Changelog
 
-> Owner: Tech lead · Last reviewed: 2026-11-19 · Status: Current
+> Owner: Tech lead · Last reviewed: 2026-12-02 · Status: Current
 > Purpose: what changed in each release, in plain words. Format: [release-management.md](./release-management.md). Newest first.
 
 ## Unreleased
 
 ### Added
+- **Stage 3 — learning core to launch and the rest of the role pages:**
+  - **Parents:** a page per child, class approvals, consents, wellbeing limits, the AI helper switch, a weekly report email, and appeals against Olympiad results.
+  - **Offline:** the app keeps working without a connection; practice answered offline is sent when the connection returns, never counted twice.
+  - **Schools:** classes, staff invitations, roster import with picture passwords, seats bought on a bank-transfer invoice, reports, data exports (including OneRoster), a data-processing agreement, signed webhooks, Olympiad teams, vacancies.
+  - **Teachers:** profile, planner, gradebook, report-card comments drafted from real progress, a worksheet builder, collections, shared resources, class mocks, communities, mentoring, events and jobs; CPD practicums.
+  - **Exams:** an ExamPrep console (exams, item bank and analysis, blueprints, national mocks, results) and predicted scores.
+  - **Olympiad:** written problems marked by judges who see codes not names, integrity checks, publishing, parent appeals, public event pages and leaderboards (first names only).
+  - **Finance and payments:** school invoices, affiliate partners and commission, Flutterwave and Stripe alongside Paystack.
+  - **Developers:** a developer portal, a public leaderboard API and webhooks.
+  - **Page extras (optional JavaScript):** CBT and contest timers with autosave, practice answers kept while you work, read-aloud lessons, charts, drag-and-drop project boards, word tiles you can tap, Q-Code command buttons, listen buttons in Q-Lang, keyboard play on the chess board, offline notes for observations. Every page still works without JavaScript.
+  - **Operations:** background workers for events and notifications, nightly backups, server configuration (Ansible), cloud buckets and DNS (Terraform), a CI test stack; certificate and Olympiad-result emails.
+  - **Data:** every planned database table now exists (202 migrations, 3 for the AI database); the prompt feedback log keeps every reply word for word.
 - **Stage 2 — quality and design system:**
   - **Tests:** every public and sign-in page is rendered and checked in a test (layout, headings, security rules, forms, content); new unit tests for search, email, social sign-in and child PIN rules; 8 browser journeys on desktop and phone run on every change.
   - **Design system:** ready-made pieces for alerts, badges, breadcrumbs, buttons, cards, choice fields, level cards, pop-up panels that work without JavaScript, page numbers, progress rings, steppers, tables, tabs and one-time messages; a short cookie notice (only essential cookies).

@@ -6,6 +6,7 @@
  *   php scripts/db-migrate.php            apply pending migrations, then regenerate database/*.sql
  *   php scripts/db-migrate.php --status   list applied, pending and placeholder migrations
  *   php scripts/db-migrate.php --check    exit 1 if an applied migration was edited (CI)
+ *   php scripts/db-migrate.php --ai       apply database/migrations_ai/ to the AI database (DB_AI_NAME, created if missing)
  *
  * Rules: files in database/migrations/ run in number order; placeholder files (no SQL yet) are skipped
  * and NOT recorded, so they can be written later; applied files are recorded with a SHA-256 checksum in
@@ -18,6 +19,45 @@ require __DIR__ . '/../includes/bootstrap.php';
 require __DIR__ . '/sql_functions.php';
 
 $mode = $argv[1] ?? '--apply';
+if ($mode === '--ai') {
+    // The AI database lives beside the main one; it keeps its own sys_migrations. No schema files are regenerated.
+    $aiName = (string) config('database.ai_name');
+    if (!preg_match('/^[a-z0-9_]{1,64}$/', $aiName)) {
+        fwrite(STDERR, "Bad DB_AI_NAME\n");
+        exit(1);
+    }
+    // sql: fixed fragment (the name is checked above)
+    db()->exec("CREATE DATABASE IF NOT EXISTS `$aiName` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
+    $ai = new PDO(sprintf('mysql:host=%s;port=%d;dbname=%s;charset=utf8mb4', config('database.host'), config('database.port'), $aiName),
+        (string) config('database.user'), (string) config('database.pass'), [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]);
+    $ai->exec('CREATE TABLE IF NOT EXISTS sys_migrations (version VARCHAR(10) PRIMARY KEY, name VARCHAR(160) NOT NULL, checksum CHAR(64) NOT NULL,
+               applied_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3)) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci');
+    $done = array_column($ai->query('SELECT version, checksum FROM sys_migrations')->fetchAll(), 'checksum', 'version');
+    $ran = 0;
+    foreach (glob(IQS_ROOT . '/database/migrations_ai/*.sql') ?: [] as $file) {
+        $name = basename($file, '.sql');
+        $sql = (string) file_get_contents($file);
+        $v = substr($name, 0, 3);
+        if (isset($done[$v])) {
+            if ($done[$v] !== hash('sha256', $sql)) {
+                fwrite(STDERR, "EDITED after apply: $name (never edit an applied migration)\n");
+                exit(1);
+            }
+            continue;
+        }
+        if (sql_is_placeholder($sql)) {
+            continue;
+        }
+        foreach (sql_split($sql) as $statement) {
+            $ai->exec($statement);
+        }
+        $ai->prepare('INSERT INTO sys_migrations (version, name, checksum) VALUES (?, ?, ?)')->execute([$v, $name, hash('sha256', $sql)]);
+        echo "applied      ai/$name\n";
+        $ran++;
+    }
+    echo "AI database $aiName: ran $ran, already applied " . count($done) . "\n";
+    exit(0);
+}
 $dir = IQS_ROOT . '/database/migrations';
 $files = glob("$dir/*.sql") ?: [];
 sort($files);

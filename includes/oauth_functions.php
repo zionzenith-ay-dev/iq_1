@@ -156,7 +156,7 @@ function oauth_b64url_decode(string $s): string|false
 function oauth_jwk_pem(string $provider, string $kid): ?string
 {
     $url = (string) config("auth.providers.$provider.jwks_url");
-    $cache = IQS_ROOT . '/storage/cache/jwks-' . preg_replace('/[^a-z]/', '', $provider) . '.json';
+    $cache = storage_path('cache') . '/jwks-' . preg_replace('/[^a-z]/', '', $provider) . '.json';
     $jwks = is_file($cache) && filemtime($cache) > time() - 3600 ? json_decode((string) file_get_contents($cache), true) : null;
     if (!is_array($jwks) || !in_array($kid, array_column($jwks['keys'] ?? [], 'kid'), true)) {
         $jwks = oauth_http($url, ['Accept: application/json'], null);

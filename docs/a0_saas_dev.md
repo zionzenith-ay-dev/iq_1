@@ -78,7 +78,7 @@ flowchart LR
 | 9 Production readiness | L.1–L.3, 3.6 | [launch-checklist.md](./launch-checklist.md) 100% |
 | 10 Launch and operate | L.4 | Two weeks of SLOs met; [release-management.md §8](./release-management.md) for every release |
 
-**Where you are now** — every progress doc is listed in [progress-tracking.md](./progress-tracking.md); the headline is always [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026) (step status) and [functionality-summary.md](./functionality-summary.md) (what is live, described or not built).
+**Where you are now** — every progress doc is listed in [progress-tracking.md](./progress-tracking.md); the headline is always [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026) (step status) and [functionality-summary.md](./functionality-summary.md) (what is live, described or not built).
 
 ---
 

@@ -59,7 +59,7 @@ Moved to [release-management.md §8](./release-management.md) so there is one ch
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -67,10 +67,10 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | QA-02 | Money: paid, failed, repeated confirmation, bad signature, ledger balance, extend term | ✅ | 0.9 | `tests/Feature/BillingRulesTest.php` · `scripts/auth-smoke.php` |
 | QA-03 | Accessibility on every key page | ✅ | 0.5 | `scripts/a11y-check.js` |
 | QA-04 | Content validation for every live subject, course and EdNet course | ✅ | 1.1 | `tests/Unit/StudymateFunctionsTest.php` · `tests/Unit/TechkidsFunctionsTest.php` · `tests/Feature/CoursesAndCredentialsTest.php` |
-| QA-05 | Money tests — built: refund (two-person rule), VAT, renewal reminders, failed-payment email, reconciliation; left: Family child limit, school seats | ◐ | 0.9 | `scripts/auth-smoke.php` · `tests/Unit/BillingFunctionsTest.php` |
+| QA-05 | Money tests — built: refund (two-person rule), VAT, renewal reminders, failed-payment email, reconciliation, school seat invoices and seats; left: Family child limit | ◐ | 0.9 | `scripts/auth-smoke.php` · `tests/Unit/BillingFunctionsTest.php` |
 | QA-06 | Privacy tests — export, deletion request and cancel, consent withdrawal, retention (notifications, study helper, newsletter) | ✅ | 0.8 | `scripts/auth-smoke.php` · `tests/Unit/ConsentFunctionsTest.php` · `tests/Unit/SiteFunctionsTest.php` · `tests/Unit/AiFunctionsTest.php` |
 | QA-07 | Regression pack as browser journeys — built: 8 Playwright journeys (desktop and phone) in CI; left: more journeys as features land | ◐ | L.1 | `tests/E2E/` · `playwright.config.js` |
-| QA-08 | Offline practice and sync without duplicates | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
+| QA-08 | Offline practice and sync without duplicates | ✅ | 1.6 | `public/assets/js/offline-sync.js` · `tests/E2E/offline-sync.spec.js` · `public/api/v1/sync/batches.php` |
 | QA-09 | Realtime reconnect, illegal moves, clocks | ☐ | 2.2 | `services/realtime/server.php` |
 | QA-10 | AI answer-leak, unsafe input, off during CBT, fallback | ☐ | 2.3 | `ai-gateway/evals/` |
 | QA-11 | Device and network matrix on real phones | ☐ | L.2 | `docs/qa-guide.md` |

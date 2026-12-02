@@ -1664,6 +1664,24 @@ CREATE TABLE IF NOT EXISTS mg_tournaments (
   KEY ix_tournament_time (band, ends_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 112_create_mg_tournament_pairings
+CREATE TABLE IF NOT EXISTS mg_tournament_pairings (
+id UUID NOT NULL PRIMARY KEY,
+  tournament_id UUID NOT NULL,
+  round TINYINT UNSIGNED NOT NULL,
+  board SMALLINT UNSIGNED NOT NULL,
+  player_a UUID NOT NULL,
+  player_b UUID NULL,
+  game_id UUID NULL,
+  result VARCHAR(8) NULL CHECK (result IN ('a','b','draw','bye','forfeit')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_pair_board (tournament_id, round, board),
+  KEY ix_pair_player_a (player_a),
+  KEY ix_pair_player_b (player_b),
+  CONSTRAINT fk_pair_tournament FOREIGN KEY (tournament_id) REFERENCES mg_tournaments (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 113_create_ai_conversations
 CREATE TABLE IF NOT EXISTS ai_conversations (
   id UUID NOT NULL PRIMARY KEY,
@@ -1685,6 +1703,40 @@ CREATE TABLE IF NOT EXISTS ai_messages (
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_aim_conv (conversation_id, created_at),
   CONSTRAINT fk_aim_conv FOREIGN KEY (conversation_id) REFERENCES ai_conversations(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 115_create_ai_usage
+CREATE TABLE IF NOT EXISTS ai_usage (
+id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  org_id UUID NOT NULL,
+  feature VARCHAR(24) NOT NULL,
+  model_deployment VARCHAR(60) NOT NULL,
+  prompt_tokens INT NOT NULL,
+  completion_tokens INT NOT NULL,
+  gpu_ms INT NULL,
+  cached TINYINT(1) NOT NULL DEFAULT 0,
+  PRIMARY KEY (id, created_at),
+  KEY ix_aiu_org (org_id, created_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+PARTITION BY RANGE COLUMNS (created_at) (
+  PARTITION p2026_12 VALUES LESS THAN ('2027-01-01'),
+  PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'),
+  PARTITION pmax VALUES LESS THAN (MAXVALUE)
+);
+
+-- 116_create_ai_feedback
+CREATE TABLE IF NOT EXISTS ai_feedback (
+id UUID NOT NULL PRIMARY KEY,
+  message_id UUID NOT NULL,
+  conversation_id UUID NOT NULL,
+  rated_by UUID NOT NULL,
+  rating TINYINT NOT NULL CHECK (rating IN (-1, 1)),
+  reason VARCHAR(20) NULL CHECK (reason IN ('wrong','unclear','too_long','unsafe','helpful','other')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_aif (message_id, rated_by),
+  KEY ix_aif_conv (conversation_id),
+  CONSTRAINT fk_aif_conv FOREIGN KEY (conversation_id) REFERENCES ai_conversations (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 117_create_ai_safety_events
@@ -2126,6 +2178,36 @@ id UUID NOT NULL PRIMARY KEY,
   KEY ix_sponsor_season (season_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 144_create_mg_quest_worlds
+CREATE TABLE IF NOT EXISTS mg_quest_worlds (
+id UUID NOT NULL PRIMARY KEY,
+  game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
+  code VARCHAR(40) NOT NULL,
+  title VARCHAR(120) NOT NULL,
+  band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
+  position SMALLINT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','retired')),
+  created_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_world (game, code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 145_create_mg_quest_levels
+CREATE TABLE IF NOT EXISTS mg_quest_levels (
+id UUID NOT NULL PRIMARY KEY,
+  world_id UUID NOT NULL,
+  game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
+  position INT NOT NULL,
+  config JSON NOT NULL,
+  skill_ids JSON NOT NULL DEFAULT '[]',
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_level_pos (world_id, position),
+  CHECK (JSON_VALID(config) AND JSON_VALID(skill_ids)),
+  CONSTRAINT fk_level_world FOREIGN KEY (world_id) REFERENCES mg_quest_worlds (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 146_create_mg_quest_progress
 CREATE TABLE IF NOT EXISTS mg_quest_progress (
   learner_id UUID NOT NULL,
@@ -2138,6 +2220,18 @@ CREATE TABLE IF NOT EXISTS mg_quest_progress (
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (learner_id, level_code),
   CONSTRAINT fk_qp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 147_create_mg_word_lists
+CREATE TABLE IF NOT EXISTS mg_word_lists (
+id UUID NOT NULL PRIMARY KEY,
+  language VARCHAR(10) NOT NULL,
+  band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
+  word VARCHAR(15) NOT NULL,
+  reviewed_by UUID NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_word (language, band, word)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 148_create_en_appraisal_frameworks

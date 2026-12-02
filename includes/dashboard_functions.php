@@ -147,3 +147,37 @@ function dashboard_switch_role(string $role): bool
     audit('auth.role_switched', 'user', $user['id'], 'user', $user['id'], ['role' => $role]);
     return true;
 }
+
+/**
+ * Extra scripts for a dashboard page (progressive enhancement only: every page works without them). Each script does
+ * nothing unless its markers are on the page. Paths are the page's URL path.
+ */
+const DASH_PAGE_SCRIPTS = [
+    '/learn/examprep/cbt' => ['cbt.js'],
+    '/learn/olympiad/contest' => ['contest.js'],
+    '/learn/studymate/practice' => ['practice.js'],
+    '/learn/studymate/lesson' => ['lesson-player.js'],
+    '/learn/studymate/helper' => ['ai-stream.js'],
+    '/learn/techkids/project' => ['kanban.js'],
+    '/learn/techkids/lab' => ['sandbox-preview.js', 'pyodide-runner.js', 'blockly-loader.js'],
+    '/play/chess/game' => ['chess-board.js'],
+    '/play/chess/puzzles' => ['chess-board.js'],
+    '/play/qmaths' => ['qmaths.js'],
+    '/play/words' => ['words.js'],
+    '/play/qcode' => ['qcode.js'],
+    '/play/qlang' => ['qlang.js'],
+    '/school/appraisal/observe' => ['observation-offline.js'],
+    '/school/reports' => ['charts.js'],
+    '/exam-manager/results' => ['charts.js'],
+    '/teach/gradebook' => ['charts.js'],
+];
+
+/** @return list<string> script file names under assets/js for this page */
+function dashboard_page_scripts(string $path): array
+{
+    $scripts = DASH_PAGE_SCRIPTS[$path] ?? [];
+    if ((string) config('app.realtime_url', '') !== '' && str_starts_with($path, '/play')) {
+        $scripts[] = 'realtime-client.js';
+    }
+    return $scripts;
+}

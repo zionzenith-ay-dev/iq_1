@@ -51,7 +51,7 @@ One per alert in [runbooks/](./runbooks/README.md).
 
 ## 8. Roadmap: what arrives when
 
-(Formerly devops-roadmap.md.) Engineering steps and their status are in [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026).
+(Formerly devops-roadmap.md.) Engineering steps and their status are in [a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026).
 
 | When | Capability | Done when |
 |---|---|---|
@@ -64,16 +64,16 @@ One per alert in [runbooks/](./runbooks/README.md).
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
 | DV-01 | Docker stack for local work (Nginx, PHP-FPM, MariaDB 11.8, Redis, Mailpit) | ✅ | 0.2 | `infra/compose.yml` · `infra/docker/php/Dockerfile` |
 | DV-02 | CI with a fresh MariaDB per run | ✅ | 0.2 | `.github/workflows/ci.yml` |
 | DV-03 | Staging and production with Terraform | ☐ | L.1 | `infra/terraform/` |
-| DV-04 | Server configuration with Ansible (PHP-FPM, Nginx, MariaDB, Redis, Supervisor, cron, firewall) | ☐ | L.1 | `infra/ansible/` |
+| DV-04 | Server configuration with Ansible (PHP-FPM, Nginx, MariaDB, Redis, Supervisor, cron, firewall) — built: playbook for hardening, PHP, Nginx, Supervisor, cron, backups and releases; left: MariaDB, Redis and GPU roles | ◐ | L.1 | `infra/ansible/site.yml` |
 | DV-05 | Preview stack per pull request | ☐ | L.1 | `infra/compose.ci.yml` |
-| DV-06 | Backups, restore tests and DR drills (RPO ≤ 15 min, RTO ≤ 4 h) | ☐ | 3.6 | `scripts/backup.sh` · `docs/runbooks/dr-drill.md` |
+| DV-06 | Backups, restore tests and DR drills (RPO ≤ 15 min, RTO ≤ 4 h) — built: nightly backups; left: restore tests and DR drills | ◐ | 3.6 | `scripts/backup.sh` · `docs/runbooks/dr-drill.md` |
 | DV-07 | SLO monitoring and alerts | ☐ | L.1 | `infra/monitoring/` |
 | DV-08 | Load tests for exam season and contests | ☐ | L.1 | `infra/load-tests/` |
 | DV-09 | GPU servers on an isolated subnet with no egress | ☐ | 2.3 | `infra/terraform/` |

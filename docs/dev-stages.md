@@ -1154,7 +1154,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 500 concurrent games; server rejects illegal moves
 
-51 files:
+50 files:
 
 - `content/mindgames/chess/README.md` — MindGames content: Chess
 - `content/mindgames/qmaths/README.md` — MindGames content: Q-Maths Quest
@@ -1166,7 +1166,6 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/111_create_mg_tournaments.sql` — Create table mg_tournaments
 - `database/migrations/112_create_mg_tournament_pairings.sql` — Create table mg_tournament_pairings
 - `database/seeds/reference/chess_puzzles.sql` — Chess puzzles (mate in one)
-- `database/seeds/reference/mindgames_titles.sql` — MindGames titles
 - `includes/games/chess_functions.php` — Chess rules (server-authoritative)
 - `includes/games/qmaths_functions.php` — Q-Maths Quest rules
 - `includes/mindgames_functions.php` — Ratings (Glicko-2), games, puzzles, tournaments, matchmaking
@@ -1584,7 +1583,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Server replay for stars; tile bag never sent to client
 
-33 files:
+34 files:
 
 - `content/mindgames/qcode/README.md` — MindGames content: Q-Code Quest
 - `content/mindgames/qcode/levels.json` — Q-Code Quest worlds and levels (each replayed by tests)
@@ -1616,6 +1615,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/play/qlang.php` — Phonics, spelling, Yoruba, Igbo, Hausa, French
 - `public/play/words.php` — Original IQSkool word-tile game
 - `services/realtime/rooms/words_room.php` — Word-tile game room
+- `tests/E2E/page-scripts.spec.js` — Playwright journey: page-scripts
 - `tests/Unit/QcodeFunctionsTest.php` — Unit tests for includes/games/qcode_functions.php
 - `tests/Unit/QlangFunctionsTest.php` — Unit tests for includes/games/qlang_functions.php
 - `tests/Unit/WordtileFunctionsTest.php` — Unit tests for includes/games/wordtile_functions.php

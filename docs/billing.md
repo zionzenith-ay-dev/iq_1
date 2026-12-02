@@ -105,7 +105,7 @@ Built and passing (`scripts/auth-smoke.php`, `tests/Feature/BillingRulesTest.php
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -126,8 +126,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-15 | Invoice and receipt download — built: standalone receipt file (print or save as PDF); left: generated PDF | ◐ | 0.9 | `public/handlers/invoice-download.php` |
 | BL-16 | Refunds — built: finance requests with a reason, a second person approves, Paystack refund, ledger entries, a full refund ends the access; left: self-serve within 7 days, credit notes | ◐ | 0.9 | `public/finance/refunds.php` · `public/handlers/admin-refund.php` · `includes/billing_functions.php` |
 | BL-17 | Daily reconciliation and a ledger balance check (pending payments re-verified; unbalanced, unfulfilled, refund-due and failed-webhook problems reported) | ✅ | 0.9 | `scripts/reconcile-payments.php` · `includes/billing_functions.php` |
-| BL-18 | School seats, per-learner yearly invoices and PO numbers | ☐ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` |
-| BL-19 | Flutterwave as the second gateway | ☐ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
-| BL-20 | Resource Hub library grants and affiliate commissions | ☐ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` |
+| BL-18 | School seats, per-learner yearly invoices and PO numbers | ✅ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` · `public/school/billing.php` · `public/finance/invoices.php` |
+| BL-19 | Flutterwave as the second gateway | ✅ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
+| BL-20 | Resource Hub library grants and affiliate commissions | ✅ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` · `includes/affiliate_functions.php` |
 | BL-21 | Tutor payouts through Paystack Transfers with KYC (D-18) | ☐ | 4.1 | `includes/marketplace_functions.php` |
-| BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) | ☐ | 3.5 | `includes/payments/stripe_functions.php` |
+| BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) — built: Stripe adapter and webhook; left: non-NGN price book | ◐ | 3.5 | `includes/payments/stripe_functions.php` · `public/webhooks/stripe.php` |

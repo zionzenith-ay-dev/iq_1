@@ -104,7 +104,7 @@ D-02 non-NGN prices · CPD and exam fees · Olympiad entry fees · D-11 CPD accr
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -116,17 +116,17 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | PB-06 | StudyMate — built: lessons, practice, placement test, roadmaps, spaced review; left: skill mastery, labs, end-of-topic quizzes | ◐ | 1.2 | `includes/studymate_functions.php` · `public/learn/studymate/lesson.php` |
 | PB-07 | TechKids — built: courses, modules, project boards, portfolio; left: code labs, certificates | ◐ | 1.3 | `includes/techkids_functions.php` · `public/learn/techkids/course.php` |
 | PB-08 | Learner home and rewards — built: XP, levels, badges, assignments; left: coins, leagues, notifications | ◐ | 1.4 | `public/learn/index.php` · `public/learn/rewards.php` · `includes/gamification_functions.php` |
-| PB-09 | Parent dashboard and reports — left: overview, consent page, limits, weekly report | ◐ | 1.5 | `public/parent/children.php` · `public/parent/reports.php` · `includes/progress_functions.php` |
-| PB-10 | PWA, offline and Android wrapper | ☐ | 1.6 | `public/assets/js/offline-sync.js` |
+| PB-09 | Parent dashboard and reports | ✅ | 1.5 | `public/parent/child.php` · `public/parent/reports.php` · `includes/parent_functions.php` |
+| PB-10 | PWA, offline and Android wrapper — built: service worker, offline packs and sync; left: Android wrapper | ◐ | 1.6 | `public/assets/js/offline-sync.js` · `public/sw.js` |
 | PB-11 | Classroom — built: classes, join codes, class sign-in, assignments; left: class progress, school home | ◐ | 1.7 | `includes/classroom_functions.php` · `public/teach/classes.php` · `public/teach/assignments.php` |
-| PB-12 | ExamPrep — built: mocks, CBT simulator, mock report; left: item bank and blueprints per exam, predicted score | ◐ | 2.1 | `includes/examprep_functions.php` · `public/learn/examprep/cbt.php` |
+| PB-12 | ExamPrep — built: mocks, CBT simulator, reports, item bank, blueprints, national and class mocks, predicted score; left: WAEC and JAMB content, essay feedback | ◐ | 2.1 | `includes/examprep_functions.php` · `public/exam-manager/index.php` |
 | PB-13 | MindGames — built: chess vs computer, puzzles, Q-Maths Quest; left: realtime games between learners, leagues, tournaments | ◐ | 2.2 | `includes/mindgames_functions.php` · `includes/games/chess_functions.php` · `includes/games/qmaths_functions.php` |
 | PB-14 | Self-hosted AI tutor — built: guided-hints study helper (app side); left: GPU gateway and models | ◐ | 2.3 | `includes/ai_functions.php` |
-| PB-15 | EdNet v1 — built: 17 courses, certificates, CPD log, lesson plans, resource library; left: planner, AI drafts, Teacher Pro | ◐ | 2.4 | `includes/ednet_cpd_functions.php` · `includes/ednet_credentials_functions.php` |
-| PB-16 | Schools at scale: seats, invoicing, SSO | ☐ | 2.5 | `includes/school_functions.php` |
+| PB-15 | EdNet v1 — built: courses, certificates, CPD, lesson plans, resources, planner, gradebook, report comments, worksheet builder; left: AI drafts, Teacher Pro | ◐ | 2.4 | `includes/ednet_cpd_functions.php` · `includes/ednet_workspace_functions.php` |
+| PB-16 | Schools at scale: seats, invoicing, SSO — built: seats and invoicing; left: SSO | ◐ | 2.5 | `includes/school_functions.php` · `public/school/seats.php` |
 | PB-17 | App and partner API — built: app tokens and the first endpoint | ◐ | 2.6 | `includes/api_functions.php` |
-| PB-18 | Resource Hub — built: catalogue, one-off purchase, library and reader; left: licence keys, affiliates | ◐ | 2.7 | `includes/resourcehub_functions.php` |
-| PB-19 | Olympiad — built: results, reports, certificate check; left: contests, judging | ◐ | 3.1 | `includes/olympiad_functions.php` |
+| PB-18 | Resource Hub — built: catalogue, purchases, library and reader, school grants, affiliates; left: licence keys | ◐ | 2.7 | `includes/resourcehub_functions.php` · `includes/affiliate_functions.php` |
+| PB-19 | Olympiad — built: contests, judging, appeals, teams, leaderboards, certificates; left: paid entries | ◐ | 3.1 | `includes/olympiad_functions.php` · `public/judge/marking.php` |
 | PB-20 | Code runner and TechKids Elite and Genius | ☐ | 3.2 | `services/code-runner/worker.php` |
 | PB-21 | Q-Code, word-tile game and Q-Lang — built: all three games; left: more levels, audio, play with friends | ◐ | 3.3 | `includes/games/qcode_functions.php` · `includes/games/wordtile_functions.php` · `includes/games/qlang_functions.php` |
 | PB-22 | EdNet appraisal — left: Ed-Connect | ◐ | 3.4 | `includes/ednet_appraisal_functions.php` |

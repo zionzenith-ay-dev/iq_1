@@ -74,7 +74,7 @@ Demo accounts for each: [local-setup.md §5](./local-setup.md).
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -90,5 +90,5 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | RL-10 | Staff manage users, roles and organisations in the admin console | ✅ | 0.10 | `public/admin/users.php` · `public/handlers/admin-user-update.php` · `public/handlers/admin-org-verify.php` |
 | RL-11 | Read-only impersonation with a reason, audited | ☐ | 0.10 | `includes/support_functions.php` |
 | RL-12 | Staff IP allow-list | ☐ | 0.10 | `config/security.php` |
-| RL-13 | Judge and sponsor tools behind their dashboards | ☐ | 3.1 | `config/dashboards.json` |
+| RL-13 | Judge and sponsor tools behind their dashboards — built: judge pages; left: sponsor tools | ◐ | 3.1 | `config/dashboards.json` · `public/judge/index.php` |
 | RL-14 | Quarterly access review report for staff roles | ☐ | 3.6 | `public/admin/audit.php` |

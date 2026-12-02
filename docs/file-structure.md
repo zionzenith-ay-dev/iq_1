@@ -958,7 +958,7 @@ tests/Unit/SyncFunctionsTest.php                                       Unit test
 tests/Unit/TechkidsFunctionsTest.php                                   Unit tests for includes/techkids_functions.php
 ```
 
-## Phase 2 (371 files)
+## Phase 2 (370 files)
 
 ```text
 ai-gateway/evals/african-languages/README.md                           Eval set: african-languages
@@ -1128,7 +1128,6 @@ database/seeds/reference/credential_definitions.sql                    EdNet cre
 database/seeds/reference/ednet_communities.sql                         EdNet communities by subject and region
 database/seeds/reference/ednet_cpd_courses.sql                         EdNet CPD courses
 database/seeds/reference/exams.sql                                     ExamPrep exams
-database/seeds/reference/mindgames_titles.sql                          MindGames titles
 docs/ai-integration.md                                                 Self-hosted AI integration (D19)
 docs/api-guide.md                                                      API developer guide (D18)
 docs/openapi.yaml                                                      OpenAPI 3.1 contract
@@ -1334,7 +1333,7 @@ tests/Unit/QmathsFunctionsTest.php                                     Unit test
 tests/Unit/SchoolFunctionsTest.php                                     Unit tests for includes/school_functions.php
 ```
 
-## Phase 3 (285 files)
+## Phase 3 (286 files)
 
 ```text
 content/mindgames/qcode/README.md                                      MindGames content: Q-Code Quest
@@ -1609,6 +1608,7 @@ templates/emails/appraisal-signed.php                                  Email tem
 templates/emails/contest-result.php                                    Email template: contest-result
 templates/partials/leaderboard.php                                     Public leaderboard table (first names only)
 tests/E2E/olympiad-contest.spec.js                                     Playwright journey: olympiad-contest
+tests/E2E/page-scripts.spec.js                                         Playwright journey: page-scripts
 tests/Feature/Api/Api_Partner_V1ApiTest.php                            Feature tests for public/api/partner/v1/*
 tests/Feature/Api/Api_V1_OlympiadApiTest.php                           Feature tests for public/api/v1/olympiad/*
 tests/Feature/Pages/DevelopersPageTest.php                             Feature test for /developers

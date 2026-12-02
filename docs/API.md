@@ -763,7 +763,7 @@ Content-Type: application/problem+json
 
 ## Build map
 
-How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-19-nov-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
+How this doc becomes code. **✅** built and tested · **◐** partly built (the row says what is left) · **☐** planned, built in the step named ([a0_dev.md §2b](./a0_dev.md#2b-build-status-step-by-step-updated-2-dec-2026)). Every path in a ✅ row is real code, and a ◐ row names at least one; `tests/Unit/DocsBuildMapTest.php` checks both, and [functionality-summary.md](./functionality-summary.md) counts the rows.
 
 | ID | Requirement | Status | Step | Delivered by |
 |---|---|---|---|---|
@@ -775,6 +775,6 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | AP-06 | v1 endpoints for the app — built: `GET /api/v1/notifications`; left: auth, learner, parent, practice sync | ◐ | 2.6 | `public/api/v1/` |
 | AP-07 | Staff admin API | ☐ | 0.10 | `public/admin/api/` |
 | AP-08 | Contract tests in CI: Redocly lint and oasdiff | ☐ | 2.6 | `tests/Feature/Api/` |
-| AP-09 | Partner OAuth client credentials, scopes and signed webhooks | ☐ | 3.5 | `includes/partner_functions.php` |
-| AP-10 | OneRoster 1.2 and LTI 1.3 | ☐ | 3.5 | `includes/partner_functions.php` |
-| AP-11 | Termii and WhatsApp delivery webhooks | ☐ | 1.4 | `public/webhooks/termii.php` · `public/webhooks/whatsapp.php` |
+| AP-09 | Partner OAuth client credentials, scopes and signed webhooks — built: signed outbound webhooks (SSRF-safe, retried); left: partner OAuth client credentials | ◐ | 3.5 | `includes/partner_functions.php` · `scripts/webhooks-deliver.php` |
+| AP-10 | OneRoster 1.2 and LTI 1.3 — built: OneRoster 1.1 CSV export; left: OneRoster 1.2 API, LTI 1.3 | ◐ | 3.5 | `includes/partner_functions.php` |
+| AP-11 | Termii and WhatsApp delivery webhooks | ✅ | 1.4 | `public/webhooks/termii.php` · `public/webhooks/whatsapp.php` |

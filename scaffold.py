@@ -622,7 +622,7 @@ for f, phase, step, desc in [
     ("price_book", 0, "0.9", "Products and NGN prices"), ("feature_switches", 0, "0.4", "Default feature switches"),
     ("studymate_levels", 1, "1.1", "StudyMate levels and subjects"), ("tk_courses", 1, "1.3", "TechKids courses"),
     ("badges", 1, "1.4", "Badge definitions"), ("notification_templates", 1, "1.4", "Notification templates"),
-    ("exams", 2, "2.1", "ExamPrep exams"), ("mindgames_titles", 2, "2.2", "MindGames titles"), ("chess_puzzles", 2, "2.2", "Chess puzzles (mate in one)"),
+    ("exams", 2, "2.1", "ExamPrep exams"), ("chess_puzzles", 2, "2.2", "Chess puzzles (mate in one)"),
     ("ednet_cpd_courses", 2, "2.4", "EdNet CPD courses"), ("credential_definitions", 2, "2.4", "EdNet credentials"),
     ("resource_categories", 0, "0.6", "Resource Hub categories"),
     ("appraisal_frameworks", 3, "3.4", "IQSkool Educator Standards (6 domains, 18 indicators, 4 levels)"),
@@ -836,7 +836,7 @@ for grp, phase, step in _api_groups:
     add(f"tests/Feature/Api/{cls}.php", "test", phase, step, f"Feature tests for {grp}/*", cls=cls, suite="Feature\\Api")
 for j, phase, step in [("signup-consent-pay", 0, "0.9"), ("studymate-practice", 1, "1.2"), ("techkids-lab", 1, "1.3"),
                        ("offline-sync", 1, "1.6"), ("cbt-mock", 2, "2.1"), ("chess-game", 2, "2.2"),
-                       ("ednet-lesson-plan", 2, "2.4"), ("olympiad-contest", 3, "3.1")]:
+                       ("ednet-lesson-plan", 2, "2.4"), ("olympiad-contest", 3, "3.1"), ("page-scripts", 3, "3.3")]:
     add(f"tests/E2E/{j}.spec.js", "js", phase, step, f"Playwright journey: {j}")
 add("tests/Feature/DashboardPagesTest.php", "include", 0, "0.8",
     "Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)")

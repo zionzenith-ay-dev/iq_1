@@ -49,8 +49,8 @@ dashboard_page('/learn/olympiad/contest', function (array $user): void {
   </section>
   <?php else: $saved = array_column(db_one_ol_answers($profile, (string) $c['id']), 'answer', 'position'); ?>
   <section class="panel">
-    <p class="alert alert--warning" role="status"><?= e(t('olympiad.time_left', ['m' => (int) ceil($left / 60)])) ?></p>
-    <form class="form" method="post" action="/handlers/olympiad-contest"><?= csrf_field() ?><input type="hidden" name="contest" value="<?= e($c['id']) ?>">
+    <p class="alert alert--warning" role="status"><?= e(t('olympiad.time_left', ['m' => (int) ceil($left / 60)])) ?> <strong data-contest-countdown="<?= e((string) $left) ?>"></strong></p>
+    <form class="form" method="post" action="/handlers/olympiad-contest" data-contest-form><?= csrf_field() ?><input type="hidden" name="contest" value="<?= e($c['id']) ?>">
       <?php foreach (ol_problems((string) $c['id']) as $p): $pos = $p['position']; ?>
         <fieldset class="role-picker"><legend><?= e(t('olympiad.problem_n', ['n' => $pos])) ?> · <?= e(t('olympiad.points', ['n' => $p['points']])) ?>: <strong><?= e($p['q']) ?></strong></legend>
           <?php if ($p['kind'] === 'mcq'): foreach ($p['options'] as $i => $o): ?>

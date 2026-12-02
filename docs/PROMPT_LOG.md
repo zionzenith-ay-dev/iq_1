@@ -316,6 +316,21 @@
 
 ---
 
+#### PL-027 — Batch 5 of Stage 3; migrations, seeds and docs brought up to date
+
+**Prompt (verbatim):**
+
+> continue with batch 5, then ensure all seed and migrate as well as doc are updated
+
+**Interpretation and assumptions**
+- Batch 5 = the remaining front-end scripts (17 page scripts, each optional: every page works without JavaScript; text comes from the lang files through `<meta name="iqs-i18n">`), the last nine migrations (six main, three for the AI database), `config/roles.php` and `config/storage.php` (now read by the code), and production operations: outbox relay and notifications workers, Supervisor, nightly backups, the Ansible playbook, the CI compose stack and Terraform for buckets and DNS.
+- "All seed and migrate updated" = no migration or seed is left as a placeholder, and a fresh database migrates and seeds with nothing skipped (checked on both local databases). The MindGames titles seed was dropped from the plan: titles live in code, there is no table for them.
+- The AI database gets its own runner (`php scripts/db-migrate.php --ai`) because it is a separate database with VECTOR columns.
+- Kept for their own steps: the grading worker (code runner, 3.2), the realtime server (2.2), the AI gateway and model configs (2.3). Pyodide and Blockly load only when their self-hosted bundles are installed (no CDN); Python in the browser also needs `'wasm-unsafe-eval'` in the policy for lab pages.
+- "Docs updated" = the step-by-step build status (a0_dev §2b), 24 build-map rows across the spec docs, the database and deployment guides, the changelog, the progress index, every generated doc, and this log and the feedback file.
+
+**Verification:** PHPUnit; smoke; 32 journey sections with a crash check; Playwright (16 journeys including the new page-scripts journey); accessibility; architecture, lint and every generated-doc check; fresh migrate and seed of both databases.
+
 #### PL-026 — Batch 4 of Stage 3; full replies in the prompt feedback
 
 **Prompt (verbatim):**

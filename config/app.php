@@ -13,6 +13,8 @@ return [
     'locale' => env('APP_LOCALE', 'en'),
     'timezone' => 'Africa/Lagos',                     // display time zone; storage is UTC
     'support_email' => env('SUPPORT_EMAIL', 'support@iqskool.com'),   // D-13: every address is on iqskool.com
+    // Realtime server (step 2.2) for games between learners and live contests, e.g. wss://rt.iqskool.com; empty = off.
+    'realtime_url' => env('REALTIME_URL', ''),
     'support_phone' => env('SUPPORT_PHONE', '+234 904 128 8005'),
     'whatsapp' => env('SUPPORT_WHATSAPP', '2349041288005'),
     'region' => env('APP_REGION', 'NG'),
