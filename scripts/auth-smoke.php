@@ -1813,6 +1813,130 @@ $wordsPage = get('/play/words')['body'];
 check('pages load their own scripts and the script copy', str_contains($wordsPage, '/assets/js/words.js') && str_contains($wordsPage, 'name="iqs-i18n"')
     && !str_contains(get('/learn')['body'], '/assets/js/words.js'));
 
+// 33. eTutor (EdNet): registration links, students, direct eTutoring classes, the live classroom and monthly payouts (step 2.4)
+if (paystack_mode() === 'mock') {
+    echo "eTutor: links, classes, live classroom, payouts\n";
+    $teacher33 = auth_find_user_by_email('teacher@demo.iqskool.com');
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the eTutor hub and live classroom load', str_contains(get('/teach/etutor')['body'], 'Registration links') && get('/teach/etutor/classroom')['status'] === 200);
+    $title33 = "BECE Maths booster $run";
+    submit('/teach/etutor', '/handlers/etutor-offer', ['title' => $title33, 'subject' => 'Mathematics', 'level_code' => 'middle-school', 'lessons_per_month' => 2,
+        'lesson_minutes' => 60, 'monthly_price' => '8000', 'max_students' => 10, 'room_url' => 'https://meet.example.org/iqs-demo', 'description' => 'Two live lessons a month.', 'action' => 'open']);
+    $offer33 = db_one('SELECT * FROM en_etutor_offers WHERE title = ?', [$title33]);
+    check('an educator opens a direct eTutoring class', $offer33 !== null && $offer33['status'] === 'open' && (int) $offer33['monthly_price_minor'] === 800000);
+    $r = submit('/teach/etutor', '/handlers/etutor-offer', ['title' => 'X', 'subject' => 'Maths', 'level_code' => 'middle-school', 'lessons_per_month' => 40, 'lesson_minutes' => 7, 'monthly_price' => '1', 'max_students' => 0, 'action' => 'open']);
+    $noCourse = etutor_offer_save($etParentProbe = auth_find_user_by_email('parent@demo.iqskool.com'), ['title' => 'Probe class', 'subject' => 'Maths', 'level_code' => 'middle-school',
+        'lessons_per_month' => 4, 'lesson_minutes' => 60, 'monthly_price' => '5000', 'max_students' => 5, 'action' => 'open']);
+    check('a class can’t open before the educator completes Safeguarding Essentials', !$noCourse['ok'] && ($noCourse['errors']['title'] ?? '') === t('etutor.err_safeguarding'));
+    check('a class with bad settings is refused with field errors', str_contains(get(local((string) $r['location']))['body'], 'Choose 1 to 20 lessons a month'));
+    submit('/teach/etutor', '/handlers/etutor-link', ['action' => 'create', 'label' => "Class link $run", 'offer_id' => $offer33['id']]);
+    submit('/teach/etutor', '/handlers/etutor-link', ['action' => 'create', 'label' => "Plan link $run", 'plan_code' => 'plan.pro']);
+    $classLink = db_one('SELECT * FROM en_etutor_links WHERE label = ?', ["Class link $run"]);
+    $planLink = db_one('SELECT * FROM en_etutor_links WHERE label = ?', ["Plan link $run"]);
+    check('registration links are made with a code to share', $classLink !== null && $planLink !== null && str_contains(get('/teach/etutor')['body'], etutor_join_url($planLink['code'])));
+
+    // A new family signs up through the plan link: the referral is theirs from the start.
+    fresh_session();
+    $j = get('/etutor/join?code=' . $planLink['code'])['body'];
+    check('the join page names the educator and the suggested plan', str_contains($j, e($teacher33['display_name'])) && str_contains($j, 'Pro') && str_contains($j, 'etutor=' . $planLink['code']));
+    check('a wrong code is explained', str_contains(get('/etutor/join?code=ZZZZZZZZZZ')['body'], 'couldn’t find that link'));
+    $etParent = "etutor.parent.$run@example.test";
+    check('the sign-up form carries the link', str_contains(get('/register?role=parent&etutor=' . $planLink['code'])['body'], 'name="etutor" value="' . $planLink['code'] . '"'));
+    submit('/register?role=parent&etutor=' . $planLink['code'], '/handlers/register', ['role' => 'parent', 'name' => 'Etutor Family', 'email' => $etParent, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1', 'etutor' => $planLink['code']]);
+    $etParentUser = auth_find_user_by_email($etParent);
+    check('signing up through a link records the educator as the referrer', $etParentUser !== null
+        && (db_one('SELECT educator_user_id FROM en_etutor_referrals WHERE user_id = ?', [$etParentUser['id']])['educator_user_id'] ?? null) === $teacher33['id']);
+
+    // The demo parent joins the class for Ada, pays, and Ada is in the class.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $parent33 = auth_find_user_by_email('parent@demo.iqskool.com');
+    $ada33 = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
+    check('a signed-in parent chooses which child joins', str_contains(get('/etutor/join?code=' . $classLink['code'])['body'], 'Who is joining?'));
+    $r = submit('/etutor/join?code=' . $classLink['code'], '/handlers/etutor-join', ['code' => $classLink['code'], 'learner' => $ada33, 'months' => 3]);
+    $sub33 = db_one("SELECT * FROM en_etutor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status = 'pending_payment'", [$offer33['id'], $ada33]);
+    check('joining through a class link opens the class checkout', $sub33 !== null && str_contains((string) $r['location'], '/checkout?type=etutoring&booking=' . $sub33['id'])
+        && (int) $sub33['total_minor'] === 2400000);
+    check('the child is now one of the educator’s students', db_one('SELECT status FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ?', [$teacher33['id'], $ada33])['status'] === 'active'
+        && authz_relation($teacher33, $ada33) === 'tutor');
+    $co = get('/checkout?type=etutoring&booking=' . $sub33['id'])['body'];
+    check('checkout shows the class for 3 months', str_contains($co, e($title33)) && str_contains($co, '₦24,000'));
+    $r = submit('/checkout?type=etutoring&booking=' . $sub33['id'], '/handlers/checkout-create', ['type' => 'etutoring', 'booking' => $sub33['id']]);
+    pay_redirect($r['location']);
+    $sub33 = db_one('SELECT * FROM en_etutor_subscriptions WHERE id = ?', [$sub33['id']]);
+    check('paying starts the place for 3 months', $sub33['status'] === 'active' && $sub33['starts_on'] !== null && $sub33['ends_on'] === etutor_add_months($sub33['starts_on'], 3));
+    check('the parent’s page shows the class', str_contains(get('/parent/etutoring')['body'], e($title33)));
+
+    // Another family cannot pay for this place.
+    check('another family cannot pay for someone else’s place', !billing_quote($etParentUser, ['type' => 'etutoring', 'booking' => $sub33['id']])['ok']
+        && etutor_quote_line($etParentUser, $sub33['id']) === null);
+
+    // The live classroom: lessons per month never exceed what the class promises.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $tz = etutor_tz();
+    $next = (new DateTimeImmutable('first day of next month 10:00', $tz));
+    $month33 = $next->format('Y-m');
+    foreach (['Fractions', 'Ratios', 'Percentages'] as $k => $topic) {
+        $r = submit('/teach/etutor/classroom?month=' . $month33, '/handlers/etutor-lesson', ['action' => 'schedule', 'month' => $month33, 'offer_id' => $offer33['id'],
+            'topic' => $topic, 'date' => $next->modify("+$k days")->format('Y-m-d'), 'time' => '10:00', 'minutes' => 60]);
+    }
+    check('a class can’t have more lessons in a month than it promises', etutor_lessons_counted($offer33['id'], $month33) === 2
+        && str_contains(get(local((string) $r['location']))['body'], 'already has its 2 lessons'));
+    $lesson33 = db_one("SELECT * FROM en_etutor_lessons WHERE offer_id = ? AND topic = 'Fractions'", [$offer33['id']]);
+    check('families are told about a new lesson', db_one('SELECT 1 AS x FROM ntf_deliveries WHERE dedupe_key = ?', ['etl:' . $lesson33['id'] . ':' . $ada33]) !== null);
+    db_exec('UPDATE en_etutor_lessons SET starts_at = DATE_ADD(UTC_TIMESTAMP(3), INTERVAL 5 MINUTE) WHERE id = ?', [$lesson33['id']]);   // test only: the lesson is about to begin
+    submit('/teach/etutor/lesson?id=' . $lesson33['id'], '/handlers/etutor-lesson', ['action' => 'start', 'id' => $lesson33['id']]);
+    check('the educator starts the lesson (live)', db_one('SELECT status FROM en_etutor_lessons WHERE id = ?', [$lesson33['id']])['status'] === 'live'
+        && str_contains(get('/teach/etutor/lesson?id=' . $lesson33['id'])['body'], 'Open the meeting room'));
+
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the family sees Join while the lesson is live', str_contains(get('/parent/etutoring')['body'], '/handlers/etutor-lesson-join'));
+    $r = submit('/parent/etutoring', '/handlers/etutor-lesson-join', ['lesson' => $lesson33['id'], 'learner' => $ada33]);
+    check('joining opens the room and records the join time', $r['location'] === 'https://meet.example.org/iqs-demo'
+        && db_one('SELECT joined_at FROM en_etutor_attendance WHERE lesson_id = ? AND learner_id = ?', [$lesson33['id'], $ada33])['joined_at'] !== null);
+
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the roster shows who joined', str_contains(get('/teach/etutor/lesson?id=' . $lesson33['id'])['body'], 'joined '));
+    submit('/teach/etutor/lesson?id=' . $lesson33['id'], '/handlers/etutor-lesson', ['action' => 'complete', 'id' => $lesson33['id'], 'notes' => 'Equivalent fractions and simplifying.', 'homework' => 'Exercise 4B, questions 1–10']);
+    check('completing marks attendance and keeps notes and homework', db_one('SELECT status FROM en_etutor_lessons WHERE id = ?', [$lesson33['id']])['status'] === 'completed'
+        && db_one('SELECT status FROM en_etutor_attendance WHERE lesson_id = ? AND learner_id = ?', [$lesson33['id'], $ada33])['status'] === 'present');
+    $other33 = db_one("SELECT id FROM en_etutor_lessons WHERE offer_id = ? AND topic = 'Ratios'", [$offer33['id']])['id'];
+    submit('/teach/etutor/lesson?id=' . $other33, '/handlers/etutor-lesson', ['action' => 'cancel', 'id' => $other33, 'reason' => 'Public holiday']);
+    $before33 = etutor_lessons_counted($offer33['id'], $month33);   // Fractions moved to this month for the test; Ratios is now cancelled
+    submit('/teach/etutor/classroom?month=' . $month33, '/handlers/etutor-lesson', ['action' => 'schedule', 'month' => $month33, 'offer_id' => $offer33['id'],
+        'topic' => 'Percentages', 'date' => $next->modify('+2 days')->format('Y-m-d'), 'time' => '10:00', 'minutes' => 60]);
+    check('a cancelled lesson frees its slot in the month', $before33 === 0 && etutor_lessons_counted($offer33['id'], $month33) === 1);
+
+    // Monthly payouts: the educator is paid for lessons delivered; the rest is owed back to the family.
+    $p33 = (new DateTimeImmutable('now', $tz))->format('Y-m');
+    $run33 = etutor_run_payouts($p33);
+    $share33 = intdiv(2400000 - intdiv(2400000 * 1500, 10000), 3);
+    $pay33 = db_one("SELECT amount_minor FROM en_payouts WHERE source_type = 'etutoring' AND source_id = ? AND period = ?", [$sub33['id'], $p33]);
+    $delivered33 = etutor_lessons_delivered($offer33['id'], $p33);
+    check('the monthly payout pays for lessons delivered', $pay33 !== null && (int) $pay33['amount_minor'] === intdiv($share33 * min(2, $delivered33), 2), "delivered $delivered33");
+    check('payouts are safe to re-run', etutor_run_payouts($p33)['places'] === 0 && $run33['places'] >= 1);
+
+    // Referral: a plan bought by a family that came through the educator's link earns the educator a share.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada33", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada33]]);
+    pay_redirect($r['location']);
+    $inv33 = db_one("SELECT l.id, l.amount_minor FROM bil_invoice_lines l JOIN bil_invoices i ON i.id = l.invoice_id WHERE i.buyer_user_id = ? AND l.item_type = 'plan' AND i.status = 'paid' ORDER BY i.created_at DESC LIMIT 1", [$parent33['id']]);
+    $ref33 = db_one("SELECT amount_minor, tutor_user_id FROM en_payouts WHERE source_type = 'referral' AND source_id = ?", [$inv33['id'] ?? '']);
+    $refBy = db_one('SELECT educator_user_id FROM en_etutor_referrals WHERE user_id = ?', [$parent33['id']])['educator_user_id'] ?? null;
+    check('a plan bought through an educator’s link earns them a referral share', $ref33 !== null && $ref33['tutor_user_id'] === $refBy
+        && (int) $ref33['amount_minor'] === intdiv((int) $inv33['amount_minor'] * (int) config('payments.etutor_referral_bps'), 10000));
+    check('the family can leave the educator', (function () use ($ada33, $teacher33): bool {
+        submit('/parent/etutoring', '/handlers/etutor-student', ['learner' => $ada33, 'educator' => $teacher33['id']]);
+        return db_one('SELECT status FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ?', [$teacher33['id'], $ada33])['status'] === 'removed'
+            && authz_relation($teacher33, $ada33) === null;
+    })());
+}
+
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);

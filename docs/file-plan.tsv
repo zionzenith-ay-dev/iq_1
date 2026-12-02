@@ -453,6 +453,15 @@ database/migrations/199_alter_en_resources_body.sql	migration	0	0.7	Text of teac
 database/migrations/200_alter_bil_invoice_lines_seat.sql	migration	0	0.7	School seat lines on invoices
 database/migrations/201_alter_ol_written_and_slug.sql	migration	0	0.7	Olympiad written answers and public event slugs
 database/migrations/202_create_ep_scheduled_mocks.sql	migration	0	0.7	National and class mock windows
+database/migrations/203_create_en_etutor_links.sql	migration	0	0.7	eTutor registration links educators share
+database/migrations/204_create_en_etutor_referrals.sql	migration	0	0.7	Which educator's link brought an account
+database/migrations/205_create_en_etutor_students.sql	migration	0	0.7	Learners who joined an educator through a link
+database/migrations/206_create_en_etutor_offers.sql	migration	0	0.7	Direct eTutoring classes: monthly price for a set number of live lessons
+database/migrations/207_create_en_etutor_subscriptions.sql	migration	0	0.7	Prepaid places in direct eTutoring classes
+database/migrations/208_create_en_etutor_lessons.sql	migration	0	0.7	Live classroom lessons of eTutoring classes
+database/migrations/209_create_en_etutor_attendance.sql	migration	0	0.7	Attendance in live eTutoring lessons
+database/migrations/210_alter_bil_invoice_lines_etutoring.sql	migration	0	0.7	eTutoring invoice lines
+database/migrations/211_alter_en_payouts_etutor.sql	migration	0	0.7	eTutor class and referral payouts
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -460,6 +469,7 @@ database/schema.sql	sqlgen	0	0.4	Generated full schema
 database/seeds/demo/activity_samples.sql	seed	1	1.5	Demo learning, MindGames and Olympiad activity for reports
 database/seeds/demo/billing_samples.sql	seed	0	0.9	Demo plans, invoice, tutor network appraisal, tutor listing and subject
 database/seeds/demo/ednet_events.sql	seed	2	2.4	Demo EdNet events, mentor profile and job post (never in production)
+database/seeds/demo/etutor_samples.sql	seed	2	2.4	Demo eTutor link and open direct eTutoring class (never in production)
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
 database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
@@ -586,6 +596,7 @@ includes/ednet_cpd_functions.php	include	2	2.4	CPD courses, enrolments, CPD log
 includes/ednet_credentials_functions.php	include	2	2.4	Certification exams, signed verifiable credentials
 includes/ednet_resources_functions.php	include	2	2.4	Resource library, collections, assign to class
 includes/ednet_workspace_functions.php	include	2	2.4	Planner, lesson plans, report comments, marking assist, growth
+includes/etutor_functions.php	include	2	2.4	eTutor: registration links, students, direct eTutoring classes, live classroom, referral and class payouts
 includes/events_functions.php	include	0	0.3	emit_event() to sys_outbox; listener registry
 includes/examprep_functions.php	include	2	2.1	Item bank, CBT state machine, mocks, predictions
 includes/features_functions.php	include	0	0.3	Feature switches, dependencies, early access
@@ -648,6 +659,7 @@ lang/en/classroom.php	lang	0	0.3	Translations (en) — classroom
 lang/en/common.php	lang	0	0.3	Translations (en) — common
 lang/en/cpd.php	lang	0	0.3	Translations (en) — cpd
 lang/en/dashboard.php	lang	0	0.3	Translations (en) — dashboard
+lang/en/etutor.php	lang	2	2.4	Translations (en) — eTutor
 lang/en/examprep.php	lang	0	0.3	Translations (en) — examprep
 lang/en/help.php	lang	0	0.3	Translations (en) — help
 lang/en/labs.php	lang	1	1.2	Translations (en) — labs
@@ -998,6 +1010,7 @@ public/errors/419.php	page	0	0.6	Branded 419 error page
 public/errors/500.php	page	0	0.6	Branded 500 error page
 public/errors/503.php	page	0	0.6	Branded 503 error page
 public/errors/_error.php	template	0	0.5	Shared error page layout (403, 404, 419, 500, 503)
+public/etutor/join.php	page	2	2.4	Join an educator through their eTutor link: sign up or sign in, choose the learner, go to the plan or class checkout
 public/exam-manager/blueprints.php	page	2	2.1	Mock blueprints
 public/exam-manager/exams.php	page	2	2.1	Exams (WAEC, NECO, JAMB, BECE, IGCSE…)
 public/exam-manager/index.php	page	2	2.1	ExamPrep overview: exams, item bank health, results
@@ -1072,6 +1085,14 @@ public/handlers/cpd-enrol.php	handler	2	2.4	POST handler: cpd enrol
 public/handlers/cpd-quiz-submit.php	handler	2	2.4	POST handler: cpd quiz submit
 public/handlers/device-revoke.php	handler	0	0.7	POST handler: device revoke
 public/handlers/educator-profile-save.php	handler	2	2.4	POST handler: educator profile save
+public/handlers/etutor-join.php	handler	2	2.4	POST handler: etutor join
+public/handlers/etutor-lesson-join.php	handler	2	2.4	POST handler: etutor lesson join
+public/handlers/etutor-lesson.php	handler	2	2.4	POST handler: etutor lesson
+public/handlers/etutor-link.php	handler	2	2.4	POST handler: etutor link
+public/handlers/etutor-offer.php	handler	2	2.4	POST handler: etutor offer
+public/handlers/etutor-payouts-run.php	handler	2	2.4	POST handler: etutor payouts run
+public/handlers/etutor-student.php	handler	2	2.4	POST handler: etutor student
+public/handlers/etutor-subscribe.php	handler	2	2.4	POST handler: etutor subscribe
 public/handlers/event-register.php	handler	2	2.4	POST handler: event register
 public/handlers/exam-manager-save.php	handler	2	2.1	POST handler: exam manager save
 public/handlers/examprep-cbt-save.php	handler	2	2.1	POST handler: examprep cbt save
@@ -1170,6 +1191,7 @@ public/judge/marking.php	page	3	3.1	Marking with rubric
 public/judge/papers.php	page	3	3.1	Assigned papers (anonymised)
 public/leaderboard.php	page	3	3.1	Public leaderboards (display names only)
 public/learn/assignments.php	page	1	1.4	Work set by your teachers across all modules
+public/learn/etutoring.php	page	2	2.4	My eTutors: live classes, this month's lessons, join a live lesson, homework
 public/learn/examprep/cbt.php	page	2	2.1	CBT simulator with server timer and autosave
 public/learn/examprep/index.php	page	2	2.1	My exams and readiness
 public/learn/examprep/mocks.php	page	2	2.1	Mock blueprints by exam
@@ -1221,6 +1243,7 @@ public/parent/child.php	page	1	1.5	One child's progress per module
 public/parent/children.php	page	0	0.7	Your children: add a child, change PIN or pictures, open reports
 public/parent/consent.php	page	1	1.5	Consents per child
 public/parent/devices.php	page	0	0.7	Trusted devices where your children can sign in
+public/parent/etutoring.php	page	2	2.4	eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework
 public/parent/index.php	page	0	0.8	Family overview: each child's week at a glance
 public/parent/reports.php	page	1	1.5	Study, MindGames and Olympiad reports for each child, with print and share links
 public/parent/tutors.php	page	4	4.x	Match your child with a top-appraised tutor for any exam, for 3 or 6 months
@@ -1290,6 +1313,9 @@ public/teach/class.php	page	1	1.7	Class roster, join code and progress
 public/teach/classes.php	page	1	1.7	My classes
 public/teach/collections.php	page	2	2.4	My collections
 public/teach/connect.php	page	3	3.4	Communities
+public/teach/etutor/classroom.php	page	2	2.4	Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling
+public/teach/etutor/index.php	page	2	2.4	eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings
+public/teach/etutor/lesson.php	page	2	2.4	A live eTutoring lesson: start, room link, attendance, notes and homework
 public/teach/events.php	page	3	3.4	Webinars and events
 public/teach/gradebook.php	page	2	2.4	Gradebook
 public/teach/growth.php	page	2	2.4	Growth dashboard
@@ -1357,6 +1383,7 @@ scripts/dev/totp.php	script	0	0.7	LOCAL ONLY: enrol/print TOTP codes for demo st
 scripts/docs-drift.php	script	0	0.3	CI: generated docs up to date
 scripts/docs-pages.php	script	0	0.6	Generate docs/page-features.md from page headers
 scripts/docs-workflow.php	script	1	1.1	Generate workflow diagrams and sitemap
+scripts/etutor-payouts.php	script	2	2.4	Monthly eTutor class payouts for lessons delivered (cron on the 1st)
 scripts/functionality-summary.php	script	0	0.2	Generate the functionality summary (content, pages, spec coverage)
 scripts/ideal-file-set.php	script	0	0.2	Generate the ideal file set (every planned file and its status)
 scripts/leaderboard-snapshot.php	script	2	2.2	Snapshot Redis leaderboards
@@ -1437,6 +1464,7 @@ templates/partials/cta.php	template	0	0.6	Call to action band
 templates/partials/dashboard-placeholder.php	template	0	0.8	Partial: Placeholder body for dashboard pages not built yet
 templates/partials/earnings.php	template	0	0.7	Partial: Tutor payouts table
 templates/partials/empty-state.php	template	0	0.5	Partial: empty-state
+templates/partials/etutor-learner.php	template	2	2.4	One learner's eTutoring: educators, classes, this month's lessons, join a live lesson, open classes
 templates/partials/faq.php	template	0	0.6	Questions and answers
 templates/partials/feature-grid.php	template	0	0.6	Feature grid
 templates/partials/field.php	template	0	0.5	Form field with label, hint and error
@@ -1473,6 +1501,7 @@ templates/sections/module-landing.php	template	0	0.6	Module landing page layout
 tests/E2E/cbt-mock.spec.js	js	2	2.1	Playwright journey: cbt-mock
 tests/E2E/chess-game.spec.js	js	2	2.2	Playwright journey: chess-game
 tests/E2E/ednet-lesson-plan.spec.js	js	2	2.4	Playwright journey: ednet-lesson-plan
+tests/E2E/etutor-class.spec.js	js	2	2.4	Playwright journey: etutor-class
 tests/E2E/helpers.js	test	0	0.2	Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)
 tests/E2E/offline-sync.spec.js	js	1	1.6	Playwright journey: offline-sync
 tests/E2E/olympiad-contest.spec.js	js	3	3.1	Playwright journey: olympiad-contest
@@ -1530,6 +1559,7 @@ tests/Feature/Pages/Errors_404PageTest.php	test	0	0.6	Feature test for (error 40
 tests/Feature/Pages/Errors_419PageTest.php	test	0	0.6	Feature test for (error 419)
 tests/Feature/Pages/Errors_500PageTest.php	test	0	0.6	Feature test for (error 500)
 tests/Feature/Pages/Errors_503PageTest.php	test	0	0.6	Feature test for (error 503)
+tests/Feature/Pages/Etutor_JoinPageTest.php	test	2	2.4	Feature test for etutor/join
 tests/Feature/Pages/Examprep_ExamPageTest.php	test	0	0.6	Feature test for /examprep/exam
 tests/Feature/Pages/Examprep_IndexPageTest.php	test	0	0.6	Feature test for /examprep
 tests/Feature/Pages/ForgotPasswordPageTest.php	test	0	0.7	Feature test for /forgot-password
@@ -1605,6 +1635,7 @@ tests/Unit/EdnetCpdFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_cp
 tests/Unit/EdnetCredentialsFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_credentials_functions.php
 tests/Unit/EdnetResourcesFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_resources_functions.php
 tests/Unit/EdnetWorkspaceFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_workspace_functions.php
+tests/Unit/EtutorFunctionsTest.php	test	2	2.4	Unit tests for eTutor: codes, months, link checks
 tests/Unit/EventsFunctionsTest.php	test	0	0.3	Unit tests for includes/events_functions.php
 tests/Unit/ExamprepFunctionsTest.php	test	2	2.1	Unit tests for includes/examprep_functions.php
 tests/Unit/FeaturesFunctionsTest.php	test	0	0.3	Unit tests for includes/features_functions.php

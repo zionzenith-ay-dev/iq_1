@@ -316,6 +316,35 @@
 
 ---
 
+#### PL-031 — eTutor in EdNet: registration links, direct eTutoring and a live classroom per month
+
+**Prompt (verbatim):**
+
+> Now add eTutor as a main feature to ednet. This will allow an educator share reg link with students to onboard them into any of the plans to use the study mate and other features. Then add a live classroom mgt feature to handle each eTutors lesson per month @ direct etutoring subscription.
+
+**Interpretation and assumptions**
+- "eTutor as a main feature of EdNet" = a new eTutor section in the teacher and tutor dashboards (`/teach/etutor`), open to both roles.
+- **Registration link:**
+  - The educator makes links: an optional label, plan, class, use limit and expiry. Sharing one opens `/etutor/join?code=…`.
+  - Visitors sign up as a parent or a student aged 13–18, or sign in. Under-13s join through a parent's account, as everywhere else.
+  - The adult chooses the learner and joins the educator, then goes to checkout for the suggested plan or class.
+  - Joined learners count as the educator's students: the educator gets the same view of progress as a tutor with a booking, still gated by consent.
+- **Onboarding into any plan:** the link can suggest any plan. As an incentive (an assumption), the educator earns 10% of plans the family buys in its first year. The fee and share are config values, with decision D-22 added.
+- **Direct eTutoring subscription:** the educator's own classes. Each has a monthly price, a fixed number of live lessons a month, a lesson length, a class size and a meeting room; families prepay 1, 3 or 6 months through the existing checkout, with a new line type.
+- **Live classroom management per month:**
+  - A month view per class shows lessons promised, scheduled and delivered. The educator can't schedule more than the class promises; cancelling frees a slot.
+  - The educator starts a lesson, and learners join the room from IQSkool while it is live (the join time is recorded). The educator marks attendance and completes the lesson with notes and homework that families see.
+  - A monthly payout run pays educators for the lessons delivered. Lessons not delivered are logged as refunds due for finance (refund or credit is part of D-22).
+- **Video:** the room is the educator's own https meeting link. A built-in room waits for the realtime server (step 2.2).
+- **Safeguarding (SG-12):** a class can open to families only after the educator completes Safeguarding Essentials.
+
+**Verification:**
+- PHPUnit with a new unit test and the join page test.
+- A 30-check eTutor journey section (§33).
+- Playwright: 17 runs, including the new eTutor journey.
+- Smoke tests, accessibility, the architecture check, lint and every generated-doc check.
+- Migrations 203–211 and the demo seed applied to both databases.
+
 #### PL-030 — Module summary saved as progress.md
 
 **Prompt (verbatim):**

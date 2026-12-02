@@ -298,6 +298,19 @@
        ],
        "hidden": true,
        "requires": "pro"
+      },
+      {
+       "path": "/learn/etutoring",
+       "label": "eTutoring",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "My eTutors: live classes, this month's lessons, join a live lesson, homework",
+       "features": [
+        "Educators I joined",
+        "Join a live lesson",
+        "Lessons this month",
+        "Enter a link code"
+       ]
       }
      ]
     },
@@ -649,6 +662,19 @@
        ]
       },
       {
+       "path": "/parent/etutoring",
+       "label": "eTutoring",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework",
+       "features": [
+        "Pay for a class place",
+        "Lessons delivered this month",
+        "Join a live lesson",
+        "Leave an educator"
+       ]
+      },
+      {
        "path": "/parent/billing",
        "label": "Family plan",
        "icon": "wallet",
@@ -795,6 +821,50 @@
         "AI drafts you approve",
         "Bulk edit"
        ]
+      }
+     ]
+    },
+    {
+     "label": "eTutor",
+     "items": [
+      {
+       "path": "/teach/etutor",
+       "label": "eTutor",
+       "icon": "link",
+       "step": "2.4",
+       "summary": "eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings",
+       "features": [
+        "Shareable sign-up links (plan or class)",
+        "Students who joined and their progress",
+        "Direct eTutoring classes: price per month for a set number of live lessons",
+        "Referral and class earnings"
+       ]
+      },
+      {
+       "path": "/teach/etutor/classroom",
+       "label": "Live classroom",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling",
+       "features": [
+        "Month view per class",
+        "Schedule up to the lessons each class promises",
+        "Open, start and complete lessons"
+       ]
+      },
+      {
+       "path": "/teach/etutor/lesson",
+       "label": "Live lesson",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "A live eTutoring lesson: start, room link, attendance, notes and homework",
+       "features": [
+        "Start lesson",
+        "Attendance",
+        "Notes and homework",
+        "Cancel with a reason"
+       ],
+       "hidden": true
       }
      ]
     },
@@ -1121,6 +1191,50 @@
         "Bank details",
         "Payout history"
        ]
+      }
+     ]
+    },
+    {
+     "label": "eTutor",
+     "items": [
+      {
+       "path": "/teach/etutor",
+       "label": "eTutor",
+       "icon": "link",
+       "step": "2.4",
+       "summary": "eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings",
+       "features": [
+        "Shareable sign-up links (plan or class)",
+        "Students who joined and their progress",
+        "Direct eTutoring classes: price per month for a set number of live lessons",
+        "Referral and class earnings"
+       ]
+      },
+      {
+       "path": "/teach/etutor/classroom",
+       "label": "Live classroom",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling",
+       "features": [
+        "Month view per class",
+        "Schedule up to the lessons each class promises",
+        "Open, start and complete lessons"
+       ]
+      },
+      {
+       "path": "/teach/etutor/lesson",
+       "label": "Live lesson",
+       "icon": "video",
+       "step": "2.4",
+       "summary": "A live eTutoring lesson: start, room link, attendance, notes and homework",
+       "features": [
+        "Start lesson",
+        "Attendance",
+        "Notes and homework",
+        "Cancel with a reason"
+       ],
+       "hidden": true
       }
      ]
     },

@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — checkout (/checkout?type=plan|course|resource|tutoring&code=…|slug=…|booking=…&months=3|6|12&learner=…).
+ * IQSkool — checkout (/checkout?type=plan|course|resource|tutoring|etutoring&code=…|slug=…|booking=…&months=3|6|12&learner=…).
  * Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to
  * Paystack. Roles: signed-in adults (children are asked to involve a parent) · Step 0.9 · docs/billing.md
  */
@@ -27,7 +27,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
   <form class="form" method="get" action="/checkout">
     <input type="hidden" name="type" value="<?= e($type) ?>">
     <?php foreach (['code', 'slug', 'booking'] as $k): if ($item[$k] !== ''): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($item[$k]) ?>"><?php endif; endforeach; ?>
-    <?php if ($type !== 'tutoring'): ?>
+    <?php if (!in_array($type, ['tutoring', 'etutoring'], true)): ?>
       <fieldset class="role-picker"><legend><?= e(t('billing.term')) ?></legend>
         <?php foreach (billing_terms() as $m): ?>
           <label class="role-option"><input type="radio" name="months" value="<?= e($m) ?>"<?= $m === $months ? ' checked' : '' ?>><span><strong><?= e(t("billing.terms.$m")) ?></strong></span></label>
@@ -43,7 +43,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
         <?php endforeach; ?>
       </fieldset>
     <?php endif; ?>
-    <?php if ($type !== 'tutoring'): ?><button class="btn btn--secondary" type="submit"><?= e(t('billing.update')) ?></button><?php endif; ?>
+    <?php if (!in_array($type, ['tutoring', 'etutoring'], true)): ?><button class="btn btn--secondary" type="submit"><?= e(t('billing.update')) ?></button><?php endif; ?>
   </form>
   <?php if (!$quote['ok']): ?>
     <div class="alert alert--warning" role="status"><?= e($quote['error']) ?></div>
@@ -54,7 +54,7 @@ auth_page(['key' => 'checkout', 'title' => t('billing.checkout') . ' | IQSkool',
         <?php foreach ($quote['lines'] as $l): ?><tr><td><?= e($l['description']) ?></td><td class="num"><?= $l['unit'] > 0 ? e(format_money($l['unit'] * $l['quantity'])) : '' ?></td></tr><?php endforeach; ?>
         <tr class="order__total"><th><?= e(t('billing.total')) ?></th><th class="num"><?= e(format_money($quote['total'])) ?></th></tr>
       </tbody></table>
-      <?php if ($type !== 'tutoring'): ?><p class="muted"><?= e(t('billing.per_month', ['amount' => format_money(intdiv($quote['total'], max(1, $months)))])) ?></p><?php endif; ?>
+      <?php if (!in_array($type, ['tutoring', 'etutoring'], true)): ?><p class="muted"><?= e(t('billing.per_month', ['amount' => format_money(intdiv($quote['total'], max(1, $months)))])) ?></p><?php endif; ?>
       <p class="field__hint"><?= e(t('billing.no_renew')) ?></p>
       <form method="post" action="/handlers/checkout-create"><?= csrf_field() ?>
         <?php foreach (['type' => $type, 'code' => $item['code'], 'slug' => $item['slug'], 'booking' => $item['booking'], 'months' => $months] as $k => $v): ?><input type="hidden" name="<?= e($k) ?>" value="<?= e($v) ?>"><?php endforeach; ?>

@@ -4,18 +4,18 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**244 pages:** 222 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**250 pages:** 228 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (66)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (67)
 - [Account](#account) (9)
-- [Learner](#learner) (29)
+- [Learner](#learner) (30)
 - [MindGames](#mindgames) (10)
-- [Parent](#parent) (11)
-- [Teacher and EdNet](#teacher-and-ednet) (21)
+- [Parent](#parent) (12)
+- [Teacher and EdNet](#teacher-and-ednet) (24)
 - [School](#school) (14)
 - [Tutor](#tutor) (8)
 - [Author](#author) (11)
@@ -39,7 +39,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/careers` | ✅ | Careers (/careers). Open roles will come from the database once the jobs table exists | public | public | empty-state | — | 0.6 |
 | `/certificate` | ✅ | Printable certificate (/certificate?code=IQS-…): shows a signed EdNet course certificate and whether it verifies. Public so holders can share it with employers | public | public | — | — | 2.4 |
 | `/changelog` | ✅ | What's new (/changelog) | public | public | checklist | — | 0.6 |
-| `/checkout` | ✅ | Checkout (/checkout?type=plan\|course\|resource\|tutoring&code=…\|slug=…\|booking=…&months=3\|6\|12&learner=…). Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to Paystack | signed-in adults (children are asked to involve a parent) | sign-in | — | `/handlers/checkout-create` | 0.9 |
+| `/checkout` | ✅ | Checkout (/checkout?type=plan\|course\|resource\|tutoring\|etutoring&code=…\|slug=…\|booking=…&months=3\|6\|12&learner=…). Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to Paystack | signed-in adults (children are asked to involve a parent) | sign-in | — | `/handlers/checkout-create` | 0.9 |
 | `/checkout/return` | ✅ | Back from Paystack (/checkout/return?reference=…). Verifies the payment with Paystack before granting anything (the webhook does the same; whichever arrives first wins, the other is a no-op) | public | sign-in | — | — | 0.9 |
 | `/child-login` | ✅ | Child sign-in (/child-login): on a guardian-trusted device, the child taps their profile, then enters their PIN or taps their pictures. Untrusted devices see how a parent sets it up | public (trusted device) | sign-in | child-secret | `/handlers/child-login` | 0.7 |
 | `/children/add` | ✅ | A guardian adds a child (/children/add) or changes a child's sign-in (/children/add?id=…). Children get a PIN or picture password for trusted family devices; adding the child records the guardian's consent | parent | dashboard | child-secret, field | `/handlers/add-child` | 0.7 |
@@ -52,6 +52,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/dev/paystack` | ✅ | LOCAL ONLY Paystack test checkout (/dev/paystack?reference=…). Used when no PAYSTACK_SECRET is set and APP_ENV=local: records a success or failure for the reference, then returns to /checkout/return like Paystack does. 404 everywhere else | public | sign-in | — | — | 0.9 |
 | `/developers` | ✅ | Developer portal (/developers): how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports. Generated from the code where possible (scopes, events) | public | public | checklist | — | 3.5 |
 | `/ednet` | ✅ | Ednet landing page (/ednet) | public | public | module-landing | — | 0.6 |
+| `/etutor/join` | ✅ | Join an educator (/etutor/join?code=…): the page an eTutor registration link opens. Shows who the educator is and what the link offers (a plan or a live class). Visitors create a parent or student account (the link's code goes with them) or sign in; signed-in adults choose which child (or themself) joins, then go to checkout for the plan or class. Joining lets the educator see the learner's progress until the family ends it | public | sign-in | — | `/handlers/etutor-join` | 2.4 |
 | `/examprep` | ✅ | ExamPrep landing page (/examprep) with the exams covered | public | public | empty-state, module-landing, section-head | — | 0.6 |
 | `/examprep/exam` | ✅ | Public exam page (/examprep/exam?slug=): format, candidates, level, how ExamPrep helps | public | public | breadcrumbs, cta, feature-grid, section-head | — | 0.6 |
 | `/forgot-password` | ✅ | Request a password reset link (/forgot-password) | public | sign-in | field | `/handlers/forgot-password` | 0.7 |
@@ -115,6 +116,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 |---|---|---|---|---|---|---|---|
 | `/learn` | ✅ | Learner home (/learn): plan, streak and this week's minutes, continue where you left off, StudyMate subjects with mastery, TechKids courses and upcoming live tutoring sessions | learner | dashboard | report-concern | — | 1.4 |
 | `/learn/assignments` | ✅ | Assignments (/learn/assignments): work teachers have set for the learner's classes, with due dates, best score and completion | learner | dashboard | — | — | 1.4 |
+| `/learn/etutoring` | ✅ | My eTutoring (/learn/etutoring): the educators I joined through their links, my live classes with this month's lessons, a Join button while a lesson is live, homework, and a box to enter an educator's link code. Students under 18 ask for a place; their parent pays | learner | dashboard | etutor-learner | — | 2.4 |
 | `/learn/examprep` | ✅ | ExamPrep hub (/learn/examprep): exams for the learner's level first, whether a mock is ready for each, and the last score | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
 | `/learn/examprep/cbt` | ✅ | CBT simulator (/learn/examprep/cbt?session=&q=): one question at a time with a question navigator, flags and a countdown to the server deadline. Every move saves the answer; time running out marks the mock with what was saved. Works without JavaScript (the countdown is the only enhancement) | learner | dashboard | — | `/handlers/examprep-cbt-save` | 2.1 |
 | `/learn/examprep/mocks` | ✅ | ExamPrep mocks for one exam (/learn/examprep/mocks?exam=): what the mock contains, the rules, start or resume, and past sittings with their reports | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
@@ -170,6 +172,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parent/children` | ✅ | Parent: children list (/parent/children). Add a child, change PIN/pictures (also unlocks), open reports | parent | dashboard | — | `/handlers/parent-ai-helper` | 0.7 |
 | `/parent/consent` | ✅ | Consents (/parent/consent): every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it (posts to /handlers/parent-consent-revoke) | parent | dashboard | — | `/handlers/parent-consent-revoke` | 1.5 |
 | `/parent/devices` | ✅ | Parent: trusted devices for child sign-in (/parent/devices). Trust this browser, see and remove devices | parent | dashboard | field | `/handlers/device-revoke`, `/handlers/trust-device` | 0.7 |
+| `/parent/etutoring` | ✅ | Each child’s eTutoring (/parent/etutoring): for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson), and the open classes of their educators | parent | dashboard | etutor-learner | — | 2.4 |
 | `/parent/reports` | ✅ | Parent reports (/parent/reports?child=&type=study\|mindgames\|olympiad&days=): view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links | parent | dashboard | field, report, report-controls | `/handlers/report-share`, `/handlers/report-share-revoke` | 1.5 |
 | `/parent/tutors` | ✅ | Find a tutor (/parent/tutors?child=&exam=&subject=&months=): match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings | parent | dashboard | field | `/handlers/booking-create`, `/handlers/tutor-session-cancel`, `/handlers/tutor-session-rate` | 4.x |
 | `/parent/wellbeing` | ✅ | Wellbeing settings (/parent/wellbeing?child=): daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over | parent | dashboard | field, form-field, tabs | `/handlers/parent-wellbeing-save` | 1.5 |
@@ -187,6 +190,9 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/teach/classes` | ✅ | Teacher classes (/teach/classes): classes with learner counts and join codes; create a class | teacher | dashboard | field | `/handlers/class-create` | — |
 | `/teach/collections` | ✅ | Collections (/teach/collections): named lists of resources (worksheets, lesson plans, shared resources) for a unit or a class, up to 50 each. Add from any resource page | teacher | dashboard | — | `/handlers/collection-save` | 2.4 |
 | `/teach/connect` | ✅ | Communities (/teach/connect, /teach/connect?c=<slug>): subject and regional groups for educators; start a thread or reply. Posts with links, phone numbers or email addresses wait for review before others see them | teacher | dashboard | report-concern | `/handlers/post-create` | 2.4 |
+| `/teach/etutor` | ✅ | The educator’s eTutor hub (/teach/etutor): registration links to share with students and families (optionally pointing to a plan or one of your classes), the students who joined through them, your direct eTutoring classes (monthly price for a set number of live lessons), and eTutor earnings | teacher, tutor | dashboard | field | `/handlers/etutor-link`, `/handlers/etutor-offer`, `/handlers/etutor-student` | 2.4 |
+| `/teach/etutor/classroom` | ✅ | The live classroom for eTutor classes (/teach/etutor/classroom?month=YYYY-MM): for each direct eTutoring class, the lessons it promises this month against those scheduled and delivered, a form to schedule the month's lessons (never more than the class promises), and the month's lessons to open, start and complete | teacher, tutor | dashboard | field | `/handlers/etutor-lesson` | 2.4 |
+| `/teach/etutor/lesson` | ✅ | A live eTutoring lesson (/teach/etutor/lesson?id=…): start it (learners can then join the room from IQSkool), open the room, mark attendance (present, late, absent — learners who joined from IQSkool are marked present by default), and complete it with notes and homework for the families, or cancel it with a reason | teacher, tutor | dashboard | field | `/handlers/etutor-lesson` | 2.4 |
 | `/teach/events` | ✅ | Events (/teach/events): upcoming webinars and meet-ups for educators; register or cancel. Attending counts towards CPD (hours shown on each event, logged when the host marks attendance). Past events you registered for are listed below | teacher | dashboard | — | `/handlers/event-register` | 2.4 |
 | `/teach/gradebook` | ✅ | Gradebook (/teach/gradebook?class=): learners × assignments with each best score and an average; download as CSV (?class=&export=csv) | teacher | dashboard | — | — | 2.4 |
 | `/teach/growth` | ✅ | My growth (/teach/growth): CPD hours (all time and this year, recent activity), certificates, time saved by IQSkool tools, and development goals from appraisal | teacher | dashboard | — | — | 2.4 |
@@ -300,7 +306,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/finance/affiliates` | ✅ | Affiliates (/finance/affiliates, ?partner=<id> to edit): partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid | finance | dashboard | field, form-field | `/handlers/affiliate-conversions-import`, `/handlers/affiliate-partner-save` | 2.7 |
 | `/finance/invoices` | ✅ | School invoices (/finance/invoices?status=open\|paid\|void\|all): invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error. Overdue invoices are flagged | finance | dashboard | — | `/handlers/finance-invoice` | 2.5 |
 | `/finance/orders` | ✅ | Orders (/finance/orders, ?invoice=… for one): search invoices, see payment and refunds, request a refund | finance | dashboard | field | `/handlers/admin-refund` | 0.10 |
-| `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and review pending payouts | finance | dashboard | earnings | `/handlers/royalties-run` | 4.x |
+| `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and eTutor class payouts, and review pending payouts | finance | dashboard | earnings | `/handlers/etutor-payouts-run`, `/handlers/royalties-run` | 4.x |
 | `/finance/refunds` | ✅ | Refunds (/finance/refunds): approve or reject refunds someone else requested; history | finance, admin | dashboard | — | `/handlers/admin-refund` | 0.10 |
 | `/game-manager` | ◐ | Games and competitions overview | game-manager | dashboard | — | — | 2.2 |
 | `/game-manager/contests` | ◐ | Contests | game-manager | dashboard | — | — | 3.1 |

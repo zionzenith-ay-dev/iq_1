@@ -6,6 +6,14 @@
 ## Unreleased
 
 ### Added
+- **eTutor in EdNet:** teachers and tutors can bring their own students.
+  - **Registration links:** an educator shares a link. Families and students sign up or sign in, choose the learner, join the educator, and start any plan or one of the educator's live classes.
+  - **Referral share:** plans a family buys in its first year through the link earn the educator a share.
+  - **Direct eTutoring:** educators sell live classes at a monthly price for a set number of lessons a month; families prepay 1, 3 or 6 months.
+  - **Live classroom:** a month view per class (lessons promised, scheduled and delivered). The educator starts a lesson so learners can join the room, marks attendance, and adds notes and homework.
+  - **Families:** they see each month's lessons and homework, with a Join button while a lesson is live.
+  - **Payouts:** each month educators are paid for the lessons they delivered; anything not delivered is listed for finance as owed back to the family.
+  - **Safeguarding:** a class opens to families only after the educator completes Safeguarding Essentials.
 - **More learning content:**
   - **StudyMate:** every Elementary subject is now complete with lessons and practice, including Basic Science and Technology, Social Studies, Verbal Reasoning and Quantitative Reasoning.
   - **Middle School:** English Language and Computer Studies are complete.

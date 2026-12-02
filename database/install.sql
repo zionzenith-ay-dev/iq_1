@@ -3003,3 +3003,137 @@ ALTER TABLE ep_cbt_sessions
   ADD COLUMN scheduled_id UUID NULL AFTER exam_code,
   ADD KEY ix_cbt_scheduled (scheduled_id);
 
+-- 203_create_en_etutor_links
+CREATE TABLE IF NOT EXISTS en_etutor_links (
+  id UUID NOT NULL,
+  educator_user_id UUID NOT NULL,
+  code CHAR(10) NOT NULL,
+  label VARCHAR(80) NOT NULL,
+  plan_code VARCHAR(40) NULL,
+  offer_id UUID NULL,
+  max_uses INT NULL,
+  uses INT NOT NULL DEFAULT 0,
+  expires_at DATETIME(3) NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_etl_code (code),
+  KEY ix_etl_educator (educator_user_id, active)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 204_create_en_etutor_referrals
+CREATE TABLE IF NOT EXISTS en_etutor_referrals (
+  user_id UUID NOT NULL,
+  link_id UUID NOT NULL,
+  educator_user_id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id),
+  KEY ix_etr_educator (educator_user_id),
+  CONSTRAINT fk_etr_link FOREIGN KEY (link_id) REFERENCES en_etutor_links (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 205_create_en_etutor_students
+CREATE TABLE IF NOT EXISTS en_etutor_students (
+  educator_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  link_id UUID NULL,
+  joined_by_user_id UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','removed')),
+  joined_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (educator_user_id, learner_id),
+  KEY ix_ets_learner (learner_id),
+  CONSTRAINT fk_ets_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 206_create_en_etutor_offers
+CREATE TABLE IF NOT EXISTS en_etutor_offers (
+  id UUID NOT NULL,
+  educator_user_id UUID NOT NULL,
+  title VARCHAR(120) NOT NULL,
+  subject VARCHAR(60) NOT NULL,
+  level_code VARCHAR(20) NOT NULL,
+  description TEXT NULL,
+  lessons_per_month TINYINT NOT NULL,
+  lesson_minutes SMALLINT NOT NULL,
+  monthly_price_minor BIGINT NOT NULL,
+  max_students SMALLINT NOT NULL,
+  room_url VARCHAR(255) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','open','closed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_eto_educator (educator_user_id, status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 207_create_en_etutor_subscriptions
+CREATE TABLE IF NOT EXISTS en_etutor_subscriptions (
+  id UUID NOT NULL,
+  offer_id UUID NOT NULL,
+  educator_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  payer_user_id UUID NOT NULL,
+  org_id UUID NULL,
+  months TINYINT NOT NULL,
+  lessons_per_month TINYINT NOT NULL,
+  monthly_price_minor BIGINT NOT NULL,
+  total_minor BIGINT NOT NULL,
+  platform_fee_bps INT NOT NULL,
+  status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','ended','cancelled')),
+  invoice_id UUID NULL,
+  starts_on DATE NULL,
+  ends_on DATE NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_etsub_offer (offer_id, status),
+  KEY ix_etsub_learner (learner_id, status),
+  KEY ix_etsub_payer (payer_user_id),
+  CONSTRAINT fk_etsub_offer FOREIGN KEY (offer_id) REFERENCES en_etutor_offers (id),
+  CONSTRAINT fk_etsub_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 208_create_en_etutor_lessons
+CREATE TABLE IF NOT EXISTS en_etutor_lessons (
+  id UUID NOT NULL,
+  offer_id UUID NOT NULL,
+  educator_user_id UUID NOT NULL,
+  starts_at DATETIME(3) NOT NULL,
+  minutes SMALLINT NOT NULL,
+  topic VARCHAR(160) NOT NULL,
+  room_url VARCHAR(255) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','live','completed','cancelled')),
+  started_at DATETIME(3) NULL,
+  ended_at DATETIME(3) NULL,
+  notes TEXT NULL,
+  homework TEXT NULL,
+  cancel_reason VARCHAR(255) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_etl_offer_time (offer_id, starts_at),
+  KEY ix_etl_educator_time (educator_user_id, starts_at),
+  CONSTRAINT fk_etles_offer FOREIGN KEY (offer_id) REFERENCES en_etutor_offers (id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 209_create_en_etutor_attendance
+CREATE TABLE IF NOT EXISTS en_etutor_attendance (
+  lesson_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  status VARCHAR(8) NULL CHECK (status IN ('present','late','absent')),
+  joined_at DATETIME(3) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (lesson_id, learner_id),
+  CONSTRAINT fk_eta_lesson FOREIGN KEY (lesson_id) REFERENCES en_etutor_lessons (id) ON DELETE CASCADE,
+  CONSTRAINT fk_eta_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 210_alter_bil_invoice_lines_etutoring
+ALTER TABLE bil_invoice_lines
+  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring'));
+
+-- 211_alter_en_payouts_etutor
+ALTER TABLE en_payouts
+  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));
+

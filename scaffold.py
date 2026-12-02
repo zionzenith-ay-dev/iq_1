@@ -309,7 +309,8 @@ HANDLERS = {
     ("2.1", 2): ["mock-schedule", "examprep-cbt-start", "examprep-cbt-save"],
     ("2.2", 2): ["chess-new", "chess-move", "chess-resign", "chess-puzzle-try", "qmaths-submit"],
     ("2.4", 2): ["resource-assign", "resource-contribute", "lesson-plan-save", "report-comment-approve", "cpd-enrol", "cpd-quiz-submit",
-                 "practicum-submit"],
+                 "practicum-submit", "etutor-link", "etutor-offer", "etutor-student", "etutor-join", "etutor-subscribe", "etutor-lesson",
+                 "etutor-lesson-join", "etutor-payouts-run"],
     ("2.5", 2): ["seats-assign", "school-quote-request"],
     ("2.7", 2): ["resource-purchase", "library-grant", "resource-item-save", "resource-item-review", "affiliate-partner-save", "affiliate-conversions-import"],
     ("3.1", 3): ["olympiad-register", "judge-mark", "appeal-submit"],
@@ -606,7 +607,16 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("199_alter_en_resources_body", "Text of teacher-contributed resources"),
                 ("200_alter_bil_invoice_lines_seat", "School seat lines on invoices"),
                 ("201_alter_ol_written_and_slug", "Olympiad written answers and public event slugs"),
-                ("202_create_ep_scheduled_mocks", "National and class mock windows")]:
+                ("202_create_ep_scheduled_mocks", "National and class mock windows"),
+                ("203_create_en_etutor_links", "eTutor registration links educators share"),
+                ("204_create_en_etutor_referrals", "Which educator's link brought an account"),
+                ("205_create_en_etutor_students", "Learners who joined an educator through a link"),
+                ("206_create_en_etutor_offers", "Direct eTutoring classes: monthly price for a set number of live lessons"),
+                ("207_create_en_etutor_subscriptions", "Prepaid places in direct eTutoring classes"),
+                ("208_create_en_etutor_lessons", "Live classroom lessons of eTutoring classes"),
+                ("209_create_en_etutor_attendance", "Attendance in live eTutoring lessons"),
+                ("210_alter_bil_invoice_lines_etutoring", "eTutoring invoice lines"),
+                ("211_alter_en_payouts_etutor", "eTutor class and referral payouts")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -630,6 +640,7 @@ for f, phase, step, desc in [
     add(f"database/seeds/reference/{f}.sql", "seed", phase, step, desc, seed=f)
 add("database/seeds/demo/billing_samples.sql", "seed", 0, "0.9", "Demo plans, invoice, tutor network appraisal, tutor listing and subject", seed="billing_samples")
 add("database/seeds/demo/ednet_events.sql", "seed", 2, "2.4", "Demo EdNet events, mentor profile and job post (never in production)", seed="ednet_events")
+add("database/seeds/demo/etutor_samples.sql", "seed", 2, "2.4", "Demo eTutor link and open direct eTutoring class (never in production)", seed="etutor_samples")
 add("database/seeds/demo/activity_samples.sql", "seed", 1, "1.5", "Demo learning, MindGames and Olympiad activity for reports", seed="activity_samples")
 for f in ["users_per_role", "household_two_children", "school_two_classes", "school_two_classes_assignments", "studymate_sample", "techkids_sample", "techkids_projects", "resource_hub_samples", "resource_hub_library"]:
     add(f"database/seeds/demo/{f}.sql", "seed", 0 if f.startswith(("users", "household", "school")) else 1,
@@ -729,6 +740,12 @@ for path, kind, phase, step, desc in [
     ("lang/en/techkids.php", "lang", 1, "1.3", "Translations (en) — TechKids code lab"),
     ("lang/en/ai.php", "lang", 2, "2.3", "Translations (en) — study helper"),
     ("lang/en/olympiad.php", "lang", 3, "3.1", "Translations (en) — Olympiad for learners"),
+    ("includes/etutor_functions.php", "include", 2, "2.4", "eTutor: registration links, students, direct eTutoring classes, live classroom, referral and class payouts"),
+    ("lang/en/etutor.php", "lang", 2, "2.4", "Translations (en) — eTutor"),
+    ("public/etutor/join.php", "page", 2, "2.4", "Join an educator through their eTutor link: sign up or sign in, choose the learner, go to the plan or class checkout"),
+    ("templates/partials/etutor-learner.php", "template", 2, "2.4", "One learner's eTutoring: educators, classes, this month's lessons, join a live lesson, open classes"),
+    ("scripts/etutor-payouts.php", "script", 2, "2.4", "Monthly eTutor class payouts for lessons delivered (cron on the 1st)"),
+    ("tests/Unit/EtutorFunctionsTest.php", "test", 2, "2.4", "Unit tests for eTutor: codes, months, link checks"),
 ]:
     add(path, kind, phase, step, desc)
 
@@ -836,7 +853,8 @@ for grp, phase, step in _api_groups:
     add(f"tests/Feature/Api/{cls}.php", "test", phase, step, f"Feature tests for {grp}/*", cls=cls, suite="Feature\\Api")
 for j, phase, step in [("signup-consent-pay", 0, "0.9"), ("studymate-practice", 1, "1.2"), ("techkids-lab", 1, "1.3"),
                        ("offline-sync", 1, "1.6"), ("cbt-mock", 2, "2.1"), ("chess-game", 2, "2.2"),
-                       ("ednet-lesson-plan", 2, "2.4"), ("olympiad-contest", 3, "3.1"), ("page-scripts", 3, "3.3")]:
+                       ("ednet-lesson-plan", 2, "2.4"), ("olympiad-contest", 3, "3.1"), ("page-scripts", 3, "3.3"),
+                       ("etutor-class", 2, "2.4")]:
     add(f"tests/E2E/{j}.spec.js", "js", phase, step, f"Playwright journey: {j}")
 add("tests/Feature/DashboardPagesTest.php", "include", 0, "0.8",
     "Data-driven test for every dashboard page in config/dashboards.json (replaces one placeholder test per page)")

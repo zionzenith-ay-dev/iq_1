@@ -28,6 +28,10 @@ auth_page(['key' => 'register', 'title' => t('auth.register.title') . ' | IQSkoo
     <form class="form" method="post" action="/handlers/register" novalidate data-register-form>
       <?= csrf_field() ?>
       <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <?php $etutor = etutor_code_normalise((string) ($_GET['etutor'] ?? $old['etutor'] ?? '')); if ($etutor !== ''): $link = etutor_link_by_code($etutor); ?>
+        <input type="hidden" name="etutor" value="<?= e($etutor) ?>">
+        <?php if ($link && etutor_link_problem($link) === null): ?><p class="alert alert--info" role="status"><?= e(t('etutor.register_note', ['name' => $link['educator_name']])) ?></p><?php endif; ?>
+      <?php endif; ?>
       <?php view('partials/register-fields', ['errors' => $errors, 'old' => $old, 'roles' => $roles, 'social' => false]); ?>
       <button class="btn btn--primary btn--lg btn--block" type="submit"><?= e(t('auth.register.submit')) ?></button>
     </form>

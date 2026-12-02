@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (66)
+### Public, sign-in and checkout (67)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -97,6 +97,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
 | ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
 | ✅ | `/ednet` | public | Ednet landing page |
+| ✅ | `/etutor/join` | public | Join an educator: the page an eTutor registration link opens |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
 | ✅ | `/forgot-password` | public | Request a password reset link |
@@ -154,12 +155,13 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/account/security` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Account security: linked Google / Facebook / LinkedIn sign-in (link and unlink), password reset link, two-step verification status |
 | ✅ | `/notifications` | learner, parent, teacher, tutor, school, judge, sponsor, author, game-manager, exam-manager, safeguarding, support, finance, admin | Notification centre: in-app messages for adults and children, mark as read |
 
-### Learner (29)
+### Learner (30)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
 | ✅ | `/learn` | learner | Learner home: plan, streak and this week's minutes, continue where you left off, StudyMate subjects with mastery, TechKids courses and upcoming live tutoring sessions |
 | ✅ | `/learn/assignments` | learner | Assignments: work teachers have set for the learner's classes, with due dates, best score and completion |
+| ✅ | `/learn/etutoring` | learner | My eTutoring: the educators I joined through their links, my live classes with this month's lessons, a Join button while a lesson is live, homework, and a box to enter an educator's link code |
 | ✅ | `/learn/examprep` | learner | ExamPrep hub: exams for the learner's level first, whether a mock is ready for each, and the last score |
 | ✅ | `/learn/examprep/cbt` | learner | CBT simulator: one question at a time with a question navigator, flags and a countdown to the server deadline |
 | ✅ | `/learn/examprep/mocks` | learner | ExamPrep mocks for one exam: what the mock contains, the rules, start or resume, and past sittings with their reports |
@@ -203,7 +205,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/tournaments` | learner | Tournaments: this week's Q-Maths sprint for the learner's band, standings and results |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 
-### Parent (11)
+### Parent (12)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -215,11 +217,12 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent/children` | parent | Parent: children list |
 | ✅ | `/parent/consent` | parent | Consents: every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it |
 | ✅ | `/parent/devices` | parent | Parent: trusted devices for child sign-in |
+| ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson), and the open classes of their educators |
 | ✅ | `/parent/reports` | parent | Parent reports: view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links |
 | ✅ | `/parent/tutors` | parent | Find a tutor: match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings |
 | ✅ | `/parent/wellbeing` | parent | Wellbeing settings: daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over |
 
-### Teacher and EdNet (21)
+### Teacher and EdNet (24)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -232,6 +235,9 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/teach/classes` | teacher | Teacher classes: classes with learner counts and join codes; create a class |
 | ✅ | `/teach/collections` | teacher | Collections: named lists of resources (worksheets, lesson plans, shared resources) for a unit or a class, up to 50 each |
 | ✅ | `/teach/connect` | teacher | Communities: subject and regional groups for educators; start a thread or reply |
+| ✅ | `/teach/etutor` | teacher, tutor | The educator’s eTutor hub: registration links to share with students and families (optionally pointing to a plan or one of your classes), the students who joined through them, your direct eTutoring classes (monthly price for a set number of live lessons), and eTutor earnings |
+| ✅ | `/teach/etutor/classroom` | teacher, tutor | The live classroom for eTutor classes: for each direct eTutoring class, the lessons it promises this month against those scheduled and delivered, a form to schedule the month's lessons (never more than the class promises), and the month's lessons to open, start and complete |
+| ✅ | `/teach/etutor/lesson` | teacher, tutor | A live eTutoring lesson: start it (learners can then join the room from IQSkool), open the room, mark attendance (present, late, absent — learners who joined from IQSkool are marked present by default), and complete it with notes and homework for the families, or cancel it with a reason |
 | ✅ | `/teach/events` | teacher | Events: upcoming webinars and meet-ups for educators; register or cancel |
 | ✅ | `/teach/gradebook` | teacher | Gradebook: learners × assignments with each best score and an average; download as CSV (?class=&export=csv) |
 | ✅ | `/teach/growth` | teacher | My growth: CPD hours (all time and this year, recent activity), certificates, time saved by IQSkool tools, and development goals from appraisal |
@@ -345,7 +351,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/finance/affiliates` | finance | Affiliates: partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid |
 | ✅ | `/finance/invoices` | finance | School invoices: invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error |
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
-| ✅ | `/finance/payouts` | finance | Finance: tutor payouts: calculate monthly royalties and review pending payouts |
+| ✅ | `/finance/payouts` | finance | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, and review pending payouts |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |
 | ◐ | `/game-manager` | game-manager | Games and competitions overview |
 | ◐ | `/game-manager/contests` | game-manager | Contests |

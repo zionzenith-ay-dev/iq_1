@@ -56,14 +56,15 @@ function billing_plan_codes(): array
 }
 
 /**
- * Build the invoice lines for an item. $item: type (plan|course|resource|tutoring), code/slug/booking, months, learners (list).
+ * Build the invoice lines for an item. $item: type (plan|course|resource|tutoring|etutoring), code/slug/booking, months, learners (list).
+ * For etutoring, booking is the waiting en_etutor_subscriptions id (its term was chosen when the place was asked for).
  * @return array{ok:bool, error?:string, lines?:list<array>, total?:int, title?:string}
  */
 function billing_quote(array $user, array $item): array
 {
     $type = (string) ($item['type'] ?? '');
     $months = (int) ($item['months'] ?? 3);
-    if ($type !== 'tutoring' && !in_array($months, billing_terms(), true)) {
+    if (!in_array($type, ['tutoring', 'etutoring'], true) && !in_array($months, billing_terms(), true)) {
         return ['ok' => false, 'error' => t('billing.bad_term')];
     }
     $learners = array_values(array_unique(array_filter((array) ($item['learners'] ?? []), 'is_string')));
@@ -134,6 +135,14 @@ function billing_quote(array $user, array $item): array
             $title = t('billing.tutoring_line', ['tutor' => $tutor['display_name'] ?? '', 'exam' => strtoupper((string) $b['exam_code']), 'months' => $b['tenure_months']]);
             $lines = [['description' => $title, 'price_id' => null, 'quantity' => 1, 'unit' => (int) $b['total_minor'], 'item_type' => 'tutoring',
                        'item_ref' => $b['id'], 'learner_id' => $b['learner_id'], 'term_months' => (int) $b['tenure_months']]];
+            break;
+        case 'etutoring':
+            $line = etutor_quote_line($user, (string) ($item['booking'] ?? ''));
+            if ($line === null) {
+                return ['ok' => false, 'error' => t('billing.not_for_sale')];
+            }
+            $title = $line['description'];
+            $lines = [$line];
             break;
         default:
             return ['ok' => false, 'error' => t('billing.not_for_sale')];
@@ -378,8 +387,9 @@ function billing_fulfil_line(array $invoice, array $line): array
             }
             return [$amount, 0];
         case 'plan':
-            if ($line['learner_id'] === null) {
-                return [$amount, 0];   // bulk plan header line; the child lines carry the access
+            if ($line['learner_id'] === null) {   // bulk plan header line; the child lines carry the access
+                $referral = etutor_referral_share($invoice, $line);
+                return [$amount - $referral, $referral];
             }
             $product = db_one('SELECT code, name, tier, features FROM cat_products WHERE code = ?', [$line['item_ref']]);
             $features = json_decode((string) $product['features'], true) ?: [];
@@ -405,7 +415,8 @@ function billing_fulfil_line(array $invoice, array $line): array
             if ($line['price_id'] !== null) {
                 db_exec('INSERT INTO bil_subscription_items (id, subscription_id, price_id, quantity, learner_id) VALUES (?, ?, ?, 1, ?)', [uuid7(), $subId, $line['price_id'], $line['learner_id']]);
             }
-            return [$amount, 0];
+            $referral = etutor_referral_share($invoice, $line);   // an educator's eTutor link brought this family
+            return [$amount - $referral, $referral];
         case 'course':
             $c = cpd_course((string) $line['item_ref']);
             $current = db_one('SELECT MAX(expires_at) AS e FROM bil_entitlements WHERE educator_id = ? AND feature = ? AND expires_at > ?', [$invoice['buyer_user_id'], 'course:' . $line['item_ref'], $now]);
@@ -427,6 +438,8 @@ function billing_fulfil_line(array $invoice, array $line): array
             return [$amount, 0];
         case 'tutoring':
             return marketplace_activate_booking((string) $line['item_ref'], $invoice);
+        case 'etutoring':
+            return etutor_activate_subscription((string) $line['item_ref'], $invoice);
     }
     return [$amount, 0];
 }

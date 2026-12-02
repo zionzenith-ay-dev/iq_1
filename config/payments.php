@@ -45,6 +45,14 @@ return [
     'tutoring_fee_bps' => ['platinum' => 1500, 'gold' => 2000, 'silver' => 2500],
     'tutoring_rate_min_minor' => 1000000,          // ₦10,000 per month
     'tutoring_rate_max_minor' => 15000000,         // ₦150,000 per month
+    // eTutor (EdNet): an educator's own students. Direct eTutoring classes pay the educator for the lessons delivered
+    // each month, less the platform fee; plans bought through an educator's link earn a referral share (D-22 to confirm).
+    'etutor_fee_bps' => 1500,                       // 15% platform fee on direct eTutoring
+    'etutor_referral_bps' => 1000,                  // 10% of plans bought within the window through an educator's link
+    'etutor_referral_days' => 365,                  // referral window from the family's sign-up through the link
+    'etutor_price_min_minor' => 300000,             // ₦3,000 per month
+    'etutor_price_max_minor' => 20000000,           // ₦200,000 per month
+    'etutor_months' => [1, 3, 6],                   // terms a family can prepay
     // Royalties for tutor-created StudyMate subjects: tutor share of the usage-weighted plan revenue.
     'royalty_share_bps' => ['platinum' => 5000, 'gold' => 4000, 'silver' => 3000],
     // Authors' share of sales of the Resource Hub eBooks and workbooks they wrote (proposal; decision D-17).

@@ -40,9 +40,12 @@ Seven modules, from the content plan in [content-tracker.md](./content-tracker.m
 
 **6. EdNet (teachers, parents and school leaders)**
 - **Features:** CPD courses, certificates, appraisal, planner, gradebook, communities, mentoring, jobs.
+  - **eTutor:** registration links that onboard an educator's own students onto any plan, with a referral share.
+  - **Direct eTutoring classes:** a monthly price for a set number of live lessons.
+  - **Live classroom:** lessons per month promised, scheduled and delivered; attendance; homework; paid for lessons delivered.
 - **Scope:** 20 adult courses, 68 modules.
 - **Done:** 17 courses (all their modules), 204 quiz questions.
-- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library.
+- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library. For eTutor: a built-in video room instead of external meeting links (with the realtime server), automatic credits for lessons not delivered (D-22), and payout transfers.
 
 **7. Resource Hub**
 - **Features:** eBooks, workbooks, recommended software, partner picks (adults only).

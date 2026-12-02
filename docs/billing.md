@@ -99,6 +99,16 @@ Term revenue booked and recognised monthly over the term, **term renewal rate** 
 - **Ledger:** tutoring payments split into `revenue:sales` (fee) and `payable:tutors`.
 - **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout method (Paystack Transfers recommended) and tutor KYC.
 
+## 9d. eTutor (EdNet, step 2.4)
+
+- **Referral share:** an account that signed up (or first joined) through an educator's eTutor link is that educator's referral (`en_etutor_referrals`, first link wins). Plans that account buys within `payments.etutor_referral_days` (365) earn the educator `payments.etutor_referral_bps` (10%) of the line. It is booked as a pending payout (source `referral`), and the ledger moves that share from `revenue:sales` to `payable:tutors`.
+- **Direct eTutoring:** an educator's class has a monthly price, lessons a month and a class size. Families prepay 1, 3 or 6 months through checkout type `etutoring` (invoice line `item_type = etutoring`, `item_ref` = the waiting `en_etutor_subscriptions` row). On payment the platform fee (`payments.etutor_fee_bps`, 15%) is revenue and the rest is `payable:tutors`.
+- **Monthly payouts for lessons delivered:** `scripts/etutor-payouts.php` (cron on the 1st, or Finance → Payouts) pays, for each place covering the month: monthly share × lessons delivered ÷ lessons promised, capped at the full share (payout source `etutoring`).
+  - **Shortfalls:** whatever was not delivered is logged as `billing.refund_due` for finance. The run is safe to repeat.
+  - **End of term:** places past their end date are marked ended.
+- **Limits:** prices from `payments.etutor_price_min_minor` (₦3,000) to `payments.etutor_price_max_minor` (₦200,000) a month; up to 20 lessons a month and 50 students a class.
+- **Decision needed:** D-22, covering the fee, the referral share, and whether undelivered lessons are refunded or credited.
+
 ## 10. Tests required
 
 Built and passing (`scripts/auth-smoke.php`, `tests/Feature/BillingRulesTest.php`): paid, failed, repeated confirmation (no double grant), invalid webhook signature, ledger balances, renewal extends the end date, course booking with access end date, Resource Hub one-off purchase, plan gates by tier, tutoring booking → payouts, royalties. Still to write (with the work in the [Build map](#build-map)): refund and credit note, renewal reminder timing, affiliate conversion reversal, access returning to Free at the end date, a higher plan bought mid-term running alongside the old one, Family child limit, school seat reassignment, VAT on the invoice.
@@ -131,3 +141,4 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-20 | Resource Hub library grants and affiliate commissions | ✅ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` · `includes/affiliate_functions.php` |
 | BL-21 | Tutor payouts through Paystack Transfers with KYC (D-18) | ☐ | 4.1 | `includes/marketplace_functions.php` |
 | BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) — built: Stripe adapter and webhook; left: non-NGN price book | ◐ | 3.5 | `includes/payments/stripe_functions.php` · `public/webhooks/stripe.php` |
+| BL-23 | eTutor: referral share on plans bought through an educator's link; direct eTutoring classes prepaid 1, 3 or 6 months; monthly payouts for lessons delivered, shortfalls listed as refunds due (D-22) | ✅ | 2.4 | `includes/etutor_functions.php` · `scripts/etutor-payouts.php` · `public/handlers/etutor-payouts-run.php` |

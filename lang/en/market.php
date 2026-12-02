@@ -45,7 +45,7 @@ return [
     // students and earnings
     'students_title' => 'Your learners', 'no_students' => 'No active learners yet.', 'learner' => 'Learner', 'guardian' => 'Parent', 'period' => 'Period', 'ends' => 'Ends {date}',
     'earnings_title' => 'Earnings', 'earnings_lead' => 'Tutoring is paid monthly over the booking; royalties are calculated monthly from learners’ use of your subjects.',
-    'source' => 'Source', 'sources' => ['booking' => 'Live tutoring', 'royalty' => 'Subject royalty', 'adjustment' => 'Adjustment'], 'amount' => 'Amount',
+    'source' => 'Source', 'sources' => ['booking' => 'Live tutoring', 'royalty' => 'Subject royalty', 'adjustment' => 'Adjustment', 'etutoring' => 'eTutor class', 'referral' => 'eTutor referral'], 'amount' => 'Amount',
     'payout_statuses' => ['pending' => 'Pending', 'approved' => 'Approved', 'paid' => 'Paid', 'held' => 'On hold'], 'no_earnings' => 'No earnings yet.',
     'royalties' => 'Royalty detail', 'minutes' => '{n} learner minutes', 'learners_n' => '{n} learners', 'share' => '{pct}% share',
     'finance_title' => 'Tutor payouts', 'finance_lead' => 'Run royalties for a month, then review pending payouts.', 'run' => 'Calculate royalties for {period}', 'ran' => 'Royalties calculated: {n} subjects, {amount}.',

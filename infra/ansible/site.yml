@@ -91,6 +91,7 @@
         - { name: build-content-packs, minute: "30", hour: "3" }
         - { name: weekly-parent-report, minute: "0", hour: "17", weekday: "0" }
         - { name: partition-maintenance, minute: "0", hour: "0", day: "1" }
+        - { name: etutor-payouts, minute: "15", hour: "4", day: "1" }
   handlers:
     - name: reread supervisor
       ansible.builtin.shell: supervisorctl reread && supervisorctl update

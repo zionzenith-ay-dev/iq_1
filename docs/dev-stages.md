@@ -387,7 +387,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-154 files:
+163 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -421,6 +421,15 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/200_alter_bil_invoice_lines_seat.sql` — School seat lines on invoices
 - `database/migrations/201_alter_ol_written_and_slug.sql` — Olympiad written answers and public event slugs
 - `database/migrations/202_create_ep_scheduled_mocks.sql` — National and class mock windows
+- `database/migrations/203_create_en_etutor_links.sql` — eTutor registration links educators share
+- `database/migrations/204_create_en_etutor_referrals.sql` — Which educator's link brought an account
+- `database/migrations/205_create_en_etutor_students.sql` — Learners who joined an educator through a link
+- `database/migrations/206_create_en_etutor_offers.sql` — Direct eTutoring classes: monthly price for a set number of live lessons
+- `database/migrations/207_create_en_etutor_subscriptions.sql` — Prepaid places in direct eTutoring classes
+- `database/migrations/208_create_en_etutor_lessons.sql` — Live classroom lessons of eTutoring classes
+- `database/migrations/209_create_en_etutor_attendance.sql` — Attendance in live eTutoring lessons
+- `database/migrations/210_alter_bil_invoice_lines_etutoring.sql` — eTutoring invoice lines
+- `database/migrations/211_alter_en_payouts_etutor.sql` — eTutor class and referral payouts
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1287,7 +1296,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Plan with AI, assign resource, approve report comments, verify certificate
 
-121 files:
+143 files:
 
 - `content/ednet/cpd/ai-in-the-classroom/README.md` — EdNet CPD course: Ai In The Classroom
 - `content/ednet/cpd/ai-in-the-classroom/course.json` — EdNet course content (lessons, quizzes)
@@ -1342,6 +1351,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/127_create_en_credentials.sql` — Create table en_credentials
 - `database/migrations/128_create_en_time_saved_log.sql` — Create table en_time_saved_log
 - `database/seeds/demo/ednet_events.sql` — Demo EdNet events, mentor profile and job post (never in production)
+- `database/seeds/demo/etutor_samples.sql` — Demo eTutor link and open direct eTutoring class (never in production)
 - `database/seeds/reference/credential_definitions.sql` — EdNet credentials
 - `database/seeds/reference/ednet_communities.sql` — EdNet communities by subject and region
 - `database/seeds/reference/ednet_cpd_courses.sql` — EdNet CPD courses
@@ -1349,6 +1359,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `includes/ednet_credentials_functions.php` — Certification exams, signed verifiable credentials
 - `includes/ednet_resources_functions.php` — Resource library, collections, assign to class
 - `includes/ednet_workspace_functions.php` — Planner, lesson plans, report comments, marking assist, growth
+- `includes/etutor_functions.php` — eTutor: registration links, students, direct eTutoring classes, live classroom, referral and class payouts
+- `lang/en/etutor.php` — Translations (en) — eTutor
 - `public/admin/ednet.php` — CPD courses, credentials, resource review
 - `public/api/v1/ednet/ai-lesson-plan.php` — JSON endpoint: ednet/ai-lesson-plan
 - `public/api/v1/ednet/ai-worksheet.php` — JSON endpoint: ednet/ai-worksheet
@@ -1372,11 +1384,20 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/courses/course.php` — Course overview, lessons and progress
 - `public/courses/index.php` — Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
 - `public/courses/lesson.php` — Course lesson with a three-question check
+- `public/etutor/join.php` — Join an educator through their eTutor link: sign up or sign in, choose the learner, go to the plan or class checkout
 - `public/handlers/admin-ednet-action.php` — POST handler: admin ednet action
 - `public/handlers/collection-save.php` — POST handler: collection save
 - `public/handlers/cpd-enrol.php` — POST handler: cpd enrol
 - `public/handlers/cpd-quiz-submit.php` — POST handler: cpd quiz submit
 - `public/handlers/educator-profile-save.php` — POST handler: educator profile save
+- `public/handlers/etutor-join.php` — POST handler: etutor join
+- `public/handlers/etutor-lesson-join.php` — POST handler: etutor lesson join
+- `public/handlers/etutor-lesson.php` — POST handler: etutor lesson
+- `public/handlers/etutor-link.php` — POST handler: etutor link
+- `public/handlers/etutor-offer.php` — POST handler: etutor offer
+- `public/handlers/etutor-payouts-run.php` — POST handler: etutor payouts run
+- `public/handlers/etutor-student.php` — POST handler: etutor student
+- `public/handlers/etutor-subscribe.php` — POST handler: etutor subscribe
 - `public/handlers/event-register.php` — POST handler: event register
 - `public/handlers/lesson-plan-save.php` — POST handler: lesson plan save
 - `public/handlers/planner-save.php` — POST handler: planner save
@@ -1384,9 +1405,14 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/report-comment-approve.php` — POST handler: report comment approve
 - `public/handlers/resource-assign.php` — POST handler: resource assign
 - `public/handlers/resource-contribute.php` — POST handler: resource contribute
+- `public/learn/etutoring.php` — My eTutors: live classes, this month's lessons, join a live lesson, homework
+- `public/parent/etutoring.php` — eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework
 - `public/teach/ai/worksheet.php` — AI worksheet and quiz draft
 - `public/teach/certificates.php` — My certificates and CPD hours
 - `public/teach/collections.php` — My collections
+- `public/teach/etutor/classroom.php` — Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling
+- `public/teach/etutor/index.php` — eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings
+- `public/teach/etutor/lesson.php` — A live eTutoring lesson: start, room link, attendance, notes and homework
 - `public/teach/gradebook.php` — Gradebook
 - `public/teach/growth.php` — Growth dashboard
 - `public/teach/lesson-plans.php` — Lesson plans with self-hosted AI draft
@@ -1400,16 +1426,21 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/dev/generators/cpd/c1.py` — Course content generator (reference only): cpd/c1
 - `scripts/dev/generators/cpd/c2.py` — Course content generator (reference only): cpd/c2
 - `scripts/dev/generators/cpd/c3.py` — Course content generator (reference only): cpd/c3
+- `scripts/etutor-payouts.php` — Monthly eTutor class payouts for lessons delivered (cron on the 1st)
 - `templates/emails/certificate-issued.php` — Email template: certificate-issued
+- `templates/partials/etutor-learner.php` — One learner's eTutoring: educators, classes, this month's lessons, join a live lesson, open classes
 - `tests/E2E/ednet-lesson-plan.spec.js` — Playwright journey: ednet-lesson-plan
+- `tests/E2E/etutor-class.spec.js` — Playwright journey: etutor-class
 - `tests/Feature/Api/Api_V1_EdnetApiTest.php` — Feature tests for public/api/v1/ednet/*
 - `tests/Feature/CoursesAndCredentialsTest.php` — Course content structure and signed certificate checks
 - `tests/Feature/Pages/CertificatePageTest.php` — Feature test for /certificate
+- `tests/Feature/Pages/Etutor_JoinPageTest.php` — Feature test for etutor/join
 - `tests/Feature/Pages/VerifyCertificatePageTest.php` — Feature test for /verify-certificate
 - `tests/Unit/EdnetCpdFunctionsTest.php` — Unit tests for includes/ednet_cpd_functions.php
 - `tests/Unit/EdnetCredentialsFunctionsTest.php` — Unit tests for includes/ednet_credentials_functions.php
 - `tests/Unit/EdnetResourcesFunctionsTest.php` — Unit tests for includes/ednet_resources_functions.php
 - `tests/Unit/EdnetWorkspaceFunctionsTest.php` — Unit tests for includes/ednet_workspace_functions.php
+- `tests/Unit/EtutorFunctionsTest.php` — Unit tests for eTutor: codes, months, link checks
 
 ## Step 2.5 — Schools at scale and bulk plans
 

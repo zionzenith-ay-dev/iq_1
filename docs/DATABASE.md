@@ -852,6 +852,23 @@ CREATE TABLE mg_quest_progress (
 Adult educator data only. Appraisal tables belong to the **school tenant** (`org_id`); CPD records, credentials and portfolio belong to the **educator** and stay with them when they change schools.
 
 ```sql
+-- eTutor (migrations 203–211): an educator's own students and live classes (CLIENT_REQUIREMENTS.md FR-EN-15–17)
+CREATE TABLE en_etutor_links (id UUID PRIMARY KEY, educator_user_id UUID, code CHAR(10) UNIQUE,   -- /etutor/join?code=…
+  label, plan_code NULL, offer_id NULL, max_uses NULL, uses INT, expires_at NULL, active TINYINT(1));
+CREATE TABLE en_etutor_referrals (user_id UUID PRIMARY KEY, link_id UUID, educator_user_id UUID);  -- first link wins
+CREATE TABLE en_etutor_students (educator_user_id UUID, learner_id UUID, link_id NULL, joined_by_user_id UUID,
+  status VARCHAR(10), PRIMARY KEY (educator_user_id, learner_id));   -- active gives the educator the 'tutor' relation (authz)
+CREATE TABLE en_etutor_offers (id UUID PRIMARY KEY, educator_user_id UUID, title, subject, level_code, description NULL,
+  lessons_per_month TINYINT, lesson_minutes SMALLINT, monthly_price_minor BIGINT, max_students SMALLINT, room_url NULL,
+  status VARCHAR(10));                                  -- draft, open, closed
+CREATE TABLE en_etutor_subscriptions (id UUID PRIMARY KEY, offer_id UUID, educator_user_id UUID, learner_id UUID,
+  payer_user_id UUID, org_id NULL, months TINYINT, lessons_per_month TINYINT, monthly_price_minor, total_minor,
+  platform_fee_bps INT, status VARCHAR(16), invoice_id NULL, starts_on DATE NULL, ends_on DATE NULL);  -- pending_payment, active, ended, cancelled
+CREATE TABLE en_etutor_lessons (id UUID PRIMARY KEY, offer_id UUID, educator_user_id UUID, starts_at DATETIME(3), minutes,
+  topic, room_url NULL, status VARCHAR(10), started_at NULL, ended_at NULL, notes NULL, homework NULL, cancel_reason NULL);  -- scheduled, live, completed, cancelled
+CREATE TABLE en_etutor_attendance (lesson_id UUID, learner_id UUID, status NULL, joined_at NULL, PRIMARY KEY (lesson_id, learner_id));  -- present, late, absent
+-- bil_invoice_lines.item_type gains 'etutoring' (210); en_payouts.source_type gains 'etutoring' and 'referral' (211)
+
 CREATE TABLE en_tutor_sessions (                       -- migration 186: live sessions inside an active en_bookings row
   id UUID PRIMARY KEY, booking_id UUID, tutor_user_id UUID, learner_id UUID,
   starts_at DATETIME(3),                                -- UTC; entered and shown in Africa/Lagos

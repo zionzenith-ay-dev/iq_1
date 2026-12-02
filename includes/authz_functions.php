@@ -49,6 +49,9 @@ function authz_relation(array $user, string $learnerId): ?string
     if (db_one("SELECT 1 AS x FROM en_bookings WHERE learner_id = ? AND tutor_user_id = ? AND status = 'active'", [$learnerId, $user['id'] ?? '']) !== null) {
         return 'tutor';
     }
+    if (db_one("SELECT 1 AS x FROM en_etutor_students WHERE learner_id = ? AND educator_user_id = ? AND status = 'active'", [$learnerId, $user['id'] ?? '']) !== null) {
+        return 'tutor';   // an eTutor whose link the family used (docs/CLIENT_REQUIREMENTS.md FR-EN-15–17)
+    }
     return null;
 }
 

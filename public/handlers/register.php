@@ -24,6 +24,10 @@ $result = auth_register($_POST);
 if (!$result['ok']) {
     form_fail('register', $result['errors'], $_POST, '/register' . (isset($_POST['role']) ? '?role=' . rawurlencode((string) $_POST['role']) : ''));
 }
+$etutor = (string) ($_POST['etutor'] ?? '');
+if ($etutor !== '') {
+    etutor_note_signup((string) ($_POST['email'] ?? ''), $etutor);   // sign-up through an educator's eTutor link
+}
 session_boot();
 $_SESSION['verify_email_hint'] = mb_strtolower(trim((string) ($_POST['email'] ?? '')));
 redirect('/verify-email?sent=1');
