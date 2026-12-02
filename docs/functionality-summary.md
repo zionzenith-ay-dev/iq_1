@@ -59,7 +59,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Public website | 50 | 50 | 0 | 0 | 100% | 45 | — |
 | Sign-in and consent | 13 | 13 | 0 | 0 | 100% | 13 | — |
 | Account (all adults) | 9 | 9 | 0 | 0 | 100% | 9 | — |
-| Learner dashboard | 39 | 39 | 0 | 0 | 100% | 37 | 17 |
+| Learner dashboard | 39 | 39 | 0 | 0 | 100% | 38 | 17 |
 | Parent dashboard | 16 | 16 | 0 | 0 | 100% | 16 | — |
 | Teacher dashboard | 24 | 24 | 0 | 0 | 100% | 23 | — |
 | Tutor dashboard | 8 | 8 | 0 | 0 | 100% | 7 | — |
@@ -73,7 +73,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 6 | 6 | 0 | 0 | 100% | 5 | — |
 | Admin dashboard | 14 | 14 | 0 | 0 | 100% | 14 | — |
-| **All pages** | **238** | **222** | **16** | **0** | **93%** | **210** |  |
+| **All pages** | **238** | **222** | **16** | **0** | **93%** | **211** |  |
 
 ### Form handlers, API and webhooks
 
