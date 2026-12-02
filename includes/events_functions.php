@@ -95,8 +95,12 @@ function worker_run(string $name, callable $tick, int $maxSeconds = 3600, int $i
     $stop = false;
     if (function_exists('pcntl_async_signals')) {
         pcntl_async_signals(true);
-        pcntl_signal(SIGTERM, function () use (&$stop): void { $stop = true; });
-        pcntl_signal(SIGINT, function () use (&$stop): void { $stop = true; });
+        pcntl_signal(SIGTERM, function () use (&$stop): void {
+            $stop = true;
+        });
+        pcntl_signal(SIGINT, function () use (&$stop): void {
+            $stop = true;
+        });
     }
     $until = time() + $maxSeconds;
     $errors = 0;
