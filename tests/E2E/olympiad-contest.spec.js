@@ -47,7 +47,7 @@ test('learner enters a contest, finishes it and gets a certificate', async ({ pa
 
   // The result is listed with a certificate that anyone can verify
   await page.goto('/learn/olympiad');
-  const cert = page.locator('a[href^="/verify-certificate?code=OL-"]').first();
+  const cert = page.locator('a[href^="/verify-certificate?code=OL-"]').filter({ hasText: CONTEST }).first();   // its own contest's certificate
   await expect(cert).toBeVisible();
   const href = await cert.getAttribute('href');
   await context.clearCookies();

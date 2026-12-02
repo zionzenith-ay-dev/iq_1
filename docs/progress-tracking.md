@@ -19,7 +19,7 @@
 | 9 | [remaining-work.md](./remaining-work.md) | Work that is **not engineering**: client decisions, content, legal, accounts, partners — with P0/P1/P2 priority. | Hand-written | — |
 | 10 | [launch-checklist.md](./launch-checklist.md) | What must be true before go-live. | Hand-written | — |
 | 11 | [changelog.md](./changelog.md) | What changed, release by release. | Hand-written with each change | — |
-| 12 | [PROMPT_LOG.md](./PROMPT_LOG.md) · [prompt-feedback.md](./prompt-feedback.md) | Every request made to the build team and the reply given — the history of decisions. | Hand-written with each request | — |
+| 12 | [PROMPT_LOG.md](./PROMPT_LOG.md) · [prompt-feedback.md](./prompt-feedback.md) | Every request made to the build team (log: interpretation and verification) and every reply written after it, word for word (feedback), to trace and review any output. | Log hand-written with each request; feedback rebuilt after each prompt from the session transcript | `python3 scripts/prompt-feedback-sync.py <transcript.jsonl>` |
 | 13 | [efficiency-and-qa.md](./efficiency-and-qa.md) | Duplicates and overlaps found, and what was merged or reworked. | Hand-written | — |
 | 14 | CI (`.github/workflows/ci.yml`) and the pull request | Whether the current code passes every check: tests, architecture, lint, generated docs, smoke, sign-in journeys, accessibility. | Runs on every push | — |
 

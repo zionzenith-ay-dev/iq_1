@@ -95,7 +95,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/courses/lesson` | parent, teacher, tutor, school | Course lesson: content, activity, reflection, practicum (what you did) and a three-question check |
 | ✅ | `/dev/oauth` | public | LOCAL ONLY fake identity provider for testing social sign-in without real keys |
 | ✅ | `/dev/paystack` | public | LOCAL ONLY Paystack test checkout |
-| ⬜ | `/developers` | public | Developer portal |
+| ✅ | `/developers` | public | Developer portal: how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports |
 | ✅ | `/ednet` | public | Ednet landing page |
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
@@ -103,7 +103,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
 | ✅ | `/help/article` | public | Help article |
 | ✅ | `/how-it-works` | public | How it works: the journey for learners, parents, teachers and schools |
-| ⬜ | `/leaderboard` | public | Public leaderboards (display names only) |
+| ✅ | `/leaderboard` | public | Public leaderboards: upcoming contests with links to their event pages, and the top 10 of each recent contest whose results are final |
 | ✅ | `/legal/acceptable-use` | public | Legal page |
 | ✅ | `/legal/children-privacy` | public | Legal page |
 | ✅ | `/legal/cookies` | public | Legal page |
@@ -115,7 +115,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/mindgames` | public | Mindgames landing page |
 | ✅ | `/newsletter` | public | Newsletter link page: explains the newsletter and shows a button to confirm the sign-up or to unsubscribe |
 | ✅ | `/olympiad` | public | Olympiad landing page |
-| ⬜ | `/olympiad/event` | public | Public Olympiad event (?slug=) |
+| ✅ | `/olympiad/event` | public | Public Olympiad event: what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only) |
 | ✅ | `/parent-consent` | public (token holder) | Guardian approves a teenager's self-registered account |
 | ✅ | `/parents` | public | Audience page: problems, how IQSkool helps, getting started |
 | ✅ | `/pricing` | public | Pricing |
@@ -238,7 +238,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/teach/jobs` | teacher | Jobs: vacancies from verified schools; apply with a cover note and choose which IQSkool certificates to share; follow or withdraw your applications |
 | ✅ | `/teach/lesson-plans` | teacher, tutor | Lesson plans: a structured template; start blank or from a StudyMate topic (drafted from the reviewed lesson); edit, print, share in Resources, delete |
 | ✅ | `/teach/mentoring` | teacher | Mentoring: find an educator who offers mentoring and ask them, answer requests, end or complete a mentorship (completing logs CPD hours for both) |
-| ◐ | `/teach/mocks` | teacher | Schedule class mocks |
+| ✅ | `/teach/mocks` | teacher | Class mocks: schedule a timed mock window for one of your classes (each learner sits it once in the window, from their ExamPrep page), cancel it, and see scores and readiness |
 | ✅ | `/teach/planner` | teacher | Weekly planner: Monday to Friday by period; each slot holds a subject, class, linked lesson plan and a note |
 | ✅ | `/teach/profile` | teacher | Educator profile: headline, bio, subjects, levels, years teaching, who can see it, and whether you offer mentoring |
 | ✅ | `/teach/report-comments` | teacher | Report-card comments: draft a comment for every learner from their last 90 days and class work (rule-based, from real progress — no third-party AI), edit, save and approve |
@@ -257,7 +257,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/school/billing` | school | School billing: ask for an invoice for seats (one learner for a year at the school price, paid by bank transfer, purchase-order number optional); see invoices and their status; open one to print it with the bank details |
 | ✅ | `/school/classes` | school | School classes: every active class with its teachers, learners and join code; create a class; archive one |
 | ✅ | `/school/data` | school | School data: download learners, classes and results as CSV or a OneRoster 1.1 package (&export=learners\|classes\|results\|oneroster; every export is logged); accept the data-processing agreement; manage signed webhooks for the school's systems |
-| ◐ | `/school/olympiad` | school | Olympiad teams and entries |
+| ✅ | `/school/olympiad` | school | School Olympiad: contests the school can enter; enter a team of 2 to 6 learners from your classes in the contest's age group; see teams, members and scores |
 | ✅ | `/school/reports` | school | School reports: by class (learners, active this week, assignments, completion, average best score) and by StudyMate subject (learners practising, average best score, topics mastered); download the class report as CSV (&export=csv) |
 | ✅ | `/school/roster-import` | school | CSV roster import: upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each |
 | ✅ | `/school/seats` | school | Seats: seats bought (per invoice and period), how many are free, and every learner in the school's classes; tick learners to give them a seat (the school plan until the seat's period ends) or to free their seat |
@@ -297,10 +297,10 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 
 | | URL | Who | What it is for |
 |---|---|---|---|
-| ◐ | `/judge` | judge | Judge home: assigned contests and deadlines |
-| ◐ | `/judge/appeals` | judge | Appeals |
-| ◐ | `/judge/marking` | judge | Marking with rubric |
-| ◐ | `/judge/papers` | judge | Assigned papers (anonymised) |
+| ✅ | `/judge` | judge | Judge home: contests you judge, with your role, deadlines and what is waiting (unmarked written answers, integrity flags, appeals) |
+| ✅ | `/judge/appeals` | judge | Appeals: parents' appeals against published results, by paper code; the head judge upholds (optionally with new points for the appealed problem; score and ranks recomputed) or rejects, with a note the parent sees |
+| ✅ | `/judge/marking` | judge | Marking: one paper by code: auto-marked answers for reference, each written answer with its rubric, other judges' marks and your mark (halves allowed) with a comment; integrity flags with clear / warn / disqualify |
+| ✅ | `/judge/papers` | judge | Papers: finished papers by code only (never names), written answers marked by you and by anyone, integrity flags to review; the head judge publishes results once everything is marked and reviewed |
 
 ### Sponsor (4)
 
@@ -335,12 +335,12 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/resource-hub` | admin | Resource Hub catalogue: items, safety and privacy review, licence keys |
 | ✅ | `/admin/ui` | admin | Design-system gallery: tokens, every component, and the same learner sample in each of the four age-band themes |
 | ✅ | `/admin/users` | admin | Users and staff roles: search, lock/unlock, grant or remove staff roles |
-| ◐ | `/exam-manager` | exam-manager | ExamPrep overview: exams, item bank health, results |
-| ◐ | `/exam-manager/blueprints` | exam-manager | Mock blueprints |
-| ◐ | `/exam-manager/exams` | exam-manager | Exams (WAEC, NECO, JAMB, BECE, IGCSE…) |
-| ◐ | `/exam-manager/item-bank` | exam-manager | Exam item bank |
-| ◐ | `/exam-manager/mocks` | exam-manager | Scheduled national mocks |
-| ◐ | `/exam-manager/results` | exam-manager | Results and item analysis |
+| ✅ | `/exam-manager` | exam-manager | ExamPrep console home: exams offered and mock-ready, questions in the bank, sittings and the average score in the last 30 days, items flagged too hard or too easy, and upcoming national mocks |
+| ✅ | `/exam-manager/blueprints` | exam-manager | Mock blueprints: for each exam with prepared subjects, how many questions per subject (0 leaves it out; capped by the reviewed pool) and the time allowed; or go back to the default (10 per subject, a minute each) |
+| ✅ | `/exam-manager/exams` | exam-manager | Exams: every exam with its level, prepared subjects, question pool, blueprint and recent sittings; edit the public format and candidates line, CBT or paper, and whether it is offered |
+| ✅ | `/exam-manager/item-bank` | exam-manager | Item bank: the reviewed questions behind an exam's mocks, by subject and topic, with attempts and share correct from mock sittings (too hard or too easy are marked) |
+| ✅ | `/exam-manager/mocks` | exam-manager | National mocks: schedule a mock window for an exam (every learner preparing for it can sit it once in the window), cancel one, and see sittings, average and readiness spread |
+| ✅ | `/exam-manager/results` | exam-manager | Results: per exam, sittings, learners, average, readiness spread and predictions; item analysis (attempts and share correct per question, flagging those too hard or too easy) for one exam or all |
 | ✅ | `/finance` | finance | Finance home: cash in, monthly plan revenue, failed payments, refunds, plans ending soon |
 | ✅ | `/finance/affiliates` | finance | Affiliates: partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid |
 | ✅ | `/finance/invoices` | finance | School invoices: invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error |

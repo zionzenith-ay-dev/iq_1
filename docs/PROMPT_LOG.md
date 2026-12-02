@@ -316,6 +316,40 @@
 
 ---
 
+#### PL-026 — Batch 4 of Stage 3; full replies in the prompt feedback
+
+**Prompt (verbatim):**
+
+> continue with batch 4
+>
+> Ensure that the prompt feedback is exactly all the output you write after any prompt has been completed - not the summary, This is to be able to trace and review all outputs to fix any issue or error or upgrade the saas subsequently
+
+**Interpretation and assumptions**
+- Batch 4 of Stage 3 = the ExamPrep console (6 pages), class mocks, Olympiad judging (4 pages), appeals, school teams, public leaderboards, event pages, the leaderboard API and the developer portal, with migrations 102, 105, 138–143 and new 201–202.
+- "Prompt feedback is exactly all the output" = `docs/prompt-feedback.md` now holds, for every prompt, every reply written after it, word for word (not a summary), each labelled with what started that turn (the prompt, a CI notice, a restart or a continuation). It is rebuilt from the session transcript by `scripts/prompt-feedback-sync.py`, which also redacts email addresses. The reply to this prompt is added the same way.
+- Written Olympiad answers are marked by judges who see paper codes, never names; several judges' marks are averaged; the head judge publishes once every answer is marked and every flag reviewed. Parents can appeal for 14 days.
+- Public leaderboards show first names only (no surnames, schools or photos). Sponsor links appear only to signed-in adults (SG-09).
+- Score predictions weight the last three mocks 3:2:1 and are shown as a guide, never a promise.
+
+**Verification:** PHPUnit 758; smoke 75 URLs; 31 journey sections (plus a new check that no page crashed during the run); Playwright 15 passed; accessibility; architecture, lint and every generated-doc check.
+
+#### PL-025 — Build Stage 3 of the ideal file set
+
+**Prompt (verbatim):**
+
+> now build stage 3 from the ideal file set
+> now write all the remaining  backend function files,
+> Exam-manager pages , Infrastructure and deployment , Judge pages , Parent pages , School and club pages , Teacher pages
+> configuration, databases, form handlers, Finance pages
+> and frontend assets as well as parent and public pages
+
+**Interpretation and assumptions**
+- Built in five batches, each tested and pushed: (1) parent pages, offline sync, school classes and staff, migrations and jobs; (2) teacher workspace and EdNet connect; (3) school billing and seats, finance invoices and affiliates, Flutterwave and Stripe, partner webhooks and OneRoster; (4) exam manager, judge and public Olympiad and developer pages (PL-026); (5) front-end assets, the remaining migrations, configuration and infrastructure.
+- School seats are bought on an invoice paid by bank transfer (purchase orders allowed); finance records the transfer, which opens the seats. Only verified schools can buy seats.
+- Outbound webhooks refuse private, loopback and reserved addresses and pin the connection to the checked address.
+
+**Verification:** each batch ran PHPUnit, smoke, the journeys, Playwright, the accessibility check, architecture, lint and the generated-doc checks before pushing.
+
 #### PL-024 — Use iqskool.com for the domain and every email address
 
 **Prompt:** Note that this site will have its domain as iqskool.com and the email and all references should use this not any other domain

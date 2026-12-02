@@ -4,6 +4,22 @@ declare(strict_types=1);
 
 return [
     'prelaunch' => 'IQSkool launches in Nigeria in April 2027. Pilot schools and families are joining now.',
+    'developers' => [
+        'meta' => ['title' => 'Developers | IQSkool', 'description' => 'Connect apps and school systems to IQSkool: app tokens, endpoints, signed webhooks and OneRoster.'],
+        'title' => 'Build with IQSkool', 'lead' => 'Connect your app or your school’s systems to IQSkool. Children’s data stays protected: tokens are for adults, and payloads carry ids, not names.',
+        'tokens_title' => 'App tokens', 'tokens_text' => 'Parents, teachers and school staff create app tokens on their Account page. A token is shown once, stored hashed, expires (30, 90 or 365 days) and can be revoked at any time. Children never get tokens.',
+        'scopes' => 'Scopes:', 'endpoints_title' => 'Endpoints available now', 'th_endpoint' => 'Endpoint', 'th_auth' => 'Access', 'th_what' => 'What it does',
+        'public' => 'Public', 'session_school' => 'School administrator (signed in)', 'session_learner' => 'Learner app (signed in)',
+        'ep_notifications' => 'Your notifications, newest first.', 'ep_leaderboard' => 'A contest’s leaderboard once results are final (first names only).',
+        'ep_seats' => 'Seats bought, in use and free, and which learners hold one.', 'ep_quotes' => 'Ask for an invoice for school seats.',
+        'ep_packs' => 'Signed offline content packs for the learner’s level.', 'ep_sync' => 'Send answers given offline; safe to retry.',
+        'errors_title' => 'Errors and limits', 'errors_text' => 'Errors use problem+json (RFC 9457) with a stable code in "title". Requests are rate limited per token or address; a 429 means wait and try again. Writes are safe to retry.',
+        'webhooks_title' => 'Webhooks', 'webhooks_text' => 'School administrators add webhooks on their Data page. Each delivery is a POST with the event as JSON and an X-IQS-Signature header: an HMAC-SHA256 of "timestamp.body" with your signing secret. Failed deliveries are retried for about 15 hours.',
+        'events' => 'Events:', 'oneroster_title' => 'OneRoster', 'oneroster_text' => 'School administrators can download their classes, users and enrolments as a OneRoster 1.1 CSV package from the Data page, for their school information system.',
+        'principles_title' => 'Our rules for integrations',
+        'principles' => ['No advertising or tracking through the API, ever.', 'Children’s names and contact details are never sent in webhooks.', 'Every export is logged with who made it.', 'Tokens are for adults and can be revoked at any time.'],
+        'contact' => 'Building something for schools? Write to',
+    ],
     'home' => [
         'meta' => ['title' => 'IQSkool — learn, practise, compete and teach better', 'description' => 'One safe account for learners aged 5–18 and their educators: StudyMate, TechKids, ExamPrep, MindGames, Olympiad, EdNet and the Resource Hub.'],
         'hero' => ['eyebrow' => 'For learners aged 5–18 in Nigeria, Africa and the diaspora',

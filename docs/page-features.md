@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**244 pages:** 207 ✅ built · 28 ◐ working shell (tools coming) · 9 ⬜ placeholder.
+**244 pages:** 222 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -50,7 +50,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/courses/lesson` | ✅ | Course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection, practicum (what you did) and a three-question check | parent, teacher, tutor, school | dashboard | field | `/handlers/cpd-quiz-submit`, `/handlers/practicum-submit` | 2.4 |
 | `/dev/oauth` | ✅ | LOCAL ONLY fake identity provider (/dev/oauth) for testing social sign-in without real keys. Enabled only when APP_ENV=local and AUTH_DEVMOCK=1; otherwise 404. Returns a signed, 2-minute code to the callback | public | sign-in | field | — | 0.7 |
 | `/dev/paystack` | ✅ | LOCAL ONLY Paystack test checkout (/dev/paystack?reference=…). Used when no PAYSTACK_SECRET is set and APP_ENV=local: records a success or failure for the reference, then returns to /checkout/return like Paystack does. 404 everywhere else | public | sign-in | — | — | 0.9 |
-| `/developers` | ⬜ | Developer portal | public | own | — | — | 3.5 |
+| `/developers` | ✅ | Developer portal (/developers): how apps and school systems connect to IQSkool: app tokens and scopes, the endpoints available today, errors and limits, signed webhooks (with a verification example) and OneRoster exports. Generated from the code where possible (scopes, events) | public | public | checklist | — | 3.5 |
 | `/ednet` | ✅ | Ednet landing page (/ednet) | public | public | module-landing | — | 0.6 |
 | `/examprep` | ✅ | ExamPrep landing page (/examprep) with the exams covered | public | public | empty-state, module-landing, section-head | — | 0.6 |
 | `/examprep/exam` | ✅ | Public exam page (/examprep/exam?slug=): format, candidates, level, how ExamPrep helps | public | public | breadcrumbs, cta, feature-grid, section-head | — | 0.6 |
@@ -58,7 +58,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/help` | ✅ | Help centre (/help): articles by category from lang/en/help.php | public | public | — | — | 0.6 |
 | `/help/article` | ✅ | Help article (/help/article?slug=) | public | public | breadcrumbs, report-concern | — | 0.6 |
 | `/how-it-works` | ✅ | How it works (/how-it-works): the journey for learners, parents, teachers and schools | public | public | cta, steps | — | 0.6 |
-| `/leaderboard` | ⬜ | Public leaderboards (display names only) | public | own | — | — | 3.1 |
+| `/leaderboard` | ✅ | Public leaderboards (/leaderboard): upcoming contests with links to their event pages, and the top 10 of each recent contest whose results are final. First names only (never surnames, schools or photos) | public | public | cta, leaderboard | — | 3.1 |
 | `/legal/acceptable-use` | ✅ | Legal page (/legal/acceptable-use). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/children-privacy` | ✅ | Legal page (/legal/children-privacy). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/cookies` | ✅ | Legal page (/legal/cookies). DRAFT pending legal review | public | public | — | — | 0.6 |
@@ -70,7 +70,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/mindgames` | ✅ | Mindgames landing page (/mindgames) | public | public | module-landing | — | 0.6 |
 | `/newsletter` | ✅ | Newsletter link page (/newsletter?token=): explains the newsletter and shows a button to confirm the sign-up or to unsubscribe. Opening the link changes nothing; only the button does (posts to /handlers/newsletter-subscribe). Without a token it shows what the newsletter is and how to join from the footer | public | public | alert, checklist, field, form-field | `/handlers/newsletter-subscribe` | 0.6 |
 | `/olympiad` | ✅ | Olympiad landing page (/olympiad). Event pages (/olympiad/event) arrive in step 3.1 | public | public | module-landing | — | 0.6 |
-| `/olympiad/event` | ⬜ | Public Olympiad event (?slug=) | public | own | — | — | 3.1 |
+| `/olympiad/event` | ✅ | Public Olympiad event (/olympiad/event?slug=): what the contest is, who it is for, when it runs, how it is marked, sponsors, and once results are final the leaderboard (first names only). Sponsor links show only to signed-in adults (SG-09) | public | public | leaderboard | — | 3.1 |
 | `/parent-consent` | ✅ | Guardian approves a teenager's self-registered account (/parent-consent?token=). Explains what IQSkool does, records consent (cns_consents, method guardian_email_link) and creates or confirms the parent account | public (token holder) | sign-in | field | `/handlers/parent-consent` | 0.7 |
 | `/parents` | ✅ | Audience page (/parents): problems, how IQSkool helps, getting started | public | public | audience, cta | — | 0.6 |
 | `/pricing` | ✅ | Pricing (/pricing). Individual plans (Pro, Elite, Genius per learner) and bulk plans (Family, Family Plus, Teacher Pro, School) read from the price book (cat_prices) — never hard-coded. Tenure toggle: monthly / 6 / 12 months | public | public | cta, empty-state, faq, price-card, section-head | — | 0.6 |
@@ -115,7 +115,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 |---|---|---|---|---|---|---|---|
 | `/learn` | ✅ | Learner home (/learn): plan, streak and this week's minutes, continue where you left off, StudyMate subjects with mastery, TechKids courses and upcoming live tutoring sessions | learner | dashboard | report-concern | — | 1.4 |
 | `/learn/assignments` | ✅ | Assignments (/learn/assignments): work teachers have set for the learner's classes, with due dates, best score and completion | learner | dashboard | — | — | 1.4 |
-| `/learn/examprep` | ✅ | ExamPrep hub (/learn/examprep): exams for the learner's level first, whether a mock is ready for each, and the last score | learner | dashboard | — | — | 2.1 |
+| `/learn/examprep` | ✅ | ExamPrep hub (/learn/examprep): exams for the learner's level first, whether a mock is ready for each, and the last score | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
 | `/learn/examprep/cbt` | ✅ | CBT simulator (/learn/examprep/cbt?session=&q=): one question at a time with a question navigator, flags and a countdown to the server deadline. Every move saves the answer; time running out marks the mock with what was saved. Works without JavaScript (the countdown is the only enhancement) | learner | dashboard | — | `/handlers/examprep-cbt-save` | 2.1 |
 | `/learn/examprep/mocks` | ✅ | ExamPrep mocks for one exam (/learn/examprep/mocks?exam=): what the mock contains, the rules, start or resume, and past sittings with their reports | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
 | `/learn/examprep/report` | ✅ | Mock report (/learn/examprep/report?session=): score, time used, readiness, results by subject, topics to revise (links to their lessons) and every question with the right answer and explanation | learner | dashboard | — | — | 2.1 |
@@ -166,7 +166,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parent/ai` | ✅ | AI study helper (/parent/ai): for each child aged 12–17, whether the helper may answer their questions and how much they used it in the last 30 days. The switch posts to /handlers/parent-ai-helper (records or withdraws the ai_helper consent). Younger children only get teacher-written hints | parent | dashboard | — | `/handlers/parent-ai-helper` | 2.3 |
 | `/parent/approvals` | ✅ | Approvals (/parent/approvals): classes that added the parent's child and wait for the parent. Approving lets the teacher see the child's progress (and records a class_link consent); declining removes the child from the class | parent | dashboard | — | `/handlers/parent-approval` | 1.5 |
 | `/parent/billing` | ✅ | Parent: plans for each child (/parent/billing): current plan and end date, buy or extend Pro / Elite / Genius for 3, 6 or 12 months, or a Family / Family Plus bundle | parent | dashboard | — | — | 0.9 |
-| `/parent/child` | ✅ | One child's progress (/parent/child?id=): plan, this week's minutes, active days, accuracy and topics mastered, then each module — StudyMate subjects, TechKids courses, ExamPrep mocks, MindGames, Olympiad, rewards. Only children linked to this parent | parent | dashboard | — | — | 1.5 |
+| `/parent/child` | ✅ | One child's progress (/parent/child?id=): plan, this week's minutes, active days, accuracy and topics mastered, then each module — StudyMate subjects, TechKids courses, ExamPrep mocks, MindGames, Olympiad, rewards. Only children linked to this parent | parent | dashboard | — | `/handlers/appeal-submit` | 1.5 |
 | `/parent/children` | ✅ | Parent: children list (/parent/children). Add a child, change PIN/pictures (also unlocks), open reports | parent | dashboard | — | `/handlers/parent-ai-helper` | 0.7 |
 | `/parent/consent` | ✅ | Consents (/parent/consent): every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it (posts to /handlers/parent-consent-revoke) | parent | dashboard | — | `/handlers/parent-consent-revoke` | 1.5 |
 | `/parent/devices` | ✅ | Parent: trusted devices for child sign-in (/parent/devices). Trust this browser, see and remove devices | parent | dashboard | field | `/handlers/device-revoke`, `/handlers/trust-device` | 0.7 |
@@ -193,7 +193,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/teach/jobs` | ✅ | Jobs (/teach/jobs, ?job=<id> to read and apply): vacancies from verified schools; apply with a cover note and choose which IQSkool certificates to share; follow or withdraw your applications. Schools post vacancies from /school/teachers | teacher | dashboard | field, form-field | `/handlers/job-apply` | 2.4 |
 | `/teach/lesson-plans` | ✅ | Lesson plans (/teach/lesson-plans?id=&view=&from=): a structured template; start blank or from a StudyMate topic (drafted from the reviewed lesson); edit, print, share in Resources, delete | teacher, tutor | dashboard | field, lesson-plan-view | `/handlers/lesson-plan-save` | 2.4 |
 | `/teach/mentoring` | ✅ | Mentoring (/teach/mentoring): find an educator who offers mentoring and ask them, answer requests, end or complete a mentorship (completing logs CPD hours for both). Offer mentoring from your profile | teacher | dashboard | field | `/handlers/mentorship-request` | 2.4 |
-| `/teach/mocks` | ◐ | Schedule class mocks | teacher | dashboard | — | — | 2.1 |
+| `/teach/mocks` | ✅ | Class mocks (/teach/mocks, ?id= for results): schedule a timed mock window for one of your classes (each learner sits it once in the window, from their ExamPrep page), cancel it, and see scores and readiness | teacher | dashboard | mock-results, mock-schedule-form | `/handlers/mock-schedule` | 2.1 |
 | `/teach/planner` | ✅ | Weekly planner (/teach/planner?week=YYYY-MM-DD): Monday to Friday by period; each slot holds a subject, class, linked lesson plan and a note. Edit a slot with ?edit=<date>:<period>. Prints as a timetable | teacher | dashboard | field | `/handlers/planner-save` | 2.4 |
 | `/teach/profile` | ✅ | Educator profile (/teach/profile): headline, bio, subjects, levels, years teaching, who can see it, and whether you offer mentoring | teacher | dashboard | field, form-field | `/handlers/educator-profile-save` | 2.4 |
 | `/teach/report-comments` | ✅ | Report-card comments (/teach/report-comments?class=&term=): draft a comment for every learner from their last 90 days and class work (rule-based, from real progress — no third-party AI), edit, save and approve. Approved comments are final for the term | teacher | dashboard | — | `/handlers/report-comment-approve` | 2.4 |
@@ -212,7 +212,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/school/billing` | ✅ | School billing (/school/billing?org=&invoice=): ask for an invoice for seats (one learner for a year at the school price, paid by bank transfer, purchase-order number optional); see invoices and their status; open one to print it with the bank details | school | dashboard | field | `/handlers/school-quote-request` | 2.5 |
 | `/school/classes` | ✅ | School classes (/school/classes?org=): every active class with its teachers, learners and join code; create a class; archive one | school | dashboard | field, tabs | `/handlers/class-create`, `/handlers/school-staff` | 1.7 |
 | `/school/data` | ✅ | School data (/school/data?org=): download learners, classes and results as CSV or a OneRoster 1.1 package (&export=learners\|classes\|results\|oneroster; every export is logged); accept the data-processing agreement; manage signed webhooks for the school's systems | school | dashboard | field, form-field | `/handlers/school-data` | — |
-| `/school/olympiad` | ◐ | Olympiad teams and entries | school | dashboard | — | — | 3.1 |
+| `/school/olympiad` | ✅ | School Olympiad (/school/olympiad?org=): contests the school can enter; enter a team of 2 to 6 learners from your classes in the contest's age group; see teams, members and scores | school | dashboard | — | `/handlers/olympiad-team` | 3.1 |
 | `/school/reports` | ✅ | School reports (/school/reports?org=): by class (learners, active this week, assignments, completion, average best score) and by StudyMate subject (learners practising, average best score, topics mastered); download the class report as CSV (&export=csv) | school | dashboard | — | — | 2.5 |
 | `/school/roster-import` | ✅ | CSV roster import (/school/roster-import?org=): upload first_name, birth_year, birth_month, class; learners are added to their classes (new classes are created) with a picture password each. After an import the page shows, once, the printable sheet of picture passwords and any lines that failed | school | dashboard | table | `/handlers/roster-import` | 1.7 |
 | `/school/seats` | ✅ | Seats (/school/seats?org=): seats bought (per invoice and period), how many are free, and every learner in the school's classes; tick learners to give them a seat (the school plan until the seat's period ends) or to free their seat | school | dashboard | — | `/handlers/seats-assign` | 2.5 |
@@ -252,10 +252,10 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/judge` | ◐ | Judge home: assigned contests and deadlines | judge | dashboard | — | — | 3.1 |
-| `/judge/appeals` | ◐ | Appeals | judge | dashboard | — | — | 3.1 |
-| `/judge/marking` | ◐ | Marking with rubric | judge | dashboard | — | — | 3.1 |
-| `/judge/papers` | ◐ | Assigned papers (anonymised) | judge | dashboard | — | — | 3.1 |
+| `/judge` | ✅ | Judge home (/judge): contests you judge, with your role, deadlines and what is waiting (unmarked written answers, integrity flags, appeals) | judge | dashboard | — | — | 3.1 |
+| `/judge/appeals` | ✅ | Appeals (/judge/appeals): parents' appeals against published results, by paper code; the head judge upholds (optionally with new points for the appealed problem; score and ranks recomputed) or rejects, with a note the parent sees | judge | dashboard | — | `/handlers/judge-mark` | 3.1 |
+| `/judge/marking` | ✅ | Marking (/judge/marking?contest=&paper=): one paper by code: auto-marked answers for reference, each written answer with its rubric, other judges' marks and your mark (halves allowed) with a comment; integrity flags with clear / warn / disqualify | judge | dashboard | — | `/handlers/judge-mark` | 3.1 |
+| `/judge/papers` | ✅ | Papers (/judge/papers?contest=): finished papers by code only (never names), written answers marked by you and by anyone, integrity flags to review; the head judge publishes results once everything is marked and reviewed | judge | dashboard | — | `/handlers/judge-mark` | 3.1 |
 
 ## Sponsor
 
@@ -290,12 +290,12 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/admin/resource-hub` | ✅ | Resource Hub catalogue (/admin/resource-hub, ?edit=…\|?new=1): items, safety and privacy review, licence keys | admin | dashboard | field | `/handlers/resource-item-review`, `/handlers/resource-item-save` | 2.7 |
 | `/admin/ui` | ✅ | Design-system gallery (/admin/ui): tokens, every component, and the same learner sample in each of the four age-band themes. Used for design review and by scripts/a11y-check.js (axe) | admin | dashboard | alert, badge, band-theme, breadcrumbs, button, card, field, form-field, level-card, modal, pagination, progress-ring, stepper, table, tabs, toast | — | 0.5 |
 | `/admin/users` | ✅ | Users and staff roles (/admin/users, ?id=… for one account): search, lock/unlock, grant or remove staff roles | admin | dashboard | field | `/handlers/admin-user-update` | 0.10 |
-| `/exam-manager` | ◐ | ExamPrep overview: exams, item bank health, results | exam-manager | dashboard | — | — | 2.1 |
-| `/exam-manager/blueprints` | ◐ | Mock blueprints | exam-manager | dashboard | — | — | 2.1 |
-| `/exam-manager/exams` | ◐ | Exams (WAEC, NECO, JAMB, BECE, IGCSE…) | exam-manager | dashboard | — | — | 2.1 |
-| `/exam-manager/item-bank` | ◐ | Exam item bank | exam-manager | dashboard | — | — | 2.1 |
-| `/exam-manager/mocks` | ◐ | Scheduled national mocks | exam-manager | dashboard | — | — | 2.1 |
-| `/exam-manager/results` | ◐ | Results and item analysis | exam-manager | dashboard | — | — | 2.1 |
+| `/exam-manager` | ✅ | ExamPrep console home (/exam-manager): exams offered and mock-ready, questions in the bank, sittings and the average score in the last 30 days, items flagged too hard or too easy, and upcoming national mocks | exam-manager | dashboard | — | — | 2.1 |
+| `/exam-manager/blueprints` | ✅ | Mock blueprints (/exam-manager/blueprints?exam=): for each exam with prepared subjects, how many questions per subject (0 leaves it out; capped by the reviewed pool) and the time allowed; or go back to the default (10 per subject, a minute each) | exam-manager | dashboard | field | `/handlers/exam-manager-save` | 2.1 |
+| `/exam-manager/exams` | ✅ | Exams (/exam-manager/exams, ?code= to edit): every exam with its level, prepared subjects, question pool, blueprint and recent sittings; edit the public format and candidates line, CBT or paper, and whether it is offered | exam-manager | dashboard | field, form-field | `/handlers/exam-manager-save` | 2.1 |
+| `/exam-manager/item-bank` | ✅ | Item bank (/exam-manager/item-bank?exam=): the reviewed questions behind an exam's mocks, by subject and topic, with attempts and share correct from mock sittings (too hard or too easy are marked). New questions are written and reviewed in the authoring studio | exam-manager | dashboard | — | — | 2.1 |
+| `/exam-manager/mocks` | ✅ | National mocks (/exam-manager/mocks, ?id= for results): schedule a mock window for an exam (every learner preparing for it can sit it once in the window), cancel one, and see sittings, average and readiness spread | exam-manager | dashboard | mock-results, mock-schedule-form | `/handlers/mock-schedule` | 2.1 |
+| `/exam-manager/results` | ✅ | Results (/exam-manager/results?days=&exam=): per exam, sittings, learners, average, readiness spread and predictions; item analysis (attempts and share correct per question, flagging those too hard or too easy) for one exam or all | exam-manager | dashboard | — | — | 2.1 |
 | `/finance` | ✅ | Finance home (/finance): cash in, monthly plan revenue, failed payments, refunds, plans ending soon | finance | dashboard | — | — | 0.10 |
 | `/finance/affiliates` | ✅ | Affiliates (/finance/affiliates, ?partner=<id> to edit): partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid | finance | dashboard | field, form-field | `/handlers/affiliate-conversions-import`, `/handlers/affiliate-partner-save` | 2.7 |
 | `/finance/invoices` | ✅ | School invoices (/finance/invoices?status=open\|paid\|void\|all): invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error. Overdue invoices are flagged | finance | dashboard | — | `/handlers/finance-invoice` | 2.5 |

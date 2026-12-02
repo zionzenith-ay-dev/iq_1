@@ -21,28 +21,28 @@
 | **Tutor pages** | 8 | 8 | 0 | 0 | 0 | 100% |
 | Account pages (all adults) | 9 | 9 | 0 | 0 | 0 | 100% |
 | Admin pages | 14 | 14 | 0 | 0 | 0 | 100% |
-| App and partner API | 153 | 6 | 0 | 147 | 0 | 4% |
+| App and partner API | 153 | 7 | 0 | 146 | 0 | 5% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
 | Back-end functions (includes) | 60 | 60 | 0 | 0 | 0 | 100% |
 | Configuration | 14 | 12 | 0 | 2 | 0 | 86% |
 | Database (generated SQL) | 6 | 3 | 0 | 3 | 0 | 50% |
-| Database migrations | 200 | 186 | 0 | 14 | 0 | 93% |
+| Database migrations | 202 | 196 | 0 | 6 | 0 | 97% |
 | Documentation | 72 | 72 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
-| Exam-manager pages | 6 | 0 | 6 | 0 | 0 | 0% |
+| Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 6 | 6 | 0 | 0 | 0 | 100% |
-| Form handlers | 135 | 132 | 0 | 3 | 0 | 98% |
+| Form handlers | 137 | 137 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 33 | 16 | 0 | 17 | 0 | 48% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
 | Infrastructure and deployment | 13 | 10 | 0 | 3 | 0 | 77% |
-| Judge pages | 4 | 0 | 4 | 0 | 0 | 0% |
+| Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Learning content | 188 | 188 | 0 | 0 | 0 | 100% |
 | Parent pages | 15 | 15 | 0 | 0 | 0 | 100% |
-| Public website | 56 | 53 | 0 | 3 | 0 | 95% |
+| Public website | 56 | 56 | 0 | 0 | 0 | 100% |
 | Repository root | 16 | 16 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
-| School and club pages | 14 | 13 | 1 | 0 | 0 | 93% |
-| Scripts and scheduled jobs | 47 | 43 | 0 | 4 | 0 | 91% |
+| School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
+| Scripts and scheduled jobs | 48 | 44 | 0 | 4 | 0 | 92% |
 | Seeds (reference and demo) | 32 | 31 | 0 | 1 | 0 | 97% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 1 | 0 | 11 | 0 | 8% |
@@ -50,12 +50,12 @@
 | Sponsor pages | 4 | 0 | 4 | 0 | 0 | 0% |
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
-| Teacher pages | 21 | 20 | 1 | 0 | 0 | 95% |
-| Templates and emails | 79 | 77 | 0 | 2 | 0 | 97% |
+| Teacher pages | 21 | 21 | 0 | 0 | 0 | 100% |
+| Templates and emails | 82 | 80 | 0 | 2 | 0 | 98% |
 | Tests | 171 | 137 | 0 | 34 | 0 | 80% |
 | Translations | 103 | 31 | 0 | 72 | 0 | 30% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1630** | **1266** | **28** | **336** | **0** | **78%** |
+| **All files** | **1638** | **1301** | **16** | **321** | **0** | **79%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -76,14 +76,14 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | **2. Quality and design system** | The remaining design-system partials and scripts, a feature test for every public and sign-in page, unit tests for the built includes, browser journeys, static analysis and code style. | 1 | 1 | — |
 | **3. Learning core to launch** | The rest of phase 1: authoring studio and skill graph, StudyMate labs and quizzes, TechKids code labs, notifications, parent overview and weekly report, offline and the Android wrapper, school home. | 1, 2 | 7 | — |
 | **4. Production operations** | Infrastructure as code, CI preview, workers and cron jobs, backups, retention, partitions and launch hardening. | 1–3 | 11 | — |
-| **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 175 | — |
-| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 11 | 7 |
+| **5. App and partner API** | API helpers and every /api/v1 and staff API endpoint with contract tests; app tokens; partner access. | 1, 4 | 174 | — |
+| **6. ExamPrep and Resource Hub** | Exam item bank and blueprints, predictions, essay feedback hooks, Resource Hub licences and affiliates. | 1–5 | 1 | — |
 | **7. Realtime and MindGames** | The realtime server, games between learners, leagues, tournaments, Q-Code Quest, word tiles and Q-Lang. | 1–5 | 23 | 6 |
 | **8. Self-hosted AI platform** | The AI gateway (guards, retrieval, prompts, metering, evals), the AI tutor and EdNet drafts — self-hosted models only. | 1–5 | 22 | 1 |
 | **9. EdNet and schools at scale** | Teacher planner, report comments, Ed-Connect, school seats and invoicing, SSO and the other EdNet v2 tools. | 1–5 | 10 | 1 |
-| **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 29 | 13 |
-| **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 75 | — |
-| **All stages** |  |  | **364** |  |
+| **10. Olympiad and code runner** | Seasons, contests, judging, appeals and the sandboxed code runner for TechKids Elite and Genius. | 1–5, 7 | 14 | 8 |
+| **11. Regional and ecosystem** | Other languages and curricula, regional prices, the creator marketplace and the rest of phase 4. | all | 74 | — |
+| **All stages** |  |  | **337** |  |
 
 <details><summary><b>Stage 2 — Quality and design system</b> · 1 files</summary>
 
@@ -125,7 +125,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 5 — App and partner API</b> · 175 files</summary>
+<details><summary><b>Stage 5 — App and partner API</b> · 174 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -264,7 +264,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `public/api/v1/olympiad/contests.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/contests |
 | `public/api/v1/olympiad/daily-challenge.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/daily-challenge |
 | `public/api/v1/olympiad/enter.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/enter |
-| `public/api/v1/olympiad/leaderboard.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/leaderboard |
 | `public/api/v1/olympiad/ratings.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/ratings |
 | `public/api/v1/olympiad/registrations.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/registrations |
 | `public/api/v1/olympiad/submissions.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/submissions |
@@ -307,21 +306,11 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 11 files</summary>
+<details><summary><b>Stage 6 — ExamPrep and Resource Hub</b> · 1 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/102_create_ep_mock_blueprints.sql` | ⬜ Placeholder | 2.1 | Create table ep_mock_blueprints |
-| `database/migrations/105_create_ep_score_predictions.sql` | ⬜ Placeholder | 2.1 | Create table ep_score_predictions |
 | `public/assets/js/cbt.js` | ⬜ Placeholder | 2.1 | CBT timer, navigator, autosave |
-| `public/exam-manager/blueprints.php` | 🟦 Shell | 2.1 | Mock blueprints |
-| `public/exam-manager/exams.php` | 🟦 Shell | 2.1 | Exams (WAEC, NECO, JAMB, BECE, IGCSE…) |
-| `public/exam-manager/index.php` | 🟦 Shell | 2.1 | ExamPrep overview: exams, item bank health, results |
-| `public/exam-manager/item-bank.php` | 🟦 Shell | 2.1 | Exam item bank |
-| `public/exam-manager/mocks.php` | 🟦 Shell | 2.1 | Scheduled national mocks |
-| `public/exam-manager/results.php` | 🟦 Shell | 2.1 | Results and item analysis |
-| `public/handlers/mock-schedule.php` | ⬜ Placeholder | 2.1 | POST handler: mock schedule |
-| `public/teach/mocks.php` | 🟦 Shell | 2.1 | Schedule class mocks |
 
 </details>
 
@@ -401,30 +390,15 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 10 — Olympiad and code runner</b> · 29 files</summary>
+<details><summary><b>Stage 10 — Olympiad and code runner</b> · 14 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/138_create_ol_teams.sql` | ⬜ Placeholder | 3.1 | Create table ol_teams |
-| `database/migrations/139_create_ol_integrity_flags.sql` | ⬜ Placeholder | 3.1 | Create table ol_integrity_flags |
-| `database/migrations/140_create_ol_judges.sql` | ⬜ Placeholder | 3.1 | Create table ol_judges |
-| `database/migrations/141_create_ol_marks.sql` | ⬜ Placeholder | 3.1 | Create table ol_marks |
-| `database/migrations/142_create_ol_appeals.sql` | ⬜ Placeholder | 3.1 | Create table ol_appeals |
-| `database/migrations/143_create_ol_sponsors.sql` | ⬜ Placeholder | 3.1 | Create table ol_sponsors |
 | `public/assets/js/contest.js` | ⬜ Placeholder | 3.1 | Live contest UI |
 | `public/game-manager/contests.php` | 🟦 Shell | 3.1 | Contests |
 | `public/game-manager/integrity.php` | 🟦 Shell | 3.1 | Fair-play and integrity review |
 | `public/game-manager/ratings.php` | 🟦 Shell | 3.1 | Ratings and leaderboards |
 | `public/game-manager/seasons.php` | 🟦 Shell | 3.1 | Olympiad seasons |
-| `public/handlers/appeal-submit.php` | ⬜ Placeholder | 3.1 | POST handler: appeal submit |
-| `public/handlers/judge-mark.php` | ⬜ Placeholder | 3.1 | POST handler: judge mark |
-| `public/judge/appeals.php` | 🟦 Shell | 3.1 | Appeals |
-| `public/judge/index.php` | 🟦 Shell | 3.1 | Judge home: assigned contests and deadlines |
-| `public/judge/marking.php` | 🟦 Shell | 3.1 | Marking with rubric |
-| `public/judge/papers.php` | 🟦 Shell | 3.1 | Assigned papers (anonymised) |
-| `public/leaderboard.php` | ⬜ Placeholder | 3.1 | Public leaderboards (display names only) |
-| `public/olympiad/event.php` | ⬜ Placeholder | 3.1 | Public Olympiad event (?slug=) |
-| `public/school/olympiad.php` | 🟦 Shell | 3.1 | Olympiad teams and entries |
 | `public/sponsor/impact.php` | 🟦 Shell | 3.1 | Impact report (aggregated, no child data) |
 | `public/sponsor/index.php` | 🟦 Shell | 3.1 | Funded seats, prizes and impact |
 | `public/sponsor/prizes.php` | 🟦 Shell | 3.1 | Olympiad prizes |
@@ -437,7 +411,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 </details>
 
-<details><summary><b>Stage 11 — Regional and ecosystem</b> · 75 files</summary>
+<details><summary><b>Stage 11 — Regional and ecosystem</b> · 74 files</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -513,7 +487,6 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 | `lang/yo/parent.php` | ⬜ Placeholder | 3.5 | Translations (yo) — parent |
 | `lang/yo/school.php` | ⬜ Placeholder | 3.5 | Translations (yo) — school |
 | `lang/yo/teach.php` | ⬜ Placeholder | 3.5 | Translations (yo) — teach |
-| `public/developers.php` | ⬜ Placeholder | 3.5 | Developer portal |
 | `tests/Feature/Pages/DevelopersPageTest.php` | ⬜ Placeholder | 3.5 | Feature test for /developers |
 | `tests/Unit/MarketplaceFunctionsTest.php` | ⬜ Placeholder | 4.x | Unit tests for includes/marketplace_functions.php |
 
@@ -523,7 +496,7 @@ Every file still needed belongs to one stage. A stage is cohesive (a reviewer ca
 
 The same files grouped by role and area (outside the learner and tutor pages): path, build step and what it is for.
 
-<details><summary><b>App and partner API</b> — 147 still needed of 153</summary>
+<details><summary><b>App and partner API</b> — 146 still needed of 153</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -636,7 +609,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | `public/api/v1/olympiad/contests.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/contests |
 | `public/api/v1/olympiad/daily-challenge.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/daily-challenge |
 | `public/api/v1/olympiad/enter.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/enter |
-| `public/api/v1/olympiad/leaderboard.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/leaderboard |
 | `public/api/v1/olympiad/ratings.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/ratings |
 | `public/api/v1/olympiad/registrations.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/registrations |
 | `public/api/v1/olympiad/submissions.php` | ⬜ Placeholder | 3.1 | JSON endpoint: olympiad/submissions |
@@ -696,47 +668,16 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Database migrations</b> — 14 still needed of 200</summary>
+<details><summary><b>Database migrations</b> — 6 still needed of 202</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
-| `database/migrations/102_create_ep_mock_blueprints.sql` | ⬜ Placeholder | 2.1 | Create table ep_mock_blueprints |
-| `database/migrations/105_create_ep_score_predictions.sql` | ⬜ Placeholder | 2.1 | Create table ep_score_predictions |
 | `database/migrations/112_create_mg_tournament_pairings.sql` | ⬜ Placeholder | 2.2 | Create table mg_tournament_pairings |
 | `database/migrations/115_create_ai_usage.sql` | ⬜ Placeholder | 2.3 | Create table ai_usage |
 | `database/migrations/116_create_ai_feedback.sql` | ⬜ Placeholder | 2.3 | Create table ai_feedback |
-| `database/migrations/138_create_ol_teams.sql` | ⬜ Placeholder | 3.1 | Create table ol_teams |
-| `database/migrations/139_create_ol_integrity_flags.sql` | ⬜ Placeholder | 3.1 | Create table ol_integrity_flags |
-| `database/migrations/140_create_ol_judges.sql` | ⬜ Placeholder | 3.1 | Create table ol_judges |
-| `database/migrations/141_create_ol_marks.sql` | ⬜ Placeholder | 3.1 | Create table ol_marks |
-| `database/migrations/142_create_ol_appeals.sql` | ⬜ Placeholder | 3.1 | Create table ol_appeals |
-| `database/migrations/143_create_ol_sponsors.sql` | ⬜ Placeholder | 3.1 | Create table ol_sponsors |
 | `database/migrations/144_create_mg_quest_worlds.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_worlds |
 | `database/migrations/145_create_mg_quest_levels.sql` | ⬜ Placeholder | 3.3 | Create table mg_quest_levels |
 | `database/migrations/147_create_mg_word_lists.sql` | ⬜ Placeholder | 3.3 | Create table mg_word_lists |
-
-</details>
-
-<details><summary><b>Exam-manager pages</b> — 6 still needed of 6</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/exam-manager/blueprints.php` | 🟦 Shell | 2.1 | Mock blueprints |
-| `public/exam-manager/exams.php` | 🟦 Shell | 2.1 | Exams (WAEC, NECO, JAMB, BECE, IGCSE…) |
-| `public/exam-manager/index.php` | 🟦 Shell | 2.1 | ExamPrep overview: exams, item bank health, results |
-| `public/exam-manager/item-bank.php` | 🟦 Shell | 2.1 | Exam item bank |
-| `public/exam-manager/mocks.php` | 🟦 Shell | 2.1 | Scheduled national mocks |
-| `public/exam-manager/results.php` | 🟦 Shell | 2.1 | Results and item analysis |
-
-</details>
-
-<details><summary><b>Form handlers</b> — 3 still needed of 135</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/handlers/mock-schedule.php` | ⬜ Placeholder | 2.1 | POST handler: mock schedule |
-| `public/handlers/appeal-submit.php` | ⬜ Placeholder | 3.1 | POST handler: appeal submit |
-| `public/handlers/judge-mark.php` | ⬜ Placeholder | 3.1 | POST handler: judge mark |
 
 </details>
 
@@ -791,27 +732,6 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Judge pages</b> — 4 still needed of 4</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/judge/appeals.php` | 🟦 Shell | 3.1 | Appeals |
-| `public/judge/index.php` | 🟦 Shell | 3.1 | Judge home: assigned contests and deadlines |
-| `public/judge/marking.php` | 🟦 Shell | 3.1 | Marking with rubric |
-| `public/judge/papers.php` | 🟦 Shell | 3.1 | Assigned papers (anonymised) |
-
-</details>
-
-<details><summary><b>Public website</b> — 3 still needed of 56</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/leaderboard.php` | ⬜ Placeholder | 3.1 | Public leaderboards (display names only) |
-| `public/olympiad/event.php` | ⬜ Placeholder | 3.1 | Public Olympiad event (?slug=) |
-| `public/developers.php` | ⬜ Placeholder | 3.5 | Developer portal |
-
-</details>
-
 <details><summary><b>Safeguarding pages</b> — 2 still needed of 6</summary>
 
 | File | Status | Step | Purpose |
@@ -821,15 +741,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>School and club pages</b> — 1 still needed of 14</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/school/olympiad.php` | 🟦 Shell | 3.1 | Olympiad teams and entries |
-
-</details>
-
-<details><summary><b>Scripts and scheduled jobs</b> — 4 still needed of 47</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 4 still needed of 48</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -911,15 +823,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Teacher pages</b> — 1 still needed of 21</summary>
-
-| File | Status | Step | Purpose |
-|---|---|---|---|
-| `public/teach/mocks.php` | 🟦 Shell | 2.1 | Schedule class mocks |
-
-</details>
-
-<details><summary><b>Templates and emails</b> — 2 still needed of 79</summary>
+<details><summary><b>Templates and emails</b> — 2 still needed of 82</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -1065,18 +969,18 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 | 1.5 | 1 | — |
 | 1.6 | 1 | — |
 | 1.7 | 6 | — |
-| 2.1 | 22 | 7 |
+| 2.1 | 12 | — |
 | 2.2 | 22 | 4 |
 | 2.3 | 28 | 1 |
 | 2.4 | 24 | — |
 | 2.5 | 3 | — |
 | 2.6 | 2 | — |
 | 2.7 | 6 | — |
-| 3.1 | 40 | 13 |
+| 3.1 | 24 | 8 |
 | 3.2 | 1 | — |
 | 3.3 | 14 | 2 |
 | 3.4 | 19 | 1 |
-| 3.5 | 80 | — |
+| 3.5 | 79 | — |
 | 3.6 | 1 | — |
 | 4.x | 7 | — |
 

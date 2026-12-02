@@ -19,7 +19,7 @@ const password = 'IQSkool-Demo-2026';
 const root = path.resolve(__dirname, '..');
 
 const groups = [
-  { who: null, pages: ['/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help', '/newsletter', '/help/article?slug=child-safety', '/examprep/exam?slug=bece'] },
+  { who: null, pages: ['/leaderboard', '/olympiad/event?slug=problem-solving-round-demo', '/developers', '/legal/dpa', '/', '/pricing', '/studymate', '/studymate/middle-school', '/techkids/courses', '/techkids/course?slug=python', '/login', '/login?with=phone', '/register', '/child-login', '/class-login', '/help', '/newsletter', '/help/article?slug=child-safety', '/examprep/exam?slug=bece'] },
   { who: 'learner@demo.iqskool.com', pages: ['/learn', '/play/leagues', '/play/tournaments', '/play/qcode', '/play/qcode?world=lagoon&level=1', '/play/words', '/play/qlang', '/play/qlang?deck=fr-basics', '/learn/studymate/labs', '/learn/studymate/labs?lab=straight-line-graph', '/learn/studymate/labs?lab=balance-equation', '/learn/studymate/helper', '/learn/techkids/lab', '/learn/techkids/lab?new=1', '/learn/olympiad', '/learn/studymate', '/learn/studymate/subject?level=middle-school&subject=mathematics',
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
@@ -39,12 +39,16 @@ const groups = [
       { from: '/learn/olympiad', follow: 'a[href*="/learn/olympiad/contest?id="]', expect: '/learn/olympiad/contest' }] },
   { who: 'parent@demo.iqskool.com', pages: ['/parent', '/parent/children', '/parent/child', '/parent/approvals', '/parent/consent', '/parent/wellbeing', '/parent/ai', '/parent/tutors', '/parent/reports', '/parent/billing', '/verify-phone', '/account/security',
       '/account/profile', '/account/notifications', '/account/privacy', '/account/devices', '/account/billing', '/notifications', '/account/api-tokens'] },
-  { who: 'teacher@demo.iqskool.com', pages: ['/teach', '/teach/classes', '/teach/assignments', '/teach/profile', '/teach/resource?contribute=1', '/teach/collections', '/teach/planner', '/teach/gradebook', '/teach/report-comments', '/teach/ai/worksheet', '/teach/growth', '/teach/connect', '/teach/connect?c=maths-teachers', '/teach/mentoring', '/teach/events', '/teach/jobs', '/courses/lesson?slug=teacher-productivity&m=0'] },
-  { who: 'school@demo.iqskool.com', pages: ['/school', '/school/classes', '/school/teachers', '/school/roster-import', '/school/billing', '/school/seats', '/school/reports', '/school/data'] },
+  { who: 'teacher@demo.iqskool.com', pages: ['/teach', '/teach/classes', '/teach/assignments', '/teach/mocks', '/teach/profile', '/teach/resource?contribute=1', '/teach/collections', '/teach/planner', '/teach/gradebook', '/teach/report-comments', '/teach/ai/worksheet', '/teach/growth', '/teach/connect', '/teach/connect?c=maths-teachers', '/teach/mentoring', '/teach/events', '/teach/jobs', '/courses/lesson?slug=teacher-productivity&m=0'] },
+  { who: 'school@demo.iqskool.com', pages: ['/school', '/school/classes', '/school/teachers', '/school/roster-import', '/school/olympiad', '/school/billing', '/school/seats', '/school/reports', '/school/data'] },
   { who: 'tutor@demo.iqskool.com', pages: ['/tutor', '/tutor/sessions', '/tutor/schedule', '/tutor/students', '/tutor/reviews',
       '/teach/resources', '/teach/resources?ws=middle-school/mathematics/whole-numbers-and-number-bases', '/teach/lesson-plans', '/teach/lesson-plans?from=middle-school/mathematics/whole-numbers-and-number-bases'] },
   { who: 'admin@demo.iqskool.com', staff: true, pages: ['/admin/ui', '/admin', '/admin/users', '/admin/orgs', '/admin/catalog', '/admin/features', '/admin/audit', '/admin/preview', '/finance/refunds', '/admin/data-requests', '/admin/broadcasts', '/admin/ai', '/admin/resource-hub', '/admin/resource-hub?new=1', '/admin/ednet', '/admin/demo-pipeline'] },
   { who: 'author@demo.iqskool.com', pages: ['/author', '/author/lessons', '/author/lessons?new=1', '/author/items', '/author/items?new=1', '/author/labs', '/author/labs?new=1&engine=fraction_bars', '/author/skills', '/author/levels', '/author/courses', '/author/ebooks', '/author/ebooks?new=1', '/author/ednet', '/author/ednet?new=1', '/author/earnings'] },
+  { who: 'exammgr@demo.iqskool.com', staff: true, pages: ['/exam-manager', '/exam-manager/exams', '/exam-manager/exams?code=bece', '/exam-manager/item-bank', '/exam-manager/blueprints',
+      '/exam-manager/mocks', '/exam-manager/results'] },
+  { who: 'judge@demo.iqskool.com', pages: ['/judge', '/judge/appeals',
+      { from: '/judge', follow: 'a[href*="/judge/papers?contest="]', expect: '/judge/papers' }] },
   { who: 'finance@demo.iqskool.com', staff: true, pages: ['/finance', '/finance/orders', '/finance/invoices', '/finance/invoices?status=all', '/finance/affiliates'] },
   { who: 'safeguarding@demo.iqskool.com', staff: true, pages: ['/safeguarding', '/safeguarding/reports', '/safeguarding/incidents', '/safeguarding/consents?q=parent%40demo.iqskool.com',
       { from: '/safeguarding', follow: 'a[href*="/safeguarding/reports?id="]', expect: '/safeguarding/reports' }] },

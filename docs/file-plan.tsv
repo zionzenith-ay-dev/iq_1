@@ -447,6 +447,8 @@ database/migrations/197_create_en_event_registrations.sql	migration	0	0.7	Educat
 database/migrations/198_create_en_planner_entries.sql	migration	0	0.7	Teacher weekly planner slots
 database/migrations/199_alter_en_resources_body.sql	migration	0	0.7	Text of teacher-contributed resources
 database/migrations/200_alter_bil_invoice_lines_seat.sql	migration	0	0.7	School seat lines on invoices
+database/migrations/201_alter_ol_written_and_slug.sql	migration	0	0.7	Olympiad written answers and public event slugs
+database/migrations/202_create_ep_scheduled_mocks.sql	migration	0	0.7	National and class mock windows
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -1067,6 +1069,7 @@ public/handlers/cpd-quiz-submit.php	handler	2	2.4	POST handler: cpd quiz submit
 public/handlers/device-revoke.php	handler	0	0.7	POST handler: device revoke
 public/handlers/educator-profile-save.php	handler	2	2.4	POST handler: educator profile save
 public/handlers/event-register.php	handler	2	2.4	POST handler: event register
+public/handlers/exam-manager-save.php	handler	2	2.1	POST handler: exam manager save
 public/handlers/examprep-cbt-save.php	handler	2	2.1	POST handler: examprep cbt save
 public/handlers/examprep-cbt-start.php	handler	2	2.1	POST handler: examprep cbt start
 public/handlers/finance-invoice.php	handler	2	2.5	POST handler: finance invoice
@@ -1090,6 +1093,7 @@ public/handlers/observation-save.php	handler	3	3.4	POST handler: observation sav
 public/handlers/olympiad-contest.php	handler	3	3.1	POST handler: olympiad contest
 public/handlers/olympiad-daily.php	handler	3	3.1	POST handler: olympiad daily
 public/handlers/olympiad-register.php	handler	3	3.1	POST handler: olympiad register
+public/handlers/olympiad-team.php	handler	3	3.1	POST handler: olympiad team
 public/handlers/parent-ai-helper.php	handler	2	2.3	POST handler: parent ai helper
 public/handlers/parent-approval.php	handler	1	1.5	POST handler: parent approval
 public/handlers/parent-consent-revoke.php	handler	1	1.5	POST handler: parent consent revoke
@@ -1355,6 +1359,7 @@ scripts/leaderboard-snapshot.php	script	2	2.2	Snapshot Redis leaderboards
 scripts/md-to-docx.js	js	3	3.6	Build Word versions of business docs
 scripts/oauth-check.php	script	0	0.7	Check social sign-in config, redirect URI and provider discovery documents
 scripts/partition-maintenance.php	script	1	1.2	Add next month's partitions; archive old
+scripts/prompt-feedback-sync.py	script	0	0.1	Rebuild docs/prompt-feedback.md (every reply, word for word) from a session transcript
 scripts/reconcile-payments.php	script	0	0.9	Daily payment reconciliation
 scripts/renewals.php	script	0	0.9	Renewal reminders before each term ends
 scripts/retention-cleanup.php	script	0	0.4	Retention and anonymisation
@@ -1433,8 +1438,11 @@ templates/partials/feature-grid.php	template	0	0.6	Feature grid
 templates/partials/field.php	template	0	0.5	Form field with label, hint and error
 templates/partials/form-field.php	template	0	0.5	Partial: form-field
 templates/partials/lab.php	template	1	1.1	Interactive lab drawn on the server (works without JavaScript)
+templates/partials/leaderboard.php	template	3	3.1	Public leaderboard table (first names only)
 templates/partials/lesson-plan-view.php	template	0	0.7	Partial: Printable lesson plan
 templates/partials/level-card.php	template	0	0.5	Partial: level-card
+templates/partials/mock-results.php	template	2	2.1	Results of a scheduled mock: scores and readiness spread
+templates/partials/mock-schedule-form.php	template	2	2.1	Schedule a national or class mock
 templates/partials/modal.php	template	0	0.5	Partial: modal
 templates/partials/module-card.php	template	0	0.5	Partial: module-card
 templates/partials/nav-links.php	template	0	0.6	Navigation links

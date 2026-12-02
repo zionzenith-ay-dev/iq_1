@@ -49,23 +49,41 @@ function ep_mock_subjects(array $exam): array
     return $out;
 }
 
-/** What a mock for this exam contains, or null when no subject with lessons prepares for it yet. */
+/** Reviewed practice questions available for one prepared subject. */
+function ep_subject_pool(string $level, string $subject): int
+{
+    $pool = 0;
+    foreach (sm_subject($level, $subject)['topics'] ?? [] as $t) {
+        $pool += sm_topic_has_content($t) ? count($t['practice']) : 0;
+    }
+    return $pool;
+}
+
+/**
+ * What a mock for this exam contains, or null when no subject with lessons prepares for it yet. The exam manager's
+ * saved blueprint (ep_mock_blueprints) sets questions per subject and the time; otherwise the default applies.
+ */
 function ep_blueprint(array $exam): ?array
 {
     $subjects = ep_mock_subjects($exam);
     if ($subjects === []) {
         return null;
     }
+    $saved = db_one('SELECT title, sections, minutes FROM ep_mock_blueprints WHERE exam_code = ? AND active = 1', [$exam['code']]);
+    $wanted = $saved ? array_column(json_decode((string) $saved['sections'], true) ?: [], 'items', 'subject') : [];
     $sections = [];
     foreach ($subjects as $s) {
-        $pool = 0;
-        foreach (sm_subject($s['level'], $s['subject'])['topics'] as $t) {
-            $pool += sm_topic_has_content($t) ? count($t['practice']) : 0;
+        $n = $saved ? (int) ($wanted[$s['subject']] ?? 0) : EP_ITEMS_PER_SUBJECT;
+        if ($n > 0) {
+            $sections[] = $s + ['items' => min($n, ep_subject_pool($s['level'], $s['subject']))];
         }
-        $sections[] = $s + ['items' => min(EP_ITEMS_PER_SUBJECT, $pool)];
+    }
+    if ($sections === []) {
+        return null;
     }
     $n = array_sum(array_column($sections, 'items'));
-    return ['sections' => $sections, 'items' => $n, 'minutes' => (int) ceil($n * EP_SECONDS_PER_ITEM / 60)];
+    return ['sections' => $sections, 'items' => $n, 'minutes' => $saved ? (int) $saved['minutes'] : (int) ceil($n * EP_SECONDS_PER_ITEM / 60),
+            'title' => $saved['title'] ?? null, 'custom' => $saved !== null];
 }
 
 /** A question from its reference ("<level>/<subject>/<topic>#<index>"), with its subject and topic, or null. */
@@ -100,7 +118,7 @@ function ep_pick_items(array $blueprint): array
 }
 
 /** Start a mock, or resume the sitting already in progress for this exam. @return array{ok:bool, error?:string, id?:string} */
-function ep_cbt_start(?array $profile, string $examCode): array
+function ep_cbt_start(?array $profile, string $examCode, string $scheduledId = ''): array
 {
     $exam = examprep_exam($examCode);
     $bp = $exam ? ep_blueprint($exam) : null;
@@ -117,10 +135,24 @@ function ep_cbt_start(?array $profile, string $examCode): array
     if ($open !== null) {
         return ['ok' => true, 'id' => $open['id'], 'resumed' => true];
     }
+    $scheduled = null;
+    if ($scheduledId !== '') {
+        foreach (ep_scheduled_open_for($profile) as $m) {
+            if ($m['id'] === $scheduledId && $m['exam_code'] === $examCode) {
+                $scheduled = $m;
+            }
+        }
+        if ($scheduled === null) {
+            return ['ok' => false, 'error' => t('examprep.sm_closed')];
+        }
+        if ($scheduled['my_session'] !== null) {
+            return ['ok' => true, 'id' => $scheduled['my_session'], 'resumed' => true];
+        }
+    }
     $refs = ep_pick_items($bp);
     $id = uuid7();
-    db_exec('INSERT INTO ep_cbt_sessions (id, org_id, learner_id, exam_code, item_refs, minutes, deadline_at, total) VALUES (?, ?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? MINUTE), ?)',
-        [$id, $profile['org_id'], $profile['id'], $examCode, json_encode($refs), $bp['minutes'], $bp['minutes'], count($refs)]);
+    db_exec('INSERT INTO ep_cbt_sessions (id, org_id, learner_id, exam_code, scheduled_id, item_refs, minutes, deadline_at, total) VALUES (?, ?, ?, ?, ?, ?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? MINUTE), ?)',
+        [$id, $profile['org_id'], $profile['id'], $examCode, $scheduled['id'] ?? null, json_encode($refs), $bp['minutes'], $bp['minutes'], count($refs)]);
     return ['ok' => true, 'id' => $id, 'resumed' => false];
 }
 
@@ -184,6 +216,7 @@ function ep_finish(array $profile, array $s, string $status): void
         [$status, $correct, $pct, json_encode($by, JSON_UNESCAPED_UNICODE), $s['id']]);
     if ($n === 1) {
         learning_event($profile, 'examprep', 'completed', 'mock', $s['exam_code'], true, (float) $pct, (int) $s['minutes'] * 60000, ['exam' => $s['exam_code']]);
+        ep_predict($profile, (string) $s['exam_code']);
     }
 }
 
@@ -242,4 +275,307 @@ function ep_history(array $profile, ?string $examCode = null): array
     return $examCode === null
         ? db_all('SELECT * FROM ep_cbt_sessions WHERE learner_id = ? ORDER BY started_at DESC LIMIT 50', [$profile['id']])
         : db_all('SELECT * FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? ORDER BY started_at DESC LIMIT 50', [$profile['id'], $examCode]);
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Score predictions (step 2.1): from the learner's last three finished sittings for an exam, newest weighted most
+ * (3:2:1). Shown as a band with how many sittings it rests on — a guide, never a promise.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/** Recompute and store the learner's predicted score for an exam. Returns the prediction or null (no sittings). */
+function ep_predict(array $profile, string $examCode): ?array
+{
+    $rows = db_all("SELECT pct FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? AND status IN ('submitted', 'expired') AND pct IS NOT NULL
+                    ORDER BY submitted_at DESC LIMIT 3", [$profile['id'], $examCode]);
+    if ($rows === []) {
+        return null;
+    }
+    $weights = [3, 2, 1];
+    $sum = 0;
+    $w = 0;
+    foreach ($rows as $i => $r) {
+        $sum += (int) $r['pct'] * $weights[$i];
+        $w += $weights[$i];
+    }
+    $pct = (int) round($sum / $w);
+    db_exec('INSERT INTO ep_score_predictions (learner_id, exam_code, org_id, predicted_pct, band, sittings) VALUES (?, ?, ?, ?, ?, ?)
+             ON DUPLICATE KEY UPDATE predicted_pct = VALUES(predicted_pct), band = VALUES(band), sittings = VALUES(sittings), computed_at = UTC_TIMESTAMP(3)',
+        [$profile['id'], $examCode, $profile['org_id'], $pct, ep_readiness($pct), count($rows)]);
+    return ['pct' => $pct, 'band' => ep_readiness($pct), 'sittings' => count($rows)];
+}
+
+/** The learner's stored prediction for an exam, or null. */
+function ep_prediction(string $learnerId, string $examCode): ?array
+{
+    return db_one('SELECT predicted_pct, band, sittings, computed_at FROM ep_score_predictions WHERE learner_id = ? AND exam_code = ?', [$learnerId, $examCode]);
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Scheduled mocks (step 2.1): national mocks set by the exam manager and class mocks set by a teacher, each with an
+ * opening window. A learner sees the ones open now for exams at their level (national) or in their classes.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+/**
+ * Schedule a mock. Exam managers schedule national mocks; teachers schedule mocks for a class they teach.
+ * $input: exam_code, title, class_id (class mocks), opens_at, closes_at ("Y-m-d\TH:i", Lagos time).
+ * @return array{ok:bool, errors?:array<string,string>, id?:string}
+ */
+function ep_scheduled_create(array $user, array $input, string $scope): array
+{
+    $exam = examprep_exam((string) ($input['exam_code'] ?? ''));
+    $title = trim((string) ($input['title'] ?? ''));
+    $errors = [];
+    if ($exam === null || ep_blueprint($exam) === null) {
+        $errors['exam_code'] = t('examprep.sm_err_exam');
+    }
+    if (mb_strlen($title) < 3 || mb_strlen($title) > 160) {
+        $errors['title'] = t('examprep.sm_err_title');
+    }
+    $tz = new DateTimeZone('Africa/Lagos');
+    $open = DateTimeImmutable::createFromFormat('Y-m-d\TH:i', (string) ($input['opens_at'] ?? ''), $tz);
+    $close = DateTimeImmutable::createFromFormat('Y-m-d\TH:i', (string) ($input['closes_at'] ?? ''), $tz);
+    if (!$open || !$close || $close <= $open || $close->getTimestamp() < time() || $close->getTimestamp() - $open->getTimestamp() > 30 * 86400) {
+        $errors['closes_at'] = t('examprep.sm_err_window');
+    }
+    $class = null;
+    if ($scope === 'class') {
+        $class = class_for_user($user['id'], (string) ($input['class_id'] ?? ''));
+        if ($class === null) {
+            $errors['class_id'] = t('classroom.err_class');
+        }
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $id = uuid7();
+    $utc = new DateTimeZone('UTC');
+    db_exec('INSERT INTO ep_scheduled_mocks (id, exam_code, title, scope, class_id, org_id, opens_at, closes_at, created_by) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $exam['code'], $title, $scope, $class['id'] ?? null, $class['org_id'] ?? null, $open->setTimezone($utc)->format('Y-m-d H:i:s'), $close->setTimezone($utc)->format('Y-m-d H:i:s'), $user['id']]);
+    audit('examprep.mock_scheduled', 'user', $user['id'], 'scheduled_mock', $id, ['scope' => $scope, 'exam' => $exam['code']], $class['org_id'] ?? null);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Cancel a scheduled mock (its creator, or an exam manager for national ones). */
+function ep_scheduled_cancel(array $user, string $id): bool
+{
+    return db_exec("UPDATE ep_scheduled_mocks SET status = 'cancelled' WHERE id = ? AND status = 'scheduled' AND (created_by = ? OR (scope = 'national' AND ? = 1))",
+        [$id, $user['id'], in_array('exam-manager', $user['roles'] ?? [], true) ? 1 : 0]) > 0;
+}
+
+/**
+ * Scheduled mocks with sitting counts: national ones (scope national) or a teacher's own (created_by), upcoming and
+ * recent (closed within 30 days) first.
+ */
+function ep_scheduled_list(string $scope, ?string $createdBy = null): array
+{
+    return db_all("SELECT m.*, c.name AS class_name, e.name AS exam_name,
+                   (SELECT COUNT(*) FROM ep_cbt_sessions s WHERE s.scheduled_id = m.id) AS sittings,
+                   (SELECT ROUND(AVG(s.pct)) FROM ep_cbt_sessions s WHERE s.scheduled_id = m.id AND s.status <> 'in_progress') AS avg_pct
+                   FROM ep_scheduled_mocks m JOIN ep_exams e ON e.code = m.exam_code LEFT JOIN cls_classes c ON c.id = m.class_id
+                   WHERE m.scope = ? AND (? IS NULL OR m.created_by = ?) AND m.closes_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY
+                   ORDER BY m.status = 'scheduled' DESC, m.opens_at DESC LIMIT 100", [$scope, $createdBy, $createdBy]);
+}
+
+/** Mocks open now for this learner: national ones for exams at their level, and their classes' mocks; with their sitting. */
+function ep_scheduled_open_for(array $profile): array
+{
+    $level = sm_level_for_band($profile['band'] ?? null);
+    return db_all("SELECT m.id, m.exam_code, m.title, m.scope, m.closes_at, e.name AS exam_name,
+                   (SELECT s.id FROM ep_cbt_sessions s WHERE s.scheduled_id = m.id AND s.learner_id = ? ORDER BY s.started_at DESC LIMIT 1) AS my_session
+                   FROM ep_scheduled_mocks m JOIN ep_exams e ON e.code = m.exam_code
+                   WHERE m.status = 'scheduled' AND m.opens_at <= UTC_TIMESTAMP(3) AND m.closes_at > UTC_TIMESTAMP(3)
+                     AND ((m.scope = 'national' AND (? = '' OR e.level_code = ?))
+                          OR (m.scope = 'class' AND m.class_id IN (SELECT class_id FROM cls_class_members WHERE member_type = 'learner' AND member_id = ?)))
+                   ORDER BY m.closes_at", [$profile['id'], $level, $level, $profile['id']]);
+}
+
+/** Results of a scheduled mock: sittings (learner first name, score, readiness), average and score spread. */
+function ep_scheduled_results(string $id): ?array
+{
+    $m = db_one('SELECT m.*, e.name AS exam_name FROM ep_scheduled_mocks m JOIN ep_exams e ON e.code = m.exam_code WHERE m.id = ?', [$id]);
+    if ($m === null) {
+        return null;
+    }
+    $rows = db_all('SELECT p.display_name, s.pct, s.status, s.submitted_at FROM ep_cbt_sessions s JOIN prf_learner_profiles p ON p.id = s.learner_id
+                    WHERE s.scheduled_id = ? ORDER BY s.pct DESC', [$id]);
+    $bands = ['ready' => 0, 'nearly' => 0, 'not_yet' => 0];
+    foreach ($rows as $r) {
+        if ($r['pct'] !== null) {
+            $bands[ep_readiness((int) $r['pct'])]++;
+        }
+    }
+    $scores = array_filter(array_column($rows, 'pct'), fn ($v) => $v !== null);
+    return ['mock' => $m, 'rows' => $rows, 'bands' => $bands, 'avg' => $scores ? (int) round(array_sum($scores) / count($scores)) : null];
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Exam manager console (step 2.1): the exam catalogue, the item bank behind each exam (reviewed StudyMate practice by
+ * subject and topic, with how learners do on each item), blueprints, and results with item analysis.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const EM_FACILITY_LOW = 0.2;
+const EM_FACILITY_HIGH = 0.95;
+
+/** Every exam (active or not) with its prepared subjects, question pool and sittings in the last 30 days. */
+function em_exams(): array
+{
+    $rows = db_all("SELECT e.*, l.name AS level_name,
+                    (SELECT COUNT(*) FROM ep_cbt_sessions s WHERE s.exam_code = e.code AND s.started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY) AS sittings_30d,
+                    (SELECT ROUND(AVG(s.pct)) FROM ep_cbt_sessions s WHERE s.exam_code = e.code AND s.status <> 'in_progress' AND s.started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY) AS avg_pct_30d
+                    FROM ep_exams e JOIN cur_levels l ON l.code = e.level_code ORDER BY e.sort_order");
+    foreach ($rows as &$e) {
+        $e['subjects'] = ep_mock_subjects($e);
+        $e['pool'] = array_sum(array_map(fn ($s) => ep_subject_pool($s['level'], $s['subject']), $e['subjects']));
+        $e['blueprint'] = ep_blueprint($e);
+    }
+    unset($e);
+    return $rows;
+}
+
+/** The overview: counts for the console home. */
+function em_overview(): array
+{
+    $exams = em_exams();
+    return [
+        'exams' => count($exams), 'active' => count(array_filter($exams, fn ($e) => (int) $e['active'] === 1)),
+        'mock_ready' => count(array_filter($exams, fn ($e) => $e['blueprint'] !== null)),
+        'items' => array_sum(array_column($exams, 'pool')),
+        'sittings_30d' => (int) (db_one('SELECT COUNT(*) AS n FROM ep_cbt_sessions WHERE started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY')['n'] ?? 0),
+        'avg_pct_30d' => db_one("SELECT ROUND(AVG(pct)) AS a FROM ep_cbt_sessions WHERE status <> 'in_progress' AND started_at > UTC_TIMESTAMP(3) - INTERVAL 30 DAY")['a'] ?? null,
+        'flagged_items' => count(array_filter(em_item_analysis(null), fn ($i) => $i['flag'] !== null)),
+        'upcoming' => array_slice(array_filter(ep_scheduled_list('national'), fn ($m) => $m['status'] === 'scheduled' && $m['closes_at'] > gmdate('Y-m-d H:i:s')), 0, 5),
+        'exams_list' => $exams,
+    ];
+}
+
+/** Edit an exam's public details and whether it is offered. @return array{ok:bool, errors?:array<string,string>} */
+function em_exam_save(array $staff, string $code, array $input): array
+{
+    if (db_one('SELECT code FROM ep_exams WHERE code = ?', [$code]) === null) {
+        return ['ok' => false, 'errors' => ['format' => t('examprep.em_err_exam')]];
+    }
+    $format = trim((string) ($input['format'] ?? ''));
+    $candidates = trim((string) ($input['candidates'] ?? ''));
+    $errors = [];
+    if (mb_strlen($format) > 160) {
+        $errors['format'] = t('examprep.em_err_long', ['n' => 160]);
+    }
+    if (mb_strlen($candidates) > 120) {
+        $errors['candidates'] = t('examprep.em_err_long', ['n' => 120]);
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    db_exec('UPDATE ep_exams SET format = ?, candidates = ?, is_cbt = ?, active = ? WHERE code = ?', [$format, $candidates, empty($input['is_cbt']) ? 0 : 1, empty($input['active']) ? 0 : 1, $code]);
+    audit('examprep.exam_saved', 'staff', $staff['id'], 'exam', null, ['exam' => $code]);
+    return ['ok' => true];
+}
+
+/** The item bank behind an exam: per prepared subject, its topics with question counts and how learners do. */
+function em_item_bank(array $exam): array
+{
+    $stats = array_column(em_item_analysis($exam['code']), null, 'ref');
+    $out = [];
+    foreach (ep_mock_subjects($exam) as $s) {
+        $topics = [];
+        foreach (sm_subject($s['level'], $s['subject'])['topics'] as $t) {
+            if (!sm_topic_has_content($t)) {
+                continue;
+            }
+            $items = [];
+            foreach ($t['practice'] as $i => $q) {
+                $ref = sm_item_ref($s['level'], $s['subject'], $t['code'], $i);
+                $items[] = ['ref' => $ref, 'q' => $q['q'], 'stat' => $stats[$ref] ?? null];
+            }
+            $topics[] = ['code' => $t['code'], 'title' => $t['title'], 'items' => $items];
+        }
+        $out[] = $s + ['topics' => $topics];
+    }
+    return $out;
+}
+
+/**
+ * Item analysis from mock responses (optionally one exam): per question, attempts, share correct (facility) and a
+ * flag when it is too hard (< 20%) or too easy (> 95%) with at least 10 attempts.
+ */
+function em_item_analysis(?string $examCode): array
+{
+    $rows = db_all("SELECT r.item_ref, COUNT(*) AS attempts, SUM(r.given IS NOT NULL) AS answered
+                    FROM ep_cbt_responses r JOIN ep_cbt_sessions s ON s.id = r.session_id
+                    WHERE s.status <> 'in_progress' AND (? IS NULL OR s.exam_code = ?) GROUP BY r.item_ref", [$examCode, $examCode]);
+    $out = [];
+    foreach ($rows as $r) {
+        $it = ep_item((string) $r['item_ref']);
+        if ($it === null) {
+            continue;
+        }
+        $correct = (int) (db_one('SELECT COUNT(*) AS n FROM ep_cbt_responses r JOIN ep_cbt_sessions s ON s.id = r.session_id
+                                  WHERE r.item_ref = ? AND r.given = ? AND s.status <> \'in_progress\' AND (? IS NULL OR s.exam_code = ?)',
+            [$r['item_ref'], (int) $it['q']['answer'], $examCode, $examCode])['n'] ?? 0);
+        $n = (int) $r['attempts'];
+        $f = $n > 0 ? $correct / $n : null;
+        $out[] = ['ref' => $r['item_ref'], 'q' => $it['q']['q'], 'subject' => $it['subject']['title'], 'topic' => $it['topic']['title'], 'attempts' => $n,
+                  'facility' => $f, 'flag' => $n >= 10 && $f !== null ? ($f < EM_FACILITY_LOW ? 'hard' : ($f > EM_FACILITY_HIGH ? 'easy' : null)) : null];
+    }
+    usort($out, fn ($a, $b) => [$b['flag'] !== null, $b['attempts']] <=> [$a['flag'] !== null, $a['attempts']]);
+    return $out;
+}
+
+/**
+ * Save an exam's blueprint: questions per prepared subject (0 leaves it out, capped by the pool) and minutes.
+ * @return array{ok:bool, errors?:array<string,string>}
+ */
+function em_blueprint_save(array $staff, string $code, array $input): array
+{
+    $exam = examprep_exam($code) ?? db_one('SELECT * FROM ep_exams WHERE code = ?', [$code]);
+    if ($exam === null || ep_mock_subjects($exam) === []) {
+        return ['ok' => false, 'errors' => ['title' => t('examprep.em_err_exam')]];
+    }
+    $title = trim((string) ($input['title'] ?? ''));
+    $minutes = (int) ($input['minutes'] ?? 0);
+    $sections = [];
+    foreach (ep_mock_subjects($exam) as $s) {
+        $n = max(0, min(100, (int) ($input['items'][$s['subject']] ?? 0)));
+        $sections[] = ['subject' => $s['subject'], 'items' => min($n, ep_subject_pool($s['level'], $s['subject']))];
+    }
+    $errors = [];
+    if (mb_strlen($title) < 3 || mb_strlen($title) > 160) {
+        $errors['title'] = t('examprep.sm_err_title');
+    }
+    if ($minutes < 5 || $minutes > 300) {
+        $errors['minutes'] = t('examprep.em_err_minutes');
+    }
+    if (array_sum(array_column($sections, 'items')) === 0) {
+        $errors['items'] = t('examprep.em_err_items');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    db_exec('INSERT INTO ep_mock_blueprints (id, exam_code, title, sections, minutes, active, updated_by) VALUES (?, ?, ?, ?, ?, 1, ?)
+             ON DUPLICATE KEY UPDATE title = VALUES(title), sections = VALUES(sections), minutes = VALUES(minutes), active = 1, updated_by = VALUES(updated_by)',
+        [uuid7(), $code, $title, json_encode($sections), $minutes, $staff['id']]);
+    audit('examprep.blueprint_saved', 'staff', $staff['id'], 'exam', null, ['exam' => $code, 'items' => array_sum(array_column($sections, 'items')), 'minutes' => $minutes]);
+    return ['ok' => true];
+}
+
+/** Go back to the default blueprint for an exam. */
+function em_blueprint_reset(array $staff, string $code): void
+{
+    db_exec('DELETE FROM ep_mock_blueprints WHERE exam_code = ?', [$code]);
+    audit('examprep.blueprint_reset', 'staff', $staff['id'], 'exam', null, ['exam' => $code]);
+}
+
+/** Results for the console: per exam, sittings, average, readiness spread and prediction counts (last N days). */
+function em_results(int $days = 90): array
+{
+    $rows = db_all("SELECT s.exam_code, e.name, COUNT(*) AS sittings, COUNT(DISTINCT s.learner_id) AS learners, ROUND(AVG(s.pct)) AS avg_pct,
+                    SUM(s.pct >= ?) AS ready, SUM(s.pct >= ? AND s.pct < ?) AS nearly, SUM(s.pct < ?) AS not_yet
+                    FROM ep_cbt_sessions s JOIN ep_exams e ON e.code = s.exam_code
+                    WHERE s.status <> 'in_progress' AND s.started_at > UTC_TIMESTAMP(3) - INTERVAL ? DAY GROUP BY s.exam_code, e.name ORDER BY sittings DESC",
+        [EP_READY_PCT, EP_NEARLY_PCT, EP_READY_PCT, EP_NEARLY_PCT, max(1, min(365, $days))]);
+    foreach ($rows as &$r) {
+        $r['predicted'] = db_one('SELECT COUNT(*) AS n, ROUND(AVG(predicted_pct)) AS avg FROM ep_score_predictions WHERE exam_code = ?', [$r['exam_code']]);
+    }
+    unset($r);
+    return $rows;
 }

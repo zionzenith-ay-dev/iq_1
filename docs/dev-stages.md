@@ -8,7 +8,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** scaffold.py creates the skeleton; README links every doc; ADRs 001–003 exist
 
-29 files:
+30 files:
 
 - `docs/bipnov-vs-iqskool.md` — Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features
 - `docs/build-guide.md` — Build guide and conventions (D11)
@@ -36,6 +36,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `scripts/dev/generators/gen_migrations.py` — One-off generator (reference only): gen_migrations
 - `scripts/dev/generators/gen_pages.py` — One-off generator (reference only): gen_pages
 - `scripts/dev/generators/gen_seeds.py` — One-off generator (reference only): gen_seeds
+- `scripts/prompt-feedback-sync.py` — Rebuild docs/prompt-feedback.md (every reply, word for word) from a session transcript
 - `storage/cache/.gitkeep` — storage/cache
 - `storage/logs/.gitkeep` — storage/logs
 - `storage/uploads/.gitkeep` — storage/uploads
@@ -385,7 +386,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-152 files:
+154 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -417,6 +418,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/198_create_en_planner_entries.sql` — Teacher weekly planner slots
 - `database/migrations/199_alter_en_resources_body.sql` — Text of teacher-contributed resources
 - `database/migrations/200_alter_bil_invoice_lines_seat.sql` — School seat lines on invoices
+- `database/migrations/201_alter_ol_written_and_slug.sql` — Olympiad written answers and public event slugs
+- `database/migrations/202_create_ep_scheduled_mocks.sql` — National and class mock windows
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent
@@ -1075,7 +1078,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** 1,000 simulated candidates; autosave p95 < 250 ms
 
-66 files:
+69 files:
 
 - `content/examprep/a-level/README.md` — ExamPrep exam: A-Level (StudyMate level: a-level)
 - `content/examprep/bece/README.md` — ExamPrep exam: BECE (StudyMate level: middle-school)
@@ -1132,6 +1135,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/exam-manager/item-bank.php` — Exam item bank
 - `public/exam-manager/mocks.php` — Scheduled national mocks
 - `public/exam-manager/results.php` — Results and item analysis
+- `public/handlers/exam-manager-save.php` — POST handler: exam manager save
 - `public/handlers/examprep-cbt-save.php` — POST handler: examprep cbt save
 - `public/handlers/examprep-cbt-start.php` — POST handler: examprep cbt start
 - `public/handlers/mock-schedule.php` — POST handler: mock schedule
@@ -1140,6 +1144,8 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/learn/examprep/mocks.php` — Mock blueprints by exam
 - `public/learn/examprep/report.php` — Mock report: sections, gaps, add to roadmap
 - `public/teach/mocks.php` — Schedule class mocks
+- `templates/partials/mock-results.php` — Results of a scheduled mock: scores and readiness spread
+- `templates/partials/mock-schedule-form.php` — Schedule a national or class mock
 - `tests/E2E/cbt-mock.spec.js` — Playwright journey: cbt-mock
 - `tests/Feature/Api/Api_V1_ExamprepApiTest.php` — Feature tests for public/api/v1/examprep/*
 - `tests/Unit/ExamprepFunctionsTest.php` — Unit tests for includes/examprep_functions.php
@@ -1491,7 +1497,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Season 1 end to end; 10,000 contestants in load test
 
-57 files:
+59 files:
 
 - `content/olympiad/README.md` — Olympiad seasons, problem sets and rules
 - `database/migrations/132_create_ol_seasons.sql` — Create table ol_seasons
@@ -1530,6 +1536,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/handlers/olympiad-contest.php` — POST handler: olympiad contest
 - `public/handlers/olympiad-daily.php` — POST handler: olympiad daily
 - `public/handlers/olympiad-register.php` — POST handler: olympiad register
+- `public/handlers/olympiad-team.php` — POST handler: olympiad team
 - `public/judge/appeals.php` — Appeals
 - `public/judge/index.php` — Judge home: assigned contests and deadlines
 - `public/judge/marking.php` — Marking with rubric
@@ -1545,6 +1552,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `public/sponsor/seats.php` — Seats you fund and where they go
 - `services/realtime/rooms/contest_room.php` — Live contest room
 - `templates/emails/contest-result.php` — Email template: contest-result
+- `templates/partials/leaderboard.php` — Public leaderboard table (first names only)
 - `tests/E2E/olympiad-contest.spec.js` — Playwright journey: olympiad-contest
 - `tests/Feature/Api/Api_V1_OlympiadApiTest.php` — Feature tests for public/api/v1/olympiad/*
 - `tests/Feature/Pages/LeaderboardPageTest.php` — Feature test for /leaderboard

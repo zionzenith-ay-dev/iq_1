@@ -52,7 +52,16 @@ dashboard_page('/parent/child', function (array $user): void {
       <p><?= e($o['chess'] === null ? t('parent.mg_none') : t('parent.mg_rating', ['n' => $o['chess']])) ?></p>
       <h3><?= e(t('parent.ol_title')) ?></h3>
       <?php if ($o['olympiad'] === []): ?><p class="muted"><?= e(t('parent.ol_none')) ?></p><?php else: ?><ul class="list-plain">
-      <?php foreach ($o['olympiad'] as $r): ?><li><?= e(t('parent.ol_row', ['name' => $r['name'], 'score' => (float) $r['score'], 'award' => $r['award'] ? ' · ' . ucfirst((string) $r['award']) : ''])) ?></li><?php endforeach; ?></ul><?php endif; ?>
+      <?php foreach ($o['olympiad'] as $r): ?><li><?= e(t('parent.ol_row', ['name' => $r['name'], 'score' => (float) $r['score'], 'award' => $r['award'] ? ' · ' . ucfirst((string) $r['award']) : ''])) ?>
+        <?php if (strtotime($r['starts_at'] . ' UTC') > time() - 60 * 86400): ?><details class="appeal"><summary><?= e(t('olympiad.ap_ask')) ?><span class="visually-hidden"> — <?= e($r['name']) ?></span></summary>
+          <form class="form" method="post" action="/handlers/appeal-submit"><?= csrf_field() ?><input type="hidden" name="child" value="<?= e($child['id']) ?>"><input type="hidden" name="contest" value="<?= e($r['contest_id']) ?>">
+            <div class="field"><label for="ap-p-<?= e($r['contest_id']) ?>"><?= e(t('olympiad.ap_problem')) ?></label><input id="ap-p-<?= e($r['contest_id']) ?>" name="position" type="number" min="1" max="50"></div>
+            <div class="field"><label for="ap-r-<?= e($r['contest_id']) ?>"><?= e(t('olympiad.ap_reason')) ?></label><textarea id="ap-r-<?= e($r['contest_id']) ?>" name="reason" rows="3" maxlength="2000" required></textarea></div>
+            <p class="form-actions"><button class="btn btn--secondary btn--sm" type="submit"><?= e(t('olympiad.ap_send')) ?></button></p></form></details><?php endif; ?></li><?php endforeach; ?></ul><?php endif; ?>
+      <?php $appeals = array_values(array_filter(ol_appeals_for_guardian($user), fn ($a) => $a['learner_id'] === $child['id'])); if ($appeals !== []): ?>
+        <h3><?= e(t('olympiad.ap_title')) ?></h3><ul class="list-plain"><?php foreach ($appeals as $a): ?>
+          <li><?= e($a['contest']) ?> · <span class="chip"><?= e(t('olympiad.ap_status_' . $a['status'])) ?></span><?= $a['decision_note'] ? '<br><small class="muted">' . e((string) $a['decision_note']) . '</small>' : '' ?></li><?php endforeach; ?></ul>
+      <?php endif; ?>
       <h3><?= e(t('parent.rw_title')) ?></h3>
       <p><?= e(t('parent.rw_row', ['level' => $o['rewards']['level']['level'], 'xp' => $o['rewards']['level']['xp'], 'badges' => $o['rewards']['earned']])) ?></p></section>
   </div>

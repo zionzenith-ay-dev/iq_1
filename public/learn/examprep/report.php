@@ -21,6 +21,9 @@ dashboard_page('/learn/examprep/report', function (array $user): void {
     <h2 class="panel__title"><?= e(t('examprep.report_title', ['exam' => $exam])) ?></h2>
     <p class="lead"><?= e(t('examprep.report_score', ['correct' => $s['correct'], 'total' => $s['total'], 'pct' => $s['pct'], 'minutes' => $r['minutes_used']])) ?></p>
     <p class="alert alert--<?= $r['readiness'] === 'ready' ? 'success' : 'warning' ?>" role="status"><?= e(t('examprep.' . $r['readiness'])) ?></p>
+    <?php $pred = ep_prediction((string) $profile['id'], (string) $r['session']['exam_code']); if ($pred && (int) $pred['sittings'] >= 2): ?>
+      <p><span class="chip"><?= e(t('examprep.prediction', ['pct' => $pred['predicted_pct'], 'n' => $pred['sittings']])) ?></span> <small class="muted"><?= e(t('examprep.prediction_note')) ?></small></p>
+    <?php endif; ?>
     <div class="report__block"><?= svg_hbar_chart(array_map(fn ($k, $v) => [$k, (int) round(100 * $v['correct'] / max(1, $v['total']))], array_keys($r['by_subject']), $r['by_subject']), t('examprep.by_subject')) ?></div>
     <p class="form-actions"><a class="btn btn--primary" href="/learn/examprep/mocks?exam=<?= e(rawurlencode($s['exam_code'])) ?>"><?= e(t('examprep.another')) ?></a></p></section>
   <section class="panel" aria-labelledby="ep-revise"><h2 class="panel__title" id="ep-revise"><?= e(t('examprep.revise')) ?></h2>

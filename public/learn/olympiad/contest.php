@@ -32,8 +32,12 @@ dashboard_page('/learn/olympiad/contest', function (array $user): void {
       <?= $res && $res['award'] ? ' <span class="chip">' . e($awards[$res['award']] ?? $res['award']) . '</span>' : '' ?></p>
     <ol class="stack"><?php foreach ($problems as $p): $a = $res['answers'][$p['position']] ?? null; ?>
       <li class="ticket-msg"><p><strong><?= e($p['q']) ?></strong></p>
+        <?php if ($p['kind'] === 'written'): ?>
+        <p><span class="chip"><?= e($c['status'] === 'published' ? t('olympiad.written_marked', ['points' => (int) ($a['points'] ?? 0), 'max' => $p['points']]) : t('olympiad.written_waiting')) ?></span></p>
+        <?php else: ?>
         <p><span class="chip"><?= e(t($a && $a['correct'] ? 'olympiad.right' : 'olympiad.wrong')) ?></span>
           <?= e(t('olympiad.correct_answer', ['answer' => $p['kind'] === 'mcq' ? (string) ($p['options'][(int) $p['answer']] ?? '') : (string) $p['answer']])) ?></p>
+        <?php endif; ?>
         <?php if ($p['explain'] !== ''): ?><p class="muted"><?= e($p['explain']) ?></p><?php endif; ?></li>
     <?php endforeach; ?></ol>
   </section>
@@ -51,7 +55,10 @@ dashboard_page('/learn/olympiad/contest', function (array $user): void {
         <fieldset class="role-picker"><legend><?= e(t('olympiad.problem_n', ['n' => $pos])) ?> · <?= e(t('olympiad.points', ['n' => $p['points']])) ?>: <strong><?= e($p['q']) ?></strong></legend>
           <?php if ($p['kind'] === 'mcq'): foreach ($p['options'] as $i => $o): ?>
             <label class="role-option"><input type="radio" name="a[<?= $pos ?>]" value="<?= $i ?>"<?= (string) ($saved[$pos] ?? '') === (string) $i ? ' checked' : '' ?>><span><?= e((string) $o) ?></span></label>
-          <?php endforeach; else: ?>
+          <?php endforeach; elseif ($p['kind'] === 'written'): ?>
+            <div class="field"><label for="ol-<?= $pos ?>"><?= e(t('olympiad.your_working')) ?></label><textarea id="ol-<?= $pos ?>" name="a[<?= $pos ?>]" rows="6" maxlength="<?= e((string) OL_WRITTEN_MAX) ?>"><?= e((string) ($saved[$pos] ?? '')) ?></textarea>
+              <p class="field__hint"><?= e(t('olympiad.written_hint')) ?></p></div>
+          <?php else: ?>
             <div class="field"><label for="ol-<?= $pos ?>"><?= e(t('olympiad.your_answer')) ?></label><input id="ol-<?= $pos ?>" class="input-sm" name="a[<?= $pos ?>]" inputmode="decimal" value="<?= e((string) ($saved[$pos] ?? '')) ?>"></div>
           <?php endif; ?></fieldset>
       <?php endforeach; ?>

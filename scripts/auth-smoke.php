@@ -28,6 +28,16 @@ foreach ($argv as $a) {
 }
 $fails = 0;
 $jar = tempnam(sys_get_temp_dir(), 'iqs');
+/** Uncaught exceptions the site has logged so far (a crash mid-page can still answer 200; the log always records it). */
+function crash_count(): int
+{
+    $n = 0;
+    foreach (glob(IQS_ROOT . '/storage/logs/app-*.log') ?: [] as $f) {
+        $n += substr_count((string) file_get_contents($f), '"msg":"uncaught_exception"');
+    }
+    return $n;
+}
+$crashesBefore = crash_count();
 
 function http(string $method, string $url, array $form = []): array
 {
@@ -1684,6 +1694,107 @@ foreach (['flutterwave', 'stripe', 'affiliate-postback'] as $hook) {
     check("the $hook webhook refuses unsigned calls", http('POST', "$base/webhooks/$hook", ['x' => '1'])['status'] === 401);
 }
 
+// 31. ExamPrep console and scheduled mocks; Olympiad judging, appeals, school teams and public pages (steps 2.1, 3.1, 3.5)
+echo "ExamPrep console, Olympiad judging and public pages\n";
+staff_sign_in('exammgr@demo.iqskool.com');
+foreach (['/exam-manager', '/exam-manager/exams', '/exam-manager/item-bank', '/exam-manager/blueprints', '/exam-manager/mocks', '/exam-manager/results'] as $ep) {
+    $pg = get($ep);
+    check("$ep loads", $pg['status'] === 200 && !str_contains($pg['body'], 'Warning:'), (string) $pg['status']);
+}
+$mockExam = null;
+foreach (em_exams() as $ex) {
+    if ($ex['blueprint'] !== null && (int) $ex['active'] === 1) {
+        $mockExam = $ex;
+        break;
+    }
+}
+if ($mockExam !== null) {
+    $sub = $mockExam['subjects'][0]['subject'];
+    submit('/exam-manager/blueprints?exam=' . $mockExam['code'], '/handlers/exam-manager-save', ['action' => 'blueprint', 'code' => $mockExam['code'], 'title' => "Smoke blueprint $run", 'minutes' => '12', 'items' => [$sub => '5']]);
+    $bp = ep_blueprint(examprep_exam($mockExam['code']));
+    check('a blueprint sets questions and time', $bp !== null && $bp['custom'] && $bp['minutes'] === 12 && $bp['items'] <= 5);
+    $tz = new DateTimeZone('Africa/Lagos');
+    $from = (new DateTimeImmutable('-10 minutes', $tz))->format('Y-m-d\TH:i');
+    $to = (new DateTimeImmutable('+2 hours', $tz))->format('Y-m-d\TH:i');
+    submit('/exam-manager/mocks', '/handlers/mock-schedule', ['action' => 'create', 'scope' => 'national', 'exam_code' => $mockExam['code'], 'title' => "Smoke national mock $run", 'opens_at' => $from, 'closes_at' => $to]);
+    check('a national mock is scheduled', db_one('SELECT id FROM ep_scheduled_mocks WHERE title = ?', ["Smoke national mock $run"]) !== null);
+    submit('/exam-manager/blueprints?exam=' . $mockExam['code'], '/handlers/exam-manager-save', ['action' => 'reset', 'code' => $mockExam['code']]);
+    check('the default blueprint comes back', !ep_blueprint(examprep_exam($mockExam['code']))['custom']);
+}
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+check('/teach/mocks loads', get('/teach/mocks')['status'] === 200);
+$tc = classes_for(auth_find_user_by_email('teacher@demo.iqskool.com')['id'])[0] ?? null;
+if ($mockExam !== null && $tc !== null) {
+    submit('/teach/mocks', '/handlers/mock-schedule', ['action' => 'create', 'scope' => 'class', 'class_id' => $tc['id'], 'exam_code' => $mockExam['code'], 'title' => "Smoke class mock $run", 'opens_at' => $from, 'closes_at' => $to]);
+    check('a teacher schedules a class mock', db_one('SELECT class_id FROM ep_scheduled_mocks WHERE title = ?', ["Smoke class mock $run"])['class_id'] === $tc['id']);
+}
+$wc = db_one("SELECT id FROM ol_contests WHERE slug = 'problem-solving-round-demo'")['id'] ?? null;
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$learnerP = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+if ($mockExam !== null && sm_level_for_band($learnerP['band']) === $mockExam['level_code']) {
+    check('the learner sees the national mock', str_contains(get('/learn/examprep')['body'], "Smoke national mock $run"));
+}
+if ($wc !== null) {
+    foreach (['ol_marks', 'ol_appeals', 'ol_integrity_flags', 'ol_submissions', 'ol_results', 'ol_registrations'] as $tbl) {
+        db_exec("DELETE FROM $tbl WHERE contest_id = ? AND learner_id = ?", [$wc, $learnerP['id']]);
+    }   // test only
+    db_exec("UPDATE ol_contests SET status = 'live', ends_at = UTC_TIMESTAMP(3) + INTERVAL 30 DAY WHERE id = ?", [$wc]);   // test only
+    submit('/learn/olympiad', '/handlers/olympiad-register', ['contest' => $wc]);
+    submit('/learn/olympiad/contest?id=' . $wc, '/handlers/olympiad-contest', ['contest' => $wc, 'action' => 'start']);
+    check('a written problem gets a text box', str_contains(get('/learn/olympiad/contest?id=' . $wc)['body'], '<textarea'));
+    sleep(1);
+    submit('/learn/olympiad/contest?id=' . $wc, '/handlers/olympiad-contest', ['contest' => $wc, 'action' => 'finish',
+        'a' => [1 => '1', 2 => '13', 3 => 'Odd numbers are 2a+1 and 2b+1. Their sum is 2a+2b+2 = 2(a+b+1), which is a multiple of 2, so it is even.']]);
+    $prov = db_one('SELECT score, award FROM ol_results WHERE contest_id = ? AND learner_id = ?', [$wc, $learnerP['id']]);
+    check('written answers wait for the judges (no award yet)', $prov !== null && (float) $prov['score'] === 2.0 && $prov['award'] === null);
+    db_exec('UPDATE ol_contests SET ends_at = UTC_TIMESTAMP(3) - INTERVAL 1 MINUTE WHERE id = ?', [$wc]);   // test only: the contest has ended
+    staff_sign_in('judge@demo.iqskool.com');
+    foreach (['/judge', '/judge/papers?contest=' . $wc, '/judge/appeals'] as $jp) {
+        check("$jp loads", get($jp)['status'] === 200);
+    }
+    $code = ol_paper_code($wc, $learnerP['id']);
+    $paperPage = get('/judge/marking?contest=' . $wc . '&paper=' . $code)['body'];
+    check('judges see the paper by code, not by name', str_contains($paperPage, $code) && !str_contains($paperPage, e((string) $learnerP['display_name'])));
+    $r = submit('/judge/papers?contest=' . $wc, '/handlers/judge-mark', ['action' => 'publish', 'contest' => $wc]);
+    check('results cannot be published with answers unmarked', db_one('SELECT status FROM ol_contests WHERE id = ?', [$wc])['status'] !== 'published');
+    submit('/judge/marking?contest=' . $wc . '&paper=' . $code, '/handlers/judge-mark', ['action' => 'mark', 'contest' => $wc, 'paper' => $code, 'position' => 3, 'points' => '4', 'comment' => 'Clear algebra; state the conclusion.']);
+    foreach (db_all('SELECT id FROM ol_integrity_flags WHERE contest_id = ? AND outcome IS NULL', [$wc]) as $fl) {
+        submit('/judge/marking?contest=' . $wc . '&paper=' . $code, '/handlers/judge-mark', ['action' => 'flag', 'contest' => $wc, 'paper' => $code, 'flag' => $fl['id'], 'outcome' => 'cleared']);
+    }
+    db_exec("UPDATE ol_integrity_flags SET outcome = 'cleared' WHERE contest_id = ? AND outcome IS NULL", [$wc]);   // other demo papers
+    db_exec("DELETE s FROM ol_submissions s JOIN ol_contest_problems p ON p.contest_id = s.contest_id AND p.position = s.position AND p.kind = 'written'
+             WHERE s.contest_id = ? AND s.learner_id <> ? AND NOT EXISTS (SELECT 1 FROM ol_marks m WHERE m.contest_id = s.contest_id AND m.learner_id = s.learner_id)", [$wc, $learnerP['id']]);   // other demo papers
+    submit('/judge/papers?contest=' . $wc, '/handlers/judge-mark', ['action' => 'publish', 'contest' => $wc]);
+    $fin = db_one('SELECT r.score, r.award, r.certificate_code, c.status FROM ol_results r JOIN ol_contests c ON c.id = r.contest_id WHERE r.contest_id = ? AND r.learner_id = ?', [$wc, $learnerP['id']]);
+    check('publishing adds the judges\' marks and gives the award', ($fin['status'] ?? '') === 'published' && (float) $fin['score'] === 6.0 && $fin['award'] === 'silver' && $fin['certificate_code'] !== null);
+    $event = get('/olympiad/event?slug=problem-solving-round-demo')['body'];
+    check('the public event page shows the leaderboard with first names only', str_contains($event, 'Leaderboard') && str_contains($event, '>' . e(ol_public_name((string) $learnerP['display_name'])) . '<')
+        && (!str_contains((string) $learnerP['display_name'], ' ') || !str_contains($event, e((string) $learnerP['display_name']))) && str_contains($event, 'Bright Futures Foundation'));
+    check('sponsor links are hidden from visitors', !str_contains(get('/olympiad/event?slug=problem-solving-round-demo')['body'], 'rel="sponsored'));
+    $api = json_decode(get('/api/v1/olympiad/leaderboard?contest=problem-solving-round-demo')['body'], true);
+    check('the leaderboard API returns final results', ($api['data']['final'] ?? false) === true && ($api['data']['leaderboard'][0]['rank'] ?? 0) === 1);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    submit('/parent/child?id=' . $learnerP['id'], '/handlers/appeal-submit', ['child' => $learnerP['id'], 'contest' => $wc, 'position' => '3', 'reason' => 'The proof states the conclusion in the last sentence; please look again.']);
+    $ap = db_one("SELECT id FROM ol_appeals WHERE contest_id = ? AND learner_id = ? AND status = 'open'", [$wc, $learnerP['id']]);
+    check('a parent appeals a published result', $ap !== null);
+    staff_sign_in('judge@demo.iqskool.com');
+    check('the head judge sees the appeal by paper code', str_contains(get('/judge/appeals')['body'], $code));
+    submit('/judge/appeals', '/handlers/judge-mark', ['action' => 'appeal', 'appeal' => $ap['id'] ?? '', 'decision' => 'uphold', 'points' => '5', 'note' => 'Agreed: the conclusion is stated. Full marks for problem 3.']);
+    $after = db_one('SELECT score, award FROM ol_results WHERE contest_id = ? AND learner_id = ?', [$wc, $learnerP['id']]);
+    check('upholding re-marks the paper and updates the award', (float) $after['score'] === 7.0 && $after['award'] === 'gold');
+}
+check('the leaderboards page loads', get('/leaderboard')['status'] === 200);
+check('the developer portal lists the webhook events', str_contains(get('/developers')['body'], 'class.created'));
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$sorg3 = school_orgs(auth_find_user_by_email('school@demo.iqskool.com') + ['roles' => ['school']])[0];
+check('/school/olympiad loads', get('/school/olympiad?org=' . $sorg3['id'])['status'] === 200);
+
+$crashes = crash_count() - $crashesBefore;
+check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);
 echo $fails === 0 ? "All auth checks passed.\n" : "$fails auth check(s) failed.\n";
 exit($fails === 0 ? 0 : 1);

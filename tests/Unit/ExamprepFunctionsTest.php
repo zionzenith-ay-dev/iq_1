@@ -57,4 +57,65 @@ final class ExamprepFunctionsTest extends TestCase
         $this->assertSame('nearly', ep_readiness(50));
         $this->assertSame('not_yet', ep_readiness(49));
     }
+
+    public function test_blueprints_predictions_and_scheduling(): void
+    {
+        if (!db_available()) {
+            $this->markTestSkipped('Database not available');
+        }
+        $staff = ['id' => '00000000-0000-0000-0000-0000000000e1', 'roles' => ['exam-manager']];
+        $exam = null;
+        foreach (em_exams() as $e) {
+            if ($e['subjects'] !== []) {
+                $exam = $e;
+                break;
+            }
+        }
+        if ($exam === null) {
+            $this->markTestSkipped('No exam with prepared subjects');
+        }
+        $sub = $exam['subjects'][0]['subject'];
+        $bad = em_blueprint_save($staff, $exam['code'], ['title' => 'x', 'minutes' => 2, 'items' => [$sub => 0]]);
+        $this->assertFalse($bad['ok']);
+        $this->assertEqualsCanonicalizing(['title', 'minutes', 'items'], array_keys($bad['errors']));
+        $this->assertTrue(em_blueprint_save($staff, $exam['code'], ['title' => 'Unit test mock', 'minutes' => 15, 'items' => [$sub => 9999]])['ok']);
+        $bp = ep_blueprint(examprep_exam($exam['code']) ?? $exam);
+        $this->assertSame(15, $bp['minutes']);
+        $this->assertLessThanOrEqual(ep_subject_pool($exam['subjects'][0]['level'], $sub), $bp['items'], 'capped by the pool');
+        em_blueprint_reset($staff, $exam['code']);
+        $this->assertFalse(ep_blueprint(examprep_exam($exam['code']) ?? $exam)['custom']);
+
+        $teacher = auth_find_user_by_email('teacher@demo.iqskool.com') + ['roles' => ['teacher']];
+        $r = ep_scheduled_create($teacher, ['exam_code' => $exam['code'], 'title' => 'x', 'opens_at' => '2030-01-02T10:00', 'closes_at' => '2030-01-01T10:00', 'class_id' => 'nope'], 'class');
+        $this->assertFalse($r['ok']);
+        $this->assertEqualsCanonicalizing(['title', 'closes_at', 'class_id'], array_keys($r['errors']));
+    }
+
+    public function test_prediction_weights_recent_sittings(): void
+    {
+        if (!db_available()) {
+            $this->markTestSkipped('Database not available');
+        }
+        $p = db_one("SELECT p.* FROM prf_learner_profiles p JOIN acc_users u ON u.id = p.user_id WHERE u.email = 'learner@demo.iqskool.com'");
+        if ($p === null) {
+            $this->markTestSkipped('Demo data not loaded');
+        }
+        $code = (string) db_one('SELECT code FROM ep_exams ORDER BY sort_order DESC LIMIT 1')['code'];
+        $existing = db_one("SELECT COUNT(*) AS n FROM ep_cbt_sessions WHERE learner_id = ? AND exam_code = ? AND status <> 'in_progress'", [$p['id'], $code]);
+        if ((int) $existing['n'] > 0) {
+            $this->markTestSkipped('The demo learner already has sittings for this exam');
+        }
+        $ids = [];
+        foreach ([[30, 3], [60, 2], [90, 1]] as [$pct, $daysAgo]) {   // oldest 30, newest 90
+            $ids[] = $id = uuid7();
+            db_exec("INSERT INTO ep_cbt_sessions (id, org_id, learner_id, exam_code, item_refs, minutes, deadline_at, status, total, pct, submitted_at)
+                     VALUES (?, ?, ?, ?, '[]', 10, UTC_TIMESTAMP(3), 'submitted', 10, ?, UTC_TIMESTAMP(3) - INTERVAL ? DAY)", [$id, $p['org_id'], $p['id'], $code, $pct, $daysAgo]);
+        }
+        $r = ep_predict($p, $code);
+        $this->assertSame(70, $r['pct'], '(90×3 + 60×2 + 30×1) / 6 = 70');
+        $this->assertSame('nearly', $r['band']);
+        $this->assertSame(3, $r['sittings']);
+        db_exec('DELETE FROM ep_cbt_sessions WHERE id IN (?, ?, ?)', $ids);
+        db_exec('DELETE FROM ep_score_predictions WHERE learner_id = ? AND exam_code = ?', [$p['id'], $code]);
+    }
 }

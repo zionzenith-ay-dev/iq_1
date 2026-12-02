@@ -7,7 +7,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 require_post();
 require_role('learner');
 $exam = (string) ($_POST['exam'] ?? '');
-$r = ep_cbt_start(current_learner_profile(), $exam);
+$r = ep_cbt_start(current_learner_profile(), $exam, (string) ($_POST['scheduled'] ?? ''));
 if (!$r['ok']) {
     flash('error', $r['error']);
     redirect('/learn/examprep/mocks?exam=' . rawurlencode($exam));

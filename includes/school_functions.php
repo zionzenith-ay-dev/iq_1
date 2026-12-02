@@ -284,7 +284,7 @@ function school_seats(string $orgId): array
                     (SELECT COUNT(*) FROM org_seat_allocations a WHERE a.subscription_id = s.id AND a.learner_id IS NOT NULL AND a.released_at IS NULL) AS assigned
                     FROM bil_subscriptions s WHERE s.org_id = ? AND EXISTS (SELECT 1 FROM org_seat_allocations a WHERE a.subscription_id = s.id)
                     ORDER BY s.current_period_end DESC', [$orgId]);
-    $learners = db_all("SELECT DISTINCT p.id, p.display_name, c.name AS class_name, a.id AS seat_id, s.current_period_end AS seat_until
+    $learners = db_all("SELECT DISTINCT p.id, p.display_name, p.band, c.name AS class_name, a.id AS seat_id, s.current_period_end AS seat_until
                         FROM cls_classes c JOIN cls_class_members m ON m.class_id = c.id AND m.member_type = 'learner'
                         JOIN prf_learner_profiles p ON p.id = m.member_id AND p.status = 'active'
                         LEFT JOIN org_seat_allocations a ON a.learner_id = p.id AND a.org_id = c.org_id AND a.released_at IS NULL

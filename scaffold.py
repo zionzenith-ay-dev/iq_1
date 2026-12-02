@@ -332,6 +332,8 @@ HANDLERS[("1.3", 1)].append("tk-lab-save")
 HANDLERS.setdefault(("1.7", 1), []).extend(["school-staff", "school-invite-answer"])
 HANDLERS[("2.4", 2)].extend(["educator-profile-save", "collection-save", "planner-save", "event-register"])
 HANDLERS.setdefault(("2.5", 2), []).extend(["school-data", "finance-invoice"])
+HANDLERS[("2.1", 2)].append("exam-manager-save")
+HANDLERS.setdefault(("3.1", 3), []).append("olympiad-team")
 HANDLERS[("3.1", 3)].extend(["olympiad-contest", "olympiad-daily"])
 for (step, phase), names in HANDLERS.items():
     for n in names:
@@ -602,7 +604,9 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("197_create_en_event_registrations", "Educator places at EdNet events (attendance counts as CPD)"),
                 ("198_create_en_planner_entries", "Teacher weekly planner slots"),
                 ("199_alter_en_resources_body", "Text of teacher-contributed resources"),
-                ("200_alter_bil_invoice_lines_seat", "School seat lines on invoices")]:
+                ("200_alter_bil_invoice_lines_seat", "School seat lines on invoices"),
+                ("201_alter_ol_written_and_slug", "Olympiad written answers and public event slugs"),
+                ("202_create_ep_scheduled_mocks", "National and class mock windows")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):
@@ -703,6 +707,9 @@ for path, kind, phase, step, desc in [
     ("templates/partials/report-concern.php", "template", 0, "0.10", "Report a concern form (children and adults) → safety queue"),
     ("templates/partials/sg-queue.php", "template", 0, "0.10", "Safeguarding queue with response-time timers"),
     ("templates/partials/school-invitations.php", "template", 1, "1.7", "Staff invitations for the signed-in adult, with accept and decline"),
+    ("templates/partials/mock-schedule-form.php", "template", 2, "2.1", "Schedule a national or class mock"),
+    ("templates/partials/mock-results.php", "template", 2, "2.1", "Results of a scheduled mock: scores and readiness spread"),
+    ("templates/partials/leaderboard.php", "template", 3, "3.1", "Public leaderboard table (first names only)"),
     ("tests/Support/PageClient.php", "test", 0, "0.6", "Renders a real page in a separate PHP process for feature tests"),
     ("tests/Support/PageTestCase.php", "test", 0, "0.6", "Base class for page feature tests: shared layout, CSP and form checks"),
     ("tests/E2E/helpers.js", "test", 0, "0.2", "Shared helpers for the Playwright journeys (sign-in, mail links, test set-up)"),
@@ -776,6 +783,7 @@ for f, phase, step, desc in [
     ("leaderboard-snapshot.php", 2, "2.2", "Snapshot Redis leaderboards"),
     ("credential-expiry.php", 2, "2.4", "Credential expiry reminders"),
     ("webhooks-deliver.php", 2, "2.6", "Queue and send signed outbound webhooks"),
+    ("prompt-feedback-sync.py", 0, "0.1", "Rebuild docs/prompt-feedback.md (every reply, word for word) from a session transcript"),
     ("retention-cleanup.php", 0, "0.4", "Retention and anonymisation"),
 ]:
     add(f"scripts/{f}", "script", phase, step, desc)

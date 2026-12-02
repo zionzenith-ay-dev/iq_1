@@ -1518,6 +1518,22 @@ CREATE TABLE IF NOT EXISTS ep_exams (
   FULLTEXT KEY ft_exam (name, full_name)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 102_create_ep_mock_blueprints
+CREATE TABLE IF NOT EXISTS ep_mock_blueprints (
+id UUID NOT NULL PRIMARY KEY,
+  exam_code VARCHAR(30) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  sections JSON NOT NULL,
+  minutes SMALLINT NOT NULL,
+  active TINYINT(1) NOT NULL DEFAULT 1,
+  updated_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_bp_exam (exam_code),
+  CHECK (JSON_VALID(sections)),
+  CHECK (minutes BETWEEN 5 AND 300)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
 -- 103_create_ep_cbt_sessions
 CREATE TABLE IF NOT EXISTS ep_cbt_sessions (
   id UUID NOT NULL PRIMARY KEY,
@@ -1549,6 +1565,18 @@ CREATE TABLE IF NOT EXISTS ep_cbt_responses (
   answered_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (session_id, position),
   CONSTRAINT fk_cbtr_session FOREIGN KEY (session_id) REFERENCES ep_cbt_sessions(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 105_create_ep_score_predictions
+CREATE TABLE IF NOT EXISTS ep_score_predictions (
+learner_id UUID NOT NULL,
+  exam_code VARCHAR(30) NOT NULL,
+  org_id UUID NOT NULL,
+  predicted_pct TINYINT UNSIGNED NOT NULL,
+  band VARCHAR(10) NOT NULL CHECK (band IN ('ready','nearly','not_yet')),
+  sittings TINYINT UNSIGNED NOT NULL,
+  computed_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (learner_id, exam_code)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 106_create_mg_ratings
@@ -2010,6 +2038,92 @@ CREATE TABLE IF NOT EXISTS ol_results (
   UNIQUE KEY uq_result_cert (certificate_code),
   KEY ix_result_learner (learner_id),
   CONSTRAINT fk_result_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 138_create_ol_teams
+CREATE TABLE IF NOT EXISTS ol_teams (
+id UUID NOT NULL PRIMARY KEY,
+  contest_id UUID NOT NULL,
+  school_org_id UUID NOT NULL,
+  name VARCHAR(80) NOT NULL,
+  coach_user_id UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_team_name (contest_id, school_org_id, name),
+  KEY ix_team_school (school_org_id),
+  CONSTRAINT fk_team_contest FOREIGN KEY (contest_id) REFERENCES ol_contests (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 139_create_ol_integrity_flags
+CREATE TABLE IF NOT EXISTS ol_integrity_flags (
+id UUID NOT NULL PRIMARY KEY,
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  `signal` VARCHAR(16) NOT NULL CHECK (`signal` IN ('timing','similarity','tab_switch','paste','judge_note')),
+  severity TINYINT NOT NULL DEFAULT 1,
+  details JSON NULL,
+  reviewed_by UUID NULL,
+  outcome VARCHAR(14) NULL CHECK (outcome IN ('cleared','warning','disqualified')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_flag_contest (contest_id, outcome),
+  CONSTRAINT fk_flag_contest FOREIGN KEY (contest_id) REFERENCES ol_contests (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 140_create_ol_judges
+CREATE TABLE IF NOT EXISTS ol_judges (
+contest_id UUID NOT NULL,
+  user_id UUID NOT NULL,
+  role VARCHAR(6) NOT NULL DEFAULT 'judge' CHECK (role IN ('head','judge')),
+  assigned_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (contest_id, user_id),
+  KEY ix_judge_user (user_id),
+  CONSTRAINT fk_judge_contest FOREIGN KEY (contest_id) REFERENCES ol_contests (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 141_create_ol_marks
+CREATE TABLE IF NOT EXISTS ol_marks (
+id UUID NOT NULL PRIMARY KEY,
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  position TINYINT NOT NULL,
+  judge_id UUID NOT NULL,
+  points DECIMAL(5,2) NOT NULL,
+  comment VARCHAR(500) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  UNIQUE KEY uq_mark (contest_id, learner_id, position, judge_id),
+  CONSTRAINT fk_mark_contest FOREIGN KEY (contest_id) REFERENCES ol_contests (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 142_create_ol_appeals
+CREATE TABLE IF NOT EXISTS ol_appeals (
+id UUID NOT NULL PRIMARY KEY,
+  contest_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  guardian_user_id UUID NOT NULL,
+  position TINYINT NULL,
+  reason TEXT NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','upheld','rejected')),
+  decided_by UUID NULL,
+  decision_note VARCHAR(1000) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  KEY ix_appeal_status (status, created_at),
+  CONSTRAINT fk_appeal_contest FOREIGN KEY (contest_id) REFERENCES ol_contests (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 143_create_ol_sponsors
+CREATE TABLE IF NOT EXISTS ol_sponsors (
+id UUID NOT NULL PRIMARY KEY,
+  name VARCHAR(160) NOT NULL,
+  website VARCHAR(255) NULL,
+  tier VARCHAR(8) NOT NULL DEFAULT 'partner' CHECK (tier IN ('title','gold','partner')),
+  season_id UUID NULL,
+  contest_id UUID NULL,
+  approved_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_sponsor_contest (contest_id),
+  KEY ix_sponsor_season (season_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 146_create_mg_quest_progress
@@ -2758,4 +2872,40 @@ ALTER TABLE en_resources ADD COLUMN IF NOT EXISTS body MEDIUMTEXT NULL AFTER sum
 -- 200_alter_bil_invoice_lines_seat
 ALTER TABLE bil_invoice_lines
   MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat'));
+
+-- 201_alter_ol_written_and_slug
+ALTER TABLE ol_contest_problems
+  MODIFY kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric','written'));
+
+ALTER TABLE ol_submissions
+  MODIFY answer TEXT NOT NULL;
+
+ALTER TABLE ol_contests
+  ADD COLUMN slug VARCHAR(100) NULL AFTER name,
+  ADD UNIQUE KEY uq_contest_slug (slug);
+
+UPDATE ol_contests SET slug = CONCAT(LOWER(TRIM(BOTH '-' FROM REGEXP_REPLACE(name, '[^A-Za-z0-9]+', '-'))), '-', LEFT(REPLACE(id, '-', ''), 6)) WHERE slug IS NULL;
+
+-- 202_create_ep_scheduled_mocks
+CREATE TABLE IF NOT EXISTS ep_scheduled_mocks (
+  id UUID NOT NULL PRIMARY KEY,
+  exam_code VARCHAR(30) NOT NULL,
+  title VARCHAR(160) NOT NULL,
+  scope VARCHAR(8) NOT NULL CHECK (scope IN ('national','class')),
+  class_id UUID NULL,
+  org_id UUID NULL,
+  opens_at DATETIME(3) NOT NULL,
+  closes_at DATETIME(3) NOT NULL,
+  created_by UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','cancelled')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  KEY ix_sm_window (status, opens_at, closes_at),
+  KEY ix_sm_class (class_id),
+  CHECK (closes_at > opens_at),
+  CHECK (scope = 'national' OR class_id IS NOT NULL)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+ALTER TABLE ep_cbt_sessions
+  ADD COLUMN scheduled_id UUID NULL AFTER exam_code,
+  ADD KEY ix_cbt_scheduled (scheduled_id);
 
