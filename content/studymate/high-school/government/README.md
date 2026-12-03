@@ -12,6 +12,24 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 4. Political parties and elections
 5. Nigerian political history
 6. International organisations
+7. Power, authority and legitimacy
+8. Forms of government
+9. Federalism in Nigeria
+10. Separation of powers and checks and balances
+11. Rule of law and judicial independence
+12. Citizenship, rights and duties
+13. Electoral systems and electoral bodies
+14. Public opinion, pressure groups and the media
+15. Public administration and public corporations
+16. Local government
+17. Pre-colonial political systems
+18. Colonial administration and constitutional development
+19. Nationalism in Nigeria
+20. Military rule in Nigeria
+21. Nigerian republics and constitutions since 1979
+22. Nigeria's foreign policy
+23. Political ideologies
+24. Political socialisation and political culture
 
 ## Per topic
 

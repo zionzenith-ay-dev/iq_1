@@ -616,6 +616,1770 @@
           "explain": "Africa."
         }
       ]
+    },
+    {
+      "code": "power-authority-and-legitimacy",
+      "title": "Power, authority and legitimacy",
+      "summary": "Distinguish power, authority, influence, legitimacy and sovereignty.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "These core concepts explain why people obey governments.",
+        "sections": [
+          {
+            "heading": "Definitions",
+            "body": [
+              "Power: ability to make others act (coercion). Authority: the right to exercise power (legal-rational, traditional, charismatic — Max Weber). Influence: persuasion without force. Legitimacy: acceptance of a government as rightful."
+            ]
+          },
+          {
+            "heading": "Sovereignty",
+            "body": [
+              "Supreme power of a state within its territory, free from external control. Internal and external sovereignty; de jure and de facto sovereignty; limitations include international law and public opinion."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A popular emir is obeyed because of tradition. What type of authority is this?",
+          "steps": [
+            "Weber identified three types.",
+            "Authority based on custom is traditional."
+          ],
+          "answer": "Traditional authority"
+        },
+        "key_points": [
+          "Authority is legitimate power.",
+          "Weber: legal, traditional, charismatic.",
+          "Sovereignty is supreme power."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Authority based on personal qualities is…",
+          "options": [
+            "legal-rational",
+            "coercive",
+            "charismatic",
+            "traditional"
+          ],
+          "answer": 2,
+          "hint": "Personality.",
+          "explain": "Charismatic."
+        },
+        {
+          "q": "Acceptance of a government as rightful is…",
+          "options": [
+            "sovereignty",
+            "legitimacy",
+            "coercion",
+            "anarchy"
+          ],
+          "answer": 1,
+          "hint": "Right.",
+          "explain": "Legitimacy."
+        },
+        {
+          "q": "Supreme power of a state is…",
+          "options": [
+            "sovereignty",
+            "influence",
+            "franchise",
+            "delegation"
+          ],
+          "answer": 0,
+          "hint": "Supreme.",
+          "explain": "Sovereignty."
+        },
+        {
+          "q": "Authority types were classified by…",
+          "options": [
+            "Karl Marx",
+            "Aristotle",
+            "Montesquieu",
+            "Max Weber"
+          ],
+          "answer": 3,
+          "hint": "Sociologist.",
+          "explain": "Max Weber."
+        },
+        {
+          "q": "A limitation on sovereignty is…",
+          "options": [
+            "a constitution only",
+            "taxation",
+            "international law",
+            "a large army"
+          ],
+          "answer": 2,
+          "hint": "External.",
+          "explain": "International law."
+        }
+      ]
+    },
+    {
+      "code": "forms-of-government",
+      "title": "Forms of government",
+      "summary": "Compare democracy, monarchy, aristocracy, oligarchy, dictatorship and theocracy.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Governments are classified by who holds power and how.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Monarchy (rule by a king/queen — absolute or constitutional), aristocracy (rule by the noble few), oligarchy (rule by a wealthy few), democracy (rule by the people — direct or representative), autocracy/dictatorship, theocracy (rule by religious leaders), totalitarianism."
+            ]
+          },
+          {
+            "heading": "Systems",
+            "body": [
+              "Unitary (power concentrated centrally — UK, Ghana), federal (power shared among tiers — Nigeria, USA), confederal (weak centre — old Swiss confederation). Presidential vs parliamentary systems."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which form of government is rule by religious leaders?",
+          "steps": [
+            "Religion is the basis of rule.",
+            "Theocracy."
+          ],
+          "answer": "Theocracy"
+        },
+        "key_points": [
+          "Classify by who rules.",
+          "Unitary, federal, confederal.",
+          "Presidential vs parliamentary."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Rule by a wealthy few is…",
+          "options": [
+            "democracy",
+            "monarchy",
+            "theocracy",
+            "oligarchy"
+          ],
+          "answer": 3,
+          "hint": "Few rich.",
+          "explain": "Oligarchy."
+        },
+        {
+          "q": "Britain is a…",
+          "options": [
+            "theocracy",
+            "military regime",
+            "constitutional monarchy",
+            "absolute monarchy"
+          ],
+          "answer": 2,
+          "hint": "King with parliament.",
+          "explain": "Constitutional monarchy."
+        },
+        {
+          "q": "A system with power concentrated at the centre is…",
+          "options": [
+            "feudal",
+            "unitary",
+            "federal",
+            "confederal"
+          ],
+          "answer": 1,
+          "hint": "One centre.",
+          "explain": "Unitary."
+        },
+        {
+          "q": "Direct democracy existed in ancient…",
+          "options": [
+            "Athens",
+            "Rome",
+            "Egypt",
+            "Mali"
+          ],
+          "answer": 0,
+          "hint": "City-state.",
+          "explain": "Athens."
+        },
+        {
+          "q": "Rule by a single person with absolute power is…",
+          "options": [
+            "democracy",
+            "aristocracy",
+            "confederation",
+            "dictatorship"
+          ],
+          "answer": 3,
+          "hint": "Autocrat.",
+          "explain": "Dictatorship."
+        }
+      ]
+    },
+    {
+      "code": "federalism-in-nigeria",
+      "title": "Federalism in Nigeria",
+      "summary": "Explain features, reasons for, and problems of Nigerian federalism.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Federalism divides powers between a central government and component units.",
+        "sections": [
+          {
+            "heading": "Features and reasons",
+            "body": [
+              "Written rigid constitution, division of powers (exclusive, concurrent, residual lists), supreme court as arbiter, bicameral legislature. Reasons for Nigeria: diversity, large size, fear of domination, colonial legacy (Richards and Lyttelton constitutions)."
+            ]
+          },
+          {
+            "heading": "Problems",
+            "body": [
+              "Revenue allocation disputes, resource control, state creation agitation, minority fears, over-centralisation, true federalism and restructuring debates."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which constitution first introduced federalism to Nigeria?",
+          "steps": [
+            "Regions gained their own powers in 1954.",
+            "The Lyttelton Constitution."
+          ],
+          "answer": "The Lyttelton Constitution of 1954"
+        },
+        "key_points": [
+          "Power shared between tiers.",
+          "Lyttelton 1954 introduced federalism.",
+          "Revenue allocation is contentious."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Federalism was introduced by the…",
+          "options": [
+            "1999 Constitution",
+            "Lyttelton Constitution 1954",
+            "Clifford Constitution 1922",
+            "Richards Constitution 1946"
+          ],
+          "answer": 1,
+          "hint": "1954.",
+          "explain": "Lyttelton."
+        },
+        {
+          "q": "Sharing federally collected revenue among tiers is…",
+          "options": [
+            "revenue allocation",
+            "budgeting",
+            "taxation",
+            "auditing"
+          ],
+          "answer": 0,
+          "hint": "Sharing.",
+          "explain": "Revenue allocation."
+        },
+        {
+          "q": "Agitation by oil-producing states to control resources is…",
+          "options": [
+            "state creation",
+            "secession only",
+            "privatisation",
+            "resource control"
+          ],
+          "answer": 3,
+          "hint": "Oil.",
+          "explain": "Resource control."
+        },
+        {
+          "q": "A federal legislature usually has…",
+          "options": [
+            "no chambers",
+            "four chambers",
+            "two chambers",
+            "one chamber"
+          ],
+          "answer": 2,
+          "hint": "Bicameral.",
+          "explain": "Two chambers."
+        },
+        {
+          "q": "The arbiter in federal disputes is the…",
+          "options": [
+            "Senate President",
+            "Supreme Court",
+            "President",
+            "INEC"
+          ],
+          "answer": 1,
+          "hint": "Courts.",
+          "explain": "Supreme Court."
+        }
+      ]
+    },
+    {
+      "code": "separation-of-powers-and-checks-and-balances",
+      "title": "Separation of powers and checks and balances",
+      "summary": "Explain Montesquieu's doctrine and how Nigeria applies it.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Separation of powers prevents tyranny by dividing government functions.",
+        "sections": [
+          {
+            "heading": "The doctrine",
+            "body": [
+              "Baron de Montesquieu (The Spirit of Laws, 1748): legislative, executive and judicial powers should be held by different bodies and persons. Strict separation is impossible in practice."
+            ]
+          },
+          {
+            "heading": "Checks and balances in Nigeria",
+            "body": [
+              "President can veto bills; National Assembly can override (two-thirds), approve appointments, impeach; courts review laws and executive actions (judicial review); President appoints judges with Senate confirmation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can the National Assembly check the President?",
+          "steps": [
+            "The legislature has oversight powers.",
+            "It can impeach, override vetoes and approve budgets."
+          ],
+          "answer": "By impeachment, veto override, budget control and confirming appointments"
+        },
+        "key_points": [
+          "Montesquieu proposed separation.",
+          "Each arm checks the others.",
+          "Judicial review limits power."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The doctrine of separation of powers is associated with…",
+          "options": [
+            "Montesquieu",
+            "Rousseau",
+            "Hobbes",
+            "Plato"
+          ],
+          "answer": 0,
+          "hint": "French.",
+          "explain": "Montesquieu."
+        },
+        {
+          "q": "Courts declaring a law unconstitutional is…",
+          "options": [
+            "veto",
+            "impeachment",
+            "delegated legislation",
+            "judicial review"
+          ],
+          "answer": 3,
+          "hint": "Courts.",
+          "explain": "Judicial review."
+        },
+        {
+          "q": "A presidential veto can be overridden by…",
+          "options": [
+            "INEC",
+            "a referendum only",
+            "a two-thirds majority of the legislature",
+            "a simple majority of judges"
+          ],
+          "answer": 2,
+          "hint": "Override.",
+          "explain": "Two-thirds majority."
+        },
+        {
+          "q": "Removing the President through the legislature is…",
+          "options": [
+            "referendum",
+            "impeachment",
+            "recall",
+            "veto"
+          ],
+          "answer": 1,
+          "hint": "Remove.",
+          "explain": "Impeachment."
+        },
+        {
+          "q": "The Senate confirms…",
+          "options": [
+            "ministerial appointments",
+            "court judgements",
+            "election results",
+            "state budgets"
+          ],
+          "answer": 0,
+          "hint": "Approve.",
+          "explain": "Ministerial appointments."
+        }
+      ]
+    },
+    {
+      "code": "rule-of-law-and-judicial-independence",
+      "title": "Rule of law and judicial independence",
+      "summary": "Explain the rule of law, its limitations and judicial independence.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The rule of law means everyone is subject to the law and no one is above it.",
+        "sections": [
+          {
+            "heading": "Rule of law",
+            "body": [
+              "A. V. Dicey: supremacy of law, equality before the law, rights protected by courts. Limitations: immunity clause (Section 308 for President, VP, governors), state of emergency, diplomatic immunity, delegated legislation, military rule."
+            ]
+          },
+          {
+            "heading": "Judicial independence",
+            "body": [
+              "Security of tenure, good salaries from the Consolidated Revenue Fund, appointment through the National Judicial Council, immunity from suits for judicial acts, separation from the executive."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name one limitation to the rule of law in Nigeria.",
+          "steps": [
+            "Some officers cannot be sued while in office.",
+            "The immunity clause (Section 308)."
+          ],
+          "answer": "The immunity clause for the President, Vice-President, governors and deputies"
+        },
+        "key_points": [
+          "Dicey: supremacy and equality.",
+          "Immunity limits the rule of law.",
+          "NJC protects judicial independence."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The rule of law was popularised by…",
+          "options": [
+            "Lugard",
+            "A. V. Dicey",
+            "John Locke",
+            "Karl Marx"
+          ],
+          "answer": 1,
+          "hint": "British jurist.",
+          "explain": "A. V. Dicey."
+        },
+        {
+          "q": "Section 308 of the constitution provides…",
+          "options": [
+            "immunity for certain office holders",
+            "freedom of religion",
+            "state creation",
+            "citizenship"
+          ],
+          "answer": 0,
+          "hint": "Immunity.",
+          "explain": "Immunity."
+        },
+        {
+          "q": "Judges are recommended for appointment by the…",
+          "options": [
+            "INEC",
+            "Senate only",
+            "Police Service Commission",
+            "National Judicial Council"
+          ],
+          "answer": 3,
+          "hint": "NJC.",
+          "explain": "National Judicial Council."
+        },
+        {
+          "q": "Equality before the law means…",
+          "options": [
+            "only the poor are tried",
+            "the President makes laws",
+            "everyone is subject to the same law",
+            "judges are above the law"
+          ],
+          "answer": 2,
+          "hint": "Same law.",
+          "explain": "Everyone equal."
+        },
+        {
+          "q": "Security of tenure for judges promotes…",
+          "options": [
+            "partisanship",
+            "independence",
+            "corruption",
+            "delays"
+          ],
+          "answer": 1,
+          "hint": "Protection.",
+          "explain": "Independence."
+        }
+      ]
+    },
+    {
+      "code": "citizenship-rights-and-duties",
+      "title": "Citizenship, rights and duties",
+      "summary": "Explain fundamental human rights in Chapter IV and limitations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Citizens enjoy rights guaranteed by the constitution and owe duties to the state.",
+        "sections": [
+          {
+            "heading": "Chapter IV rights",
+            "body": [
+              "Life, dignity, personal liberty, fair hearing, private and family life, thought, conscience and religion, expression and press, peaceful assembly and association, movement, freedom from discrimination, property."
+            ]
+          },
+          {
+            "heading": "Limitations and protection",
+            "body": [
+              "Rights may be limited in the interest of defence, public safety, order, morality, health, and during emergencies, or by court order. Protected by courts, NHRC, civil society, press. Chapter II (directive principles) is non-justiciable."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Can a citizen sue the government for failing to provide free education under Chapter II?",
+          "steps": [
+            "Chapter II is non-justiciable.",
+            "Courts cannot enforce it directly."
+          ],
+          "answer": "Generally no — Chapter II is non-justiciable"
+        },
+        "key_points": [
+          "Chapter IV rights are justiciable.",
+          "Rights have limits.",
+          "Chapter II is non-justiciable."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Fundamental rights are in Chapter…",
+          "options": [
+            "I",
+            "IV",
+            "II",
+            "VI"
+          ],
+          "answer": 1,
+          "hint": "Rights.",
+          "explain": "IV."
+        },
+        {
+          "q": "Chapter II contains…",
+          "options": [
+            "fundamental objectives and directive principles",
+            "fundamental rights",
+            "the judiciary",
+            "citizenship"
+          ],
+          "answer": 0,
+          "hint": "Policy.",
+          "explain": "Fundamental objectives."
+        },
+        {
+          "q": "Non-justiciable means…",
+          "options": [
+            "can be enforced in court",
+            "unconstitutional",
+            "temporary",
+            "cannot be enforced in court"
+          ],
+          "answer": 3,
+          "hint": "Courts.",
+          "explain": "Cannot be enforced in court."
+        },
+        {
+          "q": "The right to a fair hearing includes…",
+          "options": [
+            "no lawyer",
+            "secret trial always",
+            "being heard before judgement",
+            "automatic conviction"
+          ],
+          "answer": 2,
+          "hint": "Justice.",
+          "explain": "Being heard."
+        },
+        {
+          "q": "Rights may be restricted in the interest of…",
+          "options": [
+            "personal revenge",
+            "public safety",
+            "a politician's wishes",
+            "a company's profit"
+          ],
+          "answer": 1,
+          "hint": "Lawful limits.",
+          "explain": "Public safety."
+        }
+      ]
+    },
+    {
+      "code": "electoral-systems-and-electoral-bodies",
+      "title": "Electoral systems and electoral bodies",
+      "summary": "Compare electoral systems and describe INEC's functions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Electoral systems convert votes into seats.",
+        "sections": [
+          {
+            "heading": "Systems",
+            "body": [
+              "Simple majority/first-past-the-post (Nigeria's legislative elections), absolute majority with run-off, proportional representation (party list), mixed systems. Nigeria's presidential election: majority plus at least 25% in two-thirds of states and FCT."
+            ]
+          },
+          {
+            "heading": "INEC",
+            "body": [
+              "Registers voters and parties, delimits constituencies, conducts elections, monitors party finances and campaigns, declares results. Electoral Act 2022 introduced BVAS and electronic transmission. Problems: rigging, violence, vote buying, apathy."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the \"25% rule\" in Nigerian presidential elections?",
+          "steps": [
+            "The winner needs geographic spread.",
+            "At least 25% of votes in two-thirds of the states and the FCT."
+          ],
+          "answer": "The winner must get at least 25% of votes in two-thirds of the states and the FCT"
+        },
+        "key_points": [
+          "FPTP vs proportional representation.",
+          "INEC conducts elections.",
+          "Electoral Act 2022 brought BVAS."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The candidate with the most votes wins under…",
+          "options": [
+            "second ballot",
+            "party list",
+            "first-past-the-post",
+            "proportional representation"
+          ],
+          "answer": 2,
+          "hint": "Plurality.",
+          "explain": "First-past-the-post."
+        },
+        {
+          "q": "Seats allocated by share of votes is…",
+          "options": [
+            "run-off",
+            "proportional representation",
+            "simple majority",
+            "gerrymandering"
+          ],
+          "answer": 1,
+          "hint": "Proportion.",
+          "explain": "Proportional representation."
+        },
+        {
+          "q": "The electoral law of 2022 is the…",
+          "options": [
+            "Electoral Act 2022",
+            "Land Use Act",
+            "Police Act",
+            "FOI Act"
+          ],
+          "answer": 0,
+          "hint": "Recent.",
+          "explain": "Electoral Act 2022."
+        },
+        {
+          "q": "Dividing a country into constituencies is…",
+          "options": [
+            "collation",
+            "registration",
+            "adjudication",
+            "delimitation"
+          ],
+          "answer": 3,
+          "hint": "Boundaries.",
+          "explain": "Delimitation."
+        },
+        {
+          "q": "Manipulating constituency boundaries for advantage is…",
+          "options": [
+            "franchise",
+            "canvassing",
+            "gerrymandering",
+            "delimitation"
+          ],
+          "answer": 2,
+          "hint": "Unfair.",
+          "explain": "Gerrymandering."
+        }
+      ]
+    },
+    {
+      "code": "public-opinion-pressure-groups-and-the-media",
+      "title": "Public opinion, pressure groups and the media",
+      "summary": "Explain public opinion, pressure groups and the role of mass media.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Public opinion and organised groups shape government decisions.",
+        "sections": [
+          {
+            "heading": "Public opinion and pressure groups",
+            "body": [
+              "Public opinion is the views held by citizens on issues, measured by polls, elections, letters, protests. Pressure groups: interest (NLC, NMA, NBA), promotional (human rights groups), institutional, anomic. Methods: lobbying, strikes, petitions, litigation, propaganda."
+            ]
+          },
+          {
+            "heading": "The media",
+            "body": [
+              "Inform, educate, set agendas, mobilise, watchdog on government. Limitations: ownership bias, censorship, sensationalism, fake news. Regulated by NBC (broadcasting)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do pressure groups differ from political parties?",
+          "steps": [
+            "Parties seek to control government.",
+            "Pressure groups only seek to influence policy."
+          ],
+          "answer": "Pressure groups seek influence, not control of government"
+        },
+        "key_points": [
+          "Public opinion shapes policy.",
+          "Pressure groups lobby.",
+          "Media are watchdogs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Nigerian Bar Association is a…",
+          "options": [
+            "pressure group",
+            "political party",
+            "arm of government",
+            "court"
+          ],
+          "answer": 0,
+          "hint": "Lawyers.",
+          "explain": "Pressure group."
+        },
+        {
+          "q": "Broadcasting in Nigeria is regulated by the…",
+          "options": [
+            "NCC only",
+            "INEC",
+            "NPC",
+            "NBC"
+          ],
+          "answer": 3,
+          "hint": "Broadcasting Commission.",
+          "explain": "NBC."
+        },
+        {
+          "q": "A survey of citizens' views is an…",
+          "options": [
+            "census",
+            "referendum only",
+            "opinion poll",
+            "election"
+          ],
+          "answer": 2,
+          "hint": "Survey.",
+          "explain": "Opinion poll."
+        },
+        {
+          "q": "A method of pressure groups is…",
+          "options": [
+            "appointing judges",
+            "lobbying",
+            "contesting elections",
+            "forming cabinets"
+          ],
+          "answer": 1,
+          "hint": "Influence.",
+          "explain": "Lobbying."
+        },
+        {
+          "q": "A spontaneous, violent group protest is an…",
+          "options": [
+            "anomic group action",
+            "institutional group",
+            "political party",
+            "cabinet"
+          ],
+          "answer": 0,
+          "hint": "Unorganised.",
+          "explain": "Anomic."
+        }
+      ]
+    },
+    {
+      "code": "public-administration-and-public-corporations",
+      "title": "Public administration and public corporations",
+      "summary": "Explain the civil service, public corporations and their control.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Public administration carries out government policies.",
+        "sections": [
+          {
+            "heading": "Civil service",
+            "body": [
+              "Features: permanence, neutrality, anonymity, impartiality, hierarchy. Federal Civil Service Commission recruits and disciplines. Reforms: Udoji (1974), Ayida, Oronsaye reports."
+            ]
+          },
+          {
+            "heading": "Public corporations",
+            "body": [
+              "Statutory bodies providing services (e.g. NIPOST, NRC). Controlled by ministers, legislature, courts and audits. Problems: corruption, political interference, poor funding, inefficiency — leading to privatisation and commercialisation (Bureau of Public Enterprises)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which agency handles privatisation in Nigeria?",
+          "steps": [
+            "It manages the sale of public enterprises.",
+            "Bureau of Public Enterprises."
+          ],
+          "answer": "The Bureau of Public Enterprises (BPE)"
+        },
+        "key_points": [
+          "Civil service is permanent and neutral.",
+          "Public corporations are statutory.",
+          "BPE manages privatisation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Federal civil servants are recruited by the…",
+          "options": [
+            "EFCC",
+            "Federal Civil Service Commission",
+            "INEC",
+            "NJC"
+          ],
+          "answer": 1,
+          "hint": "Commission.",
+          "explain": "FCSC."
+        },
+        {
+          "q": "Nigerian Railway Corporation is a…",
+          "options": [
+            "public corporation",
+            "private company",
+            "ministry",
+            "pressure group"
+          ],
+          "answer": 0,
+          "hint": "Statutory.",
+          "explain": "Public corporation."
+        },
+        {
+          "q": "BPE stands for Bureau of Public…",
+          "options": [
+            "Education",
+            "Elections",
+            "Energy",
+            "Enterprises"
+          ],
+          "answer": 3,
+          "hint": "Privatisation.",
+          "explain": "Enterprises."
+        },
+        {
+          "q": "A 1974 civil service reform was the…",
+          "options": [
+            "Willink report",
+            "Macpherson report",
+            "Udoji report",
+            "Lyttelton report"
+          ],
+          "answer": 2,
+          "hint": "Salaries.",
+          "explain": "Udoji."
+        },
+        {
+          "q": "Civil servants not taking part in partisan politics shows…",
+          "options": [
+            "hierarchy",
+            "neutrality",
+            "anonymity",
+            "permanence"
+          ],
+          "answer": 1,
+          "hint": "Impartial.",
+          "explain": "Neutrality."
+        }
+      ]
+    },
+    {
+      "code": "local-government",
+      "title": "Local government",
+      "summary": "Explain local government structure, functions, the 1976 reform and problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Local government is the tier closest to the people.",
+        "sections": [
+          {
+            "heading": "1976 reform and structure",
+            "body": [
+              "The 1976 reform made local government a uniform third tier with elected councils and statutory revenue. Today: 774 LGAs, executive chairman and councillors (legislature)."
+            ]
+          },
+          {
+            "heading": "Functions and problems",
+            "body": [
+              "Markets, motor parks, primary health care, births/deaths registration, refuse disposal, rural roads, primary education support. Problems: state interference (joint accounts), caretaker committees, corruption, poor revenue. Local government autonomy debates continue."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What did the 1976 local government reform achieve?",
+          "steps": [
+            "Before 1976 local governments differed by region.",
+            "It created a uniform, single-tier third level of government."
+          ],
+          "answer": "A uniform, elected, single-tier local government system across Nigeria"
+        },
+        "key_points": [
+          "1976 reform: third tier.",
+          "774 LGAs.",
+          "Autonomy is debated."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The 1976 reform made local government…",
+          "options": [
+            "a third tier of government",
+            "abolished",
+            "part of the judiciary",
+            "private"
+          ],
+          "answer": 0,
+          "hint": "Uniform.",
+          "explain": "A third tier."
+        },
+        {
+          "q": "The local government legislature is made up of…",
+          "options": [
+            "senators",
+            "ministers",
+            "judges",
+            "councillors"
+          ],
+          "answer": 3,
+          "hint": "Ward.",
+          "explain": "Councillors."
+        },
+        {
+          "q": "Appointed officials replacing elected councils are…",
+          "options": [
+            "tribunals",
+            "commissions",
+            "caretaker committees",
+            "cabinets"
+          ],
+          "answer": 2,
+          "hint": "Unelected.",
+          "explain": "Caretaker committees."
+        },
+        {
+          "q": "A function of local government is…",
+          "options": [
+            "foreign policy",
+            "maintaining markets",
+            "printing currency",
+            "defence"
+          ],
+          "answer": 1,
+          "hint": "Local.",
+          "explain": "Markets."
+        },
+        {
+          "q": "A problem of local government is…",
+          "options": [
+            "state interference in funds",
+            "too much autonomy",
+            "excess revenue",
+            "no elections ever"
+          ],
+          "answer": 0,
+          "hint": "Joint account.",
+          "explain": "State interference."
+        }
+      ]
+    },
+    {
+      "code": "pre-colonial-political-systems",
+      "title": "Pre-colonial political systems",
+      "summary": "Describe the Hausa-Fulani, Yoruba and Igbo pre-colonial systems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigerian societies had organised political systems before colonial rule.",
+        "sections": [
+          {
+            "heading": "Hausa-Fulani and Yoruba",
+            "body": [
+              "Hausa-Fulani (after the 1804 jihad): centralised emirates under emirs, with officials (Waziri, Galadima, Madawaki), Sharia courts, and allegiance to the Sultan of Sokoto. Yoruba: Oba (e.g. Alaafin of Oyo) checked by the Oyomesi led by the Bashorun and the Ogboni society."
+            ]
+          },
+          {
+            "heading": "Igbo",
+            "body": [
+              "Largely decentralised (acephalous): council of elders, Ofo title holders, age grades, Umuada, Ozo title society, oracles and village assemblies. Direct democracy at village level."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which body checked the powers of the Alaafin of Oyo?",
+          "steps": [
+            "The Alaafin was not absolute.",
+            "The Oyomesi could even ask him to commit suicide."
+          ],
+          "answer": "The Oyomesi (checked in turn by the Ogboni)"
+        },
+        "key_points": [
+          "Hausa-Fulani: centralised emirates.",
+          "Yoruba: Oba checked by Oyomesi.",
+          "Igbo: decentralised and democratic."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Igbo pre-colonial system was…",
+          "options": [
+            "a monarchy only",
+            "a theocracy",
+            "decentralised (acephalous)",
+            "highly centralised"
+          ],
+          "answer": 2,
+          "hint": "No single ruler.",
+          "explain": "Decentralised."
+        },
+        {
+          "q": "The Oyomesi was led by the…",
+          "options": [
+            "Ozo",
+            "Bashorun",
+            "Emir",
+            "Waziri"
+          ],
+          "answer": 1,
+          "hint": "Prime minister.",
+          "explain": "Bashorun."
+        },
+        {
+          "q": "The 1804 jihad was led by…",
+          "options": [
+            "Usman dan Fodio",
+            "Ahmadu Bello",
+            "Oduduwa",
+            "Jaja of Opobo"
+          ],
+          "answer": 0,
+          "hint": "Sokoto.",
+          "explain": "Usman dan Fodio."
+        },
+        {
+          "q": "In the emirate system, the Waziri was the…",
+          "options": [
+            "army commander",
+            "treasurer",
+            "judge",
+            "prime minister/chief adviser"
+          ],
+          "answer": 3,
+          "hint": "Adviser.",
+          "explain": "Prime minister."
+        },
+        {
+          "q": "Age grades in Igbo society helped with…",
+          "options": [
+            "royal succession",
+            "foreign trade only",
+            "community projects and security",
+            "tax collection for the British"
+          ],
+          "answer": 2,
+          "hint": "Groups.",
+          "explain": "Community projects."
+        }
+      ]
+    },
+    {
+      "code": "colonial-administration-and-constitutional-development",
+      "title": "Colonial administration and constitutional development",
+      "summary": "Trace British rule and constitutions from Clifford to Independence.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "British colonial rule shaped Nigeria's political institutions.",
+        "sections": [
+          {
+            "heading": "Colonial rule",
+            "body": [
+              "Indirect rule (Lugard) used traditional rulers — successful in the north, failed in the east (Aba Women's Riot 1929). Amalgamation 1914."
+            ]
+          },
+          {
+            "heading": "Constitutions",
+            "body": [
+              "Clifford 1922 (elective principle, first elections in Lagos and Calabar), Richards 1946 (regionalism), Macpherson 1951 (consultation, regional houses), Lyttelton 1954 (federalism), Independence Constitution 1960, Republican Constitution 1963."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which constitution introduced the elective principle?",
+          "steps": [
+            "Africans could elect members for the first time.",
+            "The Clifford Constitution of 1922."
+          ],
+          "answer": "The Clifford Constitution (1922)"
+        },
+        "key_points": [
+          "Indirect rule failed in the east.",
+          "Clifford: elective principle.",
+          "Richards: regionalism; Lyttelton: federalism."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Indirect rule was introduced by…",
+          "options": [
+            "Macpherson",
+            "Richards",
+            "Lord Lugard",
+            "Clifford"
+          ],
+          "answer": 2,
+          "hint": "Amalgamation.",
+          "explain": "Lugard."
+        },
+        {
+          "q": "Regionalism was introduced by the…",
+          "options": [
+            "1963 Constitution",
+            "Richards Constitution 1946",
+            "Clifford Constitution 1922",
+            "Lyttelton Constitution 1954"
+          ],
+          "answer": 1,
+          "hint": "1946.",
+          "explain": "Richards."
+        },
+        {
+          "q": "The Aba Women's Riot took place in…",
+          "options": [
+            "1929",
+            "1914",
+            "1960",
+            "1946"
+          ],
+          "answer": 0,
+          "hint": "Taxation.",
+          "explain": "1929."
+        },
+        {
+          "q": "Nigeria became a republic in…",
+          "options": [
+            "1960",
+            "1966",
+            "1979",
+            "1963"
+          ],
+          "answer": 3,
+          "hint": "Republican constitution.",
+          "explain": "1963."
+        },
+        {
+          "q": "The constitution produced after wide consultation in 1951 was the…",
+          "options": [
+            "Richards Constitution",
+            "Lyttelton Constitution",
+            "Macpherson Constitution",
+            "Clifford Constitution"
+          ],
+          "answer": 2,
+          "hint": "Consultation.",
+          "explain": "Macpherson."
+        }
+      ]
+    },
+    {
+      "code": "nationalism-in-nigeria",
+      "title": "Nationalism in Nigeria",
+      "summary": "Explain the rise of nationalism, nationalist leaders and the road to independence.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nationalism is the desire of a people to govern themselves.",
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": [
+              "Colonial exploitation, racial discrimination, Western education, World War II experiences, the press (West African Pilot), influence of Pan-Africanism and India's independence."
+            ]
+          },
+          {
+            "heading": "Leaders and parties",
+            "body": [
+              "Herbert Macaulay (NNDP 1923, father of Nigerian nationalism), Nnamdi Azikiwe (NCNC), Obafemi Awolowo (Action Group), Ahmadu Bello (NPC), Aminu Kano (NEPU), Margaret Ekpo and Funmilayo Ransome-Kuti. Independence on 1 October 1960."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Who formed Nigeria's first political party?",
+          "steps": [
+            "The NNDP was formed in 1923.",
+            "Herbert Macaulay."
+          ],
+          "answer": "Herbert Macaulay (NNDP, 1923)"
+        },
+        "key_points": [
+          "Many causes of nationalism.",
+          "Macaulay: father of nationalism.",
+          "Regional parties emerged."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The NNDP was formed in…",
+          "options": [
+            "1951",
+            "1960",
+            "1923",
+            "1944"
+          ],
+          "answer": 2,
+          "hint": "First party.",
+          "explain": "1923."
+        },
+        {
+          "q": "The NCNC was led by…",
+          "options": [
+            "Aminu Kano",
+            "Nnamdi Azikiwe",
+            "Obafemi Awolowo",
+            "Ahmadu Bello"
+          ],
+          "answer": 1,
+          "hint": "Zik.",
+          "explain": "Azikiwe."
+        },
+        {
+          "q": "The Action Group was led by…",
+          "options": [
+            "Obafemi Awolowo",
+            "Tafawa Balewa",
+            "Herbert Macaulay",
+            "Anthony Enahoro"
+          ],
+          "answer": 0,
+          "hint": "West.",
+          "explain": "Awolowo."
+        },
+        {
+          "q": "The newspaper West African Pilot was founded by…",
+          "options": [
+            "Awolowo",
+            "Lugard",
+            "Macaulay",
+            "Nnamdi Azikiwe"
+          ],
+          "answer": 3,
+          "hint": "Press.",
+          "explain": "Azikiwe."
+        },
+        {
+          "q": "A cause of nationalism was…",
+          "options": [
+            "no education",
+            "lack of newspapers",
+            "racial discrimination",
+            "good colonial pay"
+          ],
+          "answer": 2,
+          "hint": "Grievance.",
+          "explain": "Racial discrimination."
+        }
+      ]
+    },
+    {
+      "code": "military-rule-in-nigeria",
+      "title": "Military rule in Nigeria",
+      "summary": "Explain military coups, features of military rule and its impact.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria experienced long periods of military rule between 1966 and 1999.",
+        "sections": [
+          {
+            "heading": "Coups and regimes",
+            "body": [
+              "January 1966 (Ironsi), July 1966 (Gowon), 1975 (Murtala, then Obasanjo), 1983 (Buhari), 1985 (Babangida), 1993 (Abacha after the ICG), 1998–99 (Abubakar transition)."
+            ]
+          },
+          {
+            "heading": "Features and impact",
+            "body": [
+              "Suspension of the constitution, rule by decrees, Supreme Military Council, unitary command structure, suppression of rights. Achievements claimed: state creation, unity schools, NYSC; negative: human rights abuses, corruption, weakened institutions, civil war 1967–70."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How did military governments make laws?",
+          "steps": [
+            "Legislatures were dissolved.",
+            "They ruled by decrees and edicts."
+          ],
+          "answer": "By decrees (federal) and edicts (states)"
+        },
+        "key_points": [
+          "Coups from 1966 to 1993.",
+          "Decrees replaced acts.",
+          "Mixed legacy."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria's first military coup was in…",
+          "options": [
+            "January 1966",
+            "July 1966",
+            "1975",
+            "1983"
+          ],
+          "answer": 0,
+          "hint": "First.",
+          "explain": "January 1966."
+        },
+        {
+          "q": "Military laws at the federal level were…",
+          "options": [
+            "bills",
+            "by-laws",
+            "edicts only",
+            "decrees"
+          ],
+          "answer": 3,
+          "hint": "Federal.",
+          "explain": "Decrees."
+        },
+        {
+          "q": "The Nigerian Civil War lasted from…",
+          "options": [
+            "1975 to 1979",
+            "1983 to 1985",
+            "1967 to 1970",
+            "1960 to 1963"
+          ],
+          "answer": 2,
+          "hint": "Biafra.",
+          "explain": "1967–1970."
+        },
+        {
+          "q": "The military handed power to civilians in 1979 and again in…",
+          "options": [
+            "2007",
+            "1999",
+            "1985",
+            "1993"
+          ],
+          "answer": 1,
+          "hint": "Fourth Republic.",
+          "explain": "1999."
+        },
+        {
+          "q": "A feature of military rule is…",
+          "options": [
+            "suspension of the constitution",
+            "regular elections",
+            "independent legislature",
+            "free press always"
+          ],
+          "answer": 0,
+          "hint": "Decrees.",
+          "explain": "Suspension of the constitution."
+        }
+      ]
+    },
+    {
+      "code": "nigerian-republics-and-constitutions-since-1979",
+      "title": "Nigerian republics and constitutions since 1979",
+      "summary": "Compare the 1979 and 1999 constitutions and the presidential system.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria adopted the presidential system in 1979.",
+        "sections": [
+          {
+            "heading": "Second to Fourth Republic",
+            "body": [
+              "Second Republic (1979–83, Shagari) under the 1979 Constitution; aborted Third Republic (1993 election annulled); Fourth Republic from 1999 (Obasanjo) under the 1999 Constitution (amended several times)."
+            ]
+          },
+          {
+            "heading": "Presidential system",
+            "body": [
+              "Executive President is head of state and government, elected for four years (maximum two terms), ministers not members of the legislature, separation of powers, bicameral National Assembly, federal character."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How long is a president's term under the 1999 Constitution?",
+          "steps": [
+            "Elections are periodic.",
+            "Four years, maximum two terms."
+          ],
+          "answer": "Four years, renewable once"
+        },
+        "key_points": [
+          "Presidential system since 1979.",
+          "Fourth Republic since 1999.",
+          "Two four-year terms."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The presidential system was adopted in…",
+          "options": [
+            "1960",
+            "1963",
+            "1999",
+            "1979"
+          ],
+          "answer": 3,
+          "hint": "Second Republic.",
+          "explain": "1979."
+        },
+        {
+          "q": "The President of the Second Republic was…",
+          "options": [
+            "Nnamdi Azikiwe",
+            "Goodluck Jonathan",
+            "Shehu Shagari",
+            "Olusegun Obasanjo"
+          ],
+          "answer": 2,
+          "hint": "1979–83.",
+          "explain": "Shagari."
+        },
+        {
+          "q": "In the presidential system, ministers…",
+          "options": [
+            "head the judiciary",
+            "are not members of the legislature",
+            "must be senators",
+            "are elected directly"
+          ],
+          "answer": 1,
+          "hint": "Separation.",
+          "explain": "Not legislators."
+        },
+        {
+          "q": "The annulled 1993 election was won by…",
+          "options": [
+            "M. K. O. Abiola",
+            "Bashir Tofa",
+            "Shagari",
+            "Obasanjo"
+          ],
+          "answer": 0,
+          "hint": "June 12.",
+          "explain": "M. K. O. Abiola."
+        },
+        {
+          "q": "The President is both head of state and…",
+          "options": [
+            "chief justice",
+            "senate president",
+            "INEC chairman",
+            "head of government"
+          ],
+          "answer": 3,
+          "hint": "Executive.",
+          "explain": "Head of government."
+        }
+      ]
+    },
+    {
+      "code": "nigerias-foreign-policy",
+      "title": "Nigeria's foreign policy",
+      "summary": "Explain Nigeria's foreign policy principles, Africa as centrepiece and its roles abroad.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Foreign policy guides a country's relations with other nations.",
+        "sections": [
+          {
+            "heading": "Principles",
+            "body": [
+              "Africa as the centrepiece, non-alignment, non-interference in other states' affairs, peaceful settlement of disputes, legal equality of states, promotion of Black dignity, economic diplomacy, citizen diplomacy."
+            ]
+          },
+          {
+            "heading": "Roles",
+            "body": [
+              "Support for decolonisation and against apartheid, peacekeeping (ECOMOG in Liberia and Sierra Leone, UN missions), founding ECOWAS, Technical Aid Corps, membership of UN, AU, Commonwealth, OPEC."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What was ECOMOG?",
+          "steps": [
+            "It was an ECOWAS force.",
+            "It kept peace in Liberia and Sierra Leone, led by Nigeria."
+          ],
+          "answer": "ECOWAS Monitoring Group — a peacekeeping force led by Nigeria"
+        },
+        "key_points": [
+          "Africa is the centrepiece.",
+          "Non-alignment.",
+          "Peacekeeping through ECOMOG and the UN."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The centrepiece of Nigeria's foreign policy is…",
+          "options": [
+            "Europe",
+            "Asia",
+            "the Americas",
+            "Africa"
+          ],
+          "answer": 3,
+          "hint": "Continent.",
+          "explain": "Africa."
+        },
+        {
+          "q": "Not taking sides between power blocs is…",
+          "options": [
+            "alliance",
+            "imperialism",
+            "non-alignment",
+            "interference"
+          ],
+          "answer": 2,
+          "hint": "Cold War.",
+          "explain": "Non-alignment."
+        },
+        {
+          "q": "ECOMOG operated in…",
+          "options": [
+            "South Africa only",
+            "Liberia and Sierra Leone",
+            "Kenya and Uganda",
+            "Egypt and Libya"
+          ],
+          "answer": 1,
+          "hint": "West Africa.",
+          "explain": "Liberia and Sierra Leone."
+        },
+        {
+          "q": "Sending Nigerian professionals to serve other countries is the…",
+          "options": [
+            "Technical Aid Corps",
+            "NYSC",
+            "Peace Corps",
+            "ECOMOG"
+          ],
+          "answer": 0,
+          "hint": "Aid.",
+          "explain": "Technical Aid Corps."
+        },
+        {
+          "q": "Nigeria strongly opposed…",
+          "options": [
+            "independence",
+            "ECOWAS",
+            "the UN",
+            "apartheid"
+          ],
+          "answer": 3,
+          "hint": "South Africa.",
+          "explain": "Apartheid."
+        }
+      ]
+    },
+    {
+      "code": "political-ideologies",
+      "title": "Political ideologies",
+      "summary": "Compare liberalism, socialism, communism, capitalism, fascism and nazism.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Ideologies are systems of ideas about how society should be organised.",
+        "sections": [
+          {
+            "heading": "Ideologies",
+            "body": [
+              "Capitalism (private ownership, markets), socialism (collective ownership, equality), communism (Marx — classless, stateless society after proletarian revolution), liberalism (individual freedom, limited government), fascism (Mussolini — extreme nationalism, dictatorship), nazism (Hitler — racial supremacy), welfarism."
+            ]
+          },
+          {
+            "heading": "Feudalism",
+            "body": [
+              "Land held in exchange for service and loyalty, with lords and serfs; seen in some pre-colonial systems and medieval Europe."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Who is the main thinker behind communism?",
+          "steps": [
+            "He wrote The Communist Manifesto with Engels.",
+            "Karl Marx."
+          ],
+          "answer": "Karl Marx"
+        },
+        "key_points": [
+          "Capitalism vs socialism.",
+          "Marx: communism.",
+          "Fascism: extreme nationalism."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Communist Manifesto was written by…",
+          "options": [
+            "Marx and Engels",
+            "Lenin and Stalin",
+            "Hitler and Mussolini",
+            "Locke and Hobbes"
+          ],
+          "answer": 0,
+          "hint": "1848.",
+          "explain": "Marx and Engels."
+        },
+        {
+          "q": "Fascism is associated with…",
+          "options": [
+            "Lenin",
+            "Mandela",
+            "Nkrumah",
+            "Mussolini"
+          ],
+          "answer": 3,
+          "hint": "Italy.",
+          "explain": "Mussolini."
+        },
+        {
+          "q": "An ideology emphasising individual freedom is…",
+          "options": [
+            "fascism",
+            "feudalism",
+            "liberalism",
+            "communism"
+          ],
+          "answer": 2,
+          "hint": "Liberty.",
+          "explain": "Liberalism."
+        },
+        {
+          "q": "A classless, stateless society is the goal of…",
+          "options": [
+            "monarchy",
+            "communism",
+            "capitalism",
+            "fascism"
+          ],
+          "answer": 1,
+          "hint": "Marx.",
+          "explain": "Communism."
+        },
+        {
+          "q": "Land held in return for loyalty and service is…",
+          "options": [
+            "feudalism",
+            "socialism",
+            "capitalism",
+            "liberalism"
+          ],
+          "answer": 0,
+          "hint": "Lords and serfs.",
+          "explain": "Feudalism."
+        }
+      ]
+    },
+    {
+      "code": "political-socialisation-and-political-culture",
+      "title": "Political socialisation and political culture",
+      "summary": "Explain agents of political socialisation and types of political culture.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Political socialisation is how people learn political values and beliefs.",
+        "sections": [
+          {
+            "heading": "Agents",
+            "body": [
+              "Family, school, peer groups, religious bodies, mass media, political parties, workplace, government."
+            ]
+          },
+          {
+            "heading": "Political culture",
+            "body": [
+              "Parochial (little awareness), subject (aware but passive), participant (active) — Almond and Verba. Nigeria's political culture mixes all three and is affected by ethnicity, religion and money politics."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which political culture describes citizens who know about government but do not participate?",
+          "steps": [
+            "They are aware but passive.",
+            "Subject political culture."
+          ],
+          "answer": "Subject political culture"
+        },
+        "key_points": [
+          "Many agents socialise citizens.",
+          "Parochial, subject, participant.",
+          "Almond and Verba."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Learning political values is…",
+          "options": [
+            "lobbying",
+            "political socialisation",
+            "political apathy",
+            "franchise"
+          ],
+          "answer": 1,
+          "hint": "Learning.",
+          "explain": "Political socialisation."
+        },
+        {
+          "q": "Citizens actively involved in politics show a…",
+          "options": [
+            "participant culture",
+            "parochial culture",
+            "subject culture",
+            "apathy"
+          ],
+          "answer": 0,
+          "hint": "Active.",
+          "explain": "Participant."
+        },
+        {
+          "q": "The types of political culture were described by…",
+          "options": [
+            "Marx and Engels",
+            "Locke and Rousseau",
+            "Weber and Durkheim",
+            "Almond and Verba"
+          ],
+          "answer": 3,
+          "hint": "Civic Culture.",
+          "explain": "Almond and Verba."
+        },
+        {
+          "q": "Little awareness of national government is…",
+          "options": [
+            "subject culture",
+            "democratic culture",
+            "parochial culture",
+            "participant culture"
+          ],
+          "answer": 2,
+          "hint": "Local focus.",
+          "explain": "Parochial."
+        },
+        {
+          "q": "A key agent of political socialisation is the…",
+          "options": [
+            "zoo",
+            "family",
+            "stock market",
+            "weather"
+          ],
+          "answer": 1,
+          "hint": "First.",
+          "explain": "Family."
+        }
+      ]
     }
   ]
 }

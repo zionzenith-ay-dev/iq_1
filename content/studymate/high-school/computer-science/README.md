@@ -13,6 +13,23 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 5. Databases
 6. Networks and the internet
 7. Computer ethics
+8. Computer architecture and the fetch–execute cycle
+9. Number systems: octal, hexadecimal and two's complement
+10. Representing text, images and sound
+11. Boolean logic and logic circuits
+12. Operating systems
+13. Programming languages and translators
+14. Data structures
+15. Searching and sorting algorithms
+16. Functions, procedures and modular programming
+17. Object-oriented programming
+18. Testing, debugging and errors
+19. SQL and relational databases
+20. Web development: HTML and CSS
+21. Network protocols and the internet
+22. Cybersecurity
+23. Systems development life cycle
+24. Artificial intelligence and emerging technologies
 
 ## Per topic
 

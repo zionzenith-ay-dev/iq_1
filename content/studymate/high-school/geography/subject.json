@@ -619,6 +619,1770 @@
           "explain": "The Jos Plateau."
         }
       ]
+    },
+    {
+      "code": "the-earth-and-the-solar-system",
+      "title": "The Earth and the solar system",
+      "summary": "Describe the solar system, Earth's shape, rotation and revolution.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Earth is one of eight planets orbiting the sun.",
+        "sections": [
+          {
+            "heading": "Solar system",
+            "body": [
+              "Planets in order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. Evidence of Earth's spherical shape: ships disappearing hull first, circular shadow in lunar eclipses, satellite images."
+            ]
+          },
+          {
+            "heading": "Rotation and revolution",
+            "body": [
+              "Rotation (24 hours, west to east) causes day and night and time differences (15° = 1 hour). Revolution (365¼ days) with the tilted axis causes seasons, varying day length and the apparent movement of the overhead sun (solstices and equinoxes)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Town A is 45° east of Town B. If it is 12 noon at B, what time is it at A?",
+          "steps": [
+            "15° = 1 hour, so 45° = 3 hours.",
+            "East is ahead."
+          ],
+          "answer": "3:00 p.m."
+        },
+        "key_points": [
+          "Rotation: day and night.",
+          "Revolution: seasons.",
+          "15° of longitude = 1 hour."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Earth rotates once in about…",
+          "options": [
+            "12 hours",
+            "30 days",
+            "24 hours",
+            "365 days"
+          ],
+          "answer": 2,
+          "hint": "Day.",
+          "explain": "24 hours."
+        },
+        {
+          "q": "The largest planet is…",
+          "options": [
+            "Neptune",
+            "Jupiter",
+            "Saturn",
+            "Earth"
+          ],
+          "answer": 1,
+          "hint": "Gas giant.",
+          "explain": "Jupiter."
+        },
+        {
+          "q": "Places 30° east are ahead by…",
+          "options": [
+            "2 hours",
+            "30 hours",
+            "1 hour",
+            "4 hours"
+          ],
+          "answer": 0,
+          "hint": "15° per hour.",
+          "explain": "2 hours."
+        },
+        {
+          "q": "Seasons are caused by Earth's revolution and…",
+          "options": [
+            "rotation only",
+            "the moon",
+            "tides",
+            "tilted axis"
+          ],
+          "answer": 3,
+          "hint": "23½°.",
+          "explain": "Tilted axis."
+        },
+        {
+          "q": "Days and nights are equal everywhere at the…",
+          "options": [
+            "eclipses",
+            "perihelion",
+            "equinoxes",
+            "solstices"
+          ],
+          "answer": 2,
+          "hint": "March and September.",
+          "explain": "Equinoxes."
+        }
+      ]
+    },
+    {
+      "code": "structure-of-the-earth-and-rocks",
+      "title": "Structure of the Earth and rocks",
+      "summary": "Describe Earth's layers and the three rock types.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The Earth has layers, and its crust is made of rocks.",
+        "sections": [
+          {
+            "heading": "Layers",
+            "body": [
+              "Crust (continental — sial; oceanic — sima), mantle, outer core (liquid) and inner core (solid, iron and nickel)."
+            ]
+          },
+          {
+            "heading": "Rocks",
+            "body": [
+              "Igneous (from magma: granite, basalt — Jos Plateau), sedimentary (layers: sandstone, limestone, coal — Enugu), metamorphic (changed by heat/pressure: marble from limestone, slate from shale). The rock cycle links them."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What type of rock is coal?",
+          "steps": [
+            "Coal forms from compressed plant remains in layers.",
+            "It is sedimentary (organic)."
+          ],
+          "answer": "Sedimentary (organically formed)"
+        },
+        "key_points": [
+          "Crust, mantle, core.",
+          "Igneous, sedimentary, metamorphic.",
+          "Rocks change in the rock cycle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Granite is…",
+          "options": [
+            "igneous",
+            "sedimentary",
+            "metamorphic",
+            "organic"
+          ],
+          "answer": 0,
+          "hint": "Magma.",
+          "explain": "Igneous."
+        },
+        {
+          "q": "Marble forms from…",
+          "options": [
+            "granite",
+            "basalt",
+            "coal",
+            "limestone"
+          ],
+          "answer": 3,
+          "hint": "Metamorphism.",
+          "explain": "Limestone."
+        },
+        {
+          "q": "The outer core is…",
+          "options": [
+            "gas",
+            "plasma",
+            "liquid",
+            "solid"
+          ],
+          "answer": 2,
+          "hint": "Molten iron.",
+          "explain": "Liquid."
+        },
+        {
+          "q": "Rocks formed in layers are…",
+          "options": [
+            "volcanic",
+            "sedimentary",
+            "igneous",
+            "metamorphic"
+          ],
+          "answer": 1,
+          "hint": "Deposited.",
+          "explain": "Sedimentary."
+        },
+        {
+          "q": "Slate is formed from…",
+          "options": [
+            "shale",
+            "granite",
+            "sandstone",
+            "marble"
+          ],
+          "answer": 0,
+          "hint": "Metamorphic.",
+          "explain": "Shale."
+        }
+      ]
+    },
+    {
+      "code": "earth-movements-folding-faulting-and-vulcanicity",
+      "title": "Earth movements: folding, faulting and vulcanicity",
+      "summary": "Explain plate tectonics and the landforms they produce.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Forces inside the Earth move crustal plates and create landforms.",
+        "sections": [
+          {
+            "heading": "Plate tectonics",
+            "body": [
+              "Plates move at convergent, divergent and transform boundaries, causing earthquakes and volcanoes (Pacific Ring of Fire). Folding forms fold mountains (Alps, Himalayas, Atlas)."
+            ]
+          },
+          {
+            "heading": "Faulting and vulcanicity",
+            "body": [
+              "Faulting forms rift valleys (East African Rift) and block mountains (horsts). Volcanoes: active, dormant, extinct (Mount Cameroon is active). Intrusive features: batholiths, dykes, sills."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is a rift valley formed?",
+          "steps": [
+            "Tension pulls the crust apart.",
+            "A block sinks between two parallel faults."
+          ],
+          "answer": "A block of land sinks between two parallel faults"
+        },
+        "key_points": [
+          "Plates move and collide.",
+          "Folding makes fold mountains.",
+          "Faulting makes rift valleys."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Himalayas are…",
+          "options": [
+            "fold mountains",
+            "block mountains",
+            "volcanic mountains",
+            "residual mountains"
+          ],
+          "answer": 0,
+          "hint": "Collision.",
+          "explain": "Fold mountains."
+        },
+        {
+          "q": "An active volcano near Nigeria is…",
+          "options": [
+            "Kilimanjaro",
+            "Olumo Rock",
+            "Zuma Rock",
+            "Mount Cameroon"
+          ],
+          "answer": 3,
+          "hint": "West Africa.",
+          "explain": "Mount Cameroon."
+        },
+        {
+          "q": "A raised block between faults is a…",
+          "options": [
+            "syncline",
+            "crater",
+            "horst",
+            "graben"
+          ],
+          "answer": 2,
+          "hint": "Block mountain.",
+          "explain": "Horst."
+        },
+        {
+          "q": "A vertical igneous intrusion is a…",
+          "options": [
+            "crater",
+            "dyke",
+            "sill",
+            "laccolith"
+          ],
+          "answer": 1,
+          "hint": "Cuts across.",
+          "explain": "Dyke."
+        },
+        {
+          "q": "Earthquakes are measured on the…",
+          "options": [
+            "Richter scale",
+            "Beaufort scale",
+            "pH scale",
+            "Celsius scale"
+          ],
+          "answer": 0,
+          "hint": "Magnitude.",
+          "explain": "Richter scale."
+        }
+      ]
+    },
+    {
+      "code": "weathering-and-mass-wasting",
+      "title": "Weathering and mass wasting",
+      "summary": "Describe mechanical, chemical and biological weathering and mass movement.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Weathering breaks down rocks in place; mass wasting moves material downslope.",
+        "sections": [
+          {
+            "heading": "Weathering",
+            "body": [
+              "Mechanical: exfoliation (heating and cooling in deserts), frost action. Chemical: solution (limestone), oxidation, carbonation, hydrolysis — dominant in hot, wet climates. Biological: roots, burrowing animals."
+            ]
+          },
+          {
+            "heading": "Mass wasting",
+            "body": [
+              "Soil creep, landslides, rock falls, mudflows. Causes: steep slopes, heavy rain, deforestation, earthquakes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is chemical weathering intense in southern Nigeria?",
+          "steps": [
+            "Chemical reactions need heat and water.",
+            "The south is hot and wet."
+          ],
+          "answer": "High temperatures and heavy rainfall speed up chemical reactions"
+        },
+        "key_points": [
+          "Mechanical, chemical, biological.",
+          "Chemical weathering in hot wet climates.",
+          "Mass wasting moves material downslope."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Peeling of rock layers due to temperature change is…",
+          "options": [
+            "carbonation",
+            "oxidation",
+            "hydrolysis",
+            "exfoliation"
+          ],
+          "answer": 3,
+          "hint": "Onion.",
+          "explain": "Exfoliation."
+        },
+        {
+          "q": "Rusting of iron in rocks is…",
+          "options": [
+            "exfoliation",
+            "frost action",
+            "oxidation",
+            "solution"
+          ],
+          "answer": 2,
+          "hint": "Oxygen.",
+          "explain": "Oxidation."
+        },
+        {
+          "q": "Very slow downslope movement of soil is…",
+          "options": [
+            "avalanche",
+            "soil creep",
+            "landslide",
+            "rock fall"
+          ],
+          "answer": 1,
+          "hint": "Slow.",
+          "explain": "Soil creep."
+        },
+        {
+          "q": "Plant roots splitting rocks is…",
+          "options": [
+            "biological weathering",
+            "chemical weathering",
+            "erosion by wind",
+            "deposition"
+          ],
+          "answer": 0,
+          "hint": "Living.",
+          "explain": "Biological."
+        },
+        {
+          "q": "Limestone dissolves by…",
+          "options": [
+            "exfoliation",
+            "frost shattering",
+            "abrasion",
+            "carbonation"
+          ],
+          "answer": 3,
+          "hint": "Carbonic acid.",
+          "explain": "Carbonation."
+        }
+      ]
+    },
+    {
+      "code": "rivers-and-their-landforms",
+      "title": "Rivers and their landforms",
+      "summary": "Describe river processes and landforms from source to mouth.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Rivers erode, transport and deposit material, shaping the land.",
+        "sections": [
+          {
+            "heading": "Processes",
+            "body": [
+              "Erosion: hydraulic action, abrasion, attrition, solution. Transport: traction, saltation, suspension, solution. Deposition when energy falls."
+            ]
+          },
+          {
+            "heading": "Landforms",
+            "body": [
+              "Upper course: V-shaped valleys, waterfalls, gorges, rapids. Middle: meanders, ox-bow lakes. Lower: floodplains, levees, deltas (Niger Delta). River capture and drainage patterns (dendritic, trellis, radial)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is an ox-bow lake formed?",
+          "steps": [
+            "A meander neck narrows by erosion.",
+            "The river cuts through and deposition seals off the loop."
+          ],
+          "answer": "The river cuts through a meander neck and the old loop is sealed off"
+        },
+        "key_points": [
+          "Upper, middle and lower courses.",
+          "Meanders form ox-bow lakes.",
+          "Deltas form at mouths."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A V-shaped valley is found in the…",
+          "options": [
+            "delta",
+            "estuary",
+            "upper course",
+            "lower course"
+          ],
+          "answer": 2,
+          "hint": "Steep.",
+          "explain": "Upper course."
+        },
+        {
+          "q": "Rivers rubbing rocks against the bed is…",
+          "options": [
+            "traction",
+            "abrasion",
+            "attrition",
+            "solution"
+          ],
+          "answer": 1,
+          "hint": "Sandpaper.",
+          "explain": "Abrasion."
+        },
+        {
+          "q": "The Niger Delta is an example of a…",
+          "options": [
+            "arcuate delta",
+            "estuary",
+            "gorge",
+            "waterfall"
+          ],
+          "answer": 0,
+          "hint": "Fan.",
+          "explain": "Arcuate delta."
+        },
+        {
+          "q": "Raised banks along a river are…",
+          "options": [
+            "meanders",
+            "gorges",
+            "deltas",
+            "levees"
+          ],
+          "answer": 3,
+          "hint": "Floods.",
+          "explain": "Levees."
+        },
+        {
+          "q": "A tree-like drainage pattern is…",
+          "options": [
+            "trellis",
+            "annular",
+            "dendritic",
+            "radial"
+          ],
+          "answer": 2,
+          "hint": "Branches.",
+          "explain": "Dendritic."
+        }
+      ]
+    },
+    {
+      "code": "arid-landforms-and-coastal-landforms",
+      "title": "Arid landforms and coastal landforms",
+      "summary": "Describe landforms produced by wind in deserts and by waves on coasts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Wind and waves shape distinctive landforms.",
+        "sections": [
+          {
+            "heading": "Arid landforms",
+            "body": [
+              "Wind erosion: deflation hollows, rock pedestals (mushroom rocks), yardangs, zeugens. Deposition: sand dunes (barchans, seifs), loess. Water in deserts: wadis, inselbergs."
+            ]
+          },
+          {
+            "heading": "Coastal landforms",
+            "body": [
+              "Erosion: cliffs, wave-cut platforms, caves, arches, stacks. Deposition: beaches, spits, bars, lagoons (Lagos Lagoon), tombolos. Coastal erosion affects Victoria Island and Bar Beach."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is a barchan?",
+          "steps": [
+            "A type of sand dune.",
+            "It is crescent-shaped, with horns pointing downwind."
+          ],
+          "answer": "A crescent-shaped sand dune"
+        },
+        "key_points": [
+          "Wind erodes and deposits in deserts.",
+          "Waves form cliffs and spits.",
+          "Lagos has lagoons and coastal erosion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A crescent-shaped dune is a…",
+          "options": [
+            "barchan",
+            "seif",
+            "wadi",
+            "yardang"
+          ],
+          "answer": 0,
+          "hint": "Moon.",
+          "explain": "Barchan."
+        },
+        {
+          "q": "A dry river valley in a desert is a…",
+          "options": [
+            "delta",
+            "fjord",
+            "lagoon",
+            "wadi"
+          ],
+          "answer": 3,
+          "hint": "Seasonal.",
+          "explain": "Wadi."
+        },
+        {
+          "q": "A pillar of rock separated from a cliff is a…",
+          "options": [
+            "bar",
+            "beach",
+            "stack",
+            "spit"
+          ],
+          "answer": 2,
+          "hint": "Arch collapses.",
+          "explain": "Stack."
+        },
+        {
+          "q": "Lagos Lagoon is separated from the sea by a…",
+          "options": [
+            "fold",
+            "sand bar/spit",
+            "cliff",
+            "volcano"
+          ],
+          "answer": 1,
+          "hint": "Deposition.",
+          "explain": "Sand bar."
+        },
+        {
+          "q": "A mushroom-shaped rock formed by wind is a…",
+          "options": [
+            "rock pedestal",
+            "stack",
+            "dyke",
+            "inselberg"
+          ],
+          "answer": 0,
+          "hint": "Undercut.",
+          "explain": "Rock pedestal."
+        }
+      ]
+    },
+    {
+      "code": "weather-and-climate-elements",
+      "title": "Weather and climate elements",
+      "summary": "Measure and explain temperature, rainfall, pressure, winds and humidity.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Weather is the short-term state of the atmosphere; climate is the long-term average.",
+        "sections": [
+          {
+            "heading": "Elements and instruments",
+            "body": [
+              "Temperature (thermometer, Six's thermometer), rainfall (rain gauge), humidity (wet and dry bulb hygrometer), pressure (barometer), wind (vane, anemometer), sunshine (Campbell–Stokes recorder). Stevenson screen houses instruments."
+            ]
+          },
+          {
+            "heading": "Rainfall and winds",
+            "body": [
+              "Rainfall types: convectional (tropics), relief/orographic, frontal/cyclonic. Pressure belts and planetary winds (trade winds, westerlies). Nigeria: tropical maritime (south-west monsoon) and tropical continental (harmattan) air masses meet at the ITD."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What causes the harmattan in Nigeria?",
+          "steps": [
+            "A dry air mass blows from the Sahara.",
+            "The tropical continental air mass (north-east trades)."
+          ],
+          "answer": "The dry, dusty tropical continental air mass from the Sahara"
+        },
+        "key_points": [
+          "Know instruments.",
+          "Three rainfall types.",
+          "ITD movement controls Nigeria's seasons."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Instruments are kept in a…",
+          "options": [
+            "Stevenson screen",
+            "rain gauge",
+            "barometer",
+            "thermostat"
+          ],
+          "answer": 0,
+          "hint": "White box.",
+          "explain": "Stevenson screen."
+        },
+        {
+          "q": "Rainfall from rising heated air is…",
+          "options": [
+            "relief",
+            "frontal",
+            "cyclonic only",
+            "convectional"
+          ],
+          "answer": 3,
+          "hint": "Afternoon storms.",
+          "explain": "Convectional."
+        },
+        {
+          "q": "The rain-bearing wind in Nigeria is the…",
+          "options": [
+            "north-east trade",
+            "polar wind",
+            "south-west monsoon",
+            "harmattan"
+          ],
+          "answer": 2,
+          "hint": "From the Atlantic.",
+          "explain": "South-west monsoon."
+        },
+        {
+          "q": "Sunshine hours are measured with the…",
+          "options": [
+            "barometer",
+            "Campbell–Stokes recorder",
+            "anemometer",
+            "hygrometer"
+          ],
+          "answer": 1,
+          "hint": "Glass sphere.",
+          "explain": "Campbell–Stokes recorder."
+        },
+        {
+          "q": "ITD stands for Inter-Tropical…",
+          "options": [
+            "Discontinuity",
+            "Desert",
+            "Division",
+            "Drift"
+          ],
+          "answer": 0,
+          "hint": "Front.",
+          "explain": "Discontinuity."
+        }
+      ]
+    },
+    {
+      "code": "climate-types-and-climate-change",
+      "title": "Climate types and climate change",
+      "summary": "Classify world climates and explain climate change and its effects.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Climate types are classified by temperature and rainfall patterns.",
+        "sections": [
+          {
+            "heading": "Climate types",
+            "body": [
+              "Equatorial (hot, wet all year), tropical continental/savanna (wet and dry seasons), hot desert, Mediterranean (hot dry summers, mild wet winters), temperate maritime, continental, polar. Koppen classification uses letters."
+            ]
+          },
+          {
+            "heading": "Climate change",
+            "body": [
+              "Global warming from greenhouse gases (CO₂, methane). Effects in Nigeria: more floods (2012, 2022), desertification, coastal erosion, crop failure, conflict over land. Responses: mitigation (renewables, tree planting) and adaptation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which climate has rain all year and temperatures around 27°C?",
+          "steps": [
+            "Located near the equator.",
+            "Equatorial climate."
+          ],
+          "answer": "Equatorial climate"
+        },
+        "key_points": [
+          "Climate types differ by rainfall and temperature.",
+          "Greenhouse gases cause warming.",
+          "Mitigate and adapt."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A climate with hot dry summers and wet winters is…",
+          "options": [
+            "Mediterranean",
+            "equatorial",
+            "savanna",
+            "polar"
+          ],
+          "answer": 0,
+          "hint": "Winter rain.",
+          "explain": "Mediterranean."
+        },
+        {
+          "q": "Northern Nigeria has mainly a…",
+          "options": [
+            "equatorial climate",
+            "polar climate",
+            "Mediterranean climate",
+            "tropical continental climate"
+          ],
+          "answer": 3,
+          "hint": "Dry season.",
+          "explain": "Tropical continental."
+        },
+        {
+          "q": "A major greenhouse gas is…",
+          "options": [
+            "oxygen",
+            "argon",
+            "carbon dioxide",
+            "nitrogen"
+          ],
+          "answer": 2,
+          "hint": "Warming.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Reducing greenhouse gas emissions is…",
+          "options": [
+            "erosion",
+            "mitigation",
+            "adaptation",
+            "desertification"
+          ],
+          "answer": 1,
+          "hint": "Cut causes.",
+          "explain": "Mitigation."
+        },
+        {
+          "q": "An effect of climate change in Nigeria is…",
+          "options": [
+            "more severe flooding",
+            "more snow",
+            "colder harmattan",
+            "no rainfall change"
+          ],
+          "answer": 0,
+          "hint": "Extremes.",
+          "explain": "More flooding."
+        }
+      ]
+    },
+    {
+      "code": "vegetation-and-soils-of-the-world",
+      "title": "Vegetation and soils of the world",
+      "summary": "Describe world vegetation belts and soil formation and profiles.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Vegetation and soils depend mainly on climate.",
+        "sections": [
+          {
+            "heading": "Vegetation",
+            "body": [
+              "Tropical rainforest (tall evergreen trees, layered canopy), savanna (grass with scattered trees), desert (xerophytes), Mediterranean scrub, temperate grasslands, coniferous forest (taiga), tundra."
+            ]
+          },
+          {
+            "heading": "Soils",
+            "body": [
+              "Factors: parent rock, climate, organisms, relief, time. Soil profile: O (organic), A (topsoil), B (subsoil), C (weathered parent rock). Processes: leaching, laterisation (tropical red soils)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are tropical rainforest soils often infertile once cleared?",
+          "steps": [
+            "Heavy rain washes nutrients down.",
+            "Leaching removes them; nutrients were held in vegetation."
+          ],
+          "answer": "Heavy rain leaches nutrients once the forest cover is removed"
+        },
+        "key_points": [
+          "Vegetation follows climate.",
+          "Soil profile horizons A, B, C.",
+          "Leaching in wet tropics."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Plants adapted to dry conditions are…",
+          "options": [
+            "halophytes",
+            "xerophytes",
+            "hydrophytes",
+            "epiphytes"
+          ],
+          "answer": 1,
+          "hint": "Dry.",
+          "explain": "Xerophytes."
+        },
+        {
+          "q": "Coniferous forest is also called…",
+          "options": [
+            "taiga",
+            "tundra",
+            "savanna",
+            "steppe"
+          ],
+          "answer": 0,
+          "hint": "North.",
+          "explain": "Taiga."
+        },
+        {
+          "q": "The topsoil is the…",
+          "options": [
+            "B horizon",
+            "C horizon",
+            "bedrock",
+            "A horizon"
+          ],
+          "answer": 3,
+          "hint": "Top.",
+          "explain": "A horizon."
+        },
+        {
+          "q": "Washing down of nutrients in soil is…",
+          "options": [
+            "erosion",
+            "laterisation only",
+            "leaching",
+            "weathering"
+          ],
+          "answer": 2,
+          "hint": "Downward.",
+          "explain": "Leaching."
+        },
+        {
+          "q": "Grassland with scattered trees is…",
+          "options": [
+            "taiga",
+            "savanna",
+            "rainforest",
+            "tundra"
+          ],
+          "answer": 1,
+          "hint": "Tropical.",
+          "explain": "Savanna."
+        }
+      ]
+    },
+    {
+      "code": "settlement-and-urbanisation",
+      "title": "Settlement and urbanisation",
+      "summary": "Classify settlements and explain urbanisation and urban problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Settlements are places where people live; urbanisation is the growth of towns.",
+        "sections": [
+          {
+            "heading": "Settlements",
+            "body": [
+              "Rural and urban; patterns: nucleated, dispersed, linear. Site factors: water, defence, fertile land, route centres. Functions: administrative, commercial, industrial, educational, port."
+            ]
+          },
+          {
+            "heading": "Urbanisation",
+            "body": [
+              "Causes: rural–urban migration (jobs, amenities), natural increase. Problems: slums, traffic congestion, unemployment, pollution, crime, flooding (Lagos). Solutions: planning, housing schemes, rural development, mass transit."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give two causes of rural–urban migration.",
+          "steps": [
+            "Push and pull factors.",
+            "Jobs and amenities in towns pull people."
+          ],
+          "answer": "Search for jobs and better amenities such as schools and hospitals"
+        },
+        "key_points": [
+          "Nucleated, dispersed, linear.",
+          "Migration drives urbanisation.",
+          "Urban problems need planning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Houses built along a road form a…",
+          "options": [
+            "nucleated settlement",
+            "dispersed settlement",
+            "isolated settlement",
+            "linear settlement"
+          ],
+          "answer": 3,
+          "hint": "Line.",
+          "explain": "Linear."
+        },
+        {
+          "q": "Overcrowded areas of poor housing are…",
+          "options": [
+            "CBDs",
+            "estates",
+            "slums",
+            "suburbs"
+          ],
+          "answer": 2,
+          "hint": "Poor.",
+          "explain": "Slums."
+        },
+        {
+          "q": "Abuja is mainly an…",
+          "options": [
+            "fishing village",
+            "administrative centre",
+            "oil port",
+            "mining town"
+          ],
+          "answer": 1,
+          "hint": "Capital.",
+          "explain": "Administrative."
+        },
+        {
+          "q": "A pull factor of cities is…",
+          "options": [
+            "employment opportunities",
+            "land shortage in cities",
+            "crime",
+            "pollution"
+          ],
+          "answer": 0,
+          "hint": "Attracts.",
+          "explain": "Jobs."
+        },
+        {
+          "q": "The central business district is the…",
+          "options": [
+            "rural fringe",
+            "industrial estate",
+            "slum",
+            "commercial heart of a city"
+          ],
+          "answer": 3,
+          "hint": "CBD.",
+          "explain": "Commercial heart."
+        }
+      ]
+    },
+    {
+      "code": "transport-and-trade-in-nigeria",
+      "title": "Transport and trade in Nigeria",
+      "summary": "Describe Nigeria's transport network, problems and internal/external trade.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Transport links producers to markets and supports trade.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "Roads carry most traffic; railways (Lagos–Ibadan, Abuja–Kaduna, Itakpe–Warri standard gauge); seaports (Apapa, Tin Can, Onne, Lekki Deep Sea Port); airports (Lagos, Abuja, Kano, Port Harcourt); inland waterways; pipelines."
+            ]
+          },
+          {
+            "heading": "Trade",
+            "body": [
+              "Internal trade between north (grains, cattle) and south (kola nuts, palm oil). Exports: crude oil, gas, cocoa, sesame; imports: machinery, refined products, food. Problems: poor roads, insecurity, port congestion."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is Lekki Deep Sea Port important?",
+          "steps": [
+            "Older ports are congested and shallow.",
+            "It handles large ships, reducing congestion."
+          ],
+          "answer": "It handles large container ships and eases congestion at Apapa"
+        },
+        "key_points": [
+          "Roads dominate transport.",
+          "Seaports handle foreign trade.",
+          "North–south internal trade."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Most goods in Nigeria move by…",
+          "options": [
+            "pipeline only",
+            "canal",
+            "road",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "Dominant.",
+          "explain": "Road."
+        },
+        {
+          "q": "A new deep seaport in Lagos is…",
+          "options": [
+            "Warri",
+            "Lekki Deep Sea Port",
+            "Onne",
+            "Calabar"
+          ],
+          "answer": 1,
+          "hint": "Deep water.",
+          "explain": "Lekki."
+        },
+        {
+          "q": "Cattle are traded from…",
+          "options": [
+            "north to south",
+            "south to north",
+            "abroad only",
+            "Lagos to Kano"
+          ],
+          "answer": 0,
+          "hint": "Livestock.",
+          "explain": "North to south."
+        },
+        {
+          "q": "Nigeria's main export is…",
+          "options": [
+            "machinery",
+            "wheat",
+            "cars",
+            "crude oil"
+          ],
+          "answer": 3,
+          "hint": "Petroleum.",
+          "explain": "Crude oil."
+        },
+        {
+          "q": "A problem of road transport is…",
+          "options": [
+            "no vehicles",
+            "cheap fuel",
+            "bad roads",
+            "too many good roads"
+          ],
+          "answer": 2,
+          "hint": "Potholes.",
+          "explain": "Bad roads."
+        }
+      ]
+    },
+    {
+      "code": "manufacturing-and-power-in-nigeria",
+      "title": "Manufacturing and power in Nigeria",
+      "summary": "Describe Nigeria's industries, power sources and their problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Manufacturing turns raw materials into finished goods.",
+        "sections": [
+          {
+            "heading": "Industries",
+            "body": [
+              "Food and beverages, cement (Obajana, Ewekoro), textiles (Kano, Kaduna — declined), petroleum refining (Port Harcourt, Warri, Kaduna, Dangote), steel (Ajaokuta), vehicle assembly, ICT."
+            ]
+          },
+          {
+            "heading": "Power",
+            "body": [
+              "Hydroelectric (Kainji, Jebba, Shiroro, Zungeru), thermal gas-fired stations (Egbin, Afam), solar mini-grids. Problems: gas supply, transmission losses, vandalism, low capacity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name two hydroelectric power stations in Nigeria.",
+          "steps": [
+            "They are on the Niger and Kaduna rivers.",
+            "Kainji and Shiroro."
+          ],
+          "answer": "Kainji and Shiroro (also Jebba, Zungeru)"
+        },
+        "key_points": [
+          "Cement near limestone.",
+          "Hydro and gas-fired power.",
+          "Power problems limit industry."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Ajaokuta is known for…",
+          "options": [
+            "textiles",
+            "oil",
+            "steel",
+            "cement"
+          ],
+          "answer": 2,
+          "hint": "Kogi.",
+          "explain": "Steel."
+        },
+        {
+          "q": "Egbin power station is…",
+          "options": [
+            "solar",
+            "gas-fired thermal",
+            "hydroelectric",
+            "nuclear"
+          ],
+          "answer": 1,
+          "hint": "Lagos.",
+          "explain": "Gas-fired."
+        },
+        {
+          "q": "Kainji Dam is on the River…",
+          "options": [
+            "Niger",
+            "Benue",
+            "Ogun",
+            "Cross"
+          ],
+          "answer": 0,
+          "hint": "North-central.",
+          "explain": "Niger."
+        },
+        {
+          "q": "A major cement plant is at…",
+          "options": [
+            "Oloibiri",
+            "Jos",
+            "Maiduguri",
+            "Obajana"
+          ],
+          "answer": 3,
+          "hint": "Kogi.",
+          "explain": "Obajana."
+        },
+        {
+          "q": "A problem facing Nigerian manufacturing is…",
+          "options": [
+            "no raw materials at all",
+            "too many roads",
+            "epileptic power supply",
+            "too much power"
+          ],
+          "answer": 2,
+          "hint": "Energy.",
+          "explain": "Power supply."
+        }
+      ]
+    },
+    {
+      "code": "mining-and-minerals-in-nigeria",
+      "title": "Mining and minerals in Nigeria",
+      "summary": "Describe Nigeria's mineral resources, mining methods and problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria has many minerals beyond petroleum.",
+        "sections": [
+          {
+            "heading": "Minerals",
+            "body": [
+              "Petroleum and gas (Niger Delta), tin and columbite (Jos), coal (Enugu), limestone (Ogun, Cross River, Kogi), iron ore (Itakpe), gold (Zamfara, Osun), bitumen (Ondo), lead–zinc (Ebonyi), gypsum."
+            ]
+          },
+          {
+            "heading": "Methods and problems",
+            "body": [
+              "Open-cast, underground (shaft), alluvial (placer), drilling. Problems: illegal mining, environmental damage (mining ponds on the Jos Plateau), lead poisoning (Zamfara 2010), insecurity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is tin mined in Nigeria?",
+          "steps": [
+            "Tin occurs in granites and alluvial deposits.",
+            "Jos Plateau."
+          ],
+          "answer": "The Jos Plateau"
+        },
+        "key_points": [
+          "Diverse solid minerals.",
+          "Mining methods vary.",
+          "Illegal mining damages land."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Iron ore is mined at…",
+          "options": [
+            "Jos",
+            "Ewekoro",
+            "Itakpe",
+            "Enugu"
+          ],
+          "answer": 2,
+          "hint": "Kogi.",
+          "explain": "Itakpe."
+        },
+        {
+          "q": "Bitumen deposits are found in…",
+          "options": [
+            "Kano",
+            "Ondo",
+            "Sokoto",
+            "Borno"
+          ],
+          "answer": 1,
+          "hint": "South-west.",
+          "explain": "Ondo."
+        },
+        {
+          "q": "Digging minerals from the surface is…",
+          "options": [
+            "open-cast mining",
+            "shaft mining",
+            "drilling",
+            "dredging only"
+          ],
+          "answer": 0,
+          "hint": "Surface.",
+          "explain": "Open-cast."
+        },
+        {
+          "q": "Lead poisoning from gold mining occurred in…",
+          "options": [
+            "Lagos",
+            "Enugu",
+            "Rivers",
+            "Zamfara"
+          ],
+          "answer": 3,
+          "hint": "2010.",
+          "explain": "Zamfara."
+        },
+        {
+          "q": "Coal is mined at…",
+          "options": [
+            "Itakpe",
+            "Kano",
+            "Enugu",
+            "Jos"
+          ],
+          "answer": 2,
+          "hint": "Coal City.",
+          "explain": "Enugu."
+        }
+      ]
+    },
+    {
+      "code": "regional-geography-of-africa",
+      "title": "Regional geography of Africa",
+      "summary": "Describe Africa's relief, drainage, climate and economic regions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Africa is the second largest continent with diverse landscapes.",
+        "sections": [
+          {
+            "heading": "Physical features",
+            "body": [
+              "Plateaus dominate; Atlas (fold) mountains in the north-west; East African Rift Valley; Kilimanjaro (highest). Rivers: Nile (longest), Congo, Niger, Zambezi. Lakes: Victoria, Tanganyika, Chad. Deserts: Sahara, Kalahari, Namib."
+            ]
+          },
+          {
+            "heading": "Economies",
+            "body": [
+              "Cocoa in Ghana and Côte d'Ivoire, copper in Zambia and DR Congo, gold and diamonds in South Africa, oil in Nigeria, Angola and Libya, tourism in Kenya and Egypt."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which African country is the world's largest cocoa producer?",
+          "steps": [
+            "West African countries dominate cocoa.",
+            "Côte d'Ivoire leads."
+          ],
+          "answer": "Côte d'Ivoire"
+        },
+        "key_points": [
+          "Africa is a plateau continent.",
+          "Nile is the longest river.",
+          "Economies depend on primary products."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The highest mountain in Africa is…",
+          "options": [
+            "Kilimanjaro",
+            "Mount Kenya",
+            "Mount Cameroon",
+            "Atlas"
+          ],
+          "answer": 0,
+          "hint": "Tanzania.",
+          "explain": "Kilimanjaro."
+        },
+        {
+          "q": "The longest river in Africa is the…",
+          "options": [
+            "Niger",
+            "Congo",
+            "Zambezi",
+            "Nile"
+          ],
+          "answer": 3,
+          "hint": "Egypt.",
+          "explain": "Nile."
+        },
+        {
+          "q": "Copper is a major export of…",
+          "options": [
+            "Senegal",
+            "Egypt",
+            "Zambia",
+            "Ghana"
+          ],
+          "answer": 2,
+          "hint": "Copperbelt.",
+          "explain": "Zambia."
+        },
+        {
+          "q": "The largest hot desert is the…",
+          "options": [
+            "Gobi",
+            "Sahara",
+            "Kalahari",
+            "Namib"
+          ],
+          "answer": 1,
+          "hint": "North Africa.",
+          "explain": "Sahara."
+        },
+        {
+          "q": "The largest lake in Africa is…",
+          "options": [
+            "Lake Victoria",
+            "Lake Chad",
+            "Lake Volta",
+            "Lake Malawi"
+          ],
+          "answer": 0,
+          "hint": "East Africa.",
+          "explain": "Lake Victoria."
+        }
+      ]
+    },
+    {
+      "code": "environmental-hazards-and-resources-management",
+      "title": "Environmental hazards and resources management",
+      "summary": "Explain natural hazards and sustainable resource management.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Hazards threaten lives and property; sustainable management protects resources for the future.",
+        "sections": [
+          {
+            "heading": "Hazards",
+            "body": [
+              "Floods, droughts, desertification, gully erosion, earthquakes, landslides, oil spills, wildfires. Nigeria's NEMA and state SEMAs manage emergencies."
+            ]
+          },
+          {
+            "heading": "Sustainable management",
+            "body": [
+              "Conservation of forests, wildlife (national parks: Yankari, Cross River, Gashaka-Gumti), water and soils; environmental impact assessment (EIA); renewable energy; recycling; community participation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is an environmental impact assessment?",
+          "steps": [
+            "It is done before major projects.",
+            "It predicts and reduces harm to the environment."
+          ],
+          "answer": "A study of a project's likely environmental effects before approval"
+        },
+        "key_points": [
+          "NEMA manages emergencies.",
+          "Protect national parks.",
+          "EIA before major projects."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The agency that coordinates emergency response in Nigeria is…",
+          "options": [
+            "NCC",
+            "NPC",
+            "NEMA",
+            "NAFDAC"
+          ],
+          "answer": 2,
+          "hint": "Emergencies.",
+          "explain": "NEMA."
+        },
+        {
+          "q": "Gashaka-Gumti is a…",
+          "options": [
+            "dam",
+            "national park",
+            "oil field",
+            "city"
+          ],
+          "answer": 1,
+          "hint": "Largest park.",
+          "explain": "National park."
+        },
+        {
+          "q": "A hazard common in the Niger Delta is…",
+          "options": [
+            "oil spills",
+            "earthquakes",
+            "volcanic eruptions",
+            "avalanches"
+          ],
+          "answer": 0,
+          "hint": "Pollution.",
+          "explain": "Oil spills."
+        },
+        {
+          "q": "EIA is done…",
+          "options": [
+            "after it collapses",
+            "never",
+            "only for schools",
+            "before a project begins"
+          ],
+          "answer": 3,
+          "hint": "Planning.",
+          "explain": "Before."
+        },
+        {
+          "q": "Using resources so they last for future generations is…",
+          "options": [
+            "urbanisation",
+            "deforestation",
+            "sustainable development",
+            "exploitation"
+          ],
+          "answer": 2,
+          "hint": "Future.",
+          "explain": "Sustainable development."
+        }
+      ]
+    },
+    {
+      "code": "map-reading-relief-and-gradient",
+      "title": "Map reading: relief and gradient",
+      "summary": "Interpret contours, cross-sections, gradient and intervisibility on topographic maps.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Topographic maps show relief with contour lines.",
+        "sections": [
+          {
+            "heading": "Relief",
+            "body": [
+              "Contours join places of equal height; close contours mean steep slopes. Spot heights and trigonometrical stations show exact heights. Features: hills, valleys, spurs, ridges, plateaus, escarpments, saddles."
+            ]
+          },
+          {
+            "heading": "Calculations",
+            "body": [
+              "Gradient = vertical interval ÷ horizontal equivalent (same units), written as 1 in n. Cross-sections show the shape of the land; intervisibility checks if one point can be seen from another."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two points differ by 100 m in height and are 2 km apart. Find the gradient.",
+          "steps": [
+            "VI = 100 m; HE = 2,000 m.",
+            "100 : 2,000 = 1 : 20."
+          ],
+          "answer": "1 in 20"
+        },
+        "key_points": [
+          "Close contours = steep.",
+          "Gradient = VI ÷ HE.",
+          "Cross-sections show profiles."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Contours that are far apart show a…",
+          "options": [
+            "steep slope",
+            "cliff",
+            "river",
+            "gentle slope"
+          ],
+          "answer": 3,
+          "hint": "Wide spacing.",
+          "explain": "Gentle slope."
+        },
+        {
+          "q": "VI 50 m, HE 1,000 m. Gradient =",
+          "options": [
+            "1 in 1,000",
+            "20 in 1",
+            "1 in 20",
+            "1 in 50"
+          ],
+          "answer": 2,
+          "hint": "Divide.",
+          "explain": "1 in 20."
+        },
+        {
+          "q": "Contour Vs pointing uphill indicate a…",
+          "options": [
+            "plateau",
+            "valley",
+            "spur",
+            "ridge"
+          ],
+          "answer": 1,
+          "hint": "River.",
+          "explain": "Valley."
+        },
+        {
+          "q": "A low point between two hills is a…",
+          "options": [
+            "saddle (col)",
+            "spur",
+            "escarpment",
+            "plateau"
+          ],
+          "answer": 0,
+          "hint": "Dip.",
+          "explain": "Saddle."
+        },
+        {
+          "q": "A dot with a height value is a…",
+          "options": [
+            "contour",
+            "grid line",
+            "bench mark only",
+            "spot height"
+          ],
+          "answer": 3,
+          "hint": "Height.",
+          "explain": "Spot height."
+        }
+      ]
+    },
+    {
+      "code": "geographic-information-systems-and-remote-sensing",
+      "title": "Geographic information systems and remote sensing",
+      "summary": "Explain GIS, GPS and remote sensing and their uses.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Modern geography uses technology to collect, store and analyse spatial data.",
+        "sections": [
+          {
+            "heading": "Definitions",
+            "body": [
+              "GIS stores and analyses data linked to locations in layers. Remote sensing gathers data from satellites and aircraft (NigeriaSat-1 and NigeriaSat-2). GPS uses satellites to fix positions."
+            ]
+          },
+          {
+            "heading": "Uses",
+            "body": [
+              "Urban planning, disaster management (flood mapping), agriculture, census mapping, election logistics, navigation apps, environmental monitoring, security."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can GIS help in flood management?",
+          "steps": [
+            "It overlays rainfall, terrain and settlement data.",
+            "It shows areas at risk and evacuation routes."
+          ],
+          "answer": "By mapping flood-prone areas and planning evacuation"
+        },
+        "key_points": [
+          "GIS analyses spatial layers.",
+          "Remote sensing from satellites.",
+          "GPS finds positions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "GPS stands for Global ___ System.",
+          "options": [
+            "Power",
+            "Positioning",
+            "Planning",
+            "Population"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Positioning."
+        },
+        {
+          "q": "Collecting data from satellites is…",
+          "options": [
+            "remote sensing",
+            "surveying with chains",
+            "census",
+            "interviews"
+          ],
+          "answer": 0,
+          "hint": "Distance.",
+          "explain": "Remote sensing."
+        },
+        {
+          "q": "Nigeria's earth observation satellite is…",
+          "options": [
+            "Apollo 11",
+            "Hubble",
+            "Sputnik",
+            "NigeriaSat-2"
+          ],
+          "answer": 3,
+          "hint": "NASRDA.",
+          "explain": "NigeriaSat-2."
+        },
+        {
+          "q": "GIS stores data in…",
+          "options": [
+            "notebooks only",
+            "photos without location",
+            "layers",
+            "single paper maps"
+          ],
+          "answer": 2,
+          "hint": "Overlay.",
+          "explain": "Layers."
+        },
+        {
+          "q": "A use of GIS is…",
+          "options": [
+            "tailoring",
+            "urban planning",
+            "cooking",
+            "singing"
+          ],
+          "answer": 1,
+          "hint": "Spatial.",
+          "explain": "Urban planning."
+        }
+      ]
+    },
+    {
+      "code": "field-work-and-statistical-maps",
+      "title": "Field work and statistical maps",
+      "summary": "Plan field work and present data using statistical maps and diagrams.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Field work collects primary data; maps and diagrams present it.",
+        "sections": [
+          {
+            "heading": "Field work",
+            "body": [
+              "Choose a topic and hypothesis, plan methods (observation, questionnaires, measurements, sampling), collect, analyse and present data, draw conclusions, write a report."
+            ]
+          },
+          {
+            "heading": "Statistical maps",
+            "body": [
+              "Choropleth (shading by density), dot maps (distribution), isopleths (isohyets for rainfall, isotherms for temperature), flow-line maps (movement), proportional circles, bar graphs, pie charts."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which map shows population density by shading states?",
+          "steps": [
+            "Areas are shaded according to values.",
+            "A choropleth map."
+          ],
+          "answer": "A choropleth map"
+        },
+        "key_points": [
+          "Primary data from field work.",
+          "Choose suitable maps.",
+          "Isohyets join equal rainfall."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Lines joining places of equal rainfall are…",
+          "options": [
+            "isotherms",
+            "isobars",
+            "contours",
+            "isohyets"
+          ],
+          "answer": 3,
+          "hint": "Rain.",
+          "explain": "Isohyets."
+        },
+        {
+          "q": "Lines joining equal pressure are…",
+          "options": [
+            "isotherms",
+            "isoseismals",
+            "isobars",
+            "isohyets"
+          ],
+          "answer": 2,
+          "hint": "Pressure.",
+          "explain": "Isobars."
+        },
+        {
+          "q": "A map showing movement of goods uses…",
+          "options": [
+            "grid references",
+            "flow lines",
+            "dots",
+            "contours"
+          ],
+          "answer": 1,
+          "hint": "Arrows.",
+          "explain": "Flow lines."
+        },
+        {
+          "q": "Data you collect yourself is…",
+          "options": [
+            "primary data",
+            "secondary data",
+            "census data",
+            "historical data"
+          ],
+          "answer": 0,
+          "hint": "Firsthand.",
+          "explain": "Primary."
+        },
+        {
+          "q": "A shading map by area values is a…",
+          "options": [
+            "dot map",
+            "flow map",
+            "relief map",
+            "choropleth map"
+          ],
+          "answer": 3,
+          "hint": "Shading.",
+          "explain": "Choropleth."
+        }
+      ]
     }
   ]
 }

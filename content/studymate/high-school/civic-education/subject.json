@@ -618,6 +618,1770 @@
           "explain": "Awareness, healthy clubs and reporting help."
         }
       ]
+    },
+    {
+      "code": "civic-education-meaning-and-objectives",
+      "title": "Civic education: meaning and objectives",
+      "summary": "Explain the meaning, aims and importance of civic education.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Civic education teaches citizens their rights, duties and how government works.",
+        "sections": [
+          {
+            "heading": "Objectives",
+            "body": [
+              "Develop responsible citizens, promote patriotism, democracy and the rule of law, teach values and national consciousness, and encourage participation."
+            ]
+          },
+          {
+            "heading": "Agents",
+            "body": [
+              "Family, school, religious bodies, mass media, peer groups, government agencies such as the National Orientation Agency (NOA)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which agency promotes civic values and national orientation in Nigeria?",
+          "steps": [
+            "It runs public enlightenment campaigns.",
+            "National Orientation Agency."
+          ],
+          "answer": "The National Orientation Agency (NOA)"
+        },
+        "key_points": [
+          "Civic education builds good citizens.",
+          "Many agents teach values.",
+          "NOA runs campaigns."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A main aim of civic education is to produce…",
+          "options": [
+            "soldiers",
+            "politicians only",
+            "responsible citizens",
+            "rich citizens only"
+          ],
+          "answer": 2,
+          "hint": "Citizenship.",
+          "explain": "Responsible citizens."
+        },
+        {
+          "q": "NOA stands for National ___ Agency.",
+          "options": [
+            "Operations",
+            "Orientation",
+            "Oil",
+            "Opportunity"
+          ],
+          "answer": 1,
+          "hint": "Values.",
+          "explain": "Orientation."
+        },
+        {
+          "q": "The first agent of civic learning is the…",
+          "options": [
+            "family",
+            "parliament",
+            "army",
+            "stock exchange"
+          ],
+          "answer": 0,
+          "hint": "Home.",
+          "explain": "Family."
+        },
+        {
+          "q": "Civic education encourages participation in…",
+          "options": [
+            "violence",
+            "corruption",
+            "exam malpractice",
+            "democratic processes"
+          ],
+          "answer": 3,
+          "hint": "Voting.",
+          "explain": "Democratic processes."
+        },
+        {
+          "q": "Mass media teach civic values through…",
+          "options": [
+            "hate speech",
+            "censorship only",
+            "public enlightenment programmes",
+            "fake news"
+          ],
+          "answer": 2,
+          "hint": "Information.",
+          "explain": "Enlightenment."
+        }
+      ]
+    },
+    {
+      "code": "citizenship-acquisition-and-duties",
+      "title": "Citizenship: acquisition and duties",
+      "summary": "Describe ways of acquiring Nigerian citizenship and the duties of citizens.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A citizen is a legal member of a state with rights and obligations.",
+        "sections": [
+          {
+            "heading": "Acquisition",
+            "body": [
+              "By birth, registration (e.g. foreign spouse of a Nigerian), and naturalisation (after residence and conditions). Dual citizenship is allowed for Nigerians by birth. Citizenship may be renounced or deprived."
+            ]
+          },
+          {
+            "heading": "Duties",
+            "body": [
+              "Obey laws, pay taxes, vote, defend the nation, respect national symbols, protect public property, report crime, and promote unity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does a foreign woman married to a Nigerian man become a citizen?",
+          "steps": [
+            "The constitution allows registration for spouses.",
+            "Citizenship by registration."
+          ],
+          "answer": "By registration"
+        },
+        "key_points": [
+          "Birth, registration, naturalisation.",
+          "Rights come with duties.",
+          "Pay taxes and obey laws."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Citizenship gained after long residence and conditions is by…",
+          "options": [
+            "registration",
+            "marriage only",
+            "naturalisation",
+            "birth"
+          ],
+          "answer": 2,
+          "hint": "Process.",
+          "explain": "Naturalisation."
+        },
+        {
+          "q": "A duty of a citizen is to…",
+          "options": [
+            "evade laws",
+            "pay taxes",
+            "avoid voting",
+            "damage public property"
+          ],
+          "answer": 1,
+          "hint": "Obligation.",
+          "explain": "Pay taxes."
+        },
+        {
+          "q": "Holding citizenship of two countries is…",
+          "options": [
+            "dual citizenship",
+            "statelessness",
+            "naturalisation",
+            "deportation"
+          ],
+          "answer": 0,
+          "hint": "Two.",
+          "explain": "Dual citizenship."
+        },
+        {
+          "q": "A person with no citizenship is…",
+          "options": [
+            "a dual citizen",
+            "an alien resident only",
+            "a diplomat",
+            "stateless"
+          ],
+          "answer": 3,
+          "hint": "None.",
+          "explain": "Stateless."
+        },
+        {
+          "q": "A child born to Nigerian parents abroad is a citizen by…",
+          "options": [
+            "registration",
+            "adoption only",
+            "birth",
+            "naturalisation"
+          ],
+          "answer": 2,
+          "hint": "Descent.",
+          "explain": "Birth."
+        }
+      ]
+    },
+    {
+      "code": "popular-participation",
+      "title": "Popular participation",
+      "summary": "Explain ways citizens participate in governance and barriers to participation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Popular participation means citizens taking part in decisions that affect them.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Voting, contesting elections, joining parties and pressure groups, attending town-hall meetings, petitions, peaceful protests, community development associations, public hearings."
+            ]
+          },
+          {
+            "heading": "Barriers",
+            "body": [
+              "Illiteracy, poverty, electoral violence, apathy, vote buying, insecurity, gender and age discrimination. The Not Too Young To Run Act (2018) lowered age limits for some offices."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name one way a student can participate in governance.",
+          "steps": [
+            "Participation is not only voting.",
+            "Student union elections or school prefect elections."
+          ],
+          "answer": "Taking part in student union or prefect elections"
+        },
+        "key_points": [
+          "Many ways to participate.",
+          "Apathy weakens democracy.",
+          "Not Too Young To Run Act 2018."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Lack of interest in politics is…",
+          "options": [
+            "lobbying",
+            "political apathy",
+            "participation",
+            "franchise"
+          ],
+          "answer": 1,
+          "hint": "Indifference.",
+          "explain": "Apathy."
+        },
+        {
+          "q": "The Act that reduced age limits for elective offices is…",
+          "options": [
+            "Not Too Young To Run Act",
+            "Electoral Act 2010",
+            "Land Use Act",
+            "FOI Act"
+          ],
+          "answer": 0,
+          "hint": "2018.",
+          "explain": "Not Too Young To Run."
+        },
+        {
+          "q": "A written request to government signed by many people is a…",
+          "options": [
+            "manifesto",
+            "ballot",
+            "decree",
+            "petition"
+          ],
+          "answer": 3,
+          "hint": "Request.",
+          "explain": "Petition."
+        },
+        {
+          "q": "A barrier to participation is…",
+          "options": [
+            "free elections",
+            "transparency",
+            "electoral violence",
+            "civic education"
+          ],
+          "answer": 2,
+          "hint": "Fear.",
+          "explain": "Electoral violence."
+        },
+        {
+          "q": "Meetings where leaders hear citizens' views are…",
+          "options": [
+            "military parades",
+            "town-hall meetings",
+            "cabinet meetings",
+            "court sessions"
+          ],
+          "answer": 1,
+          "hint": "Public.",
+          "explain": "Town-hall meetings."
+        }
+      ]
+    },
+    {
+      "code": "political-apathy",
+      "title": "Political apathy",
+      "summary": "Explain causes and consequences of political apathy and how to reduce it.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Political apathy is lack of interest in political activities.",
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": [
+              "Unfulfilled promises, corruption, rigging, violence, poverty, illiteracy, distrust of leaders, belief that votes do not count."
+            ]
+          },
+          {
+            "heading": "Consequences and remedies",
+            "body": [
+              "Bad leaders get elected, low legitimacy, poor accountability. Remedies: credible elections (e.g. BVAS and IReV), voter education, good governance, issue-based campaigns, youth inclusion."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can credible elections reduce apathy?",
+          "steps": [
+            "Voters stay away if votes don't count.",
+            "Transparent counting restores trust."
+          ],
+          "answer": "They show citizens their votes count, restoring trust"
+        },
+        "key_points": [
+          "Apathy has many causes.",
+          "It leads to poor leadership.",
+          "Credible elections and education help."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A cause of political apathy is…",
+          "options": [
+            "unfulfilled promises",
+            "good governance",
+            "credible elections",
+            "civic education"
+          ],
+          "answer": 0,
+          "hint": "Distrust.",
+          "explain": "Unfulfilled promises."
+        },
+        {
+          "q": "A consequence of apathy is…",
+          "options": [
+            "more accountability",
+            "higher turnout",
+            "better policies",
+            "bad leaders being elected"
+          ],
+          "answer": 3,
+          "hint": "Poor choice.",
+          "explain": "Bad leaders."
+        },
+        {
+          "q": "INEC's results viewing portal is called…",
+          "options": [
+            "NIN",
+            "TSA",
+            "IReV",
+            "BVN"
+          ],
+          "answer": 2,
+          "hint": "Results.",
+          "explain": "IReV."
+        },
+        {
+          "q": "Teaching citizens about voting is…",
+          "options": [
+            "apathy",
+            "voter education",
+            "vote buying",
+            "rigging"
+          ],
+          "answer": 1,
+          "hint": "Inform.",
+          "explain": "Voter education."
+        },
+        {
+          "q": "Low voter turnout reduces a government's…",
+          "options": [
+            "legitimacy",
+            "population",
+            "territory",
+            "budget only"
+          ],
+          "answer": 0,
+          "hint": "Acceptance.",
+          "explain": "Legitimacy."
+        }
+      ]
+    },
+    {
+      "code": "public-service-and-civil-service",
+      "title": "Public service and civil service",
+      "summary": "Describe the civil service, its features and problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The civil service implements government policies.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Permanence, neutrality (political impartiality), anonymity, hierarchy, recruitment on merit, impartiality. Headed by the Head of Service; ministries headed by Permanent Secretaries."
+            ]
+          },
+          {
+            "heading": "Problems and reforms",
+            "body": [
+              "Bureaucracy and red tape, corruption, poor pay, overstaffing, federal character imbalance. Reforms: IPPIS payroll, performance management, digitisation, Code of Conduct."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why must civil servants be politically neutral?",
+          "steps": [
+            "They serve any elected government.",
+            "Neutrality ensures continuity and fairness."
+          ],
+          "answer": "So they can serve any government fairly and maintain continuity"
+        },
+        "key_points": [
+          "Civil service implements policy.",
+          "Neutrality and permanence.",
+          "Red tape is a problem."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The administrative head of a ministry is the…",
+          "options": [
+            "Permanent Secretary",
+            "Minister",
+            "President",
+            "Senator"
+          ],
+          "answer": 0,
+          "hint": "Career officer.",
+          "explain": "Permanent Secretary."
+        },
+        {
+          "q": "Excessive official procedures are called…",
+          "options": [
+            "neutrality",
+            "anonymity",
+            "merit",
+            "red tape"
+          ],
+          "answer": 3,
+          "hint": "Delay.",
+          "explain": "Red tape."
+        },
+        {
+          "q": "Civil servants remaining when governments change shows…",
+          "options": [
+            "partisanship",
+            "impermanence",
+            "permanence",
+            "anonymity"
+          ],
+          "answer": 2,
+          "hint": "Continuity.",
+          "explain": "Permanence."
+        },
+        {
+          "q": "IPPIS is a system for…",
+          "options": [
+            "taxes on imports",
+            "payroll and personnel",
+            "elections",
+            "voting"
+          ],
+          "answer": 1,
+          "hint": "Salaries.",
+          "explain": "Payroll."
+        },
+        {
+          "q": "Civil servants not taking credit or blame publicly shows…",
+          "options": [
+            "anonymity",
+            "permanence",
+            "merit",
+            "red tape"
+          ],
+          "answer": 0,
+          "hint": "Behind the scenes.",
+          "explain": "Anonymity."
+        }
+      ]
+    },
+    {
+      "code": "responsible-parenthood",
+      "title": "Responsible parenthood",
+      "summary": "Explain the duties of parents and effects of irresponsible parenting.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Responsible parents meet the physical, emotional, moral and educational needs of their children.",
+        "sections": [
+          {
+            "heading": "Duties",
+            "body": [
+              "Provide food, shelter, health care, education, love and discipline; teach values; protect from abuse; be good role models; plan family size."
+            ]
+          },
+          {
+            "heading": "Irresponsible parenting",
+            "body": [
+              "Neglect, abuse, child labour, street hawking, early marriage. Effects: delinquency, drug abuse, school dropout, low self-esteem. The Child Rights Act sets parents' legal duties."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give one effect of child neglect on society.",
+          "steps": [
+            "Neglected children may lack guidance.",
+            "Some turn to crime or drugs."
+          ],
+          "answer": "Increase in juvenile delinquency and crime"
+        },
+        "key_points": [
+          "Parents meet many needs.",
+          "Neglect harms children and society.",
+          "Family planning helps."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A duty of responsible parents is to…",
+          "options": [
+            "neglect them",
+            "marry them off early",
+            "educate their children",
+            "send them hawking"
+          ],
+          "answer": 2,
+          "hint": "Education.",
+          "explain": "Educate them."
+        },
+        {
+          "q": "Antisocial behaviour by young people is…",
+          "options": [
+            "patriotism",
+            "juvenile delinquency",
+            "citizenship",
+            "socialisation"
+          ],
+          "answer": 1,
+          "hint": "Youth crime.",
+          "explain": "Juvenile delinquency."
+        },
+        {
+          "q": "Planning the number and spacing of children is…",
+          "options": [
+            "family planning",
+            "family neglect",
+            "adoption",
+            "polygamy"
+          ],
+          "answer": 0,
+          "hint": "Planning.",
+          "explain": "Family planning."
+        },
+        {
+          "q": "Good parents act as…",
+          "options": [
+            "strangers",
+            "bullies",
+            "competitors",
+            "role models"
+          ],
+          "answer": 3,
+          "hint": "Example.",
+          "explain": "Role models."
+        },
+        {
+          "q": "Sending children to sell on the streets is…",
+          "options": [
+            "socialisation",
+            "parenting",
+            "child labour",
+            "education"
+          ],
+          "answer": 2,
+          "hint": "Exploitation.",
+          "explain": "Child labour."
+        }
+      ]
+    },
+    {
+      "code": "hiv-aids-and-public-health",
+      "title": "HIV/AIDS and public health",
+      "summary": "Explain HIV/AIDS transmission, prevention, stigma and care.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "HIV is a virus that weakens the immune system; AIDS is its advanced stage.",
+        "sections": [
+          {
+            "heading": "Transmission and prevention",
+            "body": [
+              "Spread through unprotected sex, infected blood, sharing sharp objects, mother-to-child. Not spread by hugging, sharing cups or mosquitoes. Prevention: abstinence, faithfulness, condoms, screened blood, sterile instruments, PMTCT."
+            ]
+          },
+          {
+            "heading": "Care and stigma",
+            "body": [
+              "Antiretroviral therapy (ART) lets people live long, healthy lives. Avoid stigma and discrimination; know your status through voluntary counselling and testing. NACA coordinates the national response."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Can HIV be spread by sharing a classroom or eating together?",
+          "steps": [
+            "HIV is not spread by casual contact.",
+            "It needs blood or sexual fluids."
+          ],
+          "answer": "No — casual contact does not spread HIV"
+        },
+        "key_points": [
+          "Know how HIV spreads and does not.",
+          "ART treats HIV.",
+          "Stigma is harmful."
+        ]
+      },
+      "practice": [
+        {
+          "q": "HIV attacks the body's…",
+          "options": [
+            "teeth",
+            "hair",
+            "immune system",
+            "bones"
+          ],
+          "answer": 2,
+          "hint": "Defence.",
+          "explain": "Immune system."
+        },
+        {
+          "q": "HIV is NOT spread by…",
+          "options": [
+            "unprotected sex",
+            "hugging",
+            "infected blood",
+            "sharing needles"
+          ],
+          "answer": 1,
+          "hint": "Casual contact.",
+          "explain": "Hugging."
+        },
+        {
+          "q": "Drugs that control HIV are…",
+          "options": [
+            "antiretrovirals",
+            "antibiotics",
+            "antimalarials",
+            "vitamins"
+          ],
+          "answer": 0,
+          "hint": "ART.",
+          "explain": "Antiretrovirals."
+        },
+        {
+          "q": "The national agency coordinating HIV response is…",
+          "options": [
+            "NAFDAC",
+            "NDLEA",
+            "NOA",
+            "NACA"
+          ],
+          "answer": 3,
+          "hint": "AIDS.",
+          "explain": "NACA."
+        },
+        {
+          "q": "Treating people with HIV unfairly is…",
+          "options": [
+            "counselling",
+            "support",
+            "stigma and discrimination",
+            "care"
+          ],
+          "answer": 2,
+          "hint": "Unfair.",
+          "explain": "Stigma."
+        }
+      ]
+    },
+    {
+      "code": "youth-empowerment-and-skills-acquisition",
+      "title": "Youth empowerment and skills acquisition",
+      "summary": "Explain youth empowerment, skills and government programmes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Youth empowerment gives young people skills, opportunities and confidence to contribute.",
+        "sections": [
+          {
+            "heading": "Skills",
+            "body": [
+              "Vocational (tailoring, carpentry, welding, catering, hairdressing), digital (coding, design, digital marketing), entrepreneurial, and soft skills (communication, teamwork)."
+            ]
+          },
+          {
+            "heading": "Programmes",
+            "body": [
+              "NYSC SAED, NDE, SMEDAN, Bank of Industry youth funds, state skills centres, private tech hubs. Benefits: self-reliance, reduced crime, economic growth."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is skills acquisition important for youths?",
+          "steps": [
+            "Not all graduates find paid jobs.",
+            "Skills enable self-employment."
+          ],
+          "answer": "It enables self-employment and reduces unemployment"
+        },
+        "key_points": [
+          "Acquire vocational and digital skills.",
+          "Use government programmes.",
+          "Empowerment reduces crime."
+        ]
+      },
+      "practice": [
+        {
+          "q": "SMEDAN supports…",
+          "options": [
+            "small and medium enterprises",
+            "elections",
+            "oil exploration",
+            "road safety"
+          ],
+          "answer": 0,
+          "hint": "Small businesses.",
+          "explain": "SMEs."
+        },
+        {
+          "q": "NYSC SAED stands for Skills Acquisition and Entrepreneurship…",
+          "options": [
+            "Design",
+            "Department",
+            "Directorate",
+            "Development"
+          ],
+          "answer": 3,
+          "hint": "Skills.",
+          "explain": "Development."
+        },
+        {
+          "q": "Coding is an example of a…",
+          "options": [
+            "sport",
+            "religion",
+            "digital skill",
+            "vocational farming skill"
+          ],
+          "answer": 2,
+          "hint": "Tech.",
+          "explain": "Digital skill."
+        },
+        {
+          "q": "A benefit of youth empowerment is…",
+          "options": [
+            "brain drain only",
+            "reduced crime",
+            "more unemployment",
+            "more poverty"
+          ],
+          "answer": 1,
+          "hint": "Productive.",
+          "explain": "Reduced crime."
+        },
+        {
+          "q": "Communication and teamwork are…",
+          "options": [
+            "soft skills",
+            "hard skills",
+            "farming skills",
+            "technical drawings"
+          ],
+          "answer": 0,
+          "hint": "Interpersonal.",
+          "explain": "Soft skills."
+        }
+      ]
+    },
+    {
+      "code": "freedom-of-information-and-the-press",
+      "title": "Freedom of information and the press",
+      "summary": "Explain press freedom, the FOI Act and responsible journalism.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A free press informs citizens and holds leaders accountable.",
+        "sections": [
+          {
+            "heading": "Press freedom",
+            "body": [
+              "Freedom of expression and the press is in Section 39 of the constitution. Media expose corruption, inform voters and give a voice to citizens. Limits: defamation, sedition, national security, privacy."
+            ]
+          },
+          {
+            "heading": "FOI Act and responsibility",
+            "body": [
+              "The Freedom of Information Act (2011) gives citizens the right to request public records. Journalists must be accurate, fair, avoid fake news and hate speech; citizens should verify before sharing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What right does the Freedom of Information Act 2011 give citizens?",
+          "steps": [
+            "It concerns public records.",
+            "Citizens can request information from public institutions."
+          ],
+          "answer": "The right to access public records and information"
+        },
+        "key_points": [
+          "Press holds leaders accountable.",
+          "FOI Act 2011.",
+          "Verify before sharing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The FOI Act was passed in…",
+          "options": [
+            "2011",
+            "1999",
+            "1960",
+            "2020"
+          ],
+          "answer": 0,
+          "hint": "Jonathan era.",
+          "explain": "2011."
+        },
+        {
+          "q": "False information spread deliberately is…",
+          "options": [
+            "investigative journalism",
+            "editorial",
+            "press release",
+            "fake news"
+          ],
+          "answer": 3,
+          "hint": "Misinformation.",
+          "explain": "Fake news."
+        },
+        {
+          "q": "Publishing false statements that harm reputation is…",
+          "options": [
+            "citizenship",
+            "protest",
+            "defamation",
+            "press freedom"
+          ],
+          "answer": 2,
+          "hint": "Libel.",
+          "explain": "Defamation."
+        },
+        {
+          "q": "The media are sometimes called the…",
+          "options": [
+            "civil service",
+            "fourth estate",
+            "first republic",
+            "third arm"
+          ],
+          "answer": 1,
+          "hint": "Watchdog.",
+          "explain": "Fourth estate."
+        },
+        {
+          "q": "Before sharing a story online you should…",
+          "options": [
+            "verify it",
+            "add rumours",
+            "share immediately",
+            "change facts"
+          ],
+          "answer": 0,
+          "hint": "Check.",
+          "explain": "Verify it."
+        }
+      ]
+    },
+    {
+      "code": "traffic-regulations-and-road-safety",
+      "title": "Traffic regulations and road safety",
+      "summary": "Explain road traffic regulations, FRSC and responsible road use.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Road traffic regulations reduce accidents and save lives.",
+        "sections": [
+          {
+            "heading": "Regulations",
+            "body": [
+              "Valid driver's licence, vehicle registration and roadworthiness, speed limits, seat belts, no phone use, no drink-driving, child seats, helmets for motorcyclists, obeying traffic signs and wardens."
+            ]
+          },
+          {
+            "heading": "Agencies and causes of accidents",
+            "body": [
+              "FRSC, VIO, state traffic agencies (e.g. LASTMA). Causes: speeding, overloading, bad roads, fatigue, drunk driving, poor vehicle maintenance."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the federal agency responsible for road safety.",
+          "steps": [
+            "It was established in 1988.",
+            "Federal Road Safety Corps."
+          ],
+          "answer": "FRSC"
+        },
+        "key_points": [
+          "Obey speed limits.",
+          "Wear seat belts.",
+          "FRSC enforces safety."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A major cause of road accidents is…",
+          "options": [
+            "wearing seat belts",
+            "obeying signs",
+            "vehicle maintenance",
+            "speeding"
+          ],
+          "answer": 3,
+          "hint": "Fast.",
+          "explain": "Speeding."
+        },
+        {
+          "q": "LASTMA operates in…",
+          "options": [
+            "Abuja only",
+            "Rivers State",
+            "Lagos State",
+            "Kano State"
+          ],
+          "answer": 2,
+          "hint": "Lagos.",
+          "explain": "Lagos State."
+        },
+        {
+          "q": "Motorcyclists must wear…",
+          "options": [
+            "nothing",
+            "crash helmets",
+            "caps",
+            "sunglasses"
+          ],
+          "answer": 1,
+          "hint": "Head.",
+          "explain": "Helmets."
+        },
+        {
+          "q": "Driving after drinking alcohol is…",
+          "options": [
+            "illegal and dangerous",
+            "safe",
+            "encouraged",
+            "required"
+          ],
+          "answer": 0,
+          "hint": "Impaired.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "FRSC was established in…",
+          "options": [
+            "1960",
+            "2010",
+            "1975",
+            "1988"
+          ],
+          "answer": 3,
+          "hint": "Babangida era.",
+          "explain": "1988."
+        }
+      ]
+    },
+    {
+      "code": "inter-group-relations-and-national-integration",
+      "title": "Inter-group relations and national integration",
+      "summary": "Explain inter-group relations, conflict causes and national integration efforts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria has over 250 ethnic groups; peaceful relations build national unity.",
+        "sections": [
+          {
+            "heading": "Relations",
+            "body": [
+              "Trade, inter-marriage, festivals, religion, sports and education link groups. Conflicts arise from land, resources, religion, ethnicity and politics."
+            ]
+          },
+          {
+            "heading": "Integration efforts",
+            "body": [
+              "Federal character principle, NYSC, unity schools (Federal Government Colleges), national sports festivals, a common currency and language policy, the national anthem and pledge."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does NYSC promote national unity?",
+          "steps": [
+            "Graduates serve in states other than their own.",
+            "They learn other cultures and make friends."
+          ],
+          "answer": "Graduates serve outside their home states and interact with other groups"
+        },
+        "key_points": [
+          "Nigeria is diverse.",
+          "Federal character ensures fair representation.",
+          "NYSC and unity schools promote integration."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The principle of fair representation of states in federal appointments is…",
+          "options": [
+            "rule of law",
+            "checks and balances",
+            "federal character",
+            "separation of powers"
+          ],
+          "answer": 2,
+          "hint": "Spread.",
+          "explain": "Federal character."
+        },
+        {
+          "q": "Federal Government Colleges are known as…",
+          "options": [
+            "polytechnics",
+            "unity schools",
+            "private schools",
+            "missionary schools"
+          ],
+          "answer": 1,
+          "hint": "Mixed students.",
+          "explain": "Unity schools."
+        },
+        {
+          "q": "NYSC was established in…",
+          "options": [
+            "1973",
+            "1960",
+            "1999",
+            "1988"
+          ],
+          "answer": 0,
+          "hint": "After civil war.",
+          "explain": "1973."
+        },
+        {
+          "q": "A cause of inter-group conflict is…",
+          "options": [
+            "inter-marriage",
+            "trade",
+            "festivals",
+            "land disputes"
+          ],
+          "answer": 3,
+          "hint": "Resources.",
+          "explain": "Land disputes."
+        },
+        {
+          "q": "Inter-marriage between ethnic groups promotes…",
+          "options": [
+            "secession",
+            "tribalism",
+            "unity",
+            "conflict"
+          ],
+          "answer": 2,
+          "hint": "Bonds.",
+          "explain": "Unity."
+        }
+      ]
+    },
+    {
+      "code": "cultism-kidnapping-and-insecurity",
+      "title": "Cultism, kidnapping and insecurity",
+      "summary": "Explain cultism, kidnapping, terrorism and how citizens can promote security.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Insecurity threatens lives, education and development.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Cultism in schools, armed robbery, kidnapping for ransom, banditry, terrorism (Boko Haram), farmer–herder clashes, cybercrime."
+            ]
+          },
+          {
+            "heading": "Responses",
+            "body": [
+              "Security agencies (police, DSS, army, NSCDC), community policing, intelligence sharing, youth employment, reporting suspicious activity (e.g. \"See something, say something\"), and the Safe Schools Initiative."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What should a student do if they notice suspicious people around the school?",
+          "steps": [
+            "Do not confront them.",
+            "Report quickly to school authorities or security."
+          ],
+          "answer": "Report to school authorities or security agencies"
+        },
+        "key_points": [
+          "Insecurity has many forms.",
+          "Report suspicious activity.",
+          "Community policing helps."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Taking people for ransom is…",
+          "options": [
+            "smuggling",
+            "kidnapping",
+            "cultism",
+            "bribery"
+          ],
+          "answer": 1,
+          "hint": "Hostage.",
+          "explain": "Kidnapping."
+        },
+        {
+          "q": "The civil defence corps is…",
+          "options": [
+            "NSCDC",
+            "NDLEA",
+            "NAFDAC",
+            "INEC"
+          ],
+          "answer": 0,
+          "hint": "Civil defence.",
+          "explain": "NSCDC."
+        },
+        {
+          "q": "Citizens working with police in their area is…",
+          "options": [
+            "vigilante justice",
+            "jungle justice",
+            "apathy",
+            "community policing"
+          ],
+          "answer": 3,
+          "hint": "Partnership.",
+          "explain": "Community policing."
+        },
+        {
+          "q": "A good response to suspicious activity is to…",
+          "options": [
+            "post rumours",
+            "confront armed people",
+            "report it",
+            "ignore it"
+          ],
+          "answer": 2,
+          "hint": "Safe.",
+          "explain": "Report it."
+        },
+        {
+          "q": "A cause of insecurity is…",
+          "options": [
+            "peace",
+            "youth unemployment",
+            "good education",
+            "jobs"
+          ],
+          "answer": 1,
+          "hint": "Idleness.",
+          "explain": "Youth unemployment."
+        }
+      ]
+    },
+    {
+      "code": "public-property-and-its-protection",
+      "title": "Public property and its protection",
+      "summary": "Explain public property, its importance and how to protect it.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Public property belongs to all citizens and is provided by government with public funds.",
+        "sections": [
+          {
+            "heading": "Examples",
+            "body": [
+              "Roads, bridges, schools, hospitals, street lights, water pipes, electricity installations, parks, public buses, government buildings."
+            ]
+          },
+          {
+            "heading": "Protection",
+            "body": [
+              "Avoid vandalism (pipelines, cables), report vandals, use facilities carefully, pay taxes and levies, participate in maintenance. Vandalism wastes public funds and causes hardship."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is vandalising electricity cables harmful to everyone?",
+          "steps": [
+            "Public funds paid for the cables.",
+            "Communities lose power and repairs cost more taxes."
+          ],
+          "answer": "Communities lose power and public money is wasted on repairs"
+        },
+        "key_points": [
+          "Public property belongs to all.",
+          "Vandalism wastes money.",
+          "Report vandals."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Destroying public property is…",
+          "options": [
+            "patriotism",
+            "citizenship",
+            "vandalism",
+            "maintenance"
+          ],
+          "answer": 2,
+          "hint": "Damage.",
+          "explain": "Vandalism."
+        },
+        {
+          "q": "An example of public property is a…",
+          "options": [
+            "personal phone",
+            "public school",
+            "private car",
+            "family house"
+          ],
+          "answer": 1,
+          "hint": "Government.",
+          "explain": "Public school."
+        },
+        {
+          "q": "Public property is funded by…",
+          "options": [
+            "public funds/taxes",
+            "private donors only",
+            "foreign armies",
+            "lotteries only"
+          ],
+          "answer": 0,
+          "hint": "Government.",
+          "explain": "Public funds."
+        },
+        {
+          "q": "Citizens can protect public property by…",
+          "options": [
+            "stealing parts",
+            "ignoring damage",
+            "burning it",
+            "reporting vandals"
+          ],
+          "answer": 3,
+          "hint": "Action.",
+          "explain": "Reporting vandals."
+        },
+        {
+          "q": "Pipeline vandalism mainly causes…",
+          "options": [
+            "better roads",
+            "cleaner rivers",
+            "fuel loss and pollution",
+            "more fuel"
+          ],
+          "answer": 2,
+          "hint": "Damage.",
+          "explain": "Fuel loss and pollution."
+        }
+      ]
+    },
+    {
+      "code": "constitutional-democracy",
+      "title": "Constitutional democracy",
+      "summary": "Explain constitutional democracy, its features and pillars.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Constitutional democracy is government by the people limited by a constitution.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Supremacy of the constitution, periodic free elections, separation of powers, checks and balances, independent judiciary, rule of law, fundamental rights, multi-party system, free press."
+            ]
+          },
+          {
+            "heading": "Pillars",
+            "body": [
+              "Civil society, independent electoral body, political parties, rule of law, accountability, transparency. Nigeria's Fourth Republic began in 1999."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does supremacy of the constitution mean?",
+          "steps": [
+            "The constitution is the highest law.",
+            "Any law that conflicts with it is void."
+          ],
+          "answer": "The constitution overrides any law that conflicts with it"
+        },
+        "key_points": [
+          "Constitution limits power.",
+          "Free periodic elections.",
+          "Fourth Republic since 1999."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria's Fourth Republic began in…",
+          "options": [
+            "1999",
+            "1979",
+            "1993",
+            "1960"
+          ],
+          "answer": 0,
+          "hint": "Democracy returned.",
+          "explain": "1999."
+        },
+        {
+          "q": "A feature of constitutional democracy is…",
+          "options": [
+            "life presidency",
+            "military decrees",
+            "one-party rule",
+            "periodic elections"
+          ],
+          "answer": 3,
+          "hint": "Votes.",
+          "explain": "Periodic elections."
+        },
+        {
+          "q": "Laws that conflict with the constitution are…",
+          "options": [
+            "automatic",
+            "optional",
+            "void",
+            "superior"
+          ],
+          "answer": 2,
+          "hint": "Supremacy.",
+          "explain": "Void."
+        },
+        {
+          "q": "Organisations like NGOs and unions form…",
+          "options": [
+            "the military",
+            "civil society",
+            "the executive",
+            "the judiciary"
+          ],
+          "answer": 1,
+          "hint": "Non-state.",
+          "explain": "Civil society."
+        },
+        {
+          "q": "Each arm of government limiting the others is…",
+          "options": [
+            "checks and balances",
+            "fusion of powers",
+            "delegated legislation",
+            "centralisation"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "Checks and balances."
+        }
+      ]
+    },
+    {
+      "code": "taxation-and-the-citizen",
+      "title": "Taxation and the citizen",
+      "summary": "Explain types of taxes, why citizens pay them and tax administration.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Taxes are compulsory payments to government to fund public services.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Direct (personal income tax, company income tax) and indirect (VAT, excise, customs duties). Federal Inland Revenue Service (FIRS) and state boards (e.g. LIRS) collect taxes; TIN identifies taxpayers."
+            ]
+          },
+          {
+            "heading": "Why pay taxes",
+            "body": [
+              "Fund roads, schools, hospitals, security and salaries; redistribute income; regulate harmful goods. Tax evasion is illegal; tax avoidance uses legal reliefs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is VAT a direct or indirect tax?",
+          "steps": [
+            "VAT is added to the price of goods and services.",
+            "Consumers pay it indirectly."
+          ],
+          "answer": "Indirect tax"
+        },
+        "key_points": [
+          "Direct and indirect taxes.",
+          "FIRS collects federal taxes.",
+          "Evasion is illegal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Personal income tax is a…",
+          "options": [
+            "direct tax",
+            "indirect tax",
+            "customs duty",
+            "excise duty"
+          ],
+          "answer": 0,
+          "hint": "On income.",
+          "explain": "Direct tax."
+        },
+        {
+          "q": "The federal tax agency is…",
+          "options": [
+            "INEC",
+            "NDLEA",
+            "NPC",
+            "FIRS"
+          ],
+          "answer": 3,
+          "hint": "Inland Revenue.",
+          "explain": "FIRS."
+        },
+        {
+          "q": "Illegally refusing to pay taxes is…",
+          "options": [
+            "tax relief",
+            "tax credit",
+            "tax evasion",
+            "tax avoidance"
+          ],
+          "answer": 2,
+          "hint": "Illegal.",
+          "explain": "Tax evasion."
+        },
+        {
+          "q": "A Tax Identification Number is called…",
+          "options": [
+            "PVC",
+            "TIN",
+            "BVN",
+            "NIN"
+          ],
+          "answer": 1,
+          "hint": "Tax ID.",
+          "explain": "TIN."
+        },
+        {
+          "q": "Taxes fund…",
+          "options": [
+            "public services",
+            "private parties",
+            "personal holidays",
+            "foreign armies"
+          ],
+          "answer": 0,
+          "hint": "Benefits.",
+          "explain": "Public services."
+        }
+      ]
+    },
+    {
+      "code": "leadership-and-accountability",
+      "title": "Leadership and accountability",
+      "summary": "Describe qualities of good leaders and mechanisms for accountability.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Accountability means leaders answer to citizens for their actions and use of resources.",
+        "sections": [
+          {
+            "heading": "Good leadership",
+            "body": [
+              "Integrity, vision, competence, humility, fairness, courage, service, good communication."
+            ]
+          },
+          {
+            "heading": "Accountability mechanisms",
+            "body": [
+              "Elections, legislative oversight, courts, audits, Code of Conduct Bureau and Tribunal (asset declaration), EFCC and ICPC, free press, FOI requests, civil society budget tracking."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why must public officers declare their assets?",
+          "steps": [
+            "Asset declaration is required by the Code of Conduct Bureau.",
+            "It helps detect illegal enrichment."
+          ],
+          "answer": "To detect and prevent corrupt enrichment"
+        },
+        "key_points": [
+          "Leaders must answer to citizens.",
+          "Asset declaration curbs corruption.",
+          "Many oversight bodies exist."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Public officers declare assets to the…",
+          "options": [
+            "NYSC",
+            "Code of Conduct Bureau",
+            "INEC",
+            "NAFDAC"
+          ],
+          "answer": 1,
+          "hint": "CCB.",
+          "explain": "Code of Conduct Bureau."
+        },
+        {
+          "q": "A quality of a good leader is…",
+          "options": [
+            "integrity",
+            "greed",
+            "arrogance",
+            "nepotism"
+          ],
+          "answer": 0,
+          "hint": "Honest.",
+          "explain": "Integrity."
+        },
+        {
+          "q": "Legislative oversight means the legislature…",
+          "options": [
+            "runs the army",
+            "judges cases",
+            "prints money",
+            "monitors the executive"
+          ],
+          "answer": 3,
+          "hint": "Monitor.",
+          "explain": "Monitors the executive."
+        },
+        {
+          "q": "Citizens tracking how budgets are spent is…",
+          "options": [
+            "vote buying",
+            "rigging",
+            "budget tracking",
+            "budget padding"
+          ],
+          "answer": 2,
+          "hint": "Monitor.",
+          "explain": "Budget tracking."
+        },
+        {
+          "q": "Leaders answering for their actions is…",
+          "options": [
+            "autocracy",
+            "accountability",
+            "impunity",
+            "secrecy"
+          ],
+          "answer": 1,
+          "hint": "Answerable.",
+          "explain": "Accountability."
+        }
+      ]
+    },
+    {
+      "code": "human-trafficking-and-migration",
+      "title": "Human trafficking and migration",
+      "summary": "Explain human trafficking, irregular migration and protection.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Human trafficking exploits people through force, fraud or coercion; irregular migration is dangerous.",
+        "sections": [
+          {
+            "heading": "Trafficking",
+            "body": [
+              "Forms: forced labour, sexual exploitation, domestic servitude, organ harvesting, child begging. Causes: poverty, unemployment, greed, ignorance, desire to travel. NAPTIP enforces the Trafficking in Persons Act."
+            ]
+          },
+          {
+            "heading": "Safe migration",
+            "body": [
+              "Irregular routes across the Sahara and Mediterranean are deadly. Use legal channels, verify job offers, keep documents, inform family, contact embassies and NIDCOM (Nigerians in Diaspora Commission)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A recruiter offers a free trip to Europe and asks for your passport. What is the danger?",
+          "steps": [
+            "Traffickers seize documents to control victims.",
+            "This is a warning sign of trafficking."
+          ],
+          "answer": "It may be trafficking — never hand over your passport"
+        },
+        "key_points": [
+          "Trafficking exploits people.",
+          "NAPTIP fights trafficking.",
+          "Use legal migration routes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "NAPTIP fights…",
+          "options": [
+            "drug abuse",
+            "road accidents",
+            "election fraud",
+            "human trafficking"
+          ],
+          "answer": 3,
+          "hint": "People.",
+          "explain": "Human trafficking."
+        },
+        {
+          "q": "A warning sign of trafficking is…",
+          "options": [
+            "an embassy visa",
+            "family contact",
+            "taking your passport",
+            "a signed legal contract"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Taking your passport."
+        },
+        {
+          "q": "Forced domestic work without pay is…",
+          "options": [
+            "volunteering",
+            "domestic servitude",
+            "employment",
+            "internship"
+          ],
+          "answer": 1,
+          "hint": "Exploitation.",
+          "explain": "Domestic servitude."
+        },
+        {
+          "q": "NIDCOM serves…",
+          "options": [
+            "Nigerians in the diaspora",
+            "farmers",
+            "students only",
+            "soldiers"
+          ],
+          "answer": 0,
+          "hint": "Abroad.",
+          "explain": "Nigerians in the diaspora."
+        },
+        {
+          "q": "A major cause of trafficking is…",
+          "options": [
+            "education",
+            "jobs at home",
+            "strong laws",
+            "poverty"
+          ],
+          "answer": 3,
+          "hint": "Vulnerability.",
+          "explain": "Poverty."
+        }
+      ]
+    },
+    {
+      "code": "environmental-citizenship-and-climate-change",
+      "title": "Environmental citizenship and climate change",
+      "summary": "Explain citizens' roles in protecting the environment and responding to climate change.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Environmental citizenship means acting responsibly towards the environment we share.",
+        "sections": [
+          {
+            "heading": "Problems",
+            "body": [
+              "Flooding, desertification in the north, gully erosion in the south-east, oil pollution in the Niger Delta, poor waste disposal, deforestation and air pollution. Climate change makes floods and droughts more frequent."
+            ]
+          },
+          {
+            "heading": "Citizen action",
+            "body": [
+              "Dispose of waste properly, recycle, plant trees, save energy, avoid bush burning, join clean-up campaigns, support the Great Green Wall initiative, and report polluters to NESREA and state environmental agencies."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does tree planting help fight desertification?",
+          "steps": [
+            "Roots hold soil and trees reduce wind speed.",
+            "Vegetation slows the advance of the desert."
+          ],
+          "answer": "Trees bind the soil and act as windbreaks, slowing the desert's spread"
+        },
+        "key_points": [
+          "Climate change worsens floods and droughts.",
+          "Citizens can act locally.",
+          "NESREA enforces environmental laws."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The spread of desert conditions is…",
+          "options": [
+            "desertification",
+            "afforestation",
+            "irrigation",
+            "urbanisation"
+          ],
+          "answer": 0,
+          "hint": "Sahel.",
+          "explain": "Desertification."
+        },
+        {
+          "q": "The initiative to plant trees across the Sahel is the…",
+          "options": [
+            "Green Revolution",
+            "Operation Feed the Nation",
+            "Vision 2020",
+            "Great Green Wall"
+          ],
+          "answer": 3,
+          "hint": "Africa.",
+          "explain": "Great Green Wall."
+        },
+        {
+          "q": "A citizen's environmental duty is to…",
+          "options": [
+            "dump refuse in drains",
+            "cut trees freely",
+            "dispose of waste properly",
+            "burn bush"
+          ],
+          "answer": 2,
+          "hint": "Responsible.",
+          "explain": "Dispose of waste properly."
+        },
+        {
+          "q": "The federal agency that enforces environmental standards is…",
+          "options": [
+            "NPC",
+            "NESREA",
+            "NCC",
+            "NAFDAC"
+          ],
+          "answer": 1,
+          "hint": "Environment.",
+          "explain": "NESREA."
+        },
+        {
+          "q": "Climate change makes ___ more frequent.",
+          "options": [
+            "floods and droughts",
+            "earthquakes only",
+            "eclipses",
+            "tides"
+          ],
+          "answer": 0,
+          "hint": "Extreme weather.",
+          "explain": "Floods and droughts."
+        }
+      ]
     }
   ]
 }

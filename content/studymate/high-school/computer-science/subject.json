@@ -718,6 +718,1672 @@
           "explain": "Block, report and tell someone."
         }
       ]
+    },
+    {
+      "code": "computer-architecture-and-the-fetch-execute-cycle",
+      "title": "Computer architecture and the fetch–execute cycle",
+      "summary": "Describe the von Neumann architecture, CPU registers, buses and performance factors.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Most computers follow the von Neumann architecture: programs and data share memory.",
+        "sections": [
+          {
+            "heading": "Components",
+            "body": [
+              "CPU (control unit, ALU, registers: PC, MAR, MDR, CIR, accumulator), main memory, buses (address, data, control), input/output."
+            ]
+          },
+          {
+            "heading": "Performance",
+            "body": [
+              "Clock speed (GHz), number of cores, cache size, word length. Fetch: PC → MAR, instruction → MDR → CIR, PC incremented; decode; execute."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which register holds the address of the next instruction?",
+          "steps": [
+            "The CPU needs to know where to fetch next.",
+            "The Program Counter."
+          ],
+          "answer": "The Program Counter (PC)"
+        },
+        "key_points": [
+          "Von Neumann: shared memory.",
+          "Know key registers.",
+          "Clock, cores and cache affect speed."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The bus carrying memory addresses is the…",
+          "options": [
+            "USB",
+            "address bus",
+            "data bus",
+            "control bus"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Address bus."
+        },
+        {
+          "q": "MAR stands for…",
+          "options": [
+            "Memory Address Register",
+            "Main Arithmetic Register",
+            "Memory Access Routine",
+            "Machine Address Reader"
+          ],
+          "answer": 0,
+          "hint": "Address.",
+          "explain": "Memory Address Register."
+        },
+        {
+          "q": "Small fast memory near the CPU is…",
+          "options": [
+            "hard disk",
+            "ROM",
+            "flash drive",
+            "cache"
+          ],
+          "answer": 3,
+          "hint": "Speed.",
+          "explain": "Cache."
+        },
+        {
+          "q": "More cores allow…",
+          "options": [
+            "larger screens",
+            "cheaper printing",
+            "parallel processing",
+            "more storage"
+          ],
+          "answer": 2,
+          "hint": "Simultaneous.",
+          "explain": "Parallel processing."
+        },
+        {
+          "q": "The register holding the current instruction is the…",
+          "options": [
+            "ACC",
+            "CIR",
+            "PC",
+            "MAR"
+          ],
+          "answer": 1,
+          "hint": "Current.",
+          "explain": "CIR."
+        }
+      ]
+    },
+    {
+      "code": "number-systems-octal-hexadecimal-and-twos-complement",
+      "title": "Number systems: octal, hexadecimal and two's complement",
+      "summary": "Convert between bases and represent negative numbers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Computers use binary; programmers often use hexadecimal for readability.",
+        "sections": [
+          {
+            "heading": "Conversions",
+            "body": [
+              "Group binary in 3s for octal and 4s for hexadecimal: 1011 0110₂ = B6₁₆. Hex digits A–F = 10–15. 2F₁₆ = 2×16 + 15 = 47."
+            ]
+          },
+          {
+            "heading": "Negative numbers",
+            "body": [
+              "Two's complement: invert the bits and add 1. In 8 bits, −5 = 11111011. Range of 8-bit two's complement: −128 to +127. Overflow occurs when a result is out of range."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Convert 3A₁₆ to decimal.",
+          "steps": [
+            "3 × 16 + 10.",
+            "= 58."
+          ],
+          "answer": "58"
+        },
+        "key_points": [
+          "Hex groups of 4 bits.",
+          "A = 10 … F = 15.",
+          "Two's complement: invert and add 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "FF₁₆ in decimal is…",
+          "options": [
+            "255",
+            "256",
+            "15",
+            "1515"
+          ],
+          "answer": 0,
+          "hint": "15×16 + 15.",
+          "explain": "255."
+        },
+        {
+          "q": "1111₂ in hex is…",
+          "options": [
+            "E",
+            "15",
+            "1F",
+            "F"
+          ],
+          "answer": 3,
+          "hint": "15.",
+          "explain": "F."
+        },
+        {
+          "q": "12₈ in decimal is…",
+          "options": [
+            "8",
+            "14",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "1×8 + 2.",
+          "explain": "10."
+        },
+        {
+          "q": "8-bit two's complement range is…",
+          "options": [
+            "−255 to 255",
+            "−128 to 127",
+            "0 to 255",
+            "−127 to 128"
+          ],
+          "answer": 1,
+          "hint": "Signed.",
+          "explain": "−128 to 127."
+        },
+        {
+          "q": "A result too large for the bits available causes…",
+          "options": [
+            "overflow",
+            "underflow only",
+            "compression",
+            "encryption"
+          ],
+          "answer": 0,
+          "hint": "Too big.",
+          "explain": "Overflow."
+        }
+      ]
+    },
+    {
+      "code": "representing-text-images-and-sound",
+      "title": "Representing text, images and sound",
+      "summary": "Explain ASCII, Unicode, bitmap images and digital sound.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "All data is stored as binary codes.",
+        "sections": [
+          {
+            "heading": "Text",
+            "body": [
+              "ASCII uses 7 or 8 bits (A = 65). Unicode (UTF-8) covers world scripts, including Yoruba, Hausa and Igbo diacritics and emoji."
+            ]
+          },
+          {
+            "heading": "Images and sound",
+            "body": [
+              "Bitmap: pixels with colour depth (bits per pixel); file size = width × height × colour depth. Sound: sampling rate (Hz) × bit depth × duration. Compression: lossy (JPEG, MP3) vs lossless (PNG, ZIP)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the size in bits of a 100 × 100 image with 8-bit colour.",
+          "steps": [
+            "100 × 100 × 8.",
+            "= 80,000 bits."
+          ],
+          "answer": "80,000 bits (10,000 bytes)"
+        },
+        "key_points": [
+          "Unicode covers all languages.",
+          "Size = pixels × colour depth.",
+          "Lossy vs lossless compression."
+        ]
+      },
+      "practice": [
+        {
+          "q": "ASCII code for \"A\" is…",
+          "options": [
+            "1",
+            "41",
+            "65",
+            "97"
+          ],
+          "answer": 2,
+          "hint": "Capital.",
+          "explain": "65."
+        },
+        {
+          "q": "Bits used per pixel is the…",
+          "options": [
+            "bit rate",
+            "colour depth",
+            "resolution",
+            "sample rate"
+          ],
+          "answer": 1,
+          "hint": "Colours.",
+          "explain": "Colour depth."
+        },
+        {
+          "q": "MP3 uses…",
+          "options": [
+            "lossy compression",
+            "lossless compression",
+            "no compression",
+            "encryption"
+          ],
+          "answer": 0,
+          "hint": "Audio.",
+          "explain": "Lossy."
+        },
+        {
+          "q": "Samples taken per second is the…",
+          "options": [
+            "bit depth",
+            "resolution",
+            "frame rate",
+            "sampling rate"
+          ],
+          "answer": 3,
+          "hint": "Hz.",
+          "explain": "Sampling rate."
+        },
+        {
+          "q": "A character set that includes Hausa and Igbo letters with diacritics is…",
+          "options": [
+            "BCD",
+            "EBCDIC",
+            "Unicode",
+            "7-bit ASCII"
+          ],
+          "answer": 2,
+          "hint": "Universal.",
+          "explain": "Unicode."
+        }
+      ]
+    },
+    {
+      "code": "boolean-logic-and-logic-circuits",
+      "title": "Boolean logic and logic circuits",
+      "summary": "Use truth tables and logic gates, and simplify simple Boolean expressions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Logic gates process binary inputs to produce outputs.",
+        "sections": [
+          {
+            "heading": "Gates",
+            "body": [
+              "AND (A·B), OR (A + B), NOT (Ā), NAND, NOR, XOR (true if inputs differ). Truth tables list all input combinations (2ⁿ rows)."
+            ]
+          },
+          {
+            "heading": "Circuits and laws",
+            "body": [
+              "Combine gates into circuits (half adder: XOR for sum, AND for carry). Laws: A + 0 = A, A·1 = A, A + Ā = 1, A·Ā = 0, De Morgan: NOT(A·B) = Ā + B̄."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the output of XOR when A = 1 and B = 1?",
+          "steps": [
+            "XOR is true when inputs differ.",
+            "They are the same."
+          ],
+          "answer": "0"
+        },
+        "key_points": [
+          "Know the gates.",
+          "2ⁿ rows in a truth table.",
+          "Half adder: XOR and AND."
+        ]
+      },
+      "practice": [
+        {
+          "q": "NAND with inputs 1 and 1 gives…",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "NOT AND.",
+          "explain": "0."
+        },
+        {
+          "q": "How many rows in a truth table with 3 inputs?",
+          "options": [
+            "6",
+            "3",
+            "9",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "2³.",
+          "explain": "8."
+        },
+        {
+          "q": "XOR with inputs 0 and 1 gives…",
+          "options": [
+            "2",
+            "−1",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "Differ.",
+          "explain": "1."
+        },
+        {
+          "q": "A + Ā =",
+          "options": [
+            "Ā",
+            "1",
+            "0",
+            "A"
+          ],
+          "answer": 1,
+          "hint": "Complement.",
+          "explain": "1."
+        },
+        {
+          "q": "A half adder's carry is produced by an…",
+          "options": [
+            "AND gate",
+            "OR gate",
+            "NOT gate",
+            "XOR gate"
+          ],
+          "answer": 0,
+          "hint": "Both 1.",
+          "explain": "AND gate."
+        }
+      ]
+    },
+    {
+      "code": "operating-systems",
+      "title": "Operating systems",
+      "summary": "Explain functions and types of operating systems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The operating system manages hardware and provides services to programs and users.",
+        "sections": [
+          {
+            "heading": "Functions",
+            "body": [
+              "Memory management, process management and scheduling, file management, device management (drivers), security and user accounts, user interface (CLI or GUI)."
+            ]
+          },
+          {
+            "heading": "Types",
+            "body": [
+              "Single-user/multi-user, multitasking, real-time (air traffic, ATMs), batch, distributed, mobile (Android, iOS), embedded. Examples: Windows, macOS, Linux, Android."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which type of OS must respond instantly, e.g. in an aircraft autopilot?",
+          "steps": [
+            "Delays could be dangerous.",
+            "Real-time operating systems."
+          ],
+          "answer": "A real-time operating system"
+        },
+        "key_points": [
+          "OS manages resources.",
+          "CLI vs GUI.",
+          "Real-time for critical systems."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Software that lets the OS control a printer is a…",
+          "options": [
+            "browser",
+            "device driver",
+            "compiler",
+            "spreadsheet"
+          ],
+          "answer": 1,
+          "hint": "Hardware.",
+          "explain": "Device driver."
+        },
+        {
+          "q": "Running several programs at once is…",
+          "options": [
+            "multitasking",
+            "batch processing",
+            "single-tasking",
+            "booting"
+          ],
+          "answer": 0,
+          "hint": "Many.",
+          "explain": "Multitasking."
+        },
+        {
+          "q": "Typing text commands uses a…",
+          "options": [
+            "GUI",
+            "touch interface",
+            "voice only",
+            "command-line interface"
+          ],
+          "answer": 3,
+          "hint": "Text.",
+          "explain": "CLI."
+        },
+        {
+          "q": "Linux is…",
+          "options": [
+            "a virus",
+            "a programming language",
+            "an open-source OS",
+            "a spreadsheet"
+          ],
+          "answer": 2,
+          "hint": "Free.",
+          "explain": "Open-source OS."
+        },
+        {
+          "q": "Deciding which process uses the CPU next is…",
+          "options": [
+            "routing",
+            "scheduling",
+            "formatting",
+            "compiling"
+          ],
+          "answer": 1,
+          "hint": "Order.",
+          "explain": "Scheduling."
+        }
+      ]
+    },
+    {
+      "code": "programming-languages-and-translators",
+      "title": "Programming languages and translators",
+      "summary": "Compare generations of languages and compilers, interpreters and assemblers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Programs must be translated into machine code to run.",
+        "sections": [
+          {
+            "heading": "Generations",
+            "body": [
+              "1GL machine code, 2GL assembly (mnemonics like ADD, MOV), 3GL high-level (Python, Java, C), 4GL (SQL), 5GL (logic/AI — Prolog). Low-level is fast and hardware-specific; high-level is portable and easier."
+            ]
+          },
+          {
+            "heading": "Translators",
+            "body": [
+              "Assembler (assembly → machine code), compiler (whole program, produces executable, faster running), interpreter (line by line, easier debugging). IDEs provide editors, debuggers and syntax highlighting."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which translator stops at the first error and runs code line by line?",
+          "steps": [
+            "It translates one statement at a time.",
+            "An interpreter."
+          ],
+          "answer": "An interpreter"
+        },
+        "key_points": [
+          "Low-level vs high-level.",
+          "Compiler vs interpreter.",
+          "Assembler for assembly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "ADD and MOV are…",
+          "options": [
+            "HTML tags",
+            "assembly mnemonics",
+            "Python keywords",
+            "SQL commands"
+          ],
+          "answer": 1,
+          "hint": "Low-level.",
+          "explain": "Assembly mnemonics."
+        },
+        {
+          "q": "SQL is a…",
+          "options": [
+            "4th-generation language",
+            "machine code",
+            "assembly language",
+            "1GL"
+          ],
+          "answer": 0,
+          "hint": "Database.",
+          "explain": "4GL."
+        },
+        {
+          "q": "A compiler translates…",
+          "options": [
+            "one line at a time",
+            "only comments",
+            "images",
+            "the whole program at once"
+          ],
+          "answer": 3,
+          "hint": "Whole.",
+          "explain": "Whole program."
+        },
+        {
+          "q": "Machine code is written in…",
+          "options": [
+            "hexadecimal only",
+            "Python",
+            "binary",
+            "English"
+          ],
+          "answer": 2,
+          "hint": "0 and 1.",
+          "explain": "Binary."
+        },
+        {
+          "q": "An environment with editor and debugger is an…",
+          "options": [
+            "LAN",
+            "IDE",
+            "OS",
+            "API"
+          ],
+          "answer": 1,
+          "hint": "Integrated.",
+          "explain": "IDE."
+        }
+      ]
+    },
+    {
+      "code": "data-structures",
+      "title": "Data structures",
+      "summary": "Use arrays, lists, records, stacks and queues.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Data structures organise data for efficient use.",
+        "sections": [
+          {
+            "heading": "Static and dynamic",
+            "body": [
+              "Array (fixed size, indexed from 0), list (dynamic), 2D array (table), record (fields of different types), dictionary (key–value)."
+            ]
+          },
+          {
+            "heading": "Stacks and queues",
+            "body": [
+              "Stack: LIFO (last in, first out) — push/pop; used for undo and function calls. Queue: FIFO (first in, first out) — enqueue/dequeue; used for printing and task scheduling."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Items A, B, C are pushed onto a stack. Which is popped first?",
+          "steps": [
+            "Stacks are LIFO.",
+            "C was last in."
+          ],
+          "answer": "C"
+        },
+        "key_points": [
+          "Arrays index from 0.",
+          "Stack is LIFO.",
+          "Queue is FIFO."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A queue follows…",
+          "options": [
+            "LIFO",
+            "random order",
+            "priority only",
+            "FIFO"
+          ],
+          "answer": 3,
+          "hint": "First in.",
+          "explain": "FIFO."
+        },
+        {
+          "q": "Adding an item to a stack is…",
+          "options": [
+            "enqueue",
+            "dequeue",
+            "push",
+            "pop"
+          ],
+          "answer": 2,
+          "hint": "Top.",
+          "explain": "Push."
+        },
+        {
+          "q": "In Python, the first element of list x is…",
+          "options": [
+            "x.first",
+            "x[0]",
+            "x[1]",
+            "x[-0]"
+          ],
+          "answer": 1,
+          "hint": "Zero index.",
+          "explain": "x[0]."
+        },
+        {
+          "q": "Undo in a word processor uses a…",
+          "options": [
+            "stack",
+            "queue",
+            "tree",
+            "graph"
+          ],
+          "answer": 0,
+          "hint": "Last action.",
+          "explain": "Stack."
+        },
+        {
+          "q": "A structure storing key–value pairs is a…",
+          "options": [
+            "stack",
+            "queue",
+            "array of bits",
+            "dictionary"
+          ],
+          "answer": 3,
+          "hint": "Lookup.",
+          "explain": "Dictionary."
+        }
+      ]
+    },
+    {
+      "code": "searching-and-sorting-algorithms",
+      "title": "Searching and sorting algorithms",
+      "summary": "Trace linear and binary search, bubble, insertion and merge sort.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Searching finds items; sorting puts them in order.",
+        "sections": [
+          {
+            "heading": "Searching",
+            "body": [
+              "Linear search checks each item in turn (works on unsorted data). Binary search halves a sorted list each step — much faster for large lists (O(log n))."
+            ]
+          },
+          {
+            "heading": "Sorting",
+            "body": [
+              "Bubble sort swaps adjacent items repeatedly; insertion sort builds a sorted portion; merge sort splits and merges (O(n log n)), efficient for large lists."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What must be true before using binary search?",
+          "steps": [
+            "Binary search compares with the middle item.",
+            "The list must be sorted."
+          ],
+          "answer": "The list must be sorted"
+        },
+        "key_points": [
+          "Linear works on unsorted data.",
+          "Binary search needs sorted data.",
+          "Merge sort is efficient."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Binary search on 1,024 items needs at most about…",
+          "options": [
+            "10 comparisons",
+            "1,024 comparisons",
+            "512 comparisons",
+            "100 comparisons"
+          ],
+          "answer": 0,
+          "hint": "log₂1024.",
+          "explain": "10."
+        },
+        {
+          "q": "Swapping adjacent items repeatedly is…",
+          "options": [
+            "merge sort",
+            "binary search",
+            "linear search",
+            "bubble sort"
+          ],
+          "answer": 3,
+          "hint": "Bubbles.",
+          "explain": "Bubble sort."
+        },
+        {
+          "q": "Splitting a list in halves and merging sorted halves is…",
+          "options": [
+            "bubble sort",
+            "linear search",
+            "merge sort",
+            "insertion sort"
+          ],
+          "answer": 2,
+          "hint": "Divide and conquer.",
+          "explain": "Merge sort."
+        },
+        {
+          "q": "Checking every item one by one is…",
+          "options": [
+            "merge sort",
+            "linear search",
+            "binary search",
+            "hashing"
+          ],
+          "answer": 1,
+          "hint": "Sequential.",
+          "explain": "Linear search."
+        },
+        {
+          "q": "Which is generally fastest for large lists?",
+          "options": [
+            "merge sort",
+            "bubble sort",
+            "insertion sort",
+            "no sort"
+          ],
+          "answer": 0,
+          "hint": "n log n.",
+          "explain": "Merge sort."
+        }
+      ]
+    },
+    {
+      "code": "functions-procedures-and-modular-programming",
+      "title": "Functions, procedures and modular programming",
+      "summary": "Write and call functions with parameters and return values.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Breaking programs into functions makes them easier to read, test and reuse.",
+        "sections": [
+          {
+            "heading": "Functions",
+            "body": [
+              "def area(w, h): return w * h. Parameters receive arguments; return sends a result back. Procedures perform actions without returning values."
+            ]
+          },
+          {
+            "heading": "Scope and libraries",
+            "body": [
+              "Local variables exist only inside a function; global variables everywhere (use sparingly). Import modules: import math; math.sqrt(16). Top-down design decomposes problems into sub-tasks."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does this return: def f(x): return x * 2 + 1, called as f(4)?",
+          "steps": [
+            "Substitute x = 4.",
+            "4 × 2 + 1 = 9."
+          ],
+          "answer": "9"
+        },
+        "key_points": [
+          "Functions return values.",
+          "Parameters receive arguments.",
+          "Prefer local variables."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The keyword to define a function in Python is…",
+          "options": [
+            "def",
+            "func",
+            "function",
+            "define"
+          ],
+          "answer": 0,
+          "hint": "Define.",
+          "explain": "def."
+        },
+        {
+          "q": "A variable declared inside a function is…",
+          "options": [
+            "global",
+            "constant",
+            "public",
+            "local"
+          ],
+          "answer": 3,
+          "hint": "Scope.",
+          "explain": "Local."
+        },
+        {
+          "q": "def g(a, b): return a - b; g(10, 3) =",
+          "options": [
+            "-7",
+            "30",
+            "7",
+            "13"
+          ],
+          "answer": 2,
+          "hint": "Subtract.",
+          "explain": "7."
+        },
+        {
+          "q": "Breaking a problem into smaller parts is…",
+          "options": [
+            "iteration",
+            "decomposition",
+            "compilation",
+            "encryption"
+          ],
+          "answer": 1,
+          "hint": "Top-down.",
+          "explain": "Decomposition."
+        },
+        {
+          "q": "import math lets you use…",
+          "options": [
+            "math.sqrt()",
+            "print only",
+            "html tags",
+            "SQL"
+          ],
+          "answer": 0,
+          "hint": "Module.",
+          "explain": "math.sqrt()."
+        }
+      ]
+    },
+    {
+      "code": "object-oriented-programming",
+      "title": "Object-oriented programming",
+      "summary": "Explain classes, objects, attributes, methods, inheritance and encapsulation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Object-oriented programming (OOP) models programs as interacting objects.",
+        "sections": [
+          {
+            "heading": "Classes and objects",
+            "body": [
+              "A class is a template; an object is an instance. Attributes store data; methods define behaviour. Constructor (__init__ in Python) sets initial values."
+            ]
+          },
+          {
+            "heading": "Principles",
+            "body": [
+              "Encapsulation (hide internal data), inheritance (a subclass reuses a parent class), polymorphism (same method name, different behaviour), abstraction."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A class Student inherits from Person. What does Student get automatically?",
+          "steps": [
+            "Inheritance passes on features.",
+            "Person's attributes and methods."
+          ],
+          "answer": "Person's attributes and methods"
+        },
+        "key_points": [
+          "Class = template; object = instance.",
+          "Inheritance reuses code.",
+          "Encapsulation hides data."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An instance of a class is an…",
+          "options": [
+            "attribute",
+            "method",
+            "module",
+            "object"
+          ],
+          "answer": 3,
+          "hint": "Instance.",
+          "explain": "Object."
+        },
+        {
+          "q": "A function inside a class is a…",
+          "options": [
+            "parameter",
+            "loop",
+            "method",
+            "attribute"
+          ],
+          "answer": 2,
+          "hint": "Behaviour.",
+          "explain": "Method."
+        },
+        {
+          "q": "Hiding data inside an object is…",
+          "options": [
+            "iteration",
+            "encapsulation",
+            "inheritance",
+            "polymorphism"
+          ],
+          "answer": 1,
+          "hint": "Hidden.",
+          "explain": "Encapsulation."
+        },
+        {
+          "q": "The Python constructor method is…",
+          "options": [
+            "__init__",
+            "main",
+            "start",
+            "new_object"
+          ],
+          "answer": 0,
+          "hint": "Initialise.",
+          "explain": "__init__."
+        },
+        {
+          "q": "Same method name behaving differently in subclasses is…",
+          "options": [
+            "encapsulation",
+            "abstraction",
+            "recursion",
+            "polymorphism"
+          ],
+          "answer": 3,
+          "hint": "Many forms.",
+          "explain": "Polymorphism."
+        }
+      ]
+    },
+    {
+      "code": "testing-debugging-and-errors",
+      "title": "Testing, debugging and errors",
+      "summary": "Identify syntax, runtime and logic errors and plan tests.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Testing finds errors; debugging fixes them.",
+        "sections": [
+          {
+            "heading": "Errors",
+            "body": [
+              "Syntax errors (break language rules — missing colon), runtime errors (crash while running — division by zero), logic errors (wrong output — using + instead of *)."
+            ]
+          },
+          {
+            "heading": "Testing",
+            "body": [
+              "Test data: normal, boundary (edge), erroneous (invalid). Trace tables follow variable values. Dry runs, breakpoints, unit testing, validation (range, type, presence, length checks)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A program to average scores runs but gives wrong answers. What type of error is this?",
+          "steps": [
+            "It does not crash.",
+            "The output is wrong: logic error."
+          ],
+          "answer": "A logic error"
+        },
+        "key_points": [
+          "Syntax, runtime, logic errors.",
+          "Normal, boundary, erroneous test data.",
+          "Trace tables track variables."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Dividing by zero causes a…",
+          "options": [
+            "runtime error",
+            "syntax error",
+            "logic error",
+            "compile warning only"
+          ],
+          "answer": 0,
+          "hint": "Crash.",
+          "explain": "Runtime error."
+        },
+        {
+          "q": "A missing bracket is a…",
+          "options": [
+            "logic error",
+            "runtime error",
+            "boundary error",
+            "syntax error"
+          ],
+          "answer": 3,
+          "hint": "Grammar.",
+          "explain": "Syntax error."
+        },
+        {
+          "q": "For a range 1–100, the value 100 is…",
+          "options": [
+            "normal data only",
+            "invalid data",
+            "boundary data",
+            "erroneous data"
+          ],
+          "answer": 2,
+          "hint": "Edge.",
+          "explain": "Boundary."
+        },
+        {
+          "q": "Checking a value is within allowed limits is a…",
+          "options": [
+            "format check",
+            "range check",
+            "presence check",
+            "type check"
+          ],
+          "answer": 1,
+          "hint": "Limits.",
+          "explain": "Range check."
+        },
+        {
+          "q": "A table following variable values line by line is a…",
+          "options": [
+            "trace table",
+            "truth table",
+            "lookup table",
+            "hash table"
+          ],
+          "answer": 0,
+          "hint": "Trace.",
+          "explain": "Trace table."
+        }
+      ]
+    },
+    {
+      "code": "sql-and-relational-databases",
+      "title": "SQL and relational databases",
+      "summary": "Write SQL queries and design normalised relational tables.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Relational databases store data in linked tables and are queried with SQL.",
+        "sections": [
+          {
+            "heading": "SQL",
+            "body": [
+              "SELECT name, age FROM students WHERE age > 15 ORDER BY name; INSERT INTO, UPDATE … SET, DELETE FROM. Aggregates: COUNT, SUM, AVG. JOIN combines tables."
+            ]
+          },
+          {
+            "heading": "Design",
+            "body": [
+              "Primary keys identify records; foreign keys link tables. Normalisation removes repetition (1NF, 2NF, 3NF). Entity–relationship diagrams show one-to-many relationships."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write SQL to list names of students in class \"SS2\".",
+          "steps": [
+            "Select the name column with a condition.",
+            "Use WHERE class = 'SS2'."
+          ],
+          "answer": "SELECT name FROM students WHERE class = 'SS2';"
+        },
+        "key_points": [
+          "SELECT … FROM … WHERE.",
+          "Foreign keys link tables.",
+          "Normalise to remove repetition."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The SQL keyword to filter rows is…",
+          "options": [
+            "WHERE",
+            "ORDER BY",
+            "FROM",
+            "SELECT"
+          ],
+          "answer": 0,
+          "hint": "Condition.",
+          "explain": "WHERE."
+        },
+        {
+          "q": "A field that links to another table's primary key is a…",
+          "options": [
+            "primary key",
+            "index only",
+            "record",
+            "foreign key"
+          ],
+          "answer": 3,
+          "hint": "Link.",
+          "explain": "Foreign key."
+        },
+        {
+          "q": "COUNT(*) returns the…",
+          "options": [
+            "average",
+            "largest value",
+            "number of rows",
+            "sum of values"
+          ],
+          "answer": 2,
+          "hint": "How many.",
+          "explain": "Number of rows."
+        },
+        {
+          "q": "Removing repeated data across tables is…",
+          "options": [
+            "indexing",
+            "normalisation",
+            "encryption",
+            "compression"
+          ],
+          "answer": 1,
+          "hint": "Normal forms.",
+          "explain": "Normalisation."
+        },
+        {
+          "q": "The SQL command to add a new record is…",
+          "options": [
+            "INSERT INTO",
+            "SELECT",
+            "UPDATE",
+            "DROP"
+          ],
+          "answer": 0,
+          "hint": "Add.",
+          "explain": "INSERT INTO."
+        }
+      ]
+    },
+    {
+      "code": "web-development-html-and-css",
+      "title": "Web development: HTML and CSS",
+      "summary": "Build simple web pages with HTML structure and CSS styling.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Web pages are built with HTML for structure and CSS for presentation.",
+        "sections": [
+          {
+            "heading": "HTML",
+            "body": [
+              "Tags: <html>, <head>, <title>, <body>, <h1>–<h6>, <p>, <a href=\"\">, <img src=\"\" alt=\"\">, <ul>/<ol>/<li>, <table>, <form>. Use alt text for accessibility."
+            ]
+          },
+          {
+            "heading": "CSS and the web",
+            "body": [
+              "Selectors and properties: p { color: navy; font-size: 18px; }. Classes (.card) and IDs (#main). Responsive design uses media queries. Browsers request pages from web servers using HTTP/HTTPS."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which HTML tag creates a hyperlink?",
+          "steps": [
+            "Links connect pages.",
+            "The anchor tag <a> with href."
+          ],
+          "answer": "<a href=\"...\">"
+        },
+        "key_points": [
+          "HTML structures; CSS styles.",
+          "Use alt text on images.",
+          "Responsive design adapts to screens."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The tag for the largest heading is…",
+          "options": [
+            "<h1>",
+            "<h6>",
+            "<head>",
+            "<header>"
+          ],
+          "answer": 0,
+          "hint": "Biggest.",
+          "explain": "<h1>."
+        },
+        {
+          "q": "CSS stands for…",
+          "options": [
+            "Computer Style System",
+            "Creative Site Styles",
+            "Coded Style Syntax",
+            "Cascading Style Sheets"
+          ],
+          "answer": 3,
+          "hint": "Styles.",
+          "explain": "Cascading Style Sheets."
+        },
+        {
+          "q": "Alternative text for images is set with the…",
+          "options": [
+            "href attribute",
+            "class attribute",
+            "alt attribute",
+            "src attribute"
+          ],
+          "answer": 2,
+          "hint": "Accessibility.",
+          "explain": "alt."
+        },
+        {
+          "q": "A CSS class selector starts with…",
+          "options": [
+            "$",
+            ".",
+            "#",
+            "@"
+          ],
+          "answer": 1,
+          "hint": "Class.",
+          "explain": "."
+        },
+        {
+          "q": "HTTPS differs from HTTP because it is…",
+          "options": [
+            "encrypted",
+            "slower always",
+            "offline",
+            "only for images"
+          ],
+          "answer": 0,
+          "hint": "Secure.",
+          "explain": "Encrypted."
+        }
+      ]
+    },
+    {
+      "code": "network-protocols-and-the-internet",
+      "title": "Network protocols and the internet",
+      "summary": "Explain TCP/IP, IP addresses, DNS, packet switching and common protocols.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Protocols are rules that let devices communicate.",
+        "sections": [
+          {
+            "heading": "Protocols",
+            "body": [
+              "TCP/IP model layers: application (HTTP, HTTPS, FTP, SMTP, IMAP), transport (TCP — reliable; UDP — fast), internet (IP), link. IPv4 addresses (e.g. 192.168.1.10) and IPv6; MAC addresses identify network cards."
+            ]
+          },
+          {
+            "heading": "How the internet works",
+            "body": [
+              "Data is split into packets that travel independently and are reassembled (packet switching). DNS converts domain names to IP addresses. Routers forward packets between networks."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does DNS do?",
+          "steps": [
+            "Humans use names; computers use numbers.",
+            "DNS translates domain names to IP addresses."
+          ],
+          "answer": "Translates domain names into IP addresses"
+        },
+        "key_points": [
+          "Protocols are rules.",
+          "Packets are reassembled at the destination.",
+          "DNS maps names to IPs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The protocol for sending email is…",
+          "options": [
+            "FTP",
+            "DNS",
+            "SMTP",
+            "HTTP"
+          ],
+          "answer": 2,
+          "hint": "Mail.",
+          "explain": "SMTP."
+        },
+        {
+          "q": "An IPv4 address has how many numbers separated by dots?",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Octets.",
+          "explain": "4."
+        },
+        {
+          "q": "Splitting data into packets that travel separately is…",
+          "options": [
+            "packet switching",
+            "circuit switching",
+            "encryption",
+            "compression"
+          ],
+          "answer": 0,
+          "hint": "Packets.",
+          "explain": "Packet switching."
+        },
+        {
+          "q": "A unique hardware address of a network card is the…",
+          "options": [
+            "IP address",
+            "URL",
+            "DNS name",
+            "MAC address"
+          ],
+          "answer": 3,
+          "hint": "Physical.",
+          "explain": "MAC address."
+        },
+        {
+          "q": "TCP is preferred over UDP when data must be…",
+          "options": [
+            "lost",
+            "broadcast",
+            "reliable",
+            "fastest at any cost"
+          ],
+          "answer": 2,
+          "hint": "Guaranteed.",
+          "explain": "Reliable."
+        }
+      ]
+    },
+    {
+      "code": "cybersecurity",
+      "title": "Cybersecurity",
+      "summary": "Describe threats such as phishing and malware and defences such as encryption and authentication.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Cybersecurity protects systems and data from attack.",
+        "sections": [
+          {
+            "heading": "Threats",
+            "body": [
+              "Malware (viruses, worms, ransomware, spyware), phishing, social engineering, brute-force attacks, denial-of-service, SQL injection, data interception."
+            ]
+          },
+          {
+            "heading": "Defences",
+            "body": [
+              "Strong passwords and multi-factor authentication, firewalls, antivirus, updates/patches, encryption (symmetric and public-key), backups, access controls, user training. Nigeria's NDPA 2023 protects personal data."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An email pretending to be from your bank asks for your PIN. What attack is this?",
+          "steps": [
+            "It tricks users into giving information.",
+            "This is phishing."
+          ],
+          "answer": "Phishing"
+        },
+        "key_points": [
+          "Phishing tricks users.",
+          "Use MFA and updates.",
+          "Encryption protects data."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Scrambling data so only authorised users can read it is…",
+          "options": [
+            "formatting",
+            "encryption",
+            "compression",
+            "hashing only"
+          ],
+          "answer": 1,
+          "hint": "Secret.",
+          "explain": "Encryption."
+        },
+        {
+          "q": "Trying every possible password is a…",
+          "options": [
+            "brute-force attack",
+            "phishing attack",
+            "DoS attack",
+            "SQL injection"
+          ],
+          "answer": 0,
+          "hint": "Every.",
+          "explain": "Brute force."
+        },
+        {
+          "q": "Flooding a server so it cannot respond is a…",
+          "options": [
+            "phishing attack",
+            "backup",
+            "patch",
+            "denial-of-service attack"
+          ],
+          "answer": 3,
+          "hint": "Overload.",
+          "explain": "Denial of service."
+        },
+        {
+          "q": "Nigeria's data protection law of 2023 is the…",
+          "options": [
+            "Electoral Act",
+            "FOI Act",
+            "NDPA",
+            "Cybercrimes Act 2015 only"
+          ],
+          "answer": 2,
+          "hint": "Data protection.",
+          "explain": "NDPA."
+        },
+        {
+          "q": "Manipulating people to reveal information is…",
+          "options": [
+            "routing",
+            "social engineering",
+            "encryption",
+            "debugging"
+          ],
+          "answer": 1,
+          "hint": "Psychology.",
+          "explain": "Social engineering."
+        }
+      ]
+    },
+    {
+      "code": "systems-development-life-cycle",
+      "title": "Systems development life cycle",
+      "summary": "Describe the stages of the SDLC and project methods.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Large software projects follow a structured life cycle.",
+        "sections": [
+          {
+            "heading": "Stages",
+            "body": [
+              "Problem definition, feasibility study, analysis (requirements, fact-finding by interviews and questionnaires), design (data, interface, algorithms), implementation (coding), testing, installation/changeover, documentation, maintenance."
+            ]
+          },
+          {
+            "heading": "Methods and changeover",
+            "body": [
+              "Waterfall (sequential) vs agile (iterative sprints). Changeover: direct, parallel, phased, pilot. Documentation: user guide and technical manual."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which changeover method runs old and new systems together?",
+          "steps": [
+            "Both systems operate for a period.",
+            "Parallel changeover."
+          ],
+          "answer": "Parallel changeover"
+        },
+        "key_points": [
+          "Follow the SDLC stages.",
+          "Waterfall vs agile.",
+          "Four changeover methods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A study of whether a project is worthwhile is a…",
+          "options": [
+            "installation",
+            "pilot",
+            "feasibility study",
+            "maintenance"
+          ],
+          "answer": 2,
+          "hint": "Viable.",
+          "explain": "Feasibility study."
+        },
+        {
+          "q": "Developing software in short repeated cycles is…",
+          "options": [
+            "batch",
+            "agile",
+            "waterfall",
+            "direct changeover"
+          ],
+          "answer": 1,
+          "hint": "Sprints.",
+          "explain": "Agile."
+        },
+        {
+          "q": "Switching completely from old to new system at once is…",
+          "options": [
+            "direct changeover",
+            "parallel",
+            "phased",
+            "pilot"
+          ],
+          "answer": 0,
+          "hint": "Immediate.",
+          "explain": "Direct."
+        },
+        {
+          "q": "Trying the new system in one branch first is…",
+          "options": [
+            "parallel changeover",
+            "direct changeover",
+            "phased changeover only",
+            "pilot changeover"
+          ],
+          "answer": 3,
+          "hint": "Trial.",
+          "explain": "Pilot."
+        },
+        {
+          "q": "Fixing and improving software after release is…",
+          "options": [
+            "feasibility",
+            "design",
+            "maintenance",
+            "analysis"
+          ],
+          "answer": 2,
+          "hint": "Ongoing.",
+          "explain": "Maintenance."
+        }
+      ]
+    },
+    {
+      "code": "artificial-intelligence-and-emerging-technologies",
+      "title": "Artificial intelligence and emerging technologies",
+      "summary": "Explain AI, machine learning, IoT, cloud computing and their impacts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Emerging technologies are changing work, learning and society.",
+        "sections": [
+          {
+            "heading": "AI and machine learning",
+            "body": [
+              "AI enables computers to perform tasks requiring intelligence. Machine learning learns patterns from data (supervised, unsupervised). Uses: speech recognition, translation, recommendation, medical imaging. Concerns: bias, privacy, jobs, misuse."
+            ]
+          },
+          {
+            "heading": "Other technologies",
+            "body": [
+              "Internet of Things (connected sensors and devices), cloud computing (SaaS, PaaS, IaaS), blockchain, robotics, 5G, virtual and augmented reality, drones in agriculture."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give one risk of AI systems trained on biased data.",
+          "steps": [
+            "Models learn patterns from their data.",
+            "Biased data leads to unfair decisions."
+          ],
+          "answer": "They can make unfair or discriminatory decisions"
+        },
+        "key_points": [
+          "ML learns from data.",
+          "IoT connects devices.",
+          "Consider ethics and bias."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Devices with sensors connected to the internet form the…",
+          "options": [
+            "cache",
+            "Internet of Things",
+            "LAN only",
+            "BIOS"
+          ],
+          "answer": 1,
+          "hint": "Smart devices.",
+          "explain": "IoT."
+        },
+        {
+          "q": "Learning from labelled examples is…",
+          "options": [
+            "supervised learning",
+            "unsupervised learning",
+            "compiling",
+            "debugging"
+          ],
+          "answer": 0,
+          "hint": "Labels.",
+          "explain": "Supervised."
+        },
+        {
+          "q": "Software delivered over the internet as a service is…",
+          "options": [
+            "BIOS",
+            "ROM",
+            "USB",
+            "SaaS"
+          ],
+          "answer": 3,
+          "hint": "Cloud.",
+          "explain": "SaaS."
+        },
+        {
+          "q": "A shared, tamper-resistant ledger is a…",
+          "options": [
+            "stack",
+            "compiler",
+            "blockchain",
+            "spreadsheet"
+          ],
+          "answer": 2,
+          "hint": "Chain of blocks.",
+          "explain": "Blockchain."
+        },
+        {
+          "q": "An ethical concern about AI is…",
+          "options": [
+            "mouse speed",
+            "bias",
+            "too much paper",
+            "slow typing"
+          ],
+          "answer": 1,
+          "hint": "Fairness.",
+          "explain": "Bias."
+        }
+      ]
     }
   ]
 }

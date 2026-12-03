@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 627 of 627 topics (100%) | `██████████` |
+| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 771 of 771 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 20 | 0 | 0 | 0 | 82 of 82 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **3135** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **3855** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -584,24 +584,24 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### High School — 14 subjects, 196 of 196 topics complete
+### High School — 14 subjects, 340 of 340 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | `██████████` 100% |
+| **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 125 | `██████████` 100% |
 | **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | `██████████` 100% |
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 | **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Geography** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Government** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Literature in English** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
-| **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **Agricultural Science** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Civic Education** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Financial Accounting** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Geography** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Government** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Literature in English** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 
 <details><summary><b>Physics</b> (High School) — ✅ Complete · 26 topics</summary>
 
@@ -633,6 +633,40 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 24 | Radioactivity and nuclear energy | 20 min | ✅ | 5 | ✅ Complete |
 | 25 | Photoelectric effect and the atom | 20 min | ✅ | 5 | ✅ Complete |
 | 26 | Semiconductors and electronics | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Agricultural Science</b> (High School) — ✅ Complete · 25 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Agricultural ecology | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Soil science | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Crop production | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Animal production | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Farm mechanisation | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Agricultural economics | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Meaning and importance of agriculture | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Land and its uses | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Farm tools and machinery | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Soil fertility and fertilisers | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Soil conservation and erosion control | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Irrigation and drainage | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Crop propagation and planting | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Cereal and legume crops | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Root, tuber and tree crops | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Pests and diseases of crops | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Weeds and weed control | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Forestry and agro-forestry | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Farm animals: classification and breeds | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Animal nutrition and feeds | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Animal health and diseases | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Animal reproduction and breeding | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Fisheries and aquaculture | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Agricultural extension and marketing | 20 min | ✅ | 5 | ✅ Complete |
+| 25 | Farm records and farm management | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -738,6 +772,138 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Civic Education</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Values and citizenship | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Human rights | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Rule of law | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Democracy | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | National consciousness | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Civic education: meaning and objectives | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Citizenship: acquisition and duties | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Popular participation | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Political apathy | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Public service and civil service | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Responsible parenthood | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | HIV/AIDS and public health | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Youth empowerment and skills acquisition | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Freedom of information and the press | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Traffic regulations and road safety | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Inter-group relations and national integration | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Cultism, kidnapping and insecurity | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Public property and its protection | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Constitutional democracy | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Taxation and the citizen | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Leadership and accountability | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Human trafficking and migration | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Environmental citizenship and climate change | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Computer Science</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Computer systems | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Data representation | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Algorithms and flowcharts | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Programming (Python) | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Databases | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Networks and the internet | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Computer ethics | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Computer architecture and the fetch–execute cycle | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Number systems: octal, hexadecimal and two's complement | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Representing text, images and sound | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Boolean logic and logic circuits | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Operating systems | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Programming languages and translators | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Data structures | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Searching and sorting algorithms | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Functions, procedures and modular programming | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Object-oriented programming | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Testing, debugging and errors | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | SQL and relational databases | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Web development: HTML and CSS | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Network protocols and the internet | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Cybersecurity | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Systems development life cycle | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Artificial intelligence and emerging technologies | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>English Language</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Comprehension | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Summary | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Lexis and structure | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Oral English | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Register | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Vowel contrasts | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Diphthongs and triphthongs | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Consonant sounds and clusters | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Stress patterns in WAEC | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Emphatic stress and intonation | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Rhymes and homophones | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Concord: advanced rules | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Question tags | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Conditional sentences | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Modal verbs | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Gerunds, infinitives and participles | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Phrasal verbs and prepositions | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Idioms and proverbs in context | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Word formation: prefixes and suffixes | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Letters of application and complaint | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Reports, minutes and memos | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Creative writing: short stories | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Answering inferential comprehension questions | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Financial Accounting</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Principles of book-keeping | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Ledgers and trial balance | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Final accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Control accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Partnership accounts | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Public sector accounting basics | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Accounting concepts and conventions | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Source documents and books of original entry | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Three-column cash book and discounts | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Bank reconciliation statement | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Errors and suspense accounts | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Depreciation of fixed assets | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Accruals and prepayments | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Bad debts and provision for doubtful debts | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Incomplete records and single entry | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Manufacturing accounts | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Departmental and branch accounts | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Non-profit organisations | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Company accounts and share capital | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Interpretation of accounts: ratios | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Cash flow statements | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Joint ventures and consignment | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Stock valuation | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Public sector budgeting and audit | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Further Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -771,6 +937,105 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
+<details><summary><b>Geography</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Map reading | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Physical geography | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Climate and vegetation | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Population | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Economic geography | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | The Earth and the solar system | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Structure of the Earth and rocks | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Earth movements: folding, faulting and vulcanicity | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Weathering and mass wasting | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Rivers and their landforms | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Arid landforms and coastal landforms | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Weather and climate elements | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Climate types and climate change | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Vegetation and soils of the world | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Settlement and urbanisation | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Transport and trade in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Manufacturing and power in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Mining and minerals in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Regional geography of Africa | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Environmental hazards and resources management | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Map reading: relief and gradient | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Geographic information systems and remote sensing | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Field work and statistical maps | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Government</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Basic concepts of government | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Constitutions | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Arms of government | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Political parties and elections | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Nigerian political history | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | International organisations | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Power, authority and legitimacy | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Forms of government | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Federalism in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Separation of powers and checks and balances | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Rule of law and judicial independence | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Citizenship, rights and duties | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Electoral systems and electoral bodies | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Public opinion, pressure groups and the media | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Public administration and public corporations | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Local government | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Pre-colonial political systems | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Colonial administration and constitutional development | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Nationalism in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Military rule in Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Nigerian republics and constitutions since 1979 | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Nigeria's foreign policy | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Political ideologies | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Political socialisation and political culture | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Literature in English</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Prose | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Drama | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Poetry (African and non-African) | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Literary terms | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Set texts (current syllabus) | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Essay technique | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Elements of prose fiction | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Characterisation | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Narrative techniques | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Types of prose and the African novel | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Elements of drama | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Types of drama | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Dramatic techniques | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | African drama | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Shakespearean drama | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Poetic forms | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Sound devices in poetry | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Imagery and symbolism | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Tone, mood and theme | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Oral literature | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Literary movements and periods | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Satire and irony | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Appreciating unseen prose and poetry | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Context questions and literary criticism | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
 <details><summary><b>Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
@@ -799,127 +1064,6 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 22 | Statistics: grouped data | 20 min | ✅ | 5 | ✅ Complete |
 | 23 | Probability rules | 20 min | ✅ | 5 | ✅ Complete |
 | 24 | Permutations and combinations | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Computer Science</b> (High School) — ✅ Complete · 7 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Computer systems | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Data representation | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Algorithms and flowcharts | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Programming (Python) | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Databases | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Networks and the internet | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Computer ethics | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Agricultural Science</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Agricultural ecology | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Soil science | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Crop production | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Animal production | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Farm mechanisation | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Agricultural economics | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Civic Education</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Values and citizenship | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Human rights | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Rule of law | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Democracy | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | National consciousness | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Drug abuse and social issues | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>English Language</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Comprehension | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Summary | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Essay writing (argumentative, narrative, letters, articles) | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Lexis and structure | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Oral English | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Register | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Financial Accounting</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Principles of book-keeping | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Ledgers and trial balance | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Final accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Control accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Partnership accounts | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Public sector accounting basics | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Geography</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Map reading | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Physical geography | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Climate and vegetation | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Population | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Economic geography | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Government</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts of government | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Constitutions | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Arms of government | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Political parties and elections | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Nigerian political history | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | International organisations | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Literature in English</b> (High School) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Prose | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Drama | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Poetry (African and non-African) | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Literary terms | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Set texts (current syllabus) | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Essay technique | 30 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 

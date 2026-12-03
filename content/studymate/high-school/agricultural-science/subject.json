@@ -619,6 +619,1868 @@
           "explain": "The entrepreneur."
         }
       ]
+    },
+    {
+      "code": "meaning-and-importance-of-agriculture",
+      "title": "Meaning and importance of agriculture",
+      "summary": "Define agriculture, its branches and its importance to Nigeria.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Agriculture is the cultivation of crops and rearing of animals for human use.",
+        "sections": [
+          {
+            "heading": "Branches",
+            "body": [
+              "Crop production, animal production, fisheries, forestry, agricultural economics and extension, agricultural engineering, soil science."
+            ]
+          },
+          {
+            "heading": "Importance",
+            "body": [
+              "Food, raw materials, employment, foreign exchange, income, market for industrial goods, rural development. Subsistence vs commercial agriculture."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Distinguish subsistence from commercial agriculture.",
+          "steps": [
+            "Subsistence farmers grow mainly for their families.",
+            "Commercial farmers produce for sale and profit."
+          ],
+          "answer": "Subsistence feeds the family; commercial is for sale and profit"
+        },
+        "key_points": [
+          "Agriculture has many branches.",
+          "It provides food and jobs.",
+          "Subsistence vs commercial."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Rearing of fish is…",
+          "options": [
+            "apiculture",
+            "fisheries/aquaculture",
+            "forestry",
+            "horticulture"
+          ],
+          "answer": 1,
+          "hint": "Fish.",
+          "explain": "Fisheries."
+        },
+        {
+          "q": "Keeping bees is…",
+          "options": [
+            "apiculture",
+            "sericulture",
+            "pisciculture",
+            "viticulture"
+          ],
+          "answer": 0,
+          "hint": "Honey.",
+          "explain": "Apiculture."
+        },
+        {
+          "q": "Farming mainly for sale is…",
+          "options": [
+            "subsistence agriculture",
+            "shifting cultivation only",
+            "nomadism",
+            "commercial agriculture"
+          ],
+          "answer": 3,
+          "hint": "Profit.",
+          "explain": "Commercial."
+        },
+        {
+          "q": "Growing fruits and vegetables is…",
+          "options": [
+            "aquaculture",
+            "pastoralism",
+            "horticulture",
+            "forestry"
+          ],
+          "answer": 2,
+          "hint": "Gardens.",
+          "explain": "Horticulture."
+        },
+        {
+          "q": "A role of agriculture is to provide…",
+          "options": [
+            "cars",
+            "raw materials for industry",
+            "crude oil",
+            "electricity only"
+          ],
+          "answer": 1,
+          "hint": "Inputs.",
+          "explain": "Raw materials."
+        }
+      ]
+    },
+    {
+      "code": "land-and-its-uses",
+      "title": "Land and its uses",
+      "summary": "Describe land use for agriculture, industry and settlement and the Land Use Act.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Land is a fixed factor of production with many competing uses.",
+        "sections": [
+          {
+            "heading": "Uses",
+            "body": [
+              "Farming, grazing, forestry, housing, industry, roads, recreation, mining."
+            ]
+          },
+          {
+            "heading": "Tenure",
+            "body": [
+              "Communal, family, individual, leasehold, freehold, tenancy, gift. The Land Use Act (1978) vests land in state governors who grant Certificates of Occupancy. Fragmentation limits mechanisation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Who holds land in trust under Nigeria's Land Use Act?",
+          "steps": [
+            "The 1978 Act vests land in the state.",
+            "The governor holds it in trust."
+          ],
+          "answer": "The state governor"
+        },
+        "key_points": [
+          "Land has competing uses.",
+          "Land Use Act 1978.",
+          "Fragmentation hinders farming."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Land Use Act was enacted in…",
+          "options": [
+            "1914",
+            "1978",
+            "1960",
+            "1999"
+          ],
+          "answer": 1,
+          "hint": "Military era.",
+          "explain": "1978."
+        },
+        {
+          "q": "A document showing a right to land is a…",
+          "options": [
+            "Certificate of Occupancy",
+            "birth certificate",
+            "receipt",
+            "invoice"
+          ],
+          "answer": 0,
+          "hint": "C of O.",
+          "explain": "Certificate of Occupancy."
+        },
+        {
+          "q": "Land shared by a whole community is…",
+          "options": [
+            "freehold",
+            "leasehold",
+            "state land only",
+            "communal land"
+          ],
+          "answer": 3,
+          "hint": "Community.",
+          "explain": "Communal."
+        },
+        {
+          "q": "Division of land into small scattered plots is…",
+          "options": [
+            "mechanisation",
+            "irrigation",
+            "fragmentation",
+            "consolidation"
+          ],
+          "answer": 2,
+          "hint": "Small pieces.",
+          "explain": "Fragmentation."
+        },
+        {
+          "q": "A problem of fragmentation is that it limits…",
+          "options": [
+            "soil formation",
+            "mechanisation",
+            "rainfall",
+            "sunlight"
+          ],
+          "answer": 1,
+          "hint": "Machines.",
+          "explain": "Mechanisation."
+        }
+      ]
+    },
+    {
+      "code": "farm-tools-and-machinery",
+      "title": "Farm tools and machinery",
+      "summary": "Identify simple farm tools and machines and their maintenance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Tools and machines make farm work faster and easier.",
+        "sections": [
+          {
+            "heading": "Simple tools",
+            "body": [
+              "Hoe, cutlass, axe, rake, spade, shovel, mattock, wheelbarrow, sickle, watering can, secateurs."
+            ]
+          },
+          {
+            "heading": "Machinery",
+            "body": [
+              "Tractor, plough (disc, mould-board), harrow, ridger, planter, sprayer, combine harvester, irrigation pumps. Maintenance: clean after use, oil moving parts, sharpen blades, store under cover."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which implement breaks large clods after ploughing?",
+          "steps": [
+            "Ploughing leaves big clods.",
+            "The harrow breaks them into fine tilth."
+          ],
+          "answer": "The harrow"
+        },
+        "key_points": [
+          "Clean and oil tools.",
+          "Plough, harrow, ridge.",
+          "Store tools safely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An implement for making ridges is a…",
+          "options": [
+            "ridger",
+            "harrow",
+            "sprayer",
+            "planter"
+          ],
+          "answer": 0,
+          "hint": "Ridges.",
+          "explain": "Ridger."
+        },
+        {
+          "q": "A combine harvester…",
+          "options": [
+            "ploughs only",
+            "sprays pesticides",
+            "plants seeds",
+            "harvests and threshes grain"
+          ],
+          "answer": 3,
+          "hint": "Combines.",
+          "explain": "Harvests and threshes."
+        },
+        {
+          "q": "Tools should be oiled to prevent…",
+          "options": [
+            "sharpening",
+            "cleaning",
+            "rusting",
+            "growing"
+          ],
+          "answer": 2,
+          "hint": "Metal care.",
+          "explain": "Rusting."
+        },
+        {
+          "q": "A sickle is used for…",
+          "options": [
+            "spraying",
+            "cutting grass and harvesting grains",
+            "digging deep holes",
+            "carrying loads"
+          ],
+          "answer": 1,
+          "hint": "Curved blade.",
+          "explain": "Cutting."
+        },
+        {
+          "q": "The first tillage operation is…",
+          "options": [
+            "ploughing",
+            "harrowing",
+            "ridging",
+            "weeding"
+          ],
+          "answer": 0,
+          "hint": "Turn soil.",
+          "explain": "Ploughing."
+        }
+      ]
+    },
+    {
+      "code": "soil-fertility-and-fertilisers",
+      "title": "Soil fertility and fertilisers",
+      "summary": "Explain soil fertility, macro and micro nutrients and fertiliser application.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A fertile soil supplies nutrients and water for good crop growth.",
+        "sections": [
+          {
+            "heading": "Nutrients",
+            "body": [
+              "Macro: nitrogen (leaf growth), phosphorus (roots, maturity), potassium (disease resistance, fruit quality), calcium, magnesium, sulphur. Micro: iron, zinc, boron, copper, manganese."
+            ]
+          },
+          {
+            "heading": "Fertilisers",
+            "body": [
+              "Organic (farmyard manure, compost, green manure) and inorganic (NPK 15:15:15, urea, single superphosphate). Application: broadcasting, ring, band, side placement, foliar spray. Over-use causes pollution and acidity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A crop shows yellow older leaves and stunted growth. Which nutrient is likely lacking?",
+          "steps": [
+            "Nitrogen is mobile and moves to new leaves.",
+            "Yellowing of old leaves shows N deficiency."
+          ],
+          "answer": "Nitrogen"
+        },
+        "key_points": [
+          "N for leaves, P for roots, K for resistance.",
+          "Organic and inorganic fertilisers.",
+          "Apply correctly to avoid pollution."
+        ]
+      },
+      "practice": [
+        {
+          "q": "NPK stands for nitrogen, phosphorus and…",
+          "options": [
+            "phosphate",
+            "nickel",
+            "potassium",
+            "protein"
+          ],
+          "answer": 2,
+          "hint": "K.",
+          "explain": "Potassium."
+        },
+        {
+          "q": "Urea mainly supplies…",
+          "options": [
+            "iron",
+            "nitrogen",
+            "potassium",
+            "calcium"
+          ],
+          "answer": 1,
+          "hint": "46% N.",
+          "explain": "Nitrogen."
+        },
+        {
+          "q": "Decomposed plant and animal matter is…",
+          "options": [
+            "compost",
+            "urea",
+            "lime",
+            "sand"
+          ],
+          "answer": 0,
+          "hint": "Organic.",
+          "explain": "Compost."
+        },
+        {
+          "q": "Spraying fertiliser on leaves is…",
+          "options": [
+            "broadcasting",
+            "ring application",
+            "band placement",
+            "foliar application"
+          ],
+          "answer": 3,
+          "hint": "Leaves.",
+          "explain": "Foliar."
+        },
+        {
+          "q": "Phosphorus mainly promotes…",
+          "options": [
+            "stem length only",
+            "disease spread",
+            "root development",
+            "leaf colour"
+          ],
+          "answer": 2,
+          "hint": "Roots.",
+          "explain": "Root development."
+        }
+      ]
+    },
+    {
+      "code": "soil-conservation-and-erosion-control",
+      "title": "Soil conservation and erosion control",
+      "summary": "Describe types of erosion and methods of soil conservation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Soil erosion removes fertile topsoil and reduces yields.",
+        "sections": [
+          {
+            "heading": "Erosion",
+            "body": [
+              "Agents: water (sheet, rill, gully — severe in Anambra and Imo), wind (in the north). Causes: deforestation, overgrazing, bush burning, poor farming on slopes."
+            ]
+          },
+          {
+            "heading": "Conservation",
+            "body": [
+              "Cover cropping, mulching, contour ploughing, terracing, strip cropping, afforestation, windbreaks, crop rotation, avoiding bush burning."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does contour ploughing reduce erosion on slopes?",
+          "steps": [
+            "Ridges run across the slope.",
+            "They slow water flowing downhill."
+          ],
+          "answer": "Ridges across the slope slow run-off"
+        },
+        "key_points": [
+          "Erosion removes topsoil.",
+          "Gully erosion is severe in the south-east.",
+          "Cover the soil and farm across slopes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Deep channels cut by running water are…",
+          "options": [
+            "dunes",
+            "gullies",
+            "rills",
+            "sheets"
+          ],
+          "answer": 1,
+          "hint": "Severe.",
+          "explain": "Gullies."
+        },
+        {
+          "q": "Covering soil with dry grass is…",
+          "options": [
+            "mulching",
+            "ploughing",
+            "burning",
+            "harrowing"
+          ],
+          "answer": 0,
+          "hint": "Cover.",
+          "explain": "Mulching."
+        },
+        {
+          "q": "Step-like fields on hillsides are…",
+          "options": [
+            "ridges",
+            "mounds",
+            "beds",
+            "terraces"
+          ],
+          "answer": 3,
+          "hint": "Steps.",
+          "explain": "Terraces."
+        },
+        {
+          "q": "Rows of trees that reduce wind speed are…",
+          "options": [
+            "fallows",
+            "hedgerows of crops only",
+            "windbreaks",
+            "gullies"
+          ],
+          "answer": 2,
+          "hint": "Shelter.",
+          "explain": "Windbreaks."
+        },
+        {
+          "q": "A cause of erosion is…",
+          "options": [
+            "afforestation",
+            "overgrazing",
+            "mulching",
+            "cover cropping"
+          ],
+          "answer": 1,
+          "hint": "Bare soil.",
+          "explain": "Overgrazing."
+        }
+      ]
+    },
+    {
+      "code": "irrigation-and-drainage",
+      "title": "Irrigation and drainage",
+      "summary": "Explain irrigation methods, drainage and their importance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Irrigation supplies water to crops; drainage removes excess water.",
+        "sections": [
+          {
+            "heading": "Irrigation",
+            "body": [
+              "Surface (flood, furrow, basin), overhead sprinkler, drip (trickle — most efficient). Large schemes: Kano River, Bakolori, Sokoto-Rima. Allows dry-season farming."
+            ]
+          },
+          {
+            "heading": "Drainage",
+            "body": [
+              "Surface ditches and subsurface tile drains remove waterlogging, improve aeration and root growth. Problems of poor irrigation: salinity, waterlogging, cost."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which irrigation method wastes the least water?",
+          "steps": [
+            "Water is delivered directly to roots.",
+            "Drip (trickle) irrigation."
+          ],
+          "answer": "Drip irrigation"
+        },
+        "key_points": [
+          "Irrigation enables dry-season farming.",
+          "Drip is most efficient.",
+          "Drainage prevents waterlogging."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Water delivered slowly to plant roots by pipes is…",
+          "options": [
+            "flood irrigation",
+            "sprinkler irrigation",
+            "drainage",
+            "drip irrigation"
+          ],
+          "answer": 3,
+          "hint": "Trickle.",
+          "explain": "Drip."
+        },
+        {
+          "q": "A large irrigation scheme in Nigeria is…",
+          "options": [
+            "Yankari",
+            "Obudu",
+            "Bakolori",
+            "Kainji Lake National Park"
+          ],
+          "answer": 2,
+          "hint": "Sokoto.",
+          "explain": "Bakolori."
+        },
+        {
+          "q": "Excess salt from poor irrigation is…",
+          "options": [
+            "leaching",
+            "salinity",
+            "acidity",
+            "erosion"
+          ],
+          "answer": 1,
+          "hint": "Salt build-up.",
+          "explain": "Salinity."
+        },
+        {
+          "q": "Drainage improves soil…",
+          "options": [
+            "aeration",
+            "salinity",
+            "compaction",
+            "erosion"
+          ],
+          "answer": 0,
+          "hint": "Air.",
+          "explain": "Aeration."
+        },
+        {
+          "q": "Irrigation mainly allows…",
+          "options": [
+            "more erosion",
+            "less yield",
+            "bush burning",
+            "dry-season farming"
+          ],
+          "answer": 3,
+          "hint": "Year-round.",
+          "explain": "Dry-season farming."
+        }
+      ]
+    },
+    {
+      "code": "crop-propagation-and-planting",
+      "title": "Crop propagation and planting",
+      "summary": "Describe sexual and vegetative propagation and planting practices.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Crops are propagated by seeds or vegetative parts.",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "Sexual: seeds (maize, rice, beans). Vegetative: stem cuttings (cassava), tubers (yam setts), suckers (plantain, pineapple), grafting and budding (citrus), layering."
+            ]
+          },
+          {
+            "heading": "Planting",
+            "body": [
+              "Seed rate, spacing, depth, time of planting (start of rains), nursery practices (seedbeds, shading, hardening off, transplanting), seed dressing to prevent disease."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do citrus farmers use budding?",
+          "steps": [
+            "Budding joins a good variety onto a hardy rootstock.",
+            "Fruits are true to type and bear early."
+          ],
+          "answer": "To get true-to-type, early-bearing trees on hardy rootstock"
+        },
+        "key_points": [
+          "Seeds or vegetative parts.",
+          "Budding and grafting for fruit trees.",
+          "Correct spacing and timing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Plantain is propagated by…",
+          "options": [
+            "leaves",
+            "suckers",
+            "seeds",
+            "tubers"
+          ],
+          "answer": 1,
+          "hint": "Side shoots.",
+          "explain": "Suckers."
+        },
+        {
+          "q": "Cassava is propagated by…",
+          "options": [
+            "stem cuttings",
+            "seeds",
+            "suckers",
+            "bulbs"
+          ],
+          "answer": 0,
+          "hint": "Stems.",
+          "explain": "Stem cuttings."
+        },
+        {
+          "q": "Joining a scion to a rootstock is…",
+          "options": [
+            "layering",
+            "thinning",
+            "ridging",
+            "grafting"
+          ],
+          "answer": 3,
+          "hint": "Join.",
+          "explain": "Grafting."
+        },
+        {
+          "q": "Gradually exposing seedlings before transplanting is…",
+          "options": [
+            "pruning",
+            "mulching",
+            "hardening off",
+            "thinning"
+          ],
+          "answer": 2,
+          "hint": "Prepare.",
+          "explain": "Hardening off."
+        },
+        {
+          "q": "Removing excess seedlings is…",
+          "options": [
+            "staking",
+            "thinning",
+            "supplying",
+            "grafting"
+          ],
+          "answer": 1,
+          "hint": "Spacing.",
+          "explain": "Thinning."
+        }
+      ]
+    },
+    {
+      "code": "cereal-and-legume-crops",
+      "title": "Cereal and legume crops",
+      "summary": "Describe cultivation of maize, rice, sorghum, cowpea and groundnut.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Cereals provide carbohydrates; legumes provide protein and fix nitrogen.",
+        "sections": [
+          {
+            "heading": "Cereals",
+            "body": [
+              "Maize (rainforest and savanna; 75 × 25 cm), rice (upland and lowland/swamp — Kebbi, Ebonyi), sorghum and millet (north, drought tolerant). Harvest when dry; store in cribs or silos."
+            ]
+          },
+          {
+            "heading": "Legumes",
+            "body": [
+              "Cowpea, groundnut, soybean. Root nodules with Rhizobium fix nitrogen, improving soil. Pests: cowpea pod borers, aphids; diseases: rosette (groundnut)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are legumes good in crop rotation?",
+          "steps": [
+            "Their root nodules contain Rhizobium.",
+            "They add nitrogen to the soil."
+          ],
+          "answer": "They fix nitrogen, enriching the soil"
+        },
+        "key_points": [
+          "Cereals: energy foods.",
+          "Legumes fix nitrogen.",
+          "Store grain dry."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Lowland rice is grown in…",
+          "options": [
+            "deserts",
+            "mountain tops",
+            "dry sand",
+            "swamps"
+          ],
+          "answer": 3,
+          "hint": "Water.",
+          "explain": "Swamps."
+        },
+        {
+          "q": "A drought-tolerant cereal of northern Nigeria is…",
+          "options": [
+            "rubber",
+            "oil palm",
+            "sorghum",
+            "cocoa"
+          ],
+          "answer": 2,
+          "hint": "Guinea corn.",
+          "explain": "Sorghum."
+        },
+        {
+          "q": "Legumes fix nitrogen with the help of…",
+          "options": [
+            "Penicillium",
+            "Rhizobium",
+            "Plasmodium",
+            "yeast"
+          ],
+          "answer": 1,
+          "hint": "Bacteria.",
+          "explain": "Rhizobium."
+        },
+        {
+          "q": "Groundnut rosette is a…",
+          "options": [
+            "disease",
+            "pest",
+            "fertiliser",
+            "variety"
+          ],
+          "answer": 0,
+          "hint": "Virus.",
+          "explain": "Disease."
+        },
+        {
+          "q": "Maize is mainly a source of…",
+          "options": [
+            "protein only",
+            "fat only",
+            "vitamin C",
+            "carbohydrate"
+          ],
+          "answer": 3,
+          "hint": "Energy.",
+          "explain": "Carbohydrate."
+        }
+      ]
+    },
+    {
+      "code": "root-tuber-and-tree-crops",
+      "title": "Root, tuber and tree crops",
+      "summary": "Describe cultivation of yam, cassava, cocoa, oil palm and rubber.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Roots and tubers are staple foods; tree crops earn foreign exchange.",
+        "sections": [
+          {
+            "heading": "Roots and tubers",
+            "body": [
+              "Yam (setts on mounds, staking, harvest after 8–10 months), cassava (stem cuttings, matures 9–18 months; processed to garri, fufu, starch; contains cyanide removed by processing)."
+            ]
+          },
+          {
+            "heading": "Tree crops",
+            "body": [
+              "Cocoa (south-west: Ondo, Ogun; nursery, shade, black pod disease), oil palm (south; palm oil and kernels; Tenera hybrid), rubber (Edo, Delta; tapping latex)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why must cassava be processed before eating?",
+          "steps": [
+            "Raw cassava contains cyanogenic compounds.",
+            "Fermenting, soaking and roasting remove them."
+          ],
+          "answer": "To remove poisonous hydrogen cyanide"
+        },
+        "key_points": [
+          "Yam on mounds with stakes.",
+          "Cassava needs processing.",
+          "Cocoa and oil palm earn exports."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Garri is made from…",
+          "options": [
+            "cocoyam",
+            "cassava",
+            "yam",
+            "maize"
+          ],
+          "answer": 1,
+          "hint": "Processed.",
+          "explain": "Cassava."
+        },
+        {
+          "q": "A major cocoa-producing state is…",
+          "options": [
+            "Ondo",
+            "Kano",
+            "Borno",
+            "Sokoto"
+          ],
+          "answer": 0,
+          "hint": "South-west.",
+          "explain": "Ondo."
+        },
+        {
+          "q": "Black pod is a disease of…",
+          "options": [
+            "yam",
+            "maize",
+            "rice",
+            "cocoa"
+          ],
+          "answer": 3,
+          "hint": "Fungus.",
+          "explain": "Cocoa."
+        },
+        {
+          "q": "The high-yielding oil palm hybrid is…",
+          "options": [
+            "Pisifera",
+            "Robusta",
+            "Tenera",
+            "Dura"
+          ],
+          "answer": 2,
+          "hint": "Cross.",
+          "explain": "Tenera."
+        },
+        {
+          "q": "Collecting latex from rubber trees is…",
+          "options": [
+            "curing",
+            "tapping",
+            "pruning",
+            "budding"
+          ],
+          "answer": 1,
+          "hint": "Cutting bark.",
+          "explain": "Tapping."
+        }
+      ]
+    },
+    {
+      "code": "pests-and-diseases-of-crops",
+      "title": "Pests and diseases of crops",
+      "summary": "Identify crop pests and diseases and methods of control.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Pests and diseases reduce crop yield and quality.",
+        "sections": [
+          {
+            "heading": "Pests",
+            "body": [
+              "Insects (stem borers, grasshoppers, aphids, weevils, armyworms), birds (quelea), rodents, nematodes. Damage: biting, sucking, boring."
+            ]
+          },
+          {
+            "heading": "Diseases and control",
+            "body": [
+              "Fungal (black pod, rust, smut), bacterial (bacterial blight), viral (cassava mosaic, maize streak). Control: cultural (rotation, resistant varieties, clean seeds), biological (natural enemies), chemical (pesticides — use safely), integrated pest management."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is integrated pest management (IPM)?",
+          "steps": [
+            "It combines several methods.",
+            "Cultural, biological and careful chemical control."
+          ],
+          "answer": "Combining cultural, biological and chemical methods to control pests economically and safely"
+        },
+        "key_points": [
+          "Know major pests.",
+          "Fungi, bacteria and viruses cause diseases.",
+          "IPM combines methods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cassava mosaic is caused by a…",
+          "options": [
+            "fungus",
+            "bacterium",
+            "nematode",
+            "virus"
+          ],
+          "answer": 3,
+          "hint": "Whitefly vector.",
+          "explain": "Virus."
+        },
+        {
+          "q": "Stored grain is damaged by…",
+          "options": [
+            "nematodes",
+            "locusts only",
+            "weevils",
+            "aphids"
+          ],
+          "answer": 2,
+          "hint": "Storage pest.",
+          "explain": "Weevils."
+        },
+        {
+          "q": "Using ladybirds to eat aphids is…",
+          "options": [
+            "mechanical control",
+            "biological control",
+            "chemical control",
+            "cultural control"
+          ],
+          "answer": 1,
+          "hint": "Natural enemy.",
+          "explain": "Biological control."
+        },
+        {
+          "q": "Aphids damage plants by…",
+          "options": [
+            "sucking sap",
+            "boring stems",
+            "eating roots only",
+            "cutting leaves"
+          ],
+          "answer": 0,
+          "hint": "Mouthparts.",
+          "explain": "Sucking sap."
+        },
+        {
+          "q": "Planting resistant varieties is a ___ method.",
+          "options": [
+            "chemical",
+            "biological",
+            "physical",
+            "cultural"
+          ],
+          "answer": 3,
+          "hint": "Practice.",
+          "explain": "Cultural."
+        }
+      ]
+    },
+    {
+      "code": "weeds-and-weed-control",
+      "title": "Weeds and weed control",
+      "summary": "Describe weeds, their effects and control methods.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Weeds are plants growing where they are not wanted.",
+        "sections": [
+          {
+            "heading": "Effects",
+            "body": [
+              "Compete for nutrients, water and light; harbour pests and diseases; reduce quality; some are poisonous. Examples: spear grass, Striga (witchweed — parasitic), goat weed, water hyacinth."
+            ]
+          },
+          {
+            "heading": "Control",
+            "body": [
+              "Manual (hoeing, hand pulling), mechanical (tractor weeding), cultural (mulching, cover crops, rotation), chemical (herbicides — pre- and post-emergence), biological."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is Striga a serious weed of cereals?",
+          "steps": [
+            "It attaches to crop roots.",
+            "It takes water and nutrients as a parasite."
+          ],
+          "answer": "It is a parasite that draws nutrients from cereal roots"
+        },
+        "key_points": [
+          "Weeds compete with crops.",
+          "Striga is parasitic.",
+          "Use combined control methods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A parasitic weed of sorghum is…",
+          "options": [
+            "goat weed",
+            "water lettuce",
+            "Striga",
+            "spear grass"
+          ],
+          "answer": 2,
+          "hint": "Witchweed.",
+          "explain": "Striga."
+        },
+        {
+          "q": "Chemicals that kill weeds are…",
+          "options": [
+            "fertilisers",
+            "herbicides",
+            "insecticides",
+            "fungicides"
+          ],
+          "answer": 1,
+          "hint": "Herb.",
+          "explain": "Herbicides."
+        },
+        {
+          "q": "Water hyacinth is a weed of…",
+          "options": [
+            "waterways",
+            "deserts",
+            "grain stores",
+            "poultry houses"
+          ],
+          "answer": 0,
+          "hint": "Aquatic.",
+          "explain": "Waterways."
+        },
+        {
+          "q": "Weeds compete with crops for…",
+          "options": [
+            "money",
+            "pests only",
+            "labour only",
+            "nutrients, water and light"
+          ],
+          "answer": 3,
+          "hint": "Resources.",
+          "explain": "Nutrients, water and light."
+        },
+        {
+          "q": "Herbicides applied before weeds emerge are…",
+          "options": [
+            "foliar",
+            "systemic only",
+            "pre-emergence",
+            "post-emergence"
+          ],
+          "answer": 2,
+          "hint": "Before.",
+          "explain": "Pre-emergence."
+        }
+      ]
+    },
+    {
+      "code": "forestry-and-agro-forestry",
+      "title": "Forestry and agro-forestry",
+      "summary": "Explain forest management, uses of forests and agro-forestry systems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Forests provide timber, food, medicines and environmental protection.",
+        "sections": [
+          {
+            "heading": "Forestry",
+            "body": [
+              "Forest reserves, regeneration (natural and artificial), afforestation and reforestation, selective felling. Products: timber (iroko, mahogany, obeche), firewood, rattan, honey, bush mango."
+            ]
+          },
+          {
+            "heading": "Agro-forestry",
+            "body": [
+              "Growing trees with crops or livestock: taungya system (crops between young trees), alley cropping (crops between rows of leguminous trees like Leucaena). Benefits: soil protection, fuel, fodder."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the taungya system?",
+          "steps": [
+            "It combines forestry and farming.",
+            "Farmers grow food crops between young forest trees."
+          ],
+          "answer": "Growing food crops between young trees in a forest plantation"
+        },
+        "key_points": [
+          "Forests protect soil and climate.",
+          "Afforestation plants new forests.",
+          "Taungya and alley cropping."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Planting trees where forests were cut is…",
+          "options": [
+            "erosion",
+            "fallowing",
+            "reforestation",
+            "deforestation"
+          ],
+          "answer": 2,
+          "hint": "Replace.",
+          "explain": "Reforestation."
+        },
+        {
+          "q": "Crops between rows of leguminous trees is…",
+          "options": [
+            "ranching",
+            "alley cropping",
+            "monocropping",
+            "shifting cultivation"
+          ],
+          "answer": 1,
+          "hint": "Alleys.",
+          "explain": "Alley cropping."
+        },
+        {
+          "q": "A forest product other than timber is…",
+          "options": [
+            "honey",
+            "cement",
+            "crude oil",
+            "tin"
+          ],
+          "answer": 0,
+          "hint": "Non-timber.",
+          "explain": "Honey."
+        },
+        {
+          "q": "Forests help prevent…",
+          "options": [
+            "rainfall",
+            "soil formation",
+            "photosynthesis",
+            "erosion"
+          ],
+          "answer": 3,
+          "hint": "Roots.",
+          "explain": "Erosion."
+        },
+        {
+          "q": "Leucaena is used in agro-forestry because it…",
+          "options": [
+            "is poisonous to crops",
+            "grows only in water",
+            "fixes nitrogen",
+            "is a weed"
+          ],
+          "answer": 2,
+          "hint": "Legume.",
+          "explain": "Fixes nitrogen."
+        }
+      ]
+    },
+    {
+      "code": "farm-animals-classification-and-breeds",
+      "title": "Farm animals: classification and breeds",
+      "summary": "Classify farm animals and describe common breeds in Nigeria.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Farm animals are reared for meat, milk, eggs, wool, hides and work.",
+        "sections": [
+          {
+            "heading": "Classification",
+            "body": [
+              "Ruminants (cattle, sheep, goats — four-chambered stomach) and non-ruminants (pigs, poultry, rabbits). By use: dairy, beef, dual-purpose, layers, broilers."
+            ]
+          },
+          {
+            "heading": "Breeds",
+            "body": [
+              "Cattle: White Fulani (Bunaji), Red Bororo, N'Dama (trypanotolerant), Muturu. Goats: West African Dwarf, Red Sokoto (Maradi). Sheep: Yankasa, Uda. Poultry: exotic layers and broilers, local breeds."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which Nigerian cattle breed tolerates trypanosomiasis?",
+          "steps": [
+            "Some breeds resist tsetse-borne disease.",
+            "N'Dama and Muturu are trypanotolerant."
+          ],
+          "answer": "N'Dama (also Muturu)"
+        },
+        "key_points": [
+          "Ruminants chew the cud.",
+          "Know local breeds.",
+          "Animals have different uses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A ruminant has a stomach with…",
+          "options": [
+            "two chambers",
+            "no chambers",
+            "four chambers",
+            "one chamber"
+          ],
+          "answer": 2,
+          "hint": "Rumen.",
+          "explain": "Four chambers."
+        },
+        {
+          "q": "Red Sokoto is a breed of…",
+          "options": [
+            "pig",
+            "goat",
+            "cattle",
+            "sheep"
+          ],
+          "answer": 1,
+          "hint": "Skins.",
+          "explain": "Goat."
+        },
+        {
+          "q": "Poultry kept for meat are…",
+          "options": [
+            "broilers",
+            "layers",
+            "cockerels only",
+            "pullets"
+          ],
+          "answer": 0,
+          "hint": "Meat.",
+          "explain": "Broilers."
+        },
+        {
+          "q": "White Fulani is a breed of…",
+          "options": [
+            "goat",
+            "sheep",
+            "horse",
+            "cattle"
+          ],
+          "answer": 3,
+          "hint": "Bunaji.",
+          "explain": "Cattle."
+        },
+        {
+          "q": "A pig is a…",
+          "options": [
+            "bird",
+            "reptile",
+            "non-ruminant",
+            "ruminant"
+          ],
+          "answer": 2,
+          "hint": "Single stomach.",
+          "explain": "Non-ruminant."
+        }
+      ]
+    },
+    {
+      "code": "animal-nutrition-and-feeds",
+      "title": "Animal nutrition and feeds",
+      "summary": "Describe feed nutrients, feedstuffs and ration formulation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Animals need balanced rations for growth, production and health.",
+        "sections": [
+          {
+            "heading": "Nutrients",
+            "body": [
+              "Carbohydrates (energy — maize), proteins (growth — soybean meal, fish meal, groundnut cake), fats, vitamins, minerals (bone meal, oyster shell for layers) and water."
+            ]
+          },
+          {
+            "heading": "Feeds and rations",
+            "body": [
+              "Concentrates (high nutrients, low fibre), roughages (high fibre — hay, silage, pasture). A balanced ration meets maintenance and production needs. Pasture management: rotational grazing, legumes in pasture."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are oyster shells added to layers' feed?",
+          "steps": [
+            "Eggshells are mostly calcium carbonate.",
+            "Oyster shells supply calcium."
+          ],
+          "answer": "To supply calcium for strong eggshells"
+        },
+        "key_points": [
+          "Balanced ration.",
+          "Concentrates vs roughages.",
+          "Calcium for layers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A protein source in animal feed is…",
+          "options": [
+            "cassava peel",
+            "hay",
+            "soybean meal",
+            "maize"
+          ],
+          "answer": 2,
+          "hint": "Protein.",
+          "explain": "Soybean meal."
+        },
+        {
+          "q": "Fermented green fodder is…",
+          "options": [
+            "premix",
+            "silage",
+            "hay",
+            "concentrate"
+          ],
+          "answer": 1,
+          "hint": "Preserved.",
+          "explain": "Silage."
+        },
+        {
+          "q": "Feeds high in fibre are…",
+          "options": [
+            "roughages",
+            "concentrates",
+            "supplements",
+            "premixes"
+          ],
+          "answer": 0,
+          "hint": "Bulky.",
+          "explain": "Roughages."
+        },
+        {
+          "q": "A ration that supplies all nutrients in correct amounts is…",
+          "options": [
+            "deficient",
+            "maintenance only",
+            "raw",
+            "balanced"
+          ],
+          "answer": 3,
+          "hint": "Complete.",
+          "explain": "Balanced."
+        },
+        {
+          "q": "Moving animals between paddocks is…",
+          "options": [
+            "overgrazing",
+            "ranching only",
+            "rotational grazing",
+            "zero grazing"
+          ],
+          "answer": 2,
+          "hint": "Rotate.",
+          "explain": "Rotational grazing."
+        }
+      ]
+    },
+    {
+      "code": "animal-health-and-diseases",
+      "title": "Animal health and diseases",
+      "summary": "Identify livestock diseases, parasites and prevention.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Healthy animals grow faster and produce more.",
+        "sections": [
+          {
+            "heading": "Diseases",
+            "body": [
+              "Viral: Newcastle disease (poultry), foot-and-mouth, rinderpest (eradicated), African swine fever. Bacterial: anthrax, brucellosis, tuberculosis. Protozoan: trypanosomiasis, coccidiosis (poultry)."
+            ]
+          },
+          {
+            "heading": "Parasites and prevention",
+            "body": [
+              "Endoparasites (roundworms, tapeworms, liver flukes) and ectoparasites (ticks, lice, mites). Prevention: vaccination, deworming, dipping/spraying, hygiene, quarantine, good feeding, vet care."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is Newcastle disease in poultry prevented?",
+          "steps": [
+            "It is a viral disease.",
+            "Vaccination (e.g. Lasota) and hygiene."
+          ],
+          "answer": "Vaccination and good hygiene"
+        },
+        "key_points": [
+          "Vaccinate against viral diseases.",
+          "Deworm and dip regularly.",
+          "Quarantine new stock."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Newcastle disease affects…",
+          "options": [
+            "goats",
+            "fish",
+            "poultry",
+            "cattle"
+          ],
+          "answer": 2,
+          "hint": "Birds.",
+          "explain": "Poultry."
+        },
+        {
+          "q": "Ticks are…",
+          "options": [
+            "bacteria",
+            "ectoparasites",
+            "endoparasites",
+            "viruses"
+          ],
+          "answer": 1,
+          "hint": "Outside.",
+          "explain": "Ectoparasites."
+        },
+        {
+          "q": "Coccidiosis is caused by a…",
+          "options": [
+            "protozoan",
+            "virus",
+            "worm",
+            "fungus"
+          ],
+          "answer": 0,
+          "hint": "Eimeria.",
+          "explain": "Protozoan."
+        },
+        {
+          "q": "Isolating new animals before mixing is…",
+          "options": [
+            "vaccination",
+            "deworming",
+            "culling",
+            "quarantine"
+          ],
+          "answer": 3,
+          "hint": "Separate.",
+          "explain": "Quarantine."
+        },
+        {
+          "q": "Liver flukes are…",
+          "options": [
+            "viruses",
+            "feeds",
+            "endoparasites",
+            "ectoparasites"
+          ],
+          "answer": 2,
+          "hint": "Inside.",
+          "explain": "Endoparasites."
+        }
+      ]
+    },
+    {
+      "code": "animal-reproduction-and-breeding",
+      "title": "Animal reproduction and breeding",
+      "summary": "Describe reproduction in farm animals and methods of breeding.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Breeding improves productivity of farm animals.",
+        "sections": [
+          {
+            "heading": "Reproduction",
+            "body": [
+              "Heat (oestrus) signs, mating, gestation periods: cattle about 283 days, goat/sheep about 150 days, pig about 114 days (3 months, 3 weeks, 3 days), rabbit about 31 days. Incubation of chicken eggs: 21 days."
+            ]
+          },
+          {
+            "heading": "Breeding methods",
+            "body": [
+              "Inbreeding, line breeding, outbreeding, cross-breeding (hybrid vigour), upgrading. Artificial insemination spreads good genes, reduces disease and cost of keeping males."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How long does it take a chicken egg to hatch?",
+          "steps": [
+            "Incubation for chickens.",
+            "About 21 days."
+          ],
+          "answer": "21 days"
+        },
+        "key_points": [
+          "Know gestation periods.",
+          "Cross-breeding gives hybrid vigour.",
+          "AI spreads good genes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gestation in pigs is about…",
+          "options": [
+            "114 days",
+            "283 days",
+            "21 days",
+            "31 days"
+          ],
+          "answer": 0,
+          "hint": "3-3-3.",
+          "explain": "114 days."
+        },
+        {
+          "q": "Introducing semen without mating is…",
+          "options": [
+            "inbreeding",
+            "culling",
+            "castration",
+            "artificial insemination"
+          ],
+          "answer": 3,
+          "hint": "AI.",
+          "explain": "Artificial insemination."
+        },
+        {
+          "q": "Mating unrelated breeds gives…",
+          "options": [
+            "sterility always",
+            "no change",
+            "hybrid vigour",
+            "inbreeding depression"
+          ],
+          "answer": 2,
+          "hint": "Heterosis.",
+          "explain": "Hybrid vigour."
+        },
+        {
+          "q": "The period when a female accepts the male is…",
+          "options": [
+            "weaning",
+            "heat (oestrus)",
+            "gestation",
+            "lactation"
+          ],
+          "answer": 1,
+          "hint": "Receptive.",
+          "explain": "Heat."
+        },
+        {
+          "q": "Chicken eggs hatch after about…",
+          "options": [
+            "21 days",
+            "28 days",
+            "14 days",
+            "60 days"
+          ],
+          "answer": 0,
+          "hint": "Incubation.",
+          "explain": "21 days."
+        }
+      ]
+    },
+    {
+      "code": "fisheries-and-aquaculture",
+      "title": "Fisheries and aquaculture",
+      "summary": "Describe fish farming, pond management and fishing methods.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Fish is a cheap, rich protein source; aquaculture raises fish in controlled conditions.",
+        "sections": [
+          {
+            "heading": "Fish farming",
+            "body": [
+              "Species: catfish (Clarias), tilapia, Heterotis. Pond construction, liming, fertilising, stocking fingerlings, feeding, water quality (oxygen, pH), harvesting."
+            ]
+          },
+          {
+            "heading": "Capture fisheries",
+            "body": [
+              "Fishing gear: nets (gill, cast, seine), hooks and lines, traps. Preservation: smoking, drying, salting, freezing. Problems: overfishing, pollution, oil spills."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name a fish species commonly farmed in Nigeria.",
+          "steps": [
+            "Popular because it grows fast and tolerates low oxygen.",
+            "African catfish (Clarias)."
+          ],
+          "answer": "African catfish (Clarias gariepinus) or tilapia"
+        },
+        "key_points": [
+          "Catfish and tilapia are farmed.",
+          "Manage water quality.",
+          "Preserve by smoking and drying."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Young fish for stocking ponds are…",
+          "options": [
+            "eggs",
+            "fingerlings",
+            "fry only",
+            "adults"
+          ],
+          "answer": 1,
+          "hint": "Stocking.",
+          "explain": "Fingerlings."
+        },
+        {
+          "q": "Rearing fish in ponds is…",
+          "options": [
+            "aquaculture",
+            "apiculture",
+            "horticulture",
+            "sericulture"
+          ],
+          "answer": 0,
+          "hint": "Water farming.",
+          "explain": "Aquaculture."
+        },
+        {
+          "q": "A common fish preservation method in Nigeria is…",
+          "options": [
+            "boiling",
+            "grilling only",
+            "pickling in oil",
+            "smoking"
+          ],
+          "answer": 3,
+          "hint": "Kilns.",
+          "explain": "Smoking."
+        },
+        {
+          "q": "Catching too many fish so stocks fall is…",
+          "options": [
+            "liming",
+            "cropping",
+            "overfishing",
+            "stocking"
+          ],
+          "answer": 2,
+          "hint": "Depletion.",
+          "explain": "Overfishing."
+        },
+        {
+          "q": "Lime is applied to ponds to…",
+          "options": [
+            "kill all fish",
+            "correct acidity",
+            "feed fish",
+            "add colour"
+          ],
+          "answer": 1,
+          "hint": "pH.",
+          "explain": "Correct acidity."
+        }
+      ]
+    },
+    {
+      "code": "agricultural-extension-and-marketing",
+      "title": "Agricultural extension and marketing",
+      "summary": "Explain agricultural extension, co-operatives, credit and marketing of produce.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Farmers need information, finance and markets to succeed.",
+        "sections": [
+          {
+            "heading": "Extension",
+            "body": [
+              "Extension workers teach farmers new methods through demonstrations, farm visits, radio, field days and ADPs (Agricultural Development Programmes). Adoption stages: awareness, interest, evaluation, trial, adoption."
+            ]
+          },
+          {
+            "heading": "Marketing and credit",
+            "body": [
+              "Marketing channels: farmer → middlemen → wholesalers → retailers → consumers. Commodity boards (historically), co-operatives, commodity exchanges. Credit sources: banks, Bank of Agriculture, co-operatives, NIRSAL guarantees."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does an agricultural extension officer do?",
+          "steps": [
+            "Research findings must reach farmers.",
+            "They teach and advise farmers."
+          ],
+          "answer": "Teaches farmers improved methods and links them to research"
+        },
+        "key_points": [
+          "Extension spreads innovation.",
+          "Co-operatives aid marketing.",
+          "Credit helps expansion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The first stage of adopting an innovation is…",
+          "options": [
+            "awareness",
+            "adoption",
+            "trial",
+            "evaluation"
+          ],
+          "answer": 0,
+          "hint": "Hear.",
+          "explain": "Awareness."
+        },
+        {
+          "q": "A farm demonstration is a method of…",
+          "options": [
+            "marketing",
+            "irrigation",
+            "breeding",
+            "extension"
+          ],
+          "answer": 3,
+          "hint": "Teaching.",
+          "explain": "Extension."
+        },
+        {
+          "q": "People who buy from farmers and resell are…",
+          "options": [
+            "veterinarians",
+            "shareholders",
+            "middlemen",
+            "extension officers"
+          ],
+          "answer": 2,
+          "hint": "Intermediaries.",
+          "explain": "Middlemen."
+        },
+        {
+          "q": "A bank set up to lend to farmers is the…",
+          "options": [
+            "World Bank",
+            "Bank of Agriculture",
+            "Bank of Industry",
+            "CBN only"
+          ],
+          "answer": 1,
+          "hint": "BOA.",
+          "explain": "Bank of Agriculture."
+        },
+        {
+          "q": "ADP stands for Agricultural Development…",
+          "options": [
+            "Programme",
+            "Policy",
+            "Plan",
+            "Products"
+          ],
+          "answer": 0,
+          "hint": "States.",
+          "explain": "Programme."
+        }
+      ]
+    },
+    {
+      "code": "farm-records-and-farm-management",
+      "title": "Farm records and farm management",
+      "summary": "Keep farm records and calculate costs, revenue and profit.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Good records help farmers plan and know whether they make a profit.",
+        "sections": [
+          {
+            "heading": "Records",
+            "body": [
+              "Inventory, production, sales and purchases, labour, feeding, health and breeding records, farm diary, cash analysis."
+            ]
+          },
+          {
+            "heading": "Management",
+            "body": [
+              "Fixed costs (land rent, depreciation) and variable costs (seeds, feed, labour). Gross margin = revenue − variable costs. Profit = revenue − total costs. Consider risk, insurance and enterprise choice."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Revenue ₦900,000; variable costs ₦500,000; fixed costs ₦150,000. Find gross margin and profit.",
+          "steps": [
+            "Gross margin = 900,000 − 500,000 = 400,000.",
+            "Profit = 400,000 − 150,000 = 250,000."
+          ],
+          "answer": "Gross margin ₦400,000; profit ₦250,000"
+        },
+        "key_points": [
+          "Keep records.",
+          "Gross margin = revenue − variable costs.",
+          "Profit = revenue − total costs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A list of farm assets is an…",
+          "options": [
+            "inventory",
+            "invoice",
+            "diary",
+            "receipt"
+          ],
+          "answer": 0,
+          "hint": "Assets.",
+          "explain": "Inventory."
+        },
+        {
+          "q": "Seeds and fertiliser are…",
+          "options": [
+            "fixed costs",
+            "revenue",
+            "assets only",
+            "variable costs"
+          ],
+          "answer": 3,
+          "hint": "Change with output.",
+          "explain": "Variable costs."
+        },
+        {
+          "q": "Revenue ₦500,000, total cost ₦350,000. Profit =",
+          "options": [
+            "₦350,000",
+            "₦500,000",
+            "₦150,000",
+            "₦850,000"
+          ],
+          "answer": 2,
+          "hint": "Subtract.",
+          "explain": "₦150,000."
+        },
+        {
+          "q": "Land rent is a…",
+          "options": [
+            "subsidy",
+            "fixed cost",
+            "variable cost",
+            "revenue"
+          ],
+          "answer": 1,
+          "hint": "Constant.",
+          "explain": "Fixed cost."
+        },
+        {
+          "q": "Records of vaccinations are…",
+          "options": [
+            "health records",
+            "sales records",
+            "labour records",
+            "inventory"
+          ],
+          "answer": 0,
+          "hint": "Health.",
+          "explain": "Health records."
+        }
+      ]
     }
   ]
 }

@@ -618,6 +618,1770 @@
           "explain": "A scoop is an exclusive story."
         }
       ]
+    },
+    {
+      "code": "vowel-contrasts",
+      "title": "Vowel contrasts",
+      "summary": "Distinguish pure vowel sounds tested in WAEC and JAMB, especially long and short pairs.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Exams test whether you can hear and match English vowel sounds.",
+        "sections": [
+          {
+            "heading": "Key contrasts",
+            "body": [
+              "/iː/ vs /ɪ/ (sheep — ship), /ɑː/ vs /æ/ vs /ʌ/ (cart — cat — cut), /ɔː/ vs /ɒ/ (caught — cot), /uː/ vs /ʊ/ (fool — full), /ɜː/ (bird, word, heard), /ə/ schwa in unstressed syllables (about, teacher)."
+            ]
+          },
+          {
+            "heading": "Tips",
+            "body": [
+              "Spelling misleads: \"ea\" can be /iː/ (seat), /e/ (head) or /eɪ/ (great). Say words aloud and compare with a model word given in the question."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word has the same vowel as \"cut\": blood, food, good, mood?",
+          "steps": [
+            "\"Cut\" has /ʌ/.",
+            "\"Blood\" is /blʌd/."
+          ],
+          "answer": "blood"
+        },
+        "key_points": [
+          "Long vs short vowels.",
+          "Spelling misleads.",
+          "Schwa in weak syllables."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which has /ɜː/?",
+          "options": [
+            "ward",
+            "wad",
+            "wade",
+            "word"
+          ],
+          "answer": 3,
+          "hint": "Bird sound.",
+          "explain": "word."
+        },
+        {
+          "q": "Which has /ʊ/?",
+          "options": [
+            "fall",
+            "fail",
+            "full",
+            "fool"
+          ],
+          "answer": 2,
+          "hint": "Short u.",
+          "explain": "full."
+        },
+        {
+          "q": "Which has /e/?",
+          "options": [
+            "heart",
+            "head",
+            "heat",
+            "heard"
+          ],
+          "answer": 1,
+          "hint": "Short e.",
+          "explain": "head."
+        },
+        {
+          "q": "Which has /ɔː/?",
+          "options": [
+            "caught",
+            "cot",
+            "cut",
+            "cat"
+          ],
+          "answer": 0,
+          "hint": "Long o.",
+          "explain": "caught."
+        },
+        {
+          "q": "The first vowel in \"about\" is…",
+          "options": [
+            "/æ/",
+            "/ʌ/",
+            "/aʊ/",
+            "/ə/"
+          ],
+          "answer": 3,
+          "hint": "Unstressed.",
+          "explain": "/ə/."
+        }
+      ]
+    },
+    {
+      "code": "diphthongs-and-triphthongs",
+      "title": "Diphthongs and triphthongs",
+      "summary": "Identify diphthongs and triphthongs in words.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A diphthong glides from one vowel to another in one syllable; a triphthong glides through three.",
+        "sections": [
+          {
+            "heading": "Diphthongs",
+            "body": [
+              "/eɪ/ (day, weigh), /aɪ/ (my, height), /ɔɪ/ (boy, coin), /aʊ/ (now, plough), /əʊ/ (go, though), /ɪə/ (here, beer), /eə/ (hair, there), /ʊə/ (tour, poor in some accents)."
+            ]
+          },
+          {
+            "heading": "Triphthongs",
+            "body": [
+              "/eɪə/ (player), /aɪə/ (fire, liar), /ɔɪə/ (employer), /aʊə/ (hour, flower), /əʊə/ (lower)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word contains a triphthong: fire, fight, feet, fit?",
+          "steps": [
+            "A triphthong glides through three vowel qualities.",
+            "\"Fire\" is /faɪə/."
+          ],
+          "answer": "fire"
+        },
+        "key_points": [
+          "Eight diphthongs.",
+          "Triphthongs combine a diphthong + /ə/.",
+          "Listen for the glide."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which has /aʊ/?",
+          "options": [
+            "though",
+            "tough",
+            "plough",
+            "through"
+          ],
+          "answer": 2,
+          "hint": "Now.",
+          "explain": "plough."
+        },
+        {
+          "q": "Which has /eɪ/?",
+          "options": [
+            "said",
+            "weigh",
+            "height",
+            "key"
+          ],
+          "answer": 1,
+          "hint": "Day.",
+          "explain": "weigh."
+        },
+        {
+          "q": "Which contains a triphthong?",
+          "options": [
+            "hour",
+            "hot",
+            "hut",
+            "hat"
+          ],
+          "answer": 0,
+          "hint": "/aʊə/.",
+          "explain": "hour."
+        },
+        {
+          "q": "Which has /əʊ/?",
+          "options": [
+            "thought",
+            "through",
+            "tough",
+            "though"
+          ],
+          "answer": 3,
+          "hint": "Go.",
+          "explain": "though."
+        },
+        {
+          "q": "Which has /ɔɪ/?",
+          "options": [
+            "cone",
+            "kin",
+            "coin",
+            "corn"
+          ],
+          "answer": 2,
+          "hint": "Boy.",
+          "explain": "coin."
+        }
+      ]
+    },
+    {
+      "code": "consonant-sounds-and-clusters",
+      "title": "Consonant sounds and clusters",
+      "summary": "Identify consonant sounds, silent letters and consonant clusters.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "English consonants include sounds that are spelt in many ways.",
+        "sections": [
+          {
+            "heading": "Tricky sounds",
+            "body": [
+              "/θ/ (thin) vs /ð/ (this) vs /t/ and /d/; /ʃ/ (sure, nation, machine), /ʒ/ (measure, vision), /tʃ/ (church, nature), /dʒ/ (judge, gentle), /ŋ/ (sing), /f/ in \"enough\" and \"phone\"."
+            ]
+          },
+          {
+            "heading": "Silent letters and clusters",
+            "body": [
+              "Silent letters: k (knee), b (debt), w (write), g (sign), h (honest), l (calm), p (psalm), t (listen). Clusters: /str/ (street), /skr/ (screen), /kst/ (text)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word has a silent letter: debt, bed, bend, bead?",
+          "steps": [
+            "Look for letters not pronounced.",
+            "\"b\" in debt is silent."
+          ],
+          "answer": "debt"
+        },
+        "key_points": [
+          "/θ/ vs /ð/.",
+          "\"-tion\" = /ʃn/.",
+          "Watch silent letters."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Measure\" contains…",
+          "options": [
+            "/z/ only",
+            "/ʒ/",
+            "/ʃ/",
+            "/s/"
+          ],
+          "answer": 1,
+          "hint": "Vision.",
+          "explain": "/ʒ/."
+        },
+        {
+          "q": "Which has a silent \"w\"?",
+          "options": [
+            "wrestle",
+            "wet",
+            "swim",
+            "twin"
+          ],
+          "answer": 0,
+          "hint": "wr-.",
+          "explain": "wrestle."
+        },
+        {
+          "q": "The \"ch\" in \"machine\" is…",
+          "options": [
+            "/tʃ/",
+            "/k/",
+            "/dʒ/",
+            "/ʃ/"
+          ],
+          "answer": 3,
+          "hint": "French loan.",
+          "explain": "/ʃ/."
+        },
+        {
+          "q": "Which begins with /ð/?",
+          "options": [
+            "tease",
+            "teeth",
+            "these",
+            "thick"
+          ],
+          "answer": 2,
+          "hint": "Voiced th.",
+          "explain": "these."
+        },
+        {
+          "q": "\"gh\" in \"enough\" sounds like…",
+          "options": [
+            "/h/",
+            "/f/",
+            "/g/",
+            "silent"
+          ],
+          "answer": 1,
+          "hint": "Rough.",
+          "explain": "/f/."
+        }
+      ]
+    },
+    {
+      "code": "stress-patterns-in-waec",
+      "title": "Stress patterns in WAEC",
+      "summary": "Identify primary stress in words and stress patterns in exam format.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "WAEC asks which syllable carries primary stress or which word has a different stress pattern.",
+        "sections": [
+          {
+            "heading": "Rules of thumb",
+            "body": [
+              "Two-syllable nouns/adjectives: first syllable (TAble, HAPpy); verbs often second (deCIDE). Suffixes -tion, -sion, -ic, -ity stress the syllable before (inforMAtion, ecoNOMic, abILity). Compounds usually stress the first part (BLACKboard)."
+            ]
+          },
+          {
+            "heading": "Exam format",
+            "body": [
+              "Patterns are written in capitals: \"comMITtee\" (second syllable). Some Nigerian pronunciations differ from the model (e.g. \"aDULT\" vs model \"ADult\")."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which syllable is stressed in \"photographic\"?",
+          "steps": [
+            "-ic stresses the syllable before.",
+            "pho-to-GRA-phic."
+          ],
+          "answer": "The third syllable: photoGRAphic"
+        },
+        "key_points": [
+          "Learn suffix rules.",
+          "Compounds stress the first element.",
+          "Exams follow the model accent."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Stress in \"economic\" falls on…",
+          "options": [
+            "E",
+            "CO",
+            "IC",
+            "NOM"
+          ],
+          "answer": 3,
+          "hint": "-ic.",
+          "explain": "NOM."
+        },
+        {
+          "q": "Stress in \"committee\" falls on the…",
+          "options": [
+            "third syllable",
+            "no syllable",
+            "second syllable",
+            "first syllable"
+          ],
+          "answer": 2,
+          "hint": "comMITtee.",
+          "explain": "Second."
+        },
+        {
+          "q": "Which is stressed on the first syllable?",
+          "options": [
+            "aGREE",
+            "CAPital",
+            "deCIDE",
+            "beGIN"
+          ],
+          "answer": 1,
+          "hint": "Noun.",
+          "explain": "CAPital."
+        },
+        {
+          "q": "\"Classroom\" (compound) is stressed on…",
+          "options": [
+            "CLASS",
+            "ROOM",
+            "both equally",
+            "neither"
+          ],
+          "answer": 0,
+          "hint": "First part.",
+          "explain": "CLASS."
+        },
+        {
+          "q": "Stress in \"ability\" falls on…",
+          "options": [
+            "A",
+            "I",
+            "TY",
+            "BIL"
+          ],
+          "answer": 3,
+          "hint": "-ity.",
+          "explain": "BIL."
+        }
+      ]
+    },
+    {
+      "code": "emphatic-stress-and-intonation",
+      "title": "Emphatic stress and intonation",
+      "summary": "Interpret emphatic stress in sentences and choose the right intonation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Emphatic stress puts special weight on one word to show contrast or correct information.",
+        "sections": [
+          {
+            "heading": "Emphatic stress",
+            "body": [
+              "In \"ADA bought the car\", the stressed word answers \"Who bought the car?\" — it was Ada, not someone else. Change the stressed word and the implied question changes."
+            ]
+          },
+          {
+            "heading": "Intonation",
+            "body": [
+              "Falling tune: statements, commands, wh-questions, exclamations. Rising tune: yes/no questions, unfinished lists, polite requests, question tags seeking confirmation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"My SISTER cooked the rice.\" Which question does this answer?",
+          "steps": [
+            "The stressed word gives the contrast.",
+            "It answers who cooked it."
+          ],
+          "answer": "Did your brother cook the rice? / Who cooked the rice?"
+        },
+        "key_points": [
+          "Stressed word = new or contrasting information.",
+          "Wh-questions fall.",
+          "Yes/no questions rise."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Tolu came YESTERDAY.\" It answers…",
+          "options": [
+            "Did Tolu leave yesterday?",
+            "Where did Tolu go?",
+            "Did Tolu come today?",
+            "Who came yesterday?"
+          ],
+          "answer": 2,
+          "hint": "Time contrast.",
+          "explain": "Did Tolu come today?"
+        },
+        {
+          "q": "\"She bought a RED dress.\" It answers…",
+          "options": [
+            "Did she buy a red shirt?",
+            "Did she buy a blue dress?",
+            "Who bought a red dress?",
+            "Did she sell a red dress?"
+          ],
+          "answer": 1,
+          "hint": "Colour.",
+          "explain": "Did she buy a blue dress?"
+        },
+        {
+          "q": "A wh-question usually has a…",
+          "options": [
+            "falling tune",
+            "rising tune",
+            "level tune",
+            "no tune"
+          ],
+          "answer": 0,
+          "hint": "Information.",
+          "explain": "Falling tune."
+        },
+        {
+          "q": "\"Can you help me?\" usually has a…",
+          "options": [
+            "falling tune",
+            "no tune",
+            "stress on every word",
+            "rising tune"
+          ],
+          "answer": 3,
+          "hint": "Yes/no.",
+          "explain": "Rising tune."
+        },
+        {
+          "q": "\"Musa SOLD the bike.\" It answers…",
+          "options": [
+            "Did Musa sell the car?",
+            "When did Musa sell it?",
+            "Did Musa buy the bike?",
+            "Who sold the bike?"
+          ],
+          "answer": 2,
+          "hint": "Action.",
+          "explain": "Did Musa buy the bike?"
+        }
+      ]
+    },
+    {
+      "code": "rhymes-and-homophones",
+      "title": "Rhymes and homophones",
+      "summary": "Identify words that rhyme and words that sound alike but differ in spelling and meaning.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Rhyme depends on sound, not spelling.",
+        "sections": [
+          {
+            "heading": "Rhymes",
+            "body": [
+              "Words rhyme when their final vowel and following consonants sound the same: \"though\" rhymes with \"go\", not \"through\"; \"word\" rhymes with \"heard\"."
+            ]
+          },
+          {
+            "heading": "Homophones",
+            "body": [
+              "Same sound, different spelling and meaning: there/their/they're, peace/piece, sole/soul, principal/principle, stationary/stationery, complement/compliment."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word rhymes with \"blood\": food, good, flood, mood?",
+          "steps": [
+            "\"Blood\" is /blʌd/.",
+            "\"Flood\" is /flʌd/."
+          ],
+          "answer": "flood"
+        },
+        "key_points": [
+          "Rhyme is about sound.",
+          "Homophones differ in meaning.",
+          "Learn common pairs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which rhymes with \"tough\"?",
+          "options": [
+            "cough",
+            "stuff",
+            "though",
+            "through"
+          ],
+          "answer": 1,
+          "hint": "/ʌf/.",
+          "explain": "stuff."
+        },
+        {
+          "q": "\"Stationery\" means…",
+          "options": [
+            "writing materials",
+            "not moving",
+            "a station",
+            "a nation"
+          ],
+          "answer": 0,
+          "hint": "Paper.",
+          "explain": "Writing materials."
+        },
+        {
+          "q": "Which is a homophone of \"principle\"?",
+          "options": [
+            "principled",
+            "prince",
+            "print",
+            "principal"
+          ],
+          "answer": 3,
+          "hint": "Same sound.",
+          "explain": "principal."
+        },
+        {
+          "q": "Which rhymes with \"heard\"?",
+          "options": [
+            "hard",
+            "herd only in spelling",
+            "word",
+            "beard"
+          ],
+          "answer": 2,
+          "hint": "/ɜːd/.",
+          "explain": "word."
+        },
+        {
+          "q": "\"Compliment\" means…",
+          "options": [
+            "complain",
+            "praise",
+            "to complete",
+            "free item only"
+          ],
+          "answer": 1,
+          "hint": "Nice words.",
+          "explain": "Praise."
+        }
+      ]
+    },
+    {
+      "code": "concord-advanced-rules",
+      "title": "Concord: advanced rules",
+      "summary": "Apply rules of agreement for collective nouns, indefinite pronouns and notional concord.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Concord means the verb agrees with its subject in number and person.",
+        "sections": [
+          {
+            "heading": "Advanced rules",
+            "body": [
+              "\"Each/every + noun\" takes singular. \"One of the boys who ARE…\" (verb agrees with \"boys\"). \"The committee HAS decided\" (as a unit) but \"The committee ARE divided\" (as individuals). \"Bread and butter IS my breakfast\" (one dish). \"The number of… is\"; \"A number of… are\"."
+            ]
+          },
+          {
+            "heading": "Other rules",
+            "body": [
+              "Nouns ending in -s that are singular: news, physics, measles. Always plural: scissors, trousers, cattle, police, people. Titles of books are singular. Amounts as a unit are singular: \"Ten kilometres is a long walk.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose: \"The police (is/are) investigating the case.\"",
+          "steps": [
+            "\"Police\" is always plural.",
+            "Use \"are\"."
+          ],
+          "answer": "are"
+        },
+        "key_points": [
+          "Collective nouns: unit vs individuals.",
+          "Police and cattle are plural.",
+          "Amounts as a unit are singular."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Mathematics ___ my best subject.\"",
+          "options": [
+            "were",
+            "have been",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "hint": "Singular -s.",
+          "explain": "is."
+        },
+        {
+          "q": "\"The cattle ___ grazing.\"",
+          "options": [
+            "has",
+            "are",
+            "is",
+            "was"
+          ],
+          "answer": 1,
+          "hint": "Always plural.",
+          "explain": "are."
+        },
+        {
+          "q": "\"Ten thousand naira ___ too much for a pen.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "hint": "Amount as unit.",
+          "explain": "is."
+        },
+        {
+          "q": "\"He is one of the students who ___ always early.\"",
+          "options": [
+            "is",
+            "was",
+            "has",
+            "are"
+          ],
+          "answer": 3,
+          "hint": "Agrees with students.",
+          "explain": "are."
+        },
+        {
+          "q": "\"My scissors ___ blunt.\"",
+          "options": [
+            "was",
+            "has",
+            "are",
+            "is"
+          ],
+          "answer": 2,
+          "hint": "Pair noun.",
+          "explain": "are."
+        }
+      ]
+    },
+    {
+      "code": "question-tags",
+      "title": "Question tags",
+      "summary": "Form correct question tags with auxiliaries, negatives and special cases.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A question tag is a short question at the end of a statement.",
+        "sections": [
+          {
+            "heading": "Basic rule",
+            "body": [
+              "Positive statement → negative tag; negative statement → positive tag. Repeat the auxiliary and use a pronoun: \"She is tall, isn't she?\" \"You didn't go, did you?\""
+            ]
+          },
+          {
+            "heading": "Special cases",
+            "body": [
+              "\"I am late, aren't I?\" \"Let's go, shall we?\" Imperatives: \"Close the door, will you?\" Negative words (never, hardly, nobody) take positive tags: \"He never lies, does he?\" \"Everybody came, didn't they?\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Add a tag: \"He hardly studies, ___?\"",
+          "steps": [
+            "\"Hardly\" makes the statement negative.",
+            "Use a positive tag with \"does\"."
+          ],
+          "answer": "does he?"
+        },
+        "key_points": [
+          "Opposite polarity.",
+          "I am → aren't I.",
+          "Let's → shall we."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"You have finished, ___?\"",
+          "options": [
+            "don't you",
+            "haven't you",
+            "have you",
+            "didn't you"
+          ],
+          "answer": 1,
+          "hint": "Auxiliary have.",
+          "explain": "haven't you."
+        },
+        {
+          "q": "\"Let's start, ___?\"",
+          "options": [
+            "shall we",
+            "will we",
+            "don't we",
+            "won't we"
+          ],
+          "answer": 0,
+          "hint": "Suggestion.",
+          "explain": "shall we."
+        },
+        {
+          "q": "\"Nobody called, ___?\"",
+          "options": [
+            "didn't they",
+            "did he",
+            "didn't he",
+            "did they"
+          ],
+          "answer": 3,
+          "hint": "Negative subject.",
+          "explain": "did they."
+        },
+        {
+          "q": "\"I am right, ___?\"",
+          "options": [
+            "am I not it",
+            "isn't I",
+            "aren't I",
+            "amn't I"
+          ],
+          "answer": 2,
+          "hint": "Special.",
+          "explain": "aren't I."
+        },
+        {
+          "q": "\"She can swim, ___?\"",
+          "options": [
+            "isn't she",
+            "can't she",
+            "can she",
+            "doesn't she"
+          ],
+          "answer": 1,
+          "hint": "Modal.",
+          "explain": "can't she."
+        }
+      ]
+    },
+    {
+      "code": "conditional-sentences",
+      "title": "Conditional sentences",
+      "summary": "Use zero, first, second and third conditionals correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Conditional sentences describe a condition and its result.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Zero (facts): If you heat ice, it melts. First (likely future): If it rains, we will stay. Second (unreal present/unlikely future): If I were rich, I would build a school. Third (unreal past): If she had studied, she would have passed."
+            ]
+          },
+          {
+            "heading": "Common errors",
+            "body": [
+              "Do not use \"will\" in the if-clause (\"If he will come\" ✗). Use \"were\" for all persons in the second conditional formally. Inverted forms: \"Had I known, I would have come.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Complete: \"If I ___ (know) earlier, I would have helped.\"",
+          "steps": [
+            "The result uses \"would have\" — third conditional.",
+            "If-clause takes past perfect: had known."
+          ],
+          "answer": "had known"
+        },
+        "key_points": [
+          "Match the tense pattern.",
+          "No \"will\" in the if-clause.",
+          "\"If I were…\" in the second conditional."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"If it ___ tomorrow, the match will be cancelled.\"",
+          "options": [
+            "had rained",
+            "rains",
+            "will rain",
+            "rained"
+          ],
+          "answer": 1,
+          "hint": "First conditional.",
+          "explain": "rains."
+        },
+        {
+          "q": "\"If I ___ you, I would apologise.\"",
+          "options": [
+            "were",
+            "am",
+            "will be",
+            "had be"
+          ],
+          "answer": 0,
+          "hint": "Second.",
+          "explain": "were."
+        },
+        {
+          "q": "\"If he had run, he ___ the bus.\"",
+          "options": [
+            "will catch",
+            "would catch",
+            "catches",
+            "would have caught"
+          ],
+          "answer": 3,
+          "hint": "Third.",
+          "explain": "would have caught."
+        },
+        {
+          "q": "\"If you mix blue and yellow, you ___ green.\"",
+          "options": [
+            "will have got",
+            "got",
+            "get",
+            "would get"
+          ],
+          "answer": 2,
+          "hint": "Zero.",
+          "explain": "get."
+        },
+        {
+          "q": "\"___ I known, I would have come.\"",
+          "options": [
+            "Should have",
+            "Had",
+            "Have",
+            "If had"
+          ],
+          "answer": 1,
+          "hint": "Inversion.",
+          "explain": "Had."
+        }
+      ]
+    },
+    {
+      "code": "modal-verbs",
+      "title": "Modal verbs",
+      "summary": "Use modal verbs to express ability, permission, obligation, possibility and advice.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Modals (can, could, may, might, must, shall, should, will, would, ought to) add meaning to main verbs.",
+        "sections": [
+          {
+            "heading": "Meanings",
+            "body": [
+              "Ability: can/could. Permission: may/can. Obligation: must/have to. Advice: should/ought to. Possibility: may/might/could. Deduction: must (certain), can't (impossible)."
+            ]
+          },
+          {
+            "heading": "Past forms",
+            "body": [
+              "\"must have gone\" (deduction about the past), \"should have studied\" (regret), \"needn't have bought\" (unnecessary action). Modals are followed by the base form: \"She can sing\" not \"can sings\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"The lights are off; they ___ be asleep.\" Choose the modal of logical deduction.",
+          "steps": [
+            "We are almost certain.",
+            "Use \"must\"."
+          ],
+          "answer": "must"
+        },
+        "key_points": [
+          "Each modal has meanings.",
+          "Base form after modals.",
+          "Past deduction: must have + participle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"You ___ wear a helmet; it is the law.\"",
+          "options": [
+            "might",
+            "could",
+            "would",
+            "must"
+          ],
+          "answer": 3,
+          "hint": "Obligation.",
+          "explain": "must."
+        },
+        {
+          "q": "\"You ___ see a doctor.\" (advice)",
+          "options": [
+            "mustn't",
+            "needn't",
+            "should",
+            "can't"
+          ],
+          "answer": 2,
+          "hint": "Advice.",
+          "explain": "should."
+        },
+        {
+          "q": "\"___ I use your pen?\" (polite permission)",
+          "options": [
+            "Ought",
+            "May",
+            "Must",
+            "Should"
+          ],
+          "answer": 1,
+          "hint": "Polite.",
+          "explain": "May."
+        },
+        {
+          "q": "\"He ___ have stolen it; he was with me all day.\"",
+          "options": [
+            "can't",
+            "must",
+            "should",
+            "ought to"
+          ],
+          "answer": 0,
+          "hint": "Impossible.",
+          "explain": "can't."
+        },
+        {
+          "q": "\"She can ___ three languages.\"",
+          "options": [
+            "speaks",
+            "spoke",
+            "speaking",
+            "speak"
+          ],
+          "answer": 3,
+          "hint": "Base form.",
+          "explain": "speak."
+        }
+      ]
+    },
+    {
+      "code": "gerunds-infinitives-and-participles",
+      "title": "Gerunds, infinitives and participles",
+      "summary": "Choose between -ing forms and to-infinitives after verbs and prepositions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Some verbs take a gerund (-ing), some an infinitive (to + verb), and some change meaning.",
+        "sections": [
+          {
+            "heading": "Patterns",
+            "body": [
+              "Gerund after: enjoy, avoid, finish, mind, admit, deny, look forward to, be used to, after prepositions. Infinitive after: want, decide, hope, plan, refuse, agree, promise."
+            ]
+          },
+          {
+            "heading": "Meaning changes",
+            "body": [
+              "\"stop smoking\" (quit) vs \"stop to smoke\" (pause in order to); \"remember locking\" (memory) vs \"remember to lock\" (task). Participles: \"a broken chair\" (past), \"a crying baby\" (present). Avoid dangling participles."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose: \"I look forward to (meet/meeting) you.\"",
+          "steps": [
+            "\"To\" here is a preposition.",
+            "Prepositions take gerunds."
+          ],
+          "answer": "meeting"
+        },
+        "key_points": [
+          "Learn verb patterns.",
+          "\"Look forward to + -ing\".",
+          "Some verbs change meaning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"She enjoys ___ novels.\"",
+          "options": [
+            "to read",
+            "read",
+            "reads",
+            "reading"
+          ],
+          "answer": 3,
+          "hint": "Enjoy + -ing.",
+          "explain": "reading."
+        },
+        {
+          "q": "\"They decided ___ early.\"",
+          "options": [
+            "leave",
+            "left",
+            "to leave",
+            "leaving"
+          ],
+          "answer": 2,
+          "hint": "Decide + to.",
+          "explain": "to leave."
+        },
+        {
+          "q": "\"He is used to ___ late.\"",
+          "options": [
+            "works",
+            "working",
+            "work",
+            "worked"
+          ],
+          "answer": 1,
+          "hint": "Preposition.",
+          "explain": "working."
+        },
+        {
+          "q": "\"He stopped ___ to his friend.\" (paused in order to talk)",
+          "options": [
+            "to talk",
+            "talking",
+            "talked",
+            "talks"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "to talk."
+        },
+        {
+          "q": "Which is a dangling participle?",
+          "options": [
+            "Walking to school, I got wet.",
+            "I walked to school in the rain.",
+            "The rain fell as I walked.",
+            "Walking to school, the rain started."
+          ],
+          "answer": 3,
+          "hint": "Who walked?",
+          "explain": "Walking to school, the rain started."
+        }
+      ]
+    },
+    {
+      "code": "phrasal-verbs-and-prepositions",
+      "title": "Phrasal verbs and prepositions",
+      "summary": "Use common phrasal verbs and fixed prepositions correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Phrasal verbs combine a verb with a particle and often have idiomatic meanings.",
+        "sections": [
+          {
+            "heading": "Phrasal verbs",
+            "body": [
+              "put off (postpone), put up with (tolerate), call off (cancel), look into (investigate), give in (surrender), turn down (reject), bring up (raise a child / mention), run out of (exhaust), make up (invent / reconcile)."
+            ]
+          },
+          {
+            "heading": "Fixed prepositions",
+            "body": [
+              "Different from, interested in, good at, married to, comply with, accused of, congratulate on, prefer A to B, independent of, according to."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"The match was called off because of rain.\" What does \"called off\" mean?",
+          "steps": [
+            "It describes what happened to the match.",
+            "It was cancelled."
+          ],
+          "answer": "Cancelled"
+        },
+        "key_points": [
+          "Phrasal verbs are idiomatic.",
+          "Learn fixed prepositions.",
+          "Context reveals meaning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Put up with\" means…",
+          "options": [
+            "raise",
+            "postpone",
+            "tolerate",
+            "build"
+          ],
+          "answer": 2,
+          "hint": "Endure.",
+          "explain": "tolerate."
+        },
+        {
+          "q": "\"The police will look into the matter.\" Look into means…",
+          "options": [
+            "enter",
+            "investigate",
+            "ignore",
+            "watch"
+          ],
+          "answer": 1,
+          "hint": "Probe.",
+          "explain": "investigate."
+        },
+        {
+          "q": "\"She is good ___ mathematics.\"",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "with"
+          ],
+          "answer": 0,
+          "hint": "Fixed.",
+          "explain": "at."
+        },
+        {
+          "q": "\"He was accused ___ stealing.\"",
+          "options": [
+            "for",
+            "with",
+            "about",
+            "of"
+          ],
+          "answer": 3,
+          "hint": "Fixed.",
+          "explain": "of."
+        },
+        {
+          "q": "\"We have run out of fuel.\" It means fuel is…",
+          "options": [
+            "expensive",
+            "plentiful",
+            "finished",
+            "leaking"
+          ],
+          "answer": 2,
+          "hint": "Exhausted.",
+          "explain": "finished."
+        }
+      ]
+    },
+    {
+      "code": "idioms-and-proverbs-in-context",
+      "title": "Idioms and proverbs in context",
+      "summary": "Interpret idioms and proverbs in WAEC lexis questions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "WAEC tests the meaning of idioms in sentences; the literal meaning is usually wrong.",
+        "sections": [
+          {
+            "heading": "Common idioms",
+            "body": [
+              "Bury the hatchet (make peace), a white elephant (costly useless project), at the eleventh hour (at the last moment), sit on the fence (stay neutral), take the bull by the horns (face a problem boldly), cry wolf (raise false alarms), the lion's share (the biggest part)."
+            ]
+          },
+          {
+            "heading": "Proverbs",
+            "body": [
+              "\"A stitch in time saves nine\" (act early); \"Make hay while the sun shines\" (use opportunities); \"Too many cooks spoil the broth\" (too many people spoil a task)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"The new stadium has become a white elephant.\" What does this mean?",
+          "steps": [
+            "It cost a lot.",
+            "It is not being used usefully."
+          ],
+          "answer": "An expensive project that is of little use"
+        },
+        "key_points": [
+          "Don't read idioms literally.",
+          "Use the sentence context.",
+          "Learn common proverbs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"At the eleventh hour\" means…",
+          "options": [
+            "very early",
+            "never",
+            "at the last moment",
+            "at 11 o'clock"
+          ],
+          "answer": 2,
+          "hint": "Late.",
+          "explain": "At the last moment."
+        },
+        {
+          "q": "\"Sit on the fence\" means…",
+          "options": [
+            "be lazy",
+            "refuse to take sides",
+            "relax",
+            "build a fence"
+          ],
+          "answer": 1,
+          "hint": "Neutral.",
+          "explain": "Refuse to take sides."
+        },
+        {
+          "q": "\"The lion's share\" means…",
+          "options": [
+            "the largest part",
+            "a fair share",
+            "a small part",
+            "meat"
+          ],
+          "answer": 0,
+          "hint": "Biggest.",
+          "explain": "The largest part."
+        },
+        {
+          "q": "\"Cry wolf\" means…",
+          "options": [
+            "be brave",
+            "hunt animals",
+            "weep loudly",
+            "raise a false alarm"
+          ],
+          "answer": 3,
+          "hint": "Fable.",
+          "explain": "Raise a false alarm."
+        },
+        {
+          "q": "\"Take the bull by the horns\" means…",
+          "options": [
+            "be cruel",
+            "run away",
+            "face a problem boldly",
+            "go farming"
+          ],
+          "answer": 2,
+          "hint": "Courage.",
+          "explain": "Face a problem boldly."
+        }
+      ]
+    },
+    {
+      "code": "word-formation-prefixes-and-suffixes",
+      "title": "Word formation: prefixes and suffixes",
+      "summary": "Form and interpret words using affixes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Affixes change a word's meaning or word class.",
+        "sections": [
+          {
+            "heading": "Prefixes",
+            "body": [
+              "un-, in-, im-, il-, ir- (not: unable, impossible, illegal, irregular), dis- (dishonest), mis- (misuse), pre- (preview), re- (rewrite), anti- (antisocial), over- (overcharge)."
+            ]
+          },
+          {
+            "heading": "Suffixes",
+            "body": [
+              "Nouns: -ment, -ness, -tion, -ity, -er/-or. Adjectives: -ful, -less, -ous, -able, -ive. Verbs: -ise/-ize, -en, -ify. Adverbs: -ly. \"Courage\" → \"courageous\" → \"courageously\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Form the opposite of \"responsible\".",
+          "steps": [
+            "Words beginning with r often take ir-.",
+            "irresponsible."
+          ],
+          "answer": "irresponsible"
+        },
+        "key_points": [
+          "Prefixes change meaning.",
+          "Suffixes change word class.",
+          "il-, im-, ir- before l, m/p, r."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The opposite of \"legal\" is…",
+          "options": [
+            "illegal",
+            "unlegal",
+            "inlegal",
+            "dislegal"
+          ],
+          "answer": 0,
+          "hint": "il-.",
+          "explain": "illegal."
+        },
+        {
+          "q": "The noun from \"happy\" is…",
+          "options": [
+            "happily",
+            "happier",
+            "unhappy",
+            "happiness"
+          ],
+          "answer": 3,
+          "hint": "-ness.",
+          "explain": "happiness."
+        },
+        {
+          "q": "\"Misunderstand\" means…",
+          "options": [
+            "not understand at all",
+            "understand before",
+            "understand wrongly",
+            "understand again"
+          ],
+          "answer": 2,
+          "hint": "mis-.",
+          "explain": "Understand wrongly."
+        },
+        {
+          "q": "The verb from \"wide\" is…",
+          "options": [
+            "wideness",
+            "widen",
+            "widely",
+            "width"
+          ],
+          "answer": 1,
+          "hint": "-en.",
+          "explain": "widen."
+        },
+        {
+          "q": "The adjective from \"danger\" is…",
+          "options": [
+            "dangerous",
+            "dangerously",
+            "endanger",
+            "dangerness"
+          ],
+          "answer": 0,
+          "hint": "-ous.",
+          "explain": "dangerous."
+        }
+      ]
+    },
+    {
+      "code": "letters-of-application-and-complaint",
+      "title": "Letters of application and complaint",
+      "summary": "Write formal letters applying for jobs or complaining about services.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Formal letters must follow format, tone and purpose exactly.",
+        "sections": [
+          {
+            "heading": "Application letters",
+            "body": [
+              "State the position and where you saw it, qualifications and experience, why you are suitable, availability for interview. Polite, concise and confident."
+            ]
+          },
+          {
+            "heading": "Complaint letters",
+            "body": [
+              "State the problem clearly with dates and details, its effects, what you want done, and a polite but firm tone. Address to the right official; heading in capitals or underlined."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What should the heading of a letter applying for a prefect post look like?",
+          "steps": [
+            "The heading summarises the purpose.",
+            "Use a clear formal title."
+          ],
+          "answer": "APPLICATION FOR THE POST OF SENIOR PREFECT"
+        },
+        "key_points": [
+          "Format: two addresses, date, salutation, heading.",
+          "State purpose early.",
+          "Close with Yours faithfully."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A formal letter heading summarises the…",
+          "options": [
+            "purpose of the letter",
+            "writer's hobbies",
+            "weather",
+            "date only"
+          ],
+          "answer": 0,
+          "hint": "Subject.",
+          "explain": "Purpose."
+        },
+        {
+          "q": "A complaint letter should be…",
+          "options": [
+            "rude",
+            "vague",
+            "very long and emotional",
+            "polite but firm"
+          ],
+          "answer": 3,
+          "hint": "Tone.",
+          "explain": "Polite but firm."
+        },
+        {
+          "q": "An application letter should mention…",
+          "options": [
+            "your enemies",
+            "nothing specific",
+            "qualifications",
+            "gossip"
+          ],
+          "answer": 2,
+          "hint": "Suitability.",
+          "explain": "Qualifications."
+        },
+        {
+          "q": "The correct closing for \"Dear Sir\" is…",
+          "options": [
+            "Cheers",
+            "Yours faithfully",
+            "Yours sincerely",
+            "Your friend"
+          ],
+          "answer": 1,
+          "hint": "Formal.",
+          "explain": "Yours faithfully."
+        },
+        {
+          "q": "Slang in a formal letter is…",
+          "options": [
+            "inappropriate",
+            "required",
+            "encouraged",
+            "optional"
+          ],
+          "answer": 0,
+          "hint": "Register.",
+          "explain": "Inappropriate."
+        }
+      ]
+    },
+    {
+      "code": "reports-minutes-and-memos",
+      "title": "Reports, minutes and memos",
+      "summary": "Write reports, minutes of meetings and memos in the correct format.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Reports, minutes and memos are common workplace and school documents.",
+        "sections": [
+          {
+            "heading": "Reports",
+            "body": [
+              "Title, to/from, introduction (purpose), findings in paragraphs, recommendations, conclusion, name and date. Objective and factual; often in the past tense and passive voice."
+            ]
+          },
+          {
+            "heading": "Minutes and memos",
+            "body": [
+              "Minutes record meetings: date, venue, attendance, apologies, agenda items, decisions, adjournment, signatures of chair and secretary. Memos: To, From, Date, Subject, brief body, no salutation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What section of a report suggests actions to take?",
+          "steps": [
+            "Reports end with proposals for action.",
+            "Recommendations."
+          ],
+          "answer": "Recommendations"
+        },
+        "key_points": [
+          "Reports: findings and recommendations.",
+          "Minutes record decisions.",
+          "Memos are brief internal notes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Minutes are recorded by the…",
+          "options": [
+            "guest",
+            "secretary",
+            "chairman only",
+            "treasurer"
+          ],
+          "answer": 1,
+          "hint": "Records.",
+          "explain": "Secretary."
+        },
+        {
+          "q": "A memo does not need a…",
+          "options": [
+            "salutation",
+            "subject line",
+            "date",
+            "sender"
+          ],
+          "answer": 0,
+          "hint": "Internal.",
+          "explain": "Salutation."
+        },
+        {
+          "q": "Apologies in minutes list members who were…",
+          "options": [
+            "present",
+            "late only",
+            "elected",
+            "absent with notice"
+          ],
+          "answer": 3,
+          "hint": "Absent.",
+          "explain": "Absent with notice."
+        },
+        {
+          "q": "Reports should be…",
+          "options": [
+            "fictional",
+            "poetic",
+            "objective",
+            "emotional"
+          ],
+          "answer": 2,
+          "hint": "Facts.",
+          "explain": "Objective."
+        },
+        {
+          "q": "The list of items to discuss at a meeting is the…",
+          "options": [
+            "report",
+            "agenda",
+            "minutes",
+            "memo"
+          ],
+          "answer": 1,
+          "hint": "Plan.",
+          "explain": "Agenda."
+        }
+      ]
+    },
+    {
+      "code": "creative-writing-short-stories",
+      "title": "Creative writing: short stories",
+      "summary": "Plan and write a short story with plot, character, setting and dialogue.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "WAEC sometimes asks for a story that ends with a given sentence or illustrates a proverb.",
+        "sections": [
+          {
+            "heading": "Elements",
+            "body": [
+              "Plot (exposition, conflict, rising action, climax, resolution), characters shown through actions and dialogue, vivid setting, consistent point of view (first or third person), and a theme."
+            ]
+          },
+          {
+            "heading": "Techniques",
+            "body": [
+              "Open with a hook, show rather than tell, use dialogue correctly punctuated, vary sentences, end strongly — make sure the given ending sentence fits naturally."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your story must end with \"…and that was the last time I told a lie.\" What should the plot show?",
+          "steps": [
+            "The ending signals a lesson about lying.",
+            "The plot must show a lie and its consequences."
+          ],
+          "answer": "A character tells a lie, faces consequences and learns a lesson"
+        },
+        "key_points": [
+          "Plan the plot first.",
+          "Show, don't tell.",
+          "Fit the given ending."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The main problem in a story is the…",
+          "options": [
+            "title",
+            "narrator",
+            "conflict",
+            "setting"
+          ],
+          "answer": 2,
+          "hint": "Tension.",
+          "explain": "Conflict."
+        },
+        {
+          "q": "\"I\" telling the story means…",
+          "options": [
+            "no narrator",
+            "first-person narration",
+            "third-person narration",
+            "omniscient narration"
+          ],
+          "answer": 1,
+          "hint": "Pronoun.",
+          "explain": "First person."
+        },
+        {
+          "q": "Showing feelings through actions is…",
+          "options": [
+            "show, don't tell",
+            "summary",
+            "exposition",
+            "flashback"
+          ],
+          "answer": 0,
+          "hint": "Technique.",
+          "explain": "Show, don't tell."
+        },
+        {
+          "q": "Going back to past events in a story is a…",
+          "options": [
+            "foreshadowing",
+            "climax",
+            "resolution",
+            "flashback"
+          ],
+          "answer": 3,
+          "hint": "Past.",
+          "explain": "Flashback."
+        },
+        {
+          "q": "The central message of a story is its…",
+          "options": [
+            "setting",
+            "dialogue",
+            "theme",
+            "plot"
+          ],
+          "answer": 2,
+          "hint": "Lesson.",
+          "explain": "Theme."
+        }
+      ]
+    },
+    {
+      "code": "answering-inferential-comprehension-questions",
+      "title": "Answering inferential comprehension questions",
+      "summary": "Answer inference, figurative expression and grammatical-function questions in comprehension.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Many WAEC comprehension questions require reading between the lines.",
+        "sections": [
+          {
+            "heading": "Inference",
+            "body": [
+              "Use clues in the passage to work out what is implied: tone, attitude, character, likely outcome. Support with evidence from the text."
+            ]
+          },
+          {
+            "heading": "Figurative and grammatical questions",
+            "body": [
+              "\"What figure of speech is used in…?\" Name and explain it. Grammatical name and function: e.g. \"that he would come\" — noun clause, object of the verb \"said\". Replace words with ones of the same meaning and class."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In \"He said that he would come\", what is the grammatical name and function of \"that he would come\"?",
+          "steps": [
+            "It is a clause acting as a noun.",
+            "It receives the action of \"said\"."
+          ],
+          "answer": "Noun clause, object of the verb \"said\""
+        },
+        "key_points": [
+          "Infer from evidence.",
+          "Name and function together.",
+          "Replace with same word class."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"When the bell rang, we left.\" \"When the bell rang\" is an…",
+          "options": [
+            "phrase only",
+            "adverbial clause of time",
+            "noun clause",
+            "adjectival clause"
+          ],
+          "answer": 1,
+          "hint": "When.",
+          "explain": "Adverbial clause of time."
+        },
+        {
+          "q": "\"The man who won is my uncle.\" \"who won\" is an…",
+          "options": [
+            "adjectival (relative) clause",
+            "adverbial clause",
+            "noun clause",
+            "main clause"
+          ],
+          "answer": 0,
+          "hint": "Describes man.",
+          "explain": "Adjectival clause."
+        },
+        {
+          "q": "An inference is…",
+          "options": [
+            "a direct quotation",
+            "a summary",
+            "a title",
+            "a conclusion from clues"
+          ],
+          "answer": 3,
+          "hint": "Implied.",
+          "explain": "A conclusion from clues."
+        },
+        {
+          "q": "Replacing a word in comprehension, your answer must have the same…",
+          "options": [
+            "length",
+            "first letter",
+            "meaning and word class",
+            "spelling"
+          ],
+          "answer": 2,
+          "hint": "Fit.",
+          "explain": "Meaning and word class."
+        },
+        {
+          "q": "\"The writer's tone is sarcastic\" describes the writer's…",
+          "options": [
+            "setting",
+            "attitude",
+            "grammar",
+            "spelling"
+          ],
+          "answer": 1,
+          "hint": "Tone.",
+          "explain": "Attitude."
+        }
+      ]
     }
   ]
 }

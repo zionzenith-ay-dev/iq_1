@@ -619,6 +619,1770 @@
           "explain": "Public sector accounting."
         }
       ]
+    },
+    {
+      "code": "accounting-concepts-and-conventions",
+      "title": "Accounting concepts and conventions",
+      "summary": "Explain the basic concepts and conventions that guide financial accounting.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Accounting follows agreed concepts so that statements are reliable and comparable.",
+        "sections": [
+          {
+            "heading": "Concepts",
+            "body": [
+              "Business entity (business is separate from owner), going concern, money measurement, historical cost, dual aspect, accruals (matching), realisation, periodicity."
+            ]
+          },
+          {
+            "heading": "Conventions",
+            "body": [
+              "Consistency (same methods each year), prudence/conservatism (anticipate losses, not profits), materiality, objectivity, full disclosure."
+            ]
+          }
+        ],
+        "example": {
+          "question": "The owner takes ₦10,000 from the till for personal use. Which concept requires recording it as drawings?",
+          "steps": [
+            "The business is separate from its owner.",
+            "Business entity concept."
+          ],
+          "answer": "Business entity concept"
+        },
+        "key_points": [
+          "Business is separate from owner.",
+          "Match income with expenses.",
+          "Prudence: provide for losses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Recording assets at their purchase price follows the…",
+          "options": [
+            "going concern concept",
+            "materiality convention",
+            "realisation concept",
+            "historical cost concept"
+          ],
+          "answer": 3,
+          "hint": "Cost.",
+          "explain": "Historical cost."
+        },
+        {
+          "q": "Every transaction has two aspects (debit and credit) — the…",
+          "options": [
+            "periodicity concept",
+            "consistency convention",
+            "dual aspect concept",
+            "entity concept"
+          ],
+          "answer": 2,
+          "hint": "Double entry.",
+          "explain": "Dual aspect."
+        },
+        {
+          "q": "Using the same depreciation method each year follows…",
+          "options": [
+            "objectivity",
+            "consistency",
+            "prudence",
+            "materiality"
+          ],
+          "answer": 1,
+          "hint": "Same.",
+          "explain": "Consistency."
+        },
+        {
+          "q": "Assuming the business will continue operating is the…",
+          "options": [
+            "going concern concept",
+            "money measurement",
+            "realisation",
+            "accrual"
+          ],
+          "answer": 0,
+          "hint": "Continue.",
+          "explain": "Going concern."
+        },
+        {
+          "q": "Anticipating losses but not profits is…",
+          "options": [
+            "consistency",
+            "materiality",
+            "disclosure",
+            "prudence"
+          ],
+          "answer": 3,
+          "hint": "Careful.",
+          "explain": "Prudence."
+        }
+      ]
+    },
+    {
+      "code": "source-documents-and-books-of-original-entry",
+      "title": "Source documents and books of original entry",
+      "summary": "Use source documents and post them to the journals and day books.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Transactions are first recorded in books of original entry from source documents.",
+        "sections": [
+          {
+            "heading": "Documents",
+            "body": [
+              "Invoices, credit notes, receipts, cheque counterfoils, debit notes, payment vouchers, bank statements."
+            ]
+          },
+          {
+            "heading": "Books of original entry",
+            "body": [
+              "Sales day book (credit sales), purchases day book (credit purchases), returns inwards and outwards books, cash book, petty cash book, general journal (opening entries, corrections, asset purchases on credit)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is a credit sale first recorded?",
+          "steps": [
+            "Credit sales are listed from sales invoices.",
+            "The sales day book."
+          ],
+          "answer": "The sales day book (sales journal)"
+        },
+        "key_points": [
+          "Source documents provide evidence.",
+          "Day books record credit transactions.",
+          "General journal for unusual items."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A credit purchase is recorded first in the…",
+          "options": [
+            "purchases day book",
+            "sales day book",
+            "cash book",
+            "ledger"
+          ],
+          "answer": 0,
+          "hint": "Credit buying.",
+          "explain": "Purchases day book."
+        },
+        {
+          "q": "Goods returned by customers go in the…",
+          "options": [
+            "returns outwards book",
+            "sales day book",
+            "petty cash book",
+            "returns inwards book"
+          ],
+          "answer": 3,
+          "hint": "Coming back in.",
+          "explain": "Returns inwards."
+        },
+        {
+          "q": "Buying a machine on credit is recorded in the…",
+          "options": [
+            "sales day book",
+            "cash book",
+            "general journal",
+            "purchases day book"
+          ],
+          "answer": 2,
+          "hint": "Non-trading.",
+          "explain": "General journal."
+        },
+        {
+          "q": "The source document for a credit sale is the…",
+          "options": [
+            "payslip",
+            "sales invoice",
+            "receipt",
+            "cheque"
+          ],
+          "answer": 1,
+          "hint": "Bill.",
+          "explain": "Sales invoice."
+        },
+        {
+          "q": "Goods returned to suppliers are recorded using a…",
+          "options": [
+            "debit note",
+            "credit note received only",
+            "receipt",
+            "payslip"
+          ],
+          "answer": 0,
+          "hint": "Sent by buyer.",
+          "explain": "Debit note."
+        }
+      ]
+    },
+    {
+      "code": "three-column-cash-book-and-discounts",
+      "title": "Three-column cash book and discounts",
+      "summary": "Prepare a cash book with cash, bank and discount columns.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The cash book records cash and bank transactions and acts as both a book of entry and a ledger.",
+        "sections": [
+          {
+            "heading": "Columns",
+            "body": [
+              "Debit side: receipts (discount allowed, cash, bank). Credit side: payments (discount received, cash, bank). Contra entries move money between cash and bank (marked \"c\")."
+            ]
+          },
+          {
+            "heading": "Discounts",
+            "body": [
+              "Discount allowed (to customers for prompt payment) is an expense; discount received (from suppliers) is income. Discount columns are totalled, not balanced, and posted to the ledger."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A customer owing ₦10,000 pays ₦9,500 by cheque in full settlement. Record it.",
+          "steps": [
+            "Bank column debit ₦9,500.",
+            "Discount allowed column debit ₦500."
+          ],
+          "answer": "Debit bank ₦9,500 and discount allowed ₦500; credit the customer ₦10,000"
+        },
+        "key_points": [
+          "Debit receipts; credit payments.",
+          "Contra entries between cash and bank.",
+          "Discounts are totalled."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Discount allowed is recorded on the cash book's…",
+          "options": [
+            "debit side",
+            "credit side",
+            "both sides",
+            "neither side"
+          ],
+          "answer": 0,
+          "hint": "Receipts.",
+          "explain": "Debit side."
+        },
+        {
+          "q": "Depositing office cash into the bank is a…",
+          "options": [
+            "discount",
+            "drawing",
+            "loan",
+            "contra entry"
+          ],
+          "answer": 3,
+          "hint": "Internal.",
+          "explain": "Contra entry."
+        },
+        {
+          "q": "Discount received is…",
+          "options": [
+            "an asset",
+            "a liability",
+            "income",
+            "an expense"
+          ],
+          "answer": 2,
+          "hint": "Gain.",
+          "explain": "Income."
+        },
+        {
+          "q": "Paying a supplier ₦4,750 for a ₦5,000 debt gives discount received of…",
+          "options": [
+            "₦9,750",
+            "₦250",
+            "₦4,750",
+            "₦5,000"
+          ],
+          "answer": 1,
+          "hint": "Difference.",
+          "explain": "₦250."
+        },
+        {
+          "q": "Discount columns are…",
+          "options": [
+            "totalled, not balanced",
+            "balanced daily",
+            "ignored",
+            "posted to the sales day book"
+          ],
+          "answer": 0,
+          "hint": "Memo.",
+          "explain": "Totalled."
+        }
+      ]
+    },
+    {
+      "code": "bank-reconciliation-statement",
+      "title": "Bank reconciliation statement",
+      "summary": "Reconcile the cash book with the bank statement.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The cash book and bank statement rarely agree on a given date; reconciliation explains the difference.",
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": [
+              "Unpresented cheques, uncredited (outstanding) lodgements, bank charges, direct debits/standing orders, direct credits, dishonoured cheques, interest and errors."
+            ]
+          },
+          {
+            "heading": "Procedure",
+            "body": [
+              "First update the cash book for items only the bank knows (charges, direct credits). Then reconcile: adjusted cash book balance + unpresented cheques − uncredited lodgements = bank statement balance."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Cash book balance ₦50,000; unpresented cheques ₦8,000; uncredited lodgements ₦3,000. Find the bank statement balance.",
+          "steps": [
+            "Add unpresented cheques: 58,000.",
+            "Subtract uncredited lodgements: 55,000."
+          ],
+          "answer": "₦55,000"
+        },
+        "key_points": [
+          "Update the cash book first.",
+          "Add unpresented cheques.",
+          "Deduct uncredited lodgements."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cheques issued but not yet presented to the bank are…",
+          "options": [
+            "lodgements",
+            "unpresented cheques",
+            "dishonoured cheques",
+            "direct debits"
+          ],
+          "answer": 1,
+          "hint": "Not cleared.",
+          "explain": "Unpresented cheques."
+        },
+        {
+          "q": "Bank charges must be recorded in the…",
+          "options": [
+            "cash book",
+            "sales day book",
+            "trial balance only",
+            "purchases book"
+          ],
+          "answer": 0,
+          "hint": "Update.",
+          "explain": "Cash book."
+        },
+        {
+          "q": "A customer's cheque returned unpaid is…",
+          "options": [
+            "unpresented",
+            "credited",
+            "contra",
+            "dishonoured"
+          ],
+          "answer": 3,
+          "hint": "Bounced.",
+          "explain": "Dishonoured."
+        },
+        {
+          "q": "Deposits made but not yet on the bank statement are…",
+          "options": [
+            "bank charges",
+            "standing orders",
+            "uncredited lodgements",
+            "unpresented cheques"
+          ],
+          "answer": 2,
+          "hint": "Timing.",
+          "explain": "Uncredited lodgements."
+        },
+        {
+          "q": "Payments the bank makes on your instruction regularly are…",
+          "options": [
+            "discounts",
+            "standing orders",
+            "lodgements",
+            "drawings"
+          ],
+          "answer": 1,
+          "hint": "Regular.",
+          "explain": "Standing orders."
+        }
+      ]
+    },
+    {
+      "code": "errors-and-suspense-accounts",
+      "title": "Errors and suspense accounts",
+      "summary": "Identify errors that do and do not affect the trial balance and correct them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Some errors leave the trial balance in agreement; others cause a difference placed in a suspense account.",
+        "sections": [
+          {
+            "heading": "Errors not revealed",
+            "body": [
+              "Omission, commission (wrong personal account), principle (wrong class of account), original entry, complete reversal, compensating errors."
+            ]
+          },
+          {
+            "heading": "Errors revealed and suspense",
+            "body": [
+              "Single-sided entries, wrong amounts on one side, casting errors. The difference goes to a suspense account and is cleared by journal entries once errors are found."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A purchase of a van was debited to the purchases account. What type of error is this?",
+          "steps": [
+            "A capital item was treated as revenue.",
+            "Error of principle."
+          ],
+          "answer": "Error of principle"
+        },
+        "key_points": [
+          "Six errors don't affect the trial balance.",
+          "Suspense holds the difference.",
+          "Correct with journal entries."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Recording a transaction in the wrong customer's account is an error of…",
+          "options": [
+            "commission",
+            "principle",
+            "omission",
+            "reversal"
+          ],
+          "answer": 0,
+          "hint": "Same class.",
+          "explain": "Commission."
+        },
+        {
+          "q": "Omitting a transaction completely is an error of…",
+          "options": [
+            "commission",
+            "principle",
+            "original entry",
+            "omission"
+          ],
+          "answer": 3,
+          "hint": "Missing.",
+          "explain": "Omission."
+        },
+        {
+          "q": "A trial balance difference is placed in a…",
+          "options": [
+            "drawings account",
+            "sales account",
+            "suspense account",
+            "capital account"
+          ],
+          "answer": 2,
+          "hint": "Temporary.",
+          "explain": "Suspense account."
+        },
+        {
+          "q": "Two errors that cancel each other are…",
+          "options": [
+            "reversals",
+            "compensating errors",
+            "errors of principle",
+            "casting errors"
+          ],
+          "answer": 1,
+          "hint": "Offset.",
+          "explain": "Compensating."
+        },
+        {
+          "q": "Debiting the account that should be credited and vice versa is…",
+          "options": [
+            "complete reversal",
+            "omission",
+            "commission",
+            "principle"
+          ],
+          "answer": 0,
+          "hint": "Swapped.",
+          "explain": "Complete reversal."
+        }
+      ]
+    },
+    {
+      "code": "depreciation-of-fixed-assets",
+      "title": "Depreciation of fixed assets",
+      "summary": "Calculate depreciation by straight-line and reducing balance methods and record disposals.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Depreciation spreads the cost of a fixed asset over its useful life.",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "Straight line: (cost − residual value) ÷ useful life. Reducing balance: a fixed percentage of the net book value each year. Others: revaluation, sum-of-years' digits."
+            ]
+          },
+          {
+            "heading": "Recording and disposal",
+            "body": [
+              "Debit depreciation (expense), credit provision for depreciation. On disposal, transfer cost and accumulated depreciation to a disposal account; the balance is profit or loss on disposal."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A machine costs ₦500,000 with residual value ₦50,000 and a 5-year life. Annual straight-line depreciation?",
+          "steps": [
+            "(500,000 − 50,000) ÷ 5.",
+            "= 90,000."
+          ],
+          "answer": "₦90,000 per year"
+        },
+        "key_points": [
+          "Straight line: equal amounts.",
+          "Reducing balance: % of NBV.",
+          "Disposal account gives profit/loss."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cost ₦200,000, no residual, 4 years straight line. Annual depreciation:",
+          "options": [
+            "₦50,000",
+            "₦40,000",
+            "₦80,000",
+            "₦200,000"
+          ],
+          "answer": 0,
+          "hint": "Divide.",
+          "explain": "₦50,000."
+        },
+        {
+          "q": "Reducing balance 20% on ₦100,000. Year 1 depreciation:",
+          "options": [
+            "₦80,000",
+            "₦100,000",
+            "₦10,000",
+            "₦20,000"
+          ],
+          "answer": 3,
+          "hint": "20%.",
+          "explain": "₦20,000."
+        },
+        {
+          "q": "Year 2 depreciation (same asset):",
+          "options": [
+            "₦4,000",
+            "₦80,000",
+            "₦16,000",
+            "₦20,000"
+          ],
+          "answer": 2,
+          "hint": "20% of 80,000.",
+          "explain": "₦16,000."
+        },
+        {
+          "q": "Cost minus accumulated depreciation is the…",
+          "options": [
+            "replacement cost",
+            "net book value",
+            "residual value",
+            "market value"
+          ],
+          "answer": 1,
+          "hint": "Carrying amount.",
+          "explain": "Net book value."
+        },
+        {
+          "q": "Depreciation is an…",
+          "options": [
+            "expense",
+            "income",
+            "asset",
+            "liability"
+          ],
+          "answer": 0,
+          "hint": "Profit and loss.",
+          "explain": "Expense."
+        }
+      ]
+    },
+    {
+      "code": "accruals-and-prepayments",
+      "title": "Accruals and prepayments",
+      "summary": "Adjust final accounts for accrued and prepaid expenses and income.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The accruals concept matches income and expenses to the period they relate to.",
+        "sections": [
+          {
+            "heading": "Expenses",
+            "body": [
+              "Accrued expense (owing at year end) is added to the expense and shown as a current liability. Prepaid expense (paid in advance) is deducted from the expense and shown as a current asset."
+            ]
+          },
+          {
+            "heading": "Income",
+            "body": [
+              "Income accrued (earned but not received) is added and shown as a current asset; income received in advance is deducted and shown as a current liability."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Rent paid ₦110,000; ₦10,000 relates to next year. Find the rent charged to profit and loss.",
+          "steps": [
+            "₦10,000 is prepaid.",
+            "110,000 − 10,000."
+          ],
+          "answer": "₦100,000 (₦10,000 prepayment as current asset)"
+        },
+        "key_points": [
+          "Accrued expense: add, liability.",
+          "Prepaid expense: deduct, asset.",
+          "Match to the period."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Electricity owing at year end is…",
+          "options": [
+            "an accrued expense",
+            "a prepayment",
+            "income in advance",
+            "capital"
+          ],
+          "answer": 0,
+          "hint": "Owing.",
+          "explain": "Accrued expense."
+        },
+        {
+          "q": "A prepaid expense appears in the balance sheet as a…",
+          "options": [
+            "current liability",
+            "fixed asset",
+            "capital",
+            "current asset"
+          ],
+          "answer": 3,
+          "hint": "Paid ahead.",
+          "explain": "Current asset."
+        },
+        {
+          "q": "Wages paid ₦90,000; ₦15,000 owing. Charge to P&L:",
+          "options": [
+            "₦90,000",
+            "₦15,000",
+            "₦105,000",
+            "₦75,000"
+          ],
+          "answer": 2,
+          "hint": "Add accrual.",
+          "explain": "₦105,000."
+        },
+        {
+          "q": "Rent received in advance is a…",
+          "options": [
+            "fixed asset",
+            "current liability",
+            "current asset",
+            "expense"
+          ],
+          "answer": 1,
+          "hint": "Owe service.",
+          "explain": "Current liability."
+        },
+        {
+          "q": "The concept behind these adjustments is…",
+          "options": [
+            "accruals (matching)",
+            "going concern",
+            "entity",
+            "money measurement"
+          ],
+          "answer": 0,
+          "hint": "Period.",
+          "explain": "Accruals."
+        }
+      ]
+    },
+    {
+      "code": "bad-debts-and-provision-for-doubtful-debts",
+      "title": "Bad debts and provision for doubtful debts",
+      "summary": "Write off bad debts and create provisions for doubtful debts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Some customers never pay; prudence requires providing for likely losses.",
+        "sections": [
+          {
+            "heading": "Bad debts",
+            "body": [
+              "Write off: debit bad debts (expense), credit the debtor. Bad debts recovered: reinstate the debt and record the cash."
+            ]
+          },
+          {
+            "heading": "Provision",
+            "body": [
+              "Provision for doubtful debts is a percentage of debtors after bad debts. Only the increase or decrease is charged or credited to profit and loss; debtors are shown net of the provision in the balance sheet."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Debtors ₦200,000 after bad debts; provision 5%. Find the provision.",
+          "steps": [
+            "5% of 200,000.",
+            "= 10,000."
+          ],
+          "answer": "₦10,000"
+        },
+        "key_points": [
+          "Bad debts are expenses.",
+          "Provision follows prudence.",
+          "Charge only changes in provision."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Writing off a bad debt: debit…",
+          "options": [
+            "sales",
+            "capital",
+            "bad debts account",
+            "debtor"
+          ],
+          "answer": 2,
+          "hint": "Expense.",
+          "explain": "Bad debts account."
+        },
+        {
+          "q": "Debtors ₦80,000, provision 10%. Provision =",
+          "options": [
+            "₦88,000",
+            "₦8,000",
+            "₦800",
+            "₦72,000"
+          ],
+          "answer": 1,
+          "hint": "10%.",
+          "explain": "₦8,000."
+        },
+        {
+          "q": "Provision rising from ₦5,000 to ₦7,000 charges P&L with…",
+          "options": [
+            "₦2,000",
+            "₦7,000",
+            "₦12,000",
+            "₦5,000"
+          ],
+          "answer": 0,
+          "hint": "Increase.",
+          "explain": "₦2,000."
+        },
+        {
+          "q": "In the balance sheet, debtors are shown…",
+          "options": [
+            "plus the provision",
+            "without adjustment",
+            "as liabilities",
+            "less the provision"
+          ],
+          "answer": 3,
+          "hint": "Net.",
+          "explain": "Less the provision."
+        },
+        {
+          "q": "Providing for doubtful debts follows the…",
+          "options": [
+            "entity concept",
+            "cost concept",
+            "prudence convention",
+            "consistency convention"
+          ],
+          "answer": 2,
+          "hint": "Caution.",
+          "explain": "Prudence."
+        }
+      ]
+    },
+    {
+      "code": "incomplete-records-and-single-entry",
+      "title": "Incomplete records and single entry",
+      "summary": "Prepare final accounts from incomplete records using statements of affairs.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Small traders often keep incomplete records; accountants reconstruct the figures.",
+        "sections": [
+          {
+            "heading": "Statement of affairs",
+            "body": [
+              "Capital = assets − liabilities at a date. Profit = closing capital − opening capital + drawings − capital introduced."
+            ]
+          },
+          {
+            "heading": "Reconstructing figures",
+            "body": [
+              "Use total debtors and creditors accounts to find credit sales and purchases; use cash summaries; use mark-up and margin to find missing sales or cost of sales."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Opening capital ₦300,000; closing capital ₦380,000; drawings ₦50,000. Find profit.",
+          "steps": [
+            "Profit = 380,000 − 300,000 + 50,000.",
+            "= 130,000."
+          ],
+          "answer": "₦130,000"
+        },
+        "key_points": [
+          "Capital = assets − liabilities.",
+          "Profit from capital changes.",
+          "Use control accounts for missing figures."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A statement of affairs shows…",
+          "options": [
+            "sales for the year",
+            "cash flows",
+            "tax due",
+            "capital at a date"
+          ],
+          "answer": 3,
+          "hint": "Assets − liabilities.",
+          "explain": "Capital at a date."
+        },
+        {
+          "q": "Assets ₦500,000, liabilities ₦120,000. Capital =",
+          "options": [
+            "₦500,000",
+            "₦120,000",
+            "₦380,000",
+            "₦620,000"
+          ],
+          "answer": 2,
+          "hint": "Subtract.",
+          "explain": "₦380,000."
+        },
+        {
+          "q": "Profit = closing capital − opening capital + drawings − …",
+          "options": [
+            "creditors",
+            "capital introduced",
+            "sales",
+            "stock"
+          ],
+          "answer": 1,
+          "hint": "Remove injections.",
+          "explain": "Capital introduced."
+        },
+        {
+          "q": "Cost ₦100, mark-up 25%. Selling price =",
+          "options": [
+            "₦125",
+            "₦75",
+            "₦133",
+            "₦100"
+          ],
+          "answer": 0,
+          "hint": "On cost.",
+          "explain": "₦125."
+        },
+        {
+          "q": "Selling price ₦200, margin 20%. Gross profit =",
+          "options": [
+            "₦50",
+            "₦20",
+            "₦160",
+            "₦40"
+          ],
+          "answer": 3,
+          "hint": "On sales.",
+          "explain": "₦40."
+        }
+      ]
+    },
+    {
+      "code": "manufacturing-accounts",
+      "title": "Manufacturing accounts",
+      "summary": "Prepare manufacturing accounts showing prime cost and production cost.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Manufacturers calculate the cost of goods produced before the trading account.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "Direct materials (opening stock + purchases − closing stock) + direct labour + direct expenses = prime cost. Add factory overheads = factory cost. Adjust for work in progress = cost of production."
+            ]
+          },
+          {
+            "heading": "Transfer",
+            "body": [
+              "Cost of production goes to the trading account in place of purchases. Some firms add a factory profit (transfer at market value) with a provision for unrealised profit on stock."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Direct materials ₦400,000, direct labour ₦250,000, direct expenses ₦50,000. Find prime cost.",
+          "steps": [
+            "Prime cost = direct costs.",
+            "400 + 250 + 50 = 700 (thousand)."
+          ],
+          "answer": "₦700,000"
+        },
+        "key_points": [
+          "Prime cost = direct costs.",
+          "Add factory overheads.",
+          "Adjust work in progress."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Prime cost includes…",
+          "options": [
+            "selling costs",
+            "interest",
+            "direct materials, labour and expenses",
+            "office salaries"
+          ],
+          "answer": 2,
+          "hint": "Direct.",
+          "explain": "Direct costs."
+        },
+        {
+          "q": "Factory rent is a…",
+          "options": [
+            "prime cost",
+            "factory overhead",
+            "direct material",
+            "selling expense"
+          ],
+          "answer": 1,
+          "hint": "Indirect.",
+          "explain": "Factory overhead."
+        },
+        {
+          "q": "Partly finished goods are…",
+          "options": [
+            "work in progress",
+            "finished goods",
+            "raw materials only",
+            "fixed assets"
+          ],
+          "answer": 0,
+          "hint": "Unfinished.",
+          "explain": "Work in progress."
+        },
+        {
+          "q": "Prime cost ₦600,000 + overheads ₦150,000 =",
+          "options": [
+            "₦450,000",
+            "₦600,000",
+            "₦150,000",
+            "₦750,000"
+          ],
+          "answer": 3,
+          "hint": "Add.",
+          "explain": "₦750,000."
+        },
+        {
+          "q": "Cost of production is transferred to the…",
+          "options": [
+            "cash book",
+            "appropriation account",
+            "trading account",
+            "balance sheet"
+          ],
+          "answer": 2,
+          "hint": "Replaces purchases.",
+          "explain": "Trading account."
+        }
+      ]
+    },
+    {
+      "code": "departmental-and-branch-accounts",
+      "title": "Departmental and branch accounts",
+      "summary": "Prepare departmental trading accounts and simple branch accounts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Businesses with several departments or branches measure each one's performance.",
+        "sections": [
+          {
+            "heading": "Departmental accounts",
+            "body": [
+              "Columnar trading and profit and loss accounts, apportioning shared expenses on fair bases: rent by floor area, wages by staff numbers, advertising by sales."
+            ]
+          },
+          {
+            "heading": "Branch accounts",
+            "body": [
+              "Head office keeps branch stock, branch debtors and goods sent to branch accounts; goods may be invoiced at cost or selling price (with mark-up adjustment)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Rent ₦120,000 is shared between departments with floor areas 300 m² and 100 m². What does the larger department bear?",
+          "steps": [
+            "Ratio 3 : 1.",
+            "¾ × 120,000."
+          ],
+          "answer": "₦90,000"
+        },
+        "key_points": [
+          "Apportion on fair bases.",
+          "Rent by floor area.",
+          "Branch stock account tracks goods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Rent is usually apportioned by…",
+          "options": [
+            "floor area",
+            "sales",
+            "staff numbers",
+            "age"
+          ],
+          "answer": 0,
+          "hint": "Space.",
+          "explain": "Floor area."
+        },
+        {
+          "q": "Canteen costs are usually apportioned by…",
+          "options": [
+            "floor area",
+            "sales",
+            "machine hours",
+            "number of employees"
+          ],
+          "answer": 3,
+          "hint": "People.",
+          "explain": "Employees."
+        },
+        {
+          "q": "Rent ₦60,000; areas 200 m² and 400 m². Smaller department's share:",
+          "options": [
+            "₦30,000",
+            "₦60,000",
+            "₦20,000",
+            "₦40,000"
+          ],
+          "answer": 2,
+          "hint": "1/3.",
+          "explain": "₦20,000."
+        },
+        {
+          "q": "Goods sent from head office to a branch are recorded in the…",
+          "options": [
+            "drawings",
+            "goods sent to branch account",
+            "sales day book",
+            "capital account"
+          ],
+          "answer": 1,
+          "hint": "Transfer.",
+          "explain": "Goods sent to branch."
+        },
+        {
+          "q": "Departmental accounts help management to…",
+          "options": [
+            "compare department performance",
+            "avoid tax",
+            "skip audits",
+            "hide losses"
+          ],
+          "answer": 0,
+          "hint": "Evaluate.",
+          "explain": "Compare performance."
+        }
+      ]
+    },
+    {
+      "code": "non-profit-organisations",
+      "title": "Non-profit organisations",
+      "summary": "Prepare receipts and payments, income and expenditure accounts for clubs.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Clubs and societies exist for members, not profit, so they prepare different statements.",
+        "sections": [
+          {
+            "heading": "Statements",
+            "body": [
+              "Receipts and payments account: a summary cash book. Income and expenditure account: like profit and loss on an accruals basis, showing surplus or deficit. Accumulated fund replaces capital."
+            ]
+          },
+          {
+            "heading": "Special items",
+            "body": [
+              "Subscriptions (adjust for arrears and advance), life membership, entrance fees, donations, bar trading account."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A club's income exceeds expenditure by ₦30,000. What is this called?",
+          "steps": [
+            "Clubs do not make \"profit\".",
+            "It is a surplus."
+          ],
+          "answer": "A surplus (excess of income over expenditure)"
+        },
+        "key_points": [
+          "Receipts and payments = cash summary.",
+          "Income and expenditure = accruals.",
+          "Accumulated fund instead of capital."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A club's equivalent of capital is the…",
+          "options": [
+            "accumulated fund",
+            "share capital",
+            "drawings",
+            "goodwill"
+          ],
+          "answer": 0,
+          "hint": "Members.",
+          "explain": "Accumulated fund."
+        },
+        {
+          "q": "A summary of cash received and paid is the…",
+          "options": [
+            "income and expenditure account",
+            "balance sheet",
+            "trading account",
+            "receipts and payments account"
+          ],
+          "answer": 3,
+          "hint": "Cash.",
+          "explain": "Receipts and payments."
+        },
+        {
+          "q": "An excess of expenditure over income is a…",
+          "options": [
+            "profit",
+            "dividend",
+            "deficit",
+            "surplus"
+          ],
+          "answer": 2,
+          "hint": "Shortfall.",
+          "explain": "Deficit."
+        },
+        {
+          "q": "Subscriptions owed by members at year end are…",
+          "options": [
+            "life membership",
+            "subscriptions in arrears",
+            "in advance",
+            "donations"
+          ],
+          "answer": 1,
+          "hint": "Owing.",
+          "explain": "In arrears."
+        },
+        {
+          "q": "A club bar's profit is found in the…",
+          "options": [
+            "bar trading account",
+            "receipts and payments",
+            "accumulated fund",
+            "cash book only"
+          ],
+          "answer": 0,
+          "hint": "Trading.",
+          "explain": "Bar trading account."
+        }
+      ]
+    },
+    {
+      "code": "company-accounts-and-share-capital",
+      "title": "Company accounts and share capital",
+      "summary": "Explain types of shares, debentures and prepare company final accounts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Limited companies raise capital by issuing shares and debentures.",
+        "sections": [
+          {
+            "heading": "Capital",
+            "body": [
+              "Authorised, issued, called-up and paid-up capital. Ordinary shares (variable dividend, voting rights), preference shares (fixed dividend, priority). Debentures are loans with fixed interest. Share premium arises when shares are issued above nominal value."
+            ]
+          },
+          {
+            "heading": "Final accounts",
+            "body": [
+              "Income statement, appropriation (tax, dividends, transfers to reserves), statement of financial position showing equity (share capital and reserves) and liabilities. Governed by CAMA 2020 and IFRS."
+            ]
+          }
+        ],
+        "example": {
+          "question": "100,000 shares of ₦1 are issued at ₦1.50. Find the share premium.",
+          "steps": [
+            "Premium per share = ₦0.50.",
+            "100,000 × 0.50."
+          ],
+          "answer": "₦50,000"
+        },
+        "key_points": [
+          "Ordinary vs preference shares.",
+          "Debentures are loans.",
+          "Share premium is a reserve."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Shareholders with fixed dividends and priority hold…",
+          "options": [
+            "debentures",
+            "bonds only",
+            "preference shares",
+            "ordinary shares"
+          ],
+          "answer": 2,
+          "hint": "Priority.",
+          "explain": "Preference shares."
+        },
+        {
+          "q": "Debenture holders receive…",
+          "options": [
+            "bonus shares",
+            "interest",
+            "dividends",
+            "votes"
+          ],
+          "answer": 1,
+          "hint": "Lenders.",
+          "explain": "Interest."
+        },
+        {
+          "q": "Issuing ₦1 shares at ₦1.20 creates…",
+          "options": [
+            "share premium",
+            "a discount",
+            "goodwill",
+            "a bad debt"
+          ],
+          "answer": 0,
+          "hint": "Above nominal.",
+          "explain": "Share premium."
+        },
+        {
+          "q": "The maximum capital a company may issue is the…",
+          "options": [
+            "paid-up capital",
+            "called-up capital",
+            "working capital",
+            "authorised capital"
+          ],
+          "answer": 3,
+          "hint": "Limit.",
+          "explain": "Authorised capital."
+        },
+        {
+          "q": "Nigerian company law is…",
+          "options": [
+            "the Electoral Act",
+            "NHIS Act",
+            "CAMA 2020",
+            "the Land Use Act"
+          ],
+          "answer": 2,
+          "hint": "Companies.",
+          "explain": "CAMA 2020."
+        }
+      ]
+    },
+    {
+      "code": "interpretation-of-accounts-ratios",
+      "title": "Interpretation of accounts: ratios",
+      "summary": "Calculate and interpret profitability, liquidity and efficiency ratios.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Ratios help users judge a business's performance and position.",
+        "sections": [
+          {
+            "heading": "Profitability and liquidity",
+            "body": [
+              "Gross profit margin = GP/sales × 100; net profit margin; return on capital employed (ROCE). Current ratio = current assets/current liabilities (ideal about 2:1); quick (acid test) ratio excludes stock (about 1:1)."
+            ]
+          },
+          {
+            "heading": "Efficiency",
+            "body": [
+              "Stock turnover = cost of sales/average stock. Debtors collection period = debtors/credit sales × 365. Creditors payment period similarly."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Current assets ₦300,000; current liabilities ₦150,000. Find the current ratio.",
+          "steps": [
+            "300,000 ÷ 150,000.",
+            "= 2."
+          ],
+          "answer": "2 : 1"
+        },
+        "key_points": [
+          "Profitability, liquidity, efficiency.",
+          "Current ratio ≈ 2:1.",
+          "Acid test excludes stock."
+        ]
+      },
+      "practice": [
+        {
+          "q": "GP ₦50,000, sales ₦200,000. GP margin =",
+          "options": [
+            "20%",
+            "25%",
+            "40%",
+            "4%"
+          ],
+          "answer": 1,
+          "hint": "GP/sales.",
+          "explain": "25%."
+        },
+        {
+          "q": "The acid test ratio excludes…",
+          "options": [
+            "stock",
+            "cash",
+            "debtors",
+            "creditors"
+          ],
+          "answer": 0,
+          "hint": "Least liquid.",
+          "explain": "Stock."
+        },
+        {
+          "q": "Cost of sales ₦120,000, average stock ₦20,000. Stock turnover =",
+          "options": [
+            "0.17 times",
+            "100 times",
+            "140 times",
+            "6 times"
+          ],
+          "answer": 3,
+          "hint": "Divide.",
+          "explain": "6 times."
+        },
+        {
+          "q": "ROCE measures…",
+          "options": [
+            "stock levels",
+            "cash only",
+            "profitability of capital",
+            "liquidity"
+          ],
+          "answer": 2,
+          "hint": "Return.",
+          "explain": "Profitability."
+        },
+        {
+          "q": "A current ratio below 1 suggests…",
+          "options": [
+            "no debts",
+            "liquidity problems",
+            "excellent liquidity",
+            "high profit"
+          ],
+          "answer": 1,
+          "hint": "Can't pay.",
+          "explain": "Liquidity problems."
+        }
+      ]
+    },
+    {
+      "code": "cash-flow-statements",
+      "title": "Cash flow statements",
+      "summary": "Prepare simple cash flow statements from operating, investing and financing activities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Profit is not the same as cash; the cash flow statement explains changes in cash.",
+        "sections": [
+          {
+            "heading": "Sections",
+            "body": [
+              "Operating activities (profit adjusted for depreciation and working capital changes), investing activities (buying and selling fixed assets), financing activities (shares, loans, dividends)."
+            ]
+          },
+          {
+            "heading": "Indirect method",
+            "body": [
+              "Start with operating profit, add back depreciation (non-cash), subtract increase in stock and debtors, add increase in creditors."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Operating profit ₦100,000; depreciation ₦20,000; increase in debtors ₦15,000. Find operating cash flow.",
+          "steps": [
+            "100,000 + 20,000 − 15,000.",
+            "= 105,000."
+          ],
+          "answer": "₦105,000"
+        },
+        "key_points": [
+          "Three sections.",
+          "Add back depreciation.",
+          "Working capital changes affect cash."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Depreciation is added back because it is…",
+          "options": [
+            "a non-cash expense",
+            "cash income",
+            "a liability",
+            "a sale"
+          ],
+          "answer": 0,
+          "hint": "No cash moves.",
+          "explain": "Non-cash."
+        },
+        {
+          "q": "Buying a vehicle appears under…",
+          "options": [
+            "operating activities",
+            "financing activities",
+            "none",
+            "investing activities"
+          ],
+          "answer": 3,
+          "hint": "Fixed assets.",
+          "explain": "Investing."
+        },
+        {
+          "q": "Issuing shares appears under…",
+          "options": [
+            "operating activities",
+            "none",
+            "financing activities",
+            "investing activities"
+          ],
+          "answer": 2,
+          "hint": "Capital.",
+          "explain": "Financing."
+        },
+        {
+          "q": "An increase in stock ___ cash flow.",
+          "options": [
+            "doubles",
+            "reduces",
+            "increases",
+            "does not affect"
+          ],
+          "answer": 1,
+          "hint": "Cash tied up.",
+          "explain": "Reduces."
+        },
+        {
+          "q": "An increase in creditors ___ cash flow.",
+          "options": [
+            "increases",
+            "reduces",
+            "does not affect",
+            "halves"
+          ],
+          "answer": 0,
+          "hint": "Paid later.",
+          "explain": "Increases."
+        }
+      ]
+    },
+    {
+      "code": "joint-ventures-and-consignment",
+      "title": "Joint ventures and consignment",
+      "summary": "Record joint venture and consignment transactions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Some trading is done jointly or through agents.",
+        "sections": [
+          {
+            "heading": "Joint ventures",
+            "body": [
+              "Two or more parties combine for a single project without forming a partnership. Each records its own transactions; a memorandum joint venture account finds the profit, shared in an agreed ratio."
+            ]
+          },
+          {
+            "heading": "Consignment",
+            "body": [
+              "The consignor sends goods to a consignee (agent) who sells them for a commission. The consignee sends an account sales; the consignor prepares a consignment account to find profit. Unsold stock is valued at cost plus proportionate expenses."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An agent sells consigned goods for ₦500,000 at 5% commission. What is the commission?",
+          "steps": [
+            "5% of 500,000.",
+            "= 25,000."
+          ],
+          "answer": "₦25,000"
+        },
+        "key_points": [
+          "Joint ventures are temporary.",
+          "Consignee earns commission.",
+          "Account sales reports sales."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The owner who sends goods on consignment is the…",
+          "options": [
+            "agent",
+            "customer",
+            "consignor",
+            "consignee"
+          ],
+          "answer": 2,
+          "hint": "Sender.",
+          "explain": "Consignor."
+        },
+        {
+          "q": "The agent who sells consigned goods is the…",
+          "options": [
+            "creditor",
+            "consignee",
+            "consignor",
+            "shareholder"
+          ],
+          "answer": 1,
+          "hint": "Receiver.",
+          "explain": "Consignee."
+        },
+        {
+          "q": "The statement the agent sends is the…",
+          "options": [
+            "account sales",
+            "invoice",
+            "proforma",
+            "debit note"
+          ],
+          "answer": 0,
+          "hint": "Report.",
+          "explain": "Account sales."
+        },
+        {
+          "q": "A joint venture is…",
+          "options": [
+            "a permanent company",
+            "a bank loan",
+            "a co-operative",
+            "a temporary partnership for one project"
+          ],
+          "answer": 3,
+          "hint": "Short-term.",
+          "explain": "Temporary partnership."
+        },
+        {
+          "q": "Sales ₦200,000 at 3% commission:",
+          "options": [
+            "₦60,000",
+            "₦3,000",
+            "₦6,000",
+            "₦600"
+          ],
+          "answer": 2,
+          "hint": "3%.",
+          "explain": "₦6,000."
+        }
+      ]
+    },
+    {
+      "code": "stock-valuation",
+      "title": "Stock valuation",
+      "summary": "Value stock using FIFO, LIFO and weighted average cost.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Closing stock value affects cost of sales and profit.",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "FIFO (first in, first out) — closing stock at latest prices. LIFO (last in, first out — not allowed under IFRS). Weighted average cost — recalculated after each purchase. Rule: lower of cost and net realisable value."
+            ]
+          },
+          {
+            "heading": "Effect on profit",
+            "body": [
+              "When prices rise, FIFO gives higher closing stock and higher profit than weighted average. Stock records use stores ledger cards."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Bought 10 units at ₦100 then 10 at ₦120; sold 12. Closing stock under FIFO?",
+          "steps": [
+            "The first 10 and 2 of the second batch are sold.",
+            "8 units remain at ₦120 = ₦960."
+          ],
+          "answer": "₦960"
+        },
+        "key_points": [
+          "FIFO: oldest out first.",
+          "Lower of cost and NRV.",
+          "Method affects profit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Under FIFO, closing stock is valued at…",
+          "options": [
+            "oldest prices",
+            "average prices",
+            "zero",
+            "latest prices"
+          ],
+          "answer": 3,
+          "hint": "Newest left.",
+          "explain": "Latest prices."
+        },
+        {
+          "q": "Stock is valued at the lower of cost and…",
+          "options": [
+            "market share",
+            "selling price plus VAT",
+            "net realisable value",
+            "replacement cost always"
+          ],
+          "answer": 2,
+          "hint": "Prudence.",
+          "explain": "Net realisable value."
+        },
+        {
+          "q": "LIFO is not permitted under…",
+          "options": [
+            "tax rules only",
+            "IFRS",
+            "CAMA",
+            "any law"
+          ],
+          "answer": 1,
+          "hint": "Standards.",
+          "explain": "IFRS."
+        },
+        {
+          "q": "5 units at ₦10 and 5 at ₦20. Weighted average cost per unit:",
+          "options": [
+            "₦15",
+            "₦10",
+            "₦20",
+            "₦30"
+          ],
+          "answer": 0,
+          "hint": "Average.",
+          "explain": "₦15."
+        },
+        {
+          "q": "Records of stock movements are kept on…",
+          "options": [
+            "payslips",
+            "receipts",
+            "share certificates",
+            "stores ledger cards"
+          ],
+          "answer": 3,
+          "hint": "Stores.",
+          "explain": "Stores ledger cards."
+        }
+      ]
+    },
+    {
+      "code": "public-sector-budgeting-and-audit",
+      "title": "Public sector budgeting and audit",
+      "summary": "Explain government budgets, the Consolidated Revenue Fund and public audit.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Government finances follow constitutional rules for spending and accountability.",
+        "sections": [
+          {
+            "heading": "Budgets and funds",
+            "body": [
+              "Annual Appropriation Act authorises spending. Consolidated Revenue Fund receives revenues; Contingencies Fund for emergencies; Development Fund for capital projects. Treasury Single Account (TSA) consolidates government cash."
+            ]
+          },
+          {
+            "heading": "Control and audit",
+            "body": [
+              "Accountant-General keeps accounts; Auditor-General audits and reports to the National Assembly; Public Accounts Committee reviews. Financial Regulations and the Fiscal Responsibility Act guide spending; IPSAS standards apply."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which officer audits federal government accounts?",
+          "steps": [
+            "Independent audit is required.",
+            "The Auditor-General for the Federation."
+          ],
+          "answer": "The Auditor-General for the Federation"
+        },
+        "key_points": [
+          "Appropriation Act authorises spending.",
+          "TSA consolidates cash.",
+          "Auditor-General reports to the legislature."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The main fund receiving federal revenue is the…",
+          "options": [
+            "sinking fund",
+            "Consolidated Revenue Fund",
+            "Contingencies Fund",
+            "pension fund"
+          ],
+          "answer": 1,
+          "hint": "All revenue.",
+          "explain": "Consolidated Revenue Fund."
+        },
+        {
+          "q": "TSA stands for…",
+          "options": [
+            "Treasury Single Account",
+            "Total Sales Account",
+            "Tax Savings Account",
+            "Trust Settlement Account"
+          ],
+          "answer": 0,
+          "hint": "Cash management.",
+          "explain": "Treasury Single Account."
+        },
+        {
+          "q": "Government accounts are audited by the…",
+          "options": [
+            "Accountant-General",
+            "CBN Governor",
+            "Minister of Finance",
+            "Auditor-General"
+          ],
+          "answer": 3,
+          "hint": "Independent.",
+          "explain": "Auditor-General."
+        },
+        {
+          "q": "The law authorising yearly spending is the…",
+          "options": [
+            "Companies Act",
+            "Land Use Act",
+            "Appropriation Act",
+            "Electoral Act"
+          ],
+          "answer": 2,
+          "hint": "Budget.",
+          "explain": "Appropriation Act."
+        },
+        {
+          "q": "Public sector accounting standards are…",
+          "options": [
+            "ISO 9001",
+            "IPSAS",
+            "IFRS for SMEs only",
+            "GAAP-US"
+          ],
+          "answer": 1,
+          "hint": "Public.",
+          "explain": "IPSAS."
+        }
+      ]
     }
   ]
 }

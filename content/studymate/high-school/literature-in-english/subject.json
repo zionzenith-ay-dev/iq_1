@@ -619,6 +619,1770 @@
           "explain": "Identify exactly what is asked."
         }
       ]
+    },
+    {
+      "code": "elements-of-prose-fiction",
+      "title": "Elements of prose fiction",
+      "summary": "Identify plot, setting, characterisation, point of view and theme in prose.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Prose fiction tells an imagined story in continuous writing.",
+        "sections": [
+          {
+            "heading": "Elements",
+            "body": [
+              "Plot (sequence of events: exposition, conflict, rising action, climax, falling action, resolution), setting (time and place), characters, point of view, theme, language and style."
+            ]
+          },
+          {
+            "heading": "Point of view",
+            "body": [
+              "First person (\"I\" — limited, intimate), third person limited (one character's thoughts), third person omniscient (all-knowing narrator), second person (rare). Unreliable narrators may mislead readers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A narrator knows the thoughts of every character. What point of view is this?",
+          "steps": [
+            "The narrator is outside the story.",
+            "Knowing all thoughts means omniscient."
+          ],
+          "answer": "Third-person omniscient"
+        },
+        "key_points": [
+          "Plot has a structure.",
+          "Setting is time and place.",
+          "Identify the point of view."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The turning point of a plot is the…",
+          "options": [
+            "setting",
+            "climax",
+            "exposition",
+            "resolution"
+          ],
+          "answer": 1,
+          "hint": "Peak.",
+          "explain": "Climax."
+        },
+        {
+          "q": "A story told with \"I\" uses…",
+          "options": [
+            "first-person narration",
+            "omniscient narration",
+            "third-person limited",
+            "dramatic monologue"
+          ],
+          "answer": 0,
+          "hint": "Pronoun.",
+          "explain": "First person."
+        },
+        {
+          "q": "Where and when a story happens is its…",
+          "options": [
+            "plot",
+            "theme",
+            "diction",
+            "setting"
+          ],
+          "answer": 3,
+          "hint": "Time and place.",
+          "explain": "Setting."
+        },
+        {
+          "q": "The central idea of a work is its…",
+          "options": [
+            "setting",
+            "climax",
+            "theme",
+            "plot"
+          ],
+          "answer": 2,
+          "hint": "Message.",
+          "explain": "Theme."
+        },
+        {
+          "q": "The opening part introducing characters and setting is the…",
+          "options": [
+            "falling action",
+            "exposition",
+            "climax",
+            "denouement"
+          ],
+          "answer": 1,
+          "hint": "Introduction.",
+          "explain": "Exposition."
+        }
+      ]
+    },
+    {
+      "code": "characterisation",
+      "title": "Characterisation",
+      "summary": "Analyse how writers create and develop characters.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Characterisation is the way an author presents characters.",
+        "sections": [
+          {
+            "heading": "Types of character",
+            "body": [
+              "Protagonist (main character), antagonist (opposes the protagonist), round (complex) vs flat (one-dimensional), dynamic (changes) vs static, foil (contrasts another character), stock characters."
+            ]
+          },
+          {
+            "heading": "Methods",
+            "body": [
+              "Direct (the narrator tells us), indirect (through speech, actions, thoughts, others' reactions, appearance, names). Always support claims about characters with evidence."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A character who stays exactly the same throughout a novel is called what?",
+          "steps": [
+            "Characters may or may not change.",
+            "One who does not change is static."
+          ],
+          "answer": "A static character"
+        },
+        "key_points": [
+          "Protagonist vs antagonist.",
+          "Round vs flat; dynamic vs static.",
+          "Indirect characterisation through actions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The character who opposes the hero is the…",
+          "options": [
+            "antagonist",
+            "protagonist",
+            "narrator",
+            "chorus"
+          ],
+          "answer": 0,
+          "hint": "Opponent.",
+          "explain": "Antagonist."
+        },
+        {
+          "q": "A complex, many-sided character is…",
+          "options": [
+            "flat",
+            "stock",
+            "static",
+            "round"
+          ],
+          "answer": 3,
+          "hint": "Depth.",
+          "explain": "Round."
+        },
+        {
+          "q": "A character who contrasts with another to highlight their qualities is a…",
+          "options": [
+            "villain only",
+            "chorus",
+            "foil",
+            "narrator"
+          ],
+          "answer": 2,
+          "hint": "Contrast.",
+          "explain": "Foil."
+        },
+        {
+          "q": "Showing character through actions is…",
+          "options": [
+            "setting",
+            "indirect characterisation",
+            "direct characterisation",
+            "plot"
+          ],
+          "answer": 1,
+          "hint": "Show.",
+          "explain": "Indirect."
+        },
+        {
+          "q": "A character who changes during the story is…",
+          "options": [
+            "dynamic",
+            "static",
+            "flat",
+            "stock"
+          ],
+          "answer": 0,
+          "hint": "Change.",
+          "explain": "Dynamic."
+        }
+      ]
+    },
+    {
+      "code": "narrative-techniques",
+      "title": "Narrative techniques",
+      "summary": "Recognise flashback, foreshadowing, stream of consciousness, epistolary and frame narratives.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Writers use techniques to control how the story is told.",
+        "sections": [
+          {
+            "heading": "Techniques",
+            "body": [
+              "Flashback (return to earlier events), foreshadowing (hints of what is to come), suspense, stream of consciousness (flow of a character's thoughts), in medias res (start in the middle), frame narrative (story within a story), epistolary (told through letters — e.g. Mariama Bâ's So Long a Letter)."
+            ]
+          },
+          {
+            "heading": "Effect",
+            "body": [
+              "Ask why the writer uses the technique: to create suspense, reveal character, show cause and effect, or deepen themes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A novel written as a series of letters uses which technique?",
+          "steps": [
+            "Letters form the narrative.",
+            "That is the epistolary form."
+          ],
+          "answer": "Epistolary technique"
+        },
+        "key_points": [
+          "Flashback goes back.",
+          "Foreshadowing hints ahead.",
+          "Always explain the effect."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A hint about future events is…",
+          "options": [
+            "foreshadowing",
+            "flashback",
+            "denouement",
+            "catharsis"
+          ],
+          "answer": 0,
+          "hint": "Hint.",
+          "explain": "Foreshadowing."
+        },
+        {
+          "q": "Starting a story in the middle of the action is…",
+          "options": [
+            "epistolary",
+            "flashback",
+            "prologue",
+            "in medias res"
+          ],
+          "answer": 3,
+          "hint": "Latin.",
+          "explain": "In medias res."
+        },
+        {
+          "q": "Presenting a character's continuous flow of thoughts is…",
+          "options": [
+            "soliloquy",
+            "aside",
+            "stream of consciousness",
+            "dialogue"
+          ],
+          "answer": 2,
+          "hint": "Thoughts.",
+          "explain": "Stream of consciousness."
+        },
+        {
+          "q": "A story within a story is a…",
+          "options": [
+            "parody",
+            "frame narrative",
+            "flashback",
+            "satire"
+          ],
+          "answer": 1,
+          "hint": "Frame.",
+          "explain": "Frame narrative."
+        },
+        {
+          "q": "So Long a Letter is an example of…",
+          "options": [
+            "an epistolary novel",
+            "a play",
+            "an epic poem",
+            "a ballad"
+          ],
+          "answer": 0,
+          "hint": "Letters.",
+          "explain": "An epistolary novel."
+        }
+      ]
+    },
+    {
+      "code": "types-of-prose-and-the-african-novel",
+      "title": "Types of prose and the African novel",
+      "summary": "Classify prose forms and describe key concerns of African prose.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Prose takes many forms and African writers have shaped modern world literature.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Novel, novella, short story, fable, allegory, autobiography, biography, picaresque novel, science fiction, historical fiction, satire."
+            ]
+          },
+          {
+            "heading": "African prose",
+            "body": [
+              "Concerns: culture conflict, colonialism, post-independence disillusionment, corruption, gender, identity. Examples: Chinua Achebe's Things Fall Apart (1958) on colonial disruption of Igbo society; writers such as Ngũgĩ wa Thiong'o, Buchi Emecheta and Chimamanda Ngozi Adichie."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What major theme does Things Fall Apart explore?",
+          "steps": [
+            "The novel is set as missionaries arrive in Umuofia.",
+            "It shows the clash of traditional and colonial cultures."
+          ],
+          "answer": "The clash between Igbo tradition and colonial/missionary influence"
+        },
+        "key_points": [
+          "Many prose forms.",
+          "African prose explores colonialism and identity.",
+          "Achebe's Things Fall Apart is a landmark."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A short novel is a…",
+          "options": [
+            "novella",
+            "epic",
+            "sonnet",
+            "ballad"
+          ],
+          "answer": 0,
+          "hint": "Length.",
+          "explain": "Novella."
+        },
+        {
+          "q": "A story where characters stand for ideas is an…",
+          "options": [
+            "autobiography",
+            "elegy",
+            "ode",
+            "allegory"
+          ],
+          "answer": 3,
+          "hint": "Symbolic.",
+          "explain": "Allegory."
+        },
+        {
+          "q": "Things Fall Apart was written by…",
+          "options": [
+            "Ola Rotimi",
+            "Ngũgĩ wa Thiong'o",
+            "Chinua Achebe",
+            "Wole Soyinka"
+          ],
+          "answer": 2,
+          "hint": "Nigerian.",
+          "explain": "Chinua Achebe."
+        },
+        {
+          "q": "A person's account of their own life is an…",
+          "options": [
+            "epic",
+            "autobiography",
+            "biography",
+            "allegory"
+          ],
+          "answer": 1,
+          "hint": "Self.",
+          "explain": "Autobiography."
+        },
+        {
+          "q": "A novel following a roguish hero through adventures is…",
+          "options": [
+            "picaresque",
+            "epistolary",
+            "allegorical",
+            "gothic only"
+          ],
+          "answer": 0,
+          "hint": "Rogue.",
+          "explain": "Picaresque."
+        }
+      ]
+    },
+    {
+      "code": "elements-of-drama",
+      "title": "Elements of drama",
+      "summary": "Identify the features of drama: dialogue, stage directions, acts and scenes, conflict and audience.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Drama is literature written to be performed.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Dialogue, stage directions, acts and scenes, characters (dramatis personae), conflict, plot, setting, props, costume, lighting, audience."
+            ]
+          },
+          {
+            "heading": "Structure",
+            "body": [
+              "Freytag's pyramid: exposition, rising action, climax, falling action, denouement. Prologue and epilogue may frame the play."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What are stage directions?",
+          "steps": [
+            "They are not spoken by actors.",
+            "They tell actors and directors about movement, setting and tone."
+          ],
+          "answer": "Instructions about action, setting and delivery, usually in italics or brackets"
+        },
+        "key_points": [
+          "Drama is meant to be performed.",
+          "Acts divide into scenes.",
+          "Stage directions guide performance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The list of characters in a play is the…",
+          "options": [
+            "chorus",
+            "dramatis personae",
+            "prologue",
+            "epilogue"
+          ],
+          "answer": 1,
+          "hint": "Cast.",
+          "explain": "Dramatis personae."
+        },
+        {
+          "q": "Instructions in brackets in a play are…",
+          "options": [
+            "stage directions",
+            "dialogue",
+            "asides",
+            "soliloquies"
+          ],
+          "answer": 0,
+          "hint": "Guidance.",
+          "explain": "Stage directions."
+        },
+        {
+          "q": "Objects used on stage are…",
+          "options": [
+            "costumes",
+            "scenes",
+            "acts",
+            "props"
+          ],
+          "answer": 3,
+          "hint": "Properties.",
+          "explain": "Props."
+        },
+        {
+          "q": "The final unravelling of a play's plot is the…",
+          "options": [
+            "climax",
+            "prologue",
+            "denouement",
+            "exposition"
+          ],
+          "answer": 2,
+          "hint": "Untying.",
+          "explain": "Denouement."
+        },
+        {
+          "q": "An introductory speech before a play is the…",
+          "options": [
+            "finale",
+            "prologue",
+            "epilogue",
+            "interlude"
+          ],
+          "answer": 1,
+          "hint": "Before.",
+          "explain": "Prologue."
+        }
+      ]
+    },
+    {
+      "code": "types-of-drama",
+      "title": "Types of drama",
+      "summary": "Distinguish tragedy, comedy, tragicomedy, farce, melodrama and others.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Plays are classified by their mood and outcome.",
+        "sections": [
+          {
+            "heading": "Tragedy and comedy",
+            "body": [
+              "Tragedy: a hero of high status falls through a tragic flaw (hamartia), arousing pity and fear (catharsis) — Aristotle. Comedy: humorous, ends happily, often with marriage or reconciliation."
+            ]
+          },
+          {
+            "heading": "Other types",
+            "body": [
+              "Tragicomedy (mixes both), farce (exaggerated physical humour), melodrama (sensational, stereotyped good vs evil), satire (ridicules vice), absurd drama, history plays, morality plays."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is hamartia?",
+          "steps": [
+            "A term from Aristotle's Poetics.",
+            "The tragic flaw that causes the hero's downfall."
+          ],
+          "answer": "The tragic flaw or error that leads to the hero's fall"
+        },
+        "key_points": [
+          "Tragedy: fall through a flaw.",
+          "Catharsis purges pity and fear.",
+          "Farce uses exaggerated humour."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tragic hero's fatal flaw is called…",
+          "options": [
+            "hubris only",
+            "denouement",
+            "hamartia",
+            "catharsis"
+          ],
+          "answer": 2,
+          "hint": "Aristotle.",
+          "explain": "Hamartia."
+        },
+        {
+          "q": "The emotional release felt by the audience of a tragedy is…",
+          "options": [
+            "pathos only",
+            "catharsis",
+            "irony",
+            "farce"
+          ],
+          "answer": 1,
+          "hint": "Purging.",
+          "explain": "Catharsis."
+        },
+        {
+          "q": "A play with exaggerated, physical humour is a…",
+          "options": [
+            "farce",
+            "tragedy",
+            "elegy",
+            "melodrama"
+          ],
+          "answer": 0,
+          "hint": "Slapstick.",
+          "explain": "Farce."
+        },
+        {
+          "q": "A play mixing tragic and comic elements is a…",
+          "options": [
+            "comedy of manners",
+            "ode",
+            "masque",
+            "tragicomedy"
+          ],
+          "answer": 3,
+          "hint": "Both.",
+          "explain": "Tragicomedy."
+        },
+        {
+          "q": "Excessive pride is…",
+          "options": [
+            "pathos",
+            "bathos",
+            "hubris",
+            "catharsis"
+          ],
+          "answer": 2,
+          "hint": "Pride.",
+          "explain": "Hubris."
+        }
+      ]
+    },
+    {
+      "code": "dramatic-techniques",
+      "title": "Dramatic techniques",
+      "summary": "Explain soliloquy, aside, monologue, dramatic irony, comic relief and play-within-a-play.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Dramatists use techniques to reveal thoughts and engage the audience.",
+        "sections": [
+          {
+            "heading": "Techniques",
+            "body": [
+              "Soliloquy (character alone speaks thoughts aloud), aside (brief remark heard by the audience, not other characters), monologue (long speech to others), dramatic irony (audience knows more than characters), comic relief, flashback on stage, play-within-a-play, chorus."
+            ]
+          },
+          {
+            "heading": "Effects",
+            "body": [
+              "Reveal motives, build suspense, involve the audience, relieve tension, comment on events."
+            ]
+          }
+        ],
+        "example": {
+          "question": "The audience knows the drink is poisoned, but the character drinks happily. What technique is this?",
+          "steps": [
+            "The audience knows more than the character.",
+            "That is dramatic irony."
+          ],
+          "answer": "Dramatic irony"
+        },
+        "key_points": [
+          "Soliloquy: alone, thoughts.",
+          "Aside: brief, to audience.",
+          "Dramatic irony: audience knows more."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A character alone on stage speaking thoughts is giving a…",
+          "options": [
+            "dialogue",
+            "aside",
+            "chorus",
+            "soliloquy"
+          ],
+          "answer": 3,
+          "hint": "Alone.",
+          "explain": "Soliloquy."
+        },
+        {
+          "q": "A short remark to the audience unheard by others is an…",
+          "options": [
+            "epilogue",
+            "prologue",
+            "aside",
+            "monologue"
+          ],
+          "answer": 2,
+          "hint": "Brief.",
+          "explain": "Aside."
+        },
+        {
+          "q": "A humorous scene in a serious play is…",
+          "options": [
+            "pathos",
+            "comic relief",
+            "catharsis",
+            "denouement"
+          ],
+          "answer": 1,
+          "hint": "Relief.",
+          "explain": "Comic relief."
+        },
+        {
+          "q": "A group commenting on action in Greek drama is the…",
+          "options": [
+            "chorus",
+            "cast",
+            "orchestra",
+            "audience"
+          ],
+          "answer": 0,
+          "hint": "Greek.",
+          "explain": "Chorus."
+        },
+        {
+          "q": "Audience knowing more than characters is…",
+          "options": [
+            "verbal irony",
+            "situational irony",
+            "satire",
+            "dramatic irony"
+          ],
+          "answer": 3,
+          "hint": "Knowledge gap.",
+          "explain": "Dramatic irony."
+        }
+      ]
+    },
+    {
+      "code": "african-drama",
+      "title": "African drama",
+      "summary": "Describe features of African drama and major Nigerian dramatists.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "African drama draws on ritual, festival, music, dance and oral tradition.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Use of songs, drums, dance, proverbs, masquerades, ritual, total theatre, audience participation, storyteller figures, and themes of tradition, politics and corruption."
+            ]
+          },
+          {
+            "heading": "Dramatists",
+            "body": [
+              "Wole Soyinka (Nobel Prize 1986 — Death and the King's Horseman, The Lion and the Jewel), Ola Rotimi (The Gods Are Not to Blame — an adaptation of Oedipus Rex), J. P. Clark, Femi Osofisan, Zulu Sofola, Ama Ata Aidoo (Ghana)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which Nigerian dramatist won the Nobel Prize for Literature?",
+          "steps": [
+            "The award came in 1986.",
+            "Wole Soyinka."
+          ],
+          "answer": "Wole Soyinka (1986)"
+        },
+        "key_points": [
+          "African drama uses music and ritual.",
+          "Soyinka won the Nobel Prize.",
+          "Rotimi adapted Oedipus Rex."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Gods Are Not to Blame was written by…",
+          "options": [
+            "Chinua Achebe",
+            "Ola Rotimi",
+            "Wole Soyinka",
+            "J. P. Clark"
+          ],
+          "answer": 1,
+          "hint": "Adaptation.",
+          "explain": "Ola Rotimi."
+        },
+        {
+          "q": "Soyinka won the Nobel Prize in…",
+          "options": [
+            "1986",
+            "1960",
+            "2000",
+            "1975"
+          ],
+          "answer": 0,
+          "hint": "First African.",
+          "explain": "1986."
+        },
+        {
+          "q": "The Lion and the Jewel is by…",
+          "options": [
+            "Femi Osofisan",
+            "Zulu Sofola",
+            "Ola Rotimi",
+            "Wole Soyinka"
+          ],
+          "answer": 3,
+          "hint": "Comedy.",
+          "explain": "Wole Soyinka."
+        },
+        {
+          "q": "Combining music, dance, mime and dialogue is called…",
+          "options": [
+            "radio drama",
+            "farce",
+            "total theatre",
+            "closet drama"
+          ],
+          "answer": 2,
+          "hint": "Everything.",
+          "explain": "Total theatre."
+        },
+        {
+          "q": "The Gods Are Not to Blame adapts…",
+          "options": [
+            "Antigone",
+            "Oedipus Rex",
+            "Macbeth",
+            "Hamlet"
+          ],
+          "answer": 1,
+          "hint": "Greek.",
+          "explain": "Oedipus Rex."
+        }
+      ]
+    },
+    {
+      "code": "shakespearean-drama",
+      "title": "Shakespearean drama",
+      "summary": "Describe features of Shakespeare's plays and how to read them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "William Shakespeare (1564–1616) wrote tragedies, comedies and histories still studied worldwide.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Five acts, blank verse (unrhymed iambic pentameter) for nobles and prose for lower characters, rhyming couplets to close scenes, soliloquies, puns, supernatural elements, subplots."
+            ]
+          },
+          {
+            "heading": "Plays",
+            "body": [
+              "Tragedies: Hamlet, Macbeth, Othello, King Lear, Romeo and Juliet, Julius Caesar. Comedies: Twelfth Night, A Midsummer Night's Dream, The Merchant of Venice. Histories: Henry V, Richard III."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is blank verse?",
+          "steps": [
+            "Shakespeare used it for most dialogue.",
+            "Unrhymed lines of iambic pentameter."
+          ],
+          "answer": "Unrhymed iambic pentameter"
+        },
+        "key_points": [
+          "Five-act structure.",
+          "Blank verse and prose.",
+          "Tragedies, comedies, histories."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Blank verse is…",
+          "options": [
+            "rhymed couplets",
+            "free verse",
+            "prose",
+            "unrhymed iambic pentameter"
+          ],
+          "answer": 3,
+          "hint": "Metre.",
+          "explain": "Unrhymed iambic pentameter."
+        },
+        {
+          "q": "Macbeth is a…",
+          "options": [
+            "history",
+            "farce",
+            "tragedy",
+            "comedy"
+          ],
+          "answer": 2,
+          "hint": "Ambition.",
+          "explain": "Tragedy."
+        },
+        {
+          "q": "A line of iambic pentameter has how many stressed syllables?",
+          "options": [
+            "10",
+            "5",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Penta.",
+          "explain": "5."
+        },
+        {
+          "q": "Shakespeare's plays usually have…",
+          "options": [
+            "five acts",
+            "three acts",
+            "one act",
+            "ten acts"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Five acts."
+        },
+        {
+          "q": "A play on words is a…",
+          "options": [
+            "soliloquy",
+            "aside",
+            "couplet",
+            "pun"
+          ],
+          "answer": 3,
+          "hint": "Wordplay.",
+          "explain": "Pun."
+        }
+      ]
+    },
+    {
+      "code": "poetic-forms",
+      "title": "Poetic forms",
+      "summary": "Identify sonnet, ode, elegy, ballad, epic, lyric, limerick, haiku and free verse.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Poems are classified by structure and purpose.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Sonnet (14 lines — Petrarchan: octave + sestet; Shakespearean: three quatrains + couplet), ode (praise), elegy (lament for the dead), ballad (narrative song with refrain), epic (long heroic narrative), lyric (personal emotion), dramatic monologue, limerick, haiku, free verse."
+            ]
+          },
+          {
+            "heading": "African forms",
+            "body": [
+              "Praise poetry (oriki, izibongo), dirges, incantations, work songs, satirical songs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many lines does a sonnet have?",
+          "steps": [
+            "The sonnet has a fixed length.",
+            "Fourteen lines."
+          ],
+          "answer": "14"
+        },
+        "key_points": [
+          "Sonnet: 14 lines.",
+          "Elegy mourns.",
+          "Ode praises."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A poem mourning the dead is an…",
+          "options": [
+            "elegy",
+            "ode",
+            "epic",
+            "limerick"
+          ],
+          "answer": 0,
+          "hint": "Lament.",
+          "explain": "Elegy."
+        },
+        {
+          "q": "A long narrative poem about a hero is an…",
+          "options": [
+            "ode",
+            "haiku",
+            "sonnet",
+            "epic"
+          ],
+          "answer": 3,
+          "hint": "Heroic.",
+          "explain": "Epic."
+        },
+        {
+          "q": "A Shakespearean sonnet ends with a…",
+          "options": [
+            "refrain",
+            "free verse line",
+            "rhyming couplet",
+            "sestet"
+          ],
+          "answer": 2,
+          "hint": "Two lines.",
+          "explain": "Rhyming couplet."
+        },
+        {
+          "q": "Poetry without regular rhyme or metre is…",
+          "options": [
+            "a ballad",
+            "free verse",
+            "blank verse",
+            "a sonnet"
+          ],
+          "answer": 1,
+          "hint": "Free.",
+          "explain": "Free verse."
+        },
+        {
+          "q": "Yoruba praise poetry is called…",
+          "options": [
+            "oriki",
+            "haiku",
+            "limerick",
+            "ode"
+          ],
+          "answer": 0,
+          "hint": "Praise.",
+          "explain": "Oriki."
+        }
+      ]
+    },
+    {
+      "code": "sound-devices-in-poetry",
+      "title": "Sound devices in poetry",
+      "summary": "Analyse rhyme, rhythm, metre, alliteration, assonance, consonance and onomatopoeia.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Sound devices create music and emphasis in poetry.",
+        "sections": [
+          {
+            "heading": "Rhyme and rhythm",
+            "body": [
+              "End rhyme, internal rhyme, rhyme scheme (ABAB, AABB). Metre: iamb (da-DUM), trochee (DUM-da), anapaest, dactyl, spondee; line lengths (tetrameter, pentameter). Enjambment runs a sentence over a line break; caesura is a pause within a line."
+            ]
+          },
+          {
+            "heading": "Repetition of sounds",
+            "body": [
+              "Alliteration (initial consonants: \"the furrow followed free\"), assonance (vowels: \"the rain in Spain\"), consonance (consonants within/end), onomatopoeia (buzz), refrain and repetition for emphasis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify the device: \"Silken, sad, uncertain rustling\".",
+          "steps": [
+            "The \"s\" sound repeats at the start of words.",
+            "That is alliteration (also sibilance)."
+          ],
+          "answer": "Alliteration (sibilance)"
+        },
+        "key_points": [
+          "Find the rhyme scheme.",
+          "Name the metre.",
+          "Explain the effect of sounds."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Repetition of vowel sounds is…",
+          "options": [
+            "alliteration",
+            "consonance",
+            "onomatopoeia",
+            "assonance"
+          ],
+          "answer": 3,
+          "hint": "Vowels.",
+          "explain": "Assonance."
+        },
+        {
+          "q": "A line running on to the next without a pause is…",
+          "options": [
+            "refrain",
+            "couplet",
+            "enjambment",
+            "caesura"
+          ],
+          "answer": 2,
+          "hint": "Run-on.",
+          "explain": "Enjambment."
+        },
+        {
+          "q": "A metrical foot da-DUM is an…",
+          "options": [
+            "spondee",
+            "iamb",
+            "trochee",
+            "dactyl"
+          ],
+          "answer": 1,
+          "hint": "Unstressed-stressed.",
+          "explain": "Iamb."
+        },
+        {
+          "q": "A pause in the middle of a line is a…",
+          "options": [
+            "caesura",
+            "enjambment",
+            "stanza",
+            "refrain"
+          ],
+          "answer": 0,
+          "hint": "Pause.",
+          "explain": "Caesura."
+        },
+        {
+          "q": "A repeated line or chorus in a poem is a…",
+          "options": [
+            "couplet",
+            "quatrain",
+            "sestet",
+            "refrain"
+          ],
+          "answer": 3,
+          "hint": "Repeat.",
+          "explain": "Refrain."
+        }
+      ]
+    },
+    {
+      "code": "imagery-and-symbolism",
+      "title": "Imagery and symbolism",
+      "summary": "Analyse visual, auditory and other imagery and symbols in literature.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Imagery appeals to the senses; symbols stand for larger ideas.",
+        "sections": [
+          {
+            "heading": "Imagery",
+            "body": [
+              "Visual (sight), auditory (sound), tactile (touch), olfactory (smell), gustatory (taste), kinaesthetic (movement). Imagery creates mood and makes ideas concrete."
+            ]
+          },
+          {
+            "heading": "Symbolism",
+            "body": [
+              "A symbol is an object, character or action representing something beyond itself: a dove for peace, darkness for evil or ignorance, a journey for life, the yam in Things Fall Apart for masculinity and wealth."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In many poems, what might \"a long journey at sunset\" symbolise?",
+          "steps": [
+            "Sunset suggests ending.",
+            "A journey suggests life."
+          ],
+          "answer": "The approach of death or the end of life"
+        },
+        "key_points": [
+          "Name the sense for imagery.",
+          "Symbols represent wider ideas.",
+          "Explain the effect."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Imagery of smell is…",
+          "options": [
+            "gustatory",
+            "olfactory",
+            "auditory",
+            "tactile"
+          ],
+          "answer": 1,
+          "hint": "Nose.",
+          "explain": "Olfactory."
+        },
+        {
+          "q": "Imagery of touch is…",
+          "options": [
+            "tactile",
+            "visual",
+            "olfactory",
+            "auditory"
+          ],
+          "answer": 0,
+          "hint": "Feel.",
+          "explain": "Tactile."
+        },
+        {
+          "q": "A dove commonly symbolises…",
+          "options": [
+            "war",
+            "wealth",
+            "death",
+            "peace"
+          ],
+          "answer": 3,
+          "hint": "White bird.",
+          "explain": "Peace."
+        },
+        {
+          "q": "Imagery of sound is…",
+          "options": [
+            "gustatory",
+            "kinaesthetic",
+            "auditory",
+            "visual"
+          ],
+          "answer": 2,
+          "hint": "Ears.",
+          "explain": "Auditory."
+        },
+        {
+          "q": "An object representing a larger idea is a…",
+          "options": [
+            "stanza",
+            "symbol",
+            "simile",
+            "rhyme"
+          ],
+          "answer": 1,
+          "hint": "Stands for.",
+          "explain": "Symbol."
+        }
+      ]
+    },
+    {
+      "code": "tone-mood-and-theme",
+      "title": "Tone, mood and theme",
+      "summary": "Identify tone, mood and theme and support them with evidence.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Tone is the writer's attitude; mood is the atmosphere felt by the reader; theme is the central idea.",
+        "sections": [
+          {
+            "heading": "Tone and mood",
+            "body": [
+              "Tones: sarcastic, nostalgic, sorrowful, jubilant, bitter, reflective, satirical, humorous, angry, admiring. Mood: gloomy, tense, peaceful, joyful, eerie. Diction and imagery create them."
+            ]
+          },
+          {
+            "heading": "Theme",
+            "body": [
+              "Express themes as statements, not single words: not \"love\" but \"love can overcome social barriers\". Common themes: corruption, colonialism, death, nature, betrayal, identity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How should the theme of a poem about a soldier dying far from home be stated?",
+          "steps": [
+            "A theme is a full statement.",
+            "For example: war brings lonely, needless death."
+          ],
+          "answer": "War destroys young lives far from home (a full statement, not one word)"
+        },
+        "key_points": [
+          "Tone = writer's attitude.",
+          "Mood = reader's feeling.",
+          "State themes as sentences."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The writer's attitude to the subject is the…",
+          "options": [
+            "mood",
+            "setting",
+            "plot",
+            "tone"
+          ],
+          "answer": 3,
+          "hint": "Attitude.",
+          "explain": "Tone."
+        },
+        {
+          "q": "The atmosphere a text creates for the reader is the…",
+          "options": [
+            "theme",
+            "rhyme",
+            "mood",
+            "tone"
+          ],
+          "answer": 2,
+          "hint": "Feeling.",
+          "explain": "Mood."
+        },
+        {
+          "q": "A tone that longs for the past is…",
+          "options": [
+            "angry",
+            "nostalgic",
+            "sarcastic",
+            "jubilant"
+          ],
+          "answer": 1,
+          "hint": "Memory.",
+          "explain": "Nostalgic."
+        },
+        {
+          "q": "Word choice in a text is its…",
+          "options": [
+            "diction",
+            "plot",
+            "setting",
+            "metre"
+          ],
+          "answer": 0,
+          "hint": "Words.",
+          "explain": "Diction."
+        },
+        {
+          "q": "A theme is best expressed as…",
+          "options": [
+            "a single word",
+            "a title",
+            "a character name",
+            "a complete statement"
+          ],
+          "answer": 3,
+          "hint": "Idea.",
+          "explain": "A complete statement."
+        }
+      ]
+    },
+    {
+      "code": "oral-literature",
+      "title": "Oral literature",
+      "summary": "Describe folktales, myths, legends, proverbs, riddles and oral poetry.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Oral literature is passed down by word of mouth.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Folktales (often with trickster figures like the tortoise), myths (origins, gods), legends (historical heroes), proverbs, riddles, tongue twisters, praise poetry, chants, dirges, work songs."
+            ]
+          },
+          {
+            "heading": "Features and functions",
+            "body": [
+              "Performance, audience participation, repetition, songs, formulaic openings and closings, moral lessons. Functions: entertain, educate, preserve history and values, socialise children."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which animal is the most common trickster in Nigerian folktales?",
+          "steps": [
+            "Many tales feature a cunning animal.",
+            "The tortoise (Ijapa/Mbe)."
+          ],
+          "answer": "The tortoise"
+        },
+        "key_points": [
+          "Passed by word of mouth.",
+          "Tortoise is a trickster.",
+          "Teaches morals and history."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A story explaining the origin of the world is a…",
+          "options": [
+            "legend",
+            "riddle",
+            "proverb",
+            "myth"
+          ],
+          "answer": 3,
+          "hint": "Origins.",
+          "explain": "Myth."
+        },
+        {
+          "q": "A story about a historical hero with exaggerations is a…",
+          "options": [
+            "fable",
+            "riddle",
+            "legend",
+            "myth"
+          ],
+          "answer": 2,
+          "hint": "Hero.",
+          "explain": "Legend."
+        },
+        {
+          "q": "A short traditional saying with a lesson is a…",
+          "options": [
+            "ode",
+            "proverb",
+            "riddle",
+            "epic"
+          ],
+          "answer": 1,
+          "hint": "Wisdom.",
+          "explain": "Proverb."
+        },
+        {
+          "q": "A function of oral literature is to…",
+          "options": [
+            "preserve history and values",
+            "replace schools",
+            "sell goods",
+            "make laws"
+          ],
+          "answer": 0,
+          "hint": "Culture.",
+          "explain": "Preserve history and values."
+        },
+        {
+          "q": "A puzzling question to be guessed is a…",
+          "options": [
+            "proverb",
+            "myth",
+            "chant",
+            "riddle"
+          ],
+          "answer": 3,
+          "hint": "Guess.",
+          "explain": "Riddle."
+        }
+      ]
+    },
+    {
+      "code": "literary-movements-and-periods",
+      "title": "Literary movements and periods",
+      "summary": "Outline major literary movements including Romanticism, Realism, Modernism and Negritude.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Literary movements share ideas and styles in particular periods.",
+        "sections": [
+          {
+            "heading": "Western movements",
+            "body": [
+              "Elizabethan/Renaissance, Neoclassicism, Romanticism (nature, emotion, imagination — Wordsworth, Keats), Victorian, Realism, Modernism (experiment, fragmentation — T. S. Eliot), Postmodernism."
+            ]
+          },
+          {
+            "heading": "African movements",
+            "body": [
+              "Negritude (Léopold Senghor, Aimé Césaire — celebrating Black identity and culture), cultural nationalism, post-colonial literature, the new generation of Nigerian writers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What did the Negritude movement celebrate?",
+          "steps": [
+            "It was led by francophone writers.",
+            "It celebrated Black African identity and culture."
+          ],
+          "answer": "Black African identity, culture and values"
+        },
+        "key_points": [
+          "Romanticism celebrates nature.",
+          "Modernism experiments.",
+          "Negritude celebrates Blackness."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Romantic poets emphasised…",
+          "options": [
+            "satire only",
+            "strict reason",
+            "nature and emotion",
+            "science only"
+          ],
+          "answer": 2,
+          "hint": "Feeling.",
+          "explain": "Nature and emotion."
+        },
+        {
+          "q": "Negritude was led by…",
+          "options": [
+            "T. S. Eliot",
+            "Léopold Senghor",
+            "Chinua Achebe",
+            "William Wordsworth"
+          ],
+          "answer": 1,
+          "hint": "Senegal.",
+          "explain": "Léopold Senghor."
+        },
+        {
+          "q": "William Wordsworth was a…",
+          "options": [
+            "Romantic poet",
+            "Modernist novelist",
+            "Negritude poet",
+            "Elizabethan dramatist"
+          ],
+          "answer": 0,
+          "hint": "Daffodils.",
+          "explain": "Romantic poet."
+        },
+        {
+          "q": "Literature written after colonial rule addressing its effects is…",
+          "options": [
+            "Victorian literature",
+            "Romantic literature",
+            "Neoclassical literature",
+            "post-colonial literature"
+          ],
+          "answer": 3,
+          "hint": "After.",
+          "explain": "Post-colonial."
+        },
+        {
+          "q": "Experimental, fragmented writing in the early 20th century is…",
+          "options": [
+            "Realism",
+            "Neoclassicism",
+            "Modernism",
+            "Romanticism"
+          ],
+          "answer": 2,
+          "hint": "Eliot.",
+          "explain": "Modernism."
+        }
+      ]
+    },
+    {
+      "code": "satire-and-irony",
+      "title": "Satire and irony",
+      "summary": "Recognise satire, verbal, situational and dramatic irony, sarcasm and parody.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Satire uses humour and irony to criticise vice and folly.",
+        "sections": [
+          {
+            "heading": "Irony",
+            "body": [
+              "Verbal (saying the opposite of what is meant), situational (outcome opposite to what was expected), dramatic (audience knows more than the characters). Sarcasm is bitter verbal irony."
+            ]
+          },
+          {
+            "heading": "Satire",
+            "body": [
+              "Horatian (gentle, amusing), Juvenalian (bitter, angry). Tools: exaggeration, parody (imitation for mockery), burlesque, caricature, understatement. Nigerian examples satirise corruption and leadership."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A fire station burns down. What type of irony is this?",
+          "steps": [
+            "The result is the opposite of what one expects.",
+            "Situational irony."
+          ],
+          "answer": "Situational irony"
+        },
+        "key_points": [
+          "Satire criticises through humour.",
+          "Three kinds of irony.",
+          "Parody imitates to mock."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Saying \"What lovely weather!\" in a storm is…",
+          "options": [
+            "verbal irony",
+            "situational irony",
+            "dramatic irony",
+            "hyperbole only"
+          ],
+          "answer": 0,
+          "hint": "Opposite words.",
+          "explain": "Verbal irony."
+        },
+        {
+          "q": "Gentle, amused satire is…",
+          "options": [
+            "Juvenalian",
+            "tragic",
+            "epic",
+            "Horatian"
+          ],
+          "answer": 3,
+          "hint": "Horace.",
+          "explain": "Horatian."
+        },
+        {
+          "q": "Imitating a work to mock it is…",
+          "options": [
+            "ode",
+            "sonnet",
+            "parody",
+            "elegy"
+          ],
+          "answer": 2,
+          "hint": "Mockery.",
+          "explain": "Parody."
+        },
+        {
+          "q": "Bitter, harsh satire is…",
+          "options": [
+            "pastoral",
+            "Juvenalian",
+            "Horatian",
+            "romantic"
+          ],
+          "answer": 1,
+          "hint": "Juvenal.",
+          "explain": "Juvenalian."
+        },
+        {
+          "q": "Exaggerating features of a person for mockery is…",
+          "options": [
+            "caricature",
+            "elegy",
+            "flashback",
+            "symbol"
+          ],
+          "answer": 0,
+          "hint": "Cartoon.",
+          "explain": "Caricature."
+        }
+      ]
+    },
+    {
+      "code": "appreciating-unseen-prose-and-poetry",
+      "title": "Appreciating unseen prose and poetry",
+      "summary": "Analyse unseen passages and poems in exam conditions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "WAEC Literature Paper 1 and 2 may include unseen extracts.",
+        "sections": [
+          {
+            "heading": "Approach for poems",
+            "body": [
+              "Read twice; identify subject, speaker, tone, mood, theme; examine structure (stanzas, rhyme, metre), imagery and figures of speech, sound devices; comment on effect, quoting briefly."
+            ]
+          },
+          {
+            "heading": "Approach for prose",
+            "body": [
+              "Identify narrator and point of view, setting, characters, conflict, diction, sentence style and narrative techniques; explain how they shape meaning. Answer exactly what is asked."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What should every point in an appreciation answer include?",
+          "steps": [
+            "Examiners reward evidence and analysis.",
+            "Point, Evidence (quotation), Explanation of effect."
+          ],
+          "answer": "A point, a short quotation as evidence, and an explanation of its effect (PEE)"
+        },
+        "key_points": [
+          "Read twice.",
+          "Point, evidence, explanation.",
+          "Comment on effect, not just name devices."
+        ]
+      },
+      "practice": [
+        {
+          "q": "PEE stands for…",
+          "options": [
+            "Point, Evidence, Explanation",
+            "Poem, Essay, Ending",
+            "Plot, Event, Emotion",
+            "Prose, Effect, Example"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Point, Evidence, Explanation."
+        },
+        {
+          "q": "When analysing a device you should explain its…",
+          "options": [
+            "spelling",
+            "page number",
+            "author's age",
+            "effect"
+          ],
+          "answer": 3,
+          "hint": "Why.",
+          "explain": "Effect."
+        },
+        {
+          "q": "The voice speaking in a poem is the…",
+          "options": [
+            "reader",
+            "audience",
+            "persona/speaker",
+            "poet always"
+          ],
+          "answer": 2,
+          "hint": "Voice.",
+          "explain": "Persona."
+        },
+        {
+          "q": "A group of lines in a poem is a…",
+          "options": [
+            "scene",
+            "stanza",
+            "paragraph",
+            "act"
+          ],
+          "answer": 1,
+          "hint": "Verse.",
+          "explain": "Stanza."
+        },
+        {
+          "q": "Quotations in answers should be…",
+          "options": [
+            "short and relevant",
+            "whole pages",
+            "invented",
+            "avoided always"
+          ],
+          "answer": 0,
+          "hint": "Precise.",
+          "explain": "Short and relevant."
+        }
+      ]
+    },
+    {
+      "code": "context-questions-and-literary-criticism",
+      "title": "Context questions and literary criticism",
+      "summary": "Answer context (extract) questions and apply critical approaches.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Context questions test close knowledge of set texts; criticism offers ways of reading.",
+        "sections": [
+          {
+            "heading": "Context questions",
+            "body": [
+              "Identify the speaker, listener, situation and what happens before and after the extract; explain the significance of lines and devices; relate the extract to themes and characters."
+            ]
+          },
+          {
+            "heading": "Critical approaches",
+            "body": [
+              "Formalist (text itself), historical/biographical, Marxist (class and power), feminist (gender), post-colonial (empire and identity), psychoanalytic (the mind), reader-response."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A critic studies how women are portrayed in a novel. Which approach is this?",
+          "steps": [
+            "Focus on gender.",
+            "Feminist criticism."
+          ],
+          "answer": "Feminist criticism"
+        },
+        "key_points": [
+          "Know speaker, situation and significance.",
+          "Link extracts to themes.",
+          "Different lenses for reading."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Reading a text for class and power uses…",
+          "options": [
+            "Marxist criticism",
+            "feminist criticism",
+            "formalism",
+            "psychoanalysis"
+          ],
+          "answer": 0,
+          "hint": "Class.",
+          "explain": "Marxist."
+        },
+        {
+          "q": "Reading focusing on colonialism and identity is…",
+          "options": [
+            "formalist criticism",
+            "reader-response",
+            "New Historicism only",
+            "post-colonial criticism"
+          ],
+          "answer": 3,
+          "hint": "Empire.",
+          "explain": "Post-colonial."
+        },
+        {
+          "q": "In a context question, you should first identify the…",
+          "options": [
+            "price",
+            "font",
+            "speaker and situation",
+            "publisher"
+          ],
+          "answer": 2,
+          "hint": "Who and when.",
+          "explain": "Speaker and situation."
+        },
+        {
+          "q": "Focusing only on the text's form and language is…",
+          "options": [
+            "biographical criticism",
+            "formalism",
+            "Marxism",
+            "feminism"
+          ],
+          "answer": 1,
+          "hint": "Form.",
+          "explain": "Formalism."
+        },
+        {
+          "q": "Reader-response criticism focuses on the…",
+          "options": [
+            "reader's experience",
+            "author's biography",
+            "printing history",
+            "publisher"
+          ],
+          "answer": 0,
+          "hint": "Reader.",
+          "explain": "Reader's experience."
+        }
+      ]
     }
   ]
 }
