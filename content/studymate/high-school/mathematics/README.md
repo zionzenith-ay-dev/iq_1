@@ -16,6 +16,20 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 8. Statistics and probability
 9. Vectors and matrices (intro)
 10. Calculus (intro)
+11. Number bases
+12. Modular arithmetic
+13. Surds
+14. Variation
+15. Logarithms in depth
+16. Quadratic equations and graphs
+17. Linear inequalities and linear programming
+18. Circle geometry
+19. Construction and loci
+20. Bearings and distances
+21. Longitude and latitude
+22. Statistics: grouped data
+23. Probability rules
+24. Permutations and combinations
 
 ## Per topic
 

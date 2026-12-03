@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 529 of 529 topics (100%) | `██████████` |
+| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 627 of 627 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 20 | 0 | 0 | 0 | 82 of 82 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **2645** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **3135** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -584,17 +584,17 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### High School — 14 subjects, 98 of 98 topics complete
+### High School — 14 subjects, 196 of 196 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
-| **Mathematics** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
-| **Biology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
-| **Chemistry** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
-| **Economics** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
-| **Further Mathematics** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | `██████████` 100% |
+| **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | `██████████` 100% |
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 | **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **Physics** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
 | **Agricultural Science** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **English Language** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
@@ -603,7 +603,175 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | **Government** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Literature in English** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 
-<details><summary><b>Mathematics</b> (High School) — ✅ Complete · 10 topics</summary>
+<details><summary><b>Physics</b> (High School) — ✅ Complete · 26 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Measurement and units | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Motion and forces | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Work, energy and power | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Heat | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Waves, light and sound | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Electricity and magnetism | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Modern physics | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Scalars, vectors and resolution | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Equations of motion | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Projectile motion | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Newton's laws and momentum | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Circular motion and gravitation | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Simple harmonic motion | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Machines and efficiency | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Elasticity and Hooke's law | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Fluids: pressure and Archimedes' principle | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Gas laws and kinetic theory | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Thermal expansion and heat capacity | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Wave properties | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Electromagnetic spectrum | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Lenses and optical instruments | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Capacitors and electric fields | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Electromagnetic induction and AC | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Radioactivity and nuclear energy | 20 min | ✅ | 5 | ✅ Complete |
+| 25 | Photoelectric effect and the atom | 20 min | ✅ | 5 | ✅ Complete |
+| 26 | Semiconductors and electronics | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Economics</b> (High School) — ✅ Complete · 25 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Basic concepts | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Demand and supply | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Production and costs | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Market structures | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Money and banking | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | National income | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Public finance | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | International trade | 30 min | ✅ | 5 | ✅ Complete |
+| 9 | Economic systems | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Elasticity of demand and supply | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Price control and government intervention | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Theory of consumer behaviour | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Labour market and wages | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Business organisations | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Location and localisation of industries | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Agriculture in the Nigerian economy | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Industrialisation and the petroleum sector | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Population and the economy | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Inflation and deflation | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Unemployment | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Economic development and planning | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Balance of payments and exchange rates | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Financial institutions and the capital market | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Economic integration: ECOWAS and international bodies | 20 min | ✅ | 5 | ✅ Complete |
+| 25 | Tools of economic analysis | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Biology</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Cell biology | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Classification | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Nutrition | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Transport and respiration | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Reproduction | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Genetics and evolution | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Ecology | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Practical biology | 30 min | ✅ | 5 | ✅ Complete |
+| 9 | Cell division: mitosis and meiosis | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Enzymes | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Photosynthesis in depth | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Human digestive system | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Circulatory system | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Respiratory system and gaseous exchange | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Cellular respiration | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Excretion and the kidney | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Nervous coordination | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Hormones and homeostasis | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Sense organs | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Support and movement | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Variation and heredity | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Evolution and natural selection | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Ecology: populations and succession | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Microorganisms and disease | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Chemistry</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Particulate nature of matter | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Atomic structure and bonding | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Stoichiometry | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Acids, bases and salts | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Redox and electrochemistry | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Rates and equilibrium | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Organic chemistry | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Practical chemistry | 30 min | ✅ | 5 | ✅ Complete |
+| 9 | Periodic table and periodicity | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Chemical bonding in depth | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | The mole and chemical calculations | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Volumetric analysis (titration) | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Gas laws in chemistry | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Energy changes in reactions | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Electrolysis | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Chemical equilibrium and Le Chatelier's principle | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Hydrocarbons: alkanes, alkenes and alkynes | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Alkanols, alkanoic acids and esters | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Polymers and petrochemicals | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Metals and extraction | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Non-metals: nitrogen, sulphur and chlorine | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Water, hardness and solubility | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Qualitative analysis | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Environmental chemistry | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Further Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Sets and logic | 30 min | ✅ | 5 | ✅ Complete |
+| 2 | Functions | 30 min | ✅ | 5 | ✅ Complete |
+| 3 | Polynomials | 30 min | ✅ | 5 | ✅ Complete |
+| 4 | Matrices and determinants | 30 min | ✅ | 5 | ✅ Complete |
+| 5 | Vectors | 30 min | ✅ | 5 | ✅ Complete |
+| 6 | Calculus | 30 min | ✅ | 5 | ✅ Complete |
+| 7 | Statics and dynamics | 30 min | ✅ | 5 | ✅ Complete |
+| 8 | Probability distributions | 30 min | ✅ | 5 | ✅ Complete |
+| 9 | Binary operations | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Indices, logarithms and surds (advanced) | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Remainder and factor theorems | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Partial fractions | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Binomial expansion | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Sequences and series (advanced) | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Differentiation techniques | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Applications of differentiation | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Integration techniques | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Definite integrals: areas and volumes | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Trigonometric identities and equations | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Coordinate geometry of circles and conics | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Matrices: transformations and systems | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Statistics: correlation and regression | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Probability distributions: binomial and normal | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Kinematics with calculus | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Mathematics</b> (High School) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
@@ -617,74 +785,20 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 8 | Statistics and probability | 30 min | ✅ | 5 | ✅ Complete |
 | 9 | Vectors and matrices (intro) | 30 min | ✅ | 5 | ✅ Complete |
 | 10 | Calculus (intro) | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Biology</b> (High School) — ✅ Complete · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Cell biology | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Classification | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Nutrition | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Transport and respiration | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Reproduction | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Genetics and evolution | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Ecology | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Practical biology | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Chemistry</b> (High School) — ✅ Complete · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Particulate nature of matter | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Atomic structure and bonding | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Stoichiometry | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Acids, bases and salts | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Redox and electrochemistry | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Rates and equilibrium | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Organic chemistry | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Practical chemistry | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Economics</b> (High School) — ✅ Complete · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Basic concepts | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Demand and supply | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Production and costs | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Market structures | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Money and banking | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | National income | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Public finance | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | International trade | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Further Mathematics</b> (High School) — ✅ Complete · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Sets and logic | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Functions | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Polynomials | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Matrices and determinants | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Vectors | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Calculus | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Statics and dynamics | 30 min | ✅ | 5 | ✅ Complete |
-| 8 | Probability distributions | 30 min | ✅ | 5 | ✅ Complete |
+| 11 | Number bases | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Modular arithmetic | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Surds | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Variation | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Logarithms in depth | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Quadratic equations and graphs | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Linear inequalities and linear programming | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Circle geometry | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Construction and loci | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Bearings and distances | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Longitude and latitude | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Statistics: grouped data | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Probability rules | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Permutations and combinations | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -701,22 +815,6 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 5 | Databases | 30 min | ✅ | 5 | ✅ Complete |
 | 6 | Networks and the internet | 30 min | ✅ | 5 | ✅ Complete |
 | 7 | Computer ethics | 30 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Physics</b> (High School) — ✅ Complete · 7 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Measurement and units | 30 min | ✅ | 5 | ✅ Complete |
-| 2 | Motion and forces | 30 min | ✅ | 5 | ✅ Complete |
-| 3 | Work, energy and power | 30 min | ✅ | 5 | ✅ Complete |
-| 4 | Heat | 30 min | ✅ | 5 | ✅ Complete |
-| 5 | Waves, light and sound | 30 min | ✅ | 5 | ✅ Complete |
-| 6 | Electricity and magnetism | 30 min | ✅ | 5 | ✅ Complete |
-| 7 | Modern physics | 30 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 

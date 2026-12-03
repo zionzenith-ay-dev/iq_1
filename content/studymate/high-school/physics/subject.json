@@ -719,6 +719,1868 @@
           "explain": "E = hf."
         }
       ]
+    },
+    {
+      "code": "scalars-vectors-and-resolution",
+      "title": "Scalars, vectors and resolution",
+      "summary": "Distinguish scalars from vectors, add vectors and resolve them into components.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Scalars have magnitude only; vectors have magnitude and direction.",
+        "sections": [
+          {
+            "heading": "Examples",
+            "body": [
+              "Scalars: mass, distance, speed, time, energy. Vectors: displacement, velocity, acceleration, force, momentum."
+            ]
+          },
+          {
+            "heading": "Adding and resolving",
+            "body": [
+              "Add vectors head-to-tail or with the parallelogram law. Perpendicular vectors: R = √(a² + b²). A force F at angle θ has components F cos θ (horizontal) and F sin θ (vertical)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Forces of 3 N east and 4 N north act on a body. Find the resultant.",
+          "steps": [
+            "They are perpendicular.",
+            "√(9 + 16) = 5."
+          ],
+          "answer": "5 N at about 53° north of east"
+        },
+        "key_points": [
+          "Vectors need direction.",
+          "Use Pythagoras for perpendicular vectors.",
+          "Components: F cos θ, F sin θ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a vector?",
+          "options": [
+            "mass",
+            "energy",
+            "velocity",
+            "speed"
+          ],
+          "answer": 2,
+          "hint": "Direction.",
+          "explain": "Velocity."
+        },
+        {
+          "q": "Horizontal component of 10 N at 60° to the horizontal is…",
+          "options": [
+            "0 N",
+            "5 N",
+            "8.7 N",
+            "10 N"
+          ],
+          "answer": 1,
+          "hint": "10 cos 60.",
+          "explain": "5 N."
+        },
+        {
+          "q": "Resultant of 6 N and 8 N at right angles:",
+          "options": [
+            "10 N",
+            "14 N",
+            "2 N",
+            "48 N"
+          ],
+          "answer": 0,
+          "hint": "Pythagoras.",
+          "explain": "10 N."
+        },
+        {
+          "q": "Two 5 N forces in opposite directions give…",
+          "options": [
+            "10 N",
+            "5 N",
+            "25 N",
+            "0 N"
+          ],
+          "answer": 3,
+          "hint": "Cancel.",
+          "explain": "0 N."
+        },
+        {
+          "q": "Which is a scalar?",
+          "options": [
+            "force",
+            "acceleration",
+            "time",
+            "displacement"
+          ],
+          "answer": 2,
+          "hint": "No direction.",
+          "explain": "Time."
+        }
+      ]
+    },
+    {
+      "code": "equations-of-motion",
+      "title": "Equations of motion",
+      "summary": "Use the equations of uniformly accelerated motion and velocity–time graphs.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "For constant acceleration, four equations link u, v, a, s and t.",
+        "sections": [
+          {
+            "heading": "The equations",
+            "body": [
+              "v = u + at; s = ut + ½at²; v² = u² + 2as; s = ½(u + v)t. Free fall: a = g ≈ 10 m/s²."
+            ]
+          },
+          {
+            "heading": "Graphs",
+            "body": [
+              "Gradient of a velocity–time graph = acceleration; area under it = distance. Gradient of a distance–time graph = speed."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A car accelerates from 10 m/s to 30 m/s in 5 s. Find the acceleration and distance.",
+          "steps": [
+            "a = (30 − 10)/5 = 4 m/s².",
+            "s = ½(10 + 30) × 5 = 100 m."
+          ],
+          "answer": "4 m/s² and 100 m"
+        },
+        "key_points": [
+          "Choose the equation without the unknown you don't need.",
+          "Area under v–t = distance.",
+          "g ≈ 10 m/s²."
+        ]
+      },
+      "practice": [
+        {
+          "q": "u = 0, a = 2 m/s², t = 5 s. v =",
+          "options": [
+            "7 m/s",
+            "2.5 m/s",
+            "25 m/s",
+            "10 m/s"
+          ],
+          "answer": 3,
+          "hint": "v = u + at.",
+          "explain": "10 m/s."
+        },
+        {
+          "q": "The gradient of a velocity–time graph gives…",
+          "options": [
+            "speed",
+            "force",
+            "acceleration",
+            "distance"
+          ],
+          "answer": 2,
+          "hint": "Rate of change.",
+          "explain": "Acceleration."
+        },
+        {
+          "q": "A stone dropped from rest falls for 2 s. Distance (g = 10)?",
+          "options": [
+            "5 m",
+            "20 m",
+            "10 m",
+            "40 m"
+          ],
+          "answer": 1,
+          "hint": "½gt².",
+          "explain": "20 m."
+        },
+        {
+          "q": "u = 20 m/s, v = 0, a = −5 m/s². s =",
+          "options": [
+            "40 m",
+            "20 m",
+            "80 m",
+            "4 m"
+          ],
+          "answer": 0,
+          "hint": "v² = u² + 2as.",
+          "explain": "40 m."
+        },
+        {
+          "q": "The area under a v–t graph gives…",
+          "options": [
+            "acceleration",
+            "mass",
+            "force",
+            "distance"
+          ],
+          "answer": 3,
+          "hint": "Area.",
+          "explain": "Distance."
+        }
+      ]
+    },
+    {
+      "code": "projectile-motion",
+      "title": "Projectile motion",
+      "summary": "Analyse projectiles: time of flight, maximum height and range.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A projectile moves horizontally at constant speed while accelerating vertically under gravity.",
+        "sections": [
+          {
+            "heading": "Formulas",
+            "body": [
+              "For launch speed u at angle θ: time of flight T = 2u sin θ / g, maximum height H = u² sin²θ / 2g, range R = u² sin 2θ / g. Maximum range at 45°."
+            ]
+          },
+          {
+            "heading": "Horizontal launch",
+            "body": [
+              "An object thrown horizontally from height h takes t = √(2h/g) to land; horizontal distance = u × t."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ball is kicked at 20 m/s at 45°. Find the range (g = 10).",
+          "steps": [
+            "R = u² sin 90° / g.",
+            "400 × 1 / 10."
+          ],
+          "answer": "40 m"
+        },
+        "key_points": [
+          "Horizontal and vertical motions are independent.",
+          "Maximum range at 45°.",
+          "Gravity acts only vertically."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Maximum range occurs at a launch angle of…",
+          "options": [
+            "90°",
+            "45°",
+            "30°",
+            "60°"
+          ],
+          "answer": 1,
+          "hint": "sin 2θ = 1.",
+          "explain": "45°."
+        },
+        {
+          "q": "At the highest point, vertical velocity is…",
+          "options": [
+            "zero",
+            "maximum",
+            "equal to u",
+            "negative u"
+          ],
+          "answer": 0,
+          "hint": "Turning.",
+          "explain": "Zero."
+        },
+        {
+          "q": "A stone falls from 20 m when thrown horizontally. Time to land (g = 10)?",
+          "options": [
+            "4 s",
+            "1 s",
+            "20 s",
+            "2 s"
+          ],
+          "answer": 3,
+          "hint": "√(2h/g).",
+          "explain": "2 s."
+        },
+        {
+          "q": "Horizontal velocity of a projectile (no air resistance)…",
+          "options": [
+            "decreases to zero",
+            "reverses",
+            "stays constant",
+            "increases"
+          ],
+          "answer": 2,
+          "hint": "No horizontal force.",
+          "explain": "Stays constant."
+        },
+        {
+          "q": "u = 10 m/s at 30°. Time of flight (g = 10)?",
+          "options": [
+            "1.7 s",
+            "1 s",
+            "2 s",
+            "0.5 s"
+          ],
+          "answer": 1,
+          "hint": "2 × 10 × 0.5 / 10.",
+          "explain": "1 s."
+        }
+      ]
+    },
+    {
+      "code": "newtons-laws-and-momentum",
+      "title": "Newton's laws and momentum",
+      "summary": "Apply Newton's laws, momentum and impulse to collisions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Newton's laws explain how forces change motion.",
+        "sections": [
+          {
+            "heading": "The laws",
+            "body": [
+              "1st: a body stays at rest or uniform motion unless acted on by a resultant force (inertia). 2nd: F = ma (rate of change of momentum). 3rd: action and reaction are equal and opposite."
+            ]
+          },
+          {
+            "heading": "Momentum",
+            "body": [
+              "Momentum p = mv (kg m/s). Impulse = Ft = change in momentum. In collisions, total momentum is conserved: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 2 kg trolley at 3 m/s hits and sticks to a stationary 1 kg trolley. Find their common velocity.",
+          "steps": [
+            "Momentum before = 2 × 3 = 6.",
+            "6 = 3v → v = 2."
+          ],
+          "answer": "2 m/s"
+        },
+        "key_points": [
+          "F = ma.",
+          "Momentum is conserved.",
+          "Impulse = change in momentum."
+        ]
+      },
+      "practice": [
+        {
+          "q": "F = 20 N, m = 4 kg. a =",
+          "options": [
+            "24 m/s²",
+            "5 m/s²",
+            "80 m/s²",
+            "16 m/s²"
+          ],
+          "answer": 1,
+          "hint": "a = F/m.",
+          "explain": "5 m/s²."
+        },
+        {
+          "q": "Momentum of a 1,000 kg car at 20 m/s:",
+          "options": [
+            "20,000 kg m/s",
+            "50 kg m/s",
+            "1,020 kg m/s",
+            "200 kg m/s"
+          ],
+          "answer": 0,
+          "hint": "mv.",
+          "explain": "20,000."
+        },
+        {
+          "q": "Seat belts protect passengers because of…",
+          "options": [
+            "friction only",
+            "gravity only",
+            "buoyancy",
+            "inertia"
+          ],
+          "answer": 3,
+          "hint": "First law.",
+          "explain": "Inertia."
+        },
+        {
+          "q": "A rocket moves forward because of Newton's…",
+          "options": [
+            "law of gravitation",
+            "law of cooling",
+            "third law",
+            "first law"
+          ],
+          "answer": 2,
+          "hint": "Reaction.",
+          "explain": "Third law."
+        },
+        {
+          "q": "A force of 10 N acts for 3 s. Impulse =",
+          "options": [
+            "7 N s",
+            "30 N s",
+            "3.3 N s",
+            "13 N s"
+          ],
+          "answer": 1,
+          "hint": "Ft.",
+          "explain": "30 N s."
+        }
+      ]
+    },
+    {
+      "code": "circular-motion-and-gravitation",
+      "title": "Circular motion and gravitation",
+      "summary": "Describe circular motion, centripetal force and Newton's law of gravitation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Objects moving in circles need a force towards the centre.",
+        "sections": [
+          {
+            "heading": "Circular motion",
+            "body": [
+              "Angular velocity ω = θ/t; v = ωr. Centripetal acceleration = v²/r; centripetal force F = mv²/r, directed to the centre."
+            ]
+          },
+          {
+            "heading": "Gravitation",
+            "body": [
+              "F = Gm₁m₂/r² (G = 6.67 × 10⁻¹¹ N m²/kg²). g = GM/R². Satellites orbit because gravity provides the centripetal force; geostationary satellites have a 24-hour period."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 0.5 kg stone whirls at 4 m/s in a 2 m radius circle. Find the centripetal force.",
+          "steps": [
+            "F = mv²/r.",
+            "0.5 × 16 / 2."
+          ],
+          "answer": "4 N"
+        },
+        "key_points": [
+          "Centripetal force points to the centre.",
+          "F = mv²/r.",
+          "Gravity follows an inverse-square law."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Centripetal force acts…",
+          "options": [
+            "away from the centre",
+            "along the tangent",
+            "upwards",
+            "towards the centre"
+          ],
+          "answer": 3,
+          "hint": "Centre-seeking.",
+          "explain": "Towards the centre."
+        },
+        {
+          "q": "If the distance between two masses doubles, gravitational force becomes…",
+          "options": [
+            "double",
+            "four times",
+            "a quarter",
+            "half"
+          ],
+          "answer": 2,
+          "hint": "Inverse square.",
+          "explain": "A quarter."
+        },
+        {
+          "q": "v = ωr. If ω = 3 rad/s and r = 2 m, v =",
+          "options": [
+            "9 m/s",
+            "6 m/s",
+            "1.5 m/s",
+            "5 m/s"
+          ],
+          "answer": 1,
+          "hint": "Multiply.",
+          "explain": "6 m/s."
+        },
+        {
+          "q": "A geostationary satellite has a period of…",
+          "options": [
+            "24 hours",
+            "1 hour",
+            "12 hours",
+            "365 days"
+          ],
+          "answer": 0,
+          "hint": "Matches Earth.",
+          "explain": "24 hours."
+        },
+        {
+          "q": "m = 2 kg, v = 3 m/s, r = 1 m. F =",
+          "options": [
+            "6 N",
+            "9 N",
+            "1.5 N",
+            "18 N"
+          ],
+          "answer": 3,
+          "hint": "mv²/r.",
+          "explain": "18 N."
+        }
+      ]
+    },
+    {
+      "code": "simple-harmonic-motion",
+      "title": "Simple harmonic motion",
+      "summary": "Describe SHM, the simple pendulum and mass–spring systems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Simple harmonic motion is oscillation where acceleration is proportional to displacement and directed to the centre.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Amplitude (maximum displacement), period T (time for one oscillation), frequency f = 1/T. Energy changes between kinetic and potential."
+            ]
+          },
+          {
+            "heading": "Pendulum and spring",
+            "body": [
+              "Simple pendulum: T = 2π√(l/g). Mass on spring: T = 2π√(m/k). Resonance occurs when a driving frequency matches the natural frequency."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A pendulum makes 20 oscillations in 40 s. Find its period and frequency.",
+          "steps": [
+            "T = 40/20 = 2 s.",
+            "f = 1/T = 0.5 Hz."
+          ],
+          "answer": "T = 2 s, f = 0.5 Hz"
+        },
+        "key_points": [
+          "a ∝ −x in SHM.",
+          "T = 2π√(l/g).",
+          "f = 1/T."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Period of a pendulum depends on…",
+          "options": [
+            "amplitude (small)",
+            "colour",
+            "length",
+            "mass of bob"
+          ],
+          "answer": 2,
+          "hint": "l and g.",
+          "explain": "Length."
+        },
+        {
+          "q": "f = 1/T. If T = 0.25 s, f =",
+          "options": [
+            "25 Hz",
+            "4 Hz",
+            "0.25 Hz",
+            "2 Hz"
+          ],
+          "answer": 1,
+          "hint": "Reciprocal.",
+          "explain": "4 Hz."
+        },
+        {
+          "q": "Maximum displacement is the…",
+          "options": [
+            "amplitude",
+            "period",
+            "frequency",
+            "wavelength"
+          ],
+          "answer": 0,
+          "hint": "Size.",
+          "explain": "Amplitude."
+        },
+        {
+          "q": "If pendulum length is quadrupled, the period…",
+          "options": [
+            "quadruples",
+            "halves",
+            "stays the same",
+            "doubles"
+          ],
+          "answer": 3,
+          "hint": "√4.",
+          "explain": "Doubles."
+        },
+        {
+          "q": "A bridge collapsing due to matching vibrations is…",
+          "options": [
+            "diffraction",
+            "damping",
+            "resonance",
+            "refraction"
+          ],
+          "answer": 2,
+          "hint": "Natural frequency.",
+          "explain": "Resonance."
+        }
+      ]
+    },
+    {
+      "code": "machines-and-efficiency",
+      "title": "Machines and efficiency",
+      "summary": "Calculate MA, VR and efficiency for levers, pulleys and inclined planes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Machines let a small effort overcome a large load.",
+        "sections": [
+          {
+            "heading": "Definitions",
+            "body": [
+              "MA = load/effort; VR = distance moved by effort / distance moved by load; efficiency = (MA/VR) × 100% = (work output/work input) × 100%."
+            ]
+          },
+          {
+            "heading": "Velocity ratios",
+            "body": [
+              "Pulley system: VR = number of supporting strands. Inclined plane: VR = 1/sin θ (length ÷ height). Screw jack: VR = 2πr/pitch. Wheel and axle: VR = R/r."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A pulley system with VR 4 lifts 800 N with 250 N effort. Find efficiency.",
+          "steps": [
+            "MA = 800/250 = 3.2.",
+            "Efficiency = 3.2/4 × 100%."
+          ],
+          "answer": "80%"
+        },
+        "key_points": [
+          "MA = load/effort.",
+          "VR from geometry.",
+          "Efficiency < 100% due to friction."
+        ]
+      },
+      "practice": [
+        {
+          "q": "MA = 5, VR = 6. Efficiency ≈",
+          "options": [
+            "120%",
+            "30%",
+            "11%",
+            "83%"
+          ],
+          "answer": 3,
+          "hint": "5/6.",
+          "explain": "83%."
+        },
+        {
+          "q": "A block-and-tackle with 5 supporting strands has VR…",
+          "options": [
+            "2.5",
+            "1",
+            "5",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "Strands.",
+          "explain": "5."
+        },
+        {
+          "q": "Inclined plane 10 m long, 2 m high. VR =",
+          "options": [
+            "12",
+            "5",
+            "20",
+            "0.2"
+          ],
+          "answer": 1,
+          "hint": "Length/height.",
+          "explain": "5."
+        },
+        {
+          "q": "Efficiency is less than 100% because of…",
+          "options": [
+            "friction",
+            "gravity on Mars",
+            "colour",
+            "too much oil"
+          ],
+          "answer": 0,
+          "hint": "Losses.",
+          "explain": "Friction."
+        },
+        {
+          "q": "Wheel radius 40 cm, axle radius 8 cm. VR =",
+          "options": [
+            "32",
+            "320",
+            "0.2",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "R/r.",
+          "explain": "5."
+        }
+      ]
+    },
+    {
+      "code": "elasticity-and-hookes-law",
+      "title": "Elasticity and Hooke's law",
+      "summary": "Apply Hooke's law, Young's modulus and elastic potential energy.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Elastic materials return to their shape when a force is removed, up to a limit.",
+        "sections": [
+          {
+            "heading": "Hooke's law",
+            "body": [
+              "Extension is proportional to force within the elastic limit: F = ke. Beyond the elastic limit, permanent deformation occurs; the yield point and breaking point follow."
+            ]
+          },
+          {
+            "heading": "Stress, strain and energy",
+            "body": [
+              "Stress = F/A; strain = e/l; Young's modulus E = stress/strain. Energy stored = ½Fe = ½ke²."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A spring of k = 200 N/m stretches 0.1 m. Find the force and energy stored.",
+          "steps": [
+            "F = ke = 200 × 0.1 = 20 N.",
+            "E = ½ × 20 × 0.1 = 1 J."
+          ],
+          "answer": "20 N and 1 J"
+        },
+        "key_points": [
+          "F = ke within the elastic limit.",
+          "E = stress/strain.",
+          "Energy = ½Fe."
+        ]
+      },
+      "practice": [
+        {
+          "q": "k = 50 N/m, F = 10 N. Extension =",
+          "options": [
+            "0.02 m",
+            "0.2 m",
+            "500 m",
+            "5 m"
+          ],
+          "answer": 1,
+          "hint": "e = F/k.",
+          "explain": "0.2 m."
+        },
+        {
+          "q": "Stress is force per unit…",
+          "options": [
+            "area",
+            "length",
+            "volume",
+            "time"
+          ],
+          "answer": 0,
+          "hint": "F/A.",
+          "explain": "Area."
+        },
+        {
+          "q": "Strain has…",
+          "options": [
+            "unit N",
+            "unit m",
+            "unit Pa",
+            "no unit"
+          ],
+          "answer": 3,
+          "hint": "Ratio.",
+          "explain": "No unit."
+        },
+        {
+          "q": "Beyond the elastic limit, a material…",
+          "options": [
+            "returns to shape",
+            "becomes rigid",
+            "is permanently deformed",
+            "obeys Hooke's law"
+          ],
+          "answer": 2,
+          "hint": "Plastic.",
+          "explain": "Permanently deformed."
+        },
+        {
+          "q": "Energy in a spring stretched 0.2 m by 30 N:",
+          "options": [
+            "0.3 J",
+            "3 J",
+            "6 J",
+            "1.5 J"
+          ],
+          "answer": 1,
+          "hint": "½Fe.",
+          "explain": "3 J."
+        }
+      ]
+    },
+    {
+      "code": "fluids-pressure-and-archimedes-principle",
+      "title": "Fluids: pressure and Archimedes' principle",
+      "summary": "Apply pressure in fluids, Archimedes' principle and flotation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Fluids exert pressure and upthrust.",
+        "sections": [
+          {
+            "heading": "Pressure",
+            "body": [
+              "P = F/A. Pressure in a liquid = hρg. Atmospheric pressure is measured with a barometer (about 1.0 × 10⁵ Pa). Hydraulic machines use Pascal's principle."
+            ]
+          },
+          {
+            "heading": "Upthrust and flotation",
+            "body": [
+              "Archimedes: upthrust = weight of fluid displaced. Floating bodies displace their own weight. Relative density = density of substance / density of water."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the pressure at 5 m depth in water (ρ = 1000 kg/m³, g = 10).",
+          "steps": [
+            "P = hρg.",
+            "5 × 1000 × 10."
+          ],
+          "answer": "50,000 Pa (plus atmospheric pressure if asked for total)"
+        },
+        "key_points": [
+          "P = hρg.",
+          "Upthrust = weight of fluid displaced.",
+          "Floating: upthrust = weight."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Pressure = 200 N on 0.5 m² =",
+          "options": [
+            "400 Pa",
+            "100 Pa",
+            "200.5 Pa",
+            "0.0025 Pa"
+          ],
+          "answer": 0,
+          "hint": "F/A.",
+          "explain": "400 Pa."
+        },
+        {
+          "q": "A body weighs 10 N in air and 6 N in water. Upthrust =",
+          "options": [
+            "16 N",
+            "6 N",
+            "10 N",
+            "4 N"
+          ],
+          "answer": 3,
+          "hint": "Loss of weight.",
+          "explain": "4 N."
+        },
+        {
+          "q": "A floating ship displaces water equal to its…",
+          "options": [
+            "length",
+            "speed",
+            "weight",
+            "volume always"
+          ],
+          "answer": 2,
+          "hint": "Flotation.",
+          "explain": "Weight."
+        },
+        {
+          "q": "Atmospheric pressure is measured with a…",
+          "options": [
+            "thermometer",
+            "barometer",
+            "hydrometer",
+            "manometer only"
+          ],
+          "answer": 1,
+          "hint": "Weather.",
+          "explain": "Barometer."
+        },
+        {
+          "q": "Hydraulic presses work by…",
+          "options": [
+            "Pascal's principle",
+            "Hooke's law",
+            "Ohm's law",
+            "Snell's law"
+          ],
+          "answer": 0,
+          "hint": "Transmitted pressure.",
+          "explain": "Pascal's principle."
+        }
+      ]
+    },
+    {
+      "code": "gas-laws-and-kinetic-theory",
+      "title": "Gas laws and kinetic theory",
+      "summary": "Apply Boyle's, Charles's and the pressure law and explain them with kinetic theory.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The behaviour of gases follows simple laws when temperature is in kelvin.",
+        "sections": [
+          {
+            "heading": "The laws",
+            "body": [
+              "Boyle: PV = constant (T fixed). Charles: V/T = constant (P fixed). Pressure law: P/T = constant (V fixed). General: P₁V₁/T₁ = P₂V₂/T₂. T(K) = θ(°C) + 273."
+            ]
+          },
+          {
+            "heading": "Kinetic theory",
+            "body": [
+              "Gas molecules move randomly; pressure comes from collisions with the walls. Higher temperature means faster molecules and more forceful collisions. Absolute zero (0 K) is the lowest temperature."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A gas occupies 2 L at 100 kPa. Find its volume at 400 kPa (same temperature).",
+          "steps": [
+            "Boyle: P₁V₁ = P₂V₂.",
+            "100 × 2 = 400 × V₂."
+          ],
+          "answer": "0.5 L"
+        },
+        "key_points": [
+          "Use kelvin.",
+          "PV/T is constant.",
+          "Pressure comes from molecular collisions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "27°C in kelvin is…",
+          "options": [
+            "246 K",
+            "27 K",
+            "273 K",
+            "300 K"
+          ],
+          "answer": 3,
+          "hint": "+273.",
+          "explain": "300 K."
+        },
+        {
+          "q": "Boyle's law relates pressure and…",
+          "options": [
+            "mass",
+            "density only",
+            "volume",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "T constant.",
+          "explain": "Volume."
+        },
+        {
+          "q": "A gas at 300 K, 3 L is heated to 600 K at constant pressure. New volume:",
+          "options": [
+            "9 L",
+            "6 L",
+            "1.5 L",
+            "3 L"
+          ],
+          "answer": 1,
+          "hint": "Charles.",
+          "explain": "6 L."
+        },
+        {
+          "q": "Gas pressure is caused by molecules…",
+          "options": [
+            "colliding with the walls",
+            "standing still",
+            "evaporating",
+            "attracting the walls"
+          ],
+          "answer": 0,
+          "hint": "Collisions.",
+          "explain": "Colliding."
+        },
+        {
+          "q": "Absolute zero is…",
+          "options": [
+            "0°C",
+            "−100°C",
+            "273 K",
+            "0 K"
+          ],
+          "answer": 3,
+          "hint": "Lowest.",
+          "explain": "0 K."
+        }
+      ]
+    },
+    {
+      "code": "thermal-expansion-and-heat-capacity",
+      "title": "Thermal expansion and heat capacity",
+      "summary": "Calculate expansion, specific heat capacity and latent heat.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Heating changes the size and temperature of substances or makes them change state.",
+        "sections": [
+          {
+            "heading": "Expansion",
+            "body": [
+              "Linear expansivity α: ΔL = αLΔθ. Applications: gaps in railway lines, bimetallic strips in thermostats, sagging wires."
+            ]
+          },
+          {
+            "heading": "Heat quantities",
+            "body": [
+              "Q = mcΔθ (specific heat capacity c). Latent heat Q = mL (no temperature change during melting or boiling). Water: c = 4,200 J/kg K."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How much heat raises 2 kg of water from 20°C to 70°C?",
+          "steps": [
+            "Q = mcΔθ = 2 × 4,200 × 50.",
+            "= 420,000 J."
+          ],
+          "answer": "420 kJ"
+        },
+        "key_points": [
+          "Q = mcΔθ.",
+          "Q = mL during change of state.",
+          "Leave gaps for expansion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Q for 1 kg of water heated by 10 K (c = 4,200):",
+          "options": [
+            "4,200 J",
+            "420 J",
+            "42 J",
+            "42,000 J"
+          ],
+          "answer": 3,
+          "hint": "mcΔθ.",
+          "explain": "42,000 J."
+        },
+        {
+          "q": "During boiling, temperature…",
+          "options": [
+            "falls",
+            "doubles",
+            "stays constant",
+            "rises fast"
+          ],
+          "answer": 2,
+          "hint": "Latent heat.",
+          "explain": "Stays constant."
+        },
+        {
+          "q": "A bimetallic strip is used in a…",
+          "options": [
+            "transformer",
+            "thermostat",
+            "barometer",
+            "lens"
+          ],
+          "answer": 1,
+          "hint": "Bends.",
+          "explain": "Thermostat."
+        },
+        {
+          "q": "Gaps are left between railway lines to allow for…",
+          "options": [
+            "expansion",
+            "drainage",
+            "sound",
+            "magnetism"
+          ],
+          "answer": 0,
+          "hint": "Heat.",
+          "explain": "Expansion."
+        },
+        {
+          "q": "Heat to melt 0.5 kg of ice (L = 336,000 J/kg):",
+          "options": [
+            "336,000 J",
+            "672,000 J",
+            "16,800 J",
+            "168,000 J"
+          ],
+          "answer": 3,
+          "hint": "mL.",
+          "explain": "168,000 J."
+        }
+      ]
+    },
+    {
+      "code": "wave-properties",
+      "title": "Wave properties",
+      "summary": "Describe wave types, the wave equation, and reflection, refraction, diffraction and interference.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Waves transfer energy without transferring matter.",
+        "sections": [
+          {
+            "heading": "Types and equation",
+            "body": [
+              "Transverse (vibrations perpendicular to travel — light, water waves) and longitudinal (parallel — sound). v = fλ."
+            ]
+          },
+          {
+            "heading": "Properties",
+            "body": [
+              "Reflection, refraction (change of speed and direction), diffraction (spreading through gaps similar to λ), interference (superposition: constructive and destructive), polarisation (transverse only)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A radio wave has frequency 100 MHz. Find its wavelength (v = 3 × 10⁸ m/s).",
+          "steps": [
+            "λ = v/f = 3 × 10⁸ / 10⁸.",
+            "= 3 m."
+          ],
+          "answer": "3 m"
+        },
+        "key_points": [
+          "v = fλ.",
+          "Only transverse waves polarise.",
+          "Diffraction is greatest when gap ≈ λ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Sound waves are…",
+          "options": [
+            "transverse",
+            "electromagnetic",
+            "polarised",
+            "longitudinal"
+          ],
+          "answer": 3,
+          "hint": "Compressions.",
+          "explain": "Longitudinal."
+        },
+        {
+          "q": "f = 50 Hz, λ = 2 m. v =",
+          "options": [
+            "52 m/s",
+            "0.04 m/s",
+            "100 m/s",
+            "25 m/s"
+          ],
+          "answer": 2,
+          "hint": "fλ.",
+          "explain": "100 m/s."
+        },
+        {
+          "q": "Spreading of waves through a gap is…",
+          "options": [
+            "polarisation",
+            "diffraction",
+            "reflection",
+            "refraction"
+          ],
+          "answer": 1,
+          "hint": "Bending around.",
+          "explain": "Diffraction."
+        },
+        {
+          "q": "Which waves can be polarised?",
+          "options": [
+            "transverse",
+            "longitudinal",
+            "sound",
+            "all waves"
+          ],
+          "answer": 0,
+          "hint": "Perpendicular.",
+          "explain": "Transverse."
+        },
+        {
+          "q": "Two crests meeting produce…",
+          "options": [
+            "destructive interference",
+            "refraction",
+            "no effect",
+            "constructive interference"
+          ],
+          "answer": 3,
+          "hint": "Add.",
+          "explain": "Constructive."
+        }
+      ]
+    },
+    {
+      "code": "electromagnetic-spectrum",
+      "title": "Electromagnetic spectrum",
+      "summary": "Order the electromagnetic waves and describe their uses and dangers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Electromagnetic waves are transverse and travel at 3 × 10⁸ m/s in a vacuum.",
+        "sections": [
+          {
+            "heading": "The spectrum",
+            "body": [
+              "In order of increasing frequency: radio, microwaves, infrared, visible light, ultraviolet, X-rays, gamma rays."
+            ]
+          },
+          {
+            "heading": "Uses and dangers",
+            "body": [
+              "Radio: broadcasting. Microwaves: cooking, phones, satellites. Infrared: remote controls, heaters. UV: sterilising (causes sunburn). X-rays: bone imaging (ionising). Gamma: cancer treatment, sterilising instruments (very penetrating)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which EM wave is used in TV remote controls?",
+          "steps": [
+            "Remotes send invisible heat-like signals.",
+            "Infrared."
+          ],
+          "answer": "Infrared"
+        },
+        "key_points": [
+          "All travel at 3 × 10⁸ m/s.",
+          "Know the order.",
+          "High-frequency waves are ionising."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which has the longest wavelength?",
+          "options": [
+            "radio waves",
+            "gamma rays",
+            "X-rays",
+            "ultraviolet"
+          ],
+          "answer": 0,
+          "hint": "Lowest frequency.",
+          "explain": "Radio waves."
+        },
+        {
+          "q": "X-rays are used to…",
+          "options": [
+            "cook food",
+            "broadcast radio",
+            "dry clothes",
+            "image bones"
+          ],
+          "answer": 3,
+          "hint": "Medical.",
+          "explain": "Image bones."
+        },
+        {
+          "q": "Sunburn is caused by…",
+          "options": [
+            "radio",
+            "microwaves",
+            "ultraviolet",
+            "infrared"
+          ],
+          "answer": 2,
+          "hint": "UV.",
+          "explain": "Ultraviolet."
+        },
+        {
+          "q": "Speed of EM waves in vacuum is…",
+          "options": [
+            "1,500 m/s",
+            "3 × 10⁸ m/s",
+            "330 m/s",
+            "3 × 10⁵ m/s"
+          ],
+          "answer": 1,
+          "hint": "Light.",
+          "explain": "3 × 10⁸ m/s."
+        },
+        {
+          "q": "Mobile phones communicate using…",
+          "options": [
+            "microwaves",
+            "gamma rays",
+            "X-rays",
+            "UV"
+          ],
+          "answer": 0,
+          "hint": "Signals.",
+          "explain": "Microwaves."
+        }
+      ]
+    },
+    {
+      "code": "lenses-and-optical-instruments",
+      "title": "Lenses and optical instruments",
+      "summary": "Use the lens formula, magnification and describe the eye, camera and microscope.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Lenses refract light to form images.",
+        "sections": [
+          {
+            "heading": "Lens formula",
+            "body": [
+              "1/f = 1/u + 1/v (real-is-positive). Magnification m = v/u = image height/object height. Power = 1/f (dioptres, f in metres)."
+            ]
+          },
+          {
+            "heading": "Instruments and defects",
+            "body": [
+              "Eye: lens focuses on the retina. Short sight (myopia) — corrected with a diverging (concave) lens; long sight (hypermetropia) — converging (convex) lens. Camera, slide projector, simple and compound microscopes, telescopes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An object 30 cm from a convex lens of f = 10 cm. Find the image distance.",
+          "steps": [
+            "1/v = 1/10 − 1/30 = 2/30.",
+            "v = 15 cm."
+          ],
+          "answer": "15 cm (real, inverted, diminished)"
+        },
+        "key_points": [
+          "1/f = 1/u + 1/v.",
+          "m = v/u.",
+          "Myopia: concave lens."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A lens of focal length 0.5 m has power…",
+          "options": [
+            "5 D",
+            "50 D",
+            "2 D",
+            "0.5 D"
+          ],
+          "answer": 2,
+          "hint": "1/f.",
+          "explain": "2 D."
+        },
+        {
+          "q": "Short sight is corrected with a…",
+          "options": [
+            "prism",
+            "concave lens",
+            "convex lens",
+            "plane mirror"
+          ],
+          "answer": 1,
+          "hint": "Diverging.",
+          "explain": "Concave lens."
+        },
+        {
+          "q": "u = 20 cm, v = 60 cm. Magnification =",
+          "options": [
+            "3",
+            "1/3",
+            "40",
+            "80"
+          ],
+          "answer": 0,
+          "hint": "v/u.",
+          "explain": "3."
+        },
+        {
+          "q": "A simple microscope uses a…",
+          "options": [
+            "concave lens",
+            "plane mirror",
+            "concave mirror only",
+            "convex lens"
+          ],
+          "answer": 3,
+          "hint": "Magnifying glass.",
+          "explain": "Convex lens."
+        },
+        {
+          "q": "Light-sensitive layer of the eye is the…",
+          "options": [
+            "iris",
+            "pupil",
+            "retina",
+            "cornea"
+          ],
+          "answer": 2,
+          "hint": "Image.",
+          "explain": "Retina."
+        }
+      ]
+    },
+    {
+      "code": "capacitors-and-electric-fields",
+      "title": "Capacitors and electric fields",
+      "summary": "Describe electric fields, Coulomb's law and capacitors.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Charges create electric fields; capacitors store charge.",
+        "sections": [
+          {
+            "heading": "Fields",
+            "body": [
+              "Coulomb's law: F = kq₁q₂/r². Field strength E = F/q (N/C). Like charges repel; unlike attract. Field lines go from + to −."
+            ]
+          },
+          {
+            "heading": "Capacitors",
+            "body": [
+              "C = Q/V (farads). Parallel: C = C₁ + C₂. Series: 1/C = 1/C₁ + 1/C₂. Energy stored = ½CV². Uses: camera flashes, tuning circuits, smoothing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 50 μF capacitor is charged to 10 V. Find the charge and energy.",
+          "steps": [
+            "Q = CV = 50 × 10⁻⁶ × 10 = 5 × 10⁻⁴ C.",
+            "E = ½ × 50 × 10⁻⁶ × 100 = 2.5 × 10⁻³ J."
+          ],
+          "answer": "5 × 10⁻⁴ C and 2.5 mJ"
+        },
+        "key_points": [
+          "F = kq₁q₂/r².",
+          "C = Q/V.",
+          "Energy = ½CV²."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two 4 μF capacitors in parallel give…",
+          "options": [
+            "4 μF",
+            "16 μF",
+            "8 μF",
+            "2 μF"
+          ],
+          "answer": 2,
+          "hint": "Add.",
+          "explain": "8 μF."
+        },
+        {
+          "q": "Two 4 μF capacitors in series give…",
+          "options": [
+            "16 μF",
+            "2 μF",
+            "8 μF",
+            "4 μF"
+          ],
+          "answer": 1,
+          "hint": "Reciprocals.",
+          "explain": "2 μF."
+        },
+        {
+          "q": "The unit of capacitance is the…",
+          "options": [
+            "farad",
+            "henry",
+            "ohm",
+            "tesla"
+          ],
+          "answer": 0,
+          "hint": "F.",
+          "explain": "Farad."
+        },
+        {
+          "q": "If the distance between two charges doubles, the force becomes…",
+          "options": [
+            "half",
+            "double",
+            "four times",
+            "a quarter"
+          ],
+          "answer": 3,
+          "hint": "Inverse square.",
+          "explain": "A quarter."
+        },
+        {
+          "q": "Energy stored in 2 F at 3 V:",
+          "options": [
+            "3 J",
+            "18 J",
+            "9 J",
+            "6 J"
+          ],
+          "answer": 2,
+          "hint": "½CV².",
+          "explain": "9 J."
+        }
+      ]
+    },
+    {
+      "code": "electromagnetic-induction-and-ac",
+      "title": "Electromagnetic induction and AC",
+      "summary": "Explain Faraday's and Lenz's laws, generators, transformers and AC.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A changing magnetic field induces a voltage in a conductor.",
+        "sections": [
+          {
+            "heading": "Induction",
+            "body": [
+              "Faraday: induced e.m.f. is proportional to the rate of change of magnetic flux. Lenz: the induced current opposes the change causing it. Generators (dynamos) turn motion into electricity."
+            ]
+          },
+          {
+            "heading": "Transformers and AC",
+            "body": [
+              "Vs/Vp = Ns/Np. Step-up increases voltage; step-down decreases it. Ideal transformer: VpIp = VsIs. Power is transmitted at high voltage to reduce I²R losses. Nigeria's mains supply: about 230 V, 50 Hz."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A transformer has 200 primary and 20 secondary turns. With 240 V input, find the output.",
+          "steps": [
+            "Vs = Vp × Ns/Np.",
+            "240 × 20/200 = 24."
+          ],
+          "answer": "24 V (step-down)"
+        },
+        "key_points": [
+          "Changing flux induces e.m.f.",
+          "Vs/Vp = Ns/Np.",
+          "High-voltage transmission reduces losses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Np = 100, Ns = 500, Vp = 12 V. Vs =",
+          "options": [
+            "60 V",
+            "2.4 V",
+            "12 V",
+            "600 V"
+          ],
+          "answer": 0,
+          "hint": "Ratio.",
+          "explain": "60 V."
+        },
+        {
+          "q": "The induced current opposes the change causing it (law of)…",
+          "options": [
+            "Ohm",
+            "Coulomb",
+            "Hooke",
+            "Lenz"
+          ],
+          "answer": 3,
+          "hint": "Opposition.",
+          "explain": "Lenz."
+        },
+        {
+          "q": "Power is transmitted at high voltage to…",
+          "options": [
+            "make wires hotter",
+            "save poles",
+            "reduce energy losses",
+            "increase current"
+          ],
+          "answer": 2,
+          "hint": "I²R.",
+          "explain": "Reduce losses."
+        },
+        {
+          "q": "A device that changes kinetic energy to electrical is a…",
+          "options": [
+            "capacitor",
+            "generator",
+            "motor",
+            "transformer"
+          ],
+          "answer": 1,
+          "hint": "Dynamo.",
+          "explain": "Generator."
+        },
+        {
+          "q": "Transformers only work with…",
+          "options": [
+            "alternating current",
+            "direct current",
+            "batteries",
+            "static charge"
+          ],
+          "answer": 0,
+          "hint": "Changing flux.",
+          "explain": "AC."
+        }
+      ]
+    },
+    {
+      "code": "radioactivity-and-nuclear-energy",
+      "title": "Radioactivity and nuclear energy",
+      "summary": "Describe alpha, beta, gamma radiation, half-life, fission and fusion.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Unstable nuclei decay, giving out radiation.",
+        "sections": [
+          {
+            "heading": "Radiation",
+            "body": [
+              "Alpha (helium nucleus, stopped by paper, most ionising), beta (fast electron, stopped by aluminium), gamma (EM wave, reduced by thick lead). Half-life is the time for half of the nuclei to decay."
+            ]
+          },
+          {
+            "heading": "Nuclear energy",
+            "body": [
+              "Fission splits heavy nuclei (uranium-235) in reactors; fusion joins light nuclei (in the sun). E = mc². Uses: power, medicine (tracers, radiotherapy), carbon dating. Safety: shielding, distance, time limits."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A sample has a half-life of 2 days. What fraction remains after 6 days?",
+          "steps": [
+            "6 days = 3 half-lives.",
+            "(½)³."
+          ],
+          "answer": "1/8"
+        },
+        "key_points": [
+          "α, β, γ differ in penetration.",
+          "Half-life: half decays.",
+          "Fission splits; fusion joins."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which radiation is stopped by paper?",
+          "options": [
+            "alpha",
+            "beta",
+            "gamma",
+            "X-rays"
+          ],
+          "answer": 0,
+          "hint": "Heavy.",
+          "explain": "Alpha."
+        },
+        {
+          "q": "After 3 half-lives, the fraction remaining is…",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/4",
+            "1/8"
+          ],
+          "answer": 3,
+          "hint": "(½)³.",
+          "explain": "1/8."
+        },
+        {
+          "q": "The sun produces energy by…",
+          "options": [
+            "combustion",
+            "decay only",
+            "fusion",
+            "fission"
+          ],
+          "answer": 2,
+          "hint": "Joining.",
+          "explain": "Fusion."
+        },
+        {
+          "q": "Gamma rays are…",
+          "options": [
+            "neutrons",
+            "electromagnetic waves",
+            "helium nuclei",
+            "electrons"
+          ],
+          "answer": 1,
+          "hint": "No charge.",
+          "explain": "EM waves."
+        },
+        {
+          "q": "80 g of a substance with 5-year half-life after 10 years:",
+          "options": [
+            "20 g",
+            "40 g",
+            "10 g",
+            "0 g"
+          ],
+          "answer": 0,
+          "hint": "Two half-lives.",
+          "explain": "20 g."
+        }
+      ]
+    },
+    {
+      "code": "photoelectric-effect-and-the-atom",
+      "title": "Photoelectric effect and the atom",
+      "summary": "Explain the photoelectric effect, energy levels and X-ray production.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Light can behave as particles (photons) that eject electrons from metals.",
+        "sections": [
+          {
+            "heading": "Photoelectric effect",
+            "body": [
+              "E = hf (h = 6.6 × 10⁻³⁴ J s). Einstein: hf = W + ½mv²max, where W is the work function. Below the threshold frequency no electrons are emitted, however bright the light."
+            ]
+          },
+          {
+            "heading": "Energy levels",
+            "body": [
+              "Electrons occupy discrete energy levels; moving down emits a photon: hf = E₂ − E₁. This explains line spectra. X-rays are produced when fast electrons hit a metal target."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the energy of a photon of frequency 5 × 10¹⁴ Hz.",
+          "steps": [
+            "E = hf.",
+            "6.6 × 10⁻³⁴ × 5 × 10¹⁴."
+          ],
+          "answer": "3.3 × 10⁻¹⁹ J"
+        },
+        "key_points": [
+          "E = hf.",
+          "Threshold frequency needed.",
+          "Line spectra come from energy levels."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Photon energy is proportional to…",
+          "options": [
+            "speed",
+            "frequency",
+            "wavelength",
+            "brightness"
+          ],
+          "answer": 1,
+          "hint": "E = hf.",
+          "explain": "Frequency."
+        },
+        {
+          "q": "Minimum energy to free an electron from a metal is the…",
+          "options": [
+            "work function",
+            "half-life",
+            "threshold voltage",
+            "binding force"
+          ],
+          "answer": 0,
+          "hint": "W.",
+          "explain": "Work function."
+        },
+        {
+          "q": "Brighter light below threshold frequency causes…",
+          "options": [
+            "more emission",
+            "faster electrons",
+            "X-rays",
+            "no emission"
+          ],
+          "answer": 3,
+          "hint": "Frequency matters.",
+          "explain": "No emission."
+        },
+        {
+          "q": "Line spectra show that atomic energy levels are…",
+          "options": [
+            "infinite",
+            "random",
+            "discrete",
+            "continuous"
+          ],
+          "answer": 2,
+          "hint": "Quantised.",
+          "explain": "Discrete."
+        },
+        {
+          "q": "X-rays are produced when fast electrons hit a…",
+          "options": [
+            "plastic sheet",
+            "metal target",
+            "glass lens",
+            "magnet"
+          ],
+          "answer": 1,
+          "hint": "Tube.",
+          "explain": "Metal target."
+        }
+      ]
+    },
+    {
+      "code": "semiconductors-and-electronics",
+      "title": "Semiconductors and electronics",
+      "summary": "Describe semiconductors, diodes, rectification, transistors and logic gates.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Semiconductors such as silicon are the basis of modern electronics.",
+        "sections": [
+          {
+            "heading": "Semiconductors",
+            "body": [
+              "Intrinsic (pure) and extrinsic (doped): n-type (extra electrons) and p-type (holes). A p–n junction diode conducts in forward bias only, so it can rectify AC to DC."
+            ]
+          },
+          {
+            "heading": "Transistors and logic",
+            "body": [
+              "Transistors act as switches and amplifiers. Logic gates: AND (both inputs 1), OR (either 1), NOT (inverts), NAND, NOR. Truth tables show outputs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the output of an AND gate with inputs 1 and 0?",
+          "steps": [
+            "AND needs both inputs to be 1.",
+            "One input is 0."
+          ],
+          "answer": "0"
+        },
+        "key_points": [
+          "Doping makes n- and p-type.",
+          "Diodes rectify AC.",
+          "Know logic gate truth tables."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Changing AC to DC is…",
+          "options": [
+            "induction",
+            "doping",
+            "rectification",
+            "amplification"
+          ],
+          "answer": 2,
+          "hint": "Diode.",
+          "explain": "Rectification."
+        },
+        {
+          "q": "Adding impurities to a semiconductor is…",
+          "options": [
+            "smoothing",
+            "doping",
+            "rectifying",
+            "polarising"
+          ],
+          "answer": 1,
+          "hint": "Impurities.",
+          "explain": "Doping."
+        },
+        {
+          "q": "An OR gate with inputs 0 and 1 gives…",
+          "options": [
+            "1",
+            "0",
+            "2",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "Either.",
+          "explain": "1."
+        },
+        {
+          "q": "A NOT gate with input 1 gives…",
+          "options": [
+            "1",
+            "2",
+            "unchanged",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "Invert.",
+          "explain": "0."
+        },
+        {
+          "q": "A common semiconductor material is…",
+          "options": [
+            "rubber",
+            "glass",
+            "silicon",
+            "copper"
+          ],
+          "answer": 2,
+          "hint": "Chips.",
+          "explain": "Silicon."
+        }
+      ]
     }
   ]
 }

@@ -14,6 +14,22 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 6. Rates and equilibrium
 7. Organic chemistry
 8. Practical chemistry
+9. Periodic table and periodicity
+10. Chemical bonding in depth
+11. The mole and chemical calculations
+12. Volumetric analysis (titration)
+13. Gas laws in chemistry
+14. Energy changes in reactions
+15. Electrolysis
+16. Chemical equilibrium and Le Chatelier's principle
+17. Hydrocarbons: alkanes, alkenes and alkynes
+18. Alkanols, alkanoic acids and esters
+19. Polymers and petrochemicals
+20. Metals and extraction
+21. Non-metals: nitrogen, sulphur and chlorine
+22. Water, hardness and solubility
+23. Qualitative analysis
+24. Environmental chemistry
 
 ## Per topic
 

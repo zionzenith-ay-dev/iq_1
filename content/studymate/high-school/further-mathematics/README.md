@@ -14,6 +14,22 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 6. Calculus
 7. Statics and dynamics
 8. Probability distributions
+9. Binary operations
+10. Indices, logarithms and surds (advanced)
+11. Remainder and factor theorems
+12. Partial fractions
+13. Binomial expansion
+14. Sequences and series (advanced)
+15. Differentiation techniques
+16. Applications of differentiation
+17. Integration techniques
+18. Definite integrals: areas and volumes
+19. Trigonometric identities and equations
+20. Coordinate geometry of circles and conics
+21. Matrices: transformations and systems
+22. Statistics: correlation and regression
+23. Probability distributions: binomial and normal
+24. Kinematics with calculus
 
 ## Per topic
 

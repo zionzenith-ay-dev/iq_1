@@ -818,6 +818,1574 @@
           "explain": "Symmetric about μ."
         }
       ]
+    },
+    {
+      "code": "binary-operations",
+      "title": "Binary operations",
+      "summary": "Evaluate binary operations and test closure, commutativity, associativity, identity and inverse.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A binary operation combines two elements of a set to give another.",
+        "sections": [
+          {
+            "heading": "Evaluating",
+            "body": [
+              "If a * b = a + b − ab, then 2 * 3 = 2 + 3 − 6 = −1. Read definitions carefully and substitute."
+            ]
+          },
+          {
+            "heading": "Properties",
+            "body": [
+              "Closure (result stays in the set), commutative (a * b = b * a), associative, identity e (a * e = a), inverse a⁻¹ (a * a⁻¹ = e). Cayley tables display finite operations."
+            ]
+          }
+        ],
+        "example": {
+          "question": "For a * b = a + b + 2 on real numbers, find the identity element.",
+          "steps": [
+            "a * e = a + e + 2 = a.",
+            "e + 2 = 0."
+          ],
+          "answer": "e = −2"
+        },
+        "key_points": [
+          "Substitute carefully.",
+          "Identity: a * e = a.",
+          "Inverse: a * a⁻¹ = e."
+        ]
+      },
+      "practice": [
+        {
+          "q": "a * b = 2a + b. Find 3 * 4.",
+          "options": [
+            "14",
+            "10",
+            "11",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "6 + 4.",
+          "explain": "10."
+        },
+        {
+          "q": "a * b = ab − 1. Is it commutative?",
+          "options": [
+            "yes",
+            "no",
+            "only for positives",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "ab = ba.",
+          "explain": "Yes."
+        },
+        {
+          "q": "a * b = a + b − 3. Identity element:",
+          "options": [
+            "0",
+            "−3",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "a + e − 3 = a.",
+          "explain": "3."
+        },
+        {
+          "q": "With identity 3 under a * b = a + b − 3, the inverse of 5 is…",
+          "options": [
+            "3",
+            "2",
+            "1",
+            "−5"
+          ],
+          "answer": 2,
+          "hint": "5 + x − 3 = 3.",
+          "explain": "1."
+        },
+        {
+          "q": "A table showing a binary operation on a finite set is a…",
+          "options": [
+            "matrix",
+            "Cayley table",
+            "truth table",
+            "Venn table"
+          ],
+          "answer": 1,
+          "hint": "Grid.",
+          "explain": "Cayley table."
+        }
+      ]
+    },
+    {
+      "code": "indices-logarithms-and-surds-advanced",
+      "title": "Indices, logarithms and surds (advanced)",
+      "summary": "Solve exponential equations and simplify complex surd expressions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Further Mathematics extends index and logarithm work to harder equations.",
+        "sections": [
+          {
+            "heading": "Exponential equations",
+            "body": [
+              "Use substitution: 4ˣ − 5·2ˣ + 4 = 0 → let y = 2ˣ: y² − 5y + 4 = 0 → y = 1 or 4 → x = 0 or 2."
+            ]
+          },
+          {
+            "heading": "Surds and logs",
+            "body": [
+              "Rationalise compound denominators: 1/(√5 − √3) = (√5 + √3)/2. Equations like log₂x + log₂(x − 2) = 3 → x(x − 2) = 8 → x = 4 (reject −2)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve 9ˣ − 4·3ˣ + 3 = 0.",
+          "steps": [
+            "Let y = 3ˣ: y² − 4y + 3 = 0.",
+            "y = 1 or 3, so x = 0 or 1."
+          ],
+          "answer": "x = 0 or x = 1"
+        },
+        "key_points": [
+          "Substitute y = aˣ.",
+          "Check log domain.",
+          "Use conjugates."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solve 2^(x+1) = 16.",
+          "options": [
+            "15",
+            "3",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "2⁴.",
+          "explain": "3."
+        },
+        {
+          "q": "Rationalise 2/(√3 + 1).",
+          "options": [
+            "√3 − 1",
+            "√3 + 1",
+            "2√3",
+            "(√3 − 1)/2"
+          ],
+          "answer": 0,
+          "hint": "Conjugate; denominator 2.",
+          "explain": "√3 − 1."
+        },
+        {
+          "q": "log₃x + log₃3 = 2. x =",
+          "options": [
+            "9",
+            "1",
+            "6",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "log₃3x = 2.",
+          "explain": "3."
+        },
+        {
+          "q": "If 2ˣ = 8 and 3ʸ = 9, x + y =",
+          "options": [
+            "17",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "3 + 2.",
+          "explain": "5."
+        },
+        {
+          "q": "log x² − log x = log 5. x =",
+          "options": [
+            "10",
+            "5",
+            "25",
+            "√5"
+          ],
+          "answer": 1,
+          "hint": "log x = log 5.",
+          "explain": "5."
+        }
+      ]
+    },
+    {
+      "code": "remainder-and-factor-theorems",
+      "title": "Remainder and factor theorems",
+      "summary": "Apply the remainder and factor theorems and factorise cubics.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Dividing polynomials gives quotients and remainders.",
+        "sections": [
+          {
+            "heading": "Theorems",
+            "body": [
+              "Remainder theorem: when f(x) is divided by (x − a), the remainder is f(a). Factor theorem: if f(a) = 0, then (x − a) is a factor."
+            ]
+          },
+          {
+            "heading": "Factorising cubics",
+            "body": [
+              "Test small integer factors of the constant term, then divide (long division or synthetic) to get a quadratic. Example: x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the remainder when x³ + 2x − 5 is divided by (x − 2).",
+          "steps": [
+            "Remainder = f(2).",
+            "8 + 4 − 5 = 7."
+          ],
+          "answer": "7"
+        },
+        "key_points": [
+          "Remainder = f(a).",
+          "f(a) = 0 ⇒ factor.",
+          "Test factors of the constant."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Remainder when x² + 3x + 1 is divided by x − 1:",
+          "options": [
+            "0",
+            "5",
+            "1",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "f(1).",
+          "explain": "5."
+        },
+        {
+          "q": "Is (x + 1) a factor of x³ + 1?",
+          "options": [
+            "yes",
+            "no",
+            "only if x > 0",
+            "cannot tell"
+          ],
+          "answer": 0,
+          "hint": "f(−1) = 0.",
+          "explain": "Yes."
+        },
+        {
+          "q": "If (x − 2) is a factor of x² + kx − 6, k =",
+          "options": [
+            "−1",
+            "3",
+            "−5",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "4 + 2k − 6 = 0.",
+          "explain": "1."
+        },
+        {
+          "q": "Remainder when 2x³ − x + 4 is divided by x + 1:",
+          "options": [
+            "7",
+            "1",
+            "3",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "f(−1) = −2 + 1 + 4.",
+          "explain": "3."
+        },
+        {
+          "q": "A factor of x³ − 7x + 6 is…",
+          "options": [
+            "x + 2",
+            "x − 1",
+            "x + 1",
+            "x − 3"
+          ],
+          "answer": 1,
+          "hint": "f(1) = 0.",
+          "explain": "x − 1."
+        }
+      ]
+    },
+    {
+      "code": "partial-fractions",
+      "title": "Partial fractions",
+      "summary": "Resolve rational functions into partial fractions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Partial fractions split a fraction into simpler parts, useful in integration and series.",
+        "sections": [
+          {
+            "heading": "Distinct linear factors",
+            "body": [
+              "(5x + 1)/[(x + 1)(x − 1)] = A/(x + 1) + B/(x − 1). Multiply through and substitute x = 1 and x = −1 (cover-up rule)."
+            ]
+          },
+          {
+            "heading": "Other cases",
+            "body": [
+              "Repeated factor: A/(x − 1) + B/(x − 1)². Quadratic factor: (Ax + B)/(x² + 1). If the numerator degree ≥ denominator degree, divide first."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Express 1/[x(x + 1)] in partial fractions.",
+          "steps": [
+            "1 = A(x + 1) + Bx.",
+            "x = 0: A = 1; x = −1: B = −1."
+          ],
+          "answer": "1/x − 1/(x + 1)"
+        },
+        "key_points": [
+          "Match the form to the factors.",
+          "Substitute roots to find constants.",
+          "Divide first if improper."
+        ]
+      },
+      "practice": [
+        {
+          "q": "1/[(x − 1)(x − 2)] = A/(x − 1) + B/(x − 2). A =",
+          "options": [
+            "−2",
+            "−1",
+            "1",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "x = 1.",
+          "explain": "−1."
+        },
+        {
+          "q": "For a repeated factor (x + 2)², include terms in…",
+          "options": [
+            "(x + 2) and (x + 2)²",
+            "(x + 2) only",
+            "(x² + 4)",
+            "(x − 2)"
+          ],
+          "answer": 0,
+          "hint": "Both powers.",
+          "explain": "(x + 2) and (x + 2)²."
+        },
+        {
+          "q": "For a factor x² + 1, the numerator is…",
+          "options": [
+            "A",
+            "Ax²",
+            "B only",
+            "Ax + B"
+          ],
+          "answer": 3,
+          "hint": "Quadratic.",
+          "explain": "Ax + B."
+        },
+        {
+          "q": "2/[x(x + 2)] = A/x + B/(x + 2). A =",
+          "options": [
+            "−1",
+            "0",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "x = 0.",
+          "explain": "1."
+        },
+        {
+          "q": "If the numerator's degree ≥ denominator's, first…",
+          "options": [
+            "integrate",
+            "divide",
+            "differentiate",
+            "square"
+          ],
+          "answer": 1,
+          "hint": "Improper.",
+          "explain": "Divide."
+        }
+      ]
+    },
+    {
+      "code": "binomial-expansion",
+      "title": "Binomial expansion",
+      "summary": "Expand (a + b)ⁿ using Pascal's triangle and the binomial theorem.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The binomial theorem expands powers of two-term expressions.",
+        "sections": [
+          {
+            "heading": "Positive integer n",
+            "body": [
+              "(a + b)ⁿ = Σ ⁿCᵣ aⁿ⁻ʳ bʳ. Coefficients come from Pascal's triangle: 1, 4, 6, 4, 1 for n = 4. General term Tᵣ₊₁ = ⁿCᵣ aⁿ⁻ʳ bʳ."
+            ]
+          },
+          {
+            "heading": "Approximations",
+            "body": [
+              "(1 + x)ⁿ ≈ 1 + nx + n(n − 1)x²/2! for small x (valid for |x| < 1 when n is fractional or negative). Example: (1.02)⁵ ≈ 1 + 0.1 + 0.004 = 1.104."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the coefficient of x² in (1 + 2x)⁵.",
+          "steps": [
+            "Term = ⁵C₂(2x)².",
+            "10 × 4 = 40."
+          ],
+          "answer": "40"
+        },
+        "key_points": [
+          "Use ⁿCᵣ.",
+          "General term ⁿCᵣ aⁿ⁻ʳbʳ.",
+          "Approximate with the first terms."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The coefficients for n = 3 are…",
+          "options": [
+            "1, 4, 6, 4, 1",
+            "1, 3, 1",
+            "1, 3, 3, 1",
+            "1, 2, 1"
+          ],
+          "answer": 2,
+          "hint": "Pascal.",
+          "explain": "1, 3, 3, 1."
+        },
+        {
+          "q": "The number of terms in (a + b)⁶ is…",
+          "options": [
+            "12",
+            "7",
+            "6",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "n + 1.",
+          "explain": "7."
+        },
+        {
+          "q": "Coefficient of x in (1 + 3x)⁴:",
+          "options": [
+            "12",
+            "4",
+            "3",
+            "81"
+          ],
+          "answer": 0,
+          "hint": "⁴C₁ × 3.",
+          "explain": "12."
+        },
+        {
+          "q": "(1 + x)⁻¹ ≈ for small x:",
+          "options": [
+            "1 + x + x²",
+            "1 − x²",
+            "x − 1",
+            "1 − x + x²"
+          ],
+          "answer": 3,
+          "hint": "n = −1.",
+          "explain": "1 − x + x²."
+        },
+        {
+          "q": "Constant term of (x + 1/x)²:",
+          "options": [
+            "0",
+            "4",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Middle term.",
+          "explain": "2."
+        }
+      ]
+    },
+    {
+      "code": "sequences-and-series-advanced",
+      "title": "Sequences and series (advanced)",
+      "summary": "Sum arithmetic and geometric series including sum to infinity.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Series add the terms of a sequence.",
+        "sections": [
+          {
+            "heading": "AP and GP",
+            "body": [
+              "AP: Tₙ = a + (n − 1)d, Sₙ = n/2[2a + (n − 1)d]. GP: Tₙ = arⁿ⁻¹, Sₙ = a(1 − rⁿ)/(1 − r). Sum to infinity of a GP (|r| < 1): S∞ = a/(1 − r)."
+            ]
+          },
+          {
+            "heading": "Applications",
+            "body": [
+              "Recurring decimals as GPs: 0.333… = 0.3/(1 − 0.1) = 1/3. Compound interest and depreciation are GPs. Arithmetic and geometric means."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the sum to infinity of 8 + 4 + 2 + …",
+          "steps": [
+            "a = 8, r = ½.",
+            "S∞ = 8/(1 − ½)."
+          ],
+          "answer": "16"
+        },
+        "key_points": [
+          "S∞ needs |r| < 1.",
+          "Recurring decimals are GPs.",
+          "Know AP and GP formulas."
+        ]
+      },
+      "practice": [
+        {
+          "q": "S∞ of 1 + ⅓ + ⅑ + …",
+          "options": [
+            "4/3",
+            "3/2",
+            "3",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "1/(1 − ⅓).",
+          "explain": "3/2."
+        },
+        {
+          "q": "Sum of the first 10 terms of 2, 4, 6, …",
+          "options": [
+            "110",
+            "100",
+            "20",
+            "220"
+          ],
+          "answer": 0,
+          "hint": "n/2(2a + 9d).",
+          "explain": "110."
+        },
+        {
+          "q": "The 5th term of the GP 3, 6, 12, …",
+          "options": [
+            "24",
+            "96",
+            "15",
+            "48"
+          ],
+          "answer": 3,
+          "hint": "3 × 2⁴.",
+          "explain": "48."
+        },
+        {
+          "q": "0.777… as a fraction is…",
+          "options": [
+            "77/100",
+            "1/7",
+            "7/9",
+            "7/10"
+          ],
+          "answer": 2,
+          "hint": "GP.",
+          "explain": "7/9."
+        },
+        {
+          "q": "The geometric mean of 4 and 9 is…",
+          "options": [
+            "36",
+            "6",
+            "6.5",
+            "13"
+          ],
+          "answer": 1,
+          "hint": "√36.",
+          "explain": "6."
+        }
+      ]
+    },
+    {
+      "code": "differentiation-techniques",
+      "title": "Differentiation techniques",
+      "summary": "Differentiate products, quotients, composite, trigonometric and exponential functions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Differentiation finds rates of change and gradients.",
+        "sections": [
+          {
+            "heading": "Rules",
+            "body": [
+              "d/dx(xⁿ) = nxⁿ⁻¹. Product: (uv)' = u'v + uv'. Quotient: (u/v)' = (u'v − uv')/v². Chain: dy/dx = dy/du × du/dx."
+            ]
+          },
+          {
+            "heading": "Standard derivatives",
+            "body": [
+              "d/dx(sin x) = cos x, d/dx(cos x) = −sin x, d/dx(eˣ) = eˣ, d/dx(ln x) = 1/x. Implicit differentiation for equations like x² + y² = 25."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Differentiate y = (3x + 1)⁴.",
+          "steps": [
+            "Chain rule: 4(3x + 1)³ × 3.",
+            "= 12(3x + 1)³."
+          ],
+          "answer": "12(3x + 1)³"
+        },
+        "key_points": [
+          "Product, quotient, chain rules.",
+          "Know trig and exponential derivatives.",
+          "Differentiate implicitly when needed."
+        ]
+      },
+      "practice": [
+        {
+          "q": "d/dx(x³) =",
+          "options": [
+            "3x³",
+            "x⁴/4",
+            "3x²",
+            "x²"
+          ],
+          "answer": 2,
+          "hint": "Power rule.",
+          "explain": "3x²."
+        },
+        {
+          "q": "d/dx(sin 2x) =",
+          "options": [
+            "2 sin 2x",
+            "2 cos 2x",
+            "cos 2x",
+            "−2 cos 2x"
+          ],
+          "answer": 1,
+          "hint": "Chain.",
+          "explain": "2 cos 2x."
+        },
+        {
+          "q": "d/dx(e³ˣ) =",
+          "options": [
+            "3e³ˣ",
+            "e³ˣ",
+            "3xe³ˣ⁻¹",
+            "e³"
+          ],
+          "answer": 0,
+          "hint": "Chain.",
+          "explain": "3e³ˣ."
+        },
+        {
+          "q": "d/dx(x sin x) =",
+          "options": [
+            "cos x",
+            "x cos x",
+            "sin x − x cos x",
+            "sin x + x cos x"
+          ],
+          "answer": 3,
+          "hint": "Product.",
+          "explain": "sin x + x cos x."
+        },
+        {
+          "q": "d/dx(ln x) =",
+          "options": [
+            "x",
+            "eˣ",
+            "1/x",
+            "ln x"
+          ],
+          "answer": 2,
+          "hint": "Standard.",
+          "explain": "1/x."
+        }
+      ]
+    },
+    {
+      "code": "applications-of-differentiation",
+      "title": "Applications of differentiation",
+      "summary": "Find tangents, normals, stationary points, rates of change and optimisation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Derivatives solve geometry and real-world problems.",
+        "sections": [
+          {
+            "heading": "Tangents and stationary points",
+            "body": [
+              "Gradient of tangent = dy/dx at the point; normal gradient = −1/(dy/dx). Stationary points where dy/dx = 0; second derivative > 0 minimum, < 0 maximum."
+            ]
+          },
+          {
+            "heading": "Rates and optimisation",
+            "body": [
+              "Connected rates: dA/dt = dA/dr × dr/dt. Maximise area or minimise cost by setting the derivative to zero. Velocity = ds/dt, acceleration = dv/dt."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the minimum value of y = x² − 6x + 10.",
+          "steps": [
+            "dy/dx = 2x − 6 = 0 → x = 3.",
+            "y = 9 − 18 + 10 = 1; d²y/dx² = 2 > 0."
+          ],
+          "answer": "Minimum value 1 at x = 3"
+        },
+        "key_points": [
+          "dy/dx = 0 at stationary points.",
+          "Second derivative test.",
+          "Chain rule for connected rates."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gradient of y = x² at x = 3:",
+          "options": [
+            "9",
+            "3",
+            "2",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "2x.",
+          "explain": "6."
+        },
+        {
+          "q": "If d²y/dx² < 0 at a stationary point, it is a…",
+          "options": [
+            "point of inflexion",
+            "root",
+            "maximum",
+            "minimum"
+          ],
+          "answer": 2,
+          "hint": "Concave down.",
+          "explain": "Maximum."
+        },
+        {
+          "q": "s = t³ − 3t. Velocity at t = 2:",
+          "options": [
+            "12",
+            "9",
+            "2",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "3t² − 3.",
+          "explain": "9."
+        },
+        {
+          "q": "Normal gradient where tangent gradient is 2:",
+          "options": [
+            "−1/2",
+            "2",
+            "−2",
+            "1/2"
+          ],
+          "answer": 0,
+          "hint": "Perpendicular.",
+          "explain": "−1/2."
+        },
+        {
+          "q": "Stationary point of y = x² + 4x:",
+          "options": [
+            "x = 2",
+            "x = 4",
+            "x = 0",
+            "x = −2"
+          ],
+          "answer": 3,
+          "hint": "2x + 4 = 0.",
+          "explain": "x = −2."
+        }
+      ]
+    },
+    {
+      "code": "integration-techniques",
+      "title": "Integration techniques",
+      "summary": "Integrate polynomials, trigonometric and exponential functions, by substitution and partial fractions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Integration reverses differentiation.",
+        "sections": [
+          {
+            "heading": "Standard integrals",
+            "body": [
+              "∫xⁿ dx = xⁿ⁺¹/(n + 1) + c (n ≠ −1); ∫1/x dx = ln|x| + c; ∫eˣ dx = eˣ + c; ∫cos x dx = sin x + c; ∫sin x dx = −cos x + c."
+            ]
+          },
+          {
+            "heading": "Methods",
+            "body": [
+              "Substitution: ∫2x(x² + 1)³ dx, let u = x² + 1 → (x² + 1)⁴/4 + c. Partial fractions for rational functions. Integration by parts: ∫u dv = uv − ∫v du."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find ∫(3x² + 4x) dx.",
+          "steps": [
+            "Integrate term by term.",
+            "x³ + 2x² + c."
+          ],
+          "answer": "x³ + 2x² + c"
+        },
+        "key_points": [
+          "Add the constant c.",
+          "Use substitution for composite functions.",
+          "By parts for products."
+        ]
+      },
+      "practice": [
+        {
+          "q": "∫x² dx =",
+          "options": [
+            "x³ + c",
+            "3x³ + c",
+            "x³/3 + c",
+            "2x + c"
+          ],
+          "answer": 2,
+          "hint": "Power.",
+          "explain": "x³/3 + c."
+        },
+        {
+          "q": "∫cos x dx =",
+          "options": [
+            "−cos x + c",
+            "sin x + c",
+            "−sin x + c",
+            "cos x + c"
+          ],
+          "answer": 1,
+          "hint": "Standard.",
+          "explain": "sin x + c."
+        },
+        {
+          "q": "∫e²ˣ dx =",
+          "options": [
+            "½e²ˣ + c",
+            "2e²ˣ + c",
+            "e²ˣ + c",
+            "e²ˣ/x + c"
+          ],
+          "answer": 0,
+          "hint": "Divide by 2.",
+          "explain": "½e²ˣ + c."
+        },
+        {
+          "q": "∫1/x dx =",
+          "options": [
+            "x⁻² + c",
+            "1/x² + c",
+            "eˣ + c",
+            "ln|x| + c"
+          ],
+          "answer": 3,
+          "hint": "Special.",
+          "explain": "ln|x| + c."
+        },
+        {
+          "q": "∫(2x + 1) dx =",
+          "options": [
+            "x² + c",
+            "2x² + x + c",
+            "x² + x + c",
+            "2 + c"
+          ],
+          "answer": 2,
+          "hint": "Term by term.",
+          "explain": "x² + x + c."
+        }
+      ]
+    },
+    {
+      "code": "definite-integrals-areas-and-volumes",
+      "title": "Definite integrals: areas and volumes",
+      "summary": "Evaluate definite integrals and find areas and volumes of revolution.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Definite integrals give exact areas and volumes.",
+        "sections": [
+          {
+            "heading": "Areas",
+            "body": [
+              "∫ₐᵇ f(x) dx = F(b) − F(a). Area between curve and x-axis; split where the curve crosses the axis. Area between two curves = ∫(upper − lower) dx."
+            ]
+          },
+          {
+            "heading": "Volumes of revolution",
+            "body": [
+              "Rotating y = f(x) about the x-axis from a to b: V = π∫ₐᵇ y² dx."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find ∫₀² 3x² dx.",
+          "steps": [
+            "[x³]₀² = 8 − 0.",
+            "= 8."
+          ],
+          "answer": "8"
+        },
+        "key_points": [
+          "F(b) − F(a).",
+          "Split areas below the axis.",
+          "V = π∫y² dx."
+        ]
+      },
+      "practice": [
+        {
+          "q": "∫₁³ 2x dx =",
+          "options": [
+            "8",
+            "9",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "[x²] = 9 − 1.",
+          "explain": "8."
+        },
+        {
+          "q": "Area under y = 1 from x = 0 to 5:",
+          "options": [
+            "1",
+            "0",
+            "25",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Rectangle.",
+          "explain": "5."
+        },
+        {
+          "q": "Volume of revolution uses…",
+          "options": [
+            "2π∫y dx",
+            "π∫x dx",
+            "π∫y² dx",
+            "∫y dx"
+          ],
+          "answer": 2,
+          "hint": "Discs.",
+          "explain": "π∫y² dx."
+        },
+        {
+          "q": "∫₀¹ (x + 1) dx =",
+          "options": [
+            "1/2",
+            "3/2",
+            "1",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "[x²/2 + x].",
+          "explain": "3/2."
+        },
+        {
+          "q": "Area between y = x and y = x² from 0 to 1:",
+          "options": [
+            "1/6",
+            "1/2",
+            "1/3",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "½ − ⅓.",
+          "explain": "1/6."
+        }
+      ]
+    },
+    {
+      "code": "trigonometric-identities-and-equations",
+      "title": "Trigonometric identities and equations",
+      "summary": "Use compound and double angle formulae and solve trigonometric equations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Identities connect trigonometric functions and help solve equations.",
+        "sections": [
+          {
+            "heading": "Identities",
+            "body": [
+              "sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ. Compound: sin(A ± B) = sin A cos B ± cos A sin B; cos(A ± B) = cos A cos B ∓ sin A sin B. Double: sin 2A = 2 sin A cos A; cos 2A = cos²A − sin²A = 1 − 2 sin²A."
+            ]
+          },
+          {
+            "heading": "Equations",
+            "body": [
+              "Solve 2 sin θ = 1 for 0° ≤ θ ≤ 360°: sin θ = ½ → θ = 30°, 150°. Use CAST to find all solutions in range. Express a cos θ + b sin θ as R cos(θ − α)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find sin 75° exactly.",
+          "steps": [
+            "sin(45° + 30°) = sin45 cos30 + cos45 sin30.",
+            "(√2/2)(√3/2) + (√2/2)(½)."
+          ],
+          "answer": "(√6 + √2)/4"
+        },
+        "key_points": [
+          "sin² + cos² = 1.",
+          "Compound and double angles.",
+          "Find all solutions with CAST."
+        ]
+      },
+      "practice": [
+        {
+          "q": "sin²30° + cos²30° =",
+          "options": [
+            "0",
+            "2",
+            "1",
+            "½"
+          ],
+          "answer": 2,
+          "hint": "Identity.",
+          "explain": "1."
+        },
+        {
+          "q": "sin 2A =",
+          "options": [
+            "cos²A − sin²A",
+            "2 sin A cos A",
+            "sin²A",
+            "2 sin A"
+          ],
+          "answer": 1,
+          "hint": "Double angle.",
+          "explain": "2 sin A cos A."
+        },
+        {
+          "q": "Solve cos θ = ½ for 0° ≤ θ < 360°.",
+          "options": [
+            "60°, 300°",
+            "30°, 150°",
+            "60°, 120°",
+            "45°, 315°"
+          ],
+          "answer": 0,
+          "hint": "First and fourth quadrants.",
+          "explain": "60°, 300°."
+        },
+        {
+          "q": "cos(A + B) =",
+          "options": [
+            "cos A cos B + sin A sin B",
+            "sin A cos B + cos A sin B",
+            "cos A + cos B",
+            "cos A cos B − sin A sin B"
+          ],
+          "answer": 3,
+          "hint": "Sign changes.",
+          "explain": "cos A cos B − sin A sin B."
+        },
+        {
+          "q": "1 + tan²θ =",
+          "options": [
+            "cot²θ",
+            "1",
+            "sec²θ",
+            "cosec²θ"
+          ],
+          "answer": 2,
+          "hint": "Divide by cos².",
+          "explain": "sec²θ."
+        }
+      ]
+    },
+    {
+      "code": "coordinate-geometry-of-circles-and-conics",
+      "title": "Coordinate geometry of circles and conics",
+      "summary": "Find equations of circles, tangents, and recognise parabola, ellipse and hyperbola.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Coordinate geometry describes curves with equations.",
+        "sections": [
+          {
+            "heading": "Circles",
+            "body": [
+              "(x − a)² + (y − b)² = r² has centre (a, b), radius r. General form x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f), radius √(g² + f² − c). Tangent is perpendicular to the radius."
+            ]
+          },
+          {
+            "heading": "Conics",
+            "body": [
+              "Parabola y² = 4ax (focus (a, 0)). Ellipse x²/a² + y²/b² = 1. Hyperbola x²/a² − y²/b² = 1. Locus problems give these equations."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the centre and radius of x² + y² − 4x + 6y − 3 = 0.",
+          "steps": [
+            "g = −2, f = 3: centre (2, −3).",
+            "r = √(4 + 9 + 3) = 4."
+          ],
+          "answer": "Centre (2, −3), radius 4"
+        },
+        "key_points": [
+          "Centre (−g, −f).",
+          "r = √(g² + f² − c).",
+          "Know the standard conics."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Centre of (x − 1)² + (y + 2)² = 9:",
+          "options": [
+            "(3, 3)",
+            "(1, −2)",
+            "(−1, 2)",
+            "(1, 2)"
+          ],
+          "answer": 1,
+          "hint": "Signs.",
+          "explain": "(1, −2)."
+        },
+        {
+          "q": "Radius of x² + y² = 25:",
+          "options": [
+            "5",
+            "25",
+            "12.5",
+            "√5"
+          ],
+          "answer": 0,
+          "hint": "√25.",
+          "explain": "5."
+        },
+        {
+          "q": "y² = 8x has focus at…",
+          "options": [
+            "(8, 0)",
+            "(0, 2)",
+            "(4, 0)",
+            "(2, 0)"
+          ],
+          "answer": 3,
+          "hint": "4a = 8.",
+          "explain": "(2, 0)."
+        },
+        {
+          "q": "x²/9 + y²/4 = 1 is an…",
+          "options": [
+            "parabola",
+            "circle",
+            "ellipse",
+            "hyperbola"
+          ],
+          "answer": 2,
+          "hint": "Plus.",
+          "explain": "Ellipse."
+        },
+        {
+          "q": "Radius of x² + y² − 6x − 8y = 0:",
+          "options": [
+            "7",
+            "5",
+            "10",
+            "25"
+          ],
+          "answer": 1,
+          "hint": "√(9 + 16).",
+          "explain": "5."
+        }
+      ]
+    },
+    {
+      "code": "matrices-transformations-and-systems",
+      "title": "Matrices: transformations and systems",
+      "summary": "Use matrices for linear transformations and to solve simultaneous equations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Matrices represent transformations and systems of equations.",
+        "sections": [
+          {
+            "heading": "Inverses and systems",
+            "body": [
+              "For A = [[a, b], [c, d]], det A = ad − bc and A⁻¹ = (1/det)[[d, −b], [−c, a]]. Solve AX = B by X = A⁻¹B, or use Cramer's rule. Singular matrices (det = 0) have no inverse."
+            ]
+          },
+          {
+            "heading": "Transformations",
+            "body": [
+              "Reflection in the x-axis [[1, 0], [0, −1]], rotation 90° anticlockwise [[0, −1], [1, 0]], enlargement scale k [[k, 0], [0, k]]. Area scale factor = |det|."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the determinant of [[3, 2], [1, 4]].",
+          "steps": [
+            "det = ad − bc.",
+            "12 − 2."
+          ],
+          "answer": "10"
+        },
+        "key_points": [
+          "det = ad − bc.",
+          "A⁻¹ exists if det ≠ 0.",
+          "|det| = area scale factor."
+        ]
+      },
+      "practice": [
+        {
+          "q": "det [[2, 1], [4, 3]] =",
+          "options": [
+            "2",
+            "10",
+            "−2",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "6 − 4.",
+          "explain": "2."
+        },
+        {
+          "q": "A matrix with det = 0 is…",
+          "options": [
+            "identity",
+            "inverse",
+            "orthogonal",
+            "singular"
+          ],
+          "answer": 3,
+          "hint": "No inverse.",
+          "explain": "Singular."
+        },
+        {
+          "q": "Reflection in the x-axis matrix:",
+          "options": [
+            "[[0, 1], [1, 0]]",
+            "[[1, 0], [0, 1]]",
+            "[[1, 0], [0, −1]]",
+            "[[−1, 0], [0, 1]]"
+          ],
+          "answer": 2,
+          "hint": "y changes sign.",
+          "explain": "[[1, 0], [0, −1]]."
+        },
+        {
+          "q": "An enlargement of scale 3 multiplies areas by…",
+          "options": [
+            "27",
+            "9",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "det.",
+          "explain": "9."
+        },
+        {
+          "q": "The inverse of [[2, 0], [0, 4]] is…",
+          "options": [
+            "[[½, 0], [0, ¼]]",
+            "[[4, 0], [0, 2]]",
+            "[[−2, 0], [0, −4]]",
+            "[[2, 0], [0, 4]]"
+          ],
+          "answer": 0,
+          "hint": "Diagonal.",
+          "explain": "[[½, 0], [0, ¼]]."
+        }
+      ]
+    },
+    {
+      "code": "statistics-correlation-and-regression",
+      "title": "Statistics: correlation and regression",
+      "summary": "Compute Spearman's rank correlation and regression lines.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Correlation measures how two variables are related.",
+        "sections": [
+          {
+            "heading": "Correlation",
+            "body": [
+              "Scatter diagrams show positive, negative or no correlation. Spearman's rank: rₛ = 1 − 6Σd²/[n(n² − 1)], between −1 and +1. Pearson's coefficient for numerical data."
+            ]
+          },
+          {
+            "heading": "Regression",
+            "body": [
+              "Line of best fit y = a + bx by least squares: b = Sxy/Sxx, a = ȳ − bx̄. Use it to estimate values within the data range (interpolation)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "For 5 pairs with Σd² = 4, find Spearman's rₛ.",
+          "steps": [
+            "rₛ = 1 − 6(4)/[5(24)].",
+            "1 − 24/120 = 0.8."
+          ],
+          "answer": "0.8 (strong positive)"
+        },
+        "key_points": [
+          "rₛ between −1 and 1.",
+          "Regression line through (x̄, ȳ).",
+          "Avoid extrapolation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "rₛ = −0.9 indicates…",
+          "options": [
+            "perfect positive",
+            "strong negative correlation",
+            "weak positive",
+            "no correlation"
+          ],
+          "answer": 1,
+          "hint": "Near −1.",
+          "explain": "Strong negative."
+        },
+        {
+          "q": "The regression line passes through…",
+          "options": [
+            "(x̄, ȳ)",
+            "(0, 0) always",
+            "(1, 1)",
+            "the maximum point"
+          ],
+          "answer": 0,
+          "hint": "Means.",
+          "explain": "(x̄, ȳ)."
+        },
+        {
+          "q": "n = 4, Σd² = 2. rₛ =",
+          "options": [
+            "0.6",
+            "0.9",
+            "0.2",
+            "0.8"
+          ],
+          "answer": 3,
+          "hint": "1 − 12/60.",
+          "explain": "0.8."
+        },
+        {
+          "q": "A correlation coefficient of 0 means…",
+          "options": [
+            "negative only",
+            "error",
+            "no linear correlation",
+            "perfect correlation"
+          ],
+          "answer": 2,
+          "hint": "Unrelated.",
+          "explain": "No linear correlation."
+        },
+        {
+          "q": "Estimating outside the data range is…",
+          "options": [
+            "ranking",
+            "extrapolation",
+            "interpolation",
+            "regression"
+          ],
+          "answer": 1,
+          "hint": "Risky.",
+          "explain": "Extrapolation."
+        }
+      ]
+    },
+    {
+      "code": "probability-distributions-binomial-and-normal",
+      "title": "Probability distributions: binomial and normal",
+      "summary": "Use binomial and normal distributions to find probabilities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Probability distributions model random variables.",
+        "sections": [
+          {
+            "heading": "Binomial",
+            "body": [
+              "X ~ B(n, p): P(X = r) = ⁿCᵣ pʳ(1 − p)ⁿ⁻ʳ. Mean np, variance np(1 − p). Fixed trials, two outcomes, constant p, independent trials."
+            ]
+          },
+          {
+            "heading": "Normal",
+            "body": [
+              "Bell-shaped, symmetric about μ. Standardise Z = (X − μ)/σ and use tables. About 68% within 1σ, 95% within 2σ, 99.7% within 3σ."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A fair coin is tossed 4 times. Find P(exactly 2 heads).",
+          "steps": [
+            "⁴C₂ (½)²(½)².",
+            "6 × 1/16."
+          ],
+          "answer": "3/8"
+        },
+        "key_points": [
+          "Binomial: ⁿCᵣpʳqⁿ⁻ʳ.",
+          "Mean np.",
+          "Z = (X − μ)/σ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Mean of B(20, 0.3):",
+          "options": [
+            "0.3",
+            "6",
+            "14",
+            "4.2"
+          ],
+          "answer": 1,
+          "hint": "np.",
+          "explain": "6."
+        },
+        {
+          "q": "Variance of B(10, 0.5):",
+          "options": [
+            "2.5",
+            "5",
+            "0.5",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "npq.",
+          "explain": "2.5."
+        },
+        {
+          "q": "X ~ N(50, 25). Z for X = 60:",
+          "options": [
+            "10",
+            "0.4",
+            "1",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "σ = 5.",
+          "explain": "2."
+        },
+        {
+          "q": "About what % of a normal distribution lies within 1σ of the mean?",
+          "options": [
+            "50%",
+            "99.7%",
+            "68%",
+            "95%"
+          ],
+          "answer": 2,
+          "hint": "Empirical rule.",
+          "explain": "68%."
+        },
+        {
+          "q": "P(X = 0) for B(3, ½):",
+          "options": [
+            "0",
+            "1/8",
+            "1/2",
+            "3/8"
+          ],
+          "answer": 1,
+          "hint": "(½)³.",
+          "explain": "1/8."
+        }
+      ]
+    },
+    {
+      "code": "kinematics-with-calculus",
+      "title": "Kinematics with calculus",
+      "summary": "Use calculus for displacement, velocity and acceleration with variable acceleration.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "When acceleration varies, calculus links displacement, velocity and acceleration.",
+        "sections": [
+          {
+            "heading": "Relationships",
+            "body": [
+              "v = ds/dt, a = dv/dt = d²s/dt². Integrate backwards: v = ∫a dt, s = ∫v dt, using initial conditions to find constants."
+            ]
+          },
+          {
+            "heading": "Problems",
+            "body": [
+              "Find when a particle is at rest (v = 0), maximum displacement, and distance travelled (account for changes in direction)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "s = t³ − 6t² + 9t. When is the particle at rest?",
+          "steps": [
+            "v = 3t² − 12t + 9 = 0.",
+            "t² − 4t + 3 = 0 → t = 1 or 3."
+          ],
+          "answer": "t = 1 s and t = 3 s"
+        },
+        "key_points": [
+          "Differentiate s for v and a.",
+          "Integrate a for v and s.",
+          "Use initial conditions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "s = 4t² + 3t. v at t = 1:",
+          "options": [
+            "11",
+            "7",
+            "8",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "8t + 3.",
+          "explain": "11."
+        },
+        {
+          "q": "v = 6t. a =",
+          "options": [
+            "6t",
+            "3t²",
+            "0",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Differentiate.",
+          "explain": "6."
+        },
+        {
+          "q": "a = 2 m/s², v = 0 at t = 0. v at t = 5:",
+          "options": [
+            "25 m/s",
+            "2 m/s",
+            "10 m/s",
+            "5 m/s"
+          ],
+          "answer": 2,
+          "hint": "∫a dt.",
+          "explain": "10 m/s."
+        },
+        {
+          "q": "A particle is at rest when…",
+          "options": [
+            "t = 0",
+            "v = 0",
+            "a = 0",
+            "s = 0"
+          ],
+          "answer": 1,
+          "hint": "Velocity.",
+          "explain": "v = 0."
+        },
+        {
+          "q": "v = 3t², s = 0 at t = 0. s at t = 2:",
+          "options": [
+            "8",
+            "12",
+            "6",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "t³.",
+          "explain": "8."
+        }
+      ]
     }
   ]
 }

@@ -817,6 +817,1672 @@
           "explain": "AfCFTA."
         }
       ]
+    },
+    {
+      "code": "economic-systems",
+      "title": "Economic systems",
+      "summary": "Compare capitalist, socialist, mixed and traditional economies.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every society must decide what to produce, how, and for whom.",
+        "sections": [
+          {
+            "heading": "Systems",
+            "body": [
+              "Capitalism (market economy): private ownership, price mechanism, profit motive. Socialism (command economy): state ownership and planning. Mixed economy: both private and public sectors — Nigeria. Traditional: custom and subsistence."
+            ]
+          },
+          {
+            "heading": "Evaluation",
+            "body": [
+              "Market economies encourage efficiency and choice but can cause inequality. Command economies aim for equality but can be inefficient. Mixed economies try to balance both."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What type of economy is Nigeria?",
+          "steps": [
+            "Both private firms and government enterprises operate.",
+            "That is a mixed economy."
+          ],
+          "answer": "A mixed economy"
+        },
+        "key_points": [
+          "Basic economic questions: what, how, for whom.",
+          "Capitalism uses prices.",
+          "Nigeria is mixed."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An economy where government owns and plans production is…",
+          "options": [
+            "socialist/command",
+            "capitalist",
+            "traditional",
+            "barter"
+          ],
+          "answer": 0,
+          "hint": "State.",
+          "explain": "Command."
+        },
+        {
+          "q": "The price mechanism allocates resources in a…",
+          "options": [
+            "command economy",
+            "traditional economy",
+            "no economy",
+            "market economy"
+          ],
+          "answer": 3,
+          "hint": "Prices.",
+          "explain": "Market economy."
+        },
+        {
+          "q": "Nigeria operates a…",
+          "options": [
+            "pure capitalist economy",
+            "traditional economy",
+            "mixed economy",
+            "pure socialist economy"
+          ],
+          "answer": 2,
+          "hint": "Both sectors.",
+          "explain": "Mixed."
+        },
+        {
+          "q": "A feature of capitalism is…",
+          "options": [
+            "state farms only",
+            "private ownership",
+            "central planning",
+            "no profit"
+          ],
+          "answer": 1,
+          "hint": "Owners.",
+          "explain": "Private ownership."
+        },
+        {
+          "q": "A disadvantage of a market economy is…",
+          "options": [
+            "income inequality",
+            "too little choice",
+            "no innovation",
+            "no competition"
+          ],
+          "answer": 0,
+          "hint": "Gaps.",
+          "explain": "Inequality."
+        }
+      ]
+    },
+    {
+      "code": "elasticity-of-demand-and-supply",
+      "title": "Elasticity of demand and supply",
+      "summary": "Calculate and interpret price, income and cross elasticity.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Elasticity measures how responsive quantity is to a change in another variable.",
+        "sections": [
+          {
+            "heading": "Price elasticity of demand",
+            "body": [
+              "PED = % change in quantity demanded ÷ % change in price. |PED| > 1 elastic, < 1 inelastic, = 1 unitary. Determinants: substitutes, necessity, proportion of income, time."
+            ]
+          },
+          {
+            "heading": "Other elasticities",
+            "body": [
+              "Income elasticity (normal goods positive, inferior goods negative). Cross elasticity (substitutes positive, complements negative). Price elasticity of supply depends on time and spare capacity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Price rises 10% and quantity demanded falls 5%. Find PED.",
+          "steps": [
+            "PED = −5% ÷ 10%.",
+            "= −0.5 (inelastic)."
+          ],
+          "answer": "−0.5, inelastic"
+        },
+        "key_points": [
+          "|PED| > 1 is elastic.",
+          "Necessities are inelastic.",
+          "Substitutes have positive cross elasticity."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If |PED| = 2, demand is…",
+          "options": [
+            "inelastic",
+            "unitary",
+            "perfectly inelastic",
+            "elastic"
+          ],
+          "answer": 3,
+          "hint": "> 1.",
+          "explain": "Elastic."
+        },
+        {
+          "q": "Demand for salt is usually…",
+          "options": [
+            "perfectly elastic",
+            "unitary",
+            "inelastic",
+            "elastic"
+          ],
+          "answer": 2,
+          "hint": "Necessity.",
+          "explain": "Inelastic."
+        },
+        {
+          "q": "Inferior goods have income elasticity that is…",
+          "options": [
+            "infinite",
+            "negative",
+            "positive",
+            "zero"
+          ],
+          "answer": 1,
+          "hint": "Income up, demand down.",
+          "explain": "Negative."
+        },
+        {
+          "q": "Tea and coffee have cross elasticity that is…",
+          "options": [
+            "positive",
+            "negative",
+            "zero",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "Substitutes.",
+          "explain": "Positive."
+        },
+        {
+          "q": "Price up 20%, quantity down 20%. PED =",
+          "options": [
+            "−2",
+            "−0.5",
+            "0",
+            "−1 (unitary)"
+          ],
+          "answer": 3,
+          "hint": "Equal.",
+          "explain": "Unitary."
+        }
+      ]
+    },
+    {
+      "code": "price-control-and-government-intervention",
+      "title": "Price control and government intervention",
+      "summary": "Explain maximum and minimum prices, subsidies and taxes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Governments sometimes interfere with market prices.",
+        "sections": [
+          {
+            "heading": "Price controls",
+            "body": [
+              "Maximum price (price ceiling) below equilibrium causes shortages, queues and black markets (e.g. fuel price control). Minimum price (floor) above equilibrium causes surpluses (e.g. minimum wage, guaranteed farm prices)."
+            ]
+          },
+          {
+            "heading": "Taxes and subsidies",
+            "body": [
+              "Indirect taxes (VAT, excise) raise prices and reduce quantity. Subsidies lower prices and raise output. Incidence depends on elasticity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What happens if government fixes the price of petrol below the market price?",
+          "steps": [
+            "Quantity demanded exceeds quantity supplied.",
+            "Shortages, queues and black markets follow."
+          ],
+          "answer": "Shortages, long queues and black-market selling"
+        },
+        "key_points": [
+          "Ceilings cause shortages.",
+          "Floors cause surpluses.",
+          "Taxes raise prices; subsidies lower them."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A price ceiling below equilibrium leads to…",
+          "options": [
+            "lower demand",
+            "shortage",
+            "surplus",
+            "no change"
+          ],
+          "answer": 1,
+          "hint": "Excess demand.",
+          "explain": "Shortage."
+        },
+        {
+          "q": "Minimum wage is an example of a…",
+          "options": [
+            "price floor",
+            "price ceiling",
+            "subsidy",
+            "tax"
+          ],
+          "answer": 0,
+          "hint": "Above.",
+          "explain": "Price floor."
+        },
+        {
+          "q": "VAT is an…",
+          "options": [
+            "direct tax",
+            "subsidy",
+            "tariff only",
+            "indirect tax"
+          ],
+          "answer": 3,
+          "hint": "On spending.",
+          "explain": "Indirect tax."
+        },
+        {
+          "q": "Illegal selling above the control price is…",
+          "options": [
+            "stock market",
+            "free market",
+            "black market",
+            "open market"
+          ],
+          "answer": 2,
+          "hint": "Illegal.",
+          "explain": "Black market."
+        },
+        {
+          "q": "A subsidy to producers usually…",
+          "options": [
+            "creates shortages",
+            "lowers prices",
+            "raises prices",
+            "cuts output"
+          ],
+          "answer": 1,
+          "hint": "Cost down.",
+          "explain": "Lowers prices."
+        }
+      ]
+    },
+    {
+      "code": "theory-of-consumer-behaviour",
+      "title": "Theory of consumer behaviour",
+      "summary": "Explain utility, diminishing marginal utility and consumer equilibrium.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Consumers aim to get the greatest satisfaction from their income.",
+        "sections": [
+          {
+            "heading": "Utility",
+            "body": [
+              "Total utility is overall satisfaction; marginal utility is the extra satisfaction from one more unit. Law of diminishing marginal utility: MU falls as more is consumed."
+            ]
+          },
+          {
+            "heading": "Consumer equilibrium",
+            "body": [
+              "A consumer maximises satisfaction when MUₐ/Pₐ = MU_b/P_b. This explains the downward-sloping demand curve and the paradox of value (water vs diamonds)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does the third plate of rice give less satisfaction than the first?",
+          "steps": [
+            "Each extra unit adds less satisfaction.",
+            "This is diminishing marginal utility."
+          ],
+          "answer": "Because of diminishing marginal utility"
+        },
+        "key_points": [
+          "MU falls with consumption.",
+          "Equilibrium: MU/P equal.",
+          "Explains demand curves."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Satisfaction from consuming a good is…",
+          "options": [
+            "utility",
+            "cost",
+            "revenue",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "Satisfaction.",
+          "explain": "Utility."
+        },
+        {
+          "q": "Extra satisfaction from one more unit is…",
+          "options": [
+            "total utility",
+            "average cost",
+            "marginal cost",
+            "marginal utility"
+          ],
+          "answer": 3,
+          "hint": "Extra.",
+          "explain": "Marginal utility."
+        },
+        {
+          "q": "When MU = 0, total utility is…",
+          "options": [
+            "negative",
+            "rising fast",
+            "at its maximum",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "Peak.",
+          "explain": "Maximum."
+        },
+        {
+          "q": "Consumer equilibrium requires MU/P to be…",
+          "options": [
+            "negative",
+            "equal across goods",
+            "zero",
+            "maximised for one good"
+          ],
+          "answer": 1,
+          "hint": "Balance.",
+          "explain": "Equal."
+        },
+        {
+          "q": "Water is cheap but vital; diamonds are dear — this is the…",
+          "options": [
+            "paradox of value",
+            "law of demand",
+            "Engel's law",
+            "Say's law"
+          ],
+          "answer": 0,
+          "hint": "Adam Smith.",
+          "explain": "Paradox of value."
+        }
+      ]
+    },
+    {
+      "code": "labour-market-and-wages",
+      "title": "Labour market and wages",
+      "summary": "Explain the supply of and demand for labour, wage determination and trade unions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Wages are the price of labour.",
+        "sections": [
+          {
+            "heading": "Labour supply and demand",
+            "body": [
+              "Labour demand is derived from demand for goods. Supply depends on population, wages, education and working conditions. Efficiency of labour depends on training, health and tools."
+            ]
+          },
+          {
+            "heading": "Wages and unions",
+            "body": [
+              "Wage theories: marginal productivity, bargaining. Trade unions (NLC, TUC) negotiate pay and conditions through collective bargaining and strikes. Mobility of labour: occupational and geographical."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is demand for labour a derived demand?",
+          "steps": [
+            "Firms hire workers to make goods.",
+            "Demand depends on demand for those goods."
+          ],
+          "answer": "It depends on demand for the goods and services labour produces"
+        },
+        "key_points": [
+          "Derived demand.",
+          "Unions bargain collectively.",
+          "Mobility affects wages."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Negotiating wages between unions and employers is…",
+          "options": [
+            "arbitration only",
+            "strike",
+            "lockout",
+            "collective bargaining"
+          ],
+          "answer": 3,
+          "hint": "Together.",
+          "explain": "Collective bargaining."
+        },
+        {
+          "q": "Demand for labour is…",
+          "options": [
+            "composite",
+            "joint only",
+            "derived",
+            "direct"
+          ],
+          "answer": 2,
+          "hint": "From goods.",
+          "explain": "Derived."
+        },
+        {
+          "q": "Moving from one job to another is…",
+          "options": [
+            "migration only",
+            "occupational mobility",
+            "geographical mobility",
+            "unemployment"
+          ],
+          "answer": 1,
+          "hint": "Job.",
+          "explain": "Occupational mobility."
+        },
+        {
+          "q": "Nigeria's main labour union is the…",
+          "options": [
+            "NLC",
+            "NBA",
+            "NMA",
+            "NUJ"
+          ],
+          "answer": 0,
+          "hint": "Labour Congress.",
+          "explain": "NLC."
+        },
+        {
+          "q": "Efficiency of labour improves with…",
+          "options": [
+            "poor health",
+            "bad tools",
+            "long hours only",
+            "training"
+          ],
+          "answer": 3,
+          "hint": "Skills.",
+          "explain": "Training."
+        }
+      ]
+    },
+    {
+      "code": "business-organisations",
+      "title": "Business organisations",
+      "summary": "Compare sole proprietorship, partnership, companies, co-operatives and public enterprises.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Firms are organised in different ways that affect capital, risk and control.",
+        "sections": [
+          {
+            "heading": "Private sector",
+            "body": [
+              "Sole proprietor (easy to start, unlimited liability), partnership (more capital, shared risk), private and public limited companies (limited liability, shares), co-operatives."
+            ]
+          },
+          {
+            "heading": "Public sector",
+            "body": [
+              "Public corporations and enterprises owned by government (e.g. NNPC Ltd historically, NIPOST). Privatisation transfers them to private owners; commercialisation makes them profit-oriented."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do investors prefer limited liability?",
+          "steps": [
+            "Unlimited liability risks personal assets.",
+            "Limited liability caps losses at the investment."
+          ],
+          "answer": "Their losses are limited to what they invested"
+        },
+        "key_points": [
+          "Liability differs by type.",
+          "Plc shares are traded publicly.",
+          "Privatisation transfers ownership."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A business with unlimited liability is a…",
+          "options": [
+            "private limited company",
+            "public corporation",
+            "sole proprietorship",
+            "plc"
+          ],
+          "answer": 2,
+          "hint": "One owner.",
+          "explain": "Sole proprietorship."
+        },
+        {
+          "q": "Selling government enterprises to private owners is…",
+          "options": [
+            "indigenisation",
+            "privatisation",
+            "nationalisation",
+            "commercialisation"
+          ],
+          "answer": 1,
+          "hint": "Private.",
+          "explain": "Privatisation."
+        },
+        {
+          "q": "Shares of a plc are traded on the…",
+          "options": [
+            "stock exchange",
+            "commodity market only",
+            "CBN",
+            "post office"
+          ],
+          "answer": 0,
+          "hint": "NGX.",
+          "explain": "Stock exchange."
+        },
+        {
+          "q": "A government takeover of private firms is…",
+          "options": [
+            "privatisation",
+            "deregulation",
+            "merger",
+            "nationalisation"
+          ],
+          "answer": 3,
+          "hint": "State.",
+          "explain": "Nationalisation."
+        },
+        {
+          "q": "Shareholders receive a share of profit as…",
+          "options": [
+            "rent",
+            "interest",
+            "dividends",
+            "wages"
+          ],
+          "answer": 2,
+          "hint": "Profit.",
+          "explain": "Dividends."
+        }
+      ]
+    },
+    {
+      "code": "location-and-localisation-of-industries",
+      "title": "Location and localisation of industries",
+      "summary": "Explain factors influencing industrial location and effects of localisation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Firms choose locations that reduce costs and increase access to markets.",
+        "sections": [
+          {
+            "heading": "Factors",
+            "body": [
+              "Raw materials (cement near limestone — Ewekoro, Obajana), power, labour, market, transport, water, government policy (industrial estates, free trade zones), security."
+            ]
+          },
+          {
+            "heading": "Localisation",
+            "body": [
+              "Concentration of similar industries in one area (e.g. Kano textiles, Aba leather and garments, Lagos manufacturing). Advantages: skilled labour, ancillary firms. Disadvantages: congestion, pollution, vulnerability."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are cement factories located near limestone deposits?",
+          "steps": [
+            "Limestone is bulky and heavy.",
+            "Locating near it cuts transport costs."
+          ],
+          "answer": "To reduce the cost of transporting bulky raw materials"
+        },
+        "key_points": [
+          "Bulky raw materials attract industry.",
+          "Localisation brings skilled labour.",
+          "It also causes congestion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Obajana cement factory is near…",
+          "options": [
+            "crude oil",
+            "cocoa farms",
+            "tin mines",
+            "limestone"
+          ],
+          "answer": 3,
+          "hint": "Raw material.",
+          "explain": "Limestone."
+        },
+        {
+          "q": "Concentration of firms in one area is…",
+          "options": [
+            "globalisation",
+            "decentralisation",
+            "localisation",
+            "privatisation"
+          ],
+          "answer": 2,
+          "hint": "Cluster.",
+          "explain": "Localisation."
+        },
+        {
+          "q": "Aba is known for…",
+          "options": [
+            "aircraft",
+            "garments and leather",
+            "steel",
+            "oil refining"
+          ],
+          "answer": 1,
+          "hint": "Made in Aba.",
+          "explain": "Garments and leather."
+        },
+        {
+          "q": "A disadvantage of localisation is…",
+          "options": [
+            "congestion",
+            "skilled labour",
+            "ancillary firms",
+            "better services"
+          ],
+          "answer": 0,
+          "hint": "Crowded.",
+          "explain": "Congestion."
+        },
+        {
+          "q": "Government can influence location using…",
+          "options": [
+            "higher crime",
+            "poor roads",
+            "no power",
+            "industrial estates"
+          ],
+          "answer": 3,
+          "hint": "Incentives.",
+          "explain": "Industrial estates."
+        }
+      ]
+    },
+    {
+      "code": "agriculture-in-the-nigerian-economy",
+      "title": "Agriculture in the Nigerian economy",
+      "summary": "Explain the role of agriculture, its problems and government policies.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Agriculture was Nigeria's main export earner before oil and still employs many people.",
+        "sections": [
+          {
+            "heading": "Importance",
+            "body": [
+              "Food, raw materials, employment, foreign exchange (cocoa, sesame, cashew), market for industrial goods and rural income."
+            ]
+          },
+          {
+            "heading": "Problems and policies",
+            "body": [
+              "Problems: small holdings, poor storage, insecurity, credit shortage, old methods, poor roads. Policies: Operation Feed the Nation, Green Revolution, Agricultural Transformation Agenda, Anchor Borrowers' Programme, Bank of Agriculture."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name one problem facing Nigerian agriculture.",
+          "steps": [
+            "Farmers lose produce after harvest.",
+            "Poor storage facilities."
+          ],
+          "answer": "Poor storage (also insecurity, lack of credit)"
+        },
+        "key_points": [
+          "Agriculture employs many.",
+          "Storage and credit are key problems.",
+          "Many government programmes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Operation Feed the Nation began in…",
+          "options": [
+            "1999",
+            "1960",
+            "2015",
+            "1976"
+          ],
+          "answer": 3,
+          "hint": "Obasanjo military era.",
+          "explain": "1976."
+        },
+        {
+          "q": "A major cash crop export of Nigeria is…",
+          "options": [
+            "apples",
+            "barley",
+            "cocoa",
+            "wheat"
+          ],
+          "answer": 2,
+          "hint": "Southwest.",
+          "explain": "Cocoa."
+        },
+        {
+          "q": "A problem of agriculture is…",
+          "options": [
+            "high prices for all",
+            "lack of credit",
+            "too many tractors",
+            "excess storage"
+          ],
+          "answer": 1,
+          "hint": "Finance.",
+          "explain": "Lack of credit."
+        },
+        {
+          "q": "A government programme giving loans to farmers is the…",
+          "options": [
+            "Anchor Borrowers' Programme",
+            "NYSC",
+            "UBE",
+            "NHIS"
+          ],
+          "answer": 0,
+          "hint": "CBN.",
+          "explain": "Anchor Borrowers'."
+        },
+        {
+          "q": "Agriculture provides industries with…",
+          "options": [
+            "finished goods",
+            "currency",
+            "software",
+            "raw materials"
+          ],
+          "answer": 3,
+          "hint": "Inputs.",
+          "explain": "Raw materials."
+        }
+      ]
+    },
+    {
+      "code": "industrialisation-and-the-petroleum-sector",
+      "title": "Industrialisation and the petroleum sector",
+      "summary": "Explain industrialisation strategies and the role of oil in Nigeria.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Industrialisation means developing manufacturing; oil dominates Nigeria's exports and revenue.",
+        "sections": [
+          {
+            "heading": "Industrialisation",
+            "body": [
+              "Strategies: import substitution, export promotion, indigenisation. Problems: poor power, infrastructure, funding, policy inconsistency, competition from imports."
+            ]
+          },
+          {
+            "heading": "Petroleum",
+            "body": [
+              "Oil discovered at Oloibiri in 1956; exports from 1958. Contributes most export earnings and much government revenue. Problems: over-dependence (Dutch disease), pollution, corruption, price volatility. OPEC membership since 1971."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where was oil first discovered in commercial quantity in Nigeria?",
+          "steps": [
+            "Shell-BP drilled in the Niger Delta.",
+            "Oloibiri, 1956."
+          ],
+          "answer": "Oloibiri (Bayelsa State), 1956"
+        },
+        "key_points": [
+          "Oil: Oloibiri 1956.",
+          "Over-dependence on oil is risky.",
+          "Industry needs power and infrastructure."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria joined OPEC in…",
+          "options": [
+            "1960",
+            "1999",
+            "1971",
+            "1956"
+          ],
+          "answer": 2,
+          "hint": "Cartel.",
+          "explain": "1971."
+        },
+        {
+          "q": "Producing locally instead of importing is…",
+          "options": [
+            "devaluation",
+            "import substitution",
+            "export promotion",
+            "dumping"
+          ],
+          "answer": 1,
+          "hint": "Replace imports.",
+          "explain": "Import substitution."
+        },
+        {
+          "q": "A problem of over-reliance on oil is…",
+          "options": [
+            "vulnerability to price falls",
+            "diversification",
+            "stable revenue always",
+            "less pollution"
+          ],
+          "answer": 0,
+          "hint": "Volatility.",
+          "explain": "Price vulnerability."
+        },
+        {
+          "q": "Oil was discovered at…",
+          "options": [
+            "Kano",
+            "Jos",
+            "Ibadan",
+            "Oloibiri"
+          ],
+          "answer": 3,
+          "hint": "Bayelsa.",
+          "explain": "Oloibiri."
+        },
+        {
+          "q": "A major constraint on Nigerian industry is…",
+          "options": [
+            "cheap loans",
+            "excellent roads",
+            "unreliable power supply",
+            "too much electricity"
+          ],
+          "answer": 2,
+          "hint": "Energy.",
+          "explain": "Unreliable power."
+        }
+      ]
+    },
+    {
+      "code": "population-and-the-economy",
+      "title": "Population and the economy",
+      "summary": "Explain population theories, structure and effects on development.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Population size and structure affect economic growth.",
+        "sections": [
+          {
+            "heading": "Theories",
+            "body": [
+              "Malthus: population grows geometrically, food arithmetically — leading to checks (famine, disease). Demographic transition: high birth/death rates → falling death rate → falling birth rate."
+            ]
+          },
+          {
+            "heading": "Structure",
+            "body": [
+              "Age (dependency ratio), sex and occupational distribution. Optimum population maximises output per head; over- and under-population harm welfare. Nigeria has a young population (demographic dividend potential)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the dependency ratio?",
+          "steps": [
+            "It compares non-workers to workers.",
+            "(Under 15 + over 64) ÷ (15–64)."
+          ],
+          "answer": "The ratio of dependants (young and old) to the working-age population"
+        },
+        "key_points": [
+          "Malthus predicted food shortages.",
+          "Dependency ratio matters.",
+          "Optimum population maximises income per head."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Malthus said population grows…",
+          "options": [
+            "not at all",
+            "randomly",
+            "geometrically",
+            "arithmetically"
+          ],
+          "answer": 2,
+          "hint": "2, 4, 8…",
+          "explain": "Geometrically."
+        },
+        {
+          "q": "The population size giving the highest income per head is the…",
+          "options": [
+            "census",
+            "optimum population",
+            "overpopulation",
+            "underpopulation"
+          ],
+          "answer": 1,
+          "hint": "Best.",
+          "explain": "Optimum."
+        },
+        {
+          "q": "A high proportion of children raises the…",
+          "options": [
+            "dependency ratio",
+            "labour force",
+            "death rate",
+            "GDP per head"
+          ],
+          "answer": 0,
+          "hint": "Dependants.",
+          "explain": "Dependency ratio."
+        },
+        {
+          "q": "Distribution of people by jobs is…",
+          "options": [
+            "age distribution",
+            "sex ratio",
+            "density",
+            "occupational distribution"
+          ],
+          "answer": 3,
+          "hint": "Work.",
+          "explain": "Occupational."
+        },
+        {
+          "q": "A young, growing workforce can produce a…",
+          "options": [
+            "famine",
+            "deficit",
+            "demographic dividend",
+            "recession"
+          ],
+          "answer": 2,
+          "hint": "Opportunity.",
+          "explain": "Demographic dividend."
+        }
+      ]
+    },
+    {
+      "code": "inflation-and-deflation",
+      "title": "Inflation and deflation",
+      "summary": "Define inflation, its types, causes, effects and control.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Inflation is a persistent rise in the general price level.",
+        "sections": [
+          {
+            "heading": "Types and causes",
+            "body": [
+              "Demand-pull (too much money chasing too few goods), cost-push (rising costs — fuel, exchange rate), imported, hyperinflation. Measured by the Consumer Price Index (NBS)."
+            ]
+          },
+          {
+            "heading": "Effects and control",
+            "body": [
+              "Hurts fixed-income earners and savers; benefits debtors; reduces export competitiveness. Control: monetary policy (raise interest rates, MPR), fiscal policy (cut spending, raise taxes), increase production. Deflation is a fall in prices."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does raising the Monetary Policy Rate fight inflation?",
+          "steps": [
+            "Higher rates make borrowing dearer.",
+            "Spending and money supply fall."
+          ],
+          "answer": "It makes borrowing expensive, reducing spending and demand"
+        },
+        "key_points": [
+          "Demand-pull vs cost-push.",
+          "CPI measures inflation.",
+          "Raise interest rates to control."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A persistent rise in general prices is…",
+          "options": [
+            "deflation",
+            "recession",
+            "devaluation",
+            "inflation"
+          ],
+          "answer": 3,
+          "hint": "Prices up.",
+          "explain": "Inflation."
+        },
+        {
+          "q": "\"Too much money chasing too few goods\" describes…",
+          "options": [
+            "deflation",
+            "stagflation",
+            "demand-pull inflation",
+            "cost-push inflation"
+          ],
+          "answer": 2,
+          "hint": "Demand.",
+          "explain": "Demand-pull."
+        },
+        {
+          "q": "Inflation in Nigeria is measured by the NBS using the…",
+          "options": [
+            "stock index",
+            "Consumer Price Index",
+            "GDP",
+            "balance of trade"
+          ],
+          "answer": 1,
+          "hint": "CPI.",
+          "explain": "CPI."
+        },
+        {
+          "q": "Inflation benefits…",
+          "options": [
+            "debtors",
+            "savers",
+            "fixed-income earners",
+            "pensioners"
+          ],
+          "answer": 0,
+          "hint": "Repay cheaper.",
+          "explain": "Debtors."
+        },
+        {
+          "q": "Rising fuel prices cause…",
+          "options": [
+            "deflation",
+            "demand-pull only",
+            "falling prices",
+            "cost-push inflation"
+          ],
+          "answer": 3,
+          "hint": "Costs.",
+          "explain": "Cost-push."
+        }
+      ]
+    },
+    {
+      "code": "unemployment",
+      "title": "Unemployment",
+      "summary": "Explain types, causes, effects and solutions of unemployment.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Unemployment exists when people able and willing to work cannot find jobs.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Frictional (between jobs), structural (skills mismatch), cyclical (recession), seasonal (farming), disguised (more workers than needed), technological."
+            ]
+          },
+          {
+            "heading": "Effects and solutions",
+            "body": [
+              "Effects: poverty, crime, brain drain, lost output. Solutions: skills training, entrepreneurship support, investment in agriculture and industry, infrastructure, NDE and N-Power-type programmes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Farm workers idle after harvest experience what type of unemployment?",
+          "steps": [
+            "It follows the seasons.",
+            "Seasonal unemployment."
+          ],
+          "answer": "Seasonal unemployment"
+        },
+        "key_points": [
+          "Know the types.",
+          "Unemployment causes poverty and crime.",
+          "Skills and investment create jobs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Unemployment from a mismatch of skills is…",
+          "options": [
+            "structural",
+            "frictional",
+            "seasonal",
+            "cyclical"
+          ],
+          "answer": 0,
+          "hint": "Skills.",
+          "explain": "Structural."
+        },
+        {
+          "q": "Unemployment during a recession is…",
+          "options": [
+            "seasonal",
+            "frictional",
+            "disguised",
+            "cyclical"
+          ],
+          "answer": 3,
+          "hint": "Business cycle.",
+          "explain": "Cyclical."
+        },
+        {
+          "q": "More workers than needed on a farm is…",
+          "options": [
+            "frictional",
+            "voluntary",
+            "disguised unemployment",
+            "full employment"
+          ],
+          "answer": 2,
+          "hint": "Hidden.",
+          "explain": "Disguised."
+        },
+        {
+          "q": "Skilled workers leaving the country is…",
+          "options": [
+            "tourism",
+            "brain drain",
+            "brain gain",
+            "migration of capital"
+          ],
+          "answer": 1,
+          "hint": "Exodus.",
+          "explain": "Brain drain."
+        },
+        {
+          "q": "The National Directorate of Employment is…",
+          "options": [
+            "NDE",
+            "NDLEA",
+            "NBS",
+            "NCC"
+          ],
+          "answer": 0,
+          "hint": "Jobs.",
+          "explain": "NDE."
+        }
+      ]
+    },
+    {
+      "code": "economic-development-and-planning",
+      "title": "Economic development and planning",
+      "summary": "Distinguish growth from development and explain development planning.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Economic growth is an increase in output; development is broader improvement in living standards.",
+        "sections": [
+          {
+            "heading": "Growth vs development",
+            "body": [
+              "Growth: rise in real GDP. Development: growth plus better health, education, income distribution and freedom. Measured by HDI, per capita income, literacy and life expectancy."
+            ]
+          },
+          {
+            "heading": "Planning",
+            "body": [
+              "Development plans set targets for a period (Nigeria's First National Development Plan 1962–68; later rolling plans, Vision 20:2020, Economic Recovery and Growth Plan, National Development Plan 2021–25). Problems: poor data, corruption, inconsistency."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Can a country grow without developing?",
+          "steps": [
+            "GDP can rise while poverty and inequality remain.",
+            "Development needs wider improvement."
+          ],
+          "answer": "Yes — output may rise while living standards for most people do not improve"
+        },
+        "key_points": [
+          "Growth ≠ development.",
+          "HDI measures development.",
+          "Plans set national targets."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An increase in real GDP is…",
+          "options": [
+            "deflation",
+            "economic growth",
+            "economic development",
+            "inflation"
+          ],
+          "answer": 1,
+          "hint": "Output.",
+          "explain": "Growth."
+        },
+        {
+          "q": "HDI includes…",
+          "options": [
+            "health, education and income",
+            "only GDP",
+            "only population",
+            "oil output"
+          ],
+          "answer": 0,
+          "hint": "Composite.",
+          "explain": "Health, education, income."
+        },
+        {
+          "q": "Nigeria's first national development plan covered…",
+          "options": [
+            "1999–2003",
+            "1914–20",
+            "1980–85",
+            "1962–68"
+          ],
+          "answer": 3,
+          "hint": "After independence.",
+          "explain": "1962–68."
+        },
+        {
+          "q": "A problem of planning in Nigeria is…",
+          "options": [
+            "perfect execution",
+            "no targets",
+            "poor data",
+            "too much data"
+          ],
+          "answer": 2,
+          "hint": "Statistics.",
+          "explain": "Poor data."
+        },
+        {
+          "q": "Development focuses on…",
+          "options": [
+            "inflation",
+            "improving living standards",
+            "only output",
+            "only exports"
+          ],
+          "answer": 1,
+          "hint": "People.",
+          "explain": "Living standards."
+        }
+      ]
+    },
+    {
+      "code": "balance-of-payments-and-exchange-rates",
+      "title": "Balance of payments and exchange rates",
+      "summary": "Explain the balance of payments, disequilibrium and exchange rate systems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The balance of payments records a country's transactions with the rest of the world.",
+        "sections": [
+          {
+            "heading": "Accounts",
+            "body": [
+              "Current account (visible trade in goods, invisible trade in services, income, transfers such as remittances), capital and financial accounts. Balance of trade = visible exports − visible imports."
+            ]
+          },
+          {
+            "heading": "Exchange rates",
+            "body": [
+              "Fixed, floating and managed float. Devaluation makes exports cheaper and imports dearer. Correcting a deficit: devaluation, tariffs, exchange controls, export promotion, borrowing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If the naira is devalued, what happens to the price of Nigerian exports abroad?",
+          "steps": [
+            "Foreign buyers need fewer of their currency units per naira.",
+            "Exports become cheaper."
+          ],
+          "answer": "They become cheaper for foreign buyers"
+        },
+        "key_points": [
+          "Visible = goods; invisible = services.",
+          "Devaluation cheapens exports.",
+          "Remittances are transfers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Trade in goods is…",
+          "options": [
+            "capital flow",
+            "transfer",
+            "visible trade",
+            "invisible trade"
+          ],
+          "answer": 2,
+          "hint": "Seen.",
+          "explain": "Visible."
+        },
+        {
+          "q": "Tourism and banking services are…",
+          "options": [
+            "tariffs",
+            "invisible trade",
+            "visible trade",
+            "capital account"
+          ],
+          "answer": 1,
+          "hint": "Services.",
+          "explain": "Invisible."
+        },
+        {
+          "q": "Lowering a currency's official value is…",
+          "options": [
+            "devaluation",
+            "revaluation",
+            "inflation",
+            "deflation"
+          ],
+          "answer": 0,
+          "hint": "Down.",
+          "explain": "Devaluation."
+        },
+        {
+          "q": "Money sent home by Nigerians abroad is…",
+          "options": [
+            "tariffs",
+            "dividends",
+            "subsidies",
+            "remittances"
+          ],
+          "answer": 3,
+          "hint": "Transfers.",
+          "explain": "Remittances."
+        },
+        {
+          "q": "A tax on imports is a…",
+          "options": [
+            "quota",
+            "dividend",
+            "tariff",
+            "subsidy"
+          ],
+          "answer": 2,
+          "hint": "Customs.",
+          "explain": "Tariff."
+        }
+      ]
+    },
+    {
+      "code": "financial-institutions-and-the-capital-market",
+      "title": "Financial institutions and the capital market",
+      "summary": "Describe the money market, capital market and specialised banks.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Financial institutions move funds from savers to borrowers.",
+        "sections": [
+          {
+            "heading": "Money and capital markets",
+            "body": [
+              "Money market: short-term funds (treasury bills, call money, commercial papers). Capital market: long-term funds (shares, bonds) — Nigerian Exchange (NGX), regulated by SEC."
+            ]
+          },
+          {
+            "heading": "Institutions",
+            "body": [
+              "Central Bank of Nigeria, commercial banks, merchant banks, development banks (Bank of Industry, Bank of Agriculture), microfinance banks, insurance companies, pension fund administrators, mortgage institutions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where would a company raise long-term funds by selling shares?",
+          "steps": [
+            "Long-term securities are traded there.",
+            "The capital market — Nigerian Exchange."
+          ],
+          "answer": "The capital market (Nigerian Exchange)"
+        },
+        "key_points": [
+          "Money market: short term.",
+          "Capital market: long term.",
+          "SEC regulates the capital market."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Treasury bills are traded in the…",
+          "options": [
+            "labour market",
+            "money market",
+            "capital market only",
+            "commodity market"
+          ],
+          "answer": 1,
+          "hint": "Short-term.",
+          "explain": "Money market."
+        },
+        {
+          "q": "The capital market regulator in Nigeria is the…",
+          "options": [
+            "SEC",
+            "CBN only",
+            "NAFDAC",
+            "FRSC"
+          ],
+          "answer": 0,
+          "hint": "Securities.",
+          "explain": "SEC."
+        },
+        {
+          "q": "A bank that funds industries long-term is the…",
+          "options": [
+            "microfinance bank",
+            "post office",
+            "savings club",
+            "Bank of Industry"
+          ],
+          "answer": 3,
+          "hint": "Development.",
+          "explain": "Bank of Industry."
+        },
+        {
+          "q": "Bonds are traded in the…",
+          "options": [
+            "goods market",
+            "labour market",
+            "capital market",
+            "money market only"
+          ],
+          "answer": 2,
+          "hint": "Long-term.",
+          "explain": "Capital market."
+        },
+        {
+          "q": "Lender of last resort is the…",
+          "options": [
+            "insurance company",
+            "Central Bank",
+            "commercial bank",
+            "stock exchange"
+          ],
+          "answer": 1,
+          "hint": "Apex.",
+          "explain": "Central Bank."
+        }
+      ]
+    },
+    {
+      "code": "economic-integration-ecowas-and-international-bodies",
+      "title": "Economic integration: ECOWAS and international bodies",
+      "summary": "Explain economic integration and the roles of ECOWAS, AfCFTA, IMF, World Bank and WTO.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Countries cooperate economically to expand markets and growth.",
+        "sections": [
+          {
+            "heading": "Integration",
+            "body": [
+              "Forms: free trade area, customs union, common market, economic union. ECOWAS (1975) promotes trade and free movement; AfCFTA (African Continental Free Trade Area) aims for a single African market."
+            ]
+          },
+          {
+            "heading": "International bodies",
+            "body": [
+              "IMF (balance of payments support, stability), World Bank/IBRD (development loans), WTO (trade rules), OPEC (oil producers), African Development Bank."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which body provides loans to correct balance-of-payments problems?",
+          "steps": [
+            "Short-term balance-of-payments support.",
+            "The International Monetary Fund."
+          ],
+          "answer": "The IMF"
+        },
+        "key_points": [
+          "Integration expands markets.",
+          "ECOWAS and AfCFTA in Africa.",
+          "IMF, World Bank, WTO roles differ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A free trade area removes…",
+          "options": [
+            "tariffs among members",
+            "all borders for people",
+            "all currencies",
+            "governments"
+          ],
+          "answer": 0,
+          "hint": "Trade.",
+          "explain": "Internal tariffs."
+        },
+        {
+          "q": "The World Bank mainly provides…",
+          "options": [
+            "military aid",
+            "oil quotas",
+            "trade rules",
+            "development loans"
+          ],
+          "answer": 3,
+          "hint": "Projects.",
+          "explain": "Development loans."
+        },
+        {
+          "q": "Rules of international trade are set by the…",
+          "options": [
+            "OPEC",
+            "ECOWAS",
+            "WTO",
+            "IMF"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "WTO."
+        },
+        {
+          "q": "ECOWAS was founded in…",
+          "options": [
+            "1945",
+            "1975",
+            "1960",
+            "2002"
+          ],
+          "answer": 1,
+          "hint": "Lagos treaty.",
+          "explain": "1975."
+        },
+        {
+          "q": "AfCFTA aims to create a single market for…",
+          "options": [
+            "Africa",
+            "Europe",
+            "West Africa only",
+            "Asia"
+          ],
+          "answer": 0,
+          "hint": "Continental.",
+          "explain": "Africa."
+        }
+      ]
+    },
+    {
+      "code": "tools-of-economic-analysis",
+      "title": "Tools of economic analysis",
+      "summary": "Use tables, graphs, measures of central tendency and dispersion in economics.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Economists use simple mathematical and statistical tools to analyse data.",
+        "sections": [
+          {
+            "heading": "Presentation",
+            "body": [
+              "Tables, line graphs, bar charts, pie charts and histograms. Curves show relationships such as demand and supply."
+            ]
+          },
+          {
+            "heading": "Measures",
+            "body": [
+              "Mean, median, mode; range, variance and standard deviation. Index numbers compare values to a base year: index = (current/base) × 100."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bag of rice cost ₦40,000 in the base year and ₦60,000 now. Find the price index.",
+          "steps": [
+            "Index = 60,000/40,000 × 100.",
+            "= 150."
+          ],
+          "answer": "150 (prices rose 50%)"
+        },
+        "key_points": [
+          "Choose suitable charts.",
+          "Index base year = 100.",
+          "Mean, median and mode summarise data."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The base year index number is…",
+          "options": [
+            "1",
+            "50",
+            "100",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "Reference.",
+          "explain": "100."
+        },
+        {
+          "q": "The middle value of ordered data is the…",
+          "options": [
+            "range",
+            "median",
+            "mean",
+            "mode"
+          ],
+          "answer": 1,
+          "hint": "Middle.",
+          "explain": "Median."
+        },
+        {
+          "q": "A circle divided into sectors is a…",
+          "options": [
+            "pie chart",
+            "histogram",
+            "line graph",
+            "table"
+          ],
+          "answer": 0,
+          "hint": "Circle.",
+          "explain": "Pie chart."
+        },
+        {
+          "q": "Mean of 4, 6, 8:",
+          "options": [
+            "8",
+            "18",
+            "4",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Sum/3.",
+          "explain": "6."
+        },
+        {
+          "q": "Price now ₦300, base ₦200. Index =",
+          "options": [
+            "100",
+            "300",
+            "150",
+            "67"
+          ],
+          "answer": 2,
+          "hint": "300/200 × 100.",
+          "explain": "150."
+        }
+      ]
     }
   ]
 }

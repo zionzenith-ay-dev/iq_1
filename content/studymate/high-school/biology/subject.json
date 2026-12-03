@@ -819,6 +819,1574 @@
           "explain": "The independent variable."
         }
       ]
+    },
+    {
+      "code": "cell-division-mitosis-and-meiosis",
+      "title": "Cell division: mitosis and meiosis",
+      "summary": "Compare mitosis and meiosis and their stages.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Cells divide for growth, repair and reproduction.",
+        "sections": [
+          {
+            "heading": "Mitosis",
+            "body": [
+              "Produces two identical diploid cells for growth and repair. Stages: prophase, metaphase, anaphase, telophase (PMAT), then cytokinesis."
+            ]
+          },
+          {
+            "heading": "Meiosis",
+            "body": [
+              "Produces four genetically different haploid gametes. Two divisions; crossing over and independent assortment create variation. Occurs in testes, ovaries, anthers and ovules."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A human body cell has 46 chromosomes. How many does a sperm cell have?",
+          "steps": [
+            "Gametes form by meiosis.",
+            "Meiosis halves the number: 46 ÷ 2."
+          ],
+          "answer": "23"
+        },
+        "key_points": [
+          "Mitosis: 2 identical diploid cells.",
+          "Meiosis: 4 different haploid cells.",
+          "Crossing over causes variation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Mitosis produces cells that are…",
+          "options": [
+            "all different",
+            "identical",
+            "haploid",
+            "gametes"
+          ],
+          "answer": 1,
+          "hint": "Clones.",
+          "explain": "Identical."
+        },
+        {
+          "q": "Chromosomes line up at the equator during…",
+          "options": [
+            "metaphase",
+            "prophase",
+            "anaphase",
+            "telophase"
+          ],
+          "answer": 0,
+          "hint": "Middle.",
+          "explain": "Metaphase."
+        },
+        {
+          "q": "Meiosis produces…",
+          "options": [
+            "two diploid cells",
+            "one cell",
+            "eight cells",
+            "four haploid cells"
+          ],
+          "answer": 3,
+          "hint": "Gametes.",
+          "explain": "Four haploid cells."
+        },
+        {
+          "q": "Crossing over occurs in…",
+          "options": [
+            "binary fission",
+            "budding",
+            "meiosis",
+            "mitosis"
+          ],
+          "answer": 2,
+          "hint": "Variation.",
+          "explain": "Meiosis."
+        },
+        {
+          "q": "Chromatids separate to opposite poles in…",
+          "options": [
+            "interphase",
+            "anaphase",
+            "metaphase",
+            "prophase"
+          ],
+          "answer": 1,
+          "hint": "Apart.",
+          "explain": "Anaphase."
+        }
+      ]
+    },
+    {
+      "code": "enzymes",
+      "title": "Enzymes",
+      "summary": "Describe enzyme properties and factors affecting enzyme activity.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Enzymes are biological catalysts made of protein.",
+        "sections": [
+          {
+            "heading": "Properties",
+            "body": [
+              "Specific (lock-and-key), speed up reactions, are not used up, work best at an optimum temperature (about 37°C in humans) and pH. High temperatures denature them."
+            ]
+          },
+          {
+            "heading": "Examples",
+            "body": [
+              "Salivary amylase (starch → maltose), pepsin (protein → polypeptides, in acid), lipase (fats → fatty acids and glycerol), trypsin. Enzymes are used in washing powders and food processing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does boiling stop enzyme activity?",
+          "steps": [
+            "Enzymes are proteins.",
+            "High heat changes the shape of the active site."
+          ],
+          "answer": "The enzyme is denatured — its active site changes shape"
+        },
+        "key_points": [
+          "Enzymes are protein catalysts.",
+          "Specific: lock and key.",
+          "Denatured by high temperature."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Enzymes are made of…",
+          "options": [
+            "fat",
+            "starch",
+            "vitamins",
+            "protein"
+          ],
+          "answer": 3,
+          "hint": "Amino acids.",
+          "explain": "Protein."
+        },
+        {
+          "q": "Amylase breaks down…",
+          "options": [
+            "fat",
+            "DNA",
+            "starch",
+            "protein"
+          ],
+          "answer": 2,
+          "hint": "Saliva.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Pepsin works best in…",
+          "options": [
+            "boiling water",
+            "acidic conditions",
+            "alkaline conditions",
+            "neutral only"
+          ],
+          "answer": 1,
+          "hint": "Stomach.",
+          "explain": "Acidic."
+        },
+        {
+          "q": "A permanent change in enzyme shape is…",
+          "options": [
+            "denaturation",
+            "catalysis",
+            "digestion",
+            "absorption"
+          ],
+          "answer": 0,
+          "hint": "Heat.",
+          "explain": "Denaturation."
+        },
+        {
+          "q": "Lipase digests…",
+          "options": [
+            "starch",
+            "proteins",
+            "cellulose",
+            "fats"
+          ],
+          "answer": 3,
+          "hint": "Lipids.",
+          "explain": "Fats."
+        }
+      ]
+    },
+    {
+      "code": "photosynthesis-in-depth",
+      "title": "Photosynthesis in depth",
+      "summary": "Explain light and dark reactions and limiting factors of photosynthesis.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Photosynthesis converts light energy into chemical energy in chloroplasts.",
+        "sections": [
+          {
+            "heading": "Stages",
+            "body": [
+              "Light stage (in grana): chlorophyll absorbs light, water is split (photolysis) releasing oxygen, ATP and NADPH form. Dark stage (in stroma, Calvin cycle): CO₂ is fixed into glucose using ATP and NADPH."
+            ]
+          },
+          {
+            "heading": "Limiting factors",
+            "body": [
+              "Light intensity, CO₂ concentration and temperature limit the rate. Greenhouses raise all three. Leaf adaptations: broad lamina, stomata, palisade cells full of chloroplasts."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where does the oxygen released in photosynthesis come from?",
+          "steps": [
+            "In the light stage water is split.",
+            "Photolysis of water releases O₂."
+          ],
+          "answer": "From water, during photolysis"
+        },
+        "key_points": [
+          "Light stage in grana; dark stage in stroma.",
+          "Oxygen comes from water.",
+          "Light, CO₂, temperature limit rate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Photolysis splits…",
+          "options": [
+            "glucose",
+            "carbon dioxide",
+            "starch",
+            "water"
+          ],
+          "answer": 3,
+          "hint": "Light stage.",
+          "explain": "Water."
+        },
+        {
+          "q": "The dark stage takes place in the…",
+          "options": [
+            "nucleus",
+            "mitochondria",
+            "stroma",
+            "grana"
+          ],
+          "answer": 2,
+          "hint": "Calvin cycle.",
+          "explain": "Stroma."
+        },
+        {
+          "q": "Cells with the most chloroplasts are…",
+          "options": [
+            "xylem vessels",
+            "palisade cells",
+            "epidermal cells",
+            "root hair cells"
+          ],
+          "answer": 1,
+          "hint": "Upper leaf.",
+          "explain": "Palisade cells."
+        },
+        {
+          "q": "A limiting factor of photosynthesis is…",
+          "options": [
+            "light intensity",
+            "soil colour",
+            "leaf age only",
+            "oxygen level"
+          ],
+          "answer": 0,
+          "hint": "Rate.",
+          "explain": "Light intensity."
+        },
+        {
+          "q": "CO₂ enters the leaf through…",
+          "options": [
+            "xylem",
+            "cuticle",
+            "phloem",
+            "stomata"
+          ],
+          "answer": 3,
+          "hint": "Pores.",
+          "explain": "Stomata."
+        }
+      ]
+    },
+    {
+      "code": "human-digestive-system",
+      "title": "Human digestive system",
+      "summary": "Trace digestion and absorption from mouth to anus.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Digestion breaks food into small soluble molecules that can be absorbed.",
+        "sections": [
+          {
+            "heading": "Regions",
+            "body": [
+              "Mouth (teeth, salivary amylase), oesophagus (peristalsis), stomach (pepsin, HCl), duodenum (bile emulsifies fats; pancreatic juice), ileum (absorption through villi), colon (water absorption), rectum and anus (egestion)."
+            ]
+          },
+          {
+            "heading": "Absorption",
+            "body": [
+              "Villi have a large surface area, thin walls and capillaries; glucose and amino acids enter the blood, fatty acids and glycerol enter lacteals. The liver processes absorbed food."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does the ileum have villi?",
+          "steps": [
+            "Absorption needs a large surface.",
+            "Villi increase surface area."
+          ],
+          "answer": "To increase surface area for absorption"
+        },
+        "key_points": [
+          "Digestion: mechanical and chemical.",
+          "Bile emulsifies fat.",
+          "Villi absorb nutrients."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Bile is produced by the…",
+          "options": [
+            "stomach",
+            "gall bladder",
+            "liver",
+            "pancreas"
+          ],
+          "answer": 2,
+          "hint": "Stored in gall bladder.",
+          "explain": "Liver."
+        },
+        {
+          "q": "Most absorption occurs in the…",
+          "options": [
+            "mouth",
+            "ileum",
+            "stomach",
+            "colon"
+          ],
+          "answer": 1,
+          "hint": "Villi.",
+          "explain": "Ileum."
+        },
+        {
+          "q": "Waves of muscle contraction moving food are…",
+          "options": [
+            "peristalsis",
+            "egestion",
+            "emulsification",
+            "absorption"
+          ],
+          "answer": 0,
+          "hint": "Oesophagus.",
+          "explain": "Peristalsis."
+        },
+        {
+          "q": "Water is mainly absorbed in the…",
+          "options": [
+            "mouth",
+            "oesophagus",
+            "duodenum",
+            "colon"
+          ],
+          "answer": 3,
+          "hint": "Large intestine.",
+          "explain": "Colon."
+        },
+        {
+          "q": "Fatty acids are absorbed into…",
+          "options": [
+            "nephrons",
+            "alveoli",
+            "lacteals",
+            "veins only"
+          ],
+          "answer": 2,
+          "hint": "Lymph.",
+          "explain": "Lacteals."
+        }
+      ]
+    },
+    {
+      "code": "circulatory-system",
+      "title": "Circulatory system",
+      "summary": "Describe the heart, blood vessels, blood and double circulation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The circulatory system transports materials around the body.",
+        "sections": [
+          {
+            "heading": "Heart and vessels",
+            "body": [
+              "Four chambers: right atrium and ventricle (deoxygenated), left atrium and ventricle (oxygenated, thickest wall). Valves prevent backflow. Arteries (thick walls, high pressure), veins (valves, low pressure), capillaries (one cell thick)."
+            ]
+          },
+          {
+            "heading": "Blood",
+            "body": [
+              "Plasma (transports nutrients, CO₂, hormones), red blood cells (haemoglobin carries oxygen, no nucleus), white blood cells (defence), platelets (clotting). Blood groups A, B, AB, O; O is the universal donor."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is the left ventricle wall thicker than the right?",
+          "steps": [
+            "The left ventricle pumps blood to the whole body.",
+            "It needs more force."
+          ],
+          "answer": "It pumps blood at higher pressure round the whole body"
+        },
+        "key_points": [
+          "Double circulation: lungs and body.",
+          "Arteries away; veins to the heart.",
+          "Haemoglobin carries oxygen."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Blood vessels that carry blood away from the heart are…",
+          "options": [
+            "capillaries",
+            "lymph vessels",
+            "arteries",
+            "veins"
+          ],
+          "answer": 2,
+          "hint": "Away.",
+          "explain": "Arteries."
+        },
+        {
+          "q": "The universal blood donor group is…",
+          "options": [
+            "B",
+            "O",
+            "AB",
+            "A"
+          ],
+          "answer": 1,
+          "hint": "No antigens.",
+          "explain": "O."
+        },
+        {
+          "q": "Cells that help blood clot are…",
+          "options": [
+            "platelets",
+            "red cells",
+            "white cells",
+            "plasma cells"
+          ],
+          "answer": 0,
+          "hint": "Clotting.",
+          "explain": "Platelets."
+        },
+        {
+          "q": "The pulmonary artery carries blood to the…",
+          "options": [
+            "brain",
+            "liver",
+            "kidneys",
+            "lungs"
+          ],
+          "answer": 3,
+          "hint": "Pulmonary.",
+          "explain": "Lungs."
+        },
+        {
+          "q": "Veins have ___ to prevent backflow.",
+          "options": [
+            "cartilage",
+            "villi",
+            "valves",
+            "thick muscle"
+          ],
+          "answer": 2,
+          "hint": "Low pressure.",
+          "explain": "Valves."
+        }
+      ]
+    },
+    {
+      "code": "respiratory-system-and-gaseous-exchange",
+      "title": "Respiratory system and gaseous exchange",
+      "summary": "Describe breathing, gaseous exchange in the alveoli and in other organisms.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Breathing moves air; gaseous exchange swaps oxygen and carbon dioxide.",
+        "sections": [
+          {
+            "heading": "Humans",
+            "body": [
+              "Air passes nose → trachea → bronchi → bronchioles → alveoli. Inhalation: intercostal muscles contract, diaphragm flattens, chest volume increases. Alveoli: large surface, thin, moist, rich blood supply."
+            ]
+          },
+          {
+            "heading": "Other organisms",
+            "body": [
+              "Fish: gills with counter-current flow. Insects: spiracles and tracheae. Plants: stomata and lenticels. Amphibians: skin, lungs and buccal cavity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What happens to the diaphragm during inhalation?",
+          "steps": [
+            "Chest volume must increase.",
+            "The diaphragm contracts and flattens."
+          ],
+          "answer": "It contracts and flattens"
+        },
+        "key_points": [
+          "Alveoli are adapted for exchange.",
+          "Inhale: diaphragm flattens.",
+          "Different organisms, different surfaces."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gaseous exchange in humans takes place in the…",
+          "options": [
+            "trachea",
+            "bronchi",
+            "larynx",
+            "alveoli"
+          ],
+          "answer": 3,
+          "hint": "Air sacs.",
+          "explain": "Alveoli."
+        },
+        {
+          "q": "Insects breathe through…",
+          "options": [
+            "lungs",
+            "stomata",
+            "spiracles",
+            "gills"
+          ],
+          "answer": 2,
+          "hint": "Openings.",
+          "explain": "Spiracles."
+        },
+        {
+          "q": "During exhalation the diaphragm…",
+          "options": [
+            "contracts strongly",
+            "relaxes and domes up",
+            "flattens",
+            "disappears"
+          ],
+          "answer": 1,
+          "hint": "Opposite.",
+          "explain": "Relaxes."
+        },
+        {
+          "q": "Fish exchange gases using…",
+          "options": [
+            "gills",
+            "lungs",
+            "tracheae",
+            "skin only"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "Gills."
+        },
+        {
+          "q": "A feature of a good gas exchange surface is…",
+          "options": [
+            "thick walls",
+            "dryness",
+            "no blood supply",
+            "a large surface area"
+          ],
+          "answer": 3,
+          "hint": "Efficient.",
+          "explain": "Large surface area."
+        }
+      ]
+    },
+    {
+      "code": "cellular-respiration",
+      "title": "Cellular respiration",
+      "summary": "Compare aerobic and anaerobic respiration and ATP production.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Respiration releases energy from food in every living cell.",
+        "sections": [
+          {
+            "heading": "Aerobic",
+            "body": [
+              "Glucose + oxygen → carbon dioxide + water + energy (about 38 ATP). Glycolysis in the cytoplasm, Krebs cycle and electron transport in mitochondria."
+            ]
+          },
+          {
+            "heading": "Anaerobic",
+            "body": [
+              "Without oxygen: in muscles glucose → lactic acid (oxygen debt, cramps); in yeast glucose → ethanol + CO₂ (used in brewing and baking). Releases much less energy (2 ATP)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does bread dough rise?",
+          "steps": [
+            "Yeast respires anaerobically.",
+            "CO₂ bubbles expand the dough."
+          ],
+          "answer": "Yeast produces carbon dioxide gas"
+        },
+        "key_points": [
+          "Aerobic gives more ATP.",
+          "Muscles make lactic acid anaerobically.",
+          "Yeast makes ethanol and CO₂."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Aerobic respiration occurs mainly in…",
+          "options": [
+            "mitochondria",
+            "chloroplasts",
+            "ribosomes",
+            "vacuoles"
+          ],
+          "answer": 0,
+          "hint": "Powerhouse.",
+          "explain": "Mitochondria."
+        },
+        {
+          "q": "Anaerobic respiration in muscles produces…",
+          "options": [
+            "ethanol",
+            "oxygen",
+            "starch",
+            "lactic acid"
+          ],
+          "answer": 3,
+          "hint": "Cramps.",
+          "explain": "Lactic acid."
+        },
+        {
+          "q": "Yeast fermentation produces…",
+          "options": [
+            "oxygen",
+            "glucose",
+            "ethanol and CO₂",
+            "lactic acid"
+          ],
+          "answer": 2,
+          "hint": "Brewing.",
+          "explain": "Ethanol and CO₂."
+        },
+        {
+          "q": "The energy currency of the cell is…",
+          "options": [
+            "glucose",
+            "ATP",
+            "DNA",
+            "RNA"
+          ],
+          "answer": 1,
+          "hint": "Energy.",
+          "explain": "ATP."
+        },
+        {
+          "q": "Glycolysis takes place in the…",
+          "options": [
+            "cytoplasm",
+            "mitochondria",
+            "nucleus",
+            "chloroplast"
+          ],
+          "answer": 0,
+          "hint": "First stage.",
+          "explain": "Cytoplasm."
+        }
+      ]
+    },
+    {
+      "code": "excretion-and-the-kidney",
+      "title": "Excretion and the kidney",
+      "summary": "Describe excretory organs and how the kidney filters blood.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Excretion removes metabolic wastes from the body.",
+        "sections": [
+          {
+            "heading": "Excretory organs",
+            "body": [
+              "Kidneys (urea, excess water and salts in urine), lungs (CO₂ and water vapour), skin (sweat), liver (bile pigments; makes urea from excess amino acids)."
+            ]
+          },
+          {
+            "heading": "The nephron",
+            "body": [
+              "Ultrafiltration in the glomerulus and Bowman's capsule; selective reabsorption of glucose, water and salts in the tubules; urine collects in the bladder. ADH controls water reabsorption."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is there normally no glucose in urine?",
+          "steps": [
+            "Glucose is filtered in the glomerulus.",
+            "It is all reabsorbed in the tubules."
+          ],
+          "answer": "It is completely reabsorbed by the kidney tubules"
+        },
+        "key_points": [
+          "Kidney filters blood.",
+          "Liver makes urea.",
+          "ADH controls water."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The functional unit of the kidney is the…",
+          "options": [
+            "nephron",
+            "neuron",
+            "alveolus",
+            "villus"
+          ],
+          "answer": 0,
+          "hint": "Filter.",
+          "explain": "Nephron."
+        },
+        {
+          "q": "Urea is made in the…",
+          "options": [
+            "kidney",
+            "bladder",
+            "lungs",
+            "liver"
+          ],
+          "answer": 3,
+          "hint": "Deamination.",
+          "explain": "Liver."
+        },
+        {
+          "q": "Ultrafiltration happens in the…",
+          "options": [
+            "ureter",
+            "urethra",
+            "glomerulus",
+            "bladder"
+          ],
+          "answer": 2,
+          "hint": "Capillary knot.",
+          "explain": "Glomerulus."
+        },
+        {
+          "q": "The lungs excrete…",
+          "options": [
+            "salt only",
+            "carbon dioxide",
+            "urea",
+            "bile"
+          ],
+          "answer": 1,
+          "hint": "Breathing.",
+          "explain": "Carbon dioxide."
+        },
+        {
+          "q": "Glucose in urine may indicate…",
+          "options": [
+            "diabetes",
+            "malaria",
+            "healthy kidneys",
+            "anaemia"
+          ],
+          "answer": 0,
+          "hint": "Blood sugar.",
+          "explain": "Diabetes."
+        }
+      ]
+    },
+    {
+      "code": "nervous-coordination",
+      "title": "Nervous coordination",
+      "summary": "Describe the nervous system, neurones, reflex actions and the brain.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The nervous system detects and responds to changes quickly.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "Central nervous system (brain and spinal cord) and peripheral nerves. Neurones: sensory, relay and motor. Impulses cross synapses using chemical transmitters."
+            ]
+          },
+          {
+            "heading": "Reflexes and the brain",
+            "body": [
+              "Reflex arc: receptor → sensory neurone → relay neurone (spinal cord) → motor neurone → effector (e.g. withdrawing a hand from heat). Brain: cerebrum (thinking, memory), cerebellum (balance), medulla (breathing, heartbeat)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which part of the brain controls balance?",
+          "steps": [
+            "Different parts have different functions.",
+            "Balance and coordination: cerebellum."
+          ],
+          "answer": "Cerebellum"
+        },
+        "key_points": [
+          "CNS = brain + spinal cord.",
+          "Reflexes are fast and automatic.",
+          "Know brain regions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Breathing and heartbeat are controlled by the…",
+          "options": [
+            "medulla oblongata",
+            "cerebrum",
+            "cerebellum",
+            "pituitary"
+          ],
+          "answer": 0,
+          "hint": "Involuntary.",
+          "explain": "Medulla."
+        },
+        {
+          "q": "A neurone carrying impulses to muscles is…",
+          "options": [
+            "sensory",
+            "relay",
+            "receptor",
+            "motor"
+          ],
+          "answer": 3,
+          "hint": "Effector.",
+          "explain": "Motor."
+        },
+        {
+          "q": "The gap between neurones is a…",
+          "options": [
+            "axon",
+            "dendrite",
+            "synapse",
+            "node"
+          ],
+          "answer": 2,
+          "hint": "Junction.",
+          "explain": "Synapse."
+        },
+        {
+          "q": "Thinking and memory are controlled by the…",
+          "options": [
+            "cerebellum",
+            "cerebrum",
+            "medulla",
+            "spinal cord"
+          ],
+          "answer": 1,
+          "hint": "Largest part.",
+          "explain": "Cerebrum."
+        },
+        {
+          "q": "Pulling your hand from a hot object is a…",
+          "options": [
+            "reflex action",
+            "voluntary action",
+            "hormone response",
+            "tropism"
+          ],
+          "answer": 0,
+          "hint": "Automatic.",
+          "explain": "Reflex."
+        }
+      ]
+    },
+    {
+      "code": "hormones-and-homeostasis",
+      "title": "Hormones and homeostasis",
+      "summary": "Explain endocrine glands, hormones and maintenance of a constant internal environment.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Hormones are chemical messengers carried in the blood.",
+        "sections": [
+          {
+            "heading": "Glands",
+            "body": [
+              "Pituitary (master gland; growth hormone, ADH), thyroid (thyroxine — metabolism; lack of iodine causes goitre), adrenal (adrenaline — fight or flight), pancreas (insulin lowers, glucagon raises blood glucose), ovaries (oestrogen), testes (testosterone)."
+            ]
+          },
+          {
+            "heading": "Homeostasis",
+            "body": [
+              "Keeping internal conditions constant by negative feedback: blood glucose, temperature (sweating, vasodilation), water balance. Diabetes results when insulin control fails."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which hormone lowers blood glucose?",
+          "steps": [
+            "The pancreas releases it after meals.",
+            "Insulin."
+          ],
+          "answer": "Insulin"
+        },
+        "key_points": [
+          "Hormones travel in blood.",
+          "Insulin lowers glucose.",
+          "Negative feedback maintains balance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The master gland is the…",
+          "options": [
+            "pituitary",
+            "thyroid",
+            "adrenal",
+            "pancreas"
+          ],
+          "answer": 0,
+          "hint": "Controls others.",
+          "explain": "Pituitary."
+        },
+        {
+          "q": "Goitre is linked to lack of…",
+          "options": [
+            "iron",
+            "calcium",
+            "vitamin C",
+            "iodine"
+          ],
+          "answer": 3,
+          "hint": "Thyroxine.",
+          "explain": "Iodine."
+        },
+        {
+          "q": "The \"fight or flight\" hormone is…",
+          "options": [
+            "oestrogen",
+            "thyroxine",
+            "adrenaline",
+            "insulin"
+          ],
+          "answer": 2,
+          "hint": "Stress.",
+          "explain": "Adrenaline."
+        },
+        {
+          "q": "Maintaining a constant internal environment is…",
+          "options": [
+            "excretion",
+            "homeostasis",
+            "metabolism",
+            "osmosis"
+          ],
+          "answer": 1,
+          "hint": "Balance.",
+          "explain": "Homeostasis."
+        },
+        {
+          "q": "In hot weather, skin blood vessels…",
+          "options": [
+            "dilate",
+            "constrict",
+            "disappear",
+            "harden"
+          ],
+          "answer": 0,
+          "hint": "Lose heat.",
+          "explain": "Dilate."
+        }
+      ]
+    },
+    {
+      "code": "sense-organs",
+      "title": "Sense organs",
+      "summary": "Describe the structure and function of the eye and ear.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Sense organs contain receptors that detect stimuli.",
+        "sections": [
+          {
+            "heading": "The eye",
+            "body": [
+              "Cornea and lens focus light on the retina; rods (dim light) and cones (colour); iris controls pupil size; optic nerve carries impulses to the brain. Accommodation: ciliary muscles change lens shape."
+            ]
+          },
+          {
+            "heading": "The ear",
+            "body": [
+              "Outer ear collects sound; eardrum vibrates; ossicles (hammer, anvil, stirrup) amplify; cochlea converts vibrations to impulses; semicircular canals detect balance."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which cells in the retina detect colour?",
+          "steps": [
+            "The retina has rods and cones.",
+            "Cones detect colour."
+          ],
+          "answer": "Cones"
+        },
+        "key_points": [
+          "Lens focuses light.",
+          "Rods: dim light; cones: colour.",
+          "Cochlea for hearing; canals for balance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The coloured part of the eye is the…",
+          "options": [
+            "iris",
+            "pupil",
+            "retina",
+            "cornea"
+          ],
+          "answer": 0,
+          "hint": "Colour.",
+          "explain": "Iris."
+        },
+        {
+          "q": "Rod cells work best in…",
+          "options": [
+            "bright light only",
+            "colour vision",
+            "water",
+            "dim light"
+          ],
+          "answer": 3,
+          "hint": "Night.",
+          "explain": "Dim light."
+        },
+        {
+          "q": "The organ of balance in the ear is the…",
+          "options": [
+            "eardrum",
+            "pinna",
+            "semicircular canals",
+            "cochlea"
+          ],
+          "answer": 2,
+          "hint": "Fluid.",
+          "explain": "Semicircular canals."
+        },
+        {
+          "q": "The smallest bones in the body are the…",
+          "options": [
+            "vertebrae",
+            "ear ossicles",
+            "finger bones",
+            "ribs"
+          ],
+          "answer": 1,
+          "hint": "Middle ear.",
+          "explain": "Ear ossicles."
+        },
+        {
+          "q": "Short sight is corrected with a…",
+          "options": [
+            "concave lens",
+            "convex lens",
+            "prism",
+            "mirror"
+          ],
+          "answer": 0,
+          "hint": "Diverging.",
+          "explain": "Concave lens."
+        }
+      ]
+    },
+    {
+      "code": "support-and-movement",
+      "title": "Support and movement",
+      "summary": "Describe skeletons, joints, muscles and support in plants.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Skeletons give support, protection and movement.",
+        "sections": [
+          {
+            "heading": "Animals",
+            "body": [
+              "Types: hydrostatic (earthworm), exoskeleton (insects), endoskeleton (vertebrates). Joints: ball-and-socket (hip, shoulder), hinge (knee, elbow), pivot (neck), gliding. Antagonistic muscles (biceps and triceps) move bones."
+            ]
+          },
+          {
+            "heading": "Plants",
+            "body": [
+              "Support by turgor pressure, lignified xylem and sclerenchyma, collenchyma; tendrils and twining stems in climbers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What happens to the triceps when the arm bends?",
+          "steps": [
+            "Biceps and triceps are antagonistic.",
+            "When biceps contract, triceps relax."
+          ],
+          "answer": "The triceps relaxes"
+        },
+        "key_points": [
+          "Three skeleton types.",
+          "Antagonistic muscle pairs.",
+          "Plants use turgor and lignin."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The hip is a…",
+          "options": [
+            "ball-and-socket joint",
+            "hinge joint",
+            "pivot joint",
+            "fixed joint"
+          ],
+          "answer": 0,
+          "hint": "Rotates.",
+          "explain": "Ball-and-socket."
+        },
+        {
+          "q": "Insects have an…",
+          "options": [
+            "endoskeleton",
+            "hydrostatic skeleton",
+            "no skeleton",
+            "exoskeleton"
+          ],
+          "answer": 3,
+          "hint": "Outside.",
+          "explain": "Exoskeleton."
+        },
+        {
+          "q": "Muscles are attached to bones by…",
+          "options": [
+            "cartilage",
+            "nerves",
+            "tendons",
+            "ligaments"
+          ],
+          "answer": 2,
+          "hint": "Muscle to bone.",
+          "explain": "Tendons."
+        },
+        {
+          "q": "Bones are joined to bones by…",
+          "options": [
+            "skin",
+            "ligaments",
+            "tendons",
+            "muscles"
+          ],
+          "answer": 1,
+          "hint": "Bone to bone.",
+          "explain": "Ligaments."
+        },
+        {
+          "q": "Non-woody plants are supported mainly by…",
+          "options": [
+            "turgor pressure",
+            "bones",
+            "exoskeleton",
+            "cartilage"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "Turgor."
+        }
+      ]
+    },
+    {
+      "code": "variation-and-heredity",
+      "title": "Variation and heredity",
+      "summary": "Explain continuous and discontinuous variation and monohybrid crosses.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Offspring inherit characteristics from their parents through genes.",
+        "sections": [
+          {
+            "heading": "Variation",
+            "body": [
+              "Continuous (range: height, weight) and discontinuous (distinct: blood group, tongue rolling). Causes: genes, environment and both."
+            ]
+          },
+          {
+            "heading": "Mendel's laws",
+            "body": [
+              "Genes have alleles: dominant (T) and recessive (t). Genotype vs phenotype; homozygous (TT, tt) and heterozygous (Tt). A Tt × Tt cross gives 3 : 1 phenotypic ratio. Sickle cell: AS × AS gives ¼ SS risk."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two carriers (AS) marry. What is the probability of a child with sickle cell disease (SS)?",
+          "steps": [
+            "Each parent passes A or S equally.",
+            "Punnett square: AA, AS, AS, SS."
+          ],
+          "answer": "1/4 (25%)"
+        },
+        "key_points": [
+          "Continuous vs discontinuous.",
+          "Dominant alleles mask recessive ones.",
+          "Tt × Tt → 3 : 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Height is an example of…",
+          "options": [
+            "mutation",
+            "genotype",
+            "continuous variation",
+            "discontinuous variation"
+          ],
+          "answer": 2,
+          "hint": "Range.",
+          "explain": "Continuous."
+        },
+        {
+          "q": "An organism with Tt is…",
+          "options": [
+            "haploid",
+            "heterozygous",
+            "homozygous dominant",
+            "homozygous recessive"
+          ],
+          "answer": 1,
+          "hint": "Different alleles.",
+          "explain": "Heterozygous."
+        },
+        {
+          "q": "Tt × Tt gives a phenotypic ratio of…",
+          "options": [
+            "3 : 1",
+            "1 : 1",
+            "1 : 2 : 1",
+            "9 : 3 : 3 : 1"
+          ],
+          "answer": 0,
+          "hint": "Mendel.",
+          "explain": "3 : 1."
+        },
+        {
+          "q": "Blood group is an example of…",
+          "options": [
+            "continuous variation",
+            "environmental variation",
+            "acquired trait",
+            "discontinuous variation"
+          ],
+          "answer": 3,
+          "hint": "Distinct.",
+          "explain": "Discontinuous."
+        },
+        {
+          "q": "The physical appearance of an organism is its…",
+          "options": [
+            "allele",
+            "chromosome",
+            "phenotype",
+            "genotype"
+          ],
+          "answer": 2,
+          "hint": "Seen.",
+          "explain": "Phenotype."
+        }
+      ]
+    },
+    {
+      "code": "evolution-and-natural-selection",
+      "title": "Evolution and natural selection",
+      "summary": "Explain evidence for evolution and the theories of Lamarck and Darwin.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Evolution is the gradual change in organisms over many generations.",
+        "sections": [
+          {
+            "heading": "Evidence",
+            "body": [
+              "Fossils, comparative anatomy (homologous structures like the pentadactyl limb), embryology, molecular biology (DNA similarities), and geographical distribution."
+            ]
+          },
+          {
+            "heading": "Theories",
+            "body": [
+              "Lamarck: use and disuse, inheritance of acquired characters (rejected). Darwin: overproduction, variation, struggle for existence, survival of the fittest, natural selection. Example: antibiotic-resistant bacteria."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does antibiotic resistance show natural selection?",
+          "steps": [
+            "Some bacteria vary and survive the antibiotic.",
+            "They reproduce and pass on resistance."
+          ],
+          "answer": "Resistant bacteria survive and reproduce, so resistance spreads"
+        },
+        "key_points": [
+          "Fossils are evidence.",
+          "Darwin: natural selection.",
+          "Survivors pass on helpful traits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Natural selection was proposed by…",
+          "options": [
+            "Gregor Mendel",
+            "Robert Hooke",
+            "Louis Pasteur",
+            "Charles Darwin"
+          ],
+          "answer": 3,
+          "hint": "Origin of Species.",
+          "explain": "Darwin."
+        },
+        {
+          "q": "Lamarck's theory was based on…",
+          "options": [
+            "genetics",
+            "mutation only",
+            "use and disuse",
+            "natural selection"
+          ],
+          "answer": 2,
+          "hint": "Acquired.",
+          "explain": "Use and disuse."
+        },
+        {
+          "q": "Remains of ancient organisms in rocks are…",
+          "options": [
+            "alleles",
+            "fossils",
+            "genes",
+            "embryos"
+          ],
+          "answer": 1,
+          "hint": "Evidence.",
+          "explain": "Fossils."
+        },
+        {
+          "q": "Similar bone patterns in a bat wing and human arm are…",
+          "options": [
+            "homologous structures",
+            "analogous structures",
+            "vestigial",
+            "acquired"
+          ],
+          "answer": 0,
+          "hint": "Common ancestor.",
+          "explain": "Homologous."
+        },
+        {
+          "q": "\"Survival of the fittest\" means organisms best ___ survive.",
+          "options": [
+            "largest",
+            "oldest",
+            "fastest always",
+            "adapted"
+          ],
+          "answer": 3,
+          "hint": "Fit environment.",
+          "explain": "Adapted."
+        }
+      ]
+    },
+    {
+      "code": "ecology-populations-and-succession",
+      "title": "Ecology: populations and succession",
+      "summary": "Study population size, sampling methods and ecological succession.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Ecologists measure populations and how communities change.",
+        "sections": [
+          {
+            "heading": "Sampling",
+            "body": [
+              "Quadrats (plants, slow animals), transects (changes along a line), capture–mark–recapture: population = (n₁ × n₂)/m. Factors: birth, death, immigration, emigration, predators, disease, food."
+            ]
+          },
+          {
+            "heading": "Succession",
+            "body": [
+              "Gradual change in a community from pioneer species (lichens, mosses) to a climax community (forest). Primary on bare rock; secondary after fire or farming."
+            ]
+          }
+        ],
+        "example": {
+          "question": "20 snails are marked; later 30 are caught and 6 are marked. Estimate the population.",
+          "steps": [
+            "N = (20 × 30)/6.",
+            "= 100."
+          ],
+          "answer": "100 snails"
+        },
+        "key_points": [
+          "Quadrats for plants.",
+          "Mark–recapture for animals.",
+          "Pioneers to climax."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A square frame for sampling plants is a…",
+          "options": [
+            "pooter",
+            "sweep net",
+            "quadrat",
+            "transect"
+          ],
+          "answer": 2,
+          "hint": "Square.",
+          "explain": "Quadrat."
+        },
+        {
+          "q": "Mark 40, catch 50, 10 marked. Population =",
+          "options": [
+            "90",
+            "200",
+            "100",
+            "2,000"
+          ],
+          "answer": 1,
+          "hint": "40×50/10.",
+          "explain": "200."
+        },
+        {
+          "q": "The first organisms to colonise bare rock are…",
+          "options": [
+            "lichens",
+            "trees",
+            "grasses",
+            "mammals"
+          ],
+          "answer": 0,
+          "hint": "Pioneers.",
+          "explain": "Lichens."
+        },
+        {
+          "q": "The stable final community is the…",
+          "options": [
+            "pioneer community",
+            "niche",
+            "habitat",
+            "climax community"
+          ],
+          "answer": 3,
+          "hint": "End.",
+          "explain": "Climax community."
+        },
+        {
+          "q": "A line used to sample changes across a habitat is a…",
+          "options": [
+            "pitfall trap",
+            "Tullgren funnel",
+            "transect",
+            "quadrat"
+          ],
+          "answer": 2,
+          "hint": "Line.",
+          "explain": "Transect."
+        }
+      ]
+    },
+    {
+      "code": "microorganisms-and-disease",
+      "title": "Microorganisms and disease",
+      "summary": "Describe bacteria, viruses, fungi and protozoa, and diseases they cause.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Microorganisms can be useful or harmful.",
+        "sections": [
+          {
+            "heading": "Useful roles",
+            "body": [
+              "Decomposition, nitrogen fixation (Rhizobium), fermentation (bread, ogi, yoghurt), antibiotics (penicillin from fungi), sewage treatment."
+            ]
+          },
+          {
+            "heading": "Diseases",
+            "body": [
+              "Bacterial: cholera, typhoid, tuberculosis, gonorrhoea. Viral: HIV/AIDS, measles, polio, COVID-19, Lassa fever. Protozoan: malaria (Plasmodium), sleeping sickness (Trypanosoma). Fungal: ringworm, athlete's foot. Prevention: hygiene, vaccination, vector control."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which organism causes malaria?",
+          "steps": [
+            "Malaria is protozoan.",
+            "Plasmodium is carried by Anopheles mosquitoes."
+          ],
+          "answer": "Plasmodium"
+        },
+        "key_points": [
+          "Microbes can help or harm.",
+          "Know disease causes.",
+          "Prevent by hygiene and vaccines."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Penicillin is obtained from a…",
+          "options": [
+            "bacterium",
+            "protozoan",
+            "fungus",
+            "virus"
+          ],
+          "answer": 2,
+          "hint": "Mould.",
+          "explain": "Fungus."
+        },
+        {
+          "q": "HIV is a…",
+          "options": [
+            "protozoan",
+            "virus",
+            "bacterium",
+            "fungus"
+          ],
+          "answer": 1,
+          "hint": "Retrovirus.",
+          "explain": "Virus."
+        },
+        {
+          "q": "Rhizobium bacteria help plants by…",
+          "options": [
+            "fixing nitrogen",
+            "causing disease",
+            "making starch",
+            "absorbing light"
+          ],
+          "answer": 0,
+          "hint": "Root nodules.",
+          "explain": "Fixing nitrogen."
+        },
+        {
+          "q": "Sleeping sickness is spread by the…",
+          "options": [
+            "housefly",
+            "Anopheles mosquito",
+            "blackfly",
+            "tsetse fly"
+          ],
+          "answer": 3,
+          "hint": "Trypanosoma.",
+          "explain": "Tsetse fly."
+        },
+        {
+          "q": "Lassa fever is spread mainly by…",
+          "options": [
+            "cows",
+            "birds",
+            "rats",
+            "dogs"
+          ],
+          "answer": 2,
+          "hint": "Mastomys.",
+          "explain": "Rats."
+        }
+      ]
     }
   ]
 }

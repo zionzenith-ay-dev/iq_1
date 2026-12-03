@@ -14,6 +14,23 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 6. National income
 7. Public finance
 8. International trade
+9. Economic systems
+10. Elasticity of demand and supply
+11. Price control and government intervention
+12. Theory of consumer behaviour
+13. Labour market and wages
+14. Business organisations
+15. Location and localisation of industries
+16. Agriculture in the Nigerian economy
+17. Industrialisation and the petroleum sector
+18. Population and the economy
+19. Inflation and deflation
+20. Unemployment
+21. Economic development and planning
+22. Balance of payments and exchange rates
+23. Financial institutions and the capital market
+24. Economic integration: ECOWAS and international bodies
+25. Tools of economic analysis
 
 ## Per topic
 

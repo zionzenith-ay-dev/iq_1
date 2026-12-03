@@ -1018,6 +1018,1378 @@
           "explain": "Negative second derivative → maximum."
         }
       ]
+    },
+    {
+      "code": "number-bases",
+      "title": "Number bases",
+      "summary": "Convert between bases and perform arithmetic in bases other than ten.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "WAEC often tests number bases: base 2, 5, 8 and others.",
+        "sections": [
+          {
+            "heading": "Converting",
+            "body": [
+              "To base ten: multiply each digit by its place value: 213₄ = 2×16 + 1×4 + 3 = 39. From base ten: divide repeatedly by the base and read remainders upwards."
+            ]
+          },
+          {
+            "heading": "Arithmetic",
+            "body": [
+              "Add and subtract in the given base, carrying the base (not 10). Example in base 5: 4 + 3 = 7 = 12₅. Solving for an unknown base: 23ₓ = 13 → 2x + 3 = 13 → x = 5."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find x if 31ₓ = 25 (base ten).",
+          "steps": [
+            "3x + 1 = 25.",
+            "x = 8."
+          ],
+          "answer": "x = 8"
+        },
+        "key_points": [
+          "Place values are powers of the base.",
+          "Divide repeatedly to convert from ten.",
+          "Carry the base when adding."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Convert 101₂ to base ten.",
+          "options": [
+            "5",
+            "3",
+            "101",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "4 + 1.",
+          "explain": "5."
+        },
+        {
+          "q": "Convert 13 to base 2.",
+          "options": [
+            "1011",
+            "1110",
+            "1001",
+            "1101"
+          ],
+          "answer": 3,
+          "hint": "8+4+1.",
+          "explain": "1101."
+        },
+        {
+          "q": "Find 34₅ + 12₅.",
+          "options": [
+            "41₅",
+            "100₅",
+            "101₅",
+            "46₅"
+          ],
+          "answer": 2,
+          "hint": "4+2=6=11₅, carry.",
+          "explain": "101₅."
+        },
+        {
+          "q": "If 21ₓ = 9, find x.",
+          "options": [
+            "9",
+            "4",
+            "3",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "2x + 1 = 9.",
+          "explain": "4."
+        },
+        {
+          "q": "Convert 57₈ to base ten.",
+          "options": [
+            "47",
+            "57",
+            "45",
+            "40"
+          ],
+          "answer": 0,
+          "hint": "5×8 + 7.",
+          "explain": "47."
+        }
+      ]
+    },
+    {
+      "code": "modular-arithmetic",
+      "title": "Modular arithmetic",
+      "summary": "Work with remainders, modular addition and multiplication, and clock arithmetic.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Modular arithmetic works with remainders, like hours on a clock.",
+        "sections": [
+          {
+            "heading": "Basics",
+            "body": [
+              "a ≡ b (mod n) means a and b leave the same remainder when divided by n. 17 ≡ 2 (mod 5). Days of the week use mod 7."
+            ]
+          },
+          {
+            "heading": "Operations",
+            "body": [
+              "Add or multiply, then reduce mod n: (4 + 5) mod 7 = 2; (3 × 4) mod 5 = 2. Solve 3x ≡ 1 (mod 7) by trying values: x = 5."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Today is Monday. What day will it be in 45 days?",
+          "steps": [
+            "45 mod 7 = 3.",
+            "Monday + 3 days."
+          ],
+          "answer": "Thursday"
+        },
+        "key_points": [
+          "Work with remainders.",
+          "Reduce after each step.",
+          "Weeks use mod 7."
+        ]
+      },
+      "practice": [
+        {
+          "q": "29 mod 6 =",
+          "options": [
+            "3",
+            "6",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "6×4 = 24.",
+          "explain": "5."
+        },
+        {
+          "q": "(7 × 8) mod 9 =",
+          "options": [
+            "1",
+            "2",
+            "56",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "56 = 54 + 2.",
+          "explain": "2."
+        },
+        {
+          "q": "Solve x + 4 ≡ 1 (mod 6).",
+          "options": [
+            "3",
+            "5",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "3 + 4 = 7 ≡ 1.",
+          "explain": "3."
+        },
+        {
+          "q": "Solve 2x ≡ 3 (mod 5).",
+          "options": [
+            "3",
+            "2",
+            "1",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "2×4 = 8 ≡ 3.",
+          "explain": "4."
+        },
+        {
+          "q": "A clock shows 9 o'clock. What time will it show 20 hours later?",
+          "options": [
+            "29 o'clock",
+            "11 o'clock",
+            "5 o'clock",
+            "9 o'clock"
+          ],
+          "answer": 2,
+          "hint": "mod 12.",
+          "explain": "5."
+        }
+      ]
+    },
+    {
+      "code": "surds",
+      "title": "Surds",
+      "summary": "Simplify, add, multiply and rationalise surds.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A surd is an irrational root such as √2 or √5.",
+        "sections": [
+          {
+            "heading": "Simplifying",
+            "body": [
+              "√50 = √(25×2) = 5√2. Like surds add: 3√2 + 5√2 = 8√2. √a × √b = √(ab)."
+            ]
+          },
+          {
+            "heading": "Rationalising",
+            "body": [
+              "Multiply top and bottom to remove roots from the denominator: 1/√3 = √3/3. For a + √b, multiply by the conjugate a − √b."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Rationalise 6/√2.",
+          "steps": [
+            "Multiply by √2/√2.",
+            "6√2/2 = 3√2."
+          ],
+          "answer": "3√2"
+        },
+        "key_points": [
+          "Take out square factors.",
+          "Only like surds add.",
+          "Rationalise with the conjugate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify √72.",
+          "options": [
+            "12√6",
+            "6√2",
+            "8√3",
+            "36√2"
+          ],
+          "answer": 1,
+          "hint": "36 × 2.",
+          "explain": "6√2."
+        },
+        {
+          "q": "√3 × √12 =",
+          "options": [
+            "6",
+            "√15",
+            "36",
+            "3√2"
+          ],
+          "answer": 0,
+          "hint": "√36.",
+          "explain": "6."
+        },
+        {
+          "q": "2√5 + 3√5 =",
+          "options": [
+            "5√10",
+            "6√5",
+            "√25",
+            "5√5"
+          ],
+          "answer": 3,
+          "hint": "Like surds.",
+          "explain": "5√5."
+        },
+        {
+          "q": "Rationalise 1/√5.",
+          "options": [
+            "√5",
+            "1/5",
+            "√5/5",
+            "5/√5"
+          ],
+          "answer": 2,
+          "hint": "× √5/√5.",
+          "explain": "√5/5."
+        },
+        {
+          "q": "(√3 + 1)(√3 − 1) =",
+          "options": [
+            "√3",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "Difference of squares.",
+          "explain": "2."
+        }
+      ]
+    },
+    {
+      "code": "variation",
+      "title": "Variation",
+      "summary": "Solve problems with direct, inverse, joint and partial variation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Variation describes how one quantity changes with others.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Direct: y ∝ x, y = kx. Inverse: y ∝ 1/x, y = k/x. Joint: y = kxz. Partial: y = a + bx (part fixed, part varies)."
+            ]
+          },
+          {
+            "heading": "Method",
+            "body": [
+              "Write the equation with k, use given values to find k, then substitute to find the unknown."
+            ]
+          }
+        ],
+        "example": {
+          "question": "y varies inversely as x; y = 6 when x = 4. Find y when x = 8.",
+          "steps": [
+            "k = 6 × 4 = 24.",
+            "y = 24 ÷ 8."
+          ],
+          "answer": "y = 3"
+        },
+        "key_points": [
+          "Write the relation with a constant.",
+          "Find k first.",
+          "Partial variation has two constants."
+        ]
+      },
+      "practice": [
+        {
+          "q": "y ∝ x; y = 10 when x = 2. Find y when x = 5.",
+          "options": [
+            "50",
+            "25",
+            "20",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "k = 5.",
+          "explain": "25."
+        },
+        {
+          "q": "y ∝ 1/x; y = 4 when x = 3. Find y when x = 6.",
+          "options": [
+            "2",
+            "8",
+            "12",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "k = 12.",
+          "explain": "2."
+        },
+        {
+          "q": "y ∝ x²; y = 12 when x = 2. Find k.",
+          "options": [
+            "6",
+            "24",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "12 ÷ 4.",
+          "explain": "3."
+        },
+        {
+          "q": "P varies jointly as Q and R; P = 24 when Q = 2, R = 3. Find k.",
+          "options": [
+            "8",
+            "12",
+            "4",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "24 ÷ 6.",
+          "explain": "4."
+        },
+        {
+          "q": "y = a + bx is…",
+          "options": [
+            "direct variation",
+            "partial variation",
+            "inverse variation",
+            "joint variation"
+          ],
+          "answer": 1,
+          "hint": "Two parts.",
+          "explain": "Partial variation."
+        }
+      ]
+    },
+    {
+      "code": "logarithms-in-depth",
+      "title": "Logarithms in depth",
+      "summary": "Apply the laws of logarithms and solve logarithmic and exponential equations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A logarithm is the power to which a base is raised: log₂8 = 3 because 2³ = 8.",
+        "sections": [
+          {
+            "heading": "Laws",
+            "body": [
+              "log(ab) = log a + log b; log(a/b) = log a − log b; log(aⁿ) = n log a; logₐa = 1; logₐ1 = 0. Change of base: logₐb = log b / log a."
+            ]
+          },
+          {
+            "heading": "Equations",
+            "body": [
+              "Solve 2ˣ = 32 → x = 5. Solve log₃(x + 1) = 2 → x + 1 = 9 → x = 8. Use logs for 3ˣ = 20: x = log 20 / log 3 ≈ 2.73."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Simplify log 8 + log 5 − log 4 (base 10).",
+          "steps": [
+            "Combine: log(8 × 5 ÷ 4) = log 10.",
+            "log 10 = 1."
+          ],
+          "answer": "1"
+        },
+        "key_points": [
+          "Learn the three main laws.",
+          "Convert log form to index form.",
+          "Use change of base."
+        ]
+      },
+      "practice": [
+        {
+          "q": "log₂ 16 =",
+          "options": [
+            "8",
+            "2",
+            "16",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "2⁴.",
+          "explain": "4."
+        },
+        {
+          "q": "log 2 + log 5 =",
+          "options": [
+            "log 7",
+            "10",
+            "1",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "log 10.",
+          "explain": "1."
+        },
+        {
+          "q": "Solve log₅ x = 2.",
+          "options": [
+            "32",
+            "25",
+            "10",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "5².",
+          "explain": "25."
+        },
+        {
+          "q": "3 log 2 =",
+          "options": [
+            "log 8",
+            "log 6",
+            "log 5",
+            "log 9"
+          ],
+          "answer": 0,
+          "hint": "Power law.",
+          "explain": "log 8."
+        },
+        {
+          "q": "Solve 2ˣ = 64.",
+          "options": [
+            "8",
+            "5",
+            "32",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "2⁶.",
+          "explain": "6."
+        }
+      ]
+    },
+    {
+      "code": "quadratic-equations-and-graphs",
+      "title": "Quadratic equations and graphs",
+      "summary": "Solve quadratics by factorisation, completing the square and formula, and sketch parabolas.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A quadratic has the form ax² + bx + c = 0.",
+        "sections": [
+          {
+            "heading": "Solving",
+            "body": [
+              "Factorise: x² − 5x + 6 = (x − 2)(x − 3) → x = 2, 3. Formula: x = [−b ± √(b² − 4ac)] / 2a. Discriminant b² − 4ac: > 0 two roots, = 0 equal roots, < 0 no real roots."
+            ]
+          },
+          {
+            "heading": "Graphs",
+            "body": [
+              "y = ax² + bx + c is a parabola; a > 0 opens upwards. Roots are x-intercepts; line of symmetry x = −b/2a; minimum or maximum at the vertex. Sum of roots = −b/a; product = c/a."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the sum and product of the roots of 2x² − 6x + 4 = 0.",
+          "steps": [
+            "Sum = −b/a = 6/2.",
+            "Product = c/a = 4/2."
+          ],
+          "answer": "Sum 3, product 2"
+        },
+        "key_points": [
+          "Three methods of solution.",
+          "Discriminant tells number of roots.",
+          "Sum −b/a, product c/a."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solve x² − 7x + 12 = 0.",
+          "options": [
+            "2 and 6",
+            "1 and 12",
+            "3 and 4",
+            "−3 and −4"
+          ],
+          "answer": 2,
+          "hint": "Factorise.",
+          "explain": "3 and 4."
+        },
+        {
+          "q": "The discriminant of x² + 4x + 4 is…",
+          "options": [
+            "−4",
+            "0",
+            "8",
+            "32"
+          ],
+          "answer": 1,
+          "hint": "16 − 16.",
+          "explain": "0."
+        },
+        {
+          "q": "Line of symmetry of y = x² − 6x + 1 is…",
+          "options": [
+            "x = 3",
+            "x = −3",
+            "x = 6",
+            "x = 1"
+          ],
+          "answer": 0,
+          "hint": "−b/2a.",
+          "explain": "x = 3."
+        },
+        {
+          "q": "Product of roots of 3x² + 5x − 9 = 0 is…",
+          "options": [
+            "3",
+            "−5/3",
+            "9",
+            "−3"
+          ],
+          "answer": 3,
+          "hint": "c/a.",
+          "explain": "−3."
+        },
+        {
+          "q": "If b² − 4ac < 0 the equation has…",
+          "options": [
+            "equal roots",
+            "one root of zero",
+            "no real roots",
+            "two real roots"
+          ],
+          "answer": 2,
+          "hint": "Negative.",
+          "explain": "No real roots."
+        }
+      ]
+    },
+    {
+      "code": "linear-inequalities-and-linear-programming",
+      "title": "Linear inequalities and linear programming",
+      "summary": "Solve inequalities and use graphs to optimise in linear programming.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Inequalities describe ranges of values; linear programming finds the best value within limits.",
+        "sections": [
+          {
+            "heading": "Inequalities",
+            "body": [
+              "Solve like equations, but reverse the sign when multiplying or dividing by a negative. Show solutions on a number line or as shaded regions on a graph."
+            ]
+          },
+          {
+            "heading": "Linear programming",
+            "body": [
+              "Write constraints as inequalities, draw the feasible region, and test the corner points in the objective function (e.g. profit P = 3x + 2y) to find the maximum or minimum."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve −2x + 3 > 9.",
+          "steps": [
+            "−2x > 6.",
+            "Divide by −2 and reverse: x < −3."
+          ],
+          "answer": "x < −3"
+        },
+        "key_points": [
+          "Reverse the sign when dividing by a negative.",
+          "Shade the feasible region.",
+          "Test corner points."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solve 3x − 4 < 11.",
+          "options": [
+            "x < 15",
+            "x > 3",
+            "x < 5",
+            "x > 5"
+          ],
+          "answer": 2,
+          "hint": "Add 4, divide.",
+          "explain": "x < 5."
+        },
+        {
+          "q": "Solve −x ≥ 2.",
+          "options": [
+            "x ≥ 2",
+            "x ≤ −2",
+            "x ≥ −2",
+            "x ≤ 2"
+          ],
+          "answer": 1,
+          "hint": "Reverse.",
+          "explain": "x ≤ −2."
+        },
+        {
+          "q": "The optimum in linear programming occurs at a…",
+          "options": [
+            "corner (vertex) of the feasible region",
+            "random point",
+            "origin always",
+            "midpoint"
+          ],
+          "answer": 0,
+          "hint": "Vertices.",
+          "explain": "Corner point."
+        },
+        {
+          "q": "P = 2x + 3y at (4, 2) is…",
+          "options": [
+            "12",
+            "10",
+            "16",
+            "14"
+          ],
+          "answer": 3,
+          "hint": "8 + 6.",
+          "explain": "14."
+        },
+        {
+          "q": "Solve 5 < 2x + 1 ≤ 9.",
+          "options": [
+            "3 < x ≤ 5",
+            "1 < x ≤ 4",
+            "2 < x ≤ 4",
+            "2 ≤ x < 4"
+          ],
+          "answer": 2,
+          "hint": "Subtract 1, halve.",
+          "explain": "2 < x ≤ 4."
+        }
+      ]
+    },
+    {
+      "code": "circle-geometry",
+      "title": "Circle geometry",
+      "summary": "Apply circle theorems to find angles and lengths.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Circle theorems link angles at the centre, on the circumference and in cyclic quadrilaterals.",
+        "sections": [
+          {
+            "heading": "Angle theorems",
+            "body": [
+              "Angle at the centre is twice the angle at the circumference. Angles in the same segment are equal. The angle in a semicircle is 90°. Opposite angles of a cyclic quadrilateral add to 180°."
+            ]
+          },
+          {
+            "heading": "Tangent theorems",
+            "body": [
+              "A tangent is perpendicular to the radius at the point of contact. Tangents from an external point are equal. Alternate segment theorem: angle between tangent and chord equals the angle in the alternate segment."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a cyclic quadrilateral, one angle is 75°. Find the opposite angle.",
+          "steps": [
+            "Opposite angles add to 180°.",
+            "180 − 75."
+          ],
+          "answer": "105°"
+        },
+        "key_points": [
+          "Centre angle = 2 × circumference angle.",
+          "Semicircle angle = 90°.",
+          "Tangent ⊥ radius."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Angle at the circumference is 40°. Angle at the centre on the same arc is…",
+          "options": [
+            "40°",
+            "20°",
+            "140°",
+            "80°"
+          ],
+          "answer": 3,
+          "hint": "Double.",
+          "explain": "80°."
+        },
+        {
+          "q": "The angle in a semicircle is…",
+          "options": [
+            "60°",
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "Diameter.",
+          "explain": "90°."
+        },
+        {
+          "q": "Opposite angles of a cyclic quadrilateral sum to…",
+          "options": [
+            "270°",
+            "180°",
+            "360°",
+            "90°"
+          ],
+          "answer": 1,
+          "hint": "Supplementary.",
+          "explain": "180°."
+        },
+        {
+          "q": "The angle between a tangent and the radius is…",
+          "options": [
+            "90°",
+            "45°",
+            "180°",
+            "60°"
+          ],
+          "answer": 0,
+          "hint": "Perpendicular.",
+          "explain": "90°."
+        },
+        {
+          "q": "Two tangents from an external point are…",
+          "options": [
+            "perpendicular",
+            "parallel",
+            "unequal",
+            "equal in length"
+          ],
+          "answer": 3,
+          "hint": "Symmetry.",
+          "explain": "Equal."
+        }
+      ]
+    },
+    {
+      "code": "construction-and-loci",
+      "title": "Construction and loci",
+      "summary": "Construct triangles and angles with ruler and compass and describe loci.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Constructions use only a ruler and compass; loci describe sets of points obeying a rule.",
+        "sections": [
+          {
+            "heading": "Constructions",
+            "body": [
+              "Bisect lines and angles; construct 90°, 60°, 45°, 30°, 75°, 105°; construct triangles and quadrilaterals from given data; drop a perpendicular from a point."
+            ]
+          },
+          {
+            "heading": "Loci",
+            "body": [
+              "Points a fixed distance from a point: a circle. Equidistant from two points: the perpendicular bisector. Equidistant from two lines: the angle bisector. Fixed distance from a line: parallel lines."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Describe the locus of points 3 cm from a point P.",
+          "steps": [
+            "All such points form a curve around P.",
+            "A circle of radius 3 cm."
+          ],
+          "answer": "A circle with centre P and radius 3 cm"
+        },
+        "key_points": [
+          "Use compass and ruler only.",
+          "Know the four basic loci.",
+          "75° = 60° + 15°."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Locus equidistant from two points A and B is the…",
+          "options": [
+            "angle bisector",
+            "perpendicular bisector of AB",
+            "circle on AB",
+            "line AB"
+          ],
+          "answer": 1,
+          "hint": "Mid.",
+          "explain": "Perpendicular bisector."
+        },
+        {
+          "q": "Locus equidistant from two intersecting lines is the…",
+          "options": [
+            "angle bisector",
+            "perpendicular bisector",
+            "circle",
+            "tangent"
+          ],
+          "answer": 0,
+          "hint": "Between lines.",
+          "explain": "Angle bisector."
+        },
+        {
+          "q": "To construct 45°, bisect…",
+          "options": [
+            "60°",
+            "30°",
+            "120°",
+            "90°"
+          ],
+          "answer": 3,
+          "hint": "Half.",
+          "explain": "90°."
+        },
+        {
+          "q": "75° can be made from…",
+          "options": [
+            "90° and 15°",
+            "30° and 30°",
+            "60° and 15°",
+            "45° and 45°"
+          ],
+          "answer": 2,
+          "hint": "Add.",
+          "explain": "60° + 15°."
+        },
+        {
+          "q": "Locus of a point 2 cm from a line is…",
+          "options": [
+            "a parabola",
+            "a pair of parallel lines",
+            "a circle",
+            "a point"
+          ],
+          "answer": 1,
+          "hint": "Both sides.",
+          "explain": "Parallel lines."
+        }
+      ]
+    },
+    {
+      "code": "bearings-and-distances",
+      "title": "Bearings and distances",
+      "summary": "Solve problems on bearings, angles of elevation and depression.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Bearings give direction as three-figure angles measured clockwise from north.",
+        "sections": [
+          {
+            "heading": "Bearings",
+            "body": [
+              "Write as three figures: 045°, 120°, 300°. Back bearing = bearing ± 180°. Use sine and cosine rules or Pythagoras to find distances."
+            ]
+          },
+          {
+            "heading": "Elevation and depression",
+            "body": [
+              "Angle of elevation is measured upward from the horizontal; angle of depression downward. They are equal (alternate angles). Use tan θ = opposite/adjacent."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ship sails 8 km on 090° then 6 km on 180°. How far is it from the start?",
+          "steps": [
+            "The paths are at right angles.",
+            "√(8² + 6²) = 10."
+          ],
+          "answer": "10 km"
+        },
+        "key_points": [
+          "Bearings are clockwise from north.",
+          "Back bearing differs by 180°.",
+          "Elevation = depression (alternate)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The bearing of due west is…",
+          "options": [
+            "180°",
+            "360°",
+            "270°",
+            "090°"
+          ],
+          "answer": 2,
+          "hint": "Clockwise.",
+          "explain": "270°."
+        },
+        {
+          "q": "The back bearing of 060° is…",
+          "options": [
+            "060°",
+            "240°",
+            "120°",
+            "300°"
+          ],
+          "answer": 1,
+          "hint": "+180.",
+          "explain": "240°."
+        },
+        {
+          "q": "A tower 30 m high is seen at elevation 45° from point P. Distance from P to base =",
+          "options": [
+            "30 m",
+            "15 m",
+            "60 m",
+            "42 m"
+          ],
+          "answer": 0,
+          "hint": "tan 45 = 1.",
+          "explain": "30 m."
+        },
+        {
+          "q": "The bearing of south-east is…",
+          "options": [
+            "045°",
+            "225°",
+            "315°",
+            "135°"
+          ],
+          "answer": 3,
+          "hint": "Between E and S.",
+          "explain": "135°."
+        },
+        {
+          "q": "Angles of elevation and depression between two points are…",
+          "options": [
+            "complementary",
+            "unrelated",
+            "equal",
+            "supplementary"
+          ],
+          "answer": 2,
+          "hint": "Alternate.",
+          "explain": "Equal."
+        }
+      ]
+    },
+    {
+      "code": "longitude-and-latitude",
+      "title": "Longitude and latitude",
+      "summary": "Calculate distances along parallels of latitude and great circles.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The Earth is treated as a sphere of radius about 6,400 km.",
+        "sections": [
+          {
+            "heading": "Great circles",
+            "body": [
+              "Meridians and the equator are great circles (radius R). Distance along a great circle = (θ/360) × 2πR, where θ is the difference in latitude (same meridian)."
+            ]
+          },
+          {
+            "heading": "Small circles",
+            "body": [
+              "A parallel of latitude α has radius r = R cos α. Distance along it = (θ/360) × 2πR cos α, where θ is the difference in longitude. Longitudes on opposite sides of Greenwich: add them."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two towns on the equator differ by 90° of longitude. Find the distance (R = 6,400 km, π = 22/7).",
+          "steps": [
+            "Distance = (90/360) × 2 × 22/7 × 6,400.",
+            "= ¼ × 40,228.6."
+          ],
+          "answer": "About 10,057 km"
+        },
+        "key_points": [
+          "Great circle radius = R.",
+          "Latitude circle radius = R cos α.",
+          "Add longitudes across Greenwich."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The radius of the parallel of latitude 60° is…",
+          "options": [
+            "2R",
+            "R√3/2",
+            "R/2",
+            "R"
+          ],
+          "answer": 2,
+          "hint": "cos 60 = 0.5.",
+          "explain": "R/2."
+        },
+        {
+          "q": "The equator is a…",
+          "options": [
+            "tropic",
+            "great circle",
+            "small circle",
+            "meridian"
+          ],
+          "answer": 1,
+          "hint": "Centre of Earth.",
+          "explain": "Great circle."
+        },
+        {
+          "q": "Difference in longitude between 20°E and 30°W is…",
+          "options": [
+            "50°",
+            "10°",
+            "20°",
+            "30°"
+          ],
+          "answer": 0,
+          "hint": "Opposite sides.",
+          "explain": "50°."
+        },
+        {
+          "q": "Difference in latitude between 10°N and 25°S is…",
+          "options": [
+            "15°",
+            "25°",
+            "10°",
+            "35°"
+          ],
+          "answer": 3,
+          "hint": "Add.",
+          "explain": "35°."
+        },
+        {
+          "q": "Lines of longitude are also called…",
+          "options": [
+            "tropics",
+            "equators",
+            "meridians",
+            "parallels"
+          ],
+          "answer": 2,
+          "hint": "North–south.",
+          "explain": "Meridians."
+        }
+      ]
+    },
+    {
+      "code": "statistics-grouped-data",
+      "title": "Statistics: grouped data",
+      "summary": "Find mean, median, mode, quartiles and standard deviation from grouped data.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Grouped frequency tables summarise large data sets.",
+        "sections": [
+          {
+            "heading": "Averages",
+            "body": [
+              "Mean = Σfx / Σf using class midpoints. Modal class has the highest frequency. Median from a cumulative frequency curve (ogive) at n/2."
+            ]
+          },
+          {
+            "heading": "Spread",
+            "body": [
+              "Range, interquartile range (Q₃ − Q₁ from the ogive), variance = Σf(x − x̄)²/Σf, standard deviation = √variance. Histograms show grouped data with bars touching."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Midpoints 5, 15, 25 with frequencies 2, 5, 3. Find the mean.",
+          "steps": [
+            "Σfx = 10 + 75 + 75 = 160; Σf = 10.",
+            "160 ÷ 10."
+          ],
+          "answer": "16"
+        },
+        "key_points": [
+          "Use class midpoints.",
+          "Ogive gives median and quartiles.",
+          "SD measures spread."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The class 10–19 has midpoint…",
+          "options": [
+            "15",
+            "10",
+            "19",
+            "14.5"
+          ],
+          "answer": 3,
+          "hint": "(10 + 19)/2.",
+          "explain": "14.5."
+        },
+        {
+          "q": "A cumulative frequency curve is called an…",
+          "options": [
+            "pie chart",
+            "bar chart",
+            "ogive",
+            "histogram"
+          ],
+          "answer": 2,
+          "hint": "S-shaped.",
+          "explain": "Ogive."
+        },
+        {
+          "q": "Interquartile range =",
+          "options": [
+            "Q₃ + Q₁",
+            "Q₃ − Q₁",
+            "Q₂ − Q₁",
+            "max − min"
+          ],
+          "answer": 1,
+          "hint": "Middle half.",
+          "explain": "Q₃ − Q₁."
+        },
+        {
+          "q": "Standard deviation is the square root of the…",
+          "options": [
+            "variance",
+            "mean",
+            "median",
+            "range"
+          ],
+          "answer": 0,
+          "hint": "Spread.",
+          "explain": "Variance."
+        },
+        {
+          "q": "The class with the highest frequency is the…",
+          "options": [
+            "median class",
+            "mean class",
+            "range",
+            "modal class"
+          ],
+          "answer": 3,
+          "hint": "Mode.",
+          "explain": "Modal class."
+        }
+      ]
+    },
+    {
+      "code": "probability-rules",
+      "title": "Probability rules",
+      "summary": "Use addition and multiplication rules, tree diagrams and combined events.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Probability measures how likely an event is, from 0 (impossible) to 1 (certain).",
+        "sections": [
+          {
+            "heading": "Rules",
+            "body": [
+              "P(not A) = 1 − P(A). Mutually exclusive: P(A or B) = P(A) + P(B). Independent: P(A and B) = P(A) × P(B)."
+            ]
+          },
+          {
+            "heading": "Tree diagrams and without replacement",
+            "body": [
+              "Multiply along branches, add between outcomes. Without replacement, the second probability changes: from 3 red and 2 blue, P(two red) = 3/5 × 2/4 = 3/10."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A die is rolled twice. Find P(two sixes).",
+          "steps": [
+            "Independent events multiply.",
+            "1/6 × 1/6."
+          ],
+          "answer": "1/36"
+        },
+        "key_points": [
+          "P(not A) = 1 − P(A).",
+          "\"Or\" adds (exclusive); \"and\" multiplies (independent).",
+          "Adjust for no replacement."
+        ]
+      },
+      "practice": [
+        {
+          "q": "P(rain) = 0.3. P(no rain) =",
+          "options": [
+            "0",
+            "0.7",
+            "0.3",
+            "1.3"
+          ],
+          "answer": 1,
+          "hint": "Complement.",
+          "explain": "0.7."
+        },
+        {
+          "q": "A coin is tossed twice. P(two heads) =",
+          "options": [
+            "1/4",
+            "1/2",
+            "1/3",
+            "3/4"
+          ],
+          "answer": 0,
+          "hint": "½ × ½.",
+          "explain": "1/4."
+        },
+        {
+          "q": "P(a prime number on a die) =",
+          "options": [
+            "1/3",
+            "2/3",
+            "1/6",
+            "1/2"
+          ],
+          "answer": 3,
+          "hint": "2, 3, 5.",
+          "explain": "1/2."
+        },
+        {
+          "q": "From 4 red and 6 blue, two drawn without replacement. P(both red) =",
+          "options": [
+            "1/5",
+            "2/5",
+            "2/15",
+            "4/25"
+          ],
+          "answer": 2,
+          "hint": "4/10 × 3/9.",
+          "explain": "2/15."
+        },
+        {
+          "q": "If A and B are mutually exclusive, P(A and B) =",
+          "options": [
+            "P(A) + P(B)",
+            "0",
+            "1",
+            "P(A)P(B)"
+          ],
+          "answer": 1,
+          "hint": "Cannot both.",
+          "explain": "0."
+        }
+      ]
+    },
+    {
+      "code": "permutations-and-combinations",
+      "title": "Permutations and combinations",
+      "summary": "Count arrangements and selections using factorials, ⁿPᵣ and ⁿCᵣ.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Counting methods find how many ways things can be arranged or chosen.",
+        "sections": [
+          {
+            "heading": "Permutations",
+            "body": [
+              "Order matters: ⁿPᵣ = n! / (n − r)!. Arrangements of n distinct objects: n!. With repeated letters, divide by the factorials of repeats: MAMA → 4!/(2!2!) = 6."
+            ]
+          },
+          {
+            "heading": "Combinations",
+            "body": [
+              "Order does not matter: ⁿCᵣ = n! / [r!(n − r)!]. Choosing a committee of 3 from 7: ⁷C₃ = 35."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In how many ways can a president and secretary be chosen from 6 students?",
+          "steps": [
+            "Order matters (different posts).",
+            "⁶P₂ = 6 × 5."
+          ],
+          "answer": "30 ways"
+        },
+        "key_points": [
+          "Permutation: order matters.",
+          "Combination: order does not.",
+          "Divide for repeated items."
+        ]
+      },
+      "practice": [
+        {
+          "q": "5! =",
+          "options": [
+            "720",
+            "120",
+            "25",
+            "60"
+          ],
+          "answer": 1,
+          "hint": "5×4×3×2×1.",
+          "explain": "120."
+        },
+        {
+          "q": "⁵C₂ =",
+          "options": [
+            "10",
+            "20",
+            "5",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "5×4/2.",
+          "explain": "10."
+        },
+        {
+          "q": "⁴P₂ =",
+          "options": [
+            "6",
+            "8",
+            "24",
+            "12"
+          ],
+          "answer": 3,
+          "hint": "4×3.",
+          "explain": "12."
+        },
+        {
+          "q": "Arrangements of the letters of BOOK:",
+          "options": [
+            "6",
+            "4",
+            "12",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "4!/2!.",
+          "explain": "12."
+        },
+        {
+          "q": "A team of 2 from 5 players (order irrelevant):",
+          "options": [
+            "5",
+            "10",
+            "20",
+            "25"
+          ],
+          "answer": 1,
+          "hint": "⁵C₂.",
+          "explain": "10."
+        }
+      ]
     }
   ]
 }

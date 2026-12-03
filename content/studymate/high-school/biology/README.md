@@ -14,6 +14,22 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 6. Genetics and evolution
 7. Ecology
 8. Practical biology
+9. Cell division: mitosis and meiosis
+10. Enzymes
+11. Photosynthesis in depth
+12. Human digestive system
+13. Circulatory system
+14. Respiratory system and gaseous exchange
+15. Cellular respiration
+16. Excretion and the kidney
+17. Nervous coordination
+18. Hormones and homeostasis
+19. Sense organs
+20. Support and movement
+21. Variation and heredity
+22. Evolution and natural selection
+23. Ecology: populations and succession
+24. Microorganisms and disease
 
 ## Per topic
 

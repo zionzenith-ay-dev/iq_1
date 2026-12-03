@@ -13,6 +13,25 @@ Level: High School (SSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in the
 5. Waves, light and sound
 6. Electricity and magnetism
 7. Modern physics
+8. Scalars, vectors and resolution
+9. Equations of motion
+10. Projectile motion
+11. Newton's laws and momentum
+12. Circular motion and gravitation
+13. Simple harmonic motion
+14. Machines and efficiency
+15. Elasticity and Hooke's law
+16. Fluids: pressure and Archimedes' principle
+17. Gas laws and kinetic theory
+18. Thermal expansion and heat capacity
+19. Wave properties
+20. Electromagnetic spectrum
+21. Lenses and optical instruments
+22. Capacitors and electric fields
+23. Electromagnetic induction and AC
+24. Radioactivity and nuclear energy
+25. Photoelectric effect and the atom
+26. Semiconductors and electronics
 
 ## Per topic
 
