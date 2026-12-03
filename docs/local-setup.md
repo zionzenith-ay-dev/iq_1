@@ -10,6 +10,40 @@
 - **Dashboards for every role** with a premium sidebar: learner, parent, teacher, tutor, school or club, judge, sponsor, author, game manager, exam manager, admin, safeguarding, support and finance, plus shared account pages — 164 pages in all. Each inner page already checks sign-in and role and shows its purpose and planned features; the tools themselves arrive in the steps of [a0_dev.md](./a0_dev.md).
 - The database (64 tables) with reference data and **demo accounts for every role** (section 5), and tools to migrate, seed and test.
 
+
+
+Windows (via PowerShell / Winget)
+
+    Open PowerShell as Administrator and run the following commands to install all three prerequisites:
+    1. Git: winget install --id Git.Git -e --source winget
+    2. Docker Desktop (includes Compose v2): winget install --id Docker.DockerDesktop -e --source winget (Make sure WSL 2 is enabled during setup, then launch Docker Desktop to start the engine).
+    3. Make: winget install --id GnuWin32.Make -e --source winget (Note: You may need to add C:\Program Files (x86)\GnuWin32\bin to your System PATH environment variable so make works in your terminal).
+
+Option 1: Fix winget (Recommended)
+    
+    1. Update via Microsoft Store: Open the Microsoft Store app on Windows, search for App Installer, and click Update (or Get). Once finished, close and reopen your terminal.
+    2. Or install via PowerShell: If you don't have access to the Microsoft Store, open PowerShell as Administrator and run this command to download and register the latest version directly from Microsoft:powershell
+    Add-AppxPackage -RegisterByFamilyName -MainPackage Microsoft.DesktopAppInstaller_8wekyb3d8bbwe
+    Use code with caution.
+    (If that says the package isn't found, run irm ://asheroto.com | iex in an Admin PowerShell window, which uses a widely trusted community script to install winget and its dependencies automatically).
+    Once winget works, restart your terminal and run the install commands from earlier.
+
+Option 2: Direct Manual Install (No winget needed)
+
+    If you want to skip winget entirely and install the three tools directly:
+    1. Git: Download and run the 64-bit Git for Windows Setup from git-scm.com. Keep the default options during installation.
+    2. Docker Desktop (includes Compose v2): Download and run the Docker Desktop for Windows installer from docker.com. Restart your PC when prompted, then open Docker Desktop.
+    3. Make:
+    	• Download the Complete package, except sources setup executable from the GnuWin32 Make SourceForge page.
+    	• Run the installer.
+    	• Add Make to your PATH: Press the Windows Key, type env, and select Edit the system environment variables. Click Environment Variables, select Path under System variables, click Edit > New, and paste:text
+    C:\Program Files (x86)\GnuWin32\bin
+    Use code with caution.
+    	• Click OK on all windows, then open a brand-new terminal to test make --version
+    
+
+
+
 ## 2. Option A — Docker (recommended)
 
 **You need:** Git, Docker Desktop (Windows/macOS) or Docker Engine with Compose v2 (Linux), and `make`. On Windows, use WSL2 (Ubuntu) and run the commands inside it.
