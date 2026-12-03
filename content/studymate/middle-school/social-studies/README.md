@@ -12,6 +12,24 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 4. Social issues
 5. Economic activities
 6. National unity
+7. Physical environment
+8. Population and census
+9. Social groups
+10. Marriage
+11. Nigerian cultural heritage
+12. Religion and society
+13. Transport and communication
+14. Social problems: drug abuse
+15. Social problems: crime and poverty
+16. Leadership and followership
+17. Science, technology and society
+18. Resources and their conservation
+19. Agriculture and food security
+20. Trade and money in society
+21. Nigeria's colonial history and independence
+22. Regional and international organisations
+23. Map reading basics
+24. Human rights and gender equality
 
 ## Per topic
 

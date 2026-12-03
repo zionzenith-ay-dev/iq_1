@@ -615,6 +615,1770 @@
           "explain": "The coat of arms is a national symbol."
         }
       ]
+    },
+    {
+      "code": "physical-environment",
+      "title": "Physical environment",
+      "summary": "Describe landforms, vegetation and climate in Nigeria.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The physical environment is the natural surroundings: land, water, air, plants and animals.",
+        "sections": [
+          {
+            "heading": "Landforms and water",
+            "body": [
+              "Mountains and highlands (Jos Plateau, Obudu, Mambilla — Chappal Waddi is the highest point), plains, valleys, rivers (Niger, Benue, Kaduna, Sokoto) and Lake Chad."
+            ]
+          },
+          {
+            "heading": "Vegetation",
+            "body": [
+              "Mangrove swamp (coast), tropical rainforest (south), Guinea savanna (middle belt), Sudan savanna and Sahel (far north), montane vegetation on highlands."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which vegetation zone is found along Nigeria's coast?",
+          "steps": [
+            "The coast is wet and salty.",
+            "Mangrove swamps grow there."
+          ],
+          "answer": "Mangrove swamp"
+        },
+        "key_points": [
+          "Nigeria has varied relief.",
+          "Vegetation changes from south to north.",
+          "Niger and Benue are major rivers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria's highest point is…",
+          "options": [
+            "Chappal Waddi",
+            "Zuma Rock",
+            "Olumo Rock",
+            "Idanre Hills"
+          ],
+          "answer": 0,
+          "hint": "Mambilla.",
+          "explain": "Chappal Waddi."
+        },
+        {
+          "q": "The vegetation of the far north is…",
+          "options": [
+            "rainforest",
+            "mangrove",
+            "montane forest",
+            "Sahel savanna"
+          ],
+          "answer": 3,
+          "hint": "Dry.",
+          "explain": "Sahel."
+        },
+        {
+          "q": "The Niger and Benue meet at…",
+          "options": [
+            "Kano",
+            "Jos",
+            "Lokoja",
+            "Lagos"
+          ],
+          "answer": 2,
+          "hint": "Confluence.",
+          "explain": "Lokoja."
+        },
+        {
+          "q": "Rainforest is found mainly in the…",
+          "options": [
+            "Lake Chad basin",
+            "south",
+            "far north",
+            "Sahel"
+          ],
+          "answer": 1,
+          "hint": "Wet.",
+          "explain": "South."
+        },
+        {
+          "q": "A large lake in north-east Nigeria is…",
+          "options": [
+            "Lake Chad",
+            "Kainji Lake only",
+            "Lake Victoria",
+            "Lake Volta"
+          ],
+          "answer": 0,
+          "hint": "Shared.",
+          "explain": "Lake Chad."
+        }
+      ]
+    },
+    {
+      "code": "population-and-census",
+      "title": "Population and census",
+      "summary": "Explain population, census, and the effects of population growth.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Population is the number of people living in an area. A census counts them.",
+        "sections": [
+          {
+            "heading": "Census",
+            "body": [
+              "A census counts people and collects data on age, sex, occupation and housing. Nigeria's National Population Commission conducts it; the last full census was in 2006. Uses: planning schools, hospitals, roads and revenue sharing."
+            ]
+          },
+          {
+            "heading": "Population growth",
+            "body": [
+              "Nigeria is Africa's most populous country (over 200 million). Effects of rapid growth: pressure on schools, jobs, housing and land; benefits include a large labour force and market."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does government need census figures?",
+          "steps": [
+            "Services depend on how many people there are.",
+            "Planning schools and hospitals needs accurate numbers."
+          ],
+          "answer": "To plan services like schools, hospitals and roads"
+        },
+        "key_points": [
+          "Census counts people.",
+          "NPC conducts the census.",
+          "Rapid growth strains services."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The body that conducts Nigeria's census is the…",
+          "options": [
+            "NYSC",
+            "National Population Commission",
+            "INEC",
+            "NBS only"
+          ],
+          "answer": 1,
+          "hint": "NPC.",
+          "explain": "NPC."
+        },
+        {
+          "q": "Nigeria's last full census was in…",
+          "options": [
+            "2006",
+            "1991",
+            "2016",
+            "1963"
+          ],
+          "answer": 0,
+          "hint": "Recent.",
+          "explain": "2006."
+        },
+        {
+          "q": "A benefit of a large population is a…",
+          "options": [
+            "more unemployment",
+            "housing shortage",
+            "traffic",
+            "large labour force"
+          ],
+          "answer": 3,
+          "hint": "Workers.",
+          "explain": "Large labour force."
+        },
+        {
+          "q": "Moving from villages to cities is…",
+          "options": [
+            "census",
+            "urban–rural drift",
+            "rural–urban migration",
+            "emigration"
+          ],
+          "answer": 2,
+          "hint": "Cities.",
+          "explain": "Rural–urban migration."
+        },
+        {
+          "q": "Population density is people per…",
+          "options": [
+            "school",
+            "square kilometre",
+            "household",
+            "year"
+          ],
+          "answer": 1,
+          "hint": "Area.",
+          "explain": "Square kilometre."
+        }
+      ]
+    },
+    {
+      "code": "social-groups",
+      "title": "Social groups",
+      "summary": "Identify primary and secondary social groups and their functions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A social group is two or more people who interact and share common interests.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Primary groups: small, close, personal (family, peer group). Secondary groups: larger, formal, goal-based (clubs, trade unions, religious bodies, political parties)."
+            ]
+          },
+          {
+            "heading": "Functions",
+            "body": [
+              "Social groups provide identity, support, learning of values, protection, and help achieve goals. Age grades and town unions support community development."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a school debating society a primary or secondary group?",
+          "steps": [
+            "It is formal with a specific goal.",
+            "That is a secondary group."
+          ],
+          "answer": "Secondary group"
+        },
+        "key_points": [
+          "Primary: close and personal.",
+          "Secondary: formal and goal-based.",
+          "Groups give identity and support."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The family is a…",
+          "options": [
+            "crowd",
+            "primary group",
+            "secondary group",
+            "pressure group"
+          ],
+          "answer": 1,
+          "hint": "Close.",
+          "explain": "Primary group."
+        },
+        {
+          "q": "A trade union is a…",
+          "options": [
+            "secondary group",
+            "primary group",
+            "family",
+            "peer group only"
+          ],
+          "answer": 0,
+          "hint": "Formal.",
+          "explain": "Secondary group."
+        },
+        {
+          "q": "Friends of the same age form a…",
+          "options": [
+            "trade union",
+            "political party",
+            "cabinet",
+            "peer group"
+          ],
+          "answer": 3,
+          "hint": "Peers.",
+          "explain": "Peer group."
+        },
+        {
+          "q": "Age grades help communities by…",
+          "options": [
+            "running elections",
+            "printing money",
+            "organising community projects",
+            "collecting taxes for government"
+          ],
+          "answer": 2,
+          "hint": "Development.",
+          "explain": "Community projects."
+        },
+        {
+          "q": "A function of social groups is to provide…",
+          "options": [
+            "poverty",
+            "a sense of belonging",
+            "isolation",
+            "conflict only"
+          ],
+          "answer": 1,
+          "hint": "Identity.",
+          "explain": "Belonging."
+        }
+      ]
+    },
+    {
+      "code": "marriage",
+      "title": "Marriage",
+      "summary": "Describe types of marriage, their purposes and problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Marriage is a legal and socially approved union between a man and a woman.",
+        "sections": [
+          {
+            "heading": "Types and forms",
+            "body": [
+              "Customary (traditional), religious (Christian, Islamic) and statutory (court/registry) marriages. Forms: monogamy and polygamy."
+            ]
+          },
+          {
+            "heading": "Purposes and challenges",
+            "body": [
+              "Companionship, procreation, raising children, continuity of the family. Challenges: financial difficulties, poor communication, interference, infertility, and early/forced marriage (which is illegal under the Child Rights Act)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is a marriage conducted at the registry called?",
+          "steps": [
+            "It follows the Marriage Act.",
+            "It is statutory (court) marriage."
+          ],
+          "answer": "Statutory (court/registry) marriage"
+        },
+        "key_points": [
+          "Customary, religious, statutory.",
+          "Monogamy vs polygamy.",
+          "Child marriage is illegal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Marriage to one spouse only is…",
+          "options": [
+            "monogamy",
+            "polygamy",
+            "polyandry",
+            "divorce"
+          ],
+          "answer": 0,
+          "hint": "One.",
+          "explain": "Monogamy."
+        },
+        {
+          "q": "A marriage at the registry is…",
+          "options": [
+            "customary",
+            "religious only",
+            "informal",
+            "statutory"
+          ],
+          "answer": 3,
+          "hint": "Law.",
+          "explain": "Statutory."
+        },
+        {
+          "q": "A purpose of marriage is…",
+          "options": [
+            "conflict",
+            "poverty",
+            "companionship",
+            "isolation"
+          ],
+          "answer": 2,
+          "hint": "Partner.",
+          "explain": "Companionship."
+        },
+        {
+          "q": "Payment by the groom's family in customary marriage is the…",
+          "options": [
+            "dowry to government",
+            "bride price",
+            "tax",
+            "rent"
+          ],
+          "answer": 1,
+          "hint": "Tradition.",
+          "explain": "Bride price."
+        },
+        {
+          "q": "Forcing a 13-year-old to marry is…",
+          "options": [
+            "illegal",
+            "acceptable",
+            "statutory",
+            "customary right"
+          ],
+          "answer": 0,
+          "hint": "Child Rights Act.",
+          "explain": "Illegal."
+        }
+      ]
+    },
+    {
+      "code": "nigerian-cultural-heritage",
+      "title": "Nigerian cultural heritage",
+      "summary": "Describe material and non-material culture and Nigerian festivals.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Culture is the total way of life of a people.",
+        "sections": [
+          {
+            "heading": "Material and non-material",
+            "body": [
+              "Material: things we can touch — clothes (agbada, wrapper), food (pounded yam, tuwo), crafts, buildings. Non-material: language, beliefs, values, music, dance, folktales."
+            ]
+          },
+          {
+            "heading": "Festivals",
+            "body": [
+              "Argungu fishing festival (Kebbi), Osun-Osogbo (Osun), New Yam festival (Igbo), Durbar (Kano, Katsina), Eyo (Lagos), Calabar Carnival. They unite communities and attract tourists."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name a festival held in Kebbi State.",
+          "steps": [
+            "It is famous for fishing.",
+            "The Argungu festival."
+          ],
+          "answer": "Argungu Fishing Festival"
+        },
+        "key_points": [
+          "Material culture can be touched.",
+          "Non-material includes language and values.",
+          "Festivals promote unity and tourism."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Language is part of…",
+          "options": [
+            "technology only",
+            "geography",
+            "non-material culture",
+            "material culture"
+          ],
+          "answer": 2,
+          "hint": "Intangible.",
+          "explain": "Non-material culture."
+        },
+        {
+          "q": "The Argungu festival is in…",
+          "options": [
+            "Enugu",
+            "Kebbi",
+            "Lagos",
+            "Osun"
+          ],
+          "answer": 1,
+          "hint": "Fishing.",
+          "explain": "Kebbi."
+        },
+        {
+          "q": "The Eyo festival is held in…",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Calabar",
+            "Sokoto"
+          ],
+          "answer": 0,
+          "hint": "Masquerade.",
+          "explain": "Lagos."
+        },
+        {
+          "q": "A carved mask is an example of…",
+          "options": [
+            "non-material culture",
+            "a value",
+            "a belief",
+            "material culture"
+          ],
+          "answer": 3,
+          "hint": "Tangible.",
+          "explain": "Material culture."
+        },
+        {
+          "q": "A benefit of festivals is…",
+          "options": [
+            "pollution",
+            "poverty",
+            "tourism",
+            "conflict"
+          ],
+          "answer": 2,
+          "hint": "Visitors.",
+          "explain": "Tourism."
+        }
+      ]
+    },
+    {
+      "code": "religion-and-society",
+      "title": "Religion and society",
+      "summary": "Explain the main religions in Nigeria and religious tolerance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Religion is belief in and worship of a supreme being.",
+        "sections": [
+          {
+            "heading": "Main religions",
+            "body": [
+              "Christianity, Islam and African Traditional Religion. Nigeria is a secular state — the constitution guarantees freedom of religion."
+            ]
+          },
+          {
+            "heading": "Religious tolerance",
+            "body": [
+              "Respect others' beliefs, avoid provocative speech, celebrate together (Christmas, Eid), and resolve disputes through dialogue. Inter-faith councils promote peace."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does it mean that Nigeria is a secular state?",
+          "steps": [
+            "The constitution has no state religion.",
+            "Everyone is free to practise any faith."
+          ],
+          "answer": "There is no official state religion and everyone has freedom of worship"
+        },
+        "key_points": [
+          "Three main religions.",
+          "Freedom of religion is a right.",
+          "Tolerance promotes peace."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria has ___ official state religion.",
+          "options": [
+            "no",
+            "one",
+            "two",
+            "three"
+          ],
+          "answer": 0,
+          "hint": "Secular.",
+          "explain": "No."
+        },
+        {
+          "q": "Respecting others' beliefs is…",
+          "options": [
+            "fanaticism",
+            "discrimination",
+            "intolerance",
+            "religious tolerance"
+          ],
+          "answer": 3,
+          "hint": "Respect.",
+          "explain": "Tolerance."
+        },
+        {
+          "q": "Eid-el-Fitr is celebrated by…",
+          "options": [
+            "traditionalists only",
+            "no one",
+            "Muslims",
+            "Christians only"
+          ],
+          "answer": 2,
+          "hint": "After Ramadan.",
+          "explain": "Muslims."
+        },
+        {
+          "q": "Freedom of religion is guaranteed by the…",
+          "options": [
+            "census",
+            "constitution",
+            "market union",
+            "school timetable"
+          ],
+          "answer": 1,
+          "hint": "Law.",
+          "explain": "Constitution."
+        },
+        {
+          "q": "A body that promotes peace between religions is an…",
+          "options": [
+            "inter-faith council",
+            "electoral commission",
+            "army",
+            "bank"
+          ],
+          "answer": 0,
+          "hint": "Dialogue.",
+          "explain": "Inter-faith council."
+        }
+      ]
+    },
+    {
+      "code": "transport-and-communication",
+      "title": "Transport and communication",
+      "summary": "Describe modes of transport and communication and their importance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Transport and communication link people, ideas and markets.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "Land (road, rail), water (rivers, sea), air and pipelines. Problems: bad roads, accidents, congestion, high cost."
+            ]
+          },
+          {
+            "heading": "Communication",
+            "body": [
+              "Traditional: town criers, drums, gongs, messengers. Modern: mobile phones, internet, radio, television, newspapers, social media. Importance: trade, unity, education and emergency services."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How did communities send messages before phones?",
+          "steps": [
+            "Traditional methods were used.",
+            "Town criers and talking drums."
+          ],
+          "answer": "Town criers, talking drums and messengers"
+        },
+        "key_points": [
+          "Transport moves people and goods.",
+          "Traditional and modern communication.",
+          "Both aid trade and unity."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A traditional means of communication is the…",
+          "options": [
+            "smartphone",
+            "email",
+            "satellite",
+            "talking drum"
+          ],
+          "answer": 3,
+          "hint": "Old.",
+          "explain": "Talking drum."
+        },
+        {
+          "q": "A problem of road transport is…",
+          "options": [
+            "no vehicles",
+            "perfect roads",
+            "accidents",
+            "too much safety"
+          ],
+          "answer": 2,
+          "hint": "Risk.",
+          "explain": "Accidents."
+        },
+        {
+          "q": "Mass communication reaches…",
+          "options": [
+            "animals",
+            "many people at once",
+            "one person only",
+            "no one"
+          ],
+          "answer": 1,
+          "hint": "Media.",
+          "explain": "Many people."
+        },
+        {
+          "q": "A modern means of communication is…",
+          "options": [
+            "the internet",
+            "the town crier",
+            "smoke signals",
+            "gongs"
+          ],
+          "answer": 0,
+          "hint": "Online.",
+          "explain": "Internet."
+        },
+        {
+          "q": "Good transport helps…",
+          "options": [
+            "isolation",
+            "poverty",
+            "crime",
+            "trade"
+          ],
+          "answer": 3,
+          "hint": "Markets.",
+          "explain": "Trade."
+        }
+      ]
+    },
+    {
+      "code": "social-problems-drug-abuse",
+      "title": "Social problems: drug abuse",
+      "summary": "Explain drug abuse, its effects and prevention.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Drug abuse is taking drugs without medical advice or in harmful amounts.",
+        "sections": [
+          {
+            "heading": "Commonly abused substances",
+            "body": [
+              "Cannabis (Indian hemp), tramadol and codeine syrups, alcohol, tobacco, solvents, cocaine and methamphetamine (\"mkpuru mmiri\")."
+            ]
+          },
+          {
+            "heading": "Effects and prevention",
+            "body": [
+              "Mental illness, addiction, crime, school dropout, accidents and death. Prevention: education, good friends, parental guidance, rehabilitation, and NDLEA enforcement. Say no to peer pressure."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which agency fights illegal drugs in Nigeria?",
+          "steps": [
+            "It is a law enforcement agency.",
+            "The National Drug Law Enforcement Agency."
+          ],
+          "answer": "NDLEA"
+        },
+        "key_points": [
+          "Drug abuse harms body and mind.",
+          "NDLEA enforces drug laws.",
+          "Refuse peer pressure."
+        ]
+      },
+      "practice": [
+        {
+          "q": "NDLEA stands for National Drug Law…",
+          "options": [
+            "Equipment Authority",
+            "Election Agency",
+            "Enforcement Agency",
+            "Education Association"
+          ],
+          "answer": 2,
+          "hint": "Drugs.",
+          "explain": "Enforcement Agency."
+        },
+        {
+          "q": "A commonly abused cough syrup ingredient is…",
+          "options": [
+            "glucose",
+            "codeine",
+            "vitamin C",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "Opioid.",
+          "explain": "Codeine."
+        },
+        {
+          "q": "An effect of drug abuse is…",
+          "options": [
+            "addiction",
+            "better grades",
+            "good health",
+            "more money"
+          ],
+          "answer": 0,
+          "hint": "Dependence.",
+          "explain": "Addiction."
+        },
+        {
+          "q": "A good way to avoid drugs is to…",
+          "options": [
+            "try them once",
+            "hide from parents",
+            "skip school",
+            "choose good friends"
+          ],
+          "answer": 3,
+          "hint": "Peers.",
+          "explain": "Choose good friends."
+        },
+        {
+          "q": "Treatment for drug addicts is…",
+          "options": [
+            "ignoring them",
+            "more drugs",
+            "rehabilitation",
+            "punishment only"
+          ],
+          "answer": 2,
+          "hint": "Recovery.",
+          "explain": "Rehabilitation."
+        }
+      ]
+    },
+    {
+      "code": "social-problems-crime-and-poverty",
+      "title": "Social problems: crime and poverty",
+      "summary": "Describe causes and effects of crime and poverty and possible solutions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Crime and poverty affect the safety and development of communities.",
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": [
+              "Unemployment, poor education, inequality, broken homes, peer pressure, drug abuse and corruption."
+            ]
+          },
+          {
+            "heading": "Solutions",
+            "body": [
+              "Job creation, skills training, free education, social welfare (cash transfers), effective policing, community watch, and good role models."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Suggest one way to reduce youth crime.",
+          "steps": [
+            "Idle youth may turn to crime.",
+            "Skills training gives them jobs."
+          ],
+          "answer": "Skills training and job creation for young people"
+        },
+        "key_points": [
+          "Poverty and crime are linked.",
+          "Education and jobs help.",
+          "Community policing works with citizens."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A major cause of crime is…",
+          "options": [
+            "jobs",
+            "unemployment",
+            "education",
+            "peace"
+          ],
+          "answer": 1,
+          "hint": "Idleness.",
+          "explain": "Unemployment."
+        },
+        {
+          "q": "A way to reduce poverty is…",
+          "options": [
+            "job creation",
+            "more corruption",
+            "fewer schools",
+            "no training"
+          ],
+          "answer": 0,
+          "hint": "Income.",
+          "explain": "Job creation."
+        },
+        {
+          "q": "Neighbours watching out for each other is…",
+          "options": [
+            "kidnapping",
+            "census",
+            "migration",
+            "community watch"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Community watch."
+        },
+        {
+          "q": "Stealing is a…",
+          "options": [
+            "duty",
+            "custom",
+            "crime",
+            "right"
+          ],
+          "answer": 2,
+          "hint": "Illegal.",
+          "explain": "Crime."
+        },
+        {
+          "q": "Free education helps reduce…",
+          "options": [
+            "knowledge",
+            "poverty",
+            "literacy",
+            "jobs"
+          ],
+          "answer": 1,
+          "hint": "Opportunity.",
+          "explain": "Poverty."
+        }
+      ]
+    },
+    {
+      "code": "leadership-and-followership",
+      "title": "Leadership and followership",
+      "summary": "Describe types and qualities of leaders and good followers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A leader guides a group; followers support and help achieve the group's goals.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Democratic (consults members), autocratic (decides alone), laissez-faire (lets members decide). Leaders can be elected, appointed or inherited (traditional rulers)."
+            ]
+          },
+          {
+            "heading": "Qualities",
+            "body": [
+              "Good leaders: honest, fair, visionary, good communicators, accountable. Good followers: obedient to lawful authority, cooperative, constructive critics, punctual."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A class captain asks classmates to vote on the excursion destination. What leadership style is this?",
+          "steps": [
+            "Members are consulted.",
+            "That is democratic."
+          ],
+          "answer": "Democratic leadership"
+        },
+        "key_points": [
+          "Democratic, autocratic, laissez-faire.",
+          "Leaders must be accountable.",
+          "Followers should cooperate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A leader who decides alone is…",
+          "options": [
+            "democratic",
+            "laissez-faire",
+            "elected",
+            "autocratic"
+          ],
+          "answer": 3,
+          "hint": "Alone.",
+          "explain": "Autocratic."
+        },
+        {
+          "q": "A quality of a good leader is…",
+          "options": [
+            "laziness",
+            "selfishness",
+            "honesty",
+            "greed"
+          ],
+          "answer": 2,
+          "hint": "Trust.",
+          "explain": "Honesty."
+        },
+        {
+          "q": "A good follower is…",
+          "options": [
+            "disloyal",
+            "cooperative",
+            "rebellious",
+            "lazy"
+          ],
+          "answer": 1,
+          "hint": "Support.",
+          "explain": "Cooperative."
+        },
+        {
+          "q": "Kings and emirs usually gain leadership by…",
+          "options": [
+            "inheritance",
+            "elections only",
+            "exams",
+            "lottery"
+          ],
+          "answer": 0,
+          "hint": "Traditional.",
+          "explain": "Inheritance."
+        },
+        {
+          "q": "Letting group members do as they like is…",
+          "options": [
+            "autocratic",
+            "democratic",
+            "military",
+            "laissez-faire"
+          ],
+          "answer": 3,
+          "hint": "Hands off.",
+          "explain": "Laissez-faire."
+        }
+      ]
+    },
+    {
+      "code": "science-technology-and-society",
+      "title": "Science, technology and society",
+      "summary": "Explain how science and technology change society.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Science and technology change the way we live, work and communicate.",
+        "sections": [
+          {
+            "heading": "Benefits",
+            "body": [
+              "Better health (vaccines, hospitals), faster transport and communication, improved farming, industries and jobs, e-learning and e-banking."
+            ]
+          },
+          {
+            "heading": "Problems",
+            "body": [
+              "Pollution, cybercrime, accidents, unemployment from machines, and dangerous weapons. Society must use technology responsibly."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give one way technology has improved farming in Nigeria.",
+          "steps": [
+            "Machines and better seeds help farmers.",
+            "Tractors and improved seedlings increase output."
+          ],
+          "answer": "Tractors and improved seeds increase output"
+        },
+        "key_points": [
+          "Technology improves life.",
+          "It also brings risks.",
+          "Use technology responsibly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Online banking is an example of…",
+          "options": [
+            "migration",
+            "barter",
+            "technology in society",
+            "traditional culture"
+          ],
+          "answer": 2,
+          "hint": "Digital.",
+          "explain": "Technology."
+        },
+        {
+          "q": "A negative effect of technology is…",
+          "options": [
+            "e-learning",
+            "cybercrime",
+            "better health",
+            "fast travel"
+          ],
+          "answer": 1,
+          "hint": "Risk.",
+          "explain": "Cybercrime."
+        },
+        {
+          "q": "Vaccines improve…",
+          "options": [
+            "health",
+            "pollution",
+            "crime",
+            "traffic"
+          ],
+          "answer": 0,
+          "hint": "Medicine.",
+          "explain": "Health."
+        },
+        {
+          "q": "Learning over the internet is…",
+          "options": [
+            "e-waste",
+            "barter",
+            "census",
+            "e-learning"
+          ],
+          "answer": 3,
+          "hint": "Online.",
+          "explain": "E-learning."
+        },
+        {
+          "q": "Machines replacing workers can cause…",
+          "options": [
+            "less production",
+            "no change",
+            "unemployment",
+            "more jobs always"
+          ],
+          "answer": 2,
+          "hint": "Automation.",
+          "explain": "Unemployment."
+        }
+      ]
+    },
+    {
+      "code": "resources-and-their-conservation",
+      "title": "Resources and their conservation",
+      "summary": "Classify natural resources and explain how to conserve them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Resources are things people use to meet their needs.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Renewable (water, forests, fish, solar) and non-renewable (crude oil, coal, tin, limestone). Nigeria's mineral resources: crude oil and gas (Niger Delta), coal (Enugu), tin (Jos), limestone (Ogun, Cross River), gold (Zamfara)."
+            ]
+          },
+          {
+            "heading": "Conservation",
+            "body": [
+              "Avoid waste, recycle, plant trees (afforestation), control fishing and hunting, and protect wildlife in national parks such as Yankari and Old Oyo."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is coal mined in Nigeria?",
+          "steps": [
+            "Enugu is called the Coal City.",
+            "Coal is found there."
+          ],
+          "answer": "Enugu"
+        },
+        "key_points": [
+          "Renewable vs non-renewable.",
+          "Know Nigeria's minerals.",
+          "Conserve for the future."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Tin is mined mainly in…",
+          "options": [
+            "Jos",
+            "Lagos",
+            "Port Harcourt",
+            "Calabar"
+          ],
+          "answer": 0,
+          "hint": "Plateau.",
+          "explain": "Jos."
+        },
+        {
+          "q": "A non-renewable resource is…",
+          "options": [
+            "sunlight",
+            "wind",
+            "forests",
+            "crude oil"
+          ],
+          "answer": 3,
+          "hint": "Runs out.",
+          "explain": "Crude oil."
+        },
+        {
+          "q": "Yankari is a…",
+          "options": [
+            "seaport",
+            "dam",
+            "national park/game reserve",
+            "oil field"
+          ],
+          "answer": 2,
+          "hint": "Wildlife.",
+          "explain": "National park."
+        },
+        {
+          "q": "Planting trees on bare land is…",
+          "options": [
+            "erosion",
+            "afforestation",
+            "deforestation",
+            "mining"
+          ],
+          "answer": 1,
+          "hint": "New forest.",
+          "explain": "Afforestation."
+        },
+        {
+          "q": "Enugu is known for…",
+          "options": [
+            "coal",
+            "tin",
+            "gold",
+            "cocoa"
+          ],
+          "answer": 0,
+          "hint": "Coal City.",
+          "explain": "Coal."
+        }
+      ]
+    },
+    {
+      "code": "agriculture-and-food-security",
+      "title": "Agriculture and food security",
+      "summary": "Explain the role of agriculture and how to achieve food security.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Agriculture provides food, raw materials, jobs and foreign exchange.",
+        "sections": [
+          {
+            "heading": "Importance",
+            "body": [
+              "Food for the population, raw materials (cotton, cocoa, rubber), employment for many Nigerians, exports and rural development."
+            ]
+          },
+          {
+            "heading": "Food security",
+            "body": [
+              "Everyone having enough safe, nutritious food at all times. Threats: insecurity on farms, poor storage, floods, drought, pests, and high costs. Solutions: irrigation, storage, credit, mechanisation and improved seeds."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is food security?",
+          "steps": [
+            "It means access to food.",
+            "Enough safe and nutritious food at all times."
+          ],
+          "answer": "Everyone having enough safe, nutritious food at all times"
+        },
+        "key_points": [
+          "Agriculture feeds the nation.",
+          "Food security needs storage and safety.",
+          "Irrigation reduces drought risk."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A cash crop grown in Nigeria is…",
+          "options": [
+            "yam for home",
+            "cocoa",
+            "rice only for home",
+            "cassava for eating only"
+          ],
+          "answer": 1,
+          "hint": "Export.",
+          "explain": "Cocoa."
+        },
+        {
+          "q": "Supplying water to farms artificially is…",
+          "options": [
+            "irrigation",
+            "erosion",
+            "deforestation",
+            "pollution"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "Irrigation."
+        },
+        {
+          "q": "A threat to food security is…",
+          "options": [
+            "improved seeds",
+            "mechanisation",
+            "credit",
+            "poor storage"
+          ],
+          "answer": 3,
+          "hint": "Waste.",
+          "explain": "Poor storage."
+        },
+        {
+          "q": "Using machines in farming is…",
+          "options": [
+            "urbanisation",
+            "industrialisation only",
+            "mechanisation",
+            "migration"
+          ],
+          "answer": 2,
+          "hint": "Machines.",
+          "explain": "Mechanisation."
+        },
+        {
+          "q": "Agriculture provides industries with…",
+          "options": [
+            "currency",
+            "raw materials",
+            "finished cars",
+            "phones"
+          ],
+          "answer": 1,
+          "hint": "Inputs.",
+          "explain": "Raw materials."
+        }
+      ]
+    },
+    {
+      "code": "trade-and-money-in-society",
+      "title": "Trade and money in society",
+      "summary": "Describe barter, money, markets and saving in everyday life.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "People exchange goods and services through trade.",
+        "sections": [
+          {
+            "heading": "From barter to money",
+            "body": [
+              "Barter is direct exchange of goods; it is difficult because of the double coincidence of wants. Money (cowries, then coins and notes — the naira from 1973) made trade easier."
+            ]
+          },
+          {
+            "heading": "Markets and saving",
+            "body": [
+              "Markets: daily, periodic (every 4 or 8 days), and modern supermarkets. Saving money in banks, cooperatives and esusu helps families plan for school fees and emergencies."
+            ]
+          }
+        ],
+        "example": {
+          "question": "When did Nigeria introduce the naira?",
+          "steps": [
+            "Nigeria changed from the pound.",
+            "The naira came in 1973."
+          ],
+          "answer": "1973"
+        },
+        "key_points": [
+          "Barter needs a double coincidence of wants.",
+          "Naira introduced in 1973.",
+          "Save for the future."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Exchanging goods directly is…",
+          "options": [
+            "banking",
+            "credit",
+            "barter",
+            "saving"
+          ],
+          "answer": 2,
+          "hint": "No money.",
+          "explain": "Barter."
+        },
+        {
+          "q": "An early form of money in West Africa was…",
+          "options": [
+            "naira notes",
+            "cowries",
+            "credit cards",
+            "cheques"
+          ],
+          "answer": 1,
+          "hint": "Shells.",
+          "explain": "Cowries."
+        },
+        {
+          "q": "A market held every few days is a…",
+          "options": [
+            "periodic market",
+            "daily market",
+            "supermarket",
+            "stock market"
+          ],
+          "answer": 0,
+          "hint": "Intervals.",
+          "explain": "Periodic market."
+        },
+        {
+          "q": "The naira was introduced in…",
+          "options": [
+            "1960",
+            "1999",
+            "1914",
+            "1973"
+          ],
+          "answer": 3,
+          "hint": "Decimal.",
+          "explain": "1973."
+        },
+        {
+          "q": "Keeping money for future use is…",
+          "options": [
+            "borrowing",
+            "bartering",
+            "saving",
+            "spending"
+          ],
+          "answer": 2,
+          "hint": "Future.",
+          "explain": "Saving."
+        }
+      ]
+    },
+    {
+      "code": "nigerias-colonial-history-and-independence",
+      "title": "Nigeria's colonial history and independence",
+      "summary": "Outline colonial rule, amalgamation and the road to independence.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria became a British colony before gaining independence in 1960.",
+        "sections": [
+          {
+            "heading": "Colonial rule",
+            "body": [
+              "British control grew in the 19th century. Lord Lugard amalgamated the Northern and Southern Protectorates in 1914. Indirect rule used traditional rulers."
+            ]
+          },
+          {
+            "heading": "Independence",
+            "body": [
+              "Nationalists such as Herbert Macaulay, Nnamdi Azikiwe, Obafemi Awolowo and Ahmadu Bello campaigned. Independence came on 1 October 1960; Nigeria became a republic in 1963."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Who amalgamated Nigeria in 1914?",
+          "steps": [
+            "The Northern and Southern Protectorates were joined.",
+            "Lord Frederick Lugard did this."
+          ],
+          "answer": "Lord Lugard"
+        },
+        "key_points": [
+          "Amalgamation: 1914.",
+          "Independence: 1 October 1960.",
+          "Republic: 1963."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria gained independence in…",
+          "options": [
+            "1963",
+            "1999",
+            "1960",
+            "1914"
+          ],
+          "answer": 2,
+          "hint": "October.",
+          "explain": "1960."
+        },
+        {
+          "q": "Amalgamation took place in…",
+          "options": [
+            "1945",
+            "1914",
+            "1900",
+            "1960"
+          ],
+          "answer": 1,
+          "hint": "Lugard.",
+          "explain": "1914."
+        },
+        {
+          "q": "Nigeria's first President was…",
+          "options": [
+            "Nnamdi Azikiwe",
+            "Obafemi Awolowo",
+            "Ahmadu Bello",
+            "Herbert Macaulay"
+          ],
+          "answer": 0,
+          "hint": "1963.",
+          "explain": "Azikiwe."
+        },
+        {
+          "q": "Ruling through traditional rulers is…",
+          "options": [
+            "direct rule",
+            "democracy",
+            "military rule",
+            "indirect rule"
+          ],
+          "answer": 3,
+          "hint": "British.",
+          "explain": "Indirect rule."
+        },
+        {
+          "q": "Nigeria became a republic in…",
+          "options": [
+            "1966",
+            "1979",
+            "1963",
+            "1960"
+          ],
+          "answer": 2,
+          "hint": "After independence.",
+          "explain": "1963."
+        }
+      ]
+    },
+    {
+      "code": "regional-and-international-organisations",
+      "title": "Regional and international organisations",
+      "summary": "Describe ECOWAS, the African Union, the Commonwealth and the United Nations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Countries cooperate through organisations to promote peace and development.",
+        "sections": [
+          {
+            "heading": "Regional",
+            "body": [
+              "ECOWAS (1975, Lagos; HQ Abuja) promotes trade and free movement in West Africa. The African Union (2002, from the OAU of 1963; HQ Addis Ababa) promotes African unity."
+            ]
+          },
+          {
+            "heading": "International",
+            "body": [
+              "The United Nations (1945, HQ New York) promotes world peace; agencies include UNICEF, WHO, UNESCO. The Commonwealth links former British territories."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is the ECOWAS headquarters?",
+          "steps": [
+            "ECOWAS was formed in Lagos in 1975.",
+            "Its headquarters is in Abuja."
+          ],
+          "answer": "Abuja"
+        },
+        "key_points": [
+          "ECOWAS: West Africa.",
+          "AU: all Africa.",
+          "UN: world peace."
+        ]
+      },
+      "practice": [
+        {
+          "q": "ECOWAS headquarters is in…",
+          "options": [
+            "Abuja",
+            "Accra",
+            "Lagos",
+            "Dakar"
+          ],
+          "answer": 0,
+          "hint": "Nigeria.",
+          "explain": "Abuja."
+        },
+        {
+          "q": "The UN agency for children is…",
+          "options": [
+            "WHO",
+            "FAO",
+            "ECOWAS",
+            "UNICEF"
+          ],
+          "answer": 3,
+          "hint": "Children.",
+          "explain": "UNICEF."
+        },
+        {
+          "q": "The AU replaced the…",
+          "options": [
+            "ECOWAS",
+            "Commonwealth",
+            "OAU",
+            "UN"
+          ],
+          "answer": 2,
+          "hint": "2002.",
+          "explain": "OAU."
+        },
+        {
+          "q": "The UN was founded in…",
+          "options": [
+            "1914",
+            "1945",
+            "1960",
+            "1975"
+          ],
+          "answer": 1,
+          "hint": "After WWII.",
+          "explain": "1945."
+        },
+        {
+          "q": "The WHO deals with…",
+          "options": [
+            "health",
+            "trade",
+            "elections",
+            "sport"
+          ],
+          "answer": 0,
+          "hint": "World Health.",
+          "explain": "Health."
+        }
+      ]
+    },
+    {
+      "code": "map-reading-basics",
+      "title": "Map reading basics",
+      "summary": "Use scale, direction, keys and grid references to read maps.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Maps show places on a flat surface using symbols and scale.",
+        "sections": [
+          {
+            "heading": "Map elements",
+            "body": [
+              "Title, key/legend, scale, north arrow (compass direction), grid lines. Cardinal points: N, S, E, W; intermediate: NE, NW, SE, SW."
+            ]
+          },
+          {
+            "heading": "Scale and distance",
+            "body": [
+              "Scale 1 : 50,000 means 1 cm on the map = 50,000 cm (0.5 km) on the ground. Measure the map distance and multiply by the scale."
+            ]
+          }
+        ],
+        "example": {
+          "question": "On a 1 : 100,000 map, two towns are 4 cm apart. What is the real distance?",
+          "steps": [
+            "1 cm = 100,000 cm = 1 km.",
+            "4 cm = 4 km."
+          ],
+          "answer": "4 km"
+        },
+        "key_points": [
+          "Every map needs a key and scale.",
+          "Use the north arrow.",
+          "Distance = map length × scale."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The part of a map explaining symbols is the…",
+          "options": [
+            "title",
+            "grid",
+            "key",
+            "scale"
+          ],
+          "answer": 2,
+          "hint": "Legend.",
+          "explain": "Key."
+        },
+        {
+          "q": "The direction opposite north-east is…",
+          "options": [
+            "east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "answer": 1,
+          "hint": "Opposite.",
+          "explain": "South-west."
+        },
+        {
+          "q": "On 1 : 50,000, 2 cm represents…",
+          "options": [
+            "1 km",
+            "2 km",
+            "50 km",
+            "100 m"
+          ],
+          "answer": 0,
+          "hint": "2 × 0.5 km.",
+          "explain": "1 km."
+        },
+        {
+          "q": "The direction between north and east is…",
+          "options": [
+            "south-east",
+            "north-west",
+            "south-west",
+            "north-east"
+          ],
+          "answer": 3,
+          "hint": "Between.",
+          "explain": "North-east."
+        },
+        {
+          "q": "Map scale shows the relationship between map distance and…",
+          "options": [
+            "temperature",
+            "population",
+            "ground distance",
+            "height"
+          ],
+          "answer": 2,
+          "hint": "Real.",
+          "explain": "Ground distance."
+        }
+      ]
+    },
+    {
+      "code": "human-rights-and-gender-equality",
+      "title": "Human rights and gender equality",
+      "summary": "Explain human rights, gender equality and how to promote them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Human rights belong to everyone because they are human. Gender equality means equal rights and opportunities for women and men.",
+        "sections": [
+          {
+            "heading": "Human rights",
+            "body": [
+              "Right to life, dignity, fair hearing, freedom of expression, movement, religion and association. Protected by the constitution, courts, and the National Human Rights Commission."
+            ]
+          },
+          {
+            "heading": "Gender equality",
+            "body": [
+              "Girls and boys deserve equal education, health and opportunities. Issues: early marriage, gender-based violence, unequal pay. Solutions: education, laws (VAPP Act 2015), and changing harmful attitudes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is sending both boys and girls to school important?",
+          "steps": [
+            "Education is a right for all.",
+            "It gives equal opportunities and develops society."
+          ],
+          "answer": "It gives both equal opportunities and develops the nation"
+        },
+        "key_points": [
+          "Rights belong to everyone.",
+          "Gender equality means equal opportunities.",
+          "NHRC protects rights."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The commission protecting human rights in Nigeria is the…",
+          "options": [
+            "NHRC",
+            "INEC",
+            "NPC",
+            "NDLEA"
+          ],
+          "answer": 0,
+          "hint": "Rights.",
+          "explain": "NHRC."
+        },
+        {
+          "q": "Gender equality means…",
+          "options": [
+            "only boys go to school",
+            "women cannot work",
+            "men cannot cook",
+            "equal rights for women and men"
+          ],
+          "answer": 3,
+          "hint": "Equal.",
+          "explain": "Equal rights."
+        },
+        {
+          "q": "The law against violence against persons is the…",
+          "options": [
+            "Cybercrimes Act",
+            "Electoral Act",
+            "VAPP Act",
+            "Land Use Act"
+          ],
+          "answer": 2,
+          "hint": "2015.",
+          "explain": "VAPP Act."
+        },
+        {
+          "q": "The right to a fair hearing means…",
+          "options": [
+            "no lawyer",
+            "being heard before judgement",
+            "no trial",
+            "automatic guilt"
+          ],
+          "answer": 1,
+          "hint": "Justice.",
+          "explain": "Being heard."
+        },
+        {
+          "q": "Human rights belong to…",
+          "options": [
+            "every human",
+            "only adults",
+            "only citizens with money",
+            "only leaders"
+          ],
+          "answer": 0,
+          "hint": "Universal.",
+          "explain": "Every human."
+        }
+      ]
     }
   ]
 }

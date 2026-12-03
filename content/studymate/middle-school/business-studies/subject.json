@@ -616,6 +616,1770 @@
           "explain": "Records show profit or loss."
         }
       ]
+    },
+    {
+      "code": "production-and-its-factors",
+      "title": "Production and its factors",
+      "summary": "Explain production, the factors of production and their rewards.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Production is creating goods and services to satisfy human wants.",
+        "sections": [
+          {
+            "heading": "Factors",
+            "body": [
+              "Land (natural resources — reward: rent), labour (human effort — wages), capital (man-made tools and money — interest), entrepreneur (organises and takes risk — profit)."
+            ]
+          },
+          {
+            "heading": "Types of production",
+            "body": [
+              "Primary (farming, mining, fishing), secondary (manufacturing, construction), tertiary (commerce and services such as banking and transport)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A baker uses an oven bought with a loan. Which factor is the oven?",
+          "steps": [
+            "Man-made aids to production are capital.",
+            "Its reward is interest."
+          ],
+          "answer": "Capital"
+        },
+        "key_points": [
+          "Four factors: land, labour, capital, entrepreneur.",
+          "Rewards: rent, wages, interest, profit.",
+          "Primary, secondary, tertiary."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The reward for labour is…",
+          "options": [
+            "interest",
+            "profit",
+            "wages",
+            "rent"
+          ],
+          "answer": 2,
+          "hint": "Workers.",
+          "explain": "Wages."
+        },
+        {
+          "q": "Fishing is…",
+          "options": [
+            "not production",
+            "primary production",
+            "secondary production",
+            "tertiary production"
+          ],
+          "answer": 1,
+          "hint": "Natural resources.",
+          "explain": "Primary."
+        },
+        {
+          "q": "The entrepreneur's reward is…",
+          "options": [
+            "profit",
+            "rent",
+            "wages",
+            "interest"
+          ],
+          "answer": 0,
+          "hint": "Risk.",
+          "explain": "Profit."
+        },
+        {
+          "q": "Making cars in a factory is…",
+          "options": [
+            "primary production",
+            "direct service",
+            "extraction",
+            "secondary production"
+          ],
+          "answer": 3,
+          "hint": "Manufacturing.",
+          "explain": "Secondary."
+        },
+        {
+          "q": "The reward for land is…",
+          "options": [
+            "profit",
+            "interest",
+            "rent",
+            "wages"
+          ],
+          "answer": 2,
+          "hint": "Use of land.",
+          "explain": "Rent."
+        }
+      ]
+    },
+    {
+      "code": "trade-home-and-foreign",
+      "title": "Trade: home and foreign",
+      "summary": "Distinguish home trade (retail and wholesale) from foreign trade (import, export, entrepôt).",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Trade is buying and selling goods and services.",
+        "sections": [
+          {
+            "heading": "Home trade",
+            "body": [
+              "Within a country. Retail trade sells in small quantities to consumers (shops, kiosks, hawkers, supermarkets). Wholesale trade buys in bulk from producers and sells to retailers."
+            ]
+          },
+          {
+            "heading": "Foreign trade",
+            "body": [
+              "Between countries. Import (buying from abroad), export (selling abroad, e.g. Nigeria's crude oil and cocoa), entrepôt (re-exporting imported goods)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Nigeria sells cocoa to the Netherlands. What kind of trade is this?",
+          "steps": [
+            "Goods leave Nigeria for another country.",
+            "That is foreign trade — an export."
+          ],
+          "answer": "Export trade"
+        },
+        "key_points": [
+          "Retailers sell to consumers.",
+          "Wholesalers buy in bulk.",
+          "Imports come in; exports go out."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A shop selling to final consumers is a…",
+          "options": [
+            "manufacturer",
+            "importer",
+            "retailer",
+            "wholesaler"
+          ],
+          "answer": 2,
+          "hint": "Small quantities.",
+          "explain": "Retailer."
+        },
+        {
+          "q": "Buying goods from other countries is…",
+          "options": [
+            "barter",
+            "import",
+            "export",
+            "retail"
+          ],
+          "answer": 1,
+          "hint": "Bringing in.",
+          "explain": "Import."
+        },
+        {
+          "q": "A wholesaler buys from producers in…",
+          "options": [
+            "bulk",
+            "single units",
+            "secret",
+            "credit only"
+          ],
+          "answer": 0,
+          "hint": "Large.",
+          "explain": "Bulk."
+        },
+        {
+          "q": "Nigeria's main export is…",
+          "options": [
+            "cars",
+            "wheat",
+            "computers",
+            "crude oil"
+          ],
+          "answer": 3,
+          "hint": "Petroleum.",
+          "explain": "Crude oil."
+        },
+        {
+          "q": "Re-exporting imported goods is…",
+          "options": [
+            "barter",
+            "home trade",
+            "entrepôt trade",
+            "retail trade"
+          ],
+          "answer": 2,
+          "hint": "Re-export.",
+          "explain": "Entrepôt."
+        }
+      ]
+    },
+    {
+      "code": "aids-to-trade",
+      "title": "Aids to trade",
+      "summary": "Describe the services that make trade easier: banking, insurance, transport, communication, warehousing and advertising.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Aids to trade remove the hindrances that stop goods moving from producers to consumers.",
+        "sections": [
+          {
+            "heading": "The aids",
+            "body": [
+              "Banking (finance), insurance (risk), transport (distance/place), communication (information), warehousing (time — storage), advertising (knowledge of goods)."
+            ]
+          },
+          {
+            "heading": "Why they matter",
+            "body": [
+              "Without them trade would be slow, risky and limited to small local markets."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which aid to trade removes the hindrance of risk?",
+          "steps": [
+            "Losses from fire or theft are risks.",
+            "Insurance compensates for loss."
+          ],
+          "answer": "Insurance"
+        },
+        "key_points": [
+          "Each aid removes a hindrance.",
+          "Warehousing bridges time.",
+          "Advertising informs buyers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Storing goods until needed is…",
+          "options": [
+            "transport",
+            "warehousing",
+            "advertising",
+            "banking"
+          ],
+          "answer": 1,
+          "hint": "Time gap.",
+          "explain": "Warehousing."
+        },
+        {
+          "q": "Transport removes the hindrance of…",
+          "options": [
+            "distance",
+            "risk",
+            "finance",
+            "knowledge"
+          ],
+          "answer": 0,
+          "hint": "Place.",
+          "explain": "Distance."
+        },
+        {
+          "q": "Telling buyers about goods is…",
+          "options": [
+            "insurance",
+            "warehousing",
+            "banking",
+            "advertising"
+          ],
+          "answer": 3,
+          "hint": "Information.",
+          "explain": "Advertising."
+        },
+        {
+          "q": "Loans for traders come from…",
+          "options": [
+            "advertisers",
+            "post offices only",
+            "banks",
+            "warehouses"
+          ],
+          "answer": 2,
+          "hint": "Finance.",
+          "explain": "Banks."
+        },
+        {
+          "q": "Insurance protects against…",
+          "options": [
+            "time",
+            "risk of loss",
+            "distance",
+            "lack of knowledge"
+          ],
+          "answer": 1,
+          "hint": "Compensation.",
+          "explain": "Risk of loss."
+        }
+      ]
+    },
+    {
+      "code": "money-and-banking",
+      "title": "Money and banking",
+      "summary": "Explain the functions of money and the services of commercial and central banks.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Money is anything generally accepted as a means of payment. Before money, people used barter.",
+        "sections": [
+          {
+            "heading": "Money",
+            "body": [
+              "Functions: medium of exchange, measure of value, store of value, standard of deferred payment. Qualities: acceptable, portable, divisible, durable, scarce, homogeneous. Barter needs a double coincidence of wants."
+            ]
+          },
+          {
+            "heading": "Banks",
+            "body": [
+              "Commercial banks take deposits, give loans, offer accounts (savings, current), transfers and cards. The Central Bank of Nigeria issues currency, controls money supply and is banker to government and banks."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is barter difficult?",
+          "steps": [
+            "Each trader must want what the other has.",
+            "This double coincidence of wants is rare."
+          ],
+          "answer": "It needs a double coincidence of wants"
+        },
+        "key_points": [
+          "Money: medium, measure, store, deferred payment.",
+          "CBN issues the naira.",
+          "Commercial banks lend and keep deposits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Exchanging goods for goods is…",
+          "options": [
+            "insurance",
+            "barter",
+            "banking",
+            "credit"
+          ],
+          "answer": 1,
+          "hint": "No money.",
+          "explain": "Barter."
+        },
+        {
+          "q": "Nigeria's currency is issued by the…",
+          "options": [
+            "Central Bank of Nigeria",
+            "commercial banks",
+            "NNPC",
+            "NECO"
+          ],
+          "answer": 0,
+          "hint": "Apex bank.",
+          "explain": "CBN."
+        },
+        {
+          "q": "Money used to compare prices acts as a…",
+          "options": [
+            "store of value",
+            "barter",
+            "cheque",
+            "measure of value"
+          ],
+          "answer": 3,
+          "hint": "Unit of account.",
+          "explain": "Measure of value."
+        },
+        {
+          "q": "An account mainly for cheques and frequent payments is a…",
+          "options": [
+            "fixed deposit",
+            "pension",
+            "current account",
+            "savings account"
+          ],
+          "answer": 2,
+          "hint": "Daily use.",
+          "explain": "Current account."
+        },
+        {
+          "q": "A quality of good money is that it is…",
+          "options": [
+            "rare to accept",
+            "portable",
+            "heavy",
+            "perishable"
+          ],
+          "answer": 1,
+          "hint": "Easy to carry.",
+          "explain": "Portable."
+        }
+      ]
+    },
+    {
+      "code": "insurance",
+      "title": "Insurance",
+      "summary": "Explain the principles and types of insurance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Insurance pools risks so that many people's small premiums pay for the losses of a few.",
+        "sections": [
+          {
+            "heading": "Principles",
+            "body": [
+              "Utmost good faith (tell the truth), insurable interest (you must lose if the item is damaged), indemnity (restored to former position, no profit), contribution, subrogation, proximate cause."
+            ]
+          },
+          {
+            "heading": "Types",
+            "body": [
+              "Life assurance, motor insurance (third-party is compulsory in Nigeria), fire, marine, burglary, health (NHIA). Key words: premium, policy, claim, insurer, insured."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Can you insure your neighbour's house against fire?",
+          "steps": [
+            "You must suffer a loss if the item is damaged.",
+            "You have no insurable interest in it."
+          ],
+          "answer": "No — you have no insurable interest"
+        },
+        "key_points": [
+          "Premiums pool risk.",
+          "Indemnity: no profit from loss.",
+          "Third-party motor insurance is compulsory."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The payment made for insurance is the…",
+          "options": [
+            "indemnity",
+            "premium",
+            "claim",
+            "policy"
+          ],
+          "answer": 1,
+          "hint": "Regular payment.",
+          "explain": "Premium."
+        },
+        {
+          "q": "The document showing insurance cover is the…",
+          "options": [
+            "policy",
+            "premium",
+            "invoice",
+            "receipt"
+          ],
+          "answer": 0,
+          "hint": "Contract.",
+          "explain": "Policy."
+        },
+        {
+          "q": "Telling the truth when insuring is…",
+          "options": [
+            "subrogation",
+            "contribution",
+            "proximate cause",
+            "utmost good faith"
+          ],
+          "answer": 3,
+          "hint": "Honesty.",
+          "explain": "Utmost good faith."
+        },
+        {
+          "q": "Compulsory motor insurance in Nigeria is…",
+          "options": [
+            "marine",
+            "life",
+            "third-party",
+            "comprehensive only"
+          ],
+          "answer": 2,
+          "hint": "Others' damage.",
+          "explain": "Third-party."
+        },
+        {
+          "q": "Restoring the insured to their former position is…",
+          "options": [
+            "assurance",
+            "indemnity",
+            "premium",
+            "policy"
+          ],
+          "answer": 1,
+          "hint": "No profit.",
+          "explain": "Indemnity."
+        }
+      ]
+    },
+    {
+      "code": "transport",
+      "title": "Transport",
+      "summary": "Compare road, rail, water, air and pipeline transport and their uses.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Transport moves goods and people from where they are to where they are needed.",
+        "sections": [
+          {
+            "heading": "Modes",
+            "body": [
+              "Road (flexible, door-to-door), rail (bulky goods over long distances — Lagos–Ibadan, Abuja–Kaduna), water (cheap for heavy goods; ports at Apapa, Onne), air (fast, for perishables and valuables), pipeline (oil and gas)."
+            ]
+          },
+          {
+            "heading": "Choosing a mode",
+            "body": [
+              "Consider cost, speed, nature of goods, distance, safety and availability."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which mode is best for sending fresh flowers abroad quickly?",
+          "steps": [
+            "Flowers are perishable and light.",
+            "Air is fastest."
+          ],
+          "answer": "Air transport"
+        },
+        "key_points": [
+          "Road is flexible.",
+          "Water is cheapest for bulky goods.",
+          "Pipelines carry oil and gas."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Crude oil is moved over land by…",
+          "options": [
+            "post",
+            "pipeline",
+            "air",
+            "bicycle"
+          ],
+          "answer": 1,
+          "hint": "Continuous.",
+          "explain": "Pipeline."
+        },
+        {
+          "q": "The fastest mode of transport is…",
+          "options": [
+            "air",
+            "water",
+            "rail",
+            "road"
+          ],
+          "answer": 0,
+          "hint": "Planes.",
+          "explain": "Air."
+        },
+        {
+          "q": "Apapa is a major…",
+          "options": [
+            "airport",
+            "railway station",
+            "pipeline",
+            "seaport"
+          ],
+          "answer": 3,
+          "hint": "Lagos.",
+          "explain": "Seaport."
+        },
+        {
+          "q": "Door-to-door delivery is best by…",
+          "options": [
+            "pipeline",
+            "air only",
+            "road",
+            "sea"
+          ],
+          "answer": 2,
+          "hint": "Flexible.",
+          "explain": "Road."
+        },
+        {
+          "q": "Heavy goods over long distances are cheapest by…",
+          "options": [
+            "courier",
+            "water",
+            "air",
+            "motorcycle"
+          ],
+          "answer": 1,
+          "hint": "Ships.",
+          "explain": "Water."
+        }
+      ]
+    },
+    {
+      "code": "communication-in-business",
+      "title": "Communication in business",
+      "summary": "Describe postal, telephone and electronic communication used by businesses.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Communication passes information between people and businesses.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Oral (meetings, phone calls), written (letters, memos, reports), visual (charts, signs), electronic (email, SMS, WhatsApp, video calls, websites, social media)."
+            ]
+          },
+          {
+            "heading": "Services",
+            "body": [
+              "NIPOST (letters, parcels, courier), private couriers, mobile networks, internet providers. Good communication is clear, accurate, timely and polite."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which form is best for a short reminder to all staff in an office?",
+          "steps": [
+            "Internal written messages to staff are memos.",
+            "Email or memo reaches everyone quickly."
+          ],
+          "answer": "A memo (or email)"
+        },
+        "key_points": [
+          "Oral, written, visual, electronic.",
+          "Memos are internal.",
+          "Clear, accurate, timely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A written message within an organisation is a…",
+          "options": [
+            "receipt",
+            "memo",
+            "invoice",
+            "cheque"
+          ],
+          "answer": 1,
+          "hint": "Internal.",
+          "explain": "Memo."
+        },
+        {
+          "q": "Nigeria's postal service is…",
+          "options": [
+            "NIPOST",
+            "NEPA",
+            "NNPC",
+            "NCC"
+          ],
+          "answer": 0,
+          "hint": "Post.",
+          "explain": "NIPOST."
+        },
+        {
+          "q": "Talking face to face is…",
+          "options": [
+            "written communication",
+            "visual communication",
+            "courier",
+            "oral communication"
+          ],
+          "answer": 3,
+          "hint": "Speech.",
+          "explain": "Oral."
+        },
+        {
+          "q": "Good business communication must be…",
+          "options": [
+            "rude",
+            "late",
+            "clear",
+            "confusing"
+          ],
+          "answer": 2,
+          "hint": "Understood.",
+          "explain": "Clear."
+        },
+        {
+          "q": "A meeting held over the internet with video is a…",
+          "options": [
+            "notice board",
+            "video call",
+            "telegram",
+            "memo"
+          ],
+          "answer": 1,
+          "hint": "Online.",
+          "explain": "Video call."
+        }
+      ]
+    },
+    {
+      "code": "advertising-and-sales-promotion",
+      "title": "Advertising and sales promotion",
+      "summary": "Explain the types, media and effects of advertising.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Advertising tells people about goods and services and persuades them to buy.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Informative (gives facts), persuasive (convinces), competitive (compares brands). Media: TV, radio, newspapers, billboards, social media, posters, cinema."
+            ]
+          },
+          {
+            "heading": "Sales promotion",
+            "body": [
+              "Free samples, discounts, buy-one-get-one, competitions, trade fairs. Advertising must be honest — the Advertising Regulatory Council of Nigeria checks adverts."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An advert says \"Our soap is better than Brand X\". What type is it?",
+          "steps": [
+            "It compares one brand with another.",
+            "That is competitive advertising."
+          ],
+          "answer": "Competitive advertising"
+        },
+        "key_points": [
+          "Informative, persuasive, competitive.",
+          "Many media to choose from.",
+          "Adverts must be truthful."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An advert giving facts about a vaccine is…",
+          "options": [
+            "competitive",
+            "persuasive only",
+            "illegal",
+            "informative"
+          ],
+          "answer": 3,
+          "hint": "Facts.",
+          "explain": "Informative."
+        },
+        {
+          "q": "Large outdoor adverts are on…",
+          "options": [
+            "cheques",
+            "memos",
+            "billboards",
+            "invoices"
+          ],
+          "answer": 2,
+          "hint": "Roadside.",
+          "explain": "Billboards."
+        },
+        {
+          "q": "Giving free samples is a form of…",
+          "options": [
+            "warehousing",
+            "sales promotion",
+            "insurance",
+            "banking"
+          ],
+          "answer": 1,
+          "hint": "Encourage trial.",
+          "explain": "Sales promotion."
+        },
+        {
+          "q": "A disadvantage of advertising is that it can…",
+          "options": [
+            "raise costs",
+            "inform buyers",
+            "create jobs",
+            "increase sales"
+          ],
+          "answer": 0,
+          "hint": "Expense.",
+          "explain": "Raise costs."
+        },
+        {
+          "q": "Adverts trying to make you want a product are…",
+          "options": [
+            "neutral",
+            "informative only",
+            "secret",
+            "persuasive"
+          ],
+          "answer": 3,
+          "hint": "Convince.",
+          "explain": "Persuasive."
+        }
+      ]
+    },
+    {
+      "code": "business-documents",
+      "title": "Business documents",
+      "summary": "Use the documents of trade: enquiry, quotation, order, invoice, delivery note, receipt and credit note.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Documents record each stage of a business transaction.",
+        "sections": [
+          {
+            "heading": "Sequence",
+            "body": [
+              "Letter of enquiry → quotation / price list → order → delivery note → invoice → statement of account → receipt. A credit note reduces what is owed (returns or overcharge); a debit note increases it (undercharge)."
+            ]
+          },
+          {
+            "heading": "Terms",
+            "body": [
+              "Trade discount (for traders buying for resale), cash discount (for prompt payment), E&OE (errors and omissions excepted), C.O.D. (cash on delivery)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A buyer returns 5 damaged items. Which document does the seller send?",
+          "steps": [
+            "The amount owed must fall.",
+            "A credit note reduces the debt."
+          ],
+          "answer": "A credit note"
+        },
+        "key_points": [
+          "Know the order of documents.",
+          "Credit note reduces; debit note increases.",
+          "Receipts prove payment."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The document that requests goods is an…",
+          "options": [
+            "receipt",
+            "enquiry",
+            "order",
+            "invoice"
+          ],
+          "answer": 2,
+          "hint": "Buy.",
+          "explain": "Order."
+        },
+        {
+          "q": "A bill sent with or after goods is an…",
+          "options": [
+            "quotation",
+            "invoice",
+            "order",
+            "enquiry"
+          ],
+          "answer": 1,
+          "hint": "Amount due.",
+          "explain": "Invoice."
+        },
+        {
+          "q": "Proof of payment is a…",
+          "options": [
+            "receipt",
+            "quotation",
+            "order",
+            "catalogue"
+          ],
+          "answer": 0,
+          "hint": "Paid.",
+          "explain": "Receipt."
+        },
+        {
+          "q": "A discount for paying quickly is a…",
+          "options": [
+            "trade discount",
+            "credit note",
+            "debit note",
+            "cash discount"
+          ],
+          "answer": 3,
+          "hint": "Prompt.",
+          "explain": "Cash discount."
+        },
+        {
+          "q": "A reply to an enquiry stating prices is a…",
+          "options": [
+            "receipt",
+            "statement",
+            "quotation",
+            "invoice"
+          ],
+          "answer": 2,
+          "hint": "Prices.",
+          "explain": "Quotation."
+        }
+      ]
+    },
+    {
+      "code": "forms-of-business-ownership",
+      "title": "Forms of business ownership",
+      "summary": "Compare sole proprietorships, partnerships, companies and co-operatives.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Businesses are owned in different ways that affect control, profit and risk.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Sole proprietor (one owner, unlimited liability), partnership (2–20 partners), private limited company (Ltd), public limited company (Plc, shares on the stock exchange), co-operative society, public enterprise (owned by government)."
+            ]
+          },
+          {
+            "heading": "Limited liability",
+            "body": [
+              "In a limited company owners can only lose what they invested; sole traders can lose personal property to pay debts. Companies register with the Corporate Affairs Commission (CAC)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why might a trader convert to a limited company?",
+          "steps": [
+            "Sole traders have unlimited liability.",
+            "A company limits the owners' risk."
+          ],
+          "answer": "To get limited liability and raise more capital"
+        },
+        "key_points": [
+          "Sole trader: one owner, unlimited liability.",
+          "Plc shares are sold to the public.",
+          "Register with CAC."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A business owned by one person is a…",
+          "options": [
+            "partnership",
+            "plc",
+            "co-operative",
+            "sole proprietorship"
+          ],
+          "answer": 3,
+          "hint": "One owner.",
+          "explain": "Sole proprietorship."
+        },
+        {
+          "q": "Companies in Nigeria register with the…",
+          "options": [
+            "WAEC",
+            "FRSC",
+            "CAC",
+            "INEC"
+          ],
+          "answer": 2,
+          "hint": "Corporate Affairs.",
+          "explain": "CAC."
+        },
+        {
+          "q": "Shareholders of a limited company have…",
+          "options": [
+            "no profits",
+            "limited liability",
+            "unlimited liability",
+            "no rights"
+          ],
+          "answer": 1,
+          "hint": "Risk capped.",
+          "explain": "Limited liability."
+        },
+        {
+          "q": "A partnership usually has…",
+          "options": [
+            "2–20 partners",
+            "one owner",
+            "thousands of shareholders",
+            "no owners"
+          ],
+          "answer": 0,
+          "hint": "Partners.",
+          "explain": "2–20."
+        },
+        {
+          "q": "Plc stands for…",
+          "options": [
+            "private local company",
+            "partners limited club",
+            "public loan company",
+            "public limited company"
+          ],
+          "answer": 3,
+          "hint": "Shares on exchange.",
+          "explain": "Public limited company."
+        }
+      ]
+    },
+    {
+      "code": "co-operative-societies",
+      "title": "Co-operative societies",
+      "summary": "Describe types and benefits of co-operatives such as thrift and credit societies.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A co-operative is an association of people who pool resources for their mutual benefit.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Consumer co-operatives (buy in bulk for members), producer co-operatives (farmers market together), thrift and credit (members save and borrow — esusu/ajo traditions), workers' co-operatives."
+            ]
+          },
+          {
+            "heading": "Principles",
+            "body": [
+              "Open membership, democratic control (one member, one vote), surplus shared by patronage, education of members."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does a farmers' co-operative help small farmers?",
+          "steps": [
+            "Members pool money and produce.",
+            "They buy inputs cheaply and sell at better prices."
+          ],
+          "answer": "Bulk buying of inputs and joint marketing at better prices"
+        },
+        "key_points": [
+          "Members own and control.",
+          "One member, one vote.",
+          "Thrift and credit societies encourage saving."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In a co-operative, voting is…",
+          "options": [
+            "by age",
+            "by the manager only",
+            "one member, one vote",
+            "by shares owned"
+          ],
+          "answer": 2,
+          "hint": "Democratic.",
+          "explain": "One member, one vote."
+        },
+        {
+          "q": "A society where members save and borrow is a…",
+          "options": [
+            "insurer",
+            "thrift and credit society",
+            "plc",
+            "bank branch"
+          ],
+          "answer": 1,
+          "hint": "Savings.",
+          "explain": "Thrift and credit."
+        },
+        {
+          "q": "Traditional rotating savings in Nigeria are called…",
+          "options": [
+            "esusu or ajo",
+            "premium",
+            "dividend",
+            "debenture"
+          ],
+          "answer": 0,
+          "hint": "Contributions.",
+          "explain": "Esusu/ajo."
+        },
+        {
+          "q": "A main aim of co-operatives is…",
+          "options": [
+            "maximum profit for one owner",
+            "government control",
+            "exporting",
+            "members' welfare"
+          ],
+          "answer": 3,
+          "hint": "Mutual benefit.",
+          "explain": "Members' welfare."
+        },
+        {
+          "q": "Farmers who market produce together form a…",
+          "options": [
+            "partnership deed",
+            "stock exchange",
+            "producer co-operative",
+            "consumer co-operative"
+          ],
+          "answer": 2,
+          "hint": "Producers.",
+          "explain": "Producer co-operative."
+        }
+      ]
+    },
+    {
+      "code": "office-equipment-and-records-management",
+      "title": "Office equipment and records management",
+      "summary": "Use common office equipment and file records safely.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Offices use equipment and filing systems to work efficiently.",
+        "sections": [
+          {
+            "heading": "Equipment",
+            "body": [
+              "Computer and printer, photocopier, scanner, telephone, shredder, franking machine, calculator, stapler, perforator."
+            ]
+          },
+          {
+            "heading": "Filing",
+            "body": [
+              "Methods: alphabetical, numerical, geographical, subject, chronological. Good filing is safe, simple, compact and allows quick retrieval. Confidential records are locked and shredded when no longer needed."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How should files of customers named Adeyemi, Bello and Chukwu be arranged alphabetically?",
+          "steps": [
+            "Sort by surname initial: A, B, C.",
+            "Adeyemi, Bello, Chukwu."
+          ],
+          "answer": "Adeyemi, Bello, Chukwu"
+        },
+        "key_points": [
+          "Know common equipment.",
+          "Choose a suitable filing method.",
+          "Protect confidential records."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A machine that destroys documents is a…",
+          "options": [
+            "photocopier",
+            "scanner",
+            "franking machine",
+            "shredder"
+          ],
+          "answer": 3,
+          "hint": "Cuts paper.",
+          "explain": "Shredder."
+        },
+        {
+          "q": "Filing by date is…",
+          "options": [
+            "geographical",
+            "numerical",
+            "chronological",
+            "alphabetical"
+          ],
+          "answer": 2,
+          "hint": "Time order.",
+          "explain": "Chronological."
+        },
+        {
+          "q": "A machine that makes paper copies is a…",
+          "options": [
+            "stapler",
+            "photocopier",
+            "shredder",
+            "perforator"
+          ],
+          "answer": 1,
+          "hint": "Copies.",
+          "explain": "Photocopier."
+        },
+        {
+          "q": "Filing by region or state is…",
+          "options": [
+            "geographical",
+            "subject",
+            "numerical",
+            "alphabetical"
+          ],
+          "answer": 0,
+          "hint": "Places.",
+          "explain": "Geographical."
+        },
+        {
+          "q": "A perforator is used to…",
+          "options": [
+            "stamp letters",
+            "copy files",
+            "type letters",
+            "punch holes in paper"
+          ],
+          "answer": 3,
+          "hint": "Holes.",
+          "explain": "Punch holes."
+        }
+      ]
+    },
+    {
+      "code": "office-ethics-and-reception",
+      "title": "Office ethics and reception",
+      "summary": "Practise good conduct, confidentiality and receiving visitors in an office.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Office workers represent their organisation, so their conduct matters.",
+        "sections": [
+          {
+            "heading": "Ethics",
+            "body": [
+              "Punctuality, honesty, confidentiality, loyalty, good dressing, respect, teamwork and not using office property for private gain."
+            ]
+          },
+          {
+            "heading": "Reception",
+            "body": [
+              "Greet visitors politely, record them in the visitors' book, offer a seat, inform the person they want, and handle phone calls with a clear greeting and messages written down."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A visitor arrives while the manager is in a meeting. What should the receptionist do?",
+          "steps": [
+            "Greet the visitor and record their details.",
+            "Offer a seat, inform the manager when appropriate or take a message."
+          ],
+          "answer": "Welcome them, record their visit, offer a seat and pass on the message"
+        },
+        "key_points": [
+          "Keep office matters confidential.",
+          "Be punctual and honest.",
+          "Record visitors and messages."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Keeping office secrets is…",
+          "options": [
+            "gossip",
+            "disloyalty",
+            "lateness",
+            "confidentiality"
+          ],
+          "answer": 3,
+          "hint": "Private.",
+          "explain": "Confidentiality."
+        },
+        {
+          "q": "Visitors are recorded in the…",
+          "options": [
+            "ledger",
+            "petty cash",
+            "visitors' book",
+            "cash book"
+          ],
+          "answer": 2,
+          "hint": "Reception.",
+          "explain": "Visitors' book."
+        },
+        {
+          "q": "Coming to work on time is…",
+          "options": [
+            "efficiency",
+            "punctuality",
+            "loyalty",
+            "courtesy"
+          ],
+          "answer": 1,
+          "hint": "On time.",
+          "explain": "Punctuality."
+        },
+        {
+          "q": "When answering the office phone you should first…",
+          "options": [
+            "greet and name the organisation",
+            "shout hello",
+            "hang up",
+            "eat"
+          ],
+          "answer": 0,
+          "hint": "Professional.",
+          "explain": "Greet and name it."
+        },
+        {
+          "q": "Using office paper for private business is…",
+          "options": [
+            "efficient",
+            "required",
+            "loyal",
+            "unethical"
+          ],
+          "answer": 3,
+          "hint": "Misuse.",
+          "explain": "Unethical."
+        }
+      ]
+    },
+    {
+      "code": "the-ledger-and-trial-balance",
+      "title": "The ledger and trial balance",
+      "summary": "Post double entries to ledger accounts and extract a trial balance.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every transaction has two sides: one account is debited and another credited.",
+        "sections": [
+          {
+            "heading": "Double entry",
+            "body": [
+              "Debit the account receiving value; credit the account giving value. Cash sales: Dr Cash, Cr Sales. Purchases on credit: Dr Purchases, Cr Supplier."
+            ]
+          },
+          {
+            "heading": "Trial balance",
+            "body": [
+              "A list of all ledger balances. Total debits should equal total credits; this checks arithmetic accuracy but not every error."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Record: bought goods for ₦5,000 cash.",
+          "steps": [
+            "Purchases receive value.",
+            "Cash gives value."
+          ],
+          "answer": "Debit Purchases ₦5,000; credit Cash ₦5,000"
+        },
+        "key_points": [
+          "Every debit has a credit.",
+          "Debit receiver, credit giver.",
+          "Trial balance totals agree."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Cash sales: which account is credited?",
+          "options": [
+            "Sales",
+            "Cash",
+            "Purchases",
+            "Capital"
+          ],
+          "answer": 0,
+          "hint": "Giver.",
+          "explain": "Sales."
+        },
+        {
+          "q": "A trial balance checks…",
+          "options": [
+            "all fraud",
+            "future profit",
+            "tax due",
+            "arithmetic accuracy"
+          ],
+          "answer": 3,
+          "hint": "Totals agree.",
+          "explain": "Arithmetic accuracy."
+        },
+        {
+          "q": "The owner brings ₦50,000 cash into the business. Credit…",
+          "options": [
+            "Sales",
+            "Drawings",
+            "Capital",
+            "Cash"
+          ],
+          "answer": 2,
+          "hint": "Owner's investment.",
+          "explain": "Capital."
+        },
+        {
+          "q": "In a trial balance, debits should equal…",
+          "options": [
+            "capital only",
+            "credits",
+            "sales",
+            "profit"
+          ],
+          "answer": 1,
+          "hint": "Balance.",
+          "explain": "Credits."
+        },
+        {
+          "q": "Paying rent in cash: debit…",
+          "options": [
+            "Rent",
+            "Cash",
+            "Capital",
+            "Sales"
+          ],
+          "answer": 0,
+          "hint": "Expense receives.",
+          "explain": "Rent."
+        }
+      ]
+    },
+    {
+      "code": "trading-profit-and-loss-account",
+      "title": "Trading, profit and loss account",
+      "summary": "Prepare a simple trading account and calculate gross and net profit.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "At the end of a period a business works out whether it made a profit.",
+        "sections": [
+          {
+            "heading": "Gross profit",
+            "body": [
+              "Cost of sales = opening stock + purchases − closing stock. Gross profit = sales − cost of sales."
+            ]
+          },
+          {
+            "heading": "Net profit",
+            "body": [
+              "Net profit = gross profit − expenses (rent, wages, electricity) + other income."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Sales ₦80,000; opening stock ₦10,000; purchases ₦50,000; closing stock ₦12,000. Find gross profit.",
+          "steps": [
+            "Cost of sales = 10,000 + 50,000 − 12,000 = 48,000.",
+            "Gross profit = 80,000 − 48,000."
+          ],
+          "answer": "₦32,000"
+        },
+        "key_points": [
+          "Cost of sales uses stock and purchases.",
+          "Gross profit = sales − cost of sales.",
+          "Net profit deducts expenses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gross profit = sales minus…",
+          "options": [
+            "expenses",
+            "capital",
+            "drawings",
+            "cost of sales"
+          ],
+          "answer": 3,
+          "hint": "Trading account.",
+          "explain": "Cost of sales."
+        },
+        {
+          "q": "Gross profit ₦40,000, expenses ₦15,000. Net profit =",
+          "options": [
+            "₦15,000",
+            "₦40,000",
+            "₦25,000",
+            "₦55,000"
+          ],
+          "answer": 2,
+          "hint": "Subtract.",
+          "explain": "₦25,000."
+        },
+        {
+          "q": "Opening stock 5,000 + purchases 20,000 − closing 3,000 =",
+          "options": [
+            "25,000",
+            "22,000",
+            "28,000",
+            "18,000"
+          ],
+          "answer": 1,
+          "hint": "Cost of sales.",
+          "explain": "22,000."
+        },
+        {
+          "q": "Rent is an example of an…",
+          "options": [
+            "expense",
+            "income",
+            "asset",
+            "liability"
+          ],
+          "answer": 0,
+          "hint": "Running cost.",
+          "explain": "Expense."
+        },
+        {
+          "q": "If expenses exceed gross profit, the result is a…",
+          "options": [
+            "net profit",
+            "gross profit",
+            "dividend",
+            "net loss"
+          ],
+          "answer": 3,
+          "hint": "Negative.",
+          "explain": "Net loss."
+        }
+      ]
+    },
+    {
+      "code": "petty-cash-book",
+      "title": "Petty cash book",
+      "summary": "Keep a petty cash book using the imprest system.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Small day-to-day expenses are paid from petty cash so the main cash book is not cluttered.",
+        "sections": [
+          {
+            "heading": "Imprest system",
+            "body": [
+              "The petty cashier starts each period with a fixed float (imprest), e.g. ₦10,000. At the end, the main cashier refunds exactly what was spent, restoring the float."
+            ]
+          },
+          {
+            "heading": "Columns",
+            "body": [
+              "Receipts, date, details, voucher number, total paid, and analysis columns (postage, transport, stationery, cleaning)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Imprest ₦10,000; spent ₦7,250. How much is reimbursed?",
+          "steps": [
+            "The float is restored to ₦10,000.",
+            "Reimburse the amount spent."
+          ],
+          "answer": "₦7,250"
+        },
+        "key_points": [
+          "Fixed float restored each period.",
+          "Petty cash vouchers support payments.",
+          "Analysis columns group expenses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The fixed float is called the…",
+          "options": [
+            "ledger",
+            "invoice",
+            "balance sheet",
+            "imprest"
+          ],
+          "answer": 3,
+          "hint": "Petty cash.",
+          "explain": "Imprest."
+        },
+        {
+          "q": "Imprest ₦5,000, spent ₦3,200. Reimbursement =",
+          "options": [
+            "₦5,000",
+            "₦8,200",
+            "₦3,200",
+            "₦1,800"
+          ],
+          "answer": 2,
+          "hint": "Amount spent.",
+          "explain": "₦3,200."
+        },
+        {
+          "q": "Petty cash pays for…",
+          "options": [
+            "big loans",
+            "small expenses",
+            "buying buildings",
+            "salaries of directors"
+          ],
+          "answer": 1,
+          "hint": "Minor.",
+          "explain": "Small expenses."
+        },
+        {
+          "q": "Each petty payment is supported by a…",
+          "options": [
+            "voucher",
+            "cheque book",
+            "share certificate",
+            "policy"
+          ],
+          "answer": 0,
+          "hint": "Evidence.",
+          "explain": "Voucher."
+        },
+        {
+          "q": "Imprest ₦8,000, spent ₦6,500. Balance before top-up =",
+          "options": [
+            "₦6,500",
+            "₦14,500",
+            "₦8,000",
+            "₦1,500"
+          ],
+          "answer": 3,
+          "hint": "Subtract.",
+          "explain": "₦1,500."
+        }
+      ]
+    },
+    {
+      "code": "consumer-rights-and-protection",
+      "title": "Consumer rights and protection",
+      "summary": "Know consumer rights and the agencies that protect Nigerian consumers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A consumer buys goods and services for personal use. Laws protect consumers from exploitation.",
+        "sections": [
+          {
+            "heading": "Rights",
+            "body": [
+              "Right to safety, information, choice, redress (compensation), to be heard, consumer education and a healthy environment."
+            ]
+          },
+          {
+            "heading": "Agencies",
+            "body": [
+              "FCCPC (competition and consumer protection), NAFDAC (food and drugs), SON (product standards), NCC (telecoms). Keep receipts and check expiry dates."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You bought expired biscuits. Which agency regulates food safety?",
+          "steps": [
+            "Food and drug quality is regulated.",
+            "NAFDAC handles food and drugs."
+          ],
+          "answer": "NAFDAC"
+        },
+        "key_points": [
+          "Consumers have rights.",
+          "NAFDAC, SON, FCCPC protect consumers.",
+          "Keep receipts."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The agency for food and drugs is…",
+          "options": [
+            "NCC",
+            "CAC",
+            "NAFDAC",
+            "SON"
+          ],
+          "answer": 2,
+          "hint": "Food.",
+          "explain": "NAFDAC."
+        },
+        {
+          "q": "Product quality standards are set by…",
+          "options": [
+            "NIPOST",
+            "SON",
+            "NAFDAC",
+            "INEC"
+          ],
+          "answer": 1,
+          "hint": "Standards.",
+          "explain": "SON."
+        },
+        {
+          "q": "The right to get compensation for faulty goods is the right to…",
+          "options": [
+            "redress",
+            "choice",
+            "safety only",
+            "advertise"
+          ],
+          "answer": 0,
+          "hint": "Remedy.",
+          "explain": "Redress."
+        },
+        {
+          "q": "A smart consumer checks the…",
+          "options": [
+            "shop colour",
+            "advert music",
+            "seller's age",
+            "expiry date"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Expiry date."
+        },
+        {
+          "q": "Proof of purchase is the…",
+          "options": [
+            "catalogue",
+            "memo",
+            "receipt",
+            "advert"
+          ],
+          "answer": 2,
+          "hint": "Keep it.",
+          "explain": "Receipt."
+        }
+      ]
+    },
+    {
+      "code": "business-plans-and-small-business-management",
+      "title": "Business plans and small business management",
+      "summary": "Write a simple business plan and manage a small enterprise.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A business plan sets out what a business will do and how it will succeed.",
+        "sections": [
+          {
+            "heading": "Business plan",
+            "body": [
+              "Business idea, market (customers and competitors), marketing plan, operations, staffing, start-up costs, sources of finance and expected profit."
+            ]
+          },
+          {
+            "heading": "Managing",
+            "body": [
+              "Keep records, separate personal and business money, price to cover costs plus profit, serve customers well, and grow gradually. Finance: personal savings, family, co-operatives, microfinance banks, grants."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada spends ₦300 on ingredients per pack of chin-chin and sells at ₦500. What is her profit per pack?",
+          "steps": [
+            "Profit = selling price − cost.",
+            "500 − 300."
+          ],
+          "answer": "₦200 per pack"
+        },
+        "key_points": [
+          "Plan before starting.",
+          "Separate business and personal money.",
+          "Price above cost."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A document describing a new business is a…",
+          "options": [
+            "business plan",
+            "receipt",
+            "invoice",
+            "memo"
+          ],
+          "answer": 0,
+          "hint": "Plan.",
+          "explain": "Business plan."
+        },
+        {
+          "q": "Cost ₦150, price ₦250. Profit =",
+          "options": [
+            "₦400",
+            "₦250",
+            "₦150",
+            "₦100"
+          ],
+          "answer": 3,
+          "hint": "Subtract.",
+          "explain": "₦100."
+        },
+        {
+          "q": "A source of small loans for entrepreneurs is a…",
+          "options": [
+            "post office box",
+            "library",
+            "microfinance bank",
+            "stock exchange only"
+          ],
+          "answer": 2,
+          "hint": "Small loans.",
+          "explain": "Microfinance bank."
+        },
+        {
+          "q": "Studying customers and competitors is…",
+          "options": [
+            "insurance",
+            "market research",
+            "book-keeping",
+            "filing"
+          ],
+          "answer": 1,
+          "hint": "Research.",
+          "explain": "Market research."
+        },
+        {
+          "q": "A good habit for a small business is to…",
+          "options": [
+            "keep records",
+            "mix personal and business cash",
+            "ignore customers",
+            "sell below cost"
+          ],
+          "answer": 0,
+          "hint": "Accounts.",
+          "explain": "Keep records."
+        }
+      ]
     }
   ]
 }

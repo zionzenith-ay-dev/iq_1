@@ -518,6 +518,1868 @@
           "explain": "That is drug abuse."
         }
       ]
+    },
+    {
+      "code": "honesty-and-integrity",
+      "title": "Honesty and integrity",
+      "summary": "Explain honesty and integrity and why they matter in school, family and public life.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Honesty is telling the truth and being fair. Integrity is doing what is right even when no one is watching.",
+        "sections": [
+          {
+            "heading": "Signs of integrity",
+            "body": [
+              "Keeping promises, refusing exam malpractice, returning lost items, admitting mistakes, and not taking bribes."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "body": [
+              "It builds trust, reduces corruption, earns respect and helps institutions work."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You find ₦2,000 in class. What shows integrity?",
+          "steps": [
+            "The money belongs to someone else.",
+            "Hand it to the teacher to find the owner."
+          ],
+          "answer": "Give it to the teacher so the owner gets it back"
+        },
+        "key_points": [
+          "Integrity: right even unseen.",
+          "Honesty builds trust.",
+          "Reject exam malpractice."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Doing right when no one is watching is…",
+          "options": [
+            "luck",
+            "integrity",
+            "pride",
+            "cunning"
+          ],
+          "answer": 1,
+          "hint": "Character.",
+          "explain": "Integrity."
+        },
+        {
+          "q": "Exam malpractice is an act of…",
+          "options": [
+            "dishonesty",
+            "integrity",
+            "loyalty",
+            "courage"
+          ],
+          "answer": 0,
+          "hint": "Cheating.",
+          "explain": "Dishonesty."
+        },
+        {
+          "q": "Honesty helps to build…",
+          "options": [
+            "fear",
+            "corruption",
+            "confusion",
+            "trust"
+          ],
+          "answer": 3,
+          "hint": "Relationships.",
+          "explain": "Trust."
+        },
+        {
+          "q": "Admitting your mistake shows…",
+          "options": [
+            "greed",
+            "laziness",
+            "honesty",
+            "weakness"
+          ],
+          "answer": 2,
+          "hint": "Truth.",
+          "explain": "Honesty."
+        },
+        {
+          "q": "A leader with integrity will…",
+          "options": [
+            "steal funds",
+            "refuse bribes",
+            "accept bribes",
+            "lie to citizens"
+          ],
+          "answer": 1,
+          "hint": "Clean.",
+          "explain": "Refuse bribes."
+        }
+      ]
+    },
+    {
+      "code": "cooperation-and-self-reliance",
+      "title": "Cooperation and self-reliance",
+      "summary": "Describe cooperation and self-reliance and their benefits to communities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Cooperation is working together for a common goal. Self-reliance is depending on your own effort and skills.",
+        "sections": [
+          {
+            "heading": "Cooperation",
+            "body": [
+              "Community work (clearing roads, building schools), group study, age-grade associations, and team sports show cooperation."
+            ]
+          },
+          {
+            "heading": "Self-reliance",
+            "body": [
+              "Learning skills, saving, starting small businesses, and solving problems instead of depending on others. It promotes dignity and national development."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can a community repair a bad road without waiting for government?",
+          "steps": [
+            "Members contribute money and labour.",
+            "They work together on a set day."
+          ],
+          "answer": "Through community cooperation — communal labour and contributions"
+        },
+        "key_points": [
+          "Cooperation achieves shared goals.",
+          "Self-reliance builds dignity.",
+          "Learn a skill."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Working together for a common goal is…",
+          "options": [
+            "selfishness",
+            "cooperation",
+            "rivalry",
+            "laziness"
+          ],
+          "answer": 1,
+          "hint": "Team.",
+          "explain": "Cooperation."
+        },
+        {
+          "q": "Learning a trade promotes…",
+          "options": [
+            "self-reliance",
+            "dependence",
+            "poverty",
+            "idleness"
+          ],
+          "answer": 0,
+          "hint": "Skills.",
+          "explain": "Self-reliance."
+        },
+        {
+          "q": "Communal labour is an example of…",
+          "options": [
+            "corruption",
+            "exclusion",
+            "theft",
+            "cooperation"
+          ],
+          "answer": 3,
+          "hint": "Community.",
+          "explain": "Cooperation."
+        },
+        {
+          "q": "A self-reliant person…",
+          "options": [
+            "avoids work",
+            "blames others",
+            "uses their own skills",
+            "always begs"
+          ],
+          "answer": 2,
+          "hint": "Independent.",
+          "explain": "Uses own skills."
+        },
+        {
+          "q": "A benefit of cooperation is…",
+          "options": [
+            "wasted effort",
+            "faster progress",
+            "more conflict",
+            "less trust"
+          ],
+          "answer": 1,
+          "hint": "Together.",
+          "explain": "Faster progress."
+        }
+      ]
+    },
+    {
+      "code": "discipline-and-obedience",
+      "title": "Discipline and obedience",
+      "summary": "Explain discipline, obedience to rules and the results of indiscipline.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Discipline is self-control and following rules. Obedience is willingly doing what lawful authority asks.",
+        "sections": [
+          {
+            "heading": "Forms of indiscipline",
+            "body": [
+              "Lateness, truancy, disrespect, bullying, cultism, examination malpractice, littering and disobeying traffic rules."
+            ]
+          },
+          {
+            "heading": "Consequences and promotion",
+            "body": [
+              "Indiscipline brings poor results, accidents, punishment and disorder. Discipline is promoted by good examples, clear rules, rewards and fair sanctions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do schools have rules?",
+          "steps": [
+            "Many people share the space.",
+            "Rules keep order and safety so learning happens."
+          ],
+          "answer": "To keep order and safety so everyone can learn"
+        },
+        "key_points": [
+          "Discipline is self-control.",
+          "Obey lawful authority.",
+          "Indiscipline brings disorder."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Staying away from school without permission is…",
+          "options": [
+            "truancy",
+            "punctuality",
+            "diligence",
+            "obedience"
+          ],
+          "answer": 0,
+          "hint": "Absent.",
+          "explain": "Truancy."
+        },
+        {
+          "q": "Self-control is part of…",
+          "options": [
+            "bullying",
+            "cultism",
+            "malpractice",
+            "discipline"
+          ],
+          "answer": 3,
+          "hint": "Control.",
+          "explain": "Discipline."
+        },
+        {
+          "q": "A result of indiscipline is…",
+          "options": [
+            "success always",
+            "respect",
+            "disorder",
+            "peace"
+          ],
+          "answer": 2,
+          "hint": "Chaos.",
+          "explain": "Disorder."
+        },
+        {
+          "q": "Obeying traffic lights is an example of…",
+          "options": [
+            "cultism",
+            "obedience to rules",
+            "indiscipline",
+            "truancy"
+          ],
+          "answer": 1,
+          "hint": "Law.",
+          "explain": "Obedience."
+        },
+        {
+          "q": "Discipline is promoted by…",
+          "options": [
+            "good examples",
+            "bad leaders",
+            "no rules",
+            "rewarding cheating"
+          ],
+          "answer": 0,
+          "hint": "Role models.",
+          "explain": "Good examples."
+        }
+      ]
+    },
+    {
+      "code": "the-family-and-its-roles",
+      "title": "The family and its roles",
+      "summary": "Describe types of family and the duties of family members.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The family is the smallest unit of society and the first place children learn values.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Nuclear (parents and children), extended (includes grandparents, uncles, cousins), single-parent and blended families."
+            ]
+          },
+          {
+            "heading": "Roles",
+            "body": [
+              "Parents provide care, education, protection and values; children respect, help with chores and study; members support each other in difficult times."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name two duties of children in a family.",
+          "steps": [
+            "Children are members with responsibilities.",
+            "Respect parents and help with chores."
+          ],
+          "answer": "Respecting parents and helping with chores"
+        },
+        "key_points": [
+          "Family is the basic unit of society.",
+          "Nuclear and extended families.",
+          "Everyone has duties."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A family of parents and their children only is…",
+          "options": [
+            "nuclear",
+            "extended",
+            "polygamous",
+            "community"
+          ],
+          "answer": 0,
+          "hint": "Core.",
+          "explain": "Nuclear."
+        },
+        {
+          "q": "A family that includes grandparents and cousins is…",
+          "options": [
+            "nuclear",
+            "single",
+            "blended only",
+            "extended"
+          ],
+          "answer": 3,
+          "hint": "Wider.",
+          "explain": "Extended."
+        },
+        {
+          "q": "The first agent of socialisation is the…",
+          "options": [
+            "church only",
+            "government",
+            "family",
+            "media"
+          ],
+          "answer": 2,
+          "hint": "Home.",
+          "explain": "Family."
+        },
+        {
+          "q": "Parents should provide children with…",
+          "options": [
+            "fear",
+            "care and education",
+            "only toys",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Needs.",
+          "explain": "Care and education."
+        },
+        {
+          "q": "A duty of a child is to…",
+          "options": [
+            "respect parents",
+            "refuse chores",
+            "skip school",
+            "lie"
+          ],
+          "answer": 0,
+          "hint": "Respect.",
+          "explain": "Respect parents."
+        }
+      ]
+    },
+    {
+      "code": "community-service-and-volunteering",
+      "title": "Community service and volunteering",
+      "summary": "Explain community service, volunteering and their value.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Community service is work done for the good of the community without pay.",
+        "sections": [
+          {
+            "heading": "Examples",
+            "body": [
+              "Environmental sanitation, helping the elderly, tutoring younger pupils, blood donation (adults), clean-up campaigns, Red Cross and Boys'/Girls' Brigade activities."
+            ]
+          },
+          {
+            "heading": "Value",
+            "body": [
+              "It builds unity, develops skills and empathy, improves the environment and shows patriotism. NYSC includes community development service."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Suggest one community service project for a school club.",
+          "steps": [
+            "It should help others without pay.",
+            "A clean-up of the local market or reading to younger pupils."
+          ],
+          "answer": "A clean-up campaign or a reading club for younger pupils"
+        },
+        "key_points": [
+          "Volunteers serve without pay.",
+          "Service builds unity.",
+          "NYSC has community development."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Working for the community without pay is…",
+          "options": [
+            "employment",
+            "taxation",
+            "volunteering",
+            "trading"
+          ],
+          "answer": 2,
+          "hint": "Free help.",
+          "explain": "Volunteering."
+        },
+        {
+          "q": "An example of community service is…",
+          "options": [
+            "gambling",
+            "a clean-up campaign",
+            "selling goods",
+            "watching TV"
+          ],
+          "answer": 1,
+          "hint": "Environment.",
+          "explain": "Clean-up."
+        },
+        {
+          "q": "NYSC stands for National Youth…",
+          "options": [
+            "Service Corps",
+            "Sports Club",
+            "Savings Company",
+            "School Council"
+          ],
+          "answer": 0,
+          "hint": "After university.",
+          "explain": "Service Corps."
+        },
+        {
+          "q": "Community service develops…",
+          "options": [
+            "selfishness",
+            "greed",
+            "idleness",
+            "empathy"
+          ],
+          "answer": 3,
+          "hint": "Care.",
+          "explain": "Empathy."
+        },
+        {
+          "q": "A humanitarian organisation is the…",
+          "options": [
+            "football league",
+            "cinema",
+            "Red Cross",
+            "stock exchange"
+          ],
+          "answer": 2,
+          "hint": "Aid.",
+          "explain": "Red Cross."
+        }
+      ]
+    },
+    {
+      "code": "the-nigerian-constitution",
+      "title": "The Nigerian Constitution",
+      "summary": "Describe the constitution, its sources and main features.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A constitution is the body of rules and principles by which a country is governed.",
+        "sections": [
+          {
+            "heading": "Features",
+            "body": [
+              "Nigeria's 1999 Constitution (as amended) establishes a federal system, separation of powers, fundamental human rights (Chapter IV), fundamental objectives (Chapter II) and supremacy of the constitution."
+            ]
+          },
+          {
+            "heading": "Types and sources",
+            "body": [
+              "Written or unwritten; rigid or flexible. Sources: past constitutions, laws, conventions, judicial decisions and constituent assemblies."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which chapter of the 1999 Constitution contains fundamental rights?",
+          "steps": [
+            "Rights are listed together.",
+            "Chapter IV covers fundamental rights."
+          ],
+          "answer": "Chapter IV"
+        },
+        "key_points": [
+          "Constitution is the highest law.",
+          "1999 Constitution: federal, presidential.",
+          "Chapter IV: rights."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The highest law of Nigeria is the…",
+          "options": [
+            "custom",
+            "constitution",
+            "by-law",
+            "school rule"
+          ],
+          "answer": 1,
+          "hint": "Supreme.",
+          "explain": "Constitution."
+        },
+        {
+          "q": "Nigeria's current constitution is from…",
+          "options": [
+            "1999",
+            "1960",
+            "1979",
+            "2010"
+          ],
+          "answer": 0,
+          "hint": "Fourth Republic.",
+          "explain": "1999."
+        },
+        {
+          "q": "A constitution that is hard to amend is…",
+          "options": [
+            "flexible",
+            "unwritten",
+            "oral",
+            "rigid"
+          ],
+          "answer": 3,
+          "hint": "Strict process.",
+          "explain": "Rigid."
+        },
+        {
+          "q": "Nigeria's system of government is…",
+          "options": [
+            "monarchy",
+            "confederal",
+            "federal",
+            "unitary"
+          ],
+          "answer": 2,
+          "hint": "Tiers.",
+          "explain": "Federal."
+        },
+        {
+          "q": "Fundamental human rights are in Chapter…",
+          "options": [
+            "II",
+            "IV",
+            "I",
+            "VII"
+          ],
+          "answer": 1,
+          "hint": "Rights chapter.",
+          "explain": "IV."
+        }
+      ]
+    },
+    {
+      "code": "arms-of-government",
+      "title": "Arms of government",
+      "summary": "Explain the legislature, executive and judiciary and separation of powers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Government has three arms with different functions, so power is not concentrated in one place.",
+        "sections": [
+          {
+            "heading": "Arms",
+            "body": [
+              "Legislature makes laws (National Assembly: Senate and House of Representatives; State Houses of Assembly). Executive implements laws (President, governors, ministers). Judiciary interprets laws (Supreme Court, courts)."
+            ]
+          },
+          {
+            "heading": "Separation of powers and checks",
+            "body": [
+              "Each arm checks the others: the legislature can impeach; the President can veto bills; courts can declare actions unconstitutional."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which arm can declare a law unconstitutional?",
+          "steps": [
+            "Interpreting laws is the courts' job.",
+            "The judiciary."
+          ],
+          "answer": "The judiciary"
+        },
+        "key_points": [
+          "Legislature makes, executive implements, judiciary interprets.",
+          "Checks and balances limit power.",
+          "National Assembly has two chambers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Laws are made by the…",
+          "options": [
+            "judiciary",
+            "police",
+            "legislature",
+            "executive"
+          ],
+          "answer": 2,
+          "hint": "Parliament.",
+          "explain": "Legislature."
+        },
+        {
+          "q": "The highest court in Nigeria is the…",
+          "options": [
+            "Customary Court",
+            "Supreme Court",
+            "High Court",
+            "Magistrate Court"
+          ],
+          "answer": 1,
+          "hint": "Apex.",
+          "explain": "Supreme Court."
+        },
+        {
+          "q": "The President heads the…",
+          "options": [
+            "executive",
+            "judiciary",
+            "legislature",
+            "army only"
+          ],
+          "answer": 0,
+          "hint": "Implements.",
+          "explain": "Executive."
+        },
+        {
+          "q": "Nigeria's Senate has how many senators?",
+          "options": [
+            "360",
+            "36",
+            "774",
+            "109"
+          ],
+          "answer": 3,
+          "hint": "3 per state + FCT.",
+          "explain": "109."
+        },
+        {
+          "q": "Refusing to sign a bill is a…",
+          "options": [
+            "motion",
+            "census",
+            "veto",
+            "judgement"
+          ],
+          "answer": 2,
+          "hint": "President.",
+          "explain": "Veto."
+        }
+      ]
+    },
+    {
+      "code": "levels-of-government",
+      "title": "Levels of government",
+      "summary": "Describe federal, state and local government and their responsibilities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria has three tiers of government sharing power.",
+        "sections": [
+          {
+            "heading": "Tiers",
+            "body": [
+              "Federal (36 states + FCT), state (governor and House of Assembly), local government (774 LGAs, chairman and councillors)."
+            ]
+          },
+          {
+            "heading": "Responsibilities",
+            "body": [
+              "Exclusive list (federal only: defence, currency, foreign affairs), concurrent list (federal and state: education, health, agriculture), residual matters (states: chieftaincy). Local governments handle markets, births and deaths registration, motor parks and primary health."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which tier registers births and deaths?",
+          "steps": [
+            "It is a grassroots service.",
+            "Local governments do this."
+          ],
+          "answer": "Local government"
+        },
+        "key_points": [
+          "Three tiers.",
+          "774 local governments.",
+          "Exclusive, concurrent, residual lists."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria has how many local government areas?",
+          "options": [
+            "774",
+            "36",
+            "109",
+            "360"
+          ],
+          "answer": 0,
+          "hint": "Grassroots.",
+          "explain": "774."
+        },
+        {
+          "q": "Defence is on the…",
+          "options": [
+            "concurrent list",
+            "residual list",
+            "local list",
+            "exclusive list"
+          ],
+          "answer": 3,
+          "hint": "Federal only.",
+          "explain": "Exclusive list."
+        },
+        {
+          "q": "A state is headed by a…",
+          "options": [
+            "president",
+            "senator",
+            "governor",
+            "chairman"
+          ],
+          "answer": 2,
+          "hint": "State executive.",
+          "explain": "Governor."
+        },
+        {
+          "q": "Education appears on the…",
+          "options": [
+            "no list",
+            "concurrent list",
+            "exclusive list only",
+            "residual list only"
+          ],
+          "answer": 1,
+          "hint": "Shared.",
+          "explain": "Concurrent list."
+        },
+        {
+          "q": "A local government is headed by a…",
+          "options": [
+            "chairman",
+            "governor",
+            "minister",
+            "judge"
+          ],
+          "answer": 0,
+          "hint": "LGA.",
+          "explain": "Chairman."
+        }
+      ]
+    },
+    {
+      "code": "elections-and-voting",
+      "title": "Elections and voting",
+      "summary": "Explain the electoral process, INEC and the duties of voters.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Elections let citizens choose their leaders peacefully.",
+        "sections": [
+          {
+            "heading": "Process",
+            "body": [
+              "Voter registration, collecting the PVC, party primaries, campaigns, voting, counting, collation and declaration of results. INEC conducts elections; BVAS verifies voters."
+            ]
+          },
+          {
+            "heading": "Good voters",
+            "body": [
+              "Register at 18, vote freely, do not sell votes, reject violence, and report malpractice."
+            ]
+          }
+        ],
+        "example": {
+          "question": "At what age can a Nigerian register to vote?",
+          "steps": [
+            "The voting age is set by law.",
+            "It is 18 years."
+          ],
+          "answer": "18 years"
+        },
+        "key_points": [
+          "INEC conducts elections.",
+          "Voting age is 18.",
+          "Vote buying is illegal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Elections in Nigeria are conducted by…",
+          "options": [
+            "INEC",
+            "NAFDAC",
+            "EFCC",
+            "NYSC"
+          ],
+          "answer": 0,
+          "hint": "Electoral body.",
+          "explain": "INEC."
+        },
+        {
+          "q": "The voter card is the…",
+          "options": [
+            "NIN",
+            "BVN",
+            "ATM",
+            "PVC"
+          ],
+          "answer": 3,
+          "hint": "Permanent Voter Card.",
+          "explain": "PVC."
+        },
+        {
+          "q": "Selling your vote is…",
+          "options": [
+            "required",
+            "honest",
+            "illegal",
+            "patriotic"
+          ],
+          "answer": 2,
+          "hint": "Malpractice.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "Choosing party candidates before an election is…",
+          "options": [
+            "impeachment",
+            "primaries",
+            "collation",
+            "census"
+          ],
+          "answer": 1,
+          "hint": "Party.",
+          "explain": "Primaries."
+        },
+        {
+          "q": "A secret ballot means…",
+          "options": [
+            "nobody knows how you voted",
+            "everyone sees your vote",
+            "you vote twice",
+            "no counting"
+          ],
+          "answer": 0,
+          "hint": "Private.",
+          "explain": "Vote is private."
+        }
+      ]
+    },
+    {
+      "code": "political-parties-and-pressure-groups",
+      "title": "Political parties and pressure groups",
+      "summary": "Distinguish political parties from pressure groups and describe their roles.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Political parties seek to win power; pressure groups seek to influence government policy.",
+        "sections": [
+          {
+            "heading": "Political parties",
+            "body": [
+              "Organised groups with a manifesto that contest elections to control government. They educate voters and provide opposition."
+            ]
+          },
+          {
+            "heading": "Pressure groups",
+            "body": [
+              "Interest groups like NLC (workers), ASUU (lecturers), NUT (teachers), and professional bodies. They use lobbying, strikes, protests and petitions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is the Nigeria Labour Congress a political party?",
+          "steps": [
+            "It does not contest elections.",
+            "It influences policy for workers."
+          ],
+          "answer": "No — it is a pressure group"
+        },
+        "key_points": [
+          "Parties seek power.",
+          "Pressure groups seek influence.",
+          "Manifestos state party plans."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A party's plan of action is its…",
+          "options": [
+            "census",
+            "manifesto",
+            "constitution",
+            "budget"
+          ],
+          "answer": 1,
+          "hint": "Promises.",
+          "explain": "Manifesto."
+        },
+        {
+          "q": "NUT stands for Nigeria Union of…",
+          "options": [
+            "Teachers",
+            "Traders",
+            "Tailors",
+            "Transporters"
+          ],
+          "answer": 0,
+          "hint": "Education.",
+          "explain": "Teachers."
+        },
+        {
+          "q": "A pressure group aims to…",
+          "options": [
+            "form government",
+            "run elections",
+            "print money",
+            "influence policy"
+          ],
+          "answer": 3,
+          "hint": "Lobby.",
+          "explain": "Influence policy."
+        },
+        {
+          "q": "Meeting officials to persuade them is…",
+          "options": [
+            "collation",
+            "campaigning",
+            "lobbying",
+            "voting"
+          ],
+          "answer": 2,
+          "hint": "Influence.",
+          "explain": "Lobbying."
+        },
+        {
+          "q": "Political parties register with…",
+          "options": [
+            "NAFDAC",
+            "INEC",
+            "CBN",
+            "SON"
+          ],
+          "answer": 1,
+          "hint": "Elections.",
+          "explain": "INEC."
+        }
+      ]
+    },
+    {
+      "code": "human-trafficking-and-child-labour",
+      "title": "Human trafficking and child labour",
+      "summary": "Explain human trafficking and child labour, their causes and prevention.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Human trafficking is moving people by force or deception to exploit them. Child labour is work that harms children's health or education.",
+        "sections": [
+          {
+            "heading": "Causes and effects",
+            "body": [
+              "Poverty, ignorance, greed and false promises of jobs abroad. Victims suffer abuse, forced labour, poor health and loss of education."
+            ]
+          },
+          {
+            "heading": "Prevention",
+            "body": [
+              "Education, awareness, enforcing the Child Rights Act, reporting to NAPTIP (National Agency for the Prohibition of Trafficking in Persons), and verifying job offers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Someone offers to take a girl abroad for a \"good job\" with no documents. What should the family do?",
+          "steps": [
+            "This matches trafficking warning signs.",
+            "Refuse and report to NAPTIP or police."
+          ],
+          "answer": "Refuse and report it to NAPTIP or the police"
+        },
+        "key_points": [
+          "Trafficking exploits people.",
+          "NAPTIP fights trafficking.",
+          "Child Rights Act protects children."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The agency against trafficking in Nigeria is…",
+          "options": [
+            "INEC",
+            "FRSC",
+            "NAPTIP",
+            "NDLEA"
+          ],
+          "answer": 2,
+          "hint": "Trafficking.",
+          "explain": "NAPTIP."
+        },
+        {
+          "q": "A major cause of trafficking is…",
+          "options": [
+            "strong laws",
+            "poverty",
+            "education",
+            "good jobs"
+          ],
+          "answer": 1,
+          "hint": "Vulnerability.",
+          "explain": "Poverty."
+        },
+        {
+          "q": "Child labour harms children's…",
+          "options": [
+            "education and health",
+            "height only",
+            "name",
+            "hobbies"
+          ],
+          "answer": 0,
+          "hint": "Development.",
+          "explain": "Education and health."
+        },
+        {
+          "q": "The law protecting children's rights is the…",
+          "options": [
+            "Land Use Act",
+            "Electoral Act",
+            "Companies Act",
+            "Child Rights Act"
+          ],
+          "answer": 3,
+          "hint": "2003.",
+          "explain": "Child Rights Act."
+        },
+        {
+          "q": "A warning sign of trafficking is a job offer with…",
+          "options": [
+            "family nearby",
+            "school included",
+            "no documents or details",
+            "a clear contract"
+          ],
+          "answer": 2,
+          "hint": "Suspicious.",
+          "explain": "No documents."
+        }
+      ]
+    },
+    {
+      "code": "cultism-and-violence",
+      "title": "Cultism and violence",
+      "summary": "Explain the dangers of cultism, gangs and violence and how to avoid them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Cults are secret groups that often use violence, intimidation and oaths.",
+        "sections": [
+          {
+            "heading": "Dangers",
+            "body": [
+              "Cultism leads to violence, injury, death, drug abuse, expulsion from school, imprisonment and fear in communities."
+            ]
+          },
+          {
+            "heading": "Avoidance",
+            "body": [
+              "Choose friends wisely, join positive clubs, talk to trusted adults, report threats to school authorities or police, and focus on goals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A senior student pressures you to join a secret group. What should you do?",
+          "steps": [
+            "Secret cults are dangerous and illegal in schools.",
+            "Say no firmly and report to a trusted adult."
+          ],
+          "answer": "Refuse and report to a teacher or parent"
+        },
+        "key_points": [
+          "Cultism is illegal and dangerous.",
+          "Choose good friends.",
+          "Report threats."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Secret cults in schools are…",
+          "options": [
+            "illegal",
+            "harmless",
+            "clubs",
+            "compulsory"
+          ],
+          "answer": 0,
+          "hint": "Banned.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "A good way to avoid cultism is to…",
+          "options": [
+            "keep secrets from adults",
+            "carry weapons",
+            "take drugs",
+            "join positive clubs"
+          ],
+          "answer": 3,
+          "hint": "Healthy.",
+          "explain": "Join positive clubs."
+        },
+        {
+          "q": "A consequence of cultism is…",
+          "options": [
+            "awards",
+            "scholarships",
+            "expulsion",
+            "promotion"
+          ],
+          "answer": 2,
+          "hint": "Sanction.",
+          "explain": "Expulsion."
+        },
+        {
+          "q": "Threats should be reported to…",
+          "options": [
+            "strangers online",
+            "school authorities or police",
+            "the cult leader",
+            "nobody"
+          ],
+          "answer": 1,
+          "hint": "Safety.",
+          "explain": "Authorities."
+        },
+        {
+          "q": "Peer pressure means…",
+          "options": [
+            "influence from people your age",
+            "help from parents",
+            "school rules",
+            "a law"
+          ],
+          "answer": 0,
+          "hint": "Peers.",
+          "explain": "Influence from peers."
+        }
+      ]
+    },
+    {
+      "code": "corruption-and-anti-corruption-agencies",
+      "title": "Corruption and anti-corruption agencies",
+      "summary": "Describe corruption, its effects and the work of EFCC and ICPC.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Corruption is the abuse of entrusted power for private gain.",
+        "sections": [
+          {
+            "heading": "Forms and effects",
+            "body": [
+              "Bribery, embezzlement, nepotism, rigging, fraud. Effects: poor roads and hospitals, unemployment, loss of trust and investment."
+            ]
+          },
+          {
+            "heading": "Fighting corruption",
+            "body": [
+              "EFCC (Economic and Financial Crimes Commission), ICPC (Independent Corrupt Practices Commission), Code of Conduct Bureau, whistle-blowing, and citizens refusing to give bribes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give an effect of corruption on public schools.",
+          "steps": [
+            "Money meant for schools is stolen.",
+            "Schools lack teachers, books and buildings."
+          ],
+          "answer": "Poor facilities because funds are diverted"
+        },
+        "key_points": [
+          "Corruption abuses power.",
+          "EFCC and ICPC fight it.",
+          "Refuse and report bribes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Taking public money for yourself is…",
+          "options": [
+            "taxation",
+            "saving",
+            "investment",
+            "embezzlement"
+          ],
+          "answer": 3,
+          "hint": "Stealing funds.",
+          "explain": "Embezzlement."
+        },
+        {
+          "q": "Favouring relatives for jobs is…",
+          "options": [
+            "democracy",
+            "justice",
+            "nepotism",
+            "merit"
+          ],
+          "answer": 2,
+          "hint": "Family.",
+          "explain": "Nepotism."
+        },
+        {
+          "q": "EFCC fights…",
+          "options": [
+            "floods",
+            "financial crimes",
+            "road accidents",
+            "diseases"
+          ],
+          "answer": 1,
+          "hint": "Economic.",
+          "explain": "Financial crimes."
+        },
+        {
+          "q": "Reporting wrongdoing is…",
+          "options": [
+            "whistle-blowing",
+            "gossip",
+            "bribery",
+            "rigging"
+          ],
+          "answer": 0,
+          "hint": "Expose.",
+          "explain": "Whistle-blowing."
+        },
+        {
+          "q": "An effect of corruption is…",
+          "options": [
+            "better roads",
+            "more trust",
+            "more investment",
+            "poor public services"
+          ],
+          "answer": 3,
+          "hint": "Waste.",
+          "explain": "Poor services."
+        }
+      ]
+    },
+    {
+      "code": "traffic-rules-and-road-safety",
+      "title": "Traffic rules and road safety",
+      "summary": "Know road signs and rules and how the FRSC promotes road safety.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Road safety rules protect drivers, passengers and pedestrians.",
+        "sections": [
+          {
+            "heading": "Rules",
+            "body": [
+              "Use zebra crossings and footbridges, look left and right, obey traffic lights, wear seat belts and helmets, do not use phones while driving, avoid overloading and drink-driving."
+            ]
+          },
+          {
+            "heading": "Signs and FRSC",
+            "body": [
+              "Signs: regulatory (round — stop, no entry), warning (triangle — bend ahead), informative (rectangle). The Federal Road Safety Corps enforces rules and educates road users."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does a red traffic light mean?",
+          "steps": [
+            "Traffic lights control junctions.",
+            "Red means stop."
+          ],
+          "answer": "Stop"
+        },
+        "key_points": [
+          "Use zebra crossings and footbridges.",
+          "Wear seat belts and helmets.",
+          "FRSC enforces road safety."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Road safety in Nigeria is enforced by the…",
+          "options": [
+            "NIPOST",
+            "FRSC",
+            "NAFDAC",
+            "INEC"
+          ],
+          "answer": 1,
+          "hint": "Corps.",
+          "explain": "FRSC."
+        },
+        {
+          "q": "Warning signs are usually shaped like a…",
+          "options": [
+            "triangle",
+            "circle",
+            "star",
+            "heart"
+          ],
+          "answer": 0,
+          "hint": "Caution.",
+          "explain": "Triangle."
+        },
+        {
+          "q": "Motorcyclists should wear…",
+          "options": [
+            "slippers only",
+            "sunglasses only",
+            "nothing special",
+            "helmets"
+          ],
+          "answer": 3,
+          "hint": "Head.",
+          "explain": "Helmets."
+        },
+        {
+          "q": "Pedestrians should cross at…",
+          "options": [
+            "anywhere",
+            "roundabouts in traffic",
+            "zebra crossings",
+            "bends"
+          ],
+          "answer": 2,
+          "hint": "Marked.",
+          "explain": "Zebra crossings."
+        },
+        {
+          "q": "Using a phone while driving is…",
+          "options": [
+            "required",
+            "dangerous and illegal",
+            "safe",
+            "encouraged"
+          ],
+          "answer": 1,
+          "hint": "Distraction.",
+          "explain": "Dangerous."
+        }
+      ]
+    },
+    {
+      "code": "inter-personal-and-inter-communal-relationships",
+      "title": "Inter-personal and inter-communal relationships",
+      "summary": "Promote peaceful relationships and resolve conflicts.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Good relationships between individuals and communities are based on respect, tolerance and communication.",
+        "sections": [
+          {
+            "heading": "Conflict causes",
+            "body": [
+              "Land disputes, chieftaincy tussles, religious intolerance, ethnic suspicion, resource control and misunderstandings."
+            ]
+          },
+          {
+            "heading": "Resolution",
+            "body": [
+              "Dialogue, negotiation, mediation by elders or leaders, arbitration, courts, and peace education. Avoid hate speech and rumours."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two villages dispute farmland. Suggest a peaceful solution.",
+          "steps": [
+            "Violence destroys lives and property.",
+            "Leaders can mediate, or the matter can go to court."
+          ],
+          "answer": "Dialogue with mediation by leaders, or settle through the courts"
+        },
+        "key_points": [
+          "Respect and tolerance build peace.",
+          "Use dialogue and mediation.",
+          "Avoid hate speech."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Settling a dispute through a neutral third party is…",
+          "options": [
+            "war",
+            "gossip",
+            "boycott",
+            "mediation"
+          ],
+          "answer": 3,
+          "hint": "Neutral.",
+          "explain": "Mediation."
+        },
+        {
+          "q": "A common cause of communal conflict is…",
+          "options": [
+            "trade fairs",
+            "schools",
+            "land disputes",
+            "shared festivals"
+          ],
+          "answer": 2,
+          "hint": "Land.",
+          "explain": "Land disputes."
+        },
+        {
+          "q": "Accepting people with different beliefs is…",
+          "options": [
+            "violence",
+            "tolerance",
+            "hatred",
+            "discrimination"
+          ],
+          "answer": 1,
+          "hint": "Accept.",
+          "explain": "Tolerance."
+        },
+        {
+          "q": "Spreading lies to stir hatred is…",
+          "options": [
+            "hate speech",
+            "mediation",
+            "dialogue",
+            "negotiation"
+          ],
+          "answer": 0,
+          "hint": "Harmful words.",
+          "explain": "Hate speech."
+        },
+        {
+          "q": "The first step to resolving conflict is usually…",
+          "options": [
+            "fighting",
+            "revenge",
+            "ignoring it forever",
+            "dialogue"
+          ],
+          "answer": 3,
+          "hint": "Talk.",
+          "explain": "Dialogue."
+        }
+      ]
+    },
+    {
+      "code": "emotional-intelligence-and-self-esteem",
+      "title": "Emotional intelligence and self-esteem",
+      "summary": "Recognise and manage emotions and build healthy self-esteem.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Emotional intelligence is understanding and managing your own feelings and those of others.",
+        "sections": [
+          {
+            "heading": "Managing emotions",
+            "body": [
+              "Name the feeling, pause before reacting, breathe slowly, talk it through, and choose a helpful response."
+            ]
+          },
+          {
+            "heading": "Self-esteem",
+            "body": [
+              "Healthy self-esteem means valuing yourself and others. Build it by setting goals, celebrating effort, positive self-talk and good friendships; avoid comparing yourself unfairly on social media."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A friend teases you and you feel angry. What is a good first step?",
+          "steps": [
+            "Reacting instantly may make it worse.",
+            "Pause and breathe before responding calmly."
+          ],
+          "answer": "Pause and breathe before responding"
+        },
+        "key_points": [
+          "Name your feelings.",
+          "Pause before reacting.",
+          "Build self-esteem with goals and effort."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Understanding your own and others' feelings is…",
+          "options": [
+            "arrogance",
+            "fear",
+            "emotional intelligence",
+            "stubbornness"
+          ],
+          "answer": 2,
+          "hint": "EQ.",
+          "explain": "Emotional intelligence."
+        },
+        {
+          "q": "A good way to calm anger is to…",
+          "options": [
+            "insult someone",
+            "breathe slowly",
+            "shout",
+            "hit something"
+          ],
+          "answer": 1,
+          "hint": "Calm.",
+          "explain": "Breathe slowly."
+        },
+        {
+          "q": "Healthy self-esteem means…",
+          "options": [
+            "valuing yourself and others",
+            "thinking you are better than all",
+            "hating yourself",
+            "ignoring others"
+          ],
+          "answer": 0,
+          "hint": "Balance.",
+          "explain": "Valuing yourself and others."
+        },
+        {
+          "q": "Understanding how someone else feels is…",
+          "options": [
+            "envy",
+            "pride",
+            "rivalry",
+            "empathy"
+          ],
+          "answer": 3,
+          "hint": "Others.",
+          "explain": "Empathy."
+        },
+        {
+          "q": "Constantly comparing yourself on social media can…",
+          "options": [
+            "improve sleep",
+            "build confidence always",
+            "lower self-esteem",
+            "raise grades"
+          ],
+          "answer": 2,
+          "hint": "Comparison.",
+          "explain": "Lower self-esteem."
+        }
+      ]
+    },
+    {
+      "code": "nigerian-national-symbols",
+      "title": "Nigerian national symbols",
+      "summary": "Identify and explain the meaning of the flag, coat of arms, anthem and pledge.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "National symbols represent a country's identity and unite its citizens.",
+        "sections": [
+          {
+            "heading": "Flag and coat of arms",
+            "body": [
+              "The flag (green-white-green, designed by Taiwo Akinkunmi): green for agriculture, white for peace. Coat of arms: black shield (fertile soil), white Y (Rivers Niger and Benue), eagle (strength), horses (dignity), motto \"Unity and Faith, Peace and Progress\"."
+            ]
+          },
+          {
+            "heading": "Anthem and pledge",
+            "body": [
+              "The national anthem \"Nigeria, We Hail Thee\" (restored in 2024) and the pledge are recited to show loyalty. Stand still and respect them."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does the white Y on the coat of arms represent?",
+          "steps": [
+            "It shows two rivers meeting.",
+            "The Niger and Benue meet at Lokoja."
+          ],
+          "answer": "The Rivers Niger and Benue"
+        },
+        "key_points": [
+          "Green: agriculture; white: peace.",
+          "Motto: Unity and Faith, Peace and Progress.",
+          "Respect national symbols."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The green in Nigeria's flag stands for…",
+          "options": [
+            "blood",
+            "agriculture",
+            "peace",
+            "oil"
+          ],
+          "answer": 1,
+          "hint": "Land.",
+          "explain": "Agriculture."
+        },
+        {
+          "q": "The flag was designed by…",
+          "options": [
+            "Taiwo Akinkunmi",
+            "Nnamdi Azikiwe",
+            "Herbert Macaulay",
+            "Wole Soyinka"
+          ],
+          "answer": 0,
+          "hint": "Student.",
+          "explain": "Taiwo Akinkunmi."
+        },
+        {
+          "q": "The eagle on the coat of arms stands for…",
+          "options": [
+            "agriculture",
+            "rivers",
+            "peace only",
+            "strength"
+          ],
+          "answer": 3,
+          "hint": "Power.",
+          "explain": "Strength."
+        },
+        {
+          "q": "The horses on the coat of arms represent…",
+          "options": [
+            "farming",
+            "trade",
+            "dignity",
+            "speed"
+          ],
+          "answer": 2,
+          "hint": "Pride.",
+          "explain": "Dignity."
+        },
+        {
+          "q": "During the national anthem you should…",
+          "options": [
+            "walk away",
+            "stand still",
+            "keep talking",
+            "sit and play"
+          ],
+          "answer": 1,
+          "hint": "Respect.",
+          "explain": "Stand still."
+        }
+      ]
+    },
+    {
+      "code": "rights-and-duties-of-children",
+      "title": "Rights and duties of children",
+      "summary": "Explain children's rights under the Child Rights Act and their responsibilities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Children have special rights because they are young and vulnerable, and also duties to themselves, family and society.",
+        "sections": [
+          {
+            "heading": "Rights",
+            "body": [
+              "Right to life, name and nationality, education, health care, protection from abuse and harmful work, play, expression and being heard."
+            ]
+          },
+          {
+            "heading": "Duties",
+            "body": [
+              "Respect parents and elders, study hard, obey laws, help at home, respect others' rights, and contribute to the community."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name one right and one duty of a child.",
+          "steps": [
+            "Rights are entitlements; duties are responsibilities.",
+            "E.g. right to education; duty to respect elders."
+          ],
+          "answer": "Right to education; duty to respect elders"
+        },
+        "key_points": [
+          "Child Rights Act 2003.",
+          "Rights come with duties.",
+          "Children deserve protection."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A child's right is the right to…",
+          "options": [
+            "marry early",
+            "education",
+            "vote at 10",
+            "drive"
+          ],
+          "answer": 1,
+          "hint": "School.",
+          "explain": "Education."
+        },
+        {
+          "q": "A child's duty is to…",
+          "options": [
+            "respect elders",
+            "avoid school",
+            "fight",
+            "disobey laws"
+          ],
+          "answer": 0,
+          "hint": "Respect.",
+          "explain": "Respect elders."
+        },
+        {
+          "q": "The Child Rights Act was passed in…",
+          "options": [
+            "1960",
+            "1999",
+            "2020",
+            "2003"
+          ],
+          "answer": 3,
+          "hint": "Federal.",
+          "explain": "2003."
+        },
+        {
+          "q": "Protection from abuse is a…",
+          "options": [
+            "privilege only",
+            "crime",
+            "right",
+            "duty"
+          ],
+          "answer": 2,
+          "hint": "Entitlement.",
+          "explain": "Right."
+        },
+        {
+          "q": "A child's view being heard is the right to…",
+          "options": [
+            "punishment",
+            "expression",
+            "silence",
+            "labour"
+          ],
+          "answer": 1,
+          "hint": "Speak.",
+          "explain": "Expression."
+        }
+      ]
+    },
+    {
+      "code": "environmental-responsibility",
+      "title": "Environmental responsibility",
+      "summary": "Explain citizens' responsibility for a clean, healthy environment.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every citizen shares responsibility for protecting the environment.",
+        "sections": [
+          {
+            "heading": "Problems",
+            "body": [
+              "Indiscriminate dumping of refuse, blocked drains and flooding, deforestation, open defecation, burning waste, and oil spills."
+            ]
+          },
+          {
+            "heading": "Responsible actions",
+            "body": [
+              "Use waste bins, recycle, plant trees, join environmental sanitation, avoid dumping in drains, and report polluters to environmental agencies (NESREA)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does dumping refuse in drains cause flooding?",
+          "steps": [
+            "Refuse blocks the drains.",
+            "Rainwater cannot flow away and overflows."
+          ],
+          "answer": "Blocked drains cannot carry rainwater away"
+        },
+        "key_points": [
+          "Dispose of waste properly.",
+          "Plant trees.",
+          "Citizens share responsibility."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Dumping refuse in drains can cause…",
+          "options": [
+            "flooding",
+            "clean water",
+            "more rain",
+            "earthquakes"
+          ],
+          "answer": 0,
+          "hint": "Blockage.",
+          "explain": "Flooding."
+        },
+        {
+          "q": "Cutting down forests is…",
+          "options": [
+            "afforestation",
+            "recycling",
+            "irrigation",
+            "deforestation"
+          ],
+          "answer": 3,
+          "hint": "Trees lost.",
+          "explain": "Deforestation."
+        },
+        {
+          "q": "Reusing materials is…",
+          "options": [
+            "burning",
+            "littering",
+            "recycling",
+            "dumping"
+          ],
+          "answer": 2,
+          "hint": "Again.",
+          "explain": "Recycling."
+        },
+        {
+          "q": "A federal environmental agency is…",
+          "options": [
+            "FRSC",
+            "NESREA",
+            "NAFDAC",
+            "INEC"
+          ],
+          "answer": 1,
+          "hint": "Environment.",
+          "explain": "NESREA."
+        },
+        {
+          "q": "Planting trees helps to…",
+          "options": [
+            "protect the environment",
+            "cause erosion",
+            "increase pollution",
+            "block roads"
+          ],
+          "answer": 0,
+          "hint": "Green.",
+          "explain": "Protect the environment."
+        }
+      ]
     }
   ]
 }

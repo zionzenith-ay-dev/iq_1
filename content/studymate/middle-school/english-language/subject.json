@@ -617,6 +617,1770 @@
           "explain": "Poems are divided into stanzas."
         }
       ]
+    },
+    {
+      "code": "parts-of-speech",
+      "title": "Parts of speech",
+      "summary": "Identify the eight parts of speech and their functions in sentences.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every word in a sentence plays a role called its part of speech.",
+        "sections": [
+          {
+            "heading": "The eight",
+            "body": [
+              "Noun (Lagos, book), pronoun (she, they), verb (run, is), adjective (tall), adverb (quickly), preposition (on, under), conjunction (and, but, because), interjection (Wow!)."
+            ]
+          },
+          {
+            "heading": "Same word, different roles",
+            "body": [
+              "\"Light\" is a noun in \"Turn on the light\", an adjective in \"a light bag\" and a verb in \"light the lamp\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify the adverb: \"Chidi ran quickly to school.\"",
+          "steps": [
+            "Adverbs describe verbs.",
+            "\"Quickly\" tells how he ran."
+          ],
+          "answer": "quickly"
+        },
+        "key_points": [
+          "Eight parts of speech.",
+          "Function decides part of speech.",
+          "Adverbs often end in -ly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In \"She sings beautifully\", \"beautifully\" is an…",
+          "options": [
+            "adjective",
+            "noun",
+            "pronoun",
+            "adverb"
+          ],
+          "answer": 3,
+          "hint": "How she sings.",
+          "explain": "Adverb."
+        },
+        {
+          "q": "\"Under\" in \"under the table\" is a…",
+          "options": [
+            "verb",
+            "noun",
+            "preposition",
+            "conjunction"
+          ],
+          "answer": 2,
+          "hint": "Position.",
+          "explain": "Preposition."
+        },
+        {
+          "q": "\"Because\" is a…",
+          "options": [
+            "interjection",
+            "conjunction",
+            "preposition",
+            "adjective"
+          ],
+          "answer": 1,
+          "hint": "Joins clauses.",
+          "explain": "Conjunction."
+        },
+        {
+          "q": "\"Ouch!\" is an…",
+          "options": [
+            "interjection",
+            "adverb",
+            "adjective",
+            "verb"
+          ],
+          "answer": 0,
+          "hint": "Emotion.",
+          "explain": "Interjection."
+        },
+        {
+          "q": "In \"a tall tree\", \"tall\" is an…",
+          "options": [
+            "adverb",
+            "noun",
+            "verb",
+            "adjective"
+          ],
+          "answer": 3,
+          "hint": "Describes noun.",
+          "explain": "Adjective."
+        }
+      ]
+    },
+    {
+      "code": "tenses",
+      "title": "Tenses",
+      "summary": "Use present, past and future tenses (simple, continuous, perfect) correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Tense shows when an action happens.",
+        "sections": [
+          {
+            "heading": "Forms",
+            "body": [
+              "Simple present (she writes), present continuous (she is writing), present perfect (she has written), simple past (she wrote), past continuous (she was writing), past perfect (she had written), future (she will write)."
+            ]
+          },
+          {
+            "heading": "Common errors",
+            "body": [
+              "Use the past tense after \"yesterday\"; \"has/have\" + past participle (\"has gone\", not \"has went\"); avoid \"I am having a car\" for possession."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct: \"He has went home.\"",
+          "steps": [
+            "Present perfect uses has + past participle.",
+            "Past participle of go is gone."
+          ],
+          "answer": "He has gone home."
+        },
+        "key_points": [
+          "Tense shows time.",
+          "Perfect: has/have/had + participle.",
+          "Continuous: be + -ing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"They ___ football yesterday.\"",
+          "options": [
+            "have played",
+            "will play",
+            "played",
+            "play"
+          ],
+          "answer": 2,
+          "hint": "Past time.",
+          "explain": "played."
+        },
+        {
+          "q": "\"She ___ her homework already.\"",
+          "options": [
+            "doing",
+            "has done",
+            "did done",
+            "have do"
+          ],
+          "answer": 1,
+          "hint": "Present perfect.",
+          "explain": "has done."
+        },
+        {
+          "q": "\"I ___ when you called.\"",
+          "options": [
+            "was sleeping",
+            "sleep",
+            "have slept",
+            "am sleep"
+          ],
+          "answer": 0,
+          "hint": "Past continuous.",
+          "explain": "was sleeping."
+        },
+        {
+          "q": "\"By noon, we ___ eaten.\"",
+          "options": [
+            "have went",
+            "has",
+            "was",
+            "had"
+          ],
+          "answer": 3,
+          "hint": "Past perfect.",
+          "explain": "had."
+        },
+        {
+          "q": "\"Tomorrow I ___ visit Abuja.\"",
+          "options": [
+            "was",
+            "have",
+            "will",
+            "did"
+          ],
+          "answer": 2,
+          "hint": "Future.",
+          "explain": "will."
+        }
+      ]
+    },
+    {
+      "code": "subject-verb-agreement",
+      "title": "Subject–verb agreement",
+      "summary": "Make verbs agree with their subjects in number.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A singular subject takes a singular verb; a plural subject takes a plural verb.",
+        "sections": [
+          {
+            "heading": "Rules",
+            "body": [
+              "The boy runs; the boys run. \"Each\", \"every\", \"everyone\", \"neither\" are singular. With \"either…or\"/\"neither…nor\", the verb agrees with the nearer subject. \"The number of\" is singular; \"a number of\" is plural."
+            ]
+          },
+          {
+            "heading": "Tricky subjects",
+            "body": [
+              "Collective nouns (team, class) are usually singular in Nigerian/British exams when acting as one. \"News\", \"mathematics\" are singular. Phrases between subject and verb do not change agreement: \"The box of pens is here.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose: \"Each of the students (has/have) a pen.\"",
+          "steps": [
+            "\"Each\" is singular.",
+            "Use the singular verb."
+          ],
+          "answer": "has"
+        },
+        "key_points": [
+          "Singular subject, singular verb.",
+          "\"Each/every\" are singular.",
+          "Ignore phrases between subject and verb."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Neither the teacher nor the pupils ___ here.\"",
+          "options": [
+            "was",
+            "has",
+            "are",
+            "is"
+          ],
+          "answer": 2,
+          "hint": "Nearer subject plural.",
+          "explain": "are."
+        },
+        {
+          "q": "\"The news ___ good.\"",
+          "options": [
+            "have",
+            "is",
+            "are",
+            "were"
+          ],
+          "answer": 1,
+          "hint": "Singular noun.",
+          "explain": "is."
+        },
+        {
+          "q": "\"Everyone ___ invited.\"",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have been"
+          ],
+          "answer": 0,
+          "hint": "Singular.",
+          "explain": "is."
+        },
+        {
+          "q": "\"The box of oranges ___ heavy.\"",
+          "options": [
+            "are",
+            "were",
+            "have",
+            "is"
+          ],
+          "answer": 3,
+          "hint": "Box is subject.",
+          "explain": "is."
+        },
+        {
+          "q": "\"A number of pupils ___ absent.\"",
+          "options": [
+            "is",
+            "has",
+            "were",
+            "was"
+          ],
+          "answer": 2,
+          "hint": "Plural.",
+          "explain": "were."
+        }
+      ]
+    },
+    {
+      "code": "punctuation",
+      "title": "Punctuation",
+      "summary": "Use full stops, commas, question marks, apostrophes, quotation marks and colons correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Punctuation makes writing clear by showing pauses, questions and ownership.",
+        "sections": [
+          {
+            "heading": "Marks",
+            "body": [
+              "Full stop ends statements; question mark ends questions; exclamation mark shows strong feeling; comma separates list items and clauses; colon introduces a list; semicolon joins related clauses."
+            ]
+          },
+          {
+            "heading": "Apostrophes and quotes",
+            "body": [
+              "Possession: Ada's bag, the boys' room. Contraction: don't, it's (= it is). \"Its\" (no apostrophe) shows possession. Quotation marks enclose direct speech."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct: \"The dog wagged it's tail.\"",
+          "steps": [
+            "\"It's\" means \"it is\".",
+            "Possession needs \"its\"."
+          ],
+          "answer": "The dog wagged its tail."
+        },
+        "key_points": [
+          "Commas separate list items.",
+          "It's = it is; its = possession.",
+          "Quotation marks for direct speech."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is correct?",
+          "options": [
+            "The girls hostel's",
+            "The girl's' hostel",
+            "The girls's hostel",
+            "The girls' hostel"
+          ],
+          "answer": 3,
+          "hint": "Plural possessive.",
+          "explain": "The girls' hostel."
+        },
+        {
+          "q": "A sentence asking something ends with a…",
+          "options": [
+            "comma",
+            "colon",
+            "question mark",
+            "full stop"
+          ],
+          "answer": 2,
+          "hint": "Question.",
+          "explain": "Question mark."
+        },
+        {
+          "q": "\"It's raining\" means…",
+          "options": [
+            "raining it",
+            "it is raining",
+            "its rain",
+            "it was raining"
+          ],
+          "answer": 1,
+          "hint": "Contraction.",
+          "explain": "It is raining."
+        },
+        {
+          "q": "A colon is often used to…",
+          "options": [
+            "introduce a list",
+            "end a question",
+            "show possession",
+            "join names"
+          ],
+          "answer": 0,
+          "hint": "Before list.",
+          "explain": "Introduce a list."
+        },
+        {
+          "q": "Direct speech is placed inside…",
+          "options": [
+            "brackets",
+            "dashes only",
+            "colons",
+            "quotation marks"
+          ],
+          "answer": 3,
+          "hint": "Speech.",
+          "explain": "Quotation marks."
+        }
+      ]
+    },
+    {
+      "code": "synonyms-and-antonyms",
+      "title": "Synonyms and antonyms",
+      "summary": "Choose words nearest and opposite in meaning in context.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Synonyms have similar meanings; antonyms have opposite meanings. Exams test them in context.",
+        "sections": [
+          {
+            "heading": "Synonyms",
+            "body": [
+              "happy — joyful, big — enormous, begin — commence, brave — courageous. The best synonym fits the sentence's meaning and grammar."
+            ]
+          },
+          {
+            "heading": "Antonyms",
+            "body": [
+              "generous — stingy, ancient — modern, scarce — abundant, humble — arrogant. Prefixes can make antonyms: honest — dishonest, legal — illegal."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose the word nearest in meaning to \"diligent\" in \"Kemi is a diligent student.\"",
+          "steps": [
+            "Diligent means careful and hard-working.",
+            "Hard-working fits."
+          ],
+          "answer": "hard-working"
+        },
+        "key_points": [
+          "Synonyms: similar.",
+          "Antonyms: opposite.",
+          "Always check the context."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A synonym of \"commence\" is…",
+          "options": [
+            "stop",
+            "begin",
+            "end",
+            "delay"
+          ],
+          "answer": 1,
+          "hint": "Start.",
+          "explain": "begin."
+        },
+        {
+          "q": "An antonym of \"scarce\" is…",
+          "options": [
+            "abundant",
+            "rare",
+            "little",
+            "few"
+          ],
+          "answer": 0,
+          "hint": "Opposite.",
+          "explain": "abundant."
+        },
+        {
+          "q": "An antonym of \"humble\" is…",
+          "options": [
+            "modest",
+            "meek",
+            "gentle",
+            "arrogant"
+          ],
+          "answer": 3,
+          "hint": "Proud.",
+          "explain": "arrogant."
+        },
+        {
+          "q": "A synonym of \"enormous\" is…",
+          "options": [
+            "thin",
+            "weak",
+            "huge",
+            "tiny"
+          ],
+          "answer": 2,
+          "hint": "Big.",
+          "explain": "huge."
+        },
+        {
+          "q": "The opposite of \"legal\" is…",
+          "options": [
+            "nonlegal",
+            "illegal",
+            "unlegal",
+            "dislegal"
+          ],
+          "answer": 1,
+          "hint": "Prefix il-.",
+          "explain": "illegal."
+        }
+      ]
+    },
+    {
+      "code": "idioms-and-figurative-expressions",
+      "title": "Idioms and figurative expressions",
+      "summary": "Interpret common idioms and figurative expressions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Idioms are expressions whose meaning is different from the literal words.",
+        "sections": [
+          {
+            "heading": "Common idioms",
+            "body": [
+              "A piece of cake (easy), break the ice (start a conversation), let the cat out of the bag (reveal a secret), burn the midnight oil (study late), a blessing in disguise (good from bad), bury the hatchet (make peace)."
+            ]
+          },
+          {
+            "heading": "Tips",
+            "body": [
+              "Read the whole sentence; ask what the speaker really means. Do not translate word for word."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does \"burn the midnight oil\" mean in \"Tunde burnt the midnight oil before WAEC\"?",
+          "steps": [
+            "It is not about lamps.",
+            "It means studying late into the night."
+          ],
+          "answer": "He studied late into the night"
+        },
+        "key_points": [
+          "Idioms are not literal.",
+          "Use context.",
+          "Learn common ones."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"A piece of cake\" means…",
+          "options": [
+            "hungry",
+            "very easy",
+            "very sweet",
+            "a gift"
+          ],
+          "answer": 1,
+          "hint": "Simple.",
+          "explain": "Very easy."
+        },
+        {
+          "q": "\"Let the cat out of the bag\" means…",
+          "options": [
+            "reveal a secret",
+            "free an animal",
+            "go shopping",
+            "lose a bag"
+          ],
+          "answer": 0,
+          "hint": "Secret.",
+          "explain": "Reveal a secret."
+        },
+        {
+          "q": "\"Bury the hatchet\" means…",
+          "options": [
+            "start a fight",
+            "plant trees",
+            "hide tools",
+            "make peace"
+          ],
+          "answer": 3,
+          "hint": "Reconcile.",
+          "explain": "Make peace."
+        },
+        {
+          "q": "\"Break the ice\" means…",
+          "options": [
+            "make it cold",
+            "stop talking",
+            "start a friendly conversation",
+            "smash a freezer"
+          ],
+          "answer": 2,
+          "hint": "Ease.",
+          "explain": "Start a conversation."
+        },
+        {
+          "q": "\"A blessing in disguise\" is…",
+          "options": [
+            "a fake gift",
+            "something good from something bad",
+            "a costume",
+            "a prayer"
+          ],
+          "answer": 1,
+          "hint": "Hidden good.",
+          "explain": "Good from bad."
+        }
+      ]
+    },
+    {
+      "code": "figures-of-speech",
+      "title": "Figures of speech",
+      "summary": "Identify simile, metaphor, personification, hyperbole, alliteration and others.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Figures of speech make language vivid and memorable.",
+        "sections": [
+          {
+            "heading": "Common figures",
+            "body": [
+              "Simile (as brave as a lion; like), metaphor (He is a lion), personification (The wind whispered), hyperbole (I told you a million times), alliteration (Peter Piper picked), onomatopoeia (buzz, bang)."
+            ]
+          },
+          {
+            "heading": "More figures",
+            "body": [
+              "Oxymoron (bitter-sweet), irony (saying the opposite of what is meant), euphemism (passed away for died), apostrophe (addressing the absent: \"O Death!\")."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Identify: \"The sun smiled on the farmers.\"",
+          "steps": [
+            "The sun is given a human action.",
+            "That is personification."
+          ],
+          "answer": "Personification"
+        },
+        "key_points": [
+          "Simile uses like/as.",
+          "Metaphor says one thing is another.",
+          "Personification gives human qualities."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"As busy as a bee\" is a…",
+          "options": [
+            "irony",
+            "simile",
+            "metaphor",
+            "hyperbole"
+          ],
+          "answer": 1,
+          "hint": "As…as.",
+          "explain": "Simile."
+        },
+        {
+          "q": "\"Time is money\" is a…",
+          "options": [
+            "metaphor",
+            "simile",
+            "onomatopoeia",
+            "alliteration"
+          ],
+          "answer": 0,
+          "hint": "Direct comparison.",
+          "explain": "Metaphor."
+        },
+        {
+          "q": "\"Buzz\" and \"hiss\" are examples of…",
+          "options": [
+            "oxymoron",
+            "personification",
+            "euphemism",
+            "onomatopoeia"
+          ],
+          "answer": 3,
+          "hint": "Sound words.",
+          "explain": "Onomatopoeia."
+        },
+        {
+          "q": "\"I am so hungry I could eat a horse\" is…",
+          "options": [
+            "irony",
+            "metaphor",
+            "hyperbole",
+            "simile"
+          ],
+          "answer": 2,
+          "hint": "Exaggeration.",
+          "explain": "Hyperbole."
+        },
+        {
+          "q": "\"Passed away\" instead of \"died\" is a…",
+          "options": [
+            "alliteration",
+            "euphemism",
+            "hyperbole",
+            "simile"
+          ],
+          "answer": 1,
+          "hint": "Gentle.",
+          "explain": "Euphemism."
+        }
+      ]
+    },
+    {
+      "code": "active-and-passive-voice",
+      "title": "Active and passive voice",
+      "summary": "Change sentences between active and passive voice.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "In the active voice the subject does the action; in the passive the subject receives it.",
+        "sections": [
+          {
+            "heading": "Forming the passive",
+            "body": [
+              "Object becomes subject + form of \"be\" + past participle + (by + doer). \"Ada cooked the rice\" → \"The rice was cooked by Ada.\""
+            ]
+          },
+          {
+            "heading": "When to use passive",
+            "body": [
+              "When the doer is unknown or unimportant (\"The window was broken\"), and in reports and science writing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Change to passive: \"The teacher marked the scripts.\"",
+          "steps": [
+            "Object \"the scripts\" becomes the subject.",
+            "Past tense: were + marked."
+          ],
+          "answer": "The scripts were marked by the teacher."
+        },
+        "key_points": [
+          "Active: doer first.",
+          "Passive: be + past participle.",
+          "Passive hides or delays the doer."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Passive of \"Musa wrote the letter\":",
+          "options": [
+            "The letter was written by Musa.",
+            "Musa was written the letter.",
+            "The letter wrote Musa.",
+            "The letter is write by Musa."
+          ],
+          "answer": 0,
+          "hint": "Object first.",
+          "explain": "The letter was written by Musa."
+        },
+        {
+          "q": "\"The house was built in 1990\" is in the…",
+          "options": [
+            "active voice",
+            "future tense",
+            "imperative",
+            "passive voice"
+          ],
+          "answer": 3,
+          "hint": "Received.",
+          "explain": "Passive."
+        },
+        {
+          "q": "The passive uses a form of \"be\" and a…",
+          "options": [
+            "noun",
+            "adjective",
+            "past participle",
+            "present tense only"
+          ],
+          "answer": 2,
+          "hint": "Form.",
+          "explain": "Past participle."
+        },
+        {
+          "q": "Active of \"The ball was kicked by Ola\":",
+          "options": [
+            "Kicked the ball Ola.",
+            "Ola kicked the ball.",
+            "The ball kicked Ola.",
+            "Ola was kicked."
+          ],
+          "answer": 1,
+          "hint": "Doer first.",
+          "explain": "Ola kicked the ball."
+        },
+        {
+          "q": "Passive voice is useful when the doer is…",
+          "options": [
+            "unknown",
+            "very famous",
+            "always important",
+            "plural"
+          ],
+          "answer": 0,
+          "hint": "Unknown.",
+          "explain": "Unknown."
+        }
+      ]
+    },
+    {
+      "code": "direct-and-reported-speech",
+      "title": "Direct and reported speech",
+      "summary": "Convert direct speech to reported speech with tense and pronoun changes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Direct speech gives the exact words; reported (indirect) speech reports them.",
+        "sections": [
+          {
+            "heading": "Changes",
+            "body": [
+              "Tenses move back (is → was, will → would, has → had), pronouns change (I → he/she), and time words change (today → that day, tomorrow → the next day, here → there)."
+            ]
+          },
+          {
+            "heading": "Questions and commands",
+            "body": [
+              "\"Are you ready?\" she asked → She asked if I was ready. \"Sit down,\" he said → He told me to sit down."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Report: Bola said, \"I am tired.\"",
+          "steps": [
+            "Use \"that\"; I → she; am → was.",
+            "Bola said that she was tired."
+          ],
+          "answer": "Bola said that she was tired."
+        },
+        "key_points": [
+          "Backshift tenses.",
+          "Change pronouns and time words.",
+          "Questions use if/whether."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"I will come,\" he said → He said that he ___ come.",
+          "options": [
+            "shall",
+            "can",
+            "would",
+            "will"
+          ],
+          "answer": 2,
+          "hint": "Backshift.",
+          "explain": "would."
+        },
+        {
+          "q": "\"Tomorrow\" in reported speech often becomes…",
+          "options": [
+            "now",
+            "the next day",
+            "yesterday",
+            "today"
+          ],
+          "answer": 1,
+          "hint": "Time shift.",
+          "explain": "the next day."
+        },
+        {
+          "q": "\"Close the door,\" she told me → She told me…",
+          "options": [
+            "to close the door",
+            "close the door",
+            "that close the door",
+            "closing door"
+          ],
+          "answer": 0,
+          "hint": "Command.",
+          "explain": "to close the door."
+        },
+        {
+          "q": "\"Do you like rice?\" he asked → He asked ___ I liked rice.",
+          "options": [
+            "that",
+            "what",
+            "did",
+            "if"
+          ],
+          "answer": 3,
+          "hint": "Yes/no question.",
+          "explain": "if."
+        },
+        {
+          "q": "\"Here\" in reported speech becomes…",
+          "options": [
+            "this",
+            "now",
+            "there",
+            "here"
+          ],
+          "answer": 2,
+          "hint": "Place shift.",
+          "explain": "there."
+        }
+      ]
+    },
+    {
+      "code": "clauses-and-sentence-types",
+      "title": "Clauses and sentence types",
+      "summary": "Identify clauses and simple, compound and complex sentences.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A clause is a group of words with a subject and a verb.",
+        "sections": [
+          {
+            "heading": "Clauses",
+            "body": [
+              "Main (independent) clauses make sense alone. Subordinate (dependent) clauses do not: \"because it rained\". Types: noun, adjectival (relative — who, which, that) and adverbial (when, because, although)."
+            ]
+          },
+          {
+            "heading": "Sentence types",
+            "body": [
+              "Simple (one main clause), compound (two main clauses joined by and/but/or), complex (main + subordinate clause). By purpose: declarative, interrogative, imperative, exclamatory."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What type is: \"We stayed indoors because it rained.\"?",
+          "steps": [
+            "\"We stayed indoors\" is main; \"because it rained\" is subordinate.",
+            "Main + subordinate = complex."
+          ],
+          "answer": "Complex sentence"
+        },
+        "key_points": [
+          "Clauses have subject + verb.",
+          "Compound joins main clauses.",
+          "Complex has a subordinate clause."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"I came, and I saw\" is…",
+          "options": [
+            "complex",
+            "a phrase",
+            "compound",
+            "simple"
+          ],
+          "answer": 2,
+          "hint": "Two main.",
+          "explain": "Compound."
+        },
+        {
+          "q": "\"Although she was ill\" is a…",
+          "options": [
+            "phrase without verb",
+            "subordinate clause",
+            "main clause",
+            "sentence"
+          ],
+          "answer": 1,
+          "hint": "Incomplete.",
+          "explain": "Subordinate clause."
+        },
+        {
+          "q": "\"The boy who won is my brother\" contains a…",
+          "options": [
+            "relative (adjectival) clause",
+            "noun clause",
+            "phrase only",
+            "compound sentence"
+          ],
+          "answer": 0,
+          "hint": "Who.",
+          "explain": "Relative clause."
+        },
+        {
+          "q": "\"Shut the gate.\" is…",
+          "options": [
+            "interrogative",
+            "exclamatory",
+            "declarative",
+            "imperative"
+          ],
+          "answer": 3,
+          "hint": "Command.",
+          "explain": "Imperative."
+        },
+        {
+          "q": "A sentence with one main clause only is…",
+          "options": [
+            "complex",
+            "compound-complex",
+            "simple",
+            "compound"
+          ],
+          "answer": 2,
+          "hint": "One.",
+          "explain": "Simple."
+        }
+      ]
+    },
+    {
+      "code": "paragraph-writing",
+      "title": "Paragraph writing",
+      "summary": "Write well-organised paragraphs with topic sentences and supporting details.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A paragraph is a group of sentences about one main idea.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "Topic sentence (states the main idea), supporting sentences (facts, examples, explanations), concluding sentence (sums up or links to the next)."
+            ]
+          },
+          {
+            "heading": "Coherence",
+            "body": [
+              "Use linking words: firstly, moreover, however, for example, therefore, finally. Keep to one idea per paragraph."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write a topic sentence for a paragraph about the benefits of reading.",
+          "steps": [
+            "A topic sentence states the main idea.",
+            "It should be general enough to cover the details."
+          ],
+          "answer": "Reading has many benefits for young people."
+        },
+        "key_points": [
+          "One idea per paragraph.",
+          "Start with a topic sentence.",
+          "Use linking words."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The sentence stating a paragraph's main idea is the…",
+          "options": [
+            "caption",
+            "topic sentence",
+            "conclusion",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "Main.",
+          "explain": "Topic sentence."
+        },
+        {
+          "q": "\"However\" is used to show…",
+          "options": [
+            "contrast",
+            "addition",
+            "time",
+            "example"
+          ],
+          "answer": 0,
+          "hint": "But.",
+          "explain": "Contrast."
+        },
+        {
+          "q": "\"For example\" introduces…",
+          "options": [
+            "a contrast",
+            "a conclusion",
+            "a question",
+            "an illustration"
+          ],
+          "answer": 3,
+          "hint": "Example.",
+          "explain": "An illustration."
+        },
+        {
+          "q": "A paragraph should focus on…",
+          "options": [
+            "no idea",
+            "only dialogue",
+            "one main idea",
+            "many unrelated ideas"
+          ],
+          "answer": 2,
+          "hint": "Unity.",
+          "explain": "One main idea."
+        },
+        {
+          "q": "\"Therefore\" shows…",
+          "options": [
+            "time",
+            "result",
+            "contrast",
+            "addition"
+          ],
+          "answer": 1,
+          "hint": "So.",
+          "explain": "Result."
+        }
+      ]
+    },
+    {
+      "code": "narrative-and-descriptive-essays",
+      "title": "Narrative and descriptive essays",
+      "summary": "Plan and write narrative and descriptive essays with vivid detail.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Narrative essays tell a story; descriptive essays paint a picture with words.",
+        "sections": [
+          {
+            "heading": "Narrative",
+            "body": [
+              "Plot: introduction (setting, characters), rising action, climax, resolution. Use past tense, dialogue and a clear sequence. Titles like \"An unforgettable day\"."
+            ]
+          },
+          {
+            "heading": "Descriptive",
+            "body": [
+              "Appeal to the five senses, use precise adjectives and figurative language, organise spatially (near to far) or by importance. Titles like \"My village market\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the climax of a story?",
+          "steps": [
+            "It is the most exciting point.",
+            "The main conflict reaches its peak."
+          ],
+          "answer": "The turning point where tension is highest"
+        },
+        "key_points": [
+          "Narratives have plot.",
+          "Descriptions use the senses.",
+          "Plan before writing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A story's most exciting point is the…",
+          "options": [
+            "climax",
+            "introduction",
+            "title",
+            "setting"
+          ],
+          "answer": 0,
+          "hint": "Peak.",
+          "explain": "Climax."
+        },
+        {
+          "q": "Descriptive essays appeal to the…",
+          "options": [
+            "calculator",
+            "grammar rules only",
+            "timetable",
+            "five senses"
+          ],
+          "answer": 3,
+          "hint": "Senses.",
+          "explain": "Five senses."
+        },
+        {
+          "q": "Narrative essays are usually written in the…",
+          "options": [
+            "imperative",
+            "passive only",
+            "past tense",
+            "future tense"
+          ],
+          "answer": 2,
+          "hint": "Story.",
+          "explain": "Past tense."
+        },
+        {
+          "q": "Where and when a story happens is the…",
+          "options": [
+            "theme",
+            "setting",
+            "plot",
+            "climax"
+          ],
+          "answer": 1,
+          "hint": "Place and time.",
+          "explain": "Setting."
+        },
+        {
+          "q": "How the problem is solved at the end is the…",
+          "options": [
+            "resolution",
+            "climax",
+            "setting",
+            "rising action"
+          ],
+          "answer": 0,
+          "hint": "Ending.",
+          "explain": "Resolution."
+        }
+      ]
+    },
+    {
+      "code": "argumentative-and-expository-essays",
+      "title": "Argumentative and expository essays",
+      "summary": "Write essays that argue a position or explain a topic clearly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Argumentative essays persuade; expository essays explain or inform.",
+        "sections": [
+          {
+            "heading": "Argumentative",
+            "body": [
+              "State your position, give reasons with evidence, address the other side, conclude strongly. Debate format: \"Mr Chairman, panel of judges…\"."
+            ]
+          },
+          {
+            "heading": "Expository",
+            "body": [
+              "Explain a process or idea (\"How to prepare for exams\"), using clear steps, facts and examples in a logical order."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Topic: \"Mobile phones should be banned in schools.\" What must an argumentative essay include?",
+          "steps": [
+            "It must persuade.",
+            "A clear position, reasons, evidence and a counter-argument."
+          ],
+          "answer": "A clear stand, reasons with evidence, a response to the other side and a conclusion"
+        },
+        "key_points": [
+          "Take a clear stand.",
+          "Support with evidence.",
+          "Expository essays explain."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An essay that persuades is…",
+          "options": [
+            "narrative",
+            "descriptive",
+            "a poem",
+            "argumentative"
+          ],
+          "answer": 3,
+          "hint": "Convince.",
+          "explain": "Argumentative."
+        },
+        {
+          "q": "\"How to make jollof rice\" is…",
+          "options": [
+            "narrative",
+            "descriptive only",
+            "expository",
+            "argumentative"
+          ],
+          "answer": 2,
+          "hint": "Explains.",
+          "explain": "Expository."
+        },
+        {
+          "q": "Considering the opposing view is a…",
+          "options": [
+            "simile",
+            "counter-argument",
+            "climax",
+            "setting"
+          ],
+          "answer": 1,
+          "hint": "Other side.",
+          "explain": "Counter-argument."
+        },
+        {
+          "q": "A debate speech usually begins by…",
+          "options": [
+            "greeting the chairman and judges",
+            "telling a joke only",
+            "listing facts silently",
+            "ending"
+          ],
+          "answer": 0,
+          "hint": "Formal.",
+          "explain": "Greeting the chairman."
+        },
+        {
+          "q": "Good arguments are supported by…",
+          "options": [
+            "shouting",
+            "insults",
+            "repetition only",
+            "evidence"
+          ],
+          "answer": 3,
+          "hint": "Facts.",
+          "explain": "Evidence."
+        }
+      ]
+    },
+    {
+      "code": "formal-and-informal-letters",
+      "title": "Formal and informal letters",
+      "summary": "Write formal and informal letters with the correct format.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Letters follow formats that depend on who you are writing to.",
+        "sections": [
+          {
+            "heading": "Informal letters",
+            "body": [
+              "To friends and family: your address and date, salutation (Dear Tolu), friendly opening, body, closing (Yours sincerely/affectionately), first name only."
+            ]
+          },
+          {
+            "heading": "Formal letters",
+            "body": [
+              "To officials: two addresses (yours and the recipient's), date, salutation (Dear Sir/Madam), a title/heading, formal language, closing (Yours faithfully), full name and signature. No contractions or slang."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you close a formal letter that begins \"Dear Sir\"?",
+          "steps": [
+            "\"Dear Sir\" pairs with a formal closing.",
+            "Use \"Yours faithfully\"."
+          ],
+          "answer": "Yours faithfully"
+        },
+        "key_points": [
+          "Informal: one address.",
+          "Formal: two addresses and a title.",
+          "Dear Sir → Yours faithfully."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A formal letter has how many addresses?",
+          "options": [
+            "one",
+            "none",
+            "three",
+            "two"
+          ],
+          "answer": 3,
+          "hint": "Writer and recipient.",
+          "explain": "Two."
+        },
+        {
+          "q": "An informal letter is written to a…",
+          "options": [
+            "commissioner",
+            "bank manager",
+            "friend",
+            "principal"
+          ],
+          "answer": 2,
+          "hint": "Personal.",
+          "explain": "Friend."
+        },
+        {
+          "q": "\"Dear Sir\" ends with…",
+          "options": [
+            "Cheers",
+            "Yours faithfully",
+            "Your friend",
+            "Love"
+          ],
+          "answer": 1,
+          "hint": "Formal.",
+          "explain": "Yours faithfully."
+        },
+        {
+          "q": "A formal letter should avoid…",
+          "options": [
+            "slang",
+            "a title",
+            "a date",
+            "a signature"
+          ],
+          "answer": 0,
+          "hint": "Register.",
+          "explain": "Slang."
+        },
+        {
+          "q": "The heading/title is required in a…",
+          "options": [
+            "informal letter",
+            "text message",
+            "diary",
+            "formal letter"
+          ],
+          "answer": 3,
+          "hint": "Formal.",
+          "explain": "Formal letter."
+        }
+      ]
+    },
+    {
+      "code": "speech-writing-and-articles",
+      "title": "Speech writing and articles",
+      "summary": "Write speeches and articles for school magazines and occasions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Speeches and articles address an audience directly, so tone and structure matter.",
+        "sections": [
+          {
+            "heading": "Speeches",
+            "body": [
+              "Greet the audience by rank (\"The Principal, teachers and fellow students\"), state the purpose, develop points, thank the audience. Use a title."
+            ]
+          },
+          {
+            "heading": "Articles",
+            "body": [
+              "Title, writer's name (often at the end), engaging introduction, clear paragraphs and a conclusion that calls for action. Suitable for school magazines or newspapers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "As head girl, how should you start a speech at the inter-house sports?",
+          "steps": [
+            "Recognise the audience in order of rank.",
+            "Then state your purpose."
+          ],
+          "answer": "The Principal, distinguished guests, teachers and fellow students… then state the purpose"
+        },
+        "key_points": [
+          "Greet the audience.",
+          "Have a clear purpose.",
+          "Articles need a catchy title."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A speech should begin by…",
+          "options": [
+            "thanking them only",
+            "giving the conclusion",
+            "reading a list",
+            "acknowledging the audience"
+          ],
+          "answer": 3,
+          "hint": "Protocol.",
+          "explain": "Acknowledging the audience."
+        },
+        {
+          "q": "A school magazine article needs a…",
+          "options": [
+            "Yours faithfully",
+            "balance sheet",
+            "title",
+            "two addresses"
+          ],
+          "answer": 2,
+          "hint": "Heading.",
+          "explain": "Title."
+        },
+        {
+          "q": "A speech usually ends by…",
+          "options": [
+            "leaving silently",
+            "thanking the audience",
+            "insulting them",
+            "repeating the title"
+          ],
+          "answer": 1,
+          "hint": "Closing.",
+          "explain": "Thanking the audience."
+        },
+        {
+          "q": "The tone of a speech depends on the…",
+          "options": [
+            "audience and occasion",
+            "paper colour",
+            "pen used",
+            "weather"
+          ],
+          "answer": 0,
+          "hint": "Context.",
+          "explain": "Audience and occasion."
+        },
+        {
+          "q": "An article often ends with a…",
+          "options": [
+            "address",
+            "stamp",
+            "date line only",
+            "call to action"
+          ],
+          "answer": 3,
+          "hint": "Persuade.",
+          "explain": "Call to action."
+        }
+      ]
+    },
+    {
+      "code": "vowels-and-consonants",
+      "title": "Vowels and consonants",
+      "summary": "Distinguish English vowel and consonant sounds and identify them in words.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "English has 20 vowel sounds (monophthongs and diphthongs) and 24 consonant sounds.",
+        "sections": [
+          {
+            "heading": "Vowels",
+            "body": [
+              "Pure vowels: /iː/ (seat), /ɪ/ (sit), /e/ (bed), /æ/ (cat), /ɑː/ (car), /ɒ/ (pot), /ɔː/ (law), /ʊ/ (book), /uː/ (food), /ʌ/ (cup), /ɜː/ (bird), /ə/ (about). Diphthongs: /eɪ/ (day), /aɪ/ (my), /ɔɪ/ (boy), /aʊ/ (now), /əʊ/ (go), /ɪə/ (here), /eə/ (hair), /ʊə/ (tour)."
+            ]
+          },
+          {
+            "heading": "Consonants",
+            "body": [
+              "Pairs like /p/ and /b/, /t/ and /d/, /θ/ (think) and /ð/ (this), /ʃ/ (ship), /tʃ/ (church), /dʒ/ (judge), /ŋ/ (sing). Spelling does not always match sound."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word has the same vowel sound as \"seat\": sit, key, set or sat?",
+          "steps": [
+            "\"Seat\" has the long vowel /iː/.",
+            "\"Key\" also has /iː/; sit, set and sat have short vowels."
+          ],
+          "answer": "key"
+        },
+        "key_points": [
+          "20 vowels, 24 consonants.",
+          "Long vs short vowels matter.",
+          "Spelling ≠ sound."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word has the /ɪ/ sound?",
+          "options": [
+            "shop",
+            "ship",
+            "sheep",
+            "shape"
+          ],
+          "answer": 1,
+          "hint": "Short i.",
+          "explain": "ship."
+        },
+        {
+          "q": "Which word has a diphthong?",
+          "options": [
+            "boy",
+            "bed",
+            "cat",
+            "sit"
+          ],
+          "answer": 0,
+          "hint": "Glide.",
+          "explain": "boy."
+        },
+        {
+          "q": "The \"th\" in \"think\" is…",
+          "options": [
+            "/ð/",
+            "/t/",
+            "/f/",
+            "/θ/"
+          ],
+          "answer": 3,
+          "hint": "Voiceless.",
+          "explain": "/θ/."
+        },
+        {
+          "q": "Which word contains /ʃ/?",
+          "options": [
+            "jump",
+            "sing",
+            "shoe",
+            "chair"
+          ],
+          "answer": 2,
+          "hint": "Sh.",
+          "explain": "shoe."
+        },
+        {
+          "q": "The final sound in \"sing\" is…",
+          "options": [
+            "/m/",
+            "/ŋ/",
+            "/n/",
+            "/g/"
+          ],
+          "answer": 1,
+          "hint": "Velar nasal.",
+          "explain": "/ŋ/."
+        }
+      ]
+    },
+    {
+      "code": "word-stress-and-intonation",
+      "title": "Word stress and intonation",
+      "summary": "Place stress on the correct syllable and use rising and falling intonation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Stress is the extra force on a syllable; intonation is the rise and fall of the voice.",
+        "sections": [
+          {
+            "heading": "Word stress",
+            "body": [
+              "Two-syllable nouns often stress the first syllable (PREsent, REcord) while verbs stress the second (preSENT, reCORD). Suffixes like -tion stress the syllable before (eduCAtion)."
+            ]
+          },
+          {
+            "heading": "Intonation",
+            "body": [
+              "Falling tune for statements, commands and wh-questions (\"Where are you going?\"). Rising tune for yes/no questions (\"Are you coming?\")."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is the stress in \"photography\"?",
+          "steps": [
+            "Words ending in -graphy stress the syllable before.",
+            "pho-TO-gra-phy."
+          ],
+          "answer": "pho-TOG-ra-phy (second syllable)"
+        },
+        "key_points": [
+          "Nouns: first syllable; verbs: second.",
+          "-tion: stress before it.",
+          "Yes/no questions rise."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"REcord\" (first syllable stressed) is a…",
+          "options": [
+            "adverb",
+            "preposition",
+            "noun",
+            "verb"
+          ],
+          "answer": 2,
+          "hint": "Noun pattern.",
+          "explain": "Noun."
+        },
+        {
+          "q": "Stress in \"education\" falls on…",
+          "options": [
+            "tion",
+            "ca",
+            "e",
+            "du"
+          ],
+          "answer": 1,
+          "hint": "Before -tion.",
+          "explain": "ca."
+        },
+        {
+          "q": "A yes/no question usually has a…",
+          "options": [
+            "rising tune",
+            "falling tune",
+            "flat tune",
+            "no tune"
+          ],
+          "answer": 0,
+          "hint": "Rise.",
+          "explain": "Rising tune."
+        },
+        {
+          "q": "\"What is your name?\" usually has a…",
+          "options": [
+            "rising tune",
+            "no stress",
+            "whisper",
+            "falling tune"
+          ],
+          "answer": 3,
+          "hint": "Wh-question.",
+          "explain": "Falling tune."
+        },
+        {
+          "q": "Stress in \"obJECT\" (verb) is on the…",
+          "options": [
+            "third syllable",
+            "no syllable",
+            "second syllable",
+            "first syllable"
+          ],
+          "answer": 2,
+          "hint": "Verb pattern.",
+          "explain": "Second."
+        }
+      ]
+    },
+    {
+      "code": "listening-and-note-making",
+      "title": "Listening and note-making",
+      "summary": "Listen actively and make clear, organised notes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Good listeners and note-makers capture key ideas quickly.",
+        "sections": [
+          {
+            "heading": "Listening",
+            "body": [
+              "Prepare, concentrate, listen for signposts (\"firstly\", \"the main point is\", \"in conclusion\"), and ask questions afterwards."
+            ]
+          },
+          {
+            "heading": "Note-making",
+            "body": [
+              "Use headings, numbered points, abbreviations (e.g., i.e., govt, &) and keywords instead of full sentences. Review notes soon after. Summaries use your own words."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Make a note from: \"The main causes of flooding in Lagos are blocked drains, heavy rainfall and building on waterways.\"",
+          "steps": [
+            "Pick the heading and key points.",
+            "Use a list."
+          ],
+          "answer": "Causes of Lagos flooding: 1. blocked drains 2. heavy rain 3. building on waterways"
+        },
+        "key_points": [
+          "Listen for signposts.",
+          "Use headings and points.",
+          "Abbreviate wisely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"In conclusion\" signals…",
+          "options": [
+            "a question",
+            "the end",
+            "a new example",
+            "a contrast"
+          ],
+          "answer": 1,
+          "hint": "Signpost.",
+          "explain": "The end."
+        },
+        {
+          "q": "Notes should use…",
+          "options": [
+            "keywords",
+            "every word spoken",
+            "long paragraphs",
+            "no headings"
+          ],
+          "answer": 0,
+          "hint": "Brief.",
+          "explain": "Keywords."
+        },
+        {
+          "q": "\"e.g.\" means…",
+          "options": [
+            "that is",
+            "and so on",
+            "note well",
+            "for example"
+          ],
+          "answer": 3,
+          "hint": "Example.",
+          "explain": "For example."
+        },
+        {
+          "q": "Active listening includes…",
+          "options": [
+            "sleeping",
+            "interrupting",
+            "concentrating",
+            "chatting"
+          ],
+          "answer": 2,
+          "hint": "Focus.",
+          "explain": "Concentrating."
+        },
+        {
+          "q": "\"i.e.\" means…",
+          "options": [
+            "please see",
+            "that is",
+            "for example",
+            "and so on"
+          ],
+          "answer": 1,
+          "hint": "Id est.",
+          "explain": "That is."
+        }
+      ]
     }
   ]
 }

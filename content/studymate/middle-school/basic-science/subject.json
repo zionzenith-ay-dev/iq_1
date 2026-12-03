@@ -729,6 +729,1672 @@
           "explain": "Using the jar again for another job is reusing."
         }
       ]
+    },
+    {
+      "code": "classification-of-living-things",
+      "title": "Classification of living things",
+      "summary": "Group living things into kingdoms and use simple keys to identify them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Scientists classify living things into groups by shared features so they are easier to study.",
+        "sections": [
+          {
+            "heading": "Kingdoms",
+            "body": [
+              "Animals, plants, fungi, protists and bacteria. Animals are vertebrates (fish, amphibians, reptiles, birds, mammals) or invertebrates (insects, worms, spiders)."
+            ]
+          },
+          {
+            "heading": "Keys",
+            "body": [
+              "A dichotomous key asks yes/no questions (\"Has it got legs?\") to identify an organism step by step."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bat flies but has fur and feeds its young on milk. Which group is it in?",
+          "steps": [
+            "Fur and milk are features of mammals.",
+            "Flying does not make it a bird."
+          ],
+          "answer": "Mammal"
+        },
+        "key_points": [
+          "Five kingdoms.",
+          "Vertebrates have backbones.",
+          "Keys use yes/no questions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An animal with a backbone is a…",
+          "options": [
+            "invertebrate",
+            "fungus",
+            "protist",
+            "vertebrate"
+          ],
+          "answer": 3,
+          "hint": "Backbone.",
+          "explain": "Vertebrate."
+        },
+        {
+          "q": "Mushrooms belong to the…",
+          "options": [
+            "animals",
+            "bacteria",
+            "fungi",
+            "plants"
+          ],
+          "answer": 2,
+          "hint": "No chlorophyll.",
+          "explain": "Fungi."
+        },
+        {
+          "q": "Which is an amphibian?",
+          "options": [
+            "shark",
+            "frog",
+            "lizard",
+            "eagle"
+          ],
+          "answer": 1,
+          "hint": "Water and land.",
+          "explain": "Frog."
+        },
+        {
+          "q": "Insects have how many legs?",
+          "options": [
+            "6",
+            "8",
+            "4",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "Three pairs.",
+          "explain": "6."
+        },
+        {
+          "q": "A whale is a…",
+          "options": [
+            "fish",
+            "reptile",
+            "amphibian",
+            "mammal"
+          ],
+          "answer": 3,
+          "hint": "Breathes air, milk.",
+          "explain": "Mammal."
+        }
+      ]
+    },
+    {
+      "code": "reproduction-in-plants-and-animals",
+      "title": "Reproduction in plants and animals",
+      "summary": "Describe sexual and asexual reproduction, pollination and the life cycles of animals.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Reproduction is how living things produce new individuals of their kind.",
+        "sections": [
+          {
+            "heading": "Plants",
+            "body": [
+              "Flowers are reproductive organs. Pollination moves pollen from anther to stigma (by insects or wind); fertilisation forms seeds; seeds are dispersed by wind, water, animals or explosion. Some plants reproduce asexually by stems, tubers or suckers (yam, cassava, plantain)."
+            ]
+          },
+          {
+            "heading": "Animals",
+            "body": [
+              "Sexual reproduction joins sperm and egg. Some animals lay eggs (birds, fish); mammals give birth to live young. Insects like butterflies go through metamorphosis: egg, larva, pupa, adult."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is cassava usually grown by farmers?",
+          "steps": [
+            "Farmers plant pieces of stem.",
+            "This is asexual (vegetative) reproduction."
+          ],
+          "answer": "From stem cuttings — vegetative propagation"
+        },
+        "key_points": [
+          "Pollination moves pollen to the stigma.",
+          "Seeds are dispersed in many ways.",
+          "Metamorphosis: egg, larva, pupa, adult."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The male part of a flower that makes pollen is the…",
+          "options": [
+            "ovary",
+            "petal",
+            "anther",
+            "stigma"
+          ],
+          "answer": 2,
+          "hint": "Stamen top.",
+          "explain": "Anther."
+        },
+        {
+          "q": "Moving pollen to the stigma is…",
+          "options": [
+            "photosynthesis",
+            "pollination",
+            "germination",
+            "dispersal"
+          ],
+          "answer": 1,
+          "hint": "Before fertilisation.",
+          "explain": "Pollination."
+        },
+        {
+          "q": "Yam is propagated using…",
+          "options": [
+            "tubers",
+            "seeds only",
+            "spores",
+            "leaves"
+          ],
+          "answer": 0,
+          "hint": "Setts.",
+          "explain": "Tubers."
+        },
+        {
+          "q": "The stage between larva and adult butterfly is the…",
+          "options": [
+            "egg",
+            "nymph",
+            "tadpole",
+            "pupa"
+          ],
+          "answer": 3,
+          "hint": "Chrysalis.",
+          "explain": "Pupa."
+        },
+        {
+          "q": "Seeds with wings are dispersed by…",
+          "options": [
+            "explosion",
+            "animals",
+            "wind",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "Fly away.",
+          "explain": "Wind."
+        }
+      ]
+    },
+    {
+      "code": "photosynthesis-and-plant-nutrition",
+      "title": "Photosynthesis and plant nutrition",
+      "summary": "Explain how green plants make food and what they need to grow.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Green plants make their own food by photosynthesis, using light energy.",
+        "sections": [
+          {
+            "heading": "The process",
+            "body": [
+              "Carbon dioxide + water → glucose + oxygen, using light energy trapped by chlorophyll in the leaves."
+            ]
+          },
+          {
+            "heading": "What plants need",
+            "body": [
+              "Light, water, carbon dioxide, chlorophyll, suitable temperature, and mineral salts from the soil (nitrogen, phosphorus, potassium). Starch in a leaf turns iodine blue-black."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do plants kept in the dark turn yellow and weak?",
+          "steps": [
+            "Without light, photosynthesis stops.",
+            "The plant cannot make food or chlorophyll."
+          ],
+          "answer": "No light means no photosynthesis, so no food and little chlorophyll"
+        },
+        "key_points": [
+          "Photosynthesis needs light, CO₂, water and chlorophyll.",
+          "It produces glucose and oxygen.",
+          "Test a leaf for starch with iodine."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The green pigment in leaves is…",
+          "options": [
+            "starch",
+            "glucose",
+            "chlorophyll",
+            "haemoglobin"
+          ],
+          "answer": 2,
+          "hint": "Traps light.",
+          "explain": "Chlorophyll."
+        },
+        {
+          "q": "A gas given out in photosynthesis is…",
+          "options": [
+            "methane",
+            "oxygen",
+            "carbon dioxide",
+            "nitrogen"
+          ],
+          "answer": 1,
+          "hint": "By-product.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "Plants take in carbon dioxide through…",
+          "options": [
+            "stomata",
+            "roots",
+            "flowers",
+            "bark"
+          ],
+          "answer": 0,
+          "hint": "Leaf pores.",
+          "explain": "Stomata."
+        },
+        {
+          "q": "Iodine turns blue-black with…",
+          "options": [
+            "glucose",
+            "water",
+            "oxygen",
+            "starch"
+          ],
+          "answer": 3,
+          "hint": "Food test.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Which mineral helps leaves grow green?",
+          "options": [
+            "sodium",
+            "helium",
+            "nitrogen",
+            "iron only"
+          ],
+          "answer": 2,
+          "hint": "N in NPK.",
+          "explain": "Nitrogen."
+        }
+      ]
+    },
+    {
+      "code": "growth-and-development",
+      "title": "Growth and development",
+      "summary": "Describe human growth stages and the changes of puberty, and how to stay healthy through them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Humans grow through stages: infancy, childhood, adolescence and adulthood. Puberty is the time the body becomes able to reproduce.",
+        "sections": [
+          {
+            "heading": "Puberty",
+            "body": [
+              "Usually between about 9 and 16. Both: growth spurt, body hair, sweat and spots. Girls: breasts develop, periods (menstruation) begin. Boys: voice deepens, shoulders broaden."
+            ]
+          },
+          {
+            "heading": "Healthy adolescence",
+            "body": [
+              "Personal hygiene, balanced diet, exercise, enough sleep, respect for self and others, and talking to trusted adults about questions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why should adolescents bathe daily and use deodorant if possible?",
+          "steps": [
+            "Puberty increases sweat glands activity.",
+            "Bacteria on sweat cause body odour."
+          ],
+          "answer": "Puberty makes them sweat more, and washing prevents odour and infection"
+        },
+        "key_points": [
+          "Puberty usually starts around 9–16.",
+          "Hormones cause body changes.",
+          "Hygiene and trusted adults help."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The stage between childhood and adulthood is…",
+          "options": [
+            "old age",
+            "birth",
+            "adolescence",
+            "infancy"
+          ],
+          "answer": 2,
+          "hint": "Teenage years.",
+          "explain": "Adolescence."
+        },
+        {
+          "q": "A change of puberty in boys is…",
+          "options": [
+            "baby teeth",
+            "a deeper voice",
+            "losing teeth",
+            "shrinking"
+          ],
+          "answer": 1,
+          "hint": "Larynx grows.",
+          "explain": "Deeper voice."
+        },
+        {
+          "q": "Menstruation is a sign of puberty in…",
+          "options": [
+            "girls",
+            "boys",
+            "babies",
+            "everyone at 5"
+          ],
+          "answer": 0,
+          "hint": "Periods.",
+          "explain": "Girls."
+        },
+        {
+          "q": "Chemicals that cause puberty changes are…",
+          "options": [
+            "vitamins",
+            "enzymes only",
+            "minerals",
+            "hormones"
+          ],
+          "answer": 3,
+          "hint": "Messengers.",
+          "explain": "Hormones."
+        },
+        {
+          "q": "A good way to handle questions about body changes is to…",
+          "options": [
+            "ask strangers online",
+            "ignore your health",
+            "talk to a trusted adult",
+            "keep them secret"
+          ],
+          "answer": 2,
+          "hint": "Safe help.",
+          "explain": "Trusted adult."
+        }
+      ]
+    },
+    {
+      "code": "diseases-and-their-prevention",
+      "title": "Diseases and their prevention",
+      "summary": "Identify causes, signs and prevention of common diseases such as malaria, cholera and tuberculosis.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Diseases can be caused by germs (pathogens) such as viruses, bacteria, fungi and parasites, or by poor diet and lifestyle.",
+        "sections": [
+          {
+            "heading": "Common diseases",
+            "body": [
+              "Malaria (parasite spread by Anopheles mosquitoes), cholera and typhoid (dirty water and food), tuberculosis (bacteria in coughs), measles and polio (viruses), ringworm (fungus)."
+            ]
+          },
+          {
+            "heading": "Prevention",
+            "body": [
+              "Sleep under treated nets, clear stagnant water, boil drinking water, wash hands, get vaccinated, cover coughs, and keep surroundings clean."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does sleeping under a treated net prevent malaria?",
+          "steps": [
+            "Malaria parasites are passed by mosquito bites.",
+            "The net and insecticide stop mosquitoes biting at night."
+          ],
+          "answer": "It stops infected mosquitoes biting you"
+        },
+        "key_points": [
+          "Pathogens: viruses, bacteria, fungi, parasites.",
+          "Mosquitoes spread malaria.",
+          "Vaccines, clean water and hygiene prevent disease."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Malaria is spread by…",
+          "options": [
+            "coughing",
+            "female Anopheles mosquitoes",
+            "houseflies",
+            "dirty water"
+          ],
+          "answer": 1,
+          "hint": "Vector.",
+          "explain": "Anopheles mosquitoes."
+        },
+        {
+          "q": "Cholera is spread mainly through…",
+          "options": [
+            "contaminated water",
+            "mosquitoes",
+            "sunlight",
+            "books"
+          ],
+          "answer": 0,
+          "hint": "Water-borne.",
+          "explain": "Dirty water."
+        },
+        {
+          "q": "Polio is prevented by…",
+          "options": [
+            "antibiotics only",
+            "nets",
+            "boiling food",
+            "vaccination"
+          ],
+          "answer": 3,
+          "hint": "Immunisation.",
+          "explain": "Vaccination."
+        },
+        {
+          "q": "Tuberculosis mainly affects the…",
+          "options": [
+            "bones only",
+            "teeth",
+            "lungs",
+            "eyes"
+          ],
+          "answer": 2,
+          "hint": "Coughing.",
+          "explain": "Lungs."
+        },
+        {
+          "q": "Clearing stagnant water helps prevent…",
+          "options": [
+            "goitre",
+            "malaria",
+            "ringworm",
+            "scurvy"
+          ],
+          "answer": 1,
+          "hint": "Mosquito breeding.",
+          "explain": "Malaria."
+        }
+      ]
+    },
+    {
+      "code": "first-aid",
+      "title": "First aid",
+      "summary": "Give basic first aid for cuts, burns, nosebleeds, fainting and choking, and know when to call for help.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "First aid is the immediate help given to an injured or sick person before medical help arrives.",
+        "sections": [
+          {
+            "heading": "Aims and the first aid box",
+            "body": [
+              "Preserve life, prevent the condition getting worse, and help recovery. A first aid box has gloves, plasters, bandages, gauze, antiseptic, scissors and a clean cloth."
+            ]
+          },
+          {
+            "heading": "Common cases",
+            "body": [
+              "Cuts: press with a clean cloth. Burns: cool under running water for 10 minutes (no oil, no toothpaste). Nosebleed: sit forward, pinch the soft part of the nose. Fainting: lay down, raise legs. Always call an adult or emergency services for serious injuries."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A classmate burns their hand on a hot pot. What should you do first?",
+          "steps": [
+            "Heat keeps damaging the skin.",
+            "Cool it under cool running water for about 10 minutes and call an adult."
+          ],
+          "answer": "Cool the burn under running water and get an adult"
+        },
+        "key_points": [
+          "Preserve life, prevent worsening, promote recovery.",
+          "Cool burns with water — never oil.",
+          "Lean forward for a nosebleed."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A burn should be cooled with…",
+          "options": [
+            "sand",
+            "cool running water",
+            "palm oil",
+            "toothpaste"
+          ],
+          "answer": 1,
+          "hint": "Water.",
+          "explain": "Cool water."
+        },
+        {
+          "q": "For a nosebleed, the person should…",
+          "options": [
+            "lean forward and pinch the nose",
+            "lie flat on their back",
+            "tilt the head back",
+            "blow hard"
+          ],
+          "answer": 0,
+          "hint": "Avoid swallowing blood.",
+          "explain": "Lean forward."
+        },
+        {
+          "q": "A bleeding cut should be…",
+          "options": [
+            "left open in dirt",
+            "rubbed with salt",
+            "covered with leaves",
+            "pressed with a clean cloth"
+          ],
+          "answer": 3,
+          "hint": "Pressure.",
+          "explain": "Pressed."
+        },
+        {
+          "q": "The first aider should wear gloves to…",
+          "options": [
+            "keep warm",
+            "hide their hands",
+            "avoid infection",
+            "look smart"
+          ],
+          "answer": 2,
+          "hint": "Protection.",
+          "explain": "Avoid infection."
+        },
+        {
+          "q": "Someone who fainted should be laid down with…",
+          "options": [
+            "face down in water",
+            "legs raised",
+            "head raised high",
+            "arms tied"
+          ],
+          "answer": 1,
+          "hint": "Blood to the brain.",
+          "explain": "Legs raised."
+        }
+      ]
+    },
+    {
+      "code": "elements-compounds-and-mixtures",
+      "title": "Elements, compounds and mixtures",
+      "summary": "Tell the difference between elements, compounds and mixtures and write simple symbols.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "All matter is made of atoms. Elements contain one kind of atom; compounds have elements chemically joined; mixtures are not chemically joined.",
+        "sections": [
+          {
+            "heading": "Elements and compounds",
+            "body": [
+              "Elements: oxygen (O), carbon (C), iron (Fe), sodium (Na). Compounds have fixed composition: water (H₂O), carbon dioxide (CO₂), common salt (NaCl)."
+            ]
+          },
+          {
+            "heading": "Mixtures",
+            "body": [
+              "Air, sea water, soil and garri with water are mixtures: parts keep their properties and can be separated physically."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is salt water an element, compound or mixture?",
+          "steps": [
+            "Salt and water are not chemically joined.",
+            "They can be separated by evaporation."
+          ],
+          "answer": "A mixture"
+        },
+        "key_points": [
+          "Element: one kind of atom.",
+          "Compound: elements chemically joined.",
+          "Mixture: physically combined, easily separated."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The symbol for iron is…",
+          "options": [
+            "Ir",
+            "I",
+            "F",
+            "Fe"
+          ],
+          "answer": 3,
+          "hint": "Latin ferrum.",
+          "explain": "Fe."
+        },
+        {
+          "q": "Water (H₂O) is a…",
+          "options": [
+            "mixture",
+            "metal",
+            "compound",
+            "element"
+          ],
+          "answer": 2,
+          "hint": "Chemically joined.",
+          "explain": "Compound."
+        },
+        {
+          "q": "Air is a…",
+          "options": [
+            "metal",
+            "mixture",
+            "element",
+            "compound"
+          ],
+          "answer": 1,
+          "hint": "Gases mixed.",
+          "explain": "Mixture."
+        },
+        {
+          "q": "Which is an element?",
+          "options": [
+            "oxygen",
+            "salt",
+            "water",
+            "sugar"
+          ],
+          "answer": 0,
+          "hint": "One atom type.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "The symbol Na stands for…",
+          "options": [
+            "nitrogen",
+            "neon",
+            "nickel",
+            "sodium"
+          ],
+          "answer": 3,
+          "hint": "Natrium.",
+          "explain": "Sodium."
+        }
+      ]
+    },
+    {
+      "code": "separation-of-mixtures",
+      "title": "Separation of mixtures",
+      "summary": "Separate mixtures by filtration, evaporation, decantation, distillation, sieving and magnetism.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Mixtures can be separated by physical methods that use differences in their properties.",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "Sieving (sand and stones), filtration (sand from water), decantation (pouring off a liquid), evaporation (salt from salt water), distillation (pure water from salt water), magnetism (iron filings), winnowing (chaff from grain)."
+            ]
+          },
+          {
+            "heading": "Everyday examples",
+            "body": [
+              "Sieving garri, winnowing rice, filtering water through cloth, and chromatography to separate ink colours."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How would you get salt back from salt water?",
+          "steps": [
+            "Salt is dissolved in water.",
+            "Heat the solution so the water evaporates, leaving salt."
+          ],
+          "answer": "Evaporation"
+        },
+        "key_points": [
+          "Filter insoluble solids.",
+          "Evaporate to recover dissolved solids.",
+          "Use magnets for iron."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Separating chaff from grain by wind is…",
+          "options": [
+            "distillation",
+            "magnetism",
+            "winnowing",
+            "filtration"
+          ],
+          "answer": 2,
+          "hint": "Tossing.",
+          "explain": "Winnowing."
+        },
+        {
+          "q": "Iron filings and sand are separated by…",
+          "options": [
+            "sieving water",
+            "a magnet",
+            "evaporation",
+            "distillation"
+          ],
+          "answer": 1,
+          "hint": "Iron is magnetic.",
+          "explain": "Magnet."
+        },
+        {
+          "q": "Sand is removed from water by…",
+          "options": [
+            "filtration",
+            "evaporation",
+            "magnetism",
+            "winnowing"
+          ],
+          "answer": 0,
+          "hint": "Filter paper.",
+          "explain": "Filtration."
+        },
+        {
+          "q": "Pure water from sea water is obtained by…",
+          "options": [
+            "sieving",
+            "decantation only",
+            "magnetism",
+            "distillation"
+          ],
+          "answer": 3,
+          "hint": "Boil and condense.",
+          "explain": "Distillation."
+        },
+        {
+          "q": "Separating the colours in ink uses…",
+          "options": [
+            "sieving",
+            "magnetism",
+            "chromatography",
+            "winnowing"
+          ],
+          "answer": 2,
+          "hint": "Paper and solvent.",
+          "explain": "Chromatography."
+        }
+      ]
+    },
+    {
+      "code": "acids-bases-and-salts",
+      "title": "Acids, bases and salts",
+      "summary": "Identify acids and bases with indicators, use the pH scale and describe neutralisation.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Acids taste sour and bases feel soapy. Indicators change colour to show which is which.",
+        "sections": [
+          {
+            "heading": "Indicators and pH",
+            "body": [
+              "Litmus: acids turn blue litmus red; bases turn red litmus blue. pH scale 0–14: below 7 acidic, 7 neutral, above 7 alkaline."
+            ]
+          },
+          {
+            "heading": "Neutralisation",
+            "body": [
+              "Acid + base → salt + water. Uses: antacids for indigestion, lime on acidic soil, baking soda on bee stings."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A soil has pH 5. What could a farmer add, and why?",
+          "steps": [
+            "pH 5 is acidic.",
+            "Lime is a base and neutralises acid."
+          ],
+          "answer": "Lime, to neutralise the acid soil"
+        },
+        "key_points": [
+          "Acids: pH below 7; bases: above 7.",
+          "Acids turn blue litmus red.",
+          "Acid + base → salt + water."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Lemon juice is…",
+          "options": [
+            "a salt",
+            "acidic",
+            "alkaline",
+            "neutral"
+          ],
+          "answer": 1,
+          "hint": "Sour.",
+          "explain": "Acidic."
+        },
+        {
+          "q": "pH 7 is…",
+          "options": [
+            "neutral",
+            "acidic",
+            "alkaline",
+            "very acidic"
+          ],
+          "answer": 0,
+          "hint": "Middle.",
+          "explain": "Neutral."
+        },
+        {
+          "q": "A base turns red litmus…",
+          "options": [
+            "red",
+            "green",
+            "white",
+            "blue"
+          ],
+          "answer": 3,
+          "hint": "Indicator.",
+          "explain": "Blue."
+        },
+        {
+          "q": "Acid + base gives salt and…",
+          "options": [
+            "hydrogen only",
+            "acid",
+            "water",
+            "oxygen"
+          ],
+          "answer": 2,
+          "hint": "Neutralisation.",
+          "explain": "Water."
+        },
+        {
+          "q": "Indigestion tablets (antacids) are…",
+          "options": [
+            "neutral water",
+            "bases",
+            "acids",
+            "salts only"
+          ],
+          "answer": 1,
+          "hint": "Neutralise stomach acid.",
+          "explain": "Bases."
+        }
+      ]
+    },
+    {
+      "code": "physical-and-chemical-changes",
+      "title": "Physical and chemical changes",
+      "summary": "Distinguish reversible physical changes from chemical changes that make new substances.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Matter can change. Some changes are easy to reverse; others produce new substances.",
+        "sections": [
+          {
+            "heading": "Physical changes",
+            "body": [
+              "No new substance forms; usually reversible: melting ice, dissolving sugar, cutting paper, boiling water."
+            ]
+          },
+          {
+            "heading": "Chemical changes",
+            "body": [
+              "New substances form; usually irreversible: burning wood, rusting iron, cooking an egg, souring of milk. Signs: gas, colour change, heat or light."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is rusting a physical or chemical change?",
+          "steps": [
+            "Iron reacts with oxygen and water.",
+            "A new substance (rust) forms and is hard to reverse."
+          ],
+          "answer": "Chemical change"
+        },
+        "key_points": [
+          "Physical: no new substance.",
+          "Chemical: new substance forms.",
+          "Signs: gas, colour change, heat, light."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Melting candle wax is a…",
+          "options": [
+            "biological change",
+            "physical change",
+            "chemical change",
+            "nuclear change"
+          ],
+          "answer": 1,
+          "hint": "Reversible.",
+          "explain": "Physical."
+        },
+        {
+          "q": "Burning firewood is a…",
+          "options": [
+            "chemical change",
+            "physical change",
+            "reversible change",
+            "mixture"
+          ],
+          "answer": 0,
+          "hint": "New substances.",
+          "explain": "Chemical."
+        },
+        {
+          "q": "Rust forms when iron reacts with water and…",
+          "options": [
+            "nitrogen",
+            "salt only",
+            "sand",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "Oxidation.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "A sign of a chemical change is…",
+          "options": [
+            "cutting",
+            "folding",
+            "a gas being given off",
+            "a change of shape only"
+          ],
+          "answer": 2,
+          "hint": "New substance.",
+          "explain": "Gas given off."
+        },
+        {
+          "q": "Dissolving sugar in tea is…",
+          "options": [
+            "burning",
+            "physical",
+            "chemical",
+            "irreversible"
+          ],
+          "answer": 1,
+          "hint": "Can evaporate back.",
+          "explain": "Physical."
+        }
+      ]
+    },
+    {
+      "code": "work-energy-and-power",
+      "title": "Work, energy and power",
+      "summary": "Calculate work done and power, and describe energy forms and conversions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Work is done when a force moves something. Energy is the ability to do work; power is how fast work is done.",
+        "sections": [
+          {
+            "heading": "Formulae",
+            "body": [
+              "Work = force × distance (joules). Power = work ÷ time (watts)."
+            ]
+          },
+          {
+            "heading": "Energy",
+            "body": [
+              "Forms: kinetic, potential, heat, light, sound, chemical, electrical. Energy changes form but is never destroyed: a torch changes chemical → electrical → light."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A boy pushes a box with 50 N for 4 m in 10 s. Find work and power.",
+          "steps": [
+            "Work = 50 × 4 = 200 J.",
+            "Power = 200 ÷ 10 = 20 W."
+          ],
+          "answer": "200 J and 20 W"
+        },
+        "key_points": [
+          "Work = force × distance.",
+          "Power = work ÷ time.",
+          "Energy is conserved."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The unit of work is the…",
+          "options": [
+            "metre",
+            "joule",
+            "watt",
+            "newton"
+          ],
+          "answer": 1,
+          "hint": "J.",
+          "explain": "Joule."
+        },
+        {
+          "q": "A 30 N force moves an object 5 m. Work done =",
+          "options": [
+            "150 J",
+            "6 J",
+            "35 J",
+            "25 J"
+          ],
+          "answer": 0,
+          "hint": "30 × 5.",
+          "explain": "150 J."
+        },
+        {
+          "q": "Power is measured in…",
+          "options": [
+            "joules",
+            "newtons",
+            "kilograms",
+            "watts"
+          ],
+          "answer": 3,
+          "hint": "W.",
+          "explain": "Watts."
+        },
+        {
+          "q": "A raised stone has…",
+          "options": [
+            "electrical energy",
+            "no energy",
+            "potential energy",
+            "sound energy"
+          ],
+          "answer": 2,
+          "hint": "Position.",
+          "explain": "Potential."
+        },
+        {
+          "q": "A generator changes chemical energy (fuel) mainly into…",
+          "options": [
+            "light only",
+            "electrical energy",
+            "nuclear energy",
+            "potential energy"
+          ],
+          "answer": 1,
+          "hint": "Electricity.",
+          "explain": "Electrical."
+        }
+      ]
+    },
+    {
+      "code": "heat-and-temperature",
+      "title": "Heat and temperature",
+      "summary": "Explain heat transfer by conduction, convection and radiation and measure temperature.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Heat is energy that flows from hotter to colder places. Temperature is how hot or cold something is.",
+        "sections": [
+          {
+            "heading": "Measuring temperature",
+            "body": [
+              "Thermometers measure in degrees Celsius (°C). Water freezes at 0°C and boils at 100°C. Normal body temperature is about 37°C."
+            ]
+          },
+          {
+            "heading": "Heat transfer",
+            "body": [
+              "Conduction through solids (metal spoon in hot soup), convection in liquids and gases (warm air rises), radiation through space (heat from the sun). Insulators like wood and plastic slow conduction."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do pot handles have wooden or plastic coverings?",
+          "steps": [
+            "Metal conducts heat well.",
+            "Wood and plastic are insulators."
+          ],
+          "answer": "Insulators stop heat reaching your hand"
+        },
+        "key_points": [
+          "Heat flows from hot to cold.",
+          "Conduction, convection, radiation.",
+          "Insulators slow heat transfer."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Heat from the sun reaches Earth by…",
+          "options": [
+            "radiation",
+            "conduction",
+            "convection",
+            "evaporation"
+          ],
+          "answer": 0,
+          "hint": "Through space.",
+          "explain": "Radiation."
+        },
+        {
+          "q": "Water boils at…",
+          "options": [
+            "0°C",
+            "37°C",
+            "50°C",
+            "100°C"
+          ],
+          "answer": 3,
+          "hint": "At sea level.",
+          "explain": "100°C."
+        },
+        {
+          "q": "A good conductor of heat is…",
+          "options": [
+            "plastic",
+            "wool",
+            "copper",
+            "wood"
+          ],
+          "answer": 2,
+          "hint": "Metal.",
+          "explain": "Copper."
+        },
+        {
+          "q": "Warm air rising in a room is…",
+          "options": [
+            "condensation",
+            "convection",
+            "conduction",
+            "radiation"
+          ],
+          "answer": 1,
+          "hint": "Currents.",
+          "explain": "Convection."
+        },
+        {
+          "q": "Normal body temperature is about…",
+          "options": [
+            "37°C",
+            "100°C",
+            "20°C",
+            "0°C"
+          ],
+          "answer": 0,
+          "hint": "Healthy.",
+          "explain": "37°C."
+        }
+      ]
+    },
+    {
+      "code": "light-and-mirrors",
+      "title": "Light and mirrors",
+      "summary": "Describe how light travels, reflection in plane mirrors, shadows and refraction.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Light travels in straight lines very fast. It reflects off surfaces and bends when it passes into a new material.",
+        "sections": [
+          {
+            "heading": "Shadows and reflection",
+            "body": [
+              "Opaque objects block light and form shadows. Plane mirrors reflect light: angle of incidence = angle of reflection. Images in a mirror are laterally inverted."
+            ]
+          },
+          {
+            "heading": "Refraction and colour",
+            "body": [
+              "Light bends (refracts) when it enters water or glass, so a stick looks bent. A prism splits white light into seven colours (ROYGBIV)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does AMBULANCE appear reversed on the front of the vehicle?",
+          "steps": [
+            "Drivers see it in their mirrors.",
+            "Mirrors reverse left and right, so it reads correctly."
+          ],
+          "answer": "So it reads correctly in a driver's mirror (lateral inversion)"
+        },
+        "key_points": [
+          "Light travels in straight lines.",
+          "Angle of incidence = angle of reflection.",
+          "Refraction bends light; a prism splits it."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A shadow forms because light…",
+          "options": [
+            "is slow",
+            "travels in straight lines",
+            "bends around objects",
+            "is a liquid"
+          ],
+          "answer": 1,
+          "hint": "Blocked.",
+          "explain": "Straight lines."
+        },
+        {
+          "q": "A mirror image is…",
+          "options": [
+            "laterally inverted",
+            "upside down",
+            "larger",
+            "coloured"
+          ],
+          "answer": 0,
+          "hint": "Left-right swap.",
+          "explain": "Laterally inverted."
+        },
+        {
+          "q": "A pencil looks bent in water because of…",
+          "options": [
+            "reflection",
+            "radiation",
+            "conduction",
+            "refraction"
+          ],
+          "answer": 3,
+          "hint": "Bending light.",
+          "explain": "Refraction."
+        },
+        {
+          "q": "White light split by a prism gives…",
+          "options": [
+            "2 colours",
+            "1 colour",
+            "7 colours",
+            "3 colours"
+          ],
+          "answer": 2,
+          "hint": "Rainbow.",
+          "explain": "7."
+        },
+        {
+          "q": "A material that lets no light through is…",
+          "options": [
+            "reflective",
+            "opaque",
+            "transparent",
+            "translucent"
+          ],
+          "answer": 1,
+          "hint": "Blocks light.",
+          "explain": "Opaque."
+        }
+      ]
+    },
+    {
+      "code": "sound-and-waves",
+      "title": "Sound and waves",
+      "summary": "Explain how sound is produced and travels, and describe echoes, pitch and loudness.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Sound is made by vibrations. It travels as waves through solids, liquids and gases, but not through a vacuum.",
+        "sections": [
+          {
+            "heading": "How sound travels",
+            "body": [
+              "Vibrations pass from particle to particle. Sound travels fastest in solids and slowest in gases (about 330 m/s in air). An echo is reflected sound."
+            ]
+          },
+          {
+            "heading": "Pitch and loudness",
+            "body": [
+              "Pitch depends on frequency: faster vibrations give a higher note. Loudness depends on amplitude: bigger vibrations are louder. Very loud sounds damage hearing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why can astronauts on the moon not hear each other without radios?",
+          "steps": [
+            "Sound needs particles to travel.",
+            "The moon has no air (a vacuum)."
+          ],
+          "answer": "Sound cannot travel through the vacuum of space"
+        },
+        "key_points": [
+          "Sound comes from vibrations.",
+          "It cannot travel in a vacuum.",
+          "Frequency → pitch; amplitude → loudness."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Sound is produced by…",
+          "options": [
+            "light",
+            "magnets",
+            "heat only",
+            "vibrations"
+          ],
+          "answer": 3,
+          "hint": "Shaking.",
+          "explain": "Vibrations."
+        },
+        {
+          "q": "Sound travels fastest through…",
+          "options": [
+            "gases",
+            "a vacuum",
+            "solids",
+            "liquids"
+          ],
+          "answer": 2,
+          "hint": "Close particles.",
+          "explain": "Solids."
+        },
+        {
+          "q": "A reflected sound is an…",
+          "options": [
+            "wave",
+            "echo",
+            "pitch",
+            "amplitude"
+          ],
+          "answer": 1,
+          "hint": "Bounces back.",
+          "explain": "Echo."
+        },
+        {
+          "q": "A higher pitch means a higher…",
+          "options": [
+            "frequency",
+            "amplitude",
+            "temperature",
+            "mass"
+          ],
+          "answer": 0,
+          "hint": "Vibrations per second.",
+          "explain": "Frequency."
+        },
+        {
+          "q": "Sound cannot travel through…",
+          "options": [
+            "water",
+            "steel",
+            "air",
+            "a vacuum"
+          ],
+          "answer": 3,
+          "hint": "No particles.",
+          "explain": "Vacuum."
+        }
+      ]
+    },
+    {
+      "code": "magnetism",
+      "title": "Magnetism",
+      "summary": "Describe magnets, magnetic fields, poles and uses of magnets and electromagnets.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Magnets attract iron, steel, nickel and cobalt. Every magnet has a north and a south pole.",
+        "sections": [
+          {
+            "heading": "Poles and fields",
+            "body": [
+              "Like poles repel; unlike poles attract. Magnetic field lines go from north to south. A freely hanging magnet points north–south, which is how a compass works."
+            ]
+          },
+          {
+            "heading": "Electromagnets and uses",
+            "body": [
+              "A coil of wire carrying current around an iron core makes an electromagnet that can be switched on and off. Uses: cranes in scrapyards, electric bells, loudspeakers, motors."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a compass needle point north?",
+          "steps": [
+            "The needle is a small magnet.",
+            "It lines up with Earth's magnetic field."
+          ],
+          "answer": "Its magnetic needle aligns with the Earth's magnetic field"
+        },
+        "key_points": [
+          "Like poles repel; unlike poles attract.",
+          "Magnetic materials: iron, steel, nickel, cobalt.",
+          "Electromagnets can be switched on and off."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two north poles will…",
+          "options": [
+            "melt",
+            "repel",
+            "attract",
+            "do nothing"
+          ],
+          "answer": 1,
+          "hint": "Like poles.",
+          "explain": "Repel."
+        },
+        {
+          "q": "Which material is magnetic?",
+          "options": [
+            "iron",
+            "copper",
+            "plastic",
+            "wood"
+          ],
+          "answer": 0,
+          "hint": "Ferrous.",
+          "explain": "Iron."
+        },
+        {
+          "q": "A compass uses a…",
+          "options": [
+            "battery only",
+            "thermometer",
+            "mirror",
+            "magnetic needle"
+          ],
+          "answer": 3,
+          "hint": "Points north.",
+          "explain": "Magnetic needle."
+        },
+        {
+          "q": "An electromagnet is made with a coil and…",
+          "options": [
+            "a glass rod",
+            "water",
+            "an iron core",
+            "a wooden core"
+          ],
+          "answer": 2,
+          "hint": "Concentrates the field.",
+          "explain": "Iron core."
+        },
+        {
+          "q": "A scrapyard crane uses an electromagnet because it…",
+          "options": [
+            "is cheap paper",
+            "can be switched off to drop metal",
+            "is never magnetic",
+            "is made of wood"
+          ],
+          "answer": 1,
+          "hint": "Control.",
+          "explain": "Can be switched off."
+        }
+      ]
+    },
+    {
+      "code": "weather-and-climate",
+      "title": "Weather and climate",
+      "summary": "Measure weather elements with instruments and describe Nigeria's climate zones.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Weather is the day-to-day state of the atmosphere; climate is the average weather of a place over many years.",
+        "sections": [
+          {
+            "heading": "Weather elements and instruments",
+            "body": [
+              "Temperature (thermometer), rainfall (rain gauge), wind direction (wind vane) and speed (anemometer), humidity (hygrometer), air pressure (barometer), sunshine (sunshine recorder)."
+            ]
+          },
+          {
+            "heading": "Nigeria's climate",
+            "body": [
+              "Tropical, with rainy and dry seasons. The south is wetter (rainforest); the north is drier (savanna and Sahel). The harmattan brings dry dusty air from the Sahara."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which instrument would a school weather station use to measure rainfall?",
+          "steps": [
+            "Rainfall is collected and measured in millimetres.",
+            "The rain gauge does this."
+          ],
+          "answer": "A rain gauge"
+        },
+        "key_points": [
+          "Weather: day to day; climate: long-term average.",
+          "Know each instrument.",
+          "South wetter, north drier."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Wind speed is measured with an…",
+          "options": [
+            "barometer",
+            "thermometer",
+            "hygrometer",
+            "anemometer"
+          ],
+          "answer": 3,
+          "hint": "Spinning cups.",
+          "explain": "Anemometer."
+        },
+        {
+          "q": "Air pressure is measured with a…",
+          "options": [
+            "wind vane",
+            "compass",
+            "barometer",
+            "rain gauge"
+          ],
+          "answer": 2,
+          "hint": "Pressure.",
+          "explain": "Barometer."
+        },
+        {
+          "q": "Climate is…",
+          "options": [
+            "the time of day",
+            "average weather over many years",
+            "today's weather",
+            "one rainstorm"
+          ],
+          "answer": 1,
+          "hint": "Long term.",
+          "explain": "Average over years."
+        },
+        {
+          "q": "Humidity is the amount of…",
+          "options": [
+            "water vapour in the air",
+            "dust in soil",
+            "heat in rocks",
+            "light in a day"
+          ],
+          "answer": 0,
+          "hint": "Moisture.",
+          "explain": "Water vapour."
+        },
+        {
+          "q": "The wettest part of Nigeria is the…",
+          "options": [
+            "far north",
+            "Sahel",
+            "Lake Chad area",
+            "south"
+          ],
+          "answer": 3,
+          "hint": "Rainforest.",
+          "explain": "South."
+        }
+      ]
+    },
+    {
+      "code": "habitats-and-adaptation",
+      "title": "Habitats and adaptation",
+      "summary": "Describe habitats and explain how living things are adapted to survive in them.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A habitat is the natural home of a living thing. Adaptations are features that help an organism survive there.",
+        "sections": [
+          {
+            "heading": "Habitats",
+            "body": [
+              "Terrestrial (forest, savanna, desert) and aquatic (fresh water, marine, mangrove swamps in the Niger Delta)."
+            ]
+          },
+          {
+            "heading": "Adaptations",
+            "body": [
+              "Fish have gills and streamlined bodies; camels store fat and have wide feet for sand; cacti have spines and thick stems to save water; mangroves have breathing roots in waterlogged mud."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is a fish adapted to living in water?",
+          "steps": [
+            "It must breathe and move in water.",
+            "Gills take oxygen from water; fins and a streamlined shape help swimming."
+          ],
+          "answer": "Gills for breathing, fins and a streamlined body for swimming"
+        },
+        "key_points": [
+          "A habitat is a natural home.",
+          "Adaptations help survival.",
+          "Aquatic and terrestrial habitats differ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A cactus stores water in its…",
+          "options": [
+            "flowers",
+            "thin leaves",
+            "roots only above ground",
+            "thick stem"
+          ],
+          "answer": 3,
+          "hint": "Desert plant.",
+          "explain": "Thick stem."
+        },
+        {
+          "q": "Fish breathe through…",
+          "options": [
+            "skin only",
+            "fins",
+            "gills",
+            "lungs"
+          ],
+          "answer": 2,
+          "hint": "Water breathing.",
+          "explain": "Gills."
+        },
+        {
+          "q": "Mangrove swamps are found in the…",
+          "options": [
+            "Sokoto desert",
+            "Niger Delta",
+            "Sahel",
+            "Jos Plateau"
+          ],
+          "answer": 1,
+          "hint": "Coastal.",
+          "explain": "Niger Delta."
+        },
+        {
+          "q": "A habitat in water is…",
+          "options": [
+            "aquatic",
+            "terrestrial",
+            "aerial",
+            "arid"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "Aquatic."
+        },
+        {
+          "q": "A camel's wide feet help it to…",
+          "options": [
+            "swim",
+            "climb trees",
+            "dig wells",
+            "walk on sand"
+          ],
+          "answer": 3,
+          "hint": "Spread weight.",
+          "explain": "Walk on sand."
+        }
+      ]
     }
   ]
 }

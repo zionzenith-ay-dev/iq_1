@@ -925,6 +925,1476 @@
           "explain": "Cost = 900 + 100 = ₦1,000."
         }
       ]
+    },
+    {
+      "code": "directed-numbers",
+      "title": "Directed numbers",
+      "summary": "Add, subtract, multiply and divide positive and negative numbers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Directed numbers have a sign: positive (+) above zero and negative (−) below zero, like temperatures or bank balances.",
+        "sections": [
+          {
+            "heading": "Adding and subtracting",
+            "body": [
+              "Use a number line. Adding a negative moves left: 5 + (−8) = −3. Subtracting a negative moves right: 2 − (−4) = 6."
+            ]
+          },
+          {
+            "heading": "Multiplying and dividing",
+            "body": [
+              "Same signs give a positive; different signs give a negative: (−3) × (−4) = 12, (−12) ÷ 3 = −4."
+            ]
+          }
+        ],
+        "example": {
+          "question": "The temperature is −4°C and rises by 9°C. What is the new temperature?",
+          "steps": [
+            "Start at −4 and move 9 to the right.",
+            "−4 + 9 = 5."
+          ],
+          "answer": "5°C"
+        },
+        "key_points": [
+          "Adding a negative = subtracting.",
+          "Subtracting a negative = adding.",
+          "Same signs: +; different signs: −."
+        ]
+      },
+      "practice": [
+        {
+          "q": "−7 + 3 =",
+          "options": [
+            "−4",
+            "4",
+            "−10",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "Move right 3.",
+          "explain": "−4."
+        },
+        {
+          "q": "5 − (−6) =",
+          "options": [
+            "−1",
+            "1",
+            "−11",
+            "11"
+          ],
+          "answer": 3,
+          "hint": "Minus a negative.",
+          "explain": "11."
+        },
+        {
+          "q": "(−5) × (−3) =",
+          "options": [
+            "8",
+            "−8",
+            "15",
+            "−15"
+          ],
+          "answer": 2,
+          "hint": "Same signs.",
+          "explain": "15."
+        },
+        {
+          "q": "(−24) ÷ 6 =",
+          "options": [
+            "18",
+            "−4",
+            "4",
+            "−18"
+          ],
+          "answer": 1,
+          "hint": "Different signs.",
+          "explain": "−4."
+        },
+        {
+          "q": "Which is smallest?",
+          "options": [
+            "−9",
+            "−2",
+            "0",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "Furthest left.",
+          "explain": "−9."
+        }
+      ]
+    },
+    {
+      "code": "indices-and-standard-form",
+      "title": "Indices and standard form",
+      "summary": "Use the laws of indices and write very large and very small numbers in standard form.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "An index (power) shows how many times a number is multiplied by itself: 2⁴ = 2 × 2 × 2 × 2 = 16.",
+        "sections": [
+          {
+            "heading": "Laws of indices",
+            "body": [
+              "aᵐ × aⁿ = aᵐ⁺ⁿ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ; (aᵐ)ⁿ = aᵐⁿ; a⁰ = 1."
+            ]
+          },
+          {
+            "heading": "Standard form",
+            "body": [
+              "A × 10ⁿ with 1 ≤ A < 10. 45 000 = 4.5 × 10⁴; 0.0032 = 3.2 × 10⁻³."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write 6 200 000 in standard form.",
+          "steps": [
+            "Place the point after the first digit: 6.2.",
+            "The point moved 6 places, so × 10⁶."
+          ],
+          "answer": "6.2 × 10⁶"
+        },
+        "key_points": [
+          "Multiply: add indices; divide: subtract.",
+          "Any number to the power 0 is 1.",
+          "Standard form: A × 10ⁿ, 1 ≤ A < 10."
+        ]
+      },
+      "practice": [
+        {
+          "q": "3² × 3³ =",
+          "options": [
+            "6⁵",
+            "3⁵",
+            "3⁶",
+            "9⁵"
+          ],
+          "answer": 1,
+          "hint": "Add indices.",
+          "explain": "3⁵."
+        },
+        {
+          "q": "7⁰ =",
+          "options": [
+            "1",
+            "0",
+            "7",
+            "70"
+          ],
+          "answer": 0,
+          "hint": "Zero index.",
+          "explain": "1."
+        },
+        {
+          "q": "(2³)² =",
+          "options": [
+            "2⁵",
+            "4⁶",
+            "2⁹",
+            "2⁶"
+          ],
+          "answer": 3,
+          "hint": "Multiply indices.",
+          "explain": "2⁶."
+        },
+        {
+          "q": "0.00041 in standard form:",
+          "options": [
+            "41 × 10⁻⁵",
+            "0.41 × 10⁻³",
+            "4.1 × 10⁻⁴",
+            "4.1 × 10⁴"
+          ],
+          "answer": 2,
+          "hint": "Move 4 places.",
+          "explain": "4.1 × 10⁻⁴."
+        },
+        {
+          "q": "5⁸ ÷ 5³ =",
+          "options": [
+            "5²⁴",
+            "5⁵",
+            "5¹¹",
+            "1⁵"
+          ],
+          "answer": 1,
+          "hint": "Subtract indices.",
+          "explain": "5⁵."
+        }
+      ]
+    },
+    {
+      "code": "approximation-and-significant-figures",
+      "title": "Approximation and significant figures",
+      "summary": "Round to decimal places and significant figures and estimate calculations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Approximating gives a value close to the exact one. It makes numbers easier to use and helps check answers.",
+        "sections": [
+          {
+            "heading": "Decimal places",
+            "body": [
+              "Round 3.476 to 2 d.p.: look at the third decimal (6), round up: 3.48."
+            ]
+          },
+          {
+            "heading": "Significant figures",
+            "body": [
+              "Count from the first non-zero digit. 0.004572 to 2 s.f. = 0.0046; 48 360 to 3 s.f. = 48 400."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Estimate 19.8 × 51.2 using 1 s.f.",
+          "steps": [
+            "19.8 ≈ 20 and 51.2 ≈ 50.",
+            "20 × 50 = 1 000."
+          ],
+          "answer": "About 1 000"
+        },
+        "key_points": [
+          "Look at the next digit: 5 or more rounds up.",
+          "Significant figures start at the first non-zero digit.",
+          "Estimate to check answers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "7.846 to 1 d.p.",
+          "options": [
+            "8",
+            "7.8",
+            "7.9",
+            "7.85"
+          ],
+          "answer": 1,
+          "hint": "Next digit 4.",
+          "explain": "7.8."
+        },
+        {
+          "q": "0.03709 to 2 s.f.",
+          "options": [
+            "0.037",
+            "0.04",
+            "0.0371",
+            "0.03"
+          ],
+          "answer": 0,
+          "hint": "First non-zero is 3.",
+          "explain": "0.037."
+        },
+        {
+          "q": "56 712 to 2 s.f.",
+          "options": [
+            "56 000",
+            "56 700",
+            "57",
+            "57 000"
+          ],
+          "answer": 3,
+          "hint": "Next digit 7.",
+          "explain": "57 000."
+        },
+        {
+          "q": "Estimate 312 ÷ 9.7",
+          "options": [
+            "about 300",
+            "about 0.3",
+            "about 30",
+            "about 3"
+          ],
+          "answer": 2,
+          "hint": "300 ÷ 10.",
+          "explain": "≈ 30."
+        },
+        {
+          "q": "2.995 to 2 d.p.",
+          "options": [
+            "2.90",
+            "3.00",
+            "2.99",
+            "3.0"
+          ],
+          "answer": 1,
+          "hint": "Rounds up through.",
+          "explain": "3.00."
+        }
+      ]
+    },
+    {
+      "code": "factors-multiples-lcm-and-hcf",
+      "title": "Factors, multiples, LCM and HCF",
+      "summary": "Find prime factors, the lowest common multiple and highest common factor.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Factors divide a number exactly; multiples are in its times table. Prime numbers have exactly two factors.",
+        "sections": [
+          {
+            "heading": "Prime factors",
+            "body": [
+              "Use a factor tree: 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5."
+            ]
+          },
+          {
+            "heading": "HCF and LCM",
+            "body": [
+              "HCF: product of common prime factors (lowest powers). LCM: product of all prime factors (highest powers). For 12 and 18: HCF = 6, LCM = 36."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two bells ring every 6 and 8 minutes. They ring together now. When next?",
+          "steps": [
+            "Find LCM of 6 and 8.",
+            "6 = 2 × 3, 8 = 2³, LCM = 2³ × 3 = 24."
+          ],
+          "answer": "In 24 minutes"
+        },
+        "key_points": [
+          "Primes have exactly two factors.",
+          "HCF uses common factors.",
+          "LCM finds when things coincide."
+        ]
+      },
+      "practice": [
+        {
+          "q": "HCF of 24 and 36:",
+          "options": [
+            "4",
+            "12",
+            "6",
+            "72"
+          ],
+          "answer": 1,
+          "hint": "Common factors.",
+          "explain": "12."
+        },
+        {
+          "q": "LCM of 4 and 10:",
+          "options": [
+            "20",
+            "40",
+            "2",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Smallest common multiple.",
+          "explain": "20."
+        },
+        {
+          "q": "Which is prime?",
+          "options": [
+            "27",
+            "21",
+            "39",
+            "29"
+          ],
+          "answer": 3,
+          "hint": "Only 1 and itself.",
+          "explain": "29."
+        },
+        {
+          "q": "84 as a product of primes:",
+          "options": [
+            "4 × 21",
+            "2³ × 7",
+            "2² × 3 × 7",
+            "2 × 42"
+          ],
+          "answer": 2,
+          "hint": "Factor tree.",
+          "explain": "2² × 3 × 7."
+        },
+        {
+          "q": "Which is a factor of 45?",
+          "options": [
+            "6",
+            "15",
+            "10",
+            "20"
+          ],
+          "answer": 1,
+          "hint": "Divides exactly.",
+          "explain": "15."
+        }
+      ]
+    },
+    {
+      "code": "simplifying-and-factorising-expressions",
+      "title": "Simplifying and factorising expressions",
+      "summary": "Collect like terms, expand brackets and factorise expressions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Algebraic expressions can be made simpler by collecting like terms and using brackets.",
+        "sections": [
+          {
+            "heading": "Collecting and expanding",
+            "body": [
+              "Like terms have the same letters: 3x + 5x − 2y = 8x − 2y. Expand: 4(2a − 3) = 8a − 12."
+            ]
+          },
+          {
+            "heading": "Factorising",
+            "body": [
+              "Take out the highest common factor: 6x + 9 = 3(2x + 3); x² + 5x = x(x + 5). Difference of two squares: a² − b² = (a − b)(a + b)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Factorise 12m − 8mn.",
+          "steps": [
+            "HCF of 12m and 8mn is 4m.",
+            "12m ÷ 4m = 3; 8mn ÷ 4m = 2n."
+          ],
+          "answer": "4m(3 − 2n)"
+        },
+        "key_points": [
+          "Only like terms can be added.",
+          "Expand by multiplying every term inside.",
+          "Factorise by taking out the HCF."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify 5a + 3b − 2a + b.",
+          "options": [
+            "7a + 4b",
+            "3a + 2b",
+            "8ab",
+            "3a + 4b"
+          ],
+          "answer": 3,
+          "hint": "Group like terms.",
+          "explain": "3a + 4b."
+        },
+        {
+          "q": "Expand 3(x + 7).",
+          "options": [
+            "x + 21",
+            "3x + 10",
+            "3x + 21",
+            "3x + 7"
+          ],
+          "answer": 2,
+          "hint": "Multiply both.",
+          "explain": "3x + 21."
+        },
+        {
+          "q": "Factorise 10y + 15.",
+          "options": [
+            "2(5y + 3)",
+            "5(2y + 3)",
+            "5(2y + 15)",
+            "10(y + 15)"
+          ],
+          "answer": 1,
+          "hint": "HCF 5.",
+          "explain": "5(2y + 3)."
+        },
+        {
+          "q": "Expand −2(4 − p).",
+          "options": [
+            "−8 + 2p",
+            "−8 − 2p",
+            "8 − 2p",
+            "−6p"
+          ],
+          "answer": 0,
+          "hint": "Signs.",
+          "explain": "−8 + 2p."
+        },
+        {
+          "q": "Factorise x² − 9.",
+          "options": [
+            "(x − 9)(x + 1)",
+            "x(x − 9)",
+            "(x − 3)²",
+            "(x − 3)(x + 3)"
+          ],
+          "answer": 3,
+          "hint": "Difference of squares.",
+          "explain": "(x − 3)(x + 3)."
+        }
+      ]
+    },
+    {
+      "code": "simultaneous-linear-equations",
+      "title": "Simultaneous linear equations",
+      "summary": "Solve pairs of linear equations by elimination and substitution.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Simultaneous equations are two equations with two unknowns that are both true at the same time.",
+        "sections": [
+          {
+            "heading": "Elimination",
+            "body": [
+              "x + y = 10 and x − y = 4. Add: 2x = 14, x = 7, then y = 3."
+            ]
+          },
+          {
+            "heading": "Substitution",
+            "body": [
+              "y = 2x and x + y = 9: substitute, x + 2x = 9, so x = 3 and y = 6."
+            ]
+          }
+        ],
+        "example": {
+          "question": "2 pens and 1 book cost ₦700; 1 pen and 1 book cost ₦500. Find the price of a pen.",
+          "steps": [
+            "Subtract the equations: (2p + b) − (p + b) = 700 − 500.",
+            "p = 200."
+          ],
+          "answer": "A pen costs ₦200 (and a book ₦300)"
+        },
+        "key_points": [
+          "Two equations, two unknowns.",
+          "Eliminate one letter by adding or subtracting.",
+          "Check in both equations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "x + y = 8, x − y = 2. x =",
+          "options": [
+            "4",
+            "5",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Add.",
+          "explain": "5."
+        },
+        {
+          "q": "y = 3x, x + y = 12. x =",
+          "options": [
+            "3",
+            "4",
+            "9",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Substitute.",
+          "explain": "4x = 12."
+        },
+        {
+          "q": "2a + b = 11, a + b = 7. a =",
+          "options": [
+            "3",
+            "7",
+            "11",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Subtract.",
+          "explain": "4."
+        },
+        {
+          "q": "x + y = 8, x − y = 2. y =",
+          "options": [
+            "2",
+            "6",
+            "3",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "8 − 5.",
+          "explain": "3."
+        },
+        {
+          "q": "To eliminate y from 3x + 2y = 12 and x − 2y = 4, you…",
+          "options": [
+            "square both",
+            "add the equations",
+            "subtract the equations",
+            "multiply by 0"
+          ],
+          "answer": 1,
+          "hint": "+2y and −2y.",
+          "explain": "Add."
+        }
+      ]
+    },
+    {
+      "code": "formulae-and-change-of-subject",
+      "title": "Formulae and change of subject",
+      "summary": "Substitute into formulae and rearrange a formula to make another letter the subject.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A formula links quantities, such as A = l × w. Changing the subject means rearranging to find a different letter.",
+        "sections": [
+          {
+            "heading": "Substitution",
+            "body": [
+              "If v = u + at with u = 5, a = 2, t = 3, then v = 5 + 6 = 11."
+            ]
+          },
+          {
+            "heading": "Changing the subject",
+            "body": [
+              "Do the same to both sides. Make t the subject of v = u + at: v − u = at, so t = (v − u)/a."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Make r the subject of C = 2πr.",
+          "steps": [
+            "Divide both sides by 2π.",
+            "r = C ÷ 2π."
+          ],
+          "answer": "r = C/(2π)"
+        },
+        "key_points": [
+          "Substitute values carefully with brackets.",
+          "Undo operations in reverse order.",
+          "Do the same to both sides."
+        ]
+      },
+      "practice": [
+        {
+          "q": "P = 2(l + w). l = 5, w = 3. P =",
+          "options": [
+            "10",
+            "30",
+            "16",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "2 × 8.",
+          "explain": "16."
+        },
+        {
+          "q": "Make x the subject: y = x + 7",
+          "options": [
+            "x = 7 − y",
+            "x = y − 7",
+            "x = y + 7",
+            "x = 7y"
+          ],
+          "answer": 1,
+          "hint": "Subtract 7.",
+          "explain": "x = y − 7."
+        },
+        {
+          "q": "Make w the subject: A = lw",
+          "options": [
+            "w = A/l",
+            "w = Al",
+            "w = l/A",
+            "w = A − l"
+          ],
+          "answer": 0,
+          "hint": "Divide by l.",
+          "explain": "w = A/l."
+        },
+        {
+          "q": "F = 9C/5 + 32. When C = 100, F =",
+          "options": [
+            "180",
+            "132",
+            "100",
+            "212"
+          ],
+          "answer": 3,
+          "hint": "180 + 32.",
+          "explain": "212."
+        },
+        {
+          "q": "Make u the subject: v = u + at",
+          "options": [
+            "u = at − v",
+            "u = v/at",
+            "u = v − at",
+            "u = v + at"
+          ],
+          "answer": 2,
+          "hint": "Subtract at.",
+          "explain": "u = v − at."
+        }
+      ]
+    },
+    {
+      "code": "graphs-of-linear-equations",
+      "title": "Graphs of linear equations",
+      "summary": "Plot points on the Cartesian plane and draw and read straight-line graphs.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The Cartesian plane has an x-axis (across) and a y-axis (up). Linear equations make straight-line graphs.",
+        "sections": [
+          {
+            "heading": "Coordinates",
+            "body": [
+              "A point (3, −2) is 3 right and 2 down from the origin (0, 0)."
+            ]
+          },
+          {
+            "heading": "Straight lines",
+            "body": [
+              "Make a table of values for y = 2x + 1: x = 0, 1, 2 gives y = 1, 3, 5. Plot and join. In y = mx + c, m is the gradient and c the y-intercept."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where does y = 3x − 6 cross the y-axis?",
+          "steps": [
+            "On the y-axis, x = 0.",
+            "y = 3(0) − 6 = −6."
+          ],
+          "answer": "At (0, −6)"
+        },
+        "key_points": [
+          "(x, y): across, then up.",
+          "Use a table of values.",
+          "y = mx + c: m gradient, c intercept."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The point (−2, 4) is…",
+          "options": [
+            "4 left, 2 up",
+            "2 left, 4 down",
+            "2 left, 4 up",
+            "2 right, 4 up"
+          ],
+          "answer": 2,
+          "hint": "x then y.",
+          "explain": "2 left, 4 up."
+        },
+        {
+          "q": "For y = 2x + 3, when x = 2, y =",
+          "options": [
+            "4",
+            "7",
+            "5",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "4 + 3.",
+          "explain": "7."
+        },
+        {
+          "q": "The gradient of y = 5x − 1 is…",
+          "options": [
+            "5",
+            "−1",
+            "1",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "m.",
+          "explain": "5."
+        },
+        {
+          "q": "The y-intercept of y = 4x + 9 is…",
+          "options": [
+            "4",
+            "−9",
+            "13",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "c.",
+          "explain": "9."
+        },
+        {
+          "q": "Which point lies on y = x + 1?",
+          "options": [
+            "(3, 2)",
+            "(0, 0)",
+            "(2, 3)",
+            "(2, 4)"
+          ],
+          "answer": 2,
+          "hint": "Check y = x + 1.",
+          "explain": "(2, 3)."
+        }
+      ]
+    },
+    {
+      "code": "angles-and-parallel-lines",
+      "title": "Angles and parallel lines",
+      "summary": "Use angle facts on straight lines, around a point and with parallel lines.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Angle facts let us find unknown angles without measuring.",
+        "sections": [
+          {
+            "heading": "Basic facts",
+            "body": [
+              "Angles on a straight line add to 180°; around a point to 360°; vertically opposite angles are equal."
+            ]
+          },
+          {
+            "heading": "Parallel lines",
+            "body": [
+              "A transversal makes corresponding angles (equal, F-shape), alternate angles (equal, Z-shape) and co-interior angles (add to 180°, C-shape)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two angles on a straight line are 3x and 2x. Find x.",
+          "steps": [
+            "3x + 2x = 180.",
+            "5x = 180, x = 36."
+          ],
+          "answer": "x = 36°"
+        },
+        "key_points": [
+          "Straight line 180°; point 360°.",
+          "Vertically opposite angles are equal.",
+          "Alternate and corresponding angles are equal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An angle on a straight line with 115° is…",
+          "options": [
+            "75°",
+            "65°",
+            "115°",
+            "245°"
+          ],
+          "answer": 1,
+          "hint": "180 − 115.",
+          "explain": "65°."
+        },
+        {
+          "q": "Vertically opposite angles are…",
+          "options": [
+            "equal",
+            "add to 90°",
+            "add to 180°",
+            "different"
+          ],
+          "answer": 0,
+          "hint": "Fact.",
+          "explain": "Equal."
+        },
+        {
+          "q": "Alternate angles (Z-shape) are…",
+          "options": [
+            "supplementary",
+            "complementary",
+            "right angles",
+            "equal"
+          ],
+          "answer": 3,
+          "hint": "Parallel lines.",
+          "explain": "Equal."
+        },
+        {
+          "q": "Co-interior angles add to…",
+          "options": [
+            "360°",
+            "270°",
+            "180°",
+            "90°"
+          ],
+          "answer": 2,
+          "hint": "C-shape.",
+          "explain": "180°."
+        },
+        {
+          "q": "Three angles around a point are 100°, 120° and x. x =",
+          "options": [
+            "40°",
+            "140°",
+            "160°",
+            "80°"
+          ],
+          "answer": 1,
+          "hint": "360 − 220.",
+          "explain": "140°."
+        }
+      ]
+    },
+    {
+      "code": "triangles-and-polygons",
+      "title": "Triangles and polygons",
+      "summary": "Use properties of triangles, quadrilaterals and polygons, including angle sums.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Polygons are flat shapes with straight sides. Their angles follow simple rules.",
+        "sections": [
+          {
+            "heading": "Triangles",
+            "body": [
+              "Angles add to 180°. Equilateral: all sides and angles equal (60°). Isosceles: two equal sides and base angles. An exterior angle equals the sum of the two opposite interior angles."
+            ]
+          },
+          {
+            "heading": "Polygons",
+            "body": [
+              "Interior angle sum = (n − 2) × 180°. Exterior angles of any polygon add to 360°. A regular hexagon has interior angles of 120°."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find each interior angle of a regular octagon.",
+          "steps": [
+            "Sum = (8 − 2) × 180 = 1 080°.",
+            "1 080 ÷ 8 = 135."
+          ],
+          "answer": "135°"
+        },
+        "key_points": [
+          "Triangle angles: 180°.",
+          "Polygon sum: (n − 2) × 180°.",
+          "Exterior angles total 360°."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two angles of a triangle are 50° and 70°. The third is…",
+          "options": [
+            "120°",
+            "80°",
+            "60°",
+            "50°"
+          ],
+          "answer": 2,
+          "hint": "180 − 120.",
+          "explain": "60°."
+        },
+        {
+          "q": "Sum of interior angles of a pentagon:",
+          "options": [
+            "180°",
+            "540°",
+            "360°",
+            "720°"
+          ],
+          "answer": 1,
+          "hint": "3 × 180.",
+          "explain": "540°."
+        },
+        {
+          "q": "Each exterior angle of a regular hexagon:",
+          "options": [
+            "60°",
+            "120°",
+            "45°",
+            "30°"
+          ],
+          "answer": 0,
+          "hint": "360 ÷ 6.",
+          "explain": "60°."
+        },
+        {
+          "q": "An isosceles triangle has a top angle of 40°. Each base angle is…",
+          "options": [
+            "40°",
+            "140°",
+            "50°",
+            "70°"
+          ],
+          "answer": 3,
+          "hint": "(180 − 40) ÷ 2.",
+          "explain": "70°."
+        },
+        {
+          "q": "A quadrilateral's angles add to…",
+          "options": [
+            "540°",
+            "270°",
+            "360°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "2 × 180.",
+          "explain": "360°."
+        }
+      ]
+    },
+    {
+      "code": "pythagoras-theorem",
+      "title": "Pythagoras' theorem",
+      "summary": "Use a² + b² = c² to find missing sides in right-angled triangles.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "In a right-angled triangle, the square on the hypotenuse equals the sum of the squares on the other two sides.",
+        "sections": [
+          {
+            "heading": "The theorem",
+            "body": [
+              "c² = a² + b², where c is the hypotenuse (longest side, opposite the right angle)."
+            ]
+          },
+          {
+            "heading": "Using it",
+            "body": [
+              "Hypotenuse: square, add, square root. Shorter side: square, subtract, square root. 3-4-5 and 5-12-13 are Pythagorean triples."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ladder 13 m long reaches 12 m up a wall. How far is its foot from the wall?",
+          "steps": [
+            "Ladder is the hypotenuse: 13² = 12² + x².",
+            "169 − 144 = 25, x = 5."
+          ],
+          "answer": "5 m"
+        },
+        "key_points": [
+          "c² = a² + b².",
+          "c is opposite the right angle.",
+          "Subtract to find a shorter side."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Sides 6 and 8. Hypotenuse =",
+          "options": [
+            "48",
+            "12",
+            "10",
+            "14"
+          ],
+          "answer": 2,
+          "hint": "36 + 64.",
+          "explain": "10."
+        },
+        {
+          "q": "Hypotenuse 10, one side 6. Other side =",
+          "options": [
+            "12",
+            "8",
+            "4",
+            "16"
+          ],
+          "answer": 1,
+          "hint": "100 − 36.",
+          "explain": "8."
+        },
+        {
+          "q": "Which is a right-angled triangle?",
+          "options": [
+            "5, 12, 13",
+            "4, 5, 6",
+            "2, 3, 4",
+            "6, 7, 9"
+          ],
+          "answer": 0,
+          "hint": "Check a² + b² = c².",
+          "explain": "25 + 144 = 169."
+        },
+        {
+          "q": "The hypotenuse is…",
+          "options": [
+            "the shortest side",
+            "any side",
+            "the height",
+            "the longest side"
+          ],
+          "answer": 3,
+          "hint": "Opposite 90°.",
+          "explain": "Longest."
+        },
+        {
+          "q": "Sides 9 and 12. Hypotenuse =",
+          "options": [
+            "108",
+            "13",
+            "15",
+            "21"
+          ],
+          "answer": 2,
+          "hint": "81 + 144 = 225.",
+          "explain": "15."
+        }
+      ]
+    },
+    {
+      "code": "trigonometric-ratios",
+      "title": "Trigonometric ratios",
+      "summary": "Use sine, cosine and tangent to find sides and angles in right-angled triangles.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Trigonometry links the angles and sides of right-angled triangles.",
+        "sections": [
+          {
+            "heading": "SOH CAH TOA",
+            "body": [
+              "sin θ = opposite/hypotenuse; cos θ = adjacent/hypotenuse; tan θ = opposite/adjacent."
+            ]
+          },
+          {
+            "heading": "Using the ratios",
+            "body": [
+              "To find a side, multiply; to find an angle, use the inverse (sin⁻¹, cos⁻¹, tan⁻¹). Angles of elevation and depression use the same ideas."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ramp makes 30° with the ground and is 8 m long. How high does it rise? (sin 30° = 0.5)",
+          "steps": [
+            "Opposite = hypotenuse × sin 30°.",
+            "8 × 0.5 = 4."
+          ],
+          "answer": "4 m"
+        },
+        "key_points": [
+          "SOH CAH TOA.",
+          "Label opposite, adjacent and hypotenuse first.",
+          "Use inverses to find angles."
+        ]
+      },
+      "practice": [
+        {
+          "q": "tan θ =",
+          "options": [
+            "opposite/adjacent",
+            "adjacent/opposite",
+            "opposite/hypotenuse",
+            "adjacent/hypotenuse"
+          ],
+          "answer": 0,
+          "hint": "TOA.",
+          "explain": "Opp/adj."
+        },
+        {
+          "q": "cos 60° =",
+          "options": [
+            "1",
+            "0",
+            "0.866",
+            "0.5"
+          ],
+          "answer": 3,
+          "hint": "Standard value.",
+          "explain": "0.5."
+        },
+        {
+          "q": "Opposite 5, hypotenuse 10. sin θ =",
+          "options": [
+            "0.2",
+            "1",
+            "0.5",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "5/10.",
+          "explain": "0.5."
+        },
+        {
+          "q": "tan 45° =",
+          "options": [
+            "√2",
+            "1",
+            "0",
+            "0.5"
+          ],
+          "answer": 1,
+          "hint": "Equal sides.",
+          "explain": "1."
+        },
+        {
+          "q": "Hypotenuse 20, angle 60°, adjacent side = 20 × cos 60° =",
+          "options": [
+            "10",
+            "20",
+            "17.3",
+            "40"
+          ],
+          "answer": 0,
+          "hint": "20 × 0.5.",
+          "explain": "10."
+        }
+      ]
+    },
+    {
+      "code": "similarity-and-scale-drawing",
+      "title": "Similarity and scale drawing",
+      "summary": "Recognise similar shapes and use scale factors and scale drawings.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Similar shapes have the same shape but different sizes: angles are equal and sides are in the same ratio.",
+        "sections": [
+          {
+            "heading": "Scale factor",
+            "body": [
+              "If a 3 cm side becomes 12 cm, the scale factor is 4, so every length is multiplied by 4."
+            ]
+          },
+          {
+            "heading": "Scale drawings and bearings",
+            "body": [
+              "A scale of 1 : 50 000 means 1 cm represents 50 000 cm = 0.5 km. Bearings are measured clockwise from north as three figures, e.g. 045°."
+            ]
+          }
+        ],
+        "example": {
+          "question": "On a 1 : 25 000 map, two villages are 8 cm apart. Find the real distance.",
+          "steps": [
+            "8 × 25 000 = 200 000 cm.",
+            "200 000 cm = 2 km."
+          ],
+          "answer": "2 km"
+        },
+        "key_points": [
+          "Similar shapes: equal angles, proportional sides.",
+          "Multiply lengths by the scale factor.",
+          "Bearings: clockwise from north, three figures."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 4 cm side is enlarged to 10 cm. Scale factor =",
+          "options": [
+            "2.5",
+            "6",
+            "0.4",
+            "40"
+          ],
+          "answer": 0,
+          "hint": "10 ÷ 4.",
+          "explain": "2.5."
+        },
+        {
+          "q": "Scale 1 : 100. A 5 cm line represents…",
+          "options": [
+            "50 m",
+            "0.5 m",
+            "500 m",
+            "5 m"
+          ],
+          "answer": 3,
+          "hint": "500 cm.",
+          "explain": "5 m."
+        },
+        {
+          "q": "The bearing of east is…",
+          "options": [
+            "270°",
+            "000°",
+            "090°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "Clockwise from north.",
+          "explain": "090°."
+        },
+        {
+          "q": "Similar triangles have…",
+          "options": [
+            "no common features",
+            "equal angles",
+            "equal sides always",
+            "different angles"
+          ],
+          "answer": 1,
+          "hint": "Same shape.",
+          "explain": "Equal angles."
+        },
+        {
+          "q": "The bearing of south-west is…",
+          "options": [
+            "225°",
+            "135°",
+            "315°",
+            "045°"
+          ],
+          "answer": 0,
+          "hint": "180 + 45.",
+          "explain": "225°."
+        }
+      ]
+    },
+    {
+      "code": "sets",
+      "title": "Sets",
+      "summary": "Describe sets, use set notation and solve problems with Venn diagrams.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A set is a well-defined collection of objects, called elements.",
+        "sections": [
+          {
+            "heading": "Notation",
+            "body": [
+              "∈ means \"is an element of\"; n(A) is the number of elements; ∅ is the empty set; A ⊂ B means A is a subset of B; U is the universal set."
+            ]
+          },
+          {
+            "heading": "Union and intersection",
+            "body": [
+              "A ∪ B: elements in A or B or both. A ∩ B: elements in both. n(A ∪ B) = n(A) + n(B) − n(A ∩ B). A′ is the complement (not in A)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a class, 20 study French, 15 study Hausa and 8 study both. How many study at least one?",
+          "steps": [
+            "n(F ∪ H) = 20 + 15 − 8.",
+            "= 27."
+          ],
+          "answer": "27"
+        },
+        "key_points": [
+          "∪ union, ∩ intersection.",
+          "n(A ∪ B) = n(A) + n(B) − n(A ∩ B).",
+          "Draw a Venn diagram."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A = {1, 2, 3}, B = {2, 3, 4}. A ∩ B =",
+          "options": [
+            "{2, 3}",
+            "{1, 2, 3, 4}",
+            "{1, 4}",
+            "∅"
+          ],
+          "answer": 0,
+          "hint": "In both.",
+          "explain": "{2, 3}."
+        },
+        {
+          "q": "A = {1, 2, 3}, B = {2, 3, 4}. A ∪ B =",
+          "options": [
+            "{2, 3}",
+            "{1, 4}",
+            "{1, 2, 2, 3, 3, 4}",
+            "{1, 2, 3, 4}"
+          ],
+          "answer": 3,
+          "hint": "All elements once.",
+          "explain": "{1, 2, 3, 4}."
+        },
+        {
+          "q": "n({a, e, i, o, u}) =",
+          "options": [
+            "4",
+            "26",
+            "5",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Count.",
+          "explain": "5."
+        },
+        {
+          "q": "A set with no elements is the…",
+          "options": [
+            "union",
+            "empty set",
+            "universal set",
+            "subset"
+          ],
+          "answer": 1,
+          "hint": "∅.",
+          "explain": "Empty set."
+        },
+        {
+          "q": "n(A) = 12, n(B) = 9, n(A ∩ B) = 4. n(A ∪ B) =",
+          "options": [
+            "17",
+            "21",
+            "25",
+            "13"
+          ],
+          "answer": 0,
+          "hint": "12 + 9 − 4.",
+          "explain": "17."
+        }
+      ]
+    },
+    {
+      "code": "number-patterns-and-sequences",
+      "title": "Number patterns and sequences",
+      "summary": "Continue sequences, find the nth term of linear sequences and recognise special number patterns.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A sequence is a list of numbers that follows a rule.",
+        "sections": [
+          {
+            "heading": "Linear sequences",
+            "body": [
+              "5, 8, 11, 14 … goes up by 3, so the nth term is 3n + 2."
+            ]
+          },
+          {
+            "heading": "Special patterns",
+            "body": [
+              "Square numbers 1, 4, 9, 16 …; triangle numbers 1, 3, 6, 10 …; cube numbers 1, 8, 27 …; Fibonacci 1, 1, 2, 3, 5, 8 …"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the 20th term of 4, 7, 10, 13 …",
+          "steps": [
+            "Difference 3, so nth term = 3n + 1.",
+            "3 × 20 + 1 = 61."
+          ],
+          "answer": "61"
+        },
+        "key_points": [
+          "Find the common difference.",
+          "nth term = dn + (first term − d).",
+          "Know square, triangle and cube numbers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Next term: 2, 6, 10, 14, __",
+          "options": [
+            "22",
+            "18",
+            "16",
+            "20"
+          ],
+          "answer": 1,
+          "hint": "+4.",
+          "explain": "18."
+        },
+        {
+          "q": "nth term of 3, 5, 7, 9 …",
+          "options": [
+            "2n + 1",
+            "n + 2",
+            "3n",
+            "2n + 3"
+          ],
+          "answer": 0,
+          "hint": "Difference 2.",
+          "explain": "2n + 1."
+        },
+        {
+          "q": "The 5th square number is…",
+          "options": [
+            "16",
+            "36",
+            "10",
+            "25"
+          ],
+          "answer": 3,
+          "hint": "5².",
+          "explain": "25."
+        },
+        {
+          "q": "Next triangle number after 10:",
+          "options": [
+            "16",
+            "12",
+            "15",
+            "14"
+          ],
+          "answer": 2,
+          "hint": "+5.",
+          "explain": "15."
+        },
+        {
+          "q": "Next Fibonacci number: 3, 5, 8, __",
+          "options": [
+            "16",
+            "13",
+            "11",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "Add the two before.",
+          "explain": "13."
+        }
+      ]
     }
   ]
 }

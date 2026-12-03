@@ -617,6 +617,1770 @@
           "explain": "Parallelograms show input and output."
         }
       ]
+    },
+    {
+      "code": "history-of-computing",
+      "title": "History of computing",
+      "summary": "Trace computing from counting tools to modern computers and their generations.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "People have used tools to calculate for thousands of years.",
+        "sections": [
+          {
+            "heading": "Early devices",
+            "body": [
+              "Abacus, Napier's bones, slide rule, Pascal's calculator, Babbage's Analytical Engine (father of the computer), Ada Lovelace (first programmer)."
+            ]
+          },
+          {
+            "heading": "Generations",
+            "body": [
+              "1st: vacuum tubes; 2nd: transistors; 3rd: integrated circuits; 4th: microprocessors (PCs); 5th: artificial intelligence and parallel processing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which generation of computers introduced microprocessors?",
+          "steps": [
+            "Vacuum tubes, transistors, ICs came first.",
+            "Microprocessors define the 4th generation."
+          ],
+          "answer": "Fourth generation"
+        },
+        "key_points": [
+          "Abacus was an early tool.",
+          "Babbage: father of the computer.",
+          "Five generations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The father of the computer is…",
+          "options": [
+            "Charles Babbage",
+            "Bill Gates",
+            "Isaac Newton",
+            "Alan Turing"
+          ],
+          "answer": 0,
+          "hint": "Analytical Engine.",
+          "explain": "Babbage."
+        },
+        {
+          "q": "First-generation computers used…",
+          "options": [
+            "microprocessors",
+            "transistors",
+            "AI chips",
+            "vacuum tubes"
+          ],
+          "answer": 3,
+          "hint": "Valves.",
+          "explain": "Vacuum tubes."
+        },
+        {
+          "q": "The first programmer is often said to be…",
+          "options": [
+            "John Napier",
+            "Steve Jobs",
+            "Ada Lovelace",
+            "Blaise Pascal"
+          ],
+          "answer": 2,
+          "hint": "Notes on Babbage.",
+          "explain": "Ada Lovelace."
+        },
+        {
+          "q": "A counting frame with beads is an…",
+          "options": [
+            "laptop",
+            "abacus",
+            "slide rule",
+            "calculator"
+          ],
+          "answer": 1,
+          "hint": "Ancient.",
+          "explain": "Abacus."
+        },
+        {
+          "q": "Third-generation computers used…",
+          "options": [
+            "integrated circuits",
+            "vacuum tubes",
+            "gears only",
+            "punched cards only"
+          ],
+          "answer": 0,
+          "hint": "Chips.",
+          "explain": "Integrated circuits."
+        }
+      ]
+    },
+    {
+      "code": "classification-of-computers",
+      "title": "Classification of computers",
+      "summary": "Classify computers by type, size and purpose.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Computers can be grouped in several ways.",
+        "sections": [
+          {
+            "heading": "By type and size",
+            "body": [
+              "Type: analogue (continuous data, e.g. thermometer), digital (discrete data), hybrid (both — hospital monitors). Size: supercomputers, mainframes, minicomputers, microcomputers (desktops, laptops, tablets, phones)."
+            ]
+          },
+          {
+            "heading": "By purpose",
+            "body": [
+              "General-purpose (many tasks) or special-purpose (one task, e.g. ATM, traffic-light controller, washing machine)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is an ATM general-purpose or special-purpose?",
+          "steps": [
+            "An ATM only handles banking tasks.",
+            "One task means special-purpose."
+          ],
+          "answer": "Special-purpose"
+        },
+        "key_points": [
+          "Analogue, digital, hybrid.",
+          "Super, mainframe, mini, micro.",
+          "General vs special purpose."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A laptop is a…",
+          "options": [
+            "mainframe",
+            "supercomputer",
+            "analogue computer",
+            "microcomputer"
+          ],
+          "answer": 3,
+          "hint": "Personal.",
+          "explain": "Microcomputer."
+        },
+        {
+          "q": "The fastest computers are…",
+          "options": [
+            "calculators",
+            "tablets",
+            "supercomputers",
+            "microcomputers"
+          ],
+          "answer": 2,
+          "hint": "Weather forecasting.",
+          "explain": "Supercomputers."
+        },
+        {
+          "q": "A computer that processes continuous data is…",
+          "options": [
+            "micro",
+            "analogue",
+            "digital",
+            "hybrid only"
+          ],
+          "answer": 1,
+          "hint": "Continuous.",
+          "explain": "Analogue."
+        },
+        {
+          "q": "A computer combining analogue and digital is…",
+          "options": [
+            "hybrid",
+            "mini",
+            "mainframe",
+            "personal"
+          ],
+          "answer": 0,
+          "hint": "Both.",
+          "explain": "Hybrid."
+        },
+        {
+          "q": "A washing machine controller is…",
+          "options": [
+            "general-purpose",
+            "a supercomputer",
+            "a mainframe",
+            "special-purpose"
+          ],
+          "answer": 3,
+          "hint": "One job.",
+          "explain": "Special-purpose."
+        }
+      ]
+    },
+    {
+      "code": "input-and-output-devices",
+      "title": "Input and output devices",
+      "summary": "Identify input, output and storage devices and their uses.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Input devices put data in; output devices give results out.",
+        "sections": [
+          {
+            "heading": "Input devices",
+            "body": [
+              "Keyboard, mouse, scanner, microphone, webcam, touchscreen, barcode reader, joystick, light pen, OMR (reads exam answer sheets), MICR (cheques)."
+            ]
+          },
+          {
+            "heading": "Output devices",
+            "body": [
+              "Monitor, printer (inkjet, laser, dot matrix), speakers, headphones, projector, plotter. Touchscreens are both input and output."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which device reads JAMB/WAEC shaded answer sheets?",
+          "steps": [
+            "Answer sheets have shaded marks.",
+            "Optical Mark Readers read marks."
+          ],
+          "answer": "Optical Mark Reader (OMR)"
+        },
+        "key_points": [
+          "Input brings data in.",
+          "Output shows results.",
+          "Touchscreen is both."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A printer is an…",
+          "options": [
+            "output device",
+            "input device",
+            "processor",
+            "storage device"
+          ],
+          "answer": 0,
+          "hint": "Paper out.",
+          "explain": "Output device."
+        },
+        {
+          "q": "A scanner is an…",
+          "options": [
+            "output device",
+            "processor",
+            "cable",
+            "input device"
+          ],
+          "answer": 3,
+          "hint": "Copies in.",
+          "explain": "Input device."
+        },
+        {
+          "q": "Supermarket tills read prices using a…",
+          "options": [
+            "speaker",
+            "projector",
+            "barcode reader",
+            "plotter"
+          ],
+          "answer": 2,
+          "hint": "Stripes.",
+          "explain": "Barcode reader."
+        },
+        {
+          "q": "A device that is both input and output is a…",
+          "options": [
+            "microphone",
+            "touchscreen",
+            "mouse",
+            "printer"
+          ],
+          "answer": 1,
+          "hint": "Tap and see.",
+          "explain": "Touchscreen."
+        },
+        {
+          "q": "Large engineering drawings are printed by a…",
+          "options": [
+            "plotter",
+            "scanner",
+            "joystick",
+            "webcam"
+          ],
+          "answer": 0,
+          "hint": "Big plots.",
+          "explain": "Plotter."
+        }
+      ]
+    },
+    {
+      "code": "storage-devices-and-memory",
+      "title": "Storage devices and memory",
+      "summary": "Compare primary memory (RAM, ROM) and secondary storage, and units of storage.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Computers store data in memory while working and on storage devices for later.",
+        "sections": [
+          {
+            "heading": "Primary memory",
+            "body": [
+              "RAM is volatile (loses data when power is off) and holds running programs. ROM is non-volatile and holds start-up instructions (BIOS). Cache is very fast memory near the CPU."
+            ]
+          },
+          {
+            "heading": "Secondary storage and units",
+            "body": [
+              "Hard disk, SSD, flash drive, memory card, CD/DVD, cloud storage. Units: bit, byte (8 bits), KB, MB, GB, TB (each about 1,024 times the last)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many bits are in 2 bytes?",
+          "steps": [
+            "1 byte = 8 bits.",
+            "2 × 8 = 16."
+          ],
+          "answer": "16 bits"
+        },
+        "key_points": [
+          "RAM is volatile; ROM is not.",
+          "1 byte = 8 bits.",
+          "KB < MB < GB < TB."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Memory that loses data when power goes off is…",
+          "options": [
+            "hard disk",
+            "DVD",
+            "RAM",
+            "ROM"
+          ],
+          "answer": 2,
+          "hint": "Volatile.",
+          "explain": "RAM."
+        },
+        {
+          "q": "1 byte equals…",
+          "options": [
+            "1,024 bits",
+            "8 bits",
+            "4 bits",
+            "16 bits"
+          ],
+          "answer": 1,
+          "hint": "Byte.",
+          "explain": "8 bits."
+        },
+        {
+          "q": "A gigabyte is bigger than a…",
+          "options": [
+            "megabyte",
+            "terabyte",
+            "petabyte",
+            "exabyte"
+          ],
+          "answer": 0,
+          "hint": "Order.",
+          "explain": "Megabyte."
+        },
+        {
+          "q": "Start-up instructions are stored in…",
+          "options": [
+            "RAM",
+            "a printer",
+            "cache only",
+            "ROM"
+          ],
+          "answer": 3,
+          "hint": "Permanent.",
+          "explain": "ROM."
+        },
+        {
+          "q": "Storage on the internet is…",
+          "options": [
+            "cache",
+            "ROM",
+            "cloud storage",
+            "RAM"
+          ],
+          "answer": 2,
+          "hint": "Online.",
+          "explain": "Cloud storage."
+        }
+      ]
+    },
+    {
+      "code": "the-cpu-and-how-computers-process-data",
+      "title": "The CPU and how computers process data",
+      "summary": "Describe the CPU, its parts and the fetch–execute cycle.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The Central Processing Unit (CPU) is the \"brain\" of the computer.",
+        "sections": [
+          {
+            "heading": "Parts",
+            "body": [
+              "Control Unit (directs operations), Arithmetic Logic Unit (calculations and comparisons), registers (tiny fast storage). Speed is measured in gigahertz (GHz); multi-core CPUs do several tasks at once."
+            ]
+          },
+          {
+            "heading": "Fetch–decode–execute",
+            "body": [
+              "The CPU fetches an instruction from memory, decodes it, executes it, then repeats — billions of times per second."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which part of the CPU decides if 7 > 5?",
+          "steps": [
+            "Comparisons are logical operations.",
+            "The ALU does arithmetic and logic."
+          ],
+          "answer": "The Arithmetic Logic Unit (ALU)"
+        },
+        "key_points": [
+          "CPU = CU + ALU + registers.",
+          "Fetch, decode, execute.",
+          "Speed in GHz."
+        ]
+      },
+      "practice": [
+        {
+          "q": "CPU stands for…",
+          "options": [
+            "Central Program Utility",
+            "Control Print Unit",
+            "Central Processing Unit",
+            "Computer Power Unit"
+          ],
+          "answer": 2,
+          "hint": "Brain.",
+          "explain": "Central Processing Unit."
+        },
+        {
+          "q": "Calculations are done by the…",
+          "options": [
+            "ROM",
+            "ALU",
+            "monitor",
+            "keyboard"
+          ],
+          "answer": 1,
+          "hint": "Arithmetic.",
+          "explain": "ALU."
+        },
+        {
+          "q": "The part that directs other parts is the…",
+          "options": [
+            "control unit",
+            "ALU",
+            "printer",
+            "mouse"
+          ],
+          "answer": 0,
+          "hint": "Directs.",
+          "explain": "Control unit."
+        },
+        {
+          "q": "CPU speed is measured in…",
+          "options": [
+            "gigabytes",
+            "pixels",
+            "volts",
+            "gigahertz"
+          ],
+          "answer": 3,
+          "hint": "Clock.",
+          "explain": "Gigahertz."
+        },
+        {
+          "q": "The CPU first ___ an instruction.",
+          "options": [
+            "deletes",
+            "scans",
+            "fetches",
+            "prints"
+          ],
+          "answer": 2,
+          "hint": "Cycle start.",
+          "explain": "Fetches."
+        }
+      ]
+    },
+    {
+      "code": "number-systems-binary",
+      "title": "Number systems: binary",
+      "summary": "Convert between binary and decimal and add binary numbers.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Computers use binary (base 2) because circuits have two states: on (1) and off (0).",
+        "sections": [
+          {
+            "heading": "Conversion",
+            "body": [
+              "Binary place values: 128, 64, 32, 16, 8, 4, 2, 1. 1011₂ = 8 + 2 + 1 = 11. To convert decimal to binary, divide by 2 repeatedly and read remainders upwards."
+            ]
+          },
+          {
+            "heading": "Binary addition",
+            "body": [
+              "0+0=0, 0+1=1, 1+1=10 (write 0, carry 1), 1+1+1=11."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Convert 13 to binary.",
+          "steps": [
+            "13 = 8 + 4 + 1.",
+            "Places 8,4,2,1 → 1,1,0,1."
+          ],
+          "answer": "1101₂"
+        },
+        "key_points": [
+          "Binary uses 0 and 1.",
+          "Place values double.",
+          "1 + 1 = 10 in binary."
+        ]
+      },
+      "practice": [
+        {
+          "q": "101₂ in decimal is…",
+          "options": [
+            "101",
+            "5",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "4 + 1.",
+          "explain": "5."
+        },
+        {
+          "q": "6 in binary is…",
+          "options": [
+            "110",
+            "101",
+            "111",
+            "011"
+          ],
+          "answer": 0,
+          "hint": "4 + 2.",
+          "explain": "110."
+        },
+        {
+          "q": "1 + 1 in binary is…",
+          "options": [
+            "2",
+            "11",
+            "01",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "Carry.",
+          "explain": "10."
+        },
+        {
+          "q": "1111₂ in decimal is…",
+          "options": [
+            "14",
+            "4",
+            "15",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "8+4+2+1.",
+          "explain": "15."
+        },
+        {
+          "q": "Binary is base…",
+          "options": [
+            "16",
+            "2",
+            "10",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "Two digits.",
+          "explain": "2."
+        }
+      ]
+    },
+    {
+      "code": "computer-software",
+      "title": "Computer software",
+      "summary": "Distinguish system software from application software with examples.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Software is the set of programs that tell hardware what to do.",
+        "sections": [
+          {
+            "heading": "System software",
+            "body": [
+              "Operating systems (Windows, macOS, Linux, Android), utilities (antivirus, disk cleanup, file compression), and translators (compilers, interpreters)."
+            ]
+          },
+          {
+            "heading": "Application software",
+            "body": [
+              "Programs for user tasks: word processors, spreadsheets, browsers, games, graphics, accounting packages. Can be off-the-shelf or custom-made. Open-source software is free to modify."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is an antivirus a system or application software?",
+          "steps": [
+            "It maintains and protects the computer.",
+            "It is a utility, part of system software."
+          ],
+          "answer": "System software (a utility)"
+        },
+        "key_points": [
+          "System software runs the computer.",
+          "Application software does user tasks.",
+          "Utilities maintain the system."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Android is an…",
+          "options": [
+            "virus",
+            "operating system",
+            "application game",
+            "input device"
+          ],
+          "answer": 1,
+          "hint": "Phones.",
+          "explain": "Operating system."
+        },
+        {
+          "q": "A word processor is…",
+          "options": [
+            "application software",
+            "system software",
+            "hardware",
+            "firmware only"
+          ],
+          "answer": 0,
+          "hint": "User task.",
+          "explain": "Application software."
+        },
+        {
+          "q": "A program that translates the whole program at once is a…",
+          "options": [
+            "interpreter",
+            "printer",
+            "browser",
+            "compiler"
+          ],
+          "answer": 3,
+          "hint": "Whole.",
+          "explain": "Compiler."
+        },
+        {
+          "q": "Antivirus is a…",
+          "options": [
+            "spreadsheet",
+            "peripheral",
+            "utility program",
+            "game"
+          ],
+          "answer": 2,
+          "hint": "Maintenance.",
+          "explain": "Utility."
+        },
+        {
+          "q": "Software whose code anyone may change is…",
+          "options": [
+            "proprietary",
+            "open-source",
+            "pirated",
+            "hardware"
+          ],
+          "answer": 1,
+          "hint": "Free.",
+          "explain": "Open-source."
+        }
+      ]
+    },
+    {
+      "code": "file-management",
+      "title": "File management",
+      "summary": "Create, name, organise, copy, move and back up files and folders.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Good file management makes work easy to find and safe from loss.",
+        "sections": [
+          {
+            "heading": "Files and folders",
+            "body": [
+              "A file stores data (document, picture). A folder holds files. Extensions show type: .docx, .xlsx, .pdf, .jpg, .mp3. Paths show location (Documents > School > Maths)."
+            ]
+          },
+          {
+            "heading": "Operations",
+            "body": [
+              "Create, rename, copy (Ctrl+C), cut (Ctrl+X), paste (Ctrl+V), delete (goes to Recycle Bin), search, and back up to a flash drive or cloud."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What type of file is \"report.pdf\"?",
+          "steps": [
+            "The extension shows the format.",
+            ".pdf is Portable Document Format."
+          ],
+          "answer": "A PDF document"
+        },
+        "key_points": [
+          "Use clear names and folders.",
+          "Extensions show file types.",
+          "Back up important work."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The shortcut for copy is…",
+          "options": [
+            "Ctrl+V",
+            "Ctrl+X",
+            "Ctrl+Z",
+            "Ctrl+C"
+          ],
+          "answer": 3,
+          "hint": "C for copy.",
+          "explain": "Ctrl+C."
+        },
+        {
+          "q": "A file ending .jpg is a…",
+          "options": [
+            "song",
+            "program",
+            "picture",
+            "spreadsheet"
+          ],
+          "answer": 2,
+          "hint": "Photo.",
+          "explain": "Picture."
+        },
+        {
+          "q": "Deleted files go first to the…",
+          "options": [
+            "BIOS",
+            "Recycle Bin",
+            "printer",
+            "desktop wallpaper"
+          ],
+          "answer": 1,
+          "hint": "Restore.",
+          "explain": "Recycle Bin."
+        },
+        {
+          "q": "A container for files is a…",
+          "options": [
+            "folder",
+            "byte",
+            "cursor",
+            "pixel"
+          ],
+          "answer": 0,
+          "hint": "Organise.",
+          "explain": "Folder."
+        },
+        {
+          "q": "Keeping a second copy of files is…",
+          "options": [
+            "formatting",
+            "deleting",
+            "renaming",
+            "backing up"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Backing up."
+        }
+      ]
+    },
+    {
+      "code": "presentation-software",
+      "title": "Presentation software",
+      "summary": "Create slide presentations with text, images, transitions and good design.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Presentation software (PowerPoint, Google Slides, Impress) helps you share ideas visually.",
+        "sections": [
+          {
+            "heading": "Building slides",
+            "body": [
+              "Choose a layout, add titles, bullet points, images, charts and video. Use slide sorter to reorder; add speaker notes."
+            ]
+          },
+          {
+            "heading": "Good design",
+            "body": [
+              "Few words per slide, large readable fonts, contrasting colours, consistent theme, simple transitions and animations. Practise before presenting."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the 6×6 guideline for slides?",
+          "steps": [
+            "It limits text so slides are readable.",
+            "No more than six bullets of about six words each."
+          ],
+          "answer": "About six bullets of about six words per slide"
+        },
+        "key_points": [
+          "Keep slides simple.",
+          "Use readable fonts.",
+          "Transitions between slides; animations within."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Moving from one slide to the next with an effect is a…",
+          "options": [
+            "header",
+            "transition",
+            "macro",
+            "formula"
+          ],
+          "answer": 1,
+          "hint": "Between slides.",
+          "explain": "Transition."
+        },
+        {
+          "q": "Notes only the presenter sees are…",
+          "options": [
+            "speaker notes",
+            "footers",
+            "slide titles",
+            "bullets"
+          ],
+          "answer": 0,
+          "hint": "Prompts.",
+          "explain": "Speaker notes."
+        },
+        {
+          "q": "A good slide has…",
+          "options": [
+            "tiny fonts",
+            "many paragraphs",
+            "clashing colours",
+            "few words"
+          ],
+          "answer": 3,
+          "hint": "Clear.",
+          "explain": "Few words."
+        },
+        {
+          "q": "A view showing all slides as thumbnails is…",
+          "options": [
+            "outline only",
+            "cell view",
+            "slide sorter",
+            "print preview"
+          ],
+          "answer": 2,
+          "hint": "Reorder.",
+          "explain": "Slide sorter."
+        },
+        {
+          "q": "Effects on objects within a slide are…",
+          "options": [
+            "themes",
+            "animations",
+            "transitions",
+            "templates"
+          ],
+          "answer": 1,
+          "hint": "Within.",
+          "explain": "Animations."
+        }
+      ]
+    },
+    {
+      "code": "databases",
+      "title": "Databases",
+      "summary": "Explain databases, tables, records and fields and simple sorting and searching.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A database is an organised collection of data that can be searched quickly.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "A table holds records (rows) made of fields (columns). Each record has a primary key (unique ID, e.g. admission number). Data types: text, number, date, yes/no."
+            ]
+          },
+          {
+            "heading": "Using databases",
+            "body": [
+              "Sort (A–Z or by number), filter, query (\"all students in JSS2\"), forms for entry and reports for printing. Examples: school records, bank accounts, NIN database."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is admission number a good primary key?",
+          "steps": [
+            "A primary key must be unique.",
+            "No two students share an admission number."
+          ],
+          "answer": "It is unique for each student"
+        },
+        "key_points": [
+          "Tables, records, fields.",
+          "Primary key is unique.",
+          "Queries find data."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A row in a table is a…",
+          "options": [
+            "report",
+            "record",
+            "field",
+            "query"
+          ],
+          "answer": 1,
+          "hint": "One item.",
+          "explain": "Record."
+        },
+        {
+          "q": "A column in a table is a…",
+          "options": [
+            "field",
+            "record",
+            "form",
+            "file"
+          ],
+          "answer": 0,
+          "hint": "Attribute.",
+          "explain": "Field."
+        },
+        {
+          "q": "A unique identifier is the…",
+          "options": [
+            "password",
+            "title",
+            "footer",
+            "primary key"
+          ],
+          "answer": 3,
+          "hint": "Unique.",
+          "explain": "Primary key."
+        },
+        {
+          "q": "Asking a database a question is a…",
+          "options": [
+            "transition",
+            "macro",
+            "query",
+            "slide"
+          ],
+          "answer": 2,
+          "hint": "Search.",
+          "explain": "Query."
+        },
+        {
+          "q": "An example of a database program is…",
+          "options": [
+            "Calculator",
+            "Microsoft Access",
+            "Paint",
+            "Notepad"
+          ],
+          "answer": 1,
+          "hint": "DBMS.",
+          "explain": "Access."
+        }
+      ]
+    },
+    {
+      "code": "graphics-and-multimedia",
+      "title": "Graphics and multimedia",
+      "summary": "Use graphics software and understand images, audio and video.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Multimedia combines text, images, sound, animation and video.",
+        "sections": [
+          {
+            "heading": "Images",
+            "body": [
+              "Bitmap (raster) images are made of pixels (photos, .jpg, .png) and blur when enlarged. Vector images use shapes and scale cleanly (logos, .svg). Resolution is pixels per inch."
+            ]
+          },
+          {
+            "heading": "Tools and media",
+            "body": [
+              "Paint, GIMP, Canva, Inkscape for graphics; audio (.mp3) and video (.mp4) editors. Respect copyright and credit sources."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a logo look sharp at any size when saved as .svg?",
+          "steps": [
+            "SVG is a vector format.",
+            "Vectors are drawn from shapes, not pixels."
+          ],
+          "answer": "It is a vector image, so it scales without blurring"
+        },
+        "key_points": [
+          "Bitmaps use pixels.",
+          "Vectors scale cleanly.",
+          "Credit sources."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tiny dot in a digital image is a…",
+          "options": [
+            "byte",
+            "cell",
+            "slide",
+            "pixel"
+          ],
+          "answer": 3,
+          "hint": "Picture element.",
+          "explain": "Pixel."
+        },
+        {
+          "q": "Logos are best saved as…",
+          "options": [
+            "audio files",
+            "spreadsheets",
+            "vector images",
+            "low-resolution bitmaps"
+          ],
+          "answer": 2,
+          "hint": "Scale.",
+          "explain": "Vector images."
+        },
+        {
+          "q": "A common video file type is…",
+          "options": [
+            ".exe",
+            ".mp4",
+            ".docx",
+            ".xlsx"
+          ],
+          "answer": 1,
+          "hint": "Video.",
+          "explain": ".mp4."
+        },
+        {
+          "q": "Combining text, sound and video is…",
+          "options": [
+            "multimedia",
+            "binary",
+            "networking",
+            "formatting"
+          ],
+          "answer": 0,
+          "hint": "Many media.",
+          "explain": "Multimedia."
+        },
+        {
+          "q": "Using someone's photo without permission may break…",
+          "options": [
+            "gravity",
+            "binary rules",
+            "RAM",
+            "copyright"
+          ],
+          "answer": 3,
+          "hint": "Ownership.",
+          "explain": "Copyright."
+        }
+      ]
+    },
+    {
+      "code": "computer-networks",
+      "title": "Computer networks",
+      "summary": "Describe LAN, WAN and network devices and topologies.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "A network is two or more computers connected to share resources.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "PAN (personal, Bluetooth), LAN (one building, e.g. school lab), MAN (city), WAN (wide area — the internet)."
+            ]
+          },
+          {
+            "heading": "Devices and topologies",
+            "body": [
+              "Router, switch, modem, network cables, Wi-Fi access point. Topologies: star (most common), bus, ring, mesh. Benefits: share files, printers and internet."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A school connects 30 lab computers to one switch. What topology is this?",
+          "steps": [
+            "All computers connect to a central device.",
+            "That is a star topology."
+          ],
+          "answer": "Star topology"
+        },
+        "key_points": [
+          "LAN is local; WAN is wide.",
+          "Routers connect networks.",
+          "Star topology is common."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A network in one building is a…",
+          "options": [
+            "internet",
+            "LAN",
+            "WAN",
+            "MAN"
+          ],
+          "answer": 1,
+          "hint": "Local.",
+          "explain": "LAN."
+        },
+        {
+          "q": "The internet is the largest…",
+          "options": [
+            "WAN",
+            "LAN",
+            "PAN",
+            "cable"
+          ],
+          "answer": 0,
+          "hint": "Worldwide.",
+          "explain": "WAN."
+        },
+        {
+          "q": "A device that connects a network to the internet is a…",
+          "options": [
+            "mouse",
+            "speaker",
+            "scanner",
+            "router"
+          ],
+          "answer": 3,
+          "hint": "Routes.",
+          "explain": "Router."
+        },
+        {
+          "q": "Bluetooth connections form a…",
+          "options": [
+            "MAN",
+            "ring",
+            "PAN",
+            "WAN"
+          ],
+          "answer": 2,
+          "hint": "Personal.",
+          "explain": "PAN."
+        },
+        {
+          "q": "A benefit of networks is…",
+          "options": [
+            "no communication",
+            "sharing printers",
+            "more viruses only",
+            "slower work"
+          ],
+          "answer": 1,
+          "hint": "Share.",
+          "explain": "Sharing printers."
+        }
+      ]
+    },
+    {
+      "code": "email-and-online-communication",
+      "title": "Email and online communication",
+      "summary": "Send and manage email safely and use online communication responsibly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Email lets people send messages and files over the internet.",
+        "sections": [
+          {
+            "heading": "Email",
+            "body": [
+              "Address format: name@domain.com. Fields: To, Cc, Bcc, Subject, body, attachments. Folders: inbox, sent, drafts, spam."
+            ]
+          },
+          {
+            "heading": "Responsible use",
+            "body": [
+              "Write clear subjects, be polite (netiquette), check before forwarding, do not open suspicious attachments, and log out on shared computers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does Bcc do?",
+          "steps": [
+            "Cc recipients see each other.",
+            "Bcc hides recipients from each other."
+          ],
+          "answer": "Sends a copy without other recipients seeing the address"
+        },
+        "key_points": [
+          "name@domain.",
+          "Bcc hides addresses.",
+          "Netiquette: be polite."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The @ symbol in an email address separates the user and the…",
+          "options": [
+            "subject",
+            "attachment",
+            "domain",
+            "password"
+          ],
+          "answer": 2,
+          "hint": "Provider.",
+          "explain": "Domain."
+        },
+        {
+          "q": "A file sent with an email is an…",
+          "options": [
+            "subject",
+            "attachment",
+            "inbox",
+            "draft"
+          ],
+          "answer": 1,
+          "hint": "Paperclip.",
+          "explain": "Attachment."
+        },
+        {
+          "q": "Unwanted bulk email is…",
+          "options": [
+            "spam",
+            "draft",
+            "sent",
+            "inbox"
+          ],
+          "answer": 0,
+          "hint": "Junk.",
+          "explain": "Spam."
+        },
+        {
+          "q": "Good online manners are called…",
+          "options": [
+            "hacking",
+            "phishing",
+            "spamming",
+            "netiquette"
+          ],
+          "answer": 3,
+          "hint": "Net etiquette.",
+          "explain": "Netiquette."
+        },
+        {
+          "q": "Unsent emails are saved in…",
+          "options": [
+            "sent",
+            "trash only",
+            "drafts",
+            "spam"
+          ],
+          "answer": 2,
+          "hint": "Later.",
+          "explain": "Drafts."
+        }
+      ]
+    },
+    {
+      "code": "computer-viruses-and-security",
+      "title": "Computer viruses and security",
+      "summary": "Explain malware, its effects and how to protect computers and data.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Malware is software designed to damage computers or steal data.",
+        "sections": [
+          {
+            "heading": "Types",
+            "body": [
+              "Virus (attaches to files), worm (spreads by itself), Trojan (pretends to be useful), ransomware (locks files for payment), spyware (secretly watches)."
+            ]
+          },
+          {
+            "heading": "Protection",
+            "body": [
+              "Install and update antivirus, update software, use strong passwords and two-factor authentication, avoid unknown flash drives and links, back up data, and use firewalls."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A pop-up says \"Download this free game cleaner\". What is the risk?",
+          "steps": [
+            "Unknown downloads may hide malware.",
+            "It could be a Trojan."
+          ],
+          "answer": "It may be a Trojan containing malware"
+        },
+        "key_points": [
+          "Malware damages or spies.",
+          "Update antivirus and software.",
+          "Strong passwords and backups."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Malware that locks files and demands money is…",
+          "options": [
+            "freeware",
+            "ransomware",
+            "antivirus",
+            "firewall"
+          ],
+          "answer": 1,
+          "hint": "Ransom.",
+          "explain": "Ransomware."
+        },
+        {
+          "q": "A program that looks useful but is harmful is a…",
+          "options": [
+            "Trojan",
+            "worm only",
+            "firewall",
+            "driver"
+          ],
+          "answer": 0,
+          "hint": "Greek horse.",
+          "explain": "Trojan."
+        },
+        {
+          "q": "A firewall…",
+          "options": [
+            "cools the CPU",
+            "prints files",
+            "stores music",
+            "blocks unwanted network traffic"
+          ],
+          "answer": 3,
+          "hint": "Barrier.",
+          "explain": "Blocks traffic."
+        },
+        {
+          "q": "A strong password contains…",
+          "options": [
+            "1234",
+            "your birthday only",
+            "letters, numbers and symbols",
+            "only your name"
+          ],
+          "answer": 2,
+          "hint": "Complex.",
+          "explain": "Mixed characters."
+        },
+        {
+          "q": "Two-factor authentication adds…",
+          "options": [
+            "a printer",
+            "a second check, like a code",
+            "a second keyboard",
+            "more RAM"
+          ],
+          "answer": 1,
+          "hint": "Extra step.",
+          "explain": "Second check."
+        }
+      ]
+    },
+    {
+      "code": "algorithms-and-flowcharts",
+      "title": "Algorithms and flowcharts",
+      "summary": "Write algorithms and draw flowcharts for simple problems.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "An algorithm is a step-by-step set of instructions to solve a problem.",
+        "sections": [
+          {
+            "heading": "Algorithms",
+            "body": [
+              "Clear, finite, ordered steps with input and output. Example: find the larger of two numbers — input A and B; if A > B output A else output B."
+            ]
+          },
+          {
+            "heading": "Flowchart symbols",
+            "body": [
+              "Oval (start/stop), parallelogram (input/output), rectangle (process), diamond (decision), arrows (flow)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which flowchart symbol is used for \"Is score ≥ 50?\"",
+          "steps": [
+            "It is a yes/no question.",
+            "Decisions use a diamond."
+          ],
+          "answer": "A diamond (decision)"
+        },
+        "key_points": [
+          "Algorithms are ordered steps.",
+          "Know the flowchart symbols.",
+          "Decisions branch."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Start and stop in a flowchart use an…",
+          "options": [
+            "circle with cross",
+            "oval",
+            "diamond",
+            "rectangle"
+          ],
+          "answer": 1,
+          "hint": "Terminal.",
+          "explain": "Oval."
+        },
+        {
+          "q": "A decision symbol is a…",
+          "options": [
+            "diamond",
+            "rectangle",
+            "parallelogram",
+            "oval"
+          ],
+          "answer": 0,
+          "hint": "Yes/no.",
+          "explain": "Diamond."
+        },
+        {
+          "q": "Input/output is shown by a…",
+          "options": [
+            "diamond",
+            "oval",
+            "triangle",
+            "parallelogram"
+          ],
+          "answer": 3,
+          "hint": "Slanted.",
+          "explain": "Parallelogram."
+        },
+        {
+          "q": "A process such as \"total = a + b\" uses a…",
+          "options": [
+            "oval",
+            "arrow only",
+            "rectangle",
+            "diamond"
+          ],
+          "answer": 2,
+          "hint": "Box.",
+          "explain": "Rectangle."
+        },
+        {
+          "q": "An algorithm must have…",
+          "options": [
+            "random steps",
+            "a finite number of steps",
+            "no end",
+            "no order"
+          ],
+          "answer": 1,
+          "hint": "Ends.",
+          "explain": "Finite steps."
+        }
+      ]
+    },
+    {
+      "code": "programming-with-python",
+      "title": "Programming with Python",
+      "summary": "Write simple Python programs with variables, input, output and arithmetic.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Python is a popular, readable programming language.",
+        "sections": [
+          {
+            "heading": "Basics",
+            "body": [
+              "print(\"Hello\") shows text. Variables store values: age = 12. input() reads text; int() converts to a number. Operators: + − * / // % **."
+            ]
+          },
+          {
+            "heading": "Example program",
+            "body": [
+              "name = input(\"Name? \")\\nprint(\"Hello\", name). Comments start with #. Indentation matters in Python."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does print(7 // 2) output?",
+          "steps": [
+            "// is integer (floor) division.",
+            "7 ÷ 2 = 3.5, floor is 3."
+          ],
+          "answer": "3"
+        },
+        "key_points": [
+          "print shows output.",
+          "Variables store data.",
+          "// gives whole-number division."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which function displays output in Python?",
+          "options": [
+            "input()",
+            "int()",
+            "len()",
+            "print()"
+          ],
+          "answer": 3,
+          "hint": "Show.",
+          "explain": "print()."
+        },
+        {
+          "q": "print(3 * 4) outputs…",
+          "options": [
+            "34",
+            "1",
+            "12",
+            "7"
+          ],
+          "answer": 2,
+          "hint": "Multiply.",
+          "explain": "12."
+        },
+        {
+          "q": "A comment in Python starts with…",
+          "options": [
+            "%%",
+            "#",
+            "//",
+            "<!--"
+          ],
+          "answer": 1,
+          "hint": "Hash.",
+          "explain": "#."
+        },
+        {
+          "q": "print(10 % 3) outputs…",
+          "options": [
+            "1",
+            "3",
+            "0",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "Remainder.",
+          "explain": "1."
+        },
+        {
+          "q": "int(\"5\") converts text to a…",
+          "options": [
+            "list",
+            "string",
+            "file",
+            "number"
+          ],
+          "answer": 3,
+          "hint": "Integer.",
+          "explain": "Number."
+        }
+      ]
+    },
+    {
+      "code": "selection-and-loops-in-programming",
+      "title": "Selection and loops in programming",
+      "summary": "Use if-statements and loops to control program flow.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Programs make decisions with selection and repeat actions with loops.",
+        "sections": [
+          {
+            "heading": "Selection",
+            "body": [
+              "if score >= 50: print(\"Pass\") else: print(\"Try again\"). elif adds more conditions."
+            ]
+          },
+          {
+            "heading": "Loops",
+            "body": [
+              "for i in range(5) repeats 5 times (0–4). while x < 10 repeats while the condition is true. Avoid infinite loops by changing the condition."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many times does for i in range(3): print(\"Hi\") print?",
+          "steps": [
+            "range(3) gives 0, 1, 2.",
+            "Three values."
+          ],
+          "answer": "3 times"
+        },
+        "key_points": [
+          "if/elif/else make decisions.",
+          "for repeats a set number of times.",
+          "while repeats while true."
+        ]
+      },
+      "practice": [
+        {
+          "q": "range(4) produces how many values?",
+          "options": [
+            "5",
+            "0",
+            "4",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "0–3.",
+          "explain": "4."
+        },
+        {
+          "q": "A loop that never ends is an…",
+          "options": [
+            "comment",
+            "infinite loop",
+            "if statement",
+            "variable"
+          ],
+          "answer": 1,
+          "hint": "Forever.",
+          "explain": "Infinite loop."
+        },
+        {
+          "q": "if x > 5 tests a…",
+          "options": [
+            "condition",
+            "loop",
+            "file",
+            "variable name"
+          ],
+          "answer": 0,
+          "hint": "True/false.",
+          "explain": "Condition."
+        },
+        {
+          "q": "Which loop repeats while a condition is true?",
+          "options": [
+            "for only",
+            "if",
+            "print",
+            "while"
+          ],
+          "answer": 3,
+          "hint": "Condition.",
+          "explain": "while."
+        },
+        {
+          "q": "elif means…",
+          "options": [
+            "error",
+            "exit",
+            "else if",
+            "end loop"
+          ],
+          "answer": 2,
+          "hint": "Another condition.",
+          "explain": "Else if."
+        }
+      ]
+    },
+    {
+      "code": "ict-careers-and-computer-ethics",
+      "title": "ICT careers and computer ethics",
+      "summary": "Explore ICT careers and ethical issues such as piracy, privacy and plagiarism.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "ICT offers many careers and comes with responsibilities.",
+        "sections": [
+          {
+            "heading": "Careers",
+            "body": [
+              "Software developer, data analyst, network engineer, cybersecurity analyst, UI/UX designer, computer technician, database administrator, IT teacher. Nigeria has growing tech hubs in Lagos, Abuja and Kano."
+            ]
+          },
+          {
+            "heading": "Ethics",
+            "body": [
+              "Do not pirate software or media, respect privacy, avoid plagiarism (credit sources), do not hack, and be kind online. Nigeria's Cybercrimes Act 2015 punishes online fraud."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Copying a classmate's online essay and submitting it as yours is called what?",
+          "steps": [
+            "Using others' work without credit.",
+            "This is plagiarism."
+          ],
+          "answer": "Plagiarism"
+        },
+        "key_points": [
+          "Many ICT careers exist.",
+          "Piracy and plagiarism are wrong.",
+          "Cybercrimes Act 2015."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Copying software illegally is…",
+          "options": [
+            "programming",
+            "backing up",
+            "formatting",
+            "piracy"
+          ],
+          "answer": 3,
+          "hint": "Illegal copy.",
+          "explain": "Piracy."
+        },
+        {
+          "q": "A person who protects systems from attacks is a…",
+          "options": [
+            "pilot",
+            "mechanic",
+            "cybersecurity analyst",
+            "chef"
+          ],
+          "answer": 2,
+          "hint": "Security.",
+          "explain": "Cybersecurity analyst."
+        },
+        {
+          "q": "Presenting others' work as your own is…",
+          "options": [
+            "editing",
+            "plagiarism",
+            "research",
+            "citation"
+          ],
+          "answer": 1,
+          "hint": "Credit.",
+          "explain": "Plagiarism."
+        },
+        {
+          "q": "Nigeria's law against online crime is the…",
+          "options": [
+            "Cybercrimes Act",
+            "Land Use Act",
+            "Child Rights Act",
+            "Electoral Act"
+          ],
+          "answer": 0,
+          "hint": "2015.",
+          "explain": "Cybercrimes Act."
+        },
+        {
+          "q": "Someone who writes programs is a…",
+          "options": [
+            "typist only",
+            "printer",
+            "hardware store",
+            "software developer"
+          ],
+          "answer": 3,
+          "hint": "Code.",
+          "explain": "Software developer."
+        }
+      ]
     }
   ]
 }

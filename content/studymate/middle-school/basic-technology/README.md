@@ -12,6 +12,24 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 4. Simple tools and machines
 5. Electricity basics
 6. Maintenance
+7. Wood and woodwork
+8. Metals and metalwork
+9. Plastics, ceramics and rubber
+10. Measuring and marking out
+11. Orthographic projection
+12. Isometric and oblique drawing
+13. Lettering, lines and dimensioning
+14. Plane geometry constructions
+15. Simple machines: levers and pulleys
+16. Gears, belts and mechanisms
+17. Electronics components
+18. Series and parallel circuits
+19. Household electrical wiring and safety
+20. Energy sources and technology
+21. Building construction basics
+22. Design process
+23. Finishing and surface treatment
+24. Technology and society
 
 ## Per topic
 

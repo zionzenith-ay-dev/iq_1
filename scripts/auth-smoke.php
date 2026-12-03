@@ -2154,7 +2154,7 @@ check('a roadmap for one class group has only that group’s topics', $g56['stag
 
 $grp = get('/learn/studymate?level=elementary&stage=p1-2')['body'];
 check('each class group lists every Elementary subject with its topics and a gap check', substr_count($grp, 'stage=p1-2">Gap check<') === count(sm_subjects('elementary'))
-    && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 3 mastered'));
+    && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
 check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
 
 $crashes = crash_count() - $crashesBefore;

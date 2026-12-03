@@ -13,6 +13,23 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 5. Energy and forces
 6. Earth and space
 7. Environment and conservation
+8. Classification of living things
+9. Reproduction in plants and animals
+10. Photosynthesis and plant nutrition
+11. Growth and development
+12. Diseases and their prevention
+13. First aid
+14. Elements, compounds and mixtures
+15. Separation of mixtures
+16. Acids, bases and salts
+17. Physical and chemical changes
+18. Work, energy and power
+19. Heat and temperature
+20. Light and mirrors
+21. Sound and waves
+22. Magnetism
+23. Weather and climate
+24. Habitats and adaptation
 
 ## Per topic
 

@@ -617,6 +617,1770 @@
           "explain": "It lists maintenance tasks and their timing."
         }
       ]
+    },
+    {
+      "code": "wood-and-woodwork",
+      "title": "Wood and woodwork",
+      "summary": "Identify types of wood, their properties and how timber is prepared and joined.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Wood is one of the most common materials in technology. It comes from trees and is grouped as hardwood or softwood.",
+        "sections": [
+          {
+            "heading": "Types of wood",
+            "body": [
+              "Hardwoods come from broad-leaved trees (iroko, mahogany, obeche, teak). Softwoods come from conifers (pine). Manufactured boards: plywood, chipboard, hardboard."
+            ]
+          },
+          {
+            "heading": "Preparing and joining",
+            "body": [
+              "Felling, conversion (sawing into planks) and seasoning (drying) prevent warping. Joints: butt, lap, mortise and tenon, dovetail; fixed with nails, screws or glue."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is timber seasoned before use?",
+          "steps": [
+            "Fresh timber holds a lot of water.",
+            "Drying it reduces shrinking, warping and decay."
+          ],
+          "answer": "To remove moisture so it does not warp, shrink or rot"
+        },
+        "key_points": [
+          "Hardwood vs softwood.",
+          "Seasoning removes moisture.",
+          "Common joints: butt, lap, mortise and tenon, dovetail."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Iroko is a…",
+          "options": [
+            "plastic",
+            "hardwood",
+            "softwood",
+            "metal"
+          ],
+          "answer": 1,
+          "hint": "Nigerian timber.",
+          "explain": "Hardwood."
+        },
+        {
+          "q": "Drying timber is called…",
+          "options": [
+            "seasoning",
+            "conversion",
+            "felling",
+            "planing"
+          ],
+          "answer": 0,
+          "hint": "Remove water.",
+          "explain": "Seasoning."
+        },
+        {
+          "q": "Plywood is a…",
+          "options": [
+            "natural hardwood",
+            "metal sheet",
+            "ceramic",
+            "manufactured board"
+          ],
+          "answer": 3,
+          "hint": "Layers glued.",
+          "explain": "Manufactured board."
+        },
+        {
+          "q": "A strong joint used for table legs is the…",
+          "options": [
+            "nail only",
+            "tape joint",
+            "mortise and tenon",
+            "butt joint"
+          ],
+          "answer": 2,
+          "hint": "Slot and tongue.",
+          "explain": "Mortise and tenon."
+        },
+        {
+          "q": "Cutting a log into planks is…",
+          "options": [
+            "sanding",
+            "conversion",
+            "seasoning",
+            "finishing"
+          ],
+          "answer": 1,
+          "hint": "Sawing.",
+          "explain": "Conversion."
+        }
+      ]
+    },
+    {
+      "code": "metals-and-metalwork",
+      "title": "Metals and metalwork",
+      "summary": "Classify metals as ferrous and non-ferrous and describe basic metalwork processes.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Metals are strong, conduct heat and electricity, and can be shaped. They are grouped by whether they contain iron.",
+        "sections": [
+          {
+            "heading": "Classes of metal",
+            "body": [
+              "Ferrous (contain iron): cast iron, mild steel, stainless steel — most rust and are magnetic. Non-ferrous: aluminium, copper, brass, lead, zinc. Alloys are mixtures of metals (brass = copper + zinc)."
+            ]
+          },
+          {
+            "heading": "Processes",
+            "body": [
+              "Marking out (scriber, try square), cutting (hacksaw, tin snips), filing, drilling, bending, joining (riveting, soldering, welding) and finishing (painting, galvanising)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are roofing sheets often galvanised?",
+          "steps": [
+            "Steel rusts in rain.",
+            "A zinc coating protects it."
+          ],
+          "answer": "The zinc coating stops the steel from rusting"
+        },
+        "key_points": [
+          "Ferrous metals contain iron.",
+          "Alloys mix metals.",
+          "Protect metal from rust by coating."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Mild steel is…",
+          "options": [
+            "ferrous",
+            "non-ferrous",
+            "a plastic",
+            "a ceramic"
+          ],
+          "answer": 0,
+          "hint": "Contains iron.",
+          "explain": "Ferrous."
+        },
+        {
+          "q": "Brass is an alloy of copper and…",
+          "options": [
+            "iron",
+            "lead",
+            "gold",
+            "zinc"
+          ],
+          "answer": 3,
+          "hint": "Yellow alloy.",
+          "explain": "Zinc."
+        },
+        {
+          "q": "A hacksaw is used to…",
+          "options": [
+            "drill holes",
+            "measure angles",
+            "cut metal",
+            "mark wood"
+          ],
+          "answer": 2,
+          "hint": "Fine teeth.",
+          "explain": "Cut metal."
+        },
+        {
+          "q": "Coating steel with zinc is…",
+          "options": [
+            "casting",
+            "galvanising",
+            "soldering",
+            "riveting"
+          ],
+          "answer": 1,
+          "hint": "Anti-rust.",
+          "explain": "Galvanising."
+        },
+        {
+          "q": "Which metal is non-ferrous?",
+          "options": [
+            "aluminium",
+            "cast iron",
+            "mild steel",
+            "wrought iron"
+          ],
+          "answer": 0,
+          "hint": "No iron.",
+          "explain": "Aluminium."
+        }
+      ]
+    },
+    {
+      "code": "plastics-ceramics-and-rubber",
+      "title": "Plastics, ceramics and rubber",
+      "summary": "Describe properties and uses of plastics, ceramics, glass and rubber.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Besides wood and metal, technologists use plastics, ceramics, glass and rubber for their special properties.",
+        "sections": [
+          {
+            "heading": "Plastics",
+            "body": [
+              "Thermoplastics soften when heated and can be reshaped (PVC pipes, bottles). Thermosetting plastics set hard permanently (electrical sockets, pot handles). Plastics are light, waterproof and insulate electricity."
+            ]
+          },
+          {
+            "heading": "Ceramics, glass and rubber",
+            "body": [
+              "Ceramics (clay bricks, tiles, plates) resist heat; glass is transparent; rubber (from latex) is elastic, waterproof and insulating — used for tyres, seals and gloves."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why are electrical sockets made from thermosetting plastic?",
+          "steps": [
+            "Sockets get warm and must insulate.",
+            "Thermosets do not soften with heat."
+          ],
+          "answer": "They insulate and will not soften when warm"
+        },
+        "key_points": [
+          "Thermoplastics remould; thermosets do not.",
+          "Ceramics resist heat.",
+          "Rubber is elastic and insulating."
+        ]
+      },
+      "practice": [
+        {
+          "q": "PVC water pipes are…",
+          "options": [
+            "thermoplastic",
+            "ceramic",
+            "ferrous",
+            "hardwood"
+          ],
+          "answer": 0,
+          "hint": "Reshape with heat.",
+          "explain": "Thermoplastic."
+        },
+        {
+          "q": "Rubber comes from…",
+          "options": [
+            "clay",
+            "sand",
+            "iron ore",
+            "latex"
+          ],
+          "answer": 3,
+          "hint": "Rubber tree.",
+          "explain": "Latex."
+        },
+        {
+          "q": "Clay bricks are…",
+          "options": [
+            "metals",
+            "textiles",
+            "ceramics",
+            "plastics"
+          ],
+          "answer": 2,
+          "hint": "Fired clay.",
+          "explain": "Ceramics."
+        },
+        {
+          "q": "Glass is made mainly from…",
+          "options": [
+            "copper",
+            "sand",
+            "wood",
+            "rubber"
+          ],
+          "answer": 1,
+          "hint": "Silica.",
+          "explain": "Sand."
+        },
+        {
+          "q": "A property of plastics is that they…",
+          "options": [
+            "insulate electricity",
+            "rust",
+            "are magnetic",
+            "conduct heat well"
+          ],
+          "answer": 0,
+          "hint": "Cable coating.",
+          "explain": "Insulate electricity."
+        }
+      ]
+    },
+    {
+      "code": "measuring-and-marking-out",
+      "title": "Measuring and marking out",
+      "summary": "Use measuring and marking-out tools accurately in wood and metal work.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Accurate measuring and marking out prevent waste and make parts fit together.",
+        "sections": [
+          {
+            "heading": "Tools",
+            "body": [
+              "Steel rule and tape (length), try square (right angles), marking gauge (lines parallel to an edge), scriber (on metal), pencil and marking knife (on wood), vernier calipers and micrometer (very small measurements)."
+            ]
+          },
+          {
+            "heading": "Good practice",
+            "body": [
+              "Measure twice, cut once. Work from a straight, true face edge. Use SI units (mm) and mark the waste side of the line."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which tool checks that two edges meet at 90°?",
+          "steps": [
+            "A right angle is 90°.",
+            "The try square has a fixed right angle."
+          ],
+          "answer": "Try square"
+        },
+        "key_points": [
+          "Measure twice, cut once.",
+          "Try square checks right angles.",
+          "Scribers mark metal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A scriber is used to mark…",
+          "options": [
+            "glass only",
+            "metal",
+            "paper",
+            "cloth"
+          ],
+          "answer": 1,
+          "hint": "Scratch lines.",
+          "explain": "Metal."
+        },
+        {
+          "q": "Very small diameters are measured with a…",
+          "options": [
+            "micrometer",
+            "tape",
+            "hammer",
+            "try square"
+          ],
+          "answer": 0,
+          "hint": "Precision.",
+          "explain": "Micrometer."
+        },
+        {
+          "q": "Lines parallel to an edge on wood are drawn with a…",
+          "options": [
+            "hacksaw",
+            "file",
+            "chisel",
+            "marking gauge"
+          ],
+          "answer": 3,
+          "hint": "Spur.",
+          "explain": "Marking gauge."
+        },
+        {
+          "q": "Technical drawings usually measure in…",
+          "options": [
+            "yards",
+            "kilograms",
+            "millimetres",
+            "miles"
+          ],
+          "answer": 2,
+          "hint": "SI.",
+          "explain": "mm."
+        },
+        {
+          "q": "\"Measure twice, cut once\" helps to…",
+          "options": [
+            "skip safety",
+            "avoid waste",
+            "cut faster",
+            "blunt tools"
+          ],
+          "answer": 1,
+          "hint": "Accuracy.",
+          "explain": "Avoid waste."
+        }
+      ]
+    },
+    {
+      "code": "orthographic-projection",
+      "title": "Orthographic projection",
+      "summary": "Draw front, side and plan views of simple objects in first and third angle projection.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Orthographic projection shows a 3D object as separate 2D views so it can be made accurately.",
+        "sections": [
+          {
+            "heading": "The views",
+            "body": [
+              "Front elevation (looking from the front), end/side elevation (from the side) and plan (from above). Hidden edges are shown with dashed lines."
+            ]
+          },
+          {
+            "heading": "First and third angle",
+            "body": [
+              "First angle: plan below the front view, left view on the right. Third angle: plan above the front view. Each drawing shows its projection symbol."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In first angle projection, where is the plan placed?",
+          "steps": [
+            "The plan is the view from above.",
+            "In first angle it is drawn below the front elevation."
+          ],
+          "answer": "Below the front elevation"
+        },
+        "key_points": [
+          "Three views: front, end, plan.",
+          "Dashed lines show hidden edges.",
+          "Label first or third angle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The view from above is the…",
+          "options": [
+            "front elevation",
+            "end elevation",
+            "section",
+            "plan"
+          ],
+          "answer": 3,
+          "hint": "Top.",
+          "explain": "Plan."
+        },
+        {
+          "q": "Hidden edges are drawn as…",
+          "options": [
+            "chain lines",
+            "arrows",
+            "dashed lines",
+            "thick lines"
+          ],
+          "answer": 2,
+          "hint": "Short dashes.",
+          "explain": "Dashed lines."
+        },
+        {
+          "q": "In third angle projection the plan is…",
+          "options": [
+            "not drawn",
+            "above the front view",
+            "below the front view",
+            "to the left only"
+          ],
+          "answer": 1,
+          "hint": "Third angle.",
+          "explain": "Above."
+        },
+        {
+          "q": "Orthographic drawings show objects in…",
+          "options": [
+            "2D views",
+            "one 3D picture",
+            "colour photos",
+            "animations"
+          ],
+          "answer": 0,
+          "hint": "Flat views.",
+          "explain": "2D views."
+        },
+        {
+          "q": "The view from the front is the…",
+          "options": [
+            "plan",
+            "isometric",
+            "perspective",
+            "front elevation"
+          ],
+          "answer": 3,
+          "hint": "Front.",
+          "explain": "Front elevation."
+        }
+      ]
+    },
+    {
+      "code": "isometric-and-oblique-drawing",
+      "title": "Isometric and oblique drawing",
+      "summary": "Make pictorial drawings using isometric (30°) and oblique (45°) methods.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Pictorial drawings show an object in 3D so people can see what it looks like.",
+        "sections": [
+          {
+            "heading": "Isometric",
+            "body": [
+              "Vertical edges stay vertical; horizontal edges are drawn at 30° to the horizontal. All lengths are true. Circles become ellipses."
+            ]
+          },
+          {
+            "heading": "Oblique",
+            "body": [
+              "The front face is drawn true shape; receding lines go back at 45°. In cabinet oblique the receding lines are drawn half length to look realistic."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Draw a 40 mm cube in cabinet oblique. How long are the receding lines?",
+          "steps": [
+            "Cabinet oblique halves receding depth.",
+            "40 ÷ 2 = 20 mm."
+          ],
+          "answer": "20 mm at 45°"
+        },
+        "key_points": [
+          "Isometric: 30° lines.",
+          "Oblique: true front, 45° depth.",
+          "Cabinet oblique halves depth."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Isometric drawing uses angles of…",
+          "options": [
+            "90° only",
+            "30°",
+            "45°",
+            "60°"
+          ],
+          "answer": 1,
+          "hint": "Iso set square.",
+          "explain": "30°."
+        },
+        {
+          "q": "Oblique receding lines are usually drawn at…",
+          "options": [
+            "45°",
+            "30°",
+            "15°",
+            "75°"
+          ],
+          "answer": 0,
+          "hint": "Oblique.",
+          "explain": "45°."
+        },
+        {
+          "q": "In oblique drawing, the front face is drawn…",
+          "options": [
+            "at 30°",
+            "as an ellipse",
+            "half size",
+            "true shape"
+          ],
+          "answer": 3,
+          "hint": "Facing you.",
+          "explain": "True shape."
+        },
+        {
+          "q": "Cabinet oblique draws depth at…",
+          "options": [
+            "full length",
+            "zero",
+            "half length",
+            "double length"
+          ],
+          "answer": 2,
+          "hint": "Realistic.",
+          "explain": "Half length."
+        },
+        {
+          "q": "A circle in isometric drawing appears as an…",
+          "options": [
+            "circle",
+            "ellipse",
+            "square",
+            "triangle"
+          ],
+          "answer": 1,
+          "hint": "Squashed.",
+          "explain": "Ellipse."
+        }
+      ]
+    },
+    {
+      "code": "lettering-lines-and-dimensioning",
+      "title": "Lettering, lines and dimensioning",
+      "summary": "Use standard lines, lettering and dimensioning on technical drawings.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Technical drawings follow standard conventions so anyone can read them.",
+        "sections": [
+          {
+            "heading": "Types of line",
+            "body": [
+              "Thick continuous (visible outlines), thin continuous (dimension and projection lines), dashed (hidden detail), chain (centre lines)."
+            ]
+          },
+          {
+            "heading": "Lettering and dimensioning",
+            "body": [
+              "Use clear upper-case letters of equal height. Dimensions are in mm, placed above the dimension line with arrowheads touching projection lines, and are not repeated. A title block gives name, scale, date and projection."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which line shows the centre of a circle?",
+          "steps": [
+            "Centre lines are drawn as long-short chain lines.",
+            "Thin chain lines mark axes and centres."
+          ],
+          "answer": "A thin chain line"
+        },
+        "key_points": [
+          "Thick lines for outlines.",
+          "Chain lines for centres.",
+          "Dimension in mm, once only."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Visible outlines are drawn with…",
+          "options": [
+            "thick continuous lines",
+            "dashed lines",
+            "chain lines",
+            "dots"
+          ],
+          "answer": 0,
+          "hint": "Main shape.",
+          "explain": "Thick continuous."
+        },
+        {
+          "q": "Centre lines are drawn as…",
+          "options": [
+            "thick lines",
+            "zig-zags",
+            "arrows only",
+            "chain lines"
+          ],
+          "answer": 3,
+          "hint": "Long-short.",
+          "explain": "Chain lines."
+        },
+        {
+          "q": "Dimensions on drawings are usually in…",
+          "options": [
+            "inches only",
+            "feet",
+            "mm",
+            "km"
+          ],
+          "answer": 2,
+          "hint": "Standard.",
+          "explain": "mm."
+        },
+        {
+          "q": "The title block includes the…",
+          "options": [
+            "price only",
+            "scale",
+            "colour of pencil",
+            "weather"
+          ],
+          "answer": 1,
+          "hint": "Details.",
+          "explain": "Scale."
+        },
+        {
+          "q": "Dimension lines end with…",
+          "options": [
+            "arrowheads",
+            "circles",
+            "crosses",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Touch projection lines.",
+          "explain": "Arrowheads."
+        }
+      ]
+    },
+    {
+      "code": "plane-geometry-constructions",
+      "title": "Plane geometry constructions",
+      "summary": "Bisect lines and angles, construct angles and polygons with compass and ruler.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Geometrical constructions help draughtsmen make accurate shapes without measuring angles by protractor.",
+        "sections": [
+          {
+            "heading": "Basic constructions",
+            "body": [
+              "Bisect a line (two arcs from each end), bisect an angle, construct 60° (equilateral arc), 90° (perpendicular), 30° and 45° by bisecting."
+            ]
+          },
+          {
+            "heading": "Shapes",
+            "body": [
+              "Construct triangles from given sides, squares, hexagons (step the radius six times round a circle), and divide a line into equal parts using parallel lines."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you construct a 30° angle with compass and ruler?",
+          "steps": [
+            "Construct 60° using equal arcs.",
+            "Bisect it to get 30°."
+          ],
+          "answer": "Construct 60°, then bisect it"
+        },
+        "key_points": [
+          "Bisecting halves lines and angles.",
+          "60° comes from an equilateral triangle.",
+          "Hexagon: radius stepped six times."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Bisecting a 90° angle gives…",
+          "options": [
+            "45°",
+            "30°",
+            "60°",
+            "180°"
+          ],
+          "answer": 0,
+          "hint": "Half.",
+          "explain": "45°."
+        },
+        {
+          "q": "A regular hexagon has how many sides?",
+          "options": [
+            "5",
+            "8",
+            "7",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Hex.",
+          "explain": "6."
+        },
+        {
+          "q": "To bisect a line means to…",
+          "options": [
+            "erase it",
+            "rotate it",
+            "cut it into two equal parts",
+            "double it"
+          ],
+          "answer": 2,
+          "hint": "Halve.",
+          "explain": "Two equal parts."
+        },
+        {
+          "q": "Arcs of equal radius from each end of a line give an angle of…",
+          "options": [
+            "120°",
+            "60°",
+            "90°",
+            "45°"
+          ],
+          "answer": 1,
+          "hint": "Equilateral.",
+          "explain": "60°."
+        },
+        {
+          "q": "The main construction tools are a compass and a…",
+          "options": [
+            "straight edge",
+            "hammer",
+            "saw",
+            "file"
+          ],
+          "answer": 0,
+          "hint": "Ruler.",
+          "explain": "Straight edge."
+        }
+      ]
+    },
+    {
+      "code": "simple-machines-levers-and-pulleys",
+      "title": "Simple machines: levers and pulleys",
+      "summary": "Explain levers, pulleys, the inclined plane and calculate mechanical advantage.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Machines make work easier by changing the size or direction of a force.",
+        "sections": [
+          {
+            "heading": "Levers",
+            "body": [
+              "A lever turns about a fulcrum. First class: fulcrum in middle (seesaw, scissors). Second class: load in middle (wheelbarrow). Third class: effort in middle (tweezers, fishing rod)."
+            ]
+          },
+          {
+            "heading": "Mechanical advantage",
+            "body": [
+              "MA = load ÷ effort. Velocity ratio = distance moved by effort ÷ distance moved by load. Efficiency = MA ÷ VR × 100%. Pulleys, screws, wheel and axle and inclined planes are other simple machines."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A machine lifts a 600 N load with 200 N effort. Find MA.",
+          "steps": [
+            "MA = load ÷ effort.",
+            "600 ÷ 200 = 3."
+          ],
+          "answer": "MA = 3"
+        },
+        "key_points": [
+          "Three classes of lever.",
+          "MA = load ÷ effort.",
+          "Efficiency is always below 100%."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A wheelbarrow is a lever of the…",
+          "options": [
+            "third class",
+            "fourth class",
+            "second class",
+            "first class"
+          ],
+          "answer": 2,
+          "hint": "Load in middle.",
+          "explain": "Second class."
+        },
+        {
+          "q": "MA when 800 N is lifted with 200 N is…",
+          "options": [
+            "0.25",
+            "4",
+            "600",
+            "1000"
+          ],
+          "answer": 1,
+          "hint": "800 ÷ 200.",
+          "explain": "4."
+        },
+        {
+          "q": "The pivot of a lever is the…",
+          "options": [
+            "fulcrum",
+            "load",
+            "effort",
+            "axle"
+          ],
+          "answer": 0,
+          "hint": "Turning point.",
+          "explain": "Fulcrum."
+        },
+        {
+          "q": "A ramp is an example of an…",
+          "options": [
+            "pulley",
+            "gear",
+            "lever",
+            "inclined plane"
+          ],
+          "answer": 3,
+          "hint": "Slope.",
+          "explain": "Inclined plane."
+        },
+        {
+          "q": "Machines are never 100% efficient because of…",
+          "options": [
+            "colour",
+            "size",
+            "friction",
+            "gravity only"
+          ],
+          "answer": 2,
+          "hint": "Energy loss.",
+          "explain": "Friction."
+        }
+      ]
+    },
+    {
+      "code": "gears-belts-and-mechanisms",
+      "title": "Gears, belts and mechanisms",
+      "summary": "Describe gears, belt drives and cams and calculate simple gear ratios.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Mechanisms transmit motion and force from one part of a machine to another.",
+        "sections": [
+          {
+            "heading": "Gears and drives",
+            "body": [
+              "Gear ratio = teeth on driven ÷ teeth on driver. Meshing gears turn in opposite directions; an idler gear keeps the same direction. Belt and chain drives (bicycle) link wheels far apart."
+            ]
+          },
+          {
+            "heading": "Types of motion",
+            "body": [
+              "Rotary (turning), linear (straight line), reciprocating (back and forth) and oscillating (swinging). A cam changes rotary to reciprocating motion; a rack and pinion changes rotary to linear."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 10-tooth driver turns a 40-tooth gear. What is the gear ratio?",
+          "steps": [
+            "Ratio = driven ÷ driver.",
+            "40 ÷ 10 = 4, so 4:1."
+          ],
+          "answer": "4:1 — the driven gear turns once for every 4 turns of the driver"
+        },
+        "key_points": [
+          "Gear ratio = driven ÷ driver.",
+          "Meshing gears reverse direction.",
+          "Cams make reciprocating motion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A bicycle uses a…",
+          "options": [
+            "rack and pinion",
+            "lever only",
+            "chain drive",
+            "cam"
+          ],
+          "answer": 2,
+          "hint": "Pedals to wheel.",
+          "explain": "Chain drive."
+        },
+        {
+          "q": "Two meshing gears turn in…",
+          "options": [
+            "random directions",
+            "opposite directions",
+            "the same direction",
+            "no direction"
+          ],
+          "answer": 1,
+          "hint": "Teeth push.",
+          "explain": "Opposite directions."
+        },
+        {
+          "q": "Driver 20 teeth, driven 60 teeth. Ratio =",
+          "options": [
+            "3:1",
+            "1:3",
+            "40:1",
+            "2:1"
+          ],
+          "answer": 0,
+          "hint": "60 ÷ 20.",
+          "explain": "3:1."
+        },
+        {
+          "q": "A swing moves with…",
+          "options": [
+            "rotary motion",
+            "linear motion",
+            "no motion",
+            "oscillating motion"
+          ],
+          "answer": 3,
+          "hint": "Arc.",
+          "explain": "Oscillating."
+        },
+        {
+          "q": "Rack and pinion changes rotary motion to…",
+          "options": [
+            "heat",
+            "sound",
+            "linear motion",
+            "oscillating motion"
+          ],
+          "answer": 2,
+          "hint": "Straight line.",
+          "explain": "Linear."
+        }
+      ]
+    },
+    {
+      "code": "electronics-components",
+      "title": "Electronics components",
+      "summary": "Identify resistors, diodes, LEDs, capacitors and transistors and their circuit symbols.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Electronic circuits use small components to control current and signals.",
+        "sections": [
+          {
+            "heading": "Components",
+            "body": [
+              "Resistor (limits current; colour bands show value), diode (lets current flow one way), LED (lights up, needs a resistor), capacitor (stores charge), transistor (switch/amplifier), LDR (resistance falls in light), thermistor (resistance changes with temperature)."
+            ]
+          },
+          {
+            "heading": "Symbols and safety",
+            "body": [
+              "Every component has a standard symbol. Use a multimeter to measure voltage, current and resistance. Handle a soldering iron with care."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does an LED need a resistor in series?",
+          "steps": [
+            "LEDs can only take small currents.",
+            "The resistor limits current so the LED does not burn out."
+          ],
+          "answer": "To limit the current and protect the LED"
+        },
+        "key_points": [
+          "Resistors limit current.",
+          "Diodes conduct one way.",
+          "LDRs respond to light."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A component that allows current one way only is a…",
+          "options": [
+            "capacitor",
+            "fuse",
+            "diode",
+            "resistor"
+          ],
+          "answer": 2,
+          "hint": "One-way.",
+          "explain": "Diode."
+        },
+        {
+          "q": "A component that stores charge is a…",
+          "options": [
+            "switch",
+            "capacitor",
+            "resistor",
+            "LED"
+          ],
+          "answer": 1,
+          "hint": "Store.",
+          "explain": "Capacitor."
+        },
+        {
+          "q": "An LDR's resistance falls when…",
+          "options": [
+            "light increases",
+            "it gets dark",
+            "it gets wet",
+            "it is cut"
+          ],
+          "answer": 0,
+          "hint": "Light dependent.",
+          "explain": "Light increases."
+        },
+        {
+          "q": "A meter that measures volts, amps and ohms is a…",
+          "options": [
+            "thermometer",
+            "barometer",
+            "compass",
+            "multimeter"
+          ],
+          "answer": 3,
+          "hint": "Many measures.",
+          "explain": "Multimeter."
+        },
+        {
+          "q": "A transistor can work as a…",
+          "options": [
+            "battery",
+            "bulb",
+            "switch",
+            "magnet"
+          ],
+          "answer": 2,
+          "hint": "Electronic.",
+          "explain": "Switch."
+        }
+      ]
+    },
+    {
+      "code": "series-and-parallel-circuits",
+      "title": "Series and parallel circuits",
+      "summary": "Build and compare series and parallel circuits and use Ohm's law.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Components can be connected in a single loop (series) or in branches (parallel).",
+        "sections": [
+          {
+            "heading": "Series and parallel",
+            "body": [
+              "Series: one path, same current everywhere; if one bulb fails, all go out. Parallel: several paths; each branch works on its own, as in house wiring."
+            ]
+          },
+          {
+            "heading": "Ohm's law",
+            "body": [
+              "V = I × R (voltage = current × resistance). Series resistors add: R = R₁ + R₂."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the current when 12 V is across a 4 Ω resistor.",
+          "steps": [
+            "I = V ÷ R.",
+            "12 ÷ 4 = 3."
+          ],
+          "answer": "3 A"
+        },
+        "key_points": [
+          "Series: one path.",
+          "Parallel: branches work independently.",
+          "V = IR."
+        ]
+      },
+      "practice": [
+        {
+          "q": "House lights are wired in…",
+          "options": [
+            "parallel",
+            "series",
+            "a single loop",
+            "no circuit"
+          ],
+          "answer": 0,
+          "hint": "Independent switches.",
+          "explain": "Parallel."
+        },
+        {
+          "q": "In a series circuit, if one bulb blows…",
+          "options": [
+            "others get brighter",
+            "nothing changes",
+            "it repairs itself",
+            "all go out"
+          ],
+          "answer": 3,
+          "hint": "Broken path.",
+          "explain": "All go out."
+        },
+        {
+          "q": "V = 9 V, R = 3 Ω. I =",
+          "options": [
+            "6 A",
+            "12 A",
+            "3 A",
+            "27 A"
+          ],
+          "answer": 2,
+          "hint": "V ÷ R.",
+          "explain": "3 A."
+        },
+        {
+          "q": "Resistors of 2 Ω and 5 Ω in series total…",
+          "options": [
+            "2.5 Ω",
+            "7 Ω",
+            "10 Ω",
+            "3 Ω"
+          ],
+          "answer": 1,
+          "hint": "Add.",
+          "explain": "7 Ω."
+        },
+        {
+          "q": "The unit of resistance is the…",
+          "options": [
+            "ohm",
+            "volt",
+            "ampere",
+            "watt"
+          ],
+          "answer": 0,
+          "hint": "Ω.",
+          "explain": "Ohm."
+        }
+      ]
+    },
+    {
+      "code": "household-electrical-wiring-and-safety",
+      "title": "Household electrical wiring and safety",
+      "summary": "Describe household wiring, fuses, earthing and electrical safety.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Electricity in homes is useful but dangerous if wiring is poor.",
+        "sections": [
+          {
+            "heading": "Wiring",
+            "body": [
+              "Live (brown), neutral (blue) and earth (green/yellow) wires. Fuses and circuit breakers cut the supply if too much current flows. Earthing carries fault current safely to the ground."
+            ]
+          },
+          {
+            "heading": "Safety",
+            "body": [
+              "Do not overload sockets, keep water away, replace damaged cables, switch off before repairs, and never touch someone being electrocuted — switch off the supply first."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a plug have a fuse?",
+          "steps": [
+            "Faults can cause very large currents.",
+            "The fuse melts and breaks the circuit."
+          ],
+          "answer": "To cut off the current if it becomes too large and prevent fire"
+        },
+        "key_points": [
+          "Live brown, neutral blue, earth green/yellow.",
+          "Fuses melt to protect circuits.",
+          "Switch off supply before helping a shocked person."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The earth wire is coloured…",
+          "options": [
+            "blue",
+            "red",
+            "green and yellow",
+            "brown"
+          ],
+          "answer": 2,
+          "hint": "Stripes.",
+          "explain": "Green and yellow."
+        },
+        {
+          "q": "A fuse protects by…",
+          "options": [
+            "adding voltage",
+            "melting when current is too high",
+            "storing charge",
+            "making light"
+          ],
+          "answer": 1,
+          "hint": "Thin wire.",
+          "explain": "Melting."
+        },
+        {
+          "q": "Overloading a socket can cause…",
+          "options": [
+            "fire",
+            "cooling",
+            "more savings",
+            "better light"
+          ],
+          "answer": 0,
+          "hint": "Overheating.",
+          "explain": "Fire."
+        },
+        {
+          "q": "Before repairing a socket you should…",
+          "options": [
+            "wet your hands",
+            "leave it on",
+            "use a metal spoon",
+            "switch off the supply"
+          ],
+          "answer": 3,
+          "hint": "Isolate.",
+          "explain": "Switch off."
+        },
+        {
+          "q": "The live wire is coloured…",
+          "options": [
+            "green",
+            "black and white",
+            "brown",
+            "blue"
+          ],
+          "answer": 2,
+          "hint": "Live.",
+          "explain": "Brown."
+        }
+      ]
+    },
+    {
+      "code": "energy-sources-and-technology",
+      "title": "Energy sources and technology",
+      "summary": "Compare renewable and non-renewable energy sources and their technologies.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Technology turns energy sources into useful forms such as electricity and heat.",
+        "sections": [
+          {
+            "heading": "Sources",
+            "body": [
+              "Non-renewable: crude oil, natural gas, coal (Nigeria has all three). Renewable: solar, wind, hydro (Kainji, Jebba, Shiroro dams), biomass."
+            ]
+          },
+          {
+            "heading": "Technologies",
+            "body": [
+              "Solar panels and inverters, generators, hydroelectric turbines, wind turbines, biogas digesters. Renewables reduce pollution and are sustainable."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name a hydroelectric power station in Nigeria.",
+          "steps": [
+            "Hydro stations use dams on rivers.",
+            "Kainji is on the River Niger."
+          ],
+          "answer": "Kainji Dam"
+        },
+        "key_points": [
+          "Renewables do not run out.",
+          "Nigeria has oil, gas and coal.",
+          "Solar and hydro are clean."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Solar panels change sunlight into…",
+          "options": [
+            "water",
+            "electricity",
+            "oil",
+            "wind"
+          ],
+          "answer": 1,
+          "hint": "Photovoltaic.",
+          "explain": "Electricity."
+        },
+        {
+          "q": "A renewable energy source is…",
+          "options": [
+            "wind",
+            "coal",
+            "crude oil",
+            "natural gas"
+          ],
+          "answer": 0,
+          "hint": "Never runs out.",
+          "explain": "Wind."
+        },
+        {
+          "q": "Kainji Dam produces…",
+          "options": [
+            "nuclear power",
+            "coal",
+            "petrol",
+            "hydroelectric power"
+          ],
+          "answer": 3,
+          "hint": "Water turbines.",
+          "explain": "Hydro."
+        },
+        {
+          "q": "Biogas is made from…",
+          "options": [
+            "iron ore",
+            "glass",
+            "animal and plant waste",
+            "sand"
+          ],
+          "answer": 2,
+          "hint": "Digestion.",
+          "explain": "Waste."
+        },
+        {
+          "q": "Burning fossil fuels releases…",
+          "options": [
+            "nothing",
+            "carbon dioxide",
+            "pure oxygen",
+            "only water"
+          ],
+          "answer": 1,
+          "hint": "Greenhouse gas.",
+          "explain": "CO₂."
+        }
+      ]
+    },
+    {
+      "code": "building-construction-basics",
+      "title": "Building construction basics",
+      "summary": "Describe building materials, foundations and stages of building a house.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Building construction turns a plan into a safe, lasting structure.",
+        "sections": [
+          {
+            "heading": "Materials",
+            "body": [
+              "Cement, sand, gravel (aggregate), water, blocks, bricks, steel reinforcement rods, timber, roofing sheets. Concrete = cement + sand + gravel + water; reinforced concrete adds steel."
+            ]
+          },
+          {
+            "heading": "Stages",
+            "body": [
+              "Site clearing, setting out, digging and casting foundations, building walls (blockwork), lintels over openings, roofing, plastering, electrical and plumbing, painting and finishing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is mixed to make concrete?",
+          "steps": [
+            "Concrete binds aggregate with cement paste.",
+            "Cement, sand, gravel and water."
+          ],
+          "answer": "Cement, sand, gravel and water"
+        },
+        "key_points": [
+          "Foundations spread the load.",
+          "Reinforced concrete uses steel rods.",
+          "Lintels support walls over openings."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The part of a building below ground that carries the load is the…",
+          "options": [
+            "foundation",
+            "roof",
+            "lintel",
+            "window"
+          ],
+          "answer": 0,
+          "hint": "Base.",
+          "explain": "Foundation."
+        },
+        {
+          "q": "Steel rods in concrete make it…",
+          "options": [
+            "weaker",
+            "plastic",
+            "wooden",
+            "reinforced"
+          ],
+          "answer": 3,
+          "hint": "Tension.",
+          "explain": "Reinforced."
+        },
+        {
+          "q": "A lintel is placed…",
+          "options": [
+            "on the roof",
+            "in the toilet",
+            "above doors and windows",
+            "under the floor"
+          ],
+          "answer": 2,
+          "hint": "Openings.",
+          "explain": "Above openings."
+        },
+        {
+          "q": "Gravel in concrete is called…",
+          "options": [
+            "plaster",
+            "coarse aggregate",
+            "cement",
+            "mortar"
+          ],
+          "answer": 1,
+          "hint": "Stones.",
+          "explain": "Coarse aggregate."
+        },
+        {
+          "q": "Covering walls with a smooth layer of mortar is…",
+          "options": [
+            "plastering",
+            "roofing",
+            "setting out",
+            "excavating"
+          ],
+          "answer": 0,
+          "hint": "Smooth finish.",
+          "explain": "Plastering."
+        }
+      ]
+    },
+    {
+      "code": "design-process",
+      "title": "Design process",
+      "summary": "Follow the design process from identifying a need to evaluating a finished product.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Designers solve problems step by step so that products meet people's needs.",
+        "sections": [
+          {
+            "heading": "Stages",
+            "body": [
+              "Identify the problem or need, write a design brief, research, write a specification, generate ideas (sketches), choose and develop the best idea, plan and make, test and evaluate."
+            ]
+          },
+          {
+            "heading": "Good design",
+            "body": [
+              "A good product works well (function), looks good (aesthetics), is safe, affordable, uses suitable materials and is easy to maintain."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A student designs a phone stand. What should they do after making it?",
+          "steps": [
+            "The last stage checks the product.",
+            "Test it with a phone and compare it with the specification."
+          ],
+          "answer": "Test and evaluate it against the specification"
+        },
+        "key_points": [
+          "Start from a need.",
+          "Specification lists requirements.",
+          "Always test and evaluate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A short statement of the problem to solve is a…",
+          "options": [
+            "evaluation",
+            "sketch",
+            "design brief",
+            "specification"
+          ],
+          "answer": 2,
+          "hint": "Brief.",
+          "explain": "Design brief."
+        },
+        {
+          "q": "A list of requirements a product must meet is a…",
+          "options": [
+            "drawing",
+            "specification",
+            "brief",
+            "portfolio"
+          ],
+          "answer": 1,
+          "hint": "Criteria.",
+          "explain": "Specification."
+        },
+        {
+          "q": "The last stage of the design process is…",
+          "options": [
+            "evaluation",
+            "research",
+            "sketching",
+            "identifying a need"
+          ],
+          "answer": 0,
+          "hint": "Check.",
+          "explain": "Evaluation."
+        },
+        {
+          "q": "How a product looks is its…",
+          "options": [
+            "function",
+            "cost",
+            "ergonomics",
+            "aesthetics"
+          ],
+          "answer": 3,
+          "hint": "Appearance.",
+          "explain": "Aesthetics."
+        },
+        {
+          "q": "Drawing quick ideas on paper is…",
+          "options": [
+            "welding",
+            "finishing",
+            "sketching",
+            "machining"
+          ],
+          "answer": 2,
+          "hint": "Ideas.",
+          "explain": "Sketching."
+        }
+      ]
+    },
+    {
+      "code": "finishing-and-surface-treatment",
+      "title": "Finishing and surface treatment",
+      "summary": "Choose finishes for wood and metal and apply them correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Finishing protects materials and improves their appearance.",
+        "sections": [
+          {
+            "heading": "Wood finishes",
+            "body": [
+              "Sanding with glasspaper, then wood stain, varnish, polish, paint or oil. Preservatives protect timber from termites and decay."
+            ]
+          },
+          {
+            "heading": "Metal finishes",
+            "body": [
+              "Cleaning and degreasing, then painting, enamelling, galvanising, electroplating (chrome), or oiling tools. Plastics are polished with fine abrasives."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is wood sanded before varnishing?",
+          "steps": [
+            "Rough surfaces show through the finish.",
+            "Sanding gives a smooth surface that the varnish coats evenly."
+          ],
+          "answer": "To make it smooth so the finish is even"
+        },
+        "key_points": [
+          "Prepare the surface first.",
+          "Varnish and paint protect wood.",
+          "Electroplating coats metal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Smoothing wood uses…",
+          "options": [
+            "a hacksaw",
+            "a scriber",
+            "solder",
+            "glasspaper"
+          ],
+          "answer": 3,
+          "hint": "Abrasive.",
+          "explain": "Glasspaper."
+        },
+        {
+          "q": "A clear protective coat on wood is…",
+          "options": [
+            "solder",
+            "enamel only",
+            "varnish",
+            "cement"
+          ],
+          "answer": 2,
+          "hint": "Transparent.",
+          "explain": "Varnish."
+        },
+        {
+          "q": "Coating metal with chrome using electricity is…",
+          "options": [
+            "oiling",
+            "electroplating",
+            "galvanising by dipping",
+            "sanding"
+          ],
+          "answer": 1,
+          "hint": "Electrolysis.",
+          "explain": "Electroplating."
+        },
+        {
+          "q": "Timber preservatives protect against…",
+          "options": [
+            "termites and decay",
+            "sunlight colour",
+            "magnetism",
+            "electricity"
+          ],
+          "answer": 0,
+          "hint": "Insects.",
+          "explain": "Termites and decay."
+        },
+        {
+          "q": "Before painting metal you should first…",
+          "options": [
+            "wet it",
+            "heat it red hot",
+            "bend it",
+            "clean and degrease it"
+          ],
+          "answer": 3,
+          "hint": "Preparation.",
+          "explain": "Clean it."
+        }
+      ]
+    },
+    {
+      "code": "technology-and-society",
+      "title": "Technology and society",
+      "summary": "Discuss how technology affects jobs, health, the environment and the economy in Nigeria.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Technology improves life but also brings challenges that society must manage.",
+        "sections": [
+          {
+            "heading": "Benefits",
+            "body": [
+              "Better communication (mobile phones), transport, healthcare, food production, jobs and industry such as local fabrication and ICT hubs."
+            ]
+          },
+          {
+            "heading": "Challenges",
+            "body": [
+              "Pollution, e-waste, accidents, unemployment from automation, and dependence on imports. Indigenous technology (blacksmithing, weaving, pottery) can be developed with modern methods."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give one negative effect of technology on the environment.",
+          "steps": [
+            "Machines and factories release waste.",
+            "Gas flaring pollutes the air in the Niger Delta."
+          ],
+          "answer": "Air pollution, for example from gas flaring"
+        },
+        "key_points": [
+          "Technology brings benefits and risks.",
+          "Manage e-waste and pollution.",
+          "Develop indigenous technology."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An example of indigenous technology is…",
+          "options": [
+            "nuclear power",
+            "jet engines",
+            "blacksmithing",
+            "satellite launching"
+          ],
+          "answer": 2,
+          "hint": "Local craft.",
+          "explain": "Blacksmithing."
+        },
+        {
+          "q": "Old phones and computers thrown away are called…",
+          "options": [
+            "timber",
+            "e-waste",
+            "biomass",
+            "compost"
+          ],
+          "answer": 1,
+          "hint": "Electronic.",
+          "explain": "E-waste."
+        },
+        {
+          "q": "A benefit of technology is…",
+          "options": [
+            "faster communication",
+            "more pollution",
+            "more accidents",
+            "job losses"
+          ],
+          "answer": 0,
+          "hint": "Phones.",
+          "explain": "Faster communication."
+        },
+        {
+          "q": "Gas flaring causes…",
+          "options": [
+            "cleaner rivers",
+            "more forests",
+            "less heat",
+            "air pollution"
+          ],
+          "answer": 3,
+          "hint": "Burning gas.",
+          "explain": "Air pollution."
+        },
+        {
+          "q": "Replacing workers with machines is…",
+          "options": [
+            "seasoning",
+            "galvanising",
+            "automation",
+            "conversion"
+          ],
+          "answer": 2,
+          "hint": "Machines.",
+          "explain": "Automation."
+        }
+      ]
     }
   ]
 }

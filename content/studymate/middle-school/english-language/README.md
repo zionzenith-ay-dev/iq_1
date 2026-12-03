@@ -12,6 +12,24 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 4. Essay and letter writing
 5. Oral English: sounds and stress
 6. Literature: prose, poetry, drama
+7. Parts of speech
+8. Tenses
+9. Subject–verb agreement
+10. Punctuation
+11. Synonyms and antonyms
+12. Idioms and figurative expressions
+13. Figures of speech
+14. Active and passive voice
+15. Direct and reported speech
+16. Clauses and sentence types
+17. Paragraph writing
+18. Narrative and descriptive essays
+19. Argumentative and expository essays
+20. Formal and informal letters
+21. Speech writing and articles
+22. Vowels and consonants
+23. Word stress and intonation
+24. Listening and note-making
 
 ## Per topic
 

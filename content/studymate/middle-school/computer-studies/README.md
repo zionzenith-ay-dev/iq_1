@@ -12,6 +12,24 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 4. Spreadsheets
 5. Internet and safety
 6. Introduction to programming
+7. History of computing
+8. Classification of computers
+9. Input and output devices
+10. Storage devices and memory
+11. The CPU and how computers process data
+12. Number systems: binary
+13. Computer software
+14. File management
+15. Presentation software
+16. Databases
+17. Graphics and multimedia
+18. Computer networks
+19. Email and online communication
+20. Computer viruses and security
+21. Algorithms and flowcharts
+22. Programming with Python
+23. Selection and loops in programming
+24. ICT careers and computer ethics
 
 ## Per topic
 

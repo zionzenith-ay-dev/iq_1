@@ -90,7 +90,7 @@ final class StudymateFunctionsTest extends TestCase
         $read = [$first => ['lesson_done_at' => '2026-11-01 10:00:00', 'mastered_at' => null]];
         $this->assertSame('practice', sm_next_step($s, $read, null)['action']);
         $mastered = [$first => ['lesson_done_at' => '2026-11-01 10:00:00', 'mastered_at' => '2026-11-01 10:10:00']];
-        $this->assertSame(14, sm_subject_pct($s, $mastered));   // 1 of 7 topics
+        $this->assertSame((int) round(100 / count($s['topics'])), sm_subject_pct($s, $mastered));   // 1 topic mastered
     }
     public function test_leitner_boxes(): void
     {

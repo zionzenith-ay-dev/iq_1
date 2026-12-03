@@ -617,6 +617,1770 @@
           "explain": "Petits."
         }
       ]
+    },
+    {
+      "code": "the-french-alphabet-and-pronunciation",
+      "title": "The French alphabet and pronunciation",
+      "summary": "Say the French alphabet and key sounds, including accents.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "French uses the same 26 letters as English but pronounces many differently.",
+        "sections": [
+          {
+            "heading": "Sounds",
+            "body": [
+              "Final consonants are often silent (petit, Paris). \"ou\" = oo (vous), \"oi\" = wa (moi), \"u\" = rounded ee (tu), \"an/en\" are nasal. \"h\" is silent (homme)."
+            ]
+          },
+          {
+            "heading": "Accents",
+            "body": [
+              "é (accent aigu: été), è (accent grave: mère), ê (circonflexe: fête), ç (cédille: garçon — sounds like s), ë (tréma: Noël)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How is \"garçon\" pronounced at the \"ç\"?",
+          "steps": [
+            "The cédille softens c before a, o, u.",
+            "ç sounds like s."
+          ],
+          "answer": "Like \"s\": gar-SON"
+        },
+        "key_points": [
+          "Many final consonants are silent.",
+          "ç = s.",
+          "Accents change sounds."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In \"Paris\", the final s is…",
+          "options": [
+            "like sh",
+            "silent",
+            "loud",
+            "like z"
+          ],
+          "answer": 1,
+          "hint": "Final consonant.",
+          "explain": "Silent."
+        },
+        {
+          "q": "\"oi\" in \"moi\" sounds like…",
+          "options": [
+            "wa",
+            "oy",
+            "oo",
+            "ee"
+          ],
+          "answer": 0,
+          "hint": "mwa.",
+          "explain": "wa."
+        },
+        {
+          "q": "The accent in \"é\" is the…",
+          "options": [
+            "accent grave",
+            "cédille",
+            "tréma",
+            "accent aigu"
+          ],
+          "answer": 3,
+          "hint": "Acute.",
+          "explain": "Accent aigu."
+        },
+        {
+          "q": "\"h\" in \"homme\" is…",
+          "options": [
+            "like k",
+            "like ch",
+            "silent",
+            "strong"
+          ],
+          "answer": 2,
+          "hint": "Silent h.",
+          "explain": "Silent."
+        },
+        {
+          "q": "ç is called the…",
+          "options": [
+            "accent grave",
+            "cédille",
+            "circonflexe",
+            "tréma"
+          ],
+          "answer": 1,
+          "hint": "Hook.",
+          "explain": "Cédille."
+        }
+      ]
+    },
+    {
+      "code": "articles-and-gender-of-nouns",
+      "title": "Articles and gender of nouns",
+      "summary": "Use le, la, les, un, une, des with masculine and feminine nouns.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Every French noun is masculine or feminine, and the article shows which.",
+        "sections": [
+          {
+            "heading": "Definite and indefinite",
+            "body": [
+              "Definite: le (m), la (f), l' (before vowel), les (plural). Indefinite: un (m), une (f), des (plural). le livre, la table, l'école, les enfants, un stylo, une maison."
+            ]
+          },
+          {
+            "heading": "Plurals",
+            "body": [
+              "Most plurals add -s (les livres). Words ending -eau add -x (les gâteaux). The -s is usually silent."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which article goes with \"école\" (f)?",
+          "steps": [
+            "It starts with a vowel.",
+            "Use l'."
+          ],
+          "answer": "l'école"
+        },
+        "key_points": [
+          "le (m), la (f), les (pl).",
+          "un (m), une (f), des (pl).",
+          "l' before vowels."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"___ maison\" (house, f)",
+          "options": [
+            "la",
+            "le",
+            "un",
+            "les"
+          ],
+          "answer": 0,
+          "hint": "Feminine.",
+          "explain": "la."
+        },
+        {
+          "q": "\"___ livre\" (book, m), indefinite",
+          "options": [
+            "une",
+            "la",
+            "des",
+            "un"
+          ],
+          "answer": 3,
+          "hint": "Masculine.",
+          "explain": "un."
+        },
+        {
+          "q": "The plural definite article is…",
+          "options": [
+            "la",
+            "un",
+            "les",
+            "le"
+          ],
+          "answer": 2,
+          "hint": "Plural.",
+          "explain": "les."
+        },
+        {
+          "q": "\"___ enfants\" (some children)",
+          "options": [
+            "la",
+            "des",
+            "un",
+            "le"
+          ],
+          "answer": 1,
+          "hint": "Plural indefinite.",
+          "explain": "des."
+        },
+        {
+          "q": "The plural of \"gâteau\" is…",
+          "options": [
+            "gâteaux",
+            "gâteaus",
+            "gâteau",
+            "gâteaues"
+          ],
+          "answer": 0,
+          "hint": "-eau → -eaux.",
+          "explain": "gâteaux."
+        }
+      ]
+    },
+    {
+      "code": "tre-and-avoir",
+      "title": "Être and avoir",
+      "summary": "Conjugate être (to be) and avoir (to have) in the present tense.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Être and avoir are the two most important French verbs.",
+        "sections": [
+          {
+            "heading": "Être",
+            "body": [
+              "je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. \"Je suis nigérian(e).\""
+            ]
+          },
+          {
+            "heading": "Avoir",
+            "body": [
+              "j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. Age uses avoir: \"J'ai douze ans\" (I am 12)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"I am 13 years old\" in French.",
+          "steps": [
+            "French uses avoir for age.",
+            "J'ai + number + ans."
+          ],
+          "answer": "J'ai treize ans."
+        },
+        "key_points": [
+          "être = to be.",
+          "avoir = to have.",
+          "Age uses avoir."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Nous ___ élèves.\" (être)",
+          "options": [
+            "sont",
+            "sommes",
+            "avons",
+            "êtes"
+          ],
+          "answer": 1,
+          "hint": "We are.",
+          "explain": "sommes."
+        },
+        {
+          "q": "\"Tu ___ un frère.\" (avoir)",
+          "options": [
+            "as",
+            "es",
+            "a",
+            "ont"
+          ],
+          "answer": 0,
+          "hint": "You have.",
+          "explain": "as."
+        },
+        {
+          "q": "\"Ils ___ contents.\" (être)",
+          "options": [
+            "ont",
+            "est",
+            "êtes",
+            "sont"
+          ],
+          "answer": 3,
+          "hint": "They are.",
+          "explain": "sont."
+        },
+        {
+          "q": "\"J'___ onze ans.\"",
+          "options": [
+            "as",
+            "est",
+            "ai",
+            "suis"
+          ],
+          "answer": 2,
+          "hint": "Age.",
+          "explain": "ai."
+        },
+        {
+          "q": "\"Vous ___ un chien.\" (avoir)",
+          "options": [
+            "ont",
+            "avez",
+            "êtes",
+            "avons"
+          ],
+          "answer": 1,
+          "hint": "You (pl.) have.",
+          "explain": "avez."
+        }
+      ]
+    },
+    {
+      "code": "regular-er-verbs",
+      "title": "Regular -er verbs",
+      "summary": "Conjugate regular -er verbs in the present tense.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Most French verbs end in -er and follow one pattern.",
+        "sections": [
+          {
+            "heading": "Pattern",
+            "body": [
+              "Remove -er and add: je -e, tu -es, il/elle -e, nous -ons, vous -ez, ils/elles -ent. parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent."
+            ]
+          },
+          {
+            "heading": "Common -er verbs",
+            "body": [
+              "aimer (to like), habiter (to live), jouer (to play), manger (nous mangeons), regarder (to watch), écouter (to listen), travailler (to work)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Conjugate \"jouer\" with \"nous\".",
+          "steps": [
+            "Stem jou- + -ons.",
+            "nous jouons."
+          ],
+          "answer": "nous jouons"
+        },
+        "key_points": [
+          "Stem + endings.",
+          "-ent is silent.",
+          "manger keeps e: mangeons."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Je ___ le français.\" (parler)",
+          "options": [
+            "parle",
+            "parles",
+            "parlons",
+            "parlez"
+          ],
+          "answer": 0,
+          "hint": "je -e.",
+          "explain": "parle."
+        },
+        {
+          "q": "\"Vous ___ à Lagos.\" (habiter)",
+          "options": [
+            "habitons",
+            "habite",
+            "habitent",
+            "habitez"
+          ],
+          "answer": 3,
+          "hint": "vous -ez.",
+          "explain": "habitez."
+        },
+        {
+          "q": "\"Elles ___ la radio.\" (écouter)",
+          "options": [
+            "écoutez",
+            "écoutons",
+            "écoutent",
+            "écoute"
+          ],
+          "answer": 2,
+          "hint": "ils -ent.",
+          "explain": "écoutent."
+        },
+        {
+          "q": "\"Tu ___ le football.\" (aimer)",
+          "options": [
+            "aiment",
+            "aimes",
+            "aime",
+            "aimez"
+          ],
+          "answer": 1,
+          "hint": "tu -es.",
+          "explain": "aimes."
+        },
+        {
+          "q": "\"Nous ___ du riz.\" (manger)",
+          "options": [
+            "mangeons",
+            "mangons",
+            "mangez",
+            "mange"
+          ],
+          "answer": 0,
+          "hint": "Keep e.",
+          "explain": "mangeons."
+        }
+      ]
+    },
+    {
+      "code": "adjectives-and-agreement",
+      "title": "Adjectives and agreement",
+      "summary": "Make adjectives agree with nouns and place them correctly.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "French adjectives change to match the noun's gender and number.",
+        "sections": [
+          {
+            "heading": "Agreement",
+            "body": [
+              "Add -e for feminine (petit → petite), -s for plural (petits), -es for feminine plural (petites). Adjectives already ending in -e do not change for feminine (rouge). Irregular: beau/belle, bon/bonne, blanc/blanche."
+            ]
+          },
+          {
+            "heading": "Position",
+            "body": [
+              "Most adjectives come after the noun (une robe rouge). Short common ones come before: BAGS — beauty, age, goodness, size (une petite maison, un bon ami)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Make \"grand\" agree with \"les maisons\".",
+          "steps": [
+            "Maisons is feminine plural.",
+            "Add -es."
+          ],
+          "answer": "les grandes maisons"
+        },
+        "key_points": [
+          "Agree in gender and number.",
+          "Most follow the noun.",
+          "BAGS adjectives go before."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"une voiture ___\" (noir)",
+          "options": [
+            "noire",
+            "noir",
+            "noirs",
+            "noires"
+          ],
+          "answer": 0,
+          "hint": "Feminine.",
+          "explain": "noire."
+        },
+        {
+          "q": "\"des livres ___\" (intéressant)",
+          "options": [
+            "intéressante",
+            "intéressant",
+            "intéressantes",
+            "intéressants"
+          ],
+          "answer": 3,
+          "hint": "Masc. plural.",
+          "explain": "intéressants."
+        },
+        {
+          "q": "The feminine of \"beau\" is…",
+          "options": [
+            "bele",
+            "beaux",
+            "belle",
+            "beaue"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "belle."
+        },
+        {
+          "q": "\"une ___ fille\" (petit)",
+          "options": [
+            "petites",
+            "petite",
+            "petit",
+            "petits"
+          ],
+          "answer": 1,
+          "hint": "Feminine, before noun.",
+          "explain": "petite."
+        },
+        {
+          "q": "\"une chemise rouge\" — rouge…",
+          "options": [
+            "does not change",
+            "adds -e",
+            "adds -s",
+            "becomes rougee"
+          ],
+          "answer": 0,
+          "hint": "Ends in e.",
+          "explain": "Does not change."
+        }
+      ]
+    },
+    {
+      "code": "colours-and-clothes",
+      "title": "Colours and clothes",
+      "summary": "Name colours and clothes and describe what people wear.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Describing clothes practises colours and adjective agreement.",
+        "sections": [
+          {
+            "heading": "Colours",
+            "body": [
+              "rouge, bleu, vert, jaune, noir, blanc, orange, rose, gris, marron. Orange and marron do not change form."
+            ]
+          },
+          {
+            "heading": "Clothes",
+            "body": [
+              "une chemise (shirt), un pantalon (trousers), une jupe (skirt), une robe (dress), des chaussures (shoes), un chapeau (hat), un uniforme. \"Je porte une chemise blanche.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"I am wearing a blue skirt.\"",
+          "steps": [
+            "porter = to wear; jupe is feminine.",
+            "bleue agrees."
+          ],
+          "answer": "Je porte une jupe bleue."
+        },
+        "key_points": [
+          "Colours agree with nouns.",
+          "porter = to wear.",
+          "orange and marron are invariable."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"vert\" means…",
+          "options": [
+            "red",
+            "blue",
+            "grey",
+            "green"
+          ],
+          "answer": 3,
+          "hint": "Colour.",
+          "explain": "green."
+        },
+        {
+          "q": "\"une robe\" is a…",
+          "options": [
+            "hat",
+            "shoe",
+            "dress",
+            "shirt"
+          ],
+          "answer": 2,
+          "hint": "Clothing.",
+          "explain": "dress."
+        },
+        {
+          "q": "\"blanc\" in the feminine is…",
+          "options": [
+            "blanc",
+            "blanche",
+            "blance",
+            "blanque"
+          ],
+          "answer": 1,
+          "hint": "Irregular.",
+          "explain": "blanche."
+        },
+        {
+          "q": "\"des chaussures\" are…",
+          "options": [
+            "shoes",
+            "socks",
+            "trousers",
+            "shirts"
+          ],
+          "answer": 0,
+          "hint": "Feet.",
+          "explain": "shoes."
+        },
+        {
+          "q": "\"Je porte\" means…",
+          "options": [
+            "I carry only",
+            "I buy",
+            "I wash",
+            "I wear"
+          ],
+          "answer": 3,
+          "hint": "porter.",
+          "explain": "I wear."
+        }
+      ]
+    },
+    {
+      "code": "weather-and-seasons",
+      "title": "Weather and seasons",
+      "summary": "Talk about weather, seasons and months in French.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "French weather expressions often use \"il fait\".",
+        "sections": [
+          {
+            "heading": "Weather",
+            "body": [
+              "Il fait chaud (hot), il fait froid (cold), il fait beau (fine), il pleut (it is raining), il y a du vent (windy), il y a du soleil (sunny). Quel temps fait-il ? (What is the weather?)"
+            ]
+          },
+          {
+            "heading": "Seasons and months",
+            "body": [
+              "Seasons: le printemps, l'été, l'automne, l'hiver. In Nigeria: la saison des pluies, la saison sèche, l'harmattan. Months: janvier … décembre (no capitals)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you say \"It is hot\" in French?",
+          "steps": [
+            "Weather uses il fait.",
+            "chaud = hot."
+          ],
+          "answer": "Il fait chaud."
+        },
+        "key_points": [
+          "Il fait + adjective.",
+          "Il pleut = it is raining.",
+          "Months are lower case."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Il pleut\" means…",
+          "options": [
+            "it is hot",
+            "it is windy",
+            "it is cold",
+            "it is raining"
+          ],
+          "answer": 3,
+          "hint": "Rain.",
+          "explain": "It is raining."
+        },
+        {
+          "q": "\"Il fait froid\" means…",
+          "options": [
+            "it is hot",
+            "it is sunny",
+            "it is cold",
+            "it is fine"
+          ],
+          "answer": 2,
+          "hint": "froid.",
+          "explain": "It is cold."
+        },
+        {
+          "q": "The rainy season is…",
+          "options": [
+            "l'automne",
+            "la saison des pluies",
+            "la saison sèche",
+            "l'hiver"
+          ],
+          "answer": 1,
+          "hint": "Pluie.",
+          "explain": "la saison des pluies."
+        },
+        {
+          "q": "\"l'été\" is…",
+          "options": [
+            "summer",
+            "winter",
+            "spring",
+            "autumn"
+          ],
+          "answer": 0,
+          "hint": "Season.",
+          "explain": "summer."
+        },
+        {
+          "q": "\"décembre\" is written with…",
+          "options": [
+            "a capital letter",
+            "an accent on the first e only",
+            "two words",
+            "a small letter"
+          ],
+          "answer": 3,
+          "hint": "French months.",
+          "explain": "A small letter."
+        }
+      ]
+    },
+    {
+      "code": "the-house-and-home",
+      "title": "The house and home",
+      "summary": "Describe rooms, furniture and household activities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Talking about home builds everyday vocabulary.",
+        "sections": [
+          {
+            "heading": "Rooms",
+            "body": [
+              "la maison, l'appartement, la chambre (bedroom), la cuisine (kitchen), le salon (sitting room), la salle de bains (bathroom), les toilettes, le jardin (garden)."
+            ]
+          },
+          {
+            "heading": "Furniture and phrases",
+            "body": [
+              "le lit (bed), la table, la chaise, l'armoire (wardrobe), le frigo. \"Il y a trois chambres dans ma maison.\" Prepositions: sur (on), sous (under), dans (in), à côté de (beside)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"There are two bedrooms in my house.\"",
+          "steps": [
+            "There is/are = il y a.",
+            "chambres = bedrooms."
+          ],
+          "answer": "Il y a deux chambres dans ma maison."
+        },
+        "key_points": [
+          "il y a = there is/are.",
+          "Learn room names.",
+          "sur, sous, dans."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"la cuisine\" is the…",
+          "options": [
+            "garden",
+            "bathroom",
+            "kitchen",
+            "bedroom"
+          ],
+          "answer": 2,
+          "hint": "Cooking.",
+          "explain": "kitchen."
+        },
+        {
+          "q": "\"le lit\" is a…",
+          "options": [
+            "door",
+            "bed",
+            "table",
+            "chair"
+          ],
+          "answer": 1,
+          "hint": "Sleep.",
+          "explain": "bed."
+        },
+        {
+          "q": "\"sous la table\" means…",
+          "options": [
+            "under the table",
+            "on the table",
+            "beside the table",
+            "in the table"
+          ],
+          "answer": 0,
+          "hint": "sous.",
+          "explain": "Under."
+        },
+        {
+          "q": "\"il y a\" means…",
+          "options": [
+            "he has",
+            "he goes",
+            "it is",
+            "there is / there are"
+          ],
+          "answer": 3,
+          "hint": "Exists.",
+          "explain": "There is/are."
+        },
+        {
+          "q": "\"le salon\" is the…",
+          "options": [
+            "toilet",
+            "garage",
+            "sitting room",
+            "kitchen"
+          ],
+          "answer": 2,
+          "hint": "Living room.",
+          "explain": "Sitting room."
+        }
+      ]
+    },
+    {
+      "code": "places-in-town-and-directions",
+      "title": "Places in town and directions",
+      "summary": "Name places in town and give and follow simple directions.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Directions help you get around a French-speaking city like Cotonou or Lomé.",
+        "sections": [
+          {
+            "heading": "Places",
+            "body": [
+              "la banque, l'hôpital, le marché, l'église, la mosquée, la gare, l'école, la pharmacie, le supermarché, la poste."
+            ]
+          },
+          {
+            "heading": "Directions",
+            "body": [
+              "Allez tout droit (go straight), tournez à gauche (turn left), tournez à droite (turn right), c'est près / loin (near / far), en face de (opposite). \"Où est la banque, s'il vous plaît ?\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ask \"Where is the market, please?\"",
+          "steps": [
+            "Où est = where is.",
+            "Add s'il vous plaît."
+          ],
+          "answer": "Où est le marché, s'il vous plaît ?"
+        },
+        "key_points": [
+          "Où est… ? asks where.",
+          "à gauche / à droite.",
+          "tout droit = straight on."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"tournez à droite\" means…",
+          "options": [
+            "stop",
+            "turn right",
+            "turn left",
+            "go straight"
+          ],
+          "answer": 1,
+          "hint": "droite.",
+          "explain": "Turn right."
+        },
+        {
+          "q": "\"le marché\" is the…",
+          "options": [
+            "market",
+            "bank",
+            "school",
+            "station"
+          ],
+          "answer": 0,
+          "hint": "Buy food.",
+          "explain": "Market."
+        },
+        {
+          "q": "\"tout droit\" means…",
+          "options": [
+            "all right",
+            "to the left",
+            "behind",
+            "straight ahead"
+          ],
+          "answer": 3,
+          "hint": "Straight.",
+          "explain": "Straight ahead."
+        },
+        {
+          "q": "\"la pharmacie\" sells…",
+          "options": [
+            "cars",
+            "books only",
+            "medicine",
+            "shoes"
+          ],
+          "answer": 2,
+          "hint": "Chemist.",
+          "explain": "Medicine."
+        },
+        {
+          "q": "\"loin\" means…",
+          "options": [
+            "here",
+            "far",
+            "near",
+            "opposite"
+          ],
+          "answer": 1,
+          "hint": "Distance.",
+          "explain": "Far."
+        }
+      ]
+    },
+    {
+      "code": "transport-and-travel",
+      "title": "Transport and travel",
+      "summary": "Talk about means of transport and travel plans.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Getting around uses \"en\" or \"à\" with transport.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "en voiture (by car), en bus, en taxi, en train, en avion (by plane), en bateau, à moto, à vélo, à pied (on foot)."
+            ]
+          },
+          {
+            "heading": "Travel phrases",
+            "body": [
+              "Je vais à l'école à pied. Un billet aller-retour (return ticket). À quelle heure part le bus ? (What time does the bus leave?)"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"I go to school by bus.\"",
+          "steps": [
+            "aller = to go; je vais.",
+            "en bus."
+          ],
+          "answer": "Je vais à l'école en bus."
+        },
+        "key_points": [
+          "en + enclosed vehicles.",
+          "à pied, à vélo, à moto.",
+          "Je vais = I go."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"à pied\" means…",
+          "options": [
+            "on foot",
+            "by car",
+            "by plane",
+            "by boat"
+          ],
+          "answer": 0,
+          "hint": "Walk.",
+          "explain": "On foot."
+        },
+        {
+          "q": "\"en avion\" means…",
+          "options": [
+            "by train",
+            "by bus",
+            "by bicycle",
+            "by plane"
+          ],
+          "answer": 3,
+          "hint": "Fly.",
+          "explain": "By plane."
+        },
+        {
+          "q": "\"Je vais\" means…",
+          "options": [
+            "I have",
+            "I am",
+            "I go",
+            "I see"
+          ],
+          "answer": 2,
+          "hint": "aller.",
+          "explain": "I go."
+        },
+        {
+          "q": "A return ticket is…",
+          "options": [
+            "un taxi",
+            "un billet aller-retour",
+            "un billet simple",
+            "une gare"
+          ],
+          "answer": 1,
+          "hint": "Both ways.",
+          "explain": "un billet aller-retour."
+        },
+        {
+          "q": "\"à vélo\" means…",
+          "options": [
+            "by bicycle",
+            "by motorbike",
+            "by car",
+            "on foot"
+          ],
+          "answer": 0,
+          "hint": "Bike.",
+          "explain": "By bicycle."
+        }
+      ]
+    },
+    {
+      "code": "hobbies-and-leisure",
+      "title": "Hobbies and leisure",
+      "summary": "Talk about likes, dislikes and free-time activities.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Expressing likes and hobbies is useful in conversation.",
+        "sections": [
+          {
+            "heading": "Likes",
+            "body": [
+              "J'aime (I like), j'adore (I love), je n'aime pas (I don't like), je déteste (I hate) + le/la/les + noun or + infinitive: J'aime lire."
+            ]
+          },
+          {
+            "heading": "Activities",
+            "body": [
+              "jouer au football, jouer du piano, regarder la télé, écouter de la musique, nager, danser, lire, faire du vélo. Pendant mon temps libre… (In my free time…)"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"I love playing football.\"",
+          "steps": [
+            "adorer + infinitive.",
+            "jouer au football."
+          ],
+          "answer": "J'adore jouer au football."
+        },
+        "key_points": [
+          "aimer/adorer/détester + infinitive.",
+          "jouer au (sport), jouer du (instrument).",
+          "ne…pas for negatives."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Je n'aime pas\" means…",
+          "options": [
+            "I like",
+            "I love",
+            "I want",
+            "I do not like"
+          ],
+          "answer": 3,
+          "hint": "Negative.",
+          "explain": "I do not like."
+        },
+        {
+          "q": "Playing an instrument uses…",
+          "options": [
+            "faire au",
+            "aller du",
+            "jouer du",
+            "jouer au"
+          ],
+          "answer": 2,
+          "hint": "Instrument.",
+          "explain": "jouer du."
+        },
+        {
+          "q": "\"nager\" means…",
+          "options": [
+            "to sing",
+            "to swim",
+            "to dance",
+            "to read"
+          ],
+          "answer": 1,
+          "hint": "Water.",
+          "explain": "to swim."
+        },
+        {
+          "q": "\"J'adore danser\" means…",
+          "options": [
+            "I love dancing",
+            "I hate dancing",
+            "I am dancing now",
+            "I danced"
+          ],
+          "answer": 0,
+          "hint": "adore.",
+          "explain": "I love dancing."
+        },
+        {
+          "q": "\"lire\" means…",
+          "options": [
+            "to laugh",
+            "to run",
+            "to write",
+            "to read"
+          ],
+          "answer": 3,
+          "hint": "Books.",
+          "explain": "to read."
+        }
+      ]
+    },
+    {
+      "code": "parts-of-the-body-and-health",
+      "title": "Parts of the body and health",
+      "summary": "Name body parts and describe how you feel at the doctor's.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Health vocabulary helps you explain problems.",
+        "sections": [
+          {
+            "heading": "Body",
+            "body": [
+              "la tête, les yeux (un œil), le nez, la bouche, l'oreille, le bras, la main, la jambe, le pied, le ventre, le dos."
+            ]
+          },
+          {
+            "heading": "Health",
+            "body": [
+              "J'ai mal à la tête (I have a headache), j'ai mal au ventre, j'ai de la fièvre (fever), je suis malade (ill), je tousse (I am coughing). Le médecin, l'hôpital, les médicaments."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"I have a stomach ache.\"",
+          "steps": [
+            "avoir mal à + body part.",
+            "à + le = au: au ventre."
+          ],
+          "answer": "J'ai mal au ventre."
+        },
+        "key_points": [
+          "avoir mal à = to hurt.",
+          "à + le = au.",
+          "œil → yeux."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"la tête\" is the…",
+          "options": [
+            "head",
+            "hand",
+            "foot",
+            "back"
+          ],
+          "answer": 0,
+          "hint": "Top.",
+          "explain": "Head."
+        },
+        {
+          "q": "\"J'ai de la fièvre\" means…",
+          "options": [
+            "I am hungry",
+            "I am cold",
+            "I am tired",
+            "I have a fever"
+          ],
+          "answer": 3,
+          "hint": "Temperature.",
+          "explain": "I have a fever."
+        },
+        {
+          "q": "The plural of \"œil\" is…",
+          "options": [
+            "œux",
+            "yeuxs",
+            "yeux",
+            "œils"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "yeux."
+        },
+        {
+          "q": "\"la main\" is the…",
+          "options": [
+            "mouth",
+            "hand",
+            "arm",
+            "leg"
+          ],
+          "answer": 1,
+          "hint": "Fingers.",
+          "explain": "Hand."
+        },
+        {
+          "q": "\"Je suis malade\" means…",
+          "options": [
+            "I am ill",
+            "I am happy",
+            "I am late",
+            "I am tall"
+          ],
+          "answer": 0,
+          "hint": "Sick.",
+          "explain": "I am ill."
+        }
+      ]
+    },
+    {
+      "code": "asking-questions",
+      "title": "Asking questions",
+      "summary": "Form questions with intonation, est-ce que and question words.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "French has three ways to ask a yes/no question and several question words.",
+        "sections": [
+          {
+            "heading": "Yes/no questions",
+            "body": [
+              "Rising intonation: Tu aimes le riz ? Est-ce que: Est-ce que tu aimes le riz ? Inversion: Aimes-tu le riz ?"
+            ]
+          },
+          {
+            "heading": "Question words",
+            "body": [
+              "Qui (who), Quoi/Que (what), Où (where), Quand (when), Comment (how), Pourquoi (why), Combien (how much/many), Quel/Quelle (which)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ask \"Where do you live?\" using est-ce que.",
+          "steps": [
+            "Où + est-ce que + subject + verb.",
+            "Où est-ce que tu habites ?"
+          ],
+          "answer": "Où est-ce que tu habites ?"
+        },
+        "key_points": [
+          "Intonation, est-ce que, inversion.",
+          "Learn question words.",
+          "Pourquoi → parce que."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Pourquoi\" means…",
+          "options": [
+            "why",
+            "when",
+            "where",
+            "who"
+          ],
+          "answer": 0,
+          "hint": "Reason.",
+          "explain": "Why."
+        },
+        {
+          "q": "\"Combien\" means…",
+          "options": [
+            "how",
+            "which",
+            "what",
+            "how much / how many"
+          ],
+          "answer": 3,
+          "hint": "Quantity.",
+          "explain": "How much/many."
+        },
+        {
+          "q": "\"Quand\" means…",
+          "options": [
+            "where",
+            "how",
+            "when",
+            "who"
+          ],
+          "answer": 2,
+          "hint": "Time.",
+          "explain": "When."
+        },
+        {
+          "q": "\"Est-ce que\" is used to…",
+          "options": [
+            "show possession",
+            "form a question",
+            "make a negative",
+            "show the past"
+          ],
+          "answer": 1,
+          "hint": "Question.",
+          "explain": "Form a question."
+        },
+        {
+          "q": "\"Qui\" means…",
+          "options": [
+            "who",
+            "what",
+            "why",
+            "which"
+          ],
+          "answer": 0,
+          "hint": "Person.",
+          "explain": "Who."
+        }
+      ]
+    },
+    {
+      "code": "negation",
+      "title": "Negation",
+      "summary": "Make sentences negative with ne…pas and other negatives.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "French negatives usually have two parts around the verb.",
+        "sections": [
+          {
+            "heading": "ne…pas",
+            "body": [
+              "Je ne mange pas. Before a vowel: je n'aime pas. After a negative, un/une/des become de: J'ai un frère → Je n'ai pas de frère."
+            ]
+          },
+          {
+            "heading": "Other negatives",
+            "body": [
+              "ne…jamais (never), ne…rien (nothing), ne…plus (no longer), ne…personne (nobody)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Make negative: \"J'ai une voiture.\"",
+          "steps": [
+            "Wrap the verb with n'…pas.",
+            "une becomes de."
+          ],
+          "answer": "Je n'ai pas de voiture."
+        },
+        "key_points": [
+          "ne…pas around the verb.",
+          "n' before a vowel.",
+          "un/une/des → de."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Il ne mange jamais\" means…",
+          "options": [
+            "He never eats",
+            "He always eats",
+            "He eats nothing now",
+            "He is eating"
+          ],
+          "answer": 0,
+          "hint": "jamais.",
+          "explain": "He never eats."
+        },
+        {
+          "q": "Negative of \"Je parle\":",
+          "options": [
+            "Je parle ne pas.",
+            "Ne je parle pas.",
+            "Je pas parle.",
+            "Je ne parle pas."
+          ],
+          "answer": 3,
+          "hint": "Around verb.",
+          "explain": "Je ne parle pas."
+        },
+        {
+          "q": "\"ne…rien\" means…",
+          "options": [
+            "never",
+            "no longer",
+            "nothing",
+            "nobody"
+          ],
+          "answer": 2,
+          "hint": "Thing.",
+          "explain": "Nothing."
+        },
+        {
+          "q": "\"Je n'ai pas ___ stylo.\"",
+          "options": [
+            "des",
+            "de",
+            "un",
+            "le"
+          ],
+          "answer": 1,
+          "hint": "After negative.",
+          "explain": "de."
+        },
+        {
+          "q": "\"ne…plus\" means…",
+          "options": [
+            "no longer",
+            "never",
+            "nothing",
+            "more"
+          ],
+          "answer": 0,
+          "hint": "Anymore.",
+          "explain": "No longer."
+        }
+      ]
+    },
+    {
+      "code": "the-near-future",
+      "title": "The near future",
+      "summary": "Talk about plans with aller + infinitive.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The near future (futur proche) is easy: use aller + an infinitive.",
+        "sections": [
+          {
+            "heading": "Aller",
+            "body": [
+              "je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont."
+            ]
+          },
+          {
+            "heading": "Futur proche",
+            "body": [
+              "Je vais manger (I am going to eat). Nous allons voyager demain. Time words: demain, ce soir, la semaine prochaine, le week-end."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"We are going to visit Abuja tomorrow.\"",
+          "steps": [
+            "nous allons + infinitive.",
+            "visiter Abuja demain."
+          ],
+          "answer": "Nous allons visiter Abuja demain."
+        },
+        "key_points": [
+          "aller + infinitive.",
+          "Learn aller forms.",
+          "demain = tomorrow."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Je vais jouer\" means…",
+          "options": [
+            "I played",
+            "I play every day",
+            "I was playing",
+            "I am going to play"
+          ],
+          "answer": 3,
+          "hint": "Future.",
+          "explain": "I am going to play."
+        },
+        {
+          "q": "\"Ils ___ partir.\"",
+          "options": [
+            "allons",
+            "va",
+            "vont",
+            "vas"
+          ],
+          "answer": 2,
+          "hint": "They.",
+          "explain": "vont."
+        },
+        {
+          "q": "\"demain\" means…",
+          "options": [
+            "tonight",
+            "tomorrow",
+            "today",
+            "yesterday"
+          ],
+          "answer": 1,
+          "hint": "Next day.",
+          "explain": "Tomorrow."
+        },
+        {
+          "q": "\"Tu ___ manger.\"",
+          "options": [
+            "vas",
+            "vais",
+            "va",
+            "allez"
+          ],
+          "answer": 0,
+          "hint": "You.",
+          "explain": "vas."
+        },
+        {
+          "q": "\"la semaine prochaine\" means…",
+          "options": [
+            "last week",
+            "this week",
+            "every week",
+            "next week"
+          ],
+          "answer": 3,
+          "hint": "prochaine.",
+          "explain": "Next week."
+        }
+      ]
+    },
+    {
+      "code": "the-pass-compos",
+      "title": "The passé composé",
+      "summary": "Talk about past events with avoir/être + past participle.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "The passé composé describes completed past actions.",
+        "sections": [
+          {
+            "heading": "With avoir",
+            "body": [
+              "avoir + past participle: -er → -é (j'ai mangé), -ir → -i (j'ai fini), -re → -u (j'ai vendu). Irregular: fait, vu, pris, eu, été."
+            ]
+          },
+          {
+            "heading": "With être",
+            "body": [
+              "Verbs of movement (aller, venir, arriver, partir, entrer, sortir, naître, mourir…) and reflexive verbs use être; the participle agrees: elle est allée, ils sont partis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Say \"She went to the market.\"",
+          "steps": [
+            "aller uses être.",
+            "Participle agrees: allée."
+          ],
+          "answer": "Elle est allée au marché."
+        },
+        "key_points": [
+          "avoir + participle for most verbs.",
+          "être for movement verbs.",
+          "Agreement with être."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"J'ai mangé\" means…",
+          "options": [
+            "I eat",
+            "I will eat",
+            "I am eating",
+            "I ate"
+          ],
+          "answer": 3,
+          "hint": "Past.",
+          "explain": "I ate."
+        },
+        {
+          "q": "The past participle of \"finir\" is…",
+          "options": [
+            "finu",
+            "finis",
+            "fini",
+            "finé"
+          ],
+          "answer": 2,
+          "hint": "-ir → -i.",
+          "explain": "fini."
+        },
+        {
+          "q": "\"aller\" in the passé composé uses…",
+          "options": [
+            "aller",
+            "être",
+            "avoir",
+            "faire"
+          ],
+          "answer": 1,
+          "hint": "Movement.",
+          "explain": "être."
+        },
+        {
+          "q": "\"Nous ___ arrivés.\"",
+          "options": [
+            "sommes",
+            "avons",
+            "êtes",
+            "sont"
+          ],
+          "answer": 0,
+          "hint": "être.",
+          "explain": "sommes."
+        },
+        {
+          "q": "The past participle of \"faire\" is…",
+          "options": [
+            "fairé",
+            "fu",
+            "faisé",
+            "fait"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "fait."
+        }
+      ]
+    },
+    {
+      "code": "francophone-africa-and-culture",
+      "title": "Francophone Africa and culture",
+      "summary": "Learn about French-speaking countries near Nigeria and their culture.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Nigeria is surrounded by French-speaking neighbours, so French is useful for trade and travel.",
+        "sections": [
+          {
+            "heading": "Neighbours",
+            "body": [
+              "Benin (capital Porto-Novo; largest city Cotonou), Niger (Niamey), Chad (N'Djamena), Cameroon (Yaoundé — French and English). Also Togo (Lomé), Senegal (Dakar), Côte d'Ivoire (Yamoussoukro/Abidjan)."
+            ]
+          },
+          {
+            "heading": "Culture",
+            "body": [
+              "The CFA franc currency in many countries, ECOWAS links, shared foods and festivals, and greetings such as \"Bonne fête !\" and \"Bonne année !\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name a French-speaking country that borders Nigeria and its capital.",
+          "steps": [
+            "Nigeria's western neighbour is Benin.",
+            "Benin's capital is Porto-Novo."
+          ],
+          "answer": "Benin — Porto-Novo"
+        },
+        "key_points": [
+          "Nigeria borders Benin, Niger, Chad and Cameroon.",
+          "Many use the CFA franc.",
+          "French helps trade."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The capital of Niger is…",
+          "options": [
+            "Lomé",
+            "Abidjan",
+            "Niamey",
+            "Dakar"
+          ],
+          "answer": 2,
+          "hint": "Niger.",
+          "explain": "Niamey."
+        },
+        {
+          "q": "The largest city of Benin is…",
+          "options": [
+            "Kano",
+            "Cotonou",
+            "Lomé",
+            "Accra"
+          ],
+          "answer": 1,
+          "hint": "Port.",
+          "explain": "Cotonou."
+        },
+        {
+          "q": "A currency used in many francophone West African countries is the…",
+          "options": [
+            "CFA franc",
+            "naira",
+            "cedi",
+            "dollar"
+          ],
+          "answer": 0,
+          "hint": "Shared.",
+          "explain": "CFA franc."
+        },
+        {
+          "q": "\"Bonne année !\" means…",
+          "options": [
+            "Good morning!",
+            "Happy birthday!",
+            "Good night!",
+            "Happy New Year!"
+          ],
+          "answer": 3,
+          "hint": "Year.",
+          "explain": "Happy New Year!"
+        },
+        {
+          "q": "Cameroon's official languages are French and…",
+          "options": [
+            "Hausa",
+            "Arabic",
+            "English",
+            "Portuguese"
+          ],
+          "answer": 2,
+          "hint": "Bilingual.",
+          "explain": "English."
+        }
+      ]
+    },
+    {
+      "code": "reading-and-writing-short-texts",
+      "title": "Reading and writing short texts",
+      "summary": "Read short French texts for gist and write a short email or postcard.",
+      "minutes": 20,
+      "lesson": {
+        "intro": "Reading and writing short texts brings together vocabulary and grammar.",
+        "sections": [
+          {
+            "heading": "Reading",
+            "body": [
+              "Look for cognates (words like English: important, famille, téléphone), use pictures and titles, and guess unknown words from context."
+            ]
+          },
+          {
+            "heading": "Writing an email or postcard",
+            "body": [
+              "Salut / Cher (Chère) …, then news in short sentences: Je suis à Cotonou. Il fait chaud. J'ai visité le marché. End with À bientôt ! / Grosses bises and your name."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you start a postcard to your friend Amina?",
+          "steps": [
+            "Use a friendly greeting.",
+            "Chère for a girl."
+          ],
+          "answer": "Chère Amina,"
+        },
+        "key_points": [
+          "Use cognates.",
+          "Short clear sentences.",
+          "Open and close properly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A word that looks like its English meaning is a…",
+          "options": [
+            "false friend always",
+            "verb only",
+            "accent",
+            "cognate"
+          ],
+          "answer": 3,
+          "hint": "Similar.",
+          "explain": "Cognate."
+        },
+        {
+          "q": "\"À bientôt\" means…",
+          "options": [
+            "Thank you",
+            "Excuse me",
+            "See you soon",
+            "Good evening"
+          ],
+          "answer": 2,
+          "hint": "Closing.",
+          "explain": "See you soon."
+        },
+        {
+          "q": "To a male friend, you write…",
+          "options": [
+            "Chères",
+            "Cher",
+            "Chère",
+            "Chers"
+          ],
+          "answer": 1,
+          "hint": "Masculine.",
+          "explain": "Cher."
+        },
+        {
+          "q": "\"famille\" means…",
+          "options": [
+            "family",
+            "famine",
+            "farm",
+            "female"
+          ],
+          "answer": 0,
+          "hint": "Cognate.",
+          "explain": "family."
+        },
+        {
+          "q": "\"Salut\" is a…",
+          "options": [
+            "formal closing",
+            "question word",
+            "number",
+            "informal greeting"
+          ],
+          "answer": 3,
+          "hint": "Hi.",
+          "explain": "Informal greeting."
+        }
+      ]
     }
   ]
 }

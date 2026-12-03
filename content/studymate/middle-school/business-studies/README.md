@@ -12,6 +12,24 @@ Level: Middle School (JSS 1–3). Skill codes follow `SUBJECT.STRAND.TOPIC` in t
 4. Keyboarding
 5. Consumer education
 6. Entrepreneurship
+7. Production and its factors
+8. Trade: home and foreign
+9. Aids to trade
+10. Money and banking
+11. Insurance
+12. Transport
+13. Communication in business
+14. Advertising and sales promotion
+15. Business documents
+16. Forms of business ownership
+17. Co-operative societies
+18. Office equipment and records management
+19. Office ethics and reception
+20. The ledger and trial balance
+21. Trading, profit and loss account
+22. Petty cash book
+23. Consumer rights and protection
+24. Business plans and small business management
 
 ## Per topic
 
