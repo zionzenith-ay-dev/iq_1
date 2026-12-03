@@ -600,7 +600,7 @@ function sm_step_state(array $step, array $progress): string
 
 /**
  * The learner's active roadmaps with each step's state, the next step and progress.
- * @return list<array{id:string, level:string, subject:array, source:string, steps:list<array>, next:?array, done:int, total:int}>
+ * @return list<array{id:string, level:string, subject:array, stage:?string, source:string, steps:list<array>, next:?array, done:int, total:int}>
  */
 function sm_roadmaps(array $profile): array
 {
