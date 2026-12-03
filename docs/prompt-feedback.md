@@ -44,7 +44,8 @@
 | [PL-036](#pl-036) | add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make | 2026-12-02 18:47 | 3 |
 | [PL-037](#pl-037) | Now add more courses content to ensure more content are available for the app to be more ready for use | 2026-12-02 22:05 | 2 |
 | [PL-038](#pl-038) | Now can you write the remaining techkids courses with all their contents then make the elementary 1&2, 3&4, 5& | 2026-12-03 06:30 | 5 |
-| [PL-039](#pl-039) | now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary study | 2026-12-03 07:00 | 0 |
+| [PL-039](#pl-039) | now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary study | 2026-12-03 07:00 | 1 |
+| [PL-040](#pl-040) | Now write the progress content Here | 2026-12-03 07:29 | 0 |
 
 ---
 
@@ -3436,9 +3437,7 @@ This failure notice is a duplicate run of the static-analysis check on `3e66d82`
 
 > now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary studymate
 
-_No finished reply recorded._
-
-### Reply · 2026-12-03 07:23 UTC
+### Reply after a context continuation · 2026-12-03 07:02 UTC
 
 All 8 A-Level subjects are written in full. Every subject now has its own class-group tab in Elementary StudyMate. All local checks pass, and the work is pushed to PR #1.
 
@@ -3475,3 +3474,171 @@ All 8 A-Level subjects are written in full. Every subject now has its own class-
 - **Docs:** progress, changelog, build status, launch checklist, remaining work and the prompt log (PL-039) are updated.
 
 All of this content is still a draft until subject experts review it, which is already on the launch checklist.
+
+---
+
+## PL-040
+
+**Prompt** (2026-12-03 07:29 UTC):
+
+> Now write the progress content Here
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 07:29 UTC
+
+Here is the current progress summary. It is the same as [docs/progress.md](docs/progress.md), checked against the content tracker on 3 Dec 2026.
+
+Six modules (the Olympiad is part of MindGames), from the content plan in [content-tracker.md](./content-tracker.md) and the subject and course READMEs. "Done" means content written and checked today. "Full" is the target for every subject or course; the "Next" lines show what is still missing.
+
+**1. StudyMate (school subjects, ages 5–18)**
+- **Features:** lessons, practice with hints, placement test, Elementary class groups with gap checks, roadmap, spaced review, progress.
+  - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
+- **Scope:** 38 subjects, 269 topics, across Elementary, Middle School, High School and A-Level.
+- **Done:** all 38 subjects, 269 topics (100%), 1,345 practice questions. Elementary 100%, Middle School 100%, High School 100% (14 of 14 subjects), A-Level 100% (8 of 8 subjects).
+- **Elementary class groups:** Primary 1–2 (21 topics), 3–4 (23) and 5–6 (23). Every one of the 7 subjects has at least 3 topics in each group, and the StudyMate page has a tab per group that lists all 7 subjects with that group's topics, mastery and a gap check. A gap check tests the group and the earlier ones, and the roadmap closes earlier gaps first.
+- **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
+- **Next:** deeper practice banks (40+ questions per topic), end-of-topic quizzes and labs, then subject-expert review.
+
+**2. TechKids (coding and digital skills)**
+- **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
+- **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
+- **Done:** all 23 courses, 171 modules (100%), 513 quiz questions: 11 Pro, 6 Elite and 6 Genius courses.
+- **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
+- **Next:** interactive labs with automatic checks, projects marked with a rubric, and certificates for every course.
+
+**3. ExamPrep (exam practice)**
+- **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
+- **Scope:** 9 exams: Common Entrance, BECE, WAEC, NECO, JAMB, post-UTME, IGCSE, A-Level, SAT.
+- **Done:** the engine works. Mocks run for Common Entrance (60 questions), BECE (90), WAEC and NECO (140 each), JAMB (120) and A-Level (80), built from StudyMate questions.
+- **Full:** a real item bank per exam in the exam's own format (objective, theory and practicals), past questions only with a licence, and several full-length timed mocks for each exam.
+- **Next:** IGCSE, SAT and post-UTME mocks (they need their own subject mapping), theory and practical papers, and licensed past questions.
+
+**4. MindGames, including the Weekly Cup and the IQSkool Olympiad**
+- **Features:**
+  - Games: chess against the computer, puzzles, Q-Maths Quest, word tiles, **Word Grid** (IQSkool’s own word board game), Q-Code, Q-Lang.
+  - The **Weekly Cup** as a lead feature: a tournament every week for each age group (Q-Maths sprint, Word Grid cup board, chess puzzles), combined standings, and gold, silver and bronze with bonus XP. Weekly XP leagues sit alongside it.
+  - The **Olympiad** as MindGames' lead feature: daily challenge, contests by age division, written answers marked by judges, appeals, leaderboards, teams, certificates.
+- **Scope:** 6 games, the Weekly Cup, and the Olympiad divisions by age band.
+- **Done:** all 6 games are playable with starter content. The Weekly Cup runs every week. The Olympiad engine works with one demo contest.
+- **Full:**
+  - Games: levelled puzzle packs per age band, live play against other learners (needs the realtime server), and seasonal leagues.
+  - Olympiad: a problem set for each division every season, with practice rounds, finals and model solutions.
+
+**5. EdNet (teachers, parents and school leaders)**
+- **Features:** CPD courses, certificates, appraisal, planner, gradebook, communities, mentoring, jobs.
+  - **eTutor:** registration links that onboard an educator's own students onto any plan, with a referral share.
+  - **Direct eTutoring classes:** a monthly price for a set number of live lessons.
+  - **Live classroom:** lessons per month promised, scheduled and delivered; attendance; homework; paid for lessons delivered.
+- **Scope:** 20 adult courses, 68 modules.
+- **Done:** 17 courses (all their modules), 204 quiz questions.
+- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library. For eTutor: a built-in video room instead of external meeting links (with the realtime server), automatic credits for lessons not delivered (D-22), and payout transfers.
+
+**6. Resource Hub**
+- **Features:** eBooks, workbooks, recommended software, partner picks (adults only).
+- **Scope:** 4 areas.
+- **Done:** the store and reader work; there is 1 sample eBook.
+- **Full:** a catalogue of eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
+
+**Every module:** all content needs a subject expert to review it before launch.
+
+## Courses and subjects (simple list)
+
+✅ = complete (lessons and practice ready to use) · 📝 = topics described, lessons coming. Counts and topic-level detail: [content-tracker.md](./content-tracker.md).
+
+### StudyMate subjects
+
+**Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete, in three class groups: Primary 1–2, 3–4 and 5–6
+- ✅ Basic Science and Technology (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ Cultural and Creative Arts (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ English Language (10 topics: 3 in P1–2, 4 in P3–4, 3 in P5–6)
+- ✅ Mathematics (12 topics: 3 in P1–2, 4 in P3–4, 5 in P5–6)
+- ✅ Quantitative Reasoning (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ Social Studies (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ Verbal Reasoning (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+
+**Middle School (JSS 1–3, ages 11–14)** — 9 of 9 complete
+- ✅ Basic Science (7 topics)
+- ✅ Basic Technology (6 topics)
+- ✅ Business Studies (6 topics)
+- ✅ Civic Education (5 topics)
+- ✅ Computer Studies (6 topics)
+- ✅ English Language (6 topics)
+- ✅ French (6 topics)
+- ✅ Mathematics (9 topics)
+- ✅ Social Studies (6 topics)
+
+**High School (SSS 1–3, ages 14–18)** — 14 of 14 complete
+- ✅ Agricultural Science (6 topics)
+- ✅ Biology (8 topics)
+- ✅ Chemistry (8 topics)
+- ✅ Civic Education (6 topics)
+- ✅ Computer Science (7 topics)
+- ✅ Economics (8 topics)
+- ✅ English Language (6 topics)
+- ✅ Financial Accounting (6 topics)
+- ✅ Further Mathematics (8 topics)
+- ✅ Geography (6 topics)
+- ✅ Government (6 topics)
+- ✅ Literature in English (6 topics)
+- ✅ Mathematics (10 topics)
+- ✅ Physics (7 topics)
+
+**A-Level (ages 16–18)** — 8 of 8 complete
+- ✅ Biology (7 topics)
+- ✅ Chemistry (5 topics)
+- ✅ Computer Science (7 topics)
+- ✅ Economics (5 topics)
+- ✅ English Literature (6 topics)
+- ✅ Further Mathematics (5 topics)
+- ✅ Mathematics (5 topics)
+- ✅ Physics (7 topics)
+
+### TechKids courses
+
+23 of 23 complete.
+
+**Pro plan**
+- ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
+- ✅ Business Development and Entrepreneurship (ages 14–18, 8 modules)
+- ✅ Computer Literacy and Microsoft Office (ages 8–18, 7 modules)
+- ✅ Data Analysis (spreadsheets to dashboards) (ages 12–18, 7 modules)
+- ✅ Digital Marketing for Young Entrepreneurs (ages 14–18, 7 modules)
+- ✅ Graphics Design (ages 10–18, 7 modules)
+- ✅ Media Production (video, audio, animation) (ages 12–18, 7 modules)
+- ✅ Project Management (ages 13–18, 7 modules)
+- ✅ Python Programming (ages 9–18, 8 modules)
+- ✅ Scratch Programming (ages 5–11, 6 modules)
+- ✅ Web Design (HTML, CSS, JavaScript) (ages 10–18, 8 modules)
+
+**Elite plan**
+- ✅ Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
+- ✅ Computer Networking (ages 13–18, 8 modules)
+- ✅ Game Development (ages 12–18, 7 modules)
+- ✅ IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
+- ✅ Java Programming (ages 13–18, 8 modules)
+- ✅ Mobile App Development (ages 13–18, 7 modules)
+
+**Genius plan**
+- ✅ AI Engineering (ages 15–18, 8 modules)
+- ✅ Cloud Computing (ages 15–18, 8 modules)
+- ✅ Cybersecurity (ages 14–18, 8 modules)
+- ✅ Data Science (ages 15–18, 8 modules)
+- ✅ System Administration (Linux and servers) (ages 15–18, 7 modules)
+- ✅ Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
+
+### ExamPrep mocks
+
+- ✅ Common Entrance: 60 questions from 6 Elementary subjects
+- ✅ BECE: 90 questions from all 9 Middle School subjects
+- ✅ WAEC WASSCE and NECO SSCE: 140 questions each from all 14 High School subjects
+- ✅ JAMB UTME: 120 questions from 12 subjects (all except Civic Education and Further Mathematics)
+- ✅ A-Level: 80 questions from all 8 A-Level subjects
+- 📝 IGCSE, SAT, Post-UTME: need their own subject mapping
+
+### MindGames, the Weekly Cup and the Olympiad
+
+- ✅ Games: chess (against the computer, puzzles), Q-Maths Quest, Q-Code Quest, word tiles, **Word Grid** (new: IQSkool’s own word board game), Q-Lang
+- ✅ **Weekly Cup** (lead feature): a tournament every week for each age group — Q-Maths sprint, Word Grid cup board and chess puzzles — with combined standings and gold, silver and bronze
+- ✅ Leagues: weekly XP leagues from Bronze to Diamond (ages 12+)
+- ✅ Olympiad (lead feature): daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)

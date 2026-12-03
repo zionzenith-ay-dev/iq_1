@@ -316,6 +316,19 @@
 
 ---
 
+#### PL-040 — Show the progress content in the chat
+
+**Prompt (verbatim):**
+
+> Now write the progress content Here
+
+**Interpretation and assumptions**
+- "Here" means in the chat reply, so the user can read the progress summary without opening the repository.
+- The reply is the current text of [progress.md](./progress.md), after PL-039's updates (all 38 StudyMate subjects and all 23 TechKids courses complete), without the demo sign-in section, which is about trying the app rather than progress. No file content changed.
+
+**Verification**
+- Figures checked against [content-tracker.md](./content-tracker.md) (269 of 269 topics, 1,345 practice questions; 513 TechKids and 204 EdNet quiz questions).
+
 #### PL-039 — A-Level subjects in full; every subject in each Elementary class group
 
 **Prompt (verbatim):**
