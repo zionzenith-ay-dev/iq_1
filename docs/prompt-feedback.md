@@ -3823,7 +3823,7 @@ _No finished reply recorded._
 
 ### Reply · 2026-12-03 11:51 UTC
 
-The MindGames hub now has the five sections you asked for: Chess, Word Duel (in the Scrabble slot), IQ Ninja, League and the Olympiad. Every check passes locally. The code is pushed to PR #1.
+The MindGames hub now has the five sections you asked for: Chess, Word Duel (in the Scrabble slot), IQ Ninja, League and the Olympiad. Every check passes locally. The code is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
 
 **Why "Word Duel" and not Scrabble:** Scrabble is a trademarked game, and its board and bonus-square layout belong to its owners, so I can't copy it. Word Duel gives you the same kind of play (two players taking turns to build crossing words, with bonus squares) using IQSkool's own name, board, bonus squares and letter values. If you'd like another name, it changes in a single place.
 
