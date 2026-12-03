@@ -27,6 +27,9 @@ return [
     // Demo one-click sign-in (/dev/login) for the seeded @demo.iqskool.com accounts only: on by default on local
     // machines, opt-in on staging (DEMO_QUICK_LOGIN=1), and always off in production whatever the variable says.
     'demo_quick_login' => env('APP_ENV', 'production') !== 'production' && (((string) env('DEMO_QUICK_LOGIN', '')) ?: (env('APP_ENV', 'production') === 'local' ? '1' : '0')) === '1',
+    // Developer hub (/dev) and demo sign-in need this key on staging (16+ characters; without it they stay closed there).
+    // Local machines don't need it unless it is set. Never used in production, where /dev does not exist.
+    'dev_access_key' => (string) env('DEV_ACCESS_KEY', ''),
     'session_idle_minutes' => ['staff' => 30, 'default' => 720, 'child' => 60],
     // Child login (step 0.7b): children under 13 sign in on a guardian-trusted device with a PIN or picture password.
     'child' => [

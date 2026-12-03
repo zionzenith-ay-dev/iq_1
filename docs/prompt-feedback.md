@@ -51,7 +51,8 @@
 | [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 4 |
 | [PL-044](#pl-044) | Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium  | 2026-12-03 15:00 | 2 |
 | [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 4 |
-| [PL-046](#pl-046) | add tutor KYC verification for payouts and then a clear payout computation guide For eTutor payout calculation | 2026-12-03 16:48 | 0 |
+| [PL-046](#pl-046) | add tutor KYC verification for payouts and then a clear payout computation guide For eTutor payout calculation | 2026-12-03 16:48 | 2 |
+| [PL-047](#pl-047) | Keep all demo info and content closed for only the developers ( not in the readme now open link ) - add a dev  | 2026-12-03 18:35 | 0 |
 
 ---
 
@@ -4010,9 +4011,7 @@ CI finished on the latest commit (`fe3b162`) in [zionzenith-ay-dev/iq_1#1](https
 >
 > ( This eTutoring Addon service  can be combined with any of the main subscription plan - from  free subscript, or any other regular plan )  as both are independent
 
-_No finished reply recorded._
-
-### Reply · 2026-12-03 17:24 UTC
+### Reply after a context continuation · 2026-12-03 17:06 UTC
 
 I've added tutor identity checks (KYC) before payouts, built your eTutor payout table into the app, and written the payout guide: [docs/etutor-payouts.md](docs/etutor-payouts.md). Everything is on PR [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass.
 
@@ -4039,3 +4038,69 @@ I've added tutor identity checks (KYC) before payouts, built your eTutor payout 
 **Not yet built:** automatic NIN/BVN checks through a licensed identity service. The options are listed in paystack-integration.md §8a, and choosing one is decision D-18. Finance checks every ID by hand until then.
 
 **Tests:** I added unit tests that compare the default prices and shares with your table. I also added sign-in-and-use tests for KYC, pricing, the class list, ratings and the bonus. The other suites pass: 830 unit tests, 17 browser journeys, a 75-page smoke test and an accessibility check of 615 page views.
+
+### Reply after a CI or GitHub notice · 2026-12-03 18:03 UTC
+
+No action needed on these. The two CI failures were both on the earlier commit `09fbdae`. They came from the eTutor browser test, which still expected the old ₦6,000 class price; the class is now ₦15,000 from the new price list. Commit `1d840f3` updates that test, and CI passed on it: lint, code style and the full test job (unit tests, smoke tests and browser journeys). The latest notification confirms nothing is still running or failing on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+---
+
+## PL-047
+
+**Prompt** (2026-12-03 18:35 UTC):
+
+> Keep all demo info and content closed for only the developers ( not in the readme now open link ) - add a dev page to link into the sign in page without obvious position to all users for access to demo info and other dev quick info.
+>
+>
+> Now write the full security and QA checklist for this kind of saas ( code based, user role-scope based,  devop based, ops based, admin based and attack or exploit based as well as all other sections )
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 18:58 UTC
+
+Demo information is now for developers only, there's a new developer page, and the full security and QA checklist is written. Both are on PR [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass.
+
+**Demo info, closed to developers**
+- **README:** the demo accounts, the password and the link to the demo-accounts doc are gone. One line now says demo data is for the team and where developers find it.
+- **Sign-in page:** the demo role buttons are gone. A small grey **Developers** link sits at the bottom of the sign-in page and opens **`/dev`**.
+- **In the app:** the demo bar only appears after a demo sign-in. Anyone who signs in normally never sees it.
+- **Production:** `/dev`, `/dev/login`, the link and the bar don't exist (404).
+
+**The developer page (`/dev`)** has:
+- one-click Student, Parent, Tutor, Teacher, School and Admin buttons, and a link to all demo accounts;
+- the demo password, child PIN, staff code command, Paystack test card, test NIN and demo eTutor code;
+- walkthroughs;
+- facts about the machine: environment, database, migrations, Paystack mode, payout provider, mail and SMS drivers;
+- common commands and links to the developer docs.
+
+**Staging is locked with a developer key.**
+- **Setting it:** set `DEV_ACCESS_KEY` (16+ characters) on staging. Each developer enters it once and access lasts 12 hours in that browser.
+- **Wrong guesses:** limited to 5 tries per 15 minutes, and every attempt is logged.
+- **Ending access:** changing the key ends everyone's access. Rotate it when someone leaves the team.
+- **No key set:** staging keeps the page closed.
+- **Locally:** your own machine doesn't need a key unless you set one.
+
+**The checklist:** [docs/security-qa-checklist.md](docs/security-qa-checklist.md). Every item has an ID, how to check it, and its status today (built, partly built, or to do). It covers:
+- code;
+- sign-in and sessions;
+- what each of the 16 roles may and may not see or do, with how to test it;
+- children's safety and privacy;
+- payments, escrow and payouts;
+- data storage, APIs and webhooks, and the browser;
+- DevOps and CI, infrastructure and operations;
+- the admin and staff console;
+- 25 attacks to try, and the AI features;
+- functional QA, and accessibility and speed;
+- how often to run each check.
+
+**Your decisions before launch.** The checklist ends with 10 open items, in order. The top three:
+1. **Bot protection** on sign-up, sign-in and password reset, plus a firewall in front of the site.
+2. **GitHub settings:** branch protection, secret scanning and automatic dependency updates. These need your GitHub settings.
+3. **Server hardening and monitoring** once production servers exist.
+
+**Tests:**
+- new tests check the page is absent in production, locked on staging without the key, and that the sign-in page shows no demo details;
+- the sign-in journeys check that a normal sign-in never shows the demo bar;
+- I also ran the site as staging with a key: the wrong key was refused and the right key opened the page.
+
+The other suites pass: 836 unit tests, 40 sign-in journeys, 17 browser journeys, a 75-page smoke test and an accessibility check of 618 page views.

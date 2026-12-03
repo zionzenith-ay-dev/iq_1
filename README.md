@@ -83,9 +83,11 @@ composer serve
 
 Then `composer smoke`, `composer smoke:auth` and `composer test` in another terminal. All scripts: `composer list` or local-setup §3a.
 
-## Demo logins
+## Demo data
 
-After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.com`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.com`. **Faster:** open `/dev/login` (local and staging only, never production) to sign in as any demo account or child in one click, and use the two **Paystack demo families** (`paydemo1@`, `paydemo2@`) to try a payment: test checkout locally, or Paystack test mode with an `sk_test_` key. Every account, the one-click role buttons and the demo walkthroughs: **[docs/demo-accounts.md](docs/demo-accounts.md)**.
+Demo accounts and test payments are for the development team only and are not listed here. On a local or staging
+machine, use the **Developers** link at the bottom of the sign-in page (`/dev`; staging asks for the developer key). It
+does not exist in production.
 
 ## Project structure
 
@@ -114,7 +116,6 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 |---|---|
 | [a0_dev.md](docs/a0_dev.md) | Dev timeline: every step, page, migration and check |
 | [local-setup.md](docs/local-setup.md) | Run and test IQSkool locally |
-| [demo-accounts.md](docs/demo-accounts.md) | Demo sign-in: role buttons, every demo account and child, demo payments, walkthroughs |
 | [etutor-payouts.md](docs/etutor-payouts.md) | eTutoring add-on prices, educator shares by tier and origin, the bonus, KYC, with worked examples |
 | [paystack-integration.md](docs/paystack-integration.md) | Paystack end to end: payments, webhooks, refunds, disputes, transfers, tutoring escrow and payout options (Kuda) |
 | [build-guide.md](docs/build-guide.md) | Conventions and how to add pages, handlers, migrations, modules |
@@ -126,7 +127,7 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 |---|---|---|---|
 | [product-brief](docs/product-brief.md) | [ARCHITECTURE](docs/ARCHITECTURE.md) | [qa-guide](docs/qa-guide.md) | [business-plan](docs/business-plan.md) |
 | [roles](docs/roles.md) | [system-design](docs/system-design.md) | [tdd-guide](docs/tdd-guide.md) | [ceo-roadmap](docs/ceo-roadmap.md) |
-| [value-pathways](docs/value-pathways.md) | [DATABASE](docs/DATABASE.md) | [security](docs/security.md) | [saas-review](docs/saas-review.md) (review and rating) |
+| [value-pathways](docs/value-pathways.md) | [DATABASE](docs/DATABASE.md) | [security](docs/security.md) · [security and QA checklist](docs/security-qa-checklist.md) | [saas-review](docs/saas-review.md) (review and rating) |
 | [brand-and-design-system](docs/brand-and-design-system.md) | [API](docs/API.md) · [openapi.yaml](docs/openapi.yaml) | [privacy-engineering](docs/privacy-engineering.md) | |
 | [content-guide](docs/content-guide.md) | [api-guide](docs/api-guide.md) | [accessibility](docs/accessibility.md) | [business/](docs/business/README.md) |
 | [safeguarding-and-child-safety](docs/safeguarding-and-child-safety.md) | [auth-guide](docs/auth-guide.md) | [OPERATIONS](docs/OPERATIONS.md) | [a0_saas_biz](docs/a0_saas_biz.md) (business guide) |

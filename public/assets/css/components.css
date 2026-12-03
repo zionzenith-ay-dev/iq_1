@@ -67,6 +67,9 @@ a.card:hover { border-color: var(--c-primary); }
 .auth__points .icon { color: var(--c-success); margin-top: 2px; }
 .auth__modules { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
 .auth__links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--sp-2); margin-top: var(--sp-4); font-size: var(--fs-sm); }
+.auth__dev { margin-top: var(--sp-6); text-align: right; font-size: var(--fs-sm); }
+.auth__dev a { color: var(--c-muted); text-decoration: none; }
+.auth__dev a:hover, .auth__dev a:focus-visible { text-decoration: underline; }
 .social { display: grid; gap: var(--sp-2); margin: var(--sp-4) 0; }
 .social__btn { justify-content: flex-start; gap: var(--sp-3); }
 .social__btn .icon { width: 20px; height: 20px; }
@@ -409,3 +412,7 @@ a.card:hover { border-color: var(--c-primary); }
 .demo-bar[open] summary { margin-bottom: var(--sp-2); }
 .verify-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2) var(--sp-3); }
 .verify-banner form { margin: 0; }
+.dl-grid { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); gap: var(--sp-2) var(--sp-4); margin: var(--sp-3) 0; }
+.dl-grid dt { color: var(--c-muted); font-size: var(--fs-sm); }
+.dl-grid dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 36rem) { .dl-grid { grid-template-columns: minmax(0, 1fr); } .dl-grid dd { margin-bottom: var(--sp-2); } }

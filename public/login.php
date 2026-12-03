@@ -44,7 +44,6 @@ if (($_GET['with'] ?? '') === 'phone') {
 auth_page(['key' => 'login', 'title' => t('auth.login.title') . ' | IQSkool', 'description' => t('auth.login.meta')], function () use ($errors, $old): void { ?>
   <h1><?= e(t('auth.login.heading')) ?></h1>
   <p class="muted"><?= e(t('auth.login.lead')) ?></p>
-  <?php view('partials/demo-bar', ['variant' => 'panel']); ?>
   <?php view('partials/social-buttons', ['intent' => 'login']); ?>
   <form class="form" method="post" action="/handlers/login" novalidate>
     <?= csrf_field() ?>
@@ -58,4 +57,5 @@ auth_page(['key' => 'login', 'title' => t('auth.login.title') . ' | IQSkool', 'd
   <p class="auth__links"><a href="/forgot-password"><?= e(t('auth.login.forgot')) ?></a>
     <span><?= e(t('auth.login.no_account')) ?> <a href="/register"><?= e(t('auth.login.register')) ?></a></span></p>
   <p class="field__hint"><?= e(t('auth.login.children')) ?></p>
+  <?php if (dev_hub_enabled()): /* developers only: a quiet link to /dev (demo accounts, quick info); not in production */ ?><p class="auth__dev"><a href="/dev" rel="nofollow"><?= e(t('dev.link')) ?></a></p><?php endif; ?>
 <?php });

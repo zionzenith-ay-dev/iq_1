@@ -1,7 +1,7 @@
 # IQSkool — Security
 
 > Owner: Tech lead (security owner) · Last reviewed: 2026-11-19 · Status: Current
-> Purpose: threat model, controls, secrets, incident steps and review checklist. Sign-in flows are canonical in [auth-guide.md](./auth-guide.md); child-safety rules in [safeguarding-and-child-safety.md §0](./safeguarding-and-child-safety.md) (SG-IDs). Related: [ARCHITECTURE.md §15](./ARCHITECTURE.md) · [privacy-engineering.md](./privacy-engineering.md) · [observability.md](./observability.md)
+> Purpose: threat model, controls, secrets, incident steps and review checklist. The full checklist (code, roles, DevOps, operations, admin, attacks, QA) is [security-qa-checklist.md](./security-qa-checklist.md). Sign-in flows are canonical in [auth-guide.md](./auth-guide.md); child-safety rules in [safeguarding-and-child-safety.md §0](./safeguarding-and-child-safety.md) (SG-IDs). Related: [ARCHITECTURE.md §15](./ARCHITECTURE.md) · [privacy-engineering.md](./privacy-engineering.md) · [observability.md](./observability.md)
 
 ## 1. Threat model (top risks)
 

@@ -895,6 +895,75 @@ function demo_quick_login_enabled(): bool
     return (bool) config('auth.demo_quick_login') && config('app.env') !== 'production';
 }
 
+/*
+ * Developer access (/dev hub, /dev/login, demo bar). Demo details are for developers only: on staging (or wherever
+ * DEV_ACCESS_KEY is set) a developer enters the key once and gets a signed, HttpOnly cookie for 12 hours. Without a key
+ * of 16+ characters, staging keeps /dev closed. Local machines are open unless a key is set.
+ */
+const DEV_ACCESS_COOKIE = 'iqs_dev';
+const DEV_ACCESS_HOURS = 12;
+
+function dev_access_required(): bool
+{
+    return (string) config('auth.dev_access_key') !== '' || config('app.env') === 'staging';
+}
+
+/** The developer hub exists here: demo sign-in is on, and a usable key is set where one is required. */
+function dev_hub_enabled(): bool
+{
+    return demo_quick_login_enabled() && (!dev_access_required() || strlen((string) config('auth.dev_access_key')) >= 16);
+}
+
+/** The cookie value that proves the key was entered (changes when the key or APP_KEY changes). */
+function dev_access_token(string $key, int $day): string
+{
+    return hash_hmac('sha256', 'iqs-dev-access|' . $day . '|' . $key, auth_secret_key());
+}
+
+function dev_access_ok(): bool
+{
+    if (!dev_hub_enabled()) {
+        return false;
+    }
+    if (!dev_access_required()) {
+        return true;
+    }
+    $cookie = (string) ($_COOKIE[DEV_ACCESS_COOKIE] ?? '');
+    [$exp, $mac] = array_pad(explode('.', $cookie, 2), 2, '');
+    return ctype_digit($exp) && (int) $exp > time()
+        && hash_equals(dev_access_token((string) config('auth.dev_access_key'), (int) $exp), $mac);
+}
+
+/** Check the developer key (rate-limited by the caller); on success set the access cookie. */
+function dev_unlock(string $key): bool
+{
+    $want = (string) config('auth.dev_access_key');
+    if (!dev_hub_enabled() || $want === '' || !hash_equals($want, $key)) {
+        audit('dev.unlock_failed', 'public', null, null, null, ['ip' => client_ip_hash()]);
+        return false;
+    }
+    $exp = time() + DEV_ACCESS_HOURS * 3600;
+    setcookie(DEV_ACCESS_COOKIE, $exp . '.' . dev_access_token($want, $exp), ['expires' => $exp, 'path' => '/',
+        'secure' => str_starts_with((string) config('app.url'), 'https://'), 'httponly' => true, 'samesite' => 'Lax']);
+    audit('dev.unlocked', 'public', null, null, null, ['ip' => client_ip_hash()]);
+    return true;
+}
+
+/** Facts about this machine for the developer hub (no secrets). */
+function dev_env_info(): array
+{
+    $last = db_one('SELECT name, applied_at FROM sys_migrations ORDER BY version DESC LIMIT 1');
+    return [
+        'env' => (string) config('app.env'), 'debug' => (bool) config('app.debug'), 'url' => (string) config('app.url'),
+        'php' => PHP_VERSION, 'db' => (string) (db_one('SELECT VERSION() AS v')['v'] ?? ''),
+        'migrations' => (int) (db_one('SELECT COUNT(*) AS n FROM sys_migrations')['n'] ?? 0), 'last_migration' => (string) ($last['name'] ?? ''),
+        'paystack' => paystack_mode(), 'payouts' => payout_provider(), 'kyc' => (bool) config('payments.kyc.required'),
+        'mail' => (string) config('mail.driver', ''), 'sms' => (string) config('messaging.sms.driver', ''),
+        'demo_users' => (int) (db_one('SELECT COUNT(*) AS n FROM acc_users WHERE email LIKE ?', ['%' . DEMO_EMAIL_DOMAIN])['n'] ?? 0),
+        'key_required' => dev_access_required(),
+    ];
+}
+
 /** Demo accounts by group: adults (with their roles) and the children of demo parents. */
 function demo_accounts(): array
 {
@@ -928,7 +997,7 @@ function demo_pay_checkout(string $email): ?string
  */
 function demo_quick_login(string $kind, string $id): ?string
 {
-    if (!demo_quick_login_enabled()) {
+    if (!dev_access_ok()) {
         return null;
     }
     if ($kind === 'child') {
@@ -936,6 +1005,7 @@ function demo_quick_login(string $kind, string $id): ?string
             if ($c['id'] === $id) {
                 $p = db_one('SELECT p.*, l.method FROM prf_learner_profiles p JOIN acc_learner_logins l ON l.learner_id = p.id WHERE p.id = ?', [$id]);
                 child_login_session($p);
+                $_SESSION['demo_session'] = true;   // shows the demo bar in this session only
                 return '/learn';
             }
         }
@@ -948,5 +1018,6 @@ function demo_quick_login(string $kind, string $id): ?string
     }
     auth_login_user($user, 'demo_quick');
     $_SESSION['mfa_ok'] = true;   // demo only: no 2FA code (real staff sign-in still requires it)
+    $_SESSION['demo_session'] = true;   // shows the demo bar in this session only
     return auth_home_path();
 }

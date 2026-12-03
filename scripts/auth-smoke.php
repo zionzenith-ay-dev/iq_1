@@ -2015,8 +2015,9 @@ if (paystack_mode() === 'mock') {
     check('the public MindGames page includes the Olympiad', str_contains(get('/mindgames')['body'], 'href="/olympiad"') && str_contains(get('/olympiad')['body'], 'href="/mindgames"'));
 }
 
-// 35. Demo one-click sign-in for every demo account, and the two Paystack demo families (local and staging only)
-if (demo_quick_login_enabled()) {
+// 35. Demo one-click sign-in for every demo account, and the two Paystack demo families: developers only, through the
+// developer hub (/dev) linked quietly from the sign-in page (local, and staging with the developer key)
+if (dev_access_ok()) {
     echo "Demo one-click sign-in and Paystack demo families\n";
     fresh_session();
     $dl = get('/dev/login')['body'];
@@ -2039,10 +2040,18 @@ if (demo_quick_login_enabled()) {
     check('a demo staff session reaches staff pages', get('/admin/users')['status'] === 200);
     fresh_session();
     $lp35 = get('/login')['body'];
-    check('the sign-in page has one-click Student, Parent, Tutor, Teacher, School and Admin buttons', str_contains($lp35, 'class="demo-panel"')
-        && substr_count($lp35, 'action="/dev/login"') === count(DEMO_QUICK_ROLES) && str_contains($lp35, '>Student<') && str_contains($lp35, '>Admin<'));
+    check('the sign-in page keeps demo details out of sight: only a quiet Developers link', str_contains($lp35, 'class="auth__dev"') && str_contains($lp35, 'href="/dev"')
+        && !str_contains($lp35, 'demo-panel') && !str_contains($lp35, 'action="/dev/login"') && !str_contains($lp35, 'IQSkool-Demo-2026'));
+    $dev35 = get('/dev')['body'];
+    check('the developer hub has the Student, Parent, Tutor, Teacher, School and Admin buttons, the demo credentials and machine facts', str_contains($dev35, 'class="demo-panel"')
+        && substr_count($dev35, 'action="/dev/login"') === count(DEMO_QUICK_ROLES) && str_contains($dev35, '>Student<') && str_contains($dev35, '>Admin<')
+        && str_contains($dev35, 'IQSkool-Demo-2026') && str_contains($dev35, 'Migrations applied'));
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('a normal sign-in never shows the demo bar', get('/tutor')['status'] === 200 && !str_contains(get('/tutor')['body'], 'class="demo-bar"'));
+    fresh_session();
+    get('/dev');
     $quickBad = [];
-    $from = '/login';   // the first click is on the sign-in page; the rest from the demo bar while signed in as the last role
+    $from = '/dev';   // the first click is on the developer hub; the rest from the demo bar while signed in as the last role
     foreach (['learner' => '/learn', 'tutor' => '/tutor', 'admin' => '/admin', 'parent' => '/parent', 'teacher' => '/teach', 'school' => '/school'] as $qr => $qhome) {
         $r = submit($from, '/dev/login', ['kind' => 'user', 'id' => DEMO_QUICK_ROLES[$qr]]);
         $from = $qhome;

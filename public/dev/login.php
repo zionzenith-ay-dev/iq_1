@@ -10,11 +10,15 @@ declare(strict_types=1);
 
 require __DIR__ . '/../../includes/bootstrap.php';
 
-if (!demo_quick_login_enabled()) {
+if (!dev_hub_enabled()) {
     http_response_code(404);
     require IQS_ROOT . '/public/errors/404.php';
     exit;
 }
+if (!dev_access_ok()) {   // developers only: enter the key on /dev first
+    redirect('/dev');
+}
+header('Cache-Control: no-store');
 if (($_SERVER['REQUEST_METHOD'] ?? 'GET') === 'POST') {
     require_post();
     $to = demo_quick_login((string) ($_POST['kind'] ?? 'user'), (string) ($_POST['id'] ?? ''));

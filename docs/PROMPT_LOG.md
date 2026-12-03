@@ -316,6 +316,45 @@
 
 ---
 
+#### PL-047 — Developer hub; demo details for developers only; full security and QA checklist
+
+**Prompt (verbatim):**
+
+> Keep all demo info and content closed for only the developers ( not in the readme now open link ) - add a dev page to link into the sign in page without obvious position to all users for access to demo info and other dev quick info.
+>
+>
+> Now write the full security and QA checklist for this kind of saas ( code based, user role-scope based,  devop based, ops based, admin based and attack or exploit based as well as all other sections )
+
+**Interpretation and assumptions**
+- **"Closed for only the developers":**
+  - the README no longer lists demo accounts or the password, or links the demo doc;
+  - the sign-in page no longer shows demo role buttons;
+  - the in-app demo bar appears only in sessions started by a demo sign-in.
+- **"A dev page … without obvious position":** a small, muted **Developers** link at the bottom of the sign-in page opens `/dev`. It exists only where demo sign-in exists (local and staging), never in production. Staging also needs a developer key, so that a staging URL alone doesn't open it.
+- **"Other dev quick info":** demo credentials, walkthroughs, facts about the machine, commands, tools and the developer docs.
+- **Checklist:** one document with IDs, how to verify, and an honest status for each item, built from what the code does today. It doesn't repeat security.md; it links to it.
+
+**What changed**
+- **Developer hub** (`public/dev/index.php`, `lang/en/dev.php`): role buttons, demo credentials, walkthroughs, environment facts, commands, tools, developer docs.
+  - **The key:** `DEV_ACCESS_KEY` (16+ characters) is required on staging, or wherever it is set.
+  - **Unlocking:** 5 tries per 15 minutes, every attempt audited. A correct key sets a signed HttpOnly cookie for 12 hours (`dev_access_ok()`, `dev_unlock()`), and the hub can lock again.
+  - **Without a key:** staging keeps `/dev` and `/dev/login` closed.
+- **`/dev/login`** sends anyone without developer access to `/dev`. `demo_quick_login()` checks developer access.
+- **Sign-in page:** the demo panel is replaced by the quiet link.
+- **Other edits:** `.dl-grid` style; `robots.txt` disallows `/dev`; README demo section replaced by one line, and the demo-accounts row removed; developers-only notes in demo-accounts, local-setup and auth-guide; `.env.example`; changelog.
+- **New doc:** [security-qa-checklist.md](security-qa-checklist.md) with 18 sections:
+  - code, sign-in, 16 role scopes;
+  - children and privacy, payments, data, APIs, browser;
+  - DevOps, infrastructure, operations, admin console;
+  - 25 attacks, AI, functional QA, accessibility and performance;
+  - a schedule, and the open items to close before launch.
+
+**Verification**
+- **Feature tests:** `Dev_IndexPageTest` checks that `/dev` is absent in production, closed on staging without a key, and asks for the key before showing anything. It also checks that the sign-in page has the link and no demo details. `Dev_LoginPageTest` adds the staging key cases. Unit test: `DevAccessTest`.
+- **Auth journeys:** journey 35 checks the sign-in page has only the quiet link, the hub has the buttons and credentials, and a normal sign-in never shows the demo bar.
+- **Staging check:** a manual run as staging with a key: the link is shown; `/dev/login` redirects; the unlock form shows no password; a wrong key is refused; the right key sets an HttpOnly cookie and opens the hub and `/dev/login`.
+- **Other checks:** lint, PHPUnit (836), architecture, generated docs, smoke (75 URLs), all 40 auth journeys, E2E (17) and accessibility pass.
+
 #### PL-046 — Tutor KYC before payouts; eTutoring add-on price list, tiered shares and the payout guide
 
 **Prompt (verbatim):**

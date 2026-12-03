@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**260 pages:** 238 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**261 pages:** 239 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (68)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (69)
 - [Account](#account) (9)
 - [Learner](#learner) (30)
 - [MindGames](#mindgames) (12)
@@ -48,6 +48,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/courses` | ✅ | Course catalogue (/courses?audience=…): EdNet short courses for educators, parents, school leaders, children's homes, special-needs carers and managers, with my progress and CPD hours | parent, teacher, tutor, school | dashboard | — | — | 2.4 |
 | `/courses/course` | ✅ | Course page (/courses/course?slug=…): outcomes, lessons with progress, enrol or continue, certificate | parent, teacher, tutor, school | dashboard | — | `/handlers/cpd-enrol` | 2.4 |
 | `/courses/lesson` | ✅ | Course lesson (/courses/lesson?slug=…&m=N): content, activity, reflection, practicum (what you did) and a three-question check | parent, teacher, tutor, school | dashboard | field | `/handlers/cpd-quiz-submit`, `/handlers/practicum-submit` | 2.4 |
+| `/dev` | ✅ | Developer hub (/dev): demo accounts, one-click demo sign-in, test payments, walkthroughs and quick facts about this machine, for developers and testers only. Linked quietly from the sign-in page. Local and staging only (404 in production); on staging a developer key (DEV_ACCESS_KEY) is entered once and kept in a signed cookie for 12 hours | public | sign-in | demo-bar, field | — | 0.7 |
 | `/dev/login` | ✅ | DEMO one-click sign-in (/dev/login): local and staging only. Lists every seeded @demo.iqskool.com account (learners, parents, educators, schools, judges, sponsors, authors and staff) and the demo children, and signs in as any of them in one click — the same session, roles and home page as a real sign-in, without the password or the staff 2FA code. Two Paystack demo families go straight to a Pro checkout (mock gateway locally, Paystack test mode when a test key is set). 404 in production | public | sign-in | — | — | 0.7 |
 | `/dev/oauth` | ✅ | LOCAL ONLY fake identity provider (/dev/oauth) for testing social sign-in without real keys. Enabled only when APP_ENV=local and AUTH_DEVMOCK=1; otherwise 404. Returns a signed, 2-minute code to the callback | public | sign-in | field | — | 0.7 |
 | `/dev/paystack` | ✅ | LOCAL ONLY Paystack test checkout (/dev/paystack?reference=…). Used when no PAYSTACK_SECRET is set and APP_ENV=local: records a success or failure for the reference, then returns to /checkout/return like Paystack does. 404 everywhere else | public | sign-in | — | — | 0.9 |
@@ -68,7 +69,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/legal/privacy` | ✅ | Legal page (/legal/privacy). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/refunds` | ✅ | Legal page (/legal/refunds). DRAFT pending legal review | public | public | — | — | 0.6 |
 | `/legal/terms` | ✅ | Legal page (/legal/terms). DRAFT pending legal review | public | public | — | — | 0.6 |
-| `/login` | ✅ | Sign in (/login): email + password, or Google / Facebook / LinkedIn when configured | public | sign-in | demo-bar, field, social-buttons | `/handlers/login`, `/handlers/login-phone` | 0.7 |
+| `/login` | ✅ | Sign in (/login): email + password, or Google / Facebook / LinkedIn when configured | public | sign-in | field, social-buttons | `/handlers/login`, `/handlers/login-phone` | 0.7 |
 | `/mindgames` | ✅ | MindGames landing page (/mindgames), with the IQSkool Olympiad as part of MindGames | public | public | module-landing | — | 0.6 |
 | `/newsletter` | ✅ | Newsletter link page (/newsletter?token=): explains the newsletter and shows a button to confirm the sign-up or to unsubscribe. Opening the link changes nothing; only the button does (posts to /handlers/newsletter-subscribe). Without a token it shows what the newsletter is and how to join from the footer | public | public | alert, checklist, field, form-field | `/handlers/newsletter-subscribe` | 0.6 |
 | `/olympiad` | ✅ | The IQSkool Olympiad (/olympiad), part of MindGames: contests by age division, event pages (/olympiad/event) and leaderboards | public | public | module-landing | — | 0.6 |

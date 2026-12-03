@@ -597,6 +597,7 @@ docs/runbooks/slow-pages.md	doc	3	3.6	Runbook: slow pages (P16)
 docs/runbooks/webhook-backlog.md	doc	3	3.6	Runbook: webhook backlog (P16)
 docs/saas-review.md	doc	3	3.6	SaaS review and project rating (D28; merged 2026-11-19)
 docs/safeguarding-and-child-safety.md	doc	0	0.1	Safeguarding and child safety (D10)
+docs/security-qa-checklist.md	doc	0	0.10	Full security and QA checklist: code, roles, DevOps, operations, admin, attacks, payments, privacy, release gate
 docs/security.md	doc	0	0.10	Security (D21)
 docs/system-design.md	doc	0	0.1	System design (D04)
 docs/tdd-guide.md	doc	0	0.3	TDD recipes (D20)
@@ -698,6 +699,7 @@ lang/en/classroom.php	lang	0	0.3	Translations (en) — classroom
 lang/en/common.php	lang	0	0.3	Translations (en) — common
 lang/en/cpd.php	lang	0	0.3	Translations (en) — cpd
 lang/en/dashboard.php	lang	0	0.3	Translations (en) — dashboard
+lang/en/dev.php	lang	0	0.7	Translations (en) — developer hub
 lang/en/escrow.php	lang	4	4.x	Translations (en) — tutoring escrow and payouts
 lang/en/etutor.php	lang	2	2.4	Translations (en) — eTutor
 lang/en/examprep.php	lang	0	0.3	Translations (en) — examprep
@@ -1044,7 +1046,8 @@ public/contact.php	page	0	0.6	Contact and sales form
 public/courses/course.php	page	2	2.4	Course overview, lessons and progress
 public/courses/index.php	page	2	2.4	Short courses with certificates: ed-management, productivity, parenting, leadership, children's homes, special needs, management
 public/courses/lesson.php	page	2	2.4	Course lesson with a three-question check
-public/dev/login.php	page	0	0.7	DEMO one-click sign-in for every demo account and the Paystack demo families (local and staging only)
+public/dev/index.php	page	0	0.7	Developer hub (developers only, local and staging; key on staging): demo accounts, one-click sign-in, test payments, walkthroughs, machine facts
+public/dev/login.php	page	0	0.7	DEMO one-click sign-in for every demo account and the Paystack demo families (developers only: local, and staging with the developer key)
 public/dev/oauth.php	page	0	0.7	LOCAL ONLY fake identity provider for testing social sign-in
 public/dev/paystack.php	page	0	0.7	LOCAL ONLY Paystack test checkout (mock gateway when no PAYSTACK_SECRET)
 public/developers.php	page	3	3.5	Developer portal
@@ -1623,6 +1626,7 @@ tests/Feature/Pages/Checkout_ReturnPageTest.php	test	0	0.9	Feature test for /che
 tests/Feature/Pages/ChildLoginPageTest.php	test	0	0.7	Feature test for /child-login
 tests/Feature/Pages/ClassLoginPageTest.php	test	0	0.7	Feature test for /class-login
 tests/Feature/Pages/ContactPageTest.php	test	0	0.6	Feature test for /contact
+tests/Feature/Pages/Dev_IndexPageTest.php	test	0	0.7	Feature test for /dev
 tests/Feature/Pages/Dev_LoginPageTest.php	test	0	0.7	Feature test for /dev/login
 tests/Feature/Pages/Dev_OauthPageTest.php	test	0	0.7	Feature test for /dev/oauth
 tests/Feature/Pages/Dev_PaystackPageTest.php	test	0	0.7	Feature test for /dev/paystack
@@ -1700,6 +1704,7 @@ tests/Unit/ContentFunctionsTest.php	test	1	1.1	Unit tests for includes/content_f
 tests/Unit/CurriculumFunctionsTest.php	test	1	1.1	Unit tests for includes/curriculum_functions.php
 tests/Unit/DashboardFunctionsTest.php	test	0	0.8	Unit tests for includes/dashboard_functions.php
 tests/Unit/DbFunctionsTest.php	test	0	0.3	Unit tests for includes/db_functions.php
+tests/Unit/DevAccessTest.php	test	0	0.7	Unit tests: developer access token
 tests/Unit/DocsBuildMapTest.php	test	0	0.2	Build maps in the spec docs match the code
 tests/Unit/DocsConsistencyTest.php	test	0	0.2	Docs match the price book, course counts and the header rule
 tests/Unit/DocsFunctionsTest.php	test	0	0.2	Unit tests for includes/docs_functions.php

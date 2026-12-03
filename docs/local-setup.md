@@ -350,7 +350,7 @@ docker compose -f infra/compose.yml exec db mariadb -uiqskool -piqskool iqskool 
 
 Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in local and staging databases.
 
-**One-click sign-in:** the sign-in page (`/login`) has a **Demo sign-in** box with **Student, Parent, Tutor, Teacher, School** and **Admin** buttons: one click and you are in. Inside the app, the **Demo sign-in** bar at the top of every page switches to another role in one click. **All demo accounts** opens **`/dev/login`**, which lists every demo account below plus the demo children.
+**One-click sign-in (developers only):** the small **Developers** link at the bottom of the sign-in page opens the developer hub, **`/dev`**: **Student, Parent, Tutor, Teacher, School** and **Admin** buttons, the demo credentials, walkthroughs, commands and facts about your machine. After a demo sign-in, a **Demo sign-in** bar at the top of every page switches role in one click. **All demo accounts** opens **`/dev/login`**, which lists every demo account below plus the demo children. On staging, set `DEV_ACCESS_KEY` (16+ characters) and enter it once on `/dev`.
 - **Same as a real sign-in:** the same session, roles, dashboards and permissions, minus the password and the staff two-step code.
 - **Only demo accounts:** `@demo.iqskool.com` addresses and the demo children. The page refuses every other account.
 - **Where it is on:** by default on local machines (`APP_ENV=local`); opt-in on staging with `DEMO_QUICK_LOGIN=1`.

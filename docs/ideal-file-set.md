@@ -27,7 +27,7 @@
 | Configuration | 14 | 14 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 6 | 6 | 0 | 0 | 0 | 100% |
 | Database migrations | 235 | 235 | 0 | 0 | 0 | 100% |
-| Documentation | 76 | 76 | 0 | 0 | 0 | 100% |
+| Documentation | 77 | 77 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
@@ -38,7 +38,7 @@
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Learning content | 192 | 192 | 0 | 0 | 0 | 100% |
 | Parent pages | 18 | 18 | 0 | 0 | 0 | 100% |
-| Public website | 58 | 58 | 0 | 0 | 0 | 100% |
+| Public website | 59 | 59 | 0 | 0 | 0 | 100% |
 | Repository root | 16 | 16 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
@@ -52,10 +52,10 @@
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
 | Templates and emails | 85 | 85 | 0 | 0 | 0 | 100% |
-| Tests | 182 | 149 | 0 | 33 | 0 | 82% |
-| Translations | 107 | 35 | 0 | 72 | 0 | 33% |
+| Tests | 184 | 151 | 0 | 33 | 0 | 82% |
+| Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1754** | **1456** | **16** | **282** | **0** | **83%** |
+| **All files** | **1759** | **1461** | **16** | **282** | **0** | **83%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -685,7 +685,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 182</summary>
+<details><summary><b>Tests</b> — 33 still needed of 184</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -725,7 +725,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Translations</b> — 72 still needed of 107</summary>
+<details><summary><b>Translations</b> — 72 still needed of 108</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

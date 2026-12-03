@@ -1,6 +1,7 @@
 # IQSkool robots.txt
 User-agent: *
 Disallow: /handlers/
+Disallow: /dev
 Disallow: /api/
 Disallow: /admin/
 Disallow: /learn/

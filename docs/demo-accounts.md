@@ -1,5 +1,9 @@
 # IQSkool — Demo Accounts and Demo Sign-in
 
+> **Developers and testers only.** Don't link this file from the README, the website or anything users see. On a
+> running copy the same details are on the developer hub, `/dev`, reached by the small **Developers** link at the bottom
+> of the sign-in page (local and staging only; staging asks for the developer key, `DEV_ACCESS_KEY`).
+
 How to sign in to a local or staging copy of IQSkool as any role — student, parent, tutor, teacher, school, finance, admin
 and the rest — without fuss, while the real sign-in (passwords, guardian consent, staff two-step codes) keeps working
 exactly as it will in production. Setup itself (Docker, XAMPP or Composer) is in [local-setup.md](local-setup.md).
@@ -23,9 +27,9 @@ records and dates (bookings, sessions and activity are relative to the day you r
 
 | Way | Where | When to use it |
 |---|---|---|
-| **Role buttons** | `/login` → **Demo sign-in** box: **Student, Parent, Tutor, Teacher, School, Admin** | Fastest: one click, you land on that role's home |
-| **Switch role bar** | Inside the app, top of every page: **You are the demo … · switch role** | Jump between roles while testing a flow (e.g. parent pays → tutor sees the learner) |
-| **All demo accounts** | `/dev/login` (link under the role buttons) | Every account below, the demo children, and the two Paystack demo families |
+| **Role buttons** | `/login` → **Developers** (small link at the bottom) → `/dev`: **Student, Parent, Tutor, Teacher, School, Admin** | Fastest: one click, you land on that role's home |
+| **Switch role bar** | Inside the app, top of every page, only in a session started by a demo sign-in: **You are the demo … · switch role** | Jump between roles while testing a flow (e.g. parent pays → tutor sees the learner) |
+| **All demo accounts** | `/dev/login` (from the developer hub) | Every account below, the demo children, and the two Paystack demo families |
 | **Real sign-in** | `/login` with email + `IQSkool-Demo-2026` | Testing the real form, lockouts, the staff 2FA step |
 
 What one-click sign-in does and does not do:
@@ -33,8 +37,11 @@ What one-click sign-in does and does not do:
 - **Same as a real sign-in:** the same session, roles, dashboards and permissions — minus the password and the staff
   two-step code.
 - **Only demo accounts:** `@demo.iqskool.com` addresses and the demo children; every other account is refused.
-- **Where it is on:** by default when `APP_ENV=local`; on staging only with `DEMO_QUICK_LOGIN=1`.
-- **Never in production:** `/dev/login` returns 404 and the buttons and bar are not rendered.
+- **Where it is on:** by default when `APP_ENV=local`; on staging only with `DEMO_QUICK_LOGIN=1` **and** a developer key
+  (`DEV_ACCESS_KEY`, 16+ characters). Each developer enters the key once on `/dev`; access lasts 12 hours in a signed,
+  HttpOnly cookie. Rotating the key ends everyone's access. Without a key, staging keeps `/dev` and `/dev/login` closed.
+- **Hidden from users:** the sign-in page shows only a small **Developers** link; ordinary sessions never see the demo bar.
+- **Never in production:** `/dev` and `/dev/login` return 404 and the link, buttons and bar are not rendered.
 
 Staff signing in the real way are asked for a 6-digit code. Get it with `composer totp -- admin@demo.iqskool.com`
 (or `php scripts/dev/totp.php <email>`); the first run enrols a secret and prints it, so you can also add it to an

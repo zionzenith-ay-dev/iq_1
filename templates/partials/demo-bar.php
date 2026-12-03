@@ -1,14 +1,15 @@
 <?php
 /**
- * IQSkool — DEMO role buttons (local and staging only; never shown in production). One click signs in as the demo
- * student, parent, tutor, teacher, school or admin, with the same session and permissions as a real sign-in.
- * Vars: $variant ('panel' on the sign-in page, 'bar' at the top of every dashboard), $current (email signed in, or '')
+ * IQSkool — DEMO role buttons, for developers only (local and staging; never in production). One click signs in as the
+ * demo student, parent, tutor, teacher, school or admin, with the same session and permissions as a real sign-in.
+ * Shown on the developer hub (/dev) and, as a slim bar, only in sessions that were started by a demo sign-in.
+ * Vars: $variant ('panel' on /dev, 'bar' at the top of every dashboard), $current (email signed in, or '')
  */
 declare(strict_types=1);
-if (!demo_quick_login_enabled()) {
+$variant ??= 'bar';
+if (!dev_access_ok() || ($variant === 'bar' && empty($_SESSION['demo_session']))) {
     return;
 }
-$variant ??= 'bar';
 $current ??= '';
 ?>
 <?php $roleNow = array_search($current, DEMO_QUICK_ROLES, true); ?>
