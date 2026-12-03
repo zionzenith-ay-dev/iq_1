@@ -21,12 +21,12 @@
 |---|---|---|---|---|---|---|---|
 | **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 269 of 269 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
-| **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
+| **EdNet** (courses for adults) | 20 | 20 | 0 | 0 | 0 | 82 of 82 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **1345** StudyMate practice · **513** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **1345** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -1120,14 +1120,14 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | **Effective School Leadership** | School leaders | 4 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **School Operations and Finance Basics** | School leaders | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Staff Appraisal and Development** | School leaders | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
-| **AI in the Classroom, Safely** | Teachers | 3 | 📝 Described | — | — | `░░░░░░░░░░` — |
+| **AI in the Classroom, Safely** | Teachers | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Assessment for Learning and Smarter Marking** | Teachers | 4 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Classroom Management Essentials** | Teachers | 4 | ✅ Complete | 4 | 12 | `██████████` 100% |
-| **Differentiated Instruction in Large Classes** | Teachers | 4 | 📝 Described | — | — | `░░░░░░░░░░` — |
+| **Differentiated Instruction in Large Classes** | Teachers | 4 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Lesson Planning that Works** | Teachers | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Safeguarding Essentials for Educators and Carers** | Teachers | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Teacher Productivity: Plan, Prioritise and Protect Your Time** | Teachers | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
-| **Teaching Coding with Confidence** | Teachers | 6 | 📝 Described | — | — | `░░░░░░░░░░` — |
+| **Teaching Coding with Confidence** | Teachers | 6 | ✅ Complete | 6 | 18 | `██████████` 100% |
 | **Inclusive Classroom Strategies** | Teachers and carers (SEN) | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Supporting Children with Autism and ADHD** | Teachers and carers (SEN) | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
 | **Understanding Special Educational Needs (SEN)** | Teachers and carers (SEN) | 3 | ✅ Complete | 4 | 12 | `██████████` 100% |
@@ -1231,6 +1231,17 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>AI in the Classroom, Safely</b> — ✅ Complete · 4 modules</summary>
+
+| # | Module | Time | Key points | Activity | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | What AI is and is not | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 2 | Saving time safely: planning and resources | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 3 | Academic honesty in the age of AI | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 4 | Teaching learners about AI | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+
+</details>
+
 <details><summary><b>Assessment for Learning and Smarter Marking</b> — ✅ Complete · 4 modules</summary>
 
 | # | Module | Time | Key points | Activity | Quiz | Status |
@@ -1250,6 +1261,17 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 2 | Clear expectations and positive language | 15 min | ✅ | ✅ | 3 | ✅ Complete |
 | 3 | Responding to disruption calmly | 15 min | ✅ | ✅ | 3 | ✅ Complete |
 | 4 | Relationships and large classes | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+
+</details>
+
+<details><summary><b>Differentiated Instruction in Large Classes</b> — ✅ Complete · 4 modules</summary>
+
+| # | Module | Time | Key points | Activity | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Know your learners in a large class | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 2 | One lesson, three routes | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 3 | Grouping, peers and classroom routines | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 4 | Feedback, data and inclusion | 15 min | ✅ | ✅ | 3 | ✅ Complete |
 
 </details>
 
@@ -1283,6 +1305,19 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 2 | Batch, template and reuse | 12 min | ✅ | ✅ | 3 | ✅ Complete |
 | 3 | Digital tools that save time | 12 min | ✅ | ✅ | 3 | ✅ Complete |
 | 4 | Wellbeing and sustainable workload | 12 min | ✅ | ✅ | 3 | ✅ Complete |
+
+</details>
+
+<details><summary><b>Teaching Coding with Confidence</b> — ✅ Complete · 6 modules</summary>
+
+| # | Module | Time | Key points | Activity | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | Why coding, and what coding really is | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 2 | Unplugged coding: no computers needed | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 3 | Teaching with Scratch | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 4 | Teaching with Python | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 5 | Projects, assessment and differentiation | 15 min | ✅ | ✅ | 3 | ✅ Complete |
+| 6 | Online safety and responsible computing | 15 min | ✅ | ✅ | 3 | ✅ Complete |
 
 </details>
 

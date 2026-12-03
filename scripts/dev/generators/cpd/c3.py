@@ -204,3 +204,6 @@ COMING = [
  {"slug": "differentiated-instruction", "title": "Differentiated Instruction in Large Classes", "audience": "educators", "category": "ed-management", "hours": 4, "summary": "Practical differentiation for classes of 40 or more.", "status": "coming_soon"},
  {"slug": "ai-in-the-classroom", "title": "AI in the Classroom, Safely", "audience": "educators", "category": "ed-productivity", "hours": 3, "summary": "Use AI tools to save time while protecting learners and academic honesty.", "status": "coming_soon"},
 ]
+
+from c4 import complete  # noqa: E402
+complete(COMING)
