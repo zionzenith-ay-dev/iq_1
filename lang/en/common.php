@@ -39,6 +39,7 @@ return [
                   'link' => 'Read the cookie notice', 'ok' => 'OK'],
     'status_badge' => ['live' => 'Live', 'coming' => 'Coming soon', 'pilot' => 'Pilot 2027'],
     'tiers' => ['free' => 'Free', 'pro' => 'Pro', 'elite' => 'Elite', 'genius' => 'Genius'],
+    'bot' => ['honeypot' => 'Leave this field empty', 'retry' => 'Something went wrong with the form. Please check it and send it again.'],
     'validation' => [
         'required' => 'This field is required.', 'email' => 'Enter a valid email address.', 'phone' => 'Enter a valid phone number.',
         'int' => 'Enter a whole number.', 'min' => 'Must be at least {n} characters.', 'max' => 'Must be at most {n} characters.',

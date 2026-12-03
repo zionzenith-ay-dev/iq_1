@@ -17,6 +17,9 @@ if (!feature_on('auth.registration')) {
 if (trim((string) ($_POST['website'] ?? '')) !== '') {   // honeypot
     redirect('/verify-email?sent=1');
 }
+if (!bot_check('register')) {
+    form_fail('register', ['email' => t('common.bot.retry')], $_POST, '/register');
+}
 $scale = (int) config('auth.rate_limit_scale', 1);
 [$limit, $window] = config('auth.register_rate_limit');
 if (!rate_limit('register:' . bin2hex(client_ip_hash()), (int) $limit * $scale, (int) $window)) {

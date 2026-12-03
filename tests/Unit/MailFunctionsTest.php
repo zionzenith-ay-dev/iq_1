@@ -72,7 +72,7 @@ final class MailFunctionsTest extends TestCase
                  'role' => 'Teacher', 'week' => '2026-W48', 'seats' => 120, 'po' => 'PO-2026-14',
                  'bank' => ['bank' => 'Example Bank', 'account_name' => 'IQSkool', 'account_number' => '0000000000'],
                  'course' => 'Assessment for Learning', 'hours' => 6, 'contest' => 'December Maths Challenge', 'score' => '7', 'rank' => 3,
-                 'participants' => 120, 'award' => 'Gold',
+                 'participants' => 120, 'award' => 'Gold', 'bank_name' => 'Example Bank', 'last4' => '6789', 'account_name' => 'AMINA BELLO',
                  'children' => [['name' => 'Tolu', 'totals' => ['minutes' => 45, 'active_days' => 3, 'accuracy' => 80, 'mastered' => 2], 'strengths' => ['Mathematics'], 'focus' => []],
                                 ['name' => 'Ada', 'totals' => ['minutes' => 0, 'active_days' => 0, 'accuracy' => null, 'mastered' => 0], 'strengths' => [], 'focus' => []]]];
         $checked = 0;

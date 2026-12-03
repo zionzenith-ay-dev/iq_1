@@ -1,8 +1,8 @@
 # IQSkool — PHPStan configuration (static analysis). Step 0.2 · docs/qa-guide.md
 #
 # Run:  composer analyse      (needs phpstan on PATH, e.g. via phive or `composer global require phpstan/phpstan`)
-# CI:   job "static" in .github/workflows/ci.yml installs it with setup-php and reports findings (not yet blocking:
-#       the first runs set the baseline, then the job becomes required and the level goes up one step at a time).
+# CI:   job "static" in .github/workflows/ci.yml installs it with setup-php; findings fail the build (blocking since
+#       2026-12-03). The level goes up one step at a time.
 #
 # The app is plain PHP functions loaded by includes/bootstrap.php, so PHPStan loads the same bootstrap to know them.
 # Templates are left out: they receive variables from view() through extract(), which static analysis cannot follow.

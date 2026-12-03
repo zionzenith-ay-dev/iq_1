@@ -1,0 +1,36 @@
+# IQSkool — Loki ruler alerts on the shipped logs (docs/observability.md §2; each alert names its runbook). These sit
+# beside scripts/ops-check.php, which emails OPS_ALERT_EMAIL directly, so alerts still arrive if Loki is down.
+groups:
+  - name: iqskool-app
+    rules:
+      - alert: ErrorSpike
+        expr: sum(count_over_time({job="iqskool", stream="app", level=~"error|critical"}[10m])) > 50
+        for: 5m
+        labels: { severity: sev2 }
+        annotations: { summary: "More than 50 app errors in 10 minutes", runbook: docs/runbooks/high-5xx.md }
+      - alert: OpsCheckProblem
+        expr: sum by (host) (count_over_time({job="iqskool", stream="app"} |= "\"msg\":\"ops_alert\"" [10m])) > 0
+        labels: { severity: sev2 }
+        annotations: { summary: "scripts/ops-check.php found a problem (late job, failed payout, stuck payments, disk)", runbook: docs/observability.md }
+      - alert: CronJobFailed
+        expr: sum by (host) (count_over_time({job="iqskool", stream="app"} |= "\"msg\":\"cron_job_finished\"" != "\"exit\":0" [30m])) > 0
+        labels: { severity: sev3 }
+        annotations: { summary: "A scheduled job exited with an error", runbook: docs/runbooks/queue-backlog.md }
+      - alert: BotCheckSurge
+        expr: sum(count_over_time({job="iqskool", stream="app"} |= "\"msg\":\"bot_check_failed\"" [10m])) > 200
+        labels: { severity: sev3 }
+        annotations: { summary: "Many sign-in or sign-up posts failing the bot check", runbook: docs/runbooks/block-ip-range.md }
+      - alert: RateLimitStoreDown
+        expr: sum(count_over_time({job="iqskool", stream="app"} |~ "rate_limit_(db|redis)_failed" [10m])) > 0
+        labels: { severity: sev2 }
+        annotations: { summary: "Rate limits fell back to per-session counters", runbook: docs/runbooks/redis-down.md }
+  - name: iqskool-edge
+    rules:
+      - alert: SshBruteForce
+        expr: sum by (host) (count_over_time({job="auth"} |= "Failed publickey" [10m])) > 100
+        labels: { severity: sev3 }
+        annotations: { summary: "Many failed SSH logins (fail2ban is banning)", runbook: docs/runbooks/block-ip-range.md }
+      - alert: EdgeRateLimiting
+        expr: sum(count_over_time({job="nginx"} |= "limiting requests" [10m])) > 500
+        labels: { severity: sev3 }
+        annotations: { summary: "nginx is rate-limiting many requests", runbook: docs/runbooks/block-ip-range.md }

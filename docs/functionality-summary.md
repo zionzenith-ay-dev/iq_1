@@ -56,7 +56,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Area | Pages | Live | Shell | Not built | Live share | Live and journey-tested | Need a paid plan |
 |---|---|---|---|---|---|---|---|
-| Public website | 50 | 50 | 0 | 0 | 100% | 45 | — |
+| Public website | 51 | 51 | 0 | 0 | 100% | 45 | — |
 | Sign-in and consent | 13 | 13 | 0 | 0 | 100% | 13 | — |
 | Account (all adults) | 9 | 9 | 0 | 0 | 100% | 9 | — |
 | Learner dashboard | 41 | 41 | 0 | 0 | 100% | 40 | 19 |
@@ -73,7 +73,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
 | Finance dashboard | 8 | 8 | 0 | 0 | 100% | 8 | — |
 | Admin dashboard | 16 | 16 | 0 | 0 | 100% | 16 | — |
-| **All pages** | **247** | **231** | **16** | **0** | **94%** | **221** |  |
+| **All pages** | **248** | **232** | **16** | **0** | **94%** | **221** |  |
 
 ### Form handlers, API and webhooks
 
@@ -85,7 +85,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 ### Live pages by area
 
-- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parents` · `/pricing` · `/report` · `/resource-hub` · `/resource-hub/item` · `/schools` · `/search` · `/sitemap.xml` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
+- **Public website:** `/` · `/about` · `/blog` · `/blog/post` · `/careers` · `/certificate` · `/changelog` · `/checkout` · `/checkout/return` · `/contact` · `/developers` · `/ednet` · `/etutor/join` · `/examprep` · `/examprep/exam` · `/healthz` · `/help` · `/help/article` · `/how-it-works` · `/leaderboard` · `/learn/techkids/lab-preview` · `/legal/acceptable-use` · `/legal/children-privacy` · `/legal/cookies` · `/legal/dpa` · `/legal/privacy` · `/legal/refunds` · `/legal/terms` · `/mindgames` · `/newsletter` · `/olympiad` · `/olympiad/event` · `/parents` · `/pricing` · `/report` · `/resource-hub` · `/resource-hub/item` · `/schools` · `/search` · `/sitemap.xml` · `/status` · `/studymate` · `/studymate/a-level` · `/studymate/elementary` · `/studymate/high-school` · `/studymate/middle-school` · `/teachers` · `/techkids` · `/techkids/course` · `/techkids/courses` · `/verify-certificate`
 - **Sign-in and consent:** `/2fa` · `/auth/oauth` · `/auth/oauth/callback` · `/auth/social-complete` · `/child-login` · `/class-login` · `/forgot-password` · `/login` · `/parent-consent` · `/register` · `/reset-password` · `/verify-email` · `/verify-phone`
 - **Account (all adults):** `/account/achievements` · `/account/api-tokens` · `/account/billing` · `/account/devices` · `/account/notifications` · `/account/privacy` · `/account/profile` · `/account/security` · `/notifications`
 - **Learner dashboard:** `/learn` · `/learn/assignments` · `/learn/etutoring` · `/learn/examprep` · `/learn/examprep/cbt` · `/learn/examprep/mocks` · `/learn/examprep/report` · `/learn/olympiad` · `/learn/olympiad/contest` · `/learn/reports` · `/learn/rewards` · `/learn/studymate` · `/learn/studymate/diagnostic` · `/learn/studymate/helper` · `/learn/studymate/labs` · `/learn/studymate/lesson` · `/learn/studymate/practice` · `/learn/studymate/review` · `/learn/studymate/roadmap` · `/learn/studymate/subject` · `/learn/studymate/tutor-subjects` · `/learn/techkids` · `/learn/techkids/course` · `/learn/techkids/lab` · `/learn/techkids/portfolio` · `/learn/techkids/project` · `/library` · `/library/read` · `/library/tool` · `/play` · `/play/chess` · `/play/chess/game` · `/play/chess/puzzles` · `/play/leagues` · `/play/qcode` · `/play/qlang` · `/play/qmaths` · `/play/tournaments` · `/play/wordduel` · `/play/wordgrid` · `/play/words`
@@ -118,7 +118,7 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [devops-guide.md](./devops-guide.md#build-map) | 10 | 2 | 2 | 6 | 20% |
 | [hosting-guide.md](./hosting-guide.md#build-map) | 5 | 3 | 0 | 2 | 60% |
 | [local-setup.md](./local-setup.md#build-map) | 5 | 5 | 0 | 0 | 100% |
-| [observability.md](./observability.md#build-map) | 11 | 4 | 0 | 7 | 36% |
+| [observability.md](./observability.md#build-map) | 12 | 5 | 3 | 4 | 42% |
 | [privacy-engineering.md](./privacy-engineering.md#build-map) | 11 | 5 | 4 | 2 | 45% |
 | [product-brief.md](./product-brief.md#build-map) | 23 | 4 | 18 | 1 | 17% |
 | [qa-guide.md](./qa-guide.md#build-map) | 11 | 6 | 2 | 3 | 55% |
@@ -126,5 +126,5 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [roles.md](./roles.md#build-map) | 15 | 10 | 2 | 3 | 67% |
 | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 14 | 3 | 2 | 74% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **272** | **152** | **48** | **72** | **56%** |
+| **All spec docs** | **273** | **153** | **51** | **69** | **56%** |
 

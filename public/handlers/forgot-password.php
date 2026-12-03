@@ -6,6 +6,9 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $email = mb_strtolower(trim((string) ($_POST['email'] ?? '')));
+if (!bot_check('forgot')) {
+    form_fail('forgot', ['email' => t('common.bot.retry')], $_POST, '/forgot-password');
+}
 if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     form_fail('forgot', ['email' => t('common.validation.email')], $_POST, '/forgot-password');
 }

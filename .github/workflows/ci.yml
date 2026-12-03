@@ -2,7 +2,8 @@
 # Job "checks": syntax, module rules (SQL placement, table prefixes, placeholders, applied migrations unchanged),
 #               file plan and dependency audit. Job "tests": fresh MariaDB 11.8 → migrate → seed → PHPUnit →
 #               smoke and end-to-end journeys against the PHP built-in server with the dev router, accessibility,
-#               and Playwright browser journeys. Job "static": PHPStan and code style (report only for now).
+#               and Playwright browser journeys. Job "static": PHPStan and code style. Job "secrets": gitleaks over the
+#               whole history (.gitleaks.toml). All four are required checks on main (docs/runbooks/repo-protection.md).
 # Same commands locally: composer check · php scripts/check-architecture.php · composer test · composer smoke · composer smoke:auth
 name: CI
 
@@ -20,12 +21,9 @@ permissions:
 
 jobs:
   static:
-    name: Static analysis and code style (report only)
+    name: Static analysis and code style
     runs-on: ubuntu-24.04
     timeout-minutes: 10
-    # Report-only while the first baseline is reviewed (docs/qa-guide.md): findings show in the log and the job summary
-    # but do not fail the pull request. Remove continue-on-error once the baseline is clean.
-    continue-on-error: true
     steps:
       - uses: actions/checkout@v5
       - uses: shivammathur/setup-php@v2
@@ -40,6 +38,18 @@ jobs:
         run: mkdir -p storage/cache && phpstan analyse --no-progress --memory-limit=1G --error-format=github
       - name: Code style (.php-cs-fixer.dist.php)
         run: php-cs-fixer fix --dry-run --diff --show-progress=none
+
+  secrets:
+    name: Secret scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      # Pinned image tag; the scan never prints a secret's value (--redact). docs/security-qa-checklist.md SQ-C19
+      - name: gitleaks (full history)
+        run: docker run --rm -v "$PWD:/repo" zricethezav/gitleaks:v8.21.2 detect --source=/repo --config=/repo/.gitleaks.toml --redact --no-banner --exit-code=1
 
   checks:
     name: Lint and module rules

@@ -59,4 +59,11 @@ final class AuthFunctionsTest extends TestCase
         $this->assertSame('+2348031234567', auth_decrypt($c));
         $this->assertNull(auth_decrypt('not-cipher-text'));
     }
+
+    public function test_phone_codes_only_go_to_allowed_countries(): void
+    {
+        $this->assertTrue(otp_country_allowed('+2348031234567'));
+        $this->assertFalse(otp_country_allowed('+447700900123'), 'not on the list (SMS pumping)');
+        $this->assertFalse(otp_country_allowed('+881612345678'), 'premium satellite ranges are refused');
+    }
 }

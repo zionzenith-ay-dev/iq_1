@@ -1758,3 +1758,29 @@ tests/Unit/WordgridFunctionsTest.php	test	2	2.2	Unit tests for the Word Grid rul
 tests/Unit/WordtileFunctionsTest.php	test	3	3.3	Unit tests for includes/games/wordtile_functions.php
 tests/bootstrap.php	include	0	0.2	PHPUnit bootstrap
 tests/fixtures/.gitkeep	keep	0	0.3	Test fixtures
+database/migrations/236_create_sys_rate_limits.sql	migration	0	0.10	Rate-limit counters shared across servers (database store when Redis is absent)
+database/migrations/237_create_sys_job_heartbeats.sql	migration	0	0.10	Scheduled job heartbeats: last start, finish, exit code, last success, failures in a row
+config/ops.php	config	0	0.10	Operations: job lateness limits, alert thresholds, alert email, retention of logs and rejected KYC
+includes/ops_functions.php	include	0	0.10	Job heartbeats, operations check and alerts, health answer, retention of logs, rate-limit counters and KYC files
+scripts/cron.php	script	0	0.10	Runs one scheduled job with a lock and records its heartbeat
+scripts/ops-check.php	script	0	0.10	Every 5 minutes: late or failing jobs, failed payouts, stuck payments, disk, error spikes; emails ops
+scripts/db-grants.php	script	0	0.10	Least-privilege database accounts (app, migrator, read-only reports) generated from the schema
+scripts/load-test.php	script	0	0.10	Quick load test with curl_multi: throughput and latency percentiles
+public/healthz.php	page	0	0.10	Health JSON for load balancers and uptime monitors (200 ok, 503 degraded)
+templates/emails/payout-account-changed.php	template	4	4.x	Email template: payout bank account changed
+tests/Unit/OpsFunctionsTest.php	test	0	0.10	Unit tests: heartbeats, operations check, health answer, retention
+tests/Feature/Pages/HealthzPageTest.php	test	0	0.10	Feature test for /healthz
+.github/dependabot.yml	yaml	0	0.2	Dependabot updates: Composer, npm, GitHub Actions, PHP image
+.gitleaks.toml	text	0	0.2	Secret scanning rules for gitleaks (CI job secrets)
+infra/docker/php/production.ini	text	0	0.10	Production PHP-FPM settings (no URL includes, secure cookies, disabled shell functions)
+infra/nginx/cloudflare-realip.conf	text	0	0.10	Real client address from Cloudflare ranges (production)
+infra/nginx/tls.conf	text	0	0.10	Origin TLS 1.2/1.3 with authenticated origin pulls (production)
+infra/ansible/files/jail.local	text	0	0.10	fail2ban jails: SSH and nginx rate limits
+infra/ansible/files/sshd-hardening.conf	text	0	0.10	SSH: keys only, no root, admins group, hardware keys preferred
+infra/terraform/security.tf	text	0	0.10	Cloudflare WAF, edge rate limits, TLS settings, origin pulls; SPF, DKIM, DMARC, CAA
+infra/monitoring/promtail/promtail.yml	yaml	3	3.6	Log shipping to Loki: app, cron, nginx, SSH
+infra/monitoring/alerts/iqskool-logs.rules.yml	yaml	3	3.6	Loki alert rules on the shipped logs
+infra/load-tests/k6/signin-and-home.js	js	3	3.6	k6: public browsing and adult sign-in at peak
+infra/load-tests/k6/checkout-webhooks.js	js	3	3.6	k6: Paystack webhook burst, 200 a minute
+docs/runbooks/production-access.md	doc	3	3.6	Runbook: production access with named accounts and MFA
+docs/runbooks/repo-protection.md	doc	3	3.6	Runbook: GitHub branch protection, secret scanning, Dependabot

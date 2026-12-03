@@ -7,6 +7,9 @@
  *      "?, ?, ?" list) and fixed fragments on a line marked "// sql: fixed fragment" (e.g. a WHERE chosen in code).
  *   4. Every UPDATE and DELETE in includes/ has a WHERE clause (never touches every row of a tenant table).
  *   5. With --base=<git ref>: migrations already on that ref are unchanged (a placeholder being written is allowed).
+ *   6. No dangerous functions in code that serves requests (public/, includes/, templates/, lang/, config/): eval,
+ *      shell commands, dynamic code, extract() of request data, and unserialize() without allowed_classes => false.
+ *      Scripts in scripts/ may run shell commands. (docs/security-qa-checklist.md SQ-C09)
  *
  * Usage: php scripts/check-architecture.php [--base=origin/main]     Exit code 0 = all rules pass.
  * Spec: docs/a0_dev.md step 0.3 · docs/ARCHITECTURE.md §17 · docs/DATABASE.md §3
@@ -115,6 +118,57 @@ if ($base !== null) {
     }
 }
 
+// 6. Forbidden functions in request-serving code (tokenised, so names inside strings and comments don't count)
+const FORBIDDEN = ['exec', 'shell_exec', 'system', 'passthru', 'popen', 'proc_open', 'pcntl_exec', 'create_function', 'assert',
+                   'call_user_func_array', 'phpinfo', 'dl', 'highlight_file', 'show_source'];
+foreach (['public', 'includes', 'templates', 'lang', 'config'] as $dir) {
+    foreach (php_files("$root/$dir") as $file) {
+        $src = (string) file_get_contents($file);
+        $lines = explode("\n", $src);
+        $tokens = token_get_all($src);
+        foreach ($tokens as $i => $tok) {
+            if ($tok === '`') {
+                $fail[] = 'forbidden-function    ' . rel($file) . '  backtick shell command';
+                continue;
+            }
+            if (!is_array($tok)) {
+                continue;
+            }
+            [$id, $text, $line] = $tok;
+            if ($id === T_EVAL) {
+                $fail[] = 'forbidden-function    ' . rel($file) . ':' . $line . '  eval';
+                continue;
+            }
+            if ($id !== T_STRING && $id !== T_NAME_FULLY_QUALIFIED) {
+                continue;
+            }
+            $name = strtolower(ltrim($text, '\\'));
+            $j = $i - 1;
+            while (is_array($tokens[$j] ?? null) && $tokens[$j][0] === T_WHITESPACE) {
+                $j--;
+            }
+            $before = $tokens[$j] ?? null;
+            if (is_array($before) && in_array($before[0], [T_OBJECT_OPERATOR, T_NULLSAFE_OBJECT_OPERATOR, T_DOUBLE_COLON, T_FUNCTION, T_NEW, T_CONST], true)) {
+                continue;   // a method, a declaration of our own, or a class name
+            }
+            $k = $i + 1;
+            while (is_array($tokens[$k] ?? null) && $tokens[$k][0] === T_WHITESPACE) {
+                $k++;
+            }
+            if (($tokens[$k] ?? null) !== '(') {
+                continue;
+            }
+            $code = $lines[$line - 1] ?? '';
+            if (in_array($name, FORBIDDEN, true)
+                || ($name === 'unserialize' && !str_contains($code, "'allowed_classes' => false"))
+                || ($name === 'extract' && preg_match('/extract\s*\(\s*\$_(GET|POST|REQUEST|COOKIE|SERVER|FILES)/', $code))) {
+                $fail[] = 'forbidden-function    ' . rel($file) . ':' . $line . '  ' . $name . '()';
+            }
+        }
+    }
+}
+
+$fail = array_values(array_unique($fail));
 if ($fail !== []) {
     echo implode("\n", $fail), "\n\n", count($fail), " architecture problem(s).\n";
     exit(1);

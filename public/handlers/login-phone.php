@@ -12,6 +12,9 @@ require_post();
 $action = (string) ($_POST['action'] ?? '');
 $ip = bin2hex(client_ip_hash());
 if ($action === 'start') {
+    if (!bot_check('login-phone')) {
+        form_fail('login-phone', ['phone' => t('common.bot.retry')], $_POST, '/login?with=phone');
+    }
     if (!rate_limit('login-phone:' . $ip, 10, 900)) {
         form_fail('login-phone', ['phone' => t('auth.phone.too_many')], $_POST, '/login?with=phone');
     }

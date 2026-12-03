@@ -23,26 +23,27 @@
 | Admin pages | 16 | 16 | 0 | 0 | 0 | 100% |
 | App and partner API | 153 | 7 | 0 | 146 | 0 | 5% |
 | Author pages | 11 | 11 | 0 | 0 | 0 | 100% |
-| Back-end functions (includes) | 68 | 68 | 0 | 0 | 0 | 100% |
-| Configuration | 14 | 14 | 0 | 0 | 0 | 100% |
+| Back-end functions (includes) | 69 | 69 | 0 | 0 | 0 | 100% |
+| CI | 1 | 1 | 0 | 0 | 0 | 100% |
+| Configuration | 15 | 15 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 6 | 6 | 0 | 0 | 0 | 100% |
-| Database migrations | 235 | 235 | 0 | 0 | 0 | 100% |
-| Documentation | 77 | 77 | 0 | 0 | 0 | 100% |
+| Database migrations | 237 | 237 | 0 | 0 | 0 | 100% |
+| Documentation | 79 | 79 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Finance pages | 8 | 8 | 0 | 0 | 0 | 100% |
 | Form handlers | 163 | 163 | 0 | 0 | 0 | 100% |
 | Front-end assets (CSS, JS, images) | 33 | 33 | 0 | 0 | 0 | 100% |
 | Game-manager pages | 10 | 0 | 10 | 0 | 0 | 0% |
-| Infrastructure and deployment | 13 | 13 | 0 | 0 | 0 | 100% |
+| Infrastructure and deployment | 23 | 23 | 0 | 0 | 0 | 100% |
 | Judge pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Learning content | 192 | 192 | 0 | 0 | 0 | 100% |
 | Parent pages | 18 | 18 | 0 | 0 | 0 | 100% |
-| Public website | 59 | 59 | 0 | 0 | 0 | 100% |
-| Repository root | 16 | 16 | 0 | 0 | 0 | 100% |
+| Public website | 60 | 60 | 0 | 0 | 0 | 100% |
+| Repository root | 17 | 17 | 0 | 0 | 0 | 100% |
 | Safeguarding pages | 6 | 4 | 2 | 0 | 0 | 67% |
 | School and club pages | 14 | 14 | 0 | 0 | 0 | 100% |
-| Scripts and scheduled jobs | 50 | 47 | 0 | 3 | 0 | 94% |
+| Scripts and scheduled jobs | 54 | 51 | 0 | 3 | 0 | 94% |
 | Seeds (reference and demo) | 37 | 37 | 0 | 0 | 0 | 100% |
 | Self-hosted AI gateway | 39 | 25 | 0 | 14 | 0 | 64% |
 | Services (workers, realtime, code runner) | 12 | 4 | 0 | 8 | 0 | 33% |
@@ -51,11 +52,11 @@
 | Staff API | 6 | 0 | 0 | 6 | 0 | 0% |
 | Support pages | 4 | 4 | 0 | 0 | 0 | 100% |
 | Teacher pages | 24 | 24 | 0 | 0 | 0 | 100% |
-| Templates and emails | 85 | 85 | 0 | 0 | 0 | 100% |
-| Tests | 184 | 151 | 0 | 33 | 0 | 82% |
+| Templates and emails | 86 | 86 | 0 | 0 | 0 | 100% |
+| Tests | 186 | 153 | 0 | 33 | 0 | 82% |
 | Translations | 108 | 36 | 0 | 72 | 0 | 33% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1759** | **1461** | **16** | **282** | **0** | **83%** |
+| **All files** | **1785** | **1487** | **16** | **282** | **0** | **83%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 
@@ -615,7 +616,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 50</summary>
+<details><summary><b>Scripts and scheduled jobs</b> — 3 still needed of 54</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|
@@ -685,7 +686,7 @@ The same files grouped by role and area (outside the learner and tutor pages): p
 
 </details>
 
-<details><summary><b>Tests</b> — 33 still needed of 184</summary>
+<details><summary><b>Tests</b> — 33 still needed of 186</summary>
 
 | File | Status | Step | Purpose |
 |---|---|---|---|

@@ -419,6 +419,10 @@ function payout_account_save(array $user, string $bankCode, string $accountNumbe
              account_last4 = VALUES(account_last4), account_number_enc = VALUES(account_number_enc), recipient_code = VALUES(recipient_code), verified_at = VALUES(verified_at)',
         [$user['id'], payout_provider(), $bankCode, $banks[$bankCode], mb_substr($name, 0, 120), substr($accountNumber, -4), auth_encrypt($accountNumber), $recipient]);
     audit('payout.account_saved', 'user', $user['id'], 'user', $user['id'], ['bank' => $bankCode, 'last4' => substr($accountNumber, -4)]);
+    if (filter_var((string) ($user['email'] ?? ''), FILTER_VALIDATE_EMAIL)) {   // SQ-P09: tell the educator, so a takeover can't move payouts quietly
+        mail_send_template((string) $user['email'], 'payout-account-changed', ['name' => strtok((string) ($user['name'] ?? $user['display_name'] ?? ''), ' ') ?: 'there',
+            'bank_name' => $banks[$bankCode], 'last4' => substr($accountNumber, -4), 'account_name' => mb_substr($name, 0, 120), 'url' => url('/tutor/payouts')]);
+    }
     return ['ok' => true, 'name' => $name];
 }
 
@@ -526,11 +530,11 @@ function payout_transfer_result(string $transferRef, string $status, string $fai
 function payouts_bank_file(): string
 {
     $out = fopen('php://temp', 'w+');
-    fputcsv($out, ['reference', 'bank_code', 'bank_name', 'account_number', 'account_name', 'amount_naira', 'narration'], ',', '"', '');
+    csv_put($out, ['reference', 'bank_code', 'bank_name', 'account_number', 'account_name', 'amount_naira', 'narration']);
     foreach (db_all("SELECT p.transfer_ref, SUM(p.amount_minor) AS total, a.bank_code, a.bank_name, a.account_name, a.account_number_enc
                      FROM en_payouts p JOIN en_payout_accounts a ON a.user_id = p.tutor_user_id WHERE p.status = 'sending' GROUP BY p.transfer_ref, a.user_id") as $r) {
-        fputcsv($out, [$r['transfer_ref'], $r['bank_code'], $r['bank_name'], (string) auth_decrypt((string) $r['account_number_enc']), $r['account_name'],
-            number_format((int) $r['total'] / 100, 2, '.', ''), 'IQSkool tutoring payout'], ',', '"', '');
+        csv_put($out, [$r['transfer_ref'], $r['bank_code'], $r['bank_name'], (string) auth_decrypt((string) $r['account_number_enc']), $r['account_name'],
+            number_format((int) $r['total'] / 100, 2, '.', ''), 'IQSkool tutoring payout']);
     }
     rewind($out);
     return (string) stream_get_contents($out);

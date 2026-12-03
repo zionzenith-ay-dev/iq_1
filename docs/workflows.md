@@ -69,7 +69,7 @@ Report or AI flag → triage → DSL (≤ 1 h for risk of harm) → action → r
 
 Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ planned. Details per page: [page-features.md](./page-features.md).
 
-### Public, sign-in and checkout (69)
+### Public, sign-in and checkout (70)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/examprep` | public | ExamPrep landing page with the exams covered |
 | ✅ | `/examprep/exam` | public | Public exam page: format, candidates, level, how ExamPrep helps |
 | ✅ | `/forgot-password` | public | Request a password reset link |
+| ✅ | `/healthz` | public | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded) |
 | ✅ | `/help` | public | Help centre: articles by category from lang/en/help.php |
 | ✅ | `/help/article` | public | Help article |
 | ✅ | `/how-it-works` | public | How it works: the journey for learners, parents, teachers and schools |

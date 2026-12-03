@@ -16,7 +16,12 @@ function send_security_headers(): void
     if (headers_sent()) {
         return;
     }
-    header('Content-Security-Policy: ' . config('security.csp'));
+    $csp = (string) config('security.csp');
+    if (turnstile_enabled()) {   // the bot check loads its script and frame from Cloudflare (sign-up and sign-in pages only)
+        $csp = str_replace(["script-src 'self'", "connect-src 'self'"], ["script-src 'self' https://challenges.cloudflare.com", "connect-src 'self' https://challenges.cloudflare.com"], $csp)
+            . '; frame-src https://challenges.cloudflare.com';
+    }
+    header('Content-Security-Policy: ' . $csp);
     header('X-Content-Type-Options: nosniff');
     header('Referrer-Policy: strict-origin-when-cross-origin');
     header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
@@ -87,26 +92,147 @@ function require_post(): void
     }
 }
 
-/** Fixed-window rate limit. Uses Redis when available, otherwise the session (local fallback). */
+/** Where rate-limit counters live (config security.rate_limit_store; see config/security.php). */
+function rate_limit_store(): string
+{
+    $want = (string) config('security.rate_limit_store', 'auto');
+    if ($want !== 'auto') {
+        return $want;
+    }
+    if ((string) config('redis.url') !== '' && class_exists('Redis')) {
+        return 'redis';
+    }
+    return in_array(config('app.env'), ['production', 'staging'], true) ? 'db' : 'session';
+}
+
+/**
+ * Fixed-window rate limit: true while $key has been used at most $limit times in this window. Counters live in Redis,
+ * else the database on staging and production (shared across sessions and servers), else the session on local machines.
+ */
 function rate_limit(string $key, int $limit, int $windowSeconds): bool
 {
+    return rate_hit($key, $windowSeconds) <= $limit;
+}
+
+/** Count one use of $key in the current window and return the count so far. */
+function rate_hit(string $key, int $windowSeconds, int $add = 1): int
+{
     $bucket = $key . ':' . intdiv(time(), $windowSeconds);
-    $redisUrl = (string) config('redis.url');
-    if ($redisUrl !== '' && class_exists('Redis')) {
+    $store = rate_limit_store();
+    if ($store === 'redis') {
         try {
-            $parts = parse_url($redisUrl);
+            $parts = parse_url((string) config('redis.url'));
             $r = new Redis();
             $r->connect($parts['host'] ?? '127.0.0.1', (int) ($parts['port'] ?? 6379), 1.0);
-            $count = $r->incr("rl:$bucket");
-            $r->expire("rl:$bucket", $windowSeconds);
-            return $count <= $limit;
+            $count = $add > 0 ? (int) $r->incrBy("rl:$bucket", $add) : (int) $r->get("rl:$bucket");
+            if ($add > 0) {
+                $r->expire("rl:$bucket", $windowSeconds);
+            }
+            return $count;
         } catch (Throwable $e) {
             app_log('warning', 'rate_limit_redis_failed', ['message' => $e->getMessage()]);
+            $store = 'db';
+        }
+    }
+    if ($store === 'db') {
+        try {
+            $b = substr(hash('sha256', $bucket), 0, 40) . ':' . intdiv(time(), $windowSeconds);
+            if ($add > 0) {
+                db_exec('INSERT INTO sys_rate_limits (bucket, hits, expires_at) VALUES (?, ?, DATE_ADD(UTC_TIMESTAMP(3), INTERVAL ? SECOND))
+                         ON DUPLICATE KEY UPDATE hits = hits + VALUES(hits)', [$b, $add, $windowSeconds]);
+            }
+            return (int) (db_one('SELECT hits FROM sys_rate_limits WHERE bucket = ?', [$b])['hits'] ?? 0);
+        } catch (Throwable $e) {
+            app_log('error', 'rate_limit_db_failed', ['message' => $e->getMessage()]);
         }
     }
     session_boot();
-    $_SESSION['rl'][$bucket] = ($_SESSION['rl'][$bucket] ?? 0) + 1;
-    return $_SESSION['rl'][$bucket] <= $limit;
+    $_SESSION['rl'][$bucket] = ($_SESSION['rl'][$bucket] ?? 0) + $add;
+    return (int) $_SESSION['rl'][$bucket];
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+ * Bot protection (docs/security-qa-checklist.md SQ-A15) for sign-up, sign-in, password reset, phone sign-in, contact
+ * and newsletter forms: a hidden honeypot field people never fill, a minimum time between showing a form and posting
+ * it (bots post at once), and an optional Cloudflare Turnstile challenge when keys are set — always on sign-up, and on
+ * the other forms once an address has failed a few times. Children's sign-in pages never use it.
+ * ---------------------------------------------------------------------------------------------------------------- */
+
+const BOT_HONEYPOT = 'website';
+
+function turnstile_enabled(): bool
+{
+    return (string) config('security.bot.turnstile_site_key') !== '' && (string) config('security.bot.turnstile_secret') !== '';
+}
+
+/** The challenge is shown on sign-up, and on other forms after repeated failures from this address. */
+function bot_challenge_needed(string $form): bool
+{
+    return turnstile_enabled() && ($form === 'register' || rate_hit('botfail:' . bin2hex(client_ip_hash()), 900, 0) >= (int) config('security.bot.challenge_after', 3));
+}
+
+/** Note a failed attempt from this address (wrong password, refused sign-up); the challenge appears after a few. */
+function bot_note_failure(): void
+{
+    rate_hit('botfail:' . bin2hex(client_ip_hash()), 900);
+}
+
+/** Hidden fields for a protected form; call while rendering it (records when the form was shown). */
+function bot_fields(string $form): string
+{
+    session_boot();
+    $_SESSION['bot_t'][$form] = time();
+    $html = '<div class="hp" aria-hidden="true"><label for="hp-' . e($form) . '">' . e(t('common.bot.honeypot')) . '</label>'
+        . '<input id="hp-' . e($form) . '" name="' . BOT_HONEYPOT . '" type="text" tabindex="-1" autocomplete="off" value=""></div>';
+    if (bot_challenge_needed($form)) {
+        $html .= '<div class="cf-turnstile" data-sitekey="' . e((string) config('security.bot.turnstile_site_key')) . '"></div>'
+            . '<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>';
+    }
+    return $html;
+}
+
+/** True when a posted form looks human: honeypot empty, shown long enough ago, challenge passed when required. */
+function bot_check(string $form): bool
+{
+    session_boot();
+    $shown = (int) ($_SESSION['bot_t'][$form] ?? 0);
+    $min = (int) config('security.bot.min_seconds', 0);
+    $ok = trim((string) ($_POST[BOT_HONEYPOT] ?? '')) === '' && ($min === 0 || ($shown > 0 && time() - $shown >= $min));
+    if ($ok && bot_challenge_needed($form)) {
+        $ok = turnstile_verify((string) ($_POST['cf-turnstile-response'] ?? ''));
+    }
+    if (!$ok) {
+        bot_note_failure();
+        app_log('warning', 'bot_check_failed', ['form' => $form]);
+    }
+    return $ok;
+}
+
+/** Server-side check of a Turnstile token (siteverify). Fails closed. */
+function turnstile_verify(string $token): bool
+{
+    if ($token === '' || strlen($token) > 2048) {
+        return false;
+    }
+    $ch = curl_init('https://challenges.cloudflare.com/turnstile/v0/siteverify');
+    curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 5, CURLOPT_PROTOCOLS => CURLPROTO_HTTPS,
+        CURLOPT_POSTFIELDS => http_build_query(['secret' => (string) config('security.bot.turnstile_secret'), 'response' => $token, 'remoteip' => (string) ($_SERVER['REMOTE_ADDR'] ?? '')])]);
+    $body = curl_exec($ch);
+    curl_close($ch);
+    $d = is_string($body) ? json_decode($body, true) : null;
+    return is_array($d) && ($d['success'] ?? false) === true;
+}
+
+/** A CSV cell that spreadsheet apps can't run as a formula (=, +, -, @, tab or CR at the start gets a leading quote). */
+function csv_safe(mixed $v): mixed
+{
+    return is_string($v) && $v !== '' && str_contains("=+-@\t\r", $v[0]) ? "'" . $v : $v;
+}
+
+/** Write one CSV row with every cell made safe. */
+function csv_put($fh, array $row): void
+{
+    fputcsv($fh, array_map('csv_safe', $row), ',', '"', '');
 }
 
 /** Hashed client IP (never store raw IPs). */

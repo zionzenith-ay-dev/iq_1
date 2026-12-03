@@ -31,7 +31,7 @@ if (($_GET['with'] ?? '') === 'phone') {
       <button class="btn btn--primary btn--lg btn--block" type="submit"><?= e(t('auth.login.submit')) ?></button></form>
     <p class="auth__links"><a href="/login?with=phone&amp;change=1"><?= e(t('auth.phone.change')) ?></a></p>
   <?php else: ?>
-    <form class="form" method="post" action="/handlers/login-phone"><?= csrf_field() ?><input type="hidden" name="action" value="start">
+    <form class="form" method="post" action="/handlers/login-phone"><?= csrf_field() ?><?= bot_fields('login-phone') ?><input type="hidden" name="action" value="start">
       <?php view('partials/field', ['name' => 'phone', 'label' => t('auth.phone.number'), 'type' => 'tel', 'errors' => $perr, 'old' => $pold, 'required' => true, 'autocomplete' => 'tel']); ?>
       <p class="field__hint"><?= e(t('auth.phone.number_hint')) ?></p>
       <button class="btn btn--primary btn--lg btn--block" type="submit"><?= e(t('auth.phone.send')) ?></button></form>
@@ -46,7 +46,7 @@ auth_page(['key' => 'login', 'title' => t('auth.login.title') . ' | IQSkool', 'd
   <p class="muted"><?= e(t('auth.login.lead')) ?></p>
   <?php view('partials/social-buttons', ['intent' => 'login']); ?>
   <form class="form" method="post" action="/handlers/login" novalidate>
-    <?= csrf_field() ?>
+    <?= csrf_field() ?><?= bot_fields('login') ?>
     <?php
       view('partials/field', ['name' => 'email', 'label' => t('auth.login.email'), 'type' => 'email', 'errors' => $errors, 'old' => $old, 'required' => true, 'autocomplete' => 'username']);
       view('partials/field', ['name' => 'password', 'label' => t('auth.login.password'), 'type' => 'password', 'errors' => $errors, 'old' => [], 'required' => true, 'autocomplete' => 'current-password']);

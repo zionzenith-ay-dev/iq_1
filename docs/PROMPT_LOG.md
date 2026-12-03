@@ -316,6 +316,64 @@
 
 ---
 
+#### PL-048 — Close the open items from the security and QA checklist
+
+**Prompt (verbatim):**
+
+> now close the open items from the checklist
+
+**Interpretation and assumptions**
+- **"The open items":** the ☐ and ◐ rows listed in §18 of [security-qa-checklist.md](security-qa-checklist.md), plus the cheap ◐ rows C09, F04 and P09.
+- **What can be closed from the repository:** code, configuration, infrastructure-as-code, runbooks and tests. Items that need an owner's account or console (GitHub settings, Cloudflare, servers, MFA) get everything written and tested, and §18 now lists them by who does them.
+- **No third-party AI and no new paid services:** bot checks use a honeypot and minimum form time first. Cloudflare Turnstile switches on only when its keys are set.
+
+**What changed**
+- **Abuse and bots:**
+  - **Rate limits:** shared across servers through Redis, else the new `sys_rate_limits` table (migration 236), else the session. nginx limits sign-in paths and all requests.
+  - **Bot checks:** `bot_fields()` / `bot_check()` on register, login (email and phone), forgot password, contact and newsletter. Turnstile is shown after 3 failures.
+  - **OTP:** limits per number per day, wrong codes per number per hour, and an allowed-countries list (`OTP_COUNTRIES`).
+- **Code and data:**
+  - **Architecture rule 6:** blocks `eval`, shell functions, backticks, unsafe `unserialize`, `extract($_…)` and the like (C09).
+  - **CSV exports:** every export goes through `csv_put()` to block formula injection.
+  - **Signed-in pages:** send `Cache-Control: no-store, private` (F04).
+  - **Session cookie:** uses the `__Host-` prefix over HTTPS.
+  - **Account erasure:** also removes payout accounts and KYC files.
+  - **Bank-account changes:** email the educator (P09).
+- **Operations:**
+  - `scripts/cron.php` (lock, heartbeat to `sys_job_heartbeats`, migration 237);
+  - `scripts/ops-check.php` with email alerts (`OPS_ALERT_EMAIL`);
+  - `/healthz`;
+  - retention purges for rate limits, logs and rejected KYC;
+  - promtail config and Loki alert rules;
+  - `scripts/load-test.php` plus k6 scenarios, and a recorded local baseline.
+- **Database:** `scripts/db-grants.php` creates `iqs_app`, `iqs_migrator` and `iqs_report_ro` with per-table rights, TLS required and accounts locked. The audit log is insert-only for the app, and secret tables are hidden from reporting.
+- **Infrastructure:**
+  - nginx: Cloudflare real-IP, a TLS snippet and rate limits;
+  - production PHP-FPM ini;
+  - Ansible: bastion-only SSH, admin users and leavers, fail2ban, automatic updates, sysctl, ufw from Cloudflare ranges, cron through `cron.php`;
+  - Terraform `security.tf`: WAF, rate limits, TLS, origin pulls, SPF/DKIM/DMARC/CAA.
+- **Repository:**
+  - the CI static job (PHPStan, php-cs-fixer) now blocks;
+  - a new gitleaks `secrets` job and `.gitleaks.toml`;
+  - Dependabot;
+  - runbooks `production-access.md` and `repo-protection.md`.
+- **Docs:**
+  - checklist statuses: ✅ 101 → 118, ◐ 57 → 64, ☐ 26 → 2;
+  - §18 rewritten as 13 owner actions;
+  - observability, cost-and-capacity, `.env.example`, Terraform README, file plan, changelog, regenerated docs.
+
+**Verification**
+- **Unit and feature tests:** PHPUnit 848 tests (new `OpsFunctionsTest`, `HealthzPageTest`; more `SecurityFunctionsTest` and `AuthFunctionsTest` cases). Lint and architecture checks pass.
+- **Auth journeys:** all 41 pass (645 checks). Journey 39 checks the bank-change email. The new journey 41 checks tenant isolation: another parent, teacher, school and tutor are each refused data that isn't theirs, and signed-in pages send `no-store`.
+- **Other suites:** smoke (75 URLs), E2E (17) and generated-doc checks pass.
+- **Infrastructure checks:**
+  - `nginx -t` passes for the site config and the TLS snippet;
+  - Ansible and promtail YAML parse;
+  - gitleaks finds nothing in the full history;
+  - the grants were tested on MariaDB, and the smoke test passes signed in to the database as `iqs_app`.
+- **Load baseline:** 1,314 requests/s; p50 13 ms, p95 28 ms, p99 37 ms; 0 errors.
+- **Not run here:** PHPStan and php-cs-fixer (the download was blocked; CI's blocking static job runs them). Terraform and k6 (not installed).
+
 #### PL-047 — Developer hub; demo details for developers only; full security and QA checklist
 
 **Prompt (verbatim):**

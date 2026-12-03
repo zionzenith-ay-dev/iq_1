@@ -4,7 +4,7 @@
  *
  * Check:  composer cs          (php-cs-fixer fix --dry-run --diff)
  * Fix:    php-cs-fixer fix
- * CI:     job "static" reports differences (not yet blocking while existing files are brought in line).
+ * CI:     job "static" fails the build on any difference (blocking since 2026-12-03).
  *
  * Templates and page bodies that mix PHP with HTML are left to their authors: the fixer can't reflow HTML safely.
  * House rules: the header comment directly after <?php, strict types everywhere, short arrays, single quotes, no unused imports, trailing commas in multiline

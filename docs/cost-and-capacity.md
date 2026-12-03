@@ -31,7 +31,7 @@ Top journeys at **3× expected peak** before launch and each exam season: sign-i
 
 | Date | Version | Journey | Peak handled | Bottleneck | Fix |
 |---|---|---|---|---|---|
-| — | — | — | — | — | — |
+| 2026-12-03 | branch `claude/pensive-mayer-a0ncva` | Public pages, sign-in page and `/healthz` mix (`php scripts/load-test.php`, 20 at once, 30 s) on one development container: Apache 2.4, PHP 8.3, MariaDB 11.8, no Redis | 1,314 requests/s, p50 13 ms, p95 28 ms, p99 37 ms, 0 errors | None reached at this load (CPU of the shared container) | Baseline only: staging k6 runs (`infra/load-tests/k6/`) set the launch numbers |
 
 ## 4. Performance budgets
 

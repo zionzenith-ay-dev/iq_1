@@ -264,14 +264,14 @@ function ws_gradebook(array $user, string $classId): ?array
 function ws_gradebook_csv(array $book): string
 {
     $out = fopen('php://temp', 'w+');
-    fputcsv($out, array_merge(['Learner'], array_map(fn ($a) => $a['title'], $book['assignments']), ['Average']), ',', '"', '');
+    csv_put($out, array_merge(['Learner'], array_map(fn ($a) => $a['title'], $book['assignments']), ['Average']));
     foreach ($book['rows'] as $r) {
         $line = [$r['learner']['display_name']];
         foreach ($book['assignments'] as $a) {
             $line[] = $r['cells'][$a['id']]['best_pct'] ?? '';
         }
         $line[] = $r['average'] ?? '';
-        fputcsv($out, $line, ',', '"', '');
+        csv_put($out, $line);
     }
     rewind($out);
     return (string) stream_get_contents($out);

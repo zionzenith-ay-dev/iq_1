@@ -15,6 +15,9 @@ if (trim((string) ($_POST['website'] ?? '')) !== '') {   // honeypot: silently a
     flash('success', t('marketing.contact.success'));
     redirect('/contact');
 }
+if (!bot_check('contact')) {
+    form_fail('contact', ['message' => t('common.bot.retry')], $_POST, '/contact');
+}
 [$limit, $window] = config('security.contact_rate_limit');
 if (!rate_limit('contact:' . bin2hex(client_ip_hash()), (int) $limit, (int) $window)) {
     flash('error', t('marketing.contact.rate_limited'));

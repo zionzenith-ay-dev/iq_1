@@ -25,6 +25,6 @@
 
 ## Routine runbooks
 
-[Restore a backup](./restore-backup.md) · [Rotate secrets](./rotate-secrets.md) · [Add an app server](./add-app-server.md) · [Add a GPU server](./add-gpu-server.md) · [Open next month's partitions](./open-partitions.md) · [Exam-season checklist](./exam-season.md) · [Disaster-recovery drill](./dr-drill.md) · [Block an abusive IP range](./block-ip-range.md)
+[Restore a backup](./restore-backup.md) · [Production access](./production-access.md) · [Repository protection](./repo-protection.md) · [Rotate secrets](./rotate-secrets.md) · [Add an app server](./add-app-server.md) · [Add a GPU server](./add-gpu-server.md) · [Open next month's partitions](./open-partitions.md) · [Exam-season checklist](./exam-season.md) · [Disaster-recovery drill](./dr-drill.md) · [Block an abusive IP range](./block-ip-range.md)
 
 Every runbook has the same five parts: what it means · check · fix · confirm it is fixed · escalate and record. Each says when it applies — some cover services that arrive in later steps (the realtime server, GPUs, the code runner) and are written now so the alert and its runbook ship together.

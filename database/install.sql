@@ -3509,3 +3509,25 @@ CREATE TABLE IF NOT EXISTS en_payout_kyc (
   KEY ix_kyc_status (status, submitted_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 236_create_sys_rate_limits
+CREATE TABLE IF NOT EXISTS sys_rate_limits (
+  bucket VARCHAR(191) NOT NULL,
+  hits INT UNSIGNED NOT NULL DEFAULT 1,
+  expires_at DATETIME(3) NOT NULL,
+  PRIMARY KEY (bucket),
+  KEY ix_rl_expires (expires_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 237_create_sys_job_heartbeats
+CREATE TABLE IF NOT EXISTS sys_job_heartbeats (
+  job VARCHAR(60) NOT NULL,
+  started_at DATETIME(3) NOT NULL,
+  finished_at DATETIME(3) NULL,
+  exit_code SMALLINT NULL,
+  duration_ms INT UNSIGNED NULL,
+  last_ok_at DATETIME(3) NULL,
+  failures INT UNSIGNED NOT NULL DEFAULT 0,
+  summary VARCHAR(255) NULL,
+  PRIMARY KEY (job)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

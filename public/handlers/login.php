@@ -16,11 +16,15 @@ if (!rate_limit('login:' . bin2hex(client_ip_hash()), (int) $limit * 3 * $scale,
     || !rate_limit('login:' . hash('sha256', $email), (int) $limit * $scale, (int) $window)) {
     form_fail('login', ['email' => t('auth.login.rate_limited')], ['email' => $email], '/login');
 }
+if (!bot_check('login')) {
+    form_fail('login', ['email' => t('common.bot.retry')], ['email' => $email], '/login');
+}
 if ($email === '' || $password === '') {
     form_fail('login', ['email' => t('auth.login.invalid')], ['email' => $email], '/login');
 }
 $result = auth_attempt_login($email, $password);
 if (!$result['ok']) {
+    bot_note_failure();
     if ($result['error'] === 'unverified') {
         auth_send_verification($result['user']['id']);
     } elseif ($result['error'] === 'awaiting_consent' && !empty($result['user']['guardian_email'])) {

@@ -24,7 +24,7 @@ public_page(['key' => 'contact', 'title' => t('marketing.contact.meta.title'), '
     <?php else: ?>
     <form class="form" method="post" action="/handlers/contact-submit" novalidate>
       <?= csrf_field() ?>
-      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <?= bot_fields('contact') ?>
       <?php
         view('partials/field', ['name' => 'name', 'label' => t("$f.name"), 'errors' => $errors, 'old' => $old, 'required' => true, 'autocomplete' => 'name']);
         view('partials/field', ['name' => 'email', 'label' => t("$f.email"), 'type' => 'email', 'errors' => $errors, 'old' => $old, 'required' => true, 'autocomplete' => 'email']);

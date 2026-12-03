@@ -32,7 +32,7 @@ public_page(['key' => 'newsletter', 'title' => t('marketing.newsletter.meta.titl
   <?php else: ?>
     <form class="form" method="post" action="/handlers/newsletter-subscribe" novalidate>
       <?= csrf_field() ?><input type="hidden" name="action" value="subscribe"><input type="hidden" name="return" value="/newsletter">
-      <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+      <?= bot_fields('newsletter') ?>
       <?php view('partials/field', ['name' => 'email', 'label' => t('marketing.newsletter.email'), 'type' => 'email', 'errors' => [], 'old' => [], 'required' => true, 'autocomplete' => 'email']); ?>
       <?php view('partials/form-field', ['name' => 'adult', 'label' => t('marketing.newsletter.consent'), 'type' => 'checkbox', 'errors' => [], 'old' => [], 'required' => true]); ?>
       <p class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t('marketing.newsletter.submit')) ?></button></p>

@@ -492,6 +492,9 @@ function current_user(): ?array
         return null;
     }
     $_SESSION['last_seen'] = time();
+    if (!headers_sent()) {
+        header('Cache-Control: no-store, private');   // SQ-F04: no signed-in page is kept by browsers, proxies or the CDN
+    }
     if (empty($_SESSION['is_child']) && function_exists('account_session_revoked') && account_session_revoked((string) $_SESSION['uid'])) {
         auth_logout();   // signed out from another device, or the password changed
         return null;
@@ -741,6 +744,17 @@ function phone_normalise(string $input): ?string
     return '+' . $digits;
 }
 
+/** SQ-X19: one-time codes go only to the country codes in messaging.otp.countries (default Nigeria, 234). */
+function otp_country_allowed(string $e164): bool
+{
+    foreach ((array) config('messaging.otp.countries', ['234']) as $cc) {
+        if ($cc !== '' && str_starts_with($e164, '+' . $cc)) {
+            return true;
+        }
+    }
+    return false;
+}
+
 /** Keyed hash of a phone number for lookups and uniqueness (the number itself is stored encrypted). */
 function phone_hash(string $e164): string
 {
@@ -766,8 +780,13 @@ function otp_issue(string $purpose, string $e164, string $channel = 'sms', ?stri
     if ($recent !== null && strtotime($recent['created_at'] . ' UTC') > time() - (int) $c['resend_seconds']) {
         return ['ok' => false, 'error' => 'wait'];
     }
-    $lastHour = (int) (db_one('SELECT COUNT(*) AS n FROM acc_otp_challenges WHERE destination_hash = ? AND created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 HOUR)', [$dest])['n'] ?? 0);
-    if ($lastHour >= (int) $c['per_number_per_hour']) {
+    if (!otp_country_allowed($e164)) {
+        app_log('warning', 'otp_country_blocked', ['prefix' => substr($e164, 0, 4)]);
+        return ['ok' => false, 'error' => 'country'];
+    }
+    $counts = db_one('SELECT SUM(created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 HOUR)) AS hour, COUNT(*) AS day FROM acc_otp_challenges
+                      WHERE destination_hash = ? AND created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 1 DAY)', [$dest]) ?? [];
+    if ((int) ($counts['hour'] ?? 0) >= (int) $c['per_number_per_hour'] || (int) ($counts['day'] ?? 0) >= (int) ($c['per_number_per_day'] ?? 10)) {
         return ['ok' => false, 'error' => 'too_many'];
     }
     $code = str_pad((string) random_int(0, 10 ** (int) $c['length'] - 1), (int) $c['length'], '0', STR_PAD_LEFT);
@@ -796,8 +815,13 @@ function otp_check(string $purpose, string $e164, string $code): bool
     if ($row === null || (int) $row['attempts'] >= (int) config('messaging.otp.max_attempts') || $code === '') {
         return false;
     }
+    $wrongKey = 'otp-wrong:' . bin2hex(phone_hash($e164));   // SQ-A13: wrong guesses per number, across reissued codes
+    if (rate_hit($wrongKey, 3600, 0) >= (int) config('messaging.otp.wrong_per_number_per_hour', 10)) {
+        return false;
+    }
     if (!password_verify($code, (string) $row['code_hash'])) {
         db_exec('UPDATE acc_otp_challenges SET attempts = attempts + 1 WHERE id = ?', [$row['id']]);
+        rate_hit($wrongKey, 3600);
         return false;
     }
     db_exec('UPDATE acc_otp_challenges SET consumed_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$row['id']]);
@@ -846,6 +870,9 @@ function auth_phone_login_start(string $input): array
     $e164 = phone_normalise($input);
     if ($e164 === null) {
         return ['ok' => false, 'error' => 'invalid'];
+    }
+    if (!otp_country_allowed($e164)) {   // the same answer whether or not the number has an account
+        return ['ok' => false, 'error' => 'country', 'phone' => $e164];
     }
     $u = db_one("SELECT id, email, email_verified_at FROM acc_users WHERE phone_hash = ? AND phone_verified_at IS NOT NULL AND status = 'active'", [phone_hash($e164)]);
     if ($u !== null) {

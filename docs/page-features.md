@@ -4,13 +4,13 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**261 pages:** 239 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**262 pages:** 240 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
 ## Contents
 
-- [Public, sign-in and checkout](#public-sign-in-and-checkout) (69)
+- [Public, sign-in and checkout](#public-sign-in-and-checkout) (70)
 - [Account](#account) (9)
 - [Learner](#learner) (30)
 - [MindGames](#mindgames) (12)
@@ -58,6 +58,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/examprep` | ✅ | ExamPrep landing page (/examprep) with the exams covered | public | public | empty-state, module-landing, section-head | — | 0.6 |
 | `/examprep/exam` | ✅ | Public exam page (/examprep/exam?slug=): format, candidates, level, how ExamPrep helps | public | public | breadcrumbs, cta, feature-grid, section-head | — | 0.6 |
 | `/forgot-password` | ✅ | Request a password reset link (/forgot-password) | public | sign-in | field | `/handlers/forgot-password` | 0.7 |
+| `/healthz` | ✅ | /healthz: a small JSON answer for load balancers and uptime monitors (200 ok, 503 degraded). It reports only whether the web server, database and cache respond: no versions, hosts or personal data. Human status page: /status | public | own | — | — | — |
 | `/help` | ✅ | Help centre (/help): articles by category from lang/en/help.php | public | public | — | — | 0.6 |
 | `/help/article` | ✅ | Help article (/help/article?slug=) | public | public | breadcrumbs, report-concern | — | 0.6 |
 | `/how-it-works` | ✅ | How it works (/how-it-works): the journey for learners, parents, teachers and schools | public | public | cta, steps | — | 0.6 |

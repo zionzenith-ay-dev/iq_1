@@ -197,7 +197,7 @@ function oneroster_files(string $orgId): array
     $csv = function (array $rows): string {
         $out = fopen('php://temp', 'w+');
         foreach ($rows as $r) {
-            fputcsv($out, array_map(fn ($v) => is_string($v) && preg_match('/^[=+\-@]/', $v) ? "'" . $v : $v, $r), ',', '"', '');
+            csv_put($out, $r);
         }
         rewind($out);
         return (string) stream_get_contents($out);

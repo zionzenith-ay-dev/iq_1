@@ -241,6 +241,7 @@ function account_erase(string $userId, string $actorType = 'system', ?string $ac
         return false;
     }
     $children = db_all('SELECT learner_id FROM prf_guardian_links WHERE guardian_user_id = ?', [$userId]);
+    $kycFile = db_one('SELECT document_file FROM en_payout_kyc WHERE user_id = ?', [$userId])['document_file'] ?? null;
     db_tx(function () use ($userId, $children): void {
         foreach ($children as $c) {
             db_exec('DELETE FROM prf_guardian_links WHERE guardian_user_id = ? AND learner_id = ?', [$userId, $c['learner_id']]);
@@ -252,7 +253,7 @@ function account_erase(string $userId, string $actorType = 'system', ?string $ac
                 }
             }
         }
-        foreach (['acc_credentials', 'acc_oauth_identities', 'acc_mfa_factors', 'acc_email_tokens', 'ntf_preferences'] as $table) {
+        foreach (['acc_credentials', 'acc_oauth_identities', 'acc_mfa_factors', 'acc_email_tokens', 'ntf_preferences', 'en_payout_kyc', 'en_payout_accounts'] as $table) {
             db_exec("DELETE FROM $table WHERE user_id = ?", [$userId]);   // sql: fixed fragment
         }
         db_exec("UPDATE acc_api_tokens SET revoked_at = UTC_TIMESTAMP(3) WHERE owner_type = 'user' AND owner_id = ? AND revoked_at IS NULL", [$userId]);
@@ -261,6 +262,9 @@ function account_erase(string $userId, string $actorType = 'system', ?string $ac
         db_exec("UPDATE acc_users SET email = NULL, phone_enc = NULL, phone_hash = NULL, display_name = 'Deleted account', birth_year = NULL, birth_month = NULL,
                  guardian_email = NULL, status = 'deleted', deletion_requested_at = NULL, deletion_due_at = NULL, sessions_valid_after = UTC_TIMESTAMP(3) WHERE id = ?", [$userId]);
     });
+    if ($kycFile !== null) {
+        @unlink(kyc_dir() . '/' . basename((string) $kycFile));   // SQ-K09: the identity document goes with the account
+    }
     audit('account.erased', in_array($actorType, ['user', 'staff', 'system'], true) ? $actorType : 'system', $actorId, 'user', $userId, ['children' => count($children)]);
     return true;
 }

@@ -3,7 +3,9 @@
  * IQSkool — daily retention job: erases every adult account whose 14-day deletion grace period has ended
  * (account_erase(): personal data removed, children with no other guardian anonymised, invoices and audit kept),
  * removes in-app notifications older than 180 days and study-helper conversations older than 30 days, deletes newsletter
- * sign-ups never confirmed within 30 days and anonymises addresses unsubscribed for over 30 days.
+ * sign-ups never confirmed within 30 days and anonymises addresses unsubscribed for over 30 days. Also removes expired
+ * rate-limit counters, log files older than 90 days, rejected identity checks (KYC) older than 90 days with their
+ * documents, and identity documents left without a record (config/ops.php retention).
  *
  * Usage:   php scripts/retention-cleanup.php [--dry-run]
  * Exit:    0 done · 1 error
@@ -26,7 +28,11 @@ try {
     $old = $dry ? 0 : retention_purge_notifications(180);
     $ai = $dry ? 0 : ai_retention();
     $nl = $dry ? 0 : newsletter_retention();
-    echo ($dry ? '[dry run] ' : '') . 'Accounts due for erasure: ' . count($due) . " · erased: $erased · old notifications removed: $old · helper conversations removed: $ai · newsletter rows cleaned: $nl\n";
+    $rl = $dry ? 0 : ops_purge_rate_limits();
+    $logs = $dry ? 0 : ops_purge_logs((int) config('ops.retention.log_days', 90));
+    $kyc = $dry ? 0 : ops_purge_kyc((int) config('ops.retention.kyc_rejected_days', 90));
+    echo ($dry ? '[dry run] ' : '') . 'Accounts due for erasure: ' . count($due) . " · erased: $erased · old notifications removed: $old · helper conversations removed: $ai · newsletter rows cleaned: $nl"
+        . " · rate-limit counters: $rl · old log files: $logs · identity checks and documents: $kyc\n";
     exit(0);
 } catch (Throwable $e) {
     app_log('error', 'retention_failed', ['error' => $e->getMessage()]);

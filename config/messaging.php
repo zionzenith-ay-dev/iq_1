@@ -31,6 +31,10 @@ return [
         'max_attempts' => 5,           // wrong codes before the code is void
         'resend_seconds' => 60,        // wait before another code to the same number
         'per_number_per_hour' => 5,
+        'per_number_per_day' => 10,    // SQ-A13: caps codes (and SMS spend) per number across all purposes
+        'wrong_per_number_per_hour' => 10,   // wrong codes across all codes to one number before it is locked for the hour
+        // SQ-X19 (SMS pumping): codes are only sent to these country codes. Comma-separated in OTP_COUNTRIES.
+        'countries' => array_values(array_filter(array_map('trim', explode(',', (string) env('OTP_COUNTRIES', '234'))))),
         'default_country' => '234',    // numbers written as 080… are Nigerian
     ],
 ];

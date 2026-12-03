@@ -56,7 +56,7 @@ function http(string $method, string $url, array $form = []): array
     curl_close($ch);
     $headers = substr($res, 0, $size);
     preg_match('/^Location: (.*)$/mi', $headers, $m);
-    return ['status' => $status, 'location' => isset($m[1]) ? trim($m[1]) : null, 'body' => substr($res, $size)];
+    return ['status' => $status, 'location' => isset($m[1]) ? trim($m[1]) : null, 'body' => substr($res, $size), 'headers' => $headers];
 }
 
 function get(string $path): array
@@ -2347,6 +2347,7 @@ if ($localSite) {
         && auth_decrypt((string) $k39['id_number_enc']) === '12345678901' && is_file(kyc_dir() . '/' . $k39['document_file'])
         && file_get_contents(kyc_dir() . '/' . $k39['document_file']) !== file_get_contents($idFile) && str_contains(get('/tutor/payouts')['body'], 'Being checked'));
     payout_account_save($tutor39, '058', '0123456789');   // the bank's name enquiry now returns the legal name (test mode)
+    check('the educator is emailed when the payout bank account changes', mail_link('tutor@demo.iqskool.com', '/tutor/payouts') !== null);
     staff_sign_in('finance@demo.iqskool.com');
     $kq = get('/finance/kyc')['body'];
     check('finance sees the check with the bank account name match', str_contains($kq, 'Amina Tutor Bello') && str_contains($kq, 'Name matches'));
@@ -2452,6 +2453,69 @@ if ($localSite && paystack_mode() === 'mock') {
     check('the bonus is 50% of the fifth month’s payout when parents rate at least 70%', etutor_bonus_amount(5, 400000, 80.0, 3) === 200000
         && etutor_bonus_amount(4, 400000, 100.0, 9) === 0 && etutor_bonus_amount(10, 400000, 68.0, 9) === 0);
     db_exec("UPDATE en_etutor_offers SET status = 'closed' WHERE id = ?", [$o40['id']]);   // test only: keep the catalogue tidy for the next run
+}
+
+// 41. Tenant isolation (docs/security-qa-checklist.md SQ-R16): each family, school and educator is signed in and asks
+// for another tenant's learner, class or organisation by id, in pages and in forms. Every request must fall back to
+// their own data or be refused; nothing of the other tenant may appear.
+if ($localSite) {
+    echo "Tenant isolation\n";
+    $ada41 = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
+    $ebuka41 = db_one("SELECT l.learner_id AS id FROM prf_guardian_links l JOIN acc_users u ON u.id = l.guardian_user_id WHERE u.email = 'paydemo1@demo.iqskool.com' LIMIT 1")['id'];
+    $club41 = db_one("SELECT id, name FROM org_organizations WHERE type = 'club' AND name = 'Demo Coding & Chess Club'");
+    $clubAdmin41 = auth_find_user_by_email('club@demo.iqskool.com');
+    $classId41 = uuid7();
+    $className41 = "Isolation class $run";
+    db_exec('INSERT INTO cls_classes (id, org_id, name, class_level, created_by) VALUES (?, ?, ?, ?, ?)', [$classId41, $club41['id'], $className41, 'JSS1', $clubAdmin41['id']]);   // test only
+    $hasAda = fn (string $html): bool => (bool) preg_match('/\bAda\b/', strip_tags($html));
+
+    // Control: the checks below can only pass because access is refused, not because the name never shows.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check("control: Ada's own parent sees her on the same pages", $hasAda(get('/parent/child?id=' . $ada41)['body']) && $hasAda(get('/parent/reports?child=' . $ada41)['body']));
+
+    // Another family's child.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'paydemo1@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('signed-in pages are never cached (Cache-Control: no-store)', (bool) preg_match('/^Cache-Control:.*no-store/mi', get('/parent')['headers']));
+    foreach (['/parent/child?id=', '/parent/reports?child=', '/parent/wellbeing?child=', '/parent/tutors?child='] as $path) {
+        $r41 = get($path . $ada41);
+        check("a parent asking for another family's child sees only their own ({$path}…)", in_array($r41['status'], [200, 403, 404], true) && !$hasAda($r41['body']), 'status ' . $r41['status']);
+    }
+    $before41 = (int) db_one('SELECT COUNT(*) AS n FROM en_etutor_subscriptions WHERE learner_id = ?', [$ada41])['n'];
+    $offer41 = db_one("SELECT id FROM en_etutor_offers WHERE status = 'open' LIMIT 1")['id'] ?? '';
+    submit('/parent/etutoring', '/handlers/etutor-subscribe', ['action' => 'subscribe', 'offer' => $offer41, 'learner' => $ada41, 'months' => 1]);
+    submit('/parent/reports', '/handlers/report-share', ['child' => $ada41, 'type' => 'study', 'days' => 30]);
+    check("a parent can't book or share for another family's child", $offer41 !== '' && (int) db_one('SELECT COUNT(*) AS n FROM en_etutor_subscriptions WHERE learner_id = ?', [$ada41])['n'] === $before41
+        && db_one('SELECT 1 AS x FROM rpt_share_links WHERE learner_id = ? AND created_by = ? LIMIT 1', [$ada41, auth_find_user_by_email('paydemo1@demo.iqskool.com')['id']]) === null);
+
+    // Another school's class and organisation.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    foreach (['/teach/class?id=', '/teach/gradebook?class=', '/teach/assignments?class=', '/teach/report-comments?class=', '/teach/gradebook?export=csv&class='] as $path) {
+        $r41 = get($path . $classId41);
+        check("a teacher asking for another school's class gets nothing of it ({$path}…)", !str_contains($r41['body'], $className41), 'status ' . $r41['status']);
+    }
+    submit('/teach/classes', '/handlers/class-learner-add', ['class_id' => $classId41, 'name' => 'Intruder', 'birth_year' => 2016, 'birth_month' => 3]);
+    check("a teacher can't add a learner to another school's class", (int) db_one('SELECT COUNT(*) AS n FROM cls_class_members WHERE class_id = ?', [$classId41])['n'] === 0);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'school@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    foreach (['/school/classes', '/school/seats', '/school/billing', '/school/reports', '/school/data', '/school/teachers'] as $path) {
+        $r41 = get($path . '?org=' . $club41['id']);
+        check("a school admin asking for another organisation sees only their own ($path)", !str_contains($r41['body'], e($club41['name'])) && !str_contains($r41['body'], $className41), 'status ' . $r41['status']);
+    }
+
+    // An educator and a learner they don't teach; staff-only money pages.
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $r41 = get('/tutor/students?learner=' . $ebuka41);
+    check("an educator can't open the progress of a learner they don't teach", str_contains($r41['body'], e(t('tutoring.progress_denied'))));
+    foreach (['/finance/kyc', '/finance/payouts', '/admin/users'] as $path) {
+        $r41 = get($path);
+        check("an educator is refused staff pages ($path)", in_array($r41['status'], [403, 404], true) || str_starts_with((string) $r41['location'], '/login'), 'status ' . $r41['status']);
+    }
+    db_exec('DELETE FROM cls_class_members WHERE class_id = ?', [$classId41]);   // test only: tidy
+    db_exec('DELETE FROM cls_classes WHERE id = ?', [$classId41]);
 }
 
 $crashes = crash_count() - $crashesBefore;

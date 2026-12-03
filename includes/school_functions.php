@@ -207,7 +207,7 @@ function school_roster_parse(string $csv): array
             $errors[] = t('school.ri_too_many', ['n' => SCHOOL_ROSTER_MAX]);
             break;
         }
-        $f = str_getcsv($line, ',', '"', '');
+        $f = str_getcsv($line);
         $rows[] = ['line' => $n + 2, 'name' => trim((string) ($f[$col['name']] ?? '')), 'birth_year' => (int) ($f[$col['birth_year']] ?? 0),
                    'birth_month' => (int) ($f[$col['birth_month']] ?? 0), 'class' => trim((string) ($f[$col['class']] ?? ''))];
     }
@@ -413,9 +413,9 @@ function school_reports(string $orgId): array
 function school_reports_csv(array $report): string
 {
     $out = fopen('php://temp', 'w+');
-    fputcsv($out, ['Class', 'Level', 'Learners', 'Active (7 days)', 'Assignments', 'Completion %', 'Average best %'], ',', '"', '');
+    csv_put($out, ['Class', 'Level', 'Learners', 'Active (7 days)', 'Assignments', 'Completion %', 'Average best %']);
     foreach ($report['classes'] as $c) {
-        fputcsv($out, [$c['name'], $c['class_level'], $c['learners'], $c['active_7d'], $c['assignments'], $c['completion'] ?? '', $c['avg_pct'] ?? ''], ',', '"', '');
+        csv_put($out, [$c['name'], $c['class_level'], $c['learners'], $c['active_7d'], $c['assignments'], $c['completion'] ?? '', $c['avg_pct'] ?? '']);
     }
     rewind($out);
     return (string) stream_get_contents($out);
@@ -457,7 +457,7 @@ function school_export_csv(array $user, string $orgId, string $kind): ?string
     audit('school.data_exported', 'user', $user['id'], 'org', $orgId, ['kind' => $kind, 'rows' => count($rows) - 1], $orgId);
     $out = fopen('php://temp', 'w+');
     foreach ($rows as $r) {
-        fputcsv($out, array_map(fn ($v) => is_string($v) && preg_match('/^[=+\-@]/', $v) ? "'" . $v : $v, $r), ',', '"', '');
+        csv_put($out, $r);
     }
     rewind($out);
     return (string) stream_get_contents($out);

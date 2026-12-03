@@ -239,11 +239,10 @@ function admin_audit_search(array $filters = [], int $limit = 100): array
 /** Audit rows as CSV text (for the export button). Cells that start with = + - @ are prefixed so spreadsheets don't run them. */
 function admin_audit_csv(array $rows): string
 {
-    $safe = fn ($v): string => preg_match('/^[=+\-@\t\r]/', (string) $v) ? "'" . $v : (string) $v;
     $fh = fopen('php://temp', 'w+');
-    fputcsv($fh, ['at', 'actor_type', 'actor', 'action', 'target_type', 'target_id', 'details'], ',', '"', '');
+    csv_put($fh, ['at', 'actor_type', 'actor', 'action', 'target_type', 'target_id', 'details']);
     foreach ($rows as $r) {
-        fputcsv($fh, array_map($safe, [$r['at'], $r['actor_type'], $r['actor_email'] ?? '', $r['action'], $r['target_type'] ?? '', $r['target_id'] ?? '', $r['details'] ?? '']), ',', '"', '');
+        csv_put($fh, [$r['at'], $r['actor_type'], $r['actor_email'] ?? '', $r['action'], $r['target_type'] ?? '', $r['target_id'] ?? '', $r['details'] ?? '']);
     }
     rewind($fh);
     return (string) stream_get_contents($fh);

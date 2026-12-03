@@ -3,6 +3,8 @@
 #   ansible-playbook -i … site.yml --tags deploy -e release_tarball=/path/iqskool-<version>.tar.gz -e release=<version>
 # Secrets come from the vault (group_vars/*/vault.yml), never from this file. Roles listed in roles/README.md grow
 # out of these plays. Step 0.2 · docs/deployment.md §2–§4, §7
+# Security settings (docs/security-qa-checklist.md SQ-N01–N06, SQ-V12): SSH through the bastion with named admins only,
+# HTTPS only from Cloudflare, fail2ban, automatic security updates, production PHP settings, jobs with heartbeats.
 ---
 - name: Common hardening (all servers)
   hosts: all
@@ -13,21 +15,51 @@
         name: [unattended-upgrades, fail2ban, ufw, chrony, zstd, curl]
         state: present
         update_cache: true
-    - name: Firewall allows SSH
-      community.general.ufw: { rule: allow, name: OpenSSH }
+    - name: Firewall allows SSH from the bastion only (bastion_cidr; the bastion itself allows the admins' addresses)
+      community.general.ufw: { rule: allow, port: "22", proto: tcp, from_ip: "{{ bastion_cidr | default('any') }}" }
     - name: Firewall on, deny by default
       community.general.ufw: { state: enabled, policy: deny }
-    - name: SSH keys only
-      ansible.builtin.lineinfile:
-        path: /etc/ssh/sshd_config
-        regexp: '^#?PasswordAuthentication'
-        line: PasswordAuthentication no
+    # Named admins with hardware-key SSH keys (group_vars: iqs_admins = [{name, keys}]); no shared accounts, no root.
+    # Created before sshd is hardened so AllowGroups never locks everyone out. docs/runbooks/production-access.md
+    - name: Admin group
+      ansible.builtin.group: { name: iqs-admins, state: present }
+    - name: Named admin accounts
+      ansible.builtin.user: { name: "{{ item.name }}", groups: [iqs-admins, sudo], append: true, shell: /bin/bash }
+      loop: "{{ iqs_admins | default([]) }}"
+    - name: Admin SSH keys (FIDO2 sk-ssh-ed25519 keys preferred)
+      ansible.posix.authorized_key: { user: "{{ item.0.name }}", key: "{{ item.1 }}", exclusive: false }
+      loop: "{{ iqs_admins | default([]) | subelements('keys') }}"
+    - name: Leavers removed (iqs_removed_admins)
+      ansible.builtin.user: { name: "{{ item }}", state: absent, remove: true }
+      loop: "{{ iqs_removed_admins | default([]) }}"
+    - name: SSH hardening (keys only, no root, admins group only)
+      ansible.builtin.copy: { src: files/sshd-hardening.conf, dest: /etc/ssh/sshd_config.d/10-iqskool.conf, mode: "0644", validate: "/usr/sbin/sshd -t -f %s" }
+      when: (iqs_admins | default([])) | length > 0
       notify: restart ssh
+    - name: fail2ban jails (sshd, nginx limit_req)
+      ansible.builtin.copy: { src: files/jail.local, dest: /etc/fail2ban/jail.local, mode: "0644" }
+      notify: restart fail2ban
+    - name: Automatic security updates
+      ansible.builtin.copy:
+        dest: /etc/apt/apt.conf.d/20auto-upgrades
+        content: "APT::Periodic::Update-Package-Lists \"1\";\nAPT::Periodic::Unattended-Upgrade \"1\";\n"
+        mode: "0644"
+    - name: Kernel network hardening
+      ansible.posix.sysctl: { name: "{{ item.k }}", value: "{{ item.v }}", sysctl_file: /etc/sysctl.d/90-iqskool.conf }
+      loop:
+        - { k: net.ipv4.tcp_syncookies, v: "1" }
+        - { k: net.ipv4.conf.all.rp_filter, v: "1" }
+        - { k: net.ipv4.conf.all.accept_redirects, v: "0" }
+        - { k: net.ipv4.conf.all.send_redirects, v: "0" }
+        - { k: net.ipv6.conf.all.accept_redirects, v: "0" }
+        - { k: kernel.kptr_restrict, v: "2" }
     - name: Service user
       ansible.builtin.user: { name: iqskool, system: true, shell: /usr/sbin/nologin, home: /srv/iqskool }
   handlers:
     - name: restart ssh
       ansible.builtin.service: { name: ssh, state: restarted }
+    - name: restart fail2ban
+      ansible.builtin.service: { name: fail2ban, state: restarted }
 
 - name: PHP application servers and workers
   hosts: app:worker
@@ -44,10 +76,22 @@
       ansible.builtin.copy: { content: "{{ iqskool_env }}", dest: /srv/iqskool/shared/.env, owner: iqskool, group: iqskool, mode: "0600" }
       no_log: true
       tags: [env]
+    - name: Production PHP settings for PHP-FPM (infra/docker/php/production.ini)
+      ansible.builtin.copy: { src: ../docker/php/production.ini, dest: /etc/php/8.3/fpm/conf.d/99-iqskool.ini, mode: "0644" }
+      notify: reload php-fpm
+  handlers:
+    - name: reload php-fpm
+      ansible.builtin.service: { name: php8.3-fpm, state: reloaded }
 
 - name: Web (Nginx in front of PHP-FPM)
   hosts: app
   become: true
+  vars:
+    # https://www.cloudflare.com/ips/ — keep in step with infra/nginx/cloudflare-realip.conf
+    cloudflare_ranges: [173.245.48.0/20, 103.21.244.0/22, 103.22.200.0/22, 103.31.4.0/22, 141.101.64.0/18, 108.162.192.0/18,
+                        190.93.240.0/20, 188.114.96.0/20, 197.234.240.0/22, 198.41.128.0/17, 162.158.0.0/15, 104.16.0.0/13,
+                        104.24.0.0/14, 172.64.0.0/13, 131.0.72.0/22, "2400:cb00::/32", "2606:4700::/32", "2803:f800::/32",
+                        "2405:b500::/32", "2405:8100::/32", "2a06:98c0::/29", "2c0f:f248::/32"]
   tasks:
     - name: Nginx
       ansible.builtin.apt: { name: nginx, state: present }
@@ -57,8 +101,15 @@
     - name: Enable site
       ansible.builtin.file: { src: /etc/nginx/sites-available/iqskool.conf, dest: /etc/nginx/sites-enabled/iqskool.conf, state: link }
       notify: reload nginx
-    - name: Allow HTTPS from Cloudflare only (origin certificates)
-      community.general.ufw: { rule: allow, port: "443", proto: tcp }
+    - name: Real client address from Cloudflare, TLS snippet
+      ansible.builtin.copy: { src: "{{ item.src }}", dest: "{{ item.dest }}", mode: "0644" }
+      loop:
+        - { src: ../nginx/cloudflare-realip.conf, dest: /etc/nginx/conf.d/cloudflare-realip.conf }
+        - { src: ../nginx/tls.conf, dest: /etc/nginx/snippets/iqskool-tls.conf }
+      notify: reload nginx
+    - name: Allow HTTPS from Cloudflare ranges only (anyone else cannot reach the origin)
+      community.general.ufw: { rule: allow, port: "443", proto: tcp, from_ip: "{{ item }}" }
+      loop: "{{ cloudflare_ranges }}"
   handlers:
     - name: reload nginx
       ansible.builtin.service: { name: nginx, state: reloaded }
@@ -80,7 +131,7 @@
         hour: "{{ item.hour | default('*') }}"
         day: "{{ item.day | default('*') }}"
         weekday: "{{ item.weekday | default('*') }}"
-        job: "cd /srv/iqskool/current && /usr/bin/php scripts/{{ item.name }}.php >> /srv/iqskool/shared/storage/logs/cron-{{ item.name }}.log 2>&1"
+        job: "cd /srv/iqskool/current && /usr/bin/php scripts/cron.php {{ item.name }} >> /srv/iqskool/shared/storage/logs/cron-{{ item.name }}.log 2>&1"
       loop:
         - { name: webhooks-deliver, minute: "*" }
         - { name: broadcasts-send, minute: "*/5" }
@@ -93,6 +144,12 @@
         - { name: partition-maintenance, minute: "0", hour: "0", day: "1" }
         - { name: etutor-payouts, minute: "15", hour: "4", day: "1" }
         - { name: escrow-run, minute: "40" }
+    - name: Operations check every 5 minutes (late jobs, failed payouts, stuck payments, disk, errors → OPS_ALERT_EMAIL)
+      ansible.builtin.cron:
+        name: iqskool ops-check
+        minute: "*/5"
+        user: iqskool
+        job: "cd /srv/iqskool/current && /usr/bin/php scripts/ops-check.php --quiet >> /srv/iqskool/shared/storage/logs/cron-ops-check.log 2>&1"
   handlers:
     - name: reread supervisor
       ansible.builtin.shell: supervisorctl reread && supervisorctl update

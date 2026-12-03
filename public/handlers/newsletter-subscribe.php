@@ -30,6 +30,10 @@ if (trim((string) ($_POST['website'] ?? '')) !== '') {   // honeypot: look succe
     flash('success', t('marketing.newsletter.check_inbox'));
     redirect($back);
 }
+if (!bot_check('newsletter')) {
+    flash('error', t('common.bot.retry'));
+    redirect($back);
+}
 [$limit, $window] = config('security.newsletter_rate_limit');
 if (!rate_limit('newsletter:' . bin2hex(client_ip_hash()), (int) $limit, (int) $window)) {
     flash('error', t('marketing.contact.rate_limited'));

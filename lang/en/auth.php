@@ -133,6 +133,7 @@ return [
         'invalid' => 'Enter a valid phone number.', 'taken' => 'That number is already verified on another account.',
         'wait' => 'Wait a minute before asking for another code.', 'too_many' => 'Too many codes for this number. Try again in an hour.',
         'send_failed' => "We couldn't send the SMS. Try again in a few minutes.", 'not_allowed' => 'Phone numbers are for adult accounts.',
+        'country' => 'We can only send codes to Nigerian numbers for now. Sign in with your email instead.',
         'wrong_code' => "That code didn't work. Check it and try again, or ask for a new code.",
         'login_with' => 'Sign in with a code sent to your phone', 'login_title' => 'Sign in with your phone',
         'login_lead' => 'For accounts with a verified phone number. We text you a 6-digit code.',
