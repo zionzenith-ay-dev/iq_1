@@ -1,6 +1,6 @@
 <?php
 /**
- * IQSkool — database helpers (PDO + MariaDB). All SQL in the app goes through these functions.
+ * IQSkool — database helpers (PDO; MariaDB 10.4+ or MySQL 8.0.19+). All SQL in the app goes through these functions.
  * Rules: ? placeholders only; tenant tables only via tenant_select()/tenant_update(); UTC connections.
  * Spec: docs/DATABASE.md §2, §6
  */
@@ -21,9 +21,29 @@ function db(bool $replica = false): PDO
         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
         PDO::ATTR_EMULATE_PREPARES => false,
         PDO::ATTR_TIMEOUT => 5,
-    ]);
-    $pdo[$key]->exec("SET time_zone = '+00:00', NAMES utf8mb4 COLLATE utf8mb4_unicode_ci");
+    ] + db_tls_options());
+    // One SQL mode on MariaDB and MySQL alike (MySQL's default adds ONLY_FULL_GROUP_BY; hosts set their own defaults).
+    $pdo[$key]->exec("SET time_zone = '+00:00', NAMES utf8mb4 COLLATE utf8mb4_unicode_ci,
+        sql_mode = 'STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION'");
     return $pdo[$key];
+}
+
+/**
+ * PDO options for TLS to the database when DB_SSL_CA is set (managed MySQL on Azure or AWS, or a remote server): the
+ * connection is encrypted and the server certificate is checked against that CA bundle.
+ *
+ * @return array<int, mixed>
+ */
+function db_tls_options(): array
+{
+    $ca = (string) config('database.ssl_ca');
+    if ($ca === '') {
+        return [];
+    }
+    if (!is_readable($ca)) {
+        throw new RuntimeException('DB_SSL_CA is set but the file cannot be read: ' . $ca);
+    }
+    return [PDO::MYSQL_ATTR_SSL_CA => $ca, PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT => true];
 }
 
 /** True when the database answers (used by public pages to degrade gracefully and by /status). */
@@ -82,7 +102,7 @@ function db_tx(callable $fn): mixed
     }
 }
 
-/** UUIDv7 (time-ordered) as a canonical string, for MariaDB UUID columns. */
+/** UUIDv7 (time-ordered) as a canonical lowercase string, for the CHAR(36) id columns (sorts in time order). */
 function uuid7(): string
 {
     $ms = (int) floor(microtime(true) * 1000);

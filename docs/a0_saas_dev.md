@@ -34,7 +34,7 @@ These decisions apply to every stage. Changing one needs a new ADR in [decisions
 | Area | Decision | Record |
 |---|---|---|
 | Language and server | **PHP 8.3**, server-rendered pages, **no framework**; Composer only for dev tools (PHPUnit) | ADR-001 |
-| Database | **MariaDB 11.8** (10.7 is the minimum: the schema uses the `UUID` type); one database, one table prefix per module | ADR-001, ADR-014 |
+| Database | **MariaDB 11.8** in production; the schema also runs on MariaDB 10.4+ and MySQL 8.0.19+ (ids are `CHAR(36)`), so cPanel and managed MySQL hosts work; one database, one table prefix per module | ADR-001, ADR-014 |
 | Structure | Modular monolith: one file per URL in `public/`, POST-only handlers in `public/handlers/`, **all SQL in `includes/<module>_functions.php`**, copy in `lang/en/*.php` | ADR-004 |
 | Tenancy and access | `org_id` on tenant tables; tenant helpers; every object check through **`can()`** (role → relationship → entitlement → consent) | ADR-005 |
 | Browser | Strict CSP (`script-src 'self'; style-src 'self'`): no inline JS or CSS; works without JavaScript; SVG charts with classes | — |
@@ -118,7 +118,7 @@ A topic is written in exactly one place; every other document links to it. If tw
 | What is checked before a release | [qa-guide.md](./qa-guide.md) | No |
 | Running on your machine | [local-setup.md](./local-setup.md) | No |
 | Production cloud deployment and cron | [deployment.md](./deployment.md) | No |
-| Single VPS and cPanel | [hosting-guide.md](./hosting-guide.md) | No |
+| cPanel, VPS, AWS and Azure hosting | [hosting-guide.md](./hosting-guide.md) | No |
 | Infrastructure, environments, SLOs, roadmap | [devops-guide.md](./devops-guide.md) | No |
 | Branches, CI, releases, release checklist | [release-management.md](./release-management.md) | No |
 | Logs, alerts, runbooks | [observability.md](./observability.md), [runbooks/](./runbooks/README.md) | No |
@@ -388,12 +388,14 @@ Planned stages (added when their tools are adopted): PHPStan, code style, secret
 
 All options use the same `.env`, the same migrations and seeds, and the same checks (`composer smoke`, `composer smoke:auth`).
 
-### 10.2 Shared and single-server hosting — detail in [hosting-guide.md](./hosting-guide.md)
+### 10.2 cPanel, VPS, AWS and Azure hosting — detail in [hosting-guide.md](./hosting-guide.md)
 
 | Option | Runs | Not for |
 |---|---|---|
 | cPanel shared hosting | Marketing site, demos, lessons and test checkout | Realtime games, workers, code runner, AI |
-| Single VPS (Ubuntu 24.04, Nginx, PHP-FPM, MariaDB 11.8, Redis, Supervisor) | The whole platform except GPUs, for pilots or a Nigerian data centre | Large scale |
+| cPanel/WHM on a VPS (EasyApache PHP 8.3, MariaDB 10.11 or MySQL 8.0, Redis, Supervisor) | The whole website plus workers | Realtime and AI until built |
+| Single VPS (Ubuntu 24.04, Nginx, PHP-FPM, MariaDB or MySQL, Redis, Supervisor; Ansible) | The whole platform except GPUs, for pilots or a Nigerian data centre | Large scale |
+| AWS (ALB, EC2, RDS MySQL/MariaDB, ElastiCache, EFS, SES) or Azure (Application Gateway, VM Scale Set, Azure Database for MySQL, Azure Managed Redis, Azure Files) | Production at any size, with managed database, cache and backups | — |
 
 ### 10.3 Docker and cloud production — detail in [deployment.md](./deployment.md) and [devops-guide.md](./devops-guide.md)
 

@@ -9,14 +9,14 @@
 -- content/mindgames/; authored worlds are added here once reviewed (status published).
 
 CREATE TABLE IF NOT EXISTS mg_quest_worlds (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
   code VARCHAR(40) NOT NULL,
   title VARCHAR(120) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
   position SMALLINT NOT NULL DEFAULT 0,
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','retired')),
-  created_by UUID NULL,
+  created_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_world (game, code)

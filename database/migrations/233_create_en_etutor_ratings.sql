@@ -9,12 +9,12 @@
 -- months decides the educator's bonus (docs/etutor-payouts.md §6).
 
 CREATE TABLE IF NOT EXISTS en_etutor_ratings (
-  subscription_id UUID NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
   period CHAR(7) NOT NULL,
-  educator_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   rating TINYINT NOT NULL CHECK (rating BETWEEN 1 AND 5),
   comment VARCHAR(500) NULL,
-  rated_by UUID NOT NULL,
+  rated_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (subscription_id, period),
   KEY ix_etrate_educator (educator_user_id, period),

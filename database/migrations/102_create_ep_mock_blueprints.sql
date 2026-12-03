@@ -10,13 +10,13 @@
 -- blueprint per exam. Functions: includes/examprep_functions.php ep_blueprint().
 
 CREATE TABLE IF NOT EXISTS ep_mock_blueprints (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   exam_code VARCHAR(30) NOT NULL,
   title VARCHAR(160) NOT NULL,
   sections JSON NOT NULL,
   minutes SMALLINT NOT NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_bp_exam (exam_code),

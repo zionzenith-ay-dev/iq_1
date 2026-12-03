@@ -9,8 +9,8 @@
 -- are removed.
 
 CREATE TABLE IF NOT EXISTS ai_messages (
-  id UUID NOT NULL PRIMARY KEY,
-  conversation_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  conversation_id CHAR(36) NOT NULL,
   role VARCHAR(10) NOT NULL CHECK (role IN ('learner','helper','system')),
   body TEXT NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

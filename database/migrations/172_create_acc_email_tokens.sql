@@ -7,9 +7,9 @@
 -- Spec:    docs/auth-guide.md · docs/roles.md
 
 CREATE TABLE IF NOT EXISTS acc_email_tokens (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   purpose VARCHAR(16) NOT NULL CHECK (purpose IN ('verify_email','reset_password','guardian_consent')),
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   email VARCHAR(254) NOT NULL,
   token_hash BINARY(32) NOT NULL,
   expires_at DATETIME(3) NOT NULL,

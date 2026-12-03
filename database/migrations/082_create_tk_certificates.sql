@@ -9,10 +9,10 @@
 -- learner's display name at the time, and the HMAC signature that proves IQSkool issued it.
 
 CREATE TABLE IF NOT EXISTS tk_certificates (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   code VARCHAR(24) NOT NULL,
-  learner_id UUID NOT NULL,
-  course_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
   display_name VARCHAR(80) NOT NULL,
   issued_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   signature CHAR(64) NOT NULL,

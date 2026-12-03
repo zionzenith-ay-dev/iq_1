@@ -11,9 +11,9 @@
 -- a row. result is set when the duel ends: won, lost or draw (as the learner sees it).
 
 CREATE TABLE IF NOT EXISTS mg_wordduel_games (
-  id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   level VARCHAR(6) NOT NULL CHECK (level IN ('easy','medium','hard')),
   seed INT NOT NULL,
   board CHAR(121) NOT NULL,

@@ -9,11 +9,11 @@
 -- progress), the final text the teacher approves, and whether a tool helped. Only approved comments leave the page.
 
 CREATE TABLE IF NOT EXISTS en_report_comments (
-id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
-  org_id UUID NOT NULL,
-  class_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  class_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   term VARCHAR(12) NOT NULL,
   draft TEXT NULL,
   final_text TEXT NULL,

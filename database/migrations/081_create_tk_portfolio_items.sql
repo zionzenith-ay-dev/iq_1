@@ -9,9 +9,9 @@
 -- Table design: docs/DATABASE.md §5.7.
 
 CREATE TABLE IF NOT EXISTS tk_portfolio_items (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   kind VARCHAR(10) NOT NULL CHECK (kind IN ('project','course')),
   ref VARCHAR(80) NOT NULL,
   title VARCHAR(160) NOT NULL,

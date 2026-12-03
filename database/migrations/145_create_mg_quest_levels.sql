@@ -9,12 +9,12 @@
 -- range for Q-Maths, deck for Q-Lang) and the skills it practises. Progress stays in mg_quest_progress by level code.
 
 CREATE TABLE IF NOT EXISTS mg_quest_levels (
-id UUID NOT NULL PRIMARY KEY,
-  world_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  world_id CHAR(36) NOT NULL,
   game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
   position INT NOT NULL,
   config JSON NOT NULL,
-  skill_ids JSON NOT NULL DEFAULT '[]',
+  skill_ids JSON NOT NULL DEFAULT ('[]'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_level_pos (world_id, position),

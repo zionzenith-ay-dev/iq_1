@@ -6,12 +6,12 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for rs_affiliate_conversions).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
-  id UUID PRIMARY KEY,
-  partner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  partner_id CHAR(36) NOT NULL,
   click_token CHAR(32) NULL,
   partner_ref VARCHAR(120) NOT NULL,
   sale_minor BIGINT NOT NULL,

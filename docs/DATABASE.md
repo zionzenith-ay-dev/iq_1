@@ -59,15 +59,16 @@ flowchart LR
 | Topic | Convention |
 |---|---|
 | **Engine and charset** | InnoDB; database default `utf8mb4` / `utf8mb4_unicode_ci` (case-insensitive, so emails and usernames compare without case) |
-| **Primary keys** | MariaDB `UUID` type holding **UUIDv7** generated in PHP (time-ordered, so indexes stay compact). Never expose auto-increment IDs |
+| **Primary keys** | `CHAR(36)` holding a lowercase **UUIDv7** generated in PHP (`uuid7()`, time-ordered, so indexes stay compact and sort by time). Plain `CHAR(36)` rather than MariaDB's `UUID` type so the same schema runs on MariaDB 10.4+ and MySQL 8.0.19+ (shared and cPanel hosting). Never expose auto-increment IDs |
 | **Public IDs** | Prefixed strings in URLs and the API (`lrn_01J…`, `org_01J…`), mapped to the UUID |
 | **Table names** | `<prefix>_<plural_noun>`, `snake_case`; one **prefix per module** (§3). A module's functions write only its own prefix |
-| **Foreign keys** | Inside a module only. Across modules, IDs are plain `UUID` columns (no FK), so modules stay independent |
-| **Tenancy** | Every tenant-scoped table has `org_id UUID NOT NULL` and is accessed only through the tenant-scoped helpers (§6) |
+| **Foreign keys** | Inside a module only. Across modules, IDs are plain `CHAR(36)` columns (no FK), so modules stay independent |
+| **Tenancy** | Every tenant-scoped table has `org_id CHAR(36) NOT NULL` and is accessed only through the tenant-scoped helpers (§6) |
 | **Time** | `DATETIME(3)` in **UTC**: every connection sets `time_zone = '+00:00'` (`db()`), so `DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)` stores UTC (MariaDB doesn't allow `UTC_TIMESTAMP` in `ON UPDATE`). `created_at`, `updated_at` on every table. Learner time zone kept on the profile |
 | **Money** | `amount_minor BIGINT` + `currency CHAR(3)`. ₦4,500.00 is stored as `450000` + `NGN`. Never floats |
-| **Enums** | `VARCHAR(…)` + `CHECK (col IN (…))` (easy to extend in a migration) |
-| **Flexible data** | `JSON` (MariaDB validates with `JSON_VALID`) only for genuinely flexible payloads; validated in PHP before writing |
+| **Enums** | `VARCHAR(…)` + `CHECK (col IN (…))`. A list that will grow gets a **named** constraint (`CONSTRAINT chk_<table>_<column> CHECK …`); a migration widens it with `DROP CONSTRAINT` then `ADD CONSTRAINT` (MySQL keeps a column's old check when the column is restated, so `MODIFY … CHECK` is not enough) |
+| **Flexible data** | `JSON` (MariaDB validates with `JSON_VALID`) only for genuinely flexible payloads; validated in PHP before writing. Defaults go in parentheses: `JSON NOT NULL DEFAULT ('[]')` (MySQL refuses a bare literal default on JSON and TEXT) |
+| **Portability** | Every migration must run on MariaDB 10.4+ and MySQL 8.0.19+: no `UUID`/`INET6` types, no `ADD COLUMN IF NOT EXISTS` or `DROP … IF EXISTS` on columns, keys or constraints. Every connection sets one `sql_mode` (strict, without `ONLY_FULL_GROUP_BY`), so queries behave the same on both. CI migrates and smoke-tests on MySQL 8.4 too. Only the separate AI database needs MariaDB 11.7+ (`VECTOR`) |
 | **Lists** | Join tables when the list is searched or joined (`cnt_item_skills`); `JSON` arrays only for display-only lists |
 | **Concurrency** | `version INT` column for optimistic locking on contended rows (roadmaps, subscriptions, CBT sessions, appraisals) |
 | **Partial uniqueness** | MariaDB has no partial indexes: use a generated column that is `NULL` when the row should not count, and a `UNIQUE` index over it |
@@ -221,7 +222,7 @@ These are the core tables of each module, written as they appear in `database/mi
 
 ```sql
 CREATE TABLE acc_users (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   email            VARCHAR(254) NULL UNIQUE,
   phone_enc        VARBINARY(255) NULL,                 -- libsodium-encrypted E.164 number
   phone_hash       BINARY(32) NULL UNIQUE,              -- HMAC for lookup
@@ -234,15 +235,15 @@ CREATE TABLE acc_users (
 );
 
 CREATE TABLE acc_credentials (
-  user_id          UUID PRIMARY KEY,
+  user_id          CHAR(36) PRIMARY KEY,
   password_hash    VARCHAR(255) NULL,                   -- password_hash(..., PASSWORD_ARGON2ID)
   password_set_at  DATETIME(3) NULL,
   CONSTRAINT fk_cred_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
 );
 
 CREATE TABLE acc_learner_logins (                      -- learners under a guardian or school
-  learner_id       UUID PRIMARY KEY,                    -- prf_learner_profiles.id
-  org_id           UUID NOT NULL,
+  learner_id       CHAR(36) PRIMARY KEY,                    -- prf_learner_profiles.id
+  org_id           CHAR(36) NOT NULL,
   method           VARCHAR(10) NOT NULL CHECK (method IN ('pin','picture','password','sso')),
   username         VARCHAR(60) NULL,                    -- 13+ only
   secret_hash      VARCHAR(255) NOT NULL,               -- Argon2id of PIN / picture sequence / password
@@ -252,19 +253,19 @@ CREATE TABLE acc_learner_logins (                      -- learners under a guard
 );
 
 CREATE TABLE acc_devices (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
   label            VARCHAR(80) NULL,
-  trusted_by       UUID NOT NULL,                       -- guardian who trusted the device
+  trusted_by       CHAR(36) NOT NULL,                       -- guardian who trusted the device
   token_hash       BINARY(32) NOT NULL UNIQUE,          -- device cookie, hashed
   last_seen_at     DATETIME(3) NULL,
   revoked_at       DATETIME(3) NULL
 );
 
 CREATE TABLE acc_api_tokens (                          -- app and partner tokens (adults/orgs only)
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   owner_type       VARCHAR(10) NOT NULL CHECK (owner_type IN ('user','org','partner')),
-  owner_id         UUID NOT NULL,
+  owner_id         CHAR(36) NOT NULL,
   prefix           CHAR(8) NOT NULL,                    -- shown to the user, e.g. iqs_ab12
   token_hash       BINARY(32) NOT NULL UNIQUE,
   scopes           JSON NOT NULL,                       -- ["roster:read","results:read"]
@@ -280,7 +281,7 @@ Web sessions live in Redis (PHP session handler), not in MariaDB.
 
 ```sql
 CREATE TABLE org_organizations (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   type             VARCHAR(12) NOT NULL CHECK (type IN ('household','school','club','tutor_org')),
   name             VARCHAR(160) NOT NULL,
   country          CHAR(2) NOT NULL,
@@ -291,8 +292,8 @@ CREATE TABLE org_organizations (
 );
 
 CREATE TABLE org_memberships (
-  org_id           UUID NOT NULL,
-  user_id          UUID NOT NULL,
+  org_id           CHAR(36) NOT NULL,
+  user_id          CHAR(36) NOT NULL,
   role             VARCHAR(16) NOT NULL CHECK (role IN ('owner','guardian','teacher','school_admin','appraiser','tutor')),
   status           VARCHAR(10) NOT NULL DEFAULT 'active',
   PRIMARY KEY (org_id, user_id, role),
@@ -302,16 +303,16 @@ CREATE TABLE org_memberships (
 
 CREATE TABLE org_join_codes (
   code             VARCHAR(12) PRIMARY KEY,             -- e.g. QX7-4KD
-  org_id           UUID NOT NULL,
-  class_id         UUID NULL,                           -- cls_classes.id
+  org_id           CHAR(36) NOT NULL,
+  class_id         CHAR(36) NULL,                           -- cls_classes.id
   expires_at       DATETIME(3) NOT NULL,
   max_uses         INT NULL,
   uses             INT NOT NULL DEFAULT 0
 );
 
 CREATE TABLE prf_learner_profiles (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,                       -- owning household or school
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,                       -- owning household or school
   display_name     VARCHAR(60) NOT NULL,                -- first name or nickname only
   birth_year       SMALLINT NOT NULL,
   birth_month      TINYINT NOT NULL CHECK (birth_month BETWEEN 1 AND 12),
@@ -325,7 +326,7 @@ CREATE TABLE prf_learner_profiles (
 );
 
 CREATE TABLE prf_curriculum_profiles (
-  learner_id       UUID PRIMARY KEY,
+  learner_id       CHAR(36) PRIMARY KEY,
   framework_code   VARCHAR(20) NOT NULL,                -- NG-NERDC, UK-NC, KE-CBC
   class_level      VARCHAR(12) NOT NULL,                -- PRIMARY5, JSS2, Y7
   exam_targets     JSON NOT NULL DEFAULT '[]',          -- ["JAMB-UTME-2028","WASSCE"]
@@ -334,8 +335,8 @@ CREATE TABLE prf_curriculum_profiles (
 );
 
 CREATE TABLE prf_guardian_links (
-  guardian_user_id UUID NOT NULL,
-  learner_id       UUID NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   relationship     VARCHAR(16) NOT NULL CHECK (relationship IN ('parent','legal_guardian','other')),
   is_primary       BOOLEAN NOT NULL DEFAULT FALSE,
   PRIMARY KEY (guardian_user_id, learner_id),
@@ -348,7 +349,7 @@ CREATE TABLE prf_guardian_links (
 
 ```sql
 CREATE TABLE cns_policy_versions (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   policy           VARCHAR(30) NOT NULL,                -- privacy, terms, ai_tutor, voice, portfolio_public
   version          VARCHAR(20) NOT NULL,
   jurisdiction     VARCHAR(8) NOT NULL,                 -- NG, UK, US, GLOBAL
@@ -357,12 +358,12 @@ CREATE TABLE cns_policy_versions (
 );
 
 CREATE TABLE cns_consents (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
   scope            VARCHAR(60) NOT NULL,                -- account, ai_tutor, voice_practice, school_share:<org>
-  policy_version_id UUID NOT NULL,
+  policy_version_id CHAR(36) NOT NULL,
   method           VARCHAR(20) NOT NULL CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
   granted_at       DATETIME(3) NOT NULL,
   revoked_at       DATETIME(3) NULL,
@@ -377,7 +378,7 @@ CREATE TABLE cns_consents (
 
 ```sql
 CREATE TABLE cat_products (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   code             VARCHAR(60) NOT NULL UNIQUE,         -- plan.pro, plan.family, plan.school, entry.olympiad
   kind             VARCHAR(16) NOT NULL CHECK (kind IN ('plan','bulk_plan','seat_license','course_addon','event_entry')),
   tier             VARCHAR(8) NULL CHECK (tier IN ('free','pro','elite','genius')),
@@ -387,8 +388,8 @@ CREATE TABLE cat_products (
 );
 
 CREATE TABLE cat_prices (
-  id               UUID PRIMARY KEY,
-  product_id       UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  product_id       CHAR(36) NOT NULL,
   region_code      VARCHAR(8) NOT NULL,
   currency         CHAR(3) NOT NULL,
   amount_minor     BIGINT NOT NULL CHECK (amount_minor >= 0),
@@ -419,8 +420,8 @@ Seed rows for Nigeria (`region_code = 'NG'`, `currency = 'NGN'`, amounts in kobo
 
 ```sql
 CREATE TABLE bil_subscriptions (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
   status           VARCHAR(10) NOT NULL CHECK (status IN ('trialing','active','past_due','grace','canceled','expired')),
   provider         VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','flutterwave','stripe','invoice','play_store')),
   provider_ref     VARCHAR(100) NULL,
@@ -432,18 +433,18 @@ CREATE TABLE bil_subscriptions (
 );
 
 CREATE TABLE bil_subscription_items (
-  id               UUID PRIMARY KEY,
-  subscription_id  UUID NOT NULL,
-  price_id         UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  subscription_id  CHAR(36) NOT NULL,
+  price_id         CHAR(36) NOT NULL,
   quantity         INT NOT NULL DEFAULT 1,              -- seats / learners
-  learner_id       UUID NULL,                           -- set for per-learner plans
+  learner_id       CHAR(36) NULL,                           -- set for per-learner plans
   CONSTRAINT fk_si_sub FOREIGN KEY (subscription_id) REFERENCES bil_subscriptions(id) ON DELETE CASCADE
 );
 
 CREATE TABLE bil_payments (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  invoice_id       UUID NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  invoice_id       CHAR(36) NULL,
   provider         VARCHAR(12) NOT NULL,
   provider_ref     VARCHAR(100) NOT NULL,
   method           VARCHAR(16) NULL,                    -- card, bank_transfer, ussd, mobile_money
@@ -454,7 +455,7 @@ CREATE TABLE bil_payments (
 );
 
 CREATE TABLE bil_provider_events (                     -- raw webhooks, stored before processing
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   provider         VARCHAR(12) NOT NULL,
   provider_event_id VARCHAR(100) NOT NULL,
   payload          JSON NOT NULL,
@@ -464,22 +465,22 @@ CREATE TABLE bil_provider_events (                     -- raw webhooks, stored b
 );
 
 CREATE TABLE bil_ledger_entries (                      -- double-entry: every movement has balancing rows
-  id               UUID PRIMARY KEY,
-  txn_id           UUID NOT NULL,                       -- groups the balancing rows
+  id               CHAR(36) PRIMARY KEY,
+  txn_id           CHAR(36) NOT NULL,                       -- groups the balancing rows
   account          VARCHAR(40) NOT NULL,                -- cash:paystack, revenue:subscriptions, liability:deferred, refunds
-  org_id           UUID NULL,
+  org_id           CHAR(36) NULL,
   amount_minor     BIGINT NOT NULL,                     -- positive debit, negative credit; SUM per txn_id = 0
   currency         CHAR(3) NOT NULL,
   source_type      VARCHAR(20) NOT NULL,
-  source_id        UUID NOT NULL,
+  source_id        CHAR(36) NOT NULL,
   KEY ix_ledger_txn (txn_id)
 );
 
 CREATE TABLE bil_entitlements (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NULL,                           -- NULL = all learners in org
-  educator_id      UUID NULL,                           -- Teacher Pro
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NULL,                           -- NULL = all learners in org
+  educator_id      CHAR(36) NULL,                           -- Teacher Pro
   feature          VARCHAR(80) NOT NULL,                -- studymate.subjects:all, techkids.tier:elite, ai.tutor, ednet.pro
   limits           JSON NOT NULL DEFAULT '{}',          -- {"ai_messages_per_day":40}
   source           VARCHAR(60) NOT NULL,
@@ -493,7 +494,7 @@ CREATE TABLE bil_entitlements (
 
 ```sql
 CREATE TABLE cur_skills (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   code             VARCHAR(80) NOT NULL UNIQUE,         -- MATH.ALG.LINEAR_EQ.ONE_VAR
   subject          VARCHAR(20) NOT NULL,
   title            JSON NOT NULL,                       -- {"en":"Solve linear equations","yo":"..."}
@@ -502,8 +503,8 @@ CREATE TABLE cur_skills (
 );
 
 CREATE TABLE cur_skill_prerequisites (
-  skill_id         UUID NOT NULL,
-  prerequisite_id  UUID NOT NULL,
+  skill_id         CHAR(36) NOT NULL,
+  prerequisite_id  CHAR(36) NOT NULL,
   PRIMARY KEY (skill_id, prerequisite_id),
   CHECK (skill_id <> prerequisite_id),
   CONSTRAINT fk_pre_a FOREIGN KEY (skill_id) REFERENCES cur_skills(id),
@@ -511,7 +512,7 @@ CREATE TABLE cur_skill_prerequisites (
 );
 
 CREATE TABLE cur_skill_framework_map (
-  skill_id         UUID NOT NULL,
+  skill_id         CHAR(36) NOT NULL,
   framework_code   VARCHAR(20) NOT NULL,
   class_level      VARCHAR(12) NOT NULL,
   term             TINYINT NULL,
@@ -521,7 +522,7 @@ CREATE TABLE cur_skill_framework_map (
 );
 
 CREATE TABLE cnt_items (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   current_version  INT NOT NULL,
   type             VARCHAR(14) NOT NULL CHECK (type IN ('mcq','multi_select','numeric','short_text','ordering','matching','code','essay')),
   band             VARCHAR(8) NOT NULL,
@@ -532,7 +533,7 @@ CREATE TABLE cnt_items (
 );
 
 CREATE TABLE cnt_item_versions (
-  item_id          UUID NOT NULL,
+  item_id          CHAR(36) NOT NULL,
   version          INT NOT NULL,
   body             JSON NOT NULL,                       -- stem, options, media refs
   answer_key       JSON NOT NULL,                       -- never sent to clients during assessments
@@ -542,11 +543,11 @@ CREATE TABLE cnt_item_versions (
   CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id)
 );
 
-CREATE TABLE cnt_item_skills (item_id UUID NOT NULL, skill_id UUID NOT NULL, PRIMARY KEY (item_id, skill_id), KEY ix_is_skill (skill_id, item_id));
-CREATE TABLE cnt_item_exam_tags (item_id UUID NOT NULL, exam_tag VARCHAR(40) NOT NULL, PRIMARY KEY (item_id, exam_tag), KEY ix_iet_tag (exam_tag, item_id));
+CREATE TABLE cnt_item_skills (item_id CHAR(36) NOT NULL, skill_id CHAR(36) NOT NULL, PRIMARY KEY (item_id, skill_id), KEY ix_is_skill (skill_id, item_id));
+CREATE TABLE cnt_item_exam_tags (item_id CHAR(36) NOT NULL, exam_tag VARCHAR(40) NOT NULL, PRIMARY KEY (item_id, exam_tag), KEY ix_iet_tag (exam_tag, item_id));
 
 CREATE TABLE cnt_lessons (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   current_version  INT NOT NULL,
   title            VARCHAR(200) NOT NULL,
   subject          VARCHAR(20) NOT NULL,
@@ -560,16 +561,16 @@ CREATE TABLE cnt_lessons (
 
 ```sql
 CREATE TABLE sm_topic_progress (                       -- migration 185: drives the learner dashboard now
-  learner_id UUID, org_id UUID, level_code VARCHAR(20), subject_code VARCHAR(40), topic_code VARCHAR(60),
+  learner_id CHAR(36), org_id CHAR(36), level_code VARCHAR(20), subject_code VARCHAR(40), topic_code VARCHAR(60),
   lesson_done_at DATETIME(3) NULL, attempts SMALLINT, best_pct TINYINT NULL, last_pct TINYINT NULL,
   mastered_at DATETIME(3) NULL,                         -- first practice set scoring >= 80%
   PRIMARY KEY (learner_id, level_code, subject_code, topic_code)
 );
 
 CREATE TABLE sm_mastery_states (
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  skill_id         UUID NOT NULL,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  skill_id         CHAR(36) NOT NULL,
   p_mastery        FLOAT NOT NULL DEFAULT 0.1,          -- BKT probability
   attempts         INT NOT NULL DEFAULT 0,
   correct          INT NOT NULL DEFAULT 0,
@@ -580,22 +581,22 @@ CREATE TABLE sm_mastery_states (
 );
 
 CREATE TABLE sm_roadmaps (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   goal             JSON NOT NULL,                       -- {"type":"term","subject":"MATH","ends":"2027-03-31"}
   status           VARCHAR(10) NOT NULL DEFAULT 'active',
-  assigned_by      UUID NULL,
+  assigned_by      CHAR(36) NULL,
   version          INT NOT NULL DEFAULT 1,
   KEY ix_rm_learner (learner_id, status)
 );
 
 CREATE TABLE sm_roadmap_steps (
-  roadmap_id       UUID NOT NULL,
+  roadmap_id       CHAR(36) NOT NULL,
   position         INT NOT NULL,
   kind             VARCHAR(10) NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
-  ref_id           UUID NOT NULL,
-  skill_id         UUID NULL,
+  ref_id           CHAR(36) NOT NULL,
+  skill_id         CHAR(36) NULL,
   status           VARCHAR(12) NOT NULL DEFAULT 'todo' CHECK (status IN ('todo','in_progress','done','skipped')),
   due_on           DATE NULL,
   PRIMARY KEY (roadmap_id, position),
@@ -604,13 +605,13 @@ CREATE TABLE sm_roadmap_steps (
 
 -- High volume: monthly range partitions (no foreign keys on partitioned tables in InnoDB)
 CREATE TABLE sm_attempts (
-  id               UUID NOT NULL,
+  id               CHAR(36) NOT NULL,
   created_at       DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  item_id          UUID NOT NULL,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  item_id          CHAR(36) NOT NULL,
   item_version     INT NOT NULL,
-  session_id       UUID NULL,
+  session_id       CHAR(36) NULL,
   client_id        VARCHAR(40) NULL,                    -- offline-sync dedupe key
   context          VARCHAR(12) NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
   response         JSON NOT NULL,
@@ -633,7 +634,7 @@ CREATE TABLE sm_attempts (
 
 ```sql
 CREATE TABLE tk_courses (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   slug             VARCHAR(80) NOT NULL UNIQUE,
   title            JSON NOT NULL,
   tier             VARCHAR(8) NOT NULL CHECK (tier IN ('free','pro','elite','genius')),   -- included in the matching plan
@@ -644,9 +645,9 @@ CREATE TABLE tk_courses (
 );
 
 CREATE TABLE tk_enrollments (                          -- migration 074 (written 2026-11-18)
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  course_id        UUID NOT NULL,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  course_id        CHAR(36) NOT NULL,
   status           VARCHAR(10) NOT NULL CHECK (status IN ('active','completed','paused','dropped')),
   progress_pct     FLOAT NOT NULL DEFAULT 0,
   completed_modules JSON NOT NULL,                      -- {"index": {"score", "at"}}; 2 of 3 quiz questions passes a module
@@ -656,10 +657,10 @@ CREATE TABLE tk_enrollments (                          -- migration 074 (written
 );
 
 CREATE TABLE tk_lab_runs (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  exercise_id      UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  exercise_id      CHAR(36) NOT NULL,
   runtime          VARCHAR(24) NOT NULL,                -- pyodide, iframe, runner:python3.12
   code_ref         VARCHAR(255) NOT NULL,               -- object storage key
   tests_passed     INT NULL, tests_total INT NULL,
@@ -669,18 +670,18 @@ CREATE TABLE tk_lab_runs (
 );
 
 CREATE TABLE tk_projects (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  course_id        UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  course_id        CHAR(36) NOT NULL,
   title            VARCHAR(160) NOT NULL,
   status           VARCHAR(8) NOT NULL CHECK (status IN ('todo','doing','review','done')),
   version          INT NOT NULL DEFAULT 1
 );
 
 CREATE TABLE tk_project_tasks (
-  id               UUID PRIMARY KEY,
-  project_id       UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  project_id       CHAR(36) NOT NULL,
   column_key       VARCHAR(8) NOT NULL CHECK (column_key IN ('todo','doing','review','done')),
   position         INT NOT NULL,
   title            VARCHAR(160) NOT NULL,
@@ -688,13 +689,13 @@ CREATE TABLE tk_project_tasks (
 );
 
 CREATE TABLE tk_portfolio_items (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   kind             VARCHAR(16) NOT NULL,                -- project, certificate, badge, game_replay
-  ref_id           UUID NOT NULL,
+  ref_id           CHAR(36) NOT NULL,
   visibility       VARCHAR(10) NOT NULL DEFAULT 'private' CHECK (visibility IN ('private','guardians','class','public')),
-  approved_by      UUID NULL                            -- guardian approval required for public
+  approved_by      CHAR(36) NULL                            -- guardian approval required for public
 );
 ```
 
@@ -702,7 +703,7 @@ CREATE TABLE tk_portfolio_items (
 
 ```sql
 CREATE TABLE ep_mock_blueprints (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   exam_code        VARCHAR(20) NOT NULL,                -- JAMB-UTME, WASSCE, NECO, BECE, NCEE, GCSE
   title            VARCHAR(160) NOT NULL,
   sections         JSON NOT NULL,
@@ -711,10 +712,10 @@ CREATE TABLE ep_mock_blueprints (
 );
 
 CREATE TABLE ep_cbt_sessions (
-  id               UUID PRIMARY KEY,
-  org_id           UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  blueprint_id     UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  org_id           CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  blueprint_id     CHAR(36) NOT NULL,
   item_order       JSON NOT NULL,                       -- frozen at start
   state            VARCHAR(12) NOT NULL CHECK (state IN ('scheduled','in_progress','submitted','graded','voided')),
   started_at       DATETIME(3) NULL,
@@ -727,8 +728,8 @@ CREATE TABLE ep_cbt_sessions (
 );
 
 CREATE TABLE ep_cbt_responses (
-  session_id       UUID NOT NULL,
-  item_id          UUID NOT NULL,
+  session_id       CHAR(36) NOT NULL,
+  item_id          CHAR(36) NOT NULL,
   response         JSON NULL,
   flagged          BOOLEAN NOT NULL DEFAULT FALSE,
   answered_at      DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -741,8 +742,8 @@ CREATE TABLE ep_cbt_responses (
 
 ```sql
 CREATE TABLE ol_contests (
-  id               UUID PRIMARY KEY,
-  season_id        UUID NULL,
+  id               CHAR(36) PRIMARY KEY,
+  season_id        CHAR(36) NULL,
   kind             VARCHAR(10) NOT NULL CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
   subject          VARCHAR(12) NOT NULL,                -- MATH, SCIENCE, INFORMATICS, LANGUAGE, CHESS
   division         VARCHAR(12) NOT NULL,                -- age band / class group
@@ -755,19 +756,19 @@ CREATE TABLE ol_contests (
 );
 
 CREATE TABLE ol_registrations (
-  contest_id       UUID NOT NULL,
-  learner_id       UUID NOT NULL,
-  org_id           UUID NOT NULL,
-  team_id          UUID NULL,
-  school_org_id    UUID NULL,
+  contest_id       CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  org_id           CHAR(36) NOT NULL,
+  team_id          CHAR(36) NULL,
+  school_org_id    CHAR(36) NULL,
   status           VARCHAR(12) NOT NULL DEFAULT 'registered',
   PRIMARY KEY (contest_id, learner_id),
   CONSTRAINT fk_reg_contest FOREIGN KEY (contest_id) REFERENCES ol_contests(id)
 );
 
 CREATE TABLE ol_results (
-  contest_id       UUID NOT NULL,
-  learner_id       UUID NOT NULL,
+  contest_id       CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   score            FLOAT NOT NULL,
   penalty_sec      INT NOT NULL DEFAULT 0,
   rank_position    INT NULL,
@@ -777,13 +778,13 @@ CREATE TABLE ol_results (
 );
 
 CREATE TABLE ol_integrity_flags (
-  id               UUID PRIMARY KEY,
-  contest_id       UUID NOT NULL,
-  learner_id       UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  contest_id       CHAR(36) NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   signal           VARCHAR(16) NOT NULL,                -- tab_switch, paste, timing, similarity
   severity         TINYINT NOT NULL,
   details          JSON NULL,
-  reviewed_by      UUID NULL,
+  reviewed_by      CHAR(36) NULL,
   outcome          VARCHAR(14) NULL CHECK (outcome IN ('cleared','warning','disqualified'))
 );
 ```
@@ -792,7 +793,7 @@ CREATE TABLE ol_integrity_flags (
 
 ```sql
 CREATE TABLE mg_ratings (
-  learner_id       UUID NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
   pool             VARCHAR(20) NOT NULL,                -- chess:rapid, words, qmaths:duel
   rating           FLOAT NOT NULL DEFAULT 1200,
   rd               FLOAT NOT NULL DEFAULT 350,          -- Glicko-2
@@ -803,11 +804,11 @@ CREATE TABLE mg_ratings (
 );
 
 CREATE TABLE mg_games (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   title            VARCHAR(8) NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
   mode             VARCHAR(12) NOT NULL,                -- vs_ai, casual, rated, tournament, daily
   time_control     VARCHAR(12) NULL,
-  tournament_id    UUID NULL,
+  tournament_id    CHAR(36) NULL,
   result           VARCHAR(20) NULL,
   log_ref          VARCHAR(255) NOT NULL,               -- PGN / move log in object storage
   started_at       DATETIME(3) NOT NULL,
@@ -815,9 +816,9 @@ CREATE TABLE mg_games (
 );
 
 CREATE TABLE mg_game_participants (
-  game_id          UUID NOT NULL,
+  game_id          CHAR(36) NOT NULL,
   seat             TINYINT NOT NULL,
-  learner_id       UUID NULL,                           -- NULL for AI opponent
+  learner_id       CHAR(36) NULL,                           -- NULL for AI opponent
   ai_level         TINYINT NULL,
   score            FLOAT NULL,
   rating_delta     FLOAT NULL,
@@ -827,8 +828,8 @@ CREATE TABLE mg_game_participants (
 );
 
 CREATE TABLE mg_quest_levels (
-  id               UUID PRIMARY KEY,
-  world_id         UUID NOT NULL,
+  id               CHAR(36) PRIMARY KEY,
+  world_id         CHAR(36) NOT NULL,
   game             VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
   position         INT NOT NULL,
   config           JSON NOT NULL,
@@ -836,9 +837,9 @@ CREATE TABLE mg_quest_levels (
 );
 
 CREATE TABLE mg_quest_progress (
-  learner_id       UUID NOT NULL,
-  level_id         UUID NOT NULL,
-  org_id           UUID NOT NULL,
+  learner_id       CHAR(36) NOT NULL,
+  level_id         CHAR(36) NOT NULL,
+  org_id           CHAR(36) NOT NULL,
   stars            TINYINT NOT NULL DEFAULT 0,
   best_solution_ref VARCHAR(255) NULL,
   completed_at     DATETIME(3) NULL,
@@ -853,33 +854,33 @@ Adult educator data only. Appraisal tables belong to the **school tenant** (`org
 
 ```sql
 -- eTutor (migrations 203–211): an educator's own students and live classes (CLIENT_REQUIREMENTS.md FR-EN-15–17)
-CREATE TABLE en_etutor_links (id UUID PRIMARY KEY, educator_user_id UUID, code CHAR(10) UNIQUE,   -- /etutor/join?code=…
+CREATE TABLE en_etutor_links (id CHAR(36) PRIMARY KEY, educator_user_id CHAR(36), code CHAR(10) UNIQUE,   -- /etutor/join?code=…
   label, plan_code NULL, offer_id NULL, max_uses NULL, uses INT, expires_at NULL, active TINYINT(1));
-CREATE TABLE en_etutor_referrals (user_id UUID PRIMARY KEY, link_id UUID, educator_user_id UUID);  -- first link wins
-CREATE TABLE en_etutor_students (educator_user_id UUID, learner_id UUID, link_id NULL, joined_by_user_id UUID,
+CREATE TABLE en_etutor_referrals (user_id CHAR(36) PRIMARY KEY, link_id CHAR(36), educator_user_id CHAR(36));  -- first link wins
+CREATE TABLE en_etutor_students (educator_user_id CHAR(36), learner_id CHAR(36), link_id NULL, joined_by_user_id CHAR(36),
   status VARCHAR(10), PRIMARY KEY (educator_user_id, learner_id));   -- active gives the educator the 'tutor' relation (authz)
-CREATE TABLE en_etutor_offers (id UUID PRIMARY KEY, educator_user_id UUID, title, subject, level_code, description NULL,
+CREATE TABLE en_etutor_offers (id CHAR(36) PRIMARY KEY, educator_user_id CHAR(36), title, subject, level_code, description NULL,
   lessons_per_month TINYINT, lesson_minutes SMALLINT, monthly_price_minor BIGINT, max_students SMALLINT, room_url NULL,
   status VARCHAR(10));                                  -- draft, open, closed
-CREATE TABLE en_etutor_subscriptions (id UUID PRIMARY KEY, offer_id UUID, educator_user_id UUID, learner_id UUID,
-  payer_user_id UUID, org_id NULL, months TINYINT, lessons_per_month TINYINT, monthly_price_minor, total_minor,
+CREATE TABLE en_etutor_subscriptions (id CHAR(36) PRIMARY KEY, offer_id CHAR(36), educator_user_id CHAR(36), learner_id CHAR(36),
+  payer_user_id CHAR(36), org_id NULL, months TINYINT, lessons_per_month TINYINT, monthly_price_minor, total_minor,
   platform_fee_bps INT, status VARCHAR(16), invoice_id NULL, starts_on DATE NULL, ends_on DATE NULL);  -- pending_payment, active, ended, cancelled
-CREATE TABLE en_etutor_lessons (id UUID PRIMARY KEY, offer_id UUID, educator_user_id UUID, starts_at DATETIME(3), minutes,
+CREATE TABLE en_etutor_lessons (id CHAR(36) PRIMARY KEY, offer_id CHAR(36), educator_user_id CHAR(36), starts_at DATETIME(3), minutes,
   topic, room_url NULL, status VARCHAR(10), started_at NULL, ended_at NULL, notes NULL, homework NULL, cancel_reason NULL);  -- scheduled, live, completed, cancelled
-CREATE TABLE en_etutor_attendance (lesson_id UUID, learner_id UUID, status NULL, joined_at NULL, PRIMARY KEY (lesson_id, learner_id));  -- present, late, absent
+CREATE TABLE en_etutor_attendance (lesson_id CHAR(36), learner_id CHAR(36), status NULL, joined_at NULL, PRIMARY KEY (lesson_id, learner_id));  -- present, late, absent
 -- bil_invoice_lines.item_type gains 'etutoring' (210); en_payouts.source_type gains 'etutoring' and 'referral' (211)
 
 CREATE TABLE en_tutor_sessions (                       -- migration 186: live sessions inside an active en_bookings row
-  id UUID PRIMARY KEY, booking_id UUID, tutor_user_id UUID, learner_id UUID,
+  id CHAR(36) PRIMARY KEY, booking_id CHAR(36), tutor_user_id CHAR(36), learner_id CHAR(36),
   starts_at DATETIME(3),                                -- UTC; entered and shown in Africa/Lagos
   minutes SMALLINT, topic VARCHAR(160), meeting_link VARCHAR(300) NULL,
   status VARCHAR(12),                                   -- scheduled, completed, cancelled, missed
   tutor_notes, homework, cancelled_by, cancel_reason,
-  rating TINYINT NULL, review VARCHAR(500) NULL, rated_by UUID NULL   -- guardian, once, after completion
+  rating TINYINT NULL, review VARCHAR(500) NULL, rated_by CHAR(36) NULL   -- guardian, once, after completion
 );
 
 CREATE TABLE en_educator_profiles (
-  id               UUID PRIMARY KEY,                    -- = acc_users.id
+  id               CHAR(36) PRIMARY KEY,                    -- = acc_users.id
   headline         VARCHAR(160) NULL,
   subjects         JSON NOT NULL DEFAULT '[]',
   levels           JSON NOT NULL DEFAULT '[]',
@@ -891,20 +892,20 @@ CREATE TABLE en_educator_profiles (
 );
 
 CREATE TABLE en_appraisal_frameworks (
-  id UUID PRIMARY KEY, org_id UUID NULL, name VARCHAR(160) NOT NULL, version INT NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NULL, name VARCHAR(160) NOT NULL, version INT NOT NULL,
   standards JSON NOT NULL,                              -- domains → indicators → rubric levels
   UNIQUE KEY uq_fw (org_id, name, version)
 );
 
 CREATE TABLE en_appraisal_cycles (
-  id UUID PRIMARY KEY, org_id UUID NOT NULL, framework_id UUID NOT NULL, name VARCHAR(160) NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, framework_id CHAR(36) NOT NULL, name VARCHAR(160) NOT NULL,
   opens_on DATE NOT NULL, closes_on DATE NOT NULL, settings JSON NOT NULL,
   status VARCHAR(12) NOT NULL CHECK (status IN ('draft','open','moderation','closed')),
   CONSTRAINT fk_cy_fw FOREIGN KEY (framework_id) REFERENCES en_appraisal_frameworks(id)
 );
 
 CREATE TABLE en_appraisals (
-  id UUID PRIMARY KEY, org_id UUID NOT NULL, cycle_id UUID NOT NULL, educator_id UUID NOT NULL, appraiser_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, cycle_id CHAR(36) NOT NULL, educator_id CHAR(36) NOT NULL, appraiser_id CHAR(36) NOT NULL,
   status VARCHAR(16) NOT NULL CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
   ratings JSON NULL,                                    -- entered by humans only; AI never writes here
   summary TEXT NULL, educator_comment TEXT NULL, signed_off_at DATETIME(3) NULL, version INT NOT NULL DEFAULT 1,
@@ -913,52 +914,52 @@ CREATE TABLE en_appraisals (
 );
 
 CREATE TABLE en_observations (
-  id UUID PRIMARY KEY, org_id UUID NOT NULL, appraisal_id UUID NOT NULL, observer_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, appraisal_id CHAR(36) NOT NULL, observer_id CHAR(36) NOT NULL,
   observed_at DATETIME(3) NOT NULL, class_ref VARCHAR(60) NULL, scores JSON NOT NULL, notes TEXT NULL,
   captured_offline BOOLEAN NOT NULL DEFAULT FALSE,
   CONSTRAINT fk_ob_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
 );
 
 CREATE TABLE en_appraisal_evidence (
-  id UUID PRIMARY KEY, org_id UUID NOT NULL, appraisal_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, appraisal_id CHAR(36) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
-  ref VARCHAR(255) NOT NULL, added_by UUID NOT NULL,
+  ref VARCHAR(255) NOT NULL, added_by CHAR(36) NOT NULL,
   CONSTRAINT fk_ev_ap FOREIGN KEY (appraisal_id) REFERENCES en_appraisals(id) ON DELETE CASCADE
 );
 
 CREATE TABLE en_development_goals (
-  id UUID PRIMARY KEY, org_id UUID NULL, educator_id UUID NOT NULL, appraisal_id UUID NULL, title VARCHAR(200) NOT NULL,
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NULL, educator_id CHAR(36) NOT NULL, appraisal_id CHAR(36) NULL, title VARCHAR(200) NOT NULL,
   linked_course_ids JSON NOT NULL DEFAULT '[]', due_on DATE NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped'))
 );
 
 CREATE TABLE en_cpd_courses (
-  id UUID PRIMARY KEY, slug VARCHAR(80) NOT NULL UNIQUE, title JSON NOT NULL, category VARCHAR(30) NOT NULL,
+  id CHAR(36) PRIMARY KEY, slug VARCHAR(80) NOT NULL UNIQUE, title JSON NOT NULL, category VARCHAR(30) NOT NULL,
   format VARCHAR(10) NOT NULL CHECK (format IN ('self_paced','cohort')), cpd_hours DECIMAL(5,2) NOT NULL,
   accreditation JSON NULL, product_code VARCHAR(60) NULL, status VARCHAR(10) NOT NULL DEFAULT 'draft'
 );
 
 CREATE TABLE en_cpd_enrollments (
-  educator_id UUID NOT NULL, course_id UUID NOT NULL, org_id UUID NULL, cohort_id UUID NULL,
+  educator_id CHAR(36) NOT NULL, course_id CHAR(36) NOT NULL, org_id CHAR(36) NULL, cohort_id CHAR(36) NULL,
   progress_pct FLOAT NOT NULL DEFAULT 0, status VARCHAR(10) NOT NULL CHECK (status IN ('active','completed','withdrawn')),
   completed_at DATETIME(3) NULL, PRIMARY KEY (educator_id, course_id),
   CONSTRAINT fk_ce_course FOREIGN KEY (course_id) REFERENCES en_cpd_courses(id)
 );
 
 CREATE TABLE en_cpd_log (
-  id UUID PRIMARY KEY, educator_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, educator_id CHAR(36) NOT NULL,
   source VARCHAR(16) NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
-  ref_id UUID NULL, hours DECIMAL(5,2) NOT NULL, evidence_ref VARCHAR(255) NULL, occurred_on DATE NOT NULL,
+  ref_id CHAR(36) NULL, hours DECIMAL(5,2) NOT NULL, evidence_ref VARCHAR(255) NULL, occurred_on DATE NOT NULL,
   KEY ix_cpd_educator (educator_id, occurred_on)
 );
 
 CREATE TABLE en_credential_definitions (
-  id UUID PRIMARY KEY, code VARCHAR(60) NOT NULL UNIQUE, title JSON NOT NULL, criteria JSON NOT NULL,
+  id CHAR(36) PRIMARY KEY, code VARCHAR(60) NOT NULL UNIQUE, title JSON NOT NULL, criteria JSON NOT NULL,
   validity_months INT NULL, issuer_key_id VARCHAR(80) NOT NULL
 );
 
 CREATE TABLE en_credentials (
-  id UUID PRIMARY KEY, definition_id UUID NOT NULL, educator_id UUID NOT NULL, issued_at DATETIME(3) NOT NULL,
+  id CHAR(36) PRIMARY KEY, definition_id CHAR(36) NOT NULL, educator_id CHAR(36) NOT NULL, issued_at DATETIME(3) NOT NULL,
   expires_at DATETIME(3) NULL, verification_code VARCHAR(20) NOT NULL UNIQUE,
   signed_payload JSON NOT NULL,                         -- Open Badges 3.0 / W3C VC document
   revoked_at DATETIME(3) NULL, revocation_reason VARCHAR(255) NULL,
@@ -966,8 +967,8 @@ CREATE TABLE en_credentials (
 );
 
 CREATE TABLE en_resources (
-  id UUID PRIMARY KEY, owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
-  owner_id UUID NULL, org_id UUID NULL,
+  id CHAR(36) PRIMARY KEY, owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
+  owner_id CHAR(36) NULL, org_id CHAR(36) NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
   title VARCHAR(200) NOT NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL, subject VARCHAR(20) NULL,
   term TINYINT NULL, week TINYINT NULL, licence VARCHAR(20) NOT NULL, price_minor BIGINT NULL, currency CHAR(3) NULL,
@@ -977,61 +978,61 @@ CREATE TABLE en_resources (
   FULLTEXT KEY ft_res_title (title)
 );
 
-CREATE TABLE en_communities (id UUID PRIMARY KEY, name VARCHAR(120) NOT NULL, topic VARCHAR(60) NOT NULL, region VARCHAR(40) NULL,
+CREATE TABLE en_communities (id CHAR(36) PRIMARY KEY, name VARCHAR(120) NOT NULL, topic VARCHAR(60) NOT NULL, region VARCHAR(40) NULL,
   visibility VARCHAR(8) NOT NULL DEFAULT 'members' CHECK (visibility IN ('members','invite')));
-CREATE TABLE en_posts (id UUID PRIMARY KEY, community_id UUID NOT NULL, author_id UUID NOT NULL, parent_id UUID NULL, body TEXT NOT NULL,
+CREATE TABLE en_posts (id CHAR(36) PRIMARY KEY, community_id CHAR(36) NOT NULL, author_id CHAR(36) NOT NULL, parent_id CHAR(36) NULL, body TEXT NOT NULL,
   moderation VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (moderation IN ('pending','approved','removed')),
   KEY ix_post_comm (community_id, created_at), CONSTRAINT fk_post_comm FOREIGN KEY (community_id) REFERENCES en_communities(id));
-CREATE TABLE en_mentorships (id UUID PRIMARY KEY, mentor_id UUID NOT NULL, mentee_id UUID NOT NULL, goals TEXT NULL,
+CREATE TABLE en_mentorships (id CHAR(36) PRIMARY KEY, mentor_id CHAR(36) NOT NULL, mentee_id CHAR(36) NOT NULL, goals TEXT NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('proposed','active','completed','ended')), started_on DATE NULL, ended_on DATE NULL);
-CREATE TABLE en_job_posts (id UUID PRIMARY KEY, org_id UUID NOT NULL, title VARCHAR(160) NOT NULL, description TEXT NOT NULL,
+CREATE TABLE en_job_posts (id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, title VARCHAR(160) NOT NULL, description TEXT NOT NULL,
   location VARCHAR(120) NULL, required_credentials JSON NOT NULL DEFAULT '[]', status VARCHAR(10) NOT NULL DEFAULT 'open', closes_on DATE NULL);
 
 CREATE TABLE en_tutors (                               -- Ed-Connect marketplace (phase 4)
-  educator_id UUID PRIMARY KEY, subjects JSON NOT NULL, levels JSON NOT NULL, rate_minor BIGINT NOT NULL, currency CHAR(3) NOT NULL,
-  safeguarding_credential_id UUID NOT NULL,             -- must hold a valid safeguarding certificate
+  educator_id CHAR(36) PRIMARY KEY, subjects JSON NOT NULL, levels JSON NOT NULL, rate_minor BIGINT NOT NULL, currency CHAR(3) NOT NULL,
+  safeguarding_credential_id CHAR(36) NOT NULL,             -- must hold a valid safeguarding certificate
   background_check_status VARCHAR(8) NOT NULL CHECK (background_check_status IN ('pending','cleared','failed','expired')),
   listed BOOLEAN NOT NULL DEFAULT FALSE
 );
 CREATE TABLE en_bookings (
-  id UUID PRIMARY KEY, tutor_id UUID NOT NULL, guardian_user_id UUID NOT NULL, learner_id UUID NOT NULL, org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, tutor_id CHAR(36) NOT NULL, guardian_user_id CHAR(36) NOT NULL, learner_id CHAR(36) NOT NULL, org_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL, duration_min SMALLINT NOT NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('requested','confirmed','completed','cancelled','disputed')),
-  recording_consent BOOLEAN NOT NULL, guardian_present BOOLEAN NOT NULL DEFAULT FALSE, payment_id UUID NULL, payout_id UUID NULL,
+  recording_consent BOOLEAN NOT NULL, guardian_present BOOLEAN NOT NULL DEFAULT FALSE, payment_id CHAR(36) NULL, payout_id CHAR(36) NULL,
   CONSTRAINT fk_bk_tutor FOREIGN KEY (tutor_id) REFERENCES en_tutors(educator_id)
 );
 
 CREATE TABLE en_lesson_plans (
-  id UUID PRIMARY KEY, educator_id UUID NOT NULL, org_id UUID NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL,
-  subject VARCHAR(20) NULL, topic VARCHAR(200) NULL, body JSON NOT NULL, ai_assisted BOOLEAN NOT NULL DEFAULT FALSE, source_resource_id UUID NULL
+  id CHAR(36) PRIMARY KEY, educator_id CHAR(36) NOT NULL, org_id CHAR(36) NULL, framework_code VARCHAR(20) NULL, class_level VARCHAR(12) NULL,
+  subject VARCHAR(20) NULL, topic VARCHAR(200) NULL, body JSON NOT NULL, ai_assisted BOOLEAN NOT NULL DEFAULT FALSE, source_resource_id CHAR(36) NULL
 );
 CREATE TABLE en_report_comments (
-  id UUID PRIMARY KEY, educator_id UUID NOT NULL, org_id UUID NOT NULL, class_id UUID NOT NULL, learner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY, educator_id CHAR(36) NOT NULL, org_id CHAR(36) NOT NULL, class_id CHAR(36) NOT NULL, learner_id CHAR(36) NOT NULL,
   term VARCHAR(12) NOT NULL, draft TEXT NULL, final_text TEXT NULL, ai_assisted BOOLEAN NOT NULL DEFAULT FALSE, approved_at DATETIME(3) NULL,
   UNIQUE KEY uq_rc (class_id, learner_id, term)
 );
-CREATE TABLE en_time_saved_log (id UUID PRIMARY KEY, educator_id UUID NOT NULL, tool VARCHAR(30) NOT NULL, minutes_saved INT NOT NULL, occurred_on DATE NOT NULL);
+CREATE TABLE en_time_saved_log (id CHAR(36) PRIMARY KEY, educator_id CHAR(36) NOT NULL, tool VARCHAR(30) NOT NULL, minutes_saved INT NOT NULL, occurred_on DATE NOT NULL);
 ```
 
 ### 5.12 Gamification and classroom (`gm_`, `cls_`)
 
 ```sql
 CREATE TABLE gm_xp_ledger (                            -- append-only; balances are SUMs cached in Redis
-  id UUID PRIMARY KEY, org_id UUID NOT NULL, learner_id UUID NOT NULL, amount INT NOT NULL, reason VARCHAR(40) NOT NULL,
-  source_event_id UUID NOT NULL UNIQUE,                 -- idempotency: one award per event
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, learner_id CHAR(36) NOT NULL, amount INT NOT NULL, reason VARCHAR(40) NOT NULL,
+  source_event_id CHAR(36) NOT NULL UNIQUE,                 -- idempotency: one award per event
   KEY ix_xp_learner (learner_id, created_at)
 );
-CREATE TABLE gm_streaks (learner_id UUID PRIMARY KEY, current_days INT NOT NULL DEFAULT 0, longest_days INT NOT NULL DEFAULT 0,
+CREATE TABLE gm_streaks (learner_id CHAR(36) PRIMARY KEY, current_days INT NOT NULL DEFAULT 0, longest_days INT NOT NULL DEFAULT 0,
   last_active_on DATE NULL, freezes_left TINYINT NOT NULL DEFAULT 2);
 
-CREATE TABLE cls_classes (id UUID PRIMARY KEY, org_id UUID NOT NULL, name VARCHAR(80) NOT NULL, class_level VARCHAR(12) NULL,
+CREATE TABLE cls_classes (id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, name VARCHAR(80) NOT NULL, class_level VARCHAR(12) NULL,
   academic_year VARCHAR(9) NULL, KEY ix_cls_org (org_id));
-CREATE TABLE cls_class_members (class_id UUID NOT NULL, member_type VARCHAR(8) NOT NULL CHECK (member_type IN ('teacher','learner')),
-  member_id UUID NOT NULL, guardian_approved BOOLEAN NOT NULL DEFAULT FALSE, PRIMARY KEY (class_id, member_type, member_id),
+CREATE TABLE cls_class_members (class_id CHAR(36) NOT NULL, member_type VARCHAR(8) NOT NULL CHECK (member_type IN ('teacher','learner')),
+  member_id CHAR(36) NOT NULL, guardian_approved BOOLEAN NOT NULL DEFAULT FALSE, PRIMARY KEY (class_id, member_type, member_id),
   KEY ix_cm_member (member_id), CONSTRAINT fk_cm_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE);
-CREATE TABLE cls_assignments (id UUID PRIMARY KEY, org_id UUID NOT NULL, class_id UUID NOT NULL,
+CREATE TABLE cls_assignments (id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL, class_id CHAR(36) NOT NULL,
   module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet')),
-  ref_id UUID NOT NULL, opens_at DATETIME(3) NOT NULL, due_at DATETIME(3) NULL, created_by UUID NOT NULL,
+  ref_id CHAR(36) NOT NULL, opens_at DATETIME(3) NOT NULL, due_at DATETIME(3) NULL, created_by CHAR(36) NOT NULL,
   CONSTRAINT fk_as_class FOREIGN KEY (class_id) REFERENCES cls_classes(id));
 ```
 
@@ -1039,18 +1040,18 @@ CREATE TABLE cls_assignments (id UUID PRIMARY KEY, org_id UUID NOT NULL, class_i
 
 ```sql
 CREATE TABLE ai_conversations (
-  id UUID PRIMARY KEY, org_id UUID NOT NULL,
-  subject_pseudo_id UUID NOT NULL,                      -- pseudonymous; never the learner_id
+  id CHAR(36) PRIMARY KEY, org_id CHAR(36) NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,                      -- pseudonymous; never the learner_id
   feature VARCHAR(24) NOT NULL,                         -- tutor, hint, code_feedback, essay_feedback, ednet_lesson_plan
   context_ref JSON NULL, model_deployment VARCHAR(60) NOT NULL
 );
 CREATE TABLE ai_usage (
-  id UUID NOT NULL, created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL, created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), org_id CHAR(36) NOT NULL,
   feature VARCHAR(24) NOT NULL, model_deployment VARCHAR(60) NOT NULL,
   prompt_tokens INT NOT NULL, completion_tokens INT NOT NULL, gpu_ms INT NULL, cached BOOLEAN NOT NULL DEFAULT FALSE,
   PRIMARY KEY (id, created_at), KEY ix_aiu_org (org_id, created_at)
 ) PARTITION BY RANGE COLUMNS (created_at) (PARTITION p2027_01 VALUES LESS THAN ('2027-02-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
-CREATE TABLE ai_safety_events (id UUID PRIMARY KEY, conversation_id UUID NOT NULL, stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
+CREATE TABLE ai_safety_events (id CHAR(36) PRIMARY KEY, conversation_id CHAR(36) NOT NULL, stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
   category VARCHAR(30) NOT NULL, action VARCHAR(10) NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated')));
 ```
 
@@ -1058,15 +1059,15 @@ CREATE TABLE ai_safety_events (id UUID PRIMARY KEY, conversation_id UUID NOT NUL
 
 ```sql
 CREATE TABLE sys_outbox (
-  id UUID PRIMARY KEY, aggregate_type VARCHAR(40) NOT NULL, aggregate_id UUID NOT NULL,
-  event_type VARCHAR(60) NOT NULL, event_version TINYINT NOT NULL DEFAULT 1, payload JSON NOT NULL, org_id UUID NULL,
+  id CHAR(36) PRIMARY KEY, aggregate_type VARCHAR(40) NOT NULL, aggregate_id CHAR(36) NOT NULL,
+  event_type VARCHAR(60) NOT NULL, event_version TINYINT NOT NULL DEFAULT 1, payload JSON NOT NULL, org_id CHAR(36) NULL,
   occurred_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), published_at DATETIME(3) NULL,
   is_pending TINYINT AS (IF(published_at IS NULL, 1, NULL)) VIRTUAL,
   KEY ix_outbox_pending (is_pending, occurred_at)
 );
-CREATE TABLE sys_inbox_dedup (consumer VARCHAR(60) NOT NULL, event_id UUID NOT NULL,
+CREATE TABLE sys_inbox_dedup (consumer VARCHAR(60) NOT NULL, event_id CHAR(36) NOT NULL,
   processed_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3), PRIMARY KEY (consumer, event_id));
-CREATE TABLE sys_idempotency_keys (principal_id UUID NOT NULL, idem_key VARCHAR(80) NOT NULL, request_hash BINARY(32) NOT NULL,
+CREATE TABLE sys_idempotency_keys (principal_id CHAR(36) NOT NULL, idem_key VARCHAR(80) NOT NULL, request_hash BINARY(32) NOT NULL,
   response_status SMALLINT NULL, response_body JSON NULL, expires_at DATETIME(3) NOT NULL, PRIMARY KEY (principal_id, idem_key));
 CREATE TABLE sys_feature_switches (code VARCHAR(60) PRIMARY KEY, enabled BOOLEAN NOT NULL DEFAULT FALSE,
   depends_on JSON NOT NULL DEFAULT '[]', early_access_org_ids JSON NOT NULL DEFAULT '[]');
@@ -1074,10 +1075,10 @@ CREATE TABLE sys_migrations (version VARCHAR(10) PRIMARY KEY, name VARCHAR(120) 
   applied_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3));
 
 CREATE TABLE aud_audit_log (
-  id UUID NOT NULL, at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  actor_type VARCHAR(8) NOT NULL, actor_id UUID NULL, org_id UUID NULL,
+  id CHAR(36) NOT NULL, at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  actor_type VARCHAR(8) NOT NULL, actor_id CHAR(36) NULL, org_id CHAR(36) NULL,
   action VARCHAR(60) NOT NULL,                          -- consent.revoke, learner.export, admin.refund
-  target_type VARCHAR(30) NULL, target_id UUID NULL, ip_hash BINARY(32) NULL, details JSON NULL,
+  target_type VARCHAR(30) NULL, target_id CHAR(36) NULL, ip_hash BINARY(32) NULL, details JSON NULL,
   PRIMARY KEY (id, at), KEY ix_aud_target (target_type, target_id)
 ) PARTITION BY RANGE COLUMNS (at) (PARTITION p2027 VALUES LESS THAN ('2028-01-01'), PARTITION pmax VALUES LESS THAN (MAXVALUE));
 -- The app's DB user has INSERT and SELECT only on aud_audit_log (no UPDATE/DELETE).
@@ -1101,7 +1102,7 @@ CREATE TABLE IF NOT EXISTS rs_categories (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_items (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   slug VARCHAR(100) NOT NULL,
   category_code VARCHAR(30) NOT NULL,
   ownership VARCHAR(10) NOT NULL CHECK (ownership IN ('own','affiliate')),
@@ -1119,10 +1120,10 @@ CREATE TABLE IF NOT EXISTS rs_items (
   included_in_tier VARCHAR(8) NULL CHECK (included_in_tier IN ('free','pro','elite','genius')),
   price_minor BIGINT NULL,
   currency CHAR(3) NULL,
-  affiliate_partner_id UUID NULL,
+  affiliate_partner_id CHAR(36) NULL,
   affiliate_url VARCHAR(500) NULL,
   licence VARCHAR(60) NOT NULL DEFAULT 'iqskool',
-  safety_reviewed_by UUID NULL,
+  safety_reviewed_by CHAR(36) NULL,
   safety_reviewed_at DATETIME(3) NULL,
   privacy_reviewed_at DATETIME(3) NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','coming_soon','retired')),
@@ -1137,7 +1138,7 @@ CREATE TABLE IF NOT EXISTS rs_items (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_affiliate_partners (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   name VARCHAR(160) NOT NULL,
   programme VARCHAR(160) NOT NULL DEFAULT '',
   website VARCHAR(255) NULL,
@@ -1152,10 +1153,10 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_partners (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_affiliate_clicks (
-  id UUID PRIMARY KEY,
-  item_id UUID NOT NULL,
-  partner_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  item_id CHAR(36) NOT NULL,
+  partner_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   click_token CHAR(32) NOT NULL,
   ip_hash BINARY(32) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1164,8 +1165,8 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_clicks (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
-  id UUID PRIMARY KEY,
-  partner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  partner_id CHAR(36) NOT NULL,
   click_token CHAR(32) NULL,
   partner_ref VARCHAR(120) NOT NULL,
   sale_minor BIGINT NOT NULL,
@@ -1179,13 +1180,13 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_library_items (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NULL,
-  user_id UUID NULL,
-  item_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
+  user_id CHAR(36) NULL,
+  item_id CHAR(36) NOT NULL,
   source VARCHAR(16) NOT NULL CHECK (source IN ('plan','purchase','school','free','guardian_approved')),
-  granted_by UUID NULL,
+  granted_by CHAR(36) NULL,
   granted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   expires_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1197,10 +1198,10 @@ CREATE TABLE IF NOT EXISTS rs_library_items (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_licence_keys (
-  id UUID PRIMARY KEY,
-  item_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  item_id CHAR(36) NOT NULL,
   key_enc VARBINARY(512) NOT NULL,
-  library_item_id UUID NULL,
+  library_item_id CHAR(36) NULL,
   assigned_at DATETIME(3) NULL,
   expires_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1210,9 +1211,9 @@ CREATE TABLE IF NOT EXISTS rs_licence_keys (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE TABLE IF NOT EXISTS rs_reading_progress (
-  learner_id UUID NOT NULL,
-  item_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  item_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   position VARCHAR(120) NOT NULL DEFAULT '',
   percent TINYINT NOT NULL DEFAULT 0,
   minutes_read INT NOT NULL DEFAULT 0,
@@ -1292,8 +1293,8 @@ Analytics starts inside MariaDB and is served from a **replica**, so reporting n
 
 ```sql
 CREATE TABLE an_learning_events (                      -- xAPI-style statements
-  id UUID NOT NULL, event_time DATETIME(3) NOT NULL, org_id UUID NOT NULL,
-  subject_pseudo_id UUID NOT NULL,                      -- pseudonymous; no names or emails
+  id CHAR(36) NOT NULL, event_time DATETIME(3) NOT NULL, org_id CHAR(36) NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,                      -- pseudonymous; no names or emails
   band VARCHAR(8) NOT NULL, country CHAR(2) NOT NULL,
   module VARCHAR(10) NOT NULL,                          -- studymate, techkids, examprep, olympiad, mindgames, ednet
   verb VARCHAR(20) NOT NULL,                            -- attempted, completed, mastered, played, won
@@ -1314,9 +1315,9 @@ A **separate MariaDB 11.8 instance** (`iqskool_ai`) on the AI subnet, using Mari
 
 ```sql
 CREATE TABLE rag_chunks (
-  id               UUID PRIMARY KEY,
+  id               CHAR(36) PRIMARY KEY,
   source_type      VARCHAR(16) NOT NULL,                -- lesson, item_solution, glossary, ednet_resource, help
-  source_id        UUID NOT NULL,
+  source_id        CHAR(36) NOT NULL,
   source_version   INT NOT NULL,
   framework_code   VARCHAR(20) NULL,
   band             VARCHAR(8) NOT NULL,
@@ -1370,7 +1371,7 @@ Every object key that belongs to a learner starts with `{orgId}/{learnerId}`, so
 - Plain SQL files in `database/migrations/` named `001_create_acc_users.sql`, `002_…`, applied in order by `scripts/db-migrate.php`, which records each file's checksum in `sys_migrations` and regenerates `schema.sql`, `install.sql` and `upgrade.sql`.
 - The AI database (`rag_chunks` with VECTOR embeddings, `rag_prompt_templates`, `rag_eval_runs`) has its own files in `database/migrations_ai/`, applied with `php scripts/db-migrate.php --ai` to `DB_AI_NAME` (default `iqskool_ai`, created if missing) with its own `sys_migrations`. It needs MariaDB 11.7 or later.
 - Status on 2 Dec 2026: 202 main migrations and 3 AI migrations written and applied; no placeholders remain. A fresh database migrates and seeds (reference and demo) with nothing skipped.
-- **Never edit an applied migration** (CI fails if a checksum changes). Fixes are new migrations.
+- **Never edit an applied migration** (CI fails if a checksum changes). Fixes are new migrations. The one exception is the December 2026 MySQL-compatibility rewrite (UUID → `CHAR(36)`, JSON defaults, named checks): `database/legacy-checksums.tsv` keeps the old checksums, and `db-migrate.php` accepts them, converts any native `UUID` columns to `CHAR(36)` (dropping and restoring the foreign keys around them), names the widened checks, and records the new checksums. Data is untouched.
 - **Expand → migrate → contract** for breaking changes: add the column, backfill in throttled batches from a PHP CLI job, switch reads, drop the old column one release later. Large `ALTER TABLE`s use `ALGORITHM=INSTANT` or `INPLACE, LOCK=NONE` where MariaDB supports it.
 - Seeds: `database/seeds/reference/*.sql` (subjects, exams, bands, price book) are separate from `database/seeds/demo/*.sql` (demo users per role), and demo seeds never run in production.
 

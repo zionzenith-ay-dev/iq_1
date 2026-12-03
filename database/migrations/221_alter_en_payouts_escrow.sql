@@ -9,9 +9,13 @@
 -- the payout provider (Paystack Transfers, Kuda or a bank file) and not yet confirmed; "failed" one the provider rejected.
 
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow')),
-  MODIFY status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','sending','paid','held','failed')),
+  MODIFY source_type VARCHAR(10) NOT NULL,
+  MODIFY status VARCHAR(10) NOT NULL DEFAULT 'pending',
   ADD COLUMN transfer_ref VARCHAR(60) NULL AFTER provider_ref,
-  ADD COLUMN approved_by UUID NULL AFTER transfer_ref,
+  ADD COLUMN approved_by CHAR(36) NULL AFTER transfer_ref,
   ADD COLUMN failure VARCHAR(255) NULL AFTER approved_by,
   ADD KEY ix_payout_transfer (transfer_ref);
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_status;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_status CHECK (status IN ('pending','approved','sending','paid','held','failed'));
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow'));

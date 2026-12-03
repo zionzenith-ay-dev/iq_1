@@ -6,14 +6,14 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for org_seat_allocations).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS org_seat_allocations (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  subscription_id UUID NOT NULL,
-  learner_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
   assigned_at DATETIME(3) NULL,
   released_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

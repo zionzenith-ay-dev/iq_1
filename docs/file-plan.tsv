@@ -251,6 +251,7 @@ content/techkids/web-design/course.json	content	1	1.3	TechKids course: web desig
 content/techkids/web3/README.md	content	3	3.2	TechKids course: Web3 (blockchain, smart contracts, dApps)
 content/techkids/web3/course.json	content	1	1.3	TechKids course: web3
 database/install.sql	sqlgen	0	0.4	Generated install script
+database/legacy-checksums.tsv	text	0	0.4	Checksums of migrations as first applied, before the CHAR(36) portability edit (accepted by db-migrate and the architecture check)
 database/migrations/001_create_sys_migrations.sql	migration	0	0.4	Create table sys_migrations
 database/migrations/002_create_sys_outbox.sql	migration	0	0.4	Create table sys_outbox
 database/migrations/003_create_sys_inbox_dedup.sql	migration	0	0.4	Create table sys_inbox_dedup
@@ -552,7 +553,7 @@ docs/devops-guide.md	doc	0	0.2	DevOps guide and roadmap (D23; merged 2026-11-19)
 docs/efficiency-and-qa.md	doc	0	0.8	Duplicates and overlaps to merge or rework; QA checks
 docs/etutor-payouts.md	doc	4	4.x	How eTutor educators are paid: prices, shares by tier and origin, bonus, KYC, worked examples
 docs/events/README.md	doc	0	0.3	Domain event payloads
-docs/hosting-guide.md	doc	0	0.2	Single-server and cPanel hosting (D22; merged 2026-11-19)
+docs/hosting-guide.md	doc	0	0.2	cPanel shared, cPanel/WHM VPS, Ubuntu VPS, AWS and Azure hosting (D22)
 docs/integrations.md	doc	3	3.5	Integrations (P20)
 docs/launch-checklist.md	doc	1	L.1	Launch checklist (D25)
 docs/local-setup.md	doc	0	0.2	Local setup and how to test

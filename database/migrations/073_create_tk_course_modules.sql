@@ -9,8 +9,8 @@
 -- and whether it is a free taster, so catalogue pages, certificates and school reports can join on modules.
 
 CREATE TABLE IF NOT EXISTS tk_course_modules (
-id UUID NOT NULL PRIMARY KEY,
-  course_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  course_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   title VARCHAR(160) NOT NULL,
   minutes SMALLINT NOT NULL DEFAULT 30,

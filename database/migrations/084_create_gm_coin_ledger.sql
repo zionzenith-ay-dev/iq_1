@@ -9,9 +9,9 @@
 -- Insert-only ledger; the balance is the sum. One award per source event.
 
 CREATE TABLE IF NOT EXISTS gm_coin_ledger (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   amount INT NOT NULL,
   reason VARCHAR(40) NOT NULL,
   source_ref VARCHAR(80) NOT NULL,

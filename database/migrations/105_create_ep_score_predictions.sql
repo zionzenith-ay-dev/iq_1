@@ -9,9 +9,9 @@
 -- three, newest weighted most). Shown on the mock report as a band, never as a promise.
 
 CREATE TABLE IF NOT EXISTS ep_score_predictions (
-learner_id UUID NOT NULL,
+learner_id CHAR(36) NOT NULL,
   exam_code VARCHAR(30) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   predicted_pct TINYINT UNSIGNED NOT NULL,
   band VARCHAR(10) NOT NULL CHECK (band IN ('ready','nearly','not_yet')),
   sittings TINYINT UNSIGNED NOT NULL,

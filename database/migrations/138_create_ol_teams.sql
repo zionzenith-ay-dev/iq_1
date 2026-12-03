@@ -9,11 +9,11 @@
 -- (ol_registrations.team_id). Team scores are the sum of members' scores.
 
 CREATE TABLE IF NOT EXISTS ol_teams (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  school_org_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  school_org_id CHAR(36) NOT NULL,
   name VARCHAR(80) NOT NULL,
-  coach_user_id UUID NOT NULL,
+  coach_user_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_team_name (contest_id, school_org_id, name),
   KEY ix_team_school (school_org_id),

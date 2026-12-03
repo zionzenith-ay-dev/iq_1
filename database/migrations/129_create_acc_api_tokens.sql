@@ -10,9 +10,9 @@
 -- learners. Table design: docs/DATABASE.md §5.1 (acc_api_tokens) · docs/API.md §3 (adds name and created_at).
 
 CREATE TABLE IF NOT EXISTS acc_api_tokens (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   owner_type VARCHAR(10) NOT NULL CHECK (owner_type IN ('user','org','partner')),
-  owner_id UUID NOT NULL,
+  owner_id CHAR(36) NOT NULL,
   name VARCHAR(60) NOT NULL,
   prefix CHAR(8) NOT NULL,
   token_hash BINARY(32) NOT NULL,

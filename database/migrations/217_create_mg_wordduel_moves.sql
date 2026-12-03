@@ -9,7 +9,7 @@
 -- it went and the points it scored. ply numbers turns from 1 in play order.
 
 CREATE TABLE IF NOT EXISTS mg_wordduel_moves (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   ply SMALLINT NOT NULL,
   who VARCHAR(3) NOT NULL CHECK (who IN ('me','cpu')),
   kind VARCHAR(5) NOT NULL CHECK (kind IN ('play','swap','pass')),

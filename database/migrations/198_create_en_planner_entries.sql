@@ -9,13 +9,13 @@
 -- a short note. The week view and the timetable read this.
 
 CREATE TABLE IF NOT EXISTS en_planner_entries (
-  id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
   lesson_date DATE NOT NULL,
   period TINYINT UNSIGNED NOT NULL,
-  class_id UUID NULL,
+  class_id CHAR(36) NULL,
   subject VARCHAR(60) NOT NULL,
-  lesson_plan_id UUID NULL,
+  lesson_plan_id CHAR(36) NULL,
   note VARCHAR(300) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

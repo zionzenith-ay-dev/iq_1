@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for cns_policy_versions).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS cns_policy_versions (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   policy VARCHAR(30) NOT NULL,
   version VARCHAR(20) NOT NULL,
   jurisdiction VARCHAR(8) NOT NULL,

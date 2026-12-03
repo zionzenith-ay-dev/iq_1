@@ -10,7 +10,7 @@
 -- Assets are reviewed like content: only "approved" assets can appear on a published lesson.
 
 CREATE TABLE IF NOT EXISTS cnt_media_assets (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   storage_key VARCHAR(255) NOT NULL,
   kind VARCHAR(8) NOT NULL CHECK (kind IN ('image','audio','video','file')),
   mime VARCHAR(80) NOT NULL,
@@ -23,7 +23,7 @@ id UUID NOT NULL PRIMARY KEY,
   licence VARCHAR(60) NOT NULL DEFAULT 'iqskool-owned',
   sha256 BINARY(32) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'review' CHECK (status IN ('review','approved','rejected')),
-  uploaded_by UUID NOT NULL,
+  uploaded_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_ma_key (storage_key),
   KEY ix_ma_sha (sha256),

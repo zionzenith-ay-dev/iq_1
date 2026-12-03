@@ -10,8 +10,8 @@
 -- to the family (a refund request for finance to approve). A family can dispute a waiting release; finance resolves it.
 
 CREATE TABLE IF NOT EXISTS bil_escrow_entries (
-  id UUID NOT NULL,
-  hold_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  hold_id CHAR(36) NOT NULL,
   kind VARCHAR(8) NOT NULL CHECK (kind IN ('release','refund')),
   ref_type VARCHAR(16) NOT NULL,
   ref_id VARCHAR(40) NOT NULL,
@@ -22,12 +22,12 @@ CREATE TABLE IF NOT EXISTS bil_escrow_entries (
   status VARCHAR(10) NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting','disputed','released','refunded','cancelled')),
   release_after DATETIME(3) NOT NULL,
   dispute_reason VARCHAR(500) NULL,
-  disputed_by UUID NULL,
+  disputed_by CHAR(36) NULL,
   disputed_at DATETIME(3) NULL,
-  resolved_by UUID NULL,
+  resolved_by CHAR(36) NULL,
   resolution VARCHAR(500) NULL,
-  payout_id UUID NULL,
-  refund_id UUID NULL,
+  payout_id CHAR(36) NULL,
+  refund_id CHAR(36) NULL,
   done_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

@@ -9,9 +9,9 @@
 -- for within the referral window earn the educator a referral share (config payments.etutor_referral_bps).
 
 CREATE TABLE IF NOT EXISTS en_etutor_referrals (
-  user_id UUID NOT NULL,
-  link_id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
+  link_id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (user_id),
   KEY ix_etr_educator (educator_user_id),

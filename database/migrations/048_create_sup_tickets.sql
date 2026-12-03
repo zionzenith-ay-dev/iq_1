@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for sup_tickets).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS sup_tickets (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('contact','school_demo','support','billing','privacy')),
   status VARCHAR(10) NOT NULL DEFAULT 'new' CHECK (status IN ('new','open','pending','closed')),
   name VARCHAR(120) NOT NULL,
@@ -21,8 +21,8 @@ CREATE TABLE IF NOT EXISTS sup_tickets (
   learners_count INT NULL,
   subject VARCHAR(160) NOT NULL,
   message TEXT NOT NULL,
-  user_id UUID NULL,
-  assigned_to UUID NULL,
+  user_id CHAR(36) NULL,
+  assigned_to CHAR(36) NULL,
   request_id VARCHAR(40) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

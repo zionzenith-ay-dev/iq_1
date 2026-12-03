@@ -10,5 +10,5 @@
 -- it twice. cancel_at_period_end = 1 means the buyer switched reminders off for that period.
 
 ALTER TABLE bil_subscriptions
-  ADD COLUMN IF NOT EXISTS reminded_14_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS reminded_3_at DATETIME(3) NULL;
+  ADD COLUMN reminded_14_at DATETIME(3) NULL,
+  ADD COLUMN reminded_3_at DATETIME(3) NULL;

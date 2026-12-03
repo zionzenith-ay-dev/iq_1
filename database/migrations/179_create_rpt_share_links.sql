@@ -8,13 +8,13 @@
 -- Spec:    docs/safeguarding-and-child-safety.md · docs/ARCHITECTURE.md §8 (reports)
 
 CREATE TABLE IF NOT EXISTS rpt_share_links (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   report_type VARCHAR(12) NOT NULL CHECK (report_type IN ('study','mindgames','olympiad')),
   period_days SMALLINT NOT NULL DEFAULT 30,
   token_hash BINARY(32) NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   audience_note VARCHAR(120) NULL,
   expires_at DATETIME(3) NOT NULL,
   revoked_at DATETIME(3) NULL,

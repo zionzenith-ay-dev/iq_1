@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS en_etutor_prices (
   label VARCHAR(80) NOT NULL,
   monthly_price_minor BIGINT NOT NULL CHECK (monthly_price_minor >= 0),
   sort SMALLINT NOT NULL DEFAULT 0,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (code)

@@ -6,12 +6,12 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for org_memberships).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS org_memberships (
-  org_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(16) NOT NULL CHECK (role IN ('owner','guardian','teacher','school_admin','appraiser','tutor')),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','invited','removed')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

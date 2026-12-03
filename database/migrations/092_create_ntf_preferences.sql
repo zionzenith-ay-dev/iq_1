@@ -10,7 +10,7 @@
 -- Table design: docs/DATABASE.md §5.14 (notifications are listed in the module table, §4).
 
 CREATE TABLE IF NOT EXISTS ntf_preferences (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('email','sms','whatsapp','in_app')),
   enabled BOOLEAN NOT NULL,

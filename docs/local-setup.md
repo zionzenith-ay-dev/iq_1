@@ -155,7 +155,7 @@ Emails (verification, password reset, guardian approval) appear in Mailpit at ht
 
 Use this when you want IQSkool running straight on your own computer. Steps 1–2 are the same for every web server; then pick **one** of B1 (Nginx + PHP-FPM), B2 (XAMPP or any Apache) or B3 (PHP built-in server, quickest). All three serve the same clean URLs (`/pricing` → `pricing.php`, `/studymate` → `studymate/index.php`), hide partials (`_*.php`) and hidden files (`.env`), and use `public/errors/404.php`.
 
-**You need:** PHP 8.3 with `pdo_mysql`, `mbstring`, `sodium`, `curl`, `openssl` (`intl` and `redis` optional), **MariaDB 11.8** (10.7 is the oldest that works: the schema uses the `UUID` column type), and Git.
+**You need:** PHP 8.3 with `pdo_mysql`, `mbstring`, `sodium`, `curl`, `openssl` (`intl` and `redis` optional), **MariaDB 11.8** (any MariaDB from 10.4, including XAMPP's, or MySQL 8.0.19+ also works), and Git.
 
 | | B1 Nginx + PHP-FPM | B2 XAMPP / Apache | B3 Built-in server |
 |---|---|---|---|
@@ -173,13 +173,9 @@ CREATE USER 'iqskool'@'localhost' IDENTIFIED BY 'iqskool';
 GRANT ALL ON iqskool.* TO 'iqskool'@'localhost';
 ```
 
-### To avoid UUID error on maria 10.4/10.6, 
-SELECT VERSION();
+### Older MariaDB or MySQL
 
-    (Get-Content install.sql) -replace '\bUUID\b', 'CHAR(36)' | Set-Content install.sql
-    
-    (Get-Content schema.sql) -replace '\bUUID\b', 'CHAR(36)' | Set-Content schema.sql
-    
+No changes needed. IDs are `CHAR(36)` columns (not MariaDB's `UUID` type), so the migrations, `install.sql` and the seeds run as they are on MariaDB 10.4+ (XAMPP) and MySQL 8.0.19+. Don't edit `install.sql` or `schema.sql` by hand. A database created before this change is converted the next time you run `php scripts/db-migrate.php`: native `UUID` columns become `CHAR(36)`, and the data is kept.
 
 ### Step 2 — settings and data
 
@@ -233,7 +229,7 @@ IQSkool ships `public/.htaccess` with the URL rules, so Apache only needs **mod_
 
 1. **PHP version.** IQSkool targets PHP 8.3. Check yours with `C:\xampp\php\php.exe -v` (Windows) or `/Applications/XAMPP/bin/php -v` (macOS). Many XAMPP downloads ship PHP 8.2: the site uses no PHP 8.3-only functions so it should run, but that hasn't been tested, and `composer install` needs `--ignore-platform-req=php`. Prefer a PHP 8.3 build where you can.
 2. **PHP extensions.** In `xampp/php/php.ini` make sure these lines have no leading `;`: `extension=pdo_mysql`, `extension=mbstring`, `extension=curl`, `extension=openssl`, `extension=sodium`, `extension=intl`. Restart Apache after changes.
-3. **Database — don't use XAMPP's MySQL/MariaDB.** XAMPP bundles MariaDB 10.4, which can't create IQSkool's tables (the `UUID` type needs 10.7+). Install [MariaDB 11.8](https://mariadb.org/download/) separately, or run just the database in Docker: `docker run -d --name iqskool-db -p 3307:3306 -e MARIADB_ROOT_PASSWORD=root -e MARIADB_DATABASE=iqskool -e MARIADB_USER=iqskool -e MARIADB_PASSWORD=iqskool mariadb:11.8` with `DB_PORT=3307` in `.env`. Leave XAMPP's MySQL stopped (or on a different port) so the two don't clash on 3306.
+3. **Database.** XAMPP's bundled MariaDB 10.4 works: start MySQL in the XAMPP control panel and create the database and user as in step 1 (phpMyAdmin → SQL works too). For the closest match to production you can instead run MariaDB 11.8 in Docker: `docker run -d --name iqskool-db -p 3307:3306 -e MARIADB_ROOT_PASSWORD=root -e MARIADB_DATABASE=iqskool -e MARIADB_USER=iqskool -e MARIADB_PASSWORD=iqskool mariadb:11.8` with `DB_PORT=3307` in `.env`, and leave XAMPP's MySQL stopped so the two don't clash on 3306.
 4. **Put the code in place.** Clone into `C:\xampp\htdocs\iqskool` (Windows) or `/Applications/XAMPP/xamppfiles/htdocs/iqskool` (macOS). Run steps 1–2 above with XAMPP's PHP, e.g. `C:\xampp\php\php.exe scripts\db-migrate.php`.
 5. **Virtual host.** IQSkool's links start at `/`, so it must be served from the root of a host, not from `http://localhost/iqskool/public/`. Open `xampp/apache/conf/httpd.conf` and check these lines have no leading `#`:
 
@@ -289,7 +285,8 @@ php scripts/auth-smoke.php http://localhost:8080
 | You see PHP source code in the browser | PHP isn't connected: on Nginx check `fastcgi_pass` matches your PHP-FPM socket/port; on Apache check PHP is loaded (XAMPP does this) |
 | "Forbidden … set the document root to the public/ folder" | The document root points at the repository folder; point it at `public/` |
 | 502 Bad Gateway (Nginx) | PHP-FPM isn't running: `sudo systemctl start php8.3-fpm` (macOS: `brew services start php@8.3`) |
-| Migration fails on `UUID` | MariaDB is older than 10.7 (XAMPP's bundled one) — use MariaDB 11.8, B2 step 3 |
+| Migration fails on `UUID`, or "Incorrect uuid value" | You have an old copy of the code or a hand-edited `install.sql`: pull the latest code (IDs are `CHAR(36)`), restore `install.sql`, and run `php scripts/db-migrate.php` |
+| "EDITED after apply" on migrate | A migration file was changed by hand: restore it with `git checkout -- database/migrations` |
 | "could not find driver" | `pdo_mysql` is off in `php.ini` |
 | Sign-in works but you're signed out on the next page | `storage/` isn't writable by the web server, or `APP_URL` doesn't match the address in the browser |
 

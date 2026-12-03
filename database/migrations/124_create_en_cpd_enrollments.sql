@@ -6,16 +6,16 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for en_cpd_enrollments).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS en_cpd_enrollments (
-  educator_id UUID NOT NULL,
-  course_id UUID NOT NULL,
-  org_id UUID NULL,
-  cohort_id UUID NULL,
+  educator_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
+  cohort_id CHAR(36) NULL,
   progress_pct FLOAT NOT NULL DEFAULT 0,
-  completed_modules JSON NOT NULL DEFAULT '{}',
+  completed_modules JSON NOT NULL DEFAULT ('{}'),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed','withdrawn')),
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

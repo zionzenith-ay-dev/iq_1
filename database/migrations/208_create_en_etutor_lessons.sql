@@ -10,9 +10,9 @@
 -- cancelled with a reason. Times are stored in UTC.
 
 CREATE TABLE IF NOT EXISTS en_etutor_lessons (
-  id UUID NOT NULL,
-  offer_id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  offer_id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL,
   topic VARCHAR(160) NOT NULL,

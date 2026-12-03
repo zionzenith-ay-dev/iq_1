@@ -116,7 +116,7 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [content-guide.md](./content-guide.md#build-map) | 14 | 9 | 1 | 4 | 64% |
 | [deployment.md](./deployment.md#build-map) | 18 | 11 | 1 | 6 | 61% |
 | [devops-guide.md](./devops-guide.md#build-map) | 10 | 2 | 2 | 6 | 20% |
-| [hosting-guide.md](./hosting-guide.md#build-map) | 5 | 3 | 0 | 2 | 60% |
+| [hosting-guide.md](./hosting-guide.md#build-map) | 8 | 6 | 1 | 1 | 75% |
 | [local-setup.md](./local-setup.md#build-map) | 5 | 5 | 0 | 0 | 100% |
 | [observability.md](./observability.md#build-map) | 12 | 5 | 3 | 4 | 42% |
 | [privacy-engineering.md](./privacy-engineering.md#build-map) | 11 | 5 | 4 | 2 | 45% |
@@ -126,5 +126,5 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [roles.md](./roles.md#build-map) | 15 | 10 | 2 | 3 | 67% |
 | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 14 | 3 | 2 | 74% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **273** | **153** | **51** | **69** | **56%** |
+| **All spec docs** | **276** | **156** | **52** | **68** | **57%** |
 

@@ -10,10 +10,10 @@
 -- the learner id, or '' for a family plan's header line.
 
 CREATE TABLE IF NOT EXISTS en_etutor_referral_credits (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   learner_key VARCHAR(36) NOT NULL,
   product VARCHAR(6) NOT NULL CHECK (product IN ('plan','addon')),
-  educator_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   months_credited TINYINT NOT NULL DEFAULT 0,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

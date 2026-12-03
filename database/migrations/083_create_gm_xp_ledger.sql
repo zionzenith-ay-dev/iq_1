@@ -10,12 +10,12 @@
 -- Table design: docs/DATABASE.md §5.12.
 
 CREATE TABLE IF NOT EXISTS gm_xp_ledger (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   amount INT NOT NULL,
   reason VARCHAR(40) NOT NULL,
-  source_event_id UUID NOT NULL,
+  source_event_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_xp_event (source_event_id),
   KEY ix_xp_learner (learner_id, created_at),

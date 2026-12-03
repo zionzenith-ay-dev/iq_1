@@ -11,11 +11,11 @@
 -- Table design: docs/DATABASE.md §5.6.
 
 CREATE TABLE IF NOT EXISTS sm_attempts (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  session_id UUID NULL,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  session_id CHAR(36) NULL,
   item_ref VARCHAR(140) NOT NULL,
   context VARCHAR(12) NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
   given TINYINT NULL,

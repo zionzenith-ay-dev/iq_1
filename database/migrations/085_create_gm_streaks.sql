@@ -9,7 +9,7 @@
 -- streak freezes left), updated by the nightly analytics job so home pages don't scan events.
 
 CREATE TABLE IF NOT EXISTS gm_streaks (
-learner_id UUID NOT NULL PRIMARY KEY,
+learner_id CHAR(36) NOT NULL PRIMARY KEY,
   current_days INT NOT NULL DEFAULT 0,
   longest_days INT NOT NULL DEFAULT 0,
   last_active_on DATE NULL,

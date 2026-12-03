@@ -10,7 +10,7 @@
 -- realtime server (mg_tournament_pairings). Deviation from DATABASE.md: kind and seed columns added.
 
 CREATE TABLE IF NOT EXISTS mg_tournaments (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   code VARCHAR(40) NOT NULL,
   title VARCHAR(160) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('qmaths_sprint','chess_arena')),

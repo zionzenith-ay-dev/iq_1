@@ -9,9 +9,9 @@
 -- 2 and 12 hours); after 6 attempts the delivery fails. Delivered rows are kept 30 days (scripts/retention-cleanup.php).
 
 CREATE TABLE IF NOT EXISTS sys_webhook_deliveries (
-  id UUID NOT NULL PRIMARY KEY,
-  subscription_id UUID NOT NULL,
-  event_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  subscription_id CHAR(36) NOT NULL,
+  event_id CHAR(36) NOT NULL,
   event_type VARCHAR(60) NOT NULL,
   payload JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','delivered','failed')),

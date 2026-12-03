@@ -6,19 +6,19 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for rs_items).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS rs_items (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   slug VARCHAR(100) NOT NULL,
   category_code VARCHAR(30) NOT NULL,
   ownership VARCHAR(10) NOT NULL CHECK (ownership IN ('own','affiliate')),
   title VARCHAR(200) NOT NULL,
   summary VARCHAR(600) NOT NULL DEFAULT '',
   creator VARCHAR(160) NULL,
-  levels JSON NOT NULL DEFAULT '[]',
-  subjects JSON NOT NULL DEFAULT '[]',
+  levels JSON NOT NULL DEFAULT ('[]'),
+  subjects JSON NOT NULL DEFAULT ('[]'),
   min_age TINYINT NOT NULL DEFAULT 5,
   max_age TINYINT NOT NULL DEFAULT 18,
   audience VARCHAR(10) NOT NULL DEFAULT 'learner' CHECK (audience IN ('learner','parent','teacher','school')),
@@ -28,10 +28,10 @@ CREATE TABLE IF NOT EXISTS rs_items (
   included_in_tier VARCHAR(8) NULL CHECK (included_in_tier IN ('free','pro','elite','genius')),
   price_minor BIGINT NULL,
   currency CHAR(3) NULL,
-  affiliate_partner_id UUID NULL,
+  affiliate_partner_id CHAR(36) NULL,
   affiliate_url VARCHAR(500) NULL,
   licence VARCHAR(60) NOT NULL DEFAULT 'iqskool',
-  safety_reviewed_by UUID NULL,
+  safety_reviewed_by CHAR(36) NULL,
   safety_reviewed_at DATETIME(3) NULL,
   privacy_reviewed_at DATETIME(3) NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','coming_soon','retired')),

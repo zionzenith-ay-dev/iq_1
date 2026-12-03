@@ -8,7 +8,7 @@
 -- Exams a question is suitable for (for example waec, bece, jamb-utme), so mocks can draw questions by exam.
 
 CREATE TABLE IF NOT EXISTS cnt_item_exam_tags (
-item_id UUID NOT NULL,
+item_id CHAR(36) NOT NULL,
   exam_tag VARCHAR(40) NOT NULL,
   PRIMARY KEY (item_id, exam_tag),
   KEY ix_iet_tag (exam_tag, item_id),

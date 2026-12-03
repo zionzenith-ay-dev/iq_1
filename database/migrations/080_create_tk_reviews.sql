@@ -9,9 +9,9 @@
 -- learner (reviews of under-13s are visible to their parent too).
 
 CREATE TABLE IF NOT EXISTS tk_reviews (
-id UUID NOT NULL PRIMARY KEY,
-  submission_id UUID NOT NULL,
-  reviewer_user_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  submission_id CHAR(36) NOT NULL,
+  reviewer_user_id CHAR(36) NOT NULL,
   rubric JSON NULL,
   score TINYINT UNSIGNED NULL,
   feedback VARCHAR(2000) NOT NULL,

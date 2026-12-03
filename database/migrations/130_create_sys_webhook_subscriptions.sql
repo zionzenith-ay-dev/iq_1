@@ -10,9 +10,9 @@
 -- deliveries in a row the subscription is disabled. Functions: includes/partner_functions.php.
 
 CREATE TABLE IF NOT EXISTS sys_webhook_subscriptions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  created_by UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  created_by CHAR(36) NOT NULL,
   url VARCHAR(500) NOT NULL,
   events JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','disabled')),

@@ -1,6 +1,6 @@
 # IQSkool — Deployment
 
-> Owner: DevOps/SRE · Last reviewed: 2026-11-19 · Status: Current
+> Owner: DevOps/SRE · Last reviewed: 2026-12-03 · Status: Current
 > Purpose: how IQSkool is installed, configured, released and rolled back, plus every cron job. Related: [devops-guide.md](./devops-guide.md) · [release-management.md](./release-management.md) · [hosting-guide.md](./hosting-guide.md)
 
 ## 1. Hosting options
@@ -9,8 +9,13 @@
 |---|---|---|
 | Docker, Nginx, XAMPP or the PHP server on your own machine | Local development and testing | [local-setup.md](./local-setup.md) |
 | Cloud VMs (production) | Nginx + PHP-FPM 8.3 app servers, MariaDB 11.8 + MaxScale, Redis, workers, realtime, GPU servers | This doc + [devops-guide.md](./devops-guide.md) |
-| Single VPS | Small schools or a Nigerian data-centre deployment | [hosting-guide.md §1](./hosting-guide.md) |
-| cPanel shared hosting | Marketing site / demo only (no realtime, workers or AI) | [hosting-guide.md §2](./hosting-guide.md) |
+| cPanel shared hosting | Marketing site, demo, a small pilot (cron instead of workers; no realtime or AI) | [hosting-guide.md §2](./hosting-guide.md#2-cpanel-shared-hosting) |
+| cPanel/WHM on a VPS | cPanel panels with root access: Redis and Supervisor workers too | [hosting-guide.md §3](./hosting-guide.md#3-cpanelwhm-on-a-vps) |
+| Single Ubuntu VPS | Small schools or a Nigerian data-centre deployment (Ansible or by hand) | [hosting-guide.md §4](./hosting-guide.md#4-plain-ubuntu-vps-no-control-panel) |
+| AWS | One Lightsail/EC2 server, or ALB + EC2 + RDS MySQL + ElastiCache + EFS + SES | [hosting-guide.md §5](./hosting-guide.md#5-aws) |
+| Azure | One VM, or Application Gateway + VM Scale Set + Azure Database for MySQL + Azure Managed Redis + Azure Files | [hosting-guide.md §6](./hosting-guide.md#6-azure) |
+
+The database can be MariaDB 10.4+ or MySQL 8.0.19+ (tested on MariaDB 10.4, 10.6, 11.8 and MySQL 8.4; CI runs MariaDB 11.8 and MySQL 8.4).
 
 ## 2. Production layout
 

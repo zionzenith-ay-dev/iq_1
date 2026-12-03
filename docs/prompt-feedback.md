@@ -53,7 +53,8 @@
 | [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 4 |
 | [PL-046](#pl-046) | add tutor KYC verification for payouts and then a clear payout computation guide For eTutor payout calculation | 2026-12-03 16:48 | 2 |
 | [PL-047](#pl-047) | Keep all demo info and content closed for only the developers ( not in the readme now open link ) - add a dev  | 2026-12-03 18:35 | 2 |
-| [PL-048](#pl-048) | now close the open items from the checklist | 2026-12-03 19:18 | 3 |
+| [PL-048](#pl-048) | now close the open items from the checklist | 2026-12-03 19:18 | 8 |
+| [PL-049](#pl-049) | update the PR description with these changes | 2026-12-03 20:29 | 0 |
 
 ---
 
@@ -4128,7 +4129,15 @@ The commit is made. I'll push as soon as the accessibility run passes.
 
 CI is running. I'll report the result when it finishes.
 
-### Reply · 2026-12-03 20:04 UTC
+### Reply after a CI or GitHub notice · 2026-12-03 20:00 UTC
+
+The fix is pushed and CI is running on it.
+
+### Reply after a CI or GitHub notice · 2026-12-03 20:04 UTC
+
+The PHPUnit, smoke and end-to-end job is still running. The other three jobs have passed, including the new static and secrets jobs. My background check will report when it finishes.
+
+### Reply after a CI or GitHub notice · 2026-12-03 20:19 UTC
 
 Every open item that can be closed from the repository is now closed and tested. The rest needs your accounts or servers; that list is below. The checklist went from 26 open (☐) items to 2, and ✅ rose from 101 to 118. The 64 ◐ rows are ones where the code is done and the last step is yours, and §18 now lists those 13 steps by who does them.
 
@@ -4187,3 +4196,70 @@ Every open item that can be closed from the repository is now closed and tested.
 - **Not run here:** Terraform and k6 (not installed), so `security.tf` and the k6 scripts are untested.
 
 Details are in PL-048 in `docs/PROMPT_LOG.md`. The changes are on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+### Reply after a CI or GitHub notice · 2026-12-03 20:19 UTC
+
+CI finished green on the latest commit: all four jobs passed (lint and module rules; static analysis and code style; secret scan; PHPUnit, smoke and end-to-end). Nothing else is left on my side. The remaining steps need your accounts, as listed above.
+
+### Reply after a CI or GitHub notice · 2026-12-03 20:21 UTC
+
+CI's final status matches what I reported: every check on the latest commit passed. There's nothing more to do on my side until you pick up the steps that need your accounts.
+
+---
+
+## PL-049
+
+**Prompt** (2026-12-03 20:29 UTC):
+
+> update the PR description with these changes
+>
+> then can you ensure the migrate works properly - UUID is giving errors so change it to char(36)  in all migrate  for the docker and composer or any other setup to work properly. Also add the clear cpanel setup for vps options also as well as cloud hosting for azure and aws
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 22:03 UTC
+
+I've fixed the UUID errors: migrations now work on MariaDB 10.4 or newer and on MySQL 8.0.19 or newer, so Docker, Composer, XAMPP, cPanel, AWS and Azure all work. I rewrote the hosting guide with full cPanel, VPS, AWS and Azure setups and updated the PR description.
+
+**The UUID fix**
+- **The cause:** the `UUID` column type only exists on MariaDB 10.7 or newer. MySQL (most cPanel hosts and the cloud databases) and XAMPP's MariaDB 10.4 reject it.
+- **The change:** every `UUID` column in all migrations (main and AI) is now `CHAR(36)`. IDs are still time-ordered UUIDs made in PHP.
+- **Other MySQL errors behind it, also fixed:**
+  - JSON column defaults;
+  - `IF NOT EXISTS` on columns;
+  - check constraints that later migrations change;
+  - MySQL's default SQL mode, which broke learner pages;
+  - MySQL reordering JSON keys, which broke certificate checks. Old certificates still verify.
+- **Existing databases:** just run `php scripts/db-migrate.php`. It converts the old `UUID` columns in place and accepts the old migration checksums, so no "EDITED after apply" errors. I tested it on the demo, Docker and CI databases: all 2,497 rows checked were identical before and after.
+- **Your PowerShell workaround in `local-setup.md`:** no longer needed, so I replaced it with a short note. Your WSL notes are kept.
+- **No terminal (phpMyAdmin only):** import `database/install.sql`, then the files in `database/seeds/reference/`. A later migrate won't run anything twice.
+
+**Hosting guide (`docs/hosting-guide.md`)**
+- **cPanel shared hosting:**
+  - PHP 8.3 and its extensions, the database and user, upload outside `public_html`;
+  - pointing the domain at `public/`, the `.env` file;
+  - installing with Terminal or with phpMyAdmin only;
+  - every cron job, with the exact command and times;
+  - AutoSSL, upgrades and rollback.
+- **cPanel/WHM on a VPS:** EasyApache with PHP 8.3, MariaDB 10.11 or MySQL 8.0, Redis, Supervisor workers, CSF firewall, backups.
+- **Plain Ubuntu VPS:** the Ansible playbook on one server, or step by step by hand.
+- **AWS:** one Lightsail or EC2 server, or the managed setup (load balancer, EC2, RDS MySQL, ElastiCache, EFS, SES).
+- **Azure:** one VM, or the managed setup (Application Gateway, VM Scale Set, Azure Database for MySQL, Azure Managed Redis, Azure Files). Azure's managed MariaDB was retired, so the guide uses MySQL.
+- **New settings for the cloud setups:**
+  - `DB_SSL_CA`: encrypted, verified database connections;
+  - `rediss://`: Redis over TLS;
+  - `TRUSTED_PROXIES`: rate limits see the real visitor behind a load balancer.
+
+**What I tested**
+- **Migrate and seed:** each ran twice on MySQL 8.4 and on MariaDB 10.4, 10.6 and 11.8.
+- **The whole site on MySQL 8.4:** smoke test (75 pages), all 41 sign-in journeys (645 checks) and every cron job pass.
+- **On a fresh MariaDB 11.8, as CI runs it:** lint, 852 PHPUnit tests, the architecture check, the smoke test and all 41 sign-in journeys pass.
+- **The Docker stack:** upgraded, then rebuilt from scratch; its smoke test passes.
+- **No-terminal install:** `install.sql` plus the reference seeds import into MySQL.
+- **Database TLS:** works against a MySQL server with its own certificate.
+- **CI:** a new `mysql` job now tests MySQL 8.4 on every push.
+- **Not tested here:**
+  - real cPanel, WHM, AWS and Azure installs, because I have no access to those accounts. The guide marks this, and it should be rehearsed before launch.
+  - code style and PHPStan, which couldn't be installed here, so CI checks them.
+
+Details are in PL-049 in `docs/PROMPT_LOG.md`. The changes are on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).

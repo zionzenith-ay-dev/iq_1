@@ -9,14 +9,14 @@
 -- (re-marks and re-ranks) or rejects it with a note the parent sees.
 
 CREATE TABLE IF NOT EXISTS ol_appeals (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
   position TINYINT NULL,
   reason TEXT NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','upheld','rejected')),
-  decided_by UUID NULL,
+  decided_by CHAR(36) NULL,
   decision_note VARCHAR(1000) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

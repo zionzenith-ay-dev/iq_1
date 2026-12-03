@@ -10,12 +10,12 @@
 -- admin must approve them; approval lapses if the tutor drops out of the top tiers.
 
 CREATE TABLE IF NOT EXISTS en_mentors (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','rejected','suspended')),
-  specialisms JSON NOT NULL DEFAULT '[]',
+  specialisms JSON NOT NULL DEFAULT ('[]'),
   statement VARCHAR(1500) NOT NULL,
   tier_at_review VARCHAR(10) NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   reviewed_at DATETIME(3) NULL,
   review_note VARCHAR(500) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

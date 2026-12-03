@@ -9,7 +9,7 @@
 -- Table design: docs/DATABASE.md §5.8.
 
 CREATE TABLE IF NOT EXISTS ep_cbt_responses (
-  session_id UUID NOT NULL,
+  session_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   item_ref VARCHAR(140) NOT NULL,
   given TINYINT NULL,

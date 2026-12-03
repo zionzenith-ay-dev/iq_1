@@ -10,9 +10,9 @@
 -- Table design: docs/DATABASE.md §5.10.
 
 CREATE TABLE IF NOT EXISTS mg_quest_progress (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   level_code VARCHAR(60) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   stars TINYINT NOT NULL DEFAULT 0 CHECK (stars BETWEEN 0 AND 3),
   best_score SMALLINT NOT NULL DEFAULT 0,
   attempts SMALLINT NOT NULL DEFAULT 0,

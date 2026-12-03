@@ -9,10 +9,10 @@
 -- evaluation set and to spot weak answers; kept with the conversation's retention.
 
 CREATE TABLE IF NOT EXISTS ai_feedback (
-id UUID NOT NULL PRIMARY KEY,
-  message_id UUID NOT NULL,
-  conversation_id UUID NOT NULL,
-  rated_by UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  message_id CHAR(36) NOT NULL,
+  conversation_id CHAR(36) NOT NULL,
+  rated_by CHAR(36) NOT NULL,
   rating TINYINT NOT NULL CHECK (rating IN (-1, 1)),
   reason VARCHAR(20) NULL CHECK (reason IN ('wrong','unclear','too_long','unsafe','helpful','other')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

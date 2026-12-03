@@ -9,9 +9,10 @@
 -- the answer and explanation are never sent to the browser before the contest ends.
 
 CREATE TABLE IF NOT EXISTS ol_contest_problems (
-  contest_id UUID NOT NULL,
+  contest_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
-  kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric')),
+  kind VARCHAR(8) NOT NULL,
+  CONSTRAINT chk_ol_contest_problems_kind CHECK (kind IN ('mcq','numeric')),
   body JSON NOT NULL,
   points SMALLINT NOT NULL DEFAULT 1,
   PRIMARY KEY (contest_id, position),

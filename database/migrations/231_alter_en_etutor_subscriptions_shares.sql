@@ -14,7 +14,7 @@ ALTER TABLE en_etutor_subscriptions
   ADD COLUMN origin VARCHAR(8) NULL CHECK (origin IN ('own','assigned')) AFTER platform_fee_bps,
   ADD COLUMN tutor_tier VARCHAR(6) NULL CHECK (tutor_tier IN ('tier1','tier2','tier3')) AFTER origin,
   ADD COLUMN teacher_share_bps INT NULL AFTER tutor_tier,
-  ADD COLUMN referrer_user_id UUID NULL AFTER teacher_share_bps,
+  ADD COLUMN referrer_user_id CHAR(36) NULL AFTER teacher_share_bps,
   ADD COLUMN referrer_bps INT NOT NULL DEFAULT 0 AFTER referrer_user_id,
   ADD COLUMN special_minor BIGINT NOT NULL DEFAULT 0 AFTER referrer_bps,
   ADD KEY ix_etsub_educator (educator_user_id, status);

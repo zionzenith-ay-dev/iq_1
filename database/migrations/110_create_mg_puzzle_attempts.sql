@@ -9,9 +9,9 @@
 -- Table design: docs/DATABASE.md §5.10.
 
 CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   puzzle_code VARCHAR(40) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   attempts SMALLINT NOT NULL DEFAULT 0,
   solved_at DATETIME(3) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

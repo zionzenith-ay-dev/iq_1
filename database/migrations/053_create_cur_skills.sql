@@ -10,7 +10,7 @@
 -- today), English title as text (translations come with step 4.x), code unique within a subject.
 
 CREATE TABLE IF NOT EXISTS cur_skills (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   code VARCHAR(80) NOT NULL,
@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS cur_skills (
   topic_code VARCHAR(60) NULL,
   description VARCHAR(500) NOT NULL DEFAULT '',
   sort_order INT NOT NULL DEFAULT 0,
-  created_by UUID NULL,
+  created_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_skill_code (level_code, subject_code, code),

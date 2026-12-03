@@ -11,9 +11,9 @@
 -- Table design: docs/DATABASE.md §5.11.
 
 CREATE TABLE IF NOT EXISTS en_lesson_plans (
-  id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
-  org_id UUID NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   framework_code VARCHAR(20) NULL,
   class_level VARCHAR(20) NULL,
   subject VARCHAR(40) NULL,

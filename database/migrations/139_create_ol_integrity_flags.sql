@@ -9,13 +9,13 @@
 -- reviews each: cleared, warning, or disqualified (the result is withdrawn).
 
 CREATE TABLE IF NOT EXISTS ol_integrity_flags (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   `signal` VARCHAR(16) NOT NULL CHECK (`signal` IN ('timing','similarity','tab_switch','paste','judge_note')),
   severity TINYINT NOT NULL DEFAULT 1,
   details JSON NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   outcome VARCHAR(14) NULL CHECK (outcome IN ('cleared','warning','disqualified')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

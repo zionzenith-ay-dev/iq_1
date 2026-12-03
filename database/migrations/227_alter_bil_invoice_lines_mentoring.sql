@@ -8,4 +8,6 @@
 -- Mentoring subscriptions are paid on an invoice line of item_type "mentoring" (item_ref = en_mentor_subscriptions.id).
 
 ALTER TABLE bil_invoice_lines
-  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));
+  MODIFY item_type VARCHAR(16) NULL;
+ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
+ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));

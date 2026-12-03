@@ -10,7 +10,7 @@
 -- labs for their level. config holds the engine's settings (for example {"min": -10, "max": 10, "target": 3}).
 
 CREATE TABLE IF NOT EXISTS cnt_labs (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   slug VARCHAR(80) NOT NULL,
   title VARCHAR(200) NOT NULL,
   engine VARCHAR(20) NOT NULL CHECK (engine IN ('fraction_bars','number_line','graph_plot','balance','circuit')),
@@ -21,8 +21,8 @@ CREATE TABLE IF NOT EXISTS cnt_labs (
   instructions VARCHAR(1000) NOT NULL DEFAULT '',
   config JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

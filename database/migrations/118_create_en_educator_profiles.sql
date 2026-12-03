@@ -10,7 +10,7 @@
 -- IQSkool from credentials (never by the educator); the teaching council number is stored encrypted.
 
 CREATE TABLE IF NOT EXISTS en_educator_profiles (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   headline VARCHAR(160) NULL,
   bio VARCHAR(1000) NULL,
   subjects JSON NOT NULL,

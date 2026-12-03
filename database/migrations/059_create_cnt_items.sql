@@ -11,19 +11,19 @@
 -- kept as in the spec.
 
 CREATE TABLE IF NOT EXISTS cnt_items (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   type VARCHAR(14) NOT NULL DEFAULT 'mcq' CHECK (type IN ('mcq')),
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   topic_code VARCHAR(60) NOT NULL,
-  skill_id UUID NULL,
+  skill_id CHAR(36) NULL,
   source VARCHAR(80) NOT NULL DEFAULT 'original',
   licence VARCHAR(40) NOT NULL DEFAULT 'iqskool',
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
   current_version INT NOT NULL DEFAULT 1,
   published_version INT NULL,
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   review_note VARCHAR(500) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

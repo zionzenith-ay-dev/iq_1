@@ -10,7 +10,7 @@
 -- Applied with: php scripts/db-migrate.php --ai   (to DB_AI_NAME, default iqskool_ai; MariaDB 11.7+ for VECTOR)
 
 CREATE TABLE IF NOT EXISTS rag_chunks (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   source_type VARCHAR(16) NOT NULL CHECK (source_type IN ('lesson','item_solution','glossary','ednet_resource','help')),
   source_id VARCHAR(140) NOT NULL,
   source_version INT NOT NULL DEFAULT 1,

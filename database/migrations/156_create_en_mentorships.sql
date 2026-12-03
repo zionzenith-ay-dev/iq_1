@@ -9,9 +9,9 @@
 -- declines; either can end it. Completed mentoring adds CPD hours to both logs.
 
 CREATE TABLE IF NOT EXISTS en_mentorships (
-id UUID NOT NULL PRIMARY KEY,
-  mentor_id UUID NOT NULL,
-  mentee_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  mentor_id CHAR(36) NOT NULL,
+  mentee_id CHAR(36) NOT NULL,
   goals TEXT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'proposed' CHECK (status IN ('proposed','active','declined','completed','ended')),
   hours DECIMAL(5,2) NULL,

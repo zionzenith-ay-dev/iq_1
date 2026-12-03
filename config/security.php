@@ -15,6 +15,10 @@ return [
     // Where rate-limit counters live: auto = Redis when set, else the database on staging and production (shared across
     // sessions and servers), else the session (local machines). Or force redis | db | session.
     'rate_limit_store' => env('RATE_LIMIT_STORE', 'auto'),
+    // Load balancers and proxies in front of PHP (AWS ALB, Azure App Service, a reverse proxy), as comma-separated
+    // addresses or CIDR ranges. Only when REMOTE_ADDR is one of these is X-Forwarded-For used for the client address.
+    // Leave empty when Nginx already sets the real address (infra/nginx/cloudflare-realip.conf) or nothing is in front.
+    'trusted_proxies' => env('TRUSTED_PROXIES', ''),
     // Bot protection on sign-up, sign-in, password reset, phone sign-in, contact and newsletter forms
     // (docs/security-qa-checklist.md SQ-A15): a hidden honeypot field, a minimum time between showing the form and
     // posting it, and, when keys are set, a Cloudflare Turnstile challenge (always on sign-up; on the other forms after

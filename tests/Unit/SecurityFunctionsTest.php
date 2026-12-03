@@ -131,4 +131,42 @@ final class SecurityFunctionsTest extends TestCase
         $this->assertSame(0, $this->securityConfigWith(['APP_ENV' => 'local', 'BOT_MIN_SECONDS' => ''])['bot']['min_seconds']);
         $this->assertSame(5, $this->securityConfigWith(['APP_ENV' => 'local', 'BOT_MIN_SECONDS' => '5'])['bot']['min_seconds']);
     }
+
+    public function test_client_ip_uses_forwarded_for_only_behind_a_trusted_proxy(): void
+    {
+        $lb = ['10.0.0.0/8'];
+        // Nothing trusted, or not from the proxy: the connecting address, whatever the header says.
+        $this->assertSame('203.0.113.9', client_ip_from('203.0.113.9', '198.51.100.1', []));
+        $this->assertSame('203.0.113.9', client_ip_from('203.0.113.9', '198.51.100.1', $lb));
+        // From the load balancer: the right-most address that isn't a proxy (a spoofed left entry is ignored).
+        $this->assertSame('198.51.100.7', client_ip_from('10.1.2.3', '6.6.6.6, 198.51.100.7', $lb));
+        $this->assertSame('198.51.100.7', client_ip_from('10.1.2.3', '198.51.100.7, 10.9.9.9', $lb));
+        // A broken header falls back to the proxy's own address.
+        $this->assertSame('10.1.2.3', client_ip_from('10.1.2.3', 'not-an-ip', $lb));
+        $this->assertSame('10.1.2.3', client_ip_from('10.1.2.3', '', $lb));
+    }
+
+    public function test_ip_ranges_match_ipv4_and_ipv6(): void
+    {
+        $this->assertTrue(ip_in_ranges('172.31.5.6', ['172.16.0.0/12']));
+        $this->assertFalse(ip_in_ranges('172.32.0.1', ['172.16.0.0/12']));
+        $this->assertTrue(ip_in_ranges('192.0.2.10', ['192.0.2.10']));
+        $this->assertTrue(ip_in_ranges('2001:db8::1', ['2001:db8::/32']));
+        $this->assertFalse(ip_in_ranges('2001:db9::1', ['2001:db8::/32']));
+        $this->assertFalse(ip_in_ranges('192.0.2.10', ['2001:db8::/32']));
+        $this->assertFalse(ip_in_ranges('nonsense', ['0.0.0.0/0']));
+        $this->assertTrue(ip_in_ranges('8.8.8.8', ['0.0.0.0/0']));
+    }
+
+    public function test_redis_urls_become_session_paths_with_tls_and_password(): void
+    {
+        $this->assertSame('tcp://redis:6379', redis_session_path('tcp://redis:6379'));
+        $this->assertSame('tls://cache.example.net:6380?auth=s%2Fecret', redis_session_path('rediss://:s%2Fecret@cache.example.net:6380'));
+        $this->assertSame('tls://cache.example.net:6380?auth[]=app&auth[]=pw', redis_session_path('tls://app:pw@cache.example.net:6380'));
+    }
+
+    public function test_database_tls_is_off_unless_a_ca_file_is_set(): void
+    {
+        $this->assertSame([], db_tls_options());
+    }
 }

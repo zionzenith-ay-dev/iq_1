@@ -9,16 +9,16 @@
 -- their name and their picture password (step 0.7); assignments and progress follow in step 1.7.
 --
 -- Table design: docs/DATABASE.md (search for cls_classes).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS cls_classes (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   name VARCHAR(80) NOT NULL,
   class_level VARCHAR(20) NULL,
   academic_year VARCHAR(9) NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

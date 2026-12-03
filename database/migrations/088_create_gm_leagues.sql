@@ -10,7 +10,7 @@
 -- closed_at is set when the week has been settled (promotion and relegation written to gm_league_members).
 
 CREATE TABLE IF NOT EXISTS gm_leagues (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   week CHAR(8) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('teen','senior')),
   tier TINYINT NOT NULL CHECK (tier BETWEEN 1 AND 4),

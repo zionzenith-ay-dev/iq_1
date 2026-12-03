@@ -11,7 +11,7 @@
 -- level, subject and topic codes; published_version kept separately so a new draft doesn't change what learners see.
 
 CREATE TABLE IF NOT EXISTS cnt_lessons (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   kind VARCHAR(12) NOT NULL DEFAULT 'studymate' CHECK (kind IN ('studymate')),
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
@@ -20,8 +20,8 @@ CREATE TABLE IF NOT EXISTS cnt_lessons (
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
   current_version INT NOT NULL DEFAULT 1,
   published_version INT NULL,
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   review_note VARCHAR(500) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

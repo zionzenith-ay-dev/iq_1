@@ -7,9 +7,9 @@
 -- Spec:    docs/auth-guide.md · docs/roles.md
 
 CREATE TABLE IF NOT EXISTS acc_staff_roles (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(20) NOT NULL CHECK (role IN ('admin','game_manager','exam_manager','author','safeguarding','support','finance','ml')),
-  granted_by UUID NULL,
+  granted_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (user_id, role),
   CONSTRAINT fk_staff_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE

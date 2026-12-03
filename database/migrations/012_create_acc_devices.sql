@@ -6,14 +6,14 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_devices).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_devices (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   label VARCHAR(80) NULL,
-  trusted_by UUID NOT NULL,
+  trusted_by CHAR(36) NOT NULL,
   token_hash BINARY(32) NOT NULL,
   last_seen_at DATETIME(3) NULL,
   revoked_at DATETIME(3) NULL,

@@ -11,14 +11,14 @@
 -- family when the hold closes. The money itself sits in the IQSkool Paystack balance (ledger account escrow:held).
 
 CREATE TABLE IF NOT EXISTS bil_escrow_holds (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','etutoring','mentoring')),
-  source_id UUID NOT NULL,
-  invoice_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  payer_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NULL,
+  source_id CHAR(36) NOT NULL,
+  invoice_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  payer_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   currency CHAR(3) NOT NULL DEFAULT 'NGN',
   total_minor BIGINT NOT NULL CHECK (total_minor >= 0),
   fee_bps INT NOT NULL,

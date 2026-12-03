@@ -9,10 +9,10 @@
 -- (sg_moderation_queue) before others see it; everything else is visible at once and can be reported.
 
 CREATE TABLE IF NOT EXISTS en_posts (
-id UUID NOT NULL PRIMARY KEY,
-  community_id UUID NOT NULL,
-  author_id UUID NOT NULL,
-  parent_id UUID NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  community_id CHAR(36) NOT NULL,
+  author_id CHAR(36) NOT NULL,
+  parent_id CHAR(36) NULL,
   body TEXT NOT NULL,
   moderation VARCHAR(10) NOT NULL DEFAULT 'approved' CHECK (moderation IN ('pending','approved','removed')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

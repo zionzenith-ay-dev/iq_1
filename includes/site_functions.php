@@ -85,9 +85,7 @@ function site_status(): array
     $redisUrl = (string) config('redis.url');
     if ($redisUrl !== '' && class_exists('Redis')) {
         try {
-            $parts = parse_url($redisUrl);
-            $r = new Redis();
-            $checks['cache'] = $r->connect($parts['host'] ?? '127.0.0.1', (int) ($parts['port'] ?? 6379), 1.0) && $r->ping();
+            $checks['cache'] = (bool) redis_connect()->ping();
         } catch (Throwable) {
             $checks['cache'] = false;
         }

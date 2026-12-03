@@ -11,8 +11,8 @@
 -- Table design: docs/DATABASE.md §5.6.
 
 CREATE TABLE IF NOT EXISTS sm_topic_progress (
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   topic_code VARCHAR(60) NOT NULL,

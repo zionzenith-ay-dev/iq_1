@@ -9,9 +9,9 @@
 -- school sets. One application per job per educator.
 
 CREATE TABLE IF NOT EXISTS en_applications (
-id UUID NOT NULL PRIMARY KEY,
-  job_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  job_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
   cover_note TEXT NOT NULL,
   shared_credentials JSON NOT NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted','shortlisted','declined','withdrawn','hired')),

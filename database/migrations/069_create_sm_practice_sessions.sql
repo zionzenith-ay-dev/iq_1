@@ -9,9 +9,9 @@
 -- Table design: docs/DATABASE.md §5.6.
 
 CREATE TABLE IF NOT EXISTS sm_practice_sessions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   kind VARCHAR(12) NOT NULL CHECK (kind IN ('practice','review','diagnostic','assignment')),
   level_code VARCHAR(20) NULL,
   subject_code VARCHAR(40) NULL,

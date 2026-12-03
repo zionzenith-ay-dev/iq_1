@@ -10,13 +10,13 @@
 -- realtime server (step 2.2).
 
 CREATE TABLE IF NOT EXISTS mg_tournament_pairings (
-id UUID NOT NULL PRIMARY KEY,
-  tournament_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  tournament_id CHAR(36) NOT NULL,
   round TINYINT UNSIGNED NOT NULL,
   board SMALLINT UNSIGNED NOT NULL,
-  player_a UUID NOT NULL,
-  player_b UUID NULL,
-  game_id UUID NULL,
+  player_a CHAR(36) NOT NULL,
+  player_b CHAR(36) NULL,
+  game_id CHAR(36) NULL,
   result VARCHAR(8) NULL CHECK (result IN ('a','b','draw','bye','forfeit')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

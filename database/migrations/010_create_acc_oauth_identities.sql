@@ -6,13 +6,14 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_oauth_identities).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_oauth_identities (
-  id UUID PRIMARY KEY,
-  user_id UUID NOT NULL,
-  provider VARCHAR(20) NOT NULL CHECK (provider IN ('google','apple','microsoft','school_sso')),
+  id CHAR(36) PRIMARY KEY,
+  user_id CHAR(36) NOT NULL,
+  provider VARCHAR(20) NOT NULL,
+  CONSTRAINT chk_acc_oauth_identities_provider CHECK (provider IN ('google','apple','microsoft','school_sso')),
   provider_subject VARCHAR(255) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

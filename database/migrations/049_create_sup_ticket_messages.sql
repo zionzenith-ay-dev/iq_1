@@ -6,14 +6,14 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for sup_ticket_messages).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS sup_ticket_messages (
-  id UUID PRIMARY KEY,
-  ticket_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  ticket_id CHAR(36) NOT NULL,
   author_type VARCHAR(8) NOT NULL CHECK (author_type IN ('customer','staff','system')),
-  author_id UUID NULL,
+  author_id CHAR(36) NULL,
   body TEXT NOT NULL,
   internal BOOLEAN NOT NULL DEFAULT FALSE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

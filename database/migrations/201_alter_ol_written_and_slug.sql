@@ -9,7 +9,9 @@
 -- for its public page (/olympiad/event?slug=). Mock sittings remember the scheduled mock they belong to.
 
 ALTER TABLE ol_contest_problems
-  MODIFY kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric','written'));
+  MODIFY kind VARCHAR(8) NOT NULL;
+ALTER TABLE ol_contest_problems DROP CONSTRAINT chk_ol_contest_problems_kind;
+ALTER TABLE ol_contest_problems ADD CONSTRAINT chk_ol_contest_problems_kind CHECK (kind IN ('mcq','numeric','written'));
 
 ALTER TABLE ol_submissions
   MODIFY answer TEXT NOT NULL;

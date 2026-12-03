@@ -9,7 +9,7 @@
 -- scheme notes. Mock blueprints (ep_mock_blueprints) and readiness predictions read the weights.
 
 CREATE TABLE IF NOT EXISTS cur_exam_specs (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   exam_code VARCHAR(30) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   level_code VARCHAR(20) NOT NULL,

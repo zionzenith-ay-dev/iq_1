@@ -9,12 +9,12 @@
 -- automatic check result and the review status.
 
 CREATE TABLE IF NOT EXISTS tk_submissions (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  exercise_id UUID NULL,
-  project_id UUID NULL,
-  lab_run_id UUID NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  exercise_id CHAR(36) NULL,
+  project_id CHAR(36) NULL,
+  lab_run_id CHAR(36) NULL,
   code MEDIUMTEXT NULL,
   auto_passed TINYINT(1) NULL,
   auto_report JSON NULL,

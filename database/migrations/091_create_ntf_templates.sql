@@ -9,7 +9,7 @@
 -- the name Meta approved. Placeholders use {name} style. Seeded by database/seeds/reference/notification_templates.sql.
 
 CREATE TABLE IF NOT EXISTS ntf_templates (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
   locale VARCHAR(5) NOT NULL DEFAULT 'en',

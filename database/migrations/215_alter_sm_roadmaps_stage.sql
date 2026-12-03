@@ -10,4 +10,4 @@
 -- group itself. stage is NULL for a whole-subject roadmap and for levels without class groups.
 
 ALTER TABLE sm_roadmaps
-  ADD COLUMN IF NOT EXISTS stage VARCHAR(8) NULL AFTER subject_code;
+  ADD COLUMN stage VARCHAR(8) NULL AFTER subject_code;

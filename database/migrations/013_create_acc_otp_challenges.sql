@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_otp_challenges).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_otp_challenges (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   purpose VARCHAR(20) NOT NULL CHECK (purpose IN ('verify_phone','verify_email','login','reset','consent')),
   destination_hash BINARY(32) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('sms','whatsapp','email')),

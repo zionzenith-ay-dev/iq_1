@@ -6,13 +6,13 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for sg_case_actions).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS sg_case_actions (
-  id UUID PRIMARY KEY,
-  case_id UUID NOT NULL,
-  staff_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  case_id CHAR(36) NOT NULL,
+  staff_id CHAR(36) NOT NULL,
   action VARCHAR(30) NOT NULL,
   notes TEXT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

@@ -11,7 +11,7 @@
 -- Children never sign up: the form asks the person to confirm they are 18 or over (SG-09, docs/privacy-engineering.md).
 
 CREATE TABLE IF NOT EXISTS mkt_newsletter_subscribers (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   email VARCHAR(254) NOT NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','confirmed','unsubscribed')),
   token_hash BINARY(32) NOT NULL,

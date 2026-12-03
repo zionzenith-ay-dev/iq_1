@@ -9,11 +9,11 @@
 -- en_resources ids. Private to the teacher unless shared with their school.
 
 CREATE TABLE IF NOT EXISTS en_collections (
-id UUID NOT NULL PRIMARY KEY,
-  owner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  owner_id CHAR(36) NOT NULL,
   name VARCHAR(120) NOT NULL,
   items JSON NOT NULL,
-  shared_with_org UUID NULL,
+  shared_with_org CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_col_owner (owner_id, updated_at),

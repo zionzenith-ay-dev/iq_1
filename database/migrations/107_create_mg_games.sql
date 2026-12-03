@@ -6,15 +6,15 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for mg_games).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS mg_games (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   title VARCHAR(8) NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
   mode VARCHAR(12) NOT NULL CHECK (mode IN ('vs_ai','casual','rated','tournament','daily','puzzle')),
   time_control VARCHAR(12) NULL,
-  tournament_id UUID NULL,
+  tournament_id CHAR(36) NULL,
   result VARCHAR(20) NULL,
   log_ref VARCHAR(255) NOT NULL DEFAULT '',
   started_at DATETIME(3) NOT NULL,

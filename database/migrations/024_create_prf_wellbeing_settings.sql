@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for prf_wellbeing_settings).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS prf_wellbeing_settings (
-  learner_id UUID PRIMARY KEY,
+  learner_id CHAR(36) PRIMARY KEY,
   daily_minutes_limit SMALLINT NULL,
   bedtime_start TIME NULL,
   bedtime_end TIME NULL,

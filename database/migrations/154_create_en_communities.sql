@@ -9,7 +9,7 @@
 -- moderated. Adults only — learners never reach EdNet.
 
 CREATE TABLE IF NOT EXISTS en_communities (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   slug VARCHAR(60) NOT NULL,
   name VARCHAR(120) NOT NULL,
   topic VARCHAR(60) NOT NULL,

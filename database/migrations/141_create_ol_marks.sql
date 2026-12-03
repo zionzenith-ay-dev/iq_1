@@ -9,11 +9,11 @@
 -- the same answer, the learner gets the average.
 
 CREATE TABLE IF NOT EXISTS ol_marks (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
-  judge_id UUID NOT NULL,
+  judge_id CHAR(36) NOT NULL,
   points DECIMAL(5,2) NOT NULL,
   comment VARCHAR(500) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

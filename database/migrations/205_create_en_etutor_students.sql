@@ -9,10 +9,10 @@
 -- family or the educator removes the link (status = removed).
 
 CREATE TABLE IF NOT EXISTS en_etutor_students (
-  educator_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  link_id UUID NULL,
-  joined_by_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  link_id CHAR(36) NULL,
+  joined_by_user_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','removed')),
   joined_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

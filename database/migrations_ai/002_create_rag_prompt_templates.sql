@@ -10,7 +10,7 @@
 -- Applied with: php scripts/db-migrate.php --ai   (to DB_AI_NAME, default iqskool_ai; MariaDB 11.7+ for VECTOR)
 
 CREATE TABLE IF NOT EXISTS rag_prompt_templates (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   template_id VARCHAR(60) NOT NULL,
   version VARCHAR(20) NOT NULL,
   body TEXT NOT NULL,

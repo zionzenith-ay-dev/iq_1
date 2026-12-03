@@ -7,10 +7,10 @@
 -- Spec:    docs/billing.md · docs/ARCHITECTURE.md §8.6
 
 CREATE TABLE IF NOT EXISTS en_royalty_lines (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   period CHAR(7) NOT NULL,
-  subject_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
+  subject_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
   learners INT NOT NULL,
   learner_minutes INT NOT NULL,
   revenue_base_minor BIGINT NOT NULL,

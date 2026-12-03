@@ -10,7 +10,7 @@
 -- before use; "current" marks the version the service worker should cache.
 
 CREATE TABLE IF NOT EXISTS cnt_content_packs (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   version INT UNSIGNED NOT NULL,

@@ -9,8 +9,8 @@
 -- configured band) and the session length. Families buy a number of hours per month for 1 or 3 months.
 
 CREATE TABLE IF NOT EXISTS en_mentor_offers (
-  id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   audience VARCHAR(16) NOT NULL CHECK (audience IN ('special_needs','gifted','exam_intensive','career','study_skills')),
   subject VARCHAR(60) NULL,

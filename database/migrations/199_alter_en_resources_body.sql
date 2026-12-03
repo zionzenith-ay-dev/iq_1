@@ -8,4 +8,4 @@
 -- Teachers can contribute their own resources (worksheets, lesson notes, schemes of work, rubrics, question sets).
 -- The text goes here; contributed resources start "in_review" and are published by EdNet staff (/admin/ednet).
 
-ALTER TABLE en_resources ADD COLUMN IF NOT EXISTS body MEDIUMTEXT NULL AFTER summary;
+ALTER TABLE en_resources ADD COLUMN body MEDIUMTEXT NULL AFTER summary;

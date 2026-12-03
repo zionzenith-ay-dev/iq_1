@@ -7,17 +7,17 @@
 -- Spec:    docs/billing.md · docs/ARCHITECTURE.md §8.6
 
 CREATE TABLE IF NOT EXISTS en_tutor_subjects (
-  id UUID PRIMARY KEY,
-  tutor_user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  tutor_user_id CHAR(36) NOT NULL,
   code VARCHAR(80) NOT NULL,
   title VARCHAR(160) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   exam_code VARCHAR(30) NULL,
   summary VARCHAR(500) NOT NULL,
-  units JSON NOT NULL DEFAULT '[]',
+  units JSON NOT NULL DEFAULT ('[]'),
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','rejected','retired')),
   review_note VARCHAR(500) NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

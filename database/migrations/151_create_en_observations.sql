@@ -6,14 +6,14 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for en_observations).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS en_observations (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  appraisal_id UUID NOT NULL,
-  observer_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  appraisal_id CHAR(36) NOT NULL,
+  observer_id CHAR(36) NOT NULL,
   observed_at DATETIME(3) NOT NULL,
   class_ref VARCHAR(60) NULL,
   scores JSON NOT NULL,

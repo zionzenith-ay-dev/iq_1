@@ -9,4 +9,6 @@
 -- "referral" (a share of a plan bought through the educator's link).
 
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));
+  MODIFY source_type VARCHAR(10) NOT NULL;
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));

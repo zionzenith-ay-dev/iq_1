@@ -60,5 +60,8 @@ final class CoursesAndCredentialsTest extends TestCase
     public function test_canonical_json_ignores_key_order(): void
     {
         $this->assertSame(cred_canonical(['b' => 1, 'a' => 2]), cred_canonical(['a' => 2, 'b' => 1]));
+        // Nested objects too (MySQL's JSON type reorders keys); lists keep their order.
+        $this->assertSame(cred_canonical(['d' => ['y' => 1, 'x' => [3, 1]], 'a' => 2]), cred_canonical(['a' => 2, 'd' => ['x' => [3, 1], 'y' => 1]]));
+        $this->assertSame('{"a":2,"d":{"y":1,"x":[3,1]}}', cred_canonical(['d' => ['y' => 1, 'x' => [3, 1]], 'a' => 2], true));
     }
 }

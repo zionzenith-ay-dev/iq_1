@@ -9,5 +9,5 @@
 -- royalties show on /author/earnings. Admins still review and publish every item.
 
 ALTER TABLE rs_items
-  ADD COLUMN IF NOT EXISTS author_user_id UUID NULL,
-  ADD KEY IF NOT EXISTS ix_rs_author (author_user_id);
+  ADD COLUMN author_user_id CHAR(36) NULL,
+  ADD KEY ix_rs_author (author_user_id);

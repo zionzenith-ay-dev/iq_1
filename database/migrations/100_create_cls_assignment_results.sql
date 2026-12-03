@@ -9,9 +9,9 @@
 -- Table design: docs/DATABASE.md §5.12.
 
 CREATE TABLE IF NOT EXISTS cls_assignment_results (
-  assignment_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  assignment_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   attempts SMALLINT NOT NULL DEFAULT 0,
   best_pct TINYINT UNSIGNED NULL,
   completed_at DATETIME(3) NULL,

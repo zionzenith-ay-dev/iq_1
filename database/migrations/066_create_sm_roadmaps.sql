@@ -11,14 +11,14 @@
 -- Table design: docs/DATABASE.md §5.6.
 
 CREATE TABLE IF NOT EXISTS sm_roadmaps (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   source VARCHAR(12) NOT NULL DEFAULT 'subject' CHECK (source IN ('diagnostic','subject','teacher')),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
-  assigned_by UUID NULL,
+  assigned_by CHAR(36) NULL,
   version INT NOT NULL DEFAULT 1,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

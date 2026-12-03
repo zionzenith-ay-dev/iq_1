@@ -10,9 +10,9 @@
 -- code runner (step 3.2). Deviation from DATABASE.md: one row per project (not per run) until the runner exists.
 
 CREATE TABLE IF NOT EXISTS tk_lab_runs (
-  id UUID NOT NULL PRIMARY KEY,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   language VARCHAR(10) NOT NULL DEFAULT 'html' CHECK (language IN ('html')),
   code MEDIUMTEXT NOT NULL,

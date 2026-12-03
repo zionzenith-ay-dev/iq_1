@@ -10,7 +10,7 @@
 -- Applied with: php scripts/db-migrate.php --ai   (to DB_AI_NAME, default iqskool_ai; MariaDB 11.7+ for VECTOR)
 
 CREATE TABLE IF NOT EXISTS rag_eval_runs (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   model_deployment VARCHAR(60) NOT NULL,
   template_id VARCHAR(60) NOT NULL,
   template_version VARCHAR(20) NOT NULL,

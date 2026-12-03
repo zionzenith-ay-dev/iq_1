@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for cat_products).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS cat_products (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   code VARCHAR(60) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('plan','bulk_plan','seat_license','course_addon','event_entry','resource','cpd_course')),
   tier VARCHAR(8) NULL CHECK (tier IN ('free','pro','elite','genius')),
@@ -18,7 +18,7 @@ CREATE TABLE IF NOT EXISTS cat_products (
   summary VARCHAR(255) NOT NULL DEFAULT '',
   min_learners SMALLINT NULL,
   max_learners SMALLINT NULL,
-  features JSON NOT NULL DEFAULT '{}',
+  features JSON NOT NULL DEFAULT ('{}'),
   sort_order SMALLINT NOT NULL DEFAULT 0,
   active BOOLEAN NOT NULL DEFAULT TRUE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

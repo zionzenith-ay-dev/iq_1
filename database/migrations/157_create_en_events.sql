@@ -9,7 +9,7 @@
 -- CPD hours attending earns. Sign-ups are in en_event_registrations.
 
 CREATE TABLE IF NOT EXISTS en_events (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   title VARCHAR(160) NOT NULL,
   summary VARCHAR(600) NOT NULL,
   host VARCHAR(120) NOT NULL,

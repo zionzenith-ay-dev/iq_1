@@ -6,12 +6,12 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_learner_logins).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_learner_logins (
-  learner_id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   method VARCHAR(10) NOT NULL CHECK (method IN ('pin','picture','password','sso')),
   username VARCHAR(60) NULL,
   secret_hash VARCHAR(255) NOT NULL,

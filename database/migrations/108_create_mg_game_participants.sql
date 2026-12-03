@@ -6,13 +6,13 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for mg_game_participants).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS mg_game_participants (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   seat TINYINT NOT NULL,
-  learner_id UUID NULL,
+  learner_id CHAR(36) NULL,
   ai_level TINYINT NULL,
   score FLOAT NULL,
   rating_delta FLOAT NULL,

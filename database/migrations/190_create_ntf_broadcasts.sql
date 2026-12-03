@@ -10,7 +10,7 @@
 -- scripts/broadcasts-send.php sends scheduled ones every five minutes. Messages to learners must be child-safe.
 
 CREATE TABLE IF NOT EXISTS ntf_broadcasts (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   title VARCHAR(160) NOT NULL,
   body VARCHAR(500) NOT NULL DEFAULT '',
   link VARCHAR(255) NULL,
@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS ntf_broadcasts (
   scheduled_at DATETIME(3) NOT NULL,
   sent_at DATETIME(3) NULL,
   sent_count INT NOT NULL DEFAULT 0,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_bc_due (status, scheduled_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -10,10 +10,10 @@
 -- practice pages already keep answers on the server.
 
 CREATE TABLE IF NOT EXISTS cnt_item_versions (
-  item_id UUID NOT NULL,
+  item_id CHAR(36) NOT NULL,
   version INT NOT NULL,
   body JSON NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (item_id, version),
   CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id) ON DELETE CASCADE

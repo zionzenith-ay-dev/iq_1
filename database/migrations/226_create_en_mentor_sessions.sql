@@ -9,17 +9,17 @@
 -- completing a session (with notes) releases its minutes from escrow after the family's dispute window.
 
 CREATE TABLE IF NOT EXISTS en_mentor_sessions (
-  id UUID NOT NULL,
-  subscription_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
   topic VARCHAR(160) NOT NULL,
   meeting_link VARCHAR(300) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled')),
   notes VARCHAR(1000) NULL,
-  cancelled_by UUID NULL,
+  cancelled_by CHAR(36) NULL,
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

@@ -9,8 +9,8 @@
 -- their growth page. Estimates per use, set in code.
 
 CREATE TABLE IF NOT EXISTS en_time_saved_log (
-id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
   tool VARCHAR(30) NOT NULL,
   minutes_saved INT NOT NULL,
   occurred_on DATE NOT NULL,

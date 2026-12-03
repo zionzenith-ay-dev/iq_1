@@ -46,7 +46,7 @@ function session_boot(): void
     $redis = (string) config('redis.url');
     if ($redis !== '' && extension_loaded('redis')) {
         ini_set('session.save_handler', 'redis');
-        ini_set('session.save_path', $redis);
+        ini_set('session.save_path', redis_session_path($redis));
     }
     session_name((string) config('security.session_name'));
     session_set_cookie_params([
@@ -121,9 +121,7 @@ function rate_hit(string $key, int $windowSeconds, int $add = 1): int
     $store = rate_limit_store();
     if ($store === 'redis') {
         try {
-            $parts = parse_url((string) config('redis.url'));
-            $r = new Redis();
-            $r->connect($parts['host'] ?? '127.0.0.1', (int) ($parts['port'] ?? 6379), 1.0);
+            $r = redis_connect();
             $count = $add > 0 ? (int) $r->incrBy("rl:$bucket", $add) : (int) $r->get("rl:$bucket");
             if ($add > 0) {
                 $r->expire("rl:$bucket", $windowSeconds);
@@ -216,7 +214,7 @@ function turnstile_verify(string $token): bool
     }
     $ch = curl_init('https://challenges.cloudflare.com/turnstile/v0/siteverify');
     curl_setopt_array($ch, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 5, CURLOPT_PROTOCOLS => CURLPROTO_HTTPS,
-        CURLOPT_POSTFIELDS => http_build_query(['secret' => (string) config('security.bot.turnstile_secret'), 'response' => $token, 'remoteip' => (string) ($_SERVER['REMOTE_ADDR'] ?? '')])]);
+        CURLOPT_POSTFIELDS => http_build_query(['secret' => (string) config('security.bot.turnstile_secret'), 'response' => $token, 'remoteip' => client_ip()])]);
     $body = curl_exec($ch);
     curl_close($ch);
     $d = is_string($body) ? json_decode($body, true) : null;
@@ -238,7 +236,94 @@ function csv_put($fh, array $row): void
 /** Hashed client IP (never store raw IPs). */
 function client_ip_hash(): string
 {
-    return hash_hmac('sha256', (string) ($_SERVER['REMOTE_ADDR'] ?? ''), (string) env('APP_KEY', 'local-dev-key'), true);
+    return hash_hmac('sha256', client_ip(), (string) env('APP_KEY', 'local-dev-key'), true);
+}
+
+/**
+ * The visitor's address. REMOTE_ADDR, unless it is a trusted proxy (TRUSTED_PROXIES: a load balancer or App Service
+ * front end): then the right-most X-Forwarded-For entry that is not itself a trusted proxy. A visitor can prepend
+ * anything to X-Forwarded-For, which is why the list is read from the right and only behind a trusted proxy.
+ */
+function client_ip(): string
+{
+    return client_ip_from((string) ($_SERVER['REMOTE_ADDR'] ?? ''), (string) ($_SERVER['HTTP_X_FORWARDED_FOR'] ?? ''),
+        array_values(array_filter(array_map('trim', explode(',', (string) config('security.trusted_proxies'))))));
+}
+
+/** client_ip() without globals: the connecting address, the X-Forwarded-For header and the trusted ranges. */
+function client_ip_from(string $remote, string $forwardedFor, array $trusted): string
+{
+    if ($trusted === [] || !ip_in_ranges($remote, $trusted)) {
+        return $remote;
+    }
+    $hops = array_reverse(array_map('trim', explode(',', $forwardedFor)));
+    foreach ($hops as $hop) {
+        if (filter_var($hop, FILTER_VALIDATE_IP) === false) {
+            break;
+        }
+        if (!ip_in_ranges($hop, $trusted)) {
+            return $hop;
+        }
+    }
+    return $remote;
+}
+
+/** True when $ip is one of $ranges (addresses or CIDR ranges, IPv4 or IPv6). */
+function ip_in_ranges(string $ip, array $ranges): bool
+{
+    $bin = @inet_pton($ip);
+    if ($bin === false) {
+        return false;
+    }
+    foreach ($ranges as $range) {
+        [$net, $bits] = array_pad(explode('/', (string) $range, 2), 2, null);
+        $netBin = @inet_pton((string) $net);
+        if ($netBin === false || strlen($netBin) !== strlen($bin)) {
+            continue;
+        }
+        $bits = $bits === null ? strlen($bin) * 8 : max(0, min((int) $bits, strlen($bin) * 8));
+        $bytes = intdiv($bits, 8);
+        $rest = $bits % 8;
+        if (substr($bin, 0, $bytes) !== substr($netBin, 0, $bytes)) {
+            continue;
+        }
+        if ($rest === 0 || ((ord($bin[$bytes]) ^ ord($netBin[$bytes])) & (0xFF << (8 - $rest)) & 0xFF) === 0) {
+            return true;
+        }
+    }
+    return false;
+}
+
+/**
+ * Connect to Redis from REDIS_URL: tcp://host:6379, or rediss:// / tls:// for TLS (Azure Managed Redis, AWS
+ * ElastiCache with in-transit encryption), with an optional password (rediss://:password@host:6380 or
+ * rediss://user:password@host:6380).
+ */
+function redis_connect(float $timeout = 1.0): Redis
+{
+    $p = parse_url((string) config('redis.url')) ?: [];
+    $tls = in_array(strtolower((string) ($p['scheme'] ?? 'tcp')), ['rediss', 'tls'], true);
+    $r = new Redis();
+    $r->connect(($tls ? 'tls://' : '') . ($p['host'] ?? '127.0.0.1'), (int) ($p['port'] ?? 6379), $timeout);
+    if (isset($p['pass']) && $p['pass'] !== '') {
+        $r->auth(isset($p['user']) && $p['user'] !== '' ? [rawurldecode($p['user']), rawurldecode($p['pass'])] : rawurldecode($p['pass']));
+    }
+    return $r;
+}
+
+/** REDIS_URL as a phpredis session.save_path (tls:// for TLS, ?auth= for the password). */
+function redis_session_path(string $url): string
+{
+    $p = parse_url($url) ?: [];
+    $tls = in_array(strtolower((string) ($p['scheme'] ?? 'tcp')), ['rediss', 'tls'], true);
+    $path = ($tls ? 'tls://' : 'tcp://') . ($p['host'] ?? '127.0.0.1') . ':' . ($p['port'] ?? 6379);
+    if (isset($p['pass']) && $p['pass'] !== '') {
+        $auth = isset($p['user']) && $p['user'] !== ''
+            ? 'auth[]=' . rawurlencode(rawurldecode($p['user'])) . '&auth[]=' . rawurlencode(rawurldecode($p['pass']))
+            : 'auth=' . rawurlencode(rawurldecode($p['pass']));
+        $path .= '?' . $auth;
+    }
+    return $path;
 }
 
 function flash(string $type, string $message): void

@@ -10,9 +10,9 @@
 -- Table design: docs/DATABASE.md §5.12.
 
 CREATE TABLE IF NOT EXISTS cls_assignments (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  class_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  class_id CHAR(36) NOT NULL,
   module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet')),
   ref VARCHAR(140) NOT NULL,
   title VARCHAR(160) NOT NULL,
@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS cls_assignments (
   opens_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   due_at DATETIME(3) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','closed')),
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_as_class (class_id, status, due_at),
   CONSTRAINT fk_as_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE

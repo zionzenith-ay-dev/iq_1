@@ -6,12 +6,12 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for en_appraisal_frameworks).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS en_appraisal_frameworks (
-  id UUID PRIMARY KEY,
-  org_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NULL,
   code VARCHAR(40) NOT NULL,
   name VARCHAR(160) NOT NULL,
   version INT NOT NULL DEFAULT 1,

@@ -11,9 +11,9 @@
 -- Table design: docs/DATABASE.md §5.8.
 
 CREATE TABLE IF NOT EXISTS ep_cbt_sessions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   exam_code VARCHAR(30) NOT NULL,
   item_refs JSON NOT NULL,
   minutes SMALLINT NOT NULL,

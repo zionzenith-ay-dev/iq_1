@@ -10,7 +10,7 @@
 -- (libsodium secretbox, APP_KEY) because Kuda transfers and the manual bank file need it at send time.
 
 CREATE TABLE IF NOT EXISTS en_payout_accounts (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   provider VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','kuda','manual')),
   bank_code VARCHAR(12) NOT NULL,
   bank_name VARCHAR(80) NOT NULL,

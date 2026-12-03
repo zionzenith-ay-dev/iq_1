@@ -9,8 +9,8 @@
 -- for a question (mastery updates after an answer).
 
 CREATE TABLE IF NOT EXISTS cnt_item_skills (
-item_id UUID NOT NULL,
-  skill_id UUID NOT NULL,
+item_id CHAR(36) NOT NULL,
+  skill_id CHAR(36) NOT NULL,
   weight TINYINT NOT NULL DEFAULT 1,
   PRIMARY KEY (item_id, skill_id),
   KEY ix_is_skill (skill_id, item_id),

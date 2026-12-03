@@ -6,18 +6,18 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for aud_audit_log).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS aud_audit_log (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   actor_type VARCHAR(8) NOT NULL CHECK (actor_type IN ('user','learner','staff','system','public')),
-  actor_id UUID NULL,
-  org_id UUID NULL,
+  actor_id CHAR(36) NULL,
+  org_id CHAR(36) NULL,
   action VARCHAR(60) NOT NULL,
   target_type VARCHAR(30) NULL,
-  target_id UUID NULL,
+  target_id CHAR(36) NULL,
   ip_hash BINARY(32) NULL,
   request_id VARCHAR(40) NULL,
   details JSON NULL,

@@ -6,13 +6,13 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for rs_reading_progress).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS rs_reading_progress (
-  learner_id UUID NOT NULL,
-  item_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  item_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   position VARCHAR(120) NOT NULL DEFAULT '',
   percent TINYINT NOT NULL DEFAULT 0,
   minutes_read INT NOT NULL DEFAULT 0,

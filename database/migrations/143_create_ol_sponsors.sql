@@ -9,12 +9,12 @@
 -- pages never show sponsor links — SG-09). Shown only once approved.
 
 CREATE TABLE IF NOT EXISTS ol_sponsors (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   name VARCHAR(160) NOT NULL,
   website VARCHAR(255) NULL,
   tier VARCHAR(8) NOT NULL DEFAULT 'partner' CHECK (tier IN ('title','gold','partner')),
-  season_id UUID NULL,
-  contest_id UUID NULL,
+  season_id CHAR(36) NULL,
+  contest_id CHAR(36) NULL,
   approved_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_sponsor_contest (contest_id),

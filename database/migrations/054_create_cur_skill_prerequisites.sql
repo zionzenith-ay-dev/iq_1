@@ -8,8 +8,8 @@
 -- Skill B needs skill A first. The app refuses links that would create a cycle. Table design: DATABASE.md §5.5.
 
 CREATE TABLE IF NOT EXISTS cur_skill_prerequisites (
-  skill_id UUID NOT NULL,
-  prerequisite_id UUID NOT NULL,
+  skill_id CHAR(36) NOT NULL,
+  prerequisite_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (skill_id, prerequisite_id),
   KEY ix_pre_reverse (prerequisite_id),

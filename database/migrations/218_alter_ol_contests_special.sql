@@ -9,7 +9,6 @@
 -- competitions (one-off events such as an Independence Day challenge or a partner-sponsored contest). Daily, weekly and
 -- monthly contests stay as practice rounds. This adds 'special' to the allowed contest kinds.
 
--- The original column-level CHECK on kind is removed by restating the column without it.
-ALTER TABLE ol_contests MODIFY kind VARCHAR(10) NOT NULL;
-ALTER TABLE ol_contests DROP CONSTRAINT IF EXISTS chk_contest_kind;
+-- The named CHECK from 133 is dropped and added again with the new kind (works on MariaDB and MySQL).
+ALTER TABLE ol_contests DROP CONSTRAINT chk_contest_kind;
 ALTER TABLE ol_contests ADD CONSTRAINT chk_contest_kind CHECK (kind IN ('daily','weekly','monthly','qualifier','final','special'));

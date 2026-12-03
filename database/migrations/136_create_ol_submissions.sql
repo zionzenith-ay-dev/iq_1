@@ -8,8 +8,8 @@
 -- A learner's answer to one contest problem (the latest before they finish or time runs out), marked on the server.
 
 CREATE TABLE IF NOT EXISTS ol_submissions (
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
   answer VARCHAR(200) NOT NULL,
   correct BOOLEAN NOT NULL,

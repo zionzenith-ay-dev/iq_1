@@ -6,15 +6,15 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for en_appraisals).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS en_appraisals (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  cycle_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
-  appraiser_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  cycle_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
+  appraiser_id CHAR(36) NOT NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'not_started'
     CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
   ratings JSON NULL,

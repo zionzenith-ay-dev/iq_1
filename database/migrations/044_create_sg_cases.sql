@@ -6,13 +6,13 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for sg_cases).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS sg_cases (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','escalated','closed')),
-  owner_staff_id UUID NULL,
+  owner_staff_id CHAR(36) NULL,
   outcome VARCHAR(30) NULL,
   summary TEXT NULL,
   opened_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

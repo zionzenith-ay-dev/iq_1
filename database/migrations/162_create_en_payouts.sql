@@ -6,18 +6,20 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for en_payouts).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS en_payouts (
-  id UUID PRIMARY KEY,
-  tutor_user_id UUID NOT NULL,
-  source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment')),
-  source_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  tutor_user_id CHAR(36) NOT NULL,
+  source_type VARCHAR(10) NOT NULL,
+  CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment')),
+  source_id CHAR(36) NOT NULL,
   period CHAR(7) NOT NULL,
   amount_minor BIGINT NOT NULL,
   currency CHAR(3) NOT NULL DEFAULT 'NGN',
-  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','paid','held')),
+  status VARCHAR(10) NOT NULL DEFAULT 'pending',
+  CONSTRAINT chk_en_payouts_status CHECK (status IN ('pending','approved','paid','held')),
   paid_at DATETIME(3) NULL,
   provider_ref VARCHAR(100) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

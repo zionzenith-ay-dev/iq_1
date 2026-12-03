@@ -21,11 +21,26 @@ function cred_public_key_b64(): string
     return base64_encode(sodium_crypto_sign_publickey(cred_keypair()));
 }
 
-/** Canonical JSON (sorted keys) so signatures are stable. */
-function cred_canonical(array $payload): string
+/**
+ * Canonical JSON so signatures are stable: keys sorted at every level, because MySQL's JSON type stores objects in
+ * its own key order. $legacy sorts only the top level (certificates signed before December 2026).
+ */
+function cred_canonical(array $payload, bool $legacy = false): string
 {
-    ksort($payload);
-    return json_encode($payload, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    if ($legacy) {
+        ksort($payload);
+        return json_encode($payload, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+    }
+    $sort = static function (mixed $v) use (&$sort): mixed {
+        if (!is_array($v)) {
+            return $v;
+        }
+        if (!array_is_list($v)) {
+            ksort($v);
+        }
+        return array_map($sort, $v);
+    };
+    return json_encode($sort($payload), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
 }
 
 /** Issue (or return the existing) credential for a definition and holder. Returns the verification code. */
@@ -72,8 +87,14 @@ function cred_verify(string $code): ?array
         return null;
     }
     $doc = json_decode((string) $row['signed_payload'], true);
-    $sigOk = is_array($doc) && ($doc['key_id'] ?? '') === CRED_KEY_ID
-        && sodium_crypto_sign_verify_detached((string) base64_decode((string) $doc['signature']), cred_canonical($doc['payload']), sodium_crypto_sign_publickey(cred_keypair()));
+    $sigOk = false;
+    if (is_array($doc) && ($doc['key_id'] ?? '') === CRED_KEY_ID && is_array($doc['payload'] ?? null)) {
+        $sig = (string) base64_decode((string) ($doc['signature'] ?? ''));
+        $pk = sodium_crypto_sign_publickey(cred_keypair());
+        $sigOk = strlen($sig) === SODIUM_CRYPTO_SIGN_BYTES
+            && (sodium_crypto_sign_verify_detached($sig, cred_canonical($doc['payload']), $pk)
+                || sodium_crypto_sign_verify_detached($sig, cred_canonical($doc['payload'], true), $pk));
+    }
     $p = $doc['payload'] ?? [];
     $out = ['valid' => $sigOk && $row['revoked_at'] === null && ($row['expires_at'] === null || strtotime($row['expires_at'] . ' UTC') > time()),
             'kind' => 'ednet', 'title' => $p['title'] ?? '', 'holder' => $p['holder'] ?? '', 'issued_at' => $p['issued_at'] ?? $row['issued_at'], 'details' => $p['details'] ?? []];

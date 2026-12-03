@@ -19,7 +19,7 @@ CREATE TABLE IF NOT EXISTS en_etutor_rates (
   register_plan_bps INT NOT NULL CHECK (register_plan_bps BETWEEN 0 AND 5000),
   register_addon_bps INT NOT NULL CHECK (register_addon_bps BETWEEN 0 AND 5000),
   register_months TINYINT NOT NULL DEFAULT 2 CHECK (register_months BETWEEN 0 AND 12),
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (tier)

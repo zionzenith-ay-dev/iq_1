@@ -6,7 +6,8 @@
  *   3. SQL in includes/ uses ? placeholders: no PHP variables interpolated into SQL strings, except $in (a generated
  *      "?, ?, ?" list) and fixed fragments on a line marked "// sql: fixed fragment" (e.g. a WHERE chosen in code).
  *   4. Every UPDATE and DELETE in includes/ has a WHERE clause (never touches every row of a tenant table).
- *   5. With --base=<git ref>: migrations already on that ref are unchanged (a placeholder being written is allowed).
+ *   5. With --base=<git ref>: migrations already on that ref are unchanged (a placeholder being written is allowed, and
+ *      so is a file whose old checksum is in database/legacy-checksums.tsv).
  *   6. No dangerous functions in code that serves requests (public/, includes/, templates/, lang/, config/): eval,
  *      shell commands, dynamic code, extract() of request data, and unserialize() without allowed_classes => false.
  *      Scripts in scripts/ may run shell commands. (docs/security-qa-checklist.md SQ-C09)
@@ -107,11 +108,18 @@ if ($base !== null) {
     if ($code !== 0) {
         $fail[] = 'migration-check       could not compare with ' . $base . ': ' . implode(' ', $changed);
     } else {
+        $legacySums = [];
+        foreach (is_file("$root/database/legacy-checksums.tsv") ? (file("$root/database/legacy-checksums.tsv", FILE_IGNORE_NEW_LINES) ?: []) : [] as $line) {
+            $legacySums[] = explode("\t", $line)[2] ?? '';
+        }
         foreach ($changed as $path) {
             exec('git -C ' . escapeshellarg($root) . ' show ' . escapeshellarg("$base:$path") . ' 2>/dev/null', $old);
             $wasPlaceholder = str_contains(implode("\n", $old), 'STATUS:  PLACEHOLDER');
+            // The MySQL-compatibility rewrite: the old checksum is listed, and db-migrate.php accepts it.
+            $legacy = in_array(hash('sha256', implode("\n", $old) . "\n"), $legacySums, true)
+                || in_array(hash('sha256', implode("\n", $old)), $legacySums, true);
             $old = [];
-            if (!$wasPlaceholder) {
+            if (!$wasPlaceholder && !$legacy) {
                 $fail[] = "migration-edited      $path (add a new migration instead)";
             }
         }

@@ -12,10 +12,10 @@
 -- Table design: docs/DATABASE.md §3 (ntf_) and §7.
 
 CREATE TABLE IF NOT EXISTS ntf_deliveries (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   recipient_type VARCHAR(8) NOT NULL CHECK (recipient_type IN ('user','learner')),
-  recipient_id UUID NOT NULL,
+  recipient_id CHAR(36) NOT NULL,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
   title VARCHAR(160) NOT NULL,

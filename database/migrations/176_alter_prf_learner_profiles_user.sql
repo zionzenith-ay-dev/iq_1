@@ -7,5 +7,5 @@
 -- Spec:    docs/auth-guide.md · docs/roles.md
 
 ALTER TABLE prf_learner_profiles
-  ADD COLUMN user_id UUID NULL AFTER org_id,
+  ADD COLUMN user_id CHAR(36) NULL AFTER org_id,
   ADD UNIQUE KEY uq_learner_user (user_id);

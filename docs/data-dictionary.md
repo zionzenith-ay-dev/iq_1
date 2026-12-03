@@ -10,9 +10,9 @@
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `owner_type` | varchar(10) |  |  | MUL |
-| `owner_id` | uuid |  |  |  |
+| `owner_id` | char(36) |  |  |  |
 | `name` | varchar(60) |  |  |  |
 | `prefix` | char(8) |  |  |  |
 | `token_hash` | binary(32) |  |  | UNI |
@@ -28,7 +28,7 @@ Keys: index `ix_token_owner` (owner_type,owner_id) · PK (id) · unique `uq_toke
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `password_hash` | varchar(255) | yes |  |  |
 | `password_set_at` | datetime(3) | yes |  |  |
 | `failed_attempts` | smallint(6) |  | 0 |  |
@@ -42,10 +42,10 @@ Keys: PK (user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `label` | varchar(80) | yes |  |  |
-| `trusted_by` | uuid |  |  |  |
+| `trusted_by` | char(36) |  |  |  |
 | `token_hash` | binary(32) |  |  | UNI |
 | `last_seen_at` | datetime(3) | yes |  |  |
 | `revoked_at` | datetime(3) | yes |  |  |
@@ -58,9 +58,9 @@ Keys: index `ix_device_org` (org_id) · PK (id) · unique `uq_device_token` (tok
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `purpose` | varchar(16) |  |  |  |
-| `user_id` | uuid |  |  | MUL |
+| `user_id` | char(36) |  |  | MUL |
 | `email` | varchar(254) |  |  |  |
 | `token_hash` | binary(32) |  |  | UNI |
 | `expires_at` | datetime(3) |  |  |  |
@@ -73,8 +73,8 @@ Keys: index `ix_email_token_user` (user_id,purpose) · PK (id) · unique `uq_ema
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `learner_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `method` | varchar(10) |  |  |  |
 | `username` | varchar(60) | yes |  |  |
 | `secret_hash` | varchar(255) |  |  |  |
@@ -89,8 +89,8 @@ Keys: PK (learner_id) · unique `uq_learner_username` (org_id,username)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `user_id` | char(36) |  |  | MUL |
 | `type` | varchar(10) |  |  |  |
 | `secret_enc` | varbinary(512) | yes |  |  |
 | `label` | varchar(80) | yes |  |  |
@@ -104,8 +104,8 @@ Keys: index `ix_mfa_user` (user_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `user_id` | char(36) |  |  | MUL |
 | `provider` | varchar(20) |  |  | MUL |
 | `provider_subject` | varchar(255) |  |  |  |
 | `email` | varchar(254) | yes |  |  |
@@ -119,7 +119,7 @@ Keys: index `fk_oauth_user` (user_id) · PK (id) · unique `uq_oauth` (provider,
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `purpose` | varchar(20) |  |  |  |
 | `destination_hash` | binary(32) |  |  | MUL |
 | `channel` | varchar(10) |  |  |  |
@@ -135,9 +135,9 @@ Keys: index `ix_otp_dest` (destination_hash,purpose,expires_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `role` | varchar(20) |  |  | PRI |
-| `granted_by` | uuid | yes |  |  |
+| `granted_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (user_id,role)
@@ -146,7 +146,7 @@ Keys: PK (user_id,role)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `email` | varchar(254) | yes |  | UNI |
 | `phone_enc` | varbinary(255) | yes |  |  |
 | `phone_hash` | binary(32) | yes |  | UNI |
@@ -176,9 +176,9 @@ Keys: PK (id) · unique `uq_users_email` (email) · unique `uq_users_phone` (pho
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `subject_pseudo_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `subject_pseudo_id` | char(36) |  |  | MUL |
 | `feature` | varchar(24) |  |  |  |
 | `context_ref` | longtext | yes |  |  |
 | `model_deployment` | varchar(60) |  |  |  |
@@ -190,10 +190,10 @@ Keys: index `ix_aic_subject` (subject_pseudo_id,created_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `message_id` | uuid |  |  | MUL |
-| `conversation_id` | uuid |  |  | MUL |
-| `rated_by` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `message_id` | char(36) |  |  | MUL |
+| `conversation_id` | char(36) |  |  | MUL |
+| `rated_by` | char(36) |  |  |  |
 | `rating` | tinyint(4) |  |  |  |
 | `reason` | varchar(20) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -204,8 +204,8 @@ Keys: index `ix_aif_conv` (conversation_id) · PK (id) · unique `uq_aif` (messa
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `conversation_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `conversation_id` | char(36) |  |  | MUL |
 | `role` | varchar(10) |  |  |  |
 | `body` | text |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -216,8 +216,8 @@ Keys: index `ix_aim_conv` (conversation_id,created_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `conversation_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `conversation_id` | char(36) |  |  | MUL |
 | `stage` | varchar(6) |  |  |  |
 | `category` | varchar(30) |  |  |  |
 | `action` | varchar(10) |  |  |  |
@@ -229,9 +229,9 @@ Keys: index `ix_aise_conv` (conversation_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `created_at` | datetime(3) |  | current_timestamp(3) | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `org_id` | char(36) |  |  | MUL |
 | `feature` | varchar(24) |  |  |  |
 | `model_deployment` | varchar(60) |  |  |  |
 | `prompt_tokens` | int(11) |  |  |  |
@@ -248,8 +248,8 @@ Keys: index `ix_aiu_org` (org_id,created_at) · PK (id,created_at)
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
 | `activity_date` | date |  |  | PRI |
-| `subject_pseudo_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `subject_pseudo_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `module` | varchar(10) |  |  | PRI |
 | `minutes` | int(11) |  | 0 |  |
 | `events` | int(11) |  | 0 |  |
@@ -277,10 +277,10 @@ Keys: index `ix_is_flagged` (flagged,p_correct) · PK (item_ref)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `event_time` | datetime(3) |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `subject_pseudo_id` | uuid |  |  | MUL |
+| `org_id` | char(36) |  |  | MUL |
+| `subject_pseudo_id` | char(36) |  |  | MUL |
 | `band` | varchar(8) |  |  |  |
 | `country` | char(2) |  | 'NG' |  |
 | `module` | varchar(10) |  |  | MUL |
@@ -302,14 +302,14 @@ Keys: index `ix_ev_module` (module,verb,event_time) · index `ix_ev_org_time` (o
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `at` | datetime(3) |  | current_timestamp(3) | PRI |
 | `actor_type` | varchar(8) |  |  | MUL |
-| `actor_id` | uuid | yes |  |  |
-| `org_id` | uuid | yes |  |  |
+| `actor_id` | char(36) | yes |  |  |
+| `org_id` | char(36) | yes |  |  |
 | `action` | varchar(60) |  |  |  |
 | `target_type` | varchar(30) | yes |  | MUL |
-| `target_id` | uuid | yes |  |  |
+| `target_id` | char(36) | yes |  |  |
 | `ip_hash` | binary(32) | yes |  |  |
 | `request_id` | varchar(40) | yes |  |  |
 | `details` | longtext | yes |  |  |
@@ -322,7 +322,7 @@ Keys: index `ix_aud_actor` (actor_type,actor_id,at) · index `ix_aud_target` (ta
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `org_id` | uuid |  |  | PRI |
+| `org_id` | char(36) |  |  | PRI |
 | `billing_email` | varchar(254) | yes |  |  |
 | `billing_name` | varchar(160) |  |  |  |
 | `tax_id` | varchar(40) | yes |  |  |
@@ -336,14 +336,14 @@ Keys: PK (org_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `learner_id` | uuid | yes |  | MUL |
-| `educator_id` | uuid | yes |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) | yes |  | MUL |
+| `educator_id` | char(36) | yes |  | MUL |
 | `feature` | varchar(80) |  |  |  |
 | `limits` | longtext |  | '{}' |  |
 | `source` | varchar(60) |  |  |  |
-| `invoice_id` | uuid | yes |  |  |
+| `invoice_id` | char(36) | yes |  |  |
 | `starts_at` | datetime(3) |  |  |  |
 | `expires_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -355,8 +355,8 @@ Keys: index `ix_ent_educator` (educator_id,feature,expires_at) · index `ix_ent_
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `hold_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `hold_id` | char(36) |  |  | MUL |
 | `kind` | varchar(8) |  |  |  |
 | `ref_type` | varchar(16) |  |  |  |
 | `ref_id` | varchar(40) |  |  |  |
@@ -367,12 +367,12 @@ Keys: index `ix_ent_educator` (educator_id,feature,expires_at) · index `ix_ent_
 | `status` | varchar(10) |  | 'waiting' | MUL |
 | `release_after` | datetime(3) |  |  |  |
 | `dispute_reason` | varchar(500) | yes |  |  |
-| `disputed_by` | uuid | yes |  |  |
+| `disputed_by` | char(36) | yes |  |  |
 | `disputed_at` | datetime(3) | yes |  |  |
-| `resolved_by` | uuid | yes |  |  |
+| `resolved_by` | char(36) | yes |  |  |
 | `resolution` | varchar(500) | yes |  |  |
-| `payout_id` | uuid | yes |  |  |
-| `refund_id` | uuid | yes |  |  |
+| `payout_id` | char(36) | yes |  |  |
+| `refund_id` | char(36) | yes |  |  |
 | `done_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -383,14 +383,14 @@ Keys: index `ix_escrow_due` (status,release_after) · PK (id) · unique `uq_escr
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `source_type` | varchar(10) |  |  | MUL |
-| `source_id` | uuid |  |  |  |
-| `invoice_id` | uuid |  |  |  |
-| `tutor_user_id` | uuid |  |  | MUL |
-| `payer_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  |  |
-| `org_id` | uuid | yes |  |  |
+| `source_id` | char(36) |  |  |  |
+| `invoice_id` | char(36) |  |  |  |
+| `tutor_user_id` | char(36) |  |  | MUL |
+| `payer_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  |  |
+| `org_id` | char(36) | yes |  |  |
 | `currency` | char(3) |  | 'NGN' |  |
 | `total_minor` | bigint(20) |  |  |  |
 | `fee_bps` | int(11) |  |  |  |
@@ -413,11 +413,11 @@ Keys: index `ix_escrow_close` (status,closes_on) · index `ix_escrow_payer` (pay
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `buyer_user_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `buyer_user_id` | char(36) | yes |  |  |
 | `number` | varchar(30) |  |  | UNI |
-| `subscription_id` | uuid | yes |  |  |
+| `subscription_id` | char(36) | yes |  |  |
 | `status` | varchar(10) |  |  |  |
 | `currency` | char(3) |  |  |  |
 | `subtotal_minor` | bigint(20) |  | 0 |  |
@@ -437,14 +437,14 @@ Keys: index `ix_inv_org` (org_id,status) · PK (id) · unique `uq_invoice_checko
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `invoice_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `invoice_id` | char(36) |  |  | MUL |
 | `description` | varchar(200) |  |  |  |
 | `item_type` | varchar(16) | yes |  |  |
 | `item_ref` | varchar(100) | yes |  |  |
-| `learner_id` | uuid | yes |  |  |
+| `learner_id` | char(36) | yes |  |  |
 | `term_months` | tinyint(4) | yes |  |  |
-| `price_id` | uuid | yes |  |  |
+| `price_id` | char(36) | yes |  |  |
 | `quantity` | int(11) |  | 1 |  |
 | `unit_amount_minor` | bigint(20) |  |  |  |
 | `amount_minor` | bigint(20) |  |  |  |
@@ -457,14 +457,14 @@ Keys: index `fk_il_invoice` (invoice_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `txn_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `txn_id` | char(36) |  |  | MUL |
 | `account` | varchar(40) |  |  | MUL |
-| `org_id` | uuid | yes |  |  |
+| `org_id` | char(36) | yes |  |  |
 | `amount_minor` | bigint(20) |  |  |  |
 | `currency` | char(3) |  |  |  |
 | `source_type` | varchar(20) |  |  |  |
-| `source_id` | uuid |  |  |  |
+| `source_id` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_ledger_account` (account,created_at) · index `ix_ledger_txn` (txn_id) · PK (id)
@@ -473,9 +473,9 @@ Keys: index `ix_ledger_account` (account,created_at) · index `ix_ledger_txn` (t
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `invoice_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `invoice_id` | char(36) | yes |  |  |
 | `provider` | varchar(12) |  |  | MUL |
 | `provider_ref` | varchar(100) |  |  |  |
 | `method` | varchar(16) | yes |  |  |
@@ -491,7 +491,7 @@ Keys: index `ix_pay_org` (org_id,created_at) · PK (id) · unique `uq_payment_re
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `provider` | varchar(20) |  |  | MUL |
 | `provider_event_id` | varchar(100) |  |  |  |
 | `payload` | longtext |  |  |  |
@@ -505,12 +505,12 @@ Keys: PK (id) · unique `uq_provider_event` (provider,provider_event_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `payment_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `payment_id` | char(36) |  |  | MUL |
 | `amount_minor` | bigint(20) |  |  |  |
 | `reason` | varchar(255) |  |  |  |
-| `requested_by` | uuid |  |  |  |
-| `approved_by` | uuid | yes |  |  |
+| `requested_by` | char(36) |  |  |  |
+| `approved_by` | char(36) | yes |  |  |
 | `status` | varchar(10) |  |  |  |
 | `provider_ref` | varchar(100) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -522,8 +522,8 @@ Keys: index `fk_ref_payment` (payment_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `status` | varchar(10) |  |  |  |
 | `provider` | varchar(12) |  |  |  |
 | `provider_ref` | varchar(100) | yes |  |  |
@@ -542,11 +542,11 @@ Keys: index `ix_sub_org` (org_id,status) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `subscription_id` | uuid |  |  | MUL |
-| `price_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `subscription_id` | char(36) |  |  | MUL |
+| `price_id` | char(36) |  |  |  |
 | `quantity` | int(11) |  | 1 |  |
-| `learner_id` | uuid | yes |  |  |
+| `learner_id` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -558,8 +558,8 @@ Keys: index `fk_si_sub` (subscription_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `product_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `product_id` | char(36) |  |  | MUL |
 | `region_code` | varchar(8) |  |  |  |
 | `currency` | char(3) |  |  |  |
 | `amount_minor` | bigint(20) |  |  |  |
@@ -578,7 +578,7 @@ Keys: PK (id) · unique `uq_price` (product_id,region_code,currency,billing_inte
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(60) |  |  | UNI |
 | `kind` | varchar(16) |  |  |  |
 | `tier` | varchar(8) | yes |  |  |
@@ -598,7 +598,7 @@ Keys: PK (id) · unique `uq_product_code` (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(30) |  |  | UNI |
 | `description` | varchar(200) |  | '' |  |
 | `discount_bps` | int(11) | yes |  |  |
@@ -632,7 +632,7 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `region_code` | varchar(8) |  |  | MUL |
 | `name` | varchar(40) |  |  |  |
 | `rate_bps` | int(11) |  |  |  |
@@ -649,9 +649,9 @@ Keys: index `ix_tax_region` (region_code,active_from) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `class_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `class_id` | char(36) |  |  | MUL |
 | `module` | varchar(10) |  |  |  |
 | `ref` | varchar(140) |  |  |  |
 | `title` | varchar(160) |  |  |  |
@@ -659,7 +659,7 @@ Keys: index `ix_tax_region` (region_code,active_from) · PK (id)
 | `opens_at` | datetime(3) |  | current_timestamp(3) |  |
 | `due_at` | datetime(3) | yes |  |  |
 | `status` | varchar(10) |  | 'open' |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_as_class` (class_id,status,due_at) · PK (id)
@@ -668,9 +668,9 @@ Keys: index `ix_as_class` (class_id,status,due_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `assignment_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `assignment_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
 | `attempts` | smallint(6) |  | 0 |  |
 | `best_pct` | tinyint(3) unsigned | yes |  |  |
 | `completed_at` | datetime(3) | yes |  |  |
@@ -682,12 +682,12 @@ Keys: index `ix_ar_learner` (learner_id) · PK (assignment_id,learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `name` | varchar(80) |  |  |  |
 | `class_level` | varchar(20) | yes |  |  |
 | `academic_year` | varchar(9) | yes |  |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `status` | varchar(10) |  | 'active' |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -698,9 +698,9 @@ Keys: index `ix_cls_org` (org_id,status) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `class_id` | uuid |  |  | PRI |
+| `class_id` | char(36) |  |  | PRI |
 | `member_type` | varchar(8) |  |  | PRI |
-| `member_id` | uuid |  |  | PRI |
+| `member_id` | char(36) |  |  | PRI |
 | `guardian_approved` | tinyint(1) |  | 0 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -712,12 +712,12 @@ Keys: index `ix_cm_member` (member_id) · PK (class_id,member_type,member_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
-| `guardian_user_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
+| `guardian_user_id` | char(36) |  |  |  |
 | `scope` | varchar(60) |  |  |  |
-| `policy_version_id` | uuid |  |  | MUL |
+| `policy_version_id` | char(36) |  |  | MUL |
 | `method` | varchar(24) |  |  |  |
 | `granted_at` | datetime(3) |  |  |  |
 | `revoked_at` | datetime(3) | yes |  |  |
@@ -732,10 +732,10 @@ Keys: index `fk_cns_policy` (policy_version_id) · PK (id) · unique `uq_consent
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `consent_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `consent_id` | char(36) |  |  | MUL |
 | `event` | varchar(10) |  |  |  |
-| `actor_user_id` | uuid |  |  |  |
+| `actor_user_id` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_ce_consent` (consent_id) · PK (id)
@@ -744,7 +744,7 @@ Keys: index `ix_ce_consent` (consent_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `policy` | varchar(30) |  |  | MUL |
 | `version` | varchar(20) |  |  |  |
 | `jurisdiction` | varchar(8) |  |  |  |
@@ -760,7 +760,7 @@ Keys: PK (id) · unique `uq_policy` (policy,version,jurisdiction)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `level_code` | varchar(20) |  |  | MUL |
 | `subject_code` | varchar(40) |  |  |  |
 | `version` | int(10) unsigned |  |  |  |
@@ -778,19 +778,19 @@ Keys: index `ix_cp_current` (is_current,level_code,subject_code) · PK (id) · u
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `type` | varchar(14) |  | 'mcq' |  |
 | `level_code` | varchar(20) |  |  | MUL |
 | `subject_code` | varchar(40) |  |  |  |
 | `topic_code` | varchar(60) |  |  |  |
-| `skill_id` | uuid | yes |  |  |
+| `skill_id` | char(36) | yes |  |  |
 | `source` | varchar(80) |  | 'original' |  |
 | `licence` | varchar(40) |  | 'iqskool' |  |
 | `status` | varchar(10) |  | 'draft' | MUL |
 | `current_version` | int(11) |  | 1 |  |
 | `published_version` | int(11) | yes |  |  |
-| `author_id` | uuid |  |  |  |
-| `reviewer_id` | uuid | yes |  |  |
+| `author_id` | char(36) |  |  |  |
+| `reviewer_id` | char(36) | yes |  |  |
 | `review_note` | varchar(500) | yes |  |  |
 | `published_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -802,7 +802,7 @@ Keys: index `ix_item_status` (status) · index `ix_item_topic` (level_code,subje
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `item_id` | uuid |  |  | PRI |
+| `item_id` | char(36) |  |  | PRI |
 | `exam_tag` | varchar(40) |  |  | PRI |
 
 Keys: index `ix_iet_tag` (exam_tag,item_id) · PK (item_id,exam_tag)
@@ -811,8 +811,8 @@ Keys: index `ix_iet_tag` (exam_tag,item_id) · PK (item_id,exam_tag)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `item_id` | uuid |  |  | PRI |
-| `skill_id` | uuid |  |  | PRI |
+| `item_id` | char(36) |  |  | PRI |
+| `skill_id` | char(36) |  |  | PRI |
 | `weight` | tinyint(4) |  | 1 |  |
 
 Keys: index `ix_is_skill` (skill_id,item_id) · PK (item_id,skill_id)
@@ -821,10 +821,10 @@ Keys: index `ix_is_skill` (skill_id,item_id) · PK (item_id,skill_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `item_id` | uuid |  |  | PRI |
+| `item_id` | char(36) |  |  | PRI |
 | `version` | int(11) |  |  | PRI |
 | `body` | longtext |  |  |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (item_id,version)
@@ -833,7 +833,7 @@ Keys: PK (item_id,version)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `slug` | varchar(80) |  |  | UNI |
 | `title` | varchar(200) |  |  |  |
 | `engine` | varchar(20) |  |  |  |
@@ -844,8 +844,8 @@ Keys: PK (item_id,version)
 | `instructions` | varchar(1000) |  | '' |  |
 | `config` | longtext |  |  |  |
 | `status` | varchar(10) |  | 'draft' |  |
-| `author_id` | uuid |  |  |  |
-| `reviewer_id` | uuid | yes |  |  |
+| `author_id` | char(36) |  |  |  |
+| `reviewer_id` | char(36) | yes |  |  |
 | `published_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -856,7 +856,7 @@ Keys: index `ix_lab_level` (level_code,status) · PK (id) · unique `uq_lab_slug
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `kind` | varchar(12) |  | 'studymate' | MUL |
 | `level_code` | varchar(20) |  |  |  |
 | `subject_code` | varchar(40) |  |  |  |
@@ -865,8 +865,8 @@ Keys: index `ix_lab_level` (level_code,status) · PK (id) · unique `uq_lab_slug
 | `status` | varchar(10) |  | 'draft' | MUL |
 | `current_version` | int(11) |  | 1 |  |
 | `published_version` | int(11) | yes |  |  |
-| `author_id` | uuid |  |  |  |
-| `reviewer_id` | uuid | yes |  |  |
+| `author_id` | char(36) |  |  |  |
+| `reviewer_id` | char(36) | yes |  |  |
 | `review_note` | varchar(500) | yes |  |  |
 | `published_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -878,10 +878,10 @@ Keys: index `ft_lesson_title` (title) · index `ix_lesson_status` (status) · PK
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `lesson_id` | uuid |  |  | PRI |
+| `lesson_id` | char(36) |  |  | PRI |
 | `version` | int(11) |  |  | PRI |
 | `body` | longtext |  |  |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (lesson_id,version)
@@ -890,7 +890,7 @@ Keys: PK (lesson_id,version)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `storage_key` | varchar(255) |  |  | UNI |
 | `kind` | varchar(8) |  |  |  |
 | `mime` | varchar(80) |  |  |  |
@@ -903,7 +903,7 @@ Keys: PK (lesson_id,version)
 | `licence` | varchar(60) |  | 'iqskool-owned' |  |
 | `sha256` | binary(32) |  |  | MUL |
 | `status` | varchar(10) |  | 'review' | MUL |
-| `uploaded_by` | uuid |  |  |  |
+| `uploaded_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_ma_sha` (sha256) · index `ix_ma_status` (status,created_at) · PK (id) · unique `uq_ma_key` (storage_key)
@@ -914,7 +914,7 @@ Keys: index `ix_ma_sha` (sha256) · index `ix_ma_status` (status,created_at) · 
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `exam_code` | varchar(30) |  |  | MUL |
 | `subject_code` | varchar(40) |  |  |  |
 | `level_code` | varchar(20) |  |  |  |
@@ -963,7 +963,7 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `level_code` | varchar(20) |  |  | MUL |
 | `subject_code` | varchar(40) |  |  |  |
 | `code` | varchar(80) |  |  |  |
@@ -971,7 +971,7 @@ Keys: PK (code)
 | `topic_code` | varchar(60) | yes |  |  |
 | `description` | varchar(500) |  | '' |  |
 | `sort_order` | int(11) |  | 0 |  |
-| `created_by` | uuid | yes |  |  |
+| `created_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -981,7 +981,7 @@ Keys: index `ix_skill_topic` (level_code,subject_code,topic_code) · PK (id) · 
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `skill_id` | uuid |  |  | PRI |
+| `skill_id` | char(36) |  |  | PRI |
 | `framework_code` | varchar(20) |  |  | PRI |
 | `class_level` | varchar(12) |  |  | PRI |
 | `term` | tinyint(4) | yes |  |  |
@@ -994,8 +994,8 @@ Keys: index `ix_sfm_level` (framework_code,class_level,term) · PK (skill_id,fra
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `skill_id` | uuid |  |  | PRI |
-| `prerequisite_id` | uuid |  |  | PRI |
+| `skill_id` | char(36) |  |  | PRI |
+| `prerequisite_id` | char(36) |  |  | PRI |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_pre_reverse` (prerequisite_id) · PK (skill_id,prerequisite_id)
@@ -1020,9 +1020,9 @@ Keys: index `ft_subject_name` (name) · PK (level_code,code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `job_id` | uuid |  |  | MUL |
-| `educator_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `job_id` | char(36) |  |  | MUL |
+| `educator_id` | char(36) |  |  |  |
 | `cover_note` | text |  |  |  |
 | `shared_credentials` | longtext |  |  |  |
 | `status` | varchar(12) |  | 'submitted' |  |
@@ -1035,11 +1035,11 @@ Keys: PK (id) · unique `uq_app` (job_id,educator_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `cycle_id` | uuid |  |  | MUL |
-| `educator_id` | uuid |  |  | MUL |
-| `appraiser_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `cycle_id` | char(36) |  |  | MUL |
+| `educator_id` | char(36) |  |  | MUL |
+| `appraiser_id` | char(36) |  |  |  |
 | `status` | varchar(16) |  | 'not_started' |  |
 | `ratings` | longtext | yes |  |  |
 | `summary` | text | yes |  |  |
@@ -1057,16 +1057,16 @@ Keys: index `ix_appraisal_educator` (educator_id) · PK (id) · unique `uq_appra
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `framework_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `framework_id` | char(36) |  |  | MUL |
 | `name` | varchar(160) |  |  |  |
 | `kind` | varchar(10) |  | 'school' |  |
 | `opens_on` | date |  |  |  |
 | `closes_on` | date |  |  |  |
 | `settings` | longtext |  | '{}' |  |
 | `status` | varchar(12) |  | 'open' |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1076,14 +1076,14 @@ Keys: index `fk_cy_fw` (framework_id) · index `ix_cycle_org` (org_id) · PK (id
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `appraisal_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `appraisal_id` | char(36) |  |  | MUL |
 | `kind` | varchar(16) |  |  |  |
 | `title` | varchar(160) |  |  |  |
 | `ref` | varchar(255) |  |  |  |
 | `indicator_code` | varchar(12) | yes |  |  |
-| `added_by` | uuid |  |  |  |
+| `added_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1093,8 +1093,8 @@ Keys: index `ix_ev_appraisal` (appraisal_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid | yes |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) | yes |  | MUL |
 | `code` | varchar(40) |  |  |  |
 | `name` | varchar(160) |  |  |  |
 | `version` | int(11) |  | 1 |  |
@@ -1109,11 +1109,11 @@ Keys: PK (id) · unique `uq_fw` (org_id,code,version)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `tutor_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  | MUL |
-| `guardian_user_id` | uuid |  |  |  |
-| `org_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `tutor_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
+| `guardian_user_id` | char(36) |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `exam_code` | varchar(30) |  |  |  |
 | `subject` | varchar(60) | yes |  |  |
 | `tenure_months` | tinyint(4) |  |  |  |
@@ -1121,7 +1121,7 @@ Keys: PK (id) · unique `uq_fw` (org_id,code,version)
 | `monthly_rate_minor` | bigint(20) |  |  |  |
 | `total_minor` | bigint(20) |  |  |  |
 | `platform_fee_bps` | int(11) |  |  |  |
-| `invoice_id` | uuid | yes |  | MUL |
+| `invoice_id` | char(36) | yes |  | MUL |
 | `starts_on` | date | yes |  |  |
 | `ends_on` | date | yes |  |  |
 | `status` | varchar(16) |  | 'pending_payment' |  |
@@ -1135,11 +1135,11 @@ Keys: index `ix_booking_invoice` (invoice_id) · index `ix_booking_learner` (lea
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `owner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `owner_id` | char(36) |  |  | MUL |
 | `name` | varchar(120) |  |  |  |
 | `items` | longtext |  |  |  |
-| `shared_with_org` | uuid | yes |  |  |
+| `shared_with_org` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1149,7 +1149,7 @@ Keys: index `ix_col_owner` (owner_id,updated_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `slug` | varchar(60) |  |  | UNI |
 | `name` | varchar(120) |  |  |  |
 | `topic` | varchar(60) |  |  |  |
@@ -1164,7 +1164,7 @@ Keys: PK (id) · unique `uq_comm_slug` (slug)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `slug` | varchar(80) |  |  | UNI |
 | `title` | longtext |  |  |  |
 | `category` | varchar(30) |  |  |  |
@@ -1185,10 +1185,10 @@ Keys: PK (id) · unique `uq_cpd_slug` (slug)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `educator_id` | uuid |  |  | PRI |
-| `course_id` | uuid |  |  | PRI |
-| `org_id` | uuid | yes |  | MUL |
-| `cohort_id` | uuid | yes |  |  |
+| `educator_id` | char(36) |  |  | PRI |
+| `course_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) | yes |  | MUL |
+| `cohort_id` | char(36) | yes |  |  |
 | `progress_pct` | float |  | 0 |  |
 | `completed_modules` | longtext |  | '{}' |  |
 | `status` | varchar(10) |  | 'active' |  |
@@ -1202,10 +1202,10 @@ Keys: index `fk_ce_course` (course_id) · index `ix_ce_org` (org_id) · PK (educ
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | MUL |
 | `source` | varchar(16) |  |  |  |
-| `ref_id` | uuid | yes |  |  |
+| `ref_id` | char(36) | yes |  |  |
 | `title` | varchar(200) |  |  |  |
 | `hours` | decimal(5,2) |  |  |  |
 | `evidence_ref` | varchar(255) | yes |  |  |
@@ -1219,8 +1219,8 @@ Keys: index `ix_cpd_educator` (educator_id,occurred_on) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `educator_id` | uuid |  |  | PRI |
-| `course_id` | uuid |  |  | PRI |
+| `educator_id` | char(36) |  |  | PRI |
+| `course_id` | char(36) |  |  | PRI |
 | `module_index` | smallint(6) |  |  | PRI |
 | `response` | text |  |  |  |
 | `submitted_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1232,9 +1232,9 @@ Keys: index `fk_prac_course` (course_id) · PK (educator_id,course_id,module_ind
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `definition_id` | uuid |  |  | MUL |
-| `educator_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `definition_id` | char(36) |  |  | MUL |
+| `educator_id` | char(36) |  |  |  |
 | `issued_at` | datetime(3) |  |  |  |
 | `expires_at` | datetime(3) | yes |  |  |
 | `verification_code` | varchar(20) |  |  | UNI |
@@ -1250,7 +1250,7 @@ Keys: PK (id) · unique `uq_cred_code` (verification_code) · unique `uq_cred_ho
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(60) |  |  | UNI |
 | `title` | longtext |  |  |  |
 | `criteria` | longtext |  |  |  |
@@ -1265,10 +1265,10 @@ Keys: PK (id) · unique `uq_cred_def_code` (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid | yes |  |  |
-| `educator_id` | uuid |  |  | MUL |
-| `appraisal_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) | yes |  |  |
+| `educator_id` | char(36) |  |  | MUL |
+| `appraisal_id` | char(36) | yes |  |  |
 | `title` | varchar(200) |  |  |  |
 | `success_measure` | varchar(255) | yes |  |  |
 | `linked_course_ids` | longtext |  | '[]' |  |
@@ -1283,7 +1283,7 @@ Keys: index `ix_goal_educator` (educator_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `headline` | varchar(160) | yes |  |  |
 | `bio` | varchar(1000) | yes |  |  |
 | `subjects` | longtext |  |  |  |
@@ -1304,8 +1304,8 @@ Keys: index `ix_ep_mentor` (mentor_available,visibility) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `lesson_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `lesson_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `status` | varchar(8) | yes |  |  |
 | `joined_at` | datetime(3) | yes |  |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1316,9 +1316,9 @@ Keys: index `fk_eta_learner` (learner_id) · PK (lesson_id,learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `offer_id` | uuid |  |  | MUL |
-| `educator_user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `offer_id` | char(36) |  |  | MUL |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `starts_at` | datetime(3) |  |  |  |
 | `minutes` | smallint(6) |  |  |  |
 | `topic` | varchar(160) |  |  |  |
@@ -1338,12 +1338,12 @@ Keys: index `ix_etl_educator_time` (educator_user_id,starts_at) · index `ix_etl
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `code` | char(10) |  |  | UNI |
 | `label` | varchar(80) |  |  |  |
 | `plan_code` | varchar(40) | yes |  |  |
-| `offer_id` | uuid | yes |  |  |
+| `offer_id` | char(36) | yes |  |  |
 | `max_uses` | int(11) | yes |  |  |
 | `uses` | int(11) |  | 0 |  |
 | `expires_at` | datetime(3) | yes |  |  |
@@ -1357,8 +1357,8 @@ Keys: index `ix_etl_educator` (educator_user_id,active) · PK (id) · unique `uq
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `title` | varchar(120) |  |  |  |
 | `subject` | varchar(60) |  |  |  |
 | `level_code` | varchar(20) |  |  |  |
@@ -1385,7 +1385,7 @@ Keys: index `ix_eto_educator` (educator_user_id,status) · PK (id)
 | `label` | varchar(80) |  |  |  |
 | `monthly_price_minor` | bigint(20) |  |  |  |
 | `sort` | smallint(6) |  | 0 |  |
-| `updated_by` | uuid | yes |  |  |
+| `updated_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1402,7 +1402,7 @@ Keys: PK (code)
 | `register_plan_bps` | int(11) |  |  |  |
 | `register_addon_bps` | int(11) |  |  |  |
 | `register_months` | tinyint(4) |  | 2 |  |
-| `updated_by` | uuid | yes |  |  |
+| `updated_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1412,12 +1412,12 @@ Keys: PK (tier)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `subscription_id` | uuid |  |  | PRI |
+| `subscription_id` | char(36) |  |  | PRI |
 | `period` | char(7) |  |  | PRI |
-| `educator_user_id` | uuid |  |  | MUL |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `rating` | tinyint(4) |  |  |  |
 | `comment` | varchar(500) | yes |  |  |
-| `rated_by` | uuid |  |  |  |
+| `rated_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_etrate_educator` (educator_user_id,period) · PK (subscription_id,period)
@@ -1426,9 +1426,9 @@ Keys: index `ix_etrate_educator` (educator_user_id,period) · PK (subscription_i
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
-| `link_id` | uuid |  |  | MUL |
-| `educator_user_id` | uuid |  |  | MUL |
+| `user_id` | char(36) |  |  | PRI |
+| `link_id` | char(36) |  |  | MUL |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `fk_etr_link` (link_id) · index `ix_etr_educator` (educator_user_id) · PK (user_id)
@@ -1437,10 +1437,10 @@ Keys: index `fk_etr_link` (link_id) · index `ix_etr_educator` (educator_user_id
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `learner_key` | varchar(36) |  |  | PRI |
 | `product` | varchar(6) |  |  | PRI |
-| `educator_user_id` | uuid |  |  | MUL |
+| `educator_user_id` | char(36) |  |  | MUL |
 | `months_credited` | tinyint(4) |  | 0 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1451,10 +1451,10 @@ Keys: index `ix_etrc_educator` (educator_user_id) · PK (user_id,learner_key,pro
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `educator_user_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
-| `link_id` | uuid | yes |  |  |
-| `joined_by_user_id` | uuid |  |  |  |
+| `educator_user_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
+| `link_id` | char(36) | yes |  |  |
+| `joined_by_user_id` | char(36) |  |  |  |
 | `status` | varchar(10) |  | 'active' |  |
 | `joined_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1465,12 +1465,12 @@ Keys: index `ix_ets_learner` (learner_id) · PK (educator_user_id,learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `offer_id` | uuid |  |  | MUL |
-| `educator_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  | MUL |
-| `payer_user_id` | uuid |  |  | MUL |
-| `org_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `offer_id` | char(36) |  |  | MUL |
+| `educator_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
+| `payer_user_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) | yes |  |  |
 | `months` | tinyint(4) |  |  |  |
 | `lessons_per_month` | tinyint(4) |  |  |  |
 | `monthly_price_minor` | bigint(20) |  |  |  |
@@ -1479,11 +1479,11 @@ Keys: index `ix_ets_learner` (learner_id) · PK (educator_user_id,learner_id)
 | `origin` | varchar(8) | yes |  |  |
 | `tutor_tier` | varchar(6) | yes |  |  |
 | `teacher_share_bps` | int(11) | yes |  |  |
-| `referrer_user_id` | uuid | yes |  |  |
+| `referrer_user_id` | char(36) | yes |  |  |
 | `referrer_bps` | int(11) |  | 0 |  |
 | `special_minor` | bigint(20) |  | 0 |  |
 | `status` | varchar(16) |  | 'pending_payment' |  |
-| `invoice_id` | uuid | yes |  |  |
+| `invoice_id` | char(36) | yes |  |  |
 | `starts_on` | date | yes |  |  |
 | `ends_on` | date | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1495,7 +1495,7 @@ Keys: index `ix_etsub_educator` (educator_user_id,status) · index `ix_etsub_lea
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `title` | varchar(160) |  |  |  |
 | `summary` | varchar(600) |  |  |  |
 | `host` | varchar(120) |  |  |  |
@@ -1514,8 +1514,8 @@ Keys: index `ix_ev_when` (status,starts_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `event_id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | PRI |
+| `event_id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | PRI |
 | `status` | varchar(10) |  | 'registered' |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1526,9 +1526,9 @@ Keys: index `ix_er_educator` (educator_id,status) · PK (event_id,educator_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `posted_by` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `posted_by` | char(36) |  |  |  |
 | `title` | varchar(160) |  |  |  |
 | `description` | text |  |  |  |
 | `location` | varchar(120) | yes |  |  |
@@ -1544,9 +1544,9 @@ Keys: index `fk_job_org` (org_id) · index `ix_job_open` (status,closes_on) · P
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | MUL |
-| `org_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) | yes |  |  |
 | `framework_code` | varchar(20) | yes |  |  |
 | `class_level` | varchar(20) | yes |  |  |
 | `subject` | varchar(40) | yes |  |  |
@@ -1565,12 +1565,12 @@ Keys: index `ix_lp_educator` (educator_id,updated_at) · index `ix_lp_shared` (s
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `status` | varchar(10) |  | 'pending' | MUL |
 | `specialisms` | longtext |  | '[]' |  |
 | `statement` | varchar(1500) |  |  |  |
 | `tier_at_review` | varchar(10) | yes |  |  |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `reviewed_at` | datetime(3) | yes |  |  |
 | `review_note` | varchar(500) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1582,9 +1582,9 @@ Keys: index `ix_mentor_status` (status) · PK (user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `mentor_id` | uuid |  |  | MUL |
-| `mentee_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `mentor_id` | char(36) |  |  | MUL |
+| `mentee_id` | char(36) |  |  | MUL |
 | `goals` | text | yes |  |  |
 | `status` | varchar(10) |  | 'proposed' |  |
 | `hours` | decimal(5,2) | yes |  |  |
@@ -1599,8 +1599,8 @@ Keys: index `ix_ment_mentee` (mentee_id,status) · index `ix_ment_mentor` (mento
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `tutor_user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `tutor_user_id` | char(36) |  |  | MUL |
 | `title` | varchar(120) |  |  |  |
 | `audience` | varchar(16) |  |  |  |
 | `subject` | varchar(60) | yes |  |  |
@@ -1618,17 +1618,17 @@ Keys: index `ix_mentor_offer_audience` (status,audience) · index `ix_mentor_off
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `subscription_id` | uuid |  |  | MUL |
-| `tutor_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `subscription_id` | char(36) |  |  | MUL |
+| `tutor_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  |  |
 | `starts_at` | datetime(3) |  |  |  |
 | `minutes` | smallint(6) |  |  |  |
 | `topic` | varchar(160) |  |  |  |
 | `meeting_link` | varchar(300) | yes |  |  |
 | `status` | varchar(10) |  | 'scheduled' |  |
 | `notes` | varchar(1000) | yes |  |  |
-| `cancelled_by` | uuid | yes |  |  |
+| `cancelled_by` | char(36) | yes |  |  |
 | `completed_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1639,12 +1639,12 @@ Keys: index `ix_mentor_session_sub` (subscription_id) · index `ix_mentor_sessio
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `offer_id` | uuid |  |  |  |
-| `tutor_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  | MUL |
-| `payer_user_id` | uuid |  |  | MUL |
-| `org_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `offer_id` | char(36) |  |  |  |
+| `tutor_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
+| `payer_user_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) | yes |  |  |
 | `hours_per_month` | tinyint(4) |  |  |  |
 | `months` | tinyint(4) |  |  |  |
 | `hourly_rate_minor` | bigint(20) |  |  |  |
@@ -1652,7 +1652,7 @@ Keys: index `ix_mentor_session_sub` (subscription_id) · index `ix_mentor_sessio
 | `platform_fee_bps` | int(11) |  |  |  |
 | `needs_note` | varchar(800) | yes |  |  |
 | `status` | varchar(16) |  | 'pending_payment' |  |
-| `invoice_id` | uuid | yes |  |  |
+| `invoice_id` | char(36) | yes |  |  |
 | `starts_on` | date | yes |  |  |
 | `ends_on` | date | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1664,10 +1664,10 @@ Keys: index `ix_mentor_sub_learner` (learner_id) · index `ix_mentor_sub_payer` 
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `appraisal_id` | uuid |  |  | MUL |
-| `observer_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `appraisal_id` | char(36) |  |  | MUL |
+| `observer_id` | char(36) |  |  |  |
 | `observed_at` | datetime(3) |  |  |  |
 | `class_ref` | varchar(60) | yes |  |  |
 | `scores` | longtext |  |  |  |
@@ -1683,10 +1683,10 @@ Keys: index `ix_obs_appraisal` (appraisal_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `tutor_user_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `tutor_user_id` | char(36) |  |  | MUL |
 | `source_type` | varchar(10) |  |  | MUL |
-| `source_id` | uuid |  |  |  |
+| `source_id` | char(36) |  |  |  |
 | `period` | char(7) |  |  |  |
 | `amount_minor` | bigint(20) |  |  |  |
 | `currency` | char(3) |  | 'NGN' |  |
@@ -1694,7 +1694,7 @@ Keys: index `ix_obs_appraisal` (appraisal_id) · PK (id)
 | `paid_at` | datetime(3) | yes |  |  |
 | `provider_ref` | varchar(100) | yes |  |  |
 | `transfer_ref` | varchar(60) | yes |  | MUL |
-| `approved_by` | uuid | yes |  |  |
+| `approved_by` | char(36) | yes |  |  |
 | `failure` | varchar(255) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1705,7 +1705,7 @@ Keys: index `ix_payout_transfer` (transfer_ref) · index `ix_payout_tutor` (tuto
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `provider` | varchar(12) |  |  |  |
 | `bank_code` | varchar(12) |  |  |  |
 | `bank_name` | varchar(80) |  |  |  |
@@ -1724,7 +1724,7 @@ Keys: PK (user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `legal_name` | varchar(120) |  |  |  |
 | `date_of_birth` | date |  |  |  |
 | `id_type` | varchar(10) |  |  |  |
@@ -1735,7 +1735,7 @@ Keys: PK (user_id)
 | `address` | varchar(200) | yes |  |  |
 | `status` | varchar(10) |  | 'pending' | MUL |
 | `submitted_at` | datetime(3) |  | current_timestamp(3) |  |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `reviewed_at` | datetime(3) | yes |  |  |
 | `review_note` | varchar(255) | yes |  |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1746,13 +1746,13 @@ Keys: index `ix_kyc_status` (status,submitted_at) · PK (user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | MUL |
 | `lesson_date` | date |  |  |  |
 | `period` | tinyint(3) unsigned |  |  |  |
-| `class_id` | uuid | yes |  |  |
+| `class_id` | char(36) | yes |  |  |
 | `subject` | varchar(60) |  |  |  |
-| `lesson_plan_id` | uuid | yes |  |  |
+| `lesson_plan_id` | char(36) | yes |  |  |
 | `note` | varchar(300) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1763,10 +1763,10 @@ Keys: PK (id) · unique `uq_plan_slot` (educator_id,lesson_date,period)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `community_id` | uuid |  |  | MUL |
-| `author_id` | uuid |  |  | MUL |
-| `parent_id` | uuid | yes |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `community_id` | char(36) |  |  | MUL |
+| `author_id` | char(36) |  |  | MUL |
+| `parent_id` | char(36) | yes |  | MUL |
 | `body` | text |  |  |  |
 | `moderation` | varchar(10) |  | 'approved' |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1778,11 +1778,11 @@ Keys: index `fk_post_author` (author_id) · index `ix_post_comm` (community_id,m
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | MUL |
-| `org_id` | uuid |  |  |  |
-| `class_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) |  |  |  |
+| `class_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
 | `term` | varchar(12) |  |  |  |
 | `draft` | text | yes |  |  |
 | `final_text` | text | yes |  |  |
@@ -1797,10 +1797,10 @@ Keys: index `fk_rc_learner` (learner_id) · index `ix_rc_educator` (educator_id,
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `owner_type` | varchar(8) |  |  | MUL |
-| `owner_id` | uuid | yes |  |  |
-| `org_id` | uuid | yes |  |  |
+| `owner_id` | char(36) | yes |  |  |
+| `org_id` | char(36) | yes |  |  |
 | `kind` | varchar(16) |  |  |  |
 | `title` | varchar(200) |  |  |  |
 | `summary` | varchar(500) | yes |  |  |
@@ -1825,10 +1825,10 @@ Keys: index `ix_res_browse` (status,class_level,subject,kind) · PK (id) · uniq
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `period` | char(7) |  |  | MUL |
-| `subject_id` | uuid |  |  |  |
-| `tutor_user_id` | uuid |  |  | MUL |
+| `subject_id` | char(36) |  |  |  |
+| `tutor_user_id` | char(36) |  |  | MUL |
 | `learners` | int(11) |  |  |  |
 | `learner_minutes` | int(11) |  |  |  |
 | `revenue_base_minor` | bigint(20) |  |  |  |
@@ -1843,8 +1843,8 @@ Keys: index `ix_royalty_tutor` (tutor_user_id,period) · PK (id) · unique `uq_r
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `educator_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `educator_id` | char(36) |  |  | MUL |
 | `tool` | varchar(30) |  |  |  |
 | `minutes_saved` | int(11) |  |  |  |
 | `occurred_on` | date |  |  |  |
@@ -1856,7 +1856,7 @@ Keys: index `ix_ts_educator` (educator_id,occurred_on) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `headline` | varchar(160) |  | '' |  |
 | `bio` | text | yes |  |  |
 | `exams` | longtext |  | '[]' |  |
@@ -1878,10 +1878,10 @@ Keys: index `ix_tutor_status` (status,tier) · PK (user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `booking_id` | uuid |  |  | MUL |
-| `tutor_user_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `booking_id` | char(36) |  |  | MUL |
+| `tutor_user_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
 | `starts_at` | datetime(3) |  |  |  |
 | `minutes` | smallint(6) |  |  |  |
 | `topic` | varchar(160) |  |  |  |
@@ -1889,11 +1889,11 @@ Keys: index `ix_tutor_status` (status,tier) · PK (user_id)
 | `status` | varchar(12) |  | 'scheduled' |  |
 | `tutor_notes` | varchar(1000) | yes |  |  |
 | `homework` | varchar(500) | yes |  |  |
-| `cancelled_by` | uuid | yes |  |  |
+| `cancelled_by` | char(36) | yes |  |  |
 | `cancel_reason` | varchar(300) | yes |  |  |
 | `rating` | tinyint(4) | yes |  |  |
 | `review` | varchar(500) | yes |  |  |
-| `rated_by` | uuid | yes |  |  |
+| `rated_by` | char(36) | yes |  |  |
 | `rated_at` | datetime(3) | yes |  |  |
 | `completed_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1905,8 +1905,8 @@ Keys: index `ix_ts_booking` (booking_id) · index `ix_ts_learner` (learner_id,st
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `tutor_user_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `tutor_user_id` | char(36) |  |  |  |
 | `code` | varchar(80) |  |  | UNI |
 | `title` | varchar(160) |  |  |  |
 | `level_code` | varchar(20) |  |  |  |
@@ -1915,7 +1915,7 @@ Keys: index `ix_ts_booking` (booking_id) · index `ix_ts_learner` (learner_id,st
 | `units` | longtext |  | '[]' |  |
 | `status` | varchar(10) |  | 'draft' | MUL |
 | `review_note` | varchar(500) | yes |  |  |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `published_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1928,7 +1928,7 @@ Keys: index `ix_tutor_subject_status` (status) · PK (id) · unique `uq_tutor_su
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `session_id` | uuid |  |  | PRI |
+| `session_id` | char(36) |  |  | PRI |
 | `position` | smallint(6) |  |  | PRI |
 | `item_ref` | varchar(140) |  |  |  |
 | `given` | tinyint(4) | yes |  |  |
@@ -1941,11 +1941,11 @@ Keys: PK (session_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `exam_code` | varchar(30) |  |  | MUL |
-| `scheduled_id` | uuid | yes |  | MUL |
+| `scheduled_id` | char(36) | yes |  | MUL |
 | `item_refs` | longtext |  |  |  |
 | `minutes` | smallint(6) |  |  |  |
 | `started_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -1981,13 +1981,13 @@ Keys: index `ft_exam` (name,full_name) · PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `exam_code` | varchar(30) |  |  | UNI |
 | `title` | varchar(160) |  |  |  |
 | `sections` | longtext |  |  |  |
 | `minutes` | smallint(6) |  |  |  |
 | `active` | tinyint(1) |  | 1 |  |
-| `updated_by` | uuid | yes |  |  |
+| `updated_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -1997,15 +1997,15 @@ Keys: PK (id) · unique `uq_bp_exam` (exam_code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `exam_code` | varchar(30) |  |  |  |
 | `title` | varchar(160) |  |  |  |
 | `scope` | varchar(8) |  |  |  |
-| `class_id` | uuid | yes |  | MUL |
-| `org_id` | uuid | yes |  |  |
+| `class_id` | char(36) | yes |  | MUL |
+| `org_id` | char(36) | yes |  |  |
 | `opens_at` | datetime(3) |  |  |  |
 | `closes_at` | datetime(3) |  |  |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `status` | varchar(10) |  | 'scheduled' | MUL |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -2015,9 +2015,9 @@ Keys: index `ix_sm_class` (class_id) · index `ix_sm_window` (status,opens_at,cl
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `exam_code` | varchar(30) |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `predicted_pct` | tinyint(3) unsigned |  |  |  |
 | `band` | varchar(10) |  |  |  |
 | `sittings` | tinyint(3) unsigned |  |  |  |
@@ -2046,9 +2046,9 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `amount` | int(11) |  |  |  |
 | `reason` | varchar(40) |  |  |  |
 | `source_ref` | varchar(80) |  |  |  |
@@ -2060,7 +2060,7 @@ Keys: index `ix_coin_learner` (learner_id,created_at) · PK (id) · unique `uq_c
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `week` | char(8) |  |  | MUL |
 | `band` | varchar(8) |  |  |  |
 | `tier` | tinyint(4) |  |  |  |
@@ -2073,10 +2073,10 @@ Keys: index `ix_league_week` (week,band,tier) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `league_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `league_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `week` | char(8) |  |  |  |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `final_xp` | int(11) | yes |  |  |
 | `final_rank` | smallint(6) | yes |  |  |
 | `outcome` | varchar(10) | yes |  |  |
@@ -2088,9 +2088,9 @@ Keys: PK (league_id,learner_id) · unique `uq_member_week` (learner_id,week)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `badge_code` | varchar(40) |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `awarded_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `fk_lb_badge` (badge_code) · PK (learner_id,badge_code)
@@ -2099,7 +2099,7 @@ Keys: index `fk_lb_badge` (badge_code) · PK (learner_id,badge_code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `module` | varchar(10) |  |  | MUL |
 | `verb` | varchar(20) |  |  |  |
 | `object_type` | varchar(20) |  |  |  |
@@ -2107,7 +2107,7 @@ Keys: index `fk_lb_badge` (badge_code) · PK (learner_id,badge_code)
 | `coins` | smallint(6) |  | 0 |  |
 | `daily_cap` | smallint(6) | yes |  |  |
 | `active` | tinyint(1) |  | 1 |  |
-| `updated_by` | uuid | yes |  |  |
+| `updated_by` | char(36) | yes |  |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (id) · unique `uq_rule` (module,verb,object_type)
@@ -2116,7 +2116,7 @@ Keys: PK (id) · unique `uq_rule` (module,verb,object_type)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `current_days` | int(11) |  | 0 |  |
 | `longest_days` | int(11) |  | 0 |  |
 | `last_active_on` | date | yes |  |  |
@@ -2129,12 +2129,12 @@ Keys: PK (learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `amount` | int(11) |  |  |  |
 | `reason` | varchar(40) |  |  |  |
-| `source_event_id` | uuid |  |  | UNI |
+| `source_event_id` | char(36) |  |  | UNI |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_xp_learner` (learner_id,created_at) · PK (id) · unique `uq_xp_event` (source_event_id)
@@ -2146,9 +2146,9 @@ Keys: index `ix_xp_learner` (learner_id,created_at) · PK (id) · unique `uq_xp_
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
 | `week` | char(8) |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `band` | varchar(8) |  |  |  |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `points` | int(11) |  |  |  |
 | `rank_pos` | int(11) |  |  |  |
 | `award` | varchar(6) | yes |  |  |
@@ -2160,11 +2160,11 @@ Keys: index `fk_cup_learner` (learner_id) · index `ix_cup_band` (week,band,rank
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `title` | varchar(8) |  |  |  |
 | `mode` | varchar(12) |  |  |  |
 | `time_control` | varchar(12) | yes |  |  |
-| `tournament_id` | uuid | yes |  |  |
+| `tournament_id` | char(36) | yes |  |  |
 | `result` | varchar(20) | yes |  |  |
 | `log_ref` | varchar(255) |  | '' |  |
 | `started_at` | datetime(3) |  |  | MUL |
@@ -2178,9 +2178,9 @@ Keys: index `ix_games_started` (started_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `game_id` | uuid |  |  | PRI |
+| `game_id` | char(36) |  |  | PRI |
 | `seat` | tinyint(4) |  |  | PRI |
-| `learner_id` | uuid | yes |  | MUL |
+| `learner_id` | char(36) | yes |  | MUL |
 | `ai_level` | tinyint(4) | yes |  |  |
 | `score` | float | yes |  |  |
 | `rating_delta` | float | yes |  |  |
@@ -2191,7 +2191,7 @@ Keys: index `ix_gp_learner` (learner_id) · PK (game_id,seat)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `game_id` | uuid |  |  | PRI |
+| `game_id` | char(36) |  |  | PRI |
 | `fen` | varchar(100) |  |  |  |
 | `moves` | text |  |  |  |
 | `learner_color` | char(1) |  |  |  |
@@ -2220,9 +2220,9 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `puzzle_code` | varchar(40) |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `attempts` | smallint(6) |  | 0 |  |
 | `solved_at` | datetime(3) | yes |  |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2233,8 +2233,8 @@ Keys: index `fk_pa_puzzle` (puzzle_code) · PK (learner_id,puzzle_code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `world_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `world_id` | char(36) |  |  | MUL |
 | `game` | varchar(8) |  |  |  |
 | `position` | int(11) |  |  |  |
 | `config` | longtext |  |  |  |
@@ -2248,9 +2248,9 @@ Keys: PK (id) · unique `uq_level_pos` (world_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `level_code` | varchar(60) |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `stars` | tinyint(4) |  | 0 |  |
 | `best_score` | smallint(6) |  | 0 |  |
 | `attempts` | smallint(6) |  | 0 |  |
@@ -2263,14 +2263,14 @@ Keys: PK (learner_id,level_code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `game` | varchar(8) |  |  | MUL |
 | `code` | varchar(40) |  |  |  |
 | `title` | varchar(120) |  |  |  |
 | `band` | varchar(8) |  |  |  |
 | `position` | smallint(6) |  | 0 |  |
 | `status` | varchar(10) |  | 'draft' |  |
-| `created_by` | uuid | yes |  |  |
+| `created_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -2280,7 +2280,7 @@ Keys: PK (id) · unique `uq_world` (game,code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `pool` | varchar(20) |  |  | PRI |
 | `rating` | float |  | 1200 |  |
 | `rd` | float |  | 350 |  |
@@ -2296,7 +2296,7 @@ Keys: index `ix_rating_pool` (pool,rating) · PK (learner_id,pool)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(40) |  |  | MUL |
 | `title` | varchar(160) |  |  |  |
 | `kind` | varchar(16) |  |  |  |
@@ -2312,9 +2312,9 @@ Keys: index `ix_tournament_time` (band,ends_at) · PK (id) · unique `uq_tournam
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `tournament_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `tournament_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
 | `started_at` | datetime(3) |  | current_timestamp(3) |  |
 | `submitted_at` | datetime(3) | yes |  |  |
 | `score` | smallint(6) | yes |  |  |
@@ -2326,13 +2326,13 @@ Keys: index `ix_entry_rank` (tournament_id,score,duration_ms) · PK (tournament_
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `tournament_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `tournament_id` | char(36) |  |  | MUL |
 | `round` | tinyint(3) unsigned |  |  |  |
 | `board` | smallint(5) unsigned |  |  |  |
-| `player_a` | uuid |  |  | MUL |
-| `player_b` | uuid | yes |  | MUL |
-| `game_id` | uuid | yes |  |  |
+| `player_a` | char(36) |  |  | MUL |
+| `player_b` | char(36) | yes |  | MUL |
+| `game_id` | char(36) | yes |  |  |
 | `result` | varchar(8) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2343,9 +2343,9 @@ Keys: index `ix_pair_player_a` (player_a) · index `ix_pair_player_b` (player_b)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | MUL |
-| `org_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) |  |  |  |
 | `level` | varchar(6) |  |  |  |
 | `seed` | int(11) |  |  |  |
 | `board` | char(121) |  |  |  |
@@ -2367,7 +2367,7 @@ Keys: index `ix_wd_learner` (learner_id,status) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `game_id` | uuid |  |  | PRI |
+| `game_id` | char(36) |  |  | PRI |
 | `ply` | smallint(6) |  |  | PRI |
 | `who` | varchar(3) |  |  |  |
 | `kind` | varchar(5) |  |  |  |
@@ -2384,9 +2384,9 @@ Keys: PK (game_id,ply)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | MUL |
-| `org_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) |  |  |  |
 | `mode` | varchar(10) |  |  |  |
 | `week` | char(8) | yes |  | MUL |
 | `band` | varchar(8) |  |  |  |
@@ -2406,7 +2406,7 @@ Keys: index `ix_wg_learner` (learner_id,status) · index `ix_wg_week` (week,band
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `game_id` | uuid |  |  | PRI |
+| `game_id` | char(36) |  |  | PRI |
 | `turn` | tinyint(4) |  |  | PRI |
 | `kind` | varchar(6) |  |  |  |
 | `word` | varchar(11) | yes |  |  |
@@ -2422,11 +2422,11 @@ Keys: PK (game_id,turn)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `board_date` | date |  |  | PRI |
 | `word` | varchar(16) |  |  | PRI |
 | `points` | smallint(6) |  |  |  |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `found_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (learner_id,board_date,word)
@@ -2435,11 +2435,11 @@ Keys: PK (learner_id,board_date,word)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `language` | varchar(10) |  |  | MUL |
 | `band` | varchar(8) |  |  |  |
 | `word` | varchar(15) |  |  |  |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `active` | tinyint(1) |  | 1 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -2451,7 +2451,7 @@ Keys: PK (id) · unique `uq_word` (language,band,word)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `email` | varchar(254) |  |  | UNI |
 | `status` | varchar(12) |  | 'pending' | MUL |
 | `token_hash` | binary(32) |  |  | UNI |
@@ -2470,7 +2470,7 @@ Keys: index `ix_nl_status` (status,created_at) · PK (id) · unique `ux_nl_email
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `title` | varchar(160) |  |  |  |
 | `body` | varchar(500) |  | '' |  |
 | `link` | varchar(255) | yes |  |  |
@@ -2479,7 +2479,7 @@ Keys: index `ix_nl_status` (status,created_at) · PK (id) · unique `ux_nl_email
 | `scheduled_at` | datetime(3) |  |  |  |
 | `sent_at` | datetime(3) | yes |  |  |
 | `sent_count` | int(11) |  | 0 |  |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_bc_due` (status,scheduled_at) · PK (id)
@@ -2488,10 +2488,10 @@ Keys: index `ix_bc_due` (status,scheduled_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `created_at` | datetime(3) |  | current_timestamp(3) | PRI |
 | `recipient_type` | varchar(8) |  |  | MUL |
-| `recipient_id` | uuid |  |  |  |
+| `recipient_id` | char(36) |  |  |  |
 | `topic` | varchar(30) |  |  |  |
 | `channel` | varchar(10) |  |  |  |
 | `title` | varchar(160) |  |  |  |
@@ -2507,7 +2507,7 @@ Keys: index `ix_nd_dedupe` (dedupe_key) · index `ix_nd_recipient` (recipient_ty
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `user_id` | uuid |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `topic` | varchar(30) |  |  | PRI |
 | `channel` | varchar(10) |  |  | PRI |
 | `enabled` | tinyint(1) |  |  |  |
@@ -2519,7 +2519,7 @@ Keys: PK (user_id,topic,channel)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `topic` | varchar(30) |  |  | MUL |
 | `channel` | varchar(10) |  |  |  |
 | `locale` | varchar(5) |  | 'en' |  |
@@ -2537,14 +2537,14 @@ Keys: PK (id) · unique `uq_ntpl` (topic,channel,locale)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `contest_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  |  |
-| `guardian_user_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `contest_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  |  |
+| `guardian_user_id` | char(36) |  |  |  |
 | `position` | tinyint(4) | yes |  |  |
 | `reason` | text |  |  |  |
 | `status` | varchar(10) |  | 'open' | MUL |
-| `decided_by` | uuid | yes |  |  |
+| `decided_by` | char(36) | yes |  |  |
 | `decision_note` | varchar(1000) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2555,8 +2555,8 @@ Keys: index `fk_appeal_contest` (contest_id) · index `ix_appeal_status` (status
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `season_id` | uuid | yes |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `season_id` | char(36) | yes |  | MUL |
 | `name` | varchar(160) |  |  |  |
 | `slug` | varchar(100) | yes |  | UNI |
 | `kind` | varchar(10) |  |  |  |
@@ -2578,7 +2578,7 @@ Keys: index `fk_contest_season` (season_id) · index `ix_contest_starts` (starts
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `contest_id` | uuid |  |  | PRI |
+| `contest_id` | char(36) |  |  | PRI |
 | `position` | tinyint(4) |  |  | PRI |
 | `kind` | varchar(8) |  |  |  |
 | `body` | longtext |  |  |  |
@@ -2590,13 +2590,13 @@ Keys: PK (contest_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `contest_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `contest_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  |  |
 | `signal` | varchar(16) |  |  |  |
 | `severity` | tinyint(4) |  | 1 |  |
 | `details` | longtext | yes |  |  |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `outcome` | varchar(14) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2607,8 +2607,8 @@ Keys: index `ix_flag_contest` (contest_id,outcome) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `contest_id` | uuid |  |  | PRI |
-| `user_id` | uuid |  |  | PRI |
+| `contest_id` | char(36) |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `role` | varchar(6) |  | 'judge' |  |
 | `assigned_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -2618,11 +2618,11 @@ Keys: index `ix_judge_user` (user_id) · PK (contest_id,user_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `contest_id` | uuid |  |  | MUL |
-| `learner_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `contest_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) |  |  |  |
 | `position` | tinyint(4) |  |  |  |
-| `judge_id` | uuid |  |  |  |
+| `judge_id` | char(36) |  |  |  |
 | `points` | decimal(5,2) |  |  |  |
 | `comment` | varchar(500) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2634,11 +2634,11 @@ Keys: PK (id) · unique `uq_mark` (contest_id,learner_id,position,judge_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `contest_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `team_id` | uuid | yes |  |  |
-| `school_org_id` | uuid | yes |  |  |
+| `contest_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `team_id` | char(36) | yes |  |  |
+| `school_org_id` | char(36) | yes |  |  |
 | `status` | varchar(12) |  | 'registered' |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2651,8 +2651,8 @@ Keys: index `ix_reg_learner` (learner_id) · PK (contest_id,learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `contest_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `contest_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `score` | float |  |  |  |
 | `penalty_sec` | int(11) |  | 0 |  |
 | `rank_position` | int(11) | yes |  |  |
@@ -2670,7 +2670,7 @@ Keys: index `ix_result_learner` (learner_id) · PK (contest_id,learner_id) · un
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(30) |  |  | UNI |
 | `name` | varchar(160) |  |  |  |
 | `starts_on` | date |  |  |  |
@@ -2685,12 +2685,12 @@ Keys: PK (id) · unique `uq_season_code` (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `name` | varchar(160) |  |  |  |
 | `website` | varchar(255) | yes |  |  |
 | `tier` | varchar(8) |  | 'partner' |  |
-| `season_id` | uuid | yes |  | MUL |
-| `contest_id` | uuid | yes |  | MUL |
+| `season_id` | char(36) | yes |  | MUL |
+| `contest_id` | char(36) | yes |  | MUL |
 | `approved_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -2700,8 +2700,8 @@ Keys: index `ix_sponsor_contest` (contest_id) · index `ix_sponsor_season` (seas
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `contest_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `contest_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `position` | tinyint(4) |  |  | PRI |
 | `answer` | text |  |  |  |
 | `correct` | tinyint(1) |  |  |  |
@@ -2714,11 +2714,11 @@ Keys: PK (contest_id,learner_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `contest_id` | uuid |  |  | MUL |
-| `school_org_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `contest_id` | char(36) |  |  | MUL |
+| `school_org_id` | char(36) |  |  | MUL |
 | `name` | varchar(80) |  |  |  |
-| `coach_user_id` | uuid |  |  |  |
+| `coach_user_id` | char(36) |  |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: index `ix_team_school` (school_org_id) · PK (id) · unique `uq_team_name` (contest_id,school_org_id,name)
@@ -2729,13 +2729,13 @@ Keys: index `ix_team_school` (school_org_id) · PK (id) · unique `uq_team_name`
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
 | `email` | varchar(254) | yes |  |  |
 | `phone_hash` | binary(32) | yes |  |  |
 | `role` | varchar(16) |  |  |  |
 | `token_hash` | binary(32) |  |  | UNI |
-| `invited_by` | uuid |  |  |  |
+| `invited_by` | char(36) |  |  |  |
 | `expires_at` | datetime(3) |  |  |  |
 | `accepted_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2747,8 +2747,8 @@ Keys: index `fk_inv_org` (org_id) · PK (id) · unique `uq_invite_token` (token_
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
 | `code` | varchar(12) |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `class_id` | uuid | yes |  |  |
+| `org_id` | char(36) |  |  | MUL |
+| `class_id` | char(36) | yes |  |  |
 | `expires_at` | datetime(3) |  |  |  |
 | `max_uses` | int(11) | yes |  |  |
 | `uses` | int(11) |  | 0 |  |
@@ -2760,8 +2760,8 @@ Keys: index `ix_join_org` (org_id) · PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `org_id` | uuid |  |  | PRI |
-| `user_id` | uuid |  |  | PRI |
+| `org_id` | char(36) |  |  | PRI |
+| `user_id` | char(36) |  |  | PRI |
 | `role` | varchar(16) |  |  | PRI |
 | `status` | varchar(10) |  | 'active' |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2773,7 +2773,7 @@ Keys: index `ix_member_user` (user_id) · PK (org_id,user_id,role)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `type` | varchar(12) |  |  | MUL |
 | `name` | varchar(160) |  |  |  |
 | `country` | char(2) |  | 'NG' |  |
@@ -2791,10 +2791,10 @@ Keys: index `ix_org_type` (type) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `subscription_id` | uuid |  |  |  |
-| `learner_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `subscription_id` | char(36) |  |  |  |
+| `learner_id` | char(36) | yes |  |  |
 | `assigned_at` | datetime(3) | yes |  |  |
 | `released_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2808,7 +2808,7 @@ Keys: index `ix_seat_org` (org_id,subscription_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `read_aloud` | tinyint(1) |  | 0 |  |
 | `dyslexia_font` | tinyint(1) |  | 0 |  |
 | `high_contrast` | tinyint(1) |  | 0 |  |
@@ -2824,7 +2824,7 @@ Keys: PK (learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `framework_code` | varchar(20) |  | 'NG-NERDC' |  |
 | `level_code` | varchar(20) |  |  |  |
 | `class_level` | varchar(12) |  |  |  |
@@ -2839,8 +2839,8 @@ Keys: PK (learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `guardian_user_id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | PRI |
+| `guardian_user_id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `relationship` | varchar(16) |  |  |  |
 | `is_primary` | tinyint(1) |  | 0 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2852,10 +2852,10 @@ Keys: index `ix_gl_learner` (learner_id) · PK (guardian_user_id,learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `user_id` | uuid | yes |  | UNI |
-| `pseudo_id` | uuid |  |  | UNI |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `user_id` | char(36) | yes |  | UNI |
+| `pseudo_id` | char(36) |  |  | UNI |
 | `display_name` | varchar(60) |  |  |  |
 | `birth_year` | smallint(6) |  |  |  |
 | `birth_month` | tinyint(4) |  |  |  |
@@ -2874,7 +2874,7 @@ Keys: index `ix_learner_org` (org_id) · PK (id) · unique `uq_learner_pseudo` (
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `daily_minutes_limit` | smallint(6) | yes |  |  |
 | `bedtime_start` | time | yes |  |  |
 | `bedtime_end` | time | yes |  |  |
@@ -2892,13 +2892,13 @@ Keys: PK (learner_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `report_type` | varchar(12) |  |  |  |
 | `period_days` | smallint(6) |  | 30 |  |
 | `token_hash` | binary(32) |  |  | UNI |
-| `created_by` | uuid |  |  |  |
+| `created_by` | char(36) |  |  |  |
 | `audience_note` | varchar(120) | yes |  |  |
 | `expires_at` | datetime(3) |  |  |  |
 | `revoked_at` | datetime(3) | yes |  |  |
@@ -2915,10 +2915,10 @@ Keys: index `ix_share_learner` (learner_id) · PK (id) · unique `uq_share_token
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `item_id` | uuid |  |  |  |
-| `partner_id` | uuid |  |  | MUL |
-| `user_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `item_id` | char(36) |  |  |  |
+| `partner_id` | char(36) |  |  | MUL |
+| `user_id` | char(36) |  |  |  |
 | `click_token` | char(32) |  |  | UNI |
 | `ip_hash` | binary(32) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -2929,8 +2929,8 @@ Keys: index `ix_click_partner` (partner_id,created_at) · PK (id) · unique `uq_
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `partner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `partner_id` | char(36) |  |  | MUL |
 | `click_token` | char(32) | yes |  |  |
 | `partner_ref` | varchar(120) |  |  |  |
 | `sale_minor` | bigint(20) |  |  |  |
@@ -2947,7 +2947,7 @@ Keys: PK (id) · unique `uq_conversion` (partner_id,partner_ref)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `name` | varchar(160) |  |  |  |
 | `programme` | varchar(160) |  | '' |  |
 | `website` | varchar(255) | yes |  |  |
@@ -2980,7 +2980,7 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `slug` | varchar(100) |  |  | UNI |
 | `category_code` | varchar(30) |  |  | MUL |
 | `ownership` | varchar(10) |  |  |  |
@@ -2998,17 +2998,17 @@ Keys: PK (code)
 | `included_in_tier` | varchar(8) | yes |  |  |
 | `price_minor` | bigint(20) | yes |  |  |
 | `currency` | char(3) | yes |  |  |
-| `affiliate_partner_id` | uuid | yes |  |  |
+| `affiliate_partner_id` | char(36) | yes |  |  |
 | `affiliate_url` | varchar(500) | yes |  |  |
 | `licence` | varchar(60) |  | 'iqskool' |  |
-| `safety_reviewed_by` | uuid | yes |  |  |
+| `safety_reviewed_by` | char(36) | yes |  |  |
 | `safety_reviewed_at` | datetime(3) | yes |  |  |
 | `privacy_reviewed_at` | datetime(3) | yes |  |  |
 | `status` | varchar(12) |  | 'draft' | MUL |
 | `sort_order` | smallint(6) |  | 0 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
-| `author_user_id` | uuid | yes |  | MUL |
+| `author_user_id` | char(36) | yes |  | MUL |
 
 Keys: index `fk_item_cat` (category_code) · index `ft_item` (title,summary) · index `ix_item_browse` (status,category_code,ownership) · index `ix_rs_author` (author_user_id) · PK (id) · unique `uq_item_slug` (slug)
 
@@ -3016,13 +3016,13 @@ Keys: index `fk_item_cat` (category_code) · index `ft_item` (title,summary) · 
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `learner_id` | uuid | yes |  | MUL |
-| `user_id` | uuid | yes |  | MUL |
-| `item_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `learner_id` | char(36) | yes |  | MUL |
+| `user_id` | char(36) | yes |  | MUL |
+| `item_id` | char(36) |  |  | MUL |
 | `source` | varchar(16) |  |  |  |
-| `granted_by` | uuid | yes |  |  |
+| `granted_by` | char(36) | yes |  |  |
 | `granted_at` | datetime(3) |  | current_timestamp(3) |  |
 | `expires_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3034,10 +3034,10 @@ Keys: index `fk_lib_item` (item_id) · index `ix_lib_learner` (learner_id) · in
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `item_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `item_id` | char(36) |  |  | MUL |
 | `key_enc` | varbinary(512) |  |  |  |
-| `library_item_id` | uuid | yes |  |  |
+| `library_item_id` | char(36) | yes |  |  |
 | `assigned_at` | datetime(3) | yes |  |  |
 | `expires_at` | datetime(3) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3049,9 +3049,9 @@ Keys: index `ix_key_item` (item_id,library_item_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
-| `item_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `learner_id` | char(36) |  |  | PRI |
+| `item_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
 | `position` | varchar(120) |  | '' |  |
 | `percent` | tinyint(4) |  | 0 |  |
 | `minutes_read` | int(11) |  | 0 |  |
@@ -3068,9 +3068,9 @@ Keys: index `fk_rp_item` (item_id) · PK (learner_id,item_id)
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
 | `blocker_type` | varchar(8) |  |  | PRI |
-| `blocker_id` | uuid |  |  | PRI |
+| `blocker_id` | char(36) |  |  | PRI |
 | `blocked_type` | varchar(8) |  |  | PRI |
-| `blocked_id` | uuid |  |  | PRI |
+| `blocked_id` | char(36) |  |  | PRI |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (blocker_type,blocker_id,blocked_type,blocked_id)
@@ -3079,9 +3079,9 @@ Keys: PK (blocker_type,blocker_id,blocked_type,blocked_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `status` | varchar(12) |  | 'open' |  |
-| `owner_staff_id` | uuid | yes |  |  |
+| `owner_staff_id` | char(36) | yes |  |  |
 | `outcome` | varchar(30) | yes |  |  |
 | `summary` | text | yes |  |  |
 | `opened_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3095,9 +3095,9 @@ Keys: PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `case_id` | uuid |  |  | MUL |
-| `staff_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `case_id` | char(36) |  |  | MUL |
+| `staff_id` | char(36) |  |  |  |
 | `action` | varchar(30) |  |  |  |
 | `notes` | text | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3108,13 +3108,13 @@ Keys: index `fk_sca_case` (case_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `content_type` | varchar(30) |  |  |  |
-| `content_id` | uuid |  |  |  |
+| `content_id` | char(36) |  |  |  |
 | `reason` | varchar(60) |  |  |  |
 | `classifier_score` | float | yes |  |  |
 | `status` | varchar(10) |  | 'pending' | MUL |
-| `reviewed_by` | uuid | yes |  |  |
+| `reviewed_by` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -3124,16 +3124,16 @@ Keys: index `ix_mod_status` (status,created_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `reporter_type` | varchar(8) |  |  |  |
-| `reporter_id` | uuid | yes |  |  |
+| `reporter_id` | char(36) | yes |  |  |
 | `target_type` | varchar(30) |  |  |  |
-| `target_id` | uuid | yes |  |  |
+| `target_id` | char(36) | yes |  |  |
 | `category` | varchar(30) |  |  |  |
 | `details` | text | yes |  |  |
 | `risk_level` | varchar(8) |  | 'normal' | MUL |
 | `due_at` | datetime(3) |  |  |  |
-| `case_id` | uuid | yes |  |  |
+| `case_id` | char(36) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
 
@@ -3145,11 +3145,11 @@ Keys: index `ix_sgr_due` (risk_level,due_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
-| `session_id` | uuid | yes |  | MUL |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
+| `session_id` | char(36) | yes |  | MUL |
 | `item_ref` | varchar(140) |  |  | MUL |
 | `context` | varchar(12) |  |  |  |
 | `given` | tinyint(4) | yes |  |  |
@@ -3163,9 +3163,9 @@ Keys: index `ix_att_item` (item_ref) · index `ix_att_learner` (learner_id,creat
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | PRI |
-| `skill_id` | uuid |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | PRI |
+| `skill_id` | char(36) |  |  | PRI |
 | `p_mastery` | float |  | 0.1 |  |
 | `attempts` | int(11) |  | 0 |  |
 | `correct` | int(11) |  | 0 |  |
@@ -3178,9 +3178,9 @@ Keys: index `fk_ms_skill` (skill_id) · index `ix_ms_review` (learner_id,next_re
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `kind` | varchar(12) |  |  |  |
 | `level_code` | varchar(20) | yes |  |  |
 | `subject_code` | varchar(40) | yes |  |  |
@@ -3196,15 +3196,15 @@ Keys: index `ix_sps_learner` (learner_id,kind,created_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `level_code` | varchar(20) |  |  |  |
 | `subject_code` | varchar(40) |  |  |  |
 | `stage` | varchar(8) | yes |  |  |
 | `source` | varchar(12) |  | 'subject' |  |
 | `status` | varchar(10) |  | 'active' |  |
-| `assigned_by` | uuid | yes |  |  |
+| `assigned_by` | char(36) | yes |  |  |
 | `version` | int(11) |  | 1 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3215,7 +3215,7 @@ Keys: index `ix_rm_learner` (learner_id,status,level_code,subject_code) · PK (i
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `roadmap_id` | uuid |  |  | PRI |
+| `roadmap_id` | char(36) |  |  | PRI |
 | `position` | int(11) |  |  | PRI |
 | `kind` | varchar(10) |  |  |  |
 | `topic_code` | varchar(60) |  |  |  |
@@ -3228,9 +3228,9 @@ Keys: PK (roadmap_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
+| `learner_id` | char(36) |  |  | PRI |
 | `item_ref` | varchar(140) |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `org_id` | char(36) |  |  |  |
 | `level_code` | varchar(20) |  |  |  |
 | `subject_code` | varchar(40) |  |  |  |
 | `topic_code` | varchar(60) |  |  |  |
@@ -3248,8 +3248,8 @@ Keys: index `ix_srs_due` (learner_id,due_at) · PK (learner_id,item_ref)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `learner_id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
+| `learner_id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
 | `level_code` | varchar(20) |  |  | PRI |
 | `subject_code` | varchar(40) |  |  | PRI |
 | `topic_code` | varchar(60) |  |  | PRI |
@@ -3269,7 +3269,7 @@ Keys: index `ix_stp_recent` (learner_id,updated_at) · PK (learner_id,level_code
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `kind` | varchar(16) |  |  |  |
 | `status` | varchar(10) |  | 'new' | MUL |
 | `name` | varchar(120) |  |  |  |
@@ -3280,8 +3280,8 @@ Keys: index `ix_stp_recent` (learner_id,updated_at) · PK (learner_id,level_code
 | `learners_count` | int(11) | yes |  |  |
 | `subject` | varchar(160) |  |  |  |
 | `message` | text |  |  |  |
-| `user_id` | uuid | yes |  |  |
-| `assigned_to` | uuid | yes |  |  |
+| `user_id` | char(36) | yes |  |  |
+| `assigned_to` | char(36) | yes |  |  |
 | `request_id` | varchar(40) | yes |  |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
 | `updated_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3292,10 +3292,10 @@ Keys: index `ix_ticket_status` (status,kind,created_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `ticket_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `ticket_id` | char(36) |  |  | MUL |
 | `author_type` | varchar(8) |  |  |  |
-| `author_id` | uuid | yes |  |  |
+| `author_id` | char(36) | yes |  |  |
 | `body` | text |  |  |  |
 | `internal` | tinyint(1) |  | 0 |  |
 | `created_at` | datetime(3) |  | current_timestamp(3) |  |
@@ -3322,7 +3322,7 @@ Keys: PK (code)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `principal_id` | uuid |  |  | PRI |
+| `principal_id` | char(36) |  |  | PRI |
 | `idem_key` | varchar(80) |  |  | PRI |
 | `request_hash` | binary(32) |  |  |  |
 | `response_status` | smallint(6) | yes |  |  |
@@ -3337,7 +3337,7 @@ Keys: index `ix_idem_expiry` (expires_at) · PK (principal_id,idem_key)
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
 | `consumer` | varchar(60) |  |  | PRI |
-| `event_id` | uuid |  |  | PRI |
+| `event_id` | char(36) |  |  | PRI |
 | `processed_at` | datetime(3) |  | current_timestamp(3) |  |
 
 Keys: PK (consumer,event_id)
@@ -3346,7 +3346,7 @@ Keys: PK (consumer,event_id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `queue` | varchar(40) |  |  | MUL |
 | `payload` | longtext |  |  |  |
 | `error` | text |  |  |  |
@@ -3374,13 +3374,13 @@ Keys: PK (job)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `aggregate_type` | varchar(40) |  |  |  |
-| `aggregate_id` | uuid |  |  |  |
+| `aggregate_id` | char(36) |  |  |  |
 | `event_type` | varchar(60) |  |  |  |
 | `event_version` | tinyint(4) |  | 1 |  |
 | `payload` | longtext |  |  |  |
-| `org_id` | uuid | yes |  |  |
+| `org_id` | char(36) | yes |  |  |
 | `request_id` | varchar(40) | yes |  |  |
 | `occurred_at` | datetime(3) |  | current_timestamp(3) |  |
 | `published_at` | datetime(3) | yes |  |  |
@@ -3402,9 +3402,9 @@ Keys: index `ix_rl_expires` (expires_at) · PK (bucket)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `subscription_id` | uuid |  |  | MUL |
-| `event_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `subscription_id` | char(36) |  |  | MUL |
+| `event_id` | char(36) |  |  |  |
 | `event_type` | varchar(60) |  |  |  |
 | `payload` | longtext |  |  |  |
 | `status` | varchar(10) |  | 'pending' | MUL |
@@ -3421,9 +3421,9 @@ Keys: index `ix_whd_due` (status,next_attempt_at) · PK (id) · unique `uq_whd_e
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  | MUL |
-| `created_by` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  | MUL |
+| `created_by` | char(36) |  |  |  |
 | `url` | varchar(500) |  |  |  |
 | `events` | longtext |  |  |  |
 | `status` | varchar(10) |  | 'active' |  |
@@ -3439,10 +3439,10 @@ Keys: index `ix_whs_org` (org_id,status) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `code` | varchar(24) |  |  | UNI |
-| `learner_id` | uuid |  |  | MUL |
-| `course_id` | uuid |  |  | MUL |
+| `learner_id` | char(36) |  |  | MUL |
+| `course_id` | char(36) |  |  | MUL |
 | `display_name` | varchar(80) |  |  |  |
 | `issued_at` | datetime(3) |  | current_timestamp(3) |  |
 | `signature` | char(64) |  |  |  |
@@ -3454,7 +3454,7 @@ Keys: index `fk_tcert_course` (course_id) · PK (id) · unique `uq_tcert_code` (
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
+| `id` | char(36) |  |  | PRI |
 | `slug` | varchar(80) |  |  | UNI |
 | `title` | varchar(160) |  |  | MUL |
 | `summary` | varchar(400) |  | '' |  |
@@ -3475,8 +3475,8 @@ Keys: index `ft_course` (title,summary) · index `ix_course_tier` (status,tier) 
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `course_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `course_id` | char(36) |  |  | MUL |
 | `position` | smallint(6) |  |  |  |
 | `title` | varchar(160) |  |  |  |
 | `minutes` | smallint(6) |  | 30 |  |
@@ -3490,9 +3490,9 @@ Keys: PK (id) · unique `uq_tcm` (course_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | PRI |
-| `course_id` | uuid |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | PRI |
+| `course_id` | char(36) |  |  | PRI |
 | `status` | varchar(10) |  | 'active' |  |
 | `progress_pct` | float |  | 0 |  |
 | `completed_modules` | longtext |  | '{}' |  |
@@ -3506,8 +3506,8 @@ Keys: index `fk_te_course` (course_id) · index `ix_te_recent` (learner_id,updat
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `module_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `module_id` | char(36) |  |  | MUL |
 | `position` | smallint(6) |  |  |  |
 | `title` | varchar(160) |  |  |  |
 | `runtime` | varchar(10) |  |  |  |
@@ -3523,9 +3523,9 @@ Keys: PK (id) · unique `uq_tex` (module_id,position)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `learner_id` | uuid |  |  | MUL |
-| `org_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `learner_id` | char(36) |  |  | MUL |
+| `org_id` | char(36) |  |  |  |
 | `title` | varchar(120) |  |  |  |
 | `language` | varchar(10) |  | 'html' |  |
 | `code` | mediumtext |  |  |  |
@@ -3539,9 +3539,9 @@ Keys: index `ix_lab_learner` (learner_id,updated_at) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `kind` | varchar(10) |  |  |  |
 | `ref` | varchar(80) |  |  |  |
 | `title` | varchar(160) |  |  |  |
@@ -3554,9 +3554,9 @@ Keys: PK (id) · unique `uq_tkpi` (learner_id,kind,ref)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
 | `course_slug` | varchar(60) | yes |  |  |
 | `title` | varchar(120) |  |  |  |
 | `goal` | varchar(500) | yes |  |  |
@@ -3572,8 +3572,8 @@ Keys: index `ix_tkp_learner` (learner_id,status) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `project_id` | uuid |  |  | MUL |
+| `id` | char(36) |  |  | PRI |
+| `project_id` | char(36) |  |  | MUL |
 | `title` | varchar(140) |  |  |  |
 | `column_code` | varchar(6) |  | 'todo' |  |
 | `position` | int(11) |  | 0 |  |
@@ -3586,9 +3586,9 @@ Keys: index `ix_tkt_project` (project_id,column_code,position) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `submission_id` | uuid |  |  | MUL |
-| `reviewer_user_id` | uuid |  |  |  |
+| `id` | char(36) |  |  | PRI |
+| `submission_id` | char(36) |  |  | MUL |
+| `reviewer_user_id` | char(36) |  |  |  |
 | `rubric` | longtext | yes |  |  |
 | `score` | tinyint(3) unsigned | yes |  |  |
 | `feedback` | varchar(2000) |  |  |  |
@@ -3601,12 +3601,12 @@ Keys: index `ix_trev_submission` (submission_id) · PK (id)
 
 | Column | Type | Null | Default | Key |
 |---|---|---|---|---|
-| `id` | uuid |  |  | PRI |
-| `org_id` | uuid |  |  |  |
-| `learner_id` | uuid |  |  | MUL |
-| `exercise_id` | uuid | yes |  |  |
-| `project_id` | uuid | yes |  |  |
-| `lab_run_id` | uuid | yes |  |  |
+| `id` | char(36) |  |  | PRI |
+| `org_id` | char(36) |  |  |  |
+| `learner_id` | char(36) |  |  | MUL |
+| `exercise_id` | char(36) | yes |  |  |
+| `project_id` | char(36) | yes |  |  |
+| `lab_run_id` | char(36) | yes |  |  |
 | `code` | mediumtext | yes |  |  |
 | `auto_passed` | tinyint(1) | yes |  |  |
 | `auto_report` | longtext | yes |  |  |

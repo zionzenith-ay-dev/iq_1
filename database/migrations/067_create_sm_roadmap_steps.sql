@@ -10,7 +10,7 @@
 -- Table design: docs/DATABASE.md §5.6.
 
 CREATE TABLE IF NOT EXISTS sm_roadmap_steps (
-  roadmap_id UUID NOT NULL,
+  roadmap_id CHAR(36) NOT NULL,
   position INT NOT NULL,
   kind VARCHAR(10) NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
   topic_code VARCHAR(60) NOT NULL,

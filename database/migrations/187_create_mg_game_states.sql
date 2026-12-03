@@ -10,7 +10,7 @@
 -- Table design: docs/DATABASE.md §5.10.
 
 CREATE TABLE IF NOT EXISTS mg_game_states (
-  game_id UUID NOT NULL PRIMARY KEY,
+  game_id CHAR(36) NOT NULL PRIMARY KEY,
   fen VARCHAR(100) NOT NULL,
   moves TEXT NOT NULL,
   learner_color CHAR(1) NOT NULL CHECK (learner_color IN ('w','b')),

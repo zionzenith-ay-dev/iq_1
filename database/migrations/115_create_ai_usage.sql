@@ -10,9 +10,9 @@
 -- Partitioned by month (scripts/partition-maintenance.php keeps months ahead open).
 
 CREATE TABLE IF NOT EXISTS ai_usage (
-id UUID NOT NULL,
+id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   feature VARCHAR(24) NOT NULL,
   model_deployment VARCHAR(60) NOT NULL,
   prompt_tokens INT NOT NULL,

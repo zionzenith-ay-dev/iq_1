@@ -11,9 +11,9 @@
 -- learner per week); 'practice' games are unlimited.
 
 CREATE TABLE IF NOT EXISTS mg_wordgrid_games (
-  id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   mode VARCHAR(10) NOT NULL CHECK (mode IN ('practice','cup')),
   week CHAR(8) NULL,
   band VARCHAR(8) NOT NULL,

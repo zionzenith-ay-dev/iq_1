@@ -162,3 +162,54 @@ jobs:
       - name: Logs on failure
         if: failure()
         run: tail -n 200 storage/logs/*.log || true
+
+  mysql:
+    name: MySQL 8.4 compatibility (shared and cPanel hosting)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: ci-root
+          MYSQL_DATABASE: iqskool
+        ports: ['3306:3306']
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -pci-root"
+          --health-interval=5s --health-timeout=5s --health-retries=30
+    env:
+      APP_ENV: local
+      APP_URL: http://localhost:8080
+      APP_KEY: ci-only-key-not-secret-0123456789abcdef
+      DB_HOST: 127.0.0.1
+      DB_PORT: '3306'
+      DB_NAME: iqskool
+      DB_USER: root
+      DB_PASS: ci-root
+      MAIL_DRIVER: log
+      AUTH_DEVMOCK: '1'
+    steps:
+      - uses: actions/checkout@v5
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: pdo_mysql, mbstring, sodium, curl, intl
+          coverage: none
+      - name: Migrate a fresh MySQL database (twice, to prove it is idempotent)
+        run: |
+          php scripts/db-migrate.php
+          php scripts/db-migrate.php
+          php scripts/db-migrate.php --check
+      - name: Seed reference and demo data
+        run: php scripts/db-seed.php --demo
+      - name: Start the site (built-in server + dev router)
+        run: |
+          PHP_CLI_SERVER_WORKERS=4 php -S localhost:8080 -t public scripts/dev-router.php > storage/logs/ci-server.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf -o /dev/null http://localhost:8080/ && break; sleep 1; done
+      - name: Smoke test on MySQL
+        run: php scripts/smoke-test.php http://localhost:8080
+      - name: Sign-in and role journeys on MySQL
+        run: php scripts/auth-smoke.php http://localhost:8080
+      - name: Server log on failure
+        if: failure()
+        run: tail -n 200 storage/logs/ci-server.log

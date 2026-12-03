@@ -9,9 +9,9 @@
 -- Table design: docs/DATABASE.md §5.12.
 
 CREATE TABLE IF NOT EXISTS gm_learner_badges (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   badge_code VARCHAR(40) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   awarded_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (learner_id, badge_code),
   CONSTRAINT fk_lb_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,

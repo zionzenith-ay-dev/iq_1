@@ -9,10 +9,10 @@
 -- week closes. A learner is in at most one league per week.
 
 CREATE TABLE IF NOT EXISTS gm_league_members (
-  league_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  league_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   week CHAR(8) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   final_xp INT NULL,
   final_rank SMALLINT NULL,
   outcome VARCHAR(10) NULL CHECK (outcome IN ('promoted','stayed','relegated')),

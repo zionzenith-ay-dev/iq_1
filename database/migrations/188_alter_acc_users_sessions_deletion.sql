@@ -10,6 +10,6 @@
 -- after a 14-day grace period they can cancel (privacy-engineering.md §3; the erasure job is scripts/retention-cleanup.php).
 
 ALTER TABLE acc_users
-  ADD COLUMN IF NOT EXISTS sessions_valid_after DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS deletion_requested_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS deletion_due_at DATETIME(3) NULL;
+  ADD COLUMN sessions_valid_after DATETIME(3) NULL,
+  ADD COLUMN deletion_requested_at DATETIME(3) NULL,
+  ADD COLUMN deletion_due_at DATETIME(3) NULL;

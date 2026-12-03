@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_credentials).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_credentials (
-  user_id UUID PRIMARY KEY,
+  user_id CHAR(36) PRIMARY KEY,
   password_hash VARCHAR(255) NULL,
   password_set_at DATETIME(3) NULL,
   failed_attempts SMALLINT NOT NULL DEFAULT 0,

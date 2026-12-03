@@ -9,8 +9,8 @@
 -- learner opens the room from IQSkool while the lesson is live.
 
 CREATE TABLE IF NOT EXISTS en_etutor_attendance (
-  lesson_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  lesson_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   status VARCHAR(8) NULL CHECK (status IN ('present','late','absent')),
   joined_at DATETIME(3) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

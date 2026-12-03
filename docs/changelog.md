@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Runs on MySQL and older MariaDB:** IDs are now `CHAR(36)` instead of the `UUID` type, so the database can be MariaDB 10.4+ or MySQL 8.0.19+ (XAMPP, cPanel, Amazon RDS, Azure Database for MySQL). Existing databases convert automatically on the next `php scripts/db-migrate.php`; no data changes. CI now also tests MySQL 8.4.
+- **Hosting guide for cPanel, VPS, AWS and Azure:** step-by-step installs for cPanel shared hosting (with or without a terminal), cPanel/WHM on a VPS, a plain Ubuntu VPS, and AWS and Azure (one server or managed services). See [hosting-guide.md](./hosting-guide.md).
+- **Cloud settings:** `DB_SSL_CA` for encrypted database connections, `rediss://` for Redis over TLS, and `TRUSTED_PROXIES` so rate limits see the real visitor behind a load balancer.
 - **Security checklist items closed:** the code and settings for every open item in [security-qa-checklist.md §18](security-qa-checklist.md) are in place. What is left needs an account, a console or a server, and is listed there by who does it.
   - **Bot protection:** sign-up, sign-in, password reset, phone sign-in, contact and newsletter forms have a hidden trap field and a minimum time before posting. With Cloudflare Turnstile keys set, a check appears on sign-up and after 3 failed tries. Children's sign-in pages never show it.
   - **Rate limits shared across servers:** on staging and production the counters live in the database when Redis is not set. Nginx limits sign-in and code endpoints at the edge, and Cloudflare WAF rules and edge rate limits are written in Terraform.

@@ -6,16 +6,16 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for bil_refunds).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS bil_refunds (
-  id UUID PRIMARY KEY,
-  payment_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  payment_id CHAR(36) NOT NULL,
   amount_minor BIGINT NOT NULL,
   reason VARCHAR(255) NOT NULL,
-  requested_by UUID NOT NULL,
-  approved_by UUID NULL,
+  requested_by CHAR(36) NOT NULL,
+  approved_by CHAR(36) NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('requested','approved','rejected','processed')),
   provider_ref VARCHAR(100) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

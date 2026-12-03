@@ -11,9 +11,9 @@
 
 CREATE TABLE IF NOT EXISTS mg_cup_results (
   week CHAR(8) NOT NULL,
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   band VARCHAR(8) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   points INT NOT NULL,
   rank_pos INT NOT NULL,
   award VARCHAR(6) NULL CHECK (award IN ('gold','silver','bronze')),

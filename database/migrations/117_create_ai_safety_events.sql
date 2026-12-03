@@ -9,8 +9,8 @@
 -- possible disclosure of harm, which also opens an urgent safeguarding report). Table design: DATABASE.md §5.13.
 
 CREATE TABLE IF NOT EXISTS ai_safety_events (
-  id UUID NOT NULL PRIMARY KEY,
-  conversation_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  conversation_id CHAR(36) NOT NULL,
   stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
   category VARCHAR(30) NOT NULL,
   action VARCHAR(10) NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated')),

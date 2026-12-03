@@ -10,12 +10,12 @@
 -- a link; active = 0 switches it off.
 
 CREATE TABLE IF NOT EXISTS en_etutor_links (
-  id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   code CHAR(10) NOT NULL,
   label VARCHAR(80) NOT NULL,
   plan_code VARCHAR(40) NULL,
-  offer_id UUID NULL,
+  offer_id CHAR(36) NULL,
   max_uses INT NULL,
   uses INT NOT NULL DEFAULT 0,
   expires_at DATETIME(3) NULL,

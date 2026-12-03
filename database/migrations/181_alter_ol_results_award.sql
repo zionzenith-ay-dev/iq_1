@@ -6,4 +6,6 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 
 ALTER TABLE ol_results
-  MODIFY award VARCHAR(16) NULL CHECK (award IN ('gold','silver','bronze','merit','participation'));
+  MODIFY award VARCHAR(16) NULL;
+ALTER TABLE ol_results DROP CONSTRAINT chk_ol_results_award;
+ALTER TABLE ol_results ADD CONSTRAINT chk_ol_results_award CHECK (award IN ('gold','silver','bronze','merit','participation'));

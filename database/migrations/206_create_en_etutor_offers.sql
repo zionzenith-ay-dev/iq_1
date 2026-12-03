@@ -9,8 +9,8 @@
 -- a month, with a class size limit and the meeting room learners join. Status: draft, open (taking subscribers), closed.
 
 CREATE TABLE IF NOT EXISTS en_etutor_offers (
-  id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   subject VARCHAR(60) NOT NULL,
   level_code VARCHAR(20) NOT NULL,

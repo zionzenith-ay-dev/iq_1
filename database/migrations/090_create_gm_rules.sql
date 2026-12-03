@@ -9,7 +9,7 @@
 -- topic = 20 XP), with a daily cap per learner. Code defaults (gm_xp_for()) apply when no rule exists.
 
 CREATE TABLE IF NOT EXISTS gm_rules (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   module VARCHAR(10) NOT NULL,
   verb VARCHAR(20) NOT NULL,
   object_type VARCHAR(20) NOT NULL,
@@ -17,7 +17,7 @@ id UUID NOT NULL PRIMARY KEY,
   coins SMALLINT NOT NULL DEFAULT 0,
   daily_cap SMALLINT NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_rule (module, verb, object_type)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

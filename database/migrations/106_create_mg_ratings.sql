@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for mg_ratings).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS mg_ratings (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   pool VARCHAR(20) NOT NULL,
   rating FLOAT NOT NULL DEFAULT 1200,
   rd FLOAT NOT NULL DEFAULT 350,

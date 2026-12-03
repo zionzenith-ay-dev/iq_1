@@ -9,8 +9,8 @@
 -- (as JSON test cases) and the points.
 
 CREATE TABLE IF NOT EXISTS tk_exercises (
-id UUID NOT NULL PRIMARY KEY,
-  module_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  module_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   title VARCHAR(160) NOT NULL,
   runtime VARCHAR(10) NOT NULL CHECK (runtime IN ('blocks','html','python','scratch')),

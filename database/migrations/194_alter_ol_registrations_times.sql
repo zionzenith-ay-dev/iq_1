@@ -6,5 +6,5 @@
 -- STATUS:  Written 2026-11-21. Never edit after it has been applied; add a new migration instead.
 
 ALTER TABLE ol_registrations
-  ADD COLUMN IF NOT EXISTS started_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS finished_at DATETIME(3) NULL;
+  ADD COLUMN started_at DATETIME(3) NULL,
+  ADD COLUMN finished_at DATETIME(3) NULL;

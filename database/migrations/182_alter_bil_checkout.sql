@@ -7,18 +7,19 @@
 -- Spec:    docs/billing.md · docs/ARCHITECTURE.md §8.6
 
 ALTER TABLE bil_invoices
-  ADD COLUMN buyer_user_id UUID NULL AFTER org_id,
+  ADD COLUMN buyer_user_id CHAR(36) NULL AFTER org_id,
   ADD COLUMN checkout_ref VARCHAR(100) NULL AFTER po_number,
   ADD UNIQUE KEY uq_invoice_checkout_ref (checkout_ref);
 
 ALTER TABLE bil_invoice_lines
-  ADD COLUMN item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring')) AFTER description,
+  ADD COLUMN item_type VARCHAR(16) NULL AFTER description,
+  ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring')),
   ADD COLUMN item_ref VARCHAR(100) NULL AFTER item_type,
-  ADD COLUMN learner_id UUID NULL AFTER item_ref,
+  ADD COLUMN learner_id CHAR(36) NULL AFTER item_ref,
   ADD COLUMN term_months TINYINT NULL AFTER learner_id,
   ADD COLUMN fulfilled_at DATETIME(3) NULL AFTER amount_minor;
 
 ALTER TABLE bil_entitlements
-  ADD COLUMN invoice_id UUID NULL AFTER source,
+  ADD COLUMN invoice_id CHAR(36) NULL AFTER source,
   ADD KEY ix_ent_learner (learner_id, feature, expires_at),
   ADD KEY ix_ent_educator (educator_id, feature, expires_at);

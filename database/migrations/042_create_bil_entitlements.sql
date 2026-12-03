@@ -6,16 +6,16 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for bil_entitlements).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS bil_entitlements (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NULL,
-  educator_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
+  educator_id CHAR(36) NULL,
   feature VARCHAR(80) NOT NULL,
-  limits JSON NOT NULL DEFAULT '{}',
+  limits JSON NOT NULL DEFAULT ('{}'),
   source VARCHAR(60) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   expires_at DATETIME(3) NULL,

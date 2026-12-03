@@ -8,8 +8,8 @@
 -- Judges assigned to a contest (by an admin). The head judge publishes results and decides appeals.
 
 CREATE TABLE IF NOT EXISTS ol_judges (
-contest_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+contest_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(6) NOT NULL DEFAULT 'judge' CHECK (role IN ('head','judge')),
   assigned_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (contest_id, user_id),

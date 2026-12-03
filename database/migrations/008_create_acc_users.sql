@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for acc_users).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS acc_users (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   email VARCHAR(254) NULL,
   phone_enc VARBINARY(255) NULL,
   phone_hash BINARY(32) NULL,
@@ -18,7 +18,8 @@ CREATE TABLE IF NOT EXISTS acc_users (
   locale VARCHAR(10) NOT NULL DEFAULT 'en-NG',
   country CHAR(2) NOT NULL DEFAULT 'NG',
   role_primary VARCHAR(20) NOT NULL CHECK (role_primary IN ('guardian','teacher','school_admin','tutor','judge','creator','sponsor','learner','staff')),
-  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','locked','deleted')),
+  status VARCHAR(10) NOT NULL DEFAULT 'active',
+  CONSTRAINT chk_acc_users_status CHECK (status IN ('active','locked','deleted')),
   email_verified_at DATETIME(3) NULL,
   phone_verified_at DATETIME(3) NULL,
   last_login_at DATETIME(3) NULL,

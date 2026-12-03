@@ -8,8 +8,8 @@
 -- Who signed up for an educator event, and whether they attended (which adds the event's CPD hours to their log).
 
 CREATE TABLE IF NOT EXISTS en_event_registrations (
-  event_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
+  event_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'registered' CHECK (status IN ('registered','cancelled','attended')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

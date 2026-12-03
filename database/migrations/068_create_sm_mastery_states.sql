@@ -9,9 +9,9 @@
 -- answer to a question tagged with it (cnt_item_skills), with the next spaced-review date.
 
 CREATE TABLE IF NOT EXISTS sm_mastery_states (
-org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  skill_id UUID NOT NULL,
+org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  skill_id CHAR(36) NOT NULL,
   p_mastery FLOAT NOT NULL DEFAULT 0.1,
   attempts INT NOT NULL DEFAULT 0,
   correct INT NOT NULL DEFAULT 0,

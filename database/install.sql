@@ -11,13 +11,13 @@ CREATE TABLE IF NOT EXISTS sys_migrations (
 
 -- 002_create_sys_outbox
 CREATE TABLE IF NOT EXISTS sys_outbox (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   aggregate_type VARCHAR(40) NOT NULL,
-  aggregate_id UUID NOT NULL,
+  aggregate_id CHAR(36) NOT NULL,
   event_type VARCHAR(60) NOT NULL,
   event_version TINYINT NOT NULL DEFAULT 1,
   payload JSON NOT NULL,
-  org_id UUID NULL,
+  org_id CHAR(36) NULL,
   request_id VARCHAR(40) NULL,
   occurred_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   published_at DATETIME(3) NULL,
@@ -28,14 +28,14 @@ CREATE TABLE IF NOT EXISTS sys_outbox (
 -- 003_create_sys_inbox_dedup
 CREATE TABLE IF NOT EXISTS sys_inbox_dedup (
   consumer VARCHAR(60) NOT NULL,
-  event_id UUID NOT NULL,
+  event_id CHAR(36) NOT NULL,
   processed_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (consumer, event_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 004_create_sys_idempotency_keys
 CREATE TABLE IF NOT EXISTS sys_idempotency_keys (
-  principal_id UUID NOT NULL,
+  principal_id CHAR(36) NOT NULL,
   idem_key VARCHAR(80) NOT NULL,
   request_hash BINARY(32) NOT NULL,
   response_status SMALLINT NULL,
@@ -51,15 +51,15 @@ CREATE TABLE IF NOT EXISTS sys_feature_switches (
   code VARCHAR(60) PRIMARY KEY,
   description VARCHAR(200) NOT NULL DEFAULT '',
   enabled BOOLEAN NOT NULL DEFAULT FALSE,
-  depends_on JSON NOT NULL DEFAULT '[]',
-  early_access_org_ids JSON NOT NULL DEFAULT '[]',
+  depends_on JSON NOT NULL DEFAULT ('[]'),
+  early_access_org_ids JSON NOT NULL DEFAULT ('[]'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 006_create_sys_jobs_failed
 CREATE TABLE IF NOT EXISTS sys_jobs_failed (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   queue VARCHAR(40) NOT NULL,
   payload JSON NOT NULL,
   error TEXT NOT NULL,
@@ -70,14 +70,14 @@ CREATE TABLE IF NOT EXISTS sys_jobs_failed (
 
 -- 007_create_aud_audit_log
 CREATE TABLE IF NOT EXISTS aud_audit_log (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   actor_type VARCHAR(8) NOT NULL CHECK (actor_type IN ('user','learner','staff','system','public')),
-  actor_id UUID NULL,
-  org_id UUID NULL,
+  actor_id CHAR(36) NULL,
+  org_id CHAR(36) NULL,
   action VARCHAR(60) NOT NULL,
   target_type VARCHAR(30) NULL,
-  target_id UUID NULL,
+  target_id CHAR(36) NULL,
   ip_hash BINARY(32) NULL,
   request_id VARCHAR(40) NULL,
   details JSON NULL,
@@ -94,7 +94,7 @@ PARTITION BY RANGE COLUMNS (at) (
 
 -- 008_create_acc_users
 CREATE TABLE IF NOT EXISTS acc_users (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   email VARCHAR(254) NULL,
   phone_enc VARBINARY(255) NULL,
   phone_hash BINARY(32) NULL,
@@ -102,7 +102,8 @@ CREATE TABLE IF NOT EXISTS acc_users (
   locale VARCHAR(10) NOT NULL DEFAULT 'en-NG',
   country CHAR(2) NOT NULL DEFAULT 'NG',
   role_primary VARCHAR(20) NOT NULL CHECK (role_primary IN ('guardian','teacher','school_admin','tutor','judge','creator','sponsor','learner','staff')),
-  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','locked','deleted')),
+  status VARCHAR(10) NOT NULL DEFAULT 'active',
+  CONSTRAINT chk_acc_users_status CHECK (status IN ('active','locked','deleted')),
   email_verified_at DATETIME(3) NULL,
   phone_verified_at DATETIME(3) NULL,
   last_login_at DATETIME(3) NULL,
@@ -114,7 +115,7 @@ CREATE TABLE IF NOT EXISTS acc_users (
 
 -- 009_create_acc_credentials
 CREATE TABLE IF NOT EXISTS acc_credentials (
-  user_id UUID PRIMARY KEY,
+  user_id CHAR(36) PRIMARY KEY,
   password_hash VARCHAR(255) NULL,
   password_set_at DATETIME(3) NULL,
   failed_attempts SMALLINT NOT NULL DEFAULT 0,
@@ -126,9 +127,10 @@ CREATE TABLE IF NOT EXISTS acc_credentials (
 
 -- 010_create_acc_oauth_identities
 CREATE TABLE IF NOT EXISTS acc_oauth_identities (
-  id UUID PRIMARY KEY,
-  user_id UUID NOT NULL,
-  provider VARCHAR(20) NOT NULL CHECK (provider IN ('google','apple','microsoft','school_sso')),
+  id CHAR(36) PRIMARY KEY,
+  user_id CHAR(36) NOT NULL,
+  provider VARCHAR(20) NOT NULL,
+  CONSTRAINT chk_acc_oauth_identities_provider CHECK (provider IN ('google','apple','microsoft','school_sso')),
   provider_subject VARCHAR(255) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -138,8 +140,8 @@ CREATE TABLE IF NOT EXISTS acc_oauth_identities (
 
 -- 011_create_acc_learner_logins
 CREATE TABLE IF NOT EXISTS acc_learner_logins (
-  learner_id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   method VARCHAR(10) NOT NULL CHECK (method IN ('pin','picture','password','sso')),
   username VARCHAR(60) NULL,
   secret_hash VARCHAR(255) NOT NULL,
@@ -152,10 +154,10 @@ CREATE TABLE IF NOT EXISTS acc_learner_logins (
 
 -- 012_create_acc_devices
 CREATE TABLE IF NOT EXISTS acc_devices (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   label VARCHAR(80) NULL,
-  trusted_by UUID NOT NULL,
+  trusted_by CHAR(36) NOT NULL,
   token_hash BINARY(32) NOT NULL,
   last_seen_at DATETIME(3) NULL,
   revoked_at DATETIME(3) NULL,
@@ -167,7 +169,7 @@ CREATE TABLE IF NOT EXISTS acc_devices (
 
 -- 013_create_acc_otp_challenges
 CREATE TABLE IF NOT EXISTS acc_otp_challenges (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   purpose VARCHAR(20) NOT NULL CHECK (purpose IN ('verify_phone','verify_email','login','reset','consent')),
   destination_hash BINARY(32) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('sms','whatsapp','email')),
@@ -181,8 +183,8 @@ CREATE TABLE IF NOT EXISTS acc_otp_challenges (
 
 -- 014_create_acc_mfa_factors
 CREATE TABLE IF NOT EXISTS acc_mfa_factors (
-  id UUID PRIMARY KEY,
-  user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  user_id CHAR(36) NOT NULL,
   type VARCHAR(10) NOT NULL CHECK (type IN ('totp','webauthn','backup')),
   secret_enc VARBINARY(512) NULL,
   label VARCHAR(80) NULL,
@@ -195,7 +197,7 @@ CREATE TABLE IF NOT EXISTS acc_mfa_factors (
 
 -- 015_create_org_organizations
 CREATE TABLE IF NOT EXISTS org_organizations (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   type VARCHAR(12) NOT NULL CHECK (type IN ('household','school','club','tutor_org')),
   name VARCHAR(160) NOT NULL,
   country CHAR(2) NOT NULL DEFAULT 'NG',
@@ -203,7 +205,7 @@ CREATE TABLE IF NOT EXISTS org_organizations (
   currency CHAR(3) NOT NULL DEFAULT 'NGN',
   data_region VARCHAR(20) NOT NULL DEFAULT 'eu-west-2',
   verified_at DATETIME(3) NULL,
-  settings JSON NOT NULL DEFAULT '{}',
+  settings JSON NOT NULL DEFAULT ('{}'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_org_type (type)
@@ -211,8 +213,8 @@ CREATE TABLE IF NOT EXISTS org_organizations (
 
 -- 016_create_org_memberships
 CREATE TABLE IF NOT EXISTS org_memberships (
-  org_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(16) NOT NULL CHECK (role IN ('owner','guardian','teacher','school_admin','appraiser','tutor')),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','invited','removed')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -224,13 +226,13 @@ CREATE TABLE IF NOT EXISTS org_memberships (
 
 -- 017_create_org_invitations
 CREATE TABLE IF NOT EXISTS org_invitations (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   email VARCHAR(254) NULL,
   phone_hash BINARY(32) NULL,
   role VARCHAR(16) NOT NULL,
   token_hash BINARY(32) NOT NULL,
-  invited_by UUID NOT NULL,
+  invited_by CHAR(36) NOT NULL,
   expires_at DATETIME(3) NOT NULL,
   accepted_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -241,8 +243,8 @@ CREATE TABLE IF NOT EXISTS org_invitations (
 -- 018_create_org_join_codes
 CREATE TABLE IF NOT EXISTS org_join_codes (
   code VARCHAR(12) PRIMARY KEY,
-  org_id UUID NOT NULL,
-  class_id UUID NULL,
+  org_id CHAR(36) NOT NULL,
+  class_id CHAR(36) NULL,
   expires_at DATETIME(3) NOT NULL,
   max_uses INT NULL,
   uses INT NOT NULL DEFAULT 0,
@@ -253,10 +255,10 @@ CREATE TABLE IF NOT EXISTS org_join_codes (
 
 -- 019_create_org_seat_allocations
 CREATE TABLE IF NOT EXISTS org_seat_allocations (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  subscription_id UUID NOT NULL,
-  learner_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
   assigned_at DATETIME(3) NULL,
   released_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -267,16 +269,16 @@ CREATE TABLE IF NOT EXISTS org_seat_allocations (
 
 -- 020_create_prf_learner_profiles
 CREATE TABLE IF NOT EXISTS prf_learner_profiles (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  pseudo_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  pseudo_id CHAR(36) NOT NULL,
   display_name VARCHAR(60) NOT NULL,
   birth_year SMALLINT NOT NULL,
   birth_month TINYINT NOT NULL CHECK (birth_month BETWEEN 1 AND 12),
   band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
   band_override VARCHAR(8) NULL,
   avatar_id VARCHAR(40) NULL,
-  languages JSON NOT NULL DEFAULT '["en"]',
+  languages JSON NOT NULL DEFAULT ('["en"]'),
   timezone VARCHAR(40) NOT NULL DEFAULT 'Africa/Lagos',
   status VARCHAR(8) NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','erased')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -287,12 +289,12 @@ CREATE TABLE IF NOT EXISTS prf_learner_profiles (
 
 -- 021_create_prf_curriculum_profiles
 CREATE TABLE IF NOT EXISTS prf_curriculum_profiles (
-  learner_id UUID PRIMARY KEY,
+  learner_id CHAR(36) PRIMARY KEY,
   framework_code VARCHAR(20) NOT NULL DEFAULT 'NG-NERDC',
   level_code VARCHAR(20) NOT NULL CHECK (level_code IN ('elementary','middle-school','high-school','a-level')),
   class_level VARCHAR(12) NOT NULL,
-  exam_targets JSON NOT NULL DEFAULT '[]',
-  subjects JSON NOT NULL DEFAULT '[]',
+  exam_targets JSON NOT NULL DEFAULT ('[]'),
+  subjects JSON NOT NULL DEFAULT ('[]'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   CONSTRAINT fk_cp_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE
@@ -300,8 +302,8 @@ CREATE TABLE IF NOT EXISTS prf_curriculum_profiles (
 
 -- 022_create_prf_guardian_links
 CREATE TABLE IF NOT EXISTS prf_guardian_links (
-  guardian_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   relationship VARCHAR(16) NOT NULL CHECK (relationship IN ('parent','legal_guardian','other')),
   is_primary BOOLEAN NOT NULL DEFAULT FALSE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -313,7 +315,7 @@ CREATE TABLE IF NOT EXISTS prf_guardian_links (
 
 -- 023_create_prf_accessibility_settings
 CREATE TABLE IF NOT EXISTS prf_accessibility_settings (
-  learner_id UUID PRIMARY KEY,
+  learner_id CHAR(36) PRIMARY KEY,
   read_aloud BOOLEAN NOT NULL DEFAULT FALSE,
   dyslexia_font BOOLEAN NOT NULL DEFAULT FALSE,
   high_contrast BOOLEAN NOT NULL DEFAULT FALSE,
@@ -327,7 +329,7 @@ CREATE TABLE IF NOT EXISTS prf_accessibility_settings (
 
 -- 024_create_prf_wellbeing_settings
 CREATE TABLE IF NOT EXISTS prf_wellbeing_settings (
-  learner_id UUID PRIMARY KEY,
+  learner_id CHAR(36) PRIMARY KEY,
   daily_minutes_limit SMALLINT NULL,
   bedtime_start TIME NULL,
   bedtime_end TIME NULL,
@@ -341,7 +343,7 @@ CREATE TABLE IF NOT EXISTS prf_wellbeing_settings (
 
 -- 025_create_cns_policy_versions
 CREATE TABLE IF NOT EXISTS cns_policy_versions (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   policy VARCHAR(30) NOT NULL,
   version VARCHAR(20) NOT NULL,
   jurisdiction VARCHAR(8) NOT NULL,
@@ -353,13 +355,14 @@ CREATE TABLE IF NOT EXISTS cns_policy_versions (
 
 -- 026_create_cns_consents
 CREATE TABLE IF NOT EXISTS cns_consents (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
   scope VARCHAR(60) NOT NULL,
-  policy_version_id UUID NOT NULL,
-  method VARCHAR(20) NOT NULL CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
+  policy_version_id CHAR(36) NOT NULL,
+  method VARCHAR(20) NOT NULL,
+  CONSTRAINT chk_cns_consents_method CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
   granted_at DATETIME(3) NOT NULL,
   revoked_at DATETIME(3) NULL,
   evidence_ref VARCHAR(120) NULL,
@@ -372,10 +375,10 @@ CREATE TABLE IF NOT EXISTS cns_consents (
 
 -- 027_create_cns_consent_events
 CREATE TABLE IF NOT EXISTS cns_consent_events (
-  id UUID PRIMARY KEY,
-  consent_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  consent_id CHAR(36) NOT NULL,
   event VARCHAR(10) NOT NULL CHECK (event IN ('granted','revoked','renewed')),
-  actor_user_id UUID NOT NULL,
+  actor_user_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_ce_consent (consent_id),
   CONSTRAINT fk_ce_consent FOREIGN KEY (consent_id) REFERENCES cns_consents(id) ON DELETE CASCADE
@@ -394,7 +397,7 @@ CREATE TABLE IF NOT EXISTS cat_regions (
 
 -- 029_create_cat_products
 CREATE TABLE IF NOT EXISTS cat_products (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   code VARCHAR(60) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('plan','bulk_plan','seat_license','course_addon','event_entry','resource','cpd_course')),
   tier VARCHAR(8) NULL CHECK (tier IN ('free','pro','elite','genius')),
@@ -402,7 +405,7 @@ CREATE TABLE IF NOT EXISTS cat_products (
   summary VARCHAR(255) NOT NULL DEFAULT '',
   min_learners SMALLINT NULL,
   max_learners SMALLINT NULL,
-  features JSON NOT NULL DEFAULT '{}',
+  features JSON NOT NULL DEFAULT ('{}'),
   sort_order SMALLINT NOT NULL DEFAULT 0,
   active BOOLEAN NOT NULL DEFAULT TRUE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -412,8 +415,8 @@ CREATE TABLE IF NOT EXISTS cat_products (
 
 -- 030_create_cat_prices
 CREATE TABLE IF NOT EXISTS cat_prices (
-  id UUID PRIMARY KEY,
-  product_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  product_id CHAR(36) NOT NULL,
   region_code VARCHAR(8) NOT NULL,
   currency CHAR(3) NOT NULL,
   amount_minor BIGINT NOT NULL CHECK (amount_minor >= 0),
@@ -431,7 +434,7 @@ CREATE TABLE IF NOT EXISTS cat_prices (
 
 -- 031_create_cat_tax_rates
 CREATE TABLE IF NOT EXISTS cat_tax_rates (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   region_code VARCHAR(8) NOT NULL,
   name VARCHAR(40) NOT NULL,
   rate_bps INT NOT NULL,
@@ -444,13 +447,13 @@ CREATE TABLE IF NOT EXISTS cat_tax_rates (
 
 -- 032_create_cat_promotions
 CREATE TABLE IF NOT EXISTS cat_promotions (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   code VARCHAR(30) NOT NULL,
   description VARCHAR(200) NOT NULL DEFAULT '',
   discount_bps INT NULL,
   discount_minor BIGINT NULL,
   currency CHAR(3) NULL,
-  applies_to JSON NOT NULL DEFAULT '[]',
+  applies_to JSON NOT NULL DEFAULT ('[]'),
   max_redemptions INT NULL,
   redemptions INT NOT NULL DEFAULT 0,
   starts_at DATETIME(3) NOT NULL,
@@ -462,19 +465,19 @@ CREATE TABLE IF NOT EXISTS cat_promotions (
 
 -- 033_create_bil_customers
 CREATE TABLE IF NOT EXISTS bil_customers (
-  org_id UUID PRIMARY KEY,
+  org_id CHAR(36) PRIMARY KEY,
   billing_email VARCHAR(254) NULL,
   billing_name VARCHAR(160) NOT NULL,
   tax_id VARCHAR(40) NULL,
-  provider_refs JSON NOT NULL DEFAULT '{}',
+  provider_refs JSON NOT NULL DEFAULT ('{}'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 034_create_bil_subscriptions
 CREATE TABLE IF NOT EXISTS bil_subscriptions (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('trialing','active','past_due','grace','canceled','expired')),
   provider VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','flutterwave','stripe','invoice','play_store')),
   provider_ref VARCHAR(100) NULL,
@@ -489,11 +492,11 @@ CREATE TABLE IF NOT EXISTS bil_subscriptions (
 
 -- 035_create_bil_subscription_items
 CREATE TABLE IF NOT EXISTS bil_subscription_items (
-  id UUID PRIMARY KEY,
-  subscription_id UUID NOT NULL,
-  price_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  subscription_id CHAR(36) NOT NULL,
+  price_id CHAR(36) NOT NULL,
   quantity INT NOT NULL DEFAULT 1,
-  learner_id UUID NULL,
+  learner_id CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   CONSTRAINT fk_si_sub FOREIGN KEY (subscription_id) REFERENCES bil_subscriptions(id) ON DELETE CASCADE
@@ -501,10 +504,10 @@ CREATE TABLE IF NOT EXISTS bil_subscription_items (
 
 -- 036_create_bil_invoices
 CREATE TABLE IF NOT EXISTS bil_invoices (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   number VARCHAR(30) NOT NULL,
-  subscription_id UUID NULL,
+  subscription_id CHAR(36) NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('draft','open','paid','void','uncollectible')),
   currency CHAR(3) NOT NULL,
   subtotal_minor BIGINT NOT NULL DEFAULT 0,
@@ -522,10 +525,10 @@ CREATE TABLE IF NOT EXISTS bil_invoices (
 
 -- 037_create_bil_invoice_lines
 CREATE TABLE IF NOT EXISTS bil_invoice_lines (
-  id UUID PRIMARY KEY,
-  invoice_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  invoice_id CHAR(36) NOT NULL,
   description VARCHAR(200) NOT NULL,
-  price_id UUID NULL,
+  price_id CHAR(36) NULL,
   quantity INT NOT NULL DEFAULT 1,
   unit_amount_minor BIGINT NOT NULL,
   amount_minor BIGINT NOT NULL,
@@ -535,9 +538,9 @@ CREATE TABLE IF NOT EXISTS bil_invoice_lines (
 
 -- 038_create_bil_payments
 CREATE TABLE IF NOT EXISTS bil_payments (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  invoice_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  invoice_id CHAR(36) NULL,
   provider VARCHAR(12) NOT NULL,
   provider_ref VARCHAR(100) NOT NULL,
   method VARCHAR(16) NULL,
@@ -552,12 +555,12 @@ CREATE TABLE IF NOT EXISTS bil_payments (
 
 -- 039_create_bil_refunds
 CREATE TABLE IF NOT EXISTS bil_refunds (
-  id UUID PRIMARY KEY,
-  payment_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  payment_id CHAR(36) NOT NULL,
   amount_minor BIGINT NOT NULL,
   reason VARCHAR(255) NOT NULL,
-  requested_by UUID NOT NULL,
-  approved_by UUID NULL,
+  requested_by CHAR(36) NOT NULL,
+  approved_by CHAR(36) NULL,
   status VARCHAR(10) NOT NULL CHECK (status IN ('requested','approved','rejected','processed')),
   provider_ref VARCHAR(100) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -567,7 +570,7 @@ CREATE TABLE IF NOT EXISTS bil_refunds (
 
 -- 040_create_bil_provider_events
 CREATE TABLE IF NOT EXISTS bil_provider_events (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   provider VARCHAR(20) NOT NULL,
   provider_event_id VARCHAR(100) NOT NULL,
   payload JSON NOT NULL,
@@ -579,14 +582,14 @@ CREATE TABLE IF NOT EXISTS bil_provider_events (
 
 -- 041_create_bil_ledger_entries
 CREATE TABLE IF NOT EXISTS bil_ledger_entries (
-  id UUID PRIMARY KEY,
-  txn_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  txn_id CHAR(36) NOT NULL,
   account VARCHAR(40) NOT NULL,
-  org_id UUID NULL,
+  org_id CHAR(36) NULL,
   amount_minor BIGINT NOT NULL,
   currency CHAR(3) NOT NULL,
   source_type VARCHAR(20) NOT NULL,
-  source_id UUID NOT NULL,
+  source_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_ledger_txn (txn_id),
   KEY ix_ledger_account (account, created_at)
@@ -594,12 +597,12 @@ CREATE TABLE IF NOT EXISTS bil_ledger_entries (
 
 -- 042_create_bil_entitlements
 CREATE TABLE IF NOT EXISTS bil_entitlements (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NULL,
-  educator_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
+  educator_id CHAR(36) NULL,
   feature VARCHAR(80) NOT NULL,
-  limits JSON NOT NULL DEFAULT '{}',
+  limits JSON NOT NULL DEFAULT ('{}'),
   source VARCHAR(60) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   expires_at DATETIME(3) NULL,
@@ -610,16 +613,16 @@ CREATE TABLE IF NOT EXISTS bil_entitlements (
 
 -- 043_create_sg_reports
 CREATE TABLE IF NOT EXISTS sg_reports (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   reporter_type VARCHAR(8) NOT NULL CHECK (reporter_type IN ('user','learner','system','ai')),
-  reporter_id UUID NULL,
+  reporter_id CHAR(36) NULL,
   target_type VARCHAR(30) NOT NULL,
-  target_id UUID NULL,
+  target_id CHAR(36) NULL,
   category VARCHAR(30) NOT NULL,
   details TEXT NULL,
   risk_level VARCHAR(8) NOT NULL DEFAULT 'normal' CHECK (risk_level IN ('normal','high','urgent')),
   due_at DATETIME(3) NOT NULL,
-  case_id UUID NULL,
+  case_id CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_sgr_due (risk_level, due_at)
@@ -627,9 +630,9 @@ CREATE TABLE IF NOT EXISTS sg_reports (
 
 -- 044_create_sg_cases
 CREATE TABLE IF NOT EXISTS sg_cases (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','escalated','closed')),
-  owner_staff_id UUID NULL,
+  owner_staff_id CHAR(36) NULL,
   outcome VARCHAR(30) NULL,
   summary TEXT NULL,
   opened_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -640,9 +643,9 @@ CREATE TABLE IF NOT EXISTS sg_cases (
 
 -- 045_create_sg_case_actions
 CREATE TABLE IF NOT EXISTS sg_case_actions (
-  id UUID PRIMARY KEY,
-  case_id UUID NOT NULL,
-  staff_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  case_id CHAR(36) NOT NULL,
+  staff_id CHAR(36) NOT NULL,
   action VARCHAR(30) NOT NULL,
   notes TEXT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -652,22 +655,22 @@ CREATE TABLE IF NOT EXISTS sg_case_actions (
 -- 046_create_sg_blocks
 CREATE TABLE IF NOT EXISTS sg_blocks (
   blocker_type VARCHAR(8) NOT NULL,
-  blocker_id UUID NOT NULL,
+  blocker_id CHAR(36) NOT NULL,
   blocked_type VARCHAR(8) NOT NULL,
-  blocked_id UUID NOT NULL,
+  blocked_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (blocker_type, blocker_id, blocked_type, blocked_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 047_create_sg_moderation_queue
 CREATE TABLE IF NOT EXISTS sg_moderation_queue (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   content_type VARCHAR(30) NOT NULL,
-  content_id UUID NOT NULL,
+  content_id CHAR(36) NOT NULL,
   reason VARCHAR(60) NOT NULL,
   classifier_score FLOAT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','removed')),
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_mod_status (status, created_at)
@@ -675,7 +678,7 @@ CREATE TABLE IF NOT EXISTS sg_moderation_queue (
 
 -- 048_create_sup_tickets
 CREATE TABLE IF NOT EXISTS sup_tickets (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('contact','school_demo','support','billing','privacy')),
   status VARCHAR(10) NOT NULL DEFAULT 'new' CHECK (status IN ('new','open','pending','closed')),
   name VARCHAR(120) NOT NULL,
@@ -686,8 +689,8 @@ CREATE TABLE IF NOT EXISTS sup_tickets (
   learners_count INT NULL,
   subject VARCHAR(160) NOT NULL,
   message TEXT NOT NULL,
-  user_id UUID NULL,
-  assigned_to UUID NULL,
+  user_id CHAR(36) NULL,
+  assigned_to CHAR(36) NULL,
   request_id VARCHAR(40) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -696,10 +699,10 @@ CREATE TABLE IF NOT EXISTS sup_tickets (
 
 -- 049_create_sup_ticket_messages
 CREATE TABLE IF NOT EXISTS sup_ticket_messages (
-  id UUID PRIMARY KEY,
-  ticket_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  ticket_id CHAR(36) NOT NULL,
   author_type VARCHAR(8) NOT NULL CHECK (author_type IN ('customer','staff','system')),
-  author_id UUID NULL,
+  author_id CHAR(36) NULL,
   body TEXT NOT NULL,
   internal BOOLEAN NOT NULL DEFAULT FALSE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -746,7 +749,7 @@ CREATE TABLE IF NOT EXISTS cur_subjects (
 
 -- 053_create_cur_skills
 CREATE TABLE IF NOT EXISTS cur_skills (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   code VARCHAR(80) NOT NULL,
@@ -754,7 +757,7 @@ CREATE TABLE IF NOT EXISTS cur_skills (
   topic_code VARCHAR(60) NULL,
   description VARCHAR(500) NOT NULL DEFAULT '',
   sort_order INT NOT NULL DEFAULT 0,
-  created_by UUID NULL,
+  created_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_skill_code (level_code, subject_code, code),
@@ -763,8 +766,8 @@ CREATE TABLE IF NOT EXISTS cur_skills (
 
 -- 054_create_cur_skill_prerequisites
 CREATE TABLE IF NOT EXISTS cur_skill_prerequisites (
-  skill_id UUID NOT NULL,
-  prerequisite_id UUID NOT NULL,
+  skill_id CHAR(36) NOT NULL,
+  prerequisite_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (skill_id, prerequisite_id),
   KEY ix_pre_reverse (prerequisite_id),
@@ -775,7 +778,7 @@ CREATE TABLE IF NOT EXISTS cur_skill_prerequisites (
 
 -- 055_create_cur_skill_framework_map
 CREATE TABLE IF NOT EXISTS cur_skill_framework_map (
-skill_id UUID NOT NULL,
+skill_id CHAR(36) NOT NULL,
   framework_code VARCHAR(20) NOT NULL,
   class_level VARCHAR(12) NOT NULL,
   term TINYINT NULL CHECK (term BETWEEN 1 AND 3),
@@ -788,7 +791,7 @@ skill_id UUID NOT NULL,
 
 -- 056_create_cur_exam_specs
 CREATE TABLE IF NOT EXISTS cur_exam_specs (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   exam_code VARCHAR(30) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
@@ -806,7 +809,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 057_create_cnt_lessons
 CREATE TABLE IF NOT EXISTS cnt_lessons (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   kind VARCHAR(12) NOT NULL DEFAULT 'studymate' CHECK (kind IN ('studymate')),
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
@@ -815,8 +818,8 @@ CREATE TABLE IF NOT EXISTS cnt_lessons (
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
   current_version INT NOT NULL DEFAULT 1,
   published_version INT NULL,
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   review_note VARCHAR(500) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -828,10 +831,10 @@ CREATE TABLE IF NOT EXISTS cnt_lessons (
 
 -- 058_create_cnt_lesson_versions
 CREATE TABLE IF NOT EXISTS cnt_lesson_versions (
-  lesson_id UUID NOT NULL,
+  lesson_id CHAR(36) NOT NULL,
   version INT NOT NULL,
   body JSON NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (lesson_id, version),
   CONSTRAINT fk_lv_lesson FOREIGN KEY (lesson_id) REFERENCES cnt_lessons(id) ON DELETE CASCADE
@@ -839,19 +842,19 @@ CREATE TABLE IF NOT EXISTS cnt_lesson_versions (
 
 -- 059_create_cnt_items
 CREATE TABLE IF NOT EXISTS cnt_items (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   type VARCHAR(14) NOT NULL DEFAULT 'mcq' CHECK (type IN ('mcq')),
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   topic_code VARCHAR(60) NOT NULL,
-  skill_id UUID NULL,
+  skill_id CHAR(36) NULL,
   source VARCHAR(80) NOT NULL DEFAULT 'original',
   licence VARCHAR(40) NOT NULL DEFAULT 'iqskool',
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
   current_version INT NOT NULL DEFAULT 1,
   published_version INT NULL,
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   review_note VARCHAR(500) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -862,10 +865,10 @@ CREATE TABLE IF NOT EXISTS cnt_items (
 
 -- 060_create_cnt_item_versions
 CREATE TABLE IF NOT EXISTS cnt_item_versions (
-  item_id UUID NOT NULL,
+  item_id CHAR(36) NOT NULL,
   version INT NOT NULL,
   body JSON NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (item_id, version),
   CONSTRAINT fk_iv_item FOREIGN KEY (item_id) REFERENCES cnt_items(id) ON DELETE CASCADE
@@ -873,8 +876,8 @@ CREATE TABLE IF NOT EXISTS cnt_item_versions (
 
 -- 061_create_cnt_item_skills
 CREATE TABLE IF NOT EXISTS cnt_item_skills (
-item_id UUID NOT NULL,
-  skill_id UUID NOT NULL,
+item_id CHAR(36) NOT NULL,
+  skill_id CHAR(36) NOT NULL,
   weight TINYINT NOT NULL DEFAULT 1,
   PRIMARY KEY (item_id, skill_id),
   KEY ix_is_skill (skill_id, item_id),
@@ -884,7 +887,7 @@ item_id UUID NOT NULL,
 
 -- 062_create_cnt_item_exam_tags
 CREATE TABLE IF NOT EXISTS cnt_item_exam_tags (
-item_id UUID NOT NULL,
+item_id CHAR(36) NOT NULL,
   exam_tag VARCHAR(40) NOT NULL,
   PRIMARY KEY (item_id, exam_tag),
   KEY ix_iet_tag (exam_tag, item_id),
@@ -893,7 +896,7 @@ item_id UUID NOT NULL,
 
 -- 063_create_cnt_labs
 CREATE TABLE IF NOT EXISTS cnt_labs (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   slug VARCHAR(80) NOT NULL,
   title VARCHAR(200) NOT NULL,
   engine VARCHAR(20) NOT NULL CHECK (engine IN ('fraction_bars','number_line','graph_plot','balance','circuit')),
@@ -904,8 +907,8 @@ CREATE TABLE IF NOT EXISTS cnt_labs (
   instructions VARCHAR(1000) NOT NULL DEFAULT '',
   config JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','retired')),
-  author_id UUID NOT NULL,
-  reviewer_id UUID NULL,
+  author_id CHAR(36) NOT NULL,
+  reviewer_id CHAR(36) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -915,7 +918,7 @@ CREATE TABLE IF NOT EXISTS cnt_labs (
 
 -- 064_create_cnt_media_assets
 CREATE TABLE IF NOT EXISTS cnt_media_assets (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   storage_key VARCHAR(255) NOT NULL,
   kind VARCHAR(8) NOT NULL CHECK (kind IN ('image','audio','video','file')),
   mime VARCHAR(80) NOT NULL,
@@ -928,7 +931,7 @@ id UUID NOT NULL PRIMARY KEY,
   licence VARCHAR(60) NOT NULL DEFAULT 'iqskool-owned',
   sha256 BINARY(32) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'review' CHECK (status IN ('review','approved','rejected')),
-  uploaded_by UUID NOT NULL,
+  uploaded_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_ma_key (storage_key),
   KEY ix_ma_sha (sha256),
@@ -937,7 +940,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 065_create_cnt_content_packs
 CREATE TABLE IF NOT EXISTS cnt_content_packs (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   version INT UNSIGNED NOT NULL,
@@ -954,14 +957,14 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 066_create_sm_roadmaps
 CREATE TABLE IF NOT EXISTS sm_roadmaps (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   source VARCHAR(12) NOT NULL DEFAULT 'subject' CHECK (source IN ('diagnostic','subject','teacher')),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
-  assigned_by UUID NULL,
+  assigned_by CHAR(36) NULL,
   version INT NOT NULL DEFAULT 1,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -971,7 +974,7 @@ CREATE TABLE IF NOT EXISTS sm_roadmaps (
 
 -- 067_create_sm_roadmap_steps
 CREATE TABLE IF NOT EXISTS sm_roadmap_steps (
-  roadmap_id UUID NOT NULL,
+  roadmap_id CHAR(36) NOT NULL,
   position INT NOT NULL,
   kind VARCHAR(10) NOT NULL CHECK (kind IN ('lesson','practice','lab','quiz','quest')),
   topic_code VARCHAR(60) NOT NULL,
@@ -983,9 +986,9 @@ CREATE TABLE IF NOT EXISTS sm_roadmap_steps (
 
 -- 068_create_sm_mastery_states
 CREATE TABLE IF NOT EXISTS sm_mastery_states (
-org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  skill_id UUID NOT NULL,
+org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  skill_id CHAR(36) NOT NULL,
   p_mastery FLOAT NOT NULL DEFAULT 0.1,
   attempts INT NOT NULL DEFAULT 0,
   correct INT NOT NULL DEFAULT 0,
@@ -999,9 +1002,9 @@ org_id UUID NOT NULL,
 
 -- 069_create_sm_practice_sessions
 CREATE TABLE IF NOT EXISTS sm_practice_sessions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   kind VARCHAR(12) NOT NULL CHECK (kind IN ('practice','review','diagnostic','assignment')),
   level_code VARCHAR(20) NULL,
   subject_code VARCHAR(40) NULL,
@@ -1016,11 +1019,11 @@ CREATE TABLE IF NOT EXISTS sm_practice_sessions (
 
 -- 070_create_sm_attempts
 CREATE TABLE IF NOT EXISTS sm_attempts (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  session_id UUID NULL,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  session_id CHAR(36) NULL,
   item_ref VARCHAR(140) NOT NULL,
   context VARCHAR(12) NOT NULL CHECK (context IN ('practice','review','diagnostic','quest','assignment')),
   given TINYINT NULL,
@@ -1035,9 +1038,9 @@ CREATE TABLE IF NOT EXISTS sm_attempts (
 
 -- 071_create_sm_srs_cards
 CREATE TABLE IF NOT EXISTS sm_srs_cards (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   item_ref VARCHAR(140) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   topic_code VARCHAR(60) NOT NULL,
@@ -1055,7 +1058,7 @@ CREATE TABLE IF NOT EXISTS sm_srs_cards (
 
 -- 072_create_tk_courses
 CREATE TABLE IF NOT EXISTS tk_courses (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   slug VARCHAR(80) NOT NULL,
   title VARCHAR(160) NOT NULL,
   summary VARCHAR(400) NOT NULL DEFAULT '',
@@ -1076,8 +1079,8 @@ CREATE TABLE IF NOT EXISTS tk_courses (
 
 -- 073_create_tk_course_modules
 CREATE TABLE IF NOT EXISTS tk_course_modules (
-id UUID NOT NULL PRIMARY KEY,
-  course_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  course_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   title VARCHAR(160) NOT NULL,
   minutes SMALLINT NOT NULL DEFAULT 30,
@@ -1090,12 +1093,12 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 074_create_tk_enrollments
 CREATE TABLE IF NOT EXISTS tk_enrollments (
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  course_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed','paused','dropped')),
   progress_pct FLOAT NOT NULL DEFAULT 0,
-  completed_modules JSON NOT NULL DEFAULT '{}',
+  completed_modules JSON NOT NULL DEFAULT ('{}'),
   started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   completed_at DATETIME(3) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -1107,8 +1110,8 @@ CREATE TABLE IF NOT EXISTS tk_enrollments (
 
 -- 075_create_tk_exercises
 CREATE TABLE IF NOT EXISTS tk_exercises (
-id UUID NOT NULL PRIMARY KEY,
-  module_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  module_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   title VARCHAR(160) NOT NULL,
   runtime VARCHAR(10) NOT NULL CHECK (runtime IN ('blocks','html','python','scratch')),
@@ -1124,9 +1127,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 076_create_tk_lab_runs
 CREATE TABLE IF NOT EXISTS tk_lab_runs (
-  id UUID NOT NULL PRIMARY KEY,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   language VARCHAR(10) NOT NULL DEFAULT 'html' CHECK (language IN ('html')),
   code MEDIUMTEXT NOT NULL,
@@ -1138,9 +1141,9 @@ CREATE TABLE IF NOT EXISTS tk_lab_runs (
 
 -- 077_create_tk_projects
 CREATE TABLE IF NOT EXISTS tk_projects (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   course_slug VARCHAR(60) NULL,
   title VARCHAR(120) NOT NULL,
   goal VARCHAR(500) NULL,
@@ -1155,8 +1158,8 @@ CREATE TABLE IF NOT EXISTS tk_projects (
 
 -- 078_create_tk_project_tasks
 CREATE TABLE IF NOT EXISTS tk_project_tasks (
-  id UUID NOT NULL PRIMARY KEY,
-  project_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  project_id CHAR(36) NOT NULL,
   title VARCHAR(140) NOT NULL,
   column_code VARCHAR(6) NOT NULL DEFAULT 'todo' CHECK (column_code IN ('todo','doing','done')),
   position INT NOT NULL DEFAULT 0,
@@ -1168,12 +1171,12 @@ CREATE TABLE IF NOT EXISTS tk_project_tasks (
 
 -- 079_create_tk_submissions
 CREATE TABLE IF NOT EXISTS tk_submissions (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  exercise_id UUID NULL,
-  project_id UUID NULL,
-  lab_run_id UUID NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  exercise_id CHAR(36) NULL,
+  project_id CHAR(36) NULL,
+  lab_run_id CHAR(36) NULL,
   code MEDIUMTEXT NULL,
   auto_passed TINYINT(1) NULL,
   auto_report JSON NULL,
@@ -1188,9 +1191,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 080_create_tk_reviews
 CREATE TABLE IF NOT EXISTS tk_reviews (
-id UUID NOT NULL PRIMARY KEY,
-  submission_id UUID NOT NULL,
-  reviewer_user_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  submission_id CHAR(36) NOT NULL,
+  reviewer_user_id CHAR(36) NOT NULL,
   rubric JSON NULL,
   score TINYINT UNSIGNED NULL,
   feedback VARCHAR(2000) NOT NULL,
@@ -1202,9 +1205,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 081_create_tk_portfolio_items
 CREATE TABLE IF NOT EXISTS tk_portfolio_items (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   kind VARCHAR(10) NOT NULL CHECK (kind IN ('project','course')),
   ref VARCHAR(80) NOT NULL,
   title VARCHAR(160) NOT NULL,
@@ -1216,10 +1219,10 @@ CREATE TABLE IF NOT EXISTS tk_portfolio_items (
 
 -- 082_create_tk_certificates
 CREATE TABLE IF NOT EXISTS tk_certificates (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   code VARCHAR(24) NOT NULL,
-  learner_id UUID NOT NULL,
-  course_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
   display_name VARCHAR(80) NOT NULL,
   issued_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   signature CHAR(64) NOT NULL,
@@ -1232,12 +1235,12 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 083_create_gm_xp_ledger
 CREATE TABLE IF NOT EXISTS gm_xp_ledger (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   amount INT NOT NULL,
   reason VARCHAR(40) NOT NULL,
-  source_event_id UUID NOT NULL,
+  source_event_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_xp_event (source_event_id),
   KEY ix_xp_learner (learner_id, created_at),
@@ -1246,9 +1249,9 @@ CREATE TABLE IF NOT EXISTS gm_xp_ledger (
 
 -- 084_create_gm_coin_ledger
 CREATE TABLE IF NOT EXISTS gm_coin_ledger (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   amount INT NOT NULL,
   reason VARCHAR(40) NOT NULL,
   source_ref VARCHAR(80) NOT NULL,
@@ -1260,7 +1263,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 085_create_gm_streaks
 CREATE TABLE IF NOT EXISTS gm_streaks (
-learner_id UUID NOT NULL PRIMARY KEY,
+learner_id CHAR(36) NOT NULL PRIMARY KEY,
   current_days INT NOT NULL DEFAULT 0,
   longest_days INT NOT NULL DEFAULT 0,
   last_active_on DATE NULL,
@@ -1283,9 +1286,9 @@ CREATE TABLE IF NOT EXISTS gm_badges (
 
 -- 087_create_gm_learner_badges
 CREATE TABLE IF NOT EXISTS gm_learner_badges (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   badge_code VARCHAR(40) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   awarded_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (learner_id, badge_code),
   CONSTRAINT fk_lb_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles(id) ON DELETE CASCADE,
@@ -1294,7 +1297,7 @@ CREATE TABLE IF NOT EXISTS gm_learner_badges (
 
 -- 088_create_gm_leagues
 CREATE TABLE IF NOT EXISTS gm_leagues (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   week CHAR(8) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('teen','senior')),
   tier TINYINT NOT NULL CHECK (tier BETWEEN 1 AND 4),
@@ -1305,10 +1308,10 @@ CREATE TABLE IF NOT EXISTS gm_leagues (
 
 -- 089_create_gm_league_members
 CREATE TABLE IF NOT EXISTS gm_league_members (
-  league_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  league_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   week CHAR(8) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   final_xp INT NULL,
   final_rank SMALLINT NULL,
   outcome VARCHAR(10) NULL CHECK (outcome IN ('promoted','stayed','relegated')),
@@ -1320,7 +1323,7 @@ CREATE TABLE IF NOT EXISTS gm_league_members (
 
 -- 090_create_gm_rules
 CREATE TABLE IF NOT EXISTS gm_rules (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   module VARCHAR(10) NOT NULL,
   verb VARCHAR(20) NOT NULL,
   object_type VARCHAR(20) NOT NULL,
@@ -1328,14 +1331,14 @@ id UUID NOT NULL PRIMARY KEY,
   coins SMALLINT NOT NULL DEFAULT 0,
   daily_cap SMALLINT NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_rule (module, verb, object_type)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 091_create_ntf_templates
 CREATE TABLE IF NOT EXISTS ntf_templates (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
   locale VARCHAR(5) NOT NULL DEFAULT 'en',
@@ -1349,7 +1352,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 092_create_ntf_preferences
 CREATE TABLE IF NOT EXISTS ntf_preferences (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('email','sms','whatsapp','in_app')),
   enabled BOOLEAN NOT NULL,
@@ -1360,10 +1363,10 @@ CREATE TABLE IF NOT EXISTS ntf_preferences (
 
 -- 093_create_ntf_deliveries
 CREATE TABLE IF NOT EXISTS ntf_deliveries (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   recipient_type VARCHAR(8) NOT NULL CHECK (recipient_type IN ('user','learner')),
-  recipient_id UUID NOT NULL,
+  recipient_id CHAR(36) NOT NULL,
   topic VARCHAR(30) NOT NULL,
   channel VARCHAR(10) NOT NULL CHECK (channel IN ('in_app','email','sms','whatsapp')),
   title VARCHAR(160) NOT NULL,
@@ -1387,10 +1390,10 @@ PARTITION BY RANGE COLUMNS (created_at) (
 
 -- 094_create_an_learning_events
 CREATE TABLE IF NOT EXISTS an_learning_events (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   event_time DATETIME(3) NOT NULL,
-  org_id UUID NOT NULL,
-  subject_pseudo_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,
   band VARCHAR(8) NOT NULL,
   country CHAR(2) NOT NULL DEFAULT 'NG',
   module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet','library')),
@@ -1418,8 +1421,8 @@ PARTITION BY RANGE COLUMNS (event_time) (
 -- 095_create_an_daily_learner_activity
 CREATE TABLE IF NOT EXISTS an_daily_learner_activity (
 activity_date DATE NOT NULL,
-  subject_pseudo_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   module VARCHAR(10) NOT NULL,
   minutes INT NOT NULL DEFAULT 0,
   events INT NOT NULL DEFAULT 0,
@@ -1444,12 +1447,12 @@ item_ref VARCHAR(120) NOT NULL PRIMARY KEY,
 
 -- 097_create_cls_classes
 CREATE TABLE IF NOT EXISTS cls_classes (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
   name VARCHAR(80) NOT NULL,
   class_level VARCHAR(20) NULL,
   academic_year VARCHAR(9) NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','archived')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -1459,9 +1462,9 @@ CREATE TABLE IF NOT EXISTS cls_classes (
 
 -- 098_create_cls_class_members
 CREATE TABLE IF NOT EXISTS cls_class_members (
-  class_id UUID NOT NULL,
+  class_id CHAR(36) NOT NULL,
   member_type VARCHAR(8) NOT NULL CHECK (member_type IN ('teacher','learner')),
-  member_id UUID NOT NULL,
+  member_id CHAR(36) NOT NULL,
   guardian_approved BOOLEAN NOT NULL DEFAULT FALSE,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (class_id, member_type, member_id),
@@ -1471,9 +1474,9 @@ CREATE TABLE IF NOT EXISTS cls_class_members (
 
 -- 099_create_cls_assignments
 CREATE TABLE IF NOT EXISTS cls_assignments (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  class_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  class_id CHAR(36) NOT NULL,
   module VARCHAR(10) NOT NULL CHECK (module IN ('studymate','techkids','examprep','olympiad','mindgames','ednet')),
   ref VARCHAR(140) NOT NULL,
   title VARCHAR(160) NOT NULL,
@@ -1481,7 +1484,7 @@ CREATE TABLE IF NOT EXISTS cls_assignments (
   opens_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   due_at DATETIME(3) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','closed')),
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_as_class (class_id, status, due_at),
   CONSTRAINT fk_as_class FOREIGN KEY (class_id) REFERENCES cls_classes(id) ON DELETE CASCADE
@@ -1489,9 +1492,9 @@ CREATE TABLE IF NOT EXISTS cls_assignments (
 
 -- 100_create_cls_assignment_results
 CREATE TABLE IF NOT EXISTS cls_assignment_results (
-  assignment_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  assignment_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   attempts SMALLINT NOT NULL DEFAULT 0,
   best_pct TINYINT UNSIGNED NULL,
   completed_at DATETIME(3) NULL,
@@ -1520,13 +1523,13 @@ CREATE TABLE IF NOT EXISTS ep_exams (
 
 -- 102_create_ep_mock_blueprints
 CREATE TABLE IF NOT EXISTS ep_mock_blueprints (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   exam_code VARCHAR(30) NOT NULL,
   title VARCHAR(160) NOT NULL,
   sections JSON NOT NULL,
   minutes SMALLINT NOT NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_bp_exam (exam_code),
@@ -1536,9 +1539,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 103_create_ep_cbt_sessions
 CREATE TABLE IF NOT EXISTS ep_cbt_sessions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   exam_code VARCHAR(30) NOT NULL,
   item_refs JSON NOT NULL,
   minutes SMALLINT NOT NULL,
@@ -1557,7 +1560,7 @@ CREATE TABLE IF NOT EXISTS ep_cbt_sessions (
 
 -- 104_create_ep_cbt_responses
 CREATE TABLE IF NOT EXISTS ep_cbt_responses (
-  session_id UUID NOT NULL,
+  session_id CHAR(36) NOT NULL,
   position SMALLINT NOT NULL,
   item_ref VARCHAR(140) NOT NULL,
   given TINYINT NULL,
@@ -1569,9 +1572,9 @@ CREATE TABLE IF NOT EXISTS ep_cbt_responses (
 
 -- 105_create_ep_score_predictions
 CREATE TABLE IF NOT EXISTS ep_score_predictions (
-learner_id UUID NOT NULL,
+learner_id CHAR(36) NOT NULL,
   exam_code VARCHAR(30) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   predicted_pct TINYINT UNSIGNED NOT NULL,
   band VARCHAR(10) NOT NULL CHECK (band IN ('ready','nearly','not_yet')),
   sittings TINYINT UNSIGNED NOT NULL,
@@ -1581,7 +1584,7 @@ learner_id UUID NOT NULL,
 
 -- 106_create_mg_ratings
 CREATE TABLE IF NOT EXISTS mg_ratings (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   pool VARCHAR(20) NOT NULL,
   rating FLOAT NOT NULL DEFAULT 1200,
   rd FLOAT NOT NULL DEFAULT 350,
@@ -1596,11 +1599,11 @@ CREATE TABLE IF NOT EXISTS mg_ratings (
 
 -- 107_create_mg_games
 CREATE TABLE IF NOT EXISTS mg_games (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   title VARCHAR(8) NOT NULL CHECK (title IN ('chess','words','qcode','qmaths','qlang')),
   mode VARCHAR(12) NOT NULL CHECK (mode IN ('vs_ai','casual','rated','tournament','daily','puzzle')),
   time_control VARCHAR(12) NULL,
-  tournament_id UUID NULL,
+  tournament_id CHAR(36) NULL,
   result VARCHAR(20) NULL,
   log_ref VARCHAR(255) NOT NULL DEFAULT '',
   started_at DATETIME(3) NOT NULL,
@@ -1612,9 +1615,9 @@ CREATE TABLE IF NOT EXISTS mg_games (
 
 -- 108_create_mg_game_participants
 CREATE TABLE IF NOT EXISTS mg_game_participants (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   seat TINYINT NOT NULL,
-  learner_id UUID NULL,
+  learner_id CHAR(36) NULL,
   ai_level TINYINT NULL,
   score FLOAT NULL,
   rating_delta FLOAT NULL,
@@ -1638,9 +1641,9 @@ CREATE TABLE IF NOT EXISTS mg_puzzles (
 
 -- 110_create_mg_puzzle_attempts
 CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   puzzle_code VARCHAR(40) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   attempts SMALLINT NOT NULL DEFAULT 0,
   solved_at DATETIME(3) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -1651,7 +1654,7 @@ CREATE TABLE IF NOT EXISTS mg_puzzle_attempts (
 
 -- 111_create_mg_tournaments
 CREATE TABLE IF NOT EXISTS mg_tournaments (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   code VARCHAR(40) NOT NULL,
   title VARCHAR(160) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('qmaths_sprint','chess_arena')),
@@ -1666,13 +1669,13 @@ CREATE TABLE IF NOT EXISTS mg_tournaments (
 
 -- 112_create_mg_tournament_pairings
 CREATE TABLE IF NOT EXISTS mg_tournament_pairings (
-id UUID NOT NULL PRIMARY KEY,
-  tournament_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  tournament_id CHAR(36) NOT NULL,
   round TINYINT UNSIGNED NOT NULL,
   board SMALLINT UNSIGNED NOT NULL,
-  player_a UUID NOT NULL,
-  player_b UUID NULL,
-  game_id UUID NULL,
+  player_a CHAR(36) NOT NULL,
+  player_b CHAR(36) NULL,
+  game_id CHAR(36) NULL,
   result VARCHAR(8) NULL CHECK (result IN ('a','b','draw','bye','forfeit')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -1684,9 +1687,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 113_create_ai_conversations
 CREATE TABLE IF NOT EXISTS ai_conversations (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  subject_pseudo_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,
   feature VARCHAR(24) NOT NULL CHECK (feature IN ('tutor','hint','code_feedback','essay_feedback','ednet_lesson_plan')),
   context_ref JSON NULL,
   model_deployment VARCHAR(60) NOT NULL,
@@ -1696,8 +1699,8 @@ CREATE TABLE IF NOT EXISTS ai_conversations (
 
 -- 114_create_ai_messages
 CREATE TABLE IF NOT EXISTS ai_messages (
-  id UUID NOT NULL PRIMARY KEY,
-  conversation_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  conversation_id CHAR(36) NOT NULL,
   role VARCHAR(10) NOT NULL CHECK (role IN ('learner','helper','system')),
   body TEXT NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1707,9 +1710,9 @@ CREATE TABLE IF NOT EXISTS ai_messages (
 
 -- 115_create_ai_usage
 CREATE TABLE IF NOT EXISTS ai_usage (
-id UUID NOT NULL,
+id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   feature VARCHAR(24) NOT NULL,
   model_deployment VARCHAR(60) NOT NULL,
   prompt_tokens INT NOT NULL,
@@ -1727,10 +1730,10 @@ PARTITION BY RANGE COLUMNS (created_at) (
 
 -- 116_create_ai_feedback
 CREATE TABLE IF NOT EXISTS ai_feedback (
-id UUID NOT NULL PRIMARY KEY,
-  message_id UUID NOT NULL,
-  conversation_id UUID NOT NULL,
-  rated_by UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  message_id CHAR(36) NOT NULL,
+  conversation_id CHAR(36) NOT NULL,
+  rated_by CHAR(36) NOT NULL,
   rating TINYINT NOT NULL CHECK (rating IN (-1, 1)),
   reason VARCHAR(20) NULL CHECK (reason IN ('wrong','unclear','too_long','unsafe','helpful','other')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1741,8 +1744,8 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 117_create_ai_safety_events
 CREATE TABLE IF NOT EXISTS ai_safety_events (
-  id UUID NOT NULL PRIMARY KEY,
-  conversation_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  conversation_id CHAR(36) NOT NULL,
   stage VARCHAR(6) NOT NULL CHECK (stage IN ('input','output')),
   category VARCHAR(30) NOT NULL,
   action VARCHAR(10) NOT NULL CHECK (action IN ('allowed','rewritten','blocked','escalated')),
@@ -1753,7 +1756,7 @@ CREATE TABLE IF NOT EXISTS ai_safety_events (
 
 -- 118_create_en_educator_profiles
 CREATE TABLE IF NOT EXISTS en_educator_profiles (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   headline VARCHAR(160) NULL,
   bio VARCHAR(1000) NULL,
   subjects JSON NOT NULL,
@@ -1774,10 +1777,10 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 119_create_en_resources
 CREATE TABLE IF NOT EXISTS en_resources (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
-  owner_id UUID NULL,
-  org_id UUID NULL,
+  owner_id CHAR(36) NULL,
+  org_id CHAR(36) NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
   title VARCHAR(200) NOT NULL,
   summary VARCHAR(500) NULL,
@@ -1800,11 +1803,11 @@ CREATE TABLE IF NOT EXISTS en_resources (
 
 -- 120_create_en_collections
 CREATE TABLE IF NOT EXISTS en_collections (
-id UUID NOT NULL PRIMARY KEY,
-  owner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  owner_id CHAR(36) NOT NULL,
   name VARCHAR(120) NOT NULL,
   items JSON NOT NULL,
-  shared_with_org UUID NULL,
+  shared_with_org CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_col_owner (owner_id, updated_at),
@@ -1814,9 +1817,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 121_create_en_lesson_plans
 CREATE TABLE IF NOT EXISTS en_lesson_plans (
-  id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
-  org_id UUID NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   framework_code VARCHAR(20) NULL,
   class_level VARCHAR(20) NULL,
   subject VARCHAR(40) NULL,
@@ -1835,11 +1838,11 @@ CREATE TABLE IF NOT EXISTS en_lesson_plans (
 
 -- 122_create_en_report_comments
 CREATE TABLE IF NOT EXISTS en_report_comments (
-id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
-  org_id UUID NOT NULL,
-  class_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  class_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   term VARCHAR(12) NOT NULL,
   draft TEXT NULL,
   final_text TEXT NULL,
@@ -1855,7 +1858,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 123_create_en_cpd_courses
 CREATE TABLE IF NOT EXISTS en_cpd_courses (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   slug VARCHAR(80) NOT NULL,
   title JSON NOT NULL,
   category VARCHAR(30) NOT NULL,
@@ -1874,12 +1877,12 @@ CREATE TABLE IF NOT EXISTS en_cpd_courses (
 
 -- 124_create_en_cpd_enrollments
 CREATE TABLE IF NOT EXISTS en_cpd_enrollments (
-  educator_id UUID NOT NULL,
-  course_id UUID NOT NULL,
-  org_id UUID NULL,
-  cohort_id UUID NULL,
+  educator_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
+  cohort_id CHAR(36) NULL,
   progress_pct FLOAT NOT NULL DEFAULT 0,
-  completed_modules JSON NOT NULL DEFAULT '{}',
+  completed_modules JSON NOT NULL DEFAULT ('{}'),
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','completed','withdrawn')),
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -1891,10 +1894,10 @@ CREATE TABLE IF NOT EXISTS en_cpd_enrollments (
 
 -- 125_create_en_cpd_log
 CREATE TABLE IF NOT EXISTS en_cpd_log (
-  id UUID PRIMARY KEY,
-  educator_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
   source VARCHAR(16) NOT NULL CHECK (source IN ('iqskool_course','webinar','mentoring','external')),
-  ref_id UUID NULL,
+  ref_id CHAR(36) NULL,
   title VARCHAR(200) NOT NULL,
   hours DECIMAL(5,2) NOT NULL,
   evidence_ref VARCHAR(255) NULL,
@@ -1906,7 +1909,7 @@ CREATE TABLE IF NOT EXISTS en_cpd_log (
 
 -- 126_create_en_credential_definitions
 CREATE TABLE IF NOT EXISTS en_credential_definitions (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   code VARCHAR(60) NOT NULL,
   title JSON NOT NULL,
   criteria JSON NOT NULL,
@@ -1919,9 +1922,9 @@ CREATE TABLE IF NOT EXISTS en_credential_definitions (
 
 -- 127_create_en_credentials
 CREATE TABLE IF NOT EXISTS en_credentials (
-  id UUID PRIMARY KEY,
-  definition_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  definition_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
   issued_at DATETIME(3) NOT NULL,
   expires_at DATETIME(3) NULL,
   verification_code VARCHAR(20) NOT NULL,
@@ -1937,8 +1940,8 @@ CREATE TABLE IF NOT EXISTS en_credentials (
 
 -- 128_create_en_time_saved_log
 CREATE TABLE IF NOT EXISTS en_time_saved_log (
-id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
   tool VARCHAR(30) NOT NULL,
   minutes_saved INT NOT NULL,
   occurred_on DATE NOT NULL,
@@ -1948,9 +1951,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 129_create_acc_api_tokens
 CREATE TABLE IF NOT EXISTS acc_api_tokens (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   owner_type VARCHAR(10) NOT NULL CHECK (owner_type IN ('user','org','partner')),
-  owner_id UUID NOT NULL,
+  owner_id CHAR(36) NOT NULL,
   name VARCHAR(60) NOT NULL,
   prefix CHAR(8) NOT NULL,
   token_hash BINARY(32) NOT NULL,
@@ -1965,9 +1968,9 @@ CREATE TABLE IF NOT EXISTS acc_api_tokens (
 
 -- 130_create_sys_webhook_subscriptions
 CREATE TABLE IF NOT EXISTS sys_webhook_subscriptions (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  created_by UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  created_by CHAR(36) NOT NULL,
   url VARCHAR(500) NOT NULL,
   events JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','paused','disabled')),
@@ -1981,9 +1984,9 @@ CREATE TABLE IF NOT EXISTS sys_webhook_subscriptions (
 
 -- 131_create_sys_webhook_deliveries
 CREATE TABLE IF NOT EXISTS sys_webhook_deliveries (
-  id UUID NOT NULL PRIMARY KEY,
-  subscription_id UUID NOT NULL,
-  event_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  subscription_id CHAR(36) NOT NULL,
+  event_id CHAR(36) NOT NULL,
   event_type VARCHAR(60) NOT NULL,
   payload JSON NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','delivered','failed')),
@@ -2001,7 +2004,7 @@ CREATE TABLE IF NOT EXISTS sys_webhook_deliveries (
 
 -- 132_create_ol_seasons
 CREATE TABLE IF NOT EXISTS ol_seasons (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   code VARCHAR(30) NOT NULL,
   name VARCHAR(160) NOT NULL,
   starts_on DATE NOT NULL,
@@ -2014,10 +2017,11 @@ CREATE TABLE IF NOT EXISTS ol_seasons (
 
 -- 133_create_ol_contests
 CREATE TABLE IF NOT EXISTS ol_contests (
-  id UUID PRIMARY KEY,
-  season_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  season_id CHAR(36) NULL,
   name VARCHAR(160) NOT NULL,
-  kind VARCHAR(10) NOT NULL CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
+  kind VARCHAR(10) NOT NULL,
+  CONSTRAINT chk_contest_kind CHECK (kind IN ('daily','weekly','monthly','qualifier','final')),
   subject VARCHAR(12) NOT NULL CHECK (subject IN ('MATH','SCIENCE','INFORMATICS','LANGUAGE','CHESS','GENERAL')),
   division VARCHAR(12) NOT NULL,
   region_scope VARCHAR(12) NOT NULL DEFAULT 'NG',
@@ -2025,7 +2029,7 @@ CREATE TABLE IF NOT EXISTS ol_contests (
   ends_at DATETIME(3) NOT NULL,
   max_score FLOAT NOT NULL DEFAULT 100,
   entry_fee_minor BIGINT NOT NULL DEFAULT 0,
-  rules JSON NOT NULL DEFAULT '{}',
+  rules JSON NOT NULL DEFAULT ('{}'),
   status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','live','marking','published','cancelled')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2035,9 +2039,10 @@ CREATE TABLE IF NOT EXISTS ol_contests (
 
 -- 134_create_ol_contest_problems
 CREATE TABLE IF NOT EXISTS ol_contest_problems (
-  contest_id UUID NOT NULL,
+  contest_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
-  kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric')),
+  kind VARCHAR(8) NOT NULL,
+  CONSTRAINT chk_ol_contest_problems_kind CHECK (kind IN ('mcq','numeric')),
   body JSON NOT NULL,
   points SMALLINT NOT NULL DEFAULT 1,
   PRIMARY KEY (contest_id, position),
@@ -2046,11 +2051,11 @@ CREATE TABLE IF NOT EXISTS ol_contest_problems (
 
 -- 135_create_ol_registrations
 CREATE TABLE IF NOT EXISTS ol_registrations (
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
-  team_id UUID NULL,
-  school_org_id UUID NULL,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
+  team_id CHAR(36) NULL,
+  school_org_id CHAR(36) NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'registered' CHECK (status IN ('registered','withdrawn','disqualified','completed')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2061,8 +2066,8 @@ CREATE TABLE IF NOT EXISTS ol_registrations (
 
 -- 136_create_ol_submissions
 CREATE TABLE IF NOT EXISTS ol_submissions (
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
   answer VARCHAR(200) NOT NULL,
   correct BOOLEAN NOT NULL,
@@ -2074,13 +2079,14 @@ CREATE TABLE IF NOT EXISTS ol_submissions (
 
 -- 137_create_ol_results
 CREATE TABLE IF NOT EXISTS ol_results (
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   score FLOAT NOT NULL,
   penalty_sec INT NOT NULL DEFAULT 0,
   rank_position INT NULL,
   participants INT NULL,
-  award VARCHAR(12) NULL CHECK (award IN ('gold','silver','bronze','merit','participation')),
+  award VARCHAR(12) NULL,
+  CONSTRAINT chk_ol_results_award CHECK (award IN ('gold','silver','bronze','merit','participation')),
   rating_before FLOAT NULL,
   rating_after FLOAT NULL,
   certificate_code VARCHAR(20) NULL,
@@ -2094,11 +2100,11 @@ CREATE TABLE IF NOT EXISTS ol_results (
 
 -- 138_create_ol_teams
 CREATE TABLE IF NOT EXISTS ol_teams (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  school_org_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  school_org_id CHAR(36) NOT NULL,
   name VARCHAR(80) NOT NULL,
-  coach_user_id UUID NOT NULL,
+  coach_user_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_team_name (contest_id, school_org_id, name),
   KEY ix_team_school (school_org_id),
@@ -2107,13 +2113,13 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 139_create_ol_integrity_flags
 CREATE TABLE IF NOT EXISTS ol_integrity_flags (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   `signal` VARCHAR(16) NOT NULL CHECK (`signal` IN ('timing','similarity','tab_switch','paste','judge_note')),
   severity TINYINT NOT NULL DEFAULT 1,
   details JSON NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   outcome VARCHAR(14) NULL CHECK (outcome IN ('cleared','warning','disqualified')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2123,8 +2129,8 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 140_create_ol_judges
 CREATE TABLE IF NOT EXISTS ol_judges (
-contest_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+contest_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(6) NOT NULL DEFAULT 'judge' CHECK (role IN ('head','judge')),
   assigned_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (contest_id, user_id),
@@ -2134,11 +2140,11 @@ contest_id UUID NOT NULL,
 
 -- 141_create_ol_marks
 CREATE TABLE IF NOT EXISTS ol_marks (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   position TINYINT NOT NULL,
-  judge_id UUID NOT NULL,
+  judge_id CHAR(36) NOT NULL,
   points DECIMAL(5,2) NOT NULL,
   comment VARCHAR(500) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2149,14 +2155,14 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 142_create_ol_appeals
 CREATE TABLE IF NOT EXISTS ol_appeals (
-id UUID NOT NULL PRIMARY KEY,
-  contest_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  contest_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
   position TINYINT NULL,
   reason TEXT NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'open' CHECK (status IN ('open','upheld','rejected')),
-  decided_by UUID NULL,
+  decided_by CHAR(36) NULL,
   decision_note VARCHAR(1000) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2166,12 +2172,12 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 143_create_ol_sponsors
 CREATE TABLE IF NOT EXISTS ol_sponsors (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   name VARCHAR(160) NOT NULL,
   website VARCHAR(255) NULL,
   tier VARCHAR(8) NOT NULL DEFAULT 'partner' CHECK (tier IN ('title','gold','partner')),
-  season_id UUID NULL,
-  contest_id UUID NULL,
+  season_id CHAR(36) NULL,
+  contest_id CHAR(36) NULL,
   approved_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_sponsor_contest (contest_id),
@@ -2180,14 +2186,14 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 144_create_mg_quest_worlds
 CREATE TABLE IF NOT EXISTS mg_quest_worlds (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
   code VARCHAR(40) NOT NULL,
   title VARCHAR(120) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
   position SMALLINT NOT NULL DEFAULT 0,
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','retired')),
-  created_by UUID NULL,
+  created_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_world (game, code)
@@ -2195,12 +2201,12 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 145_create_mg_quest_levels
 CREATE TABLE IF NOT EXISTS mg_quest_levels (
-id UUID NOT NULL PRIMARY KEY,
-  world_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  world_id CHAR(36) NOT NULL,
   game VARCHAR(8) NOT NULL CHECK (game IN ('qcode','qmaths','qlang')),
   position INT NOT NULL,
   config JSON NOT NULL,
-  skill_ids JSON NOT NULL DEFAULT '[]',
+  skill_ids JSON NOT NULL DEFAULT ('[]'),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_level_pos (world_id, position),
@@ -2210,9 +2216,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 146_create_mg_quest_progress
 CREATE TABLE IF NOT EXISTS mg_quest_progress (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   level_code VARCHAR(60) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   stars TINYINT NOT NULL DEFAULT 0 CHECK (stars BETWEEN 0 AND 3),
   best_score SMALLINT NOT NULL DEFAULT 0,
   attempts SMALLINT NOT NULL DEFAULT 0,
@@ -2224,11 +2230,11 @@ CREATE TABLE IF NOT EXISTS mg_quest_progress (
 
 -- 147_create_mg_word_lists
 CREATE TABLE IF NOT EXISTS mg_word_lists (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   language VARCHAR(10) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
   word VARCHAR(15) NOT NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_word (language, band, word)
@@ -2236,8 +2242,8 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 148_create_en_appraisal_frameworks
 CREATE TABLE IF NOT EXISTS en_appraisal_frameworks (
-  id UUID PRIMARY KEY,
-  org_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NULL,
   code VARCHAR(40) NOT NULL,
   name VARCHAR(160) NOT NULL,
   version INT NOT NULL DEFAULT 1,
@@ -2250,16 +2256,16 @@ CREATE TABLE IF NOT EXISTS en_appraisal_frameworks (
 
 -- 149_create_en_appraisal_cycles
 CREATE TABLE IF NOT EXISTS en_appraisal_cycles (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  framework_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  framework_id CHAR(36) NOT NULL,
   name VARCHAR(160) NOT NULL,
   kind VARCHAR(10) NOT NULL DEFAULT 'school' CHECK (kind IN ('school','self')),
   opens_on DATE NOT NULL,
   closes_on DATE NOT NULL,
-  settings JSON NOT NULL DEFAULT '{}',
+  settings JSON NOT NULL DEFAULT ('{}'),
   status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('draft','open','moderation','closed')),
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_cycle_org (org_id),
@@ -2268,11 +2274,11 @@ CREATE TABLE IF NOT EXISTS en_appraisal_cycles (
 
 -- 150_create_en_appraisals
 CREATE TABLE IF NOT EXISTS en_appraisals (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  cycle_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
-  appraiser_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  cycle_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
+  appraiser_id CHAR(36) NOT NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'not_started'
     CHECK (status IN ('not_started','self_review','observation','manager_review','moderation','signed_off','appealed')),
   ratings JSON NULL,
@@ -2291,10 +2297,10 @@ CREATE TABLE IF NOT EXISTS en_appraisals (
 
 -- 151_create_en_observations
 CREATE TABLE IF NOT EXISTS en_observations (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  appraisal_id UUID NOT NULL,
-  observer_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  appraisal_id CHAR(36) NOT NULL,
+  observer_id CHAR(36) NOT NULL,
   observed_at DATETIME(3) NOT NULL,
   class_ref VARCHAR(60) NULL,
   scores JSON NOT NULL,
@@ -2309,14 +2315,14 @@ CREATE TABLE IF NOT EXISTS en_observations (
 
 -- 152_create_en_appraisal_evidence
 CREATE TABLE IF NOT EXISTS en_appraisal_evidence (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  appraisal_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  appraisal_id CHAR(36) NOT NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','learner_work','cpd_record','credential','class_outcomes','survey_summary','other')),
   title VARCHAR(160) NOT NULL,
   ref VARCHAR(255) NOT NULL,
   indicator_code VARCHAR(12) NULL,
-  added_by UUID NOT NULL,
+  added_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   KEY ix_ev_appraisal (appraisal_id),
@@ -2325,13 +2331,13 @@ CREATE TABLE IF NOT EXISTS en_appraisal_evidence (
 
 -- 153_create_en_development_goals
 CREATE TABLE IF NOT EXISTS en_development_goals (
-  id UUID PRIMARY KEY,
-  org_id UUID NULL,
-  educator_id UUID NOT NULL,
-  appraisal_id UUID NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NULL,
+  educator_id CHAR(36) NOT NULL,
+  appraisal_id CHAR(36) NULL,
   title VARCHAR(200) NOT NULL,
   success_measure VARCHAR(255) NULL,
-  linked_course_ids JSON NOT NULL DEFAULT '[]',
+  linked_course_ids JSON NOT NULL DEFAULT ('[]'),
   due_on DATE NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'open' CHECK (status IN ('open','in_progress','achieved','dropped')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2341,7 +2347,7 @@ CREATE TABLE IF NOT EXISTS en_development_goals (
 
 -- 154_create_en_communities
 CREATE TABLE IF NOT EXISTS en_communities (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   slug VARCHAR(60) NOT NULL,
   name VARCHAR(120) NOT NULL,
   topic VARCHAR(60) NOT NULL,
@@ -2354,10 +2360,10 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 155_create_en_posts
 CREATE TABLE IF NOT EXISTS en_posts (
-id UUID NOT NULL PRIMARY KEY,
-  community_id UUID NOT NULL,
-  author_id UUID NOT NULL,
-  parent_id UUID NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  community_id CHAR(36) NOT NULL,
+  author_id CHAR(36) NOT NULL,
+  parent_id CHAR(36) NULL,
   body TEXT NOT NULL,
   moderation VARCHAR(10) NOT NULL DEFAULT 'approved' CHECK (moderation IN ('pending','approved','removed')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2370,9 +2376,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 156_create_en_mentorships
 CREATE TABLE IF NOT EXISTS en_mentorships (
-id UUID NOT NULL PRIMARY KEY,
-  mentor_id UUID NOT NULL,
-  mentee_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  mentor_id CHAR(36) NOT NULL,
+  mentee_id CHAR(36) NOT NULL,
   goals TEXT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'proposed' CHECK (status IN ('proposed','active','declined','completed','ended')),
   hours DECIMAL(5,2) NULL,
@@ -2387,7 +2393,7 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 157_create_en_events
 CREATE TABLE IF NOT EXISTS en_events (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   title VARCHAR(160) NOT NULL,
   summary VARCHAR(600) NOT NULL,
   host VARCHAR(120) NOT NULL,
@@ -2404,9 +2410,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 158_create_en_job_posts
 CREATE TABLE IF NOT EXISTS en_job_posts (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  posted_by UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  posted_by CHAR(36) NOT NULL,
   title VARCHAR(160) NOT NULL,
   description TEXT NOT NULL,
   location VARCHAR(120) NULL,
@@ -2422,9 +2428,9 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 159_create_en_applications
 CREATE TABLE IF NOT EXISTS en_applications (
-id UUID NOT NULL PRIMARY KEY,
-  job_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  job_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
   cover_note TEXT NOT NULL,
   shared_credentials JSON NOT NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'submitted' CHECK (status IN ('submitted','shortlisted','declined','withdrawn','hired')),
@@ -2437,11 +2443,11 @@ id UUID NOT NULL PRIMARY KEY,
 
 -- 160_create_en_tutors
 CREATE TABLE IF NOT EXISTS en_tutors (
-  user_id UUID PRIMARY KEY,
+  user_id CHAR(36) PRIMARY KEY,
   headline VARCHAR(160) NOT NULL DEFAULT '',
   bio TEXT NULL,
-  exams JSON NOT NULL DEFAULT '[]',
-  subjects JSON NOT NULL DEFAULT '[]',
+  exams JSON NOT NULL DEFAULT ('[]'),
+  subjects JSON NOT NULL DEFAULT ('[]'),
   monthly_rate_minor BIGINT NOT NULL DEFAULT 0 CHECK (monthly_rate_minor >= 0),
   sessions_per_week TINYINT NOT NULL DEFAULT 2,
   max_students SMALLINT NOT NULL DEFAULT 10,
@@ -2457,11 +2463,11 @@ CREATE TABLE IF NOT EXISTS en_tutors (
 
 -- 161_create_en_bookings
 CREATE TABLE IF NOT EXISTS en_bookings (
-  id UUID PRIMARY KEY,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   exam_code VARCHAR(30) NOT NULL,
   subject VARCHAR(60) NULL,
   tenure_months TINYINT NOT NULL CHECK (tenure_months IN (3,6)),
@@ -2469,7 +2475,7 @@ CREATE TABLE IF NOT EXISTS en_bookings (
   monthly_rate_minor BIGINT NOT NULL,
   total_minor BIGINT NOT NULL,
   platform_fee_bps INT NOT NULL,
-  invoice_id UUID NULL,
+  invoice_id CHAR(36) NULL,
   starts_on DATE NULL,
   ends_on DATE NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','completed','cancelled')),
@@ -2483,14 +2489,16 @@ CREATE TABLE IF NOT EXISTS en_bookings (
 
 -- 162_create_en_payouts
 CREATE TABLE IF NOT EXISTS en_payouts (
-  id UUID PRIMARY KEY,
-  tutor_user_id UUID NOT NULL,
-  source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment')),
-  source_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  tutor_user_id CHAR(36) NOT NULL,
+  source_type VARCHAR(10) NOT NULL,
+  CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment')),
+  source_id CHAR(36) NOT NULL,
   period CHAR(7) NOT NULL,
   amount_minor BIGINT NOT NULL,
   currency CHAR(3) NOT NULL DEFAULT 'NGN',
-  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','paid','held')),
+  status VARCHAR(10) NOT NULL DEFAULT 'pending',
+  CONSTRAINT chk_en_payouts_status CHECK (status IN ('pending','approved','paid','held')),
   paid_at DATETIME(3) NULL,
   provider_ref VARCHAR(100) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2512,15 +2520,15 @@ CREATE TABLE IF NOT EXISTS rs_categories (
 
 -- 164_create_rs_items
 CREATE TABLE IF NOT EXISTS rs_items (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   slug VARCHAR(100) NOT NULL,
   category_code VARCHAR(30) NOT NULL,
   ownership VARCHAR(10) NOT NULL CHECK (ownership IN ('own','affiliate')),
   title VARCHAR(200) NOT NULL,
   summary VARCHAR(600) NOT NULL DEFAULT '',
   creator VARCHAR(160) NULL,
-  levels JSON NOT NULL DEFAULT '[]',
-  subjects JSON NOT NULL DEFAULT '[]',
+  levels JSON NOT NULL DEFAULT ('[]'),
+  subjects JSON NOT NULL DEFAULT ('[]'),
   min_age TINYINT NOT NULL DEFAULT 5,
   max_age TINYINT NOT NULL DEFAULT 18,
   audience VARCHAR(10) NOT NULL DEFAULT 'learner' CHECK (audience IN ('learner','parent','teacher','school')),
@@ -2530,10 +2538,10 @@ CREATE TABLE IF NOT EXISTS rs_items (
   included_in_tier VARCHAR(8) NULL CHECK (included_in_tier IN ('free','pro','elite','genius')),
   price_minor BIGINT NULL,
   currency CHAR(3) NULL,
-  affiliate_partner_id UUID NULL,
+  affiliate_partner_id CHAR(36) NULL,
   affiliate_url VARCHAR(500) NULL,
   licence VARCHAR(60) NOT NULL DEFAULT 'iqskool',
-  safety_reviewed_by UUID NULL,
+  safety_reviewed_by CHAR(36) NULL,
   safety_reviewed_at DATETIME(3) NULL,
   privacy_reviewed_at DATETIME(3) NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','in_review','published','coming_soon','retired')),
@@ -2549,7 +2557,7 @@ CREATE TABLE IF NOT EXISTS rs_items (
 
 -- 165_create_rs_affiliate_partners
 CREATE TABLE IF NOT EXISTS rs_affiliate_partners (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   name VARCHAR(160) NOT NULL,
   programme VARCHAR(160) NOT NULL DEFAULT '',
   website VARCHAR(255) NULL,
@@ -2565,10 +2573,10 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_partners (
 
 -- 166_create_rs_affiliate_clicks
 CREATE TABLE IF NOT EXISTS rs_affiliate_clicks (
-  id UUID PRIMARY KEY,
-  item_id UUID NOT NULL,
-  partner_id UUID NOT NULL,
-  user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  item_id CHAR(36) NOT NULL,
+  partner_id CHAR(36) NOT NULL,
+  user_id CHAR(36) NOT NULL,
   click_token CHAR(32) NOT NULL,
   ip_hash BINARY(32) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2578,8 +2586,8 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_clicks (
 
 -- 167_create_rs_affiliate_conversions
 CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
-  id UUID PRIMARY KEY,
-  partner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  partner_id CHAR(36) NOT NULL,
   click_token CHAR(32) NULL,
   partner_ref VARCHAR(120) NOT NULL,
   sale_minor BIGINT NOT NULL,
@@ -2594,13 +2602,13 @@ CREATE TABLE IF NOT EXISTS rs_affiliate_conversions (
 
 -- 168_create_rs_library_items
 CREATE TABLE IF NOT EXISTS rs_library_items (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NULL,
-  user_id UUID NULL,
-  item_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NULL,
+  user_id CHAR(36) NULL,
+  item_id CHAR(36) NOT NULL,
   source VARCHAR(16) NOT NULL CHECK (source IN ('plan','purchase','school','free','guardian_approved')),
-  granted_by UUID NULL,
+  granted_by CHAR(36) NULL,
   granted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   expires_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2613,10 +2621,10 @@ CREATE TABLE IF NOT EXISTS rs_library_items (
 
 -- 169_create_rs_licence_keys
 CREATE TABLE IF NOT EXISTS rs_licence_keys (
-  id UUID PRIMARY KEY,
-  item_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  item_id CHAR(36) NOT NULL,
   key_enc VARBINARY(512) NOT NULL,
-  library_item_id UUID NULL,
+  library_item_id CHAR(36) NULL,
   assigned_at DATETIME(3) NULL,
   expires_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2627,9 +2635,9 @@ CREATE TABLE IF NOT EXISTS rs_licence_keys (
 
 -- 170_create_rs_reading_progress
 CREATE TABLE IF NOT EXISTS rs_reading_progress (
-  learner_id UUID NOT NULL,
-  item_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  item_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   position VARCHAR(120) NOT NULL DEFAULT '',
   percent TINYINT NOT NULL DEFAULT 0,
   minutes_read INT NOT NULL DEFAULT 0,
@@ -2642,9 +2650,9 @@ CREATE TABLE IF NOT EXISTS rs_reading_progress (
 
 -- 171_create_acc_staff_roles
 CREATE TABLE IF NOT EXISTS acc_staff_roles (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   role VARCHAR(20) NOT NULL CHECK (role IN ('admin','game_manager','exam_manager','author','safeguarding','support','finance','ml')),
-  granted_by UUID NULL,
+  granted_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (user_id, role),
   CONSTRAINT fk_staff_user FOREIGN KEY (user_id) REFERENCES acc_users(id) ON DELETE CASCADE
@@ -2652,9 +2660,9 @@ CREATE TABLE IF NOT EXISTS acc_staff_roles (
 
 -- 172_create_acc_email_tokens
 CREATE TABLE IF NOT EXISTS acc_email_tokens (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   purpose VARCHAR(16) NOT NULL CHECK (purpose IN ('verify_email','reset_password','guardian_consent')),
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   email VARCHAR(254) NOT NULL,
   token_hash BINARY(32) NOT NULL,
   expires_at DATETIME(3) NOT NULL,
@@ -2667,27 +2675,30 @@ CREATE TABLE IF NOT EXISTS acc_email_tokens (
 
 -- 173_alter_acc_users_status
 ALTER TABLE acc_users
-  MODIFY status VARCHAR(24) NOT NULL DEFAULT 'pending_verification'
-    CHECK (status IN ('pending_verification','pending_consent','active','locked','deleted')),
+  MODIFY status VARCHAR(24) NOT NULL DEFAULT 'pending_verification',
   ADD COLUMN birth_year SMALLINT NULL AFTER country,
   ADD COLUMN birth_month TINYINT NULL AFTER birth_year,
   ADD COLUMN terms_accepted_at DATETIME(3) NULL AFTER phone_verified_at;
+ALTER TABLE acc_users DROP CONSTRAINT chk_acc_users_status;
+ALTER TABLE acc_users ADD CONSTRAINT chk_acc_users_status CHECK (status IN ('pending_verification','pending_consent','active','locked','deleted'));
 
 -- 174_alter_acc_oauth_identities_provider
 ALTER TABLE acc_oauth_identities
-  MODIFY provider VARCHAR(20) NOT NULL
-    CHECK (provider IN ('google','facebook','linkedin','apple','microsoft','school_sso','devmock')),
+  MODIFY provider VARCHAR(20) NOT NULL,
   ADD COLUMN email VARCHAR(254) NULL AFTER provider_subject,
   ADD COLUMN last_login_at DATETIME(3) NULL AFTER email;
+ALTER TABLE acc_oauth_identities DROP CONSTRAINT chk_acc_oauth_identities_provider;
+ALTER TABLE acc_oauth_identities ADD CONSTRAINT chk_acc_oauth_identities_provider CHECK (provider IN ('google','facebook','linkedin','apple','microsoft','school_sso','devmock'));
 
 -- 175_alter_cns_consents_method
 ALTER TABLE cns_consents
-  MODIFY method VARCHAR(24) NOT NULL
-    CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link'));
+  MODIFY method VARCHAR(24) NOT NULL;
+ALTER TABLE cns_consents DROP CONSTRAINT chk_cns_consents_method;
+ALTER TABLE cns_consents ADD CONSTRAINT chk_cns_consents_method CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link'));
 
 -- 176_alter_prf_learner_profiles_user
 ALTER TABLE prf_learner_profiles
-  ADD COLUMN user_id UUID NULL AFTER org_id,
+  ADD COLUMN user_id CHAR(36) NULL AFTER org_id,
   ADD UNIQUE KEY uq_learner_user (user_id);
 
 -- 177_alter_acc_users_guardian_email
@@ -2700,13 +2711,13 @@ INSERT INTO sys_feature_switches (code, description, enabled) VALUES ('auth.regi
 
 -- 179_create_rpt_share_links
 CREATE TABLE IF NOT EXISTS rpt_share_links (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   report_type VARCHAR(12) NOT NULL CHECK (report_type IN ('study','mindgames','olympiad')),
   period_days SMALLINT NOT NULL DEFAULT 30,
   token_hash BINARY(32) NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   audience_note VARCHAR(120) NULL,
   expires_at DATETIME(3) NOT NULL,
   revoked_at DATETIME(3) NULL,
@@ -2720,44 +2731,48 @@ CREATE TABLE IF NOT EXISTS rpt_share_links (
 
 -- 180_alter_cns_consents_method_guardian_account
 ALTER TABLE cns_consents
-  MODIFY method VARCHAR(24) NOT NULL
-    CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link','guardian_account'));
+  MODIFY method VARCHAR(24) NOT NULL;
+ALTER TABLE cns_consents DROP CONSTRAINT chk_cns_consents_method;
+ALTER TABLE cns_consents ADD CONSTRAINT chk_cns_consents_method CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check','guardian_email_link','guardian_account'));
 
 -- 181_alter_ol_results_award
 ALTER TABLE ol_results
-  MODIFY award VARCHAR(16) NULL CHECK (award IN ('gold','silver','bronze','merit','participation'));
+  MODIFY award VARCHAR(16) NULL;
+ALTER TABLE ol_results DROP CONSTRAINT chk_ol_results_award;
+ALTER TABLE ol_results ADD CONSTRAINT chk_ol_results_award CHECK (award IN ('gold','silver','bronze','merit','participation'));
 
 -- 182_alter_bil_checkout
 ALTER TABLE bil_invoices
-  ADD COLUMN buyer_user_id UUID NULL AFTER org_id,
+  ADD COLUMN buyer_user_id CHAR(36) NULL AFTER org_id,
   ADD COLUMN checkout_ref VARCHAR(100) NULL AFTER po_number,
   ADD UNIQUE KEY uq_invoice_checkout_ref (checkout_ref);
 
 ALTER TABLE bil_invoice_lines
-  ADD COLUMN item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring')) AFTER description,
+  ADD COLUMN item_type VARCHAR(16) NULL AFTER description,
+  ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring')),
   ADD COLUMN item_ref VARCHAR(100) NULL AFTER item_type,
-  ADD COLUMN learner_id UUID NULL AFTER item_ref,
+  ADD COLUMN learner_id CHAR(36) NULL AFTER item_ref,
   ADD COLUMN term_months TINYINT NULL AFTER learner_id,
   ADD COLUMN fulfilled_at DATETIME(3) NULL AFTER amount_minor;
 
 ALTER TABLE bil_entitlements
-  ADD COLUMN invoice_id UUID NULL AFTER source,
+  ADD COLUMN invoice_id CHAR(36) NULL AFTER source,
   ADD KEY ix_ent_learner (learner_id, feature, expires_at),
   ADD KEY ix_ent_educator (educator_id, feature, expires_at);
 
 -- 183_create_en_tutor_subjects
 CREATE TABLE IF NOT EXISTS en_tutor_subjects (
-  id UUID PRIMARY KEY,
-  tutor_user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  tutor_user_id CHAR(36) NOT NULL,
   code VARCHAR(80) NOT NULL,
   title VARCHAR(160) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   exam_code VARCHAR(30) NULL,
   summary VARCHAR(500) NOT NULL,
-  units JSON NOT NULL DEFAULT '[]',
+  units JSON NOT NULL DEFAULT ('[]'),
   status VARCHAR(10) NOT NULL DEFAULT 'draft' CHECK (status IN ('draft','review','published','rejected','retired')),
   review_note VARCHAR(500) NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   published_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2767,10 +2782,10 @@ CREATE TABLE IF NOT EXISTS en_tutor_subjects (
 
 -- 184_create_en_royalty_lines
 CREATE TABLE IF NOT EXISTS en_royalty_lines (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   period CHAR(7) NOT NULL,
-  subject_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
+  subject_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
   learners INT NOT NULL,
   learner_minutes INT NOT NULL,
   revenue_base_minor BIGINT NOT NULL,
@@ -2784,8 +2799,8 @@ CREATE TABLE IF NOT EXISTS en_royalty_lines (
 
 -- 185_create_sm_topic_progress
 CREATE TABLE IF NOT EXISTS sm_topic_progress (
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
   subject_code VARCHAR(40) NOT NULL,
   topic_code VARCHAR(60) NOT NULL,
@@ -2803,10 +2818,10 @@ CREATE TABLE IF NOT EXISTS sm_topic_progress (
 
 -- 186_create_en_tutor_sessions
 CREATE TABLE IF NOT EXISTS en_tutor_sessions (
-  id UUID PRIMARY KEY,
-  booking_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  booking_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
   topic VARCHAR(160) NOT NULL,
@@ -2814,11 +2829,11 @@ CREATE TABLE IF NOT EXISTS en_tutor_sessions (
   status VARCHAR(12) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled','missed')),
   tutor_notes VARCHAR(1000) NULL,
   homework VARCHAR(500) NULL,
-  cancelled_by UUID NULL,
+  cancelled_by CHAR(36) NULL,
   cancel_reason VARCHAR(300) NULL,
   rating TINYINT NULL CHECK (rating BETWEEN 1 AND 5),
   review VARCHAR(500) NULL,
-  rated_by UUID NULL,
+  rated_by CHAR(36) NULL,
   rated_at DATETIME(3) NULL,
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2831,7 +2846,7 @@ CREATE TABLE IF NOT EXISTS en_tutor_sessions (
 
 -- 187_create_mg_game_states
 CREATE TABLE IF NOT EXISTS mg_game_states (
-  game_id UUID NOT NULL PRIMARY KEY,
+  game_id CHAR(36) NOT NULL PRIMARY KEY,
   fen VARCHAR(100) NOT NULL,
   moves TEXT NOT NULL,
   learner_color CHAR(1) NOT NULL CHECK (learner_color IN ('w','b')),
@@ -2842,18 +2857,18 @@ CREATE TABLE IF NOT EXISTS mg_game_states (
 
 -- 188_alter_acc_users_sessions_deletion
 ALTER TABLE acc_users
-  ADD COLUMN IF NOT EXISTS sessions_valid_after DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS deletion_requested_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS deletion_due_at DATETIME(3) NULL;
+  ADD COLUMN sessions_valid_after DATETIME(3) NULL,
+  ADD COLUMN deletion_requested_at DATETIME(3) NULL,
+  ADD COLUMN deletion_due_at DATETIME(3) NULL;
 
 -- 189_alter_bil_subscriptions_reminders
 ALTER TABLE bil_subscriptions
-  ADD COLUMN IF NOT EXISTS reminded_14_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS reminded_3_at DATETIME(3) NULL;
+  ADD COLUMN reminded_14_at DATETIME(3) NULL,
+  ADD COLUMN reminded_3_at DATETIME(3) NULL;
 
 -- 190_create_ntf_broadcasts
 CREATE TABLE IF NOT EXISTS ntf_broadcasts (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   title VARCHAR(160) NOT NULL,
   body VARCHAR(500) NOT NULL DEFAULT '',
   link VARCHAR(255) NULL,
@@ -2862,21 +2877,21 @@ CREATE TABLE IF NOT EXISTS ntf_broadcasts (
   scheduled_at DATETIME(3) NOT NULL,
   sent_at DATETIME(3) NULL,
   sent_count INT NOT NULL DEFAULT 0,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_bc_due (status, scheduled_at)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 191_alter_rs_items_author
 ALTER TABLE rs_items
-  ADD COLUMN IF NOT EXISTS author_user_id UUID NULL,
-  ADD KEY IF NOT EXISTS ix_rs_author (author_user_id);
+  ADD COLUMN author_user_id CHAR(36) NULL,
+  ADD KEY ix_rs_author (author_user_id);
 
 -- 192_create_mg_tournament_entries
 CREATE TABLE IF NOT EXISTS mg_tournament_entries (
-  tournament_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  tournament_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   submitted_at DATETIME(3) NULL,
   score SMALLINT NULL,
@@ -2888,23 +2903,23 @@ CREATE TABLE IF NOT EXISTS mg_tournament_entries (
 
 -- 193_create_mg_word_finds
 CREATE TABLE IF NOT EXISTS mg_word_finds (
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   board_date DATE NOT NULL,
   word VARCHAR(16) NOT NULL,
   points SMALLINT NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   found_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (learner_id, board_date, word)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 194_alter_ol_registrations_times
 ALTER TABLE ol_registrations
-  ADD COLUMN IF NOT EXISTS started_at DATETIME(3) NULL,
-  ADD COLUMN IF NOT EXISTS finished_at DATETIME(3) NULL;
+  ADD COLUMN started_at DATETIME(3) NULL,
+  ADD COLUMN finished_at DATETIME(3) NULL;
 
 -- 195_create_mkt_newsletter_subscribers
 CREATE TABLE IF NOT EXISTS mkt_newsletter_subscribers (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   email VARCHAR(254) NOT NULL,
   status VARCHAR(12) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','confirmed','unsubscribed')),
   token_hash BINARY(32) NOT NULL,
@@ -2921,8 +2936,8 @@ CREATE TABLE IF NOT EXISTS mkt_newsletter_subscribers (
 
 -- 196_create_en_cpd_practicums
 CREATE TABLE IF NOT EXISTS en_cpd_practicums (
-  educator_id UUID NOT NULL,
-  course_id UUID NOT NULL,
+  educator_id CHAR(36) NOT NULL,
+  course_id CHAR(36) NOT NULL,
   module_index SMALLINT NOT NULL,
   response TEXT NOT NULL,
   submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -2933,8 +2948,8 @@ CREATE TABLE IF NOT EXISTS en_cpd_practicums (
 
 -- 197_create_en_event_registrations
 CREATE TABLE IF NOT EXISTS en_event_registrations (
-  event_id UUID NOT NULL,
-  educator_id UUID NOT NULL,
+  event_id CHAR(36) NOT NULL,
+  educator_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'registered' CHECK (status IN ('registered','cancelled','attended')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2945,13 +2960,13 @@ CREATE TABLE IF NOT EXISTS en_event_registrations (
 
 -- 198_create_en_planner_entries
 CREATE TABLE IF NOT EXISTS en_planner_entries (
-  id UUID NOT NULL PRIMARY KEY,
-  educator_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  educator_id CHAR(36) NOT NULL,
   lesson_date DATE NOT NULL,
   period TINYINT UNSIGNED NOT NULL,
-  class_id UUID NULL,
+  class_id CHAR(36) NULL,
   subject VARCHAR(60) NOT NULL,
-  lesson_plan_id UUID NULL,
+  lesson_plan_id CHAR(36) NULL,
   note VARCHAR(300) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -2961,15 +2976,19 @@ CREATE TABLE IF NOT EXISTS en_planner_entries (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 199_alter_en_resources_body
-ALTER TABLE en_resources ADD COLUMN IF NOT EXISTS body MEDIUMTEXT NULL AFTER summary;
+ALTER TABLE en_resources ADD COLUMN body MEDIUMTEXT NULL AFTER summary;
 
 -- 200_alter_bil_invoice_lines_seat
 ALTER TABLE bil_invoice_lines
-  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat'));
+  MODIFY item_type VARCHAR(16) NULL;
+ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
+ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat'));
 
 -- 201_alter_ol_written_and_slug
 ALTER TABLE ol_contest_problems
-  MODIFY kind VARCHAR(8) NOT NULL CHECK (kind IN ('mcq','numeric','written'));
+  MODIFY kind VARCHAR(8) NOT NULL;
+ALTER TABLE ol_contest_problems DROP CONSTRAINT chk_ol_contest_problems_kind;
+ALTER TABLE ol_contest_problems ADD CONSTRAINT chk_ol_contest_problems_kind CHECK (kind IN ('mcq','numeric','written'));
 
 ALTER TABLE ol_submissions
   MODIFY answer TEXT NOT NULL;
@@ -2982,15 +3001,15 @@ UPDATE ol_contests SET slug = CONCAT(LOWER(TRIM(BOTH '-' FROM REGEXP_REPLACE(nam
 
 -- 202_create_ep_scheduled_mocks
 CREATE TABLE IF NOT EXISTS ep_scheduled_mocks (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   exam_code VARCHAR(30) NOT NULL,
   title VARCHAR(160) NOT NULL,
   scope VARCHAR(8) NOT NULL CHECK (scope IN ('national','class')),
-  class_id UUID NULL,
-  org_id UUID NULL,
+  class_id CHAR(36) NULL,
+  org_id CHAR(36) NULL,
   opens_at DATETIME(3) NOT NULL,
   closes_at DATETIME(3) NOT NULL,
-  created_by UUID NOT NULL,
+  created_by CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','cancelled')),
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   KEY ix_sm_window (status, opens_at, closes_at),
@@ -3000,17 +3019,17 @@ CREATE TABLE IF NOT EXISTS ep_scheduled_mocks (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 ALTER TABLE ep_cbt_sessions
-  ADD COLUMN scheduled_id UUID NULL AFTER exam_code,
+  ADD COLUMN scheduled_id CHAR(36) NULL AFTER exam_code,
   ADD KEY ix_cbt_scheduled (scheduled_id);
 
 -- 203_create_en_etutor_links
 CREATE TABLE IF NOT EXISTS en_etutor_links (
-  id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   code CHAR(10) NOT NULL,
   label VARCHAR(80) NOT NULL,
   plan_code VARCHAR(40) NULL,
-  offer_id UUID NULL,
+  offer_id CHAR(36) NULL,
   max_uses INT NULL,
   uses INT NOT NULL DEFAULT 0,
   expires_at DATETIME(3) NULL,
@@ -3024,9 +3043,9 @@ CREATE TABLE IF NOT EXISTS en_etutor_links (
 
 -- 204_create_en_etutor_referrals
 CREATE TABLE IF NOT EXISTS en_etutor_referrals (
-  user_id UUID NOT NULL,
-  link_id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
+  link_id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (user_id),
   KEY ix_etr_educator (educator_user_id),
@@ -3035,10 +3054,10 @@ CREATE TABLE IF NOT EXISTS en_etutor_referrals (
 
 -- 205_create_en_etutor_students
 CREATE TABLE IF NOT EXISTS en_etutor_students (
-  educator_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  link_id UUID NULL,
-  joined_by_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  link_id CHAR(36) NULL,
+  joined_by_user_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','removed')),
   joined_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3049,8 +3068,8 @@ CREATE TABLE IF NOT EXISTS en_etutor_students (
 
 -- 206_create_en_etutor_offers
 CREATE TABLE IF NOT EXISTS en_etutor_offers (
-  id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   subject VARCHAR(60) NOT NULL,
   level_code VARCHAR(20) NOT NULL,
@@ -3069,19 +3088,19 @@ CREATE TABLE IF NOT EXISTS en_etutor_offers (
 
 -- 207_create_en_etutor_subscriptions
 CREATE TABLE IF NOT EXISTS en_etutor_subscriptions (
-  id UUID NOT NULL,
-  offer_id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  payer_user_id UUID NOT NULL,
-  org_id UUID NULL,
+  id CHAR(36) NOT NULL,
+  offer_id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  payer_user_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   months TINYINT NOT NULL,
   lessons_per_month TINYINT NOT NULL,
   monthly_price_minor BIGINT NOT NULL,
   total_minor BIGINT NOT NULL,
   platform_fee_bps INT NOT NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','ended','cancelled')),
-  invoice_id UUID NULL,
+  invoice_id CHAR(36) NULL,
   starts_on DATE NULL,
   ends_on DATE NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -3096,9 +3115,9 @@ CREATE TABLE IF NOT EXISTS en_etutor_subscriptions (
 
 -- 208_create_en_etutor_lessons
 CREATE TABLE IF NOT EXISTS en_etutor_lessons (
-  id UUID NOT NULL,
-  offer_id UUID NOT NULL,
-  educator_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  offer_id CHAR(36) NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL,
   topic VARCHAR(160) NOT NULL,
@@ -3119,8 +3138,8 @@ CREATE TABLE IF NOT EXISTS en_etutor_lessons (
 
 -- 209_create_en_etutor_attendance
 CREATE TABLE IF NOT EXISTS en_etutor_attendance (
-  lesson_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  lesson_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   status VARCHAR(8) NULL CHECK (status IN ('present','late','absent')),
   joined_at DATETIME(3) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3131,17 +3150,21 @@ CREATE TABLE IF NOT EXISTS en_etutor_attendance (
 
 -- 210_alter_bil_invoice_lines_etutoring
 ALTER TABLE bil_invoice_lines
-  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring'));
+  MODIFY item_type VARCHAR(16) NULL;
+ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
+ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring'));
 
 -- 211_alter_en_payouts_etutor
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));
+  MODIFY source_type VARCHAR(10) NOT NULL;
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral'));
 
 -- 212_create_mg_wordgrid_games
 CREATE TABLE IF NOT EXISTS mg_wordgrid_games (
-  id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   mode VARCHAR(10) NOT NULL CHECK (mode IN ('practice','cup')),
   week CHAR(8) NULL,
   band VARCHAR(8) NOT NULL,
@@ -3163,7 +3186,7 @@ CREATE TABLE IF NOT EXISTS mg_wordgrid_games (
 
 -- 213_create_mg_wordgrid_moves
 CREATE TABLE IF NOT EXISTS mg_wordgrid_moves (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   turn TINYINT NOT NULL,
   kind VARCHAR(6) NOT NULL CHECK (kind IN ('play','swap')),
   word VARCHAR(11) NULL,
@@ -3179,9 +3202,9 @@ CREATE TABLE IF NOT EXISTS mg_wordgrid_moves (
 -- 214_create_mg_cup_results
 CREATE TABLE IF NOT EXISTS mg_cup_results (
   week CHAR(8) NOT NULL,
-  learner_id UUID NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   band VARCHAR(8) NOT NULL,
-  org_id UUID NOT NULL,
+  org_id CHAR(36) NOT NULL,
   points INT NOT NULL,
   rank_pos INT NOT NULL,
   award VARCHAR(6) NULL CHECK (award IN ('gold','silver','bronze')),
@@ -3193,13 +3216,13 @@ CREATE TABLE IF NOT EXISTS mg_cup_results (
 
 -- 215_alter_sm_roadmaps_stage
 ALTER TABLE sm_roadmaps
-  ADD COLUMN IF NOT EXISTS stage VARCHAR(8) NULL AFTER subject_code;
+  ADD COLUMN stage VARCHAR(8) NULL AFTER subject_code;
 
 -- 216_create_mg_wordduel_games
 CREATE TABLE IF NOT EXISTS mg_wordduel_games (
-  id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   level VARCHAR(6) NOT NULL CHECK (level IN ('easy','medium','hard')),
   seed INT NOT NULL,
   board CHAR(121) NOT NULL,
@@ -3221,7 +3244,7 @@ CREATE TABLE IF NOT EXISTS mg_wordduel_games (
 
 -- 217_create_mg_wordduel_moves
 CREATE TABLE IF NOT EXISTS mg_wordduel_moves (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   ply SMALLINT NOT NULL,
   who VARCHAR(3) NOT NULL CHECK (who IN ('me','cpu')),
   kind VARCHAR(5) NOT NULL CHECK (kind IN ('play','swap','pass')),
@@ -3236,20 +3259,19 @@ CREATE TABLE IF NOT EXISTS mg_wordduel_moves (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- 218_alter_ol_contests_special
-ALTER TABLE ol_contests MODIFY kind VARCHAR(10) NOT NULL;
-ALTER TABLE ol_contests DROP CONSTRAINT IF EXISTS chk_contest_kind;
+ALTER TABLE ol_contests DROP CONSTRAINT chk_contest_kind;
 ALTER TABLE ol_contests ADD CONSTRAINT chk_contest_kind CHECK (kind IN ('daily','weekly','monthly','qualifier','final','special'));
 
 -- 219_create_bil_escrow_holds
 CREATE TABLE IF NOT EXISTS bil_escrow_holds (
-  id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
   source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','etutoring','mentoring')),
-  source_id UUID NOT NULL,
-  invoice_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  payer_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NULL,
+  source_id CHAR(36) NOT NULL,
+  invoice_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  payer_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   currency CHAR(3) NOT NULL DEFAULT 'NGN',
   total_minor BIGINT NOT NULL CHECK (total_minor >= 0),
   fee_bps INT NOT NULL,
@@ -3274,8 +3296,8 @@ CREATE TABLE IF NOT EXISTS bil_escrow_holds (
 
 -- 220_create_bil_escrow_entries
 CREATE TABLE IF NOT EXISTS bil_escrow_entries (
-  id UUID NOT NULL,
-  hold_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  hold_id CHAR(36) NOT NULL,
   kind VARCHAR(8) NOT NULL CHECK (kind IN ('release','refund')),
   ref_type VARCHAR(16) NOT NULL,
   ref_id VARCHAR(40) NOT NULL,
@@ -3286,12 +3308,12 @@ CREATE TABLE IF NOT EXISTS bil_escrow_entries (
   status VARCHAR(10) NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting','disputed','released','refunded','cancelled')),
   release_after DATETIME(3) NOT NULL,
   dispute_reason VARCHAR(500) NULL,
-  disputed_by UUID NULL,
+  disputed_by CHAR(36) NULL,
   disputed_at DATETIME(3) NULL,
-  resolved_by UUID NULL,
+  resolved_by CHAR(36) NULL,
   resolution VARCHAR(500) NULL,
-  payout_id UUID NULL,
-  refund_id UUID NULL,
+  payout_id CHAR(36) NULL,
+  refund_id CHAR(36) NULL,
   done_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3303,16 +3325,20 @@ CREATE TABLE IF NOT EXISTS bil_escrow_entries (
 
 -- 221_alter_en_payouts_escrow
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow')),
-  MODIFY status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','sending','paid','held','failed')),
+  MODIFY source_type VARCHAR(10) NOT NULL,
+  MODIFY status VARCHAR(10) NOT NULL DEFAULT 'pending',
   ADD COLUMN transfer_ref VARCHAR(60) NULL AFTER provider_ref,
-  ADD COLUMN approved_by UUID NULL AFTER transfer_ref,
+  ADD COLUMN approved_by CHAR(36) NULL AFTER transfer_ref,
   ADD COLUMN failure VARCHAR(255) NULL AFTER approved_by,
   ADD KEY ix_payout_transfer (transfer_ref);
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_status;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_status CHECK (status IN ('pending','approved','sending','paid','held','failed'));
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow'));
 
 -- 222_create_en_payout_accounts
 CREATE TABLE IF NOT EXISTS en_payout_accounts (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   provider VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','kuda','manual')),
   bank_code VARCHAR(12) NOT NULL,
   bank_name VARCHAR(80) NOT NULL,
@@ -3329,12 +3355,12 @@ CREATE TABLE IF NOT EXISTS en_payout_accounts (
 
 -- 223_create_en_mentors
 CREATE TABLE IF NOT EXISTS en_mentors (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','rejected','suspended')),
-  specialisms JSON NOT NULL DEFAULT '[]',
+  specialisms JSON NOT NULL DEFAULT ('[]'),
   statement VARCHAR(1500) NOT NULL,
   tier_at_review VARCHAR(10) NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   reviewed_at DATETIME(3) NULL,
   review_note VARCHAR(500) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -3345,8 +3371,8 @@ CREATE TABLE IF NOT EXISTS en_mentors (
 
 -- 224_create_en_mentor_offers
 CREATE TABLE IF NOT EXISTS en_mentor_offers (
-  id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
   title VARCHAR(120) NOT NULL,
   audience VARCHAR(16) NOT NULL CHECK (audience IN ('special_needs','gifted','exam_intensive','career','study_skills')),
   subject VARCHAR(60) NULL,
@@ -3364,12 +3390,12 @@ CREATE TABLE IF NOT EXISTS en_mentor_offers (
 
 -- 225_create_en_mentor_subscriptions
 CREATE TABLE IF NOT EXISTS en_mentor_subscriptions (
-  id UUID NOT NULL,
-  offer_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  payer_user_id UUID NOT NULL,
-  org_id UUID NULL,
+  id CHAR(36) NOT NULL,
+  offer_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  payer_user_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NULL,
   hours_per_month TINYINT NOT NULL CHECK (hours_per_month BETWEEN 1 AND 20),
   months TINYINT NOT NULL CHECK (months IN (1,3)),
   hourly_rate_minor BIGINT NOT NULL,
@@ -3377,7 +3403,7 @@ CREATE TABLE IF NOT EXISTS en_mentor_subscriptions (
   platform_fee_bps INT NOT NULL,
   needs_note VARCHAR(800) NULL,
   status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','ended','cancelled')),
-  invoice_id UUID NULL,
+  invoice_id CHAR(36) NULL,
   starts_on DATE NULL,
   ends_on DATE NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
@@ -3390,17 +3416,17 @@ CREATE TABLE IF NOT EXISTS en_mentor_subscriptions (
 
 -- 226_create_en_mentor_sessions
 CREATE TABLE IF NOT EXISTS en_mentor_sessions (
-  id UUID NOT NULL,
-  subscription_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
   topic VARCHAR(160) NOT NULL,
   meeting_link VARCHAR(300) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled')),
   notes VARCHAR(1000) NULL,
-  cancelled_by UUID NULL,
+  cancelled_by CHAR(36) NULL,
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3412,7 +3438,9 @@ CREATE TABLE IF NOT EXISTS en_mentor_sessions (
 
 -- 227_alter_bil_invoice_lines_mentoring
 ALTER TABLE bil_invoice_lines
-  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));
+  MODIFY item_type VARCHAR(16) NULL;
+ALTER TABLE bil_invoice_lines DROP CONSTRAINT chk_bil_invoice_lines_item_type;
+ALTER TABLE bil_invoice_lines ADD CONSTRAINT chk_bil_invoice_lines_item_type CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));
 
 -- 228_create_en_etutor_prices
 CREATE TABLE IF NOT EXISTS en_etutor_prices (
@@ -3421,7 +3449,7 @@ CREATE TABLE IF NOT EXISTS en_etutor_prices (
   label VARCHAR(80) NOT NULL,
   monthly_price_minor BIGINT NOT NULL CHECK (monthly_price_minor >= 0),
   sort SMALLINT NOT NULL DEFAULT 0,
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (code)
@@ -3436,7 +3464,7 @@ CREATE TABLE IF NOT EXISTS en_etutor_rates (
   register_plan_bps INT NOT NULL CHECK (register_plan_bps BETWEEN 0 AND 5000),
   register_addon_bps INT NOT NULL CHECK (register_addon_bps BETWEEN 0 AND 5000),
   register_months TINYINT NOT NULL DEFAULT 2 CHECK (register_months BETWEEN 0 AND 12),
-  updated_by UUID NULL,
+  updated_by CHAR(36) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
   PRIMARY KEY (tier)
@@ -3452,17 +3480,17 @@ ALTER TABLE en_etutor_subscriptions
   ADD COLUMN origin VARCHAR(8) NULL CHECK (origin IN ('own','assigned')) AFTER platform_fee_bps,
   ADD COLUMN tutor_tier VARCHAR(6) NULL CHECK (tutor_tier IN ('tier1','tier2','tier3')) AFTER origin,
   ADD COLUMN teacher_share_bps INT NULL AFTER tutor_tier,
-  ADD COLUMN referrer_user_id UUID NULL AFTER teacher_share_bps,
+  ADD COLUMN referrer_user_id CHAR(36) NULL AFTER teacher_share_bps,
   ADD COLUMN referrer_bps INT NOT NULL DEFAULT 0 AFTER referrer_user_id,
   ADD COLUMN special_minor BIGINT NOT NULL DEFAULT 0 AFTER referrer_bps,
   ADD KEY ix_etsub_educator (educator_user_id, status);
 
 -- 232_create_en_etutor_referral_credits
 CREATE TABLE IF NOT EXISTS en_etutor_referral_credits (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   learner_key VARCHAR(36) NOT NULL,
   product VARCHAR(6) NOT NULL CHECK (product IN ('plan','addon')),
-  educator_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   months_credited TINYINT NOT NULL DEFAULT 0,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3472,12 +3500,12 @@ CREATE TABLE IF NOT EXISTS en_etutor_referral_credits (
 
 -- 233_create_en_etutor_ratings
 CREATE TABLE IF NOT EXISTS en_etutor_ratings (
-  subscription_id UUID NOT NULL,
+  subscription_id CHAR(36) NOT NULL,
   period CHAR(7) NOT NULL,
-  educator_user_id UUID NOT NULL,
+  educator_user_id CHAR(36) NOT NULL,
   rating TINYINT NOT NULL CHECK (rating BETWEEN 1 AND 5),
   comment VARCHAR(500) NULL,
-  rated_by UUID NOT NULL,
+  rated_by CHAR(36) NOT NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   PRIMARY KEY (subscription_id, period),
   KEY ix_etrate_educator (educator_user_id, period),
@@ -3486,11 +3514,13 @@ CREATE TABLE IF NOT EXISTS en_etutor_ratings (
 
 -- 234_alter_en_payouts_bonus
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow','bonus'));
+  MODIFY source_type VARCHAR(10) NOT NULL;
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow','bonus'));
 
 -- 235_create_en_payout_kyc
 CREATE TABLE IF NOT EXISTS en_payout_kyc (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   legal_name VARCHAR(120) NOT NULL,
   date_of_birth DATE NOT NULL,
   id_type VARCHAR(10) NOT NULL CHECK (id_type IN ('nin','bvn','passport','drivers','voters')),
@@ -3501,7 +3531,7 @@ CREATE TABLE IF NOT EXISTS en_payout_kyc (
   address VARCHAR(200) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','verified','rejected')),
   submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   reviewed_at DATETIME(3) NULL,
   review_note VARCHAR(255) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
@@ -3531,3 +3561,242 @@ CREATE TABLE IF NOT EXISTS sys_job_heartbeats (
   PRIMARY KEY (job)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- Mark these migrations as applied
+INSERT INTO sys_migrations (version, name, checksum) VALUES
+  ('001', '001_create_sys_migrations', '5abb5fc363557394c78e7a0c7678f5b588d6bd4ff8998f158affb8f20e6258f4'),
+  ('002', '002_create_sys_outbox', 'e867a366c2b63f3ed15759c5d7d10bae289916ea7fb5fefef288807407550339'),
+  ('003', '003_create_sys_inbox_dedup', 'c530b685b235637f4d894e16c2ab35b5ce494c7a5a975cdb5806fdb4546d1497'),
+  ('004', '004_create_sys_idempotency_keys', 'fd72897a810d2d5c1d2700d02e2a5602209891022a800f755a2a5d6b73ba6d80'),
+  ('005', '005_create_sys_feature_switches', '83b7c64bea49f83cba96339b8ee5fa3e7e5108e163b2271545904d7b888ebc6c'),
+  ('006', '006_create_sys_jobs_failed', 'aae1f71dbd16d03d706bab9de6818db11be57bb3c80bf34d2a09b98d7f708cd3'),
+  ('007', '007_create_aud_audit_log', '64497726c18aabe6ac3c12830932e0d23c5ebd283ace492e4f33cbfd9c8b72cd'),
+  ('008', '008_create_acc_users', '48ab3d4c8418ff99d7e399fa51576c8b4034c0c40aa2f4ffc9f559e8899a83a4'),
+  ('009', '009_create_acc_credentials', 'da3d3dc59864d4e15cdeb0fced2538f1bacfca99190200f57a4830330ffdd034'),
+  ('010', '010_create_acc_oauth_identities', 'f4a43b0de7cf99a1df81c137536d580f536b4a963fe07b0a5e5d0134b37a81f6'),
+  ('011', '011_create_acc_learner_logins', '5af3f11f45cda275d6796999573f659aba7192a2e9bc482c0bcd58139eab536b'),
+  ('012', '012_create_acc_devices', '8c6bf137e97ac73ac31f06dbd9c1344c4a968d899d41271017604d706a492bad'),
+  ('013', '013_create_acc_otp_challenges', '9cd661797aaab7c38fb546e9151d6992b1c84ffa44ac39fac47c237793ce9b0f'),
+  ('014', '014_create_acc_mfa_factors', '8528e235be39193c40a10ae2a847117a7264077de0499a4094fd6ab0e3abd0d4'),
+  ('015', '015_create_org_organizations', '5ad74df42ed8f950e613dadef5371f36cd65538a9ba8294d9bf773c26123b621'),
+  ('016', '016_create_org_memberships', '188c361bdd88a95662be2f7777cb45e330ceb69b754928e5ef62fd38d4a85529'),
+  ('017', '017_create_org_invitations', '2743091af731f08e26aefe8e5efe7a73e8bc018947a95d6d4015d253e6c6900a'),
+  ('018', '018_create_org_join_codes', 'f27c932b59aebb3eb501bee9f2ef857f76ae694f80eb7ef342615778e419925f'),
+  ('019', '019_create_org_seat_allocations', '0c032b6d31085ceac14caacb53c90128beb9b8654c176bd69fb00bc526abd81c'),
+  ('020', '020_create_prf_learner_profiles', 'c2bd11fb4a3c017444145643343038d41d6781da4844356be85f90a58fa29bc2'),
+  ('021', '021_create_prf_curriculum_profiles', '9c99ebbf06a90febfad29608f50e5bd3d6b8d7957b25ac52f218455dbe9066cb'),
+  ('022', '022_create_prf_guardian_links', '92632720a7ac76f3fc05078fe777b31b51096a9cd37a0c69dad45087cb4dd356'),
+  ('023', '023_create_prf_accessibility_settings', '8285691996094c937880e1f74bee00081a9e4626ed010a9415ab80974cd5d656'),
+  ('024', '024_create_prf_wellbeing_settings', '7c229a771e4e96cedec796fda8eff43a7ca4ffd3cdcfd722958c987b80834690'),
+  ('025', '025_create_cns_policy_versions', '5b29a86fedda5d935d498293318913cda56a11d414c778b55e1a1a96c43ea3aa'),
+  ('026', '026_create_cns_consents', '0d32150c0159fac836877135d83693f5851ef8d489bef3b02f332da794c43d78'),
+  ('027', '027_create_cns_consent_events', '77764ed03744a4b1cd96f8f9ac57e09b2b25eb98785f0d59fc392e9094bd11b4'),
+  ('028', '028_create_cat_regions', 'e80238891720f5d4c17fdea2152531392176f523b357facdfd55f994a7dd6d5a'),
+  ('029', '029_create_cat_products', '1c07f8aa69d0ffc802cc2e243de28d70e85aef5d143fdaf9824742859750007d'),
+  ('030', '030_create_cat_prices', '93c026cc1639e4f575d62acf48f62a9e6571ef2706daa793bb90d031508a6f30'),
+  ('031', '031_create_cat_tax_rates', '25c669bd4e175a9879ed72b92526bb067cd60447b348c16ec2e957350f96ab14'),
+  ('032', '032_create_cat_promotions', '762319e7d87adee36e316a20e2f35cd387ac2085636f9db7da5ed2bf83ee07d0'),
+  ('033', '033_create_bil_customers', 'da25891b9642539f589da6038ea19fb1da49fb3a688ebe3003a28a3632bdce2b'),
+  ('034', '034_create_bil_subscriptions', '35906f43b232c775879114709e7eced8437ac71d9c3fd950cf14ea756dc5dc67'),
+  ('035', '035_create_bil_subscription_items', '63448d46576b5c37f8ef299c30bd67bb763c6b45b1d021575b01440b534ca880'),
+  ('036', '036_create_bil_invoices', '0acdaaee1460399edeae487cfec61ee7a8bd83e8bce6a977eecbb16f1ab96a4e'),
+  ('037', '037_create_bil_invoice_lines', '15cd576e1d5e6636955d433b847e915509f19cd7a49aa6fcd68b87baa3f40ab9'),
+  ('038', '038_create_bil_payments', '278e331959cd6677d78a6715074a7a1b1ea8a2de53c2409b7940c061d02dbd5b'),
+  ('039', '039_create_bil_refunds', '4b9377f4e1fe6043710573d8ed8792cd28eac765bf0702eaa83c4eb28e237b8a'),
+  ('040', '040_create_bil_provider_events', '500af78e81bfe57b2afb8272e4bd1f72ba8944b86798d188a4256b59c2438f19'),
+  ('041', '041_create_bil_ledger_entries', 'c466b151eac0c6864c5b9fda8fb7cb7ce095826337a007c6f42d3857f5270aa8'),
+  ('042', '042_create_bil_entitlements', 'e5cba990a1c89844e368d3c9c27406a2b39711499045f430c76f64c2c231cc37'),
+  ('043', '043_create_sg_reports', 'a9b6dcd5b5cd9c59d76cd14f097cb32a0b72a96083aa2c98f6c4699807a6e172'),
+  ('044', '044_create_sg_cases', 'aedb73492ddabcb56436581b41204b32535b344aa2f983d1708e884601228db5'),
+  ('045', '045_create_sg_case_actions', '2e13fb1687b908f3e5aaf47519a011e00a934ac8da86cab14956ba6f2412c9f1'),
+  ('046', '046_create_sg_blocks', '2bb92c43c3dec6547f391bf2b87c543af16d2bb7451ac926b2a00702260b3e91'),
+  ('047', '047_create_sg_moderation_queue', '378357b47a22ae22cfc27e41679832d0dd575c8e3adc9098251e2ed0a2dbf0e3'),
+  ('048', '048_create_sup_tickets', '10312aaaa4b88aacdb25b5978c5b0b02ea5da3241595b87187f66d5067e1e298'),
+  ('049', '049_create_sup_ticket_messages', 'b539b0e5b523bee1a529988640dcb519f120a3514d2e657a86f2605e6771ad9f'),
+  ('050', '050_create_cur_frameworks', 'a25b7f81a810d300a731669d6a9187cacecea8dc7b27d5df1d9bf64bc7bc64bf'),
+  ('051', '051_create_cur_levels', '4ab267b56aa418af28282076044889275572d9450d75a073ce18e18a43bcca86'),
+  ('052', '052_create_cur_subjects', '141d9e67dc42a8e32f1393fcc93f7224c1d6e28e0d2784f8efce6c84b684763a'),
+  ('053', '053_create_cur_skills', '1615fd1970070e5c6bb79025cc4b5cd220ebecbd3006b276ba17fff8964a8f0d'),
+  ('054', '054_create_cur_skill_prerequisites', 'f26d34be029ec18f585b6d9a3e58ace535da57f68de4e9c81b22d4c6db064639'),
+  ('055', '055_create_cur_skill_framework_map', 'eb2634e2e0180c159c85f28030547faf02961e7f9a0a94d8ecd62c0a1facf0c0'),
+  ('056', '056_create_cur_exam_specs', 'dd47710ae86e472deb96718ab6d72c1157b51f72d0ed42d6350d45d9d4783619'),
+  ('057', '057_create_cnt_lessons', 'a5c9e8a5f2fbbfb4c267048c1e18f3bced740ec71496cdf959ea3a5360b13d32'),
+  ('058', '058_create_cnt_lesson_versions', '37e08b62fdbb3a6af9ef0f563e5f4387bb65d30b60fe5de5626ba6a46468f643'),
+  ('059', '059_create_cnt_items', '401b74acf9df1917caccb5f94eddd2487edaba3429227b9a65ceed0d99ace6e3'),
+  ('060', '060_create_cnt_item_versions', 'aecd4e20ba9ea4e6833a050c4b74187253783bf404e726eaf99669eaef4bd8d1'),
+  ('061', '061_create_cnt_item_skills', '26635db7dc4c3ed73d6b1ea21d4f0bd60e2f225d5d768c0d5e9b3b9216fdaa0d'),
+  ('062', '062_create_cnt_item_exam_tags', 'cf4568b8d57bc7e9cd44fe825fdcdcacdbf8e31083340f7e308035e2c1f60047'),
+  ('063', '063_create_cnt_labs', '5ad4aa8072f06cc16145b5930545c7373b5dd8e2eda3358de4568b5529ae810a'),
+  ('064', '064_create_cnt_media_assets', '712a3f1a0cbe63240ffede6e1f8b5d2dbedf090dc62b23bd1fa763b374be95ad'),
+  ('065', '065_create_cnt_content_packs', '0cda4b82c3af7e8960fa0c26290c4d5496047d59b32b6688ad6ca4d234328f16'),
+  ('066', '066_create_sm_roadmaps', '87b6598a10bf23db0262c2169a531904690c232bba2fc116e5fb42fbc3433c8d'),
+  ('067', '067_create_sm_roadmap_steps', 'c5a894180ec09c9b8b1a8c9dac0200976ec44a187d43bdf9c15925f2e72aeb0e'),
+  ('068', '068_create_sm_mastery_states', 'cffbc07e629f028bd08a376f81d36aabab0210662abee239e91f8b966fdc0e91'),
+  ('069', '069_create_sm_practice_sessions', '60a38476d1ce94753ffae590e5070fe9507f8f83e1a9b1b84bc576eebcc6c67d'),
+  ('070', '070_create_sm_attempts', '926d7eba10298d15a71bb1101a20ac2f7dbd55eee0ee2fd00e6915d617f3630e'),
+  ('071', '071_create_sm_srs_cards', '106d4d33ab71379752657e5a86ddb6c0cdec00291bb3809a92ff29109ed3468d'),
+  ('072', '072_create_tk_courses', 'ed9bc4d4deb6aee895054b3d471d9ae7dbb36e5f8ce85ef8f011fa172c7c54d3'),
+  ('073', '073_create_tk_course_modules', '829d76db7f0da1ceec01bb1cd0e27a6a672ffa2b9e83e5c97c5d12f244ceb0f8'),
+  ('074', '074_create_tk_enrollments', 'cae9ae460342109f6065a144d62746dc3d175b3665913fdde3be4f1a3ffda4a4'),
+  ('075', '075_create_tk_exercises', '209ec3ed4db2e635fea92cdc57823ba3f879f0ecf8b2bbff2ab53a9420af0568'),
+  ('076', '076_create_tk_lab_runs', 'ca46a68c3802c1cb86a53ccc69c3fee6fd703292dd5e345b166b1ffa4742f63f'),
+  ('077', '077_create_tk_projects', '5c0be54166de678c544cf418c49ea092d776522d29f992b13297b990986e2f16'),
+  ('078', '078_create_tk_project_tasks', '8e611366e663c40906c732e2003a61d45acec646dedd526cfc88b6b20ca0d7a7'),
+  ('079', '079_create_tk_submissions', '7feeed83e7be3edfd0a3b69e1a7f1ff3086b632de1cd4d2fbe10892fd90faa29'),
+  ('080', '080_create_tk_reviews', '21035d936e302407e69a9b329c7cc6f9d1013715b7a9e9dfecead29a692fea67'),
+  ('081', '081_create_tk_portfolio_items', '3b750f1e5f37974e8e1351f874fe1fcdcc3b2ddbacf37e51b2ad0b598e3d1e2e'),
+  ('082', '082_create_tk_certificates', 'fc0d2e68698611db4e10a4ba3c63610f57aaad75122e53a6922fa7e4c3caf85f'),
+  ('083', '083_create_gm_xp_ledger', '3ad60b7ae507f742a46169aa717d235907540fa5ee7f0860414eaef359619409'),
+  ('084', '084_create_gm_coin_ledger', '2d05c6ba3ca943a1302ee31db9b4657dbc5e5cedaceed270578ee8e82b959667'),
+  ('085', '085_create_gm_streaks', 'e19517d0dd32434e51c9f715a2bfe468981d12e765d5f6019c20d5083e2f7b10'),
+  ('086', '086_create_gm_badges', '88cfa112bf0cd68eae0fbc8d9cf83fb0f5329660756e3c19e33b168bdae38a51'),
+  ('087', '087_create_gm_learner_badges', '67372fb707b070275da6998bea9d7099dd7490cf3e3d34c3977120c4e22ce985'),
+  ('088', '088_create_gm_leagues', '13ae0a62f523612c476c5a31b9b3926495e6db02108817a2fec6cab78b0ee27d'),
+  ('089', '089_create_gm_league_members', '385b07fe1d731a6a87b4f33e27d43d1082d39af8caf68621d94182e27448ff86'),
+  ('090', '090_create_gm_rules', '4d692494583fd48791ae1ba41e8b328265c6195d4cf92508281a7d5e8a7f84ac'),
+  ('091', '091_create_ntf_templates', '7d53b6563621fef8e4266f72c6a45e3f19f82ee595bec659e9dccff47d167a19'),
+  ('092', '092_create_ntf_preferences', '9c0bb291fb6d89c1ad2160ec9f55517e1b903df7fc92afc42ef0f1db10fe44a4'),
+  ('093', '093_create_ntf_deliveries', '7f32289ce827abf57a018b09cec88ad789e0013b94521ee81f2f9476f75dceb6'),
+  ('094', '094_create_an_learning_events', '9531b369e5e4161bad634eb55a8ce02be007cd290f93abaee99c4f3074f66216'),
+  ('095', '095_create_an_daily_learner_activity', '8b0d1f880ea2d27b269c4bfceb1c57ad4b776d13b3ae165a004c8b3266054c84'),
+  ('096', '096_create_an_item_stats', '773eee8738815adbd824ba6cb2f704798f679a061744184936666c4a74d64b02'),
+  ('097', '097_create_cls_classes', '2c7717a6825bb28973fc425dca1349eeb5d1bf637668ecb05edb695686080204'),
+  ('098', '098_create_cls_class_members', '2815525551a613f680850294204bf4ca780b7bf91037e055934ccc843dd76950'),
+  ('099', '099_create_cls_assignments', '6b648e407eb8835ef360a66441809ddc8613776306f99f987ba6b68ebaf3ae7f'),
+  ('100', '100_create_cls_assignment_results', '1a0974002722022bdfd90384a83d990452b6a1751fe14c7330d6c9692ccc1ab8'),
+  ('101', '101_create_ep_exams', '47b4d3b07be55a9b139d5b6353275f01d850f753b193cbb0b15c160c8c2c1a1c'),
+  ('102', '102_create_ep_mock_blueprints', 'dfe7589d62f17c7ec8c2e0437ea8e138a22c40705676ac05f8f8c9b4e9f57cb2'),
+  ('103', '103_create_ep_cbt_sessions', '28a04abc9f65348ea357206f0fd82fcda2d39799629b003e5569015f4755b63a'),
+  ('104', '104_create_ep_cbt_responses', 'eb5e9c094d426d7702d701aa3d92cc27cf92c457148c359034bbac6722200540'),
+  ('105', '105_create_ep_score_predictions', '92c598e4cfd7b4c889b4a7f62fe2861ce3ea7f78d4588932db9aa4b07568c60e'),
+  ('106', '106_create_mg_ratings', '3c1f7b4b5ee3c7a658745694acd95fabc767eccc58671b99a87c2251389c29ce'),
+  ('107', '107_create_mg_games', 'db2c7c76c08e6987432f53096754af9099bde93ab32e99cbb8a7e96544fd1e6b'),
+  ('108', '108_create_mg_game_participants', '2319e0edf4a0e0301580a42fa9ae80934478e65e1bd3a74724f50fd5e8522265'),
+  ('109', '109_create_mg_puzzles', '6138fd70c66bc2b846932fded453631cc1bd4b05d9f570b98cece787fa4659e0'),
+  ('110', '110_create_mg_puzzle_attempts', '261f6c4385616bcd333cd26ffa629f69b2bece113739bfafb2dd30335b828428'),
+  ('111', '111_create_mg_tournaments', '23f881c2c0765266610004f98978f64c8e518dc9457bdce118156dc2620639a6'),
+  ('112', '112_create_mg_tournament_pairings', '6faa5c5f45d9cf981dff6e841ce7b15812327714b36d88dbb37db54a400b2ec6'),
+  ('113', '113_create_ai_conversations', 'a0b8d0104a189842c042b5cfdf915be94cd0acb446f19edda00d376cfce4c6a8'),
+  ('114', '114_create_ai_messages', 'e64d1d43e26630745c19302b7b4b19373634f60b0f22feb5d1fa3eaf8bfbcdbc'),
+  ('115', '115_create_ai_usage', 'f2f948d1a0e138780a9db05d137f9b3f754523a44d946f041b359076c6fadabc'),
+  ('116', '116_create_ai_feedback', '73f91b53935f9033dbd26e8ab6e2f2e0c60e1abec092564b1ea653cf431e25db'),
+  ('117', '117_create_ai_safety_events', '91c248e647667809b5d0843082ce241b2e1ef4f1ed89ce0eefbc4de764fd3f1f'),
+  ('118', '118_create_en_educator_profiles', '8d3e8717a678b7dd0b234cadd43762e0cb98a97a1a4d82b369ede185f4caa369'),
+  ('119', '119_create_en_resources', '2bf8d2ee3e1e2ae07072c812a0adae2d29d159cc79d3cf2b540ebccb074a3917'),
+  ('120', '120_create_en_collections', '3bb4c8b2f81ea73a2b8476486035ed720e74601d4a14c05cecca28a77e486b44'),
+  ('121', '121_create_en_lesson_plans', '80b351343bae0bb7d9e244290f14f2b6f9340b69117706681271dccca75852e7'),
+  ('122', '122_create_en_report_comments', '403e47b0652011798623081f4821788caf75e9aaffd8026887cfe48c07ce94c1'),
+  ('123', '123_create_en_cpd_courses', '1928ea3a19d0d6e9d7193594842cf8a34b0e68f84bf0b905baad8cc7417570c1'),
+  ('124', '124_create_en_cpd_enrollments', 'b9a2d11a2ebcfeec65dd0110cf558ed901e4801f72ca38fa1e4696a49f143a19'),
+  ('125', '125_create_en_cpd_log', 'ee2c288535bbb736d46cd5d882274f8fd0aa820f14afa798340b5a797e5e4e3b'),
+  ('126', '126_create_en_credential_definitions', '9bbb4b3d2b5655ddb071a321a9870581057f6b42a0c810a74567017a8a372f02'),
+  ('127', '127_create_en_credentials', '5ef87a27e516631c15dccba694da404ecf5de94155351283224f690b8c01f7a3'),
+  ('128', '128_create_en_time_saved_log', 'b410fd0bf8a6d06e43bfdf22c7873f263b479625a3507a1a1524af65babb2277'),
+  ('129', '129_create_acc_api_tokens', '157b58be9bb157e363a3c607014a4f42953fade63a99df36d31f1a923c656f84'),
+  ('130', '130_create_sys_webhook_subscriptions', '99dd69eddc92a1b3703667383459e5586f87dcfcdc78582d907a4ebde05e6868'),
+  ('131', '131_create_sys_webhook_deliveries', '6229be2dcd73cd24dd9d99e5f48c7efc1e24a3de1c5fb87e1ea48e354269baa7'),
+  ('132', '132_create_ol_seasons', '6702cf278bdc5a95a65ca596bfb48ea2dd52e05ce55bfaac325e19458864e917'),
+  ('133', '133_create_ol_contests', 'e113d1ea803bc8f29561949f8508120b23f8da7fd19a2196b87018040c8c796b'),
+  ('134', '134_create_ol_contest_problems', '561cbb7319e09ca8ebf243e409966360695413851e09ad4e85539612a8840289'),
+  ('135', '135_create_ol_registrations', '7e40fa5236afe93bcd5f74e9fc316e356367058de82c910c234d063da1db6702'),
+  ('136', '136_create_ol_submissions', 'aa1c753d043cbbda0e6cb49403e335c108b50c31374c544c9c69f8c3394eeff2'),
+  ('137', '137_create_ol_results', '912b901c17cfbe1f8815faf99f8d022f63a1df3ed72476ae76866ddc2bdd1bc4'),
+  ('138', '138_create_ol_teams', 'b2747b363cd3474a2f7c1f8ac0cc06b05803cacee46623ee0593af2949cc31de'),
+  ('139', '139_create_ol_integrity_flags', 'cf8819438950cc4b3540484a5636170ed7619863ea8fba1416b1c885fa6de37e'),
+  ('140', '140_create_ol_judges', '3ca06f62b703098db92b660dc529d2d7413ccbd597e733763941b09048b58991'),
+  ('141', '141_create_ol_marks', 'ea7df6d12a4c22d69b07cbab95d0185d51b0e2ebd6516e7c629feb5ba56ecff2'),
+  ('142', '142_create_ol_appeals', '8a95621c9397e7d09ec6d096940e1c21c2b6465d0558a673ef60fa5149ab980f'),
+  ('143', '143_create_ol_sponsors', 'bf1262db44ff3fec5017bc700894342c2810f78f7681a68959798d7c09cb3760'),
+  ('144', '144_create_mg_quest_worlds', '1bd4046bf9d524b08bb9e820df97c7edcff9005bee67b961e27f687718ac7c39'),
+  ('145', '145_create_mg_quest_levels', '0149a3765c7aaa89c3385667d7516954559dd5914ff549a9ff326498b6b90d3b'),
+  ('146', '146_create_mg_quest_progress', '5b0928c3d06845c89f15f104fff79dc7321a22e493f19a8d37ae9f366f90e287'),
+  ('147', '147_create_mg_word_lists', 'c6fce46accd05f48d32885a7d71bf6aef778e3496c77fea75a28f19d499c783e'),
+  ('148', '148_create_en_appraisal_frameworks', '3b7c1d5983bbacf446a891774ac9f287163e79a7752b7882ffda1f22f98b81bd'),
+  ('149', '149_create_en_appraisal_cycles', 'a9da20ba67818c9ce2a3a0f3823c53830e4ff3337fc363bba44bb5d42d925a43'),
+  ('150', '150_create_en_appraisals', 'ee0221daddf3b249c6aaa40c76029d096e93ab83caae3ba326751a0e60a5018d'),
+  ('151', '151_create_en_observations', '9e273656f9fdf3bd0e600e97bacebee39b83967db9cd0270d321e4410063206e'),
+  ('152', '152_create_en_appraisal_evidence', 'c1716c05ce4c1900cef0a98caa717ea571e2617e78d7c8a9a0f16821e76156aa'),
+  ('153', '153_create_en_development_goals', '32f9685e19618f0c884d34e659ad3b10b24e6fb57d5113903be6bbe00742c3a3'),
+  ('154', '154_create_en_communities', '1c554b982471498e6b68ba00248cfd3a7b52905fd73a987f74e8a009bbb450ab'),
+  ('155', '155_create_en_posts', '5e523a9c6805c9d9257a0be573e19454374b58238a7273a302b4d3d2a8635bda'),
+  ('156', '156_create_en_mentorships', '067c72c97fbe23045fd0121d5410c08b7c2aceb3cbe9c4a858a968cde330f3f2'),
+  ('157', '157_create_en_events', 'eb6a4e600c8388de795de2184b012c93a4c5415aba1e4079ec32bc8b982f393e'),
+  ('158', '158_create_en_job_posts', '194f619f3acbb72f16246b494df87e3ceee67494481718ff9201d191fc90d33d'),
+  ('159', '159_create_en_applications', '84bf092d927d72b91ee85b6d4445079d914b5ba00d97332e43f0cd200e1a6b20'),
+  ('160', '160_create_en_tutors', 'a85b13355993f4da19df3295b3be65e30ff0166a7d6e23e6da489a86c2cc7fe0'),
+  ('161', '161_create_en_bookings', 'd17b6c8e7950ebd25d6f121c601bbf260d2d12ea500fe291b9c449bb3bad0def'),
+  ('162', '162_create_en_payouts', '543324e563d69c183f91cf08049786916b13b3a5751dd0eb0aa10d17725c55b8'),
+  ('163', '163_create_rs_categories', '26a5c57e4d0cc9d4fa8c68c1ab76f7f65a274abb25da2892cdf579a1f6779bc3'),
+  ('164', '164_create_rs_items', '837f01956af421e0ef7bd999f870c7043f1525aeeecad2896a3ba7fc81a519c1'),
+  ('165', '165_create_rs_affiliate_partners', '312f792332bd581fba8903ed00bb9093327f9f6b2a0fdfae75c5076b7359db2a'),
+  ('166', '166_create_rs_affiliate_clicks', '7bb320e120d1af4c20519a0d5dec05efec72191aa018bfa9353e8fdaba587376'),
+  ('167', '167_create_rs_affiliate_conversions', '5a077c95702ab965e90dcb772d42faf5e8e213ac47f6e587965a0f697486a8f2'),
+  ('168', '168_create_rs_library_items', 'f9aabef805c18b7cb000a0d22d7a71d453533ed5c7c1ac8f8a36ca63d694eb29'),
+  ('169', '169_create_rs_licence_keys', '7793efd9ba3ce8027aaa5573c12d1166209ce05f8cf0cce46753d1c3eeab8d54'),
+  ('170', '170_create_rs_reading_progress', '3a78d6e9b8cced509878f5f15014eec33f976c3a7f9904169be9981a0b3f4519'),
+  ('171', '171_create_acc_staff_roles', 'b6b7998d3732b6d9da700b8da5e57a712d1dcdd284c2eb52a788c5b566315444'),
+  ('172', '172_create_acc_email_tokens', 'bfd2405de9119b8314a1d112c2cf0364e9e4e651dfc719f6ac879d11bf79e3a7'),
+  ('173', '173_alter_acc_users_status', '733831f12961a566bd3abb5b56e446982e64934614c74007da7b921db5bb7d5b'),
+  ('174', '174_alter_acc_oauth_identities_provider', '376d222cadafb9ffc47bcc83321fa658d29271902fc1af59aa24e4c71512626a'),
+  ('175', '175_alter_cns_consents_method', '2a00917c562c2198630d513320912e9c708da6fb4dc697946d02c7fdf7a8d656'),
+  ('176', '176_alter_prf_learner_profiles_user', '2ce33db92f85d58a8a28067cd63a3913b174565e0a830de96eb0b5aaf15bbdf6'),
+  ('177', '177_alter_acc_users_guardian_email', '27378ec411d80f338894575b60742aad51bc3e4473a008345c29c51175432260'),
+  ('178', '178_enable_auth_registration', 'a900aa5b9241830c6ee7c13feb6264613143f570b9c2b787de2bb3e9a7da88a0'),
+  ('179', '179_create_rpt_share_links', '0c29b63bf230dba6e6c562537be235a6eb3bace840d86abbf75c5cdeafca09dc'),
+  ('180', '180_alter_cns_consents_method_guardian_account', '7d7b2a7def48de0dec54a88f21cfa47ea6531710558253db5d96cf1e8ba88d89'),
+  ('181', '181_alter_ol_results_award', '0897268f571c8971baacbdfa71241089b05b68b6a3c2f07d4a1960708bbf8584'),
+  ('182', '182_alter_bil_checkout', 'bb8d5fd3bd2d914f250d12d96a08807cbb49db2a7aba4ab667235bcffc1de0a1'),
+  ('183', '183_create_en_tutor_subjects', '3fb9917db9ef1595a1ac249aa251751ba9ff299a6470e8d091672a18d5666336'),
+  ('184', '184_create_en_royalty_lines', 'be7d590c972df371c78c734d72e5d1fcc2a56f344ac71e79f98483b6b6abdd96'),
+  ('185', '185_create_sm_topic_progress', 'c5a9bab712bc704fa02e3b668b937cfd8cd5c5c15dcd4b262f3308685755f86e'),
+  ('186', '186_create_en_tutor_sessions', '315bc7f051026ca25ae9bbf661d1f39fb2faaee48c0c259d254df979263c0f85'),
+  ('187', '187_create_mg_game_states', '0e846d6a07c51726d9ab6c6dc4559a20c495b8ba42b189f9e250b38c5e3bb272'),
+  ('188', '188_alter_acc_users_sessions_deletion', '2acc744a8b04a695886ee9f143f5d2cdbb71a63370201a505148cae1f7dcc433'),
+  ('189', '189_alter_bil_subscriptions_reminders', 'd12d8edf8a724d6bd809eb6e4c547b58660aaa6cce8867130568c6eb37523e63'),
+  ('190', '190_create_ntf_broadcasts', 'be059af5c81a70607e5741c58f13b5bb0c9c5456d92c0e8b23864f4e2dbbb0c8'),
+  ('191', '191_alter_rs_items_author', '42e60a61a8c185fe73d313f9847246eb358ddb3e9b392ee6aac43bcf2f2958d1'),
+  ('192', '192_create_mg_tournament_entries', '135fbd2efe337cf87cd994039029157bdea687e06b80e290ba09bd02e83823b1'),
+  ('193', '193_create_mg_word_finds', 'ea198ad5b544fc7f0f5425ea5ab0d56b2dffd0fa6adb6d3645a60aa1ef0dbc7b'),
+  ('194', '194_alter_ol_registrations_times', '1bc8565848359003e2d79a1c48b0cb5f3f25b3f325913ffc22dd3b4adbb2afdd'),
+  ('195', '195_create_mkt_newsletter_subscribers', 'e16ece1e06aa8379d51784f26d30a642633d3f94110fb99a40a4813b671ba61c'),
+  ('196', '196_create_en_cpd_practicums', 'b2511680b1cd113b73cb83ccbaad88115e28458398f6f50c5e43e6956894f0e5'),
+  ('197', '197_create_en_event_registrations', '0aa4505d8b4682ad0ed05b52531c636e1a171eca9fa81c4da911801c638c09d9'),
+  ('198', '198_create_en_planner_entries', '25c796eacf0b17a29c65de2a6a1026b5a24829aec61941bd4652de1c474c0177'),
+  ('199', '199_alter_en_resources_body', '0bd896931771a6db216880bf89985b118162b9611a6c9d9f2090ecf30eedc6bb'),
+  ('200', '200_alter_bil_invoice_lines_seat', '4ccab73c5abeb61125a332b497f8520bd6d1a6d522bd371dcb35e9813c3bcc08'),
+  ('201', '201_alter_ol_written_and_slug', 'cb21b72ff3923a8290b2d96daa40ff989eff862669d7e7b89869bce701d81b30'),
+  ('202', '202_create_ep_scheduled_mocks', '5ec46016e715eb379f07c4e6f759f1e8d7565db1e01704287b7d908bf6487ed4'),
+  ('203', '203_create_en_etutor_links', '1fca2169a60565f10a0ff26e8ebcdcdbc92c12ae309a4467a818efc32b1bba9d'),
+  ('204', '204_create_en_etutor_referrals', 'bb1786edd3337e7783ac285f44daadd89aa7b58146fd5e969848edb4136733cf'),
+  ('205', '205_create_en_etutor_students', '9174b0071c3f6013593692bc72d51d82a1b2f17f7e8cdd245099c95c9cf67806'),
+  ('206', '206_create_en_etutor_offers', 'ab1b9048066d3e2373216dcacf987578db70957a204a0dceff3e2432116a9271'),
+  ('207', '207_create_en_etutor_subscriptions', 'a29247768ae5bedda81208bdfd119b6dac5081ebdc21f1ebe4674ebbc7fd8012'),
+  ('208', '208_create_en_etutor_lessons', 'fb1f01465a65b180572fa64dc390c344b0e1277460fc8ec11e915ad4bbe608f2'),
+  ('209', '209_create_en_etutor_attendance', 'ade1320e59410a8842319a9d14316170a66375f7bdd808a250a30330849710b5'),
+  ('210', '210_alter_bil_invoice_lines_etutoring', 'f0e93d606a10e8424bbb72003f6c2aa31be56b1d68b59bce124edcde03e27add'),
+  ('211', '211_alter_en_payouts_etutor', '344c27d433fe475157f2d7cd2c14e0f5a31f1e202bb462f5e1e614bffbdf5f8b'),
+  ('212', '212_create_mg_wordgrid_games', '74516fe55c002e8eb5e62508caa483d6333163e6bb262dff7de1d60501ab1030'),
+  ('213', '213_create_mg_wordgrid_moves', '8a2eced21fd53fab574584d1eff78f87a8fccc9ffe4dd2684f838d9ff5272f5c'),
+  ('214', '214_create_mg_cup_results', '4b6757de8b42a684fd2864df00c66922e965f6f3d342b71efbe153921fa5631f'),
+  ('215', '215_alter_sm_roadmaps_stage', '0f23ba0629c94d5d98a68d5012f29591bd60933bd83d52123a6474db194bbdb3'),
+  ('216', '216_create_mg_wordduel_games', '037faf26ff6fe993be9a3b8ae638587567e25e08f87ce1fceef6c8f4d01f019f'),
+  ('217', '217_create_mg_wordduel_moves', '89ccaab8461990690190400dd63d74b1a3151e6d445798b881f3ae5d5ada767e'),
+  ('218', '218_alter_ol_contests_special', '4ec33d765ed478cf7557267adbb68924b7fbbe3e209c40b265e07c7c9d744cae'),
+  ('219', '219_create_bil_escrow_holds', '6caaa5451a93ab50b548e578afac1789c535bc59e487c89b9b088908505ec989'),
+  ('220', '220_create_bil_escrow_entries', '86abf480c26c8cdfd45a7aedbdf51483a13aacc24890e197aaad7f73a60ea0d9'),
+  ('221', '221_alter_en_payouts_escrow', '2da0e412c4e81184b293bd325acef0e4d0d5326e01d420b23e05a7c5d89e3a07'),
+  ('222', '222_create_en_payout_accounts', '12b7a44f3954b66d75fdc11b08524b4a7bbdd17770bd4cfd9809839dc9fabd2d'),
+  ('223', '223_create_en_mentors', 'd556f9ecd790a678994bc818252a3ed69be37a67fd85dc34059cfe2a49802ced'),
+  ('224', '224_create_en_mentor_offers', '9bded341205d4461112fcf8a61f83e2c5cdf78ec43d00d9b2d6a5d3fd0945eb7'),
+  ('225', '225_create_en_mentor_subscriptions', '31d88afd4a3fd4d313b27c4dae989498fb08164302d7a3e3b1c3a269e4638a5c'),
+  ('226', '226_create_en_mentor_sessions', '4d4279cad90c4310f5c63e56f1a912cd9e99cdd8e74fea6c1f583d50f60579e3'),
+  ('227', '227_alter_bil_invoice_lines_mentoring', 'fa1e089209ff069fba51c9a4a710297f79acd9b1b23341c0623827ccc07d8156'),
+  ('228', '228_create_en_etutor_prices', '6ce625f969b5ccc391d8d082554710e94c9d26102528c6b0dbe22a8b3c90bed8'),
+  ('229', '229_create_en_etutor_rates', '9442d356f2ff3b62792b9e8812dfc4a63bd9e66b2ddcdcc3113913adfe960009'),
+  ('230', '230_alter_en_etutor_offers_pricing', 'd264bc96bb11a398c4bc53a0ec55ef0608e92f88ab7648f8a1f480eb228a2c80'),
+  ('231', '231_alter_en_etutor_subscriptions_shares', 'a6ff5683183df728c12e014f594d723dd723eb7f550f73b0c1c90bfb8833e7d4'),
+  ('232', '232_create_en_etutor_referral_credits', '3ac20ea24abb5cc2f7cf185a8be7d678441554a4292de938b0808a20e273607c'),
+  ('233', '233_create_en_etutor_ratings', 'f1d3fde12ad778ac49380c6ed9ee76e7ef801f721a932ca69a3ae29384e28466'),
+  ('234', '234_alter_en_payouts_bonus', '77841e299cf2e2c0b081c47506f6e1a7eb892a7185ec162104d3fe71b3374bd8'),
+  ('235', '235_create_en_payout_kyc', '860e03f1cafd0229dfd8b022c4ac728f59e3e1c9615d5b00630ab4a811f26632'),
+  ('236', '236_create_sys_rate_limits', '059fb85440a051aac797472cef8443da18db221e3fd2ed85ce6ce079a9070285'),
+  ('237', '237_create_sys_job_heartbeats', '1f41fa5ed186847331d8faadd491248e6ca4352a73e6951f43139114bb4a4b51');

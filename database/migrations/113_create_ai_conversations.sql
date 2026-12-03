@@ -10,9 +10,9 @@
 -- safety review, then deleted by the retention job.
 
 CREATE TABLE IF NOT EXISTS ai_conversations (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  subject_pseudo_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,
   feature VARCHAR(24) NOT NULL CHECK (feature IN ('tutor','hint','code_feedback','essay_feedback','ednet_lesson_plan')),
   context_ref JSON NULL,
   model_deployment VARCHAR(60) NOT NULL,

@@ -9,7 +9,7 @@
 -- framework's own reference, so a skill can be found by "JSS 2, term 1" and roadmaps follow the school calendar.
 
 CREATE TABLE IF NOT EXISTS cur_skill_framework_map (
-skill_id UUID NOT NULL,
+skill_id CHAR(36) NOT NULL,
   framework_code VARCHAR(20) NOT NULL,
   class_level VARCHAR(12) NOT NULL,
   term TINYINT NULL CHECK (term BETWEEN 1 AND 3),

@@ -9,9 +9,9 @@
 -- Standings come from here (score descending, then milliseconds ascending).
 
 CREATE TABLE IF NOT EXISTS mg_tournament_entries (
-  tournament_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  tournament_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   submitted_at DATETIME(3) NULL,
   score SMALLINT NULL,

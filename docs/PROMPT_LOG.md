@@ -316,6 +316,52 @@
 
 ---
 
+#### PL-049 — CHAR(36) IDs on every database, cPanel/VPS/AWS/Azure hosting, PR description
+
+**Prompt (verbatim):**
+
+> update the PR description with these changes
+>
+> then can you ensure the migrate works properly - UUID is giving errors so change it to char(36)  in all migrate  for the docker and composer or any other setup to work properly. Also add the clear cpanel setup for vps options also as well as cloud hosting for azure and aws
+
+**Interpretation and assumptions**
+- **"UUID is giving errors":** the native `UUID` column type exists only on MariaDB 10.7+. MySQL (most cPanel hosts), XAMPP's MariaDB 10.4 and 10.6 reject it. Every `UUID` column becomes `CHAR(36)`; IDs are still UUIDv7 strings made in PHP.
+- **"Ensure the migrate works properly":** a fresh install and an upgrade must both work on MariaDB 10.4+ and MySQL 8.0.19+. Fixing only the type was not enough: MySQL also failed on JSON defaults, `IF NOT EXISTS` on columns, unnamed CHECKs, its default SQL mode and JSON key order. All of those are fixed.
+- **Applied migrations were edited:** this breaks the rule "never edit an applied migration", so the old checksums are kept in `database/legacy-checksums.tsv`. Existing databases are converted in place on the next migrate, with no data change.
+- **"Clear cPanel setup for VPS options, cloud hosting for Azure and AWS":** one guide with cPanel shared, cPanel/WHM on a VPS, a plain VPS, AWS and Azure. Managed databases need TLS and load balancers hide the visitor's address, so the code now supports both (`DB_SSL_CA`, `rediss://`, `TRUSTED_PROXIES`).
+- **PR description:** updated to cover PL-048 and this work.
+
+**What changed**
+- **Migrations:**
+  - 232 files: `UUID` → `CHAR(36)`, JSON/TEXT defaults in brackets, no `IF NOT EXISTS` on columns and keys;
+  - CHECK constraints that later migrations widen are now named, and widened with `DROP CONSTRAINT` / `ADD CONSTRAINT`.
+- **Upgrading old databases (`scripts/db-migrate.php`, `scripts/sql_functions.php`):**
+  - `sql_uuid_columns_to_char()` converts every `uuid` column, dropping and re-adding the foreign keys around it;
+  - `sql_name_column_checks()` renames MariaDB's column-named checks so later migrations can drop them;
+  - a legacy checksum match is re-recorded, not reported as "EDITED";
+  - the same for the AI database.
+- **No-terminal installs:** `install.sql` now records every migration in `sys_migrations`, so a phpMyAdmin import followed by `db-migrate.php` runs nothing twice.
+- **Architecture check:** rule 5 accepts a change to an applied migration only when its old checksum is in `legacy-checksums.tsv`.
+- **App:**
+  - every connection sets one SQL mode, so MySQL's `ONLY_FULL_GROUP_BY` no longer breaks learner pages;
+  - `DB_SSL_CA` turns on verified TLS to the database;
+  - `REDIS_URL` accepts `rediss://` and a user name;
+  - `TRUSTED_PROXIES` makes `client_ip()` read `X-Forwarded-For` from a load balancer, used by rate limits, Turnstile and logs;
+  - credential signatures now sort keys at every level, because MySQL's JSON reorders them. Old signatures still verify.
+- **nginx (Docker):** private addresses are not rate-limited, so a local stack behind Docker's network no longer gets 429s.
+- **CI:** a new `mysql` job migrates twice on MySQL 8.4, seeds the demo, and runs the smoke test and every sign-in journey.
+- **Docs:**
+  - `hosting-guide.md` rewritten: cPanel shared (Terminal or phpMyAdmin only), cPanel/WHM VPS, Ubuntu VPS (Ansible or by hand), AWS and Azure (one server or managed), and what was and wasn't tested; build map rows HG-06 to HG-08;
+  - `deployment.md` §1, `local-setup.md` (the UUID workaround is no longer needed), `DATABASE.md`, `a0_saas_dev.md`, `.env.example`, the file plan, and regenerated docs.
+
+**Verification**
+- **Databases:** every migration and seed runs twice on MySQL 8.4 and MariaDB 10.4, 10.6 and 11.8. `install.sql` plus the reference seeds import into MySQL 8.4, and a migrate afterwards runs nothing.
+- **Upgrades:** an old database with `UUID` columns (the demo, the Docker stack and the CI database) converts on migrate; 2,497 rows hashed before and after are identical, and every certificate still verifies.
+- **MySQL 8.4 whole site:** smoke (75 URLs), all 41 sign-in journeys (645 checks) and every cron job pass.
+- **MariaDB 11.8 (fresh, as CI):** lint, PHPUnit 852, architecture, scaffold, generated-doc checks, smoke and all sign-in journeys pass. The Docker stack and Apache smoke tests pass.
+- **TLS:** a MySQL 8.4 server with its own CA: the connection is encrypted and the certificate is checked.
+- **Not tested here:** a real cPanel account, WHM, AWS and Azure installs (build map HG-04). Code style and PHPStan could not be installed here, so CI checks them.
+
 #### PL-048 — Close the open items from the security and QA checklist
 
 **Prompt (verbatim):**

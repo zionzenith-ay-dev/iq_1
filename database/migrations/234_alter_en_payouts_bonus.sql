@@ -8,4 +8,6 @@
 -- "bonus": the every-fifth-month eTutor bonus for a well-rated educator (source_id = the educator, one per period).
 
 ALTER TABLE en_payouts
-  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow','bonus'));
+  MODIFY source_type VARCHAR(10) NOT NULL;
+ALTER TABLE en_payouts DROP CONSTRAINT chk_en_payouts_source_type;
+ALTER TABLE en_payouts ADD CONSTRAINT chk_en_payouts_source_type CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow','bonus'));

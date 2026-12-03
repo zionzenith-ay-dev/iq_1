@@ -6,11 +6,11 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for bil_provider_events).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS bil_provider_events (
-  id UUID PRIMARY KEY,
+  id CHAR(36) PRIMARY KEY,
   provider VARCHAR(20) NOT NULL,
   provider_event_id VARCHAR(100) NOT NULL,
   payload JSON NOT NULL,

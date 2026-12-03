@@ -11,9 +11,9 @@
 -- Table design: docs/DATABASE.md §5.7.
 
 CREATE TABLE IF NOT EXISTS tk_projects (
-  id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   course_slug VARCHAR(60) NULL,
   title VARCHAR(120) NOT NULL,
   goal VARCHAR(500) NULL,

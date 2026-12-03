@@ -11,8 +11,8 @@
 
 CREATE TABLE IF NOT EXISTS an_daily_learner_activity (
 activity_date DATE NOT NULL,
-  subject_pseudo_id UUID NOT NULL,
-  org_id UUID NOT NULL,
+  subject_pseudo_id CHAR(36) NOT NULL,
+  org_id CHAR(36) NOT NULL,
   module VARCHAR(10) NOT NULL,
   minutes INT NOT NULL DEFAULT 0,
   events INT NOT NULL DEFAULT 0,

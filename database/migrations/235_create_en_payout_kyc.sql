@@ -11,7 +11,7 @@
 -- (audited). Finance verifies or rejects; payouts are sent only to a verified educator whose bank account name matches.
 
 CREATE TABLE IF NOT EXISTS en_payout_kyc (
-  user_id UUID NOT NULL,
+  user_id CHAR(36) NOT NULL,
   legal_name VARCHAR(120) NOT NULL,
   date_of_birth DATE NOT NULL,
   id_type VARCHAR(10) NOT NULL CHECK (id_type IN ('nin','bvn','passport','drivers','voters')),
@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS en_payout_kyc (
   address VARCHAR(200) NULL,
   status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','verified','rejected')),
   submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   reviewed_at DATETIME(3) NULL,
   review_note VARCHAR(255) NULL,
   updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),

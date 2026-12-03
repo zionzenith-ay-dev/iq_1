@@ -9,9 +9,9 @@
 -- date. Applications are in en_applications.
 
 CREATE TABLE IF NOT EXISTS en_job_posts (
-id UUID NOT NULL PRIMARY KEY,
-  org_id UUID NOT NULL,
-  posted_by UUID NOT NULL,
+id CHAR(36) NOT NULL PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  posted_by CHAR(36) NOT NULL,
   title VARCHAR(160) NOT NULL,
   description TEXT NOT NULL,
   location VARCHAR(120) NULL,

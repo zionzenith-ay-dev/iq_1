@@ -10,10 +10,10 @@
 -- Table design: docs/DATABASE.md §5.11.
 
 CREATE TABLE IF NOT EXISTS en_tutor_sessions (
-  id UUID PRIMARY KEY,
-  booking_id UUID NOT NULL,
-  tutor_user_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  booking_id CHAR(36) NOT NULL,
+  tutor_user_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
   starts_at DATETIME(3) NOT NULL,
   minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
   topic VARCHAR(160) NOT NULL,
@@ -21,11 +21,11 @@ CREATE TABLE IF NOT EXISTS en_tutor_sessions (
   status VARCHAR(12) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled','missed')),
   tutor_notes VARCHAR(1000) NULL,
   homework VARCHAR(500) NULL,
-  cancelled_by UUID NULL,
+  cancelled_by CHAR(36) NULL,
   cancel_reason VARCHAR(300) NULL,
   rating TINYINT NULL CHECK (rating BETWEEN 1 AND 5),
   review VARCHAR(500) NULL,
-  rated_by UUID NULL,
+  rated_by CHAR(36) NULL,
   rated_at DATETIME(3) NULL,
   completed_at DATETIME(3) NULL,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),

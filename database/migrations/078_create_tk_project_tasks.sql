@@ -10,8 +10,8 @@
 -- Table design: docs/DATABASE.md §5.7.
 
 CREATE TABLE IF NOT EXISTS tk_project_tasks (
-  id UUID NOT NULL PRIMARY KEY,
-  project_id UUID NOT NULL,
+  id CHAR(36) NOT NULL PRIMARY KEY,
+  project_id CHAR(36) NOT NULL,
   title VARCHAR(140) NOT NULL,
   column_code VARCHAR(6) NOT NULL DEFAULT 'todo' CHECK (column_code IN ('todo','doing','done')),
   position INT NOT NULL DEFAULT 0,

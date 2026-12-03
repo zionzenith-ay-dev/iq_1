@@ -9,11 +9,11 @@
 -- and words unsuitable for children are never added. Built-in lists still come from content/mindgames/words/.
 
 CREATE TABLE IF NOT EXISTS mg_word_lists (
-id UUID NOT NULL PRIMARY KEY,
+id CHAR(36) NOT NULL PRIMARY KEY,
   language VARCHAR(10) NOT NULL,
   band VARCHAR(8) NOT NULL CHECK (band IN ('little','junior','teen','senior')),
   word VARCHAR(15) NOT NULL,
-  reviewed_by UUID NULL,
+  reviewed_by CHAR(36) NULL,
   active TINYINT(1) NOT NULL DEFAULT 1,
   created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
   UNIQUE KEY uq_word (language, band, word)

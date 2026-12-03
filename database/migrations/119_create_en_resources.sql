@@ -10,10 +10,10 @@
 -- Table design: docs/DATABASE.md §5.11.
 
 CREATE TABLE IF NOT EXISTS en_resources (
-  id UUID NOT NULL PRIMARY KEY,
+  id CHAR(36) NOT NULL PRIMARY KEY,
   owner_type VARCHAR(8) NOT NULL CHECK (owner_type IN ('iqskool','educator','school')),
-  owner_id UUID NULL,
-  org_id UUID NULL,
+  owner_id CHAR(36) NULL,
+  org_id CHAR(36) NULL,
   kind VARCHAR(16) NOT NULL CHECK (kind IN ('lesson_plan','scheme_of_work','lesson_note','worksheet','slides','rubric','question_set','video','lab')),
   title VARCHAR(200) NOT NULL,
   summary VARCHAR(500) NULL,

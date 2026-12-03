@@ -6,17 +6,18 @@
 -- STATUS:  Written 2026-11-18. Never edit after it has been applied; add a new migration instead.
 --
 -- Table design: docs/DATABASE.md (search for cns_consents).
--- Rules: InnoDB, utf8mb4, UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
+-- Rules: InnoDB, utf8mb4, CHAR(36) UUID keys (UUIDv7 from PHP), DATETIME(3) UTC, money in minor units,
 --        org_id on tenant tables. Never edit this file after it has been applied.
 
 CREATE TABLE IF NOT EXISTS cns_consents (
-  id UUID PRIMARY KEY,
-  org_id UUID NOT NULL,
-  learner_id UUID NOT NULL,
-  guardian_user_id UUID NOT NULL,
+  id CHAR(36) PRIMARY KEY,
+  org_id CHAR(36) NOT NULL,
+  learner_id CHAR(36) NOT NULL,
+  guardian_user_id CHAR(36) NOT NULL,
   scope VARCHAR(60) NOT NULL,
-  policy_version_id UUID NOT NULL,
-  method VARCHAR(20) NOT NULL CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
+  policy_version_id CHAR(36) NOT NULL,
+  method VARCHAR(20) NOT NULL,
+  CONSTRAINT chk_cns_consents_method CHECK (method IN ('card_check','otp_verified_phone','school_agent','id_check')),
   granted_at DATETIME(3) NOT NULL,
   revoked_at DATETIME(3) NULL,
   evidence_ref VARCHAR(120) NULL,

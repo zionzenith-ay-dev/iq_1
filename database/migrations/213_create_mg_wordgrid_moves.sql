@@ -8,7 +8,7 @@
 -- Each turn of a Word Grid game: the word played (or a swap/pass), where it went and the points it scored.
 
 CREATE TABLE IF NOT EXISTS mg_wordgrid_moves (
-  game_id UUID NOT NULL,
+  game_id CHAR(36) NOT NULL,
   turn TINYINT NOT NULL,
   kind VARCHAR(6) NOT NULL CHECK (kind IN ('play','swap')),
   word VARCHAR(11) NULL,
