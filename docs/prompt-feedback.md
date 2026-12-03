@@ -43,7 +43,8 @@
 | [PL-035](#pl-035) | Now write out the progress doc content here | 2026-12-02 18:39 | 3 |
 | [PL-036](#pl-036) | add more High School subjects and the remaining Pro courses. Then add scrabble also to the mindgames then make | 2026-12-02 18:47 | 3 |
 | [PL-037](#pl-037) | Now add more courses content to ensure more content are available for the app to be more ready for use | 2026-12-02 22:05 | 2 |
-| [PL-038](#pl-038) | Now can you write the remaining techkids courses with all their contents then make the elementary 1&2, 3&4, 5& | 2026-12-03 06:30 | 0 |
+| [PL-038](#pl-038) | Now can you write the remaining techkids courses with all their contents then make the elementary 1&2, 3&4, 5& | 2026-12-03 06:30 | 5 |
+| [PL-039](#pl-039) | now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary study | 2026-12-03 07:00 | 0 |
 
 ---
 
@@ -3366,9 +3367,7 @@ The PR description still shows older counts. I'll leave it until you say to upda
 
 > Now can you write the remaining  techkids  courses with all their contents then make the elementary 1&2, 3&4, 5&6 categories for efficient reliable curriculum gap closeup in the studymate
 
-_No finished reply recorded._
-
-### Reply · 2026-12-03 06:55 UTC
+### Reply · 2026-12-03 06:30 UTC
 
 Both parts are done and pushed in commit `9a18f8a`.
 
@@ -3406,3 +3405,73 @@ Both parts are done and pushed in commit `9a18f8a`.
 **Docs updated:** progress.md (Elementary groups and TechKids all ✅), the Elementary READMEs (topics by class group and how gap checks work), a0_dev, README, the launch checklist, remaining work, the SaaS review, the changelog, efficiency note F-36, and PROMPT_LOG PL-038.
 
 **Still to write:** the 8 A-Level subjects, and deeper practice banks (40+ questions per topic). The PR description still shows older counts; say the word and I'll update it.
+
+### Reply after a CI or GitHub notice · 2026-12-03 06:56 UTC
+
+The CI static-analysis check failed on the class-groups commit. I've pushed a fix (`3e66d82`), but CI hasn't confirmed it yet.
+
+The new code returns a `stage` value for each roadmap, but the function's type annotation didn't list it, so PHPStan rejected it. I added `stage` to that annotation. PHPStan can't be installed here, so I couldn't run it locally; the StudyMate tests and lint pass.
+
+This check is report-only, so it never blocked the PR. The tests, smoke checks and browser journeys on that commit weren't part of this failure.
+
+### Reply after a CI or GitHub notice · 2026-12-03 06:56 UTC
+
+This second failure notice is the same static-analysis check on the same commit (`cf88e44`), from the run's duplicate trigger. The type fix for it is already pushed in `3e66d82`, so nothing more is needed until CI reports on that commit.
+
+### Reply after a CI or GitHub notice · 2026-12-03 06:57 UTC
+
+The report-only static-analysis check failed again on `3e66d82`. That fix worked: PHPStan now passes. What remains is the code-style step, which flagged a one-line closure I'd used to check topic order. I replaced it with a plain sorted copy that does the same check, and pushed it as `0a8642a`.
+
+Content validation, the StudyMate tests and lint still pass locally. The style checker can't be installed here, so CI on `0a8642a` will be the first real check of that step.
+
+### Reply after a CI or GitHub notice · 2026-12-03 06:58 UTC
+
+This failure notice is a duplicate run of the static-analysis check on `3e66d82`, which I've already handled. The code-style fix for it is pushed as `0a8642a`, and CI hasn't reported on that commit yet.
+
+---
+
+## PL-039
+
+**Prompt** (2026-12-03 07:00 UTC):
+
+> now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary studymate
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 07:23 UTC
+
+All 8 A-Level subjects are written in full. Every subject now has its own class-group tab in Elementary StudyMate. All local checks pass, and the work is pushed to PR #1.
+
+**A-Level (8 of 8 subjects complete)**
+- **What's covered:** Mathematics, Further Mathematics, Physics, Chemistry, Biology, Computer Science, Economics and English Literature, following each subject's existing topic list.
+- **Size:** 47 topics. Each has a lesson with a worked example and key points, plus 5 practice questions with hints and explanations, for 235 questions in all.
+- **Style:** content follows the common Cambridge and UK A-Level syllabuses. Economics and Literature use Nigerian examples where they fit.
+- **StudyMate is now complete:** all 38 subjects have lessons, with 269 topics and 1,345 practice questions.
+- **A-Level mock:** the mock turned on by itself, with 80 questions from the 8 subjects. IGCSE, SAT and post-UTME mocks still need their own mapping to subjects.
+
+**Every subject in each Elementary class group**
+- **New tabs:** the Elementary StudyMate page now has a tab for Primary 1–2, 3–4 and 5–6, plus a "Whole subject" tab. It opens on the learner's own group.
+- **Each group tab** lists all 7 subjects with:
+  - that group's topics;
+  - how many the learner has mastered;
+  - a link to that part of the subject page;
+  - a gap check, which also covers earlier classes.
+- **More depth:** I added 11 topics so every subject has at least 3 per group. For example:
+  - Primary 1–2: modelling with clay, sorting and matching, alphabetical order.
+  - Primary 3–4: occupations and work.
+  - Primary 5–6: government and leadership, hidden words.
+- **Totals:** Elementary now has 67 topics: 21 in Primary 1–2, 23 in 3–4 and 23 in 5–6.
+
+**Tests and docs**
+- **Tests updated:** some tests relied on A-Level having no lessons yet. They now check that every subject is complete, that each class group has at least 3 topics, and that A-Level mocks are live.
+- **Authoring check:** with no topics left without lessons, the authoring check now writes a reviewed new version of an existing topic instead.
+- **Results:**
+  - PHPUnit: 790 tests pass.
+  - The scripted user journeys pass, including new checks for the group tabs.
+  - Smoke tests and the 17 browser tests pass.
+  - Accessibility passes on 582 page views.
+  - Lint, the architecture check and the generated-doc checks pass.
+- **CI:** the previous commit passed. CI for this commit (3178955) is still running.
+- **Docs:** progress, changelog, build status, launch checklist, remaining work and the prompt log (PL-039) are updated.
+
+All of this content is still a draft until subject experts review it, which is already on the launch checklist.
