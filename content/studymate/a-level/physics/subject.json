@@ -719,6 +719,1672 @@
           "explain": "0.04/2 = 0.02 s."
         }
       ]
+    },
+    {
+      "code": "projectile-motion",
+      "title": "Projectile motion",
+      "summary": "Analyse two-dimensional motion under gravity by treating horizontal and vertical components separately.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "A projectile moves under gravity alone; its horizontal and vertical motions are independent.",
+        "sections": [
+          {
+            "heading": "Components",
+            "body": [
+              "Launch speed u at angle θ: horizontal uₓ = u cos θ (constant, ignoring air resistance); vertical u_y = u sin θ with acceleration −g. Use suvat separately in each direction; time links them."
+            ]
+          },
+          {
+            "heading": "Range and height",
+            "body": [
+              "Time of flight T = 2u sin θ / g; maximum height H = u² sin² θ / 2g; range R = u² sin 2θ / g, maximum at 45° on level ground. Air resistance reduces range and makes the path asymmetric."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ball is kicked horizontally at 12 m s⁻¹ from a 20 m cliff. How far from the base does it land? (g = 9.8 m s⁻²)",
+          "steps": [
+            "Vertical: 20 = ½ × 9.8 × t², so t = 2.02 s.",
+            "Horizontal: x = 12 × 2.02 ≈ 24 m."
+          ],
+          "answer": "≈ 24 m"
+        },
+        "key_points": [
+          "Treat components independently.",
+          "Horizontal velocity is constant.",
+          "Range is greatest at 45°."
+        ]
+      },
+      "practice": [
+        {
+          "q": "At the top of its path a projectile's vertical velocity is…",
+          "options": [
+            "equal to g",
+            "zero",
+            "maximum",
+            "equal to u"
+          ],
+          "answer": 1,
+          "hint": "Turning point.",
+          "explain": "Zero."
+        },
+        {
+          "q": "Ignoring air resistance, horizontal acceleration is…",
+          "options": [
+            "zero",
+            "g",
+            "−g",
+            "u cos θ"
+          ],
+          "answer": 0,
+          "hint": "No horizontal force.",
+          "explain": "Zero."
+        },
+        {
+          "q": "For maximum range on level ground the launch angle is…",
+          "options": [
+            "30°",
+            "60°",
+            "90°",
+            "45°"
+          ],
+          "answer": 3,
+          "hint": "sin 2θ = 1.",
+          "explain": "45°."
+        },
+        {
+          "q": "Two balls, one dropped and one fired horizontally from the same height, land…",
+          "options": [
+            "fired first",
+            "it depends on mass",
+            "at the same time",
+            "dropped first"
+          ],
+          "answer": 2,
+          "hint": "Vertical motion identical.",
+          "explain": "Same time."
+        },
+        {
+          "q": "u = 20 m s⁻¹ at 30°. The initial vertical velocity is…",
+          "options": [
+            "5 m s⁻¹",
+            "10 m s⁻¹",
+            "17.3 m s⁻¹",
+            "20 m s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "u sin θ.",
+          "explain": "20 × 0.5 = 10 m s⁻¹."
+        }
+      ]
+    },
+    {
+      "code": "circular-motion",
+      "title": "Circular motion",
+      "summary": "Use angular speed, centripetal acceleration and centripetal force.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "An object moving in a circle at constant speed is accelerating because its direction changes.",
+        "sections": [
+          {
+            "heading": "Angular quantities",
+            "body": [
+              "Angular displacement in radians (2π rad = 360°). Angular speed ω = Δθ/Δt = 2πf = 2π/T; linear speed v = ωr."
+            ]
+          },
+          {
+            "heading": "Centripetal force",
+            "body": [
+              "Acceleration a = v²/r = ω²r towards the centre. Resultant force F = mv²/r = mω²r, supplied by tension, friction, gravity or a normal force. On a banked road or a loop, resolve forces radially."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 0.5 kg mass whirls on a 0.8 m string at 4 m s⁻¹. Find the tension (horizontal circle, ignore gravity).",
+          "steps": [
+            "F = mv²/r.",
+            "= 0.5 × 16 / 0.8 = 10 N."
+          ],
+          "answer": "10 N"
+        },
+        "key_points": [
+          "ω = 2π/T, v = ωr.",
+          "a = v²/r towards the centre.",
+          "Centripetal force is a resultant, not a new force."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A complete revolution in radians is…",
+          "options": [
+            "π",
+            "360",
+            "π/2",
+            "2π"
+          ],
+          "answer": 3,
+          "hint": "Circle.",
+          "explain": "2π rad."
+        },
+        {
+          "q": "If speed doubles at the same radius, centripetal force…",
+          "options": [
+            "halves",
+            "stays the same",
+            "quadruples",
+            "doubles"
+          ],
+          "answer": 2,
+          "hint": "v².",
+          "explain": "Quadruples."
+        },
+        {
+          "q": "The force keeping a satellite in orbit is…",
+          "options": [
+            "friction",
+            "gravity",
+            "centrifugal force",
+            "thrust"
+          ],
+          "answer": 1,
+          "hint": "Real force.",
+          "explain": "Gravity."
+        },
+        {
+          "q": "Period T = 0.5 s. Angular speed is…",
+          "options": [
+            "4π rad s⁻¹",
+            "2π rad s⁻¹",
+            "π rad s⁻¹",
+            "0.5 rad s⁻¹"
+          ],
+          "answer": 0,
+          "hint": "2π/T.",
+          "explain": "4π rad s⁻¹."
+        },
+        {
+          "q": "The direction of centripetal acceleration is…",
+          "options": [
+            "along the tangent",
+            "outwards",
+            "upwards always",
+            "towards the centre"
+          ],
+          "answer": 3,
+          "hint": "Centre-seeking.",
+          "explain": "Towards the centre."
+        }
+      ]
+    },
+    {
+      "code": "simple-harmonic-motion",
+      "title": "Simple harmonic motion",
+      "summary": "Describe and analyse oscillations with a ∝ −x, including energy, damping and resonance.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Simple harmonic motion (SHM) occurs when acceleration is proportional to displacement and directed towards equilibrium.",
+        "sections": [
+          {
+            "heading": "Equations",
+            "body": [
+              "a = −ω²x; x = A cos ωt; v = ±ω√(A² − x²), maximum ωA at equilibrium; a_max = ω²A. Mass–spring: T = 2π√(m/k). Simple pendulum (small angles): T = 2π√(l/g). Period is independent of amplitude."
+            ]
+          },
+          {
+            "heading": "Energy, damping, resonance",
+            "body": [
+              "Energy swaps between kinetic and potential; total ∝ A². Damping (light, critical, heavy) removes energy. Forced oscillations resonate when driving frequency = natural frequency (bridges, car suspension, microwave ovens)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the period of a 1.0 m pendulum (g = 9.8 m s⁻²).",
+          "steps": [
+            "T = 2π√(l/g).",
+            "= 2π√(1/9.8) ≈ 2.0 s."
+          ],
+          "answer": "≈ 2.0 s"
+        },
+        "key_points": [
+          "a = −ω²x defines SHM.",
+          "Period independent of amplitude.",
+          "Resonance at natural frequency."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In SHM, speed is maximum at…",
+          "options": [
+            "the turning points",
+            "nowhere",
+            "equilibrium",
+            "maximum displacement"
+          ],
+          "answer": 2,
+          "hint": "x = 0.",
+          "explain": "Equilibrium."
+        },
+        {
+          "q": "Quadrupling a pendulum's length makes the period…",
+          "options": [
+            "unchanged",
+            "double",
+            "quadruple",
+            "halve"
+          ],
+          "answer": 1,
+          "hint": "√l.",
+          "explain": "Double."
+        },
+        {
+          "q": "Damping that returns a system to equilibrium fastest without oscillating is…",
+          "options": [
+            "critical",
+            "light",
+            "heavy",
+            "forced"
+          ],
+          "answer": 0,
+          "hint": "Car suspension.",
+          "explain": "Critical damping."
+        },
+        {
+          "q": "Acceleration in SHM is greatest at…",
+          "options": [
+            "equilibrium",
+            "half amplitude",
+            "zero displacement",
+            "maximum displacement"
+          ],
+          "answer": 3,
+          "hint": "a ∝ x.",
+          "explain": "Maximum displacement."
+        },
+        {
+          "q": "Large-amplitude oscillation when driving frequency equals natural frequency is…",
+          "options": [
+            "diffraction",
+            "interference",
+            "resonance",
+            "damping"
+          ],
+          "answer": 2,
+          "hint": "Matched.",
+          "explain": "Resonance."
+        }
+      ]
+    },
+    {
+      "code": "thermal-physics",
+      "title": "Thermal physics",
+      "summary": "Apply specific heat capacity, specific latent heat and internal energy.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Heating changes internal energy — the sum of random kinetic and potential energies of molecules.",
+        "sections": [
+          {
+            "heading": "Heat capacity",
+            "body": [
+              "Q = mcΔθ; c for water ≈ 4200 J kg⁻¹ K⁻¹. Temperature in kelvin: T(K) = θ(°C) + 273. Absolute zero is 0 K, where internal kinetic energy is minimal."
+            ]
+          },
+          {
+            "heading": "Latent heat",
+            "body": [
+              "During a change of state temperature stays constant: Q = mL. Water: L_f ≈ 3.34 × 10⁵ J kg⁻¹, L_v ≈ 2.26 × 10⁶ J kg⁻¹. Thermal equilibrium means no net heat flow. Methods: electrical heating with a joulemeter."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Energy to heat 2 kg of water from 20 °C to 100 °C?",
+          "steps": [
+            "Q = mcΔθ = 2 × 4200 × 80.",
+            "= 672 000 J."
+          ],
+          "answer": "6.72 × 10⁵ J"
+        },
+        "key_points": [
+          "Q = mcΔθ.",
+          "Q = mL at constant temperature.",
+          "Kelvin = °C + 273."
+        ]
+      },
+      "practice": [
+        {
+          "q": "27 °C in kelvin is…",
+          "options": [
+            "246 K",
+            "27 K",
+            "273 K",
+            "300 K"
+          ],
+          "answer": 3,
+          "hint": "+273.",
+          "explain": "300 K."
+        },
+        {
+          "q": "During melting, temperature…",
+          "options": [
+            "falls",
+            "doubles",
+            "stays constant",
+            "rises steadily"
+          ],
+          "answer": 2,
+          "hint": "Latent.",
+          "explain": "Constant."
+        },
+        {
+          "q": "Internal energy is the sum of molecular…",
+          "options": [
+            "momenta only",
+            "kinetic and potential energies",
+            "masses",
+            "charges"
+          ],
+          "answer": 1,
+          "hint": "Random energies.",
+          "explain": "KE and PE."
+        },
+        {
+          "q": "Energy to boil away 0.5 kg of water at 100 °C (L = 2.26 × 10⁶ J kg⁻¹) is…",
+          "options": [
+            "1.13 × 10⁶ J",
+            "2.26 × 10⁶ J",
+            "4.52 × 10⁶ J",
+            "1.13 × 10⁵ J"
+          ],
+          "answer": 0,
+          "hint": "mL.",
+          "explain": "1.13 × 10⁶ J."
+        },
+        {
+          "q": "Water's high specific heat capacity makes it good for…",
+          "options": [
+            "electrical wiring",
+            "lenses",
+            "magnets",
+            "cooling systems"
+          ],
+          "answer": 3,
+          "hint": "Stores heat.",
+          "explain": "Cooling systems."
+        }
+      ]
+    },
+    {
+      "code": "ideal-gases-and-kinetic-theory",
+      "title": "Ideal gases and kinetic theory",
+      "summary": "Use the gas laws, pV = nRT and the kinetic model of gases.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "An ideal gas obeys simple laws that follow from a molecular model.",
+        "sections": [
+          {
+            "heading": "Gas laws",
+            "body": [
+              "Boyle: pV constant at fixed T. Charles: V ∝ T at fixed p. Pressure law: p ∝ T at fixed V. Combined: pV = nRT = NkT, R = 8.31 J mol⁻¹ K⁻¹, k = 1.38 × 10⁻²³ J K⁻¹, N_A = 6.02 × 10²³ mol⁻¹."
+            ]
+          },
+          {
+            "heading": "Kinetic theory",
+            "body": [
+              "Assumptions: many molecules, random motion, negligible volume, elastic collisions, no intermolecular forces except in collisions. pV = ⅓Nm⟨c²⟩; mean KE of a molecule = 3/2 kT, so temperature measures average molecular KE."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A gas at 300 K and 100 kPa is heated to 600 K at constant volume. New pressure?",
+          "steps": [
+            "p ∝ T at constant V.",
+            "p = 100 × 600/300 = 200 kPa."
+          ],
+          "answer": "200 kPa"
+        },
+        "key_points": [
+          "pV = nRT with T in kelvin.",
+          "Mean KE = 3/2 kT.",
+          "Know the ideal-gas assumptions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "At constant temperature, halving volume makes pressure…",
+          "options": [
+            "stay the same",
+            "quadruple",
+            "double",
+            "halve"
+          ],
+          "answer": 2,
+          "hint": "Boyle.",
+          "explain": "Double."
+        },
+        {
+          "q": "The Boltzmann constant k equals…",
+          "options": [
+            "pV",
+            "R / N_A",
+            "R × N_A",
+            "N_A / R"
+          ],
+          "answer": 1,
+          "hint": "Per molecule.",
+          "explain": "R/N_A."
+        },
+        {
+          "q": "Average molecular KE is proportional to…",
+          "options": [
+            "absolute temperature",
+            "Celsius temperature",
+            "volume",
+            "pressure only"
+          ],
+          "answer": 0,
+          "hint": "3/2 kT.",
+          "explain": "Absolute temperature."
+        },
+        {
+          "q": "Moles in 1 m³ at 8.31 × 10⁴ Pa and 1000 K?",
+          "options": [
+            "1",
+            "100",
+            "0.1",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "n = pV/RT.",
+          "explain": "8.31e4/(8.31×1000) = 10."
+        },
+        {
+          "q": "Ideal gas collisions are assumed to be…",
+          "options": [
+            "sticky",
+            "rare",
+            "elastic",
+            "inelastic"
+          ],
+          "answer": 2,
+          "hint": "KE conserved.",
+          "explain": "Elastic."
+        }
+      ]
+    },
+    {
+      "code": "gravitational-fields-and-orbits",
+      "title": "Gravitational fields and orbits",
+      "summary": "Apply Newton's law of gravitation, field strength, potential and orbital motion.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Every mass attracts every other mass; fields describe this influence.",
+        "sections": [
+          {
+            "heading": "Field and potential",
+            "body": [
+              "F = GMm/r², G = 6.67 × 10⁻¹¹ N m² kg⁻². Field strength g = F/m = GM/r² (radial field). Potential V = −GM/r (zero at infinity); ΔW = mΔV; escape velocity v = √(2GM/r)."
+            ]
+          },
+          {
+            "heading": "Orbits",
+            "body": [
+              "For circular orbits, GMm/r² = mv²/r, giving v = √(GM/r) and Kepler's third law T² = (4π²/GM) r³. Geostationary satellites: period 24 h, above the equator, ≈ 36 000 km altitude — used for TV and communications such as Nigeria's NigComSat-1R."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does g change if you move to twice the distance from Earth's centre?",
+          "steps": [
+            "g = GM/r².",
+            "Doubling r divides g by 4."
+          ],
+          "answer": "It falls to one quarter"
+        },
+        "key_points": [
+          "Inverse-square law.",
+          "V = −GM/r, zero at infinity.",
+          "T² ∝ r³."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gravitational potential is always…",
+          "options": [
+            "positive",
+            "zero",
+            "infinite",
+            "negative"
+          ],
+          "answer": 3,
+          "hint": "Zero at infinity.",
+          "explain": "Negative."
+        },
+        {
+          "q": "A geostationary orbit has a period of…",
+          "options": [
+            "90 minutes",
+            "1 year",
+            "24 hours",
+            "12 hours"
+          ],
+          "answer": 2,
+          "hint": "Matches Earth.",
+          "explain": "24 hours."
+        },
+        {
+          "q": "If r triples, gravitational force becomes…",
+          "options": [
+            "9 times",
+            "1/9",
+            "1/3",
+            "3 times"
+          ],
+          "answer": 1,
+          "hint": "Inverse square.",
+          "explain": "1/9."
+        },
+        {
+          "q": "Kepler's third law: T² ∝…",
+          "options": [
+            "r³",
+            "r²",
+            "r",
+            "1/r"
+          ],
+          "answer": 0,
+          "hint": "Orbits.",
+          "explain": "r³."
+        },
+        {
+          "q": "Orbital speed of a satellite is independent of its…",
+          "options": [
+            "orbital radius",
+            "planet's mass",
+            "G",
+            "mass"
+          ],
+          "answer": 3,
+          "hint": "v = √(GM/r).",
+          "explain": "Mass."
+        }
+      ]
+    },
+    {
+      "code": "electric-fields",
+      "title": "Electric fields",
+      "summary": "Apply Coulomb's law, field strength, potential and motion of charges in uniform fields.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Charges create electric fields that exert forces on other charges.",
+        "sections": [
+          {
+            "heading": "Point charges",
+            "body": [
+              "Coulomb: F = kQq/r² with k = 1/4πε₀ = 8.99 × 10⁹ N m² C⁻². E = F/q = kQ/r²; potential V = kQ/r. Like charges repel; field lines go from + to −."
+            ]
+          },
+          {
+            "heading": "Uniform fields",
+            "body": [
+              "Between parallel plates E = V/d. A charge q gains energy qV; an electron accelerated through V gains eV. Charged particles follow parabolic paths across uniform fields (like projectiles). Compare with gravity: both inverse-square, but electric forces can repel."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Plates 2 cm apart have 500 V across them. Find E.",
+          "steps": [
+            "E = V/d.",
+            "= 500 / 0.02 = 25 000 V m⁻¹."
+          ],
+          "answer": "2.5 × 10⁴ V m⁻¹"
+        },
+        "key_points": [
+          "F = kQq/r².",
+          "E = V/d between plates.",
+          "Energy gained = qV."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The unit of electric field strength is…",
+          "options": [
+            "J",
+            "C",
+            "Ω",
+            "N C⁻¹ (or V m⁻¹)"
+          ],
+          "answer": 3,
+          "hint": "Force per charge.",
+          "explain": "N C⁻¹."
+        },
+        {
+          "q": "Halving separation of two charges makes force…",
+          "options": [
+            "half",
+            "unchanged",
+            "4 times bigger",
+            "twice as big"
+          ],
+          "answer": 2,
+          "hint": "Inverse square.",
+          "explain": "4 times."
+        },
+        {
+          "q": "An electron accelerated through 100 V gains…",
+          "options": [
+            "1.6 J",
+            "100 eV",
+            "1 eV",
+            "100 J"
+          ],
+          "answer": 1,
+          "hint": "qV.",
+          "explain": "100 eV."
+        },
+        {
+          "q": "Field lines point from…",
+          "options": [
+            "positive to negative",
+            "negative to positive",
+            "north to south",
+            "high to low mass"
+          ],
+          "answer": 0,
+          "hint": "Positive test charge.",
+          "explain": "Positive to negative."
+        },
+        {
+          "q": "A key difference between gravitational and electric forces is that electric forces can…",
+          "options": [
+            "act at a distance",
+            "follow an inverse-square law",
+            "act on masses",
+            "repel"
+          ],
+          "answer": 3,
+          "hint": "Like charges.",
+          "explain": "Repel."
+        }
+      ]
+    },
+    {
+      "code": "capacitors",
+      "title": "Capacitors",
+      "summary": "Analyse capacitance, energy storage and charging and discharging through resistors.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "A capacitor stores charge and energy in an electric field between plates.",
+        "sections": [
+          {
+            "heading": "Capacitance",
+            "body": [
+              "C = Q/V (farad). Parallel plates: C = ε₀ε_r A/d. Energy stored W = ½QV = ½CV² = Q²/2C (area under a Q–V graph). Series: 1/C = Σ1/Cᵢ; parallel: C = ΣCᵢ."
+            ]
+          },
+          {
+            "heading": "RC circuits",
+            "body": [
+              "Discharge: Q = Q₀e^(−t/RC); time constant τ = RC is the time to fall to 37%. Charging: Q = Q₀(1 − e^(−t/RC)). Uses: camera flashes, smoothing power supplies, timing circuits, backup power."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 100 µF capacitor is charged to 12 V. Energy stored?",
+          "steps": [
+            "W = ½CV².",
+            "= ½ × 100 × 10⁻⁶ × 144 = 7.2 × 10⁻³ J."
+          ],
+          "answer": "7.2 mJ"
+        },
+        "key_points": [
+          "C = Q/V.",
+          "W = ½CV².",
+          "τ = RC; 37% after one time constant."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two 10 µF capacitors in parallel give…",
+          "options": [
+            "10 µF",
+            "100 µF",
+            "20 µF",
+            "5 µF"
+          ],
+          "answer": 2,
+          "hint": "Add.",
+          "explain": "20 µF."
+        },
+        {
+          "q": "Two 10 µF capacitors in series give…",
+          "options": [
+            "1 µF",
+            "5 µF",
+            "20 µF",
+            "10 µF"
+          ],
+          "answer": 1,
+          "hint": "Reciprocals.",
+          "explain": "5 µF."
+        },
+        {
+          "q": "Time constant of R = 10 kΩ, C = 100 µF is…",
+          "options": [
+            "1 s",
+            "0.1 s",
+            "10 s",
+            "1000 s"
+          ],
+          "answer": 0,
+          "hint": "RC.",
+          "explain": "10⁴ × 10⁻⁴ = 1 s."
+        },
+        {
+          "q": "After one time constant of discharge, charge is about…",
+          "options": [
+            "63% of initial",
+            "50%",
+            "0%",
+            "37% of initial"
+          ],
+          "answer": 3,
+          "hint": "e⁻¹.",
+          "explain": "37%."
+        },
+        {
+          "q": "Doubling the voltage on a capacitor makes stored energy…",
+          "options": [
+            "half",
+            "unchanged",
+            "four times",
+            "twice"
+          ],
+          "answer": 2,
+          "hint": "V².",
+          "explain": "Four times."
+        }
+      ]
+    },
+    {
+      "code": "magnetic-fields-and-forces",
+      "title": "Magnetic fields and forces",
+      "summary": "Calculate forces on currents and moving charges in magnetic fields.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Magnetic fields exert forces on moving charges and current-carrying conductors.",
+        "sections": [
+          {
+            "heading": "Force on a conductor",
+            "body": [
+              "F = BIl sin θ; B is magnetic flux density in tesla (T). Direction from Fleming's left-hand rule (thumb motion, first finger field, second finger current). Basis of electric motors."
+            ]
+          },
+          {
+            "heading": "Moving charges",
+            "body": [
+              "F = Bqv perpendicular to velocity, so charged particles move in circles: r = mv/Bq. Applications: mass spectrometers, cyclotrons, the Hall effect, and Earth's field deflecting cosmic particles to form aurorae."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 0.2 m wire carries 5 A at right angles to a 0.3 T field. Force?",
+          "steps": [
+            "F = BIl.",
+            "= 0.3 × 5 × 0.2 = 0.3 N."
+          ],
+          "answer": "0.3 N"
+        },
+        "key_points": [
+          "F = BIl sin θ.",
+          "F = Bqv; circular paths.",
+          "Fleming's left-hand rule."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The unit of magnetic flux density is the…",
+          "options": [
+            "henry",
+            "farad",
+            "tesla",
+            "weber"
+          ],
+          "answer": 2,
+          "hint": "B.",
+          "explain": "Tesla."
+        },
+        {
+          "q": "A wire parallel to a field experiences…",
+          "options": [
+            "a twisting force only",
+            "no force",
+            "maximum force",
+            "a doubled force"
+          ],
+          "answer": 1,
+          "hint": "sin 0°.",
+          "explain": "No force."
+        },
+        {
+          "q": "The radius of a charged particle's path increases with…",
+          "options": [
+            "greater momentum",
+            "stronger field",
+            "greater charge",
+            "lower speed"
+          ],
+          "answer": 0,
+          "hint": "r = mv/Bq.",
+          "explain": "Greater momentum."
+        },
+        {
+          "q": "Fleming's left-hand rule is used for…",
+          "options": [
+            "generators",
+            "transformers only",
+            "capacitors",
+            "motors"
+          ],
+          "answer": 3,
+          "hint": "Motor rule.",
+          "explain": "Motors."
+        },
+        {
+          "q": "The magnetic force on a moving charge does no work because it is…",
+          "options": [
+            "zero always",
+            "constant",
+            "perpendicular to velocity",
+            "parallel to velocity"
+          ],
+          "answer": 2,
+          "hint": "Right angles.",
+          "explain": "Perpendicular."
+        }
+      ]
+    },
+    {
+      "code": "electromagnetic-induction",
+      "title": "Electromagnetic induction",
+      "summary": "Apply Faraday's and Lenz's laws to generators and transformers.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "A changing magnetic flux linkage induces an e.m.f.",
+        "sections": [
+          {
+            "heading": "Laws",
+            "body": [
+              "Flux Φ = BA cos θ (weber); flux linkage NΦ. Faraday: induced e.m.f. ε = −Δ(NΦ)/Δt. Lenz: the induced current opposes the change causing it (energy conservation). A rod moving through a field: ε = Blv."
+            ]
+          },
+          {
+            "heading": "Applications",
+            "body": [
+              "AC generators: ε = BANω sin ωt. Transformers: Vs/Vp = Ns/Np; ideal transformers VpIp = VsIs. Step-up for transmission at high voltage reduces I²R losses on the national grid; eddy currents are reduced by laminated cores."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A transformer has 200 primary and 10 secondary turns; primary is 240 V. Secondary voltage?",
+          "steps": [
+            "Vs = Vp × Ns/Np.",
+            "= 240 × 10/200 = 12 V."
+          ],
+          "answer": "12 V"
+        },
+        "key_points": [
+          "ε = −Δ(NΦ)/Δt.",
+          "Lenz: induced current opposes the change.",
+          "Transmit at high voltage to reduce losses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The unit of magnetic flux is the…",
+          "options": [
+            "volt",
+            "weber",
+            "tesla",
+            "henry"
+          ],
+          "answer": 1,
+          "hint": "Φ.",
+          "explain": "Weber."
+        },
+        {
+          "q": "Lenz's law is a consequence of conservation of…",
+          "options": [
+            "energy",
+            "charge",
+            "mass",
+            "momentum only"
+          ],
+          "answer": 0,
+          "hint": "Opposes.",
+          "explain": "Energy."
+        },
+        {
+          "q": "A step-up transformer has…",
+          "options": [
+            "fewer secondary turns",
+            "equal turns",
+            "no core",
+            "more secondary turns"
+          ],
+          "answer": 3,
+          "hint": "Increase.",
+          "explain": "More secondary turns."
+        },
+        {
+          "q": "Power is transmitted at high voltage to reduce…",
+          "options": [
+            "resistance of wires",
+            "voltage drops to zero",
+            "current and heating losses",
+            "frequency"
+          ],
+          "answer": 2,
+          "hint": "I²R.",
+          "explain": "Current and losses."
+        },
+        {
+          "q": "Transformer cores are laminated to reduce…",
+          "options": [
+            "frequency",
+            "eddy currents",
+            "flux linkage",
+            "turns"
+          ],
+          "answer": 1,
+          "hint": "Insulated layers.",
+          "explain": "Eddy currents."
+        }
+      ]
+    },
+    {
+      "code": "alternating-current",
+      "title": "Alternating current",
+      "summary": "Use peak, peak-to-peak and r.m.s. values and interpret oscilloscope traces.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Mains electricity is alternating current whose direction reverses periodically.",
+        "sections": [
+          {
+            "heading": "Values",
+            "body": [
+              "V_rms = V₀/√2 and I_rms = I₀/√2 for sinusoidal AC; mean power = I_rms V_rms. Nigeria's mains supply is 230 V r.m.s. at 50 Hz (peak ≈ 325 V)."
+            ]
+          },
+          {
+            "heading": "Oscilloscopes and rectification",
+            "body": [
+              "Read timebase (s/div) for period and Y-gain (V/div) for peak voltage. Diodes rectify AC to DC (half-wave, full-wave bridge); a capacitor smooths the output in phone chargers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A peak voltage is 340 V. Find the r.m.s. value.",
+          "steps": [
+            "V_rms = V₀/√2.",
+            "= 340/1.414 ≈ 240 V."
+          ],
+          "answer": "≈ 240 V"
+        },
+        "key_points": [
+          "r.m.s. = peak/√2.",
+          "Use timebase and Y-gain.",
+          "Rectify with diodes, smooth with capacitors."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Frequency of Nigerian mains is…",
+          "options": [
+            "60 Hz",
+            "230 Hz",
+            "100 Hz",
+            "50 Hz"
+          ],
+          "answer": 3,
+          "hint": "Mains.",
+          "explain": "50 Hz."
+        },
+        {
+          "q": "A wave occupies 4 divisions at 5 ms/div. Its frequency is…",
+          "options": [
+            "200 Hz",
+            "5 Hz",
+            "50 Hz",
+            "20 Hz"
+          ],
+          "answer": 2,
+          "hint": "T = 20 ms.",
+          "explain": "50 Hz."
+        },
+        {
+          "q": "The r.m.s. value equals the steady DC that gives the same…",
+          "options": [
+            "charge",
+            "heating power",
+            "peak",
+            "frequency"
+          ],
+          "answer": 1,
+          "hint": "Equivalent.",
+          "explain": "Power."
+        },
+        {
+          "q": "Converting AC to DC is called…",
+          "options": [
+            "rectification",
+            "induction",
+            "amplification",
+            "modulation"
+          ],
+          "answer": 0,
+          "hint": "Diodes.",
+          "explain": "Rectification."
+        },
+        {
+          "q": "Peak-to-peak voltage of a 10 V peak wave is…",
+          "options": [
+            "10 V",
+            "7.07 V",
+            "14.1 V",
+            "20 V"
+          ],
+          "answer": 3,
+          "hint": "Double.",
+          "explain": "20 V."
+        }
+      ]
+    },
+    {
+      "code": "the-photoelectric-effect-and-photons",
+      "title": "The photoelectric effect and photons",
+      "summary": "Explain photon energy, work function and the photoelectric equation.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Light can behave as particles called photons.",
+        "sections": [
+          {
+            "heading": "Photons",
+            "body": [
+              "E = hf = hc/λ, with h = 6.63 × 10⁻³⁴ J s. The electronvolt: 1 eV = 1.6 × 10⁻¹⁹ J."
+            ]
+          },
+          {
+            "heading": "Photoelectric effect",
+            "body": [
+              "Electrons are emitted only if f is above the threshold frequency f₀ = φ/h, regardless of intensity. Einstein: hf = φ + KE_max. Intensity affects the number of electrons, not their energy — evidence wave theory could not explain. Solar cells rely on photon absorption."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Light of energy 4.0 eV hits a metal with work function 2.5 eV. Maximum KE of electrons?",
+          "steps": [
+            "KE_max = hf − φ.",
+            "= 4.0 − 2.5 = 1.5 eV."
+          ],
+          "answer": "1.5 eV"
+        },
+        "key_points": [
+          "E = hf.",
+          "hf = φ + KE_max.",
+          "Below threshold, no emission at any intensity."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Increasing light intensity above threshold increases…",
+          "options": [
+            "the number of electrons emitted",
+            "their maximum KE",
+            "the work function",
+            "the threshold frequency"
+          ],
+          "answer": 0,
+          "hint": "More photons.",
+          "explain": "Number of electrons."
+        },
+        {
+          "q": "1 eV equals…",
+          "options": [
+            "6.63 × 10⁻³⁴ J",
+            "1 J",
+            "9.1 × 10⁻³¹ J",
+            "1.6 × 10⁻¹⁹ J"
+          ],
+          "answer": 3,
+          "hint": "Electron charge.",
+          "explain": "1.6 × 10⁻¹⁹ J."
+        },
+        {
+          "q": "Higher-frequency photons have…",
+          "options": [
+            "the same energy",
+            "no momentum",
+            "more energy",
+            "less energy"
+          ],
+          "answer": 2,
+          "hint": "E = hf.",
+          "explain": "More energy."
+        },
+        {
+          "q": "The minimum energy to free an electron from a surface is the…",
+          "options": [
+            "ionisation energy of nucleus",
+            "work function",
+            "threshold wavelength",
+            "stopping potential"
+          ],
+          "answer": 1,
+          "hint": "φ.",
+          "explain": "Work function."
+        },
+        {
+          "q": "The photoelectric effect is evidence that light…",
+          "options": [
+            "has particle properties",
+            "is only a wave",
+            "has mass",
+            "travels slowly"
+          ],
+          "answer": 0,
+          "hint": "Photons.",
+          "explain": "Particle properties."
+        }
+      ]
+    },
+    {
+      "code": "energy-levels-and-wave-particle-duality",
+      "title": "Energy levels and wave–particle duality",
+      "summary": "Explain atomic spectra, energy levels and de Broglie wavelength.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Electrons in atoms occupy discrete energy levels; particles also show wave behaviour.",
+        "sections": [
+          {
+            "heading": "Energy levels and spectra",
+            "body": [
+              "Electrons move between levels by absorbing or emitting photons: hf = E₁ − E₂. Emission spectra show bright lines; absorption spectra show dark lines. Ionisation removes an electron completely. Fluorescent tubes use excitation of mercury vapour."
+            ]
+          },
+          {
+            "heading": "Wave–particle duality",
+            "body": [
+              "De Broglie: λ = h/p = h/mv. Electron diffraction through graphite shows wave behaviour of electrons. Electron microscopes use short electron wavelengths for high resolution."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An electron drops from −3.4 eV to −13.6 eV. Photon energy?",
+          "steps": [
+            "ΔE = −3.4 − (−13.6).",
+            "= 10.2 eV."
+          ],
+          "answer": "10.2 eV"
+        },
+        "key_points": [
+          "Line spectra prove discrete levels.",
+          "λ = h/mv.",
+          "Electron diffraction shows waves."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Dark lines in a continuous spectrum form an…",
+          "options": [
+            "emission spectrum",
+            "X-ray",
+            "interference pattern",
+            "absorption spectrum"
+          ],
+          "answer": 3,
+          "hint": "Absorbed.",
+          "explain": "Absorption spectrum."
+        },
+        {
+          "q": "De Broglie wavelength decreases when momentum…",
+          "options": [
+            "is zero",
+            "stays the same",
+            "increases",
+            "decreases"
+          ],
+          "answer": 2,
+          "hint": "λ = h/p.",
+          "explain": "Increases."
+        },
+        {
+          "q": "Evidence that electrons behave as waves is…",
+          "options": [
+            "Ohm's law",
+            "electron diffraction",
+            "the photoelectric effect",
+            "β decay"
+          ],
+          "answer": 1,
+          "hint": "Graphite.",
+          "explain": "Electron diffraction."
+        },
+        {
+          "q": "Energy levels in atoms are…",
+          "options": [
+            "discrete",
+            "continuous",
+            "positive",
+            "random"
+          ],
+          "answer": 0,
+          "hint": "Quantised.",
+          "explain": "Discrete."
+        },
+        {
+          "q": "A bigger energy-level gap gives emitted light of…",
+          "options": [
+            "lower frequency",
+            "longer wavelength",
+            "the same colour",
+            "higher frequency"
+          ],
+          "answer": 3,
+          "hint": "hf = ΔE.",
+          "explain": "Higher frequency."
+        }
+      ]
+    },
+    {
+      "code": "radioactive-decay",
+      "title": "Radioactive decay",
+      "summary": "Model decay with half-life, the decay constant and exponential equations.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Radioactive decay is random and spontaneous, but predictable for large numbers.",
+        "sections": [
+          {
+            "heading": "Radiation",
+            "body": [
+              "Alpha (helium nucleus, strongly ionising, stopped by paper), beta-minus (electron; neutron → proton), gamma (EM wave, weakly ionising, reduced by lead). Background radiation from rocks, radon, cosmic rays and medical uses; correct counts by subtracting it."
+            ]
+          },
+          {
+            "heading": "Decay law",
+            "body": [
+              "Activity A = λN (becquerel). N = N₀e^(−λt); half-life t½ = ln 2/λ. Uses: carbon-14 dating, cobalt-60 radiotherapy, technetium-99m tracers, smoke detectors (americium-241), thickness gauging."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A sample of 800 Bq has a half-life of 2 hours. Activity after 6 hours?",
+          "steps": [
+            "6 h = 3 half-lives.",
+            "800 → 400 → 200 → 100."
+          ],
+          "answer": "100 Bq"
+        },
+        "key_points": [
+          "A = λN.",
+          "t½ = ln 2/λ.",
+          "Correct for background."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Alpha radiation is stopped by…",
+          "options": [
+            "nothing",
+            "paper",
+            "aluminium only",
+            "thick lead only"
+          ],
+          "answer": 1,
+          "hint": "Strongly ionising.",
+          "explain": "Paper."
+        },
+        {
+          "q": "The unit of activity is the…",
+          "options": [
+            "becquerel",
+            "sievert",
+            "gray",
+            "curie only"
+          ],
+          "answer": 0,
+          "hint": "Decays per second.",
+          "explain": "Becquerel."
+        },
+        {
+          "q": "After 4 half-lives the fraction remaining is…",
+          "options": [
+            "1/4",
+            "1/8",
+            "1/32",
+            "1/16"
+          ],
+          "answer": 3,
+          "hint": "(½)⁴.",
+          "explain": "1/16."
+        },
+        {
+          "q": "In beta-minus decay a neutron becomes…",
+          "options": [
+            "a photon",
+            "a neutrino only",
+            "a proton",
+            "an alpha particle"
+          ],
+          "answer": 2,
+          "hint": "Atomic number up.",
+          "explain": "A proton."
+        },
+        {
+          "q": "A medical tracer should have a…",
+          "options": [
+            "no radiation",
+            "short half-life and emit gamma",
+            "long half-life and emit alpha",
+            "half-life of years"
+          ],
+          "answer": 1,
+          "hint": "Safe, detectable.",
+          "explain": "Short half-life, gamma."
+        }
+      ]
+    },
+    {
+      "code": "nuclear-energy-fission-and-fusion",
+      "title": "Nuclear energy: fission and fusion",
+      "summary": "Use mass defect, binding energy and E = mc² to explain nuclear power.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Nuclear reactions release energy because the products are more tightly bound.",
+        "sections": [
+          {
+            "heading": "Binding energy",
+            "body": [
+              "Mass defect Δm = mass of separate nucleons − mass of nucleus; binding energy E = Δmc² (1 u ≈ 931.5 MeV). Binding energy per nucleon peaks near iron-56."
+            ]
+          },
+          {
+            "heading": "Fission and fusion",
+            "body": [
+              "Fission: heavy nuclei (U-235) split after absorbing a neutron, releasing neutrons for a chain reaction; reactors use moderators, control rods and coolants. Fusion: light nuclei (hydrogen isotopes) join in stars; requires very high temperatures. Issues: radioactive waste, safety, energy policy."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A reaction loses 0.2 u of mass. Energy released in MeV?",
+          "steps": [
+            "1 u ≈ 931.5 MeV.",
+            "0.2 × 931.5 ≈ 186 MeV."
+          ],
+          "answer": "≈ 186 MeV"
+        },
+        "key_points": [
+          "E = Δmc².",
+          "Iron-56 is most stable.",
+          "Fission splits; fusion joins."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Control rods in a reactor work by…",
+          "options": [
+            "producing fuel",
+            "absorbing neutrons",
+            "speeding neutrons up",
+            "cooling the core"
+          ],
+          "answer": 1,
+          "hint": "Boron/cadmium.",
+          "explain": "Absorbing neutrons."
+        },
+        {
+          "q": "The Sun's energy comes from…",
+          "options": [
+            "fusion",
+            "fission",
+            "combustion",
+            "chemical reactions"
+          ],
+          "answer": 0,
+          "hint": "Hydrogen.",
+          "explain": "Fusion."
+        },
+        {
+          "q": "A moderator's role is to…",
+          "options": [
+            "absorb all neutrons",
+            "shield gamma rays",
+            "store waste",
+            "slow neutrons"
+          ],
+          "answer": 3,
+          "hint": "Thermal neutrons.",
+          "explain": "Slow neutrons."
+        },
+        {
+          "q": "The most stable nucleus per nucleon is near…",
+          "options": [
+            "hydrogen-1",
+            "helium-3",
+            "iron-56",
+            "uranium-235"
+          ],
+          "answer": 2,
+          "hint": "Peak.",
+          "explain": "Iron-56."
+        },
+        {
+          "q": "Fusion needs very high temperatures to overcome…",
+          "options": [
+            "friction",
+            "electrostatic repulsion",
+            "gravity",
+            "magnetism"
+          ],
+          "answer": 1,
+          "hint": "Positive nuclei.",
+          "explain": "Electrostatic repulsion."
+        }
+      ]
+    },
+    {
+      "code": "astrophysics-and-cosmology",
+      "title": "Astrophysics and cosmology",
+      "summary": "Describe stellar evolution, the Doppler effect, Hubble's law and the Big Bang.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Physics explains the life cycle of stars and the history of the universe.",
+        "sections": [
+          {
+            "heading": "Stars",
+            "body": [
+              "Stars form from collapsing nebulae; main sequence stars fuse hydrogen. Low-mass stars → red giant → white dwarf; massive stars → red supergiant → supernova → neutron star or black hole. Wien's law λ_max T = 2.9 × 10⁻³ m K; Stefan: L = 4πr²σT⁴."
+            ]
+          },
+          {
+            "heading": "Universe",
+            "body": [
+              "Red shift z ≈ v/c shows galaxies receding. Hubble: v = H₀d. Evidence for the Big Bang: Hubble expansion, cosmic microwave background radiation, abundance of light elements. Distances in light-years and parsecs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A star's peak wavelength is 500 nm. Its surface temperature?",
+          "steps": [
+            "T = 2.9 × 10⁻³ / λ_max.",
+            "= 2.9 × 10⁻³ / 5 × 10⁻⁷ = 5800 K."
+          ],
+          "answer": "≈ 5800 K"
+        },
+        "key_points": [
+          "Life cycle depends on mass.",
+          "v = H₀d.",
+          "CMB supports the Big Bang."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Galaxies' light being shifted to longer wavelengths is…",
+          "options": [
+            "refraction",
+            "dispersion",
+            "red shift",
+            "blue shift"
+          ],
+          "answer": 2,
+          "hint": "Receding.",
+          "explain": "Red shift."
+        },
+        {
+          "q": "A massive star may end as a…",
+          "options": [
+            "comet",
+            "black hole",
+            "white dwarf only",
+            "planet"
+          ],
+          "answer": 1,
+          "hint": "Supernova.",
+          "explain": "Black hole."
+        },
+        {
+          "q": "Hotter stars have a peak wavelength that is…",
+          "options": [
+            "shorter",
+            "longer",
+            "the same",
+            "infinite"
+          ],
+          "answer": 0,
+          "hint": "Wien.",
+          "explain": "Shorter."
+        },
+        {
+          "q": "Leftover radiation from the early universe is the…",
+          "options": [
+            "solar wind",
+            "gamma burst",
+            "aurora",
+            "cosmic microwave background"
+          ],
+          "answer": 3,
+          "hint": "CMB.",
+          "explain": "Cosmic microwave background."
+        },
+        {
+          "q": "A light-year is a unit of…",
+          "options": [
+            "brightness",
+            "mass",
+            "distance",
+            "time"
+          ],
+          "answer": 2,
+          "hint": "Light travels.",
+          "explain": "Distance."
+        }
+      ]
+    },
+    {
+      "code": "medical-physics",
+      "title": "Medical physics",
+      "summary": "Explain X-ray imaging, ultrasound, CT, MRI-style imaging and radiation safety.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Physics provides the tools hospitals use to see inside the body.",
+        "sections": [
+          {
+            "heading": "Imaging",
+            "body": [
+              "X-rays: attenuation I = I₀e^(−μx); bones absorb more than tissue; contrast media improve images. CT scans build 3D images from many X-ray slices. Ultrasound (>20 kHz) reflects at boundaries — acoustic impedance Z = ρc; gel removes air gaps; used safely in pregnancy."
+            ]
+          },
+          {
+            "heading": "Nuclear medicine and safety",
+            "body": [
+              "PET scans detect gamma photons from positron annihilation; tracers like technetium-99m. Radiation dose in sieverts; ALARA principle — as low as reasonably achievable: time, distance, shielding. Radiographers wear dosimeters."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is gel used between an ultrasound probe and skin?",
+          "steps": [
+            "Air and skin have very different acoustic impedances.",
+            "Gel avoids air gaps so most ultrasound enters the body."
+          ],
+          "answer": "To prevent reflection at an air gap so ultrasound enters the body"
+        },
+        "key_points": [
+          "X-ray attenuation depends on tissue.",
+          "Ultrasound uses reflection at boundaries.",
+          "ALARA for radiation safety."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Ultrasound has frequencies above…",
+          "options": [
+            "20 Hz",
+            "2 Hz",
+            "20 MHz only",
+            "20 kHz"
+          ],
+          "answer": 3,
+          "hint": "Hearing limit.",
+          "explain": "20 kHz."
+        },
+        {
+          "q": "Ultrasound is preferred over X-rays for scanning fetuses because it is…",
+          "options": [
+            "more detailed for bones",
+            "radioactive",
+            "non-ionising",
+            "cheaper always"
+          ],
+          "answer": 2,
+          "hint": "Safety.",
+          "explain": "Non-ionising."
+        },
+        {
+          "q": "The unit of radiation dose equivalent is the…",
+          "options": [
+            "tesla",
+            "sievert",
+            "becquerel",
+            "hertz"
+          ],
+          "answer": 1,
+          "hint": "Biological effect.",
+          "explain": "Sievert."
+        },
+        {
+          "q": "Bones show clearly on X-rays because they…",
+          "options": [
+            "absorb more X-rays",
+            "reflect sound",
+            "emit light",
+            "are transparent"
+          ],
+          "answer": 0,
+          "hint": "Attenuation.",
+          "explain": "Absorb more X-rays."
+        },
+        {
+          "q": "ALARA stands for…",
+          "options": [
+            "always lower all radiation always",
+            "atomic level alpha radiation",
+            "average limit annual radiation",
+            "as low as reasonably achievable"
+          ],
+          "answer": 3,
+          "hint": "Safety principle.",
+          "explain": "As low as reasonably achievable."
+        }
+      ]
     }
   ]
 }

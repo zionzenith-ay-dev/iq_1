@@ -517,6 +517,1868 @@
           "explain": "O against E."
         }
       ]
+    },
+    {
+      "code": "proof-by-induction",
+      "title": "Proof by induction",
+      "summary": "Prove results about sums, divisibility, matrices and sequences by mathematical induction.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Induction proves a statement for all positive integers like toppling dominoes.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "Basis: show true for n = 1. Assumption: assume true for n = k. Inductive step: prove true for n = k + 1 using the assumption. Conclusion: \"true for n = 1, and if true for k then true for k + 1, so true for all n ∈ ℤ⁺.\""
+            ]
+          },
+          {
+            "heading": "Types",
+            "body": [
+              "Series: Σr = n(n+1)/2. Divisibility: 6ⁿ − 1 divisible by 5. Matrix powers: [[1,1],[0,1]]ⁿ = [[1,n],[0,1]]. Recurrence relations and inequalities."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Prove 4ⁿ − 1 is divisible by 3 (inductive step only).",
+          "steps": [
+            "Assume 4ᵏ − 1 = 3m.",
+            "4ᵏ⁺¹ − 1 = 4(4ᵏ) − 1 = 4(3m + 1) − 1 = 12m + 3 = 3(4m + 1)."
+          ],
+          "answer": "Divisible by 3, so true for k + 1"
+        },
+        "key_points": [
+          "Basis, assumption, step, conclusion.",
+          "Use the assumption explicitly.",
+          "Write the full conclusion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The first step of induction is the…",
+          "options": [
+            "assumption",
+            "counter-example",
+            "basis case",
+            "conclusion"
+          ],
+          "answer": 2,
+          "hint": "Start.",
+          "explain": "Basis."
+        },
+        {
+          "q": "Σ r from 1 to n equals…",
+          "options": [
+            "2n",
+            "n(n+1)/2",
+            "n²",
+            "n(n−1)/2"
+          ],
+          "answer": 1,
+          "hint": "Triangular.",
+          "explain": "n(n+1)/2."
+        },
+        {
+          "q": "In the inductive step you prove the case…",
+          "options": [
+            "n = k + 1",
+            "n = k − 1",
+            "n = 0",
+            "n = 2k"
+          ],
+          "answer": 0,
+          "hint": "Next.",
+          "explain": "k + 1."
+        },
+        {
+          "q": "Σ r² from 1 to n equals…",
+          "options": [
+            "n²(n+1)²/4",
+            "n(n+1)/2",
+            "n³",
+            "n(n+1)(2n+1)/6"
+          ],
+          "answer": 3,
+          "hint": "Squares.",
+          "explain": "n(n+1)(2n+1)/6."
+        },
+        {
+          "q": "Induction proves statements for…",
+          "options": [
+            "one case",
+            "negative numbers only",
+            "all positive integers",
+            "all real numbers"
+          ],
+          "answer": 2,
+          "hint": "Dominoes.",
+          "explain": "All positive integers."
+        }
+      ]
+    },
+    {
+      "code": "roots-of-polynomials",
+      "title": "Roots of polynomials",
+      "summary": "Use relationships between roots and coefficients and transform equations.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The coefficients of a polynomial encode sums and products of its roots.",
+        "sections": [
+          {
+            "heading": "Relationships",
+            "body": [
+              "Quadratic ax² + bx + c: α + β = −b/a, αβ = c/a. Cubic: Σα = −b/a, Σαβ = c/a, αβγ = −d/a. Quartic similarly. α² + β² = (α + β)² − 2αβ."
+            ]
+          },
+          {
+            "heading": "Transformations",
+            "body": [
+              "Find equations whose roots are 2α, α + 1 or α² by substitution (e.g. for roots 2α, replace x with x/2). Complex roots of real polynomials occur in conjugate pairs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If α, β are roots of x² − 5x + 3 = 0, find α² + β².",
+          "steps": [
+            "α + β = 5, αβ = 3.",
+            "25 − 6 = 19."
+          ],
+          "answer": "19"
+        },
+        "key_points": [
+          "Sum = −b/a.",
+          "Product = c/a (quadratic).",
+          "Substitute for transformed roots."
+        ]
+      },
+      "practice": [
+        {
+          "q": "For 2x² + 6x − 4 = 0, α + β =",
+          "options": [
+            "−3",
+            "3",
+            "−2",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "−b/a.",
+          "explain": "−3."
+        },
+        {
+          "q": "For x³ − 2x² + 4x − 8 = 0, αβγ =",
+          "options": [
+            "−8",
+            "2",
+            "4",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "−d/a.",
+          "explain": "8."
+        },
+        {
+          "q": "If 2 + 3i is a root of a real cubic, so is…",
+          "options": [
+            "3 + 2i",
+            "−2 − 3i",
+            "2 − 3i",
+            "−2 + 3i"
+          ],
+          "answer": 2,
+          "hint": "Conjugate.",
+          "explain": "2 − 3i."
+        },
+        {
+          "q": "1/α + 1/β =",
+          "options": [
+            "1/αβ",
+            "(α + β)/αβ",
+            "αβ/(α + β)",
+            "α + β"
+          ],
+          "answer": 1,
+          "hint": "Common denominator.",
+          "explain": "(α+β)/αβ."
+        },
+        {
+          "q": "To find an equation with roots 3α, substitute x with…",
+          "options": [
+            "x/3",
+            "3x",
+            "x + 3",
+            "x − 3"
+          ],
+          "answer": 0,
+          "hint": "Inverse.",
+          "explain": "x/3."
+        }
+      ]
+    },
+    {
+      "code": "argand-diagrams-and-loci",
+      "title": "Argand diagrams and loci",
+      "summary": "Represent complex numbers geometrically, use modulus–argument form and sketch loci.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Complex numbers can be shown as points or vectors on an Argand diagram.",
+        "sections": [
+          {
+            "heading": "Modulus–argument",
+            "body": [
+              "z = x + iy = r(cos θ + i sin θ) = re^(iθ), r = |z|, θ = arg z (−π < θ ≤ π). |z₁z₂| = |z₁||z₂|; arg(z₁z₂) = arg z₁ + arg z₂."
+            ]
+          },
+          {
+            "heading": "Loci",
+            "body": [
+              "|z − a| = r: circle centre a. |z − a| = |z − b|: perpendicular bisector. arg(z − a) = θ: half-line from a. Shade regions defined by inequalities."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the modulus and argument of 1 + i√3.",
+          "steps": [
+            "r = √(1 + 3) = 2.",
+            "θ = arctan √3 = π/3."
+          ],
+          "answer": "|z| = 2, arg z = π/3"
+        },
+        "key_points": [
+          "|z| is distance from origin.",
+          "Multiply: moduli multiply, arguments add.",
+          "Know the three standard loci."
+        ]
+      },
+      "practice": [
+        {
+          "q": "|3 + 4i| =",
+          "options": [
+            "5",
+            "7",
+            "25",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "Pythagoras.",
+          "explain": "5."
+        },
+        {
+          "q": "arg(i) =",
+          "options": [
+            "0",
+            "π",
+            "−π/2",
+            "π/2"
+          ],
+          "answer": 3,
+          "hint": "Imaginary axis.",
+          "explain": "π/2."
+        },
+        {
+          "q": "|z − 2| = 3 is a circle with centre…",
+          "options": [
+            "3",
+            "0",
+            "2",
+            "−2"
+          ],
+          "answer": 2,
+          "hint": "Shift.",
+          "explain": "2 (i.e. (2, 0))."
+        },
+        {
+          "q": "|z − 1| = |z + 1| is the…",
+          "options": [
+            "line y = x",
+            "imaginary axis",
+            "real axis",
+            "unit circle"
+          ],
+          "answer": 1,
+          "hint": "Equidistant from ±1.",
+          "explain": "Imaginary axis."
+        },
+        {
+          "q": "Multiplying by i rotates a point by…",
+          "options": [
+            "90° anticlockwise",
+            "90° clockwise",
+            "180°",
+            "45°"
+          ],
+          "answer": 0,
+          "hint": "arg i.",
+          "explain": "90° anticlockwise."
+        }
+      ]
+    },
+    {
+      "code": "de-moivres-theorem",
+      "title": "De Moivre's theorem",
+      "summary": "Use de Moivre's theorem for powers, roots of unity and trigonometric identities.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "De Moivre's theorem connects complex powers with trigonometry.",
+        "sections": [
+          {
+            "heading": "Theorem",
+            "body": [
+              "(cos θ + i sin θ)ⁿ = cos nθ + i sin nθ. Use to find powers like (1 + i)⁸ and to express cos 3θ in terms of cos θ by expanding binomially."
+            ]
+          },
+          {
+            "heading": "Roots",
+            "body": [
+              "nth roots of z: r^(1/n) e^(i(θ + 2πk)/n), k = 0 … n − 1, equally spaced on a circle. Roots of unity sum to zero. Use z + 1/z = 2 cos θ to write powers of cos θ in multiple angles."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find (1 + i)⁸.",
+          "steps": [
+            "1 + i = √2 e^(iπ/4).",
+            "(√2)⁸ e^(i2π) = 16."
+          ],
+          "answer": "16"
+        },
+        "key_points": [
+          "(cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.",
+          "n roots, equally spaced.",
+          "z + 1/z = 2 cos θ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The cube roots of unity sum to…",
+          "options": [
+            "3",
+            "i",
+            "0",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Symmetry.",
+          "explain": "0."
+        },
+        {
+          "q": "How many 5th roots does a non-zero complex number have?",
+          "options": [
+            "10",
+            "5",
+            "1",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "n roots.",
+          "explain": "5."
+        },
+        {
+          "q": "(cos θ + i sin θ)³ =",
+          "options": [
+            "cos 3θ + i sin 3θ",
+            "3 cos θ + 3i sin θ",
+            "cos³θ",
+            "sin 3θ"
+          ],
+          "answer": 0,
+          "hint": "Theorem.",
+          "explain": "cos 3θ + i sin 3θ."
+        },
+        {
+          "q": "e^(iπ) =",
+          "options": [
+            "1",
+            "i",
+            "0",
+            "−1"
+          ],
+          "answer": 3,
+          "hint": "Euler.",
+          "explain": "−1."
+        },
+        {
+          "q": "The nth roots of unity lie on…",
+          "options": [
+            "a parabola",
+            "the line y = x",
+            "the unit circle",
+            "the real axis"
+          ],
+          "answer": 2,
+          "hint": "Modulus 1.",
+          "explain": "Unit circle."
+        }
+      ]
+    },
+    {
+      "code": "matrix-transformations",
+      "title": "Matrix transformations",
+      "summary": "Represent and combine linear transformations in 2D and 3D using matrices.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Matrices transform points and shapes.",
+        "sections": [
+          {
+            "heading": "Standard matrices",
+            "body": [
+              "Rotation by θ anticlockwise: [[cos θ, −sin θ],[sin θ, cos θ]]. Reflection in y = x: [[0,1],[1,0]]. Enlargement scale k: kI. Stretches and shears. Find a matrix by where it sends (1, 0) and (0, 1) — the columns."
+            ]
+          },
+          {
+            "heading": "Combining and invariants",
+            "body": [
+              "BA means apply A then B. Determinant gives area scale factor (sign shows orientation). Invariant points (Mx = x) and invariant lines. 3D rotations about axes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which transformation does [[0, −1],[1, 0]] represent?",
+          "steps": [
+            "(1,0) → (0,1) and (0,1) → (−1,0).",
+            "That is a 90° anticlockwise rotation."
+          ],
+          "answer": "Rotation 90° anticlockwise about O"
+        },
+        "key_points": [
+          "Columns are images of unit vectors.",
+          "BA: A first.",
+          "det = area scale factor."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An enlargement scale factor 3 has determinant…",
+          "options": [
+            "6",
+            "27",
+            "9",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Area.",
+          "explain": "9."
+        },
+        {
+          "q": "Reflection in the x-axis has matrix…",
+          "options": [
+            "[[1,0],[0,1]]",
+            "[[1,0],[0,−1]]",
+            "[[−1,0],[0,1]]",
+            "[[0,1],[1,0]]"
+          ],
+          "answer": 1,
+          "hint": "y flips.",
+          "explain": "[[1,0],[0,−1]]."
+        },
+        {
+          "q": "A negative determinant indicates…",
+          "options": [
+            "a reflection (orientation reversed)",
+            "a rotation",
+            "no change",
+            "zero area"
+          ],
+          "answer": 0,
+          "hint": "Orientation.",
+          "explain": "Reflection."
+        },
+        {
+          "q": "To apply A then B, use…",
+          "options": [
+            "AB",
+            "A + B",
+            "A⁻¹B",
+            "BA"
+          ],
+          "answer": 3,
+          "hint": "Right to left.",
+          "explain": "BA."
+        },
+        {
+          "q": "A point that maps to itself is…",
+          "options": [
+            "transposed",
+            "inverse",
+            "invariant",
+            "singular"
+          ],
+          "answer": 2,
+          "hint": "Unchanged.",
+          "explain": "Invariant."
+        }
+      ]
+    },
+    {
+      "code": "determinants-inverses-and-linear-systems",
+      "title": "Determinants, inverses and linear systems",
+      "summary": "Find 3×3 determinants and inverses and interpret systems of three equations geometrically.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Matrices solve simultaneous equations efficiently.",
+        "sections": [
+          {
+            "heading": "Determinants and inverses",
+            "body": [
+              "2×2: det [[a,b],[c,d]] = ad − bc; inverse (1/det)[[d,−b],[−c,a]]. 3×3: expand by cofactors; inverse = adjugate / det. Singular if det = 0. (AB)⁻¹ = B⁻¹A⁻¹."
+            ]
+          },
+          {
+            "heading": "Linear systems",
+            "body": [
+              "Mx = c ⇒ x = M⁻¹c when det M ≠ 0 (planes meet at a point). If det = 0: planes form a sheaf, a prism or are inconsistent/parallel. Applications: mixing problems, network flows, economics."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find det [[2, 3],[1, 4]].",
+          "steps": [
+            "ad − bc.",
+            "8 − 3 = 5."
+          ],
+          "answer": "5"
+        },
+        "key_points": [
+          "det = 0 ⇒ singular.",
+          "(AB)⁻¹ = B⁻¹A⁻¹.",
+          "Interpret planes geometrically."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Inverse of [[2,0],[0,4]] is…",
+          "options": [
+            "[[½,0],[0,¼]]",
+            "[[2,0],[0,4]]",
+            "[[4,0],[0,2]]",
+            "[[−2,0],[0,−4]]"
+          ],
+          "answer": 0,
+          "hint": "Diagonal.",
+          "explain": "[[½,0],[0,¼]]."
+        },
+        {
+          "q": "A singular matrix has…",
+          "options": [
+            "determinant 1",
+            "an inverse",
+            "only zeros",
+            "determinant 0"
+          ],
+          "answer": 3,
+          "hint": "Not invertible.",
+          "explain": "Determinant 0."
+        },
+        {
+          "q": "(AB)⁻¹ =",
+          "options": [
+            "AB",
+            "BA",
+            "B⁻¹A⁻¹",
+            "A⁻¹B⁻¹"
+          ],
+          "answer": 2,
+          "hint": "Reverse order.",
+          "explain": "B⁻¹A⁻¹."
+        },
+        {
+          "q": "Three planes meeting at a single point means det M is…",
+          "options": [
+            "one",
+            "non-zero",
+            "zero",
+            "negative only"
+          ],
+          "answer": 1,
+          "hint": "Unique solution.",
+          "explain": "Non-zero."
+        },
+        {
+          "q": "det [[1,2],[3,6]] =",
+          "options": [
+            "0",
+            "12",
+            "6",
+            "−6"
+          ],
+          "answer": 0,
+          "hint": "6 − 6.",
+          "explain": "0."
+        }
+      ]
+    },
+    {
+      "code": "series-and-the-method-of-differences",
+      "title": "Series and the method of differences",
+      "summary": "Sum series using standard results and the method of differences.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Many series can be summed exactly by spotting cancellation.",
+        "sections": [
+          {
+            "heading": "Standard sums",
+            "body": [
+              "Σr = n(n+1)/2; Σr² = n(n+1)(2n+1)/6; Σr³ = n²(n+1)²/4. Split Σ(r² + 3r) into standard sums. Sums from r = k to n: Σ₁ⁿ − Σ₁ᵏ⁻¹."
+            ]
+          },
+          {
+            "heading": "Method of differences",
+            "body": [
+              "If uᵣ = f(r) − f(r + 1), the sum telescopes: Σuᵣ = f(1) − f(n + 1). Use partial fractions: 1/(r(r + 1)) = 1/r − 1/(r + 1), so Σ = 1 − 1/(n + 1). Limit as n → ∞ for convergent series."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find Σ 1/(r(r+1)) from r = 1 to ∞.",
+          "steps": [
+            "Telescoping: 1 − 1/(n + 1).",
+            "As n → ∞, → 1."
+          ],
+          "answer": "1"
+        },
+        "key_points": [
+          "Know Σr, Σr², Σr³.",
+          "Partial fractions then telescope.",
+          "Take limits for infinite sums."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Σ r³ from 1 to 3 is…",
+          "options": [
+            "36",
+            "14",
+            "27",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "1 + 8 + 27.",
+          "explain": "36."
+        },
+        {
+          "q": "1/(r(r+1)) =",
+          "options": [
+            "1/r + 1/(r+1)",
+            "r − (r+1)",
+            "1/(2r)",
+            "1/r − 1/(r+1)"
+          ],
+          "answer": 3,
+          "hint": "Partial fractions.",
+          "explain": "1/r − 1/(r+1)."
+        },
+        {
+          "q": "In the method of differences most terms…",
+          "options": [
+            "are squared",
+            "become negative",
+            "cancel",
+            "double"
+          ],
+          "answer": 2,
+          "hint": "Telescoping.",
+          "explain": "Cancel."
+        },
+        {
+          "q": "Σ r from 11 to 20 equals…",
+          "options": [
+            "100",
+            "155",
+            "210",
+            "55"
+          ],
+          "answer": 1,
+          "hint": "210 − 55.",
+          "explain": "155."
+        },
+        {
+          "q": "Σ r³ equals the square of…",
+          "options": [
+            "Σ r",
+            "Σ r²",
+            "n",
+            "n³"
+          ],
+          "answer": 0,
+          "hint": "Nicomachus.",
+          "explain": "Σ r."
+        }
+      ]
+    },
+    {
+      "code": "maclaurin-series",
+      "title": "Maclaurin series",
+      "summary": "Derive and use Maclaurin series for standard functions.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Maclaurin series approximate functions by polynomials near x = 0.",
+        "sections": [
+          {
+            "heading": "Formula",
+            "body": [
+              "f(x) = f(0) + f′(0)x + f″(0)x²/2! + f‴(0)x³/3! + … Requires derivatives to exist at 0."
+            ]
+          },
+          {
+            "heading": "Standard series",
+            "body": [
+              "eˣ = 1 + x + x²/2! + x³/3! + … (all x); sin x = x − x³/3! + x⁵/5! − …; cos x = 1 − x²/2! + x⁴/4! − …; ln(1 + x) = x − x²/2 + x³/3 − … (−1 < x ≤ 1). Combine by substitution and multiplication; use to find limits."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the first three non-zero terms of e^(2x).",
+          "steps": [
+            "Substitute 2x into eˣ.",
+            "1 + 2x + (2x)²/2 = 1 + 2x + 2x²."
+          ],
+          "answer": "1 + 2x + 2x²"
+        },
+        "key_points": [
+          "f⁽ⁿ⁾(0)xⁿ/n!.",
+          "Learn standard series and validity.",
+          "Substitute to build new series."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The x³ term of sin x is…",
+          "options": [
+            "−x³/6",
+            "x³/6",
+            "x³/3",
+            "−x³/3"
+          ],
+          "answer": 0,
+          "hint": "3! = 6.",
+          "explain": "−x³/6."
+        },
+        {
+          "q": "cos x ≈ … for small x",
+          "options": [
+            "x",
+            "1 + x",
+            "x − x³/6",
+            "1 − x²/2"
+          ],
+          "answer": 3,
+          "hint": "Even.",
+          "explain": "1 − x²/2."
+        },
+        {
+          "q": "ln(1 + x) series is valid for…",
+          "options": [
+            "x > 1",
+            "x < −1",
+            "−1 < x ≤ 1",
+            "all x"
+          ],
+          "answer": 2,
+          "hint": "Convergence.",
+          "explain": "−1 < x ≤ 1."
+        },
+        {
+          "q": "The coefficient of x² in eˣ is…",
+          "options": [
+            "0",
+            "½",
+            "1",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "1/2!.",
+          "explain": "½."
+        },
+        {
+          "q": "lim (sin x)/x as x → 0 is…",
+          "options": [
+            "1",
+            "0",
+            "∞",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "Series.",
+          "explain": "1."
+        }
+      ]
+    },
+    {
+      "code": "volumes-of-revolution-and-mean-values",
+      "title": "Volumes of revolution and mean values",
+      "summary": "Find volumes of revolution and mean values of functions.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Integration finds volumes of solids formed by rotating curves.",
+        "sections": [
+          {
+            "heading": "Volumes",
+            "body": [
+              "About the x-axis: V = π∫ y² dx; about the y-axis: V = π∫ x² dy. Parametric: V = π∫ y² (dx/dt) dt. Model objects such as bowls, vases and calabash shapes; subtract volumes for hollow solids."
+            ]
+          },
+          {
+            "heading": "Mean value",
+            "body": [
+              "Mean value of f on [a, b] = (1/(b − a)) ∫ₐᵇ f(x) dx. Interpreted as the height of a rectangle with the same area."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the volume when y = x from 0 to 3 is rotated about the x-axis.",
+          "steps": [
+            "V = π∫₀³ x² dx.",
+            "= π[x³/3]₀³ = 9π."
+          ],
+          "answer": "9π"
+        },
+        "key_points": [
+          "V = π∫y² dx.",
+          "Choose axis carefully.",
+          "Mean value = integral ÷ interval."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Rotating y = r from 0 to h about the x-axis makes a…",
+          "options": [
+            "pyramid",
+            "cylinder",
+            "cone",
+            "sphere"
+          ],
+          "answer": 1,
+          "hint": "Constant radius.",
+          "explain": "Cylinder."
+        },
+        {
+          "q": "Rotating y = x about the x-axis forms a…",
+          "options": [
+            "cone",
+            "cylinder",
+            "sphere",
+            "cube"
+          ],
+          "answer": 0,
+          "hint": "Linear radius.",
+          "explain": "Cone."
+        },
+        {
+          "q": "Mean value of f(x) = 2x on [0, 4] is…",
+          "options": [
+            "8",
+            "16",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "(1/4)∫ 2x = (1/4)(16).",
+          "explain": "4."
+        },
+        {
+          "q": "Volume about the y-axis uses…",
+          "options": [
+            "∫x dy",
+            "2∫y dx",
+            "π∫x² dy",
+            "π∫y² dx"
+          ],
+          "answer": 2,
+          "hint": "Swap.",
+          "explain": "π∫x² dy."
+        },
+        {
+          "q": "Volumes of revolution always include a factor…",
+          "options": [
+            "i",
+            "π",
+            "e",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "Circular slices.",
+          "explain": "π."
+        }
+      ]
+    },
+    {
+      "code": "polar-coordinates",
+      "title": "Polar coordinates",
+      "summary": "Convert between polar and Cartesian forms, sketch polar curves and find areas.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Polar coordinates (r, θ) describe points by distance and angle.",
+        "sections": [
+          {
+            "heading": "Conversion",
+            "body": [
+              "x = r cos θ, y = r sin θ, r² = x² + y². Curves: r = a (circle), θ = α (half-line), r = aθ (spiral), r = a(1 + cos θ) (cardioid), r = a cos 2θ (rose)."
+            ]
+          },
+          {
+            "heading": "Area and tangents",
+            "body": [
+              "Area = ½∫ r² dθ. Tangents parallel to the initial line where dy/dθ = 0 (y = r sin θ); perpendicular where dx/dθ = 0."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the area enclosed by r = 2 for 0 ≤ θ ≤ 2π.",
+          "steps": [
+            "½∫₀²π 4 dθ.",
+            "= ½ × 4 × 2π = 4π."
+          ],
+          "answer": "4π (circle radius 2)"
+        },
+        "key_points": [
+          "x = r cos θ, y = r sin θ.",
+          "Area = ½∫r² dθ.",
+          "Recognise standard curves."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The point (r, θ) = (2, π/2) in Cartesian is…",
+          "options": [
+            "(−2, 0)",
+            "(0, 2)",
+            "(2, 0)",
+            "(2, 2)"
+          ],
+          "answer": 1,
+          "hint": "cos π/2 = 0.",
+          "explain": "(0, 2)."
+        },
+        {
+          "q": "r = 5 is a…",
+          "options": [
+            "circle",
+            "line",
+            "spiral",
+            "cardioid"
+          ],
+          "answer": 0,
+          "hint": "Constant distance.",
+          "explain": "Circle."
+        },
+        {
+          "q": "r = θ describes a…",
+          "options": [
+            "circle",
+            "line",
+            "rose",
+            "spiral"
+          ],
+          "answer": 3,
+          "hint": "Growing r.",
+          "explain": "Spiral."
+        },
+        {
+          "q": "Polar area formula is…",
+          "options": [
+            "π∫r² dθ",
+            "∫r² dr",
+            "½∫r² dθ",
+            "∫r dθ"
+          ],
+          "answer": 2,
+          "hint": "Sector.",
+          "explain": "½∫r² dθ."
+        },
+        {
+          "q": "r = a(1 + cos θ) is a…",
+          "options": [
+            "ellipse",
+            "cardioid",
+            "parabola",
+            "circle"
+          ],
+          "answer": 1,
+          "hint": "Heart shape.",
+          "explain": "Cardioid."
+        }
+      ]
+    },
+    {
+      "code": "hyperbolic-functions",
+      "title": "Hyperbolic functions",
+      "summary": "Define sinh, cosh and tanh, use identities and their inverses, and differentiate them.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Hyperbolic functions are built from exponentials and model hanging cables.",
+        "sections": [
+          {
+            "heading": "Definitions",
+            "body": [
+              "sinh x = (eˣ − e⁻ˣ)/2; cosh x = (eˣ + e⁻ˣ)/2; tanh x = sinh/cosh. cosh²x − sinh²x = 1 (Osborn's rule converts trig identities). A hanging cable (catenary) follows y = a cosh(x/a)."
+            ]
+          },
+          {
+            "heading": "Calculus and inverses",
+            "body": [
+              "d/dx sinh x = cosh x; d/dx cosh x = sinh x. arsinh x = ln(x + √(x² + 1)); arcosh x = ln(x + √(x² − 1)), x ≥ 1. ∫1/√(x² + a²) dx = arsinh(x/a) + c."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Evaluate cosh 0.",
+          "steps": [
+            "(e⁰ + e⁰)/2.",
+            "= 1."
+          ],
+          "answer": "1"
+        },
+        "key_points": [
+          "cosh² − sinh² = 1.",
+          "Derivatives without sign changes.",
+          "Inverses in log form."
+        ]
+      },
+      "practice": [
+        {
+          "q": "sinh 0 =",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "Odd.",
+          "explain": "0."
+        },
+        {
+          "q": "d/dx (cosh x) =",
+          "options": [
+            "−sinh x",
+            "cosh x",
+            "tanh x",
+            "sinh x"
+          ],
+          "answer": 3,
+          "hint": "No minus.",
+          "explain": "sinh x."
+        },
+        {
+          "q": "A hanging chain forms a…",
+          "options": [
+            "circle",
+            "hyperbola",
+            "catenary",
+            "parabola exactly"
+          ],
+          "answer": 2,
+          "hint": "Cosh.",
+          "explain": "Catenary."
+        },
+        {
+          "q": "tanh x approaches … as x → ∞",
+          "options": [
+            "−1",
+            "1",
+            "0",
+            "∞"
+          ],
+          "answer": 1,
+          "hint": "Ratio.",
+          "explain": "1."
+        },
+        {
+          "q": "cosh²x − sinh²x =",
+          "options": [
+            "1",
+            "0",
+            "−1",
+            "cosh 2x"
+          ],
+          "answer": 0,
+          "hint": "Identity.",
+          "explain": "1."
+        }
+      ]
+    },
+    {
+      "code": "improper-integrals",
+      "title": "Improper integrals",
+      "summary": "Evaluate integrals with infinite limits or undefined integrands.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Some areas are finite even when the region is unbounded.",
+        "sections": [
+          {
+            "heading": "Infinite limits",
+            "body": [
+              "∫₁^∞ f(x) dx = lim (t → ∞) ∫₁ᵗ f(x) dx. ∫₁^∞ 1/x² dx = 1 converges; ∫₁^∞ 1/x dx diverges. Use limits such as xᵏe⁻ˣ → 0."
+            ]
+          },
+          {
+            "heading": "Undefined integrands",
+            "body": [
+              "If f is undefined at an endpoint, take a limit: ∫₀¹ 1/√x dx = lim (a → 0⁺) [2√x]ₐ¹ = 2. Probability density functions often use improper integrals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Evaluate ∫₀^∞ e⁻ˣ dx.",
+          "steps": [
+            "= lim [−e⁻ˣ]₀ᵗ.",
+            "= 0 − (−1) = 1."
+          ],
+          "answer": "1"
+        },
+        "key_points": [
+          "Replace infinity with a limit.",
+          "Check for convergence.",
+          "1/x diverges; 1/x² converges."
+        ]
+      },
+      "practice": [
+        {
+          "q": "∫₁^∞ 1/x² dx =",
+          "options": [
+            "0",
+            "2",
+            "1",
+            "∞"
+          ],
+          "answer": 2,
+          "hint": "[−1/x].",
+          "explain": "1."
+        },
+        {
+          "q": "∫₁^∞ 1/x dx…",
+          "options": [
+            "equals ln 2",
+            "diverges",
+            "equals 1",
+            "equals 0"
+          ],
+          "answer": 1,
+          "hint": "ln x → ∞.",
+          "explain": "Diverges."
+        },
+        {
+          "q": "∫₀¹ 1/√x dx =",
+          "options": [
+            "2",
+            "1",
+            "∞",
+            "½"
+          ],
+          "answer": 0,
+          "hint": "[2√x].",
+          "explain": "2."
+        },
+        {
+          "q": "An integral with an infinite limit is called…",
+          "options": [
+            "indefinite",
+            "definite proper",
+            "complex",
+            "improper"
+          ],
+          "answer": 3,
+          "hint": "Unbounded.",
+          "explain": "Improper."
+        },
+        {
+          "q": "As x → ∞, x²e⁻ˣ →",
+          "options": [
+            "1",
+            "2",
+            "0",
+            "∞"
+          ],
+          "answer": 2,
+          "hint": "Exponential dominates.",
+          "explain": "0."
+        }
+      ]
+    },
+    {
+      "code": "second-order-differential-equations",
+      "title": "Second-order differential equations",
+      "summary": "Solve linear second-order differential equations with constant coefficients.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Second-order equations model oscillations, circuits and vibrations.",
+        "sections": [
+          {
+            "heading": "Homogeneous",
+            "body": [
+              "a y″ + b y′ + c y = 0: auxiliary equation am² + bm + c = 0. Distinct real roots: y = Ae^(m₁x) + Be^(m₂x). Repeated: y = (A + Bx)e^(mx). Complex m = p ± qi: y = e^(px)(A cos qx + B sin qx)."
+            ]
+          },
+          {
+            "heading": "Non-homogeneous",
+            "body": [
+              "General solution = complementary function + particular integral. Try PI of the same form as f(x) (polynomial, exponential, trig). Use boundary or initial conditions for A and B."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve y″ + 9y = 0.",
+          "steps": [
+            "m² + 9 = 0 ⇒ m = ±3i.",
+            "p = 0, q = 3."
+          ],
+          "answer": "y = A cos 3x + B sin 3x"
+        },
+        "key_points": [
+          "Solve the auxiliary equation.",
+          "GS = CF + PI.",
+          "Apply initial conditions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "y″ − 5y′ + 6y = 0 has auxiliary roots…",
+          "options": [
+            "−2 and −3",
+            "5 and 6",
+            "1 and 6",
+            "2 and 3"
+          ],
+          "answer": 3,
+          "hint": "Factorise.",
+          "explain": "2 and 3."
+        },
+        {
+          "q": "A repeated root m gives…",
+          "options": [
+            "A cos mx",
+            "Ax + B",
+            "(A + Bx)e^(mx)",
+            "Ae^(mx) only"
+          ],
+          "answer": 2,
+          "hint": "Extra x.",
+          "explain": "(A + Bx)e^(mx)."
+        },
+        {
+          "q": "Complex roots give solutions involving…",
+          "options": [
+            "hyperbolic tan",
+            "sine and cosine",
+            "only polynomials",
+            "logs"
+          ],
+          "answer": 1,
+          "hint": "Oscillation.",
+          "explain": "Sine and cosine."
+        },
+        {
+          "q": "For f(x) = 4e^(2x) (not in CF), try a PI of…",
+          "options": [
+            "ke^(2x)",
+            "kx",
+            "k sin 2x",
+            "k"
+          ],
+          "answer": 0,
+          "hint": "Same form.",
+          "explain": "ke^(2x)."
+        },
+        {
+          "q": "General solution =",
+          "options": [
+            "PI only",
+            "CF only",
+            "CF × PI",
+            "complementary function + particular integral"
+          ],
+          "answer": 3,
+          "hint": "Superposition.",
+          "explain": "CF + PI."
+        }
+      ]
+    },
+    {
+      "code": "modelling-oscillations-and-damping",
+      "title": "Modelling oscillations and damping",
+      "summary": "Use differential equations to model simple harmonic motion and damped and forced oscillations.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Second-order equations describe springs, pendulums and suspension.",
+        "sections": [
+          {
+            "heading": "SHM",
+            "body": [
+              "ẍ = −ω²x ⇒ x = A cos ωt + B sin ωt, period 2π/ω. Hooke's law T = (λ/l)x in springs and strings."
+            ]
+          },
+          {
+            "heading": "Damping and forcing",
+            "body": [
+              "ẍ + 2kẋ + ω²x = 0: heavy (k > ω, real roots), critical (k = ω), light (k < ω, decaying oscillation). Forcing terms produce steady-state oscillations; resonance when forcing frequency matches ω. Coupled first-order systems (predator–prey)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A particle obeys ẍ = −16x. Find the period.",
+          "steps": [
+            "ω² = 16, ω = 4.",
+            "T = 2π/4 = π/2."
+          ],
+          "answer": "π/2 seconds"
+        },
+        "key_points": [
+          "ẍ = −ω²x is SHM.",
+          "Discriminant classifies damping.",
+          "Resonance at natural frequency."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Light damping produces…",
+          "options": [
+            "growing oscillations",
+            "constant amplitude",
+            "decaying oscillations",
+            "no oscillation"
+          ],
+          "answer": 2,
+          "hint": "Complex roots.",
+          "explain": "Decaying oscillations."
+        },
+        {
+          "q": "Critical damping occurs when the auxiliary equation has…",
+          "options": [
+            "no roots",
+            "a repeated root",
+            "complex roots",
+            "distinct real roots"
+          ],
+          "answer": 1,
+          "hint": "Boundary.",
+          "explain": "Repeated root."
+        },
+        {
+          "q": "SHM with ω = 2 has period…",
+          "options": [
+            "π",
+            "2π",
+            "4π",
+            "½π"
+          ],
+          "answer": 0,
+          "hint": "2π/ω.",
+          "explain": "π."
+        },
+        {
+          "q": "Hooke's law tension is…",
+          "options": [
+            "λl/x",
+            "mg",
+            "x/λ",
+            "λx/l"
+          ],
+          "answer": 3,
+          "hint": "Modulus.",
+          "explain": "λx/l."
+        },
+        {
+          "q": "Predator–prey models use…",
+          "options": [
+            "matrices only",
+            "probability trees",
+            "coupled differential equations",
+            "single linear equations"
+          ],
+          "answer": 2,
+          "hint": "Two populations.",
+          "explain": "Coupled DEs."
+        }
+      ]
+    },
+    {
+      "code": "vectors-lines-and-planes",
+      "title": "Vectors: lines and planes",
+      "summary": "Use vector, Cartesian and scalar product forms for lines and planes in 3D.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Vectors describe lines and planes in three dimensions.",
+        "sections": [
+          {
+            "heading": "Lines and scalar product",
+            "body": [
+              "Line r = a + λd. a · b = |a||b| cos θ; perpendicular if a · b = 0. Intersection or skewness of two lines by equating components."
+            ]
+          },
+          {
+            "heading": "Planes and distances",
+            "body": [
+              "Plane r · n = p or ax + by + cz = d; normal n. Angle between line and plane (sin), between planes (normals). Distance from point to plane |ax₀ + by₀ + cz₀ − d|/|n|. Vector product a × b gives a normal."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find (1, 2, 3) · (4, −1, 2).",
+          "steps": [
+            "4 − 2 + 6.",
+            "= 8."
+          ],
+          "answer": "8"
+        },
+        "key_points": [
+          "a · b = 0 means perpendicular.",
+          "Plane normal n.",
+          "Lines may be skew."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two lines in 3D that neither meet nor are parallel are…",
+          "options": [
+            "skew",
+            "perpendicular",
+            "coincident",
+            "parallel"
+          ],
+          "answer": 0,
+          "hint": "3D only.",
+          "explain": "Skew."
+        },
+        {
+          "q": "The normal to 2x − y + 3z = 7 is…",
+          "options": [
+            "(7, 0, 0)",
+            "(2, 1, 3)",
+            "(−2, 1, −3) only",
+            "(2, −1, 3)"
+          ],
+          "answer": 3,
+          "hint": "Coefficients.",
+          "explain": "(2, −1, 3)."
+        },
+        {
+          "q": "i × j =",
+          "options": [
+            "0",
+            "i",
+            "k",
+            "−k"
+          ],
+          "answer": 2,
+          "hint": "Right-hand.",
+          "explain": "k."
+        },
+        {
+          "q": "If a · b = 0 the vectors are…",
+          "options": [
+            "zero",
+            "perpendicular",
+            "parallel",
+            "equal"
+          ],
+          "answer": 1,
+          "hint": "cos 90°.",
+          "explain": "Perpendicular."
+        },
+        {
+          "q": "Distance from origin to x + 2y + 2z = 9 is…",
+          "options": [
+            "3",
+            "9",
+            "1",
+            "√9/2"
+          ],
+          "answer": 0,
+          "hint": "9/√9.",
+          "explain": "3."
+        }
+      ]
+    },
+    {
+      "code": "discrete-random-variables-and-the-poisson-distribution",
+      "title": "Discrete random variables and the Poisson distribution",
+      "summary": "Work with expectation, variance and Poisson models.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Discrete random variables model counts.",
+        "sections": [
+          {
+            "heading": "Expectation and variance",
+            "body": [
+              "E(X) = Σx P(X = x); Var(X) = E(X²) − [E(X)]². E(aX + b) = aE(X) + b; Var(aX + b) = a²Var(X)."
+            ]
+          },
+          {
+            "heading": "Poisson",
+            "body": [
+              "X ~ Po(λ) for events occurring randomly, independently and at a constant rate: P(X = r) = e^(−λ)λʳ/r!. Mean = variance = λ. Sums of independent Poisson variables are Poisson. Examples: calls per minute, typing errors per page, accidents on a road."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Calls arrive at 3 per hour. Find P(no calls in an hour).",
+          "steps": [
+            "X ~ Po(3).",
+            "P(X = 0) = e⁻³ ≈ 0.0498."
+          ],
+          "answer": "≈ 0.050"
+        },
+        "key_points": [
+          "Var = E(X²) − E(X)².",
+          "Poisson mean = variance.",
+          "Conditions: random, independent, constant rate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "For Po(4), the variance is…",
+          "options": [
+            "16",
+            "1/4",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Equal to mean.",
+          "explain": "4."
+        },
+        {
+          "q": "Var(2X + 3) =",
+          "options": [
+            "4Var(X) + 3",
+            "4Var(X)",
+            "2Var(X) + 3",
+            "Var(X)"
+          ],
+          "answer": 1,
+          "hint": "a².",
+          "explain": "4Var(X)."
+        },
+        {
+          "q": "If X ~ Po(2) and Y ~ Po(3) independent, X + Y ~",
+          "options": [
+            "Po(5)",
+            "Po(6)",
+            "Po(1)",
+            "B(5, 0.5)"
+          ],
+          "answer": 0,
+          "hint": "Add rates.",
+          "explain": "Po(5)."
+        },
+        {
+          "q": "E(X) for a fair die is…",
+          "options": [
+            "3",
+            "6",
+            "21",
+            "3.5"
+          ],
+          "answer": 3,
+          "hint": "Average.",
+          "explain": "3.5."
+        },
+        {
+          "q": "Poisson models require events to be…",
+          "options": [
+            "dependent",
+            "continuous",
+            "independent and at a constant rate",
+            "fixed in number"
+          ],
+          "answer": 2,
+          "hint": "Random.",
+          "explain": "Independent, constant rate."
+        }
+      ]
+    },
+    {
+      "code": "chi-squared-tests",
+      "title": "Chi-squared tests",
+      "summary": "Carry out goodness-of-fit tests and tests of independence using contingency tables.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Chi-squared tests compare observed frequencies with expected ones.",
+        "sections": [
+          {
+            "heading": "Goodness of fit",
+            "body": [
+              "X² = Σ(O − E)²/E. Degrees of freedom = number of classes − 1 − number of estimated parameters. Combine classes with E < 5. Test whether data fit uniform, binomial or Poisson models."
+            ]
+          },
+          {
+            "heading": "Contingency tables",
+            "body": [
+              "Expected = row total × column total / grand total. ν = (rows − 1)(columns − 1). H₀: the variables are independent (e.g. study method and pass rate). Compare with the critical value."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 3 × 4 contingency table. Degrees of freedom?",
+          "steps": [
+            "(3 − 1)(4 − 1).",
+            "= 6."
+          ],
+          "answer": "6"
+        },
+        "key_points": [
+          "X² = Σ(O − E)²/E.",
+          "Combine small expected frequencies.",
+          "ν = (r − 1)(c − 1)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Expected frequencies should be at least…",
+          "options": [
+            "0",
+            "5",
+            "1",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "Rule.",
+          "explain": "5."
+        },
+        {
+          "q": "A large X² value suggests…",
+          "options": [
+            "data do not fit H₀",
+            "perfect fit",
+            "zero variance",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Big differences.",
+          "explain": "Poor fit."
+        },
+        {
+          "q": "H₀ in a contingency table test states…",
+          "options": [
+            "strong association",
+            "equal totals",
+            "normality",
+            "no association"
+          ],
+          "answer": 3,
+          "hint": "Independent.",
+          "explain": "No association."
+        },
+        {
+          "q": "Degrees of freedom for a 2 × 2 table is…",
+          "options": [
+            "2",
+            "0",
+            "1",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "(1)(1).",
+          "explain": "1."
+        },
+        {
+          "q": "Expected cell value = …",
+          "options": [
+            "observed × 2",
+            "row total × column total ÷ grand total",
+            "row + column",
+            "grand total ÷ cells"
+          ],
+          "answer": 1,
+          "hint": "Proportion.",
+          "explain": "Row × column ÷ total."
+        }
+      ]
+    },
+    {
+      "code": "momentum-impulse-and-collisions",
+      "title": "Momentum, impulse and collisions",
+      "summary": "Use conservation of momentum, impulse and Newton's law of restitution.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Collisions are analysed using momentum and restitution.",
+        "sections": [
+          {
+            "heading": "Momentum and impulse",
+            "body": [
+              "Momentum mv (N s). Impulse I = Ft = mv − mu. Conservation of momentum in collisions and explosions; vector impulse in 2D."
+            ]
+          },
+          {
+            "heading": "Restitution",
+            "body": [
+              "Newton's experimental law: speed of separation = e × speed of approach, 0 ≤ e ≤ 1 (e = 1 perfectly elastic, e = 0 coalesce). Kinetic energy lost in collisions. Rebound from a wall: v = eu. Oblique impacts with smooth surfaces."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 2 kg ball at 6 m s⁻¹ hits a 1 kg ball at rest; they coalesce. Common speed?",
+          "steps": [
+            "2 × 6 = 3v.",
+            "v = 4 m s⁻¹."
+          ],
+          "answer": "4 m s⁻¹"
+        },
+        "key_points": [
+          "Momentum is conserved.",
+          "Separation = e × approach.",
+          "KE is lost unless e = 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A ball hits a wall at 10 m s⁻¹ with e = 0.5. It rebounds at…",
+          "options": [
+            "10 m s⁻¹",
+            "20 m s⁻¹",
+            "0 m s⁻¹",
+            "5 m s⁻¹"
+          ],
+          "answer": 3,
+          "hint": "v = eu.",
+          "explain": "5 m s⁻¹."
+        },
+        {
+          "q": "Impulse equals change in…",
+          "options": [
+            "velocity only",
+            "mass",
+            "momentum",
+            "kinetic energy"
+          ],
+          "answer": 2,
+          "hint": "FΔt.",
+          "explain": "Momentum."
+        },
+        {
+          "q": "A perfectly elastic collision has e =",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "0.5"
+          ],
+          "answer": 1,
+          "hint": "No KE loss.",
+          "explain": "1."
+        },
+        {
+          "q": "Units of impulse are…",
+          "options": [
+            "N s",
+            "J",
+            "N/m",
+            "kg/s"
+          ],
+          "answer": 0,
+          "hint": "Force × time.",
+          "explain": "N s."
+        },
+        {
+          "q": "When bodies coalesce, e =",
+          "options": [
+            "1",
+            "0.5",
+            "−1",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "Stick.",
+          "explain": "0."
+        }
+      ]
+    },
+    {
+      "code": "work-energy-and-power-in-mechanics",
+      "title": "Work, energy and power in mechanics",
+      "summary": "Apply the work–energy principle, elastic potential energy and power.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Energy methods often solve mechanics problems more simply than forces.",
+        "sections": [
+          {
+            "heading": "Work and energy",
+            "body": [
+              "Work done = Fd cos θ. KE = ½mv², GPE = mgh, elastic PE = λx²/2l. Work–energy principle: work done by non-conservative forces = change in mechanical energy (e.g. friction on a rough slope)."
+            ]
+          },
+          {
+            "heading": "Power",
+            "body": [
+              "Power = rate of doing work = Fv. A vehicle at maximum speed: driving force = resistance. Variable resistance problems and acceleration up slopes: F − R − mg sin θ = ma with F = P/v."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A car of power 30 kW moves at a constant 25 m s⁻¹. Find the resistance.",
+          "steps": [
+            "F = P/v = 30 000/25 = 1200 N.",
+            "At constant speed, resistance = driving force."
+          ],
+          "answer": "1200 N"
+        },
+        "key_points": [
+          "Energy is conserved without friction.",
+          "Elastic PE = λx²/2l.",
+          "P = Fv."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Power is measured in…",
+          "options": [
+            "newtons",
+            "N s",
+            "watts",
+            "joules"
+          ],
+          "answer": 2,
+          "hint": "J/s.",
+          "explain": "Watts."
+        },
+        {
+          "q": "A 60 kW engine at 20 m s⁻¹ gives driving force…",
+          "options": [
+            "12 000 N",
+            "3000 N",
+            "1200 N",
+            "300 N"
+          ],
+          "answer": 1,
+          "hint": "P/v.",
+          "explain": "3000 N."
+        },
+        {
+          "q": "Elastic PE in a string of modulus λ stretched x is…",
+          "options": [
+            "λx²/2l",
+            "λx/l",
+            "½mv²",
+            "mgh"
+          ],
+          "answer": 0,
+          "hint": "Hooke.",
+          "explain": "λx²/2l."
+        },
+        {
+          "q": "Work done against friction becomes…",
+          "options": [
+            "more KE",
+            "GPE",
+            "momentum",
+            "heat (lost mechanical energy)"
+          ],
+          "answer": 3,
+          "hint": "Dissipated.",
+          "explain": "Heat."
+        },
+        {
+          "q": "At maximum speed on level road, driving force equals…",
+          "options": [
+            "weight",
+            "mass × g",
+            "resistance",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "No acceleration.",
+          "explain": "Resistance."
+        }
+      ]
     }
   ]
 }

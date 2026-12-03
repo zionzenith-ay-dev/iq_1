@@ -618,6 +618,1770 @@
           "explain": "Central argument."
         }
       ]
+    },
+    {
+      "code": "tragedy-as-a-genre",
+      "title": "Tragedy as a genre",
+      "summary": "Analyse the conventions of tragedy from Aristotle to modern drama.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Tragedy explores suffering, choice and downfall.",
+        "sections": [
+          {
+            "heading": "Classical conventions",
+            "body": [
+              "Aristotle's Poetics: the tragic hero of high status with a hamartia (error or flaw), peripeteia (reversal), anagnorisis (recognition), catharsis (purging of pity and fear), unity of action. Hubris and nemesis in Greek tragedy (Oedipus Rex)."
+            ]
+          },
+          {
+            "heading": "Later developments",
+            "body": [
+              "Shakespearean tragedy (Macbeth, Othello, King Lear) adds subplots and soliloquies. Domestic and modern tragedy (Death of a Salesman) gives ordinary people tragic stature. African tragedy reworks myth and fate (Ola Rotimi's The Gods Are Not to Blame; Soyinka's Death and the King's Horseman)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does The Gods Are Not to Blame adapt Greek tragedy?",
+          "steps": [
+            "It transposes Oedipus Rex to a Yoruba setting.",
+            "Fate, prophecy and the hero's flaw are retained, with Yoruba culture and proverbs."
+          ],
+          "answer": "It relocates the Oedipus story to Yoruba culture, keeping fate and hamartia"
+        },
+        "key_points": [
+          "Know Aristotle's terms.",
+          "Modern tragedy features ordinary heroes.",
+          "African dramatists adapt classical forms."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tragic hero's fatal flaw or error is…",
+          "options": [
+            "anagnorisis",
+            "peripeteia",
+            "hamartia",
+            "catharsis"
+          ],
+          "answer": 2,
+          "hint": "Greek term.",
+          "explain": "Hamartia."
+        },
+        {
+          "q": "The audience's release of pity and fear is…",
+          "options": [
+            "denouement",
+            "catharsis",
+            "hubris",
+            "irony"
+          ],
+          "answer": 1,
+          "hint": "Purging.",
+          "explain": "Catharsis."
+        },
+        {
+          "q": "A sudden reversal of fortune is…",
+          "options": [
+            "peripeteia",
+            "anagnorisis",
+            "stichomythia",
+            "pathos"
+          ],
+          "answer": 0,
+          "hint": "Turn.",
+          "explain": "Peripeteia."
+        },
+        {
+          "q": "Excessive pride is…",
+          "options": [
+            "nemesis",
+            "pathos",
+            "bathos",
+            "hubris"
+          ],
+          "answer": 3,
+          "hint": "Pride.",
+          "explain": "Hubris."
+        },
+        {
+          "q": "Arthur Miller argued tragedy can centre on…",
+          "options": [
+            "gods only",
+            "children only",
+            "the common man",
+            "only kings"
+          ],
+          "answer": 2,
+          "hint": "Willy Loman.",
+          "explain": "The common man."
+        }
+      ]
+    },
+    {
+      "code": "comedy-and-satire",
+      "title": "Comedy and satire",
+      "summary": "Analyse comic conventions, satire and irony.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Comedy entertains while often criticising society.",
+        "sections": [
+          {
+            "heading": "Comic conventions",
+            "body": [
+              "Mistaken identity, disguise, misunderstandings, wit and wordplay, reversal of fortune for good, resolution in marriage or reconciliation. Shakespearean comedy (Twelfth Night), comedy of manners (The Importance of Being Earnest), farce."
+            ]
+          },
+          {
+            "heading": "Satire",
+            "body": [
+              "Satire uses humour, irony, exaggeration and parody to expose folly or vice. Horatian (gentle) vs Juvenalian (harsh). African satire: Soyinka's The Trials of Brother Jero (religious hypocrisy), Ola Rotimi's Our Husband Has Gone Mad Again (politics)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does The Trials of Brother Jero satirise?",
+          "steps": [
+            "Brother Jero exploits his followers.",
+            "He is a self-serving \"prophet\"."
+          ],
+          "answer": "Religious hypocrisy and exploitation of the gullible"
+        },
+        "key_points": [
+          "Comedy ends in resolution.",
+          "Satire criticises through humour.",
+          "Distinguish Horatian and Juvenalian satire."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Comedy traditionally ends with…",
+          "options": [
+            "exile",
+            "reconciliation or marriage",
+            "death of the hero",
+            "war"
+          ],
+          "answer": 1,
+          "hint": "Happy ending.",
+          "explain": "Reconciliation/marriage."
+        },
+        {
+          "q": "Bitter, harsh satire is…",
+          "options": [
+            "Juvenalian",
+            "Horatian",
+            "pastoral",
+            "lyrical"
+          ],
+          "answer": 0,
+          "hint": "Juvenal.",
+          "explain": "Juvenalian."
+        },
+        {
+          "q": "Exaggerated physical comedy is…",
+          "options": [
+            "tragedy",
+            "elegy",
+            "epic",
+            "farce"
+          ],
+          "answer": 3,
+          "hint": "Slapstick.",
+          "explain": "Farce."
+        },
+        {
+          "q": "Brother Jero is a…",
+          "options": [
+            "soldier",
+            "teacher",
+            "false prophet",
+            "king"
+          ],
+          "answer": 2,
+          "hint": "Beach preacher.",
+          "explain": "False prophet."
+        },
+        {
+          "q": "Saying the opposite of what is meant is…",
+          "options": [
+            "enjambment",
+            "irony",
+            "alliteration",
+            "assonance"
+          ],
+          "answer": 1,
+          "hint": "Opposite.",
+          "explain": "Irony."
+        }
+      ]
+    },
+    {
+      "code": "shakespeare-in-context",
+      "title": "Shakespeare in context",
+      "summary": "Relate Shakespeare's plays to Elizabethan and Jacobean contexts and stagecraft.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Understanding context deepens interpretation of Shakespeare.",
+        "sections": [
+          {
+            "heading": "Context",
+            "body": [
+              "Great Chain of Being and divine right of kings; patriarchy; religion and the supernatural (James I and witchcraft in Macbeth); Elizabethan theatre (Globe, boy actors, minimal sets). Sources such as Holinshed's Chronicles."
+            ]
+          },
+          {
+            "heading": "Dramatic techniques",
+            "body": [
+              "Blank verse (iambic pentameter) for nobles; prose for lower-status characters or madness; rhyming couplets end scenes. Soliloquies, asides, dramatic irony, foreshadowing, pathetic fallacy, imagery clusters (blood, darkness, disease)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do Shakespeare's characters sometimes switch from verse to prose?",
+          "steps": [
+            "Verse signals status or formality.",
+            "Prose may mark lower status, intimacy or madness."
+          ],
+          "answer": "To show changes in status, mood or sanity"
+        },
+        "key_points": [
+          "Know the Great Chain of Being.",
+          "Verse vs prose signals status.",
+          "Use soliloquies to show inner thought."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Unrhymed iambic pentameter is…",
+          "options": [
+            "prose",
+            "a sonnet",
+            "blank verse",
+            "free verse"
+          ],
+          "answer": 2,
+          "hint": "Shakespeare's line.",
+          "explain": "Blank verse."
+        },
+        {
+          "q": "A speech revealing a character's thoughts alone on stage is a…",
+          "options": [
+            "chorus",
+            "soliloquy",
+            "aside",
+            "monologue to others"
+          ],
+          "answer": 1,
+          "hint": "Alone.",
+          "explain": "Soliloquy."
+        },
+        {
+          "q": "James I's interest in witchcraft influenced…",
+          "options": [
+            "Macbeth",
+            "Twelfth Night",
+            "The Tempest only",
+            "Much Ado"
+          ],
+          "answer": 0,
+          "hint": "Witches.",
+          "explain": "Macbeth."
+        },
+        {
+          "q": "When the audience knows more than a character, it is…",
+          "options": [
+            "pathetic fallacy",
+            "hyperbole",
+            "catharsis",
+            "dramatic irony"
+          ],
+          "answer": 3,
+          "hint": "Audience knowledge.",
+          "explain": "Dramatic irony."
+        },
+        {
+          "q": "The belief in a divinely ordered hierarchy is the…",
+          "options": [
+            "Reformation",
+            "Enlightenment",
+            "Great Chain of Being",
+            "Renaissance"
+          ],
+          "answer": 2,
+          "hint": "Order.",
+          "explain": "Great Chain of Being."
+        }
+      ]
+    },
+    {
+      "code": "african-drama",
+      "title": "African drama",
+      "summary": "Explore the forms and themes of Nigerian and African drama.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "African drama blends indigenous performance with Western forms.",
+        "sections": [
+          {
+            "heading": "Traditions",
+            "body": [
+              "Roots in ritual, festival, masquerade, storytelling, song, dance and drumming. Total theatre combines these. Use of proverbs, praise poetry and Pidgin. Key dramatists: Wole Soyinka, Ola Rotimi, J. P. Clark, Femi Osofisan, Ama Ata Aidoo, Ngũgĩ wa Thiong'o."
+            ]
+          },
+          {
+            "heading": "Themes",
+            "body": [
+              "Colonialism and cultural conflict (Death and the King's Horseman), corruption and leadership (Osofisan's plays), tradition vs modernity, gender (Aidoo's Anowa), historical drama (Ovonramwen Nogbaisi). Theatre for development and community audiences."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What makes African \"total theatre\" distinctive?",
+          "steps": [
+            "It combines many performance arts.",
+            "Music, dance, mime and dialogue together."
+          ],
+          "answer": "It integrates music, dance, mime, ritual and dialogue"
+        },
+        "key_points": [
+          "Drama draws on ritual and festival.",
+          "Themes: colonialism, leadership, gender.",
+          "Proverbs and songs carry meaning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Death and the King's Horseman was written by…",
+          "options": [
+            "Ngũgĩ",
+            "Wole Soyinka",
+            "Chinua Achebe",
+            "Ola Rotimi"
+          ],
+          "answer": 1,
+          "hint": "Nobel laureate.",
+          "explain": "Wole Soyinka."
+        },
+        {
+          "q": "Ovonramwen Nogbaisi dramatises the history of…",
+          "options": [
+            "the Benin kingdom",
+            "Ancient Greece",
+            "the Sokoto Caliphate",
+            "Lagos colony"
+          ],
+          "answer": 0,
+          "hint": "Oba.",
+          "explain": "The Benin kingdom."
+        },
+        {
+          "q": "Anowa is by…",
+          "options": [
+            "Buchi Emecheta",
+            "Femi Osofisan",
+            "J. P. Clark",
+            "Ama Ata Aidoo"
+          ],
+          "answer": 3,
+          "hint": "Ghanaian.",
+          "explain": "Ama Ata Aidoo."
+        },
+        {
+          "q": "Combining song, dance, mime and dialogue is…",
+          "options": [
+            "closet drama",
+            "monologue",
+            "total theatre",
+            "naturalism"
+          ],
+          "answer": 2,
+          "hint": "All arts.",
+          "explain": "Total theatre."
+        },
+        {
+          "q": "Femi Osofisan's drama often addresses…",
+          "options": [
+            "sport",
+            "social justice and power",
+            "romance only",
+            "space travel"
+          ],
+          "answer": 1,
+          "hint": "Radical.",
+          "explain": "Social justice."
+        }
+      ]
+    },
+    {
+      "code": "poetic-form-and-metre",
+      "title": "Poetic form and metre",
+      "summary": "Identify metre, rhyme, stanza and fixed forms and explain their effects.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Form and sound are central to poetic meaning.",
+        "sections": [
+          {
+            "heading": "Metre and rhythm",
+            "body": [
+              "Feet: iamb (da-DUM), trochee (DUM-da), anapaest, dactyl, spondee. Line lengths: tetrameter, pentameter. Caesura (pause), enjambment (run-on lines), end-stopped lines. Free verse abandons regular metre."
+            ]
+          },
+          {
+            "heading": "Forms",
+            "body": [
+              "Sonnets (Petrarchan 8 + 6 with volta; Shakespearean three quatrains + couplet), ballads, odes, elegies, villanelles, dramatic monologues, haiku. Rhyme schemes (ABAB), internal rhyme, half-rhyme. Explain how form reinforces meaning."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A poem has 14 lines ending in a rhyming couplet. What form is it likely to be?",
+          "steps": [
+            "14 lines suggests a sonnet.",
+            "A final couplet suggests Shakespearean."
+          ],
+          "answer": "A Shakespearean (English) sonnet"
+        },
+        "key_points": [
+          "Name the metre and say why it matters.",
+          "Volta marks a turn.",
+          "Enjambment creates flow."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A line running on to the next without punctuation is…",
+          "options": [
+            "refrain",
+            "enjambment",
+            "caesura",
+            "end-stop"
+          ],
+          "answer": 1,
+          "hint": "Run-on.",
+          "explain": "Enjambment."
+        },
+        {
+          "q": "A poem lamenting the dead is an…",
+          "options": [
+            "elegy",
+            "ode",
+            "ballad",
+            "epic"
+          ],
+          "answer": 0,
+          "hint": "Mourning.",
+          "explain": "Elegy."
+        },
+        {
+          "q": "The turn in a sonnet is the…",
+          "options": [
+            "octave",
+            "couplet only",
+            "caesura",
+            "volta"
+          ],
+          "answer": 3,
+          "hint": "Turn.",
+          "explain": "Volta."
+        },
+        {
+          "q": "da-DUM is an…",
+          "options": [
+            "dactyl",
+            "spondee",
+            "iamb",
+            "trochee"
+          ],
+          "answer": 2,
+          "hint": "Unstressed-stressed.",
+          "explain": "Iamb."
+        },
+        {
+          "q": "Poetry without regular metre or rhyme is…",
+          "options": [
+            "a villanelle",
+            "free verse",
+            "blank verse",
+            "a sonnet"
+          ],
+          "answer": 1,
+          "hint": "Free.",
+          "explain": "Free verse."
+        }
+      ]
+    },
+    {
+      "code": "imagery-symbolism-and-figurative-language",
+      "title": "Imagery, symbolism and figurative language",
+      "summary": "Analyse metaphor, symbol, sound devices and tone.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Writers use figurative language to create layers of meaning.",
+        "sections": [
+          {
+            "heading": "Figures of speech",
+            "body": [
+              "Simile, metaphor, extended metaphor (conceit), personification, metonymy, synecdoche, hyperbole, oxymoron, paradox, apostrophe. Symbolism (objects representing ideas), motifs (recurring images), allegory."
+            ]
+          },
+          {
+            "heading": "Sound and tone",
+            "body": [
+              "Alliteration, assonance, consonance, sibilance, onomatopoeia. Tone (bitter, elegiac, celebratory) and mood. Always analyse effect: connotations, emotional impact, link to theme."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In Things Fall Apart, what might the locusts symbolise?",
+          "steps": [
+            "They arrive suddenly, are welcomed, then consume the land.",
+            "This mirrors the arrival of colonisers."
+          ],
+          "answer": "The coming of the Europeans/colonial invasion"
+        },
+        "key_points": [
+          "Name the device and its effect.",
+          "Track motifs across a text.",
+          "Comment on connotations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Bright darkness\" is an…",
+          "options": [
+            "alliteration",
+            "oxymoron",
+            "simile",
+            "onomatopoeia"
+          ],
+          "answer": 1,
+          "hint": "Contradiction.",
+          "explain": "Oxymoron."
+        },
+        {
+          "q": "Repeated initial consonant sounds are…",
+          "options": [
+            "alliteration",
+            "assonance",
+            "rhyme",
+            "sibilance only"
+          ],
+          "answer": 0,
+          "hint": "Starts.",
+          "explain": "Alliteration."
+        },
+        {
+          "q": "A recurring image across a text is a…",
+          "options": [
+            "climax",
+            "foil",
+            "volta",
+            "motif"
+          ],
+          "answer": 3,
+          "hint": "Repeated.",
+          "explain": "Motif."
+        },
+        {
+          "q": "Addressing an absent person or object is…",
+          "options": [
+            "irony",
+            "hyperbole",
+            "apostrophe",
+            "personification"
+          ],
+          "answer": 2,
+          "hint": "O Death!",
+          "explain": "Apostrophe."
+        },
+        {
+          "q": "A whole story with a hidden moral or political meaning is an…",
+          "options": [
+            "epigram",
+            "allegory",
+            "elegy",
+            "ode"
+          ],
+          "answer": 1,
+          "hint": "Animal Farm.",
+          "explain": "Allegory."
+        }
+      ]
+    },
+    {
+      "code": "african-poetry",
+      "title": "African poetry",
+      "summary": "Analyse themes and techniques of African poets.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "African poetry voices identity, history, protest and celebration.",
+        "sections": [
+          {
+            "heading": "Movements and poets",
+            "body": [
+              "Négritude (Léopold Senghor, David Diop) celebrated African identity. Nigerian poets: Christopher Okigbo, J. P. Clark (Night Rain), Gabriel Okara (Piano and Drums), Wole Soyinka (Telephone Conversation), Niyi Osundare, Tanure Ojaide. Later voices: Lenrie Peters, Kofi Awoonor, Warsan Shire."
+            ]
+          },
+          {
+            "heading": "Themes and techniques",
+            "body": [
+              "Culture conflict (tradition vs Western modernity), colonialism and racism, nature and the environment (Niger Delta), war (Nigerian Civil War), exile. Oral features: repetition, proverbs, call-and-response, drum rhythms, praise poetry and dirges."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What conflict does Okara's \"Piano and Drums\" explore?",
+          "steps": [
+            "Drums represent traditional Africa; the piano represents the West.",
+            "The speaker is torn between them."
+          ],
+          "answer": "The tension between African tradition and Western culture"
+        },
+        "key_points": [
+          "Négritude affirmed African identity.",
+          "Culture conflict is a major theme.",
+          "Oral traditions shape form."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Négritude was led by…",
+          "options": [
+            "Ngũgĩ",
+            "Buchi Emecheta",
+            "Léopold Senghor",
+            "Chinua Achebe"
+          ],
+          "answer": 2,
+          "hint": "Senegal.",
+          "explain": "Senghor."
+        },
+        {
+          "q": "\"Telephone Conversation\" satirises…",
+          "options": [
+            "romance",
+            "racism",
+            "farming",
+            "war heroes"
+          ],
+          "answer": 1,
+          "hint": "Landlady.",
+          "explain": "Racism."
+        },
+        {
+          "q": "Christopher Okigbo died during the…",
+          "options": [
+            "Nigerian Civil War",
+            "First World War",
+            "colonial conquest",
+            "Second World War"
+          ],
+          "answer": 0,
+          "hint": "1967.",
+          "explain": "Nigerian Civil War."
+        },
+        {
+          "q": "Niyi Osundare's poetry often focuses on…",
+          "options": [
+            "space travel",
+            "European royalty",
+            "only love",
+            "the environment and ordinary people"
+          ],
+          "answer": 3,
+          "hint": "Farmer-born poet.",
+          "explain": "Environment and people."
+        },
+        {
+          "q": "Call-and-response comes from…",
+          "options": [
+            "blank verse",
+            "haiku",
+            "oral tradition",
+            "sonnet form"
+          ],
+          "answer": 2,
+          "hint": "Performance.",
+          "explain": "Oral tradition."
+        }
+      ]
+    },
+    {
+      "code": "romantic-and-victorian-poetry",
+      "title": "Romantic and Victorian poetry",
+      "summary": "Explore key ideas and poets of the Romantic and Victorian periods.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Nineteenth-century English poetry responded to revolution, industry and doubt.",
+        "sections": [
+          {
+            "heading": "Romanticism",
+            "body": [
+              "Late 18th–early 19th century: emotion, imagination, nature, the sublime, the individual, childhood, rebellion. Wordsworth (\"spontaneous overflow of powerful feelings\"), Coleridge, Blake (Songs of Innocence and of Experience), Keats (odes), Shelley, Byron."
+            ]
+          },
+          {
+            "heading": "Victorian poetry",
+            "body": [
+              "Industrialisation, empire, faith and science (Darwin), social conscience. Tennyson (In Memoriam), Browning's dramatic monologues (My Last Duchess), Christina Rossetti, Elizabeth Barrett Browning, Hardy's pessimism."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What poetic form is Browning's \"My Last Duchess\"?",
+          "steps": [
+            "A single speaker addresses a silent listener.",
+            "The speaker reveals himself unintentionally."
+          ],
+          "answer": "A dramatic monologue"
+        },
+        "key_points": [
+          "Romantics valued nature and imagination.",
+          "Victorians wrestled with faith and change.",
+          "Dramatic monologues reveal character."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Ode to a Nightingale\" was written by…",
+          "options": [
+            "Tennyson",
+            "John Keats",
+            "Robert Browning",
+            "Thomas Hardy"
+          ],
+          "answer": 1,
+          "hint": "Odes.",
+          "explain": "Keats."
+        },
+        {
+          "q": "The Romantics emphasised…",
+          "options": [
+            "emotion and nature",
+            "reason and order only",
+            "city life",
+            "science only"
+          ],
+          "answer": 0,
+          "hint": "Feeling.",
+          "explain": "Emotion and nature."
+        },
+        {
+          "q": "Songs of Innocence and of Experience is by…",
+          "options": [
+            "Wordsworth",
+            "Byron",
+            "Shelley",
+            "William Blake"
+          ],
+          "answer": 3,
+          "hint": "Engraver.",
+          "explain": "Blake."
+        },
+        {
+          "q": "A major source of Victorian religious doubt was…",
+          "options": [
+            "Romanticism",
+            "the Renaissance",
+            "Darwin's theory of evolution",
+            "the printing press"
+          ],
+          "answer": 2,
+          "hint": "Science.",
+          "explain": "Darwin."
+        },
+        {
+          "q": "Awe mixed with terror at nature's power is the…",
+          "options": [
+            "grotesque",
+            "sublime",
+            "pastoral",
+            "picturesque"
+          ],
+          "answer": 1,
+          "hint": "Romantic.",
+          "explain": "Sublime."
+        }
+      ]
+    },
+    {
+      "code": "narrative-voice-and-structure",
+      "title": "Narrative voice and structure",
+      "summary": "Analyse narrators, point of view, time and structure in prose fiction.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "How a story is told shapes how readers respond to it.",
+        "sections": [
+          {
+            "heading": "Narrative voice",
+            "body": [
+              "First-person (intimate, possibly unreliable), third-person omniscient (all-knowing), third-person limited (one consciousness), second-person. Free indirect discourse blends narrator and character voice. Unreliable narrators (Nick in The Great Gatsby; Kambili's limited understanding in Purple Hibiscus)."
+            ]
+          },
+          {
+            "heading": "Structure",
+            "body": [
+              "Linear vs non-linear chronology; flashback (analepsis), flash-forward (prolepsis), frame narratives, multiple narrators (Half of a Yellow Sun), epistolary novels, cyclical structure, foreshadowing, climax, denouement."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why might Adichie use multiple perspectives in Half of a Yellow Sun?",
+          "steps": [
+            "Different characters experience the war differently.",
+            "It gives a fuller view of history and class."
+          ],
+          "answer": "To show the Biafran war from varied social and personal viewpoints"
+        },
+        "key_points": [
+          "Identify voice and its effect.",
+          "Unreliable narrators shape trust.",
+          "Chronology affects suspense."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A narrator who knows everything is…",
+          "options": [
+            "second person",
+            "omniscient",
+            "limited",
+            "unreliable"
+          ],
+          "answer": 1,
+          "hint": "All-knowing.",
+          "explain": "Omniscient."
+        },
+        {
+          "q": "A story told through letters is…",
+          "options": [
+            "epistolary",
+            "picaresque",
+            "allegorical",
+            "stream of consciousness"
+          ],
+          "answer": 0,
+          "hint": "Letters.",
+          "explain": "Epistolary."
+        },
+        {
+          "q": "A flashback is also called…",
+          "options": [
+            "prolepsis",
+            "denouement",
+            "exposition",
+            "analepsis"
+          ],
+          "answer": 3,
+          "hint": "Back.",
+          "explain": "Analepsis."
+        },
+        {
+          "q": "The resolution after the climax is the…",
+          "options": [
+            "rising action",
+            "inciting incident",
+            "denouement",
+            "exposition"
+          ],
+          "answer": 2,
+          "hint": "Unravelling.",
+          "explain": "Denouement."
+        },
+        {
+          "q": "A narrator whose account cannot be fully trusted is…",
+          "options": [
+            "impersonal",
+            "unreliable",
+            "omniscient",
+            "objective"
+          ],
+          "answer": 1,
+          "hint": "Biased.",
+          "explain": "Unreliable."
+        }
+      ]
+    },
+    {
+      "code": "characterisation",
+      "title": "Characterisation",
+      "summary": "Analyse how writers create and develop characters.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Characters carry a text's themes and conflicts.",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "Direct characterisation (narrator tells) vs indirect (actions, speech, thoughts, appearance, others' reactions). Names and symbols attached to characters. Round vs flat; dynamic vs static characters."
+            ]
+          },
+          {
+            "heading": "Functions",
+            "body": [
+              "Protagonist and antagonist, foil (contrasting character — Obierika to Okonkwo), confidant, chorus figure. Character arcs and motivation; characters as representatives of social groups or ideas."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does Obierika function in Things Fall Apart?",
+          "steps": [
+            "He is reflective where Okonkwo is rash.",
+            "He questions tradition and highlights Okonkwo's rigidity."
+          ],
+          "answer": "He is a foil to Okonkwo"
+        },
+        "key_points": [
+          "Direct vs indirect characterisation.",
+          "Foils highlight traits.",
+          "Trace character arcs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A character who contrasts with another to highlight traits is a…",
+          "options": [
+            "foil",
+            "narrator",
+            "antagonist",
+            "chorus"
+          ],
+          "answer": 0,
+          "hint": "Contrast.",
+          "explain": "Foil."
+        },
+        {
+          "q": "A character who changes significantly is…",
+          "options": [
+            "static",
+            "flat",
+            "stock",
+            "dynamic"
+          ],
+          "answer": 3,
+          "hint": "Develops.",
+          "explain": "Dynamic."
+        },
+        {
+          "q": "Revealing character through dialogue and action is…",
+          "options": [
+            "exposition",
+            "foreshadowing",
+            "indirect characterisation",
+            "direct characterisation"
+          ],
+          "answer": 2,
+          "hint": "Show.",
+          "explain": "Indirect."
+        },
+        {
+          "q": "A one-dimensional character is…",
+          "options": [
+            "complex",
+            "flat",
+            "round",
+            "dynamic"
+          ],
+          "answer": 1,
+          "hint": "Simple.",
+          "explain": "Flat."
+        },
+        {
+          "q": "The character opposing the protagonist is the…",
+          "options": [
+            "antagonist",
+            "foil",
+            "confidant",
+            "narrator"
+          ],
+          "answer": 0,
+          "hint": "Opponent.",
+          "explain": "Antagonist."
+        }
+      ]
+    },
+    {
+      "code": "the-african-novel",
+      "title": "The African novel",
+      "summary": "Study themes and techniques of major African novels.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The African novel responds to colonialism, independence and contemporary life.",
+        "sections": [
+          {
+            "heading": "Key works",
+            "body": [
+              "Chinua Achebe (Things Fall Apart, Arrow of God, No Longer at Ease, A Man of the People), Ngũgĩ wa Thiong'o (Weep Not, Child; A Grain of Wheat), Buchi Emecheta (The Joys of Motherhood), Mariama Bâ (So Long a Letter), Chimamanda Ngozi Adichie, Ben Okri (The Famished Road), Elechi Amadi (The Concubine)."
+            ]
+          },
+          {
+            "heading": "Themes and techniques",
+            "body": [
+              "Pre-colonial society, the colonial encounter, post-independence disillusionment, corruption, gender and motherhood, war, migration. Techniques: proverbs (\"the palm-oil with which words are eaten\"), oral storytelling, magical realism (Okri), Africanised English."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why did Achebe write Things Fall Apart?",
+          "steps": [
+            "To counter colonial depictions of Africans as without culture.",
+            "He shows a complex Igbo society before colonialism."
+          ],
+          "answer": "To present Igbo society's complexity and challenge colonial stereotypes"
+        },
+        "key_points": [
+          "Achebe used proverbs and oral style.",
+          "Themes span colonialism to migration.",
+          "Gender in Emecheta and Bâ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "So Long a Letter is by…",
+          "options": [
+            "Adichie",
+            "Mariama Bâ",
+            "Buchi Emecheta",
+            "Flora Nwapa"
+          ],
+          "answer": 1,
+          "hint": "Senegal.",
+          "explain": "Mariama Bâ."
+        },
+        {
+          "q": "The Famished Road uses…",
+          "options": [
+            "magical realism",
+            "strict realism only",
+            "science fiction",
+            "verse"
+          ],
+          "answer": 0,
+          "hint": "Spirit child.",
+          "explain": "Magical realism."
+        },
+        {
+          "q": "A Man of the People satirises…",
+          "options": [
+            "colonial schools",
+            "European kings",
+            "Greek gods",
+            "post-independence politics"
+          ],
+          "answer": 3,
+          "hint": "Chief Nanga.",
+          "explain": "Post-independence politics."
+        },
+        {
+          "q": "Ngũgĩ later chose to write mainly in…",
+          "options": [
+            "Latin",
+            "Hausa",
+            "Gĩkũyũ",
+            "French"
+          ],
+          "answer": 2,
+          "hint": "Decolonising.",
+          "explain": "Gĩkũyũ."
+        },
+        {
+          "q": "Achebe described proverbs as the \"palm-oil with which…\"",
+          "options": [
+            "wars are won",
+            "words are eaten",
+            "yams are cooked",
+            "kings are crowned"
+          ],
+          "answer": 1,
+          "hint": "Igbo saying.",
+          "explain": "Words are eaten."
+        }
+      ]
+    },
+    {
+      "code": "postcolonial-literature-and-theory",
+      "title": "Postcolonial literature and theory",
+      "summary": "Apply postcolonial ideas to literary texts.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Postcolonial criticism examines how literature represents empire and its aftermath.",
+        "sections": [
+          {
+            "heading": "Key ideas",
+            "body": [
+              "Edward Said's Orientalism (the West constructs \"the Other\"); writing back to the empire; hybridity and mimicry (Homi Bhabha); language debate (Achebe vs Ngũgĩ); subaltern voices (Spivak)."
+            ]
+          },
+          {
+            "heading": "Applying the lens",
+            "body": [
+              "Achebe's critique of Conrad's Heart of Darkness as racist; rewriting colonial texts (Wide Sargasso Sea from Jane Eyre); identity, displacement and diaspora (Americanah); neo-colonialism and economic dependence."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What was Achebe's criticism of Heart of Darkness?",
+          "steps": [
+            "Africa is a backdrop and Africans are dehumanised.",
+            "He called it racist."
+          ],
+          "answer": "It dehumanises Africans and uses Africa merely as a setting for European drama"
+        },
+        "key_points": [
+          "The \"Other\" is constructed by colonial discourse.",
+          "Texts \"write back\".",
+          "Language choice is political."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Orientalism was written by…",
+          "options": [
+            "Chinua Achebe",
+            "Frantz Fanon",
+            "Edward Said",
+            "Homi Bhabha"
+          ],
+          "answer": 2,
+          "hint": "Palestinian-American.",
+          "explain": "Edward Said."
+        },
+        {
+          "q": "Wide Sargasso Sea responds to…",
+          "options": [
+            "Beowulf",
+            "Jane Eyre",
+            "Hamlet",
+            "Things Fall Apart"
+          ],
+          "answer": 1,
+          "hint": "Bertha.",
+          "explain": "Jane Eyre."
+        },
+        {
+          "q": "Mixing of cultures in postcolonial identity is…",
+          "options": [
+            "hybridity",
+            "naturalism",
+            "catharsis",
+            "satire"
+          ],
+          "answer": 0,
+          "hint": "Bhabha.",
+          "explain": "Hybridity."
+        },
+        {
+          "q": "Americanah explores…",
+          "options": [
+            "Greek myth",
+            "medieval knights",
+            "space colonies",
+            "race, migration and identity"
+          ],
+          "answer": 3,
+          "hint": "Ifemelu.",
+          "explain": "Race and migration."
+        },
+        {
+          "q": "Continued economic control after independence is…",
+          "options": [
+            "modernism",
+            "romanticism",
+            "neo-colonialism",
+            "Négritude"
+          ],
+          "answer": 2,
+          "hint": "New colonialism.",
+          "explain": "Neo-colonialism."
+        }
+      ]
+    },
+    {
+      "code": "gothic-literature",
+      "title": "Gothic literature",
+      "summary": "Identify Gothic conventions and their cultural meanings.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The Gothic explores fear, the supernatural and hidden desires.",
+        "sections": [
+          {
+            "heading": "Conventions",
+            "body": [
+              "Isolated settings (castles, ruins), the supernatural, the double, transgression, madness, persecuted heroines, villains, secrets, the uncanny, pathetic fallacy, heightened emotion."
+            ]
+          },
+          {
+            "heading": "Key texts and meanings",
+            "body": [
+              "Walpole's The Castle of Otranto; Mary Shelley's Frankenstein (science and responsibility); Stevenson's Jekyll and Hyde (duality); Stoker's Dracula (fear of the foreign and sexuality). Gothic reflects anxieties about science, gender, empire and class; African and postcolonial Gothic uses spirits and haunted histories."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What anxiety does Frankenstein explore?",
+          "steps": [
+            "Victor creates life without considering consequences.",
+            "It reflects fears about scientific ambition."
+          ],
+          "answer": "The dangers of unchecked scientific ambition and responsibility"
+        },
+        "key_points": [
+          "Gothic settings create dread.",
+          "The double and the uncanny.",
+          "Gothic reflects cultural anxieties."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The first Gothic novel is usually said to be…",
+          "options": [
+            "Jane Eyre",
+            "The Castle of Otranto",
+            "Frankenstein",
+            "Dracula"
+          ],
+          "answer": 1,
+          "hint": "Walpole 1764.",
+          "explain": "The Castle of Otranto."
+        },
+        {
+          "q": "Jekyll and Hyde explores…",
+          "options": [
+            "duality of human nature",
+            "romance only",
+            "war",
+            "farming"
+          ],
+          "answer": 0,
+          "hint": "Two selves.",
+          "explain": "Duality."
+        },
+        {
+          "q": "The familiar made strange and unsettling is the…",
+          "options": [
+            "sublime",
+            "picturesque",
+            "comic",
+            "uncanny"
+          ],
+          "answer": 3,
+          "hint": "Freud.",
+          "explain": "Uncanny."
+        },
+        {
+          "q": "Weather mirroring mood is…",
+          "options": [
+            "oxymoron",
+            "zeugma",
+            "pathetic fallacy",
+            "hyperbole"
+          ],
+          "answer": 2,
+          "hint": "Storms.",
+          "explain": "Pathetic fallacy."
+        },
+        {
+          "q": "Frankenstein was written by…",
+          "options": [
+            "Jane Austen",
+            "Mary Shelley",
+            "Bram Stoker",
+            "Emily Brontë"
+          ],
+          "answer": 1,
+          "hint": "1818.",
+          "explain": "Mary Shelley."
+        }
+      ]
+    },
+    {
+      "code": "feminist-and-gender-readings",
+      "title": "Feminist and gender readings",
+      "summary": "Apply feminist criticism to texts.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Feminist criticism examines how literature represents gender and power.",
+        "sections": [
+          {
+            "heading": "Ideas",
+            "body": [
+              "Patriarchy and the male gaze; women as silenced, objectified or idealised (angel in the house vs madwoman in the attic); Simone de Beauvoir (\"one is not born a woman\"); Virginia Woolf's A Room of One's Own; African womanism and Stiwanism (Molara Ogundipe)."
+            ]
+          },
+          {
+            "heading": "Applying it",
+            "body": [
+              "Ask: whose voices are heard? How are women's roles constrained? Examples: Ekwefi and Ezinma in Things Fall Apart, Nnu Ego in The Joys of Motherhood, Ramatoulaye in So Long a Letter, Beatrice in Purple Hibiscus. Also consider masculinity (Okonkwo's fear of weakness)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How could a feminist reading interpret Nnu Ego's fate in The Joys of Motherhood?",
+          "steps": [
+            "Her worth is tied to bearing children.",
+            "She dies alone despite sacrifice."
+          ],
+          "answer": "It exposes how patriarchy defines women only through motherhood"
+        },
+        "key_points": [
+          "Ask whose voice is heard.",
+          "African womanism adapts feminism.",
+          "Masculinity is also gendered."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A Room of One's Own was written by…",
+          "options": [
+            "Virginia Woolf",
+            "Simone de Beauvoir",
+            "Buchi Emecheta",
+            "Toni Morrison"
+          ],
+          "answer": 0,
+          "hint": "Essay.",
+          "explain": "Virginia Woolf."
+        },
+        {
+          "q": "\"The male gaze\" refers to…",
+          "options": [
+            "men's eyesight",
+            "a novel title",
+            "a poetic metre",
+            "depicting women from a male viewpoint"
+          ],
+          "answer": 3,
+          "hint": "Perspective.",
+          "explain": "Male viewpoint."
+        },
+        {
+          "q": "Stiwanism is associated with…",
+          "options": [
+            "Aristotle",
+            "T. S. Eliot",
+            "Molara Ogundipe",
+            "Edward Said"
+          ],
+          "answer": 2,
+          "hint": "Nigerian critic.",
+          "explain": "Molara Ogundipe."
+        },
+        {
+          "q": "Okonkwo's fear of being seen as weak relates to…",
+          "options": [
+            "Gothic",
+            "masculinity",
+            "satire",
+            "metre"
+          ],
+          "answer": 1,
+          "hint": "Gender.",
+          "explain": "Masculinity."
+        },
+        {
+          "q": "In Purple Hibiscus, Beatrice suffers mainly from…",
+          "options": [
+            "domestic abuse",
+            "war",
+            "exile",
+            "famine"
+          ],
+          "answer": 0,
+          "hint": "Papa.",
+          "explain": "Domestic abuse."
+        }
+      ]
+    },
+    {
+      "code": "marxist-and-historicist-readings",
+      "title": "Marxist and historicist readings",
+      "summary": "Apply Marxist and new historicist approaches to literature.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "These approaches connect texts to economics, class and history.",
+        "sections": [
+          {
+            "heading": "Marxist criticism",
+            "body": [
+              "Class conflict, base and superstructure, ideology, false consciousness, commodification, the proletariat vs bourgeoisie. Ask: who holds power and wealth? Examples: Ngũgĩ's Petals of Blood, Dickens's Hard Times, Sembène Ousmane's God's Bits of Wood (railway strike)."
+            ]
+          },
+          {
+            "heading": "Historicism",
+            "body": [
+              "New historicism reads texts alongside other documents of their time; literature both reflects and shapes power. Consider the context of production (when written) and reception (how readers respond in different eras)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How could a Marxist read A Man of the People?",
+          "steps": [
+            "Politicians accumulate wealth while ordinary people suffer.",
+            "The elite exploit the masses."
+          ],
+          "answer": "As a critique of elite exploitation and class inequality after independence"
+        },
+        "key_points": [
+          "Class and power are central.",
+          "Context of production and reception.",
+          "Literature shapes ideology."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Marxist criticism focuses on…",
+          "options": [
+            "class and economic power",
+            "metre",
+            "the unconscious",
+            "gender only"
+          ],
+          "answer": 0,
+          "hint": "Marx.",
+          "explain": "Class."
+        },
+        {
+          "q": "God's Bits of Wood depicts a…",
+          "options": [
+            "royal wedding",
+            "war in space",
+            "Gothic castle",
+            "railway workers' strike"
+          ],
+          "answer": 3,
+          "hint": "Sembène.",
+          "explain": "Railway strike."
+        },
+        {
+          "q": "Ideas that make inequality seem natural are…",
+          "options": [
+            "symbolism",
+            "alliteration",
+            "ideology",
+            "catharsis"
+          ],
+          "answer": 2,
+          "hint": "Belief systems.",
+          "explain": "Ideology."
+        },
+        {
+          "q": "New historicism compares literary texts with…",
+          "options": [
+            "nothing",
+            "other documents of their time",
+            "only later novels",
+            "scientific laws"
+          ],
+          "answer": 1,
+          "hint": "Co-texts.",
+          "explain": "Other contemporary documents."
+        },
+        {
+          "q": "How readers in different eras respond is the context of…",
+          "options": [
+            "reception",
+            "production",
+            "metre",
+            "genre"
+          ],
+          "answer": 0,
+          "hint": "Response.",
+          "explain": "Reception."
+        }
+      ]
+    },
+    {
+      "code": "literary-periods-and-movements",
+      "title": "Literary periods and movements",
+      "summary": "Place texts in literary periods from the Renaissance to the contemporary.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Knowing literary movements helps explain style and themes.",
+        "sections": [
+          {
+            "heading": "Periods",
+            "body": [
+              "Renaissance (Shakespeare, Marlowe), Metaphysical poets (Donne — conceits), Restoration, Augustan (Pope — satire, reason), Romantic, Victorian, Modernism (Eliot, Woolf, Joyce — fragmentation, stream of consciousness), Postmodernism (irony, metafiction)."
+            ]
+          },
+          {
+            "heading": "African and global movements",
+            "body": [
+              "Négritude, the Harlem Renaissance (Langston Hughes), first-generation African writers (Achebe, Soyinka, Okigbo), the Mbari Club and Ibadan, second generation (Osundare, Osofisan), third generation and diaspora (Adichie, Habila, Oyeyemi)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What technique is typical of Modernist fiction?",
+          "steps": [
+            "Modernists experimented with representing thought.",
+            "Stream of consciousness."
+          ],
+          "answer": "Stream of consciousness"
+        },
+        "key_points": [
+          "Match texts to movements.",
+          "Modernism fragments form.",
+          "Three generations of Nigerian writers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Metaphysical poetry is known for…",
+          "options": [
+            "nature worship",
+            "stream of consciousness",
+            "elaborate conceits",
+            "free verse"
+          ],
+          "answer": 2,
+          "hint": "Donne.",
+          "explain": "Conceits."
+        },
+        {
+          "q": "The Waste Land (1922) is a key text of…",
+          "options": [
+            "Renaissance",
+            "Modernism",
+            "Romanticism",
+            "Augustan satire"
+          ],
+          "answer": 1,
+          "hint": "T. S. Eliot.",
+          "explain": "Modernism."
+        },
+        {
+          "q": "The Mbari Club was a writers' club in…",
+          "options": [
+            "Ibadan",
+            "London",
+            "Paris",
+            "Accra"
+          ],
+          "answer": 0,
+          "hint": "Nigeria.",
+          "explain": "Ibadan."
+        },
+        {
+          "q": "Langston Hughes is associated with the…",
+          "options": [
+            "Négritude only",
+            "Gothic",
+            "Metaphysical poets",
+            "Harlem Renaissance"
+          ],
+          "answer": 3,
+          "hint": "New York.",
+          "explain": "Harlem Renaissance."
+        },
+        {
+          "q": "Fiction that draws attention to its own fictionality is…",
+          "options": [
+            "allegory",
+            "elegy",
+            "metafiction",
+            "realism"
+          ],
+          "answer": 2,
+          "hint": "Self-aware.",
+          "explain": "Metafiction."
+        }
+      ]
+    },
+    {
+      "code": "close-reading-and-extract-analysis",
+      "title": "Close reading and extract analysis",
+      "summary": "Analyse extracts precisely using quotations and terminology.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Close reading looks at how specific words and choices create meaning.",
+        "sections": [
+          {
+            "heading": "Method",
+            "body": [
+              "Read the extract twice; locate it in the whole text; annotate language (diction, imagery), form, structure, tone and characterisation. Use short embedded quotations. Zoom in on single words and their connotations."
+            ]
+          },
+          {
+            "heading": "Writing",
+            "body": [
+              "Paragraphs: point, evidence, analysis, link (to question, context or whole text). Discuss writer's methods (\"Achebe uses…\") and effects on the reader. Offer alternative interpretations; avoid feature-spotting without analysis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Rewrite more analytically: \"The writer uses a simile.\"",
+          "steps": [
+            "Name the simile and quote it.",
+            "Explain its effect and link to theme."
+          ],
+          "answer": "Quote the simile, explain its connotations and link the effect to the theme or character"
+        },
+        "key_points": [
+          "Embed short quotations.",
+          "Analyse effects, not just features.",
+          "Link the extract to the whole text."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An embedded quotation is…",
+          "options": [
+            "a paraphrase",
+            "a footnote",
+            "woven into your own sentence",
+            "a long indented block always"
+          ],
+          "answer": 2,
+          "hint": "Integrated.",
+          "explain": "Woven into your sentence."
+        },
+        {
+          "q": "Feature-spotting means…",
+          "options": [
+            "comparing texts",
+            "naming devices without analysis",
+            "analysing deeply",
+            "using context"
+          ],
+          "answer": 1,
+          "hint": "Weak.",
+          "explain": "Naming without analysis."
+        },
+        {
+          "q": "Word choice is also called…",
+          "options": [
+            "diction",
+            "syntax",
+            "metre",
+            "genre"
+          ],
+          "answer": 0,
+          "hint": "Words.",
+          "explain": "Diction."
+        },
+        {
+          "q": "Sentence structure is…",
+          "options": [
+            "diction",
+            "imagery",
+            "tone",
+            "syntax"
+          ],
+          "answer": 3,
+          "hint": "Order.",
+          "explain": "Syntax."
+        },
+        {
+          "q": "Strong analysis considers…",
+          "options": [
+            "the author's biography only",
+            "word counts",
+            "alternative interpretations",
+            "only plot summary"
+          ],
+          "answer": 2,
+          "hint": "Multiple readings.",
+          "explain": "Alternative interpretations."
+        }
+      ]
+    },
+    {
+      "code": "comparative-essay-writing",
+      "title": "Comparative essay writing",
+      "summary": "Plan and write comparative essays across texts.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Comparison essays explore similarities and differences in themes and methods.",
+        "sections": [
+          {
+            "heading": "Planning",
+            "body": [
+              "Decode the question; identify key terms; choose a thesis. Select comparable points (themes, characters, methods, context). Structure: integrated (both texts in each paragraph) is stronger than block comparison."
+            ]
+          },
+          {
+            "heading": "Writing",
+            "body": [
+              "Use comparative connectives (similarly, whereas, in contrast, likewise). Balance both texts. Combine AOs: analysis of methods, context, connections, critical views. Conclude by answering the question directly with a judgement."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which structure is generally stronger in a comparative essay?",
+          "steps": [
+            "Block structure separates the texts.",
+            "Integrated structure compares throughout."
+          ],
+          "answer": "Integrated comparison, discussing both texts in each paragraph"
+        },
+        "key_points": [
+          "Integrate comparison.",
+          "Use comparative connectives.",
+          "Make a clear judgement."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a comparative connective?",
+          "options": [
+            "because",
+            "whereas",
+            "firstly",
+            "moreover"
+          ],
+          "answer": 1,
+          "hint": "Contrast.",
+          "explain": "Whereas."
+        },
+        {
+          "q": "A thesis statement should…",
+          "options": [
+            "answer the question with an argument",
+            "summarise the plot",
+            "list quotations",
+            "describe the author's life"
+          ],
+          "answer": 0,
+          "hint": "Argument.",
+          "explain": "Answer with an argument."
+        },
+        {
+          "q": "Block comparison means…",
+          "options": [
+            "comparing in every sentence",
+            "ignoring one text",
+            "using tables",
+            "writing about one text then the other"
+          ],
+          "answer": 3,
+          "hint": "Separate.",
+          "explain": "One then the other."
+        },
+        {
+          "q": "Critical views should be…",
+          "options": [
+            "ignored",
+            "invented",
+            "engaged with and evaluated",
+            "copied without comment"
+          ],
+          "answer": 2,
+          "hint": "Debate.",
+          "explain": "Engaged with."
+        },
+        {
+          "q": "A strong conclusion…",
+          "options": [
+            "lists devices",
+            "makes a judgement on the question",
+            "introduces new texts",
+            "repeats the introduction exactly"
+          ],
+          "answer": 1,
+          "hint": "Answer.",
+          "explain": "Makes a judgement."
+        }
+      ]
     }
   ]
 }

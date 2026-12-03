@@ -13,6 +13,23 @@ Level: A-Level (A-Level (AS and A2)). Skill codes follow `SUBJECT.STRAND.TOPIC` 
 5. Fields
 6. Nuclear and particle physics
 7. Practical skills
+8. Projectile motion
+9. Circular motion
+10. Simple harmonic motion
+11. Thermal physics
+12. Ideal gases and kinetic theory
+13. Gravitational fields and orbits
+14. Electric fields
+15. Capacitors
+16. Magnetic fields and forces
+17. Electromagnetic induction
+18. Alternating current
+19. The photoelectric effect and photons
+20. Energy levels and wave–particle duality
+21. Radioactive decay
+22. Nuclear energy: fission and fusion
+23. Astrophysics and cosmology
+24. Medical physics
 
 ## Per topic
 

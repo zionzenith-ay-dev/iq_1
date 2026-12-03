@@ -719,6 +719,1672 @@
           "explain": "Spread."
         }
       ]
+    },
+    {
+      "code": "proteins-and-enzymes",
+      "title": "Proteins and enzymes",
+      "summary": "Relate protein structure to function and explain enzyme action and inhibition.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Proteins do most of the work in cells; enzymes are protein catalysts.",
+        "sections": [
+          {
+            "heading": "Protein structure",
+            "body": [
+              "Amino acids join by peptide bonds (condensation). Primary (sequence), secondary (α-helix, β-sheet — hydrogen bonds), tertiary (ionic, disulfide, hydrogen bonds, hydrophobic interactions), quaternary (several chains, e.g. haemoglobin). Fibrous (collagen) vs globular (enzymes). Biuret test: purple."
+            ]
+          },
+          {
+            "heading": "Enzymes",
+            "body": [
+              "Induced-fit model: substrate binding changes the active site shape and lowers activation energy. Rate affected by temperature (denaturation above optimum), pH, substrate and enzyme concentration. Competitive inhibitors bind the active site; non-competitive bind elsewhere and change its shape."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does increasing substrate concentration overcome a competitive inhibitor?",
+          "steps": [
+            "Inhibitor and substrate compete for the active site.",
+            "More substrate wins more collisions."
+          ],
+          "answer": "More substrate molecules out-compete the inhibitor for active sites"
+        },
+        "key_points": [
+          "Four levels of protein structure.",
+          "Induced fit lowers Ea.",
+          "Competitive vs non-competitive inhibition."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Bonds broken when an enzyme denatures are mainly in its…",
+          "options": [
+            "tertiary structure",
+            "primary structure",
+            "peptide bonds only",
+            "DNA"
+          ],
+          "answer": 0,
+          "hint": "Shape.",
+          "explain": "Tertiary structure."
+        },
+        {
+          "q": "The biuret test turns purple with…",
+          "options": [
+            "starch",
+            "glucose",
+            "lipids",
+            "proteins"
+          ],
+          "answer": 3,
+          "hint": "Peptide bonds.",
+          "explain": "Proteins."
+        },
+        {
+          "q": "A non-competitive inhibitor binds…",
+          "options": [
+            "to the substrate",
+            "to DNA",
+            "away from the active site",
+            "to the active site"
+          ],
+          "answer": 2,
+          "hint": "Allosteric.",
+          "explain": "Elsewhere on the enzyme."
+        },
+        {
+          "q": "Haemoglobin has quaternary structure because it has…",
+          "options": [
+            "only β-sheets",
+            "more than one polypeptide",
+            "a single chain",
+            "no amino acids"
+          ],
+          "answer": 1,
+          "hint": "Four chains.",
+          "explain": "Several polypeptides."
+        },
+        {
+          "q": "α-helices are held by…",
+          "options": [
+            "hydrogen bonds",
+            "disulfide bridges only",
+            "ionic bonds only",
+            "peptide bonds"
+          ],
+          "answer": 0,
+          "hint": "Secondary.",
+          "explain": "Hydrogen bonds."
+        }
+      ]
+    },
+    {
+      "code": "nucleic-acids-and-dna-replication",
+      "title": "Nucleic acids and DNA replication",
+      "summary": "Describe DNA and RNA structure, semi-conservative replication and ATP.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Nucleic acids store and transfer genetic information.",
+        "sections": [
+          {
+            "heading": "Structure",
+            "body": [
+              "Nucleotides: pentose sugar, phosphate, base. DNA: double helix, deoxyribose, bases A–T and C–G joined by hydrogen bonds, antiparallel strands, phosphodiester backbone. RNA: single-stranded, ribose, uracil replaces thymine. ATP: adenine, ribose, three phosphates; hydrolysis releases energy."
+            ]
+          },
+          {
+            "heading": "Replication",
+            "body": [
+              "Semi-conservative: helicase unzips; free nucleotides pair with each template strand; DNA polymerase joins nucleotides (5′ → 3′). Evidence: Meselson and Stahl's ¹⁵N/¹⁴N experiment. Mutations may occur during replication."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A DNA sample has 30% adenine. What percentage is cytosine?",
+          "steps": [
+            "A = T = 30%, so A + T = 60%.",
+            "C + G = 40%, so C = 20%."
+          ],
+          "answer": "20%"
+        },
+        "key_points": [
+          "A–T, C–G pairing.",
+          "Replication is semi-conservative.",
+          "ATP releases energy on hydrolysis."
+        ]
+      },
+      "practice": [
+        {
+          "q": "RNA contains the base…",
+          "options": [
+            "neither",
+            "uracil",
+            "thymine",
+            "both"
+          ],
+          "answer": 1,
+          "hint": "Replaces T.",
+          "explain": "Uracil."
+        },
+        {
+          "q": "The enzyme that unwinds DNA is…",
+          "options": [
+            "helicase",
+            "DNA polymerase",
+            "ligase only",
+            "amylase"
+          ],
+          "answer": 0,
+          "hint": "Unzips.",
+          "explain": "Helicase."
+        },
+        {
+          "q": "Meselson and Stahl showed replication is…",
+          "options": [
+            "conservative",
+            "dispersive",
+            "random",
+            "semi-conservative"
+          ],
+          "answer": 3,
+          "hint": "¹⁵N.",
+          "explain": "Semi-conservative."
+        },
+        {
+          "q": "Bonds between complementary bases are…",
+          "options": [
+            "peptide bonds",
+            "ionic bonds",
+            "hydrogen bonds",
+            "phosphodiester bonds"
+          ],
+          "answer": 2,
+          "hint": "Weak.",
+          "explain": "Hydrogen bonds."
+        },
+        {
+          "q": "The sugar in DNA is…",
+          "options": [
+            "sucrose",
+            "deoxyribose",
+            "ribose",
+            "glucose"
+          ],
+          "answer": 1,
+          "hint": "D in DNA.",
+          "explain": "Deoxyribose."
+        }
+      ]
+    },
+    {
+      "code": "cell-membranes-and-transport",
+      "title": "Cell membranes and transport",
+      "summary": "Explain the fluid mosaic model, diffusion, osmosis and active transport.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Membranes control what enters and leaves cells.",
+        "sections": [
+          {
+            "heading": "Fluid mosaic model",
+            "body": [
+              "Phospholipid bilayer with hydrophilic heads and hydrophobic tails; proteins (channels, carriers), cholesterol (stability), glycoproteins and glycolipids (cell recognition, receptors)."
+            ]
+          },
+          {
+            "heading": "Transport",
+            "body": [
+              "Simple diffusion; facilitated diffusion via channel/carrier proteins; osmosis — water moves from higher to lower water potential (ψ; pure water = 0); active transport uses ATP and carrier proteins against a gradient; co-transport (sodium–glucose in the ileum, basis of oral rehydration therapy); endocytosis and exocytosis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A cell with ψ = −400 kPa is placed in a solution of −200 kPa. Which way does water move?",
+          "steps": [
+            "Water moves to lower (more negative) ψ.",
+            "The cell is more negative."
+          ],
+          "answer": "Into the cell"
+        },
+        "key_points": [
+          "Fluid mosaic model.",
+          "Osmosis down a ψ gradient.",
+          "Active transport uses ATP."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The water potential of pure water is…",
+          "options": [
+            "0 kPa",
+            "−100 kPa",
+            "+100 kPa",
+            "infinite"
+          ],
+          "answer": 0,
+          "hint": "Maximum.",
+          "explain": "0 kPa."
+        },
+        {
+          "q": "Moving ions against a gradient uses…",
+          "options": [
+            "diffusion",
+            "osmosis",
+            "facilitated diffusion",
+            "active transport"
+          ],
+          "answer": 3,
+          "hint": "ATP.",
+          "explain": "Active transport."
+        },
+        {
+          "q": "Oral rehydration solutions work because of…",
+          "options": [
+            "simple diffusion of starch",
+            "exocytosis",
+            "sodium–glucose co-transport",
+            "phagocytosis"
+          ],
+          "answer": 2,
+          "hint": "Ileum.",
+          "explain": "Co-transport."
+        },
+        {
+          "q": "Cholesterol in membranes…",
+          "options": [
+            "codes proteins",
+            "regulates fluidity",
+            "stores energy only",
+            "carries oxygen"
+          ],
+          "answer": 1,
+          "hint": "Stability.",
+          "explain": "Regulates fluidity."
+        },
+        {
+          "q": "Glycoproteins act in…",
+          "options": [
+            "cell recognition",
+            "photosynthesis",
+            "DNA replication",
+            "muscle contraction"
+          ],
+          "answer": 0,
+          "hint": "Receptors.",
+          "explain": "Cell recognition."
+        }
+      ]
+    },
+    {
+      "code": "cell-division-mitosis-and-meiosis",
+      "title": "Cell division: mitosis and meiosis",
+      "summary": "Compare the cell cycle, mitosis and meiosis and their roles.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Cells divide for growth, repair and reproduction.",
+        "sections": [
+          {
+            "heading": "Cell cycle and mitosis",
+            "body": [
+              "Interphase (G1, S — DNA replication, G2), mitosis (prophase, metaphase, anaphase, telophase), cytokinesis. Produces two genetically identical diploid cells. Uncontrolled division causes cancer; many anticancer drugs target the cell cycle. Mitotic index = cells in mitosis / total cells."
+            ]
+          },
+          {
+            "heading": "Meiosis",
+            "body": [
+              "Two divisions produce four genetically different haploid gametes. Variation by crossing over (prophase I), independent assortment (metaphase I) and random fertilisation. Non-disjunction can cause conditions such as Down syndrome."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Human cells have 46 chromosomes. How many in a sperm cell?",
+          "steps": [
+            "Meiosis halves the number.",
+            "46 ÷ 2."
+          ],
+          "answer": "23"
+        },
+        "key_points": [
+          "Mitosis: identical diploid cells.",
+          "Meiosis: varied haploid gametes.",
+          "Crossing over and independent assortment."
+        ]
+      },
+      "practice": [
+        {
+          "q": "DNA replicates during…",
+          "options": [
+            "cytokinesis",
+            "S phase of interphase",
+            "anaphase",
+            "telophase"
+          ],
+          "answer": 1,
+          "hint": "Synthesis.",
+          "explain": "S phase."
+        },
+        {
+          "q": "Chromosomes line up at the equator in…",
+          "options": [
+            "metaphase",
+            "prophase",
+            "anaphase",
+            "telophase"
+          ],
+          "answer": 0,
+          "hint": "Middle.",
+          "explain": "Metaphase."
+        },
+        {
+          "q": "Crossing over occurs in…",
+          "options": [
+            "metaphase II",
+            "anaphase II",
+            "interphase",
+            "prophase I"
+          ],
+          "answer": 3,
+          "hint": "Chiasmata.",
+          "explain": "Prophase I."
+        },
+        {
+          "q": "Meiosis produces…",
+          "options": [
+            "four diploid cells",
+            "one cell",
+            "four haploid cells",
+            "two diploid cells"
+          ],
+          "answer": 2,
+          "hint": "Gametes.",
+          "explain": "Four haploid cells."
+        },
+        {
+          "q": "Failure of chromosomes to separate is…",
+          "options": [
+            "mutation repair",
+            "non-disjunction",
+            "crossing over",
+            "replication"
+          ],
+          "answer": 1,
+          "hint": "Extra chromosome.",
+          "explain": "Non-disjunction."
+        }
+      ]
+    },
+    {
+      "code": "the-immune-system",
+      "title": "The immune system",
+      "summary": "Explain non-specific defences, the specific immune response, vaccines and antibodies.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The immune system distinguishes self from non-self.",
+        "sections": [
+          {
+            "heading": "Defences",
+            "body": [
+              "Barriers (skin, mucus, stomach acid), inflammation, phagocytosis (phagocytes engulf and digest pathogens and present antigens). Specific response: T cells (helper, cytotoxic) — cell-mediated; B cells produce antibodies — humoral; memory cells give faster secondary responses."
+            ]
+          },
+          {
+            "heading": "Antibodies and vaccines",
+            "body": [
+              "Antibodies are Y-shaped proteins with variable regions that bind specific antigens (agglutination). Active vs passive immunity; vaccination programmes (polio eradication in Nigeria, measles, yellow fever) and herd immunity. HIV attacks helper T cells. Monoclonal antibodies in pregnancy tests and ELISA."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is the secondary immune response faster?",
+          "steps": [
+            "Memory cells remain after first exposure.",
+            "They divide rapidly on re-exposure."
+          ],
+          "answer": "Memory cells recognise the antigen and rapidly produce antibodies"
+        },
+        "key_points": [
+          "Phagocytes are non-specific.",
+          "B cells make antibodies.",
+          "Memory cells and vaccines."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Antibodies are produced by…",
+          "options": [
+            "helper T cells",
+            "plasma cells (B cells)",
+            "red blood cells",
+            "platelets"
+          ],
+          "answer": 1,
+          "hint": "Humoral.",
+          "explain": "Plasma cells."
+        },
+        {
+          "q": "HIV mainly destroys…",
+          "options": [
+            "helper T cells",
+            "red blood cells",
+            "neurons",
+            "platelets"
+          ],
+          "answer": 0,
+          "hint": "CD4.",
+          "explain": "Helper T cells."
+        },
+        {
+          "q": "Receiving antibodies from breast milk gives…",
+          "options": [
+            "active immunity",
+            "no immunity",
+            "autoimmunity",
+            "passive immunity"
+          ],
+          "answer": 3,
+          "hint": "Not made by baby.",
+          "explain": "Passive."
+        },
+        {
+          "q": "Protection of unvaccinated people when most are vaccinated is…",
+          "options": [
+            "phagocytosis",
+            "allergy",
+            "herd immunity",
+            "autoimmunity"
+          ],
+          "answer": 2,
+          "hint": "Community.",
+          "explain": "Herd immunity."
+        },
+        {
+          "q": "Molecules that trigger an immune response are…",
+          "options": [
+            "hormones",
+            "antigens",
+            "antibodies",
+            "enzymes"
+          ],
+          "answer": 1,
+          "hint": "Non-self.",
+          "explain": "Antigens."
+        }
+      ]
+    },
+    {
+      "code": "gas-exchange-systems",
+      "title": "Gas exchange systems",
+      "summary": "Compare gas exchange in mammals, fish, insects and plants, and lung disease.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Gas exchange surfaces are adapted for rapid diffusion.",
+        "sections": [
+          {
+            "heading": "Adaptations",
+            "body": [
+              "Large surface area, thin barrier, steep concentration gradient (ventilation and blood flow). Fick's law: rate ∝ SA × difference / thickness. Mammals: alveoli; fish: gills with counter-current flow; insects: tracheae and spiracles; leaves: stomata and spongy mesophyll."
+            ]
+          },
+          {
+            "heading": "Ventilation and disease",
+            "body": [
+              "Inspiration: diaphragm contracts, external intercostals contract, volume up, pressure down. Pulmonary ventilation = tidal volume × breathing rate. Tuberculosis, asthma, emphysema (smoking) and pollution reduce gas exchange."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Tidal volume is 0.5 dm³ and breathing rate 12 min⁻¹. Pulmonary ventilation?",
+          "steps": [
+            "PV = TV × rate.",
+            "= 0.5 × 12 = 6 dm³ min⁻¹."
+          ],
+          "answer": "6 dm³ min⁻¹"
+        },
+        "key_points": [
+          "Large area, thin, steep gradient.",
+          "Counter-current in fish gills.",
+          "PV = TV × rate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Counter-current flow in gills maintains…",
+          "options": [
+            "a concentration gradient along the gill",
+            "equal concentrations",
+            "zero diffusion",
+            "high CO₂ in blood"
+          ],
+          "answer": 0,
+          "hint": "Opposite flow.",
+          "explain": "A gradient."
+        },
+        {
+          "q": "During inspiration the diaphragm…",
+          "options": [
+            "relaxes and domes",
+            "stays still",
+            "moves up",
+            "contracts and flattens"
+          ],
+          "answer": 3,
+          "hint": "Volume up.",
+          "explain": "Contracts and flattens."
+        },
+        {
+          "q": "Insects exchange gases through…",
+          "options": [
+            "gills",
+            "skin only",
+            "tracheae and spiracles",
+            "lungs"
+          ],
+          "answer": 2,
+          "hint": "Tubes.",
+          "explain": "Tracheae."
+        },
+        {
+          "q": "Emphysema reduces gas exchange by…",
+          "options": [
+            "producing antibodies",
+            "destroying alveolar walls",
+            "thickening bones",
+            "increasing surface area"
+          ],
+          "answer": 1,
+          "hint": "Smoking.",
+          "explain": "Destroying alveoli."
+        },
+        {
+          "q": "Plants exchange gases through…",
+          "options": [
+            "stomata",
+            "xylem",
+            "roots only",
+            "phloem"
+          ],
+          "answer": 0,
+          "hint": "Leaf pores.",
+          "explain": "Stomata."
+        }
+      ]
+    },
+    {
+      "code": "mammalian-circulation-and-the-heart",
+      "title": "Mammalian circulation and the heart",
+      "summary": "Explain the cardiac cycle, blood vessels, haemoglobin and tissue fluid.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Mammals have a double circulation powered by a four-chambered heart.",
+        "sections": [
+          {
+            "heading": "Heart and vessels",
+            "body": [
+              "Cardiac cycle: atrial systole, ventricular systole (AV valves shut), diastole. SAN pacemaker → AVN → bundle of His → Purkyne fibres. Cardiac output = stroke volume × heart rate. Arteries (thick elastic walls), veins (valves), capillaries (one cell thick). Tissue fluid forms by hydrostatic pressure."
+            ]
+          },
+          {
+            "heading": "Haemoglobin",
+            "body": [
+              "Oxygen dissociation curve is sigmoid (cooperative binding). Bohr effect: high CO₂ shifts the curve right, releasing more O₂ to respiring tissues. Fetal haemoglobin and llama haemoglobin have higher affinity. Sickle-cell anaemia changes haemoglobin structure (common in West Africa)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Stroke volume 70 cm³, heart rate 72 bpm. Cardiac output?",
+          "steps": [
+            "CO = SV × HR.",
+            "70 × 72 = 5040 cm³ min⁻¹."
+          ],
+          "answer": "≈ 5.0 dm³ min⁻¹"
+        },
+        "key_points": [
+          "SAN is the pacemaker.",
+          "CO = SV × HR.",
+          "Bohr effect shifts the curve right."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The heart's natural pacemaker is the…",
+          "options": [
+            "atrioventricular node",
+            "aorta",
+            "vena cava",
+            "sinoatrial node"
+          ],
+          "answer": 3,
+          "hint": "SAN.",
+          "explain": "SAN."
+        },
+        {
+          "q": "Veins contain valves to…",
+          "options": [
+            "exchange gases",
+            "make blood cells",
+            "prevent backflow",
+            "increase pressure"
+          ],
+          "answer": 2,
+          "hint": "Low pressure.",
+          "explain": "Prevent backflow."
+        },
+        {
+          "q": "High CO₂ makes haemoglobin…",
+          "options": [
+            "stop working",
+            "release oxygen more readily",
+            "hold oxygen more tightly",
+            "turn blue"
+          ],
+          "answer": 1,
+          "hint": "Bohr.",
+          "explain": "Release O₂."
+        },
+        {
+          "q": "Fetal haemoglobin has a higher affinity so it can…",
+          "options": [
+            "take O₂ from maternal blood",
+            "release CO₂ faster",
+            "avoid the placenta",
+            "carry glucose"
+          ],
+          "answer": 0,
+          "hint": "Placenta.",
+          "explain": "Take O₂ from mother."
+        },
+        {
+          "q": "Tissue fluid is forced out of capillaries by…",
+          "options": [
+            "osmosis only",
+            "active transport",
+            "gravity",
+            "hydrostatic pressure"
+          ],
+          "answer": 3,
+          "hint": "Arterial end.",
+          "explain": "Hydrostatic pressure."
+        }
+      ]
+    },
+    {
+      "code": "transport-in-plants",
+      "title": "Transport in plants",
+      "summary": "Explain water movement in xylem and translocation in phloem.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Plants move water upwards in xylem and sugars both ways in phloem.",
+        "sections": [
+          {
+            "heading": "Xylem",
+            "body": [
+              "Water enters roots by osmosis; apoplast and symplast pathways; Casparian strip forces water through endodermis cells. Cohesion–tension: transpiration pulls a continuous water column (cohesion via hydrogen bonds, adhesion to walls). Transpiration affected by light, temperature, humidity, wind; measured by a potometer. Xerophytes (e.g. in the Sahel) reduce water loss."
+            ]
+          },
+          {
+            "heading": "Phloem",
+            "body": [
+              "Translocation of sucrose from sources (leaves) to sinks (roots, fruits) through sieve tubes with companion cells. Mass flow hypothesis: active loading creates high pressure at sources. Evidence: ringing experiments and aphid stylets."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does transpiration increase on a windy day?",
+          "steps": [
+            "Wind removes water vapour near stomata.",
+            "This steepens the diffusion gradient."
+          ],
+          "answer": "Wind maintains a steep water-vapour gradient by removing humid air"
+        },
+        "key_points": [
+          "Cohesion–tension moves water.",
+          "Phloem moves sucrose by mass flow.",
+          "Xerophytes conserve water."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Water travels up the stem in the…",
+          "options": [
+            "phloem",
+            "cortex only",
+            "epidermis",
+            "xylem"
+          ],
+          "answer": 3,
+          "hint": "Dead tubes.",
+          "explain": "Xylem."
+        },
+        {
+          "q": "The Casparian strip blocks the…",
+          "options": [
+            "phloem",
+            "stomata",
+            "apoplast pathway",
+            "symplast pathway"
+          ],
+          "answer": 2,
+          "hint": "Suberin.",
+          "explain": "Apoplast."
+        },
+        {
+          "q": "A potometer measures…",
+          "options": [
+            "root growth",
+            "water uptake",
+            "sugar transport",
+            "photosynthesis rate directly"
+          ],
+          "answer": 1,
+          "hint": "Transpiration estimate.",
+          "explain": "Water uptake."
+        },
+        {
+          "q": "A sink in translocation is a…",
+          "options": [
+            "region using or storing sugar",
+            "leaf making sugar",
+            "stoma",
+            "xylem vessel"
+          ],
+          "answer": 0,
+          "hint": "Destination.",
+          "explain": "Region using sugar."
+        },
+        {
+          "q": "Sunken stomata and thick cuticles are adaptations of…",
+          "options": [
+            "hydrophytes",
+            "mesophytes only",
+            "algae",
+            "xerophytes"
+          ],
+          "answer": 3,
+          "hint": "Dry.",
+          "explain": "Xerophytes."
+        }
+      ]
+    },
+    {
+      "code": "photosynthesis",
+      "title": "Photosynthesis",
+      "summary": "Explain the light-dependent reactions, the Calvin cycle and limiting factors.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Photosynthesis converts light energy into chemical energy in chloroplasts.",
+        "sections": [
+          {
+            "heading": "Light-dependent reactions",
+            "body": [
+              "In thylakoid membranes: photosystems absorb light; photolysis of water releases O₂, H⁺ and electrons; electron transport chain drives chemiosmosis to make ATP; NADP is reduced to NADPH."
+            ]
+          },
+          {
+            "heading": "Light-independent reactions",
+            "body": [
+              "Calvin cycle in the stroma: RuBisCO fixes CO₂ with RuBP to form GP; ATP and NADPH reduce GP to TP; TP makes glucose and regenerates RuBP. Limiting factors: light intensity, CO₂ concentration, temperature. C4 plants (maize, sugar cane) suit hot tropical climates."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where does the oxygen released in photosynthesis come from?",
+          "steps": [
+            "Light splits water molecules.",
+            "This is photolysis."
+          ],
+          "answer": "Water (photolysis)"
+        },
+        "key_points": [
+          "Light reactions make ATP and NADPH.",
+          "RuBisCO fixes CO₂.",
+          "The scarcest factor limits rate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Calvin cycle occurs in the…",
+          "options": [
+            "mitochondrion",
+            "nucleus",
+            "stroma",
+            "thylakoid"
+          ],
+          "answer": 2,
+          "hint": "Fluid.",
+          "explain": "Stroma."
+        },
+        {
+          "q": "The enzyme that fixes CO₂ is…",
+          "options": [
+            "helicase",
+            "RuBisCO",
+            "ATP synthase",
+            "amylase"
+          ],
+          "answer": 1,
+          "hint": "Most abundant enzyme.",
+          "explain": "RuBisCO."
+        },
+        {
+          "q": "Photolysis splits…",
+          "options": [
+            "water",
+            "glucose",
+            "CO₂",
+            "ATP"
+          ],
+          "answer": 0,
+          "hint": "Light.",
+          "explain": "Water."
+        },
+        {
+          "q": "In bright light at low CO₂, the limiting factor is…",
+          "options": [
+            "light",
+            "chlorophyll",
+            "water",
+            "CO₂ concentration"
+          ],
+          "answer": 3,
+          "hint": "Scarcest.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Maize is efficient in hot climates because it is a…",
+          "options": [
+            "CAM fern",
+            "parasite",
+            "C4 plant",
+            "C3 plant"
+          ],
+          "answer": 2,
+          "hint": "Pathway.",
+          "explain": "C4 plant."
+        }
+      ]
+    },
+    {
+      "code": "respiration",
+      "title": "Respiration",
+      "summary": "Explain glycolysis, the link reaction, Krebs cycle, oxidative phosphorylation and anaerobic respiration.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Respiration releases energy from glucose to make ATP.",
+        "sections": [
+          {
+            "heading": "Aerobic respiration",
+            "body": [
+              "Glycolysis (cytoplasm): glucose → 2 pyruvate, net 2 ATP, 2 NADH. Link reaction: pyruvate → acetyl CoA + CO₂. Krebs cycle (matrix): CO₂, NADH, FADH₂, ATP. Oxidative phosphorylation (inner membrane): electron transport chain, chemiosmosis, ATP synthase; oxygen is the final electron acceptor."
+            ]
+          },
+          {
+            "heading": "Anaerobic and respiratory substrates",
+            "body": [
+              "Without oxygen: animals make lactate (muscle fatigue); yeast makes ethanol + CO₂ (bread, palm wine fermentation). Respiratory quotient RQ = CO₂ produced / O₂ consumed: carbohydrate 1.0, lipid ≈ 0.7, protein ≈ 0.9."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does the electron transport chain stop without oxygen?",
+          "steps": [
+            "Oxygen is the final electron acceptor.",
+            "Electrons cannot leave the chain."
+          ],
+          "answer": "No final electron acceptor, so electrons back up and ATP synthesis stops"
+        },
+        "key_points": [
+          "Four stages of aerobic respiration.",
+          "O₂ is the final electron acceptor.",
+          "RQ indicates the substrate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Glycolysis occurs in the…",
+          "options": [
+            "mitochondrial matrix",
+            "cristae",
+            "nucleus",
+            "cytoplasm"
+          ],
+          "answer": 3,
+          "hint": "Outside mitochondria.",
+          "explain": "Cytoplasm."
+        },
+        {
+          "q": "Most ATP is made during…",
+          "options": [
+            "link reaction",
+            "fermentation",
+            "oxidative phosphorylation",
+            "glycolysis"
+          ],
+          "answer": 2,
+          "hint": "Chemiosmosis.",
+          "explain": "Oxidative phosphorylation."
+        },
+        {
+          "q": "Anaerobic respiration in human muscle produces…",
+          "options": [
+            "glycogen",
+            "lactate",
+            "ethanol",
+            "oxygen"
+          ],
+          "answer": 1,
+          "hint": "Fatigue.",
+          "explain": "Lactate."
+        },
+        {
+          "q": "An RQ of 0.7 suggests the substrate is…",
+          "options": [
+            "lipid",
+            "carbohydrate",
+            "protein",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "Fats.",
+          "explain": "Lipid."
+        },
+        {
+          "q": "The Krebs cycle takes place in the…",
+          "options": [
+            "cytoplasm",
+            "stroma",
+            "cell membrane",
+            "mitochondrial matrix"
+          ],
+          "answer": 3,
+          "hint": "Inside.",
+          "explain": "Matrix."
+        }
+      ]
+    },
+    {
+      "code": "nervous-coordination-and-muscles",
+      "title": "Nervous coordination and muscles",
+      "summary": "Explain action potentials, synapses and sliding-filament muscle contraction.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Neurones transmit electrical impulses that coordinate responses.",
+        "sections": [
+          {
+            "heading": "Nerve impulses",
+            "body": [
+              "Resting potential ≈ −70 mV maintained by the Na⁺/K⁺ pump. Action potential: depolarisation (Na⁺ in), repolarisation (K⁺ out), refractory period. All-or-nothing. Speed increased by myelination (saltatory conduction), axon diameter and temperature."
+            ]
+          },
+          {
+            "heading": "Synapses and muscles",
+            "body": [
+              "Synapse: Ca²⁺ entry, acetylcholine release, diffusion, binding to receptors, acetylcholinesterase breakdown. Drugs and pesticides (organophosphates) act at synapses. Muscle: sliding filaments — Ca²⁺ exposes binding sites, myosin heads bind actin, ATP powers power strokes; sarcomere shortens."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the role of myelin?",
+          "steps": [
+            "Myelin insulates axons except at nodes of Ranvier.",
+            "Impulses jump between nodes."
+          ],
+          "answer": "It allows saltatory conduction, speeding impulses"
+        },
+        "key_points": [
+          "Na⁺ in, K⁺ out.",
+          "All-or-nothing impulses.",
+          "ATP powers muscle contraction."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Resting potential is about…",
+          "options": [
+            "−70 mV",
+            "+40 mV",
+            "0 mV",
+            "−200 mV"
+          ],
+          "answer": 0,
+          "hint": "Inside negative.",
+          "explain": "−70 mV."
+        },
+        {
+          "q": "Depolarisation is caused by…",
+          "options": [
+            "K⁺ entering",
+            "Cl⁻ leaving",
+            "Ca²⁺ leaving",
+            "Na⁺ entering"
+          ],
+          "answer": 3,
+          "hint": "Sodium.",
+          "explain": "Na⁺ entering."
+        },
+        {
+          "q": "Acetylcholine is broken down by…",
+          "options": [
+            "ATP synthase",
+            "lipase",
+            "acetylcholinesterase",
+            "amylase"
+          ],
+          "answer": 2,
+          "hint": "Clears synapse.",
+          "explain": "Acetylcholinesterase."
+        },
+        {
+          "q": "In muscle, calcium ions…",
+          "options": [
+            "block contraction",
+            "expose binding sites on actin",
+            "break down ATP",
+            "shorten myosin"
+          ],
+          "answer": 1,
+          "hint": "Tropomyosin.",
+          "explain": "Expose binding sites."
+        },
+        {
+          "q": "Impulses jump between nodes of Ranvier in…",
+          "options": [
+            "saltatory conduction",
+            "diffusion",
+            "osmosis",
+            "reflex arcs only"
+          ],
+          "answer": 0,
+          "hint": "Myelin.",
+          "explain": "Saltatory conduction."
+        }
+      ]
+    },
+    {
+      "code": "homeostasis-and-hormones",
+      "title": "Homeostasis and hormones",
+      "summary": "Explain negative feedback in blood glucose, water and temperature control.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Homeostasis keeps the internal environment within narrow limits.",
+        "sections": [
+          {
+            "heading": "Blood glucose",
+            "body": [
+              "Negative feedback: insulin (β cells) lowers glucose by uptake and glycogenesis; glucagon (α cells) raises it by glycogenolysis and gluconeogenesis; adrenaline via second messenger cAMP. Type 1 diabetes (no insulin) and Type 2 (insulin resistance, linked to diet and lifestyle)."
+            ]
+          },
+          {
+            "heading": "Kidneys and temperature",
+            "body": [
+              "Nephron: ultrafiltration, selective reabsorption (proximal tubule), loop of Henle (water potential gradient), ADH from the posterior pituitary increases water permeability of collecting ducts. Thermoregulation by the hypothalamus: sweating, vasodilation, shivering. Kidney dialysis and transplants."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A person is dehydrated. How does ADH change urine?",
+          "steps": [
+            "More ADH is released.",
+            "More water is reabsorbed."
+          ],
+          "answer": "More ADH, so a smaller volume of concentrated urine"
+        },
+        "key_points": [
+          "Negative feedback restores the norm.",
+          "Insulin lowers, glucagon raises glucose.",
+          "ADH controls water reabsorption."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Insulin is secreted by…",
+          "options": [
+            "β cells of the pancreas",
+            "α cells",
+            "the liver",
+            "the kidney"
+          ],
+          "answer": 0,
+          "hint": "Islets.",
+          "explain": "β cells."
+        },
+        {
+          "q": "Converting glycogen to glucose is…",
+          "options": [
+            "glycogenesis",
+            "gluconeogenesis",
+            "glycolysis",
+            "glycogenolysis"
+          ],
+          "answer": 3,
+          "hint": "Breakdown.",
+          "explain": "Glycogenolysis."
+        },
+        {
+          "q": "ADH is released from the…",
+          "options": [
+            "adrenal cortex",
+            "thyroid",
+            "posterior pituitary",
+            "pancreas"
+          ],
+          "answer": 2,
+          "hint": "Brain.",
+          "explain": "Posterior pituitary."
+        },
+        {
+          "q": "Ultrafiltration occurs in the…",
+          "options": [
+            "ureter",
+            "glomerulus/Bowman's capsule",
+            "loop of Henle",
+            "collecting duct"
+          ],
+          "answer": 1,
+          "hint": "High pressure.",
+          "explain": "Glomerulus."
+        },
+        {
+          "q": "Temperature is monitored by the…",
+          "options": [
+            "hypothalamus",
+            "cerebellum",
+            "medulla",
+            "pancreas"
+          ],
+          "answer": 0,
+          "hint": "Thermostat.",
+          "explain": "Hypothalamus."
+        }
+      ]
+    },
+    {
+      "code": "protein-synthesis-and-gene-expression",
+      "title": "Protein synthesis and gene expression",
+      "summary": "Explain transcription, translation, mutations and control of gene expression.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Genes are expressed as proteins through transcription and translation.",
+        "sections": [
+          {
+            "heading": "Protein synthesis",
+            "body": [
+              "Transcription in the nucleus: RNA polymerase makes pre-mRNA; splicing removes introns. Translation at ribosomes: tRNA anticodons pair with mRNA codons; amino acids join by peptide bonds. The genetic code is triplet, degenerate and non-overlapping."
+            ]
+          },
+          {
+            "heading": "Mutations and regulation",
+            "body": [
+              "Substitutions, insertions and deletions (frameshift). Transcription factors, the lac operon, epigenetics (DNA methylation, histone acetylation), stem cells (totipotent, pluripotent). Mutated proto-oncogenes and tumour suppressor genes cause cancer."
+            ]
+          }
+        ],
+        "example": {
+          "question": "The DNA template is TAC. What is the mRNA codon?",
+          "steps": [
+            "Complementary: T→A, A→U, C→G.",
+            "mRNA = AUG."
+          ],
+          "answer": "AUG (start codon)"
+        },
+        "key_points": [
+          "Transcription then translation.",
+          "Code is triplet and degenerate.",
+          "Frameshifts are severe."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Transcription occurs in the…",
+          "options": [
+            "Golgi",
+            "nucleus",
+            "ribosome",
+            "cytoplasm only"
+          ],
+          "answer": 1,
+          "hint": "DNA there.",
+          "explain": "Nucleus."
+        },
+        {
+          "q": "tRNA carries…",
+          "options": [
+            "amino acids",
+            "glucose",
+            "DNA",
+            "ATP only"
+          ],
+          "answer": 0,
+          "hint": "Anticodon.",
+          "explain": "Amino acids."
+        },
+        {
+          "q": "Non-coding regions removed by splicing are…",
+          "options": [
+            "exons",
+            "codons",
+            "promoters",
+            "introns"
+          ],
+          "answer": 3,
+          "hint": "Intervening.",
+          "explain": "Introns."
+        },
+        {
+          "q": "A deletion of one base causes a…",
+          "options": [
+            "no change",
+            "duplication",
+            "frameshift",
+            "silent mutation always"
+          ],
+          "answer": 2,
+          "hint": "Reading frame.",
+          "explain": "Frameshift."
+        },
+        {
+          "q": "The genetic code is degenerate meaning…",
+          "options": [
+            "it is random",
+            "several codons code for one amino acid",
+            "it changes over time",
+            "it overlaps"
+          ],
+          "answer": 1,
+          "hint": "Redundant.",
+          "explain": "Several codons per amino acid."
+        }
+      ]
+    },
+    {
+      "code": "inheritance-and-genetic-crosses",
+      "title": "Inheritance and genetic crosses",
+      "summary": "Solve monohybrid, dihybrid, sex-linked and codominance crosses and use chi-squared.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Genetic crosses predict the ratios of offspring phenotypes.",
+        "sections": [
+          {
+            "heading": "Crosses",
+            "body": [
+              "Monohybrid (3:1), dihybrid (9:3:3:1), codominance (sickle-cell trait HbA HbS), multiple alleles (ABO blood groups), sex linkage (haemophilia, colour blindness on X), autosomal linkage, epistasis."
+            ]
+          },
+          {
+            "heading": "Chi-squared test",
+            "body": [
+              "χ² = Σ(O − E)²/E; degrees of freedom = classes − 1; compare with the critical value at p = 0.05. If χ² < critical, differences are due to chance. Genetic counselling helps couples who are both AS carriers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Two carriers of sickle-cell trait (AS × AS) have a child. Probability the child is SS?",
+          "steps": [
+            "Gametes A and S from each parent.",
+            "AA : AS : SS = 1 : 2 : 1."
+          ],
+          "answer": "1/4 (25%)"
+        },
+        "key_points": [
+          "Know the classic ratios.",
+          "Sex-linked genes are on X.",
+          "χ² tests for chance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A dihybrid cross of two heterozygotes gives…",
+          "options": [
+            "3:1",
+            "1:2:1",
+            "1:1",
+            "9:3:3:1"
+          ],
+          "answer": 3,
+          "hint": "Two genes.",
+          "explain": "9:3:3:1."
+        },
+        {
+          "q": "Blood group AB shows…",
+          "options": [
+            "sex linkage",
+            "epistasis",
+            "codominance",
+            "recessiveness"
+          ],
+          "answer": 2,
+          "hint": "Both expressed.",
+          "explain": "Codominance."
+        },
+        {
+          "q": "Haemophilia is more common in males because it is…",
+          "options": [
+            "autosomal",
+            "X-linked recessive",
+            "Y-linked",
+            "dominant"
+          ],
+          "answer": 1,
+          "hint": "One X.",
+          "explain": "X-linked recessive."
+        },
+        {
+          "q": "Degrees of freedom for 4 phenotype classes is…",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "n − 1.",
+          "explain": "3."
+        },
+        {
+          "q": "One gene masking another gene's expression is…",
+          "options": [
+            "linkage",
+            "codominance",
+            "mutation",
+            "epistasis"
+          ],
+          "answer": 3,
+          "hint": "Interaction.",
+          "explain": "Epistasis."
+        }
+      ]
+    },
+    {
+      "code": "population-genetics-and-speciation",
+      "title": "Population genetics and speciation",
+      "summary": "Apply Hardy–Weinberg and explain natural selection and speciation.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Evolution is a change in allele frequencies in a population over time.",
+        "sections": [
+          {
+            "heading": "Hardy–Weinberg",
+            "body": [
+              "p + q = 1 and p² + 2pq + q² = 1, assuming large population, random mating, no mutation, migration or selection. Calculate carrier frequencies from the frequency of recessive phenotypes."
+            ]
+          },
+          {
+            "heading": "Selection and speciation",
+            "body": [
+              "Directional, stabilising and disruptive selection. Sickle-cell allele persists where malaria is common (heterozygote advantage). Allopatric speciation (geographical isolation) and sympatric speciation (reproductive isolation). Genetic drift and founder effects in small populations. Antibiotic resistance."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If 1 in 100 people show a recessive condition, find q.",
+          "steps": [
+            "q² = 0.01.",
+            "q = 0.1."
+          ],
+          "answer": "q = 0.1"
+        },
+        "key_points": [
+          "p + q = 1.",
+          "Selection changes allele frequency.",
+          "Isolation leads to speciation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If q = 0.3, p is…",
+          "options": [
+            "0.09",
+            "0.49",
+            "0.7",
+            "0.3"
+          ],
+          "answer": 2,
+          "hint": "1 − q.",
+          "explain": "0.7."
+        },
+        {
+          "q": "Heterozygote frequency is…",
+          "options": [
+            "p + q",
+            "2pq",
+            "p²",
+            "q²"
+          ],
+          "answer": 1,
+          "hint": "Carriers.",
+          "explain": "2pq."
+        },
+        {
+          "q": "Selection favouring the average phenotype is…",
+          "options": [
+            "stabilising",
+            "directional",
+            "disruptive",
+            "artificial"
+          ],
+          "answer": 0,
+          "hint": "Middle.",
+          "explain": "Stabilising."
+        },
+        {
+          "q": "Speciation due to geographical barriers is…",
+          "options": [
+            "sympatric",
+            "artificial",
+            "parallel",
+            "allopatric"
+          ],
+          "answer": 3,
+          "hint": "Other place.",
+          "explain": "Allopatric."
+        },
+        {
+          "q": "The sickle-cell allele is common in malarial regions because of…",
+          "options": [
+            "mutation pressure",
+            "no selection",
+            "heterozygote advantage",
+            "genetic drift only"
+          ],
+          "answer": 2,
+          "hint": "AS resists malaria.",
+          "explain": "Heterozygote advantage."
+        }
+      ]
+    },
+    {
+      "code": "gene-technology",
+      "title": "Gene technology",
+      "summary": "Explain PCR, recombinant DNA, genetic fingerprinting and genome editing.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Gene technology lets scientists read, copy and change DNA.",
+        "sections": [
+          {
+            "heading": "Techniques",
+            "body": [
+              "PCR: denature (95 °C), anneal primers (55 °C), extend with Taq polymerase (72 °C) — doubles DNA each cycle. Restriction enzymes cut at specific sites leaving sticky ends; ligase joins DNA into plasmid vectors; marker genes identify transformed cells. Gel electrophoresis separates fragments by size."
+            ]
+          },
+          {
+            "heading": "Applications and ethics",
+            "body": [
+              "Genetic fingerprinting (forensics, paternity), GM crops (Bt cowpea approved in Nigeria, pest resistance), insulin from bacteria, gene therapy, CRISPR-Cas9 editing, genome sequencing. Ethical, economic and safety debates."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Starting with one DNA molecule, how many after 10 PCR cycles?",
+          "steps": [
+            "Doubles each cycle: 2¹⁰.",
+            "= 1024."
+          ],
+          "answer": "1024"
+        },
+        "key_points": [
+          "PCR amplifies DNA.",
+          "Restriction enzymes and ligase.",
+          "Weigh benefits and ethics."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Taq polymerase is used in PCR because it…",
+          "options": [
+            "cuts DNA",
+            "joins plasmids",
+            "makes RNA",
+            "withstands high temperatures"
+          ],
+          "answer": 3,
+          "hint": "Hot spring bacteria.",
+          "explain": "Heat-stable."
+        },
+        {
+          "q": "Enzymes that cut DNA at specific sequences are…",
+          "options": [
+            "polymerases",
+            "helicases",
+            "restriction endonucleases",
+            "ligases"
+          ],
+          "answer": 2,
+          "hint": "Cut.",
+          "explain": "Restriction enzymes."
+        },
+        {
+          "q": "In gel electrophoresis, smaller fragments move…",
+          "options": [
+            "backwards",
+            "further",
+            "less far",
+            "not at all"
+          ],
+          "answer": 1,
+          "hint": "Through gel.",
+          "explain": "Further."
+        },
+        {
+          "q": "Bt cowpea is engineered for…",
+          "options": [
+            "pest resistance",
+            "drought only",
+            "faster cooking",
+            "colour"
+          ],
+          "answer": 0,
+          "hint": "Maruca pod borer.",
+          "explain": "Pest resistance."
+        },
+        {
+          "q": "A gene-editing tool is…",
+          "options": [
+            "Benedict's reagent",
+            "a potometer",
+            "an ELISA plate only",
+            "CRISPR-Cas9"
+          ],
+          "answer": 3,
+          "hint": "Edit.",
+          "explain": "CRISPR-Cas9."
+        }
+      ]
+    },
+    {
+      "code": "biodiversity-and-classification",
+      "title": "Biodiversity and classification",
+      "summary": "Measure biodiversity, classify organisms and explain conservation.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Biodiversity is the variety of life at genetic, species and ecosystem levels.",
+        "sections": [
+          {
+            "heading": "Classification",
+            "body": [
+              "Hierarchy: domain, kingdom, phylum, class, order, family, genus, species. Three domains: Bacteria, Archaea, Eukarya. Binomial names (Homo sapiens). Molecular evidence (DNA, proteins) refines phylogenetic trees."
+            ]
+          },
+          {
+            "heading": "Measuring and conserving",
+            "body": [
+              "Species richness and Simpson's index D = 1 − Σ(n/N)². Sampling with quadrats, transects, mark–release–recapture (N = n₁n₂/m). Threats: deforestation, poaching, pollution. Conservation: national parks (Yankari, Cross River), seed banks, zoos, CITES."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Mark–release–recapture: 40 marked; second sample 50 with 10 marked. Population?",
+          "steps": [
+            "N = n₁n₂/m.",
+            "= 40 × 50 / 10 = 200."
+          ],
+          "answer": "200"
+        },
+        "key_points": [
+          "Eight-rank hierarchy, three domains.",
+          "Simpson's index measures diversity.",
+          "In situ and ex situ conservation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The correct order is…",
+          "options": [
+            "kingdom, domain, class, phylum…",
+            "species first",
+            "genus, family, order…",
+            "domain, kingdom, phylum, class, order, family, genus, species"
+          ],
+          "answer": 3,
+          "hint": "Broad to narrow.",
+          "explain": "Domain → species."
+        },
+        {
+          "q": "A higher Simpson's index means…",
+          "options": [
+            "more individuals only",
+            "one species",
+            "greater diversity",
+            "lower diversity"
+          ],
+          "answer": 2,
+          "hint": "Closer to 1.",
+          "explain": "Greater diversity."
+        },
+        {
+          "q": "Seed banks are an example of…",
+          "options": [
+            "pollution",
+            "ex situ conservation",
+            "in situ conservation",
+            "deforestation"
+          ],
+          "answer": 1,
+          "hint": "Off site.",
+          "explain": "Ex situ."
+        },
+        {
+          "q": "The genus in Homo sapiens is…",
+          "options": [
+            "Homo",
+            "sapiens",
+            "Hominidae",
+            "Primates"
+          ],
+          "answer": 0,
+          "hint": "First name.",
+          "explain": "Homo."
+        },
+        {
+          "q": "Yankari is a…",
+          "options": [
+            "river",
+            "mountain range",
+            "city",
+            "national park/game reserve"
+          ],
+          "answer": 3,
+          "hint": "Bauchi.",
+          "explain": "Game reserve."
+        }
+      ]
     }
   ]
 }

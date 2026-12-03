@@ -519,6 +519,1868 @@
           "explain": "The solution."
         }
       ]
+    },
+    {
+      "code": "atomic-structure-and-electron-configuration",
+      "title": "Atomic structure and electron configuration",
+      "summary": "Use sub-shells, orbitals, ionisation energies and mass spectrometry.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Chemistry depends on how electrons are arranged in atoms.",
+        "sections": [
+          {
+            "heading": "Electron configuration",
+            "body": [
+              "Sub-shells s, p, d, f hold 2, 6, 10, 14 electrons. Fill order 1s 2s 2p 3s 3p 4s 3d… Fe: [Ar] 3d⁶ 4s². Cr and Cu are exceptions ([Ar] 3d⁵ 4s¹, [Ar] 3d¹⁰ 4s¹). Ions lose 4s electrons before 3d."
+            ]
+          },
+          {
+            "heading": "Ionisation energy and mass spectra",
+            "body": [
+              "First ionisation energy increases across a period (nuclear charge) and decreases down a group (distance, shielding). Dips occur at Al (3p) and S (pairing). Mass spectrometry gives isotopic abundances and relative atomic mass: Ar = Σ(mass × abundance)/100."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Chlorine is 75% ³⁵Cl and 25% ³⁷Cl. Find Ar.",
+          "steps": [
+            "(35 × 75 + 37 × 25)/100.",
+            "= 35.5."
+          ],
+          "answer": "35.5"
+        },
+        "key_points": [
+          "Know s, p, d capacities.",
+          "Ionisation trends and dips.",
+          "Ar from isotopic abundances."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Electron configuration of Na is…",
+          "options": [
+            "1s² 2s² 2p⁷",
+            "1s² 2s⁸ 3s¹",
+            "1s² 2p⁶ 3s²",
+            "1s² 2s² 2p⁶ 3s¹"
+          ],
+          "answer": 3,
+          "hint": "11 electrons.",
+          "explain": "1s² 2s² 2p⁶ 3s¹."
+        },
+        {
+          "q": "A d sub-shell holds up to…",
+          "options": [
+            "2",
+            "14",
+            "10 electrons",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Five orbitals.",
+          "explain": "10."
+        },
+        {
+          "q": "First ionisation energy down Group 1…",
+          "options": [
+            "doubles",
+            "decreases",
+            "increases",
+            "is constant"
+          ],
+          "answer": 1,
+          "hint": "Shielding.",
+          "explain": "Decreases."
+        },
+        {
+          "q": "Fe²⁺ has configuration…",
+          "options": [
+            "[Ar] 3d⁶",
+            "[Ar] 3d⁴ 4s²",
+            "[Ar] 3d⁵ 4s¹",
+            "[Ar] 4s² 3d⁴"
+          ],
+          "answer": 0,
+          "hint": "4s lost first.",
+          "explain": "[Ar] 3d⁶."
+        },
+        {
+          "q": "The dip in ionisation energy from Mg to Al is because Al's electron is in a…",
+          "options": [
+            "3s sub-shell",
+            "2p sub-shell",
+            "d sub-shell",
+            "3p sub-shell"
+          ],
+          "answer": 3,
+          "hint": "Higher energy.",
+          "explain": "3p sub-shell."
+        }
+      ]
+    },
+    {
+      "code": "amount-of-substance-and-calculations",
+      "title": "Amount of substance and calculations",
+      "summary": "Use moles, concentrations, gas volumes, yields and atom economy.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The mole links masses, volumes and particle numbers.",
+        "sections": [
+          {
+            "heading": "Moles",
+            "body": [
+              "n = m/M; n = cV (V in dm³); pV = nRT for gases; at r.t.p. 1 mol gas = 24 dm³. Avogadro constant 6.02 × 10²³ mol⁻¹. Empirical and molecular formulae from percentage composition."
+            ]
+          },
+          {
+            "heading": "Yields",
+            "body": [
+              "Percentage yield = actual/theoretical × 100. Atom economy = M of desired product / total M of reactants × 100 — higher atom economy means less waste, an aim of green chemistry. Titration calculations use mole ratios."
+            ]
+          }
+        ],
+        "example": {
+          "question": "25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.100 mol dm⁻³ HCl. Concentration of NaOH?",
+          "steps": [
+            "n(HCl) = 0.100 × 0.0200 = 0.00200 mol; ratio 1:1.",
+            "c = 0.00200/0.0250 = 0.0800 mol dm⁻³."
+          ],
+          "answer": "0.0800 mol dm⁻³"
+        },
+        "key_points": [
+          "n = m/M = cV.",
+          "Use mole ratios from equations.",
+          "Atom economy for green chemistry."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Moles in 4.0 g of NaOH (M = 40) are…",
+          "options": [
+            "0.10",
+            "10",
+            "1.0",
+            "0.40"
+          ],
+          "answer": 0,
+          "hint": "m/M.",
+          "explain": "0.10 mol."
+        },
+        {
+          "q": "Volume of 0.5 mol gas at r.t.p. is…",
+          "options": [
+            "24 dm³",
+            "48 dm³",
+            "6 dm³",
+            "12 dm³"
+          ],
+          "answer": 3,
+          "hint": "24 × 0.5.",
+          "explain": "12 dm³."
+        },
+        {
+          "q": "A compound with empirical formula CH₂ and M = 56 has molecular formula…",
+          "options": [
+            "C₃H₆",
+            "C₅H₁₀",
+            "C₄H₈",
+            "C₂H₄"
+          ],
+          "answer": 2,
+          "hint": "56/14.",
+          "explain": "C₄H₈."
+        },
+        {
+          "q": "Expected 10 g, obtained 8 g. Percentage yield is…",
+          "options": [
+            "20%",
+            "80%",
+            "125%",
+            "8%"
+          ],
+          "answer": 1,
+          "hint": "Actual/theoretical.",
+          "explain": "80%."
+        },
+        {
+          "q": "A reaction with one product only has atom economy of…",
+          "options": [
+            "100%",
+            "50%",
+            "0%",
+            "it depends on yield"
+          ],
+          "answer": 0,
+          "hint": "No waste.",
+          "explain": "100%."
+        }
+      ]
+    },
+    {
+      "code": "chemical-bonding-and-shapes-of-molecules",
+      "title": "Chemical bonding and shapes of molecules",
+      "summary": "Explain ionic, covalent and metallic bonding, VSEPR shapes and intermolecular forces.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Bonding and shape determine physical properties.",
+        "sections": [
+          {
+            "heading": "Bonds and shapes",
+            "body": [
+              "Ionic (lattice of ions), covalent (shared pairs; dative bonds), metallic (cations in delocalised electrons). VSEPR: electron pairs repel; lone pairs repel more. Shapes: linear 180°, trigonal planar 120°, tetrahedral 109.5°, pyramidal 107° (NH₃), bent 104.5° (H₂O), octahedral 90°."
+            ]
+          },
+          {
+            "heading": "Intermolecular forces",
+            "body": [
+              "Electronegativity differences create polar bonds. Forces: London (induced dipole), permanent dipole–dipole, hydrogen bonding (H on N, O, F). Hydrogen bonding explains water's high boiling point and ice being less dense than water."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Predict the shape and angle of NH₃.",
+          "steps": [
+            "N has 3 bonding pairs and 1 lone pair.",
+            "Lone pair repulsion squeezes the angle."
+          ],
+          "answer": "Pyramidal, 107°"
+        },
+        "key_points": [
+          "VSEPR predicts shapes.",
+          "Lone pairs repel more.",
+          "Hydrogen bonds are strongest IMFs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The shape of CH₄ is…",
+          "options": [
+            "tetrahedral",
+            "trigonal planar",
+            "linear",
+            "octahedral"
+          ],
+          "answer": 0,
+          "hint": "4 bonding pairs.",
+          "explain": "Tetrahedral."
+        },
+        {
+          "q": "The bond angle in water is about…",
+          "options": [
+            "109.5°",
+            "120°",
+            "180°",
+            "104.5°"
+          ],
+          "answer": 3,
+          "hint": "Two lone pairs.",
+          "explain": "104.5°."
+        },
+        {
+          "q": "Hydrogen bonding requires H bonded to…",
+          "options": [
+            "Cl or Br",
+            "any metal",
+            "N, O or F",
+            "C"
+          ],
+          "answer": 2,
+          "hint": "Highly electronegative.",
+          "explain": "N, O or F."
+        },
+        {
+          "q": "SF₆ is…",
+          "options": [
+            "pyramidal",
+            "octahedral",
+            "tetrahedral",
+            "linear"
+          ],
+          "answer": 1,
+          "hint": "6 pairs.",
+          "explain": "Octahedral."
+        },
+        {
+          "q": "A bond where both electrons come from one atom is…",
+          "options": [
+            "dative covalent",
+            "ionic",
+            "metallic",
+            "hydrogen"
+          ],
+          "answer": 0,
+          "hint": "Coordinate.",
+          "explain": "Dative covalent."
+        }
+      ]
+    },
+    {
+      "code": "energetics-and-hesss-law",
+      "title": "Energetics and Hess's law",
+      "summary": "Calculate enthalpy changes using calorimetry, Hess cycles and bond enthalpies.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Enthalpy changes measure heat exchanged at constant pressure.",
+        "sections": [
+          {
+            "heading": "Definitions",
+            "body": [
+              "ΔH negative = exothermic, positive = endothermic. Standard conditions 100 kPa, 298 K. ΔfH, ΔcH, ΔneutH. Calorimetry: q = mcΔT; ΔH = −q/n."
+            ]
+          },
+          {
+            "heading": "Hess's law",
+            "body": [
+              "The enthalpy change is independent of route. ΔrH = ΣΔfH(products) − ΣΔfH(reactants), or ΣΔcH(reactants) − ΣΔcH(products). Bond enthalpies: ΔH = Σ(bonds broken) − Σ(bonds formed); mean values give approximate answers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Bonds broken total 2000 kJ mol⁻¹; bonds formed total 2400 kJ mol⁻¹. ΔH?",
+          "steps": [
+            "ΔH = broken − formed.",
+            "= 2000 − 2400 = −400 kJ mol⁻¹."
+          ],
+          "answer": "−400 kJ mol⁻¹ (exothermic)"
+        },
+        "key_points": [
+          "q = mcΔT.",
+          "Route-independent (Hess).",
+          "Broken − formed."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An exothermic reaction has ΔH that is…",
+          "options": [
+            "negative",
+            "positive",
+            "zero",
+            "undefined"
+          ],
+          "answer": 0,
+          "hint": "Releases heat.",
+          "explain": "Negative."
+        },
+        {
+          "q": "Standard temperature for enthalpy data is…",
+          "options": [
+            "273 K",
+            "373 K",
+            "0 K",
+            "298 K"
+          ],
+          "answer": 3,
+          "hint": "25 °C.",
+          "explain": "298 K."
+        },
+        {
+          "q": "Bond breaking is…",
+          "options": [
+            "neither",
+            "always spontaneous",
+            "endothermic",
+            "exothermic"
+          ],
+          "answer": 2,
+          "hint": "Energy in.",
+          "explain": "Endothermic."
+        },
+        {
+          "q": "Mean bond enthalpy answers are approximate because bond energies…",
+          "options": [
+            "are measured in grams",
+            "vary between compounds",
+            "are always zero",
+            "depend on mass"
+          ],
+          "answer": 1,
+          "hint": "Average.",
+          "explain": "Vary between compounds."
+        },
+        {
+          "q": "The ΔfH of an element in its standard state is…",
+          "options": [
+            "zero",
+            "1",
+            "negative",
+            "positive"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Zero."
+        }
+      ]
+    },
+    {
+      "code": "reaction-kinetics",
+      "title": "Reaction kinetics",
+      "summary": "Explain rates using collision theory, Maxwell–Boltzmann distributions, rate equations and catalysts.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Kinetics studies how fast reactions go and why.",
+        "sections": [
+          {
+            "heading": "Collision theory",
+            "body": [
+              "Reactions need collisions with energy ≥ activation energy Ea and correct orientation. Rate increases with temperature, concentration, pressure, surface area and catalysts. Maxwell–Boltzmann curves: higher T shifts the peak right and more molecules exceed Ea."
+            ]
+          },
+          {
+            "heading": "Rate equations",
+            "body": [
+              "Rate = k[A]ᵐ[B]ⁿ; orders found experimentally (initial rates, half-lives). Zero order: rate independent; first order: constant half-life; second order: rate ×4 when concentration doubles. Arrhenius: k = Ae^(−Ea/RT). Rate-determining step links to mechanism."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Doubling [A] quadruples the rate. Order with respect to A?",
+          "steps": [
+            "2ⁿ = 4.",
+            "n = 2."
+          ],
+          "answer": "Second order"
+        },
+        "key_points": [
+          "Collisions need E ≥ Ea.",
+          "Orders are found by experiment.",
+          "Catalysts lower Ea."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A catalyst works by…",
+          "options": [
+            "changing ΔH",
+            "providing a route with lower Ea",
+            "increasing temperature",
+            "increasing Ea"
+          ],
+          "answer": 1,
+          "hint": "Alternative path.",
+          "explain": "Lower Ea."
+        },
+        {
+          "q": "A first-order reaction has a…",
+          "options": [
+            "constant half-life",
+            "rate independent of concentration",
+            "doubling half-life",
+            "no rate constant"
+          ],
+          "answer": 0,
+          "hint": "Radioactive-like.",
+          "explain": "Constant half-life."
+        },
+        {
+          "q": "If rate = k[A]⁰, doubling [A] makes rate…",
+          "options": [
+            "double",
+            "quadruple",
+            "half",
+            "unchanged"
+          ],
+          "answer": 3,
+          "hint": "Zero order.",
+          "explain": "Unchanged."
+        },
+        {
+          "q": "Raising temperature increases rate mainly because…",
+          "options": [
+            "ΔH changes",
+            "molecules get bigger",
+            "more particles exceed Ea",
+            "Ea falls"
+          ],
+          "answer": 2,
+          "hint": "Boltzmann.",
+          "explain": "More particles exceed Ea."
+        },
+        {
+          "q": "The slowest step in a mechanism is the…",
+          "options": [
+            "equilibrium step",
+            "rate-determining step",
+            "initiation",
+            "termination"
+          ],
+          "answer": 1,
+          "hint": "Bottleneck.",
+          "explain": "Rate-determining step."
+        }
+      ]
+    },
+    {
+      "code": "chemical-equilibria-and-kc",
+      "title": "Chemical equilibria and Kc",
+      "summary": "Apply Le Chatelier's principle and calculate equilibrium constants.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Reversible reactions reach dynamic equilibrium where forward and reverse rates are equal.",
+        "sections": [
+          {
+            "heading": "Le Chatelier",
+            "body": [
+              "A system at equilibrium shifts to oppose changes in concentration, pressure (towards fewer gas moles if pressure rises) and temperature (endothermic direction if heated). Catalysts speed both directions equally. Haber process: compromise 450 °C, 200 atm, iron catalyst."
+            ]
+          },
+          {
+            "heading": "Kc and Kp",
+            "body": [
+              "For aA + bB ⇌ cC + dD: Kc = [C]ᶜ[D]ᵈ/[A]ᵃ[B]ᵇ. Kp uses partial pressures. Only temperature changes K. Large K favours products."
+            ]
+          }
+        ],
+        "example": {
+          "question": "For H₂ + I₂ ⇌ 2HI, [H₂] = [I₂] = 0.1, [HI] = 0.8 mol dm⁻³. Kc?",
+          "steps": [
+            "Kc = [HI]²/[H₂][I₂].",
+            "= 0.64/0.01 = 64."
+          ],
+          "answer": "64 (no units)"
+        },
+        "key_points": [
+          "Equilibrium is dynamic.",
+          "Only temperature changes K.",
+          "Haber uses compromise conditions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Increasing pressure on N₂ + 3H₂ ⇌ 2NH₃ shifts equilibrium…",
+          "options": [
+            "nowhere",
+            "randomly",
+            "right",
+            "left"
+          ],
+          "answer": 2,
+          "hint": "Fewer moles.",
+          "explain": "Right."
+        },
+        {
+          "q": "A catalyst changes…",
+          "options": [
+            "ΔH",
+            "the time to reach equilibrium",
+            "the position of equilibrium",
+            "Kc"
+          ],
+          "answer": 1,
+          "hint": "Both directions.",
+          "explain": "Time to reach equilibrium."
+        },
+        {
+          "q": "The only factor that changes Kc is…",
+          "options": [
+            "temperature",
+            "pressure",
+            "concentration",
+            "catalyst"
+          ],
+          "answer": 0,
+          "hint": "K depends on T.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "For an exothermic forward reaction, raising temperature makes Kc…",
+          "options": [
+            "increase",
+            "unchanged",
+            "zero",
+            "decrease"
+          ],
+          "answer": 3,
+          "hint": "Shift left.",
+          "explain": "Decrease."
+        },
+        {
+          "q": "At dynamic equilibrium, forward and reverse rates are…",
+          "options": [
+            "increasing",
+            "unrelated",
+            "equal",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "Dynamic.",
+          "explain": "Equal."
+        }
+      ]
+    },
+    {
+      "code": "acids-bases-and-ph",
+      "title": "Acids, bases and pH",
+      "summary": "Calculate pH of strong and weak acids, use Ka and Kw, and explain buffers.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "pH measures hydrogen ion concentration on a log scale.",
+        "sections": [
+          {
+            "heading": "pH",
+            "body": [
+              "Brønsted–Lowry acids donate protons; bases accept them. pH = −log[H⁺]. Kw = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴ at 298 K. Strong acids fully dissociate; weak acids: Ka = [H⁺][A⁻]/[HA], [H⁺] ≈ √(Ka × c); pKa = −log Ka."
+            ]
+          },
+          {
+            "heading": "Buffers and titrations",
+            "body": [
+              "Buffers resist pH change: weak acid + its salt (ethanoic acid/sodium ethanoate) or the carbonic acid/hydrogencarbonate system in blood. pH = pKa + log([A⁻]/[HA]). Titration curves: choose indicators whose range lies on the vertical section."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the pH of 0.01 mol dm⁻³ HCl.",
+          "steps": [
+            "Strong acid: [H⁺] = 0.01.",
+            "pH = −log 0.01 = 2."
+          ],
+          "answer": "pH 2"
+        },
+        "key_points": [
+          "pH = −log[H⁺].",
+          "Weak acids use Ka.",
+          "Buffers resist pH change."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A Brønsted–Lowry acid is a…",
+          "options": [
+            "electron donor",
+            "hydroxide donor",
+            "proton donor",
+            "proton acceptor"
+          ],
+          "answer": 2,
+          "hint": "H⁺.",
+          "explain": "Proton donor."
+        },
+        {
+          "q": "pH of 0.001 mol dm⁻³ HCl is…",
+          "options": [
+            "11",
+            "3",
+            "1",
+            "0.001"
+          ],
+          "answer": 1,
+          "hint": "−log 10⁻³.",
+          "explain": "3."
+        },
+        {
+          "q": "Kw at 298 K is…",
+          "options": [
+            "1.0 × 10⁻¹⁴",
+            "1.0 × 10⁻⁷",
+            "7",
+            "14"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "1.0 × 10⁻¹⁴."
+        },
+        {
+          "q": "A tenfold drop in [H⁺] changes pH by…",
+          "options": [
+            "−1",
+            "+10",
+            "0.1",
+            "+1"
+          ],
+          "answer": 3,
+          "hint": "Log scale.",
+          "explain": "+1."
+        },
+        {
+          "q": "Blood is buffered mainly by…",
+          "options": [
+            "sodium chloride",
+            "glucose",
+            "carbonic acid/hydrogencarbonate",
+            "hydrochloric acid"
+          ],
+          "answer": 2,
+          "hint": "CO₂.",
+          "explain": "H₂CO₃/HCO₃⁻."
+        }
+      ]
+    },
+    {
+      "code": "redox-and-electrochemistry",
+      "title": "Redox and electrochemistry",
+      "summary": "Use oxidation states, half-equations, electrode potentials and electrochemical cells.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Redox reactions transfer electrons; cells harness them as electricity.",
+        "sections": [
+          {
+            "heading": "Redox",
+            "body": [
+              "OILRIG: oxidation is loss, reduction is gain of electrons. Oxidation states: elements 0, O usually −2, H +1. Balance half-equations with H₂O, H⁺ and e⁻; combine so electrons cancel."
+            ]
+          },
+          {
+            "heading": "Electrode potentials",
+            "body": [
+              "Standard hydrogen electrode = 0.00 V. E°cell = E°(positive, reduction) − E°(negative). More positive E° = stronger oxidising agent. Feasible if E°cell > 0. Applications: batteries, fuel cells, lithium-ion cells, corrosion of iron roofing sheets."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Cu²⁺/Cu = +0.34 V; Zn²⁺/Zn = −0.76 V. E°cell?",
+          "steps": [
+            "E°cell = E°(+) − E°(−).",
+            "0.34 − (−0.76) = 1.10 V."
+          ],
+          "answer": "+1.10 V"
+        },
+        "key_points": [
+          "OILRIG.",
+          "E°cell = E°right − E°left.",
+          "Positive E°cell is feasible."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The oxidation state of Mn in MnO₄⁻ is…",
+          "options": [
+            "+2",
+            "−1",
+            "+7",
+            "+4"
+          ],
+          "answer": 2,
+          "hint": "4 × −2 = −8.",
+          "explain": "+7."
+        },
+        {
+          "q": "A reducing agent…",
+          "options": [
+            "is reduced",
+            "loses electrons",
+            "gains electrons",
+            "gains oxygen only"
+          ],
+          "answer": 1,
+          "hint": "Gets oxidised.",
+          "explain": "Loses electrons."
+        },
+        {
+          "q": "The reference electrode is the…",
+          "options": [
+            "standard hydrogen electrode",
+            "copper electrode",
+            "calomel only",
+            "zinc electrode"
+          ],
+          "answer": 0,
+          "hint": "0.00 V.",
+          "explain": "SHE."
+        },
+        {
+          "q": "The stronger oxidising agent has a more…",
+          "options": [
+            "negative E°",
+            "zero E°",
+            "variable E°",
+            "positive E°"
+          ],
+          "answer": 3,
+          "hint": "Readily reduced.",
+          "explain": "Positive E°."
+        },
+        {
+          "q": "Rusting of iron is an example of…",
+          "options": [
+            "neutralisation",
+            "polymerisation",
+            "oxidation",
+            "reduction only"
+          ],
+          "answer": 2,
+          "hint": "Fe → Fe³⁺.",
+          "explain": "Oxidation."
+        }
+      ]
+    },
+    {
+      "code": "periodicity-and-group-2",
+      "title": "Periodicity and Group 2",
+      "summary": "Explain trends across Period 3 and the reactions of Group 2 elements.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Properties repeat periodically with atomic number.",
+        "sections": [
+          {
+            "heading": "Period 3 trends",
+            "body": [
+              "Atomic radius decreases across; melting points rise to Si (giant covalent) then fall for simple molecules (P₄, S₈, Cl₂, Ar). Oxides go from basic (Na₂O, MgO) through amphoteric (Al₂O₃) to acidic (SiO₂, P₄O₁₀, SO₃)."
+            ]
+          },
+          {
+            "heading": "Group 2",
+            "body": [
+              "Reactivity increases down the group (lower ionisation energies). Hydroxides become more soluble; sulfates less soluble (BaSO₄ insoluble — barium meals, sulfate test). Uses: Mg(OH)₂ antacids, Ca(OH)₂ to treat acidic soils, CaCO₃ in cement."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does reactivity increase down Group 2?",
+          "steps": [
+            "Outer electrons are further from the nucleus with more shielding.",
+            "They are lost more easily."
+          ],
+          "answer": "Ionisation energy decreases, so electrons are lost more easily"
+        },
+        "key_points": [
+          "Radius decreases across a period.",
+          "Oxides: basic → acidic.",
+          "Group 2 reactivity increases down."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An amphoteric oxide in Period 3 is…",
+          "options": [
+            "Na₂O",
+            "SO₃",
+            "P₄O₁₀",
+            "Al₂O₃"
+          ],
+          "answer": 3,
+          "hint": "Both.",
+          "explain": "Al₂O₃."
+        },
+        {
+          "q": "The sulfate used in X-ray barium meals is…",
+          "options": [
+            "CaSO₄",
+            "Na₂SO₄",
+            "BaSO₄",
+            "MgSO₄"
+          ],
+          "answer": 2,
+          "hint": "Insoluble.",
+          "explain": "BaSO₄."
+        },
+        {
+          "q": "Farmers use Ca(OH)₂ to…",
+          "options": [
+            "add nitrogen",
+            "neutralise acidic soil",
+            "make soil acidic",
+            "kill weeds"
+          ],
+          "answer": 1,
+          "hint": "Lime.",
+          "explain": "Neutralise acidic soil."
+        },
+        {
+          "q": "Silicon has a high melting point because it is…",
+          "options": [
+            "giant covalent",
+            "simple molecular",
+            "ionic",
+            "metallic"
+          ],
+          "answer": 0,
+          "hint": "Network.",
+          "explain": "Giant covalent."
+        },
+        {
+          "q": "Down Group 2, hydroxide solubility…",
+          "options": [
+            "decreases",
+            "stays the same",
+            "becomes zero",
+            "increases"
+          ],
+          "answer": 3,
+          "hint": "Trend.",
+          "explain": "Increases."
+        }
+      ]
+    },
+    {
+      "code": "group-7-halogens",
+      "title": "Group 7 halogens",
+      "summary": "Describe trends, displacement reactions and halide tests.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The halogens are reactive non-metals that form halide ions.",
+        "sections": [
+          {
+            "heading": "Trends",
+            "body": [
+              "Down the group: boiling point increases (stronger London forces), oxidising power decreases, electronegativity decreases. Cl₂ displaces Br⁻ and I⁻; Br₂ displaces I⁻. Halide ions get stronger as reducing agents down the group (reactions with conc. H₂SO₄)."
+            ]
+          },
+          {
+            "heading": "Tests and uses",
+            "body": [
+              "Acidified AgNO₃: AgCl white (dissolves in dilute NH₃), AgBr cream (conc. NH₃), AgI yellow (insoluble). Chlorine treats water: Cl₂ + H₂O ⇌ HCl + HClO; bleach is NaClO. Benefits vs risks of chlorinating water."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A halide gives a yellow precipitate with silver nitrate insoluble in concentrated ammonia. Identify it.",
+          "steps": [
+            "Yellow and insoluble indicates silver iodide.",
+            "So the halide is iodide."
+          ],
+          "answer": "Iodide (I⁻)"
+        },
+        "key_points": [
+          "Oxidising power decreases down.",
+          "Know the AgX colours.",
+          "Chlorine disinfects water."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Chlorine water added to KBr solution turns…",
+          "options": [
+            "orange (Br₂ forms)",
+            "colourless",
+            "purple",
+            "green"
+          ],
+          "answer": 0,
+          "hint": "Displacement.",
+          "explain": "Orange."
+        },
+        {
+          "q": "AgCl precipitate is…",
+          "options": [
+            "cream",
+            "yellow",
+            "black",
+            "white"
+          ],
+          "answer": 3,
+          "hint": "Chloride.",
+          "explain": "White."
+        },
+        {
+          "q": "The halogen with the highest boiling point among Cl, Br, I is…",
+          "options": [
+            "bromine",
+            "all equal",
+            "iodine",
+            "chlorine"
+          ],
+          "answer": 2,
+          "hint": "Largest.",
+          "explain": "Iodine."
+        },
+        {
+          "q": "Bleach contains…",
+          "options": [
+            "bromide",
+            "sodium chlorate(I)",
+            "sodium chloride",
+            "iodine"
+          ],
+          "answer": 1,
+          "hint": "NaClO.",
+          "explain": "Sodium chlorate(I)."
+        },
+        {
+          "q": "The strongest oxidising agent among the halogens is…",
+          "options": [
+            "fluorine",
+            "iodine",
+            "bromine",
+            "astatine"
+          ],
+          "answer": 0,
+          "hint": "Top.",
+          "explain": "Fluorine."
+        }
+      ]
+    },
+    {
+      "code": "transition-metals",
+      "title": "Transition metals",
+      "summary": "Explain variable oxidation states, complexes, colour and catalysis.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Transition metals form ions with incomplete d sub-shells.",
+        "sections": [
+          {
+            "heading": "Complexes",
+            "body": [
+              "Ligands donate lone pairs (H₂O, NH₃, Cl⁻, EDTA⁴⁻ hexadentate). Shapes: octahedral (6), tetrahedral (4, often with Cl⁻), square planar (cisplatin, anticancer). Ligand substitution and the chelate effect."
+            ]
+          },
+          {
+            "heading": "Colour and catalysis",
+            "body": [
+              "Colour arises from d-orbital splitting; ions absorb light of energy ΔE = hf. [Cu(H₂O)₆]²⁺ is blue, [Fe(H₂O)₆]³⁺ yellow-brown. Variable oxidation states make good catalysts: Fe in Haber, V₂O₅ in Contact process. Haemoglobin contains Fe²⁺."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is [Zn(H₂O)₆]²⁺ colourless?",
+          "steps": [
+            "Zn²⁺ is 3d¹⁰.",
+            "A full d sub-shell allows no d–d transitions."
+          ],
+          "answer": "Its d sub-shell is full, so no visible light is absorbed"
+        },
+        "key_points": [
+          "Ligands donate lone pairs.",
+          "Colour from d-orbital splitting.",
+          "Variable oxidation states aid catalysis."
+        ]
+      },
+      "practice": [
+        {
+          "q": "EDTA⁴⁻ is…",
+          "options": [
+            "not a ligand",
+            "hexadentate",
+            "monodentate",
+            "bidentate"
+          ],
+          "answer": 1,
+          "hint": "Six bonds.",
+          "explain": "Hexadentate."
+        },
+        {
+          "q": "The catalyst in the Contact process is…",
+          "options": [
+            "V₂O₅",
+            "Fe",
+            "Ni",
+            "Pt only"
+          ],
+          "answer": 0,
+          "hint": "Vanadium.",
+          "explain": "V₂O₅."
+        },
+        {
+          "q": "Cisplatin has a…",
+          "options": [
+            "tetrahedral shape",
+            "linear shape",
+            "octahedral shape",
+            "square planar shape"
+          ],
+          "answer": 3,
+          "hint": "Anticancer.",
+          "explain": "Square planar."
+        },
+        {
+          "q": "Haemoglobin's metal ion is…",
+          "options": [
+            "Zn²⁺",
+            "Mg²⁺",
+            "Fe²⁺",
+            "Cu²⁺"
+          ],
+          "answer": 2,
+          "hint": "Oxygen carrier.",
+          "explain": "Fe²⁺."
+        },
+        {
+          "q": "Transition metal colours come from…",
+          "options": [
+            "s-orbital filling",
+            "d-electron transitions",
+            "nuclear decay",
+            "flame emission only"
+          ],
+          "answer": 1,
+          "hint": "Splitting.",
+          "explain": "d-electron transitions."
+        }
+      ]
+    },
+    {
+      "code": "alkanes-and-halogenoalkanes",
+      "title": "Alkanes and halogenoalkanes",
+      "summary": "Explain combustion, free-radical substitution and nucleophilic substitution and elimination.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Alkanes are saturated hydrocarbons; halogenoalkanes are versatile reactive intermediates.",
+        "sections": [
+          {
+            "heading": "Alkanes",
+            "body": [
+              "Fractional distillation of crude oil (Niger Delta crude); cracking makes smaller alkanes and alkenes. Complete combustion gives CO₂ and H₂O; incomplete gives CO and soot. Free-radical substitution with Cl₂ in UV: initiation, propagation, termination."
+            ]
+          },
+          {
+            "heading": "Halogenoalkanes",
+            "body": [
+              "Polar C–X bond. Nucleophilic substitution with OH⁻ (alcohol), CN⁻ (nitrile), NH₃ (amine). Rate C–I > C–Br > C–Cl (bond enthalpy). Elimination with ethanolic KOH gives alkenes. CFCs deplete ozone via chlorine radicals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What forms when bromoethane is warmed with aqueous NaOH?",
+          "steps": [
+            "OH⁻ substitutes Br.",
+            "Ethanol and NaBr form."
+          ],
+          "answer": "Ethanol"
+        },
+        "key_points": [
+          "Free radicals need UV.",
+          "Nucleophiles attack δ+ carbon.",
+          "C–I reacts fastest."
+        ]
+      },
+      "practice": [
+        {
+          "q": "UV light in free-radical substitution causes…",
+          "options": [
+            "heterolytic fission",
+            "termination",
+            "polymerisation",
+            "homolytic fission of Cl₂"
+          ],
+          "answer": 3,
+          "hint": "Initiation.",
+          "explain": "Homolytic fission."
+        },
+        {
+          "q": "Breaking long alkanes into shorter ones is…",
+          "options": [
+            "distillation",
+            "combustion",
+            "cracking",
+            "reforming only"
+          ],
+          "answer": 2,
+          "hint": "Smaller.",
+          "explain": "Cracking."
+        },
+        {
+          "q": "Ethanolic KOH with a halogenoalkane favours…",
+          "options": [
+            "hydration",
+            "elimination",
+            "substitution",
+            "oxidation"
+          ],
+          "answer": 1,
+          "hint": "Alkene.",
+          "explain": "Elimination."
+        },
+        {
+          "q": "Which halogenoalkane hydrolyses fastest?",
+          "options": [
+            "iodoalkane",
+            "chloroalkane",
+            "fluoroalkane",
+            "bromoalkane"
+          ],
+          "answer": 0,
+          "hint": "Weakest bond.",
+          "explain": "Iodoalkane."
+        },
+        {
+          "q": "CFCs damage the ozone layer by releasing…",
+          "options": [
+            "oxygen",
+            "carbon dioxide",
+            "water",
+            "chlorine radicals"
+          ],
+          "answer": 3,
+          "hint": "Catalytic.",
+          "explain": "Chlorine radicals."
+        }
+      ]
+    },
+    {
+      "code": "alkenes-and-polymers",
+      "title": "Alkenes and polymers",
+      "summary": "Explain electrophilic addition, Markovnikov's rule and addition polymerisation.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Alkenes contain a C=C double bond, a region of high electron density.",
+        "sections": [
+          {
+            "heading": "Electrophilic addition",
+            "body": [
+              "Reactions with Br₂ (test: orange → colourless), HBr, H₂O (steam, H₃PO₄ catalyst → alcohol), H₂ (Ni catalyst). Mechanism via carbocation; major product from the more stable carbocation (tertiary > secondary > primary). E/Z isomerism due to restricted rotation."
+            ]
+          },
+          {
+            "heading": "Polymers",
+            "body": [
+              "Addition polymers: poly(ethene), poly(propene), PVC, from repeating units. They are unreactive and non-biodegradable — plastic waste issues in Lagos drains; solutions include recycling, incineration with energy recovery and biodegradable polymers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is seen when bromine water is shaken with an alkene?",
+          "steps": [
+            "Br₂ adds across C=C.",
+            "The orange colour disappears."
+          ],
+          "answer": "Orange to colourless"
+        },
+        "key_points": [
+          "Electrophiles attack C=C.",
+          "More stable carbocation wins.",
+          "Plastics persist in the environment."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Alkenes react by…",
+          "options": [
+            "electrophilic addition",
+            "nucleophilic substitution",
+            "free-radical substitution",
+            "elimination only"
+          ],
+          "answer": 0,
+          "hint": "Double bond.",
+          "explain": "Electrophilic addition."
+        },
+        {
+          "q": "The most stable carbocation is…",
+          "options": [
+            "secondary",
+            "primary",
+            "methyl",
+            "tertiary"
+          ],
+          "answer": 3,
+          "hint": "Inductive effect.",
+          "explain": "Tertiary."
+        },
+        {
+          "q": "Poly(ethene) is made by…",
+          "options": [
+            "cracking",
+            "fermentation",
+            "addition polymerisation",
+            "condensation"
+          ],
+          "answer": 2,
+          "hint": "No by-product.",
+          "explain": "Addition polymerisation."
+        },
+        {
+          "q": "E/Z isomerism exists because of…",
+          "options": [
+            "hydrogen bonds",
+            "restricted rotation about C=C",
+            "free rotation",
+            "ionic bonds"
+          ],
+          "answer": 1,
+          "hint": "Double bond.",
+          "explain": "Restricted rotation."
+        },
+        {
+          "q": "A problem with addition polymers is that they are…",
+          "options": [
+            "non-biodegradable",
+            "too reactive",
+            "soluble in water",
+            "radioactive"
+          ],
+          "answer": 0,
+          "hint": "Persist.",
+          "explain": "Non-biodegradable."
+        }
+      ]
+    },
+    {
+      "code": "alcohols-aldehydes-and-ketones",
+      "title": "Alcohols, aldehydes and ketones",
+      "summary": "Describe oxidation of alcohols and tests for carbonyl compounds.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Alcohols can be oxidised to carbonyl compounds and carboxylic acids.",
+        "sections": [
+          {
+            "heading": "Alcohols",
+            "body": [
+              "Primary, secondary, tertiary classification. Ethanol from fermentation of glucose (yeast, 35 °C, anaerobic — palm wine) or hydration of ethene. Oxidation with acidified K₂Cr₂O₇ (orange → green): primary → aldehyde (distil) → carboxylic acid (reflux); secondary → ketone; tertiary not oxidised."
+            ]
+          },
+          {
+            "heading": "Carbonyls",
+            "body": [
+              "Tollens' reagent gives a silver mirror and Fehling's gives a brick-red precipitate with aldehydes, not ketones. NaBH₄ reduces carbonyls to alcohols. 2,4-DNPH gives orange precipitate with all carbonyls. Nucleophilic addition with HCN forms hydroxynitriles."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Propan-2-ol is heated under reflux with acidified dichromate. Product?",
+          "steps": [
+            "It is a secondary alcohol.",
+            "Secondary alcohols oxidise to ketones."
+          ],
+          "answer": "Propanone"
+        },
+        "key_points": [
+          "Dichromate: orange → green.",
+          "Tollens'/Fehling's distinguish aldehydes.",
+          "Tertiary alcohols resist oxidation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Fermentation uses…",
+          "options": [
+            "platinum",
+            "UV light",
+            "yeast",
+            "nickel"
+          ],
+          "answer": 2,
+          "hint": "Enzymes.",
+          "explain": "Yeast."
+        },
+        {
+          "q": "A silver mirror with Tollens' reagent indicates an…",
+          "options": [
+            "ester",
+            "aldehyde",
+            "ketone",
+            "alkane"
+          ],
+          "answer": 1,
+          "hint": "Reducing.",
+          "explain": "Aldehyde."
+        },
+        {
+          "q": "Tertiary alcohols with acidified dichromate…",
+          "options": [
+            "do not oxidise",
+            "form ketones",
+            "form acids",
+            "explode"
+          ],
+          "answer": 0,
+          "hint": "No H on C.",
+          "explain": "Do not oxidise."
+        },
+        {
+          "q": "To obtain an aldehyde from a primary alcohol, you should…",
+          "options": [
+            "reflux for hours",
+            "add NaBH₄",
+            "add water",
+            "distil it off as it forms"
+          ],
+          "answer": 3,
+          "hint": "Prevent further oxidation.",
+          "explain": "Distil immediately."
+        },
+        {
+          "q": "2,4-DNPH gives an orange precipitate with…",
+          "options": [
+            "alkenes",
+            "acids only",
+            "all aldehydes and ketones",
+            "alcohols only"
+          ],
+          "answer": 2,
+          "hint": "Carbonyl test.",
+          "explain": "Aldehydes and ketones."
+        }
+      ]
+    },
+    {
+      "code": "carboxylic-acids-esters-and-amides",
+      "title": "Carboxylic acids, esters and amides",
+      "summary": "Explain esterification, hydrolysis and condensation polymers.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Carboxylic acids and their derivatives are central in foods, soaps, drugs and fibres.",
+        "sections": [
+          {
+            "heading": "Acids and esters",
+            "body": [
+              "Carboxylic acids are weak acids (react with carbonates to give CO₂). Esterification: acid + alcohol ⇌ ester + water (conc. H₂SO₄ catalyst); esters have fruity smells and are used in flavourings and solvents. Hydrolysis: acid (reversible) or alkaline (saponification of fats — soap-making from palm oil)."
+            ]
+          },
+          {
+            "heading": "Acyl chlorides and condensation polymers",
+            "body": [
+              "Acyl chlorides react vigorously with water, alcohols and amines. Polyesters (Terylene) from diols + dicarboxylic acids; polyamides (nylon, proteins) from diamines + dicarboxylic acids. Condensation polymers can be hydrolysed, so are more biodegradable."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the ester from ethanoic acid and methanol.",
+          "steps": [
+            "Alcohol part first: methyl.",
+            "Acid part: ethanoate."
+          ],
+          "answer": "Methyl ethanoate"
+        },
+        "key_points": [
+          "Acid + alcohol ⇌ ester + water.",
+          "Saponification makes soap.",
+          "Condensation polymers lose small molecules."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Esters typically smell…",
+          "options": [
+            "of ammonia",
+            "of chlorine",
+            "fruity",
+            "rotten"
+          ],
+          "answer": 2,
+          "hint": "Flavourings.",
+          "explain": "Fruity."
+        },
+        {
+          "q": "Alkaline hydrolysis of fats makes…",
+          "options": [
+            "margarine",
+            "soap",
+            "nylon",
+            "ethanol only"
+          ],
+          "answer": 1,
+          "hint": "Saponification.",
+          "explain": "Soap."
+        },
+        {
+          "q": "Nylon is a…",
+          "options": [
+            "polyamide",
+            "polyester",
+            "addition polymer",
+            "polyalkene"
+          ],
+          "answer": 0,
+          "hint": "Amide links.",
+          "explain": "Polyamide."
+        },
+        {
+          "q": "Carboxylic acids react with sodium carbonate to give…",
+          "options": [
+            "H₂ gas",
+            "O₂ gas",
+            "no reaction",
+            "CO₂ gas"
+          ],
+          "answer": 3,
+          "hint": "Fizzing.",
+          "explain": "CO₂."
+        },
+        {
+          "q": "Condensation polymerisation releases a small molecule such as…",
+          "options": [
+            "carbon dioxide",
+            "nitrogen",
+            "water",
+            "oxygen"
+          ],
+          "answer": 2,
+          "hint": "Condensation.",
+          "explain": "Water (or HCl)."
+        }
+      ]
+    },
+    {
+      "code": "aromatic-chemistry-amines-and-amino-acids",
+      "title": "Aromatic chemistry, amines and amino acids",
+      "summary": "Explain benzene's stability, electrophilic substitution, amines and proteins.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Benzene's delocalised ring gives it special stability and reactions.",
+        "sections": [
+          {
+            "heading": "Benzene",
+            "body": [
+              "Kekulé structure replaced by delocalised π electrons: equal C–C bond lengths, lower than expected enthalpy of hydrogenation, resists addition. Electrophilic substitution: nitration (conc. HNO₃/H₂SO₄, 50 °C), Friedel–Crafts acylation (AlCl₃). Nitrobenzene reduced to phenylamine for dyes."
+            ]
+          },
+          {
+            "heading": "Amines and amino acids",
+            "body": [
+              "Amines are bases (lone pair on N). Amino acids are amphoteric, exist as zwitterions; peptide bonds join them into proteins. Chirality: optical isomers rotate plane-polarised light; many drugs are single enantiomers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does benzene not decolourise bromine water?",
+          "steps": [
+            "Addition would destroy the delocalised ring.",
+            "The ring is very stable."
+          ],
+          "answer": "Its delocalised π system makes it resist addition"
+        },
+        "key_points": [
+          "Delocalisation stabilises benzene.",
+          "Electrophilic substitution.",
+          "Amino acids form zwitterions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nitration of benzene uses…",
+          "options": [
+            "H₂/Ni",
+            "conc. HNO₃ and conc. H₂SO₄",
+            "NaOH",
+            "Br₂ water"
+          ],
+          "answer": 1,
+          "hint": "Nitronium ion.",
+          "explain": "Conc. HNO₃/H₂SO₄."
+        },
+        {
+          "q": "Benzene reacts mainly by…",
+          "options": [
+            "electrophilic substitution",
+            "electrophilic addition",
+            "nucleophilic addition",
+            "elimination"
+          ],
+          "answer": 0,
+          "hint": "Keeps ring.",
+          "explain": "Electrophilic substitution."
+        },
+        {
+          "q": "Amines are basic because nitrogen has a…",
+          "options": [
+            "positive charge",
+            "double bond",
+            "full octet only",
+            "lone pair"
+          ],
+          "answer": 3,
+          "hint": "Accepts H⁺.",
+          "explain": "Lone pair."
+        },
+        {
+          "q": "Amino acids join by…",
+          "options": [
+            "glycosidic bonds",
+            "hydrogen bonds only",
+            "peptide bonds",
+            "ester bonds"
+          ],
+          "answer": 2,
+          "hint": "Proteins.",
+          "explain": "Peptide bonds."
+        },
+        {
+          "q": "Molecules that are non-superimposable mirror images are…",
+          "options": [
+            "polymers",
+            "enantiomers",
+            "structural isomers",
+            "E/Z isomers"
+          ],
+          "answer": 1,
+          "hint": "Chiral.",
+          "explain": "Enantiomers."
+        }
+      ]
+    },
+    {
+      "code": "organic-synthesis-and-chromatography",
+      "title": "Organic synthesis and chromatography",
+      "summary": "Plan multi-step syntheses, purify products and use chromatography.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Chemists combine reactions to make useful molecules such as medicines.",
+        "sections": [
+          {
+            "heading": "Synthesis",
+            "body": [
+              "Map functional-group interconversions: alkene → halogenoalkane → alcohol → aldehyde → acid → ester. Adding a carbon: KCN (nitrile). Consider yield, number of steps, hazards and atom economy. Practical: reflux, distillation, separating funnel, recrystallisation, melting point to check purity."
+            ]
+          },
+          {
+            "heading": "Chromatography",
+            "body": [
+              "TLC: Rf = distance moved by spot / distance moved by solvent. Column chromatography separates mixtures. Gas chromatography (retention time) is often linked to mass spectrometry (GC–MS) for drug testing and food analysis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A spot travels 3.0 cm while the solvent travels 7.5 cm. Rf?",
+          "steps": [
+            "Rf = spot/solvent.",
+            "= 3.0/7.5 = 0.40."
+          ],
+          "answer": "0.40"
+        },
+        "key_points": [
+          "Plan routes with known reactions.",
+          "Purify and check melting point.",
+          "Rf = spot/solvent front."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A pure solid has a…",
+          "options": [
+            "sharp melting point",
+            "wide melting range",
+            "no melting point",
+            "low boiling point"
+          ],
+          "answer": 0,
+          "hint": "Purity.",
+          "explain": "Sharp melting point."
+        },
+        {
+          "q": "Heating with a condenser so vapour returns to the flask is…",
+          "options": [
+            "distillation",
+            "filtration",
+            "crystallisation",
+            "reflux"
+          ],
+          "answer": 3,
+          "hint": "Continuous.",
+          "explain": "Reflux."
+        },
+        {
+          "q": "To lengthen a carbon chain by one, use…",
+          "options": [
+            "HBr",
+            "NaBH₄",
+            "KCN",
+            "NaOH"
+          ],
+          "answer": 2,
+          "hint": "Nitrile.",
+          "explain": "KCN."
+        },
+        {
+          "q": "GC–MS is widely used for…",
+          "options": [
+            "cracking",
+            "drug testing",
+            "making plastics",
+            "electroplating"
+          ],
+          "answer": 1,
+          "hint": "Identification.",
+          "explain": "Drug testing."
+        },
+        {
+          "q": "Rf values are always…",
+          "options": [
+            "between 0 and 1",
+            "greater than 1",
+            "negative",
+            "exactly 1"
+          ],
+          "answer": 0,
+          "hint": "Ratio.",
+          "explain": "Between 0 and 1."
+        }
+      ]
+    },
+    {
+      "code": "nmr-and-infrared-spectroscopy",
+      "title": "NMR and infrared spectroscopy",
+      "summary": "Interpret IR, ¹³C and ¹H NMR spectra to identify structures.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Spectroscopy reveals functional groups and carbon–hydrogen frameworks.",
+        "sections": [
+          {
+            "heading": "Infrared",
+            "body": [
+              "Bonds absorb IR at characteristic wavenumbers: O–H alcohol 3200–3550 (broad), O–H acid 2500–3300 (very broad), C=O 1680–1750, C–H 2850–3100. The fingerprint region (below 1500 cm⁻¹) identifies specific compounds. IR also explains greenhouse gases and breathalysers."
+            ]
+          },
+          {
+            "heading": "NMR",
+            "body": [
+              "¹³C NMR: number of peaks = number of carbon environments. ¹H NMR: chemical shift (δ, ppm, TMS = 0), integration (ratio of H), splitting by the n + 1 rule (n = neighbouring H). Deuterated solvents (CDCl₃) avoid interference; D₂O exchange identifies O–H/N–H."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ¹H peak is a quartet. How many hydrogens are on the adjacent carbon?",
+          "steps": [
+            "n + 1 = 4.",
+            "n = 3."
+          ],
+          "answer": "3 (a CH₃ group)"
+        },
+        "key_points": [
+          "IR identifies functional groups.",
+          "n + 1 splitting rule.",
+          "TMS is the reference."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A strong IR absorption near 1700 cm⁻¹ indicates…",
+          "options": [
+            "N–H",
+            "C=O",
+            "O–H",
+            "C–H"
+          ],
+          "answer": 1,
+          "hint": "Carbonyl.",
+          "explain": "C=O."
+        },
+        {
+          "q": "Ethanol shows how many ¹H NMR environments?",
+          "options": [
+            "3",
+            "2",
+            "6",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "CH₃, CH₂, OH.",
+          "explain": "3."
+        },
+        {
+          "q": "The NMR standard reference is…",
+          "options": [
+            "CDCl₃",
+            "water",
+            "benzene",
+            "TMS"
+          ],
+          "answer": 3,
+          "hint": "δ = 0.",
+          "explain": "TMS."
+        },
+        {
+          "q": "A triplet means the neighbouring carbon has…",
+          "options": [
+            "1 hydrogen",
+            "0 hydrogens",
+            "2 hydrogens",
+            "3 hydrogens"
+          ],
+          "answer": 2,
+          "hint": "n + 1 = 3.",
+          "explain": "2 H."
+        },
+        {
+          "q": "A very broad absorption 2500–3300 cm⁻¹ suggests a…",
+          "options": [
+            "ester",
+            "carboxylic acid",
+            "ketone",
+            "alkane"
+          ],
+          "answer": 1,
+          "hint": "O–H acid.",
+          "explain": "Carboxylic acid."
+        }
+      ]
+    },
+    {
+      "code": "thermodynamics-entropy-and-free-energy",
+      "title": "Thermodynamics: entropy and free energy",
+      "summary": "Use Born–Haber cycles, entropy and Gibbs free energy to predict feasibility.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Thermodynamics explains whether a reaction can happen.",
+        "sections": [
+          {
+            "heading": "Born–Haber cycles",
+            "body": [
+              "Lattice enthalpy found from atomisation, ionisation energies, electron affinities and ΔfH. Larger lattice enthalpy with smaller, more highly charged ions. Enthalpies of hydration and solution: ΔsolH = −ΔlattH(formation) + ΣΔhydH."
+            ]
+          },
+          {
+            "heading": "Entropy and Gibbs",
+            "body": [
+              "Entropy S increases from solid → liquid → gas and with more particles. ΔS = ΣS(products) − ΣS(reactants). ΔG = ΔH − TΔS; feasible when ΔG ≤ 0. Find the temperature at which a reaction becomes feasible: T = ΔH/ΔS."
+            ]
+          }
+        ],
+        "example": {
+          "question": "ΔH = +180 kJ mol⁻¹ and ΔS = +0.150 kJ K⁻¹ mol⁻¹. Minimum temperature for feasibility?",
+          "steps": [
+            "Set ΔG = 0: T = ΔH/ΔS.",
+            "= 180/0.150 = 1200 K."
+          ],
+          "answer": "1200 K"
+        },
+        "key_points": [
+          "Born–Haber gives lattice enthalpy.",
+          "ΔG = ΔH − TΔS.",
+          "Feasible when ΔG ≤ 0."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Entropy is greatest in the…",
+          "options": [
+            "liquid state",
+            "crystal at 0 K",
+            "gas state",
+            "solid state"
+          ],
+          "answer": 2,
+          "hint": "Disorder.",
+          "explain": "Gas."
+        },
+        {
+          "q": "A reaction is feasible when ΔG is…",
+          "options": [
+            "undefined",
+            "zero or negative",
+            "positive",
+            "exactly 1"
+          ],
+          "answer": 1,
+          "hint": "Spontaneous.",
+          "explain": "≤ 0."
+        },
+        {
+          "q": "An endothermic reaction can be feasible if…",
+          "options": [
+            "TΔS > ΔH",
+            "ΔS is negative",
+            "T is zero",
+            "ΔH is huge"
+          ],
+          "answer": 0,
+          "hint": "Entropy driven.",
+          "explain": "TΔS > ΔH."
+        },
+        {
+          "q": "Lattice enthalpy is larger for ions that are…",
+          "options": [
+            "large and singly charged",
+            "neutral",
+            "gaseous",
+            "small and highly charged"
+          ],
+          "answer": 3,
+          "hint": "Attraction.",
+          "explain": "Small, highly charged."
+        },
+        {
+          "q": "Units of ΔS are typically…",
+          "options": [
+            "mol dm⁻³",
+            "K",
+            "J K⁻¹ mol⁻¹",
+            "kJ mol⁻¹"
+          ],
+          "answer": 2,
+          "hint": "Per kelvin.",
+          "explain": "J K⁻¹ mol⁻¹."
+        }
+      ]
     }
   ]
 }

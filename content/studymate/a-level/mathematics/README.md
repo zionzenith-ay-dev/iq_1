@@ -11,6 +11,25 @@ Level: A-Level (A-Level (AS and A2)). Skill codes follow `SUBJECT.STRAND.TOPIC` 
 3. Pure: trigonometry and series
 4. Statistics
 5. Mechanics
+6. Proof
+7. Surds, indices and quadratics
+8. Coordinate geometry: lines and circles
+9. Polynomials and the factor theorem
+10. Functions and graph transformations
+11. Binomial expansion
+12. Sequences and series
+13. Exponentials and logarithms
+14. Differentiation techniques
+15. Applications of differentiation
+16. Integration techniques
+17. Trigonometric identities and equations
+18. Parametric equations
+19. Numerical methods
+20. Vectors
+21. Probability and the binomial distribution
+22. The normal distribution
+23. Statistical hypothesis testing
+24. Moments and friction
 
 ## Per topic
 

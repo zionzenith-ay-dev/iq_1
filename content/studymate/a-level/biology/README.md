@@ -13,6 +13,23 @@ Level: A-Level (A-Level (AS and A2)). Skill codes follow `SUBJECT.STRAND.TOPIC` 
 5. Energy transfers
 6. Ecology
 7. Practical skills
+8. Proteins and enzymes
+9. Nucleic acids and DNA replication
+10. Cell membranes and transport
+11. Cell division: mitosis and meiosis
+12. The immune system
+13. Gas exchange systems
+14. Mammalian circulation and the heart
+15. Transport in plants
+16. Photosynthesis
+17. Respiration
+18. Nervous coordination and muscles
+19. Homeostasis and hormones
+20. Protein synthesis and gene expression
+21. Inheritance and genetic crosses
+22. Population genetics and speciation
+23. Gene technology
+24. Biodiversity and classification
 
 ## Per topic
 

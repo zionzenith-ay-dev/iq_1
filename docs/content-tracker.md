@@ -19,14 +19,14 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 771 of 771 topics (100%) | `██████████` |
+| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 916 of 916 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 20 | 0 | 0 | 0 | 82 of 82 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **3855** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **4580** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -1069,20 +1069,20 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### A-Level — 8 subjects, 47 of 47 topics complete
+### A-Level — 8 subjects, 192 of 192 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
-| **Biology** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **Physics** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **English Literature** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Chemistry** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
-| **Economics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
-| **Further Mathematics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
-| **Mathematics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
+| **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **English Literature** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Physics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 
-<details><summary><b>Biology</b> (A-Level) — ✅ Complete · 7 topics</summary>
+<details><summary><b>Biology</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
@@ -1093,12 +1093,62 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 5 | Energy transfers | 40 min | ✅ | 5 | ✅ Complete |
 | 6 | Ecology | 40 min | ✅ | 5 | ✅ Complete |
 | 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Proteins and enzymes | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Nucleic acids and DNA replication | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Cell membranes and transport | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Cell division: mitosis and meiosis | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | The immune system | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Gas exchange systems | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Mammalian circulation and the heart | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Transport in plants | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Photosynthesis | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Respiration | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Nervous coordination and muscles | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Homeostasis and hormones | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Protein synthesis and gene expression | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Inheritance and genetic crosses | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Population genetics and speciation | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Gene technology | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Biodiversity and classification | 40 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Computer Science</b> (A-Level) — ✅ Complete · 7 topics</summary>
+<details><summary><b>Chemistry</b> (A-Level) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Physical chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Inorganic chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Organic chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Atomic structure and electron configuration | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Amount of substance and calculations | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Chemical bonding and shapes of molecules | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Energetics and Hess's law | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Reaction kinetics | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Chemical equilibria and Kc | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Acids, bases and pH | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Redox and electrochemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Periodicity and Group 2 | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Group 7 halogens | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Transition metals | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Alkanes and halogenoalkanes | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Alkenes and polymers | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Alcohols, aldehydes and ketones | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Carboxylic acids, esters and amides | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Aromatic chemistry, amines and amino acids | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Organic synthesis and chromatography | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | NMR and infrared spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Thermodynamics: entropy and free energy | 40 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Computer Science</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
@@ -1109,12 +1159,161 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 5 | Databases | 40 min | ✅ | 5 | ✅ Complete |
 | 6 | Theory of computation | 40 min | ✅ | 5 | ✅ Complete |
 | 7 | Project | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Processor architecture and assembly language | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Floating point and binary arithmetic | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Boolean algebra and Karnaugh maps | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Operating systems and memory management | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Compilers, interpreters and the stages of compilation | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Programming paradigms | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Recursion | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Abstract data types: linked lists, stacks and queues | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Trees and graphs | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Hash tables and dictionaries | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Algorithm complexity and Big O | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Graph algorithms: shortest paths | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Finite state machines and regular expressions | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Turing machines and computability | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Encryption and network security | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Web technologies and search engines | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Legal, moral and ethical issues in computing | 40 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Physics</b> (A-Level) — ✅ Complete · 7 topics</summary>
+<details><summary><b>Economics</b> (A-Level) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Microeconomics | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Market failure | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Macroeconomics | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | International economics | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Development economics | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | The economic problem and methodology | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Demand, supply and price determination | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Elasticities | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Costs, revenue and profit | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Market structures | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Labour markets | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Externalities and public goods | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Government intervention and failure | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | National income and economic growth | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Aggregate demand and aggregate supply | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Inflation and unemployment | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Monetary policy and the financial sector | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Fiscal policy and supply-side policies | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | International trade and protectionism | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Balance of payments and exchange rates | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Development economics in Nigeria and Africa | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Poverty and inequality | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Behavioural economics | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Globalisation and multinational corporations | 40 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>English Literature</b> (A-Level) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Drama | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Poetry | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Prose | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Unseen texts | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Literary criticism | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Coursework | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Tragedy as a genre | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Comedy and satire | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Shakespeare in context | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | African drama | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Poetic form and metre | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Imagery, symbolism and figurative language | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | African poetry | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Romantic and Victorian poetry | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Narrative voice and structure | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Characterisation | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | The African novel | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Postcolonial literature and theory | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Gothic literature | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Feminist and gender readings | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Marxist and historicist readings | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Literary periods and movements | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Close reading and extract analysis | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Comparative essay writing | 40 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Further Mathematics</b> (A-Level) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Complex numbers | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Matrices | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Further calculus | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Differential equations | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Further statistics and mechanics | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Proof by induction | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Roots of polynomials | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Argand diagrams and loci | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | De Moivre's theorem | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Matrix transformations | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Determinants, inverses and linear systems | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Series and the method of differences | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Maclaurin series | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Volumes of revolution and mean values | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Polar coordinates | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Hyperbolic functions | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Improper integrals | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Second-order differential equations | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Modelling oscillations and damping | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Vectors: lines and planes | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Discrete random variables and the Poisson distribution | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Chi-squared tests | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Momentum, impulse and collisions | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Work, energy and power in mechanics | 40 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Mathematics</b> (A-Level) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Pure: algebra and functions | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Pure: calculus | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Pure: trigonometry and series | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Statistics | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Proof | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Surds, indices and quadratics | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Coordinate geometry: lines and circles | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Polynomials and the factor theorem | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Functions and graph transformations | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Binomial expansion | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Sequences and series | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Exponentials and logarithms | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Differentiation techniques | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Applications of differentiation | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Integration techniques | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Trigonometric identities and equations | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Parametric equations | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | Numerical methods | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Vectors | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Probability and the binomial distribution | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | The normal distribution | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Statistical hypothesis testing | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Moments and friction | 40 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Physics</b> (A-Level) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
@@ -1125,77 +1324,23 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | 5 | Fields | 40 min | ✅ | 5 | ✅ Complete |
 | 6 | Nuclear and particle physics | 40 min | ✅ | 5 | ✅ Complete |
 | 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>English Literature</b> (A-Level) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Drama | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Poetry | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Prose | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Unseen texts | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Literary criticism | 40 min | ✅ | 5 | ✅ Complete |
-| 6 | Coursework | 40 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Chemistry</b> (A-Level) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Physical chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Inorganic chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Organic chemistry | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Economics</b> (A-Level) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Microeconomics | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Market failure | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Macroeconomics | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | International economics | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Development economics | 40 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Further Mathematics</b> (A-Level) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Complex numbers | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Matrices | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Further calculus | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Differential equations | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Further statistics and mechanics | 40 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Mathematics</b> (A-Level) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Pure: algebra and functions | 40 min | ✅ | 5 | ✅ Complete |
-| 2 | Pure: calculus | 40 min | ✅ | 5 | ✅ Complete |
-| 3 | Pure: trigonometry and series | 40 min | ✅ | 5 | ✅ Complete |
-| 4 | Statistics | 40 min | ✅ | 5 | ✅ Complete |
-| 5 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
+| 8 | Projectile motion | 40 min | ✅ | 5 | ✅ Complete |
+| 9 | Circular motion | 40 min | ✅ | 5 | ✅ Complete |
+| 10 | Simple harmonic motion | 40 min | ✅ | 5 | ✅ Complete |
+| 11 | Thermal physics | 40 min | ✅ | 5 | ✅ Complete |
+| 12 | Ideal gases and kinetic theory | 40 min | ✅ | 5 | ✅ Complete |
+| 13 | Gravitational fields and orbits | 40 min | ✅ | 5 | ✅ Complete |
+| 14 | Electric fields | 40 min | ✅ | 5 | ✅ Complete |
+| 15 | Capacitors | 40 min | ✅ | 5 | ✅ Complete |
+| 16 | Magnetic fields and forces | 40 min | ✅ | 5 | ✅ Complete |
+| 17 | Electromagnetic induction | 40 min | ✅ | 5 | ✅ Complete |
+| 18 | Alternating current | 40 min | ✅ | 5 | ✅ Complete |
+| 19 | The photoelectric effect and photons | 40 min | ✅ | 5 | ✅ Complete |
+| 20 | Energy levels and wave–particle duality | 40 min | ✅ | 5 | ✅ Complete |
+| 21 | Radioactive decay | 40 min | ✅ | 5 | ✅ Complete |
+| 22 | Nuclear energy: fission and fusion | 40 min | ✅ | 5 | ✅ Complete |
+| 23 | Astrophysics and cosmology | 40 min | ✅ | 5 | ✅ Complete |
+| 24 | Medical physics | 40 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 

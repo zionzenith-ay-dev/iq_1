@@ -519,6 +519,1868 @@
           "explain": "FDI."
         }
       ]
+    },
+    {
+      "code": "the-economic-problem-and-methodology",
+      "title": "The economic problem and methodology",
+      "summary": "Explain scarcity, opportunity cost, PPFs and positive versus normative statements.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Economics studies how societies allocate scarce resources among competing wants.",
+        "sections": [
+          {
+            "heading": "Scarcity and choice",
+            "body": [
+              "Unlimited wants, finite resources (land, labour, capital, enterprise). Opportunity cost is the next best alternative forgone. Production possibility frontiers show efficiency, trade-offs and growth (outward shift)."
+            ]
+          },
+          {
+            "heading": "Methodology",
+            "body": [
+              "Positive statements are testable; normative statements involve value judgements. Economic agents: consumers, firms, governments. Economic systems: market, command, mixed (Nigeria is mixed). Rational decision-making assumptions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A government spends ₦500bn on roads instead of hospitals. What is the opportunity cost?",
+          "steps": [
+            "Opportunity cost is the next best alternative.",
+            "That is the hospitals not built."
+          ],
+          "answer": "The hospitals (and their benefits) forgone"
+        },
+        "key_points": [
+          "Scarcity forces choice.",
+          "PPF shows trade-offs.",
+          "Positive vs normative."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A point inside the PPF indicates…",
+          "options": [
+            "inefficiency/unemployed resources",
+            "impossible output",
+            "maximum efficiency",
+            "growth"
+          ],
+          "answer": 0,
+          "hint": "Underused.",
+          "explain": "Inefficiency."
+        },
+        {
+          "q": "\"Inflation should be below 5%\" is…",
+          "options": [
+            "positive",
+            "a fact",
+            "a law",
+            "normative"
+          ],
+          "answer": 3,
+          "hint": "Should.",
+          "explain": "Normative."
+        },
+        {
+          "q": "An outward shift of the PPF shows…",
+          "options": [
+            "opportunity cost",
+            "inflation",
+            "economic growth",
+            "recession"
+          ],
+          "answer": 2,
+          "hint": "More capacity.",
+          "explain": "Growth."
+        },
+        {
+          "q": "The reward for enterprise is…",
+          "options": [
+            "interest",
+            "profit",
+            "rent",
+            "wages"
+          ],
+          "answer": 1,
+          "hint": "Risk.",
+          "explain": "Profit."
+        },
+        {
+          "q": "A mixed economy combines…",
+          "options": [
+            "markets and government",
+            "only private firms",
+            "only the state",
+            "barter only"
+          ],
+          "answer": 0,
+          "hint": "Both.",
+          "explain": "Markets and government."
+        }
+      ]
+    },
+    {
+      "code": "demand-supply-and-price-determination",
+      "title": "Demand, supply and price determination",
+      "summary": "Analyse shifts in demand and supply and the price mechanism.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Market prices are set by the interaction of demand and supply.",
+        "sections": [
+          {
+            "heading": "Curves and shifts",
+            "body": [
+              "Demand slopes down (income and substitution effects); shifts with income, prices of substitutes and complements, tastes, population. Supply slopes up; shifts with costs, technology, taxes and subsidies, weather (important for Nigerian farm produce)."
+            ]
+          },
+          {
+            "heading": "Price mechanism",
+            "body": [
+              "Equilibrium where Qd = Qs. Excess demand raises prices; excess supply lowers them. Functions: signalling, incentive, rationing. Consumer and producer surplus."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A drought reduces the maize harvest. Predict price and quantity.",
+          "steps": [
+            "Supply shifts left.",
+            "Price rises, quantity falls."
+          ],
+          "answer": "Higher price, lower quantity traded"
+        },
+        "key_points": [
+          "Movements vs shifts.",
+          "Equilibrium where Qd = Qs.",
+          "Prices signal, incentivise, ration."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A rise in income for a normal good shifts demand…",
+          "options": [
+            "down the curve",
+            "right",
+            "left",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "More buying.",
+          "explain": "Right."
+        },
+        {
+          "q": "Petrol and cars are…",
+          "options": [
+            "complements",
+            "substitutes",
+            "inferior goods",
+            "unrelated"
+          ],
+          "answer": 0,
+          "hint": "Used together.",
+          "explain": "Complements."
+        },
+        {
+          "q": "A subsidy to producers shifts supply…",
+          "options": [
+            "left",
+            "up",
+            "not at all",
+            "right"
+          ],
+          "answer": 3,
+          "hint": "Lower cost.",
+          "explain": "Right."
+        },
+        {
+          "q": "Excess supply causes the price to…",
+          "options": [
+            "stay fixed",
+            "double",
+            "fall",
+            "rise"
+          ],
+          "answer": 2,
+          "hint": "Surplus.",
+          "explain": "Fall."
+        },
+        {
+          "q": "The area above price and below demand is…",
+          "options": [
+            "deadweight loss",
+            "consumer surplus",
+            "producer surplus",
+            "revenue"
+          ],
+          "answer": 1,
+          "hint": "Willing to pay more.",
+          "explain": "Consumer surplus."
+        }
+      ]
+    },
+    {
+      "code": "elasticities",
+      "title": "Elasticities",
+      "summary": "Calculate and apply PED, YED, XED and PES.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Elasticity measures responsiveness of quantity to changes in variables.",
+        "sections": [
+          {
+            "heading": "Demand elasticities",
+            "body": [
+              "PED = %ΔQd/%ΔP: elastic (>1), inelastic (<1). Determinants: substitutes, necessity, proportion of income, time. Total revenue rises with price if demand is inelastic. YED: normal (+), inferior (−), luxury (>1). XED: substitutes (+), complements (−)."
+            ]
+          },
+          {
+            "heading": "Supply elasticity",
+            "body": [
+              "PES = %ΔQs/%ΔP; affected by spare capacity, stocks, time and perishability. Agricultural supply is inelastic in the short run. Uses: tax incidence, pricing, government revenue."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Price rises 10% and quantity demanded falls 5%. PED?",
+          "steps": [
+            "PED = −5/10.",
+            "= −0.5, inelastic."
+          ],
+          "answer": "−0.5 (inelastic)"
+        },
+        "key_points": [
+          "PED >1 elastic.",
+          "Inferior goods have negative YED.",
+          "Substitutes have positive XED."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If demand is inelastic, raising price…",
+          "options": [
+            "increases total revenue",
+            "decreases total revenue",
+            "has no effect",
+            "makes demand elastic"
+          ],
+          "answer": 0,
+          "hint": "Small fall in Q.",
+          "explain": "Increases revenue."
+        },
+        {
+          "q": "Negative YED indicates an…",
+          "options": [
+            "normal good",
+            "luxury",
+            "complement",
+            "inferior good"
+          ],
+          "answer": 3,
+          "hint": "Buy less when richer.",
+          "explain": "Inferior good."
+        },
+        {
+          "q": "XED between tea and coffee is likely…",
+          "options": [
+            "zero",
+            "infinite",
+            "positive",
+            "negative"
+          ],
+          "answer": 2,
+          "hint": "Substitutes.",
+          "explain": "Positive."
+        },
+        {
+          "q": "Supply of fresh tomatoes in the short run is…",
+          "options": [
+            "infinite",
+            "inelastic",
+            "perfectly elastic",
+            "unit elastic"
+          ],
+          "answer": 1,
+          "hint": "Perishable, time.",
+          "explain": "Inelastic."
+        },
+        {
+          "q": "Goods with few substitutes have demand that is…",
+          "options": [
+            "inelastic",
+            "elastic",
+            "perfectly elastic",
+            "unrelated"
+          ],
+          "answer": 0,
+          "hint": "Necessity.",
+          "explain": "Inelastic."
+        }
+      ]
+    },
+    {
+      "code": "costs-revenue-and-profit",
+      "title": "Costs, revenue and profit",
+      "summary": "Analyse short-run and long-run costs, economies of scale and profit maximisation.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Firms' decisions depend on their costs and revenues.",
+        "sections": [
+          {
+            "heading": "Costs",
+            "body": [
+              "Fixed, variable, total, average and marginal costs. Law of diminishing marginal returns in the short run; MC cuts AC at its minimum. Long run: economies of scale (technical, purchasing, financial, managerial) and diseconomies; minimum efficient scale."
+            ]
+          },
+          {
+            "heading": "Revenue and profit",
+            "body": [
+              "TR = P × Q; AR; MR. Profit maximised where MC = MR. Normal profit (covers opportunity cost) vs supernormal profit. Shutdown in the short run if P < AVC. Other objectives: revenue maximisation, sales, satisficing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A firm sells 100 units at ₦500 with total costs of ₦40,000. Profit?",
+          "steps": [
+            "TR = ₦50,000.",
+            "Profit = 50,000 − 40,000."
+          ],
+          "answer": "₦10,000"
+        },
+        "key_points": [
+          "MC = MR for profit maximisation.",
+          "Diminishing returns in the short run.",
+          "Economies of scale lower LRAC."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Profit is maximised where…",
+          "options": [
+            "MC = MR",
+            "AC = AR",
+            "TR is maximum",
+            "MC = AC"
+          ],
+          "answer": 0,
+          "hint": "Marginal rule.",
+          "explain": "MC = MR."
+        },
+        {
+          "q": "Bulk buying discounts are…",
+          "options": [
+            "technical economies",
+            "diseconomies",
+            "external costs",
+            "purchasing economies"
+          ],
+          "answer": 3,
+          "hint": "Buying.",
+          "explain": "Purchasing economies."
+        },
+        {
+          "q": "MC cuts AC at…",
+          "options": [
+            "zero output",
+            "the shutdown point only",
+            "the minimum of AC",
+            "the maximum of AC"
+          ],
+          "answer": 2,
+          "hint": "Average falls then rises.",
+          "explain": "Minimum AC."
+        },
+        {
+          "q": "A firm should shut down in the short run if price is below…",
+          "options": [
+            "AFC",
+            "AVC",
+            "ATC",
+            "MC"
+          ],
+          "answer": 1,
+          "hint": "Cover variable costs.",
+          "explain": "AVC."
+        },
+        {
+          "q": "Profit that just covers opportunity cost is…",
+          "options": [
+            "normal profit",
+            "supernormal profit",
+            "loss",
+            "revenue"
+          ],
+          "answer": 0,
+          "hint": "Zero economic profit.",
+          "explain": "Normal profit."
+        }
+      ]
+    },
+    {
+      "code": "market-structures",
+      "title": "Market structures",
+      "summary": "Compare perfect competition, monopolistic competition, oligopoly and monopoly.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Market structure affects prices, output and efficiency.",
+        "sections": [
+          {
+            "heading": "Competitive markets",
+            "body": [
+              "Perfect competition: many firms, homogeneous products, perfect information, free entry; price takers; long-run normal profit; allocatively and productively efficient. Monopolistic competition: differentiated products (restaurants, salons), short-run supernormal profit, long-run normal profit."
+            ]
+          },
+          {
+            "heading": "Concentrated markets",
+            "body": [
+              "Oligopoly: few interdependent firms (telecoms — MTN, Airtel, Glo), kinked demand, collusion vs competition, game theory (prisoner's dilemma), concentration ratios. Monopoly: single seller, barriers to entry, price maker, supernormal profit; natural monopoly; price discrimination. Contestable markets."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do oligopolists often avoid price wars?",
+          "steps": [
+            "Rivals match price cuts.",
+            "Everyone loses revenue."
+          ],
+          "answer": "Interdependence means price cuts are matched, reducing all firms' profits"
+        },
+        "key_points": [
+          "Barriers to entry shape outcomes.",
+          "Oligopolists are interdependent.",
+          "Monopolies may be inefficient."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Firms in perfect competition are…",
+          "options": [
+            "colluders",
+            "price takers",
+            "price makers",
+            "monopolists"
+          ],
+          "answer": 1,
+          "hint": "Market price.",
+          "explain": "Price takers."
+        },
+        {
+          "q": "A four-firm concentration ratio of 90% indicates…",
+          "options": [
+            "oligopoly",
+            "perfect competition",
+            "monopolistic competition",
+            "no firms"
+          ],
+          "answer": 0,
+          "hint": "Few dominate.",
+          "explain": "Oligopoly."
+        },
+        {
+          "q": "Charging different prices to different customers for the same good is…",
+          "options": [
+            "collusion",
+            "predatory pricing",
+            "limit pricing",
+            "price discrimination"
+          ],
+          "answer": 3,
+          "hint": "Segments.",
+          "explain": "Price discrimination."
+        },
+        {
+          "q": "Water supply is often a…",
+          "options": [
+            "oligopoly of thousands",
+            "monopolistic competition",
+            "natural monopoly",
+            "perfectly competitive market"
+          ],
+          "answer": 2,
+          "hint": "Huge fixed costs.",
+          "explain": "Natural monopoly."
+        },
+        {
+          "q": "Game theory is used to analyse…",
+          "options": [
+            "inflation",
+            "oligopoly",
+            "perfect competition",
+            "consumer surplus"
+          ],
+          "answer": 1,
+          "hint": "Strategic.",
+          "explain": "Oligopoly."
+        }
+      ]
+    },
+    {
+      "code": "labour-markets",
+      "title": "Labour markets",
+      "summary": "Explain wage determination, trade unions, minimum wages and labour market failure.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Wages are prices set in labour markets.",
+        "sections": [
+          {
+            "heading": "Demand and supply of labour",
+            "body": [
+              "Labour demand is derived demand, based on marginal revenue product. Supply depends on wages, skills, conditions, migration. Wage differentials due to skills, training, danger, discrimination and bargaining power."
+            ]
+          },
+          {
+            "heading": "Intervention",
+            "body": [
+              "Trade unions (NLC) bargain for higher wages; monopsony employers can hold wages down. National minimum wage (₦70,000 from 2024): may raise living standards but risk unemployment. Informal sector employment is large in Nigeria. Geographical and occupational immobility."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why might a minimum wage not cause unemployment in a monopsony?",
+          "steps": [
+            "A monopsonist pays below the competitive wage.",
+            "A minimum wage can raise both wages and employment."
+          ],
+          "answer": "It can raise wages and employment towards the competitive level"
+        },
+        "key_points": [
+          "Labour demand is derived.",
+          "MRP determines demand.",
+          "Unions and minimum wages affect outcomes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Labour demand is called derived demand because it depends on…",
+          "options": [
+            "unions",
+            "government only",
+            "demand for the product",
+            "workers' choices"
+          ],
+          "answer": 2,
+          "hint": "Output.",
+          "explain": "Product demand."
+        },
+        {
+          "q": "A single dominant employer is a…",
+          "options": [
+            "cartel",
+            "monopsony",
+            "monopoly",
+            "oligopoly"
+          ],
+          "answer": 1,
+          "hint": "One buyer.",
+          "explain": "Monopsony."
+        },
+        {
+          "q": "Nigeria's main trade union centre is the…",
+          "options": [
+            "NLC",
+            "CBN",
+            "NBS",
+            "SEC"
+          ],
+          "answer": 0,
+          "hint": "Labour Congress.",
+          "explain": "NLC."
+        },
+        {
+          "q": "Workers unable to move to jobs elsewhere face…",
+          "options": [
+            "derived demand",
+            "monopsony",
+            "productivity",
+            "geographical immobility"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Geographical immobility."
+        },
+        {
+          "q": "MRP equals marginal physical product times…",
+          "options": [
+            "average cost",
+            "price index",
+            "marginal revenue",
+            "wage"
+          ],
+          "answer": 2,
+          "hint": "Value.",
+          "explain": "Marginal revenue."
+        }
+      ]
+    },
+    {
+      "code": "externalities-and-public-goods",
+      "title": "Externalities and public goods",
+      "summary": "Analyse positive and negative externalities, public and merit goods.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Markets fail when prices do not reflect all costs and benefits.",
+        "sections": [
+          {
+            "heading": "Externalities",
+            "body": [
+              "Negative production externalities (gas flaring in the Niger Delta, pollution): social cost > private cost, overproduction. Positive consumption externalities (education, vaccination): underconsumption. Deadweight welfare loss."
+            ]
+          },
+          {
+            "heading": "Public, merit and demerit goods",
+            "body": [
+              "Public goods are non-rival and non-excludable (street lighting, defence) — free-rider problem. Merit goods (healthcare) underconsumed due to information failure; demerit goods (tobacco) overconsumed."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why will a private firm not supply street lighting?",
+          "steps": [
+            "It is non-excludable.",
+            "People free-ride and do not pay."
+          ],
+          "answer": "Because of the free-rider problem, it cannot charge users"
+        },
+        "key_points": [
+          "MSC > MPC means overproduction.",
+          "Public goods: non-rival, non-excludable.",
+          "Information failure for merit goods."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Gas flaring is an example of a…",
+          "options": [
+            "public good",
+            "merit good",
+            "negative production externality",
+            "positive externality"
+          ],
+          "answer": 2,
+          "hint": "Third-party harm.",
+          "explain": "Negative externality."
+        },
+        {
+          "q": "Non-excludable goods suffer from the…",
+          "options": [
+            "Laffer curve",
+            "free-rider problem",
+            "paradox of thrift",
+            "liquidity trap"
+          ],
+          "answer": 1,
+          "hint": "Can't charge.",
+          "explain": "Free-rider problem."
+        },
+        {
+          "q": "Education is often called a…",
+          "options": [
+            "merit good",
+            "demerit good",
+            "public good",
+            "inferior good"
+          ],
+          "answer": 0,
+          "hint": "Underconsumed.",
+          "explain": "Merit good."
+        },
+        {
+          "q": "With a negative externality, the free market output is…",
+          "options": [
+            "too low",
+            "optimal",
+            "zero",
+            "too high"
+          ],
+          "answer": 3,
+          "hint": "Ignores social cost.",
+          "explain": "Too high."
+        },
+        {
+          "q": "Lost welfare from market failure is shown as a…",
+          "options": [
+            "revenue rectangle",
+            "PPF shift",
+            "deadweight loss triangle",
+            "consumer surplus"
+          ],
+          "answer": 2,
+          "hint": "Welfare.",
+          "explain": "Deadweight loss."
+        }
+      ]
+    },
+    {
+      "code": "government-intervention-and-failure",
+      "title": "Government intervention and failure",
+      "summary": "Evaluate taxes, subsidies, price controls, regulation and government failure.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Governments intervene to correct market failure but can create new problems.",
+        "sections": [
+          {
+            "heading": "Tools",
+            "body": [
+              "Indirect taxes (Pigouvian) internalise externalities; subsidies encourage merit goods; maximum prices (rent controls) and minimum prices (guaranteed farm prices); tradable pollution permits; state provision; regulation; information provision."
+            ]
+          },
+          {
+            "heading": "Government failure",
+            "body": [
+              "Intervention that worsens outcomes: unintended consequences (fuel subsidies encouraging smuggling and fiscal strain before their 2023 removal), information gaps, administrative costs, regulatory capture, black markets from price ceilings."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is a likely effect of a maximum price set below equilibrium?",
+          "steps": [
+            "Quantity demanded exceeds supply.",
+            "Shortages and queues appear."
+          ],
+          "answer": "Shortages and possibly black markets"
+        },
+        "key_points": [
+          "Taxes internalise externalities.",
+          "Price controls create shortages or surpluses.",
+          "Consider government failure."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A maximum price below equilibrium causes…",
+          "options": [
+            "surpluses",
+            "no change",
+            "higher prices",
+            "shortages"
+          ],
+          "answer": 3,
+          "hint": "Excess demand.",
+          "explain": "Shortages."
+        },
+        {
+          "q": "A tax to correct a negative externality is…",
+          "options": [
+            "poll tax",
+            "regressive only",
+            "Pigouvian",
+            "progressive"
+          ],
+          "answer": 2,
+          "hint": "Pigou.",
+          "explain": "Pigouvian."
+        },
+        {
+          "q": "Regulators acting in the industry's interest is…",
+          "options": [
+            "crowding out",
+            "regulatory capture",
+            "free riding",
+            "moral hazard"
+          ],
+          "answer": 1,
+          "hint": "Captured.",
+          "explain": "Regulatory capture."
+        },
+        {
+          "q": "A minimum price above equilibrium causes…",
+          "options": [
+            "surpluses",
+            "shortages",
+            "black markets of excess demand",
+            "no effect"
+          ],
+          "answer": 0,
+          "hint": "Excess supply.",
+          "explain": "Surpluses."
+        },
+        {
+          "q": "Fuel subsidy removal in Nigeria (2023) aimed to reduce…",
+          "options": [
+            "oil output",
+            "exports",
+            "tax revenue",
+            "fiscal costs and distortions"
+          ],
+          "answer": 3,
+          "hint": "Budget.",
+          "explain": "Fiscal costs."
+        }
+      ]
+    },
+    {
+      "code": "national-income-and-economic-growth",
+      "title": "National income and economic growth",
+      "summary": "Measure GDP and explain causes and benefits of growth.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Macroeconomics looks at the whole economy's output and income.",
+        "sections": [
+          {
+            "heading": "Measurement",
+            "body": [
+              "GDP by output, income and expenditure methods. Nominal vs real GDP (adjusted for inflation); GDP per capita; PPP comparisons. Nigeria rebased GDP in 2014 and 2024. Limitations: informal economy, inequality, environment; HDI as an alternative."
+            ]
+          },
+          {
+            "heading": "Growth",
+            "body": [
+              "Short-run (actual) vs long-run (potential) growth. Causes: investment, technology, education, institutions, infrastructure. Business cycle: boom, downturn, recession, recovery; output gaps. Benefits and costs including environmental damage."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Nominal GDP grew 20% while prices rose 15%. Approximate real growth?",
+          "steps": [
+            "Real ≈ nominal − inflation.",
+            "20 − 15 = 5%."
+          ],
+          "answer": "≈ 5%"
+        },
+        "key_points": [
+          "Real GDP adjusts for inflation.",
+          "Per capita for living standards.",
+          "Business cycle phases."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Two consecutive quarters of negative growth is a…",
+          "options": [
+            "boom",
+            "recovery",
+            "depression only",
+            "recession"
+          ],
+          "answer": 3,
+          "hint": "Definition.",
+          "explain": "Recession."
+        },
+        {
+          "q": "GDP adjusted for inflation is…",
+          "options": [
+            "GNI",
+            "GDP per capita",
+            "real GDP",
+            "nominal GDP"
+          ],
+          "answer": 2,
+          "hint": "Constant prices.",
+          "explain": "Real GDP."
+        },
+        {
+          "q": "The HDI combines income, education and…",
+          "options": [
+            "interest rates",
+            "life expectancy",
+            "exports",
+            "inflation"
+          ],
+          "answer": 1,
+          "hint": "Health.",
+          "explain": "Life expectancy."
+        },
+        {
+          "q": "A negative output gap means actual output is…",
+          "options": [
+            "below potential",
+            "above potential",
+            "equal",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "Spare capacity.",
+          "explain": "Below potential."
+        },
+        {
+          "q": "Long-run growth is shown by…",
+          "options": [
+            "a move along the PPF",
+            "a point inside",
+            "an inward shift",
+            "an outward PPF shift"
+          ],
+          "answer": 3,
+          "hint": "Capacity.",
+          "explain": "PPF out."
+        }
+      ]
+    },
+    {
+      "code": "aggregate-demand-and-aggregate-supply",
+      "title": "Aggregate demand and aggregate supply",
+      "summary": "Use the AD/AS model and the multiplier.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The AD/AS model explains output and the price level.",
+        "sections": [
+          {
+            "heading": "Aggregate demand",
+            "body": [
+              "AD = C + I + G + (X − M). Influenced by interest rates, confidence, wealth, exchange rates and government spending. Multiplier = 1/(1 − MPC) = 1/MPW (leakages: saving, tax, imports)."
+            ]
+          },
+          {
+            "heading": "Aggregate supply",
+            "body": [
+              "SRAS shifts with costs (wages, oil prices, exchange rate). LRAS shifts with productivity and capacity. Keynesian AS (spare capacity) vs classical vertical LRAS. Demand-pull and cost-push inflation shown on the model."
+            ]
+          }
+        ],
+        "example": {
+          "question": "MPW = 0.25. Government spends an extra ₦100bn. Final change in GDP?",
+          "steps": [
+            "Multiplier = 1/0.25 = 4.",
+            "4 × 100 = ₦400bn."
+          ],
+          "answer": "₦400bn"
+        },
+        "key_points": [
+          "AD = C + I + G + X − M.",
+          "Multiplier = 1/MPW.",
+          "SRAS vs LRAS shifts."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Consumption is affected mainly by…",
+          "options": [
+            "tax on imports only",
+            "income",
+            "exports",
+            "investment only"
+          ],
+          "answer": 1,
+          "hint": "Keynes.",
+          "explain": "Income."
+        },
+        {
+          "q": "If MPC = 0.8 (closed, no tax), the multiplier is…",
+          "options": [
+            "5",
+            "0.8",
+            "1.25",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "1/(1 − 0.8).",
+          "explain": "5."
+        },
+        {
+          "q": "A rise in oil prices shifts SRAS…",
+          "options": [
+            "right",
+            "nowhere",
+            "LRAS only",
+            "left"
+          ],
+          "answer": 3,
+          "hint": "Costs.",
+          "explain": "Left."
+        },
+        {
+          "q": "Better education shifts…",
+          "options": [
+            "AD left",
+            "nothing",
+            "LRAS right",
+            "SRAS left"
+          ],
+          "answer": 2,
+          "hint": "Productivity.",
+          "explain": "LRAS right."
+        },
+        {
+          "q": "Net exports are…",
+          "options": [
+            "C + I",
+            "X − M",
+            "X + M",
+            "M − X"
+          ],
+          "answer": 1,
+          "hint": "Trade.",
+          "explain": "X − M."
+        }
+      ]
+    },
+    {
+      "code": "inflation-and-unemployment",
+      "title": "Inflation and unemployment",
+      "summary": "Measure and explain inflation and unemployment, and the Phillips curve.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Price stability and full employment are key macroeconomic objectives.",
+        "sections": [
+          {
+            "heading": "Inflation",
+            "body": [
+              "Measured by CPI (NBS). Causes: demand-pull, cost-push (fuel, exchange rate depreciation), monetary growth. Costs: menu and shoe-leather costs, falling real incomes, uncertainty; hyperinflation. Deflation risks."
+            ]
+          },
+          {
+            "heading": "Unemployment",
+            "body": [
+              "Measured by labour force surveys. Types: frictional, structural, cyclical (demand-deficient), seasonal; underemployment and youth unemployment. Costs to individuals and society. Phillips curve trade-off in the short run; vertical in the long run (natural rate)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A naira depreciation raises the price of imported inputs. What type of inflation?",
+          "steps": [
+            "Costs of production rise.",
+            "SRAS shifts left."
+          ],
+          "answer": "Cost-push inflation"
+        },
+        "key_points": [
+          "CPI measures inflation.",
+          "Types of unemployment.",
+          "Short-run Phillips trade-off."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Unemployment due to skills mismatch is…",
+          "options": [
+            "cyclical",
+            "seasonal",
+            "structural",
+            "frictional"
+          ],
+          "answer": 2,
+          "hint": "Mismatch.",
+          "explain": "Structural."
+        },
+        {
+          "q": "Inflation caused by excess demand is…",
+          "options": [
+            "stagflation",
+            "demand-pull",
+            "cost-push",
+            "deflation"
+          ],
+          "answer": 1,
+          "hint": "AD.",
+          "explain": "Demand-pull."
+        },
+        {
+          "q": "The Phillips curve shows a short-run trade-off between…",
+          "options": [
+            "inflation and unemployment",
+            "exports and imports",
+            "tax and spending",
+            "growth and debt"
+          ],
+          "answer": 0,
+          "hint": "Inverse.",
+          "explain": "Inflation and unemployment."
+        },
+        {
+          "q": "In Nigeria, CPI is published by the…",
+          "options": [
+            "NNPC",
+            "INEC",
+            "NCC",
+            "National Bureau of Statistics"
+          ],
+          "answer": 3,
+          "hint": "NBS.",
+          "explain": "National Bureau of Statistics."
+        },
+        {
+          "q": "People between jobs are in…",
+          "options": [
+            "cyclical unemployment",
+            "disguised unemployment",
+            "frictional unemployment",
+            "structural unemployment"
+          ],
+          "answer": 2,
+          "hint": "Search.",
+          "explain": "Frictional."
+        }
+      ]
+    },
+    {
+      "code": "monetary-policy-and-the-financial-sector",
+      "title": "Monetary policy and the financial sector",
+      "summary": "Explain the role of central banks, interest rates and money markets.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Monetary policy controls money supply and interest rates.",
+        "sections": [
+          {
+            "heading": "Central bank",
+            "body": [
+              "The Central Bank of Nigeria sets the Monetary Policy Rate (MPR), regulates banks, manages reserves and the exchange rate, acts as lender of last resort. Tools: MPR, cash reserve ratio, open market operations, quantitative easing."
+            ]
+          },
+          {
+            "heading": "Financial sector",
+            "body": [
+              "Functions: saving, lending, payments, insurance. Money, capital and foreign exchange markets. Commercial vs investment banks. Transmission mechanism: interest rates → borrowing, saving, asset prices, exchange rate → AD → inflation. Financial market failures: asymmetric information, moral hazard, systemic risk."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does raising the MPR reduce inflation?",
+          "steps": [
+            "Borrowing costs rise and saving becomes attractive.",
+            "Consumption and investment fall, reducing AD."
+          ],
+          "answer": "It reduces AD by discouraging borrowing and spending"
+        },
+        "key_points": [
+          "CBN sets the MPR.",
+          "Transmission mechanism to AD.",
+          "Banks face moral hazard."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria's central bank is the…",
+          "options": [
+            "CBN",
+            "FIRS",
+            "NDIC",
+            "SEC"
+          ],
+          "answer": 0,
+          "hint": "Central Bank.",
+          "explain": "CBN."
+        },
+        {
+          "q": "Raising interest rates tends to…",
+          "options": [
+            "increase borrowing",
+            "raise inflation",
+            "weaken the currency",
+            "reduce AD"
+          ],
+          "answer": 3,
+          "hint": "Contractionary.",
+          "explain": "Reduce AD."
+        },
+        {
+          "q": "Buying government bonds to increase money supply is…",
+          "options": [
+            "taxation",
+            "tariffs",
+            "quantitative easing/open market purchases",
+            "fiscal policy"
+          ],
+          "answer": 2,
+          "hint": "Central bank buys.",
+          "explain": "Open market operations/QE."
+        },
+        {
+          "q": "Banks taking excessive risks because they expect rescue is…",
+          "options": [
+            "crowding out",
+            "moral hazard",
+            "adverse selection",
+            "free riding"
+          ],
+          "answer": 1,
+          "hint": "Bailout.",
+          "explain": "Moral hazard."
+        },
+        {
+          "q": "The cash reserve ratio is a tool to control…",
+          "options": [
+            "bank lending",
+            "tax revenue",
+            "exports",
+            "wages"
+          ],
+          "answer": 0,
+          "hint": "Reserves.",
+          "explain": "Bank lending."
+        }
+      ]
+    },
+    {
+      "code": "fiscal-policy-and-supply-side-policies",
+      "title": "Fiscal policy and supply-side policies",
+      "summary": "Evaluate government spending, taxation, budget deficits and supply-side reforms.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Fiscal and supply-side policies shape demand and productive capacity.",
+        "sections": [
+          {
+            "heading": "Fiscal policy",
+            "body": [
+              "Expansionary (more spending, lower taxes) vs contractionary. Budget deficit vs national debt; debt servicing costs. Progressive, regressive and proportional taxes; direct (PAYE, CIT) vs indirect (VAT 7.5%). Automatic stabilisers. Crowding out."
+            ]
+          },
+          {
+            "heading": "Supply-side policies",
+            "body": [
+              "Market-based: deregulation, privatisation, tax cuts. Interventionist: education, infrastructure, research. Aim to shift LRAS right, reduce unemployment and inflation together. Long time lags and costs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why might large deficits \"crowd out\" private investment?",
+          "steps": [
+            "Government borrowing raises demand for loanable funds.",
+            "Interest rates rise, discouraging private investment."
+          ],
+          "answer": "Higher government borrowing raises interest rates, reducing private investment"
+        },
+        "key_points": [
+          "Deficit ≠ debt.",
+          "Progressive vs regressive tax.",
+          "Supply-side shifts LRAS."
+        ]
+      },
+      "practice": [
+        {
+          "q": "VAT in Nigeria is…",
+          "options": [
+            "a progressive tax",
+            "a subsidy",
+            "an indirect tax",
+            "a direct tax"
+          ],
+          "answer": 2,
+          "hint": "On spending.",
+          "explain": "Indirect tax."
+        },
+        {
+          "q": "A tax taking a higher percentage from higher incomes is…",
+          "options": [
+            "flat",
+            "progressive",
+            "regressive",
+            "proportional"
+          ],
+          "answer": 1,
+          "hint": "Rising rate.",
+          "explain": "Progressive."
+        },
+        {
+          "q": "Privatisation is a…",
+          "options": [
+            "market-based supply-side policy",
+            "monetary policy",
+            "demand-side policy",
+            "tariff"
+          ],
+          "answer": 0,
+          "hint": "Private ownership.",
+          "explain": "Supply-side."
+        },
+        {
+          "q": "Accumulated past deficits form the…",
+          "options": [
+            "budget surplus",
+            "balance of trade",
+            "GDP",
+            "national debt"
+          ],
+          "answer": 3,
+          "hint": "Stock.",
+          "explain": "National debt."
+        },
+        {
+          "q": "Unemployment benefits rising in a recession are an…",
+          "options": [
+            "supply-side policy",
+            "exchange rate policy",
+            "automatic stabiliser",
+            "discretionary policy"
+          ],
+          "answer": 2,
+          "hint": "Automatic.",
+          "explain": "Automatic stabiliser."
+        }
+      ]
+    },
+    {
+      "code": "international-trade-and-protectionism",
+      "title": "International trade and protectionism",
+      "summary": "Explain comparative advantage, terms of trade and protectionist measures.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Trade lets countries specialise and gain from exchange.",
+        "sections": [
+          {
+            "heading": "Gains from trade",
+            "body": [
+              "Absolute vs comparative advantage (lower opportunity cost). Specialisation increases world output. Terms of trade = index of export prices / import prices × 100. Nigeria's exports are dominated by crude oil, making terms of trade volatile."
+            ]
+          },
+          {
+            "heading": "Protectionism and trade blocs",
+            "body": [
+              "Tariffs, quotas, subsidies, embargoes, administrative barriers; Nigeria's land border closure (2019–2020). Arguments: infant industries, jobs, dumping, strategic goods. Costs: higher prices, retaliation, inefficiency. Trade blocs: ECOWAS, AfCFTA; the WTO."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Country A gives up 2 cloth for 1 food; Country B gives up 4 cloth for 1 food. Who should specialise in food?",
+          "steps": [
+            "Opportunity cost of food: A = 2, B = 4.",
+            "A has the lower opportunity cost."
+          ],
+          "answer": "Country A"
+        },
+        "key_points": [
+          "Specialise by comparative advantage.",
+          "Terms of trade index.",
+          "Weigh protectionism costs and benefits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tax on imports is a…",
+          "options": [
+            "embargo",
+            "tariff",
+            "quota",
+            "subsidy"
+          ],
+          "answer": 1,
+          "hint": "Tax.",
+          "explain": "Tariff."
+        },
+        {
+          "q": "A limit on the quantity of imports is a…",
+          "options": [
+            "quota",
+            "tariff",
+            "subsidy",
+            "exchange control"
+          ],
+          "answer": 0,
+          "hint": "Quantity.",
+          "explain": "Quota."
+        },
+        {
+          "q": "Africa's continental free trade agreement is the…",
+          "options": [
+            "NAFTA",
+            "EU",
+            "ASEAN",
+            "AfCFTA"
+          ],
+          "answer": 3,
+          "hint": "Continental.",
+          "explain": "AfCFTA."
+        },
+        {
+          "q": "Selling goods abroad below cost is…",
+          "options": [
+            "protection",
+            "devaluation",
+            "dumping",
+            "trading"
+          ],
+          "answer": 2,
+          "hint": "Unfair.",
+          "explain": "Dumping."
+        },
+        {
+          "q": "An improvement in terms of trade means export prices rise…",
+          "options": [
+            "with no change",
+            "relative to import prices",
+            "below import prices",
+            "to zero"
+          ],
+          "answer": 1,
+          "hint": "Index up.",
+          "explain": "Relative to imports."
+        }
+      ]
+    },
+    {
+      "code": "balance-of-payments-and-exchange-rates",
+      "title": "Balance of payments and exchange rates",
+      "summary": "Analyse current account deficits and floating, fixed and managed exchange rates.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "The balance of payments records a country's transactions with the rest of the world.",
+        "sections": [
+          {
+            "heading": "Balance of payments",
+            "body": [
+              "Current account: trade in goods and services, primary income (investment income), secondary income (remittances — large for Nigeria). Capital and financial accounts: FDI, portfolio flows, reserves. Causes and consequences of current account deficits."
+            ]
+          },
+          {
+            "heading": "Exchange rates",
+            "body": [
+              "Floating (market-determined), fixed, managed float. Naira unification (2023) moved towards market rates. Depreciation makes exports cheaper and imports dearer; Marshall–Lerner condition and J-curve. Effects on inflation, growth and debt."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How might naira depreciation affect inflation?",
+          "steps": [
+            "Imported goods and inputs become more expensive.",
+            "Costs and prices rise."
+          ],
+          "answer": "It tends to raise inflation via import prices"
+        },
+        "key_points": [
+          "Remittances are secondary income.",
+          "Depreciation: exports cheaper.",
+          "J-curve: worse before better."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Diaspora remittances appear in the…",
+          "options": [
+            "financial account",
+            "reserves only",
+            "current account (secondary income)",
+            "capital account"
+          ],
+          "answer": 2,
+          "hint": "Transfers.",
+          "explain": "Current account."
+        },
+        {
+          "q": "Foreign direct investment appears in the…",
+          "options": [
+            "primary income",
+            "financial account",
+            "current account",
+            "trade balance"
+          ],
+          "answer": 1,
+          "hint": "Assets.",
+          "explain": "Financial account."
+        },
+        {
+          "q": "A currency whose value is set by the market is…",
+          "options": [
+            "floating",
+            "fixed",
+            "pegged",
+            "gold standard"
+          ],
+          "answer": 0,
+          "hint": "Market.",
+          "explain": "Floating."
+        },
+        {
+          "q": "The J-curve suggests depreciation initially…",
+          "options": [
+            "improves it immediately",
+            "has no effect",
+            "eliminates trade",
+            "worsens the current account"
+          ],
+          "answer": 3,
+          "hint": "Inelastic short run.",
+          "explain": "Worsens it."
+        },
+        {
+          "q": "Depreciation makes imports…",
+          "options": [
+            "unchanged",
+            "free",
+            "more expensive",
+            "cheaper"
+          ],
+          "answer": 2,
+          "hint": "Weaker currency.",
+          "explain": "More expensive."
+        }
+      ]
+    },
+    {
+      "code": "development-economics-in-nigeria-and-africa",
+      "title": "Development economics in Nigeria and Africa",
+      "summary": "Explain indicators, barriers and strategies for economic development.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Development means improving living standards, not only GDP.",
+        "sections": [
+          {
+            "heading": "Indicators and barriers",
+            "body": [
+              "HDI, poverty rates, inequality (Gini coefficient, Lorenz curve), access to electricity, water and education. Barriers: weak infrastructure, corruption, conflict, primary product dependency (oil), capital flight, debt, rapid population growth, poor governance."
+            ]
+          },
+          {
+            "heading": "Strategies",
+            "body": [
+              "Diversification (agriculture, manufacturing, tech), FDI, microfinance, fair trade, aid and debt relief (2005 Paris Club deal), infrastructure investment, human capital (education, health), industrial policy, financial inclusion (mobile money), institutions and rule of law."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is dependence on crude oil a development risk?",
+          "steps": [
+            "Oil prices are volatile.",
+            "Revenues and the exchange rate swing, and other sectors may be neglected (Dutch disease)."
+          ],
+          "answer": "Volatile prices and Dutch disease undermine stable growth"
+        },
+        "key_points": [
+          "Development ≠ growth alone.",
+          "Gini measures inequality.",
+          "Diversify away from primary products."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A Gini coefficient of 0 means…",
+          "options": [
+            "perfect inequality",
+            "average",
+            "no data",
+            "perfect equality"
+          ],
+          "answer": 3,
+          "hint": "Equal.",
+          "explain": "Perfect equality."
+        },
+        {
+          "q": "Resource booms harming other export sectors is called…",
+          "options": [
+            "J-curve",
+            "crowding out",
+            "Dutch disease",
+            "Laffer effect"
+          ],
+          "answer": 2,
+          "hint": "Netherlands.",
+          "explain": "Dutch disease."
+        },
+        {
+          "q": "Small loans to low-income entrepreneurs are…",
+          "options": [
+            "subsidies",
+            "microfinance",
+            "quantitative easing",
+            "tariffs"
+          ],
+          "answer": 1,
+          "hint": "Small credit.",
+          "explain": "Microfinance."
+        },
+        {
+          "q": "Money leaving a country to avoid risk is…",
+          "options": [
+            "capital flight",
+            "FDI",
+            "remittance",
+            "aid"
+          ],
+          "answer": 0,
+          "hint": "Outflow.",
+          "explain": "Capital flight."
+        },
+        {
+          "q": "Mobile money increases…",
+          "options": [
+            "inflation directly",
+            "tariffs",
+            "debt only",
+            "financial inclusion"
+          ],
+          "answer": 3,
+          "hint": "Access.",
+          "explain": "Financial inclusion."
+        }
+      ]
+    },
+    {
+      "code": "poverty-and-inequality",
+      "title": "Poverty and inequality",
+      "summary": "Distinguish absolute and relative poverty and evaluate redistribution policies.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Poverty and inequality affect welfare, growth and social stability.",
+        "sections": [
+          {
+            "heading": "Measures",
+            "body": [
+              "Absolute poverty (World Bank line, about $2.15 a day); relative poverty (below a share of median income); multidimensional poverty index (NBS 2022: 133 million Nigerians). Inequality of income vs wealth; Lorenz curve and Gini coefficient."
+            ]
+          },
+          {
+            "heading": "Causes and policies",
+            "body": [
+              "Causes: unemployment, low skills, regional disparities, discrimination, inheritance. Policies: progressive taxation, transfers (conditional cash transfers), minimum wages, free education (UBE), healthcare, school feeding programmes. Trade-offs with incentives."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is relative poverty?",
+          "steps": [
+            "It compares income with others in society.",
+            "Usually below 60% of median income."
+          ],
+          "answer": "Having income well below the average (e.g. under 60% of median) in a society"
+        },
+        "key_points": [
+          "Absolute vs relative poverty.",
+          "Lorenz curve shows inequality.",
+          "Redistribution has trade-offs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Poverty measured against a fixed minimum standard is…",
+          "options": [
+            "inequality",
+            "Gini",
+            "absolute poverty",
+            "relative poverty"
+          ],
+          "answer": 2,
+          "hint": "Fixed line.",
+          "explain": "Absolute poverty."
+        },
+        {
+          "q": "The further the Lorenz curve from the diagonal, the…",
+          "options": [
+            "lower prices",
+            "greater the inequality",
+            "more equal",
+            "higher GDP"
+          ],
+          "answer": 1,
+          "hint": "Gap.",
+          "explain": "Greater inequality."
+        },
+        {
+          "q": "Cash payments to poor households on conditions like school attendance are…",
+          "options": [
+            "conditional cash transfers",
+            "tariffs",
+            "regressive taxes",
+            "quotas"
+          ],
+          "answer": 0,
+          "hint": "Conditions.",
+          "explain": "Conditional cash transfers."
+        },
+        {
+          "q": "A multidimensional poverty index considers…",
+          "options": [
+            "income only",
+            "exports",
+            "interest rates",
+            "health, education and living standards"
+          ],
+          "answer": 3,
+          "hint": "Many dimensions.",
+          "explain": "Health, education, living standards."
+        },
+        {
+          "q": "Wealth differs from income because it is a…",
+          "options": [
+            "tax",
+            "price level",
+            "stock of assets",
+            "flow of earnings"
+          ],
+          "answer": 2,
+          "hint": "Stock.",
+          "explain": "Stock of assets."
+        }
+      ]
+    },
+    {
+      "code": "behavioural-economics",
+      "title": "Behavioural economics",
+      "summary": "Explain bounded rationality, biases, nudges and choice architecture.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Behavioural economics studies how real people deviate from rational models.",
+        "sections": [
+          {
+            "heading": "Biases",
+            "body": [
+              "Bounded rationality and self-control; rules of thumb (heuristics); anchoring; availability bias; loss aversion; social norms and herd behaviour; present bias (saving too little)."
+            ]
+          },
+          {
+            "heading": "Policy",
+            "body": [
+              "Choice architecture and nudges: default options (automatic pension enrolment), framing, mandated choices, restricted choice. Used in tax collection reminders, health campaigns and savings schemes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why might default enrolment increase pension saving?",
+          "steps": [
+            "People tend to stay with the default.",
+            "Inertia means fewer opt out."
+          ],
+          "answer": "Inertia makes people stick with the default, so more save"
+        },
+        "key_points": [
+          "People have bounded rationality.",
+          "Biases affect decisions.",
+          "Nudges change choice architecture."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Feeling losses more than equal gains is…",
+          "options": [
+            "rationality",
+            "loss aversion",
+            "anchoring",
+            "herding"
+          ],
+          "answer": 1,
+          "hint": "Pain.",
+          "explain": "Loss aversion."
+        },
+        {
+          "q": "Relying on an initial number when estimating is…",
+          "options": [
+            "anchoring",
+            "framing",
+            "default bias",
+            "altruism"
+          ],
+          "answer": 0,
+          "hint": "Starting point.",
+          "explain": "Anchoring."
+        },
+        {
+          "q": "Following what others do is…",
+          "options": [
+            "loss aversion",
+            "satisficing",
+            "arbitrage",
+            "herd behaviour"
+          ],
+          "answer": 3,
+          "hint": "Crowd.",
+          "explain": "Herd behaviour."
+        },
+        {
+          "q": "Automatic enrolment in a savings scheme is a…",
+          "options": [
+            "ban",
+            "subsidy",
+            "default nudge",
+            "tax"
+          ],
+          "answer": 2,
+          "hint": "Opt-out.",
+          "explain": "Default nudge."
+        },
+        {
+          "q": "Rules of thumb used to make quick decisions are…",
+          "options": [
+            "multipliers",
+            "heuristics",
+            "externalities",
+            "tariffs"
+          ],
+          "answer": 1,
+          "hint": "Shortcuts.",
+          "explain": "Heuristics."
+        }
+      ]
+    },
+    {
+      "code": "globalisation-and-multinational-corporations",
+      "title": "Globalisation and multinational corporations",
+      "summary": "Evaluate causes and effects of globalisation and MNCs.",
+      "minutes": 40,
+      "lesson": {
+        "intro": "Globalisation is the growing integration of the world's economies.",
+        "sections": [
+          {
+            "heading": "Causes",
+            "body": [
+              "Falling transport and communication costs, containerisation, the internet, trade liberalisation (WTO, AfCFTA), capital mobility, growth of MNCs."
+            ]
+          },
+          {
+            "heading": "Effects",
+            "body": [
+              "MNCs (Shell, Dangote abroad, Nestlé) bring FDI, jobs, technology and tax but may cause profit repatriation, transfer pricing, environmental damage and loss of local firms. Benefits for consumers; risks of contagion and inequality. Digital globalisation and outsourcing (tech hubs in Lagos)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give one benefit and one cost of an MNC opening a factory in Nigeria.",
+          "steps": [
+            "Benefit: jobs, skills, tax revenue.",
+            "Cost: profit repatriation or pollution."
+          ],
+          "answer": "Jobs and skills vs profits flowing abroad or pollution"
+        },
+        "key_points": [
+          "Technology and liberalisation drive globalisation.",
+          "MNCs bring FDI.",
+          "Evaluate costs and benefits."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A firm operating in many countries is a…",
+          "options": [
+            "multinational corporation",
+            "sole trader",
+            "cooperative",
+            "cartel"
+          ],
+          "answer": 0,
+          "hint": "Many nations.",
+          "explain": "MNC."
+        },
+        {
+          "q": "Manipulating internal prices to shift profits to low-tax countries is…",
+          "options": [
+            "dumping",
+            "price discrimination",
+            "quotas",
+            "transfer pricing"
+          ],
+          "answer": 3,
+          "hint": "Internal.",
+          "explain": "Transfer pricing."
+        },
+        {
+          "q": "The organisation that oversees world trade rules is the…",
+          "options": [
+            "UNESCO",
+            "OPEC",
+            "WTO",
+            "WHO"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "WTO."
+        },
+        {
+          "q": "A key driver of globalisation has been…",
+          "options": [
+            "barter",
+            "falling transport costs",
+            "rising tariffs",
+            "closed borders"
+          ],
+          "answer": 1,
+          "hint": "Cheaper.",
+          "explain": "Falling transport costs."
+        },
+        {
+          "q": "Financial crises spreading between countries is…",
+          "options": [
+            "contagion",
+            "specialisation",
+            "diversification",
+            "deflation"
+          ],
+          "answer": 0,
+          "hint": "Spread.",
+          "explain": "Contagion."
+        }
+      ]
     }
   ]
 }
