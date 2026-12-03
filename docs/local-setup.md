@@ -31,9 +31,13 @@ Option 1: Fix winget (Recommended)
 Option 2: Direct Manual Install (No winget needed)
 
     If you want to skip winget entirely and install the three tools directly:
-    1. Git: Download and run the 64-bit Git for Windows Setup from git-scm.com. Keep the default options during installation.
-    2. Docker Desktop (includes Compose v2): Download and run the Docker Desktop for Windows installer from docker.com. Restart your PC when prompted, then open Docker Desktop.
-    3. Make:
+    1. Git: Download and run the 64-bit Git for Windows Setup from git-scm.com. 
+            https://git-scm.com/download/win
+        Keep the default options during installation.
+    2. Docker Desktop (includes Compose v2): Download and run the Docker Desktop for Windows installer from docker.com. 
+            https://docs.docker.com/desktop/setup/install/windows-install/
+        Restart your PC when prompted, then open Docker Desktop.
+    3. Make:  https://gnuwin32.sourceforge.net/packages/make.htm
     	• Download the Complete package, except sources setup executable from the GnuWin32 Make SourceForge page.
     	• Run the installer.
     	• Add Make to your PATH: Press the Windows Key, type env, and select Edit the system environment variables. Click Environment Variables, select Path under System variables, click Edit > New, and paste:text
