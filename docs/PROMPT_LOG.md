@@ -357,6 +357,7 @@
   - a new gitleaks `secrets` job and `.gitleaks.toml`;
   - Dependabot;
   - runbooks `production-access.md` and `repo-protection.md`.
+- **Dashboard pages:** `dashboard_page()` now runs the page body before the layout, so a page can still send a 404 or headers (CI's server has output buffering off; it caught `/teach/class` failing to send its 404 to a teacher from another school).
 - **Docs:**
   - checklist statuses: ✅ 101 → 118, ◐ 57 → 64, ☐ 26 → 2;
   - §18 rewritten as 13 owner actions;
@@ -372,6 +373,8 @@
   - gitleaks finds nothing in the full history;
   - the grants were tested on MariaDB, and the smoke test passes signed in to the database as `iqs_app`.
 - **Load baseline:** 1,314 requests/s; p50 13 ms, p95 28 ms, p99 37 ms; 0 errors.
+- **Unbuffered server:** the auth journeys, smoke test and E2E were also run against `php -S` with output buffering off, as in CI; all pass.
+- **CI:** the blocking static job (PHPStan, php-cs-fixer) and the gitleaks job pass.
 - **Not run here:** PHPStan and php-cs-fixer (the download was blocked; CI's blocking static job runs them). Terraform and k6 (not installed).
 
 #### PL-047 — Developer hub; demo details for developers only; full security and QA checklist

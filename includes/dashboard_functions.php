@@ -159,6 +159,21 @@ function dashboard_page(string $path, ?callable $body = null): void
             };
         }
     }
+    // Run the page body first so it can still set a status code or headers (a 404 for a class that isn't the
+    // user's), whatever the server's output_buffering setting; the layout then prints the captured HTML.
+    if ($body !== null) {
+        ob_start();
+        try {
+            $body($user);
+        } catch (Throwable $e) {
+            ob_end_clean();
+            throw $e;
+        }
+        $html = (string) ob_get_clean();
+        $body = static function () use ($html): void {
+            echo $html;
+        };
+    }
     view('dashboard-layout', [
         'user' => $user, 'role' => $role, 'item' => $match['item'], 'nav' => dashboard_nav($role),
         'current' => current_path(), 'home' => dashboard_home_url($role), 'body' => $body,

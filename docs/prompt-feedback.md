@@ -53,7 +53,7 @@
 | [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 4 |
 | [PL-046](#pl-046) | add tutor KYC verification for payouts and then a clear payout computation guide For eTutor payout calculation | 2026-12-03 16:48 | 2 |
 | [PL-047](#pl-047) | Keep all demo info and content closed for only the developers ( not in the readme now open link ) - add a dev  | 2026-12-03 18:35 | 2 |
-| [PL-048](#pl-048) | now close the open items from the checklist | 2026-12-03 19:18 | 1 |
+| [PL-048](#pl-048) | now close the open items from the checklist | 2026-12-03 19:18 | 3 |
 
 ---
 
@@ -4120,7 +4120,15 @@ CI has finished on the latest commit (`794c448`) of [zionzenith-ay-dev/iq_1#1](h
 
 The accessibility check is still running. I'll commit and push once it finishes, so nothing goes out untested.
 
-### Reply · 2026-12-03 19:58 UTC
+### Reply after a context continuation · 2026-12-03 19:45 UTC
+
+The commit is made. I'll push as soon as the accessibility run passes.
+
+### Reply after a CI or GitHub notice · 2026-12-03 19:58 UTC
+
+CI is running. I'll report the result when it finishes.
+
+### Reply · 2026-12-03 20:04 UTC
 
 Every open item that can be closed from the repository is now closed and tested. The rest needs your accounts or servers; that list is below. The checklist went from 26 open (☐) items to 2, and ✅ rose from 101 to 118. The 64 ◐ rows are ones where the code is done and the last step is yours, and §18 now lists those 13 steps by who does them.
 
@@ -4174,8 +4182,8 @@ Every open item that can be closed from the repository is now closed and tested.
 - **nginx:** the config and TLS settings were validated with `nginx -t`.
 - **Database accounts:** tested on MariaDB, and the whole site ran correctly while connected to the database as the restricted `iqs_app` account.
 - **gitleaks:** found nothing.
-- **Not run here:**
-  - PHPStan and php-cs-fixer (the download was blocked); CI's now-blocking static job runs them;
-  - Terraform and k6 (not installed), so `security.tf` and the k6 scripts are untested.
+- **Caught by CI:** a page bug. When a teacher opened another school's class, `/teach/class` couldn't send its 404 on servers that don't buffer output. Dashboard pages now render their content before the layout. Rerun on such a server, the sign-in journeys, smoke test and browser tests all pass.
+- **CI:** the new blocking static job (PHPStan and code style) and the secret scan both pass.
+- **Not run here:** Terraform and k6 (not installed), so `security.tf` and the k6 scripts are untested.
 
 Details are in PL-048 in `docs/PROMPT_LOG.md`. The changes are on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
