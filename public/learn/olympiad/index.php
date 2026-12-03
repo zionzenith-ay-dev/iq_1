@@ -1,5 +1,5 @@
 <?php
-/** IQSkool — Olympiad (/learn/olympiad): daily challenge with streak, contests for the learner's age group, results and certificates. Roles: learner · Step 3.1 */
+/** IQSkool — Olympiad (/learn/olympiad): daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates. Roles: learner · Step 3.1 */
 declare(strict_types=1);
 
 require __DIR__ . '/../../../includes/bootstrap.php';
@@ -39,7 +39,12 @@ dashboard_page('/learn/olympiad', function (array $user): void {
   <section class="panel">
     <h2 class="panel__title"><?= e(t('olympiad.contests')) ?></h2>
     <?php $contests = ol_contests_for($profile); if ($contests === []): ?><p class="muted"><?= e(t('olympiad.no_contests')) ?></p><?php endif; ?>
-    <ul class="list-plain"><?php foreach ($contests as $c): $rules = json_decode((string) $c['rules'], true) ?: []; $open = $c['starts_at'] <= gmdate('Y-m-d H:i:s'); ?>
+    <?php $groupNames = (array) trans_raw('olympiad.groups'); $groupLeads = (array) trans_raw('olympiad.group_leads');
+    foreach (ol_contests_grouped($contests) as $group => $list): if ($contests === []) { break; } ?>
+    <h3 id="ol-<?= e($group) ?>"><?= e((string) $groupNames[$group]) ?></h3>
+    <p class="muted"><small><?= e((string) $groupLeads[$group]) ?></small></p>
+    <?php if ($list === []): ?><p class="muted"><?= e(t('olympiad.group_none')) ?></p><?php endif; ?>
+    <ul class="list-plain" aria-labelledby="ol-<?= e($group) ?>"><?php foreach ($list as $c): $rules = json_decode((string) $c['rules'], true) ?: []; $open = $c['starts_at'] <= gmdate('Y-m-d H:i:s'); ?>
       <li class="row-card"><span><strong><?= e($c['name']) ?></strong>
         <br><small class="muted"><?= e(olympiad_subjects()[$c['subject']] ?? $c['subject']) ?> · <?= e(t('olympiad.problems', ['n' => $c['problems']])) ?> · <?= e(t('olympiad.minutes', ['n' => (int) ($rules['minutes'] ?? 30)])) ?>
           · <?= e($open ? t('olympiad.closes', ['date' => format_date($c['ends_at'], 'j M H:i')]) : t('olympiad.opens', ['date' => format_date($c['starts_at'], 'j M H:i')])) ?> · <?= e(t('olympiad.free')) ?></small></span>
@@ -50,6 +55,7 @@ dashboard_page('/learn/olympiad', function (array $user): void {
           <?php elseif ($open): ?><a class="btn btn--primary btn--sm" href="/learn/olympiad/contest?id=<?= e($c['id']) ?>"><?= e(t('olympiad.enter')) ?><span class="visually-hidden"> — <?= e($c['name']) ?></span></a>
           <?php else: ?><span class="chip"><?= e(t('olympiad.registered')) ?></span><?php endif; ?></span></li>
     <?php endforeach; ?></ul>
+    <?php endforeach; ?>
   </section>
   <section class="panel">
     <h2 class="panel__title"><?= e(t('olympiad.results')) ?></h2>

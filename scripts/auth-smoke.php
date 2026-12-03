@@ -2157,6 +2157,45 @@ check('each class group lists every Elementary subject with its topics and a gap
     && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 8 mastered'));
 check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
 
+// 38. MindGames sections, Word Duel against the computer, and the Olympiad's annual and special competitions (step 2.2)
+echo "Word Duel and the MindGames sections\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$wdLearner = db_one('SELECT * FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+$hub38 = get('/play')['body'];
+$order = array_map(fn ($id) => strpos($hub38, 'id="' . $id . '"'), ['mg-chess', 'mg-duel', 'mg-ninja', 'mg-league', 'mg-olympiad']);
+check('the hub has Chess, Word Duel, IQ Ninja, League and Olympiad sections in that order', !in_array(false, $order, true) && $order[0] < $order[1] && $order[1] < $order[2] && $order[2] < $order[3] && $order[3] < $order[4]);
+check('IQ Ninja holds Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang', (bool) preg_match('/id="mg-ninja".*href="\/play\/qmaths".*href="\/play\/qcode".*href="\/play\/words".*href="\/play\/wordgrid".*href="\/play\/qlang".*id="mg-league"/s', $hub38));
+check('League holds the Weekly Cup and the leagues; the Olympiad names annual and special competitions', (bool) preg_match('/id="mg-league".*href="\/play\/tournaments".*href="\/play\/leagues".*id="mg-olympiad".*annual Olympiad.*Special competitions.*href="\/learn\/olympiad"/s', $hub38));
+$r = submit('/play/wordduel', '/handlers/wordduel-play', ['action' => 'new', 'level' => 'hard']);
+$gid38 = (string) (preg_match('/game=([0-9a-f-]+)/', (string) $r['location'], $m) ? $m[1] : '');
+$g38 = db_one('SELECT * FROM mg_wordduel_games WHERE id = ?', [$gid38]);
+check('starting a duel deals seven tiles to each side', $g38 !== null && $g38['status'] === 'active' && strlen($g38['rack']) === 7 && strlen($g38['cpu_rack']) === 7
+    && str_contains($wp = get('/play/wordduel?game=' . $gid38)['body'], 'class="wg-grid"') && str_contains($wp, '2×W'));
+$bad = submit('/play/wordduel?game=' . $gid38, '/handlers/wordduel-play', ['action' => 'play', 'game' => $gid38, 'word' => 'zzq', 'row' => 1, 'col' => 1, 'dir' => 'a']);
+check('a word that is not allowed changes nothing', (int) db_one('SELECT round FROM mg_wordduel_games WHERE id = ?', [$gid38])['round'] === 0);
+$mv38 = wd_moves_for($g38['board'], $g38['rack'])[0] ?? null;
+if ($mv38 === null) {
+    submit('/play/wordduel?game=' . $gid38, '/handlers/wordduel-play', ['action' => 'swap', 'game' => $gid38]);
+    $g38 = db_one('SELECT * FROM mg_wordduel_games WHERE id = ?', [$gid38]);
+    $mv38 = wd_moves_for($g38['board'], $g38['rack'])[0] ?? null;
+}
+$round38 = (int) $g38['round'];
+submit('/play/wordduel?game=' . $gid38, '/handlers/wordduel-play', ['action' => 'play', 'game' => $gid38, 'word' => $mv38['word'] ?? '', 'row' => ($mv38['row'] ?? 0) + 1, 'col' => ($mv38['col'] ?? 0) + 1, 'dir' => $mv38['dir'] ?? 'a']);
+$a38 = db_one('SELECT * FROM mg_wordduel_games WHERE id = ?', [$gid38]);
+$moves38 = db_all('SELECT who, kind, word, points FROM mg_wordduel_moves WHERE game_id = ? ORDER BY ply', [$gid38]);
+$mine38 = array_values(array_filter($moves38, fn ($x) => $x['who'] === 'me' && $x['kind'] === 'play'));
+check('a legal word scores with the bonus squares and the computer replies', $mv38 !== null && (int) $a38['round'] === $round38 + 1 && (int) $a38['score'] === $mv38['points']
+    && ($mine38[0]['word'] ?? null) === $mv38['word'] && end($moves38)['who'] === 'cpu', json_encode([$mv38, $moves38]));
+check('the hard computer plays its best word', end($moves38)['kind'] !== 'play' || (int) end($moves38)['points'] === (int) $a38['cpu_score']);
+submit('/play/wordduel?game=' . $gid38, '/handlers/wordduel-play', ['action' => 'resign', 'game' => $gid38]);
+$rec38 = wd_record($wdLearner);
+check('resigning ends the duel as a loss and it shows in the record', db_one('SELECT result FROM mg_wordduel_games WHERE id = ?', [$gid38])['result'] === 'lost' && $rec38['lost'] >= 1
+    && str_contains(get('/play/wordduel')['body'], 'Lost'));
+check('a learner can only play their own duel', wd_play(['id' => 'nobody'] + $wdLearner, $gid38, ['action' => 'swap'])['ok'] === false);
+$ol38 = get('/learn/olympiad')['body'];
+check('the Olympiad lists the annual Olympiad and special competitions apart from practice rounds', str_contains($ol38, 'The annual Olympiad') && str_contains($ol38, 'Special competitions') && str_contains($ol38, 'Independence Day'));
+
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);

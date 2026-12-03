@@ -47,7 +47,8 @@
 | [PL-039](#pl-039) | now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary study | 2026-12-03 07:00 | 1 |
 | [PL-040](#pl-040) | Now write the progress content Here | 2026-12-03 07:29 | 2 |
 | [PL-041](#pl-041) | Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics  | 2026-12-03 07:53 | 7 |
-| [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 0 |
+| [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 5 |
+| [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 0 |
 
 ---
 
@@ -3691,9 +3692,7 @@ Lint and static analysis passed on d2e5a9c. Waiting for PHPUnit, smoke and E2E.
 
 > now write the progress content here
 
-_No finished reply recorded._
-
-### Reply · 2026-12-03 09:19 UTC
+### Reply · 2026-12-03 09:18 UTC
 
 Every StudyMate subject now has at least 24 topics, and all 20 EdNet courses are written. That brings StudyMate from 269 to 916 topics and 4,580 practice questions. It's all committed and pushed to PR #1 (https://github.com/zionzenith-ay-dev/iq_1/pull/1).
 
@@ -3795,3 +3794,56 @@ Six modules (the Olympiad is part of MindGames). "Done" means content written an
 ### MindGames
 - ✅ Chess, Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.
 - ✅ Weekly Cup, XP leagues (Bronze to Diamond) and the Olympiad (one demo contest).
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:20 UTC
+
+The d2e5a9c run was cancelled because my next push (24136c3, the prompt-log commit) superseded it. CI is now running on 24136c3; that commit only adds docs on top of the fix.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:20 UTC
+
+Lint and code-style checks passed on 24136c3. Waiting for the PHPUnit, smoke and end-to-end job.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:24 UTC
+
+The accessibility check passed on all 582 page views (axe 4.10.2). CI on 24136c3 is still running the PHPUnit, smoke and end-to-end job.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:24 UTC
+
+Still waiting on the main CI job ("PHPUnit, smoke and end-to-end") for 24136c3.
+
+---
+
+## PL-043
+
+**Prompt** (2026-12-03 09:30 UTC):
+
+> now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang), League (weekly tournament and the Olympiad (annual and Special Competitions )
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 11:51 UTC
+
+The MindGames hub now has the five sections you asked for: Chess, Word Duel (in the Scrabble slot), IQ Ninja, League and the Olympiad. Every check passes locally. The code is pushed to PR #1.
+
+**Why "Word Duel" and not Scrabble:** Scrabble is a trademarked game, and its board and bonus-square layout belong to its owners, so I can't copy it. Word Duel gives you the same kind of play (two players taking turns to build crossing words, with bonus squares) using IQSkool's own name, board, bonus squares and letter values. If you'd like another name, it changes in a single place.
+
+**What `/play` has now**
+- **Chess:** play the computer at three levels, plus checkmate puzzles.
+- **Word Duel (new, Pro):** you against the computer on an 11 × 11 board.
+  - Gold squares double a word and blue squares double a letter, but only for tiles you place that turn. A duel lasts 10 rounds.
+  - The computer has three levels: easy, medium and hard. On hard it plays its best word.
+  - You can swap your tiles or resign. The page keeps your win, loss and draw record and your recent duels.
+  - The server checks every word, and the computer's tiles are never sent to the browser.
+- **IQ Ninja:** Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.
+- **League:** the Weekly Cup (the weekly tournament) and the weekly XP leagues.
+- **Olympiad:** contests are grouped three ways.
+  - **The annual Olympiad:** qualifier rounds through the season, then the national final.
+  - **Special competitions (new):** contests for special days and events. The demo includes two Independence Day specials.
+  - **Practice rounds:** the daily, weekly and monthly contests.
+
+**Checks (local)**
+- **Unit tests:** 798 pass. 33 are still placeholders for later steps, as before. Word Duel has its own test file.
+- **New journey test:** covers the order of the hub sections, a full duel (a rejected word, a scored word and the computer's reply, resigning), and the Olympiad groups.
+- **Other checks:** smoke, sign-in journeys, E2E (17) and accessibility (585 page views, now including a live Word Duel board) all pass. So do lint, the architecture check, the generated-doc checks and migrations run twice on a fresh database.
+
+Database changes are migrations 216–218. The progress page, changelog, build-status doc, architecture doc and the prompt log (PL-043) are updated.

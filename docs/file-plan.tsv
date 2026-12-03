@@ -466,6 +466,9 @@ database/migrations/212_create_mg_wordgrid_games.sql	migration	0	0.7	Word Grid g
 database/migrations/213_create_mg_wordgrid_moves.sql	migration	0	0.7	Word Grid moves
 database/migrations/214_create_mg_cup_results.sql	migration	0	0.7	Weekly Cup final places and awards
 database/migrations/215_alter_sm_roadmaps_stage.sql	migration	0	0.7	Class group of a StudyMate roadmap (Elementary gap checks)
+database/migrations/216_create_mg_wordduel_games.sql	migration	0	0.7	Word Duel games against the computer
+database/migrations/217_create_mg_wordduel_moves.sql	migration	0	0.7	Word Duel moves (learner and computer)
+database/migrations/218_alter_ol_contests_special.sql	migration	0	0.7	Olympiad special competitions (contest kind special)
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -476,6 +479,7 @@ database/seeds/demo/ednet_events.sql	seed	2	2.4	Demo EdNet events, mentor profil
 database/seeds/demo/etutor_samples.sql	seed	2	2.4	Demo eTutor link and open direct eTutoring class (never in production)
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
 database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
+database/seeds/demo/olympiad_annual_special.sql	seed	3	3.1	Demo: an annual Olympiad qualifier and two special competitions (never in production)
 database/seeds/demo/paystack_demo_families.sql	seed	0	0.9	Demo: two Free-plan families for trying a Paystack payment (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
 database/seeds/demo/resource_hub_samples.sql	seed	1	1.1	Demo data: resource hub samples (never in production)
@@ -610,6 +614,7 @@ includes/games/chess_functions.php	include	2	2.2	Chess rules (server-authoritati
 includes/games/qcode_functions.php	include	3	3.3	Q-Code interpreter for server replay
 includes/games/qlang_functions.php	include	3	3.3	Q-Lang decks and scoring
 includes/games/qmaths_functions.php	include	2	2.2	Q-Maths Quest rules
+includes/games/wordduel_functions.php	include	2	2.2	Word Duel: IQSkool's own word board game against the computer (bonus squares, computer moves at three levels)
 includes/games/wordgrid_functions.php	include	2	2.2	Word Grid: IQSkool's own word board game (rules, scoring, practice and Cup boards)
 includes/games/wordtile_functions.php	include	3	3.3	Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon
 includes/gamification_functions.php	include	1	1.4	XP/coin ledgers, streaks, badges, leagues
@@ -1188,6 +1193,7 @@ public/handlers/tutor-unit-complete.php	handler	4	4.x	POST handler: tutor unit c
 public/handlers/two-factor.php	handler	0	0.7	POST handler: two factor
 public/handlers/verify-email.php	handler	0	0.7	POST handler: verify email
 public/handlers/verify-phone.php	handler	0	0.7	POST handler: verify phone
+public/handlers/wordduel-play.php	handler	2	2.2	POST handler: wordduel play
 public/handlers/wordgrid-play.php	handler	2	2.2	POST handler: wordgrid play
 public/handlers/words-try.php	handler	3	3.3	POST handler: words try
 public/help/article.php	page	0	0.6	Help article (?slug=)
@@ -1267,6 +1273,7 @@ public/play/qcode.php	page	3	3.3	Q-Code Quest worlds and levels
 public/play/qlang.php	page	3	3.3	Phonics, spelling, Yoruba, Igbo, Hausa, French
 public/play/qmaths.php	page	2	2.2	Q-Maths Quest arcade and duels
 public/play/tournaments.php	page	2	2.2	The Weekly Cup: MindGames' weekly tournament for my age group — Q-Maths sprint, Word Grid cup board and chess puzzles, with standings and gold, silver and bronze
+public/play/wordduel.php	page	2	2.2	Word Duel: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels
 public/play/wordgrid.php	page	2	2.2	Word Grid: IQSkool's own word board game — build words across and down from seven tiles; practice games and the weekly Cup board
 public/play/words.php	page	3	3.3	Original IQSkool word-tile game
 public/pricing.php	page	0	0.6	Pricing tabs: individual (Pro/Elite/Genius), families, teachers, schools — from cat_prices
@@ -1681,6 +1688,7 @@ tests/Unit/TechkidsFunctionsTest.php	test	1	1.3	Unit tests for includes/techkids
 tests/Unit/TutoringFunctionsTest.php	test	4	4.x	Unit tests for tutoring sessions
 tests/Unit/ValidateFunctionsTest.php	test	0	0.3	Unit tests for includes/validate_functions.php
 tests/Unit/ViewFunctionsTest.php	test	0	0.3	Unit tests for includes/view_functions.php
+tests/Unit/WordduelFunctionsTest.php	test	2	2.2	Unit tests for includes/games/wordduel_functions.php
 tests/Unit/WordgridFunctionsTest.php	test	2	2.2	Unit tests for the Word Grid rules
 tests/Unit/WordtileFunctionsTest.php	test	3	3.3	Unit tests for includes/games/wordtile_functions.php
 tests/bootstrap.php	include	0	0.2	PHPUnit bootstrap

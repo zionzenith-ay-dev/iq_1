@@ -3,7 +3,10 @@
 declare(strict_types=1);
 
 return [
-    'title' => 'Olympiad', 'lead' => 'A daily challenge, contests for your age group, and certificates for your best results.',
+    'title' => 'Olympiad', 'lead' => 'The annual IQSkool Olympiad, special competitions, a daily challenge and practice rounds for your age group, with certificates for your best results.',
+    'groups' => ['annual' => 'The annual Olympiad', 'special' => 'Special competitions', 'practice' => 'Practice rounds'],
+    'group_leads' => ['annual' => 'Qualifier rounds through the season, then the national final.', 'special' => 'One-off competitions for special days and events.', 'practice' => 'Daily, weekly and monthly rounds to warm up and earn certificates.'],
+    'group_none' => 'Nothing open for your age group right now.',
     'daily' => 'Daily challenge', 'daily_lead' => 'One question a day for everyone at your level. Get it right to keep your streak going.', 'streak' => 'Streak: {n} days',
     'answer' => 'Answer', 'done_right' => 'You got today’s challenge right!', 'done_wrong' => 'Not today — the answer was “{answer}”. Come back tomorrow!',
     'no_daily' => 'No daily challenge for your level yet.', 'from' => 'From {subject} · {topic}',

@@ -3195,3 +3195,48 @@ CREATE TABLE IF NOT EXISTS mg_cup_results (
 ALTER TABLE sm_roadmaps
   ADD COLUMN IF NOT EXISTS stage VARCHAR(8) NULL AFTER subject_code;
 
+-- 216_create_mg_wordduel_games
+CREATE TABLE IF NOT EXISTS mg_wordduel_games (
+  id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NOT NULL,
+  level VARCHAR(6) NOT NULL CHECK (level IN ('easy','medium','hard')),
+  seed INT NOT NULL,
+  board CHAR(121) NOT NULL,
+  rack VARCHAR(7) NOT NULL,
+  cpu_rack VARCHAR(7) NOT NULL,
+  bag VARCHAR(120) NOT NULL,
+  round TINYINT NOT NULL DEFAULT 0,
+  score INT NOT NULL DEFAULT 0,
+  cpu_score INT NOT NULL DEFAULT 0,
+  idle TINYINT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'active' CHECK (status IN ('active','finished')),
+  result VARCHAR(5) NULL CHECK (result IN ('won','lost','draw')),
+  started_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  finished_at DATETIME(3) NULL,
+  PRIMARY KEY (id),
+  KEY ix_wd_learner (learner_id, status),
+  CONSTRAINT fk_wd_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 217_create_mg_wordduel_moves
+CREATE TABLE IF NOT EXISTS mg_wordduel_moves (
+  game_id UUID NOT NULL,
+  ply SMALLINT NOT NULL,
+  who VARCHAR(3) NOT NULL CHECK (who IN ('me','cpu')),
+  kind VARCHAR(5) NOT NULL CHECK (kind IN ('play','swap','pass')),
+  word VARCHAR(11) NULL,
+  row_no TINYINT NULL,
+  col_no TINYINT NULL,
+  dir CHAR(1) NULL CHECK (dir IN ('a','d')),
+  points INT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (game_id, ply),
+  CONSTRAINT fk_wdm_game FOREIGN KEY (game_id) REFERENCES mg_wordduel_games (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 218_alter_ol_contests_special
+ALTER TABLE ol_contests MODIFY kind VARCHAR(10) NOT NULL;
+ALTER TABLE ol_contests DROP CONSTRAINT IF EXISTS chk_contest_kind;
+ALTER TABLE ol_contests ADD CONSTRAINT chk_contest_kind CHECK (kind IN ('daily','weekly','monthly','qualifier','final','special'));
+

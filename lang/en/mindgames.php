@@ -3,9 +3,14 @@
 declare(strict_types=1);
 
 return [
-    'hub_title' => 'MindGames', 'hub_lead' => 'Brain games that build real skills, the Weekly Cup every week and the IQSkool Olympiad they lead up to — no chat, no strangers.',
-    'olympiad' => 'The IQSkool Olympiad', 'olympiad_lead' => 'Answer the daily challenge, enter timed contests for your age division, and earn places on the leaderboard and certificates.',
-    'olympiad_stats' => 'Daily streak: {streak} · contests for you: {n}', 'olympiad_latest' => 'latest: {name} ({score} points)', 'olympiad_open' => 'Go to the Olympiad',
+    'hub_title' => 'MindGames', 'hub_lead' => 'Chess, Word Duel, the IQ Ninja games, the League and the IQSkool Olympiad: brain games that build real skills — no chat, no strangers.',
+    'sections' => 'MindGames sections', 'ninja' => 'IQ Ninja', 'ninja_lead' => 'Quick skill games for maths, coding, spelling, words and languages.',
+    'league' => 'League', 'league_lead' => 'Compete every week with learners your age: the Weekly Cup tournament and weekly XP leagues.', 'leagues_open' => 'Go to the leagues',
+    'wordduel_lead' => 'IQSkool’s own word board game: take turns with the computer to build words, using bonus squares to score big.',
+    'olympiad_annual' => 'The annual Olympiad: qualifier rounds through the season, then the national final ({n} open or coming for you).',
+    'olympiad_special' => 'Special competitions for special days and events ({n} open or coming for you).',
+    'olympiad' => 'The IQSkool Olympiad', 'olympiad_lead' => 'The IQSkool Olympiad: the annual Olympiad and special competitions for your age division, plus a daily challenge and practice rounds. Earn places on the leaderboard and certificates.',
+    'olympiad_stats' => 'Daily challenge streak: {streak} · practice rounds for you: {n}', 'olympiad_latest' => 'latest: {name} ({score} points)', 'olympiad_open' => 'Go to the Olympiad',
     'games' => 'Games', 'qcode' => 'Q-Code Quest', 'qcode_lead' => 'Guide the robot with commands; worlds get harder as you learn loops.',
     'words' => 'Word tiles', 'words_lead' => 'Find words on today’s board to build spelling and vocabulary.',
     'qlang' => 'Q-Lang', 'qlang_lead' => 'Flashcards for phonics, French, Yoruba, Igbo and Hausa.',

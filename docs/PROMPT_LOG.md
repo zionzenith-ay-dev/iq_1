@@ -316,6 +316,32 @@
 
 ---
 
+#### PL-043 — MindGames in five sections: Chess, Word Duel, IQ Ninja, League, Olympiad
+
+**Prompt (verbatim):**
+
+> now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang), League (weekly tournament and the Olympiad (annual and Special Competitions )
+
+**Interpretation and assumptions**
+- "Scrabble" is a trademarked game with its own name, board and bonus layout, so it can't be copied (see PL-036 and CR-10). The two-player word board game the request asks for is **Word Duel**: IQSkool's own game against the computer, with its own bonus squares. The name can be changed easily.
+- The hub is laid out as asked: Chess · Word Duel · IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang) · League (the Weekly Cup tournament, plus the weekly XP leagues) · Olympiad.
+- "Olympiad (annual and Special Competitions)": the annual Olympiad is the season's qualifier rounds and final. Special competitions are a new contest kind for special days and events. Daily, weekly and monthly contests stay as practice rounds.
+
+**What changed**
+- **Word Duel (Pro):** `includes/games/wordduel_functions.php`, `/play/wordduel` and `/handlers/wordduel-play`.
+  - It uses Word Grid's rules on an 11 × 11 board, plus double-letter and double-word squares (symmetric, counted only under new tiles) and ten rounds.
+  - The computer lists every legal move on the server and plays the best (hard), middle (medium) or lowest (easy) one.
+  - Learners can swap tiles or resign. The page shows a win, loss and draw record and recent duels.
+  - Migrations 216–217.
+- **Hub:** `/play` is in five sections, with a jump list at the top.
+- **Olympiad:** the contest kind `special` (migration 218). `/learn/olympiad` lists contests as the annual Olympiad, special competitions and practice rounds. Demo data adds an annual qualifier and two Independence Day specials.
+- **Registered in:** dashboards.json, the file plan and the backend page list. Docs updated: progress, changelog, a0_dev, ARCHITECTURE §8.5.2 and the words README.
+
+**Verification**
+- Unit tests: `WordduelFunctionsTest` covers bonus symmetry, deals, legal best-first computer moves, bonus scoring, levels, results and Olympiad groups. All 798 tests pass (33 placeholders incomplete, as before).
+- Journey 38 in auth-smoke covers the hub section order and contents, starting a duel, a rejected word, a legal word scored with the computer's reply, resigning as a loss, other learners' duels being refused, and the Olympiad groups.
+- Other checks: smoke, E2E (17) and the accessibility check (now including /play/wordduel with a live board); lint, architecture and generated-doc checks; migrations run twice on a fresh database.
+
 #### PL-042 — Show the updated progress content in the chat
 
 **Prompt (verbatim):**

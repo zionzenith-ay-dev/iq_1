@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**252 pages:** 230 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**253 pages:** 231 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -13,7 +13,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 - [Public, sign-in and checkout](#public-sign-in-and-checkout) (68)
 - [Account](#account) (9)
 - [Learner](#learner) (30)
-- [MindGames](#mindgames) (11)
+- [MindGames](#mindgames) (12)
 - [Parent](#parent) (12)
 - [Teacher and EdNet](#teacher-and-ednet) (24)
 - [School](#school) (14)
@@ -122,7 +122,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/learn/examprep/cbt` | ✅ | CBT simulator (/learn/examprep/cbt?session=&q=): one question at a time with a question navigator, flags and a countdown to the server deadline. Every move saves the answer; time running out marks the mock with what was saved. Works without JavaScript (the countdown is the only enhancement) | learner | dashboard | — | `/handlers/examprep-cbt-save` | 2.1 |
 | `/learn/examprep/mocks` | ✅ | ExamPrep mocks for one exam (/learn/examprep/mocks?exam=): what the mock contains, the rules, start or resume, and past sittings with their reports | learner | dashboard | — | `/handlers/examprep-cbt-start` | 2.1 |
 | `/learn/examprep/report` | ✅ | Mock report (/learn/examprep/report?session=): score, time used, readiness, results by subject, topics to revise (links to their lessons) and every question with the right answer and explanation | learner | dashboard | — | — | 2.1 |
-| `/learn/olympiad` | ✅ | Olympiad (/learn/olympiad): daily challenge with streak, contests for the learner's age group, results and certificates | learner | dashboard | — | `/handlers/olympiad-daily`, `/handlers/olympiad-register` | 3.1 |
+| `/learn/olympiad` | ✅ | Olympiad (/learn/olympiad): daily challenge with streak; contests for the learner's age group grouped as the annual Olympiad (qualifiers and final), special competitions and practice rounds; results and certificates | learner | dashboard | — | `/handlers/olympiad-daily`, `/handlers/olympiad-register` | 3.1 |
 | `/learn/olympiad/contest` | ✅ | Contest (/learn/olympiad/contest?id=…): secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing | learner | dashboard | — | `/handlers/olympiad-contest` | 3.1 |
 | `/learn/reports` | ✅ | Learner: my reports (/learn/reports?type=&days=). Children see their own study, MindGames and Olympiad reports; only an adult learner (18) can share | learner | dashboard | report, report-controls | — | 1.5 |
 | `/learn/rewards` | ✅ | My rewards (/learn/rewards): level and XP from learning activity, XP this week, badges earned and in progress, and how XP is earned. Private to the learner and their adults — no public leaderboards (SG-05) | learner | dashboard | — | — | 1.4 |
@@ -150,7 +150,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 
 | URL | Status | Shows and does | Who | Layout | Built from | Posts to | Step |
 |---|---|---|---|---|---|---|---|
-| `/play` | ✅ | MindGames hub (/play): the two lead features — the IQSkool Olympiad (daily challenge streak, contests for the learner's division, latest result) and the Weekly Cup (this week's points and place) — then every game — chess and puzzles, Q-Maths Quest, Q-Code Quest, word tiles, Q-Lang, leagues and tournaments. No chat and no strangers (SG-05, SG-06) | learner | dashboard | — | — | 2.2 |
+| `/play` | ✅ | MindGames hub (/play), in five sections: Chess (games and puzzles), Word Duel (IQSkool's own word board game against the computer), IQ Ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid, Q-Lang), League (the Weekly Cup tournament and weekly XP leagues) and the Olympiad (the annual Olympiad and special competitions, plus the daily challenge and practice rounds). No chat and no strangers (SG-05, SG-06) | learner | dashboard | — | — | 2.2 |
 | `/play/chess` | ✅ | Chess (/play/chess): start a game against the computer (three levels, either colour), continue or review games, rating against the computer | learner | dashboard | — | `/handlers/chess-new` | 2.2 |
 | `/play/chess/game` | ✅ | Chess game against the computer (/play/chess/game?id=&from=): the board from the learner's side, legal moves only (checked on the server), the move list and resign | learner | dashboard | chess-board | `/handlers/chess-resign` | 2.2 |
 | `/play/chess/puzzles` | ✅ | Chess puzzles (/play/chess/puzzles?code=&from=): checkmate in one; any mating move solves it. List with solved state, then one puzzle at a time with a hint | learner | dashboard | chess-board | — | 2.2 |
@@ -159,6 +159,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/play/qlang` | ✅ | Q-Lang (/play/qlang?deck=…): language decks for the learner's band, eight-question rounds checked on the server | learner | dashboard | — | `/handlers/qlang-submit` | 3.3 |
 | `/play/qmaths` | ✅ | Q-Maths Quest (/play/qmaths?world=&level=): five worlds × five levels of mental maths sized to the learner's age band; ten typed answers a round, stars open the next level | learner | dashboard | band-theme | `/handlers/qmaths-submit` | 2.2 |
 | `/play/tournaments` | ✅ | The Weekly Cup (/play/tournaments): MindGames' weekly tournament for the learner's age group. Three events count each week — the Q-Maths sprint (taken here), the Word Grid cup board and chess puzzles solved — with combined standings (first names only; ages 5–7 see only their own points, SG-05), last week's gold, silver and bronze, and the learner's past Cup results. Weeks close on Monday and the top three win bonus XP | learner | dashboard | — | `/handlers/tournament-sprint`, `/handlers/wordgrid-play` | 2.2 |
+| `/play/wordduel` | ✅ | Word Duel (/play/wordduel?game=…): IQSkool's own word board game against the computer (easy, medium or hard). Take turns placing words across or down from a rack of seven tiles, crossing words already on the board; bonus squares double a letter or a word. Every word is checked on the server against the reviewed word list. Works without JavaScript: the board is a table and a move is a short form (word, row, column, direction) | learner | dashboard | — | `/handlers/wordduel-play` | 2.2 |
 | `/play/wordgrid` | ✅ | Word Grid (/play/wordgrid?game=…): IQSkool's own word board game. Place words across or down from a rack of seven tiles, crossing words already on the board; every word made is checked on the server against the reviewed word list. Practice games any time; one Weekly Cup board a week (same tiles for the whole age group). Works without JavaScript: the board is a table and a move is a short form (word, row, column, direction) | learner | dashboard | — | `/handlers/wordgrid-play` | 2.2 |
 | `/play/words` | ✅ | Word tiles (/play/words): today's seven tiles, make words, server-checked against the reviewed word list | learner | dashboard | — | `/handlers/words-try` | 3.3 |
 

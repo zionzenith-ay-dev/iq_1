@@ -451,6 +451,20 @@
        "requires": "pro"
       },
       {
+       "path": "/play/wordduel",
+       "label": "Word Duel",
+       "icon": "grid",
+       "step": "2.2",
+       "requires": "pro",
+       "summary": "Word Duel: IQSkool's own two-player word board game against the computer — take turns building words, bonus squares, three levels",
+       "features": [
+        "11 × 11 board with bonus squares",
+        "Computer opponent at three levels",
+        "Every word checked on the server",
+        "Win, loss and draw record"
+       ]
+      },
+      {
        "path": "/play/wordgrid",
        "label": "Word Grid",
        "icon": "grid",

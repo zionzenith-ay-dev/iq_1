@@ -6,6 +6,11 @@
 ## Unreleased
 
 ### Added
+- **MindGames in five sections:** the hub now shows Chess, Word Duel, IQ Ninja, League and the Olympiad.
+  - **Word Duel (new, Pro):** IQSkool's own two-player word board game against the computer. It uses an 11 × 11 board with its own bonus squares (double letter, double word) and ten rounds. The computer plays at three levels. The server checks every word and keeps a win, loss and draw record. Database: migrations 216–217.
+  - **IQ Ninja:** groups Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.
+  - **League:** groups the Weekly Cup tournament and the weekly XP leagues.
+  - **Olympiad:** contests are listed as the annual Olympiad (qualifier rounds, then the final), special competitions (a new contest kind for special days and events), and practice rounds. Demo data adds an annual qualifier and two Independence Day specials. Database: migration 218.
 - **Every StudyMate subject now has at least 24 topics (916 in all, up from 269):** each new topic has a lesson, a worked example, key points and 5 practice questions with hints. That makes 4,580 practice questions.
   - **Elementary:** 24 topics in each of the 7 subjects, 8 in each class group (Primary 1–2, 3–4, 5–6). 168 topics.
   - **Middle School:** 24 topics in each of the 9 subjects. 216 topics.

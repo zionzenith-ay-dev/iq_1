@@ -15,6 +15,29 @@ const OL_FAST_SHARE = 0.15;
 const OL_APPEAL_DAYS = 14;
 
 /** Olympiad subject names. */
+/**
+ * Which part of the Olympiad a contest belongs to: 'annual' (the season's qualifier rounds and national final),
+ * 'special' (one-off special competitions) or 'practice' (daily, weekly and monthly rounds).
+ */
+function ol_group(string $kind): string
+{
+    return match ($kind) {
+        'qualifier', 'final' => 'annual',
+        'special' => 'special',
+        default => 'practice',
+    };
+}
+
+/** The learner's contests split into the annual Olympiad, special competitions and practice rounds (each keeps start order). */
+function ol_contests_grouped(array $contests): array
+{
+    $groups = ['annual' => [], 'special' => [], 'practice' => []];
+    foreach ($contests as $c) {
+        $groups[ol_group((string) $c['kind'])][] = $c;
+    }
+    return $groups;
+}
+
 function olympiad_subjects(): array
 {
     return ['MATH' => 'Mathematics', 'SCIENCE' => 'Science', 'INFORMATICS' => 'Informatics', 'LANGUAGE' => 'Language', 'CHESS' => 'Chess', 'GENERAL' => 'General knowledge'];

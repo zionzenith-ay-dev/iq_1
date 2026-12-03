@@ -317,6 +317,9 @@ a.card:hover { border-color: var(--c-primary); }
 .wg-grid td { width: 2rem; height: 2rem; text-align: center; border: 1px solid var(--c-border); font-weight: 800; }
 .wg-grid td.wg-tile { background: var(--c-primary-strong); color: var(--c-primary-ink); }
 .wg-grid td.wg-centre.wg-empty { background: var(--c-surface); }
+.wg-grid td.wd-dw { background: color-mix(in srgb, var(--c-warning) 22%, var(--c-surface)); color: var(--c-text); font-size: var(--fs-xs, .7rem); font-weight: 700; }
+.wg-grid td.wd-dl { background: color-mix(in srgb, var(--c-info) 22%, var(--c-surface)); color: var(--c-text); font-size: var(--fs-xs, .7rem); font-weight: 700; }
+.wg-grid td abbr { text-decoration: none; }
 .inline-ai { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); margin-top: var(--sp-2); }
 .lab-editor { min-height: 18rem; }
 .lab-preview { width: 100%; min-height: 20rem; border: 1px solid var(--c-border); border-radius: var(--radius-sm); background: #fff; }
