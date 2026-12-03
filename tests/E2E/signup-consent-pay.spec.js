@@ -1,5 +1,5 @@
 /*
- * IQSkool — Playwright journey: a parent signs up, confirms their email, adds a child (which records the guardian's
+ * IQSkool — Playwright journey: a parent signs up (straight in), confirms their email from the link, adds a child (which records the guardian's
  * consent and sets the child's PIN), buys the Pro plan for the child through checkout, and sees it on their billing page.
  * Payment uses the local mock gateway (/dev/paystack, APP_ENV=local with no Paystack key); the journey is skipped
  * where real keys are set. Step 0.9 · docs/billing.md · docs/auth-guide.md
@@ -19,18 +19,16 @@ test('parent signs up, adds a child with consent and pays for Pro @phone', async
   await page.locator('#f-name').fill('Amaka E2E');
   await page.locator('#f-email').fill(email);
   await page.locator('#f-password').fill(password);
-  await page.locator('#f-password_confirm').fill(password);
-  await page.locator('input[name=terms]').check();
+  await page.locator('[data-reveal="f-password"]').click();   // Show the password
+  await expect(page.locator('#f-password')).toHaveAttribute('type', 'text');
   await page.locator('form[action="/handlers/register"] button[type=submit]').click();
-  await expect(page).toHaveURL(/\/verify-email/);
+  await expect(page).toHaveURL(/\/parent/);   // straight in, no inbox step first
+  await expect(page.getByText('Confirm your email address')).toBeVisible();
 
-  // Confirm the email from the link, then sign in
+  // Confirm the email from the link (adding a child needs it): back on the dashboard
   await page.goto(await mailLink(email, '/verify-email?token='));
-  await expect(page).toHaveURL(/\/login/);
-  await page.locator('#f-email').fill(email);
-  await page.locator('#f-password').fill(password);
-  await page.locator('form[action="/handlers/login"] button[type=submit]').click();
   await expect(page).toHaveURL(/\/parent/);
+  await expect(page.getByText('Confirm your email address')).toHaveCount(0);
 
   // Add a child: consent is required
   await page.goto('/children/add');

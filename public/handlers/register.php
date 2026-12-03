@@ -1,7 +1,9 @@
 <?php
 /**
- * IQSkool — POST /handlers/register: create an account with email + password, then email verification
- * (and guardian consent for students under 18). Rate-limited, honeypot, never reveals existing emails.
+ * IQSkool — POST /handlers/register: create an account with email + password and sign it straight in (adults and
+ * students 18+ confirm their email later; students under 18 wait for their guardian's approval). With
+ * VERIFY_EMAIL_BEFORE_USE=1 everyone confirms their email first. Rate-limited, honeypot; an existing email gets an
+ * email to its owner instead of a second account.
  * Step 0.7 · docs/auth-guide.md §2
  */
 declare(strict_types=1);
@@ -28,6 +30,11 @@ $etutor = (string) ($_POST['etutor'] ?? '');
 if ($etutor !== '') {
     etutor_note_signup((string) ($_POST['email'] ?? ''), $etutor);   // sign-up through an educator's eTutor link
 }
+if (!empty($result['signed_in']) && ($user = auth_find_user((string) $result['user_id'])) !== null) {
+    $next = auth_login_user($user, 'register');   // straight in: the email is confirmed later from the banner
+    flash('success', t('auth.register.welcome', ['name' => explode(' ', (string) $user['display_name'])[0]]));
+    redirect($next);
+}
 session_boot();
 $_SESSION['verify_email_hint'] = mb_strtolower(trim((string) ($_POST['email'] ?? '')));
-redirect('/verify-email?sent=1');
+redirect('/verify-email?sent=1' . (!empty($result['needs_consent']) ? '&guardian=1' : ''));

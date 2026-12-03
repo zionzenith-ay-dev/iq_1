@@ -41,6 +41,26 @@
 })();
 
 /*
+ * Show / hide a password (every password field has a hidden "Show" button that only appears with JavaScript).
+ */
+(function () {
+  'use strict';
+  document.querySelectorAll('[data-reveal]').forEach(function (btn) {
+    var input = document.getElementById(btn.getAttribute('data-reveal'));
+    if (!input) { return; }
+    var show = btn.textContent;
+    var hide = btn.getAttribute('data-hide') || 'Hide';
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var visible = input.type === 'text';
+      input.type = visible ? 'password' : 'text';
+      btn.textContent = visible ? show : hide;
+      btn.setAttribute('aria-pressed', visible ? 'false' : 'true');
+    });
+  });
+})();
+
+/*
  * Picture password pad: shows one grid of pictures; each tap fills the next step's (hidden) radio buttons.
  * Without JavaScript the page shows one row of pictures per step instead.
  */

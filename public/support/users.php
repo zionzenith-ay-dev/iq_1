@@ -33,7 +33,7 @@ dashboard_page('/support/users', function (array $user): void {
           <div><dt><?= e(t('support.open_tickets')) ?></dt><dd><?= e($u['open_tickets']) ?></dd></div>
           <?php if ($u['deletion_due_at']): ?><div><dt><?= e(t('support.deletion')) ?></dt><dd><?= e(format_date($u['deletion_due_at'])) ?></dd></div><?php endif; ?>
         </dl>
-        <?php if ($u['status'] === 'pending_verification'): ?>
+        <?php if ($u['email_verified_at'] === null && !empty($u['email'])): ?>
           <form method="post" action="/handlers/support-reply"><?= csrf_field() ?><input type="hidden" name="action" value="resend_verification">
             <input type="hidden" name="user" value="<?= e($u['id']) ?>"><input type="hidden" name="q" value="<?= e($q) ?>">
             <button class="btn btn--secondary btn--sm" type="submit"><?= e(t('support.resend')) ?></button></form>

@@ -31,7 +31,7 @@ return [
     ],
     'actions' => ['learn_more' => 'Learn more', 'see_pricing' => 'See pricing', 'contact_us' => 'Contact us', 'send' => 'Send',
                   'search' => 'Search', 'back_home' => 'Back to home', 'view_all' => 'View all', 'request_demo' => 'Request a school demo',
-                  'close' => 'Close', 'dismiss' => 'Dismiss this message'],
+                  'close' => 'Close', 'dismiss' => 'Dismiss this message', 'show' => 'Show', 'hide' => 'Hide'],
     'breadcrumbs' => 'Breadcrumb',
     'pagination' => ['label' => 'Pages', 'previous' => 'Previous', 'next' => 'Next', 'page' => 'Page'],
     'stepper' => ['label' => 'Progress', 'step' => 'Step {n} of {total}', 'done' => 'done'],

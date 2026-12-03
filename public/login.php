@@ -44,6 +44,7 @@ if (($_GET['with'] ?? '') === 'phone') {
 auth_page(['key' => 'login', 'title' => t('auth.login.title') . ' | IQSkool', 'description' => t('auth.login.meta')], function () use ($errors, $old): void { ?>
   <h1><?= e(t('auth.login.heading')) ?></h1>
   <p class="muted"><?= e(t('auth.login.lead')) ?></p>
+  <?php view('partials/demo-bar', ['variant' => 'panel']); ?>
   <?php view('partials/social-buttons', ['intent' => 'login']); ?>
   <form class="form" method="post" action="/handlers/login" novalidate>
     <?= csrf_field() ?>
@@ -54,7 +55,6 @@ auth_page(['key' => 'login', 'title' => t('auth.login.title') . ' | IQSkool', 'd
     <button class="btn btn--primary btn--lg btn--block" type="submit"><?= e(t('auth.login.submit')) ?></button>
   </form>
   <p class="auth__links"><a href="/login?with=phone"><?= e(t('auth.phone.login_with')) ?></a></p>
-  <?php if (demo_quick_login_enabled()): ?><p class="auth__links"><a href="/dev/login"><?= e(t('auth.demo.link')) ?></a></p><?php endif; ?>
   <p class="auth__links"><a href="/forgot-password"><?= e(t('auth.login.forgot')) ?></a>
     <span><?= e(t('auth.login.no_account')) ?> <a href="/register"><?= e(t('auth.login.register')) ?></a></span></p>
   <p class="field__hint"><?= e(t('auth.login.children')) ?></p>

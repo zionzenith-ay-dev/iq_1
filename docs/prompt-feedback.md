@@ -48,7 +48,8 @@
 | [PL-040](#pl-040) | Now write the progress content Here | 2026-12-03 07:29 | 2 |
 | [PL-041](#pl-041) | Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics  | 2026-12-03 07:53 | 7 |
 | [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 5 |
-| [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 0 |
+| [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 4 |
+| [PL-044](#pl-044) | Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium  | 2026-12-03 15:00 | 0 |
 
 ---
 
@@ -3819,31 +3820,101 @@ Still waiting on the main CI job ("PHPUnit, smoke and end-to-end") for 24136c3.
 
 > now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang), League (weekly tournament and the Olympiad (annual and Special Competitions )
 
-_No finished reply recorded._
+### Reply after a context continuation · 2026-12-03 11:33 UTC
 
-### Reply · 2026-12-03 11:51 UTC
+I added a fifth game to MindGames in the Scrabble slot and reorganised the hub into the five sections you asked for: Chess, Word Duel, IQ Ninja, League and the Olympiad. The code is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All checks pass locally and in CI.
 
-The MindGames hub now has the five sections you asked for: Chess, Word Duel (in the Scrabble slot), IQ Ninja, League and the Olympiad. Every check passes locally. The code is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
-
-**Why "Word Duel" and not Scrabble:** Scrabble is a trademarked game, and its board and bonus-square layout belong to its owners, so I can't copy it. Word Duel gives you the same kind of play (two players taking turns to build crossing words, with bonus squares) using IQSkool's own name, board, bonus squares and letter values. If you'd like another name, it changes in a single place.
+**Why "Word Duel" and not Scrabble:** Scrabble is a trademarked game, and its board and bonus-square layout belong to its owners, so I can't copy it. Word Duel plays the same way: two players take turns building words that cross, with bonus squares. It uses IQSkool's own name, board, bonus squares and letter values. If you want a different name, it can be changed easily.
 
 **What `/play` has now**
 - **Chess:** play the computer at three levels, plus checkmate puzzles.
 - **Word Duel (new, Pro):** you against the computer on an 11 × 11 board.
-  - Gold squares double a word and blue squares double a letter, but only for tiles you place that turn. A duel lasts 10 rounds.
+  - Gold squares double a word and blue squares double a letter. They only count for tiles placed that turn. A duel lasts 10 rounds.
   - The computer has three levels: easy, medium and hard. On hard it plays its best word.
-  - You can swap your tiles or resign. The page keeps your win, loss and draw record and your recent duels.
+  - You can swap your tiles or resign. The page keeps your record of wins, losses and draws, and lists your recent duels.
   - The server checks every word, and the computer's tiles are never sent to the browser.
 - **IQ Ninja:** Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.
 - **League:** the Weekly Cup (the weekly tournament) and the weekly XP leagues.
-- **Olympiad:** contests are grouped three ways.
+- **Olympiad:** contests are now listed in three groups.
   - **The annual Olympiad:** qualifier rounds through the season, then the national final.
-  - **Special competitions (new):** contests for special days and events. The demo includes two Independence Day specials.
+  - **Special competitions (new):** contests for special days and events. The demo data includes two Independence Day specials.
   - **Practice rounds:** the daily, weekly and monthly contests.
 
 **Checks (local)**
 - **Unit tests:** 798 pass. 33 are still placeholders for later steps, as before. Word Duel has its own test file.
-- **New journey test:** covers the order of the hub sections, a full duel (a rejected word, a scored word and the computer's reply, resigning), and the Olympiad groups.
-- **Other checks:** smoke, sign-in journeys, E2E (17) and accessibility (585 page views, now including a live Word Duel board) all pass. So do lint, the architecture check, the generated-doc checks and migrations run twice on a fresh database.
+- **New journey test:** checks the order of the hub sections, a full duel and the Olympiad groups. The duel part covers a rejected word, a scored word with the computer's reply, and resigning.
+- **Other checks:**
+  - Smoke tests, sign-in journeys and E2E (17) all pass.
+  - Accessibility passes on 585 page views, now including a live Word Duel board.
+  - Lint, the architecture check and the generated-doc checks pass, and the migrations run twice on a fresh database.
 
-Database changes are migrations 216–218. The progress page, changelog, build-status doc, architecture doc and the prompt log (PL-043) are updated.
+The database changes are migrations 216–218. The progress page, changelog, build-status doc, architecture doc and prompt log (PL-043) are updated.
+
+### Reply after a CI or GitHub notice · 2026-12-03 12:06 UTC
+
+CI passed on the latest commit to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Lint, the code-style report, and the PHPUnit, smoke and end-to-end tests are all green.
+
+The test job was triggered twice for this commit. One run passed and the duplicate was cancelled, so that cancelled run isn't a failure.
+
+The Word Duel and MindGames sections work is complete.
+
+### Reply after a CI or GitHub notice · 2026-12-03 12:22 UTC
+
+You pushed two commits to the branch, both editing `docs/local-setup.md` (8 lines added). CI on the newest one is all green: lint, code style, and PHPUnit, smoke and end-to-end tests. I've updated my local copy of the branch to match, so my next push won't conflict with your edits.
+
+There's nothing more to do on the Word Duel and MindGames sections work in [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+### Reply after a CI or GitHub notice · 2026-12-03 12:45 UTC
+
+You pushed three more commits, all editing `docs/local-setup.md` (38 lines added). CI on the latest one, `f001a01`, is all green: lint, code style, and PHPUnit, smoke and end-to-end tests. I've pulled them into my local copy of the branch, so my next push won't conflict with your edits.
+
+Nothing needs doing on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+---
+
+## PL-044
+
+**Prompt** (2026-12-03 15:00 UTC):
+
+> Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium saas for edtech. Also ensure the demo login work properly to test the app as student as tutor as admin without much stress in this dev stage as the real auth still stands as well. Ensure reg is seem less to give the highest onboarding rate without loosing anyone to registration hastle
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 15:28 UTC
+
+All three are done: a classic sidebar, one-click demo sign-in, and a shorter sign-up that puts people straight into the app. Every check passes locally. The work is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+**1. Classic sidebar**
+- **One link per area,** in short labelled sections. A student now sees 11 links instead of about 40:
+  - Overview: Home, Assignments, Rewards, My reports.
+  - Learn: StudyMate, TechKids, ExamPrep, eTutoring.
+  - MindGames: MindGames, Olympiad.
+  - Library: My library.
+- **Sub-pages open under their area** only while you're in it. For example, My roadmap, Practice and Review appear under StudyMate, and Chess and Word Duel under MindGames. The current page is highlighted.
+- **Settings, Help, Public website and Sign out** sit at the bottom, with your name and email.
+- **Account pages** (profile, security, devices, billing, privacy and the rest) moved to the avatar menu at the top right.
+- **Every role** uses this layout (student, parent, teacher, tutor, school, admin and staff), and it works as a slide-out menu on phones.
+
+**2. Demo sign-in (local and staging only)**
+- **On the sign-in page:** a "Demo sign-in" box with **Student, Parent, Tutor, Teacher, School** and **Admin** buttons. One click and you're in, with no password. Admin skips the two-step code.
+- **Inside the app:** a slim "Demo sign-in" bar at the top of every page switches to another role in one click. **All demo accounts** lists every demo user and child.
+- **Real sign-in is unchanged.** Email and password, phone code and Google/Facebook/LinkedIn all work as before. The demo buttons only accept @demo.iqskool.com accounts and never appear in production.
+
+**3. Sign-up without the hassle**
+- **The form is just:** who you are, your name, your email and **one** password with a **Show** button. "Type it again" is gone, and so is the terms box to tick: "By creating an account you agree to our Terms · Privacy" sits next to the button.
+- **Adults go straight into their dashboard.** A banner asks them to confirm their email, with a "Send it again" button. The email link brings them back to the dashboard.
+- **Kept for safety:**
+  - Paying and adding a child still need a confirmed email. The page explains this and resends the link.
+  - Students under 18 still need their guardian's approval. The guardian is now emailed immediately instead of after the student confirms their email.
+- **Your choice:** if you'd rather require email confirmation before the first sign-in, set `VERIFY_EMAIL_BEFORE_USE=1`.
+- **One trade-off:** signing up with an email that already has an account shows "check your inbox" instead of signing in. In principle, that lets someone tell whether an address is registered. Sign-ups are limited to 5 an hour per connection.
+
+**Checks (local)**
+- **Unit tests:** 799 pass, including a new one for the sidebar (one link per area, at most 8 links per section, account pages kept out of the sidebar). 33 are still placeholders for later steps.
+- **Sign-up and sign-in journeys:**
+  - Sign up straight in, see the banner, get blocked from adding a child and from paying, then confirm the email.
+  - The guardian is emailed straight away.
+  - The role buttons on the sign-in page work, and the in-app bar switches student → tutor → admin → parent → teacher → school.
+- **Other checks:** E2E (17), smoke, accessibility (585 page views), lint, the architecture check and the generated-doc checks all pass.
+
+The auth guide, local setup guide (section 5 and the manual test list), architecture doc, changelog and prompt log (PL-044) are updated. I left your recent edits to `docs/local-setup.md` as they were and only changed the demo sign-in and sign-up lines.

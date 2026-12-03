@@ -316,6 +316,35 @@
 
 ---
 
+#### PL-044 — Classic sidebar, one-click demo roles, sign-up without a wait
+
+**Prompt (verbatim):**
+
+> Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium saas for edtech. Also ensure the demo login work properly to test the app as student as tutor as admin without much stress in this dev stage as the real auth still stands as well. Ensure reg is seem less to give the highest onboarding rate without loosing anyone to registration hastle
+
+**Interpretation and assumptions**
+- **"Classic" sidebar:** short labelled sections with one link per area, which is the usual premium SaaS pattern. Sub-pages show only inside the area you are in. Account pages move to the avatar menu. Settings, Help and Sign out sit at the bottom.
+- **"Demo login without much stress":** one click per role from the sign-in page and from inside the app. It is only on local and staging machines, and the real email/password, phone and social sign-in stay as they are.
+- **"Seamless registration":** remove every step that loses people (the second password, the terms box, waiting for the email before using the app). Keep the safety rules that matter: guardian approval for under-18s, and a confirmed email before money or a child's account is involved.
+
+**What changed**
+- **Sidebar:** `dashboard_nav()` builds sections with sub-links from page paths. `dashboard_account_nav()` feeds the account menu. The sidebar template, CSS and JS were rewritten (no collapsible groups); there is a new settings icon.
+- **Demo sign-in:**
+  - `DEMO_QUICK_ROLES` holds the six roles. `templates/partials/demo-bar.php` renders them as a panel on `/login` and as a slim dropdown bar on every dashboard.
+  - Both post to `/dev/login`, which keeps its rules: demo accounts only, never in production.
+- **Sign-up:**
+  - One password field with Show. Pressing Create account accepts the terms.
+  - `config auth.verify_email_before_use` is off by default. Adults are signed straight in and a confirm-email banner resends the link.
+  - `require_confirmed_email()` protects checkout and adding a child. Under-18 students' guardians are emailed at once.
+  - The verification link returns to the dashboard when the person is already signed in.
+  - Support's resend works for any unconfirmed email.
+
+**Verification**
+- **Unit tests:** a new sidebar test covers one link per area, sub-links, sections of at most 8 links, and account pages kept out of the sidebar.
+- **Auth journeys:** these cover straight-in sign-up, the banner, a blocked add-child and checkout, the link back to the dashboard, the guardian emailed at once, the role buttons on `/login`, and role switching from the in-app bar (student → tutor → admin → parent → teacher → school).
+- **E2E:** the sign-up journey uses Show and goes straight in.
+- **Other checks:** smoke, E2E (17), accessibility, lint, architecture and the generated-doc checks.
+
 #### PL-043 — MindGames in five sections: Chess, Word Duel, IQ Ninja, League, Olympiad
 
 **Prompt (verbatim):**

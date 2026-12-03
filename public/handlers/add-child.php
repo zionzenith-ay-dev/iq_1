@@ -15,6 +15,7 @@ if (!empty($_POST['learner_id'])) {
     flash('success', t('child.changed', ['name' => child_for_guardian($user['id'], $id)['display_name'] ?? '']));
     redirect('/parent/children');
 }
+require_confirmed_email('/children/add');   // a child's account needs a parent whose email is confirmed
 $result = child_add($user['id'], $_POST);
 if (!$result['ok']) {
     form_fail('add-child', $result['errors'], $_POST, '/children/add');

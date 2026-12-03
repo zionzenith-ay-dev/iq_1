@@ -1,10 +1,14 @@
 <?php
 /**
- * IQSkool — dashboard sidebar: brand, role switcher, grouped navigation with icons, sign out.
- * Vars: $user, $role, $nav, $current, $home
+ * IQSkool — dashboard sidebar: a classic SaaS menu. Brand and role at the top, a role switcher for people with more
+ * than one role, then short labelled sections with one link per area (Home, StudyMate, TechKids, ExamPrep, …). The
+ * pages inside an area open underneath it while you are there. Settings, Help, the public site and Sign out sit at the
+ * bottom, with who is signed in. Vars: $user, $role, $nav (dashboard_nav()), $current, $home
  */
 declare(strict_types=1);
 $initials = mb_strtoupper(implode('', array_map(fn ($w) => mb_substr($w, 0, 1), array_slice(preg_split('/\s+/', trim((string) $user['name'])) ?: ['?'], 0, 2))));
+$account = dashboard_account_nav($role);
+$inAccount = array_filter($account, fn ($a) => dashboard_is_current($a['path'], $current, $home)) !== [];
 ?>
 <details class="dash__nav-toggle" data-dash-nav>
   <summary class="dash__nav-button"><?= icon('menu') ?><span><?= e(t('dashboard.menu')) ?></span></summary>
@@ -12,11 +16,6 @@ $initials = mb_strtoupper(implode('', array_map(fn ($w) => mb_substr($w, 0, 1), 
     <div class="sidebar__brand">
       <a class="brand" href="<?= e($home) ?>"><span class="brand__mark" aria-hidden="true">IQ</span><span class="brand__name">IQSkool</span></a>
       <span class="sidebar__role-pill"><?= e(dashboard_role_label($role)) ?></span>
-    </div>
-
-    <div class="sidebar__user">
-      <span class="avatar" aria-hidden="true"><?= e($initials) ?></span>
-      <span class="sidebar__user-text"><strong><?= e($user['name']) ?></strong><small class="muted"><?= e($user['email']) ?></small></span>
     </div>
 
     <?php if (count($user['roles']) > 1): ?>
@@ -35,26 +34,45 @@ $initials = mb_strtoupper(implode('', array_map(fn ($w) => mb_substr($w, 0, 1), 
     <?php endif; ?>
 
     <nav class="sidebar__nav" aria-label="<?= e(dashboard_role_label($role)) ?>">
-      <?php foreach ($nav as $i => $group): ?>
-        <details class="sidebar__group" data-group="<?= e($role . ':' . $group['label']) ?>" open>
-          <summary class="sidebar__group-title"><?= e($group['label']) ?><?= icon('chevron', 'sidebar__chevron') ?></summary>
-          <ul>
-            <?php foreach ($group['items'] as $it): $active = dashboard_is_current($it['path'], $current, $home); ?>
-              <li><a class="sidebar__link<?= $active ? ' is-active' : '' ?>" href="<?= e($it['path']) ?>"<?= $active ? ' aria-current="page"' : '' ?>>
-                <?= icon($it['icon']) ?><span><?= e($it['label']) ?></span>
-              </a></li>
-            <?php endforeach; ?>
-          </ul>
-        </details>
+      <?php foreach ($nav as $i => $group): $gid = 'nav-' . $i; ?>
+        <p class="sidebar__section" id="<?= e($gid) ?>"><?= e($group['label']) ?></p>
+        <ul aria-labelledby="<?= e($gid) ?>">
+          <?php foreach ($group['items'] as $it):
+              $childOn = array_values(array_filter($it['children'], fn ($c) => dashboard_is_current($c['path'], $current, $home)));
+              $here = dashboard_is_current($it['path'], $current, $home);
+              $exact = $here && $childOn === [];
+              $open = $it['children'] !== [] && ($here || $childOn !== []); ?>
+            <li<?= $open ? ' class="is-open"' : '' ?>>
+              <a class="sidebar__link<?= $exact ? ' is-active' : ($open ? ' is-parent' : '') ?>" href="<?= e($it['path']) ?>"<?= $exact ? ' aria-current="page"' : '' ?>>
+                <?= icon($it['icon']) ?><span><?= e($it['label']) ?></span><?php if ($it['children'] !== []): ?><?= icon('chevron', 'sidebar__chevron') ?><?php endif; ?>
+              </a>
+              <?php if ($open): ?>
+                <ul class="sidebar__sub">
+                  <?php foreach ($it['children'] as $c): $on = $childOn !== [] && $childOn[count($childOn) - 1]['path'] === $c['path']; ?>
+                    <li><a class="sidebar__sublink<?= $on ? ' is-active' : '' ?>" href="<?= e($c['path']) ?>"<?= $on ? ' aria-current="page"' : '' ?>><?= e($c['label']) ?></a></li>
+                  <?php endforeach; ?>
+                </ul>
+              <?php endif; ?>
+            </li>
+          <?php endforeach; ?>
+        </ul>
       <?php endforeach; ?>
     </nav>
 
     <div class="sidebar__foot">
-      <a class="sidebar__link" href="/"><?= icon('globe') ?><span><?= e(t('dashboard.public_site')) ?></span></a>
-      <form method="post" action="/handlers/logout">
-        <?= csrf_field() ?>
-        <button class="sidebar__link sidebar__logout" type="submit"><?= icon('logout') ?><span><?= e(t('auth.logout')) ?></span></button>
-      </form>
+      <ul>
+        <li><a class="sidebar__link<?= $inAccount ? ' is-active' : '' ?>" href="/account/profile"<?= $inAccount ? ' aria-current="page"' : '' ?>><?= icon('settings') ?><span><?= e(t('dashboard.settings')) ?></span></a></li>
+        <li><a class="sidebar__link" href="/help"><?= icon('help') ?><span><?= e(t('dashboard.help')) ?></span></a></li>
+        <li><a class="sidebar__link" href="/"><?= icon('globe') ?><span><?= e(t('dashboard.public_site')) ?></span></a></li>
+      </ul>
+      <div class="sidebar__user">
+        <span class="avatar avatar--sm" aria-hidden="true"><?= e($initials) ?></span>
+        <span class="sidebar__user-text"><strong><?= e($user['name']) ?></strong><small><?= e((string) ($user['email'] ?? '')) ?></small></span>
+        <form method="post" action="/handlers/logout">
+          <?= csrf_field() ?>
+          <button class="sidebar__logout" type="submit" title="<?= e(t('auth.logout')) ?>"><?= icon('logout') ?><span class="visually-hidden"><?= e(t('auth.logout')) ?></span></button>
+        </form>
+      </div>
     </div>
   </aside>
 </details>

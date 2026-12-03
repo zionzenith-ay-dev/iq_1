@@ -318,11 +318,11 @@ Arguments after `--` are passed to the script.
 | 11 | Open `/nope` and `/studymate/_level` | Branded 404 page |
 | 12 | Open `/status` | All systems operational |
 | 13 | Open `/learn` while signed out | Sent to **Sign in** with "Please sign in to continue" |
-| 14 | `/register` → **Parent or guardian**, fill in, accept terms | "Check your inbox". Email in Mailpit (Docker) or `composer mail:last` |
-| 15 | Try to sign in before clicking the email link | "Please confirm your email address first" (a new link is sent) |
-| 16 | Click the link, then sign in | "Email confirmed", then the **parent dashboard** with the dark sidebar |
+| 14 | `/register` → **Parent or guardian**, name, email, one password (try **Show**) → **Create account** | Straight into the **parent dashboard**, with a "Confirm your email address" banner. Email in Mailpit (Docker) or `composer mail:last` |
+| 15 | **Add a child** before clicking the email link | "Confirm your email first" with a **Send it again** button (paying waits too) |
+| 16 | Click the link | "Your email is confirmed", back on the dashboard; the banner is gone |
 | 17 | Open `/learn` or `/admin` as that parent | Branded **403** page |
-| 18 | `/register` → **Student aged 13–18**, born 15 years ago, add a guardian email | After confirming the email, sign-in says the guardian must approve; the guardian gets an approval email |
+| 18 | `/register` → **Student aged 13–18**, born 15 years ago, add a guardian email | "We have emailed your parent or guardian"; sign-in says the guardian must approve; the guardian's approval email arrives straight away |
 | 19 | Open the guardian's link, create the parent account, tick consent | Parent dashboard; the student can now sign in to `/learn` |
 | 20 | `/register` → student born 10 years ago | "Students under 13 are added by a parent…" — no account created |
 | 21 | **Forgot your password?** → email → link → new password | Old password stops working; new one works; a "password changed" email arrives |
@@ -348,7 +348,7 @@ docker compose -f infra/compose.yml exec db mariadb -uiqskool -piqskool iqskool 
 
 Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in local and staging databases.
 
-**One-click sign-in:** open **`/dev/login`**, which is also linked from the sign-in page. Every demo account below is listed, plus the demo children; one click signs you in.
+**One-click sign-in:** the sign-in page (`/login`) has a **Demo sign-in** box with **Student, Parent, Tutor, Teacher, School** and **Admin** buttons: one click and you are in. Inside the app, the **Demo sign-in** bar at the top of every page switches to another role in one click. **All demo accounts** opens **`/dev/login`**, which lists every demo account below plus the demo children.
 - **Same as a real sign-in:** the same session, roles, dashboards and permissions, minus the password and the staff two-step code.
 - **Only demo accounts:** `@demo.iqskool.com` addresses and the demo children. The page refuses every other account.
 - **Where it is on:** by default on local machines (`APP_ENV=local`); opt-in on staging with `DEMO_QUICK_LOGIN=1`.

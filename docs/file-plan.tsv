@@ -1479,6 +1479,7 @@ templates/partials/content-review.php	template	1	1.1	Review actions for studio l
 templates/partials/course-card.php	template	0	0.5	Partial: course-card
 templates/partials/cta.php	template	0	0.6	Call to action band
 templates/partials/dashboard-placeholder.php	template	0	0.8	Partial: Placeholder body for dashboard pages not built yet
+templates/partials/demo-bar.php	template	0	0.7	Partial: one-click demo role buttons (sign-in page and in-app bar; local and staging only)
 templates/partials/earnings.php	template	0	0.7	Partial: Tutor payouts table
 templates/partials/empty-state.php	template	0	0.5	Partial: empty-state
 templates/partials/etutor-learner.php	template	2	2.4	One learner's eTutoring: educators, classes, this month's lessons, join a live lesson, open classes

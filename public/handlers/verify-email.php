@@ -8,9 +8,10 @@ require_post();
 $email = mb_strtolower(trim((string) ($_POST['email'] ?? '')));
 if (rate_limit('verify-resend:' . bin2hex(client_ip_hash()), 5, 3600) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
     $user = auth_find_user_by_email($email);
-    if ($user !== null && $user['status'] === 'pending_verification') {
+    if ($user !== null && $user['email_verified_at'] === null) {
         auth_send_verification($user['id']);
     }
 }
 flash('success', t('auth.verify.resent'));
-redirect('/verify-email');
+$back = (string) ($_POST['back'] ?? '');   // from the banner inside the app: stay on the same page
+redirect(current_user() !== null && str_starts_with($back, '/') && !str_starts_with($back, '//') ? $back : '/verify-email');

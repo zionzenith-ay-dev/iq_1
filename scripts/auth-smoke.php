@@ -127,19 +127,27 @@ $pw = 'Plantain and eggs at 7am';
 $pw3 = 'Jollof rice on Sundays';   // the parent's password after §17 changes it
 echo "IQSkool auth smoke test against $base (run $run)\n";
 
-// 1. Parent registers, verifies email, signs in, sees the parent dashboard, signs out
+// 1. Parent registers and goes straight in; confirms the email later from the banner; signs out and in again
 echo "Parent sign-up\n";
 $parent = "parent.$run@example.test";
-$r = submit('/register', '/handlers/register', ['role' => 'parent', 'name' => 'Ngozi Test', 'email' => $parent,
-    'password' => $pw, 'password_confirm' => $pw, 'terms' => '1']);
-check('register redirects to check-inbox', $r['status'] === 303 && str_contains((string) $r['location'], '/verify-email'), (string) $r['location']);
-$r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw]);
-check('unverified account cannot sign in', $r['location'] === '/login');
+$reg = get('/register')['body'];
+check('the sign-up form asks for one password and no terms box to tick', !str_contains($reg, 'name="password_confirm"') && str_contains($reg, 'type="hidden" name="terms" value="1"'));
+$r = submit('/register', '/handlers/register', ['role' => 'parent', 'name' => 'Ngozi Test', 'email' => $parent, 'password' => $pw, 'terms' => '1']);
+check('register signs the parent straight in to /parent', $r['status'] === 303 && $r['location'] === '/parent', (string) $r['location']);
+$home1 = get('/parent')['body'];
+check('the dashboard asks them to confirm their email', str_contains($home1, 'Confirm your email address') && str_contains($home1, e($parent)));
+check('adding a child waits for a confirmed email', str_contains(get('/children/add')['body'], 'Confirm your email first')
+    && str_contains((string) submit('/children/add', '/handlers/add-child', ['name' => 'Early', 'birth_year' => (int) gmdate('Y') - 9, 'birth_month' => 3, 'method' => 'pin', 'pin' => '5821', 'consent' => '1'])['location'], '/verify-email'));
+check('paying waits for a confirmed email', str_contains((string) submit('/parent/billing', '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3])['location'], '/verify-email'));
 $link = mail_link($parent, '/verify-email?token=');
 check('verification email sent', $link !== null);
 $r = get(local((string) $link));
-check('verification link works', $r['location'] === '/login');
+check('the link confirms the email and returns to the dashboard', $r['location'] === '/parent', (string) $r['location']);
+check('…and the banner is gone', !str_contains(get('/parent')['body'], 'Confirm your email address'));
 check('verification link is single use', get(local((string) $link))['location'] === '/verify-email');
+$html = get('/parent')['body'];
+preg_match('/name="_csrf" value="([^"]+)"/', $html, $m);
+http('POST', "$base/handlers/logout", ['_csrf' => $m[1] ?? '']);
 $r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => 'wrong password here']);
 check('wrong password rejected', $r['location'] === '/login');
 $r = submit('/login', '/handlers/login', ['email' => $parent, 'password' => $pw]);
@@ -161,10 +169,11 @@ $student = "student.$run@example.test";
 $guardian = "guardian.$run@example.test";
 $year = (int) gmdate('Y') - 15;
 $r = submit('/register', '/handlers/register', ['role' => 'student', 'name' => 'Tobi Test', 'email' => $student, 'birth_year' => $year,
-    'birth_month' => 1, 'guardian_email' => $guardian, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1']);
-check('student register accepted', str_contains((string) $r['location'], '/verify-email'), (string) $r['location']);
+    'birth_month' => 1, 'guardian_email' => $guardian, 'password' => $pw, 'terms' => '1']);
+check('student register accepted and the guardian is asked straight away', str_contains((string) $r['location'], '/verify-email?sent=1&guardian=1')
+    && mail_link($guardian, '/parent-consent?token=') !== null, (string) $r['location']);
 $r = submit('/register', '/handlers/register', ['role' => 'student', 'name' => 'Too Young', 'email' => "young.$run@example.test",
-    'birth_year' => (int) gmdate('Y') - 10, 'birth_month' => 1, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1']);
+    'birth_year' => (int) gmdate('Y') - 10, 'birth_month' => 1, 'password' => $pw, 'terms' => '1']);
 check('under-13 self sign-up refused', str_starts_with((string) $r['location'], '/register'));
 get(local((string) mail_link($student, '/verify-email?token=')));
 $r = submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
@@ -1851,7 +1860,7 @@ if (paystack_mode() === 'mock') {
     check('a wrong code is explained', str_contains(get('/etutor/join?code=ZZZZZZZZZZ')['body'], 'couldn’t find that link'));
     $etParent = "etutor.parent.$run@example.test";
     check('the sign-up form carries the link', str_contains(get('/register?role=parent&etutor=' . $planLink['code'])['body'], 'name="etutor" value="' . $planLink['code'] . '"'));
-    submit('/register?role=parent&etutor=' . $planLink['code'], '/handlers/register', ['role' => 'parent', 'name' => 'Etutor Family', 'email' => $etParent, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1', 'etutor' => $planLink['code']]);
+    submit('/register?role=parent&etutor=' . $planLink['code'], '/handlers/register', ['role' => 'parent', 'name' => 'Etutor Family', 'email' => $etParent, 'password' => $pw, 'terms' => '1', 'etutor' => $planLink['code']]);
     $etParentUser = auth_find_user_by_email($etParent);
     check('signing up through a link records the educator as the referrer', $etParentUser !== null
         && (db_one('SELECT educator_user_id FROM en_etutor_referrals WHERE user_id = ?', [$etParentUser['id']])['educator_user_id'] ?? null) === $teacher33['id']);
@@ -1950,9 +1959,8 @@ if (paystack_mode() === 'mock') {
     echo "Direct plans and IQSkool Academy classes\n";
     $direct = "direct.parent.$run@example.test";
     fresh_session();
-    submit('/register', '/handlers/register', ['role' => 'parent', 'name' => 'Direct Family', 'email' => $direct, 'password' => $pw, 'password_confirm' => $pw, 'terms' => '1']);
-    get(local((string) mail_link($direct, '/verify-email?token=')));
-    submit('/login', '/handlers/login', ['email' => $direct, 'password' => $pw]);
+    submit('/register', '/handlers/register', ['role' => 'parent', 'name' => 'Direct Family', 'email' => $direct, 'password' => $pw, 'terms' => '1']);
+    get(local((string) mail_link($direct, '/verify-email?token=')));   // signed in already; confirming opens adding a child
     submit('/children/add', '/handlers/add-child', ['name' => "Tobi$run", 'birth_year' => (int) gmdate('Y') - 9, 'birth_month' => 3, 'method' => 'pin', 'pin' => '5821', 'consent' => '1']);
     $directUser = auth_find_user_by_email($direct);
     $tobi = db_one('SELECT p.id FROM prf_learner_profiles p JOIN prf_guardian_links g ON g.learner_id = p.id WHERE g.guardian_user_id = ?', [$directUser['id']])['id'] ?? '';
@@ -2012,6 +2020,21 @@ if (demo_quick_login_enabled()) {
     get('/dev/login');
     submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => 'admin@demo.iqskool.com']);
     check('a demo staff session reaches staff pages', get('/admin/users')['status'] === 200);
+    fresh_session();
+    $lp35 = get('/login')['body'];
+    check('the sign-in page has one-click Student, Parent, Tutor, Teacher, School and Admin buttons', str_contains($lp35, 'class="demo-panel"')
+        && substr_count($lp35, 'action="/dev/login"') === count(DEMO_QUICK_ROLES) && str_contains($lp35, '>Student<') && str_contains($lp35, '>Admin<'));
+    $quickBad = [];
+    $from = '/login';   // the first click is on the sign-in page; the rest from the demo bar while signed in as the last role
+    foreach (['learner' => '/learn', 'tutor' => '/tutor', 'admin' => '/admin', 'parent' => '/parent', 'teacher' => '/teach', 'school' => '/school'] as $qr => $qhome) {
+        $r = submit($from, '/dev/login', ['kind' => 'user', 'id' => DEMO_QUICK_ROLES[$qr]]);
+        $from = $qhome;
+        $page = get($qhome);
+        if ($r['location'] !== $qhome || $page['status'] !== 200 || !str_contains($page['body'], 'class="demo-bar"') || !str_contains($page['body'], 'aria-current="true"')) {
+            $quickBad[] = "$qr → " . $r['location'];
+        }
+    }
+    check('each role button signs straight in, and the demo bar inside the app switches role in one click', $quickBad === [], implode(', ', $quickBad));
     fresh_session();
     get('/dev/login');
     $r = submit('/dev/login', '/dev/login', ['kind' => 'user', 'id' => $parent]);

@@ -1,6 +1,7 @@
 <?php
 /**
- * IQSkool — dashboard top bar: page title, search, notifications, user menu.
+ * IQSkool — dashboard top bar: page title, search, notifications, help and the account menu (every account page:
+ * profile, security, devices, notification settings, billing, privacy, achievements, app tokens).
  * Vars: $user, $role, $item
  */
 declare(strict_types=1);
@@ -29,8 +30,8 @@ declare(strict_types=1);
       </summary>
       <div class="topbar__dropdown">
         <p class="topbar__who"><strong><?= e($user['name']) ?></strong><br><small class="muted"><?= e($user['email']) ?></small></p>
-        <a href="/account/profile"><?= icon('user') ?> <?= e(t('dashboard.profile')) ?></a>
-        <a href="/account/security"><?= icon('lock') ?> <?= e(t('dashboard.security')) ?></a>
+        <?php foreach (dashboard_account_nav($role) as $a): ?><a href="<?= e($a['path']) ?>"><?= icon($a['icon']) ?> <?= e($a['label']) ?></a>
+        <?php endforeach; ?>
         <form method="post" action="/handlers/logout"><?= csrf_field() ?><button type="submit"><?= icon('logout') ?> <?= e(t('auth.logout')) ?></button></form>
       </div>
     </details>

@@ -18,6 +18,11 @@ return [
     'register_rate_limit' => [5, 3600], // per IP per hour
     'rate_limit_scale' => env('APP_ENV', 'production') === 'local' ? 10 : 1,   // looser limits for local testing only
     'token_ttl' => ['verify_email' => 86400, 'reset_password' => 1800, 'guardian_consent' => 7 * 86400],
+    // Sign-up without a wait: adults (and students 18+) are signed in as soon as they register and confirm their email
+    // later from a banner. Paying, adding a child and tutor payouts still need a confirmed email. Students under 18 still
+    // need their guardian's approval before they can sign in. Set VERIFY_EMAIL_BEFORE_USE=1 to require the email link
+    // before the first sign-in instead.
+    'verify_email_before_use' => env('VERIFY_EMAIL_BEFORE_USE', '0') === '1',
     'staff_2fa_required' => env('STAFF_2FA_REQUIRED', '1') === '1',
     // Demo one-click sign-in (/dev/login) for the seeded @demo.iqskool.com accounts only: on by default on local
     // machines, opt-in on staging (DEMO_QUICK_LOGIN=1), and always off in production whatever the variable says.

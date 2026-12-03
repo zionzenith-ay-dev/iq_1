@@ -160,7 +160,7 @@ function auth_register(array $data, ?array $social = null): array
         foreach (auth_password_problems((string) ($data['password'] ?? ''), $clean['email']) as $p) {
             $errors['password'] ??= $p;
         }
-        if (($data['password'] ?? '') !== ($data['password_confirm'] ?? '')) {
+        if (isset($data['password_confirm']) && ($data['password'] ?? '') !== $data['password_confirm']) {   // the form no longer asks twice
             $errors['password_confirm'] = t('auth.password.mismatch');
         }
     }
@@ -206,7 +206,9 @@ function auth_register(array $data, ?array $social = null): array
     $minor = $role === 'student' && $age !== null && $age < (int) config('auth.adult_age');
     $userId = uuid7();
     $rolePrimary = ['parent' => 'guardian', 'student' => 'learner', 'teacher' => 'teacher', 'tutor' => 'tutor', 'school' => 'school_admin', 'club' => 'school_admin'][$role];
-    $status = $verifiedBySocial ? ($minor ? 'pending_consent' : 'active') : 'pending_verification';
+    $soft = !config('auth.verify_email_before_use');   // confirm the email later (see config/auth.php)
+    $status = $minor ? ($verifiedBySocial || $soft ? 'pending_consent' : 'pending_verification')
+        : ($verifiedBySocial || $soft ? 'active' : 'pending_verification');
 
     db_tx(function () use ($userId, $clean, $data, $role, $rolePrimary, $status, $verifiedBySocial, $social, $age): void {
         db_exec('INSERT INTO acc_users (id, email, display_name, country, birth_year, birth_month, guardian_email, role_primary, status, email_verified_at, terms_accepted_at)
@@ -246,21 +248,44 @@ function auth_register(array $data, ?array $social = null): array
         auth_send_verification($userId);
         return ['ok' => true, 'user_id' => $userId, 'needs_verification' => true];
     }
+    if (!$verifiedBySocial) {
+        auth_send_verification($userId);   // the link confirms the email whenever they click it
+    }
     if ($status === 'pending_consent') {
         auth_send_guardian_consent($userId, (string) $clean['guardian_email']);
         return ['ok' => true, 'user_id' => $userId, 'needs_consent' => true];
     }
-    return ['ok' => true, 'user_id' => $userId];
+    return ['ok' => true, 'user_id' => $userId, 'signed_in' => true];
 }
 
 function auth_send_verification(string $userId): void
 {
     $user = auth_find_user($userId);
-    if ($user === null || $user['status'] !== 'pending_verification') {
+    if ($user === null || $user['email_verified_at'] !== null || !in_array($user['status'], ['pending_verification', 'pending_consent', 'active'], true)) {
         return;
     }
     $token = auth_issue_token('verify_email', $userId, (string) $user['email']);
     mail_send_template((string) $user['email'], 'verify-email', ['name' => $user['display_name'], 'url' => url('/verify-email?token=' . $token)]);
+}
+
+/** True when the signed-in user's email is confirmed (children signed in by PIN or picture have no email to confirm). */
+function auth_email_confirmed(?array $user = null): bool
+{
+    $user ??= current_user();
+    if ($user === null || !empty($user['is_child'])) {
+        return true;
+    }
+    $row = db_one('SELECT email_verified_at FROM acc_users WHERE id = ?', [$user['id']]);
+    return $row === null || $row['email_verified_at'] !== null;
+}
+
+/** Pages that pay, add a child or pay out money: send an unconfirmed account to confirm its email first. */
+function require_confirmed_email(string $back = '/'): void
+{
+    if (!auth_email_confirmed()) {
+        flash('info', t('auth.verify.needed'));
+        redirect('/verify-email?next=' . rawurlencode($back));
+    }
 }
 
 /** Verify an email address from the link. Returns 'active', 'pending_consent' or null when the link is invalid. */
@@ -275,18 +300,17 @@ function auth_verify_email(string $raw): ?string
         return null;
     }
     $minor = $user['role_primary'] === 'learner' && auth_age((int) $user['birth_year'], (int) $user['birth_month']) < (int) config('auth.adult_age');
-    $status = $minor ? 'pending_consent' : 'active';
+    $wasWaiting = $user['status'] === 'pending_verification';   // only an account that waited for this link changes status
+    $status = $wasWaiting ? ($minor ? 'pending_consent' : 'active') : (string) $user['status'];
     db_tx(function () use ($token, $user, $status): void {
         auth_consume_token($token['id']);
         db_exec('UPDATE acc_users SET email_verified_at = CURRENT_TIMESTAMP(3), status = ? WHERE id = ?', [$status, $user['id']]);
     });
     audit('auth.email_verified', 'user', $user['id'], 'user', $user['id']);
-    if ($minor) {
-        if (!empty($user['guardian_email'])) {
-            auth_send_guardian_consent($user['id'], (string) $user['guardian_email']);
-        }
+    if ($minor && $wasWaiting && !empty($user['guardian_email'])) {
+        auth_send_guardian_consent($user['id'], (string) $user['guardian_email']);
     }
-    return $status;
+    return $status === 'pending_consent' ? 'pending_consent' : 'active';
 }
 
 // ---------------------------------------------------------------------------------------------------------------
@@ -858,6 +882,12 @@ const DEMO_EMAIL_DOMAIN = '@demo.iqskool.com';
 const DEMO_PAY_FAMILIES = [
     'paydemo1@demo.iqskool.com' => ['parent' => 'Chioma Okafor', 'child' => 'Ebuka'],
     'paydemo2@demo.iqskool.com' => ['parent' => 'Ibrahim Bello', 'child' => 'Fatima'],
+];
+
+// One-click role buttons on the sign-in page and the demo bar inside the app (local and staging only).
+const DEMO_QUICK_ROLES = [
+    'learner' => 'learner@demo.iqskool.com', 'parent' => 'parent@demo.iqskool.com', 'tutor' => 'tutor@demo.iqskool.com',
+    'teacher' => 'teacher@demo.iqskool.com', 'school' => 'school@demo.iqskool.com', 'admin' => 'admin@demo.iqskool.com',
 ];
 
 function demo_quick_login_enabled(): bool

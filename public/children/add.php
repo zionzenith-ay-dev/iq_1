@@ -9,6 +9,12 @@ declare(strict_types=1);
 require __DIR__ . '/../../includes/bootstrap.php';
 
 dashboard_page('/children/add', function (array $user): void {
+    if (!isset($_GET['id']) && !auth_email_confirmed($user)) {   // a child's account needs a confirmed parent email ?>
+      <section class="panel"><h2 class="panel__title"><?= e(t('child.confirm_first_title')) ?></h2><p><?= e(t('child.confirm_first', ['email' => $user['email']])) ?></p>
+        <form method="post" action="/handlers/verify-email"><?= csrf_field() ?><input type="hidden" name="email" value="<?= e((string) $user['email']) ?>"><input type="hidden" name="back" value="/children/add">
+          <button class="btn btn--primary" type="submit"><?= e(t('auth.verify.banner_resend')) ?></button></form></section>
+      <?php return;
+    }
     [$errors, $old] = form_state('add-child');
     $child = isset($_GET['id']) ? child_for_guardian($user['id'], (string) $_GET['id']) : null;
     $old['method'] ??= $child['login_method'] ?? 'pin';

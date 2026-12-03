@@ -40,7 +40,13 @@ $title = $item['label'] . ' · ' . dashboard_role_label($role) . ' | IQSkool';
   <div class="dash__main">
     <?php view('dashboard-topbar', ['user' => $user, 'role' => $role, 'item' => $item]); ?>
     <main id="main" class="dash__content" tabindex="-1">
+      <?php view('partials/demo-bar', ['variant' => 'bar', 'current' => (string) ($user['email'] ?? '')]); ?>
       <?php view('partials/toast', ['messages' => flash_take()]); ?>
+      <?php if (!auth_email_confirmed($user)): ?>
+        <div class="alert alert--info verify-banner" role="status"><span><?= icon('inbox') ?> <?= e(t('auth.verify.banner', ['email' => $user['email']])) ?></span>
+          <form method="post" action="/handlers/verify-email"><?= csrf_field() ?><input type="hidden" name="email" value="<?= e((string) $user['email']) ?>"><input type="hidden" name="back" value="<?= e((string) $current) ?>">
+            <button class="btn btn--secondary btn--sm" type="submit"><?= e(t('auth.verify.banner_resend')) ?></button></form></div>
+      <?php endif; ?>
       <?php if ($body !== null): $body($user); else: view('partials/dashboard-placeholder', ['item' => $item, 'role' => $role, 'user' => $user, 'nav' => $nav, 'home' => $home]); endif; ?>
     </main>
     <footer class="dash__footer muted">

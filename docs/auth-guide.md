@@ -7,15 +7,19 @@
 
 | Who | Sign-up | Sign-in | Pages |
 |---|---|---|---|
-| Parent / guardian | Email + password then email link, or Google / Facebook / LinkedIn | Password, social, or a **code texted to a verified phone** (`/login?with=phone`); optional 2FA | `/register`, `/verify-email`, `/login`, `/auth/oauth` |
+| Parent / guardian | Role, name, email and **one** password (with Show) — **signed straight in**; the email is confirmed later from a banner (paying and adding a child wait for it). Or Google / Facebook / LinkedIn | Password, social, or a **code texted to a verified phone** (`/login?with=phone`); optional 2FA | `/register`, `/verify-email`, `/login`, `/auth/oauth` |
 | Teacher, private tutor | Same as parent (role chosen on `/register`); school invite optional | Same | Same |
 | School or club admin | Register (organisation name) + verification by staff before seats are sold | Password or social (2FA required before go-live, step 0.10) | `/register`, `/2fa` |
 | Learner 5–12 | Created by guardian (`/children/add`) or school roster | Profile picker + PIN or picture password on a **trusted device**; or class code + picture password | `/child-login`, `/class-login` |
-| Learner 13–17 | Created by guardian/school, or **self-register naming a guardian**: email link, then the guardian approves on `/parent-consent` (creates or confirms the parent account) | Email + password or social, after approval | `/register`, `/parent-consent`, `/login` |
-| Learner 18 | Self-register (no guardian step) | Same | Same |
+| Learner 13–17 | Created by guardian/school, or **self-register naming a guardian**: the guardian is emailed at once and approves on `/parent-consent` (creates or confirms the parent account); the learner's own email link can be clicked any time | Email + password or social, after approval | `/register`, `/parent-consent`, `/login` |
+| Learner 18 | Self-register (no guardian step), signed straight in like a parent | Same | Same |
 | Under 13 | **Cannot self-register**; added by a parent or school | Child login (step 0.7b) | `/children/add`, `/child-login` |
 | Staff, judge, sponsor, author | Invited: `scripts/create-user.php` (later `/admin/users`); never self-registered | Password + **TOTP 2FA required for staff**; no social sign-in for staff | `/login`, `/2fa` |
 | Partner system | Client credentials issued by staff | OAuth2 client credentials → partner token | `/api/partner/v1/oauth-token` |
+
+**Sign-up without a wait (PL-044, 3 Dec 2026).** Adults and students 18+ go straight into their dashboard after `/register`; a banner asks them to confirm their email and resends the link. A confirmed email is still required before anything that involves money or a child: **paying** (`/handlers/checkout-create`) and **adding a child** (`/children/add`, `/handlers/add-child`), via `require_confirmed_email()`. Students under 18 still cannot sign in until their guardian approves. Clicking **Create account** accepts the Terms and Privacy notice (stated next to the button; `terms_accepted_at` is recorded). Set `VERIFY_EMAIL_BEFORE_USE=1` to go back to confirming the email before the first sign-in. Trade-off: registering with an address that already has an account sends its owner an email and shows "check your inbox" instead of signing in, so that response differs from a new sign-up (rate limited to 5 sign-ups an hour per connection).
+
+**Demo role buttons (local and staging only).** The sign-in page shows one-click **Student, Parent, Tutor, Teacher, School, Admin** buttons, and every dashboard has a slim **Demo sign-in** bar to switch role in one click (`templates/partials/demo-bar.php`, `DEMO_QUICK_ROLES`). Both use `/dev/login`, so they follow its rules: demo accounts only, never in production. Real sign-in is unchanged next to them.
 
 ## 2. Passwords and secrets
 

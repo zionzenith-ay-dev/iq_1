@@ -6,6 +6,9 @@
 ## Unreleased
 
 ### Added
+- **Classic sidebar:** every dashboard's menu is now short labelled sections with one link per area (for a student: Home, Assignments, Rewards, My reports · StudyMate, TechKids, ExamPrep, eTutoring · MindGames, Olympiad · My library). An area's own pages (My roadmap, Practice, Chess, Word Duel…) open underneath it while you are there. Settings, Help, the public site and Sign out sit at the bottom with who is signed in. Every account page (profile, security, devices, billing, privacy…) is in the top-right account menu instead of the sidebar.
+- **Demo sign-in in one click (local and staging only):** **Student, Parent, Tutor, Teacher, School** and **Admin** buttons on the sign-in page, and a slim **Demo sign-in** bar inside the app to switch role in one click. Real sign-in is unchanged; production never shows them.
+- **Faster sign-up:** one password field with **Show** (no "type it again"), no terms box to tick (pressing Create account accepts them, stated by the button), and adults go **straight into their dashboard**. A banner asks them to confirm their email; paying and adding a child wait until they do. Students under 18 still need their guardian's approval, and the guardian is emailed at once. `VERIFY_EMAIL_BEFORE_USE=1` restores confirm-first.
 - **MindGames in five sections:** the hub now shows Chess, Word Duel, IQ Ninja, League and the Olympiad.
   - **Word Duel (new, Pro):** IQSkool's own two-player word board game against the computer. It uses an 11 × 11 board with its own bonus squares (double letter, double word) and ten rounds. The computer plays at three levels. The server checks every word and keeps a win, loss and draw record. Database: migrations 216–217.
   - **IQ Ninja:** groups Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.

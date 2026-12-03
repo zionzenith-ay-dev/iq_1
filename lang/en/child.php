@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 return [
+    'confirm_first_title' => 'Confirm your email first', 'confirm_first' => 'To keep children safe, a parent confirms their email before adding a child. Open the link we sent to {email}, then come back here. No email? Send it again.',
     // child-facing (short, friendly)
     'login_title' => 'Who is learning today?', 'login_meta' => 'Child sign-in on a family device.',
     'pick_lead' => 'Tap your picture to start.',

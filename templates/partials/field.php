@@ -15,7 +15,9 @@ $req = !empty($required) ? ' required' : '';
       <?php foreach ($options ?? [] as $v => $l): ?><option value="<?= e($v) ?>"<?= (string) $v === $val ? ' selected' : '' ?>><?= e($l) ?></option><?php endforeach; ?>
     </select>
   <?php else: ?>
+    <?php if (($type ?? 'text') === 'password'): ?><div class="field__password"><?php endif; ?>
     <input id="<?= e($id) ?>" name="<?= e($name) ?>" type="<?= e($type ?? 'text') ?>" value="<?= e($val) ?>"<?= $req . $describedBy ?><?= !empty($autocomplete) ? ' autocomplete="' . e($autocomplete) . '"' : '' ?>>
+    <?php if (($type ?? 'text') === 'password'): ?><button class="field__reveal" type="button" data-reveal="<?= e($id) ?>" data-hide="<?= e(t('common.actions.hide')) ?>" aria-controls="<?= e($id) ?>" aria-pressed="false" hidden><?= e(t('common.actions.show')) ?></button></div><?php endif; ?>
   <?php endif; ?>
   <?php if (!empty($hint)): ?><p class="field__hint" id="<?= e($id) ?>-hint"><?= e($hint) ?></p><?php endif; ?>
   <?php if ($err): ?><p class="field__error" id="<?= e($id) ?>-err"><?= e($err) ?></p><?php endif; ?>

@@ -6,6 +6,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $user = require_login();
+require_confirmed_email('/account/billing');   // payments need a confirmed email (receipts and refunds go there)
 if (!rate_limit('checkout:' . $user['id'], 20, 3600)) {
     flash('error', t('auth.login.rate_limited'));
     redirect('/account/billing');

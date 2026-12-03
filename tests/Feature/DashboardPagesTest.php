@@ -75,7 +75,7 @@ final class DashboardPagesTest extends TestCase
     public function test_learners_never_see_adult_only_items(): void
     {
         foreach (dashboard_nav('learner') as $group) {
-            foreach ($group['items'] as $item) {
+            foreach (array_merge($group['items'], ...array_column($group['items'], 'children')) as $item) {
                 $this->assertEmpty($item['adult'] ?? false, $item['path']);
             }
         }

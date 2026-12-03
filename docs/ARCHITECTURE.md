@@ -230,7 +230,7 @@ flowchart TB
 
 ### 6.1 Pages, shells and URL map
 
-All pages are server-rendered PHP files in `public/`, one file per URL. Each role has its own **dashboard shell** (sidebar, top bar, breadcrumbs) from `templates/dashboard-*.php`; menus are data (one array per role), not repeated markup.
+All pages are server-rendered PHP files in `public/`, one file per URL. Each role has its own **dashboard shell** (sidebar, top bar, breadcrumbs) from `templates/dashboard-*.php`; menus are data (one array per role), not repeated markup. The sidebar is a classic menu: short labelled sections with one link per area, the area's pages shown underneath only while you are in it, and Settings, Help and Sign out at the bottom; account pages are in the top-right account menu.
 
 ```
 public/

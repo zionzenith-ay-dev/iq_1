@@ -2,6 +2,8 @@
 /**
  * Registration fields shared by /register and /auth/social-complete.
  * Vars: $errors, $old, $roles, $social (true = no name/email/password fields; the provider supplied them)
+ * Kept short for sign-up: who you are, name, email and one password (with Show). Students add their birth month and
+ * year, and a guardian's email when under 18; schools and clubs add their name.
  */
 declare(strict_types=1);
 $r = 'auth.register';
@@ -9,7 +11,7 @@ $years = ['' => t("$r.choose")];
 for ($y = (int) gmdate('Y') - 13; $y >= (int) gmdate('Y') - 19; $y--) { $years[$y] = (string) $y; }
 $months = ['' => t("$r.choose")] + array_slice(t_list("$r.months"), 1, 12, true);
 ?>
-<fieldset class="role-picker">
+<fieldset class="role-picker role-picker--compact">
   <legend><?= e(t("$r.role")) ?></legend>
   <?php foreach ($roles as $role): ?>
     <label class="role-option">
@@ -35,12 +37,9 @@ $months = ['' => t("$r.choose")] + array_slice(t_list("$r.months"), 1, 12, true)
   <p class="field__hint"><?= e(t("$r.guardian_hint")) ?></p>
 </div>
 <?php if (!$social): ?>
-  <?php view('partials/field', ['name' => 'password', 'label' => t("$r.password"), 'type' => 'password', 'errors' => $errors, 'old' => [], 'required' => true, 'autocomplete' => 'new-password']); ?>
-  <p class="field__hint"><?= e(t('auth.password.hint')) ?></p>
-  <?php view('partials/field', ['name' => 'password_confirm', 'label' => t("$r.password_confirm"), 'type' => 'password', 'errors' => $errors, 'old' => [], 'required' => true, 'autocomplete' => 'new-password']); ?>
+  <?php view('partials/field', ['name' => 'password', 'label' => t("$r.password"), 'type' => 'password', 'errors' => $errors, 'old' => [], 'required' => true, 'autocomplete' => 'new-password', 'hint' => t('auth.password.hint')]); ?>
 <?php endif; ?>
-<label class="check">
-  <input type="checkbox" name="terms" value="1"<?= !empty($old['terms']) ? ' checked' : '' ?>>
-  <span><?= e(t("$r.terms")) ?> <a href="/legal/terms" target="_blank" rel="noopener">Terms</a> · <a href="/legal/privacy" target="_blank" rel="noopener">Privacy</a></span>
-</label>
+<?php /* Click-to-agree: pressing "Create account" accepts the terms (recorded as terms_accepted_at); no extra box to tick. */ ?>
+<input type="hidden" name="terms" value="1">
+<p class="field__hint register__terms"><?= e(t("$r.terms_click")) ?> <a href="/legal/terms" target="_blank" rel="noopener"><?= e(t("$r.terms_link")) ?></a> · <a href="/legal/privacy" target="_blank" rel="noopener"><?= e(t("$r.privacy_link")) ?></a></p>
 <?php if (!empty($errors['terms'])): ?><p class="field__error"><?= e($errors['terms']) ?></p><?php endif; ?>

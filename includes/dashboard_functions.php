@@ -56,19 +56,56 @@ function dashboard_find(string $path): ?array
     return $found === null ? null : ['item' => $found, 'roles' => array_values(array_unique($roles)), 'account' => false];
 }
 
-/** Sidebar groups for a role (role groups, then Account), without detail pages or adult-only items for learners. */
+/**
+ * Sidebar sections for a role: a short classic menu. Each section lists its main pages; a page whose path sits under
+ * another page in the same section (/learn/studymate/roadmap under /learn/studymate) becomes that page's sub-link and
+ * is shown only while you are in that area. Detail pages and, for learners, adults-only pages are left out. Account
+ * pages are not in the sidebar: they are in the account menu (dashboard_account_nav()).
+ * @return list<array{label:string, items:list<array>}> each item has 'children' (a list of items, maybe empty)
+ */
 function dashboard_nav(string $role): array
 {
-    $def = dashboard_roles()[$role] ?? ['groups' => []];
-    $groups = array_merge($def['groups'], dashboards_config()['account']['groups']);
+    $def = dashboard_roles()[$role] ?? ['groups' => [], 'home' => ''];
+    $home = (string) ($def['home'] ?? '');
     $out = [];
-    foreach ($groups as $g) {
-        $items = array_values(array_filter($g['items'], fn ($i) => empty($i['hidden']) && !(!empty($i['adult']) && $role === 'learner')));
-        if ($items !== []) {
-            $out[] = ['label' => $g['label'], 'items' => $items];
+    foreach ($def['groups'] as $g) {
+        $items = dashboard_nav_visible($g['items'], $role);
+        $top = [];
+        foreach ($items as $it) {
+            $parent = null;
+            foreach (array_keys($top) as $k) {   // the nearest earlier top-level page that contains this one (never Home)
+                $p = $top[$k]['path'];
+                if ($p !== $home && str_starts_with($it['path'], $p . '/')) {
+                    $parent = $k;
+                }
+            }
+            if ($parent === null) {
+                $top[] = $it + ['children' => []];
+            } else {
+                $top[$parent]['children'][] = $it;
+            }
+        }
+        if ($top !== []) {
+            $out[] = ['label' => $g['label'], 'items' => array_values($top)];
         }
     }
     return $out;
+}
+
+/** The account menu (top-right avatar menu and the sidebar's Settings link): profile, security, billing and so on. */
+function dashboard_account_nav(string $role): array
+{
+    $items = [];
+    foreach (dashboards_config()['account']['groups'] as $g) {
+        $items = array_merge($items, dashboard_nav_visible($g['items'], $role));
+    }
+    return $items;
+}
+
+/** Items that belong in a menu: not detail pages, and not adults-only pages for learners. */
+function dashboard_nav_visible(array $items, string $role): array
+{
+    return array_values(array_filter($items, fn ($i) => empty($i['hidden']) && !(!empty($i['adult']) && $role === 'learner')));
 }
 
 /** Is $path the current page or a parent of it (for aria-current in the sidebar)? */

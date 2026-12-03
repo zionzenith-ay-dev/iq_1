@@ -116,11 +116,11 @@ function sup_user_lookup(array $staff, string $q): array
     return $rows;
 }
 
-/** Resend the verification email to an account still waiting for it. */
+/** Resend the verification email to an account whose email is not confirmed yet. */
 function sup_resend_verification(array $staff, string $userId): bool
 {
     $u = auth_find_user($userId);
-    if ($u === null || $u['status'] !== 'pending_verification' || empty($u['email']) || !rate_limit('resend-verify:' . $userId, 3, 3600)) {
+    if ($u === null || $u['email_verified_at'] !== null || empty($u['email']) || !rate_limit('resend-verify:' . $userId, 3, 3600)) {
         return false;
     }
     auth_send_verification($userId);

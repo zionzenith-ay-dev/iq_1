@@ -28,13 +28,6 @@ window.IQS = window.IQS || {};
     if (nav && nav.open && !desktop.matches && !e.target.closest('.sidebar') && !e.target.closest('.dash__nav-button')) { nav.open = false; }
   });
 
-  var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-                set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } } };
-  document.querySelectorAll('.sidebar__group[data-group]').forEach(function (g) {
-    var key = 'iqs.nav.' + g.getAttribute('data-group');
-    if (store.get(key) === 'closed' && !g.querySelector('[aria-current]')) { g.open = false; }
-    g.addEventListener('toggle', function () { store.set(key, g.open ? 'open' : 'closed'); });
-  });
 
   // Read aloud (Little Explorers and Junior Builders): the browser's own speech engine, nothing leaves the device.
   if ('speechSynthesis' in window) {

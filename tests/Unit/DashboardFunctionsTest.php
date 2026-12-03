@@ -49,10 +49,37 @@ final class DashboardFunctionsTest extends TestCase
         $this->assertNull(dashboard_find('/no/such/page'));
     }
 
+    public function test_the_sidebar_is_a_short_classic_menu_with_sub_links_under_each_area(): void
+    {
+        $nav = dashboard_nav('learner');
+        $top = array_merge(...array_map(fn ($g) => array_column($g['items'], 'path'), $nav));
+        $this->assertSame(['/learn', '/learn/assignments', '/learn/rewards', '/learn/reports', '/learn/studymate', '/learn/techkids', '/learn/examprep',
+            '/learn/etutoring', '/play', '/learn/olympiad', '/library'], $top, 'one link per area');
+        $studymate = array_values(array_filter($nav[1]['items'], fn ($i) => $i['path'] === '/learn/studymate'))[0];
+        $this->assertContains('/learn/studymate/roadmap', array_column($studymate['children'], 'path'));
+        $games = array_values(array_filter($nav[2]['items'], fn ($i) => $i['path'] === '/play'))[0];
+        $this->assertContains('/play/wordduel', array_column($games['children'], 'path'));
+        foreach (dashboard_roles() as $role => $def) {
+            foreach (dashboard_nav($role) as $g) {
+                $this->assertLessThanOrEqual(8, count($g['items']), "$role: section {$g['label']} stays short");
+                foreach ($g['items'] as $i) {
+                    $this->assertNotSame('/account/profile', $i['path'], 'account pages live in the account menu');
+                    foreach ($i['children'] as $c) {
+                        $this->assertStringStartsWith($i['path'] . '/', $c['path']);
+                        $this->assertSame([], $c['children'] ?? [], 'two levels at most');
+                    }
+                }
+            }
+        }
+        $this->assertContains('/account/profile', array_column(dashboard_account_nav('learner'), 'path'));
+        $this->assertNotContains('/account/billing', array_column(dashboard_account_nav('learner'), 'path'), 'adults only');
+        $this->assertContains('/account/billing', array_column(dashboard_account_nav('parent'), 'path'));
+    }
+
     public function test_learners_never_see_adult_only_items(): void
     {
         foreach (dashboard_nav('learner') as $g) {
-            foreach ($g['items'] as $item) {
+            foreach (array_merge($g['items'], ...array_column($g['items'], 'children')) as $item) {
                 $this->assertEmpty($item['adult'] ?? false, "{$item['path']} is adults-only but shown to learners");
                 $this->assertEmpty($item['hidden'] ?? false, "{$item['path']} is a detail page but in the sidebar");
             }
