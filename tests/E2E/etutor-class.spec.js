@@ -24,7 +24,7 @@ test('a parent joins an educator through their link and the educator schedules a
   await page.getByRole('button', { name: /^Join / }).click();
   await expect(page).toHaveURL(/\/checkout\?type=etutoring&booking=/);
   await expect(page.getByText(/JSS Maths clinic/).first()).toBeVisible();
-  await expect(page.getByText('₦6,000').first()).toBeVisible();
+  await expect(page.getByText('₦15,000').first()).toBeVisible();   // junior high price from the price list (database/seeds/reference/etutor_pricing.sql)
 
   await page.goto('/parent/etutoring');
   await expect(page.getByText('Waiting for payment').first()).toBeVisible();

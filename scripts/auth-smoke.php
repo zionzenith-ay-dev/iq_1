@@ -2004,6 +2004,7 @@ if (paystack_mode() === 'mock') {
         $j34 = etutor_join($directUser + ['roles' => ['parent'], 'active_role' => 'parent'], 'DEMETUTRKS', $tobi);
         $out = class_default_for($tobi) === null;
         etutor_student_remove($directUser, $demoLink['educator_user_id'], $tobi);
+        db_exec("UPDATE en_etutor_subscriptions SET status = 'cancelled' WHERE learner_id = ? AND status = 'pending_payment'", [$tobi]);   // test only: free the unpaid place in the demo class
         check('a child taught by an eTutor leaves the Academy class and comes back after leaving', $j34['ok'] && $out && class_default_for($tobi)['id'] === $elite34);
     }
     // MindGames now leads with the Olympiad.
