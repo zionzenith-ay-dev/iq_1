@@ -42,7 +42,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Item | Active | Inactive |
 |---|---|---|
 | Products: bulk plan | 3 | 0 |
-| Products: cpd course | 17 | 3 |
+| Products: cpd course | 20 | 0 |
 | Products: plan | 4 | 0 |
 | Products: seat license | 1 | 0 |
 | Prices (NGN, all terms) | 86 | — |
