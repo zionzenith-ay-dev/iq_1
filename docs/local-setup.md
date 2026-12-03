@@ -44,7 +44,46 @@ If you want to skip winget entirely and install the three tools directly:
 C:\Program Files (x86)\GnuWin32\bin
 Use code with caution.
     • Click OK on all windows, then open a brand-new terminal to test make --version
-    
+
+
+Commercial use of Docker Desktop at a company of more than 250 employees OR more than $10 million in annual revenue requires a paid subscription (Pro, Team, or Business).
+ 
+#1 Install the WSL Package Manually via MSI
+https://www.youtube.com/watch?v=wtfXsKWMh8M
+
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+
+#2 Github -  https://github.com/microsoft/wsl/releases
+Download the installer: Go to the official - 
+Verify it worked: Open PowerShell and run:powershell
+	wsl --version
+	wsl --set-default-version 2
+	wsl --status
+	wsl --list --online	
+	wsl --install -d Ubuntu-24.04
+	wsl --install --web-download -d Ubuntu-24.04
+
+#3: Microsoft Store
+
+	1. Open the Microsoft Store app from the Start menu.
+	2. Search for Ubuntu 24.04.1 LTS.
+	3. Click Get / Install, then click Open once finished to create your Linux username and password.
+
+Option 4: winget in PowerShell
+
+	winget install --id Canonical.Ubuntu.2404 --source winget
+
+Option 5: Direct .wsl File (Browser / Download Manager)
+
+1. Go to ubuntu.com and download the WSL image for 64-bit PC (amd64) (filename ends in .wsl).
+2. Double-click the downloaded .wsl file in File Explorer—WSL 2 will automatically register and launch Ubuntu 24.04. (Alternatively, run in PowerShell.)
+
+	wsl --install --from-file C:\Users\<YourUser>\Downloads\ubuntu-24.04-wsl-amd64.wsl 
+
+
+
+
 
 
 
