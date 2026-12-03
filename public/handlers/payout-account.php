@@ -6,11 +6,12 @@ require __DIR__ . '/../../includes/bootstrap.php';
 
 require_post();
 $user = require_role('tutor', 'teacher');
-require_confirmed_email('/tutor/payouts');
+$back = in_array($_POST['back'] ?? '', ['/tutor/payouts', '/teach/etutor'], true) ? (string) $_POST['back'] : '/tutor/payouts';
+require_confirmed_email($back);
 if (!rate_limit('payout-account:' . $user['id'], 10, 3600)) {
     flash('error', t('auth.login.rate_limited'));
-    redirect('/tutor/payouts#bank');
+    redirect($back . '#bank');
 }
 $r = payout_account_save($user, (string) ($_POST['bank'] ?? ''), (string) ($_POST['account_number'] ?? ''));
 flash($r['ok'] ? 'success' : 'error', $r['ok'] ? t('escrow.bank_saved', ['name' => $r['name']]) : $r['error']);
-redirect('/tutor/payouts#bank');
+redirect($back . '#bank');

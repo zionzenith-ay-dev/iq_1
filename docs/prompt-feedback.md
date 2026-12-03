@@ -50,7 +50,8 @@
 | [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 5 |
 | [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 4 |
 | [PL-044](#pl-044) | Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium  | 2026-12-03 15:00 | 2 |
-| [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 1 |
+| [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 4 |
+| [PL-046](#pl-046) | add tutor KYC verification for payouts and then a clear payout computation guide For eTutor payout calculation | 2026-12-03 16:48 | 0 |
 
 ---
 
@@ -3929,40 +3930,112 @@ CI has now passed on the latest commit (`b28afca`) in [zionzenith-ay-dev/iq_1#1]
 
 The accessibility check is still running (599 page checks so far, none failing). I'll pick up when it finishes.
 
-### Reply · 2026-12-03 16:25 UTC
+### Reply after a context continuation · 2026-12-03 16:09 UTC
 
-Tutoring escrow, premium mentoring, the demo-accounts doc and a full Paystack and payout guide are built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Every check passes.
+Tutoring escrow, premium mentoring, the demo-accounts doc and a full Paystack and payout guide are built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Every check passes, both locally and in CI.
 
-**Escrow for tutoring.** Families still pay up front for all their classes. That money is now **held**, and the tutor is paid for each class they actually teach:
-- Each delivered class (a live session, an eTutor lesson or a mentoring minute) releases its share 48 hours later. During those 48 hours the family can **raise a problem**. Finance then releases the money or refunds the family.
+**Escrow for tutoring.** Families still pay up front for all their classes. That money is now held, and the tutor is paid for each class they actually teach:
+- Each delivered class (a live session, an eTutor lesson or a mentoring minute) pays out its share 48 hours later. During those 48 hours the family can raise a problem, and finance then pays the tutor or refunds the family.
 - Classes that never happen are refunded when the booking ends.
 - The amounts always add up exactly to what was paid.
-- Families see this on **Payments held**, tutors on **Payouts** (held, releasing, released), and finance on **Escrow** (problems, freeze a hold, run releases).
-- An hourly job (`scripts/escrow-run.php`) does the releases and refunds. It is added to the server cron.
+- Families see this on **Payments held**, tutors on **Payouts**, and finance on **Escrow**.
+- A job runs every hour (`scripts/escrow-run.php`) to pay out due classes and refund undelivered ones. It's added to the server's scheduled jobs.
 
 **Paying tutors.**
-- Tutors add their bank account. The bank confirms the name, and the account number is stored encrypted.
-- Finance approves the payouts, then a **different person** sends them, as one transfer per tutor. Admins now have a **Payouts to send** page for that step.
-- You choose the provider with `PAYOUT_PROVIDER`: Paystack Transfers (the default), the Kuda Business API, or a bank file you upload to your bank.
-- Paystack has no escrow product, so the escrow lives in IQSkool's own ledger.
-- My recommendation: launch on Paystack Transfers, add Kuda later as a cheaper or backup route, and use a licensed escrow or trustee service only if a lawyer says the law requires it. The guide compares all five options.
+- Tutors add their bank account. The bank confirms the account name, and the number is stored encrypted.
+- Finance approves the payouts, then a different person sends them, as one transfer per tutor. Admins now have a **Payouts to send** page for that step.
+- You choose how transfers are sent with the `PAYOUT_PROVIDER` setting: Paystack Transfers (the default), the Kuda Business API, or a bank file you upload to your bank yourself.
+- Paystack has no escrow product, so the escrow is tracked in IQSkool's own accounts. The money stays in your Paystack balance until a payout is sent.
+- My recommendation is to launch on Paystack Transfers, then add Kuda later as a cheaper or backup route. Use a licensed escrow or trustee service only if a lawyer says the law requires one. The guide compares all five options.
 
 **Premium mentoring.**
 - Only platinum and gold tutors can offer it, and an admin must approve each one on the new **Mentors** page.
-- Programmes cover special needs, gifted learners, exam-intensive preparation, careers and study skills, at ₦8,000–₦60,000 an hour.
+- Programmes cover special needs, gifted learners, intensive exam preparation, careers and study skills, at ₦8,000–₦60,000 an hour.
 - Families buy 2–12 hours a month for 1 or 3 months and pay at checkout.
-- Sessions can't go beyond the hours bought, and each session's minutes are paid to the mentor through escrow.
+- Booked sessions can't go beyond the hours bought, and the mentor is paid for each session's minutes through escrow.
 - IQSkool keeps 15% from platinum mentors and 20% from gold.
 
-**Docs**
-- `docs/demo-accounts.md` has the three ways to sign in, every demo account and child, demo payments and 10 step-by-step walkthroughs (D1–D10). README, local-setup and auth-guide link to it.
-- `docs/paystack-integration.md` covers payments, keys, checkout, webhooks, refunds, reconciliation, disputes, transfers, escrow payout options including Kuda, and a go-live checklist.
-- billing.md, deployment.md, changelog, `.env.example` and the prompt log (PL-045) are updated.
+**Docs.**
+- **`docs/demo-accounts.md`:** the three ways to sign in, every demo account and child, demo payments, and 10 step-by-step walkthroughs (D1–D10). README, local-setup and auth-guide link to it.
+- **`docs/paystack-integration.md`:** payments, keys, checkout, webhooks, refunds, reconciliation, disputes, transfers, escrow payout options including Kuda, and a go-live checklist.
+- **Updated:** billing, deployment, changelog, `.env.example` and the prompt log (PL-045).
 
-**Demo:** sign in as `parent@demo` and open **Payments held**, or `tutor@demo` (Amina, an approved mentor with two programmes) and open **Mentoring** or **Payouts**.
+**Trying it.** Sign in as `parent@demo` and open **Payments held**. Or sign in as `tutor@demo` (Amina, an approved mentor with two programmes) and open **Mentoring** or **Payouts**.
 
 **Database:** migrations 219–227 add the new tables. Run `composer migrate` after pulling.
 
-**Checks:** all pass, including the end-to-end sign-in journeys with a new one covering escrow, mentoring and payouts.
+**Before going live:**
+- Confirm the transfer fees and Kuda's pricing directly with each provider. The figures in the guide are from my research.
+- Tutor identity checks beyond the bank's name check are still to do (BL-21).
 
-**Before going live:** confirm the transfer fees and the Kuda pricing directly with each provider. Tutor identity checks beyond the bank's name check are still to do (BL-21).
+### Reply after a CI or GitHub notice · 2026-12-03 16:43 UTC
+
+Nothing to fix here. The four failure notices are all from commit `1680428`, which is already superseded:
+
+- **Tests job:** the database field reference (`docs/data-dictionary.md`) was out of date. I regenerated it and pushed.
+- **Code-style job:** it flagged formatting in three files. I fixed those and pushed.
+
+On the latest commit, `fe3b162`, all three checks pass: lint, tests (PHPUnit, smoke and end-to-end) and code style.
+
+### Reply after a CI or GitHub notice · 2026-12-03 16:45 UTC
+
+CI finished on the latest commit (`fe3b162`) in [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and every check passed. Nothing else is waiting on me.
+
+---
+
+## PL-046
+
+**Prompt** (2026-12-03 16:48 UTC):
+
+> add tutor KYC verification for payouts and then  a clear payout computation guide For eTutor payout calculation —------------- 
+> Ideal tutor rating per class cohort ( 5-20 students )
+>
+>       Tutor level        |   Tier 3.     Tier 2.        Tier 1 
+> Max student —-----|      14          16               20
+>  Own & tutor stud  |     40%        45%.           50% 
+> Assigned Student  |    30%        35%.           40%
+> Only register stud. |    7&10%    9 & 12%    11 & 14%       First 2 months only
+>
+> Note - 
+> eTutoring Addon service (editable pricing in backend ) 
+> A. Class cohort /month
+> Jr elem = 10k    ,  mid elem = 12k    ,  Sr elem = 12k
+> jr high = 15k     ,   Sr high = 15k       ,   A’level = 20k      
+>
+> BONUS PAYOUT : additional 50% every to 5th month payout for +70% aggregate parents rating.
+>
+> B. PRIVATE/SPECIAL Class/month
+> Private online class elem 40k & high sch 60k
+> For special kids ( additional 20k per month )
+>
+> ( This eTutoring Addon service  can be combined with any of the main subscription plan - from  free subscript, or any other regular plan )  as both are independent
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 17:24 UTC
+
+I've added tutor identity checks (KYC) before payouts, built your eTutor payout table into the app, and written the payout guide: [docs/etutor-payouts.md](docs/etutor-payouts.md). Everything is on PR [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1), and all checks pass.
+
+**What I assumed — please check these.** Every number can be changed at **Admin → eTutor pricing**.
+- **Tiers:** Tier 1 = platinum, Tier 2 = gold, Tier 3 = silver (or not yet ranked). The maximum class sizes are 20, 16 and 14.
+- **"Own":** the learner came in through the teaching educator's eTutor link. **"Assigned":** the family picked the class from IQSkool's new class list.
+- **"7&10%":** an educator who brought the learner in but doesn't teach them gets 7% of the main plan and 10% of the eTutoring add-on (9/12% at Tier 2, 11/14% at Tier 1). This is for the learner's first 2 paid months only.
+- **Bonus:** every 5th month, the educator gets an extra 50% of that month's eTutoring payout if parents' ratings over those 5 months average at least 70% (3.5 of 5 stars, with at least 3 ratings). IQSkool pays it from its own share.
+- **Private and special-needs classes** are one learner. Special needs costs the private price plus ₦20,000, and these classes use the same shares as cohorts. The 5-learner minimum is a hint on the educator's page; it doesn't block a smaller class.
+
+**Built**
+- **Prices:** IQSkool now sets them by level: ₦10k / 12k / 12k / 15k / 15k / 20k a month. Private classes are ₦40k (elementary) or ₦60k (high school). Educators choose a level and class type and no longer type a price. The add-on works with any plan, including Free.
+- **Shares:** each place records its own or assigned status, the educator's tier and the shares when it's bought. If a tier or price changes later, families already paying keep their terms.
+- **Monthly run:** pays the teaching educator for lessons actually delivered, pays the registering educator's add-on share, and refunds undelivered lessons from escrow. The registering educator's main-plan share is paid when the plan is bought.
+- **Parents** can find a class on **eTutoring** and rate each class once a month.
+- **KYC:** educators enter their legal name, date of birth, ID (NIN, BVN, passport, driver's licence or voter's card) and a photo of the ID. They do this on **Payouts** (tutors) or **eTutor** (teachers). The ID number and photo are stored encrypted. Finance checks them on **Identity checks**:
+  - every download of an ID photo is logged;
+  - no one can check their own identity;
+  - a rejection must give a reason.
+- **Payouts after KYC:** money goes only to verified educators whose bank account name matches their legal name. Everyone else's money stays owed and goes out in a later run.
+
+**The guide** covers the formulas, the bonus, the payout steps and rounding, with six worked examples. One of them: a Tier 2 educator with 6 own and 10 assigned learners at ₦12,000 earns ₦74,400, the registering educator earns ₦4,800, and IQSkool keeps ₦112,800. The guide also has a list of the decisions above for you to confirm.
+
+**Not yet built:** automatic NIN/BVN checks through a licensed identity service. The options are listed in paystack-integration.md §8a, and choosing one is decision D-18. Finance checks every ID by hand until then.
+
+**Tests:** I added unit tests that compare the default prices and shares with your table. I also added sign-in-and-use tests for KYC, pricing, the class list, ratings and the bonus. The other suites pass: 830 unit tests, 17 browser journeys, a 75-page smoke test and an accessibility check of 615 page views.

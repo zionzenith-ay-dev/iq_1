@@ -50,10 +50,10 @@ function kuda_request(string $serviceType, array $data): array
 }
 
 /** Resolve a beneficiary (NAME_ENQUIRY): returns the account name. */
-function kuda_resolve_account(string $accountNumber, string $bankCode): string
+function kuda_resolve_account(string $accountNumber, string $bankCode, string $mockName = ''): string
 {
-    if (kuda_mode() !== 'live') {
-        return 'DEMO ACCOUNT ' . substr($accountNumber, -4);
+    if (kuda_mode() !== 'live') {   // test mode: the account belongs to the person adding it
+        return $mockName !== '' ? strtoupper($mockName) : 'DEMO ACCOUNT ' . substr($accountNumber, -4);
     }
     $d = kuda_request('NAME_ENQUIRY', ['beneficiaryAccountNumber' => $accountNumber, 'beneficiaryBankCode' => $bankCode, 'isRequestFromVirtualAccount' => false]);
     return (string) ($d['beneficiaryName'] ?? '');

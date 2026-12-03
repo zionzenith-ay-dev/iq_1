@@ -287,10 +287,15 @@ function etutor_offer_save(array $user, array $input): array
         return ['ok' => false, 'errors' => ['title' => t('etutor.err_offer')]];
     }
     [$clean, $errors] = validate($input, ['title' => 'required|min:3|max:120', 'subject' => 'required|min:2|max:60', 'description' => 'max:1000']);
-    $level = (string) ($input['level_code'] ?? '');
-    if (!in_array($level, ETUTOR_LEVELS, true)) {
-        $errors['level_code'] = t('etutor.err_level');
+    $band = (string) ($input['price_band'] ?? '');
+    if (!isset(ETUTOR_BANDS[$band])) {
+        $errors['price_band'] = t('etutor.err_level');
     }
+    $kind = (string) ($input['class_kind'] ?? 'cohort');
+    if (!in_array($kind, ETUTOR_KINDS, true)) {
+        $errors['class_kind'] = t('etutor.err_kind');
+    }
+    $level = ETUTOR_BANDS[$band] ?? 'elementary';
     $lessons = (int) ($input['lessons_per_month'] ?? 0);
     if ($lessons < 1 || $lessons > ETUTOR_MAX_LESSONS_PER_MONTH) {
         $errors['lessons_per_month'] = t('etutor.err_lessons', ['max' => ETUTOR_MAX_LESSONS_PER_MONTH]);
@@ -299,15 +304,15 @@ function etutor_offer_save(array $user, array $input): array
     if (!in_array($minutes, TUTORING_MINUTES, true)) {
         $errors['lesson_minutes'] = t('etutor.err_minutes');
     }
-    $price = (int) round(((float) str_replace(',', '', (string) ($input['monthly_price'] ?? '0'))) * 100);
-    $min = (int) config('payments.etutor_price_min_minor');
-    $max = (int) config('payments.etutor_price_max_minor');
-    if ($price < $min || $price > $max) {
-        $errors['monthly_price'] = t('etutor.err_price', ['min' => format_money($min), 'max' => format_money($max)]);
+    // IQSkool sets the price (en_etutor_prices); a cohort is capped by the educator's tier, a private class takes one.
+    [$price] = isset(ETUTOR_BANDS[$band]) && in_array($kind, ETUTOR_KINDS, true) ? etutor_band_price($band, $kind) : [0, 0];
+    $cap = etutor_class_cap($user['id'], $kind);
+    $seats = $kind === 'cohort' ? (int) ($input['max_students'] ?? 0) : 1;
+    if ($seats < 1 || $seats > $cap) {
+        $errors['max_students'] = t('etutor.err_seats', ['max' => $cap]);
     }
-    $seats = (int) ($input['max_students'] ?? 0);
-    if ($seats < 1 || $seats > ETUTOR_MAX_STUDENTS) {
-        $errors['max_students'] = t('etutor.err_seats', ['max' => ETUTOR_MAX_STUDENTS]);
+    if (!isset($errors['price_band']) && $price <= 0) {
+        $errors['price_band'] = t('etutor.err_no_price');
     }
     $room = trim((string) ($input['room_url'] ?? ''));
     if ($room !== '' && (!filter_var($room, FILTER_VALIDATE_URL) || !str_starts_with($room, 'https://') || mb_strlen($room) > 255)) {
@@ -325,14 +330,14 @@ function etutor_offer_save(array $user, array $input): array
         'close' => 'closed',
         default => $existing['status'] ?? 'draft',
     };
-    $row = [$clean['title'], $clean['subject'], $level, ($clean['description'] ?? '') ?: null, $lessons, $minutes, $price, $seats, $room ?: null, $status];
+    $row = [$clean['title'], $clean['subject'], $level, $kind, $band, ($clean['description'] ?? '') ?: null, $lessons, $minutes, $price, $seats, $room ?: null, $status];
     if ($existing === null) {
         $id = uuid7();
-        db_exec('INSERT INTO en_etutor_offers (title, subject, level_code, description, lessons_per_month, lesson_minutes, monthly_price_minor, max_students, room_url, status, id, educator_user_id)
-                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [...$row, $id, $user['id']]);
+        db_exec('INSERT INTO en_etutor_offers (title, subject, level_code, class_kind, price_band, description, lessons_per_month, lesson_minutes, monthly_price_minor, max_students, room_url, status, id, educator_user_id)
+                 VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)', [...$row, $id, $user['id']]);
     } else {
         // Paid places keep the price and lessons they bought (copied onto each subscription).
-        db_exec('UPDATE en_etutor_offers SET title = ?, subject = ?, level_code = ?, description = ?, lessons_per_month = ?, lesson_minutes = ?, monthly_price_minor = ?, max_students = ?, room_url = ?, status = ?
+        db_exec('UPDATE en_etutor_offers SET title = ?, subject = ?, level_code = ?, class_kind = ?, price_band = ?, description = ?, lessons_per_month = ?, lesson_minutes = ?, monthly_price_minor = ?, max_students = ?, room_url = ?, status = ?
                  WHERE id = ? AND educator_user_id = ?', [...$row, $id, $user['id']]);
     }
     audit('etutor.offer_saved', 'user', $user['id'], 'etutor_offer', $id, ['status' => $status]);
@@ -371,7 +376,8 @@ function etutor_subscribe(array $user, string $offerId, string $learnerId, int $
     if (!in_array($rel, ['self', 'guardian'], true)) {
         return ['ok' => false, 'error' => t('billing.not_your_child')];
     }
-    if (db_one("SELECT 1 AS x FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ? AND status = 'active'", [$offer['educator_user_id'], $learnerId]) === null) {
+    $joined = db_one("SELECT 1 AS x FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ? AND status = 'active'", [$offer['educator_user_id'], $learnerId]) !== null;
+    if (!$joined && $offer['price_band'] === null) {   // classes outside the IQSkool catalogue: through the educator's link only
         return ['ok' => false, 'error' => t('etutor.join_first')];
     }
     if (db_one("SELECT 1 AS x FROM en_etutor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status = 'active'", [$offerId, $learnerId]) !== null) {
@@ -386,17 +392,34 @@ function etutor_subscribe(array $user, string $offerId, string $learnerId, int $
     if ($pending === null && etutor_places_taken($offerId) >= (int) $offer['max_students']) {
         return ['ok' => false, 'error' => t('etutor.class_full')];
     }
-    $total = (int) $offer['monthly_price_minor'] * $months;
+    if (!$joined) {   // IQSkool places the learner in this class: they are an assigned student of the educator
+        db_exec("INSERT INTO en_etutor_students (educator_user_id, learner_id, link_id, joined_by_user_id) VALUES (?, ?, NULL, ?) ON DUPLICATE KEY UPDATE status = 'active'",
+            [$offer['educator_user_id'], $learnerId, $user['id']]);
+    }
+    // Priced classes: the IQSkool price now (+ the special-needs charge) and the educator's share by tier and origin,
+    // fixed for this place. Older classes keep their own price and the flat platform fee.
+    $special = 0;
+    $monthly = (int) $offer['monthly_price_minor'];
+    $terms = [null, null, null, null, 0];
+    $fee = (int) config('payments.etutor_fee_bps');
+    if ($offer['price_band'] !== null) {
+        [$monthly, $special] = etutor_band_price($offer['price_band'], $offer['class_kind']);
+        $terms = etutor_share_terms($offer['educator_user_id'], $learnerId, $payer);
+        $fee = 10000 - (int) $terms[2];
+    }
+    $total = $monthly * $months;
     $org = db_one('SELECT org_id FROM prf_learner_profiles WHERE id = ?', [$learnerId])['org_id'] ?? null;
-    if ($pending !== null) {   // asking again updates the term and price of the waiting place
-        db_exec('UPDATE en_etutor_subscriptions SET months = ?, lessons_per_month = ?, monthly_price_minor = ?, total_minor = ?, payer_user_id = ? WHERE id = ?',
-            [$months, $offer['lessons_per_month'], $offer['monthly_price_minor'], $total, $payer, $pending['id']]);
+    if ($pending !== null) {   // asking again updates the term, price and terms of the waiting place
+        db_exec('UPDATE en_etutor_subscriptions SET months = ?, lessons_per_month = ?, monthly_price_minor = ?, total_minor = ?, payer_user_id = ?, platform_fee_bps = ?,
+                 origin = ?, tutor_tier = ?, teacher_share_bps = ?, referrer_user_id = ?, referrer_bps = ?, special_minor = ? WHERE id = ?',
+            [$months, $offer['lessons_per_month'], $monthly, $total, $payer, $fee, ...$terms, $special, $pending['id']]);
         return ['ok' => true, 'id' => $pending['id']];
     }
     $id = uuid7();
-    db_exec('INSERT INTO en_etutor_subscriptions (id, offer_id, educator_user_id, learner_id, payer_user_id, org_id, months, lessons_per_month, monthly_price_minor, total_minor, platform_fee_bps)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-        [$id, $offerId, $offer['educator_user_id'], $learnerId, $payer, $org, $months, $offer['lessons_per_month'], $offer['monthly_price_minor'], $total, (int) config('payments.etutor_fee_bps')]);
+    db_exec('INSERT INTO en_etutor_subscriptions (id, offer_id, educator_user_id, learner_id, payer_user_id, org_id, months, lessons_per_month, monthly_price_minor, total_minor, platform_fee_bps,
+             origin, tutor_tier, teacher_share_bps, referrer_user_id, referrer_bps, special_minor)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $offerId, $offer['educator_user_id'], $learnerId, $payer, $org, $months, $offer['lessons_per_month'], $monthly, $total, $fee, ...$terms, $special]);
     audit('etutor.place_requested', 'user', $user['id'], 'etutor_subscription', $id, ['offer' => $offerId, 'months' => $months], $org);
     if ($payer !== $user['id']) {
         notify_in_app('user', $payer, 'tutoring', t('etutor.n_pay_title'), t('etutor.n_pay_body', ['name' => billing_learner_name($learnerId), 'class' => $offer['title']]), '/parent/etutoring');
@@ -717,33 +740,21 @@ function etutor_lessons_for_learner(string $learnerId, string $period): array
 /* --- money: referral shares and monthly payouts -------------------------------------------------------------------- */
 
 /**
- * The educator's referral share of a paid plan line, when the payer came through the educator's link within the
- * referral window. Books a pending payout and returns the share (0 when there is none).
+ * The registering educator's share of a paid plan line (their tier's register plan rate, on the learner's first paid
+ * months only; docs/etutor-payouts.md §5). Books a pending payout and returns the share (0 when there is none).
  */
 function etutor_referral_share(array $invoice, array $line): int
 {
-    $amount = (int) $line['amount_minor'];
-    $bps = (int) config('payments.etutor_referral_bps', 0);
-    if ($amount <= 0 || $bps <= 0) {
-        return 0;
-    }
-    $ref = db_one('SELECT educator_user_id FROM en_etutor_referrals WHERE user_id = ? AND created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL ? DAY)',
-        [$invoice['buyer_user_id'], (int) config('payments.etutor_referral_days', 365)]);
-    if ($ref === null || $ref['educator_user_id'] === $invoice['buyer_user_id']) {
-        return 0;
-    }
-    $share = intdiv($amount * $bps, 10000);
-    $n = db_exec("INSERT IGNORE INTO en_payouts (id, tutor_user_id, source_type, source_id, period, amount_minor, status) VALUES (?, ?, 'referral', ?, ?, ?, 'pending')",
-        [uuid7(), $ref['educator_user_id'], $line['id'], etutor_period(), $share]);
-    return $n > 0 ? $share : 0;
+    return etutor_plan_register_share($invoice, $line);   // tier register rate, first paid months only (etutor_pay_functions.php)
 }
 
 /**
  * Monthly payouts for direct eTutoring (run on the 1st for the month before; safe to re-run). For every place whose
  * term covers the month, the educator earns their monthly share × lessons delivered ÷ lessons promised (at most the
- * full share). Lessons not delivered are owed back to the family (billing.refund_due, for finance). Places past their
+ * full share; the share is the place's teacher_share_bps by tier and origin, docs/etutor-payouts.md). A registering
+ * educator earns their add-on share for the first months, and every fifth month may add a bonus (etutor_bonus_run()). Lessons not delivered are owed back to the family (billing.refund_due, for finance). Places past their
  * end date are marked ended.
- * @return array{places:int, paid_minor:int, owed_back_minor:int}
+ * @return array{places:int, paid_minor:int, owed_back_minor:int, registered_minor:int, bonuses:int, bonus_minor:int}
  */
 function etutor_run_payouts(string $period): array
 {
@@ -753,6 +764,7 @@ function etutor_run_payouts(string $period): array
     $places = 0;
     $paid = 0;
     $owed = 0;
+    $registered = 0;
     $delivered = [];
     foreach (db_all("SELECT * FROM en_etutor_subscriptions WHERE status IN ('active','ended') AND starts_on < ? AND ends_on > ?", [$monthEnd, $monthStart]) as $s) {
         $delivered[$s['offer_id']] ??= etutor_lessons_delivered($s['offer_id'], $period);
@@ -769,7 +781,10 @@ function etutor_run_payouts(string $period): array
             $entry = $done > 0 ? escrow_release('etutoring', $s['id'], 'period', $period, $done, 0) : null;
             if ($entry !== null) {
                 db_tx(fn () => escrow_settle(db_one('SELECT * FROM bil_escrow_entries WHERE id = ?', [$entry]), ['etutoring', $s['id'], $period]));
-                $earned = (int) db_one('SELECT tutor_minor FROM bil_escrow_entries WHERE id = ?', [$entry])['tutor_minor'];
+                $row = db_one('SELECT tutor_minor, gross_minor FROM bil_escrow_entries WHERE id = ?', [$entry]);
+                $earned = (int) $row['tutor_minor'];
+                // The educator whose link registered the family (if another) earns their add-on share in the first months.
+                $registered += db_tx(fn () => etutor_addon_register_share($s, $period, (int) $row['gross_minor']));
             } else {
                 $earned = 0;
             }
@@ -797,14 +812,15 @@ function etutor_run_payouts(string $period): array
         }
     }
     db_exec("UPDATE en_etutor_subscriptions SET status = 'ended' WHERE status = 'active' AND ends_on <= ?", [etutor_today()]);
-    return ['places' => $places, 'paid_minor' => $paid, 'owed_back_minor' => $owed];
+    [$bonuses, $bonusMinor] = etutor_bonus_run($period);   // every fifth month, for well-rated educators
+    return ['places' => $places, 'paid_minor' => $paid, 'owed_back_minor' => $owed, 'registered_minor' => $registered, 'bonuses' => $bonuses, 'bonus_minor' => $bonusMinor];
 }
 
 /** An educator's eTutor earnings: totals by source and status, and the latest payouts. */
 function etutor_earnings(string $educatorId): array
 {
-    $rows = db_all("SELECT source_type, status, SUM(amount_minor) AS total FROM en_payouts WHERE tutor_user_id = ? AND source_type IN ('etutoring','referral') GROUP BY source_type, status", [$educatorId]);
-    $out = ['etutoring' => 0, 'referral' => 0, 'pending' => 0, 'paid' => 0];
+    $rows = db_all("SELECT source_type, status, SUM(amount_minor) AS total FROM en_payouts WHERE tutor_user_id = ? AND source_type IN ('etutoring','referral','bonus') GROUP BY source_type, status", [$educatorId]);
+    $out = ['etutoring' => 0, 'referral' => 0, 'bonus' => 0, 'pending' => 0, 'paid' => 0];
     foreach ($rows as $r) {
         $out[$r['source_type']] += (int) $r['total'];
         $out[$r['status'] === 'paid' ? 'paid' : 'pending'] += (int) $r['total'];

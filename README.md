@@ -115,6 +115,7 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 | [a0_dev.md](docs/a0_dev.md) | Dev timeline: every step, page, migration and check |
 | [local-setup.md](docs/local-setup.md) | Run and test IQSkool locally |
 | [demo-accounts.md](docs/demo-accounts.md) | Demo sign-in: role buttons, every demo account and child, demo payments, walkthroughs |
+| [etutor-payouts.md](docs/etutor-payouts.md) | eTutoring add-on prices, educator shares by tier and origin, the bonus, KYC, with worked examples |
 | [paystack-integration.md](docs/paystack-integration.md) | Paystack end to end: payments, webhooks, refunds, disputes, transfers, tutoring escrow and payout options (Kuda) |
 | [build-guide.md](docs/build-guide.md) | Conventions and how to add pages, handlers, migrations, modules |
 | [CLIENT_REQUIREMENTS.md](docs/CLIENT_REQUIREMENTS.md) | Requirements, KPIs, pricing, risks, open decisions |

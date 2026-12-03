@@ -41,7 +41,13 @@ $canJoin = !empty($heading) || ($profileRow !== null && learner_age($profileRow)
         <?php if (!empty($canPay)): ?><a class="btn btn--primary btn--sm" href="/checkout?type=etutoring&amp;booking=<?= e($s['id']) ?>"><?= e(t('etutor.pay')) ?><span class="visually-hidden"> — <?= e($s['title']) ?></span></a>
           <form class="form form--inline" method="post" action="/handlers/etutor-subscribe"><?= csrf_field() ?><input type="hidden" name="action" value="cancel"><input type="hidden" name="id" value="<?= e($s['id']) ?>">
             <button class="btn btn--ghost btn--sm" type="submit"><?= e(t('etutor.cancel_place')) ?><span class="visually-hidden"> — <?= e($s['title']) ?></span></button></form>
-        <?php else: ?><small class="muted"><?= e(t('etutor.waiting_parent')) ?></small><?php endif; ?></span><?php endif; ?></li>
+        <?php else: ?><small class="muted"><?= e(t('etutor.waiting_parent')) ?></small><?php endif; ?></span><?php endif; ?>
+      <?php if ($s['status'] === 'active' && !empty($heading)): $rated = etutor_rated_this_month($s['id']); ?>
+        <?php if ($rated !== null): ?><small class="muted"><?= e(t('etutor.you_rated', ['n' => $rated])) ?></small>
+        <?php else: $rid = 'r-' . substr(md5($s['id']), 0, 8); ?><form class="form form--inline" method="post" action="/handlers/etutor-rate"><?= csrf_field() ?><input type="hidden" name="id" value="<?= e($s['id']) ?>">
+          <div class="field"><label for="<?= e($rid) ?>"><?= e(t('etutor.rate_month')) ?><span class="visually-hidden"> — <?= e($s['title']) ?></span></label><select id="<?= e($rid) ?>" name="rating"><?php for ($i = 5; $i >= 1; $i--): ?><option value="<?= $i ?>"><?= e(t('etutor.stars', ['n' => $i])) ?></option><?php endfor; ?></select></div>
+          <div class="form-actions"><button class="btn btn--ghost btn--sm" type="submit"><?= e(t('etutor.rate')) ?><span class="visually-hidden"> — <?= e($s['title']) ?></span></button></div></form><?php endif; ?>
+      <?php endif; ?></li>
   <?php endforeach; ?></ul><?php endif; ?>
 
   <?php if ($lessons !== []): ?><h3><?= e(t('etutor.lessons_heading')) ?></h3>

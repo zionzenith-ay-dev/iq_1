@@ -123,10 +123,10 @@ function paystack_banks(): array
 }
 
 /** Check a NUBAN account and return the name the bank holds for it (GET /bank/resolve). */
-function paystack_resolve_account(string $accountNumber, string $bankCode): string
+function paystack_resolve_account(string $accountNumber, string $bankCode, string $mockName = ''): string
 {
-    if (paystack_mode() !== 'live') {
-        return 'DEMO ACCOUNT ' . substr($accountNumber, -4);
+    if (paystack_mode() !== 'live') {   // test mode: the account belongs to the person adding it
+        return $mockName !== '' ? strtoupper($mockName) : 'DEMO ACCOUNT ' . substr($accountNumber, -4);
     }
     $d = paystack_request('GET', '/bank/resolve?account_number=' . rawurlencode($accountNumber) . '&bank_code=' . rawurlencode($bankCode));
     return (string) ($d['account_name'] ?? '');

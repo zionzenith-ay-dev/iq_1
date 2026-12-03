@@ -1843,13 +1843,14 @@ if (paystack_mode() === 'mock') {
     submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
     check('the eTutor hub and live classroom load', str_contains(get('/teach/etutor')['body'], 'Registration links') && get('/teach/etutor/classroom')['status'] === 200);
     $title33 = "BECE Maths booster $run";
-    submit('/teach/etutor', '/handlers/etutor-offer', ['title' => $title33, 'subject' => 'Mathematics', 'level_code' => 'middle-school', 'lessons_per_month' => 2,
-        'lesson_minutes' => 60, 'monthly_price' => '8000', 'max_students' => 10, 'room_url' => 'https://meet.example.org/iqs-demo', 'description' => 'Two live lessons a month.', 'action' => 'open']);
+    submit('/teach/etutor', '/handlers/etutor-offer', ['title' => $title33, 'subject' => 'Mathematics', 'price_band' => 'jr-high', 'class_kind' => 'cohort', 'lessons_per_month' => 2,
+        'lesson_minutes' => 60, 'max_students' => 10, 'room_url' => 'https://meet.example.org/iqs-demo', 'description' => 'Two live lessons a month.', 'action' => 'open']);
     $offer33 = db_one('SELECT * FROM en_etutor_offers WHERE title = ?', [$title33]);
-    check('an educator opens a direct eTutoring class', $offer33 !== null && $offer33['status'] === 'open' && (int) $offer33['monthly_price_minor'] === 800000);
+    check('an educator opens a direct eTutoring class at the IQSkool price for the band', $offer33 !== null && $offer33['status'] === 'open' && $offer33['level_code'] === 'middle-school'
+        && (int) $offer33['monthly_price_minor'] === etutor_band_price('jr-high', 'cohort')[0] && (int) $offer33['monthly_price_minor'] === 1500000);
     $r = submit('/teach/etutor', '/handlers/etutor-offer', ['title' => 'X', 'subject' => 'Maths', 'level_code' => 'middle-school', 'lessons_per_month' => 40, 'lesson_minutes' => 7, 'monthly_price' => '1', 'max_students' => 0, 'action' => 'open']);
-    $noCourse = etutor_offer_save($etParentProbe = auth_find_user_by_email('parent@demo.iqskool.com'), ['title' => 'Probe class', 'subject' => 'Maths', 'level_code' => 'middle-school',
-        'lessons_per_month' => 4, 'lesson_minutes' => 60, 'monthly_price' => '5000', 'max_students' => 5, 'action' => 'open']);
+    $noCourse = etutor_offer_save($etParentProbe = auth_find_user_by_email('parent@demo.iqskool.com'), ['title' => 'Probe class', 'subject' => 'Maths', 'price_band' => 'jr-high',
+        'lessons_per_month' => 4, 'lesson_minutes' => 60, 'max_students' => 5, 'action' => 'open']);
     check('a class can’t open before the educator completes Safeguarding Essentials', !$noCourse['ok'] && ($noCourse['errors']['title'] ?? '') === t('etutor.err_safeguarding'));
     check('a class with bad settings is refused with field errors', str_contains(get(local((string) $r['location']))['body'], 'Choose 1 to 20 lessons a month'));
     submit('/teach/etutor', '/handlers/etutor-link', ['action' => 'create', 'label' => "Class link $run", 'offer_id' => $offer33['id']]);
@@ -1879,11 +1880,13 @@ if (paystack_mode() === 'mock') {
     $r = submit('/etutor/join?code=' . $classLink['code'], '/handlers/etutor-join', ['code' => $classLink['code'], 'learner' => $ada33, 'months' => 3]);
     $sub33 = db_one("SELECT * FROM en_etutor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status = 'pending_payment'", [$offer33['id'], $ada33]);
     check('joining through a class link opens the class checkout', $sub33 !== null && str_contains((string) $r['location'], '/checkout?type=etutoring&booking=' . $sub33['id'])
-        && (int) $sub33['total_minor'] === 2400000);
+        && (int) $sub33['total_minor'] === 4500000);
+    check('a learner who joined through the teaching educator’s link is their own student (Tier 3: 40%)', $sub33['origin'] === 'own' && $sub33['tutor_tier'] === 'tier3'
+        && (int) $sub33['teacher_share_bps'] === 4000 && (int) $sub33['platform_fee_bps'] === 6000 && $sub33['referrer_user_id'] === null);
     check('the child is now one of the educator’s students', db_one('SELECT status FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ?', [$teacher33['id'], $ada33])['status'] === 'active'
         && authz_relation($teacher33, $ada33) === 'tutor');
     $co = get('/checkout?type=etutoring&booking=' . $sub33['id'])['body'];
-    check('checkout shows the class for 3 months', str_contains($co, e($title33)) && str_contains($co, '₦24,000'));
+    check('checkout shows the class for 3 months', str_contains($co, e($title33)) && str_contains($co, '₦45,000'));
     $r = submit('/checkout?type=etutoring&booking=' . $sub33['id'], '/handlers/checkout-create', ['type' => 'etutoring', 'booking' => $sub33['id']]);
     pay_redirect($r['location']);
     $sub33 = db_one('SELECT * FROM en_etutor_subscriptions WHERE id = ?', [$sub33['id']]);
@@ -1939,9 +1942,9 @@ if (paystack_mode() === 'mock') {
     $pay33 = db_one("SELECT amount_minor FROM en_payouts WHERE source_type = 'etutoring' AND source_id = ? AND period = ?", [$sub33['id'], $p33]);
     $delivered33 = etutor_lessons_delivered($offer33['id'], $p33);
     $esc33 = escrow_hold_for('etutoring', $sub33['id']);
-    check('the eTutor place is held in escrow (lessons per month × months)', $esc33 !== null && (int) $esc33['units_total'] === 6 && (int) $esc33['total_minor'] === 2400000);
+    check('the eTutor place is held in escrow (lessons per month × months)', $esc33 !== null && (int) $esc33['units_total'] === 6 && (int) $esc33['total_minor'] === 4500000 && (int) $esc33['fee_bps'] === 6000);
     check('the monthly payout pays for lessons delivered, released from escrow', $delivered33 === 0 ? $pay33 === null
-        : ($pay33 !== null && (int) $pay33['amount_minor'] === escrow_split(2400000, 6, 1500, 0, min(2, $delivered33))[1]), "delivered $delivered33");
+        : ($pay33 !== null && (int) $pay33['amount_minor'] === escrow_split(4500000, 6, 6000, 0, min(2, $delivered33))[1]), "delivered $delivered33");
     check('lessons not delivered this month go back to the family', $delivered33 >= 2
         || db_one("SELECT 1 AS x FROM bil_escrow_entries WHERE hold_id = ? AND kind = 'refund' AND ref_type = 'period' AND ref_id = ?", [$esc33['id'] ?? '', $p33]) !== null);
     check('payouts are safe to re-run', etutor_run_payouts($p33)['places'] === 0 && $run33['places'] >= 1);
@@ -1949,13 +1952,17 @@ if (paystack_mode() === 'mock') {
     // Referral: a plan bought by a family that came through the educator's link earns the educator a share.
     fresh_session();
     submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    db_exec('DELETE FROM en_etutor_referral_credits WHERE user_id = ?', [$parent33['id']]);   // test only: Ada's first paid months again
     $r = submit("/checkout?type=plan&code=plan.pro&months=3&learner[]=$ada33", '/handlers/checkout-create', ['type' => 'plan', 'code' => 'plan.pro', 'months' => 3, 'learner' => [$ada33]]);
     pay_redirect($r['location']);
     $inv33 = db_one("SELECT l.id, l.amount_minor FROM bil_invoice_lines l JOIN bil_invoices i ON i.id = l.invoice_id WHERE i.buyer_user_id = ? AND l.item_type = 'plan' AND i.status = 'paid' ORDER BY i.created_at DESC LIMIT 1", [$parent33['id']]);
     $ref33 = db_one("SELECT amount_minor, tutor_user_id FROM en_payouts WHERE source_type = 'referral' AND source_id = ?", [$inv33['id'] ?? '']);
     $refBy = db_one('SELECT educator_user_id FROM en_etutor_referrals WHERE user_id = ?', [$parent33['id']])['educator_user_id'] ?? null;
-    check('a plan bought through an educator’s link earns them a referral share', $ref33 !== null && $ref33['tutor_user_id'] === $refBy
-        && (int) $ref33['amount_minor'] === intdiv((int) $inv33['amount_minor'] * (int) config('payments.etutor_referral_bps'), 10000));
+    $regBps33 = (int) etutor_rate(etutor_tier((string) $refBy))['register_plan_bps'];
+    check('a plan bought through an educator’s link earns the register share for the first 2 of its 3 months', $ref33 !== null && $ref33['tutor_user_id'] === $refBy
+        && (int) $ref33['amount_minor'] === intdiv((int) $inv33['amount_minor'] * 2 * $regBps33, 3 * 10000));
+    check('after the first 2 paid months a plan earns no register share', etutor_plan_register_share(['buyer_user_id' => $parent33['id']],
+        ['id' => uuid7(), 'amount_minor' => 1000000, 'term_months' => 1, 'learner_id' => $ada33]) === 0);
     check('the family can leave the educator', (function () use ($ada33, $teacher33): bool {
         submit('/parent/etutoring', '/handlers/etutor-student', ['learner' => $ada33, 'educator' => $teacher33['id']]);
         return db_one('SELECT status FROM en_etutor_students WHERE educator_user_id = ? AND learner_id = ?', [$teacher33['id'], $ada33])['status'] === 'removed'
@@ -2310,6 +2317,37 @@ if ($localSite) {
     check('finance approves pending payouts', db_one('SELECT status FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['status'] === 'approved');
     submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
     check('the approver cannot send the same payouts (two-person rule)', db_one('SELECT status FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['status'] === 'approved');
+
+    // KYC: nobody is paid before their identity is verified and their bank account name matches.
+    db_exec('DELETE FROM en_payout_kyc WHERE user_id = ?', [$tutor39['id']]);   // test only: start Amina's identity check afresh
+    staff_sign_in('admin@demo.iqskool.com');
+    submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
+    check('an educator without a verified identity check is not paid', db_one('SELECT status FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['status'] === 'approved'
+        && kyc_payable($tutor39['id'])[1] === 'kyc_missing' && str_contains(get('/finance/kyc')['body'], 'Complete your identity check'));
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $idFile = tempnam(sys_get_temp_dir(), 'kyc');
+    file_put_contents($idFile, base64_decode('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8DwHwAFBQIAX8jx0gAAAABJRU5ErkJggg=='));
+    $r = submit('/tutor/payouts', '/handlers/kyc-submit', ['back' => '/tutor/payouts', 'legal_name' => 'Amina Tutor Bello', 'date_of_birth' => '1990-04-12', 'id_type' => 'nin', 'id_number' => '1234567']);
+    check('an identity check with a bad ID number and no document is refused', kyc_for($tutor39['id']) === null && str_contains(get(local((string) $r['location']))['body'], 'A NIN is 11 digits'));
+    submit('/tutor/payouts', '/handlers/kyc-submit', ['back' => '/tutor/payouts', 'legal_name' => 'Amina Tutor Bello', 'date_of_birth' => '1990-04-12', 'id_type' => 'nin',
+        'id_number' => '123 4567 8901', 'document' => new CURLFile($idFile, 'image/png', 'nin.png')]);
+    $k39 = kyc_for($tutor39['id']);
+    check('the educator submits their identity check; the number and the document are stored encrypted', $k39 !== null && $k39['status'] === 'pending' && $k39['id_last4'] === '8901'
+        && auth_decrypt((string) $k39['id_number_enc']) === '12345678901' && is_file(kyc_dir() . '/' . $k39['document_file'])
+        && file_get_contents(kyc_dir() . '/' . $k39['document_file']) !== file_get_contents($idFile) && str_contains(get('/tutor/payouts')['body'], 'Being checked'));
+    payout_account_save($tutor39, '058', '0123456789');   // the bank's name enquiry now returns the legal name (test mode)
+    staff_sign_in('finance@demo.iqskool.com');
+    $kq = get('/finance/kyc')['body'];
+    check('finance sees the check with the bank account name match', str_contains($kq, 'Amina Tutor Bello') && str_contains($kq, 'Name matches'));
+    $doc39 = submit('/finance/kyc', '/handlers/kyc-document', ['user' => $tutor39['id']]);
+    check('finance downloads the ID document (decrypted, audited)', $doc39['body'] === file_get_contents($idFile)
+        && db_one("SELECT 1 AS x FROM aud_audit_log WHERE action = 'kyc.document_viewed' AND target_id = ? LIMIT 1", [$tutor39['id']]) !== null);
+    submit('/finance/kyc', '/handlers/kyc-review', ['user' => $tutor39['id'], 'decision' => 'reject', 'note' => '']);
+    check('rejecting needs a reason', kyc_for($tutor39['id'])['status'] === 'pending');
+    submit('/finance/kyc', '/handlers/kyc-review', ['user' => $tutor39['id'], 'decision' => 'verify', 'note' => 'NIN photo matches.']);
+    check('finance verifies the educator, who can now be paid', kyc_for($tutor39['id'])['status'] === 'verified' && kyc_payable($tutor39['id'])[0]);
+    @unlink($idFile);
     staff_sign_in('admin@demo.iqskool.com');
     submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
     $po39 = db_one('SELECT * FROM en_payouts WHERE id = ?', [$e39b['payout_id']]);
@@ -2319,6 +2357,91 @@ if ($localSite) {
     check('admins approve and suspend mentors', str_contains(get('/admin/mentors')['body'], 'Amina Tutor'));
     submit('/admin/mentors', '/handlers/mentoring-review', ['user' => $tutor39['id'], 'decision' => 'suspend', 'note' => '']);
     check('suspending needs a note', mentoring_mentor($tutor39['id'])['status'] === 'approved');
+}
+
+// 40. The eTutoring add-on: IQSkool prices by level band, educator shares by tier and origin (own or assigned), the
+// registering educator's share for the first months, monthly parent ratings (step 4.x, docs/etutor-payouts.md)
+if ($localSite && paystack_mode() === 'mock') {
+    echo "eTutor pricing, shares and ratings\n";
+    $tutor40 = auth_find_user_by_email('tutor@demo.iqskool.com');
+    $teacher40 = auth_find_user_by_email('teacher@demo.iqskool.com');
+    $parent40 = auth_find_user_by_email('parent@demo.iqskool.com');
+    $ada40 = db_one("SELECT id FROM prf_learner_profiles WHERE display_name = 'Ada' AND user_id IS NULL")['id'];
+
+    // Admins edit prices and shares; new places use them.
+    staff_sign_in('admin@demo.iqskool.com');
+    $pp40 = get('/admin/etutor-pricing')['body'];
+    check('admins see the add-on prices and the shares by tier', str_contains($pp40, 'A-Level class') && str_contains($pp40, 'name="rate[tier1][own_bps]"') && str_contains($pp40, 'value="50"'));
+    $prices40 = array_map(fn ($p) => (int) $p['monthly_price_minor'] / 100, etutor_prices(true));
+    $rates40 = array_map(fn ($r) => ['max_students' => $r['max_students'], 'own_bps' => $r['own_bps'] / 100, 'assigned_bps' => $r['assigned_bps'] / 100,
+        'register_plan_bps' => $r['register_plan_bps'] / 100, 'register_addon_bps' => $r['register_addon_bps'] / 100, 'register_months' => $r['register_months']], etutor_rates(true));
+    submit('/admin/etutor-pricing', '/handlers/etutor-pricing', ['price' => ['a-level' => 21000] + $prices40, 'rate' => $rates40]);
+    check('an admin changes a price', (int) etutor_prices(true)['a-level']['monthly_price_minor'] === 2100000);
+    submit('/admin/etutor-pricing', '/handlers/etutor-pricing', ['price' => $prices40, 'rate' => ['tier1' => ['own_bps' => 95] + $rates40['tier1']] + $rates40]);
+    check('a share above the limit is refused', (int) etutor_rates(true)['tier1']['own_bps'] === 5000 && (int) etutor_prices(true)['a-level']['monthly_price_minor'] === 2100000);
+    submit('/admin/etutor-pricing', '/handlers/etutor-pricing', ['price' => $prices40, 'rate' => $rates40]);
+    check('the default price list is back', (int) etutor_prices(true)['a-level']['monthly_price_minor'] === 2000000 && (int) etutor_prices()['jr-elem']['monthly_price_minor'] === 1000000);
+
+    // Tier caps and class kinds.
+    $cap40 = etutor_offer_save($teacher40, ['title' => "Too big $run", 'subject' => 'Maths', 'price_band' => 'jr-high', 'class_kind' => 'cohort', 'lessons_per_month' => 4, 'lesson_minutes' => 60, 'max_students' => 15]);
+    check('a Tier 3 educator’s cohort takes at most 14 students', !$cap40['ok'] && ($cap40['errors']['max_students'] ?? '') === t('etutor.err_seats', ['max' => 14]));
+    $priv40 = etutor_offer_save($teacher40, ['title' => "Private physics $run", 'subject' => 'Physics', 'price_band' => 'sr-high', 'class_kind' => 'private', 'lessons_per_month' => 4, 'lesson_minutes' => 60, 'max_students' => 10]);
+    $spec40 = etutor_offer_save($teacher40, ['title' => "Special reading $run", 'subject' => 'English', 'price_band' => 'jr-elem', 'class_kind' => 'special', 'lessons_per_month' => 4, 'lesson_minutes' => 45, 'max_students' => 3]);
+    $po40 = etutor_offer($priv40['id'] ?? '');
+    $so40 = etutor_offer($spec40['id'] ?? '');
+    check('a private class takes one student at the private price (high school ₦60,000)', $po40 !== null && (int) $po40['max_students'] === 1 && (int) $po40['monthly_price_minor'] === 6000000);
+    check('a special-needs class adds ₦20,000 to the private price (elementary ₦40,000)', $so40 !== null && (int) $so40['max_students'] === 1 && (int) $so40['monthly_price_minor'] === 6000000);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'teacher@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    $hub40 = get('/teach/etutor')['body'];
+    check('the hub shows the educator’s tier and what they earn per band', str_contains($hub40, 'Tier 3') && str_contains($hub40, '₦6,000') && str_contains($hub40, '₦4,500') && str_contains($hub40, 'Identity check (KYC)'));
+    db_exec('DELETE FROM en_etutor_offers WHERE id IN (?, ?)', [$priv40['id'] ?? '', $spec40['id'] ?? '']);   // test only: tidy the drafts
+
+    // A Tier 1 educator's class in the IQSkool catalogue; the family's registering educator is someone else.
+    $title40 = "Phonics club $run";
+    $o40 = etutor_offer_save($tutor40, ['title' => $title40, 'subject' => 'English', 'price_band' => 'jr-elem', 'class_kind' => 'cohort', 'lessons_per_month' => 1, 'lesson_minutes' => 45, 'max_students' => 20, 'action' => 'open']);
+    check('a Tier 1 educator’s cohort takes up to 20 students', $o40['ok'] && (int) etutor_offer($o40['id'])['max_students'] === 20);
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('families find the class in the IQSkool catalogue by level band', str_contains(get('/parent/etutoring?band=jr-elem#find')['body'], e($title40)));
+    $r = submit('/parent/etutoring?band=jr-elem', '/handlers/etutor-subscribe', ['action' => 'subscribe', 'offer' => $o40['id'], 'learner' => $ada40, 'months' => 1]);
+    $sub40 = db_one('SELECT * FROM en_etutor_subscriptions WHERE offer_id = ? AND learner_id = ?', [$o40['id'], $ada40]);
+    $registrar40 = etutor_registrar($parent40['id']);
+    check('a learner IQSkool places in a class is an assigned student (Tier 1: 40%)', $sub40 !== null && $sub40['origin'] === 'assigned' && $sub40['tutor_tier'] === 'tier1'
+        && (int) $sub40['teacher_share_bps'] === 4000 && (int) $sub40['platform_fee_bps'] === 6000 && (int) $sub40['total_minor'] === 1000000
+        && str_contains((string) $r['location'], '/checkout?type=etutoring'));
+    check('the educator whose link registered the family is recorded with their add-on share', $registrar40 !== null && $registrar40 !== $tutor40['id']
+        && $sub40['referrer_user_id'] === $registrar40 && (int) $sub40['referrer_bps'] === (int) etutor_rate(etutor_tier($registrar40))['register_addon_bps']);
+    $r = submit('/checkout?type=etutoring&booking=' . $sub40['id'], '/handlers/checkout-create', ['type' => 'etutoring', 'booking' => $sub40['id']]);
+    pay_redirect($r['location']);
+    $h40 = escrow_hold_for('etutoring', $sub40['id']);
+    check('the place is held in escrow with IQSkool’s part as the fee', $h40 !== null && (int) $h40['fee_bps'] === 6000 && (int) $h40['units_total'] === 1);
+
+    // The month: one lesson delivered, the monthly run pays the teacher and the registering educator (first months only).
+    $p40 = etutor_period();
+    [$from40] = etutor_period_range($p40);
+    db_exec("INSERT INTO en_etutor_lessons (id, offer_id, educator_user_id, starts_at, minutes, topic, status) VALUES (?, ?, ?, DATE_ADD(?, INTERVAL 2 HOUR), 45, 'Letter sounds', 'completed')",
+        [uuid7(), $o40['id'], $tutor40['id'], $from40]);   // test only: a lesson taught this month
+    db_exec("DELETE FROM en_etutor_referral_credits WHERE user_id = ? AND product = 'addon'", [$parent40['id']]);   // test only: Ada's first add-on months again
+    etutor_run_payouts($p40);
+    $teach40 = db_one("SELECT amount_minor FROM en_payouts WHERE source_type = 'etutoring' AND source_id = ? AND period = ?", [$sub40['id'], $p40]);
+    $reg40 = db_one("SELECT id, amount_minor, tutor_user_id FROM en_payouts WHERE source_type = 'referral' AND source_id = ? AND period = ?", [$sub40['id'], $p40]);
+    check('the teaching educator is paid their share of the delivered month (₦4,000 of ₦10,000)', $teach40 !== null && (int) $teach40['amount_minor'] === 400000);
+    check('the registering educator is paid their add-on share from IQSkool’s part (Tier 3: 10%)', $reg40 !== null && $reg40['tutor_user_id'] === $registrar40
+        && (int) $reg40['amount_minor'] === intdiv(1000000 * (int) $sub40['referrer_bps'], 10000)
+        && db_one("SELECT 1 AS x FROM bil_ledger_entries WHERE source_type = 'payout' AND source_id = ? AND account = 'payable:tutors'", [$reg40['id']]) !== null);
+    check('the register share stops after the first 2 months', etutor_addon_register_share($sub40, '2099-01', 1000000) > 0 && etutor_addon_register_share($sub40, '2099-02', 1000000) === 0);
+    $probe40 = db_one("SELECT id FROM en_payouts WHERE source_type = 'referral' AND source_id = ? AND period = '2099-01'", [$sub40['id']])['id'] ?? '';
+    db_exec("DELETE FROM bil_ledger_entries WHERE source_type = 'payout' AND source_id = ?", [$probe40]);   // test only: tidy the probe
+    db_exec('DELETE FROM en_payouts WHERE id = ?', [$probe40]);
+
+    // Parents rate the month; the rating counts towards the bonus.
+    submit('/parent/etutoring', '/handlers/etutor-rate', ['id' => $sub40['id'], 'rating' => 5]);
+    submit('/parent/etutoring', '/handlers/etutor-rate', ['id' => $sub40['id'], 'rating' => 1]);
+    check('a parent rates the class once a month', etutor_rated_this_month($sub40['id']) === 5 && str_contains(get('/parent/etutoring')['body'], 'You rated this month 5 out of 5'));
+    check('the bonus is 50% of the fifth month’s payout when parents rate at least 70%', etutor_bonus_amount(5, 400000, 80.0, 3) === 200000
+        && etutor_bonus_amount(4, 400000, 100.0, 9) === 0 && etutor_bonus_amount(10, 400000, 68.0, 9) === 0);
+    db_exec("UPDATE en_etutor_offers SET status = 'closed' WHERE id = ?", [$o40['id']]);   // test only: keep the catalogue tidy for the next run
 }
 
 $crashes = crash_count() - $crashesBefore;

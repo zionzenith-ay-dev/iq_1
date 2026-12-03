@@ -221,7 +221,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent/consent` | parent | Consents: every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it |
 | ✅ | `/parent/devices` | parent | Parent: trusted devices for child sign-in |
 | ✅ | `/parent/escrow` | parent | Payments held: what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time |
-| ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson), and the open classes of their educators |
+| ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson, rate the month), the open classes of their educators, and IQSkool's class catalogue by level band (cohort, private and special-needs classes at IQSkool prices) |
 | ✅ | `/parent/mentoring` | parent | Mentoring: premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring |
 | ✅ | `/parent/reports` | parent | Parent reports: view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links |
 | ✅ | `/parent/tutors` | parent | Find a tutor: match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings |
@@ -240,7 +240,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/teach/classes` | teacher | Teacher classes: classes with learner counts and join codes; create a class |
 | ✅ | `/teach/collections` | teacher | Collections: named lists of resources (worksheets, lesson plans, shared resources) for a unit or a class, up to 50 each |
 | ✅ | `/teach/connect` | teacher | Communities: subject and regional groups for educators; start a thread or reply |
-| ✅ | `/teach/etutor` | teacher, tutor | The educator’s eTutor hub: registration links to share with students and families (optionally pointing to a plan or one of your classes), the students who joined through them, your direct eTutoring classes (monthly price for a set number of live lessons), and eTutor earnings |
+| ✅ | `/teach/etutor` | teacher, tutor | The educator’s eTutor hub: registration links to share with students and families (optionally pointing to a plan or one of your classes), the students who joined through them, your eTutoring classes (cohort, private or special-needs class at the IQSkool price for the level band), what you earn by tier, eTutor earnings, and getting paid (identity check and bank account) |
 | ✅ | `/teach/etutor/classroom` | teacher, tutor | The live classroom for eTutor classes: for each direct eTutoring class, the lessons it promises this month against those scheduled and delivered, a form to schedule the month's lessons (never more than the class promises), and the month's lessons to open, start and complete |
 | ✅ | `/teach/etutor/lesson` | teacher, tutor | A live eTutoring lesson: start it (learners can then join the room from IQSkool), open the room, mark attendance (present, late, absent — learners who joined from IQSkool are marked present by default), and complete it with notes and homework for the families, or cancel it with a reason |
 | ✅ | `/teach/events` | teacher | Events: upcoming webinars and meet-ups for educators; register or cancel |
@@ -282,7 +282,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/tutor` | tutor | Tutor home: marketplace eligibility (appraisal rank and required courses), tier perks, learners and earnings at a glance |
 | ✅ | `/tutor/listing` | tutor | Tutor listing: exams, subjects, monthly rate, sessions and capacity; go live when eligible |
 | ✅ | `/tutor/mentoring` | tutor | Mentoring: premium per-hour mentoring for special students, open only to platinum and gold EdNet tutors an admin has approved |
-| ✅ | `/tutor/payouts` | tutor | Tutor earnings: money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, and the bank account payouts go to |
+| ✅ | `/tutor/payouts` | tutor | Tutor earnings: money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, the identity check (KYC) and the bank account payouts go to |
 | ✅ | `/tutor/reviews` | tutor | Tutor reviews: average rating, distribution and comments from families |
 | ✅ | `/tutor/schedule` | tutor | Tutor week schedule: sessions by day, previous and next week |
 | ✅ | `/tutor/sessions` | tutor | Tutor sessions: schedule a session in an active booking; complete started sessions with notes and homework; cancel upcoming ones; recent sessions with ratings |
@@ -323,7 +323,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ◐ | `/sponsor/prizes` | sponsor | Olympiad prizes |
 | ◐ | `/sponsor/seats` | sponsor | Seats you fund and where they go |
 
-### Staff (54)
+### Staff (56)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -341,6 +341,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/data-requests` | admin | Data requests: deletions waiting with deadlines, erase or cancel; recent exports |
 | ✅ | `/admin/demo-pipeline` | admin | Demo pipeline: readiness checks for a demo, then the journey to walk |
 | ✅ | `/admin/ednet` | admin | EdNet administration: CPD course status, issued credentials (revoke), educator resources (publish or remove) |
+| ✅ | `/admin/etutor-pricing` | admin | Admin: eTutoring add-on pricing: the monthly price per learner for each class cohort band, private online classes and the special-needs charge; the educator shares by tier (class cap, own students, assigned students, registered-only students on the plan and the add-on, and for how many months); the bonus rule |
 | ✅ | `/admin/features` | admin | Feature switches: on for everyone, or early access per organisation |
 | ✅ | `/admin/mentors` | admin | Admin: mentors: review applications from platinum and gold tutors to offer premium per-hour mentoring for special students; approve (only while the tutor is still top tier), reject or suspend with a note |
 | ✅ | `/admin/orgs` | admin | Organisations: find schools, clubs and tutor organisations and verify them |
@@ -358,6 +359,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/finance/affiliates` | finance | Affiliates: partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid |
 | ✅ | `/finance/escrow` | finance, admin | Finance: tutoring escrow: money held for classes not yet delivered, releases waiting for the family's dispute window, open disputes to resolve (release to the educator or refund the family), freeze a hold, and run the release-and-close job now |
 | ✅ | `/finance/invoices` | finance | School invoices: invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error |
+| ✅ | `/finance/kyc` | finance, admin | Finance: tutor identity checks: educators waiting for verification with their legal name, ID type and last 4 digits, the bank account name and whether it matches, and the money waiting for them; download the ID document (audited), verify or reject with a reason; recently verified and rejected checks |
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
 | ✅ | `/finance/payouts` | finance, admin | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload) |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |

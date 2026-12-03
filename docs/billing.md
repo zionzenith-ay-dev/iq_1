@@ -97,7 +97,7 @@ Term revenue booked and recognised monthly over the term, **term renewal rate** 
 - **Tutor StudyMate subjects:** eligible tutors create subjects (level, optional exam, units), submit for review; authors publish or request changes. Published subjects appear for learners on plans with `tutor_subjects` (Elite, Genius, Family Plus).
 - **Royalties:** monthly (`scripts/royalties-run.php`, or Finance → Payouts): for each learner with a plan, the share of their StudyMate minutes spent in a tutor's subject × that learner's monthly plan revenue × the tutor's share (50% / 40% / 30%). Lines in `en_royalty_lines`; payouts in `en_payouts` (source `royalty`).
 - **Ledger:** tutoring payments are booked to `escrow:held`; each released session moves its value to `revenue:sales` (fee) and `payable:tutors`.
-- **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout KYC (the payout method is built: Paystack Transfers by default, §9g).
+- **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout KYC provider for automatic NIN/BVN checks (manual KYC review and the payout method are built, §9g).
 
 ## 9d. eTutor (EdNet, step 2.4)
 
@@ -108,6 +108,13 @@ Term revenue booked and recognised monthly over the term, **term renewal rate** 
   - **End of term:** places past their end date are marked ended.
 - **Limits:** prices from `payments.etutor_price_min_minor` (₦3,000) to `payments.etutor_price_max_minor` (₦200,000) a month; up to 20 lessons a month and 50 students a class.
 - **Decision needed:** D-22, covering the fee, the referral share, and whether undelivered lessons are refunded or credited.
+- **eTutoring add-on price list and tiered shares (step 4.1):** for new classes IQSkool sets the price by level band
+  (₦10,000–₦20,000 a month for a cohort, ₦40,000 or ₦60,000 for a private class, +₦20,000 for special needs). The
+  educator's share depends on their tier (Tier 1 = platinum, 2 = gold, 3 = silver) and whether the learner is their
+  own (40/45/50%) or assigned by IQSkool (30/35/40%). An educator who only registered the learner earns 7/9/11% of
+  the main plan and 10/12/14% of the add-on for the learner's first 2 paid months. There is a 50% bonus every 5th month
+  for parent ratings of 70% or more. Prices and shares are edited at Admin → **eTutor pricing**. Full rules and worked
+  examples: [etutor-payouts.md](etutor-payouts.md). Classes without a band keep the rules above.
 
 ## 9e. Tutoring escrow (step 4.x)
 
@@ -131,6 +138,7 @@ Full guide, including where the money sits and the Kuda option: [paystack-integr
 ## 9g. Paying educators (step 4.x)
 
 - **Bank details:** Tutor → **Payouts → Where we pay you**: bank + 10-digit NUBAN, checked by name enquiry; the Paystack transfer recipient is created; only the last 4 digits are shown and the number is stored encrypted.
+- **Identity check (KYC):** educators complete it once (legal name, date of birth, ID and a photo of it); finance verifies it at Finance → **Identity checks**. Payouts go only to verified educators whose bank account name matches. See [paystack-integration.md §8a](paystack-integration.md).
 - **Run:** Finance → **Payouts**: **Approve** pending payouts, then a **different** person **Sends** them — one transfer per educator through `PAYOUT_PROVIDER` (`paystack` Transfers, `kuda` Business API, or `manual` bank file). Under ₦1,000 or without bank details waits for the next run.
 - **Confirmation:** Paystack `transfer.success` / `transfer.failed` / `transfer.reversed` webhooks (or Kuda status checks, or **Mark paid** for a bank file) settle the payouts; paid payouts move `payable:tutors` → `cash:<provider>` in the ledger.
 
@@ -164,8 +172,9 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-18 | School seats, per-learner yearly invoices and PO numbers | ✅ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` · `public/school/billing.php` · `public/finance/invoices.php` |
 | BL-19 | Flutterwave as the second gateway | ✅ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
 | BL-20 | Resource Hub library grants and affiliate commissions | ✅ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` · `includes/affiliate_functions.php` |
-| BL-21 | Tutor payouts through Paystack Transfers (or Kuda, or a bank file) — built: verified bank accounts, approve and send by two people, transfer webhooks, ledger; left: tutor KYC beyond name enquiry (D-18) | ◐ | 4.1 | `includes/escrow_functions.php` · `includes/payments/paystack_functions.php` · `includes/payments/kuda_functions.php` · `public/finance/payouts.php` |
+| BL-21 | Tutor payouts through Paystack Transfers (or Kuda, or a bank file): verified bank accounts, identity check (KYC) reviewed by finance with the bank name matched to the legal name, approve and send by two people, transfer webhooks, ledger; left: automatic NIN/BVN lookup (D-18) | ✅ | 4.1 | `includes/escrow_functions.php` · `includes/kyc_functions.php` · `includes/payments/paystack_functions.php` · `includes/payments/kuda_functions.php` · `public/finance/payouts.php` · `public/finance/kyc.php` |
 | BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) — built: Stripe adapter and webhook; left: non-NGN price book | ◐ | 3.5 | `includes/payments/stripe_functions.php` · `public/webhooks/stripe.php` |
 | BL-23 | eTutor: referral share on plans bought through an educator's link; direct eTutoring classes prepaid 1, 3 or 6 months; monthly payouts for lessons delivered, shortfalls refunded from escrow (D-22) | ✅ | 2.4 | `includes/etutor_functions.php` · `scripts/etutor-payouts.php` · `public/handlers/etutor-payouts-run.php` |
 | BL-24 | Tutoring escrow: held per session, lesson or minute; released after a dispute window; disputes, freeze, refunds of undelivered classes; exact cumulative amounts | ✅ | 4.1 | `includes/escrow_functions.php` · `scripts/escrow-run.php` · `public/finance/escrow.php` · `public/parent/escrow.php` · `tests/Unit/EscrowFunctionsTest.php` |
 | BL-25 | Mentoring subscriptions for special students: approved platinum and gold mentors, per-hour premium rate, hours per month, sessions within hours bought, paid from escrow | ✅ | 4.1 | `includes/mentoring_functions.php` · `public/tutor/mentoring.php` · `public/parent/mentoring.php` · `public/admin/mentors.php` · `tests/Unit/MentoringFunctionsTest.php` |
+| BL-26 | eTutoring add-on price list by level band and class kind; tiered educator shares by origin (own, assigned, registered only for the first 2 months); 50% fifth-month bonus for parent ratings of 70%+; admin pricing page | ✅ | 4.1 | `includes/etutor_pay_functions.php` · `public/admin/etutor-pricing.php` · `public/parent/etutoring.php` · `docs/etutor-payouts.md` · `tests/Unit/EtutorPayFunctionsTest.php` |

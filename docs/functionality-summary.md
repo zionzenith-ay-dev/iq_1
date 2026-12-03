@@ -71,15 +71,15 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Exam Manager dashboard | 6 | 6 | 0 | 0 | 100% | 6 | — |
 | Safeguarding dashboard | 6 | 4 | 2 | 0 | 67% | 4 | — |
 | Support dashboard | 4 | 4 | 0 | 0 | 100% | 4 | — |
-| Finance dashboard | 7 | 7 | 0 | 0 | 100% | 7 | — |
-| Admin dashboard | 15 | 15 | 0 | 0 | 100% | 15 | — |
-| **All pages** | **245** | **229** | **16** | **0** | **93%** | **219** |  |
+| Finance dashboard | 8 | 8 | 0 | 0 | 100% | 8 | — |
+| Admin dashboard | 16 | 16 | 0 | 0 | 100% | 16 | — |
+| **All pages** | **247** | **231** | **16** | **0** | **94%** | **221** |  |
 
 ### Form handlers, API and webhooks
 
 | Kind | Total | Live | Not built | Live share |
 |---|---|---|---|---|
-| Form handlers (`/handlers/*`) | 158 | 158 | 0 | 100% |
+| Form handlers (`/handlers/*`) | 163 | 163 | 0 | 100% |
 | API endpoints (`/api/*` and staff `/admin/api/*`, step 2.6) | 159 | 7 | 152 | 4% |
 | Webhooks (`/webhooks/*`) | 6 | 6 | 0 | 100% |
 
@@ -98,8 +98,8 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 - **Exam Manager dashboard:** `/exam-manager` · `/exam-manager/blueprints` · `/exam-manager/exams` · `/exam-manager/item-bank` · `/exam-manager/mocks` · `/exam-manager/results`
 - **Safeguarding dashboard:** `/safeguarding` · `/safeguarding/consents` · `/safeguarding/incidents` · `/safeguarding/reports`
 - **Support dashboard:** `/support` · `/support/help-articles` · `/support/schools` · `/support/users`
-- **Finance dashboard:** `/finance` · `/finance/affiliates` · `/finance/escrow` · `/finance/invoices` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
-- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/features` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/ui` · `/admin/users`
+- **Finance dashboard:** `/finance` · `/finance/affiliates` · `/finance/escrow` · `/finance/invoices` · `/finance/kyc` · `/finance/orders` · `/finance/payouts` · `/finance/refunds`
+- **Admin dashboard:** `/admin` · `/admin/ai` · `/admin/audit` · `/admin/broadcasts` · `/admin/catalog` · `/admin/data-requests` · `/admin/demo-pipeline` · `/admin/ednet` · `/admin/etutor-pricing` · `/admin/features` · `/admin/mentors` · `/admin/orgs` · `/admin/preview` · `/admin/resource-hub` · `/admin/ui` · `/admin/users`
 
 ## 4. Spec coverage (build maps)
 
@@ -111,7 +111,7 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [accessibility.md](./accessibility.md#build-map) | 13 | 6 | 0 | 7 | 46% |
 | [ai-integration.md](./ai-integration.md#build-map) | 12 | 2 | 1 | 9 | 17% |
 | [auth-guide.md](./auth-guide.md#build-map) | 24 | 16 | 4 | 4 | 67% |
-| [billing.md](./billing.md#build-map) | 25 | 19 | 6 | 0 | 76% |
+| [billing.md](./billing.md#build-map) | 26 | 21 | 5 | 0 | 81% |
 | [brand-and-design-system.md](./brand-and-design-system.md#build-map) | 11 | 8 | 0 | 3 | 73% |
 | [content-guide.md](./content-guide.md#build-map) | 14 | 9 | 1 | 4 | 64% |
 | [deployment.md](./deployment.md#build-map) | 18 | 11 | 1 | 6 | 61% |
@@ -126,5 +126,5 @@ Each spec doc ends with a **Build map**: one row per requirement, marked ✅ bui
 | [roles.md](./roles.md#build-map) | 15 | 10 | 2 | 3 | 67% |
 | [safeguarding-and-child-safety.md](./safeguarding-and-child-safety.md#build-map) | 19 | 14 | 3 | 2 | 74% |
 | [security.md](./security.md#build-map) | 20 | 14 | 0 | 6 | 70% |
-| **All spec docs** | **271** | **150** | **49** | **72** | **55%** |
+| **All spec docs** | **272** | **152** | **48** | **72** | **56%** |
 

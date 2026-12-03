@@ -80,6 +80,13 @@ return [
     'mentoring_fee_bps' => ['platinum' => 1500, 'gold' => 2000],
     'mentoring_months' => [1, 3],
     'mentoring_hours' => [2, 4, 6, 8, 12],          // hours per month a family can buy
+    // eTutoring add-on (docs/etutor-payouts.md): prices and educator shares live in en_etutor_prices / en_etutor_rates
+    // (admin-editable). A cohort runs best with 5 to the tier cap; every fifth month of payouts earns a bonus when parents
+    // rate the educator's classes at least min_rating_pct over those five months.
+    'etutor_cohort_min' => 5,
+    'etutor_bonus' => ['every_months' => 5, 'bonus_bps' => 5000, 'min_rating_pct' => 70, 'min_ratings' => 3],
+    // Tutor KYC (docs/paystack-integration.md §8a): payouts go only to verified educators whose bank account name matches.
+    'kyc' => ['required' => env('KYC_REQUIRED', '1') === '1', 'max_bytes' => 5 * 1024 * 1024, 'min_age' => 18],
     // Authors' share of sales of the Resource Hub eBooks and workbooks they wrote (proposal; decision D-17).
     'author_share_bps' => 3000,
 ];

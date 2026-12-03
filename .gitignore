@@ -8,6 +8,7 @@
 /storage/mail/*
 /storage/sms/*
 /storage/packs/*
+/storage/private/
 !/storage/**/.gitkeep
 
 # Python bytecode

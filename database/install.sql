@@ -3414,3 +3414,98 @@ CREATE TABLE IF NOT EXISTS en_mentor_sessions (
 ALTER TABLE bil_invoice_lines
   MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));
 
+-- 228_create_en_etutor_prices
+CREATE TABLE IF NOT EXISTS en_etutor_prices (
+  code VARCHAR(20) NOT NULL,
+  kind VARCHAR(10) NOT NULL CHECK (kind IN ('cohort','private','surcharge')),
+  label VARCHAR(80) NOT NULL,
+  monthly_price_minor BIGINT NOT NULL CHECK (monthly_price_minor >= 0),
+  sort SMALLINT NOT NULL DEFAULT 0,
+  updated_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (code)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 229_create_en_etutor_rates
+CREATE TABLE IF NOT EXISTS en_etutor_rates (
+  tier VARCHAR(6) NOT NULL CHECK (tier IN ('tier1','tier2','tier3')),
+  max_students SMALLINT NOT NULL CHECK (max_students BETWEEN 1 AND 50),
+  own_bps INT NOT NULL CHECK (own_bps BETWEEN 0 AND 9000),
+  assigned_bps INT NOT NULL CHECK (assigned_bps BETWEEN 0 AND 9000),
+  register_plan_bps INT NOT NULL CHECK (register_plan_bps BETWEEN 0 AND 5000),
+  register_addon_bps INT NOT NULL CHECK (register_addon_bps BETWEEN 0 AND 5000),
+  register_months TINYINT NOT NULL DEFAULT 2 CHECK (register_months BETWEEN 0 AND 12),
+  updated_by UUID NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (tier)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 230_alter_en_etutor_offers_pricing
+ALTER TABLE en_etutor_offers
+  ADD COLUMN class_kind VARCHAR(8) NOT NULL DEFAULT 'cohort' CHECK (class_kind IN ('cohort','private','special')) AFTER level_code,
+  ADD COLUMN price_band VARCHAR(10) NULL CHECK (price_band IN ('jr-elem','mid-elem','sr-elem','jr-high','sr-high','a-level')) AFTER class_kind;
+
+-- 231_alter_en_etutor_subscriptions_shares
+ALTER TABLE en_etutor_subscriptions
+  ADD COLUMN origin VARCHAR(8) NULL CHECK (origin IN ('own','assigned')) AFTER platform_fee_bps,
+  ADD COLUMN tutor_tier VARCHAR(6) NULL CHECK (tutor_tier IN ('tier1','tier2','tier3')) AFTER origin,
+  ADD COLUMN teacher_share_bps INT NULL AFTER tutor_tier,
+  ADD COLUMN referrer_user_id UUID NULL AFTER teacher_share_bps,
+  ADD COLUMN referrer_bps INT NOT NULL DEFAULT 0 AFTER referrer_user_id,
+  ADD COLUMN special_minor BIGINT NOT NULL DEFAULT 0 AFTER referrer_bps,
+  ADD KEY ix_etsub_educator (educator_user_id, status);
+
+-- 232_create_en_etutor_referral_credits
+CREATE TABLE IF NOT EXISTS en_etutor_referral_credits (
+  user_id UUID NOT NULL,
+  learner_key VARCHAR(36) NOT NULL,
+  product VARCHAR(6) NOT NULL CHECK (product IN ('plan','addon')),
+  educator_user_id UUID NOT NULL,
+  months_credited TINYINT NOT NULL DEFAULT 0,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id, learner_key, product),
+  KEY ix_etrc_educator (educator_user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 233_create_en_etutor_ratings
+CREATE TABLE IF NOT EXISTS en_etutor_ratings (
+  subscription_id UUID NOT NULL,
+  period CHAR(7) NOT NULL,
+  educator_user_id UUID NOT NULL,
+  rating TINYINT NOT NULL CHECK (rating BETWEEN 1 AND 5),
+  comment VARCHAR(500) NULL,
+  rated_by UUID NOT NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (subscription_id, period),
+  KEY ix_etrate_educator (educator_user_id, period),
+  CONSTRAINT fk_etrate_sub FOREIGN KEY (subscription_id) REFERENCES en_etutor_subscriptions (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 234_alter_en_payouts_bonus
+ALTER TABLE en_payouts
+  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow','bonus'));
+
+-- 235_create_en_payout_kyc
+CREATE TABLE IF NOT EXISTS en_payout_kyc (
+  user_id UUID NOT NULL,
+  legal_name VARCHAR(120) NOT NULL,
+  date_of_birth DATE NOT NULL,
+  id_type VARCHAR(10) NOT NULL CHECK (id_type IN ('nin','bvn','passport','drivers','voters')),
+  id_number_enc VARBINARY(128) NOT NULL,
+  id_last4 CHAR(4) NOT NULL,
+  document_file VARCHAR(80) NOT NULL,
+  document_mime VARCHAR(40) NOT NULL,
+  address VARCHAR(200) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','verified','rejected')),
+  submitted_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  reviewed_by UUID NULL,
+  reviewed_at DATETIME(3) NULL,
+  review_note VARCHAR(255) NULL,
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id),
+  KEY ix_kyc_status (status, submitted_at)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+

@@ -478,6 +478,14 @@ database/migrations/224_create_en_mentor_offers.sql	migration	0	0.7	Mentoring pr
 database/migrations/225_create_en_mentor_subscriptions.sql	migration	0	0.7	Mentoring subscriptions (hours per month × months, held in escrow)
 database/migrations/226_create_en_mentor_sessions.sql	migration	0	0.7	Mentoring sessions
 database/migrations/227_alter_bil_invoice_lines_mentoring.sql	migration	0	0.7	Mentoring invoice lines
+database/migrations/228_create_en_etutor_prices.sql	migration	0	0.7	eTutoring add-on prices by level band, private class and special-needs charge (admin-editable)
+database/migrations/229_create_en_etutor_rates.sql	migration	0	0.7	eTutor shares by tier: class size, own and assigned shares, registered-only plan and add-on shares
+database/migrations/230_alter_en_etutor_offers_pricing.sql	migration	0	0.7	eTutoring classes: class kind (cohort, private, special) and level band
+database/migrations/231_alter_en_etutor_subscriptions_shares.sql	migration	0	0.7	eTutoring places: origin, tier, teacher share, registering educator and share, locked when bought
+database/migrations/232_create_en_etutor_referral_credits.sql	migration	0	0.7	First paid months credited to the registering educator, per learner and product
+database/migrations/233_create_en_etutor_ratings.sql	migration	0	0.7	Monthly parent ratings of eTutoring classes
+database/migrations/234_alter_en_payouts_bonus.sql	migration	0	0.7	Fifth-month eTutor bonus payouts
+database/migrations/235_create_en_payout_kyc.sql	migration	0	0.7	Tutor identity checks (KYC) before payouts: encrypted ID number and document, review
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)
@@ -487,8 +495,8 @@ database/seeds/demo/billing_samples.sql	seed	0	0.9	Demo plans, invoice, tutor ne
 database/seeds/demo/ednet_events.sql	seed	2	2.4	Demo EdNet events, mentor profile and job post (never in production)
 database/seeds/demo/etutor_samples.sql	seed	2	2.4	Demo eTutor link and open direct eTutoring class (never in production)
 database/seeds/demo/household_two_children.sql	seed	0	0.4	Demo data: household two children (never in production)
-database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
 database/seeds/demo/olympiad_annual_special.sql	seed	3	3.1	Demo: an annual Olympiad qualifier and two special competitions (never in production)
+database/seeds/demo/olympiad_contests.sql	seed	3	3.1	Demo: contests open now for 8–11 and 12–14 (never in production)
 database/seeds/demo/paystack_demo_families.sql	seed	0	0.9	Demo: two Free-plan families for trying a Paystack payment (never in production)
 database/seeds/demo/resource_hub_library.sql	seed	1	1.1	Demo data: resource hub library (never in production)
 database/seeds/demo/resource_hub_samples.sql	seed	1	1.1	Demo data: resource hub samples (never in production)
@@ -507,6 +515,7 @@ database/seeds/reference/chess_puzzles.sql	seed	2	2.2	Chess puzzles (mate in one
 database/seeds/reference/credential_definitions.sql	seed	2	2.4	EdNet credentials
 database/seeds/reference/ednet_communities.sql	seed	2	2.4	EdNet communities by subject and region
 database/seeds/reference/ednet_cpd_courses.sql	seed	2	2.4	EdNet CPD courses
+database/seeds/reference/etutor_pricing.sql	seed	4	4.x	Default eTutoring add-on prices and tier shares
 database/seeds/reference/exams.sql	seed	2	2.1	ExamPrep exams
 database/seeds/reference/feature_switches.sql	seed	0	0.4	Default feature switches
 database/seeds/reference/frameworks.sql	seed	0	0.4	Curriculum frameworks (NG-NERDC first, then UK, GH, KE, US)
@@ -541,6 +550,7 @@ docs/demo-accounts.md	doc	0	0.2	Demo sign-in: role buttons, every demo account a
 docs/deployment.md	doc	0	0.2	Deployment (D22)
 docs/devops-guide.md	doc	0	0.2	DevOps guide and roadmap (D23; merged 2026-11-19)
 docs/efficiency-and-qa.md	doc	0	0.8	Duplicates and overlaps to merge or rework; QA checks
+docs/etutor-payouts.md	doc	4	4.x	How eTutor educators are paid: prices, shares by tier and origin, bonus, KYC, worked examples
 docs/events/README.md	doc	0	0.3	Domain event payloads
 docs/hosting-guide.md	doc	0	0.2	Single-server and cPanel hosting (D22; merged 2026-11-19)
 docs/integrations.md	doc	3	3.5	Integrations (P20)
@@ -620,6 +630,7 @@ includes/ednet_resources_functions.php	include	2	2.4	Resource library, collectio
 includes/ednet_workspace_functions.php	include	2	2.4	Planner, lesson plans, report comments, marking assist, growth
 includes/escrow_functions.php	include	4	4.x	Tutoring escrow (hold, release per delivered class, disputes, refunds) and educator payouts (bank accounts, approve, send)
 includes/etutor_functions.php	include	2	2.4	eTutor: registration links, students, direct eTutoring classes, live classroom, referral and class payouts
+includes/etutor_pay_functions.php	include	4	4.x	eTutoring add-on pricing, tiered shares, registering-educator credits, parent ratings and the fifth-month bonus
 includes/events_functions.php	include	0	0.3	emit_event() to sys_outbox; listener registry
 includes/examprep_functions.php	include	2	2.1	Item bank, CBT state machine, mocks, predictions
 includes/features_functions.php	include	0	0.3	Feature switches, dependencies, early access
@@ -632,6 +643,7 @@ includes/games/wordgrid_functions.php	include	2	2.2	Word Grid: IQSkool's own wor
 includes/games/wordtile_functions.php	include	3	3.3	Word-tile rules, GADDAG, hidden tile bag, kid-safe lexicon
 includes/gamification_functions.php	include	1	1.4	XP/coin ledgers, streaks, badges, leagues
 includes/i18n_functions.php	include	0	0.3	t(), currency (₦), number and date formats
+includes/kyc_functions.php	include	4	4.x	Tutor identity checks (KYC): submit, encrypted document, finance review, payable check with bank name match
 includes/mail_functions.php	include	0	0.7	Email without libraries: log driver (.eml files) and SMTP (STARTTLS, AUTH)
 includes/marketplace_functions.php	include	4	4.x	Tutor marketplace: eligibility tiers, listings, matching, bookings, payouts, tutor subjects, royalties
 includes/mentoring_functions.php	include	4	4.x	Mentoring for special students: approved top-tier mentors, programmes, per-hour subscriptions, sessions
@@ -690,6 +702,7 @@ lang/en/escrow.php	lang	4	4.x	Translations (en) — tutoring escrow and payouts
 lang/en/etutor.php	lang	2	2.4	Translations (en) — eTutor
 lang/en/examprep.php	lang	0	0.3	Translations (en) — examprep
 lang/en/help.php	lang	0	0.3	Translations (en) — help
+lang/en/kyc.php	lang	4	4.x	Translations (en) — tutor identity check (KYC)
 lang/en/labs.php	lang	1	1.2	Translations (en) — labs
 lang/en/learner.php	lang	0	0.3	Translations (en) — learner
 lang/en/legal.php	lang	0	0.3	Translations (en) — legal
@@ -808,6 +821,7 @@ public/admin/catalog.php	page	0	0.10	Products and price book
 public/admin/data-requests.php	page	1	L.1	Export and deletion requests
 public/admin/demo-pipeline.php	page	1	L.1	End-to-end demo pipeline
 public/admin/ednet.php	page	2	2.4	CPD courses, credentials, resource review
+public/admin/etutor-pricing.php	page	4	4.x	eTutoring add-on prices by level band and class kind, and educator shares by tier and origin
 public/admin/features.php	page	0	0.10	Feature switches and early access
 public/admin/index.php	page	0	0.10	Platform overview: health, sign-ups, queues
 public/admin/mentors.php	page	4	4.x	Approve platinum and gold tutors to offer premium mentoring for special students
@@ -1054,6 +1068,7 @@ public/finance/affiliates.php	page	2	2.7	Affiliate partners, clicks, conversions
 public/finance/escrow.php	page	4	4.x	Tutoring escrow: money held for classes not yet delivered, releases waiting for the dispute window, problems to resolve, freeze a hold
 public/finance/index.php	page	0	0.10	Revenue, MRR, failed payments
 public/finance/invoices.php	page	2	2.5	School invoices and purchase orders
+public/finance/kyc.php	page	4	4.x	Tutor identity checks (KYC) before payouts: review the ID document, match the bank account name, verify or reject
 public/finance/orders.php	page	0	0.10	Orders
 public/finance/payouts.php	page	4	4.x	Tutor payouts: royalties and eTutor runs, approve, then send by Paystack Transfers, Kuda or bank file
 public/finance/refunds.php	page	0	0.10	Refunds
@@ -1127,6 +1142,8 @@ public/handlers/etutor-lesson.php	handler	2	2.4	POST handler: etutor lesson
 public/handlers/etutor-link.php	handler	2	2.4	POST handler: etutor link
 public/handlers/etutor-offer.php	handler	2	2.4	POST handler: etutor offer
 public/handlers/etutor-payouts-run.php	handler	2	2.4	POST handler: etutor payouts run
+public/handlers/etutor-pricing.php	handler	4	4.x	POST handler: etutor pricing
+public/handlers/etutor-rate.php	handler	4	4.x	POST handler: etutor rate
 public/handlers/etutor-student.php	handler	2	2.4	POST handler: etutor student
 public/handlers/etutor-subscribe.php	handler	2	2.4	POST handler: etutor subscribe
 public/handlers/event-register.php	handler	2	2.4	POST handler: event register
@@ -1140,6 +1157,9 @@ public/handlers/job-apply.php	handler	3	3.4	POST handler: job apply
 public/handlers/job-post-create.php	handler	3	3.4	POST handler: job post create
 public/handlers/join-code-create.php	handler	1	1.7	POST handler: join code create
 public/handlers/judge-mark.php	handler	3	3.1	POST handler: judge mark
+public/handlers/kyc-document.php	handler	4	4.x	POST handler: kyc document
+public/handlers/kyc-review.php	handler	4	4.x	POST handler: kyc review
+public/handlers/kyc-submit.php	handler	4	4.x	POST handler: kyc submit
 public/handlers/lab-check.php	handler	1	1.1	POST handler: lab check
 public/handlers/lesson-plan-save.php	handler	2	2.4	POST handler: lesson plan save
 public/handlers/library-grant.php	handler	2	2.7	POST handler: library grant
@@ -1289,7 +1309,7 @@ public/parent/children.php	page	0	0.7	Your children: add a child, change PIN or 
 public/parent/consent.php	page	1	1.5	Consents per child
 public/parent/devices.php	page	0	0.7	Trusted devices where your children can sign in
 public/parent/escrow.php	page	4	4.x	Tutoring, eTutoring and mentoring payments held in escrow and released one delivered class at a time; raise a problem before a class is released
-public/parent/etutoring.php	page	2	2.4	eTutoring for each child: educators joined through a link, live classes to pay for, lessons per month and homework
+public/parent/etutoring.php	page	2	2.4	eTutoring for each child: educators joined through a link, find a class by level band, live classes to pay for, monthly ratings, lessons and homework
 public/parent/index.php	page	0	0.8	Family overview: each child's week at a glance
 public/parent/mentoring.php	page	4	4.x	Premium one-to-one mentoring by approved top-tier tutors for special needs, gifted, exam-intensive and career mentoring, billed per hour
 public/parent/reports.php	page	1	1.5	Study, MindGames and Olympiad reports for each child, with print and share links
@@ -1363,7 +1383,7 @@ public/teach/classes.php	page	1	1.7	My classes
 public/teach/collections.php	page	2	2.4	My collections
 public/teach/connect.php	page	3	3.4	Communities
 public/teach/etutor/classroom.php	page	2	2.4	Live classroom: each class's lessons per month — promised, scheduled and delivered — and scheduling
-public/teach/etutor/index.php	page	2	2.4	eTutor: registration links that onboard your students onto any plan, the students who joined, your direct eTutoring classes and earnings
+public/teach/etutor/index.php	page	2	2.4	eTutor: registration links, your students, classes priced by level band with your tier and shares, earnings, identity check and bank account
 public/teach/etutor/lesson.php	page	2	2.4	A live eTutoring lesson: start, room link, attendance, notes and homework
 public/teach/events.php	page	3	3.4	Webinars and events
 public/teach/gradebook.php	page	2	2.4	Gradebook
@@ -1531,6 +1551,7 @@ templates/partials/modal.php	template	0	0.5	Partial: modal
 templates/partials/module-card.php	template	0	0.5	Partial: module-card
 templates/partials/nav-links.php	template	0	0.6	Navigation links
 templates/partials/pagination.php	template	0	0.5	Partial: pagination
+templates/partials/payout-setup.php	template	4	4.x	Getting paid: the identity check (KYC) and the bank account payouts go to
 templates/partials/plan-gate.php	template	0	0.7	Partial: Upgrade panel on learner pages that need a higher plan
 templates/partials/plan-includes.php	template	0	0.9	What a plan includes
 templates/partials/price-card.php	template	0	0.5	Partial: price-card
@@ -1690,12 +1711,14 @@ tests/Unit/EdnetResourcesFunctionsTest.php	test	2	2.4	Unit tests for includes/ed
 tests/Unit/EdnetWorkspaceFunctionsTest.php	test	2	2.4	Unit tests for includes/ednet_workspace_functions.php
 tests/Unit/EscrowFunctionsTest.php	test	4	4.x	Unit tests for includes/escrow_functions.php
 tests/Unit/EtutorFunctionsTest.php	test	2	2.4	Unit tests for eTutor: codes, months, link checks
+tests/Unit/EtutorPayFunctionsTest.php	test	4	4.x	Unit tests: eTutor price list, tier shares, monthly split, bonus
 tests/Unit/EventsFunctionsTest.php	test	0	0.3	Unit tests for includes/events_functions.php
 tests/Unit/ExamprepFunctionsTest.php	test	2	2.1	Unit tests for includes/examprep_functions.php
 tests/Unit/FeaturesFunctionsTest.php	test	0	0.3	Unit tests for includes/features_functions.php
 tests/Unit/FlutterwaveFunctionsTest.php	test	2	2.5	Unit tests for includes/payments/flutterwave_functions.php
 tests/Unit/GamificationFunctionsTest.php	test	1	1.4	Unit tests for includes/gamification_functions.php
 tests/Unit/I18nFunctionsTest.php	test	0	0.3	Unit tests for includes/i18n_functions.php
+tests/Unit/KycFunctionsTest.php	test	4	4.x	Unit tests: KYC ID formats, bank name matching, document rules
 tests/Unit/MailFunctionsTest.php	test	0	0.7	Unit tests for includes/mail_functions.php
 tests/Unit/MarketplaceFunctionsTest.php	test	4	4.x	Unit tests for includes/marketplace_functions.php
 tests/Unit/MentoringFunctionsTest.php	test	4	4.x	Unit tests for includes/mentoring_functions.php

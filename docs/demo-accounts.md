@@ -100,9 +100,14 @@ Full details: [paystack-integration.md](paystack-integration.md).
 | D7 | Mentoring, family | `parent@demo` → **Mentoring** → a programme → 4 hours × 1 month → pay | Subscription **Active**; 4 h held in escrow |
 | D8 | Mentoring, mentor | `tutor@demo` → **Mentoring** → schedule within the hours bought → complete with notes | The session's minutes release after the dispute window |
 | D9 | Approve a mentor | `admin@demo` → **Mentors** | Amina is approved; suspend needs a note |
+| D11 | Identity check (KYC) | `tutor@demo` → **Payouts** → *Identity check*: legal name **Amina Tutor Bello**, any date of birth over 18, NIN `12345678901`, any JPEG/PNG/PDF; then save the bank account again | Status **Being checked**; the bank account name now matches the legal name |
+| D12 | Verify and pay | `finance@demo` → **Identity checks** → **Download ID** → **Verify**; then approve and send as in D6 | Amina leaves *Money waiting, cannot be paid yet*; her payouts are sent |
+| D13 | eTutor prices and shares | `admin@demo` → **eTutor pricing** | Price per level band, private and special-needs prices; shares per tier (own, assigned, registered only); all editable |
+| D14 | Find a class | `parent@demo` → **eTutoring** → *Find an eTutoring class* → choose a band → **Request a place** | The checkout shows IQSkool's price; the place is recorded as *assigned* |
+| D15 | Rate a class | `parent@demo` → **eTutoring** → an active class → choose stars → **Rate** | "You rated this month …"; one rating per class a month |
 | D10 | Sign-up without a wait | `/register` as a parent with a new email | Signed in at once; a banner asks to confirm the email; paying asks for it first |
 
-The automated version of these journeys is `scripts/auth-smoke.php` (journeys 13, 14, 33 and 39); see
+The automated version of these journeys is `scripts/auth-smoke.php` (journeys 13, 14, 33, 39 and 40); see
 [local-setup.md §4](local-setup.md) for how to run it.
 
 ## 6. Turning the demo off

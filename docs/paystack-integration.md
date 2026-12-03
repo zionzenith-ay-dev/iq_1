@@ -177,10 +177,12 @@ IQSkool keeps the human control inside the app instead: **approve** and **send**
 2. **Bank details.** Educators save their account at Tutor → **Payouts → Where we pay you**: the bank confirms the name
    (name enquiry), IQSkool creates the transfer recipient and stores the recipient code, bank, name, last 4 digits and
    the account number **encrypted** (libsodium, `APP_KEY`). A confirmed email is required.
+   - **Identity check (KYC, §8a).** Before the first payout the educator submits their legal name, date of birth, ID
+     and a photo of it; finance verifies it. The bank account name must match the legal name.
 3. **Approve.** Finance → Payouts → **Approve** (pending and previously failed, up to the current month).
 4. **Send.** A different finance/admin person → **Send**: one transfer per educator for all their approved payouts,
-   reference `IQS-PO-<yymmddHHii>-<random>-<educator>`. Educators without bank details, or under ₦1,000
-   (`payout_min_minor`), wait for the next run.
+   reference `IQS-PO-<yymmddHHii>-<random>-<educator>`. Educators without bank details, without a verified identity
+   check, whose account name doesn't match, or under ₦1,000 (`payout_min_minor`), wait for the next run.
 5. **Confirm.** `transfer.success` → paid (ledger `payable:tutors` → `cash:paystack`, the educator is notified);
    `transfer.failed` / `transfer.reversed` → failed, approved again next run. The reference makes retries safe.
 
@@ -190,6 +192,27 @@ At the time of writing Paystack charged about ₦10 per transfer up to ₦5,000,
 ₦50 stamp duty on transfers of ₦10,000 or more from the balance (from February 2026). One transfer per educator per run
 keeps this small; IQSkool absorbs it (not deducted from educators) — change in `payouts_send()` if the business decides
 otherwise.
+
+### 8a. Tutor identity check (KYC), built
+
+Payouts go only to an educator whose identity IQSkool has checked (`includes/kyc_functions.php`, `kyc_payable()`):
+
+| Step | Where | What happens |
+|---|---|---|
+| 1. Submit | Tutor → **Payouts** or Teach → **eTutor** → *Identity check* | Legal name, date of birth (18+), ID type and number (NIN or BVN 11 digits, passport, driver's licence, voter's card), optional address, and a JPEG, PNG or PDF of the ID up to 5 MB. Confirmed email required; 5 tries an hour. |
+| 2. Store | `en_payout_kyc`, `storage/private/kyc` | The ID number is encrypted (last 4 shown). The document is encrypted with `APP_KEY` and kept outside the web root. Status `pending`. |
+| 3. Review | Finance → **Identity checks** (`/finance/kyc`) | Finance compares the document with the name and date of birth, and sees whether the bank's account name matches. Each download is audited. Nobody can review their own check. Reject needs a reason. |
+| 4. Result | Notification | `verified`, or `rejected` with the reason. The educator can fix it and submit again; resubmitting returns it to `pending`. |
+| 5. Pay | Finance → **Payouts** → Send | Skips anyone not verified or whose account name doesn't share at least two names with the legal name. The money stays owed and goes in a later run. The page lists who is waiting and why. |
+
+- **Turning it off.** `KYC_REQUIRED=0` (`payments.kyc.required`) turns the check off; only the bank account is then
+  needed. Keep it on in production.
+- **Later, automatic checks.** A licensed Nigerian identity service, for example one that checks a NIN with NIMC or a BVN
+  through NIBSS (Paystack's BVN match, Dojah, Prembly, Smile ID or VerifyMe), can confirm the number and name before a
+  person looks. It plugs into `kyc_submit()`: store the provider's reference and pre-fill the review. These are
+  database lookups, not AI. Choose the provider under D-18.
+- **Retention.** Keep documents while the educator is paid through IQSkool and as long as the payment records require,
+  then delete them with the account (data-retention policy).
 
 ## 9. Escrow: what Paystack does and does not do, and the options
 

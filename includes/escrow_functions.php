@@ -404,7 +404,8 @@ function payout_account_save(array $user, string $bankCode, string $accountNumbe
         return ['ok' => false, 'error' => t('escrow.err_nuban')];
     }
     try {
-        $name = payout_provider() === 'kuda' ? kuda_resolve_account($accountNumber, $bankCode) : paystack_resolve_account($accountNumber, $bankCode);
+        $mockName = (string) (kyc_for($user['id'])['legal_name'] ?? $user['display_name'] ?? '');   // used only by the test-mode bank lookup
+        $name = payout_provider() === 'kuda' ? kuda_resolve_account($accountNumber, $bankCode, $mockName) : paystack_resolve_account($accountNumber, $bankCode, $mockName);
         $recipient = payout_provider() === 'paystack' ? paystack_create_recipient($name, $accountNumber, $bankCode) : null;
     } catch (Throwable) {
         return ['ok' => false, 'error' => t('escrow.err_resolve')];
@@ -455,7 +456,8 @@ function payouts_send(array $staff): array
     $provider = payout_provider();
     foreach ($groups as $g) {
         $acct = db_one('SELECT * FROM en_payout_accounts WHERE user_id = ?', [$g['tutor_user_id']]);
-        if ((int) $g['mine'] === 1 || $acct === null || (int) $g['total'] < (int) config('payments.payout_min_minor', 100000)) {
+        // Two-person rule, minimum amount, and KYC: a verified educator whose bank account name matches (kyc_payable()).
+        if ((int) $g['mine'] === 1 || $acct === null || (int) $g['total'] < (int) config('payments.payout_min_minor', 100000) || !kyc_payable($g['tutor_user_id'])[0]) {
             $skipped++;
             continue;
         }

@@ -2300,6 +2300,18 @@
        ]
       },
       {
+       "path": "/finance/kyc",
+       "label": "Identity checks",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutor identity checks (KYC) before payouts: verify or reject with the ID document, bank account name match, educators who cannot be paid yet",
+       "features": [
+        "Verify or reject",
+        "Name match",
+        "Blocked payouts"
+       ]
+      },
+      {
        "path": "/finance/affiliates",
        "label": "Affiliates",
        "icon": "link",
@@ -2435,6 +2447,23 @@
        ]
       },
       {
+       "path": "/admin/etutor-pricing",
+       "label": "eTutor pricing",
+       "icon": "tag",
+       "step": "4.x",
+       "summary": "eTutoring add-on prices by level band, private and special-needs classes, and educator shares by tier",
+       "features": [
+        "Prices",
+        "Shares by tier",
+        "Bonus rule"
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Money",
+     "items": [
+      {
        "path": "/finance/refunds",
        "label": "Refunds to approve",
        "icon": "repeat",
@@ -2466,6 +2495,18 @@
        "features": [
         "Send",
         "In flight"
+       ]
+      },
+      {
+       "path": "/finance/kyc",
+       "label": "Identity checks",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutor identity checks (KYC) before payouts: verify or reject with the ID document, bank account name match, educators who cannot be paid yet",
+       "features": [
+        "Verify or reject",
+        "Name match",
+        "Blocked payouts"
        ]
       }
      ]

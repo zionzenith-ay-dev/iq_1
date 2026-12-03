@@ -316,6 +316,53 @@
 
 ---
 
+#### PL-046 — Tutor KYC before payouts; eTutoring add-on price list, tiered shares and the payout guide
+
+**Prompt (verbatim):**
+
+> add tutor KYC verification for payouts and then  a clear payout computation guide For eTutor payout calculation —------------- 
+> Ideal tutor rating per class cohort ( 5-20 students )
+>
+>       Tutor level        |   Tier 3.     Tier 2.        Tier 1 
+> Max student —-----|      14          16               20
+>  Own & tutor stud  |     40%        45%.           50% 
+> Assigned Student  |    30%        35%.           40%
+> Only register stud. |    7&10%    9 & 12%    11 & 14%       First 2 months only
+>
+> Note - 
+> eTutoring Addon service (editable pricing in backend ) 
+> A. Class cohort /month
+> Jr elem = 10k    ,  mid elem = 12k    ,  Sr elem = 12k
+> jr high = 15k     ,   Sr high = 15k       ,   A’level = 20k      
+>
+> BONUS PAYOUT : additional 50% every to 5th month payout for +70% aggregate parents rating.
+>
+> B. PRIVATE/SPECIAL Class/month
+> Private online class elem 40k & high sch 60k
+> For special kids ( additional 20k per month )
+>
+> ( This eTutoring Addon service  can be combined with any of the main subscription plan - from  free subscript, or any other regular plan )  as both are independent
+
+**Interpretation and assumptions**
+- **Tiers:** Tier 1 = platinum, Tier 2 = gold, Tier 3 = silver or not yet ranked (the EdNet marketplace tier).
+- **"Own":** the learner joined through the teaching educator's eTutor link, or the family signed up through it. **"Assigned":** the family chose the class from IQSkool's catalogue.
+- **"7&10%":** an educator who registered the learner but doesn't teach them earns 7% of the main plan and 10% of the eTutoring add-on (9/12% at Tier 2, 11/14% at Tier 1), for the learner's first 2 paid months of each.
+- **Bonus:** every 5th month an educator has eTutoring payouts, if parents' ratings over those 5 months average at least 70% (3.5 of 5 stars, at least 3 ratings), a bonus of 50% of that month's eTutoring payouts, paid from IQSkool's revenue.
+- **Private and special classes** take one learner; special needs is the private price + ₦20,000; they use the same shares as cohorts. The 5-learner minimum is guidance (shown on the hub), not a block.
+- **KYC:** a manual review by finance (legal name, date of birth, government ID and a photo), plus a match between the bank account name and the legal name. Automatic NIN/BVN lookups are left for a chosen provider (D-18).
+- All prices, shares, caps and months are editable by admins; places keep the terms they were bought under.
+
+**What changed**
+- **Pricing and shares** (`includes/etutor_pay_functions.php`, migrations 228–234, reference seed `etutor_pricing.sql`): price list by level band and class kind; tier rates; origin, tier and shares locked per place; registering-educator credits per learner and product; monthly ratings; fifth-month bonus. `etutor_run_payouts()` now also pays the registering educator's add-on share and runs the bonus; plan referral shares use the register plan share for the first 2 months.
+- **KYC** (`includes/kyc_functions.php`, migration 235): submit with an encrypted ID number and encrypted document outside the web root; finance review with audited downloads, no self-review, reasons for rejections; `payouts_send()` skips anyone not payable. The test-mode bank lookup returns the KYC legal name.
+- **Pages:** `/admin/etutor-pricing`, `/finance/kyc`; a shared *Get paid* partial (identity check and bank account) on `/tutor/payouts` and `/teach/etutor`; the eTutor hub shows tier, class sizes and earnings per band; parents get a class catalogue and monthly ratings on `/parent/etutoring`. Admin's sidebar gains a **Money** section. 5 new handlers.
+- **Docs:** new [etutor-payouts.md](etutor-payouts.md) (prices, tiers, origins, formulas, six worked examples, bonus, KYC, rounding, decisions to confirm); paystack-integration.md §8a; billing.md (BL-21 done, BL-26); demo-accounts walkthroughs D11–D15; changelog; `.env.example` (`KYC_REQUIRED`); `storage/private/` is git-ignored.
+
+**Verification**
+- **Unit tests:** `EtutorPayFunctionsTest` (seed matches the brief's table and prices, exact monthly split, bonus rule, bands) and `KycFunctionsTest` (ID formats, name matching including accents, document rules).
+- **Auth journeys:** journey 33 updated for banded pricing and the register plan share; journey 39 now covers KYC (blocked payout, bad ID refused, encrypted storage, finance download and verify, then paid); new journey 40 covers admin pricing edits and limits, tier caps, private and special prices, catalogue subscribe as assigned, monthly payout and registering share, ratings and the bonus. All pass.
+- **Other checks:** lint, PHPUnit (830), architecture, generated-doc checks, smoke (75 URLs) and E2E (17) pass. The new pages were added to the accessibility run.
+
 #### PL-045 — Tutoring escrow, premium mentoring, Paystack and payout guide, demo-accounts doc
 
 **Prompt (verbatim):**

@@ -1,7 +1,8 @@
 <?php
 /**
  * IQSkool — tutor earnings (/tutor/payouts): money held in escrow for classes still to teach, classes delivered and waiting
- * for the family's dispute window, payouts and their status, subject royalties, and the bank account payouts go to.
+ * for the family's dispute window, payouts and their status, subject royalties, the identity check (KYC) and the bank
+ * account payouts go to.
  * Roles: tutor · Step 4.x · docs/billing.md §9e
  */
 declare(strict_types=1);
@@ -11,9 +12,7 @@ require __DIR__ . '/../../includes/bootstrap.php';
 dashboard_page('/tutor/payouts', function (array $user): void {
     $earn = market_earnings($user['id']);
     $totals = escrow_tutor_totals($user['id']);
-    $holds = escrow_holds_for_tutor($user['id']);
-    $acct = payout_account($user['id']);
-    $banks = payout_banks(); ?>
+    $holds = escrow_holds_for_tutor($user['id']); ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('escrow.tutor_title')) ?></h2><p class="muted"><?= e(t('escrow.tutor_lead', ['hours' => (int) config('payments.escrow.dispute_hours', 48)])) ?></p>
     <div class="stats stats--small">
       <div class="stat"><p class="stat__label"><?= e(t('escrow.stat_held')) ?></p><p class="stat__value"><?= e(format_money($totals['held'])) ?></p></div>
@@ -29,14 +28,7 @@ dashboard_page('/tutor/payouts', function (array $user): void {
     <?php endif; ?></section>
   <section class="panel"><h2 class="panel__title"><?= e(t('market.earnings_title')) ?></h2><p class="muted"><?= e(t('market.earnings_lead')) ?></p>
     <?php view('partials/earnings', ['payouts' => $earn['payouts'], 'showTutor' => false]); ?></section>
-  <section class="panel" id="bank"><h2 class="panel__title"><?= e(t('escrow.bank_title')) ?></h2><p class="muted"><?= e(t('escrow.bank_lead')) ?></p>
-    <?php if ($acct): ?><p><?= icon('check') ?> <strong><?= e($acct['account_name']) ?></strong> · <?= e($acct['bank_name']) ?> · ••••<?= e($acct['account_last4']) ?></p><?php endif; ?>
-    <?php if (!auth_email_confirmed($user)): ?><p class="alert alert--info"><?= e(t('escrow.bank_confirm_email')) ?></p><?php else: ?>
-    <form class="form" method="post" action="/handlers/payout-account" autocomplete="off"><?= csrf_field() ?>
-      <?php view('partials/field', ['name' => 'bank', 'label' => t('escrow.bank'), 'type' => 'select', 'options' => ['' => t('auth.register.choose')] + $banks, 'errors' => [], 'old' => ['bank' => $acct['bank_code'] ?? ''], 'required' => true]); ?>
-      <?php view('partials/field', ['name' => 'account_number', 'label' => t('escrow.account_number'), 'errors' => [], 'old' => [], 'required' => true, 'hint' => t('escrow.account_hint')]); ?>
-      <button class="btn btn--primary" type="submit"><?= e(t($acct ? 'escrow.bank_update' : 'escrow.bank_save')) ?></button></form>
-    <?php endif; ?></section>
+  <?php view('partials/payout-setup', ['user' => $user, 'back' => '/tutor/payouts']); ?>
   <?php if ($earn['royalties'] !== []): ?>
   <section class="panel"><h2 class="panel__title"><?= e(t('market.royalties')) ?></h2>
     <ul class="list-plain"><?php foreach ($earn['royalties'] as $r): ?>
