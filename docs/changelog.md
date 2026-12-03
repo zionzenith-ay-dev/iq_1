@@ -6,6 +6,12 @@
 ## Unreleased
 
 ### Added
+- **Every StudyMate subject now has at least 24 topics (916 in all, up from 269):** each new topic has a lesson, a worked example, key points and 5 practice questions with hints. That makes 4,580 practice questions.
+  - **Elementary:** 24 topics in each of the 7 subjects, 8 in each class group (Primary 1–2, 3–4, 5–6). 168 topics.
+  - **Middle School:** 24 topics in each of the 9 subjects. 216 topics.
+  - **High School:** at least 24 topics in each of the 14 subjects. 340 topics.
+  - **A-Level:** 24 topics in each of the 8 subjects. 192 topics.
+- **Every EdNet course is complete (20 of 20):** AI in the Classroom, Differentiated Instruction and Teaching Coding were added. That makes 82 modules and 246 quiz questions.
 - **A-Level complete (8 of 8):** Mathematics, Further Mathematics, Physics, Chemistry, Biology, Computer Science, Economics and English Literature now have lessons and practice: 47 topics and 235 practice questions.
   - Every one of the 38 StudyMate subjects is now complete: 269 topics and 1,345 practice questions.
   - **A-Level mock:** turned on automatically, with 80 questions from the 8 subjects.

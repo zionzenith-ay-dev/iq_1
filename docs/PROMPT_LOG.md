@@ -316,6 +316,30 @@
 
 ---
 
+#### PL-041 — Finish the EdNet courses and give every StudyMate subject at least 24 topics
+
+**Prompt (verbatim):**
+
+> Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics in each subject to cover all topic areas.
+
+**Interpretation and assumptions**
+- "Remaining EdNet courses" are the three that were only described: AI in the Classroom, Differentiated Instruction and Teaching Coding. Each got full modules (key points, an activity and a quiz), so all 20 courses are complete: 82 modules, 246 quiz questions.
+- "At least 24 topics in each subject" applies to all 38 StudyMate subjects at every level. New topics fill syllabus areas the existing ones did not cover (Nigerian NERDC/WAEC/NECO and A-Level specifications), rather than splitting old topics.
+- Every new topic meets the existing "complete" bar: a lesson with two sections, a worked example, key points and 5 practice questions with hints and explanations.
+- Elementary subjects stay in their three class groups, with 8 topics in each group (24 per subject).
+- Children's content contains no shopping or affiliate links. Literature topics discuss set texts without reproducing them.
+
+**What changed**
+- StudyMate: 269 → 916 topics (Elementary 168, Middle School 216, High School 340, A-Level 192) and 1,345 → 4,580 practice questions. Every subject has 24–26 topics.
+- EdNet: 17 → 20 complete courses.
+- Tests that assumed fixed topic counts now read them from the content (mastery percentage unit test; the "of 8 mastered" Elementary group check in the auth journeys).
+- Docs: progress.md, changelog.md, content-tracker.md (generated), saas-review.md, a0_dev.md, README.md.
+
+**Verification**
+- `composer content` validates all 38 subjects; PHPUnit 790 tests pass; lint, architecture and generated-doc checks pass; smoke test (75 URLs), auth journeys, Playwright E2E (17) and the accessibility check run against the reseeded demo site.
+
+---
+
 #### PL-040 — Show the progress content in the chat
 
 **Prompt (verbatim):**

@@ -8,9 +8,9 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 **1. StudyMate (school subjects, ages 5–18)**
 - **Features:** lessons, practice with hints, placement test, Elementary class groups with gap checks, roadmap, spaced review, progress.
   - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
-- **Scope:** 38 subjects, 269 topics, across Elementary, Middle School, High School and A-Level.
-- **Done:** all 38 subjects, 269 topics (100%), 1,345 practice questions. Elementary 100%, Middle School 100%, High School 100% (14 of 14 subjects), A-Level 100% (8 of 8 subjects).
-- **Elementary class groups:** Primary 1–2 (21 topics), 3–4 (23) and 5–6 (23). Every one of the 7 subjects has at least 3 topics in each group, and the StudyMate page has a tab per group that lists all 7 subjects with that group's topics, mastery and a gap check. A gap check tests the group and the earlier ones, and the roadmap closes earlier gaps first.
+- **Scope:** 38 subjects, 916 topics, across Elementary, Middle School, High School and A-Level. Every subject has at least 24 topics, covering all its syllabus areas.
+- **Done:** all 38 subjects, 916 topics (100%), 4,580 practice questions. Elementary 168 topics, Middle School 216, High School 340, A-Level 192.
+- **Elementary class groups:** Primary 1–2, 3–4 and 5–6, with 56 topics each. Every one of the 7 subjects has 8 topics in each group, and the StudyMate page has a tab per group that lists all 7 subjects with that group's topics, mastery and a gap check. A gap check tests the group and the earlier ones, and the roadmap closes earlier gaps first.
 - **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
 - **Next:** deeper practice banks (40+ questions per topic), end-of-topic quizzes and labs, then subject-expert review.
 
@@ -44,9 +44,9 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
   - **eTutor:** registration links that onboard an educator's own students onto any plan, with a referral share.
   - **Direct eTutoring classes:** a monthly price for a set number of live lessons.
   - **Live classroom:** lessons per month promised, scheduled and delivered; attendance; homework; paid for lessons delivered.
-- **Scope:** 20 adult courses, 68 modules.
-- **Done:** 17 courses (all their modules), 204 quiz questions.
-- **Full:** 3 more courses (AI in the Classroom, Differentiated Instruction, Teaching Coding) and a teaching resources library. For eTutor: a built-in video room instead of external meeting links (with the realtime server), automatic credits for lessons not delivered (D-22), and payout transfers.
+- **Scope:** 20 adult courses, 82 modules.
+- **Done:** all 20 courses (82 modules), 246 quiz questions, including AI in the Classroom, Differentiated Instruction and Teaching Coding.
+- **Full:** a teaching resources library. For eTutor: a built-in video room instead of external meeting links (with the realtime server), automatic credits for lessons not delivered (D-22), and payout transfers.
 
 **6. Resource Hub**
 - **Features:** eBooks, workbooks, recommended software, partner picks (adults only).
@@ -63,50 +63,50 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 ### StudyMate subjects
 
 **Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete, in three class groups: Primary 1–2, 3–4 and 5–6
-- ✅ Basic Science and Technology (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
-- ✅ Cultural and Creative Arts (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
-- ✅ English Language (10 topics: 3 in P1–2, 4 in P3–4, 3 in P5–6)
-- ✅ Mathematics (12 topics: 3 in P1–2, 4 in P3–4, 5 in P5–6)
-- ✅ Quantitative Reasoning (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
-- ✅ Social Studies (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
-- ✅ Verbal Reasoning (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ Basic Science and Technology (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ Cultural and Creative Arts (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ English Language (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ Mathematics (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ Quantitative Reasoning (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ Social Studies (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
+- ✅ Verbal Reasoning (24 topics: 8 in P1–2, 8 in P3–4, 8 in P5–6)
 
 **Middle School (JSS 1–3, ages 11–14)** — 9 of 9 complete
-- ✅ Basic Science (7 topics)
-- ✅ Basic Technology (6 topics)
-- ✅ Business Studies (6 topics)
-- ✅ Civic Education (5 topics)
-- ✅ Computer Studies (6 topics)
-- ✅ English Language (6 topics)
-- ✅ French (6 topics)
-- ✅ Mathematics (9 topics)
-- ✅ Social Studies (6 topics)
+- ✅ Basic Science (24 topics)
+- ✅ Basic Technology (24 topics)
+- ✅ Business Studies (24 topics)
+- ✅ Civic Education (24 topics)
+- ✅ Computer Studies (24 topics)
+- ✅ English Language (24 topics)
+- ✅ French (24 topics)
+- ✅ Mathematics (24 topics)
+- ✅ Social Studies (24 topics)
 
 **High School (SSS 1–3, ages 14–18)** — 14 of 14 complete
-- ✅ Agricultural Science (6 topics)
-- ✅ Biology (8 topics)
-- ✅ Chemistry (8 topics)
-- ✅ Civic Education (6 topics)
-- ✅ Computer Science (7 topics)
-- ✅ Economics (8 topics)
-- ✅ English Language (6 topics)
-- ✅ Financial Accounting (6 topics)
-- ✅ Further Mathematics (8 topics)
-- ✅ Geography (6 topics)
-- ✅ Government (6 topics)
-- ✅ Literature in English (6 topics)
-- ✅ Mathematics (10 topics)
-- ✅ Physics (7 topics)
+- ✅ Agricultural Science (25 topics)
+- ✅ Biology (24 topics)
+- ✅ Chemistry (24 topics)
+- ✅ Civic Education (24 topics)
+- ✅ Computer Science (24 topics)
+- ✅ Economics (25 topics)
+- ✅ English Language (24 topics)
+- ✅ Financial Accounting (24 topics)
+- ✅ Further Mathematics (24 topics)
+- ✅ Geography (24 topics)
+- ✅ Government (24 topics)
+- ✅ Literature in English (24 topics)
+- ✅ Mathematics (24 topics)
+- ✅ Physics (26 topics)
 
 **A-Level (ages 16–18)** — 8 of 8 complete
-- ✅ Biology (7 topics)
-- ✅ Chemistry (5 topics)
-- ✅ Computer Science (7 topics)
-- ✅ Economics (5 topics)
-- ✅ English Literature (6 topics)
-- ✅ Further Mathematics (5 topics)
-- ✅ Mathematics (5 topics)
-- ✅ Physics (7 topics)
+- ✅ Biology (24 topics)
+- ✅ Chemistry (24 topics)
+- ✅ Computer Science (24 topics)
+- ✅ Economics (24 topics)
+- ✅ English Literature (24 topics)
+- ✅ Further Mathematics (24 topics)
+- ✅ Mathematics (24 topics)
+- ✅ Physics (24 topics)
 
 ### TechKids courses
 
