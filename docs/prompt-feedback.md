@@ -45,7 +45,9 @@
 | [PL-037](#pl-037) | Now add more courses content to ensure more content are available for the app to be more ready for use | 2026-12-02 22:05 | 2 |
 | [PL-038](#pl-038) | Now can you write the remaining techkids courses with all their contents then make the elementary 1&2, 3&4, 5& | 2026-12-03 06:30 | 5 |
 | [PL-039](#pl-039) | now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary study | 2026-12-03 07:00 | 1 |
-| [PL-040](#pl-040) | Now write the progress content Here | 2026-12-03 07:29 | 0 |
+| [PL-040](#pl-040) | Now write the progress content Here | 2026-12-03 07:29 | 2 |
+| [PL-041](#pl-041) | Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics  | 2026-12-03 07:53 | 7 |
+| [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 0 |
 
 ---
 
@@ -3483,8 +3485,6 @@ All of this content is still a draft until subject experts review it, which is a
 
 > Now write the progress content Here
 
-_No finished reply recorded._
-
 ### Reply · 2026-12-03 07:29 UTC
 
 Here is the current progress summary. It is the same as [docs/progress.md](docs/progress.md), checked against the content tracker on 3 Dec 2026.
@@ -3642,3 +3642,156 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - ✅ **Weekly Cup** (lead feature): a tournament every week for each age group — Q-Maths sprint, Word Grid cup board and chess puzzles — with combined standings and gold, silver and bronze
 - ✅ Leagues: weekly XP leagues from Bronze to Diamond (ages 12+)
 - ✅ Olympiad (lead feature): daily challenge, contests by age division, judging, leaderboards, certificates (one demo contest)
+
+### Reply after a CI or GitHub notice · 2026-12-03 07:46 UTC
+
+CI passed on the latest commit (64ba37d) in [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1): lint, PHPUnit with the smoke and end-to-end tests, and static analysis. That run includes all the A-Level content and the Elementary class-group work.
+
+---
+
+## PL-041
+
+**Prompt** (2026-12-03 07:53 UTC):
+
+> Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics in each subject to cover all topic areas.
+
+### Reply after a context continuation · 2026-12-03 08:46 UTC
+
+Waiting for the accessibility check and CI to report back.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:15 UTC
+
+The earlier CI failures all have one cause: the generated `docs/functionality-summary.md` was out of date. The topic counts changed and the summary wasn't regenerated. Commit a956d99 includes the regenerated file, so its run should pass. I'm waiting for that run and for the accessibility check.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:16 UTC
+
+Waiting for CI on d2e5a9c and the accessibility check.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:16 UTC
+
+That notification is for a956d99, which d2e5a9c already fixes. Waiting for CI on d2e5a9c.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:17 UTC
+
+Waiting for CI on d2e5a9c.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:17 UTC
+
+Waiting for CI on d2e5a9c and the accessibility check.
+
+### Reply after a CI or GitHub notice · 2026-12-03 09:18 UTC
+
+Lint and static analysis passed on d2e5a9c. Waiting for PHPUnit, smoke and E2E.
+
+---
+
+## PL-042
+
+**Prompt** (2026-12-03 09:18 UTC):
+
+> now write the progress content here
+
+_No finished reply recorded._
+
+### Reply · 2026-12-03 09:19 UTC
+
+Every StudyMate subject now has at least 24 topics, and all 20 EdNet courses are written. That brings StudyMate from 269 to 916 topics and 4,580 practice questions. It's all committed and pushed to PR #1 (https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+
+Checks:
+- **Passed locally:** content validation, PHPUnit (790 tests), lint, the generated-doc checks, the smoke test (75 URLs), the sign-in journeys and the browser tests (17).
+- **CI:** the main CI job ("PHPUnit, smoke and end-to-end") failed on my earlier pushes. The cause was one out-of-date generated file, `docs/functionality-summary.md`. I regenerated it from a freshly seeded database and pushed the fix as d2e5a9c. Lint and code style have passed on that commit; the main CI job was still running when I wrote this.
+- **Accessibility check:** still running. All 268 pages checked so far pass.
+
+Here is the progress summary, from `docs/progress.md`:
+
+## IQSkool progress
+
+Six modules (the Olympiad is part of MindGames). "Done" means content written and checked today. "Full" is the target for every subject or course.
+
+**1. StudyMate (school subjects, ages 5–18)**
+- **Features:** lessons, practice with hints, placement test, Elementary class groups with gap checks, roadmap, spaced review and progress.
+  - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan and level, taught by the IQSkool lead tutor. Learners taught by a school or an eTutor educator are in that educator's class instead.
+- **Scope:** 38 subjects and 916 topics, across Elementary, Middle School, High School and A-Level. Every subject has at least 24 topics, covering all its syllabus areas.
+- **Done:** all 38 subjects and all 916 topics, with 4,580 practice questions.
+  - Elementary has 168 topics, Middle School 216, High School 340 and A-Level 192.
+- **Elementary class groups:** Primary 1–2, 3–4 and 5–6, with 56 topics each. Each of the 7 subjects has 8 topics in every group.
+  - Each group has its own tab listing all 7 subjects, with mastery and a gap check.
+  - The roadmap closes earlier gaps first.
+- **Full:** each topic has 2–4 lessons, 40+ practice questions, an 8–10 question end-of-topic quiz, and labs where useful. That is about 10,000 questions in total.
+- **Next:** deeper practice banks, end-of-topic quizzes and labs, then review by subject experts.
+
+**2. TechKids (coding and digital skills)**
+- **Features:** courses, coding labs, challenges, quizzes, project board, portfolio and certificate.
+- **Done:** all 23 courses (171 modules) with 513 quiz questions: 11 Pro, 6 Elite and 6 Genius.
+- **Next:** interactive labs with automatic checks, projects marked with a rubric, and certificates for every course.
+
+**3. ExamPrep (exam practice)**
+- **Features:** mocks, a CBT simulator, mock reports, predicted scores and blueprints.
+- **Done:** the engine works. Mocks run for:
+  - Common Entrance (60 questions)
+  - BECE (90)
+  - WAEC and NECO (140 each)
+  - JAMB (120)
+  - A-Level (80)
+- **Next:** IGCSE, SAT and post-UTME mocks, theory and practical papers, and licensed past questions.
+
+**4. MindGames, the Weekly Cup and the Olympiad**
+- **Done:**
+  - All 6 games are playable: chess, Q-Maths Quest, word tiles, Word Grid, Q-Code and Q-Lang.
+  - The Weekly Cup runs every week for each age group.
+  - Weekly XP leagues are running.
+  - The Olympiad engine works, with one demo contest.
+- **Full:** levelled puzzle packs per age band, live play against other learners, seasonal leagues, and an Olympiad problem set for each division every season.
+
+**5. EdNet (teachers, parents and school leaders)**
+- **Features:** CPD courses, certificates, appraisal, planner, gradebook, communities, mentoring, jobs, eTutor invite links, direct eTutoring classes and a monthly live classroom.
+- **Done:** all 20 courses (82 modules) with 246 quiz questions. This now includes AI in the Classroom, Differentiated Instruction and Teaching Coding.
+- **Next:**
+  - A teaching resources library.
+  - For eTutor: a built-in video room, automatic credits for lessons not delivered, and payout transfers.
+
+**6. Resource Hub**
+- **Done:** the store and reader work, with 1 sample eBook.
+- **Full:** eBooks and workbooks for each level and subject, plus reviewed software and partner lists.
+
+**Every module:** all content needs a subject expert to review it before launch.
+
+### StudyMate subjects (✅ = complete)
+
+**Elementary:** 7 of 7, each with 24 topics (8 per class group)
+- Basic Science and Technology
+- Cultural and Creative Arts
+- English Language
+- Mathematics
+- Quantitative Reasoning
+- Social Studies
+- Verbal Reasoning
+
+**Middle School:** 9 of 9, each with 24 topics
+- Basic Science, Basic Technology, Business Studies
+- Civic Education, Computer Studies, English Language
+- French, Mathematics, Social Studies
+
+**High School:** 14 of 14
+- 24 topics each: Biology, Chemistry, Civic Education, Computer Science, English Language, Financial Accounting, Further Mathematics, Geography, Government, Literature in English and Mathematics.
+- Agricultural Science and Economics have 25 topics; Physics has 26.
+
+**A-Level:** 8 of 8, each with 24 topics
+- Biology, Chemistry, Computer Science, Economics
+- English Literature, Further Mathematics, Mathematics, Physics
+
+### TechKids courses: 23 of 23 ✅
+- **Pro:**
+  - App Design, Business Development and Entrepreneurship, Computer Literacy and Microsoft Office
+  - Data Analysis, Digital Marketing, Graphics Design, Media Production
+  - Project Management, Python, Scratch, Web Design
+- **Elite:** Business Intelligence, Computer Networking, Game Development, IoT and Robotics, Java, Mobile App Development.
+- **Genius:** AI Engineering, Cloud Computing, Cybersecurity, Data Science, System Administration, Web3.
+
+### ExamPrep mocks
+- ✅ Common Entrance, BECE, WAEC, NECO, JAMB and A-Level.
+- 📝 IGCSE, SAT and Post-UTME need their own subject mapping.
+
+### MindGames
+- ✅ Chess, Q-Maths Quest, Q-Code Quest, word tiles, Word Grid and Q-Lang.
+- ✅ Weekly Cup, XP leagues (Bronze to Diamond) and the Olympiad (one demo contest).

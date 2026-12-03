@@ -316,6 +316,23 @@
 
 ---
 
+#### PL-042 — Show the updated progress content in the chat
+
+**Prompt (verbatim):**
+
+> now write the progress content here
+
+**Interpretation and assumptions**
+- Same as PL-040: "here" means the chat reply. The reply gives the current [progress.md](./progress.md) after PL-041 (916 StudyMate topics, all 20 EdNet courses), without the demo sign-in section, plus a short status of PL-041's checks.
+
+**What changed**
+- No content changed. The functionality summary was regenerated from a fresh database (EdNet: 20 of 20 live) because CI's generated-doc check failed on the earlier PL-041 pushes.
+
+**Verification**
+- Figures checked against [content-tracker.md](./content-tracker.md): 916 of 916 topics, 4,580 practice questions; 513 TechKids and 246 EdNet quiz questions.
+
+---
+
 #### PL-041 — Finish the EdNet courses and give every StudyMate subject at least 24 topics
 
 **Prompt (verbatim):**
