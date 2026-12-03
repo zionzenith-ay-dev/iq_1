@@ -46,7 +46,7 @@ function escrow_split(int $total, int $unitsTotal, int $feeBps, int $before, int
 
 /** Open a hold for a paid item (idempotent per source). Returns the hold id. */
 function escrow_hold_create(string $sourceType, string $sourceId, array $invoice, string $tutorId, string $payerId, string $learnerId, ?string $orgId,
-                            int $total, int $feeBps, string $unit, int $unitsTotal, string $endsOn): string
+    int $total, int $feeBps, string $unit, int $unitsTotal, string $endsOn): string
 {
     $existing = escrow_hold_for($sourceType, $sourceId);
     if ($existing !== null) {
@@ -333,8 +333,8 @@ function escrow_entries(string $holdId, int $limit = 50): array
 /** Totals for a tutor: held (future classes), waiting (delivered, in the dispute window) and released. */
 function escrow_tutor_totals(string $userId): array
 {
-    $r = db_one("SELECT COALESCE(SUM(h.total_minor - h.released_minor - h.fee_minor - h.refunded_minor), 0) AS held, COALESCE(SUM(h.released_minor), 0) AS released
-                 FROM bil_escrow_holds h WHERE h.tutor_user_id = ?", [$userId]);
+    $r = db_one('SELECT COALESCE(SUM(h.total_minor - h.released_minor - h.fee_minor - h.refunded_minor), 0) AS held, COALESCE(SUM(h.released_minor), 0) AS released
+                 FROM bil_escrow_holds h WHERE h.tutor_user_id = ?', [$userId]);
     $w = db_one("SELECT COALESCE(SUM(e.tutor_minor), 0) AS n FROM bil_escrow_entries e JOIN bil_escrow_holds h ON h.id = e.hold_id
                  WHERE h.tutor_user_id = ? AND e.kind = 'release' AND e.status IN ('waiting','disputed')", [$userId]);
     return ['held' => (int) $r['held'], 'waiting' => (int) $w['n'], 'released' => (int) $r['released']];

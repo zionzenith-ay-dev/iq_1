@@ -362,7 +362,7 @@ function mentoring_session_schedule(array $tutor, array $input): array
 /** Complete a session that has started: notes for the family, and its minutes released from escrow. */
 function mentoring_session_complete(array $tutor, string $id, string $notes): array
 {
-    $x = db_one("SELECT * FROM en_mentor_sessions WHERE id = ? AND tutor_user_id = ?", [$id, $tutor['id']]);
+    $x = db_one('SELECT * FROM en_mentor_sessions WHERE id = ? AND tutor_user_id = ?', [$id, $tutor['id']]);
     $notes = trim($notes);
     if ($x === null || $x['status'] !== 'scheduled') {
         return ['ok' => false, 'error' => t('tutoring.err_not_found')];

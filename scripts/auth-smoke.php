@@ -2307,9 +2307,9 @@ if ($localSite) {
         && (int) $hold39['units_refunded'] === 1 && (int) $hold39['units_released'] === 2
         && db_one("SELECT 1 AS x FROM bil_refunds WHERE requested_by = ? AND reason LIKE 'Escrow:%' AND status = 'requested'", [$parent39['id']]) !== null);
     submit('/finance/payouts', '/handlers/payouts', ['action' => 'approve']);
-    check('finance approves pending payouts', db_one("SELECT status FROM en_payouts WHERE id = ?", [$e39b['payout_id']])['status'] === 'approved');
+    check('finance approves pending payouts', db_one('SELECT status FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['status'] === 'approved');
     submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
-    check('the approver cannot send the same payouts (two-person rule)', db_one("SELECT status FROM en_payouts WHERE id = ?", [$e39b['payout_id']])['status'] === 'approved');
+    check('the approver cannot send the same payouts (two-person rule)', db_one('SELECT status FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['status'] === 'approved');
     staff_sign_in('admin@demo.iqskool.com');
     submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
     $po39 = db_one('SELECT * FROM en_payouts WHERE id = ?', [$e39b['payout_id']]);
