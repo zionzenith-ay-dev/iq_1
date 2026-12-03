@@ -322,6 +322,501 @@
       ]
     },
     {
+      "code": "myself",
+      "title": "Myself",
+      "summary": "Talk about my name, age, body, likes and feelings, and how every person is special.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Every person is special. We each have a name, an age, things we like and feelings that change.",
+        "sections": [
+          {
+            "heading": "About me",
+            "body": [
+              "My name, my age, where I live, my family, my favourite food and games."
+            ]
+          },
+          {
+            "heading": "My feelings",
+            "body": [
+              "Happy, sad, angry, scared, excited. It is good to talk about feelings with a trusted adult."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What should you do when you feel angry?",
+          "steps": [
+            "Anger is a normal feeling.",
+            "Calm down, breathe slowly and tell a trusted adult."
+          ],
+          "answer": "Breathe slowly, calm down and talk to a trusted adult"
+        },
+        "key_points": [
+          "Everyone is special and different.",
+          "Feelings are normal.",
+          "Talk to a trusted adult about feelings."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a feeling?",
+          "options": [
+            "rice",
+            "blue",
+            "happy",
+            "table"
+          ],
+          "answer": 2,
+          "hint": "Emotion.",
+          "explain": "Happy."
+        },
+        {
+          "q": "Everyone is…",
+          "options": [
+            "bad",
+            "special",
+            "the same",
+            "unimportant"
+          ],
+          "answer": 1,
+          "hint": "Unique.",
+          "explain": "Special."
+        },
+        {
+          "q": "If you feel sad, you can…",
+          "options": [
+            "talk to a trusted adult",
+            "hide it forever",
+            "hurt someone",
+            "break things"
+          ],
+          "answer": 0,
+          "hint": "Get help.",
+          "explain": "Talk."
+        },
+        {
+          "q": "My name tells people…",
+          "options": [
+            "what I ate",
+            "the weather",
+            "my teacher's age",
+            "who I am"
+          ],
+          "answer": 3,
+          "hint": "Identity.",
+          "explain": "Who I am."
+        },
+        {
+          "q": "Taking deep breaths helps you…",
+          "options": [
+            "grow taller",
+            "sleep at school",
+            "calm down",
+            "run faster"
+          ],
+          "answer": 2,
+          "hint": "Relax.",
+          "explain": "Calm down."
+        }
+      ]
+    },
+    {
+      "code": "good-manners-and-greetings",
+      "title": "Good manners and greetings",
+      "summary": "Use polite words and greet people in ways that show respect in Nigerian cultures.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Good manners show respect for others. Greetings are very important in Nigerian cultures.",
+        "sections": [
+          {
+            "heading": "Magic words",
+            "body": [
+              "Please, thank you, sorry, excuse me. Wait your turn and do not interrupt."
+            ]
+          },
+          {
+            "heading": "Greeting elders",
+            "body": [
+              "Many Yoruba children prostrate or kneel; Igbo and Hausa children bow or greet with respect. We greet in the morning, afternoon and evening."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A friend lends you a pencil. What do you say?",
+          "steps": [
+            "Someone has helped you.",
+            "Show you are grateful."
+          ],
+          "answer": "Thank you"
+        },
+        "key_points": [
+          "Say please, thank you and sorry.",
+          "Greet elders respectfully.",
+          "Wait your turn."
+        ]
+      },
+      "practice": [
+        {
+          "q": "When you ask for something, you say…",
+          "options": [
+            "give me now",
+            "nothing",
+            "please",
+            "go away"
+          ],
+          "answer": 2,
+          "hint": "Polite.",
+          "explain": "Please."
+        },
+        {
+          "q": "When you hurt someone by mistake, say…",
+          "options": [
+            "goodbye",
+            "sorry",
+            "thank you",
+            "hello"
+          ],
+          "answer": 1,
+          "hint": "Apologise.",
+          "explain": "Sorry."
+        },
+        {
+          "q": "In the morning we greet people with…",
+          "options": [
+            "good morning",
+            "good night",
+            "goodbye",
+            "well done"
+          ],
+          "answer": 0,
+          "hint": "Time of day.",
+          "explain": "Good morning."
+        },
+        {
+          "q": "Greeting elders respectfully shows…",
+          "options": [
+            "rudeness",
+            "laziness",
+            "anger",
+            "good manners"
+          ],
+          "answer": 3,
+          "hint": "Respect.",
+          "explain": "Good manners."
+        },
+        {
+          "q": "Talking while someone else is talking is…",
+          "options": [
+            "greeting",
+            "helping",
+            "interrupting",
+            "listening"
+          ],
+          "answer": 2,
+          "hint": "Rude.",
+          "explain": "Interrupting."
+        }
+      ]
+    },
+    {
+      "code": "our-home",
+      "title": "Our home",
+      "summary": "Name the rooms and things in a home and how family members keep it clean and safe.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A home gives us shelter, safety and a place to rest with our family.",
+        "sections": [
+          {
+            "heading": "Parts of a home",
+            "body": [
+              "Sitting room, bedroom, kitchen, bathroom, toilet, store and compound. Homes can be bungalows, flats, compounds or huts."
+            ]
+          },
+          {
+            "heading": "Caring for the home",
+            "body": [
+              "Sweep, wash plates, tidy toys, dispose of refuse properly and keep the compound clean. Everyone has a job."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is food usually cooked?",
+          "steps": [
+            "Each room has a use.",
+            "Cooking happens in the kitchen."
+          ],
+          "answer": "In the kitchen"
+        },
+        "key_points": [
+          "A home gives shelter and safety.",
+          "Each room has a use.",
+          "Everyone helps keep it clean."
+        ]
+      },
+      "practice": [
+        {
+          "q": "We sleep in the…",
+          "options": [
+            "bedroom",
+            "kitchen",
+            "store",
+            "compound"
+          ],
+          "answer": 0,
+          "hint": "Rest.",
+          "explain": "Bedroom."
+        },
+        {
+          "q": "Visitors are usually welcomed in the…",
+          "options": [
+            "toilet",
+            "store",
+            "kitchen",
+            "sitting room"
+          ],
+          "answer": 3,
+          "hint": "Living room.",
+          "explain": "Sitting room."
+        },
+        {
+          "q": "A house gives us…",
+          "options": [
+            "rain",
+            "traffic",
+            "shelter",
+            "homework"
+          ],
+          "answer": 2,
+          "hint": "Protection.",
+          "explain": "Shelter."
+        },
+        {
+          "q": "Refuse should be put in a…",
+          "options": [
+            "bedroom",
+            "waste bin",
+            "gutter",
+            "river"
+          ],
+          "answer": 1,
+          "hint": "Proper disposal.",
+          "explain": "Bin."
+        },
+        {
+          "q": "Who should help keep the home clean?",
+          "options": [
+            "everyone in the family",
+            "only mother",
+            "only visitors",
+            "nobody"
+          ],
+          "answer": 0,
+          "hint": "Shared duties.",
+          "explain": "Everyone."
+        }
+      ]
+    },
+    {
+      "code": "clothing",
+      "title": "Clothing",
+      "summary": "Know why we wear clothes, the clothes for different weather and occasions, and Nigerian traditional dress.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Clothes protect our bodies, keep us decent and show our culture.",
+        "sections": [
+          {
+            "heading": "Why we wear clothes",
+            "body": [
+              "To protect us from sun, rain and cold, to cover the body, and for school uniforms, sports and ceremonies."
+            ]
+          },
+          {
+            "heading": "Traditional dress",
+            "body": [
+              "Agbada and buba (Yoruba), isiagu and wrapper (Igbo), babban riga (Hausa), and fabrics like aso-oke, ankara and akwete."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What should you wear on a rainy day?",
+          "steps": [
+            "Rain makes us wet and cold.",
+            "A raincoat or umbrella and closed shoes keep us dry."
+          ],
+          "answer": "A raincoat (or umbrella) and closed shoes"
+        },
+        "key_points": [
+          "Clothes protect and cover us.",
+          "Choose clothes for the weather and occasion.",
+          "Nigeria has rich traditional dress."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A babban riga is traditional dress of the…",
+          "options": [
+            "Hausa",
+            "Igbo",
+            "Yoruba",
+            "Ijaw"
+          ],
+          "answer": 0,
+          "hint": "Flowing gown.",
+          "explain": "Hausa."
+        },
+        {
+          "q": "On a hot sunny day we wear…",
+          "options": [
+            "heavy coats",
+            "woollen hats",
+            "three sweaters",
+            "light clothes"
+          ],
+          "answer": 3,
+          "hint": "Stay cool.",
+          "explain": "Light clothes."
+        },
+        {
+          "q": "Clothes worn by all pupils in a school are…",
+          "options": [
+            "pyjamas",
+            "raincoats",
+            "uniforms",
+            "costumes"
+          ],
+          "answer": 2,
+          "hint": "Same clothes.",
+          "explain": "Uniforms."
+        },
+        {
+          "q": "Isiagu is traditional dress of the…",
+          "options": [
+            "Tiv",
+            "Igbo",
+            "Hausa",
+            "Kanuri"
+          ],
+          "answer": 1,
+          "hint": "Lion-head pattern.",
+          "explain": "Igbo."
+        },
+        {
+          "q": "Clothes should be kept…",
+          "options": [
+            "clean and neat",
+            "dirty",
+            "torn",
+            "wet"
+          ],
+          "answer": 0,
+          "hint": "Hygiene.",
+          "explain": "Clean."
+        }
+      ]
+    },
+    {
+      "code": "food-we-eat",
+      "title": "Food we eat",
+      "summary": "Name common Nigerian foods, where food comes from, and why we share meals.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Food gives us energy and helps us grow. Farmers grow food, traders sell it and families cook it.",
+        "sections": [
+          {
+            "heading": "Where food comes from",
+            "body": [
+              "Plants (yam, cassava, rice, beans, fruits, vegetables) and animals (meat, fish, eggs, milk)."
+            ]
+          },
+          {
+            "heading": "Nigerian dishes",
+            "body": [
+              "Jollof rice, pounded yam and egusi, tuwo and miyan kuka, amala and ewedu, moi moi, akara, suya."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which food comes from an animal: garri, egg or yam?",
+          "steps": [
+            "Garri and yam come from plants.",
+            "Eggs come from hens."
+          ],
+          "answer": "Egg"
+        },
+        "key_points": [
+          "Food comes from plants and animals.",
+          "Farmers grow food.",
+          "Wash hands before eating."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Garri is made from…",
+          "options": [
+            "maize",
+            "beans",
+            "rice",
+            "cassava"
+          ],
+          "answer": 3,
+          "hint": "Root crop.",
+          "explain": "Cassava."
+        },
+        {
+          "q": "Which food comes from a plant?",
+          "options": [
+            "beef",
+            "egg",
+            "yam",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "Grown.",
+          "explain": "Yam."
+        },
+        {
+          "q": "Moi moi is made from…",
+          "options": [
+            "plantain",
+            "beans",
+            "rice",
+            "yam"
+          ],
+          "answer": 1,
+          "hint": "Steamed pudding.",
+          "explain": "Beans."
+        },
+        {
+          "q": "People who grow food are…",
+          "options": [
+            "farmers",
+            "drivers",
+            "tailors",
+            "pilots"
+          ],
+          "answer": 0,
+          "hint": "Farming.",
+          "explain": "Farmers."
+        },
+        {
+          "q": "Before eating we should…",
+          "options": [
+            "play in sand",
+            "sleep",
+            "run",
+            "wash our hands"
+          ],
+          "answer": 3,
+          "hint": "Hygiene.",
+          "explain": "Wash hands."
+        }
+      ]
+    },
+    {
       "code": "culture-and-festivals",
       "title": "Culture and festivals",
       "summary": "Nigerian cultures, languages, foods, dress and festivals such as Eid, Christmas, Argungu and Durbar.",
@@ -625,6 +1120,501 @@
       ]
     },
     {
+      "code": "our-physical-environment",
+      "title": "Our physical environment",
+      "summary": "Describe land, water and weather features around us, such as hills, rivers, plains and seasons.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Our physical environment is the natural world around us: land, water, plants and weather.",
+        "sections": [
+          {
+            "heading": "Landforms and water",
+            "body": [
+              "Hills, mountains (Obudu, Chappal Waddi), plateaus (Jos), plains, valleys. Rivers (Niger, Benue), lakes (Chad), the Atlantic Ocean."
+            ]
+          },
+          {
+            "heading": "Seasons in Nigeria",
+            "body": [
+              "Rainy season (about April–October) and dry season (about November–March), with the cold, dusty harmattan wind from the Sahara."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which two great rivers meet at Lokoja?",
+          "steps": [
+            "Nigeria's largest rivers join at the confluence.",
+            "They are the Niger and the Benue."
+          ],
+          "answer": "The River Niger and River Benue"
+        },
+        "key_points": [
+          "Landforms: hills, plateaus, plains, valleys.",
+          "Rivers Niger and Benue meet at Lokoja.",
+          "Rainy and dry seasons; harmattan."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Jos Plateau is a…",
+          "options": [
+            "highland",
+            "river",
+            "ocean",
+            "desert"
+          ],
+          "answer": 0,
+          "hint": "High flat land.",
+          "explain": "Highland."
+        },
+        {
+          "q": "The dry, dusty wind from the Sahara is the…",
+          "options": [
+            "monsoon",
+            "tornado",
+            "breeze",
+            "harmattan"
+          ],
+          "answer": 3,
+          "hint": "Dry season.",
+          "explain": "Harmattan."
+        },
+        {
+          "q": "The longest river in Nigeria is the…",
+          "options": [
+            "Ogun",
+            "Kaduna",
+            "Niger",
+            "Benue"
+          ],
+          "answer": 2,
+          "hint": "Named the country.",
+          "explain": "Niger."
+        },
+        {
+          "q": "Lake Chad is in the…",
+          "options": [
+            "centre",
+            "north-east",
+            "south-west",
+            "south-south"
+          ],
+          "answer": 1,
+          "hint": "Borno.",
+          "explain": "North-east."
+        },
+        {
+          "q": "Nigeria's rainy season is roughly…",
+          "options": [
+            "April to October",
+            "December only",
+            "January to March",
+            "all year"
+          ],
+          "answer": 0,
+          "hint": "Wet months.",
+          "explain": "April–October."
+        }
+      ]
+    },
+    {
+      "code": "maps-and-directions",
+      "title": "Maps and directions",
+      "summary": "Read simple maps using a key, compass directions and scale.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A map is a drawing of a place seen from above. It uses symbols, directions and a scale.",
+        "sections": [
+          {
+            "heading": "Compass points",
+            "body": [
+              "North, South, East, West. On most maps north is at the top. The sun rises in the east and sets in the west."
+            ]
+          },
+          {
+            "heading": "Key and scale",
+            "body": [
+              "A key explains the symbols (blue line = river). A scale shows real distance: 1 cm = 1 km."
+            ]
+          }
+        ],
+        "example": {
+          "question": "On a map with 1 cm = 2 km, two towns are 5 cm apart. How far apart are they really?",
+          "steps": [
+            "Each cm is 2 km.",
+            "5 × 2 = 10."
+          ],
+          "answer": "10 km"
+        },
+        "key_points": [
+          "North is usually at the top.",
+          "The key explains symbols.",
+          "The scale converts map distance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The sun rises in the…",
+          "options": [
+            "west",
+            "north",
+            "south",
+            "east"
+          ],
+          "answer": 3,
+          "hint": "Sunrise.",
+          "explain": "East."
+        },
+        {
+          "q": "The part of a map that explains symbols is the…",
+          "options": [
+            "scale",
+            "border",
+            "key",
+            "title"
+          ],
+          "answer": 2,
+          "hint": "Legend.",
+          "explain": "Key."
+        },
+        {
+          "q": "The opposite of north is…",
+          "options": [
+            "up",
+            "south",
+            "east",
+            "west"
+          ],
+          "answer": 1,
+          "hint": "Compass.",
+          "explain": "South."
+        },
+        {
+          "q": "A map scale of 1 cm = 1 km, 7 cm on the map is…",
+          "options": [
+            "7 km",
+            "1 km",
+            "70 km",
+            "0.7 km"
+          ],
+          "answer": 0,
+          "hint": "Multiply.",
+          "explain": "7 km."
+        },
+        {
+          "q": "On most maps, north is at the…",
+          "options": [
+            "bottom",
+            "left",
+            "right",
+            "top"
+          ],
+          "answer": 3,
+          "hint": "Convention.",
+          "explain": "Top."
+        }
+      ]
+    },
+    {
+      "code": "peoples-and-languages-of-nigeria",
+      "title": "Peoples and languages of Nigeria",
+      "summary": "Learn about Nigeria's many ethnic groups and languages and why unity in diversity matters.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Nigeria has over 250 ethnic groups and more than 500 languages. Our differences make the nation rich.",
+        "sections": [
+          {
+            "heading": "Major groups",
+            "body": [
+              "Hausa-Fulani (north), Yoruba (south-west), Igbo (south-east), and many others such as Ijaw, Kanuri, Ibibio, Tiv, Edo, Nupe and Efik."
+            ]
+          },
+          {
+            "heading": "Unity in diversity",
+            "body": [
+              "English is the official language. Respecting other people's languages, food and customs helps Nigerians live in peace."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is Nigeria's official language and why is it useful?",
+          "steps": [
+            "Nigeria has hundreds of languages.",
+            "English is used in government and schools so people can communicate."
+          ],
+          "answer": "English; it lets people from different groups communicate"
+        },
+        "key_points": [
+          "Over 250 ethnic groups.",
+          "English is the official language.",
+          "Respect builds unity."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The official language of Nigeria is…",
+          "options": [
+            "English",
+            "Hausa",
+            "Yoruba",
+            "French"
+          ],
+          "answer": 0,
+          "hint": "Government and schools.",
+          "explain": "English."
+        },
+        {
+          "q": "The Yoruba mainly live in the…",
+          "options": [
+            "north-east",
+            "south-east",
+            "north-west",
+            "south-west"
+          ],
+          "answer": 3,
+          "hint": "Lagos, Oyo.",
+          "explain": "South-west."
+        },
+        {
+          "q": "The Kanuri mainly live in…",
+          "options": [
+            "Enugu",
+            "Delta",
+            "Borno",
+            "Lagos"
+          ],
+          "answer": 2,
+          "hint": "North-east.",
+          "explain": "Borno."
+        },
+        {
+          "q": "Unity in diversity means…",
+          "options": [
+            "no languages",
+            "living together peacefully despite differences",
+            "everyone must be the same",
+            "one group only"
+          ],
+          "answer": 1,
+          "hint": "Respect.",
+          "explain": "Peace in difference."
+        },
+        {
+          "q": "Nigeria has about how many ethnic groups?",
+          "options": [
+            "over 250",
+            "3",
+            "36",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "Many.",
+          "explain": "Over 250."
+        }
+      ]
+    },
+    {
+      "code": "values-honesty-and-respect",
+      "title": "Values: honesty and respect",
+      "summary": "Practise honesty, respect, hard work and kindness at home, in school and in the community.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Values are the good ways we choose to behave. They help us live well with others.",
+        "sections": [
+          {
+            "heading": "Important values",
+            "body": [
+              "Honesty (telling the truth, not stealing), respect (for elders, others and their property), hard work, kindness, patience and obedience to good rules."
+            ]
+          },
+          {
+            "heading": "Values in action",
+            "body": [
+              "Returning lost property, helping a classmate, doing homework yourself, queuing patiently, apologising when wrong."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You find ₦500 on the school field. What is the honest thing to do?",
+          "steps": [
+            "The money belongs to someone else.",
+            "Take it to the teacher so the owner can get it back."
+          ],
+          "answer": "Hand it to the teacher"
+        },
+        "key_points": [
+          "Honesty: tell the truth, do not steal.",
+          "Respect people and property.",
+          "Kindness and hard work."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Copying in an exam is…",
+          "options": [
+            "kind",
+            "respectful",
+            "dishonest",
+            "clever"
+          ],
+          "answer": 2,
+          "hint": "Cheating.",
+          "explain": "Dishonest."
+        },
+        {
+          "q": "Helping a classmate who fell shows…",
+          "options": [
+            "pride",
+            "kindness",
+            "laziness",
+            "greed"
+          ],
+          "answer": 1,
+          "hint": "Caring.",
+          "explain": "Kindness."
+        },
+        {
+          "q": "Taking something that is not yours is…",
+          "options": [
+            "stealing",
+            "sharing",
+            "borrowing with permission",
+            "saving"
+          ],
+          "answer": 0,
+          "hint": "Dishonest.",
+          "explain": "Stealing."
+        },
+        {
+          "q": "Waiting in line patiently shows…",
+          "options": [
+            "anger",
+            "rudeness",
+            "greed",
+            "respect for others"
+          ],
+          "answer": 3,
+          "hint": "Orderliness.",
+          "explain": "Respect."
+        },
+        {
+          "q": "A hardworking pupil…",
+          "options": [
+            "copies others",
+            "avoids homework",
+            "does their work carefully",
+            "sleeps in class"
+          ],
+          "answer": 2,
+          "hint": "Effort.",
+          "explain": "Works carefully."
+        }
+      ]
+    },
+    {
+      "code": "markets-money-and-trade",
+      "title": "Markets, money and trade",
+      "summary": "Explain how markets work, why we use money, and how buyers and sellers trade.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Trade is buying and selling. Markets are places where buyers and sellers meet.",
+        "sections": [
+          {
+            "heading": "Money",
+            "body": [
+              "Before money, people used trade by barter (exchanging goods). Money (naira and kobo) makes buying easier because everyone accepts it."
+            ]
+          },
+          {
+            "heading": "Markets",
+            "body": [
+              "Famous markets: Balogun (Lagos), Kurmi (Kano), Ariaria (Aba), Onitsha Main Market. Some markets open daily; others on special days."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is money easier than barter?",
+          "steps": [
+            "In barter you need someone who wants exactly what you have.",
+            "Money is accepted by everyone and easy to carry."
+          ],
+          "answer": "Everyone accepts money, so you do not need an exact swap"
+        },
+        "key_points": [
+          "Trade is buying and selling.",
+          "Barter: exchanging goods.",
+          "Money is accepted by everyone."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Exchanging goods without money is…",
+          "options": [
+            "saving",
+            "banking",
+            "tax",
+            "barter"
+          ],
+          "answer": 3,
+          "hint": "Old system.",
+          "explain": "Barter."
+        },
+        {
+          "q": "Nigeria's currency is the…",
+          "options": [
+            "dollar",
+            "pound",
+            "naira",
+            "cedi"
+          ],
+          "answer": 2,
+          "hint": "₦.",
+          "explain": "Naira."
+        },
+        {
+          "q": "A person who sells in the market is a…",
+          "options": [
+            "judge",
+            "trader",
+            "pilot",
+            "farmer only"
+          ],
+          "answer": 1,
+          "hint": "Seller.",
+          "explain": "Trader."
+        },
+        {
+          "q": "Kurmi Market is in…",
+          "options": [
+            "Kano",
+            "Lagos",
+            "Aba",
+            "Ibadan"
+          ],
+          "answer": 0,
+          "hint": "Ancient market.",
+          "explain": "Kano."
+        },
+        {
+          "q": "100 kobo make…",
+          "options": [
+            "₦10",
+            "₦100",
+            "₦1 000",
+            "₦1"
+          ],
+          "answer": 3,
+          "hint": "Units.",
+          "explain": "₦1."
+        }
+      ]
+    },
+    {
       "code": "nigeria-states-and-symbols",
       "title": "Nigeria: states and symbols",
       "summary": "The 36 states and the FCT, Abuja, the flag, coat of arms, anthem and pledge.",
@@ -923,6 +1913,501 @@
           "answer": 1,
           "hint": "Serves people.",
           "explain": "Honest and fair."
+        }
+      ]
+    },
+    {
+      "code": "history-of-nigeria",
+      "title": "History of Nigeria",
+      "summary": "Trace Nigeria's story from early kingdoms through colonial rule to independence in 1960.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Nigeria's history includes great kingdoms, the colonial period and the struggle for independence.",
+        "sections": [
+          {
+            "heading": "Early kingdoms",
+            "body": [
+              "The Nok culture, the Kanem-Bornu empire, the Hausa city-states, the Oyo and Benin kingdoms, and Igbo village democracies."
+            ]
+          },
+          {
+            "heading": "Colonial rule and independence",
+            "body": [
+              "Britain colonised the area; in 1914 Lord Lugard amalgamated the Northern and Southern Protectorates. Nationalists such as Herbert Macaulay, Nnamdi Azikiwe, Obafemi Awolowo and Ahmadu Bello fought for self-rule. Nigeria became independent on 1 October 1960 and a republic in 1963."
+            ]
+          }
+        ],
+        "example": {
+          "question": "When did Nigeria become independent?",
+          "steps": [
+            "Independence Day is celebrated every year.",
+            "It is 1 October."
+          ],
+          "answer": "1 October 1960"
+        },
+        "key_points": [
+          "Great early kingdoms: Kanem-Bornu, Oyo, Benin.",
+          "Amalgamation in 1914.",
+          "Independence: 1 October 1960."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nigeria became independent in…",
+          "options": [
+            "1963",
+            "1999",
+            "1960",
+            "1914"
+          ],
+          "answer": 2,
+          "hint": "October 1.",
+          "explain": "1960."
+        },
+        {
+          "q": "The amalgamation of 1914 was done by…",
+          "options": [
+            "Queen Amina",
+            "Lord Lugard",
+            "Nnamdi Azikiwe",
+            "Herbert Macaulay"
+          ],
+          "answer": 1,
+          "hint": "Governor-General.",
+          "explain": "Lugard."
+        },
+        {
+          "q": "Nigeria became a republic in…",
+          "options": [
+            "1963",
+            "1960",
+            "1970",
+            "1914"
+          ],
+          "answer": 0,
+          "hint": "Three years later.",
+          "explain": "1963."
+        },
+        {
+          "q": "The first President of Nigeria was…",
+          "options": [
+            "Obafemi Awolowo",
+            "Ahmadu Bello",
+            "Tafawa Balewa",
+            "Nnamdi Azikiwe"
+          ],
+          "answer": 3,
+          "hint": "Zik.",
+          "explain": "Azikiwe."
+        },
+        {
+          "q": "Which was an early northern empire?",
+          "options": [
+            "Oyo",
+            "Nok only",
+            "Kanem-Bornu",
+            "Benin"
+          ],
+          "answer": 2,
+          "hint": "Around Lake Chad.",
+          "explain": "Kanem-Bornu."
+        }
+      ]
+    },
+    {
+      "code": "population-and-census",
+      "title": "Population and census",
+      "summary": "Explain population, how a census counts people and why population data matters for planning.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Population is the number of people living in a place. A census counts everyone so governments can plan.",
+        "sections": [
+          {
+            "heading": "Census",
+            "body": [
+              "A census is an official count of people, done by the National Population Commission. Nigeria is the most populous country in Africa, with over 200 million people."
+            ]
+          },
+          {
+            "heading": "Why it matters",
+            "body": [
+              "Population figures help plan schools, hospitals, roads, water and food. Rapid growth needs more services; many young people need education and jobs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a state need to know how many children live there?",
+          "steps": [
+            "Children need school places, teachers and books.",
+            "Knowing the number helps plan them."
+          ],
+          "answer": "To plan enough schools, teachers and health services"
+        },
+        "key_points": [
+          "A census counts the population.",
+          "Nigeria is Africa's most populous country.",
+          "Population data guides planning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "An official count of people is a…",
+          "options": [
+            "election",
+            "census",
+            "market",
+            "budget"
+          ],
+          "answer": 1,
+          "hint": "Counting.",
+          "explain": "Census."
+        },
+        {
+          "q": "The body that conducts Nigeria's census is the…",
+          "options": [
+            "National Population Commission",
+            "INEC",
+            "NNPC",
+            "NAFDAC"
+          ],
+          "answer": 0,
+          "hint": "NPC.",
+          "explain": "NPC."
+        },
+        {
+          "q": "Africa's most populous country is…",
+          "options": [
+            "Ghana",
+            "Egypt",
+            "Kenya",
+            "Nigeria"
+          ],
+          "answer": 3,
+          "hint": "Over 200 million.",
+          "explain": "Nigeria."
+        },
+        {
+          "q": "Population data helps government to…",
+          "options": [
+            "grow taller trees",
+            "print stamps",
+            "plan services",
+            "stop rain"
+          ],
+          "answer": 2,
+          "hint": "Planning.",
+          "explain": "Plan services."
+        },
+        {
+          "q": "A place with many people in a small area is…",
+          "options": [
+            "sparsely populated",
+            "densely populated",
+            "empty",
+            "a desert"
+          ],
+          "answer": 1,
+          "hint": "Density.",
+          "explain": "Densely populated."
+        }
+      ]
+    },
+    {
+      "code": "natural-resources-and-the-economy",
+      "title": "Natural resources and the economy",
+      "summary": "Identify Nigeria's natural resources, where they are found and how they support the economy.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Natural resources are useful things found in nature: land, water, forests, minerals and energy.",
+        "sections": [
+          {
+            "heading": "Resources and locations",
+            "body": [
+              "Crude oil and gas (Niger Delta), coal (Enugu), tin (Jos), limestone (Ogun, Cross River), bitumen (Ondo), gold (Zamfara), fertile land for cocoa, groundnuts and cotton."
+            ]
+          },
+          {
+            "heading": "Using them wisely",
+            "body": [
+              "Resources create jobs and income, but some run out. Diversify the economy and protect the environment."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why should Nigeria not depend only on crude oil?",
+          "steps": [
+            "Oil can run out and its price changes.",
+            "Agriculture, manufacturing and tech provide more stable jobs."
+          ],
+          "answer": "Oil is non-renewable and its price is unstable, so diversify"
+        },
+        "key_points": [
+          "Oil and gas: Niger Delta.",
+          "Coal: Enugu; tin: Jos.",
+          "Diversify and conserve."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Coal is mined mainly in…",
+          "options": [
+            "Kano",
+            "Enugu",
+            "Lagos",
+            "Sokoto"
+          ],
+          "answer": 1,
+          "hint": "Coal City.",
+          "explain": "Enugu."
+        },
+        {
+          "q": "Crude oil is found mainly in the…",
+          "options": [
+            "Niger Delta",
+            "Sahel",
+            "Jos Plateau",
+            "Lake Chad area only"
+          ],
+          "answer": 0,
+          "hint": "South-south.",
+          "explain": "Niger Delta."
+        },
+        {
+          "q": "Tin is mined on the…",
+          "options": [
+            "Atlantic coast",
+            "Niger Delta",
+            "Benue valley",
+            "Jos Plateau"
+          ],
+          "answer": 3,
+          "hint": "Plateau State.",
+          "explain": "Jos."
+        },
+        {
+          "q": "A resource that can run out is…",
+          "options": [
+            "endless",
+            "recycled",
+            "non-renewable",
+            "renewable"
+          ],
+          "answer": 2,
+          "hint": "Finite.",
+          "explain": "Non-renewable."
+        },
+        {
+          "q": "Cocoa is grown mainly in the…",
+          "options": [
+            "Lake Chad",
+            "south-west",
+            "far north",
+            "desert"
+          ],
+          "answer": 1,
+          "hint": "Forest belt.",
+          "explain": "South-west."
+        }
+      ]
+    },
+    {
+      "code": "drug-abuse-and-harmful-practices",
+      "title": "Drug abuse and harmful practices",
+      "summary": "Understand the dangers of drug abuse and harmful practices and where to get help.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Drug abuse is using drugs wrongly or using harmful substances. It damages health, families and futures.",
+        "sections": [
+          {
+            "heading": "Harmful substances",
+            "body": [
+              "Misuse of medicines, alcohol, cigarettes, cannabis, codeine syrups and tramadol. Effects: addiction, illness, poor school work, crime."
+            ]
+          },
+          {
+            "heading": "Staying safe",
+            "body": [
+              "Say no to peer pressure, take medicine only as prescribed, and talk to parents, teachers or counsellors. NDLEA fights illegal drugs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A friend offers you a \"special\" syrup to feel high. What should you do?",
+          "steps": [
+            "It may be codeine, which is addictive and harmful.",
+            "Refuse firmly, leave, and tell a trusted adult."
+          ],
+          "answer": "Say no, walk away and tell a trusted adult"
+        },
+        "key_points": [
+          "Drugs harm the body and mind.",
+          "Take medicine only as prescribed.",
+          "Say no to peer pressure and seek help."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Taking medicine without a prescription is…",
+          "options": [
+            "drug misuse",
+            "healthy",
+            "required",
+            "safe"
+          ],
+          "answer": 0,
+          "hint": "Wrong use.",
+          "explain": "Misuse."
+        },
+        {
+          "q": "The agency that fights illegal drugs in Nigeria is…",
+          "options": [
+            "INEC",
+            "NPC",
+            "NIPOST",
+            "NDLEA"
+          ],
+          "answer": 3,
+          "hint": "Drug law enforcement.",
+          "explain": "NDLEA."
+        },
+        {
+          "q": "Pressure from friends to do something is…",
+          "options": [
+            "a census",
+            "trade",
+            "peer pressure",
+            "homework"
+          ],
+          "answer": 2,
+          "hint": "Peers.",
+          "explain": "Peer pressure."
+        },
+        {
+          "q": "Drug abuse can lead to…",
+          "options": [
+            "longer life",
+            "addiction",
+            "better grades",
+            "good health"
+          ],
+          "answer": 1,
+          "hint": "Dependence.",
+          "explain": "Addiction."
+        },
+        {
+          "q": "If you are worried about drugs you should…",
+          "options": [
+            "talk to a trusted adult",
+            "keep it secret",
+            "try them",
+            "sell them"
+          ],
+          "answer": 0,
+          "hint": "Seek help.",
+          "explain": "Talk to an adult."
+        }
+      ]
+    },
+    {
+      "code": "nigeria-and-the-world",
+      "title": "Nigeria and the world",
+      "summary": "Describe Nigeria's membership of ECOWAS, the African Union, the Commonwealth and the United Nations.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Countries work together in international organisations for peace, trade and development.",
+        "sections": [
+          {
+            "heading": "African bodies",
+            "body": [
+              "ECOWAS (Economic Community of West African States, 1975, headquarters Abuja) promotes trade and free movement. The African Union (headquarters Addis Ababa) promotes unity and peace in Africa."
+            ]
+          },
+          {
+            "heading": "World bodies",
+            "body": [
+              "The United Nations (1945) works for world peace; Nigeria joined in 1960 and has sent peacekeepers. The Commonwealth links countries once under British rule."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where is the headquarters of ECOWAS?",
+          "steps": [
+            "ECOWAS is a West African body Nigeria helped found.",
+            "Its headquarters is in Nigeria's capital."
+          ],
+          "answer": "Abuja"
+        },
+        "key_points": [
+          "ECOWAS: West Africa, HQ Abuja.",
+          "AU: Africa, HQ Addis Ababa.",
+          "UN: world peace."
+        ]
+      },
+      "practice": [
+        {
+          "q": "ECOWAS stands for…",
+          "options": [
+            "European Council of West African States",
+            "Economic Community of West African States",
+            "East Coast of West Africa",
+            "Every Country Of West Africa Society"
+          ],
+          "answer": 1,
+          "hint": "West Africa.",
+          "explain": "First option."
+        },
+        {
+          "q": "The headquarters of the African Union is in…",
+          "options": [
+            "Addis Ababa",
+            "Abuja",
+            "Accra",
+            "Cairo"
+          ],
+          "answer": 0,
+          "hint": "Ethiopia.",
+          "explain": "Addis Ababa."
+        },
+        {
+          "q": "The United Nations was formed in…",
+          "options": [
+            "1960",
+            "1975",
+            "1914",
+            "1945"
+          ],
+          "answer": 3,
+          "hint": "After WWII.",
+          "explain": "1945."
+        },
+        {
+          "q": "Soldiers sent to keep peace in other countries are…",
+          "options": [
+            "tourists",
+            "census officers",
+            "peacekeepers",
+            "traders"
+          ],
+          "answer": 2,
+          "hint": "UN missions.",
+          "explain": "Peacekeepers."
+        },
+        {
+          "q": "ECOWAS was founded in…",
+          "options": [
+            "1999",
+            "1975",
+            "1945",
+            "1963"
+          ],
+          "answer": 1,
+          "hint": "Treaty of Lagos.",
+          "explain": "1975."
         }
       ]
     }

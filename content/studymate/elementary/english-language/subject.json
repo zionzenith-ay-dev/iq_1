@@ -325,6 +325,501 @@
       ]
     },
     {
+      "code": "capital-letters-and-full-stops",
+      "title": "Capital letters and full stops",
+      "summary": "Begin sentences with a capital letter, end them with a full stop, and use capitals for names.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A sentence starts with a capital letter and ends with a full stop. Names of people and places also start with capital letters.",
+        "sections": [
+          {
+            "heading": "Starting and ending",
+            "body": [
+              "The cat sat on the mat. — capital T at the start, full stop at the end."
+            ]
+          },
+          {
+            "heading": "Names need capitals",
+            "body": [
+              "People (Amaka), places (Lagos), days (Monday) and the word \"I\" always take capital letters."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct this: \"my friend bola lives in kano\"",
+          "steps": [
+            "Start with a capital: My.",
+            "Names need capitals: Bola, Kano. End with a full stop."
+          ],
+          "answer": "My friend Bola lives in Kano."
+        },
+        "key_points": [
+          "Capital letter at the start.",
+          "Full stop at the end.",
+          "Names, places, days and \"I\" take capitals."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is written correctly?",
+          "options": [
+            "We went to abuja",
+            "we Went to Abuja.",
+            "We went to Abuja.",
+            "we went to abuja."
+          ],
+          "answer": 2,
+          "hint": "Capital W and A, full stop.",
+          "explain": "We went to Abuja."
+        },
+        {
+          "q": "Which word needs a capital letter?",
+          "options": [
+            "run",
+            "monday",
+            "table",
+            "happy"
+          ],
+          "answer": 1,
+          "hint": "Days of the week.",
+          "explain": "Monday."
+        },
+        {
+          "q": "A sentence ends with a…",
+          "options": [
+            "full stop",
+            "comma",
+            "capital letter",
+            "space"
+          ],
+          "answer": 0,
+          "hint": "The end mark.",
+          "explain": "Full stop."
+        },
+        {
+          "q": "\"i like rice.\" What should change?",
+          "options": [
+            "rice → Rice",
+            "like → Like",
+            "Nothing",
+            "i → I"
+          ],
+          "answer": 3,
+          "hint": "The word I.",
+          "explain": "I is always a capital."
+        },
+        {
+          "q": "Which is a name that needs a capital?",
+          "options": [
+            "school",
+            "blue",
+            "Chidi",
+            "dog"
+          ],
+          "answer": 2,
+          "hint": "A person.",
+          "explain": "Chidi."
+        }
+      ]
+    },
+    {
+      "code": "naming-words-nouns",
+      "title": "Naming words (nouns)",
+      "summary": "Find naming words for people, animals, places and things.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A noun is a naming word. It names a person, an animal, a place or a thing.",
+        "sections": [
+          {
+            "heading": "Kinds of naming words",
+            "body": [
+              "Person: teacher, mother. Animal: goat, hen. Place: market, school. Thing: book, cup."
+            ]
+          },
+          {
+            "heading": "Finding nouns",
+            "body": [
+              "In \"The boy has a ball\", the naming words are boy and ball."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the nouns in: \"Mama bought yams at the market.\"",
+          "steps": [
+            "Who? Mama. What? yams. Where? market.",
+            "These name a person, things and a place."
+          ],
+          "answer": "Mama, yams, market"
+        },
+        "key_points": [
+          "A noun names something.",
+          "People, animals, places, things.",
+          "Ask: who, what, where?"
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word is a noun?",
+          "options": [
+            "happy",
+            "quickly",
+            "chair",
+            "run"
+          ],
+          "answer": 2,
+          "hint": "A thing.",
+          "explain": "Chair."
+        },
+        {
+          "q": "Which word names a place?",
+          "options": [
+            "sing",
+            "school",
+            "jump",
+            "red"
+          ],
+          "answer": 1,
+          "hint": "Where?",
+          "explain": "School."
+        },
+        {
+          "q": "In \"The dog barked\", the noun is…",
+          "options": [
+            "dog",
+            "barked",
+            "the",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "An animal.",
+          "explain": "Dog."
+        },
+        {
+          "q": "Which word names a person?",
+          "options": [
+            "tall",
+            "eat",
+            "slowly",
+            "doctor"
+          ],
+          "answer": 3,
+          "hint": "Who?",
+          "explain": "Doctor."
+        },
+        {
+          "q": "How many nouns are in \"Ada has a pen and a bag\"?",
+          "options": [
+            "4",
+            "1",
+            "3",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Ada, pen, bag.",
+          "explain": "3."
+        }
+      ]
+    },
+    {
+      "code": "action-words-verbs",
+      "title": "Action words (verbs)",
+      "summary": "Find and use doing words such as run, eat, sing and write.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A verb is a doing word. It tells us what someone or something does.",
+        "sections": [
+          {
+            "heading": "Doing words",
+            "body": [
+              "run, jump, eat, read, sleep, dance, write. \"The baby cries.\" — cries is the verb."
+            ]
+          },
+          {
+            "heading": "Now and before",
+            "body": [
+              "Today I play. Yesterday I played. Many verbs add -ed to show it already happened."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the verb: \"Tunde kicks the ball.\"",
+          "steps": [
+            "What does Tunde do?",
+            "He kicks."
+          ],
+          "answer": "kicks"
+        },
+        "key_points": [
+          "A verb is a doing word.",
+          "Ask: what does it do?",
+          "Add -ed for many past actions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word is a verb?",
+          "options": [
+            "blue",
+            "river",
+            "swim",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "A doing word.",
+          "explain": "Swim."
+        },
+        {
+          "q": "In \"Birds fly\", the verb is…",
+          "options": [
+            "none",
+            "fly",
+            "birds",
+            "the"
+          ],
+          "answer": 1,
+          "hint": "What do they do?",
+          "explain": "Fly."
+        },
+        {
+          "q": "Yesterday I ___ football.",
+          "options": [
+            "played",
+            "play",
+            "playing",
+            "plays"
+          ],
+          "answer": 0,
+          "hint": "Past time.",
+          "explain": "Played."
+        },
+        {
+          "q": "Which is NOT a verb?",
+          "options": [
+            "write",
+            "eat",
+            "sing",
+            "table"
+          ],
+          "answer": 3,
+          "hint": "Is it something you do?",
+          "explain": "Table is a thing."
+        },
+        {
+          "q": "The hen ___ an egg.",
+          "options": [
+            "hen",
+            "big",
+            "lays",
+            "egg"
+          ],
+          "answer": 2,
+          "hint": "Doing word.",
+          "explain": "Lays."
+        }
+      ]
+    },
+    {
+      "code": "reading-short-stories",
+      "title": "Reading short stories",
+      "summary": "Read short stories aloud, follow what happens and answer simple questions about them.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Stories have characters (who), a setting (where) and events (what happens) in order: beginning, middle and end.",
+        "sections": [
+          {
+            "heading": "Reading aloud",
+            "body": [
+              "Point to each word, sound out new words, and read again to make it smooth."
+            ]
+          },
+          {
+            "heading": "Thinking about the story",
+            "body": [
+              "Ask: Who is in the story? Where are they? What happened first, next and last? How did it end?"
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"Ngozi lost her goat. She looked by the river. She found it eating grass.\" Where did she find the goat?",
+          "steps": [
+            "Read the last sentence.",
+            "The goat was eating grass by the river."
+          ],
+          "answer": "By the river, eating grass"
+        },
+        "key_points": [
+          "Characters, setting, events.",
+          "Beginning, middle, end.",
+          "Re-read to find answers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The people or animals in a story are the…",
+          "options": [
+            "ending",
+            "characters",
+            "setting",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "Who?",
+          "explain": "Characters."
+        },
+        {
+          "q": "Where a story happens is the…",
+          "options": [
+            "setting",
+            "character",
+            "title",
+            "page"
+          ],
+          "answer": 0,
+          "hint": "Where?",
+          "explain": "Setting."
+        },
+        {
+          "q": "\"Sam ate. Then he slept.\" What happened first?",
+          "options": [
+            "Sam slept",
+            "Both together",
+            "Nothing",
+            "Sam ate"
+          ],
+          "answer": 3,
+          "hint": "Order of events.",
+          "explain": "He ate first."
+        },
+        {
+          "q": "The name of a story is its…",
+          "options": [
+            "setting",
+            "author",
+            "title",
+            "ending"
+          ],
+          "answer": 2,
+          "hint": "At the top.",
+          "explain": "Title."
+        },
+        {
+          "q": "When you meet a new word, you should…",
+          "options": [
+            "guess any word",
+            "sound it out",
+            "skip the whole page",
+            "close the book"
+          ],
+          "answer": 1,
+          "hint": "Phonics.",
+          "explain": "Sound it out."
+        }
+      ]
+    },
+    {
+      "code": "handwriting-and-letter-formation",
+      "title": "Handwriting and letter formation",
+      "summary": "Form lower-case and capital letters correctly, sit well and space words neatly.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Neat handwriting helps others read your work. Start each letter in the right place and leave finger spaces between words.",
+        "sections": [
+          {
+            "heading": "Good habits",
+            "body": [
+              "Sit up straight, hold the pencil between thumb and finger, and keep the paper steady with your other hand."
+            ]
+          },
+          {
+            "heading": "Letters and spaces",
+            "body": [
+              "Tall letters (b, d, h, k, l, t) reach up; tails (g, j, p, q, y) go below the line. Leave a finger space between words."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which letters have tails below the line: b, g, h, y?",
+          "steps": [
+            "Look at each letter.",
+            "g and y go below the line."
+          ],
+          "answer": "g and y"
+        },
+        "key_points": [
+          "Hold the pencil correctly.",
+          "Tall letters reach up; tails go down.",
+          "Finger spaces between words."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Between words we leave a…",
+          "options": [
+            "finger space",
+            "full stop",
+            "capital letter",
+            "line"
+          ],
+          "answer": 0,
+          "hint": "Spacing.",
+          "explain": "Finger space."
+        },
+        {
+          "q": "Which letter is a tall letter?",
+          "options": [
+            "a",
+            "o",
+            "e",
+            "h"
+          ],
+          "answer": 3,
+          "hint": "Reaches up.",
+          "explain": "h."
+        },
+        {
+          "q": "Which letter has a tail?",
+          "options": [
+            "c",
+            "m",
+            "p",
+            "n"
+          ],
+          "answer": 2,
+          "hint": "Below the line.",
+          "explain": "p."
+        },
+        {
+          "q": "When writing, you should sit…",
+          "options": [
+            "standing on one leg",
+            "up straight",
+            "lying down",
+            "on the floor turned away"
+          ],
+          "answer": 1,
+          "hint": "Good posture.",
+          "explain": "Up straight."
+        },
+        {
+          "q": "Letters that look alike, b and d, face…",
+          "options": [
+            "opposite ways",
+            "the same way",
+            "upwards",
+            "downwards"
+          ],
+          "answer": 0,
+          "hint": "Mirror shapes.",
+          "explain": "Opposite ways."
+        }
+      ]
+    },
+    {
       "code": "spelling",
       "title": "Spelling",
       "summary": "Spelling rules for plurals, -ing and -ed endings, and common tricky words.",
@@ -737,6 +1232,402 @@
       ]
     },
     {
+      "code": "adjectives-and-describing-words",
+      "title": "Adjectives and describing words",
+      "summary": "Use adjectives to describe nouns by size, colour, shape, number and feeling.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "An adjective is a describing word. It tells us more about a noun: what kind, which one or how many.",
+        "sections": [
+          {
+            "heading": "Describing nouns",
+            "body": [
+              "a tall tree, a red car, three goats, a happy girl. The adjective usually comes before the noun."
+            ]
+          },
+          {
+            "heading": "Comparing",
+            "body": [
+              "big, bigger, biggest; good, better, best. Use -er to compare two and -est for three or more."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the adjectives: \"The small brown dog chased a fat rat.\"",
+          "steps": [
+            "Which words describe the nouns dog and rat?",
+            "small, brown and fat."
+          ],
+          "answer": "small, brown, fat"
+        },
+        "key_points": [
+          "Adjectives describe nouns.",
+          "-er compares two; -est compares more.",
+          "good, better, best."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word is an adjective?",
+          "options": [
+            "run",
+            "girl",
+            "quickly",
+            "beautiful"
+          ],
+          "answer": 3,
+          "hint": "Describes.",
+          "explain": "Beautiful."
+        },
+        {
+          "q": "Lagos is ___ than Ibadan.",
+          "options": [
+            "biggest",
+            "more big",
+            "bigger",
+            "big"
+          ],
+          "answer": 2,
+          "hint": "Comparing two.",
+          "explain": "Bigger."
+        },
+        {
+          "q": "Of all the pupils, Ada is the ___.",
+          "options": [
+            "more tall",
+            "tallest",
+            "taller",
+            "tall"
+          ],
+          "answer": 1,
+          "hint": "Many.",
+          "explain": "Tallest."
+        },
+        {
+          "q": "In \"a cold drink\", the adjective is…",
+          "options": [
+            "cold",
+            "drink",
+            "a",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "Describing word.",
+          "explain": "Cold."
+        },
+        {
+          "q": "good, better, ___",
+          "options": [
+            "goodest",
+            "gooder",
+            "more good",
+            "best"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Best."
+        }
+      ]
+    },
+    {
+      "code": "singular-and-plural",
+      "title": "Singular and plural",
+      "summary": "Change nouns from one to many using -s, -es, -ies and irregular forms.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Singular means one; plural means more than one. Most nouns add -s, but some change in other ways.",
+        "sections": [
+          {
+            "heading": "Regular plurals",
+            "body": [
+              "book → books; box → boxes (add -es after s, x, ch, sh); baby → babies (consonant + y → ies)."
+            ]
+          },
+          {
+            "heading": "Irregular plurals",
+            "body": [
+              "child → children, man → men, woman → women, tooth → teeth, foot → feet, mouse → mice, sheep → sheep."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the plural of \"church\"?",
+          "steps": [
+            "It ends in ch.",
+            "Add -es."
+          ],
+          "answer": "churches"
+        },
+        "key_points": [
+          "Most nouns add -s.",
+          "s, x, ch, sh add -es.",
+          "Learn irregular plurals by heart."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The plural of \"lady\" is…",
+          "options": [
+            "ladys",
+            "ladyes",
+            "lady",
+            "ladies"
+          ],
+          "answer": 3,
+          "hint": "Consonant + y.",
+          "explain": "Ladies."
+        },
+        {
+          "q": "The plural of \"child\" is…",
+          "options": [
+            "childes",
+            "childrens",
+            "children",
+            "childs"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "Children."
+        },
+        {
+          "q": "The plural of \"bus\" is…",
+          "options": [
+            "bus",
+            "buses",
+            "buss",
+            "busies"
+          ],
+          "answer": 1,
+          "hint": "Ends in s.",
+          "explain": "Buses."
+        },
+        {
+          "q": "The plural of \"tooth\" is…",
+          "options": [
+            "teeth",
+            "tooths",
+            "toothes",
+            "teeths"
+          ],
+          "answer": 0,
+          "hint": "Irregular.",
+          "explain": "Teeth."
+        },
+        {
+          "q": "Which word is singular?",
+          "options": [
+            "goats",
+            "mice",
+            "feet",
+            "goat"
+          ],
+          "answer": 3,
+          "hint": "One.",
+          "explain": "Goat."
+        }
+      ]
+    },
+    {
+      "code": "past-and-present-tense",
+      "title": "Past and present tense",
+      "summary": "Use verbs correctly to show actions happening now and actions that already happened.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Tense tells us when an action happens. Present tense is now; past tense is before now.",
+        "sections": [
+          {
+            "heading": "Present tense",
+            "body": [
+              "I walk to school. She walks to school. They are walking now."
+            ]
+          },
+          {
+            "heading": "Past tense",
+            "body": [
+              "Regular verbs add -ed: walk → walked. Irregular verbs change: go → went, eat → ate, see → saw, buy → bought."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Change to the past: \"Musa eats rice.\"",
+          "steps": [
+            "eat is irregular.",
+            "The past of eat is ate."
+          ],
+          "answer": "Musa ate rice."
+        },
+        "key_points": [
+          "Present = now; past = before.",
+          "Most verbs add -ed.",
+          "Learn irregular verbs: go/went, see/saw."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The past tense of \"go\" is…",
+          "options": [
+            "gone",
+            "goes",
+            "went",
+            "goed"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "Went."
+        },
+        {
+          "q": "Yesterday we ___ to the farm.",
+          "options": [
+            "walks",
+            "walked",
+            "walk",
+            "walking"
+          ],
+          "answer": 1,
+          "hint": "Past time.",
+          "explain": "Walked."
+        },
+        {
+          "q": "She ___ to school every day.",
+          "options": [
+            "goes",
+            "go",
+            "went yesterday",
+            "going"
+          ],
+          "answer": 0,
+          "hint": "Present, she.",
+          "explain": "Goes."
+        },
+        {
+          "q": "The past tense of \"buy\" is…",
+          "options": [
+            "buyed",
+            "brought",
+            "buys",
+            "bought"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Bought."
+        },
+        {
+          "q": "Which sentence is in the past tense?",
+          "options": [
+            "I am seeing a lion.",
+            "I will see a lion.",
+            "I saw a lion.",
+            "I see a lion."
+          ],
+          "answer": 2,
+          "hint": "Already happened.",
+          "explain": "Saw."
+        }
+      ]
+    },
+    {
+      "code": "reading-for-information",
+      "title": "Reading for information",
+      "summary": "Find facts in notices, timetables, labels and simple non-fiction texts.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Information texts give facts. Headings, lists, tables and pictures help us find what we need quickly.",
+        "sections": [
+          {
+            "heading": "Skimming and scanning",
+            "body": [
+              "Skim to get the main idea; scan to find one fact, such as a date, time or price."
+            ]
+          },
+          {
+            "heading": "Text features",
+            "body": [
+              "Titles, headings, bold words, captions, tables and labels guide the reader."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A timetable shows Maths at 9:00 and English at 10:00. What time is English?",
+          "steps": [
+            "Scan the table for English.",
+            "It is next to 10:00."
+          ],
+          "answer": "10:00"
+        },
+        "key_points": [
+          "Skim for the main idea.",
+          "Scan for one fact.",
+          "Use headings and tables."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Looking quickly for one fact is called…",
+          "options": [
+            "skimming",
+            "spelling",
+            "writing",
+            "scanning"
+          ],
+          "answer": 3,
+          "hint": "Find a detail.",
+          "explain": "Scanning."
+        },
+        {
+          "q": "A label on a medicine bottle gives…",
+          "options": [
+            "a poem",
+            "a song",
+            "information about the medicine",
+            "a story"
+          ],
+          "answer": 2,
+          "hint": "Facts.",
+          "explain": "Information."
+        },
+        {
+          "q": "Words under a picture that explain it are a…",
+          "options": [
+            "verse",
+            "caption",
+            "title",
+            "chapter"
+          ],
+          "answer": 1,
+          "hint": "Picture text.",
+          "explain": "Caption."
+        },
+        {
+          "q": "A notice says \"Sports day: Friday 3rd May\". When is sports day?",
+          "options": [
+            "Friday 3rd May",
+            "Monday",
+            "3rd June",
+            "Every day"
+          ],
+          "answer": 0,
+          "hint": "Read the notice.",
+          "explain": "Friday 3rd May."
+        },
+        {
+          "q": "Reading quickly to get the general idea is…",
+          "options": [
+            "scanning",
+            "copying",
+            "dictation",
+            "skimming"
+          ],
+          "answer": 3,
+          "hint": "Main idea.",
+          "explain": "Skimming."
+        }
+      ]
+    },
+    {
       "code": "comprehension",
       "title": "Comprehension",
       "summary": "Read a passage, find facts, make inferences and work out the main idea.",
@@ -1041,6 +1932,501 @@
           "answer": 3,
           "hint": "Show understanding.",
           "explain": "In your own words."
+        }
+      ]
+    },
+    {
+      "code": "direct-and-reported-speech",
+      "title": "Direct and reported speech",
+      "summary": "Punctuate the exact words people say and report them in your own words.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Direct speech gives the speaker's exact words inside quotation marks. Reported speech tells what was said without quotation marks.",
+        "sections": [
+          {
+            "heading": "Direct speech",
+            "body": [
+              "\"I am hungry,\" said Kemi. The spoken words and their punctuation go inside the quotation marks."
+            ]
+          },
+          {
+            "heading": "Reported speech",
+            "body": [
+              "Kemi said that she was hungry. Change \"I\" to she/he, and move the tense back: am → was, will → would."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Report: Musa said, \"I will come tomorrow.\"",
+          "steps": [
+            "I → he; will → would.",
+            "tomorrow → the next day."
+          ],
+          "answer": "Musa said that he would come the next day."
+        },
+        "key_points": [
+          "Direct speech uses quotation marks.",
+          "Reported speech has no quotation marks.",
+          "Tense moves back in reported speech."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is punctuated correctly?",
+          "options": [
+            "Come here, \"said Mum.\"",
+            "\"Come here\" said, Mum.",
+            "\"Come here,\" said Mum.",
+            "\"Come here, said Mum.\""
+          ],
+          "answer": 2,
+          "hint": "Comma inside the marks.",
+          "explain": "First option."
+        },
+        {
+          "q": "She said, \"I am tired.\" In reported speech:",
+          "options": [
+            "She says she is tired yesterday.",
+            "She said that she was tired.",
+            "She said that I am tired.",
+            "She said, I was tired."
+          ],
+          "answer": 1,
+          "hint": "Change I and am.",
+          "explain": "She was tired."
+        },
+        {
+          "q": "Quotation marks show…",
+          "options": [
+            "the exact words spoken",
+            "a question only",
+            "a list",
+            "the title of a book only"
+          ],
+          "answer": 0,
+          "hint": "Speech.",
+          "explain": "Exact words."
+        },
+        {
+          "q": "\"We play football,\" they said. Reported:",
+          "options": [
+            "They said that we play football.",
+            "We said they played.",
+            "They said \"played football\".",
+            "They said that they played football."
+          ],
+          "answer": 3,
+          "hint": "We → they; play → played.",
+          "explain": "First option."
+        },
+        {
+          "q": "In reported speech, \"will\" usually becomes…",
+          "options": [
+            "willed",
+            "can",
+            "would",
+            "shall"
+          ],
+          "answer": 2,
+          "hint": "Tense back.",
+          "explain": "Would."
+        }
+      ]
+    },
+    {
+      "code": "figures-of-speech",
+      "title": "Figures of speech",
+      "summary": "Recognise and use similes, metaphors, personification and other figures of speech.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Figures of speech make language vivid by comparing or describing things in imaginative ways.",
+        "sections": [
+          {
+            "heading": "Similes and metaphors",
+            "body": [
+              "Simile: compares using like or as — \"as brave as a lion\". Metaphor: says one thing is another — \"Ada is a shining star\"."
+            ]
+          },
+          {
+            "heading": "Other figures",
+            "body": [
+              "Personification gives human actions to things: \"The wind whispered.\" Hyperbole exaggerates: \"I have told you a million times.\" Onomatopoeia: buzz, bang."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Name the figure of speech: \"The sun smiled down on us.\"",
+          "steps": [
+            "The sun cannot really smile.",
+            "A human action is given to a thing."
+          ],
+          "answer": "Personification"
+        },
+        "key_points": [
+          "Simile uses like or as.",
+          "Metaphor says one thing is another.",
+          "Personification gives human qualities to things."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"As busy as a bee\" is a…",
+          "options": [
+            "onomatopoeia",
+            "simile",
+            "metaphor",
+            "hyperbole"
+          ],
+          "answer": 1,
+          "hint": "Uses as.",
+          "explain": "Simile."
+        },
+        {
+          "q": "\"The classroom was a zoo.\" This is a…",
+          "options": [
+            "metaphor",
+            "simile",
+            "personification",
+            "alliteration"
+          ],
+          "answer": 0,
+          "hint": "Is another thing.",
+          "explain": "Metaphor."
+        },
+        {
+          "q": "\"The leaves danced in the wind\" is…",
+          "options": [
+            "simile",
+            "hyperbole",
+            "a fact",
+            "personification"
+          ],
+          "answer": 3,
+          "hint": "Leaves cannot dance.",
+          "explain": "Personification."
+        },
+        {
+          "q": "\"I am so hungry I could eat a horse\" is…",
+          "options": [
+            "metaphor",
+            "onomatopoeia",
+            "hyperbole",
+            "simile"
+          ],
+          "answer": 2,
+          "hint": "Exaggeration.",
+          "explain": "Hyperbole."
+        },
+        {
+          "q": "Which word is onomatopoeia?",
+          "options": [
+            "quickly",
+            "sizzle",
+            "happy",
+            "table"
+          ],
+          "answer": 1,
+          "hint": "Sounds like its meaning.",
+          "explain": "Sizzle."
+        }
+      ]
+    },
+    {
+      "code": "narrative-writing",
+      "title": "Narrative writing",
+      "summary": "Plan and write stories with a clear beginning, a problem, a climax and an ending.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "A good story has interesting characters, a setting, a problem to solve, and a satisfying ending.",
+        "sections": [
+          {
+            "heading": "Planning",
+            "body": [
+              "Plan in five steps: opening (who and where), build-up, problem, climax (most exciting part), resolution."
+            ]
+          },
+          {
+            "heading": "Making it lively",
+            "body": [
+              "Use descriptive adjectives, strong verbs, dialogue and different sentence openings such as \"Suddenly,\" and \"Later that night,\"."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Improve: \"The boy went to the forest.\"",
+          "steps": [
+            "Use a stronger verb and add detail.",
+            "Show feeling and setting."
+          ],
+          "answer": "\"Trembling, Emeka crept into the dark, silent forest.\""
+        },
+        "key_points": [
+          "Opening, build-up, problem, climax, resolution.",
+          "Use strong verbs and dialogue.",
+          "Vary sentence openings."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The most exciting part of a story is the…",
+          "options": [
+            "resolution",
+            "climax",
+            "opening",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "High point.",
+          "explain": "Climax."
+        },
+        {
+          "q": "Where and when a story happens is the…",
+          "options": [
+            "setting",
+            "plot",
+            "climax",
+            "moral"
+          ],
+          "answer": 0,
+          "hint": "Place and time.",
+          "explain": "Setting."
+        },
+        {
+          "q": "Which is the strongest verb?",
+          "options": [
+            "went",
+            "moved",
+            "did",
+            "sprinted"
+          ],
+          "answer": 3,
+          "hint": "Shows how.",
+          "explain": "Sprinted."
+        },
+        {
+          "q": "How the problem is solved is the…",
+          "options": [
+            "build-up",
+            "title",
+            "resolution",
+            "opening"
+          ],
+          "answer": 2,
+          "hint": "The end.",
+          "explain": "Resolution."
+        },
+        {
+          "q": "A good story opening should…",
+          "options": [
+            "be one word",
+            "grab the reader's interest",
+            "tell the ending",
+            "list every character"
+          ],
+          "answer": 1,
+          "hint": "Hook.",
+          "explain": "Grab interest."
+        }
+      ]
+    },
+    {
+      "code": "active-and-passive-voice",
+      "title": "Active and passive voice",
+      "summary": "Change sentences between active and passive voice and know when to use each.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "In the active voice the subject does the action. In the passive voice the subject receives the action.",
+        "sections": [
+          {
+            "heading": "Active",
+            "body": [
+              "The dog bit the boy. (The dog does the biting.)"
+            ]
+          },
+          {
+            "heading": "Passive",
+            "body": [
+              "The boy was bitten by the dog. Use was/were + past participle. The passive is used when the doer is unknown or less important: \"The window was broken.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Change to passive: \"Chioma wrote the letter.\"",
+          "steps": [
+            "The letter becomes the subject.",
+            "wrote → was written; add \"by Chioma\"."
+          ],
+          "answer": "The letter was written by Chioma."
+        },
+        "key_points": [
+          "Active: subject does the action.",
+          "Passive: was/were + past participle.",
+          "Use passive when the doer is unknown."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"The ball was kicked by Ali\" is…",
+          "options": [
+            "passive",
+            "active",
+            "a question",
+            "a command"
+          ],
+          "answer": 0,
+          "hint": "Subject receives action.",
+          "explain": "Passive."
+        },
+        {
+          "q": "Change to active: \"The cake was eaten by Tolu.\"",
+          "options": [
+            "The cake ate Tolu.",
+            "Tolu was eaten.",
+            "Tolu eats cake was.",
+            "Tolu ate the cake."
+          ],
+          "answer": 3,
+          "hint": "Doer first.",
+          "explain": "Tolu ate the cake."
+        },
+        {
+          "q": "Passive of \"They built the bridge\":",
+          "options": [
+            "They were built.",
+            "The bridge is build.",
+            "The bridge was built by them.",
+            "The bridge built them."
+          ],
+          "answer": 2,
+          "hint": "was + built.",
+          "explain": "First option."
+        },
+        {
+          "q": "The passive is useful when…",
+          "options": [
+            "there is no subject",
+            "the doer is unknown",
+            "there is no verb",
+            "you are asking a question"
+          ],
+          "answer": 1,
+          "hint": "\"My bag was stolen.\"",
+          "explain": "Doer unknown."
+        },
+        {
+          "q": "Which is active?",
+          "options": [
+            "The teacher marked the books.",
+            "The books were marked.",
+            "The books were marked by the teacher.",
+            "The books had been marked."
+          ],
+          "answer": 0,
+          "hint": "Subject does it.",
+          "explain": "First option."
+        }
+      ]
+    },
+    {
+      "code": "conjunctions-and-complex-sentences",
+      "title": "Conjunctions and complex sentences",
+      "summary": "Join ideas with conjunctions such as and, but, because, although and unless.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Conjunctions are joining words. They link words and clauses to make longer, more interesting sentences.",
+        "sections": [
+          {
+            "heading": "Joining ideas",
+            "body": [
+              "and (adds), but (contrasts), or (choice), so (result), because (reason)."
+            ]
+          },
+          {
+            "heading": "Complex sentences",
+            "body": [
+              "A main clause plus a clause beginning with when, if, although, because or unless: \"Although it rained, we played outside.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "Join: \"I was tired. I finished my homework.\"",
+          "steps": [
+            "The ideas contrast.",
+            "Use although or but."
+          ],
+          "answer": "Although I was tired, I finished my homework."
+        },
+        "key_points": [
+          "Conjunctions join ideas.",
+          "because gives a reason; but contrasts.",
+          "Use a comma after an opening clause."
+        ]
+      },
+      "practice": [
+        {
+          "q": "I stayed home ___ I was sick.",
+          "options": [
+            "or",
+            "although",
+            "because",
+            "but"
+          ],
+          "answer": 2,
+          "hint": "Reason.",
+          "explain": "Because."
+        },
+        {
+          "q": "Do you want tea ___ coffee?",
+          "options": [
+            "so",
+            "or",
+            "but",
+            "because"
+          ],
+          "answer": 1,
+          "hint": "Choice.",
+          "explain": "Or."
+        },
+        {
+          "q": "It was late, ___ we went home.",
+          "options": [
+            "so",
+            "because",
+            "or",
+            "although"
+          ],
+          "answer": 0,
+          "hint": "Result.",
+          "explain": "So."
+        },
+        {
+          "q": "___ she was small, she was very strong.",
+          "options": [
+            "Because",
+            "So",
+            "Or",
+            "Although"
+          ],
+          "answer": 3,
+          "hint": "Contrast.",
+          "explain": "Although."
+        },
+        {
+          "q": "You will not pass ___ you study.",
+          "options": [
+            "and",
+            "so",
+            "unless",
+            "because"
+          ],
+          "answer": 2,
+          "hint": "Condition.",
+          "explain": "Unless."
         }
       ]
     }

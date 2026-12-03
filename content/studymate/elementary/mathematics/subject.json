@@ -321,6 +321,501 @@
       ]
     },
     {
+      "code": "number-bonds-to-10-and-20",
+      "title": "Number bonds to 10 and 20",
+      "summary": "Learn the pairs of numbers that make 10 and 20 so adding becomes quick.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Number bonds are pairs of numbers that make a total. Knowing the bonds to 10 by heart makes adding and taking away fast.",
+        "sections": [
+          {
+            "heading": "Bonds to 10",
+            "body": [
+              "0 + 10, 1 + 9, 2 + 8, 3 + 7, 4 + 6, 5 + 5. Turn them round too: 9 + 1 is the same as 1 + 9."
+            ]
+          },
+          {
+            "heading": "Bonds to 20",
+            "body": [
+              "Use the bonds to 10: 3 + 7 = 10, so 13 + 7 = 20. Two hands and two feet show 20 fingers and toes."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What goes with 6 to make 10?",
+          "steps": [
+            "Count on from 6 to 10: 7, 8, 9, 10.",
+            "That is 4 steps."
+          ],
+          "answer": "4"
+        },
+        "key_points": [
+          "Bonds to 10: 1+9, 2+8, 3+7, 4+6, 5+5.",
+          "Turn the pair round and the total stays the same.",
+          "13 + 7 = 20 because 3 + 7 = 10."
+        ]
+      },
+      "practice": [
+        {
+          "q": "8 + __ = 10",
+          "options": [
+            "18",
+            "2",
+            "3",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "Count on from 8.",
+          "explain": "8 + 2 = 10."
+        },
+        {
+          "q": "__ + 5 = 10",
+          "options": [
+            "5",
+            "4",
+            "6",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "Double five.",
+          "explain": "5 + 5 = 10."
+        },
+        {
+          "q": "14 + __ = 20",
+          "options": [
+            "4",
+            "16",
+            "5",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Think 4 + 6 = 10.",
+          "explain": "14 + 6 = 20."
+        },
+        {
+          "q": "Which pair makes 10?",
+          "options": [
+            "6 and 5",
+            "2 and 9",
+            "7 and 3",
+            "7 and 4"
+          ],
+          "answer": 2,
+          "hint": "Add each pair.",
+          "explain": "7 + 3 = 10."
+        },
+        {
+          "q": "20 − 9 =",
+          "options": [
+            "29",
+            "11",
+            "9",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "9 + 11 = 20.",
+          "explain": "11."
+        }
+      ]
+    },
+    {
+      "code": "odd-and-even-numbers",
+      "title": "Odd and even numbers",
+      "summary": "Sort numbers into odd and even by sharing objects into pairs.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Even numbers can be shared into pairs with none left over. Odd numbers always have one left over.",
+        "sections": [
+          {
+            "heading": "Even numbers",
+            "body": [
+              "Even numbers end in 0, 2, 4, 6 or 8: 2, 4, 6, 8, 10, 12 …"
+            ]
+          },
+          {
+            "heading": "Odd numbers",
+            "body": [
+              "Odd numbers end in 1, 3, 5, 7 or 9: 1, 3, 5, 7, 9, 11 … Odd and even numbers take turns on the number line."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is 17 odd or even?",
+          "steps": [
+            "Look at the last digit: 7.",
+            "7 is odd, so 17 is odd."
+          ],
+          "answer": "Odd"
+        },
+        "key_points": [
+          "Even numbers make pairs.",
+          "Look at the last digit.",
+          "Odd and even take turns."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which number is even?",
+          "options": [
+            "14",
+            "15",
+            "9",
+            "21"
+          ],
+          "answer": 0,
+          "hint": "Last digit 4.",
+          "explain": "14 is even."
+        },
+        {
+          "q": "Which number is odd?",
+          "options": [
+            "20",
+            "18",
+            "12",
+            "23"
+          ],
+          "answer": 3,
+          "hint": "Last digit 3.",
+          "explain": "23 is odd."
+        },
+        {
+          "q": "What comes after the even number 8?",
+          "options": [
+            "7, an odd number",
+            "8 again",
+            "9, an odd number",
+            "10, an even number"
+          ],
+          "answer": 2,
+          "hint": "They take turns.",
+          "explain": "9 is odd."
+        },
+        {
+          "q": "12 sweets shared by 2 children leaves…",
+          "options": [
+            "6 left over",
+            "0 left over",
+            "1 left over",
+            "2 left over"
+          ],
+          "answer": 1,
+          "hint": "12 is even.",
+          "explain": "None left over."
+        },
+        {
+          "q": "Which list has only even numbers?",
+          "options": [
+            "2, 4, 6",
+            "1, 2, 3",
+            "3, 5, 7",
+            "4, 5, 6"
+          ],
+          "answer": 0,
+          "hint": "Check each last digit.",
+          "explain": "2, 4, 6."
+        }
+      ]
+    },
+    {
+      "code": "halves-and-quarters",
+      "title": "Halves and quarters",
+      "summary": "Find half and a quarter of shapes and small groups of objects.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "When we cut something into equal parts, each part is a fraction. Two equal parts are halves; four equal parts are quarters.",
+        "sections": [
+          {
+            "heading": "Halves",
+            "body": [
+              "A half is one of 2 equal parts, written ½. Half of 8 oranges is 4 oranges."
+            ]
+          },
+          {
+            "heading": "Quarters",
+            "body": [
+              "A quarter is one of 4 equal parts, written ¼. Find a quarter by halving and halving again: a quarter of 8 is 2."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is half of 10?",
+          "steps": [
+            "Share 10 into 2 equal groups.",
+            "Each group has 5."
+          ],
+          "answer": "5"
+        },
+        "key_points": [
+          "Halves are 2 equal parts.",
+          "Quarters are 4 equal parts.",
+          "Parts must be equal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Half of 6 is…",
+          "options": [
+            "2",
+            "6",
+            "12",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "Share into 2.",
+          "explain": "3."
+        },
+        {
+          "q": "A quarter of 12 is…",
+          "options": [
+            "6",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Half of 12 is 6, half of 6 is 3.",
+          "explain": "3."
+        },
+        {
+          "q": "A pizza cut into 4 equal slices: each slice is…",
+          "options": [
+            "a third",
+            "a quarter",
+            "a half",
+            "a whole"
+          ],
+          "answer": 1,
+          "hint": "4 equal parts.",
+          "explain": "A quarter."
+        },
+        {
+          "q": "Two quarters make…",
+          "options": [
+            "a half",
+            "a whole",
+            "a quarter",
+            "three quarters"
+          ],
+          "answer": 0,
+          "hint": "¼ + ¼.",
+          "explain": "½."
+        },
+        {
+          "q": "Half of 20 naira is…",
+          "options": [
+            "₦5",
+            "₦2",
+            "₦40",
+            "₦10"
+          ],
+          "answer": 3,
+          "hint": "Share into 2.",
+          "explain": "₦10."
+        }
+      ]
+    },
+    {
+      "code": "ordinal-numbers-and-position",
+      "title": "Ordinal numbers and position",
+      "summary": "Use first, second, third and words like left, right, above and below.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Ordinal numbers tell us the position of something in a line: first, second, third … Position words tell us where things are.",
+        "sections": [
+          {
+            "heading": "Ordinal numbers",
+            "body": [
+              "1st first, 2nd second, 3rd third, 4th fourth, 5th fifth … 10th tenth."
+            ]
+          },
+          {
+            "heading": "Position words",
+            "body": [
+              "Left and right, above and below, in front of and behind, between, next to."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a race, Ada is 1st and Tunde is right behind her. What position is Tunde?",
+          "steps": [
+            "Behind 1st comes 2nd.",
+            "So Tunde is second."
+          ],
+          "answer": "2nd (second)"
+        },
+        "key_points": [
+          "1st, 2nd, 3rd, 4th …",
+          "Between means in the middle of two things.",
+          "Left and right depend on which way you face."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The letter after 1st is written…",
+          "options": [
+            "2nd",
+            "2st",
+            "2rd",
+            "2th"
+          ],
+          "answer": 0,
+          "hint": "Second.",
+          "explain": "2nd."
+        },
+        {
+          "q": "In the line A, B, C, D, which letter is third?",
+          "options": [
+            "B",
+            "D",
+            "A",
+            "C"
+          ],
+          "answer": 3,
+          "hint": "Count from the front.",
+          "explain": "C."
+        },
+        {
+          "q": "The cup is ___ the table (it sits on top).",
+          "options": [
+            "behind",
+            "between",
+            "on",
+            "under"
+          ],
+          "answer": 2,
+          "hint": "On top.",
+          "explain": "On."
+        },
+        {
+          "q": "In 4, 7, 9 the number between 4 and 9 is…",
+          "options": [
+            "5",
+            "7",
+            "4",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "Middle.",
+          "explain": "7."
+        },
+        {
+          "q": "Monday is the first school day. Wednesday is the…",
+          "options": [
+            "third",
+            "second",
+            "fourth",
+            "fifth"
+          ],
+          "answer": 0,
+          "hint": "Mon, Tue, Wed.",
+          "explain": "Third."
+        }
+      ]
+    },
+    {
+      "code": "skip-counting-in-2s-5s-and-10s",
+      "title": "Skip counting in 2s, 5s and 10s",
+      "summary": "Count forwards and backwards in steps of 2, 5 and 10 to get ready for times tables.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Skip counting means counting in jumps instead of ones. It is faster and it is the start of the times tables.",
+        "sections": [
+          {
+            "heading": "Counting in 2s and 5s",
+            "body": [
+              "2, 4, 6, 8, 10 … and 5, 10, 15, 20, 25 … Count pairs of shoes in 2s and fingers on hands in 5s."
+            ]
+          },
+          {
+            "heading": "Counting in 10s",
+            "body": [
+              "10, 20, 30 … 100. Any number: 7, 17, 27, 37 — the ones stay the same and the tens go up."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many fingers are on 4 hands?",
+          "steps": [
+            "Count in 5s: 5, 10, 15, 20.",
+            "Four jumps of 5."
+          ],
+          "answer": "20 fingers"
+        },
+        "key_points": [
+          "2s: 2, 4, 6, 8 …",
+          "5s end in 5 or 0.",
+          "10s end in 0."
+        ]
+      },
+      "practice": [
+        {
+          "q": "5, 10, 15, __",
+          "options": [
+            "25",
+            "18",
+            "20",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Add 5.",
+          "explain": "20."
+        },
+        {
+          "q": "2, 4, 6, 8, __",
+          "options": [
+            "11",
+            "10",
+            "9",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "Add 2.",
+          "explain": "10."
+        },
+        {
+          "q": "30, 40, 50, __",
+          "options": [
+            "60",
+            "51",
+            "55",
+            "70"
+          ],
+          "answer": 0,
+          "hint": "Add 10.",
+          "explain": "60."
+        },
+        {
+          "q": "How many legs do 3 hens have?",
+          "options": [
+            "3",
+            "5",
+            "9",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Count in 2s.",
+          "explain": "2, 4, 6."
+        },
+        {
+          "q": "Count back in 10s: 90, 80, 70, __",
+          "options": [
+            "50",
+            "71",
+            "60",
+            "69"
+          ],
+          "answer": 2,
+          "hint": "Take away 10.",
+          "explain": "60."
+        }
+      ]
+    },
+    {
       "code": "addition-and-subtraction",
       "title": "Addition and subtraction",
       "summary": "Add and subtract multi-digit numbers with carrying and borrowing.",
@@ -725,6 +1220,402 @@
           "answer": 1,
           "hint": "1 week = 7 days.",
           "explain": "3 × 7 = 21 days."
+        }
+      ]
+    },
+    {
+      "code": "place-value-to-10-000",
+      "title": "Place value to 10 000",
+      "summary": "Read, write and compare numbers up to 10 000 using thousands, hundreds, tens and ones.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "In a number, each digit has a value that depends on its place: thousands, hundreds, tens and ones.",
+        "sections": [
+          {
+            "heading": "Reading big numbers",
+            "body": [
+              "3 452 means 3 thousands, 4 hundreds, 5 tens and 2 ones. We say \"three thousand, four hundred and fifty-two\"."
+            ]
+          },
+          {
+            "heading": "Comparing",
+            "body": [
+              "Compare the biggest place first. 4 210 > 3 990 because 4 thousands is more than 3 thousands."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the value of 7 in 5 738?",
+          "steps": [
+            "7 is in the hundreds place.",
+            "Its value is 7 × 100."
+          ],
+          "answer": "700"
+        },
+        "key_points": [
+          "Thousands, hundreds, tens, ones.",
+          "Compare from the biggest place.",
+          "Zero holds an empty place."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The value of 6 in 6 104 is…",
+          "options": [
+            "6",
+            "6 000",
+            "600",
+            "60"
+          ],
+          "answer": 1,
+          "hint": "Thousands place.",
+          "explain": "6 000."
+        },
+        {
+          "q": "Which is bigger?",
+          "options": [
+            "5 010",
+            "4 999",
+            "5 001",
+            "1 500"
+          ],
+          "answer": 0,
+          "hint": "Compare thousands then hundreds.",
+          "explain": "5 010."
+        },
+        {
+          "q": "2 thousands, 0 hundreds, 3 tens, 5 ones =",
+          "options": [
+            "2 305",
+            "235",
+            "20 305",
+            "2 035"
+          ],
+          "answer": 3,
+          "hint": "Zero in the hundreds.",
+          "explain": "2 035."
+        },
+        {
+          "q": "One thousand more than 3 400 is…",
+          "options": [
+            "3 410",
+            "13 400",
+            "4 400",
+            "3 500"
+          ],
+          "answer": 2,
+          "hint": "Add 1 to the thousands.",
+          "explain": "4 400."
+        },
+        {
+          "q": "Nine thousand and nine written in figures:",
+          "options": [
+            "909",
+            "9 009",
+            "9 090",
+            "9 900"
+          ],
+          "answer": 1,
+          "hint": "No hundreds or tens.",
+          "explain": "9 009."
+        }
+      ]
+    },
+    {
+      "code": "rounding-and-estimating",
+      "title": "Rounding and estimating",
+      "summary": "Round numbers to the nearest 10 and 100 and estimate answers to check calculations.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Rounding gives a simpler number close to the real one. Estimating with rounded numbers helps us check that answers make sense.",
+        "sections": [
+          {
+            "heading": "Rounding to 10 and 100",
+            "body": [
+              "Look at the digit to the right. 5 or more rounds up; 4 or less rounds down. 46 → 50; 342 → 300."
+            ]
+          },
+          {
+            "heading": "Estimating",
+            "body": [
+              "298 + 405 is about 300 + 400 = 700, so an answer of 7 030 must be wrong."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Round 265 to the nearest 100.",
+          "steps": [
+            "Look at the tens digit: 6.",
+            "6 is 5 or more, so round up."
+          ],
+          "answer": "300"
+        },
+        "key_points": [
+          "5 or more: round up.",
+          "4 or less: round down.",
+          "Estimate first to check answers."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Round 73 to the nearest 10.",
+          "options": [
+            "80",
+            "75",
+            "100",
+            "70"
+          ],
+          "answer": 3,
+          "hint": "Ones digit 3.",
+          "explain": "70."
+        },
+        {
+          "q": "Round 85 to the nearest 10.",
+          "options": [
+            "85",
+            "100",
+            "90",
+            "80"
+          ],
+          "answer": 2,
+          "hint": "5 rounds up.",
+          "explain": "90."
+        },
+        {
+          "q": "Round 649 to the nearest 100.",
+          "options": [
+            "640",
+            "600",
+            "700",
+            "650"
+          ],
+          "answer": 1,
+          "hint": "Tens digit 4.",
+          "explain": "600."
+        },
+        {
+          "q": "Estimate 512 + 289.",
+          "options": [
+            "About 800",
+            "About 700",
+            "About 900",
+            "About 80"
+          ],
+          "answer": 0,
+          "hint": "500 + 300.",
+          "explain": "≈ 800."
+        },
+        {
+          "q": "A shirt costs ₦1 980. Rounded to the nearest ₦100 it is about…",
+          "options": [
+            "₦1 900",
+            "₦1 000",
+            "₦3 000",
+            "₦2 000"
+          ],
+          "answer": 3,
+          "hint": "Tens digit 8.",
+          "explain": "₦2 000."
+        }
+      ]
+    },
+    {
+      "code": "simple-fractions",
+      "title": "Simple fractions",
+      "summary": "Name, compare and find fractions such as thirds, fifths and tenths of shapes and amounts.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A fraction names equal parts of a whole. The bottom number (denominator) says how many equal parts; the top number (numerator) says how many we have.",
+        "sections": [
+          {
+            "heading": "Naming fractions",
+            "body": [
+              "¾ means 3 of 4 equal parts. ⅖ means 2 of 5 equal parts."
+            ]
+          },
+          {
+            "heading": "Fractions of amounts",
+            "body": [
+              "To find ⅓ of 12, divide by 3: 4. To find ⅔ of 12, find ⅓ then multiply by 2: 8."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find ¾ of 20.",
+          "steps": [
+            "¼ of 20 = 20 ÷ 4 = 5.",
+            "¾ = 3 × 5."
+          ],
+          "answer": "15"
+        },
+        "key_points": [
+          "Denominator: number of equal parts.",
+          "Numerator: parts we have.",
+          "Fraction of an amount: divide, then multiply."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In ⅗ the denominator is…",
+          "options": [
+            "5",
+            "3",
+            "8",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "Bottom number.",
+          "explain": "5."
+        },
+        {
+          "q": "⅓ of 18 =",
+          "options": [
+            "3",
+            "9",
+            "15",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "18 ÷ 3.",
+          "explain": "6."
+        },
+        {
+          "q": "Which is bigger, ½ or ¼?",
+          "options": [
+            "They are equal",
+            "Cannot tell",
+            "½",
+            "¼"
+          ],
+          "answer": 2,
+          "hint": "Fewer parts are bigger.",
+          "explain": "½."
+        },
+        {
+          "q": "⅖ of 10 =",
+          "options": [
+            "8",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "⅕ of 10 = 2, then × 2.",
+          "explain": "4."
+        },
+        {
+          "q": "A shape has 8 equal parts and 3 are shaded. The fraction shaded is…",
+          "options": [
+            "⅜",
+            "⅝",
+            "3/5",
+            "8/3"
+          ],
+          "answer": 0,
+          "hint": "Shaded over total.",
+          "explain": "⅜."
+        }
+      ]
+    },
+    {
+      "code": "perimeter-of-shapes",
+      "title": "Perimeter of shapes",
+      "summary": "Measure and calculate the distance around squares, rectangles and other shapes.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Perimeter is the total distance around the edge of a shape. Add the lengths of all the sides.",
+        "sections": [
+          {
+            "heading": "Adding the sides",
+            "body": [
+              "A triangle with sides 3 cm, 4 cm and 5 cm has perimeter 3 + 4 + 5 = 12 cm."
+            ]
+          },
+          {
+            "heading": "Rectangles and squares",
+            "body": [
+              "Rectangle: 2 × length + 2 × width. Square: 4 × side."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A school garden is 8 m long and 5 m wide. What length of fence goes round it?",
+          "steps": [
+            "Perimeter = 2 × 8 + 2 × 5.",
+            "16 + 10 = 26."
+          ],
+          "answer": "26 m"
+        },
+        "key_points": [
+          "Perimeter = distance around.",
+          "Rectangle: 2l + 2w.",
+          "Square: 4 × side."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A square has sides of 6 cm. Its perimeter is…",
+          "options": [
+            "12 cm",
+            "36 cm",
+            "6 cm",
+            "24 cm"
+          ],
+          "answer": 3,
+          "hint": "4 × 6.",
+          "explain": "24 cm."
+        },
+        {
+          "q": "A rectangle 7 cm by 3 cm has perimeter…",
+          "options": [
+            "10 cm",
+            "14 cm",
+            "20 cm",
+            "21 cm"
+          ],
+          "answer": 2,
+          "hint": "2×7 + 2×3.",
+          "explain": "20 cm."
+        },
+        {
+          "q": "Perimeter is measured in…",
+          "options": [
+            "naira",
+            "cm or m",
+            "kg",
+            "litres"
+          ],
+          "answer": 1,
+          "hint": "A length.",
+          "explain": "Units of length."
+        },
+        {
+          "q": "A triangle has sides 5 cm, 5 cm and 5 cm. Its perimeter is…",
+          "options": [
+            "15 cm",
+            "25 cm",
+            "10 cm",
+            "125 cm"
+          ],
+          "answer": 0,
+          "hint": "Add the sides.",
+          "explain": "15 cm."
+        },
+        {
+          "q": "A square field has perimeter 40 m. Each side is…",
+          "options": [
+            "20 m",
+            "4 m",
+            "160 m",
+            "10 m"
+          ],
+          "answer": 3,
+          "hint": "40 ÷ 4.",
+          "explain": "10 m."
         }
       ]
     },
@@ -1232,6 +2123,303 @@
           "answer": 0,
           "hint": "Two steps: multiply, then subtract.",
           "explain": "4 × 30 = 120; 120 − 7 = 113."
+        }
+      ]
+    },
+    {
+      "code": "percentages",
+      "title": "Percentages",
+      "summary": "Understand percent as \"out of 100\" and find simple percentages of amounts and prices.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Per cent means \"out of 100\". 25% means 25 out of every 100. Percentages are used for discounts, scores and interest.",
+        "sections": [
+          {
+            "heading": "Fractions and percentages",
+            "body": [
+              "50% = ½, 25% = ¼, 75% = ¾, 10% = 1/10, 100% = the whole."
+            ]
+          },
+          {
+            "heading": "Percentage of an amount",
+            "body": [
+              "10% of ₦600 = ₦60. 20% is double that: ₦120. 5% is half of 10%: ₦30."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ₦2 000 bag has 25% off. What is the new price?",
+          "steps": [
+            "25% = ¼; ¼ of 2 000 = 500.",
+            "2 000 − 500 = 1 500."
+          ],
+          "answer": "₦1 500"
+        },
+        "key_points": [
+          "Percent means out of 100.",
+          "10% = divide by 10.",
+          "50% = ½, 25% = ¼."
+        ]
+      },
+      "practice": [
+        {
+          "q": "50% of 80 =",
+          "options": [
+            "50",
+            "20",
+            "8",
+            "40"
+          ],
+          "answer": 3,
+          "hint": "Half.",
+          "explain": "40."
+        },
+        {
+          "q": "10% of ₦450 =",
+          "options": [
+            "₦450",
+            "₦90",
+            "₦45",
+            "₦4.50"
+          ],
+          "answer": 2,
+          "hint": "Divide by 10.",
+          "explain": "₦45."
+        },
+        {
+          "q": "¾ as a percentage is…",
+          "options": [
+            "43%",
+            "75%",
+            "34%",
+            "25%"
+          ],
+          "answer": 1,
+          "hint": "3 quarters.",
+          "explain": "75%."
+        },
+        {
+          "q": "Bola scored 18 out of 20. Her percentage is…",
+          "options": [
+            "90%",
+            "18%",
+            "80%",
+            "36%"
+          ],
+          "answer": 0,
+          "hint": "Multiply by 5.",
+          "explain": "90%."
+        },
+        {
+          "q": "20% of 150 =",
+          "options": [
+            "20",
+            "15",
+            "75",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "10% = 15, double it.",
+          "explain": "30."
+        }
+      ]
+    },
+    {
+      "code": "area-and-volume",
+      "title": "Area and volume",
+      "summary": "Find the area of rectangles and triangles and the volume of cuboids.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Area is the space a flat shape covers, in square units (cm²). Volume is the space a solid takes up, in cubic units (cm³).",
+        "sections": [
+          {
+            "heading": "Area",
+            "body": [
+              "Rectangle: length × width. Triangle: ½ × base × height. A 5 cm by 4 cm rectangle has area 20 cm²."
+            ]
+          },
+          {
+            "heading": "Volume",
+            "body": [
+              "Cuboid: length × width × height. A box 3 cm × 2 cm × 4 cm has volume 24 cm³."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A classroom floor is 9 m by 7 m. Find its area.",
+          "steps": [
+            "Area = length × width.",
+            "9 × 7 = 63."
+          ],
+          "answer": "63 m²"
+        },
+        "key_points": [
+          "Area of a rectangle = l × w.",
+          "Triangle = ½ × b × h.",
+          "Volume of a cuboid = l × w × h."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Area of a 6 cm by 3 cm rectangle:",
+          "options": [
+            "9 cm²",
+            "18 cm",
+            "36 cm²",
+            "18 cm²"
+          ],
+          "answer": 3,
+          "hint": "l × w.",
+          "explain": "18 cm²."
+        },
+        {
+          "q": "Area of a triangle with base 10 cm and height 4 cm:",
+          "options": [
+            "14 cm²",
+            "10 cm²",
+            "20 cm²",
+            "40 cm²"
+          ],
+          "answer": 2,
+          "hint": "½ × b × h.",
+          "explain": "20 cm²."
+        },
+        {
+          "q": "Volume of a cube with sides 3 cm:",
+          "options": [
+            "18 cm³",
+            "27 cm³",
+            "9 cm³",
+            "12 cm³"
+          ],
+          "answer": 1,
+          "hint": "3 × 3 × 3.",
+          "explain": "27 cm³."
+        },
+        {
+          "q": "Area is measured in…",
+          "options": [
+            "square units",
+            "cubic units",
+            "kilograms",
+            "litres only"
+          ],
+          "answer": 0,
+          "hint": "Flat space.",
+          "explain": "cm², m²."
+        },
+        {
+          "q": "A tank is 2 m × 1 m × 1 m. Its volume is…",
+          "options": [
+            "4 m³",
+            "1 m³",
+            "3 m³",
+            "2 m³"
+          ],
+          "answer": 3,
+          "hint": "Multiply.",
+          "explain": "2 m³."
+        }
+      ]
+    },
+    {
+      "code": "averages-and-probability",
+      "title": "Averages and probability",
+      "summary": "Find the mean, median and mode of data and describe how likely events are.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Averages describe a typical value in a set of data. Probability describes how likely something is to happen.",
+        "sections": [
+          {
+            "heading": "Mean, median and mode",
+            "body": [
+              "Mean: add all values and divide by how many. Median: the middle value in order. Mode: the most common value."
+            ]
+          },
+          {
+            "heading": "Probability",
+            "body": [
+              "Impossible, unlikely, even chance, likely, certain. A coin has an even chance of heads: ½."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the mean of 4, 6, 8 and 10.",
+          "steps": [
+            "Add: 4 + 6 + 8 + 10 = 28.",
+            "Divide by 4: 28 ÷ 4 = 7."
+          ],
+          "answer": "7"
+        },
+        "key_points": [
+          "Mean = total ÷ number of values.",
+          "Median = middle value.",
+          "Mode = most common."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The mode of 3, 5, 5, 7, 9 is…",
+          "options": [
+            "5",
+            "3",
+            "9",
+            "7"
+          ],
+          "answer": 0,
+          "hint": "Most common.",
+          "explain": "5."
+        },
+        {
+          "q": "The median of 2, 9, 4, 7, 1 is…",
+          "options": [
+            "7",
+            "9",
+            "2",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Order: 1, 2, 4, 7, 9.",
+          "explain": "4."
+        },
+        {
+          "q": "The mean of 10, 20 and 30 is…",
+          "options": [
+            "30",
+            "10",
+            "20",
+            "60"
+          ],
+          "answer": 2,
+          "hint": "60 ÷ 3.",
+          "explain": "20."
+        },
+        {
+          "q": "Rolling a 7 on a normal dice is…",
+          "options": [
+            "even chance",
+            "impossible",
+            "certain",
+            "likely"
+          ],
+          "answer": 1,
+          "hint": "Faces 1–6.",
+          "explain": "Impossible."
+        },
+        {
+          "q": "The probability of heads when tossing a coin is…",
+          "options": [
+            "½",
+            "1",
+            "0",
+            "¼"
+          ],
+          "answer": 0,
+          "hint": "Two equal outcomes.",
+          "explain": "½."
         }
       ]
     }

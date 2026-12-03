@@ -315,6 +315,501 @@
       ]
     },
     {
+      "code": "opposites",
+      "title": "Opposites",
+      "summary": "Find words that mean the opposite, such as big and small, hot and cold.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Opposites are pairs of words with completely different meanings.",
+        "sections": [
+          {
+            "heading": "Common opposites",
+            "body": [
+              "big–small, hot–cold, up–down, happy–sad, day–night, open–shut, fast–slow, full–empty."
+            ]
+          },
+          {
+            "heading": "Using opposites",
+            "body": [
+              "The tortoise is slow; the hare is fast. Opposites help us compare."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the opposite of \"full\"?",
+          "steps": [
+            "Full means it cannot hold more.",
+            "The opposite has nothing inside."
+          ],
+          "answer": "empty"
+        },
+        "key_points": [
+          "Opposites have completely different meanings.",
+          "They often come in pairs.",
+          "Use them to compare things."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The opposite of hot is…",
+          "options": [
+            "fire",
+            "cold",
+            "warm",
+            "sunny"
+          ],
+          "answer": 1,
+          "hint": "Temperature.",
+          "explain": "Cold."
+        },
+        {
+          "q": "The opposite of up is…",
+          "options": [
+            "down",
+            "over",
+            "top",
+            "high"
+          ],
+          "answer": 0,
+          "hint": "Direction.",
+          "explain": "Down."
+        },
+        {
+          "q": "The opposite of happy is…",
+          "options": [
+            "glad",
+            "smile",
+            "fun",
+            "sad"
+          ],
+          "answer": 3,
+          "hint": "Feeling.",
+          "explain": "Sad."
+        },
+        {
+          "q": "The opposite of open is…",
+          "options": [
+            "wide",
+            "push",
+            "shut",
+            "door"
+          ],
+          "answer": 2,
+          "hint": "Closed.",
+          "explain": "Shut."
+        },
+        {
+          "q": "The opposite of night is…",
+          "options": [
+            "sleep",
+            "day",
+            "dark",
+            "moon"
+          ],
+          "answer": 1,
+          "hint": "Time.",
+          "explain": "Day."
+        }
+      ]
+    },
+    {
+      "code": "word-groups",
+      "title": "Word groups",
+      "summary": "Sort words into groups such as animals, fruits, colours and clothes.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Words that belong together form a group or category. Finding the group helps us think clearly.",
+        "sections": [
+          {
+            "heading": "Common groups",
+            "body": [
+              "Animals: goat, lion. Fruits: mango, orange. Colours: red, green. Clothes: shirt, cap. Body parts: hand, nose."
+            ]
+          },
+          {
+            "heading": "Naming the group",
+            "body": [
+              "Ask: what are these all? \"pawpaw, banana, guava\" are all fruits."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which group do \"chair, table, bed\" belong to?",
+          "steps": [
+            "They are all things in a home that we sit, eat or sleep on.",
+            "They are furniture."
+          ],
+          "answer": "Furniture"
+        },
+        "key_points": [
+          "Words in a group share something.",
+          "Ask: what are these all?",
+          "Name the group."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"red, blue, yellow\" are all…",
+          "options": [
+            "fruits",
+            "animals",
+            "clothes",
+            "colours"
+          ],
+          "answer": 3,
+          "hint": "What are they?",
+          "explain": "Colours."
+        },
+        {
+          "q": "Which word belongs with \"goat, cow, sheep\"?",
+          "options": [
+            "shoe",
+            "blue",
+            "ram",
+            "mango"
+          ],
+          "answer": 2,
+          "hint": "Farm animals.",
+          "explain": "Ram."
+        },
+        {
+          "q": "\"shirt, trousers, cap\" are…",
+          "options": [
+            "tools",
+            "clothes",
+            "food",
+            "colours"
+          ],
+          "answer": 1,
+          "hint": "We wear them.",
+          "explain": "Clothes."
+        },
+        {
+          "q": "Which word is a fruit?",
+          "options": [
+            "banana",
+            "carrot",
+            "bread",
+            "rice"
+          ],
+          "answer": 0,
+          "hint": "Sweet, grows on plants.",
+          "explain": "Banana."
+        },
+        {
+          "q": "\"eye, ear, nose\" are…",
+          "options": [
+            "animals",
+            "fruits",
+            "toys",
+            "parts of the body"
+          ],
+          "answer": 3,
+          "hint": "Body.",
+          "explain": "Body parts."
+        }
+      ]
+    },
+    {
+      "code": "missing-letters",
+      "title": "Missing letters",
+      "summary": "Find the missing letter to complete a word.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A word can be completed by finding the letter that makes it a real word.",
+        "sections": [
+          {
+            "heading": "Sound it out",
+            "body": [
+              "c _ t → say the sounds: c-a-t, so the missing letter is a."
+            ]
+          },
+          {
+            "heading": "Check the meaning",
+            "body": [
+              "Make sure the word fits any clue or picture: \"b _ d (you sleep on it)\" → bed."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the missing letter: s _ n (it shines in the sky).",
+          "steps": [
+            "Sound s-?-n.",
+            "The word that shines is sun."
+          ],
+          "answer": "u"
+        },
+        "key_points": [
+          "Sound out each letter.",
+          "Use the clue.",
+          "Check it is a real word."
+        ]
+      },
+      "practice": [
+        {
+          "q": "d _ g (an animal that barks)",
+          "options": [
+            "a",
+            "i",
+            "u",
+            "o"
+          ],
+          "answer": 3,
+          "hint": "dog.",
+          "explain": "o."
+        },
+        {
+          "q": "b _ s (you ride it to school)",
+          "options": [
+            "e",
+            "o",
+            "u",
+            "a"
+          ],
+          "answer": 2,
+          "hint": "bus.",
+          "explain": "u."
+        },
+        {
+          "q": "p _ n (you write with it)",
+          "options": [
+            "o",
+            "e",
+            "a",
+            "u"
+          ],
+          "answer": 1,
+          "hint": "pen.",
+          "explain": "e."
+        },
+        {
+          "q": "f _ s h (it swims)",
+          "options": [
+            "i",
+            "a",
+            "o",
+            "u"
+          ],
+          "answer": 0,
+          "hint": "fish.",
+          "explain": "i."
+        },
+        {
+          "q": "_ at (you wear it on your head)",
+          "options": [
+            "c",
+            "m",
+            "b",
+            "h"
+          ],
+          "answer": 3,
+          "hint": "hat.",
+          "explain": "h."
+        }
+      ]
+    },
+    {
+      "code": "compound-words",
+      "title": "Compound words",
+      "summary": "Join two small words to make a new word, such as sun + flower = sunflower.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A compound word is made by joining two words together. Its meaning often comes from both parts.",
+        "sections": [
+          {
+            "heading": "Making compound words",
+            "body": [
+              "foot + ball = football; class + room = classroom; rain + coat = raincoat; tooth + brush = toothbrush."
+            ]
+          },
+          {
+            "heading": "Breaking them up",
+            "body": [
+              "Split a long word into two words you know: bedroom → bed + room."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Join \"black\" and \"board\".",
+          "steps": [
+            "Put the words together.",
+            "black + board = blackboard."
+          ],
+          "answer": "blackboard"
+        },
+        "key_points": [
+          "Two words join to make one.",
+          "Meaning often comes from both parts.",
+          "Split long words to read them."
+        ]
+      },
+      "practice": [
+        {
+          "q": "sun + set =",
+          "options": [
+            "setsun",
+            "sunned",
+            "sunset",
+            "sunny"
+          ],
+          "answer": 2,
+          "hint": "Join.",
+          "explain": "Sunset."
+        },
+        {
+          "q": "Which is a compound word?",
+          "options": [
+            "yellow",
+            "butterfly",
+            "happy",
+            "table"
+          ],
+          "answer": 1,
+          "hint": "butter + fly.",
+          "explain": "Butterfly."
+        },
+        {
+          "q": "rain + ___ = rainbow",
+          "options": [
+            "bow",
+            "coat",
+            "drop",
+            "fall"
+          ],
+          "answer": 0,
+          "hint": "Colourful arc.",
+          "explain": "Bow."
+        },
+        {
+          "q": "\"homework\" is made from…",
+          "options": [
+            "ho + mework",
+            "hom + ework",
+            "home + word",
+            "home + work"
+          ],
+          "answer": 3,
+          "hint": "Two words.",
+          "explain": "Home + work."
+        },
+        {
+          "q": "foot + ___ = footprint",
+          "options": [
+            "step",
+            "path",
+            "print",
+            "ball"
+          ],
+          "answer": 2,
+          "hint": "Mark left.",
+          "explain": "Print."
+        }
+      ]
+    },
+    {
+      "code": "following-instructions",
+      "title": "Following instructions",
+      "summary": "Read and follow simple written instructions step by step.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Instructions tell us what to do and in what order. Reading carefully helps us get things right.",
+        "sections": [
+          {
+            "heading": "Instruction words",
+            "body": [
+              "Bossy verbs start instructions: draw, colour, circle, underline, write, cut, fold."
+            ]
+          },
+          {
+            "heading": "Order matters",
+            "body": [
+              "Words like first, next, then and finally tell us the order. Do one step at a time."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"First draw a circle. Next colour it red.\" What do you do second?",
+          "steps": [
+            "\"Next\" comes after \"first\".",
+            "The second step is to colour."
+          ],
+          "answer": "Colour the circle red"
+        },
+        "key_points": [
+          "Read all the steps first.",
+          "Instructions start with bossy verbs.",
+          "Follow the order: first, next, then, finally."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"Underline the noun.\" What should you do?",
+          "options": [
+            "cross out the noun",
+            "colour the noun",
+            "draw a line under the noun",
+            "circle the noun"
+          ],
+          "answer": 2,
+          "hint": "Under.",
+          "explain": "Underline it."
+        },
+        {
+          "q": "Which word tells the last step?",
+          "options": [
+            "then",
+            "finally",
+            "first",
+            "next"
+          ],
+          "answer": 1,
+          "hint": "End.",
+          "explain": "Finally."
+        },
+        {
+          "q": "\"Circle the even number: 3, 6, 7.\" You circle…",
+          "options": [
+            "6",
+            "3",
+            "7",
+            "all of them"
+          ],
+          "answer": 0,
+          "hint": "Even.",
+          "explain": "6."
+        },
+        {
+          "q": "Before starting a task you should…",
+          "options": [
+            "guess",
+            "skip steps",
+            "ask your friend to do it",
+            "read all the instructions"
+          ],
+          "answer": 3,
+          "hint": "Careful reading.",
+          "explain": "Read all first."
+        },
+        {
+          "q": "\"Write your name, then fold the paper.\" What comes first?",
+          "options": [
+            "both at once",
+            "nothing",
+            "write your name",
+            "fold the paper"
+          ],
+          "answer": 2,
+          "hint": "\"then\" comes after.",
+          "explain": "Write name."
+        }
+      ]
+    },
+    {
       "code": "analogies",
       "title": "Analogies",
       "summary": "Find the word that completes a pair in the same way: hand is to glove as foot is to …",
@@ -604,6 +1099,501 @@
           "answer": 1,
           "hint": "\"Yesterday\" means the past.",
           "explain": "Past tense: went."
+        }
+      ]
+    },
+    {
+      "code": "homophones",
+      "title": "Homophones",
+      "summary": "Choose the right word between words that sound the same but mean different things.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Homophones sound the same but have different spellings and meanings.",
+        "sections": [
+          {
+            "heading": "Common homophones",
+            "body": [
+              "their/there/they're, to/too/two, sea/see, right/write, hear/here, sun/son, flour/flower, meat/meet."
+            ]
+          },
+          {
+            "heading": "Choosing correctly",
+            "body": [
+              "Use the meaning of the sentence: \"I can ___ the drums\" needs hear (with ears)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Choose: \"We bought ___ (flour/flower) to bake bread.\"",
+          "steps": [
+            "Bread is made from powdered grain.",
+            "That is flour."
+          ],
+          "answer": "flour"
+        },
+        "key_points": [
+          "Same sound, different meaning.",
+          "Use the sentence meaning.",
+          "Learn common pairs by heart."
+        ]
+      },
+      "practice": [
+        {
+          "q": "I will ___ a letter.",
+          "options": [
+            "rite",
+            "wright",
+            "write",
+            "right"
+          ],
+          "answer": 2,
+          "hint": "Pen.",
+          "explain": "Write."
+        },
+        {
+          "q": "The ___ is very blue today.",
+          "options": [
+            "cee",
+            "sea",
+            "see",
+            "si"
+          ],
+          "answer": 1,
+          "hint": "Ocean.",
+          "explain": "Sea."
+        },
+        {
+          "q": "I have ___ brothers.",
+          "options": [
+            "two",
+            "to",
+            "too",
+            "tow"
+          ],
+          "answer": 0,
+          "hint": "Number.",
+          "explain": "Two."
+        },
+        {
+          "q": "Put your bag over ___.",
+          "options": [
+            "their",
+            "they're",
+            "thier",
+            "there"
+          ],
+          "answer": 3,
+          "hint": "Place.",
+          "explain": "There."
+        },
+        {
+          "q": "Let us ___ at the gate.",
+          "options": [
+            "mete",
+            "mate",
+            "meet",
+            "meat"
+          ],
+          "answer": 2,
+          "hint": "Come together.",
+          "explain": "Meet."
+        }
+      ]
+    },
+    {
+      "code": "jumbled-words",
+      "title": "Jumbled words",
+      "summary": "Rearrange mixed-up letters to make a real word that fits a clue.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Jumbled words (anagrams) have their letters mixed up. Rearrange them to find the word.",
+        "sections": [
+          {
+            "heading": "Strategies",
+            "body": [
+              "Find common letter pairs (th, ch, sh, ing). Try likely starting letters. Use the clue."
+            ]
+          },
+          {
+            "heading": "Anagrams",
+            "body": [
+              "Some letter sets make more than one word: \"tea\", \"eat\" and \"ate\" use the same letters."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Unjumble \"ogoshl\" — a place for learning.",
+          "steps": [
+            "Look for \"sch\" or \"ool\".",
+            "The letters spell school."
+          ],
+          "answer": "school"
+        },
+        "key_points": [
+          "Look for common letter pairs.",
+          "Use the clue.",
+          "Check you used every letter once."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Unjumble \"otga\" (a farm animal).",
+          "options": [
+            "gota",
+            "goat",
+            "toga",
+            "oats"
+          ],
+          "answer": 1,
+          "hint": "Says \"meh\".",
+          "explain": "Goat."
+        },
+        {
+          "q": "Unjumble \"ookb\" (you read it).",
+          "options": [
+            "book",
+            "kobo",
+            "boko",
+            "okob"
+          ],
+          "answer": 0,
+          "hint": "Pages.",
+          "explain": "Book."
+        },
+        {
+          "q": "Unjumble \"iarn\" (falls from clouds).",
+          "options": [
+            "rani",
+            "nair",
+            "ains",
+            "rain"
+          ],
+          "answer": 3,
+          "hint": "Weather.",
+          "explain": "Rain."
+        },
+        {
+          "q": "Which word is an anagram of \"pots\"?",
+          "options": [
+            "spot-on",
+            "pot",
+            "stop",
+            "post-office"
+          ],
+          "answer": 2,
+          "hint": "Same letters.",
+          "explain": "Stop."
+        },
+        {
+          "q": "Unjumble \"lpeap\" (a fruit).",
+          "options": [
+            "plape",
+            "apple",
+            "appel",
+            "paple"
+          ],
+          "answer": 1,
+          "hint": "Red or green.",
+          "explain": "Apple."
+        }
+      ]
+    },
+    {
+      "code": "prefixes-and-suffixes",
+      "title": "Prefixes and suffixes",
+      "summary": "Add prefixes and suffixes to change the meaning of words.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A prefix goes at the start of a word; a suffix goes at the end. Both change the meaning.",
+        "sections": [
+          {
+            "heading": "Prefixes",
+            "body": [
+              "un- (not): unhappy; dis- (not/opposite): disagree; re- (again): rewrite; pre- (before): preview; mis- (wrongly): misspell."
+            ]
+          },
+          {
+            "heading": "Suffixes",
+            "body": [
+              "-ful (full of): hopeful; -less (without): careless; -er (person who): teacher; -ly (in a way): quickly; -ness: kindness."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does \"rebuild\" mean?",
+          "steps": [
+            "re- means again.",
+            "So rebuild means build again."
+          ],
+          "answer": "To build again"
+        },
+        "key_points": [
+          "Prefixes go before the root word.",
+          "Suffixes go after it.",
+          "un-/dis- mean not; -less means without."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"unkind\" means…",
+          "options": [
+            "kindness",
+            "not kind",
+            "very kind",
+            "kind again"
+          ],
+          "answer": 1,
+          "hint": "un- = not.",
+          "explain": "Not kind."
+        },
+        {
+          "q": "Which word means \"without care\"?",
+          "options": [
+            "careless",
+            "careful",
+            "recare",
+            "uncare"
+          ],
+          "answer": 0,
+          "hint": "-less.",
+          "explain": "Careless."
+        },
+        {
+          "q": "Add a prefix to make the opposite of \"agree\":",
+          "options": [
+            "reagree",
+            "agreeful",
+            "preagree",
+            "disagree"
+          ],
+          "answer": 3,
+          "hint": "dis-.",
+          "explain": "Disagree."
+        },
+        {
+          "q": "A person who farms is a…",
+          "options": [
+            "farmful",
+            "refarm",
+            "farmer",
+            "farming"
+          ],
+          "answer": 2,
+          "hint": "-er.",
+          "explain": "Farmer."
+        },
+        {
+          "q": "\"preview\" means to see…",
+          "options": [
+            "never",
+            "before",
+            "again",
+            "wrongly"
+          ],
+          "answer": 1,
+          "hint": "pre-.",
+          "explain": "Before."
+        }
+      ]
+    },
+    {
+      "code": "words-in-context",
+      "title": "Words in context",
+      "summary": "Work out the meaning of an unfamiliar word from the sentence around it.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Context clues are the words around an unknown word that help us guess its meaning.",
+        "sections": [
+          {
+            "heading": "Types of clues",
+            "body": [
+              "Definition (\"The arid, or very dry, land…\"), example (\"fruits such as guava and pawpaw\"), contrast (\"Unlike her timid brother, Ada was bold\")."
+            ]
+          },
+          {
+            "heading": "Check your guess",
+            "body": [
+              "Replace the word with your meaning and see if the sentence still makes sense."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"The famished boy ate three plates of rice.\" What does famished mean?",
+          "steps": [
+            "He ate a lot, so he must have been very hungry.",
+            "Try \"very hungry\" in the sentence."
+          ],
+          "answer": "Very hungry"
+        },
+        "key_points": [
+          "Look for definition, example and contrast clues.",
+          "Substitute your meaning to check.",
+          "Read the whole sentence."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"The ancient building was over 500 years old.\" Ancient means…",
+          "options": [
+            "very old",
+            "new",
+            "tall",
+            "broken"
+          ],
+          "answer": 0,
+          "hint": "500 years.",
+          "explain": "Very old."
+        },
+        {
+          "q": "\"He was jubilant after winning.\" Jubilant means…",
+          "options": [
+            "sad",
+            "tired",
+            "angry",
+            "very happy"
+          ],
+          "answer": 3,
+          "hint": "After winning.",
+          "explain": "Very happy."
+        },
+        {
+          "q": "\"Unlike the noisy class, the library was serene.\" Serene means…",
+          "options": [
+            "crowded",
+            "dirty",
+            "calm and quiet",
+            "loud"
+          ],
+          "answer": 2,
+          "hint": "Contrast.",
+          "explain": "Calm."
+        },
+        {
+          "q": "\"The fragile vase broke easily.\" Fragile means…",
+          "options": [
+            "cheap",
+            "easily broken",
+            "strong",
+            "heavy"
+          ],
+          "answer": 1,
+          "hint": "Broke easily.",
+          "explain": "Easily broken."
+        },
+        {
+          "q": "\"She was reluctant to jump into the cold river.\" Reluctant means…",
+          "options": [
+            "unwilling",
+            "eager",
+            "quick",
+            "happy"
+          ],
+          "answer": 0,
+          "hint": "Cold river.",
+          "explain": "Unwilling."
+        }
+      ]
+    },
+    {
+      "code": "spelling-patterns-and-silent-letters",
+      "title": "Spelling patterns and silent letters",
+      "summary": "Spot spelling patterns and silent letters to choose correctly spelt words.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "English spelling follows patterns, but some letters are silent and must be learned.",
+        "sections": [
+          {
+            "heading": "Silent letters",
+            "body": [
+              "k in knife, knock; w in write, wrong; b in lamb, climb; h in hour, honest; g in gnat, sign; l in walk, talk."
+            ]
+          },
+          {
+            "heading": "Patterns",
+            "body": [
+              "i before e except after c (believe, receive); double the consonant after a short vowel (hopping, sitting); drop e before -ing (make → making)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which is spelt correctly: recieve or receive?",
+          "steps": [
+            "Rule: i before e except after c.",
+            "After c comes ei."
+          ],
+          "answer": "receive"
+        },
+        "key_points": [
+          "Learn common silent letters.",
+          "i before e except after c.",
+          "Double consonants after short vowels."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word has a silent \"k\"?",
+          "options": [
+            "knee",
+            "kite",
+            "kind",
+            "kick"
+          ],
+          "answer": 0,
+          "hint": "Not sounded.",
+          "explain": "Knee."
+        },
+        {
+          "q": "Which is spelt correctly?",
+          "options": [
+            "beleive",
+            "belive",
+            "bilieve",
+            "believe"
+          ],
+          "answer": 3,
+          "hint": "i before e.",
+          "explain": "Believe."
+        },
+        {
+          "q": "make + ing =",
+          "options": [
+            "makking",
+            "makin",
+            "making",
+            "makeing"
+          ],
+          "answer": 2,
+          "hint": "Drop e.",
+          "explain": "Making."
+        },
+        {
+          "q": "Which word has a silent \"b\"?",
+          "options": [
+            "bring",
+            "thumb",
+            "bat",
+            "rub"
+          ],
+          "answer": 1,
+          "hint": "After m.",
+          "explain": "Thumb."
+        },
+        {
+          "q": "run + ing =",
+          "options": [
+            "running",
+            "runing",
+            "runeing",
+            "runnig"
+          ],
+          "answer": 0,
+          "hint": "Double n.",
+          "explain": "Running."
         }
       ]
     },
@@ -906,6 +1896,501 @@
           "answer": 0,
           "hint": "Rule of the question.",
           "explain": "Cross the gap."
+        }
+      ]
+    },
+    {
+      "code": "logical-deduction",
+      "title": "Logical deduction",
+      "summary": "Use clues in short statements to work out who, what or where.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Deduction puzzles give clues. Use each clue to rule out options until only one answer is left.",
+        "sections": [
+          {
+            "heading": "Using clues",
+            "body": [
+              "List the people and options. Cross out what each clue rules out. A table helps."
+            ]
+          },
+          {
+            "heading": "Careful reading",
+            "body": [
+              "\"Taller than\" and \"shorter than\" can be put on a line from tallest to shortest."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ade is taller than Bayo. Bayo is taller than Chike. Who is shortest?",
+          "steps": [
+            "Order: Ade > Bayo > Chike.",
+            "Chike is at the bottom."
+          ],
+          "answer": "Chike"
+        },
+        "key_points": [
+          "List all options.",
+          "Cross out what clues rule out.",
+          "Put comparisons in order on a line."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Tolu is older than Kemi. Kemi is older than Ibe. Who is oldest?",
+          "options": [
+            "cannot tell",
+            "Tolu",
+            "Kemi",
+            "Ibe"
+          ],
+          "answer": 1,
+          "hint": "Order them.",
+          "explain": "Tolu."
+        },
+        {
+          "q": "All cats have tails. Mimi is a cat. So Mimi…",
+          "options": [
+            "has a tail",
+            "has no tail",
+            "is a dog",
+            "cannot be known"
+          ],
+          "answer": 0,
+          "hint": "Apply the rule.",
+          "explain": "Has a tail."
+        },
+        {
+          "q": "Ali, Ben and Chi have a red, blue and green bag. Ali's is not red or blue. Ali's bag is…",
+          "options": [
+            "red",
+            "blue",
+            "cannot tell",
+            "green"
+          ],
+          "answer": 3,
+          "hint": "Only one left.",
+          "explain": "Green."
+        },
+        {
+          "q": "Yesterday was Sunday. Today is…",
+          "options": [
+            "Saturday",
+            "Friday",
+            "Monday",
+            "Tuesday"
+          ],
+          "answer": 2,
+          "hint": "The day after Sunday.",
+          "explain": "Monday."
+        },
+        {
+          "q": "Musa runs faster than Joy, and Joy runs faster than Lola. Who is slowest?",
+          "options": [
+            "cannot tell",
+            "Lola",
+            "Musa",
+            "Joy"
+          ],
+          "answer": 1,
+          "hint": "Order.",
+          "explain": "Lola."
+        }
+      ]
+    },
+    {
+      "code": "idioms-and-proverbs",
+      "title": "Idioms and proverbs",
+      "summary": "Explain the meanings of common English idioms and Nigerian proverbs.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Idioms are phrases whose meaning is different from the words. Proverbs are wise sayings that teach a lesson.",
+        "sections": [
+          {
+            "heading": "Idioms",
+            "body": [
+              "\"Break the ice\" = start a conversation; \"a piece of cake\" = very easy; \"under the weather\" = unwell; \"let the cat out of the bag\" = reveal a secret."
+            ]
+          },
+          {
+            "heading": "Proverbs",
+            "body": [
+              "\"A tree cannot make a forest\" = unity is strength. \"When the music changes, so does the dance\" = adapt to change. \"Charity begins at home.\""
+            ]
+          }
+        ],
+        "example": {
+          "question": "What does \"hit the books\" mean?",
+          "steps": [
+            "Nobody really hits books.",
+            "It means to start studying hard."
+          ],
+          "answer": "To study hard"
+        },
+        "key_points": [
+          "Idiom meanings are not literal.",
+          "Proverbs teach lessons.",
+          "Use context to work out meaning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"It is raining cats and dogs\" means…",
+          "options": [
+            "animals are falling",
+            "it is sunny",
+            "pets are outside",
+            "it is raining heavily"
+          ],
+          "answer": 3,
+          "hint": "Not literal.",
+          "explain": "Heavy rain."
+        },
+        {
+          "q": "\"A piece of cake\" means…",
+          "options": [
+            "expensive",
+            "very hard",
+            "very easy",
+            "a snack"
+          ],
+          "answer": 2,
+          "hint": "Idiom.",
+          "explain": "Very easy."
+        },
+        {
+          "q": "\"A tree cannot make a forest\" teaches…",
+          "options": [
+            "plant trees",
+            "unity is strength",
+            "trees are big",
+            "forests are dangerous"
+          ],
+          "answer": 1,
+          "hint": "Together.",
+          "explain": "Unity."
+        },
+        {
+          "q": "\"Let the cat out of the bag\" means…",
+          "options": [
+            "reveal a secret",
+            "free a pet",
+            "go shopping",
+            "tell a lie"
+          ],
+          "answer": 0,
+          "hint": "Secret.",
+          "explain": "Reveal a secret."
+        },
+        {
+          "q": "\"Feeling under the weather\" means…",
+          "options": [
+            "standing in rain",
+            "feeling happy",
+            "travelling",
+            "feeling unwell"
+          ],
+          "answer": 3,
+          "hint": "Sick.",
+          "explain": "Unwell."
+        }
+      ]
+    },
+    {
+      "code": "word-classification",
+      "title": "Word classification",
+      "summary": "Find words that share a meaning and choose the two words that do not belong.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Classification puzzles ask which words share a meaning or category, at a harder level than simple groups.",
+        "sections": [
+          {
+            "heading": "Shared meanings",
+            "body": [
+              "\"glad, joyful, cheerful\" share the meaning happy. \"whisper, mutter, murmur\" all mean speak quietly."
+            ]
+          },
+          {
+            "heading": "Finding the odd ones",
+            "body": [
+              "In \"oak, mango, iroko, rose, mahogany\", rose is not a tree."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which two words do not belong: \"rapid, swift, slow, quick, sluggish\"?",
+          "steps": [
+            "rapid, swift and quick all mean fast.",
+            "slow and sluggish mean the opposite."
+          ],
+          "answer": "slow and sluggish"
+        },
+        "key_points": [
+          "Find the shared meaning.",
+          "Check every word.",
+          "Two odd ones may share a different meaning."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word does not belong: whisper, mutter, shout, murmur?",
+          "options": [
+            "whisper",
+            "mutter",
+            "murmur",
+            "shout"
+          ],
+          "answer": 3,
+          "hint": "Loud.",
+          "explain": "Shout."
+        },
+        {
+          "q": "Which word does not belong: Abuja, Lagos, Kano, Ghana?",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Ghana",
+            "Abuja"
+          ],
+          "answer": 2,
+          "hint": "Country, not city.",
+          "explain": "Ghana."
+        },
+        {
+          "q": "Which word belongs with \"huge, enormous, gigantic\"?",
+          "options": [
+            "thin",
+            "vast",
+            "tiny",
+            "small"
+          ],
+          "answer": 1,
+          "hint": "Very big.",
+          "explain": "Vast."
+        },
+        {
+          "q": "Which does not belong: violin, guitar, drum, harp?",
+          "options": [
+            "drum",
+            "violin",
+            "guitar",
+            "harp"
+          ],
+          "answer": 0,
+          "hint": "Strings.",
+          "explain": "Drum."
+        },
+        {
+          "q": "Which word belongs with \"ancient, old, aged\"?",
+          "options": [
+            "modern",
+            "new",
+            "fresh",
+            "elderly"
+          ],
+          "answer": 3,
+          "hint": "Old.",
+          "explain": "Elderly."
+        }
+      ]
+    },
+    {
+      "code": "move-a-letter",
+      "title": "Move a letter",
+      "summary": "Move one letter from one word to another to make two new real words.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "In these puzzles you take one letter out of the first word and put it into the second word, so that both become new real words.",
+        "sections": [
+          {
+            "heading": "How to solve",
+            "body": [
+              "Try removing each letter of the first word in turn. If what is left is a real word, try adding that letter to the second word. The other letters keep their order."
+            ]
+          },
+          {
+            "heading": "Example",
+            "body": [
+              "farm and ace: take out f to leave arm, and add f to ace to make face."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Move one letter from \"seat\" to \"and\" to make two new words.",
+          "steps": [
+            "Remove s: \"eat\" is a word.",
+            "Add s to \"and\": \"sand\" is a word too."
+          ],
+          "answer": "eat and sand"
+        },
+        "key_points": [
+          "Try each letter in turn.",
+          "Both new words must be real words.",
+          "The other letters keep their order."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Take f from \"farm\" and add it to \"ace\". The two new words are…",
+          "options": [
+            "fam and race",
+            "arm and face",
+            "far and mace",
+            "arm and cafe"
+          ],
+          "answer": 1,
+          "hint": "Remove f; put f at the front of ace.",
+          "explain": "arm and face."
+        },
+        {
+          "q": "Move b from \"bread\" to the front of \"ear\". You get…",
+          "options": [
+            "read and bear",
+            "bead and rear",
+            "bred and earn",
+            "red and bare"
+          ],
+          "answer": 0,
+          "hint": "Remove b.",
+          "explain": "read and bear."
+        },
+        {
+          "q": "Move l from \"clamp\" to the front of \"ark\". You get…",
+          "options": [
+            "clam and park",
+            "clap and mark",
+            "lamp and cark",
+            "camp and lark"
+          ],
+          "answer": 3,
+          "hint": "Take l out of clamp.",
+          "explain": "camp and lark."
+        },
+        {
+          "q": "Which letter moves from \"seat\" to \"and\" to make two real words?",
+          "options": [
+            "a (set, aand)",
+            "t (sea, tand)",
+            "s (eat, sand)",
+            "e (sat, eand)"
+          ],
+          "answer": 2,
+          "hint": "Check both words.",
+          "explain": "s."
+        },
+        {
+          "q": "When you move a letter, the other letters must…",
+          "options": [
+            "change to capitals",
+            "stay in the same order",
+            "be reversed",
+            "be removed"
+          ],
+          "answer": 1,
+          "hint": "Rule of the puzzle.",
+          "explain": "Stay in order."
+        }
+      ]
+    },
+    {
+      "code": "statements-and-conclusions",
+      "title": "Statements and conclusions",
+      "summary": "Decide whether a conclusion must be true, might be true, or is false from given statements.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Reasoning tests give statements and ask what must follow. Only use the information given.",
+        "sections": [
+          {
+            "heading": "Must, might, cannot",
+            "body": [
+              "Statement: \"All pupils in Class 5 wear uniform. Ada is in Class 5.\" Conclusion \"Ada wears uniform\" MUST be true."
+            ]
+          },
+          {
+            "heading": "Careful with \"some\"",
+            "body": [
+              "\"Some birds cannot fly\" does not mean all birds cannot fly. Do not add your own knowledge."
+            ]
+          }
+        ],
+        "example": {
+          "question": "\"All mangoes in the basket are ripe. This fruit is from the basket.\" Must it be ripe?",
+          "steps": [
+            "The fruit may not be a mango.",
+            "The statement is only about mangoes."
+          ],
+          "answer": "Not necessarily — it is ripe only if it is a mango"
+        },
+        "key_points": [
+          "Use only the information given.",
+          "\"All\" gives certainty; \"some\" does not.",
+          "Check every word in the statements."
+        ]
+      },
+      "practice": [
+        {
+          "q": "\"All squares have 4 sides. Shape X is a square.\" So X…",
+          "options": [
+            "might have 5 sides",
+            "is a circle",
+            "has 4 sides",
+            "has 3 sides"
+          ],
+          "answer": 2,
+          "hint": "All.",
+          "explain": "Has 4 sides."
+        },
+        {
+          "q": "\"Some pupils like football.\" Which must be true?",
+          "options": [
+            "Every pupil hates football",
+            "At least one pupil likes football",
+            "All pupils like football",
+            "No pupil likes football"
+          ],
+          "answer": 1,
+          "hint": "Some = at least one.",
+          "explain": "At least one."
+        },
+        {
+          "q": "\"No fish can walk. A tilapia is a fish.\" So a tilapia…",
+          "options": [
+            "cannot walk",
+            "can walk",
+            "might walk",
+            "is not a fish"
+          ],
+          "answer": 0,
+          "hint": "No = none.",
+          "explain": "Cannot walk."
+        },
+        {
+          "q": "\"Tunde is in the choir. Some choir members play drums.\" Does Tunde play drums?",
+          "options": [
+            "yes, certainly",
+            "no, certainly",
+            "he plays guitar",
+            "might or might not"
+          ],
+          "answer": 3,
+          "hint": "Only some.",
+          "explain": "Cannot be sure."
+        },
+        {
+          "q": "In reasoning tests you should use…",
+          "options": [
+            "guesses",
+            "other books",
+            "only the statements given",
+            "your own opinion"
+          ],
+          "answer": 2,
+          "hint": "Given information.",
+          "explain": "Only the statements."
         }
       ]
     }

@@ -453,13 +453,15 @@ function sm_live_subjects(): array
 
 /**
  * Placement-test questions: one per lesson topic (the second question, so it differs from the first one practised).
- * With a class group (gap check): up to SM_GAP_EARLIER topics from each earlier group, then the group's own topics.
+ * A subject with more lesson topics than SM_DIAGNOSTIC_MAX is sampled evenly across all its topics, so the test covers
+ * the whole subject. With a class group (gap check): up to SM_GAP_EARLIER topics from each earlier group, then every
+ * topic of the group itself (no cap, so the chosen group is always fully checked).
  */
 function sm_diagnostic_items(array $subject, ?string $stage = null): array
 {
     $stages = sm_stages((string) ($subject['level'] ?? ''));
     $upto = $stage !== null ? array_search($stage, $stages, true) : false;
-    $out = [];
+    $picked = [];
     $per = [];
     foreach ($subject['topics'] as $i => $t) {
         if (!sm_topic_has_content($t)) {
@@ -472,11 +474,21 @@ function sm_diagnostic_items(array $subject, ?string $stage = null): array
             }
             $per[$k] = ($per[$k] ?? 0) + 1;
         }
+        $picked[] = $i;
+    }
+    $n = count($picked);
+    if ($upto === false && $n > SM_DIAGNOSTIC_MAX) {
+        $even = [];
+        for ($j = 0; $j < SM_DIAGNOSTIC_MAX; $j++) {
+            $even[] = $picked[intdiv($j * $n, SM_DIAGNOSTIC_MAX)];
+        }
+        $picked = $even;
+    }
+    $out = [];
+    foreach ($picked as $i) {
+        $t = $subject['topics'][$i];
         $qi = min(1, count($t['practice']) - 1);
         $out[] = ['topic_index' => $i, 'topic' => $t, 'item_index' => $qi, 'q' => $t['practice'][$qi]];
-        if (count($out) >= SM_DIAGNOSTIC_MAX) {
-            break;
-        }
     }
     return $out;
 }

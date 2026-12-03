@@ -11,18 +11,33 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 1. Family and community
 2. Safety at home and school
 3. Our school and neighbourhood
+4. Myself
+5. Good manners and greetings
+6. Our home
+7. Clothing
+8. Food we eat
 
 **Primary 3–4 (ages 8–9)**
 
-4. Culture and festivals
-5. Transport and communication
-6. Occupations and work
+9. Culture and festivals
+10. Transport and communication
+11. Occupations and work
+12. Our physical environment
+13. Maps and directions
+14. Peoples and languages of Nigeria
+15. Values: honesty and respect
+16. Markets, money and trade
 
 **Primary 5–6 (ages 10–11)**
 
-7. Nigeria: states and symbols
-8. Rights and responsibilities
-9. Government and leadership
+17. Nigeria: states and symbols
+18. Rights and responsibilities
+19. Government and leadership
+20. History of Nigeria
+21. Population and census
+22. Natural resources and the economy
+23. Drug abuse and harmful practices
+24. Nigeria and the world
 
 ## Per topic
 

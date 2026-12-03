@@ -322,6 +322,501 @@
       ]
     },
     {
+      "code": "songs-and-rhymes",
+      "title": "Songs and rhymes",
+      "summary": "Sing action songs and nursery rhymes, keep a steady beat and learn songs in Nigerian languages.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Songs and rhymes help us enjoy music, remember words and keep a steady beat with our bodies.",
+        "sections": [
+          {
+            "heading": "Singing together",
+            "body": [
+              "Stand tall, breathe in, and sing clearly. Follow the leader to start and stop together."
+            ]
+          },
+          {
+            "heading": "Beat and actions",
+            "body": [
+              "Clap, stamp or tap to keep a steady beat. Action songs use movements that match the words. Learn a song in Yoruba, Igbo or Hausa as well as English."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can you keep a steady beat while singing?",
+          "steps": [
+            "A beat stays the same speed.",
+            "Clap or tap at the same speed all the way through."
+          ],
+          "answer": "Clap or tap evenly all through the song"
+        },
+        "key_points": [
+          "Sing clearly and together.",
+          "A steady beat stays the same speed.",
+          "Actions help us remember words."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A steady beat…",
+          "options": [
+            "stays the same speed",
+            "keeps getting faster",
+            "stops and starts randomly",
+            "has no sound"
+          ],
+          "answer": 0,
+          "hint": "Like a clock.",
+          "explain": "Same speed."
+        },
+        {
+          "q": "Songs with movements are called…",
+          "options": [
+            "quiet songs",
+            "stories",
+            "paintings",
+            "action songs"
+          ],
+          "answer": 3,
+          "hint": "Move as you sing.",
+          "explain": "Action songs."
+        },
+        {
+          "q": "Before singing, we should…",
+          "options": [
+            "eat a big meal",
+            "run around",
+            "breathe in deeply",
+            "shout loudly"
+          ],
+          "answer": 2,
+          "hint": "Breath control.",
+          "explain": "Breathe in."
+        },
+        {
+          "q": "We can keep a beat by…",
+          "options": [
+            "drawing",
+            "clapping",
+            "sleeping",
+            "whispering only"
+          ],
+          "answer": 1,
+          "hint": "Body percussion.",
+          "explain": "Clapping."
+        },
+        {
+          "q": "A short rhyming song for young children is a…",
+          "options": [
+            "nursery rhyme",
+            "anthem only",
+            "drama",
+            "collage"
+          ],
+          "answer": 0,
+          "hint": "Twinkle, twinkle…",
+          "explain": "Nursery rhyme."
+        }
+      ]
+    },
+    {
+      "code": "paper-folding-and-cutting",
+      "title": "Paper folding and cutting",
+      "summary": "Fold, cut and stick paper to make fans, cards, chains and simple shapes safely.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Paper can be folded, cut and joined to make useful and beautiful things. Use round-ended scissors safely.",
+        "sections": [
+          {
+            "heading": "Folding",
+            "body": [
+              "Fold in half (match the edges, then press), fold again for quarters. Fold back and forth to make a fan (concertina fold)."
+            ]
+          },
+          {
+            "heading": "Cutting safely",
+            "body": [
+              "Hold scissors with the points down, cut away from your body, and pass them handle first. Clean up paper scraps."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you make a paper fan?",
+          "steps": [
+            "Fold the paper forward and back in strips, like steps.",
+            "Pinch one end together."
+          ],
+          "answer": "Use a concertina (zig-zag) fold and pinch one end"
+        },
+        "key_points": [
+          "Match edges before pressing a fold.",
+          "Concertina folds make fans.",
+          "Carry scissors points down."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A zig-zag fold is called a…",
+          "options": [
+            "stitch",
+            "concertina fold",
+            "half fold",
+            "knot"
+          ],
+          "answer": 1,
+          "hint": "Like an accordion.",
+          "explain": "Concertina."
+        },
+        {
+          "q": "Scissors should be passed…",
+          "options": [
+            "handle first",
+            "points first",
+            "by throwing",
+            "while running"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Handle first."
+        },
+        {
+          "q": "Folding a paper in half gives…",
+          "options": [
+            "3 parts",
+            "4 parts",
+            "1 part",
+            "2 equal parts"
+          ],
+          "answer": 3,
+          "hint": "Half.",
+          "explain": "2 parts."
+        },
+        {
+          "q": "To join paper we can use…",
+          "options": [
+            "sand",
+            "oil",
+            "glue",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "Sticky.",
+          "explain": "Glue."
+        },
+        {
+          "q": "After cutting, we should…",
+          "options": [
+            "eat them",
+            "clean up the scraps",
+            "leave them on the floor",
+            "throw them outside"
+          ],
+          "answer": 1,
+          "hint": "Tidy up.",
+          "explain": "Clean up."
+        }
+      ]
+    },
+    {
+      "code": "collage-with-found-materials",
+      "title": "Collage with found materials",
+      "summary": "Make pictures by sticking paper, leaves, seeds, fabric and bottle tops onto a surface.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A collage is a picture made by sticking different materials onto paper or card.",
+        "sections": [
+          {
+            "heading": "Collecting materials",
+            "body": [
+              "Use safe, clean found materials: coloured paper, magazine pictures, dry leaves, seeds, sand, scraps of fabric (ankara), bottle tops."
+            ]
+          },
+          {
+            "heading": "Making a collage",
+            "body": [
+              "Draw a light outline, plan where each material goes, then glue a little at a time. Mix textures: rough, smooth, soft."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What could you use to make a collage of a fish?",
+          "steps": [
+            "Think of shapes and textures for scales and fins.",
+            "Bottle tops or seeds can be scales; fabric can be fins."
+          ],
+          "answer": "Seeds or bottle tops for scales and fabric scraps for fins"
+        },
+        "key_points": [
+          "A collage is made by sticking materials.",
+          "Use safe, clean found objects.",
+          "Mix textures and colours."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A picture made by sticking materials is a…",
+          "options": [
+            "collage",
+            "painting",
+            "song",
+            "dance"
+          ],
+          "answer": 0,
+          "hint": "Stick-on art.",
+          "explain": "Collage."
+        },
+        {
+          "q": "Which is a found material?",
+          "options": [
+            "a computer",
+            "a car",
+            "a fridge",
+            "dry leaves"
+          ],
+          "answer": 3,
+          "hint": "Natural.",
+          "explain": "Dry leaves."
+        },
+        {
+          "q": "Rough and smooth describe…",
+          "options": [
+            "sound",
+            "taste",
+            "texture",
+            "colour"
+          ],
+          "answer": 2,
+          "hint": "How it feels.",
+          "explain": "Texture."
+        },
+        {
+          "q": "Before gluing, you should…",
+          "options": [
+            "close your eyes",
+            "plan where things go",
+            "pour all the glue",
+            "tear the paper"
+          ],
+          "answer": 1,
+          "hint": "Plan.",
+          "explain": "Plan first."
+        },
+        {
+          "q": "Ankara scraps are pieces of…",
+          "options": [
+            "fabric",
+            "metal",
+            "wood",
+            "glass"
+          ],
+          "answer": 0,
+          "hint": "Cloth.",
+          "explain": "Fabric."
+        }
+      ]
+    },
+    {
+      "code": "movement-and-simple-dances",
+      "title": "Movement and simple dances",
+      "summary": "Move to music with control, copy simple dance steps and dance in a group.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Dance is moving the body to music. We can move fast or slow, high or low, and follow a beat.",
+        "sections": [
+          {
+            "heading": "Ways to move",
+            "body": [
+              "Walk, hop, skip, jump, sway, turn and clap. Move high and low, fast and slow, big and small."
+            ]
+          },
+          {
+            "heading": "Dancing together",
+            "body": [
+              "Copy the leader, keep to the beat, use the space safely and watch out for others. Many Nigerian dances are done in circles or lines at festivals."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can you show slow music with your body?",
+          "steps": [
+            "Slow music calls for slow movement.",
+            "Sway gently or move your arms in big slow circles."
+          ],
+          "answer": "Sway or move slowly and smoothly"
+        },
+        "key_points": [
+          "Move to the beat.",
+          "Vary speed, level and size.",
+          "Use space safely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Jumping on one foot is…",
+          "options": [
+            "crawling",
+            "sitting",
+            "hopping",
+            "skipping"
+          ],
+          "answer": 2,
+          "hint": "One foot.",
+          "explain": "Hopping."
+        },
+        {
+          "q": "Fast music usually goes with…",
+          "options": [
+            "whispering",
+            "quick movements",
+            "sleeping",
+            "standing still"
+          ],
+          "answer": 1,
+          "hint": "Match speed.",
+          "explain": "Quick movements."
+        },
+        {
+          "q": "When dancing in a group, you should…",
+          "options": [
+            "watch out for others",
+            "push others",
+            "run off",
+            "shout"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Watch out."
+        },
+        {
+          "q": "Following the leader's steps is called…",
+          "options": [
+            "singing",
+            "drawing",
+            "reading",
+            "copying"
+          ],
+          "answer": 3,
+          "hint": "Mirror.",
+          "explain": "Copying."
+        },
+        {
+          "q": "Swaying side to side is a ___ movement.",
+          "options": [
+            "kicking",
+            "stamping",
+            "smooth",
+            "jumping"
+          ],
+          "answer": 2,
+          "hint": "Gentle.",
+          "explain": "Smooth."
+        }
+      ]
+    },
+    {
+      "code": "storytelling-and-role-play",
+      "title": "Storytelling and role play",
+      "summary": "Retell folk tales, act out characters and use voice and face to show feelings.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Storytelling and role play let us pretend to be someone else and share stories, such as Nigerian folk tales about the tortoise.",
+        "sections": [
+          {
+            "heading": "Telling stories",
+            "body": [
+              "Start with \"Once upon a time…\", tell events in order, and finish with the lesson (moral). Use a loud, clear voice."
+            ]
+          },
+          {
+            "heading": "Role play",
+            "body": [
+              "Pretend to be a character: change your voice, use your face and body to show feelings like happy, sad or scared."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In many folk tales the tortoise is clever but greedy. What lesson do these stories often teach?",
+          "steps": [
+            "The tortoise's greed often gets him into trouble.",
+            "The story warns us not to be greedy or tricky."
+          ],
+          "answer": "Greed and trickery lead to trouble"
+        },
+        "key_points": [
+          "Stories have a beginning, middle, end and a moral.",
+          "Use voice and face to show feelings.",
+          "Take turns and listen."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The lesson a story teaches is its…",
+          "options": [
+            "setting",
+            "cast",
+            "moral",
+            "title"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Moral."
+        },
+        {
+          "q": "A clever animal in many Nigerian folk tales is the…",
+          "options": [
+            "hen",
+            "tortoise",
+            "cow",
+            "goat"
+          ],
+          "answer": 1,
+          "hint": "Ijapa / Mbe.",
+          "explain": "Tortoise."
+        },
+        {
+          "q": "To show a character is sad, you can…",
+          "options": [
+            "frown and speak softly",
+            "laugh loudly",
+            "jump up and down",
+            "clap"
+          ],
+          "answer": 0,
+          "hint": "Expression.",
+          "explain": "Frown, speak softly."
+        },
+        {
+          "q": "Pretending to be someone else is…",
+          "options": [
+            "drawing",
+            "weaving",
+            "printing",
+            "role play"
+          ],
+          "answer": 3,
+          "hint": "Acting.",
+          "explain": "Role play."
+        },
+        {
+          "q": "A good storyteller speaks…",
+          "options": [
+            "with their back turned",
+            "very fast",
+            "clearly",
+            "very quietly"
+          ],
+          "answer": 2,
+          "hint": "Audience must hear.",
+          "explain": "Clearly."
+        }
+      ]
+    },
+    {
       "code": "crafts-from-local-materials",
       "title": "Crafts from local materials",
       "summary": "Weaving, clay modelling, collage and recycling everyday materials into art.",
@@ -625,6 +1120,501 @@
       ]
     },
     {
+      "code": "drawing-from-observation",
+      "title": "Drawing from observation",
+      "summary": "Look closely and draw real objects, people and places using shape, line and shading.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Observational drawing means drawing what you really see, not what you think something looks like.",
+        "sections": [
+          {
+            "heading": "Looking carefully",
+            "body": [
+              "Look more than you draw. Find the basic shapes first (circles, ovals, rectangles), then add details."
+            ]
+          },
+          {
+            "heading": "Light and shade",
+            "body": [
+              "Notice where light falls. Shade darker areas by pressing harder or using close lines (hatching)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How would you start drawing a pot?",
+          "steps": [
+            "Look for basic shapes.",
+            "A pot is an oval opening, a round body and a small base."
+          ],
+          "answer": "Sketch an oval for the mouth and a large round shape for the body, then add details"
+        },
+        "key_points": [
+          "Look more than you draw.",
+          "Start with basic shapes.",
+          "Shade where light does not reach."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Drawing what you actually see is…",
+          "options": [
+            "observational drawing",
+            "imaginative drawing",
+            "copying a photo only",
+            "tracing"
+          ],
+          "answer": 0,
+          "hint": "From life.",
+          "explain": "Observational."
+        },
+        {
+          "q": "Shading with close parallel lines is…",
+          "options": [
+            "painting",
+            "weaving",
+            "printing",
+            "hatching"
+          ],
+          "answer": 3,
+          "hint": "Line shading.",
+          "explain": "Hatching."
+        },
+        {
+          "q": "The first step in drawing an object is to…",
+          "options": [
+            "colour it",
+            "sign your name",
+            "find its basic shapes",
+            "add tiny details"
+          ],
+          "answer": 2,
+          "hint": "Big to small.",
+          "explain": "Basic shapes."
+        },
+        {
+          "q": "The darker parts of a drawing show…",
+          "options": [
+            "sound",
+            "shadow",
+            "light",
+            "colour"
+          ],
+          "answer": 1,
+          "hint": "Less light.",
+          "explain": "Shadow."
+        },
+        {
+          "q": "A soft pencil like 2B is good for…",
+          "options": [
+            "dark shading",
+            "erasing",
+            "cutting",
+            "measuring"
+          ],
+          "answer": 0,
+          "hint": "Soft lead.",
+          "explain": "Dark shading."
+        }
+      ]
+    },
+    {
+      "code": "weaving-and-basketry",
+      "title": "Weaving and basketry",
+      "summary": "Weave mats and baskets using paper strips, raffia, palm fronds and cane.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Weaving crosses strands over and under each other to make mats, baskets and cloth. It is an important Nigerian craft.",
+        "sections": [
+          {
+            "heading": "Over and under",
+            "body": [
+              "Warp strands run up and down; weft strands go across, passing over one and under the next. The next row starts the opposite way."
+            ]
+          },
+          {
+            "heading": "Local materials",
+            "body": [
+              "Raffia, palm fronds, cane, grass and rushes are used for mats, hand fans and baskets in many communities."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your first weft row went over, under, over. How should the next row start?",
+          "steps": [
+            "Each row is the opposite of the one before.",
+            "So it starts under."
+          ],
+          "answer": "Under, over, under"
+        },
+        "key_points": [
+          "Warp runs up and down; weft goes across.",
+          "Over-under, then under-over.",
+          "Palm fronds and raffia are local materials."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Strands running up and down in weaving are the…",
+          "options": [
+            "warp",
+            "weft",
+            "knot",
+            "border"
+          ],
+          "answer": 0,
+          "hint": "Fixed strands.",
+          "explain": "Warp."
+        },
+        {
+          "q": "Strands going across are the…",
+          "options": [
+            "warp",
+            "frame",
+            "needle",
+            "weft"
+          ],
+          "answer": 3,
+          "hint": "Woven in.",
+          "explain": "Weft."
+        },
+        {
+          "q": "Which local material is used for mats?",
+          "options": [
+            "glass",
+            "iron",
+            "raffia",
+            "plastic bags only"
+          ],
+          "answer": 2,
+          "hint": "Palm fibre.",
+          "explain": "Raffia."
+        },
+        {
+          "q": "Weaving moves strands…",
+          "options": [
+            "in a straight line",
+            "over and under",
+            "only over",
+            "only under"
+          ],
+          "answer": 1,
+          "hint": "Interlacing.",
+          "explain": "Over and under."
+        },
+        {
+          "q": "Basket making is also called…",
+          "options": [
+            "basketry",
+            "pottery",
+            "painting",
+            "carving"
+          ],
+          "answer": 0,
+          "hint": "Baskets.",
+          "explain": "Basketry."
+        }
+      ]
+    },
+    {
+      "code": "nigerian-folk-songs",
+      "title": "Nigerian folk songs",
+      "summary": "Sing and learn the meaning of folk songs from different Nigerian peoples and their uses.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Folk songs are traditional songs passed down by word of mouth. They are sung at work, festivals, moonlight play and ceremonies.",
+        "sections": [
+          {
+            "heading": "Kinds of folk songs",
+            "body": [
+              "Work songs (farming, pounding), lullabies, moonlight play songs, praise songs, festival and wedding songs."
+            ]
+          },
+          {
+            "heading": "Call and response",
+            "body": [
+              "Many Nigerian songs use call and response: a leader sings a line and the group answers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is call and response?",
+          "steps": [
+            "One singer leads.",
+            "The group answers with a repeated line."
+          ],
+          "answer": "A leader sings a line and the group sings an answer"
+        },
+        "key_points": [
+          "Folk songs are passed down by mouth.",
+          "Many use call and response.",
+          "They are sung at work and festivals."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A song sung to put a baby to sleep is a…",
+          "options": [
+            "work song",
+            "anthem",
+            "praise song",
+            "lullaby"
+          ],
+          "answer": 3,
+          "hint": "Soothing.",
+          "explain": "Lullaby."
+        },
+        {
+          "q": "In call and response, the group…",
+          "options": [
+            "sings first",
+            "only claps",
+            "answers the leader",
+            "stays silent"
+          ],
+          "answer": 2,
+          "hint": "Answering.",
+          "explain": "Answers."
+        },
+        {
+          "q": "Folk songs are usually learned…",
+          "options": [
+            "in secret",
+            "by listening and singing",
+            "only from books",
+            "only on the internet"
+          ],
+          "answer": 1,
+          "hint": "Oral tradition.",
+          "explain": "By ear."
+        },
+        {
+          "q": "Songs sung while farming are…",
+          "options": [
+            "work songs",
+            "lullabies",
+            "hymns only",
+            "jingles"
+          ],
+          "answer": 0,
+          "hint": "Labour.",
+          "explain": "Work songs."
+        },
+        {
+          "q": "Moonlight play songs were sung…",
+          "options": [
+            "at breakfast",
+            "in the classroom only",
+            "during exams",
+            "in the evening under the moon"
+          ],
+          "answer": 3,
+          "hint": "Evening play.",
+          "explain": "In the evening."
+        }
+      ]
+    },
+    {
+      "code": "puppetry",
+      "title": "Puppetry",
+      "summary": "Make simple glove, stick and string puppets and use them to tell a story.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A puppet is a figure moved by a person to act out a story. Puppetry is enjoyed in many cultures, including Nigeria.",
+        "sections": [
+          {
+            "heading": "Kinds of puppets",
+            "body": [
+              "Glove (hand) puppets fit over the hand; stick puppets are on a stick; string puppets (marionettes) hang from strings; shadow puppets are flat shapes behind a lit screen."
+            ]
+          },
+          {
+            "heading": "Performing",
+            "body": [
+              "Make the puppet face the audience, move its mouth when it speaks, and use different voices for different characters."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can you make a quick stick puppet?",
+          "steps": [
+            "Draw and cut out a character on card.",
+            "Tape it to a stick or ruler."
+          ],
+          "answer": "Cut a card character and fix it to a stick"
+        },
+        "key_points": [
+          "Glove, stick, string and shadow puppets.",
+          "Face the puppet to the audience.",
+          "Give each character its own voice."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A puppet worked by strings is a…",
+          "options": [
+            "marionette",
+            "glove puppet",
+            "stick puppet",
+            "mask"
+          ],
+          "answer": 0,
+          "hint": "Strings.",
+          "explain": "Marionette."
+        },
+        {
+          "q": "A sock can be made into a…",
+          "options": [
+            "string puppet",
+            "drum",
+            "mat",
+            "glove puppet"
+          ],
+          "answer": 3,
+          "hint": "Fits on the hand.",
+          "explain": "Glove puppet."
+        },
+        {
+          "q": "Shadow puppets need a…",
+          "options": [
+            "needle",
+            "pot",
+            "light behind a screen",
+            "drum"
+          ],
+          "answer": 2,
+          "hint": "Shadows.",
+          "explain": "Light and screen."
+        },
+        {
+          "q": "When a puppet speaks, you should…",
+          "options": [
+            "turn it away",
+            "move its mouth",
+            "hide it",
+            "stay silent"
+          ],
+          "answer": 1,
+          "hint": "Bring it to life.",
+          "explain": "Move its mouth."
+        },
+        {
+          "q": "Puppets are used to…",
+          "options": [
+            "tell stories",
+            "cook food",
+            "build houses",
+            "plant crops"
+          ],
+          "answer": 0,
+          "hint": "Performance.",
+          "explain": "Tell stories."
+        }
+      ]
+    },
+    {
+      "code": "bead-making-and-jewellery",
+      "title": "Bead making and jewellery",
+      "summary": "Make beads from paper, clay and seeds and design simple necklaces and bracelets.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Beads have been made and worn in Nigeria for centuries, such as coral beads in Benin and glass beads from Bida.",
+        "sections": [
+          {
+            "heading": "Making beads",
+            "body": [
+              "Roll strips of coloured paper round a stick and glue the end; shape clay into balls and pierce a hole before it dries; use dried seeds."
+            ]
+          },
+          {
+            "heading": "Designing jewellery",
+            "body": [
+              "Plan a pattern of colours and sizes, thread beads on string or wire, and tie a secure knot."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How do you make a paper bead?",
+          "steps": [
+            "Cut a long triangle of paper.",
+            "Roll it tightly round a stick from the wide end and glue the tip."
+          ],
+          "answer": "Roll a long paper triangle around a stick and glue the end"
+        },
+        "key_points": [
+          "Beads can be paper, clay, seed or glass.",
+          "Plan a colour pattern.",
+          "Bida is known for glass beads."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Coral beads are famous in…",
+          "options": [
+            "Jos only",
+            "Benin",
+            "Sokoto",
+            "Calabar only"
+          ],
+          "answer": 1,
+          "hint": "Royal regalia.",
+          "explain": "Benin."
+        },
+        {
+          "q": "Glass beads are made in…",
+          "options": [
+            "Bida",
+            "Lagos only",
+            "Enugu only",
+            "Port Harcourt only"
+          ],
+          "answer": 0,
+          "hint": "Niger State.",
+          "explain": "Bida."
+        },
+        {
+          "q": "A clay bead needs a hole made…",
+          "options": [
+            "after it is hard",
+            "never",
+            "with a hammer",
+            "before it dries"
+          ],
+          "answer": 3,
+          "hint": "Soft clay.",
+          "explain": "Before drying."
+        },
+        {
+          "q": "Beads are threaded on…",
+          "options": [
+            "paper only",
+            "sand",
+            "string or wire",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "To hold them.",
+          "explain": "String or wire."
+        },
+        {
+          "q": "A repeating colour order on a necklace is a…",
+          "options": [
+            "chain",
+            "pattern",
+            "knot",
+            "clasp"
+          ],
+          "answer": 1,
+          "hint": "Repeats.",
+          "explain": "Pattern."
+        }
+      ]
+    },
+    {
       "code": "dance-and-drama",
       "title": "Dance and drama",
       "summary": "Traditional dances, miming and acting out stories, and how to be a good audience.",
@@ -922,6 +1912,501 @@
           "answer": 3,
           "hint": "Protect hands.",
           "explain": "Gloves."
+        }
+      ]
+    },
+    {
+      "code": "perspective-and-shading",
+      "title": "Perspective and shading",
+      "summary": "Make drawings look 3D using one-point perspective, overlapping and tonal shading.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Perspective makes flat drawings look deep. Shading shows form by showing light and dark.",
+        "sections": [
+          {
+            "heading": "One-point perspective",
+            "body": [
+              "Draw a horizon line and a vanishing point. Lines going away from you meet at the vanishing point, so roads and rails get narrower in the distance."
+            ]
+          },
+          {
+            "heading": "Tone and form",
+            "body": [
+              "Use a tonal scale from light to dark. Shade the side away from the light; leave highlights white. Overlap objects and make far things smaller."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a road look narrower in the distance?",
+          "steps": [
+            "Things far away look smaller.",
+            "The edges seem to meet at the vanishing point."
+          ],
+          "answer": "Its edges appear to meet at a vanishing point on the horizon"
+        },
+        "key_points": [
+          "Horizon line and vanishing point.",
+          "Far objects are smaller and higher.",
+          "Shade away from the light source."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The point where lines meet in perspective is the…",
+          "options": [
+            "horizon point",
+            "highlight",
+            "outline",
+            "vanishing point"
+          ],
+          "answer": 3,
+          "hint": "Disappears.",
+          "explain": "Vanishing point."
+        },
+        {
+          "q": "Objects far away should be drawn…",
+          "options": [
+            "brighter",
+            "the same size",
+            "smaller",
+            "bigger"
+          ],
+          "answer": 2,
+          "hint": "Distance.",
+          "explain": "Smaller."
+        },
+        {
+          "q": "The brightest spot on a shaded ball is the…",
+          "options": [
+            "background",
+            "highlight",
+            "shadow",
+            "outline"
+          ],
+          "answer": 1,
+          "hint": "Light hits it.",
+          "explain": "Highlight."
+        },
+        {
+          "q": "A range from light to dark is a…",
+          "options": [
+            "tonal scale",
+            "colour wheel",
+            "pattern",
+            "texture"
+          ],
+          "answer": 0,
+          "hint": "Tones.",
+          "explain": "Tonal scale."
+        },
+        {
+          "q": "Drawing one object partly in front of another shows…",
+          "options": [
+            "colour",
+            "sound",
+            "texture",
+            "depth"
+          ],
+          "answer": 3,
+          "hint": "Overlapping.",
+          "explain": "Depth."
+        }
+      ]
+    },
+    {
+      "code": "sculpture-and-carving",
+      "title": "Sculpture and carving",
+      "summary": "Explore sculpture in clay, wood and found materials and Nigerian sculpture traditions.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "A sculpture is a 3D artwork. Sculptors model (add material), carve (take away material) or assemble (join pieces).",
+        "sections": [
+          {
+            "heading": "Methods",
+            "body": [
+              "Modelling with clay or papier-mâché, carving soft materials such as soap or wood, and assembling found objects."
+            ]
+          },
+          {
+            "heading": "Nigerian traditions",
+            "body": [
+              "Nok terracotta heads (over 2 000 years old), Ife bronze heads, Benin bronzes and Yoruba wood carvings by masters such as Olowe of Ise."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the difference between modelling and carving?",
+          "steps": [
+            "Modelling builds up material.",
+            "Carving cuts material away."
+          ],
+          "answer": "Modelling adds material; carving removes it"
+        },
+        "key_points": [
+          "Modelling adds; carving takes away.",
+          "Assemblage joins found objects.",
+          "Nok, Ife and Benin are famous traditions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Carving means…",
+          "options": [
+            "weaving",
+            "cutting material away",
+            "adding clay",
+            "painting a picture"
+          ],
+          "answer": 1,
+          "hint": "Remove.",
+          "explain": "Cutting away."
+        },
+        {
+          "q": "Ancient Nok sculptures were made of…",
+          "options": [
+            "terracotta (baked clay)",
+            "plastic",
+            "glass",
+            "paper"
+          ],
+          "answer": 0,
+          "hint": "Clay.",
+          "explain": "Terracotta."
+        },
+        {
+          "q": "The Benin bronzes come from…",
+          "options": [
+            "Kano State",
+            "Borno State",
+            "Abia State",
+            "Edo State"
+          ],
+          "answer": 3,
+          "hint": "Benin City.",
+          "explain": "Edo."
+        },
+        {
+          "q": "A safe material for beginners to carve is…",
+          "options": [
+            "glass",
+            "granite",
+            "soap",
+            "steel"
+          ],
+          "answer": 2,
+          "hint": "Soft.",
+          "explain": "Soap."
+        },
+        {
+          "q": "A sculpture made from joined found objects is an…",
+          "options": [
+            "mural",
+            "assemblage",
+            "etching",
+            "painting"
+          ],
+          "answer": 1,
+          "hint": "Assembled.",
+          "explain": "Assemblage."
+        }
+      ]
+    },
+    {
+      "code": "composing-simple-music",
+      "title": "Composing simple music",
+      "summary": "Read simple notes and rhythms and compose short tunes on voice or instruments.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Composing means making up your own music. Notes on a stave show pitch, and note values show how long sounds last.",
+        "sections": [
+          {
+            "heading": "Rhythm values",
+            "body": [
+              "Semibreve = 4 beats, minim = 2, crotchet = 1, quaver = ½. Rests are silences of the same lengths."
+            ]
+          },
+          {
+            "heading": "Pitch and tunes",
+            "body": [
+              "The notes do, re, mi, fa, so, la, ti, do rise in pitch. Compose a 4-bar tune using do, re, mi and so, then repeat it with a change."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many crotchets fill a bar of 4 beats?",
+          "steps": [
+            "A crotchet is 1 beat.",
+            "4 ÷ 1 = 4."
+          ],
+          "answer": "4 crotchets"
+        },
+        "key_points": [
+          "Crotchet = 1 beat; minim = 2; semibreve = 4.",
+          "do-re-mi rise in pitch.",
+          "Repeat and change ideas to build a tune."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A minim lasts…",
+          "options": [
+            "4 beats",
+            "½ beat",
+            "2 beats",
+            "1 beat"
+          ],
+          "answer": 2,
+          "hint": "Half a semibreve.",
+          "explain": "2 beats."
+        },
+        {
+          "q": "How high or low a note sounds is its…",
+          "options": [
+            "volume",
+            "pitch",
+            "rhythm",
+            "tempo"
+          ],
+          "answer": 1,
+          "hint": "High/low.",
+          "explain": "Pitch."
+        },
+        {
+          "q": "The five lines music is written on is the…",
+          "options": [
+            "stave",
+            "bar",
+            "clef",
+            "rest"
+          ],
+          "answer": 0,
+          "hint": "Staff.",
+          "explain": "Stave."
+        },
+        {
+          "q": "A silence in music is shown by a…",
+          "options": [
+            "note",
+            "clef",
+            "tie",
+            "rest"
+          ],
+          "answer": 3,
+          "hint": "No sound.",
+          "explain": "Rest."
+        },
+        {
+          "q": "How fast music is played is its…",
+          "options": [
+            "timbre",
+            "stave",
+            "tempo",
+            "pitch"
+          ],
+          "answer": 2,
+          "hint": "Speed.",
+          "explain": "Tempo."
+        }
+      ]
+    },
+    {
+      "code": "stage-production",
+      "title": "Stage production",
+      "summary": "Plan and put on a short play: script, roles, costume, props, set and rehearsal.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "A stage production brings a script to life. Many people work together: actors, a director and backstage crew.",
+        "sections": [
+          {
+            "heading": "Roles",
+            "body": [
+              "Playwright writes the script; director guides the actors; actors play characters; stage manager organises rehearsals; costume, props and set teams make the world of the play."
+            ]
+          },
+          {
+            "heading": "Rehearsal and performance",
+            "body": [
+              "Read-through, blocking (where actors move), rehearsals, dress rehearsal, then the performance. Project your voice and face the audience."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Who decides where actors stand and move?",
+          "steps": [
+            "Movement on stage is called blocking.",
+            "The director plans it."
+          ],
+          "answer": "The director"
+        },
+        "key_points": [
+          "Script, director, actors, crew.",
+          "Blocking plans movement.",
+          "Dress rehearsal is the final practice."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The person who writes a play is the…",
+          "options": [
+            "playwright",
+            "director",
+            "audience",
+            "usher"
+          ],
+          "answer": 0,
+          "hint": "Writes plays.",
+          "explain": "Playwright."
+        },
+        {
+          "q": "Objects actors use on stage are…",
+          "options": [
+            "costumes",
+            "scripts",
+            "tickets",
+            "props"
+          ],
+          "answer": 3,
+          "hint": "Properties.",
+          "explain": "Props."
+        },
+        {
+          "q": "The final full practice in costume is the…",
+          "options": [
+            "audition",
+            "curtain call",
+            "dress rehearsal",
+            "read-through"
+          ],
+          "answer": 2,
+          "hint": "In costume.",
+          "explain": "Dress rehearsal."
+        },
+        {
+          "q": "Speaking loudly enough for the audience is…",
+          "options": [
+            "blocking",
+            "projecting",
+            "whispering",
+            "miming"
+          ],
+          "answer": 1,
+          "hint": "Voice.",
+          "explain": "Projecting."
+        },
+        {
+          "q": "The scenery that shows where a play happens is the…",
+          "options": [
+            "set",
+            "prop",
+            "cue",
+            "cast"
+          ],
+          "answer": 0,
+          "hint": "Background.",
+          "explain": "Set."
+        }
+      ]
+    },
+    {
+      "code": "photography-and-digital-art",
+      "title": "Photography and digital art",
+      "summary": "Take good photos and make simple digital artwork, using images responsibly.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Cameras and computers are art tools too. Good photos and digital pictures use the same ideas as drawing: composition, light and colour.",
+        "sections": [
+          {
+            "heading": "Taking good photos",
+            "body": [
+              "Hold the camera steady, keep the light behind you, get close to your subject, and use the rule of thirds (place the subject off-centre)."
+            ]
+          },
+          {
+            "heading": "Digital art and responsibility",
+            "body": [
+              "Paint programs use brushes, layers and fill tools. Ask permission before photographing people, never share photos of children online without a parent's consent, and credit others' work."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where should the light be when you photograph a friend?",
+          "steps": [
+            "Light should shine on their face.",
+            "So the light should be behind you (the photographer)."
+          ],
+          "answer": "Behind the photographer, shining on the subject"
+        },
+        "key_points": [
+          "Hold the camera steady.",
+          "Use the rule of thirds.",
+          "Ask permission before taking or sharing photos."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The rule of thirds places the subject…",
+          "options": [
+            "always in the exact middle",
+            "outside the photo",
+            "upside down",
+            "off-centre"
+          ],
+          "answer": 3,
+          "hint": "Grid lines.",
+          "explain": "Off-centre."
+        },
+        {
+          "q": "Before photographing a person you should…",
+          "options": [
+            "use flash in their eyes",
+            "post it first",
+            "ask permission",
+            "hide"
+          ],
+          "answer": 2,
+          "hint": "Consent.",
+          "explain": "Ask permission."
+        },
+        {
+          "q": "A blurry photo is often caused by…",
+          "options": [
+            "cleaning the lens",
+            "shaking the camera",
+            "good light",
+            "holding it still"
+          ],
+          "answer": 1,
+          "hint": "Movement.",
+          "explain": "Shaking."
+        },
+        {
+          "q": "In digital art, a tool that fills an area with colour is the…",
+          "options": [
+            "fill (bucket) tool",
+            "eraser",
+            "zoom",
+            "save"
+          ],
+          "answer": 0,
+          "hint": "Bucket.",
+          "explain": "Fill tool."
+        },
+        {
+          "q": "Using someone else's picture in your work, you should…",
+          "options": [
+            "claim it as yours",
+            "change their name",
+            "delete it",
+            "give them credit"
+          ],
+          "answer": 3,
+          "hint": "Honesty.",
+          "explain": "Credit them."
         }
       ]
     }

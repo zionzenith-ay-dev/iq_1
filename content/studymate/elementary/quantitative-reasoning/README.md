@@ -11,18 +11,33 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 1. Counting and comparing groups
 2. Shape patterns
 3. Sorting and matching
+4. Number lines
+5. Picture graphs and tallies
+6. Position and direction puzzles
+7. Before, after and between
+8. Adding and taking away stories
 
 **Primary 3–4 (ages 8–9)**
 
-4. Number patterns
-5. Missing numbers
-6. Measures and money reasoning
+9. Number patterns
+10. Missing numbers
+11. Measures and money reasoning
+12. Times tables puzzles
+13. Odd one out with numbers
+14. Shapes and symmetry
+15. Time and calendar puzzles
+16. Reading tables and charts
 
 **Primary 5–6 (ages 10–11)**
 
-7. Number analogies
-8. Simple operations puzzles
-9. Number machines and codes
+17. Number analogies
+18. Simple operations puzzles
+19. Number machines and codes
+20. Fractions, decimals and percentages
+21. Ratio and proportion
+22. Symbols and unknowns
+23. Spatial reasoning
+24. Speed, distance and time
 
 ## Per topic
 

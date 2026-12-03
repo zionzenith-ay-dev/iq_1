@@ -322,6 +322,501 @@
       ]
     },
     {
+      "code": "our-five-senses",
+      "title": "Our five senses",
+      "summary": "Name the five senses and the body parts we use to see, hear, smell, taste and touch.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "We learn about the world through five senses. Each sense uses a special part of the body.",
+        "sections": [
+          {
+            "heading": "The five senses",
+            "body": [
+              "Sight (eyes), hearing (ears), smell (nose), taste (tongue), touch (skin)."
+            ]
+          },
+          {
+            "heading": "Caring for our senses",
+            "body": [
+              "Do not look at the sun, keep sharp things away from ears and eyes, and tell an adult if you cannot see or hear well."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which sense tells you that pepper soup is hot and spicy?",
+          "steps": [
+            "You use your tongue to taste spice.",
+            "Skin in the mouth feels heat."
+          ],
+          "answer": "Taste (and touch)"
+        },
+        "key_points": [
+          "Five senses: sight, hearing, smell, taste, touch.",
+          "Each sense has a body part.",
+          "Protect your eyes and ears."
+        ]
+      },
+      "practice": [
+        {
+          "q": "We see with our…",
+          "options": [
+            "ears",
+            "nose",
+            "tongue",
+            "eyes"
+          ],
+          "answer": 3,
+          "hint": "Sight.",
+          "explain": "Eyes."
+        },
+        {
+          "q": "Which sense helps you hear a bell?",
+          "options": [
+            "taste",
+            "sight",
+            "hearing",
+            "smell"
+          ],
+          "answer": 2,
+          "hint": "Ears.",
+          "explain": "Hearing."
+        },
+        {
+          "q": "The skin is used for…",
+          "options": [
+            "hearing",
+            "touch",
+            "sight",
+            "taste"
+          ],
+          "answer": 1,
+          "hint": "Feeling.",
+          "explain": "Touch."
+        },
+        {
+          "q": "You smell fried plantain with your…",
+          "options": [
+            "nose",
+            "eyes",
+            "skin",
+            "ears"
+          ],
+          "answer": 0,
+          "hint": "Smell.",
+          "explain": "Nose."
+        },
+        {
+          "q": "How many senses do we have?",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Count them.",
+          "explain": "Five."
+        }
+      ]
+    },
+    {
+      "code": "water-and-its-uses",
+      "title": "Water and its uses",
+      "summary": "Know where water comes from, how we use it and how to keep it clean and safe to drink.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "All living things need water. We use it to drink, cook, wash, farm and keep clean.",
+        "sections": [
+          {
+            "heading": "Sources of water",
+            "body": [
+              "Rain, rivers, streams, wells, boreholes, lakes and taps."
+            ]
+          },
+          {
+            "heading": "Safe water",
+            "body": [
+              "Dirty water can cause illnesses such as cholera and typhoid. Boil, filter or treat water, and keep containers covered."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can a family make well water safe to drink?",
+          "steps": [
+            "Germs can live in well water.",
+            "Boiling kills germs; then cover it."
+          ],
+          "answer": "Boil it (or filter and treat it) and store it covered"
+        },
+        "key_points": [
+          "All living things need water.",
+          "Sources: rain, rivers, wells, boreholes.",
+          "Boil or treat water before drinking."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a source of water?",
+          "options": [
+            "chair",
+            "sand",
+            "borehole",
+            "stone"
+          ],
+          "answer": 2,
+          "hint": "Water comes from it.",
+          "explain": "Borehole."
+        },
+        {
+          "q": "Drinking dirty water can cause…",
+          "options": [
+            "tall growth",
+            "cholera",
+            "strong bones",
+            "good eyesight"
+          ],
+          "answer": 1,
+          "hint": "Germs.",
+          "explain": "Cholera."
+        },
+        {
+          "q": "We make water safe by…",
+          "options": [
+            "boiling it",
+            "adding sand",
+            "leaving it open",
+            "stirring it with a stick"
+          ],
+          "answer": 0,
+          "hint": "Kill germs.",
+          "explain": "Boiling."
+        },
+        {
+          "q": "Water containers should be kept…",
+          "options": [
+            "open",
+            "in the sun with no lid",
+            "dirty",
+            "covered"
+          ],
+          "answer": 3,
+          "hint": "Keep out dirt.",
+          "explain": "Covered."
+        },
+        {
+          "q": "Which use of water is for cleanliness?",
+          "options": [
+            "farming",
+            "drinking",
+            "bathing",
+            "cooking"
+          ],
+          "answer": 2,
+          "hint": "Washing.",
+          "explain": "Bathing."
+        }
+      ]
+    },
+    {
+      "code": "day-and-night-the-sun-and-the-moon",
+      "title": "Day and night, the sun and the moon",
+      "summary": "Explain day and night and describe the sun, moon and stars.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "The sun gives us light and heat. Day and night happen because the Earth spins round.",
+        "sections": [
+          {
+            "heading": "The sun",
+            "body": [
+              "The sun is a star. It is very hot and gives light and heat. During the day our side of the Earth faces the sun."
+            ]
+          },
+          {
+            "heading": "Night",
+            "body": [
+              "At night our side faces away from the sun. We see the moon and stars. The moon does not make its own light; it reflects the sun's light."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is it dark at night?",
+          "steps": [
+            "The Earth spins.",
+            "Our side faces away from the sun."
+          ],
+          "answer": "Our part of the Earth is turned away from the sun"
+        },
+        "key_points": [
+          "The sun gives light and heat.",
+          "Earth spins: day and night.",
+          "The moon reflects sunlight."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The sun is a…",
+          "options": [
+            "moon",
+            "cloud",
+            "star",
+            "planet"
+          ],
+          "answer": 2,
+          "hint": "Hot ball of gas.",
+          "explain": "Star."
+        },
+        {
+          "q": "We get day and night because the Earth…",
+          "options": [
+            "is cold",
+            "spins",
+            "stops",
+            "is flat"
+          ],
+          "answer": 1,
+          "hint": "Rotation.",
+          "explain": "Spins."
+        },
+        {
+          "q": "The moon shines because it…",
+          "options": [
+            "reflects sunlight",
+            "is on fire",
+            "has lamps",
+            "is a star"
+          ],
+          "answer": 0,
+          "hint": "Borrowed light.",
+          "explain": "Reflects sunlight."
+        },
+        {
+          "q": "We see stars mostly at…",
+          "options": [
+            "noon",
+            "midday",
+            "lunchtime",
+            "night"
+          ],
+          "answer": 3,
+          "hint": "Dark sky.",
+          "explain": "Night."
+        },
+        {
+          "q": "You should never look directly at the…",
+          "options": [
+            "tree",
+            "sky at night",
+            "sun",
+            "moon"
+          ],
+          "answer": 2,
+          "hint": "It damages eyes.",
+          "explain": "Sun."
+        }
+      ]
+    },
+    {
+      "code": "keeping-clean-and-safe",
+      "title": "Keeping clean and safe",
+      "summary": "Practise personal hygiene and keep safe from common dangers at home and school.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Keeping our bodies clean stops germs from making us sick. Knowing about dangers keeps us safe.",
+        "sections": [
+          {
+            "heading": "Personal hygiene",
+            "body": [
+              "Wash hands with soap after the toilet and before eating, bathe daily, brush teeth twice a day, cut nails and wear clean clothes."
+            ]
+          },
+          {
+            "heading": "Safety",
+            "body": [
+              "Keep away from fire, electric sockets, sharp objects, medicines and chemicals. Cross roads with an adult."
+            ]
+          }
+        ],
+        "example": {
+          "question": "When should you wash your hands?",
+          "steps": [
+            "Germs spread from the toilet and dirty hands to food.",
+            "Wash before eating and after the toilet."
+          ],
+          "answer": "After using the toilet and before eating"
+        },
+        "key_points": [
+          "Wash hands with soap.",
+          "Brush teeth twice a day.",
+          "Keep away from fire, sockets and chemicals."
+        ]
+      },
+      "practice": [
+        {
+          "q": "We should brush our teeth…",
+          "options": [
+            "never",
+            "once a month",
+            "twice a day",
+            "once a week"
+          ],
+          "answer": 2,
+          "hint": "Morning and night.",
+          "explain": "Twice a day."
+        },
+        {
+          "q": "Hands should be washed with…",
+          "options": [
+            "nothing",
+            "soap and water",
+            "only sand",
+            "oil"
+          ],
+          "answer": 1,
+          "hint": "Soap removes germs.",
+          "explain": "Soap and water."
+        },
+        {
+          "q": "Which is dangerous to touch?",
+          "options": [
+            "electric socket",
+            "book",
+            "pillow",
+            "spoon"
+          ],
+          "answer": 0,
+          "hint": "Electricity.",
+          "explain": "Socket."
+        },
+        {
+          "q": "Medicine should be taken…",
+          "options": [
+            "like sweets",
+            "whenever you like",
+            "from strangers",
+            "only when an adult gives it"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "From a trusted adult."
+        },
+        {
+          "q": "Long dirty nails can…",
+          "options": [
+            "help you read",
+            "keep you clean",
+            "carry germs",
+            "make you taller"
+          ],
+          "answer": 2,
+          "hint": "Germs hide.",
+          "explain": "Carry germs."
+        }
+      ]
+    },
+    {
+      "code": "animals-and-their-homes",
+      "title": "Animals and their homes",
+      "summary": "Match animals to their homes and group them as wild or domestic.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Animals live in homes that keep them safe and help them find food. Some live with people; others live in the wild.",
+        "sections": [
+          {
+            "heading": "Animal homes",
+            "body": [
+              "Bird — nest, bee — hive, spider — web, rabbit — burrow, fish — water, dog — kennel, horse — stable."
+            ]
+          },
+          {
+            "heading": "Domestic and wild",
+            "body": [
+              "Domestic animals live with people: goat, hen, dog, cat, cow. Wild animals live in forests and grasslands: lion, elephant, monkey."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where does a bee live, and is it wild or domestic?",
+          "steps": [
+            "Bees make hives.",
+            "Most bees live in the wild, though farmers keep some."
+          ],
+          "answer": "In a hive; usually wild (some are kept by bee farmers)"
+        },
+        "key_points": [
+          "Every animal needs a safe home.",
+          "Domestic animals live with people.",
+          "Wild animals live in nature."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A bird lives in a…",
+          "options": [
+            "hive",
+            "burrow",
+            "web",
+            "nest"
+          ],
+          "answer": 3,
+          "hint": "Made of twigs.",
+          "explain": "Nest."
+        },
+        {
+          "q": "Which is a domestic animal?",
+          "options": [
+            "elephant",
+            "crocodile",
+            "goat",
+            "lion"
+          ],
+          "answer": 2,
+          "hint": "Lives with people.",
+          "explain": "Goat."
+        },
+        {
+          "q": "A spider makes a…",
+          "options": [
+            "pen",
+            "web",
+            "nest",
+            "stable"
+          ],
+          "answer": 1,
+          "hint": "Silk threads.",
+          "explain": "Web."
+        },
+        {
+          "q": "A horse lives in a…",
+          "options": [
+            "stable",
+            "hive",
+            "kennel",
+            "web"
+          ],
+          "answer": 0,
+          "hint": "Horse home.",
+          "explain": "Stable."
+        },
+        {
+          "q": "Which is a wild animal?",
+          "options": [
+            "hen",
+            "cat",
+            "cow",
+            "monkey"
+          ],
+          "answer": 3,
+          "hint": "Lives in the forest.",
+          "explain": "Monkey."
+        }
+      ]
+    },
+    {
       "code": "plants-and-animals",
       "title": "Plants and animals",
       "summary": "Parts of plants and what they do, groups of animals, and how plants and animals depend on each other.",
@@ -625,6 +1120,501 @@
       ]
     },
     {
+      "code": "food-and-nutrition",
+      "title": "Food and nutrition",
+      "summary": "Know the classes of food, a balanced diet, and what happens when we do not eat well.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Food gives us energy and helps us grow and stay healthy. A balanced diet has the right amounts of each food class.",
+        "sections": [
+          {
+            "heading": "Classes of food",
+            "body": [
+              "Carbohydrates (rice, yam, garri) give energy; proteins (beans, fish, egg) build the body; fats (palm oil, groundnut) give energy; vitamins and minerals (fruits, vegetables) protect us; water."
+            ]
+          },
+          {
+            "heading": "Deficiency",
+            "body": [
+              "Too little protein causes kwashiorkor; too little vitamin C causes scurvy; too little iodine causes goitre."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Plan a balanced plate using jollof rice.",
+          "steps": [
+            "Rice gives carbohydrate.",
+            "Add chicken or beans for protein and vegetables or fruit for vitamins."
+          ],
+          "answer": "Jollof rice + chicken or beans + vegetables/fruit + water"
+        },
+        "key_points": [
+          "Carbohydrates give energy.",
+          "Proteins build the body.",
+          "Vitamins and minerals protect us."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Beans are rich in…",
+          "options": [
+            "vitamin C",
+            "water",
+            "protein",
+            "carbohydrate only"
+          ],
+          "answer": 2,
+          "hint": "Body-building.",
+          "explain": "Protein."
+        },
+        {
+          "q": "Yam and garri are mainly…",
+          "options": [
+            "minerals",
+            "carbohydrates",
+            "proteins",
+            "vitamins"
+          ],
+          "answer": 1,
+          "hint": "Energy foods.",
+          "explain": "Carbohydrates."
+        },
+        {
+          "q": "Lack of protein in children can cause…",
+          "options": [
+            "kwashiorkor",
+            "scurvy",
+            "goitre",
+            "rickets only"
+          ],
+          "answer": 0,
+          "hint": "Swollen belly.",
+          "explain": "Kwashiorkor."
+        },
+        {
+          "q": "Oranges are a good source of…",
+          "options": [
+            "protein",
+            "fat",
+            "iodine",
+            "vitamin C"
+          ],
+          "answer": 3,
+          "hint": "Citrus.",
+          "explain": "Vitamin C."
+        },
+        {
+          "q": "A balanced diet contains…",
+          "options": [
+            "only meat",
+            "only sweets",
+            "all the food classes in the right amounts",
+            "only rice"
+          ],
+          "answer": 2,
+          "hint": "Balance.",
+          "explain": "All classes."
+        }
+      ]
+    },
+    {
+      "code": "soil",
+      "title": "Soil",
+      "summary": "Describe the types of soil, what soil is made of and why it matters for farming.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Soil is the top layer of the Earth where plants grow. It forms from broken rocks mixed with decayed plants and animals (humus).",
+        "sections": [
+          {
+            "heading": "Types of soil",
+            "body": [
+              "Sandy soil: large grains, drains fast, holds little water. Clay soil: tiny grains, holds water, sticky. Loamy soil: a mix with lots of humus — the best for farming."
+            ]
+          },
+          {
+            "heading": "Soil care",
+            "body": [
+              "Erosion washes soil away. Planting trees, cover crops and ridges across slopes protect it. Manure adds nutrients."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which soil is best for growing crops and why?",
+          "steps": [
+            "Loam holds enough water and drains well.",
+            "It is rich in humus."
+          ],
+          "answer": "Loamy soil, because it holds water, drains well and is rich in humus"
+        },
+        "key_points": [
+          "Sandy, clay and loamy soils.",
+          "Loam is best for farming.",
+          "Trees and cover crops prevent erosion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which soil holds the most water?",
+          "options": [
+            "clay",
+            "sandy",
+            "gravel",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "Tiny grains.",
+          "explain": "Clay."
+        },
+        {
+          "q": "The best soil for farming is…",
+          "options": [
+            "sandy",
+            "clay",
+            "rocky",
+            "loamy"
+          ],
+          "answer": 3,
+          "hint": "A mixture.",
+          "explain": "Loamy."
+        },
+        {
+          "q": "Decayed plant and animal matter in soil is…",
+          "options": [
+            "clay",
+            "stone",
+            "humus",
+            "sand"
+          ],
+          "answer": 2,
+          "hint": "Makes soil rich.",
+          "explain": "Humus."
+        },
+        {
+          "q": "Soil being washed away by rain is…",
+          "options": [
+            "weeding",
+            "erosion",
+            "irrigation",
+            "manuring"
+          ],
+          "answer": 1,
+          "hint": "Wearing away.",
+          "explain": "Erosion."
+        },
+        {
+          "q": "Water drains fastest through…",
+          "options": [
+            "sandy soil",
+            "clay soil",
+            "loamy soil",
+            "wet clay"
+          ],
+          "answer": 0,
+          "hint": "Large grains.",
+          "explain": "Sandy soil."
+        }
+      ]
+    },
+    {
+      "code": "air-and-its-properties",
+      "title": "Air and its properties",
+      "summary": "Show that air exists, takes up space and has weight, and name the gases in air.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Air is all around us. We cannot see it, but we can feel it and show that it takes up space.",
+        "sections": [
+          {
+            "heading": "Properties of air",
+            "body": [
+              "Air takes up space (a blown-up balloon), has weight, and moves as wind. Moving air turns windmills and dries clothes."
+            ]
+          },
+          {
+            "heading": "Gases in air",
+            "body": [
+              "Nitrogen (about 78%), oxygen (about 21%, needed for breathing and burning), carbon dioxide (used by plants), and water vapour."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can you show that air takes up space?",
+          "steps": [
+            "Push an upside-down empty cup into water.",
+            "The water cannot fill the cup because air is inside."
+          ],
+          "answer": "Air trapped in the cup stops water entering"
+        },
+        "key_points": [
+          "Air takes up space and has weight.",
+          "Oxygen is needed for breathing and burning.",
+          "Plants use carbon dioxide."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The gas we need to breathe is…",
+          "options": [
+            "carbon dioxide",
+            "smoke",
+            "oxygen",
+            "nitrogen"
+          ],
+          "answer": 2,
+          "hint": "Breathing.",
+          "explain": "Oxygen."
+        },
+        {
+          "q": "Moving air is called…",
+          "options": [
+            "light",
+            "wind",
+            "rain",
+            "soil"
+          ],
+          "answer": 1,
+          "hint": "Breeze.",
+          "explain": "Wind."
+        },
+        {
+          "q": "Most of the air is…",
+          "options": [
+            "nitrogen",
+            "oxygen",
+            "carbon dioxide",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "About 78%.",
+          "explain": "Nitrogen."
+        },
+        {
+          "q": "A balloon gets bigger when you blow into it because air…",
+          "options": [
+            "is invisible",
+            "is cold",
+            "has no weight",
+            "takes up space"
+          ],
+          "answer": 3,
+          "hint": "Fills space.",
+          "explain": "Takes up space."
+        },
+        {
+          "q": "Plants take in which gas to make food?",
+          "options": [
+            "nitrogen",
+            "helium",
+            "carbon dioxide",
+            "oxygen"
+          ],
+          "answer": 2,
+          "hint": "Photosynthesis.",
+          "explain": "Carbon dioxide."
+        }
+      ]
+    },
+    {
+      "code": "solids-liquids-and-gases",
+      "title": "Solids, liquids and gases",
+      "summary": "Describe the three states of matter and how heating and cooling change them.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Everything around us is matter. Matter can be a solid, a liquid or a gas.",
+        "sections": [
+          {
+            "heading": "Three states",
+            "body": [
+              "Solids keep their shape (stone, ice). Liquids flow and take the shape of their container (water, oil). Gases spread out to fill a space (air, steam)."
+            ]
+          },
+          {
+            "heading": "Changing state",
+            "body": [
+              "Melting (ice → water), freezing (water → ice), evaporation (water → vapour), condensation (vapour → water droplets)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What happens to water in a wet cloth on a sunny line?",
+          "steps": [
+            "The sun heats the water.",
+            "Water changes to vapour."
+          ],
+          "answer": "It evaporates, so the cloth dries"
+        },
+        "key_points": [
+          "Solids keep shape; liquids flow; gases spread.",
+          "Heating melts and evaporates.",
+          "Cooling freezes and condenses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a liquid?",
+          "options": [
+            "palm oil",
+            "stone",
+            "air",
+            "wood"
+          ],
+          "answer": 0,
+          "hint": "It flows.",
+          "explain": "Palm oil."
+        },
+        {
+          "q": "Ice changing to water is…",
+          "options": [
+            "freezing",
+            "condensation",
+            "evaporation",
+            "melting"
+          ],
+          "answer": 3,
+          "hint": "Heating a solid.",
+          "explain": "Melting."
+        },
+        {
+          "q": "Water droplets forming on a cold bottle is…",
+          "options": [
+            "evaporation",
+            "boiling",
+            "condensation",
+            "melting"
+          ],
+          "answer": 2,
+          "hint": "Vapour cools.",
+          "explain": "Condensation."
+        },
+        {
+          "q": "Which keeps its own shape?",
+          "options": [
+            "steam",
+            "solid",
+            "liquid",
+            "gas"
+          ],
+          "answer": 1,
+          "hint": "Fixed shape.",
+          "explain": "Solid."
+        },
+        {
+          "q": "Steam is water as a…",
+          "options": [
+            "gas",
+            "solid",
+            "liquid",
+            "metal"
+          ],
+          "answer": 0,
+          "hint": "Water vapour.",
+          "explain": "Gas."
+        }
+      ]
+    },
+    {
+      "code": "computer-parts-and-uses",
+      "title": "Computer parts and uses",
+      "summary": "Name the main parts of a computer and describe how computers are used at home, school and work.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A computer is a machine that accepts data, processes it, stores it and gives out information.",
+        "sections": [
+          {
+            "heading": "Parts of a computer",
+            "body": [
+              "Input devices: keyboard, mouse, microphone, scanner. Processing: the system unit (CPU). Output devices: monitor, printer, speakers. Storage: hard disk, flash drive."
+            ]
+          },
+          {
+            "heading": "Uses of computers",
+            "body": [
+              "Writing, calculating, learning, banking (ATMs), communication (email, video calls), games and design."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a printer an input or output device?",
+          "steps": [
+            "A printer gives out information on paper.",
+            "Giving out is output."
+          ],
+          "answer": "Output device"
+        },
+        "key_points": [
+          "Input → processing → output.",
+          "The CPU is the brain of the computer.",
+          "Storage keeps data for later."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The keyboard is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "CPU",
+            "input device"
+          ],
+          "answer": 3,
+          "hint": "Puts data in.",
+          "explain": "Input."
+        },
+        {
+          "q": "The brain of the computer is the…",
+          "options": [
+            "monitor",
+            "printer",
+            "CPU",
+            "mouse"
+          ],
+          "answer": 2,
+          "hint": "Processing.",
+          "explain": "CPU."
+        },
+        {
+          "q": "Which shows pictures and words on a screen?",
+          "options": [
+            "flash drive",
+            "monitor",
+            "keyboard",
+            "scanner"
+          ],
+          "answer": 1,
+          "hint": "Output.",
+          "explain": "Monitor."
+        },
+        {
+          "q": "A flash drive is used for…",
+          "options": [
+            "storage",
+            "typing",
+            "printing",
+            "speaking"
+          ],
+          "answer": 0,
+          "hint": "Keeps files.",
+          "explain": "Storage."
+        },
+        {
+          "q": "An ATM is a computer used for…",
+          "options": [
+            "cooking",
+            "farming",
+            "sewing",
+            "banking"
+          ],
+          "answer": 3,
+          "hint": "Cash machine.",
+          "explain": "Banking."
+        }
+      ]
+    },
+    {
       "code": "energy-light-and-sound",
       "title": "Energy, light and sound",
       "summary": "Sources of energy, how light travels and makes shadows, and how sounds are made and heard.",
@@ -923,6 +1913,501 @@
           "answer": 1,
           "hint": "Safety.",
           "explain": "Risk of electric shock."
+        }
+      ]
+    },
+    {
+      "code": "the-solar-system",
+      "title": "The solar system",
+      "summary": "Name the planets in order and describe the sun, moon, eclipses and seasons.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "The solar system is the sun and everything that travels around it: eight planets, their moons, asteroids and comets.",
+        "sections": [
+          {
+            "heading": "The planets",
+            "body": [
+              "In order from the sun: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune (\"My Very Easy Method Just Speeds Up Naming\"). Jupiter is the largest."
+            ]
+          },
+          {
+            "heading": "Movements",
+            "body": [
+              "Earth spins once a day (day and night) and goes round the sun once a year (365¼ days). The moon goes round the Earth about once a month. An eclipse happens when one body blocks light from another."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How long does Earth take to go round the sun?",
+          "steps": [
+            "One orbit of the sun is one year.",
+            "That is about 365¼ days."
+          ],
+          "answer": "About 365¼ days (one year)"
+        },
+        "key_points": [
+          "8 planets; Jupiter is largest.",
+          "Earth spins daily, orbits yearly.",
+          "The moon orbits Earth about monthly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The planet closest to the sun is…",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Earth",
+            "Mars"
+          ],
+          "answer": 0,
+          "hint": "First in order.",
+          "explain": "Mercury."
+        },
+        {
+          "q": "The largest planet is…",
+          "options": [
+            "Saturn",
+            "Earth",
+            "Neptune",
+            "Jupiter"
+          ],
+          "answer": 3,
+          "hint": "Gas giant.",
+          "explain": "Jupiter."
+        },
+        {
+          "q": "The Earth goes round the sun once every…",
+          "options": [
+            "week",
+            "month",
+            "year",
+            "day"
+          ],
+          "answer": 2,
+          "hint": "Orbit.",
+          "explain": "Year."
+        },
+        {
+          "q": "The red planet is…",
+          "options": [
+            "Mercury",
+            "Mars",
+            "Venus",
+            "Uranus"
+          ],
+          "answer": 1,
+          "hint": "Iron dust.",
+          "explain": "Mars."
+        },
+        {
+          "q": "A solar eclipse happens when the…",
+          "options": [
+            "moon blocks the sun",
+            "Earth stops spinning",
+            "sun goes out",
+            "clouds cover the moon"
+          ],
+          "answer": 0,
+          "hint": "Moon between sun and Earth.",
+          "explain": "Moon blocks the sun."
+        }
+      ]
+    },
+    {
+      "code": "human-body-systems",
+      "title": "Human body systems",
+      "summary": "Describe the digestive, respiratory, circulatory, skeletal and nervous systems and how they work together.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Organs work together in systems. Each system has a job that keeps the body alive.",
+        "sections": [
+          {
+            "heading": "Main systems",
+            "body": [
+              "Digestive: mouth, stomach, intestines break down food. Respiratory: nose, windpipe, lungs take in oxygen. Circulatory: heart and blood vessels carry blood. Skeletal: bones support and protect. Nervous: brain, spinal cord and nerves control the body."
+            ]
+          },
+          {
+            "heading": "Keeping systems healthy",
+            "body": [
+              "Exercise, balanced food, clean water, enough sleep, no smoking or drugs."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which system carries oxygen from the lungs to the muscles?",
+          "steps": [
+            "The lungs take in oxygen.",
+            "The blood, pumped by the heart, carries it around."
+          ],
+          "answer": "The circulatory system"
+        },
+        "key_points": [
+          "Digestive, respiratory, circulatory, skeletal, nervous.",
+          "The heart pumps blood.",
+          "The brain controls the body."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The organ that pumps blood is the…",
+          "options": [
+            "stomach",
+            "kidney",
+            "heart",
+            "lung"
+          ],
+          "answer": 2,
+          "hint": "Circulation.",
+          "explain": "Heart."
+        },
+        {
+          "q": "Food is digested mainly in the stomach and…",
+          "options": [
+            "skull",
+            "intestines",
+            "lungs",
+            "heart"
+          ],
+          "answer": 1,
+          "hint": "Digestive system.",
+          "explain": "Intestines."
+        },
+        {
+          "q": "The skull protects the…",
+          "options": [
+            "brain",
+            "heart",
+            "lungs",
+            "stomach"
+          ],
+          "answer": 0,
+          "hint": "Head bones.",
+          "explain": "Brain."
+        },
+        {
+          "q": "We breathe in oxygen through the…",
+          "options": [
+            "skeletal system",
+            "digestive system",
+            "skin only",
+            "respiratory system"
+          ],
+          "answer": 3,
+          "hint": "Lungs.",
+          "explain": "Respiratory."
+        },
+        {
+          "q": "Messages travel from the brain along…",
+          "options": [
+            "veins only",
+            "muscles only",
+            "nerves",
+            "bones"
+          ],
+          "answer": 2,
+          "hint": "Nervous system.",
+          "explain": "Nerves."
+        }
+      ]
+    },
+    {
+      "code": "ecosystems-and-food-chains",
+      "title": "Ecosystems and food chains",
+      "summary": "Explain how living things depend on each other in habitats, food chains and food webs.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "An ecosystem is a community of living things and their environment. Energy passes from one living thing to another through food chains.",
+        "sections": [
+          {
+            "heading": "Food chains",
+            "body": [
+              "Grass → grasshopper → lizard → hawk. Plants are producers; animals are consumers. Arrows show the direction energy flows."
+            ]
+          },
+          {
+            "heading": "Decomposers and balance",
+            "body": [
+              "Bacteria and fungi break down dead things, returning nutrients to the soil. Removing one living thing affects the whole chain."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In \"maize → rat → snake\", what would happen if all the snakes were killed?",
+          "steps": [
+            "Snakes eat rats.",
+            "Without snakes, rats increase and eat more maize."
+          ],
+          "answer": "Rats would increase and destroy more maize"
+        },
+        "key_points": [
+          "Producers make their own food.",
+          "Arrows show energy flow.",
+          "Decomposers recycle nutrients."
+        ]
+      },
+      "practice": [
+        {
+          "q": "In a food chain, green plants are…",
+          "options": [
+            "decomposers",
+            "predators",
+            "producers",
+            "consumers"
+          ],
+          "answer": 2,
+          "hint": "Make food.",
+          "explain": "Producers."
+        },
+        {
+          "q": "Mushrooms break down dead leaves. They are…",
+          "options": [
+            "herbivores",
+            "decomposers",
+            "producers",
+            "predators"
+          ],
+          "answer": 1,
+          "hint": "Recycle.",
+          "explain": "Decomposers."
+        },
+        {
+          "q": "An animal that eats only plants is a…",
+          "options": [
+            "herbivore",
+            "carnivore",
+            "omnivore",
+            "producer"
+          ],
+          "answer": 0,
+          "hint": "Plant eater.",
+          "explain": "Herbivore."
+        },
+        {
+          "q": "Arrows in a food chain show…",
+          "options": [
+            "who is biggest",
+            "where animals live",
+            "the weather",
+            "the flow of energy"
+          ],
+          "answer": 3,
+          "hint": "Eaten by.",
+          "explain": "Energy flow."
+        },
+        {
+          "q": "An animal that hunts other animals is a…",
+          "options": [
+            "producer",
+            "decomposer",
+            "predator",
+            "prey"
+          ],
+          "answer": 2,
+          "hint": "Hunter.",
+          "explain": "Predator."
+        }
+      ]
+    },
+    {
+      "code": "pollution-and-conservation",
+      "title": "Pollution and conservation",
+      "summary": "Identify causes of air, water and land pollution and ways to conserve the environment.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Pollution makes air, water or land dirty and harmful. Conservation means using and protecting natural resources wisely.",
+        "sections": [
+          {
+            "heading": "Types of pollution",
+            "body": [
+              "Air: smoke from generators, vehicles and burning refuse. Water: oil spills, sewage, chemicals. Land: plastic waste and refuse dumps. Noise from loud machines and speakers."
+            ]
+          },
+          {
+            "heading": "Conservation",
+            "body": [
+              "Reduce, reuse and recycle; plant trees; do not burn refuse; protect forests and wildlife; save water and electricity."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Give two ways a school can reduce plastic waste.",
+          "steps": [
+            "Use less plastic and reuse containers.",
+            "Collect plastic for recycling."
+          ],
+          "answer": "Use refillable bottles and set up plastic recycling bins"
+        },
+        "key_points": [
+          "Air, water, land and noise pollution.",
+          "Reduce, reuse, recycle.",
+          "Plant trees and protect wildlife."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Smoke from generators causes…",
+          "options": [
+            "conservation",
+            "erosion only",
+            "air pollution",
+            "water pollution"
+          ],
+          "answer": 2,
+          "hint": "Gases in air.",
+          "explain": "Air pollution."
+        },
+        {
+          "q": "An oil spill in a creek is…",
+          "options": [
+            "air conservation",
+            "water pollution",
+            "noise pollution",
+            "recycling"
+          ],
+          "answer": 1,
+          "hint": "Water.",
+          "explain": "Water pollution."
+        },
+        {
+          "q": "Using a bottle again is…",
+          "options": [
+            "reusing",
+            "polluting",
+            "burning",
+            "dumping"
+          ],
+          "answer": 0,
+          "hint": "Use again.",
+          "explain": "Reusing."
+        },
+        {
+          "q": "Planting trees helps to…",
+          "options": [
+            "cause erosion",
+            "pollute air",
+            "waste water",
+            "conserve the environment"
+          ],
+          "answer": 3,
+          "hint": "Protects soil and air.",
+          "explain": "Conserve."
+        },
+        {
+          "q": "Very loud music that harms hearing is…",
+          "options": [
+            "water pollution",
+            "recycling",
+            "noise pollution",
+            "land pollution"
+          ],
+          "answer": 2,
+          "hint": "Sound.",
+          "explain": "Noise pollution."
+        }
+      ]
+    },
+    {
+      "code": "the-internet-and-digital-safety",
+      "title": "The internet and digital safety",
+      "summary": "Use the internet for learning and stay safe online by protecting personal information.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "The internet connects computers around the world. It helps us learn and communicate, but we must use it safely.",
+        "sections": [
+          {
+            "heading": "Using the internet",
+            "body": [
+              "Browsers open websites; search engines find information; email and messaging let us communicate. Check facts with more than one trusted source."
+            ]
+          },
+          {
+            "heading": "Staying safe",
+            "body": [
+              "Never share your full name, address, school, phone number or passwords. Do not meet online friends in person. Tell a trusted adult if something online upsets you. Be kind online."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A stranger in a game chat asks for your phone number. What should you do?",
+          "steps": [
+            "Personal details must stay private.",
+            "Do not reply; tell a trusted adult and block or report."
+          ],
+          "answer": "Do not share it; tell a trusted adult and report the stranger"
+        },
+        "key_points": [
+          "Keep personal information private.",
+          "Check information in trusted sources.",
+          "Tell a trusted adult about problems."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is safe to share online with a stranger?",
+          "options": [
+            "your home address",
+            "your password",
+            "your school name",
+            "your favourite colour"
+          ],
+          "answer": 3,
+          "hint": "Not personal.",
+          "explain": "Favourite colour."
+        },
+        {
+          "q": "A program used to open websites is a…",
+          "options": [
+            "keyboard",
+            "speaker",
+            "browser",
+            "printer"
+          ],
+          "answer": 2,
+          "hint": "Web.",
+          "explain": "Browser."
+        },
+        {
+          "q": "If something online upsets you, you should…",
+          "options": [
+            "share it widely",
+            "tell a trusted adult",
+            "keep it secret",
+            "reply rudely"
+          ],
+          "answer": 1,
+          "hint": "Get help.",
+          "explain": "Tell an adult."
+        },
+        {
+          "q": "A strong password should be…",
+          "options": [
+            "kept secret",
+            "shared with friends",
+            "your name",
+            "1234"
+          ],
+          "answer": 0,
+          "hint": "Private.",
+          "explain": "Kept secret."
+        },
+        {
+          "q": "Being unkind to others online is…",
+          "options": [
+            "researching",
+            "emailing",
+            "searching",
+            "cyberbullying"
+          ],
+          "answer": 3,
+          "hint": "Online bullying.",
+          "explain": "Cyberbullying."
         }
       ]
     }

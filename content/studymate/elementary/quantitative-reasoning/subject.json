@@ -320,6 +320,501 @@
       ]
     },
     {
+      "code": "number-lines",
+      "title": "Number lines",
+      "summary": "Use a number line to count on, count back, add and take away.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A number line shows numbers in order with equal spaces. Moving right makes numbers bigger; moving left makes them smaller.",
+        "sections": [
+          {
+            "heading": "Counting on and back",
+            "body": [
+              "To add 3 to 5, start at 5 and jump 3 to the right: 6, 7, 8. To take away, jump left."
+            ]
+          },
+          {
+            "heading": "Finding missing marks",
+            "body": [
+              "If the marks go 0, 5, 10, __, 20, each jump is 5, so the missing number is 15."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Start at 9 and jump back 4. Where do you land?",
+          "steps": [
+            "Jump left one at a time: 8, 7, 6, 5.",
+            "Four jumps."
+          ],
+          "answer": "5"
+        },
+        "key_points": [
+          "Right = bigger; left = smaller.",
+          "Jumps must be equal.",
+          "Count the jumps carefully."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Start at 4, jump 5 right. You land on…",
+          "options": [
+            "9",
+            "1",
+            "8",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "Add.",
+          "explain": "9."
+        },
+        {
+          "q": "Start at 12, jump 3 left. You land on…",
+          "options": [
+            "15",
+            "10",
+            "8",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "Take away.",
+          "explain": "9."
+        },
+        {
+          "q": "0, 2, 4, __, 8",
+          "options": [
+            "7",
+            "3",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "Jumps of 2.",
+          "explain": "6."
+        },
+        {
+          "q": "Which number is further right on the line?",
+          "options": [
+            "1",
+            "17",
+            "7",
+            "11"
+          ],
+          "answer": 1,
+          "hint": "Bigger.",
+          "explain": "17."
+        },
+        {
+          "q": "10, 20, __, 40",
+          "options": [
+            "30",
+            "25",
+            "35",
+            "21"
+          ],
+          "answer": 0,
+          "hint": "Jumps of 10.",
+          "explain": "30."
+        }
+      ]
+    },
+    {
+      "code": "picture-graphs-and-tallies",
+      "title": "Picture graphs and tallies",
+      "summary": "Collect data with tally marks and read simple picture graphs.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Tally marks help us count quickly. Picture graphs use small pictures to show how many.",
+        "sections": [
+          {
+            "heading": "Tally marks",
+            "body": [
+              "Draw one line for each item. The fifth line goes across the four: |||| with a line through = 5."
+            ]
+          },
+          {
+            "heading": "Picture graphs",
+            "body": [
+              "Each picture stands for one item (or sometimes 2). Count the pictures in each row and compare."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A picture graph shows 4 mango pictures and 2 orange pictures. How many more mangoes?",
+          "steps": [
+            "Mangoes 4, oranges 2.",
+            "4 − 2 = 2."
+          ],
+          "answer": "2 more mangoes"
+        },
+        "key_points": [
+          "Tally marks are grouped in fives.",
+          "Count pictures in each row.",
+          "Compare by taking away."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tally group of four lines crossed by one equals…",
+          "options": [
+            "6",
+            "1",
+            "5",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "Gate.",
+          "explain": "5."
+        },
+        {
+          "q": "Two tally gates and 2 lines show…",
+          "options": [
+            "22",
+            "12",
+            "10",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "5 + 5 + 2.",
+          "explain": "12."
+        },
+        {
+          "q": "A graph shows 3 goats and 5 hens. Which has more?",
+          "options": [
+            "hens",
+            "goats",
+            "they are equal",
+            "cannot tell"
+          ],
+          "answer": 0,
+          "hint": "5 > 3.",
+          "explain": "Hens."
+        },
+        {
+          "q": "If each picture means 2 children and there are 3 pictures, there are…",
+          "options": [
+            "3 children",
+            "5 children",
+            "2 children",
+            "6 children"
+          ],
+          "answer": 3,
+          "hint": "3 × 2.",
+          "explain": "6."
+        },
+        {
+          "q": "Tally marks help us…",
+          "options": [
+            "spell words",
+            "tell the time",
+            "count quickly",
+            "draw animals"
+          ],
+          "answer": 2,
+          "hint": "Recording.",
+          "explain": "Count."
+        }
+      ]
+    },
+    {
+      "code": "position-and-direction-puzzles",
+      "title": "Position and direction puzzles",
+      "summary": "Follow and give directions using left, right, up, down and simple grid steps.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Direction puzzles ask you to follow steps to find where something ends up.",
+        "sections": [
+          {
+            "heading": "Direction words",
+            "body": [
+              "Up, down, left, right, forward, backward, turn left, turn right."
+            ]
+          },
+          {
+            "heading": "Grids",
+            "body": [
+              "Count squares carefully: \"3 right, 2 up\" means move 3 squares across then 2 squares up."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Ada starts at the shop, walks 2 squares right and 1 square up to reach school. How does she get back?",
+          "steps": [
+            "Reverse each step in the opposite direction.",
+            "1 down, then 2 left."
+          ],
+          "answer": "1 square down, then 2 squares left"
+        },
+        "key_points": [
+          "Move across, then up or down.",
+          "To go back, reverse the steps.",
+          "Count every square."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The opposite of left is…",
+          "options": [
+            "down",
+            "back",
+            "right",
+            "up"
+          ],
+          "answer": 2,
+          "hint": "Opposite.",
+          "explain": "Right."
+        },
+        {
+          "q": "From square 2, move 3 right. You are on square…",
+          "options": [
+            "1",
+            "5",
+            "3",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "2 + 3.",
+          "explain": "5."
+        },
+        {
+          "q": "Going back from \"2 up\" means…",
+          "options": [
+            "2 down",
+            "2 up",
+            "2 left",
+            "2 right"
+          ],
+          "answer": 0,
+          "hint": "Reverse.",
+          "explain": "2 down."
+        },
+        {
+          "q": "A clock's hands normally turn…",
+          "options": [
+            "anticlockwise",
+            "up and down",
+            "left only",
+            "clockwise"
+          ],
+          "answer": 3,
+          "hint": "Like a clock.",
+          "explain": "Clockwise."
+        },
+        {
+          "q": "Facing the board, turn right twice. You now face…",
+          "options": [
+            "the left wall",
+            "the ceiling",
+            "the back of the room",
+            "the board"
+          ],
+          "answer": 2,
+          "hint": "Half turn.",
+          "explain": "Behind you."
+        }
+      ]
+    },
+    {
+      "code": "before-after-and-between",
+      "title": "Before, after and between",
+      "summary": "Find the number before, after and between other numbers up to 100.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Numbers come in order. Each number has a number just before it and just after it.",
+        "sections": [
+          {
+            "heading": "Before and after",
+            "body": [
+              "Before 30 is 29 (one less). After 30 is 31 (one more)."
+            ]
+          },
+          {
+            "heading": "Between",
+            "body": [
+              "Between 45 and 47 is 46. Between 10 and 15 are 11, 12, 13 and 14."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What number is between 59 and 61?",
+          "steps": [
+            "Count: 59, 60, 61.",
+            "The middle one is 60."
+          ],
+          "answer": "60"
+        },
+        "key_points": [
+          "Before = one less.",
+          "After = one more.",
+          "Between = in the middle."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What comes just after 49?",
+          "options": [
+            "50",
+            "48",
+            "40",
+            "59"
+          ],
+          "answer": 0,
+          "hint": "One more.",
+          "explain": "50."
+        },
+        {
+          "q": "What comes just before 70?",
+          "options": [
+            "71",
+            "60",
+            "79",
+            "69"
+          ],
+          "answer": 3,
+          "hint": "One less.",
+          "explain": "69."
+        },
+        {
+          "q": "Between 33 and 35 is…",
+          "options": [
+            "36",
+            "43",
+            "34",
+            "32"
+          ],
+          "answer": 2,
+          "hint": "Middle.",
+          "explain": "34."
+        },
+        {
+          "q": "How many numbers are between 10 and 15?",
+          "options": [
+            "6",
+            "4",
+            "5",
+            "3"
+          ],
+          "answer": 1,
+          "hint": "11, 12, 13, 14.",
+          "explain": "4."
+        },
+        {
+          "q": "Which is NOT between 20 and 25?",
+          "options": [
+            "26",
+            "21",
+            "23",
+            "24"
+          ],
+          "answer": 0,
+          "hint": "26 is after 25.",
+          "explain": "26."
+        }
+      ]
+    },
+    {
+      "code": "adding-and-taking-away-stories",
+      "title": "Adding and taking away stories",
+      "summary": "Solve short number stories by deciding whether to add or take away.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Number stories tell a small problem in words. Read carefully and decide: are things being put together or taken away?",
+        "sections": [
+          {
+            "heading": "Adding words",
+            "body": [
+              "altogether, in all, more, total, how many now (after getting more)."
+            ]
+          },
+          {
+            "heading": "Taking away words",
+            "body": [
+              "left, fewer, how many more, gave away, ate, flew away."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Bisi had 9 sweets. She gave 4 to Emeka. How many are left?",
+          "steps": [
+            "\"Gave\" and \"left\" mean take away.",
+            "9 − 4 = 5."
+          ],
+          "answer": "5 sweets"
+        },
+        "key_points": [
+          "Read the whole story first.",
+          "altogether = add; left = take away.",
+          "Check your answer makes sense."
+        ]
+      },
+      "practice": [
+        {
+          "q": "3 cats and 4 dogs. How many animals altogether?",
+          "options": [
+            "12",
+            "6",
+            "7",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Add.",
+          "explain": "7."
+        },
+        {
+          "q": "10 birds; 6 fly away. How many are left?",
+          "options": [
+            "3",
+            "4",
+            "16",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "Take away.",
+          "explain": "4."
+        },
+        {
+          "q": "Musa has 5 pens and gets 5 more. How many now?",
+          "options": [
+            "10",
+            "0",
+            "5",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "Add.",
+          "explain": "10."
+        },
+        {
+          "q": "Ada has 8 beads, Ola has 3. How many more does Ada have?",
+          "options": [
+            "11",
+            "3",
+            "8",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "Difference.",
+          "explain": "5."
+        },
+        {
+          "q": "Which word means take away?",
+          "options": [
+            "total",
+            "in all",
+            "left",
+            "altogether"
+          ],
+          "answer": 2,
+          "hint": "Remaining.",
+          "explain": "Left."
+        }
+      ]
+    },
+    {
       "code": "number-patterns",
       "title": "Number patterns",
       "summary": "Find the rule in a number sequence and work out the next numbers.",
@@ -616,6 +1111,501 @@
           "answer": 0,
           "hint": "1 kg = 1000 g.",
           "explain": "1 kg."
+        }
+      ]
+    },
+    {
+      "code": "times-tables-puzzles",
+      "title": "Times tables puzzles",
+      "summary": "Use multiplication facts up to 12 × 12 to solve missing-number and grouping puzzles.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Knowing times tables lets you solve puzzles fast. Multiplication and division are opposites.",
+        "sections": [
+          {
+            "heading": "Missing numbers",
+            "body": [
+              "__ × 6 = 42 → think 42 ÷ 6 = 7."
+            ]
+          },
+          {
+            "heading": "Groups and arrays",
+            "body": [
+              "5 rows of 4 chairs is 5 × 4 = 20 chairs. Swapping the order gives the same answer: 4 × 5 = 20."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the missing number: 9 × __ = 72.",
+          "steps": [
+            "Divide: 72 ÷ 9.",
+            "= 8."
+          ],
+          "answer": "8"
+        },
+        "key_points": [
+          "Multiplication and division are opposites.",
+          "Order does not change a product.",
+          "Learn tables to 12 × 12."
+        ]
+      },
+      "practice": [
+        {
+          "q": "7 × 8 =",
+          "options": [
+            "56",
+            "54",
+            "48",
+            "64"
+          ],
+          "answer": 0,
+          "hint": "Times table.",
+          "explain": "56."
+        },
+        {
+          "q": "__ × 4 = 36",
+          "options": [
+            "8",
+            "6",
+            "32",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "36 ÷ 4.",
+          "explain": "9."
+        },
+        {
+          "q": "6 rows of 6 trees make…",
+          "options": [
+            "30 trees",
+            "42 trees",
+            "36 trees",
+            "12 trees"
+          ],
+          "answer": 2,
+          "hint": "6 × 6.",
+          "explain": "36."
+        },
+        {
+          "q": "12 × 11 =",
+          "options": [
+            "122",
+            "132",
+            "121",
+            "144"
+          ],
+          "answer": 1,
+          "hint": "12 × 10 + 12.",
+          "explain": "132."
+        },
+        {
+          "q": "48 ÷ 6 =",
+          "options": [
+            "8",
+            "6",
+            "7",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "6 × 8.",
+          "explain": "8."
+        }
+      ]
+    },
+    {
+      "code": "odd-one-out-with-numbers",
+      "title": "Odd one out with numbers",
+      "summary": "Spot the number that does not fit a group and explain the rule.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "In odd-one-out puzzles, all the numbers but one share a rule. Find the rule, then the one that breaks it.",
+        "sections": [
+          {
+            "heading": "Common rules",
+            "body": [
+              "All even or all odd; all multiples of 3, 5 or 10; all square numbers; all two-digit numbers."
+            ]
+          },
+          {
+            "heading": "Check every number",
+            "body": [
+              "Test the rule on each number before deciding."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which is the odd one out: 15, 25, 30, 42, 45?",
+          "steps": [
+            "15, 25, 30, 45 are all multiples of 5.",
+            "42 is not."
+          ],
+          "answer": "42"
+        },
+        "key_points": [
+          "Find the rule most numbers share.",
+          "Test it on every number.",
+          "Explain why the odd one does not fit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Odd one out: 4, 8, 12, 15, 20",
+          "options": [
+            "15",
+            "4",
+            "20",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Multiples of 4.",
+          "explain": "15."
+        },
+        {
+          "q": "Odd one out: 9, 16, 25, 30, 36",
+          "options": [
+            "9",
+            "36",
+            "25",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "Square numbers.",
+          "explain": "30."
+        },
+        {
+          "q": "Odd one out: 11, 13, 17, 21, 19",
+          "options": [
+            "13",
+            "19",
+            "21",
+            "11"
+          ],
+          "answer": 2,
+          "hint": "Prime numbers.",
+          "explain": "21 = 3 × 7."
+        },
+        {
+          "q": "Odd one out: 100, 70, 40, 55, 90",
+          "options": [
+            "40",
+            "55",
+            "100",
+            "70"
+          ],
+          "answer": 1,
+          "hint": "Multiples of 10.",
+          "explain": "55."
+        },
+        {
+          "q": "Odd one out: 3, 7, 9, 12, 15",
+          "options": [
+            "12",
+            "3",
+            "7",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "Odd numbers.",
+          "explain": "12 is even."
+        }
+      ]
+    },
+    {
+      "code": "shapes-and-symmetry",
+      "title": "Shapes and symmetry",
+      "summary": "Reason about the sides, corners and lines of symmetry of 2D shapes.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Shape puzzles ask about sides, corners (vertices) and symmetry. A line of symmetry splits a shape into two mirror halves.",
+        "sections": [
+          {
+            "heading": "Properties",
+            "body": [
+              "Triangle 3 sides, square and rectangle 4, pentagon 5, hexagon 6, octagon 8."
+            ]
+          },
+          {
+            "heading": "Symmetry",
+            "body": [
+              "A square has 4 lines of symmetry, a rectangle 2, an equilateral triangle 3, a circle has infinitely many."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many corners do 2 hexagons and 1 triangle have altogether?",
+          "steps": [
+            "Hexagon: 6 corners each, so 12.",
+            "Add 3 for the triangle."
+          ],
+          "answer": "15"
+        },
+        "key_points": [
+          "Count sides and corners.",
+          "Symmetry lines make mirror halves.",
+          "Regular shapes have as many lines of symmetry as sides."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A pentagon has…",
+          "options": [
+            "6 sides",
+            "4 sides",
+            "8 sides",
+            "5 sides"
+          ],
+          "answer": 3,
+          "hint": "Penta.",
+          "explain": "5."
+        },
+        {
+          "q": "Lines of symmetry in a square:",
+          "options": [
+            "1",
+            "0",
+            "4",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Fold four ways.",
+          "explain": "4."
+        },
+        {
+          "q": "Total sides of 3 squares:",
+          "options": [
+            "16",
+            "12",
+            "9",
+            "7"
+          ],
+          "answer": 1,
+          "hint": "3 × 4.",
+          "explain": "12."
+        },
+        {
+          "q": "Which letter has a vertical line of symmetry?",
+          "options": [
+            "A",
+            "F",
+            "G",
+            "J"
+          ],
+          "answer": 0,
+          "hint": "Mirror down the middle.",
+          "explain": "A."
+        },
+        {
+          "q": "An octagon has how many corners?",
+          "options": [
+            "6",
+            "10",
+            "7",
+            "8"
+          ],
+          "answer": 3,
+          "hint": "Octo.",
+          "explain": "8."
+        }
+      ]
+    },
+    {
+      "code": "time-and-calendar-puzzles",
+      "title": "Time and calendar puzzles",
+      "summary": "Work out durations, days and dates using clocks and calendars.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Time puzzles ask how long something lasts or what time or day it will be.",
+        "sections": [
+          {
+            "heading": "Clocks",
+            "body": [
+              "60 minutes = 1 hour. From 9:40 to 10:15 is 20 minutes to 10:00 plus 15 minutes = 35 minutes."
+            ]
+          },
+          {
+            "heading": "Calendars",
+            "body": [
+              "7 days = 1 week; 12 months = 1 year; most years have 365 days, leap years 366. Months with 30 days: April, June, September, November."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If today is Tuesday, what day is it in 10 days?",
+          "steps": [
+            "7 days later is Tuesday again.",
+            "3 more days: Wednesday, Thursday, Friday."
+          ],
+          "answer": "Friday"
+        },
+        "key_points": [
+          "Count to the next hour, then add.",
+          "7 days repeat the week.",
+          "Learn the months with 30 days."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How long from 8:30 to 9:15?",
+          "options": [
+            "85 minutes",
+            "45 minutes",
+            "30 minutes",
+            "15 minutes"
+          ],
+          "answer": 1,
+          "hint": "30 + 15.",
+          "explain": "45 min."
+        },
+        {
+          "q": "How many days are in June?",
+          "options": [
+            "30",
+            "31",
+            "28",
+            "29"
+          ],
+          "answer": 0,
+          "hint": "30-day month.",
+          "explain": "30."
+        },
+        {
+          "q": "Monday + 14 days is a…",
+          "options": [
+            "Tuesday",
+            "Sunday",
+            "Friday",
+            "Monday"
+          ],
+          "answer": 3,
+          "hint": "Two weeks.",
+          "explain": "Monday."
+        },
+        {
+          "q": "2 hours = __ minutes",
+          "options": [
+            "100",
+            "200",
+            "120",
+            "60"
+          ],
+          "answer": 2,
+          "hint": "2 × 60.",
+          "explain": "120."
+        },
+        {
+          "q": "A film starts at 4:50 pm and lasts 1 hour 20 minutes. It ends at…",
+          "options": [
+            "5:10 pm",
+            "6:10 pm",
+            "5:70 pm",
+            "6:00 pm"
+          ],
+          "answer": 1,
+          "hint": "4:50 + 1:00 = 5:50, + 20 min.",
+          "explain": "6:10 pm."
+        }
+      ]
+    },
+    {
+      "code": "reading-tables-and-charts",
+      "title": "Reading tables and charts",
+      "summary": "Answer questions from tables, bar charts and timetables, including comparing and totals.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Tables and charts organise information. Read the title, labels and scale before answering.",
+        "sections": [
+          {
+            "heading": "Tables",
+            "body": [
+              "Find the row and column you need, then read where they meet."
+            ]
+          },
+          {
+            "heading": "Bar charts",
+            "body": [
+              "Check the scale: if each line is 2, a bar halfway between 6 and 8 shows 7."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bar chart shows Maths 12 pupils, English 8, Science 10. How many pupils in total?",
+          "steps": [
+            "Add all the bars.",
+            "12 + 8 + 10 = 30."
+          ],
+          "answer": "30 pupils"
+        },
+        "key_points": [
+          "Read title, labels and scale first.",
+          "Row and column meet at the answer.",
+          "Compare by subtraction."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A bar reaches 15. Another reaches 9. The difference is…",
+          "options": [
+            "9",
+            "6",
+            "24",
+            "15"
+          ],
+          "answer": 1,
+          "hint": "Subtract.",
+          "explain": "6."
+        },
+        {
+          "q": "On a scale where each line is 5, a bar at the 4th line shows…",
+          "options": [
+            "20",
+            "4",
+            "9",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "4 × 5.",
+          "explain": "20."
+        },
+        {
+          "q": "The most popular item in a bar chart has the…",
+          "options": [
+            "shortest bar",
+            "first bar",
+            "widest gap",
+            "tallest bar"
+          ],
+          "answer": 3,
+          "hint": "Biggest.",
+          "explain": "Tallest bar."
+        },
+        {
+          "q": "A table shows Lagos 30°C, Jos 22°C. How much hotter is Lagos?",
+          "options": [
+            "22°C",
+            "30°C",
+            "8°C",
+            "52°C"
+          ],
+          "answer": 2,
+          "hint": "30 − 22.",
+          "explain": "8°C."
+        },
+        {
+          "q": "Before reading a chart, first check the…",
+          "options": [
+            "font",
+            "scale and labels",
+            "colour only",
+            "page number"
+          ],
+          "answer": 1,
+          "hint": "Understand it.",
+          "explain": "Scale and labels."
         }
       ]
     },
@@ -917,6 +1907,501 @@
           "answer": 1,
           "hint": "Halve then subtract 1.",
           "explain": "8."
+        }
+      ]
+    },
+    {
+      "code": "fractions-decimals-and-percentages",
+      "title": "Fractions, decimals and percentages",
+      "summary": "Compare and convert fractions, decimals and percentages in reasoning problems.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Fractions, decimals and percentages are three ways of writing the same amount.",
+        "sections": [
+          {
+            "heading": "Equivalents",
+            "body": [
+              "½ = 0.5 = 50%; ¼ = 0.25 = 25%; ¾ = 0.75 = 75%; ⅕ = 0.2 = 20%; 1/10 = 0.1 = 10%."
+            ]
+          },
+          {
+            "heading": "Comparing",
+            "body": [
+              "Change all to the same form (often percentages) before ordering."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Order from smallest: 0.3, ¼, 35%.",
+          "steps": [
+            "Change to percentages: 30%, 25%, 35%.",
+            "Order them."
+          ],
+          "answer": "¼, 0.3, 35%"
+        },
+        "key_points": [
+          "½ = 0.5 = 50%.",
+          "Change to one form to compare.",
+          "Percent means out of 100."
+        ]
+      },
+      "practice": [
+        {
+          "q": "0.75 as a percentage is…",
+          "options": [
+            "0.75%",
+            "57%",
+            "75%",
+            "7.5%"
+          ],
+          "answer": 2,
+          "hint": "× 100.",
+          "explain": "75%."
+        },
+        {
+          "q": "⅖ as a decimal is…",
+          "options": [
+            "0.04",
+            "0.4",
+            "0.25",
+            "2.5"
+          ],
+          "answer": 1,
+          "hint": "2 ÷ 5.",
+          "explain": "0.4."
+        },
+        {
+          "q": "Which is largest?",
+          "options": [
+            "0.6",
+            "½",
+            "55%",
+            "⅖"
+          ],
+          "answer": 0,
+          "hint": "60%, 50%, 55%, 40%.",
+          "explain": "0.6."
+        },
+        {
+          "q": "30% as a fraction in its simplest form is…",
+          "options": [
+            "1/3",
+            "30/10",
+            "3/100",
+            "3/10"
+          ],
+          "answer": 3,
+          "hint": "30/100.",
+          "explain": "3/10."
+        },
+        {
+          "q": "Which is equal to ¼?",
+          "options": [
+            "40%",
+            "0.14",
+            "25%",
+            "0.4"
+          ],
+          "answer": 2,
+          "hint": "Quarter.",
+          "explain": "25%."
+        }
+      ]
+    },
+    {
+      "code": "ratio-and-proportion",
+      "title": "Ratio and proportion",
+      "summary": "Share amounts in a ratio and scale recipes and prices up and down.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "A ratio compares two amounts. Proportion keeps the ratio the same when amounts get bigger or smaller.",
+        "sections": [
+          {
+            "heading": "Sharing in a ratio",
+            "body": [
+              "Share ₦600 in the ratio 1 : 2. Total parts 3; one part = ₦200; shares ₦200 and ₦400."
+            ]
+          },
+          {
+            "heading": "Scaling",
+            "body": [
+              "If 3 pens cost ₦150, 1 pen costs ₦50 and 7 pens cost ₦350 (unitary method)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Share 20 sweets between Tayo and Uche in the ratio 3 : 2.",
+          "steps": [
+            "Total parts = 5, one part = 4.",
+            "Tayo 3 × 4 = 12, Uche 2 × 4 = 8."
+          ],
+          "answer": "Tayo 12, Uche 8"
+        },
+        "key_points": [
+          "Add the parts to find one part.",
+          "Unitary method: find one, then scale.",
+          "Simplify ratios like fractions."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify 6 : 9.",
+          "options": [
+            "2 : 3",
+            "3 : 2",
+            "6 : 3",
+            "1 : 3"
+          ],
+          "answer": 0,
+          "hint": "Divide by 3.",
+          "explain": "2 : 3."
+        },
+        {
+          "q": "Share 30 in the ratio 1 : 4. The larger share is…",
+          "options": [
+            "6",
+            "20",
+            "25",
+            "24"
+          ],
+          "answer": 3,
+          "hint": "5 parts of 6.",
+          "explain": "24."
+        },
+        {
+          "q": "If 4 books cost ₦800, 6 books cost…",
+          "options": [
+            "₦4 800",
+            "₦600",
+            "₦1 200",
+            "₦1 000"
+          ],
+          "answer": 2,
+          "hint": "One costs ₦200.",
+          "explain": "₦1 200."
+        },
+        {
+          "q": "A recipe for 2 uses 3 cups of rice. For 6 people use…",
+          "options": [
+            "5 cups",
+            "9 cups",
+            "6 cups",
+            "12 cups"
+          ],
+          "answer": 1,
+          "hint": "Three times.",
+          "explain": "9 cups."
+        },
+        {
+          "q": "Boys : girls = 2 : 3 in a class of 25. Number of girls:",
+          "options": [
+            "15",
+            "10",
+            "12",
+            "13"
+          ],
+          "answer": 0,
+          "hint": "5 parts of 5.",
+          "explain": "15."
+        }
+      ]
+    },
+    {
+      "code": "symbols-and-unknowns",
+      "title": "Symbols and unknowns",
+      "summary": "Solve puzzles where shapes or letters stand for unknown numbers.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "In these puzzles a symbol stands for a number. Use the clues to find it, step by step.",
+        "sections": [
+          {
+            "heading": "One unknown",
+            "body": [
+              "□ + 7 = 15, so □ = 8. 3 × △ = 21, so △ = 7."
+            ]
+          },
+          {
+            "heading": "Two clues",
+            "body": [
+              "If ★ + ★ = 12 then ★ = 6. If ★ + ● = 10 then ● = 4."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If ◆ × 4 = 28 and ◆ + ▲ = 10, find ▲.",
+          "steps": [
+            "◆ = 28 ÷ 4 = 7.",
+            "▲ = 10 − 7 = 3."
+          ],
+          "answer": "3"
+        },
+        "key_points": [
+          "Undo the operation to find the unknown.",
+          "Solve the easiest clue first.",
+          "Check by substituting."
+        ]
+      },
+      "practice": [
+        {
+          "q": "□ − 9 = 14. □ =",
+          "options": [
+            "23",
+            "5",
+            "14",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "Add 9.",
+          "explain": "23."
+        },
+        {
+          "q": "5 × y = 45. y =",
+          "options": [
+            "40",
+            "50",
+            "8",
+            "9"
+          ],
+          "answer": 3,
+          "hint": "45 ÷ 5.",
+          "explain": "9."
+        },
+        {
+          "q": "★ + ★ + ★ = 18. ★ =",
+          "options": [
+            "3",
+            "15",
+            "6",
+            "9"
+          ],
+          "answer": 2,
+          "hint": "18 ÷ 3.",
+          "explain": "6."
+        },
+        {
+          "q": "a = 4, b = 3. a × b + 2 =",
+          "options": [
+            "20",
+            "14",
+            "12",
+            "9"
+          ],
+          "answer": 1,
+          "hint": "12 + 2.",
+          "explain": "14."
+        },
+        {
+          "q": "2n + 1 = 11. n =",
+          "options": [
+            "5",
+            "6",
+            "10",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Subtract 1, halve.",
+          "explain": "5."
+        }
+      ]
+    },
+    {
+      "code": "spatial-reasoning",
+      "title": "Spatial reasoning",
+      "summary": "Picture shapes turning, reflecting and folding, including nets of cubes.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Spatial reasoning means imagining how shapes look when they are turned, flipped or folded.",
+        "sections": [
+          {
+            "heading": "Turns and reflections",
+            "body": [
+              "A quarter turn is 90°, a half turn 180°. A reflection flips a shape like a mirror image."
+            ]
+          },
+          {
+            "heading": "Nets",
+            "body": [
+              "A net is a flat shape that folds into a solid. A cube's net has 6 squares; opposite faces never share an edge in the net."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many squares are in the net of a cube?",
+          "steps": [
+            "A cube has 6 faces.",
+            "Each face is a square in the net."
+          ],
+          "answer": "6"
+        },
+        "key_points": [
+          "Quarter turn = 90°; half turn = 180°.",
+          "Reflections flip like a mirror.",
+          "A cube net has 6 squares."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A half turn is…",
+          "options": [
+            "45°",
+            "180°",
+            "90°",
+            "360°"
+          ],
+          "answer": 1,
+          "hint": "Half of 360.",
+          "explain": "180°."
+        },
+        {
+          "q": "The mirror image of \"b\" is…",
+          "options": [
+            "d",
+            "p",
+            "q",
+            "b"
+          ],
+          "answer": 0,
+          "hint": "Flip left-right.",
+          "explain": "d."
+        },
+        {
+          "q": "A cube has how many faces?",
+          "options": [
+            "4",
+            "8",
+            "12",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "Dice.",
+          "explain": "6."
+        },
+        {
+          "q": "A full turn is…",
+          "options": [
+            "90°",
+            "270°",
+            "360°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "All the way round.",
+          "explain": "360°."
+        },
+        {
+          "q": "A net of a square-based pyramid has…",
+          "options": [
+            "3 squares",
+            "1 square and 4 triangles",
+            "6 squares",
+            "2 circles"
+          ],
+          "answer": 1,
+          "hint": "Base and sides.",
+          "explain": "1 square + 4 triangles."
+        }
+      ]
+    },
+    {
+      "code": "speed-distance-and-time",
+      "title": "Speed, distance and time",
+      "summary": "Solve journey problems with speed = distance ÷ time.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Speed tells us how far something travels in a certain time. Distance, speed and time are linked.",
+        "sections": [
+          {
+            "heading": "The formula",
+            "body": [
+              "Speed = distance ÷ time; distance = speed × time; time = distance ÷ speed."
+            ]
+          },
+          {
+            "heading": "Units",
+            "body": [
+              "km/h means kilometres per hour. Change minutes to hours: 30 minutes = ½ hour."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A bus travels 120 km in 2 hours. What is its average speed?",
+          "steps": [
+            "Speed = distance ÷ time.",
+            "120 ÷ 2 = 60."
+          ],
+          "answer": "60 km/h"
+        },
+        "key_points": [
+          "Speed = distance ÷ time.",
+          "Distance = speed × time.",
+          "Keep units consistent."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A car at 50 km/h for 3 hours travels…",
+          "options": [
+            "53 km",
+            "17 km",
+            "100 km",
+            "150 km"
+          ],
+          "answer": 3,
+          "hint": "Speed × time.",
+          "explain": "150 km."
+        },
+        {
+          "q": "A cyclist covers 30 km in 2 hours. Speed:",
+          "options": [
+            "32 km/h",
+            "28 km/h",
+            "15 km/h",
+            "60 km/h"
+          ],
+          "answer": 2,
+          "hint": "30 ÷ 2.",
+          "explain": "15 km/h."
+        },
+        {
+          "q": "How long to drive 200 km at 40 km/h?",
+          "options": [
+            "160 hours",
+            "5 hours",
+            "8 hours",
+            "4 hours"
+          ],
+          "answer": 1,
+          "hint": "Distance ÷ speed.",
+          "explain": "5 h."
+        },
+        {
+          "q": "Walking at 4 km/h for 30 minutes covers…",
+          "options": [
+            "2 km",
+            "4 km",
+            "8 km",
+            "1 km"
+          ],
+          "answer": 0,
+          "hint": "Half an hour.",
+          "explain": "2 km."
+        },
+        {
+          "q": "Which unit measures speed?",
+          "options": [
+            "kg",
+            "km²",
+            "litres",
+            "km/h"
+          ],
+          "answer": 3,
+          "hint": "Per hour.",
+          "explain": "km/h."
         }
       ]
     }

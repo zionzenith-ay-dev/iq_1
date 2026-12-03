@@ -64,7 +64,7 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertNull(sm_subject('elementary', 'no-such-subject'));
         $this->assertSame('Mathematics', sm_subject('elementary', 'mathematics')['title']);
         [$i, $t] = sm_topic(sm_subject('elementary', 'mathematics'), 'time');
-        $this->assertSame(6, $i, 'Time is the third Primary 3–4 topic, after the three Primary 1–2 topics');
+        $this->assertSame(11, $i, 'Time is the fourth Primary 3–4 topic, after the eight Primary 1–2 topics');
         $this->assertSame('Time', $t['title']);
     }
 
@@ -112,6 +112,11 @@ final class StudymateFunctionsTest extends TestCase
         foreach ($items as $it) {
             $this->assertSame($it['topic']['practice'][$it['item_index']], $it['q']);
         }
+        $big = sm_subject_raw('elementary', 'mathematics');
+        $idx = array_column(sm_diagnostic_items($big), 'topic_index');
+        $this->assertCount(SM_DIAGNOSTIC_MAX, $idx);
+        $this->assertSame(0, $idx[0]);
+        $this->assertGreaterThan(count($big['topics']) * 3 / 4, end($idx), 'a long subject is sampled across all its topics, not just the first ones');
         $outline = ['level' => 'a-level', 'topics' => [['code' => 'x', 'title' => 'X', 'summary' => 'Outline only']]];
         $this->assertSame([], sm_diagnostic_items($outline), 'no lessons, no placement test');
     }
@@ -158,7 +163,7 @@ final class StudymateFunctionsTest extends TestCase
     {
         $s = sm_subject_raw('elementary', 'mathematics');
         $count = fn (array $items): array => array_count_values(array_map(fn ($it) => $it['topic']['stage'], $items));
-        $this->assertSame(['p1-2' => 3], $count(sm_diagnostic_items($s, 'p1-2')));
+        $this->assertSame(['p1-2' => count(sm_topics_by_stage($s)['p1-2'])], $count(sm_diagnostic_items($s, 'p1-2')), 'the youngest group checks all its own topics');
         $c = $count(sm_diagnostic_items($s, 'p5-6'));
         $this->assertLessThanOrEqual(SM_GAP_EARLIER, $c['p1-2']);
         $this->assertLessThanOrEqual(SM_GAP_EARLIER, $c['p3-4']);

@@ -11,18 +11,33 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 1. Rhyming words and word families
 2. Odd one out
 3. Alphabetical order
+4. Opposites
+5. Word groups
+6. Missing letters
+7. Compound words
+8. Following instructions
 
 **Primary 3–4 (ages 8–9)**
 
-4. Analogies
-5. Synonyms and antonyms
-6. Sentence completion
+9. Analogies
+10. Synonyms and antonyms
+11. Sentence completion
+12. Homophones
+13. Jumbled words
+14. Prefixes and suffixes
+15. Words in context
+16. Spelling patterns and silent letters
 
 **Primary 5–6 (ages 10–11)**
 
-7. Word codes
-8. Sequences of letters
-9. Hidden words
+17. Word codes
+18. Sequences of letters
+19. Hidden words
+20. Logical deduction
+21. Idioms and proverbs
+22. Word classification
+23. Move a letter
+24. Statements and conclusions
 
 ## Per topic
 

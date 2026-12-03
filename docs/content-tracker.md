@@ -19,154 +19,255 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 269 of 269 topics (100%) | `██████████` |
+| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 370 of 370 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 20 | 0 | 0 | 0 | 82 of 82 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **1345** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **1850** StudyMate practice · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
-### Elementary — 7 subjects, 67 of 67 topics complete
+### Elementary — 7 subjects, 168 of 168 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
-| **Mathematics** | ✅ Complete | 12 | 12 | 0 | 60 | `██████████` 100% |
-| **English Language** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
-| **Basic Science and Technology** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Cultural and Creative Arts** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Quantitative Reasoning** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Verbal Reasoning** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
+| **Verbal Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | `██████████` 100% |
 
-<details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 12 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Counting and numbers to 100 | 15 min | ✅ | 5 | ✅ Complete |
-| 2 | Adding and taking away within 20 | 15 min | ✅ | 5 | ✅ Complete |
-| 3 | Shapes and measures around us | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Addition and subtraction | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Multiplication and division | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Money (₦) and measurement | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Time | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Numbers and place value | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Fractions and decimals | 25 min | ✅ | 5 | ✅ Complete |
-| 10 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
-| 11 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
-| 12 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>English Language</b> (Elementary) — ✅ Complete · 10 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Phonics and reading | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Simple sentences | 15 min | ✅ | 5 | ✅ Complete |
-| 3 | Speaking and listening | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Spelling | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Vocabulary | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Grammar: parts of speech | 25 min | ✅ | 5 | ✅ Complete |
-| 8 | Comprehension | 25 min | ✅ | 5 | ✅ Complete |
-| 9 | Composition and letter writing | 25 min | ✅ | 5 | ✅ Complete |
-| 10 | Summary writing | 25 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Living and non-living things | 20 min | ✅ | 5 | ✅ Complete |
 | 2 | The human body and health | 20 min | ✅ | 5 | ✅ Complete |
 | 3 | Basic computer studies | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Materials | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Electricity and magnetism | 25 min | ✅ | 5 | ✅ Complete |
+| 4 | Our five senses | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Water and its uses | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Day and night, the sun and the moon | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Keeping clean and safe | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Animals and their homes | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Materials | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Food and nutrition | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Soil | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Air and its properties | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Solids, liquids and gases | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Computer parts and uses | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Electricity and magnetism | 25 min | ✅ | 5 | ✅ Complete |
+| 20 | The solar system | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Human body systems | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Ecosystems and food chains | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Pollution and conservation | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | The internet and digital safety | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
 | 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
 | 3 | Modelling with clay | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Pattern and print making | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Design and textiles | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Songs and rhymes | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Paper folding and cutting | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Collage with found materials | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Movement and simple dances | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Storytelling and role play | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Pattern and print making | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Drawing from observation | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Weaving and basketry | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Nigerian folk songs | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Puppetry | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Bead making and jewellery | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Design and textiles | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Perspective and shading | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Sculpture and carving | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Composing simple music | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Stage production | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Photography and digital art | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>English Language</b> (Elementary) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Phonics and reading | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Simple sentences | 15 min | ✅ | 5 | ✅ Complete |
+| 3 | Speaking and listening | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Capital letters and full stops | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Naming words (nouns) | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Action words (verbs) | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Reading short stories | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Handwriting and letter formation | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Spelling | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Vocabulary | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Grammar: parts of speech | 25 min | ✅ | 5 | ✅ Complete |
+| 13 | Adjectives and describing words | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Singular and plural | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Past and present tense | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Reading for information | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Comprehension | 25 min | ✅ | 5 | ✅ Complete |
+| 18 | Composition and letter writing | 25 min | ✅ | 5 | ✅ Complete |
+| 19 | Summary writing | 25 min | ✅ | 5 | ✅ Complete |
+| 20 | Direct and reported speech | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Figures of speech | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Narrative writing | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Active and passive voice | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Conjunctions and complex sentences | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 24 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Counting and numbers to 100 | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Adding and taking away within 20 | 15 min | ✅ | 5 | ✅ Complete |
+| 3 | Shapes and measures around us | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Number bonds to 10 and 20 | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Odd and even numbers | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Halves and quarters | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Ordinal numbers and position | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Skip counting in 2s, 5s and 10s | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Addition and subtraction | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Multiplication and division | 25 min | ✅ | 5 | ✅ Complete |
+| 11 | Money (₦) and measurement | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Time | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Place value to 10 000 | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Rounding and estimating | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Simple fractions | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Perimeter of shapes | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Numbers and place value | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Fractions and decimals | 25 min | ✅ | 5 | ✅ Complete |
+| 19 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
+| 20 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
+| 22 | Percentages | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Area and volume | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Averages and probability | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Counting and comparing groups | 15 min | ✅ | 5 | ✅ Complete |
 | 2 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
 | 3 | Sorting and matching | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Measures and money reasoning | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Number machines and codes | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Number lines | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Picture graphs and tallies | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Position and direction puzzles | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Before, after and between | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Adding and taking away stories | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Measures and money reasoning | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Times tables puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Odd one out with numbers | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Shapes and symmetry | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Time and calendar puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Reading tables and charts | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Number machines and codes | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Fractions, decimals and percentages | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Ratio and proportion | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Symbols and unknowns | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Spatial reasoning | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Speed, distance and time | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Family and community | 20 min | ✅ | 5 | ✅ Complete |
 | 2 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
 | 3 | Our school and neighbourhood | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Occupations and work | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Government and leadership | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Myself | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Good manners and greetings | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Our home | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Clothing | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Food we eat | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Occupations and work | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Our physical environment | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Maps and directions | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Peoples and languages of Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Values: honesty and respect | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Markets, money and trade | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Government and leadership | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | History of Nigeria | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Population and census | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Natural resources and the economy | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Drug abuse and harmful practices | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Nigeria and the world | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 24 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Rhyming words and word families | 15 min | ✅ | 5 | ✅ Complete |
 | 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
 | 3 | Alphabetical order | 15 min | ✅ | 5 | ✅ Complete |
-| 4 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Hidden words | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Opposites | 15 min | ✅ | 5 | ✅ Complete |
+| 5 | Word groups | 15 min | ✅ | 5 | ✅ Complete |
+| 6 | Missing letters | 15 min | ✅ | 5 | ✅ Complete |
+| 7 | Compound words | 15 min | ✅ | 5 | ✅ Complete |
+| 8 | Following instructions | 15 min | ✅ | 5 | ✅ Complete |
+| 9 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 10 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
+| 11 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Homophones | 20 min | ✅ | 5 | ✅ Complete |
+| 13 | Jumbled words | 20 min | ✅ | 5 | ✅ Complete |
+| 14 | Prefixes and suffixes | 20 min | ✅ | 5 | ✅ Complete |
+| 15 | Words in context | 20 min | ✅ | 5 | ✅ Complete |
+| 16 | Spelling patterns and silent letters | 20 min | ✅ | 5 | ✅ Complete |
+| 17 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
+| 18 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
+| 19 | Hidden words | 20 min | ✅ | 5 | ✅ Complete |
+| 20 | Logical deduction | 20 min | ✅ | 5 | ✅ Complete |
+| 21 | Idioms and proverbs | 20 min | ✅ | 5 | ✅ Complete |
+| 22 | Word classification | 20 min | ✅ | 5 | ✅ Complete |
+| 23 | Move a letter | 20 min | ✅ | 5 | ✅ Complete |
+| 24 | Statements and conclusions | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 

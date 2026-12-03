@@ -11,19 +11,33 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 1. Phonics and reading
 2. Simple sentences
 3. Speaking and listening
+4. Capital letters and full stops
+5. Naming words (nouns)
+6. Action words (verbs)
+7. Reading short stories
+8. Handwriting and letter formation
 
 **Primary 3–4 (ages 8–9)**
 
-4. Spelling
-5. Punctuation
-6. Vocabulary
-7. Grammar: parts of speech
+9. Spelling
+10. Punctuation
+11. Vocabulary
+12. Grammar: parts of speech
+13. Adjectives and describing words
+14. Singular and plural
+15. Past and present tense
+16. Reading for information
 
 **Primary 5–6 (ages 10–11)**
 
-8. Comprehension
-9. Composition and letter writing
-10. Summary writing
+17. Comprehension
+18. Composition and letter writing
+19. Summary writing
+20. Direct and reported speech
+21. Figures of speech
+22. Narrative writing
+23. Active and passive voice
+24. Conjunctions and complex sentences
 
 ## Per topic
 
