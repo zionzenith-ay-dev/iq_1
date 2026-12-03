@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "english-literature",
   "title": "English Literature",
-  "status": "outline",
+  "status": "full",
   "summary": "Drama, poetry, prose, unseen texts, literary criticism and coursework (AS and A2).",
   "outcomes": [
     "Analyse drama, poetry and prose closely",
@@ -14,48 +14,610 @@
     "JUPEB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "drama",
       "title": "Drama",
       "summary": "Studying set plays, including Shakespeare, for context, structure and dramatic method.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Drama study treats plays as texts for performance: structure, character, dialogue, staging and context.",
+        "sections": [
+          {
+            "heading": "Reading a play",
+            "body": [
+              "Look at structure (acts, scenes, exposition, climax, resolution), dramatic irony, soliloquies and asides, and stage directions.",
+              "Tragedy: a protagonist with a fatal flaw (hamartia) falls, producing pity and fear (catharsis) — as in Shakespeare’s tragedies or Ola Rotimi’s The Gods Are Not to Blame. Comedy and tragicomedy blend tones."
+            ]
+          },
+          {
+            "heading": "Context and performance",
+            "body": [
+              "Link texts to their contexts: Elizabethan beliefs, post-colonial Nigeria (Wole Soyinka’s Death and the King’s Horseman), or modern social issues.",
+              "Consider how directors, actors and audiences shape meaning. Support every claim with a short quotation and analyse its language and effect."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How does dramatic irony build tension?",
+          "steps": [
+            "The audience knows something a character does not.",
+            "We watch the character act in ignorance and dread the moment of discovery."
+          ],
+          "answer": "By letting the audience anticipate a disaster the character cannot see"
+        },
+        "key_points": [
+          "Hamartia leads to the tragic fall.",
+          "Soliloquies reveal inner thoughts.",
+          "Always link text to context and performance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A speech in which a character alone on stage reveals their thoughts is a…",
+          "options": [
+            "Chorus",
+            "Soliloquy",
+            "Aside",
+            "Dialogue"
+          ],
+          "answer": 1,
+          "hint": "Alone on stage.",
+          "explain": "Soliloquy."
+        },
+        {
+          "q": "The tragic hero’s fatal flaw is called…",
+          "options": [
+            "Hamartia",
+            "Catharsis",
+            "Hubris only",
+            "Peripeteia"
+          ],
+          "answer": 0,
+          "hint": "Greek term.",
+          "explain": "Hamartia."
+        },
+        {
+          "q": "When the audience knows more than a character, it is…",
+          "options": [
+            "Verbal irony",
+            "Satire",
+            "Metaphor",
+            "Dramatic irony"
+          ],
+          "answer": 3,
+          "hint": "Knowledge gap.",
+          "explain": "Dramatic irony."
+        },
+        {
+          "q": "Death and the King’s Horseman was written by…",
+          "options": [
+            "Ola Rotimi",
+            "Chimamanda Adichie",
+            "Wole Soyinka",
+            "Chinua Achebe"
+          ],
+          "answer": 2,
+          "hint": "Nobel laureate playwright.",
+          "explain": "Soyinka."
+        },
+        {
+          "q": "The emotional release an audience feels at the end of a tragedy is…",
+          "options": [
+            "Denouement",
+            "Catharsis",
+            "Exposition",
+            "Foreshadowing"
+          ],
+          "answer": 1,
+          "hint": "Aristotle.",
+          "explain": "Catharsis."
+        }
+      ]
     },
     {
       "code": "poetry",
       "title": "Poetry",
       "summary": "Comparing poetry collections and analysing poetic method.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Poetry study explores how poets use form, structure, sound and imagery to shape meaning.",
+        "sections": [
+          {
+            "heading": "Form and sound",
+            "body": [
+              "Forms: sonnet (14 lines; Petrarchan or Shakespearean), ballad, ode, free verse, dramatic monologue. Metre: iambic pentameter has five da-DUM feet.",
+              "Sound devices: rhyme, alliteration, assonance, onomatopoeia, enjambment and caesura control pace and emphasis."
+            ]
+          },
+          {
+            "heading": "Imagery and comparison",
+            "body": [
+              "Imagery: metaphor, simile, personification and symbolism create meaning. Tone and voice show attitude.",
+              "Compare poems by theme, method and context — for example African poets such as Gabriel Okara and Niyi Osundare alongside English Romantics. Analyse precise words, not just general ideas."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Analyse \"The wind wept through the empty village.\"",
+          "steps": [
+            "Personification: the wind \"wept\" like a mourner.",
+            "With alliteration (\"wind wept\") it creates a sorrowful, desolate mood."
+          ],
+          "answer": "Personification and alliteration create a mood of grief"
+        },
+        "key_points": [
+          "Identify form, structure and language.",
+          "Enjambment and caesura control pace.",
+          "Compare by theme, method and context."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A sonnet has how many lines?",
+          "options": [
+            "16",
+            "10",
+            "14",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "Fixed form.",
+          "explain": "14."
+        },
+        {
+          "q": "A pause in the middle of a line of poetry is a…",
+          "options": [
+            "Stanza",
+            "Caesura",
+            "Enjambment",
+            "Couplet"
+          ],
+          "answer": 1,
+          "hint": "Often a punctuation mark.",
+          "explain": "Caesura."
+        },
+        {
+          "q": "A sentence running over a line break is…",
+          "options": [
+            "Enjambment",
+            "Caesura",
+            "Rhyme",
+            "Refrain"
+          ],
+          "answer": 0,
+          "hint": "Carries on.",
+          "explain": "Enjambment."
+        },
+        {
+          "q": "\"Life is a journey\" is a…",
+          "options": [
+            "Simile",
+            "Hyperbole",
+            "Oxymoron",
+            "Metaphor"
+          ],
+          "answer": 3,
+          "hint": "No \"like\" or \"as\".",
+          "explain": "Metaphor."
+        },
+        {
+          "q": "Iambic pentameter has how many stressed syllables per line?",
+          "options": [
+            "4",
+            "6",
+            "5",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "Penta = five.",
+          "explain": "Five."
+        }
+      ]
     },
     {
       "code": "prose",
       "title": "Prose",
       "summary": "Studying set novels for narrative, style and context.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Prose study looks at novels and short stories: narrative voice, structure, characterisation, setting and themes.",
+        "sections": [
+          {
+            "heading": "Narrative methods",
+            "body": [
+              "Narrative voice: first-person (limited, personal), third-person omniscient or limited; unreliable narrators. Structure: chronology, flashback, multiple narrators, framing.",
+              "Characterisation through action, speech and others’ views; setting creates mood and reflects themes."
+            ]
+          },
+          {
+            "heading": "Themes and context",
+            "body": [
+              "Themes in African literature include colonialism and identity (Chinua Achebe’s Things Fall Apart), war (Chimamanda Ngozi Adichie’s Half of a Yellow Sun) and change.",
+              "Relate the novel to its historical and social context and to critical readings. Quote briefly and analyse how methods create meaning."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What is the effect of a first-person narrator?",
+          "steps": [
+            "We see events only through one character’s eyes, which builds intimacy.",
+            "Their view may be limited or biased, so we must judge their reliability."
+          ],
+          "answer": "Intimacy with a limited, possibly unreliable view"
+        },
+        "key_points": [
+          "Identify the narrative voice and its effect.",
+          "Structure shapes how the story unfolds.",
+          "Link themes to context."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Things Fall Apart was written by…",
+          "options": [
+            "Ngũgĩ wa Thiong’o",
+            "Chinua Achebe",
+            "Wole Soyinka",
+            "Buchi Emecheta"
+          ],
+          "answer": 1,
+          "hint": "Okonkwo.",
+          "explain": "Achebe."
+        },
+        {
+          "q": "A narrator whose account we cannot fully trust is…",
+          "options": [
+            "Unreliable",
+            "Omniscient",
+            "Objective",
+            "Third person"
+          ],
+          "answer": 0,
+          "hint": "Biased or mistaken.",
+          "explain": "Unreliable."
+        },
+        {
+          "q": "A scene that jumps back to earlier events is a…",
+          "options": [
+            "Foreshadowing",
+            "Climax",
+            "Prologue only",
+            "Flashback"
+          ],
+          "answer": 3,
+          "hint": "Back in time.",
+          "explain": "Flashback."
+        },
+        {
+          "q": "A narrator who knows every character’s thoughts is…",
+          "options": [
+            "Second person",
+            "Limited",
+            "Third-person omniscient",
+            "First person"
+          ],
+          "answer": 2,
+          "hint": "All-knowing.",
+          "explain": "Omniscient."
+        },
+        {
+          "q": "Half of a Yellow Sun is set during the…",
+          "options": [
+            "Ghana’s independence",
+            "Nigerian Civil War",
+            "First World War",
+            "Colonial conquest of Kenya"
+          ],
+          "answer": 1,
+          "hint": "Biafra.",
+          "explain": "Nigerian Civil War."
+        }
+      ]
     },
     {
       "code": "unseen-texts",
       "title": "Unseen texts",
       "summary": "Responding analytically to unseen prose and poetry.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Unseen texts test your ability to analyse a poem or prose passage you have never read before, under time pressure.",
+        "sections": [
+          {
+            "heading": "A method for unseen analysis",
+            "body": [
+              "Read twice: first for the overall meaning, then annotate language, form, structure, tone and shifts.",
+              "Ask: who speaks, to whom, about what, and how does the writer make me feel? Note the title, opening and ending, and any turning point (volta)."
+            ]
+          },
+          {
+            "heading": "Writing the answer",
+            "body": [
+              "Build a clear argument about meaning, not a list of devices. Each paragraph: point, short quotation, analysis of the precise words, and the effect.",
+              "Comment on structure (how the text develops) and form. Offer alternative interpretations where the text is ambiguous."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Improve this point: \"The poet uses a simile.\"",
+          "steps": [
+            "Name the simile and quote it.",
+            "Explain what it suggests and its effect: e.g. \"her voice like rusted gates\" suggests harshness and long neglect."
+          ],
+          "answer": "Quote it, explain its meaning and analyse its effect"
+        },
+        "key_points": [
+          "Read for meaning, then analyse methods.",
+          "Argue, don’t list devices.",
+          "Comment on shifts and endings."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The best first step with an unseen poem is to…",
+          "options": [
+            "Read it for overall meaning",
+            "Count the syllables",
+            "Write the conclusion",
+            "Find every device"
+          ],
+          "answer": 0,
+          "hint": "Understand first.",
+          "explain": "Overall meaning."
+        },
+        {
+          "q": "A turning point in a poem is called the…",
+          "options": [
+            "Refrain",
+            "Couplet",
+            "Envoi",
+            "Volta"
+          ],
+          "answer": 3,
+          "hint": "Italian for turn.",
+          "explain": "Volta."
+        },
+        {
+          "q": "Feature-spotting without analysis earns…",
+          "options": [
+            "Extra credit",
+            "A pass for sure",
+            "Low marks",
+            "Full marks"
+          ],
+          "answer": 2,
+          "hint": "Effect matters.",
+          "explain": "Low marks."
+        },
+        {
+          "q": "When a line can mean two things, you should…",
+          "options": [
+            "Quote the whole poem",
+            "Discuss both interpretations",
+            "Ignore it",
+            "Choose randomly"
+          ],
+          "answer": 1,
+          "hint": "Ambiguity.",
+          "explain": "Discuss both."
+        },
+        {
+          "q": "Each paragraph should include a point, a quotation and…",
+          "options": [
+            "Analysis of its effect",
+            "A summary of the plot",
+            "The author’s biography",
+            "A new topic"
+          ],
+          "answer": 0,
+          "hint": "PEA.",
+          "explain": "Analysis."
+        }
+      ]
     },
     {
       "code": "literary-criticism",
       "title": "Literary criticism",
       "summary": "Applying critical perspectives and comparing interpretations.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Literary criticism introduces critical perspectives that help you read texts in different ways.",
+        "sections": [
+          {
+            "heading": "Critical lenses",
+            "body": [
+              "Feminist criticism examines gender and power; Marxist criticism examines class and economics; post-colonial criticism examines empire, identity and voice (Edward Said, Achebe’s critique of Heart of Darkness).",
+              "Psychoanalytic criticism looks at desire and the unconscious; ecocriticism examines nature and the environment; formalism focuses on the text itself."
+            ]
+          },
+          {
+            "heading": "Using criticism well",
+            "body": [
+              "Use critics to support or challenge your own reading — never as a substitute for it.",
+              "Evaluate interpretations: \"A feminist reading suggests…, however…\". Combine lenses with close textual analysis and context."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Apply a post-colonial lens to Things Fall Apart.",
+          "steps": [
+            "Achebe writes back to colonial stories that showed Africans as voiceless.",
+            "He presents Igbo society as complex before colonial disruption, so the reader sees the loss colonialism caused."
+          ],
+          "answer": "It reclaims African voice and shows colonialism’s disruption of a complex society"
+        },
+        "key_points": [
+          "Feminist: gender. Marxist: class. Post-colonial: empire and identity.",
+          "Critics support, not replace, your argument.",
+          "Weigh different interpretations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A reading focused on class and economic power is…",
+          "options": [
+            "Formalist",
+            "Ecocritical",
+            "Marxist",
+            "Feminist"
+          ],
+          "answer": 2,
+          "hint": "Class struggle.",
+          "explain": "Marxist."
+        },
+        {
+          "q": "A reading focused on empire and identity is…",
+          "options": [
+            "Romantic",
+            "Post-colonial",
+            "Psychoanalytic",
+            "Formalist"
+          ],
+          "answer": 1,
+          "hint": "Colonial legacy.",
+          "explain": "Post-colonial."
+        },
+        {
+          "q": "Ecocriticism studies…",
+          "options": [
+            "Literature and the environment",
+            "Rhyme schemes",
+            "Author biography",
+            "Stage lighting"
+          ],
+          "answer": 0,
+          "hint": "Eco = nature.",
+          "explain": "Environment."
+        },
+        {
+          "q": "The best way to use a critic’s view is to…",
+          "options": [
+            "Copy it as your argument",
+            "Ignore the text",
+            "Quote it without comment",
+            "Weigh it against your own reading"
+          ],
+          "answer": 3,
+          "hint": "Evaluation.",
+          "explain": "Weigh it."
+        },
+        {
+          "q": "Focusing only on the text’s form and language is…",
+          "options": [
+            "Feminism",
+            "Historicism",
+            "Formalism",
+            "Marxism"
+          ],
+          "answer": 2,
+          "hint": "The words themselves.",
+          "explain": "Formalism."
+        }
+      ]
     },
     {
       "code": "coursework",
       "title": "Coursework",
       "summary": "Planning and writing the independent coursework essay.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "The coursework (non-exam assessment) is an extended comparative essay on texts you choose, showing independent critical thinking.",
+        "sections": [
+          {
+            "heading": "Planning",
+            "body": [
+              "Choose texts with a meaningful connection (theme, genre or period) and write a focused, debatable question, e.g. \"Compare how Adichie and Morrison present memory and trauma.\"",
+              "Research context and critical views; draft a thesis and a paragraph plan that compares throughout rather than writing about one text, then the other."
+            ]
+          },
+          {
+            "heading": "Writing and presenting",
+            "body": [
+              "Integrate quotations, analyse methods, use context and critics, and keep a clear line of argument.",
+              "Follow the word limit; reference sources (bibliography); the work must be your own — plagiarism and AI-written work are malpractice. Redraft after teacher feedback (general comments only)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Turn the topic \"Love in two novels\" into a strong coursework question.",
+          "steps": [
+            "Make it comparative and debatable.",
+            "For example: \"To what extent do Emecheta and Austen present marriage as an economic trap for women?\""
+          ],
+          "answer": "A focused, comparative, debatable question"
+        },
+        "key_points": [
+          "Comparative and debatable question.",
+          "Compare throughout.",
+          "Reference sources; the work must be your own."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A strong coursework question is…",
+          "options": [
+            "A plot summary",
+            "A yes/no fact",
+            "Focused and debatable",
+            "Very general"
+          ],
+          "answer": 2,
+          "hint": "Room to argue.",
+          "explain": "Debatable."
+        },
+        {
+          "q": "The best comparative structure is to…",
+          "options": [
+            "Use only one text",
+            "Compare the texts throughout",
+            "Write all about one text, then the other",
+            "Avoid links"
+          ],
+          "answer": 1,
+          "hint": "Integrated.",
+          "explain": "Throughout."
+        },
+        {
+          "q": "Submitting work you did not write is…",
+          "options": [
+            "Malpractice",
+            "Research",
+            "Drafting",
+            "Referencing"
+          ],
+          "answer": 0,
+          "hint": "Plagiarism.",
+          "explain": "Malpractice."
+        },
+        {
+          "q": "A list of sources at the end is a…",
+          "options": [
+            "Thesis",
+            "Glossary",
+            "Footnote only",
+            "Bibliography"
+          ],
+          "answer": 3,
+          "hint": "References.",
+          "explain": "Bibliography."
+        },
+        {
+          "q": "A thesis statement is…",
+          "options": [
+            "A summary of the plot",
+            "The word count",
+            "Your central argument",
+            "A quotation"
+          ],
+          "answer": 2,
+          "hint": "Main claim.",
+          "explain": "Central argument."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

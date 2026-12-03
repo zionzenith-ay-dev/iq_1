@@ -221,6 +221,107 @@
       ]
     },
     {
+      "code": "our-school-and-neighbourhood",
+      "title": "Our school and neighbourhood",
+      "summary": "Know the people and places in our school and neighbourhood and how they help us.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Our school and neighbourhood are places we share with many people who help us every day.",
+        "sections": [
+          {
+            "heading": "Our school",
+            "body": [
+              "People at school: head teacher, teachers, pupils, cleaners and the security man or woman. We keep the school clean and obey school rules.",
+              "Places: classroom, library, playground, toilet, staffroom."
+            ]
+          },
+          {
+            "heading": "Our neighbourhood",
+            "body": [
+              "Places near home: market, clinic, mosque or church, police station, fire station, post office.",
+              "Community helpers: a nurse treats the sick, a farmer grows food, a police officer keeps us safe."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Where would you go if you were sick?",
+          "steps": [
+            "A clinic or hospital is where nurses and doctors care for sick people.",
+            "So you would go there."
+          ],
+          "answer": "A clinic or hospital"
+        },
+        "key_points": [
+          "Teachers, pupils and workers make a school.",
+          "Neighbourhood places help us.",
+          "Community helpers serve everyone."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Who leads a school?",
+          "options": [
+            "The head teacher",
+            "The driver",
+            "A pupil",
+            "A visitor"
+          ],
+          "answer": 0,
+          "hint": "In charge.",
+          "explain": "Head teacher."
+        },
+        {
+          "q": "Where do we buy food in the neighbourhood?",
+          "options": [
+            "Police station",
+            "Library",
+            "Fire station",
+            "Market"
+          ],
+          "answer": 3,
+          "hint": "Buying and selling.",
+          "explain": "Market."
+        },
+        {
+          "q": "Who puts out fires?",
+          "options": [
+            "Tailors",
+            "Teachers",
+            "Firefighters",
+            "Farmers"
+          ],
+          "answer": 2,
+          "hint": "Fire service.",
+          "explain": "Firefighters."
+        },
+        {
+          "q": "Where do pupils borrow books?",
+          "options": [
+            "Kitchen",
+            "Library",
+            "Playground",
+            "Toilet"
+          ],
+          "answer": 1,
+          "hint": "Books.",
+          "explain": "Library."
+        },
+        {
+          "q": "Keeping the classroom clean is the job of…",
+          "options": [
+            "Everyone",
+            "Only the cleaner",
+            "Only the teacher",
+            "Nobody"
+          ],
+          "answer": 0,
+          "hint": "Shared duty.",
+          "explain": "Everyone."
+        }
+      ]
+    },
+    {
       "code": "culture-and-festivals",
       "title": "Culture and festivals",
       "summary": "Nigerian cultures, languages, foods, dress and festivals such as Eid, Christmas, Argungu and Durbar.",
@@ -423,6 +524,107 @@
       ]
     },
     {
+      "code": "occupations-and-work",
+      "title": "Occupations and work",
+      "summary": "Learn about different jobs in Nigeria, why people work and the dignity of labour.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "An occupation is the work a person does to earn a living. Every honest job is important to the community.",
+        "sections": [
+          {
+            "heading": "Kinds of work",
+            "body": [
+              "Farming (food and cash crops), trading, fishing, crafts (tailoring, carpentry, weaving), and services (teaching, nursing, banking, driving).",
+              "Some jobs produce goods; others provide services."
+            ]
+          },
+          {
+            "heading": "Why we work",
+            "body": [
+              "People work to earn money for food, clothing, shelter and education, and to help the community grow.",
+              "Dignity of labour means respecting every honest job and working hard."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Is a teacher producing goods or providing a service?",
+          "steps": [
+            "A teacher does not make an object to sell.",
+            "A teacher helps people learn — that is a service."
+          ],
+          "answer": "A service"
+        },
+        "key_points": [
+          "An occupation earns a living.",
+          "Goods or services.",
+          "Respect every honest job."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tailor…",
+          "options": [
+            "Sews clothes",
+            "Grows crops",
+            "Flies planes",
+            "Builds roads"
+          ],
+          "answer": 0,
+          "hint": "Needle and thread.",
+          "explain": "Sews clothes."
+        },
+        {
+          "q": "Which job provides a service?",
+          "options": [
+            "Carpenter making chairs",
+            "Farmer growing yam",
+            "Weaver making cloth",
+            "Nurse"
+          ],
+          "answer": 3,
+          "hint": "Care, not goods.",
+          "explain": "Nurse."
+        },
+        {
+          "q": "Dignity of labour means…",
+          "options": [
+            "Not working",
+            "Working only for fame",
+            "Respecting every honest job",
+            "Only office jobs are good"
+          ],
+          "answer": 2,
+          "hint": "All honest work.",
+          "explain": "Respect."
+        },
+        {
+          "q": "Cocoa is grown in Nigeria as a…",
+          "options": [
+            "Fish",
+            "Cash crop",
+            "Toy",
+            "Building material"
+          ],
+          "answer": 1,
+          "hint": "Sold for money.",
+          "explain": "Cash crop."
+        },
+        {
+          "q": "People work mainly to…",
+          "options": [
+            "Meet their needs and help the community",
+            "Avoid school",
+            "Waste time",
+            "Stay indoors"
+          ],
+          "answer": 0,
+          "hint": "Food, shelter.",
+          "explain": "Meet needs."
+        }
+      ]
+    },
+    {
       "code": "nigeria-states-and-symbols",
       "title": "Nigeria: states and symbols",
       "summary": "The 36 states and the FCT, Abuja, the flag, coat of arms, anthem and pledge.",
@@ -621,6 +823,106 @@
           "answer": 0,
           "hint": "Everyone shares it.",
           "explain": "A clean environment helps the whole community."
+        }
+      ]
+    },
+    {
+      "code": "government-and-leadership",
+      "title": "Government and leadership",
+      "summary": "Understand the three arms of government in Nigeria, the three tiers, and what makes a good leader.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Government is the group of people who make, carry out and interpret laws for a country.",
+        "sections": [
+          {
+            "heading": "Arms and tiers",
+            "body": [
+              "Three arms: the legislature makes laws (National Assembly), the executive carries them out (President, governors) and the judiciary interprets them (courts).",
+              "Three tiers: federal, state and local government. Nigeria has 36 states and the FCT, and 774 local government areas."
+            ]
+          },
+          {
+            "heading": "Good leadership",
+            "body": [
+              "Good leaders are honest, fair, hardworking and serve the people. Citizens choose leaders by voting in elections from age 18."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which arm of government settles a dispute over a law?",
+          "steps": [
+            "Interpreting laws is the work of the courts.",
+            "The courts form the judiciary."
+          ],
+          "answer": "The judiciary"
+        },
+        "key_points": [
+          "Legislature makes, executive carries out, judiciary interprets.",
+          "Federal, state and local tiers.",
+          "Citizens vote from 18."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The arm of government that makes laws is the…",
+          "options": [
+            "Police",
+            "Legislature",
+            "Executive",
+            "Judiciary"
+          ],
+          "answer": 1,
+          "hint": "National Assembly.",
+          "explain": "Legislature."
+        },
+        {
+          "q": "The head of a state government is the…",
+          "options": [
+            "Governor",
+            "President",
+            "Chairman",
+            "Chief Judge"
+          ],
+          "answer": 0,
+          "hint": "State executive.",
+          "explain": "Governor."
+        },
+        {
+          "q": "How many local government areas does Nigeria have?",
+          "options": [
+            "36",
+            "37",
+            "200",
+            "774"
+          ],
+          "answer": 3,
+          "hint": "Third tier.",
+          "explain": "774."
+        },
+        {
+          "q": "Nigerians can vote from age…",
+          "options": [
+            "21",
+            "30",
+            "18",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "Adult citizens.",
+          "explain": "18."
+        },
+        {
+          "q": "A good leader is…",
+          "options": [
+            "Rude",
+            "Honest and fair",
+            "Selfish",
+            "Lazy"
+          ],
+          "answer": 1,
+          "hint": "Serves people.",
+          "explain": "Honest and fair."
         }
       ]
     }

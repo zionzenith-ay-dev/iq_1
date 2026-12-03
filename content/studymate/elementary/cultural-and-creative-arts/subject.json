@@ -222,6 +222,106 @@
       ]
     },
     {
+      "code": "modelling-with-clay",
+      "title": "Modelling with clay",
+      "summary": "Roll, pinch and press clay or dough into simple shapes, animals and pots.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Clay is soft earth we can shape with our hands. When it dries or is fired, it becomes hard, like the pots made in Ilorin and Abuja’s Ladi Kwali pottery.",
+        "sections": [
+          {
+            "heading": "Shaping clay",
+            "body": [
+              "Roll clay between your palms to make a ball; roll it on a table to make a long coil (a “snake”).",
+              "Pinch a ball with your thumb in the middle to make a small pot. Press and smooth with wet fingers."
+            ]
+          },
+          {
+            "heading": "Taking care",
+            "body": [
+              "Keep clay covered so it does not dry out. Wash your hands after working, and keep the table clean."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How can you make a small pot from a ball of clay?",
+          "steps": [
+            "Push your thumb into the middle of the ball.",
+            "Pinch and turn the clay to make the walls thinner and taller."
+          ],
+          "answer": "Use the pinch method"
+        },
+        "key_points": [
+          "Roll to make balls and coils.",
+          "Pinch to make pots.",
+          "Cover clay so it stays soft."
+        ]
+      },
+      "practice": [
+        {
+          "q": "To make a long coil you…",
+          "options": [
+            "Pinch it",
+            "Paint it",
+            "Cut it with scissors",
+            "Roll clay on the table"
+          ],
+          "answer": 3,
+          "hint": "Like a snake.",
+          "explain": "Roll it."
+        },
+        {
+          "q": "A pot made by pushing your thumb into a ball uses the…",
+          "options": [
+            "Printing method",
+            "Drawing method",
+            "Pinch method",
+            "Weaving method"
+          ],
+          "answer": 2,
+          "hint": "Pinch and turn.",
+          "explain": "Pinch method."
+        },
+        {
+          "q": "Why do we cover clay after use?",
+          "options": [
+            "So it smells nice",
+            "So it stays soft",
+            "So it changes colour",
+            "So it gets bigger"
+          ],
+          "answer": 1,
+          "hint": "Air dries it.",
+          "explain": "It stays soft."
+        },
+        {
+          "q": "Ladi Kwali was a famous Nigerian…",
+          "options": [
+            "Potter",
+            "Footballer",
+            "Singer",
+            "Pilot"
+          ],
+          "answer": 0,
+          "hint": "Clay pots.",
+          "explain": "Potter."
+        },
+        {
+          "q": "Clay becomes hard when it is…",
+          "options": [
+            "Kept wet",
+            "Covered",
+            "Rolled",
+            "Dried or fired"
+          ],
+          "answer": 3,
+          "hint": "Heat or air.",
+          "explain": "Dried or fired."
+        }
+      ]
+    },
+    {
       "code": "crafts-from-local-materials",
       "title": "Crafts from local materials",
       "summary": "Weaving, clay modelling, collage and recycling everyday materials into art.",
@@ -424,6 +524,107 @@
       ]
     },
     {
+      "code": "pattern-and-print-making",
+      "title": "Pattern and print making",
+      "summary": "Make repeating patterns and prints with leaves, sponges, stamps and found objects.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "A pattern repeats shapes or colours in order. Printing presses an inked or painted object onto paper or cloth to copy its shape.",
+        "sections": [
+          {
+            "heading": "Patterns",
+            "body": [
+              "A repeating pattern follows a rule, such as circle, triangle, circle, triangle. Patterns decorate cloth, walls, baskets and calabashes.",
+              "Nigerian patterns include the shapes on adire cloth and uli body designs."
+            ]
+          },
+          {
+            "heading": "Printing",
+            "body": [
+              "Paint a leaf, a cut potato, a bottle top or a sponge, then press it firmly onto paper and lift it straight up.",
+              "Print the same shape again and again to make a repeating pattern. Use a different colour to make the pattern exciting."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Continue the pattern: red, blue, blue, red, blue, blue, …",
+          "steps": [
+            "The rule repeats red, blue, blue.",
+            "After blue, blue comes red."
+          ],
+          "answer": "red"
+        },
+        "key_points": [
+          "Patterns repeat by a rule.",
+          "Press and lift straight up to print.",
+          "Found objects make good stamps."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What comes next? ▲ ● ▲ ● ▲ …",
+          "options": [
+            "●",
+            "▲",
+            "■",
+            "★"
+          ],
+          "answer": 0,
+          "hint": "Shapes alternate.",
+          "explain": "●."
+        },
+        {
+          "q": "Which object can be used to print?",
+          "options": [
+            "A glass of water",
+            "A sound",
+            "A shadow",
+            "A cut potato"
+          ],
+          "answer": 3,
+          "hint": "It can hold paint.",
+          "explain": "Cut potato."
+        },
+        {
+          "q": "When printing, you should lift the object…",
+          "options": [
+            "Before pressing",
+            "Very slowly in a circle",
+            "Straight up",
+            "Sideways while sliding"
+          ],
+          "answer": 2,
+          "hint": "Avoid smudging.",
+          "explain": "Straight up."
+        },
+        {
+          "q": "Adire is a Nigerian…",
+          "options": [
+            "Food",
+            "Patterned dyed cloth",
+            "Musical instrument",
+            "Dance"
+          ],
+          "answer": 1,
+          "hint": "From Abeokuta.",
+          "explain": "Dyed cloth."
+        },
+        {
+          "q": "A pattern is a design that…",
+          "options": [
+            "Repeats",
+            "Never repeats",
+            "Has no colour",
+            "Is always round"
+          ],
+          "answer": 0,
+          "hint": "Follows a rule.",
+          "explain": "Repeats."
+        }
+      ]
+    },
+    {
       "code": "dance-and-drama",
       "title": "Dance and drama",
       "summary": "Traditional dances, miming and acting out stories, and how to be a good audience.",
@@ -621,6 +822,106 @@
           "answer": 0,
           "hint": "Textile.",
           "explain": "Hand-woven cloth."
+        }
+      ]
+    },
+    {
+      "code": "design-and-textiles",
+      "title": "Design and textiles",
+      "summary": "Plan a design and make tie-dye or woven work, learning about Nigerian textiles such as adire, aso-oke and akwete.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Textiles are cloths. Designers plan colours, shapes and patterns before making them, and Nigeria is famous for its handmade cloths.",
+        "sections": [
+          {
+            "heading": "Nigerian textiles",
+            "body": [
+              "Adire (Yoruba) is indigo-dyed cloth with resist patterns. Aso-oke is hand-woven strip cloth worn on special days. Akwete (Igbo) is woven by women on a wide loom.",
+              "Tie-dye: tie or fold parts of the cloth so the dye cannot reach them; when untied, those parts make patterns."
+            ]
+          },
+          {
+            "heading": "The design process",
+            "body": [
+              "Plan: sketch your idea and choose colours. Make: follow your plan carefully and safely (wear gloves with dye). Evaluate: what worked and what would you change?"
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why do the tied parts of a tie-dye cloth stay light?",
+          "steps": [
+            "The tight string stops the dye soaking into those parts.",
+            "When the string is removed, the undyed areas show as a pattern."
+          ],
+          "answer": "The ties resist the dye"
+        },
+        "key_points": [
+          "Adire, aso-oke and akwete are Nigerian textiles.",
+          "Tie-dye uses resist to make patterns.",
+          "Plan, make, evaluate."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Aso-oke is a…",
+          "options": [
+            "Painting",
+            "Clay pot",
+            "Song",
+            "Hand-woven cloth"
+          ],
+          "answer": 3,
+          "hint": "Worn on special days.",
+          "explain": "Woven cloth."
+        },
+        {
+          "q": "In tie-dye, tied areas…",
+          "options": [
+            "Turn black",
+            "Fall apart",
+            "Resist the dye",
+            "Soak up more dye"
+          ],
+          "answer": 2,
+          "hint": "Blocked by string.",
+          "explain": "Resist the dye."
+        },
+        {
+          "q": "The first step in designing is to…",
+          "options": [
+            "Wash it",
+            "Plan and sketch",
+            "Evaluate",
+            "Sell it"
+          ],
+          "answer": 1,
+          "hint": "Before making.",
+          "explain": "Plan."
+        },
+        {
+          "q": "Which dye is traditional in adire?",
+          "options": [
+            "Indigo (blue)",
+            "Gold",
+            "Silver",
+            "White"
+          ],
+          "answer": 0,
+          "hint": "Deep blue.",
+          "explain": "Indigo."
+        },
+        {
+          "q": "When using dye, you should wear…",
+          "options": [
+            "A hat only",
+            "Sandals",
+            "Nothing",
+            "Gloves"
+          ],
+          "answer": 3,
+          "hint": "Protect hands.",
+          "explain": "Gloves."
         }
       ]
     }

@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "biology",
   "title": "Biology",
-  "status": "outline",
+  "status": "full",
   "summary": "Biological molecules, cells, exchange and transport, genetics and evolution, energy transfers and ecology, with required practicals (AS and A2).",
   "outcomes": [
     "Explain molecules, cells and exchange at A-Level depth",
@@ -15,54 +15,710 @@
     "IJMB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "biological-molecules",
       "title": "Biological molecules",
       "summary": "Carbohydrates, lipids, proteins, enzymes and nucleic acids.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Life is built from a few kinds of molecule: carbohydrates, lipids, proteins, nucleic acids, water and enzymes.",
+        "sections": [
+          {
+            "heading": "Carbohydrates, lipids and proteins",
+            "body": [
+              "Monosaccharides (glucose) join by condensation to form glycosidic bonds; hydrolysis breaks them. Starch and glycogen store energy; cellulose (β-glucose) gives plant cell walls strength.",
+              "Triglycerides (glycerol + 3 fatty acids, ester bonds) store energy; phospholipids form membranes. Proteins are chains of amino acids joined by peptide bonds, folded into primary, secondary, tertiary and quaternary structure."
+            ]
+          },
+          {
+            "heading": "Enzymes and nucleic acids",
+            "body": [
+              "Enzymes are biological catalysts; the induced-fit model explains specificity. Temperature, pH, substrate concentration and inhibitors (competitive and non-competitive) affect rate. High temperatures denature enzymes.",
+              "DNA is a double helix of nucleotides (A–T, C–G complementary pairing); it replicates semi-conservatively. RNA is single-stranded with uracil. ATP releases energy when hydrolysed to ADP + Pi."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does an enzyme stop working above about 60 °C?",
+          "steps": [
+            "Heat breaks the hydrogen and ionic bonds holding the tertiary structure.",
+            "The active site changes shape, so the substrate no longer fits."
+          ],
+          "answer": "The enzyme is denatured: its active site loses its shape"
+        },
+        "key_points": [
+          "Condensation joins; hydrolysis splits.",
+          "Induced fit; denaturation changes the active site.",
+          "DNA replicates semi-conservatively; A–T, C–G."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The bond between amino acids is a…",
+          "options": [
+            "Peptide bond",
+            "Glycosidic bond",
+            "Ester bond",
+            "Phosphodiester bond"
+          ],
+          "answer": 0,
+          "hint": "Protein chains.",
+          "explain": "Peptide."
+        },
+        {
+          "q": "Iodine solution turns blue-black with…",
+          "options": [
+            "Glucose",
+            "Protein",
+            "Lipid",
+            "Starch"
+          ],
+          "answer": 3,
+          "hint": "Food test.",
+          "explain": "Starch."
+        },
+        {
+          "q": "A competitive inhibitor…",
+          "options": [
+            "Raises the temperature",
+            "Is a substrate",
+            "Binds to the active site",
+            "Binds elsewhere and changes shape"
+          ],
+          "answer": 2,
+          "hint": "Competes with substrate.",
+          "explain": "Active site."
+        },
+        {
+          "q": "In DNA, cytosine pairs with…",
+          "options": [
+            "Uracil",
+            "Guanine",
+            "Adenine",
+            "Thymine"
+          ],
+          "answer": 1,
+          "hint": "Complementary pairing.",
+          "explain": "C–G."
+        },
+        {
+          "q": "Hydrolysis of ATP releases…",
+          "options": [
+            "Energy, ADP and phosphate",
+            "Glucose",
+            "Oxygen",
+            "Amino acids"
+          ],
+          "answer": 0,
+          "hint": "ATP → ADP + Pi.",
+          "explain": "Energy."
+        }
+      ]
     },
     {
       "code": "cells",
       "title": "Cells",
       "summary": "Cell ultrastructure, membranes, transport and the cell cycle.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Cells are the units of life; this topic covers their structure, division, membranes and the immune system.",
+        "sections": [
+          {
+            "heading": "Cell structure and division",
+            "body": [
+              "Eukaryotic cells have a nucleus and membrane-bound organelles (mitochondria, ER, Golgi, chloroplasts in plants); prokaryotes have no nucleus, a circular DNA loop, plasmids and 70S ribosomes. Viruses are acellular.",
+              "Microscopes: magnification = image size/actual size; electron microscopes give higher resolution. Mitosis (prophase, metaphase, anaphase, telophase) makes two identical cells; uncontrolled mitosis causes cancer."
+            ]
+          },
+          {
+            "heading": "Membranes and immunity",
+            "body": [
+              "The fluid-mosaic membrane controls transport: diffusion, facilitated diffusion, osmosis (water potential), active transport (ATP, carrier proteins) and co-transport.",
+              "Immunity: phagocytes engulf pathogens; T cells and B cells respond to specific antigens; plasma cells make antibodies; memory cells give a faster secondary response. Vaccines create memory cells without disease."
+            ]
+          }
+        ],
+        "example": {
+          "question": "An image of a mitochondrion is 20 mm long; the real organelle is 2 μm. Find the magnification.",
+          "steps": [
+            "Convert: 20 mm = 20 000 μm.",
+            "Magnification = 20 000/2 = 10 000."
+          ],
+          "answer": "× 10 000"
+        },
+        "key_points": [
+          "Prokaryotes lack a nucleus.",
+          "Magnification = image/actual.",
+          "Memory cells give a faster secondary response."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which organelle carries out aerobic respiration?",
+          "options": [
+            "Vacuole",
+            "Mitochondrion",
+            "Ribosome",
+            "Golgi apparatus"
+          ],
+          "answer": 1,
+          "hint": "Powerhouse.",
+          "explain": "Mitochondrion."
+        },
+        {
+          "q": "Water moves by osmosis from…",
+          "options": [
+            "Higher to lower water potential",
+            "Lower to higher water potential",
+            "Only into cells",
+            "Using ATP"
+          ],
+          "answer": 0,
+          "hint": "Down the gradient.",
+          "explain": "High to low ψ."
+        },
+        {
+          "q": "Active transport requires…",
+          "options": [
+            "Only a gradient",
+            "Light",
+            "Osmosis",
+            "ATP and carrier proteins"
+          ],
+          "answer": 3,
+          "hint": "Against the gradient.",
+          "explain": "ATP."
+        },
+        {
+          "q": "Mitosis produces…",
+          "options": [
+            "Gametes",
+            "One cell",
+            "Two genetically identical cells",
+            "Four different cells"
+          ],
+          "answer": 2,
+          "hint": "Growth and repair.",
+          "explain": "Two identical."
+        },
+        {
+          "q": "Antibodies are made by…",
+          "options": [
+            "Platelets",
+            "Plasma cells (from B cells)",
+            "Red blood cells",
+            "Phagocytes"
+          ],
+          "answer": 1,
+          "hint": "B lymphocytes.",
+          "explain": "Plasma cells."
+        }
+      ]
     },
     {
       "code": "exchange-and-transport",
       "title": "Exchange and transport",
       "summary": "Gas exchange, mass transport in plants and animals, and the heart.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Organisms exchange substances with their surroundings and transport them inside the body.",
+        "sections": [
+          {
+            "heading": "Gas exchange and digestion",
+            "body": [
+              "Large organisms have a small surface area to volume ratio, so they need specialised exchange surfaces: alveoli, gills (counter-current flow) and leaves. Fick’s law: rate ∝ surface area × concentration difference/thickness.",
+              "Digestion hydrolyses large molecules: amylase (starch), proteases (proteins), lipase (lipids). Products are absorbed in the ileum through villi and microvilli."
+            ]
+          },
+          {
+            "heading": "Mass transport",
+            "body": [
+              "Haemoglobin loads oxygen in the lungs and unloads it in tissues; the Bohr effect shifts the dissociation curve right at high CO₂. The heart pumps blood through arteries, capillaries and veins; tissue fluid forms at capillaries.",
+              "Plants: xylem carries water by cohesion–tension (transpiration pull); phloem carries sugars by mass flow (translocation) from source to sink."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a high CO₂ concentration help oxygen delivery to muscles?",
+          "steps": [
+            "CO₂ lowers pH, which changes haemoglobin’s shape and lowers its affinity for oxygen (Bohr effect).",
+            "More oxygen is released in respiring tissues that need it."
+          ],
+          "answer": "Haemoglobin unloads more oxygen where CO₂ is high"
+        },
+        "key_points": [
+          "Small SA:V ratio needs exchange surfaces.",
+          "Bohr effect: CO₂ shifts the curve right.",
+          "Xylem: cohesion–tension; phloem: mass flow."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Fish gills are efficient because of…",
+          "options": [
+            "Few lamellae",
+            "Slow water flow",
+            "Counter-current flow",
+            "Thick walls"
+          ],
+          "answer": 2,
+          "hint": "Maintains a gradient.",
+          "explain": "Counter-current."
+        },
+        {
+          "q": "Sugars are transported in plants by…",
+          "options": [
+            "Root hairs",
+            "Phloem",
+            "Xylem",
+            "Stomata"
+          ],
+          "answer": 1,
+          "hint": "Translocation.",
+          "explain": "Phloem."
+        },
+        {
+          "q": "A larger organism has a ___ surface area to volume ratio.",
+          "options": [
+            "Smaller",
+            "Larger",
+            "Same",
+            "Infinite"
+          ],
+          "answer": 0,
+          "hint": "Volume grows faster.",
+          "explain": "Smaller."
+        },
+        {
+          "q": "Proteins are digested by…",
+          "options": [
+            "Amylase",
+            "Lipase",
+            "Maltase",
+            "Proteases"
+          ],
+          "answer": 3,
+          "hint": "Protein enzymes.",
+          "explain": "Proteases."
+        },
+        {
+          "q": "Water moves up the xylem mainly by…",
+          "options": [
+            "Gravity",
+            "Phloem pressure",
+            "Cohesion–tension from transpiration",
+            "Active transport"
+          ],
+          "answer": 2,
+          "hint": "Transpiration pull.",
+          "explain": "Cohesion–tension."
+        }
+      ]
     },
     {
       "code": "genetics-and-evolution",
       "title": "Genetics and evolution",
       "summary": "DNA, protein synthesis, inheritance, natural selection and speciation.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "This topic explains how genetic information is coded and inherited, how variation arises and how populations evolve.",
+        "sections": [
+          {
+            "heading": "Genes and inheritance",
+            "body": [
+              "A gene is a DNA base sequence coding for a polypeptide. Protein synthesis: transcription (DNA → mRNA in the nucleus) and translation (mRNA → polypeptide at ribosomes, using tRNA anticodons).",
+              "Meiosis gives genetic variation through crossing over and independent assortment. Monohybrid and dihybrid crosses, sex linkage and codominance. Hardy–Weinberg: p + q = 1 and p² + 2pq + q² = 1."
+            ]
+          },
+          {
+            "heading": "Variation, evolution and classification",
+            "body": [
+              "Mutations change base sequences. Natural selection: variation, selection pressure, differential survival and reproduction, so allele frequencies change. Isolation leads to speciation.",
+              "Classification: domain, kingdom, phylum, class, order, family, genus, species. Biodiversity is measured with indices; DNA and protein comparisons show relationships."
+            ]
+          }
+        ],
+        "example": {
+          "question": "In a population 16% are homozygous recessive (aa). Find the frequency of carriers (Aa).",
+          "steps": [
+            "q² = 0.16, so q = 0.4 and p = 0.6.",
+            "2pq = 2 × 0.6 × 0.4 = 0.48."
+          ],
+          "answer": "48% are carriers"
+        },
+        "key_points": [
+          "Transcription then translation.",
+          "Meiosis: crossing over and independent assortment.",
+          "Hardy–Weinberg: p² + 2pq + q² = 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Transcription produces…",
+          "options": [
+            "tRNA anticodons only",
+            "DNA",
+            "mRNA",
+            "Protein"
+          ],
+          "answer": 2,
+          "hint": "DNA → RNA.",
+          "explain": "mRNA."
+        },
+        {
+          "q": "A cross Aa × Aa gives what ratio of dominant to recessive phenotypes?",
+          "options": [
+            "9 : 3 : 3 : 1",
+            "3 : 1",
+            "1 : 1",
+            "1 : 2 : 1"
+          ],
+          "answer": 1,
+          "hint": "Punnett square.",
+          "explain": "3 : 1."
+        },
+        {
+          "q": "If q = 0.3, p =",
+          "options": [
+            "0.7",
+            "0.09",
+            "0.3",
+            "0.49"
+          ],
+          "answer": 0,
+          "hint": "p + q = 1.",
+          "explain": "0.7."
+        },
+        {
+          "q": "Two populations separated by a mountain range may form new species by…",
+          "options": [
+            "Sympatric speciation",
+            "Mitosis",
+            "Cloning",
+            "Allopatric speciation"
+          ],
+          "answer": 3,
+          "hint": "Geographical isolation.",
+          "explain": "Allopatric."
+        },
+        {
+          "q": "The genus and species together make the…",
+          "options": [
+            "Domain",
+            "Phylum",
+            "Binomial name",
+            "Kingdom"
+          ],
+          "answer": 2,
+          "hint": "Homo sapiens.",
+          "explain": "Binomial name."
+        }
+      ]
     },
     {
       "code": "energy-transfers",
       "title": "Energy transfers",
       "summary": "Photosynthesis, respiration and energy flow through ecosystems.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Energy flows through organisms by photosynthesis and respiration, and through ecosystems along food chains.",
+        "sections": [
+          {
+            "heading": "Photosynthesis and respiration",
+            "body": [
+              "Photosynthesis: the light-dependent reaction (thylakoids) makes ATP and reduced NADP and splits water (photolysis); the Calvin cycle (stroma) fixes CO₂ with RuBP and rubisco to make triose phosphate.",
+              "Respiration: glycolysis (cytoplasm) → link reaction → Krebs cycle (matrix) → oxidative phosphorylation (inner membrane, chemiosmosis, oxygen as final electron acceptor). Anaerobic respiration makes lactate (animals) or ethanol and CO₂ (yeast)."
+            ]
+          },
+          {
+            "heading": "Energy in ecosystems",
+            "body": [
+              "Gross primary production minus respiratory losses gives net primary production: NPP = GPP − R.",
+              "Only about 10% of energy passes to the next trophic level; the rest is lost as heat, in movement and in waste. Nutrient cycles (nitrogen, phosphorus) depend on bacteria and fungi."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A plant has GPP 20 000 kJ m⁻² yr⁻¹ and respiratory loss 12 000. Find NPP.",
+          "steps": [
+            "NPP = GPP − R.",
+            "20 000 − 12 000 = 8 000 kJ m⁻² yr⁻¹."
+          ],
+          "answer": "8 000 kJ m⁻² yr⁻¹"
+        },
+        "key_points": [
+          "Light-dependent reaction in thylakoids; Calvin cycle in stroma.",
+          "Oxygen is the final electron acceptor.",
+          "NPP = GPP − R."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The enzyme that fixes CO₂ in the Calvin cycle is…",
+          "options": [
+            "Rubisco",
+            "Amylase",
+            "ATP synthase",
+            "Lipase"
+          ],
+          "answer": 0,
+          "hint": "Fixes CO₂ with RuBP.",
+          "explain": "Rubisco."
+        },
+        {
+          "q": "Glycolysis takes place in the…",
+          "options": [
+            "Mitochondrial matrix",
+            "Stroma",
+            "Nucleus",
+            "Cytoplasm"
+          ],
+          "answer": 3,
+          "hint": "First stage.",
+          "explain": "Cytoplasm."
+        },
+        {
+          "q": "Anaerobic respiration in human muscle produces…",
+          "options": [
+            "Oxygen",
+            "Glucose",
+            "Lactate",
+            "Ethanol"
+          ],
+          "answer": 2,
+          "hint": "Oxygen debt.",
+          "explain": "Lactate."
+        },
+        {
+          "q": "Photolysis splits…",
+          "options": [
+            "ATP",
+            "Water",
+            "Glucose",
+            "CO₂"
+          ],
+          "answer": 1,
+          "hint": "Light-dependent reaction.",
+          "explain": "Water."
+        },
+        {
+          "q": "Roughly what fraction of energy passes to the next trophic level?",
+          "options": [
+            "10%",
+            "90%",
+            "50%",
+            "1%"
+          ],
+          "answer": 0,
+          "hint": "Most is lost.",
+          "explain": "About 10%."
+        }
+      ]
     },
     {
       "code": "ecology",
       "title": "Ecology",
       "summary": "Populations, succession, nutrient cycles and conservation.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Ecology studies how organisms interact with each other and their environment, and how humans affect ecosystems.",
+        "sections": [
+          {
+            "heading": "Populations and communities",
+            "body": [
+              "Populations are limited by abiotic and biotic factors: competition, predation and carrying capacity. Succession runs from pioneer species to a climax community.",
+              "Sampling: quadrats for plants, mark–release–recapture for animals: N = (n₁ × n₂)/m. Transects show how species change across a gradient."
+            ]
+          },
+          {
+            "heading": "Conservation and response",
+            "body": [
+              "Conservation manages succession and protects habitats and biodiversity while balancing human needs (e.g. sustainable forestry and fishing quotas).",
+              "Organisms respond to their environment: taxes and kineses in animals, tropisms in plants (auxin causes phototropism); nervous and hormonal coordination maintain homeostasis."
+            ]
+          }
+        ],
+        "example": {
+          "question": "25 snails are marked; later 30 are caught, 5 of them marked. Estimate the population.",
+          "steps": [
+            "N = (n₁ × n₂)/m.",
+            "N = (25 × 30)/5 = 150."
+          ],
+          "answer": "About 150 snails"
+        },
+        "key_points": [
+          "Mark–release–recapture: N = n₁n₂/m.",
+          "Succession: pioneer to climax.",
+          "Conservation balances use and protection."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The first species to colonise bare rock are…",
+          "options": [
+            "Climax species",
+            "Top predators",
+            "Decomposers only",
+            "Pioneer species"
+          ],
+          "answer": 3,
+          "hint": "Succession begins.",
+          "explain": "Pioneers (e.g. lichens)."
+        },
+        {
+          "q": "The maximum population an environment can support is its…",
+          "options": [
+            "Niche",
+            "Biomass",
+            "Carrying capacity",
+            "Biodiversity"
+          ],
+          "answer": 2,
+          "hint": "Limiting factors.",
+          "explain": "Carrying capacity."
+        },
+        {
+          "q": "To study how plants change from a path to a field, use a…",
+          "options": [
+            "Pitfall trap",
+            "Belt transect",
+            "Random quadrat only",
+            "Mark–recapture"
+          ],
+          "answer": 1,
+          "hint": "Along a gradient.",
+          "explain": "Transect."
+        },
+        {
+          "q": "Plant shoots bending towards light is…",
+          "options": [
+            "Phototropism",
+            "Gravitropism",
+            "Kinesis",
+            "Taxis"
+          ],
+          "answer": 0,
+          "hint": "Auxin.",
+          "explain": "Phototropism."
+        },
+        {
+          "q": "Two species competing for the same resource is…",
+          "options": [
+            "Intraspecific competition",
+            "Predation",
+            "Mutualism",
+            "Interspecific competition"
+          ],
+          "answer": 3,
+          "hint": "Different species.",
+          "explain": "Interspecific."
+        }
+      ]
     },
     {
       "code": "practical-skills",
       "title": "Practical skills",
       "summary": "Required practicals, investigation design and statistical tests.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Biology practicals teach accurate investigation, safe and ethical work, and statistics for drawing conclusions.",
+        "sections": [
+          {
+            "heading": "Investigations",
+            "body": [
+              "Identify independent, dependent and control variables; use a control experiment. Required practicals include enzyme rate, osmosis in plant tissue, chromatography of pigments, dissection and aseptic technique.",
+              "Calibrate equipment, repeat readings and calculate means. Ethics: minimise harm to living organisms and return them to their habitat."
+            ]
+          },
+          {
+            "heading": "Statistics",
+            "body": [
+              "Standard deviation shows spread around the mean. Choose tests to match the data: chi-squared for categories, Student’s t-test to compare two means, Spearman’s rank or correlation for relationships.",
+              "Use a 0.05 probability level: if the calculated value exceeds the critical value, reject the null hypothesis. Correlation does not prove causation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A t-test gives t = 3.1; the critical value at p = 0.05 is 2.1. What can you conclude?",
+          "steps": [
+            "The calculated value exceeds the critical value.",
+            "Reject the null hypothesis: the difference between the means is significant."
+          ],
+          "answer": "The difference is significant at the 5% level"
+        },
+        "key_points": [
+          "Control the variables you are not testing.",
+          "Choose χ², t-test or Spearman’s to match the data.",
+          "Correlation is not causation."
+        ]
+      },
+      "practice": [
+        {
+          "q": "To compare the means of two groups, use…",
+          "options": [
+            "A t-test",
+            "Chi-squared",
+            "A pie chart",
+            "Mark–recapture"
+          ],
+          "answer": 0,
+          "hint": "Two means.",
+          "explain": "t-test."
+        },
+        {
+          "q": "In an enzyme experiment, temperature is changed on purpose. It is the…",
+          "options": [
+            "Dependent variable",
+            "Control variable",
+            "Random error",
+            "Independent variable"
+          ],
+          "answer": 3,
+          "hint": "You choose it.",
+          "explain": "Independent."
+        },
+        {
+          "q": "Aseptic technique prevents…",
+          "options": [
+            "Osmosis",
+            "Evaporation",
+            "Contamination by unwanted microbes",
+            "Enzyme denaturation"
+          ],
+          "answer": 2,
+          "hint": "Microbiology.",
+          "explain": "Contamination."
+        },
+        {
+          "q": "If χ² is below the critical value at p = 0.05, you…",
+          "options": [
+            "Claim causation",
+            "Accept the null hypothesis",
+            "Reject the null hypothesis",
+            "Repeat with a t-test"
+          ],
+          "answer": 1,
+          "hint": "Not significant.",
+          "explain": "Accept H₀."
+        },
+        {
+          "q": "Standard deviation measures…",
+          "options": [
+            "Spread of data around the mean",
+            "The median",
+            "Correlation",
+            "Sample size"
+          ],
+          "answer": 0,
+          "hint": "Variability.",
+          "explain": "Spread."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

@@ -12,7 +12,7 @@
 | 5 | Paystack business account, settlement account, live keys | Finance | P0 | Open (checkout built and tested in mock mode) |
 | 6 | Transactional email provider (SMTP) and sending domain with SPF, DKIM, DMARC | Ops | P0 | Open |
 | 7 | Legal review of the draft legal pages | Client / legal | P0 | Open |
-| 8 | Subject-expert review of the 30 full StudyMate subjects, all 23 TechKids courses and all topic and module descriptions | Curriculum | P0 | Open |
+| 8 | Subject-expert review of all 38 StudyMate subjects, all 23 TechKids courses and all topic and module descriptions | Curriculum | P0 | Open |
 | 9 | Content production for the 32 outline subjects and 19 outline courses (lessons, practice, labs, quizzes) | Curriculum | P0 for MVP subjects, P1 others | Started (outlines, descriptions and prices done) |
 | 10 | Confirm TechKids tiers and ages per course | Curriculum | P1 | Proposed in `tk_courses.sql` |
 | 11 | Decide non-NGN prices (D-02) | Client | P1 | Open |

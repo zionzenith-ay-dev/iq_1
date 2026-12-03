@@ -10,7 +10,7 @@ IQSkool is an EdTech SaaS for learners aged **5–18** in Nigeria, the rest of A
 
 | Module | What it does | Public page | Status |
 |---|---|---|---|
-| **StudyMate** | Personal practice for Elementary, Middle School, High School and A-Level | `/studymate` | Public page live · learning in step 1.2 |
+| **StudyMate** | Personal practice for Elementary, Middle School, High School and A-Level | `/studymate` | Public page live · learning in step 1.2 · all 38 subjects have lessons |
 | **TechKids** | 23 project-based courses: Scratch, Python, web and app design, Java, graphics, media, data analysis, networking, project management, digital marketing, business development, business intelligence, IoT and robotics, AI engineering, cloud, cybersecurity, sysadmin, Web3 and more | `/techkids`, `/techkids/courses` | Catalogue live · labs in step 1.3 |
 | **ExamPrep** | CBT simulator and mocks: Common Entrance, BECE, WAEC, NECO, JAMB UTME, Post-UTME, IGCSE, A-Level, SAT | `/examprep` | Public pages live · mocks in step 2.1 |
 | **MindGames** | Chess, Q-Maths Quest, Q-Code Quest, an original word-tile game, Q-Lang | `/mindgames` | Public page live · games in steps 2.2 and 3.3 |

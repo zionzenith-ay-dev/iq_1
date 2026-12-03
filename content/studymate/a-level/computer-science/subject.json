@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "computer-science",
   "title": "Computer Science",
-  "status": "outline",
+  "status": "full",
   "summary": "Programming, data structures and algorithms, computer systems, networks, databases, theory of computation and the project (AS and A2).",
   "outcomes": [
     "Design and code solutions with appropriate data structures",
@@ -13,54 +13,710 @@
     "A-Level (Cambridge, AQA)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "programming",
       "title": "Programming",
       "summary": "Programming concepts, paradigms and object-oriented design in a high-level language.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "A-Level programming builds solid skills in procedural and object-oriented code, recursion and good design.",
+        "sections": [
+          {
+            "heading": "Programming fundamentals",
+            "body": [
+              "Data types (integer, real, Boolean, character, string), variables and constants, selection, iteration (definite and indefinite), subroutines with parameters and return values, local and global scope.",
+              "Exception handling catches run-time errors. Recursion: a subroutine calls itself with a base case that stops it; each call is pushed on the call stack."
+            ]
+          },
+          {
+            "heading": "Object-oriented programming",
+            "body": [
+              "A class is a blueprint; an object is an instance. Encapsulation hides data behind methods; inheritance lets a subclass reuse a parent class; polymorphism lets the same method behave differently in different classes.",
+              "Good design: meaningful names, small subroutines, comments, testing with normal, boundary and erroneous data."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write a recursive definition of factorial(n).",
+          "steps": [
+            "Base case: if n = 0 return 1.",
+            "Recursive case: return n × factorial(n − 1)."
+          ],
+          "answer": "factorial(n) = 1 if n = 0, else n × factorial(n − 1)"
+        },
+        "key_points": [
+          "Recursion needs a base case.",
+          "Encapsulation, inheritance, polymorphism.",
+          "Test with normal, boundary and erroneous data."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A recursive function without a base case will…",
+          "options": [
+            "Return 0",
+            "Run once",
+            "Compile faster",
+            "Cause a stack overflow"
+          ],
+          "answer": 3,
+          "hint": "Never stops.",
+          "explain": "Stack overflow."
+        },
+        {
+          "q": "Hiding an object’s data behind methods is…",
+          "options": [
+            "Polymorphism",
+            "Recursion",
+            "Encapsulation",
+            "Inheritance"
+          ],
+          "answer": 2,
+          "hint": "Private attributes.",
+          "explain": "Encapsulation."
+        },
+        {
+          "q": "A WHILE loop is an example of…",
+          "options": [
+            "Recursion",
+            "Indefinite iteration",
+            "Definite iteration",
+            "Selection"
+          ],
+          "answer": 1,
+          "hint": "Unknown number of repeats.",
+          "explain": "Indefinite."
+        },
+        {
+          "q": "A variable declared inside a subroutine has…",
+          "options": [
+            "Local scope",
+            "Global scope",
+            "No type",
+            "Constant value"
+          ],
+          "answer": 0,
+          "hint": "Only exists there.",
+          "explain": "Local."
+        },
+        {
+          "q": "A Dog class reusing attributes from an Animal class shows…",
+          "options": [
+            "Encapsulation",
+            "Abstraction only",
+            "Iteration",
+            "Inheritance"
+          ],
+          "answer": 3,
+          "hint": "Subclass.",
+          "explain": "Inheritance."
+        }
+      ]
     },
     {
       "code": "data-structures-and-algorithms",
       "title": "Data structures and algorithms",
       "summary": "Stacks, queues, trees, graphs, searching, sorting and algorithm complexity.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Data structures organise data efficiently; algorithms process it. Big O notation compares their efficiency.",
+        "sections": [
+          {
+            "heading": "Data structures",
+            "body": [
+              "Arrays, records, stacks (LIFO: push, pop), queues (FIFO: enqueue, dequeue; linear, circular, priority), linked lists, hash tables (hashing, collisions), trees and binary search trees, and graphs (adjacency matrix or list).",
+              "Dictionaries map keys to values. Vectors represent lists of numbers with operations such as dot product."
+            ]
+          },
+          {
+            "heading": "Algorithms and complexity",
+            "body": [
+              "Searching: linear O(n), binary O(log n) on sorted data. Sorting: bubble O(n²), merge O(n log n). Graph traversal: depth-first (stack) and breadth-first (queue); Dijkstra’s shortest path.",
+              "Tree traversals: pre-order, in-order (gives sorted output for a BST), post-order. Big O describes how time grows with input size; some problems are intractable."
+            ]
+          }
+        ],
+        "example": {
+          "question": "How many comparisons does a binary search need at most for 1024 sorted items?",
+          "steps": [
+            "Each comparison halves the list: 1024 → 512 → … → 1.",
+            "log₂ 1024 = 10, so at most 11 comparisons (10 halvings plus the final check)."
+          ],
+          "answer": "About 10–11 comparisons"
+        },
+        "key_points": [
+          "Stack LIFO; queue FIFO.",
+          "Binary search O(log n); merge sort O(n log n).",
+          "In-order traversal of a BST gives sorted output."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A stack works on…",
+          "options": [
+            "Priority",
+            "Random access only",
+            "Last in, first out",
+            "First in, first out"
+          ],
+          "answer": 2,
+          "hint": "Like plates.",
+          "explain": "LIFO."
+        },
+        {
+          "q": "Breadth-first traversal uses a…",
+          "options": [
+            "Binary tree only",
+            "Queue",
+            "Stack",
+            "Hash table"
+          ],
+          "answer": 1,
+          "hint": "Level by level.",
+          "explain": "Queue."
+        },
+        {
+          "q": "The time complexity of bubble sort (worst case) is…",
+          "options": [
+            "O(n²)",
+            "O(n)",
+            "O(log n)",
+            "O(1)"
+          ],
+          "answer": 0,
+          "hint": "Nested passes.",
+          "explain": "O(n²)."
+        },
+        {
+          "q": "Binary search requires the data to be…",
+          "options": [
+            "In a stack",
+            "Hashed",
+            "Unique strings",
+            "Sorted"
+          ],
+          "answer": 3,
+          "hint": "Halving works on order.",
+          "explain": "Sorted."
+        },
+        {
+          "q": "Two keys hashing to the same location is a…",
+          "options": [
+            "Traversal",
+            "Recursion",
+            "Collision",
+            "Overflow"
+          ],
+          "answer": 2,
+          "hint": "Hash tables.",
+          "explain": "Collision."
+        }
+      ]
     },
     {
       "code": "computer-systems",
       "title": "Computer systems",
       "summary": "Processor architecture, memory, operating systems and logic gates.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Computer systems covers how data is represented, how hardware and the processor work, and the role of software.",
+        "sections": [
+          {
+            "heading": "Data representation and logic",
+            "body": [
+              "Binary, hexadecimal, two’s complement for negative numbers, fixed and floating point. Characters: ASCII and Unicode. Images: resolution × colour depth; sound: sample rate × resolution × time.",
+              "Boolean algebra and logic gates (AND, OR, NOT, XOR, NAND, NOR); simplify with De Morgan’s laws. Compression: lossy and lossless (run-length, dictionary); encryption: Caesar, Vernam."
+            ]
+          },
+          {
+            "heading": "Architecture and software",
+            "body": [
+              "Von Neumann: processor, memory and buses (address, data, control). Fetch–decode–execute cycle with PC, MAR, MDR, CIR and ACC registers. Performance depends on clock speed, cores and cache.",
+              "Operating systems manage memory, processes and devices. Translators: assemblers, compilers (whole program) and interpreters (line by line). Low-level languages map closely to machine code."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Represent −5 in 8-bit two’s complement.",
+          "steps": [
+            "+5 = 00000101.",
+            "Invert the bits (11111010) and add 1."
+          ],
+          "answer": "11111011"
+        },
+        "key_points": [
+          "Two’s complement for negatives.",
+          "Fetch–decode–execute with PC, MAR, MDR.",
+          "Compilers translate the whole program."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Hexadecimal 2F in denary is…",
+          "options": [
+            "47",
+            "32",
+            "215",
+            "15"
+          ],
+          "answer": 0,
+          "hint": "2 × 16 + 15.",
+          "explain": "47."
+        },
+        {
+          "q": "A 100 × 100 image with 8-bit colour needs…",
+          "options": [
+            "10 000 bits",
+            "800 bits",
+            "100 bits",
+            "80 000 bits"
+          ],
+          "answer": 3,
+          "hint": "Pixels × depth.",
+          "explain": "10 000 × 8."
+        },
+        {
+          "q": "NOT (A AND B) equals, by De Morgan,…",
+          "options": [
+            "A OR B",
+            "A XOR B",
+            "(NOT A) OR (NOT B)",
+            "(NOT A) AND (NOT B)"
+          ],
+          "answer": 2,
+          "hint": "Swap AND/OR and negate.",
+          "explain": "NOT A OR NOT B."
+        },
+        {
+          "q": "The register holding the address of the next instruction is the…",
+          "options": [
+            "CIR",
+            "Program counter",
+            "Accumulator",
+            "MDR"
+          ],
+          "answer": 1,
+          "hint": "Counts through the program.",
+          "explain": "PC."
+        },
+        {
+          "q": "Translating and running code line by line is done by an…",
+          "options": [
+            "Interpreter",
+            "Assembler",
+            "Compiler",
+            "Linker"
+          ],
+          "answer": 0,
+          "hint": "No full executable.",
+          "explain": "Interpreter."
+        }
+      ]
     },
     {
       "code": "networks",
       "title": "Networks",
       "summary": "Network models, protocols, the internet and security.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Networks connect computers; this topic covers the internet, protocols, the TCP/IP stack and network security.",
+        "sections": [
+          {
+            "heading": "Network structure",
+            "body": [
+              "LAN and WAN; star and mesh topologies; client–server and peer-to-peer. Wired and wireless (Wi-Fi uses CSMA/CA and encryption such as WPA2).",
+              "The internet routes packets between routers; packet switching splits data into packets with source and destination addresses, which are reassembled at the destination."
+            ]
+          },
+          {
+            "heading": "Protocols and security",
+            "body": [
+              "TCP/IP stack: application (HTTP, HTTPS, FTP, SMTP, POP3), transport (TCP, ports), network (IP addresses, routing) and link layers. DNS resolves domain names to IP addresses. Subnetting and NAT manage IP addresses.",
+              "Threats: malware, phishing, DoS. Defences: firewalls, proxies, encryption (symmetric and asymmetric), digital certificates and signatures."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Explain what happens when you type a web address in a browser.",
+          "steps": [
+            "The browser asks a DNS server to translate the domain name into an IP address.",
+            "It opens a TCP connection to that IP on port 443 and sends an HTTPS request; the server returns the page in packets that are reassembled."
+          ],
+          "answer": "DNS lookup, then an HTTPS request over TCP/IP"
+        },
+        "key_points": [
+          "Packet switching sends packets by different routes.",
+          "TCP/IP: application, transport, network, link.",
+          "DNS maps names to IP addresses."
+        ]
+      },
+      "practice": [
+        {
+          "q": "DNS converts…",
+          "options": [
+            "Domain names to IP addresses",
+            "IP addresses to MAC addresses",
+            "HTML to text",
+            "Analogue to digital"
+          ],
+          "answer": 0,
+          "hint": "Name resolution.",
+          "explain": "Domain → IP."
+        },
+        {
+          "q": "HTTPS normally uses port…",
+          "options": [
+            "80",
+            "21",
+            "25",
+            "443"
+          ],
+          "answer": 3,
+          "hint": "Secure web.",
+          "explain": "443."
+        },
+        {
+          "q": "The transport layer protocol that guarantees ordered delivery is…",
+          "options": [
+            "IP",
+            "HTTP",
+            "TCP",
+            "UDP"
+          ],
+          "answer": 2,
+          "hint": "Reliable.",
+          "explain": "TCP."
+        },
+        {
+          "q": "Asymmetric encryption uses…",
+          "options": [
+            "A password only",
+            "A public key and a private key",
+            "One shared key",
+            "No key"
+          ],
+          "answer": 1,
+          "hint": "Key pair.",
+          "explain": "Public/private."
+        },
+        {
+          "q": "A firewall…",
+          "options": [
+            "Filters traffic by rules",
+            "Speeds up the CPU",
+            "Translates domain names",
+            "Stores web pages"
+          ],
+          "answer": 0,
+          "hint": "Security.",
+          "explain": "Filters traffic."
+        }
+      ]
     },
     {
       "code": "databases",
       "title": "Databases",
       "summary": "Relational databases, normalisation and SQL.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Databases store data reliably; this topic covers relational design, normalisation, SQL and big data.",
+        "sections": [
+          {
+            "heading": "Relational design",
+            "body": [
+              "Entities, attributes and relationships (one-to-one, one-to-many, many-to-many — resolved with a link table). Primary keys identify records; foreign keys link tables.",
+              "Normalisation to third normal form removes repeating groups (1NF), partial dependencies (2NF) and transitive dependencies (3NF), reducing redundancy and update anomalies."
+            ]
+          },
+          {
+            "heading": "SQL and transactions",
+            "body": [
+              "SELECT … FROM … WHERE … ORDER BY; JOIN tables on keys; INSERT, UPDATE, DELETE; CREATE TABLE with data types and constraints.",
+              "Transactions follow ACID (atomicity, consistency, isolation, durability); record locking stops conflicting updates. Big data is characterised by volume, velocity and variety and uses distributed processing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write SQL to list the names of students in class 12B, alphabetically.",
+          "steps": [
+            "Choose the column and table: SELECT name FROM students.",
+            "Filter and sort: WHERE class = '12B' ORDER BY name."
+          ],
+          "answer": "SELECT name FROM students WHERE class = '12B' ORDER BY name;"
+        },
+        "key_points": [
+          "Primary keys identify; foreign keys link.",
+          "Normalise to 3NF to remove redundancy.",
+          "ACID keeps transactions safe."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A many-to-many relationship is resolved with a…",
+          "options": [
+            "Index",
+            "Link (junction) table",
+            "Primary key only",
+            "Single table"
+          ],
+          "answer": 1,
+          "hint": "Two one-to-many.",
+          "explain": "Link table."
+        },
+        {
+          "q": "A field in one table that refers to the primary key of another is a…",
+          "options": [
+            "Foreign key",
+            "Composite key",
+            "Candidate key",
+            "Index"
+          ],
+          "answer": 0,
+          "hint": "Linking.",
+          "explain": "Foreign key."
+        },
+        {
+          "q": "The A in ACID stands for…",
+          "options": [
+            "Accuracy",
+            "Availability",
+            "Authentication",
+            "Atomicity"
+          ],
+          "answer": 3,
+          "hint": "All or nothing.",
+          "explain": "Atomicity."
+        },
+        {
+          "q": "The SQL keyword to filter rows is…",
+          "options": [
+            "FROM",
+            "SELECT",
+            "WHERE",
+            "ORDER BY"
+          ],
+          "answer": 2,
+          "hint": "Condition.",
+          "explain": "WHERE."
+        },
+        {
+          "q": "Removing transitive dependencies brings a table to…",
+          "options": [
+            "Denormalised form",
+            "Third normal form",
+            "First normal form",
+            "Second normal form only"
+          ],
+          "answer": 1,
+          "hint": "3NF.",
+          "explain": "3NF."
+        }
+      ]
     },
     {
       "code": "theory-of-computation",
       "title": "Theory of computation",
       "summary": "Finite state machines, regular languages, Turing machines and computability.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Theory of computation asks what can be computed: abstraction, finite state machines, regular languages, Turing machines and complexity.",
+        "sections": [
+          {
+            "heading": "Abstraction and automata",
+            "body": [
+              "Problem solving uses abstraction, decomposition and algorithmic thinking. Finite state machines have states and transitions; Mealy machines produce outputs.",
+              "Regular expressions describe regular languages (e.g. a(b|c)* ). Backus–Naur form and syntax diagrams define language syntax. Reverse Polish notation removes brackets and is evaluated with a stack."
+            ]
+          },
+          {
+            "heading": "Limits of computation",
+            "body": [
+              "A Turing machine (tape, head, states, transition rules) models any algorithm; a universal Turing machine can simulate any other.",
+              "Some problems are intractable (no polynomial-time solution known, e.g. the travelling salesman problem — heuristics give good answers) and some are non-computable (the halting problem)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Convert (3 + 4) × 2 into Reverse Polish notation.",
+          "steps": [
+            "Operands come before their operator: 3 4 + for the bracket.",
+            "Then multiply the result by 2."
+          ],
+          "answer": "3 4 + 2 ×"
+        },
+        "key_points": [
+          "FSMs model states and transitions.",
+          "RPN is evaluated with a stack.",
+          "The halting problem is non-computable."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The regular expression a* matches…",
+          "options": [
+            "Any letter",
+            "Zero or more a’s",
+            "Exactly one a",
+            "One or more a’s only"
+          ],
+          "answer": 1,
+          "hint": "Kleene star.",
+          "explain": "Zero or more."
+        },
+        {
+          "q": "The halting problem shows that some problems are…",
+          "options": [
+            "Non-computable",
+            "Easy",
+            "Polynomial",
+            "Recursive only"
+          ],
+          "answer": 0,
+          "hint": "Turing’s proof.",
+          "explain": "Non-computable."
+        },
+        {
+          "q": "Evaluate the RPN expression 5 1 2 + ×.",
+          "options": [
+            "7",
+            "11",
+            "13",
+            "15"
+          ],
+          "answer": 3,
+          "hint": "1 + 2 = 3, then 5 × 3.",
+          "explain": "15."
+        },
+        {
+          "q": "Removing unnecessary detail to focus on the essentials is…",
+          "options": [
+            "Recursion",
+            "Encryption",
+            "Abstraction",
+            "Decomposition"
+          ],
+          "answer": 2,
+          "hint": "Like a map.",
+          "explain": "Abstraction."
+        },
+        {
+          "q": "A heuristic is used for intractable problems to…",
+          "options": [
+            "Sort data",
+            "Find a good-enough answer quickly",
+            "Guarantee the best answer",
+            "Prove the problem is unsolvable"
+          ],
+          "answer": 1,
+          "hint": "Approximate.",
+          "explain": "Good enough."
+        }
+      ]
     },
     {
       "code": "project",
       "title": "Project",
       "summary": "Planning, building, testing and writing up the non-exam assessment project.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "The A-Level programming project (NEA) is a substantial piece of software you analyse, design, build, test and evaluate.",
+        "sections": [
+          {
+            "heading": "Analysis and design",
+            "body": [
+              "Choose a real problem with a real user. Analysis: research, interview the user, set measurable objectives. Design: data structures, algorithms, file or database structure, user interface and a test plan.",
+              "Higher marks come from technical complexity: OOP, complex data structures, recursion, advanced SQL or algorithms you write yourself."
+            ]
+          },
+          {
+            "heading": "Build, test and evaluate",
+            "body": [
+              "Develop iteratively, documenting key code and decisions. Test against each objective with normal, boundary and erroneous data, and include evidence such as screenshots.",
+              "Evaluate honestly: which objectives were met, user feedback, and how you would improve the system."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Turn the vague aim \"make a good revision app\" into a measurable objective.",
+          "steps": [
+            "A measurable objective says exactly what the system does.",
+            "For example: \"The app shows a score out of 10 after each quiz and stores it with the date.\""
+          ],
+          "answer": "A specific, testable objective"
+        },
+        "key_points": [
+          "Objectives must be measurable.",
+          "Complexity earns marks.",
+          "Test every objective; evaluate honestly."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A good project objective is…",
+          "options": [
+            "Vague and wide",
+            "About the colour scheme only",
+            "Copied from a template",
+            "Specific and measurable"
+          ],
+          "answer": 3,
+          "hint": "Testable.",
+          "explain": "Measurable."
+        },
+        {
+          "q": "Testing with a value just inside a valid range is…",
+          "options": [
+            "Normal testing only",
+            "Beta testing",
+            "Boundary testing",
+            "Erroneous testing"
+          ],
+          "answer": 2,
+          "hint": "At the edge.",
+          "explain": "Boundary."
+        },
+        {
+          "q": "Which shows higher technical skill?",
+          "options": [
+            "Copying tutorial code",
+            "Writing your own recursive algorithm",
+            "Using only print statements",
+            "A single linear script"
+          ],
+          "answer": 1,
+          "hint": "Complexity.",
+          "explain": "Own algorithm."
+        },
+        {
+          "q": "Who should help set project objectives?",
+          "options": [
+            "A real end user",
+            "Nobody",
+            "Only the teacher",
+            "A search engine"
+          ],
+          "answer": 0,
+          "hint": "Stakeholder.",
+          "explain": "The end user."
+        },
+        {
+          "q": "The evaluation should…",
+          "options": [
+            "Repeat the analysis",
+            "Hide failures",
+            "List programming languages",
+            "Compare results with each objective"
+          ],
+          "answer": 3,
+          "hint": "Honest review.",
+          "explain": "Compare with objectives."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

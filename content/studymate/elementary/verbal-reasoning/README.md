@@ -10,17 +10,19 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 
 1. Rhyming words and word families
 2. Odd one out
+3. Alphabetical order
 
 **Primary 3–4 (ages 8–9)**
 
-3. Analogies
-4. Synonyms and antonyms
-5. Sentence completion
+4. Analogies
+5. Synonyms and antonyms
+6. Sentence completion
 
 **Primary 5–6 (ages 10–11)**
 
-6. Word codes
-7. Sequences of letters
+7. Word codes
+8. Sequences of letters
+9. Hidden words
 
 ## Per topic
 

@@ -1,11 +1,17 @@
 # IQSkool — Changelog
 
-> Owner: Tech lead · Last reviewed: 2026-12-02 · Status: Current
+> Owner: Tech lead · Last reviewed: 2026-12-03 · Status: Current
 > Purpose: what changed in each release, in plain words. Format: [release-management.md](./release-management.md). Newest first.
 
 ## Unreleased
 
 ### Added
+- **A-Level complete (8 of 8):** Mathematics, Further Mathematics, Physics, Chemistry, Biology, Computer Science, Economics and English Literature now have lessons and practice: 47 topics and 235 practice questions.
+  - Every one of the 38 StudyMate subjects is now complete: 269 topics and 1,345 practice questions.
+  - **A-Level mock:** turned on automatically, with 80 questions from the 8 subjects.
+- **All subjects in each Elementary class group:**
+  - **StudyMate page:** a tab for each group (Primary 1–2, 3–4, 5–6), plus a whole-subject tab. Each tab lists all 7 Elementary subjects with that group's topics, how many are mastered, and a gap check.
+  - **More topics:** eleven new topics give every subject at least 3 in each group: modelling with clay, pattern and print making, design and textiles, sorting and matching, measures and money reasoning, number machines and codes, our school and neighbourhood, occupations and work, government and leadership, alphabetical order, and hidden words. That makes 67 Elementary topics.
 - **Every TechKids course is complete (23 of 23):** AI Engineering, Business Intelligence, Cloud Computing, IoT and Robotics, System Administration and Web3 were added. That makes 171 modules and 513 quiz questions.
   - **AI Engineering:** uses self-hosted models only.
   - **Web3:** uses test networks only, with no real money.

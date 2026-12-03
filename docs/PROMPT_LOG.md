@@ -316,6 +316,39 @@
 
 ---
 
+#### PL-039 — A-Level subjects in full; every subject in each Elementary class group
+
+**Prompt (verbatim):**
+
+> now write the A-Level subjects with all their contents. Add all subjects to each group of the elementary studymate
+
+**Interpretation and assumptions**
+- **A-Level:** all 8 subjects are now complete, following each subject's existing topic outline (47 topics).
+  - Each topic has a lesson with sections, a worked example and key points, plus 5 practice questions with hints and explanations: 235 questions in total.
+  - The subjects are Mathematics, Further Mathematics, Physics, Chemistry, Biology, Computer Science, Economics and English Literature.
+  - Content follows the common Cambridge and UK A-Level specifications, with Nigerian examples where they fit (Economics, Literature).
+  - All 38 StudyMate subjects are now complete: 269 topics and 1,345 questions.
+- **A-Level mock:** ExamPrep builds mocks from subjects that have lessons, so the A-Level mock switched on by itself (80 questions from 8 subjects). IGCSE, SAT and post-UTME still need their own subject mapping.
+- **"Add all subjects to each group":** each class group is a view that shows every Elementary subject, rather than a separate copy of each subject.
+  - **StudyMate page:** Elementary has a tab per group (Primary 1–2, 3–4, 5–6) and a whole-subject tab.
+  - **Default tab:** the learner's own group.
+  - **Each group tab:** all 7 subjects, with that group's topics, how many are mastered, a link to the group on the subject page, and a gap check.
+- **More depth per group:** eleven new topics give every subject at least 3 topics in each group (previously at least 2). There are now 67 Elementary topics: 21 in P1–2, 23 in P3–4 and 23 in P5–6.
+- **Tests that assumed outline content:**
+  - **Author-studio journey:** with no outline topics left, it now writes a reviewed new version of a topic no author has touched yet.
+  - **StudyMate list journey:** now checks that every level shows full lessons.
+
+**Verification**
+- PHPUnit (790), including:
+  - every subject is full;
+  - at least 3 topics in each class group;
+  - A-Level mocks are live.
+- Content validation.
+- All journeys pass, including new checks for the class-group tabs.
+- Smoke tests and Playwright (17).
+- Accessibility on 582 page views, including the group tab, the A-Level list and an A-Level lesson.
+- The architecture check, lint and every generated-doc check.
+
 #### PL-038 — The remaining TechKids courses; Elementary class groups for closing curriculum gaps
 
 **Prompt (verbatim):**

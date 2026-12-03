@@ -1,6 +1,6 @@
 # StudyMate A-Level: Mathematics
 
-> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
+> Owner: Curriculum / content team · Last reviewed: 2026-12-03 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 Level: A-Level (A-Level (AS and A2)). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 

@@ -15,6 +15,7 @@ final class ExamprepFunctionsTest extends TestCase
     private const CE = ['code' => 'common-entrance', 'name' => 'Common Entrance (NCEE)', 'level_code' => 'elementary'];
     private const JAMB = ['code' => 'jamb-utme', 'name' => 'JAMB UTME (CBT)', 'level_code' => 'high-school'];
     private const SAT = ['code' => 'sat', 'name' => 'SAT', 'level_code' => 'high-school'];
+    private const ALEVEL = ['code' => 'a-level', 'name' => 'A-Level', 'level_code' => 'a-level'];
 
     public function test_mock_subjects_match_level_and_exam_name(): void
     {
@@ -27,6 +28,7 @@ final class ExamprepFunctionsTest extends TestCase
         $this->assertContains('physics', $jamb);
         $this->assertNotContains('civic-education', $jamb, 'Civic Education is not a JAMB subject');
         $this->assertSame([], ep_mock_subjects(self::SAT), 'no SAT subject has lessons yet');
+        $this->assertCount(8, ep_mock_subjects(self::ALEVEL), 'every A-Level subject has lessons, so A-Level mocks are live');
     }
 
     public function test_blueprint(): void

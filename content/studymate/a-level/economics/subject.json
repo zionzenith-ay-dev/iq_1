@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "economics",
   "title": "Economics",
-  "status": "outline",
+  "status": "full",
   "summary": "Microeconomics, market failure, macroeconomics, international and development economics (AS and A2).",
   "outcomes": [
     "Analyse markets and market failure with diagrams",
@@ -15,42 +15,510 @@
     "IJMB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "microeconomics",
       "title": "Microeconomics",
       "summary": "Price determination, elasticities, costs, firms and market structures.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Microeconomics studies individual markets: demand, supply, elasticity, costs and the behaviour of firms.",
+        "sections": [
+          {
+            "heading": "Markets and elasticity",
+            "body": [
+              "Demand falls as price rises (other things equal); supply rises with price. Equilibrium is where they meet; shifts come from income, tastes, costs and technology.",
+              "Price elasticity of demand PED = %Δquantity/%Δprice; elastic if |PED| > 1. Income elasticity separates normal (YED > 0) and inferior (YED < 0) goods; cross elasticity shows substitutes (+) and complements (−)."
+            ]
+          },
+          {
+            "heading": "Firms and market structures",
+            "body": [
+              "Costs: fixed, variable, average, marginal; economies of scale lower long-run average cost. Profit is maximised where marginal cost = marginal revenue.",
+              "Market structures: perfect competition, monopolistic competition, oligopoly (interdependence, game theory) and monopoly. Contestable markets have low barriers to entry."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Price rises from ₦100 to ₦110 and quantity demanded falls from 200 to 170. Find PED.",
+          "steps": [
+            "%Δprice = +10%; %Δquantity = −15%.",
+            "PED = −15/10 = −1.5, so demand is price elastic."
+          ],
+          "answer": "PED = −1.5 (elastic)"
+        },
+        "key_points": [
+          "PED = %ΔQ/%ΔP.",
+          "Profit max where MC = MR.",
+          "Oligopolies are interdependent."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A good with YED of −0.5 is…",
+          "options": [
+            "A luxury",
+            "A complement",
+            "Inferior",
+            "Normal"
+          ],
+          "answer": 2,
+          "hint": "Demand falls as income rises.",
+          "explain": "Inferior."
+        },
+        {
+          "q": "A rise in the cost of raw materials shifts supply…",
+          "options": [
+            "Along the curve",
+            "Left",
+            "Right",
+            "Nowhere"
+          ],
+          "answer": 1,
+          "hint": "Higher costs.",
+          "explain": "Left."
+        },
+        {
+          "q": "If PED = −0.3, a price rise will…",
+          "options": [
+            "Increase total revenue",
+            "Decrease total revenue",
+            "Not change revenue",
+            "Make demand elastic"
+          ],
+          "answer": 0,
+          "hint": "Inelastic.",
+          "explain": "Revenue rises."
+        },
+        {
+          "q": "A market dominated by a few interdependent firms is…",
+          "options": [
+            "Perfect competition",
+            "Monopoly",
+            "Monopolistic competition",
+            "Oligopoly"
+          ],
+          "answer": 3,
+          "hint": "Few firms.",
+          "explain": "Oligopoly."
+        },
+        {
+          "q": "Tea and sugar have cross elasticity that is…",
+          "options": [
+            "Zero",
+            "Infinite",
+            "Negative (complements)",
+            "Positive (substitutes)"
+          ],
+          "answer": 2,
+          "hint": "Used together.",
+          "explain": "Negative."
+        }
+      ]
     },
     {
       "code": "market-failure",
       "title": "Market failure",
       "summary": "Externalities, public goods, information failure and government intervention.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Markets fail when they misallocate resources; governments intervene, but intervention can also fail.",
+        "sections": [
+          {
+            "heading": "Types of market failure",
+            "body": [
+              "Externalities: negative (pollution) cause over-production; positive (education) cause under-consumption. Social cost = private cost + external cost.",
+              "Public goods are non-rival and non-excludable (street lights), so the free-rider problem stops markets supplying them. Information gaps and monopoly power also cause failure."
+            ]
+          },
+          {
+            "heading": "Government intervention",
+            "body": [
+              "Tools: indirect taxes and subsidies, regulation, maximum and minimum prices, tradable pollution permits, state provision and information campaigns.",
+              "Government failure occurs when intervention makes things worse: unintended consequences, poor information, costs of administration and regulatory capture."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does a factory polluting a river over-produce compared with the social optimum?",
+          "steps": [
+            "The firm pays only its private cost, not the external cost to fishermen and residents.",
+            "So marginal social cost exceeds the price at the market output."
+          ],
+          "answer": "It ignores external costs, so output exceeds the socially optimal level"
+        },
+        "key_points": [
+          "Negative externalities: over-production.",
+          "Public goods: non-rival, non-excludable.",
+          "Intervention can cause government failure."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A lighthouse is an example of a…",
+          "options": [
+            "Demerit good",
+            "Private good",
+            "Public good",
+            "Merit good"
+          ],
+          "answer": 2,
+          "hint": "Non-excludable.",
+          "explain": "Public good."
+        },
+        {
+          "q": "A tax on cigarettes aims to correct a…",
+          "options": [
+            "Monopoly",
+            "Negative externality",
+            "Positive externality",
+            "Public good"
+          ],
+          "answer": 1,
+          "hint": "Harms others.",
+          "explain": "Negative externality."
+        },
+        {
+          "q": "A maximum price set below equilibrium causes…",
+          "options": [
+            "A shortage",
+            "A surplus",
+            "No change",
+            "Higher supply"
+          ],
+          "answer": 0,
+          "hint": "Qd > Qs.",
+          "explain": "Shortage."
+        },
+        {
+          "q": "Using a public good without paying is the…",
+          "options": [
+            "Tragedy of profit",
+            "Price mechanism",
+            "Law of demand",
+            "Free-rider problem"
+          ],
+          "answer": 3,
+          "hint": "Non-excludable.",
+          "explain": "Free rider."
+        },
+        {
+          "q": "Regulators acting in the interest of the firms they regulate is…",
+          "options": [
+            "Subsidy",
+            "Elasticity",
+            "Regulatory capture",
+            "Perfect competition"
+          ],
+          "answer": 2,
+          "hint": "Government failure.",
+          "explain": "Capture."
+        }
+      ]
     },
     {
       "code": "macroeconomics",
       "title": "Macroeconomics",
       "summary": "AD/AS, growth, unemployment, inflation, and fiscal and monetary policy.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Macroeconomics studies the whole economy: growth, unemployment, inflation and the policies governments use.",
+        "sections": [
+          {
+            "heading": "Measuring the economy",
+            "body": [
+              "GDP measures output; real GDP adjusts for inflation. Aggregate demand AD = C + I + G + (X − M); aggregate supply shows output at each price level.",
+              "Objectives: sustainable growth, low unemployment, stable inflation (measured by CPI) and a stable balance of payments. The multiplier = 1/(1 − MPC) magnifies injections."
+            ]
+          },
+          {
+            "heading": "Policies",
+            "body": [
+              "Fiscal policy uses government spending and taxation; monetary policy uses interest rates and money supply (the Central Bank of Nigeria sets the monetary policy rate). Supply-side policies raise productive capacity (education, infrastructure, deregulation).",
+              "Policies can conflict: cutting unemployment may raise inflation (Phillips curve trade-off in the short run)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If MPC = 0.8, what is the multiplier and the effect of ₦10 billion extra government spending?",
+          "steps": [
+            "Multiplier = 1/(1 − 0.8) = 5.",
+            "Change in GDP = 5 × ₦10 billion = ₦50 billion."
+          ],
+          "answer": "Multiplier 5; GDP rises by ₦50 billion"
+        },
+        "key_points": [
+          "AD = C + I + G + (X − M).",
+          "Multiplier = 1/(1 − MPC).",
+          "Fiscal, monetary and supply-side policies."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Raising interest rates is an example of…",
+          "options": [
+            "Supply-side policy",
+            "Trade policy",
+            "Monetary policy",
+            "Fiscal policy"
+          ],
+          "answer": 2,
+          "hint": "Central bank.",
+          "explain": "Monetary."
+        },
+        {
+          "q": "Real GDP adjusts nominal GDP for…",
+          "options": [
+            "Taxes",
+            "Inflation",
+            "Population only",
+            "Exports"
+          ],
+          "answer": 1,
+          "hint": "Price changes.",
+          "explain": "Inflation."
+        },
+        {
+          "q": "If MPC = 0.75, the multiplier is…",
+          "options": [
+            "4",
+            "0.25",
+            "1.33",
+            "7.5"
+          ],
+          "answer": 0,
+          "hint": "1/(1 − MPC).",
+          "explain": "1/0.25 = 4."
+        },
+        {
+          "q": "Building better roads to raise long-run output is a…",
+          "options": [
+            "Monetary policy",
+            "Demand-pull policy",
+            "Tariff",
+            "Supply-side policy"
+          ],
+          "answer": 3,
+          "hint": "Productive capacity.",
+          "explain": "Supply-side."
+        },
+        {
+          "q": "Inflation caused by excess aggregate demand is…",
+          "options": [
+            "Deflation",
+            "Stagflation",
+            "Demand-pull inflation",
+            "Cost-push inflation"
+          ],
+          "answer": 2,
+          "hint": "Too much spending.",
+          "explain": "Demand-pull."
+        }
+      ]
     },
     {
       "code": "international-economics",
       "title": "International economics",
       "summary": "Trade, exchange rates, the balance of payments and globalisation.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "International economics explains why countries trade, how exchange rates work and how globalisation affects nations like Nigeria.",
+        "sections": [
+          {
+            "heading": "Trade",
+            "body": [
+              "Comparative advantage: countries gain by specialising in goods with the lowest opportunity cost and trading. Terms of trade = export price index/import price index × 100.",
+              "Protectionism: tariffs, quotas, subsidies and embargoes protect infant industries and jobs but raise prices and invite retaliation. Trading blocs include ECOWAS and the AfCFTA."
+            ]
+          },
+          {
+            "heading": "Balance of payments and exchange rates",
+            "body": [
+              "The current account records trade in goods and services, primary and secondary income; the financial account records investment flows.",
+              "Exchange rates may float, be fixed or managed. A depreciation of the naira makes exports cheaper and imports dearer; the Marshall–Lerner condition says the current account improves if PED(X) + PED(M) > 1."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Nigeria’s export price index is 120 and its import price index 150. Find the terms of trade.",
+          "steps": [
+            "Terms of trade = 120/150 × 100.",
+            "= 80, so the terms of trade are unfavourable (below 100)."
+          ],
+          "answer": "80"
+        },
+        "key_points": [
+          "Trade on comparative advantage.",
+          "Tariffs raise import prices.",
+          "Depreciation makes exports cheaper."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A tax on imported goods is a…",
+          "options": [
+            "Quota",
+            "Subsidy",
+            "Embargo",
+            "Tariff"
+          ],
+          "answer": 3,
+          "hint": "Import tax.",
+          "explain": "Tariff."
+        },
+        {
+          "q": "A limit on the quantity of imports is a…",
+          "options": [
+            "Exchange rate",
+            "Dumping",
+            "Quota",
+            "Tariff"
+          ],
+          "answer": 2,
+          "hint": "Physical limit.",
+          "explain": "Quota."
+        },
+        {
+          "q": "If the naira depreciates, Nigerian exports become…",
+          "options": [
+            "Unchanged",
+            "Cheaper abroad",
+            "Dearer abroad",
+            "Illegal"
+          ],
+          "answer": 1,
+          "hint": "Fewer foreign units needed.",
+          "explain": "Cheaper."
+        },
+        {
+          "q": "Specialising where opportunity cost is lowest follows…",
+          "options": [
+            "Comparative advantage",
+            "Absolute disadvantage",
+            "Protectionism",
+            "Autarky"
+          ],
+          "answer": 0,
+          "hint": "Ricardo.",
+          "explain": "Comparative advantage."
+        },
+        {
+          "q": "Trade in goods and services is recorded in the…",
+          "options": [
+            "Financial account",
+            "Capital budget",
+            "National debt",
+            "Current account"
+          ],
+          "answer": 3,
+          "hint": "Balance of payments.",
+          "explain": "Current account."
+        }
+      ]
     },
     {
       "code": "development-economics",
       "title": "Development economics",
       "summary": "Measuring development, barriers to growth and development strategies.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Development economics asks why some countries are richer than others and how living standards can rise for everyone.",
+        "sections": [
+          {
+            "heading": "Measuring development",
+            "body": [
+              "Growth is a rise in real GDP; development is a rise in living standards. The Human Development Index combines life expectancy, education (mean and expected years of schooling) and GNI per capita.",
+              "Inequality is measured with the Lorenz curve and Gini coefficient (0 = perfect equality, 1 = perfect inequality). Poverty can be absolute or relative."
+            ]
+          },
+          {
+            "heading": "Barriers and strategies",
+            "body": [
+              "Barriers: weak infrastructure, corruption, poor governance, dependence on primary commodities (e.g. crude oil), debt, low savings, limited access to credit and capital flight.",
+              "Strategies: investment in education and health, diversification, microfinance, foreign direct investment, aid, fair trade and good governance."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why is depending mainly on crude oil exports risky for Nigeria?",
+          "steps": [
+            "Oil prices are volatile, so export earnings and government revenue swing sharply.",
+            "Diversifying into agriculture, manufacturing and services stabilises income and creates more jobs."
+          ],
+          "answer": "Volatile prices make income unstable; diversification reduces the risk"
+        },
+        "key_points": [
+          "Development ≠ growth.",
+          "HDI: health, education, income.",
+          "Gini: 0 equal, 1 unequal."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The HDI measures…",
+          "options": [
+            "Inflation and interest rates",
+            "Health, education and income",
+            "GDP only",
+            "Exports and imports"
+          ],
+          "answer": 1,
+          "hint": "Three dimensions.",
+          "explain": "Health, education, income."
+        },
+        {
+          "q": "A Gini coefficient of 0 means…",
+          "options": [
+            "Perfect equality",
+            "Perfect inequality",
+            "No income",
+            "High growth"
+          ],
+          "answer": 0,
+          "hint": "Lorenz on the diagonal.",
+          "explain": "Equality."
+        },
+        {
+          "q": "Small loans to low-income entrepreneurs are…",
+          "options": [
+            "Fiscal drag",
+            "Quantitative easing",
+            "Tariffs",
+            "Microfinance"
+          ],
+          "answer": 3,
+          "hint": "Access to credit.",
+          "explain": "Microfinance."
+        },
+        {
+          "q": "Relying on one primary export makes a country vulnerable to…",
+          "options": [
+            "Low inflation",
+            "Full employment",
+            "Price volatility",
+            "Higher HDI"
+          ],
+          "answer": 2,
+          "hint": "Commodity prices.",
+          "explain": "Volatility."
+        },
+        {
+          "q": "Investment by a foreign firm in factories in Nigeria is…",
+          "options": [
+            "Capital flight",
+            "Foreign direct investment",
+            "Portfolio aid",
+            "A tariff"
+          ],
+          "answer": 1,
+          "hint": "FDI.",
+          "explain": "FDI."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

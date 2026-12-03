@@ -220,6 +220,106 @@
       ]
     },
     {
+      "code": "sorting-and-matching",
+      "title": "Sorting and matching",
+      "summary": "Sort objects by colour, shape and size, and match pairs that go together.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Sorting means putting things into groups that are the same in some way. Matching means finding things that go together.",
+        "sections": [
+          {
+            "heading": "Sorting",
+            "body": [
+              "We can sort by colour (red, blue), shape (round, square) or size (big, small). Every object in a group must follow the rule.",
+              "Find the one that does not belong: it breaks the group rule."
+            ]
+          },
+          {
+            "heading": "Matching",
+            "body": [
+              "Match pairs: a shoe with a shoe, 3 dots with the number 3, a cup with a saucer."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Sort these into two groups: ball, orange, box, book. What rule can you use?",
+          "steps": [
+            "Ball and orange are round.",
+            "Box and book have corners."
+          ],
+          "answer": "Round things and things with corners"
+        },
+        "key_points": [
+          "Sort by colour, shape or size.",
+          "Every member follows the rule.",
+          "Match things that go together."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which does NOT belong with circle, ball, wheel?",
+          "options": [
+            "Book",
+            "Coin",
+            "Plate",
+            "Orange"
+          ],
+          "answer": 0,
+          "hint": "Round things.",
+          "explain": "A book has corners."
+        },
+        {
+          "q": "Match 4 dots to a number.",
+          "options": [
+            "3",
+            "5",
+            "6",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "Count the dots.",
+          "explain": "4."
+        },
+        {
+          "q": "Which pair goes together?",
+          "options": [
+            "Cup and tree",
+            "Bed and car",
+            "Sock and shoe",
+            "Sock and spoon"
+          ],
+          "answer": 2,
+          "hint": "Worn together.",
+          "explain": "Sock and shoe."
+        },
+        {
+          "q": "Big, big, small, big — which one is different?",
+          "options": [
+            "None",
+            "The small one",
+            "The first big one",
+            "The last big one"
+          ],
+          "answer": 1,
+          "hint": "Size rule.",
+          "explain": "The small one."
+        },
+        {
+          "q": "Apples, bananas and mangoes can be sorted as…",
+          "options": [
+            "Fruits",
+            "Animals",
+            "Toys",
+            "Clothes"
+          ],
+          "answer": 0,
+          "hint": "What are they?",
+          "explain": "Fruits."
+        }
+      ]
+    },
+    {
       "code": "number-patterns",
       "title": "Number patterns",
       "summary": "Find the rule in a number sequence and work out the next numbers.",
@@ -420,6 +520,106 @@
       ]
     },
     {
+      "code": "measures-and-money-reasoning",
+      "title": "Measures and money reasoning",
+      "summary": "Reason about naira and kobo, lengths and weights to solve shopping and comparing puzzles.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Reasoning questions often use money and measures. Read carefully, work out what is asked, and check your answer.",
+        "sections": [
+          {
+            "heading": "Money puzzles",
+            "body": [
+              "₦1 = 100 kobo. Add prices to find a total; subtract from what you pay to find the change.",
+              "Compare prices: which is cheaper, and by how much?"
+            ]
+          },
+          {
+            "heading": "Measures puzzles",
+            "body": [
+              "1 m = 100 cm; 1 kg = 1000 g. Change to the same unit before comparing."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A pencil costs ₦50 and a ruler ₦120. You pay ₦200. What is your change?",
+          "steps": [
+            "Total = 50 + 120 = ₦170.",
+            "Change = 200 − 170 = ₦30."
+          ],
+          "answer": "₦30"
+        },
+        "key_points": [
+          "₦1 = 100 kobo.",
+          "Change = amount paid − total.",
+          "Use the same units before comparing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many kobo are in ₦3?",
+          "options": [
+            "300",
+            "30",
+            "3",
+            "3000"
+          ],
+          "answer": 0,
+          "hint": "₦1 = 100k.",
+          "explain": "300."
+        },
+        {
+          "q": "Which is longer: 2 m or 150 cm?",
+          "options": [
+            "150 cm",
+            "They are equal",
+            "Cannot tell",
+            "2 m"
+          ],
+          "answer": 3,
+          "hint": "2 m = 200 cm.",
+          "explain": "2 m."
+        },
+        {
+          "q": "Bread is ₦400 and milk ₦250. How much for both?",
+          "options": [
+            "₦550",
+            "₦600",
+            "₦650",
+            "₦150"
+          ],
+          "answer": 2,
+          "hint": "Add.",
+          "explain": "₦650."
+        },
+        {
+          "q": "You pay ₦500 for a ₦320 book. Your change is…",
+          "options": [
+            "₦220",
+            "₦180",
+            "₦820",
+            "₦280"
+          ],
+          "answer": 1,
+          "hint": "Subtract.",
+          "explain": "₦180."
+        },
+        {
+          "q": "Which is heavier: 1 kg or 900 g?",
+          "options": [
+            "1 kg",
+            "900 g",
+            "Equal",
+            "Cannot tell"
+          ],
+          "answer": 0,
+          "hint": "1 kg = 1000 g.",
+          "explain": "1 kg."
+        }
+      ]
+    },
+    {
       "code": "number-analogies",
       "title": "Number analogies",
       "summary": "Spot how one pair of numbers is related and apply the same rule to a new pair.",
@@ -616,6 +816,107 @@
           "answer": 1,
           "hint": "Divide before subtracting.",
           "explain": "12 ÷ 4 = 3, 20 − 3 = 17."
+        }
+      ]
+    },
+    {
+      "code": "number-machines-and-codes",
+      "title": "Number machines and codes",
+      "summary": "Find the rule in number machines and crack simple number codes, as in common entrance reasoning papers.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "A number machine changes a number by a rule. Find the rule from examples, then use it — or run it backwards.",
+        "sections": [
+          {
+            "heading": "Finding the rule",
+            "body": [
+              "Look at input and output pairs: 2 → 7, 3 → 9, 5 → 13. Output is double the input plus 3.",
+              "Test your rule on every pair before you use it."
+            ]
+          },
+          {
+            "heading": "Working backwards and codes",
+            "body": [
+              "To find the input, undo each step in reverse order: subtract 3, then halve.",
+              "In letter–number codes A = 1, B = 2 … Z = 26, so CAB = 3 1 2."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A machine does ×3 then −2. The output is 19. What was the input?",
+          "steps": [
+            "Undo −2: 19 + 2 = 21.",
+            "Undo ×3: 21 ÷ 3 = 7."
+          ],
+          "answer": "7"
+        },
+        "key_points": [
+          "Find a rule that fits every pair.",
+          "Work backwards with inverse steps.",
+          "A = 1, B = 2 … Z = 26."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Rule: ×2 + 1. Input 6 gives…",
+          "options": [
+            "8",
+            "13",
+            "12",
+            "14"
+          ],
+          "answer": 1,
+          "hint": "Double then add 1.",
+          "explain": "13."
+        },
+        {
+          "q": "1 → 4, 2 → 7, 3 → 10. What is the rule?",
+          "options": [
+            "×3 + 1",
+            "+3",
+            "×4",
+            "×2 + 2"
+          ],
+          "answer": 0,
+          "hint": "Test each pair.",
+          "explain": "×3 + 1."
+        },
+        {
+          "q": "If A = 1, B = 2, … what does 8 5 1 4 spell?",
+          "options": [
+            "HEAL",
+            "BEAD",
+            "HAND",
+            "HEAD"
+          ],
+          "answer": 3,
+          "hint": "H = 8, E = 5.",
+          "explain": "HEAD."
+        },
+        {
+          "q": "A machine adds 7. The output is 20. The input was…",
+          "options": [
+            "7",
+            "3",
+            "13",
+            "27"
+          ],
+          "answer": 2,
+          "hint": "Subtract 7.",
+          "explain": "13."
+        },
+        {
+          "q": "Rule: ÷2 − 1. Input 18 gives…",
+          "options": [
+            "17",
+            "8",
+            "9",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "Halve then subtract 1.",
+          "explain": "8."
         }
       ]
     }

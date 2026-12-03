@@ -563,7 +563,7 @@ if (db_available()) {
     fresh_session();
     submit('/login', '/handlers/login', ['email' => $student, 'password' => $pw]);
     check('learner home shows plan, streak and next step', str_contains($h = get('/learn')['body'], 'Day streak') && str_contains($h, 'Plan: Free'));
-    check('subjects list full and outline subjects', str_contains($l = get('/learn/studymate?level=a-level')['body'], 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
+    check('every level lists its subjects with full lessons', str_contains($l = get('/learn/studymate?level=a-level')['body'], 'Full lessons') && !str_contains($l, 'Outline — lessons coming') && str_contains(get('/learn/studymate?level=middle-school')['body'], 'Full lessons'));
     $base0 = ['level' => 'middle-school', 'subject' => 'mathematics', 'topic' => $t0['code']];
     $r = submit(sm_url('lesson', 'middle-school', 'mathematics', $t0['code']), '/handlers/studymate-lesson-complete', $base0);
     check('Free learner reads the first topic', str_contains((string) $r['location'], '/learn/studymate/practice'));
@@ -1281,20 +1281,24 @@ submit('/login', '/handlers/login', ['email' => 'author@demo.iqskool.com', 'pass
 check('the author home shows drafts and the review queue', str_contains(get('/author')['body'], 'Authoring studio'));
 $freeTopic = null;
 $studioSubject = null;
-foreach (array_keys(cnt_subject_options()) as $opt) {
-    [$lv, $sj] = cnt_split_subject($opt);
-    foreach (sm_subject_raw($lv, $sj)['topics'] as $t) {
-        if (!isset($t['lesson']) && db_one('SELECT id FROM cnt_lessons WHERE level_code = ? AND subject_code = ? AND topic_code = ?', [$lv, $sj, $t['code']]) === null) {
-            [$freeTopic, $studioSubject] = [$t['code'], $opt];
-            break 2;
+// An outline topic if any remain; every subject now has lessons, so otherwise a reviewed new version of a topic no author has touched yet.
+foreach ([true, false] as $outlineOnly) {
+    foreach (array_keys(cnt_subject_options()) as $opt) {
+        [$lv, $sj] = cnt_split_subject($opt);
+        foreach (sm_subject_raw($lv, $sj)['topics'] as $t) {
+            if ((!$outlineOnly || !isset($t['lesson'])) && db_one('SELECT id FROM cnt_lessons WHERE level_code = ? AND subject_code = ? AND topic_code = ?', [$lv, $sj, $t['code']]) === null) {
+                [$freeTopic, $studioSubject] = [$t['code'], $opt];
+                break 3;
+            }
         }
     }
 }
+check('the studio finds a topic to write for', $freeTopic !== null);
 if ($freeTopic !== null) {
     submit('/author/lessons?new=1&subject=' . $studioSubject, '/handlers/content-save-draft', ['kind' => 'lesson', 'subject' => $studioSubject, 'topic' => $freeTopic,
         'title' => "Smoke $run lesson", 'text' => "This lesson introduces the topic.\n\n## Key idea\nOne clear idea with an example."]);
     $les = db_one('SELECT id, status FROM cnt_lessons WHERE title = ?', ["Smoke $run lesson"]);
-    check('an author saves a lesson draft for an outline topic', $les !== null && $les['status'] === 'draft');
+    check('an author saves a lesson draft for a topic', $les !== null && $les['status'] === 'draft');
     submit('/author/lessons?id=' . $les['id'], '/handlers/content-submit-review', ['kind' => 'lesson', 'id' => $les['id']]);
     submit('/author/items?new=1&subject=' . $studioSubject, '/handlers/content-save-draft', ['kind' => 'item', 'subject' => $studioSubject, 'topic' => $freeTopic,
         'q' => "Smoke $run: which is a solid?", 'options' => ['Ice', 'Steam', 'Air', ''], 'answer' => '0', 'hint' => 'It keeps its shape.', 'explain' => 'Ice is water in its solid state.']);
@@ -1315,7 +1319,7 @@ if ($freeTopic !== null) {
     [$lv, $sj] = cnt_split_subject($studioSubject);
     $lp = get("/learn/studymate/lesson?level=$lv&subject=$sj&topic=$freeTopic");
     [, $liveTopic] = sm_topic(cnt_overlay_subject(sm_subject_raw($lv, $sj)), $freeTopic);
-    check('the published lesson and question make the outline topic live in StudyMate', sm_topic_has_content($liveTopic) && $liveTopic['lesson']['intro'] === 'This lesson introduces the topic.'
+    check('the published lesson and question go live in StudyMate', sm_topic_has_content($liveTopic) && $liveTopic['lesson']['intro'] === 'This lesson introduces the topic.'
         && in_array($lp['status'], [200, 302], true));
     // Clean up so the demo topic stays as reviewed content (local test data only).
     db_exec('DELETE FROM cnt_lessons WHERE id = ?', [$les['id']]);
@@ -2147,6 +2151,11 @@ submit('/learn/studymate/roadmap', '/handlers/studymate-roadmap-create', ['subje
 $g56 = db_one("SELECT id, stage FROM sm_roadmaps WHERE learner_id = ? AND level_code = 'elementary' AND subject_code = 'mathematics' AND status = 'active'", [$demoP['id']]);
 check('a roadmap for one class group has only that group’s topics', $g56['stage'] === 'p5-6'
     && (int) db_one('SELECT COUNT(DISTINCT topic_code) AS n FROM sm_roadmap_steps WHERE roadmap_id = ?', [$g56['id']])['n'] === count(array_filter($gm['topics'], fn ($t) => $t['stage'] === 'p5-6')));
+
+$grp = get('/learn/studymate?level=elementary&stage=p1-2')['body'];
+check('each class group lists every Elementary subject with its topics and a gap check', substr_count($grp, 'stage=p1-2">Gap check<') === count(sm_subjects('elementary'))
+    && str_contains($grp, 'Sorting and matching') && str_contains($grp, 'Alphabetical order') && str_contains($grp, 'of 3 mastered'));
+check('the whole-subject view is one tab away', str_contains(get('/learn/studymate?level=elementary&stage=all')['body'], 'Full lessons'));
 
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");

@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "further-mathematics",
   "title": "Further Mathematics",
-  "status": "outline",
+  "status": "full",
   "summary": "Complex numbers, matrices, further calculus, differential equations and further statistics and mechanics (AS and A2).",
   "outcomes": [
     "Work with complex numbers and matrices",
@@ -13,42 +13,510 @@
     "A-Level (Cambridge, Pearson Edexcel)"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "complex-numbers",
       "title": "Complex numbers",
       "summary": "Complex numbers, Argand diagrams, polar form and roots of unity.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Complex numbers extend the reals with i, where i² = −1, and let every polynomial equation have roots.",
+        "sections": [
+          {
+            "heading": "Arithmetic and the Argand diagram",
+            "body": [
+              "z = x + iy; conjugate z* = x − iy; zz* = x² + y². Divide by multiplying top and bottom by the conjugate.",
+              "Modulus |z| = √(x² + y²); argument arg z = θ with −π < θ ≤ π. Polar form z = r(cos θ + i sin θ) = re^{iθ}."
+            ]
+          },
+          {
+            "heading": "Roots and De Moivre",
+            "body": [
+              "Non-real roots of real polynomials come in conjugate pairs.",
+              "De Moivre: [r(cos θ + i sin θ)]ⁿ = rⁿ(cos nθ + i sin nθ). The nth roots of unity are e^{2πik/n}, k = 0, …, n − 1, equally spaced on the unit circle."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find (2 + 3i)/(1 − i).",
+          "steps": [
+            "Multiply top and bottom by 1 + i: (2 + 3i)(1 + i) = 2 + 2i + 3i + 3i² = −1 + 5i.",
+            "Denominator (1 − i)(1 + i) = 2, so the answer is −½ + 5/2 i."
+          ],
+          "answer": "−½ + (5/2)i"
+        },
+        "key_points": [
+          "i² = −1; zz* = |z|².",
+          "Polar form re^{iθ}.",
+          "Real polynomials: conjugate root pairs."
+        ]
+      },
+      "practice": [
+        {
+          "q": "|3 − 4i| =",
+          "options": [
+            "7",
+            "1",
+            "25",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "√(9 + 16).",
+          "explain": "5."
+        },
+        {
+          "q": "i³ =",
+          "options": [
+            "1",
+            "−1",
+            "−i",
+            "i"
+          ],
+          "answer": 2,
+          "hint": "i² × i.",
+          "explain": "−1 × i = −i."
+        },
+        {
+          "q": "If 2 + i is a root of a real quadratic, the other root is…",
+          "options": [
+            "i",
+            "2 − i",
+            "−2 + i",
+            "−2 − i"
+          ],
+          "answer": 1,
+          "hint": "Conjugate pair.",
+          "explain": "2 − i."
+        },
+        {
+          "q": "arg(i) =",
+          "options": [
+            "π/2",
+            "0",
+            "π",
+            "−π/2"
+          ],
+          "answer": 0,
+          "hint": "On the positive imaginary axis.",
+          "explain": "π/2."
+        },
+        {
+          "q": "By De Moivre, (cos θ + i sin θ)³ =",
+          "options": [
+            "3cos θ + 3i sin θ",
+            "cos θ³ + i sin θ³",
+            "cos 3θ − i sin 3θ",
+            "cos 3θ + i sin 3θ"
+          ],
+          "answer": 3,
+          "hint": "Multiply the argument.",
+          "explain": "cos 3θ + i sin 3θ."
+        }
+      ]
     },
     {
       "code": "matrices",
       "title": "Matrices",
       "summary": "Matrix transformations, determinants, inverses and eigen-style problems.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Matrices represent linear transformations and systems of equations.",
+        "sections": [
+          {
+            "heading": "Transformations",
+            "body": [
+              "A 2 × 2 matrix maps (1, 0) and (0, 1) to its columns. Rotation by θ anticlockwise: [cos θ −sin θ; sin θ cos θ]. Reflection in y = x: [0 1; 1 0].",
+              "The determinant gives the area scale factor; a negative determinant means orientation is reversed. Composite transformation BA means A first, then B."
+            ]
+          },
+          {
+            "heading": "Inverses, systems and invariants",
+            "body": [
+              "A⁻¹ exists when det A ≠ 0; (AB)⁻¹ = B⁻¹A⁻¹. Three equations in three unknowns have a unique solution when det ≠ 0; otherwise none or infinitely many (sheaf, prism, inconsistent planes).",
+              "Invariant lines and eigenvalues: Av = λv; solve det(A − λI) = 0."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the eigenvalues of A = [2 1; 1 2].",
+          "steps": [
+            "det(A − λI) = (2 − λ)² − 1 = 0.",
+            "2 − λ = ±1, so λ = 1 or λ = 3."
+          ],
+          "answer": "λ = 1 and λ = 3"
+        },
+        "key_points": [
+          "Columns are the images of the unit vectors.",
+          "det = area scale factor.",
+          "(AB)⁻¹ = B⁻¹A⁻¹."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The matrix for a rotation of 90° anticlockwise is…",
+          "options": [
+            "[0 −1; 1 0]",
+            "[0 1; −1 0]",
+            "[1 0; 0 −1]",
+            "[−1 0; 0 −1]"
+          ],
+          "answer": 0,
+          "hint": "cos 90° = 0, sin 90° = 1.",
+          "explain": "[0 −1; 1 0]."
+        },
+        {
+          "q": "det [3 1; 2 4] =",
+          "options": [
+            "14",
+            "12",
+            "−10",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "ad − bc.",
+          "explain": "12 − 2 = 10."
+        },
+        {
+          "q": "A shape of area 6 is transformed by a matrix with determinant −2. The new area is…",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "−12"
+          ],
+          "answer": 2,
+          "hint": "Use |det|.",
+          "explain": "6 × 2 = 12."
+        },
+        {
+          "q": "(AB)⁻¹ =",
+          "options": [
+            "AB",
+            "B⁻¹A⁻¹",
+            "A⁻¹B⁻¹",
+            "BA"
+          ],
+          "answer": 1,
+          "hint": "Reverse order.",
+          "explain": "B⁻¹A⁻¹."
+        },
+        {
+          "q": "If det A = 0, then A…",
+          "options": [
+            "Has no inverse",
+            "Is the identity",
+            "Has determinant 1",
+            "Is a rotation"
+          ],
+          "answer": 0,
+          "hint": "Singular.",
+          "explain": "No inverse."
+        }
+      ]
     },
     {
       "code": "further-calculus",
       "title": "Further calculus",
       "summary": "Further integration, series, polar coordinates and hyperbolic functions.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Further calculus extends integration and series: volumes of revolution, Maclaurin series, polar curves and hyperbolic functions.",
+        "sections": [
+          {
+            "heading": "Integration and volumes",
+            "body": [
+              "Volume of revolution about the x-axis: V = π∫y² dx. Improper integrals are evaluated as limits.",
+              "Mean value of f on [a, b] = (1/(b − a))∫f(x) dx. Partial fractions and standard integrals with arcsin and arctan, e.g. ∫1/(1 + x²) dx = arctan x + C."
+            ]
+          },
+          {
+            "heading": "Series, polar and hyperbolic",
+            "body": [
+              "Maclaurin series: f(x) = f(0) + f′(0)x + f″(0)x²/2! + … e.g. eˣ = 1 + x + x²/2! + …; sin x = x − x³/3! + …",
+              "Polar area = ½∫r² dθ. Hyperbolic functions: cosh x = (eˣ + e^{−x})/2, sinh x = (eˣ − e^{−x})/2, cosh²x − sinh²x = 1."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the volume when y = √x from x = 0 to 4 is rotated about the x-axis.",
+          "steps": [
+            "V = π∫₀⁴ x dx = π[x²/2]₀⁴.",
+            "V = π × 8 = 8π."
+          ],
+          "answer": "8π cubic units"
+        },
+        "key_points": [
+          "V = π∫y² dx.",
+          "Maclaurin: eˣ = 1 + x + x²/2! + …",
+          "cosh²x − sinh²x = 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The Maclaurin series for cos x begins…",
+          "options": [
+            "1 − x²/2! + x⁴/4!",
+            "x − x³/3!",
+            "1 + x + x²/2!",
+            "1 + x²/2"
+          ],
+          "answer": 0,
+          "hint": "Even function.",
+          "explain": "1 − x²/2! + x⁴/4! − …"
+        },
+        {
+          "q": "∫ 1/(1 + x²) dx =",
+          "options": [
+            "ln(1 + x²) + C",
+            "arcsin x + C",
+            "1/x + C",
+            "arctan x + C"
+          ],
+          "answer": 3,
+          "hint": "Standard result.",
+          "explain": "arctan x + C."
+        },
+        {
+          "q": "cosh 0 =",
+          "options": [
+            "e",
+            "−1",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "(1 + 1)/2.",
+          "explain": "1."
+        },
+        {
+          "q": "The area enclosed by a polar curve uses…",
+          "options": [
+            "∫r² dr",
+            "½∫r² dθ",
+            "∫r dθ",
+            "π∫r² dθ"
+          ],
+          "answer": 1,
+          "hint": "Sector area.",
+          "explain": "½∫r² dθ."
+        },
+        {
+          "q": "The mean value of f(x) = 2x on [0, 4] is…",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "(1/4)∫₀⁴ 2x dx.",
+          "explain": "(1/4)(16) = 4."
+        }
+      ]
     },
     {
       "code": "differential-equations",
       "title": "Differential equations",
       "summary": "First- and second-order differential equations and modelling.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Differential equations model how quantities change; we solve first- and second-order equations and interpret them.",
+        "sections": [
+          {
+            "heading": "First order",
+            "body": [
+              "Separable: dy/dx = f(x)g(y) ⇒ ∫dy/g(y) = ∫f(x) dx.",
+              "Linear: dy/dx + P(x)y = Q(x). Multiply by the integrating factor e^{∫P dx}, then integrate both sides."
+            ]
+          },
+          {
+            "heading": "Second order with constant coefficients",
+            "body": [
+              "ay″ + by′ + cy = 0: auxiliary equation am² + bm + c = 0. Real distinct roots: y = Ae^{m₁x} + Be^{m₂x}; repeated: (A + Bx)e^{mx}; complex p ± qi: e^{px}(A cos qx + B sin qx).",
+              "For ay″ + by′ + cy = f(x), add a particular integral to the complementary function. Simple harmonic motion: x″ = −ω²x gives x = A cos ωt + B sin ωt."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve y″ − 5y′ + 6y = 0.",
+          "steps": [
+            "Auxiliary equation m² − 5m + 6 = 0 gives m = 2, 3.",
+            "So y = Ae^{2x} + Be^{3x}."
+          ],
+          "answer": "y = Ae^{2x} + Be^{3x}"
+        },
+        "key_points": [
+          "Separate variables when possible.",
+          "Integrating factor e^{∫P dx}.",
+          "Auxiliary equation for constant-coefficient second order."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The integrating factor for dy/dx + 2y = x is…",
+          "options": [
+            "2x",
+            "e^{x²}",
+            "e^{2x}",
+            "e^{x}"
+          ],
+          "answer": 2,
+          "hint": "e^{∫2 dx}.",
+          "explain": "e^{2x}."
+        },
+        {
+          "q": "The general solution of y″ + 9y = 0 is…",
+          "options": [
+            "A cos 9x + B sin 9x",
+            "A cos 3x + B sin 3x",
+            "Ae^{3x} + Be^{−3x}",
+            "(A + Bx)e^{3x}"
+          ],
+          "answer": 1,
+          "hint": "m = ±3i.",
+          "explain": "A cos 3x + B sin 3x."
+        },
+        {
+          "q": "A repeated root m = −1 gives…",
+          "options": [
+            "(A + Bx)e^{−x}",
+            "Ae^{−x}",
+            "Ae^{x} + Be^{−x}",
+            "A cos x"
+          ],
+          "answer": 0,
+          "hint": "Repeated root rule.",
+          "explain": "(A + Bx)e^{−x}."
+        },
+        {
+          "q": "dy/dx = ky models…",
+          "options": [
+            "Simple harmonic motion",
+            "Constant speed",
+            "A circle",
+            "Exponential growth or decay"
+          ],
+          "answer": 3,
+          "hint": "Rate ∝ amount.",
+          "explain": "y = Ae^{kx}."
+        },
+        {
+          "q": "x″ = −16x describes SHM with ω =",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "ω² = 16.",
+          "explain": "ω = 4."
+        }
+      ]
     },
     {
       "code": "further-statistics-and-mechanics",
       "title": "Further statistics and mechanics",
       "summary": "Further probability distributions, hypothesis tests, momentum and circular motion.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Further statistics and mechanics add new distributions and tests, momentum and impulse, and circular motion.",
+        "sections": [
+          {
+            "heading": "Further statistics",
+            "body": [
+              "Poisson Po(λ) for random events at a constant rate: P(X = r) = e^{−λ}λʳ/r!, mean = variance = λ.",
+              "χ² goodness-of-fit and contingency tests compare observed and expected frequencies: χ² = Σ(O − E)²/E, with degrees of freedom from the table."
+            ]
+          },
+          {
+            "heading": "Further mechanics",
+            "body": [
+              "Momentum p = mv; impulse = change in momentum = Ft. In collisions momentum is conserved; Newton’s law of restitution: speed of separation = e × speed of approach (0 ≤ e ≤ 1).",
+              "Circular motion: a = v²/r = rω² towards the centre; work–energy principle and power P = Fv."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 2 kg ball at 6 m s⁻¹ hits a 4 kg ball at rest; they stick together. Find their common speed.",
+          "steps": [
+            "Momentum before = 2 × 6 = 12 kg m s⁻¹.",
+            "12 = 6v, so v = 2 m s⁻¹."
+          ],
+          "answer": "2 m s⁻¹"
+        },
+        "key_points": [
+          "Poisson: mean = variance = λ.",
+          "χ² = Σ(O − E)²/E.",
+          "Momentum conserved; a = v²/r in circular motion."
+        ]
+      },
+      "practice": [
+        {
+          "q": "For X ~ Po(3), the variance is…",
+          "options": [
+            "3",
+            "9",
+            "√3",
+            "1/3"
+          ],
+          "answer": 0,
+          "hint": "Mean = variance.",
+          "explain": "3."
+        },
+        {
+          "q": "An impulse of 12 N s acts on a 3 kg body at rest. Its speed becomes…",
+          "options": [
+            "36 m s⁻¹",
+            "9 m s⁻¹",
+            "0.25 m s⁻¹",
+            "4 m s⁻¹"
+          ],
+          "answer": 3,
+          "hint": "Impulse = mv.",
+          "explain": "12/3 = 4."
+        },
+        {
+          "q": "A car moves at 10 m s⁻¹ round a circle of radius 50 m. Its acceleration towards the centre is…",
+          "options": [
+            "5 m s⁻²",
+            "0.2 m s⁻²",
+            "2 m s⁻²",
+            "500 m s⁻²"
+          ],
+          "answer": 2,
+          "hint": "v²/r.",
+          "explain": "100/50 = 2."
+        },
+        {
+          "q": "A perfectly elastic collision has e =",
+          "options": [
+            "−1",
+            "1",
+            "0",
+            "0.5"
+          ],
+          "answer": 1,
+          "hint": "No energy lost.",
+          "explain": "e = 1."
+        },
+        {
+          "q": "A χ² test compares…",
+          "options": [
+            "Observed and expected frequencies",
+            "Two means only",
+            "Momenta",
+            "Matrices"
+          ],
+          "answer": 0,
+          "hint": "Goodness of fit.",
+          "explain": "O against E."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

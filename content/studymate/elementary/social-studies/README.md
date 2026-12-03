@@ -10,16 +10,19 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 
 1. Family and community
 2. Safety at home and school
+3. Our school and neighbourhood
 
 **Primary 3–4 (ages 8–9)**
 
-3. Culture and festivals
-4. Transport and communication
+4. Culture and festivals
+5. Transport and communication
+6. Occupations and work
 
 **Primary 5–6 (ages 10–11)**
 
-5. Nigeria: states and symbols
-6. Rights and responsibilities
+7. Nigeria: states and symbols
+8. Rights and responsibilities
+9. Government and leadership
 
 ## Per topic
 

@@ -19,28 +19,28 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 30 | 0 | 8 | 0 | 211 of 258 topics (82%) | `████████░░` |
+| **StudyMate** (subjects) | 38 | 38 | 0 | 0 | 0 | 269 of 269 topics (100%) | `██████████` |
 | **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **1055** StudyMate practice · **513** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **1345** StudyMate practice · **513** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
-### Elementary — 7 subjects, 56 of 56 topics complete
+### Elementary — 7 subjects, 67 of 67 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
 | **Mathematics** | ✅ Complete | 12 | 12 | 0 | 60 | `██████████` 100% |
 | **English Language** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
 | **Basic Science and Technology** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Verbal Reasoning** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
-| **Cultural and Creative Arts** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Quantitative Reasoning** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Verbal Reasoning** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
 
 <details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 12 topics</summary>
 
@@ -100,62 +100,73 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 7 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Rhyming words and word families | 15 min | ✅ | 5 | ✅ Complete |
-| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 6 topics</summary>
+<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 9 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
 | 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Modelling with clay | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Pattern and print making | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Design and textiles | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 6 topics</summary>
+<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 9 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Counting and comparing groups | 15 min | ✅ | 5 | ✅ Complete |
 | 2 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Sorting and matching | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Measures and money reasoning | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Number machines and codes | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 6 topics</summary>
+<details><summary><b>Social Studies</b> (Elementary) — ✅ Complete · 9 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Family and community | 20 min | ✅ | 5 | ✅ Complete |
 | 2 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Our school and neighbourhood | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Occupations and work | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Government and leadership | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 9 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Rhyming words and word families | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Alphabetical order | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Hidden words | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -556,135 +567,135 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 </details>
 
-### A-Level — 8 subjects, 0 of 47 topics complete
+### A-Level — 8 subjects, 47 of 47 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
-| **Biology** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Chemistry** | 📝 Described | 5 | 0 | 5 | — | `░░░░░░░░░░` 0% |
-| **Computer Science** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Economics** | 📝 Described | 5 | 0 | 5 | — | `░░░░░░░░░░` 0% |
-| **English Literature** | 📝 Described | 6 | 0 | 6 | — | `░░░░░░░░░░` 0% |
-| **Further Mathematics** | 📝 Described | 5 | 0 | 5 | — | `░░░░░░░░░░` 0% |
-| **Mathematics** | 📝 Described | 5 | 0 | 5 | — | `░░░░░░░░░░` 0% |
-| **Physics** | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
+| **Biology** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Physics** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **English Literature** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Chemistry** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
+| **Economics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
+| **Further Mathematics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
 
-<details><summary><b>Biology</b> (A-Level) — 📝 Described · 7 topics</summary>
+<details><summary><b>Biology</b> (A-Level) — ✅ Complete · 7 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Biological molecules | 40 min | — | — | 📝 Described |
-| 2 | Cells | 40 min | — | — | 📝 Described |
-| 3 | Exchange and transport | 40 min | — | — | 📝 Described |
-| 4 | Genetics and evolution | 40 min | — | — | 📝 Described |
-| 5 | Energy transfers | 40 min | — | — | 📝 Described |
-| 6 | Ecology | 40 min | — | — | 📝 Described |
-| 7 | Practical skills | 40 min | — | — | 📝 Described |
+| 1 | Biological molecules | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Cells | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Exchange and transport | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Genetics and evolution | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Energy transfers | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Ecology | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Chemistry</b> (A-Level) — 📝 Described · 5 topics</summary>
+<details><summary><b>Computer Science</b> (A-Level) — ✅ Complete · 7 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Physical chemistry | 40 min | — | — | 📝 Described |
-| 2 | Inorganic chemistry | 40 min | — | — | 📝 Described |
-| 3 | Organic chemistry | 40 min | — | — | 📝 Described |
-| 4 | Analysis and spectroscopy | 40 min | — | — | 📝 Described |
-| 5 | Practical skills | 40 min | — | — | 📝 Described |
+| 1 | Programming | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Data structures and algorithms | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Computer systems | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Networks | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Databases | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Theory of computation | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Project | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Computer Science</b> (A-Level) — 📝 Described · 7 topics</summary>
+<details><summary><b>Physics</b> (A-Level) — ✅ Complete · 7 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Programming | 40 min | — | — | 📝 Described |
-| 2 | Data structures and algorithms | 40 min | — | — | 📝 Described |
-| 3 | Computer systems | 40 min | — | — | 📝 Described |
-| 4 | Networks | 40 min | — | — | 📝 Described |
-| 5 | Databases | 40 min | — | — | 📝 Described |
-| 6 | Theory of computation | 40 min | — | — | 📝 Described |
-| 7 | Project | 40 min | — | — | 📝 Described |
+| 1 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Materials | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Waves | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Electricity | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Fields | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Nuclear and particle physics | 40 min | ✅ | 5 | ✅ Complete |
+| 7 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Economics</b> (A-Level) — 📝 Described · 5 topics</summary>
+<details><summary><b>English Literature</b> (A-Level) — ✅ Complete · 6 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Microeconomics | 40 min | — | — | 📝 Described |
-| 2 | Market failure | 40 min | — | — | 📝 Described |
-| 3 | Macroeconomics | 40 min | — | — | 📝 Described |
-| 4 | International economics | 40 min | — | — | 📝 Described |
-| 5 | Development economics | 40 min | — | — | 📝 Described |
+| 1 | Drama | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Poetry | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Prose | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Unseen texts | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Literary criticism | 40 min | ✅ | 5 | ✅ Complete |
+| 6 | Coursework | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>English Literature</b> (A-Level) — 📝 Described · 6 topics</summary>
+<details><summary><b>Chemistry</b> (A-Level) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Drama | 40 min | — | — | 📝 Described |
-| 2 | Poetry | 40 min | — | — | 📝 Described |
-| 3 | Prose | 40 min | — | — | 📝 Described |
-| 4 | Unseen texts | 40 min | — | — | 📝 Described |
-| 5 | Literary criticism | 40 min | — | — | 📝 Described |
-| 6 | Coursework | 40 min | — | — | 📝 Described |
+| 1 | Physical chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Inorganic chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Organic chemistry | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Analysis and spectroscopy | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Practical skills | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Further Mathematics</b> (A-Level) — 📝 Described · 5 topics</summary>
+<details><summary><b>Economics</b> (A-Level) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Complex numbers | 40 min | — | — | 📝 Described |
-| 2 | Matrices | 40 min | — | — | 📝 Described |
-| 3 | Further calculus | 40 min | — | — | 📝 Described |
-| 4 | Differential equations | 40 min | — | — | 📝 Described |
-| 5 | Further statistics and mechanics | 40 min | — | — | 📝 Described |
+| 1 | Microeconomics | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Market failure | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Macroeconomics | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | International economics | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Development economics | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Mathematics</b> (A-Level) — 📝 Described · 5 topics</summary>
+<details><summary><b>Further Mathematics</b> (A-Level) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Pure: algebra and functions | 40 min | — | — | 📝 Described |
-| 2 | Pure: calculus | 40 min | — | — | 📝 Described |
-| 3 | Pure: trigonometry and series | 40 min | — | — | 📝 Described |
-| 4 | Statistics | 40 min | — | — | 📝 Described |
-| 5 | Mechanics | 40 min | — | — | 📝 Described |
+| 1 | Complex numbers | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Matrices | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Further calculus | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Differential equations | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Further statistics and mechanics | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Physics</b> (A-Level) — 📝 Described · 7 topics</summary>
+<details><summary><b>Mathematics</b> (A-Level) — ✅ Complete · 5 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Mechanics | 40 min | — | — | 📝 Described |
-| 2 | Materials | 40 min | — | — | 📝 Described |
-| 3 | Waves | 40 min | — | — | 📝 Described |
-| 4 | Electricity | 40 min | — | — | 📝 Described |
-| 5 | Fields | 40 min | — | — | 📝 Described |
-| 6 | Nuclear and particle physics | 40 min | — | — | 📝 Described |
-| 7 | Practical skills | 40 min | — | — | 📝 Described |
+| 1 | Pure: algebra and functions | 40 min | ✅ | 5 | ✅ Complete |
+| 2 | Pure: calculus | 40 min | ✅ | 5 | ✅ Complete |
+| 3 | Pure: trigonometry and series | 40 min | ✅ | 5 | ✅ Complete |
+| 4 | Statistics | 40 min | ✅ | 5 | ✅ Complete |
+| 5 | Mechanics | 40 min | ✅ | 5 | ✅ Complete |
 
-_Coming later:_ Lessons with worked examples and read-aloud · Practice: 40+ items per topic with hints and worked solutions · Labs and simulations where useful · End-of-topic quiz (8–10 items)
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 

@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "physics",
   "title": "Physics",
-  "status": "outline",
+  "status": "full",
   "summary": "Mechanics, materials, waves, electricity, fields and nuclear and particle physics, with practical skills (AS and A2).",
   "outcomes": [
     "Solve mechanics, materials and wave problems",
@@ -15,54 +15,710 @@
     "IJMB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "mechanics",
       "title": "Mechanics",
       "summary": "Kinematics, dynamics, momentum, energy and circular motion.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "A-Level mechanics treats motion with vectors, forces, momentum, work, energy and power.",
+        "sections": [
+          {
+            "heading": "Motion and forces",
+            "body": [
+              "Scalars have size only; vectors have size and direction. Resolve a force F at angle θ into F cos θ and F sin θ.",
+              "Equations of motion for uniform acceleration (suvat). Newton’s laws: inertia, F = Δp/Δt = ma, and equal and opposite forces on different bodies. Terminal velocity is reached when drag equals weight."
+            ]
+          },
+          {
+            "heading": "Momentum, energy and power",
+            "body": [
+              "Momentum p = mv is conserved in a closed system. Impulse = FΔt = Δp (area under a force–time graph).",
+              "Work done W = Fs cos θ; kinetic energy ½mv²; gravitational potential energy mgΔh; power P = W/t = Fv; efficiency = useful output/total input."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A 1200 kg car travels at 15 m s⁻¹. What braking force stops it in 45 m?",
+          "steps": [
+            "Kinetic energy = ½ × 1200 × 15² = 135 000 J.",
+            "Work done by brakes = F × 45 = 135 000, so F = 3000 N."
+          ],
+          "answer": "3000 N"
+        },
+        "key_points": [
+          "Resolve vectors into components.",
+          "F = Δp/Δt; momentum is conserved.",
+          "P = Fv; W = Fs cos θ."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 2 kg object moving at 3 m s⁻¹ has momentum…",
+          "options": [
+            "18 kg m s⁻¹",
+            "6 kg m s⁻¹",
+            "9 kg m s⁻¹",
+            "1.5 kg m s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "p = mv.",
+          "explain": "6."
+        },
+        {
+          "q": "The area under a force–time graph equals…",
+          "options": [
+            "Impulse (change in momentum)",
+            "Work done",
+            "Power",
+            "Acceleration"
+          ],
+          "answer": 0,
+          "hint": "FΔt.",
+          "explain": "Impulse."
+        },
+        {
+          "q": "A motor lifts 50 kg through 4 m in 5 s (g = 9.8). Its power output is…",
+          "options": [
+            "1960 W",
+            "40 W",
+            "980 W",
+            "392 W"
+          ],
+          "answer": 3,
+          "hint": "mgh/t.",
+          "explain": "50 × 9.8 × 4/5 = 392 W."
+        },
+        {
+          "q": "An object at terminal velocity has…",
+          "options": [
+            "No drag",
+            "Zero weight",
+            "Zero resultant force",
+            "Maximum acceleration"
+          ],
+          "answer": 2,
+          "hint": "Drag = weight.",
+          "explain": "Resultant zero."
+        },
+        {
+          "q": "Newton’s third law pairs act on…",
+          "options": [
+            "Only in a vacuum",
+            "Different bodies",
+            "The same body",
+            "Only moving bodies"
+          ],
+          "answer": 1,
+          "hint": "A pushes B, B pushes A.",
+          "explain": "Different bodies."
+        }
+      ]
     },
     {
       "code": "materials",
       "title": "Materials",
       "summary": "Stress, strain, the Young modulus and material properties.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Materials physics describes how solids and fluids respond to forces: density, Hooke’s law, stress, strain and the Young modulus.",
+        "sections": [
+          {
+            "heading": "Springs and stretching",
+            "body": [
+              "Density ρ = m/V. Hooke’s law: F = kΔL up to the limit of proportionality. Elastic strain energy = ½FΔL = ½kΔL² (area under F–ΔL graph).",
+              "Elastic deformation is reversed when the load is removed; plastic deformation is permanent. Springs in series: 1/k = 1/k₁ + 1/k₂; in parallel: k = k₁ + k₂."
+            ]
+          },
+          {
+            "heading": "Stress, strain and the Young modulus",
+            "body": [
+              "Tensile stress = F/A (Pa); tensile strain = ΔL/L (no units). Young modulus E = stress/strain.",
+              "Stress–strain graphs show elastic limit, yield point and ultimate tensile stress. Brittle materials (glass) break without plastic deformation; ductile ones (copper) can be drawn into wires."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A wire 2.0 m long with cross-section 1.0 × 10⁻⁶ m² stretches 1.0 mm under 100 N. Find E.",
+          "steps": [
+            "Stress = 100/1.0 × 10⁻⁶ = 1.0 × 10⁸ Pa; strain = 0.001/2.0 = 5 × 10⁻⁴.",
+            "E = 1.0 × 10⁸/5 × 10⁻⁴ = 2.0 × 10¹¹ Pa."
+          ],
+          "answer": "2.0 × 10¹¹ Pa"
+        },
+        "key_points": [
+          "F = kΔL within the limit of proportionality.",
+          "Stress = F/A, strain = ΔL/L.",
+          "E = stress/strain."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A spring of k = 200 N m⁻¹ stretched 0.05 m stores…",
+          "options": [
+            "5 J",
+            "0.25 J",
+            "10 J",
+            "0.5 J"
+          ],
+          "answer": 1,
+          "hint": "½kx².",
+          "explain": "½ × 200 × 0.0025 = 0.25 J."
+        },
+        {
+          "q": "The unit of strain is…",
+          "options": [
+            "None — it is a ratio",
+            "Pa",
+            "N",
+            "m"
+          ],
+          "answer": 0,
+          "hint": "ΔL/L.",
+          "explain": "Dimensionless."
+        },
+        {
+          "q": "Two identical springs (k each) in parallel have stiffness…",
+          "options": [
+            "k/2",
+            "k",
+            "k²",
+            "2k"
+          ],
+          "answer": 3,
+          "hint": "Add in parallel.",
+          "explain": "2k."
+        },
+        {
+          "q": "A material that breaks with little plastic deformation is…",
+          "options": [
+            "Elastic",
+            "Malleable",
+            "Brittle",
+            "Ductile"
+          ],
+          "answer": 2,
+          "hint": "Like glass.",
+          "explain": "Brittle."
+        },
+        {
+          "q": "A block of mass 600 kg and volume 0.2 m³ has density…",
+          "options": [
+            "600 kg m⁻³",
+            "3000 kg m⁻³",
+            "120 kg m⁻³",
+            "0.0003 kg m⁻³"
+          ],
+          "answer": 1,
+          "hint": "m/V.",
+          "explain": "3000."
+        }
+      ]
     },
     {
       "code": "waves",
       "title": "Waves",
       "summary": "Progressive and stationary waves, interference, diffraction and optics.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Waves transfer energy without transferring matter; A-Level adds superposition, interference, diffraction and refraction.",
+        "sections": [
+          {
+            "heading": "Wave properties",
+            "body": [
+              "v = fλ. Transverse waves (light) oscillate perpendicular to travel and can be polarised; longitudinal waves (sound) oscillate parallel.",
+              "Phase difference is measured in radians; points in phase are a whole wavelength apart. Stationary waves form from two waves travelling opposite ways; nodes are λ/2 apart."
+            ]
+          },
+          {
+            "heading": "Interference, diffraction and refraction",
+            "body": [
+              "Young’s double slit: fringe spacing w = λD/s. Diffraction grating: d sin θ = nλ. Coherent sources have constant phase difference.",
+              "Refractive index n = c/v; Snell’s law n₁ sin θ₁ = n₂ sin θ₂. Total internal reflection when θ > critical angle, sin C = n₂/n₁ — used in optical fibres."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Light of 600 nm passes a grating with 300 lines per mm. Find the angle of the first order.",
+          "steps": [
+            "d = 1/300 000 m = 3.33 × 10⁻⁶ m.",
+            "sin θ = λ/d = 600 × 10⁻⁹/3.33 × 10⁻⁶ = 0.18, θ ≈ 10.4°."
+          ],
+          "answer": "About 10.4°"
+        },
+        "key_points": [
+          "v = fλ.",
+          "Fringe spacing w = λD/s; grating d sin θ = nλ.",
+          "sin C = n₂/n₁ for total internal reflection."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A wave of frequency 50 Hz and wavelength 4 m has speed…",
+          "options": [
+            "0.08 m s⁻¹",
+            "200 m s⁻¹",
+            "12.5 m s⁻¹",
+            "54 m s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "v = fλ.",
+          "explain": "200."
+        },
+        {
+          "q": "Only transverse waves can be…",
+          "options": [
+            "Polarised",
+            "Reflected",
+            "Diffracted",
+            "Refracted"
+          ],
+          "answer": 0,
+          "hint": "Oscillation direction.",
+          "explain": "Polarised."
+        },
+        {
+          "q": "Adjacent nodes on a stationary wave are separated by…",
+          "options": [
+            "λ",
+            "λ/4",
+            "2λ",
+            "λ/2"
+          ],
+          "answer": 3,
+          "hint": "Node to node.",
+          "explain": "λ/2."
+        },
+        {
+          "q": "Glass has n = 1.5. Light travels in it at…",
+          "options": [
+            "3 × 10⁸ m s⁻¹",
+            "1.5 × 10⁸ m s⁻¹",
+            "2 × 10⁸ m s⁻¹",
+            "4.5 × 10⁸ m s⁻¹"
+          ],
+          "answer": 2,
+          "hint": "v = c/n.",
+          "explain": "3 × 10⁸/1.5."
+        },
+        {
+          "q": "Increasing the slit separation s in Young’s experiment makes the fringes…",
+          "options": [
+            "Disappear",
+            "Closer together",
+            "Further apart",
+            "Brighter only"
+          ],
+          "answer": 1,
+          "hint": "w = λD/s.",
+          "explain": "Smaller w."
+        }
+      ]
     },
     {
       "code": "electricity",
       "title": "Electricity",
       "summary": "Circuits, resistivity, internal resistance and capacitors.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Electricity at A-Level covers current, potential difference, resistance, resistivity, circuits and internal resistance.",
+        "sections": [
+          {
+            "heading": "Current and resistance",
+            "body": [
+              "Current I = ΔQ/Δt; potential difference V = W/Q; resistance R = V/I. Ohmic conductors have constant R at constant temperature.",
+              "Resistivity ρ = RA/L. Thermistors (NTC) fall in resistance as temperature rises; LDRs fall as light increases. Superconductors have zero resistance below a critical temperature."
+            ]
+          },
+          {
+            "heading": "Circuits",
+            "body": [
+              "Series: R = R₁ + R₂; parallel: 1/R = 1/R₁ + 1/R₂. Kirchhoff: current is conserved at a junction; sum of e.m.f.s = sum of p.d.s round a loop.",
+              "Power P = VI = I²R = V²/R. E.m.f. ε = I(R + r); terminal p.d. V = ε − Ir. Potential dividers: V_out = V_in × R₂/(R₁ + R₂)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A cell of e.m.f. 6.0 V and internal resistance 0.5 Ω drives current through a 2.5 Ω resistor. Find I and the terminal p.d.",
+          "steps": [
+            "I = ε/(R + r) = 6.0/3.0 = 2.0 A.",
+            "V = ε − Ir = 6.0 − 1.0 = 5.0 V."
+          ],
+          "answer": "I = 2.0 A, V = 5.0 V"
+        },
+        "key_points": [
+          "R = V/I; ρ = RA/L.",
+          "Kirchhoff’s laws conserve charge and energy.",
+          "ε = I(R + r)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "6 Ω and 3 Ω in parallel give…",
+          "options": [
+            "9 Ω",
+            "18 Ω",
+            "0.5 Ω",
+            "2 Ω"
+          ],
+          "answer": 3,
+          "hint": "Product over sum.",
+          "explain": "18/9 = 2 Ω."
+        },
+        {
+          "q": "A charge of 30 C flows in 10 s. The current is…",
+          "options": [
+            "0.33 A",
+            "40 A",
+            "3 A",
+            "300 A"
+          ],
+          "answer": 2,
+          "hint": "I = Q/t.",
+          "explain": "3 A."
+        },
+        {
+          "q": "A 12 V supply across 4 Ω dissipates…",
+          "options": [
+            "16 W",
+            "36 W",
+            "48 W",
+            "3 W"
+          ],
+          "answer": 1,
+          "hint": "V²/R.",
+          "explain": "144/4 = 36 W."
+        },
+        {
+          "q": "As temperature rises, an NTC thermistor’s resistance…",
+          "options": [
+            "Falls",
+            "Rises",
+            "Stays the same",
+            "Becomes zero"
+          ],
+          "answer": 0,
+          "hint": "Negative temperature coefficient.",
+          "explain": "Falls."
+        },
+        {
+          "q": "A potential divider has R₁ = 2 kΩ, R₂ = 3 kΩ and V_in = 10 V. V_out across R₂ is…",
+          "options": [
+            "4 V",
+            "5 V",
+            "10 V",
+            "6 V"
+          ],
+          "answer": 3,
+          "hint": "R₂/(R₁ + R₂).",
+          "explain": "10 × 3/5 = 6 V."
+        }
+      ]
     },
     {
       "code": "fields",
       "title": "Fields",
       "summary": "Gravitational, electric and magnetic fields and electromagnetic induction.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Fields explain action at a distance: gravitational, electric and magnetic fields, plus capacitors and electromagnetic induction.",
+        "sections": [
+          {
+            "heading": "Gravitational and electric fields",
+            "body": [
+              "Newton’s law of gravitation F = Gm₁m₂/r²; field strength g = GM/r². Orbits: GMm/r² = mv²/r; geostationary satellites have a 24-hour period.",
+              "Coulomb’s law F = Q₁Q₂/(4πε₀r²); uniform field E = V/d. Capacitance C = Q/V; energy stored ½QV; discharge Q = Q₀e^{−t/RC} with time constant RC."
+            ]
+          },
+          {
+            "heading": "Magnetic fields and induction",
+            "body": [
+              "Force on a wire F = BIL; on a charge F = BQv (moves in a circle, r = mv/BQ).",
+              "Faraday: induced e.m.f. = rate of change of flux linkage, ε = −NΔΦ/Δt. Lenz: the induced current opposes the change. Transformers: Vs/Vp = Ns/Np."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A capacitor of 100 μF discharges through 20 kΩ. Find the time constant.",
+          "steps": [
+            "τ = RC = 20 000 × 100 × 10⁻⁶.",
+            "τ = 2.0 s."
+          ],
+          "answer": "2.0 s"
+        },
+        "key_points": [
+          "Both gravity and Coulomb forces follow inverse-square laws.",
+          "Capacitor discharge is exponential with τ = RC.",
+          "ε = −NΔΦ/Δt; Lenz opposes the change."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If the distance between two masses doubles, the gravitational force becomes…",
+          "options": [
+            "Double",
+            "Four times",
+            "A quarter",
+            "Half"
+          ],
+          "answer": 2,
+          "hint": "Inverse square.",
+          "explain": "1/4."
+        },
+        {
+          "q": "A wire 0.2 m long carries 5 A in a 0.4 T field at right angles. The force is…",
+          "options": [
+            "0.04 N",
+            "0.4 N",
+            "4 N",
+            "10 N"
+          ],
+          "answer": 1,
+          "hint": "F = BIL.",
+          "explain": "0.4 × 5 × 0.2."
+        },
+        {
+          "q": "A transformer has 100 primary and 500 secondary turns with 20 V in. V out is…",
+          "options": [
+            "100 V",
+            "4 V",
+            "20 V",
+            "500 V"
+          ],
+          "answer": 0,
+          "hint": "Turns ratio.",
+          "explain": "20 × 5 = 100 V."
+        },
+        {
+          "q": "The direction of the induced current opposes the change that caused it. This is…",
+          "options": [
+            "Ohm’s law",
+            "Coulomb’s law",
+            "Hooke’s law",
+            "Lenz’s law"
+          ],
+          "answer": 3,
+          "hint": "Energy conservation.",
+          "explain": "Lenz."
+        },
+        {
+          "q": "A 50 μF capacitor at 10 V stores…",
+          "options": [
+            "5 mJ",
+            "250 mJ",
+            "2.5 mJ",
+            "0.5 mJ"
+          ],
+          "answer": 2,
+          "hint": "½CV².",
+          "explain": "½ × 50 × 10⁻⁶ × 100 = 2.5 mJ."
+        }
+      ]
     },
     {
       "code": "nuclear-and-particle-physics",
       "title": "Nuclear and particle physics",
       "summary": "Radioactivity, nuclear energy, particles and fundamental forces.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "This topic explores the atom’s nucleus, radioactivity, nuclear energy and the particles that make up matter.",
+        "sections": [
+          {
+            "heading": "Radioactivity and nuclear energy",
+            "body": [
+              "Alpha (helium nucleus, stopped by paper), beta-minus (electron, stopped by aluminium), gamma (EM wave, reduced by lead). Activity A = λN; N = N₀e^{−λt}; half-life t½ = ln 2/λ.",
+              "Mass defect: binding energy E = Δmc². Fission splits heavy nuclei; fusion joins light nuclei; both release energy because binding energy per nucleon increases towards iron-56."
+            ]
+          },
+          {
+            "heading": "Particles and quantum phenomena",
+            "body": [
+              "Hadrons (baryons: three quarks, e.g. proton uud; mesons: quark–antiquark) and leptons (electron, neutrino). Conservation of charge, baryon number and lepton number.",
+              "Photoelectric effect: hf = φ + E_k(max), evidence that light comes in photons. De Broglie wavelength λ = h/mv shows particles behave as waves (electron diffraction)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A sample has a half-life of 5 days. What fraction remains after 20 days?",
+          "steps": [
+            "20 days = 4 half-lives.",
+            "Fraction = (½)⁴ = 1/16."
+          ],
+          "answer": "1/16"
+        },
+        "key_points": [
+          "A = λN; t½ = ln 2/λ.",
+          "E = Δmc² for binding energy.",
+          "hf = φ + E_k(max)."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A proton’s quark content is…",
+          "options": [
+            "uud",
+            "udd",
+            "uuu",
+            "ud̄"
+          ],
+          "answer": 0,
+          "hint": "Charge +1.",
+          "explain": "⅔ + ⅔ − ⅓ = +1."
+        },
+        {
+          "q": "Which radiation is most ionising?",
+          "options": [
+            "Beta",
+            "Gamma",
+            "Radio waves",
+            "Alpha"
+          ],
+          "answer": 3,
+          "hint": "Large charge and mass.",
+          "explain": "Alpha."
+        },
+        {
+          "q": "If the frequency of light is below the threshold frequency, electrons…",
+          "options": [
+            "Gain more energy",
+            "Are always emitted",
+            "Are not emitted",
+            "Are emitted slowly"
+          ],
+          "answer": 2,
+          "hint": "Photon energy too small.",
+          "explain": "No emission."
+        },
+        {
+          "q": "A nucleus with decay constant 0.01 s⁻¹ has half-life about…",
+          "options": [
+            "6.9 s",
+            "69 s",
+            "100 s",
+            "0.01 s"
+          ],
+          "answer": 1,
+          "hint": "ln 2/λ.",
+          "explain": "0.693/0.01 ≈ 69 s."
+        },
+        {
+          "q": "Fusion releases energy because the product nuclei have…",
+          "options": [
+            "Higher binding energy per nucleon",
+            "More mass",
+            "Fewer protons in total",
+            "No neutrons"
+          ],
+          "answer": 0,
+          "hint": "Binding energy curve.",
+          "explain": "Higher BE per nucleon."
+        }
+      ]
     },
     {
       "code": "practical-skills",
       "title": "Practical skills",
       "summary": "Required practicals, uncertainties and graph analysis.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "A-Level physics practicals develop planning, measuring, uncertainty analysis and graph skills that are tested in written papers too.",
+        "sections": [
+          {
+            "heading": "Measurement and uncertainty",
+            "body": [
+              "Choose instruments with suitable resolution: micrometer (0.01 mm), vernier calipers (0.1 mm), metre rule (1 mm). Repeat readings and find the mean.",
+              "Absolute uncertainty ≈ half the range of repeats. Percentage uncertainties add when quantities are multiplied or divided; for a power, multiply by the power. Systematic errors (zero error) shift all readings; random errors scatter them."
+            ]
+          },
+          {
+            "heading": "Graphs and analysis",
+            "body": [
+              "Plot so the relationship is linear: e.g. T² against L for a pendulum (T² = 4π²L/g, gradient 4π²/g).",
+              "Use error bars and lines of best and worst fit to find the uncertainty in a gradient. Required practicals include g by free fall, Young modulus, resistivity, internal resistance and stationary waves on a string."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A length is 50.0 ± 0.5 cm and a time 2.00 ± 0.04 s. Find the percentage uncertainty in L/t².",
+          "steps": [
+            "%U(L) = 1%; %U(t) = 2%, so %U(t²) = 4%.",
+            "Total = 1% + 4% = 5%."
+          ],
+          "answer": "5%"
+        },
+        "key_points": [
+          "Percentage uncertainties add for × and ÷.",
+          "Multiply by the power for powers.",
+          "Linearise relationships before plotting."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The best instrument to measure a wire diameter is a…",
+          "options": [
+            "Micrometer screw gauge",
+            "Metre rule",
+            "Measuring tape",
+            "Protractor"
+          ],
+          "answer": 0,
+          "hint": "Resolution 0.01 mm.",
+          "explain": "Micrometer."
+        },
+        {
+          "q": "A zero error on a balance is a…",
+          "options": [
+            "Random error",
+            "Parallax error only",
+            "Uncertainty of zero",
+            "Systematic error"
+          ],
+          "answer": 3,
+          "hint": "Shifts every reading.",
+          "explain": "Systematic."
+        },
+        {
+          "q": "If r has a 2% uncertainty, the uncertainty in r³ is…",
+          "options": [
+            "8%",
+            "1.5%",
+            "6%",
+            "2%"
+          ],
+          "answer": 2,
+          "hint": "Multiply by the power.",
+          "explain": "3 × 2%."
+        },
+        {
+          "q": "For a pendulum, a straight line through the origin comes from plotting…",
+          "options": [
+            "L against g",
+            "T² against L",
+            "T against L²",
+            "T against 1/L"
+          ],
+          "answer": 1,
+          "hint": "T² = 4π²L/g.",
+          "explain": "T² vs L."
+        },
+        {
+          "q": "Readings 2.10, 2.14, 2.12 s have absolute uncertainty about…",
+          "options": [
+            "0.02 s",
+            "0.04 s",
+            "0.12 s",
+            "0.01 s"
+          ],
+          "answer": 0,
+          "hint": "Half the range.",
+          "explain": "0.04/2 = 0.02 s."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

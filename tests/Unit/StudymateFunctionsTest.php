@@ -112,7 +112,8 @@ final class StudymateFunctionsTest extends TestCase
         foreach ($items as $it) {
             $this->assertSame($it['topic']['practice'][$it['item_index']], $it['q']);
         }
-        $this->assertSame([], sm_diagnostic_items(sm_subject('a-level', 'physics') ?? ['topics' => []]), 'no lessons, no placement test');
+        $outline = ['level' => 'a-level', 'topics' => [['code' => 'x', 'title' => 'X', 'summary' => 'Outline only']]];
+        $this->assertSame([], sm_diagnostic_items($outline), 'no lessons, no placement test');
     }
 
     public function test_roadmap_step_state_follows_progress(): void
@@ -141,7 +142,7 @@ final class StudymateFunctionsTest extends TestCase
             $groups = array_keys(sm_topics_by_stage($s));
             $this->assertSame(['p1-2', 'p3-4', 'p5-6'], $groups, "$code covers every class group, youngest first");
             foreach (sm_topics_by_stage($s) as $group) {
-                $this->assertGreaterThanOrEqual(2, count($group), "$code has at least 2 topics per class group");
+                $this->assertGreaterThanOrEqual(3, count($group), "$code has at least 3 topics per class group");
             }
         }
         $s = sm_subject_raw('elementary', 'mathematics');
@@ -172,6 +173,9 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertArrayHasKey('basic-science', $live['middle-school']);
         $this->assertArrayHasKey('mathematics', $live['high-school']);
         $this->assertArrayHasKey('geography', $live['high-school'], 'every High School subject now has lessons');
-        $this->assertArrayNotHasKey('a-level', $live, 'no A-Level subject has lessons yet');
+        $this->assertArrayHasKey('physics', $live['a-level'], 'every A-Level subject now has lessons');
+        foreach (glob(IQS_ROOT . '/content/studymate/*/*/subject.json') ?: [] as $f) {
+            $this->assertSame('full', json_decode((string) file_get_contents($f), true)['status'], "$f has lessons and practice");
+        }
     }
 }

@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "mathematics",
   "title": "Mathematics",
-  "status": "outline",
+  "status": "full",
   "summary": "Pure mathematics (algebra, functions, calculus, trigonometry, series), statistics and mechanics (AS and A2).",
   "outcomes": [
     "Master algebra, functions, calculus and trigonometry",
@@ -15,42 +15,510 @@
     "IJMB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "pure-algebra-and-functions",
       "title": "Pure: algebra and functions",
       "summary": "Proof, algebra, functions, coordinate geometry and exponentials and logarithms.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "A-Level pure maths builds rigorous algebra: proof, functions, coordinate geometry, exponentials and logarithms.",
+        "sections": [
+          {
+            "heading": "Proof and functions",
+            "body": [
+              "Proof by deduction, by exhaustion and by contradiction (e.g. √2 is irrational). A counter-example disproves a general claim.",
+              "Functions: domain, range, composite fg(x) = f(g(x)), inverse f⁻¹ (reflect in y = x; only for one-to-one functions), modulus |f(x)| and transformations y = af(bx + c) + d."
+            ]
+          },
+          {
+            "heading": "Exponentials and logarithms",
+            "body": [
+              "log_a x = y ⇔ aʸ = x. Laws: log(xy) = log x + log y, log(x/y) = log x − log y, log xⁿ = n log x.",
+              "eˣ and ln x are inverses; d/dx(eˣ) = eˣ. Model growth and decay with y = Ae^{kt}; take logs to linearise y = axⁿ (log y = log a + n log x)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Solve 3^{2x} − 10·3ˣ + 9 = 0.",
+          "steps": [
+            "Let u = 3ˣ: u² − 10u + 9 = 0, so (u − 1)(u − 9) = 0.",
+            "u = 1 gives x = 0; u = 9 gives x = 2."
+          ],
+          "answer": "x = 0 or x = 2"
+        },
+        "key_points": [
+          "Proof by contradiction assumes the opposite.",
+          "log(xy) = log x + log y; log xⁿ = n log x.",
+          "y = axⁿ becomes linear on a log–log graph."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Simplify log₂ 8 + log₂ 4.",
+          "options": [
+            "32",
+            "3",
+            "5",
+            "12"
+          ],
+          "answer": 2,
+          "hint": "Evaluate each log.",
+          "explain": "3 + 2 = 5."
+        },
+        {
+          "q": "If f(x) = 2x − 3, then f⁻¹(x) =",
+          "options": [
+            "1/(2x − 3)",
+            "(x + 3)/2",
+            "(x − 3)/2",
+            "2x + 3"
+          ],
+          "answer": 1,
+          "hint": "Swap and rearrange.",
+          "explain": "x = 2y − 3 ⇒ y = (x + 3)/2."
+        },
+        {
+          "q": "Solve eˣ = 5.",
+          "options": [
+            "x = ln 5",
+            "x = log₁₀ 5",
+            "x = 5e",
+            "x = e⁵"
+          ],
+          "answer": 0,
+          "hint": "Take natural logs.",
+          "explain": "x = ln 5 ≈ 1.609."
+        },
+        {
+          "q": "The method for proving √2 is irrational is…",
+          "options": [
+            "Proof by exhaustion",
+            "A counter-example",
+            "Induction on primes",
+            "Proof by contradiction"
+          ],
+          "answer": 3,
+          "hint": "Assume it is rational.",
+          "explain": "Contradiction."
+        },
+        {
+          "q": "Plotting log y against log x for y = axⁿ gives a straight line with gradient…",
+          "options": [
+            "log a",
+            "1/n",
+            "n",
+            "a"
+          ],
+          "answer": 2,
+          "hint": "log y = log a + n log x.",
+          "explain": "n."
+        }
+      ]
     },
     {
       "code": "pure-calculus",
       "title": "Pure: calculus",
       "summary": "Differentiation and integration techniques with applications.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Calculus at A-Level adds the chain, product and quotient rules, integration techniques and their applications.",
+        "sections": [
+          {
+            "heading": "Differentiation",
+            "body": [
+              "Chain rule: dy/dx = dy/du × du/dx. Product rule: (uv)′ = u′v + uv′. Quotient rule: (u/v)′ = (u′v − uv′)/v².",
+              "d/dx(sin x) = cos x, d/dx(cos x) = −sin x, d/dx(ln x) = 1/x. Use dy/dx = 0 for stationary points and the second derivative to classify them."
+            ]
+          },
+          {
+            "heading": "Integration",
+            "body": [
+              "Reverse standard results; integration by substitution and by parts: ∫u dv = uv − ∫v du.",
+              "Definite integrals give areas; area between curves = ∫(upper − lower) dx. Separable differential equations: separate variables and integrate both sides."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Differentiate y = x² sin x.",
+          "steps": [
+            "Product rule with u = x², v = sin x: u′ = 2x, v′ = cos x.",
+            "dy/dx = 2x sin x + x² cos x."
+          ],
+          "answer": "dy/dx = 2x sin x + x² cos x"
+        },
+        "key_points": [
+          "Chain, product and quotient rules.",
+          "d/dx(ln x) = 1/x; d/dx(eˣ) = eˣ.",
+          "Integration by parts: ∫u dv = uv − ∫v du."
+        ]
+      },
+      "practice": [
+        {
+          "q": "d/dx[(3x + 1)⁵] =",
+          "options": [
+            "15(3x + 1)⁵",
+            "15(3x + 1)⁴",
+            "5(3x + 1)⁴",
+            "(3x + 1)⁶/6"
+          ],
+          "answer": 1,
+          "hint": "Chain rule.",
+          "explain": "5(3x + 1)⁴ × 3."
+        },
+        {
+          "q": "d/dx(ln 4x) =",
+          "options": [
+            "1/x",
+            "4/x",
+            "1/(4x)",
+            "ln 4"
+          ],
+          "answer": 0,
+          "hint": "ln 4x = ln 4 + ln x.",
+          "explain": "1/x."
+        },
+        {
+          "q": "∫ e^{2x} dx =",
+          "options": [
+            "2e^{2x} + C",
+            "e^{2x} + C",
+            "e^{2x}/x + C",
+            "½e^{2x} + C"
+          ],
+          "answer": 3,
+          "hint": "Reverse the chain rule.",
+          "explain": "½e^{2x} + C."
+        },
+        {
+          "q": "∫₀^π sin x dx =",
+          "options": [
+            "1",
+            "π",
+            "2",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "[−cos x] from 0 to π.",
+          "explain": "1 − (−1) = 2."
+        },
+        {
+          "q": "For ∫x eˣ dx by parts, the best choice is u =",
+          "options": [
+            "1",
+            "x",
+            "eˣ",
+            "x eˣ"
+          ],
+          "answer": 1,
+          "hint": "u should simplify when differentiated.",
+          "explain": "u = x, dv = eˣ dx gives x eˣ − eˣ + C."
+        }
+      ]
     },
     {
       "code": "pure-trigonometry-and-series",
       "title": "Pure: trigonometry and series",
       "summary": "Trigonometric identities, equations, radians, sequences and series.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "This topic covers radian measure, trigonometric identities and equations, and sequences and series.",
+        "sections": [
+          {
+            "heading": "Trigonometry",
+            "body": [
+              "Radians: π rad = 180°. Arc length s = rθ; sector area = ½r²θ.",
+              "Identities: sin²x + cos²x = 1, tan x = sin x/cos x, sec²x = 1 + tan²x, sin 2x = 2 sin x cos x, cos 2x = cos²x − sin²x. R-form: a sin x + b cos x = R sin(x + α), R = √(a² + b²)."
+            ]
+          },
+          {
+            "heading": "Sequences and series",
+            "body": [
+              "Arithmetic: uₙ = a + (n − 1)d, Sₙ = n/2[2a + (n − 1)d]. Geometric: uₙ = arⁿ⁻¹, Sₙ = a(1 − rⁿ)/(1 − r), S∞ = a/(1 − r) for |r| < 1.",
+              "Binomial expansion: (1 + x)ⁿ = 1 + nx + n(n − 1)x²/2! + … valid for |x| < 1 when n is not a positive integer."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the sum to infinity of 12 + 6 + 3 + …",
+          "steps": [
+            "a = 12, r = ½, and |r| < 1 so it converges.",
+            "S∞ = 12/(1 − ½) = 24."
+          ],
+          "answer": "24"
+        },
+        "key_points": [
+          "π rad = 180°; s = rθ.",
+          "sin²x + cos²x = 1; sin 2x = 2 sin x cos x.",
+          "S∞ = a/(1 − r) when |r| < 1."
+        ]
+      },
+      "practice": [
+        {
+          "q": "120° in radians is…",
+          "options": [
+            "2π/3",
+            "π/3",
+            "3π/4",
+            "4π/3"
+          ],
+          "answer": 0,
+          "hint": "Multiply by π/180.",
+          "explain": "120π/180 = 2π/3."
+        },
+        {
+          "q": "A sector has r = 5 and θ = 0.8 rad. Its area is…",
+          "options": [
+            "4",
+            "20",
+            "2",
+            "10"
+          ],
+          "answer": 3,
+          "hint": "½r²θ.",
+          "explain": "½ × 25 × 0.8 = 10."
+        },
+        {
+          "q": "The 10th term of 3, 7, 11, … is…",
+          "options": [
+            "40",
+            "37",
+            "39",
+            "43"
+          ],
+          "answer": 2,
+          "hint": "a + 9d.",
+          "explain": "3 + 36 = 39."
+        },
+        {
+          "q": "3 sin x + 4 cos x = R sin(x + α). R =",
+          "options": [
+            "12",
+            "5",
+            "7",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "√(a² + b²).",
+          "explain": "√(9 + 16) = 5."
+        },
+        {
+          "q": "(1 + x)^{−1} ≈ 1 − x + x² is valid for…",
+          "options": [
+            "|x| < 1",
+            "all x",
+            "x > 1",
+            "x = 0 only"
+          ],
+          "answer": 0,
+          "hint": "Non-integer or negative n.",
+          "explain": "|x| < 1."
+        }
+      ]
     },
     {
       "code": "statistics",
       "title": "Statistics",
       "summary": "Sampling, data presentation, probability, distributions and hypothesis testing.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "A-Level statistics covers sampling, data presentation, probability, the binomial and normal distributions and hypothesis testing.",
+        "sections": [
+          {
+            "heading": "Sampling and data",
+            "body": [
+              "Sampling methods: simple random, systematic, stratified, quota and opportunity. Measures: mean, median, quartiles, standard deviation; outliers often lie beyond Q₁ − 1.5×IQR or Q₃ + 1.5×IQR.",
+              "Probability: P(A ∪ B) = P(A) + P(B) − P(A ∩ B); independent events: P(A ∩ B) = P(A)P(B); conditional P(A|B) = P(A ∩ B)/P(B)."
+            ]
+          },
+          {
+            "heading": "Distributions and hypothesis tests",
+            "body": [
+              "Binomial B(n, p): fixed trials, two outcomes, independent, constant p. Normal N(μ, σ²): standardise z = (x − μ)/σ.",
+              "Hypothesis test: state H₀ and H₁, choose a significance level, find the probability of the observed result (or more extreme) under H₀, and compare. Reject H₀ if p-value < significance level; conclude in context."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A coin is tossed 20 times giving 15 heads. Test at 5% whether it is biased towards heads. (P(X ≥ 15) = 0.0207 for B(20, 0.5).)",
+          "steps": [
+            "H₀: p = 0.5; H₁: p > 0.5 (one-tailed).",
+            "P(X ≥ 15) = 0.0207 < 0.05, so reject H₀."
+          ],
+          "answer": "There is evidence at 5% that the coin is biased towards heads"
+        },
+        "key_points": [
+          "Stratified sampling reflects groups proportionally.",
+          "P(A|B) = P(A ∩ B)/P(B).",
+          "Reject H₀ when the p-value is below the significance level."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If A and B are independent, P(A) = 0.3, P(B) = 0.5, then P(A ∩ B) =",
+          "options": [
+            "0.2",
+            "0.65",
+            "0.15",
+            "0.8"
+          ],
+          "answer": 2,
+          "hint": "Multiply.",
+          "explain": "0.3 × 0.5 = 0.15."
+        },
+        {
+          "q": "X ~ N(50, 16). The z-score of 58 is…",
+          "options": [
+            "4",
+            "2",
+            "0.5",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "σ = 4.",
+          "explain": "(58 − 50)/4 = 2."
+        },
+        {
+          "q": "Sampling a school in proportion to the size of each class group is…",
+          "options": [
+            "Stratified sampling",
+            "Opportunity sampling",
+            "Systematic sampling",
+            "Quota without strata"
+          ],
+          "answer": 0,
+          "hint": "Strata.",
+          "explain": "Stratified."
+        },
+        {
+          "q": "For B(10, 0.3), the mean is…",
+          "options": [
+            "7",
+            "0.3",
+            "2.1",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "np.",
+          "explain": "10 × 0.3 = 3."
+        },
+        {
+          "q": "A p-value of 0.12 at a 5% significance level means you…",
+          "options": [
+            "Accept H₁",
+            "Change the level",
+            "Do not reject H₀",
+            "Reject H₀"
+          ],
+          "answer": 2,
+          "hint": "0.12 > 0.05.",
+          "explain": "Insufficient evidence."
+        }
+      ]
     },
     {
       "code": "mechanics",
       "title": "Mechanics",
       "summary": "Kinematics, forces, Newton’s laws, moments and projectiles.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Mechanics models motion and forces: kinematics, Newton’s laws, friction, moments and projectiles.",
+        "sections": [
+          {
+            "heading": "Kinematics and forces",
+            "body": [
+              "suvat for constant acceleration: v = u + at, s = ut + ½at², v² = u² + 2as, s = ½(u + v)t. With variable acceleration use v = ds/dt, a = dv/dt.",
+              "Newton’s second law F = ma; weight W = mg (g = 9.8 m s⁻²). Friction F ≤ μR, with F = μR when limiting. Resolve forces parallel and perpendicular to a slope."
+            ]
+          },
+          {
+            "heading": "Moments and projectiles",
+            "body": [
+              "Moment = force × perpendicular distance. In equilibrium, resultant force = 0 and total moment about any point = 0.",
+              "Projectiles: horizontal velocity constant (u cos θ); vertical motion has acceleration −g. Time of flight on level ground: 2u sin θ/g; range u² sin 2θ/g."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A ball is projected at 20 m s⁻¹ at 30° above the horizontal. Find its time of flight (g = 9.8).",
+          "steps": [
+            "Vertical component = 20 sin 30° = 10 m s⁻¹.",
+            "T = 2 × 10/9.8 ≈ 2.04 s."
+          ],
+          "answer": "About 2.04 s"
+        },
+        "key_points": [
+          "suvat for constant acceleration.",
+          "F = ma; friction ≤ μR.",
+          "Projectiles: horizontal speed constant, vertical acceleration −g."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A 5 kg block on a smooth floor is pushed with 20 N. Its acceleration is…",
+          "options": [
+            "15 m s⁻²",
+            "4 m s⁻²",
+            "100 m s⁻²",
+            "0.25 m s⁻²"
+          ],
+          "answer": 1,
+          "hint": "a = F/m.",
+          "explain": "20/5 = 4."
+        },
+        {
+          "q": "A car accelerates from rest at 3 m s⁻² for 4 s. Its speed is…",
+          "options": [
+            "12 m s⁻¹",
+            "7 m s⁻¹",
+            "24 m s⁻¹",
+            "0.75 m s⁻¹"
+          ],
+          "answer": 0,
+          "hint": "v = u + at.",
+          "explain": "0 + 12."
+        },
+        {
+          "q": "μ = 0.4, R = 50 N. Maximum friction is…",
+          "options": [
+            "125 N",
+            "50.4 N",
+            "12.5 N",
+            "20 N"
+          ],
+          "answer": 3,
+          "hint": "μR.",
+          "explain": "0.4 × 50 = 20 N."
+        },
+        {
+          "q": "The horizontal velocity of a projectile (no air resistance)…",
+          "options": [
+            "Decreases to zero",
+            "Equals g",
+            "Stays constant",
+            "Increases"
+          ],
+          "answer": 2,
+          "hint": "No horizontal force.",
+          "explain": "Constant."
+        },
+        {
+          "q": "If s = t³ − 2t, the velocity at t = 2 is…",
+          "options": [
+            "6",
+            "10",
+            "4",
+            "8"
+          ],
+          "answer": 1,
+          "hint": "v = 3t² − 2.",
+          "explain": "12 − 2 = 10."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }

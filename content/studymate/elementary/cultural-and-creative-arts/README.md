@@ -10,16 +10,19 @@ Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.
 
 1. Drawing: lines and shapes
 2. Colour and painting
+3. Modelling with clay
 
 **Primary 3–4 (ages 8–9)**
 
-3. Crafts from local materials
-4. Music: rhythm and instruments
+4. Crafts from local materials
+5. Music: rhythm and instruments
+6. Pattern and print making
 
 **Primary 5–6 (ages 10–11)**
 
-5. Dance and drama
-6. Nigerian art and artists
+7. Dance and drama
+8. Nigerian art and artists
+9. Design and textiles
 
 ## Per topic
 

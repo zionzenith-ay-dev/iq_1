@@ -214,6 +214,107 @@
       ]
     },
     {
+      "code": "alphabetical-order",
+      "title": "Alphabetical order",
+      "summary": "Say the alphabet in order and put letters and short words in alphabetical order.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "The alphabet has 26 letters in a fixed order: A, B, C … Z. Dictionaries and class lists use alphabetical order.",
+        "sections": [
+          {
+            "heading": "Letter order",
+            "body": [
+              "Know which letter comes before and after: B comes after A and before C.",
+              "Sing or say the alphabet to help you remember."
+            ]
+          },
+          {
+            "heading": "Ordering words",
+            "body": [
+              "Look at the first letter of each word: ant, bat, cup are in order because a, b, c are.",
+              "If the first letters are the same, look at the second letter: bag comes before bed."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Put these in alphabetical order: dog, cat, egg.",
+          "steps": [
+            "First letters: d, c, e.",
+            "In the alphabet c comes first, then d, then e."
+          ],
+          "answer": "cat, dog, egg"
+        },
+        "key_points": [
+          "26 letters in a fixed order.",
+          "Order words by the first letter.",
+          "Same first letter? Check the second."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which letter comes after M?",
+          "options": [
+            "O",
+            "P",
+            "N",
+            "L"
+          ],
+          "answer": 2,
+          "hint": "L, M, …",
+          "explain": "N."
+        },
+        {
+          "q": "Which word comes first in alphabetical order?",
+          "options": [
+            "orange",
+            "apple",
+            "banana",
+            "mango"
+          ],
+          "answer": 1,
+          "hint": "a is first.",
+          "explain": "apple."
+        },
+        {
+          "q": "Which letter comes before F?",
+          "options": [
+            "E",
+            "G",
+            "D",
+            "H"
+          ],
+          "answer": 0,
+          "hint": "D, E, F.",
+          "explain": "E."
+        },
+        {
+          "q": "Which word comes first: bag or bed?",
+          "options": [
+            "bed",
+            "They are equal",
+            "Neither",
+            "bag"
+          ],
+          "answer": 3,
+          "hint": "Second letters a and e.",
+          "explain": "bag."
+        },
+        {
+          "q": "How many letters are in the English alphabet?",
+          "options": [
+            "20",
+            "30",
+            "26",
+            "24"
+          ],
+          "answer": 2,
+          "hint": "A to Z.",
+          "explain": "26."
+        }
+      ]
+    },
+    {
       "code": "analogies",
       "title": "Analogies",
       "summary": "Find the word that completes a pair in the same way: hand is to glove as foot is to …",
@@ -704,6 +805,107 @@
           "answer": 1,
           "hint": "Gaps grow: 1, 2, 3 …",
           "explain": "G + 4 = K."
+        }
+      ]
+    },
+    {
+      "code": "hidden-words",
+      "title": "Hidden words",
+      "summary": "Find a word hidden across the end of one word and the start of the next, a common reasoning test question.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "In hidden-word questions a short word is hidden across two neighbouring words in a sentence. The letters run together without spaces.",
+        "sections": [
+          {
+            "heading": "How to search",
+            "body": [
+              "Join the end of one word to the start of the next and read the letters together: in \"go at\", the letters g-o-a-t spell GOAT.",
+              "The question usually says how long the hidden word is, such as four letters."
+            ]
+          },
+          {
+            "heading": "Tips",
+            "body": [
+              "Work pair by pair through the sentence. Ignore spaces but keep the letter order.",
+              "Check the hidden word really crosses the gap between two words; a whole word on its own does not count."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the four-letter word hidden in: \"Ada tells stories.\"",
+          "steps": [
+            "Join neighbouring words: \"adatells\".",
+            "The letters d-a-t-e cross from \"Ada\" into \"tells\"."
+          ],
+          "answer": "DATE"
+        },
+        "key_points": [
+          "Join the end of one word to the start of the next.",
+          "Keep the letter order.",
+          "Check the length asked for."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Find the hidden four-letter word: \"The scar tore his shirt.\"",
+          "options": [
+            "cart",
+            "star",
+            "tore",
+            "scar"
+          ],
+          "answer": 0,
+          "hint": "Across \"scar tore\".",
+          "explain": "s-CAR T-ore gives CART."
+        },
+        {
+          "q": "Find the hidden four-letter animal: \"Let us go at once.\"",
+          "options": [
+            "once",
+            "lion",
+            "hen",
+            "goat"
+          ],
+          "answer": 3,
+          "hint": "Across \"go at\".",
+          "explain": "GO AT gives GOAT."
+        },
+        {
+          "q": "Find the hidden four-letter word in: \"Come at once.\"",
+          "options": [
+            "coat",
+            "once",
+            "meat",
+            "meet"
+          ],
+          "answer": 2,
+          "hint": "Across \"come at\".",
+          "explain": "co-ME AT gives MEAT."
+        },
+        {
+          "q": "Find the hidden three-letter word in: \"Bola telephoned.\"",
+          "options": [
+            "hot",
+            "ate",
+            "bat",
+            "pen"
+          ],
+          "answer": 1,
+          "hint": "Across \"Bola telephoned\".",
+          "explain": "bol-A TE-lephoned gives ATE."
+        },
+        {
+          "q": "A hidden word must…",
+          "options": [
+            "Cross the gap between two words",
+            "Be one whole word in the sentence",
+            "Be spelt backwards",
+            "Use capital letters"
+          ],
+          "answer": 0,
+          "hint": "Rule of the question.",
+          "explain": "Cross the gap."
         }
       ]
     }

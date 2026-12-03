@@ -171,7 +171,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/learn/olympiad/contest` | learner | Contest: secure mode — one attempt, server timer, answers saved and marked on the server; result with answers after finishing |
 | ✅ | `/learn/reports` | learner | Learner: my reports |
 | ✅ | `/learn/rewards` | learner | My rewards: level and XP from learning activity, XP this week, badges earned and in progress, and how XP is earned |
-| ✅ | `/learn/studymate` | learner | Learner StudyMate subjects by level: status, topics, mastery |
+| ✅ | `/learn/studymate` | learner | Learner StudyMate subjects by level: status, topics, mastery; Elementary lists every subject per class group |
 | ✅ | `/learn/studymate/diagnostic` | learner | StudyMate placement test: one question from each lesson topic; topics answered right are marked as known and the learner's roadmap for the subject is built from the result |
 | ✅ | `/learn/studymate/helper` | learner | Study helper: Socratic hints for practice questions (8+), and questions about a topic for 12–17 when a guardian has switched it on; never answers |
 | ✅ | `/learn/studymate/labs` | learner | Labs: interactive labs for the learner's level, drawn on the server and checked straight away |

@@ -2,7 +2,7 @@
   "level": "a-level",
   "subject": "chemistry",
   "title": "Chemistry",
-  "status": "outline",
+  "status": "full",
   "summary": "Physical, inorganic and organic chemistry, analysis and spectroscopy and practical skills (AS and A2).",
   "outcomes": [
     "Solve physical-chemistry calculations",
@@ -15,42 +15,510 @@
     "IJMB"
   ],
   "coming_later": [
-    "Lessons with worked examples and read-aloud",
-    "Practice: 40+ items per topic with hints and worked solutions",
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)"
+    "End-of-topic quiz (8–10 items)",
+    "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
     {
       "code": "physical-chemistry",
       "title": "Physical chemistry",
       "summary": "Atomic structure, the mole, bonding, energetics, kinetics and equilibria.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Physical chemistry quantifies chemical change: amount of substance, energetics, kinetics, equilibria and acids and bases.",
+        "sections": [
+          {
+            "heading": "Amount, energetics and kinetics",
+            "body": [
+              "n = m/Mr; concentration c = n/V; pV = nRT for gases. Percentage yield and atom economy measure efficiency.",
+              "Enthalpy ΔH: exothermic negative, endothermic positive. Hess’s law: the total enthalpy change is independent of route. q = mcΔT. Rate increases with concentration, temperature, surface area and catalysts (lower activation energy; Maxwell–Boltzmann distribution)."
+            ]
+          },
+          {
+            "heading": "Equilibria and acids",
+            "body": [
+              "Le Chatelier: a system at equilibrium shifts to oppose a change. Kc = [products]/[reactants] with powers from the equation; only temperature changes Kc.",
+              "pH = −log[H⁺]. Strong acids fully dissociate; weak acids partially (Ka = [H⁺][A⁻]/[HA]). Buffers resist pH change. Entropy and Gibbs: ΔG = ΔH − TΔS; reactions are feasible when ΔG ≤ 0."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Find the pH of 0.010 mol dm⁻³ hydrochloric acid.",
+          "steps": [
+            "HCl is strong, so [H⁺] = 0.010 mol dm⁻³.",
+            "pH = −log(0.010) = 2."
+          ],
+          "answer": "pH = 2"
+        },
+        "key_points": [
+          "n = m/Mr; c = n/V.",
+          "Hess’s law; q = mcΔT.",
+          "ΔG = ΔH − TΔS; pH = −log[H⁺]."
+        ]
+      },
+      "practice": [
+        {
+          "q": "How many moles are in 22 g of CO₂ (Mr = 44)?",
+          "options": [
+            "22",
+            "0.25",
+            "0.5",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "n = m/Mr.",
+          "explain": "22/44 = 0.5."
+        },
+        {
+          "q": "A catalyst increases rate by…",
+          "options": [
+            "Changing Kc",
+            "Providing a route with lower activation energy",
+            "Raising the temperature",
+            "Increasing ΔH"
+          ],
+          "answer": 1,
+          "hint": "Alternative pathway.",
+          "explain": "Lower Ea."
+        },
+        {
+          "q": "Increasing pressure in N₂ + 3H₂ ⇌ 2NH₃ shifts equilibrium…",
+          "options": [
+            "Right, to fewer gas moles",
+            "Left",
+            "Nowhere",
+            "To more gas moles"
+          ],
+          "answer": 0,
+          "hint": "4 moles → 2 moles.",
+          "explain": "Right."
+        },
+        {
+          "q": "[H⁺] = 1 × 10⁻⁵ mol dm⁻³ gives pH…",
+          "options": [
+            "−5",
+            "9",
+            "10",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "−log.",
+          "explain": "5."
+        },
+        {
+          "q": "A reaction with ΔH > 0 and ΔS > 0 becomes feasible…",
+          "options": [
+            "Never",
+            "Always",
+            "At high temperature",
+            "At low temperature"
+          ],
+          "answer": 2,
+          "hint": "TΔS must exceed ΔH.",
+          "explain": "High T."
+        }
+      ]
     },
     {
       "code": "inorganic-chemistry",
       "title": "Inorganic chemistry",
       "summary": "Periodicity, group chemistry and transition metals.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Inorganic chemistry studies the periodic table: periodicity, Group 2, the halogens and transition metals.",
+        "sections": [
+          {
+            "heading": "Periodicity, Group 2 and halogens",
+            "body": [
+              "Across Period 3 atomic radius decreases and first ionisation energy generally increases as nuclear charge rises with similar shielding.",
+              "Group 2 metals react more vigorously down the group; hydroxides get more soluble, sulfates less soluble (BaSO₄ test for sulfate). Halogens get less reactive down Group 7; silver nitrate tests: AgCl white, AgBr cream, AgI yellow."
+            ]
+          },
+          {
+            "heading": "Transition metals",
+            "body": [
+              "Transition metals form ions with incomplete d sub-shells: variable oxidation states, coloured ions, complex ions and catalytic activity.",
+              "Ligands donate lone pairs (co-ordinate bonds); octahedral [Cu(H₂O)₆]²⁺ is blue. Ligand substitution and redox titrations (e.g. MnO₄⁻ with Fe²⁺) are key reactions."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write the ionic equation for the reaction of silver nitrate with sodium chloride solution.",
+          "steps": [
+            "Ag⁺ and Cl⁻ combine; Na⁺ and NO₃⁻ are spectators.",
+            "Ag⁺(aq) + Cl⁻(aq) → AgCl(s), a white precipitate."
+          ],
+          "answer": "Ag⁺(aq) + Cl⁻(aq) → AgCl(s)"
+        },
+        "key_points": [
+          "Ionisation energy rises across a period.",
+          "Halide tests: white, cream, yellow precipitates.",
+          "Transition metals: variable oxidation states and coloured complexes."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Barium chloride solution tests for…",
+          "options": [
+            "Chloride ions",
+            "Carbonate only",
+            "Ammonia",
+            "Sulfate ions"
+          ],
+          "answer": 3,
+          "hint": "BaSO₄ is insoluble.",
+          "explain": "Sulfate."
+        },
+        {
+          "q": "Down Group 7, the halogens become…",
+          "options": [
+            "Gases",
+            "Metals",
+            "Less reactive oxidising agents",
+            "More reactive"
+          ],
+          "answer": 2,
+          "hint": "Harder to gain an electron.",
+          "explain": "Less reactive."
+        },
+        {
+          "q": "AgI is…",
+          "options": [
+            "Blue",
+            "Yellow",
+            "White",
+            "Cream"
+          ],
+          "answer": 1,
+          "hint": "Halide test.",
+          "explain": "Yellow."
+        },
+        {
+          "q": "Ligands bond to a central metal ion by…",
+          "options": [
+            "Co-ordinate (dative) bonds",
+            "Ionic bonds only",
+            "Metallic bonds",
+            "Hydrogen bonds"
+          ],
+          "answer": 0,
+          "hint": "Lone pair donation.",
+          "explain": "Co-ordinate."
+        },
+        {
+          "q": "Across Period 3, atomic radius…",
+          "options": [
+            "Increases",
+            "Stays the same",
+            "Doubles",
+            "Decreases"
+          ],
+          "answer": 3,
+          "hint": "More protons, same shell.",
+          "explain": "Decreases."
+        }
+      ]
     },
     {
       "code": "organic-chemistry",
       "title": "Organic chemistry",
       "summary": "Organic mechanisms, isomerism, functional groups and synthesis routes.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Organic chemistry studies carbon compounds: naming, isomerism, reaction mechanisms and synthesis.",
+        "sections": [
+          {
+            "heading": "Families and mechanisms",
+            "body": [
+              "Homologous series: alkanes, alkenes, alcohols, halogenoalkanes, aldehydes, ketones, carboxylic acids, esters, amines. Name by IUPAC rules.",
+              "Mechanisms use curly arrows: free-radical substitution (alkanes + halogens in UV), electrophilic addition (alkenes + HBr, Markownikoff product), nucleophilic substitution (halogenoalkanes + OH⁻), elimination (with ethanolic KOH)."
+            ]
+          },
+          {
+            "heading": "Isomerism and synthesis",
+            "body": [
+              "Structural isomers differ in structure; stereoisomers in spatial arrangement: E/Z (restricted rotation about C=C) and optical (chiral centre with four different groups).",
+              "Oxidation: primary alcohol → aldehyde → carboxylic acid; secondary → ketone (acidified dichromate turns orange to green). Esters from acid + alcohol; aromatic rings undergo electrophilic substitution; polymers form by addition or condensation."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Predict the major product of propene + HBr.",
+          "steps": [
+            "Electrophilic addition; H adds to the carbon with more hydrogens (Markownikoff), giving the more stable secondary carbocation.",
+            "Br⁻ attacks C2."
+          ],
+          "answer": "2-bromopropane"
+        },
+        "key_points": [
+          "Curly arrows show electron-pair movement.",
+          "Chiral centre: four different groups.",
+          "Primary alcohols oxidise to aldehydes then acids."
+        ]
+      },
+      "practice": [
+        {
+          "q": "The functional group –COOH belongs to…",
+          "options": [
+            "Alcohols",
+            "Carboxylic acids",
+            "Esters",
+            "Aldehydes"
+          ],
+          "answer": 1,
+          "hint": "Carboxyl.",
+          "explain": "Carboxylic acids."
+        },
+        {
+          "q": "Bromine water decolourises with…",
+          "options": [
+            "Alkenes",
+            "Alkanes",
+            "Carboxylic acids",
+            "Ketones"
+          ],
+          "answer": 0,
+          "hint": "C=C addition.",
+          "explain": "Alkenes."
+        },
+        {
+          "q": "A secondary alcohol oxidises to a…",
+          "options": [
+            "Aldehyde",
+            "Carboxylic acid",
+            "Ester",
+            "Ketone"
+          ],
+          "answer": 3,
+          "hint": "Only one oxidation step.",
+          "explain": "Ketone."
+        },
+        {
+          "q": "OH⁻ replacing Br in bromoethane is…",
+          "options": [
+            "Free-radical substitution",
+            "Elimination",
+            "Nucleophilic substitution",
+            "Electrophilic addition"
+          ],
+          "answer": 2,
+          "hint": "OH⁻ is a nucleophile.",
+          "explain": "Nucleophilic substitution."
+        },
+        {
+          "q": "A carbon with four different groups is…",
+          "options": [
+            "A free radical",
+            "A chiral centre",
+            "An E/Z centre",
+            "A carbocation"
+          ],
+          "answer": 1,
+          "hint": "Optical isomerism.",
+          "explain": "Chiral."
+        }
+      ]
     },
     {
       "code": "analysis-and-spectroscopy",
       "title": "Analysis and spectroscopy",
       "summary": "Mass spectrometry, IR and NMR spectroscopy and chromatography.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Modern chemistry identifies substances with instruments: mass spectrometry, infrared, NMR and chromatography.",
+        "sections": [
+          {
+            "heading": "Mass and infrared spectra",
+            "body": [
+              "Mass spectrometry: the molecular ion peak (M⁺) gives the relative molecular mass; fragments help identify the structure. Isotope peaks give relative atomic mass.",
+              "Infrared: bonds absorb at characteristic wavenumbers — O–H (alcohol) broad 3230–3550 cm⁻¹, O–H (acid) very broad 2500–3000, C=O about 1680–1750. The fingerprint region (below 1500) identifies compounds."
+            ]
+          },
+          {
+            "heading": "NMR and chromatography",
+            "body": [
+              "¹³C NMR: number of peaks = number of carbon environments. ¹H NMR: chemical shift shows environment, integration gives the ratio of hydrogens, and splitting follows the n + 1 rule. TMS is the reference at δ = 0.",
+              "Chromatography separates mixtures: Rf = distance moved by spot/distance moved by solvent. Gas chromatography uses retention times."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A compound shows a broad IR peak at 2500–3000 cm⁻¹ and a strong peak at 1710 cm⁻¹. What is it?",
+          "steps": [
+            "The very broad O–H peak points to a carboxylic acid.",
+            "The 1710 cm⁻¹ peak is C=O, which confirms it."
+          ],
+          "answer": "A carboxylic acid"
+        },
+        "key_points": [
+          "M⁺ peak gives Mr.",
+          "IR identifies functional groups.",
+          "NMR n + 1 rule; Rf = spot/solvent distance."
+        ]
+      },
+      "practice": [
+        {
+          "q": "A ¹H NMR peak split into a quartet has how many neighbouring H atoms?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "n + 1 rule.",
+          "explain": "3 + 1 = 4 lines."
+        },
+        {
+          "q": "The C=O stretch appears near…",
+          "options": [
+            "1700 cm⁻¹",
+            "3300 cm⁻¹",
+            "600 cm⁻¹",
+            "2900 cm⁻¹ broad"
+          ],
+          "answer": 0,
+          "hint": "Carbonyl.",
+          "explain": "~1700."
+        },
+        {
+          "q": "A spot moves 3 cm while the solvent moves 6 cm. Rf =",
+          "options": [
+            "2",
+            "3",
+            "0.3",
+            "0.5"
+          ],
+          "answer": 3,
+          "hint": "Spot/solvent.",
+          "explain": "0.5."
+        },
+        {
+          "q": "The molecular ion peak tells you the…",
+          "options": [
+            "Boiling point",
+            "pH",
+            "Relative molecular mass",
+            "Number of carbons"
+          ],
+          "answer": 2,
+          "hint": "M⁺.",
+          "explain": "Mr."
+        },
+        {
+          "q": "The reference compound in NMR is…",
+          "options": [
+            "Ethanol",
+            "TMS",
+            "Water",
+            "Benzene"
+          ],
+          "answer": 1,
+          "hint": "δ = 0.",
+          "explain": "Tetramethylsilane."
+        }
+      ]
     },
     {
       "code": "practical-skills",
       "title": "Practical skills",
       "summary": "Required practicals, uncertainties and evaluating experiments.",
-      "minutes": 40
+      "minutes": 40,
+      "lesson": {
+        "intro": "Chemistry practicals teach safe, accurate lab work: titrations, rates, synthesis and purification, and writing up results.",
+        "sections": [
+          {
+            "heading": "Titration and measurement",
+            "body": [
+              "Rinse the burette with the solution it will hold and the pipette likewise; read the bottom of the meniscus at eye level. Concordant titres agree within 0.10 cm³.",
+              "Measurement uncertainty: a burette reading is ±0.05 cm³, so a titre (two readings) is ±0.10 cm³. Percentage uncertainty = uncertainty/value × 100."
+            ]
+          },
+          {
+            "heading": "Synthesis and safety",
+            "body": [
+              "Heat under reflux to complete a reaction without losing volatile substances; distil to collect a product; separate layers in a separating funnel; recrystallise to purify a solid; check purity by melting point.",
+              "Risk assessments identify hazards (flammable, corrosive, toxic) and controls such as goggles, a fume cupboard and a water bath instead of a flame."
+            ]
+          }
+        ],
+        "example": {
+          "question": "25.0 cm³ of NaOH is neutralised by 20.0 cm³ of 0.100 mol dm⁻³ HCl. Find [NaOH].",
+          "steps": [
+            "n(HCl) = 0.100 × 0.0200 = 0.00200 mol; the ratio is 1 : 1.",
+            "[NaOH] = 0.00200/0.0250 = 0.0800 mol dm⁻³."
+          ],
+          "answer": "0.0800 mol dm⁻³"
+        },
+        "key_points": [
+          "Concordant titres within 0.10 cm³.",
+          "Reflux keeps volatiles in; distillation collects them.",
+          "A sharp melting point means a pure solid."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Heating a reaction mixture without losing volatile liquids uses…",
+          "options": [
+            "Reflux",
+            "Filtration",
+            "Chromatography",
+            "Evaporation to dryness"
+          ],
+          "answer": 0,
+          "hint": "Vapour condenses back.",
+          "explain": "Reflux."
+        },
+        {
+          "q": "A pure solid has a…",
+          "options": [
+            "Wide melting range",
+            "Low boiling point",
+            "Colour change",
+            "Sharp melting point"
+          ],
+          "answer": 3,
+          "hint": "Impurities lower and broaden it.",
+          "explain": "Sharp."
+        },
+        {
+          "q": "The uncertainty of a 25.00 cm³ titre from two burette readings (±0.05 each) is…",
+          "options": [
+            "±0.025 cm³",
+            "±1 cm³",
+            "±0.10 cm³",
+            "±0.05 cm³"
+          ],
+          "answer": 2,
+          "hint": "Two readings.",
+          "explain": "±0.10."
+        },
+        {
+          "q": "Flammable organic solvents should be heated with…",
+          "options": [
+            "An open fire",
+            "A water bath or electric heater",
+            "A Bunsen flame",
+            "A blowtorch"
+          ],
+          "answer": 1,
+          "hint": "No naked flame.",
+          "explain": "Water bath."
+        },
+        {
+          "q": "A burette should be rinsed with…",
+          "options": [
+            "The solution it will contain",
+            "Tap water last",
+            "Ethanol",
+            "Nothing"
+          ],
+          "answer": 0,
+          "hint": "Avoid dilution.",
+          "explain": "The solution."
+        }
+      ]
     }
-  ],
-  "note": "Topic outline, outcomes and exam coverage are ready. Full lessons and practice are being written and appear here topic by topic as they are published; subscribers get each one as soon as it is live."
+  ]
 }
