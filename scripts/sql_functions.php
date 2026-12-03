@@ -103,13 +103,13 @@ function sql_uuid_columns_to_char(PDO $pdo): int
     // and add the keys back exactly as they were (name, columns, ON DELETE / ON UPDATE).
     $q = static fn (string $name): string => '`' . str_replace('`', '', $name) . '`';
     $fks = [];
-    $rows = $pdo->query("SELECT k.constraint_name AS n, k.table_name AS t, k.column_name AS c, k.referenced_table_name AS rt,
+    $rows = $pdo->query('SELECT k.constraint_name AS n, k.table_name AS t, k.column_name AS c, k.referenced_table_name AS rt,
             k.referenced_column_name AS rc, r.delete_rule AS del, r.update_rule AS upd
         FROM information_schema.key_column_usage k
         JOIN information_schema.referential_constraints r
           ON r.constraint_schema = k.constraint_schema AND r.constraint_name = k.constraint_name AND r.table_name = k.table_name
         WHERE k.table_schema = DATABASE() AND k.referenced_table_name IS NOT NULL
-        ORDER BY k.table_name, k.constraint_name, k.ordinal_position")->fetchAll(PDO::FETCH_ASSOC);
+        ORDER BY k.table_name, k.constraint_name, k.ordinal_position')->fetchAll(PDO::FETCH_ASSOC);
     $uuid = [];
     foreach ($cols as $col) {
         $uuid[$col['t'] . '.' . $col['c']] = true;
