@@ -96,7 +96,7 @@ CREATE USER 'iqskool'@'localhost' IDENTIFIED BY 'iqskool';
 GRANT ALL ON iqskool.* TO 'iqskool'@'localhost';
 ```
 
-# To avoid UUID error on maria 10.4/10.6, 
+### To avoid UUID error on maria 10.4/10.6, 
 SELECT VERSION();
 
     (Get-Content install.sql) -replace '\bUUID\b', 'CHAR(36)' | Set-Content install.sql
