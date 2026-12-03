@@ -49,7 +49,8 @@
 | [PL-041](#pl-041) | Now write the remaining EdNet courses with all their contents then make the studymate have at least 24 topics  | 2026-12-03 07:53 | 7 |
 | [PL-042](#pl-042) | now write the progress content here | 2026-12-03 09:18 | 5 |
 | [PL-043](#pl-043) | now add scrabble to mindgames to Have chess, scrabble, IQ ninja (Q-Maths Quest, Q-Code Quest, word tiles, Word | 2026-12-03 09:30 | 4 |
-| [PL-044](#pl-044) | Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium  | 2026-12-03 15:00 | 0 |
+| [PL-044](#pl-044) | Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium  | 2026-12-03 15:00 | 2 |
+| [PL-045](#pl-045) | Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login ste | 2026-12-03 15:45 | 1 |
 
 ---
 
@@ -3878,11 +3879,9 @@ Nothing needs doing on [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-
 
 > Now ensure the sidebar menu is classic and easy to use with standard links ideal for clear usage in a premium saas for edtech. Also ensure the demo login work properly to test the app as student as tutor as admin without much stress in this dev stage as the real auth still stands as well. Ensure reg is seem less to give the highest onboarding rate without loosing anyone to registration hastle
 
-_No finished reply recorded._
+### Reply · 2026-12-03 15:00 UTC
 
-### Reply · 2026-12-03 15:28 UTC
-
-All three are done: a classic sidebar, one-click demo sign-in, and a shorter sign-up that puts people straight into the app. Every check passes locally. The work is pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1).
+The classic sidebar, one-click demo sign-in and shorter sign-up are all built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). All tests pass locally and in CI.
 
 **1. Classic sidebar**
 - **One link per area,** in short labelled sections. A student now sees 11 links instead of about 40:
@@ -3890,31 +3889,80 @@ All three are done: a classic sidebar, one-click demo sign-in, and a shorter sig
   - Learn: StudyMate, TechKids, ExamPrep, eTutoring.
   - MindGames: MindGames, Olympiad.
   - Library: My library.
-- **Sub-pages open under their area** only while you're in it. For example, My roadmap, Practice and Review appear under StudyMate, and Chess and Word Duel under MindGames. The current page is highlighted.
+- **Sub-pages appear under their area** only while you're in it. For example, My roadmap, Practice and Review show under StudyMate, and Chess and Word Duel under MindGames. The current page is highlighted.
 - **Settings, Help, Public website and Sign out** sit at the bottom, with your name and email.
 - **Account pages** (profile, security, devices, billing, privacy and the rest) moved to the avatar menu at the top right.
-- **Every role** uses this layout (student, parent, teacher, tutor, school, admin and staff), and it works as a slide-out menu on phones.
+- **Every role** uses this layout, and it works as a slide-out menu on phones.
 
 **2. Demo sign-in (local and staging only)**
-- **On the sign-in page:** a "Demo sign-in" box with **Student, Parent, Tutor, Teacher, School** and **Admin** buttons. One click and you're in, with no password. Admin skips the two-step code.
-- **Inside the app:** a slim "Demo sign-in" bar at the top of every page switches to another role in one click. **All demo accounts** lists every demo user and child.
+- **On the sign-in page:** a "Demo sign-in" box has **Student, Parent, Tutor, Teacher, School** and **Admin** buttons. One click signs you in with no password, and Admin skips the two-step code.
+- **Inside the app:** a slim "Demo sign-in" bar at the top of every page switches to another role in one click. On phones it folds into a small dropdown.
 - **Real sign-in is unchanged.** Email and password, phone code and Google/Facebook/LinkedIn all work as before. The demo buttons only accept @demo.iqskool.com accounts and never appear in production.
 
 **3. Sign-up without the hassle**
-- **The form is just:** who you are, your name, your email and **one** password with a **Show** button. "Type it again" is gone, and so is the terms box to tick: "By creating an account you agree to our Terms · Privacy" sits next to the button.
-- **Adults go straight into their dashboard.** A banner asks them to confirm their email, with a "Send it again" button. The email link brings them back to the dashboard.
+- **The form is just:** who you are, your name, your email and **one** password with a **Show** button. "Type it again" is gone, and so is the terms box to tick: "By creating an account you agree to our Terms · Privacy" sits next to the button instead.
+- **Adults go straight into their dashboard.** A banner asks them to confirm their email, with a "Send it again" button, and the email link brings them back to the dashboard.
 - **Kept for safety:**
   - Paying and adding a child still need a confirmed email. The page explains this and resends the link.
   - Students under 18 still need their guardian's approval. The guardian is now emailed immediately instead of after the student confirms their email.
 - **Your choice:** if you'd rather require email confirmation before the first sign-in, set `VERIFY_EMAIL_BEFORE_USE=1`.
-- **One trade-off:** signing up with an email that already has an account shows "check your inbox" instead of signing in. In principle, that lets someone tell whether an address is registered. Sign-ups are limited to 5 an hour per connection.
+- **One trade-off:** signing up with an email that already has an account shows "check your inbox" instead of signing in. That lets someone tell whether an address is registered. Sign-ups are limited to 5 an hour per connection, which slows that down.
 
-**Checks (local)**
-- **Unit tests:** 799 pass, including a new one for the sidebar (one link per area, at most 8 links per section, account pages kept out of the sidebar). 33 are still placeholders for later steps.
-- **Sign-up and sign-in journeys:**
-  - Sign up straight in, see the banner, get blocked from adding a child and from paying, then confirm the email.
-  - The guardian is emailed straight away.
-  - The role buttons on the sign-in page work, and the in-app bar switches student → tutor → admin → parent → teacher → school.
-- **Other checks:** E2E (17), smoke, accessibility (585 page views), lint, the architecture check and the generated-doc checks all pass.
+**Tests:** 799 unit tests pass, including a new one for the sidebar. The sign-up and sign-in journey tests now cover the new flows, including switching roles from the in-app bar. The end-to-end (17), smoke and accessibility (585 page views) runs also pass.
 
-The auth guide, local setup guide (section 5 and the manual test list), architecture doc, changelog and prompt log (PL-044) are updated. I left your recent edits to `docs/local-setup.md` as they were and only changed the demo sign-in and sign-up lines.
+The auth guide, local setup guide, architecture doc, changelog and prompt log (PL-044) are updated. Your recent edits to `docs/local-setup.md` are untouched; I only changed its demo sign-in and sign-up lines.
+
+### Reply after a CI or GitHub notice · 2026-12-03 15:43 UTC
+
+CI has now passed on the latest commit (`b28afca`) in [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). That commit has the classic sidebar, the one-click demo sign-in and the shorter sign-up. Nothing else needs doing for this request.
+
+---
+
+## PL-045
+
+**Prompt** (2026-12-03 15:45 UTC):
+
+> Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login steps and options in the right doc file also .
+> Also add the full paystack gateway integration guide for full payment operations and the ideal option to manage the escrow payout if paystack can not do it ( kuda or any options ). Also add mentoring subscription session for special students or special mentoring or tutoring classes at higher rate per hour billing ( only for approved top tier tutors in ednet ).
+
+### Reply after a context continuation · 2026-12-03 16:09 UTC
+
+The accessibility check is still running (599 page checks so far, none failing). I'll pick up when it finishes.
+
+### Reply · 2026-12-03 16:25 UTC
+
+Tutoring escrow, premium mentoring, the demo-accounts doc and a full Paystack and payout guide are built and pushed to [zionzenith-ay-dev/iq_1#1](https://github.com/zionzenith-ay-dev/iq_1/pull/1). Every check passes.
+
+**Escrow for tutoring.** Families still pay up front for all their classes. That money is now **held**, and the tutor is paid for each class they actually teach:
+- Each delivered class (a live session, an eTutor lesson or a mentoring minute) releases its share 48 hours later. During those 48 hours the family can **raise a problem**. Finance then releases the money or refunds the family.
+- Classes that never happen are refunded when the booking ends.
+- The amounts always add up exactly to what was paid.
+- Families see this on **Payments held**, tutors on **Payouts** (held, releasing, released), and finance on **Escrow** (problems, freeze a hold, run releases).
+- An hourly job (`scripts/escrow-run.php`) does the releases and refunds. It is added to the server cron.
+
+**Paying tutors.**
+- Tutors add their bank account. The bank confirms the name, and the account number is stored encrypted.
+- Finance approves the payouts, then a **different person** sends them, as one transfer per tutor. Admins now have a **Payouts to send** page for that step.
+- You choose the provider with `PAYOUT_PROVIDER`: Paystack Transfers (the default), the Kuda Business API, or a bank file you upload to your bank.
+- Paystack has no escrow product, so the escrow lives in IQSkool's own ledger.
+- My recommendation: launch on Paystack Transfers, add Kuda later as a cheaper or backup route, and use a licensed escrow or trustee service only if a lawyer says the law requires it. The guide compares all five options.
+
+**Premium mentoring.**
+- Only platinum and gold tutors can offer it, and an admin must approve each one on the new **Mentors** page.
+- Programmes cover special needs, gifted learners, exam-intensive preparation, careers and study skills, at ₦8,000–₦60,000 an hour.
+- Families buy 2–12 hours a month for 1 or 3 months and pay at checkout.
+- Sessions can't go beyond the hours bought, and each session's minutes are paid to the mentor through escrow.
+- IQSkool keeps 15% from platinum mentors and 20% from gold.
+
+**Docs**
+- `docs/demo-accounts.md` has the three ways to sign in, every demo account and child, demo payments and 10 step-by-step walkthroughs (D1–D10). README, local-setup and auth-guide link to it.
+- `docs/paystack-integration.md` covers payments, keys, checkout, webhooks, refunds, reconciliation, disputes, transfers, escrow payout options including Kuda, and a go-live checklist.
+- billing.md, deployment.md, changelog, `.env.example` and the prompt log (PL-045) are updated.
+
+**Demo:** sign in as `parent@demo` and open **Payments held**, or `tutor@demo` (Amina, an approved mentor with two programmes) and open **Mentoring** or **Payouts**.
+
+**Database:** migrations 219–227 add the new tables. Run `composer migrate` after pulling.
+
+**Checks:** all pass, including the end-to-end sign-in journeys with a new one covering escrow, mentoring and payouts.
+
+**Before going live:** confirm the transfer fees and the Kuda pricing directly with each provider. Tutor identity checks beyond the bank's name check are still to do (BL-21).

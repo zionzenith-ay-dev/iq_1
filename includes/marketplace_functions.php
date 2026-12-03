@@ -188,31 +188,28 @@ function market_booking_create(array $user, array $input): array
     return ['ok' => true, 'booking' => $id];
 }
 
-/** Payment confirmed: start the booking and schedule the tutor's monthly payouts. Returns [platform, tutor] amounts. */
+/** Payment confirmed: start the booking and hold the payment in escrow, released one completed session at a time. Returns [platform, tutor, held]. */
 function marketplace_activate_booking(string $bookingId, array $invoice): array
 {
     $b = db_one('SELECT * FROM en_bookings WHERE id = ?', [$bookingId]);
     if ($b === null || $b['status'] !== 'pending_payment') {
         return [0, 0];
     }
-    $fee = intdiv((int) $b['total_minor'] * (int) $b['platform_fee_bps'], 10000);
-    $tutorShare = (int) $b['total_minor'] - $fee;
     $start = gmdate('Y-m-d');
-    db_exec("UPDATE en_bookings SET status = 'active', invoice_id = ?, starts_on = ?, ends_on = ? WHERE id = ?",
-        [$invoice['id'], $start, substr(billing_add_months($start . ' 00:00:00', (int) $b['tenure_months']), 0, 10), $bookingId]);
-    $perMonth = intdiv($tutorShare, (int) $b['tenure_months']);
-    for ($m = 0; $m < (int) $b['tenure_months']; $m++) {
-        $amount = $m === (int) $b['tenure_months'] - 1 ? $tutorShare - $perMonth * $m : $perMonth;
-        db_exec("INSERT IGNORE INTO en_payouts (id, tutor_user_id, source_type, source_id, period, amount_minor, status) VALUES (?, ?, 'booking', ?, ?, ?, 'pending')",
-            [uuid7(), $b['tutor_user_id'], $bookingId, substr(billing_add_months($start . ' 00:00:00', $m), 0, 7), $amount]);
-    }
+    $end = substr(billing_add_months($start . ' 00:00:00', (int) $b['tenure_months']), 0, 10);
+    db_exec("UPDATE en_bookings SET status = 'active', invoice_id = ?, starts_on = ?, ends_on = ? WHERE id = ?", [$invoice['id'], $start, $end, $bookingId]);
+    // Escrow: the family's payment is held and released one completed session at a time (escrow_functions.php);
+    // sessions never delivered by the end of the term go back to the family.
+    $sessions = max(1, (int) $b['sessions_per_week']) * escrow_weeks((int) $b['tenure_months']);
+    escrow_hold_create('booking', $bookingId, $invoice, $b['tutor_user_id'], $b['guardian_user_id'], $b['learner_id'], $b['org_id'],
+        (int) $b['total_minor'], (int) $b['platform_fee_bps'], 'session', $sessions, $end);
     emit_event('booking.activated', 'booking', $bookingId, ['months' => (int) $b['tenure_months']], $b['org_id']);
     $tutor = auth_find_user($b['tutor_user_id']);
     if ($tutor) {
         mail_send_template((string) $tutor['email'], 'tutoring-booked', ['name' => $tutor['display_name'], 'learner' => billing_learner_name($b['learner_id']),
             'exam' => strtoupper((string) $b['exam_code']), 'months' => $b['tenure_months'], 'url' => url('/tutor/students')]);
     }
-    return [$fee, $tutorShare];
+    return [0, 0, (int) $b['total_minor']];
 }
 
 /** Bookings a guardian made. */

@@ -1,0 +1,419 @@
+<?php
+/**
+ * IQSkool — mentoring subscriptions (FR-EN-18): premium one-to-one mentoring for special students — special educational
+ * needs, gifted and talented, intensive exam coaching, career and study-skills mentoring — billed per hour at a higher
+ * rate than standard tutoring.
+ *
+ * Who can mentor: only top-tier EdNet tutors (payments.mentoring_tiers, platinum and gold by appraisal rank, with the
+ * marketplace's required courses done) who apply and are approved by an admin. If a mentor drops out of the top tiers,
+ * their programmes stop taking new families until they are back.
+ * How families pay: hours per month × months × the hourly rate, prepaid at checkout and held in escrow. Each completed
+ * session releases its minutes to the mentor after the dispute window; hours not used by the end go back to the family.
+ * Safeguarding: sessions are one-to-one online with the family's knowledge; notes are shared with the family.
+ * docs/billing.md §9f · docs/CLIENT_REQUIREMENTS.md FR-EN-18
+ */
+declare(strict_types=1);
+
+const MENTORING_AUDIENCES = ['special_needs', 'gifted', 'exam_intensive', 'career', 'study_skills'];
+const MENTORING_MINUTES = [30, 45, 60, 90, 120];
+
+/** The tutor's current tier if it qualifies for mentoring, else null (fresh from the appraisal ranking). */
+function mentoring_tier(string $userId): ?string
+{
+    $e = market_eligibility($userId);
+    return $e['eligible'] && in_array($e['tier'], (array) config('payments.mentoring_tiers'), true) ? $e['tier'] : null;
+}
+
+/** The stored tier (refreshed nightly and on listing saves) — cheap check for browse and checkout. */
+function mentoring_stored_tier(string $userId): ?string
+{
+    $t = db_one('SELECT tier FROM en_tutors WHERE user_id = ?', [$userId])['tier'] ?? null;
+    return in_array($t, (array) config('payments.mentoring_tiers'), true) ? $t : null;
+}
+
+function mentoring_mentor(string $userId): ?array
+{
+    $m = db_one('SELECT * FROM en_mentors WHERE user_id = ?', [$userId]);
+    if ($m !== null) {
+        $m['specialisms'] = json_decode((string) $m['specialisms'], true) ?: [];
+    }
+    return $m;
+}
+
+/** Approved and still top tier. */
+function mentoring_can_offer(string $userId): bool
+{
+    $m = mentoring_mentor($userId);
+    return $m !== null && $m['status'] === 'approved' && mentoring_stored_tier($userId) !== null;
+}
+
+/** A top-tier tutor applies to mentor. @return array{ok:bool, error?:string} */
+function mentoring_apply(array $user, array $input): array
+{
+    $tier = mentoring_tier($user['id']);
+    if ($tier === null) {
+        return ['ok' => false, 'error' => t('mentoring.err_tier')];
+    }
+    $specialisms = array_values(array_intersect(MENTORING_AUDIENCES, (array) ($input['specialisms'] ?? [])));
+    $statement = trim((string) ($input['statement'] ?? ''));
+    if ($specialisms === []) {
+        return ['ok' => false, 'error' => t('mentoring.err_specialisms')];
+    }
+    if (mb_strlen($statement) < 80) {
+        return ['ok' => false, 'error' => t('mentoring.err_statement')];
+    }
+    $m = mentoring_mentor($user['id']);
+    if ($m !== null && in_array($m['status'], ['approved', 'suspended'], true)) {
+        return ['ok' => false, 'error' => t('mentoring.err_already')];
+    }
+    market_refresh_tutor($user['id']);
+    db_exec("INSERT INTO en_mentors (user_id, status, specialisms, statement, tier_at_review) VALUES (?, 'pending', ?, ?, ?)
+             ON DUPLICATE KEY UPDATE status = 'pending', specialisms = VALUES(specialisms), statement = VALUES(statement), tier_at_review = VALUES(tier_at_review),
+             reviewed_by = NULL, reviewed_at = NULL, review_note = NULL",
+        [$user['id'], json_encode($specialisms), mb_substr($statement, 0, 1500), $tier]);
+    audit('mentoring.applied', 'user', $user['id'], 'user', $user['id'], ['tier' => $tier]);
+    return ['ok' => true];
+}
+
+/** Admin decision on a mentor application (or suspend an approved mentor). */
+function mentoring_review(array $staff, string $userId, string $decision, string $note): array
+{
+    $m = mentoring_mentor($userId);
+    $map = ['approve' => 'approved', 'reject' => 'rejected', 'suspend' => 'suspended'];
+    if ($m === null || !isset($map[$decision]) || $staff['id'] === $userId) {
+        return ['ok' => false, 'error' => t('mentoring.err_not_found')];
+    }
+    if ($decision === 'approve' && mentoring_tier($userId) === null) {
+        return ['ok' => false, 'error' => t('mentoring.err_tier_now')];
+    }
+    if ($decision !== 'approve' && mb_strlen(trim($note)) < 5) {
+        return ['ok' => false, 'error' => t('mentoring.err_note')];
+    }
+    db_exec('UPDATE en_mentors SET status = ?, reviewed_by = ?, reviewed_at = UTC_TIMESTAMP(3), review_note = ? WHERE user_id = ?',
+        [$map[$decision], $staff['id'], mb_substr(trim($note), 0, 500) ?: null, $userId]);
+    if ($decision !== 'approve') {
+        db_exec("UPDATE en_mentor_offers SET status = 'paused' WHERE tutor_user_id = ? AND status = 'open'", [$userId]);
+    }
+    audit('mentoring.' . $map[$decision], 'staff', $staff['id'], 'user', $userId);
+    notify_in_app('user', $userId, 'tutoring', t('mentoring.n_review_title'), t('mentoring.n_review.' . $map[$decision]), '/tutor/mentoring', 'mentor-review:' . $userId . ':' . $map[$decision]);
+    return ['ok' => true];
+}
+
+/** Applications and mentors for the admin page. */
+function mentoring_mentors(?string $status = null): array
+{
+    $rows = db_all('SELECT m.*, u.display_name, u.email, t.tier FROM en_mentors m JOIN acc_users u ON u.id = m.user_id LEFT JOIN en_tutors t ON t.user_id = m.user_id'
+        . ($status !== null ? ' WHERE m.status = ?' : '') . " ORDER BY FIELD(m.status, 'pending', 'approved', 'suspended', 'rejected'), m.created_at", $status !== null ? [$status] : []);
+    foreach ($rows as &$r) {
+        $r['specialisms'] = json_decode((string) $r['specialisms'], true) ?: [];
+    }
+    return $rows;
+}
+
+// --- programmes (offers) -------------------------------------------------------------------------------------------
+
+function mentoring_offer(string $id): ?array
+{
+    return db_one('SELECT o.*, u.display_name AS tutor_name FROM en_mentor_offers o JOIN acc_users u ON u.id = o.tutor_user_id WHERE o.id = ?', [$id]);
+}
+
+/** One of the mentor's own programmes (for editing), or null. */
+function mentoring_own_offer(string $tutorId, string $id): ?array
+{
+    return db_one('SELECT * FROM en_mentor_offers WHERE id = ? AND tutor_user_id = ?', [$id, $tutorId]);
+}
+
+function mentoring_offers_for(string $tutorId): array
+{
+    return db_all("SELECT o.*, (SELECT COUNT(*) FROM en_mentor_subscriptions s WHERE s.offer_id = o.id AND s.status = 'active') AS mentees
+                   FROM en_mentor_offers o WHERE o.tutor_user_id = ? AND o.status <> 'closed' ORDER BY o.created_at DESC", [$tutorId]);
+}
+
+/** Create or edit a programme. @return array{ok:bool, errors?:array, id?:string} */
+function mentoring_offer_save(array $user, array $input): array
+{
+    if (!mentoring_can_offer($user['id'])) {
+        return ['ok' => false, 'errors' => ['title' => t('mentoring.err_not_approved')]];
+    }
+    $errors = [];
+    $title = trim((string) ($input['title'] ?? ''));
+    $audience = (string) ($input['audience'] ?? '');
+    $description = trim((string) ($input['description'] ?? ''));
+    $rate = (int) round((float) ($input['hourly_rate'] ?? 0) * 100);
+    $minutes = (int) ($input['session_minutes'] ?? 60);
+    $max = (int) ($input['max_mentees'] ?? 5);
+    $min = (int) config('payments.mentoring_rate_min_minor');
+    $maxRate = (int) config('payments.mentoring_rate_max_minor');
+    if (mb_strlen($title) < 5 || mb_strlen($title) > 120) {
+        $errors['title'] = t('mentoring.err_title');
+    }
+    if (!in_array($audience, MENTORING_AUDIENCES, true)) {
+        $errors['audience'] = t('mentoring.err_audience');
+    }
+    if (mb_strlen($description) < 40) {
+        $errors['description'] = t('mentoring.err_description');
+    }
+    if ($rate < $min || $rate > $maxRate) {
+        $errors['hourly_rate'] = t('mentoring.err_rate', ['min' => format_money($min), 'max' => format_money($maxRate)]);
+    }
+    if (!in_array($minutes, MENTORING_MINUTES, true)) {
+        $errors['session_minutes'] = t('mentoring.err_minutes');
+    }
+    if ($max < 1 || $max > 10) {
+        $errors['max_mentees'] = t('mentoring.err_max');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $subject = mb_substr(trim((string) ($input['subject'] ?? '')), 0, 60) ?: null;
+    $id = (string) ($input['id'] ?? '');
+    $existing = $id !== '' ? db_one('SELECT id FROM en_mentor_offers WHERE id = ? AND tutor_user_id = ?', [$id, $user['id']]) : null;
+    $status = in_array($input['status'] ?? 'open', ['open', 'paused', 'closed'], true) ? (string) ($input['status'] ?? 'open') : 'open';
+    if ($existing !== null) {
+        db_exec('UPDATE en_mentor_offers SET title = ?, audience = ?, subject = ?, description = ?, hourly_rate_minor = ?, session_minutes = ?, max_mentees = ?, status = ? WHERE id = ?',
+            [$title, $audience, $subject, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status, $id]);
+    } else {
+        $id = uuid7();
+        db_exec('INSERT INTO en_mentor_offers (id, tutor_user_id, title, audience, subject, description, hourly_rate_minor, session_minutes, max_mentees, status) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+            [$id, $user['id'], $title, $audience, $subject, mb_substr($description, 0, 1500), $rate, $minutes, $max, $status]);
+    }
+    audit('mentoring.offer_saved', 'user', $user['id'], 'mentor_offer', $id, ['rate' => $rate, 'status' => $status]);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Open programmes families can join: approved mentors who are still top tier. */
+function mentoring_browse(string $audience = ''): array
+{
+    $tiers = (array) config('payments.mentoring_tiers');
+    $in = implode(',', array_fill(0, count($tiers), '?'));
+    $params = $tiers;
+    $where = '';
+    if (in_array($audience, MENTORING_AUDIENCES, true)) {
+        $where = ' AND o.audience = ?';
+        $params[] = $audience;
+    }
+    return db_all("SELECT o.*, u.display_name AS tutor_name, t.tier, t.headline, m.specialisms,
+                   (SELECT COUNT(*) FROM en_mentor_subscriptions s WHERE s.offer_id = o.id AND s.status = 'active') AS mentees
+                   FROM en_mentor_offers o JOIN en_mentors m ON m.user_id = o.tutor_user_id AND m.status = 'approved'
+                   JOIN en_tutors t ON t.user_id = o.tutor_user_id AND t.tier IN ($in) JOIN acc_users u ON u.id = o.tutor_user_id
+                   WHERE o.status = 'open'$where ORDER BY FIELD(t.tier, 'platinum', 'gold'), o.hourly_rate_minor LIMIT 60", $params);   // sql: fixed fragment ($where is a constant clause)
+}
+
+// --- subscriptions -------------------------------------------------------------------------------------------------
+
+/** The platform fee for a mentor's tier. */
+function mentoring_fee_bps(string $tutorId): int
+{
+    $fees = (array) config('payments.mentoring_fee_bps');
+    return (int) ($fees[mentoring_stored_tier($tutorId) ?? 'gold'] ?? 2000);
+}
+
+/**
+ * A family asks for mentoring: hours per month and months; a waiting subscription is created for checkout.
+ * @return array{ok:bool, error?:string, id?:string}
+ */
+function mentoring_subscribe(array $user, string $offerId, string $learnerId, int $hours, int $months, string $note = ''): array
+{
+    $offer = mentoring_offer($offerId);
+    if ($offer === null || $offer['status'] !== 'open' || !mentoring_can_offer($offer['tutor_user_id'])) {
+        return ['ok' => false, 'error' => t('mentoring.err_closed')];
+    }
+    if (!billing_can_pay_for($user, $learnerId)) {
+        return ['ok' => false, 'error' => t('billing.not_your_child')];
+    }
+    if (!in_array($hours, (array) config('payments.mentoring_hours'), true) || !in_array($months, (array) config('payments.mentoring_months'), true)) {
+        return ['ok' => false, 'error' => t('mentoring.err_plan')];
+    }
+    if (db_one("SELECT 1 AS x FROM en_mentor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status = 'active'", [$offerId, $learnerId]) !== null) {
+        return ['ok' => false, 'error' => t('mentoring.err_already_in')];
+    }
+    $pending = db_one("SELECT id FROM en_mentor_subscriptions WHERE offer_id = ? AND learner_id = ? AND status = 'pending_payment'", [$offerId, $learnerId]);
+    $taken = (int) db_one("SELECT COUNT(*) AS n FROM en_mentor_subscriptions WHERE offer_id = ? AND status = 'active'", [$offerId])['n'];
+    if ($pending === null && $taken >= (int) $offer['max_mentees']) {
+        return ['ok' => false, 'error' => t('mentoring.err_full')];
+    }
+    $total = (int) $offer['hourly_rate_minor'] * $hours * $months;
+    $note = mb_substr(trim($note), 0, 800) ?: null;
+    if ($pending !== null) {
+        db_exec('UPDATE en_mentor_subscriptions SET hours_per_month = ?, months = ?, hourly_rate_minor = ?, total_minor = ?, platform_fee_bps = ?, needs_note = ?, payer_user_id = ? WHERE id = ?',
+            [$hours, $months, $offer['hourly_rate_minor'], $total, mentoring_fee_bps($offer['tutor_user_id']), $note, $user['id'], $pending['id']]);
+        return ['ok' => true, 'id' => $pending['id']];
+    }
+    $id = uuid7();
+    $org = db_one('SELECT org_id FROM prf_learner_profiles WHERE id = ?', [$learnerId])['org_id'] ?? null;
+    db_exec('INSERT INTO en_mentor_subscriptions (id, offer_id, tutor_user_id, learner_id, payer_user_id, org_id, hours_per_month, months, hourly_rate_minor, total_minor, platform_fee_bps, needs_note)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $offerId, $offer['tutor_user_id'], $learnerId, $user['id'], $org, $hours, $months, $offer['hourly_rate_minor'], $total, mentoring_fee_bps($offer['tutor_user_id']), $note]);
+    audit('mentoring.requested', 'user', $user['id'], 'mentor_subscription', $id, ['hours' => $hours, 'months' => $months], $org);
+    return ['ok' => true, 'id' => $id];
+}
+
+/** The invoice line for a waiting subscription the user pays for. */
+function mentoring_quote_line(array $user, string $subscriptionId): ?array
+{
+    $s = db_one("SELECT s.*, o.title, u.display_name AS tutor_name FROM en_mentor_subscriptions s JOIN en_mentor_offers o ON o.id = s.offer_id
+                 JOIN acc_users u ON u.id = s.tutor_user_id WHERE s.id = ? AND s.status = 'pending_payment' AND s.payer_user_id = ?", [$subscriptionId, $user['id']]);
+    if ($s === null || !billing_can_pay_for($user, $s['learner_id']) || !mentoring_can_offer($s['tutor_user_id'])) {
+        return null;
+    }
+    return ['description' => t('mentoring.line', ['title' => $s['title'], 'tutor' => $s['tutor_name'], 'hours' => $s['hours_per_month'], 'months' => $s['months'],
+            'rate' => format_money((int) $s['hourly_rate_minor'])]) . ' — ' . billing_learner_name($s['learner_id']),
+            'price_id' => null, 'quantity' => 1, 'unit' => (int) $s['total_minor'], 'item_type' => 'mentoring', 'item_ref' => $s['id'],
+            'learner_id' => $s['learner_id'], 'term_months' => (int) $s['months']];
+}
+
+/** Payment confirmed: start the subscription and hold the money in escrow by the minute. Returns [platform, tutor, held]. */
+function mentoring_activate_subscription(string $id, array $invoice): array
+{
+    $s = db_one('SELECT * FROM en_mentor_subscriptions WHERE id = ?', [$id]);
+    if ($s === null || $s['status'] !== 'pending_payment') {
+        return [0, 0];
+    }
+    $start = gmdate('Y-m-d');
+    $end = substr(billing_add_months($start . ' 00:00:00', (int) $s['months']), 0, 10);
+    db_exec("UPDATE en_mentor_subscriptions SET status = 'active', invoice_id = ?, starts_on = ?, ends_on = ? WHERE id = ?", [$invoice['id'], $start, $end, $id]);
+    escrow_hold_create('mentoring', $id, $invoice, $s['tutor_user_id'], $s['payer_user_id'], $s['learner_id'], $s['org_id'], (int) $s['total_minor'],
+        (int) $s['platform_fee_bps'], 'minute', (int) $s['hours_per_month'] * (int) $s['months'] * 60, $end);
+    emit_event('mentoring.activated', 'mentor_subscription', $id, ['hours' => (int) $s['hours_per_month'], 'months' => (int) $s['months']], $s['org_id']);
+    notify_in_app('user', $s['tutor_user_id'], 'tutoring', t('mentoring.n_paid_title'), t('mentoring.n_paid_body', ['name' => billing_learner_name($s['learner_id'])]), '/tutor/mentoring');
+    return [0, 0, (int) $s['total_minor']];
+}
+
+/** Cancel a subscription still waiting for payment. */
+function mentoring_subscription_cancel(array $user, string $id): bool
+{
+    $n = db_exec("UPDATE en_mentor_subscriptions SET status = 'cancelled' WHERE id = ? AND payer_user_id = ? AND status = 'pending_payment'", [$id, $user['id']]);
+    if ($n > 0) {
+        audit('mentoring.cancelled', 'user', $user['id'], 'mentor_subscription', $id);
+    }
+    return $n > 0;
+}
+
+const MENTORING_SUB_SELECT = "SELECT s.*, o.title, o.audience, o.session_minutes, u.display_name AS tutor_name, p.display_name AS learner_name,
+    COALESCE((SELECT SUM(x.minutes) FROM en_mentor_sessions x WHERE x.subscription_id = s.id AND x.status = 'completed'), 0) AS minutes_done,
+    COALESCE((SELECT SUM(x.minutes) FROM en_mentor_sessions x WHERE x.subscription_id = s.id AND x.status = 'scheduled'), 0) AS minutes_booked
+    FROM en_mentor_subscriptions s JOIN en_mentor_offers o ON o.id = s.offer_id JOIN acc_users u ON u.id = s.tutor_user_id
+    LEFT JOIN prf_learner_profiles p ON p.id = s.learner_id";
+
+function mentoring_subs_for_tutor(string $tutorId): array
+{
+    return db_all(MENTORING_SUB_SELECT . " WHERE s.tutor_user_id = ? AND s.status IN ('active','ended') ORDER BY s.status, s.ends_on DESC LIMIT 100", [$tutorId]);
+}
+
+function mentoring_subs_for_payer(string $userId): array
+{
+    return db_all(MENTORING_SUB_SELECT . " WHERE s.payer_user_id = ? AND s.status <> 'cancelled' ORDER BY FIELD(s.status, 'pending_payment', 'active', 'ended'), s.created_at DESC LIMIT 100", [$userId]);
+}
+
+/** Minutes bought over the whole subscription. */
+function mentoring_minutes_bought(array $s): int
+{
+    return (int) $s['hours_per_month'] * (int) $s['months'] * 60;
+}
+
+// --- sessions ------------------------------------------------------------------------------------------------------
+
+/** @return array{ok:bool, errors?:array, id?:string} */
+function mentoring_session_schedule(array $tutor, array $input): array
+{
+    $errors = [];
+    $s = db_one(MENTORING_SUB_SELECT . " WHERE s.id = ? AND s.tutor_user_id = ? AND s.status = 'active'", [(string) ($input['subscription_id'] ?? ''), $tutor['id']]);
+    if ($s === null) {
+        $errors['subscription_id'] = t('mentoring.err_sub');
+    }
+    $startsAt = tutoring_local_to_utc((string) ($input['date'] ?? ''), (string) ($input['time'] ?? ''));
+    if ($startsAt === null) {
+        $errors['date'] = t('tutoring.err_date');
+    } elseif (strtotime($startsAt . ' UTC') < time() + 600) {
+        $errors['date'] = t('tutoring.err_past');
+    } elseif ($s !== null && substr($startsAt, 0, 10) > $s['ends_on']) {
+        $errors['date'] = t('tutoring.err_after_booking', ['date' => format_date($s['ends_on'])]);
+    }
+    $minutes = (int) ($input['minutes'] ?? 0);
+    if (!in_array($minutes, MENTORING_MINUTES, true)) {
+        $errors['minutes'] = t('mentoring.err_minutes');
+    } elseif ($s !== null && (int) $s['minutes_done'] + (int) $s['minutes_booked'] + $minutes > mentoring_minutes_bought($s)) {
+        $errors['minutes'] = t('mentoring.err_hours_left', ['n' => max(0, mentoring_minutes_bought($s) - (int) $s['minutes_done'] - (int) $s['minutes_booked'])]);
+    }
+    $topic = trim((string) ($input['topic'] ?? ''));
+    if (mb_strlen($topic) < 3 || mb_strlen($topic) > 160) {
+        $errors['topic'] = t('tutoring.err_topic');
+    }
+    $link = trim((string) ($input['meeting_link'] ?? ''));
+    if ($link !== '' && (!filter_var($link, FILTER_VALIDATE_URL) || !str_starts_with($link, 'https://') || strlen($link) > 300)) {
+        $errors['meeting_link'] = t('tutoring.err_link');
+    }
+    if ($errors === [] && db_one("SELECT id FROM en_mentor_sessions WHERE tutor_user_id = ? AND status = 'scheduled'
+                                  AND starts_at < DATE_ADD(?, INTERVAL ? MINUTE) AND DATE_ADD(starts_at, INTERVAL minutes MINUTE) > ?",
+        [$tutor['id'], $startsAt, $minutes, $startsAt]) !== null) {
+        $errors['time'] = t('tutoring.err_overlap');
+    }
+    if ($errors !== []) {
+        return ['ok' => false, 'errors' => $errors];
+    }
+    $id = uuid7();
+    db_exec('INSERT INTO en_mentor_sessions (id, subscription_id, tutor_user_id, learner_id, starts_at, minutes, topic, meeting_link) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $s['id'], $tutor['id'], $s['learner_id'], $startsAt, $minutes, $topic, $link ?: null]);
+    audit('mentoring.session_scheduled', 'user', $tutor['id'], 'mentor_session', $id, ['starts_at' => $startsAt]);
+    notify_in_app('user', $s['payer_user_id'], 'tutoring', t('mentoring.n_session_title'), t('mentoring.n_session_body', ['name' => (string) $s['learner_name'], 'when' => tutoring_local($startsAt)]), '/parent/mentoring');
+    return ['ok' => true, 'id' => $id];
+}
+
+/** Complete a session that has started: notes for the family, and its minutes released from escrow. */
+function mentoring_session_complete(array $tutor, string $id, string $notes): array
+{
+    $x = db_one("SELECT * FROM en_mentor_sessions WHERE id = ? AND tutor_user_id = ?", [$id, $tutor['id']]);
+    $notes = trim($notes);
+    if ($x === null || $x['status'] !== 'scheduled') {
+        return ['ok' => false, 'error' => t('tutoring.err_not_found')];
+    }
+    if (strtotime($x['starts_at'] . ' UTC') > time()) {
+        return ['ok' => false, 'error' => t('tutoring.err_not_started')];
+    }
+    if (mb_strlen($notes) < 10) {
+        return ['ok' => false, 'error' => t('tutoring.err_notes')];
+    }
+    db_exec("UPDATE en_mentor_sessions SET status = 'completed', notes = ?, completed_at = UTC_TIMESTAMP(3) WHERE id = ?", [mb_substr($notes, 0, 1000), $id]);
+    escrow_release('mentoring', $x['subscription_id'], 'mentor_session', $id, (int) $x['minutes']);
+    audit('mentoring.session_completed', 'user', $tutor['id'], 'mentor_session', $id);
+    $profile = db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$x['learner_id']]);
+    if ($profile) {
+        learning_event($profile, 'examprep', 'completed', 'mentoring', $id, true, null, (int) $x['minutes'] * 60000, ['subject' => 'mentoring', 'title' => $x['topic']]);
+    }
+    return ['ok' => true];
+}
+
+/** The mentor or the paying family cancels an upcoming session; its minutes are free to book again. */
+function mentoring_session_cancel(array $user, string $id): array
+{
+    $x = db_one('SELECT x.*, s.payer_user_id FROM en_mentor_sessions x JOIN en_mentor_subscriptions s ON s.id = x.subscription_id WHERE x.id = ?', [$id]);
+    if ($x === null || $x['status'] !== 'scheduled' || ($x['tutor_user_id'] !== $user['id'] && $x['payer_user_id'] !== $user['id'])) {
+        return ['ok' => false, 'error' => t('tutoring.err_not_found')];
+    }
+    if (strtotime($x['starts_at'] . ' UTC') < time()) {
+        return ['ok' => false, 'error' => t('tutoring.err_started')];
+    }
+    db_exec("UPDATE en_mentor_sessions SET status = 'cancelled', cancelled_by = ? WHERE id = ?", [$user['id'], $id]);
+    audit('mentoring.session_cancelled', 'user', $user['id'], 'mentor_session', $id);
+    return ['ok' => true];
+}
+
+/** Sessions of a subscription (newest first). */
+function mentoring_sessions(string $subscriptionId): array
+{
+    return db_all('SELECT * FROM en_mentor_sessions WHERE subscription_id = ? ORDER BY starts_at DESC LIMIT 100', [$subscriptionId]);
+}
+
+/** Upcoming sessions for a mentor. */
+function mentoring_upcoming_for_tutor(string $tutorId): array
+{
+    return db_all("SELECT x.*, p.display_name AS learner_name, o.title FROM en_mentor_sessions x JOIN en_mentor_subscriptions s ON s.id = x.subscription_id
+                   JOIN en_mentor_offers o ON o.id = s.offer_id LEFT JOIN prf_learner_profiles p ON p.id = x.learner_id
+                   WHERE x.tutor_user_id = ? AND x.status = 'scheduled' ORDER BY x.starts_at LIMIT 50", [$tutorId]);
+}
+
+/** End subscriptions whose term is over (nightly, with the escrow run). */
+function mentoring_end_due(?string $today = null): int
+{
+    return db_exec("UPDATE en_mentor_subscriptions SET status = 'ended' WHERE status = 'active' AND ends_on <= ?", [$today ?? gmdate('Y-m-d')]);
+}

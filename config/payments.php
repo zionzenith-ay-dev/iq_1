@@ -55,6 +55,31 @@ return [
     'etutor_months' => [1, 3, 6],                   // terms a family can prepay
     // Royalties for tutor-created StudyMate subjects: tutor share of the usage-weighted plan revenue.
     'royalty_share_bps' => ['platinum' => 5000, 'gold' => 4000, 'silver' => 3000],
+    // Escrow (docs/billing.md §9e): tutoring money is held until each class is delivered. A delivered class waits this
+    // long for the family to raise a problem before it is released to the educator; holds close (and refund what was not
+    // delivered) this many days after the term ends.
+    'escrow' => [
+        'dispute_hours' => (int) env('ESCROW_DISPUTE_HOURS', '48'),
+        'close_grace_days' => 7,
+    ],
+    // How approved payouts reach educators' banks: paystack (Transfers API from the Paystack balance, default), kuda
+    // (Kuda Business API, for when funds are swept to a Kuda business account) or manual (finance downloads a bank file
+    // and marks the batch paid). Mock mode on local machines without keys. docs/paystack-integration.md §8–9.
+    'payout_provider' => env('PAYOUT_PROVIDER', 'paystack'),
+    'payout_min_minor' => 100000,                   // ₦1,000: smaller balances roll over to the next run
+    'kuda' => [
+        'base_url' => env('KUDA_BASE_URL', 'https://kuda-openapi.kuda.com/v2.1'),
+        'email' => env('KUDA_EMAIL', ''),
+        'api_key' => env('KUDA_API_KEY', ''),
+        'account_number' => env('KUDA_ACCOUNT_NUMBER', ''),
+    ],
+    // Mentoring (FR-EN-18): premium per-hour mentoring for special students, by approved platinum and gold tutors only.
+    'mentoring_tiers' => ['platinum', 'gold'],
+    'mentoring_rate_min_minor' => 800000,           // ₦8,000 per hour
+    'mentoring_rate_max_minor' => 6000000,          // ₦60,000 per hour
+    'mentoring_fee_bps' => ['platinum' => 1500, 'gold' => 2000],
+    'mentoring_months' => [1, 3],
+    'mentoring_hours' => [2, 4, 6, 8, 12],          // hours per month a family can buy
     // Authors' share of sales of the Resource Hub eBooks and workbooks they wrote (proposal; decision D-17).
     'author_share_bps' => 3000,
 ];

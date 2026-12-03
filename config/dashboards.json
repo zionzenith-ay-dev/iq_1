@@ -705,6 +705,30 @@
        ]
       },
       {
+       "path": "/parent/mentoring",
+       "label": "Mentoring",
+       "icon": "heart",
+       "step": "4.x",
+       "summary": "Premium one-to-one mentoring by approved top-tier tutors for special needs, gifted, exam-intensive and career mentoring, billed per hour",
+       "features": [
+        "Choose a programme",
+        "Buy hours per month",
+        "Sessions and notes"
+       ]
+      },
+      {
+       "path": "/parent/escrow",
+       "label": "Payments held",
+       "icon": "shield",
+       "step": "4.x",
+       "summary": "Tutoring, eTutoring and mentoring payments held in escrow and released one delivered class at a time; raise a problem before a class is released",
+       "features": [
+        "What is held and released",
+        "Raise a problem",
+        "Money back for classes not delivered"
+       ]
+      },
+      {
        "path": "/parent/billing",
        "label": "Family plan",
        "icon": "wallet",
@@ -1212,12 +1236,25 @@
        ]
       },
       {
+       "path": "/tutor/mentoring",
+       "label": "Mentoring",
+       "icon": "heart",
+       "step": "4.x",
+       "summary": "Premium per-hour mentoring for special students: apply (platinum and gold tutors, admin-approved), programmes, mentees, sessions paid from escrow",
+       "features": [
+        "Apply to mentor",
+        "Programmes and hourly rate",
+        "Schedule and complete sessions"
+       ]
+      },
+      {
        "path": "/tutor/payouts",
        "label": "Payouts",
        "icon": "wallet",
        "step": "4.x",
-       "summary": "Earnings from live tutoring and subject royalties",
+       "summary": "Earnings: escrow held and released per delivered class, payouts, subject royalties, bank account",
        "features": [
+        "Escrow balance",
         "Bank details",
         "Payout history"
        ]
@@ -2243,10 +2280,23 @@
        "label": "Payouts",
        "icon": "wallet",
        "step": "4.x",
-       "summary": "Tutor payouts: live tutoring and royalties; run monthly royalties",
+       "summary": "Tutor payouts: royalties and eTutor runs, approve, then send by Paystack Transfers, Kuda or bank file",
        "features": [
-        "Batches",
-        "Statements"
+        "Approve",
+        "Send transfers",
+        "Bank file"
+       ]
+      },
+      {
+       "path": "/finance/escrow",
+       "label": "Escrow",
+       "icon": "lock",
+       "step": "4.x",
+       "summary": "Tutoring escrow: money held for classes not yet delivered, releases waiting for the dispute window, problems to resolve, freeze a hold",
+       "features": [
+        "Held and releasing",
+        "Resolve problems",
+        "Run release and close"
        ]
       },
       {
@@ -2374,6 +2424,17 @@
        ]
       },
       {
+       "path": "/admin/mentors",
+       "label": "Mentors",
+       "icon": "heart",
+       "step": "4.x",
+       "summary": "Approve platinum and gold tutors to offer premium mentoring for special students",
+       "features": [
+        "Applications",
+        "Approve, reject or suspend"
+       ]
+      },
+      {
        "path": "/finance/refunds",
        "label": "Refunds to approve",
        "icon": "repeat",
@@ -2382,6 +2443,29 @@
        "features": [
         "Approve",
         "History"
+       ]
+      },
+      {
+       "path": "/finance/escrow",
+       "label": "Escrow",
+       "icon": "lock",
+       "step": "4.x",
+       "summary": "Tutoring escrow: money held for classes not yet delivered, releases waiting for the dispute window, problems to resolve, freeze a hold",
+       "features": [
+        "Held and releasing",
+        "Resolve problems",
+        "Run release and close"
+       ]
+      },
+      {
+       "path": "/finance/payouts",
+       "label": "Payouts to send",
+       "icon": "wallet",
+       "step": "4.x",
+       "summary": "Send payouts that finance approved (two-person rule): one transfer per educator by Paystack Transfers, Kuda or bank file",
+       "features": [
+        "Send",
+        "In flight"
        ]
       }
      ]

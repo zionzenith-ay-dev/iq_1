@@ -103,3 +103,71 @@ function paystack_refund(string $reference, int $amountMinor): string
     $data = paystack_request('POST', '/refund', ['transaction' => $reference, 'amount' => $amountMinor]);
     return (string) ($data['id'] ?? $data['transaction']['reference'] ?? $reference);
 }
+
+// --- Transfers: paying educators from the Paystack balance (docs/paystack-integration.md §8) ---------------------------
+
+/** Nigerian banks for the bank-details form: [code => name]. Mock mode returns a short fixed list. */
+function paystack_banks(): array
+{
+    if (paystack_mode() !== 'live') {
+        return ['058' => 'Guaranty Trust Bank', '044' => 'Access Bank', '033' => 'United Bank for Africa', '057' => 'Zenith Bank', '50211' => 'Kuda Microfinance Bank', '999992' => 'OPay'];
+    }
+    $banks = [];
+    foreach (paystack_request('GET', '/bank?country=nigeria&currency=NGN&perPage=100') as $b) {
+        if (!empty($b['active']) && empty($b['is_deleted'])) {
+            $banks[(string) $b['code']] = (string) $b['name'];
+        }
+    }
+    asort($banks);
+    return $banks;
+}
+
+/** Check a NUBAN account and return the name the bank holds for it (GET /bank/resolve). */
+function paystack_resolve_account(string $accountNumber, string $bankCode): string
+{
+    if (paystack_mode() !== 'live') {
+        return 'DEMO ACCOUNT ' . substr($accountNumber, -4);
+    }
+    $d = paystack_request('GET', '/bank/resolve?account_number=' . rawurlencode($accountNumber) . '&bank_code=' . rawurlencode($bankCode));
+    return (string) ($d['account_name'] ?? '');
+}
+
+/** Create (or fetch, for the same account) a transfer recipient; returns its recipient_code (POST /transferrecipient). */
+function paystack_create_recipient(string $name, string $accountNumber, string $bankCode): string
+{
+    if (paystack_mode() !== 'live') {
+        return 'RCP_mock' . substr(hash('sha256', $bankCode . $accountNumber), 0, 12);
+    }
+    $d = paystack_request('POST', '/transferrecipient', ['type' => 'nuban', 'name' => $name, 'account_number' => $accountNumber, 'bank_code' => $bankCode, 'currency' => 'NGN']);
+    return (string) ($d['recipient_code'] ?? '');
+}
+
+/**
+ * Send one transfer from the balance (POST /transfer). The reference is ours and unique per payout batch, so a retry
+ * never pays twice: Paystack rejects a reused reference. Returns [status, transfer_code]; status is success, pending,
+ * otp (the business has OTP on — finalise in the dashboard or switch OTP off for API payouts) or failed.
+ * @return array{0:string, 1:string}
+ */
+function paystack_transfer(string $recipientCode, int $amountMinor, string $reference, string $reason): array
+{
+    if (paystack_mode() !== 'live') {
+        return ['success', 'TRF_mock' . substr(hash('sha256', $reference), 0, 12)];
+    }
+    $d = paystack_request('POST', '/transfer', ['source' => 'balance', 'amount' => $amountMinor, 'recipient' => $recipientCode,
+        'reference' => $reference, 'reason' => mb_substr($reason, 0, 100), 'currency' => 'NGN']);
+    return [(string) ($d['status'] ?? 'pending'), (string) ($d['transfer_code'] ?? '')];
+}
+
+/** The Paystack balance available for transfers, in kobo (GET /balance). Mock: a large demo balance. */
+function paystack_balance(): int
+{
+    if (paystack_mode() !== 'live') {
+        return 1000000000;
+    }
+    foreach (paystack_request('GET', '/balance') as $b) {
+        if (($b['currency'] ?? '') === 'NGN') {
+            return (int) $b['balance'];
+        }
+    }
+    return 0;
+}

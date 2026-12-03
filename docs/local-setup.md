@@ -337,7 +337,7 @@ Arguments after `--` are passed to the script.
 | 31 | `parent@demo` → **Family plan** → Ada → Pro → 3 months → Pay → **Simulate successful payment** | Receipt page; Ada's plan shows Pro until 3 months from today; the receipt is under **Billing** |
 | 32 | Sign in as Ada (child login) → open **Mocks** or **TechKids** | Pages open; before paying they showed "This needs the Pro plan" |
 | 33 | `teacher@demo` → **Courses** → an unbooked course → 3 months → pay | Course page shows "Your access runs until …" |
-| 34 | `parent@demo` → **Find a tutor** → WAEC → book 3 months → pay | Booking **Active**; `tutor@demo` sees the learner under **Students** and three monthly payouts under **Payouts** |
+| 34 | `parent@demo` → **Find a tutor** → WAEC → book 3 months → pay | Booking **Active**; `tutor@demo` sees the learner under **Students**; under **Payouts** the payment is **held in escrow** (26 sessions) and released per completed session |
 | 30 | `school@demo` → **Appraisal cycles** → open a cycle → `teacher@demo` self-review → school **Review** and sign → teacher acknowledges | Status moves to **Signed off**; evidence, goals and observations show on both sides |
 
 ```bash
@@ -345,6 +345,8 @@ docker compose -f infra/compose.yml exec db mariadb -uiqskool -piqskool iqskool 
 ```
 
 ## 5. Demo accounts (after `seed-demo`)
+
+> **The full demo guide is [demo-accounts.md](demo-accounts.md)**: the three ways to sign in, every account and child, payments in the demo, and ready-made walkthroughs (escrow, disputes, payouts, mentoring). This section is the short version.
 
 Every demo account uses the password **`IQSkool-Demo-2026`**. They exist only in local and staging databases.
 

@@ -4,6 +4,7 @@
  * 1. Verify x-paystack-signature (HMAC-SHA512 of the raw body with the secret key) — reject otherwise.
  * 2. Store the event once (bil_provider_events is unique on provider + event id) and answer 200 quickly.
  * 3. For charge.success, confirm the invoice by verifying the reference with Paystack's API (never the body alone).
+ * 4. transfer.success / transfer.failed / transfer.reversed settle educator payouts sent from the balance (our reference).
  * Step 0.9 · docs/billing.md §6
  */
 declare(strict_types=1);
@@ -33,7 +34,14 @@ if (!$new) {
     exit;   // already handled
 }
 try {
-    $outcome = ($event['event'] ?? '') === 'charge.success' && $reference !== '' ? billing_confirm($reference) : 'ignored';
+    $type = (string) ($event['event'] ?? '');
+    if ($type === 'charge.success' && $reference !== '') {
+        $outcome = billing_confirm($reference);
+    } elseif (in_array($type, ['transfer.success', 'transfer.failed', 'transfer.reversed'], true) && $reference !== '') {
+        $outcome = 'payouts:' . payout_transfer_result($reference, substr($type, 9), is_string($event['data']['reason'] ?? null) ? $event['data']['reason'] : '');
+    } else {
+        $outcome = 'ignored';
+    }
     billing_webhook_done('paystack', $eventId);
     app_log('info', 'paystack_webhook', ['event' => $event['event'] ?? '', 'outcome' => $outcome]);
 } catch (Throwable $e) {

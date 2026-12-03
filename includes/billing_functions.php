@@ -56,7 +56,7 @@ function billing_plan_codes(): array
 }
 
 /**
- * Build the invoice lines for an item. $item: type (plan|course|resource|tutoring|etutoring), code/slug/booking, months, learners (list).
+ * Build the invoice lines for an item. $item: type (plan|course|resource|tutoring|etutoring|mentoring), code/slug/booking, months, learners (list).
  * For etutoring, booking is the waiting en_etutor_subscriptions id (its term was chosen when the place was asked for).
  * @return array{ok:bool, error?:string, lines?:list<array>, total?:int, title?:string}
  */
@@ -64,7 +64,7 @@ function billing_quote(array $user, array $item): array
 {
     $type = (string) ($item['type'] ?? '');
     $months = (int) ($item['months'] ?? 3);
-    if (!in_array($type, ['tutoring', 'etutoring'], true) && !in_array($months, billing_terms(), true)) {
+    if (!in_array($type, ['tutoring', 'etutoring', 'mentoring'], true) && !in_array($months, billing_terms(), true)) {
         return ['ok' => false, 'error' => t('billing.bad_term')];
     }
     $learners = array_values(array_unique(array_filter((array) ($item['learners'] ?? []), 'is_string')));
@@ -135,6 +135,14 @@ function billing_quote(array $user, array $item): array
             $title = t('billing.tutoring_line', ['tutor' => $tutor['display_name'] ?? '', 'exam' => strtoupper((string) $b['exam_code']), 'months' => $b['tenure_months']]);
             $lines = [['description' => $title, 'price_id' => null, 'quantity' => 1, 'unit' => (int) $b['total_minor'], 'item_type' => 'tutoring',
                        'item_ref' => $b['id'], 'learner_id' => $b['learner_id'], 'term_months' => (int) $b['tenure_months']]];
+            break;
+        case 'mentoring':
+            $line = mentoring_quote_line($user, (string) ($item['booking'] ?? ''));
+            if ($line === null) {
+                return ['ok' => false, 'error' => t('billing.not_for_sale')];
+            }
+            $title = $line['description'];
+            $lines = [$line];
             break;
         case 'etutoring':
             $line = etutor_quote_line($user, (string) ($item['booking'] ?? ''));
@@ -317,21 +325,27 @@ function billing_confirm(string $reference): string
         db_exec("UPDATE bil_payments SET status = 'succeeded', method = ? WHERE provider = ? AND provider_ref = ?", [$v['channel'], $provider, $invoice['checkout_ref']]);
         $platform = 0;
         $tutor = 0;
+        $held = 0;
         foreach (db_all('SELECT * FROM bil_invoice_lines WHERE invoice_id = ? AND fulfilled_at IS NULL', [$invoice['id']]) as $line) {
-            [$p, $t] = billing_fulfil_line($invoice, $line);
+            [$p, $t, $h] = billing_fulfil_line($invoice, $line) + [0, 0, 0];
             $platform += $p;
             $tutor += $t;
+            $held += $h;
             db_exec('UPDATE bil_invoice_lines SET fulfilled_at = CURRENT_TIMESTAMP(3) WHERE id = ?', [$line['id']]);
         }
-        // Double-entry ledger: cash in = platform revenue + amounts owed to tutors.
+        // Double-entry ledger: cash in = platform revenue + amounts owed to tutors + tutoring money held in escrow
+        // (released class by class, escrow_functions.php).
         $txn = uuid7();
         $entries = [['cash:' . $provider, (int) $invoice['total_minor']], ['revenue:sales', -$platform]];
         if ($tutor > 0) {
             $entries[] = ['payable:tutors', -$tutor];
         }
+        if ($held > 0) {
+            $entries[] = ['escrow:held', -$held];
+        }
         // Money for a line that could not be granted (e.g. a tutoring booking already paid on another invoice) is owed
         // back to the buyer: book it so the ledger balances, and flag it for finance (reconciliation lists it).
-        $unallocated = (int) $invoice['total_minor'] - $platform - $tutor;
+        $unallocated = (int) $invoice['total_minor'] - $platform - $tutor - $held;
         if ($unallocated > 0) {
             $entries[] = ['payable:refunds', -$unallocated];
             audit('billing.refund_due', 'system', null, 'invoice', $invoice['id'], ['amount' => $unallocated], $invoice['org_id']);
@@ -366,8 +380,9 @@ function billing_invoice_provider(string $invoiceId): string
 }
 
 /**
- * Grant what a paid line bought. Returns [platform revenue, tutor share] in kobo.
- * @return array{0:int,1:int}
+ * Grant what a paid line bought. Returns [platform revenue, tutor share, held in escrow] in kobo (tutoring, eTutoring
+ * and mentoring are held in escrow and released class by class; the third amount may be left out).
+ * @return array{0:int,1:int,2?:int}
  */
 function billing_fulfil_line(array $invoice, array $line): array
 {
@@ -441,6 +456,8 @@ function billing_fulfil_line(array $invoice, array $line): array
             return marketplace_activate_booking((string) $line['item_ref'], $invoice);
         case 'etutoring':
             return etutor_activate_subscription((string) $line['item_ref'], $invoice);
+        case 'mentoring':
+            return mentoring_activate_subscription((string) $line['item_ref'], $invoice);
     }
     return [$amount, 0];
 }

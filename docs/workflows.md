@@ -208,7 +208,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/play/wordgrid` | learner | Word Grid: IQSkool's own word board game |
 | ✅ | `/play/words` | learner | Word tiles: today's seven tiles, make words, server-checked against the reviewed word list |
 
-### Parent (12)
+### Parent (14)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -220,7 +220,9 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/parent/children` | parent | Parent: children list |
 | ✅ | `/parent/consent` | parent | Consents: every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it |
 | ✅ | `/parent/devices` | parent | Parent: trusted devices for child sign-in |
+| ✅ | `/parent/escrow` | parent | Payments held: what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time |
 | ✅ | `/parent/etutoring` | parent | Each child’s eTutoring: for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson), and the open classes of their educators |
+| ✅ | `/parent/mentoring` | parent | Mentoring: premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring |
 | ✅ | `/parent/reports` | parent | Parent reports: view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links |
 | ✅ | `/parent/tutors` | parent | Find a tutor: match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings |
 | ✅ | `/parent/wellbeing` | parent | Wellbeing settings: daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over |
@@ -273,13 +275,14 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/school/staff-cpd` | school | Staff courses: each teacher's course progress, completions and CPD hours |
 | ✅ | `/school/teachers` | school | School staff: teachers, administrators and appraisers with their classes; invite by email (they accept after signing in with that address); withdraw invitations; remove a role (never the last administrator) |
 
-### Tutor (8)
+### Tutor (9)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
 | ✅ | `/tutor` | tutor | Tutor home: marketplace eligibility (appraisal rank and required courses), tier perks, learners and earnings at a glance |
 | ✅ | `/tutor/listing` | tutor | Tutor listing: exams, subjects, monthly rate, sessions and capacity; go live when eligible |
-| ✅ | `/tutor/payouts` | tutor | Tutor earnings: monthly tutoring payouts and subject royalties |
+| ✅ | `/tutor/mentoring` | tutor | Mentoring: premium per-hour mentoring for special students, open only to platinum and gold EdNet tutors an admin has approved |
+| ✅ | `/tutor/payouts` | tutor | Tutor earnings: money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, and the bank account payouts go to |
 | ✅ | `/tutor/reviews` | tutor | Tutor reviews: average rating, distribution and comments from families |
 | ✅ | `/tutor/schedule` | tutor | Tutor week schedule: sessions by day, previous and next week |
 | ✅ | `/tutor/sessions` | tutor | Tutor sessions: schedule a session in an active booking; complete started sessions with notes and homework; cancel upcoming ones; recent sessions with ratings |
@@ -320,7 +323,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ◐ | `/sponsor/prizes` | sponsor | Olympiad prizes |
 | ◐ | `/sponsor/seats` | sponsor | Seats you fund and where they go |
 
-### Staff (52)
+### Staff (54)
 
 | | URL | Who | What it is for |
 |---|---|---|---|
@@ -339,6 +342,7 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/admin/demo-pipeline` | admin | Demo pipeline: readiness checks for a demo, then the journey to walk |
 | ✅ | `/admin/ednet` | admin | EdNet administration: CPD course status, issued credentials (revoke), educator resources (publish or remove) |
 | ✅ | `/admin/features` | admin | Feature switches: on for everyone, or early access per organisation |
+| ✅ | `/admin/mentors` | admin | Admin: mentors: review applications from platinum and gold tutors to offer premium per-hour mentoring for special students; approve (only while the tutor is still top tier), reject or suspend with a note |
 | ✅ | `/admin/orgs` | admin | Organisations: find schools, clubs and tutor organisations and verify them |
 | ✅ | `/admin/preview` | admin | Preview a role: read-only view of a role's dashboard groups and pages, and which are built |
 | ✅ | `/admin/resource-hub` | admin | Resource Hub catalogue: items, safety and privacy review, licence keys |
@@ -352,9 +356,10 @@ Every page, by section. ✅ built · ◐ working shell (tools coming) · ⬜ pla
 | ✅ | `/exam-manager/results` | exam-manager | Results: per exam, sittings, learners, average, readiness spread and predictions; item analysis (attempts and share correct per question, flagging those too hard or too easy) for one exam or all |
 | ✅ | `/finance` | finance | Finance home: cash in, monthly plan revenue, failed payments, refunds, plans ending soon |
 | ✅ | `/finance/affiliates` | finance | Affiliates: partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid |
+| ✅ | `/finance/escrow` | finance, admin | Finance: tutoring escrow: money held for classes not yet delivered, releases waiting for the family's dispute window, open disputes to resolve (release to the educator or refund the family), freeze a hold, and run the release-and-close job now |
 | ✅ | `/finance/invoices` | finance | School invoices: invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error |
 | ✅ | `/finance/orders` | finance | Orders: search invoices, see payment and refunds, request a refund |
-| ✅ | `/finance/payouts` | finance | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, and review pending payouts |
+| ✅ | `/finance/payouts` | finance, admin | Finance: tutor payouts: calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload) |
 | ✅ | `/finance/refunds` | finance, admin | Refunds: approve or reject refunds someone else requested; history |
 | ◐ | `/game-manager` | game-manager | Games and competitions overview |
 | ◐ | `/game-manager/contests` | game-manager | Contests |

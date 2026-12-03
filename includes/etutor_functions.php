@@ -418,8 +418,8 @@ function etutor_quote_line(array $user, string $subscriptionId): ?array
 }
 
 /**
- * Payment confirmed: start the place. The platform fee is revenue now; the educator's share is owed and paid month by
- * month for the lessons delivered (etutor_run_payouts()). Returns [platform, educator] amounts.
+ * Payment confirmed: start the place. The whole payment is held in escrow and released month by month for the lessons
+ * delivered (etutor_run_payouts()); lessons not delivered go back to the family. Returns [platform, educator, held].
  */
 function etutor_activate_subscription(string $id, array $invoice): array
 {
@@ -432,9 +432,11 @@ function etutor_activate_subscription(string $id, array $invoice): array
     db_exec("UPDATE en_etutor_subscriptions SET status = 'active', invoice_id = ?, starts_on = ?, ends_on = ? WHERE id = ?",
         [$invoice['id'], $start, etutor_add_months($start, (int) $s['months']), $id]);
     emit_event('etutoring.activated', 'etutor_subscription', $id, ['months' => (int) $s['months']], $s['org_id']);
+    escrow_hold_create('etutoring', $id, $invoice, $s['educator_user_id'], $s['payer_user_id'], $s['learner_id'], $s['org_id'], (int) $s['total_minor'],
+        (int) $s['platform_fee_bps'], 'lesson', max(1, (int) $s['lessons_per_month']) * max(1, (int) $s['months']), etutor_add_months($start, (int) $s['months']));
     $offer = etutor_offer($s['offer_id']);
     notify_in_app('user', $s['educator_user_id'], 'tutoring', t('etutor.n_paid_title'), t('etutor.n_paid_body', ['name' => billing_learner_name($s['learner_id']), 'class' => $offer['title'] ?? '']), '/teach/etutor/classroom');
-    return [$fee, (int) $s['total_minor'] - $fee];
+    return [0, 0, (int) $s['total_minor']];   // held in escrow; released month by month for the lessons delivered
 }
 
 /** A family cancels a place that is still waiting for payment. */
@@ -757,6 +759,30 @@ function etutor_run_payouts(string $period): array
         $share = intdiv((int) $s['total_minor'] - intdiv((int) $s['total_minor'] * (int) $s['platform_fee_bps'], 10000), max(1, (int) $s['months']));
         $promised = max(1, (int) $s['lessons_per_month']);
         $earned = intdiv($share * min($promised, $delivered[$s['offer_id']]), $promised);
+        $hold = escrow_hold_for('etutoring', $s['id']);
+        if ($hold !== null) {
+            // Escrow: release this month's delivered lessons now (the month is over) and give the rest back to the family.
+            if (db_one("SELECT 1 AS x FROM bil_escrow_entries WHERE hold_id = ? AND ref_type = 'period' AND ref_id = ?", [$hold['id'], $period]) !== null) {
+                continue;   // already run for this place and month
+            }
+            $done = min($promised, $delivered[$s['offer_id']]);
+            $entry = $done > 0 ? escrow_release('etutoring', $s['id'], 'period', $period, $done, 0) : null;
+            if ($entry !== null) {
+                db_tx(fn () => escrow_settle(db_one('SELECT * FROM bil_escrow_entries WHERE id = ?', [$entry]), ['etutoring', $s['id'], $period]));
+                $earned = (int) db_one('SELECT tutor_minor FROM bil_escrow_entries WHERE id = ?', [$entry])['tutor_minor'];
+            } else {
+                $earned = 0;
+            }
+            $short = $promised - $done;
+            if ($short > 0) {
+                $refundEntry = escrow_refund($hold['id'], 'period', $period, $short, t('escrow.reason_lessons', ['n' => $short, 'period' => $period]));
+                $owed += $refundEntry !== null ? (int) db_one('SELECT gross_minor FROM bil_escrow_entries WHERE id = ?', [$refundEntry])['gross_minor'] : 0;
+            }
+            $places++;
+            $paid += $earned;
+            continue;
+        }
+        // Places paid before escrow (no hold): the share was booked as owed to the educator when it was paid.
         $n = db_exec("INSERT IGNORE INTO en_payouts (id, tutor_user_id, source_type, source_id, period, amount_minor, status) VALUES (?, ?, 'etutoring', ?, ?, ?, 'pending')",
             [uuid7(), $s['educator_user_id'], $s['id'], $period, $earned]);
         if ($n === 0) {

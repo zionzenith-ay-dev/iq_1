@@ -3240,3 +3240,177 @@ ALTER TABLE ol_contests MODIFY kind VARCHAR(10) NOT NULL;
 ALTER TABLE ol_contests DROP CONSTRAINT IF EXISTS chk_contest_kind;
 ALTER TABLE ol_contests ADD CONSTRAINT chk_contest_kind CHECK (kind IN ('daily','weekly','monthly','qualifier','final','special'));
 
+-- 219_create_bil_escrow_holds
+CREATE TABLE IF NOT EXISTS bil_escrow_holds (
+  id UUID NOT NULL,
+  source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','etutoring','mentoring')),
+  source_id UUID NOT NULL,
+  invoice_id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  payer_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  org_id UUID NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'NGN',
+  total_minor BIGINT NOT NULL CHECK (total_minor >= 0),
+  fee_bps INT NOT NULL,
+  unit VARCHAR(8) NOT NULL CHECK (unit IN ('session','lesson','minute')),
+  units_total INT NOT NULL CHECK (units_total > 0),
+  units_released INT NOT NULL DEFAULT 0,
+  units_refunded INT NOT NULL DEFAULT 0,
+  released_minor BIGINT NOT NULL DEFAULT 0,
+  fee_minor BIGINT NOT NULL DEFAULT 0,
+  refunded_minor BIGINT NOT NULL DEFAULT 0,
+  status VARCHAR(8) NOT NULL DEFAULT 'holding' CHECK (status IN ('holding','frozen','closed')),
+  closes_on DATE NOT NULL,
+  closed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_escrow_source (source_type, source_id),
+  KEY ix_escrow_tutor (tutor_user_id, status),
+  KEY ix_escrow_payer (payer_user_id),
+  KEY ix_escrow_close (status, closes_on)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 220_create_bil_escrow_entries
+CREATE TABLE IF NOT EXISTS bil_escrow_entries (
+  id UUID NOT NULL,
+  hold_id UUID NOT NULL,
+  kind VARCHAR(8) NOT NULL CHECK (kind IN ('release','refund')),
+  ref_type VARCHAR(16) NOT NULL,
+  ref_id VARCHAR(40) NOT NULL,
+  units INT NOT NULL CHECK (units > 0),
+  gross_minor BIGINT NOT NULL,
+  tutor_minor BIGINT NOT NULL DEFAULT 0,
+  fee_minor BIGINT NOT NULL DEFAULT 0,
+  status VARCHAR(10) NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting','disputed','released','refunded','cancelled')),
+  release_after DATETIME(3) NOT NULL,
+  dispute_reason VARCHAR(500) NULL,
+  disputed_by UUID NULL,
+  disputed_at DATETIME(3) NULL,
+  resolved_by UUID NULL,
+  resolution VARCHAR(500) NULL,
+  payout_id UUID NULL,
+  refund_id UUID NULL,
+  done_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  UNIQUE KEY uq_escrow_entry (hold_id, kind, ref_type, ref_id),
+  KEY ix_escrow_due (status, release_after),
+  CONSTRAINT fk_escrow_entry_hold FOREIGN KEY (hold_id) REFERENCES bil_escrow_holds(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 221_alter_en_payouts_escrow
+ALTER TABLE en_payouts
+  MODIFY source_type VARCHAR(10) NOT NULL CHECK (source_type IN ('booking','royalty','adjustment','etutoring','referral','escrow')),
+  MODIFY status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','sending','paid','held','failed')),
+  ADD COLUMN transfer_ref VARCHAR(60) NULL AFTER provider_ref,
+  ADD COLUMN approved_by UUID NULL AFTER transfer_ref,
+  ADD COLUMN failure VARCHAR(255) NULL AFTER approved_by,
+  ADD KEY ix_payout_transfer (transfer_ref);
+
+-- 222_create_en_payout_accounts
+CREATE TABLE IF NOT EXISTS en_payout_accounts (
+  user_id UUID NOT NULL,
+  provider VARCHAR(12) NOT NULL CHECK (provider IN ('paystack','kuda','manual')),
+  bank_code VARCHAR(12) NOT NULL,
+  bank_name VARCHAR(80) NOT NULL,
+  account_name VARCHAR(120) NOT NULL,
+  account_last4 CHAR(4) NOT NULL,
+  account_number_enc VARBINARY(128) NOT NULL,
+  recipient_code VARCHAR(60) NULL,
+  currency CHAR(3) NOT NULL DEFAULT 'NGN',
+  verified_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 223_create_en_mentors
+CREATE TABLE IF NOT EXISTS en_mentors (
+  user_id UUID NOT NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'pending' CHECK (status IN ('pending','approved','rejected','suspended')),
+  specialisms JSON NOT NULL DEFAULT '[]',
+  statement VARCHAR(1500) NOT NULL,
+  tier_at_review VARCHAR(10) NULL,
+  reviewed_by UUID NULL,
+  reviewed_at DATETIME(3) NULL,
+  review_note VARCHAR(500) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (user_id),
+  KEY ix_mentor_status (status)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 224_create_en_mentor_offers
+CREATE TABLE IF NOT EXISTS en_mentor_offers (
+  id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  title VARCHAR(120) NOT NULL,
+  audience VARCHAR(16) NOT NULL CHECK (audience IN ('special_needs','gifted','exam_intensive','career','study_skills')),
+  subject VARCHAR(60) NULL,
+  description VARCHAR(1500) NOT NULL,
+  hourly_rate_minor BIGINT NOT NULL CHECK (hourly_rate_minor > 0),
+  session_minutes SMALLINT NOT NULL DEFAULT 60 CHECK (session_minutes IN (30,45,60,90,120)),
+  max_mentees SMALLINT NOT NULL DEFAULT 5,
+  status VARCHAR(8) NOT NULL DEFAULT 'open' CHECK (status IN ('open','paused','closed')),
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_mentor_offer_tutor (tutor_user_id, status),
+  KEY ix_mentor_offer_audience (status, audience)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 225_create_en_mentor_subscriptions
+CREATE TABLE IF NOT EXISTS en_mentor_subscriptions (
+  id UUID NOT NULL,
+  offer_id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  payer_user_id UUID NOT NULL,
+  org_id UUID NULL,
+  hours_per_month TINYINT NOT NULL CHECK (hours_per_month BETWEEN 1 AND 20),
+  months TINYINT NOT NULL CHECK (months IN (1,3)),
+  hourly_rate_minor BIGINT NOT NULL,
+  total_minor BIGINT NOT NULL,
+  platform_fee_bps INT NOT NULL,
+  needs_note VARCHAR(800) NULL,
+  status VARCHAR(16) NOT NULL DEFAULT 'pending_payment' CHECK (status IN ('pending_payment','active','ended','cancelled')),
+  invoice_id UUID NULL,
+  starts_on DATE NULL,
+  ends_on DATE NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_mentor_sub_tutor (tutor_user_id, status),
+  KEY ix_mentor_sub_payer (payer_user_id),
+  KEY ix_mentor_sub_learner (learner_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 226_create_en_mentor_sessions
+CREATE TABLE IF NOT EXISTS en_mentor_sessions (
+  id UUID NOT NULL,
+  subscription_id UUID NOT NULL,
+  tutor_user_id UUID NOT NULL,
+  learner_id UUID NOT NULL,
+  starts_at DATETIME(3) NOT NULL,
+  minutes SMALLINT NOT NULL CHECK (minutes BETWEEN 15 AND 180),
+  topic VARCHAR(160) NOT NULL,
+  meeting_link VARCHAR(300) NULL,
+  status VARCHAR(10) NOT NULL DEFAULT 'scheduled' CHECK (status IN ('scheduled','completed','cancelled')),
+  notes VARCHAR(1000) NULL,
+  cancelled_by UUID NULL,
+  completed_at DATETIME(3) NULL,
+  created_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3),
+  updated_at DATETIME(3) NOT NULL DEFAULT CURRENT_TIMESTAMP(3) ON UPDATE CURRENT_TIMESTAMP(3),
+  PRIMARY KEY (id),
+  KEY ix_mentor_session_tutor (tutor_user_id, starts_at),
+  KEY ix_mentor_session_sub (subscription_id),
+  CONSTRAINT fk_mentor_session_sub FOREIGN KEY (subscription_id) REFERENCES en_mentor_subscriptions(id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- 227_alter_bil_invoice_lines_mentoring
+ALTER TABLE bil_invoice_lines
+  MODIFY item_type VARCHAR(16) NULL CHECK (item_type IN ('plan','course','resource','tutoring','seat','etutoring','mentoring'));
+

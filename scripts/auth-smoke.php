@@ -511,8 +511,10 @@ if (paystack_mode() === 'mock') {
     pay_redirect($r['location']);
     $bk = db_one('SELECT * FROM en_bookings WHERE id = ?', [$booking]);
     check('payment activates the booking for 3 months', $bk['status'] === 'active' && $bk['ends_on'] > gmdate('Y-m-d', strtotime('+85 days')));
-    $payouts = db_all("SELECT amount_minor FROM en_payouts WHERE source_type = 'booking' AND source_id = ?", [$booking]);
-    check('tutor share scheduled monthly (3 payouts, platform fee kept)', count($payouts) === 3 && array_sum(array_column($payouts, 'amount_minor')) === (int) $bk['total_minor'] - intdiv((int) $bk['total_minor'] * (int) $bk['platform_fee_bps'], 10000));
+    $hold13 = escrow_hold_for('booking', $booking);
+    check('payment is held in escrow, one unit per promised session, nothing paid out upfront', $hold13 !== null && (int) $hold13['total_minor'] === (int) $bk['total_minor']
+        && (int) $hold13['units_total'] === (int) $bk['sessions_per_week'] * 13 && $hold13['unit'] === 'session'
+        && db_one("SELECT 1 AS x FROM en_payouts WHERE source_type = 'booking' AND source_id = ?", [$booking]) === null);
     $r = submit("/parent/tutors?child=$kid", '/handlers/booking-create', ['tutor' => $tutorId, 'learner' => $kid, 'exam' => 'waec-wassce', 'months' => 12]);
     check('tutoring tenure must be 3 or 6 months', $r['location'] === '/parent/tutors');
     fresh_session();
@@ -542,6 +544,9 @@ if (paystack_mode() === 'mock') {
     db_exec('UPDATE en_tutor_sessions SET starts_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 2 HOUR) WHERE id = ?', [$ses['id']]);   // the session has now happened
     submit('/tutor/sessions', '/handlers/tutor-session-complete', ['id' => $ses['id'], 'notes' => 'Covered factorising and the quadratic formula; strong on both.', 'homework' => 'Five past questions']);
     check('tutor completes the session with notes', db_one('SELECT status FROM en_tutor_sessions WHERE id = ?', [$ses['id']])['status'] === 'completed');
+    $rel14 = db_one("SELECT * FROM bil_escrow_entries WHERE ref_type = 'tutor_session' AND ref_id = ?", [$ses['id']]);
+    check('a completed session is released from escrow after the dispute window', $rel14 !== null && $rel14['status'] === 'waiting' && strtotime($rel14['release_after'] . ' UTC') > time() + 3600
+        && (int) $rel14['gross_minor'] === escrow_split((int) $hold13['total_minor'], (int) $hold13['units_total'], (int) $hold13['fee_bps'], 0, 1)[0]);
     submit('/tutor/sessions', '/handlers/tutor-session-schedule', ['topic' => "Cancel me $run"] + $form);
     $cancel = db_one('SELECT id FROM en_tutor_sessions WHERE topic = ?', ["Cancel me $run"])['id'] ?? '';
     fresh_session();
@@ -1931,10 +1936,14 @@ if (paystack_mode() === 'mock') {
     // Monthly payouts: the educator is paid for lessons delivered; the rest is owed back to the family.
     $p33 = (new DateTimeImmutable('now', $tz))->format('Y-m');
     $run33 = etutor_run_payouts($p33);
-    $share33 = intdiv(2400000 - intdiv(2400000 * 1500, 10000), 3);
     $pay33 = db_one("SELECT amount_minor FROM en_payouts WHERE source_type = 'etutoring' AND source_id = ? AND period = ?", [$sub33['id'], $p33]);
     $delivered33 = etutor_lessons_delivered($offer33['id'], $p33);
-    check('the monthly payout pays for lessons delivered', $pay33 !== null && (int) $pay33['amount_minor'] === intdiv($share33 * min(2, $delivered33), 2), "delivered $delivered33");
+    $esc33 = escrow_hold_for('etutoring', $sub33['id']);
+    check('the eTutor place is held in escrow (lessons per month × months)', $esc33 !== null && (int) $esc33['units_total'] === 6 && (int) $esc33['total_minor'] === 2400000);
+    check('the monthly payout pays for lessons delivered, released from escrow', $delivered33 === 0 ? $pay33 === null
+        : ($pay33 !== null && (int) $pay33['amount_minor'] === escrow_split(2400000, 6, 1500, 0, min(2, $delivered33))[1]), "delivered $delivered33");
+    check('lessons not delivered this month go back to the family', $delivered33 >= 2
+        || db_one("SELECT 1 AS x FROM bil_escrow_entries WHERE hold_id = ? AND kind = 'refund' AND ref_type = 'period' AND ref_id = ?", [$esc33['id'] ?? '', $p33]) !== null);
     check('payouts are safe to re-run', etutor_run_payouts($p33)['places'] === 0 && $run33['places'] >= 1);
 
     // Referral: a plan bought by a family that came through the educator's link earns the educator a share.
@@ -2218,6 +2227,99 @@ check('resigning ends the duel as a loss and it shows in the record', db_one('SE
 check('a learner can only play their own duel', wd_play(['id' => 'nobody'] + $wdLearner, $gid38, ['action' => 'swap'])['ok'] === false);
 $ol38 = get('/learn/olympiad')['body'];
 check('the Olympiad lists the annual Olympiad and special competitions apart from practice rounds', str_contains($ol38, 'The annual Olympiad') && str_contains($ol38, 'Special competitions') && str_contains($ol38, 'Independence Day'));
+
+// 39. Tutoring escrow (held until each class is delivered), mentoring for special students by approved top-tier
+// tutors (per-hour, prepaid, released per session), disputes, and payouts sent by transfer (step 4.x)
+if ($localSite) {
+    echo "Escrow, mentoring and payouts\n";
+    db()->exec((string) file_get_contents(IQS_ROOT . '/database/seeds/demo/tutoring_samples_escrow.sql'));   // test only: fresh demo hold
+    $tutor39 = auth_find_user_by_email('tutor@demo.iqskool.com');
+    $parent39 = auth_find_user_by_email('parent@demo.iqskool.com');
+    $waiting39 = db_one("SELECT e.* FROM bil_escrow_entries e JOIN bil_escrow_holds h ON h.id = e.hold_id WHERE h.source_id = '6c0f6c55-1e5a-5d5e-9a39-5c1d7f0b2a01' AND e.status = 'waiting'");
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'parent@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the family sees what is held and what was released, class by class', str_contains($pe = get('/parent/escrow')['body'], 'Payments held for your classes')
+        && str_contains($pe, 'Number bases and LCM/HCF') && str_contains($pe, 'Raise a problem'));
+    submit('/parent/escrow', '/handlers/escrow-dispute', ['id' => $waiting39['id'], 'reason' => 'short']);
+    check('a problem needs a real reason', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'waiting');
+    submit('/parent/escrow', '/handlers/escrow-dispute', ['id' => $waiting39['id'], 'reason' => "Smoke $run: the tutor joined 30 minutes late."]);
+    check('the family raises a problem before the class is released', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'disputed');
+    check('mentoring programmes are listed for families', str_contains($pm = get('/parent/mentoring')['body'], 'Maths confidence for learners with dyscalculia') && str_contains($pm, '₦15,000'));
+    $offer39 = db_one("SELECT id FROM en_mentor_offers WHERE tutor_user_id = ? AND audience = 'special_needs'", [$tutor39['id']])['id'];
+    db_exec("UPDATE en_mentor_subscriptions SET status = 'ended' WHERE offer_id = ? AND learner_id = '2461c84f-ba83-566a-882b-0a9db2d7a100' AND status = 'active'", [$offer39]);   // test only
+    $r = submit('/parent/mentoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 7, 'months' => 1]);
+    check('mentoring hours come from the set choices', $r['location'] === '/parent/mentoring');
+    $r = submit('/parent/mentoring', '/handlers/mentoring-subscribe', ['offer' => $offer39, 'learner' => '2461c84f-ba83-566a-882b-0a9db2d7a100', 'hours' => 4, 'months' => 1, 'note' => 'Finds word problems stressful.']);
+    preg_match('/booking=([0-9a-f-]+)/', (string) $r['location'], $mm);
+    $sub39 = $mm[1] ?? '';
+    check('asking for mentoring goes to checkout at hours × hourly rate', str_contains(get(local((string) $r['location']))['body'], '₦60,000'));
+    $r = submit(local((string) $r['location']), '/handlers/checkout-create', ['type' => 'mentoring', 'booking' => $sub39]);
+    pay_redirect($r['location']);
+    $h39 = escrow_hold_for('mentoring', $sub39);
+    check('paying starts mentoring and holds the money by the minute', db_one('SELECT status FROM en_mentor_subscriptions WHERE id = ?', [$sub39])['status'] === 'active'
+        && $h39 !== null && (int) $h39['units_total'] === 240 && (int) $h39['total_minor'] === 6000000);
+    $led39 = (int) db_one("SELECT COALESCE(SUM(amount_minor), 0) AS n FROM bil_ledger_entries WHERE account = 'escrow:held' AND source_id = ?", [$h39['invoice_id']])['n'];
+    check('the ledger books the payment as held, not as revenue', $led39 === -6000000);
+
+    fresh_session();
+    submit('/login', '/handlers/login', ['email' => 'tutor@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+    check('the approved mentor sees programmes and the new mentee', str_contains($tm = get('/tutor/mentoring')['body'], 'Approved mentor') && str_contains($tm, 'Finds word problems stressful.'));
+    submit('/tutor/mentoring', '/handlers/mentoring-offer', ['title' => "Smoke $run programme", 'audience' => 'career', 'description' => str_repeat('Career and university guidance. ', 3), 'hourly_rate' => 3000, 'session_minutes' => 60, 'max_mentees' => 3]);
+    check('the hourly rate must be in the premium band', db_one('SELECT id FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"]) === null);
+    submit('/tutor/mentoring', '/handlers/mentoring-offer', ['title' => "Smoke $run programme", 'audience' => 'career', 'description' => str_repeat('Career and university guidance. ', 3), 'hourly_rate' => 12000, 'session_minutes' => 60, 'max_mentees' => 3, 'status' => 'paused']);
+    check('an approved mentor creates a programme', (int) (db_one('SELECT hourly_rate_minor FROM en_mentor_offers WHERE title = ?', ["Smoke $run programme"])['hourly_rate_minor'] ?? 0) === 1200000);
+    db_exec("UPDATE en_mentor_sessions SET status = 'cancelled' WHERE tutor_user_id = ? AND status = 'scheduled'", [$tutor39['id']]);   // test only: free the time slots
+    $d39 = fn (int $days) => (new DateTimeImmutable("+$days days", new DateTimeZone('Africa/Lagos')))->format('Y-m-d');
+    foreach ([[2, 120, "Smoke $run A"], [3, 120, "Smoke $run B"], [4, 30, "Smoke $run C"]] as [$dd, $mins, $topic]) {
+        submit('/tutor/mentoring', '/handlers/mentoring-session', ['action' => 'schedule', 'subscription_id' => $sub39, 'date' => $d39($dd), 'time' => '11:00', 'minutes' => $mins, 'topic' => $topic]);
+    }
+    check('sessions fit inside the hours bought (4 h: two 2-hour sessions, then no more)', db_one('SELECT id FROM en_mentor_sessions WHERE topic = ?', ["Smoke $run B"]) !== null
+        && db_one('SELECT id FROM en_mentor_sessions WHERE topic = ?', ["Smoke $run C"]) === null);
+    $ms39 = db_one('SELECT id FROM en_mentor_sessions WHERE topic = ?', ["Smoke $run A"])['id'];
+    db_exec('UPDATE en_mentor_sessions SET starts_at = DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 3 HOUR) WHERE id = ?', [$ms39]);   // the session has now happened
+    submit('/tutor/mentoring', '/handlers/mentoring-session', ['action' => 'complete', 'id' => $ms39, 'notes' => 'Bar models for word problems; much calmer by the end.']);
+    $e39 = db_one("SELECT * FROM bil_escrow_entries WHERE ref_type = 'mentor_session' AND ref_id = ?", [$ms39]);
+    check('completing a session releases its minutes after the dispute window', $e39 !== null && (int) $e39['units'] === 120 && (int) $e39['gross_minor'] === 3000000
+        && (int) $e39['tutor_minor'] === 3000000 - intdiv(3000000 * 1500, 10000) && $e39['status'] === 'waiting');
+    check('a tutor who is not top tier cannot apply to mentor', mentoring_apply($parent39, ['specialisms' => ['gifted'], 'statement' => str_repeat('x', 90)])['ok'] === false);
+    submit('/tutor/payouts', '/handlers/payout-account', ['bank' => '058', 'account_number' => '01234']);
+    check('bank accounts need 10 digits', str_contains(get('/tutor/payouts')['body'], 'Where we pay you'));
+    submit('/tutor/payouts', '/handlers/payout-account', ['bank' => '058', 'account_number' => '0123456789']);
+    $acct39 = payout_account($tutor39['id']);
+    check('the bank account is checked and kept with only the last 4 digits shown', $acct39 !== null && $acct39['account_last4'] === '6789' && $acct39['recipient_code'] !== null
+        && str_contains(get('/tutor/payouts')['body'], '••••6789')
+        && auth_decrypt((string) db_one('SELECT account_number_enc FROM en_payout_accounts WHERE user_id = ?', [$tutor39['id']])['account_number_enc']) === '0123456789');
+    check('the tutor sees escrow held, releasing and released', str_contains($tp = get('/tutor/payouts')['body'], 'Held for classes still to teach') && str_contains($tp, 'Mentoring'));
+
+    $run39 = escrow_run(gmdate('Y-m-d H:i:s', time() + 3 * 86400));
+    $e39b = db_one('SELECT * FROM bil_escrow_entries WHERE id = ?', [$e39['id']]);
+    check('after the window the class becomes a payout', $run39['released'] >= 1 && $e39b['status'] === 'released'
+        && (int) db_one('SELECT amount_minor FROM en_payouts WHERE id = ?', [$e39b['payout_id']])['amount_minor'] === (int) $e39['tutor_minor']);
+    check('a disputed class is not released', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'disputed');
+    check('the escrow ledger balances (held = paid − released − fees − refunds)', (int) db_one("SELECT -COALESCE(SUM(amount_minor), 0) AS n FROM bil_ledger_entries WHERE account = 'escrow:held' AND source_id IN (?, ?)
+        OR (account = 'escrow:held' AND source_type = 'escrow' AND source_id IN (SELECT id FROM bil_escrow_entries WHERE hold_id = ?))", [$h39['invoice_id'], $h39['invoice_id'], $h39['id']])['n'] === escrow_held_minor(escrow_hold($h39['id'])));
+
+    staff_sign_in('finance@demo.iqskool.com');
+    check('finance sees the problem raised by the family', str_contains($fe = get('/finance/escrow')['body'], "Smoke $run: the tutor joined 30 minutes late."));
+    submit('/finance/escrow', '/handlers/escrow-resolve', ['id' => $waiting39['id'], 'decision' => 'refund', 'note' => 'Session shortened; refunded.']);
+    $hold39 = escrow_hold($waiting39['hold_id']);
+    check('resolving with a refund gives the class back to the family as a refund request', db_one('SELECT status FROM bil_escrow_entries WHERE id = ?', [$waiting39['id']])['status'] === 'cancelled'
+        && (int) $hold39['units_refunded'] === 1 && (int) $hold39['units_released'] === 2
+        && db_one("SELECT 1 AS x FROM bil_refunds WHERE requested_by = ? AND reason LIKE 'Escrow:%' AND status = 'requested'", [$parent39['id']]) !== null);
+    submit('/finance/payouts', '/handlers/payouts', ['action' => 'approve']);
+    check('finance approves pending payouts', db_one("SELECT status FROM en_payouts WHERE id = ?", [$e39b['payout_id']])['status'] === 'approved');
+    submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
+    check('the approver cannot send the same payouts (two-person rule)', db_one("SELECT status FROM en_payouts WHERE id = ?", [$e39b['payout_id']])['status'] === 'approved');
+    staff_sign_in('admin@demo.iqskool.com');
+    submit('/finance/payouts', '/handlers/payouts', ['action' => 'send']);
+    $po39 = db_one('SELECT * FROM en_payouts WHERE id = ?', [$e39b['payout_id']]);
+    check('a second person sends one transfer per educator and the payouts are paid', $po39['status'] === 'paid' && str_starts_with((string) $po39['transfer_ref'], 'IQS-PO-')
+        && db_one("SELECT 1 AS x FROM bil_ledger_entries WHERE source_type = 'payout' AND account = 'payable:tutors' AND amount_minor > 0 AND created_at > DATE_SUB(UTC_TIMESTAMP(3), INTERVAL 5 MINUTE)") !== null);
+    check('a repeated transfer result changes nothing', payout_transfer_result((string) $po39['transfer_ref'], 'success') === 0);
+    check('admins approve and suspend mentors', str_contains(get('/admin/mentors')['body'], 'Amina Tutor'));
+    submit('/admin/mentors', '/handlers/mentoring-review', ['user' => $tutor39['id'], 'decision' => 'suspend', 'note' => '']);
+    check('suspending needs a note', mentoring_mentor($tutor39['id'])['status'] === 'approved');
+}
 
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");

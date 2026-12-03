@@ -316,6 +316,46 @@
 
 ---
 
+#### PL-045 — Tutoring escrow, premium mentoring, Paystack and payout guide, demo-accounts doc
+
+**Prompt (verbatim):**
+
+> Escrow for tutoring as they register students across classes but take assigned classes. Put the demo login steps and options in the right doc file also . Also add the full paystack gateway integration guide for full payment operations and the ideal option to manage the escrow payout if paystack can not do it ( kuda or any options ). Also add mentoring subscription session for special students or special mentoring or tutoring classes at higher rate per hour billing ( only for approved top tier tutors in ednet ).
+
+**Interpretation and assumptions**
+- **"Escrow for tutoring":** families prepay for many classes, but tutors should be paid only for the classes they actually teach. So every tutoring payment (live booking, eTutor class, mentoring) is held, and each delivered class releases its share after a dispute window. Undelivered classes are refunded.
+- **Paystack has no escrow product,** so the escrow is IQSkool's own ledger. Money stays in the IQSkool Paystack balance until a payout is sent.
+- **"If Paystack can not do it (Kuda or any options)":** payouts are sent through a switchable provider: Paystack Transfers (the default), Kuda Business API, or a bank file. The guide compares five options and recommends one.
+- **"Demo login steps … in the right doc file":** a new `docs/demo-accounts.md`, linked from README, local-setup and auth-guide.
+- **"Mentoring … only for approved top tier tutors":** platinum or gold tutors only (by EdNet eligibility tier), and an admin must approve each mentor. Billing is per hour, at a higher rate band than ordinary tutoring.
+
+**What changed**
+- **Escrow** (`includes/escrow_functions.php`, migrations 219–220):
+  - Holds per booking, eTutor subscription or mentoring subscription. The unit is a session, a lesson or a minute.
+  - Releases after `ESCROW_DISPUTE_HOURS` (48); families raise a problem and finance releases or refunds; holds can be frozen.
+  - Cumulative rounding keeps the amounts exact. Ledger accounts: `escrow:held`, `payable:tutors`, `payable:refunds`.
+  - `scripts/escrow-run.php` runs hourly (ansible cron, deployment DP-18).
+  - Live bookings, tutoring sessions and eTutor monthly runs now go through escrow. Legacy eTutor subscriptions keep the old path.
+- **Payouts** (migrations 221–222):
+  - Educator bank accounts are verified by name enquiry and the number is stored encrypted.
+  - Finance approves and a different person sends (two-person rule). Admins now have **Payouts to send** in their menu.
+  - Paystack Transfers and recipients, a new Kuda adapter (`includes/payments/kuda_functions.php`), and a bank-file CSV.
+  - Transfer webhooks (`transfer.success`, `transfer.failed`, `transfer.reversed`) are handled.
+- **Mentoring** (`includes/mentoring_functions.php`, migrations 223–227):
+  - Mentor applications and admin review (`/admin/mentors`); programmes by audience (special needs, gifted, exam-intensive, career, study skills).
+  - ₦8,000–₦60,000 an hour; 2–12 hours a month for 1 or 3 months; platform fee 15% (platinum) or 20% (gold).
+  - Checkout type `mentoring`. Sessions are capped at the hours bought and release their minutes on completion.
+- **Pages:** `/parent/escrow`, `/parent/mentoring`, `/tutor/mentoring`, `/finance/escrow`, `/admin/mentors`; `/tutor/payouts` and `/finance/payouts` rewritten. There are 11 new handlers.
+- **Docs:**
+  - New: `docs/demo-accounts.md` (three ways to sign in, all accounts, children, demo payments, walkthroughs D1–D10) and `docs/paystack-integration.md` (money flow, keys, checkout, webhooks, refunds, reconciliation, disputes, transfers, escrow payout options A–E with a recommendation, Kuda setup, go-live checklist).
+  - Updated: billing.md §9e–9g, BL-24 and BL-25; changelog; deployment; `.env.example`.
+- **Demo data:** `tutoring_samples_escrow.sql` holds the demo booking in escrow with released and releasing classes. Amina (tutor@demo) is an approved mentor with two programmes.
+
+**Verification**
+- **Unit tests:** `EscrowFunctionsTest` and `MentoringFunctionsTest` (exact splits, fee bands, eligibility).
+- **Auth journeys:** journeys 13, 14 and 33 were updated for escrow. The new journey 39 covers a dispute, mentoring subscribe and pay, the session hour cap, releasing minutes, a bank account, the escrow run and ledger balance, a refund decision, approval, the two-person send, idempotent transfer results, and mentor review. All pass.
+- **Other checks:** lint, PHPUnit (818), architecture, generated-doc checks, smoke (75 URLs) and E2E (17) pass. The new pages were added to the accessibility run.
+
 #### PL-044 — Classic sidebar, one-click demo roles, sign-up without a wait
 
 **Prompt (verbatim):**

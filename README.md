@@ -85,7 +85,7 @@ Then `composer smoke`, `composer smoke:auth` and `composer test` in another term
 
 ## Demo logins
 
-After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.com`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.com`. **Faster:** open `/dev/login` (local and staging only, never production) to sign in as any demo account or child in one click, and use the two **Paystack demo families** (`paydemo1@`, `paydemo2@`) to try a payment: test checkout locally, or Paystack test mode with an `sk_test_` key. Full table: [local-setup §5](docs/local-setup.md).
+After `make seed-demo` / `composer seed-demo`, every role has an account with password **`IQSkool-Demo-2026`**: `learner@`, `parent@`, `teacher@` (also a parent), `tutor@`, `school@`, `club@`, `judge@`, `sponsor@`, `author@`, and staff `admin@`, `gamemgr@`, `exammgr@`, `safeguarding@`, `support@`, `finance@` — all `…@demo.iqskool.com`. Staff accounts need a 6-digit code: `composer totp -- admin@demo.iqskool.com`. **Faster:** open `/dev/login` (local and staging only, never production) to sign in as any demo account or child in one click, and use the two **Paystack demo families** (`paydemo1@`, `paydemo2@`) to try a payment: test checkout locally, or Paystack test mode with an `sk_test_` key. Every account, the one-click role buttons and the demo walkthroughs: **[docs/demo-accounts.md](docs/demo-accounts.md)**.
 
 ## Project structure
 
@@ -114,6 +114,8 @@ scaffold.py    Single source of truth for the file tree (`python3 scaffold.py --
 |---|---|
 | [a0_dev.md](docs/a0_dev.md) | Dev timeline: every step, page, migration and check |
 | [local-setup.md](docs/local-setup.md) | Run and test IQSkool locally |
+| [demo-accounts.md](docs/demo-accounts.md) | Demo sign-in: role buttons, every demo account and child, demo payments, walkthroughs |
+| [paystack-integration.md](docs/paystack-integration.md) | Paystack end to end: payments, webhooks, refunds, disputes, transfers, tutoring escrow and payout options (Kuda) |
 | [build-guide.md](docs/build-guide.md) | Conventions and how to add pages, handlers, migrations, modules |
 | [CLIENT_REQUIREMENTS.md](docs/CLIENT_REQUIREMENTS.md) | Requirements, KPIs, pricing, risks, open decisions |
 | [bipnov-vs-iqskool.md](docs/bipnov-vs-iqskool.md) | Bipnov vs IQSkool: stack, 3-year cost and revenue, value and impact, complementary features |

@@ -94,6 +94,7 @@ function tutoring_session_complete(array $tutor, string $id, string $notes, stri
     db_exec("UPDATE en_tutor_sessions SET status = 'completed', tutor_notes = ?, homework = ?, completed_at = CURRENT_TIMESTAMP(3) WHERE id = ?",
         [mb_substr($notes, 0, 1000), mb_substr(trim($homework), 0, 500) ?: null, $id]);
     audit('tutoring.session_completed', 'user', $tutor['id'], 'tutor_session', $id);
+    escrow_release('booking', $s['booking_id'], 'tutor_session', $id, 1);   // paid to the tutor after the family's dispute window
     $profile = db_one('SELECT * FROM prf_learner_profiles WHERE id = ?', [$s['learner_id']]);
     if ($profile) {
         learning_event($profile, 'examprep', 'completed', 'tutoring', $id, true, null, (int) $s['minutes'] * 60000, ['subject' => 'tutoring', 'title' => $s['topic']]);

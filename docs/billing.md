@@ -1,7 +1,7 @@
 # IQSkool — Billing
 
 > Owner: Finance lead + Tech lead · Last reviewed: 2026-11-19 · Status: Current
-> Purpose: plans, subscriptions, invoices, tax, refunds, ledger and reconciliation. Related: [ARCHITECTURE.md §9.4](./ARCHITECTURE.md) · [DATABASE.md §5.4](./DATABASE.md) · [OPERATIONS.md P10](./OPERATIONS.md) · `includes/billing_functions.php`
+> Purpose: plans, subscriptions, invoices, tax, refunds, ledger, reconciliation, tutoring escrow, mentoring and educator payouts. Paystack set-up end to end (payments, webhooks, refunds, transfers, escrow options incl. Kuda): [paystack-integration.md](./paystack-integration.md). Related: [ARCHITECTURE.md §9.4](./ARCHITECTURE.md) · [DATABASE.md §5.4](./DATABASE.md) · [OPERATIONS.md P10](./OPERATIONS.md) · `includes/billing_functions.php`
 
 ## 1. Price book (NGN)
 
@@ -74,7 +74,7 @@ Signature check → store raw (`bil_provider_events`, unique) → 200 → idempo
 
 ## 7. Ledger
 
-Double-entry rows in `bil_ledger_entries` for every movement (payment, refund, fee, revenue recognition). Each `txn_id` sums to zero; a nightly check fails loudly otherwise.
+Double-entry rows in `bil_ledger_entries` for every movement (payment, refund, fee, revenue recognition, escrow hold and release, educator payout). Accounts: `cash:<provider>`, `revenue:sales`, `escrow:held`, `payable:tutors`, `payable:refunds`. Each `txn_id` sums to zero; a nightly check fails loudly otherwise.
 
 ## 8. Reconciliation
 
@@ -93,21 +93,46 @@ Term revenue booked and recognised monthly over the term, **term renewal rate** 
 ## 9c. Tutor marketplace (step 4.x, brought forward)
 
 - **Who:** tutors in the **top 3% (Platinum), 10% (Gold) or 20% (Silver)** of educators ranked by their latest signed-off, non-self appraisal (appraiser's average rating), who have completed **Safeguarding Essentials, Assessment for Learning, and Lesson Planning that Works**. Tutors are appraised by a school or by the IQSkool tutor network (an organisation of type `tutor_org`). Tiers are recalculated whenever a tutor opens their dashboard; a tutor who drops out of the top 20% is paused.
-- **Live tutoring:** parents search by child, exam (any ExamPrep exam) and subject; matches are ranked by subject match, tier, appraisal score and spare capacity. Bookings are **3 or 6 months**, paid upfront. Platform fee 15% / 20% / 25% (Platinum / Gold / Silver); the rest is scheduled as equal monthly payouts (`en_payouts`, source `booking`). Capacity: 30 / 20 / 10 learners.
+- **Live tutoring:** parents search by child, exam (any ExamPrep exam) and subject; matches are ranked by subject match, tier, appraisal score and spare capacity. Bookings are **3 or 6 months**, paid upfront. Platform fee 15% / 20% / 25% (Platinum / Gold / Silver). The payment is **held in escrow** (§9e) and released one completed session at a time (2 sessions a week × 13 weeks a quarter = 26 sessions for 3 months); sessions never delivered go back to the family. Bookings paid before escrow keep their equal monthly payouts (source `booking`). Capacity: 30 / 20 / 10 learners.
 - **Tutor StudyMate subjects:** eligible tutors create subjects (level, optional exam, units), submit for review; authors publish or request changes. Published subjects appear for learners on plans with `tutor_subjects` (Elite, Genius, Family Plus).
 - **Royalties:** monthly (`scripts/royalties-run.php`, or Finance → Payouts): for each learner with a plan, the share of their StudyMate minutes spent in a tutor's subject × that learner's monthly plan revenue × the tutor's share (50% / 40% / 30%). Lines in `en_royalty_lines`; payouts in `en_payouts` (source `royalty`).
-- **Ledger:** tutoring payments split into `revenue:sales` (fee) and `payable:tutors`.
-- **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout method (Paystack Transfers recommended) and tutor KYC.
+- **Ledger:** tutoring payments are booked to `escrow:held`; each released session moves its value to `revenue:sales` (fee) and `payable:tutors`.
+- **Decisions needed:** D-16 course prices; D-17 tutoring fee and royalty percentages; D-18 payout KYC (the payout method is built: Paystack Transfers by default, §9g).
 
 ## 9d. eTutor (EdNet, step 2.4)
 
 - **Referral share:** an account that signed up (or first joined) through an educator's eTutor link is that educator's referral (`en_etutor_referrals`, first link wins). Plans that account buys within `payments.etutor_referral_days` (365) earn the educator `payments.etutor_referral_bps` (10%) of the line. It is booked as a pending payout (source `referral`), and the ledger moves that share from `revenue:sales` to `payable:tutors`.
-- **Direct eTutoring:** an educator's class has a monthly price, lessons a month and a class size. Families prepay 1, 3 or 6 months through checkout type `etutoring` (invoice line `item_type = etutoring`, `item_ref` = the waiting `en_etutor_subscriptions` row). On payment the platform fee (`payments.etutor_fee_bps`, 15%) is revenue and the rest is `payable:tutors`.
-- **Monthly payouts for lessons delivered:** `scripts/etutor-payouts.php` (cron on the 1st, or Finance → Payouts) pays, for each place covering the month: monthly share × lessons delivered ÷ lessons promised, capped at the full share (payout source `etutoring`).
-  - **Shortfalls:** whatever was not delivered is logged as `billing.refund_due` for finance. The run is safe to repeat.
+- **Direct eTutoring:** an educator's class has a monthly price, lessons a month and a class size. Families prepay 1, 3 or 6 months through checkout type `etutoring` (invoice line `item_type = etutoring`, `item_ref` = the waiting `en_etutor_subscriptions` row). On payment the whole amount is **held in escrow** (§9e), one unit per lesson promised (lessons a month × months).
+- **Monthly payouts for lessons delivered:** `scripts/etutor-payouts.php` (cron on the 1st, or Finance → Payouts) releases, for each place covering the month, the lessons delivered (at most the lessons promised) from escrow as a payout (source `etutoring`), less the platform fee (`payments.etutor_fee_bps`, 15%).
+  - **Shortfalls:** lessons not delivered that month are refunded from escrow (a refund request in the family's name for finance to approve). Places paid before escrow keep the old rule (share × delivered ÷ promised, the rest logged as `billing.refund_due`). The run is safe to repeat.
   - **End of term:** places past their end date are marked ended.
 - **Limits:** prices from `payments.etutor_price_min_minor` (₦3,000) to `payments.etutor_price_max_minor` (₦200,000) a month; up to 20 lessons a month and 50 students a class.
 - **Decision needed:** D-22, covering the fee, the referral share, and whether undelivered lessons are refunded or credited.
+
+## 9e. Tutoring escrow (step 4.x)
+
+Families pay upfront; IQSkool **holds** the money and releases it to the educator **one delivered class at a time**.
+Full guide, including where the money sits and the Kuda option: [paystack-integration.md §9](paystack-integration.md).
+
+- **Holds** (`bil_escrow_holds`): one per paid live-tutoring booking (unit: session), eTutor place (unit: lesson) or mentoring subscription (unit: minute). `units_total` is what was promised; the hold closes `payments.escrow.close_grace_days` (7) after the term ends.
+- **Releases** (`bil_escrow_entries`, kind `release`): completing a session (with notes) records a release that waits `ESCROW_DISPUTE_HOURS` (48) for the family; then the nightly `scripts/escrow-run.php` (or Finance → Escrow → **Release due classes**) turns it into a pending payout (source `escrow`). eTutor months are released at the monthly run with no extra wait.
+- **Disputes:** while a release waits, the family can **Raise a problem** (Parent → **Payments held**). Finance → **Escrow** resolves it: release to the educator, or refund the family. Finance can **freeze** a hold (nothing is released).
+- **Refunds:** when a hold closes, or a booking is cancelled, what was never delivered becomes a refund entry and a `bil_refunds` request in the family's name; a finance person approves it (§5). The ledger moves it from `escrow:held` to `payable:refunds` against the invoice, so the refund is paid from money already owed back.
+- **Exact amounts:** the value of the first *n* units is ⌊total × n ÷ units⌋ and the fee is cumulative too, so releases + fees + refunds always equal what was paid.
+- **Ledger:** payment → `escrow:held`; release → `payable:tutors` (educator share) + `revenue:sales` (fee); refund → `payable:refunds`.
+
+## 9f. Mentoring for special students (step 4.x, FR-EN-18)
+
+- **Who mentors:** only **platinum and gold** tutors (`payments.mentoring_tiers`, with the marketplace courses done) who apply at Tutor → **Mentoring** and are approved by an admin (Admin → **Mentors**). Approval needs the tutor to still be top tier; a suspended mentor's programmes are paused, and programmes of a tutor who drops out of the top tiers stop being listed.
+- **Programmes:** audience (special educational needs, gifted and talented, intensive exam coaching, career and university, study skills), hourly rate **₦8,000–₦60,000** (`payments.mentoring_rate_min_minor` / `_max_minor`), session length 30–120 minutes, up to 10 places.
+- **Buying:** a parent chooses **hours per month** (2, 4, 6, 8 or 12) for **1 or 3 months**; price = hours × months × hourly rate, paid at checkout (`item_type = mentoring`). Platform fee 15% (platinum) or 20% (gold).
+- **Delivery:** the mentor schedules sessions within the minutes bought (no overbooking), completes them with notes (shared with the family), and each completed session's minutes are released from escrow (§9e). Unused hours go back to the family when the subscription ends.
+
+## 9g. Paying educators (step 4.x)
+
+- **Bank details:** Tutor → **Payouts → Where we pay you**: bank + 10-digit NUBAN, checked by name enquiry; the Paystack transfer recipient is created; only the last 4 digits are shown and the number is stored encrypted.
+- **Run:** Finance → **Payouts**: **Approve** pending payouts, then a **different** person **Sends** them — one transfer per educator through `PAYOUT_PROVIDER` (`paystack` Transfers, `kuda` Business API, or `manual` bank file). Under ₦1,000 or without bank details waits for the next run.
+- **Confirmation:** Paystack `transfer.success` / `transfer.failed` / `transfer.reversed` webhooks (or Kuda status checks, or **Mark paid** for a bank file) settle the payouts; paid payouts move `payable:tutors` → `cash:<provider>` in the ledger.
 
 ## 10. Tests required
 
@@ -129,7 +154,7 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-08 | Receipt email | ✅ | 0.9 | `templates/emails/receipt.php` |
 | BL-09 | Plan gates on learner pages and inside StudyMate and TechKids | ✅ | 0.9 | `includes/dashboard_functions.php` · `includes/studymate_functions.php` · `includes/techkids_functions.php` · `templates/partials/plan-gate.php` |
 | BL-10 | EdNet course bookings with access end dates | ✅ | 2.4 | `includes/ednet_cpd_functions.php` · `public/handlers/cpd-enrol.php` |
-| BL-11 | Live tutoring bookings, monthly payouts and royalties | ✅ | 4.1 | `includes/marketplace_functions.php` · `scripts/royalties-run.php` · `public/finance/payouts.php` |
+| BL-11 | Live tutoring bookings (held in escrow, released per session) and royalties | ✅ | 4.1 | `includes/marketplace_functions.php` · `scripts/royalties-run.php` · `public/finance/payouts.php` |
 | BL-12 | Billing pages for adults and parents | ✅ | 0.8 | `public/account/billing.php` · `public/parent/billing.php` |
 | BL-13 | Renewal reminders 14 and 3 days before the end date — built: email, once each, grouped per buyer, can be switched off per plan; left: WhatsApp or SMS (with 1.4) | ◐ | 0.9 | `scripts/renewals.php` · `templates/emails/renewal-reminder.php` |
 | BL-14 | Sequential invoice numbers and 7.5% VAT lines — built: VAT included in every price is recorded on the invoice and shown on receipts; left: sequential numbers per legal entity | ◐ | 0.9 | `includes/billing_functions.php` · `config/payments.php` |
@@ -139,6 +164,8 @@ How this doc becomes code. **✅** built and tested · **◐** partly built (the
 | BL-18 | School seats, per-learner yearly invoices and PO numbers | ✅ | 2.5 | `public/school/seats.php` · `public/handlers/seats-assign.php` · `public/school/billing.php` · `public/finance/invoices.php` |
 | BL-19 | Flutterwave as the second gateway | ✅ | 2.5 | `includes/payments/flutterwave_functions.php` · `public/webhooks/flutterwave.php` |
 | BL-20 | Resource Hub library grants and affiliate commissions | ✅ | 2.7 | `public/handlers/library-grant.php` · `public/webhooks/affiliate-postback.php` · `includes/affiliate_functions.php` |
-| BL-21 | Tutor payouts through Paystack Transfers with KYC (D-18) | ☐ | 4.1 | `includes/marketplace_functions.php` |
+| BL-21 | Tutor payouts through Paystack Transfers (or Kuda, or a bank file) — built: verified bank accounts, approve and send by two people, transfer webhooks, ledger; left: tutor KYC beyond name enquiry (D-18) | ◐ | 4.1 | `includes/escrow_functions.php` · `includes/payments/paystack_functions.php` · `includes/payments/kuda_functions.php` · `public/finance/payouts.php` |
 | BL-22 | Prices in other currencies and Stripe for the diaspora (D-02) — built: Stripe adapter and webhook; left: non-NGN price book | ◐ | 3.5 | `includes/payments/stripe_functions.php` · `public/webhooks/stripe.php` |
-| BL-23 | eTutor: referral share on plans bought through an educator's link; direct eTutoring classes prepaid 1, 3 or 6 months; monthly payouts for lessons delivered, shortfalls listed as refunds due (D-22) | ✅ | 2.4 | `includes/etutor_functions.php` · `scripts/etutor-payouts.php` · `public/handlers/etutor-payouts-run.php` |
+| BL-23 | eTutor: referral share on plans bought through an educator's link; direct eTutoring classes prepaid 1, 3 or 6 months; monthly payouts for lessons delivered, shortfalls refunded from escrow (D-22) | ✅ | 2.4 | `includes/etutor_functions.php` · `scripts/etutor-payouts.php` · `public/handlers/etutor-payouts-run.php` |
+| BL-24 | Tutoring escrow: held per session, lesson or minute; released after a dispute window; disputes, freeze, refunds of undelivered classes; exact cumulative amounts | ✅ | 4.1 | `includes/escrow_functions.php` · `scripts/escrow-run.php` · `public/finance/escrow.php` · `public/parent/escrow.php` · `tests/Unit/EscrowFunctionsTest.php` |
+| BL-25 | Mentoring subscriptions for special students: approved platinum and gold mentors, per-hour premium rate, hours per month, sessions within hours bought, paid from escrow | ✅ | 4.1 | `includes/mentoring_functions.php` · `public/tutor/mentoring.php` · `public/parent/mentoring.php` · `public/admin/mentors.php` · `tests/Unit/MentoringFunctionsTest.php` |

@@ -68,6 +68,9 @@ function db_exec(string $sql, array $params = []): int
 function db_tx(callable $fn): mixed
 {
     $pdo = db();
+    if ($pdo->inTransaction()) {
+        return $fn($pdo);   // already inside a transaction: join it (the outer call commits or rolls back)
+    }
     $pdo->beginTransaction();
     try {
         $result = $fn($pdo);

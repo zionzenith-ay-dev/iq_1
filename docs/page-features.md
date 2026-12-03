@@ -4,7 +4,7 @@
 
 > What every page shows and does, who can open it, and what it is built from — read from each page's header comment and code. Related: [workflows.md](./workflows.md) · [dashboards.csv](./dashboards.csv) · [functionality-summary.md](./functionality-summary.md) · [progress-tracking.md](./progress-tracking.md)
 
-**253 pages:** 231 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
+**258 pages:** 236 ✅ built · 16 ◐ working shell (tools coming) · 6 ⬜ placeholder.
 
 Every page uses the layout for its role (public header and footer, the sign-in card, or the dashboard with the role menu), escapes output with `e()`, needs no inline script or style, and has a feature test in `tests/Feature/Pages/` (dashboard pages also in `tests/Feature/DashboardPagesTest.php`). Building blocks are `templates/partials/*` and `templates/sections/*`; see them all at `/admin/ui`.
 
@@ -14,14 +14,14 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 - [Account](#account) (9)
 - [Learner](#learner) (30)
 - [MindGames](#mindgames) (12)
-- [Parent](#parent) (12)
+- [Parent](#parent) (14)
 - [Teacher and EdNet](#teacher-and-ednet) (24)
 - [School](#school) (14)
-- [Tutor](#tutor) (8)
+- [Tutor](#tutor) (9)
 - [Author](#author) (11)
 - [Judge](#judge) (4)
 - [Sponsor](#sponsor) (4)
-- [Staff](#staff) (52)
+- [Staff](#staff) (54)
 - [Errors](#errors) (5)
 
 ## Public, sign-in and checkout
@@ -39,7 +39,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/careers` | ✅ | Careers (/careers). Open roles will come from the database once the jobs table exists | public | public | empty-state | — | 0.6 |
 | `/certificate` | ✅ | Printable certificate (/certificate?code=IQS-…): shows a signed EdNet course certificate and whether it verifies. Public so holders can share it with employers | public | public | — | — | 2.4 |
 | `/changelog` | ✅ | What's new (/changelog) | public | public | checklist | — | 0.6 |
-| `/checkout` | ✅ | Checkout (/checkout?type=plan\|course\|resource\|tutoring\|etutoring&code=…\|slug=…\|booking=…&months=3\|6\|12&learner=…). Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to Paystack | signed-in adults (children are asked to involve a parent) | sign-in | — | `/handlers/checkout-create` | 0.9 |
+| `/checkout` | ✅ | Checkout (/checkout?type=plan\|course\|resource\|tutoring\|etutoring\|mentoring&code=…\|slug=…\|booking=…&months=3\|6\|12&learner=…). Shows the order with term and learner choices; "Pay" posts to /handlers/checkout-create, which sends the payer to Paystack | signed-in adults (children are asked to involve a parent) | sign-in | — | `/handlers/checkout-create` | 0.9 |
 | `/checkout/return` | ✅ | Back from Paystack (/checkout/return?reference=…). Verifies the payment with Paystack before granting anything (the webhook does the same; whichever arrives first wins, the other is a no-op) | public | sign-in | — | — | 0.9 |
 | `/child-login` | ✅ | Child sign-in (/child-login): on a guardian-trusted device, the child taps their profile, then enters their PIN or taps their pictures. Untrusted devices see how a parent sets it up | public (trusted device) | sign-in | child-secret | `/handlers/child-login` | 0.7 |
 | `/children/add` | ✅ | A guardian adds a child (/children/add) or changes a child's sign-in (/children/add?id=…). Children get a PIN or picture password for trusted family devices; adding the child records the guardian's consent | parent | dashboard | child-secret, field | `/handlers/add-child`, `/handlers/verify-email` | 0.7 |
@@ -175,7 +175,9 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/parent/children` | ✅ | Parent: children list (/parent/children). Add a child, change PIN/pictures (also unlocks), open reports | parent | dashboard | — | `/handlers/parent-ai-helper` | 0.7 |
 | `/parent/consent` | ✅ | Consents (/parent/consent): every consent given for each child (account, AI helper, sharing with classes, voice), with its policy version and history, and a button to withdraw it (posts to /handlers/parent-consent-revoke) | parent | dashboard | — | `/handlers/parent-consent-revoke` | 1.5 |
 | `/parent/devices` | ✅ | Parent: trusted devices for child sign-in (/parent/devices). Trust this browser, see and remove devices | parent | dashboard | field | `/handlers/device-revoke`, `/handlers/trust-device` | 0.7 |
+| `/parent/escrow` | ✅ | Payments held (/parent/escrow): what the family paid for tutoring, eTutoring and mentoring is held by IQSkool and released to the educator one delivered class at a time. Families see each class released, can raise a problem within the dispute window, and see what came back for classes not delivered | parent | dashboard | — | `/handlers/escrow-dispute` | 4.x |
 | `/parent/etutoring` | ✅ | Each child’s eTutoring (/parent/etutoring): for each child, the educators they joined through an eTutor link, their direct eTutoring classes (pay for a waiting place, see this month's lessons delivered against those promised, homework, join a live lesson), and the open classes of their educators | parent | dashboard | etutor-learner | — | 2.4 |
+| `/parent/mentoring` | ✅ | Mentoring (/parent/mentoring?audience=): premium one-to-one mentoring by approved platinum and gold EdNet tutors for children with special educational needs, gifted children, intensive exam coaching, and career or study-skills mentoring. Billed per hour (hours per month × 1 or 3 months), paid upfront and held in escrow; unused hours come back | parent | dashboard | field | `/handlers/mentoring-session`, `/handlers/mentoring-subscribe` | 4.x |
 | `/parent/reports` | ✅ | Parent reports (/parent/reports?child=&type=study\|mindgames\|olympiad&days=): view each child's study, MindGames and Olympiad reports, print them, and create or turn off read-only share links | parent | dashboard | field, report, report-controls | `/handlers/report-share`, `/handlers/report-share-revoke` | 1.5 |
 | `/parent/tutors` | ✅ | Find a tutor (/parent/tutors?child=&exam=&subject=&months=): match a child with top-appraised tutors for any exam, book for 3 or 6 months and pay upfront; see existing bookings | parent | dashboard | field | `/handlers/booking-create`, `/handlers/tutor-session-cancel`, `/handlers/tutor-session-rate` | 4.x |
 | `/parent/wellbeing` | ✅ | Wellbeing settings (/parent/wellbeing?child=): daily learning time, bedtime window (Lagos time), whether the child's first name appears on leaderboards, and moderated class chat for 13s and over | parent | dashboard | field, form-field, tabs | `/handlers/parent-wellbeing-save` | 1.5 |
@@ -234,7 +236,8 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 |---|---|---|---|---|---|---|---|
 | `/tutor` | ✅ | Tutor home (/tutor): marketplace eligibility (appraisal rank and required courses), tier perks, learners and earnings at a glance | tutor | dashboard | — | — | 4.x |
 | `/tutor/listing` | ✅ | Tutor listing (/tutor/listing): exams, subjects, monthly rate, sessions and capacity; go live when eligible | tutor | dashboard | field | `/handlers/tutor-listing-save` | 4.x |
-| `/tutor/payouts` | ✅ | Tutor earnings (/tutor/payouts): monthly tutoring payouts and subject royalties | tutor | dashboard | earnings | — | 4.x |
+| `/tutor/mentoring` | ✅ | Mentoring (/tutor/mentoring): premium per-hour mentoring for special students, open only to platinum and gold EdNet tutors an admin has approved. Apply; once approved, create programmes (audience, hourly rate, session length, places), schedule sessions within the hours each family bought, and complete them with notes — each completed session is paid from escrow after the family's dispute window | tutor | dashboard | field | `/handlers/mentoring-apply`, `/handlers/mentoring-offer`, `/handlers/mentoring-session` | 4.x |
+| `/tutor/payouts` | ✅ | Tutor earnings (/tutor/payouts): money held in escrow for classes still to teach, classes delivered and waiting for the family's dispute window, payouts and their status, subject royalties, and the bank account payouts go to | tutor | dashboard | earnings, field | `/handlers/payout-account` | 4.x |
 | `/tutor/reviews` | ✅ | Tutor reviews (/tutor/reviews): average rating, distribution and comments from families | tutor | dashboard | — | — | 4.x |
 | `/tutor/schedule` | ✅ | Tutor week schedule (/tutor/schedule?week=YYYY-MM-DD): sessions by day, previous and next week | tutor | dashboard | — | — | 4.x |
 | `/tutor/sessions` | ✅ | Tutor sessions (/tutor/sessions): schedule a session in an active booking; complete started sessions with notes and homework; cancel upcoming ones; recent sessions with ratings | tutor | dashboard | field | `/handlers/tutor-session-cancel`, `/handlers/tutor-session-complete`, `/handlers/tutor-session-schedule` | 4.x |
@@ -294,6 +297,7 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/admin/demo-pipeline` | ✅ | Demo pipeline (/admin/demo-pipeline): readiness checks for a demo, then the journey to walk | admin | dashboard | — | — | L.1 |
 | `/admin/ednet` | ✅ | EdNet administration (/admin/ednet): CPD course status, issued credentials (revoke), educator resources (publish or remove) | admin | dashboard | — | `/handlers/admin-ednet-action` | 2.4 |
 | `/admin/features` | ✅ | Feature switches (/admin/features): on for everyone, or early access per organisation | admin | dashboard | — | `/handlers/admin-feature-toggle` | 0.10 |
+| `/admin/mentors` | ✅ | Admin: mentors (/admin/mentors): review applications from platinum and gold tutors to offer premium per-hour mentoring for special students; approve (only while the tutor is still top tier), reject or suspend with a note | admin | dashboard | — | `/handlers/mentoring-review` | 4.x |
 | `/admin/orgs` | ✅ | Organisations (/admin/orgs): find schools, clubs and tutor organisations and verify them | admin | dashboard | field | `/handlers/admin-org-verify` | 0.10 |
 | `/admin/preview` | ✅ | Preview a role (/admin/preview?role=…): read-only view of a role's dashboard groups and pages, and which are built | admin | dashboard | field | — | 0.10 |
 | `/admin/resource-hub` | ✅ | Resource Hub catalogue (/admin/resource-hub, ?edit=…\|?new=1): items, safety and privacy review, licence keys | admin | dashboard | field | `/handlers/resource-item-review`, `/handlers/resource-item-save` | 2.7 |
@@ -307,9 +311,10 @@ Every page uses the layout for its role (public header and footer, the sign-in c
 | `/exam-manager/results` | ✅ | Results (/exam-manager/results?days=&exam=): per exam, sittings, learners, average, readiness spread and predictions; item analysis (attempts and share correct per question, flagging those too hard or too easy) for one exam or all | exam-manager | dashboard | — | — | 2.1 |
 | `/finance` | ✅ | Finance home (/finance): cash in, monthly plan revenue, failed payments, refunds, plans ending soon | finance | dashboard | — | — | 0.10 |
 | `/finance/affiliates` | ✅ | Affiliates (/finance/affiliates, ?partner=<id> to edit): partners with commission, cookie window, privacy review and status; clicks (90 days), conversions and commission due or paid; import a partner's conversions report (CSV); mark approved commission as paid | finance | dashboard | field, form-field | `/handlers/affiliate-conversions-import`, `/handlers/affiliate-partner-save` | 2.7 |
+| `/finance/escrow` | ✅ | Finance: tutoring escrow (/finance/escrow): money held for classes not yet delivered, releases waiting for the family's dispute window, open disputes to resolve (release to the educator or refund the family), freeze a hold, and run the release-and-close job now (it also runs nightly: scripts/escrow-run.php) | finance, admin | dashboard | — | `/handlers/escrow-freeze`, `/handlers/escrow-resolve`, `/handlers/escrow-run` | 4.x |
 | `/finance/invoices` | ✅ | School invoices (/finance/invoices?status=open\|paid\|void\|all): invoices schools pay by bank transfer; record a transfer (opens the school's seats and books the ledger) or void an invoice raised in error. Overdue invoices are flagged | finance | dashboard | — | `/handlers/finance-invoice` | 2.5 |
 | `/finance/orders` | ✅ | Orders (/finance/orders, ?invoice=… for one): search invoices, see payment and refunds, request a refund | finance | dashboard | field | `/handlers/admin-refund` | 0.10 |
-| `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and eTutor class payouts, and review pending payouts | finance | dashboard | earnings | `/handlers/etutor-payouts-run`, `/handlers/royalties-run` | 4.x |
+| `/finance/payouts` | ✅ | Finance: tutor payouts (/finance/payouts): calculate monthly royalties and eTutor class payouts, approve pending payouts (escrow releases, eTutor months, royalties), then send them — one transfer per educator — through the payout provider (Paystack Transfers, Kuda, or a bank file for manual upload). The person who approves cannot send | finance, admin | dashboard | earnings | `/handlers/etutor-payouts-run`, `/handlers/payouts`, `/handlers/royalties-run` | 4.x |
 | `/finance/refunds` | ✅ | Refunds (/finance/refunds): approve or reject refunds someone else requested; history | finance, admin | dashboard | — | `/handlers/admin-refund` | 0.10 |
 | `/game-manager` | ◐ | Games and competitions overview | game-manager | dashboard | — | — | 2.2 |
 | `/game-manager/contests` | ◐ | Contests | game-manager | dashboard | — | — | 3.1 |
