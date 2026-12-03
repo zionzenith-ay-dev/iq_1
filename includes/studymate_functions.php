@@ -319,9 +319,11 @@ function sm_validate_content(): array
             $problems[] = "$name: class groups (stage) are only used in " . implode(', ', array_keys(SM_STAGES));
         } elseif ($stages !== []) {
             $order = array_map(fn ($t) => array_search($t['stage'] ?? '', $stages, true), $d['topics']);
+            $sorted = $order;
+            sort($sorted);
             if (in_array(false, $order, true)) {
                 $problems[] = "$name: every topic needs a class group (stage): " . implode(', ', $stages);
-            } elseif ($order !== (function (array $o): array { sort($o); return $o; })($order)) {
+            } elseif ($order !== $sorted) {
                 $problems[] = "$name: topics must be ordered by class group";
             } elseif ($d['status'] === 'full' && count(array_unique($order)) !== count($stages)) {
                 $problems[] = "$name: a full subject needs topics in every class group";
