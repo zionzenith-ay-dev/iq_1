@@ -20,10 +20,205 @@
   ],
   "topics": [
     {
+      "code": "rhyming-words-and-word-families",
+      "title": "Rhyming words and word families",
+      "summary": "Hear and find words that rhyme and build word families such as cat, hat and mat.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Words rhyme when they end with the same sound. Word families share the same ending.",
+        "sections": [
+          {
+            "heading": "Rhymes",
+            "body": [
+              "cat, hat and mat rhyme because they all end in “-at”. Say the words aloud and listen to the ending.",
+              "Rhyming helps reading and spelling: if you can read “sing”, you can read “ring” and “king”."
+            ]
+          },
+          {
+            "heading": "Word families",
+            "body": [
+              "Change the first letter to make new words: -an family: can, fan, man, pan, van."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which word rhymes with “cake”: lake, cat or kite?",
+          "steps": [
+            "“cake” ends with the sound “-ake”.",
+            "“lake” ends with “-ake” too."
+          ],
+          "answer": "lake"
+        },
+        "key_points": [
+          "Rhymes end with the same sound.",
+          "Change the first letter to build a word family.",
+          "Say words aloud to hear the rhyme."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which word rhymes with “sun”?",
+          "options": [
+            "sit",
+            "sad",
+            "sea",
+            "run"
+          ],
+          "answer": 3,
+          "hint": "Ends in -un.",
+          "explain": "“run”."
+        },
+        {
+          "q": "Which word is in the “-ig” family?",
+          "options": [
+            "pin",
+            "pan",
+            "pig",
+            "pot"
+          ],
+          "answer": 2,
+          "hint": "Ends in -ig.",
+          "explain": "“pig”."
+        },
+        {
+          "q": "Which word does NOT rhyme with “bell”?",
+          "options": [
+            "sell",
+            "ball",
+            "well",
+            "tell"
+          ],
+          "answer": 1,
+          "hint": "Listen to the ending.",
+          "explain": "“ball” ends in -all."
+        },
+        {
+          "q": "Change “m” in “mop” to “t”. What word do you get?",
+          "options": [
+            "top",
+            "tip",
+            "map",
+            "tap"
+          ],
+          "answer": 0,
+          "hint": "Swap the first sound.",
+          "explain": "“top”."
+        },
+        {
+          "q": "Which pair rhymes?",
+          "options": [
+            "book, bag",
+            "cook, cup",
+            "bag, big",
+            "book, cook"
+          ],
+          "answer": 3,
+          "hint": "Same ending sound.",
+          "explain": "book and cook."
+        }
+      ]
+    },
+    {
+      "code": "odd-one-out",
+      "title": "Odd one out",
+      "summary": "Pick the word that does not belong with the others and say why.",
+      "minutes": 20,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "In an odd-one-out question, all the words but one belong to the same group. Find the group, then find the word that does not fit.",
+        "sections": [
+          {
+            "heading": "Naming the group",
+            "body": [
+              "Mango, orange, pawpaw, carrot: three are fruits; carrot is a vegetable, so it is the odd one out.",
+              "Groups can be about meaning (animals, colours), word type (verbs, nouns) or spelling (all start with the same letter)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which is the odd one out: red, blue, chair, green?",
+          "steps": [
+            "Red, blue and green are colours.",
+            "A chair is furniture."
+          ],
+          "answer": "Chair"
+        },
+        "key_points": [
+          "Name the group in your head.",
+          "Check each word against the group.",
+          "Only one word should not fit."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Odd one out: lion, tiger, goat, leopard",
+          "options": [
+            "Lion",
+            "Tiger",
+            "Goat",
+            "Leopard"
+          ],
+          "answer": 2,
+          "hint": "Three are wild cats.",
+          "explain": "Lion, tiger and leopard are big cats; a goat is not."
+        },
+        {
+          "q": "Odd one out: run, jump, swim, table",
+          "options": [
+            "Run",
+            "Jump",
+            "Swim",
+            "Table"
+          ],
+          "answer": 3,
+          "hint": "Three are action words.",
+          "explain": "Table is a noun; the others are verbs."
+        },
+        {
+          "q": "Odd one out: Monday, Friday, April, Sunday",
+          "options": [
+            "Monday",
+            "Friday",
+            "April",
+            "Sunday"
+          ],
+          "answer": 2,
+          "hint": "Three are days.",
+          "explain": "April is a month."
+        },
+        {
+          "q": "Odd one out: shirt, trousers, spoon, cap",
+          "options": [
+            "Shirt",
+            "Trousers",
+            "Spoon",
+            "Cap"
+          ],
+          "answer": 2,
+          "hint": "Which can’t you wear?",
+          "explain": "A spoon is for eating; the others are clothes."
+        },
+        {
+          "q": "Odd one out: square, triangle, circle, eight",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Eight"
+          ],
+          "answer": 3,
+          "hint": "Three are shapes.",
+          "explain": "Eight is a number."
+        }
+      ]
+    },
+    {
       "code": "analogies",
       "title": "Analogies",
       "summary": "Find the word that completes a pair in the same way: hand is to glove as foot is to …",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "An analogy compares two pairs of words that are linked in the same way.",
         "sections": [
@@ -119,202 +314,11 @@
       ]
     },
     {
-      "code": "odd-one-out",
-      "title": "Odd one out",
-      "summary": "Pick the word that does not belong with the others and say why.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "In an odd-one-out question, all the words but one belong to the same group. Find the group, then find the word that does not fit.",
-        "sections": [
-          {
-            "heading": "Naming the group",
-            "body": [
-              "Mango, orange, pawpaw, carrot: three are fruits; carrot is a vegetable, so it is the odd one out.",
-              "Groups can be about meaning (animals, colours), word type (verbs, nouns) or spelling (all start with the same letter)."
-            ]
-          }
-        ],
-        "example": {
-          "question": "Which is the odd one out: red, blue, chair, green?",
-          "steps": [
-            "Red, blue and green are colours.",
-            "A chair is furniture."
-          ],
-          "answer": "Chair"
-        },
-        "key_points": [
-          "Name the group in your head.",
-          "Check each word against the group.",
-          "Only one word should not fit."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Odd one out: lion, tiger, goat, leopard",
-          "options": [
-            "Lion",
-            "Tiger",
-            "Goat",
-            "Leopard"
-          ],
-          "answer": 2,
-          "hint": "Three are wild cats.",
-          "explain": "Lion, tiger and leopard are big cats; a goat is not."
-        },
-        {
-          "q": "Odd one out: run, jump, swim, table",
-          "options": [
-            "Run",
-            "Jump",
-            "Swim",
-            "Table"
-          ],
-          "answer": 3,
-          "hint": "Three are action words.",
-          "explain": "Table is a noun; the others are verbs."
-        },
-        {
-          "q": "Odd one out: Monday, Friday, April, Sunday",
-          "options": [
-            "Monday",
-            "Friday",
-            "April",
-            "Sunday"
-          ],
-          "answer": 2,
-          "hint": "Three are days.",
-          "explain": "April is a month."
-        },
-        {
-          "q": "Odd one out: shirt, trousers, spoon, cap",
-          "options": [
-            "Shirt",
-            "Trousers",
-            "Spoon",
-            "Cap"
-          ],
-          "answer": 2,
-          "hint": "Which can’t you wear?",
-          "explain": "A spoon is for eating; the others are clothes."
-        },
-        {
-          "q": "Odd one out: square, triangle, circle, eight",
-          "options": [
-            "Square",
-            "Triangle",
-            "Circle",
-            "Eight"
-          ],
-          "answer": 3,
-          "hint": "Three are shapes.",
-          "explain": "Eight is a number."
-        }
-      ]
-    },
-    {
-      "code": "word-codes",
-      "title": "Word codes",
-      "summary": "Crack codes where letters or numbers stand for other letters.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "In a word code, each letter is swapped for another letter or a number. Find the rule, then use it.",
-        "sections": [
-          {
-            "heading": "Letter shifts",
-            "body": [
-              "If CAT is written DBU, each letter moves one place forward: C→D, A→B, T→U.",
-              "Write the alphabet across the top of your page so you can count places quickly."
-            ]
-          },
-          {
-            "heading": "Number codes",
-            "body": [
-              "If A = 1, B = 2, C = 3 …, then BAD = 2 1 4."
-            ]
-          }
-        ],
-        "example": {
-          "question": "If DOG is written EPH, how is PIG written?",
-          "steps": [
-            "D→E, O→P, G→H: each letter moves one place forward.",
-            "P→Q, I→J, G→H."
-          ],
-          "answer": "QJH"
-        },
-        "key_points": [
-          "Compare each letter with its code letter.",
-          "Count the steps forward or back.",
-          "Apply the same step to every letter."
-        ]
-      },
-      "practice": [
-        {
-          "q": "If BAT is written CBU, how is CAT written?",
-          "options": [
-            "DBU",
-            "DBT",
-            "CBU",
-            "DAU"
-          ],
-          "answer": 0,
-          "hint": "Each letter moves one forward.",
-          "explain": "C→D, A→B, T→U gives DBU."
-        },
-        {
-          "q": "If A = 1, B = 2, C = 3, what is CAB?",
-          "options": [
-            "312",
-            "321",
-            "123",
-            "213"
-          ],
-          "answer": 0,
-          "hint": "Write each letter’s number.",
-          "explain": "C = 3, A = 1, B = 2: 312."
-        },
-        {
-          "q": "If MAN is written NBO, how is SUN written?",
-          "options": [
-            "TVO",
-            "TUO",
-            "RTM",
-            "TVN"
-          ],
-          "answer": 0,
-          "hint": "One step forward.",
-          "explain": "S→T, U→V, N→O gives TVO."
-        },
-        {
-          "q": "If FISH is written EHRG, what rule is used?",
-          "options": [
-            "One letter forward",
-            "One letter back",
-            "Two letters forward",
-            "Letters reversed"
-          ],
-          "answer": 1,
-          "hint": "Compare F and E.",
-          "explain": "Each letter moves one place back."
-        },
-        {
-          "q": "If A = 1, B = 2 …, what word is 2 5 4?",
-          "options": [
-            "BED",
-            "BAD",
-            "BEE",
-            "DEB"
-          ],
-          "answer": 0,
-          "hint": "B is 2, E is 5, D is 4.",
-          "explain": "2 5 4 = B E D."
-        }
-      ]
-    },
-    {
       "code": "synonyms-and-antonyms",
       "title": "Synonyms and antonyms",
       "summary": "Choose words with the same or opposite meaning under time pressure.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Synonyms are words with the same or nearly the same meaning. Antonyms are words with opposite meanings.",
         "sections": [
@@ -413,6 +417,7 @@
       "title": "Sentence completion",
       "summary": "Pick the word that best completes a sentence so it makes sense.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "In sentence completion, choose the word that makes the sentence correct and sensible.",
         "sections": [
@@ -502,10 +507,111 @@
       ]
     },
     {
+      "code": "word-codes",
+      "title": "Word codes",
+      "summary": "Crack codes where letters or numbers stand for other letters.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "In a word code, each letter is swapped for another letter or a number. Find the rule, then use it.",
+        "sections": [
+          {
+            "heading": "Letter shifts",
+            "body": [
+              "If CAT is written DBU, each letter moves one place forward: C→D, A→B, T→U.",
+              "Write the alphabet across the top of your page so you can count places quickly."
+            ]
+          },
+          {
+            "heading": "Number codes",
+            "body": [
+              "If A = 1, B = 2, C = 3 …, then BAD = 2 1 4."
+            ]
+          }
+        ],
+        "example": {
+          "question": "If DOG is written EPH, how is PIG written?",
+          "steps": [
+            "D→E, O→P, G→H: each letter moves one place forward.",
+            "P→Q, I→J, G→H."
+          ],
+          "answer": "QJH"
+        },
+        "key_points": [
+          "Compare each letter with its code letter.",
+          "Count the steps forward or back.",
+          "Apply the same step to every letter."
+        ]
+      },
+      "practice": [
+        {
+          "q": "If BAT is written CBU, how is CAT written?",
+          "options": [
+            "DBU",
+            "DBT",
+            "CBU",
+            "DAU"
+          ],
+          "answer": 0,
+          "hint": "Each letter moves one forward.",
+          "explain": "C→D, A→B, T→U gives DBU."
+        },
+        {
+          "q": "If A = 1, B = 2, C = 3, what is CAB?",
+          "options": [
+            "312",
+            "321",
+            "123",
+            "213"
+          ],
+          "answer": 0,
+          "hint": "Write each letter’s number.",
+          "explain": "C = 3, A = 1, B = 2: 312."
+        },
+        {
+          "q": "If MAN is written NBO, how is SUN written?",
+          "options": [
+            "TVO",
+            "TUO",
+            "RTM",
+            "TVN"
+          ],
+          "answer": 0,
+          "hint": "One step forward.",
+          "explain": "S→T, U→V, N→O gives TVO."
+        },
+        {
+          "q": "If FISH is written EHRG, what rule is used?",
+          "options": [
+            "One letter forward",
+            "One letter back",
+            "Two letters forward",
+            "Letters reversed"
+          ],
+          "answer": 1,
+          "hint": "Compare F and E.",
+          "explain": "Each letter moves one place back."
+        },
+        {
+          "q": "If A = 1, B = 2 …, what word is 2 5 4?",
+          "options": [
+            "BED",
+            "BAD",
+            "BEE",
+            "DEB"
+          ],
+          "answer": 0,
+          "hint": "B is 2, E is 5, D is 4.",
+          "explain": "2 5 4 = B E D."
+        }
+      ]
+    },
+    {
       "code": "sequences-of-letters",
       "title": "Sequences of letters",
       "summary": "Find the pattern in a series of letters and continue it.",
       "minutes": 20,
+      "stage": "p5-6",
       "lesson": {
         "intro": "A letter sequence follows a rule, just like a number pattern. Use the place of each letter in the alphabet.",
         "sections": [

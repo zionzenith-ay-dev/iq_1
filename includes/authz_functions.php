@@ -12,7 +12,7 @@
  *   learner.pay        [learner]      a guardian, or the learner themself when 18+ (never a child session)
  *   report.share       [learner]      a guardian, or an 18+ learner (children never share)
  *   plan:<tier>        [learner]      learner.view + the learner's plan reaches the tier + consent
- *   studymate.topic    [learner, index]          learner.view + Free taster (index 0) or Pro+ + consent
+ *   studymate.topic    [learner, index, subject?] learner.view + Free taster (index 0, or first of a class group) or Pro+ + consent
  *   techkids.module    [learner, course, index]  learner.view + module 1 free, else the course tier + consent
  *   course:<slug>      —              the adult has active access to an EdNet course
  *   tutoring.session   [session]      the session's tutor, or the learner's guardian
@@ -118,7 +118,7 @@ function can(?array $user, string $ability, array $ctx = []): bool
     $index = (int) ($ctx['index'] ?? -1);
     $entitled = match ($name) {
         'plan' => $arg !== null && learner_has_tier($learnerId, $arg),
-        'studymate.topic' => $index >= 0 && sm_can_open($profile, $index),
+        'studymate.topic' => $index >= 0 && sm_can_open($profile, $index, is_array($ctx['subject'] ?? null) ? $ctx['subject'] : null),
         'techkids.module' => $index >= 0 && is_array($ctx['course'] ?? null) && techkids_can_open($profile, $ctx['course'], $index),
         default => false,
     };

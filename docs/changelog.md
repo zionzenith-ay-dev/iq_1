@@ -6,6 +6,16 @@
 ## Unreleased
 
 ### Added
+- **Every TechKids course is complete (23 of 23):** AI Engineering, Business Intelligence, Cloud Computing, IoT and Robotics, System Administration and Web3 were added. That makes 171 modules and 513 quiz questions.
+  - **AI Engineering:** uses self-hosted models only.
+  - **Web3:** uses test networks only, with no real money.
+  - **IoT and Robotics:** builds circuits in a simulator first and uses low-voltage power only.
+- **Elementary class groups:** StudyMate Elementary is organised as Primary 1–2, 3–4 and 5–6.
+  - **Content:** every topic belongs to a group. Nine new topics fill the early and late classes, for 56 Elementary topics in all: counting to 100, adding within 20, shapes and measures, simple sentences, summary writing, electricity and magnetism, Nigerian art and artists, counting and comparing groups, and rhyming words.
+  - **Subject page:** topics are grouped by class with progress for each group, and the learner's own group is marked.
+  - **Gap check:** tests a group and the groups before it. The roadmap closes earlier gaps first, then teaches the group.
+  - **Roadmaps and Free plan:** a roadmap can be made for one group alone. The Free taster opens the first topic of each group.
+  - **Database:** migration 215.
 - **High School complete:** Further Mathematics, Literature in English, Geography, Agricultural Science and Financial Accounting.
   - All 14 High School subjects now have lessons and practice: 30 complete subjects and 1,010 practice questions overall.
   - Mocks now draw on all of them: WAEC and NECO 140 questions each, JAMB 120.

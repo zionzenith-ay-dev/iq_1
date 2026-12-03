@@ -1,61 +1,484 @@
 {
   "slug": "cloud-computing",
   "title": "Cloud Computing",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "cloud-concepts",
       "title": "Cloud concepts",
       "summary": "What the cloud is: IaaS, PaaS, SaaS, regions and shared responsibility.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Computing as a service",
+          "body": [
+            "Cloud computing rents computing power, storage and software over the internet, paying for what you use.",
+            "Service models: IaaS (virtual machines), PaaS (a platform to run your code), SaaS (ready-made apps such as webmail). Deployment: public, private and hybrid clouds. Data centres in Africa (e.g. Lagos, Johannesburg) reduce latency for local users."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Sort the services",
+        "steps": [
+          "List eight services you know (webmail, online documents, a VPS).",
+          "Label each IaaS, PaaS or SaaS.",
+          "Explain one advantage and one risk of the cloud for a school."
+        ],
+        "check": "Eight correctly labelled services and a balanced advantage and risk."
+      },
+      "quiz": [
+        {
+          "q": "Webmail is an example of…",
+          "options": [
+            "PaaS",
+            "Hardware",
+            "SaaS",
+            "IaaS"
+          ],
+          "answer": 2,
+          "explain": "Ready-made software."
+        },
+        {
+          "q": "Renting a virtual machine is…",
+          "options": [
+            "IaaS",
+            "SaaS",
+            "A router",
+            "Bandwidth"
+          ],
+          "answer": 0,
+          "explain": "Infrastructure."
+        },
+        {
+          "q": "A key cloud benefit is…",
+          "options": [
+            "Free forever",
+            "No security needed",
+            "Paying for what you use",
+            "No internet needed"
+          ],
+          "answer": 2,
+          "explain": "Elastic, metered."
+        }
+      ]
     },
     {
       "code": "servers-and-containers",
       "title": "Servers and containers",
       "summary": "Virtual machines, containers and when to use each.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Virtual machines and containers",
+          "body": [
+            "A virtual machine (VM) runs a full operating system on shared hardware. A container packages an app with just what it needs and shares the host’s kernel, so it starts fast and is light.",
+            "A Dockerfile describes how to build a container image; you run the image as a container."
+          ],
+          "code": "FROM python:3.12-slim\nWORKDIR /app\nCOPY app.py .\nRUN pip install flask\nCMD [\"python\", \"app.py\"]\n\n# docker build -t hello-app .\n# docker run -p 8080:8080 hello-app"
+        }
+      ],
+      "challenge": {
+        "title": "Containerise a web app",
+        "steps": [
+          "Write a tiny web app that says hello.",
+          "Write a Dockerfile for it.",
+          "Build and run it locally, then open it in the browser."
+        ],
+        "check": "A Dockerfile that builds and runs the app on a local port."
+      },
+      "quiz": [
+        {
+          "q": "Containers start faster than VMs because they…",
+          "options": [
+            "Use more memory",
+            "Need a monitor",
+            "Share the host kernel",
+            "Have no code"
+          ],
+          "answer": 2,
+          "explain": "Lightweight."
+        },
+        {
+          "q": "The file that describes how to build an image is the…",
+          "options": [
+            "Dockerfile",
+            "README",
+            "index.html",
+            "hosts file"
+          ],
+          "answer": 0,
+          "explain": "Build instructions."
+        },
+        {
+          "q": "A running instance of an image is a…",
+          "options": [
+            "Bucket",
+            "Region",
+            "Container",
+            "Repository"
+          ],
+          "answer": 2,
+          "explain": "Image → container."
+        }
+      ]
     },
     {
       "code": "storage",
       "title": "Storage",
       "summary": "Object, block and file storage and choosing the right one.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Where data lives",
+          "body": [
+            "Block storage acts like a disk for a VM; file storage shares folders; object storage keeps files (objects) in buckets with URLs, ideal for images and backups.",
+            "Storage classes trade cost for speed: hot (frequent access) and cold or archive (rare access, cheaper)."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Choose the storage",
+        "steps": [
+          "For five needs (database disk, photo uploads, shared class folder, yearly backups, website images) choose block, file or object storage.",
+          "Pick hot or cold for each."
+        ],
+        "check": "Five needs matched to sensible storage types and classes."
+      },
+      "quiz": [
+        {
+          "q": "Photos uploaded by users are best kept in…",
+          "options": [
+            "Block storage only",
+            "RAM",
+            "A CPU",
+            "Object storage"
+          ],
+          "answer": 3,
+          "explain": "Buckets of objects."
+        },
+        {
+          "q": "Archive storage is…",
+          "options": [
+            "Only for passwords",
+            "Cheaper but slower to access",
+            "Faster and dearer",
+            "Free"
+          ],
+          "answer": 1,
+          "explain": "Rare access."
+        },
+        {
+          "q": "A VM’s disk uses…",
+          "options": [
+            "Object storage",
+            "Email",
+            "DNS",
+            "Block storage"
+          ],
+          "answer": 3,
+          "explain": "Disk-like."
+        }
+      ]
     },
     {
       "code": "databases",
       "title": "Databases",
       "summary": "Managed databases, backups and scaling.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Managed databases",
+          "body": [
+            "Relational databases (MySQL/MariaDB, PostgreSQL) store tables with SQL. NoSQL databases store documents, key–values or graphs for flexible data.",
+            "Managed database services handle backups, updates and replicas; you still design tables, indexes and access rules."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Pick a database",
+        "steps": [
+          "For three apps (school records, chat messages, a leaderboard) choose relational or NoSQL.",
+          "Justify each choice.",
+          "List two things a managed service does for you."
+        ],
+        "check": "Three justified choices and two managed-service benefits."
+      },
+      "quiz": [
+        {
+          "q": "Student records with clear relationships suit a…",
+          "options": [
+            "Text message",
+            "Relational database",
+            "Image file",
+            "Spreadsheet chart"
+          ],
+          "answer": 1,
+          "explain": "Tables and keys."
+        },
+        {
+          "q": "A managed database service usually handles…",
+          "options": [
+            "Your table design",
+            "Your app’s business rules",
+            "Nothing",
+            "Backups and updates"
+          ],
+          "answer": 3,
+          "explain": "Operations."
+        },
+        {
+          "q": "MariaDB is a…",
+          "options": [
+            "Firewall",
+            "Relational database",
+            "Programming language",
+            "Web browser"
+          ],
+          "answer": 1,
+          "explain": "SQL database."
+        }
+      ]
     },
     {
       "code": "networking",
       "title": "Networking",
       "summary": "Virtual networks, load balancers and DNS in the cloud.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Cloud networks",
+          "body": [
+            "A virtual private cloud (VPC) is your private network in the cloud, split into public and private subnets. Security groups act as firewalls for each server.",
+            "Load balancers share traffic across servers; a content delivery network (CDN) caches files near users."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Design a cloud network",
+        "steps": [
+          "Place a web server in a public subnet and a database in a private subnet.",
+          "Write security group rules (443 to the web server; database only from the web server).",
+          "Add a load balancer for two web servers."
+        ],
+        "check": "A diagram with subnets, correct rules and a load balancer."
+      },
+      "quiz": [
+        {
+          "q": "A database should usually sit in a…",
+          "options": [
+            "CDN",
+            "DNS record",
+            "Private subnet",
+            "Public subnet open to all"
+          ],
+          "answer": 2,
+          "explain": "Not reachable from the internet."
+        },
+        {
+          "q": "A load balancer…",
+          "options": [
+            "Shares traffic across servers",
+            "Stores backups",
+            "Writes code",
+            "Encrypts disks only"
+          ],
+          "answer": 0,
+          "explain": "Distributes requests."
+        },
+        {
+          "q": "A CDN speeds up sites by…",
+          "options": [
+            "Using one server only",
+            "Turning off HTTPS",
+            "Caching files close to users",
+            "Deleting images"
+          ],
+          "answer": 2,
+          "explain": "Edge caching."
+        }
+      ]
     },
     {
       "code": "security-and-identity",
       "title": "Security and identity",
       "summary": "Users, roles, keys and keeping cloud accounts secure.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Shared responsibility",
+          "body": [
+            "The provider secures the data centre and hardware; you secure your accounts, data, settings and code.",
+            "Identity and access management (IAM): give each person or service the least privilege it needs, use multi-factor authentication, never put keys in code, and encrypt data at rest and in transit."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Lock it down",
+        "steps": [
+          "Write IAM roles for a student, a teacher and a deploy robot with least privilege.",
+          "Move a secret key out of the code into a secret store or environment variable.",
+          "Turn on MFA for the admin account."
+        ],
+        "check": "Three least-privilege roles, no secrets in code and MFA enabled."
+      },
+      "quiz": [
+        {
+          "q": "Under shared responsibility, who secures your app’s settings?",
+          "options": [
+            "The users",
+            "You",
+            "Only the provider",
+            "Nobody"
+          ],
+          "answer": 1,
+          "explain": "Customer side."
+        },
+        {
+          "q": "Secret keys should be kept…",
+          "options": [
+            "In the README",
+            "In a public repository",
+            "In a chat",
+            "In a secret store, not in code"
+          ],
+          "answer": 3,
+          "explain": "Never commit secrets."
+        },
+        {
+          "q": "Least privilege means…",
+          "options": [
+            "Shared accounts",
+            "Only the access needed",
+            "Admin for everyone",
+            "No passwords"
+          ],
+          "answer": 1,
+          "explain": "Minimal rights."
+        }
+      ]
     },
     {
       "code": "cost-and-monitoring",
       "title": "Cost and monitoring",
       "summary": "Estimating cost, budgets, alerts and monitoring a service.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Keeping it healthy and affordable",
+          "body": [
+            "Monitor CPU, memory, errors and response time; set alerts when limits are crossed; keep logs.",
+            "Control cost: right-size servers, switch off what you do not use, set budgets and alerts, and use cheaper storage classes for old data."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Budget and alerts",
+        "steps": [
+          "Estimate the monthly cost of a small app (one server, a database, storage).",
+          "Set a budget alert at 80%.",
+          "Create an alert for high error rates."
+        ],
+        "check": "A cost estimate, a budget alert and an error-rate alert."
+      },
+      "quiz": [
+        {
+          "q": "Switching off unused servers mainly reduces…",
+          "options": [
+            "Security",
+            "Speed of light",
+            "Bandwidth limits",
+            "Cost"
+          ],
+          "answer": 3,
+          "explain": "Pay per use."
+        },
+        {
+          "q": "An alert should fire when…",
+          "options": [
+            "Only at night",
+            "A metric crosses a limit",
+            "Every second",
+            "Never"
+          ],
+          "answer": 1,
+          "explain": "Thresholds."
+        },
+        {
+          "q": "Logs help you…",
+          "options": [
+            "Make servers bigger",
+            "Hide errors",
+            "Reduce storage",
+            "Find out what went wrong"
+          ],
+          "answer": 3,
+          "explain": "Investigation."
+        }
+      ]
     },
     {
       "code": "deploy-a-project",
       "title": "Deploy a project",
       "summary": "Deploy a small web project in a sandbox account and document it.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "From code to live",
+          "body": [
+            "Continuous integration (CI) tests every change; continuous delivery (CD) deploys it automatically when tests pass.",
+            "A safe deployment uses a staging environment, environment variables for settings, health checks and an easy rollback."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Deploy your app",
+        "steps": [
+          "Push your container app to a repository.",
+          "Set up a CI pipeline that runs tests.",
+          "Deploy to a practice cloud account and add a health check."
+        ],
+        "check": "A deployed app with passing CI and a working health check."
+      },
+      "quiz": [
+        {
+          "q": "CI runs on every change to…",
+          "options": [
+            "Test the code",
+            "Delete the code",
+            "Change passwords",
+            "Buy servers"
+          ],
+          "answer": 0,
+          "explain": "Catch bugs early."
+        },
+        {
+          "q": "A staging environment is used to…",
+          "options": [
+            "Host the final users",
+            "Write documentation",
+            "Test before going live",
+            "Store backups only"
+          ],
+          "answer": 2,
+          "explain": "Rehearsal."
+        },
+        {
+          "q": "If a deployment breaks the site, you should…",
+          "options": [
+            "Roll back",
+            "Wait a week",
+            "Delete the database",
+            "Ignore it"
+          ],
+          "answer": 0,
+          "explain": "Restore quickly."
+        }
+      ]
     }
   ]
 }

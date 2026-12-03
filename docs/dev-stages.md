@@ -387,7 +387,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 
 **Done when:** Feature tests for every auth path pass; audit entries written
 
-168 files:
+169 files:
 
 - `database/migrations/171_create_acc_staff_roles.sql` — Staff roles: admin, game/exam manager, author, safeguarding, support, finance, ML
 - `database/migrations/172_create_acc_email_tokens.sql` — Single-use hashed email tokens: verify, reset, guardian consent
@@ -433,6 +433,7 @@ Files per step of [a0_dev.md](./a0_dev.md), with each step's Done-when check.
 - `database/migrations/212_create_mg_wordgrid_games.sql` — Word Grid games (practice and the weekly Cup board)
 - `database/migrations/213_create_mg_wordgrid_moves.sql` — Word Grid moves
 - `database/migrations/214_create_mg_cup_results.sql` — Weekly Cup final places and awards
+- `database/migrations/215_alter_sm_roadmaps_stage.sql` — Class group of a StudyMate roadmap (Elementary gap checks)
 - `docs/auth-guide.md` — Auth guide (D13)
 - `includes/auth_functions.php` — Registration, email verification, guardian consent, login, lockout, sessions, TOTP 2FA, password reset
 - `includes/authz_functions.php` — require_role(), can(): role, relationship, entitlement, consent

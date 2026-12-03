@@ -26,7 +26,7 @@
 | Back-end functions (includes) | 62 | 62 | 0 | 0 | 0 | 100% |
 | Configuration | 14 | 14 | 0 | 0 | 0 | 100% |
 | Database (generated SQL) | 6 | 6 | 0 | 0 | 0 | 100% |
-| Database migrations | 214 | 214 | 0 | 0 | 0 | 100% |
+| Database migrations | 215 | 215 | 0 | 0 | 0 | 100% |
 | Documentation | 73 | 73 | 0 | 0 | 0 | 100% |
 | Error pages | 6 | 6 | 0 | 0 | 0 | 100% |
 | Exam-manager pages | 6 | 6 | 0 | 0 | 0 | 100% |
@@ -55,7 +55,7 @@
 | Tests | 177 | 144 | 0 | 33 | 0 | 81% |
 | Translations | 104 | 32 | 0 | 72 | 0 | 31% |
 | Webhooks | 6 | 6 | 0 | 0 | 0 | 100% |
-| **All files** | **1685** | **1387** | **16** | **282** | **0** | **82%** |
+| **All files** | **1686** | **1388** | **16** | **282** | **0** | **82%** |
 
 The learner and tutor rows count their pages. The functions, handlers, templates, content and tests behind those pages are counted in their own areas below.
 

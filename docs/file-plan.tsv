@@ -465,6 +465,7 @@ database/migrations/211_alter_en_payouts_etutor.sql	migration	0	0.7	eTutor class
 database/migrations/212_create_mg_wordgrid_games.sql	migration	0	0.7	Word Grid games (practice and the weekly Cup board)
 database/migrations/213_create_mg_wordgrid_moves.sql	migration	0	0.7	Word Grid moves
 database/migrations/214_create_mg_cup_results.sql	migration	0	0.7	Weekly Cup final places and awards
+database/migrations/215_alter_sm_roadmaps_stage.sql	migration	0	0.7	Class group of a StudyMate roadmap (Elementary gap checks)
 database/migrations_ai/001_create_rag_chunks.sql	migration	2	2.3	Create table rag_chunks in the iqskool_ai database (VECTOR)
 database/migrations_ai/002_create_rag_prompt_templates.sql	migration	2	2.3	Create table rag_prompt_templates in the iqskool_ai database (VECTOR)
 database/migrations_ai/003_create_rag_eval_runs.sql	migration	2	2.3	Create table rag_eval_runs in the iqskool_ai database (VECTOR)

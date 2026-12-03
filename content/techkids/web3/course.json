@@ -1,55 +1,427 @@
 {
   "slug": "web3",
   "title": "Web3 (blockchain, smart contracts, dApps)",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "money-ledgers-and-trust",
       "title": "Money, ledgers and trust",
       "summary": "How money and ledgers work and the problem of trust.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Who keeps the record?",
+          "body": [
+            "Money is a shared record of who owns what. Banks keep central ledgers; people trust the bank and the regulator (in Nigeria, the Central Bank of Nigeria).",
+            "A distributed ledger is copied across many computers that agree on changes, so no single keeper controls it. This course uses test networks only: no real money."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Class ledger",
+        "steps": [
+          "Run a paper ledger of class points with one keeper.",
+          "Repeat with every pupil holding a copy and agreeing changes by vote.",
+          "Compare trust, speed and errors."
+        ],
+        "check": "A comparison of central and distributed record-keeping from the activity."
+      },
+      "quiz": [
+        {
+          "q": "A ledger is…",
+          "options": [
+            "A type of coin",
+            "A password",
+            "A website",
+            "A record of who owns what"
+          ],
+          "answer": 3,
+          "explain": "Record of transactions."
+        },
+        {
+          "q": "A distributed ledger is kept by…",
+          "options": [
+            "A single phone",
+            "Many computers that agree on changes",
+            "One bank only",
+            "Nobody"
+          ],
+          "answer": 1,
+          "explain": "Shared copies."
+        },
+        {
+          "q": "In this course, all practice uses…",
+          "options": [
+            "Real savings",
+            "Parents’ bank cards",
+            "School funds",
+            "Test networks with no real money"
+          ],
+          "answer": 3,
+          "explain": "Safety."
+        }
+      ]
     },
     {
       "code": "blockchain-basics",
       "title": "Blockchain basics",
       "summary": "Blocks, hashes, consensus and how a blockchain records data.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Blocks in a chain",
+          "body": [
+            "A blockchain groups transactions into blocks. Each block holds the hash of the previous one, so changing an old block breaks every link after it.",
+            "Consensus rules decide who adds the next block: proof of work (solving a costly puzzle) or proof of stake (validators lock up tokens)."
+          ],
+          "code": "import hashlib, json\ndef h(block): return hashlib.sha256(json.dumps(block, sort_keys=True).encode()).hexdigest()\ngenesis = {\"i\": 0, \"data\": \"start\", \"prev\": \"0\"}\nblock1 = {\"i\": 1, \"data\": \"Ada→Bayo 5\", \"prev\": h(genesis)}\nprint(block1[\"prev\"][:12])"
+        }
+      ],
+      "challenge": {
+        "title": "Tamper test",
+        "steps": [
+          "Build a three-block chain with the Python code.",
+          "Change the data in block 1.",
+          "Show that block 2’s stored previous hash no longer matches."
+        ],
+        "check": "A chain where tampering is detected by mismatched hashes."
+      },
+      "quiz": [
+        {
+          "q": "Each block stores the hash of the…",
+          "options": [
+            "Website",
+            "Previous block",
+            "Next block",
+            "User’s password"
+          ],
+          "answer": 1,
+          "explain": "Links the chain."
+        },
+        {
+          "q": "Changing an old block…",
+          "options": [
+            "Is unnoticed",
+            "Makes it faster",
+            "Adds money",
+            "Breaks the links after it"
+          ],
+          "answer": 3,
+          "explain": "Hashes change."
+        },
+        {
+          "q": "Validators locking up tokens to add blocks is…",
+          "options": [
+            "Proof of address",
+            "Proof of stake",
+            "Proof of work",
+            "Proof of age"
+          ],
+          "answer": 1,
+          "explain": "Staking."
+        }
+      ]
     },
     {
       "code": "wallets-and-keys-test-only",
       "title": "Wallets and keys (test only)",
       "summary": "Wallets, public and private keys on a test network only, no real money.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Keys, not coins",
+          "body": [
+            "A wallet holds key pairs. The public address can be shared to receive; the private key (or seed phrase) signs transactions and must never be shared.",
+            "Anyone with the seed phrase controls the wallet. Use test wallets and test tokens only; never type a real seed phrase into a website."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Test wallet",
+        "steps": [
+          "Create a test wallet in the IQSkool lab.",
+          "Get free test tokens from the lab faucet.",
+          "Send test tokens to a classmate’s address and view the transaction."
+        ],
+        "check": "A test transaction completed and viewed, with no real keys used."
+      },
+      "quiz": [
+        {
+          "q": "Which can you safely share?",
+          "options": [
+            "Your seed phrase",
+            "Your password",
+            "Your public address",
+            "Your private key"
+          ],
+          "answer": 2,
+          "explain": "Receive only."
+        },
+        {
+          "q": "Someone who has your seed phrase can…",
+          "options": [
+            "Take everything in the wallet",
+            "Only view it",
+            "Do nothing",
+            "Send you gifts"
+          ],
+          "answer": 0,
+          "explain": "Full control."
+        },
+        {
+          "q": "In class you use…",
+          "options": [
+            "Parents’ wallets",
+            "Borrowed keys",
+            "Test wallets and test tokens",
+            "Real money"
+          ],
+          "answer": 2,
+          "explain": "Safety rule."
+        }
+      ]
     },
     {
       "code": "smart-contracts",
       "title": "Smart contracts",
       "summary": "Writing and testing a simple smart contract.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Code that runs on the chain",
+          "body": [
+            "A smart contract is a program stored on a blockchain that runs exactly as written when called. Solidity is a common language for them.",
+            "Once deployed, contracts are hard to change, so bugs are costly: test thoroughly on a test network."
+          ],
+          "code": "// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\ncontract ClassVote {\n    mapping(string => uint) public votes;\n    mapping(address => bool) public voted;\n    function vote(string memory option) public {\n        require(!voted[msg.sender], \"Already voted\");\n        voted[msg.sender] = true;\n        votes[option] += 1;\n    }\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Class vote contract",
+        "steps": [
+          "Deploy the ClassVote contract to the lab test network.",
+          "Vote from two test accounts.",
+          "Try voting twice and explain the error."
+        ],
+        "check": "A deployed contract, two votes counted and a double vote refused."
+      },
+      "quiz": [
+        {
+          "q": "A smart contract is…",
+          "options": [
+            "A paper agreement",
+            "A bank account",
+            "A website theme",
+            "A program stored and run on a blockchain"
+          ],
+          "answer": 3,
+          "explain": "On-chain code."
+        },
+        {
+          "q": "require(...) in Solidity…",
+          "options": [
+            "Deletes the contract",
+            "Stops the call if a condition fails",
+            "Adds money",
+            "Prints a page"
+          ],
+          "answer": 1,
+          "explain": "Guard condition."
+        },
+        {
+          "q": "Why test contracts carefully before deploying?",
+          "options": [
+            "They change daily",
+            "Testing is not possible",
+            "They are free to fix",
+            "They are hard to change once deployed"
+          ],
+          "answer": 3,
+          "explain": "Immutable."
+        }
+      ]
     },
     {
       "code": "dapps",
       "title": "dApps",
       "summary": "How decentralised apps connect to smart contracts.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Decentralised apps",
+          "body": [
+            "A dApp has a normal web front end that talks to smart contracts through a wallet. The user approves each transaction in the wallet.",
+            "Show clear messages: what the transaction does, its fee and its status (pending, confirmed, failed)."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Voting dApp",
+        "steps": [
+          "Build a web page that shows the vote counts from your contract.",
+          "Add a button that sends a vote through the test wallet.",
+          "Show pending and confirmed messages."
+        ],
+        "check": "A page that reads and writes to the test contract with clear status messages."
+      },
+      "quiz": [
+        {
+          "q": "In a dApp, transactions are approved in the…",
+          "options": [
+            "Email",
+            "Wallet",
+            "Printer",
+            "Spreadsheet"
+          ],
+          "answer": 1,
+          "explain": "User signs."
+        },
+        {
+          "q": "A transaction waiting to be added to a block is…",
+          "options": [
+            "Confirmed",
+            "Deleted",
+            "Encrypted forever",
+            "Pending"
+          ],
+          "answer": 3,
+          "explain": "Not yet in a block."
+        },
+        {
+          "q": "A good dApp shows the user…",
+          "options": [
+            "Other users’ keys",
+            "What a transaction does and its fee",
+            "Nothing",
+            "Only adverts"
+          ],
+          "answer": 1,
+          "explain": "Transparency."
+        }
+      ]
     },
     {
       "code": "risks-scams-and-the-law",
       "title": "Risks, scams and the law",
       "summary": "Scams, volatility, regulation and Nigerian law on digital assets.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Stay safe and legal",
+          "body": [
+            "Common scams: “guaranteed returns”, fake giveaways, phishing sites asking for seed phrases, and rug pulls where creators vanish with funds. Prices can crash quickly.",
+            "In Nigeria, the Securities and Exchange Commission (SEC) regulates digital-asset businesses and the CBN sets rules for banks. Under-18s must not trade real crypto; talk to a parent before any financial decision."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Scam spotter",
+        "steps": [
+          "Study five sample adverts in the lab.",
+          "Mark each as a likely scam or not and give the red flag.",
+          "Write three safety rules for a younger sibling."
+        ],
+        "check": "Five adverts judged with red flags and three clear safety rules."
+      },
+      "quiz": [
+        {
+          "q": "An advert promising “guaranteed 50% profit every week” is…",
+          "options": [
+            "A safe investment",
+            "Required by law",
+            "A bank rule",
+            "A red flag for a scam"
+          ],
+          "answer": 3,
+          "explain": "Too good to be true."
+        },
+        {
+          "q": "Which body regulates digital-asset businesses in Nigeria?",
+          "options": [
+            "NAFDAC",
+            "The SEC",
+            "INEC",
+            "WAEC"
+          ],
+          "answer": 1,
+          "explain": "Securities regulator."
+        },
+        {
+          "q": "If a website asks for your seed phrase, you should…",
+          "options": [
+            "Type it in",
+            "Share it with friends",
+            "Post it online",
+            "Refuse and leave"
+          ],
+          "answer": 3,
+          "explain": "Never share."
+        }
+      ]
     },
     {
       "code": "capstone",
       "title": "Capstone",
       "summary": "Build and present a small test-network project.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Build a useful test-network dApp",
+          "body": [
+            "Ideas: a class voting app, a certificate checker that verifies a record’s hash, or a points ledger for a club. Everything runs on test networks only.",
+            "Present the problem, why a blockchain helps (or does not), the contract, tests and safety notes."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Capstone dApp",
+        "steps": [
+          "Write the problem and why a blockchain helps.",
+          "Build and test the contract and front end on the test network.",
+          "Present a demo and a risk review."
+        ],
+        "check": "A working test-network dApp, tests and an honest risk review."
+      },
+      "quiz": [
+        {
+          "q": "A good capstone explains whether a blockchain is…",
+          "options": [
+            "Really needed for the problem",
+            "Always the best tool",
+            "Never useful",
+            "A game"
+          ],
+          "answer": 0,
+          "explain": "Fit for purpose."
+        },
+        {
+          "q": "The capstone runs on…",
+          "options": [
+            "A bank’s system",
+            "Nothing",
+            "A test network",
+            "Real money networks"
+          ],
+          "answer": 2,
+          "explain": "Safety."
+        },
+        {
+          "q": "A risk review lists…",
+          "options": [
+            "What could go wrong and how to prevent it",
+            "Only good news",
+            "Your seed phrase",
+            "Prices to buy"
+          ],
+          "answer": 0,
+          "explain": "Responsible design."
+        }
+      ]
     }
   ]
 }

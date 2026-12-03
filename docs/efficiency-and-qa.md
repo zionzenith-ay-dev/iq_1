@@ -112,6 +112,7 @@ Priority: **P1** = do in the current phase (it causes bugs or wrong numbers), **
 | F-33 | Olympiad as a separate module (`site_modules()`, header, footer, home cards, learner menu) · MindGames | The same audience and skills shown as two products | **Merged**: the Olympiad is part of MindGames. MindGames' landing page has an Olympiad section; `/olympiad` shows "MindGames ›"; in the learner menu the MindGames group starts with the hub, then the Olympiad; the `/play` hub leads with the Olympiad. The URLs stay the same | — | ✅ |
 | F-34 | `/play` hub said "Coming with step 3.3" for games that are built | Stale copy | **Fixed**: the hub links every built game | — | ✅ |
 | F-35 | Word tiles (`wordtile_functions.php`) · Word Grid (`wordgrid_functions.php`) · the old Tournaments page | Two word games, and a tournament page that held only the sprint | **Reuse:** Word Grid uses the same reviewed word list (`wt_words()`). **Merged:** the Tournaments page is now the Weekly Cup, which counts the sprint, the Word Grid cup board and chess puzzles together, with no separate page per event | — | ✅ |
+| F-36 | Placement test · class-group gap check · subject roadmap | A gap check could have been a separate test, results page and plan | **Reused:** the gap check is the placement test with a class group; it uses the same page, handler, marking and roadmap builder. Only the choice of questions and the roadmap's starting point change, plus one roadmap column (`stage`) | — | ✅ |
 
 
 ## 5. QA checks (run before every push)

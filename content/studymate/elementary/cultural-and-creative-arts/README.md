@@ -4,13 +4,22 @@
 
 Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 
-## Topics (in teaching order)
+## Topics by class group (in teaching order)
+
+**Primary 1–2 (ages 6–7)**
 
 1. Drawing: lines and shapes
 2. Colour and painting
+
+**Primary 3–4 (ages 8–9)**
+
 3. Crafts from local materials
 4. Music: rhythm and instruments
+
+**Primary 5–6 (ages 10–11)**
+
 5. Dance and drama
+6. Nigerian art and artists
 
 ## Per topic
 

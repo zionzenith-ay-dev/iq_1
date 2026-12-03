@@ -11,9 +11,9 @@
 | Area | Total | Live | Described only | Live share | Practice / quiz items |
 |---|---|---|---|---|---|
 | StudyMate subjects | 38 | 30 | 8 | 79% | — |
-| StudyMate topics | 249 | 202 | 47 | 81% | 1010 practice questions |
-| TechKids courses | 23 | 17 | 6 | 74% | — |
-| TechKids modules | 171 | 125 | 46 | 73% | 375 quiz questions |
+| StudyMate topics | 258 | 211 | 47 | 82% | 1055 practice questions |
+| TechKids courses | 23 | 23 | 0 | 100% | — |
+| TechKids modules | 171 | 171 | 0 | 100% | 513 quiz questions |
 | EdNet courses (adults) | 20 | 17 | 3 coming soon | 85% | 68 lessons · 204 quiz questions |
 | ExamPrep exams | 9 | 0 | 9 (exam pages and outlines) | 0% | mocks with step 2.1 |
 | MindGames titles | 5 | 0 | 5 (outlines) | 0% | games with steps 2.2 and 3.3 |
@@ -24,7 +24,7 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 
 | Level | Subjects | Live | Described | Topics | Live topics | Practice questions |
 |---|---|---|---|---|---|---|
-| Elementary | 7 | 7 | 0 | 47 | 47 | 235 |
+| Elementary | 7 | 7 | 0 | 56 | 56 | 280 |
 | Middle School | 9 | 9 | 0 | 57 | 57 | 285 |
 | High School | 14 | 14 | 0 | 98 | 98 | 490 |
 | A Level | 8 | 0 | 8 | 47 | 0 | 0 |
@@ -34,8 +34,8 @@ Every StudyMate topic and TechKids module — live or described — has a title,
 | Tier | Courses | Live | Described |
 |---|---|---|---|
 | Pro | 11 | 11 | 0 |
-| Elite | 6 | 4 | 2 |
-| Genius | 6 | 2 | 4 |
+| Elite | 6 | 6 | 0 |
+| Genius | 6 | 6 | 0 |
 
 ## 2. Catalogue (reference data)
 

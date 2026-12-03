@@ -1,20 +1,31 @@
 # StudyMate Elementary: Mathematics
 
-> Owner: Curriculum / content team · Last reviewed: 2026-11-18 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
+> Owner: Curriculum / content team · Last reviewed: 2026-12-03 · Status: Outline (approved structure; lessons and items are produced through [OPERATIONS.md P5](/docs/OPERATIONS.md) and [content-guide.md](/docs/content-guide.md))
 
 Level: Elementary (Nursery 3 – Primary 6). Skill codes follow `SUBJECT.STRAND.TOPIC` in the unified skill graph.
 
-## Topics (in teaching order)
+## Topics by class group (in teaching order)
 
-1. Numbers and place value
-2. Addition and subtraction
-3. Multiplication and division
-4. Fractions and decimals
-5. Money (₦) and measurement
-6. Time
-7. Shapes and geometry
-8. Data and graphs
-9. Word problems
+**Primary 1–2 (ages 6–7)**
+
+1. Counting and numbers to 100
+2. Adding and taking away within 20
+3. Shapes and measures around us
+
+**Primary 3–4 (ages 8–9)**
+
+4. Addition and subtraction
+5. Multiplication and division
+6. Money (₦) and measurement
+7. Time
+
+**Primary 5–6 (ages 10–11)**
+
+8. Numbers and place value
+9. Fractions and decimals
+10. Shapes and geometry
+11. Data and graphs
+12. Word problems
 
 ## Per topic
 

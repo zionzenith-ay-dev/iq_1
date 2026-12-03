@@ -620,7 +620,8 @@ for f, desc in [("171_create_acc_staff_roles", "Staff roles: admin, game/exam ma
                 ("211_alter_en_payouts_etutor", "eTutor class and referral payouts"),
                 ("212_create_mg_wordgrid_games", "Word Grid games (practice and the weekly Cup board)"),
                 ("213_create_mg_wordgrid_moves", "Word Grid moves"),
-                ("214_create_mg_cup_results", "Weekly Cup final places and awards")]:
+                ("214_create_mg_cup_results", "Weekly Cup final places and awards"),
+                ("215_alter_sm_roadmaps_stage", "Class group of a StudyMate roadmap (Elementary gap checks)")]:
     add(f"database/migrations/{f}.sql", "migration", 0, "0.7", desc, table=f.split("_", 2)[2])
 for step, phase, tables in [("2.3", 2, ["rag_chunks", "rag_prompt_templates", "rag_eval_runs"])]:
     for i, t in enumerate(tables, 1):

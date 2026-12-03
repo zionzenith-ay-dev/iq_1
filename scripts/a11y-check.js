@@ -24,7 +24,7 @@ const groups = [
       '/learn/studymate/lesson?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/studymate/practice?level=middle-school&subject=mathematics&topic=algebraic-expressions',
       '/learn/techkids', '/learn/techkids/course?slug=python', '/learn/techkids/course?slug=python&m=2', '/learn/reports',
-      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards',
+      '/learn/studymate/diagnostic', '/learn/studymate/diagnostic?level=middle-school&subject=mathematics', '/learn/studymate/diagnostic?level=elementary&subject=mathematics&stage=p3-4', '/learn/studymate/subject?level=elementary&subject=mathematics', '/learn/studymate/roadmap', '/learn/studymate/review', '/learn/assignments', '/learn/rewards',
       '/learn/examprep', '/learn/examprep/mocks?exam=bece',
       // Steps that need a sitting: click Start (starts or resumes a mock), then open a report from the history list.
       { from: '/learn/examprep/mocks?exam=bece', click: 'form[action="/handlers/examprep-cbt-start"] button', expect: '/learn/examprep/cbt' },

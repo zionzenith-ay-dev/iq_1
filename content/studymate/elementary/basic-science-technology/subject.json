@@ -23,6 +23,7 @@
       "title": "Living and non-living things",
       "summary": "Tell living from non-living things using the signs of life: moving, feeding, growing and breathing.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "Everything around us is either living or non-living. Living things show signs of life; non-living things do not.",
         "sections": [
@@ -119,110 +120,11 @@
       ]
     },
     {
-      "code": "plants-and-animals",
-      "title": "Plants and animals",
-      "summary": "Parts of plants and what they do, groups of animals, and how plants and animals depend on each other.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Plants and animals are living things. Each part of a plant has a job, and animals can be grouped by how they live.",
-        "sections": [
-          {
-            "heading": "Parts of a plant",
-            "body": [
-              "Roots hold the plant in the soil and take in water. The stem carries water up and holds the plant upright.",
-              "Leaves make food for the plant using sunlight. Flowers make seeds, and fruits protect the seeds."
-            ]
-          },
-          {
-            "heading": "Groups of animals",
-            "body": [
-              "Domestic animals live with people (goat, dog, hen). Wild animals live in the bush (lion, monkey).",
-              "Animals that eat only plants are herbivores (cow). Those that eat other animals are carnivores (lion). Those that eat both are omnivores (people, pigs)."
-            ]
-          }
-        ],
-        "example": {
-          "question": "A cow eats grass and a lion eats the cow. What is the lion?",
-          "steps": [
-            "The lion eats another animal.",
-            "Animals that eat other animals are carnivores."
-          ],
-          "answer": "A carnivore"
-        },
-        "key_points": [
-          "Roots take in water; leaves make food; flowers make seeds.",
-          "Herbivores eat plants, carnivores eat animals, omnivores eat both.",
-          "Animals need plants for food and plants need animals to spread seeds."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Which part of a plant makes its food?",
-          "options": [
-            "Root",
-            "Leaf",
-            "Stem",
-            "Seed"
-          ],
-          "answer": 1,
-          "hint": "It is usually green and faces the sun.",
-          "explain": "Leaves use sunlight to make food."
-        },
-        {
-          "q": "Which part holds the plant firmly in the soil?",
-          "options": [
-            "Flower",
-            "Fruit",
-            "Root",
-            "Leaf"
-          ],
-          "answer": 2,
-          "hint": "It is under the ground.",
-          "explain": "Roots anchor the plant and take in water."
-        },
-        {
-          "q": "A goat eats only grass and leaves. It is a…",
-          "options": [
-            "Carnivore",
-            "Herbivore",
-            "Omnivore",
-            "Predator"
-          ],
-          "answer": 1,
-          "hint": "Herb means plant.",
-          "explain": "An animal that eats only plants is a herbivore."
-        },
-        {
-          "q": "Which is a domestic animal?",
-          "options": [
-            "Lion",
-            "Hen",
-            "Crocodile",
-            "Elephant"
-          ],
-          "answer": 1,
-          "hint": "Which one lives with people at home?",
-          "explain": "Hens are kept by people for eggs and meat."
-        },
-        {
-          "q": "What protects the seeds of a mango?",
-          "options": [
-            "The fruit",
-            "The root",
-            "The stem",
-            "The bark"
-          ],
-          "answer": 0,
-          "hint": "It is the part we eat.",
-          "explain": "The juicy fruit surrounds and protects the seed."
-        }
-      ]
-    },
-    {
       "code": "the-human-body-and-health",
       "title": "The human body and health",
       "summary": "Body parts and senses, keeping clean, eating well and staying safe from common illnesses.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "Your body has many parts that work together. Keeping clean and eating well keeps it healthy.",
         "sections": [
@@ -319,10 +221,213 @@
       ]
     },
     {
+      "code": "basic-computer-studies",
+      "title": "Basic computer studies",
+      "summary": "Parts of a computer, using a mouse and keyboard, and using devices safely.",
+      "minutes": 20,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A computer is a machine that takes in data, works on it and gives out information.",
+        "sections": [
+          {
+            "heading": "Parts of a computer",
+            "body": [
+              "The monitor (screen) shows information. The keyboard is for typing and the mouse for pointing and clicking.",
+              "The system unit holds the brain of the computer, the CPU. A printer puts information on paper."
+            ]
+          },
+          {
+            "heading": "Using devices safely",
+            "body": [
+              "Sit up straight, keep the screen at eye level and rest your eyes every 20 minutes.",
+              "Keep food and water away from computers. Never share your password, and tell an adult if something online upsets you."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Which part would you use to type your name?",
+          "steps": [
+            "Typing means pressing letters.",
+            "Letters are on the keyboard."
+          ],
+          "answer": "The keyboard"
+        },
+        "key_points": [
+          "Input: keyboard, mouse. Output: monitor, printer.",
+          "The CPU in the system unit is the computer’s brain.",
+          "Rest your eyes, keep drinks away, keep passwords secret."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which part shows pictures and words?",
+          "options": [
+            "Keyboard",
+            "Monitor",
+            "Mouse",
+            "Speaker"
+          ],
+          "answer": 1,
+          "hint": "You look at it.",
+          "explain": "The monitor displays information."
+        },
+        {
+          "q": "Which device do you use to point and click?",
+          "options": [
+            "Printer",
+            "Mouse",
+            "Monitor",
+            "Scanner"
+          ],
+          "answer": 1,
+          "hint": "It is named after a small animal.",
+          "explain": "The mouse moves the pointer."
+        },
+        {
+          "q": "What is called the brain of the computer?",
+          "options": [
+            "CPU",
+            "Printer",
+            "Speaker",
+            "Cable"
+          ],
+          "answer": 0,
+          "hint": "It is inside the system unit.",
+          "explain": "The CPU processes all the data."
+        },
+        {
+          "q": "What should you do with your password?",
+          "options": [
+            "Share it with friends",
+            "Keep it secret",
+            "Write it on the wall",
+            "Post it online"
+          ],
+          "answer": 1,
+          "hint": "It protects your account.",
+          "explain": "Keep passwords secret; you may tell a parent."
+        },
+        {
+          "q": "Which device puts information on paper?",
+          "options": [
+            "Printer",
+            "Mouse",
+            "Keyboard",
+            "Monitor"
+          ],
+          "answer": 0,
+          "hint": "It prints.",
+          "explain": "A printer is an output device that makes paper copies."
+        }
+      ]
+    },
+    {
+      "code": "plants-and-animals",
+      "title": "Plants and animals",
+      "summary": "Parts of plants and what they do, groups of animals, and how plants and animals depend on each other.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Plants and animals are living things. Each part of a plant has a job, and animals can be grouped by how they live.",
+        "sections": [
+          {
+            "heading": "Parts of a plant",
+            "body": [
+              "Roots hold the plant in the soil and take in water. The stem carries water up and holds the plant upright.",
+              "Leaves make food for the plant using sunlight. Flowers make seeds, and fruits protect the seeds."
+            ]
+          },
+          {
+            "heading": "Groups of animals",
+            "body": [
+              "Domestic animals live with people (goat, dog, hen). Wild animals live in the bush (lion, monkey).",
+              "Animals that eat only plants are herbivores (cow). Those that eat other animals are carnivores (lion). Those that eat both are omnivores (people, pigs)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A cow eats grass and a lion eats the cow. What is the lion?",
+          "steps": [
+            "The lion eats another animal.",
+            "Animals that eat other animals are carnivores."
+          ],
+          "answer": "A carnivore"
+        },
+        "key_points": [
+          "Roots take in water; leaves make food; flowers make seeds.",
+          "Herbivores eat plants, carnivores eat animals, omnivores eat both.",
+          "Animals need plants for food and plants need animals to spread seeds."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which part of a plant makes its food?",
+          "options": [
+            "Root",
+            "Leaf",
+            "Stem",
+            "Seed"
+          ],
+          "answer": 1,
+          "hint": "It is usually green and faces the sun.",
+          "explain": "Leaves use sunlight to make food."
+        },
+        {
+          "q": "Which part holds the plant firmly in the soil?",
+          "options": [
+            "Flower",
+            "Fruit",
+            "Root",
+            "Leaf"
+          ],
+          "answer": 2,
+          "hint": "It is under the ground.",
+          "explain": "Roots anchor the plant and take in water."
+        },
+        {
+          "q": "A goat eats only grass and leaves. It is a…",
+          "options": [
+            "Carnivore",
+            "Herbivore",
+            "Omnivore",
+            "Predator"
+          ],
+          "answer": 1,
+          "hint": "Herb means plant.",
+          "explain": "An animal that eats only plants is a herbivore."
+        },
+        {
+          "q": "Which is a domestic animal?",
+          "options": [
+            "Lion",
+            "Hen",
+            "Crocodile",
+            "Elephant"
+          ],
+          "answer": 1,
+          "hint": "Which one lives with people at home?",
+          "explain": "Hens are kept by people for eggs and meat."
+        },
+        {
+          "q": "What protects the seeds of a mango?",
+          "options": [
+            "The fruit",
+            "The root",
+            "The stem",
+            "The bark"
+          ],
+          "answer": 0,
+          "hint": "It is the part we eat.",
+          "explain": "The juicy fruit surrounds and protects the seed."
+        }
+      ]
+    },
+    {
       "code": "materials",
       "title": "Materials",
       "summary": "Wood, metal, plastic, glass and fabric: their properties and the best material for each job.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Things are made from materials such as wood, metal, plastic, glass and fabric. We choose a material because of its properties.",
         "sections": [
@@ -419,110 +524,11 @@
       ]
     },
     {
-      "code": "energy-light-and-sound",
-      "title": "Energy, light and sound",
-      "summary": "Sources of energy, how light travels and makes shadows, and how sounds are made and heard.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Energy makes things work. Light helps us see and sound helps us hear.",
-        "sections": [
-          {
-            "heading": "Sources of energy",
-            "body": [
-              "The sun is our biggest source of energy. Food gives our bodies energy. Fuel, wind, flowing water and batteries also give energy.",
-              "Electricity can come from a generator, solar panels or the national grid."
-            ]
-          },
-          {
-            "heading": "Light and sound",
-            "body": [
-              "Light travels in straight lines. When an object blocks light, a shadow forms behind it.",
-              "Sound is made when something vibrates (shakes quickly), like a drum skin or a guitar string. Sound travels to our ears."
-            ]
-          }
-        ],
-        "example": {
-          "question": "Why does your shadow form on the ground on a sunny day?",
-          "steps": [
-            "Light from the sun travels in straight lines.",
-            "Your body blocks the light, so a dark shape is left behind you."
-          ],
-          "answer": "Your body blocks the sunlight."
-        },
-        "key_points": [
-          "The sun is the main source of energy.",
-          "Light travels in straight lines; blocked light makes a shadow.",
-          "Sound is made by vibrations."
-        ]
-      },
-      "practice": [
-        {
-          "q": "What is our main source of light and heat during the day?",
-          "options": [
-            "The moon",
-            "The sun",
-            "A torch",
-            "A candle"
-          ],
-          "answer": 1,
-          "hint": "It rises in the morning.",
-          "explain": "The sun gives Earth light and heat."
-        },
-        {
-          "q": "How is sound made?",
-          "options": [
-            "When things vibrate",
-            "When things are cold",
-            "When things are clear",
-            "When things float"
-          ],
-          "answer": 0,
-          "hint": "Touch your throat as you hum.",
-          "explain": "Sound comes from vibrations."
-        },
-        {
-          "q": "A shadow forms when…",
-          "options": [
-            "Light passes through glass",
-            "An object blocks light",
-            "It is very dark",
-            "Sound is loud"
-          ],
-          "answer": 1,
-          "hint": "Stand between a lamp and a wall.",
-          "explain": "A shadow is where blocked light cannot reach."
-        },
-        {
-          "q": "Which gives our bodies energy?",
-          "options": [
-            "Food",
-            "Stones",
-            "Plastic",
-            "Sand"
-          ],
-          "answer": 0,
-          "hint": "You feel weak when you are hungry.",
-          "explain": "Food is the body’s energy source."
-        },
-        {
-          "q": "Which of these uses the sun to make electricity?",
-          "options": [
-            "Solar panel",
-            "Drum",
-            "Mirror",
-            "Bucket"
-          ],
-          "answer": 0,
-          "hint": "Sol means sun.",
-          "explain": "Solar panels change sunlight into electricity."
-        }
-      ]
-    },
-    {
       "code": "weather-and-the-environment",
       "title": "Weather and the environment",
       "summary": "Rainy and dry seasons, reading the weather, and caring for our surroundings.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Weather is what the air is like each day: sunny, rainy, windy or cloudy. Nigeria has a rainy season and a dry season.",
         "sections": [
@@ -619,10 +625,112 @@
       ]
     },
     {
+      "code": "energy-light-and-sound",
+      "title": "Energy, light and sound",
+      "summary": "Sources of energy, how light travels and makes shadows, and how sounds are made and heard.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Energy makes things work. Light helps us see and sound helps us hear.",
+        "sections": [
+          {
+            "heading": "Sources of energy",
+            "body": [
+              "The sun is our biggest source of energy. Food gives our bodies energy. Fuel, wind, flowing water and batteries also give energy.",
+              "Electricity can come from a generator, solar panels or the national grid."
+            ]
+          },
+          {
+            "heading": "Light and sound",
+            "body": [
+              "Light travels in straight lines. When an object blocks light, a shadow forms behind it.",
+              "Sound is made when something vibrates (shakes quickly), like a drum skin or a guitar string. Sound travels to our ears."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Why does your shadow form on the ground on a sunny day?",
+          "steps": [
+            "Light from the sun travels in straight lines.",
+            "Your body blocks the light, so a dark shape is left behind you."
+          ],
+          "answer": "Your body blocks the sunlight."
+        },
+        "key_points": [
+          "The sun is the main source of energy.",
+          "Light travels in straight lines; blocked light makes a shadow.",
+          "Sound is made by vibrations."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is our main source of light and heat during the day?",
+          "options": [
+            "The moon",
+            "The sun",
+            "A torch",
+            "A candle"
+          ],
+          "answer": 1,
+          "hint": "It rises in the morning.",
+          "explain": "The sun gives Earth light and heat."
+        },
+        {
+          "q": "How is sound made?",
+          "options": [
+            "When things vibrate",
+            "When things are cold",
+            "When things are clear",
+            "When things float"
+          ],
+          "answer": 0,
+          "hint": "Touch your throat as you hum.",
+          "explain": "Sound comes from vibrations."
+        },
+        {
+          "q": "A shadow forms when…",
+          "options": [
+            "Light passes through glass",
+            "An object blocks light",
+            "It is very dark",
+            "Sound is loud"
+          ],
+          "answer": 1,
+          "hint": "Stand between a lamp and a wall.",
+          "explain": "A shadow is where blocked light cannot reach."
+        },
+        {
+          "q": "Which gives our bodies energy?",
+          "options": [
+            "Food",
+            "Stones",
+            "Plastic",
+            "Sand"
+          ],
+          "answer": 0,
+          "hint": "You feel weak when you are hungry.",
+          "explain": "Food is the body’s energy source."
+        },
+        {
+          "q": "Which of these uses the sun to make electricity?",
+          "options": [
+            "Solar panel",
+            "Drum",
+            "Mirror",
+            "Bucket"
+          ],
+          "answer": 0,
+          "hint": "Sol means sun.",
+          "explain": "Solar panels change sunlight into electricity."
+        }
+      ]
+    },
+    {
       "code": "simple-machines",
       "title": "Simple machines",
       "summary": "Levers, wheels, pulleys and ramps that make work easier at home and on the farm.",
       "minutes": 20,
+      "stage": "p5-6",
       "lesson": {
         "intro": "A simple machine makes work easier. It lets us lift, move or cut things with less effort.",
         "sections": [
@@ -718,102 +826,103 @@
       ]
     },
     {
-      "code": "basic-computer-studies",
-      "title": "Basic computer studies",
-      "summary": "Parts of a computer, using a mouse and keyboard, and using devices safely.",
-      "minutes": 20,
+      "code": "electricity-and-magnetism",
+      "title": "Electricity and magnetism",
+      "summary": "Simple circuits, conductors and insulators, staying safe with electricity, and how magnets attract and repel.",
+      "minutes": 25,
+      "stage": "p5-6",
       "lesson": {
-        "intro": "A computer is a machine that takes in data, works on it and gives out information.",
+        "intro": "Electricity powers lights, fans and phones; magnets pull some metals and push or pull other magnets.",
         "sections": [
           {
-            "heading": "Parts of a computer",
+            "heading": "Circuits and safety",
             "body": [
-              "The monitor (screen) shows information. The keyboard is for typing and the mouse for pointing and clicking.",
-              "The system unit holds the brain of the computer, the CPU. A printer puts information on paper."
+              "A simple circuit has a battery (cell), wires, a switch and a bulb. The bulb lights only when the circuit is complete (closed).",
+              "Conductors let electricity pass (copper, iron); insulators do not (plastic, rubber, wood). Never touch sockets or wires with wet hands."
             ]
           },
           {
-            "heading": "Using devices safely",
+            "heading": "Magnets",
             "body": [
-              "Sit up straight, keep the screen at eye level and rest your eyes every 20 minutes.",
-              "Keep food and water away from computers. Never share your password, and tell an adult if something online upsets you."
+              "Magnets attract iron and steel but not plastic, wood or aluminium cans. Every magnet has a north and a south pole.",
+              "Like poles repel (push apart); unlike poles attract (pull together)."
             ]
           }
         ],
         "example": {
-          "question": "Which part would you use to type your name?",
+          "question": "Why are electric wires covered with plastic?",
           "steps": [
-            "Typing means pressing letters.",
-            "Letters are on the keyboard."
+            "Plastic is an insulator; it does not let electricity pass.",
+            "The covering stops shocks when we touch the wire."
           ],
-          "answer": "The keyboard"
+          "answer": "Plastic is an insulator and keeps us safe from shocks"
         },
         "key_points": [
-          "Input: keyboard, mouse. Output: monitor, printer.",
-          "The CPU in the system unit is the computer’s brain.",
-          "Rest your eyes, keep drinks away, keep passwords secret."
+          "A bulb lights only in a complete circuit.",
+          "Conductors pass electricity; insulators do not.",
+          "Like poles repel; unlike poles attract."
         ]
       },
       "practice": [
         {
-          "q": "Which part shows pictures and words?",
+          "q": "Which is a good conductor of electricity?",
           "options": [
-            "Keyboard",
-            "Monitor",
-            "Mouse",
-            "Speaker"
+            "Dry wood",
+            "Copper wire",
+            "Rubber",
+            "Plastic"
           ],
           "answer": 1,
-          "hint": "You look at it.",
-          "explain": "The monitor displays information."
+          "hint": "Metals conduct.",
+          "explain": "Copper."
         },
         {
-          "q": "Which device do you use to point and click?",
+          "q": "A bulb in a circuit will not light if the switch is…",
           "options": [
-            "Printer",
-            "Mouse",
-            "Monitor",
-            "Scanner"
-          ],
-          "answer": 1,
-          "hint": "It is named after a small animal.",
-          "explain": "The mouse moves the pointer."
-        },
-        {
-          "q": "What is called the brain of the computer?",
-          "options": [
-            "CPU",
-            "Printer",
-            "Speaker",
-            "Cable"
+            "Open (off)",
+            "Closed (on)",
+            "New",
+            "Red"
           ],
           "answer": 0,
-          "hint": "It is inside the system unit.",
-          "explain": "The CPU processes all the data."
+          "hint": "Broken path.",
+          "explain": "Open."
         },
         {
-          "q": "What should you do with your password?",
+          "q": "Two north poles of magnets will…",
           "options": [
-            "Share it with friends",
-            "Keep it secret",
-            "Write it on the wall",
-            "Post it online"
+            "Attract",
+            "Melt",
+            "Light up",
+            "Repel"
+          ],
+          "answer": 3,
+          "hint": "Like poles.",
+          "explain": "Push apart."
+        },
+        {
+          "q": "A magnet will pick up…",
+          "options": [
+            "A piece of paper",
+            "A wooden peg",
+            "An iron nail",
+            "A plastic spoon"
+          ],
+          "answer": 2,
+          "hint": "Iron is magnetic.",
+          "explain": "The iron nail."
+        },
+        {
+          "q": "Why should you never touch a socket with wet hands?",
+          "options": [
+            "It is noisy",
+            "Water can carry electricity and cause a shock",
+            "It makes the socket dirty",
+            "It wastes water"
           ],
           "answer": 1,
-          "hint": "It protects your account.",
-          "explain": "Keep passwords secret; you may tell a parent."
-        },
-        {
-          "q": "Which device puts information on paper?",
-          "options": [
-            "Printer",
-            "Mouse",
-            "Keyboard",
-            "Monitor"
-          ],
-          "answer": 0,
-          "hint": "It prints.",
-          "explain": "A printer is an output device that makes paper copies."
+          "hint": "Safety.",
+          "explain": "Risk of electric shock."
         }
       ]
     }

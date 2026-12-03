@@ -3191,3 +3191,7 @@ CREATE TABLE IF NOT EXISTS mg_cup_results (
   CONSTRAINT fk_cup_learner FOREIGN KEY (learner_id) REFERENCES prf_learner_profiles (id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+-- 215_alter_sm_roadmaps_stage
+ALTER TABLE sm_roadmaps
+  ADD COLUMN IF NOT EXISTS stage VARCHAR(8) NULL AFTER subject_code;
+

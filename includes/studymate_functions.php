@@ -8,6 +8,8 @@
  * Progress: sm_topic_progress; every lesson and practice answer is also logged to an_learning_events for reports.
  * Placement test, roadmaps and spaced review (step 1.2): sm_roadmaps, sm_roadmap_steps, sm_practice_sessions, sm_attempts and
  * sm_srs_cards (Leitner boxes) — topic-level until the skill graph arrives (step 1.1).
+ * Class groups (Elementary only): every topic has a "stage" (Primary 1–2, 3–4, 5–6) and topics are ordered by group.
+ * A gap check for a group tests it and the groups before it; its roadmap closes earlier gaps first (sm_roadmap_build).
  * Spec: docs/ARCHITECTURE.md §8.1 · docs/billing.md §1 · content/studymate/
  */
 declare(strict_types=1);
@@ -17,6 +19,55 @@ const SM_SRS_DAYS = [1 => 1, 2 => 3, 3 => 7, 4 => 14, 5 => 30];   // Leitner box
 const SM_DIAGNOSTIC_MAX = 12;                                   // placement test: one question per lesson topic, at most this many
 const SM_REVIEW_SET = 10;
 const SM_BAND_LEVEL = ['little' => 'elementary', 'junior' => 'elementary', 'teen' => 'middle-school', 'senior' => 'high-school'];
+const SM_STAGES = ['elementary' => ['p1-2', 'p3-4', 'p5-6']];   // class groups, youngest first
+const SM_GAP_EARLIER = 3;                                        // gap check: questions from each earlier class group
+
+/** The class groups of a level (Elementary: Primary 1–2, 3–4, 5–6), or [] for levels taught as one block. */
+function sm_stages(string $level): array
+{
+    return SM_STAGES[$level] ?? [];
+}
+
+/** A class group's name for learners ("Primary 1–2"). */
+function sm_stage_label(string $stage): string
+{
+    return t('learner.stage_' . str_replace('-', '_', $stage));
+}
+
+/** The class group for an age: Primary 1 starts at about 6, so up to 7 is Primary 1–2, 8–9 is 3–4, and 10+ is 5–6. */
+function sm_stage_for_age(int $age): string
+{
+    return $age <= 7 ? 'p1-2' : ($age <= 9 ? 'p3-4' : 'p5-6');
+}
+
+/** The learner's own class group in a level, or null (no learner, or a level without class groups). */
+function sm_stage_for(?array $profile, string $level): ?string
+{
+    return $profile !== null && sm_stages($level) !== [] ? sm_stage_for_age(learner_age($profile)) : null;
+}
+
+/** A valid class group of the level from user input, or null. */
+function sm_stage_param(string $level, ?string $stage): ?string
+{
+    return in_array($stage, sm_stages($level), true) ? $stage : null;
+}
+
+/** Topics grouped by class group: stage => [index => topic]. A level without class groups gives one group keyed ''. */
+function sm_topics_by_stage(array $subject): array
+{
+    $out = [];
+    foreach ($subject['topics'] as $i => $t) {
+        $out[$t['stage'] ?? ''][$i] = $t;
+    }
+    return $out;
+}
+
+/** Is the topic at this index the first of its class group? (The Free taster opens the first topic of each group.) */
+function sm_first_of_stage(array $subject, int $index): bool
+{
+    $stage = $subject['topics'][$index]['stage'] ?? null;
+    return $stage !== null && ($index === 0 || ($subject['topics'][$index - 1]['stage'] ?? null) !== $stage);
+}
 
 /** The StudyMate level for a learner's age band. */
 function sm_level_for_band(?string $band): string
@@ -81,10 +132,10 @@ function sm_topic_has_content(array $topic): bool
     return isset($topic['lesson'], $topic['practice']) && $topic['practice'] !== [];
 }
 
-/** Can this learner open the topic at this index? Free = first topic only. */
-function sm_can_open(?array $profile, int $index): bool
+/** Can this learner open the topic at this index? Free = the first topic (and the first of each class group); Pro+ = all. */
+function sm_can_open(?array $profile, int $index, ?array $subject = null): bool
 {
-    return $index === 0 || learner_has_tier($profile['id'] ?? null, 'pro');
+    return $index === 0 || ($subject !== null && sm_first_of_stage($subject, $index)) || learner_has_tier($profile['id'] ?? null, 'pro');
 }
 
 /** Progress rows for one subject keyed by topic code. */
@@ -119,7 +170,7 @@ function sm_subject_pct(array $subject, array $progress): int
 function sm_next_step(array $subject, array $progress, ?array $profile): ?array
 {
     foreach ($subject['topics'] as $i => $t) {
-        if (!sm_topic_has_content($t) || !sm_can_open($profile, $i)) {
+        if (!sm_topic_has_content($t) || !sm_can_open($profile, $i, $subject)) {
             continue;
         }
         $p = $progress[$t['code']] ?? null;
@@ -174,7 +225,7 @@ function sm_resolve(?array $profile, string $level, string $subject, string $top
     if ($s === null || $t === null || !sm_topic_has_content($t)) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];
     }
-    if (!can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => $i])) {
+    if (!can(current_user(), 'studymate.topic', ['learner' => $profile['id'], 'index' => $i, 'subject' => $s])) {
         return ['ok' => false, 'error' => t(authz_has_consent($profile) ? 'learner.topic_locked' : 'learner.no_consent')];
     }
     return ['ok' => true, 'subject' => $s, 'index' => $i, 'topic' => $t];
@@ -261,6 +312,20 @@ function sm_validate_content(): array
         $codes = array_column($d['topics'], 'code');
         if (count($codes) !== count(array_unique($codes))) {
             $problems[] = "$name: duplicate topic codes";
+        }
+        $stages = sm_stages((string) ($d['level'] ?? ''));
+        $seen = array_column($d['topics'], 'stage');
+        if ($stages === [] && $seen !== []) {
+            $problems[] = "$name: class groups (stage) are only used in " . implode(', ', array_keys(SM_STAGES));
+        } elseif ($stages !== []) {
+            $order = array_map(fn ($t) => array_search($t['stage'] ?? '', $stages, true), $d['topics']);
+            if (in_array(false, $order, true)) {
+                $problems[] = "$name: every topic needs a class group (stage): " . implode(', ', $stages);
+            } elseif ($order !== (function (array $o): array { sort($o); return $o; })($order)) {
+                $problems[] = "$name: topics must be ordered by class group";
+            } elseif ($d['status'] === 'full' && count(array_unique($order)) !== count($stages)) {
+                $problems[] = "$name: a full subject needs topics in every class group";
+            }
         }
         foreach ($d['topics'] as $t) {
             if (mb_strlen((string) ($t['summary'] ?? '')) < 20 || empty($t['minutes'])) {
@@ -384,13 +449,26 @@ function sm_live_subjects(): array
     return $out;
 }
 
-/** Placement-test questions: one per lesson topic (the second question, so it differs from the first one practised). */
-function sm_diagnostic_items(array $subject): array
+/**
+ * Placement-test questions: one per lesson topic (the second question, so it differs from the first one practised).
+ * With a class group (gap check): up to SM_GAP_EARLIER topics from each earlier group, then the group's own topics.
+ */
+function sm_diagnostic_items(array $subject, ?string $stage = null): array
 {
+    $stages = sm_stages((string) ($subject['level'] ?? ''));
+    $upto = $stage !== null ? array_search($stage, $stages, true) : false;
     $out = [];
+    $per = [];
     foreach ($subject['topics'] as $i => $t) {
         if (!sm_topic_has_content($t)) {
             continue;
+        }
+        if ($upto !== false) {
+            $k = array_search($t['stage'] ?? '', $stages, true);
+            if ($k === false || $k > $upto || ($k < $upto && ($per[$k] ?? 0) >= SM_GAP_EARLIER)) {
+                continue;
+            }
+            $per[$k] = ($per[$k] ?? 0) + 1;
         }
         $qi = min(1, count($t['practice']) - 1);
         $out[] = ['topic_index' => $i, 'topic' => $t, 'item_index' => $qi, 'q' => $t['practice'][$qi]];
@@ -405,13 +483,14 @@ function sm_diagnostic_items(array $subject): array
  * Mark a placement test and build the learner's roadmap for the subject: topics answered right are marked as known.
  * @return array{ok:bool, error?:string, correct?:int, total?:int, pct?:int, known?:list<string>, gaps?:list<string>, results?:array, roadmap_id?:string}
  */
-function sm_submit_diagnostic(?array $profile, string $level, string $subject, array $answers): array
+function sm_submit_diagnostic(?array $profile, string $level, string $subject, array $answers, ?string $stage = null): array
 {
     $s = sm_subject($level, $subject);
+    $stage = sm_stage_param($level, $stage);
     if ($profile === null) {
         return ['ok' => false, 'error' => t('learner.no_profile')];
     }
-    if ($s === null || ($items = sm_diagnostic_items($s)) === []) {
+    if ($s === null || ($items = sm_diagnostic_items($s, $stage)) === []) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];
     }
     if (!sm_may_study($profile)) {
@@ -436,34 +515,46 @@ function sm_submit_diagnostic(?array $profile, string $level, string $subject, a
         $rows[] = ['level' => $level, 'subject' => $subject, 'topic' => $it['topic']['code'], 'index' => $it['item_index'], 'given' => $given, 'correct' => $ok];
     }
     $roadmap = '';
-    db_tx(function () use ($profile, $level, $subject, $rows, $known, &$roadmap): void {
+    $tested = array_column(array_column($items, 'topic'), 'code');
+    db_tx(function () use ($profile, $level, $subject, $rows, $known, $stage, $tested, &$roadmap): void {
         sm_record_answers($profile, 'diagnostic', $rows, ['level' => $level, 'subject' => $subject]);
-        $roadmap = sm_roadmap_build($profile, $level, $subject, $known, 'diagnostic');
+        $roadmap = sm_roadmap_build($profile, $level, $subject, $known, 'diagnostic', $stage, $tested);
     });
     $correct = count($known);
-    learning_event($profile, 'studymate', 'completed', 'diagnostic', "$level:$subject", true, (float) round(100 * $correct / count($items)), 0, ['subject' => $subject, 'level' => $level]);
+    learning_event($profile, 'studymate', 'completed', 'diagnostic', "$level:$subject", true, (float) round(100 * $correct / count($items)), 0,
+        ['subject' => $subject, 'level' => $level, 'stage' => $stage]);
     return ['ok' => true, 'correct' => $correct, 'total' => count($items), 'pct' => (int) round(100 * $correct / count($items)),
-            'known' => $known, 'gaps' => $gaps, 'results' => $results, 'roadmap_id' => $roadmap];
+            'known' => $known, 'gaps' => $gaps, 'results' => $results, 'roadmap_id' => $roadmap, 'stage' => $stage];
 }
 
 /**
  * Build (or rebuild) the active roadmap for a subject. Known topics get one skipped practice step (the learner can still
  * practise them); every other lesson topic gets a lesson step then a practice step. Call inside a transaction.
+ * With a class group: later groups are left out; an earlier group's topic is included only when the gap check tested it
+ * and it was missed (a gap to close first); the group's own topics are all included.
  */
-function sm_roadmap_build(array $profile, string $level, string $subject, array $known, string $source): string
+function sm_roadmap_build(array $profile, string $level, string $subject, array $known, string $source, ?string $stage = null, array $tested = []): string
 {
+    $stages = sm_stages($level);
+    $upto = $stage !== null ? array_search($stage, $stages, true) : false;
     $s = sm_subject($level, $subject) ?? ['topics' => []];
     $old = db_one("SELECT id, version FROM sm_roadmaps WHERE learner_id = ? AND level_code = ? AND subject_code = ? AND status = 'active'", [$profile['id'], $level, $subject]);
     if ($old !== null) {
         db_exec("UPDATE sm_roadmaps SET status = 'archived' WHERE id = ?", [$old['id']]);
     }
     $id = uuid7();
-    db_exec('INSERT INTO sm_roadmaps (id, org_id, learner_id, level_code, subject_code, source, version) VALUES (?, ?, ?, ?, ?, ?, ?)',
-        [$id, $profile['org_id'], $profile['id'], $level, $subject, $source, $old === null ? 1 : (int) $old['version'] + 1]);
+    db_exec('INSERT INTO sm_roadmaps (id, org_id, learner_id, level_code, subject_code, stage, source, version) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+        [$id, $profile['org_id'], $profile['id'], $level, $subject, $upto === false ? null : $stage, $source, $old === null ? 1 : (int) $old['version'] + 1]);
     $pos = 0;
     foreach ($s['topics'] as $t) {
         if (!sm_topic_has_content($t)) {
             continue;
+        }
+        if ($upto !== false) {
+            $k = array_search($t['stage'] ?? '', $stages, true);
+            if ($k === false || $k > $upto || ($k < $upto && (!in_array($t['code'], $tested, true) || in_array($t['code'], $known, true)))) {
+                continue;
+            }
         }
         if (in_array($t['code'], $known, true)) {
             db_exec("INSERT INTO sm_roadmap_steps (roadmap_id, position, kind, topic_code, status) VALUES (?, ?, 'practice', ?, 'skipped')", [$id, ++$pos, $t['code']]);
@@ -475,9 +566,10 @@ function sm_roadmap_build(array $profile, string $level, string $subject, array 
     return $id;
 }
 
-/** Make a roadmap from the subject's topic order (no placement test). */
-function sm_roadmap_create(?array $profile, string $level, string $subject): array
+/** Make a roadmap from the subject's topic order (no placement test); with a class group, that group's topics only. */
+function sm_roadmap_create(?array $profile, string $level, string $subject, ?string $stage = null): array
 {
+    $stage = sm_stage_param($level, $stage);
     $live = sm_live_subjects();
     if ($profile === null || !isset($live[$level][$subject])) {
         return ['ok' => false, 'error' => t('learner.topic_missing')];
@@ -489,8 +581,8 @@ function sm_roadmap_create(?array $profile, string $level, string $subject): arr
         return ['ok' => false, 'error' => t('learner.topic_locked')];
     }
     $id = '';
-    db_tx(function () use ($profile, $level, $subject, &$id): void {
-        $id = sm_roadmap_build($profile, $level, $subject, [], 'subject');
+    db_tx(function () use ($profile, $level, $subject, $stage, &$id): void {
+        $id = sm_roadmap_build($profile, $level, $subject, [], 'subject', $stage);
     });
     return ['ok' => true, 'id' => $id];
 }
@@ -529,7 +621,8 @@ function sm_roadmaps(array $profile): array
             }
             $state = sm_step_state($st, $progress);
             $done += $state === 'todo' ? 0 : 1;
-            $row = ['kind' => $st['kind'], 'topic' => $t, 'index' => $i, 'state' => $state, 'open' => sm_can_open($profile, $i),
+            $row = ['kind' => $st['kind'], 'topic' => $t, 'index' => $i, 'state' => $state, 'open' => sm_can_open($profile, $i, $s),
+                    'gap' => $rm['stage'] !== null && ($t['stage'] ?? $rm['stage']) !== $rm['stage'],
                     'url' => sm_url($st['kind'] === 'lesson' ? 'lesson' : 'practice', $rm['level_code'], $rm['subject_code'], $t['code'])];
             if ($state === 'todo' && $next === null) {
                 $row['state'] = 'next';
@@ -537,7 +630,7 @@ function sm_roadmaps(array $profile): array
             }
             $steps[] = $row;
         }
-        $out[] = ['id' => $rm['id'], 'level' => $rm['level_code'], 'subject' => $s, 'source' => $rm['source'], 'steps' => $steps, 'next' => $next,
+        $out[] = ['id' => $rm['id'], 'level' => $rm['level_code'], 'subject' => $s, 'stage' => $rm['stage'], 'source' => $rm['source'], 'steps' => $steps, 'next' => $next,
                   'done' => $done, 'total' => count($steps)];
     }
     return $out;
@@ -551,7 +644,7 @@ function sm_review_due(array $profile, int $limit = SM_REVIEW_SET): array
         $s = sm_subject($c['level_code'], $c['subject_code']);
         [$i, $t] = $s ? sm_topic($s, $c['topic_code']) : [null, null];
         $q = $t['practice'][(int) $c['item_index']] ?? null;
-        if ($q === null || !sm_can_open($profile, (int) $i)) {
+        if ($q === null || !sm_can_open($profile, (int) $i, $s)) {
             continue;
         }
         $out[] = ['ref' => $c['item_ref'], 'box' => (int) $c['box'], 'level' => $c['level_code'], 'subject' => $s, 'topic' => $t, 'index' => (int) $c['item_index'], 'q' => $q];

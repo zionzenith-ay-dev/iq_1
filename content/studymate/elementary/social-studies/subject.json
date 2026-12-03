@@ -23,6 +23,7 @@
       "title": "Family and community",
       "summary": "Members of the family and community, their roles, and how we help one another.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "A family is a group of people related by birth, marriage or adoption. Families live together in communities.",
         "sections": [
@@ -119,10 +120,112 @@
       ]
     },
     {
+      "code": "safety-at-home-and-school",
+      "title": "Safety at home and school",
+      "summary": "Road safety, fire safety, safe and unsafe touch, and who to tell when something is wrong.",
+      "minutes": 20,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Staying safe means knowing the dangers around us and what to do.",
+        "sections": [
+          {
+            "heading": "Road and fire safety",
+            "body": [
+              "Cross at a zebra crossing. Look right, look left, look right again, and cross when the road is clear. Never play on the road.",
+              "Keep away from fire, matches, gas cookers and naked wires. If there is a fire, shout for help, get out and stay out."
+            ]
+          },
+          {
+            "heading": "Your body is yours",
+            "body": [
+              "Safe touch makes you feel cared for, like a hug from a parent. Unsafe touch makes you feel scared or uncomfortable, or is on parts covered by underwear.",
+              "Say NO, get away, and tell a trusted adult. It is never your fault, and you should keep telling until someone helps."
+            ]
+          }
+        ],
+        "example": {
+          "question": "You are about to cross a road. What do you do first?",
+          "steps": [
+            "Find a safe place like a zebra crossing.",
+            "Look right, left, then right again before crossing."
+          ],
+          "answer": "Stop at a safe place and look right, left, right."
+        },
+        "key_points": [
+          "Look right, left, right; use zebra crossings.",
+          "Keep away from fire and naked wires; get out and stay out.",
+          "Unsafe touch: say NO, go, tell."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Where is the safest place to cross a road?",
+          "options": [
+            "Between parked cars",
+            "At a zebra crossing",
+            "At a bend",
+            "Anywhere quickly"
+          ],
+          "answer": 1,
+          "hint": "It has black and white stripes.",
+          "explain": "Zebra crossings are made for people to cross."
+        },
+        {
+          "q": "If you see a naked electric wire, you should…",
+          "options": [
+            "Touch it",
+            "Keep away and tell an adult",
+            "Pull it",
+            "Step on it"
+          ],
+          "answer": 1,
+          "hint": "Electricity can kill.",
+          "explain": "Keep away and report it."
+        },
+        {
+          "q": "If someone touches you in a way that makes you uncomfortable, you should…",
+          "options": [
+            "Keep it a secret",
+            "Say NO, get away and tell a trusted adult",
+            "Blame yourself",
+            "Do nothing"
+          ],
+          "answer": 1,
+          "hint": "Say NO, go, tell.",
+          "explain": "Tell a trusted adult; it is never your fault."
+        },
+        {
+          "q": "During a fire, you should…",
+          "options": [
+            "Hide under the bed",
+            "Get out and stay out",
+            "Go back for toys",
+            "Open the gas"
+          ],
+          "answer": 1,
+          "hint": "Leave the building quickly.",
+          "explain": "Get out, stay out and call for help."
+        },
+        {
+          "q": "Which is a safe place to play?",
+          "options": [
+            "On the road",
+            "In the school field",
+            "Near the cooking gas",
+            "By a busy road"
+          ],
+          "answer": 1,
+          "hint": "Away from cars and fire.",
+          "explain": "A playground or field is safe for play."
+        }
+      ]
+    },
+    {
       "code": "culture-and-festivals",
       "title": "Culture and festivals",
       "summary": "Nigerian cultures, languages, foods, dress and festivals such as Eid, Christmas, Argungu and Durbar.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Culture is the way of life of a people: their language, food, dress, music and beliefs. Nigeria has many cultures.",
         "sections": [
@@ -219,10 +322,112 @@
       ]
     },
     {
+      "code": "transport-and-communication",
+      "title": "Transport and communication",
+      "summary": "Ways people and goods travel and how messages are sent, from town criers to mobile phones.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Transport moves people and goods. Communication sends messages from one person to another.",
+        "sections": [
+          {
+            "heading": "Transport",
+            "body": [
+              "Land: walking, bicycles, cars, buses, trains. Water: canoes, boats and ships. Air: aeroplanes and helicopters.",
+              "Long ago people walked and used animals such as horses, camels and donkeys."
+            ]
+          },
+          {
+            "heading": "Communication",
+            "body": [
+              "Old ways include the town crier, talking drums and messengers. Modern ways include letters, radio, television, telephones and the internet.",
+              "Use communication tools kindly and safely: never share personal details with strangers."
+            ]
+          }
+        ],
+        "example": {
+          "question": "A trader in Lagos wants to send cloth to London quickly. Which transport is best?",
+          "steps": [
+            "London is across the sea, very far away.",
+            "Air transport is the fastest over long distances."
+          ],
+          "answer": "An aeroplane (air transport)"
+        },
+        "key_points": [
+          "Transport: land, water, air.",
+          "Old communication: town crier, talking drum. Modern: phone, internet.",
+          "Keep personal details private."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is water transport?",
+          "options": [
+            "Bus",
+            "Canoe",
+            "Train",
+            "Aeroplane"
+          ],
+          "answer": 1,
+          "hint": "It floats.",
+          "explain": "A canoe moves on water."
+        },
+        {
+          "q": "Which is an old way of passing messages in a village?",
+          "options": [
+            "Town crier",
+            "Email",
+            "Text message",
+            "Television"
+          ],
+          "answer": 0,
+          "hint": "He walks round with a gong.",
+          "explain": "The town crier announces news to the village."
+        },
+        {
+          "q": "Which is the fastest way to travel from Lagos to Abuja?",
+          "options": [
+            "Walking",
+            "Aeroplane",
+            "Bicycle",
+            "Canoe"
+          ],
+          "answer": 1,
+          "hint": "It flies.",
+          "explain": "Air transport is fastest over long distances."
+        },
+        {
+          "q": "Which animal was used for transport in the desert?",
+          "options": [
+            "Camel",
+            "Goat",
+            "Cat",
+            "Dog"
+          ],
+          "answer": 0,
+          "hint": "It can go days without water.",
+          "explain": "Camels carried people and goods across the desert."
+        },
+        {
+          "q": "Someone you don’t know online asks for your home address. You should…",
+          "options": [
+            "Give it",
+            "Refuse and tell an adult",
+            "Send a photo too",
+            "Ask their address"
+          ],
+          "answer": 1,
+          "hint": "Keep personal details private.",
+          "explain": "Never share personal details; tell a trusted adult."
+        }
+      ]
+    },
+    {
       "code": "nigeria-states-and-symbols",
       "title": "Nigeria: states and symbols",
       "summary": "The 36 states and the FCT, Abuja, the flag, coat of arms, anthem and pledge.",
       "minutes": 20,
+      "stage": "p5-6",
       "lesson": {
         "intro": "Nigeria has 36 states and the Federal Capital Territory, Abuja. National symbols remind us that we are one country.",
         "sections": [
@@ -323,6 +528,7 @@
       "title": "Rights and responsibilities",
       "summary": "Children’s rights and our duties at home, at school and in the community.",
       "minutes": 20,
+      "stage": "p5-6",
       "lesson": {
         "intro": "Rights are things every child should have. Responsibilities are the duties we carry out for others.",
         "sections": [
@@ -415,206 +621,6 @@
           "answer": 0,
           "hint": "Everyone shares it.",
           "explain": "A clean environment helps the whole community."
-        }
-      ]
-    },
-    {
-      "code": "transport-and-communication",
-      "title": "Transport and communication",
-      "summary": "Ways people and goods travel and how messages are sent, from town criers to mobile phones.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Transport moves people and goods. Communication sends messages from one person to another.",
-        "sections": [
-          {
-            "heading": "Transport",
-            "body": [
-              "Land: walking, bicycles, cars, buses, trains. Water: canoes, boats and ships. Air: aeroplanes and helicopters.",
-              "Long ago people walked and used animals such as horses, camels and donkeys."
-            ]
-          },
-          {
-            "heading": "Communication",
-            "body": [
-              "Old ways include the town crier, talking drums and messengers. Modern ways include letters, radio, television, telephones and the internet.",
-              "Use communication tools kindly and safely: never share personal details with strangers."
-            ]
-          }
-        ],
-        "example": {
-          "question": "A trader in Lagos wants to send cloth to London quickly. Which transport is best?",
-          "steps": [
-            "London is across the sea, very far away.",
-            "Air transport is the fastest over long distances."
-          ],
-          "answer": "An aeroplane (air transport)"
-        },
-        "key_points": [
-          "Transport: land, water, air.",
-          "Old communication: town crier, talking drum. Modern: phone, internet.",
-          "Keep personal details private."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Which is water transport?",
-          "options": [
-            "Bus",
-            "Canoe",
-            "Train",
-            "Aeroplane"
-          ],
-          "answer": 1,
-          "hint": "It floats.",
-          "explain": "A canoe moves on water."
-        },
-        {
-          "q": "Which is an old way of passing messages in a village?",
-          "options": [
-            "Town crier",
-            "Email",
-            "Text message",
-            "Television"
-          ],
-          "answer": 0,
-          "hint": "He walks round with a gong.",
-          "explain": "The town crier announces news to the village."
-        },
-        {
-          "q": "Which is the fastest way to travel from Lagos to Abuja?",
-          "options": [
-            "Walking",
-            "Aeroplane",
-            "Bicycle",
-            "Canoe"
-          ],
-          "answer": 1,
-          "hint": "It flies.",
-          "explain": "Air transport is fastest over long distances."
-        },
-        {
-          "q": "Which animal was used for transport in the desert?",
-          "options": [
-            "Camel",
-            "Goat",
-            "Cat",
-            "Dog"
-          ],
-          "answer": 0,
-          "hint": "It can go days without water.",
-          "explain": "Camels carried people and goods across the desert."
-        },
-        {
-          "q": "Someone you don’t know online asks for your home address. You should…",
-          "options": [
-            "Give it",
-            "Refuse and tell an adult",
-            "Send a photo too",
-            "Ask their address"
-          ],
-          "answer": 1,
-          "hint": "Keep personal details private.",
-          "explain": "Never share personal details; tell a trusted adult."
-        }
-      ]
-    },
-    {
-      "code": "safety-at-home-and-school",
-      "title": "Safety at home and school",
-      "summary": "Road safety, fire safety, safe and unsafe touch, and who to tell when something is wrong.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Staying safe means knowing the dangers around us and what to do.",
-        "sections": [
-          {
-            "heading": "Road and fire safety",
-            "body": [
-              "Cross at a zebra crossing. Look right, look left, look right again, and cross when the road is clear. Never play on the road.",
-              "Keep away from fire, matches, gas cookers and naked wires. If there is a fire, shout for help, get out and stay out."
-            ]
-          },
-          {
-            "heading": "Your body is yours",
-            "body": [
-              "Safe touch makes you feel cared for, like a hug from a parent. Unsafe touch makes you feel scared or uncomfortable, or is on parts covered by underwear.",
-              "Say NO, get away, and tell a trusted adult. It is never your fault, and you should keep telling until someone helps."
-            ]
-          }
-        ],
-        "example": {
-          "question": "You are about to cross a road. What do you do first?",
-          "steps": [
-            "Find a safe place like a zebra crossing.",
-            "Look right, left, then right again before crossing."
-          ],
-          "answer": "Stop at a safe place and look right, left, right."
-        },
-        "key_points": [
-          "Look right, left, right; use zebra crossings.",
-          "Keep away from fire and naked wires; get out and stay out.",
-          "Unsafe touch: say NO, go, tell."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Where is the safest place to cross a road?",
-          "options": [
-            "Between parked cars",
-            "At a zebra crossing",
-            "At a bend",
-            "Anywhere quickly"
-          ],
-          "answer": 1,
-          "hint": "It has black and white stripes.",
-          "explain": "Zebra crossings are made for people to cross."
-        },
-        {
-          "q": "If you see a naked electric wire, you should…",
-          "options": [
-            "Touch it",
-            "Keep away and tell an adult",
-            "Pull it",
-            "Step on it"
-          ],
-          "answer": 1,
-          "hint": "Electricity can kill.",
-          "explain": "Keep away and report it."
-        },
-        {
-          "q": "If someone touches you in a way that makes you uncomfortable, you should…",
-          "options": [
-            "Keep it a secret",
-            "Say NO, get away and tell a trusted adult",
-            "Blame yourself",
-            "Do nothing"
-          ],
-          "answer": 1,
-          "hint": "Say NO, go, tell.",
-          "explain": "Tell a trusted adult; it is never your fault."
-        },
-        {
-          "q": "During a fire, you should…",
-          "options": [
-            "Hide under the bed",
-            "Get out and stay out",
-            "Go back for toys",
-            "Open the gas"
-          ],
-          "answer": 1,
-          "hint": "Leave the building quickly.",
-          "explain": "Get out, stay out and call for help."
-        },
-        {
-          "q": "Which is a safe place to play?",
-          "options": [
-            "On the road",
-            "In the school field",
-            "Near the cooking gas",
-            "By a busy road"
-          ],
-          "answer": 1,
-          "hint": "Away from cars and fire.",
-          "explain": "A playground or field is safe for play."
         }
       ]
     }

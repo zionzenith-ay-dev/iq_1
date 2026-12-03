@@ -316,6 +316,35 @@
 
 ---
 
+#### PL-038 — The remaining TechKids courses; Elementary class groups for closing curriculum gaps
+
+**Prompt (verbatim):**
+
+> Now can you write the remaining  techkids  courses with all their contents then make the elementary 1&2, 3&4, 5&6 categories for efficient reliable curriculum gap closeup in the studymate
+
+**Interpretation and assumptions**
+- **TechKids:** the six remaining courses are complete — AI Engineering, Business Intelligence, Cloud Computing, IoT and Robotics, System Administration and Web3.
+  - Each module has lessons (with code where useful), a challenge with a success check, and a 3-question quiz.
+  - All 23 courses are now complete: 171 modules, 513 quiz questions.
+  - **Safety rules in the content:**
+    - **AI:** self-hosted models only; no third-party AI APIs.
+    - **Web3:** test networks only; no real money; under-18s never trade.
+    - **IoT:** simulator first; low-voltage power only.
+- **"Elementary 1&2, 3&4, 5&6 categories":** read as class groups Primary 1–2, 3–4 and 5–6 inside each Elementary subject, not three separate levels. Separate levels would have repeated every subject three times.
+  - **Content:** every topic has a `stage`. Nine new topics fill the youngest and oldest groups, so every subject has at least 2 topics per group.
+  - **Learner's group:** worked out from age (Primary 1 at about 6).
+- **"Efficient reliable curriculum gap closeup":** a gap check for each class group.
+  - **Questions:** up to 3 from each earlier group and one from every topic of the chosen group.
+  - **Roadmap order:** topics missed from earlier groups come first, then every topic of the chosen group. Earlier topics answered right or not tested are left out, and later groups are not included.
+  - **Reuse:** it reuses the placement test, the marking and the roadmap builder (F-36). The only new database field is `sm_roadmaps.stage` (migration 215).
+- **Free plan:** the taster now opens the first topic of each class group, so a Primary 5 learner on Free can try their own class.
+
+**Verification**
+- PHPUnit (790), including class-group and gap-check tests, and content validation (every Elementary subject has every group, in order).
+- Journey section 37: a gap check, the roadmap starting with an earlier-class gap, and a single-group roadmap. All other journeys pass too.
+- Smoke tests, Playwright and accessibility (including the gap-check and grouped subject pages).
+- The architecture check, lint and every generated-doc check.
+
 #### PL-037 — More course content for real use
 
 **Prompt (verbatim):**

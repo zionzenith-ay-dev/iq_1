@@ -376,3 +376,9 @@ a.card:hover { border-color: var(--c-primary); }
 .read-aloud { margin-left: .5rem; vertical-align: middle; }
 .cbt__saved { min-height: 1.25rem; }
 [data-countdown].is-low, [data-contest-countdown].is-low { color: var(--c-danger); }
+
+/* StudyMate class groups (Elementary: Primary 1–2, 3–4, 5–6) */
+.stage-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); margin: var(--sp-4) 0 var(--sp-2); }
+.stage-head h3 { margin: 0; }
+.stage-head .btn { margin-left: auto; }
+.stage-pick .chips { display: flex; flex-wrap: wrap; gap: var(--sp-1); list-style: none; padding: 0; }

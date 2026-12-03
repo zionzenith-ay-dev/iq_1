@@ -1,55 +1,432 @@
 {
   "slug": "sysadmin",
   "title": "System Administration (Linux and servers)",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "linux-basics",
       "title": "Linux basics",
       "summary": "The Linux shell, navigation and essential commands.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "The command line",
+          "body": [
+            "Linux runs most web servers. The shell takes commands: pwd (where am I), ls (list), cd (change directory), mkdir, cp, mv, rm, cat and less.",
+            "Paths start at / (root). man command shows help. Be careful: rm deletes without a recycle bin."
+          ],
+          "code": "pwd\nls -l\nmkdir projects\ncd projects\necho \"hello\" > notes.txt\ncat notes.txt"
+        }
+      ],
+      "challenge": {
+        "title": "Find your way",
+        "steps": [
+          "In the practice Linux lab, create a folder tree for three school subjects.",
+          "Create a notes file in each.",
+          "Move and copy files between them, then list the tree."
+        ],
+        "check": "A correct folder tree with files moved and copied using commands."
+      },
+      "quiz": [
+        {
+          "q": "Which command shows the current folder?",
+          "options": [
+            "pwd",
+            "ls",
+            "rm",
+            "cat"
+          ],
+          "answer": 0,
+          "explain": "Print working directory."
+        },
+        {
+          "q": "ls -l shows…",
+          "options": [
+            "Running programs",
+            "The network",
+            "A detailed file list",
+            "The date only"
+          ],
+          "answer": 2,
+          "explain": "Long listing."
+        },
+        {
+          "q": "rm on Linux…",
+          "options": [
+            "Deletes without a recycle bin",
+            "Moves to the bin",
+            "Copies a file",
+            "Renames only"
+          ],
+          "answer": 0,
+          "explain": "Be careful."
+        }
+      ]
     },
     {
       "code": "files-and-permissions",
       "title": "Files and permissions",
       "summary": "Files, ownership and permissions.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Who can do what",
+          "body": [
+            "Every file has an owner, a group and permissions for owner, group and others: read (r=4), write (w=2), execute (x=1).",
+            "chmod changes permissions (chmod 640 file = rw-r-----); chown changes the owner. Give the least access needed."
+          ],
+          "code": "ls -l report.txt      # -rw-r--r-- 1 ada staff ...\nchmod 640 report.txt  # owner rw, group r, others none\nchmod +x backup.sh    # make a script executable"
+        }
+      ],
+      "challenge": {
+        "title": "Permission puzzle",
+        "steps": [
+          "Create a file only you can read and write.",
+          "Create a script your group can run but not edit.",
+          "Explain each permission number."
+        ],
+        "check": "Two files with correct permissions and explained numbers."
+      },
+      "quiz": [
+        {
+          "q": "In chmod, 7 means…",
+          "options": [
+            "Write only",
+            "Read, write and execute",
+            "Read only",
+            "No access"
+          ],
+          "answer": 1,
+          "explain": "4 + 2 + 1."
+        },
+        {
+          "q": "chmod 600 file lets…",
+          "options": [
+            "Everyone read",
+            "Everyone execute",
+            "Group write",
+            "Only the owner read and write"
+          ],
+          "answer": 3,
+          "explain": "6 = rw for owner, 0 for others."
+        },
+        {
+          "q": "chown changes a file’s…",
+          "options": [
+            "Date",
+            "Owner",
+            "Size",
+            "Name only"
+          ],
+          "answer": 1,
+          "explain": "Change owner."
+        }
+      ]
     },
     {
       "code": "users-and-processes",
       "title": "Users and processes",
       "summary": "Managing users, groups and running processes.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Accounts and running programs",
+          "body": [
+            "Each person gets their own account; administrators use sudo for admin commands instead of logging in as root.",
+            "A process is a running program with a PID. ps and top show processes; kill PID stops one; systemctl manages services."
+          ],
+          "code": "sudo adduser tolu\nps aux | grep nginx\ntop\nkill 12345"
+        }
+      ],
+      "challenge": {
+        "title": "Find the hungry process",
+        "steps": [
+          "Start a busy practice program.",
+          "Use top to find its PID and CPU use.",
+          "Stop it safely and confirm it has gone."
+        ],
+        "check": "The process found by PID and stopped, with before-and-after evidence."
+      },
+      "quiz": [
+        {
+          "q": "Admins should run admin commands using…",
+          "options": [
+            "Always logging in as root",
+            "A shared password",
+            "No account",
+            "sudo"
+          ],
+          "answer": 3,
+          "explain": "Accountable, limited."
+        },
+        {
+          "q": "A running program is a…",
+          "options": [
+            "Port",
+            "Process",
+            "Folder",
+            "Permission"
+          ],
+          "answer": 1,
+          "explain": "Has a PID."
+        },
+        {
+          "q": "Which command shows live CPU use?",
+          "options": [
+            "cat",
+            "mkdir",
+            "chmod",
+            "top"
+          ],
+          "answer": 3,
+          "explain": "Live view."
+        }
+      ]
     },
     {
       "code": "services-and-logs",
       "title": "Services and logs",
       "summary": "Starting services and reading system logs.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Keeping services running",
+          "body": [
+            "Services (daemons) run in the background: web servers, databases, SSH. systemctl start, stop, restart, enable and status manage them.",
+            "Logs record what happened: journalctl -u service, or files in /var/log. Read logs first when something breaks."
+          ],
+          "code": "sudo systemctl status nginx\nsudo systemctl restart nginx\nsudo systemctl enable nginx\njournalctl -u nginx --since \"1 hour ago\""
+        }
+      ],
+      "challenge": {
+        "title": "Fix the broken service",
+        "steps": [
+          "A practice web service will not start.",
+          "Use systemctl status and the logs to find the error.",
+          "Fix it, restart and confirm it is running."
+        ],
+        "check": "The error found in the logs, fixed, and the service running."
+      },
+      "quiz": [
+        {
+          "q": "To make a service start at boot use…",
+          "options": [
+            "ls",
+            "systemctl enable",
+            "systemctl stop",
+            "rm"
+          ],
+          "answer": 1,
+          "explain": "Enable at boot."
+        },
+        {
+          "q": "When a service fails, you should first…",
+          "options": [
+            "Reinstall the OS",
+            "Delete it",
+            "Turn off the monitor",
+            "Read its logs"
+          ],
+          "answer": 3,
+          "explain": "Evidence first."
+        },
+        {
+          "q": "Many system logs live in…",
+          "options": [
+            "/bin/photos",
+            "/var/log",
+            "/home/music",
+            "/tmp/games"
+          ],
+          "answer": 1,
+          "explain": "Log directory."
+        }
+      ]
     },
     {
       "code": "web-and-database-servers",
       "title": "Web and database servers",
       "summary": "Setting up a web server and a database server.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Serving a website",
+          "body": [
+            "A web server (Nginx or Apache) answers HTTP requests and serves files or passes requests to an app (PHP, Python). A database server (MariaDB) stores the data.",
+            "Secure them: HTTPS certificates, firewall ports 80/443 only, separate database users with limited rights, and regular updates."
+          ],
+          "code": "server {\n    listen 80;\n    server_name school.test;\n    root /var/www/school;\n    index index.html;\n}"
+        }
+      ],
+      "challenge": {
+        "title": "Host a school page",
+        "steps": [
+          "Install a web server in the practice lab.",
+          "Serve a simple page from /var/www.",
+          "Create a database and a user with access only to it."
+        ],
+        "check": "A working page and a database user limited to one database."
+      },
+      "quiz": [
+        {
+          "q": "Nginx and Apache are…",
+          "options": [
+            "Web servers",
+            "Databases",
+            "Programming languages",
+            "Browsers"
+          ],
+          "answer": 0,
+          "explain": "Serve HTTP."
+        },
+        {
+          "q": "A database user for an app should have…",
+          "options": [
+            "No password",
+            "Access to every server",
+            "Access only to its own database",
+            "Full admin rights"
+          ],
+          "answer": 2,
+          "explain": "Least privilege."
+        },
+        {
+          "q": "HTTPS needs a…",
+          "options": [
+            "Certificate",
+            "Printer",
+            "Joystick",
+            "Spreadsheet"
+          ],
+          "answer": 0,
+          "explain": "TLS certificate."
+        }
+      ]
     },
     {
       "code": "scripting-and-automation",
       "title": "Scripting and automation",
       "summary": "Shell scripts and scheduled jobs to automate tasks.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Let the computer repeat it",
+          "body": [
+            "Bash scripts run a list of commands; variables, loops and if-statements make them flexible. Start scripts with #!/bin/bash and make them executable.",
+            "cron runs scripts on a schedule (crontab -e). Always test scripts on practice data first."
+          ],
+          "code": "#!/bin/bash\n# tidy.sh — archive logs older than 7 days\nfor f in /srv/app/logs/*.log; do\n  if [ \"$(find \"$f\" -mtime +7)\" ]; then gzip \"$f\"; fi\ndone\n\n# crontab: 0 2 * * * /srv/app/tidy.sh"
+        }
+      ],
+      "challenge": {
+        "title": "Automate a chore",
+        "steps": [
+          "Write a script that makes a dated copy of a folder.",
+          "Make it executable and test it.",
+          "Schedule it with cron for 2 a.m. daily."
+        ],
+        "check": "A tested script and a correct cron line."
+      },
+      "quiz": [
+        {
+          "q": "The first line of a Bash script is usually…",
+          "options": [
+            "#!/bin/bash",
+            "<?php",
+            "<html>",
+            "import os"
+          ],
+          "answer": 0,
+          "explain": "Shebang."
+        },
+        {
+          "q": "cron is used to…",
+          "options": [
+            "Browse the web",
+            "Delete users",
+            "Run tasks on a schedule",
+            "Edit images"
+          ],
+          "answer": 2,
+          "explain": "Scheduler."
+        },
+        {
+          "q": "Before running a script on real data you should…",
+          "options": [
+            "Test it on practice data",
+            "Run it twice at once",
+            "Skip testing",
+            "Share your password"
+          ],
+          "answer": 0,
+          "explain": "Safety."
+        }
+      ]
     },
     {
       "code": "backups-and-monitoring",
       "title": "Backups and monitoring",
       "summary": "Backups, restores and monitoring server health.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Be ready for problems",
+          "body": [
+            "Back up files and databases on a schedule (mysqldump for databases), keep copies off the server (3-2-1 rule) and test restores regularly.",
+            "Monitor disk space (df -h), memory (free -h), uptime and service health; alert before disks fill up."
+          ],
+          "code": "mysqldump --single-transaction school > school-$(date +%F).sql\ndf -h\nfree -h\nuptime"
+        }
+      ],
+      "challenge": {
+        "title": "Backup drill",
+        "steps": [
+          "Back up a practice database.",
+          "Delete a table on purpose.",
+          "Restore it from the backup and check the data."
+        ],
+        "check": "A successful restore with the data confirmed."
+      },
+      "quiz": [
+        {
+          "q": "A backup is only trusted once you have…",
+          "options": [
+            "Renamed it",
+            "Emailed it",
+            "Tested a restore",
+            "Made it bigger"
+          ],
+          "answer": 2,
+          "explain": "Restore tests."
+        },
+        {
+          "q": "df -h shows…",
+          "options": [
+            "Disk space",
+            "Running processes",
+            "Users",
+            "Passwords"
+          ],
+          "answer": 0,
+          "explain": "Disk free."
+        },
+        {
+          "q": "The 3-2-1 rule keeps one copy…",
+          "options": [
+            "In the bin",
+            "Nowhere",
+            "Off-site",
+            "In RAM"
+          ],
+          "answer": 2,
+          "explain": "Disaster safety."
+        }
+      ]
     }
   ]
 }

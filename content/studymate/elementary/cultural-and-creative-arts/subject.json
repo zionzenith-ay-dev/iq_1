@@ -24,6 +24,7 @@
       "title": "Drawing: lines and shapes",
       "summary": "Kinds of lines, basic shapes, and drawing everyday objects by looking closely.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "Every drawing is built from lines and shapes. Looking closely at an object helps you draw it well.",
         "sections": [
@@ -124,6 +125,7 @@
       "title": "Colour and painting",
       "summary": "Primary and secondary colours, mixing paints, and warm and cool colours.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "Colours make pictures come alive. Some colours can be mixed to make new ones.",
         "sections": [
@@ -224,6 +226,7 @@
       "title": "Crafts from local materials",
       "summary": "Weaving, clay modelling, collage and recycling everyday materials into art.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Crafts are useful or beautiful things made by hand. Nigeria is famous for weaving, pottery, carving, beadwork and adire (tie-and-dye).",
         "sections": [
@@ -324,6 +327,7 @@
       "title": "Music: rhythm and instruments",
       "summary": "Beat and rhythm, singing together, and Nigerian instruments such as the talking drum, ichaka and gong.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Music is made of sounds arranged in time. Rhythm is the pattern of long and short sounds; the beat is the steady pulse.",
         "sections": [
@@ -424,6 +428,7 @@
       "title": "Dance and drama",
       "summary": "Traditional dances, miming and acting out stories, and how to be a good audience.",
       "minutes": 20,
+      "stage": "p5-6",
       "lesson": {
         "intro": "Dance tells stories and shows feelings with movement. Drama tells stories by acting them out.",
         "sections": [
@@ -516,6 +521,106 @@
           "answer": 1,
           "hint": "Where and when.",
           "explain": "The setting is where and when."
+        }
+      ]
+    },
+    {
+      "code": "nigerian-art-and-artists",
+      "title": "Nigerian art and artists",
+      "summary": "Famous Nigerian art from Nok terracotta and Benin bronzes to adire cloth and modern artists such as Ben Enwonwu.",
+      "minutes": 20,
+      "stage": "p5-6",
+      "lesson": {
+        "intro": "Nigeria has a rich art history, from ancient sculptures to modern paintings and textiles.",
+        "sections": [
+          {
+            "heading": "Ancient and traditional art",
+            "body": [
+              "Nok terracotta heads (baked clay) are among the oldest sculptures in West Africa. Ife heads were cast in bronze and brass; Benin bronzes and ivory carvings recorded the history of the Benin kingdom.",
+              "Textiles: adire (Yoruba indigo tie-dye and resist-dyed cloth), aso-oke woven cloth and akwete cloth from the south-east."
+            ]
+          },
+          {
+            "heading": "Modern artists",
+            "body": [
+              "Ben Enwonwu sculpted and painted (his painting “Tutu” is famous). Bruce Onobrakpeya is known for printmaking. Artists today use painting, sculpture, photography and digital art."
+            ]
+          }
+        ],
+        "example": {
+          "question": "What material are Nok sculptures made of?",
+          "steps": [
+            "Nok heads were shaped from clay.",
+            "The clay was baked hard, making terracotta."
+          ],
+          "answer": "Terracotta (baked clay)"
+        },
+        "key_points": [
+          "Nok: terracotta; Ife and Benin: bronze and brass.",
+          "Adire is indigo resist-dyed cloth.",
+          "Ben Enwonwu painted “Tutu”."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Nok sculptures are made of…",
+          "options": [
+            "Terracotta (baked clay)",
+            "Gold",
+            "Plastic",
+            "Glass"
+          ],
+          "answer": 0,
+          "hint": "Baked clay.",
+          "explain": "Terracotta."
+        },
+        {
+          "q": "Adire cloth is mostly dyed with…",
+          "options": [
+            "Red paint",
+            "Coffee",
+            "Ink",
+            "Indigo (blue)"
+          ],
+          "answer": 3,
+          "hint": "Deep blue.",
+          "explain": "Indigo."
+        },
+        {
+          "q": "The Benin bronzes come from the…",
+          "options": [
+            "Oyo empire only",
+            "Kanem-Bornu empire",
+            "Benin kingdom",
+            "Sokoto caliphate"
+          ],
+          "answer": 2,
+          "hint": "Edo State today.",
+          "explain": "The Benin kingdom."
+        },
+        {
+          "q": "Who painted “Tutu”?",
+          "options": [
+            "Fela Kuti",
+            "Ben Enwonwu",
+            "Chinua Achebe",
+            "Wole Soyinka"
+          ],
+          "answer": 1,
+          "hint": "A famous Nigerian painter.",
+          "explain": "Ben Enwonwu."
+        },
+        {
+          "q": "Aso-oke is a kind of…",
+          "options": [
+            "Woven cloth",
+            "Drum",
+            "Dance",
+            "Pot"
+          ],
+          "answer": 0,
+          "hint": "Textile.",
+          "explain": "Hand-woven cloth."
         }
       ]
     }

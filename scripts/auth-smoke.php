@@ -2112,6 +2112,42 @@ if (count($teens) === 3) {
 check('closing again changes nothing', mg_cup_close_due() === 0);
 check('the public MindGames page shows Word Grid and the Weekly Cup', str_contains($mgp = get('/mindgames')['body'], 'Word Grid') && str_contains($mgp, 'Weekly Cup'));
 
+// 37. Elementary class groups (Primary 1–2, 3–4, 5–6): gap check and a roadmap that closes earlier gaps first (step 1.2)
+echo "Elementary class groups and gap check\n";
+fresh_session();
+submit('/login', '/handlers/login', ['email' => 'learner@demo.iqskool.com', 'password' => 'IQSkool-Demo-2026']);
+$gm = sm_subject('elementary', 'mathematics');
+check('the Elementary subject page groups topics by class group with a gap check each',
+    str_contains($sp = get(sm_url('subject', 'elementary', 'mathematics'))['body'], 'Primary 1–2') && str_contains($sp, 'Primary 5–6') && substr_count($sp, '>Gap check<') === 3);
+$gItems = sm_diagnostic_items($gm, 'p3-4');
+$gStages = array_count_values(array_map(fn ($it) => $it['topic']['stage'], $gItems));
+check('a Primary 3–4 gap check tests Primary 1–2 and 3–4, never 5–6', isset($gStages['p1-2'], $gStages['p3-4']) && !isset($gStages['p5-6']));
+check('the gap-check page names the class group', str_contains(get('/learn/studymate/diagnostic?level=elementary&subject=mathematics&stage=p3-4')['body'], 'Gap check: Mathematics, Primary 3–4'));
+$gAns = [];
+$missed = null;
+foreach ($gItems as $k => $it) {   // miss the first Primary 1–2 question and every Primary 3–4 question; get the rest right
+    $wrong = $it['topic']['stage'] === 'p3-4' || ($missed === null && $it['topic']['stage'] === 'p1-2');
+    if ($wrong && $it['topic']['stage'] === 'p1-2') {
+        $missed = $it['topic']['code'];
+    }
+    $gAns[$k] = (string) ($wrong ? ((int) $it['q']['answer'] + 1) % count($it['q']['options']) : $it['q']['answer']);
+}
+$r = submit('/learn/studymate/diagnostic?level=elementary&subject=mathematics&stage=p3-4', '/handlers/studymate-diagnostic-submit',
+    ['level' => 'elementary', 'subject' => 'mathematics', 'stage' => 'p3-4', 'a' => $gAns]);
+check('the result marks the earlier-class gap', str_contains(get(local((string) $r['location']))['body'], 'Gap from Primary 1–2'));
+$demoP = db_one('SELECT id FROM prf_learner_profiles WHERE user_id = ?', [auth_find_user_by_email('learner@demo.iqskool.com')['id']]);
+$grm = db_one("SELECT id, stage FROM sm_roadmaps WHERE learner_id = ? AND level_code = 'elementary' AND subject_code = 'mathematics' AND status = 'active'", [$demoP['id']]);
+$gSteps = $grm ? db_all('SELECT topic_code, kind FROM sm_roadmap_steps WHERE roadmap_id = ? ORDER BY position', [$grm['id']]) : [];
+$gTopics = array_values(array_unique(array_column($gSteps, 'topic_code')));
+$p34 = array_values(array_map(fn ($t) => $t['code'], array_filter($gm['topics'], fn ($t) => $t['stage'] === 'p3-4')));
+check('the roadmap is for Primary 3–4 and starts with the missed Primary 1–2 topic', $grm !== null && $grm['stage'] === 'p3-4' && ($gTopics[0] ?? null) === $missed);
+check('…then teaches every Primary 3–4 topic and leaves out known and later topics', array_slice($gTopics, 1) === $p34);
+check('the roadmap page shows the class group and the gap', str_contains($rp = get('/learn/studymate/roadmap')['body'], 'From your gap check') && str_contains($rp, 'Gap from Primary 1–2'));
+submit('/learn/studymate/roadmap', '/handlers/studymate-roadmap-create', ['subject' => 'elementary/mathematics', 'stage' => 'p5-6']);
+$g56 = db_one("SELECT id, stage FROM sm_roadmaps WHERE learner_id = ? AND level_code = 'elementary' AND subject_code = 'mathematics' AND status = 'active'", [$demoP['id']]);
+check('a roadmap for one class group has only that group’s topics', $g56['stage'] === 'p5-6'
+    && (int) db_one('SELECT COUNT(DISTINCT topic_code) AS n FROM sm_roadmap_steps WHERE roadmap_id = ?', [$g56['id']])['n'] === count(array_filter($gm['topics'], fn ($t) => $t['stage'] === 'p5-6')));
+
 $crashes = crash_count() - $crashesBefore;
 check('no page crashed during the run (storage/logs)', $crashes === 0, "$crashes uncaught exceptions logged");
 @unlink($jar);

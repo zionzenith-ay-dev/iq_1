@@ -1,55 +1,425 @@
 {
   "slug": "business-intelligence",
   "title": "Business Intelligence (Power BI-style dashboards)",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "what-is-bi",
       "title": "What is BI",
       "summary": "How organisations use data to decide, and the BI workflow from data to decision.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Turning data into decisions",
+          "body": [
+            "Business intelligence (BI) collects data from many sources, cleans and models it, and shows it in reports and dashboards so people can decide.",
+            "Descriptive (what happened), diagnostic (why), predictive (what will happen) and prescriptive (what to do) are the four kinds of analytics."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Decisions at school",
+        "steps": [
+          "List three decisions the school canteen makes.",
+          "For each, name the data that would help.",
+          "Say which kind of analytics it is."
+        ],
+        "check": "Three decisions, the data each needs and the analytics type."
+      },
+      "quiz": [
+        {
+          "q": "Showing last term’s sales is…",
+          "options": [
+            "Prescriptive analytics",
+            "Encryption",
+            "Descriptive analytics",
+            "Predictive analytics"
+          ],
+          "answer": 2,
+          "explain": "What happened."
+        },
+        {
+          "q": "A dashboard is…",
+          "options": [
+            "A visual summary of key data",
+            "A database password",
+            "A spreadsheet formula",
+            "A printer"
+          ],
+          "answer": 0,
+          "explain": "At a glance."
+        },
+        {
+          "q": "BI mainly helps people to…",
+          "options": [
+            "Write essays",
+            "Send texts",
+            "Make better decisions",
+            "Play games"
+          ],
+          "answer": 2,
+          "explain": "Purpose."
+        }
+      ]
     },
     {
       "code": "data-sources-and-modelling",
       "title": "Data sources and modelling",
       "summary": "Where data comes from, tables, relationships and simple data models.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Fact and dimension tables",
+          "body": [
+            "Data comes from spreadsheets, databases, forms and apps. A star schema has a central fact table (sales: date, product, amount) linked to dimension tables (date, product, store).",
+            "Relationships use keys: each product has a unique product_id that the fact table refers to."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Model the tuck shop",
+        "steps": [
+          "Design a fact table for tuck-shop sales.",
+          "Design product and date dimension tables.",
+          "Draw the relationships with keys."
+        ],
+        "check": "A star-schema diagram with one fact table, two dimensions and correct keys."
+      },
+      "quiz": [
+        {
+          "q": "In a star schema, measurable events such as sales are stored in the…",
+          "options": [
+            "Chart",
+            "Legend",
+            "Fact table",
+            "Dimension table"
+          ],
+          "answer": 2,
+          "explain": "Numbers and keys."
+        },
+        {
+          "q": "A product name and category belong in a…",
+          "options": [
+            "Dimension table",
+            "Fact table",
+            "Pivot chart",
+            "Password file"
+          ],
+          "answer": 0,
+          "explain": "Descriptive attributes."
+        },
+        {
+          "q": "Tables are linked using…",
+          "options": [
+            "Fonts",
+            "Borders",
+            "Keys",
+            "Colours"
+          ],
+          "answer": 2,
+          "explain": "IDs."
+        }
+      ]
     },
     {
       "code": "sql-basics",
       "title": "SQL basics",
       "summary": "SELECT, WHERE, GROUP BY and JOIN to answer business questions.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Asking the database",
+          "body": [
+            "SQL reads data: SELECT columns FROM table WHERE condition. GROUP BY with SUM or COUNT totals by category; ORDER BY sorts; JOIN combines tables on a key."
+          ],
+          "code": "SELECT p.category, SUM(s.amount) AS total\nFROM sales s\nJOIN products p ON p.product_id = s.product_id\nWHERE s.sale_date >= '2026-09-01'\nGROUP BY p.category\nORDER BY total DESC;"
+        }
+      ],
+      "challenge": {
+        "title": "Tuck-shop queries",
+        "steps": [
+          "Find total sales per category.",
+          "Find the five best-selling products.",
+          "Count sales per day of the week."
+        ],
+        "check": "Three correct queries with their results."
+      },
+      "quiz": [
+        {
+          "q": "Which clause filters rows?",
+          "options": [
+            "SELECT",
+            "FROM",
+            "WHERE",
+            "ORDER BY"
+          ],
+          "answer": 2,
+          "explain": "Conditions."
+        },
+        {
+          "q": "To total sales per category use…",
+          "options": [
+            "GROUP BY with SUM",
+            "ORDER BY only",
+            "DELETE",
+            "DROP"
+          ],
+          "answer": 0,
+          "explain": "Aggregate per group."
+        },
+        {
+          "q": "JOIN is used to…",
+          "options": [
+            "Sort rows",
+            "Rename a column",
+            "Combine tables on a key",
+            "Delete a table"
+          ],
+          "answer": 2,
+          "explain": "Link tables."
+        }
+      ]
     },
     {
       "code": "measures-and-kpis",
       "title": "Measures and KPIs",
       "summary": "Choosing measures and KPIs that track what matters.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Measuring what matters",
+          "body": [
+            "A measure is a calculation (total sales, average order). A key performance indicator (KPI) compares a measure with a target (sales this week vs ₦50,000 target).",
+            "Good KPIs are specific, measurable, linked to a goal and reviewed regularly. Avoid vanity metrics that look good but do not guide action."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Choose KPIs",
+        "steps": [
+          "Pick three KPIs for the tuck shop.",
+          "Give each a formula and a target.",
+          "Explain the decision each will guide."
+        ],
+        "check": "Three KPIs with formulas, targets and linked decisions."
+      },
+      "quiz": [
+        {
+          "q": "A KPI compares a measure with a…",
+          "options": [
+            "Key",
+            "Target",
+            "Colour",
+            "Font"
+          ],
+          "answer": 1,
+          "explain": "Goal."
+        },
+        {
+          "q": "Average order value = total sales ÷…",
+          "options": [
+            "Number of products",
+            "Days in a year",
+            "Number of staff",
+            "Number of orders"
+          ],
+          "answer": 3,
+          "explain": "Per order."
+        },
+        {
+          "q": "A metric that looks good but guides no action is a…",
+          "options": [
+            "Join",
+            "Vanity metric",
+            "KPI",
+            "Dimension"
+          ],
+          "answer": 1,
+          "explain": "Not useful."
+        }
+      ]
     },
     {
       "code": "dashboard-design",
       "title": "Dashboard design",
       "summary": "Laying out dashboards that are clear, honest and quick to read.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Clear dashboards",
+          "body": [
+            "Put the most important KPI top left; use few colours; choose the right chart; label clearly; let users filter by date or category.",
+            "Keep each dashboard to one purpose and about five to seven visuals. Check it works for colour-blind users."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Tuck-shop dashboard",
+        "steps": [
+          "Build a dashboard with three KPI cards, a sales-over-time line chart and a bar chart by category.",
+          "Add a date filter.",
+          "Ask a classmate to find one insight in 30 seconds."
+        ],
+        "check": "A one-purpose dashboard with KPIs, two charts, a filter and a tested insight."
+      },
+      "quiz": [
+        {
+          "q": "Where should the most important KPI usually go?",
+          "options": [
+            "Top left",
+            "Bottom right",
+            "Hidden in a menu",
+            "In the footer"
+          ],
+          "answer": 0,
+          "explain": "Read first."
+        },
+        {
+          "q": "Sales over time are best shown with a…",
+          "options": [
+            "Table of codes",
+            "Map",
+            "Line chart",
+            "Pie chart"
+          ],
+          "answer": 2,
+          "explain": "Trend."
+        },
+        {
+          "q": "A good dashboard has…",
+          "options": [
+            "One clear purpose",
+            "As many charts as possible",
+            "Ten colours",
+            "No labels"
+          ],
+          "answer": 0,
+          "explain": "Focus."
+        }
+      ]
     },
     {
       "code": "storytelling-with-data",
       "title": "Storytelling with data",
       "summary": "Turning a dashboard into a story with a clear recommendation.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "From chart to message",
+          "body": [
+            "A data story has context (what we looked at), a finding (what changed), the why, and an action.",
+            "Use a headline that states the insight (“Drinks sales fell 30% after prices rose”) rather than a label (“Drinks sales”). Highlight the key point; remove clutter."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Present an insight",
+        "steps": [
+          "Find one insight in your dashboard.",
+          "Write a headline, two supporting facts and a recommendation.",
+          "Present it in two minutes."
+        ],
+        "check": "A two-minute story with headline, evidence and a recommendation."
+      },
+      "quiz": [
+        {
+          "q": "A strong chart title states the…",
+          "options": [
+            "Database name",
+            "Font size",
+            "Insight",
+            "File name"
+          ],
+          "answer": 2,
+          "explain": "The message."
+        },
+        {
+          "q": "A data story should end with…",
+          "options": [
+            "An action or recommendation",
+            "A random fact",
+            "A password",
+            "Nothing"
+          ],
+          "answer": 0,
+          "explain": "So what?"
+        },
+        {
+          "q": "Removing unnecessary gridlines and colours is called…",
+          "options": [
+            "Joining",
+            "Indexing",
+            "Decluttering",
+            "Encrypting"
+          ],
+          "answer": 2,
+          "explain": "Focus attention."
+        }
+      ]
     },
     {
       "code": "capstone-dashboard",
       "title": "Capstone dashboard",
       "summary": "Build and present a dashboard for a real-style business dataset.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Your BI project",
+          "body": [
+            "Choose open, non-personal data (school results summary, rainfall, market prices). Model it, write queries, define KPIs, build a dashboard and present a story."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Capstone dashboard",
+        "steps": [
+          "Model the data in a star schema.",
+          "Write at least three SQL queries.",
+          "Build a dashboard with KPIs and a filter.",
+          "Present one insight with a recommendation."
+        ],
+        "check": "A modelled dataset, working queries, a clear dashboard and a recommendation."
+      },
+      "quiz": [
+        {
+          "q": "The capstone data should be…",
+          "options": [
+            "Made up to look real",
+            "Secret",
+            "Open and non-personal",
+            "Classmates’ private records"
+          ],
+          "answer": 2,
+          "explain": "Privacy."
+        },
+        {
+          "q": "The dashboard should answer…",
+          "options": [
+            "A clear question",
+            "Every question at once",
+            "Nothing",
+            "Only colours"
+          ],
+          "answer": 0,
+          "explain": "Purpose."
+        },
+        {
+          "q": "Presenting a recommendation turns data into…",
+          "options": [
+            "Code",
+            "Storage",
+            "Action",
+            "Noise"
+          ],
+          "answer": 2,
+          "explain": "Decisions."
+        }
+      ]
     }
   ]
 }

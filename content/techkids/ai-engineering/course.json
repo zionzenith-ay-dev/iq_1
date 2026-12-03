@@ -1,61 +1,489 @@
 {
   "slug": "ai-engineering",
   "title": "AI Engineering",
-  "status": "outline",
+  "status": "full",
   "coming_later": [
-    "Short lessons for each module",
-    "Guided exercises and labs with automatic checks",
-    "Module quiz and badge",
-    "Projects with rubric review"
+    "Interactive labs in the browser with automatic checks",
+    "Projects with rubric review and portfolio",
+    "Verifiable course certificate"
   ],
   "modules": [
     {
       "code": "what-is-ai",
       "title": "What is AI",
       "summary": "What AI is and isn’t, where it is used in Nigeria and the world, and how machines learn from examples.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Machines that learn",
+          "body": [
+            "Artificial intelligence (AI) is software that does tasks we link with human thinking: recognising images, understanding language, making predictions.",
+            "Traditional programs follow rules a person writes. Machine learning (ML) finds the rules from examples. Most AI today is narrow: very good at one task, not generally intelligent."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "AI around me",
+        "steps": [
+          "List five tools you use that include AI (spam filters, maps, keyboard suggestions).",
+          "For each, say what it predicts or recognises.",
+          "Mark which ones learn from examples."
+        ],
+        "check": "Five tools, each with what it predicts and whether it learns from examples."
+      },
+      "quiz": [
+        {
+          "q": "Machine learning finds rules from…",
+          "options": [
+            "A single rule written by hand",
+            "The internet only",
+            "Examples (data)",
+            "Magic"
+          ],
+          "answer": 2,
+          "explain": "Learning from data."
+        },
+        {
+          "q": "Today’s AI systems are mostly…",
+          "options": [
+            "Narrow: good at one task",
+            "Generally intelligent like people",
+            "Conscious",
+            "Always correct"
+          ],
+          "answer": 0,
+          "explain": "Task-specific."
+        },
+        {
+          "q": "A spam filter decides whether an email is…",
+          "options": [
+            "Old or new",
+            "Red or blue",
+            "Spam or not spam",
+            "Long or short"
+          ],
+          "answer": 2,
+          "explain": "A classification task."
+        }
+      ]
     },
     {
       "code": "data-for-ai",
       "title": "Data for AI",
       "summary": "Collecting, labelling and splitting data; why data quality decides model quality.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Good data makes good models",
+          "body": [
+            "Features are the inputs a model uses (hours studied); the label is the answer it learns to predict (pass or fail).",
+            "Data must be relevant, accurate, enough and representative. Split it into training, validation and test sets so you can check the model fairly."
+          ],
+          "code": "import pandas as pd\ndf = pd.read_csv(\"fruit.csv\")      # columns: weight_g, colour, label\nprint(df[\"label\"].value_counts())  # are the classes balanced?\nX = df[[\"weight_g\"]]; y = df[\"label\"]"
+        }
+      ],
+      "challenge": {
+        "title": "Build a labelled dataset",
+        "steps": [
+          "Collect 40 labelled examples of something safe (fruit photos, leaf shapes) with a parent or teacher.",
+          "Record two features and a label for each.",
+          "Check that each class has a similar number of examples."
+        ],
+        "check": "A 40-row table with two features, a label and balanced classes."
+      },
+      "quiz": [
+        {
+          "q": "The answer a model learns to predict is the…",
+          "options": [
+            "Feature",
+            "Pixel",
+            "Loop",
+            "Label"
+          ],
+          "answer": 3,
+          "explain": "Target."
+        },
+        {
+          "q": "Why keep a separate test set?",
+          "options": [
+            "To hide errors",
+            "To check the model on data it has not seen",
+            "To make training faster",
+            "To store backups"
+          ],
+          "answer": 1,
+          "explain": "Fair check."
+        },
+        {
+          "q": "If 95% of examples are one class, the dataset is…",
+          "options": [
+            "Perfect",
+            "Encrypted",
+            "Empty",
+            "Imbalanced"
+          ],
+          "answer": 3,
+          "explain": "Uneven classes."
+        }
+      ]
     },
     {
       "code": "classical-ml",
       "title": "Classical ML",
       "summary": "Decision trees, k-nearest neighbours and linear models trained on small datasets.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Classic algorithms",
+          "body": [
+            "Linear regression predicts numbers; logistic regression and decision trees classify; k-nearest neighbours labels a point by its closest examples; k-means groups unlabelled data.",
+            "Train with fit(), predict with predict(), and measure accuracy on the test set."
+          ],
+          "code": "from sklearn.tree import DecisionTreeClassifier\nfrom sklearn.model_selection import train_test_split\nX_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.25, random_state=1)\nmodel = DecisionTreeClassifier(max_depth=3).fit(X_tr, y_tr)\nprint(\"accuracy\", model.score(X_te, y_te))"
+        }
+      ],
+      "challenge": {
+        "title": "Classify the fruit",
+        "steps": [
+          "Train a decision tree on your dataset.",
+          "Report the test accuracy.",
+          "Change max_depth and see how accuracy changes."
+        ],
+        "check": "A trained model, its test accuracy and a note on how depth affected it."
+      },
+      "quiz": [
+        {
+          "q": "Grouping unlabelled data into clusters uses…",
+          "options": [
+            "k-means",
+            "Linear regression",
+            "A decision tree classifier",
+            "Sorting"
+          ],
+          "answer": 0,
+          "explain": "Unsupervised."
+        },
+        {
+          "q": "model.fit() is used to…",
+          "options": [
+            "Draw a chart",
+            "Load a file",
+            "Train the model",
+            "Delete the model"
+          ],
+          "answer": 2,
+          "explain": "Learn from training data."
+        },
+        {
+          "q": "A very deep decision tree that scores 100% on training data but poorly on test data is…",
+          "options": [
+            "Overfitting",
+            "Underfitting",
+            "Balanced",
+            "Encrypted"
+          ],
+          "answer": 0,
+          "explain": "Memorised the training set."
+        }
+      ]
     },
     {
       "code": "neural-networks-basics",
       "title": "Neural networks basics",
       "summary": "Neurons, layers, training and overfitting, with a small image classifier.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Neurons and layers",
+          "body": [
+            "A neural network has layers of simple units (neurons). Each multiplies inputs by weights, adds a bias and applies an activation function such as ReLU.",
+            "Training adjusts the weights to reduce the loss (error) using gradient descent and backpropagation. Images often use convolutional networks."
+          ],
+          "code": "import numpy as np\ndef relu(z): return np.maximum(0, z)\nx = np.array([0.5, 0.8])\nW = np.array([[0.2, -0.4], [0.7, 0.1]]); b = np.array([0.1, 0.0])\nprint(relu(W @ x + b))"
+        }
+      ],
+      "challenge": {
+        "title": "A neuron by hand",
+        "steps": [
+          "Compute one neuron’s output for given inputs, weights and bias on paper.",
+          "Check it with the NumPy code.",
+          "Change one weight and explain the effect."
+        ],
+        "check": "Matching hand and code results and a clear explanation of the weight change."
+      },
+      "quiz": [
+        {
+          "q": "The error a network tries to reduce is the…",
+          "options": [
+            "Activation",
+            "Layer",
+            "Loss",
+            "Bias only"
+          ],
+          "answer": 2,
+          "explain": "Training target."
+        },
+        {
+          "q": "ReLU outputs…",
+          "options": [
+            "max(0, z)",
+            "Always 1",
+            "The square of z",
+            "A random number"
+          ],
+          "answer": 0,
+          "explain": "Zero for negatives."
+        },
+        {
+          "q": "Networks often used for images are…",
+          "options": [
+            "Decision lists",
+            "Routers",
+            "Convolutional networks",
+            "Spreadsheets"
+          ],
+          "answer": 2,
+          "explain": "CNNs."
+        }
+      ]
     },
     {
       "code": "language-models-and-prompts-self-hosted",
       "title": "Language models and prompts (self-hosted)",
       "summary": "How language models work, writing good prompts and using IQSkool’s self-hosted models safely.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Language models you run yourself",
+          "body": [
+            "A language model predicts the next token (a piece of a word). Large models learn from huge text collections; smaller open models can run on your own computer or school server.",
+            "IQSkool runs its models on its own servers, so learners’ words are not sent to outside AI companies. Clear prompts give a role, a task, context and the format you want."
+          ],
+          "code": "# A clear prompt for a self-hosted model\nprompt = \"\"\"You are a patient maths tutor for a 12-year-old.\nExplain how to find 3/4 of 20 in three short steps.\nDo not give the final answer; end with a question.\"\"\""
+        }
+      ],
+      "challenge": {
+        "title": "Prompt workshop",
+        "steps": [
+          "Write a vague prompt and a clear prompt for the same task.",
+          "Run both on the IQSkool lab model.",
+          "Compare the answers and check them for mistakes."
+        ],
+        "check": "Two prompts, both outputs and a note on which was better and any errors found."
+      },
+      "quiz": [
+        {
+          "q": "A language model predicts the next…",
+          "options": [
+            "Image",
+            "Password",
+            "Website",
+            "Token"
+          ],
+          "answer": 3,
+          "explain": "Word pieces."
+        },
+        {
+          "q": "Why run models on your own servers?",
+          "options": [
+            "No reason",
+            "Learners’ data stays private",
+            "It is always faster",
+            "Models become perfect"
+          ],
+          "answer": 1,
+          "explain": "Privacy."
+        },
+        {
+          "q": "A good prompt includes the task and the…",
+          "options": [
+            "Your password",
+            "Random words",
+            "Nothing else",
+            "Format you want"
+          ],
+          "answer": 3,
+          "explain": "Be specific."
+        }
+      ]
     },
     {
       "code": "evaluation-and-bias",
       "title": "Evaluation and bias",
       "summary": "Measuring accuracy, testing for bias and fairness across groups.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Measuring a model fairly",
+          "body": [
+            "Accuracy can mislead with imbalanced data; use a confusion matrix, precision (how many predicted positives are right) and recall (how many real positives are found).",
+            "Bias appears when data under-represents a group. Test performance separately for different groups and fix the data or the model."
+          ],
+          "code": "from sklearn.metrics import confusion_matrix, precision_score, recall_score\npred = model.predict(X_te)\nprint(confusion_matrix(y_te, pred))\nprint(precision_score(y_te, pred, pos_label=\"ripe\"), recall_score(y_te, pred, pos_label=\"ripe\"))"
+        }
+      ],
+      "challenge": {
+        "title": "Audit a model",
+        "steps": [
+          "Compute the confusion matrix for your classifier.",
+          "Calculate precision and recall.",
+          "Check accuracy separately for two groups in the data and explain any gap."
+        ],
+        "check": "Correct metrics and a written comparison of the two groups."
+      },
+      "quiz": [
+        {
+          "q": "Recall measures how many…",
+          "options": [
+            "Predictions it made in total",
+            "Features it used",
+            "Layers it has",
+            "Real positives the model found"
+          ],
+          "answer": 3,
+          "explain": "Found ÷ actual positives."
+        },
+        {
+          "q": "High accuracy on imbalanced data can be…",
+          "options": [
+            "Encrypted",
+            "Misleading",
+            "Always perfect",
+            "Impossible"
+          ],
+          "answer": 1,
+          "explain": "Majority class dominates."
+        },
+        {
+          "q": "Bias in AI often comes from…",
+          "options": [
+            "Too many tests",
+            "Fast computers",
+            "Good documentation",
+            "Unrepresentative data"
+          ],
+          "answer": 3,
+          "explain": "Who is missing from data."
+        }
+      ]
     },
     {
       "code": "responsible-ai",
       "title": "Responsible AI",
       "summary": "Privacy, consent, safety and the rules for building AI responsibly.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Using AI well",
+          "body": [
+            "Principles: fairness, privacy, transparency (say when AI is used), safety, human oversight and accountability.",
+            "Do not use AI to cheat, create fake images of real people or share personal data. Check AI answers: models can be confidently wrong."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Responsible AI checklist",
+        "steps": [
+          "Choose an AI idea for your school.",
+          "Write how it meets each principle.",
+          "List one risk and how a human stays in control."
+        ],
+        "check": "A checklist covering every principle, one risk and a human-oversight step."
+      },
+      "quiz": [
+        {
+          "q": "Telling users that AI is being used is…",
+          "options": [
+            "Encryption",
+            "Clustering",
+            "Transparency",
+            "Overfitting"
+          ],
+          "answer": 2,
+          "explain": "Openness."
+        },
+        {
+          "q": "If an AI answer looks confident, you should still…",
+          "options": [
+            "Check it",
+            "Trust it fully",
+            "Share it immediately",
+            "Delete your work"
+          ],
+          "answer": 0,
+          "explain": "Models make mistakes."
+        },
+        {
+          "q": "Making a fake image of a real classmate is…",
+          "options": [
+            "Required",
+            "Harmless fun",
+            "Harmful and not allowed",
+            "A good project"
+          ],
+          "answer": 2,
+          "explain": "Respect people."
+        }
+      ]
     },
     {
       "code": "capstone",
       "title": "Capstone",
       "summary": "Plan, build, evaluate and present a small AI project.",
-      "minutes": 40
+      "minutes": 40,
+      "lessons": [
+        {
+          "heading": "Build a small AI project",
+          "body": [
+            "Pick a helpful, safe problem. Collect or choose data, train and evaluate a model, check fairness, and present it with its limits.",
+            "Write a model card: what it does, data used, accuracy, known weaknesses and how to use it responsibly."
+          ]
+        }
+      ],
+      "challenge": {
+        "title": "Capstone: helpful classifier",
+        "steps": [
+          "Choose a problem (sorting recyclables, leaf diseases from photos).",
+          "Train and evaluate a model with a test set.",
+          "Write a model card and present a demo."
+        ],
+        "check": "A working model, honest evaluation and a complete model card."
+      },
+      "quiz": [
+        {
+          "q": "A model card describes…",
+          "options": [
+            "What the model does and its limits",
+            "Your favourite colour",
+            "Only the code",
+            "The price of the computer"
+          ],
+          "answer": 0,
+          "explain": "Documentation."
+        },
+        {
+          "q": "Before presenting, you should report…",
+          "options": [
+            "Nothing",
+            "Other teams’ scores",
+            "Known weaknesses",
+            "Only successes"
+          ],
+          "answer": 2,
+          "explain": "Honesty."
+        },
+        {
+          "q": "A good capstone problem is…",
+          "options": [
+            "Helpful and safe",
+            "Harmful",
+            "Copied",
+            "Impossible to test"
+          ],
+          "answer": 0,
+          "explain": "Purposeful."
+        }
+      ]
     }
   ]
 }

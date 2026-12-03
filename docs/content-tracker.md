@@ -19,76 +19,128 @@
 
 | Module | Units | ✅ Complete | 🟡 Partial | 📝 Described | 📄 Outline | Parts complete | Progress |
 |---|---|---|---|---|---|---|---|
-| **StudyMate** (subjects) | 38 | 30 | 0 | 8 | 0 | 202 of 249 topics (81%) | `████████░░` |
-| **TechKids** (courses) | 23 | 17 | 0 | 6 | 0 | 125 of 171 modules (73%) | `███████░░░` |
+| **StudyMate** (subjects) | 38 | 30 | 0 | 8 | 0 | 211 of 258 topics (82%) | `████████░░` |
+| **TechKids** (courses) | 23 | 23 | 0 | 0 | 0 | 171 of 171 modules (100%) | `██████████` |
 | **EdNet** (courses for adults) | 20 | 17 | 0 | 3 | 0 | 68 of 68 modules (100%) | `██████████` |
 | **ExamPrep** (exams) | 9 | 0 | 0 | 0 | 9 | mocks and item bank with step 2.1 | `░░░░░░░░░░` |
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **1010** StudyMate practice · **375** TechKids quiz · **204** EdNet quiz.
+Practice and quiz questions written: **1055** StudyMate practice · **513** TechKids quiz · **204** EdNet quiz.
 
 ## 2. StudyMate
 
-### Elementary — 7 subjects, 47 of 47 topics complete
+### Elementary — 7 subjects, 56 of 56 topics complete
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Progress |
 |---|---|---|---|---|---|---|
-| **Mathematics** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
-| **Basic Science and Technology** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
-| **English Language** | ✅ Complete | 8 | 8 | 0 | 40 | `██████████` 100% |
+| **Mathematics** | ✅ Complete | 12 | 12 | 0 | 60 | `██████████` 100% |
+| **English Language** | ✅ Complete | 10 | 10 | 0 | 50 | `██████████` 100% |
+| **Basic Science and Technology** | ✅ Complete | 9 | 9 | 0 | 45 | `██████████` 100% |
+| **Verbal Reasoning** | ✅ Complete | 7 | 7 | 0 | 35 | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
+| **Quantitative Reasoning** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
 | **Social Studies** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Verbal Reasoning** | ✅ Complete | 6 | 6 | 0 | 30 | `██████████` 100% |
-| **Cultural and Creative Arts** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
-| **Quantitative Reasoning** | ✅ Complete | 5 | 5 | 0 | 25 | `██████████` 100% |
 
-<details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 9 topics</summary>
+<details><summary><b>Mathematics</b> (Elementary) — ✅ Complete · 12 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
-| 1 | Numbers and place value | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Addition and subtraction | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Multiplication and division | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Fractions and decimals | 25 min | ✅ | 5 | ✅ Complete |
-| 5 | Money (₦) and measurement | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Time | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
-| 8 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
-| 9 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
+| 1 | Counting and numbers to 100 | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Adding and taking away within 20 | 15 min | ✅ | 5 | ✅ Complete |
+| 3 | Shapes and measures around us | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Addition and subtraction | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Multiplication and division | 25 min | ✅ | 5 | ✅ Complete |
+| 6 | Money (₦) and measurement | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Time | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Numbers and place value | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Fractions and decimals | 25 min | ✅ | 5 | ✅ Complete |
+| 10 | Shapes and geometry | 25 min | ✅ | 5 | ✅ Complete |
+| 11 | Data and graphs | 20 min | ✅ | 5 | ✅ Complete |
+| 12 | Word problems | 25 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
 </details>
 
-<details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 8 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Living and non-living things | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | The human body and health | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Materials | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
-| 8 | Basic computer studies | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>English Language</b> (Elementary) — ✅ Complete · 8 topics</summary>
+<details><summary><b>English Language</b> (Elementary) — ✅ Complete · 10 topics</summary>
 
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Phonics and reading | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Vocabulary | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Grammar: parts of speech | 25 min | ✅ | 5 | ✅ Complete |
-| 4 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Comprehension | 25 min | ✅ | 5 | ✅ Complete |
-| 6 | Spelling | 20 min | ✅ | 5 | ✅ Complete |
-| 7 | Composition and letter writing | 25 min | ✅ | 5 | ✅ Complete |
-| 8 | Speaking and listening | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Simple sentences | 15 min | ✅ | 5 | ✅ Complete |
+| 3 | Speaking and listening | 15 min | ✅ | 5 | ✅ Complete |
+| 4 | Spelling | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Punctuation | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Vocabulary | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Grammar: parts of speech | 25 min | ✅ | 5 | ✅ Complete |
+| 8 | Comprehension | 25 min | ✅ | 5 | ✅ Complete |
+| 9 | Composition and letter writing | 25 min | ✅ | 5 | ✅ Complete |
+| 10 | Summary writing | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 9 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Living and non-living things | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | The human body and health | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Basic computer studies | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Plants and animals | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Materials | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Weather and the environment | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Energy, light and sound | 20 min | ✅ | 5 | ✅ Complete |
+| 8 | Simple machines | 20 min | ✅ | 5 | ✅ Complete |
+| 9 | Electricity and magnetism | 25 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 7 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Rhyming words and word families | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
+| 7 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Nigerian art and artists | 20 min | ✅ | 5 | ✅ Complete |
+
+_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+
+</details>
+
+<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 6 topics</summary>
+
+| # | Topic | Time | Lesson | Practice | Status |
+|---|---|---|---|---|---|
+| 1 | Counting and comparing groups | 15 min | ✅ | 5 | ✅ Complete |
+| 2 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -99,54 +151,11 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 | # | Topic | Time | Lesson | Practice | Status |
 |---|---|---|---|---|---|
 | 1 | Family and community | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Verbal Reasoning</b> (Elementary) — ✅ Complete · 6 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Odd one out | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Word codes | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Synonyms and antonyms | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Sentence completion | 20 min | ✅ | 5 | ✅ Complete |
-| 6 | Sequences of letters | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Cultural and Creative Arts</b> (Elementary) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Colour and painting | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Crafts from local materials | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Music: rhythm and instruments | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Dance and drama | 20 min | ✅ | 5 | ✅ Complete |
-
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
-
-</details>
-
-<details><summary><b>Quantitative Reasoning</b> (Elementary) — ✅ Complete · 5 topics</summary>
-
-| # | Topic | Time | Lesson | Practice | Status |
-|---|---|---|---|---|---|
-| 1 | Number patterns | 20 min | ✅ | 5 | ✅ Complete |
-| 2 | Missing numbers | 20 min | ✅ | 5 | ✅ Complete |
-| 3 | Number analogies | 20 min | ✅ | 5 | ✅ Complete |
-| 4 | Simple operations puzzles | 20 min | ✅ | 5 | ✅ Complete |
-| 5 | Shape patterns | 20 min | ✅ | 5 | ✅ Complete |
+| 2 | Safety at home and school | 20 min | ✅ | 5 | ✅ Complete |
+| 3 | Culture and festivals | 20 min | ✅ | 5 | ✅ Complete |
+| 4 | Transport and communication | 20 min | ✅ | 5 | ✅ Complete |
+| 5 | Nigeria: states and symbols | 20 min | ✅ | 5 | ✅ Complete |
+| 6 | Rights and responsibilities | 20 min | ✅ | 5 | ✅ Complete |
 
 _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
 
@@ -696,18 +705,18 @@ Module 1 of every course is free (ADR-019); the full course opens on the plan th
 | **Media Production (video, audio, animation)** | Pro | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Project Management** | Pro | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Scratch Programming** | Pro | 5–11 | ✅ Complete | 6 | 6 | 0 | 18 | `██████████` 100% |
+| **IoT and Robotics (virtual and kits)** | Elite | 8–18 | ✅ Complete | 9 | 9 | 0 | 27 | `██████████` 100% |
 | **Computer Networking** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Java Programming** | Elite | 13–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Game Development** | Elite | 12–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 | **Mobile App Development** | Elite | 13–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
-| **Business Intelligence (Power BI-style dashboards)** | Elite | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **IoT and Robotics (virtual and kits)** | Elite | 8–18 | 📝 Described | 9 | 0 | 9 | — | `░░░░░░░░░░` 0% |
+| **AI Engineering** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
+| **Cloud Computing** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Cybersecurity** | Genius | 14–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
 | **Data Science** | Genius | 15–18 | ✅ Complete | 8 | 8 | 0 | 24 | `██████████` 100% |
-| **AI Engineering** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **Cloud Computing** | Genius | 15–18 | 📝 Described | 8 | 0 | 8 | — | `░░░░░░░░░░` 0% |
-| **System Administration (Linux and servers)** | Genius | 15–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
-| **Web3 (blockchain, smart contracts, dApps)** | Genius | 16–18 | 📝 Described | 7 | 0 | 7 | — | `░░░░░░░░░░` 0% |
+| **System Administration (Linux and servers)** | Genius | 15–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
+| **Web3 (blockchain, smart contracts, dApps)** | Genius | 16–18 | ✅ Complete | 7 | 7 | 0 | 21 | `██████████` 100% |
 
 <details><summary><b>Business Development and Entrepreneurship</b> (Pro) — ✅ Complete · 8 modules</summary>
 
@@ -887,6 +896,24 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
+<details><summary><b>IoT and Robotics (virtual and kits)</b> (Elite) — ✅ Complete · 9 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | What is a robot; what is IoT | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Microcontrollers and circuits (simulated first) | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Motors and movement | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Sensors and data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Algorithms: line following, obstacle avoidance | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Connecting devices: Wi-Fi, MQTT basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Dashboards for sensor data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | IoT safety and privacy | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 9 | Robot and IoT challenge | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
 <details><summary><b>Computer Networking</b> (Elite) — ✅ Complete · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
@@ -916,6 +943,22 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 | 6 | Collections | 40 min | 1 | ✅ | 3 | ✅ Complete |
 | 7 | Exceptions and testing | 40 min | 1 | ✅ | 3 | ✅ Complete |
 | 8 | Mini project | 40 min | 1 | ✅ | 3 | ✅ Complete |
+
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
+
+</details>
+
+<details><summary><b>Business Intelligence (Power BI-style dashboards)</b> (Elite) — ✅ Complete · 7 modules</summary>
+
+| # | Module | Time | Lessons | Challenge | Quiz | Status |
+|---|---|---|---|---|---|---|
+| 1 | What is BI | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Data sources and modelling | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | SQL basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Measures and KPIs | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Dashboard design | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Storytelling with data | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Capstone dashboard | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
 _Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
@@ -953,37 +996,37 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>Business Intelligence (Power BI-style dashboards)</b> (Elite) — 📝 Described · 7 modules</summary>
+<details><summary><b>AI Engineering</b> (Genius) — ✅ Complete · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | What is BI | 40 min | — | — | — | 📝 Described |
-| 2 | Data sources and modelling | 40 min | — | — | — | 📝 Described |
-| 3 | SQL basics | 40 min | — | — | — | 📝 Described |
-| 4 | Measures and KPIs | 40 min | — | — | — | 📝 Described |
-| 5 | Dashboard design | 40 min | — | — | — | 📝 Described |
-| 6 | Storytelling with data | 40 min | — | — | — | 📝 Described |
-| 7 | Capstone dashboard | 40 min | — | — | — | 📝 Described |
+| 1 | What is AI | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Data for AI | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Classical ML | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Neural networks basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Language models and prompts (self-hosted) | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Evaluation and bias | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Responsible AI | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Capstone | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 
-<details><summary><b>IoT and Robotics (virtual and kits)</b> (Elite) — 📝 Described · 9 modules</summary>
+<details><summary><b>Cloud Computing</b> (Genius) — ✅ Complete · 8 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | What is a robot; what is IoT | 40 min | — | — | — | 📝 Described |
-| 2 | Microcontrollers and circuits (simulated first) | 40 min | — | — | — | 📝 Described |
-| 3 | Motors and movement | 40 min | — | — | — | 📝 Described |
-| 4 | Sensors and data | 40 min | — | — | — | 📝 Described |
-| 5 | Algorithms: line following, obstacle avoidance | 40 min | — | — | — | 📝 Described |
-| 6 | Connecting devices: Wi-Fi, MQTT basics | 40 min | — | — | — | 📝 Described |
-| 7 | Dashboards for sensor data | 40 min | — | — | — | 📝 Described |
-| 8 | IoT safety and privacy | 40 min | — | — | — | 📝 Described |
-| 9 | Robot and IoT challenge | 40 min | — | — | — | 📝 Described |
+| 1 | Cloud concepts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Servers and containers | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Storage | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Databases | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Networking | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Security and identity | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Cost and monitoring | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 8 | Deploy a project | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 
@@ -1021,69 +1064,35 @@ _Coming later:_ Interactive labs in the browser with automatic checks · Project
 
 </details>
 
-<details><summary><b>AI Engineering</b> (Genius) — 📝 Described · 8 modules</summary>
+<details><summary><b>System Administration (Linux and servers)</b> (Genius) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | What is AI | 40 min | — | — | — | 📝 Described |
-| 2 | Data for AI | 40 min | — | — | — | 📝 Described |
-| 3 | Classical ML | 40 min | — | — | — | 📝 Described |
-| 4 | Neural networks basics | 40 min | — | — | — | 📝 Described |
-| 5 | Language models and prompts (self-hosted) | 40 min | — | — | — | 📝 Described |
-| 6 | Evaluation and bias | 40 min | — | — | — | 📝 Described |
-| 7 | Responsible AI | 40 min | — | — | — | 📝 Described |
-| 8 | Capstone | 40 min | — | — | — | 📝 Described |
+| 1 | Linux basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Files and permissions | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Users and processes | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Services and logs | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | Web and database servers | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Scripting and automation | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Backups and monitoring | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 
-<details><summary><b>Cloud Computing</b> (Genius) — 📝 Described · 8 modules</summary>
+<details><summary><b>Web3 (blockchain, smart contracts, dApps)</b> (Genius) — ✅ Complete · 7 modules</summary>
 
 | # | Module | Time | Lessons | Challenge | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Cloud concepts | 40 min | — | — | — | 📝 Described |
-| 2 | Servers and containers | 40 min | — | — | — | 📝 Described |
-| 3 | Storage | 40 min | — | — | — | 📝 Described |
-| 4 | Databases | 40 min | — | — | — | 📝 Described |
-| 5 | Networking | 40 min | — | — | — | 📝 Described |
-| 6 | Security and identity | 40 min | — | — | — | 📝 Described |
-| 7 | Cost and monitoring | 40 min | — | — | — | 📝 Described |
-| 8 | Deploy a project | 40 min | — | — | — | 📝 Described |
+| 1 | Money, ledgers and trust | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 2 | Blockchain basics | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 3 | Wallets and keys (test only) | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 4 | Smart contracts | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 5 | dApps | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 6 | Risks, scams and the law | 40 min | 1 | ✅ | 3 | ✅ Complete |
+| 7 | Capstone | 40 min | 1 | ✅ | 3 | ✅ Complete |
 
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>System Administration (Linux and servers)</b> (Genius) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Linux basics | 40 min | — | — | — | 📝 Described |
-| 2 | Files and permissions | 40 min | — | — | — | 📝 Described |
-| 3 | Users and processes | 40 min | — | — | — | 📝 Described |
-| 4 | Services and logs | 40 min | — | — | — | 📝 Described |
-| 5 | Web and database servers | 40 min | — | — | — | 📝 Described |
-| 6 | Scripting and automation | 40 min | — | — | — | 📝 Described |
-| 7 | Backups and monitoring | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
-
-</details>
-
-<details><summary><b>Web3 (blockchain, smart contracts, dApps)</b> (Genius) — 📝 Described · 7 modules</summary>
-
-| # | Module | Time | Lessons | Challenge | Quiz | Status |
-|---|---|---|---|---|---|---|
-| 1 | Money, ledgers and trust | 40 min | — | — | — | 📝 Described |
-| 2 | Blockchain basics | 40 min | — | — | — | 📝 Described |
-| 3 | Wallets and keys (test only) | 40 min | — | — | — | 📝 Described |
-| 4 | Smart contracts | 40 min | — | — | — | 📝 Described |
-| 5 | dApps | 40 min | — | — | — | 📝 Described |
-| 6 | Risks, scams and the law | 40 min | — | — | — | 📝 Described |
-| 7 | Capstone | 40 min | — | — | — | 📝 Described |
-
-_Coming later:_ Short lessons for each module · Guided exercises and labs with automatic checks · Module quiz and badge · Projects with rubric review
+_Coming later:_ Interactive labs in the browser with automatic checks · Projects with rubric review and portfolio · Verifiable course certificate
 
 </details>
 

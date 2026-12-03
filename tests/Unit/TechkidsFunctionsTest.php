@@ -45,8 +45,8 @@ final class TechkidsFunctionsTest extends TestCase
             $this->assertSame(techkids_outline($slug)['Modules'], array_column($m['modules'], 'title'), $slug);
             $this->assertNotEmpty($m['coming_later'], $slug);
         }
-        $this->assertSame(17, $full);
-        $this->assertNull(techkids_content('web3'), 'outline courses are not treated as full');
+        $this->assertSame(count($readmes), $full, 'every TechKids course is complete');
+        $this->assertNotNull(techkids_content('web3'));
     }
 
     public function test_first_module_is_a_free_taster(): void

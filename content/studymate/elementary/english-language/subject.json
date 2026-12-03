@@ -25,6 +25,7 @@
       "title": "Phonics and reading",
       "summary": "Letter sounds, blends and digraphs, and reading new words by sounding them out.",
       "minutes": 20,
+      "stage": "p1-2",
       "lesson": {
         "intro": "Phonics links the letters we see to the sounds we say. When you know the sounds, you can read words you have never seen before.",
         "sections": [
@@ -123,10 +124,416 @@
       ]
     },
     {
+      "code": "simple-sentences",
+      "title": "Simple sentences",
+      "summary": "Write sentences that start with a capital letter, end with a full stop and make sense.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "A sentence is a group of words that makes complete sense.",
+        "sections": [
+          {
+            "heading": "Building a sentence",
+            "body": [
+              "A sentence tells who or what (the naming word) and what they do (the doing word): “The cat sleeps.”",
+              "Start with a capital letter. End with a full stop, or a question mark for a question."
+            ]
+          },
+          {
+            "heading": "Names and I",
+            "body": [
+              "Names of people and places start with capital letters: Musa, Kano. The word “I” is always a capital."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Fix this sentence: “ada plays ball”",
+          "steps": [
+            "Names start with a capital: Ada.",
+            "Add a full stop at the end."
+          ],
+          "answer": "Ada plays ball."
+        },
+        "key_points": [
+          "Start with a capital letter.",
+          "End with a full stop or question mark.",
+          "Names and “I” always have capitals."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which is a correct sentence?",
+          "options": [
+            "The dog runs.",
+            "the dog runs",
+            "The dog runs",
+            "dog The runs."
+          ],
+          "answer": 0,
+          "hint": "Capital and full stop.",
+          "explain": "“The dog runs.”"
+        },
+        {
+          "q": "Which word needs a capital letter?",
+          "options": [
+            "house",
+            "tree",
+            "happy",
+            "lagos"
+          ],
+          "answer": 3,
+          "hint": "Name of a place.",
+          "explain": "Lagos is a place name."
+        },
+        {
+          "q": "What goes at the end of “Where is my bag”?",
+          "options": [
+            ",",
+            "!",
+            "?",
+            "."
+          ],
+          "answer": 2,
+          "hint": "It asks something.",
+          "explain": "A question mark."
+        },
+        {
+          "q": "Which word is the doing word in “Birds fly.”?",
+          "options": [
+            "and",
+            "fly",
+            "Birds",
+            "the"
+          ],
+          "answer": 1,
+          "hint": "What do they do?",
+          "explain": "“fly”."
+        },
+        {
+          "q": "Choose the correct one.",
+          "options": [
+            "I am happy.",
+            "i am happy.",
+            "I am happy",
+            "i am Happy"
+          ],
+          "answer": 0,
+          "hint": "“I” is a capital.",
+          "explain": "“I am happy.”"
+        }
+      ]
+    },
+    {
+      "code": "speaking-and-listening",
+      "title": "Speaking and listening",
+      "summary": "Listen carefully, follow instructions, take turns and speak clearly to an audience.",
+      "minutes": 15,
+      "stage": "p1-2",
+      "lesson": {
+        "intro": "Speaking and listening are the skills we use most every day — in class, at home and with friends.",
+        "sections": [
+          {
+            "heading": "Good listening",
+            "body": [
+              "Look at the speaker, keep still, and think about what is said. Ask a question if you don’t understand.",
+              "When following instructions, listen for order words: first, next, then, finally."
+            ]
+          },
+          {
+            "heading": "Good speaking",
+            "body": [
+              "Speak clearly and loudly enough for everyone to hear. Plan what you will say: a beginning, the main points and an ending.",
+              "Take turns in a discussion and respond politely: “I agree with Ada because…” or “I see it differently…”."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Your teacher says: “First write your name, then draw a tree, finally colour it green.” What do you do second?",
+          "steps": [
+            "Listen for the order words.",
+            "First = write your name; then = draw a tree."
+          ],
+          "answer": "Draw a tree"
+        },
+        "key_points": [
+          "Look at the speaker and listen to the end.",
+          "Order words show the steps.",
+          "Take turns and reply politely."
+        ]
+      },
+      "practice": [
+        {
+          "q": "What is a sign of good listening?",
+          "options": [
+            "Talking at the same time",
+            "Looking at the speaker",
+            "Playing with a pencil",
+            "Looking out of the window"
+          ],
+          "answer": 1,
+          "hint": "Think about attention.",
+          "explain": "Looking at the speaker shows you are paying attention."
+        },
+        {
+          "q": "In a class debate, what should you do when someone else is speaking?",
+          "options": [
+            "Interrupt them",
+            "Wait for your turn",
+            "Leave the room",
+            "Shout your point"
+          ],
+          "answer": 1,
+          "hint": "Discussions need turns.",
+          "explain": "Waiting for your turn is respectful and lets everyone be heard."
+        },
+        {
+          "q": "Which is a polite way to disagree?",
+          "options": [
+            "You are wrong!",
+            "That is silly.",
+            "I see it differently because…",
+            "Be quiet."
+          ],
+          "answer": 2,
+          "hint": "Give a reason kindly.",
+          "explain": "Polite disagreement gives a reason without being rude."
+        },
+        {
+          "q": "Which word tells you the last step?",
+          "options": [
+            "First",
+            "Next",
+            "Then",
+            "Finally"
+          ],
+          "answer": 3,
+          "hint": "Think of the end.",
+          "explain": "“Finally” introduces the last step."
+        },
+        {
+          "q": "What helps when giving a short talk to the class?",
+          "options": [
+            "Speaking very softly",
+            "Planning your main points",
+            "Reading with your back to the class",
+            "Speaking as fast as possible"
+          ],
+          "answer": 1,
+          "hint": "Preparation matters.",
+          "explain": "Planning a beginning, main points and an ending makes a clear talk."
+        }
+      ]
+    },
+    {
+      "code": "spelling",
+      "title": "Spelling",
+      "summary": "Spelling rules for plurals, -ing and -ed endings, and common tricky words.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Spelling rules help you spell many words correctly without memorising each one.",
+        "sections": [
+          {
+            "heading": "Plurals",
+            "body": [
+              "Most nouns add -s: book → books. Words ending in s, x, ch, sh add -es: box → boxes, church → churches.",
+              "Consonant + y: change y to i and add -es: baby → babies. Vowel + y just adds -s: boy → boys."
+            ]
+          },
+          {
+            "heading": "Adding -ing and -ed",
+            "body": [
+              "Short words with one vowel and one final consonant double the consonant: run → running, stop → stopped.",
+              "Words ending in silent e drop the e: make → making, hope → hoped."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Write the plural of “city”.",
+          "steps": [
+            "“city” ends in consonant + y.",
+            "Change y to i and add -es."
+          ],
+          "answer": "cities"
+        },
+        "key_points": [
+          "s, x, ch, sh → add -es.",
+          "Consonant + y → -ies.",
+          "Drop silent e before -ing."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Plural of “fox”?",
+          "options": [
+            "foxs",
+            "foxes",
+            "foxies",
+            "foxen"
+          ],
+          "answer": 1,
+          "hint": "Ends in x.",
+          "explain": "Words ending in x add -es: foxes."
+        },
+        {
+          "q": "Plural of “lady”?",
+          "options": [
+            "ladys",
+            "ladies",
+            "ladyes",
+            "ladis"
+          ],
+          "answer": 1,
+          "hint": "Consonant + y.",
+          "explain": "Change y to i and add -es: ladies."
+        },
+        {
+          "q": "Add -ing to “swim”.",
+          "options": [
+            "swiming",
+            "swimming",
+            "swimeing",
+            "swimmming"
+          ],
+          "answer": 1,
+          "hint": "One vowel, one final consonant: double it.",
+          "explain": "swim → swimming."
+        },
+        {
+          "q": "Add -ing to “write”.",
+          "options": [
+            "writeing",
+            "writting",
+            "writing",
+            "writng"
+          ],
+          "answer": 2,
+          "hint": "Drop the silent e.",
+          "explain": "write → writing."
+        },
+        {
+          "q": "Which word is spelt correctly?",
+          "options": [
+            "Becaus",
+            "Becuase",
+            "Because",
+            "Beacause"
+          ],
+          "answer": 2,
+          "hint": "Say it in parts: be-cause.",
+          "explain": "“Because” is the correct spelling."
+        }
+      ]
+    },
+    {
+      "code": "punctuation",
+      "title": "Punctuation",
+      "summary": "Capital letters, full stops, question and exclamation marks, commas and apostrophes.",
+      "minutes": 20,
+      "stage": "p3-4",
+      "lesson": {
+        "intro": "Punctuation marks are signals that tell the reader where to pause, stop and how to read a sentence.",
+        "sections": [
+          {
+            "heading": "Starting and ending sentences",
+            "body": [
+              "Start every sentence and every name with a capital letter: Lagos, Monday, Mrs Bello.",
+              "End a statement with a full stop (.), a question with a question mark (?) and a strong feeling with an exclamation mark (!)."
+            ]
+          },
+          {
+            "heading": "Commas and apostrophes",
+            "body": [
+              "Use commas to separate items in a list: rice, beans, yam and plantain.",
+              "An apostrophe shows ownership (Tolu’s bag) or a missing letter (do not → don’t)."
+            ]
+          }
+        ],
+        "example": {
+          "question": "Correct the sentence: “where is emekas pencil”",
+          "steps": [
+            "Start with a capital W.",
+            "Emeka is a name: capital E.",
+            "The pencil belongs to Emeka: Emeka’s.",
+            "It is a question: end with ?"
+          ],
+          "answer": "Where is Emeka’s pencil?"
+        },
+        "key_points": [
+          "Capitals start sentences and names.",
+          "Questions end with ?",
+          "Apostrophes show ownership or missing letters."
+        ]
+      },
+      "practice": [
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "we went to kano.",
+            "We went to Kano.",
+            "We went to kano",
+            "we went to Kano?"
+          ],
+          "answer": 1,
+          "hint": "Check capitals and the end mark.",
+          "explain": "Capital W, capital K for a place, and a full stop."
+        },
+        {
+          "q": "Which mark ends “What time is it”?",
+          "options": [
+            ".",
+            "!",
+            "?",
+            ","
+          ],
+          "answer": 2,
+          "hint": "It is asking something.",
+          "explain": "Questions end with a question mark."
+        },
+        {
+          "q": "Which shows the book belongs to Ngozi?",
+          "options": [
+            "Ngozis book",
+            "Ngozi’s book",
+            "Ngozis’ book",
+            "Ngozi book’s"
+          ],
+          "answer": 1,
+          "hint": "Apostrophe before the s for one owner.",
+          "explain": "Ngozi’s book."
+        },
+        {
+          "q": "What is the short form of “cannot”?",
+          "options": [
+            "cann’t",
+            "can’t",
+            "cant’",
+            "ca’nt"
+          ],
+          "answer": 1,
+          "hint": "The apostrophe replaces the missing letters.",
+          "explain": "can + not → can’t."
+        },
+        {
+          "q": "Where should the commas go? “I bought pens pencils and erasers.”",
+          "options": [
+            "After pens",
+            "After pencils",
+            "After pens and pencils",
+            "After bought"
+          ],
+          "answer": 0,
+          "hint": "Commas separate items in a list, but not before “and” here.",
+          "explain": "“I bought pens, pencils and erasers.”"
+        }
+      ]
+    },
+    {
       "code": "vocabulary",
       "title": "Vocabulary",
       "summary": "Grow your word bank with synonyms, antonyms, prefixes, suffixes and words in context.",
       "minutes": 20,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Vocabulary is the store of words you know. The more words you know, the better you understand what you read and the better you write.",
         "sections": [
@@ -228,6 +635,7 @@
       "title": "Grammar: parts of speech",
       "summary": "Nouns, pronouns, verbs, adjectives, adverbs, prepositions and conjunctions.",
       "minutes": 25,
+      "stage": "p3-4",
       "lesson": {
         "intro": "Every word in a sentence has a job. Knowing the jobs — the parts of speech — helps you build clear, correct sentences.",
         "sections": [
@@ -329,112 +737,11 @@
       ]
     },
     {
-      "code": "punctuation",
-      "title": "Punctuation",
-      "summary": "Capital letters, full stops, question and exclamation marks, commas and apostrophes.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Punctuation marks are signals that tell the reader where to pause, stop and how to read a sentence.",
-        "sections": [
-          {
-            "heading": "Starting and ending sentences",
-            "body": [
-              "Start every sentence and every name with a capital letter: Lagos, Monday, Mrs Bello.",
-              "End a statement with a full stop (.), a question with a question mark (?) and a strong feeling with an exclamation mark (!)."
-            ]
-          },
-          {
-            "heading": "Commas and apostrophes",
-            "body": [
-              "Use commas to separate items in a list: rice, beans, yam and plantain.",
-              "An apostrophe shows ownership (Tolu’s bag) or a missing letter (do not → don’t)."
-            ]
-          }
-        ],
-        "example": {
-          "question": "Correct the sentence: “where is emekas pencil”",
-          "steps": [
-            "Start with a capital W.",
-            "Emeka is a name: capital E.",
-            "The pencil belongs to Emeka: Emeka’s.",
-            "It is a question: end with ?"
-          ],
-          "answer": "Where is Emeka’s pencil?"
-        },
-        "key_points": [
-          "Capitals start sentences and names.",
-          "Questions end with ?",
-          "Apostrophes show ownership or missing letters."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Which sentence is punctuated correctly?",
-          "options": [
-            "we went to kano.",
-            "We went to Kano.",
-            "We went to kano",
-            "we went to Kano?"
-          ],
-          "answer": 1,
-          "hint": "Check capitals and the end mark.",
-          "explain": "Capital W, capital K for a place, and a full stop."
-        },
-        {
-          "q": "Which mark ends “What time is it”?",
-          "options": [
-            ".",
-            "!",
-            "?",
-            ","
-          ],
-          "answer": 2,
-          "hint": "It is asking something.",
-          "explain": "Questions end with a question mark."
-        },
-        {
-          "q": "Which shows the book belongs to Ngozi?",
-          "options": [
-            "Ngozis book",
-            "Ngozi’s book",
-            "Ngozis’ book",
-            "Ngozi book’s"
-          ],
-          "answer": 1,
-          "hint": "Apostrophe before the s for one owner.",
-          "explain": "Ngozi’s book."
-        },
-        {
-          "q": "What is the short form of “cannot”?",
-          "options": [
-            "cann’t",
-            "can’t",
-            "cant’",
-            "ca’nt"
-          ],
-          "answer": 1,
-          "hint": "The apostrophe replaces the missing letters.",
-          "explain": "can + not → can’t."
-        },
-        {
-          "q": "Where should the commas go? “I bought pens pencils and erasers.”",
-          "options": [
-            "After pens",
-            "After pencils",
-            "After pens and pencils",
-            "After bought"
-          ],
-          "answer": 0,
-          "hint": "Commas separate items in a list, but not before “and” here.",
-          "explain": "“I bought pens, pencils and erasers.”"
-        }
-      ]
-    },
-    {
       "code": "comprehension",
       "title": "Comprehension",
       "summary": "Read a passage, find facts, make inferences and work out the main idea.",
       "minutes": 25,
+      "stage": "p5-6",
       "lesson": {
         "intro": "Comprehension means understanding what you read. Good readers find facts, read between the lines and sum up the main idea.",
         "sections": [
@@ -537,110 +844,11 @@
       ]
     },
     {
-      "code": "spelling",
-      "title": "Spelling",
-      "summary": "Spelling rules for plurals, -ing and -ed endings, and common tricky words.",
-      "minutes": 20,
-      "lesson": {
-        "intro": "Spelling rules help you spell many words correctly without memorising each one.",
-        "sections": [
-          {
-            "heading": "Plurals",
-            "body": [
-              "Most nouns add -s: book → books. Words ending in s, x, ch, sh add -es: box → boxes, church → churches.",
-              "Consonant + y: change y to i and add -es: baby → babies. Vowel + y just adds -s: boy → boys."
-            ]
-          },
-          {
-            "heading": "Adding -ing and -ed",
-            "body": [
-              "Short words with one vowel and one final consonant double the consonant: run → running, stop → stopped.",
-              "Words ending in silent e drop the e: make → making, hope → hoped."
-            ]
-          }
-        ],
-        "example": {
-          "question": "Write the plural of “city”.",
-          "steps": [
-            "“city” ends in consonant + y.",
-            "Change y to i and add -es."
-          ],
-          "answer": "cities"
-        },
-        "key_points": [
-          "s, x, ch, sh → add -es.",
-          "Consonant + y → -ies.",
-          "Drop silent e before -ing."
-        ]
-      },
-      "practice": [
-        {
-          "q": "Plural of “fox”?",
-          "options": [
-            "foxs",
-            "foxes",
-            "foxies",
-            "foxen"
-          ],
-          "answer": 1,
-          "hint": "Ends in x.",
-          "explain": "Words ending in x add -es: foxes."
-        },
-        {
-          "q": "Plural of “lady”?",
-          "options": [
-            "ladys",
-            "ladies",
-            "ladyes",
-            "ladis"
-          ],
-          "answer": 1,
-          "hint": "Consonant + y.",
-          "explain": "Change y to i and add -es: ladies."
-        },
-        {
-          "q": "Add -ing to “swim”.",
-          "options": [
-            "swiming",
-            "swimming",
-            "swimeing",
-            "swimmming"
-          ],
-          "answer": 1,
-          "hint": "One vowel, one final consonant: double it.",
-          "explain": "swim → swimming."
-        },
-        {
-          "q": "Add -ing to “write”.",
-          "options": [
-            "writeing",
-            "writting",
-            "writing",
-            "writng"
-          ],
-          "answer": 2,
-          "hint": "Drop the silent e.",
-          "explain": "write → writing."
-        },
-        {
-          "q": "Which word is spelt correctly?",
-          "options": [
-            "Becaus",
-            "Becuase",
-            "Because",
-            "Beacause"
-          ],
-          "answer": 2,
-          "hint": "Say it in parts: be-cause.",
-          "explain": "“Because” is the correct spelling."
-        }
-      ]
-    },
-    {
       "code": "composition-and-letter-writing",
       "title": "Composition and letter writing",
       "summary": "Plan and write stories, descriptions and friendly and formal letters.",
       "minutes": 25,
+      "stage": "p5-6",
       "lesson": {
         "intro": "Good writing is planned. A composition has a beginning, a middle and an end; a letter follows a set layout.",
         "sections": [
@@ -737,102 +945,102 @@
       ]
     },
     {
-      "code": "speaking-and-listening",
-      "title": "Speaking and listening",
-      "summary": "Listen carefully, follow instructions, take turns and speak clearly to an audience.",
-      "minutes": 15,
+      "code": "summary-writing",
+      "title": "Summary writing",
+      "summary": "Pick out the main points of a passage and write them briefly in your own words.",
+      "minutes": 25,
+      "stage": "p5-6",
       "lesson": {
-        "intro": "Speaking and listening are the skills we use most every day — in class, at home and with friends.",
+        "intro": "A summary gives the main points of a passage in fewer words, in your own words.",
         "sections": [
           {
-            "heading": "Good listening",
+            "heading": "Finding main points",
             "body": [
-              "Look at the speaker, keep still, and think about what is said. Ask a question if you don’t understand.",
-              "When following instructions, listen for order words: first, next, then, finally."
+              "Read the passage twice. Underline the key idea in each paragraph; ignore examples, repeats and small details.",
+              "Answer the question asked: if it asks for three reasons, give exactly three."
             ]
           },
           {
-            "heading": "Good speaking",
+            "heading": "Writing it",
             "body": [
-              "Speak clearly and loudly enough for everyone to hear. Plan what you will say: a beginning, the main points and an ending.",
-              "Take turns in a discussion and respond politely: “I agree with Ada because…” or “I see it differently…”."
+              "Use your own words in short, clear sentences. Do not add your opinion or information not in the passage."
             ]
           }
         ],
         "example": {
-          "question": "Your teacher says: “First write your name, then draw a tree, finally colour it green.” What do you do second?",
+          "question": "“Trees give shade. They also give fruit such as mangoes and oranges. Trees clean the air we breathe.” Summarise the uses of trees in one sentence.",
           "steps": [
-            "Listen for the order words.",
-            "First = write your name; then = draw a tree."
+            "Main points: shade, fruit, clean air.",
+            "Leave out the examples (mangoes and oranges)."
           ],
-          "answer": "Draw a tree"
+          "answer": "Trees give us shade, fruit and clean air."
         },
         "key_points": [
-          "Look at the speaker and listen to the end.",
-          "Order words show the steps.",
-          "Take turns and reply politely."
+          "Read twice; underline key ideas.",
+          "Leave out examples and repeats.",
+          "Use your own words; no opinions."
         ]
       },
       "practice": [
         {
-          "q": "What is a sign of good listening?",
+          "q": "A summary should be…",
           "options": [
-            "Talking at the same time",
-            "Looking at the speaker",
-            "Playing with a pencil",
-            "Looking out of the window"
-          ],
-          "answer": 1,
-          "hint": "Think about attention.",
-          "explain": "Looking at the speaker shows you are paying attention."
-        },
-        {
-          "q": "In a class debate, what should you do when someone else is speaking?",
-          "options": [
-            "Interrupt them",
-            "Wait for your turn",
-            "Leave the room",
-            "Shout your point"
-          ],
-          "answer": 1,
-          "hint": "Discussions need turns.",
-          "explain": "Waiting for your turn is respectful and lets everyone be heard."
-        },
-        {
-          "q": "Which is a polite way to disagree?",
-          "options": [
-            "You are wrong!",
-            "That is silly.",
-            "I see it differently because…",
-            "Be quiet."
-          ],
-          "answer": 2,
-          "hint": "Give a reason kindly.",
-          "explain": "Polite disagreement gives a reason without being rude."
-        },
-        {
-          "q": "Which word tells you the last step?",
-          "options": [
-            "First",
-            "Next",
-            "Then",
-            "Finally"
+            "Longer than the passage",
+            "Copied word for word",
+            "Full of your opinions",
+            "Shorter than the passage"
           ],
           "answer": 3,
-          "hint": "Think of the end.",
-          "explain": "“Finally” introduces the last step."
+          "hint": "Brief.",
+          "explain": "Shorter, main points only."
         },
         {
-          "q": "What helps when giving a short talk to the class?",
+          "q": "Which should you leave out of a summary?",
           "options": [
-            "Speaking very softly",
-            "Planning your main points",
-            "Reading with your back to the class",
-            "Speaking as fast as possible"
+            "The key idea",
+            "What the question asks",
+            "Examples and small details",
+            "Main points"
+          ],
+          "answer": 2,
+          "hint": "Only the main points.",
+          "explain": "Examples and details."
+        },
+        {
+          "q": "If a question asks for two reasons, you give…",
+          "options": [
+            "None",
+            "Exactly two",
+            "As many as possible",
+            "One"
           ],
           "answer": 1,
-          "hint": "Preparation matters.",
-          "explain": "Planning a beginning, main points and an ending makes a clear talk."
+          "hint": "Follow the question.",
+          "explain": "Two reasons."
+        },
+        {
+          "q": "“Wash your hands before eating and after using the toilet to stop germs.” The main point is…",
+          "options": [
+            "Washing hands stops germs",
+            "Toilets are clean",
+            "Eating is fun",
+            "Germs are big"
+          ],
+          "answer": 0,
+          "hint": "Why wash hands?",
+          "explain": "Handwashing stops germs."
+        },
+        {
+          "q": "A good summary is written…",
+          "options": [
+            "In a different language",
+            "As a poem",
+            "With new facts added",
+            "In your own words"
+          ],
+          "answer": 3,
+          "hint": "Show understanding.",
+          "explain": "In your own words."
         }
       ]
     }

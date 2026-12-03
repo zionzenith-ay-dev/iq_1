@@ -2908,6 +2908,7 @@ Keys: index `ix_sps_learner` (learner_id,kind,created_at) · PK (id)
 | `learner_id` | uuid |  |  | MUL |
 | `level_code` | varchar(20) |  |  |  |
 | `subject_code` | varchar(40) |  |  |  |
+| `stage` | varchar(8) | yes |  |  |
 | `source` | varchar(12) |  | 'subject' |  |
 | `status` | varchar(10) |  | 'active' |  |
 | `assigned_by` | uuid | yes |  |  |

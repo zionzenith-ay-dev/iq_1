@@ -21,12 +21,16 @@ dashboard_page('/learn/studymate/roadmap', function (array $user): void {
           <?php foreach ($live as $lv => $subjects): ?><optgroup label="<?= e($names[$lv] ?? $lv) ?>">
             <?php foreach ($subjects as $code => $title): ?><option value="<?= e($lv . '/' . $code) ?>"><?= e($title) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?>
         </select></div>
+      <div class="field"><label class="field__label" for="rm-stage"><?= e(t('learner.roadmap_stage')) ?></label>
+        <select class="field__input" id="rm-stage" name="stage"><option value=""><?= e(t('learner.stage_whole')) ?></option>
+          <?php foreach (SM_STAGES as $lv => $stages): ?><optgroup label="<?= e($names[$lv] ?? $lv) ?>"><?php foreach ($stages as $st): ?><option value="<?= e($st) ?>"><?= e(sm_stage_label($st)) ?></option><?php endforeach; ?></optgroup><?php endforeach; ?>
+        </select><small class="field__hint"><?= e(t('learner.roadmap_stage_hint')) ?></small></div>
       <div class="form-actions"><button class="btn btn--primary" type="submit"><?= e(t('learner.roadmap_make')) ?></button>
         <a class="btn btn--secondary" href="/learn/studymate/diagnostic"><?= e(t('learner.diag_take')) ?></a></div>
     </form></section>
   <?php foreach ($maps as $m): ?>
   <section class="panel" aria-labelledby="rm-<?= e($m['id']) ?>">
-    <p class="eyebrow"><?= e($names[$m['level']] ?? $m['level']) ?> · <?= e(t($m['source'] === 'diagnostic' ? 'learner.roadmap_from_diag' : 'learner.roadmap_from_subject')) ?></p>
+    <p class="eyebrow"><?= e($names[$m['level']] ?? $m['level']) ?><?= $m['stage'] ? ' · ' . e(sm_stage_label($m['stage'])) : '' ?> · <?= e(t($m['source'] === 'diagnostic' ? ($m['stage'] ? 'learner.roadmap_from_gap' : 'learner.roadmap_from_diag') : 'learner.roadmap_from_subject')) ?></p>
     <h2 class="panel__title" id="rm-<?= e($m['id']) ?>"><a href="<?= e(sm_url('subject', $m['level'], $m['subject']['subject'])) ?>"><?= e($m['subject']['title']) ?></a></h2>
     <?= svg_progress($m['total'] ? (int) round(100 * $m['done'] / $m['total']) : 0, t('learner.roadmap_progress', ['done' => $m['done'], 'total' => $m['total']])) ?>
     <p><small><?= e(t('learner.roadmap_progress', ['done' => $m['done'], 'total' => $m['total']])) ?></small></p>
@@ -34,7 +38,8 @@ dashboard_page('/learn/studymate/roadmap', function (array $user): void {
     <ol class="list-plain">
       <?php foreach ($m['steps'] as $n => $st): $label = t($st['kind'] === 'lesson' ? 'learner.step_lesson' : 'learner.step_practice', ['topic' => $st['topic']['title']]); ?>
         <li class="topic-row"><span class="topic-row__num<?= in_array($st['state'], ['done', 'skipped'], true) ? ' is-met' : '' ?>"><?= in_array($st['state'], ['done', 'skipped'], true) ? icon('check') : e($n + 1) ?></span>
-          <div class="topic-row__body"><div><h3><?= e($label) ?></h3><small class="muted"><?= e(t('learner.topic_desc_minutes', ['n' => $st['topic']['minutes']])) ?></small></div>
+          <div class="topic-row__body"><div><h3><?= e($label) ?></h3><small class="muted"><?= e(t('learner.topic_desc_minutes', ['n' => $st['topic']['minutes']])) ?></small>
+            <?php if ($st['gap']): ?> <span class="chip chip--draw"><?= e(t('learner.gap_from', ['stage' => sm_stage_label($st['topic']['stage'])])) ?></span><?php endif; ?></div>
             <div class="topic-row__actions"><span class="chip<?= $st['state'] === 'done' || $st['state'] === 'skipped' ? ' chip--win' : ($st['state'] === 'next' ? ' chip--pro' : '') ?>"><?= e(t('learner.step_' . $st['state'])) ?></span>
               <?php if ($st['state'] === 'next' || $st['state'] === 'todo'): ?>
                 <?php if ($st['open']): ?><a class="btn btn--<?= $st['state'] === 'next' ? 'primary' : 'secondary' ?> btn--sm" href="<?= e($st['url']) ?>"><?= e(t('learner.roadmap_open')) ?></a>

@@ -64,7 +64,7 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertNull(sm_subject('elementary', 'no-such-subject'));
         $this->assertSame('Mathematics', sm_subject('elementary', 'mathematics')['title']);
         [$i, $t] = sm_topic(sm_subject('elementary', 'mathematics'), 'time');
-        $this->assertSame(5, $i);
+        $this->assertSame(6, $i, 'Time is the third Primary 3–4 topic, after the three Primary 1–2 topics');
         $this->assertSame('Time', $t['title']);
     }
 
@@ -125,6 +125,44 @@ final class StudymateFunctionsTest extends TestCase
         $this->assertSame('todo', sm_step_state($practice, $read));
         $this->assertSame('done', sm_step_state($practice, ['a' => ['lesson_done_at' => null, 'mastered_at' => '2026-11-19 10:00:00']]));
         $this->assertSame('skipped', sm_step_state(['status' => 'skipped'] + $practice, []));
+    }
+
+    public function test_elementary_class_groups(): void
+    {
+        $this->assertSame(['p1-2', 'p3-4', 'p5-6'], sm_stages('elementary'));
+        $this->assertSame([], sm_stages('middle-school'), 'only Elementary has class groups');
+        $this->assertSame('p1-2', sm_stage_for_age(6));
+        $this->assertSame('p3-4', sm_stage_for_age(8));
+        $this->assertSame('p5-6', sm_stage_for_age(11));
+        $this->assertNull(sm_stage_param('elementary', 'p7-8'));
+        $this->assertNull(sm_stage_param('high-school', 'p1-2'));
+        foreach (array_map(fn ($f) => basename(dirname($f)), glob(IQS_ROOT . '/content/studymate/elementary/*/subject.json')) as $code) {
+            $s = sm_subject_raw('elementary', $code);
+            $groups = array_keys(sm_topics_by_stage($s));
+            $this->assertSame(['p1-2', 'p3-4', 'p5-6'], $groups, "$code covers every class group, youngest first");
+            foreach (sm_topics_by_stage($s) as $group) {
+                $this->assertGreaterThanOrEqual(2, count($group), "$code has at least 2 topics per class group");
+            }
+        }
+        $s = sm_subject_raw('elementary', 'mathematics');
+        $firsts = array_keys(array_filter(array_keys($s['topics']), fn ($i) => sm_first_of_stage($s, $i)));
+        $this->assertCount(3, $firsts, 'one first topic per class group');
+        $p34 = array_key_first(sm_topics_by_stage($s)['p3-4']);
+        $this->assertTrue(sm_can_open(null, $p34, $s), 'the Free taster opens the first topic of each class group');
+        $this->assertFalse(sm_can_open(null, $p34 + 1, $s));
+        $this->assertFalse(sm_first_of_stage(sm_subject_raw('middle-school', 'mathematics'), 0), 'no class groups outside Elementary');
+    }
+
+    public function test_gap_check_tests_the_group_and_earlier_groups_only(): void
+    {
+        $s = sm_subject_raw('elementary', 'mathematics');
+        $count = fn (array $items): array => array_count_values(array_map(fn ($it) => $it['topic']['stage'], $items));
+        $this->assertSame(['p1-2' => 3], $count(sm_diagnostic_items($s, 'p1-2')));
+        $c = $count(sm_diagnostic_items($s, 'p5-6'));
+        $this->assertLessThanOrEqual(SM_GAP_EARLIER, $c['p1-2']);
+        $this->assertLessThanOrEqual(SM_GAP_EARLIER, $c['p3-4']);
+        $this->assertSame(count(sm_topics_by_stage($s)['p5-6']), $c['p5-6'], 'every topic of the chosen group is tested');
+        $this->assertArrayNotHasKey('p5-6', $count(sm_diagnostic_items($s, 'p3-4')));
     }
 
     public function test_live_subjects_are_those_with_lessons(): void

@@ -6,19 +6,20 @@
 Six modules (the Olympiad is part of MindGames), from the content plan in [content-tracker.md](./content-tracker.md) and the subject and course READMEs. "Done" means content written and checked today. "Full" is the target for every subject or course; the "Next" lines show what is still missing.
 
 **1. StudyMate (school subjects, ages 5–18)**
-- **Features:** lessons, practice with hints, placement test, roadmap, spaced review, progress.
+- **Features:** lessons, practice with hints, placement test, Elementary class groups with gap checks, roadmap, spaced review, progress.
   - **Classes:** every self-paced learner is in an IQSkool Academy class for their plan tier and level, taught by the IQSkool lead tutor. Learners taught by a school class or an eTutor educator are in that educator's class instead.
-- **Scope:** 38 subjects, 249 topics, across Elementary, Middle School, High School and A-Level.
-- **Done:** 30 subjects, 202 topics (81%), 1,010 practice questions. Elementary 100%, Middle School 100%, High School 100% (14 of 14 subjects), A-Level 0%.
+- **Scope:** 38 subjects, 258 topics, across Elementary, Middle School, High School and A-Level.
+- **Done:** 30 subjects, 211 topics (82%), 1,055 practice questions. Elementary 100%, Middle School 100%, High School 100% (14 of 14 subjects), A-Level 0%.
+- **Elementary class groups:** Primary 1–2 (17 topics), 3–4 (20) and 5–6 (19). Each group has its own gap check: it tests the group and the earlier ones, and the roadmap closes earlier gaps first.
 - **Full:** each topic has 2–4 lessons, 40+ practice questions (2 hints and a worked solution each), an 8–10 question end-of-topic quiz, and labs where useful. About 10,000 questions in total.
 - **Next:** the 8 A-Level subjects, then deeper practice banks (40+ questions per topic).
 
 **2. TechKids (coding and digital skills)**
 - **Features:** courses, coding labs, challenges, quizzes, project board, portfolio, certificate.
 - **Scope:** 23 courses, 171 modules, on the Pro, Elite and Genius plans.
-- **Done:** 17 courses, 125 modules (73%), 375 quiz questions: all 11 Pro courses, 4 of 6 Elite courses (Java, Game Development, Mobile App Development, Computer Networking) and 2 of 6 Genius courses (Cybersecurity, Data Science).
+- **Done:** all 23 courses, 171 modules (100%), 513 quiz questions: 11 Pro, 6 Elite and 6 Genius courses.
 - **Full:** each module has lessons, guided exercises with automatic checks, a quiz and a badge. Each course has projects marked with a rubric and a verifiable certificate.
-- **Next:** IoT and Robotics and Business Intelligence (Elite), then AI Engineering, Cloud Computing, System Administration and Web3 (Genius).
+- **Next:** interactive labs with automatic checks, projects marked with a rubric, and certificates for every course.
 
 **3. ExamPrep (exam practice)**
 - **Features:** mocks, a CBT simulator, mock reports, predicted scores, blueprints.
@@ -61,14 +62,14 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 ### StudyMate subjects
 
-**Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete
-- ✅ Basic Science and Technology (8 topics)
-- ✅ Cultural and Creative Arts (5 topics)
-- ✅ English Language (8 topics)
-- ✅ Mathematics (9 topics)
-- ✅ Quantitative Reasoning (5 topics)
-- ✅ Social Studies (6 topics)
-- ✅ Verbal Reasoning (6 topics)
+**Elementary (Primary 1–6, ages 5–11)** — 7 of 7 complete, in three class groups: Primary 1–2, 3–4 and 5–6
+- ✅ Basic Science and Technology (9 topics: 3 in P1–2, 3 in P3–4, 3 in P5–6)
+- ✅ Cultural and Creative Arts (6 topics: 2 in P1–2, 2 in P3–4, 2 in P5–6)
+- ✅ English Language (10 topics: 3 in P1–2, 4 in P3–4, 3 in P5–6)
+- ✅ Mathematics (12 topics: 3 in P1–2, 4 in P3–4, 5 in P5–6)
+- ✅ Quantitative Reasoning (6 topics: 2 in P1–2, 2 in P3–4, 2 in P5–6)
+- ✅ Social Studies (6 topics: 2 in P1–2, 2 in P3–4, 2 in P5–6)
+- ✅ Verbal Reasoning (7 topics: 2 in P1–2, 3 in P3–4, 2 in P5–6)
 
 **Middle School (JSS 1–3, ages 11–14)** — 9 of 9 complete
 - ✅ Basic Science (7 topics)
@@ -109,7 +110,7 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 
 ### TechKids courses
 
-17 of 23 complete.
+23 of 23 complete.
 
 **Pro plan**
 - ✅ App Design (UI/UX and prototyping) (ages 11–18, 7 modules)
@@ -125,20 +126,20 @@ Six modules (the Olympiad is part of MindGames), from the content plan in [conte
 - ✅ Web Design (HTML, CSS, JavaScript) (ages 10–18, 8 modules)
 
 **Elite plan**
+- ✅ Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
 - ✅ Computer Networking (ages 13–18, 8 modules)
 - ✅ Game Development (ages 12–18, 7 modules)
+- ✅ IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
 - ✅ Java Programming (ages 13–18, 8 modules)
 - ✅ Mobile App Development (ages 13–18, 7 modules)
-- 📝 Business Intelligence (Power BI-style dashboards) (ages 15–18, 7 modules)
-- 📝 IoT and Robotics (virtual and kits) (ages 8–18, 9 modules)
 
 **Genius plan**
+- ✅ AI Engineering (ages 15–18, 8 modules)
+- ✅ Cloud Computing (ages 15–18, 8 modules)
 - ✅ Cybersecurity (ages 14–18, 8 modules)
 - ✅ Data Science (ages 15–18, 8 modules)
-- 📝 AI Engineering (ages 15–18, 8 modules)
-- 📝 Cloud Computing (ages 15–18, 8 modules)
-- 📝 System Administration (Linux and servers) (ages 15–18, 7 modules)
-- 📝 Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
+- ✅ System Administration (Linux and servers) (ages 15–18, 7 modules)
+- ✅ Web3 (blockchain, smart contracts, dApps) (ages 16–18, 7 modules)
 
 ### ExamPrep mocks
 

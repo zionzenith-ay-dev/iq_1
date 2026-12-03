@@ -1,5 +1,9 @@
 <?php
-/** IQSkool — StudyMate subject (/learn/studymate/subject?level=&subject=): outcomes, topics with status and next step. Roles: learner · Step 1.2 */
+/**
+ * IQSkool — StudyMate subject (/learn/studymate/subject?level=&subject=): outcomes, topics with status and next step.
+ * Elementary topics are grouped by class group (Primary 1–2, 3–4, 5–6) with progress and a gap check for each group.
+ * Roles: learner · Step 1.2
+ */
 declare(strict_types=1);
 
 require __DIR__ . '/../../../includes/bootstrap.php';
@@ -31,8 +35,15 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
     <?php if (!empty($s['note'])): ?><div class="callout"><h3><?= e(t('learner.outline_note')) ?></h3><p><?= e($s['note']) ?></p></div><?php endif; ?>
   </section>
   <section class="panel"><h2 class="panel__title"><?= e(t('learner.topics')) ?></h2>
-    <ol class="list-plain">
-    <?php foreach ($s['topics'] as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i); ?>
+    <?php $mine = sm_stage_for($profile, $level);
+    foreach (sm_topics_by_stage($s) as $stage => $group): $stage = (string) $stage;
+      if ($stage !== ''): $m = count(array_filter($group, fn ($tp) => ($progress[$tp['code']]['mastered_at'] ?? null) !== null)); ?>
+      <div class="stage-head" id="stage-<?= e($stage) ?>"><h3><?= e(sm_stage_label($stage)) ?><?= $stage === $mine ? ' · ' . e(t('learner.stage_yours')) : '' ?></h3>
+        <small class="muted"><?= e(t('learner.mastered_n', ['n' => $m, 'total' => count($group)])) ?></small>
+        <?php if ($s['status'] === 'full'): ?><a class="btn btn--secondary btn--sm" href="/learn/studymate/diagnostic?level=<?= e(rawurlencode($level)) ?>&amp;subject=<?= e(rawurlencode($s['subject'])) ?>&amp;stage=<?= e($stage) ?>"><?= e(t('learner.stage_gap_check')) ?></a><?php endif; ?></div>
+      <?php endif; ?>
+    <ol class="list-plain" start="<?= e(array_key_first($group) + 1) ?>">
+    <?php foreach ($group as $i => $tp): $p = $progress[$tp['code']] ?? null; $has = sm_topic_has_content($tp); $open = sm_can_open($profile, $i, $s); ?>
       <li class="topic-row"><span class="topic-row__num<?= $p && $p['mastered_at'] ? ' is-met' : '' ?>"><?= $p && $p['mastered_at'] ? icon('check') : e($i + 1) ?></span>
         <div class="topic-row__body"><div><h3><?= e($tp['title']) ?></h3>
           <?php if (!empty($tp['summary'])): ?><small class="muted"><?= e($tp['summary']) ?><?= !empty($tp['minutes']) ? ' · ' . e(t('learner.topic_desc_minutes', ['n' => $tp['minutes']])) : '' ?></small><?php endif; ?></div>
@@ -45,6 +56,7 @@ dashboard_page('/learn/studymate/subject', function (array $user): void {
             <a class="btn btn--primary btn--sm" href="<?= e(sm_url('practice', $level, $s['subject'], $tp['code'])) ?>"><?= e(t('learner.open_practice')) ?></a>
           <?php endif; ?></div></div></li>
     <?php endforeach; ?></ol>
+    <?php endforeach; ?>
   </section>
   <?php view('partials/plan-includes', ['tier' => 'pro', 'kind' => 'subject', 'upgrade' => $upgrade, 'included' => $isPaid, 'coming' => $s['coming_later'] ?? []]); ?>
 <?php });
