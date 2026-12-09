@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **6260** StudyMate practice · **1344** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **6500** StudyMate practice · **1536** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -277,7 +277,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
-| **Basic Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Basic Science** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Business Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -291,32 +291,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Living things and cells | 25 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Human body systems | 25 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Health and nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Matter and its properties | 25 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Energy and forces | 25 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Earth and space | 20 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Environment and conservation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Classification of living things | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Reproduction in plants and animals | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Photosynthesis and plant nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Growth and development | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Diseases and their prevention | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | First aid | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Elements, compounds and mixtures | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Separation of mixtures | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Acids, bases and salts | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Physical and chemical changes | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Work, energy and power | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Heat and temperature | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Light and mirrors | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Sound and waves | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Magnetism | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Weather and climate | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Habitats and adaptation | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Living things and cells | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Human body systems | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Health and nutrition | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Matter and its properties | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Energy and forces | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Earth and space | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Environment and conservation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Classification of living things | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Reproduction in plants and animals | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Photosynthesis and plant nutrition | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Growth and development | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Diseases and their prevention | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | First aid | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Elements, compounds and mixtures | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Separation of mixtures | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Acids, bases and salts | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Physical and chemical changes | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Work, energy and power | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Heat and temperature | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Light and mirrors | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Sound and waves | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Magnetism | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Weather and climate | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Habitats and adaptation | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

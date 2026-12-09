@@ -15,7 +15,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 1,
           "hint": "Start from the smallest.",
           "explain": "Cells form tissues, tissues form organs, organs form systems."
+        },
+        {
+          "q": "In MRS GREN, what does the first “R” stand for?",
+          "options": [
+            "reproduction",
+            "running",
+            "resting",
+            "respiration"
+          ],
+          "answer": 3,
+          "hint": "M-R-S-G-R-E-N.",
+          "explain": "Movement, Respiration, Sensitivity, Growth, Reproduction, Excretion, Nutrition."
+        },
+        {
+          "q": "Which part of a cell lets substances in and out?",
+          "options": [
+            "nucleus",
+            "cell wall only",
+            "cell membrane",
+            "vacuole"
+          ],
+          "answer": 2,
+          "hint": "A thin barrier.",
+          "explain": "The membrane controls entry and exit."
+        },
+        {
+          "q": "Where in a plant cell does photosynthesis happen?",
+          "options": [
+            "nucleus",
+            "chloroplast",
+            "cytoplasm only",
+            "cell membrane"
+          ],
+          "answer": 1,
+          "hint": "Green structures.",
+          "explain": "Chloroplasts hold chlorophyll."
+        },
+        {
+          "q": "The jelly-like fluid where most cell reactions happen is the…",
+          "options": [
+            "nucleus",
+            "cytoplasm",
+            "cell wall",
+            "vacuole"
+          ],
+          "answer": 1,
+          "hint": "Fills the cell.",
+          "explain": "Reactions happen in the cytoplasm."
+        },
+        {
+          "q": "A group of similar cells working together is a…",
+          "options": [
+            "organ",
+            "system",
+            "organism",
+            "tissue"
+          ],
+          "answer": 3,
+          "hint": "Cell → ?",
+          "explain": "Similar cells form a tissue."
+        },
+        {
+          "q": "The cell wall of a plant cell is made of…",
+          "options": [
+            "starch",
+            "cellulose",
+            "protein",
+            "fat"
+          ],
+          "answer": 1,
+          "hint": "Tough material.",
+          "explain": "Plant cell walls are cellulose."
+        },
+        {
+          "q": "Responding to changes around you is called…",
+          "options": [
+            "sensitivity",
+            "excretion",
+            "nutrition",
+            "growth"
+          ],
+          "answer": 0,
+          "hint": "MRS GREN.",
+          "explain": "Sensitivity is responding to stimuli."
+        },
+        {
+          "q": "The large space filled with cell sap in a plant cell is the…",
+          "options": [
+            "vacuole",
+            "nucleus",
+            "chloroplast",
+            "membrane"
+          ],
+          "answer": 0,
+          "hint": "Keeps the cell firm.",
+          "explain": "The vacuole holds cell sap."
+        },
+        {
+          "q": "Which is an organ?",
+          "options": [
+            "blood cell",
+            "muscle tissue",
+            "heart",
+            "skin cell"
+          ],
+          "answer": 2,
+          "hint": "Made of several tissues.",
+          "explain": "The heart is an organ."
+        },
+        {
+          "q": "An organism made of only one cell is…",
+          "options": [
+            "unicellular",
+            "multicellular",
+            "an organ",
+            "a tissue"
+          ],
+          "answer": 0,
+          "hint": "Uni = one.",
+          "explain": "Amoeba is unicellular."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which life process releases energy from food?",
+          "options": [
+            "excretion",
+            "respiration",
+            "sensitivity",
+            "reproduction"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Respiration releases energy."
+        },
+        {
+          "q": "Which structure gives a plant cell a fixed shape?",
+          "options": [
+            "nucleus",
+            "cytoplasm",
+            "cell wall",
+            "ribosome"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The rigid cell wall supports the cell."
+        },
+        {
+          "q": "Which is found in BOTH plant and animal cells?",
+          "options": [
+            "nucleus",
+            "cell wall",
+            "chloroplast",
+            "large permanent vacuole"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Both have a nucleus."
+        },
+        {
+          "q": "A group of organs working together is an…",
+          "options": [
+            "tissue",
+            "cell",
+            "organ system",
+            "organelle"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Organs form organ systems."
+        },
+        {
+          "q": "Taking in and using food is called…",
+          "options": [
+            "nutrition",
+            "excretion",
+            "movement",
+            "sensitivity"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nutrition is feeding."
+        },
+        {
+          "q": "Amoeba is an example of a…",
+          "options": [
+            "multicellular plant",
+            "tissue",
+            "unicellular organism",
+            "organ"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amoeba is a single cell."
+        },
+        {
+          "q": "The green pigment inside chloroplasts is…",
+          "options": [
+            "chlorophyll",
+            "haemoglobin",
+            "melanin",
+            "cellulose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Chlorophyll traps light."
+        },
+        {
+          "q": "Which list goes from smallest to largest?",
+          "options": [
+            "organ, cell, tissue, system",
+            "cell, tissue, organ, system",
+            "tissue, cell, system, organ",
+            "system, organ, tissue, cell"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cells build up to systems."
         }
       ]
     },
@@ -220,6 +437,224 @@
           "answer": 1,
           "hint": "Arteries carry it away.",
           "explain": "Veins return blood to the heart."
+        },
+        {
+          "q": "Which blood vessels carry blood back to the heart?",
+          "options": [
+            "arteries",
+            "capillaries only",
+            "nerves",
+            "veins"
+          ],
+          "answer": 3,
+          "hint": "Back to the heart.",
+          "explain": "Veins return blood."
+        },
+        {
+          "q": "The windpipe is also called the…",
+          "options": [
+            "oesophagus",
+            "bronchiole",
+            "larynx only",
+            "trachea"
+          ],
+          "answer": 3,
+          "hint": "Air tube.",
+          "explain": "The trachea carries air."
+        },
+        {
+          "q": "Food passes from the mouth to the stomach through the…",
+          "options": [
+            "oesophagus",
+            "trachea",
+            "small intestine",
+            "rectum"
+          ],
+          "answer": 0,
+          "hint": "Food pipe.",
+          "explain": "The oesophagus is the gullet."
+        },
+        {
+          "q": "Which system includes the brain and nerves?",
+          "options": [
+            "nervous system",
+            "skeletal system",
+            "digestive system",
+            "respiratory system"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "The nervous system."
+        },
+        {
+          "q": "Tiny blood vessels where exchange happens are…",
+          "options": [
+            "arteries",
+            "capillaries",
+            "veins",
+            "valves"
+          ],
+          "answer": 1,
+          "hint": "Very thin.",
+          "explain": "Capillaries swap materials with cells."
+        },
+        {
+          "q": "Water is mainly absorbed in the…",
+          "options": [
+            "stomach",
+            "oesophagus",
+            "mouth",
+            "large intestine"
+          ],
+          "answer": 3,
+          "hint": "Near the end.",
+          "explain": "The large intestine absorbs water."
+        },
+        {
+          "q": "Joints where bones meet allow…",
+          "options": [
+            "digestion",
+            "breathing only",
+            "thinking",
+            "movement"
+          ],
+          "answer": 3,
+          "hint": "Skeleton.",
+          "explain": "Joints allow movement."
+        },
+        {
+          "q": "The muscle under the lungs that helps breathing is the…",
+          "options": [
+            "biceps",
+            "heart",
+            "diaphragm",
+            "stomach"
+          ],
+          "answer": 2,
+          "hint": "Breathing muscle.",
+          "explain": "The diaphragm contracts to draw air in."
+        },
+        {
+          "q": "Red blood cells carry…",
+          "options": [
+            "food only",
+            "urine",
+            "saliva",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "Haemoglobin.",
+          "explain": "They carry oxygen."
+        },
+        {
+          "q": "The spinal cord is protected by the…",
+          "options": [
+            "skull",
+            "backbone (vertebrae)",
+            "ribs",
+            "pelvis"
+          ],
+          "answer": 1,
+          "hint": "Bones of the back.",
+          "explain": "Vertebrae surround the spinal cord."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which blood vessel carries blood away from the heart?",
+          "options": [
+            "vein",
+            "capillary",
+            "artery",
+            "nerve"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Arteries carry blood away."
+        },
+        {
+          "q": "The tiny air sacs in the lungs are…",
+          "options": [
+            "villi",
+            "nephrons",
+            "capillaries",
+            "alveoli"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Gas exchange happens in the alveoli."
+        },
+        {
+          "q": "Digestion of starch begins in the…",
+          "options": [
+            "stomach",
+            "large intestine",
+            "liver",
+            "mouth"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Saliva starts starch digestion."
+        },
+        {
+          "q": "Which organ produces bile?",
+          "options": [
+            "pancreas",
+            "stomach",
+            "kidney",
+            "liver"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The liver makes bile."
+        },
+        {
+          "q": "Which bones protect the heart and lungs?",
+          "options": [
+            "skull",
+            "femur",
+            "vertebrae only",
+            "ribs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The rib cage protects them."
+        },
+        {
+          "q": "Which part of the blood fights infection?",
+          "options": [
+            "white blood cells",
+            "red blood cells",
+            "plasma only",
+            "platelets"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "White cells fight germs."
+        },
+        {
+          "q": "Which organ controls the whole body?",
+          "options": [
+            "heart",
+            "liver",
+            "lungs",
+            "brain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The brain controls the body."
+        },
+        {
+          "q": "Finger-like projections in the small intestine that absorb food are…",
+          "options": [
+            "alveoli",
+            "nephrons",
+            "cilia",
+            "villi"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Villi increase the surface for absorption."
         }
       ]
     },
@@ -321,6 +756,224 @@
           "answer": 1,
           "hint": "It spreads through dirty water.",
           "explain": "Clean water and good sanitation prevent cholera."
+        },
+        {
+          "q": "Which food class protects the body from disease?",
+          "options": [
+            "carbohydrates",
+            "fats",
+            "starch",
+            "vitamins"
+          ],
+          "answer": 3,
+          "hint": "Protective food.",
+          "explain": "Vitamins protect."
+        },
+        {
+          "q": "Rickets is caused by a lack of…",
+          "options": [
+            "vitamin D",
+            "vitamin C",
+            "protein",
+            "iodine"
+          ],
+          "answer": 0,
+          "hint": "Bones.",
+          "explain": "Too little vitamin D causes rickets."
+        },
+        {
+          "q": "Scurvy is caused by a lack of…",
+          "options": [
+            "vitamin C",
+            "vitamin A",
+            "iron",
+            "protein"
+          ],
+          "answer": 0,
+          "hint": "Bleeding gums.",
+          "explain": "Vitamin C deficiency."
+        },
+        {
+          "q": "Goitre is linked to a lack of…",
+          "options": [
+            "iron",
+            "calcium",
+            "iodine",
+            "vitamin A"
+          ],
+          "answer": 2,
+          "hint": "Thyroid.",
+          "explain": "Iodine deficiency causes goitre."
+        },
+        {
+          "q": "Which food is rich in fat?",
+          "options": [
+            "rice",
+            "beans",
+            "groundnut oil",
+            "oranges"
+          ],
+          "answer": 2,
+          "hint": "Oils.",
+          "explain": "Oils are fats."
+        },
+        {
+          "q": "Anaemia is often caused by a lack of…",
+          "options": [
+            "iodine",
+            "iron",
+            "vitamin C only",
+            "fat"
+          ],
+          "answer": 1,
+          "hint": "Blood.",
+          "explain": "Iron is needed for haemoglobin."
+        },
+        {
+          "q": "Roughage (fibre) helps…",
+          "options": [
+            "build muscle",
+            "make blood",
+            "food move through the gut",
+            "give energy quickly"
+          ],
+          "answer": 2,
+          "hint": "Digestion.",
+          "explain": "Fibre prevents constipation."
+        },
+        {
+          "q": "Night blindness is linked to lack of…",
+          "options": [
+            "vitamin A",
+            "vitamin D",
+            "vitamin C",
+            "calcium"
+          ],
+          "answer": 0,
+          "hint": "Eyes.",
+          "explain": "Vitamin A helps vision."
+        },
+        {
+          "q": "Which is a personal hygiene habit?",
+          "options": [
+            "bathing daily",
+            "sharing toothbrushes",
+            "eating with dirty hands",
+            "wearing dirty clothes"
+          ],
+          "answer": 0,
+          "hint": "Cleanliness.",
+          "explain": "Daily baths keep us clean."
+        },
+        {
+          "q": "Typhoid is spread mainly through…",
+          "options": [
+            "mosquito bites",
+            "the air only",
+            "contaminated food and water",
+            "handshakes only"
+          ],
+          "answer": 2,
+          "hint": "Water-borne.",
+          "explain": "Dirty food and water spread typhoid."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which food is rich in carbohydrate?",
+          "options": [
+            "yam",
+            "fish",
+            "egg",
+            "beans"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yam is mainly starch."
+        },
+        {
+          "q": "Lack of vitamin D can cause…",
+          "options": [
+            "rickets",
+            "scurvy",
+            "goitre",
+            "night blindness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vitamin D builds bones."
+        },
+        {
+          "q": "Which mineral is needed for strong bones and teeth?",
+          "options": [
+            "iodine",
+            "sodium",
+            "iron",
+            "calcium"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Calcium builds bones."
+        },
+        {
+          "q": "Using treated mosquito nets helps prevent…",
+          "options": [
+            "cholera",
+            "malaria",
+            "typhoid",
+            "tuberculosis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nets stop mosquito bites."
+        },
+        {
+          "q": "Which deficiency disease causes swollen bellies in children?",
+          "options": [
+            "scurvy",
+            "rickets",
+            "goitre",
+            "kwashiorkor"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Kwashiorkor comes from too little protein."
+        },
+        {
+          "q": "Which food group should be eaten in the largest amount for energy?",
+          "options": [
+            "vitamins",
+            "minerals",
+            "carbohydrates",
+            "salts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Energy comes mainly from carbohydrates."
+        },
+        {
+          "q": "Washing hands with soap helps prevent…",
+          "options": [
+            "strong bones",
+            "the spread of germs",
+            "tooth growth",
+            "hair loss"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Soap removes germs."
+        },
+        {
+          "q": "A diet with the right amounts of all food classes is…",
+          "options": [
+            "a balanced diet",
+            "a deficiency",
+            "a fast",
+            "junk food"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A balanced diet has all food classes."
         }
       ]
     },
@@ -421,6 +1074,224 @@
           "answer": 2,
           "hint": "Celsius scale.",
           "explain": "Pure water boils at 100 °C at sea level."
+        },
+        {
+          "q": "Anything that has mass and takes up space is…",
+          "options": [
+            "matter",
+            "energy",
+            "force",
+            "light"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "That is matter."
+        },
+        {
+          "q": "Changing from liquid to gas at the surface is…",
+          "options": [
+            "evaporation",
+            "condensation",
+            "freezing",
+            "melting"
+          ],
+          "answer": 0,
+          "hint": "Drying clothes.",
+          "explain": "Evaporation."
+        },
+        {
+          "q": "Solid changing directly to gas is…",
+          "options": [
+            "sublimation",
+            "melting",
+            "boiling",
+            "freezing"
+          ],
+          "answer": 0,
+          "hint": "Skips liquid.",
+          "explain": "Sublimation, e.g. camphor."
+        },
+        {
+          "q": "Which state of matter has particles far apart and moving fast?",
+          "options": [
+            "solid",
+            "liquid",
+            "all equally",
+            "gas"
+          ],
+          "answer": 3,
+          "hint": "Spreads out.",
+          "explain": "Gas particles are far apart."
+        },
+        {
+          "q": "Salt can be recovered from salt water by…",
+          "options": [
+            "filtration",
+            "magnetism",
+            "sieving",
+            "evaporation"
+          ],
+          "answer": 3,
+          "hint": "Dissolved solid.",
+          "explain": "Evaporate the water."
+        },
+        {
+          "q": "Melting point of pure ice is…",
+          "options": [
+            "100 °C",
+            "37 °C",
+            "−10 °C",
+            "0 °C"
+          ],
+          "answer": 3,
+          "hint": "Freezing point of water.",
+          "explain": "Ice melts at 0 °C."
+        },
+        {
+          "q": "Cooking an egg is a…",
+          "options": [
+            "physical change",
+            "chemical change",
+            "change of state",
+            "reversible change"
+          ],
+          "answer": 1,
+          "hint": "New substance.",
+          "explain": "It can’t be reversed."
+        },
+        {
+          "q": "A mixture of salt and water is a…",
+          "options": [
+            "solution",
+            "compound",
+            "element",
+            "suspension"
+          ],
+          "answer": 0,
+          "hint": "Dissolved.",
+          "explain": "Salt dissolves to form a solution."
+        },
+        {
+          "q": "Liquids have a fixed…",
+          "options": [
+            "shape and volume",
+            "volume but no fixed shape",
+            "shape but no volume",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Flow but keep volume.",
+          "explain": "Liquids keep volume."
+        },
+        {
+          "q": "Ice floating on water shows ice is…",
+          "options": [
+            "heavier than water",
+            "a gas",
+            "less dense than water",
+            "not matter"
+          ],
+          "answer": 2,
+          "hint": "Density.",
+          "explain": "Less dense things float."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which state of matter takes the shape of its container but keeps its volume?",
+          "options": [
+            "solid",
+            "gas",
+            "liquid",
+            "plasma only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Liquids flow but keep their volume."
+        },
+        {
+          "q": "Steam changing back to water is…",
+          "options": [
+            "condensation",
+            "evaporation",
+            "melting",
+            "sublimation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Gas to liquid is condensation."
+        },
+        {
+          "q": "Which method separates chalk from water?",
+          "options": [
+            "evaporation",
+            "magnetism",
+            "filtration",
+            "distillation only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Insoluble chalk stays in the filter."
+        },
+        {
+          "q": "Burning paper is a…",
+          "options": [
+            "physical change",
+            "change of state",
+            "reversible change",
+            "chemical change"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "New substances form when paper burns."
+        },
+        {
+          "q": "Water freezes at…",
+          "options": [
+            "100 °C",
+            "50 °C",
+            "0 °C",
+            "−100 °C"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pure water freezes at 0 °C."
+        },
+        {
+          "q": "Camphor (naphthalene) balls getting smaller over time show…",
+          "options": [
+            "sublimation",
+            "melting",
+            "condensation",
+            "freezing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They turn straight to gas."
+        },
+        {
+          "q": "Which is a physical change?",
+          "options": [
+            "melting butter",
+            "rusting iron",
+            "burning wood",
+            "cooking rice"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Melting makes no new substance."
+        },
+        {
+          "q": "Sugar dissolved in water forms a…",
+          "options": [
+            "suspension",
+            "element",
+            "compound",
+            "solution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dissolved sugar makes a solution."
         }
       ]
     },
@@ -524,6 +1395,224 @@
           "answer": 1,
           "hint": "Current needs a complete path.",
           "explain": "Opening the switch makes a gap, so no current flows."
+        },
+        {
+          "q": "A moving car has…",
+          "options": [
+            "potential energy only",
+            "no energy",
+            "nuclear energy",
+            "kinetic energy"
+          ],
+          "answer": 3,
+          "hint": "Movement.",
+          "explain": "Moving objects have kinetic energy."
+        },
+        {
+          "q": "A torch changes chemical energy in the battery into…",
+          "options": [
+            "sound energy only",
+            "nuclear energy",
+            "light energy",
+            "wind energy"
+          ],
+          "answer": 2,
+          "hint": "Output.",
+          "explain": "Light (and some heat)."
+        },
+        {
+          "q": "The force that pulls objects towards Earth is…",
+          "options": [
+            "friction",
+            "magnetism",
+            "tension",
+            "gravity"
+          ],
+          "answer": 3,
+          "hint": "Falling.",
+          "explain": "Gravity pulls things down."
+        },
+        {
+          "q": "Which instrument measures force?",
+          "options": [
+            "spring balance (newton meter)",
+            "thermometer",
+            "ruler",
+            "barometer"
+          ],
+          "answer": 0,
+          "hint": "Unit: newton.",
+          "explain": "A spring balance measures force."
+        },
+        {
+          "q": "Friction can be reduced by…",
+          "options": [
+            "adding sand",
+            "oiling moving parts",
+            "making surfaces rough",
+            "pressing harder"
+          ],
+          "answer": 1,
+          "hint": "Lubrication.",
+          "explain": "Oil reduces friction."
+        },
+        {
+          "q": "A solar panel changes light energy into…",
+          "options": [
+            "electrical energy",
+            "sound energy",
+            "chemical energy only",
+            "nuclear energy"
+          ],
+          "answer": 0,
+          "hint": "Output.",
+          "explain": "Light → electricity."
+        },
+        {
+          "q": "Which is a renewable energy source?",
+          "options": [
+            "wind",
+            "coal",
+            "petrol",
+            "natural gas"
+          ],
+          "answer": 0,
+          "hint": "Won’t run out.",
+          "explain": "Wind is renewable."
+        },
+        {
+          "q": "Water stored behind a dam has…",
+          "options": [
+            "kinetic energy only",
+            "potential energy",
+            "sound energy",
+            "no energy"
+          ],
+          "answer": 1,
+          "hint": "Height.",
+          "explain": "Stored water has potential energy."
+        },
+        {
+          "q": "A material that lets electricity flow easily is a…",
+          "options": [
+            "conductor",
+            "insulator",
+            "resistor only",
+            "magnet"
+          ],
+          "answer": 0,
+          "hint": "Copper.",
+          "explain": "Conductors carry current."
+        },
+        {
+          "q": "A pulley helps us…",
+          "options": [
+            "lift loads more easily",
+            "cut wood",
+            "measure heat",
+            "make light"
+          ],
+          "answer": 0,
+          "hint": "Simple machine.",
+          "explain": "Pulleys make lifting easier."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A stretched catapult stores…",
+          "options": [
+            "kinetic energy only",
+            "elastic potential energy",
+            "sound energy",
+            "nuclear energy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Stretched objects store elastic energy."
+        },
+        {
+          "q": "Which force acts against motion between surfaces?",
+          "options": [
+            "gravity",
+            "friction",
+            "magnetism",
+            "upthrust"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Friction opposes motion."
+        },
+        {
+          "q": "A loudspeaker changes electrical energy into…",
+          "options": [
+            "sound energy",
+            "chemical energy",
+            "light energy only",
+            "nuclear energy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Speakers make sound."
+        },
+        {
+          "q": "Which is a non-renewable energy source?",
+          "options": [
+            "sunlight",
+            "coal",
+            "wind",
+            "flowing water"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Coal will run out."
+        },
+        {
+          "q": "Which material is an electrical insulator?",
+          "options": [
+            "copper",
+            "aluminium",
+            "rubber",
+            "iron"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rubber does not conduct."
+        },
+        {
+          "q": "A wheelbarrow is an example of a…",
+          "options": [
+            "lever",
+            "pulley",
+            "inclined plane",
+            "screw"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It pivots on its wheel."
+        },
+        {
+          "q": "The energy in a stretched bowstring is mostly…",
+          "options": [
+            "sound energy",
+            "light energy",
+            "heat energy",
+            "elastic potential energy"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stretching stores elastic energy."
+        },
+        {
+          "q": "A complete path for electric current is a…",
+          "options": [
+            "circuit",
+            "switch",
+            "fuse",
+            "socket"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Current needs a complete circuit."
         }
       ]
     },
@@ -626,6 +1715,224 @@
           "answer": 2,
           "hint": "That is one year.",
           "explain": "One orbit takes about 365¼ days."
+        },
+        {
+          "q": "The Earth spins on its…",
+          "options": [
+            "orbit",
+            "moon",
+            "equator only",
+            "axis"
+          ],
+          "answer": 3,
+          "hint": "Imaginary line.",
+          "explain": "The Earth rotates on its axis."
+        },
+        {
+          "q": "The Moon takes about how long to orbit the Earth?",
+          "options": [
+            "a day",
+            "a year",
+            "a week",
+            "about a month"
+          ],
+          "answer": 3,
+          "hint": "Lunar cycle.",
+          "explain": "About 27–29 days."
+        },
+        {
+          "q": "The largest planet in the solar system is…",
+          "options": [
+            "Jupiter",
+            "Saturn",
+            "Earth",
+            "Neptune"
+          ],
+          "answer": 0,
+          "hint": "Gas giant.",
+          "explain": "Jupiter is largest."
+        },
+        {
+          "q": "Rocks formed from cooled magma are…",
+          "options": [
+            "sedimentary rocks",
+            "igneous rocks",
+            "metamorphic rocks",
+            "fossils"
+          ],
+          "answer": 1,
+          "hint": "Fire rocks.",
+          "explain": "Igneous rocks come from magma."
+        },
+        {
+          "q": "Rocks formed from layers of sediment are…",
+          "options": [
+            "igneous rocks",
+            "sedimentary rocks",
+            "metamorphic rocks",
+            "magma"
+          ],
+          "answer": 1,
+          "hint": "Layers.",
+          "explain": "Sedimentary rocks form in layers."
+        },
+        {
+          "q": "Nigeria’s rainy season is mainly caused by…",
+          "options": [
+            "the harmattan",
+            "the Sahara Desert",
+            "the Moon",
+            "moist south-west winds from the Atlantic"
+          ],
+          "answer": 3,
+          "hint": "Monsoon.",
+          "explain": "South-west winds bring rain."
+        },
+        {
+          "q": "A solar eclipse happens when…",
+          "options": [
+            "the Earth blocks the Moon",
+            "the Sun blocks the Earth",
+            "the Moon blocks the Sun",
+            "Mars passes the Sun"
+          ],
+          "answer": 2,
+          "hint": "Moon in front of Sun.",
+          "explain": "The Moon passes between Sun and Earth."
+        },
+        {
+          "q": "The layer of air around the Earth is the…",
+          "options": [
+            "crust",
+            "core",
+            "mantle",
+            "atmosphere"
+          ],
+          "answer": 3,
+          "hint": "Air blanket.",
+          "explain": "The atmosphere."
+        },
+        {
+          "q": "The hot centre of the Earth is the…",
+          "options": [
+            "crust",
+            "mantle",
+            "atmosphere",
+            "core"
+          ],
+          "answer": 3,
+          "hint": "Inner layer.",
+          "explain": "The core is the centre."
+        },
+        {
+          "q": "Clay soil drains water…",
+          "options": [
+            "very quickly",
+            "slowly",
+            "not at all",
+            "upwards"
+          ],
+          "answer": 1,
+          "hint": "Tiny particles.",
+          "explain": "Clay drains slowly."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Earth’s spinning on its axis causes…",
+          "options": [
+            "the seasons only",
+            "eclipses",
+            "day and night",
+            "tides only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rotation gives day and night."
+        },
+        {
+          "q": "Which planet is known as the Red Planet?",
+          "options": [
+            "Venus",
+            "Jupiter",
+            "Mercury",
+            "Mars"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mars looks red."
+        },
+        {
+          "q": "Marble formed from limestone by heat and pressure is a…",
+          "options": [
+            "igneous rock",
+            "sedimentary rock",
+            "metamorphic rock",
+            "soil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Heat and pressure make metamorphic rock."
+        },
+        {
+          "q": "Which planet has the most famous rings?",
+          "options": [
+            "Saturn",
+            "Mars",
+            "Earth",
+            "Mercury"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Saturn’s rings are the best known."
+        },
+        {
+          "q": "The outermost solid layer of the Earth is the…",
+          "options": [
+            "crust",
+            "core",
+            "mantle",
+            "atmosphere"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "We live on the crust."
+        },
+        {
+          "q": "The harmattan blows from the…",
+          "options": [
+            "south-west (Atlantic)",
+            "north-east (Sahara)",
+            "east (Indian Ocean)",
+            "south (Antarctica)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Harmattan comes from the Sahara."
+        },
+        {
+          "q": "Sandy soil is poor for most crops because it…",
+          "options": [
+            "holds too much water",
+            "is sticky",
+            "has too much humus",
+            "drains too fast and holds few nutrients"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Water and nutrients drain away."
+        },
+        {
+          "q": "How many planets are in the solar system?",
+          "options": [
+            "9",
+            "8",
+            "7",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "There are eight planets."
         }
       ]
     },
@@ -727,6 +2034,224 @@
           "answer": 1,
           "hint": "Use something again.",
           "explain": "Using the jar again for another job is reusing."
+        },
+        {
+          "q": "An animal that eats only plants is a…",
+          "options": [
+            "carnivore",
+            "herbivore",
+            "omnivore",
+            "producer"
+          ],
+          "answer": 1,
+          "hint": "Plant eater.",
+          "explain": "Herbivores eat plants."
+        },
+        {
+          "q": "All the living and non-living things in an area form an…",
+          "options": [
+            "organ",
+            "cell",
+            "ecosystem",
+            "habitat only"
+          ],
+          "answer": 2,
+          "hint": "System.",
+          "explain": "That is an ecosystem."
+        },
+        {
+          "q": "The arrows in a food chain show the flow of…",
+          "options": [
+            "energy",
+            "water",
+            "air",
+            "soil"
+          ],
+          "answer": 0,
+          "hint": "Who eats whom.",
+          "explain": "Energy flows along the chain."
+        },
+        {
+          "q": "Burning bush can lead to…",
+          "options": [
+            "more forests",
+            "loss of soil nutrients and wildlife",
+            "better soil always",
+            "more rain"
+          ],
+          "answer": 1,
+          "hint": "Damage.",
+          "explain": "Burning destroys habitats."
+        },
+        {
+          "q": "Planting trees on bare land is…",
+          "options": [
+            "deforestation",
+            "afforestation",
+            "erosion",
+            "pollution"
+          ],
+          "answer": 1,
+          "hint": "Adds forest.",
+          "explain": "Afforestation."
+        },
+        {
+          "q": "Smoke from vehicles causes…",
+          "options": [
+            "water pollution only",
+            "noise pollution only",
+            "air pollution",
+            "soil formation"
+          ],
+          "answer": 2,
+          "hint": "Fumes.",
+          "explain": "Exhaust pollutes air."
+        },
+        {
+          "q": "Turning waste paper into new paper is…",
+          "options": [
+            "reusing",
+            "reducing",
+            "recycling",
+            "burning"
+          ],
+          "answer": 2,
+          "hint": "New products.",
+          "explain": "Recycling."
+        },
+        {
+          "q": "Gully erosion is common in…",
+          "options": [
+            "the Sahara",
+            "the Atlantic Ocean",
+            "Lake Chad water",
+            "south-east Nigeria (e.g. Anambra)"
+          ],
+          "answer": 3,
+          "hint": "Deep channels.",
+          "explain": "Anambra has severe gullies."
+        },
+        {
+          "q": "The top consumer in a food chain is often a…",
+          "options": [
+            "carnivore",
+            "producer",
+            "plant",
+            "decomposer"
+          ],
+          "answer": 0,
+          "hint": "End of chain.",
+          "explain": "Top predators are carnivores."
+        },
+        {
+          "q": "Protecting wildlife in game reserves is…",
+          "options": [
+            "pollution",
+            "conservation",
+            "erosion",
+            "hunting"
+          ],
+          "answer": 1,
+          "hint": "Saving nature.",
+          "explain": "Conservation protects wildlife."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Every food chain starts with a…",
+          "options": [
+            "producer",
+            "carnivore",
+            "decomposer",
+            "top predator"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Producers make their own food."
+        },
+        {
+          "q": "Fungi and bacteria that break down dead matter are…",
+          "options": [
+            "producers",
+            "herbivores",
+            "predators",
+            "decomposers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Decomposers recycle nutrients."
+        },
+        {
+          "q": "Which helps reduce soil erosion?",
+          "options": [
+            "bush burning",
+            "overgrazing",
+            "removing all trees",
+            "planting cover crops"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Roots hold the soil."
+        },
+        {
+          "q": "Dumping waste in rivers causes…",
+          "options": [
+            "water pollution",
+            "air pollution",
+            "noise pollution",
+            "afforestation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Waste pollutes water."
+        },
+        {
+          "q": "Using a plastic bottle again to store water is…",
+          "options": [
+            "recycling",
+            "reducing",
+            "burning",
+            "reusing"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Using again is reusing."
+        },
+        {
+          "q": "In grass → grasshopper → frog → snake, the frog is a…",
+          "options": [
+            "producer",
+            "secondary consumer",
+            "primary consumer",
+            "decomposer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The frog eats the grasshopper."
+        },
+        {
+          "q": "Cutting down forests without replanting is…",
+          "options": [
+            "afforestation",
+            "conservation",
+            "recycling",
+            "deforestation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Deforestation removes forests."
+        },
+        {
+          "q": "Yankari is a well-known Nigerian…",
+          "options": [
+            "game reserve",
+            "river",
+            "mountain",
+            "market"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yankari protects wildlife."
         }
       ]
     },
@@ -825,6 +2350,224 @@
           "answer": 3,
           "hint": "Breathes air, milk.",
           "explain": "Mammal."
+        },
+        {
+          "q": "Animals without a backbone are…",
+          "options": [
+            "vertebrates",
+            "invertebrates",
+            "mammals",
+            "reptiles"
+          ],
+          "answer": 1,
+          "hint": "No spine.",
+          "explain": "Invertebrates."
+        },
+        {
+          "q": "Which is a mammal?",
+          "options": [
+            "lizard",
+            "frog",
+            "tilapia",
+            "goat"
+          ],
+          "answer": 3,
+          "hint": "Fur and milk.",
+          "explain": "Goats are mammals."
+        },
+        {
+          "q": "Which is a reptile?",
+          "options": [
+            "frog",
+            "bat",
+            "hen",
+            "lizard"
+          ],
+          "answer": 3,
+          "hint": "Dry, scaly skin.",
+          "explain": "Lizards are reptiles."
+        },
+        {
+          "q": "Animals that feed their young on milk are…",
+          "options": [
+            "mammals",
+            "birds",
+            "reptiles",
+            "fish"
+          ],
+          "answer": 0,
+          "hint": "Milk.",
+          "explain": "Mammals produce milk."
+        },
+        {
+          "q": "Spiders have how many legs?",
+          "options": [
+            "8",
+            "6",
+            "10",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Arachnids.",
+          "explain": "Spiders have 8 legs."
+        },
+        {
+          "q": "Which kingdom do bacteria belong to?",
+          "options": [
+            "Plantae",
+            "Animalia",
+            "Fungi",
+            "Monera (prokaryotes)"
+          ],
+          "answer": 3,
+          "hint": "No nucleus.",
+          "explain": "Bacteria are in Monera."
+        },
+        {
+          "q": "Plants that make seeds inside fruits are…",
+          "options": [
+            "flowering plants",
+            "mosses",
+            "ferns",
+            "algae"
+          ],
+          "answer": 0,
+          "hint": "Angiosperms.",
+          "explain": "Flowering plants make fruits."
+        },
+        {
+          "q": "Which is a bird?",
+          "options": [
+            "bat",
+            "butterfly",
+            "lizard",
+            "eagle"
+          ],
+          "answer": 3,
+          "hint": "Feathers.",
+          "explain": "Eagles are birds."
+        },
+        {
+          "q": "A key used to identify organisms uses…",
+          "options": [
+            "colours only",
+            "yes/no questions about features",
+            "prices",
+            "random guesses"
+          ],
+          "answer": 1,
+          "hint": "Dichotomous.",
+          "explain": "Keys use paired choices."
+        },
+        {
+          "q": "Which animal has feathers and lays eggs with hard shells?",
+          "options": [
+            "frog",
+            "snake",
+            "goat",
+            "duck"
+          ],
+          "answer": 3,
+          "hint": "Bird.",
+          "explain": "Ducks are birds."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which group are all vertebrates?",
+          "options": [
+            "insects and spiders",
+            "snails and worms",
+            "crabs and jellyfish",
+            "fish, birds and mammals"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fish, birds and mammals have backbones."
+        },
+        {
+          "q": "Bread mould is a type of…",
+          "options": [
+            "plant",
+            "fungus",
+            "animal",
+            "bacterium"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moulds are fungi."
+        },
+        {
+          "q": "Which animal has moist skin and lays eggs in water?",
+          "options": [
+            "lizard",
+            "crocodile",
+            "snake",
+            "toad"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Toads are amphibians."
+        },
+        {
+          "q": "An insect’s body has how many main parts?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Head, thorax and abdomen."
+        },
+        {
+          "q": "Which animal is a fish?",
+          "options": [
+            "dolphin",
+            "whale",
+            "seal",
+            "shark"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sharks breathe with gills; dolphins and whales are mammals."
+        },
+        {
+          "q": "A bat is a…",
+          "options": [
+            "bird",
+            "insect",
+            "mammal",
+            "reptile"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bats have fur and feed young on milk."
+        },
+        {
+          "q": "Which is an invertebrate?",
+          "options": [
+            "snail",
+            "dog",
+            "frog",
+            "hen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Snails have no backbone."
+        },
+        {
+          "q": "How many kingdoms are in the five-kingdom system?",
+          "options": [
+            "5",
+            "3",
+            "7",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Monera, Protista, Fungi, Plantae, Animalia."
         }
       ]
     },
@@ -923,6 +2666,224 @@
           "answer": 2,
           "hint": "Fly away.",
           "explain": "Wind."
+        },
+        {
+          "q": "The female part of a flower that receives pollen is the…",
+          "options": [
+            "anther",
+            "filament",
+            "petal",
+            "stigma"
+          ],
+          "answer": 3,
+          "hint": "Top of the carpel.",
+          "explain": "Pollen lands on the stigma."
+        },
+        {
+          "q": "Pollen carried by insects is…",
+          "options": [
+            "wind pollination",
+            "water dispersal",
+            "insect pollination",
+            "self-dispersal"
+          ],
+          "answer": 2,
+          "hint": "Bees.",
+          "explain": "Insects carry pollen."
+        },
+        {
+          "q": "After fertilisation, the ovary becomes the…",
+          "options": [
+            "seed",
+            "flower",
+            "leaf",
+            "fruit"
+          ],
+          "answer": 3,
+          "hint": "Develops.",
+          "explain": "The ovary becomes the fruit."
+        },
+        {
+          "q": "Producing young from one parent without gametes is…",
+          "options": [
+            "asexual reproduction",
+            "sexual reproduction",
+            "pollination",
+            "fertilisation"
+          ],
+          "answer": 0,
+          "hint": "One parent.",
+          "explain": "Asexual reproduction."
+        },
+        {
+          "q": "Cassava is propagated by…",
+          "options": [
+            "stem cuttings",
+            "seeds only",
+            "spores",
+            "tubers only"
+          ],
+          "answer": 0,
+          "hint": "Vegetative.",
+          "explain": "Cassava stems are planted."
+        },
+        {
+          "q": "Seeds of the balsam plant are dispersed by…",
+          "options": [
+            "explosion (self-dispersal)",
+            "wind",
+            "water",
+            "animals"
+          ],
+          "answer": 0,
+          "hint": "Pods burst.",
+          "explain": "Pods burst open."
+        },
+        {
+          "q": "Coconut fruits are dispersed by…",
+          "options": [
+            "water",
+            "wind",
+            "explosion",
+            "insects only"
+          ],
+          "answer": 0,
+          "hint": "Float.",
+          "explain": "Coconuts float."
+        },
+        {
+          "q": "The stage of a frog between egg and adult is the…",
+          "options": [
+            "pupa",
+            "tadpole",
+            "larva only",
+            "nymph"
+          ],
+          "answer": 1,
+          "hint": "Frog life cycle.",
+          "explain": "Tadpoles become frogs."
+        },
+        {
+          "q": "Joining of male and female gametes is…",
+          "options": [
+            "pollination",
+            "fertilisation",
+            "germination",
+            "dispersal"
+          ],
+          "answer": 1,
+          "hint": "Union.",
+          "explain": "Fertilisation."
+        },
+        {
+          "q": "A seed starting to grow is…",
+          "options": [
+            "pollination",
+            "fertilisation",
+            "dispersal",
+            "germination"
+          ],
+          "answer": 3,
+          "hint": "Sprouting.",
+          "explain": "Germination."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The male part of a flower is the…",
+          "options": [
+            "carpel",
+            "sepal",
+            "stigma",
+            "stamen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The stamen (anther + filament) is male."
+        },
+        {
+          "q": "Moving pollen from the anther to the stigma is…",
+          "options": [
+            "fertilisation",
+            "germination",
+            "dispersal",
+            "pollination"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pollination moves pollen."
+        },
+        {
+          "q": "Yam is planted using…",
+          "options": [
+            "tubers (setts)",
+            "seeds",
+            "spores",
+            "leaves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yam setts grow new plants."
+        },
+        {
+          "q": "The butterfly stage between larva and adult is the…",
+          "options": [
+            "egg",
+            "nymph",
+            "tadpole",
+            "pupa"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Caterpillars become pupae, then butterflies."
+        },
+        {
+          "q": "Seeds with wings or hairs are dispersed by…",
+          "options": [
+            "wind",
+            "water",
+            "explosion",
+            "digging"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light seeds blow in the wind."
+        },
+        {
+          "q": "Fruits with hooks that stick to fur are dispersed by…",
+          "options": [
+            "wind",
+            "water",
+            "explosion",
+            "animals"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hooks catch on animals."
+        },
+        {
+          "q": "Complete change in body form during growth is…",
+          "options": [
+            "pollination",
+            "germination",
+            "metamorphosis",
+            "fertilisation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Metamorphosis changes the body form."
+        },
+        {
+          "q": "After fertilisation, the ovule becomes the…",
+          "options": [
+            "fruit",
+            "petal",
+            "stem",
+            "seed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ovules become seeds."
         }
       ]
     },
@@ -1021,6 +2982,224 @@
           "answer": 2,
           "hint": "N in NPK.",
           "explain": "Nitrogen."
+        },
+        {
+          "q": "Photosynthesis takes place mainly in the…",
+          "options": [
+            "leaves",
+            "roots",
+            "flowers",
+            "seeds"
+          ],
+          "answer": 0,
+          "hint": "Green parts.",
+          "explain": "Leaves are the food factories."
+        },
+        {
+          "q": "The raw materials of photosynthesis are…",
+          "options": [
+            "carbon dioxide and water",
+            "oxygen and glucose",
+            "starch and oxygen",
+            "nitrogen and salt"
+          ],
+          "answer": 0,
+          "hint": "Inputs.",
+          "explain": "CO₂ + water."
+        },
+        {
+          "q": "The energy for photosynthesis comes from…",
+          "options": [
+            "sunlight",
+            "soil",
+            "water",
+            "the moon"
+          ],
+          "answer": 0,
+          "hint": "Light.",
+          "explain": "Sunlight."
+        },
+        {
+          "q": "Glucose made in leaves is stored as…",
+          "options": [
+            "protein only",
+            "fat only",
+            "starch",
+            "salt"
+          ],
+          "answer": 2,
+          "hint": "Storage.",
+          "explain": "Glucose is stored as starch."
+        },
+        {
+          "q": "Before testing a leaf for starch, it is boiled in…",
+          "options": [
+            "oil",
+            "salt water",
+            "vinegar",
+            "alcohol (to remove chlorophyll)"
+          ],
+          "answer": 3,
+          "hint": "Decolourise.",
+          "explain": "Alcohol removes the green colour."
+        },
+        {
+          "q": "Plants take in water through their…",
+          "options": [
+            "stomata",
+            "flowers",
+            "fruits",
+            "roots"
+          ],
+          "answer": 3,
+          "hint": "Below ground.",
+          "explain": "Roots absorb water."
+        },
+        {
+          "q": "A plant kept in the dark for two days will have leaves with…",
+          "options": [
+            "more starch",
+            "more chlorophyll",
+            "flowers",
+            "no starch"
+          ],
+          "answer": 3,
+          "hint": "No light.",
+          "explain": "No photosynthesis, so no starch."
+        },
+        {
+          "q": "Which mineral is needed for healthy roots?",
+          "options": [
+            "phosphorus",
+            "iron only",
+            "iodine",
+            "sodium"
+          ],
+          "answer": 0,
+          "hint": "NPK.",
+          "explain": "Phosphorus helps roots."
+        },
+        {
+          "q": "Plants are called autotrophs because they…",
+          "options": [
+            "eat other animals",
+            "make their own food",
+            "eat dead matter",
+            "live in water"
+          ],
+          "answer": 1,
+          "hint": "Self-feeding.",
+          "explain": "Autotrophs make food."
+        },
+        {
+          "q": "A fertiliser labelled NPK contains nitrogen, phosphorus and…",
+          "options": [
+            "sodium",
+            "iron",
+            "potassium",
+            "calcium"
+          ],
+          "answer": 2,
+          "hint": "K.",
+          "explain": "K is potassium."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The green pigment that traps light is…",
+          "options": [
+            "chlorophyll",
+            "starch",
+            "cellulose",
+            "haemoglobin"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Chlorophyll absorbs light."
+        },
+        {
+          "q": "Which gas is given out during photosynthesis?",
+          "options": [
+            "carbon dioxide",
+            "nitrogen",
+            "hydrogen",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Photosynthesis releases oxygen."
+        },
+        {
+          "q": "Tiny pores on leaves that let gases in and out are…",
+          "options": [
+            "roots",
+            "veins",
+            "stomata",
+            "petals"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stomata allow gas exchange."
+        },
+        {
+          "q": "Iodine solution turns ___ when starch is present.",
+          "options": [
+            "red",
+            "yellow",
+            "white",
+            "blue-black"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Starch turns iodine blue-black."
+        },
+        {
+          "q": "Yellowing leaves often show a lack of…",
+          "options": [
+            "nitrogen",
+            "water vapour",
+            "oxygen",
+            "carbon"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nitrogen is needed for chlorophyll and leaf growth."
+        },
+        {
+          "q": "The sugar made in photosynthesis is…",
+          "options": [
+            "salt",
+            "protein",
+            "glucose",
+            "fat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Glucose is the product."
+        },
+        {
+          "q": "Which word equation shows photosynthesis?",
+          "options": [
+            "carbon dioxide + water → glucose + oxygen",
+            "glucose + oxygen → carbon dioxide + water",
+            "oxygen + water → glucose",
+            "starch → glucose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light energy turns CO₂ and water into glucose and oxygen."
+        },
+        {
+          "q": "Organisms that cannot make their own food are…",
+          "options": [
+            "autotrophs",
+            "heterotrophs",
+            "producers",
+            "plants"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heterotrophs must eat other organisms."
         }
       ]
     },
@@ -1119,6 +3298,224 @@
           "answer": 2,
           "hint": "Safe help.",
           "explain": "Trusted adult."
+        },
+        {
+          "q": "The period from birth to about 2 years is…",
+          "options": [
+            "adolescence",
+            "adulthood",
+            "infancy",
+            "old age"
+          ],
+          "answer": 2,
+          "hint": "Babies.",
+          "explain": "Infancy."
+        },
+        {
+          "q": "Growth of hair under the arms is a sign of…",
+          "options": [
+            "puberty",
+            "old age",
+            "infancy",
+            "illness"
+          ],
+          "answer": 0,
+          "hint": "Body changes.",
+          "explain": "Puberty."
+        },
+        {
+          "q": "In girls, puberty includes…",
+          "options": [
+            "deepening voice",
+            "beard growth",
+            "shrinking height",
+            "growth of breasts and start of menstruation"
+          ],
+          "answer": 3,
+          "hint": "Female changes.",
+          "explain": "Breast growth and periods."
+        },
+        {
+          "q": "The hormone mainly responsible for male puberty changes is…",
+          "options": [
+            "oestrogen",
+            "insulin",
+            "adrenaline",
+            "testosterone"
+          ],
+          "answer": 3,
+          "hint": "Male hormone.",
+          "explain": "Testosterone."
+        },
+        {
+          "q": "The hormone mainly responsible for female puberty changes is…",
+          "options": [
+            "testosterone",
+            "insulin",
+            "oestrogen",
+            "thyroxine"
+          ],
+          "answer": 2,
+          "hint": "Female hormone.",
+          "explain": "Oestrogen."
+        },
+        {
+          "q": "Pimples during puberty are mainly caused by…",
+          "options": [
+            "eating fruit",
+            "more oil from skin glands",
+            "drinking water",
+            "exercise"
+          ],
+          "answer": 1,
+          "hint": "Hormones.",
+          "explain": "Extra oil blocks pores."
+        },
+        {
+          "q": "During puberty, it is important to bathe regularly because…",
+          "options": [
+            "it stops growth",
+            "sweat glands become more active",
+            "it changes your voice",
+            "it is a punishment"
+          ],
+          "answer": 1,
+          "hint": "Body odour.",
+          "explain": "More sweat needs more washing."
+        },
+        {
+          "q": "Adolescence is the stage between…",
+          "options": [
+            "childhood and adulthood",
+            "birth and infancy",
+            "adulthood and old age",
+            "two infancies"
+          ],
+          "answer": 0,
+          "hint": "Teen years.",
+          "explain": "It is the teen stage."
+        },
+        {
+          "q": "Which is an emotional change during adolescence?",
+          "options": [
+            "breaking voice",
+            "mood swings",
+            "beard growth",
+            "wider hips"
+          ],
+          "answer": 1,
+          "hint": "Feelings.",
+          "explain": "Moods can change quickly."
+        },
+        {
+          "q": "Good nutrition during adolescence helps…",
+          "options": [
+            "healthy growth",
+            "stop growth",
+            "cause illness",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Fast growth.",
+          "explain": "Teens need good food."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The years from about 13 to 19 are called the…",
+          "options": [
+            "infancy",
+            "old age",
+            "toddler years",
+            "teenage years (adolescence)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Adolescence covers the teens."
+        },
+        {
+          "q": "Which change happens to BOTH boys and girls in puberty?",
+          "options": [
+            "menstruation",
+            "beard growth",
+            "voice breaking only",
+            "a growth spurt"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Both grow quickly."
+        },
+        {
+          "q": "A monthly period shows a girl’s body is…",
+          "options": [
+            "ill",
+            "shrinking",
+            "maturing (puberty)",
+            "ageing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Periods are a normal sign of puberty."
+        },
+        {
+          "q": "Hormones are carried around the body in the…",
+          "options": [
+            "blood",
+            "bones",
+            "hair",
+            "air"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hormones travel in the blood."
+        },
+        {
+          "q": "Which is a reliable source of advice about puberty?",
+          "options": [
+            "a rumour from friends",
+            "a random video",
+            "guessing",
+            "a school health teacher"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Health teachers give accurate facts."
+        },
+        {
+          "q": "Which hormone causes a boy’s voice to deepen?",
+          "options": [
+            "oestrogen",
+            "insulin",
+            "adrenaline",
+            "testosterone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Testosterone causes male changes."
+        },
+        {
+          "q": "Puberty usually begins between ages…",
+          "options": [
+            "1 and 3",
+            "20 and 25",
+            "40 and 50",
+            "9 and 16"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It usually starts between 9 and 16."
+        },
+        {
+          "q": "Which is a sign of growth?",
+          "options": [
+            "losing teeth in old age",
+            "increase in height and weight",
+            "shrinking",
+            "getting shorter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Growth means getting bigger."
         }
       ]
     },
@@ -1217,6 +3614,224 @@
           "answer": 1,
           "hint": "Mosquito breeding.",
           "explain": "Malaria."
+        },
+        {
+          "q": "Germs that cause disease are called…",
+          "options": [
+            "pathogens",
+            "antibodies",
+            "vitamins",
+            "hormones"
+          ],
+          "answer": 0,
+          "hint": "Disease-causing.",
+          "explain": "Pathogens."
+        },
+        {
+          "q": "Malaria is caused by a…",
+          "options": [
+            "virus",
+            "fungus",
+            "bacterium only",
+            "parasite (Plasmodium)"
+          ],
+          "answer": 3,
+          "hint": "Protozoan.",
+          "explain": "Plasmodium causes malaria."
+        },
+        {
+          "q": "Ringworm is caused by a…",
+          "options": [
+            "virus",
+            "bacterium",
+            "worm",
+            "fungus"
+          ],
+          "answer": 3,
+          "hint": "Not really a worm.",
+          "explain": "Ringworm is fungal."
+        },
+        {
+          "q": "Which disease is spread by coughing and sneezing?",
+          "options": [
+            "tuberculosis",
+            "cholera",
+            "malaria",
+            "typhoid"
+          ],
+          "answer": 0,
+          "hint": "Airborne.",
+          "explain": "TB spreads through the air."
+        },
+        {
+          "q": "A vaccine works by…",
+          "options": [
+            "killing all bacteria in food",
+            "helping the body make antibodies",
+            "replacing blood",
+            "stopping breathing"
+          ],
+          "answer": 1,
+          "hint": "Immunity.",
+          "explain": "Vaccines train the immune system."
+        },
+        {
+          "q": "HIV attacks the body’s…",
+          "options": [
+            "bones",
+            "teeth",
+            "immune system",
+            "hair"
+          ],
+          "answer": 2,
+          "hint": "Defence.",
+          "explain": "HIV weakens immunity."
+        },
+        {
+          "q": "Covering your mouth when coughing helps stop…",
+          "options": [
+            "digestion",
+            "growth",
+            "sleep",
+            "the spread of germs"
+          ],
+          "answer": 3,
+          "hint": "Droplets.",
+          "explain": "Covering blocks droplets."
+        },
+        {
+          "q": "Measles is caused by a…",
+          "options": [
+            "fungus",
+            "worm",
+            "virus",
+            "bacterium"
+          ],
+          "answer": 2,
+          "hint": "Viral.",
+          "explain": "Measles is viral."
+        },
+        {
+          "q": "Oral rehydration solution (ORS) is used to treat…",
+          "options": [
+            "broken bones",
+            "headache only",
+            "short sight",
+            "dehydration from diarrhoea"
+          ],
+          "answer": 3,
+          "hint": "Fluids.",
+          "explain": "ORS replaces lost water and salts."
+        },
+        {
+          "q": "Which insect spreads sleeping sickness?",
+          "options": [
+            "tsetse fly",
+            "housefly",
+            "mosquito",
+            "bee"
+          ],
+          "answer": 0,
+          "hint": "Tsetse.",
+          "explain": "Tsetse flies spread it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The female Anopheles mosquito spreads…",
+          "options": [
+            "cholera",
+            "tuberculosis",
+            "malaria",
+            "measles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Anopheles carries malaria parasites."
+        },
+        {
+          "q": "Which helps prevent cholera?",
+          "options": [
+            "sleeping under a net",
+            "drinking clean, treated water",
+            "wearing shoes only",
+            "avoiding sunlight"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Clean water stops cholera."
+        },
+        {
+          "q": "Children get vaccines to…",
+          "options": [
+            "protect them from diseases",
+            "make them taller",
+            "cure hunger",
+            "change their blood group"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vaccines prevent diseases."
+        },
+        {
+          "q": "A long cough with blood may be a sign of…",
+          "options": [
+            "tuberculosis",
+            "malaria",
+            "ringworm",
+            "goitre"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "TB affects the lungs."
+        },
+        {
+          "q": "Mosquitoes lay their eggs in…",
+          "options": [
+            "dry sand",
+            "still (stagnant) water",
+            "hot ashes",
+            "tree bark only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Larvae grow in still water."
+        },
+        {
+          "q": "Antibiotics are used to treat infections caused by…",
+          "options": [
+            "viruses",
+            "bacteria",
+            "fungi only",
+            "worms only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Antibiotics kill bacteria."
+        },
+        {
+          "q": "Which disease is caused by a virus?",
+          "options": [
+            "measles",
+            "ringworm",
+            "cholera",
+            "tuberculosis"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Measles is viral."
+        },
+        {
+          "q": "Houseflies spread disease by…",
+          "options": [
+            "carrying germs from dirt to food",
+            "biting at night",
+            "stinging",
+            "sucking blood"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Flies land on dirt, then on food."
         }
       ]
     },
@@ -1315,6 +3930,224 @@
           "answer": 1,
           "hint": "Blood to the brain.",
           "explain": "Legs raised."
+        },
+        {
+          "q": "The first thing to do at an accident scene is to…",
+          "options": [
+            "move everyone at once",
+            "give water",
+            "check it is safe for you",
+            "leave"
+          ],
+          "answer": 2,
+          "hint": "Danger first.",
+          "explain": "Make sure you are safe."
+        },
+        {
+          "q": "For a minor cut, you should first…",
+          "options": [
+            "put oil on it",
+            "leave it dirty",
+            "rub sand on it",
+            "clean it with clean water"
+          ],
+          "answer": 3,
+          "hint": "Clean.",
+          "explain": "Clean the wound."
+        },
+        {
+          "q": "A person who is choking and cannot breathe needs…",
+          "options": [
+            "water to drink",
+            "back blows and abdominal thrusts",
+            "to lie down",
+            "to run"
+          ],
+          "answer": 1,
+          "hint": "Clear the airway.",
+          "explain": "Back blows and thrusts."
+        },
+        {
+          "q": "What should you do for a sprained ankle?",
+          "options": [
+            "rest, ice, compress and elevate",
+            "run on it",
+            "massage hard",
+            "put it in hot water"
+          ],
+          "answer": 0,
+          "hint": "RICE.",
+          "explain": "Rest, Ice, Compression, Elevation."
+        },
+        {
+          "q": "A first aid box should contain…",
+          "options": [
+            "bandages, plasters and antiseptic",
+            "sweets",
+            "toys",
+            "cooking oil"
+          ],
+          "answer": 0,
+          "hint": "Supplies.",
+          "explain": "Bandages and antiseptic."
+        },
+        {
+          "q": "Someone has a nosebleed. They should pinch…",
+          "options": [
+            "the soft part of the nose",
+            "the forehead",
+            "the ears",
+            "the chin"
+          ],
+          "answer": 0,
+          "hint": "Below the bridge.",
+          "explain": "Pinch the soft part."
+        },
+        {
+          "q": "A burn should NOT be treated with…",
+          "options": [
+            "cool running water",
+            "a clean cover",
+            "medical help",
+            "oil or butter"
+          ],
+          "answer": 3,
+          "hint": "Myth.",
+          "explain": "Oil traps heat."
+        },
+        {
+          "q": "In an emergency in Nigeria you can call…",
+          "options": [
+            "101",
+            "000",
+            "555",
+            "112"
+          ],
+          "answer": 3,
+          "hint": "Emergency number.",
+          "explain": "112."
+        },
+        {
+          "q": "The main aims of first aid are to preserve life, prevent worsening and…",
+          "options": [
+            "find blame",
+            "promote recovery",
+            "take photos",
+            "sell medicine"
+          ],
+          "answer": 1,
+          "hint": "Three Ps.",
+          "explain": "Promote recovery."
+        },
+        {
+          "q": "Someone with a suspected broken arm should be…",
+          "options": [
+            "kept still with the arm supported",
+            "made to lift heavy things",
+            "shaken",
+            "ignored"
+          ],
+          "answer": 0,
+          "hint": "Immobilise.",
+          "explain": "Support the injury."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How long should a burn be cooled under water?",
+          "options": [
+            "1 second",
+            "no time",
+            "until it bleeds",
+            "at least 10 minutes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cooling for 10+ minutes reduces damage."
+        },
+        {
+          "q": "During a nosebleed, why lean forward, not back?",
+          "options": [
+            "So it bleeds more",
+            "To sleep",
+            "So blood does not run down the throat",
+            "It does not matter"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Leaning forward stops swallowing blood."
+        },
+        {
+          "q": "After cleaning a small cut, you should…",
+          "options": [
+            "leave dirt on it",
+            "rub sand on it",
+            "cover it with oil",
+            "cover it with a clean plaster"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A plaster keeps germs out."
+        },
+        {
+          "q": "A first aider wears gloves to…",
+          "options": [
+            "look smart",
+            "protect against infection",
+            "keep warm",
+            "hide the hands"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gloves block germs."
+        },
+        {
+          "q": "A person who fainted is breathing. You should…",
+          "options": [
+            "make them stand quickly",
+            "give them food at once",
+            "shake them hard",
+            "lay them down and raise their legs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Raising the legs helps recovery."
+        },
+        {
+          "q": "RICE for sprains stands for Rest, Ice, Compression and…",
+          "options": [
+            "Exercise",
+            "Elevation",
+            "Eating",
+            "Escape"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Elevation reduces swelling."
+        },
+        {
+          "q": "Before helping at an accident, first check for…",
+          "options": [
+            "phone signal",
+            "danger",
+            "money",
+            "food"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Make sure the scene is safe."
+        },
+        {
+          "q": "Which item belongs in a first aid kit?",
+          "options": [
+            "chewing gum",
+            "toys",
+            "sterile bandages",
+            "cooking oil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bandages cover wounds."
         }
       ]
     },
@@ -1413,6 +4246,224 @@
           "answer": 3,
           "hint": "Natrium.",
           "explain": "Sodium."
+        },
+        {
+          "q": "The symbol for oxygen is…",
+          "options": [
+            "Ox",
+            "Og",
+            "On",
+            "O"
+          ],
+          "answer": 3,
+          "hint": "One letter.",
+          "explain": "Oxygen = O."
+        },
+        {
+          "q": "The symbol for carbon is…",
+          "options": [
+            "C",
+            "Ca",
+            "Co",
+            "Cr"
+          ],
+          "answer": 0,
+          "hint": "One letter.",
+          "explain": "Carbon = C."
+        },
+        {
+          "q": "Carbon dioxide (CO₂) is a…",
+          "options": [
+            "element",
+            "mixture",
+            "compound",
+            "metal"
+          ],
+          "answer": 2,
+          "hint": "Joined elements.",
+          "explain": "CO₂ is a compound."
+        },
+        {
+          "q": "Salt water is a…",
+          "options": [
+            "compound",
+            "element",
+            "mixture",
+            "pure substance"
+          ],
+          "answer": 2,
+          "hint": "Can be separated.",
+          "explain": "Salt water is a mixture."
+        },
+        {
+          "q": "The smallest particle of an element is an…",
+          "options": [
+            "molecule only",
+            "cell",
+            "compound",
+            "atom"
+          ],
+          "answer": 3,
+          "hint": "Building block.",
+          "explain": "An atom."
+        },
+        {
+          "q": "Which is a compound?",
+          "options": [
+            "sodium chloride",
+            "oxygen",
+            "iron",
+            "copper"
+          ],
+          "answer": 0,
+          "hint": "Two elements joined.",
+          "explain": "NaCl is a compound."
+        },
+        {
+          "q": "The symbol K stands for…",
+          "options": [
+            "krypton",
+            "calcium",
+            "potassium",
+            "carbon"
+          ],
+          "answer": 2,
+          "hint": "Latin kalium.",
+          "explain": "K = potassium."
+        },
+        {
+          "q": "In a compound, elements are…",
+          "options": [
+            "loosely mixed",
+            "chemically joined in fixed amounts",
+            "easy to separate by hand",
+            "any amount"
+          ],
+          "answer": 1,
+          "hint": "Fixed ratio.",
+          "explain": "Chemically combined."
+        },
+        {
+          "q": "Which is a metal element?",
+          "options": [
+            "sulfur",
+            "copper",
+            "oxygen",
+            "carbon"
+          ],
+          "answer": 1,
+          "hint": "Shiny, conducts.",
+          "explain": "Copper is a metal."
+        },
+        {
+          "q": "The symbol for calcium is…",
+          "options": [
+            "Ca",
+            "C",
+            "Cl",
+            "Co"
+          ],
+          "answer": 0,
+          "hint": "Two letters.",
+          "explain": "Calcium = Ca."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The symbol Fe stands for…",
+          "options": [
+            "fluorine",
+            "iron",
+            "phosphorus",
+            "fermium"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fe is iron."
+        },
+        {
+          "q": "Table salt (NaCl) is a…",
+          "options": [
+            "element",
+            "compound",
+            "mixture",
+            "metal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sodium and chlorine are chemically joined."
+        },
+        {
+          "q": "Which of these is a mixture?",
+          "options": [
+            "soft drink",
+            "oxygen",
+            "carbon dioxide",
+            "gold"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A soft drink has water, sugar and gas mixed."
+        },
+        {
+          "q": "Which is an element: oxygen, water, salt or sugar?",
+          "options": [
+            "water",
+            "salt",
+            "oxygen",
+            "sugar"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oxygen is one kind of atom."
+        },
+        {
+          "q": "The symbol for sodium is…",
+          "options": [
+            "So",
+            "S",
+            "Na",
+            "Sd"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sodium = Na."
+        },
+        {
+          "q": "The symbol for hydrogen is…",
+          "options": [
+            "Hy",
+            "Hd",
+            "H",
+            "He"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hydrogen = H."
+        },
+        {
+          "q": "The symbol for copper is…",
+          "options": [
+            "Co",
+            "C",
+            "Cu",
+            "Cp"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cu comes from cuprum."
+        },
+        {
+          "q": "Which is a mixture?",
+          "options": [
+            "carbon dioxide",
+            "pure water",
+            "copper",
+            "sand and water"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sand and water can be separated."
         }
       ]
     },
@@ -1511,6 +4562,224 @@
           "answer": 2,
           "hint": "Paper and solvent.",
           "explain": "Chromatography."
+        },
+        {
+          "q": "Pouring off liquid and leaving a solid at the bottom is…",
+          "options": [
+            "distillation",
+            "evaporation",
+            "decantation",
+            "sublimation"
+          ],
+          "answer": 2,
+          "hint": "Carefully pour.",
+          "explain": "Decanting."
+        },
+        {
+          "q": "Separating stones from garri uses…",
+          "options": [
+            "distillation",
+            "magnetism",
+            "sieving (or picking)",
+            "evaporation"
+          ],
+          "answer": 2,
+          "hint": "Size difference.",
+          "explain": "A sieve holds stones."
+        },
+        {
+          "q": "The solid left in a filter paper is the…",
+          "options": [
+            "filtrate",
+            "solvent",
+            "residue",
+            "solution"
+          ],
+          "answer": 2,
+          "hint": "What stays.",
+          "explain": "The residue."
+        },
+        {
+          "q": "The liquid that passes through a filter is the…",
+          "options": [
+            "residue",
+            "solute",
+            "filtrate",
+            "precipitate"
+          ],
+          "answer": 2,
+          "hint": "What passes.",
+          "explain": "The filtrate."
+        },
+        {
+          "q": "To separate two liquids with different boiling points, use…",
+          "options": [
+            "sieving",
+            "magnetism",
+            "filtration",
+            "fractional distillation"
+          ],
+          "answer": 3,
+          "hint": "Boiling points.",
+          "explain": "Fractional distillation."
+        },
+        {
+          "q": "Oil and water can be separated using a…",
+          "options": [
+            "separating funnel",
+            "magnet",
+            "sieve",
+            "thermometer"
+          ],
+          "answer": 0,
+          "hint": "Don’t mix.",
+          "explain": "A separating funnel."
+        },
+        {
+          "q": "Which method separates iodine from sand?",
+          "options": [
+            "filtration",
+            "sublimation",
+            "sieving",
+            "evaporation"
+          ],
+          "answer": 1,
+          "hint": "Iodine sublimes.",
+          "explain": "Heat it: iodine sublimes."
+        },
+        {
+          "q": "Salt crystals can be made from salt solution by…",
+          "options": [
+            "filtration",
+            "crystallisation (evaporation)",
+            "magnetism",
+            "decantation"
+          ],
+          "answer": 1,
+          "hint": "Remove water.",
+          "explain": "Evaporate to get crystals."
+        },
+        {
+          "q": "In paper chromatography, the different colours separate because they…",
+          "options": [
+            "travel at different speeds",
+            "are magnetic",
+            "boil",
+            "are filtered"
+          ],
+          "answer": 0,
+          "hint": "Solubility.",
+          "explain": "Each dye moves differently."
+        },
+        {
+          "q": "Separating cream from milk uses…",
+          "options": [
+            "magnetism",
+            "a centrifuge (spinning)",
+            "sieving",
+            "distillation"
+          ],
+          "answer": 1,
+          "hint": "Spinning.",
+          "explain": "Spinning separates cream."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Winnowing works because chaff is…",
+          "options": [
+            "heavier than the grain",
+            "magnetic",
+            "lighter than the grain",
+            "soluble"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wind blows away the lighter chaff."
+        },
+        {
+          "q": "Which method uses a magnet?",
+          "options": [
+            "getting salt from sea water",
+            "separating ink colours",
+            "separating iron nails from sawdust",
+            "removing sand from water"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Iron is magnetic."
+        },
+        {
+          "q": "Which mixture can be separated by filtration?",
+          "options": [
+            "salt and water",
+            "chalk and water",
+            "sugar and water",
+            "alcohol and water"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Chalk does not dissolve."
+        },
+        {
+          "q": "In distillation, the vapour is turned back to liquid in the…",
+          "options": [
+            "filter paper",
+            "condenser",
+            "sieve",
+            "magnet"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The condenser cools the vapour."
+        },
+        {
+          "q": "In chromatography, the dye that moves furthest is the most…",
+          "options": [
+            "soluble",
+            "magnetic",
+            "heavy",
+            "dense"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "More soluble dyes travel further."
+        },
+        {
+          "q": "The liquid that passes through filter paper is the…",
+          "options": [
+            "residue",
+            "precipitate",
+            "sediment",
+            "filtrate"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The filtrate passes through."
+        },
+        {
+          "q": "Two liquids that do not mix, such as oil and water, are separated with a…",
+          "options": [
+            "sieve",
+            "magnet",
+            "filter paper only",
+            "separating funnel"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The funnel drains the lower layer."
+        },
+        {
+          "q": "Which method gets salt from salt water?",
+          "options": [
+            "filtration",
+            "evaporation",
+            "magnetism",
+            "winnowing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Evaporating the water leaves salt."
         }
       ]
     },
@@ -1609,6 +4878,224 @@
           "answer": 1,
           "hint": "Neutralise stomach acid.",
           "explain": "Bases."
+        },
+        {
+          "q": "Vinegar is…",
+          "options": [
+            "an acid",
+            "a base",
+            "neutral",
+            "a salt only"
+          ],
+          "answer": 0,
+          "hint": "Sour.",
+          "explain": "Vinegar contains acid."
+        },
+        {
+          "q": "Soap solution is usually…",
+          "options": [
+            "acidic",
+            "neutral always",
+            "basic (alkaline)",
+            "a strong acid"
+          ],
+          "answer": 2,
+          "hint": "Slippery.",
+          "explain": "Soap is alkaline."
+        },
+        {
+          "q": "An acid turns blue litmus…",
+          "options": [
+            "blue",
+            "green",
+            "red",
+            "yellow"
+          ],
+          "answer": 2,
+          "hint": "Indicator.",
+          "explain": "Acids turn blue litmus red."
+        },
+        {
+          "q": "A pH of 2 shows a…",
+          "options": [
+            "strong base",
+            "strong acid",
+            "neutral substance",
+            "weak base"
+          ],
+          "answer": 1,
+          "hint": "Low pH.",
+          "explain": "pH 2 is strongly acidic."
+        },
+        {
+          "q": "A pH of 13 shows a…",
+          "options": [
+            "strong acid",
+            "strong base (alkali)",
+            "neutral",
+            "weak acid"
+          ],
+          "answer": 1,
+          "hint": "High pH.",
+          "explain": "pH 13 is strongly alkaline."
+        },
+        {
+          "q": "The reaction between an acid and a base is…",
+          "options": [
+            "neutralisation",
+            "combustion",
+            "rusting",
+            "evaporation"
+          ],
+          "answer": 0,
+          "hint": "Cancels out.",
+          "explain": "Neutralisation."
+        },
+        {
+          "q": "Bee stings are acidic and can be eased with…",
+          "options": [
+            "more acid",
+            "a mild base like baking soda",
+            "salt water only",
+            "lemon juice"
+          ],
+          "answer": 1,
+          "hint": "Neutralise.",
+          "explain": "A base neutralises acid."
+        },
+        {
+          "q": "Common salt (sodium chloride) is a…",
+          "options": [
+            "acid",
+            "base",
+            "indicator",
+            "salt"
+          ],
+          "answer": 3,
+          "hint": "Product of neutralisation.",
+          "explain": "NaCl is a salt."
+        },
+        {
+          "q": "Universal indicator shows…",
+          "options": [
+            "only acid or base",
+            "the pH by colour",
+            "temperature",
+            "mass"
+          ],
+          "answer": 1,
+          "hint": "Range of colours.",
+          "explain": "It shows a range of pH colours."
+        },
+        {
+          "q": "Farmers add lime to acidic soil to…",
+          "options": [
+            "make it more acidic",
+            "kill crops",
+            "add water",
+            "neutralise the acid"
+          ],
+          "answer": 3,
+          "hint": "Neutralisation.",
+          "explain": "Lime raises soil pH."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a basic (alkaline) household substance?",
+          "options": [
+            "vinegar",
+            "soap",
+            "lemon juice",
+            "orange juice"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Soap is alkaline."
+        },
+        {
+          "q": "A pH of 7 is…",
+          "options": [
+            "acidic",
+            "basic",
+            "strongly acidic",
+            "neutral"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "pH 7 is neutral."
+        },
+        {
+          "q": "Which colour does an acid turn blue litmus?",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "purple"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Acids turn blue litmus red."
+        },
+        {
+          "q": "Acid + base → salt + …",
+          "options": [
+            "oxygen",
+            "water",
+            "carbon",
+            "hydrogen only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Neutralisation makes a salt and water."
+        },
+        {
+          "q": "Antacid tablets for indigestion are…",
+          "options": [
+            "acids",
+            "salts only",
+            "neutral",
+            "bases"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Antacids neutralise stomach acid."
+        },
+        {
+          "q": "Which has the lowest pH?",
+          "options": [
+            "pure water",
+            "car battery acid",
+            "soap",
+            "milk of magnesia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Battery acid is strongly acidic."
+        },
+        {
+          "q": "Pure water has a pH of…",
+          "options": [
+            "7",
+            "0",
+            "14",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pure water is neutral."
+        },
+        {
+          "q": "Which substance is a base?",
+          "options": [
+            "hydrochloric acid",
+            "vinegar",
+            "sodium hydroxide",
+            "lemon juice"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sodium hydroxide is an alkali."
         }
       ]
     },
@@ -1707,6 +5194,224 @@
           "answer": 1,
           "hint": "Can evaporate back.",
           "explain": "Physical."
+        },
+        {
+          "q": "Breaking a glass is a…",
+          "options": [
+            "chemical change",
+            "neutralisation",
+            "combustion",
+            "physical change"
+          ],
+          "answer": 3,
+          "hint": "No new substance.",
+          "explain": "Still glass."
+        },
+        {
+          "q": "Frying an egg is a…",
+          "options": [
+            "chemical change",
+            "physical change",
+            "reversible change",
+            "change of state"
+          ],
+          "answer": 0,
+          "hint": "Can’t undo.",
+          "explain": "New substances form."
+        },
+        {
+          "q": "Rusting needs iron, water and…",
+          "options": [
+            "nitrogen",
+            "salt only",
+            "light",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "Air.",
+          "explain": "Oxygen from air."
+        },
+        {
+          "q": "Which is a reversible change?",
+          "options": [
+            "burning wood",
+            "freezing water",
+            "rusting",
+            "cooking food"
+          ],
+          "answer": 1,
+          "hint": "Can be undone.",
+          "explain": "Ice can melt back."
+        },
+        {
+          "q": "Gas bubbles when vinegar meets baking soda show a…",
+          "options": [
+            "physical change",
+            "chemical change",
+            "melting",
+            "dissolving only"
+          ],
+          "answer": 1,
+          "hint": "New gas.",
+          "explain": "CO₂ forms."
+        },
+        {
+          "q": "Painting iron gates helps prevent…",
+          "options": [
+            "rusting",
+            "melting",
+            "evaporation",
+            "dissolving"
+          ],
+          "answer": 0,
+          "hint": "Barrier.",
+          "explain": "Paint keeps out air and water."
+        },
+        {
+          "q": "Boiling water is a…",
+          "options": [
+            "chemical change",
+            "physical change",
+            "combustion",
+            "rusting"
+          ],
+          "answer": 1,
+          "hint": "State change.",
+          "explain": "Water becomes steam, still water."
+        },
+        {
+          "q": "Fruit ripening is a…",
+          "options": [
+            "chemical change",
+            "physical change",
+            "melting",
+            "evaporation"
+          ],
+          "answer": 0,
+          "hint": "New substances.",
+          "explain": "Ripening changes chemicals."
+        },
+        {
+          "q": "Which is a sign of a chemical change?",
+          "options": [
+            "a new smell forms",
+            "ice melts",
+            "sugar dissolves",
+            "a stick snaps"
+          ],
+          "answer": 0,
+          "hint": "New substance.",
+          "explain": "New smells suggest new substances."
+        },
+        {
+          "q": "Grinding pepper is a…",
+          "options": [
+            "chemical change",
+            "combustion",
+            "rusting",
+            "physical change"
+          ],
+          "answer": 3,
+          "hint": "Same substance.",
+          "explain": "Only the size changes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a physical change?",
+          "options": [
+            "folding a cloth",
+            "burning paper",
+            "rusting a nail",
+            "baking a cake"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Folding makes no new substance."
+        },
+        {
+          "q": "Which is a chemical change?",
+          "options": [
+            "tearing paper",
+            "digesting food",
+            "melting ice",
+            "dissolving salt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Digestion makes new substances."
+        },
+        {
+          "q": "Which keeps an iron gate from rusting?",
+          "options": [
+            "painting it",
+            "wetting it daily",
+            "leaving it in rain",
+            "scratching it"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Paint keeps out air and water."
+        },
+        {
+          "q": "Which shows a chemical change has happened?",
+          "options": [
+            "the shape changes",
+            "the size changes",
+            "a new substance is formed",
+            "it gets wet"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "New substances mean a chemical change."
+        },
+        {
+          "q": "Dissolving sugar in tea is a…",
+          "options": [
+            "chemical change",
+            "combustion",
+            "physical change",
+            "rusting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The sugar can be recovered by evaporation."
+        },
+        {
+          "q": "Which change is irreversible?",
+          "options": [
+            "baking bread",
+            "melting ice",
+            "dissolving salt",
+            "boiling water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Baked bread cannot become dough again."
+        },
+        {
+          "q": "Galvanising (zinc coating) iron prevents…",
+          "options": [
+            "melting",
+            "boiling",
+            "dissolving",
+            "rusting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Zinc protects iron from rust."
+        },
+        {
+          "q": "Souring of milk is a…",
+          "options": [
+            "physical change",
+            "melting",
+            "chemical change",
+            "freezing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "New substances form as milk sours."
         }
       ]
     },
@@ -1805,6 +5510,224 @@
           "answer": 1,
           "hint": "Electricity.",
           "explain": "Electrical."
+        },
+        {
+          "q": "Work is done when a force…",
+          "options": [
+            "holds still",
+            "moves an object",
+            "does nothing",
+            "is very small"
+          ],
+          "answer": 1,
+          "hint": "Distance needed.",
+          "explain": "Movement is needed."
+        },
+        {
+          "q": "A 10 N force moves a box 4 m. Work done =",
+          "options": [
+            "14 J",
+            "40 J",
+            "2.5 J",
+            "6 J"
+          ],
+          "answer": 1,
+          "hint": "W = F × d.",
+          "explain": "10 × 4 = 40 J."
+        },
+        {
+          "q": "200 J of work done in 10 s gives power of…",
+          "options": [
+            "2,000 W",
+            "20 W",
+            "210 W",
+            "190 W"
+          ],
+          "answer": 1,
+          "hint": "P = W ÷ t.",
+          "explain": "200 ÷ 10 = 20 W."
+        },
+        {
+          "q": "The unit of energy is the…",
+          "options": [
+            "joule",
+            "watt",
+            "newton",
+            "metre"
+          ],
+          "answer": 0,
+          "hint": "Same as work.",
+          "explain": "Energy is in joules."
+        },
+        {
+          "q": "A falling coconut changes potential energy into…",
+          "options": [
+            "kinetic energy",
+            "chemical energy",
+            "sound only",
+            "nuclear energy"
+          ],
+          "answer": 0,
+          "hint": "Moving.",
+          "explain": "PE → KE."
+        },
+        {
+          "q": "1 kilowatt equals…",
+          "options": [
+            "1,000 watts",
+            "100 watts",
+            "10 watts",
+            "1,000,000 watts"
+          ],
+          "answer": 0,
+          "hint": "Kilo = 1,000.",
+          "explain": "1 kW = 1,000 W."
+        },
+        {
+          "q": "Energy cannot be created or destroyed; it only…",
+          "options": [
+            "changes form",
+            "disappears",
+            "doubles",
+            "stops"
+          ],
+          "answer": 0,
+          "hint": "Conservation.",
+          "explain": "It changes form."
+        },
+        {
+          "q": "Food stores which form of energy?",
+          "options": [
+            "kinetic energy",
+            "chemical energy",
+            "sound energy",
+            "light energy"
+          ],
+          "answer": 1,
+          "hint": "Stored.",
+          "explain": "Chemical energy."
+        },
+        {
+          "q": "An electric fan changes electrical energy mainly into…",
+          "options": [
+            "kinetic energy",
+            "chemical energy",
+            "light energy",
+            "nuclear energy"
+          ],
+          "answer": 0,
+          "hint": "Moving blades.",
+          "explain": "Electrical → kinetic."
+        },
+        {
+          "q": "A girl lifts a 50 N bag 2 m. Work done =",
+          "options": [
+            "52 J",
+            "100 J",
+            "25 J",
+            "48 J"
+          ],
+          "answer": 1,
+          "hint": "F × d.",
+          "explain": "50 × 2 = 100 J."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "One joule is the work done when a force of 1 N moves…",
+          "options": [
+            "1 metre",
+            "1 kilometre",
+            "1 centimetre",
+            "10 metres"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "1 J = 1 N × 1 m."
+        },
+        {
+          "q": "A 25 N force moves a crate 8 m. Work done =",
+          "options": [
+            "33 J",
+            "200 J",
+            "3.1 J",
+            "17 J"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "25 × 8 = 200 J."
+        },
+        {
+          "q": "A machine does 500 J of work in 5 s. Its power is…",
+          "options": [
+            "2,500 W",
+            "505 W",
+            "100 W",
+            "495 W"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "500 ÷ 5 = 100 W."
+        },
+        {
+          "q": "A stone held high above the ground has…",
+          "options": [
+            "kinetic energy only",
+            "potential energy",
+            "no energy",
+            "sound energy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Height gives potential energy."
+        },
+        {
+          "q": "A generator burning fuel changes chemical energy mainly into…",
+          "options": [
+            "electrical energy",
+            "nuclear energy",
+            "sound only",
+            "light only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Generators produce electricity."
+        },
+        {
+          "q": "600 J of work done in 20 s gives power of…",
+          "options": [
+            "30 W",
+            "12,000 W",
+            "580 W",
+            "620 W"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "600 ÷ 20 = 30 W."
+        },
+        {
+          "q": "Which formula gives power?",
+          "options": [
+            "work ÷ time",
+            "force × time",
+            "work × time",
+            "distance ÷ force"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Power = work done ÷ time taken."
+        },
+        {
+          "q": "Energy is never lost, it only changes form. This is the law of…",
+          "options": [
+            "gravity",
+            "motion",
+            "conservation of energy",
+            "reflection"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Energy is conserved."
         }
       ]
     },
@@ -1903,6 +5826,224 @@
           "answer": 0,
           "hint": "Healthy.",
           "explain": "37°C."
+        },
+        {
+          "q": "Heat moves through a metal spoon by…",
+          "options": [
+            "convection",
+            "radiation",
+            "conduction",
+            "evaporation"
+          ],
+          "answer": 2,
+          "hint": "Particle to particle.",
+          "explain": "Conduction."
+        },
+        {
+          "q": "Temperature is measured with a…",
+          "options": [
+            "barometer",
+            "anemometer",
+            "thermometer",
+            "hygrometer"
+          ],
+          "answer": 2,
+          "hint": "Hot or cold.",
+          "explain": "A thermometer."
+        },
+        {
+          "q": "Heat travels through liquids and gases mainly by…",
+          "options": [
+            "convection",
+            "conduction",
+            "radiation only",
+            "reflection"
+          ],
+          "answer": 0,
+          "hint": "Currents.",
+          "explain": "Convection currents."
+        },
+        {
+          "q": "A vacuum flask keeps drinks hot by reducing…",
+          "options": [
+            "only light",
+            "conduction, convection and radiation",
+            "only sound",
+            "gravity"
+          ],
+          "answer": 1,
+          "hint": "All three.",
+          "explain": "It reduces all heat transfer."
+        },
+        {
+          "q": "Which is a poor conductor (insulator) of heat?",
+          "options": [
+            "copper",
+            "aluminium",
+            "wood",
+            "iron"
+          ],
+          "answer": 2,
+          "hint": "Pot handles.",
+          "explain": "Wood insulates."
+        },
+        {
+          "q": "Black surfaces are good at…",
+          "options": [
+            "reflecting all heat",
+            "conducting electricity",
+            "freezing",
+            "absorbing heat radiation"
+          ],
+          "answer": 3,
+          "hint": "Dark colours.",
+          "explain": "Black absorbs heat."
+        },
+        {
+          "q": "The unit of temperature in the SI system is the…",
+          "options": [
+            "joule",
+            "kelvin",
+            "watt",
+            "newton"
+          ],
+          "answer": 1,
+          "hint": "Absolute.",
+          "explain": "Kelvin (K)."
+        },
+        {
+          "q": "Sea breezes blow during the day from…",
+          "options": [
+            "land to sea",
+            "up to space",
+            "east to west always",
+            "sea to land"
+          ],
+          "answer": 3,
+          "hint": "Land heats faster.",
+          "explain": "Cool sea air moves to land."
+        },
+        {
+          "q": "Most substances ___ when heated.",
+          "options": [
+            "shrink",
+            "disappear",
+            "expand",
+            "freeze"
+          ],
+          "answer": 2,
+          "hint": "Particles move more.",
+          "explain": "They expand."
+        },
+        {
+          "q": "Clinical thermometers measure…",
+          "options": [
+            "body temperature",
+            "air pressure",
+            "rainfall",
+            "wind speed"
+          ],
+          "answer": 0,
+          "hint": "Medical.",
+          "explain": "They measure body temperature."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Heat crossing empty space travels by…",
+          "options": [
+            "conduction",
+            "convection",
+            "radiation",
+            "evaporation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Only radiation crosses a vacuum."
+        },
+        {
+          "q": "Pure water boils at sea level at…",
+          "options": [
+            "0 °C",
+            "100 °C",
+            "37 °C",
+            "212 °C"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water boils at 100 °C."
+        },
+        {
+          "q": "Which is a good conductor of heat?",
+          "options": [
+            "wood",
+            "plastic",
+            "copper",
+            "cloth"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Metals conduct heat well."
+        },
+        {
+          "q": "A room heater warms the whole room mainly by…",
+          "options": [
+            "conduction only",
+            "reflection",
+            "magnetism",
+            "convection currents"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Warm air rises and circulates."
+        },
+        {
+          "q": "Normal human body temperature is about…",
+          "options": [
+            "100 °C",
+            "25 °C",
+            "37 °C",
+            "0 °C"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Normal body temperature is about 37 °C."
+        },
+        {
+          "q": "Why do cooking pots have wooden or plastic handles?",
+          "options": [
+            "They are good conductors",
+            "They are magnetic",
+            "They are poor conductors of heat",
+            "They are shiny"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Insulating handles stay cool."
+        },
+        {
+          "q": "White clothes keep you cooler in the sun because white…",
+          "options": [
+            "absorbs heat",
+            "reflects heat",
+            "conducts heat",
+            "produces heat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "White reflects radiation."
+        },
+        {
+          "q": "Gaps are left between railway lines to allow for…",
+          "options": [
+            "rain to drain",
+            "trains to turn",
+            "noise",
+            "expansion in heat"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rails expand when hot."
         }
       ]
     },
@@ -2001,6 +6142,224 @@
           "answer": 1,
           "hint": "Blocks light.",
           "explain": "Opaque."
+        },
+        {
+          "q": "Objects that give out their own light are…",
+          "options": [
+            "non-luminous",
+            "luminous",
+            "opaque",
+            "transparent"
+          ],
+          "answer": 1,
+          "hint": "Light sources.",
+          "explain": "The Sun is luminous."
+        },
+        {
+          "q": "A clear glass window is…",
+          "options": [
+            "opaque",
+            "transparent",
+            "translucent only",
+            "luminous"
+          ],
+          "answer": 1,
+          "hint": "See through.",
+          "explain": "Transparent."
+        },
+        {
+          "q": "Frosted glass that lets some light through is…",
+          "options": [
+            "transparent",
+            "opaque",
+            "luminous",
+            "translucent"
+          ],
+          "answer": 3,
+          "hint": "Blurry view.",
+          "explain": "Translucent."
+        },
+        {
+          "q": "The image in a plane mirror is the same ___ as the object.",
+          "options": [
+            "colour only",
+            "size",
+            "weight",
+            "temperature"
+          ],
+          "answer": 1,
+          "hint": "Plane mirror.",
+          "explain": "Same size."
+        },
+        {
+          "q": "The angle of incidence equals the angle of…",
+          "options": [
+            "reflection",
+            "refraction",
+            "shadow",
+            "dispersion"
+          ],
+          "answer": 0,
+          "hint": "Law of reflection.",
+          "explain": "i = r."
+        },
+        {
+          "q": "A periscope uses…",
+          "options": [
+            "one lens",
+            "two plane mirrors",
+            "a prism only",
+            "a torch"
+          ],
+          "answer": 1,
+          "hint": "Seeing over walls.",
+          "explain": "Two mirrors."
+        },
+        {
+          "q": "Rainbows form because water droplets…",
+          "options": [
+            "split white light into colours",
+            "make their own light",
+            "block light",
+            "reflect only blue"
+          ],
+          "answer": 0,
+          "hint": "Dispersion.",
+          "explain": "Droplets act like prisms."
+        },
+        {
+          "q": "The Moon is…",
+          "options": [
+            "non-luminous",
+            "luminous",
+            "a star",
+            "a light bulb"
+          ],
+          "answer": 0,
+          "hint": "Reflects sunlight.",
+          "explain": "It reflects the Sun’s light."
+        },
+        {
+          "q": "Light travels fastest in…",
+          "options": [
+            "water",
+            "glass",
+            "a vacuum",
+            "diamond"
+          ],
+          "answer": 2,
+          "hint": "No particles.",
+          "explain": "Fastest in a vacuum."
+        },
+        {
+          "q": "How many colours are in the visible spectrum?",
+          "options": [
+            "3",
+            "5",
+            "12",
+            "7"
+          ],
+          "answer": 3,
+          "hint": "ROYGBIV.",
+          "explain": "Seven colours."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A shadow is biggest when the object is…",
+          "options": [
+            "far from the light",
+            "close to the light source",
+            "transparent",
+            "very bright"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Closer objects block more light."
+        },
+        {
+          "q": "An image in a plane mirror is…",
+          "options": [
+            "upside down",
+            "larger",
+            "smaller",
+            "laterally inverted (left-right swapped)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mirrors swap left and right."
+        },
+        {
+          "q": "Refraction is the…",
+          "options": [
+            "bouncing of light off a mirror",
+            "making of shadows",
+            "absorption of sound",
+            "bending of light as it changes medium"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Light bends as its speed changes."
+        },
+        {
+          "q": "Splitting white light into colours is called…",
+          "options": [
+            "reflection",
+            "refraction only",
+            "dispersion",
+            "absorption"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dispersion makes a spectrum."
+        },
+        {
+          "q": "Which material is opaque?",
+          "options": [
+            "wood",
+            "clear glass",
+            "water",
+            "air"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wood blocks all light."
+        },
+        {
+          "q": "Which is a luminous object?",
+          "options": [
+            "the Moon",
+            "a mirror",
+            "the Sun",
+            "a book"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The Sun makes its own light."
+        },
+        {
+          "q": "The first colour of the rainbow (ROYGBIV) is…",
+          "options": [
+            "red",
+            "violet",
+            "blue",
+            "green"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "R is for red."
+        },
+        {
+          "q": "If the angle of incidence is 30°, the angle of reflection is…",
+          "options": [
+            "60°",
+            "90°",
+            "30°",
+            "15°"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They are equal."
         }
       ]
     },
@@ -2099,6 +6458,224 @@
           "answer": 3,
           "hint": "No particles.",
           "explain": "Vacuum."
+        },
+        {
+          "q": "The number of vibrations per second is the…",
+          "options": [
+            "amplitude",
+            "wavelength only",
+            "frequency",
+            "speed"
+          ],
+          "answer": 2,
+          "hint": "Hertz.",
+          "explain": "Frequency, in Hz."
+        },
+        {
+          "q": "Loudness depends on the…",
+          "options": [
+            "frequency",
+            "colour",
+            "amplitude",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "Size of vibration.",
+          "explain": "Bigger amplitude = louder."
+        },
+        {
+          "q": "Sound travels at about ___ in air.",
+          "options": [
+            "3,000,000 m/s",
+            "34 m/s",
+            "3 m/s",
+            "340 m/s"
+          ],
+          "answer": 3,
+          "hint": "Much slower than light.",
+          "explain": "About 340 m/s."
+        },
+        {
+          "q": "Bats find their way using…",
+          "options": [
+            "echoes",
+            "light",
+            "smell only",
+            "magnets"
+          ],
+          "answer": 0,
+          "hint": "Echolocation.",
+          "explain": "Bats use echoes."
+        },
+        {
+          "q": "The unit of frequency is the…",
+          "options": [
+            "decibel",
+            "hertz",
+            "watt",
+            "joule"
+          ],
+          "answer": 1,
+          "hint": "Hz.",
+          "explain": "Hertz."
+        },
+        {
+          "q": "Loudness is measured in…",
+          "options": [
+            "hertz",
+            "decibels",
+            "metres",
+            "kilograms"
+          ],
+          "answer": 1,
+          "hint": "dB.",
+          "explain": "Decibels."
+        },
+        {
+          "q": "We see lightning before hearing thunder because…",
+          "options": [
+            "light travels faster than sound",
+            "sound travels faster",
+            "thunder comes first",
+            "our ears are slow"
+          ],
+          "answer": 0,
+          "hint": "Speeds.",
+          "explain": "Light is much faster."
+        },
+        {
+          "q": "Sound needs a ___ to travel.",
+          "options": [
+            "vacuum",
+            "medium",
+            "magnet",
+            "light"
+          ],
+          "answer": 1,
+          "hint": "Particles.",
+          "explain": "A medium such as air."
+        },
+        {
+          "q": "Very loud noise over time can damage…",
+          "options": [
+            "sight",
+            "taste",
+            "smell",
+            "hearing"
+          ],
+          "answer": 3,
+          "hint": "Ears.",
+          "explain": "Noise harms hearing."
+        },
+        {
+          "q": "Sounds too high for humans to hear are…",
+          "options": [
+            "infrasound",
+            "ultrasound",
+            "echoes",
+            "music"
+          ],
+          "answer": 1,
+          "hint": "Above 20,000 Hz.",
+          "explain": "Ultrasound."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "When you pluck a guitar string, the sound comes from…",
+          "options": [
+            "the air stopping",
+            "the string vibrating",
+            "the light",
+            "the colour"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Vibrations make sound."
+        },
+        {
+          "q": "Through which does sound travel slowest?",
+          "options": [
+            "steel",
+            "water",
+            "wood",
+            "air"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Gases are slowest for sound."
+        },
+        {
+          "q": "You hear an echo when sound…",
+          "options": [
+            "bounces off a hard surface",
+            "is absorbed by curtains",
+            "travels in a vacuum",
+            "stops"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Echoes are reflected sound."
+        },
+        {
+          "q": "A whistle has a high pitch because it has a high…",
+          "options": [
+            "frequency",
+            "amplitude",
+            "wavelength",
+            "mass"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "High pitch = high frequency."
+        },
+        {
+          "q": "Astronauts on the Moon talk by radio because…",
+          "options": [
+            "the Moon is too hot",
+            "they are far apart",
+            "air is too thick",
+            "sound cannot travel in a vacuum"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "There is no air to carry sound."
+        },
+        {
+          "q": "Doctors use ___ to see babies in the womb.",
+          "options": [
+            "X-rays only",
+            "ultrasound",
+            "infrared",
+            "microwaves"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ultrasound scans are safe imaging."
+        },
+        {
+          "q": "A bigger amplitude makes a sound…",
+          "options": [
+            "higher pitched",
+            "louder",
+            "quieter",
+            "slower"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Amplitude controls loudness."
+        },
+        {
+          "q": "The unit of frequency is…",
+          "options": [
+            "decibel (dB)",
+            "newton (N)",
+            "hertz (Hz)",
+            "joule (J)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Frequency is measured in hertz."
         }
       ]
     },
@@ -2197,6 +6774,224 @@
           "answer": 1,
           "hint": "Control.",
           "explain": "Can be switched off."
+        },
+        {
+          "q": "The ends of a magnet where the force is strongest are the…",
+          "options": [
+            "middle",
+            "edges only",
+            "poles",
+            "sides"
+          ],
+          "answer": 2,
+          "hint": "N and S.",
+          "explain": "The poles."
+        },
+        {
+          "q": "A north pole and a south pole will…",
+          "options": [
+            "repel",
+            "attract",
+            "do nothing",
+            "melt"
+          ],
+          "answer": 1,
+          "hint": "Unlike poles.",
+          "explain": "Unlike poles attract."
+        },
+        {
+          "q": "Which is NOT a magnetic material?",
+          "options": [
+            "iron",
+            "nickel",
+            "aluminium",
+            "cobalt"
+          ],
+          "answer": 2,
+          "hint": "Common confusion.",
+          "explain": "Aluminium is not magnetic."
+        },
+        {
+          "q": "The area around a magnet where its force acts is its…",
+          "options": [
+            "circuit",
+            "magnetic field",
+            "spectrum",
+            "orbit"
+          ],
+          "answer": 1,
+          "hint": "Field lines.",
+          "explain": "Magnetic field."
+        },
+        {
+          "q": "A freely hanging magnet points…",
+          "options": [
+            "east–west",
+            "up–down",
+            "north–south",
+            "randomly"
+          ],
+          "answer": 2,
+          "hint": "Compass.",
+          "explain": "It lines up north–south."
+        },
+        {
+          "q": "Heating or dropping a magnet can…",
+          "options": [
+            "make it stronger forever",
+            "turn it to gold",
+            "weaken it",
+            "have no effect"
+          ],
+          "answer": 2,
+          "hint": "Disorder.",
+          "explain": "It can lose magnetism."
+        },
+        {
+          "q": "Iron filings sprinkled near a magnet show the…",
+          "options": [
+            "electric current",
+            "temperature",
+            "colour",
+            "field lines"
+          ],
+          "answer": 3,
+          "hint": "Pattern.",
+          "explain": "They trace field lines."
+        },
+        {
+          "q": "The strength of an electromagnet increases with more…",
+          "options": [
+            "turns of wire",
+            "plastic",
+            "wood",
+            "glue"
+          ],
+          "answer": 0,
+          "hint": "Coil.",
+          "explain": "More turns = stronger."
+        },
+        {
+          "q": "Magnets are used in…",
+          "options": [
+            "glass windows",
+            "wooden chairs",
+            "loudspeakers",
+            "paper"
+          ],
+          "answer": 2,
+          "hint": "Uses.",
+          "explain": "Speakers contain magnets."
+        },
+        {
+          "q": "The only sure test that an object is a magnet is…",
+          "options": [
+            "attraction",
+            "repulsion",
+            "colour",
+            "weight"
+          ],
+          "answer": 1,
+          "hint": "Only magnets repel.",
+          "explain": "Repulsion proves it."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Two north poles placed together will…",
+          "options": [
+            "attract",
+            "repel",
+            "stick",
+            "join"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Like poles repel."
+        },
+        {
+          "q": "Which coin metal is attracted to a magnet?",
+          "options": [
+            "steel",
+            "copper",
+            "brass",
+            "aluminium"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Steel contains iron."
+        },
+        {
+          "q": "A compass needle points…",
+          "options": [
+            "east–west",
+            "up–down",
+            "north–south",
+            "randomly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It lines up with Earth’s magnetic field."
+        },
+        {
+          "q": "An electromagnet is made with a coil of wire and…",
+          "options": [
+            "a wooden core",
+            "an iron core",
+            "a glass core",
+            "a rubber core"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Iron strengthens the magnetism."
+        },
+        {
+          "q": "What happens to an electromagnet when the current is switched off?",
+          "options": [
+            "it loses its magnetism",
+            "it gets stronger",
+            "it melts",
+            "it becomes a battery"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No current, no magnetism."
+        },
+        {
+          "q": "The Earth behaves like a giant…",
+          "options": [
+            "battery",
+            "lens",
+            "mirror",
+            "magnet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Earth has a magnetic field."
+        },
+        {
+          "q": "Which test proves a bar is a magnet?",
+          "options": [
+            "it attracts iron",
+            "it repels a known magnet",
+            "it is shiny",
+            "it is heavy"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Only magnets can repel magnets."
+        },
+        {
+          "q": "How can you make an electromagnet stronger?",
+          "options": [
+            "use a plastic core",
+            "remove turns",
+            "increase the current",
+            "cool the wire to −50 °C only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "More current strengthens it."
         }
       ]
     },
@@ -2295,6 +7090,224 @@
           "answer": 3,
           "hint": "Rainforest.",
           "explain": "South."
+        },
+        {
+          "q": "Rainfall is measured with a…",
+          "options": [
+            "barometer",
+            "thermometer",
+            "anemometer",
+            "rain gauge"
+          ],
+          "answer": 3,
+          "hint": "Collects rain.",
+          "explain": "Rain gauge."
+        },
+        {
+          "q": "Wind direction is shown by a…",
+          "options": [
+            "rain gauge",
+            "wind vane",
+            "hygrometer",
+            "barometer"
+          ],
+          "answer": 1,
+          "hint": "Points into wind.",
+          "explain": "Wind vane."
+        },
+        {
+          "q": "Humidity is measured with a…",
+          "options": [
+            "barometer",
+            "hygrometer",
+            "anemometer",
+            "thermometer"
+          ],
+          "answer": 1,
+          "hint": "Water vapour.",
+          "explain": "Hygrometer."
+        },
+        {
+          "q": "Weather is…",
+          "options": [
+            "the average over 30 years",
+            "the shape of land",
+            "the day-to-day condition of the atmosphere",
+            "the soil type"
+          ],
+          "answer": 2,
+          "hint": "Short term.",
+          "explain": "Daily conditions."
+        },
+        {
+          "q": "The far north of Nigeria has a ___ climate.",
+          "options": [
+            "very wet equatorial",
+            "cold polar",
+            "hot, dry (Sahel)",
+            "snowy"
+          ],
+          "answer": 2,
+          "hint": "Desert edge.",
+          "explain": "It is dry."
+        },
+        {
+          "q": "A place where weather is measured is a…",
+          "options": [
+            "weather station",
+            "farm",
+            "bank",
+            "library"
+          ],
+          "answer": 0,
+          "hint": "Instruments.",
+          "explain": "Weather station."
+        },
+        {
+          "q": "The amount of water vapour in the air is…",
+          "options": [
+            "humidity",
+            "pressure",
+            "temperature",
+            "rainfall"
+          ],
+          "answer": 0,
+          "hint": "Moisture.",
+          "explain": "Humidity."
+        },
+        {
+          "q": "Sunshine hours are measured with a…",
+          "options": [
+            "sunshine recorder",
+            "rain gauge",
+            "barometer",
+            "wind vane"
+          ],
+          "answer": 0,
+          "hint": "Sun.",
+          "explain": "Campbell–Stokes recorder."
+        },
+        {
+          "q": "Clouds form when water vapour…",
+          "options": [
+            "heats and disappears",
+            "freezes into rocks",
+            "turns to salt",
+            "cools and condenses"
+          ],
+          "answer": 3,
+          "hint": "Condensation.",
+          "explain": "Vapour condenses."
+        },
+        {
+          "q": "Climate change is mainly linked to more…",
+          "options": [
+            "trees",
+            "rainwater",
+            "greenhouse gases",
+            "clean air"
+          ],
+          "answer": 2,
+          "hint": "Warming.",
+          "explain": "Greenhouse gases trap heat."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An anemometer measures…",
+          "options": [
+            "rainfall",
+            "humidity",
+            "air pressure",
+            "wind speed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Anemometers spin in the wind."
+        },
+        {
+          "q": "A falling barometer reading often means…",
+          "options": [
+            "it will be very dry",
+            "rain may be coming",
+            "it is midnight",
+            "the wind has stopped"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Falling pressure often brings rain."
+        },
+        {
+          "q": "Which describes climate rather than weather?",
+          "options": [
+            "Kano is usually hot and dry",
+            "It is raining today",
+            "It is windy this morning",
+            "A storm hit last night"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Climate is the long-term pattern."
+        },
+        {
+          "q": "High humidity makes us feel…",
+          "options": [
+            "very cold",
+            "sticky because sweat evaporates slowly",
+            "dry",
+            "light"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moist air slows evaporation of sweat."
+        },
+        {
+          "q": "Which state gets more rain each year?",
+          "options": [
+            "Sokoto",
+            "Katsina",
+            "Rivers",
+            "Borno"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The south gets the most rain."
+        },
+        {
+          "q": "Which instrument measures the temperature of the air?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "barometer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Thermometers measure temperature."
+        },
+        {
+          "q": "The dry season in northern Nigeria is longer than in the south because…",
+          "options": [
+            "it has more trees",
+            "it is farther from the Atlantic",
+            "it is near the sea",
+            "it is colder"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moist winds reach the south first."
+        },
+        {
+          "q": "Clouds are made of…",
+          "options": [
+            "smoke only",
+            "cotton",
+            "dust only",
+            "tiny water droplets or ice crystals"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Clouds are condensed water."
         }
       ]
     },
@@ -2393,6 +7406,224 @@
           "answer": 3,
           "hint": "Spread weight.",
           "explain": "Walk on sand."
+        },
+        {
+          "q": "A polar bear’s thick fur is an adaptation to…",
+          "options": [
+            "cold",
+            "heat",
+            "water only",
+            "darkness"
+          ],
+          "answer": 0,
+          "hint": "Insulation.",
+          "explain": "It keeps the bear warm."
+        },
+        {
+          "q": "Fish have streamlined bodies to…",
+          "options": [
+            "fly",
+            "move easily through water",
+            "climb trees",
+            "dig"
+          ],
+          "answer": 1,
+          "hint": "Shape.",
+          "explain": "Streamlining reduces drag."
+        },
+        {
+          "q": "Desert plants have small or spiny leaves to…",
+          "options": [
+            "catch insects",
+            "make more food",
+            "attract birds",
+            "reduce water loss"
+          ],
+          "answer": 3,
+          "hint": "Save water.",
+          "explain": "Less surface loses less water."
+        },
+        {
+          "q": "Birds have hollow bones to…",
+          "options": [
+            "swim faster",
+            "store food",
+            "be light for flying",
+            "dig burrows"
+          ],
+          "answer": 2,
+          "hint": "Flight.",
+          "explain": "Light bones help flight."
+        },
+        {
+          "q": "A habitat on land is…",
+          "options": [
+            "aquatic",
+            "marine only",
+            "aerial",
+            "terrestrial"
+          ],
+          "answer": 3,
+          "hint": "Land.",
+          "explain": "Terrestrial."
+        },
+        {
+          "q": "Ducks have webbed feet to…",
+          "options": [
+            "swim",
+            "climb",
+            "run fast",
+            "dig"
+          ],
+          "answer": 0,
+          "hint": "Paddles.",
+          "explain": "Webbed feet push water."
+        },
+        {
+          "q": "Mangrove roots that stick out of the mud help the trees to…",
+          "options": [
+            "catch fish",
+            "make fruit",
+            "breathe in waterlogged soil",
+            "climb"
+          ],
+          "answer": 2,
+          "hint": "Aerial roots.",
+          "explain": "They take in air."
+        },
+        {
+          "q": "Animals that are active at night are…",
+          "options": [
+            "nocturnal",
+            "diurnal",
+            "aquatic",
+            "arboreal"
+          ],
+          "answer": 0,
+          "hint": "Night.",
+          "explain": "Nocturnal."
+        },
+        {
+          "q": "Chameleons change colour to…",
+          "options": [
+            "camouflage",
+            "breathe",
+            "swim",
+            "fly"
+          ],
+          "answer": 0,
+          "hint": "Hide.",
+          "explain": "Camouflage hides them."
+        },
+        {
+          "q": "Monkeys have long tails and grasping hands to…",
+          "options": [
+            "live in trees",
+            "swim deep",
+            "burrow",
+            "live in deserts"
+          ],
+          "answer": 0,
+          "hint": "Arboreal.",
+          "explain": "They help climbing."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do cacti have spines instead of broad leaves?",
+          "options": [
+            "to make more food",
+            "to attract bees",
+            "to swim",
+            "to reduce water loss"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spines lose little water."
+        },
+        {
+          "q": "Gills take in oxygen that is dissolved in…",
+          "options": [
+            "soil",
+            "sand",
+            "water",
+            "oil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gills extract dissolved oxygen."
+        },
+        {
+          "q": "Mangrove swamps in Nigeria are found mainly in the…",
+          "options": [
+            "Niger Delta",
+            "Sahel",
+            "Jos Plateau",
+            "Sokoto"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mangroves grow in coastal swamps."
+        },
+        {
+          "q": "A river is an example of a(n)…",
+          "options": [
+            "terrestrial habitat",
+            "desert habitat",
+            "aquatic habitat",
+            "arboreal habitat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rivers are aquatic."
+        },
+        {
+          "q": "A camel’s wide feet help it to…",
+          "options": [
+            "swim",
+            "climb trees",
+            "dig burrows",
+            "walk on sand without sinking"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wide feet spread its weight."
+        },
+        {
+          "q": "Owls have large eyes to…",
+          "options": [
+            "see at night",
+            "swim",
+            "dig",
+            "smell"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Big eyes gather light at night."
+        },
+        {
+          "q": "A frog’s colour that matches its surroundings is…",
+          "options": [
+            "camouflage",
+            "migration",
+            "hibernation",
+            "pollination"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Camouflage helps it hide."
+        },
+        {
+          "q": "Water lilies have air spaces in their stems to…",
+          "options": [
+            "sink",
+            "climb",
+            "store sand",
+            "float"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Air spaces keep them afloat."
         }
       ]
     }
