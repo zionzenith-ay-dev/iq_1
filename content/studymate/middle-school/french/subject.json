@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -115,6 +114,224 @@
           "answer": 1,
           "hint": "Habiter = to live.",
           "explain": "J’habite à = I live in."
+        },
+        {
+          "q": "“Au revoir” means…",
+          "options": [
+            "goodbye",
+            "hello",
+            "thank you",
+            "please"
+          ],
+          "answer": 0,
+          "hint": "Leaving.",
+          "explain": "Goodbye."
+        },
+        {
+          "q": "“S’il vous plaît” means…",
+          "options": [
+            "thank you",
+            "sorry",
+            "welcome",
+            "please"
+          ],
+          "answer": 3,
+          "hint": "Polite.",
+          "explain": "Please."
+        },
+        {
+          "q": "“Je m’appelle Ada” means…",
+          "options": [
+            "I am Ada’s friend",
+            "I call Ada",
+            "My name is Ada",
+            "Ada is here"
+          ],
+          "answer": 2,
+          "hint": "Name.",
+          "explain": "My name is."
+        },
+        {
+          "q": "“Enchanté” is said when…",
+          "options": [
+            "leaving",
+            "eating",
+            "meeting someone for the first time",
+            "sleeping"
+          ],
+          "answer": 2,
+          "hint": "Introductions.",
+          "explain": "Pleased to meet you."
+        },
+        {
+          "q": "How do you say “I live in Lagos”?",
+          "options": [
+            "Je suis Lagos.",
+            "J’ai Lagos.",
+            "Je vais Lagos.",
+            "J’habite à Lagos."
+          ],
+          "answer": 3,
+          "hint": "Habiter.",
+          "explain": "J’habite à."
+        },
+        {
+          "q": "“Salut” is…",
+          "options": [
+            "an informal hello or bye",
+            "a formal greeting",
+            "thank you",
+            "goodnight only"
+          ],
+          "answer": 0,
+          "hint": "Informal.",
+          "explain": "Hi/bye."
+        },
+        {
+          "q": "“Je vais bien, merci” means…",
+          "options": [
+            "I am fine, thank you",
+            "I am going, thanks",
+            "I am sad",
+            "Goodbye"
+          ],
+          "answer": 0,
+          "hint": "Reply.",
+          "explain": "Fine."
+        },
+        {
+          "q": "“Bonne nuit” means…",
+          "options": [
+            "good night",
+            "good morning",
+            "good afternoon",
+            "good day"
+          ],
+          "answer": 0,
+          "hint": "Bedtime.",
+          "explain": "Good night."
+        },
+        {
+          "q": "“Comment tu t’appelles ?” asks…",
+          "options": [
+            "your age",
+            "where you live",
+            "how you are",
+            "your name"
+          ],
+          "answer": 3,
+          "hint": "Question.",
+          "explain": "Name."
+        },
+        {
+          "q": "“Voici mon ami Tunde” means…",
+          "options": [
+            "Tunde is my teacher",
+            "Here is my friend Tunde",
+            "Tunde is not here",
+            "Goodbye Tunde"
+          ],
+          "answer": 1,
+          "hint": "Introducing.",
+          "explain": "Here is."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Good morning” in French is…",
+          "options": [
+            "Bonsoir",
+            "Bonjour",
+            "Bonne nuit",
+            "Au revoir"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bonjour is used in the day."
+        },
+        {
+          "q": "“Merci beaucoup” means…",
+          "options": [
+            "thank you very much",
+            "you are welcome",
+            "goodbye",
+            "excuse me"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Beaucoup means very much."
+        },
+        {
+          "q": "How do you say “My name is Musa”?",
+          "options": [
+            "Je m’appelle Musa.",
+            "J’ai Musa.",
+            "Je suis appelle Musa.",
+            "Mon nom Musa est."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Je m’appelle introduces your name."
+        },
+        {
+          "q": "“Quel âge as-tu ?” asks…",
+          "options": [
+            "where you live",
+            "your name",
+            "how old you are",
+            "how you are"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Âge means age."
+        },
+        {
+          "q": "How do you say “I am ten years old”?",
+          "options": [
+            "Je suis dix ans.",
+            "J’ai dix ans.",
+            "J’ai dix années vieux.",
+            "Je dix ans."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Age uses avoir."
+        },
+        {
+          "q": "“À demain” means…",
+          "options": [
+            "good evening",
+            "see you never",
+            "see you tomorrow",
+            "good morning"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Demain means tomorrow."
+        },
+        {
+          "q": "“Pardon” or “Excusez-moi” means…",
+          "options": [
+            "thank you",
+            "hello",
+            "excuse me / sorry",
+            "please"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They are polite apologies."
+        },
+        {
+          "q": "“Où habites-tu ?” asks…",
+          "options": [
+            "how old you are",
+            "where you live",
+            "what your name is",
+            "what you like"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Habiter means live."
         }
       ]
     },
@@ -215,6 +432,224 @@
           "answer": 1,
           "hint": "Months are not capitalised.",
           "explain": "French months take lower case: janvier."
+        },
+        {
+          "q": "What is “douze”?",
+          "options": [
+            "12",
+            "2",
+            "20",
+            "13"
+          ],
+          "answer": 0,
+          "hint": "Numbers.",
+          "explain": "12."
+        },
+        {
+          "q": "70 in French is…",
+          "options": [
+            "septante",
+            "soixante-dix",
+            "sept-dix",
+            "soixante"
+          ],
+          "answer": 1,
+          "hint": "French 70.",
+          "explain": "60 + 10."
+        },
+        {
+          "q": "“Vendredi” is…",
+          "options": [
+            "Monday",
+            "Sunday",
+            "Friday",
+            "Tuesday"
+          ],
+          "answer": 2,
+          "hint": "Days.",
+          "explain": "Friday."
+        },
+        {
+          "q": "“Il est midi” means…",
+          "options": [
+            "It is midnight",
+            "It is morning",
+            "It is six",
+            "It is midday"
+          ],
+          "answer": 3,
+          "hint": "Time.",
+          "explain": "Noon."
+        },
+        {
+          "q": "“janvier” is…",
+          "options": [
+            "January",
+            "June",
+            "July",
+            "February"
+          ],
+          "answer": 0,
+          "hint": "Months.",
+          "explain": "January."
+        },
+        {
+          "q": "What is “trente” ?",
+          "options": [
+            "13",
+            "3",
+            "30",
+            "300"
+          ],
+          "answer": 2,
+          "hint": "Numbers.",
+          "explain": "30."
+        },
+        {
+          "q": "“Il est trois heures et quart” means…",
+          "options": [
+            "It is quarter to three",
+            "It is quarter past three",
+            "It is half past three",
+            "It is three o’clock"
+          ],
+          "answer": 1,
+          "hint": "Time.",
+          "explain": "Quarter past."
+        },
+        {
+          "q": "100 in French is…",
+          "options": [
+            "mille",
+            "cent",
+            "dix",
+            "cinquante"
+          ],
+          "answer": 1,
+          "hint": "Numbers.",
+          "explain": "Cent."
+        },
+        {
+          "q": "“Dimanche” is…",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Thursday"
+          ],
+          "answer": 1,
+          "hint": "Days.",
+          "explain": "Sunday."
+        },
+        {
+          "q": "“Quelle heure est-il ?” asks…",
+          "options": [
+            "the date",
+            "the day",
+            "the weather",
+            "the time"
+          ],
+          "answer": 3,
+          "hint": "Question.",
+          "explain": "Time."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is “vingt” ?",
+          "options": [
+            "2",
+            "12",
+            "200",
+            "20"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vingt = 20."
+        },
+        {
+          "q": "90 in French is…",
+          "options": [
+            "neuf-dix",
+            "nonante-dix",
+            "quatre-vingt-dix",
+            "quatre-dix"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "4 × 20 + 10."
+        },
+        {
+          "q": "“Lundi” is…",
+          "options": [
+            "Friday",
+            "Sunday",
+            "Wednesday",
+            "Monday"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lundi = Monday."
+        },
+        {
+          "q": "“Il est six heures” means…",
+          "options": [
+            "It is half past six",
+            "It is six minutes",
+            "It is six o’clock",
+            "It is sixteen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Heures = o’clock."
+        },
+        {
+          "q": "“août” is…",
+          "options": [
+            "April",
+            "October",
+            "June",
+            "August"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Août = August."
+        },
+        {
+          "q": "What is “cinquante” ?",
+          "options": [
+            "15",
+            "5",
+            "50",
+            "500"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cinquante = 50."
+        },
+        {
+          "q": "“Il est quatre heures moins le quart” means…",
+          "options": [
+            "It is quarter to four",
+            "It is quarter past four",
+            "It is four o’clock",
+            "It is half past four"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Moins le quart = quarter to."
+        },
+        {
+          "q": "Days of the week in French are written…",
+          "options": [
+            "with capital letters",
+            "in italics",
+            "with small letters",
+            "in numbers only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "No capitals for days."
         }
       ]
     },
@@ -315,6 +750,224 @@
           "answer": 2,
           "hint": "Plural possessive.",
           "explain": "Mes parents."
+        },
+        {
+          "q": "“Le père” means…",
+          "options": [
+            "the mother",
+            "the father",
+            "the brother",
+            "the uncle"
+          ],
+          "answer": 1,
+          "hint": "Family.",
+          "explain": "Father."
+        },
+        {
+          "q": "Choose the correct form: ___ sœur",
+          "options": [
+            "mon",
+            "mes",
+            "le",
+            "ma"
+          ],
+          "answer": 3,
+          "hint": "Feminine.",
+          "explain": "Ma."
+        },
+        {
+          "q": "“Le stylo” is a…",
+          "options": [
+            "pen",
+            "ruler",
+            "bag",
+            "desk"
+          ],
+          "answer": 0,
+          "hint": "Classroom.",
+          "explain": "Pen."
+        },
+        {
+          "q": "“J’aime les maths” means…",
+          "options": [
+            "I like maths",
+            "I hate maths",
+            "I teach maths",
+            "I do maths badly"
+          ],
+          "answer": 0,
+          "hint": "Likes.",
+          "explain": "I like."
+        },
+        {
+          "q": "“La grand-mère” means…",
+          "options": [
+            "the aunt",
+            "the mother",
+            "the cousin",
+            "the grandmother"
+          ],
+          "answer": 3,
+          "hint": "Family.",
+          "explain": "Grandmother."
+        },
+        {
+          "q": "“La règle” is a…",
+          "options": [
+            "rubber",
+            "ruler",
+            "pen",
+            "book"
+          ],
+          "answer": 1,
+          "hint": "Classroom.",
+          "explain": "Ruler."
+        },
+        {
+          "q": "“L’oncle” means…",
+          "options": [
+            "the uncle",
+            "the aunt",
+            "the cousin",
+            "the son"
+          ],
+          "answer": 0,
+          "hint": "Family.",
+          "explain": "Uncle."
+        },
+        {
+          "q": "Choose the correct form: ___ livres",
+          "options": [
+            "mon",
+            "ma",
+            "un",
+            "mes"
+          ],
+          "answer": 3,
+          "hint": "Plural.",
+          "explain": "Mes."
+        },
+        {
+          "q": "“Le professeur” means…",
+          "options": [
+            "the pupil",
+            "the head",
+            "the teacher",
+            "the cook"
+          ],
+          "answer": 2,
+          "hint": "School.",
+          "explain": "Teacher."
+        },
+        {
+          "q": "“L’histoire” as a subject is…",
+          "options": [
+            "English",
+            "maths",
+            "history",
+            "science"
+          ],
+          "answer": 2,
+          "hint": "Subjects.",
+          "explain": "History."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Le frère” means…",
+          "options": [
+            "the sister",
+            "the father",
+            "the brother",
+            "the son"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Frère = brother."
+        },
+        {
+          "q": "Choose the correct form: ___ père",
+          "options": [
+            "ma",
+            "mon",
+            "mes",
+            "une"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Père is masculine."
+        },
+        {
+          "q": "“Le sac” is a…",
+          "options": [
+            "pencil",
+            "chair",
+            "board",
+            "bag"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sac = bag."
+        },
+        {
+          "q": "“La tante” means…",
+          "options": [
+            "the uncle",
+            "the aunt",
+            "the mother",
+            "the cousin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Tante = aunt."
+        },
+        {
+          "q": "“J’adore l’anglais” means…",
+          "options": [
+            "I love English",
+            "I hate English",
+            "I teach English",
+            "I speak no English"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Adorer = love."
+        },
+        {
+          "q": "“L’élève” means…",
+          "options": [
+            "the teacher",
+            "the principal",
+            "the gate",
+            "the pupil"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Élève = pupil."
+        },
+        {
+          "q": "Choose the correct form: ___ cousines",
+          "options": [
+            "mon",
+            "ma",
+            "le",
+            "mes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plural uses mes."
+        },
+        {
+          "q": "“La gomme” is a…",
+          "options": [
+            "rubber (eraser)",
+            "ruler",
+            "pen",
+            "bag"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Gomme = eraser."
         }
       ]
     },
@@ -415,6 +1068,224 @@
           "answer": 1,
           "hint": "It has me/m’.",
           "explain": "S’habiller is reflexive."
+        },
+        {
+          "q": "Je ___ (regarder) la télé.",
+          "options": [
+            "regardes",
+            "regardons",
+            "regarde",
+            "regardent"
+          ],
+          "answer": 2,
+          "hint": "-er ending.",
+          "explain": "Regarde."
+        },
+        {
+          "q": "“Je me lève” means…",
+          "options": [
+            "I get up",
+            "I go to bed",
+            "I wash",
+            "I eat"
+          ],
+          "answer": 0,
+          "hint": "Reflexive.",
+          "explain": "Get up."
+        },
+        {
+          "q": "Vous ___ (aimer) le riz.",
+          "options": [
+            "aime",
+            "aimez",
+            "aimons",
+            "aiment"
+          ],
+          "answer": 1,
+          "hint": "-er ending.",
+          "explain": "Aimez."
+        },
+        {
+          "q": "“D’abord” means…",
+          "options": [
+            "finally",
+            "then",
+            "first",
+            "never"
+          ],
+          "answer": 2,
+          "hint": "Sequence.",
+          "explain": "First."
+        },
+        {
+          "q": "“Je prends le petit déjeuner” means…",
+          "options": [
+            "I have breakfast",
+            "I have dinner",
+            "I go to school",
+            "I sleep"
+          ],
+          "answer": 0,
+          "hint": "Routine.",
+          "explain": "Breakfast."
+        },
+        {
+          "q": "Tu ___ (écouter) la radio.",
+          "options": [
+            "écoute",
+            "écoutons",
+            "écoutes",
+            "écoutez"
+          ],
+          "answer": 2,
+          "hint": "-er ending.",
+          "explain": "Écoutes."
+        },
+        {
+          "q": "“Je me brosse les dents” means…",
+          "options": [
+            "I brush my teeth",
+            "I wash my hair",
+            "I eat sweets",
+            "I comb my hair"
+          ],
+          "answer": 0,
+          "hint": "Reflexive.",
+          "explain": "Brush teeth."
+        },
+        {
+          "q": "“Ensuite” means…",
+          "options": [
+            "next / then",
+            "first",
+            "finally",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "Sequence.",
+          "explain": "Then."
+        },
+        {
+          "q": "Elle ___ (travailler) à Abuja.",
+          "options": [
+            "travaille",
+            "travailles",
+            "travaillons",
+            "travaillent"
+          ],
+          "answer": 0,
+          "hint": "-er ending.",
+          "explain": "Travaille."
+        },
+        {
+          "q": "“Je vais à l’école” means…",
+          "options": [
+            "I go to school",
+            "I leave school",
+            "I like school",
+            "I teach school"
+          ],
+          "answer": 0,
+          "hint": "Aller.",
+          "explain": "Go to school."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Il ___ (manger) du pain.",
+          "options": [
+            "manges",
+            "mange",
+            "mangeons",
+            "mangez"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Il takes -e."
+        },
+        {
+          "q": "“Je me lave” means…",
+          "options": [
+            "I get up",
+            "I go to bed",
+            "I dress up",
+            "I wash myself"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Se laver = to wash."
+        },
+        {
+          "q": "Elles ___ (danser) bien.",
+          "options": [
+            "danse",
+            "dansons",
+            "dansent",
+            "dansez"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ils/elles take -ent."
+        },
+        {
+          "q": "“Puis” means…",
+          "options": [
+            "first",
+            "never",
+            "then",
+            "always"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Puis = then."
+        },
+        {
+          "q": "Nous ___ (habiter) à Kano.",
+          "options": [
+            "habite",
+            "habitez",
+            "habitons",
+            "habitent"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Nous takes -ons."
+        },
+        {
+          "q": "“Je m’habille” means…",
+          "options": [
+            "I wash",
+            "I sleep",
+            "I eat",
+            "I get dressed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "S’habiller = to dress."
+        },
+        {
+          "q": "“Le soir, je fais mes devoirs” means…",
+          "options": [
+            "In the morning I play",
+            "At night I sleep",
+            "I never do homework",
+            "In the evening I do my homework"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Le soir = evening."
+        },
+        {
+          "q": "Which word means “at first, firstly”?",
+          "options": [
+            "enfin",
+            "d’abord",
+            "puis",
+            "ensuite"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "D’abord = first."
         }
       ]
     },
@@ -515,6 +1386,224 @@
           "answer": 1,
           "hint": "Before a vowel.",
           "explain": "De l’eau."
+        },
+        {
+          "q": "“Le pain” is…",
+          "options": [
+            "rice",
+            "milk",
+            "bread",
+            "meat"
+          ],
+          "answer": 2,
+          "hint": "Food.",
+          "explain": "Bread."
+        },
+        {
+          "q": "Some milk:",
+          "options": [
+            "de la lait",
+            "des lait",
+            "du lait",
+            "de lait"
+          ],
+          "answer": 2,
+          "hint": "Masculine.",
+          "explain": "Du lait."
+        },
+        {
+          "q": "A bottle of water:",
+          "options": [
+            "une bouteille de l’eau",
+            "une bouteille des eau",
+            "une bouteille d’eau",
+            "un bouteille eau"
+          ],
+          "answer": 2,
+          "hint": "Quantity + de.",
+          "explain": "D’eau."
+        },
+        {
+          "q": "“Je voudrais des bananes” means…",
+          "options": [
+            "I have bananas",
+            "I hate bananas",
+            "I sell bananas",
+            "I would like some bananas"
+          ],
+          "answer": 3,
+          "hint": "Request.",
+          "explain": "Would like."
+        },
+        {
+          "q": "“La viande” is…",
+          "options": [
+            "meat",
+            "fish",
+            "bread",
+            "fruit"
+          ],
+          "answer": 0,
+          "hint": "Food.",
+          "explain": "Meat."
+        },
+        {
+          "q": "Some jam (la confiture):",
+          "options": [
+            "du confiture",
+            "de la confiture",
+            "des confiture",
+            "le confiture"
+          ],
+          "answer": 1,
+          "hint": "Feminine.",
+          "explain": "De la."
+        },
+        {
+          "q": "“Ça coûte cinq cents nairas” means…",
+          "options": [
+            "It costs 5 naira",
+            "It costs 50 naira",
+            "It costs 500 naira",
+            "It is free"
+          ],
+          "answer": 2,
+          "hint": "Price.",
+          "explain": "500."
+        },
+        {
+          "q": "“Les légumes” are…",
+          "options": [
+            "fruits",
+            "vegetables",
+            "drinks",
+            "sweets"
+          ],
+          "answer": 1,
+          "hint": "Food.",
+          "explain": "Vegetables."
+        },
+        {
+          "q": "“Le marché” is…",
+          "options": [
+            "the market",
+            "the shop owner",
+            "the money",
+            "the bag"
+          ],
+          "answer": 0,
+          "hint": "Shopping.",
+          "explain": "Market."
+        },
+        {
+          "q": "“J’ai faim” means…",
+          "options": [
+            "I am thirsty",
+            "I am tired",
+            "I am hungry",
+            "I am full"
+          ],
+          "answer": 2,
+          "hint": "Avoir faim.",
+          "explain": "Hungry."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Le riz” is…",
+          "options": [
+            "rice",
+            "bread",
+            "fish",
+            "milk"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Riz = rice."
+        },
+        {
+          "q": "Some chicken (le poulet):",
+          "options": [
+            "de la poulet",
+            "des poulet",
+            "de poulet",
+            "du poulet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Masculine uses du."
+        },
+        {
+          "q": "A packet of biscuits:",
+          "options": [
+            "un paquet de biscuits",
+            "un paquet des biscuits",
+            "un paquet du biscuits",
+            "un paquet biscuits"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "After quantities use de."
+        },
+        {
+          "q": "“J’ai soif” means…",
+          "options": [
+            "I am hungry",
+            "I am sleepy",
+            "I am thirsty",
+            "I am cold"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Avoir soif = be thirsty."
+        },
+        {
+          "q": "“Les fruits” are…",
+          "options": [
+            "vegetables",
+            "drinks",
+            "meats",
+            "fruits"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fruits."
+        },
+        {
+          "q": "Some oranges:",
+          "options": [
+            "du oranges",
+            "de la oranges",
+            "des oranges",
+            "le oranges"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plural uses des."
+        },
+        {
+          "q": "“Je voudrais un kilo de tomates” means…",
+          "options": [
+            "I sell tomatoes",
+            "I would like a kilo of tomatoes",
+            "I have no tomatoes",
+            "Tomatoes are expensive"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Voudrais = would like."
+        },
+        {
+          "q": "“C’est trop cher !” means…",
+          "options": [
+            "It is cheap!",
+            "It is free!",
+            "It is delicious!",
+            "It is too expensive!"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cher = expensive."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 2,
           "hint": "Masculine plural adds -s.",
           "explain": "Petits."
+        },
+        {
+          "q": "Dear (to a boy named Emeka):",
+          "options": [
+            "Chère Emeka",
+            "Chers Emeka",
+            "Cher’s Emeka",
+            "Cher Emeka"
+          ],
+          "answer": 3,
+          "hint": "Masculine.",
+          "explain": "Cher."
+        },
+        {
+          "q": "“Il fait chaud” means…",
+          "options": [
+            "It is cold",
+            "It is hot",
+            "It is raining",
+            "It is windy"
+          ],
+          "answer": 1,
+          "hint": "Weather.",
+          "explain": "Hot."
+        },
+        {
+          "q": "Il est ___ (grand).",
+          "options": [
+            "grande",
+            "grand",
+            "grands",
+            "grandes"
+          ],
+          "answer": 1,
+          "hint": "Masc. singular.",
+          "explain": "Grand."
+        },
+        {
+          "q": "“Amitiés” at the end of a note means…",
+          "options": [
+            "dear",
+            "best wishes",
+            "hello",
+            "sorry"
+          ],
+          "answer": 1,
+          "hint": "Closing.",
+          "explain": "Best wishes."
+        },
+        {
+          "q": "Elles sont ___ (content).",
+          "options": [
+            "content",
+            "contente",
+            "contentes",
+            "contents"
+          ],
+          "answer": 2,
+          "hint": "Fem. plural.",
+          "explain": "Contentes."
+        },
+        {
+          "q": "A postcard often begins with…",
+          "options": [
+            "Au revoir",
+            "Merci",
+            "Bonne nuit",
+            "Cher / Chère …"
+          ],
+          "answer": 3,
+          "hint": "Opening.",
+          "explain": "Dear."
+        },
+        {
+          "q": "“Je suis en vacances” means…",
+          "options": [
+            "I am at school",
+            "I am sick",
+            "I am late",
+            "I am on holiday"
+          ],
+          "answer": 3,
+          "hint": "Holidays.",
+          "explain": "On holiday."
+        },
+        {
+          "q": "Elle est ___ (petit).",
+          "options": [
+            "petit",
+            "petits",
+            "petite",
+            "petites"
+          ],
+          "answer": 2,
+          "hint": "Fem. singular.",
+          "explain": "Petite."
+        },
+        {
+          "q": "“Bises” at the end of a note means…",
+          "options": [
+            "goodbye forever",
+            "sorry",
+            "love / kisses",
+            "hello"
+          ],
+          "answer": 2,
+          "hint": "Closing.",
+          "explain": "Love."
+        },
+        {
+          "q": "“La plage est belle” means…",
+          "options": [
+            "The house is big",
+            "The sea is cold",
+            "The beach is beautiful",
+            "The beach is dirty"
+          ],
+          "answer": 2,
+          "hint": "Description.",
+          "explain": "Beach."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Dear (to a girl named Ngozi):",
+          "options": [
+            "Cher Ngozi",
+            "Chers Ngozi",
+            "Chère Ngozi",
+            "Chéri Ngozi"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Feminine takes -e."
+        },
+        {
+          "q": "“Il fait beau” means…",
+          "options": [
+            "It is raining",
+            "It is cold",
+            "The weather is nice",
+            "It is night"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Beau = fine."
+        },
+        {
+          "q": "Ils sont ___ (grand).",
+          "options": [
+            "grands",
+            "grand",
+            "grande",
+            "grandes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Masculine plural adds -s."
+        },
+        {
+          "q": "Elle est ___ (heureux).",
+          "options": [
+            "heureux",
+            "heureuse",
+            "heureuses",
+            "heureuxe"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "-eux becomes -euse."
+        },
+        {
+          "q": "“À bientôt” at the end of a note means…",
+          "options": [
+            "good morning",
+            "thank you",
+            "see you soon",
+            "dear"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bientôt = soon."
+        },
+        {
+          "q": "“Je m’amuse bien” means…",
+          "options": [
+            "I am bored",
+            "I am sick",
+            "I am lost",
+            "I am having fun"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "S’amuser = have fun."
+        },
+        {
+          "q": "Which is a correct ending for a postcard to a friend?",
+          "options": [
+            "Monsieur, Ada",
+            "Bonjour, Ada",
+            "Amitiés, Ada",
+            "Merci Ada Monsieur"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amitiés closes notes."
+        },
+        {
+          "q": "“Le soleil brille” means…",
+          "options": [
+            "The sun is shining",
+            "The rain falls",
+            "The wind blows",
+            "The moon is up"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Briller = shine."
         }
       ]
     },
@@ -713,6 +2020,224 @@
           "answer": 1,
           "hint": "Hook.",
           "explain": "Cédille."
+        },
+        {
+          "q": "In \"petit\", the final t is…",
+          "options": [
+            "pronounced strongly",
+            "doubled",
+            "like d",
+            "silent"
+          ],
+          "answer": 3,
+          "hint": "Silent consonants.",
+          "explain": "Silent."
+        },
+        {
+          "q": "The accent in \"è\" is the…",
+          "options": [
+            "acute accent",
+            "circumflex",
+            "cedilla",
+            "grave accent"
+          ],
+          "answer": 3,
+          "hint": "Accents.",
+          "explain": "Grave."
+        },
+        {
+          "q": "The accent in \"ê\" is the…",
+          "options": [
+            "grave",
+            "acute",
+            "circumflex",
+            "cedilla"
+          ],
+          "answer": 2,
+          "hint": "Accents.",
+          "explain": "Circumflex."
+        },
+        {
+          "q": "\"ou\" in \"vous\" sounds like…",
+          "options": [
+            "ow",
+            "oo",
+            "oh",
+            "uh"
+          ],
+          "answer": 1,
+          "hint": "Sounds.",
+          "explain": "oo."
+        },
+        {
+          "q": "The letter \"j\" in \"je\" sounds like the \"s\" in…",
+          "options": [
+            "sun",
+            "sit",
+            "measure",
+            "bus"
+          ],
+          "answer": 2,
+          "hint": "Sound.",
+          "explain": "/ʒ/."
+        },
+        {
+          "q": "\"ç\" in \"garçon\" sounds like…",
+          "options": [
+            "s",
+            "k",
+            "ch",
+            "g"
+          ],
+          "answer": 0,
+          "hint": "Cedilla.",
+          "explain": "s."
+        },
+        {
+          "q": "The French \"r\" is pronounced…",
+          "options": [
+            "at the back of the throat",
+            "with a rolled tongue tip always",
+            "silently always",
+            "like w"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Throat."
+        },
+        {
+          "q": "\"au\" in \"jaune\" sounds like…",
+          "options": [
+            "ow",
+            "ah",
+            "ee",
+            "oh"
+          ],
+          "answer": 3,
+          "hint": "Sound.",
+          "explain": "oh."
+        },
+        {
+          "q": "In \"chat\", \"ch\" sounds like…",
+          "options": [
+            "ch in church",
+            "sh",
+            "k",
+            "s"
+          ],
+          "answer": 1,
+          "hint": "Sound.",
+          "explain": "sh."
+        },
+        {
+          "q": "The two dots in \"ë\" (Noël) are called a…",
+          "options": [
+            "cedilla",
+            "acute",
+            "tréma",
+            "grave"
+          ],
+          "answer": 2,
+          "hint": "Accents.",
+          "explain": "Tréma."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The accent in \"é\" (café) is the…",
+          "options": [
+            "grave accent",
+            "acute accent",
+            "circumflex",
+            "cedilla"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "é has an acute accent."
+        },
+        {
+          "q": "In \"grand\", the final d is…",
+          "options": [
+            "silent",
+            "pronounced",
+            "like t",
+            "doubled"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Final consonants are often silent."
+        },
+        {
+          "q": "\"gn\" in \"montagne\" sounds like…",
+          "options": [
+            "g in go",
+            "n only",
+            "gn in sign",
+            "ny in canyon"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "gn = /ɲ/."
+        },
+        {
+          "q": "The cedilla is found under the letter…",
+          "options": [
+            "e",
+            "c",
+            "a",
+            "o"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "ç has a cedilla."
+        },
+        {
+          "q": "\"eau\" in \"bateau\" sounds like…",
+          "options": [
+            "ee",
+            "oh",
+            "ah",
+            "ow"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Eau = /o/."
+        },
+        {
+          "q": "\"in\" in \"vin\" sounds…",
+          "options": [
+            "like English \"in\"",
+            "silent",
+            "nasal",
+            "like \"een\""
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "French \"in\" is a nasal vowel."
+        },
+        {
+          "q": "\"ui\" in \"huit\" sounds like…",
+          "options": [
+            "you",
+            "wee",
+            "oy",
+            "eye"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Huit = /ɥit/."
+        },
+        {
+          "q": "\"ille\" in \"fille\" sounds like…",
+          "options": [
+            "ill as in English",
+            "eel",
+            "isle",
+            "ee-y (as in \"fee-yuh\")"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fille = /fij/."
         }
       ]
     },
@@ -811,6 +2336,224 @@
           "answer": 0,
           "hint": "-eau → -eaux.",
           "explain": "gâteaux."
+        },
+        {
+          "q": "\"___ garçon\" (boy, m), definite",
+          "options": [
+            "le",
+            "la",
+            "les",
+            "une"
+          ],
+          "answer": 0,
+          "hint": "Masculine.",
+          "explain": "Le."
+        },
+        {
+          "q": "\"___ table\" (f), indefinite",
+          "options": [
+            "une",
+            "un",
+            "le",
+            "des"
+          ],
+          "answer": 0,
+          "hint": "Feminine.",
+          "explain": "Une."
+        },
+        {
+          "q": "\"___ école\" (school, f), definite",
+          "options": [
+            "la",
+            "le",
+            "l’",
+            "les"
+          ],
+          "answer": 2,
+          "hint": "Vowel.",
+          "explain": "L’."
+        },
+        {
+          "q": "The plural of \"un livre\" is…",
+          "options": [
+            "les livre",
+            "un livres",
+            "des livre",
+            "des livres"
+          ],
+          "answer": 3,
+          "hint": "Plural.",
+          "explain": "Des livres."
+        },
+        {
+          "q": "Most nouns ending in -tion are…",
+          "options": [
+            "masculine",
+            "plural",
+            "neuter",
+            "feminine"
+          ],
+          "answer": 3,
+          "hint": "Gender.",
+          "explain": "Feminine."
+        },
+        {
+          "q": "\"___ fille\" (girl, f), definite",
+          "options": [
+            "le",
+            "un",
+            "la",
+            "des"
+          ],
+          "answer": 2,
+          "hint": "Feminine.",
+          "explain": "La."
+        },
+        {
+          "q": "The plural of \"le chat\" is…",
+          "options": [
+            "le chats",
+            "les chats",
+            "les chat",
+            "des chat"
+          ],
+          "answer": 1,
+          "hint": "Plural.",
+          "explain": "Les chats."
+        },
+        {
+          "q": "\"___ arbre\" (tree, m), definite",
+          "options": [
+            "le",
+            "la",
+            "une",
+            "l’"
+          ],
+          "answer": 3,
+          "hint": "Vowel.",
+          "explain": "L’."
+        },
+        {
+          "q": "The plural of \"un animal\" is…",
+          "options": [
+            "des animaux",
+            "des animals",
+            "un animaux",
+            "des animales"
+          ],
+          "answer": 0,
+          "hint": "-al → -aux.",
+          "explain": "Animaux."
+        },
+        {
+          "q": "Most nouns ending in -age are…",
+          "options": [
+            "masculine",
+            "feminine",
+            "plural",
+            "neuter"
+          ],
+          "answer": 0,
+          "hint": "Gender.",
+          "explain": "Masculine."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"___ voiture\" (car, f), definite",
+          "options": [
+            "le",
+            "la",
+            "les",
+            "un"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Voiture is feminine."
+        },
+        {
+          "q": "\"___ stylo\" (pen, m), indefinite",
+          "options": [
+            "un",
+            "une",
+            "la",
+            "des"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Stylo is masculine."
+        },
+        {
+          "q": "\"___ ami\" (friend, m), definite",
+          "options": [
+            "l’",
+            "le",
+            "la",
+            "un"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Elide before a vowel."
+        },
+        {
+          "q": "The plural of \"un oiseau\" is…",
+          "options": [
+            "des oiseaus",
+            "un oiseaux",
+            "des oiseau",
+            "des oiseaux"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "-eau adds -x."
+        },
+        {
+          "q": "The indefinite plural article is…",
+          "options": [
+            "les",
+            "des",
+            "le",
+            "une"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Des = some."
+        },
+        {
+          "q": "\"___ porte\" (door, f), indefinite",
+          "options": [
+            "une",
+            "un",
+            "le",
+            "des"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Porte is feminine."
+        },
+        {
+          "q": "The plural of \"la fenêtre\" is…",
+          "options": [
+            "la fenêtres",
+            "des fenêtre",
+            "les fenêtres",
+            "les fenêtre"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Les + -s."
+        },
+        {
+          "q": "\"La nation\" is feminine because…",
+          "options": [
+            "most -tion nouns are feminine",
+            "it starts with n",
+            "it is plural",
+            "it is a verb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The -tion rule."
         }
       ]
     },
@@ -909,6 +2652,224 @@
           "answer": 1,
           "hint": "You (pl.) have.",
           "explain": "avez."
+        },
+        {
+          "q": "\"Je ___ content.\" (être)",
+          "options": [
+            "es",
+            "est",
+            "sommes",
+            "suis"
+          ],
+          "answer": 3,
+          "hint": "Être.",
+          "explain": "Suis."
+        },
+        {
+          "q": "\"Il ___ un vélo.\" (avoir)",
+          "options": [
+            "as",
+            "a",
+            "ont",
+            "avez"
+          ],
+          "answer": 1,
+          "hint": "Avoir.",
+          "explain": "A."
+        },
+        {
+          "q": "\"Vous ___ fatigués.\" (être)",
+          "options": [
+            "es",
+            "êtes",
+            "sont",
+            "sommes"
+          ],
+          "answer": 1,
+          "hint": "Être.",
+          "explain": "Êtes."
+        },
+        {
+          "q": "\"Nous ___ une maison.\" (avoir)",
+          "options": [
+            "avez",
+            "avons",
+            "ont",
+            "ai"
+          ],
+          "answer": 1,
+          "hint": "Avoir.",
+          "explain": "Avons."
+        },
+        {
+          "q": "\"Elle ___ nigériane.\" (être)",
+          "options": [
+            "est",
+            "es",
+            "suis",
+            "sont"
+          ],
+          "answer": 0,
+          "hint": "Être.",
+          "explain": "Est."
+        },
+        {
+          "q": "\"Tu ___ grand.\" (être)",
+          "options": [
+            "es",
+            "est",
+            "suis",
+            "êtes"
+          ],
+          "answer": 0,
+          "hint": "Être.",
+          "explain": "Es."
+        },
+        {
+          "q": "\"Ils ___ deux chats.\" (avoir)",
+          "options": [
+            "sont",
+            "avons",
+            "ont",
+            "a"
+          ],
+          "answer": 2,
+          "hint": "Avoir.",
+          "explain": "Ont."
+        },
+        {
+          "q": "\"Elle a douze ans\" means…",
+          "options": [
+            "She has twelve books",
+            "She was twelve",
+            "She is late",
+            "She is twelve"
+          ],
+          "answer": 3,
+          "hint": "Age.",
+          "explain": "Twelve years old."
+        },
+        {
+          "q": "\"être\" means…",
+          "options": [
+            "to have",
+            "to go",
+            "to be",
+            "to do"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "To be."
+        },
+        {
+          "q": "\"avoir\" means…",
+          "options": [
+            "to be",
+            "to go",
+            "to have",
+            "to make"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "To have."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Je ___ un stylo.\" (avoir)",
+          "options": [
+            "as",
+            "ai",
+            "a",
+            "avons"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "J’ai = I have."
+        },
+        {
+          "q": "\"Elle ___ intelligente.\" (être)",
+          "options": [
+            "es",
+            "suis",
+            "sont",
+            "est"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Elle est."
+        },
+        {
+          "q": "\"Vous ___ une voiture.\" (avoir)",
+          "options": [
+            "avons",
+            "ont",
+            "as",
+            "avez"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vous avez."
+        },
+        {
+          "q": "\"Nous ___ amis.\" (être)",
+          "options": [
+            "êtes",
+            "sont",
+            "suis",
+            "sommes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nous sommes."
+        },
+        {
+          "q": "\"Ils ___ faim.\" (avoir)",
+          "options": [
+            "sont",
+            "avons",
+            "ont",
+            "a"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Avoir faim; ils ont."
+        },
+        {
+          "q": "\"Tu ___ quel âge ?\" (avoir)",
+          "options": [
+            "a",
+            "ai",
+            "avez",
+            "as"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tu as."
+        },
+        {
+          "q": "\"Je ___ en classe.\" (être)",
+          "options": [
+            "ai",
+            "est",
+            "sommes",
+            "suis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Je suis."
+        },
+        {
+          "q": "\"J’ai froid\" means…",
+          "options": [
+            "I am hot",
+            "I have a cold drink",
+            "I was cold",
+            "I am cold"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Avoir froid = be cold."
         }
       ]
     },
@@ -1007,6 +2968,224 @@
           "answer": 0,
           "hint": "Keep e.",
           "explain": "mangeons."
+        },
+        {
+          "q": "\"Il ___ le piano.\" (jouer)",
+          "options": [
+            "joues",
+            "joue",
+            "jouons",
+            "jouent"
+          ],
+          "answer": 1,
+          "hint": "-er.",
+          "explain": "Joue."
+        },
+        {
+          "q": "\"Nous ___ en français.\" (parler)",
+          "options": [
+            "parlez",
+            "parlons",
+            "parlent",
+            "parle"
+          ],
+          "answer": 1,
+          "hint": "-er.",
+          "explain": "Parlons."
+        },
+        {
+          "q": "\"Ils ___ la télé.\" (regarder)",
+          "options": [
+            "regardent",
+            "regarde",
+            "regardez",
+            "regardons"
+          ],
+          "answer": 0,
+          "hint": "-er.",
+          "explain": "Regardent."
+        },
+        {
+          "q": "\"Tu ___ à Abuja ?\" (habiter)",
+          "options": [
+            "habite",
+            "habitez",
+            "habites",
+            "habitent"
+          ],
+          "answer": 2,
+          "hint": "-er.",
+          "explain": "Habites."
+        },
+        {
+          "q": "The ending for \"vous\" with -er verbs is…",
+          "options": [
+            "-ez",
+            "-ons",
+            "-ent",
+            "-es"
+          ],
+          "answer": 0,
+          "hint": "Endings.",
+          "explain": "-ez."
+        },
+        {
+          "q": "\"Je ___ mon ami.\" (aider)",
+          "options": [
+            "aides",
+            "aide",
+            "aidons",
+            "aident"
+          ],
+          "answer": 1,
+          "hint": "-er.",
+          "explain": "Aide."
+        },
+        {
+          "q": "In \"ils parlent\", the -ent ending is…",
+          "options": [
+            "silent",
+            "pronounced \"ent\"",
+            "pronounced \"ant\"",
+            "doubled"
+          ],
+          "answer": 0,
+          "hint": "Sound.",
+          "explain": "Silent."
+        },
+        {
+          "q": "\"Elle ___ une lettre.\" (envoyer — like regular forms here: envoie)",
+          "options": [
+            "envoies",
+            "envoie",
+            "envoyons",
+            "envoient"
+          ],
+          "answer": 1,
+          "hint": "Il/elle form.",
+          "explain": "Envoie."
+        },
+        {
+          "q": "The stem of \"chanter\" is…",
+          "options": [
+            "chante-",
+            "chant-",
+            "chanter-",
+            "ch-"
+          ],
+          "answer": 1,
+          "hint": "Stem.",
+          "explain": "Remove -er."
+        },
+        {
+          "q": "\"Nous ___ nos devoirs.\" (commencer)",
+          "options": [
+            "commencons",
+            "commençons",
+            "commencez",
+            "commencent"
+          ],
+          "answer": 1,
+          "hint": "Spelling.",
+          "explain": "Ç keeps s sound."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Vous ___ bien.\" (chanter)",
+          "options": [
+            "chantons",
+            "chantent",
+            "chante",
+            "chantez"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vous takes -ez."
+        },
+        {
+          "q": "\"Je ___ la musique.\" (écouter)",
+          "options": [
+            "écoutes",
+            "écoute",
+            "écoutons",
+            "écoutent"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Je takes -e."
+        },
+        {
+          "q": "\"Ils ___ au marché.\" (arriver)",
+          "options": [
+            "arrive",
+            "arrivez",
+            "arrivent",
+            "arrivons"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ils take -ent."
+        },
+        {
+          "q": "\"Tu ___ le football.\" (regarder)",
+          "options": [
+            "regardes",
+            "regarde",
+            "regardez",
+            "regardent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tu takes -es."
+        },
+        {
+          "q": "\"Nous ___ ensemble.\" (travailler)",
+          "options": [
+            "travaillons",
+            "travaillez",
+            "travaillent",
+            "travaille"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nous takes -ons."
+        },
+        {
+          "q": "The ending for \"nous\" with -er verbs is…",
+          "options": [
+            "-ons",
+            "-ez",
+            "-ent",
+            "-e"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nous → -ons."
+        },
+        {
+          "q": "The stem of \"danser\" is…",
+          "options": [
+            "danse-",
+            "danser-",
+            "dans-",
+            "d-"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Remove -er."
+        },
+        {
+          "q": "\"Elle ___ sa mère.\" (aimer)",
+          "options": [
+            "aimes",
+            "aimons",
+            "aiment",
+            "aime"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Elle takes -e."
         }
       ]
     },
@@ -1105,6 +3284,224 @@
           "answer": 0,
           "hint": "Ends in e.",
           "explain": "Does not change."
+        },
+        {
+          "q": "\"un garçon ___\" (grand)",
+          "options": [
+            "grande",
+            "grand",
+            "grands",
+            "grandes"
+          ],
+          "answer": 1,
+          "hint": "Masc. sing.",
+          "explain": "Grand."
+        },
+        {
+          "q": "\"des filles ___\" (intelligent)",
+          "options": [
+            "intelligent",
+            "intelligentes",
+            "intelligente",
+            "intelligents"
+          ],
+          "answer": 1,
+          "hint": "Fem. plural.",
+          "explain": "Intelligentes."
+        },
+        {
+          "q": "The feminine of \"vieux\" is…",
+          "options": [
+            "vieuxe",
+            "vieilles only",
+            "vieux",
+            "vieille"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Vieille."
+        },
+        {
+          "q": "\"une ___ maison\" (grand)",
+          "options": [
+            "grand",
+            "grands",
+            "grande",
+            "grandes"
+          ],
+          "answer": 2,
+          "hint": "BAGS, fem.",
+          "explain": "Grande."
+        },
+        {
+          "q": "Most French adjectives go…",
+          "options": [
+            "before the noun",
+            "after the noun",
+            "at the start of the sentence",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "Position.",
+          "explain": "After."
+        },
+        {
+          "q": "The feminine of \"blanc\" is…",
+          "options": [
+            "blance",
+            "blanque",
+            "blanc",
+            "blanche"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Blanche."
+        },
+        {
+          "q": "\"des maisons ___\" (blanc)",
+          "options": [
+            "blanches",
+            "blanc",
+            "blancs",
+            "blanche"
+          ],
+          "answer": 0,
+          "hint": "Fem. plural.",
+          "explain": "Blanches."
+        },
+        {
+          "q": "\"un ___ livre\" (bon)",
+          "options": [
+            "bonne",
+            "bons",
+            "bonnes",
+            "bon"
+          ],
+          "answer": 3,
+          "hint": "BAGS.",
+          "explain": "Bon."
+        },
+        {
+          "q": "The feminine of \"nouveau\" is…",
+          "options": [
+            "nouveaue",
+            "nouvelles",
+            "nouvelle",
+            "nouveau"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "Nouvelle."
+        },
+        {
+          "q": "\"un chat ___\" (noir)",
+          "options": [
+            "noire",
+            "noirs",
+            "noires",
+            "noir"
+          ],
+          "answer": 3,
+          "hint": "Masc. sing.",
+          "explain": "Noir."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"une fille ___\" (sportif)",
+          "options": [
+            "sportive",
+            "sportif",
+            "sportifs",
+            "sportives"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "-if → -ive."
+        },
+        {
+          "q": "\"des garçons ___\" (fort)",
+          "options": [
+            "fort",
+            "forts",
+            "forte",
+            "fortes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Masculine plural adds -s."
+        },
+        {
+          "q": "The feminine of \"bon\" is…",
+          "options": [
+            "bone",
+            "bons",
+            "bonne",
+            "bon"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Double n plus -e."
+        },
+        {
+          "q": "\"un ___ ami\" (nouveau)",
+          "options": [
+            "nouveau",
+            "nouvelle",
+            "nouveaux",
+            "nouvel"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nouveau becomes nouvel before a vowel."
+        },
+        {
+          "q": "Which adjective goes before the noun?",
+          "options": [
+            "petit",
+            "rouge",
+            "intelligent",
+            "français"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Size adjectives (BAGS) go before."
+        },
+        {
+          "q": "\"des chemises ___\" (vert)",
+          "options": [
+            "vert",
+            "verts",
+            "verte",
+            "vertes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Feminine plural."
+        },
+        {
+          "q": "The feminine of \"gentil\" is…",
+          "options": [
+            "gentille",
+            "gentile",
+            "gentil",
+            "gentilles only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Double l plus -e."
+        },
+        {
+          "q": "\"un ___ garçon\" (beau)",
+          "options": [
+            "beau",
+            "belle",
+            "beaux",
+            "belles"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Masculine form before a consonant."
         }
       ]
     },
@@ -1203,6 +3600,224 @@
           "answer": 3,
           "hint": "porter.",
           "explain": "I wear."
+        },
+        {
+          "q": "\"rouge\" means…",
+          "options": [
+            "red",
+            "blue",
+            "green",
+            "yellow"
+          ],
+          "answer": 0,
+          "hint": "Colour.",
+          "explain": "Red."
+        },
+        {
+          "q": "\"un pantalon\" is…",
+          "options": [
+            "a shirt",
+            "a hat",
+            "a skirt",
+            "trousers"
+          ],
+          "answer": 3,
+          "hint": "Clothes.",
+          "explain": "Trousers."
+        },
+        {
+          "q": "\"bleu\" means…",
+          "options": [
+            "black",
+            "blue",
+            "brown",
+            "grey"
+          ],
+          "answer": 1,
+          "hint": "Colour.",
+          "explain": "Blue."
+        },
+        {
+          "q": "\"une chemise\" is a…",
+          "options": [
+            "skirt",
+            "shirt",
+            "shoe",
+            "sock"
+          ],
+          "answer": 1,
+          "hint": "Clothes.",
+          "explain": "Shirt."
+        },
+        {
+          "q": "\"une jupe\" is a…",
+          "options": [
+            "jacket",
+            "dress",
+            "tie",
+            "skirt"
+          ],
+          "answer": 3,
+          "hint": "Clothes.",
+          "explain": "Skirt."
+        },
+        {
+          "q": "\"noir\" means…",
+          "options": [
+            "white",
+            "red",
+            "black",
+            "pink"
+          ],
+          "answer": 2,
+          "hint": "Colour.",
+          "explain": "Black."
+        },
+        {
+          "q": "\"Elle porte une robe jaune\" means…",
+          "options": [
+            "She buys a yellow dress",
+            "She is wearing a yellow dress",
+            "She wears a red skirt",
+            "She has a yellow bag"
+          ],
+          "answer": 1,
+          "hint": "Description.",
+          "explain": "Yellow dress."
+        },
+        {
+          "q": "\"un chapeau\" is a…",
+          "options": [
+            "coat",
+            "belt",
+            "hat",
+            "glove"
+          ],
+          "answer": 2,
+          "hint": "Clothes.",
+          "explain": "Hat."
+        },
+        {
+          "q": "\"des chaussettes\" are…",
+          "options": [
+            "shoes",
+            "shirts",
+            "trousers",
+            "socks"
+          ],
+          "answer": 3,
+          "hint": "Clothes.",
+          "explain": "Socks."
+        },
+        {
+          "q": "\"une veste verte\" — verte agrees because veste is…",
+          "options": [
+            "feminine",
+            "masculine",
+            "plural",
+            "a verb"
+          ],
+          "answer": 0,
+          "hint": "Agreement.",
+          "explain": "Feminine."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"jaune\" means…",
+          "options": [
+            "green",
+            "purple",
+            "grey",
+            "yellow"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Jaune = yellow."
+        },
+        {
+          "q": "\"une cravate\" is a…",
+          "options": [
+            "skirt",
+            "hat",
+            "tie",
+            "belt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cravate = tie."
+        },
+        {
+          "q": "\"gris\" means…",
+          "options": [
+            "grey",
+            "green",
+            "pink",
+            "brown"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Gris = grey."
+        },
+        {
+          "q": "\"un manteau\" is a…",
+          "options": [
+            "shirt",
+            "coat",
+            "sock",
+            "shoe"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Manteau = coat."
+        },
+        {
+          "q": "\"des chaussures noires\" are…",
+          "options": [
+            "white shoes",
+            "black socks",
+            "black shirts",
+            "black shoes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Chaussures = shoes."
+        },
+        {
+          "q": "\"Il porte un uniforme\" means…",
+          "options": [
+            "He buys a uniform",
+            "He hates uniforms",
+            "He is wearing a uniform",
+            "He washes a uniform"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Porter = wear."
+        },
+        {
+          "q": "\"rose\" means…",
+          "options": [
+            "pink",
+            "red",
+            "purple",
+            "orange"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rose = pink."
+        },
+        {
+          "q": "\"un sac marron\" — marron does not change because…",
+          "options": [
+            "it is a verb",
+            "it is invariable",
+            "it is plural",
+            "it is feminine"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Marron is invariable."
         }
       ]
     },
@@ -1301,6 +3916,224 @@
           "answer": 3,
           "hint": "French months.",
           "explain": "A small letter."
+        },
+        {
+          "q": "\"Il fait chaud\" means…",
+          "options": [
+            "It is hot",
+            "It is cold",
+            "It is raining",
+            "It is windy"
+          ],
+          "answer": 0,
+          "hint": "Weather.",
+          "explain": "Hot."
+        },
+        {
+          "q": "\"Il y a du vent\" means…",
+          "options": [
+            "It is sunny",
+            "It is foggy",
+            "It is windy",
+            "It is snowing"
+          ],
+          "answer": 2,
+          "hint": "Weather.",
+          "explain": "Windy."
+        },
+        {
+          "q": "\"Il neige\" means…",
+          "options": [
+            "It is raining",
+            "It is hot",
+            "It is sunny",
+            "It is snowing"
+          ],
+          "answer": 3,
+          "hint": "Weather.",
+          "explain": "Snowing."
+        },
+        {
+          "q": "\"l’hiver\" is…",
+          "options": [
+            "summer",
+            "spring",
+            "winter",
+            "autumn"
+          ],
+          "answer": 2,
+          "hint": "Seasons.",
+          "explain": "Winter."
+        },
+        {
+          "q": "\"le printemps\" is…",
+          "options": [
+            "summer",
+            "winter",
+            "spring",
+            "autumn"
+          ],
+          "answer": 2,
+          "hint": "Seasons.",
+          "explain": "Spring."
+        },
+        {
+          "q": "\"Il y a des nuages\" means…",
+          "options": [
+            "It is clear",
+            "It is snowing",
+            "It is cloudy",
+            "It is hot"
+          ],
+          "answer": 2,
+          "hint": "Weather.",
+          "explain": "Cloudy."
+        },
+        {
+          "q": "\"Quel temps fait-il ?\" asks about…",
+          "options": [
+            "the time",
+            "the date",
+            "the weather",
+            "your age"
+          ],
+          "answer": 2,
+          "hint": "Question.",
+          "explain": "Weather."
+        },
+        {
+          "q": "The dry season in French is…",
+          "options": [
+            "la saison des pluies",
+            "la saison sèche",
+            "l’hiver",
+            "le printemps"
+          ],
+          "answer": 1,
+          "hint": "Seasons.",
+          "explain": "Dry season."
+        },
+        {
+          "q": "\"Il fait du soleil\" means…",
+          "options": [
+            "It is cloudy",
+            "It is sunny",
+            "It is cold",
+            "It is raining"
+          ],
+          "answer": 1,
+          "hint": "Weather.",
+          "explain": "Sunny."
+        },
+        {
+          "q": "\"juin\" is…",
+          "options": [
+            "July",
+            "June",
+            "January",
+            "August"
+          ],
+          "answer": 1,
+          "hint": "Months.",
+          "explain": "June."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Il fait beau\" means…",
+          "options": [
+            "It is raining",
+            "It is snowing",
+            "It is foggy",
+            "The weather is fine"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Beau = fine weather."
+        },
+        {
+          "q": "\"l’automne\" is…",
+          "options": [
+            "winter",
+            "spring",
+            "summer",
+            "autumn"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Automne = autumn."
+        },
+        {
+          "q": "\"Il y a de l’orage\" means…",
+          "options": [
+            "It is sunny",
+            "It is snowing",
+            "It is calm",
+            "There is a storm"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Orage = storm."
+        },
+        {
+          "q": "\"Il fait chaud et sec\" describes the…",
+          "options": [
+            "dry season",
+            "rainy season",
+            "winter",
+            "snow season"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hot and dry."
+        },
+        {
+          "q": "\"Il fait mauvais\" means…",
+          "options": [
+            "The weather is fine",
+            "It is hot",
+            "It is sunny",
+            "The weather is bad"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mauvais = bad."
+        },
+        {
+          "q": "\"juillet\" is…",
+          "options": [
+            "June",
+            "July",
+            "January",
+            "April"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Juillet = July."
+        },
+        {
+          "q": "\"Il y a du brouillard\" means…",
+          "options": [
+            "It is foggy",
+            "It is windy",
+            "It is sunny",
+            "It is raining"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Brouillard = fog."
+        },
+        {
+          "q": "In Nigeria, \"la saison des pluies\" is…",
+          "options": [
+            "the dry season",
+            "winter",
+            "spring",
+            "the rainy season"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pluie = rain."
         }
       ]
     },
@@ -1399,6 +4232,224 @@
           "answer": 2,
           "hint": "Living room.",
           "explain": "Sitting room."
+        },
+        {
+          "q": "\"la chambre\" is the…",
+          "options": [
+            "kitchen",
+            "bathroom",
+            "bedroom",
+            "garden"
+          ],
+          "answer": 2,
+          "hint": "Rooms.",
+          "explain": "Bedroom."
+        },
+        {
+          "q": "\"la salle de bains\" is the…",
+          "options": [
+            "bathroom",
+            "dining room",
+            "bedroom",
+            "garage"
+          ],
+          "answer": 0,
+          "hint": "Rooms.",
+          "explain": "Bathroom."
+        },
+        {
+          "q": "\"sur la chaise\" means…",
+          "options": [
+            "on the chair",
+            "under the chair",
+            "beside the chair",
+            "in the chair"
+          ],
+          "answer": 0,
+          "hint": "Preposition.",
+          "explain": "On."
+        },
+        {
+          "q": "\"la fenêtre\" is the…",
+          "options": [
+            "door",
+            "wall",
+            "window",
+            "floor"
+          ],
+          "answer": 2,
+          "hint": "House.",
+          "explain": "Window."
+        },
+        {
+          "q": "\"le jardin\" is the…",
+          "options": [
+            "garden",
+            "garage",
+            "kitchen",
+            "roof"
+          ],
+          "answer": 0,
+          "hint": "House.",
+          "explain": "Garden."
+        },
+        {
+          "q": "\"dans la cuisine\" means…",
+          "options": [
+            "under the kitchen",
+            "near the kitchen",
+            "in the kitchen",
+            "on the kitchen"
+          ],
+          "answer": 2,
+          "hint": "Preposition.",
+          "explain": "In."
+        },
+        {
+          "q": "\"la table\" is a…",
+          "options": [
+            "chair",
+            "bed",
+            "cupboard",
+            "table"
+          ],
+          "answer": 3,
+          "hint": "Furniture.",
+          "explain": "Table."
+        },
+        {
+          "q": "\"Il y a trois chambres\" means…",
+          "options": [
+            "There is one bedroom",
+            "I have three beds",
+            "There are three bedrooms",
+            "Three rooms are small"
+          ],
+          "answer": 2,
+          "hint": "Il y a.",
+          "explain": "There are."
+        },
+        {
+          "q": "\"à côté de\" means…",
+          "options": [
+            "under",
+            "next to",
+            "on",
+            "inside"
+          ],
+          "answer": 1,
+          "hint": "Preposition.",
+          "explain": "Next to."
+        },
+        {
+          "q": "\"la porte\" is the…",
+          "options": [
+            "window",
+            "roof",
+            "stairs",
+            "door"
+          ],
+          "answer": 3,
+          "hint": "House.",
+          "explain": "Door."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"la salle à manger\" is the…",
+          "options": [
+            "bathroom",
+            "bedroom",
+            "dining room",
+            "garage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Manger = eat."
+        },
+        {
+          "q": "\"la chaise\" is a…",
+          "options": [
+            "table",
+            "bed",
+            "wardrobe",
+            "chair"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Chaise = chair."
+        },
+        {
+          "q": "\"sur le lit\" means…",
+          "options": [
+            "under the bed",
+            "in the bed",
+            "near the bed",
+            "on the bed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sur = on."
+        },
+        {
+          "q": "\"le toit\" is the…",
+          "options": [
+            "floor",
+            "wall",
+            "roof",
+            "door"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Toit = roof."
+        },
+        {
+          "q": "\"devant la maison\" means…",
+          "options": [
+            "behind the house",
+            "inside the house",
+            "under the house",
+            "in front of the house"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Devant = in front of."
+        },
+        {
+          "q": "\"Il y a un chat sous la chaise\" means…",
+          "options": [
+            "The cat is on the chair",
+            "The chair is under the cat",
+            "There is a cat under the chair",
+            "There are cats in the chair"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sous = under."
+        },
+        {
+          "q": "\"derrière\" means…",
+          "options": [
+            "in front of",
+            "on",
+            "next to",
+            "behind"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Derrière = behind."
+        },
+        {
+          "q": "\"le garage\" is where you keep the…",
+          "options": [
+            "bed",
+            "food",
+            "books",
+            "car"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cars go in garages."
         }
       ]
     },
@@ -1497,6 +4548,224 @@
           "answer": 1,
           "hint": "Distance.",
           "explain": "Far."
+        },
+        {
+          "q": "\"tournez à gauche\" means…",
+          "options": [
+            "turn left",
+            "turn right",
+            "go straight on",
+            "stop"
+          ],
+          "answer": 0,
+          "hint": "Directions.",
+          "explain": "Left."
+        },
+        {
+          "q": "\"la banque\" is the…",
+          "options": [
+            "bakery",
+            "bus stop",
+            "beach",
+            "bank"
+          ],
+          "answer": 3,
+          "hint": "Places.",
+          "explain": "Bank."
+        },
+        {
+          "q": "\"la boulangerie\" sells…",
+          "options": [
+            "medicine",
+            "books",
+            "bread",
+            "shoes"
+          ],
+          "answer": 2,
+          "hint": "Places.",
+          "explain": "Bread."
+        },
+        {
+          "q": "\"près de\" means…",
+          "options": [
+            "far from",
+            "near",
+            "behind",
+            "opposite"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Near."
+        },
+        {
+          "q": "\"l’hôpital\" is the…",
+          "options": [
+            "hospital",
+            "hotel",
+            "school",
+            "church"
+          ],
+          "answer": 0,
+          "hint": "Places.",
+          "explain": "Hospital."
+        },
+        {
+          "q": "\"Où est la gare ?\" means…",
+          "options": [
+            "Where is the station?",
+            "Where is the bank?",
+            "Where is the school?",
+            "Where is the market?"
+          ],
+          "answer": 0,
+          "hint": "Gare.",
+          "explain": "Station."
+        },
+        {
+          "q": "\"la poste\" is the…",
+          "options": [
+            "police station",
+            "post office",
+            "park",
+            "pharmacy"
+          ],
+          "answer": 1,
+          "hint": "Places.",
+          "explain": "Post office."
+        },
+        {
+          "q": "\"en face de\" means…",
+          "options": [
+            "next to",
+            "near",
+            "far from",
+            "opposite"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Opposite."
+        },
+        {
+          "q": "\"le parc\" is the…",
+          "options": [
+            "car park only",
+            "park",
+            "market",
+            "church"
+          ],
+          "answer": 1,
+          "hint": "Places.",
+          "explain": "Park."
+        },
+        {
+          "q": "\"Prenez la deuxième rue à droite\" means…",
+          "options": [
+            "Take the first left",
+            "Go straight on",
+            "Take the second street on the right",
+            "Turn back"
+          ],
+          "answer": 2,
+          "hint": "Directions.",
+          "explain": "Second right."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"traversez la rue\" means…",
+          "options": [
+            "turn the street",
+            "leave the street",
+            "cross the street",
+            "close the street"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Traverser = cross."
+        },
+        {
+          "q": "\"l’église\" is the…",
+          "options": [
+            "school",
+            "church",
+            "market",
+            "hospital"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Église = church."
+        },
+        {
+          "q": "\"la gare routière\" is the…",
+          "options": [
+            "bus station (motor park)",
+            "train station only",
+            "airport",
+            "port"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Gare routière = bus station."
+        },
+        {
+          "q": "\"C’est loin ?\" means…",
+          "options": [
+            "Is it near?",
+            "Is it far?",
+            "Is it open?",
+            "Is it cheap?"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Loin = far."
+        },
+        {
+          "q": "\"la mosquée\" is the…",
+          "options": [
+            "museum",
+            "market",
+            "hotel",
+            "mosque"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mosquée = mosque."
+        },
+        {
+          "q": "\"la librairie\" sells…",
+          "options": [
+            "bread",
+            "medicine",
+            "meat",
+            "books"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Librairie = bookshop."
+        },
+        {
+          "q": "\"Allez tout droit, puis tournez à droite\" means…",
+          "options": [
+            "Turn left then stop",
+            "Go back then left",
+            "Go straight on, then turn right",
+            "Turn right then left"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tout droit = straight."
+        },
+        {
+          "q": "\"près de l’école\" means…",
+          "options": [
+            "far from the school",
+            "inside the school",
+            "near the school",
+            "behind the school"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Près de = near."
         }
       ]
     },
@@ -1595,6 +4864,224 @@
           "answer": 0,
           "hint": "Bike.",
           "explain": "By bicycle."
+        },
+        {
+          "q": "\"en bus\" means…",
+          "options": [
+            "on foot",
+            "by bus",
+            "by car",
+            "by train"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Bus."
+        },
+        {
+          "q": "\"en voiture\" means…",
+          "options": [
+            "by bike",
+            "by car",
+            "by boat",
+            "by plane"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Car."
+        },
+        {
+          "q": "\"en train\" means…",
+          "options": [
+            "by taxi",
+            "by plane",
+            "by train",
+            "on foot"
+          ],
+          "answer": 2,
+          "hint": "Transport.",
+          "explain": "Train."
+        },
+        {
+          "q": "\"un aller simple\" is a…",
+          "options": [
+            "one-way ticket",
+            "return ticket",
+            "bus stop",
+            "passport"
+          ],
+          "answer": 0,
+          "hint": "Tickets.",
+          "explain": "Single."
+        },
+        {
+          "q": "\"l’aéroport\" is the…",
+          "options": [
+            "station",
+            "port",
+            "garage",
+            "airport"
+          ],
+          "answer": 3,
+          "hint": "Places.",
+          "explain": "Airport."
+        },
+        {
+          "q": "\"Je vais à Accra en avion\" means…",
+          "options": [
+            "I live in Accra",
+            "I am going to Accra by plane",
+            "I am flying from Accra",
+            "I left Accra"
+          ],
+          "answer": 1,
+          "hint": "Travel.",
+          "explain": "By plane."
+        },
+        {
+          "q": "\"en bateau\" means…",
+          "options": [
+            "by boat",
+            "by bike",
+            "by bus",
+            "by car"
+          ],
+          "answer": 0,
+          "hint": "Transport.",
+          "explain": "Boat."
+        },
+        {
+          "q": "\"le billet\" is the…",
+          "options": [
+            "seat",
+            "ticket",
+            "bag",
+            "driver"
+          ],
+          "answer": 1,
+          "hint": "Travel.",
+          "explain": "Ticket."
+        },
+        {
+          "q": "\"à moto\" means…",
+          "options": [
+            "by bus",
+            "by motorbike",
+            "by car",
+            "on foot"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Motorbike."
+        },
+        {
+          "q": "\"le passeport\" is needed to…",
+          "options": [
+            "travel abroad",
+            "buy bread",
+            "go to school",
+            "watch TV"
+          ],
+          "answer": 0,
+          "hint": "Travel.",
+          "explain": "Abroad."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"en taxi\" means…",
+          "options": [
+            "by taxi",
+            "on foot",
+            "by train",
+            "by boat"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Taxi."
+        },
+        {
+          "q": "\"un aller-retour\" is a…",
+          "options": [
+            "single ticket",
+            "seat",
+            "return ticket",
+            "timetable"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Aller-retour = there and back."
+        },
+        {
+          "q": "\"Je vais à l’école à pied\" means…",
+          "options": [
+            "I walk to school",
+            "I drive to school",
+            "I take the bus",
+            "I cycle to school"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "À pied = on foot."
+        },
+        {
+          "q": "\"la gare\" is the…",
+          "options": [
+            "(train) station",
+            "airport",
+            "port",
+            "market"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Gare = station."
+        },
+        {
+          "q": "\"les vacances\" are the…",
+          "options": [
+            "tickets",
+            "trains",
+            "passports",
+            "holidays"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vacances = holidays."
+        },
+        {
+          "q": "\"Je voyage en avion\" means…",
+          "options": [
+            "I travel by bus",
+            "I travel by boat",
+            "I travel on foot",
+            "I travel by plane"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Avion = plane."
+        },
+        {
+          "q": "Which uses \"en\"?",
+          "options": [
+            "en bus",
+            "en pied",
+            "en vélo",
+            "en moto"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Enclosed vehicles take en."
+        },
+        {
+          "q": "\"la valise\" is a…",
+          "options": [
+            "ticket",
+            "timetable",
+            "taxi",
+            "suitcase"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Valise = suitcase."
         }
       ]
     },
@@ -1693,6 +5180,224 @@
           "answer": 3,
           "hint": "Books.",
           "explain": "to read."
+        },
+        {
+          "q": "\"J’aime lire\" means…",
+          "options": [
+            "I like reading",
+            "I hate reading",
+            "I like writing",
+            "I read well"
+          ],
+          "answer": 0,
+          "hint": "Likes.",
+          "explain": "Like reading."
+        },
+        {
+          "q": "\"Je joue au football\" means…",
+          "options": [
+            "I watch football",
+            "I play football",
+            "I hate football",
+            "I played football"
+          ],
+          "answer": 1,
+          "hint": "Jouer à.",
+          "explain": "Play."
+        },
+        {
+          "q": "\"Je joue de la guitare\" means…",
+          "options": [
+            "I buy a guitar",
+            "I hear a guitar",
+            "I hate guitars",
+            "I play the guitar"
+          ],
+          "answer": 3,
+          "hint": "Jouer de.",
+          "explain": "Play guitar."
+        },
+        {
+          "q": "\"Je déteste\" means…",
+          "options": [
+            "I love",
+            "I like",
+            "I prefer",
+            "I hate"
+          ],
+          "answer": 3,
+          "hint": "Dislikes.",
+          "explain": "Hate."
+        },
+        {
+          "q": "\"chanter\" means…",
+          "options": [
+            "to sing",
+            "to swim",
+            "to dance",
+            "to read"
+          ],
+          "answer": 0,
+          "hint": "Verb.",
+          "explain": "Sing."
+        },
+        {
+          "q": "\"le week-end\" means…",
+          "options": [
+            "the weekend",
+            "the morning",
+            "the week",
+            "the evening"
+          ],
+          "answer": 0,
+          "hint": "Time.",
+          "explain": "Weekend."
+        },
+        {
+          "q": "\"Je préfère dessiner\" means…",
+          "options": [
+            "I hate drawing",
+            "I draw badly",
+            "I never draw",
+            "I prefer drawing"
+          ],
+          "answer": 3,
+          "hint": "Preference.",
+          "explain": "Prefer."
+        },
+        {
+          "q": "\"faire du vélo\" means…",
+          "options": [
+            "to fix a bike",
+            "to go cycling",
+            "to buy a bike",
+            "to drive"
+          ],
+          "answer": 1,
+          "hint": "Activity.",
+          "explain": "Cycle."
+        },
+        {
+          "q": "\"regarder la télé\" means…",
+          "options": [
+            "to buy a TV",
+            "to fix the TV",
+            "to sell TVs",
+            "to watch TV"
+          ],
+          "answer": 3,
+          "hint": "Activity.",
+          "explain": "Watch TV."
+        },
+        {
+          "q": "\"Je n’aime pas danser\" means…",
+          "options": [
+            "I like dancing",
+            "I love dancing",
+            "I dance well",
+            "I don’t like dancing"
+          ],
+          "answer": 3,
+          "hint": "Negative.",
+          "explain": "Don’t like."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"J’aime nager\" means…",
+          "options": [
+            "I like running",
+            "I like swimming",
+            "I hate swimming",
+            "I swim badly"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nager = swim."
+        },
+        {
+          "q": "Playing basketball uses…",
+          "options": [
+            "jouer du basket",
+            "jouer au basket",
+            "jouer de basket",
+            "faire au basket"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sports use jouer à."
+        },
+        {
+          "q": "\"Je joue du piano\" means…",
+          "options": [
+            "I sell pianos",
+            "I hate the piano",
+            "I hear the piano",
+            "I play the piano"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Instruments use jouer de."
+        },
+        {
+          "q": "\"danser\" means…",
+          "options": [
+            "to sing",
+            "to dance",
+            "to swim",
+            "to cook"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Danser = dance."
+        },
+        {
+          "q": "\"J’adore la musique\" means…",
+          "options": [
+            "I hate music",
+            "I make music",
+            "I study music",
+            "I love music"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Adorer = love."
+        },
+        {
+          "q": "\"Mon passe-temps préféré\" means…",
+          "options": [
+            "my best friend",
+            "my favourite hobby",
+            "my free day",
+            "my homework"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Passe-temps = hobby."
+        },
+        {
+          "q": "\"Je ne joue jamais au tennis\" means…",
+          "options": [
+            "I always play tennis",
+            "I never play tennis",
+            "I play tennis badly",
+            "I like tennis"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ne… jamais = never."
+        },
+        {
+          "q": "\"faire la cuisine\" means…",
+          "options": [
+            "to cook",
+            "to clean",
+            "to shop",
+            "to read"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Faire la cuisine = cook."
         }
       ]
     },
@@ -1791,6 +5496,224 @@
           "answer": 0,
           "hint": "Sick.",
           "explain": "I am ill."
+        },
+        {
+          "q": "\"le bras\" is the…",
+          "options": [
+            "leg",
+            "hand",
+            "arm",
+            "foot"
+          ],
+          "answer": 2,
+          "hint": "Body.",
+          "explain": "Arm."
+        },
+        {
+          "q": "\"J’ai mal à la tête\" means…",
+          "options": [
+            "I have a toothache",
+            "I have a headache",
+            "My head is big",
+            "I am happy"
+          ],
+          "answer": 1,
+          "hint": "Avoir mal.",
+          "explain": "Headache."
+        },
+        {
+          "q": "\"le pied\" is the…",
+          "options": [
+            "foot",
+            "hand",
+            "knee",
+            "arm"
+          ],
+          "answer": 0,
+          "hint": "Body.",
+          "explain": "Foot."
+        },
+        {
+          "q": "\"les yeux\" are the…",
+          "options": [
+            "ears",
+            "teeth",
+            "eyes",
+            "lips"
+          ],
+          "answer": 2,
+          "hint": "Body.",
+          "explain": "Eyes."
+        },
+        {
+          "q": "\"J’ai mal au ventre\" means…",
+          "options": [
+            "I have a backache",
+            "I have a stomach ache",
+            "I am hungry",
+            "I am full"
+          ],
+          "answer": 1,
+          "hint": "Avoir mal au.",
+          "explain": "Stomach ache."
+        },
+        {
+          "q": "\"le médecin\" is the…",
+          "options": [
+            "nurse",
+            "doctor",
+            "pharmacist",
+            "dentist"
+          ],
+          "answer": 1,
+          "hint": "Health.",
+          "explain": "Doctor."
+        },
+        {
+          "q": "\"la bouche\" is the…",
+          "options": [
+            "mouth",
+            "nose",
+            "neck",
+            "cheek"
+          ],
+          "answer": 0,
+          "hint": "Body.",
+          "explain": "Mouth."
+        },
+        {
+          "q": "\"J’ai mal aux dents\" means…",
+          "options": [
+            "I have toothache",
+            "I have earache",
+            "I have a sore leg",
+            "I brushed my teeth"
+          ],
+          "answer": 0,
+          "hint": "Aux = plural.",
+          "explain": "Toothache."
+        },
+        {
+          "q": "\"le dos\" is the…",
+          "options": [
+            "front",
+            "chest",
+            "back",
+            "shoulder"
+          ],
+          "answer": 2,
+          "hint": "Body.",
+          "explain": "Back."
+        },
+        {
+          "q": "\"Je tousse\" means…",
+          "options": [
+            "I am coughing",
+            "I am sneezing",
+            "I am sleeping",
+            "I am running"
+          ],
+          "answer": 0,
+          "hint": "Symptom.",
+          "explain": "Cough."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"la jambe\" is the…",
+          "options": [
+            "leg",
+            "arm",
+            "head",
+            "hand"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Jambe = leg."
+        },
+        {
+          "q": "\"J’ai mal à la gorge\" means…",
+          "options": [
+            "I have a headache",
+            "I have a sore foot",
+            "I have a sore throat",
+            "I am thirsty"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Gorge = throat."
+        },
+        {
+          "q": "\"le nez\" is the…",
+          "options": [
+            "neck",
+            "nose",
+            "knee",
+            "ear"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nez = nose."
+        },
+        {
+          "q": "\"les oreilles\" are the…",
+          "options": [
+            "eyes",
+            "hands",
+            "ears",
+            "lips"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oreilles = ears."
+        },
+        {
+          "q": "\"J’ai mal au pied\" uses \"au\" because…",
+          "options": [
+            "pied is feminine",
+            "à + le = au",
+            "it is plural",
+            "it is a verb"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Au = à + le."
+        },
+        {
+          "q": "\"l’infirmière\" is the…",
+          "options": [
+            "doctor",
+            "patient",
+            "teacher",
+            "nurse"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Infirmière = nurse."
+        },
+        {
+          "q": "\"J’ai mal aux oreilles\" means…",
+          "options": [
+            "I have a headache",
+            "My eyes hurt",
+            "I hear well",
+            "I have earache"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oreilles = ears."
+        },
+        {
+          "q": "\"le genou\" is the…",
+          "options": [
+            "knee",
+            "elbow",
+            "shoulder",
+            "ankle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Genou = knee."
         }
       ]
     },
@@ -1889,6 +5812,224 @@
           "answer": 0,
           "hint": "Person.",
           "explain": "Who."
+        },
+        {
+          "q": "\"Où\" means…",
+          "options": [
+            "where",
+            "when",
+            "who",
+            "why"
+          ],
+          "answer": 0,
+          "hint": "Question word.",
+          "explain": "Where."
+        },
+        {
+          "q": "\"Comment\" means…",
+          "options": [
+            "how",
+            "what",
+            "where",
+            "who"
+          ],
+          "answer": 0,
+          "hint": "Question word.",
+          "explain": "How."
+        },
+        {
+          "q": "\"Que\" or \"Qu’est-ce que\" means…",
+          "options": [
+            "who",
+            "where",
+            "when",
+            "what"
+          ],
+          "answer": 3,
+          "hint": "Question word.",
+          "explain": "What."
+        },
+        {
+          "q": "\"Parce que\" means…",
+          "options": [
+            "because",
+            "why",
+            "when",
+            "but"
+          ],
+          "answer": 0,
+          "hint": "Answer.",
+          "explain": "Because."
+        },
+        {
+          "q": "\"Est-ce que tu aimes le riz ?\" means…",
+          "options": [
+            "You like rice.",
+            "Where is the rice?",
+            "Do you like rice?",
+            "Why rice?"
+          ],
+          "answer": 2,
+          "hint": "Est-ce que.",
+          "explain": "Yes/no."
+        },
+        {
+          "q": "\"Quel\" means…",
+          "options": [
+            "who",
+            "which / what (with a noun)",
+            "when",
+            "how much"
+          ],
+          "answer": 1,
+          "hint": "Question word.",
+          "explain": "Which."
+        },
+        {
+          "q": "Inversion of \"Tu parles français ?\" is…",
+          "options": [
+            "Tu-parles français ?",
+            "Français parles tu ?",
+            "Parles français tu ?",
+            "Parles-tu français ?"
+          ],
+          "answer": 3,
+          "hint": "Inversion.",
+          "explain": "Verb-subject."
+        },
+        {
+          "q": "\"À quelle heure ?\" means…",
+          "options": [
+            "How many?",
+            "Where?",
+            "With whom?",
+            "At what time?"
+          ],
+          "answer": 3,
+          "hint": "Time.",
+          "explain": "What time."
+        },
+        {
+          "q": "\"Combien de frères as-tu ?\" asks…",
+          "options": [
+            "how many brothers you have",
+            "your brother’s name",
+            "where your brother is",
+            "your brother’s age"
+          ],
+          "answer": 0,
+          "hint": "Combien.",
+          "explain": "How many."
+        },
+        {
+          "q": "Raising your voice at the end of \"Tu viens ?\" makes it…",
+          "options": [
+            "a command",
+            "a statement",
+            "a negative",
+            "a question"
+          ],
+          "answer": 3,
+          "hint": "Intonation.",
+          "explain": "Question."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Où est la banque ?\" asks…",
+          "options": [
+            "when the bank opens",
+            "how much the bank costs",
+            "where the bank is",
+            "who owns the bank"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Où = where."
+        },
+        {
+          "q": "\"Comment vas-tu ?\" means…",
+          "options": [
+            "Where are you?",
+            "How are you?",
+            "Who are you?",
+            "Why are you?"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Comment = how."
+        },
+        {
+          "q": "\"Qu’est-ce que tu manges ?\" means…",
+          "options": [
+            "Where are you eating?",
+            "What are you eating?",
+            "Why do you eat?",
+            "Who eats?"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Qu’est-ce que = what."
+        },
+        {
+          "q": "\"Pourquoi\" is usually answered with…",
+          "options": [
+            "quand",
+            "comment",
+            "combien",
+            "parce que"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Why → because."
+        },
+        {
+          "q": "Inversion of \"Vous habitez ici ?\" is…",
+          "options": [
+            "Vous-habitez ici ?",
+            "Ici habitez vous ?",
+            "Habitez-vous ici ?",
+            "Habitez ici vous ?"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Verb then subject."
+        },
+        {
+          "q": "\"Quelle est ta couleur préférée ?\" asks…",
+          "options": [
+            "your favourite colour",
+            "your age",
+            "your address",
+            "your name"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Quelle = which/what."
+        },
+        {
+          "q": "\"Avec qui ?\" means…",
+          "options": [
+            "Why?",
+            "With whom?",
+            "When?",
+            "How much?"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Qui = who."
+        },
+        {
+          "q": "\"Combien ça coûte ?\" asks…",
+          "options": [
+            "where it is",
+            "what time it is",
+            "how much it costs",
+            "who sells it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Combien = how much."
         }
       ]
     },
@@ -1987,6 +6128,224 @@
           "answer": 0,
           "hint": "Anymore.",
           "explain": "No longer."
+        },
+        {
+          "q": "Negative of \"Il joue\":",
+          "options": [
+            "Il pas joue.",
+            "Il joue ne pas.",
+            "Il ne joue pas.",
+            "Ne il joue pas."
+          ],
+          "answer": 2,
+          "hint": "Ne…pas.",
+          "explain": "Around verb."
+        },
+        {
+          "q": "\"Je ne mange pas de viande\" means…",
+          "options": [
+            "I eat meat",
+            "I don’t eat meat",
+            "I never eat bread",
+            "I eat no fish"
+          ],
+          "answer": 1,
+          "hint": "Negative.",
+          "explain": "Don’t eat."
+        },
+        {
+          "q": "\"ne…jamais\" means…",
+          "options": [
+            "never",
+            "nothing",
+            "no longer",
+            "nobody"
+          ],
+          "answer": 0,
+          "hint": "Negative.",
+          "explain": "Never."
+        },
+        {
+          "q": "Before a vowel, \"ne\" becomes…",
+          "options": [
+            "non",
+            "n’",
+            "ni",
+            "nu"
+          ],
+          "answer": 1,
+          "hint": "Elision.",
+          "explain": "N’."
+        },
+        {
+          "q": "Negative of \"J’aime le riz\":",
+          "options": [
+            "Je ne aime pas le riz.",
+            "Je n’aime pas le riz.",
+            "J’aime pas ne le riz.",
+            "Je pas aime le riz."
+          ],
+          "answer": 1,
+          "hint": "Elision.",
+          "explain": "N’aime pas."
+        },
+        {
+          "q": "\"ne…personne\" means…",
+          "options": [
+            "nothing",
+            "never",
+            "no longer",
+            "nobody"
+          ],
+          "answer": 3,
+          "hint": "Negative.",
+          "explain": "Nobody."
+        },
+        {
+          "q": "\"Il n’y a pas de lait\" means…",
+          "options": [
+            "There is milk",
+            "There is a lot of milk",
+            "Milk is cold",
+            "There is no milk"
+          ],
+          "answer": 3,
+          "hint": "Negative.",
+          "explain": "No milk."
+        },
+        {
+          "q": "\"Elle ne travaille plus\" means…",
+          "options": [
+            "She works more",
+            "She never worked",
+            "She no longer works",
+            "She works a lot"
+          ],
+          "answer": 2,
+          "hint": "Ne…plus.",
+          "explain": "No longer."
+        },
+        {
+          "q": "\"Je n’ai rien\" means…",
+          "options": [
+            "I have everything",
+            "I have a lot",
+            "I have nothing",
+            "I have something"
+          ],
+          "answer": 2,
+          "hint": "Ne…rien.",
+          "explain": "Nothing."
+        },
+        {
+          "q": "After a negative, \"des\" usually becomes…",
+          "options": [
+            "du",
+            "les",
+            "de",
+            "un"
+          ],
+          "answer": 2,
+          "hint": "Rule.",
+          "explain": "De."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Negative of \"Nous parlons\":",
+          "options": [
+            "Nous ne parlons pas.",
+            "Nous parlons ne pas.",
+            "Ne nous parlons pas.",
+            "Nous pas parlons."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ne…pas wraps the verb."
+        },
+        {
+          "q": "\"Je ne vois personne\" means…",
+          "options": [
+            "I see nobody",
+            "I see everybody",
+            "I see nothing",
+            "I never see"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ne…personne = nobody."
+        },
+        {
+          "q": "Negative of \"Elle habite ici\":",
+          "options": [
+            "Elle n’habite pas ici.",
+            "Elle ne habite pas ici.",
+            "Elle habite pas ne ici.",
+            "Elle pas habite ici."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "N’ before a vowel."
+        },
+        {
+          "q": "\"Je n’ai pas de frères\" — \"de\" replaces…",
+          "options": [
+            "des",
+            "le",
+            "la",
+            "un only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Des → de after negatives."
+        },
+        {
+          "q": "\"Il ne boit jamais de café\" means…",
+          "options": [
+            "He always drinks coffee",
+            "He drinks no tea",
+            "He never drinks coffee",
+            "He drinks coffee often"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Jamais = never."
+        },
+        {
+          "q": "\"Tu ne fais rien\" means…",
+          "options": [
+            "You do everything",
+            "You never go",
+            "You do nothing",
+            "You do it again"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rien = nothing."
+        },
+        {
+          "q": "\"Nous n’habitons plus à Jos\" means…",
+          "options": [
+            "We never lived in Jos",
+            "We no longer live in Jos",
+            "We live in Jos now",
+            "We like Jos"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ne…plus = no longer."
+        },
+        {
+          "q": "Which sentence is negative?",
+          "options": [
+            "Je comprends.",
+            "Je ne comprends pas.",
+            "Tu comprends ?",
+            "Comprends !"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ne…pas shows negation."
         }
       ]
     },
@@ -2085,6 +6444,224 @@
           "answer": 3,
           "hint": "prochaine.",
           "explain": "Next week."
+        },
+        {
+          "q": "\"Nous allons manger\" means…",
+          "options": [
+            "We are going to eat",
+            "We ate",
+            "We eat every day",
+            "We went to eat"
+          ],
+          "answer": 0,
+          "hint": "Near future.",
+          "explain": "Going to."
+        },
+        {
+          "q": "\"Je ___ partir.\"",
+          "options": [
+            "vais",
+            "va",
+            "allons",
+            "vont"
+          ],
+          "answer": 0,
+          "hint": "Aller.",
+          "explain": "Vais."
+        },
+        {
+          "q": "\"Elle va danser\" means…",
+          "options": [
+            "She danced",
+            "She dances",
+            "She won’t dance",
+            "She is going to dance"
+          ],
+          "answer": 3,
+          "hint": "Near future.",
+          "explain": "Going to."
+        },
+        {
+          "q": "\"Vous ___ voyager.\"",
+          "options": [
+            "allez",
+            "allons",
+            "vont",
+            "va"
+          ],
+          "answer": 0,
+          "hint": "Aller.",
+          "explain": "Allez."
+        },
+        {
+          "q": "\"ce soir\" means…",
+          "options": [
+            "yesterday",
+            "last night",
+            "this evening",
+            "tomorrow morning"
+          ],
+          "answer": 2,
+          "hint": "Time.",
+          "explain": "Tonight."
+        },
+        {
+          "q": "\"Il ___ pleuvoir.\"",
+          "options": [
+            "vais",
+            "va",
+            "vas",
+            "vont"
+          ],
+          "answer": 1,
+          "hint": "Aller.",
+          "explain": "Va."
+        },
+        {
+          "q": "The near future uses aller + …",
+          "options": [
+            "past participle",
+            "present tense",
+            "noun",
+            "infinitive"
+          ],
+          "answer": 3,
+          "hint": "Rule.",
+          "explain": "Infinitive."
+        },
+        {
+          "q": "\"l’année prochaine\" means…",
+          "options": [
+            "last year",
+            "this year",
+            "every year",
+            "next year"
+          ],
+          "answer": 3,
+          "hint": "Time.",
+          "explain": "Next year."
+        },
+        {
+          "q": "\"Je ne vais pas sortir\" means…",
+          "options": [
+            "I am going out",
+            "I went out",
+            "I am not going to go out",
+            "I never go out"
+          ],
+          "answer": 2,
+          "hint": "Negative future.",
+          "explain": "Not going to."
+        },
+        {
+          "q": "\"Nous ___ regarder un film.\"",
+          "options": [
+            "allez",
+            "allons",
+            "vont",
+            "va"
+          ],
+          "answer": 1,
+          "hint": "Aller.",
+          "explain": "Allons."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Ils vont nager\" means…",
+          "options": [
+            "They are going to swim",
+            "They swam",
+            "They swim",
+            "They won’t swim"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Aller + infinitive."
+        },
+        {
+          "q": "\"Elle ___ chanter.\"",
+          "options": [
+            "vais",
+            "va",
+            "vont",
+            "allons"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Elle va."
+        },
+        {
+          "q": "\"Vous allez voir\" means…",
+          "options": [
+            "You saw",
+            "You see",
+            "You are going to see",
+            "You went"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Near future."
+        },
+        {
+          "q": "\"Je ___ étudier ce soir.\"",
+          "options": [
+            "vais",
+            "va",
+            "vont",
+            "allez"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Je vais."
+        },
+        {
+          "q": "\"demain matin\" means…",
+          "options": [
+            "tomorrow morning",
+            "this morning",
+            "yesterday morning",
+            "every morning"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Demain = tomorrow."
+        },
+        {
+          "q": "\"Nous n’allons pas jouer\" means…",
+          "options": [
+            "We played",
+            "We are not going to play",
+            "We play",
+            "We never play"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ne…pas around aller."
+        },
+        {
+          "q": "\"Tu vas partir quand ?\" asks…",
+          "options": [
+            "where you went",
+            "why you left",
+            "who left",
+            "when you are going to leave"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Quand = when."
+        },
+        {
+          "q": "Which sentence is in the near future?",
+          "options": [
+            "Je lis.",
+            "J’ai lu.",
+            "Je lisais.",
+            "Je vais lire."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Aller + infinitive."
         }
       ]
     },
@@ -2183,6 +6760,224 @@
           "answer": 3,
           "hint": "Irregular.",
           "explain": "fait."
+        },
+        {
+          "q": "\"Il a joué\" means…",
+          "options": [
+            "He plays",
+            "He will play",
+            "He is playing",
+            "He played"
+          ],
+          "answer": 3,
+          "hint": "Passé composé.",
+          "explain": "Played."
+        },
+        {
+          "q": "The past participle of \"parler\" is…",
+          "options": [
+            "parler",
+            "parlant",
+            "parlons",
+            "parlé"
+          ],
+          "answer": 3,
+          "hint": "-er → -é.",
+          "explain": "Parlé."
+        },
+        {
+          "q": "\"Elle est partie\" uses être because partir is…",
+          "options": [
+            "an -er verb",
+            "irregular avoir",
+            "negative",
+            "a movement verb"
+          ],
+          "answer": 3,
+          "hint": "Rule.",
+          "explain": "Movement."
+        },
+        {
+          "q": "\"Nous avons fini\" means…",
+          "options": [
+            "We finish",
+            "We will finish",
+            "We are finishing",
+            "We finished"
+          ],
+          "answer": 3,
+          "hint": "Passé composé.",
+          "explain": "Finished."
+        },
+        {
+          "q": "The past participle of \"voir\" is…",
+          "options": [
+            "vois",
+            "voyé",
+            "vuu",
+            "vu"
+          ],
+          "answer": 3,
+          "hint": "Irregular.",
+          "explain": "Vu."
+        },
+        {
+          "q": "\"Je suis allé(e) au marché\" means…",
+          "options": [
+            "I go to the market",
+            "I will go",
+            "I am at the market",
+            "I went to the market"
+          ],
+          "answer": 3,
+          "hint": "Être.",
+          "explain": "Went."
+        },
+        {
+          "q": "\"Elles sont arrivées\" — the -es shows…",
+          "options": [
+            "masculine",
+            "feminine plural agreement",
+            "singular",
+            "a mistake"
+          ],
+          "answer": 1,
+          "hint": "Agreement.",
+          "explain": "Fem. plural."
+        },
+        {
+          "q": "The past participle of \"prendre\" is…",
+          "options": [
+            "pris",
+            "prendu",
+            "prené",
+            "prend"
+          ],
+          "answer": 0,
+          "hint": "Irregular.",
+          "explain": "Pris."
+        },
+        {
+          "q": "\"Hier, j’ai regardé la télé\" means…",
+          "options": [
+            "Today I watch TV",
+            "Tomorrow I will watch TV",
+            "Yesterday I watched TV",
+            "I never watch TV"
+          ],
+          "answer": 2,
+          "hint": "Past.",
+          "explain": "Watched."
+        },
+        {
+          "q": "The past participle of \"avoir\" is…",
+          "options": [
+            "avé",
+            "avu",
+            "eu",
+            "ai"
+          ],
+          "answer": 2,
+          "hint": "Irregular.",
+          "explain": "Eu."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Nous avons mangé\" means…",
+          "options": [
+            "We eat",
+            "We will eat",
+            "We are eating",
+            "We ate"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Passé composé."
+        },
+        {
+          "q": "The past participle of \"vendre\" is…",
+          "options": [
+            "vendé",
+            "vendi",
+            "vendu",
+            "vend"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "-re → -u."
+        },
+        {
+          "q": "\"venir\" in the passé composé uses…",
+          "options": [
+            "être",
+            "avoir",
+            "aller",
+            "faire"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Venir is a movement verb."
+        },
+        {
+          "q": "\"Elle ___ sortie.\"",
+          "options": [
+            "est",
+            "a",
+            "ont",
+            "sont"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sortir uses être."
+        },
+        {
+          "q": "The past participle of \"écrire\" is…",
+          "options": [
+            "écrivé",
+            "écrit",
+            "écriu",
+            "écris"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Irregular participle."
+        },
+        {
+          "q": "\"Ils ont fini\" means…",
+          "options": [
+            "They finish",
+            "They finished",
+            "They will finish",
+            "They are finishing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Avoir + fini."
+        },
+        {
+          "q": "The past participle of \"boire\" is…",
+          "options": [
+            "buvé",
+            "bu",
+            "boiru",
+            "boit"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Irregular participle."
+        },
+        {
+          "q": "The past participle of \"lire\" is…",
+          "options": [
+            "lu",
+            "lisé",
+            "liru",
+            "lit"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Lire → lu."
         }
       ]
     },
@@ -2281,6 +7076,224 @@
           "answer": 2,
           "hint": "Bilingual.",
           "explain": "English."
+        },
+        {
+          "q": "The capital of Benin is…",
+          "options": [
+            "Porto-Novo",
+            "Cotonou",
+            "Lomé",
+            "Niamey"
+          ],
+          "answer": 0,
+          "hint": "Capital.",
+          "explain": "Porto-Novo."
+        },
+        {
+          "q": "The capital of Cameroon is…",
+          "options": [
+            "Douala",
+            "Libreville",
+            "Bamako",
+            "Yaoundé"
+          ],
+          "answer": 3,
+          "hint": "Capital.",
+          "explain": "Yaoundé."
+        },
+        {
+          "q": "The capital of Chad is…",
+          "options": [
+            "Bangui",
+            "Niamey",
+            "N’Djamena",
+            "Ouagadougou"
+          ],
+          "answer": 2,
+          "hint": "Capital.",
+          "explain": "N’Djamena."
+        },
+        {
+          "q": "Togo’s capital is…",
+          "options": [
+            "Accra",
+            "Cotonou",
+            "Dakar",
+            "Lomé"
+          ],
+          "answer": 3,
+          "hint": "Capital.",
+          "explain": "Lomé."
+        },
+        {
+          "q": "The capital of Senegal is…",
+          "options": [
+            "Bamako",
+            "Abidjan",
+            "Dakar",
+            "Conakry"
+          ],
+          "answer": 2,
+          "hint": "Capital.",
+          "explain": "Dakar."
+        },
+        {
+          "q": "Côte d’Ivoire’s largest city is…",
+          "options": [
+            "Yamoussoukro",
+            "Dakar",
+            "Abidjan",
+            "Lomé"
+          ],
+          "answer": 2,
+          "hint": "City.",
+          "explain": "Abidjan."
+        },
+        {
+          "q": "\"Joyeux anniversaire !\" means…",
+          "options": [
+            "Happy new year!",
+            "Merry Christmas!",
+            "Good luck!",
+            "Happy birthday!"
+          ],
+          "answer": 3,
+          "hint": "Greeting.",
+          "explain": "Birthday."
+        },
+        {
+          "q": "Which neighbour of Nigeria is French-speaking?",
+          "options": [
+            "Ghana",
+            "Sierra Leone",
+            "Benin",
+            "Liberia"
+          ],
+          "answer": 2,
+          "hint": "Neighbours.",
+          "explain": "Benin."
+        },
+        {
+          "q": "\"Joyeux Noël !\" means…",
+          "options": [
+            "Happy Easter!",
+            "Merry Christmas!",
+            "Happy birthday!",
+            "Good night!"
+          ],
+          "answer": 1,
+          "hint": "Greeting.",
+          "explain": "Christmas."
+        },
+        {
+          "q": "Learning French helps Nigerians to…",
+          "options": [
+            "trade and communicate with neighbours",
+            "avoid travel",
+            "forget English",
+            "stop studying"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Trade."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The capital of Gabon is…",
+          "options": [
+            "Libreville",
+            "Yaoundé",
+            "Lomé",
+            "Bangui"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Libreville is Gabon’s capital."
+        },
+        {
+          "q": "Which country borders Nigeria to the north and speaks French?",
+          "options": [
+            "Ghana",
+            "Niger",
+            "Kenya",
+            "Egypt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Niger is north of Nigeria."
+        },
+        {
+          "q": "The capital of Burkina Faso is…",
+          "options": [
+            "Bamako",
+            "Niamey",
+            "Dakar",
+            "Ouagadougou"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ouagadougou is Burkina Faso’s capital."
+        },
+        {
+          "q": "\"Bonne fête !\" is used to wish someone…",
+          "options": [
+            "good night",
+            "a happy celebration (name day/holiday)",
+            "good luck in exams",
+            "a safe trip"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fête = celebration."
+        },
+        {
+          "q": "Which French-speaking country borders Nigeria to the east?",
+          "options": [
+            "Togo",
+            "Cameroon",
+            "Senegal",
+            "Mali"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cameroon lies to the east."
+        },
+        {
+          "q": "The official capital of Côte d’Ivoire is…",
+          "options": [
+            "Yamoussoukro",
+            "Abidjan",
+            "Dakar",
+            "Lomé"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Abidjan is the largest city."
+        },
+        {
+          "q": "The capital of Guinea is…",
+          "options": [
+            "Dakar",
+            "Bamako",
+            "Conakry",
+            "Freetown"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Conakry is Guinea’s capital."
+        },
+        {
+          "q": "The capital of Mali is…",
+          "options": [
+            "Dakar",
+            "Bamako",
+            "Niamey",
+            "Conakry"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bamako is Mali’s capital."
         }
       ]
     },
@@ -2379,6 +7392,224 @@
           "answer": 3,
           "hint": "Hi.",
           "explain": "Informal greeting."
+        },
+        {
+          "q": "The cognate \"important\" means…",
+          "options": [
+            "impossible",
+            "important",
+            "imported",
+            "improved"
+          ],
+          "answer": 1,
+          "hint": "Cognate.",
+          "explain": "Same meaning."
+        },
+        {
+          "q": "\"Je t’écris pour…\" means…",
+          "options": [
+            "I am calling you",
+            "I saw you",
+            "I miss you",
+            "I am writing to you to…"
+          ],
+          "answer": 3,
+          "hint": "Letter.",
+          "explain": "Writing."
+        },
+        {
+          "q": "A false friend is a word that…",
+          "options": [
+            "is always the same in English",
+            "is a friend’s name",
+            "looks like English but means something else",
+            "is a verb"
+          ],
+          "answer": 2,
+          "hint": "Faux ami.",
+          "explain": "Misleading."
+        },
+        {
+          "q": "\"librairie\" actually means…",
+          "options": [
+            "library",
+            "bookshop",
+            "liberty",
+            "librarian"
+          ],
+          "answer": 1,
+          "hint": "False friend.",
+          "explain": "Bookshop."
+        },
+        {
+          "q": "\"Grosses bises\" ends a message to…",
+          "options": [
+            "a company manager",
+            "a stranger",
+            "a close friend or family",
+            "a teacher formally"
+          ],
+          "answer": 2,
+          "hint": "Register.",
+          "explain": "Informal."
+        },
+        {
+          "q": "\"Merci pour ta lettre\" means…",
+          "options": [
+            "Thanks for your letter",
+            "I sent a letter",
+            "Where is your letter",
+            "Write a letter"
+          ],
+          "answer": 0,
+          "hint": "Phrase.",
+          "explain": "Thanks."
+        },
+        {
+          "q": "\"Je m’appelle Ola et j’ai treize ans\" tells you Ola’s…",
+          "options": [
+            "name and address",
+            "age and school",
+            "name and age",
+            "hobby and age"
+          ],
+          "answer": 2,
+          "hint": "Gist.",
+          "explain": "Name and age."
+        },
+        {
+          "q": "\"Réponds-moi vite !\" means…",
+          "options": [
+            "Call me later!",
+            "Don’t reply!",
+            "Come here!",
+            "Reply to me quickly!"
+          ],
+          "answer": 3,
+          "hint": "Phrase.",
+          "explain": "Reply quickly."
+        },
+        {
+          "q": "A short French email should include…",
+          "options": [
+            "no greeting",
+            "only a closing",
+            "a greeting, message and closing",
+            "only numbers"
+          ],
+          "answer": 2,
+          "hint": "Structure.",
+          "explain": "Full structure."
+        },
+        {
+          "q": "\"le collège\" in France means…",
+          "options": [
+            "university",
+            "secondary school (ages 11–15)",
+            "college of education",
+            "primary school"
+          ],
+          "answer": 1,
+          "hint": "False friend.",
+          "explain": "Junior secondary."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "\"Bonne chance !\" means…",
+          "options": [
+            "Good night!",
+            "Good morning!",
+            "Good appetite!",
+            "Good luck!"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Chance = luck."
+        },
+        {
+          "q": "The cognate \"la musique\" means…",
+          "options": [
+            "music",
+            "museum",
+            "muscle",
+            "mouse"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cognates look like English."
+        },
+        {
+          "q": "\"Ma famille est grande\" means…",
+          "options": [
+            "My family is small",
+            "My family is far",
+            "My family is happy",
+            "My family is big"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Grande = big."
+        },
+        {
+          "q": "To end a friendly email, you might write…",
+          "options": [
+            "Monsieur",
+            "Amitiés",
+            "Veuillez agréer",
+            "Madame"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Amitiés is friendly."
+        },
+        {
+          "q": "\"J’attends ta réponse\" means…",
+          "options": [
+            "I sent my reply",
+            "I don’t need your reply",
+            "I read your reply",
+            "I am waiting for your reply"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Attendre = wait."
+        },
+        {
+          "q": "\"Je suis au collège\" means…",
+          "options": [
+            "I am at secondary school",
+            "I am at university",
+            "I am at college of education",
+            "I am at work"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Collège is a false friend."
+        },
+        {
+          "q": "\"actuellement\" means…",
+          "options": [
+            "actually",
+            "accurately",
+            "eventually",
+            "currently"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a false friend."
+        },
+        {
+          "q": "\"la bibliothèque\" means…",
+          "options": [
+            "the bookshop",
+            "the Bible",
+            "the bakery",
+            "the library"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bibliothèque = library."
         }
       ]
     }

@@ -1,0 +1,456 @@
+# greetings-and-introductions
+P “Au revoir” means… | goodbye | hello ~ thank you ~ please | Leaving. | Goodbye.
+P “S’il vous plaît” means… | please | thank you ~ sorry ~ welcome | Polite. | Please.
+P “Je m’appelle Ada” means… | My name is Ada | I am Ada’s friend ~ I call Ada ~ Ada is here | Name. | My name is.
+P “Enchanté” is said when… | meeting someone for the first time | leaving ~ eating ~ sleeping | Introductions. | Pleased to meet you.
+P How do you say “I live in Lagos”? | J’habite à Lagos. | Je suis Lagos. ~ J’ai Lagos. ~ Je vais Lagos. | Habiter. | J’habite à.
+P “Salut” is… | an informal hello or bye | a formal greeting ~ thank you ~ goodnight only | Informal. | Hi/bye.
+P “Je vais bien, merci” means… | I am fine, thank you | I am going, thanks ~ I am sad ~ Goodbye | Reply. | Fine.
+P “Bonne nuit” means… | good night | good morning ~ good afternoon ~ good day | Bedtime. | Good night.
+P “Comment tu t’appelles ?” asks… | your name | your age ~ where you live ~ how you are | Question. | Name.
+P “Voici mon ami Tunde” means… | Here is my friend Tunde | Tunde is my teacher ~ Tunde is not here ~ Goodbye Tunde | Introducing. | Here is.
+Q “Good morning” in French is… | Bonjour | Bonsoir ~ Bonne nuit ~ Au revoir | Bonjour is used in the day.
+Q “Merci beaucoup” means… | thank you very much | you are welcome ~ goodbye ~ excuse me | Beaucoup means very much.
+Q How do you say “My name is Musa”? | Je m’appelle Musa. | J’ai Musa. ~ Je suis appelle Musa. ~ Mon nom Musa est. | Je m’appelle introduces your name.
+Q “Quel âge as-tu ?” asks… | how old you are | where you live ~ your name ~ how you are | Âge means age.
+Q How do you say “I am ten years old”? | J’ai dix ans. | Je suis dix ans. ~ J’ai dix années vieux. ~ Je dix ans. | Age uses avoir.
+Q “À demain” means… | see you tomorrow | good evening ~ see you never ~ good morning | Demain means tomorrow.
+Q “Pardon” or “Excusez-moi” means… | excuse me / sorry | thank you ~ hello ~ please | They are polite apologies.
+Q “Où habites-tu ?” asks… | where you live | how old you are ~ what your name is ~ what you like | Habiter means live.
+# numbers-and-time
+P What is “douze”? | 12 | 2 ~ 20 ~ 13 | Numbers. | 12.
+P 70 in French is… | soixante-dix | septante ~ sept-dix ~ soixante | French 70. | 60 + 10.
+P “Vendredi” is… | Friday | Monday ~ Sunday ~ Tuesday | Days. | Friday.
+P “Il est midi” means… | It is midday | It is midnight ~ It is morning ~ It is six | Time. | Noon.
+P “janvier” is… | January | June ~ July ~ February | Months. | January.
+P What is “trente” ? | 30 | 13 ~ 3 ~ 300 | Numbers. | 30.
+P “Il est trois heures et quart” means… | It is quarter past three | It is quarter to three ~ It is half past three ~ It is three o’clock | Time. | Quarter past.
+P 100 in French is… | cent | mille ~ dix ~ cinquante | Numbers. | Cent.
+P “Dimanche” is… | Sunday | Saturday ~ Monday ~ Thursday | Days. | Sunday.
+P “Quelle heure est-il ?” asks… | the time | the date ~ the day ~ the weather | Question. | Time.
+Q What is “vingt” ? | 20 | 2 ~ 12 ~ 200 | Vingt = 20.
+Q 90 in French is… | quatre-vingt-dix | neuf-dix ~ nonante-dix ~ quatre-dix | 4 × 20 + 10.
+Q “Lundi” is… | Monday | Friday ~ Sunday ~ Wednesday | Lundi = Monday.
+Q “Il est six heures” means… | It is six o’clock | It is half past six ~ It is six minutes ~ It is sixteen | Heures = o’clock.
+Q “août” is… | August | April ~ October ~ June | Août = August.
+Q What is “cinquante” ? | 50 | 15 ~ 5 ~ 500 | Cinquante = 50.
+Q “Il est quatre heures moins le quart” means… | It is quarter to four | It is quarter past four ~ It is four o’clock ~ It is half past four | Moins le quart = quarter to.
+Q Days of the week in French are written… | with small letters | with capital letters ~ in italics ~ in numbers only | No capitals for days.
+# family-and-school
+P “Le père” means… | the father | the mother ~ the brother ~ the uncle | Family. | Father.
+P Choose the correct form: ___ sœur | ma | mon ~ mes ~ le | Feminine. | Ma.
+P “Le stylo” is a… | pen | ruler ~ bag ~ desk | Classroom. | Pen.
+P “J’aime les maths” means… | I like maths | I hate maths ~ I teach maths ~ I do maths badly | Likes. | I like.
+P “La grand-mère” means… | the grandmother | the aunt ~ the mother ~ the cousin | Family. | Grandmother.
+P “La règle” is a… | ruler | rubber ~ pen ~ book | Classroom. | Ruler.
+P “L’oncle” means… | the uncle | the aunt ~ the cousin ~ the son | Family. | Uncle.
+P Choose the correct form: ___ livres | mes | mon ~ ma ~ un | Plural. | Mes.
+P “Le professeur” means… | the teacher | the pupil ~ the head ~ the cook | School. | Teacher.
+P “L’histoire” as a subject is… | history | English ~ maths ~ science | Subjects. | History.
+Q “Le frère” means… | the brother | the sister ~ the father ~ the son | Frère = brother.
+Q Choose the correct form: ___ père | mon | ma ~ mes ~ une | Père is masculine.
+Q “Le sac” is a… | bag | pencil ~ chair ~ board | Sac = bag.
+Q “La tante” means… | the aunt | the uncle ~ the mother ~ the cousin | Tante = aunt.
+Q “J’adore l’anglais” means… | I love English | I hate English ~ I teach English ~ I speak no English | Adorer = love.
+Q “L’élève” means… | the pupil | the teacher ~ the principal ~ the gate | Élève = pupil.
+Q Choose the correct form: ___ cousines | mes | mon ~ ma ~ le | Plural uses mes.
+Q “La gomme” is a… | rubber (eraser) | ruler ~ pen ~ bag | Gomme = eraser.
+# daily-routines
+P Je ___ (regarder) la télé. | regarde | regardes ~ regardons ~ regardent | -er ending. | Regarde.
+P “Je me lève” means… | I get up | I go to bed ~ I wash ~ I eat | Reflexive. | Get up.
+P Vous ___ (aimer) le riz. | aimez | aime ~ aimons ~ aiment | -er ending. | Aimez.
+P “D’abord” means… | first | finally ~ then ~ never | Sequence. | First.
+P “Je prends le petit déjeuner” means… | I have breakfast | I have dinner ~ I go to school ~ I sleep | Routine. | Breakfast.
+P Tu ___ (écouter) la radio. | écoutes | écoute ~ écoutons ~ écoutez | -er ending. | Écoutes.
+P “Je me brosse les dents” means… | I brush my teeth | I wash my hair ~ I eat sweets ~ I comb my hair | Reflexive. | Brush teeth.
+P “Ensuite” means… | next / then | first ~ finally ~ never | Sequence. | Then.
+P Elle ___ (travailler) à Abuja. | travaille | travailles ~ travaillons ~ travaillent | -er ending. | Travaille.
+P “Je vais à l’école” means… | I go to school | I leave school ~ I like school ~ I teach school | Aller. | Go to school.
+Q Il ___ (manger) du pain. | mange | manges ~ mangeons ~ mangez | Il takes -e.
+Q “Je me lave” means… | I wash myself | I get up ~ I go to bed ~ I dress up | Se laver = to wash.
+Q Elles ___ (danser) bien. | dansent | danse ~ dansons ~ dansez | Ils/elles take -ent.
+Q “Puis” means… | then | first ~ never ~ always | Puis = then.
+Q Nous ___ (habiter) à Kano. | habitons | habite ~ habitez ~ habitent | Nous takes -ons.
+Q “Je m’habille” means… | I get dressed | I wash ~ I sleep ~ I eat | S’habiller = to dress.
+Q “Le soir, je fais mes devoirs” means… | In the evening I do my homework | In the morning I play ~ At night I sleep ~ I never do homework | Le soir = evening.
+Q Which word means “at first, firstly”? | d’abord | enfin ~ puis ~ ensuite | D’abord = first.
+# food-and-shopping
+P “Le pain” is… | bread | rice ~ milk ~ meat | Food. | Bread.
+P Some milk: | du lait | de la lait ~ des lait ~ de lait | Masculine. | Du lait.
+P A bottle of water: | une bouteille d’eau | une bouteille de l’eau ~ une bouteille des eau ~ un bouteille eau | Quantity + de. | D’eau.
+P “Je voudrais des bananes” means… | I would like some bananas | I have bananas ~ I hate bananas ~ I sell bananas | Request. | Would like.
+P “La viande” is… | meat | fish ~ bread ~ fruit | Food. | Meat.
+P Some jam (la confiture): | de la confiture | du confiture ~ des confiture ~ le confiture | Feminine. | De la.
+P “Ça coûte cinq cents nairas” means… | It costs 500 naira | It costs 5 naira ~ It costs 50 naira ~ It is free | Price. | 500.
+P “Les légumes” are… | vegetables | fruits ~ drinks ~ sweets | Food. | Vegetables.
+P “Le marché” is… | the market | the shop owner ~ the money ~ the bag | Shopping. | Market.
+P “J’ai faim” means… | I am hungry | I am thirsty ~ I am tired ~ I am full | Avoir faim. | Hungry.
+Q “Le riz” is… | rice | bread ~ fish ~ milk | Riz = rice.
+Q Some chicken (le poulet): | du poulet | de la poulet ~ des poulet ~ de poulet | Masculine uses du.
+Q A packet of biscuits: | un paquet de biscuits | un paquet des biscuits ~ un paquet du biscuits ~ un paquet biscuits | After quantities use de.
+Q “J’ai soif” means… | I am thirsty | I am hungry ~ I am sleepy ~ I am cold | Avoir soif = be thirsty.
+Q “Les fruits” are… | fruits | vegetables ~ drinks ~ meats | Fruits.
+Q Some oranges: | des oranges | du oranges ~ de la oranges ~ le oranges | Plural uses des.
+Q “Je voudrais un kilo de tomates” means… | I would like a kilo of tomatoes | I sell tomatoes ~ I have no tomatoes ~ Tomatoes are expensive | Voudrais = would like.
+Q “C’est trop cher !” means… | It is too expensive! | It is cheap! ~ It is free! ~ It is delicious! | Cher = expensive.
+# simple-writing
+P Dear (to a boy named Emeka): | Cher Emeka | Chère Emeka ~ Chers Emeka ~ Cher’s Emeka | Masculine. | Cher.
+P “Il fait chaud” means… | It is hot | It is cold ~ It is raining ~ It is windy | Weather. | Hot.
+P Il est ___ (grand). | grand | grande ~ grands ~ grandes | Masc. singular. | Grand.
+P “Amitiés” at the end of a note means… | best wishes | dear ~ hello ~ sorry | Closing. | Best wishes.
+P Elles sont ___ (content). | contentes | content ~ contente ~ contents | Fem. plural. | Contentes.
+P A postcard often begins with… | Cher / Chère … | Au revoir ~ Merci ~ Bonne nuit | Opening. | Dear.
+P “Je suis en vacances” means… | I am on holiday | I am at school ~ I am sick ~ I am late | Holidays. | On holiday.
+P Elle est ___ (petit). | petite | petit ~ petits ~ petites | Fem. singular. | Petite.
+P “Bises” at the end of a note means… | love / kisses | goodbye forever ~ sorry ~ hello | Closing. | Love.
+P “La plage est belle” means… | The beach is beautiful | The house is big ~ The sea is cold ~ The beach is dirty | Description. | Beach.
+Q Dear (to a girl named Ngozi): | Chère Ngozi | Cher Ngozi ~ Chers Ngozi ~ Chéri Ngozi | Feminine takes -e.
+Q “Il fait beau” means… | The weather is nice | It is raining ~ It is cold ~ It is night | Beau = fine.
+Q Ils sont ___ (grand). | grands | grand ~ grande ~ grandes | Masculine plural adds -s.
+Q Elle est ___ (heureux). | heureuse | heureux ~ heureuses ~ heureuxe | -eux becomes -euse.
+Q “À bientôt” at the end of a note means… | see you soon | good morning ~ thank you ~ dear | Bientôt = soon.
+Q “Je m’amuse bien” means… | I am having fun | I am bored ~ I am sick ~ I am lost | S’amuser = have fun.
+Q Which is a correct ending for a postcard to a friend? | Amitiés, Ada | Monsieur, Ada ~ Bonjour, Ada ~ Merci Ada Monsieur | Amitiés closes notes.
+Q “Le soleil brille” means… | The sun is shining | The rain falls ~ The wind blows ~ The moon is up | Briller = shine.
+# the-french-alphabet-and-pronunciation
+P In "petit", the final t is… | silent | pronounced strongly ~ doubled ~ like d | Silent consonants. | Silent.
+P The accent in "è" is the… | grave accent | acute accent ~ circumflex ~ cedilla | Accents. | Grave.
+P The accent in "ê" is the… | circumflex | grave ~ acute ~ cedilla | Accents. | Circumflex.
+P "ou" in "vous" sounds like… | oo | ow ~ oh ~ uh | Sounds. | oo.
+P The letter "j" in "je" sounds like the "s" in… | measure | sun ~ sit ~ bus | Sound. | /ʒ/.
+P "ç" in "garçon" sounds like… | s | k ~ ch ~ g | Cedilla. | s.
+P The French "r" is pronounced… | at the back of the throat | with a rolled tongue tip always ~ silently always ~ like w | Sound. | Throat.
+P "au" in "jaune" sounds like… | oh | ow ~ ah ~ ee | Sound. | oh.
+P In "chat", "ch" sounds like… | sh | ch in church ~ k ~ s | Sound. | sh.
+P The two dots in "ë" (Noël) are called a… | tréma | cedilla ~ acute ~ grave | Accents. | Tréma.
+Q The accent in "é" (café) is the… | acute accent | grave accent ~ circumflex ~ cedilla | é has an acute accent.
+Q In "grand", the final d is… | silent | pronounced ~ like t ~ doubled | Final consonants are often silent.
+Q "gn" in "montagne" sounds like… | ny in canyon | g in go ~ n only ~ gn in sign | gn = /ɲ/.
+Q The cedilla is found under the letter… | c | e ~ a ~ o | ç has a cedilla.
+Q "eau" in "bateau" sounds like… | oh | ee ~ ah ~ ow | Eau = /o/.
+Q "in" in "vin" sounds… | nasal | like English "in" ~ silent ~ like "een" | French "in" is a nasal vowel.
+Q "ui" in "huit" sounds like… | wee | you ~ oy ~ eye | Huit = /ɥit/.
+Q "ille" in "fille" sounds like… | ee-y (as in "fee-yuh") | ill as in English ~ eel ~ isle | Fille = /fij/.
+# articles-and-gender-of-nouns
+P "___ garçon" (boy, m), definite | le | la ~ les ~ une | Masculine. | Le.
+P "___ table" (f), indefinite | une | un ~ le ~ des | Feminine. | Une.
+P "___ école" (school, f), definite | l’ | la ~ le ~ les | Vowel. | L’.
+P The plural of "un livre" is… | des livres | les livre ~ un livres ~ des livre | Plural. | Des livres.
+P Most nouns ending in -tion are… | feminine | masculine ~ plural ~ neuter | Gender. | Feminine.
+P "___ fille" (girl, f), definite | la | le ~ un ~ des | Feminine. | La.
+P The plural of "le chat" is… | les chats | le chats ~ les chat ~ des chat | Plural. | Les chats.
+P "___ arbre" (tree, m), definite | l’ | le ~ la ~ une | Vowel. | L’.
+P The plural of "un animal" is… | des animaux | des animals ~ un animaux ~ des animales | -al → -aux. | Animaux.
+P Most nouns ending in -age are… | masculine | feminine ~ plural ~ neuter | Gender. | Masculine.
+Q "___ voiture" (car, f), definite | la | le ~ les ~ un | Voiture is feminine.
+Q "___ stylo" (pen, m), indefinite | un | une ~ la ~ des | Stylo is masculine.
+Q "___ ami" (friend, m), definite | l’ | le ~ la ~ un | Elide before a vowel.
+Q The plural of "un oiseau" is… | des oiseaux | des oiseaus ~ un oiseaux ~ des oiseau | -eau adds -x.
+Q The indefinite plural article is… | des | les ~ le ~ une | Des = some.
+Q "___ porte" (door, f), indefinite | une | un ~ le ~ des | Porte is feminine.
+Q The plural of "la fenêtre" is… | les fenêtres | la fenêtres ~ des fenêtre ~ les fenêtre | Les + -s.
+Q "La nation" is feminine because… | most -tion nouns are feminine | it starts with n ~ it is plural ~ it is a verb | The -tion rule.
+# tre-and-avoir
+P "Je ___ content." (être) | suis | es ~ est ~ sommes | Être. | Suis.
+P "Il ___ un vélo." (avoir) | a | as ~ ont ~ avez | Avoir. | A.
+P "Vous ___ fatigués." (être) | êtes | es ~ sont ~ sommes | Être. | Êtes.
+P "Nous ___ une maison." (avoir) | avons | avez ~ ont ~ ai | Avoir. | Avons.
+P "Elle ___ nigériane." (être) | est | es ~ suis ~ sont | Être. | Est.
+P "Tu ___ grand." (être) | es | est ~ suis ~ êtes | Être. | Es.
+P "Ils ___ deux chats." (avoir) | ont | sont ~ avons ~ a | Avoir. | Ont.
+P "Elle a douze ans" means… | She is twelve | She has twelve books ~ She was twelve ~ She is late | Age. | Twelve years old.
+P "être" means… | to be | to have ~ to go ~ to do | Meaning. | To be.
+P "avoir" means… | to have | to be ~ to go ~ to make | Meaning. | To have.
+Q "Je ___ un stylo." (avoir) | ai | as ~ a ~ avons | J’ai = I have.
+Q "Elle ___ intelligente." (être) | est | es ~ suis ~ sont | Elle est.
+Q "Vous ___ une voiture." (avoir) | avez | avons ~ ont ~ as | Vous avez.
+Q "Nous ___ amis." (être) | sommes | êtes ~ sont ~ suis | Nous sommes.
+Q "Ils ___ faim." (avoir) | ont | sont ~ avons ~ a | Avoir faim; ils ont.
+Q "Tu ___ quel âge ?" (avoir) | as | a ~ ai ~ avez | Tu as.
+Q "Je ___ en classe." (être) | suis | ai ~ est ~ sommes | Je suis.
+Q "J’ai froid" means… | I am cold | I am hot ~ I have a cold drink ~ I was cold | Avoir froid = be cold.
+# regular-er-verbs
+P "Il ___ le piano." (jouer) | joue | joues ~ jouons ~ jouent | -er. | Joue.
+P "Nous ___ en français." (parler) | parlons | parlez ~ parlent ~ parle | -er. | Parlons.
+P "Ils ___ la télé." (regarder) | regardent | regarde ~ regardez ~ regardons | -er. | Regardent.
+P "Tu ___ à Abuja ?" (habiter) | habites | habite ~ habitez ~ habitent | -er. | Habites.
+P The ending for "vous" with -er verbs is… | -ez | -ons ~ -ent ~ -es | Endings. | -ez.
+P "Je ___ mon ami." (aider) | aide | aides ~ aidons ~ aident | -er. | Aide.
+P In "ils parlent", the -ent ending is… | silent | pronounced "ent" ~ pronounced "ant" ~ doubled | Sound. | Silent.
+P "Elle ___ une lettre." (envoyer — like regular forms here: envoie) | envoie | envoies ~ envoyons ~ envoient | Il/elle form. | Envoie.
+P The stem of "chanter" is… | chant- | chante- ~ chanter- ~ ch- | Stem. | Remove -er.
+P "Nous ___ nos devoirs." (commencer) | commençons | commencons ~ commencez ~ commencent | Spelling. | Ç keeps s sound.
+Q "Vous ___ bien." (chanter) | chantez | chantons ~ chantent ~ chante | Vous takes -ez.
+Q "Je ___ la musique." (écouter) | écoute | écoutes ~ écoutons ~ écoutent | Je takes -e.
+Q "Ils ___ au marché." (arriver) | arrivent | arrive ~ arrivez ~ arrivons | Ils take -ent.
+Q "Tu ___ le football." (regarder) | regardes | regarde ~ regardez ~ regardent | Tu takes -es.
+Q "Nous ___ ensemble." (travailler) | travaillons | travaillez ~ travaillent ~ travaille | Nous takes -ons.
+Q The ending for "nous" with -er verbs is… | -ons | -ez ~ -ent ~ -e | Nous → -ons.
+Q The stem of "danser" is… | dans- | danse- ~ danser- ~ d- | Remove -er.
+Q "Elle ___ sa mère." (aimer) | aime | aimes ~ aimons ~ aiment | Elle takes -e.
+# adjectives-and-agreement
+P "un garçon ___" (grand) | grand | grande ~ grands ~ grandes | Masc. sing. | Grand.
+P "des filles ___" (intelligent) | intelligentes | intelligent ~ intelligente ~ intelligents | Fem. plural. | Intelligentes.
+P The feminine of "vieux" is… | vieille | vieuxe ~ vieilles only ~ vieux | Irregular. | Vieille.
+P "une ___ maison" (grand) | grande | grand ~ grands ~ grandes | BAGS, fem. | Grande.
+P Most French adjectives go… | after the noun | before the noun ~ at the start of the sentence ~ nowhere | Position. | After.
+P The feminine of "blanc" is… | blanche | blance ~ blanque ~ blanc | Irregular. | Blanche.
+P "des maisons ___" (blanc) | blanches | blanc ~ blancs ~ blanche | Fem. plural. | Blanches.
+P "un ___ livre" (bon) | bon | bonne ~ bons ~ bonnes | BAGS. | Bon.
+P The feminine of "nouveau" is… | nouvelle | nouveaue ~ nouvelles ~ nouveau | Irregular. | Nouvelle.
+P "un chat ___" (noir) | noir | noire ~ noirs ~ noires | Masc. sing. | Noir.
+Q "une fille ___" (sportif) | sportive | sportif ~ sportifs ~ sportives | -if → -ive.
+Q "des garçons ___" (fort) | forts | fort ~ forte ~ fortes | Masculine plural adds -s.
+Q The feminine of "bon" is… | bonne | bone ~ bons ~ bon | Double n plus -e.
+Q "un ___ ami" (nouveau) | nouvel | nouveau ~ nouvelle ~ nouveaux | Nouveau becomes nouvel before a vowel.
+Q Which adjective goes before the noun? | petit | rouge ~ intelligent ~ français | Size adjectives (BAGS) go before.
+Q "des chemises ___" (vert) | vertes | vert ~ verts ~ verte | Feminine plural.
+Q The feminine of "gentil" is… | gentille | gentile ~ gentil ~ gentilles only | Double l plus -e.
+Q "un ___ garçon" (beau) | beau | belle ~ beaux ~ belles | Masculine form before a consonant.
+# colours-and-clothes
+P "rouge" means… | red | blue ~ green ~ yellow | Colour. | Red.
+P "un pantalon" is… | trousers | a shirt ~ a hat ~ a skirt | Clothes. | Trousers.
+P "bleu" means… | blue | black ~ brown ~ grey | Colour. | Blue.
+P "une chemise" is a… | shirt | skirt ~ shoe ~ sock | Clothes. | Shirt.
+P "une jupe" is a… | skirt | jacket ~ dress ~ tie | Clothes. | Skirt.
+P "noir" means… | black | white ~ red ~ pink | Colour. | Black.
+P "Elle porte une robe jaune" means… | She is wearing a yellow dress | She buys a yellow dress ~ She wears a red skirt ~ She has a yellow bag | Description. | Yellow dress.
+P "un chapeau" is a… | hat | coat ~ belt ~ glove | Clothes. | Hat.
+P "des chaussettes" are… | socks | shoes ~ shirts ~ trousers | Clothes. | Socks.
+P "une veste verte" — verte agrees because veste is… | feminine | masculine ~ plural ~ a verb | Agreement. | Feminine.
+Q "jaune" means… | yellow | green ~ purple ~ grey | Jaune = yellow.
+Q "une cravate" is a… | tie | skirt ~ hat ~ belt | Cravate = tie.
+Q "gris" means… | grey | green ~ pink ~ brown | Gris = grey.
+Q "un manteau" is a… | coat | shirt ~ sock ~ shoe | Manteau = coat.
+Q "des chaussures noires" are… | black shoes | white shoes ~ black socks ~ black shirts | Chaussures = shoes.
+Q "Il porte un uniforme" means… | He is wearing a uniform | He buys a uniform ~ He hates uniforms ~ He washes a uniform | Porter = wear.
+Q "rose" means… | pink | red ~ purple ~ orange | Rose = pink.
+Q "un sac marron" — marron does not change because… | it is invariable | it is a verb ~ it is plural ~ it is feminine | Marron is invariable.
+# weather-and-seasons
+P "Il fait chaud" means… | It is hot | It is cold ~ It is raining ~ It is windy | Weather. | Hot.
+P "Il y a du vent" means… | It is windy | It is sunny ~ It is foggy ~ It is snowing | Weather. | Windy.
+P "Il neige" means… | It is snowing | It is raining ~ It is hot ~ It is sunny | Weather. | Snowing.
+P "l’hiver" is… | winter | summer ~ spring ~ autumn | Seasons. | Winter.
+P "le printemps" is… | spring | summer ~ winter ~ autumn | Seasons. | Spring.
+P "Il y a des nuages" means… | It is cloudy | It is clear ~ It is snowing ~ It is hot | Weather. | Cloudy.
+P "Quel temps fait-il ?" asks about… | the weather | the time ~ the date ~ your age | Question. | Weather.
+P The dry season in French is… | la saison sèche | la saison des pluies ~ l’hiver ~ le printemps | Seasons. | Dry season.
+P "Il fait du soleil" means… | It is sunny | It is cloudy ~ It is cold ~ It is raining | Weather. | Sunny.
+P "juin" is… | June | July ~ January ~ August | Months. | June.
+Q "Il fait beau" means… | The weather is fine | It is raining ~ It is snowing ~ It is foggy | Beau = fine weather.
+Q "l’automne" is… | autumn | winter ~ spring ~ summer | Automne = autumn.
+Q "Il y a de l’orage" means… | There is a storm | It is sunny ~ It is snowing ~ It is calm | Orage = storm.
+Q "Il fait chaud et sec" describes the… | dry season | rainy season ~ winter ~ snow season | Hot and dry.
+Q "Il fait mauvais" means… | The weather is bad | The weather is fine ~ It is hot ~ It is sunny | Mauvais = bad.
+Q "juillet" is… | July | June ~ January ~ April | Juillet = July.
+Q "Il y a du brouillard" means… | It is foggy | It is windy ~ It is sunny ~ It is raining | Brouillard = fog.
+Q In Nigeria, "la saison des pluies" is… | the rainy season | the dry season ~ winter ~ spring | Pluie = rain.
+# the-house-and-home
+P "la chambre" is the… | bedroom | kitchen ~ bathroom ~ garden | Rooms. | Bedroom.
+P "la salle de bains" is the… | bathroom | dining room ~ bedroom ~ garage | Rooms. | Bathroom.
+P "sur la chaise" means… | on the chair | under the chair ~ beside the chair ~ in the chair | Preposition. | On.
+P "la fenêtre" is the… | window | door ~ wall ~ floor | House. | Window.
+P "le jardin" is the… | garden | garage ~ kitchen ~ roof | House. | Garden.
+P "dans la cuisine" means… | in the kitchen | under the kitchen ~ near the kitchen ~ on the kitchen | Preposition. | In.
+P "la table" is a… | table | chair ~ bed ~ cupboard | Furniture. | Table.
+P "Il y a trois chambres" means… | There are three bedrooms | There is one bedroom ~ I have three beds ~ Three rooms are small | Il y a. | There are.
+P "à côté de" means… | next to | under ~ on ~ inside | Preposition. | Next to.
+P "la porte" is the… | door | window ~ roof ~ stairs | House. | Door.
+Q "la salle à manger" is the… | dining room | bathroom ~ bedroom ~ garage | Manger = eat.
+Q "la chaise" is a… | chair | table ~ bed ~ wardrobe | Chaise = chair.
+Q "sur le lit" means… | on the bed | under the bed ~ in the bed ~ near the bed | Sur = on.
+Q "le toit" is the… | roof | floor ~ wall ~ door | Toit = roof.
+Q "devant la maison" means… | in front of the house | behind the house ~ inside the house ~ under the house | Devant = in front of.
+Q "Il y a un chat sous la chaise" means… | There is a cat under the chair | The cat is on the chair ~ The chair is under the cat ~ There are cats in the chair | Sous = under.
+Q "derrière" means… | behind | in front of ~ on ~ next to | Derrière = behind.
+Q "le garage" is where you keep the… | car | bed ~ food ~ books | Cars go in garages.
+# places-in-town-and-directions
+P "tournez à gauche" means… | turn left | turn right ~ go straight on ~ stop | Directions. | Left.
+P "la banque" is the… | bank | bakery ~ bus stop ~ beach | Places. | Bank.
+P "la boulangerie" sells… | bread | medicine ~ books ~ shoes | Places. | Bread.
+P "près de" means… | near | far from ~ behind ~ opposite | Location. | Near.
+P "l’hôpital" is the… | hospital | hotel ~ school ~ church | Places. | Hospital.
+P "Où est la gare ?" means… | Where is the station? | Where is the bank? ~ Where is the school? ~ Where is the market? | Gare. | Station.
+P "la poste" is the… | post office | police station ~ park ~ pharmacy | Places. | Post office.
+P "en face de" means… | opposite | next to ~ near ~ far from | Location. | Opposite.
+P "le parc" is the… | park | car park only ~ market ~ church | Places. | Park.
+P "Prenez la deuxième rue à droite" means… | Take the second street on the right | Take the first left ~ Go straight on ~ Turn back | Directions. | Second right.
+Q "traversez la rue" means… | cross the street | turn the street ~ leave the street ~ close the street | Traverser = cross.
+Q "l’église" is the… | church | school ~ market ~ hospital | Église = church.
+Q "la gare routière" is the… | bus station (motor park) | train station only ~ airport ~ port | Gare routière = bus station.
+Q "C’est loin ?" means… | Is it far? | Is it near? ~ Is it open? ~ Is it cheap? | Loin = far.
+Q "la mosquée" is the… | mosque | museum ~ market ~ hotel | Mosquée = mosque.
+Q "la librairie" sells… | books | bread ~ medicine ~ meat | Librairie = bookshop.
+Q "Allez tout droit, puis tournez à droite" means… | Go straight on, then turn right | Turn left then stop ~ Go back then left ~ Turn right then left | Tout droit = straight.
+Q "près de l’école" means… | near the school | far from the school ~ inside the school ~ behind the school | Près de = near.
+# transport-and-travel
+P "en bus" means… | by bus | on foot ~ by car ~ by train | Transport. | Bus.
+P "en voiture" means… | by car | by bike ~ by boat ~ by plane | Transport. | Car.
+P "en train" means… | by train | by taxi ~ by plane ~ on foot | Transport. | Train.
+P "un aller simple" is a… | one-way ticket | return ticket ~ bus stop ~ passport | Tickets. | Single.
+P "l’aéroport" is the… | airport | station ~ port ~ garage | Places. | Airport.
+P "Je vais à Accra en avion" means… | I am going to Accra by plane | I live in Accra ~ I am flying from Accra ~ I left Accra | Travel. | By plane.
+P "en bateau" means… | by boat | by bike ~ by bus ~ by car | Transport. | Boat.
+P "le billet" is the… | ticket | seat ~ bag ~ driver | Travel. | Ticket.
+P "à moto" means… | by motorbike | by bus ~ by car ~ on foot | Transport. | Motorbike.
+P "le passeport" is needed to… | travel abroad | buy bread ~ go to school ~ watch TV | Travel. | Abroad.
+Q "en taxi" means… | by taxi | on foot ~ by train ~ by boat | Taxi.
+Q "un aller-retour" is a… | return ticket | single ticket ~ seat ~ timetable | Aller-retour = there and back.
+Q "Je vais à l’école à pied" means… | I walk to school | I drive to school ~ I take the bus ~ I cycle to school | À pied = on foot.
+Q "la gare" is the… | (train) station | airport ~ port ~ market | Gare = station.
+Q "les vacances" are the… | holidays | tickets ~ trains ~ passports | Vacances = holidays.
+Q "Je voyage en avion" means… | I travel by plane | I travel by bus ~ I travel by boat ~ I travel on foot | Avion = plane.
+Q Which uses "en"? | en bus | en pied ~ en vélo ~ en moto | Enclosed vehicles take en.
+Q "la valise" is a… | suitcase | ticket ~ timetable ~ taxi | Valise = suitcase.
+# hobbies-and-leisure
+P "J’aime lire" means… | I like reading | I hate reading ~ I like writing ~ I read well | Likes. | Like reading.
+P "Je joue au football" means… | I play football | I watch football ~ I hate football ~ I played football | Jouer à. | Play.
+P "Je joue de la guitare" means… | I play the guitar | I buy a guitar ~ I hear a guitar ~ I hate guitars | Jouer de. | Play guitar.
+P "Je déteste" means… | I hate | I love ~ I like ~ I prefer | Dislikes. | Hate.
+P "chanter" means… | to sing | to swim ~ to dance ~ to read | Verb. | Sing.
+P "le week-end" means… | the weekend | the morning ~ the week ~ the evening | Time. | Weekend.
+P "Je préfère dessiner" means… | I prefer drawing | I hate drawing ~ I draw badly ~ I never draw | Preference. | Prefer.
+P "faire du vélo" means… | to go cycling | to fix a bike ~ to buy a bike ~ to drive | Activity. | Cycle.
+P "regarder la télé" means… | to watch TV | to buy a TV ~ to fix the TV ~ to sell TVs | Activity. | Watch TV.
+P "Je n’aime pas danser" means… | I don’t like dancing | I like dancing ~ I love dancing ~ I dance well | Negative. | Don’t like.
+Q "J’aime nager" means… | I like swimming | I like running ~ I hate swimming ~ I swim badly | Nager = swim.
+Q Playing basketball uses… | jouer au basket | jouer du basket ~ jouer de basket ~ faire au basket | Sports use jouer à.
+Q "Je joue du piano" means… | I play the piano | I sell pianos ~ I hate the piano ~ I hear the piano | Instruments use jouer de.
+Q "danser" means… | to dance | to sing ~ to swim ~ to cook | Danser = dance.
+Q "J’adore la musique" means… | I love music | I hate music ~ I make music ~ I study music | Adorer = love.
+Q "Mon passe-temps préféré" means… | my favourite hobby | my best friend ~ my free day ~ my homework | Passe-temps = hobby.
+Q "Je ne joue jamais au tennis" means… | I never play tennis | I always play tennis ~ I play tennis badly ~ I like tennis | Ne… jamais = never.
+Q "faire la cuisine" means… | to cook | to clean ~ to shop ~ to read | Faire la cuisine = cook.
+# parts-of-the-body-and-health
+P "le bras" is the… | arm | leg ~ hand ~ foot | Body. | Arm.
+P "J’ai mal à la tête" means… | I have a headache | I have a toothache ~ My head is big ~ I am happy | Avoir mal. | Headache.
+P "le pied" is the… | foot | hand ~ knee ~ arm | Body. | Foot.
+P "les yeux" are the… | eyes | ears ~ teeth ~ lips | Body. | Eyes.
+P "J’ai mal au ventre" means… | I have a stomach ache | I have a backache ~ I am hungry ~ I am full | Avoir mal au. | Stomach ache.
+P "le médecin" is the… | doctor | nurse ~ pharmacist ~ dentist | Health. | Doctor.
+P "la bouche" is the… | mouth | nose ~ neck ~ cheek | Body. | Mouth.
+P "J’ai mal aux dents" means… | I have toothache | I have earache ~ I have a sore leg ~ I brushed my teeth | Aux = plural. | Toothache.
+P "le dos" is the… | back | front ~ chest ~ shoulder | Body. | Back.
+P "Je tousse" means… | I am coughing | I am sneezing ~ I am sleeping ~ I am running | Symptom. | Cough.
+Q "la jambe" is the… | leg | arm ~ head ~ hand | Jambe = leg.
+Q "J’ai mal à la gorge" means… | I have a sore throat | I have a headache ~ I have a sore foot ~ I am thirsty | Gorge = throat.
+Q "le nez" is the… | nose | neck ~ knee ~ ear | Nez = nose.
+Q "les oreilles" are the… | ears | eyes ~ hands ~ lips | Oreilles = ears.
+Q "J’ai mal au pied" uses "au" because… | à + le = au | pied is feminine ~ it is plural ~ it is a verb | Au = à + le.
+Q "l’infirmière" is the… | nurse | doctor ~ patient ~ teacher | Infirmière = nurse.
+Q "J’ai mal aux oreilles" means… | I have earache | I have a headache ~ My eyes hurt ~ I hear well | Oreilles = ears.
+Q "le genou" is the… | knee | elbow ~ shoulder ~ ankle | Genou = knee.
+# asking-questions
+P "Où" means… | where | when ~ who ~ why | Question word. | Where.
+P "Comment" means… | how | what ~ where ~ who | Question word. | How.
+P "Que" or "Qu’est-ce que" means… | what | who ~ where ~ when | Question word. | What.
+P "Parce que" means… | because | why ~ when ~ but | Answer. | Because.
+P "Est-ce que tu aimes le riz ?" means… | Do you like rice? | You like rice. ~ Where is the rice? ~ Why rice? | Est-ce que. | Yes/no.
+P "Quel" means… | which / what (with a noun) | who ~ when ~ how much | Question word. | Which.
+P Inversion of "Tu parles français ?" is… | Parles-tu français ? | Tu-parles français ? ~ Français parles tu ? ~ Parles français tu ? | Inversion. | Verb-subject.
+P "À quelle heure ?" means… | At what time? | How many? ~ Where? ~ With whom? | Time. | What time.
+P "Combien de frères as-tu ?" asks… | how many brothers you have | your brother’s name ~ where your brother is ~ your brother’s age | Combien. | How many.
+P Raising your voice at the end of "Tu viens ?" makes it… | a question | a command ~ a statement ~ a negative | Intonation. | Question.
+Q "Où est la banque ?" asks… | where the bank is | when the bank opens ~ how much the bank costs ~ who owns the bank | Où = where.
+Q "Comment vas-tu ?" means… | How are you? | Where are you? ~ Who are you? ~ Why are you? | Comment = how.
+Q "Qu’est-ce que tu manges ?" means… | What are you eating? | Where are you eating? ~ Why do you eat? ~ Who eats? | Qu’est-ce que = what.
+Q "Pourquoi" is usually answered with… | parce que | quand ~ comment ~ combien | Why → because.
+Q Inversion of "Vous habitez ici ?" is… | Habitez-vous ici ? | Vous-habitez ici ? ~ Ici habitez vous ? ~ Habitez ici vous ? | Verb then subject.
+Q "Quelle est ta couleur préférée ?" asks… | your favourite colour | your age ~ your address ~ your name | Quelle = which/what.
+Q "Avec qui ?" means… | With whom? | Why? ~ When? ~ How much? | Qui = who.
+Q "Combien ça coûte ?" asks… | how much it costs | where it is ~ what time it is ~ who sells it | Combien = how much.
+# negation
+P Negative of "Il joue": | Il ne joue pas. | Il pas joue. ~ Il joue ne pas. ~ Ne il joue pas. | Ne…pas. | Around verb.
+P "Je ne mange pas de viande" means… | I don’t eat meat | I eat meat ~ I never eat bread ~ I eat no fish | Negative. | Don’t eat.
+P "ne…jamais" means… | never | nothing ~ no longer ~ nobody | Negative. | Never.
+P Before a vowel, "ne" becomes… | n’ | non ~ ni ~ nu | Elision. | N’.
+P Negative of "J’aime le riz": | Je n’aime pas le riz. | Je ne aime pas le riz. ~ J’aime pas ne le riz. ~ Je pas aime le riz. | Elision. | N’aime pas.
+P "ne…personne" means… | nobody | nothing ~ never ~ no longer | Negative. | Nobody.
+P "Il n’y a pas de lait" means… | There is no milk | There is milk ~ There is a lot of milk ~ Milk is cold | Negative. | No milk.
+P "Elle ne travaille plus" means… | She no longer works | She works more ~ She never worked ~ She works a lot | Ne…plus. | No longer.
+P "Je n’ai rien" means… | I have nothing | I have everything ~ I have a lot ~ I have something | Ne…rien. | Nothing.
+P After a negative, "des" usually becomes… | de | du ~ les ~ un | Rule. | De.
+Q Negative of "Nous parlons": | Nous ne parlons pas. | Nous parlons ne pas. ~ Ne nous parlons pas. ~ Nous pas parlons. | Ne…pas wraps the verb.
+Q "Je ne vois personne" means… | I see nobody | I see everybody ~ I see nothing ~ I never see | Ne…personne = nobody.
+Q Negative of "Elle habite ici": | Elle n’habite pas ici. | Elle ne habite pas ici. ~ Elle habite pas ne ici. ~ Elle pas habite ici. | N’ before a vowel.
+Q "Je n’ai pas de frères" — "de" replaces… | des | le ~ la ~ un only | Des → de after negatives.
+Q "Il ne boit jamais de café" means… | He never drinks coffee | He always drinks coffee ~ He drinks no tea ~ He drinks coffee often | Jamais = never.
+Q "Tu ne fais rien" means… | You do nothing | You do everything ~ You never go ~ You do it again | Rien = nothing.
+Q "Nous n’habitons plus à Jos" means… | We no longer live in Jos | We never lived in Jos ~ We live in Jos now ~ We like Jos | Ne…plus = no longer.
+Q Which sentence is negative? | Je ne comprends pas. | Je comprends. ~ Tu comprends ? ~ Comprends ! | Ne…pas shows negation.
+# the-near-future
+P "Nous allons manger" means… | We are going to eat | We ate ~ We eat every day ~ We went to eat | Near future. | Going to.
+P "Je ___ partir." | vais | va ~ allons ~ vont | Aller. | Vais.
+P "Elle va danser" means… | She is going to dance | She danced ~ She dances ~ She won’t dance | Near future. | Going to.
+P "Vous ___ voyager." | allez | allons ~ vont ~ va | Aller. | Allez.
+P "ce soir" means… | this evening | yesterday ~ last night ~ tomorrow morning | Time. | Tonight.
+P "Il ___ pleuvoir." | va | vais ~ vas ~ vont | Aller. | Va.
+P The near future uses aller + … | infinitive | past participle ~ present tense ~ noun | Rule. | Infinitive.
+P "l’année prochaine" means… | next year | last year ~ this year ~ every year | Time. | Next year.
+P "Je ne vais pas sortir" means… | I am not going to go out | I am going out ~ I went out ~ I never go out | Negative future. | Not going to.
+P "Nous ___ regarder un film." | allons | allez ~ vont ~ va | Aller. | Allons.
+Q "Ils vont nager" means… | They are going to swim | They swam ~ They swim ~ They won’t swim | Aller + infinitive.
+Q "Elle ___ chanter." | va | vais ~ vont ~ allons | Elle va.
+Q "Vous allez voir" means… | You are going to see | You saw ~ You see ~ You went | Near future.
+Q "Je ___ étudier ce soir." | vais | va ~ vont ~ allez | Je vais.
+Q "demain matin" means… | tomorrow morning | this morning ~ yesterday morning ~ every morning | Demain = tomorrow.
+Q "Nous n’allons pas jouer" means… | We are not going to play | We played ~ We play ~ We never play | Ne…pas around aller.
+Q "Tu vas partir quand ?" asks… | when you are going to leave | where you went ~ why you left ~ who left | Quand = when.
+Q Which sentence is in the near future? | Je vais lire. | Je lis. ~ J’ai lu. ~ Je lisais. | Aller + infinitive.
+# the-pass-compos
+P "Il a joué" means… | He played | He plays ~ He will play ~ He is playing | Passé composé. | Played.
+P The past participle of "parler" is… | parlé | parler ~ parlant ~ parlons | -er → -é. | Parlé.
+P "Elle est partie" uses être because partir is… | a movement verb | an -er verb ~ irregular avoir ~ negative | Rule. | Movement.
+P "Nous avons fini" means… | We finished | We finish ~ We will finish ~ We are finishing | Passé composé. | Finished.
+P The past participle of "voir" is… | vu | vois ~ voyé ~ vuu | Irregular. | Vu.
+P "Je suis allé(e) au marché" means… | I went to the market | I go to the market ~ I will go ~ I am at the market | Être. | Went.
+P "Elles sont arrivées" — the -es shows… | feminine plural agreement | masculine ~ singular ~ a mistake | Agreement. | Fem. plural.
+P The past participle of "prendre" is… | pris | prendu ~ prené ~ prend | Irregular. | Pris.
+P "Hier, j’ai regardé la télé" means… | Yesterday I watched TV | Today I watch TV ~ Tomorrow I will watch TV ~ I never watch TV | Past. | Watched.
+P The past participle of "avoir" is… | eu | avé ~ avu ~ ai | Irregular. | Eu.
+Q "Nous avons mangé" means… | We ate | We eat ~ We will eat ~ We are eating | Passé composé.
+Q The past participle of "vendre" is… | vendu | vendé ~ vendi ~ vend | -re → -u.
+Q "venir" in the passé composé uses… | être | avoir ~ aller ~ faire | Venir is a movement verb.
+Q "Elle ___ sortie." | est | a ~ ont ~ sont | Sortir uses être.
+Q The past participle of "écrire" is… | écrit | écrivé ~ écriu ~ écris | Irregular participle.
+Q "Ils ont fini" means… | They finished | They finish ~ They will finish ~ They are finishing | Avoir + fini.
+Q The past participle of "boire" is… | bu | buvé ~ boiru ~ boit | Irregular participle.
+Q The past participle of "lire" is… | lu | lisé ~ liru ~ lit | Lire → lu.
+# francophone-africa-and-culture
+P The capital of Benin is… | Porto-Novo | Cotonou ~ Lomé ~ Niamey | Capital. | Porto-Novo.
+P The capital of Cameroon is… | Yaoundé | Douala ~ Libreville ~ Bamako | Capital. | Yaoundé.
+P The capital of Chad is… | N’Djamena | Bangui ~ Niamey ~ Ouagadougou | Capital. | N’Djamena.
+P Togo’s capital is… | Lomé | Accra ~ Cotonou ~ Dakar | Capital. | Lomé.
+P The capital of Senegal is… | Dakar | Bamako ~ Abidjan ~ Conakry | Capital. | Dakar.
+P Côte d’Ivoire’s largest city is… | Abidjan | Yamoussoukro ~ Dakar ~ Lomé | City. | Abidjan.
+P "Joyeux anniversaire !" means… | Happy birthday! | Happy new year! ~ Merry Christmas! ~ Good luck! | Greeting. | Birthday.
+P Which neighbour of Nigeria is French-speaking? | Benin | Ghana ~ Sierra Leone ~ Liberia | Neighbours. | Benin.
+P "Joyeux Noël !" means… | Merry Christmas! | Happy Easter! ~ Happy birthday! ~ Good night! | Greeting. | Christmas.
+P Learning French helps Nigerians to… | trade and communicate with neighbours | avoid travel ~ forget English ~ stop studying | Benefit. | Trade.
+Q The capital of Gabon is… | Libreville | Yaoundé ~ Lomé ~ Bangui | Libreville is Gabon’s capital.
+Q Which country borders Nigeria to the north and speaks French? | Niger | Ghana ~ Kenya ~ Egypt | Niger is north of Nigeria.
+Q The capital of Burkina Faso is… | Ouagadougou | Bamako ~ Niamey ~ Dakar | Ouagadougou is Burkina Faso’s capital.
+Q "Bonne fête !" is used to wish someone… | a happy celebration (name day/holiday) | good night ~ good luck in exams ~ a safe trip | Fête = celebration.
+Q Which French-speaking country borders Nigeria to the east? | Cameroon | Togo ~ Senegal ~ Mali | Cameroon lies to the east.
+Q The official capital of Côte d’Ivoire is… | Yamoussoukro | Abidjan ~ Dakar ~ Lomé | Abidjan is the largest city.
+Q The capital of Guinea is… | Conakry | Dakar ~ Bamako ~ Freetown | Conakry is Guinea’s capital.
+Q The capital of Mali is… | Bamako | Dakar ~ Niamey ~ Conakry | Bamako is Mali’s capital.
+# reading-and-writing-short-texts
+P The cognate "important" means… | important | impossible ~ imported ~ improved | Cognate. | Same meaning.
+P "Je t’écris pour…" means… | I am writing to you to… | I am calling you ~ I saw you ~ I miss you | Letter. | Writing.
+P A false friend is a word that… | looks like English but means something else | is always the same in English ~ is a friend’s name ~ is a verb | Faux ami. | Misleading.
+P "librairie" actually means… | bookshop | library ~ liberty ~ librarian | False friend. | Bookshop.
+P "Grosses bises" ends a message to… | a close friend or family | a company manager ~ a stranger ~ a teacher formally | Register. | Informal.
+P "Merci pour ta lettre" means… | Thanks for your letter | I sent a letter ~ Where is your letter ~ Write a letter | Phrase. | Thanks.
+P "Je m’appelle Ola et j’ai treize ans" tells you Ola’s… | name and age | name and address ~ age and school ~ hobby and age | Gist. | Name and age.
+P "Réponds-moi vite !" means… | Reply to me quickly! | Call me later! ~ Don’t reply! ~ Come here! | Phrase. | Reply quickly.
+P A short French email should include… | a greeting, message and closing | no greeting ~ only a closing ~ only numbers | Structure. | Full structure.
+P "le collège" in France means… | secondary school (ages 11–15) | university ~ college of education ~ primary school | False friend. | Junior secondary.
+Q "Bonne chance !" means… | Good luck! | Good night! ~ Good morning! ~ Good appetite! | Chance = luck.
+Q The cognate "la musique" means… | music | museum ~ muscle ~ mouse | Cognates look like English.
+Q "Ma famille est grande" means… | My family is big | My family is small ~ My family is far ~ My family is happy | Grande = big.
+Q To end a friendly email, you might write… | Amitiés | Monsieur ~ Veuillez agréer ~ Madame | Amitiés is friendly.
+Q "J’attends ta réponse" means… | I am waiting for your reply | I sent my reply ~ I don’t need your reply ~ I read your reply | Attendre = wait.
+Q "Je suis au collège" means… | I am at secondary school | I am at university ~ I am at college of education ~ I am at work | Collège is a false friend.
+Q "actuellement" means… | currently | actually ~ accurately ~ eventually | It is a false friend.
+Q "la bibliothèque" means… | the library | the bookshop ~ the Bible ~ the bakery | Bibliothèque = library.
