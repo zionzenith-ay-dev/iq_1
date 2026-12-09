@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -120,6 +119,224 @@
           "answer": 1,
           "hint": "“ch” is one sound.",
           "explain": "ch – a – t: three sounds."
+        },
+        {
+          "q": "Which word starts with the same sound as “ship”?",
+          "options": [
+            "sun",
+            "chip",
+            "shell",
+            "pin"
+          ],
+          "answer": 2,
+          "hint": "Listen for the “sh” sound at the start.",
+          "explain": "“Ship” and “shell” both begin with “sh”."
+        },
+        {
+          "q": "Which word rhymes with “cat”?",
+          "options": [
+            "cot",
+            "cap",
+            "cut",
+            "hat"
+          ],
+          "answer": 3,
+          "hint": "Rhyming words have the same ending sound.",
+          "explain": "“Cat” and “hat” both end in “-at”."
+        },
+        {
+          "q": "Add a silent “e” to “hop”. What word do you get?",
+          "options": [
+            "hoop",
+            "hopped",
+            "hope",
+            "hip"
+          ],
+          "answer": 2,
+          "hint": "Silent e makes the o say its name.",
+          "explain": "hop + e = hope."
+        },
+        {
+          "q": "How many sounds are in “fish”?",
+          "options": [
+            "4",
+            "2",
+            "5",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "“sh” makes one sound.",
+          "explain": "f – i – sh: three sounds."
+        },
+        {
+          "q": "Which word has the long “a” sound as in “cake”?",
+          "options": [
+            "ran",
+            "cat",
+            "rain",
+            "hand"
+          ],
+          "answer": 2,
+          "hint": "Look for “ai” or a silent e.",
+          "explain": "“ai” in “rain” says the long a sound."
+        },
+        {
+          "q": "Blend these sounds: s – t – o – p. What is the word?",
+          "options": [
+            "spot",
+            "step",
+            "stop",
+            "top"
+          ],
+          "answer": 2,
+          "hint": "Say the sounds left to right, faster each time.",
+          "explain": "s-t-o-p blends to “stop”."
+        },
+        {
+          "q": "Which word starts with the blend “gr”?",
+          "options": [
+            "goat",
+            "ring",
+            "girl",
+            "green"
+          ],
+          "answer": 3,
+          "hint": "Both g and r are heard at the start.",
+          "explain": "“Green” starts g-r."
+        },
+        {
+          "q": "Which word ends with the digraph “ck”?",
+          "options": [
+            "duck",
+            "cake",
+            "kite",
+            "cook"
+          ],
+          "answer": 0,
+          "hint": "“ck” comes at the end, after a short vowel.",
+          "explain": "“Duck” ends in “ck”."
+        },
+        {
+          "q": "Which letters make the sound in the middle of “boat”?",
+          "options": [
+            "ao",
+            "ot",
+            "bo",
+            "oa"
+          ],
+          "answer": 3,
+          "hint": "Two vowels can work together.",
+          "explain": "In “boat”, “oa” says the long o sound."
+        },
+        {
+          "q": "Which word starts with the “th” sound?",
+          "options": [
+            "tub",
+            "thumb",
+            "hum",
+            "tumble"
+          ],
+          "answer": 1,
+          "hint": "Put your tongue between your teeth.",
+          "explain": "“Thumb” begins with “th”."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word starts with the same sound as “chair”?",
+          "options": [
+            "car",
+            "shoe",
+            "cheese",
+            "hair"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Chair” and “cheese” both begin with “ch”."
+        },
+        {
+          "q": "Which word rhymes with “bed”?",
+          "options": [
+            "bad",
+            "bee",
+            "bid",
+            "red"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Bed” and “red” both end in “-ed”."
+        },
+        {
+          "q": "Add a silent “e” to “cub”. What word do you get?",
+          "options": [
+            "cube",
+            "cubs",
+            "cab",
+            "curb"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "cub + e = cube: the u says its name."
+        },
+        {
+          "q": "How many sounds are in “ship”?",
+          "options": [
+            "3",
+            "4",
+            "2",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "sh – i – p: three sounds."
+        },
+        {
+          "q": "Blend these sounds: f – r – o – g. What is the word?",
+          "options": [
+            "fog",
+            "frog",
+            "from",
+            "forge"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "f-r-o-g blends to “frog”."
+        },
+        {
+          "q": "Which word has the long “ee” sound?",
+          "options": [
+            "ten",
+            "trip",
+            "tree",
+            "tent"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“ee” in “tree” is the long e sound."
+        },
+        {
+          "q": "Which word starts with the blend “sp”?",
+          "options": [
+            "soon",
+            "spoon",
+            "pin",
+            "sip"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Spoon” begins s-p."
+        },
+        {
+          "q": "Which word ends with “ng”?",
+          "options": [
+            "ring",
+            "rain",
+            "rag",
+            "rug"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“Ring” ends with the “ng” sound."
         }
       ]
     },
@@ -220,6 +437,224 @@
           "answer": 0,
           "hint": "“I” is a capital.",
           "explain": "“I am happy.”"
+        },
+        {
+          "q": "Which is a complete sentence?",
+          "options": [
+            "the boy kicked",
+            "Kicked the ball",
+            "The boy the ball.",
+            "The boy kicked the ball."
+          ],
+          "answer": 3,
+          "hint": "A sentence needs a capital, a doer, an action and a full stop.",
+          "explain": "Only “The boy kicked the ball.” is complete and punctuated."
+        },
+        {
+          "q": "Which word needs a capital letter in “we went to kano.”?",
+          "options": [
+            "went only",
+            "we and kano",
+            "to only",
+            "kano only"
+          ],
+          "answer": 1,
+          "hint": "The first word and place names take capitals.",
+          "explain": "“We” starts the sentence and “Kano” is a place."
+        },
+        {
+          "q": "What goes at the end of “I like mangoes”?",
+          "options": [
+            "?",
+            ",",
+            ":",
+            "."
+          ],
+          "answer": 3,
+          "hint": "It is telling, not asking.",
+          "explain": "A telling sentence ends with a full stop."
+        },
+        {
+          "q": "Which word is the doing word in “The cat sleeps.”?",
+          "options": [
+            "cat",
+            "sleeps",
+            "The",
+            "."
+          ],
+          "answer": 1,
+          "hint": "Ask: what does the cat do?",
+          "explain": "The cat sleeps — “sleeps” is the action."
+        },
+        {
+          "q": "Put the words in order: “school / I / to / go”.",
+          "options": [
+            "School I go to.",
+            "To go I school.",
+            "Go school to I.",
+            "I go to school."
+          ],
+          "answer": 3,
+          "hint": "Start with who does the action.",
+          "explain": "“I go to school.” makes sense."
+        },
+        {
+          "q": "Which sentence makes sense?",
+          "options": [
+            "The bird sings.",
+            "The sings bird.",
+            "Bird the sings.",
+            "Sings the bird the."
+          ],
+          "answer": 0,
+          "hint": "Who, then what they do.",
+          "explain": "“The bird sings.” has the right order."
+        },
+        {
+          "q": "What should end “Can you help me”?",
+          "options": [
+            ".",
+            "?",
+            ",",
+            ";"
+          ],
+          "answer": 1,
+          "hint": "It asks something.",
+          "explain": "A question ends with a question mark."
+        },
+        {
+          "q": "Which word should have a capital in “my friend tunde is tall.”?",
+          "options": [
+            "friend",
+            "tunde",
+            "is",
+            "tall"
+          ],
+          "answer": 1,
+          "hint": "Names always take capitals.",
+          "explain": "“Tunde” is a name, so it needs a capital (and “My” starts the sentence)."
+        },
+        {
+          "q": "Which group of words is NOT a sentence?",
+          "options": [
+            "under the table",
+            "The pen is red.",
+            "I can run.",
+            "Mum cooks rice."
+          ],
+          "answer": 0,
+          "hint": "A sentence must make complete sense.",
+          "explain": "“under the table” has no doer or action."
+        },
+        {
+          "q": "Which word in “Ada reads a book.” names the person?",
+          "options": [
+            "reads",
+            "book",
+            "a",
+            "Ada"
+          ],
+          "answer": 3,
+          "hint": "Who is doing the action?",
+          "explain": "Ada is the person who reads."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a correct sentence about a dog?",
+          "options": [
+            "The dog barks.",
+            "the dog barks",
+            "Dog barks the.",
+            "The dog barks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Capital at the start, full stop at the end, sensible order."
+        },
+        {
+          "q": "What goes at the end of “What is your name”?",
+          "options": [
+            ".",
+            "?",
+            ",",
+            ":"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It asks, so it ends with a question mark."
+        },
+        {
+          "q": "Which word is the doing word in “Children play.”?",
+          "options": [
+            "Children",
+            "play",
+            ".",
+            "none"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Play” is what the children do."
+        },
+        {
+          "q": "Put in order: “rice / eats / Ali”.",
+          "options": [
+            "Rice eats Ali.",
+            "Ali eats rice.",
+            "Eats Ali rice.",
+            "Ali rice eats."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The doer, then the action, then what: “Ali eats rice.”"
+        },
+        {
+          "q": "Which word needs a capital in “i am happy.”?",
+          "options": [
+            "am",
+            "i",
+            "happy",
+            "none"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“I” always takes a capital."
+        },
+        {
+          "q": "Which group of words is a sentence?",
+          "options": [
+            "in the morning",
+            "The sun is hot.",
+            "a big red",
+            "and then"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Only “The sun is hot.” makes complete sense."
+        },
+        {
+          "q": "Which sentence starts correctly?",
+          "options": [
+            "my bag is blue.",
+            "My bag is blue.",
+            "mY bag is blue.",
+            "my Bag is blue."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The first letter of the sentence is a capital."
+        },
+        {
+          "q": "“The baby cries.” Who is doing the action?",
+          "options": [
+            "The baby",
+            "cries",
+            "The",
+            "nobody"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The baby is the one crying."
         }
       ]
     },
@@ -321,6 +756,224 @@
           "answer": 1,
           "hint": "Preparation matters.",
           "explain": "Planning a beginning, main points and an ending makes a clear talk."
+        },
+        {
+          "q": "Your teacher says, “First take out your book, then open to page 10.” What do you do first?",
+          "options": [
+            "Open to page 10",
+            "Take out your book",
+            "Close your book",
+            "Stand up"
+          ],
+          "answer": 1,
+          "hint": "“First” tells you the first step.",
+          "explain": "Take out the book first, then open it."
+        },
+        {
+          "q": "What should you do if you did not hear an instruction?",
+          "options": [
+            "Guess what to do",
+            "Politely ask the speaker to repeat it",
+            "Copy your friend",
+            "Do nothing"
+          ],
+          "answer": 1,
+          "hint": "Asking is good listening.",
+          "explain": "Asking politely helps you get it right."
+        },
+        {
+          "q": "When speaking to the class, you should…",
+          "options": [
+            "whisper",
+            "look at the floor",
+            "speak very fast",
+            "speak clearly and loudly enough"
+          ],
+          "answer": 3,
+          "hint": "Everyone needs to hear you.",
+          "explain": "Clear speech helps your audience understand."
+        },
+        {
+          "q": "Which word shows a step comes in the middle?",
+          "options": [
+            "first",
+            "finally",
+            "last",
+            "next"
+          ],
+          "answer": 3,
+          "hint": "Order words: first, next, then, finally.",
+          "explain": "“Next” comes after the first step."
+        },
+        {
+          "q": "A friend is telling you a story. What should you do?",
+          "options": [
+            "Talk at the same time",
+            "Look at them and listen to the end",
+            "Walk away",
+            "Play with a toy"
+          ],
+          "answer": 1,
+          "hint": "Good listeners pay attention.",
+          "explain": "Looking and listening shows respect."
+        },
+        {
+          "q": "Which is a polite way to join a conversation?",
+          "options": [
+            "“Stop talking!”",
+            "“You are wrong!”",
+            "“Excuse me, may I add something?”",
+            "Shouting over others"
+          ],
+          "answer": 2,
+          "hint": "Wait and use polite words.",
+          "explain": "“Excuse me” is polite."
+        },
+        {
+          "q": "In a group, how should you share ideas?",
+          "options": [
+            "Everyone speaks at once",
+            "Only the leader speaks",
+            "Take turns to speak",
+            "Never speak"
+          ],
+          "answer": 2,
+          "hint": "Turn-taking is fair.",
+          "explain": "Taking turns lets every person be heard."
+        },
+        {
+          "q": "Which is a good answer to “How was your weekend?”",
+          "options": [
+            "“Yes.”",
+            "Say nothing",
+            "“It was fun. I visited my grandma.”",
+            "“Go away.”"
+          ],
+          "answer": 2,
+          "hint": "A full answer gives detail.",
+          "explain": "A full, polite reply keeps the conversation going."
+        },
+        {
+          "q": "Why do we nod while listening?",
+          "options": [
+            "To make them stop",
+            "Because we are bored",
+            "To sleep",
+            "To show we understand"
+          ],
+          "answer": 3,
+          "hint": "Body language speaks too.",
+          "explain": "Nodding shows the speaker you are following."
+        },
+        {
+          "q": "What does “finally” tell you in an instruction?",
+          "options": [
+            "It is the last step",
+            "It is the first step",
+            "It is not important",
+            "Do it twice"
+          ],
+          "answer": 0,
+          "hint": "Order words show steps.",
+          "explain": "“Finally” marks the end."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which shows good listening in class?",
+          "options": [
+            "Drawing on your desk",
+            "Chatting to a friend",
+            "Looking out of the window",
+            "Looking at the teacher"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Looking at the speaker shows attention."
+        },
+        {
+          "q": "Someone disagrees with you politely. What should you say?",
+          "options": [
+            "“You are silly.”",
+            "“Thank you, I see your point.”",
+            "“Be quiet!”",
+            "Walk away"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Polite replies keep a discussion friendly."
+        },
+        {
+          "q": "Which order word comes first?",
+          "options": [
+            "First",
+            "Then",
+            "Next",
+            "Finally"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“First” starts a set of steps."
+        },
+        {
+          "q": "When giving a talk, where should you look?",
+          "options": [
+            "At your audience",
+            "At the ceiling",
+            "At your shoes",
+            "Out of the window"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Eye contact keeps your audience interested."
+        },
+        {
+          "q": "What should you do when your friend is speaking?",
+          "options": [
+            "Wait for them to finish",
+            "Interrupt them",
+            "Laugh at them",
+            "Turn your back"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Waiting for your turn is polite."
+        },
+        {
+          "q": "“Wash your hands, then sit down.” What do you do second?",
+          "options": [
+            "Wash your hands",
+            "Sit down",
+            "Stand up",
+            "Eat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Then” shows sitting down is the second step."
+        },
+        {
+          "q": "Which is the polite word to use when asking for something?",
+          "options": [
+            "now",
+            "please",
+            "quickly",
+            "give"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Please” makes a request polite."
+        },
+        {
+          "q": "Why should you speak clearly in a group?",
+          "options": [
+            "So nobody hears",
+            "So everyone can understand you",
+            "To finish fast",
+            "To sound angry"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Clear speech helps people understand."
         }
       ]
     },
@@ -420,6 +1073,224 @@
           "answer": 2,
           "hint": "A person.",
           "explain": "Chidi."
+        },
+        {
+          "q": "Which sentence is written correctly?",
+          "options": [
+            "musa lives in abuja.",
+            "Musa lives in abuja",
+            "musa Lives in Abuja.",
+            "Musa lives in Abuja."
+          ],
+          "answer": 3,
+          "hint": "Capitals for the start and for names and places.",
+          "explain": "“Musa” and “Abuja” are names, and there is a full stop."
+        },
+        {
+          "q": "Which day name is written correctly?",
+          "options": [
+            "monday",
+            "MOnday",
+            "Monday",
+            "mondaY"
+          ],
+          "answer": 2,
+          "hint": "Days of the week take capitals.",
+          "explain": "“Monday” starts with a capital M."
+        },
+        {
+          "q": "“my sister is kind” — what is missing?",
+          "options": [
+            "Only a comma",
+            "A question mark",
+            "Nothing",
+            "A capital M and a full stop"
+          ],
+          "answer": 3,
+          "hint": "Look at the start and end.",
+          "explain": "It should be “My sister is kind.”"
+        },
+        {
+          "q": "Which word should always have a capital letter?",
+          "options": [
+            "river",
+            "Nigeria",
+            "town",
+            "country"
+          ],
+          "answer": 1,
+          "hint": "Names of countries are special names.",
+          "explain": "“Nigeria” is a country name."
+        },
+        {
+          "q": "Which needs a full stop?",
+          "options": [
+            "Where are you",
+            "We play after school",
+            "Stop",
+            "Is it raining"
+          ],
+          "answer": 1,
+          "hint": "A telling sentence needs a full stop.",
+          "explain": "“We play after school.” is a statement."
+        },
+        {
+          "q": "In “yesterday i saw grace.”, how many capitals are needed?",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Count the start, “I” and the name.",
+          "explain": "Yesterday, I and Grace: three capitals."
+        },
+        {
+          "q": "Which month is written correctly?",
+          "options": [
+            "june",
+            "June",
+            "jUne",
+            "JUNE."
+          ],
+          "answer": 1,
+          "hint": "Months take a capital letter.",
+          "explain": "“June” begins with a capital J."
+        },
+        {
+          "q": "Which shows correct capitals?",
+          "options": [
+            "lagos and Ibadan are cities.",
+            "Lagos and Ibadan are cities.",
+            "Lagos and ibadan are cities.",
+            "lagos and ibadan are cities."
+          ],
+          "answer": 1,
+          "hint": "Both city names need capitals.",
+          "explain": "Both “Lagos” and “Ibadan” start with capitals."
+        },
+        {
+          "q": "How many sentences are in “I ran. I jumped.”?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "Count the full stops.",
+          "explain": "Two full stops show two sentences."
+        },
+        {
+          "q": "Which word does NOT need a capital in the middle of a sentence?",
+          "options": [
+            "Emeka",
+            "Sunday",
+            "I",
+            "table"
+          ],
+          "answer": 3,
+          "hint": "Ordinary things are not special names.",
+          "explain": "“Table” is a common noun."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which sentence about Grace’s bag is written correctly?",
+          "options": [
+            "Grace has a red bag.",
+            "grace has a red bag.",
+            "Grace has a red bag",
+            "grace Has a red bag."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Capital to start and for the name; a full stop at the end."
+        },
+        {
+          "q": "Which day is written correctly?",
+          "options": [
+            "friday",
+            "Friday",
+            "fRiday",
+            "FridaY"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Days of the week start with a capital."
+        },
+        {
+          "q": "“we went to the zoo” — what should change?",
+          "options": [
+            "Add a question mark",
+            "Make zoo a capital",
+            "Capital W and a full stop",
+            "Nothing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“We went to the zoo.”"
+        },
+        {
+          "q": "Which word needs a capital?",
+          "options": [
+            "city",
+            "jos",
+            "hill",
+            "road"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Jos” is the name of a city."
+        },
+        {
+          "q": "How many capitals does “my name is ada.” need?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "0"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“My” starts the sentence and “Ada” is a name."
+        },
+        {
+          "q": "Which sentence ends correctly?",
+          "options": [
+            "The sky is blue",
+            "The sky is blue,",
+            "The sky is blue.",
+            "The sky is blue?"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A telling sentence ends with a full stop."
+        },
+        {
+          "q": "Which word should always have a capital?",
+          "options": [
+            "me",
+            "my",
+            "we",
+            "I"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The word “I” always takes a capital."
+        },
+        {
+          "q": "Which name is written correctly?",
+          "options": [
+            "Chidi Okafor",
+            "chidi okafor",
+            "Chidi okafor",
+            "chidi Okafor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Both parts of a name take capitals."
         }
       ]
     },
@@ -519,6 +1390,224 @@
           "answer": 2,
           "hint": "Ada, pen, bag.",
           "explain": "3."
+        },
+        {
+          "q": "Which word is a naming word?",
+          "options": [
+            "jump",
+            "happy",
+            "chair",
+            "quickly"
+          ],
+          "answer": 2,
+          "hint": "A noun names a thing.",
+          "explain": "“Chair” names a thing."
+        },
+        {
+          "q": "Which word names an animal?",
+          "options": [
+            "eat",
+            "goat",
+            "soft",
+            "under"
+          ],
+          "answer": 1,
+          "hint": "Animals are nouns.",
+          "explain": "“Goat” is an animal."
+        },
+        {
+          "q": "In “The girl sang a song”, which words are nouns?",
+          "options": [
+            "sang and song",
+            "girl and song",
+            "The and girl",
+            "sang only"
+          ],
+          "answer": 1,
+          "hint": "Ask: who? and what?",
+          "explain": "“Girl” (who) and “song” (what) are nouns."
+        },
+        {
+          "q": "Which word names a place: green, market, slowly or walk?",
+          "options": [
+            "walk",
+            "market",
+            "green",
+            "slowly"
+          ],
+          "answer": 1,
+          "hint": "Places are nouns.",
+          "explain": "A market is a place."
+        },
+        {
+          "q": "Which word names a thing in the kitchen?",
+          "options": [
+            "cook",
+            "hot",
+            "stir",
+            "pot"
+          ],
+          "answer": 3,
+          "hint": "Things you can touch are nouns.",
+          "explain": "“Pot” names a thing."
+        },
+        {
+          "q": "Which is NOT a noun?",
+          "options": [
+            "teacher",
+            "school",
+            "run",
+            "book"
+          ],
+          "answer": 2,
+          "hint": "Nouns name; verbs do.",
+          "explain": "“Run” is a doing word."
+        },
+        {
+          "q": "How many nouns are in “The cow ate grass”?",
+          "options": [
+            "1",
+            "3",
+            "4",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "Find people, animals and things.",
+          "explain": "“Cow” and “grass” are nouns."
+        },
+        {
+          "q": "Which noun names a person?",
+          "options": [
+            "nurse",
+            "hospital",
+            "heal",
+            "kind"
+          ],
+          "answer": 0,
+          "hint": "People are nouns.",
+          "explain": "A nurse is a person."
+        },
+        {
+          "q": "In “Ben lives in Enugu”, which noun is a place?",
+          "options": [
+            "Ben",
+            "lives",
+            "in",
+            "Enugu"
+          ],
+          "answer": 3,
+          "hint": "Ask: where?",
+          "explain": "Enugu is a place."
+        },
+        {
+          "q": "Which word names a fruit?",
+          "options": [
+            "banana",
+            "sweet",
+            "peel",
+            "yellow"
+          ],
+          "answer": 0,
+          "hint": "Fruits are things.",
+          "explain": "“Banana” is a noun."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word is a noun: fast, pencil, sharp or write?",
+          "options": [
+            "write",
+            "sharp",
+            "pencil",
+            "fast"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Pencil” names a thing."
+        },
+        {
+          "q": "Which word names a person: farm, farmer, green or grow?",
+          "options": [
+            "farmer",
+            "farm",
+            "grow",
+            "green"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A farmer is a person."
+        },
+        {
+          "q": "In “The cat drank milk”, which words are nouns?",
+          "options": [
+            "drank and milk",
+            "cat and milk",
+            "The and cat",
+            "drank only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Cat” and “milk” are naming words."
+        },
+        {
+          "q": "Which word names a place: clever, learn, read or school?",
+          "options": [
+            "learn",
+            "clever",
+            "school",
+            "read"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A school is a place."
+        },
+        {
+          "q": "Which is NOT a noun: dog, house, mother or sing?",
+          "options": [
+            "mother",
+            "house",
+            "sing",
+            "dog"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Sing” is a doing word."
+        },
+        {
+          "q": "How many nouns are in “Tolu has a ball and a bat”?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tolu, ball and bat are nouns."
+        },
+        {
+          "q": "Which word names an animal: big, lion, roar or run?",
+          "options": [
+            "roar",
+            "big",
+            "lion",
+            "run"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A lion is an animal."
+        },
+        {
+          "q": "In “Mum is in the garden”, which noun names a place?",
+          "options": [
+            "Mum",
+            "is",
+            "garden",
+            "the"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The garden is a place."
         }
       ]
     },
@@ -618,6 +1707,224 @@
           "answer": 2,
           "hint": "Doing word.",
           "explain": "Lays."
+        },
+        {
+          "q": "Which word is a doing word?",
+          "options": [
+            "fish",
+            "swim",
+            "blue",
+            "river"
+          ],
+          "answer": 1,
+          "hint": "A verb is an action.",
+          "explain": "You can swim — it is an action."
+        },
+        {
+          "q": "In “The dog runs fast”, the verb is…",
+          "options": [
+            "dog",
+            "fast",
+            "The",
+            "runs"
+          ],
+          "answer": 3,
+          "hint": "Ask: what does the dog do?",
+          "explain": "The dog runs."
+        },
+        {
+          "q": "Yesterday I ___ my homework.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing",
+            "finishes"
+          ],
+          "answer": 1,
+          "hint": "Yesterday means past: add -ed.",
+          "explain": "“Finished” is past tense."
+        },
+        {
+          "q": "Which is NOT a verb: cook, dance, tall or write?",
+          "options": [
+            "write",
+            "dance",
+            "tall",
+            "cook"
+          ],
+          "answer": 2,
+          "hint": "A verb is something you can do.",
+          "explain": "“Tall” describes; it is not an action."
+        },
+        {
+          "q": "Mum ___ rice every Sunday.",
+          "options": [
+            "cook",
+            "cooking",
+            "to cook",
+            "cooks"
+          ],
+          "answer": 3,
+          "hint": "One person, now: add -s.",
+          "explain": "“Mum cooks rice.”"
+        },
+        {
+          "q": "Which verb fits? “The baby ___ when she is hungry.”",
+          "options": [
+            "cry",
+            "cries",
+            "crying",
+            "to cry"
+          ],
+          "answer": 1,
+          "hint": "One person, now.",
+          "explain": "“The baby cries.”"
+        },
+        {
+          "q": "In “We clap our hands”, the verb is…",
+          "options": [
+            "We",
+            "clap",
+            "hands",
+            "our"
+          ],
+          "answer": 1,
+          "hint": "What do we do?",
+          "explain": "We clap."
+        },
+        {
+          "q": "Last week we ___ to the beach.",
+          "options": [
+            "walked",
+            "walk",
+            "walking",
+            "walks"
+          ],
+          "answer": 0,
+          "hint": "Last week is in the past.",
+          "explain": "walk + ed = walked."
+        },
+        {
+          "q": "Which word is an action you do with your eyes?",
+          "options": [
+            "ear",
+            "nose",
+            "look",
+            "blue"
+          ],
+          "answer": 2,
+          "hint": "Verbs are actions.",
+          "explain": "You look with your eyes."
+        },
+        {
+          "q": "The birds ___ in the sky.",
+          "options": [
+            "flies",
+            "flying",
+            "fly",
+            "to fly"
+          ],
+          "answer": 2,
+          "hint": "Many birds: no -s.",
+          "explain": "“The birds fly.”"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word is a verb: jump, park, red or rope?",
+          "options": [
+            "rope",
+            "red",
+            "park",
+            "jump"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Jump” is an action."
+        },
+        {
+          "q": "In “Ada sings well”, the verb is…",
+          "options": [
+            "sings",
+            "Ada",
+            "well",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ada sings: “sings” is the action."
+        },
+        {
+          "q": "Yesterday we ___ football.",
+          "options": [
+            "played",
+            "play",
+            "playing",
+            "plays"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Past action: play + ed = played."
+        },
+        {
+          "q": "Which is NOT a verb: chair, sit, sleep or stand?",
+          "options": [
+            "sit",
+            "chair",
+            "stand",
+            "sleep"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A chair is a thing, not an action."
+        },
+        {
+          "q": "The cat ___ milk.",
+          "options": [
+            "drink",
+            "drinking",
+            "drinks",
+            "drinked"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One cat, now: “drinks”."
+        },
+        {
+          "q": "Which verb do you do with your ears?",
+          "options": [
+            "see",
+            "smell",
+            "listen",
+            "taste"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "You listen with your ears."
+        },
+        {
+          "q": "Last night I ___ a story.",
+          "options": [
+            "read",
+            "reads",
+            "reading",
+            "readed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The past of “read” is spelt “read”."
+        },
+        {
+          "q": "In “They wash the plates”, the verb is…",
+          "options": [
+            "They",
+            "wash",
+            "plates",
+            "the"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They wash: “wash” is the action."
         }
       ]
     },
@@ -717,6 +2024,224 @@
           "answer": 1,
           "hint": "Phonics.",
           "explain": "Sound it out."
+        },
+        {
+          "q": "A story has a beginning, a middle and…",
+          "options": [
+            "a title only",
+            "a page",
+            "an end",
+            "a picture"
+          ],
+          "answer": 2,
+          "hint": "Stories have three parts.",
+          "explain": "Beginning, middle and end."
+        },
+        {
+          "q": "“Ola lost his ball. He looked everywhere. He found it under his bed.” Where was the ball?",
+          "options": [
+            "In the garden",
+            "At school",
+            "Under his bed",
+            "In a tree"
+          ],
+          "answer": 2,
+          "hint": "Look back in the story.",
+          "explain": "The story says it was under his bed."
+        },
+        {
+          "q": "In the story above, what happened first?",
+          "options": [
+            "He found it",
+            "He looked everywhere",
+            "He went to bed",
+            "Ola lost his ball"
+          ],
+          "answer": 3,
+          "hint": "Find the first sentence.",
+          "explain": "The first event was losing the ball."
+        },
+        {
+          "q": "The person who writes a story is the…",
+          "options": [
+            "reader",
+            "author",
+            "title",
+            "character"
+          ],
+          "answer": 1,
+          "hint": "Look at the cover.",
+          "explain": "The author writes the story."
+        },
+        {
+          "q": "“The rain fell. Kemi opened her umbrella.” Why did Kemi open her umbrella?",
+          "options": [
+            "Because it was sunny",
+            "To play",
+            "Because it was raining",
+            "To sell it"
+          ],
+          "answer": 2,
+          "hint": "Use the clues in the story.",
+          "explain": "The rain made her open the umbrella."
+        },
+        {
+          "q": "What is the middle of a story usually about?",
+          "options": [
+            "The title",
+            "The author’s name",
+            "The last page",
+            "The problem or what happens"
+          ],
+          "answer": 3,
+          "hint": "Beginning, middle, end.",
+          "explain": "The middle tells what happens."
+        },
+        {
+          "q": "If you cannot answer a question about a story, you should…",
+          "options": [
+            "guess",
+            "read that part again",
+            "skip the story",
+            "close the book"
+          ],
+          "answer": 1,
+          "hint": "Re-read to find answers.",
+          "explain": "Re-reading helps you find the answer."
+        },
+        {
+          "q": "The pictures in a story book help you to…",
+          "options": [
+            "skip the words",
+            "know the price",
+            "find the author",
+            "understand what is happening"
+          ],
+          "answer": 3,
+          "hint": "Pictures add meaning.",
+          "explain": "Pictures show what the words describe."
+        },
+        {
+          "q": "“Tunde the tortoise was slow but clever.” Who is the character?",
+          "options": [
+            "slow",
+            "clever",
+            "Tunde the tortoise",
+            "the reader"
+          ],
+          "answer": 2,
+          "hint": "Characters are people or animals in a story.",
+          "explain": "Tunde the tortoise is the character."
+        },
+        {
+          "q": "A story set in a forest has its setting in…",
+          "options": [
+            "the author",
+            "the title",
+            "the forest",
+            "the ending"
+          ],
+          "answer": 2,
+          "hint": "Setting is where.",
+          "explain": "The setting is the forest."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Bola planted a seed. She watered it. A flower grew.” What did Bola plant?",
+          "options": [
+            "A seed",
+            "A flower",
+            "A tree",
+            "Water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The story says she planted a seed."
+        },
+        {
+          "q": "In the story above, what happened last?",
+          "options": [
+            "Bola planted a seed",
+            "She watered it",
+            "It rained",
+            "A flower grew"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The last sentence tells the end."
+        },
+        {
+          "q": "Where a story happens is called the…",
+          "options": [
+            "setting",
+            "title",
+            "character",
+            "author"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The setting is the place and time."
+        },
+        {
+          "q": "The person who draws the pictures in a book is the…",
+          "options": [
+            "illustrator",
+            "author",
+            "reader",
+            "character"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "An illustrator draws the pictures."
+        },
+        {
+          "q": "How a story finishes is its…",
+          "options": [
+            "title",
+            "setting",
+            "beginning",
+            "ending"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The ending is the last part."
+        },
+        {
+          "q": "“The hen was hungry, so she looked for corn.” Why did the hen look for corn?",
+          "options": [
+            "She was tired",
+            "She was cold",
+            "She was hungry",
+            "She was lost"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The word “so” shows the reason: she was hungry."
+        },
+        {
+          "q": "The main animals or people in a story are the…",
+          "options": [
+            "pages",
+            "settings",
+            "characters",
+            "titles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Characters are who the story is about."
+        },
+        {
+          "q": "What helps most when you meet a hard word in a story?",
+          "options": [
+            "Skip the whole page",
+            "Stop reading",
+            "Sound it out and read the sentence again",
+            "Close the book"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sounding out and re-reading help you work it out."
         }
       ]
     },
@@ -816,6 +2341,224 @@
           "answer": 0,
           "hint": "Mirror shapes.",
           "explain": "Opposite ways."
+        },
+        {
+          "q": "Which letter goes below the line?",
+          "options": [
+            "a",
+            "c",
+            "e",
+            "g"
+          ],
+          "answer": 3,
+          "hint": "Look for tails.",
+          "explain": "“g” has a tail below the line."
+        },
+        {
+          "q": "Which letter is a tall letter: h, m, n or o?",
+          "options": [
+            "h",
+            "n",
+            "o",
+            "m"
+          ],
+          "answer": 0,
+          "hint": "Tall letters reach up.",
+          "explain": "“h” has a tall stick."
+        },
+        {
+          "q": "How should you hold your pencil?",
+          "options": [
+            "In your fist",
+            "With your toes",
+            "At the very end",
+            "Between your thumb and first finger, resting on the middle finger"
+          ],
+          "answer": 3,
+          "hint": "The tripod grip.",
+          "explain": "This grip gives you control."
+        },
+        {
+          "q": "Where should your paper be when you write?",
+          "options": [
+            "Flat on the desk in front of you",
+            "On your lap",
+            "On the floor",
+            "Held in the air"
+          ],
+          "answer": 0,
+          "hint": "A steady surface helps.",
+          "explain": "Flat paper keeps writing neat."
+        },
+        {
+          "q": "Which pair of letters are easy to mix up?",
+          "options": [
+            "a and t",
+            "p and q",
+            "m and l",
+            "s and h"
+          ],
+          "answer": 1,
+          "hint": "Look at which way they face.",
+          "explain": "p and q are mirror images."
+        },
+        {
+          "q": "What size is a capital letter?",
+          "options": [
+            "Tall, up to the top line",
+            "Small, like a and c",
+            "Below the line",
+            "Any size"
+          ],
+          "answer": 0,
+          "hint": "Capitals are tall.",
+          "explain": "Capitals reach the top line."
+        },
+        {
+          "q": "Which letter is a small (short) letter?",
+          "options": [
+            "l",
+            "k",
+            "d",
+            "o"
+          ],
+          "answer": 3,
+          "hint": "Short letters sit between the lines.",
+          "explain": "“o” is a small letter."
+        },
+        {
+          "q": "Where does the letter “c” start?",
+          "options": [
+            "At the bottom",
+            "At the top, going round anticlockwise",
+            "In the middle going up",
+            "Anywhere"
+          ],
+          "answer": 1,
+          "hint": "Round letters start at the top.",
+          "explain": "“c” starts at the top and curls round."
+        },
+        {
+          "q": "Why do we leave finger spaces?",
+          "options": [
+            "To fill the page",
+            "To use less ink",
+            "So words are easy to read",
+            "To write faster"
+          ],
+          "answer": 2,
+          "hint": "Spaces separate words.",
+          "explain": "Spaces show where each word ends."
+        },
+        {
+          "q": "Which letter has a tail AND a dot?",
+          "options": [
+            "i",
+            "g",
+            "y",
+            "j"
+          ],
+          "answer": 3,
+          "hint": "Two features.",
+          "explain": "“j” has a dot and a tail."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which letter has a tail below the line?",
+          "options": [
+            "v",
+            "y",
+            "u",
+            "w"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“y” goes below the line."
+        },
+        {
+          "q": "Which letter is tall?",
+          "options": [
+            "e",
+            "l",
+            "r",
+            "s"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“l” reaches up to the top line."
+        },
+        {
+          "q": "What do we leave between words?",
+          "options": [
+            "A comma",
+            "A line",
+            "Nothing",
+            "A finger space"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A finger space keeps words apart."
+        },
+        {
+          "q": "How should you sit to write?",
+          "options": [
+            "Lying down",
+            "Standing on the chair",
+            "Back straight, feet flat on the floor",
+            "Slouching sideways"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Good posture helps neat writing."
+        },
+        {
+          "q": "Which letter has a dot?",
+          "options": [
+            "l",
+            "i",
+            "t",
+            "f"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Small “i” has a dot."
+        },
+        {
+          "q": "Which pair face opposite ways?",
+          "options": [
+            "a and o",
+            "h and n",
+            "b and d",
+            "m and w"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "b and d are mirror images."
+        },
+        {
+          "q": "Where do the letters sit when you write?",
+          "options": [
+            "Above the line",
+            "Anywhere on the page",
+            "In the margin",
+            "On the line"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Letters sit on the line."
+        },
+        {
+          "q": "Which is a small (short) letter?",
+          "options": [
+            "b",
+            "h",
+            "a",
+            "k"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“a” fits between the lines."
         }
       ]
     },
@@ -917,6 +2660,224 @@
           "answer": 2,
           "hint": "Say it in parts: be-cause.",
           "explain": "“Because” is the correct spelling."
+        },
+        {
+          "q": "Plural of “box”?",
+          "options": [
+            "boxs",
+            "boxes",
+            "boxies",
+            "boxen"
+          ],
+          "answer": 1,
+          "hint": "Words ending in x add -es.",
+          "explain": "box + es = boxes."
+        },
+        {
+          "q": "Plural of “baby”?",
+          "options": [
+            "babys",
+            "babyes",
+            "babeys",
+            "babies"
+          ],
+          "answer": 3,
+          "hint": "Consonant + y: change y to i, add -es.",
+          "explain": "baby → babies."
+        },
+        {
+          "q": "Add -ing to “run”.",
+          "options": [
+            "runing",
+            "runeing",
+            "runnning",
+            "running"
+          ],
+          "answer": 3,
+          "hint": "Short vowel + one consonant: double it.",
+          "explain": "run → running."
+        },
+        {
+          "q": "Add -ing to “make”.",
+          "options": [
+            "makeing",
+            "makking",
+            "making",
+            "makeng"
+          ],
+          "answer": 2,
+          "hint": "Drop the silent e before -ing.",
+          "explain": "make → making."
+        },
+        {
+          "q": "Which word is spelt correctly: beacause, because, becos or becuase?",
+          "options": [
+            "because",
+            "becuase",
+            "becos",
+            "beacause"
+          ],
+          "answer": 0,
+          "hint": "Say it in parts: be-cause.",
+          "explain": "“Because” is the correct spelling."
+        },
+        {
+          "q": "Plural of “church”?",
+          "options": [
+            "churchs",
+            "churchies",
+            "church’s",
+            "churches"
+          ],
+          "answer": 3,
+          "hint": "ch words add -es.",
+          "explain": "church + es = churches."
+        },
+        {
+          "q": "Add -ed to “stop”.",
+          "options": [
+            "stoped",
+            "stopt",
+            "stopd",
+            "stopped"
+          ],
+          "answer": 3,
+          "hint": "Double the p after a short vowel.",
+          "explain": "stop → stopped."
+        },
+        {
+          "q": "Plural of “key”?",
+          "options": [
+            "keies",
+            "keyes",
+            "keys",
+            "kies"
+          ],
+          "answer": 2,
+          "hint": "Vowel + y: just add -s.",
+          "explain": "key → keys."
+        },
+        {
+          "q": "Which word is spelt correctly: freind, frend, friand or friend?",
+          "options": [
+            "freind",
+            "frend",
+            "friand",
+            "friend"
+          ],
+          "answer": 3,
+          "hint": "“I” before “e” in friend.",
+          "explain": "f-r-i-e-n-d."
+        },
+        {
+          "q": "Add -ed to “hope”.",
+          "options": [
+            "hoped",
+            "hopeed",
+            "hopped",
+            "hopd"
+          ],
+          "answer": 0,
+          "hint": "Words ending in e just add -d.",
+          "explain": "hope + d = hoped (“hopped” is from “hop”)."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Plural of “bush”?",
+          "options": [
+            "bushs",
+            "bushies",
+            "bushen",
+            "bushes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "sh words add -es: bushes."
+        },
+        {
+          "q": "Plural of “city”?",
+          "options": [
+            "citys",
+            "cityes",
+            "citties",
+            "cities"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Consonant + y: change y to i and add -es."
+        },
+        {
+          "q": "Add -ing to “sit”.",
+          "options": [
+            "siting",
+            "sitting",
+            "sitteing",
+            "sittng"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Short vowel + one consonant: double the t."
+        },
+        {
+          "q": "Add -ing to “ride”.",
+          "options": [
+            "rideing",
+            "ridding",
+            "ridng",
+            "riding"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Drop the silent e: ride → riding."
+        },
+        {
+          "q": "Which word is spelt correctly: schol, school, shool or skool?",
+          "options": [
+            "skool",
+            "school",
+            "shool",
+            "schol"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "s-c-h-o-o-l."
+        },
+        {
+          "q": "Plural of “day”?",
+          "options": [
+            "daies",
+            "dayes",
+            "dais",
+            "days"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vowel + y: just add -s."
+        },
+        {
+          "q": "Add -ed to “clap”.",
+          "options": [
+            "claped",
+            "clapt",
+            "clapd",
+            "clapped"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Short vowel + p: double it, clapped."
+        },
+        {
+          "q": "Which word is spelt correctly: said, sayed, sed or siad?",
+          "options": [
+            "sed",
+            "siad",
+            "sayed",
+            "said"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Said” is a tricky word: s-a-i-d."
         }
       ]
     },
@@ -1020,6 +2981,224 @@
           "answer": 0,
           "hint": "Commas separate items in a list, but not before “and” here.",
           "explain": "“I bought pens, pencils and erasers.”"
+        },
+        {
+          "q": "Which sentence uses an exclamation mark correctly?",
+          "options": [
+            "What a lovely day!",
+            "What a lovely day?",
+            "what a lovely day!",
+            "What! a lovely day"
+          ],
+          "answer": 0,
+          "hint": "Exclamation marks show strong feeling.",
+          "explain": "“What a lovely day!” shows surprise or joy."
+        },
+        {
+          "q": "Which shows the bag belongs to Tayo?",
+          "options": [
+            "Tayos bag",
+            "Tayo’s bag",
+            "Tayos’ bag",
+            "Tayo bag’s"
+          ],
+          "answer": 1,
+          "hint": "Add ’s to show ownership.",
+          "explain": "Tayo’s bag = the bag of Tayo."
+        },
+        {
+          "q": "What is the short form of “do not”?",
+          "options": [
+            "don’t",
+            "do’nt",
+            "dont",
+            "don,t"
+          ],
+          "answer": 0,
+          "hint": "The apostrophe replaces the missing letter.",
+          "explain": "do not → don’t (the o is missing)."
+        },
+        {
+          "q": "Which mark ends “How old are you”?",
+          "options": [
+            "?",
+            ".",
+            "!",
+            ","
+          ],
+          "answer": 0,
+          "hint": "It is a question.",
+          "explain": "Questions end with a question mark."
+        },
+        {
+          "q": "Where do the commas go? “I like rice beans and yam.”",
+          "options": [
+            "After like",
+            "After rice",
+            "After and",
+            "After yam"
+          ],
+          "answer": 1,
+          "hint": "Commas separate items in a list.",
+          "explain": "“I like rice, beans and yam.”"
+        },
+        {
+          "q": "What is the short form of “it is”?",
+          "options": [
+            "its",
+            "it’s’",
+            "it’s",
+            "i’ts"
+          ],
+          "answer": 2,
+          "hint": "The apostrophe replaces the i.",
+          "explain": "it is → it’s."
+        },
+        {
+          "q": "Which way of writing “can we go now” is punctuated correctly?",
+          "options": [
+            "can we go now?",
+            "Can we go now.",
+            "Can we go now?",
+            "Can we go now"
+          ],
+          "answer": 2,
+          "hint": "Capital, then question mark for a question.",
+          "explain": "“Can we go now?” is correct."
+        },
+        {
+          "q": "Which shows the toys belong to the children?",
+          "options": [
+            "the childrens toys",
+            "the childrens’ toys",
+            "the children’s toys",
+            "the children toys’"
+          ],
+          "answer": 2,
+          "hint": "Plurals not ending in s add ’s.",
+          "explain": "children + ’s = children’s."
+        },
+        {
+          "q": "What is the short form of “I am”?",
+          "options": [
+            "Im",
+            "I’am",
+            "I’m",
+            "Ia’m"
+          ],
+          "answer": 2,
+          "hint": "The apostrophe replaces the a.",
+          "explain": "I am → I’m."
+        },
+        {
+          "q": "Which sentence needs an exclamation mark?",
+          "options": [
+            "Where is it",
+            "I am seven",
+            "It is Monday",
+            "Watch out"
+          ],
+          "answer": 3,
+          "hint": "Warnings and strong feelings.",
+          "explain": "“Watch out!” is a warning."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which shows the pen belongs to Emeka?",
+          "options": [
+            "Emekas pen",
+            "Emeka’s pen",
+            "Emekas’ pen",
+            "Emeka pen’s"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "’s shows ownership: Emeka’s pen."
+        },
+        {
+          "q": "What is the short form of “is not”?",
+          "options": [
+            "is’nt",
+            "isn’t",
+            "isnt",
+            "is,nt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The apostrophe replaces the o: isn’t."
+        },
+        {
+          "q": "Which mark ends “Where do you live”?",
+          "options": [
+            "?",
+            ".",
+            "!",
+            ";"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It asks, so it ends with a question mark."
+        },
+        {
+          "q": "Where does the comma go? “She bought eggs bread and milk.”",
+          "options": [
+            "After eggs",
+            "After bought",
+            "After and",
+            "After milk"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“She bought eggs, bread and milk.”"
+        },
+        {
+          "q": "Which sentence about the dog Rex is punctuated correctly?",
+          "options": [
+            "my dog is called Rex.",
+            "My dog is called rex.",
+            "My dog is called Rex.",
+            "My dog is called Rex"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Capital at the start, capital for the name, full stop at the end."
+        },
+        {
+          "q": "What is the short form of “we are”?",
+          "options": [
+            "were",
+            "we’re",
+            "we’ar",
+            "wer’e"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The apostrophe replaces the a: we’re."
+        },
+        {
+          "q": "Which sentence shows strong feeling?",
+          "options": [
+            "I won the race.",
+            "Did I win the race?",
+            "I won the race!",
+            "I won the race,"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The exclamation mark shows excitement."
+        },
+        {
+          "q": "Which shows the house belongs to the teachers?",
+          "options": [
+            "the teacher’s’ house",
+            "the teachers house",
+            "the teacher house’s",
+            "the teachers’ house"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plural ending in s: add the apostrophe after the s."
         }
       ]
     },
@@ -1122,6 +3301,224 @@
           "answer": 0,
           "hint": "What do you feel after working all day?",
           "explain": "After a long day of work he was tired."
+        },
+        {
+          "q": "Which word is a synonym of “big”?",
+          "options": [
+            "large",
+            "small",
+            "tiny",
+            "short"
+          ],
+          "answer": 0,
+          "hint": "Synonyms mean the same.",
+          "explain": "“Large” means big."
+        },
+        {
+          "q": "What is the antonym of “happy”?",
+          "options": [
+            "glad",
+            "joyful",
+            "sad",
+            "pleased"
+          ],
+          "answer": 2,
+          "hint": "Antonyms are opposites.",
+          "explain": "Sad is the opposite of happy."
+        },
+        {
+          "q": "What does “rewrite” mean?",
+          "options": [
+            "not write",
+            "write badly",
+            "write before",
+            "write again"
+          ],
+          "answer": 3,
+          "hint": "re- means again.",
+          "explain": "rewrite = write again."
+        },
+        {
+          "q": "Add a suffix to “help” to mean “full of help”.",
+          "options": [
+            "helpless",
+            "helping",
+            "helpful",
+            "helper"
+          ],
+          "answer": 2,
+          "hint": "-ful means full of.",
+          "explain": "help + ful = helpful."
+        },
+        {
+          "q": "“The tiny ant carried a crumb.” “Tiny” means…",
+          "options": [
+            "very big",
+            "very fast",
+            "very small",
+            "very old"
+          ],
+          "answer": 2,
+          "hint": "Think about an ant’s size.",
+          "explain": "Tiny means very small."
+        },
+        {
+          "q": "What does “impossible” mean?",
+          "options": [
+            "very possible",
+            "not possible",
+            "possible again",
+            "before possible"
+          ],
+          "answer": 1,
+          "hint": "im- means not.",
+          "explain": "impossible = not possible."
+        },
+        {
+          "q": "Which word is a synonym of “quick”?",
+          "options": [
+            "slow",
+            "late",
+            "lazy",
+            "fast"
+          ],
+          "answer": 3,
+          "hint": "Same meaning.",
+          "explain": "Quick and fast both mean speedy."
+        },
+        {
+          "q": "What is the antonym of “empty”?",
+          "options": [
+            "bare",
+            "full",
+            "hollow",
+            "clear"
+          ],
+          "answer": 1,
+          "hint": "Opposite meaning.",
+          "explain": "Full is the opposite of empty."
+        },
+        {
+          "q": "What does “careless” mean?",
+          "options": [
+            "full of care",
+            "caring again",
+            "without care",
+            "very careful"
+          ],
+          "answer": 2,
+          "hint": "-less means without.",
+          "explain": "careless = without care."
+        },
+        {
+          "q": "“The ancient wall was built hundreds of years ago.” “Ancient” means…",
+          "options": [
+            "very new",
+            "very old",
+            "very tall",
+            "broken"
+          ],
+          "answer": 1,
+          "hint": "Use the clue “hundreds of years ago”.",
+          "explain": "Ancient means very old."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word is a synonym of “shut”?",
+          "options": [
+            "open",
+            "push",
+            "lift",
+            "close"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Shut and close mean the same."
+        },
+        {
+          "q": "What is the antonym of “heavy”?",
+          "options": [
+            "strong",
+            "big",
+            "thick",
+            "light"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Light is the opposite of heavy."
+        },
+        {
+          "q": "What does “unhappy” mean?",
+          "options": [
+            "very happy",
+            "happy again",
+            "not happy",
+            "before happy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "un- means not: unhappy = not happy."
+        },
+        {
+          "q": "Add a suffix to “hope” to mean “without hope”.",
+          "options": [
+            "hopeful",
+            "hopeless",
+            "hoping",
+            "hoped"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "-less means without: hopeless."
+        },
+        {
+          "q": "“The thirsty goat drank all the water.” “Thirsty” means…",
+          "options": [
+            "needing sleep",
+            "needing a drink",
+            "very cold",
+            "very fast"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The goat drank because it was thirsty."
+        },
+        {
+          "q": "Which word is a synonym of “begin”: end, finish, start or stop?",
+          "options": [
+            "finish",
+            "stop",
+            "start",
+            "end"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Begin and start mean the same."
+        },
+        {
+          "q": "What is the antonym of “early”?",
+          "options": [
+            "late",
+            "soon",
+            "first",
+            "quick"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Late is the opposite of early."
+        },
+        {
+          "q": "What does “replay” mean?",
+          "options": [
+            "not play",
+            "play first",
+            "play again",
+            "play badly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "re- means again: replay = play again."
         }
       ]
     },
@@ -1228,6 +3625,224 @@
           "answer": 2,
           "hint": "It tells how the baby slept.",
           "explain": "“Peacefully” describes the verb “slept”."
+        },
+        {
+          "q": "Which word is a verb? “Ada writes neatly.”",
+          "options": [
+            "writes",
+            "Ada",
+            "neatly",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "Verbs are doing words.",
+          "explain": "Ada writes."
+        },
+        {
+          "q": "Which word is a preposition? “The cat is under the table.”",
+          "options": [
+            "cat",
+            "table",
+            "under",
+            "is"
+          ],
+          "answer": 2,
+          "hint": "Prepositions show position.",
+          "explain": "“Under” shows where the cat is."
+        },
+        {
+          "q": "Choose the pronoun to replace “the girls”: “The girls are singing.”",
+          "options": [
+            "They",
+            "She",
+            "He",
+            "It"
+          ],
+          "answer": 0,
+          "hint": "More than one person.",
+          "explain": "They are singing."
+        },
+        {
+          "q": "Which word is an adjective? “It was a hot day.”",
+          "options": [
+            "day",
+            "was",
+            "hot",
+            "It"
+          ],
+          "answer": 2,
+          "hint": "Adjectives describe nouns.",
+          "explain": "“Hot” describes the day."
+        },
+        {
+          "q": "Which word is an adverb? “She spoke softly.”",
+          "options": [
+            "She",
+            "spoke",
+            "none",
+            "softly"
+          ],
+          "answer": 3,
+          "hint": "Adverbs often end in -ly.",
+          "explain": "“Softly” tells how she spoke."
+        },
+        {
+          "q": "Which word is a conjunction? “I like tea and bread.”",
+          "options": [
+            "tea",
+            "bread",
+            "like",
+            "and"
+          ],
+          "answer": 3,
+          "hint": "Conjunctions join words.",
+          "explain": "“And” joins tea and bread."
+        },
+        {
+          "q": "Which word is a noun? “The farmer planted yams.”",
+          "options": [
+            "planted",
+            "The",
+            "none",
+            "farmer"
+          ],
+          "answer": 3,
+          "hint": "Nouns name people and things.",
+          "explain": "“Farmer” names a person."
+        },
+        {
+          "q": "Which pronoun replaces “John and I”?",
+          "options": [
+            "They",
+            "We",
+            "Us",
+            "He"
+          ],
+          "answer": 1,
+          "hint": "Includes yourself.",
+          "explain": "John and I = we."
+        },
+        {
+          "q": "Which word is a preposition? “He sat beside his sister.”",
+          "options": [
+            "beside",
+            "sat",
+            "sister",
+            "his"
+          ],
+          "answer": 0,
+          "hint": "It shows position.",
+          "explain": "“Beside” shows where he sat."
+        },
+        {
+          "q": "Which word is an adverb? “The boy ran quickly.”",
+          "options": [
+            "boy",
+            "ran",
+            "The",
+            "quickly"
+          ],
+          "answer": 3,
+          "hint": "It tells how.",
+          "explain": "“Quickly” describes how he ran."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word is an adjective? “She has a red dress.”",
+          "options": [
+            "dress",
+            "red",
+            "has",
+            "She"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Red” describes the dress."
+        },
+        {
+          "q": "Which word is a pronoun? “He is my brother.”",
+          "options": [
+            "is",
+            "He",
+            "brother",
+            "my"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“He” stands in place of a name."
+        },
+        {
+          "q": "Which word is a preposition? “The book is on the shelf.”",
+          "options": [
+            "book",
+            "shelf",
+            "on",
+            "is"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“On” shows where the book is."
+        },
+        {
+          "q": "Which word is a conjunction? “I wanted to play, but it rained.”",
+          "options": [
+            "but",
+            "wanted",
+            "play",
+            "rained"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“But” joins two ideas."
+        },
+        {
+          "q": "Which word is an adverb? “The tortoise walked slowly.”",
+          "options": [
+            "tortoise",
+            "slowly",
+            "walked",
+            "The"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Slowly” tells how it walked."
+        },
+        {
+          "q": "Choose the pronoun to replace “the book”: “The book is new.”",
+          "options": [
+            "It",
+            "He",
+            "She",
+            "They"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A thing is replaced by “it”."
+        },
+        {
+          "q": "Which word is a noun? “The happy children laughed.”",
+          "options": [
+            "happy",
+            "laughed",
+            "children",
+            "The"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Children” names people."
+        },
+        {
+          "q": "Which word is a verb? “Birds build nests.”",
+          "options": [
+            "build",
+            "Birds",
+            "nests",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“Build” is the action."
         }
       ]
     },
@@ -1327,6 +3942,224 @@
           "answer": 3,
           "hint": "Irregular.",
           "explain": "Best."
+        },
+        {
+          "q": "Which word describes the noun? “a sweet orange”",
+          "options": [
+            "sweet",
+            "orange",
+            "a",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "Adjectives describe.",
+          "explain": "“Sweet” describes the orange."
+        },
+        {
+          "q": "A lion is ___ than a cat.",
+          "options": [
+            "big",
+            "biggest",
+            "more big",
+            "bigger"
+          ],
+          "answer": 3,
+          "hint": "Comparing two: -er.",
+          "explain": "bigger compares two animals."
+        },
+        {
+          "q": "The giraffe is the ___ animal in the zoo.",
+          "options": [
+            "taller",
+            "tall",
+            "tallest",
+            "more tall"
+          ],
+          "answer": 2,
+          "hint": "Comparing many: -est.",
+          "explain": "tallest compares all the animals."
+        },
+        {
+          "q": "bad, worse, ___",
+          "options": [
+            "badder",
+            "baddest",
+            "worst",
+            "worser"
+          ],
+          "answer": 2,
+          "hint": "Irregular adjectives.",
+          "explain": "bad, worse, worst."
+        },
+        {
+          "q": "Which adjective tells a colour?",
+          "options": [
+            "round",
+            "three",
+            "soft",
+            "green"
+          ],
+          "answer": 3,
+          "hint": "Colour words describe.",
+          "explain": "Green is a colour."
+        },
+        {
+          "q": "Which adjective tells a number?",
+          "options": [
+            "fat",
+            "five",
+            "fast",
+            "fine"
+          ],
+          "answer": 1,
+          "hint": "Numbers can describe nouns.",
+          "explain": "“Five” tells how many."
+        },
+        {
+          "q": "This road is ___ than that one.",
+          "options": [
+            "long",
+            "longest",
+            "longer",
+            "more longer"
+          ],
+          "answer": 2,
+          "hint": "Comparing two roads.",
+          "explain": "longer is the comparative."
+        },
+        {
+          "q": "Which adjective describes a feeling?",
+          "options": [
+            "heavy",
+            "angry",
+            "square",
+            "wooden"
+          ],
+          "answer": 1,
+          "hint": "Feelings describe people.",
+          "explain": "Angry is a feeling."
+        },
+        {
+          "q": "Which word is an adjective in “The old man smiled.”?",
+          "options": [
+            "old",
+            "man",
+            "smiled",
+            "The"
+          ],
+          "answer": 0,
+          "hint": "Which word describes the man?",
+          "explain": "“Old” describes the man."
+        },
+        {
+          "q": "Of the three bags, mine is the ___.",
+          "options": [
+            "heaviest",
+            "heavier",
+            "heavy",
+            "more heavy"
+          ],
+          "answer": 0,
+          "hint": "Three things: -est; y → i.",
+          "explain": "heavy → heaviest."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word is an adjective: sing, sit, sofa or soft?",
+          "options": [
+            "sit",
+            "sofa",
+            "sing",
+            "soft"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Soft” describes how something feels."
+        },
+        {
+          "q": "An elephant is ___ than a goat.",
+          "options": [
+            "heavy",
+            "heaviest",
+            "more heavy",
+            "heavier"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Comparing two: heavy → heavier."
+        },
+        {
+          "q": "Of all the runners, Ade is the ___.",
+          "options": [
+            "faster",
+            "fast",
+            "fastest",
+            "more fast"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Comparing many: fastest."
+        },
+        {
+          "q": "In “a round table”, the adjective is…",
+          "options": [
+            "table",
+            "a",
+            "none",
+            "round"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Round” describes the shape of the table."
+        },
+        {
+          "q": "good, ___, best",
+          "options": [
+            "gooder",
+            "more good",
+            "goodest",
+            "better"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "good, better, best."
+        },
+        {
+          "q": "Which adjective describes size?",
+          "options": [
+            "happy",
+            "huge",
+            "yellow",
+            "seven"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Huge tells the size."
+        },
+        {
+          "q": "Which word is an adjective in “Kemi wore a beautiful dress.”?",
+          "options": [
+            "dress",
+            "wore",
+            "Kemi",
+            "beautiful"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Beautiful” describes the dress."
+        },
+        {
+          "q": "My pencil is ___ than yours.",
+          "options": [
+            "short",
+            "shorter",
+            "shortest",
+            "more short"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Comparing two pencils: shorter."
         }
       ]
     },
@@ -1426,6 +4259,224 @@
           "answer": 3,
           "hint": "One.",
           "explain": "Goat."
+        },
+        {
+          "q": "The plural of “cup” is…",
+          "options": [
+            "cupes",
+            "cupies",
+            "cup",
+            "cups"
+          ],
+          "answer": 3,
+          "hint": "Most nouns add -s.",
+          "explain": "cup + s = cups."
+        },
+        {
+          "q": "The plural of “man” is…",
+          "options": [
+            "mans",
+            "mens",
+            "men",
+            "manes"
+          ],
+          "answer": 2,
+          "hint": "Irregular plural.",
+          "explain": "man → men."
+        },
+        {
+          "q": "The plural of “dish” is…",
+          "options": [
+            "dishes",
+            "dishs",
+            "dishies",
+            "dish’s"
+          ],
+          "answer": 0,
+          "hint": "sh words add -es.",
+          "explain": "dish + es = dishes."
+        },
+        {
+          "q": "The plural of “foot” is…",
+          "options": [
+            "foots",
+            "feets",
+            "feet",
+            "footes"
+          ],
+          "answer": 2,
+          "hint": "Irregular plural.",
+          "explain": "foot → feet."
+        },
+        {
+          "q": "The plural of “story” is…",
+          "options": [
+            "storys",
+            "stories",
+            "storyes",
+            "storeys"
+          ],
+          "answer": 1,
+          "hint": "Consonant + y → -ies.",
+          "explain": "story → stories."
+        },
+        {
+          "q": "The plural of “mouse” is…",
+          "options": [
+            "mouses",
+            "mices",
+            "mice",
+            "mouse"
+          ],
+          "answer": 2,
+          "hint": "Irregular plural.",
+          "explain": "mouse → mice."
+        },
+        {
+          "q": "Which word is plural?",
+          "options": [
+            "tree",
+            "bush",
+            "trees",
+            "leaf"
+          ],
+          "answer": 2,
+          "hint": "Plural means more than one.",
+          "explain": "“Trees” is more than one tree."
+        },
+        {
+          "q": "The plural of “sheep” is…",
+          "options": [
+            "sheeps",
+            "sheepes",
+            "shoop",
+            "sheep"
+          ],
+          "answer": 3,
+          "hint": "Some words stay the same.",
+          "explain": "One sheep, two sheep."
+        },
+        {
+          "q": "The plural of “glass” is…",
+          "options": [
+            "glasss",
+            "glassies",
+            "glasses",
+            "glass’s"
+          ],
+          "answer": 2,
+          "hint": "ss words add -es.",
+          "explain": "glass + es = glasses."
+        },
+        {
+          "q": "The plural of “woman” is…",
+          "options": [
+            "womans",
+            "women",
+            "womens",
+            "womanes"
+          ],
+          "answer": 1,
+          "hint": "Like man → men.",
+          "explain": "woman → women."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The plural of “book” is…",
+          "options": [
+            "bookes",
+            "bookies",
+            "book",
+            "books"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Add -s: books."
+        },
+        {
+          "q": "The plural of “box” is…",
+          "options": [
+            "boxs",
+            "boxies",
+            "boxen",
+            "boxes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "x words add -es: boxes."
+        },
+        {
+          "q": "The plural of “goose” is…",
+          "options": [
+            "gooses",
+            "geeses",
+            "goosies",
+            "geese"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Irregular: goose → geese."
+        },
+        {
+          "q": "The plural of “fly” is…",
+          "options": [
+            "flys",
+            "flyes",
+            "flies",
+            "flie"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Consonant + y → -ies: flies."
+        },
+        {
+          "q": "The plural of “fish” is usually…",
+          "options": [
+            "fish",
+            "fishs",
+            "fishies",
+            "fishen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One fish, many fish."
+        },
+        {
+          "q": "Which word is singular: cats, chair, chairs or dogs?",
+          "options": [
+            "chairs",
+            "cats",
+            "dogs",
+            "chair"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Chair” is just one."
+        },
+        {
+          "q": "The plural of “watch” is…",
+          "options": [
+            "watches",
+            "watchs",
+            "watchies",
+            "watch’s"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "ch words add -es: watches."
+        },
+        {
+          "q": "The plural of “person” is usually…",
+          "options": [
+            "persons’",
+            "people",
+            "peoples",
+            "personies"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "person → people."
         }
       ]
     },
@@ -1525,6 +4576,224 @@
           "answer": 2,
           "hint": "Already happened.",
           "explain": "Saw."
+        },
+        {
+          "q": "The past tense of “see” is…",
+          "options": [
+            "seed",
+            "seen",
+            "saw",
+            "sees"
+          ],
+          "answer": 2,
+          "hint": "Irregular verb.",
+          "explain": "see → saw."
+        },
+        {
+          "q": "Last week we ___ a film.",
+          "options": [
+            "watch",
+            "watched",
+            "watches",
+            "watching"
+          ],
+          "answer": 1,
+          "hint": "Last week = past.",
+          "explain": "watch + ed = watched."
+        },
+        {
+          "q": "He ___ to the shop every morning.",
+          "options": [
+            "went",
+            "goes",
+            "go",
+            "gone"
+          ],
+          "answer": 1,
+          "hint": "Every morning = present habit.",
+          "explain": "“He goes every morning.”"
+        },
+        {
+          "q": "The past tense of “eat” is…",
+          "options": [
+            "eated",
+            "ate",
+            "eaten",
+            "eats"
+          ],
+          "answer": 1,
+          "hint": "Irregular verb.",
+          "explain": "eat → ate."
+        },
+        {
+          "q": "Which sentence is in the present tense?",
+          "options": [
+            "I drink water.",
+            "I drank water.",
+            "I drinked water.",
+            "I had drunk water."
+          ],
+          "answer": 0,
+          "hint": "Present = now.",
+          "explain": "“Drink” is present tense."
+        },
+        {
+          "q": "The past tense of “run” is…",
+          "options": [
+            "runned",
+            "runs",
+            "running",
+            "ran"
+          ],
+          "answer": 3,
+          "hint": "Irregular verb.",
+          "explain": "run → ran."
+        },
+        {
+          "q": "Yesterday Mum ___ a cake.",
+          "options": [
+            "bake",
+            "bakes",
+            "baked",
+            "baking"
+          ],
+          "answer": 2,
+          "hint": "Yesterday = past.",
+          "explain": "bake + d = baked."
+        },
+        {
+          "q": "The past tense of “come” is…",
+          "options": [
+            "comed",
+            "comes",
+            "came",
+            "coming"
+          ],
+          "answer": 2,
+          "hint": "Irregular verb.",
+          "explain": "come → came."
+        },
+        {
+          "q": "Today, the children ___ in the field.",
+          "options": [
+            "played",
+            "playes",
+            "plaied",
+            "play"
+          ],
+          "answer": 3,
+          "hint": "Today = now; many children.",
+          "explain": "“The children play.”"
+        },
+        {
+          "q": "Which sentence about singing is in the past tense?",
+          "options": [
+            "They sing a song.",
+            "They sings a song.",
+            "They sang a song.",
+            "They are singing."
+          ],
+          "answer": 2,
+          "hint": "Past = before now.",
+          "explain": "“Sang” is past tense."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The past tense of “write” is…",
+          "options": [
+            "writed",
+            "wrote",
+            "writes",
+            "writ"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Irregular: write → wrote."
+        },
+        {
+          "q": "Last night I ___ early.",
+          "options": [
+            "sleep",
+            "sleeps",
+            "slept",
+            "sleeped"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Irregular past: sleep → slept."
+        },
+        {
+          "q": "My brother ___ his bike every day.",
+          "options": [
+            "rides",
+            "rode",
+            "ride",
+            "ridden"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Every day = present habit; one person adds -s."
+        },
+        {
+          "q": "The past tense of “take” is…",
+          "options": [
+            "taked",
+            "takes",
+            "tooked",
+            "took"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Irregular: take → took."
+        },
+        {
+          "q": "Which sentence about walking home is in the past tense?",
+          "options": [
+            "We walk home.",
+            "We walked home.",
+            "We are walking home.",
+            "We will walk home."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“Walked” is past tense."
+        },
+        {
+          "q": "The past tense of “give” is…",
+          "options": [
+            "gived",
+            "gives",
+            "gave",
+            "gaved"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Irregular: give → gave."
+        },
+        {
+          "q": "Now, the dog ___ in the yard.",
+          "options": [
+            "slept",
+            "sleeped",
+            "sleeps",
+            "sleep"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Now = present; one dog: sleeps."
+        },
+        {
+          "q": "Yesterday we ___ to Grandma.",
+          "options": [
+            "talk",
+            "talks",
+            "talking",
+            "talked"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Yesterday = past: talked."
         }
       ]
     },
@@ -1624,6 +4893,224 @@
           "answer": 3,
           "hint": "Main idea.",
           "explain": "Skimming."
+        },
+        {
+          "q": "Finding one fact quickly in a text is called…",
+          "options": [
+            "scanning",
+            "skimming",
+            "spelling",
+            "copying"
+          ],
+          "answer": 0,
+          "hint": "Your eyes run quickly to the fact.",
+          "explain": "Scanning finds a single fact."
+        },
+        {
+          "q": "A bus timetable tells you…",
+          "options": [
+            "when buses leave and arrive",
+            "how to drive",
+            "the bus colour",
+            "who the driver is"
+          ],
+          "answer": 0,
+          "hint": "Timetables list times.",
+          "explain": "It shows departure and arrival times."
+        },
+        {
+          "q": "The title above a section in a book is a…",
+          "options": [
+            "heading",
+            "caption",
+            "label",
+            "glossary"
+          ],
+          "answer": 0,
+          "hint": "It tells what the section is about.",
+          "explain": "Headings name sections."
+        },
+        {
+          "q": "A notice says “Library open 8am–4pm.” When does it close?",
+          "options": [
+            "4pm",
+            "8am",
+            "12pm",
+            "8pm"
+          ],
+          "answer": 0,
+          "hint": "Find the second time.",
+          "explain": "It closes at 4pm."
+        },
+        {
+          "q": "Where in a book do you find the meanings of special words?",
+          "options": [
+            "contents",
+            "cover",
+            "title",
+            "glossary"
+          ],
+          "answer": 3,
+          "hint": "It is like a small dictionary.",
+          "explain": "The glossary explains special words."
+        },
+        {
+          "q": "The list of chapters at the front of a book is the…",
+          "options": [
+            "index",
+            "glossary",
+            "contents page",
+            "caption"
+          ],
+          "answer": 2,
+          "hint": "It is at the front.",
+          "explain": "The contents page lists chapters."
+        },
+        {
+          "q": "A food label says “Best before 10 June”. What does it tell you?",
+          "options": [
+            "The date to eat it by",
+            "The price",
+            "Who made it",
+            "Where it was grown"
+          ],
+          "answer": 0,
+          "hint": "Read the label words.",
+          "explain": "“Best before” gives a date."
+        },
+        {
+          "q": "Which text gives facts, not a story?",
+          "options": [
+            "A book about the human body",
+            "A fairy tale",
+            "A funny poem",
+            "A made-up adventure"
+          ],
+          "answer": 0,
+          "hint": "Non-fiction gives facts.",
+          "explain": "Books about the body are non-fiction."
+        },
+        {
+          "q": "In a table, the top row usually shows…",
+          "options": [
+            "the answers only",
+            "the page number",
+            "nothing",
+            "the headings of each column"
+          ],
+          "answer": 3,
+          "hint": "Tables have headings.",
+          "explain": "The top row names each column."
+        },
+        {
+          "q": "A poster says “Football match, Saturday, 3pm, school field”. Where is the match?",
+          "options": [
+            "The stadium",
+            "The classroom",
+            "The market",
+            "The school field"
+          ],
+          "answer": 3,
+          "hint": "Scan for a place.",
+          "explain": "It is on the school field."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Reading quickly to get the main idea is called…",
+          "options": [
+            "scanning",
+            "spelling",
+            "copying",
+            "skimming"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Skimming gives the general idea."
+        },
+        {
+          "q": "A caption is…",
+          "options": [
+            "the title of a book",
+            "words under a picture that explain it",
+            "a list of chapters",
+            "a page number"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A caption explains a picture."
+        },
+        {
+          "q": "A notice says “Parents’ meeting: Tuesday 4pm.” What day is the meeting?",
+          "options": [
+            "Thursday",
+            "Tuesday",
+            "Monday",
+            "4pm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The notice says Tuesday."
+        },
+        {
+          "q": "Which part of a book lists topics in A–Z order with page numbers?",
+          "options": [
+            "contents",
+            "cover",
+            "index",
+            "caption"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The index is at the back in A–Z order."
+        },
+        {
+          "q": "A medicine label tells you…",
+          "options": [
+            "a story",
+            "the doctor’s name only",
+            "a joke",
+            "how much to take and how often"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Medicine labels give the dose and timing."
+        },
+        {
+          "q": "Which is a non-fiction text?",
+          "options": [
+            "A book about how plants grow",
+            "A story about a talking goat",
+            "A nursery rhyme",
+            "A fairy tale"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Non-fiction gives real facts."
+        },
+        {
+          "q": "To find which page a chapter starts on, you look at the…",
+          "options": [
+            "glossary",
+            "caption",
+            "contents page",
+            "back cover"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The contents page lists chapters and their pages."
+        },
+        {
+          "q": "A timetable says “Maths 9:00, English 10:00”. What comes at 10:00?",
+          "options": [
+            "English",
+            "Maths",
+            "Break",
+            "Science"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The timetable puts English at 10:00."
         }
       ]
     },
@@ -1731,6 +5218,224 @@
           "answer": 1,
           "hint": "What is the whole passage about?",
           "explain": "It is mostly about Bisi helping at Grandma’s stall."
+        },
+        {
+          "q": "“Every Saturday, Femi helps his father at the farm. They plant maize and weed the yam.” What do they plant?",
+          "options": [
+            "rice",
+            "maize",
+            "cassava",
+            "beans"
+          ],
+          "answer": 1,
+          "hint": "Look back in the text.",
+          "explain": "The text says they plant maize."
+        },
+        {
+          "q": "In the passage about Femi, who does he help?",
+          "options": [
+            "his father",
+            "his mother",
+            "his teacher",
+            "his friend"
+          ],
+          "answer": 0,
+          "hint": "Find the person named.",
+          "explain": "He helps his father."
+        },
+        {
+          "q": "In the passage about Femi, when does he go to the farm?",
+          "options": [
+            "every Monday",
+            "every evening",
+            "every Saturday",
+            "once a year"
+          ],
+          "answer": 2,
+          "hint": "Find the time words.",
+          "explain": "“Every Saturday”."
+        },
+        {
+          "q": "“Amina wiped her eyes and walked away from the broken vase.” How does Amina probably feel?",
+          "options": [
+            "excited",
+            "proud",
+            "sad",
+            "bored"
+          ],
+          "answer": 2,
+          "hint": "Use clues: wiping eyes.",
+          "explain": "Wiping her eyes suggests she was crying, so she is sad."
+        },
+        {
+          "q": "“The streets were wet and people carried umbrellas.” What can you infer?",
+          "options": [
+            "It was very hot",
+            "It had been raining",
+            "It was night",
+            "It was a holiday"
+          ],
+          "answer": 1,
+          "hint": "Infer from clues.",
+          "explain": "Wet streets and umbrellas suggest rain."
+        },
+        {
+          "q": "The main idea of a passage is…",
+          "options": [
+            "what the whole passage is mostly about",
+            "the first word",
+            "the longest sentence",
+            "the title of another book"
+          ],
+          "answer": 0,
+          "hint": "Think of the whole text.",
+          "explain": "The main idea sums up the passage."
+        },
+        {
+          "q": "“Bees make honey. They also carry pollen from flower to flower, which helps plants grow.” What else do bees do besides make honey?",
+          "options": [
+            "eat flowers",
+            "make wax only",
+            "carry pollen",
+            "sting plants"
+          ],
+          "answer": 2,
+          "hint": "Find “also”.",
+          "explain": "They carry pollen between flowers."
+        },
+        {
+          "q": "What is the best title for the bees passage?",
+          "options": [
+            "My Holiday",
+            "How Bees Help",
+            "The Big Lion",
+            "Rainy Days"
+          ],
+          "answer": 1,
+          "hint": "A title matches the main idea.",
+          "explain": "The passage is about what bees do."
+        },
+        {
+          "q": "“Kola ran to the gate when he heard the car horn. ‘Daddy is back!’ he shouted.” Why did Kola run to the gate?",
+          "options": [
+            "He was late for school",
+            "He saw a dog",
+            "He heard his father’s car",
+            "It was raining"
+          ],
+          "answer": 2,
+          "hint": "Look for the cause.",
+          "explain": "The car horn meant Daddy was back."
+        },
+        {
+          "q": "To answer a “why” question about a passage, you should look for…",
+          "options": [
+            "the number of words",
+            "the page number",
+            "the pictures only",
+            "reasons or clues in the text"
+          ],
+          "answer": 3,
+          "hint": "Why = reason.",
+          "explain": "Reasons often follow “because” or “so”."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Ngozi waters her garden every morning. Her tomatoes are big and red.” What does Ngozi grow?",
+          "options": [
+            "oranges",
+            "yams",
+            "roses",
+            "tomatoes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The text says her tomatoes are big and red."
+        },
+        {
+          "q": "In the passage about Ngozi, when does she water her garden?",
+          "options": [
+            "every night",
+            "on Sundays",
+            "never",
+            "every morning"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Every morning” is in the first sentence."
+        },
+        {
+          "q": "Why are Ngozi’s tomatoes big and red, most likely?",
+          "options": [
+            "They are made of plastic",
+            "She buys them",
+            "It never rains",
+            "She waters them every day"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Daily watering helps plants grow well."
+        },
+        {
+          "q": "“Dayo yawned and his eyes kept closing during the film.” How does Dayo feel?",
+          "options": [
+            "angry",
+            "hungry",
+            "sleepy",
+            "scared"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Yawning and closing eyes show he is sleepy."
+        },
+        {
+          "q": "“The children cheered and clapped when the result was read.” What can you infer?",
+          "options": [
+            "They were sad",
+            "They were asleep",
+            "They were happy with the result",
+            "They did not hear"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cheering shows happiness."
+        },
+        {
+          "q": "“Clean water is important. We drink it, cook with it and wash with it.” What is the main idea?",
+          "options": [
+            "Cooking is fun",
+            "Washing is hard",
+            "Rivers are long",
+            "Clean water is important"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The first sentence gives the main idea."
+        },
+        {
+          "q": "Using the water passage, name one use of water.",
+          "options": [
+            "cooking",
+            "flying",
+            "reading",
+            "painting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The passage says we cook with water."
+        },
+        {
+          "q": "When you infer, you…",
+          "options": [
+            "copy a sentence",
+            "use clues to work out what is not said",
+            "count the words",
+            "read the title only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Inference uses clues."
         }
       ]
     },
@@ -1832,6 +5537,224 @@
           "answer": 1,
           "hint": "Formal means polite and standard.",
           "explain": "“Dear Sir/Madam,” is the formal greeting."
+        },
+        {
+          "q": "A letter to your best friend is a…",
+          "options": [
+            "formal letter",
+            "friendly (informal) letter",
+            "business letter",
+            "report"
+          ],
+          "answer": 1,
+          "hint": "It is to someone you know well.",
+          "explain": "Friends get informal letters."
+        },
+        {
+          "q": "How should a formal letter to a headteacher end?",
+          "options": [
+            "Your friend",
+            "Love",
+            "Bye",
+            "Yours faithfully"
+          ],
+          "answer": 3,
+          "hint": "Formal letters end formally.",
+          "explain": "“Yours faithfully” (after “Dear Sir/Madam”)."
+        },
+        {
+          "q": "In a friendly letter, where does your address go?",
+          "options": [
+            "At the bottom left",
+            "In the middle",
+            "It is not needed",
+            "At the top right"
+          ],
+          "answer": 3,
+          "hint": "Addresses go at the top.",
+          "explain": "Your address goes top right."
+        },
+        {
+          "q": "What should come first when writing a composition?",
+          "options": [
+            "Writing the ending",
+            "Planning your ideas",
+            "Drawing a picture",
+            "Counting words"
+          ],
+          "answer": 1,
+          "hint": "Plan before you write.",
+          "explain": "A plan keeps your writing organised."
+        },
+        {
+          "q": "Which is a good opening for a friendly letter?",
+          "options": [
+            "To whom it may concern,",
+            "Dear Sir,",
+            "Hello Manager,",
+            "Dear Chika,"
+          ],
+          "answer": 3,
+          "hint": "Friendly letters use the first name.",
+          "explain": "“Dear Chika,” is friendly."
+        },
+        {
+          "q": "A composition should be divided into…",
+          "options": [
+            "paragraphs",
+            "single words",
+            "lists",
+            "questions"
+          ],
+          "answer": 0,
+          "hint": "Each main idea gets its own.",
+          "explain": "Paragraphs organise ideas."
+        },
+        {
+          "q": "What is the main part of a letter called?",
+          "options": [
+            "the body",
+            "the address",
+            "the date",
+            "the signature"
+          ],
+          "answer": 0,
+          "hint": "It carries the message.",
+          "explain": "The body holds the message."
+        },
+        {
+          "q": "A descriptive composition about a market should mostly…",
+          "options": [
+            "list maths problems",
+            "ask questions only",
+            "describe sights, sounds and smells",
+            "give directions to school"
+          ],
+          "answer": 2,
+          "hint": "Use the senses.",
+          "explain": "Descriptions paint a picture with senses."
+        },
+        {
+          "q": "Which letter needs a subject heading?",
+          "options": [
+            "A letter to your cousin",
+            "A birthday card",
+            "A note to your friend",
+            "A letter to the Chairman about a broken road"
+          ],
+          "answer": 3,
+          "hint": "Formal letters have a heading.",
+          "explain": "Formal letters state the subject."
+        },
+        {
+          "q": "Which is the best closing for a letter to your aunt?",
+          "options": [
+            "Yours faithfully, Ada",
+            "Regards, Manager",
+            "Your loving niece, Ada",
+            "To whom it may concern"
+          ],
+          "answer": 2,
+          "hint": "Informal letters end warmly.",
+          "explain": "A warm closing suits family."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How should a letter to your grandmother end?",
+          "options": [
+            "Yours faithfully,",
+            "Yours sincerely, Manager",
+            "To whom it may concern",
+            "Your loving grandson,"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Family letters end warmly."
+        },
+        {
+          "q": "Which letter is formal?",
+          "options": [
+            "A letter to your best friend",
+            "A letter to the Local Government Chairman",
+            "A note to your sister",
+            "A card to your cousin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Letters to officials are formal."
+        },
+        {
+          "q": "What does a story need in the middle?",
+          "options": [
+            "A problem or exciting event",
+            "Only the title",
+            "The writer’s address",
+            "Nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The middle holds the problem or main event."
+        },
+        {
+          "q": "Why do we plan before writing?",
+          "options": [
+            "To waste time",
+            "To organise our ideas",
+            "To make it longer",
+            "To skip writing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Planning puts ideas in order."
+        },
+        {
+          "q": "Which is the correct opening for a formal letter?",
+          "options": [
+            "Hi Sir!",
+            "Dear Sir,",
+            "Dear friend,",
+            "Hello buddy,"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Formal letters start “Dear Sir” or “Dear Madam”."
+        },
+        {
+          "q": "In a letter, the date goes…",
+          "options": [
+            "under your address",
+            "at the very end",
+            "in the body",
+            "nowhere"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The date goes under your address."
+        },
+        {
+          "q": "Each paragraph should be about…",
+          "options": [
+            "every idea at once",
+            "nothing",
+            "one main idea",
+            "only the ending"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One paragraph, one main idea."
+        },
+        {
+          "q": "A good composition ending should…",
+          "options": [
+            "round off the story or ideas",
+            "start a new topic",
+            "stop mid-sentence",
+            "repeat the title only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The ending brings things to a close."
         }
       ]
     },
@@ -1932,6 +5855,224 @@
           "answer": 3,
           "hint": "Show understanding.",
           "explain": "In your own words."
+        },
+        {
+          "q": "The first step in summary writing is to…",
+          "options": [
+            "write the answer at once",
+            "copy every sentence",
+            "count the paragraphs",
+            "read the passage carefully"
+          ],
+          "answer": 3,
+          "hint": "Understand before you write.",
+          "explain": "Read, then pick main points."
+        },
+        {
+          "q": "A summary should NOT include…",
+          "options": [
+            "the main points",
+            "your own words",
+            "your own opinion",
+            "short sentences"
+          ],
+          "answer": 2,
+          "hint": "Summaries report, not judge.",
+          "explain": "Leave out opinions."
+        },
+        {
+          "q": "“Exercise keeps the body strong, helps the heart and improves mood.” How many points are there?",
+          "options": [
+            "3",
+            "1",
+            "2",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Count the separate benefits.",
+          "explain": "Strong body, heart, mood: three points."
+        },
+        {
+          "q": "Which detail would you leave out of a summary?",
+          "options": [
+            "the main idea",
+            "an example",
+            "a key point",
+            "the answer to the question"
+          ],
+          "answer": 1,
+          "hint": "Examples support; they aren’t the point.",
+          "explain": "Examples are left out."
+        },
+        {
+          "q": "Summaries are written in…",
+          "options": [
+            "your own words where possible",
+            "the exact words always",
+            "a different language",
+            "pictures"
+          ],
+          "answer": 0,
+          "hint": "Show you understand.",
+          "explain": "Use your own words."
+        },
+        {
+          "q": "“Trees give us shade, fruit and wood, and they clean the air.” In one sentence, the main point is…",
+          "options": [
+            "Trees are tall",
+            "Trees are useful to people",
+            "Wood is hard",
+            "Fruit is sweet"
+          ],
+          "answer": 1,
+          "hint": "Sum up all the details.",
+          "explain": "All the details show trees are useful."
+        },
+        {
+          "q": "A good summary is…",
+          "options": [
+            "short and to the point",
+            "longer than the passage",
+            "full of jokes",
+            "about something else"
+          ],
+          "answer": 0,
+          "hint": "Summaries shorten.",
+          "explain": "A summary is brief."
+        },
+        {
+          "q": "If the question asks for three points, you write…",
+          "options": [
+            "three points",
+            "one point",
+            "all the passage",
+            "five points"
+          ],
+          "answer": 0,
+          "hint": "Answer what is asked.",
+          "explain": "Give exactly three."
+        },
+        {
+          "q": "Which words can you cut from “The very, very big dog ran very fast”?",
+          "options": [
+            "dog",
+            "ran",
+            "the repeated “very”",
+            "fast"
+          ],
+          "answer": 2,
+          "hint": "Remove repeats.",
+          "explain": "“The big dog ran fast” keeps the meaning."
+        },
+        {
+          "q": "Underlining key ideas helps you…",
+          "options": [
+            "make the page pretty",
+            "find the main points",
+            "count words",
+            "skip reading"
+          ],
+          "answer": 1,
+          "hint": "Mark what matters.",
+          "explain": "Underlining picks out main points."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Compared with the passage, a summary is…",
+          "options": [
+            "longer than the passage",
+            "the same as the passage",
+            "shorter than the passage",
+            "all examples"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A summary shortens the passage."
+        },
+        {
+          "q": "Which do you leave out of a summary?",
+          "options": [
+            "repeated ideas",
+            "main points",
+            "key facts",
+            "the answer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Repeats add nothing and are left out."
+        },
+        {
+          "q": "“Milk gives us calcium for strong bones and teeth.” The main point is…",
+          "options": [
+            "Milk is white",
+            "Teeth are small",
+            "Milk helps bones and teeth",
+            "Cows eat grass"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The sentence is about milk helping bones and teeth."
+        },
+        {
+          "q": "When summarising, you should…",
+          "options": [
+            "add your opinion",
+            "copy everything",
+            "add new facts",
+            "use your own words"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Own words show you understood."
+        },
+        {
+          "q": "If a question asks for two points, you write…",
+          "options": [
+            "one point",
+            "four points",
+            "two points",
+            "the whole passage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Give exactly what is asked."
+        },
+        {
+          "q": "“Reading helps you learn new words, know new things and enjoy stories.” How many points are there?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Words, knowledge and enjoyment: three."
+        },
+        {
+          "q": "What should you do before writing a summary?",
+          "options": [
+            "write the title ten times",
+            "guess the points",
+            "read the passage twice",
+            "skip to the end"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reading twice helps you understand."
+        },
+        {
+          "q": "Which sentence is NOT needed in a summary about washing hands?",
+          "options": [
+            "“Washing hands stops germs.”",
+            "“My friend has blue soap.”",
+            "“Wash hands before eating.”",
+            "“Wash hands after the toilet.”"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The soap colour is an unimportant detail."
         }
       ]
     },
@@ -2031,6 +6172,224 @@
           "answer": 2,
           "hint": "Tense back.",
           "explain": "Would."
+        },
+        {
+          "q": "Which sentence about Tolu being hungry is punctuated correctly?",
+          "options": [
+            "Tolu said, I am hungry.",
+            "Tolu said “I am hungry.",
+            "“Tolu said, I am hungry.”",
+            "Tolu said, “I am hungry.”"
+          ],
+          "answer": 3,
+          "hint": "Speech marks go around the spoken words.",
+          "explain": "The spoken words are inside the speech marks."
+        },
+        {
+          "q": "He said, “I like football.” In reported speech:",
+          "options": [
+            "He said that he liked football.",
+            "He said that I like football.",
+            "He said, “He liked football.”",
+            "He says I liked football."
+          ],
+          "answer": 0,
+          "hint": "Change I → he and present → past.",
+          "explain": "“like” becomes “liked”, “I” becomes “he”."
+        },
+        {
+          "q": "In direct speech, a new speaker starts…",
+          "options": [
+            "the same line",
+            "a new page",
+            "a new book",
+            "a new line"
+          ],
+          "answer": 3,
+          "hint": "It shows who is speaking.",
+          "explain": "Each new speaker gets a new line."
+        },
+        {
+          "q": "“I can swim,” said Ada. Reported:",
+          "options": [
+            "Ada said that I can swim.",
+            "Ada said that she could swim.",
+            "Ada said she can swam.",
+            "Ada says, “She can swim.”"
+          ],
+          "answer": 1,
+          "hint": "can → could.",
+          "explain": "“can” becomes “could”."
+        },
+        {
+          "q": "Which word often introduces reported speech?",
+          "options": [
+            "because",
+            "and",
+            "that",
+            "but"
+          ],
+          "answer": 2,
+          "hint": "He said ___ …",
+          "explain": "“She said that …”."
+        },
+        {
+          "q": "In reported speech, “is” usually becomes…",
+          "options": [
+            "are",
+            "was",
+            "be",
+            "will"
+          ],
+          "answer": 1,
+          "hint": "Tense moves back.",
+          "explain": "is → was."
+        },
+        {
+          "q": "Which is direct speech?",
+          "options": [
+            "Mum said, “Come home early.”",
+            "Mum said that I should come home early.",
+            "Mum told me to come home early.",
+            "Mum wanted me home early."
+          ],
+          "answer": 0,
+          "hint": "Direct speech uses speech marks.",
+          "explain": "The exact words are in speech marks."
+        },
+        {
+          "q": "“We are late,” said the boys. Reported:",
+          "options": [
+            "The boys said that we are late.",
+            "The boys said they are lated.",
+            "The boys say we were late.",
+            "The boys said that they were late."
+          ],
+          "answer": 3,
+          "hint": "we → they; are → were.",
+          "explain": "Pronoun and tense change."
+        },
+        {
+          "q": "Where does the full stop go in: Ola said, “It is cold”?",
+          "options": [
+            "After the closing speech mark",
+            "Before “It”",
+            "After “said”",
+            "Inside the closing speech mark"
+          ],
+          "answer": 3,
+          "hint": "Punctuation stays inside.",
+          "explain": "Ola said, “It is cold.”"
+        },
+        {
+          "q": "In reported speech, “today” usually becomes…",
+          "options": [
+            "tomorrow",
+            "yesterday",
+            "that day",
+            "today"
+          ],
+          "answer": 2,
+          "hint": "Time words change too.",
+          "explain": "today → that day."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is punctuated correctly: Bisi asked “where is my pen?”, Bisi asked, Where is my pen?, Bisi asked, “Where is my pen?” or “Bisi asked, where is my pen.”?",
+          "options": [
+            "Bisi asked, Where is my pen?",
+            "Bisi asked, “Where is my pen?”",
+            "Bisi asked “where is my pen?”",
+            "“Bisi asked, where is my pen.”"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Speech marks around the question, with a capital and question mark inside."
+        },
+        {
+          "q": "She said, “I am happy.” Reported:",
+          "options": [
+            "She said that she was happy.",
+            "She said that I am happy.",
+            "She said, “She was happy.”",
+            "She says I was happy."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "I → she; am → was."
+        },
+        {
+          "q": "Speech marks are also called…",
+          "options": [
+            "full stops",
+            "commas",
+            "brackets",
+            "quotation marks"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Speech marks are quotation marks."
+        },
+        {
+          "q": "“I will help you,” said Musa. Reported:",
+          "options": [
+            "Musa said that he would help me.",
+            "Musa said that I will help you.",
+            "Musa said he will helped me.",
+            "Musa says, “He would help me.”"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "will → would; I → he; you → me."
+        },
+        {
+          "q": "Which sentence is reported speech?",
+          "options": [
+            "Dad said, “I am tired.”",
+            "Dad said that he was tired.",
+            "“I am tired,” said Dad.",
+            "Dad: “Tired!”"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Reported speech has no speech marks."
+        },
+        {
+          "q": "In reported speech, “can” becomes…",
+          "options": [
+            "could",
+            "can’t",
+            "will",
+            "may not"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "can → could."
+        },
+        {
+          "q": "“I play chess,” said Uche. Reported:",
+          "options": [
+            "Uche said that I play chess.",
+            "Uche said he plays chesses.",
+            "Uche says, “He played chess.”",
+            "Uche said that he played chess."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "play → played; I → he."
+        },
+        {
+          "q": "In reported speech, “here” usually becomes…",
+          "options": [
+            "where",
+            "there",
+            "near",
+            "here"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "here → there."
         }
       ]
     },
@@ -2130,6 +6489,224 @@
           "answer": 1,
           "hint": "Sounds like its meaning.",
           "explain": "Sizzle."
+        },
+        {
+          "q": "“As brave as a lion” is a…",
+          "options": [
+            "simile",
+            "metaphor",
+            "personification",
+            "onomatopoeia"
+          ],
+          "answer": 0,
+          "hint": "It uses “as … as”.",
+          "explain": "Similes compare using like or as."
+        },
+        {
+          "q": "“Her smile was sunshine.” This is a…",
+          "options": [
+            "simile",
+            "onomatopoeia",
+            "metaphor",
+            "alliteration"
+          ],
+          "answer": 2,
+          "hint": "It says one thing IS another.",
+          "explain": "A metaphor says her smile was sunshine."
+        },
+        {
+          "q": "“The wind whispered through the trees” is…",
+          "options": [
+            "simile",
+            "hyperbole",
+            "personification",
+            "onomatopoeia"
+          ],
+          "answer": 2,
+          "hint": "Wind can’t really whisper.",
+          "explain": "Giving human actions to wind is personification."
+        },
+        {
+          "q": "“I have told you a million times!” is…",
+          "options": [
+            "simile",
+            "metaphor",
+            "hyperbole",
+            "personification"
+          ],
+          "answer": 2,
+          "hint": "Huge exaggeration.",
+          "explain": "Hyperbole exaggerates for effect."
+        },
+        {
+          "q": "Which word is onomatopoeia: sizzle, slow, smile or sun?",
+          "options": [
+            "sun",
+            "smile",
+            "slow",
+            "sizzle"
+          ],
+          "answer": 3,
+          "hint": "It sounds like its meaning.",
+          "explain": "“Sizzle” sounds like frying."
+        },
+        {
+          "q": "“Sammy’s snake slid silently” uses…",
+          "options": [
+            "alliteration",
+            "simile",
+            "metaphor",
+            "hyperbole"
+          ],
+          "answer": 0,
+          "hint": "Same starting sound.",
+          "explain": "Repeated s sounds are alliteration."
+        },
+        {
+          "q": "Which is a simile?",
+          "options": [
+            "He is the wind.",
+            "The wind sang.",
+            "Whoosh went the wind.",
+            "He ran like the wind."
+          ],
+          "answer": 3,
+          "hint": "Look for like or as.",
+          "explain": "“Like the wind” is a simile."
+        },
+        {
+          "q": "“The classroom was a beehive of activity.” It is a…",
+          "options": [
+            "simile",
+            "onomatopoeia",
+            "metaphor",
+            "alliteration"
+          ],
+          "answer": 2,
+          "hint": "No like/as; says it was a beehive.",
+          "explain": "It is a metaphor."
+        },
+        {
+          "q": "“The sun smiled down on us” is…",
+          "options": [
+            "simile",
+            "personification",
+            "alliteration",
+            "onomatopoeia"
+          ],
+          "answer": 1,
+          "hint": "Smiling is a human action.",
+          "explain": "The sun is given a human action."
+        },
+        {
+          "q": "Which word is onomatopoeia: bee, big, busy or buzz?",
+          "options": [
+            "bee",
+            "busy",
+            "buzz",
+            "big"
+          ],
+          "answer": 2,
+          "hint": "Sound word.",
+          "explain": "“Buzz” imitates a bee’s sound."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“As white as snow” is a…",
+          "options": [
+            "metaphor",
+            "simile",
+            "hyperbole",
+            "personification"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It compares using “as … as”."
+        },
+        {
+          "q": "“He is a shining star in class.” This is a…",
+          "options": [
+            "simile",
+            "onomatopoeia",
+            "metaphor",
+            "alliteration"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "He is called a star directly: a metaphor."
+        },
+        {
+          "q": "“The car coughed and stopped” is…",
+          "options": [
+            "simile",
+            "personification",
+            "alliteration",
+            "hyperbole"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Coughing is a human action given to a car."
+        },
+        {
+          "q": "“My bag weighs a ton!” is…",
+          "options": [
+            "simile",
+            "hyperbole",
+            "metaphor",
+            "onomatopoeia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is an exaggeration."
+        },
+        {
+          "q": "Which word is onomatopoeia: bag, bang, blue or bring?",
+          "options": [
+            "bag",
+            "bring",
+            "blue",
+            "bang"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "“Bang” sounds like a loud noise."
+        },
+        {
+          "q": "“Peter Piper picked peppers” uses…",
+          "options": [
+            "simile",
+            "metaphor",
+            "alliteration",
+            "personification"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Repeated p sounds are alliteration."
+        },
+        {
+          "q": "Which line about a girl singing is a simile?",
+          "options": [
+            "She is a bird.",
+            "The bird sang her name.",
+            "She sings like a bird.",
+            "Tweet!"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Like a bird” uses like, so it is a simile."
+        },
+        {
+          "q": "“The stars danced in the sky” is…",
+          "options": [
+            "personification",
+            "simile",
+            "hyperbole",
+            "onomatopoeia"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Stars can’t dance; that is personification."
         }
       ]
     },
@@ -2229,6 +6806,224 @@
           "answer": 1,
           "hint": "Hook.",
           "explain": "Grab interest."
+        },
+        {
+          "q": "The part of a story that introduces the characters and setting is the…",
+          "options": [
+            "opening",
+            "climax",
+            "resolution",
+            "problem"
+          ],
+          "answer": 0,
+          "hint": "It comes first.",
+          "explain": "The opening sets the scene."
+        },
+        {
+          "q": "The build-up of a story leads to…",
+          "options": [
+            "the problem",
+            "the title",
+            "the author",
+            "the cover"
+          ],
+          "answer": 0,
+          "hint": "Things start to happen.",
+          "explain": "The build-up leads into the problem."
+        },
+        {
+          "q": "Which verb is strongest for “The boy ___ across the road”?",
+          "options": [
+            "went",
+            "moved",
+            "dashed",
+            "did"
+          ],
+          "answer": 2,
+          "hint": "Strong verbs show how.",
+          "explain": "“Dashed” shows speed."
+        },
+        {
+          "q": "Using speech in a story is called…",
+          "options": [
+            "setting",
+            "plot",
+            "title",
+            "dialogue"
+          ],
+          "answer": 3,
+          "hint": "Characters talking.",
+          "explain": "Dialogue is characters’ words."
+        },
+        {
+          "q": "Why vary sentence openings?",
+          "options": [
+            "To make it longer",
+            "To confuse readers",
+            "To make writing more interesting",
+            "To use fewer words"
+          ],
+          "answer": 2,
+          "hint": "Repeated starts are dull.",
+          "explain": "Variety keeps readers interested."
+        },
+        {
+          "q": "Which is a good sentence opening to show time?",
+          "options": [
+            "Moreover,",
+            "In conclusion,",
+            "For example,",
+            "Suddenly,"
+          ],
+          "answer": 3,
+          "hint": "Time connectives.",
+          "explain": "“Suddenly” moves the story on."
+        },
+        {
+          "q": "The resolution of a story…",
+          "options": [
+            "introduces the characters",
+            "is the title",
+            "solves the problem",
+            "is the climax"
+          ],
+          "answer": 2,
+          "hint": "It ties things up.",
+          "explain": "The resolution solves the problem."
+        },
+        {
+          "q": "Which detail best describes the setting?",
+          "options": [
+            "Ada was nine.",
+            "“Help!” she cried.",
+            "The dark, silent forest smelled of rain.",
+            "They ran fast."
+          ],
+          "answer": 2,
+          "hint": "Setting = where and when.",
+          "explain": "It describes the place with senses."
+        },
+        {
+          "q": "A story is usually told in the…",
+          "options": [
+            "future tense",
+            "no tense",
+            "command form",
+            "past tense"
+          ],
+          "answer": 3,
+          "hint": "“Once upon a time…”",
+          "explain": "Stories are usually told in the past."
+        },
+        {
+          "q": "Which shows a character’s feeling without naming it?",
+          "options": [
+            "Her hands shook as she opened the door.",
+            "She was scared.",
+            "She was a girl.",
+            "She opened the door."
+          ],
+          "answer": 0,
+          "hint": "Show, don’t tell.",
+          "explain": "Shaking hands show fear."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The most exciting moment of a story is the…",
+          "options": [
+            "opening",
+            "climax",
+            "setting",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The climax is the high point."
+        },
+        {
+          "q": "Which verb is strongest for “The thunder ___”?",
+          "options": [
+            "was",
+            "went",
+            "roared",
+            "did"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Roared” shows the sound strongly."
+        },
+        {
+          "q": "How a story ends after the problem is solved is the…",
+          "options": [
+            "build-up",
+            "opening",
+            "setting",
+            "resolution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The resolution ties up the story."
+        },
+        {
+          "q": "Which sentence opening shows a sudden event?",
+          "options": [
+            "All of a sudden,",
+            "In conclusion,",
+            "Firstly,",
+            "To summarise,"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“All of a sudden” shows something unexpected."
+        },
+        {
+          "q": "What does dialogue add to a story?",
+          "options": [
+            "It gives the page number",
+            "It names the author",
+            "It lists facts",
+            "It shows how characters speak and feel"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dialogue brings characters to life."
+        },
+        {
+          "q": "Which is a good story opening?",
+          "options": [
+            "This story is about a boy.",
+            "I will now write a story.",
+            "The drums stopped, and the whole village held its breath.",
+            "The end."
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It hooks the reader with action."
+        },
+        {
+          "q": "The order of a story is…",
+          "options": [
+            "climax, opening, resolution",
+            "title, end, start",
+            "problem only",
+            "opening, build-up, problem, climax, resolution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The five stages run in this order."
+        },
+        {
+          "q": "Which sentence SHOWS that a character is happy?",
+          "options": [
+            "He was happy.",
+            "He was a boy.",
+            "He sat down.",
+            "He grinned and danced around the room."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Grinning and dancing show happiness."
         }
       ]
     },
@@ -2328,6 +7123,224 @@
           "answer": 0,
           "hint": "Subject does it.",
           "explain": "First option."
+        },
+        {
+          "q": "“The dog chased the cat” is…",
+          "options": [
+            "passive",
+            "a question",
+            "a command",
+            "active"
+          ],
+          "answer": 3,
+          "hint": "The doer comes first.",
+          "explain": "The dog (doer) does the chasing."
+        },
+        {
+          "q": "Change to passive: “Ada wrote the letter.”",
+          "options": [
+            "Ada was written by the letter.",
+            "The letter wrote Ada.",
+            "The letter is writing Ada.",
+            "The letter was written by Ada."
+          ],
+          "answer": 3,
+          "hint": "Object first, then was + past participle.",
+          "explain": "The letter was written by Ada."
+        },
+        {
+          "q": "Change to active: “The window was broken by the boys.”",
+          "options": [
+            "The window broke the boys.",
+            "The boys broke the window.",
+            "The boys were broken.",
+            "The window was breaking."
+          ],
+          "answer": 1,
+          "hint": "The doer becomes the subject.",
+          "explain": "The boys broke the window."
+        },
+        {
+          "q": "The passive uses “was” or “were” plus…",
+          "options": [
+            "the -ing form",
+            "the base verb",
+            "the past participle",
+            "an adjective"
+          ],
+          "answer": 2,
+          "hint": "e.g. was eaten, were built.",
+          "explain": "Passive = be + past participle."
+        },
+        {
+          "q": "Which is passive?",
+          "options": [
+            "Mum painted the house.",
+            "Mum paints the house.",
+            "Mum is painting.",
+            "The house was painted."
+          ],
+          "answer": 3,
+          "hint": "Look for was/were + past participle.",
+          "explain": "“was painted” is passive."
+        },
+        {
+          "q": "Passive of “The teacher marked the books”:",
+          "options": [
+            "The books was marked by the teacher.",
+            "The teacher was marked by the books.",
+            "The books marked the teacher.",
+            "The books were marked by the teacher."
+          ],
+          "answer": 3,
+          "hint": "Plural subject: were.",
+          "explain": "The books were marked by the teacher."
+        },
+        {
+          "q": "“My bike was stolen.” Why use the passive here?",
+          "options": [
+            "We don’t know who stole it",
+            "It is a question",
+            "It is the future",
+            "It is a command"
+          ],
+          "answer": 0,
+          "hint": "The doer is unknown.",
+          "explain": "Passive is useful when the doer is unknown."
+        },
+        {
+          "q": "Change to active: “The song was sung by the choir.”",
+          "options": [
+            "The choir sang the song.",
+            "The song sang the choir.",
+            "The choir was sung.",
+            "The choir sings by the song."
+          ],
+          "answer": 0,
+          "hint": "The choir did the singing.",
+          "explain": "The choir sang the song."
+        },
+        {
+          "q": "In “The ball was kicked by Ali”, who did the action?",
+          "options": [
+            "the ball",
+            "nobody",
+            "Ali",
+            "the reader"
+          ],
+          "answer": 2,
+          "hint": "Look after “by”.",
+          "explain": "Ali kicked the ball."
+        },
+        {
+          "q": "Which sentence about the farmer and the yams is active?",
+          "options": [
+            "The farmer grew yams.",
+            "Yams were grown by the farmer.",
+            "The yams were grown.",
+            "Yams were grown."
+          ],
+          "answer": 0,
+          "hint": "The doer comes first.",
+          "explain": "The farmer (doer) is the subject."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“The cow ate the grass” is…",
+          "options": [
+            "active",
+            "passive",
+            "a command",
+            "a question"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The cow (doer) comes first, so it is active."
+        },
+        {
+          "q": "Passive of “Tunde cleaned the room”:",
+          "options": [
+            "The room was cleaned by Tunde.",
+            "Tunde was cleaned by the room.",
+            "The room cleaned Tunde.",
+            "The room is cleaning Tunde."
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Object first: the room was cleaned by Tunde."
+        },
+        {
+          "q": "Change to active: “The food was cooked by Grandma.”",
+          "options": [
+            "The food cooked Grandma.",
+            "Grandma was cooked.",
+            "Grandma cooked the food.",
+            "The food was cooking."
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Grandma did the cooking."
+        },
+        {
+          "q": "Which sentence about the letters is passive?",
+          "options": [
+            "Dad posted the letters.",
+            "The letters were posted.",
+            "Dad posts letters.",
+            "Dad will post them."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "were + past participle = passive."
+        },
+        {
+          "q": "In “The cake was baked by Ngozi”, who baked the cake?",
+          "options": [
+            "the cake",
+            "nobody",
+            "Ngozi",
+            "Mum"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The doer comes after “by”."
+        },
+        {
+          "q": "Passive of “The workers built the school”:",
+          "options": [
+            "The workers were built by the school.",
+            "The school was built by the workers.",
+            "The school built the workers.",
+            "The school were built by the workers."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The school was built by the workers."
+        },
+        {
+          "q": "Why use the passive in “The road was repaired”?",
+          "options": [
+            "It is a question",
+            "It is an order",
+            "It is a joke",
+            "The doer is unknown or unimportant"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Passive hides or skips the doer."
+        },
+        {
+          "q": "Change to active: “The goal was scored by Kelechi.”",
+          "options": [
+            "The goal scored Kelechi.",
+            "Kelechi was scored.",
+            "The goal was scoring.",
+            "Kelechi scored the goal."
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Kelechi did the scoring."
         }
       ]
     },
@@ -2427,6 +7440,224 @@
           "answer": 2,
           "hint": "Condition.",
           "explain": "Unless."
+        },
+        {
+          "q": "I wanted to play, ___ it was raining.",
+          "options": [
+            "because",
+            "but",
+            "so",
+            "and"
+          ],
+          "answer": 1,
+          "hint": "Two ideas that contrast.",
+          "explain": "“but” shows contrast."
+        },
+        {
+          "q": "She was hungry, ___ she ate some bread.",
+          "options": [
+            "but",
+            "or",
+            "although",
+            "so"
+          ],
+          "answer": 3,
+          "hint": "Result of being hungry.",
+          "explain": "“so” shows the result."
+        },
+        {
+          "q": "We can walk ___ take a bus.",
+          "options": [
+            "or",
+            "but",
+            "because",
+            "unless"
+          ],
+          "answer": 0,
+          "hint": "A choice.",
+          "explain": "“or” gives a choice."
+        },
+        {
+          "q": "___ it was hot, we wore jumpers.",
+          "options": [
+            "Because",
+            "Although",
+            "So",
+            "And"
+          ],
+          "answer": 1,
+          "hint": "A surprising contrast at the start.",
+          "explain": "“Although” shows contrast."
+        },
+        {
+          "q": "You will be late ___ you hurry.",
+          "options": [
+            "because",
+            "unless",
+            "and",
+            "so"
+          ],
+          "answer": 1,
+          "hint": "“if not”.",
+          "explain": "unless = if not."
+        },
+        {
+          "q": "I washed my hands ___ I ate.",
+          "options": [
+            "because",
+            "before",
+            "but",
+            "or"
+          ],
+          "answer": 1,
+          "hint": "Time order.",
+          "explain": "“before” shows time."
+        },
+        {
+          "q": "Which sentence uses a comma after an opening clause correctly?",
+          "options": [
+            "When the bell rang we, went home.",
+            "When the bell rang, we went home.",
+            "When, the bell rang we went home.",
+            "When the bell, rang we went home."
+          ],
+          "answer": 1,
+          "hint": "Comma after the opening clause.",
+          "explain": "The comma follows “rang”."
+        },
+        {
+          "q": "He stayed indoors ___ he had a cold.",
+          "options": [
+            "because",
+            "but",
+            "so",
+            "or"
+          ],
+          "answer": 0,
+          "hint": "Give a reason.",
+          "explain": "“because” gives the reason."
+        },
+        {
+          "q": "Which word is a conjunction? “We waited until the rain stopped.”",
+          "options": [
+            "waited",
+            "rain",
+            "stopped",
+            "until"
+          ],
+          "answer": 3,
+          "hint": "It joins two parts.",
+          "explain": "“until” joins two clauses."
+        },
+        {
+          "q": "I like mangoes ___ oranges.",
+          "options": [
+            "and",
+            "but",
+            "because",
+            "unless"
+          ],
+          "answer": 0,
+          "hint": "Adding another.",
+          "explain": "“and” adds."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "I was tired, ___ I finished my homework.",
+          "options": [
+            "but",
+            "so",
+            "because",
+            "or"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Contrast: tired but finished."
+        },
+        {
+          "q": "She smiled ___ she won the prize.",
+          "options": [
+            "but",
+            "because",
+            "or",
+            "unless"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The prize is the reason she smiled."
+        },
+        {
+          "q": "Would you like rice ___ beans?",
+          "options": [
+            "or",
+            "but",
+            "so",
+            "because"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“or” gives a choice."
+        },
+        {
+          "q": "___ he was young, he was very wise.",
+          "options": [
+            "Because",
+            "So",
+            "And",
+            "Although"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Contrast: young yet wise."
+        },
+        {
+          "q": "You cannot go out ___ you finish your work.",
+          "options": [
+            "unless",
+            "because",
+            "and",
+            "so"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "You can only go if you finish: “unless”."
+        },
+        {
+          "q": "It was dark, ___ we switched on the light.",
+          "options": [
+            "but",
+            "so",
+            "or",
+            "although"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Result of the dark: “so”."
+        },
+        {
+          "q": "Which word is a conjunction? “I will call you when I arrive.”",
+          "options": [
+            "call",
+            "arrive",
+            "when",
+            "you"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“When” joins the two parts."
+        },
+        {
+          "q": "Which sentence is punctuated correctly?",
+          "options": [
+            "Because it rained the, match was cancelled.",
+            "Because it rained, the match was cancelled.",
+            "Because, it rained the match was cancelled.",
+            "Because it, rained the match was cancelled."
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The comma goes after the opening clause."
         }
       ]
     }

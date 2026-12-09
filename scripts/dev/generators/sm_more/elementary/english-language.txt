@@ -1,0 +1,456 @@
+# phonics-and-reading
+P Which word starts with the same sound as “ship”? | shell | sun ~ chip ~ pin | Listen for the “sh” sound at the start. | “Ship” and “shell” both begin with “sh”.
+P Which word rhymes with “cat”? | hat | cot ~ cap ~ cut | Rhyming words have the same ending sound. | “Cat” and “hat” both end in “-at”.
+P Add a silent “e” to “hop”. What word do you get? | hope | hoop ~ hopped ~ hip | Silent e makes the o say its name. | hop + e = hope.
+P How many sounds are in “fish”? | 3 | 4 ~ 2 ~ 5 | “sh” makes one sound. | f – i – sh: three sounds.
+P Which word has the long “a” sound as in “cake”? | rain | ran ~ cat ~ hand | Look for “ai” or a silent e. | “ai” in “rain” says the long a sound.
+P Blend these sounds: s – t – o – p. What is the word? | stop | spot ~ step ~ top | Say the sounds left to right, faster each time. | s-t-o-p blends to “stop”.
+P Which word starts with the blend “gr”? | green | goat ~ ring ~ girl | Both g and r are heard at the start. | “Green” starts g-r.
+P Which word ends with the digraph “ck”? | duck | cake ~ kite ~ cook | “ck” comes at the end, after a short vowel. | “Duck” ends in “ck”.
+P Which letters make the sound in the middle of “boat”? | oa | ao ~ ot ~ bo | Two vowels can work together. | In “boat”, “oa” says the long o sound.
+P Which word starts with the “th” sound? | thumb | tub ~ hum ~ tumble | Put your tongue between your teeth. | “Thumb” begins with “th”.
+Q Which word starts with the same sound as “chair”? | cheese | car ~ shoe ~ hair | “Chair” and “cheese” both begin with “ch”.
+Q Which word rhymes with “bed”? | red | bad ~ bee ~ bid | “Bed” and “red” both end in “-ed”.
+Q Add a silent “e” to “cub”. What word do you get? | cube | cubs ~ cab ~ curb | cub + e = cube: the u says its name.
+Q How many sounds are in “ship”? | 3 | 4 ~ 2 ~ 1 | sh – i – p: three sounds.
+Q Blend these sounds: f – r – o – g. What is the word? | frog | fog ~ from ~ forge | f-r-o-g blends to “frog”.
+Q Which word has the long “ee” sound? | tree | ten ~ trip ~ tent | “ee” in “tree” is the long e sound.
+Q Which word starts with the blend “sp”? | spoon | soon ~ pin ~ sip | “Spoon” begins s-p.
+Q Which word ends with “ng”? | ring | rain ~ rag ~ rug | “Ring” ends with the “ng” sound.
+# simple-sentences
+P Which is a complete sentence? | The boy kicked the ball. | the boy kicked ~ Kicked the ball ~ The boy the ball. | A sentence needs a capital, a doer, an action and a full stop. | Only “The boy kicked the ball.” is complete and punctuated.
+P Which word needs a capital letter in “we went to kano.”? | we and kano | went only ~ to only ~ kano only | The first word and place names take capitals. | “We” starts the sentence and “Kano” is a place.
+P What goes at the end of “I like mangoes”? | . | ? ~ , ~ : | It is telling, not asking. | A telling sentence ends with a full stop.
+P Which word is the doing word in “The cat sleeps.”? | sleeps | cat ~ The ~ . | Ask: what does the cat do? | The cat sleeps — “sleeps” is the action.
+P Put the words in order: “school / I / to / go”. | I go to school. | School I go to. ~ To go I school. ~ Go school to I. | Start with who does the action. | “I go to school.” makes sense.
+P Which sentence makes sense? | The bird sings. | The sings bird. ~ Bird the sings. ~ Sings the bird the. | Who, then what they do. | “The bird sings.” has the right order.
+P What should end “Can you help me”? | ? | . ~ , ~ ; | It asks something. | A question ends with a question mark.
+P Which word should have a capital in “my friend tunde is tall.”? | tunde | friend ~ is ~ tall | Names always take capitals. | “Tunde” is a name, so it needs a capital (and “My” starts the sentence).
+P Which group of words is NOT a sentence? | under the table | The pen is red. ~ I can run. ~ Mum cooks rice. | A sentence must make complete sense. | “under the table” has no doer or action.
+P Which word in “Ada reads a book.” names the person? | Ada | reads ~ book ~ a | Who is doing the action? | Ada is the person who reads.
+Q Which is a correct sentence about a dog? | The dog barks. | the dog barks ~ Dog barks the. ~ The dog barks | Capital at the start, full stop at the end, sensible order.
+Q What goes at the end of “What is your name”? | ? | . ~ , ~ : | It asks, so it ends with a question mark.
+Q Which word is the doing word in “Children play.”? | play | Children ~ . ~ none | “Play” is what the children do.
+Q Put in order: “rice / eats / Ali”. | Ali eats rice. | Rice eats Ali. ~ Eats Ali rice. ~ Ali rice eats. | The doer, then the action, then what: “Ali eats rice.”
+Q Which word needs a capital in “i am happy.”? | i | am ~ happy ~ none | “I” always takes a capital.
+Q Which group of words is a sentence? | The sun is hot. | in the morning ~ a big red ~ and then | Only “The sun is hot.” makes complete sense.
+Q Which sentence starts correctly? | My bag is blue. | my bag is blue. ~ mY bag is blue. ~ my Bag is blue. | The first letter of the sentence is a capital.
+Q “The baby cries.” Who is doing the action? | The baby | cries ~ The ~ nobody | The baby is the one crying.
+# speaking-and-listening
+P Your teacher says, “First take out your book, then open to page 10.” What do you do first? | Take out your book | Open to page 10 ~ Close your book ~ Stand up | “First” tells you the first step. | Take out the book first, then open it.
+P What should you do if you did not hear an instruction? | Politely ask the speaker to repeat it | Guess what to do ~ Copy your friend ~ Do nothing | Asking is good listening. | Asking politely helps you get it right.
+P When speaking to the class, you should… | speak clearly and loudly enough | whisper ~ look at the floor ~ speak very fast | Everyone needs to hear you. | Clear speech helps your audience understand.
+P Which word shows a step comes in the middle? | next | first ~ finally ~ last | Order words: first, next, then, finally. | “Next” comes after the first step.
+P A friend is telling you a story. What should you do? | Look at them and listen to the end | Talk at the same time ~ Walk away ~ Play with a toy | Good listeners pay attention. | Looking and listening shows respect.
+P Which is a polite way to join a conversation? | “Excuse me, may I add something?” | “Stop talking!” ~ “You are wrong!” ~ Shouting over others | Wait and use polite words. | “Excuse me” is polite.
+P In a group, how should you share ideas? | Take turns to speak | Everyone speaks at once ~ Only the leader speaks ~ Never speak | Turn-taking is fair. | Taking turns lets every person be heard.
+P Which is a good answer to “How was your weekend?” | “It was fun. I visited my grandma.” | “Yes.” ~ Say nothing ~ “Go away.” | A full answer gives detail. | A full, polite reply keeps the conversation going.
+P Why do we nod while listening? | To show we understand | To make them stop ~ Because we are bored ~ To sleep | Body language speaks too. | Nodding shows the speaker you are following.
+P What does “finally” tell you in an instruction? | It is the last step | It is the first step ~ It is not important ~ Do it twice | Order words show steps. | “Finally” marks the end.
+Q Which shows good listening in class? | Looking at the teacher | Drawing on your desk ~ Chatting to a friend ~ Looking out of the window | Looking at the speaker shows attention.
+Q Someone disagrees with you politely. What should you say? | “Thank you, I see your point.” | “You are silly.” ~ “Be quiet!” ~ Walk away | Polite replies keep a discussion friendly.
+Q Which order word comes first? | First | Then ~ Next ~ Finally | “First” starts a set of steps.
+Q When giving a talk, where should you look? | At your audience | At the ceiling ~ At your shoes ~ Out of the window | Eye contact keeps your audience interested.
+Q What should you do when your friend is speaking? | Wait for them to finish | Interrupt them ~ Laugh at them ~ Turn your back | Waiting for your turn is polite.
+Q “Wash your hands, then sit down.” What do you do second? | Sit down | Wash your hands ~ Stand up ~ Eat | “Then” shows sitting down is the second step.
+Q Which is the polite word to use when asking for something? | please | now ~ quickly ~ give | “Please” makes a request polite.
+Q Why should you speak clearly in a group? | So everyone can understand you | So nobody hears ~ To finish fast ~ To sound angry | Clear speech helps people understand.
+# capital-letters-and-full-stops
+P Which sentence is written correctly? | Musa lives in Abuja. | musa lives in abuja. ~ Musa lives in abuja ~ musa Lives in Abuja. | Capitals for the start and for names and places. | “Musa” and “Abuja” are names, and there is a full stop.
+P Which day name is written correctly? | Monday | monday ~ MOnday ~ mondaY | Days of the week take capitals. | “Monday” starts with a capital M.
+P “my sister is kind” — what is missing? | A capital M and a full stop | Only a comma ~ A question mark ~ Nothing | Look at the start and end. | It should be “My sister is kind.”
+P Which word should always have a capital letter? | Nigeria | river ~ town ~ country | Names of countries are special names. | “Nigeria” is a country name.
+P Which needs a full stop? | We play after school | Where are you ~ Stop ~ Is it raining | A telling sentence needs a full stop. | “We play after school.” is a statement.
+P In “yesterday i saw grace.”, how many capitals are needed? | 3 | 1 ~ 2 ~ 4 | Count the start, “I” and the name. | Yesterday, I and Grace: three capitals.
+P Which month is written correctly? | June | june ~ jUne ~ JUNE. | Months take a capital letter. | “June” begins with a capital J.
+P Which shows correct capitals? | Lagos and Ibadan are cities. | lagos and Ibadan are cities. ~ Lagos and ibadan are cities. ~ lagos and ibadan are cities. | Both city names need capitals. | Both “Lagos” and “Ibadan” start with capitals.
+P How many sentences are in “I ran. I jumped.”? | 2 | 1 ~ 3 ~ 4 | Count the full stops. | Two full stops show two sentences.
+P Which word does NOT need a capital in the middle of a sentence? | table | Emeka ~ Sunday ~ I | Ordinary things are not special names. | “Table” is a common noun.
+Q Which sentence about Grace’s bag is written correctly? | Grace has a red bag. | grace has a red bag. ~ Grace has a red bag ~ grace Has a red bag. | Capital to start and for the name; a full stop at the end.
+Q Which day is written correctly? | Friday | friday ~ fRiday ~ FridaY | Days of the week start with a capital.
+Q “we went to the zoo” — what should change? | Capital W and a full stop | Add a question mark ~ Make zoo a capital ~ Nothing | “We went to the zoo.”
+Q Which word needs a capital? | jos | city ~ hill ~ road | “Jos” is the name of a city.
+Q How many capitals does “my name is ada.” need? | 2 | 1 ~ 3 ~ 0 | “My” starts the sentence and “Ada” is a name.
+Q Which sentence ends correctly? | The sky is blue. | The sky is blue ~ The sky is blue, ~ The sky is blue? | A telling sentence ends with a full stop.
+Q Which word should always have a capital? | I | me ~ my ~ we | The word “I” always takes a capital.
+Q Which name is written correctly? | Chidi Okafor | chidi okafor ~ Chidi okafor ~ chidi Okafor | Both parts of a name take capitals.
+# naming-words-nouns
+P Which word is a naming word? | chair | jump ~ happy ~ quickly | A noun names a thing. | “Chair” names a thing.
+P Which word names an animal? | goat | eat ~ soft ~ under | Animals are nouns. | “Goat” is an animal.
+P In “The girl sang a song”, which words are nouns? | girl and song | sang and song ~ The and girl ~ sang only | Ask: who? and what? | “Girl” (who) and “song” (what) are nouns.
+P Which word names a place: green, market, slowly or walk? | market | walk ~ green ~ slowly | Places are nouns. | A market is a place.
+P Which word names a thing in the kitchen? | pot | cook ~ hot ~ stir | Things you can touch are nouns. | “Pot” names a thing.
+P Which is NOT a noun? | run | teacher ~ school ~ book | Nouns name; verbs do. | “Run” is a doing word.
+P How many nouns are in “The cow ate grass”? | 2 | 1 ~ 3 ~ 4 | Find people, animals and things. | “Cow” and “grass” are nouns.
+P Which noun names a person? | nurse | hospital ~ heal ~ kind | People are nouns. | A nurse is a person.
+P In “Ben lives in Enugu”, which noun is a place? | Enugu | Ben ~ lives ~ in | Ask: where? | Enugu is a place.
+P Which word names a fruit? | banana | sweet ~ peel ~ yellow | Fruits are things. | “Banana” is a noun.
+Q Which word is a noun: fast, pencil, sharp or write? | pencil | write ~ sharp ~ fast | “Pencil” names a thing.
+Q Which word names a person: farm, farmer, green or grow? | farmer | farm ~ grow ~ green | A farmer is a person.
+Q In “The cat drank milk”, which words are nouns? | cat and milk | drank and milk ~ The and cat ~ drank only | “Cat” and “milk” are naming words.
+Q Which word names a place: clever, learn, read or school? | school | learn ~ clever ~ read | A school is a place.
+Q Which is NOT a noun: dog, house, mother or sing? | sing | mother ~ house ~ dog | “Sing” is a doing word.
+Q How many nouns are in “Tolu has a ball and a bat”? | 3 | 2 ~ 4 ~ 1 | Tolu, ball and bat are nouns.
+Q Which word names an animal: big, lion, roar or run? | lion | roar ~ big ~ run | A lion is an animal.
+Q In “Mum is in the garden”, which noun names a place? | garden | Mum ~ is ~ the | The garden is a place.
+# action-words-verbs
+P Which word is a doing word? | swim | fish ~ blue ~ river | A verb is an action. | You can swim — it is an action.
+P In “The dog runs fast”, the verb is… | runs | dog ~ fast ~ The | Ask: what does the dog do? | The dog runs.
+P Yesterday I ___ my homework. | finished | finish ~ finishing ~ finishes | Yesterday means past: add -ed. | “Finished” is past tense.
+P Which is NOT a verb: cook, dance, tall or write? | tall | write ~ dance ~ cook | A verb is something you can do. | “Tall” describes; it is not an action.
+P Mum ___ rice every Sunday. | cooks | cook ~ cooking ~ to cook | One person, now: add -s. | “Mum cooks rice.”
+P Which verb fits? “The baby ___ when she is hungry.” | cries | cry ~ crying ~ to cry | One person, now. | “The baby cries.”
+P In “We clap our hands”, the verb is… | clap | We ~ hands ~ our | What do we do? | We clap.
+P Last week we ___ to the beach. | walked | walk ~ walking ~ walks | Last week is in the past. | walk + ed = walked.
+P Which word is an action you do with your eyes? | look | ear ~ nose ~ blue | Verbs are actions. | You look with your eyes.
+P The birds ___ in the sky. | fly | flies ~ flying ~ to fly | Many birds: no -s. | “The birds fly.”
+Q Which word is a verb: jump, park, red or rope? | jump | rope ~ red ~ park | “Jump” is an action.
+Q In “Ada sings well”, the verb is… | sings | Ada ~ well ~ none | Ada sings: “sings” is the action.
+Q Yesterday we ___ football. | played | play ~ playing ~ plays | Past action: play + ed = played.
+Q Which is NOT a verb: chair, sit, sleep or stand? | chair | sit ~ stand ~ sleep | A chair is a thing, not an action.
+Q The cat ___ milk. | drinks | drink ~ drinking ~ drinked | One cat, now: “drinks”.
+Q Which verb do you do with your ears? | listen | see ~ smell ~ taste | You listen with your ears.
+Q Last night I ___ a story. | read | reads ~ reading ~ readed | The past of “read” is spelt “read”.
+Q In “They wash the plates”, the verb is… | wash | They ~ plates ~ the | They wash: “wash” is the action.
+# reading-short-stories
+P A story has a beginning, a middle and… | an end | a title only ~ a page ~ a picture | Stories have three parts. | Beginning, middle and end.
+P “Ola lost his ball. He looked everywhere. He found it under his bed.” Where was the ball? | Under his bed | In the garden ~ At school ~ In a tree | Look back in the story. | The story says it was under his bed.
+P In the story above, what happened first? | Ola lost his ball | He found it ~ He looked everywhere ~ He went to bed | Find the first sentence. | The first event was losing the ball.
+P The person who writes a story is the… | author | reader ~ title ~ character | Look at the cover. | The author writes the story.
+P “The rain fell. Kemi opened her umbrella.” Why did Kemi open her umbrella? | Because it was raining | Because it was sunny ~ To play ~ To sell it | Use the clues in the story. | The rain made her open the umbrella.
+P What is the middle of a story usually about? | The problem or what happens | The title ~ The author’s name ~ The last page | Beginning, middle, end. | The middle tells what happens.
+P If you cannot answer a question about a story, you should… | read that part again | guess ~ skip the story ~ close the book | Re-read to find answers. | Re-reading helps you find the answer.
+P The pictures in a story book help you to… | understand what is happening | skip the words ~ know the price ~ find the author | Pictures add meaning. | Pictures show what the words describe.
+P “Tunde the tortoise was slow but clever.” Who is the character? | Tunde the tortoise | slow ~ clever ~ the reader | Characters are people or animals in a story. | Tunde the tortoise is the character.
+P A story set in a forest has its setting in… | the forest | the author ~ the title ~ the ending | Setting is where. | The setting is the forest.
+Q “Bola planted a seed. She watered it. A flower grew.” What did Bola plant? | A seed | A flower ~ A tree ~ Water | The story says she planted a seed.
+Q In the story above, what happened last? | A flower grew | Bola planted a seed ~ She watered it ~ It rained | The last sentence tells the end.
+Q Where a story happens is called the… | setting | title ~ character ~ author | The setting is the place and time.
+Q The person who draws the pictures in a book is the… | illustrator | author ~ reader ~ character | An illustrator draws the pictures.
+Q How a story finishes is its… | ending | title ~ setting ~ beginning | The ending is the last part.
+Q “The hen was hungry, so she looked for corn.” Why did the hen look for corn? | She was hungry | She was tired ~ She was cold ~ She was lost | The word “so” shows the reason: she was hungry.
+Q The main animals or people in a story are the… | characters | pages ~ settings ~ titles | Characters are who the story is about.
+Q What helps most when you meet a hard word in a story? | Sound it out and read the sentence again | Skip the whole page ~ Stop reading ~ Close the book | Sounding out and re-reading help you work it out.
+# handwriting-and-letter-formation
+P Which letter goes below the line? | g | a ~ c ~ e | Look for tails. | “g” has a tail below the line.
+P Which letter is a tall letter: h, m, n or o? | h | n ~ o ~ m | Tall letters reach up. | “h” has a tall stick.
+P How should you hold your pencil? | Between your thumb and first finger, resting on the middle finger | In your fist ~ With your toes ~ At the very end | The tripod grip. | This grip gives you control.
+P Where should your paper be when you write? | Flat on the desk in front of you | On your lap ~ On the floor ~ Held in the air | A steady surface helps. | Flat paper keeps writing neat.
+P Which pair of letters are easy to mix up? | p and q | a and t ~ m and l ~ s and h | Look at which way they face. | p and q are mirror images.
+P What size is a capital letter? | Tall, up to the top line | Small, like a and c ~ Below the line ~ Any size | Capitals are tall. | Capitals reach the top line.
+P Which letter is a small (short) letter? | o | l ~ k ~ d | Short letters sit between the lines. | “o” is a small letter.
+P Where does the letter “c” start? | At the top, going round anticlockwise | At the bottom ~ In the middle going up ~ Anywhere | Round letters start at the top. | “c” starts at the top and curls round.
+P Why do we leave finger spaces? | So words are easy to read | To fill the page ~ To use less ink ~ To write faster | Spaces separate words. | Spaces show where each word ends.
+P Which letter has a tail AND a dot? | j | i ~ g ~ y | Two features. | “j” has a dot and a tail.
+Q Which letter has a tail below the line? | y | v ~ u ~ w | “y” goes below the line.
+Q Which letter is tall? | l | e ~ r ~ s | “l” reaches up to the top line.
+Q What do we leave between words? | A finger space | A comma ~ A line ~ Nothing | A finger space keeps words apart.
+Q How should you sit to write? | Back straight, feet flat on the floor | Lying down ~ Standing on the chair ~ Slouching sideways | Good posture helps neat writing.
+Q Which letter has a dot? | i | l ~ t ~ f | Small “i” has a dot.
+Q Which pair face opposite ways? | b and d | a and o ~ h and n ~ m and w | b and d are mirror images.
+Q Where do the letters sit when you write? | On the line | Above the line ~ Anywhere on the page ~ In the margin | Letters sit on the line.
+Q Which is a small (short) letter? | a | b ~ h ~ k | “a” fits between the lines.
+# spelling
+P Plural of “box”? | boxes | boxs ~ boxies ~ boxen | Words ending in x add -es. | box + es = boxes.
+P Plural of “baby”? | babies | babys ~ babyes ~ babeys | Consonant + y: change y to i, add -es. | baby → babies.
+P Add -ing to “run”. | running | runing ~ runeing ~ runnning | Short vowel + one consonant: double it. | run → running.
+P Add -ing to “make”. | making | makeing ~ makking ~ makeng | Drop the silent e before -ing. | make → making.
+P Which word is spelt correctly: beacause, because, becos or becuase? | because | becuase ~ becos ~ beacause | Say it in parts: be-cause. | “Because” is the correct spelling.
+P Plural of “church”? | churches | churchs ~ churchies ~ church’s | ch words add -es. | church + es = churches.
+P Add -ed to “stop”. | stopped | stoped ~ stopt ~ stopd | Double the p after a short vowel. | stop → stopped.
+P Plural of “key”? | keys | keies ~ keyes ~ kies | Vowel + y: just add -s. | key → keys.
+P Which word is spelt correctly: freind, frend, friand or friend? | friend | freind ~ frend ~ friand | “I” before “e” in friend. | f-r-i-e-n-d.
+P Add -ed to “hope”. | hoped | hopeed ~ hopped ~ hopd | Words ending in e just add -d. | hope + d = hoped (“hopped” is from “hop”).
+Q Plural of “bush”? | bushes | bushs ~ bushies ~ bushen | sh words add -es: bushes.
+Q Plural of “city”? | cities | citys ~ cityes ~ citties | Consonant + y: change y to i and add -es.
+Q Add -ing to “sit”. | sitting | siting ~ sitteing ~ sittng | Short vowel + one consonant: double the t.
+Q Add -ing to “ride”. | riding | rideing ~ ridding ~ ridng | Drop the silent e: ride → riding.
+Q Which word is spelt correctly: schol, school, shool or skool? | school | skool ~ shool ~ schol | s-c-h-o-o-l.
+Q Plural of “day”? | days | daies ~ dayes ~ dais | Vowel + y: just add -s.
+Q Add -ed to “clap”. | clapped | claped ~ clapt ~ clapd | Short vowel + p: double it, clapped.
+Q Which word is spelt correctly: said, sayed, sed or siad? | said | sed ~ siad ~ sayed | “Said” is a tricky word: s-a-i-d.
+# punctuation
+P Which sentence uses an exclamation mark correctly? | What a lovely day! | What a lovely day? ~ what a lovely day! ~ What! a lovely day | Exclamation marks show strong feeling. | “What a lovely day!” shows surprise or joy.
+P Which shows the bag belongs to Tayo? | Tayo’s bag | Tayos bag ~ Tayos’ bag ~ Tayo bag’s | Add ’s to show ownership. | Tayo’s bag = the bag of Tayo.
+P What is the short form of “do not”? | don’t | do’nt ~ dont ~ don,t | The apostrophe replaces the missing letter. | do not → don’t (the o is missing).
+P Which mark ends “How old are you”? | ? | . ~ ! ~ , | It is a question. | Questions end with a question mark.
+P Where do the commas go? “I like rice beans and yam.” | After rice | After like ~ After and ~ After yam | Commas separate items in a list. | “I like rice, beans and yam.”
+P What is the short form of “it is”? | it’s | its ~ it’s’ ~ i’ts | The apostrophe replaces the i. | it is → it’s.
+P Which way of writing “can we go now” is punctuated correctly? | Can we go now? | can we go now? ~ Can we go now. ~ Can we go now | Capital, then question mark for a question. | “Can we go now?” is correct.
+P Which shows the toys belong to the children? | the children’s toys | the childrens toys ~ the childrens’ toys ~ the children toys’ | Plurals not ending in s add ’s. | children + ’s = children’s.
+P What is the short form of “I am”? | I’m | Im ~ I’am ~ Ia’m | The apostrophe replaces the a. | I am → I’m.
+P Which sentence needs an exclamation mark? | Watch out | Where is it ~ I am seven ~ It is Monday | Warnings and strong feelings. | “Watch out!” is a warning.
+Q Which shows the pen belongs to Emeka? | Emeka’s pen | Emekas pen ~ Emekas’ pen ~ Emeka pen’s | ’s shows ownership: Emeka’s pen.
+Q What is the short form of “is not”? | isn’t | is’nt ~ isnt ~ is,nt | The apostrophe replaces the o: isn’t.
+Q Which mark ends “Where do you live”? | ? | . ~ ! ~ ; | It asks, so it ends with a question mark.
+Q Where does the comma go? “She bought eggs bread and milk.” | After eggs | After bought ~ After and ~ After milk | “She bought eggs, bread and milk.”
+Q Which sentence about the dog Rex is punctuated correctly? | My dog is called Rex. | my dog is called Rex. ~ My dog is called rex. ~ My dog is called Rex | Capital at the start, capital for the name, full stop at the end.
+Q What is the short form of “we are”? | we’re | were ~ we’ar ~ wer’e | The apostrophe replaces the a: we’re.
+Q Which sentence shows strong feeling? | I won the race! | I won the race. ~ Did I win the race? ~ I won the race, | The exclamation mark shows excitement.
+Q Which shows the house belongs to the teachers? | the teachers’ house | the teacher’s’ house ~ the teachers house ~ the teacher house’s | Plural ending in s: add the apostrophe after the s.
+# vocabulary
+P Which word is a synonym of “big”? | large | small ~ tiny ~ short | Synonyms mean the same. | “Large” means big.
+P What is the antonym of “happy”? | sad | glad ~ joyful ~ pleased | Antonyms are opposites. | Sad is the opposite of happy.
+P What does “rewrite” mean? | write again | not write ~ write badly ~ write before | re- means again. | rewrite = write again.
+P Add a suffix to “help” to mean “full of help”. | helpful | helpless ~ helping ~ helper | -ful means full of. | help + ful = helpful.
+P “The tiny ant carried a crumb.” “Tiny” means… | very small | very big ~ very fast ~ very old | Think about an ant’s size. | Tiny means very small.
+P What does “impossible” mean? | not possible | very possible ~ possible again ~ before possible | im- means not. | impossible = not possible.
+P Which word is a synonym of “quick”? | fast | slow ~ late ~ lazy | Same meaning. | Quick and fast both mean speedy.
+P What is the antonym of “empty”? | full | bare ~ hollow ~ clear | Opposite meaning. | Full is the opposite of empty.
+P What does “careless” mean? | without care | full of care ~ caring again ~ very careful | -less means without. | careless = without care.
+P “The ancient wall was built hundreds of years ago.” “Ancient” means… | very old | very new ~ very tall ~ broken | Use the clue “hundreds of years ago”. | Ancient means very old.
+Q Which word is a synonym of “shut”? | close | open ~ push ~ lift | Shut and close mean the same.
+Q What is the antonym of “heavy”? | light | strong ~ big ~ thick | Light is the opposite of heavy.
+Q What does “unhappy” mean? | not happy | very happy ~ happy again ~ before happy | un- means not: unhappy = not happy.
+Q Add a suffix to “hope” to mean “without hope”. | hopeless | hopeful ~ hoping ~ hoped | -less means without: hopeless.
+Q “The thirsty goat drank all the water.” “Thirsty” means… | needing a drink | needing sleep ~ very cold ~ very fast | The goat drank because it was thirsty.
+Q Which word is a synonym of “begin”: end, finish, start or stop? | start | finish ~ stop ~ end | Begin and start mean the same.
+Q What is the antonym of “early”? | late | soon ~ first ~ quick | Late is the opposite of early.
+Q What does “replay” mean? | play again | not play ~ play first ~ play badly | re- means again: replay = play again.
+# grammar-parts-of-speech
+P Which word is a verb? “Ada writes neatly.” | writes | Ada ~ neatly ~ none | Verbs are doing words. | Ada writes.
+P Which word is a preposition? “The cat is under the table.” | under | cat ~ table ~ is | Prepositions show position. | “Under” shows where the cat is.
+P Choose the pronoun to replace “the girls”: “The girls are singing.” | They | She ~ He ~ It | More than one person. | They are singing.
+P Which word is an adjective? “It was a hot day.” | hot | day ~ was ~ It | Adjectives describe nouns. | “Hot” describes the day.
+P Which word is an adverb? “She spoke softly.” | softly | She ~ spoke ~ none | Adverbs often end in -ly. | “Softly” tells how she spoke.
+P Which word is a conjunction? “I like tea and bread.” | and | tea ~ bread ~ like | Conjunctions join words. | “And” joins tea and bread.
+P Which word is a noun? “The farmer planted yams.” | farmer | planted ~ The ~ none | Nouns name people and things. | “Farmer” names a person.
+P Which pronoun replaces “John and I”? | We | They ~ Us ~ He | Includes yourself. | John and I = we.
+P Which word is a preposition? “He sat beside his sister.” | beside | sat ~ sister ~ his | It shows position. | “Beside” shows where he sat.
+P Which word is an adverb? “The boy ran quickly.” | quickly | boy ~ ran ~ The | It tells how. | “Quickly” describes how he ran.
+Q Which word is an adjective? “She has a red dress.” | red | dress ~ has ~ She | “Red” describes the dress.
+Q Which word is a pronoun? “He is my brother.” | He | is ~ brother ~ my | “He” stands in place of a name.
+Q Which word is a preposition? “The book is on the shelf.” | on | book ~ shelf ~ is | “On” shows where the book is.
+Q Which word is a conjunction? “I wanted to play, but it rained.” | but | wanted ~ play ~ rained | “But” joins two ideas.
+Q Which word is an adverb? “The tortoise walked slowly.” | slowly | tortoise ~ walked ~ The | “Slowly” tells how it walked.
+Q Choose the pronoun to replace “the book”: “The book is new.” | It | He ~ She ~ They | A thing is replaced by “it”.
+Q Which word is a noun? “The happy children laughed.” | children | happy ~ laughed ~ The | “Children” names people.
+Q Which word is a verb? “Birds build nests.” | build | Birds ~ nests ~ none | “Build” is the action.
+# adjectives-and-describing-words
+P Which word describes the noun? “a sweet orange” | sweet | orange ~ a ~ none | Adjectives describe. | “Sweet” describes the orange.
+P A lion is ___ than a cat. | bigger | big ~ biggest ~ more big | Comparing two: -er. | bigger compares two animals.
+P The giraffe is the ___ animal in the zoo. | tallest | taller ~ tall ~ more tall | Comparing many: -est. | tallest compares all the animals.
+P bad, worse, ___ | worst | badder ~ baddest ~ worser | Irregular adjectives. | bad, worse, worst.
+P Which adjective tells a colour? | green | round ~ three ~ soft | Colour words describe. | Green is a colour.
+P Which adjective tells a number? | five | fat ~ fast ~ fine | Numbers can describe nouns. | “Five” tells how many.
+P This road is ___ than that one. | longer | long ~ longest ~ more longer | Comparing two roads. | longer is the comparative.
+P Which adjective describes a feeling? | angry | heavy ~ square ~ wooden | Feelings describe people. | Angry is a feeling.
+P Which word is an adjective in “The old man smiled.”? | old | man ~ smiled ~ The | Which word describes the man? | “Old” describes the man.
+P Of the three bags, mine is the ___. | heaviest | heavier ~ heavy ~ more heavy | Three things: -est; y → i. | heavy → heaviest.
+Q Which word is an adjective: sing, sit, sofa or soft? | soft | sit ~ sofa ~ sing | “Soft” describes how something feels.
+Q An elephant is ___ than a goat. | heavier | heavy ~ heaviest ~ more heavy | Comparing two: heavy → heavier.
+Q Of all the runners, Ade is the ___. | fastest | faster ~ fast ~ more fast | Comparing many: fastest.
+Q In “a round table”, the adjective is… | round | table ~ a ~ none | “Round” describes the shape of the table.
+Q good, ___, best | better | gooder ~ more good ~ goodest | good, better, best.
+Q Which adjective describes size? | huge | happy ~ yellow ~ seven | Huge tells the size.
+Q Which word is an adjective in “Kemi wore a beautiful dress.”? | beautiful | dress ~ wore ~ Kemi | “Beautiful” describes the dress.
+Q My pencil is ___ than yours. | shorter | short ~ shortest ~ more short | Comparing two pencils: shorter.
+# singular-and-plural
+P The plural of “cup” is… | cups | cupes ~ cupies ~ cup | Most nouns add -s. | cup + s = cups.
+P The plural of “man” is… | men | mans ~ mens ~ manes | Irregular plural. | man → men.
+P The plural of “dish” is… | dishes | dishs ~ dishies ~ dish’s | sh words add -es. | dish + es = dishes.
+P The plural of “foot” is… | feet | foots ~ feets ~ footes | Irregular plural. | foot → feet.
+P The plural of “story” is… | stories | storys ~ storyes ~ storeys | Consonant + y → -ies. | story → stories.
+P The plural of “mouse” is… | mice | mouses ~ mices ~ mouse | Irregular plural. | mouse → mice.
+P Which word is plural? | trees | tree ~ bush ~ leaf | Plural means more than one. | “Trees” is more than one tree.
+P The plural of “sheep” is… | sheep | sheeps ~ sheepes ~ shoop | Some words stay the same. | One sheep, two sheep.
+P The plural of “glass” is… | glasses | glasss ~ glassies ~ glass’s | ss words add -es. | glass + es = glasses.
+P The plural of “woman” is… | women | womans ~ womens ~ womanes | Like man → men. | woman → women.
+Q The plural of “book” is… | books | bookes ~ bookies ~ book | Add -s: books.
+Q The plural of “box” is… | boxes | boxs ~ boxies ~ boxen | x words add -es: boxes.
+Q The plural of “goose” is… | geese | gooses ~ geeses ~ goosies | Irregular: goose → geese.
+Q The plural of “fly” is… | flies | flys ~ flyes ~ flie | Consonant + y → -ies: flies.
+Q The plural of “fish” is usually… | fish | fishs ~ fishies ~ fishen | One fish, many fish.
+Q Which word is singular: cats, chair, chairs or dogs? | chair | chairs ~ cats ~ dogs | “Chair” is just one.
+Q The plural of “watch” is… | watches | watchs ~ watchies ~ watch’s | ch words add -es: watches.
+Q The plural of “person” is usually… | people | persons’ ~ peoples ~ personies | person → people.
+# past-and-present-tense
+P The past tense of “see” is… | saw | seed ~ seen ~ sees | Irregular verb. | see → saw.
+P Last week we ___ a film. | watched | watch ~ watches ~ watching | Last week = past. | watch + ed = watched.
+P He ___ to the shop every morning. | goes | went ~ go ~ gone | Every morning = present habit. | “He goes every morning.”
+P The past tense of “eat” is… | ate | eated ~ eaten ~ eats | Irregular verb. | eat → ate.
+P Which sentence is in the present tense? | I drink water. | I drank water. ~ I drinked water. ~ I had drunk water. | Present = now. | “Drink” is present tense.
+P The past tense of “run” is… | ran | runned ~ runs ~ running | Irregular verb. | run → ran.
+P Yesterday Mum ___ a cake. | baked | bake ~ bakes ~ baking | Yesterday = past. | bake + d = baked.
+P The past tense of “come” is… | came | comed ~ comes ~ coming | Irregular verb. | come → came.
+P Today, the children ___ in the field. | play | played ~ playes ~ plaied | Today = now; many children. | “The children play.”
+P Which sentence about singing is in the past tense? | They sang a song. | They sing a song. ~ They sings a song. ~ They are singing. | Past = before now. | “Sang” is past tense.
+Q The past tense of “write” is… | wrote | writed ~ writes ~ writ | Irregular: write → wrote.
+Q Last night I ___ early. | slept | sleep ~ sleeps ~ sleeped | Irregular past: sleep → slept.
+Q My brother ___ his bike every day. | rides | rode ~ ride ~ ridden | Every day = present habit; one person adds -s.
+Q The past tense of “take” is… | took | taked ~ takes ~ tooked | Irregular: take → took.
+Q Which sentence about walking home is in the past tense? | We walked home. | We walk home. ~ We are walking home. ~ We will walk home. | “Walked” is past tense.
+Q The past tense of “give” is… | gave | gived ~ gives ~ gaved | Irregular: give → gave.
+Q Now, the dog ___ in the yard. | sleeps | slept ~ sleeped ~ sleep | Now = present; one dog: sleeps.
+Q Yesterday we ___ to Grandma. | talked | talk ~ talks ~ talking | Yesterday = past: talked.
+# reading-for-information
+P Finding one fact quickly in a text is called… | scanning | skimming ~ spelling ~ copying | Your eyes run quickly to the fact. | Scanning finds a single fact.
+P A bus timetable tells you… | when buses leave and arrive | how to drive ~ the bus colour ~ who the driver is | Timetables list times. | It shows departure and arrival times.
+P The title above a section in a book is a… | heading | caption ~ label ~ glossary | It tells what the section is about. | Headings name sections.
+P A notice says “Library open 8am–4pm.” When does it close? | 4pm | 8am ~ 12pm ~ 8pm | Find the second time. | It closes at 4pm.
+P Where in a book do you find the meanings of special words? | glossary | contents ~ cover ~ title | It is like a small dictionary. | The glossary explains special words.
+P The list of chapters at the front of a book is the… | contents page | index ~ glossary ~ caption | It is at the front. | The contents page lists chapters.
+P A food label says “Best before 10 June”. What does it tell you? | The date to eat it by | The price ~ Who made it ~ Where it was grown | Read the label words. | “Best before” gives a date.
+P Which text gives facts, not a story? | A book about the human body | A fairy tale ~ A funny poem ~ A made-up adventure | Non-fiction gives facts. | Books about the body are non-fiction.
+P In a table, the top row usually shows… | the headings of each column | the answers only ~ the page number ~ nothing | Tables have headings. | The top row names each column.
+P A poster says “Football match, Saturday, 3pm, school field”. Where is the match? | The school field | The stadium ~ The classroom ~ The market | Scan for a place. | It is on the school field.
+Q Reading quickly to get the main idea is called… | skimming | scanning ~ spelling ~ copying | Skimming gives the general idea.
+Q A caption is… | words under a picture that explain it | the title of a book ~ a list of chapters ~ a page number | A caption explains a picture.
+Q A notice says “Parents’ meeting: Tuesday 4pm.” What day is the meeting? | Tuesday | Thursday ~ Monday ~ 4pm | The notice says Tuesday.
+Q Which part of a book lists topics in A–Z order with page numbers? | index | contents ~ cover ~ caption | The index is at the back in A–Z order.
+Q A medicine label tells you… | how much to take and how often | a story ~ the doctor’s name only ~ a joke | Medicine labels give the dose and timing.
+Q Which is a non-fiction text? | A book about how plants grow | A story about a talking goat ~ A nursery rhyme ~ A fairy tale | Non-fiction gives real facts.
+Q To find which page a chapter starts on, you look at the… | contents page | glossary ~ caption ~ back cover | The contents page lists chapters and their pages.
+Q A timetable says “Maths 9:00, English 10:00”. What comes at 10:00? | English | Maths ~ Break ~ Science | The timetable puts English at 10:00.
+# comprehension
+P “Every Saturday, Femi helps his father at the farm. They plant maize and weed the yam.” What do they plant? | maize | rice ~ cassava ~ beans | Look back in the text. | The text says they plant maize.
+P In the passage about Femi, who does he help? | his father | his mother ~ his teacher ~ his friend | Find the person named. | He helps his father.
+P In the passage about Femi, when does he go to the farm? | every Saturday | every Monday ~ every evening ~ once a year | Find the time words. | “Every Saturday”.
+P “Amina wiped her eyes and walked away from the broken vase.” How does Amina probably feel? | sad | excited ~ proud ~ bored | Use clues: wiping eyes. | Wiping her eyes suggests she was crying, so she is sad.
+P “The streets were wet and people carried umbrellas.” What can you infer? | It had been raining | It was very hot ~ It was night ~ It was a holiday | Infer from clues. | Wet streets and umbrellas suggest rain.
+P The main idea of a passage is… | what the whole passage is mostly about | the first word ~ the longest sentence ~ the title of another book | Think of the whole text. | The main idea sums up the passage.
+P “Bees make honey. They also carry pollen from flower to flower, which helps plants grow.” What else do bees do besides make honey? | carry pollen | eat flowers ~ make wax only ~ sting plants | Find “also”. | They carry pollen between flowers.
+P What is the best title for the bees passage? | How Bees Help | My Holiday ~ The Big Lion ~ Rainy Days | A title matches the main idea. | The passage is about what bees do.
+P “Kola ran to the gate when he heard the car horn. ‘Daddy is back!’ he shouted.” Why did Kola run to the gate? | He heard his father’s car | He was late for school ~ He saw a dog ~ It was raining | Look for the cause. | The car horn meant Daddy was back.
+P To answer a “why” question about a passage, you should look for… | reasons or clues in the text | the number of words ~ the page number ~ the pictures only | Why = reason. | Reasons often follow “because” or “so”.
+Q “Ngozi waters her garden every morning. Her tomatoes are big and red.” What does Ngozi grow? | tomatoes | oranges ~ yams ~ roses | The text says her tomatoes are big and red.
+Q In the passage about Ngozi, when does she water her garden? | every morning | every night ~ on Sundays ~ never | “Every morning” is in the first sentence.
+Q Why are Ngozi’s tomatoes big and red, most likely? | She waters them every day | They are made of plastic ~ She buys them ~ It never rains | Daily watering helps plants grow well.
+Q “Dayo yawned and his eyes kept closing during the film.” How does Dayo feel? | sleepy | angry ~ hungry ~ scared | Yawning and closing eyes show he is sleepy.
+Q “The children cheered and clapped when the result was read.” What can you infer? | They were happy with the result | They were sad ~ They were asleep ~ They did not hear | Cheering shows happiness.
+Q “Clean water is important. We drink it, cook with it and wash with it.” What is the main idea? | Clean water is important | Cooking is fun ~ Washing is hard ~ Rivers are long | The first sentence gives the main idea.
+Q Using the water passage, name one use of water. | cooking | flying ~ reading ~ painting | The passage says we cook with water.
+Q When you infer, you… | use clues to work out what is not said | copy a sentence ~ count the words ~ read the title only | Inference uses clues.
+# composition-and-letter-writing
+P A letter to your best friend is a… | friendly (informal) letter | formal letter ~ business letter ~ report | It is to someone you know well. | Friends get informal letters.
+P How should a formal letter to a headteacher end? | Yours faithfully | Your friend ~ Love ~ Bye | Formal letters end formally. | “Yours faithfully” (after “Dear Sir/Madam”).
+P In a friendly letter, where does your address go? | At the top right | At the bottom left ~ In the middle ~ It is not needed | Addresses go at the top. | Your address goes top right.
+P What should come first when writing a composition? | Planning your ideas | Writing the ending ~ Drawing a picture ~ Counting words | Plan before you write. | A plan keeps your writing organised.
+P Which is a good opening for a friendly letter? | Dear Chika, | To whom it may concern, ~ Dear Sir, ~ Hello Manager, | Friendly letters use the first name. | “Dear Chika,” is friendly.
+P A composition should be divided into… | paragraphs | single words ~ lists ~ questions | Each main idea gets its own. | Paragraphs organise ideas.
+P What is the main part of a letter called? | the body | the address ~ the date ~ the signature | It carries the message. | The body holds the message.
+P A descriptive composition about a market should mostly… | describe sights, sounds and smells | list maths problems ~ ask questions only ~ give directions to school | Use the senses. | Descriptions paint a picture with senses.
+P Which letter needs a subject heading? | A letter to the Chairman about a broken road | A letter to your cousin ~ A birthday card ~ A note to your friend | Formal letters have a heading. | Formal letters state the subject.
+P Which is the best closing for a letter to your aunt? | Your loving niece, Ada | Yours faithfully, Ada ~ Regards, Manager ~ To whom it may concern | Informal letters end warmly. | A warm closing suits family.
+Q How should a letter to your grandmother end? | Your loving grandson, | Yours faithfully, ~ Yours sincerely, Manager ~ To whom it may concern | Family letters end warmly.
+Q Which letter is formal? | A letter to the Local Government Chairman | A letter to your best friend ~ A note to your sister ~ A card to your cousin | Letters to officials are formal.
+Q What does a story need in the middle? | A problem or exciting event | Only the title ~ The writer’s address ~ Nothing | The middle holds the problem or main event.
+Q Why do we plan before writing? | To organise our ideas | To waste time ~ To make it longer ~ To skip writing | Planning puts ideas in order.
+Q Which is the correct opening for a formal letter? | Dear Sir, | Hi Sir! ~ Dear friend, ~ Hello buddy, | Formal letters start “Dear Sir” or “Dear Madam”.
+Q In a letter, the date goes… | under your address | at the very end ~ in the body ~ nowhere | The date goes under your address.
+Q Each paragraph should be about… | one main idea | every idea at once ~ nothing ~ only the ending | One paragraph, one main idea.
+Q A good composition ending should… | round off the story or ideas | start a new topic ~ stop mid-sentence ~ repeat the title only | The ending brings things to a close.
+# summary-writing
+P The first step in summary writing is to… | read the passage carefully | write the answer at once ~ copy every sentence ~ count the paragraphs | Understand before you write. | Read, then pick main points.
+P A summary should NOT include… | your own opinion | the main points ~ your own words ~ short sentences | Summaries report, not judge. | Leave out opinions.
+P “Exercise keeps the body strong, helps the heart and improves mood.” How many points are there? | 3 | 1 ~ 2 ~ 4 | Count the separate benefits. | Strong body, heart, mood: three points.
+P Which detail would you leave out of a summary? | an example | the main idea ~ a key point ~ the answer to the question | Examples support; they aren’t the point. | Examples are left out.
+P Summaries are written in… | your own words where possible | the exact words always ~ a different language ~ pictures | Show you understand. | Use your own words.
+P “Trees give us shade, fruit and wood, and they clean the air.” In one sentence, the main point is… | Trees are useful to people | Trees are tall ~ Wood is hard ~ Fruit is sweet | Sum up all the details. | All the details show trees are useful.
+P A good summary is… | short and to the point | longer than the passage ~ full of jokes ~ about something else | Summaries shorten. | A summary is brief.
+P If the question asks for three points, you write… | three points | one point ~ all the passage ~ five points | Answer what is asked. | Give exactly three.
+P Which words can you cut from “The very, very big dog ran very fast”? | the repeated “very” | dog ~ ran ~ fast | Remove repeats. | “The big dog ran fast” keeps the meaning.
+P Underlining key ideas helps you… | find the main points | make the page pretty ~ count words ~ skip reading | Mark what matters. | Underlining picks out main points.
+Q Compared with the passage, a summary is… | shorter than the passage | longer than the passage ~ the same as the passage ~ all examples | A summary shortens the passage.
+Q Which do you leave out of a summary? | repeated ideas | main points ~ key facts ~ the answer | Repeats add nothing and are left out.
+Q “Milk gives us calcium for strong bones and teeth.” The main point is… | Milk helps bones and teeth | Milk is white ~ Teeth are small ~ Cows eat grass | The sentence is about milk helping bones and teeth.
+Q When summarising, you should… | use your own words | add your opinion ~ copy everything ~ add new facts | Own words show you understood.
+Q If a question asks for two points, you write… | two points | one point ~ four points ~ the whole passage | Give exactly what is asked.
+Q “Reading helps you learn new words, know new things and enjoy stories.” How many points are there? | 3 | 2 ~ 1 ~ 5 | Words, knowledge and enjoyment: three.
+Q What should you do before writing a summary? | read the passage twice | write the title ten times ~ guess the points ~ skip to the end | Reading twice helps you understand.
+Q Which sentence is NOT needed in a summary about washing hands? | “My friend has blue soap.” | “Washing hands stops germs.” ~ “Wash hands before eating.” ~ “Wash hands after the toilet.” | The soap colour is an unimportant detail.
+# direct-and-reported-speech
+P Which sentence about Tolu being hungry is punctuated correctly? | Tolu said, “I am hungry.” | Tolu said, I am hungry. ~ Tolu said “I am hungry. ~ “Tolu said, I am hungry.” | Speech marks go around the spoken words. | The spoken words are inside the speech marks.
+P He said, “I like football.” In reported speech: | He said that he liked football. | He said that I like football. ~ He said, “He liked football.” ~ He says I liked football. | Change I → he and present → past. | “like” becomes “liked”, “I” becomes “he”.
+P In direct speech, a new speaker starts… | a new line | the same line ~ a new page ~ a new book | It shows who is speaking. | Each new speaker gets a new line.
+P “I can swim,” said Ada. Reported: | Ada said that she could swim. | Ada said that I can swim. ~ Ada said she can swam. ~ Ada says, “She can swim.” | can → could. | “can” becomes “could”.
+P Which word often introduces reported speech? | that | because ~ and ~ but | He said ___ … | “She said that …”.
+P In reported speech, “is” usually becomes… | was | are ~ be ~ will | Tense moves back. | is → was.
+P Which is direct speech? | Mum said, “Come home early.” | Mum said that I should come home early. ~ Mum told me to come home early. ~ Mum wanted me home early. | Direct speech uses speech marks. | The exact words are in speech marks.
+P “We are late,” said the boys. Reported: | The boys said that they were late. | The boys said that we are late. ~ The boys said they are lated. ~ The boys say we were late. | we → they; are → were. | Pronoun and tense change.
+P Where does the full stop go in: Ola said, “It is cold”? | Inside the closing speech mark | After the closing speech mark ~ Before “It” ~ After “said” | Punctuation stays inside. | Ola said, “It is cold.”
+P In reported speech, “today” usually becomes… | that day | tomorrow ~ yesterday ~ today | Time words change too. | today → that day.
+Q Which is punctuated correctly: Bisi asked “where is my pen?”, Bisi asked, Where is my pen?, Bisi asked, “Where is my pen?” or “Bisi asked, where is my pen.”? | Bisi asked, “Where is my pen?” | Bisi asked, Where is my pen? ~ Bisi asked “where is my pen?” ~ “Bisi asked, where is my pen.” | Speech marks around the question, with a capital and question mark inside.
+Q She said, “I am happy.” Reported: | She said that she was happy. | She said that I am happy. ~ She said, “She was happy.” ~ She says I was happy. | I → she; am → was.
+Q Speech marks are also called… | quotation marks | full stops ~ commas ~ brackets | Speech marks are quotation marks.
+Q “I will help you,” said Musa. Reported: | Musa said that he would help me. | Musa said that I will help you. ~ Musa said he will helped me. ~ Musa says, “He would help me.” | will → would; I → he; you → me.
+Q Which sentence is reported speech? | Dad said that he was tired. | Dad said, “I am tired.” ~ “I am tired,” said Dad. ~ Dad: “Tired!” | Reported speech has no speech marks.
+Q In reported speech, “can” becomes… | could | can’t ~ will ~ may not | can → could.
+Q “I play chess,” said Uche. Reported: | Uche said that he played chess. | Uche said that I play chess. ~ Uche said he plays chesses. ~ Uche says, “He played chess.” | play → played; I → he.
+Q In reported speech, “here” usually becomes… | there | where ~ near ~ here | here → there.
+# figures-of-speech
+P “As brave as a lion” is a… | simile | metaphor ~ personification ~ onomatopoeia | It uses “as … as”. | Similes compare using like or as.
+P “Her smile was sunshine.” This is a… | metaphor | simile ~ onomatopoeia ~ alliteration | It says one thing IS another. | A metaphor says her smile was sunshine.
+P “The wind whispered through the trees” is… | personification | simile ~ hyperbole ~ onomatopoeia | Wind can’t really whisper. | Giving human actions to wind is personification.
+P “I have told you a million times!” is… | hyperbole | simile ~ metaphor ~ personification | Huge exaggeration. | Hyperbole exaggerates for effect.
+P Which word is onomatopoeia: sizzle, slow, smile or sun? | sizzle | sun ~ smile ~ slow | It sounds like its meaning. | “Sizzle” sounds like frying.
+P “Sammy’s snake slid silently” uses… | alliteration | simile ~ metaphor ~ hyperbole | Same starting sound. | Repeated s sounds are alliteration.
+P Which is a simile? | He ran like the wind. | He is the wind. ~ The wind sang. ~ Whoosh went the wind. | Look for like or as. | “Like the wind” is a simile.
+P “The classroom was a beehive of activity.” It is a… | metaphor | simile ~ onomatopoeia ~ alliteration | No like/as; says it was a beehive. | It is a metaphor.
+P “The sun smiled down on us” is… | personification | simile ~ alliteration ~ onomatopoeia | Smiling is a human action. | The sun is given a human action.
+P Which word is onomatopoeia: bee, big, busy or buzz? | buzz | bee ~ busy ~ big | Sound word. | “Buzz” imitates a bee’s sound.
+Q “As white as snow” is a… | simile | metaphor ~ hyperbole ~ personification | It compares using “as … as”.
+Q “He is a shining star in class.” This is a… | metaphor | simile ~ onomatopoeia ~ alliteration | He is called a star directly: a metaphor.
+Q “The car coughed and stopped” is… | personification | simile ~ alliteration ~ hyperbole | Coughing is a human action given to a car.
+Q “My bag weighs a ton!” is… | hyperbole | simile ~ metaphor ~ onomatopoeia | It is an exaggeration.
+Q Which word is onomatopoeia: bag, bang, blue or bring? | bang | bag ~ bring ~ blue | “Bang” sounds like a loud noise.
+Q “Peter Piper picked peppers” uses… | alliteration | simile ~ metaphor ~ personification | Repeated p sounds are alliteration.
+Q Which line about a girl singing is a simile? | She sings like a bird. | She is a bird. ~ The bird sang her name. ~ Tweet! | “Like a bird” uses like, so it is a simile.
+Q “The stars danced in the sky” is… | personification | simile ~ hyperbole ~ onomatopoeia | Stars can’t dance; that is personification.
+# narrative-writing
+P The part of a story that introduces the characters and setting is the… | opening | climax ~ resolution ~ problem | It comes first. | The opening sets the scene.
+P The build-up of a story leads to… | the problem | the title ~ the author ~ the cover | Things start to happen. | The build-up leads into the problem.
+P Which verb is strongest for “The boy ___ across the road”? | dashed | went ~ moved ~ did | Strong verbs show how. | “Dashed” shows speed.
+P Using speech in a story is called… | dialogue | setting ~ plot ~ title | Characters talking. | Dialogue is characters’ words.
+P Why vary sentence openings? | To make writing more interesting | To make it longer ~ To confuse readers ~ To use fewer words | Repeated starts are dull. | Variety keeps readers interested.
+P Which is a good sentence opening to show time? | Suddenly, | Moreover, ~ In conclusion, ~ For example, | Time connectives. | “Suddenly” moves the story on.
+P The resolution of a story… | solves the problem | introduces the characters ~ is the title ~ is the climax | It ties things up. | The resolution solves the problem.
+P Which detail best describes the setting? | The dark, silent forest smelled of rain. | Ada was nine. ~ “Help!” she cried. ~ They ran fast. | Setting = where and when. | It describes the place with senses.
+P A story is usually told in the… | past tense | future tense ~ no tense ~ command form | “Once upon a time…” | Stories are usually told in the past.
+P Which shows a character’s feeling without naming it? | Her hands shook as she opened the door. | She was scared. ~ She was a girl. ~ She opened the door. | Show, don’t tell. | Shaking hands show fear.
+Q The most exciting moment of a story is the… | climax | opening ~ setting ~ title | The climax is the high point.
+Q Which verb is strongest for “The thunder ___”? | roared | was ~ went ~ did | “Roared” shows the sound strongly.
+Q How a story ends after the problem is solved is the… | resolution | build-up ~ opening ~ setting | The resolution ties up the story.
+Q Which sentence opening shows a sudden event? | All of a sudden, | In conclusion, ~ Firstly, ~ To summarise, | “All of a sudden” shows something unexpected.
+Q What does dialogue add to a story? | It shows how characters speak and feel | It gives the page number ~ It names the author ~ It lists facts | Dialogue brings characters to life.
+Q Which is a good story opening? | The drums stopped, and the whole village held its breath. | This story is about a boy. ~ I will now write a story. ~ The end. | It hooks the reader with action.
+Q The order of a story is… | opening, build-up, problem, climax, resolution | climax, opening, resolution ~ title, end, start ~ problem only | The five stages run in this order.
+Q Which sentence SHOWS that a character is happy? | He grinned and danced around the room. | He was happy. ~ He was a boy. ~ He sat down. | Grinning and dancing show happiness.
+# active-and-passive-voice
+P “The dog chased the cat” is… | active | passive ~ a question ~ a command | The doer comes first. | The dog (doer) does the chasing.
+P Change to passive: “Ada wrote the letter.” | The letter was written by Ada. | Ada was written by the letter. ~ The letter wrote Ada. ~ The letter is writing Ada. | Object first, then was + past participle. | The letter was written by Ada.
+P Change to active: “The window was broken by the boys.” | The boys broke the window. | The window broke the boys. ~ The boys were broken. ~ The window was breaking. | The doer becomes the subject. | The boys broke the window.
+P The passive uses “was” or “were” plus… | the past participle | the -ing form ~ the base verb ~ an adjective | e.g. was eaten, were built. | Passive = be + past participle.
+P Which is passive? | The house was painted. | Mum painted the house. ~ Mum paints the house. ~ Mum is painting. | Look for was/were + past participle. | “was painted” is passive.
+P Passive of “The teacher marked the books”: | The books were marked by the teacher. | The books was marked by the teacher. ~ The teacher was marked by the books. ~ The books marked the teacher. | Plural subject: were. | The books were marked by the teacher.
+P “My bike was stolen.” Why use the passive here? | We don’t know who stole it | It is a question ~ It is the future ~ It is a command | The doer is unknown. | Passive is useful when the doer is unknown.
+P Change to active: “The song was sung by the choir.” | The choir sang the song. | The song sang the choir. ~ The choir was sung. ~ The choir sings by the song. | The choir did the singing. | The choir sang the song.
+P In “The ball was kicked by Ali”, who did the action? | Ali | the ball ~ nobody ~ the reader | Look after “by”. | Ali kicked the ball.
+P Which sentence about the farmer and the yams is active? | The farmer grew yams. | Yams were grown by the farmer. ~ The yams were grown. ~ Yams were grown. | The doer comes first. | The farmer (doer) is the subject.
+Q “The cow ate the grass” is… | active | passive ~ a command ~ a question | The cow (doer) comes first, so it is active.
+Q Passive of “Tunde cleaned the room”: | The room was cleaned by Tunde. | Tunde was cleaned by the room. ~ The room cleaned Tunde. ~ The room is cleaning Tunde. | Object first: the room was cleaned by Tunde.
+Q Change to active: “The food was cooked by Grandma.” | Grandma cooked the food. | The food cooked Grandma. ~ Grandma was cooked. ~ The food was cooking. | Grandma did the cooking.
+Q Which sentence about the letters is passive? | The letters were posted. | Dad posted the letters. ~ Dad posts letters. ~ Dad will post them. | were + past participle = passive.
+Q In “The cake was baked by Ngozi”, who baked the cake? | Ngozi | the cake ~ nobody ~ Mum | The doer comes after “by”.
+Q Passive of “The workers built the school”: | The school was built by the workers. | The workers were built by the school. ~ The school built the workers. ~ The school were built by the workers. | The school was built by the workers.
+Q Why use the passive in “The road was repaired”? | The doer is unknown or unimportant | It is a question ~ It is an order ~ It is a joke | Passive hides or skips the doer.
+Q Change to active: “The goal was scored by Kelechi.” | Kelechi scored the goal. | The goal scored Kelechi. ~ Kelechi was scored. ~ The goal was scoring. | Kelechi did the scoring.
+# conjunctions-and-complex-sentences
+P I wanted to play, ___ it was raining. | but | because ~ so ~ and | Two ideas that contrast. | “but” shows contrast.
+P She was hungry, ___ she ate some bread. | so | but ~ or ~ although | Result of being hungry. | “so” shows the result.
+P We can walk ___ take a bus. | or | but ~ because ~ unless | A choice. | “or” gives a choice.
+P ___ it was hot, we wore jumpers. | Although | Because ~ So ~ And | A surprising contrast at the start. | “Although” shows contrast.
+P You will be late ___ you hurry. | unless | because ~ and ~ so | “if not”. | unless = if not.
+P I washed my hands ___ I ate. | before | because ~ but ~ or | Time order. | “before” shows time.
+P Which sentence uses a comma after an opening clause correctly? | When the bell rang, we went home. | When the bell rang we, went home. ~ When, the bell rang we went home. ~ When the bell, rang we went home. | Comma after the opening clause. | The comma follows “rang”.
+P He stayed indoors ___ he had a cold. | because | but ~ so ~ or | Give a reason. | “because” gives the reason.
+P Which word is a conjunction? “We waited until the rain stopped.” | until | waited ~ rain ~ stopped | It joins two parts. | “until” joins two clauses.
+P I like mangoes ___ oranges. | and | but ~ because ~ unless | Adding another. | “and” adds.
+Q I was tired, ___ I finished my homework. | but | so ~ because ~ or | Contrast: tired but finished.
+Q She smiled ___ she won the prize. | because | but ~ or ~ unless | The prize is the reason she smiled.
+Q Would you like rice ___ beans? | or | but ~ so ~ because | “or” gives a choice.
+Q ___ he was young, he was very wise. | Although | Because ~ So ~ And | Contrast: young yet wise.
+Q You cannot go out ___ you finish your work. | unless | because ~ and ~ so | You can only go if you finish: “unless”.
+Q It was dark, ___ we switched on the light. | so | but ~ or ~ although | Result of the dark: “so”.
+Q Which word is a conjunction? “I will call you when I arrive.” | when | call ~ arrive ~ you | “When” joins the two parts.
+Q Which sentence is punctuated correctly? | Because it rained, the match was cancelled. | Because it rained the, match was cancelled. ~ Because, it rained the match was cancelled. ~ Because it, rained the match was cancelled. | The comma goes after the opening clause.

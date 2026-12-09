@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **4820** StudyMate practice · **192** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **5060** StudyMate practice · **384** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -36,7 +36,7 @@ Practice and quiz questions written: **4820** StudyMate practice · **192** Stud
 |---|---|---|---|---|---|---|---|
 | **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
-| **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -112,32 +112,32 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Phonics and reading | 20 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Simple sentences | 15 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Speaking and listening | 15 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Capital letters and full stops | 15 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Naming words (nouns) | 15 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Action words (verbs) | 15 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Reading short stories | 15 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Handwriting and letter formation | 15 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Spelling | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Punctuation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Vocabulary | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Grammar: parts of speech | 25 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Adjectives and describing words | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Singular and plural | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Past and present tense | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Reading for information | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Comprehension | 25 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Composition and letter writing | 25 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Summary writing | 25 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Direct and reported speech | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Figures of speech | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Narrative writing | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Active and passive voice | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Conjunctions and complex sentences | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Phonics and reading | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Simple sentences | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Speaking and listening | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Capital letters and full stops | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Naming words (nouns) | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Action words (verbs) | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Reading short stories | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Handwriting and letter formation | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Spelling | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Punctuation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Vocabulary | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Grammar: parts of speech | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Adjectives and describing words | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Singular and plural | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Past and present tense | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Reading for information | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Comprehension | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Composition and letter writing | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Summary writing | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Direct and reported speech | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Figures of speech | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Narrative writing | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Active and passive voice | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Conjunctions and complex sentences | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
