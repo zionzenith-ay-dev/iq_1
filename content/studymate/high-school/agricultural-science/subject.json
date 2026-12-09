@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 0,
           "hint": "Rotate.",
           "explain": "Crop rotation."
+        },
+        {
+          "q": "Rainfall and temperature are…",
+          "options": [
+            "edaphic factors",
+            "biotic factors",
+            "climatic factors",
+            "economic factors"
+          ],
+          "answer": 2,
+          "hint": "Factors.",
+          "explain": "Climatic."
+        },
+        {
+          "q": "Soil texture is a…",
+          "options": [
+            "climatic factor",
+            "edaphic factor",
+            "biotic factor",
+            "social factor"
+          ],
+          "answer": 1,
+          "hint": "Factors.",
+          "explain": "Edaphic."
+        },
+        {
+          "q": "An ecosystem is made up of…",
+          "options": [
+            "only animals",
+            "only plants",
+            "only soil",
+            "living and non-living things interacting"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Interaction."
+        },
+        {
+          "q": "Earthworms improve soil by…",
+          "options": [
+            "removing nutrients",
+            "compacting it",
+            "killing plants",
+            "aerating and mixing it"
+          ],
+          "answer": 3,
+          "hint": "Biotic.",
+          "explain": "Aeration."
+        },
+        {
+          "q": "Relative humidity affects…",
+          "options": [
+            "disease spread and evaporation",
+            "soil colour only",
+            "tractor speed",
+            "market prices"
+          ],
+          "answer": 0,
+          "hint": "Climatic.",
+          "explain": "Humidity."
+        },
+        {
+          "q": "Animals that eat plants are…",
+          "options": [
+            "producers",
+            "decomposers",
+            "herbivores (primary consumers)",
+            "carnivores"
+          ],
+          "answer": 2,
+          "hint": "Food chain.",
+          "explain": "Herbivores."
+        },
+        {
+          "q": "Fungi and bacteria that break down dead matter are…",
+          "options": [
+            "producers",
+            "herbivores",
+            "predators",
+            "decomposers"
+          ],
+          "answer": 3,
+          "hint": "Roles.",
+          "explain": "Decomposers."
+        },
+        {
+          "q": "Sunlight is needed by plants for…",
+          "options": [
+            "photosynthesis",
+            "respiration only",
+            "transpiration only",
+            "germination only"
+          ],
+          "answer": 0,
+          "hint": "Climate.",
+          "explain": "Photosynthesis."
+        },
+        {
+          "q": "Wind can damage crops by…",
+          "options": [
+            "adding nutrients",
+            "killing pests",
+            "irrigating",
+            "lodging (bending them over)"
+          ],
+          "answer": 3,
+          "hint": "Climate.",
+          "explain": "Lodging."
+        },
+        {
+          "q": "Rotating crops helps break…",
+          "options": [
+            "soil structure",
+            "tractors",
+            "pest and disease cycles",
+            "rainfall"
+          ],
+          "answer": 2,
+          "hint": "Practice.",
+          "explain": "Pest cycles."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a biotic factor?",
+          "options": [
+            "rainfall",
+            "earthworms",
+            "soil pH",
+            "temperature"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Living things are biotic."
+        },
+        {
+          "q": "In the chain grass → goat → man, the goat is a…",
+          "options": [
+            "primary consumer",
+            "producer",
+            "decomposer",
+            "secondary consumer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It eats the producer."
+        },
+        {
+          "q": "Soil temperature is an example of a…",
+          "options": [
+            "edaphic factor",
+            "biotic factor",
+            "economic factor",
+            "social factor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is a soil property."
+        },
+        {
+          "q": "A relationship where both organisms benefit is…",
+          "options": [
+            "parasitism",
+            "predation",
+            "mutualism (symbiosis)",
+            "competition"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rhizobium and legumes both gain."
+        },
+        {
+          "q": "Light intensity affects crop…",
+          "options": [
+            "soil texture",
+            "rate of photosynthesis",
+            "market price",
+            "tractor use"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "More light, more food made."
+        },
+        {
+          "q": "Bush burning harms the farm ecosystem by…",
+          "options": [
+            "adding nitrogen",
+            "improving structure",
+            "increasing rain",
+            "destroying soil organisms and organic matter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fire kills soil life."
+        },
+        {
+          "q": "Which climatic factor is measured with a rain gauge?",
+          "options": [
+            "humidity",
+            "wind speed",
+            "rainfall",
+            "sunshine"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A rain gauge collects rain."
+        },
+        {
+          "q": "Two crops fighting for the same water and light show…",
+          "options": [
+            "mutualism",
+            "predation",
+            "competition",
+            "commensalism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They compete for resources."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 0,
           "hint": "Rich in humus.",
           "explain": "Topsoil."
+        },
+        {
+          "q": "Sandy soil…",
+          "options": [
+            "holds too much water",
+            "is sticky",
+            "is waterlogged",
+            "drains quickly and holds little water"
+          ],
+          "answer": 3,
+          "hint": "Texture.",
+          "explain": "Drains fast."
+        },
+        {
+          "q": "The weathering of rock to form soil is…",
+          "options": [
+            "erosion",
+            "leaching",
+            "irrigation",
+            "soil formation (weathering)"
+          ],
+          "answer": 3,
+          "hint": "Process.",
+          "explain": "Weathering."
+        },
+        {
+          "q": "Potassium mainly helps plants with…",
+          "options": [
+            "leaf growth only",
+            "disease resistance and fruit quality",
+            "root growth only",
+            "colour only"
+          ],
+          "answer": 1,
+          "hint": "Nutrients.",
+          "explain": "K."
+        },
+        {
+          "q": "The four components of soil are minerals, organic matter, water and…",
+          "options": [
+            "sand only",
+            "rock",
+            "plastic",
+            "air"
+          ],
+          "answer": 3,
+          "hint": "Composition.",
+          "explain": "Air."
+        },
+        {
+          "q": "Soil pH below 7 is…",
+          "options": [
+            "alkaline",
+            "neutral",
+            "acidic",
+            "saline"
+          ],
+          "answer": 2,
+          "hint": "pH.",
+          "explain": "Acidic."
+        },
+        {
+          "q": "Lime is added to soil to…",
+          "options": [
+            "increase acidity",
+            "add nitrogen",
+            "remove water",
+            "reduce acidity"
+          ],
+          "answer": 3,
+          "hint": "Amendment.",
+          "explain": "Raise pH."
+        },
+        {
+          "q": "Humus improves soil…",
+          "options": [
+            "acidity only",
+            "compaction",
+            "salinity",
+            "structure and water retention"
+          ],
+          "answer": 3,
+          "hint": "Organic matter.",
+          "explain": "Structure."
+        },
+        {
+          "q": "The subsoil layer is known as the…",
+          "options": [
+            "B horizon",
+            "A horizon",
+            "C horizon",
+            "O horizon"
+          ],
+          "answer": 0,
+          "hint": "Profile.",
+          "explain": "B."
+        },
+        {
+          "q": "A soil with good amounts of sand, silt and clay is…",
+          "options": [
+            "clay",
+            "loam",
+            "sand",
+            "gravel"
+          ],
+          "answer": 1,
+          "hint": "Texture.",
+          "explain": "Loam."
+        },
+        {
+          "q": "The capillary rise of water helps…",
+          "options": [
+            "wash away soil",
+            "dry the soil",
+            "bring water up to roots",
+            "add salt"
+          ],
+          "answer": 2,
+          "hint": "Water.",
+          "explain": "Upward movement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which soil holds the most water?",
+          "options": [
+            "sand",
+            "clay",
+            "gravel",
+            "sandy loam"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fine particles hold water."
+        },
+        {
+          "q": "Phosphorus mainly helps…",
+          "options": [
+            "root development",
+            "leaf colour only",
+            "fruit sweetness only",
+            "stem hardness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "P promotes roots."
+        },
+        {
+          "q": "The layer of weathered parent rock is the…",
+          "options": [
+            "A horizon",
+            "B horizon",
+            "O horizon",
+            "C horizon"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "C is weathered rock."
+        },
+        {
+          "q": "A soil pH of 7 is…",
+          "options": [
+            "acidic",
+            "neutral",
+            "alkaline",
+            "saline"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "7 is neutral."
+        },
+        {
+          "q": "Agents of weathering include…",
+          "options": [
+            "tractors only",
+            "fertilisers",
+            "water, temperature and living organisms",
+            "markets"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Physical, chemical and biological."
+        },
+        {
+          "q": "Yellowing of older leaves often shows a shortage of…",
+          "options": [
+            "calcium",
+            "nitrogen",
+            "zinc",
+            "boron"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "N deficiency yellows leaves."
+        },
+        {
+          "q": "Waterlogged soils lack…",
+          "options": [
+            "water",
+            "minerals",
+            "air (oxygen)",
+            "clay"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Water fills pore spaces."
+        },
+        {
+          "q": "Soil fertility is the ability of soil to…",
+          "options": [
+            "supply nutrients for plant growth",
+            "resist tractors",
+            "change colour",
+            "dry quickly"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fertility = nutrient supply."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 3,
           "hint": "Pods, nodules.",
           "explain": "Legumes."
+        },
+        {
+          "q": "Maize is classified as a…",
+          "options": [
+            "legume",
+            "root crop",
+            "cereal",
+            "fibre crop"
+          ],
+          "answer": 2,
+          "hint": "Class.",
+          "explain": "Cereal."
+        },
+        {
+          "q": "Cotton is a…",
+          "options": [
+            "cereal",
+            "legume",
+            "tuber",
+            "fibre crop"
+          ],
+          "answer": 3,
+          "hint": "Class.",
+          "explain": "Fibre."
+        },
+        {
+          "q": "Planting at the right spacing reduces…",
+          "options": [
+            "yield",
+            "sunlight",
+            "rainfall",
+            "competition between plants"
+          ],
+          "answer": 3,
+          "hint": "Husbandry.",
+          "explain": "Competition."
+        },
+        {
+          "q": "Rubber is grown for its…",
+          "options": [
+            "grain",
+            "fibre",
+            "leaves",
+            "latex"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Latex."
+        },
+        {
+          "q": "Yam is a…",
+          "options": [
+            "tuber crop",
+            "cereal",
+            "legume",
+            "fibre crop"
+          ],
+          "answer": 0,
+          "hint": "Class.",
+          "explain": "Tuber."
+        },
+        {
+          "q": "Ginger is grown mainly as a…",
+          "options": [
+            "fibre crop",
+            "beverage",
+            "cereal",
+            "spice"
+          ],
+          "answer": 3,
+          "hint": "Class.",
+          "explain": "Spice."
+        },
+        {
+          "q": "Harvesting crops at the right time ensures…",
+          "options": [
+            "more pests",
+            "lower prices",
+            "good quality and yield",
+            "spoilage"
+          ],
+          "answer": 2,
+          "hint": "Husbandry.",
+          "explain": "Quality."
+        },
+        {
+          "q": "Storing grains dry helps prevent…",
+          "options": [
+            "growth",
+            "ripening",
+            "germination only",
+            "moulds and weevils"
+          ],
+          "answer": 3,
+          "hint": "Storage.",
+          "explain": "Pests."
+        },
+        {
+          "q": "Cocoa and coffee are…",
+          "options": [
+            "beverage crops",
+            "cereals",
+            "root crops",
+            "spices"
+          ],
+          "answer": 0,
+          "hint": "Class.",
+          "explain": "Beverages."
+        },
+        {
+          "q": "Choosing improved varieties increases…",
+          "options": [
+            "pests",
+            "diseases",
+            "yield",
+            "costs only"
+          ],
+          "answer": 2,
+          "hint": "Husbandry.",
+          "explain": "Yield."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Cowpea is a…",
+          "options": [
+            "cereal",
+            "legume",
+            "tuber",
+            "fibre crop"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cowpea fixes nitrogen."
+        },
+        {
+          "q": "Sorghum is a…",
+          "options": [
+            "legume",
+            "root crop",
+            "beverage",
+            "cereal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sorghum is a grain."
+        },
+        {
+          "q": "Oil palm is grown mainly for…",
+          "options": [
+            "latex",
+            "fibre",
+            "grain",
+            "palm oil and kernels"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is an oil crop."
+        },
+        {
+          "q": "Rice is planted on raised seedbeds in a nursery and then…",
+          "options": [
+            "eaten",
+            "transplanted",
+            "burned",
+            "dried"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rice seedlings are transplanted."
+        },
+        {
+          "q": "Removing weeds from crops is called…",
+          "options": [
+            "thinning",
+            "pruning",
+            "weeding",
+            "mulching"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weeding reduces competition."
+        },
+        {
+          "q": "Kenaf and jute are…",
+          "options": [
+            "cereals",
+            "fibre crops",
+            "legumes",
+            "beverages"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They yield fibre."
+        },
+        {
+          "q": "Which is a root crop?",
+          "options": [
+            "rice",
+            "carrot",
+            "cowpea",
+            "maize"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Carrot is a root."
+        },
+        {
+          "q": "Applying manure to crops supplies…",
+          "options": [
+            "pests",
+            "weeds",
+            "diseases",
+            "nutrients"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Manure feeds the soil."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 1,
           "hint": "Birds.",
           "explain": "Poultry."
+        },
+        {
+          "q": "A goat is a…",
+          "options": [
+            "monogastric",
+            "poultry",
+            "ruminant",
+            "rodent"
+          ],
+          "answer": 2,
+          "hint": "Class.",
+          "explain": "Ruminant."
+        },
+        {
+          "q": "Chickens raised mainly for eggs are…",
+          "options": [
+            "broilers",
+            "cockerels",
+            "capons",
+            "layers"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Layers."
+        },
+        {
+          "q": "The first stomach chamber of a ruminant is the…",
+          "options": [
+            "abomasum",
+            "rumen",
+            "omasum",
+            "reticulum"
+          ],
+          "answer": 1,
+          "hint": "Anatomy.",
+          "explain": "Rumen."
+        },
+        {
+          "q": "A battery cage system is used for…",
+          "options": [
+            "goats",
+            "pigs",
+            "cattle",
+            "laying hens"
+          ],
+          "answer": 3,
+          "hint": "Housing.",
+          "explain": "Layers."
+        },
+        {
+          "q": "Vaccination protects animals against…",
+          "options": [
+            "all hunger",
+            "heat",
+            "ticks only",
+            "specific diseases"
+          ],
+          "answer": 3,
+          "hint": "Health.",
+          "explain": "Disease."
+        },
+        {
+          "q": "Deep litter is a housing system for…",
+          "options": [
+            "cattle grazing",
+            "poultry",
+            "fish",
+            "bees"
+          ],
+          "answer": 1,
+          "hint": "Housing.",
+          "explain": "Poultry."
+        },
+        {
+          "q": "Good animal housing should be…",
+          "options": [
+            "dark and wet",
+            "well ventilated and clean",
+            "crowded",
+            "airless"
+          ],
+          "answer": 1,
+          "hint": "Housing.",
+          "explain": "Ventilated."
+        },
+        {
+          "q": "A castrated male cattle is a…",
+          "options": [
+            "bullock (steer)",
+            "heifer",
+            "cow",
+            "calf"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Steer."
+        },
+        {
+          "q": "Cattle are kept for meat, milk and…",
+          "options": [
+            "eggs",
+            "wool only",
+            "feathers",
+            "hides and draught power"
+          ],
+          "answer": 3,
+          "hint": "Uses.",
+          "explain": "Hides."
+        },
+        {
+          "q": "Clean drinking water for animals helps prevent…",
+          "options": [
+            "growth",
+            "eating",
+            "breeding",
+            "disease"
+          ],
+          "answer": 3,
+          "hint": "Health.",
+          "explain": "Disease."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which animal is monogastric?",
+          "options": [
+            "pig",
+            "goat",
+            "sheep",
+            "cow"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pigs have one stomach."
+        },
+        {
+          "q": "The true stomach of a ruminant is the…",
+          "options": [
+            "rumen",
+            "reticulum",
+            "omasum",
+            "abomasum"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The abomasum digests with enzymes."
+        },
+        {
+          "q": "Tsetse flies spread…",
+          "options": [
+            "Newcastle disease",
+            "coccidiosis",
+            "foot rot",
+            "trypanosomiasis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They transmit trypanosomes."
+        },
+        {
+          "q": "A young female cow that has not calved is a…",
+          "options": [
+            "bull",
+            "heifer",
+            "steer",
+            "ewe"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heifer."
+        },
+        {
+          "q": "Free range system means animals…",
+          "options": [
+            "roam freely to find food",
+            "are kept in cages",
+            "never go out",
+            "are fed only in pens"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Animals move freely."
+        },
+        {
+          "q": "Which animal is mainly kept for wool?",
+          "options": [
+            "pig",
+            "rabbit",
+            "sheep",
+            "chicken"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sheep give wool."
+        },
+        {
+          "q": "A male goat is a…",
+          "options": [
+            "buck",
+            "ram",
+            "boar",
+            "cock"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Buck (billy)."
+        },
+        {
+          "q": "Isolating sick animals helps to…",
+          "options": [
+            "increase disease",
+            "stop disease spreading",
+            "feed them less",
+            "breed them"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Isolation limits spread."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 2,
           "hint": "Speed.",
           "explain": "Work is done on time."
+        },
+        {
+          "q": "A tractor is mainly a…",
+          "options": [
+            "storage building",
+            "source of power for implements",
+            "irrigation pipe",
+            "fertiliser"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Power."
+        },
+        {
+          "q": "A disc plough is used for…",
+          "options": [
+            "primary tillage",
+            "harvesting",
+            "spraying",
+            "planting only"
+          ],
+          "answer": 0,
+          "hint": "Implement.",
+          "explain": "Tillage."
+        },
+        {
+          "q": "A planter is used to…",
+          "options": [
+            "harvest crops",
+            "plough",
+            "spray",
+            "sow seeds"
+          ],
+          "answer": 3,
+          "hint": "Implement.",
+          "explain": "Sowing."
+        },
+        {
+          "q": "A sprayer is used to apply…",
+          "options": [
+            "seeds",
+            "chemicals like pesticides",
+            "soil",
+            "water only for fish"
+          ],
+          "answer": 1,
+          "hint": "Implement.",
+          "explain": "Chemicals."
+        },
+        {
+          "q": "Small, scattered farms make mechanisation…",
+          "options": [
+            "easy",
+            "free",
+            "difficult",
+            "unnecessary"
+          ],
+          "answer": 2,
+          "hint": "Limit.",
+          "explain": "Fragmentation."
+        },
+        {
+          "q": "Greasing tractor parts reduces…",
+          "options": [
+            "speed",
+            "friction and wear",
+            "power",
+            "fuel"
+          ],
+          "answer": 1,
+          "hint": "Maintenance.",
+          "explain": "Friction."
+        },
+        {
+          "q": "A ridger is used to…",
+          "options": [
+            "harvest grain",
+            "thresh",
+            "make ridges",
+            "spray"
+          ],
+          "answer": 2,
+          "hint": "Implement.",
+          "explain": "Ridges."
+        },
+        {
+          "q": "A disadvantage of mechanisation is that it may…",
+          "options": [
+            "increase labour needs",
+            "reduce farm labour jobs",
+            "slow work",
+            "reduce output"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Unemployment."
+        },
+        {
+          "q": "A sheller removes…",
+          "options": [
+            "weeds",
+            "grains from cobs or pods",
+            "soil",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "Implement.",
+          "explain": "Shelling."
+        },
+        {
+          "q": "Mechanisation allows farmers to…",
+          "options": [
+            "cultivate larger areas",
+            "farm less",
+            "work slower",
+            "avoid planting"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Scale."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A harrow is used for…",
+          "options": [
+            "breaking clods and levelling soil",
+            "ploughing virgin land",
+            "harvesting",
+            "spraying"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is secondary tillage."
+        },
+        {
+          "q": "Checking tractor oil levels daily is…",
+          "options": [
+            "routine maintenance",
+            "overhaul",
+            "repair",
+            "replacement"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Daily checks prevent damage."
+        },
+        {
+          "q": "A boom sprayer is mounted on a…",
+          "options": [
+            "bicycle",
+            "wheelbarrow",
+            "hoe",
+            "tractor"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is tractor-drawn."
+        },
+        {
+          "q": "A cultivator is used for…",
+          "options": [
+            "harvesting rice",
+            "milking cows",
+            "threshing",
+            "loosening soil and weeding between rows"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It works between crops."
+        },
+        {
+          "q": "The high cost of tractors limits mechanisation because…",
+          "options": [
+            "most farmers cannot afford them",
+            "tractors are too small",
+            "land is too big",
+            "fuel is free"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cost is a barrier."
+        },
+        {
+          "q": "A thresher separates…",
+          "options": [
+            "soil from water",
+            "weeds from crops",
+            "eggs from shells",
+            "grains from the stalks"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Threshing removes grain."
+        },
+        {
+          "q": "Tractor tyres should be kept at the correct…",
+          "options": [
+            "colour",
+            "length",
+            "pressure",
+            "weight"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Proper pressure prevents damage."
+        },
+        {
+          "q": "Hiring tractors from a government scheme helps…",
+          "options": [
+            "stop farming",
+            "raise costs",
+            "small farmers mechanise",
+            "reduce yields"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hiring spreads costs."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 2,
           "hint": "Takes the risk.",
           "explain": "The entrepreneur."
+        },
+        {
+          "q": "Land rent is a…",
+          "options": [
+            "fixed cost",
+            "variable cost",
+            "revenue",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "Cost type.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Revenue ₦800,000, costs ₦600,000. Profit =",
+          "options": [
+            "₦1,400,000",
+            "₦200,000",
+            "₦600,000",
+            "₦800,000"
+          ],
+          "answer": 1,
+          "hint": "Profit.",
+          "explain": "200,000."
+        },
+        {
+          "q": "Labour paid per day for harvesting is a…",
+          "options": [
+            "fixed cost",
+            "revenue",
+            "asset",
+            "variable cost"
+          ],
+          "answer": 3,
+          "hint": "Cost type.",
+          "explain": "Variable."
+        },
+        {
+          "q": "Middlemen in marketing…",
+          "options": [
+            "grow crops",
+            "make laws",
+            "lend money only",
+            "buy from farmers and sell to consumers"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Intermediaries."
+        },
+        {
+          "q": "Agricultural credit helps farmers to…",
+          "options": [
+            "buy inputs and expand",
+            "stop farming",
+            "pay fines",
+            "sell land"
+          ],
+          "answer": 0,
+          "hint": "Finance.",
+          "explain": "Inputs."
+        },
+        {
+          "q": "Collateral is…",
+          "options": [
+            "interest",
+            "profit",
+            "a farm tool",
+            "security pledged for a loan"
+          ],
+          "answer": 3,
+          "hint": "Finance.",
+          "explain": "Security."
+        },
+        {
+          "q": "Supply of farm produce rises after harvest, so prices…",
+          "options": [
+            "rise",
+            "stay fixed",
+            "fall",
+            "vanish"
+          ],
+          "answer": 2,
+          "hint": "Market.",
+          "explain": "Fall."
+        },
+        {
+          "q": "Packaging produce helps to…",
+          "options": [
+            "spoil it",
+            "hide it",
+            "protect it and attract buyers",
+            "reduce price"
+          ],
+          "answer": 2,
+          "hint": "Marketing.",
+          "explain": "Protect."
+        },
+        {
+          "q": "Interest is the…",
+          "options": [
+            "price of crops",
+            "farm rent",
+            "cost of borrowing money",
+            "wage"
+          ],
+          "answer": 2,
+          "hint": "Finance.",
+          "explain": "Cost of loan."
+        },
+        {
+          "q": "Total cost =",
+          "options": [
+            "revenue − profit only",
+            "fixed cost only",
+            "variable cost only",
+            "fixed cost + variable cost"
+          ],
+          "answer": 3,
+          "hint": "Formula.",
+          "explain": "FC + VC."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Seeds bought each season are a…",
+          "options": [
+            "fixed cost",
+            "variable cost",
+            "revenue",
+            "asset"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They change with output."
+        },
+        {
+          "q": "Revenue ₦900,000, total cost ₦720,000. Profit =",
+          "options": [
+            "₦1,620,000",
+            "₦720,000",
+            "₦90,000",
+            "₦180,000"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "900 − 720."
+        },
+        {
+          "q": "A tractor bought by the farm is…",
+          "options": [
+            "land",
+            "labour",
+            "capital",
+            "revenue"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Man-made aids are capital."
+        },
+        {
+          "q": "Storing produce until prices rise is…",
+          "options": [
+            "a marketing function",
+            "erosion",
+            "irrigation",
+            "ploughing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Storage adds time value."
+        },
+        {
+          "q": "The Bank of Agriculture mainly gives…",
+          "options": [
+            "free seeds only",
+            "loans to farmers",
+            "tractors only",
+            "salaries"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It lends to agriculture."
+        },
+        {
+          "q": "Fixed costs ₦100,000 and variable costs ₦250,000. Total cost =",
+          "options": [
+            "₦150,000",
+            "₦350,000",
+            "₦250,000",
+            "₦100,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "100 + 250."
+        },
+        {
+          "q": "A problem in marketing farm produce is…",
+          "options": [
+            "poor roads and storage",
+            "too many buyers",
+            "high demand",
+            "good prices"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Transport and storage limit markets."
+        },
+        {
+          "q": "The reward for land is…",
+          "options": [
+            "rent",
+            "wages",
+            "interest",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Land earns rent."
         }
       ]
     },
@@ -715,6 +2022,224 @@
           "answer": 1,
           "hint": "Inputs.",
           "explain": "Raw materials."
+        },
+        {
+          "q": "Agriculture is the…",
+          "options": [
+            "building of houses",
+            "mining of oil",
+            "selling of cars",
+            "cultivation of crops and rearing of animals"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Crops and animals."
+        },
+        {
+          "q": "Farming mainly to feed one’s family is…",
+          "options": [
+            "commercial farming",
+            "plantation farming",
+            "mechanised farming",
+            "subsistence farming"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Subsistence."
+        },
+        {
+          "q": "Growing flowers for sale is…",
+          "options": [
+            "floriculture",
+            "apiculture",
+            "aquaculture",
+            "pomology"
+          ],
+          "answer": 0,
+          "hint": "Branch.",
+          "explain": "Floriculture."
+        },
+        {
+          "q": "Agriculture provides raw materials for…",
+          "options": [
+            "only banks",
+            "industries",
+            "only schools",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Importance.",
+          "explain": "Industry."
+        },
+        {
+          "q": "Agricultural exports earn…",
+          "options": [
+            "foreign exchange",
+            "debts",
+            "taxes only",
+            "fines"
+          ],
+          "answer": 0,
+          "hint": "Importance.",
+          "explain": "Forex."
+        },
+        {
+          "q": "Rearing of poultry is…",
+          "options": [
+            "aquaculture",
+            "apiculture",
+            "poultry production",
+            "silviculture"
+          ],
+          "answer": 2,
+          "hint": "Branch.",
+          "explain": "Poultry."
+        },
+        {
+          "q": "Growing forest trees is…",
+          "options": [
+            "silviculture (forestry)",
+            "floriculture",
+            "apiculture",
+            "horticulture only"
+          ],
+          "answer": 0,
+          "hint": "Branch.",
+          "explain": "Forestry."
+        },
+        {
+          "q": "A problem of Nigerian agriculture is…",
+          "options": [
+            "too many tractors",
+            "excess credit",
+            "perfect roads",
+            "poor storage facilities"
+          ],
+          "answer": 3,
+          "hint": "Problem.",
+          "explain": "Storage."
+        },
+        {
+          "q": "Agriculture employs…",
+          "options": [
+            "very few people",
+            "only foreigners",
+            "a large share of Nigeria’s workforce",
+            "only civil servants"
+          ],
+          "answer": 2,
+          "hint": "Importance.",
+          "explain": "Employment."
+        },
+        {
+          "q": "Before the oil boom, Nigeria’s economy depended mainly on…",
+          "options": [
+            "oil",
+            "banking",
+            "agriculture",
+            "tourism"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Agriculture."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Growing fruit trees is…",
+          "options": [
+            "pomology",
+            "apiculture",
+            "aquaculture",
+            "silviculture"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pomology = fruit growing."
+        },
+        {
+          "q": "Which branch deals with animals?",
+          "options": [
+            "agronomy",
+            "horticulture",
+            "animal husbandry",
+            "pomology"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Husbandry deals with livestock."
+        },
+        {
+          "q": "Agronomy deals with…",
+          "options": [
+            "field crop production and soil management",
+            "bees",
+            "fish",
+            "flowers only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Agronomy = field crops."
+        },
+        {
+          "q": "Commercial farming is mainly for…",
+          "options": [
+            "family use only",
+            "hobby",
+            "sale and profit",
+            "religious use"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It aims for profit."
+        },
+        {
+          "q": "Which is a problem facing agriculture in Nigeria?",
+          "options": [
+            "inadequate credit",
+            "too much rainfall everywhere",
+            "excess roads",
+            "too many extension workers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Many farmers lack finance."
+        },
+        {
+          "q": "Agriculture contributes to industry by providing…",
+          "options": [
+            "oil only",
+            "cement only",
+            "raw materials such as cotton and cocoa",
+            "steel only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Farms supply factories."
+        },
+        {
+          "q": "Plantation agriculture involves…",
+          "options": [
+            "large estates of one cash crop",
+            "tiny gardens",
+            "only animals",
+            "fish ponds only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plantations grow one crop at scale."
+        },
+        {
+          "q": "Agriculture improves rural life by providing…",
+          "options": [
+            "pollution",
+            "unemployment",
+            "migration only",
+            "income and employment"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Farming supports rural livelihoods."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 1,
           "hint": "Machines.",
           "explain": "Mechanisation."
+        },
+        {
+          "q": "Land for building houses is used for…",
+          "options": [
+            "agriculture",
+            "forestry",
+            "recreation",
+            "settlement"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Settlement."
+        },
+        {
+          "q": "Under the Land Use Act, land in a state is held in trust by the…",
+          "options": [
+            "local chief only",
+            "the President",
+            "governor",
+            "the Senate"
+          ],
+          "answer": 2,
+          "hint": "Law.",
+          "explain": "Governor."
+        },
+        {
+          "q": "Land used for parks is used for…",
+          "options": [
+            "mining",
+            "farming",
+            "industry",
+            "recreation"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Recreation."
+        },
+        {
+          "q": "A Certificate of Occupancy (C of O) is issued by the…",
+          "options": [
+            "community head",
+            "state government",
+            "farmer",
+            "bank"
+          ],
+          "answer": 1,
+          "hint": "Law.",
+          "explain": "State."
+        },
+        {
+          "q": "Inheritance of land among many children causes…",
+          "options": [
+            "consolidation",
+            "erosion",
+            "fragmentation",
+            "irrigation"
+          ],
+          "answer": 2,
+          "hint": "Cause.",
+          "explain": "Fragmentation."
+        },
+        {
+          "q": "Land used for building factories is used for…",
+          "options": [
+            "industry",
+            "recreation",
+            "forestry",
+            "grazing"
+          ],
+          "answer": 0,
+          "hint": "Use.",
+          "explain": "Industry."
+        },
+        {
+          "q": "Leasehold means…",
+          "options": [
+            "using land for a fixed period",
+            "owning land forever",
+            "stealing land",
+            "borrowing money"
+          ],
+          "answer": 0,
+          "hint": "Tenure.",
+          "explain": "Lease."
+        },
+        {
+          "q": "A problem of communal land ownership is…",
+          "options": [
+            "difficulty using land as collateral",
+            "too much security",
+            "high productivity always",
+            "no disputes"
+          ],
+          "answer": 0,
+          "hint": "Problem.",
+          "explain": "No title."
+        },
+        {
+          "q": "Consolidation of land means…",
+          "options": [
+            "dividing land",
+            "joining scattered plots into one",
+            "selling land",
+            "burning land"
+          ],
+          "answer": 1,
+          "hint": "Reform.",
+          "explain": "Joining."
+        },
+        {
+          "q": "Land used for roads and railways is used for…",
+          "options": [
+            "agriculture",
+            "transport",
+            "forestry",
+            "recreation"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Transport."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Land used to grow crops and rear animals is used for…",
+          "options": [
+            "industry",
+            "agriculture",
+            "settlement",
+            "recreation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Farming uses land."
+        },
+        {
+          "q": "The Land Use Act vests land in the…",
+          "options": [
+            "village head only",
+            "state governor",
+            "landlord",
+            "federal court"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Governors hold land in trust."
+        },
+        {
+          "q": "Renting land for a fixed fee is…",
+          "options": [
+            "freehold",
+            "communal",
+            "leasehold (tenancy)",
+            "inheritance"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Leasing gives temporary use."
+        },
+        {
+          "q": "Land acquired by buying it outright is…",
+          "options": [
+            "inheritance",
+            "gift only",
+            "lease",
+            "purchase (freehold)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Buying gives ownership."
+        },
+        {
+          "q": "Which is a factor affecting land availability for farming?",
+          "options": [
+            "weather forecasts",
+            "market songs",
+            "tractors",
+            "population growth"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "More people need more land."
+        },
+        {
+          "q": "A landless farmer can gain land by…",
+          "options": [
+            "stealing",
+            "burning bush",
+            "erosion",
+            "leasing or renting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Leasing gives access."
+        },
+        {
+          "q": "Land used for mining tin is used for…",
+          "options": [
+            "forestry",
+            "recreation",
+            "grazing",
+            "mining (industry)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mining is extractive use."
+        },
+        {
+          "q": "Land disputes are often caused by…",
+          "options": [
+            "unclear boundaries and titles",
+            "good records",
+            "C of O",
+            "surveys"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unclear titles cause conflict."
         }
       ]
     },
@@ -911,6 +2654,224 @@
           "answer": 0,
           "hint": "Turn soil.",
           "explain": "Ploughing."
+        },
+        {
+          "q": "A hoe is used for…",
+          "options": [
+            "cutting grass only",
+            "weeding and making ridges",
+            "milking",
+            "spraying"
+          ],
+          "answer": 1,
+          "hint": "Tool.",
+          "explain": "Hoe."
+        },
+        {
+          "q": "A cutlass is used for…",
+          "options": [
+            "digging wells",
+            "measuring rain",
+            "clearing bush",
+            "spraying"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Clearing."
+        },
+        {
+          "q": "A rake is used for…",
+          "options": [
+            "felling trees",
+            "milking",
+            "levelling soil and gathering debris",
+            "threshing"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Levelling."
+        },
+        {
+          "q": "A wheelbarrow is used for…",
+          "options": [
+            "ploughing",
+            "carrying materials on the farm",
+            "spraying",
+            "harvesting rice"
+          ],
+          "answer": 1,
+          "hint": "Tool.",
+          "explain": "Carrying."
+        },
+        {
+          "q": "A secateur is used for…",
+          "options": [
+            "digging",
+            "pruning",
+            "planting",
+            "weeding"
+          ],
+          "answer": 1,
+          "hint": "Tool.",
+          "explain": "Pruning."
+        },
+        {
+          "q": "A shovel is used for…",
+          "options": [
+            "cutting grass",
+            "pruning",
+            "moving soil and sand",
+            "milking"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Moving soil."
+        },
+        {
+          "q": "A watering can is used for…",
+          "options": [
+            "weeding",
+            "ploughing",
+            "watering seedlings",
+            "felling"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Watering."
+        },
+        {
+          "q": "A pick-axe is used for…",
+          "options": [
+            "pruning",
+            "watering",
+            "breaking hard ground",
+            "spraying"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Hard soil."
+        },
+        {
+          "q": "After use, tools should be…",
+          "options": [
+            "cleaned and stored",
+            "left in the rain",
+            "thrown away",
+            "buried"
+          ],
+          "answer": 0,
+          "hint": "Care.",
+          "explain": "Clean."
+        },
+        {
+          "q": "A knapsack sprayer is carried on the…",
+          "options": [
+            "head",
+            "tractor",
+            "wheelbarrow",
+            "back"
+          ],
+          "answer": 3,
+          "hint": "Tool.",
+          "explain": "Back."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A sickle is a…",
+          "options": [
+            "tractor-drawn implement",
+            "irrigation pump",
+            "sprayer",
+            "hand tool for cutting grass and grain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a curved blade."
+        },
+        {
+          "q": "Which tool is used to dig holes for fence posts?",
+          "options": [
+            "rake",
+            "sickle",
+            "watering can",
+            "post-hole digger"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It digs narrow holes."
+        },
+        {
+          "q": "A garden fork is used to…",
+          "options": [
+            "cut trees",
+            "loosen soil and turn compost",
+            "spray",
+            "milk"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Forks loosen soil."
+        },
+        {
+          "q": "Sharpening cutlasses regularly makes them…",
+          "options": [
+            "work efficiently",
+            "rust",
+            "break",
+            "heavy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sharp tools cut better."
+        },
+        {
+          "q": "A spade is mainly used for…",
+          "options": [
+            "spraying",
+            "harvesting rice",
+            "pruning",
+            "digging"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spades dig."
+        },
+        {
+          "q": "Ploughing is an example of…",
+          "options": [
+            "secondary tillage",
+            "primary tillage",
+            "harvesting",
+            "weeding only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is the first tillage."
+        },
+        {
+          "q": "A dibber is used for…",
+          "options": [
+            "cutting grass",
+            "making holes for planting seeds",
+            "watering",
+            "threshing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dibbers make planting holes."
+        },
+        {
+          "q": "Rusting of tools is prevented by…",
+          "options": [
+            "leaving them wet",
+            "painting the handle only",
+            "burying them",
+            "oiling and keeping them dry"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oil blocks moisture."
         }
       ]
     },
@@ -1009,6 +2970,224 @@
           "answer": 2,
           "hint": "Roots.",
           "explain": "Root development."
+        },
+        {
+          "q": "Nitrogen mainly promotes…",
+          "options": [
+            "root growth only",
+            "fruit colour",
+            "hard stems",
+            "leafy (vegetative) growth"
+          ],
+          "answer": 3,
+          "hint": "Nutrient.",
+          "explain": "Leaves."
+        },
+        {
+          "q": "Animal dung is a…",
+          "options": [
+            "organic manure",
+            "inorganic fertiliser",
+            "herbicide",
+            "pesticide"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Organic."
+        },
+        {
+          "q": "Applying fertiliser in a ring around a plant is…",
+          "options": [
+            "broadcasting",
+            "ring placement",
+            "foliar application",
+            "fertigation"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Ring."
+        },
+        {
+          "q": "Scattering fertiliser evenly over the field is…",
+          "options": [
+            "ring placement",
+            "side dressing",
+            "foliar spray",
+            "broadcasting"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Broadcast."
+        },
+        {
+          "q": "Micro nutrients are needed in…",
+          "options": [
+            "small amounts",
+            "large amounts",
+            "no amount",
+            "only in sand"
+          ],
+          "answer": 0,
+          "hint": "Nutrients.",
+          "explain": "Small."
+        },
+        {
+          "q": "Zinc and iron are…",
+          "options": [
+            "macro nutrients",
+            "micro nutrients",
+            "fertilisers only",
+            "pesticides"
+          ],
+          "answer": 1,
+          "hint": "Nutrients.",
+          "explain": "Micro."
+        },
+        {
+          "q": "Too much fertiliser can cause…",
+          "options": [
+            "better water",
+            "more fish",
+            "water pollution and plant scorching",
+            "cooler soil"
+          ],
+          "answer": 2,
+          "hint": "Risk.",
+          "explain": "Pollution."
+        },
+        {
+          "q": "Compost is made from…",
+          "options": [
+            "plastic",
+            "glass",
+            "decomposed organic waste",
+            "metal"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Organic waste."
+        },
+        {
+          "q": "Green manure is made by…",
+          "options": [
+            "burning plants",
+            "adding urea",
+            "ploughing in green plants",
+            "removing plants"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Green plants."
+        },
+        {
+          "q": "Single superphosphate mainly supplies…",
+          "options": [
+            "nitrogen",
+            "potassium",
+            "zinc",
+            "phosphorus"
+          ],
+          "answer": 3,
+          "hint": "Fertiliser.",
+          "explain": "P."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Potassium deficiency often shows as…",
+          "options": [
+            "purple stems only",
+            "scorched leaf edges",
+            "very green leaves",
+            "fast growth"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "K shortage burns edges."
+        },
+        {
+          "q": "NPK 15:15:15 contains…",
+          "options": [
+            "only nitrogen",
+            "only phosphorus",
+            "equal parts of N, P and K",
+            "no potassium"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ratio is equal."
+        },
+        {
+          "q": "Which is an inorganic fertiliser?",
+          "options": [
+            "muriate of potash",
+            "poultry droppings",
+            "compost",
+            "green manure"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "MOP is a chemical fertiliser."
+        },
+        {
+          "q": "Applying fertiliser beside growing crops is…",
+          "options": [
+            "broadcasting before planting",
+            "foliar spray",
+            "side dressing",
+            "fertigation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Side dressing feeds growing plants."
+        },
+        {
+          "q": "Calcium and magnesium are…",
+          "options": [
+            "micro nutrients",
+            "pesticides",
+            "macro (secondary) nutrients",
+            "herbicides"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Needed in fairly large amounts."
+        },
+        {
+          "q": "An advantage of organic manure is that it…",
+          "options": [
+            "acts very fast always",
+            "has very high nutrient content",
+            "is always sterile",
+            "improves soil structure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Organic matter builds structure."
+        },
+        {
+          "q": "Sulphate of ammonia mainly supplies…",
+          "options": [
+            "potassium",
+            "calcium",
+            "nitrogen",
+            "iron"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is a nitrogen fertiliser."
+        },
+        {
+          "q": "Fertiliser applied through irrigation water is…",
+          "options": [
+            "broadcasting",
+            "ring placement",
+            "mulching",
+            "fertigation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fertigation uses water."
         }
       ]
     },
@@ -1107,6 +3286,224 @@
           "answer": 1,
           "hint": "Bare soil.",
           "explain": "Overgrazing."
+        },
+        {
+          "q": "Removal of a thin even layer of topsoil by water is…",
+          "options": [
+            "gully erosion",
+            "rill erosion",
+            "sheet erosion",
+            "wind erosion"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Sheet."
+        },
+        {
+          "q": "Small channels formed by running water are…",
+          "options": [
+            "gullies",
+            "rills",
+            "terraces",
+            "windbreaks"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Rills."
+        },
+        {
+          "q": "Ploughing across the slope is…",
+          "options": [
+            "contour ploughing",
+            "up-and-down ploughing",
+            "burning",
+            "overgrazing"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Contour."
+        },
+        {
+          "q": "Cover crops protect soil by…",
+          "options": [
+            "exposing it",
+            "shielding it from rain impact",
+            "removing water",
+            "compacting it"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Cover."
+        },
+        {
+          "q": "Overgrazing causes erosion by…",
+          "options": [
+            "removing plant cover",
+            "adding grass",
+            "planting trees",
+            "mulching"
+          ],
+          "answer": 0,
+          "hint": "Cause.",
+          "explain": "Bare soil."
+        },
+        {
+          "q": "Wind erosion is common in…",
+          "options": [
+            "swamps",
+            "dry northern areas",
+            "rainforest",
+            "mangroves"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "North."
+        },
+        {
+          "q": "Strip cropping means…",
+          "options": [
+            "planting one crop only",
+            "burning strips",
+            "alternating strips of crops across a slope",
+            "ploughing downhill"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Strips."
+        },
+        {
+          "q": "Gabions and check dams help to…",
+          "options": [
+            "speed erosion",
+            "remove soil",
+            "slow water in gullies",
+            "dry crops"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Slow water."
+        },
+        {
+          "q": "Afforestation reduces erosion by…",
+          "options": [
+            "holding soil with roots",
+            "loosening soil",
+            "removing cover",
+            "increasing runoff"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Roots."
+        },
+        {
+          "q": "Splash erosion is caused by…",
+          "options": [
+            "raindrops hitting bare soil",
+            "wind only",
+            "tractors",
+            "animals"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Raindrops."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Removing topsoil reduces…",
+          "options": [
+            "runoff",
+            "erosion",
+            "soil fertility",
+            "flooding"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Topsoil holds nutrients."
+        },
+        {
+          "q": "Ploughing up and down a slope…",
+          "options": [
+            "prevents erosion",
+            "increases erosion",
+            "has no effect",
+            "adds nutrients"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water runs down furrows."
+        },
+        {
+          "q": "Grass strips across a slope help to…",
+          "options": [
+            "remove soil",
+            "increase runoff",
+            "dry crops",
+            "trap soil"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Strips slow water."
+        },
+        {
+          "q": "Leaving crop residues on the field after harvest helps to…",
+          "options": [
+            "increase runoff",
+            "protect the soil from erosion",
+            "expose topsoil",
+            "cause gullies"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Residues cover the soil."
+        },
+        {
+          "q": "Which reduces wind erosion?",
+          "options": [
+            "bush burning",
+            "overgrazing",
+            "removing trees",
+            "keeping soil covered"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cover holds soil."
+        },
+        {
+          "q": "Deforestation increases erosion because…",
+          "options": [
+            "trees add soil",
+            "rain stops",
+            "roots no longer hold the soil",
+            "wind slows"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bare soil erodes."
+        },
+        {
+          "q": "A good way to control gully erosion is to…",
+          "options": [
+            "dig deeper gullies",
+            "plant vegetation and build check dams",
+            "burn the bush",
+            "remove grass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Slow water and cover soil."
+        },
+        {
+          "q": "Mixing organic matter into soil reduces erosion by…",
+          "options": [
+            "loosening it into dust",
+            "removing water",
+            "making it bare",
+            "improving soil structure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Better aggregates resist erosion."
         }
       ]
     },
@@ -1205,6 +3602,224 @@
           "answer": 3,
           "hint": "Year-round.",
           "explain": "Dry-season farming."
+        },
+        {
+          "q": "Flooding the whole field with water is…",
+          "options": [
+            "flood (basin) irrigation",
+            "drip irrigation",
+            "sprinkler irrigation",
+            "drainage"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Flood."
+        },
+        {
+          "q": "Spraying water over crops like rain is…",
+          "options": [
+            "sprinkler irrigation",
+            "drip irrigation",
+            "furrow irrigation",
+            "drainage"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Sprinkler."
+        },
+        {
+          "q": "Water flowing in channels between ridges is…",
+          "options": [
+            "sprinkler",
+            "drip",
+            "furrow irrigation",
+            "basin"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Furrow."
+        },
+        {
+          "q": "Drip irrigation saves…",
+          "options": [
+            "water",
+            "labour only",
+            "seeds",
+            "fertiliser only"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Water."
+        },
+        {
+          "q": "Waterlogging reduces…",
+          "options": [
+            "soil water",
+            "rainfall",
+            "temperature",
+            "soil air"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Air."
+        },
+        {
+          "q": "Open ditches that remove excess water are…",
+          "options": [
+            "sprinklers",
+            "terraces",
+            "surface drains",
+            "windbreaks"
+          ],
+          "answer": 2,
+          "hint": "Drainage.",
+          "explain": "Ditches."
+        },
+        {
+          "q": "Pipes buried to remove excess water are…",
+          "options": [
+            "sprinklers",
+            "furrows",
+            "check dams",
+            "subsurface (tile) drains"
+          ],
+          "answer": 3,
+          "hint": "Drainage.",
+          "explain": "Tile."
+        },
+        {
+          "q": "The Bakolori Dam irrigation project is in…",
+          "options": [
+            "Lagos State",
+            "Enugu State",
+            "Rivers State",
+            "Zamfara State"
+          ],
+          "answer": 3,
+          "hint": "Scheme.",
+          "explain": "Zamfara."
+        },
+        {
+          "q": "A disadvantage of flood irrigation is…",
+          "options": [
+            "water wastage",
+            "very low cost",
+            "no labour",
+            "high efficiency"
+          ],
+          "answer": 0,
+          "hint": "Problem.",
+          "explain": "Waste."
+        },
+        {
+          "q": "Fadama farming uses…",
+          "options": [
+            "mountain tops",
+            "deserts",
+            "low-lying floodplains",
+            "rooftops"
+          ],
+          "answer": 2,
+          "hint": "Practice.",
+          "explain": "Floodplains."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which irrigation method is the most water-efficient?",
+          "options": [
+            "flood",
+            "drip",
+            "furrow",
+            "basin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water goes straight to roots."
+        },
+        {
+          "q": "Irrigation is most needed in…",
+          "options": [
+            "the dry season and dry areas",
+            "swamps",
+            "the wettest months",
+            "mangroves"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plants need water when rain fails."
+        },
+        {
+          "q": "Poor drainage leads to…",
+          "options": [
+            "waterlogging",
+            "drought",
+            "erosion only",
+            "wind damage"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water collects in the soil."
+        },
+        {
+          "q": "The Kano River Irrigation Project is in…",
+          "options": [
+            "Kano State",
+            "Oyo State",
+            "Delta State",
+            "Ondo State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It serves Kano farmers."
+        },
+        {
+          "q": "Excess salts on soil from poor irrigation cause…",
+          "options": [
+            "better yields",
+            "more air",
+            "fewer pests",
+            "salinity damage to crops"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Salts harm roots."
+        },
+        {
+          "q": "Sprinkler irrigation is suitable for…",
+          "options": [
+            "only flat basins",
+            "only rice paddies",
+            "only swamps",
+            "uneven land"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sprinklers work on slopes."
+        },
+        {
+          "q": "Drainage improves crop growth by…",
+          "options": [
+            "removing nutrients",
+            "adding salts",
+            "allowing air into the soil",
+            "flooding roots"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Roots need oxygen."
+        },
+        {
+          "q": "Rice in lowland fields uses…",
+          "options": [
+            "controlled flooding",
+            "drip only",
+            "no water",
+            "desert irrigation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Paddy rice is flooded."
         }
       ]
     },
@@ -1303,6 +3918,224 @@
           "answer": 1,
           "hint": "Spacing.",
           "explain": "Thinning."
+        },
+        {
+          "q": "Propagation by seeds is…",
+          "options": [
+            "vegetative propagation",
+            "sexual propagation",
+            "grafting",
+            "budding"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Sexual."
+        },
+        {
+          "q": "Yam is propagated by…",
+          "options": [
+            "seeds only",
+            "grafting",
+            "leaves",
+            "setts (tuber pieces)"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Setts."
+        },
+        {
+          "q": "Sugarcane is propagated by…",
+          "options": [
+            "seeds",
+            "stem cuttings",
+            "bulbs",
+            "grafting"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Cuttings."
+        },
+        {
+          "q": "Inserting a bud into a rootstock is…",
+          "options": [
+            "grafting",
+            "layering",
+            "budding",
+            "cutting"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Budding."
+        },
+        {
+          "q": "Bending a branch into soil to root while still on the parent is…",
+          "options": [
+            "layering",
+            "budding",
+            "grafting",
+            "seeding"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Layering."
+        },
+        {
+          "q": "Seed dormancy means…",
+          "options": [
+            "a seed does not germinate even in good conditions",
+            "it is dead",
+            "it is planted",
+            "it is roasted"
+          ],
+          "answer": 0,
+          "hint": "Term.",
+          "explain": "Rest."
+        },
+        {
+          "q": "Seed rate is the…",
+          "options": [
+            "price of seed",
+            "seed colour",
+            "seed size",
+            "amount of seed sown per hectare"
+          ],
+          "answer": 3,
+          "hint": "Term.",
+          "explain": "Quantity."
+        },
+        {
+          "q": "An advantage of vegetative propagation is that offspring are…",
+          "options": [
+            "true to type",
+            "always weaker",
+            "always different",
+            "seedless"
+          ],
+          "answer": 0,
+          "hint": "Advantage.",
+          "explain": "Identical."
+        },
+        {
+          "q": "Sowing seeds in rows is…",
+          "options": [
+            "broadcasting",
+            "drilling",
+            "grafting",
+            "layering"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Drilling."
+        },
+        {
+          "q": "Pineapple is propagated by…",
+          "options": [
+            "seeds only",
+            "grafting",
+            "suckers and crowns",
+            "tubers"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Suckers."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Planting seeds directly where they will grow is…",
+          "options": [
+            "transplanting",
+            "budding",
+            "layering",
+            "direct seeding"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "No nursery is used."
+        },
+        {
+          "q": "Citrus trees are often improved by…",
+          "options": [
+            "seeds only",
+            "tubers",
+            "suckers only",
+            "budding"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Budding gives good fruit varieties."
+        },
+        {
+          "q": "Scattering seeds by hand over the field is…",
+          "options": [
+            "drilling",
+            "dibbling",
+            "transplanting",
+            "broadcasting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Seeds are thrown evenly."
+        },
+        {
+          "q": "Moving seedlings from a nursery to the field is…",
+          "options": [
+            "thinning",
+            "hardening",
+            "pruning",
+            "transplanting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Transplanting moves seedlings."
+        },
+        {
+          "q": "Sweet potato is propagated by…",
+          "options": [
+            "seeds only",
+            "vine cuttings",
+            "grafting",
+            "bulbs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Vines root easily."
+        },
+        {
+          "q": "A disadvantage of sexual propagation is that offspring…",
+          "options": [
+            "are always identical",
+            "never grow",
+            "may differ from the parent",
+            "have no roots"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Seeds vary genetically."
+        },
+        {
+          "q": "Testing seeds for germination before planting is…",
+          "options": [
+            "hardening",
+            "thinning",
+            "viability testing",
+            "grafting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It checks seed quality."
+        },
+        {
+          "q": "Planting at the start of the rains helps crops to…",
+          "options": [
+            "dry out",
+            "get enough water to establish",
+            "be eaten",
+            "rot immediately"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Timing matters."
         }
       ]
     },
@@ -1401,6 +4234,224 @@
           "answer": 3,
           "hint": "Energy.",
           "explain": "Carbohydrate."
+        },
+        {
+          "q": "Rice is mainly a source of…",
+          "options": [
+            "protein only",
+            "fat only",
+            "carbohydrate",
+            "vitamins only"
+          ],
+          "answer": 2,
+          "hint": "Nutrition.",
+          "explain": "Starch."
+        },
+        {
+          "q": "Upland rice is grown on…",
+          "options": [
+            "swamps only",
+            "deserts",
+            "well-drained land with good rainfall",
+            "rocks"
+          ],
+          "answer": 2,
+          "hint": "Variety.",
+          "explain": "Upland."
+        },
+        {
+          "q": "Groundnut pods develop…",
+          "options": [
+            "underground",
+            "on top of stems",
+            "in flowers only",
+            "on leaves"
+          ],
+          "answer": 0,
+          "hint": "Biology.",
+          "explain": "Underground."
+        },
+        {
+          "q": "Millet is grown mainly in…",
+          "options": [
+            "coastal swamps",
+            "northern Nigeria",
+            "rainforest",
+            "Lagos"
+          ],
+          "answer": 1,
+          "hint": "Region.",
+          "explain": "North."
+        },
+        {
+          "q": "Cowpea is a good source of…",
+          "options": [
+            "fat only",
+            "fibre only",
+            "sugar only",
+            "protein"
+          ],
+          "answer": 3,
+          "hint": "Nutrition.",
+          "explain": "Protein."
+        },
+        {
+          "q": "Maize streak is a…",
+          "options": [
+            "fungal disease",
+            "viral disease",
+            "insect",
+            "weed"
+          ],
+          "answer": 1,
+          "hint": "Disease.",
+          "explain": "Virus."
+        },
+        {
+          "q": "Soybean is a…",
+          "options": [
+            "cereal",
+            "tuber",
+            "legume",
+            "fibre crop"
+          ],
+          "answer": 2,
+          "hint": "Class.",
+          "explain": "Legume."
+        },
+        {
+          "q": "Stem borers attack…",
+          "options": [
+            "yam",
+            "maize and sorghum",
+            "cassava",
+            "cocoa"
+          ],
+          "answer": 1,
+          "hint": "Pest.",
+          "explain": "Cereals."
+        },
+        {
+          "q": "Legumes improve soil by…",
+          "options": [
+            "removing nitrogen",
+            "adding salt",
+            "compacting",
+            "adding nitrogen"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "N fixation."
+        },
+        {
+          "q": "Maize is harvested when the husks…",
+          "options": [
+            "are green and wet",
+            "have flowers",
+            "are small",
+            "turn dry and brown"
+          ],
+          "answer": 3,
+          "hint": "Harvest.",
+          "explain": "Dry husks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Sorghum is also known as…",
+          "options": [
+            "maize",
+            "guinea corn",
+            "millet",
+            "rice"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Guinea corn."
+        },
+        {
+          "q": "The cereal grown in swamps and floodplains is…",
+          "options": [
+            "rice",
+            "millet",
+            "sorghum",
+            "wheat"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Lowland rice needs water."
+        },
+        {
+          "q": "Which crop is a legume?",
+          "options": [
+            "maize",
+            "rice",
+            "soybean",
+            "millet"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Soybean fixes nitrogen."
+        },
+        {
+          "q": "Groundnut is processed to produce…",
+          "options": [
+            "garri",
+            "groundnut oil and cake",
+            "latex",
+            "cocoa butter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Groundnuts give oil."
+        },
+        {
+          "q": "Cowpea pods are damaged by…",
+          "options": [
+            "pod borers",
+            "weevils only in yam",
+            "tsetse flies",
+            "ticks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pod borers attack cowpea."
+        },
+        {
+          "q": "Wheat is grown in Nigeria mainly in…",
+          "options": [
+            "the coastal swamps",
+            "the north during the cool dry season",
+            "the rainforest",
+            "the Niger Delta"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wheat needs cool conditions."
+        },
+        {
+          "q": "Grains should be dried before storage to…",
+          "options": [
+            "prevent mould and pests",
+            "make them heavy",
+            "cause germination",
+            "change colour"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Moisture causes spoilage."
+        },
+        {
+          "q": "Intercropping maize with cowpea benefits maize because cowpea…",
+          "options": [
+            "fixes nitrogen",
+            "removes nitrogen",
+            "shades maize",
+            "attracts weevils"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Legumes enrich soil."
         }
       ]
     },
@@ -1499,6 +4550,224 @@
           "answer": 1,
           "hint": "Cutting bark.",
           "explain": "Tapping."
+        },
+        {
+          "q": "Yam is planted on…",
+          "options": [
+            "flat swamps",
+            "trees",
+            "rocks",
+            "mounds or ridges"
+          ],
+          "answer": 3,
+          "hint": "Practice.",
+          "explain": "Mounds."
+        },
+        {
+          "q": "Cassava contains…",
+          "options": [
+            "no starch",
+            "cyanide that is removed by processing",
+            "only protein",
+            "fat only"
+          ],
+          "answer": 1,
+          "hint": "Processing.",
+          "explain": "HCN."
+        },
+        {
+          "q": "Cocoa beans are fermented to…",
+          "options": [
+            "make them grow",
+            "add weight",
+            "kill trees",
+            "develop flavour"
+          ],
+          "answer": 3,
+          "hint": "Processing.",
+          "explain": "Flavour."
+        },
+        {
+          "q": "Rubber latex is collected by…",
+          "options": [
+            "budding",
+            "pruning",
+            "grafting",
+            "tapping"
+          ],
+          "answer": 3,
+          "hint": "Practice.",
+          "explain": "Tapping."
+        },
+        {
+          "q": "Oil palm fruit yields…",
+          "options": [
+            "latex",
+            "cocoa butter",
+            "sugar",
+            "palm oil and palm kernel oil"
+          ],
+          "answer": 3,
+          "hint": "Products.",
+          "explain": "Oils."
+        },
+        {
+          "q": "Staking yam helps the vines…",
+          "options": [
+            "rot",
+            "fall",
+            "reach sunlight",
+            "dry"
+          ],
+          "answer": 2,
+          "hint": "Practice.",
+          "explain": "Support."
+        },
+        {
+          "q": "Cassava mosaic is spread by…",
+          "options": [
+            "tsetse flies",
+            "ticks",
+            "whiteflies",
+            "birds"
+          ],
+          "answer": 2,
+          "hint": "Vector.",
+          "explain": "Whitefly."
+        },
+        {
+          "q": "Cocoa grows best under…",
+          "options": [
+            "full desert sun",
+            "snow",
+            "swamp water",
+            "shade in humid areas"
+          ],
+          "answer": 3,
+          "hint": "Climate.",
+          "explain": "Shade."
+        },
+        {
+          "q": "Fufu and lafun are made from…",
+          "options": [
+            "maize",
+            "cassava",
+            "rice",
+            "cowpea"
+          ],
+          "answer": 1,
+          "hint": "Product.",
+          "explain": "Cassava."
+        },
+        {
+          "q": "Kola nut is grown mainly in the…",
+          "options": [
+            "far North",
+            "Sahel",
+            "South-West",
+            "Lake Chad basin"
+          ],
+          "answer": 2,
+          "hint": "Region.",
+          "explain": "South-West."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Yam tubers are stored in a…",
+          "options": [
+            "silo for grain",
+            "fish pond",
+            "battery cage",
+            "yam barn"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Barns keep yams airy."
+        },
+        {
+          "q": "Cocoa pods are harvested with a…",
+          "options": [
+            "cutlass or cocoa hook",
+            "plough",
+            "combine harvester",
+            "sickle only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pods are cut from trees."
+        },
+        {
+          "q": "Rubber is grown mainly in…",
+          "options": [
+            "Kano and Sokoto",
+            "Borno",
+            "Kebbi",
+            "Edo and Delta States"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rubber needs humid lowlands."
+        },
+        {
+          "q": "The oil palm hybrid tenera comes from crossing dura and…",
+          "options": [
+            "pisifera",
+            "tenera",
+            "cocoa",
+            "rubber"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dura × pisifera = tenera."
+        },
+        {
+          "q": "Cassava is harvested by…",
+          "options": [
+            "cutting fruit",
+            "uprooting the stems",
+            "tapping latex",
+            "shaking trees"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Roots are pulled up."
+        },
+        {
+          "q": "Cocoa is processed into…",
+          "options": [
+            "chocolate and cocoa butter",
+            "garri",
+            "latex",
+            "palm wine"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cocoa makes chocolate."
+        },
+        {
+          "q": "A pest that bores into stored yam is the…",
+          "options": [
+            "stem borer",
+            "tsetse fly",
+            "yam beetle",
+            "tick"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Yam beetles damage tubers."
+        },
+        {
+          "q": "Coffee is a…",
+          "options": [
+            "cereal",
+            "root crop",
+            "beverage tree crop",
+            "fibre crop"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Coffee is a beverage."
         }
       ]
     },
@@ -1597,6 +4866,224 @@
           "answer": 3,
           "hint": "Practice.",
           "explain": "Cultural."
+        },
+        {
+          "q": "Locusts are…",
+          "options": [
+            "fungi",
+            "weeds",
+            "insect pests that eat leaves",
+            "viruses"
+          ],
+          "answer": 2,
+          "hint": "Pest.",
+          "explain": "Insects."
+        },
+        {
+          "q": "Fungal diseases are often controlled with…",
+          "options": [
+            "herbicides",
+            "insecticides only",
+            "fungicides",
+            "fertilisers"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Fungicide."
+        },
+        {
+          "q": "Rodents such as rats attack…",
+          "options": [
+            "only live animals",
+            "only soil",
+            "water",
+            "stored produce"
+          ],
+          "answer": 3,
+          "hint": "Pest.",
+          "explain": "Stores."
+        },
+        {
+          "q": "Crop rotation controls pests by…",
+          "options": [
+            "feeding them",
+            "spreading them",
+            "hiding them",
+            "breaking their life cycle"
+          ],
+          "answer": 3,
+          "hint": "Cultural.",
+          "explain": "Life cycle."
+        },
+        {
+          "q": "Biting and chewing insects damage…",
+          "options": [
+            "leaves and stems",
+            "only roots",
+            "nothing",
+            "only soil"
+          ],
+          "answer": 0,
+          "hint": "Damage.",
+          "explain": "Leaves."
+        },
+        {
+          "q": "Rust disease is caused by a…",
+          "options": [
+            "fungus",
+            "virus",
+            "bacterium",
+            "nematode"
+          ],
+          "answer": 0,
+          "hint": "Cause.",
+          "explain": "Fungus."
+        },
+        {
+          "q": "Nematodes attack plant…",
+          "options": [
+            "fruits only",
+            "flowers only",
+            "roots",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "Pest.",
+          "explain": "Roots."
+        },
+        {
+          "q": "Burning infected crop debris is a…",
+          "options": [
+            "biological control",
+            "chemical control",
+            "genetic control",
+            "cultural (sanitation) control"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Cultural."
+        },
+        {
+          "q": "Insecticides kill…",
+          "options": [
+            "weeds",
+            "fungi",
+            "insects",
+            "bacteria only"
+          ],
+          "answer": 2,
+          "hint": "Control.",
+          "explain": "Insects."
+        },
+        {
+          "q": "Bacterial blight is caused by…",
+          "options": [
+            "fungi",
+            "viruses",
+            "bacteria",
+            "insects"
+          ],
+          "answer": 2,
+          "hint": "Cause.",
+          "explain": "Bacteria."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which pest sucks plant sap?",
+          "options": [
+            "grasshopper",
+            "locust",
+            "beetle larva",
+            "aphid"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Aphids are sap-suckers."
+        },
+        {
+          "q": "Black pod disease of cocoa is caused by a…",
+          "options": [
+            "virus",
+            "insect",
+            "bacterium",
+            "fungus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phytophthora is a fungus-like organism."
+        },
+        {
+          "q": "Spraying chemicals to kill pests is a ___ method.",
+          "options": [
+            "biological",
+            "cultural",
+            "chemical",
+            "physical"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pesticides are chemical."
+        },
+        {
+          "q": "Picking pests off by hand is a ___ method.",
+          "options": [
+            "physical (mechanical)",
+            "chemical",
+            "biological",
+            "genetic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hand-picking is physical."
+        },
+        {
+          "q": "Maize weevils damage…",
+          "options": [
+            "standing yam",
+            "cocoa pods",
+            "cassava leaves",
+            "stored grain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They bore into stored maize."
+        },
+        {
+          "q": "Viral diseases are often spread by…",
+          "options": [
+            "rainfall only",
+            "insect vectors",
+            "tractors only",
+            "fertiliser"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Insects carry viruses."
+        },
+        {
+          "q": "A danger of overusing pesticides is…",
+          "options": [
+            "pests becoming resistant",
+            "more yield forever",
+            "cleaner water",
+            "more bees"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Resistance develops."
+        },
+        {
+          "q": "Which is a biological control?",
+          "options": [
+            "spraying insecticide",
+            "releasing natural enemies of pests",
+            "burning fields",
+            "hand-picking"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Predators control pests."
         }
       ]
     },
@@ -1695,6 +5182,224 @@
           "answer": 2,
           "hint": "Before.",
           "explain": "Pre-emergence."
+        },
+        {
+          "q": "A weed is a plant…",
+          "options": [
+            "growing where it is not wanted",
+            "that is always poisonous",
+            "that is a crop",
+            "that cannot grow"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Unwanted."
+        },
+        {
+          "q": "Hand weeding with a hoe is ___ control.",
+          "options": [
+            "chemical",
+            "mechanical (physical)",
+            "biological",
+            "genetic"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Mechanical."
+        },
+        {
+          "q": "Weeds reduce crop yield by…",
+          "options": [
+            "adding nutrients",
+            "competing for nutrients, water and light",
+            "shading weeds",
+            "fixing nitrogen"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Competition."
+        },
+        {
+          "q": "Weeds can harbour…",
+          "options": [
+            "only bees",
+            "only fertiliser",
+            "nothing",
+            "pests and diseases"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Hosts."
+        },
+        {
+          "q": "Spear grass (Imperata) spreads by…",
+          "options": [
+            "seeds only",
+            "grafting",
+            "budding",
+            "rhizomes"
+          ],
+          "answer": 3,
+          "hint": "Weed.",
+          "explain": "Rhizomes."
+        },
+        {
+          "q": "Mulching controls weeds by…",
+          "options": [
+            "adding weeds",
+            "watering weeds",
+            "feeding weeds",
+            "blocking light"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Smothering."
+        },
+        {
+          "q": "A selective herbicide kills…",
+          "options": [
+            "all plants",
+            "only crops",
+            "insects",
+            "certain weeds but not the crop"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Selective."
+        },
+        {
+          "q": "A non-selective herbicide kills…",
+          "options": [
+            "only grasses",
+            "all green plants it touches",
+            "only crops",
+            "only insects"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Non-selective."
+        },
+        {
+          "q": "Herbicides applied after weeds emerge are…",
+          "options": [
+            "post-emergence",
+            "pre-emergence",
+            "pre-planting only",
+            "fungicides"
+          ],
+          "answer": 0,
+          "hint": "Timing.",
+          "explain": "Post."
+        },
+        {
+          "q": "Using goats to graze weeds is a ___ method.",
+          "options": [
+            "chemical",
+            "biological",
+            "mechanical",
+            "genetic"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Biological."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Striga is a parasitic weed of…",
+          "options": [
+            "yam",
+            "cocoa",
+            "rubber",
+            "sorghum and maize"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Striga attacks cereals."
+        },
+        {
+          "q": "Which is a cultural method of weed control?",
+          "options": [
+            "spraying herbicide",
+            "crop rotation and close spacing",
+            "releasing insects",
+            "hand-pulling"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Good husbandry suppresses weeds."
+        },
+        {
+          "q": "Water hyacinth blocks…",
+          "options": [
+            "maize fields",
+            "rivers and canals",
+            "yam barns",
+            "poultry houses"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It clogs waterways."
+        },
+        {
+          "q": "A weed that is very hard to control because of underground stems is…",
+          "options": [
+            "maize",
+            "cowpea",
+            "rice",
+            "spear grass"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Imperata spreads by rhizomes."
+        },
+        {
+          "q": "Glyphosate is a…",
+          "options": [
+            "fungicide",
+            "insecticide",
+            "fertiliser",
+            "non-selective herbicide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It kills most plants."
+        },
+        {
+          "q": "A beneficial use of some weeds is…",
+          "options": [
+            "animal feed and medicine",
+            "blocking rivers",
+            "hosting pests",
+            "reducing yield"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Some weeds have uses."
+        },
+        {
+          "q": "Pre-emergence herbicides are applied…",
+          "options": [
+            "before weeds come up",
+            "after harvest",
+            "on mature weeds only",
+            "in stores"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They stop germination."
+        },
+        {
+          "q": "Burning weeds can damage…",
+          "options": [
+            "weeds only",
+            "nothing",
+            "the rain",
+            "soil organic matter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fire harms the soil."
         }
       ]
     },
@@ -1793,6 +5498,224 @@
           "answer": 2,
           "hint": "Legume.",
           "explain": "Fixes nitrogen."
+        },
+        {
+          "q": "Planting trees on land that had no forest is…",
+          "options": [
+            "deforestation",
+            "afforestation",
+            "reforestation",
+            "logging"
+          ],
+          "answer": 1,
+          "hint": "Term.",
+          "explain": "New forest."
+        },
+        {
+          "q": "Cutting down forests without replacing them is…",
+          "options": [
+            "afforestation",
+            "agroforestry",
+            "deforestation",
+            "taungya"
+          ],
+          "answer": 2,
+          "hint": "Term.",
+          "explain": "Loss."
+        },
+        {
+          "q": "The taungya system combines…",
+          "options": [
+            "food crops with young forest trees",
+            "fish with rice",
+            "bees with cattle",
+            "only trees"
+          ],
+          "answer": 0,
+          "hint": "System.",
+          "explain": "Taungya."
+        },
+        {
+          "q": "Timber from forests is used for…",
+          "options": [
+            "eating",
+            "fuel only",
+            "building and furniture",
+            "medicine only"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Timber."
+        },
+        {
+          "q": "Forest reserves are protected by the…",
+          "options": [
+            "farmers only",
+            "hunters",
+            "government",
+            "loggers"
+          ],
+          "answer": 2,
+          "hint": "Management.",
+          "explain": "Government."
+        },
+        {
+          "q": "Forests regulate climate by…",
+          "options": [
+            "releasing smoke",
+            "absorbing carbon dioxide",
+            "causing floods",
+            "drying rivers"
+          ],
+          "answer": 1,
+          "hint": "Benefit.",
+          "explain": "Carbon."
+        },
+        {
+          "q": "Gum arabic is obtained from…",
+          "options": [
+            "acacia trees",
+            "cocoa trees",
+            "rubber trees",
+            "oil palm"
+          ],
+          "answer": 0,
+          "hint": "Product.",
+          "explain": "Acacia."
+        },
+        {
+          "q": "Selective logging means…",
+          "options": [
+            "cutting all trees",
+            "cutting only mature trees",
+            "burning forests",
+            "planting only"
+          ],
+          "answer": 1,
+          "hint": "Practice.",
+          "explain": "Selective."
+        },
+        {
+          "q": "Teak and gmelina are…",
+          "options": [
+            "food crops",
+            "weeds",
+            "grasses",
+            "timber trees planted in plantations"
+          ],
+          "answer": 3,
+          "hint": "Trees.",
+          "explain": "Timber species."
+        },
+        {
+          "q": "Illegal logging leads to…",
+          "options": [
+            "more forests",
+            "better wildlife",
+            "cooler air",
+            "forest loss"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Loss."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Forestry Research Institute of Nigeria (FRIN) is in…",
+          "options": [
+            "Kano",
+            "Port Harcourt",
+            "Ibadan",
+            "Maiduguri"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "FRIN is based in Ibadan."
+        },
+        {
+          "q": "Agro-forestry combines…",
+          "options": [
+            "only trees",
+            "trees with crops or livestock",
+            "only crops",
+            "only fish"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Trees and farming together."
+        },
+        {
+          "q": "Bush meat hunting without control threatens…",
+          "options": [
+            "wildlife populations",
+            "timber prices",
+            "rainfall",
+            "soil pH"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Overhunting reduces wildlife."
+        },
+        {
+          "q": "Forests help prevent erosion because…",
+          "options": [
+            "trees remove soil",
+            "forests cause runoff",
+            "tree roots hold the soil",
+            "leaves dry soil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Roots bind soil."
+        },
+        {
+          "q": "Shelterbelts are rows of trees that protect against…",
+          "options": [
+            "rainfall",
+            "sunlight",
+            "insects only",
+            "strong winds"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They reduce wind speed."
+        },
+        {
+          "q": "Which is a forest product used as fuel?",
+          "options": [
+            "firewood",
+            "latex",
+            "cocoa",
+            "honey"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wood is burned for fuel."
+        },
+        {
+          "q": "Alley cropping uses leguminous trees because they…",
+          "options": [
+            "remove nutrients",
+            "shade crops completely",
+            "kill crops",
+            "add nitrogen and give mulch"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They enrich soil."
+        },
+        {
+          "q": "Forests provide habitat for…",
+          "options": [
+            "cars",
+            "wildlife",
+            "factories",
+            "markets"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Animals live in forests."
         }
       ]
     },
@@ -1891,6 +5814,224 @@
           "answer": 2,
           "hint": "Single stomach.",
           "explain": "Non-ruminant."
+        },
+        {
+          "q": "Ndama is a breed of…",
+          "options": [
+            "goat",
+            "cattle",
+            "sheep",
+            "pig"
+          ],
+          "answer": 1,
+          "hint": "Breed.",
+          "explain": "Cattle."
+        },
+        {
+          "q": "West African Dwarf is a breed of…",
+          "options": [
+            "cattle only",
+            "pig",
+            "goat (and sheep)",
+            "chicken"
+          ],
+          "answer": 2,
+          "hint": "Breed.",
+          "explain": "Goat."
+        },
+        {
+          "q": "Large White is a breed of…",
+          "options": [
+            "cattle",
+            "goat",
+            "sheep",
+            "pig"
+          ],
+          "answer": 3,
+          "hint": "Breed.",
+          "explain": "Pig."
+        },
+        {
+          "q": "Uda and Yankasa are breeds of…",
+          "options": [
+            "cattle",
+            "goat",
+            "sheep",
+            "pig"
+          ],
+          "answer": 2,
+          "hint": "Breed.",
+          "explain": "Sheep."
+        },
+        {
+          "q": "A rabbit is a…",
+          "options": [
+            "pseudo-ruminant (monogastric herbivore)",
+            "true ruminant",
+            "poultry",
+            "fish"
+          ],
+          "answer": 0,
+          "hint": "Class.",
+          "explain": "Rabbit."
+        },
+        {
+          "q": "Muturu is a…",
+          "options": [
+            "sheep",
+            "small trypanotolerant cattle breed",
+            "pig",
+            "goat"
+          ],
+          "answer": 1,
+          "hint": "Breed.",
+          "explain": "Cattle."
+        },
+        {
+          "q": "Animals kept for draught power pull…",
+          "options": [
+            "eggs",
+            "milk",
+            "ploughs and carts",
+            "wool"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Draught."
+        },
+        {
+          "q": "Turkeys and ducks are…",
+          "options": [
+            "poultry",
+            "ruminants",
+            "rodents",
+            "fish"
+          ],
+          "answer": 0,
+          "hint": "Class.",
+          "explain": "Poultry."
+        },
+        {
+          "q": "Exotic breeds are…",
+          "options": [
+            "local breeds",
+            "wild animals",
+            "imported from other countries",
+            "crossbreeds only"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Imported."
+        },
+        {
+          "q": "Local breeds are usually…",
+          "options": [
+            "very high yielding always",
+            "well adapted to local conditions",
+            "disease-prone always",
+            "imported"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Adapted."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Ndama cattle are valued for being…",
+          "options": [
+            "resistant to trypanosomiasis",
+            "very tall",
+            "woolly",
+            "egg-laying"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They tolerate trypanosomes."
+        },
+        {
+          "q": "Sokoto Gudali is a breed of…",
+          "options": [
+            "goat",
+            "cattle",
+            "pig",
+            "sheep"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gudali is zebu cattle."
+        },
+        {
+          "q": "Rhode Island Red is a breed of…",
+          "options": [
+            "goat",
+            "cattle",
+            "chicken",
+            "pig"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is poultry."
+        },
+        {
+          "q": "Which is a ruminant?",
+          "options": [
+            "pig",
+            "chicken",
+            "sheep",
+            "rabbit"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sheep chew the cud."
+        },
+        {
+          "q": "Landrace is a breed of…",
+          "options": [
+            "cattle",
+            "pig",
+            "sheep",
+            "goat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Landrace pigs are long-bodied."
+        },
+        {
+          "q": "Animals reared for milk are…",
+          "options": [
+            "draught animals",
+            "dairy animals",
+            "layers",
+            "broilers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dairy = milk."
+        },
+        {
+          "q": "Friesian cattle are known for…",
+          "options": [
+            "trypanotolerance",
+            "high milk yield",
+            "small size",
+            "wool"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Friesians are dairy cattle."
+        },
+        {
+          "q": "A crossbreed is produced by mating…",
+          "options": [
+            "the same breed",
+            "two different breeds",
+            "two males",
+            "two females"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Crossing combines breeds."
         }
       ]
     },
@@ -1989,6 +6130,224 @@
           "answer": 2,
           "hint": "Rotate.",
           "explain": "Rotational grazing."
+        },
+        {
+          "q": "Concentrates are feeds that are…",
+          "options": [
+            "high in nutrients and low in fibre",
+            "high in fibre",
+            "only water",
+            "only grass"
+          ],
+          "answer": 0,
+          "hint": "Feed type.",
+          "explain": "Concentrates."
+        },
+        {
+          "q": "Grass and hay are…",
+          "options": [
+            "roughages",
+            "concentrates",
+            "supplements",
+            "vaccines"
+          ],
+          "answer": 0,
+          "hint": "Feed type.",
+          "explain": "Roughage."
+        },
+        {
+          "q": "Carbohydrates in feed provide…",
+          "options": [
+            "energy",
+            "bones",
+            "eggs shells only",
+            "vitamins"
+          ],
+          "answer": 0,
+          "hint": "Nutrient.",
+          "explain": "Energy."
+        },
+        {
+          "q": "Maize is used in feed mainly as a source of…",
+          "options": [
+            "protein only",
+            "minerals",
+            "energy",
+            "vitamins"
+          ],
+          "answer": 2,
+          "hint": "Feedstuff.",
+          "explain": "Energy."
+        },
+        {
+          "q": "Layers need extra calcium for…",
+          "options": [
+            "strong eggshells",
+            "feathers",
+            "beak colour",
+            "weight loss"
+          ],
+          "answer": 0,
+          "hint": "Mineral.",
+          "explain": "Shells."
+        },
+        {
+          "q": "Dried grass stored for feeding is…",
+          "options": [
+            "silage",
+            "hay",
+            "concentrate",
+            "salt lick"
+          ],
+          "answer": 1,
+          "hint": "Feed.",
+          "explain": "Hay."
+        },
+        {
+          "q": "A salt lick provides…",
+          "options": [
+            "protein",
+            "fat",
+            "minerals",
+            "fibre"
+          ],
+          "answer": 2,
+          "hint": "Supplement.",
+          "explain": "Minerals."
+        },
+        {
+          "q": "Vitamin A deficiency in animals may cause…",
+          "options": [
+            "strong bones",
+            "poor vision and growth",
+            "more eggs",
+            "fast growth"
+          ],
+          "answer": 1,
+          "hint": "Deficiency.",
+          "explain": "Vision."
+        },
+        {
+          "q": "Feed additives such as antibiotics are added to…",
+          "options": [
+            "colour feed",
+            "promote growth and health",
+            "make feed heavy",
+            "replace water"
+          ],
+          "answer": 1,
+          "hint": "Additive.",
+          "explain": "Growth."
+        },
+        {
+          "q": "Water is essential because it…",
+          "options": [
+            "has no use",
+            "aids digestion and body temperature control",
+            "causes disease",
+            "replaces feed"
+          ],
+          "answer": 1,
+          "hint": "Nutrient.",
+          "explain": "Water."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Fish meal is a source of…",
+          "options": [
+            "protein",
+            "carbohydrate",
+            "fibre",
+            "vitamin C"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fish meal is high in protein."
+        },
+        {
+          "q": "Silage is made by…",
+          "options": [
+            "fermenting green fodder in airtight conditions",
+            "drying grass in the sun",
+            "burning grass",
+            "soaking grain"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It ferments anaerobically."
+        },
+        {
+          "q": "Bone meal supplies…",
+          "options": [
+            "protein only",
+            "calcium and phosphorus",
+            "energy only",
+            "vitamin C"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bones are rich in minerals."
+        },
+        {
+          "q": "Rickets in young animals is caused by lack of…",
+          "options": [
+            "vitamin D (and calcium)",
+            "vitamin C",
+            "protein",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vitamin D helps bones."
+        },
+        {
+          "q": "Groundnut cake is a source of…",
+          "options": [
+            "protein",
+            "fibre only",
+            "calcium only",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is an oilseed cake."
+        },
+        {
+          "q": "A maintenance ration supplies nutrients for…",
+          "options": [
+            "growth and eggs",
+            "milk only",
+            "fattening",
+            "body upkeep without production"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It keeps the animal as it is."
+        },
+        {
+          "q": "Ruminants can digest fibre because of…",
+          "options": [
+            "sharp teeth only",
+            "one stomach",
+            "microbes in the rumen",
+            "eating sand"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rumen microbes break down cellulose."
+        },
+        {
+          "q": "Rotational grazing helps to…",
+          "options": [
+            "overgraze pasture",
+            "allow pasture to recover",
+            "remove grass",
+            "increase worms"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Paddocks rest in turn."
         }
       ]
     },
@@ -2087,6 +6446,224 @@
           "answer": 2,
           "hint": "Inside.",
           "explain": "Endoparasites."
+        },
+        {
+          "q": "A healthy animal is…",
+          "options": [
+            "dull and weak",
+            "alert with a shiny coat",
+            "coughing",
+            "not eating"
+          ],
+          "answer": 1,
+          "hint": "Signs.",
+          "explain": "Alert."
+        },
+        {
+          "q": "Foot-and-mouth disease is caused by a…",
+          "options": [
+            "fungus",
+            "bacterium",
+            "virus",
+            "worm"
+          ],
+          "answer": 2,
+          "hint": "Cause.",
+          "explain": "Virus."
+        },
+        {
+          "q": "Anthrax is caused by a…",
+          "options": [
+            "bacterium",
+            "virus",
+            "fungus",
+            "protozoan"
+          ],
+          "answer": 0,
+          "hint": "Cause.",
+          "explain": "Bacterium."
+        },
+        {
+          "q": "Deworming controls…",
+          "options": [
+            "internal parasites",
+            "ticks",
+            "lice only",
+            "flies"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "Worms."
+        },
+        {
+          "q": "Dipping or spraying controls…",
+          "options": [
+            "external parasites like ticks",
+            "worms in the gut",
+            "viruses",
+            "bacteria inside"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "Ticks."
+        },
+        {
+          "q": "Coccidiosis is common in…",
+          "options": [
+            "fish",
+            "poultry",
+            "bees",
+            "trees"
+          ],
+          "answer": 1,
+          "hint": "Disease.",
+          "explain": "Poultry."
+        },
+        {
+          "q": "Rinderpest affected…",
+          "options": [
+            "poultry",
+            "cattle",
+            "fish",
+            "bees"
+          ],
+          "answer": 1,
+          "hint": "Disease.",
+          "explain": "Cattle."
+        },
+        {
+          "q": "Mastitis is inflammation of the…",
+          "options": [
+            "foot",
+            "udder",
+            "eye",
+            "ear"
+          ],
+          "answer": 1,
+          "hint": "Disease.",
+          "explain": "Udder."
+        },
+        {
+          "q": "Signs of disease include…",
+          "options": [
+            "shiny coat",
+            "alertness",
+            "normal droppings",
+            "loss of appetite and fever"
+          ],
+          "answer": 3,
+          "hint": "Signs.",
+          "explain": "Appetite loss."
+        },
+        {
+          "q": "A veterinary doctor treats…",
+          "options": [
+            "crops",
+            "soil",
+            "animals",
+            "machines"
+          ],
+          "answer": 2,
+          "hint": "Health.",
+          "explain": "Animals."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which disease is caused by a protozoan?",
+          "options": [
+            "anthrax",
+            "trypanosomiasis",
+            "foot-and-mouth disease",
+            "Newcastle disease"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Trypanosomes are protozoa."
+        },
+        {
+          "q": "Lice are…",
+          "options": [
+            "internal parasites",
+            "external parasites",
+            "viruses",
+            "bacteria"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They live on the skin."
+        },
+        {
+          "q": "Tapeworms are…",
+          "options": [
+            "external parasites",
+            "fungi",
+            "viruses",
+            "internal parasites"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They live in the gut."
+        },
+        {
+          "q": "Vaccines are mainly used to prevent…",
+          "options": [
+            "viral diseases",
+            "broken bones",
+            "hunger",
+            "heat"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vaccines build immunity."
+        },
+        {
+          "q": "Gumboro disease affects…",
+          "options": [
+            "poultry",
+            "cattle",
+            "goats",
+            "fish"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is a poultry disease."
+        },
+        {
+          "q": "Bloody droppings in chicks often show…",
+          "options": [
+            "Newcastle disease",
+            "fowl pox",
+            "coccidiosis",
+            "anthrax"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Coccidiosis damages the gut."
+        },
+        {
+          "q": "Disinfecting animal houses helps to…",
+          "options": [
+            "feed animals",
+            "kill disease organisms",
+            "heat houses",
+            "breed animals"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Disinfectants kill germs."
+        },
+        {
+          "q": "Burning or burying carcasses of animals that died of anthrax prevents…",
+          "options": [
+            "breeding",
+            "growth",
+            "grazing",
+            "spread of the disease"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spores survive in carcasses."
         }
       ]
     },
@@ -2185,6 +6762,224 @@
           "answer": 0,
           "hint": "Incubation.",
           "explain": "21 days."
+        },
+        {
+          "q": "Gestation in cattle is about…",
+          "options": [
+            "3 months",
+            "9 months (283 days)",
+            "5 months",
+            "21 days"
+          ],
+          "answer": 1,
+          "hint": "Period.",
+          "explain": "9 months."
+        },
+        {
+          "q": "Gestation in goats is about…",
+          "options": [
+            "5 months (150 days)",
+            "9 months",
+            "21 days",
+            "1 year"
+          ],
+          "answer": 0,
+          "hint": "Period.",
+          "explain": "5 months."
+        },
+        {
+          "q": "Mating closely related animals is…",
+          "options": [
+            "inbreeding",
+            "crossbreeding",
+            "outbreeding",
+            "grading up"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Inbreeding."
+        },
+        {
+          "q": "The male sex cell is the…",
+          "options": [
+            "egg",
+            "ovary",
+            "sperm",
+            "uterus"
+          ],
+          "answer": 2,
+          "hint": "Biology.",
+          "explain": "Sperm."
+        },
+        {
+          "q": "Giving birth in pigs is called…",
+          "options": [
+            "farrowing",
+            "kidding",
+            "lambing",
+            "calving"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Farrowing."
+        },
+        {
+          "q": "Giving birth in goats is called…",
+          "options": [
+            "farrowing",
+            "calving",
+            "lambing",
+            "kidding"
+          ],
+          "answer": 3,
+          "hint": "Terms.",
+          "explain": "Kidding."
+        },
+        {
+          "q": "Hybrid vigour is also called…",
+          "options": [
+            "inbreeding",
+            "dormancy",
+            "heterosis",
+            "oestrus"
+          ],
+          "answer": 2,
+          "hint": "Term.",
+          "explain": "Heterosis."
+        },
+        {
+          "q": "An advantage of artificial insemination is…",
+          "options": [
+            "it needs no males at all ever",
+            "it spreads disease",
+            "it is impossible",
+            "one good male can serve many females"
+          ],
+          "answer": 3,
+          "hint": "Advantage.",
+          "explain": "Spread genes."
+        },
+        {
+          "q": "An incubator is used to…",
+          "options": [
+            "store milk",
+            "dry grain",
+            "hatch eggs",
+            "feed pigs"
+          ],
+          "answer": 2,
+          "hint": "Equipment.",
+          "explain": "Hatching."
+        },
+        {
+          "q": "Selection in breeding means…",
+          "options": [
+            "killing all animals",
+            "random mating",
+            "choosing the best animals as parents",
+            "feeding animals"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Choosing."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Gestation in rabbits is about…",
+          "options": [
+            "9 months",
+            "31 days",
+            "5 months",
+            "114 days"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rabbits breed fast."
+        },
+        {
+          "q": "Giving birth in cattle is called…",
+          "options": [
+            "kidding",
+            "farrowing",
+            "calving",
+            "kindling"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cows calve."
+        },
+        {
+          "q": "Gestation in sheep is about…",
+          "options": [
+            "9 months",
+            "31 days",
+            "2 years",
+            "5 months"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ewes carry about 150 days."
+        },
+        {
+          "q": "A disadvantage of inbreeding is…",
+          "options": [
+            "hybrid vigour",
+            "faster growth",
+            "weak offspring with defects",
+            "more vigour"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Inbreeding concentrates bad genes."
+        },
+        {
+          "q": "Repeatedly crossing local females with an exotic breed is…",
+          "options": [
+            "inbreeding",
+            "grading up",
+            "line breeding",
+            "self-mating"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Grading up improves local stock."
+        },
+        {
+          "q": "The female organ that produces eggs is the…",
+          "options": [
+            "ovary",
+            "testis",
+            "udder",
+            "rumen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ovaries make ova."
+        },
+        {
+          "q": "Giving birth in sheep is called…",
+          "options": [
+            "lambing",
+            "calving",
+            "farrowing",
+            "kidding"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ewes lamb."
+        },
+        {
+          "q": "Signs of heat (oestrus) in a cow include…",
+          "options": [
+            "restlessness and mounting other cows",
+            "sleeping all day",
+            "refusing water",
+            "losing hair"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Heat signs show readiness."
         }
       ]
     },
@@ -2283,6 +7078,224 @@
           "answer": 1,
           "hint": "pH.",
           "explain": "Correct acidity."
+        },
+        {
+          "q": "Tilapia is a…",
+          "options": [
+            "sea mammal",
+            "crustacean",
+            "fish commonly farmed in ponds",
+            "water weed"
+          ],
+          "answer": 2,
+          "hint": "Species.",
+          "explain": "Tilapia."
+        },
+        {
+          "q": "Catfish (Clarias) are popular in Nigerian fish farms because they…",
+          "options": [
+            "grow fast and tolerate poor water",
+            "live only in the sea",
+            "are tiny",
+            "cannot be eaten"
+          ],
+          "answer": 0,
+          "hint": "Species.",
+          "explain": "Hardy."
+        },
+        {
+          "q": "Fish ponds should be…",
+          "options": [
+            "full of weeds",
+            "free of predators and well aerated",
+            "always dry",
+            "polluted"
+          ],
+          "answer": 1,
+          "hint": "Management.",
+          "explain": "Clean."
+        },
+        {
+          "q": "Smoking fish helps to…",
+          "options": [
+            "spoil it",
+            "grow it",
+            "preserve it",
+            "raise water quality"
+          ],
+          "answer": 2,
+          "hint": "Preservation.",
+          "explain": "Preserve."
+        },
+        {
+          "q": "Gill nets catch fish by…",
+          "options": [
+            "trapping them by the gills",
+            "poisoning them",
+            "baiting only",
+            "electric shock"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Gills."
+        },
+        {
+          "q": "Fertilising a pond increases…",
+          "options": [
+            "plankton for fish food",
+            "predators",
+            "toxins",
+            "weeds only"
+          ],
+          "answer": 0,
+          "hint": "Management.",
+          "explain": "Plankton."
+        },
+        {
+          "q": "Oxygen shortage in ponds causes fish to…",
+          "options": [
+            "gasp at the surface",
+            "grow faster",
+            "breed more",
+            "sink calmly"
+          ],
+          "answer": 0,
+          "hint": "Problem.",
+          "explain": "Gasping."
+        },
+        {
+          "q": "Stocking density means…",
+          "options": [
+            "pond depth",
+            "water colour",
+            "fish price",
+            "number of fish per unit area"
+          ],
+          "answer": 3,
+          "hint": "Term.",
+          "explain": "Density."
+        },
+        {
+          "q": "Artisanal fishing uses…",
+          "options": [
+            "large trawlers only",
+            "satellites",
+            "small boats and simple gear",
+            "factory ships"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Small-scale."
+        },
+        {
+          "q": "Fish are a good source of…",
+          "options": [
+            "protein",
+            "carbohydrate only",
+            "fibre",
+            "starch"
+          ],
+          "answer": 0,
+          "hint": "Nutrition.",
+          "explain": "Protein."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Very small newly hatched fish are…",
+          "options": [
+            "fingerlings",
+            "adults",
+            "spawn only",
+            "fry"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fry come before fingerlings."
+        },
+        {
+          "q": "Drying, smoking, salting and freezing are methods of…",
+          "options": [
+            "fish breeding",
+            "pond liming",
+            "fish preservation",
+            "fish feeding"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They stop spoilage."
+        },
+        {
+          "q": "Rearing fish together with rice is…",
+          "options": [
+            "integrated rice–fish farming",
+            "monoculture",
+            "apiculture",
+            "taungya"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fish and rice share the field."
+        },
+        {
+          "q": "Fishing with hooks and lines is…",
+          "options": [
+            "angling",
+            "trawling",
+            "netting",
+            "trapping"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Angling uses hooks."
+        },
+        {
+          "q": "A method to prevent overfishing is…",
+          "options": [
+            "setting catch limits and closed seasons",
+            "using finer nets",
+            "fishing all year",
+            "using poisons"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Limits let stocks recover."
+        },
+        {
+          "q": "Fishing with poisons is harmful because it…",
+          "options": [
+            "is selective",
+            "improves water",
+            "kills all aquatic life",
+            "saves fish"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Poison destroys ecosystems."
+        },
+        {
+          "q": "Water quality in ponds is checked by testing…",
+          "options": [
+            "soil texture",
+            "wind speed",
+            "pH, oxygen and temperature",
+            "sunshine hours"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "These affect fish."
+        },
+        {
+          "q": "Large boats that drag nets along the sea are…",
+          "options": [
+            "canoes",
+            "rafts",
+            "trawlers",
+            "dugouts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Trawlers fish commercially."
         }
       ]
     },
@@ -2381,6 +7394,224 @@
           "answer": 0,
           "hint": "States.",
           "explain": "Programme."
+        },
+        {
+          "q": "Agricultural extension is the…",
+          "options": [
+            "sale of farms",
+            "taxation of farms",
+            "building roads",
+            "education of farmers on improved practices"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Education."
+        },
+        {
+          "q": "An extension agent…",
+          "options": [
+            "teaches farmers new methods",
+            "buys all produce",
+            "collects taxes",
+            "makes laws"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Teacher."
+        },
+        {
+          "q": "Radio programmes for farmers are a ___ extension method.",
+          "options": [
+            "individual",
+            "group only",
+            "personal",
+            "mass"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Mass media."
+        },
+        {
+          "q": "A farm visit is an ___ extension method.",
+          "options": [
+            "individual",
+            "mass",
+            "group",
+            "media"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Individual."
+        },
+        {
+          "q": "The stages of adoption are awareness, interest, evaluation, trial and…",
+          "options": [
+            "adoption",
+            "rejection only",
+            "harvest",
+            "sale"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "Adoption."
+        },
+        {
+          "q": "Agricultural shows help farmers to…",
+          "options": [
+            "stop farming",
+            "pay taxes",
+            "sell land",
+            "see new technologies"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Exhibitions."
+        },
+        {
+          "q": "A marketing board buys produce at…",
+          "options": [
+            "auction only",
+            "no price",
+            "fixed prices",
+            "random prices"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Fixed price."
+        },
+        {
+          "q": "Co-operative societies help farmers to…",
+          "options": [
+            "compete harshly",
+            "pay higher prices",
+            "buy inputs and sell produce together",
+            "farm alone"
+          ],
+          "answer": 2,
+          "hint": "Role.",
+          "explain": "Collective."
+        },
+        {
+          "q": "A problem of extension in Nigeria is…",
+          "options": [
+            "too many agents",
+            "excess funding",
+            "too few extension agents",
+            "perfect roads"
+          ],
+          "answer": 2,
+          "hint": "Problem.",
+          "explain": "Few agents."
+        },
+        {
+          "q": "Grading produce helps to…",
+          "options": [
+            "lower quality",
+            "waste produce",
+            "fetch better prices",
+            "hide produce"
+          ],
+          "answer": 2,
+          "hint": "Marketing.",
+          "explain": "Price."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Agricultural extension mainly helps farmers to…",
+          "options": [
+            "stop farming",
+            "adopt improved practices",
+            "avoid technology",
+            "sell land"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It spreads innovation."
+        },
+        {
+          "q": "A method of extension involving a group meeting is…",
+          "options": [
+            "a radio jingle",
+            "a newspaper",
+            "a phone call",
+            "a farmers’ field school"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Group method."
+        },
+        {
+          "q": "The NAIC insures…",
+          "options": [
+            "only cars",
+            "farmers against losses",
+            "only houses",
+            "only banks"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nigerian Agricultural Insurance Corporation."
+        },
+        {
+          "q": "The stage where a farmer tries an innovation on a small scale is…",
+          "options": [
+            "awareness",
+            "trial",
+            "interest",
+            "adoption"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Small test first."
+        },
+        {
+          "q": "A middleman who buys from farmers to sell to retailers is a…",
+          "options": [
+            "wholesaler",
+            "consumer",
+            "extension agent",
+            "producer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wholesalers buy in bulk."
+        },
+        {
+          "q": "The Anchor Borrowers Programme was set up by the…",
+          "options": [
+            "WHO",
+            "UNESCO",
+            "INEC",
+            "Central Bank of Nigeria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "CBN lends to smallholders."
+        },
+        {
+          "q": "A co-operative society is owned by its…",
+          "options": [
+            "the government only",
+            "members",
+            "banks",
+            "foreign investors"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Members own it."
+        },
+        {
+          "q": "Poor rural roads make marketing…",
+          "options": [
+            "difficult and costly",
+            "easy",
+            "free",
+            "faster"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Transport costs rise."
         }
       ]
     },
@@ -2479,6 +7710,224 @@
           "answer": 0,
           "hint": "Health.",
           "explain": "Health records."
+        },
+        {
+          "q": "Farm records help farmers to…",
+          "options": [
+            "forget costs",
+            "hide profits",
+            "avoid taxes illegally",
+            "plan and measure performance"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Planning."
+        },
+        {
+          "q": "A record of farm purchases and sales is a…",
+          "options": [
+            "inventory record",
+            "sales and purchases record",
+            "health record",
+            "breeding record"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Sales."
+        },
+        {
+          "q": "Gross margin = revenue − …",
+          "options": [
+            "variable costs",
+            "fixed costs",
+            "total costs",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "Variable costs."
+        },
+        {
+          "q": "Revenue ₦600,000, variable costs ₦250,000. Gross margin =",
+          "options": [
+            "₦350,000",
+            "₦850,000",
+            "₦250,000",
+            "₦600,000"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "350,000."
+        },
+        {
+          "q": "A record of births and mating is a…",
+          "options": [
+            "sales record",
+            "breeding record",
+            "inventory",
+            "diary only"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Breeding."
+        },
+        {
+          "q": "Depreciation of farm machinery is a…",
+          "options": [
+            "variable cost",
+            "revenue",
+            "fixed cost",
+            "profit"
+          ],
+          "answer": 2,
+          "hint": "Cost.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "A farm diary records…",
+          "options": [
+            "only sales",
+            "daily farm activities",
+            "only births",
+            "only debts"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Daily events."
+        },
+        {
+          "q": "Farm management involves…",
+          "options": [
+            "planning, organising and controlling farm resources",
+            "only harvesting",
+            "only selling",
+            "only buying"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Managing."
+        },
+        {
+          "q": "Profit = revenue − …",
+          "options": [
+            "variable costs only",
+            "fixed costs only",
+            "total costs",
+            "gross margin"
+          ],
+          "answer": 2,
+          "hint": "Formula.",
+          "explain": "Total costs."
+        },
+        {
+          "q": "Feed bought for broilers is a…",
+          "options": [
+            "variable cost",
+            "fixed cost",
+            "asset",
+            "revenue"
+          ],
+          "answer": 0,
+          "hint": "Cost.",
+          "explain": "Variable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A record of farm assets and their values is an…",
+          "options": [
+            "breeding record",
+            "health record",
+            "sales record",
+            "inventory record"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Inventory lists assets."
+        },
+        {
+          "q": "Revenue ₦750,000, total cost ₦500,000. Profit =",
+          "options": [
+            "₦1,250,000",
+            "₦250,000",
+            "₦500,000",
+            "₦750,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "750 − 500."
+        },
+        {
+          "q": "Revenue ₦400,000, variable costs ₦150,000. Gross margin =",
+          "options": [
+            "₦550,000",
+            "₦250,000",
+            "₦150,000",
+            "₦400,000"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "400 − 150."
+        },
+        {
+          "q": "Salaries of permanent farm staff are a…",
+          "options": [
+            "variable cost",
+            "revenue",
+            "fixed cost",
+            "gross margin"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They are paid regardless of output."
+        },
+        {
+          "q": "A record of feed given to animals is a…",
+          "options": [
+            "feeding record",
+            "breeding record",
+            "inventory",
+            "sales record"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It tracks feeding."
+        },
+        {
+          "q": "Farm records are useful when applying for…",
+          "options": [
+            "weather",
+            "rainfall",
+            "pests",
+            "loans"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Banks want evidence."
+        },
+        {
+          "q": "A farm manager’s main role is to…",
+          "options": [
+            "make decisions on resource use",
+            "only drive tractors",
+            "only feed animals",
+            "only sell crops"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Managers decide and plan."
+        },
+        {
+          "q": "Total revenue is calculated as…",
+          "options": [
+            "price − quantity",
+            "quantity sold × price",
+            "costs + profit only",
+            "fixed costs × 2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Revenue = Q × P."
         }
       ]
     }

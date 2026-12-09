@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **8660** StudyMate practice · **3264** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **8910** StudyMate practice · **3464** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -589,7 +589,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
 | **Physics** | ✅ Complete | 26 | 26 | 0 | 130 | — | `██████████` 100% |
-| **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
+| **Agricultural Science** | ✅ Complete | 25 | 25 | 0 | 375 | 200 | `██████████` 100% |
 | **Economics** | ✅ Complete | 25 | 25 | 0 | 125 | — | `██████████` 100% |
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -642,33 +642,33 @@ _Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 i
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Agricultural ecology | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Soil science | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Crop production | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Animal production | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Farm mechanisation | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Agricultural economics | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Meaning and importance of agriculture | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Land and its uses | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Farm tools and machinery | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Soil fertility and fertilisers | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Soil conservation and erosion control | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Irrigation and drainage | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Crop propagation and planting | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Cereal and legume crops | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Root, tuber and tree crops | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Pests and diseases of crops | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Weeds and weed control | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Forestry and agro-forestry | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Farm animals: classification and breeds | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Animal nutrition and feeds | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Animal health and diseases | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Animal reproduction and breeding | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Fisheries and aquaculture | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Agricultural extension and marketing | 20 min | ✅ | 5 | — | ✅ Complete |
-| 25 | Farm records and farm management | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Agricultural ecology | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Soil science | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Crop production | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Animal production | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Farm mechanisation | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Agricultural economics | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Meaning and importance of agriculture | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Land and its uses | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Farm tools and machinery | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Soil fertility and fertilisers | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Soil conservation and erosion control | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Irrigation and drainage | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Crop propagation and planting | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Cereal and legume crops | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Root, tuber and tree crops | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Pests and diseases of crops | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Weeds and weed control | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Forestry and agro-forestry | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Farm animals: classification and breeds | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Animal nutrition and feeds | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Animal health and diseases | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Animal reproduction and breeding | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Fisheries and aquaculture | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Agricultural extension and marketing | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 25 | Farm records and farm management | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
