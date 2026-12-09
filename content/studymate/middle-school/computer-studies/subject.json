@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -115,6 +114,224 @@
           "answer": 1,
           "hint": "It keeps files.",
           "explain": "A flash drive stores files."
+        },
+        {
+          "q": "Which is an output device?",
+          "options": [
+            "keyboard",
+            "mouse",
+            "scanner",
+            "monitor"
+          ],
+          "answer": 3,
+          "hint": "Shows results.",
+          "explain": "Monitors display output."
+        },
+        {
+          "q": "The system unit contains the…",
+          "options": [
+            "keyboard",
+            "printer",
+            "speakers",
+            "motherboard and CPU"
+          ],
+          "answer": 3,
+          "hint": "Box.",
+          "explain": "It houses the main parts."
+        },
+        {
+          "q": "ALU stands for…",
+          "options": [
+            "Automatic Learning Unit",
+            "Analogue Link Unit",
+            "Arithmetic Logic Unit",
+            "All Logic Utility"
+          ],
+          "answer": 2,
+          "hint": "Acronym.",
+          "explain": "Arithmetic Logic Unit."
+        },
+        {
+          "q": "Physical parts of a computer are called…",
+          "options": [
+            "software",
+            "firmware only",
+            "data",
+            "hardware"
+          ],
+          "answer": 3,
+          "hint": "Touchable.",
+          "explain": "Hardware."
+        },
+        {
+          "q": "Programs that run on a computer are called…",
+          "options": [
+            "hardware",
+            "cables",
+            "software",
+            "peripherals"
+          ],
+          "answer": 2,
+          "hint": "Not physical.",
+          "explain": "Software."
+        },
+        {
+          "q": "The main circuit board is the…",
+          "options": [
+            "keyboard",
+            "monitor",
+            "hard disk",
+            "motherboard"
+          ],
+          "answer": 3,
+          "hint": "Connects parts.",
+          "explain": "Motherboard."
+        },
+        {
+          "q": "A UPS helps a computer by…",
+          "options": [
+            "supplying power during an outage",
+            "printing faster",
+            "scanning",
+            "cooling only"
+          ],
+          "answer": 0,
+          "hint": "Backup power.",
+          "explain": "It keeps power on briefly."
+        },
+        {
+          "q": "The four stages of computing are input, process, output and…",
+          "options": [
+            "deletion",
+            "storage",
+            "printing",
+            "typing"
+          ],
+          "answer": 1,
+          "hint": "Cycle.",
+          "explain": "Storage."
+        },
+        {
+          "q": "Speakers are an example of…",
+          "options": [
+            "input devices",
+            "storage devices",
+            "output devices",
+            "processors"
+          ],
+          "answer": 2,
+          "hint": "Sound out.",
+          "explain": "Output."
+        },
+        {
+          "q": "1 megabyte (MB) is about…",
+          "options": [
+            "100 KB",
+            "8 KB",
+            "1,000 GB",
+            "1,024 KB"
+          ],
+          "answer": 3,
+          "hint": "Units.",
+          "explain": "1,024 KB."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The brain of the computer is the…",
+          "options": [
+            "monitor",
+            "mouse",
+            "CPU",
+            "printer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The CPU processes instructions."
+        },
+        {
+          "q": "Which device lets you point and click on screen?",
+          "options": [
+            "mouse",
+            "printer",
+            "speaker",
+            "monitor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The mouse is a pointing device."
+        },
+        {
+          "q": "The part of the CPU that directs the flow of instructions is the…",
+          "options": [
+            "control unit",
+            "ALU",
+            "hard disk",
+            "RAM"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The control unit coordinates."
+        },
+        {
+          "q": "A hard disk is used to…",
+          "options": [
+            "display images",
+            "print documents",
+            "store data permanently",
+            "make sound"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hard disks store data."
+        },
+        {
+          "q": "A microphone is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "input device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It brings sound in."
+        },
+        {
+          "q": "Which of these is software?",
+          "options": [
+            "a keyboard",
+            "a web browser",
+            "a monitor",
+            "a mouse"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Browsers are programs."
+        },
+        {
+          "q": "2 KB equals how many bytes?",
+          "options": [
+            "2,048",
+            "2,000",
+            "1,024",
+            "16"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 1,024 = 2,048."
+        },
+        {
+          "q": "Which device connects the computer to a TV or projector for video?",
+          "options": [
+            "mouse",
+            "HDMI cable",
+            "keyboard",
+            "microphone"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "HDMI carries video."
         }
       ]
     },
@@ -215,6 +432,224 @@
           "answer": 1,
           "hint": "Drives can fail.",
           "explain": "A backup copy protects your work."
+        },
+        {
+          "q": "The program that starts when a computer is switched on and manages it is the…",
+          "options": [
+            "word processor",
+            "game",
+            "operating system",
+            "spreadsheet"
+          ],
+          "answer": 2,
+          "hint": "Manager.",
+          "explain": "Operating system."
+        },
+        {
+          "q": "Linux is an example of an…",
+          "options": [
+            "input device",
+            "spreadsheet",
+            "virus",
+            "operating system"
+          ],
+          "answer": 3,
+          "hint": "Software type.",
+          "explain": "Operating system."
+        },
+        {
+          "q": "Small pictures on the desktop are…",
+          "options": [
+            "folders only",
+            "cursors",
+            "menus",
+            "icons"
+          ],
+          "answer": 3,
+          "hint": "Pictures.",
+          "explain": "Icons."
+        },
+        {
+          "q": "A file named \"notes.docx\" is a…",
+          "options": [
+            "word-processing document",
+            "picture",
+            "song",
+            "video"
+          ],
+          "answer": 0,
+          "hint": "Extension.",
+          "explain": ".docx is a Word document."
+        },
+        {
+          "q": "The bar at the bottom of a Windows desktop is the…",
+          "options": [
+            "taskbar",
+            "title bar",
+            "scroll bar",
+            "menu bar"
+          ],
+          "answer": 0,
+          "hint": "Bottom.",
+          "explain": "Taskbar."
+        },
+        {
+          "q": "Booting means…",
+          "options": [
+            "shutting down",
+            "printing",
+            "deleting files",
+            "starting up the computer"
+          ],
+          "answer": 3,
+          "hint": "Start.",
+          "explain": "Starting up."
+        },
+        {
+          "q": "Restarting a computer is…",
+          "options": [
+            "a warm boot",
+            "a cold boot",
+            "formatting",
+            "installing"
+          ],
+          "answer": 0,
+          "hint": "Restart.",
+          "explain": "Warm boot."
+        },
+        {
+          "q": "To close a program safely you should…",
+          "options": [
+            "pull the plug",
+            "use its close/exit option",
+            "hit the monitor",
+            "remove the battery"
+          ],
+          "answer": 1,
+          "hint": "Safe exit.",
+          "explain": "Close properly."
+        },
+        {
+          "q": "Shutting down properly helps to…",
+          "options": [
+            "avoid losing data",
+            "make it faster forever",
+            "delete viruses",
+            "print documents"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Protect data."
+        },
+        {
+          "q": "The OS that runs most Android phones is based on…",
+          "options": [
+            "Linux",
+            "DOS",
+            "Excel",
+            "Paint"
+          ],
+          "answer": 0,
+          "hint": "Kernel.",
+          "explain": "Linux."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a mobile operating system?",
+          "options": [
+            "Android",
+            "Microsoft Word",
+            "Google Chrome",
+            "Excel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Android runs on phones."
+        },
+        {
+          "q": "The main job of an operating system is to…",
+          "options": [
+            "type letters",
+            "draw pictures",
+            "play music only",
+            "manage the computer’s hardware and software"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The OS manages resources."
+        },
+        {
+          "q": "Starting a computer from the power-off state is…",
+          "options": [
+            "a warm boot",
+            "a cold boot",
+            "logging off",
+            "formatting"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cold boot starts from off."
+        },
+        {
+          "q": "The file \"photo.png\" is a…",
+          "options": [
+            "song",
+            "spreadsheet",
+            "program",
+            "picture"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": ".png is an image format."
+        },
+        {
+          "q": "The small arrow you move with the mouse is the…",
+          "options": [
+            "icon",
+            "pointer (cursor)",
+            "folder",
+            "window"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The pointer shows position."
+        },
+        {
+          "q": "Which bar shows the name of an open window?",
+          "options": [
+            "taskbar",
+            "title bar",
+            "status bar",
+            "scroll bar"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The title bar names the window."
+        },
+        {
+          "q": "Before switching off a computer you should…",
+          "options": [
+            "shut it down properly",
+            "pull out the plug",
+            "press keys randomly",
+            "cover the screen"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Proper shutdown protects data."
+        },
+        {
+          "q": "Windows, macOS and Linux are all…",
+          "options": [
+            "spreadsheets",
+            "browsers",
+            "operating systems",
+            "input devices"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They manage computers."
         }
       ]
     },
@@ -315,6 +750,224 @@
           "answer": 0,
           "hint": "It is for writing documents.",
           "explain": "Writer is a word processor."
+        },
+        {
+          "q": "Which shortcut pastes text?",
+          "options": [
+            "Ctrl+V",
+            "Ctrl+C",
+            "Ctrl+X",
+            "Ctrl+P"
+          ],
+          "answer": 0,
+          "hint": "Paste.",
+          "explain": "Ctrl+V."
+        },
+        {
+          "q": "Which shortcut saves a document?",
+          "options": [
+            "Ctrl+A",
+            "Ctrl+P",
+            "Ctrl+Z",
+            "Ctrl+S"
+          ],
+          "answer": 3,
+          "hint": "Save.",
+          "explain": "Ctrl+S."
+        },
+        {
+          "q": "Which shortcut makes text bold?",
+          "options": [
+            "Ctrl+I",
+            "Ctrl+B",
+            "Ctrl+U",
+            "Ctrl+S"
+          ],
+          "answer": 1,
+          "hint": "Bold.",
+          "explain": "Ctrl+B."
+        },
+        {
+          "q": "A page taller than it is wide is in…",
+          "options": [
+            "landscape orientation",
+            "portrait orientation",
+            "outline view",
+            "zoom mode"
+          ],
+          "answer": 1,
+          "hint": "Orientation.",
+          "explain": "Portrait."
+        },
+        {
+          "q": "Checking spelling in a document uses the…",
+          "options": [
+            "calculator",
+            "ruler",
+            "spell checker",
+            "printer"
+          ],
+          "answer": 2,
+          "hint": "Tool.",
+          "explain": "Spell checker."
+        },
+        {
+          "q": "Text at the top of every page is the…",
+          "options": [
+            "footer",
+            "margin",
+            "header",
+            "footnote"
+          ],
+          "answer": 2,
+          "hint": "Top.",
+          "explain": "Header."
+        },
+        {
+          "q": "The blank space around the edge of a page is the…",
+          "options": [
+            "header",
+            "border",
+            "indent",
+            "margin"
+          ],
+          "answer": 3,
+          "hint": "Edge.",
+          "explain": "Margin."
+        },
+        {
+          "q": "Ctrl+X does what?",
+          "options": [
+            "copies text",
+            "pastes text",
+            "cuts selected text",
+            "prints"
+          ],
+          "answer": 2,
+          "hint": "Cut.",
+          "explain": "Cut."
+        },
+        {
+          "q": "Changing the look of text is called…",
+          "options": [
+            "editing only",
+            "saving",
+            "formatting",
+            "printing"
+          ],
+          "answer": 2,
+          "hint": "Appearance.",
+          "explain": "Formatting."
+        },
+        {
+          "q": "Which shortcut prints a document?",
+          "options": [
+            "Ctrl+S",
+            "Ctrl+N",
+            "Ctrl+P",
+            "Ctrl+B"
+          ],
+          "answer": 2,
+          "hint": "Print.",
+          "explain": "Ctrl+P."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which shortcut makes text italic?",
+          "options": [
+            "Ctrl+I",
+            "Ctrl+B",
+            "Ctrl+U",
+            "Ctrl+S"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "I for italic."
+        },
+        {
+          "q": "Text at the bottom of every page is the…",
+          "options": [
+            "header",
+            "title",
+            "margin",
+            "footer"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Footers sit at the bottom."
+        },
+        {
+          "q": "Which shortcut selects all the text in a document?",
+          "options": [
+            "Ctrl+A",
+            "Ctrl+S",
+            "Ctrl+V",
+            "Ctrl+Z"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A for all."
+        },
+        {
+          "q": "Which shortcut underlines selected text?",
+          "options": [
+            "Ctrl+U",
+            "Ctrl+I",
+            "Ctrl+B",
+            "Ctrl+L"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "U for underline."
+        },
+        {
+          "q": "Which feature shows how a document will look when printed?",
+          "options": [
+            "Spell Check",
+            "Print Preview",
+            "Find",
+            "Word Count"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Preview before printing."
+        },
+        {
+          "q": "Text lined up along the left edge only is…",
+          "options": [
+            "justified",
+            "centred",
+            "left-aligned",
+            "right-aligned"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Left alignment."
+        },
+        {
+          "q": "Which shortcut redoes an action you undid?",
+          "options": [
+            "Ctrl+Z",
+            "Ctrl+Y",
+            "Ctrl+X",
+            "Ctrl+N"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ctrl+Y redoes."
+        },
+        {
+          "q": "Which feature counts the words in a document?",
+          "options": [
+            "Print Preview",
+            "Word Count",
+            "Undo",
+            "Find"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Word Count totals words."
         }
       ]
     },
@@ -414,6 +1067,224 @@
           "answer": 1,
           "hint": "Think of slices.",
           "explain": "A pie chart shows shares of a total."
+        },
+        {
+          "q": "A cell address such as B3 has column…",
+          "options": [
+            "B",
+            "3",
+            "B3",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "Letter.",
+          "explain": "B is the column."
+        },
+        {
+          "q": "A1 = 10 and A2 = 5. What does =A1-A2 show?",
+          "options": [
+            "15",
+            "50",
+            "5",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "Subtract.",
+          "explain": "10 − 5 = 5."
+        },
+        {
+          "q": "Which function adds a range of cells?",
+          "options": [
+            "MAX",
+            "MIN",
+            "COUNT",
+            "SUM"
+          ],
+          "answer": 3,
+          "hint": "Total.",
+          "explain": "SUM."
+        },
+        {
+          "q": "Which function finds the smallest value?",
+          "options": [
+            "MAX",
+            "SUM",
+            "MIN",
+            "AVERAGE"
+          ],
+          "answer": 2,
+          "hint": "Smallest.",
+          "explain": "MIN."
+        },
+        {
+          "q": "The point where a row and column meet is a…",
+          "options": [
+            "cell",
+            "sheet",
+            "chart",
+            "workbook"
+          ],
+          "answer": 0,
+          "hint": "Box.",
+          "explain": "A cell."
+        },
+        {
+          "q": "A spreadsheet file with several sheets is a…",
+          "options": [
+            "document",
+            "workbook",
+            "slide",
+            "database only"
+          ],
+          "answer": 1,
+          "hint": "File.",
+          "explain": "Workbook."
+        },
+        {
+          "q": "=AVERAGE(2,4,6) gives…",
+          "options": [
+            "12",
+            "4",
+            "6",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "Mean.",
+          "explain": "(2+4+6) ÷ 3 = 4."
+        },
+        {
+          "q": "Which chart is best for comparing amounts?",
+          "options": [
+            "pie chart",
+            "bar chart",
+            "no chart",
+            "map"
+          ],
+          "answer": 1,
+          "hint": "Compare.",
+          "explain": "Bar charts compare."
+        },
+        {
+          "q": "Rows in a spreadsheet are labelled with…",
+          "options": [
+            "letters",
+            "colours",
+            "symbols",
+            "numbers"
+          ],
+          "answer": 3,
+          "hint": "Rows.",
+          "explain": "Numbers."
+        },
+        {
+          "q": "Excel is an example of a…",
+          "options": [
+            "spreadsheet program",
+            "word processor",
+            "browser",
+            "game"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Spreadsheet."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In cell D7, the 7 is the…",
+          "options": [
+            "column letter",
+            "row number",
+            "sheet name",
+            "formula"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rows are numbered."
+        },
+        {
+          "q": "A1 = 8 and A2 = 2. What does =A1/A2 show?",
+          "options": [
+            "4",
+            "16",
+            "10",
+            "6"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8 ÷ 2 = 4."
+        },
+        {
+          "q": "Which function finds the mean of a range?",
+          "options": [
+            "SUM",
+            "MAX",
+            "COUNT",
+            "AVERAGE"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "AVERAGE gives the mean."
+        },
+        {
+          "q": "=SUM(3,5,7) gives…",
+          "options": [
+            "105",
+            "7",
+            "15",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "3 + 5 + 7 = 15."
+        },
+        {
+          "q": "Columns in a spreadsheet are labelled with…",
+          "options": [
+            "numbers",
+            "letters",
+            "colours",
+            "symbols"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Columns use letters."
+        },
+        {
+          "q": "=MAX(4,9,2) gives…",
+          "options": [
+            "9",
+            "2",
+            "15",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "9 is the largest."
+        },
+        {
+          "q": "Which chart is best for showing change over time?",
+          "options": [
+            "pie chart",
+            "table only",
+            "pictogram only",
+            "line graph"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Line graphs show trends."
+        },
+        {
+          "q": "Which symbol is used for multiplication in a spreadsheet formula?",
+          "options": [
+            "x",
+            "*",
+            "×",
+            "#"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The asterisk multiplies."
         }
       ]
     },
@@ -514,6 +1385,224 @@
           "answer": 1,
           "hint": "Get help.",
           "explain": "Block, report and tell an adult."
+        },
+        {
+          "q": "A website address is called a…",
+          "options": [
+            "ISP",
+            "CPU",
+            "RAM",
+            "URL"
+          ],
+          "answer": 3,
+          "hint": "Address.",
+          "explain": "URL."
+        },
+        {
+          "q": "Google and Bing are…",
+          "options": [
+            "search engines",
+            "operating systems",
+            "word processors",
+            "viruses"
+          ],
+          "answer": 0,
+          "hint": "Search.",
+          "explain": "Search engines."
+        },
+        {
+          "q": "A padlock in the browser’s address bar shows…",
+          "options": [
+            "a virus",
+            "the page is free",
+            "a secure connection",
+            "a broken site"
+          ],
+          "answer": 2,
+          "hint": "Security.",
+          "explain": "Secure."
+        },
+        {
+          "q": "You should never share your…",
+          "options": [
+            "password",
+            "favourite colour with friends",
+            "school name with teachers",
+            "homework"
+          ],
+          "answer": 0,
+          "hint": "Secret.",
+          "explain": "Password."
+        },
+        {
+          "q": "Posting unkind messages about someone online is…",
+          "options": [
+            "netiquette",
+            "research",
+            "blogging",
+            "cyberbullying"
+          ],
+          "answer": 3,
+          "hint": "Harm.",
+          "explain": "Cyberbullying."
+        },
+        {
+          "q": "Before posting a photo online, you should…",
+          "options": [
+            "think about who can see it",
+            "post it everywhere",
+            "add your address",
+            "share passwords"
+          ],
+          "answer": 0,
+          "hint": "Think.",
+          "explain": "Privacy."
+        },
+        {
+          "q": "A company that gives you internet access is an…",
+          "options": [
+            "URL",
+            "CPU",
+            "ISP",
+            "USB"
+          ],
+          "answer": 2,
+          "hint": "Provider.",
+          "explain": "ISP."
+        },
+        {
+          "q": "Meeting an online stranger alone is…",
+          "options": [
+            "unsafe",
+            "safe",
+            "recommended",
+            "required"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Unsafe."
+        },
+        {
+          "q": "A link in an email from an unknown sender may…",
+          "options": [
+            "always be safe",
+            "give you money",
+            "fix your computer",
+            "contain malware"
+          ],
+          "answer": 3,
+          "hint": "Caution.",
+          "explain": "Be careful."
+        },
+        {
+          "q": "The World Wide Web is a collection of…",
+          "options": [
+            "printers",
+            "web pages",
+            "keyboards",
+            "cables only"
+          ],
+          "answer": 1,
+          "hint": "Web.",
+          "explain": "Pages."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A program such as Chrome or Firefox is a…",
+          "options": [
+            "web browser",
+            "search engine only",
+            "operating system",
+            "spreadsheet"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Browsers display web pages."
+        },
+        {
+          "q": "Searching with words in quotation marks finds…",
+          "options": [
+            "the exact phrase",
+            "random pages",
+            "only images",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Quotes match exact phrases."
+        },
+        {
+          "q": "A safe password should be…",
+          "options": [
+            "your name",
+            "long and mixed with letters, numbers and symbols",
+            "123456",
+            "password"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Complex passwords are safer."
+        },
+        {
+          "q": "Which personal detail should you NOT share online with strangers?",
+          "options": [
+            "your favourite colour",
+            "your home address",
+            "your favourite book",
+            "a hobby"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Keep addresses private."
+        },
+        {
+          "q": "If a website asks for your bank PIN by email, it is probably…",
+          "options": [
+            "a gift",
+            "a scam",
+            "a teacher",
+            "a game"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Banks never ask for PINs."
+        },
+        {
+          "q": "Which sign shows a website may be fake?",
+          "options": [
+            "HTTPS padlock",
+            "correct spelling",
+            "official domain",
+            "spelling mistakes and odd web addresses"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fake sites often look wrong."
+        },
+        {
+          "q": "Which is a good online habit?",
+          "options": [
+            "logging out of shared computers",
+            "sharing passwords",
+            "clicking every link",
+            "posting your address"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Log out to stay safe."
+        },
+        {
+          "q": "Reporting cyberbullying should be done to…",
+          "options": [
+            "the bully only",
+            "nobody",
+            "strangers",
+            "a trusted adult and the platform"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Tell an adult and report."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 1,
           "hint": "It is a slanted rectangle.",
           "explain": "Parallelograms show input and output."
+        },
+        {
+          "q": "A rectangle in a flowchart is used for a…",
+          "options": [
+            "decision",
+            "start",
+            "process",
+            "input"
+          ],
+          "answer": 2,
+          "hint": "Shape.",
+          "explain": "Process."
+        },
+        {
+          "q": "An oval in a flowchart shows…",
+          "options": [
+            "decision",
+            "start or end",
+            "process",
+            "input"
+          ],
+          "answer": 1,
+          "hint": "Shape.",
+          "explain": "Terminal."
+        },
+        {
+          "q": "Doing steps one after another in order is…",
+          "options": [
+            "selection",
+            "iteration",
+            "debugging",
+            "sequence"
+          ],
+          "answer": 3,
+          "hint": "Order.",
+          "explain": "Sequence."
+        },
+        {
+          "q": "Repeating steps is called…",
+          "options": [
+            "iteration (looping)",
+            "selection",
+            "sequence",
+            "compiling"
+          ],
+          "answer": 0,
+          "hint": "Loop.",
+          "explain": "Iteration."
+        },
+        {
+          "q": "Finding and fixing errors in a program is…",
+          "options": [
+            "coding",
+            "printing",
+            "debugging",
+            "booting"
+          ],
+          "answer": 2,
+          "hint": "Errors.",
+          "explain": "Debugging."
+        },
+        {
+          "q": "Scratch uses…",
+          "options": [
+            "punched cards",
+            "only text",
+            "cables",
+            "coloured blocks"
+          ],
+          "answer": 3,
+          "hint": "Visual.",
+          "explain": "Blocks."
+        },
+        {
+          "q": "In Python, print(\"Hi\") shows…",
+          "options": [
+            "print",
+            "\"Hi\" with quotes",
+            "nothing",
+            "Hi"
+          ],
+          "answer": 3,
+          "hint": "Output.",
+          "explain": "Hi."
+        },
+        {
+          "q": "A mistake in a program is a…",
+          "options": [
+            "byte",
+            "pixel",
+            "cell",
+            "bug"
+          ],
+          "answer": 3,
+          "hint": "Error.",
+          "explain": "A bug."
+        },
+        {
+          "q": "Arrows in a flowchart show…",
+          "options": [
+            "the direction of flow",
+            "errors",
+            "decisions",
+            "data"
+          ],
+          "answer": 0,
+          "hint": "Lines.",
+          "explain": "Flow direction."
+        },
+        {
+          "q": "A language that people write programs in is a…",
+          "options": [
+            "spoken language only",
+            "programming language",
+            "sign language",
+            "machine part"
+          ],
+          "answer": 1,
+          "hint": "Code.",
+          "explain": "Programming language."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Repeating a set of steps is…",
+          "options": [
+            "a loop",
+            "a decision",
+            "a sequence",
+            "a bug"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Loops repeat."
+        },
+        {
+          "q": "Which flowchart symbol shows a process such as a calculation?",
+          "options": [
+            "diamond",
+            "rectangle",
+            "oval",
+            "parallelogram"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rectangles are processes."
+        },
+        {
+          "q": "A named store for a value in a program is a…",
+          "options": [
+            "variable",
+            "loop",
+            "bug",
+            "flowchart"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Variables hold data."
+        },
+        {
+          "q": "What does print(2 + 3) output in Python?",
+          "options": [
+            "2 + 3",
+            "5",
+            "23",
+            "\"5\""
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It evaluates the sum."
+        },
+        {
+          "q": "Instructions that a computer can follow are called…",
+          "options": [
+            "a program (code)",
+            "hardware",
+            "a monitor",
+            "a cable"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Programs are sets of instructions."
+        },
+        {
+          "q": "Which flowchart symbol starts or ends a flowchart?",
+          "options": [
+            "diamond",
+            "rectangle",
+            "oval",
+            "parallelogram"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ovals are terminals."
+        },
+        {
+          "q": "A block-based programming tool for beginners is…",
+          "options": [
+            "Excel",
+            "Word",
+            "Scratch",
+            "Paint"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Scratch uses blocks."
+        },
+        {
+          "q": "Which is an example of a loop in everyday life?",
+          "options": [
+            "opening a door once",
+            "brushing each tooth until all are clean",
+            "choosing a shirt",
+            "waking up"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Repeating until done is a loop."
         }
       ]
     },
@@ -713,6 +2020,224 @@
           "answer": 0,
           "hint": "Chips.",
           "explain": "Integrated circuits."
+        },
+        {
+          "q": "The Analytical Engine was designed by…",
+          "options": [
+            "Bill Gates",
+            "Charles Babbage",
+            "Steve Jobs",
+            "Alan Turing"
+          ],
+          "answer": 1,
+          "hint": "1830s.",
+          "explain": "Babbage."
+        },
+        {
+          "q": "Second-generation computers used…",
+          "options": [
+            "vacuum tubes",
+            "transistors",
+            "microprocessors",
+            "AI chips"
+          ],
+          "answer": 1,
+          "hint": "Generations.",
+          "explain": "Transistors."
+        },
+        {
+          "q": "Fourth-generation computers use…",
+          "options": [
+            "vacuum tubes",
+            "microprocessors",
+            "transistors only",
+            "beads"
+          ],
+          "answer": 1,
+          "hint": "Generations.",
+          "explain": "Microprocessors."
+        },
+        {
+          "q": "Fifth-generation computers focus on…",
+          "options": [
+            "artificial intelligence",
+            "vacuum tubes",
+            "beads",
+            "punched cards only"
+          ],
+          "answer": 0,
+          "hint": "Future.",
+          "explain": "AI."
+        },
+        {
+          "q": "ENIAC was an early…",
+          "options": [
+            "smartphone",
+            "abacus",
+            "tablet",
+            "first-generation computer"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "First generation."
+        },
+        {
+          "q": "Napier’s bones were used for…",
+          "options": [
+            "typing",
+            "multiplication",
+            "printing",
+            "storing files"
+          ],
+          "answer": 1,
+          "hint": "Tool.",
+          "explain": "Multiplying."
+        },
+        {
+          "q": "Blaise Pascal invented a…",
+          "options": [
+            "smartphone",
+            "printer",
+            "mechanical calculator",
+            "mouse"
+          ],
+          "answer": 2,
+          "hint": "Pascaline.",
+          "explain": "Calculator."
+        },
+        {
+          "q": "First-generation computers were…",
+          "options": [
+            "tiny and cheap",
+            "wireless",
+            "very large and used lots of power",
+            "handheld"
+          ],
+          "answer": 2,
+          "hint": "Size.",
+          "explain": "Huge."
+        },
+        {
+          "q": "Herman Hollerith used…",
+          "options": [
+            "microchips",
+            "punched cards",
+            "touchscreens",
+            "USB drives"
+          ],
+          "answer": 1,
+          "hint": "Census.",
+          "explain": "Punched cards."
+        },
+        {
+          "q": "The slide rule was used for…",
+          "options": [
+            "printing",
+            "typing",
+            "email",
+            "calculations"
+          ],
+          "answer": 3,
+          "hint": "Tool.",
+          "explain": "Calculations."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Charles Babbage is known as the…",
+          "options": [
+            "inventor of the phone",
+            "father of the computer",
+            "first astronaut",
+            "founder of Google"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "He designed early computers."
+        },
+        {
+          "q": "Ada Lovelace is remembered as…",
+          "options": [
+            "the inventor of the abacus",
+            "the founder of Microsoft",
+            "the first pilot",
+            "the first computer programmer"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "She wrote programs for Babbage’s engine."
+        },
+        {
+          "q": "Integrated circuits (chips) were introduced in the…",
+          "options": [
+            "third generation",
+            "first generation",
+            "second generation",
+            "fifth generation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "ICs mark the third generation."
+        },
+        {
+          "q": "Which generation uses artificial intelligence?",
+          "options": [
+            "fifth",
+            "first",
+            "second",
+            "third"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "AI is fifth generation."
+        },
+        {
+          "q": "Which invention used rods marked with numbers to help multiply?",
+          "options": [
+            "Napier’s bones",
+            "abacus",
+            "Pascaline",
+            "ENIAC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "John Napier’s rods."
+        },
+        {
+          "q": "Microprocessors are found in…",
+          "options": [
+            "first-generation computers",
+            "fourth-generation computers",
+            "the abacus",
+            "Napier’s bones"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fourth generation uses microprocessors."
+        },
+        {
+          "q": "ENIAC was built in the…",
+          "options": [
+            "1940s",
+            "1800s",
+            "1990s",
+            "2010s"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "ENIAC was completed in 1945."
+        },
+        {
+          "q": "Herman Hollerith’s punched-card machine was used for the…",
+          "options": [
+            "first moon landing",
+            "internet",
+            "smartphone",
+            "US census"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It sped up the 1890 census."
         }
       ]
     },
@@ -811,6 +2336,224 @@
           "answer": 3,
           "hint": "One job.",
           "explain": "Special-purpose."
+        },
+        {
+          "q": "A computer that works with numbers in discrete form is…",
+          "options": [
+            "analogue",
+            "hybrid",
+            "manual",
+            "digital"
+          ],
+          "answer": 3,
+          "hint": "Discrete.",
+          "explain": "Digital."
+        },
+        {
+          "q": "A desktop computer is a…",
+          "options": [
+            "supercomputer",
+            "mainframe",
+            "microcomputer",
+            "analogue computer"
+          ],
+          "answer": 2,
+          "hint": "Size.",
+          "explain": "Micro."
+        },
+        {
+          "q": "Mainframes are used by…",
+          "options": [
+            "single children for games",
+            "watches",
+            "large organisations like banks",
+            "toys"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Big organisations."
+        },
+        {
+          "q": "A computer built for one job is a…",
+          "options": [
+            "general-purpose computer",
+            "supercomputer",
+            "mainframe",
+            "special-purpose computer"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Special-purpose."
+        },
+        {
+          "q": "A computer that can do many different tasks is…",
+          "options": [
+            "special-purpose",
+            "analogue only",
+            "general-purpose",
+            "broken"
+          ],
+          "answer": 2,
+          "hint": "Purpose.",
+          "explain": "General-purpose."
+        },
+        {
+          "q": "Weather forecasting uses…",
+          "options": [
+            "calculators",
+            "abacuses",
+            "microwaves",
+            "supercomputers"
+          ],
+          "answer": 3,
+          "hint": "Speed.",
+          "explain": "Supercomputers."
+        },
+        {
+          "q": "A speedometer is an example of an…",
+          "options": [
+            "digital computer",
+            "analogue device",
+            "mainframe",
+            "supercomputer"
+          ],
+          "answer": 1,
+          "hint": "Continuous.",
+          "explain": "Analogue."
+        },
+        {
+          "q": "A smartphone is a type of…",
+          "options": [
+            "mainframe",
+            "supercomputer",
+            "analogue computer",
+            "microcomputer"
+          ],
+          "answer": 3,
+          "hint": "Small.",
+          "explain": "Micro."
+        },
+        {
+          "q": "Hospital machines that measure and display readings digitally are often…",
+          "options": [
+            "hybrid computers",
+            "mainframes",
+            "abacuses",
+            "slide rules"
+          ],
+          "answer": 0,
+          "hint": "Mixed.",
+          "explain": "Hybrid."
+        },
+        {
+          "q": "Computers classified by size include…",
+          "options": [
+            "super, mainframe, mini and micro",
+            "red, blue, green",
+            "hot, cold",
+            "fast, slow only"
+          ],
+          "answer": 0,
+          "hint": "Size.",
+          "explain": "Four sizes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a microcomputer?",
+          "options": [
+            "a supercomputer",
+            "a mainframe",
+            "a desktop PC",
+            "a weather supercomputer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Desktops are micros."
+        },
+        {
+          "q": "Which computers are used by large banks for huge transactions?",
+          "options": [
+            "calculators",
+            "smartwatches",
+            "toys",
+            "mainframes"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mainframes handle big workloads."
+        },
+        {
+          "q": "A digital computer works with…",
+          "options": [
+            "discrete data (0s and 1s)",
+            "continuous data only",
+            "beads",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Digital is discrete."
+        },
+        {
+          "q": "A computer in a car that controls fuel injection is…",
+          "options": [
+            "special-purpose",
+            "a mainframe",
+            "a supercomputer",
+            "general-purpose"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It does one job."
+        },
+        {
+          "q": "Minicomputers are mainly used by…",
+          "options": [
+            "single children",
+            "medium-sized organisations",
+            "watches",
+            "calculators"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Minis serve medium firms."
+        },
+        {
+          "q": "Which is the largest and most powerful type of computer?",
+          "options": [
+            "microcomputer",
+            "minicomputer",
+            "supercomputer",
+            "laptop"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Supercomputers are the biggest."
+        },
+        {
+          "q": "A thermometer with a moving needle measures data that is…",
+          "options": [
+            "analogue",
+            "digital",
+            "binary",
+            "discrete"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Continuous data is analogue."
+        },
+        {
+          "q": "A tablet computer is classed as a…",
+          "options": [
+            "mainframe",
+            "supercomputer",
+            "microcomputer",
+            "minicomputer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tablets are micros."
         }
       ]
     },
@@ -909,6 +2652,224 @@
           "answer": 0,
           "hint": "Big plots.",
           "explain": "Plotter."
+        },
+        {
+          "q": "A keyboard is an…",
+          "options": [
+            "input device",
+            "output device",
+            "storage device",
+            "processor"
+          ],
+          "answer": 0,
+          "hint": "Data in.",
+          "explain": "Input."
+        },
+        {
+          "q": "A webcam is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "printer",
+            "input device"
+          ],
+          "answer": 3,
+          "hint": "Camera.",
+          "explain": "Input."
+        },
+        {
+          "q": "A projector is an…",
+          "options": [
+            "input device",
+            "storage device",
+            "processor",
+            "output device"
+          ],
+          "answer": 3,
+          "hint": "Display.",
+          "explain": "Output."
+        },
+        {
+          "q": "Headphones are an…",
+          "options": [
+            "input device",
+            "storage device",
+            "output device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "Sound.",
+          "explain": "Output."
+        },
+        {
+          "q": "A joystick is mainly used for…",
+          "options": [
+            "games",
+            "printing",
+            "storing files",
+            "scanning"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "Games."
+        },
+        {
+          "q": "A light pen is used to…",
+          "options": [
+            "draw or select on a screen",
+            "print",
+            "play sound",
+            "store files"
+          ],
+          "answer": 0,
+          "hint": "Input.",
+          "explain": "Point on screen."
+        },
+        {
+          "q": "An inkjet printer produces…",
+          "options": [
+            "hard copy",
+            "soft copy only",
+            "sound",
+            "video"
+          ],
+          "answer": 0,
+          "hint": "Output.",
+          "explain": "Paper copy."
+        },
+        {
+          "q": "Output on a screen is called…",
+          "options": [
+            "hard copy",
+            "soft copy",
+            "printout",
+            "paper"
+          ],
+          "answer": 1,
+          "hint": "Screen.",
+          "explain": "Soft copy."
+        },
+        {
+          "q": "An OMR reader marks…",
+          "options": [
+            "shaded answer sheets",
+            "barcodes only",
+            "fingerprints",
+            "voices"
+          ],
+          "answer": 0,
+          "hint": "Exams.",
+          "explain": "Answer sheets."
+        },
+        {
+          "q": "A fingerprint scanner is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "input device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "Biometric.",
+          "explain": "Input."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A monitor is an…",
+          "options": [
+            "input device",
+            "storage device",
+            "output device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Monitors display output."
+        },
+        {
+          "q": "A microphone is used to…",
+          "options": [
+            "input sound",
+            "print documents",
+            "display images",
+            "store files"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Microphones capture sound."
+        },
+        {
+          "q": "Which printer is best for large building plans?",
+          "options": [
+            "inkjet",
+            "dot-matrix",
+            "thermal receipt printer",
+            "plotter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plotters print large drawings."
+        },
+        {
+          "q": "Which device reads shaded exam answer sheets?",
+          "options": [
+            "plotter",
+            "OMR reader",
+            "speaker",
+            "projector"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "OMR reads marks."
+        },
+        {
+          "q": "Which device shows a computer screen on a large wall?",
+          "options": [
+            "projector",
+            "scanner",
+            "microphone",
+            "joystick"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Projectors enlarge output."
+        },
+        {
+          "q": "Which device turns paper pictures into digital images?",
+          "options": [
+            "printer",
+            "speaker",
+            "scanner",
+            "projector"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Scanners digitise images."
+        },
+        {
+          "q": "Which device is used to play computer games?",
+          "options": [
+            "plotter",
+            "scanner",
+            "projector",
+            "joystick"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Joysticks control games."
+        },
+        {
+          "q": "A speaker is an…",
+          "options": [
+            "input device",
+            "storage device",
+            "output device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Speakers output sound."
         }
       ]
     },
@@ -1007,6 +2968,224 @@
           "answer": 2,
           "hint": "Online.",
           "explain": "Cloud storage."
+        },
+        {
+          "q": "ROM stands for…",
+          "options": [
+            "Random Online Memory",
+            "Read-Only Memory",
+            "Rapid Output Memory",
+            "Read-Open Mode"
+          ],
+          "answer": 1,
+          "hint": "Acronym.",
+          "explain": "Read-Only Memory."
+        },
+        {
+          "q": "RAM stands for…",
+          "options": [
+            "Read-Only Memory",
+            "Rapid Action Memory",
+            "Random Access Memory",
+            "Real Active Memory"
+          ],
+          "answer": 2,
+          "hint": "Acronym.",
+          "explain": "Random Access Memory."
+        },
+        {
+          "q": "A flash drive is a…",
+          "options": [
+            "input device",
+            "secondary storage device",
+            "output device",
+            "processor"
+          ],
+          "answer": 1,
+          "hint": "Portable.",
+          "explain": "Storage."
+        },
+        {
+          "q": "1 kilobyte is…",
+          "options": [
+            "1,000 bits",
+            "8 bytes",
+            "1,024 bytes",
+            "1 MB"
+          ],
+          "answer": 2,
+          "hint": "Units.",
+          "explain": "1,024 bytes."
+        },
+        {
+          "q": "Which is the largest?",
+          "options": [
+            "gigabyte",
+            "megabyte",
+            "terabyte",
+            "kilobyte"
+          ],
+          "answer": 2,
+          "hint": "Order.",
+          "explain": "TB."
+        },
+        {
+          "q": "A DVD is an…",
+          "options": [
+            "magnetic tape",
+            "input device",
+            "optical storage device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "Laser.",
+          "explain": "Optical."
+        },
+        {
+          "q": "A hard disk drive stores data…",
+          "options": [
+            "optically",
+            "chemically",
+            "on paper",
+            "magnetically"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Magnetic."
+        },
+        {
+          "q": "An SSD has…",
+          "options": [
+            "no moving parts",
+            "spinning platters",
+            "tape reels",
+            "lasers"
+          ],
+          "answer": 0,
+          "hint": "Solid state.",
+          "explain": "No moving parts."
+        },
+        {
+          "q": "Half a byte (4 bits) is a…",
+          "options": [
+            "kilobyte",
+            "word",
+            "nibble",
+            "pixel"
+          ],
+          "answer": 2,
+          "hint": "Unit.",
+          "explain": "Nibble."
+        },
+        {
+          "q": "Primary memory is…",
+          "options": [
+            "stored on DVDs",
+            "in the cloud",
+            "directly used by the CPU",
+            "printed"
+          ],
+          "answer": 2,
+          "hint": "Main memory.",
+          "explain": "RAM/ROM."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is NOT secondary storage?",
+          "options": [
+            "RAM",
+            "hard disk",
+            "flash drive",
+            "DVD"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "RAM is primary memory."
+        },
+        {
+          "q": "How many bits are in 2 bytes?",
+          "options": [
+            "8",
+            "2",
+            "32",
+            "16"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "2 × 8 = 16."
+        },
+        {
+          "q": "Which is the smallest unit of data?",
+          "options": [
+            "byte",
+            "kilobyte",
+            "megabyte",
+            "bit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A bit is 0 or 1."
+        },
+        {
+          "q": "A CD or DVD is read using a…",
+          "options": [
+            "magnet",
+            "needle",
+            "laser",
+            "fan"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Optical discs use lasers."
+        },
+        {
+          "q": "Which storage device has no moving parts?",
+          "options": [
+            "hard disk drive",
+            "SSD",
+            "DVD drive",
+            "tape drive"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "SSDs are solid state."
+        },
+        {
+          "q": "8 bits make one…",
+          "options": [
+            "nibble",
+            "kilobyte",
+            "word",
+            "byte"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "8 bits = 1 byte."
+        },
+        {
+          "q": "1 terabyte is about…",
+          "options": [
+            "1,024 MB",
+            "100 GB",
+            "8 GB",
+            "1,024 GB"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "TB = 1,024 GB."
+        },
+        {
+          "q": "A USB flash drive is used to…",
+          "options": [
+            "print photos",
+            "play sound",
+            "type letters",
+            "carry files from one computer to another"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Flash drives are portable storage."
         }
       ]
     },
@@ -1105,6 +3284,224 @@
           "answer": 2,
           "hint": "Cycle start.",
           "explain": "Fetches."
+        },
+        {
+          "q": "The fetch–decode–execute cycle is carried out by the…",
+          "options": [
+            "monitor",
+            "printer",
+            "keyboard",
+            "CPU"
+          ],
+          "answer": 3,
+          "hint": "Processor.",
+          "explain": "CPU."
+        },
+        {
+          "q": "Small, very fast storage inside the CPU is the…",
+          "options": [
+            "registers",
+            "hard disk",
+            "DVD",
+            "flash drive"
+          ],
+          "answer": 0,
+          "hint": "Inside.",
+          "explain": "Registers."
+        },
+        {
+          "q": "3.2 GHz means about…",
+          "options": [
+            "3.2 cycles per hour",
+            "32 cycles a second",
+            "3.2 bytes",
+            "3.2 billion cycles per second"
+          ],
+          "answer": 3,
+          "hint": "Speed.",
+          "explain": "Billions."
+        },
+        {
+          "q": "A CPU with more cores can…",
+          "options": [
+            "do more tasks at once",
+            "store more photos",
+            "print faster always",
+            "make sound"
+          ],
+          "answer": 0,
+          "hint": "Cores.",
+          "explain": "Parallel work."
+        },
+        {
+          "q": "Cache memory is…",
+          "options": [
+            "a slow DVD",
+            "a printer",
+            "a keyboard",
+            "fast memory close to the CPU"
+          ],
+          "answer": 3,
+          "hint": "Speed.",
+          "explain": "Fast memory."
+        },
+        {
+          "q": "The CPU is also called the…",
+          "options": [
+            "monitor",
+            "mouse",
+            "hard disk",
+            "processor"
+          ],
+          "answer": 3,
+          "hint": "Name.",
+          "explain": "Processor."
+        },
+        {
+          "q": "A CPU can get hot, so it needs a…",
+          "options": [
+            "heat sink and fan",
+            "printer",
+            "scanner",
+            "webcam"
+          ],
+          "answer": 0,
+          "hint": "Cooling.",
+          "explain": "Cooling."
+        },
+        {
+          "q": "Comparing two numbers is done by the…",
+          "options": [
+            "control unit only",
+            "hard disk",
+            "monitor",
+            "ALU"
+          ],
+          "answer": 3,
+          "hint": "Logic.",
+          "explain": "ALU."
+        },
+        {
+          "q": "The CPU is fixed onto the…",
+          "options": [
+            "monitor",
+            "keyboard",
+            "mouse",
+            "motherboard"
+          ],
+          "answer": 3,
+          "hint": "Board.",
+          "explain": "Motherboard."
+        },
+        {
+          "q": "Data waiting to be processed is held in…",
+          "options": [
+            "RAM",
+            "the printer",
+            "the mouse",
+            "the speaker"
+          ],
+          "answer": 0,
+          "hint": "Memory.",
+          "explain": "RAM."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "GHz is a measure of…",
+          "options": [
+            "storage size",
+            "how many cycles a CPU does per second",
+            "screen size",
+            "printer speed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Clock speed."
+        },
+        {
+          "q": "In the fetch–decode–execute cycle, after fetching the CPU…",
+          "options": [
+            "prints it",
+            "deletes it",
+            "saves it",
+            "decodes the instruction"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Decode comes next."
+        },
+        {
+          "q": "Fast memory close to the CPU is…",
+          "options": [
+            "DVD",
+            "flash drive",
+            "hard disk",
+            "cache"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cache speeds up access."
+        },
+        {
+          "q": "A dual-core CPU has…",
+          "options": [
+            "two monitors",
+            "two keyboards",
+            "two hard disks",
+            "two processing cores"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cores process in parallel."
+        },
+        {
+          "q": "Which is a faster CPU clock speed?",
+          "options": [
+            "1.2 GHz",
+            "800 MHz",
+            "2 GHz",
+            "3.5 GHz"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Higher GHz means faster cycles."
+        },
+        {
+          "q": "The CPU temporarily stores the instruction it is working on in…",
+          "options": [
+            "the printer",
+            "a DVD",
+            "registers",
+            "the monitor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Registers hold current data."
+        },
+        {
+          "q": "More RAM usually helps a computer to…",
+          "options": [
+            "run more programs at once",
+            "print faster",
+            "use less electricity always",
+            "get bigger"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "RAM holds running programs."
+        },
+        {
+          "q": "The final stage of the instruction cycle is…",
+          "options": [
+            "fetch",
+            "decode",
+            "execute",
+            "boot"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fetch, decode, execute."
         }
       ]
     },
@@ -1203,6 +3600,224 @@
           "answer": 1,
           "hint": "Two digits.",
           "explain": "2."
+        },
+        {
+          "q": "11₂ in decimal is…",
+          "options": [
+            "11",
+            "2",
+            "4",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "2 + 1.",
+          "explain": "3."
+        },
+        {
+          "q": "4 in binary is…",
+          "options": [
+            "10",
+            "100",
+            "11",
+            "1000"
+          ],
+          "answer": 1,
+          "hint": "Place values.",
+          "explain": "100."
+        },
+        {
+          "q": "1010₂ in decimal is…",
+          "options": [
+            "1,010",
+            "12",
+            "10",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "8 + 2.",
+          "explain": "10."
+        },
+        {
+          "q": "7 in binary is…",
+          "options": [
+            "111",
+            "101",
+            "110",
+            "1001"
+          ],
+          "answer": 0,
+          "hint": "4+2+1.",
+          "explain": "111."
+        },
+        {
+          "q": "The place values in binary are 1, 2, 4, 8, …",
+          "options": [
+            "10",
+            "12",
+            "16",
+            "32"
+          ],
+          "answer": 2,
+          "hint": "Doubling.",
+          "explain": "16."
+        },
+        {
+          "q": "10₂ + 1₂ =",
+          "options": [
+            "12",
+            "100",
+            "2",
+            "11"
+          ],
+          "answer": 3,
+          "hint": "Add.",
+          "explain": "11₂."
+        },
+        {
+          "q": "1001₂ in decimal is…",
+          "options": [
+            "1,001",
+            "9",
+            "11",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "8 + 1.",
+          "explain": "9."
+        },
+        {
+          "q": "12 in binary is…",
+          "options": [
+            "1100",
+            "1010",
+            "1110",
+            "1001"
+          ],
+          "answer": 0,
+          "hint": "8 + 4.",
+          "explain": "1100."
+        },
+        {
+          "q": "Each binary digit is a…",
+          "options": [
+            "bit",
+            "byte",
+            "pixel",
+            "cell"
+          ],
+          "answer": 0,
+          "hint": "Digit.",
+          "explain": "Bit."
+        },
+        {
+          "q": "Decimal is base…",
+          "options": [
+            "2",
+            "8",
+            "10",
+            "16"
+          ],
+          "answer": 2,
+          "hint": "Digits 0–9.",
+          "explain": "10."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "110₂ in decimal is…",
+          "options": [
+            "110",
+            "3",
+            "6",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "4 + 2 = 6."
+        },
+        {
+          "q": "5 in binary is…",
+          "options": [
+            "110",
+            "11",
+            "100",
+            "101"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "4 + 1 = 101."
+        },
+        {
+          "q": "1000₂ in decimal is…",
+          "options": [
+            "8",
+            "1,000",
+            "4",
+            "16"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The 8s place."
+        },
+        {
+          "q": "9 in binary is…",
+          "options": [
+            "1010",
+            "111",
+            "1001",
+            "1100"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "8 + 1 = 1001."
+        },
+        {
+          "q": "11₂ + 1₂ =",
+          "options": [
+            "12",
+            "111",
+            "100",
+            "10"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "3 + 1 = 4 = 100₂."
+        },
+        {
+          "q": "10101₂ in decimal is…",
+          "options": [
+            "10,101",
+            "15",
+            "21",
+            "23"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "16 + 4 + 1 = 21."
+        },
+        {
+          "q": "How many different values can 3 bits represent?",
+          "options": [
+            "8",
+            "3",
+            "6",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2³ = 8."
+        },
+        {
+          "q": "15 in binary is…",
+          "options": [
+            "1110",
+            "10000",
+            "1111",
+            "1011"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "8+4+2+1."
         }
       ]
     },
@@ -1301,6 +3916,224 @@
           "answer": 1,
           "hint": "Free.",
           "explain": "Open-source."
+        },
+        {
+          "q": "Microsoft Excel is…",
+          "options": [
+            "system software",
+            "an operating system",
+            "hardware",
+            "application software"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Application."
+        },
+        {
+          "q": "A program that translates and runs code line by line is an…",
+          "options": [
+            "compiler",
+            "assembler only",
+            "interpreter",
+            "editor"
+          ],
+          "answer": 2,
+          "hint": "Translation.",
+          "explain": "Interpreter."
+        },
+        {
+          "q": "Software that comes built into hardware is…",
+          "options": [
+            "spreadsheet",
+            "game",
+            "browser",
+            "firmware"
+          ],
+          "answer": 3,
+          "hint": "Embedded.",
+          "explain": "Firmware."
+        },
+        {
+          "q": "Disk clean-up is an example of…",
+          "options": [
+            "application game",
+            "hardware",
+            "utility software",
+            "input"
+          ],
+          "answer": 2,
+          "hint": "Maintenance.",
+          "explain": "Utility."
+        },
+        {
+          "q": "Software you must pay for is…",
+          "options": [
+            "proprietary (commercial) software",
+            "open source always",
+            "freeware",
+            "malware"
+          ],
+          "answer": 0,
+          "hint": "Paid.",
+          "explain": "Proprietary."
+        },
+        {
+          "q": "Free software that you cannot change is…",
+          "options": [
+            "open source",
+            "commercial",
+            "freeware",
+            "shareware always"
+          ],
+          "answer": 2,
+          "hint": "Free.",
+          "explain": "Freeware."
+        },
+        {
+          "q": "Software you can try before paying is…",
+          "options": [
+            "shareware",
+            "malware",
+            "firmware",
+            "hardware"
+          ],
+          "answer": 0,
+          "hint": "Trial.",
+          "explain": "Shareware."
+        },
+        {
+          "q": "Windows is…",
+          "options": [
+            "application software",
+            "hardware",
+            "system software",
+            "firmware"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "System."
+        },
+        {
+          "q": "A game such as chess on a phone is…",
+          "options": [
+            "system software",
+            "firmware",
+            "application software",
+            "utility"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Application."
+        },
+        {
+          "q": "Device drivers help the OS to…",
+          "options": [
+            "type letters",
+            "communicate with hardware",
+            "draw pictures",
+            "send email"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Hardware control."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is application software?",
+          "options": [
+            "an operating system",
+            "a device driver",
+            "a school timetable app",
+            "firmware"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Apps do user tasks."
+        },
+        {
+          "q": "Software that runs the computer itself is…",
+          "options": [
+            "application software",
+            "freeware",
+            "malware",
+            "system software"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "System software controls hardware."
+        },
+        {
+          "q": "Machine code is written in…",
+          "options": [
+            "English",
+            "pictures",
+            "binary (0s and 1s)",
+            "Python"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Computers run binary."
+        },
+        {
+          "q": "Which is NOT application software?",
+          "options": [
+            "a device driver",
+            "a spreadsheet",
+            "a game",
+            "a web browser"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Drivers are system software."
+        },
+        {
+          "q": "Software that lets a printer work with the computer is a…",
+          "options": [
+            "spreadsheet",
+            "game",
+            "device driver",
+            "virus"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Drivers control hardware."
+        },
+        {
+          "q": "LibreOffice is an example of…",
+          "options": [
+            "open-source software",
+            "malware",
+            "firmware",
+            "hardware"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Its code is open."
+        },
+        {
+          "q": "Which is an example of firmware?",
+          "options": [
+            "Microsoft Word",
+            "a video game",
+            "a web page",
+            "a router’s built-in control software"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Firmware lives in hardware."
+        },
+        {
+          "q": "Which is system software?",
+          "options": [
+            "PowerPoint",
+            "Excel",
+            "a chess game",
+            "Linux"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Linux is an operating system."
         }
       ]
     },
@@ -1399,6 +4232,224 @@
           "answer": 3,
           "hint": "Safety.",
           "explain": "Backing up."
+        },
+        {
+          "q": "The shortcut for cut is…",
+          "options": [
+            "Ctrl+C",
+            "Ctrl+X",
+            "Ctrl+V",
+            "Ctrl+Z"
+          ],
+          "answer": 1,
+          "hint": "Cut.",
+          "explain": "Ctrl+X."
+        },
+        {
+          "q": "A file ending .mp4 is a…",
+          "options": [
+            "picture",
+            "video",
+            "document",
+            "spreadsheet"
+          ],
+          "answer": 1,
+          "hint": "Extension.",
+          "explain": "Video."
+        },
+        {
+          "q": "A folder inside another folder is a…",
+          "options": [
+            "file",
+            "drive",
+            "subfolder",
+            "icon only"
+          ],
+          "answer": 2,
+          "hint": "Nested.",
+          "explain": "Subfolder."
+        },
+        {
+          "q": "Renaming a file changes its…",
+          "options": [
+            "contents",
+            "name",
+            "size",
+            "type always"
+          ],
+          "answer": 1,
+          "hint": "Rename.",
+          "explain": "Name."
+        },
+        {
+          "q": "A good file name is…",
+          "options": [
+            "random letters",
+            "short and descriptive",
+            "very long with symbols",
+            "empty"
+          ],
+          "answer": 1,
+          "hint": "Naming.",
+          "explain": "Descriptive."
+        },
+        {
+          "q": "Moving a file means it…",
+          "options": [
+            "is copied twice",
+            "is deleted forever",
+            "leaves the old location",
+            "is printed"
+          ],
+          "answer": 2,
+          "hint": "Move.",
+          "explain": "Changes location."
+        },
+        {
+          "q": "A file ending .xlsx is a…",
+          "options": [
+            "picture",
+            "song",
+            "spreadsheet",
+            "video"
+          ],
+          "answer": 2,
+          "hint": "Extension.",
+          "explain": "Excel file."
+        },
+        {
+          "q": "Searching helps you to…",
+          "options": [
+            "find files quickly",
+            "delete all files",
+            "print",
+            "format the disk"
+          ],
+          "answer": 0,
+          "hint": "Find.",
+          "explain": "Find files."
+        },
+        {
+          "q": "Compressing files makes them…",
+          "options": [
+            "bigger",
+            "smaller",
+            "disappear",
+            "coloured"
+          ],
+          "answer": 1,
+          "hint": "Zip.",
+          "explain": "Smaller."
+        },
+        {
+          "q": "Emptying the Recycle Bin…",
+          "options": [
+            "restores files",
+            "copies files",
+            "permanently deletes files",
+            "prints files"
+          ],
+          "answer": 2,
+          "hint": "Delete.",
+          "explain": "Permanent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A file ending .pdf is a…",
+          "options": [
+            "song",
+            "document",
+            "video",
+            "program"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "PDFs are documents."
+        },
+        {
+          "q": "Which shortcut pastes a copied file?",
+          "options": [
+            "Ctrl+C",
+            "Ctrl+V",
+            "Ctrl+X",
+            "Ctrl+P"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ctrl+V pastes."
+        },
+        {
+          "q": "Which shortcut selects all files in a folder?",
+          "options": [
+            "Ctrl+X",
+            "Ctrl+A",
+            "Ctrl+P",
+            "Ctrl+Z"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A for all."
+        },
+        {
+          "q": "Making a .zip file of several files is…",
+          "options": [
+            "printing",
+            "compressing",
+            "formatting",
+            "booting"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Zipping compresses."
+        },
+        {
+          "q": "Which is the best name for a science essay file?",
+          "options": [
+            "Science_Essay_Term2.docx",
+            "aaa.docx",
+            "new.docx",
+            "123.docx"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Descriptive names help."
+        },
+        {
+          "q": "A file ending .mp3 is…",
+          "options": [
+            "a picture",
+            "an audio file",
+            "a spreadsheet",
+            "a presentation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "MP3 is audio."
+        },
+        {
+          "q": "Copying a file means…",
+          "options": [
+            "the original is deleted",
+            "a second copy is made",
+            "it is renamed",
+            "it is printed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Copying duplicates."
+        },
+        {
+          "q": "Organising files into folders helps you to…",
+          "options": [
+            "slow the computer",
+            "lose files",
+            "find them easily",
+            "delete files"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Folders organise work."
         }
       ]
     },
@@ -1497,6 +4548,224 @@
           "answer": 1,
           "hint": "Within.",
           "explain": "Animations."
+        },
+        {
+          "q": "Microsoft PowerPoint is…",
+          "options": [
+            "spreadsheet software",
+            "an operating system",
+            "presentation software",
+            "a browser"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Presentation."
+        },
+        {
+          "q": "A single page in a presentation is a…",
+          "options": [
+            "cell",
+            "slide",
+            "sheet",
+            "record"
+          ],
+          "answer": 1,
+          "hint": "Unit.",
+          "explain": "Slide."
+        },
+        {
+          "q": "Pressing F5 in PowerPoint…",
+          "options": [
+            "saves the file",
+            "starts the slide show",
+            "closes the program",
+            "prints"
+          ],
+          "answer": 1,
+          "hint": "Shortcut.",
+          "explain": "Slide show."
+        },
+        {
+          "q": "Too much text on a slide makes it…",
+          "options": [
+            "hard to read",
+            "easier to read",
+            "more colourful",
+            "shorter"
+          ],
+          "answer": 0,
+          "hint": "Design.",
+          "explain": "Cluttered."
+        },
+        {
+          "q": "A ready-made design for slides is a…",
+          "options": [
+            "template (theme)",
+            "transition",
+            "cell",
+            "macro"
+          ],
+          "answer": 0,
+          "hint": "Design.",
+          "explain": "Template."
+        },
+        {
+          "q": "Inserting a picture makes a slide more…",
+          "options": [
+            "boring",
+            "slow",
+            "visual",
+            "wordy"
+          ],
+          "answer": 2,
+          "hint": "Images.",
+          "explain": "Visual."
+        },
+        {
+          "q": "A good font size for slide text is at least…",
+          "options": [
+            "6 pt",
+            "8 pt",
+            "10 pt",
+            "24 pt"
+          ],
+          "answer": 3,
+          "hint": "Readability.",
+          "explain": "24 pt or more."
+        },
+        {
+          "q": "To add a new slide you click…",
+          "options": [
+            "Delete",
+            "Print",
+            "Save As",
+            "New Slide"
+          ],
+          "answer": 3,
+          "hint": "Menu.",
+          "explain": "New Slide."
+        },
+        {
+          "q": "A slide layout decides…",
+          "options": [
+            "where titles and content boxes go",
+            "the computer’s speed",
+            "the printer type",
+            "the file size only"
+          ],
+          "answer": 0,
+          "hint": "Layout.",
+          "explain": "Arrangement."
+        },
+        {
+          "q": "Contrasting text and background colours make slides…",
+          "options": [
+            "harder to read",
+            "slower",
+            "easier to read",
+            "smaller"
+          ],
+          "answer": 2,
+          "hint": "Design.",
+          "explain": "Readable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many main points should a slide ideally have?",
+          "options": [
+            "about three to six",
+            "thirty",
+            "none",
+            "one hundred"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Keep slides short."
+        },
+        {
+          "q": "Which key usually starts a slide show from the beginning?",
+          "options": [
+            "F1",
+            "Esc",
+            "Tab",
+            "F5"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "F5 starts the show."
+        },
+        {
+          "q": "A ready-made colour and font scheme for slides is a…",
+          "options": [
+            "transition",
+            "theme",
+            "cell",
+            "record"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Themes style slides."
+        },
+        {
+          "q": "Which is a good presentation tip?",
+          "options": [
+            "fill slides with long paragraphs",
+            "use few words and clear pictures",
+            "use tiny fonts",
+            "use clashing colours"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Keep slides simple."
+        },
+        {
+          "q": "The arrangement of placeholders on a slide is the…",
+          "options": [
+            "layout",
+            "transition",
+            "theme only",
+            "animation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Layouts arrange content."
+        },
+        {
+          "q": "Which key ends a slide show?",
+          "options": [
+            "F5",
+            "Esc",
+            "Enter",
+            "Shift"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Esc exits."
+        },
+        {
+          "q": "Which is NOT presentation software?",
+          "options": [
+            "PowerPoint",
+            "Google Slides",
+            "Excel",
+            "Keynote"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Excel is a spreadsheet."
+        },
+        {
+          "q": "Adding a picture to a slide is done with the…",
+          "options": [
+            "Save menu",
+            "Insert menu",
+            "Print menu",
+            "Delete key"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Insert adds objects."
         }
       ]
     },
@@ -1595,6 +4864,224 @@
           "answer": 1,
           "hint": "DBMS.",
           "explain": "Access."
+        },
+        {
+          "q": "A database is an organised collection of…",
+          "options": [
+            "furniture",
+            "data",
+            "printers",
+            "cables"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Data."
+        },
+        {
+          "q": "A table in a database stores data about…",
+          "options": [
+            "everything at once",
+            "one type of thing",
+            "only pictures",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Table.",
+          "explain": "One entity."
+        },
+        {
+          "q": "Arranging records in A–Z order is…",
+          "options": [
+            "deleting",
+            "sorting",
+            "printing",
+            "typing"
+          ],
+          "answer": 1,
+          "hint": "Order.",
+          "explain": "Sorting."
+        },
+        {
+          "q": "A form in a database is used to…",
+          "options": [
+            "enter data easily",
+            "delete the database",
+            "print money",
+            "play music"
+          ],
+          "answer": 0,
+          "hint": "Input.",
+          "explain": "Data entry."
+        },
+        {
+          "q": "A report in a database is used to…",
+          "options": [
+            "enter data",
+            "delete records",
+            "present data neatly",
+            "make sound"
+          ],
+          "answer": 2,
+          "hint": "Output.",
+          "explain": "Present data."
+        },
+        {
+          "q": "A student’s admission number is a good…",
+          "options": [
+            "primary key",
+            "sorting order",
+            "chart",
+            "font"
+          ],
+          "answer": 0,
+          "hint": "Unique.",
+          "explain": "Primary key."
+        },
+        {
+          "q": "The data type for a date of birth is…",
+          "options": [
+            "text only",
+            "number only",
+            "picture",
+            "date"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Date."
+        },
+        {
+          "q": "Finding records that match a condition is…",
+          "options": [
+            "formatting",
+            "printing",
+            "booting",
+            "filtering (querying)"
+          ],
+          "answer": 3,
+          "hint": "Search.",
+          "explain": "Filtering."
+        },
+        {
+          "q": "A school register of pupils can be kept in a…",
+          "options": [
+            "calculator",
+            "database",
+            "printer",
+            "speaker"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Database."
+        },
+        {
+          "q": "DBMS stands for…",
+          "options": [
+            "Data Byte Memory Storage",
+            "Database Management System",
+            "Digital Basic Machine System",
+            "Disk Backup Management Software"
+          ],
+          "answer": 1,
+          "hint": "Acronym.",
+          "explain": "DBMS."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many records are in a table listing 30 pupils, one per row?",
+          "options": [
+            "30",
+            "1",
+            "3",
+            "60"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One record per pupil."
+        },
+        {
+          "q": "Which data type suits a phone number with a leading zero?",
+          "options": [
+            "number",
+            "text",
+            "date",
+            "yes/no"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Text keeps leading zeros."
+        },
+        {
+          "q": "Which field would make the best primary key?",
+          "options": [
+            "First name",
+            "Age",
+            "Class",
+            "Student ID"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "IDs are unique."
+        },
+        {
+          "q": "Which field type stores Yes or No answers?",
+          "options": [
+            "Boolean (Yes/No)",
+            "text",
+            "date",
+            "currency"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yes/No fields are Boolean."
+        },
+        {
+          "q": "A database table of 25 pupils and 6 columns has how many fields?",
+          "options": [
+            "25",
+            "31",
+            "150",
+            "6"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Columns are fields."
+        },
+        {
+          "q": "Arranging records from highest to lowest score is…",
+          "options": [
+            "sorting in descending order",
+            "sorting in ascending order",
+            "filtering",
+            "deleting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Descending goes high to low."
+        },
+        {
+          "q": "Which is a good primary key for a library book?",
+          "options": [
+            "its colour",
+            "its title",
+            "its unique book ID",
+            "its author"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "IDs are unique."
+        },
+        {
+          "q": "Which data type suits school fees in naira?",
+          "options": [
+            "text",
+            "yes/no",
+            "currency",
+            "date"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Money uses currency type."
         }
       ]
     },
@@ -1693,6 +5180,224 @@
           "answer": 3,
           "hint": "Ownership.",
           "explain": "Copyright."
+        },
+        {
+          "q": "Paint is an example of…",
+          "options": [
+            "graphics software",
+            "a spreadsheet",
+            "an operating system",
+            "a database"
+          ],
+          "answer": 0,
+          "hint": "Drawing.",
+          "explain": "Graphics."
+        },
+        {
+          "q": "More pixels in an image means…",
+          "options": [
+            "lower quality",
+            "smaller file always",
+            "no colour",
+            "higher resolution"
+          ],
+          "answer": 3,
+          "hint": "Detail.",
+          "explain": "Resolution."
+        },
+        {
+          "q": "JPEG is a common…",
+          "options": [
+            "video file only",
+            "image file format",
+            "audio file",
+            "spreadsheet"
+          ],
+          "answer": 1,
+          "hint": "Format.",
+          "explain": "Image."
+        },
+        {
+          "q": "An image made of lines and shapes defined by maths is a…",
+          "options": [
+            "bitmap",
+            "pixel",
+            "vector graphic",
+            "GIF only"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Vector."
+        },
+        {
+          "q": "Enlarging a bitmap too much makes it…",
+          "options": [
+            "sharper",
+            "smaller",
+            "animated",
+            "blurry or pixelated"
+          ],
+          "answer": 3,
+          "hint": "Scaling.",
+          "explain": "Pixelated."
+        },
+        {
+          "q": "MP3 is a common…",
+          "options": [
+            "image format",
+            "text format",
+            "audio format",
+            "spreadsheet"
+          ],
+          "answer": 2,
+          "hint": "Format.",
+          "explain": "Audio."
+        },
+        {
+          "q": "Cropping an image…",
+          "options": [
+            "removes unwanted edges",
+            "adds sound",
+            "rotates it only",
+            "changes it to video"
+          ],
+          "answer": 0,
+          "hint": "Edit.",
+          "explain": "Trim edges."
+        },
+        {
+          "q": "Animation is…",
+          "options": [
+            "a still photo",
+            "a series of images shown quickly to create movement",
+            "a sound only",
+            "a text file"
+          ],
+          "answer": 1,
+          "hint": "Motion.",
+          "explain": "Moving images."
+        },
+        {
+          "q": "Copyright protects…",
+          "options": [
+            "creators’ work",
+            "stolen work",
+            "viruses",
+            "printers"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Creators."
+        },
+        {
+          "q": "Creative Commons images may be used…",
+          "options": [
+            "under the licence conditions",
+            "without any limits always",
+            "never",
+            "only for sale"
+          ],
+          "answer": 0,
+          "hint": "Licence.",
+          "explain": "Follow the licence."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An image 800 pixels wide and 600 high has how many pixels?",
+          "options": [
+            "1,400",
+            "480,000",
+            "48,000",
+            "140"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "800 × 600 = 480,000."
+        },
+        {
+          "q": "Which file type is an image?",
+          "options": [
+            ".png",
+            ".mp3",
+            ".docx",
+            ".xlsx"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "PNG is an image."
+        },
+        {
+          "q": "Which file type is best for an animated web image?",
+          "options": [
+            ".docx",
+            ".gif",
+            ".mp3",
+            ".xlsx"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "GIFs can animate."
+        },
+        {
+          "q": "Vector images can be resized…",
+          "options": [
+            "only smaller",
+            "never",
+            "without losing quality",
+            "by becoming blurry"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Vectors scale cleanly."
+        },
+        {
+          "q": "Turning a photo to face the other way is…",
+          "options": [
+            "cropping",
+            "printing",
+            "compressing",
+            "flipping (mirroring)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Flipping mirrors the image."
+        },
+        {
+          "q": "Software used to edit photos is…",
+          "options": [
+            "a spreadsheet",
+            "an image editor such as GIMP",
+            "a database",
+            "a compiler"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Image editors change photos."
+        },
+        {
+          "q": "When using a photo from the internet, you should…",
+          "options": [
+            "check permission and credit the source",
+            "claim it as yours",
+            "remove the watermark",
+            "sell it"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Respect copyright."
+        },
+        {
+          "q": "Each still picture in an animation is a…",
+          "options": [
+            "frame",
+            "pixel",
+            "vector",
+            "slide"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Frames make animation."
         }
       ]
     },
@@ -1791,6 +5496,224 @@
           "answer": 1,
           "hint": "Share.",
           "explain": "Sharing printers."
+        },
+        {
+          "q": "WAN stands for…",
+          "options": [
+            "Wide Area Network",
+            "Wireless Access Node",
+            "Web Area Network",
+            "World Application Net"
+          ],
+          "answer": 0,
+          "hint": "Acronym.",
+          "explain": "Wide Area Network."
+        },
+        {
+          "q": "LAN stands for…",
+          "options": [
+            "Large Access Network",
+            "Long Area Node",
+            "Local Application Net",
+            "Local Area Network"
+          ],
+          "answer": 3,
+          "hint": "Acronym.",
+          "explain": "Local Area Network."
+        },
+        {
+          "q": "Wi-Fi allows devices to connect…",
+          "options": [
+            "without cables",
+            "only with cables",
+            "only to printers",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "Wireless.",
+          "explain": "Wirelessly."
+        },
+        {
+          "q": "In a star topology, all devices connect to a…",
+          "options": [
+            "single long cable",
+            "ring",
+            "tree only",
+            "central switch or hub"
+          ],
+          "answer": 3,
+          "hint": "Shape.",
+          "explain": "Central device."
+        },
+        {
+          "q": "A network cable often used in LANs is…",
+          "options": [
+            "Ethernet cable",
+            "HDMI cable only",
+            "power cable",
+            "audio cable"
+          ],
+          "answer": 0,
+          "hint": "Cable.",
+          "explain": "Ethernet."
+        },
+        {
+          "q": "A server in a network…",
+          "options": [
+            "provides services to other computers",
+            "only prints",
+            "is a keyboard",
+            "is a monitor"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Serves clients."
+        },
+        {
+          "q": "Sharing one printer among many computers is a benefit of…",
+          "options": [
+            "viruses",
+            "networking",
+            "formatting",
+            "booting"
+          ],
+          "answer": 1,
+          "hint": "Benefit.",
+          "explain": "Networks share resources."
+        },
+        {
+          "q": "A disadvantage of networks is that…",
+          "options": [
+            "files can be shared",
+            "printers can be shared",
+            "communication is faster",
+            "viruses can spread quickly"
+          ],
+          "answer": 3,
+          "hint": "Risk.",
+          "explain": "Viruses spread."
+        },
+        {
+          "q": "A network covering a city is a…",
+          "options": [
+            "MAN",
+            "LAN",
+            "PAN",
+            "WAN only"
+          ],
+          "answer": 0,
+          "hint": "Size.",
+          "explain": "Metropolitan area network."
+        },
+        {
+          "q": "An IP address identifies a…",
+          "options": [
+            "file type",
+            "device on a network",
+            "printer brand",
+            "keyboard key"
+          ],
+          "answer": 1,
+          "hint": "Address.",
+          "explain": "Device."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A network connecting computers across countries is a…",
+          "options": [
+            "LAN",
+            "WAN",
+            "PAN",
+            "MAN"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "WANs span large areas."
+        },
+        {
+          "q": "Which device sends data only to the computer it is meant for in a LAN?",
+          "options": [
+            "speaker",
+            "scanner",
+            "monitor",
+            "switch"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Switches direct data."
+        },
+        {
+          "q": "In which topology do all devices connect to a central device?",
+          "options": [
+            "bus",
+            "star",
+            "ring",
+            "mesh"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Star uses a central hub."
+        },
+        {
+          "q": "A computer that requests services from a server is a…",
+          "options": [
+            "client",
+            "router",
+            "hub",
+            "switch"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Clients use servers."
+        },
+        {
+          "q": "Wi-Fi is a type of…",
+          "options": [
+            "printer",
+            "wireless connection",
+            "storage device",
+            "operating system"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wi-Fi is wireless."
+        },
+        {
+          "q": "A router is used to…",
+          "options": [
+            "print documents",
+            "store files",
+            "type text",
+            "connect a network to the internet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Routers link networks."
+        },
+        {
+          "q": "A benefit of networking in a school is…",
+          "options": [
+            "spreading viruses",
+            "slower work",
+            "sharing printers and files",
+            "more cables only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Networks share resources."
+        },
+        {
+          "q": "In a ring topology, data travels…",
+          "options": [
+            "around a loop from device to device",
+            "to a central hub only",
+            "nowhere",
+            "along a tree"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rings pass data around."
         }
       ]
     },
@@ -1889,6 +5812,224 @@
           "answer": 2,
           "hint": "Later.",
           "explain": "Drafts."
+        },
+        {
+          "q": "CC in an email means…",
+          "options": [
+            "computer code",
+            "carbon copy",
+            "cancel copy",
+            "clear content"
+          ],
+          "answer": 1,
+          "hint": "Copy.",
+          "explain": "Carbon copy."
+        },
+        {
+          "q": "Received emails appear in the…",
+          "options": [
+            "outbox",
+            "drafts",
+            "inbox",
+            "trash"
+          ],
+          "answer": 2,
+          "hint": "Folder.",
+          "explain": "Inbox."
+        },
+        {
+          "q": "Sent emails are stored in…",
+          "options": [
+            "Inbox",
+            "Sent Items",
+            "Spam",
+            "Drafts"
+          ],
+          "answer": 1,
+          "hint": "Folder.",
+          "explain": "Sent Items."
+        },
+        {
+          "q": "The subject line of an email should…",
+          "options": [
+            "be left empty",
+            "contain your password",
+            "be very long",
+            "briefly say what the email is about"
+          ],
+          "answer": 3,
+          "hint": "Clarity.",
+          "explain": "Summarise."
+        },
+        {
+          "q": "Replying to all recipients uses…",
+          "options": [
+            "Forward",
+            "Delete",
+            "Archive",
+            "Reply All"
+          ],
+          "answer": 3,
+          "hint": "Button.",
+          "explain": "Reply All."
+        },
+        {
+          "q": "Sending an email you received to someone else is…",
+          "options": [
+            "forwarding",
+            "replying",
+            "deleting",
+            "drafting"
+          ],
+          "answer": 0,
+          "hint": "Pass on.",
+          "explain": "Forward."
+        },
+        {
+          "q": "Writing an email in ALL CAPITALS looks like…",
+          "options": [
+            "shouting",
+            "whispering",
+            "smiling",
+            "politeness"
+          ],
+          "answer": 0,
+          "hint": "Netiquette.",
+          "explain": "Shouting."
+        },
+        {
+          "q": "A valid email address looks like…",
+          "options": [
+            "ada.school.ng",
+            "@ada",
+            "ada@",
+            "ada@school.ng"
+          ],
+          "answer": 3,
+          "hint": "Format.",
+          "explain": "name@domain."
+        },
+        {
+          "q": "Video calling allows people to…",
+          "options": [
+            "send only letters",
+            "print photos",
+            "see and talk to each other online",
+            "store files"
+          ],
+          "answer": 2,
+          "hint": "Communication.",
+          "explain": "Face to face online."
+        },
+        {
+          "q": "You should open attachments only when…",
+          "options": [
+            "you trust the sender",
+            "they come from strangers",
+            "always",
+            "they say \"urgent prize\""
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Trusted senders."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "BCC in an email means…",
+          "options": [
+            "big carbon copy",
+            "blind carbon copy",
+            "basic computer code",
+            "blocked contact"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "BCC hides recipients."
+        },
+        {
+          "q": "Which part of an email address comes after the @?",
+          "options": [
+            "the domain",
+            "the username",
+            "the password",
+            "the subject"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The domain follows @."
+        },
+        {
+          "q": "Unwanted bulk emails go to the…",
+          "options": [
+            "spam (junk) folder",
+            "inbox",
+            "drafts",
+            "outbox"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Spam filters catch junk."
+        },
+        {
+          "q": "Deleted emails usually go first to the…",
+          "options": [
+            "Trash (Deleted Items)",
+            "Inbox",
+            "Drafts",
+            "Sent Items"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Deleted mail goes to Trash."
+        },
+        {
+          "q": "Which is good netiquette?",
+          "options": [
+            "typing in all capitals",
+            "insulting people",
+            "writing politely and clearly",
+            "spamming"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Be polite online."
+        },
+        {
+          "q": "What does the “To” field contain?",
+          "options": [
+            "the message text",
+            "the main recipient’s address",
+            "the attachment",
+            "the subject"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "“To” names the recipient."
+        },
+        {
+          "q": "Which is a video-calling app?",
+          "options": [
+            "Excel",
+            "Paint",
+            "Notepad",
+            "Zoom"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Zoom supports video calls."
+        },
+        {
+          "q": "Which part of an email tells the reader what it is about?",
+          "options": [
+            "subject line",
+            "attachment",
+            "BCC",
+            "signature"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The subject summarises."
         }
       ]
     },
@@ -1987,6 +6128,224 @@
           "answer": 1,
           "hint": "Extra step.",
           "explain": "Second check."
+        },
+        {
+          "q": "A virus is a program that…",
+          "options": [
+            "cleans the computer",
+            "damages files or spreads to other computers",
+            "speeds up the internet",
+            "prints documents"
+          ],
+          "answer": 1,
+          "hint": "Malware.",
+          "explain": "Harmful."
+        },
+        {
+          "q": "Antivirus software should be…",
+          "options": [
+            "never updated",
+            "uninstalled",
+            "shared",
+            "kept up to date"
+          ],
+          "answer": 3,
+          "hint": "Updates.",
+          "explain": "Up to date."
+        },
+        {
+          "q": "Spyware…",
+          "options": [
+            "cleans files",
+            "speeds up games",
+            "secretly collects your information",
+            "prints"
+          ],
+          "answer": 2,
+          "hint": "Spying.",
+          "explain": "Steals data."
+        },
+        {
+          "q": "Hacking is…",
+          "options": [
+            "fixing a printer",
+            "typing fast",
+            "backing up",
+            "gaining unauthorised access to a computer"
+          ],
+          "answer": 3,
+          "hint": "Access.",
+          "explain": "Unauthorised access."
+        },
+        {
+          "q": "A computer worm…",
+          "options": [
+            "spreads by itself across networks",
+            "needs no computer",
+            "is hardware",
+            "prints"
+          ],
+          "answer": 0,
+          "hint": "Self-spreading.",
+          "explain": "Spreads itself."
+        },
+        {
+          "q": "Backing up data protects against…",
+          "options": [
+            "faster typing",
+            "more colour",
+            "louder sound",
+            "data loss"
+          ],
+          "answer": 3,
+          "hint": "Recovery.",
+          "explain": "Loss."
+        },
+        {
+          "q": "Software updates often fix…",
+          "options": [
+            "security holes",
+            "the keyboard",
+            "the monitor",
+            "the mouse"
+          ],
+          "answer": 0,
+          "hint": "Patches.",
+          "explain": "Vulnerabilities."
+        },
+        {
+          "q": "Plugging in an unknown flash drive can…",
+          "options": [
+            "spread viruses",
+            "improve security",
+            "clean the PC",
+            "print files"
+          ],
+          "answer": 0,
+          "hint": "Risk.",
+          "explain": "Infection."
+        },
+        {
+          "q": "Encrypting data means…",
+          "options": [
+            "scrambling it so only authorised people can read it",
+            "deleting it",
+            "printing it",
+            "copying it"
+          ],
+          "answer": 0,
+          "hint": "Protection.",
+          "explain": "Scramble."
+        },
+        {
+          "q": "Adware shows…",
+          "options": [
+            "security warnings only",
+            "spreadsheets",
+            "maps",
+            "unwanted adverts"
+          ],
+          "answer": 3,
+          "hint": "Ads.",
+          "explain": "Adverts."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Software that protects a computer from viruses is…",
+          "options": [
+            "a spreadsheet",
+            "a browser",
+            "a game",
+            "antivirus"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Antivirus detects malware."
+        },
+        {
+          "q": "Malicious software is called…",
+          "options": [
+            "firmware",
+            "hardware",
+            "freeware",
+            "malware"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mal = bad."
+        },
+        {
+          "q": "Which helps keep a computer secure?",
+          "options": [
+            "sharing passwords",
+            "installing updates regularly",
+            "opening unknown attachments",
+            "turning off antivirus"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Updates fix holes."
+        },
+        {
+          "q": "Malware that secretly records your keystrokes is…",
+          "options": [
+            "antivirus",
+            "a firewall",
+            "a driver",
+            "spyware"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Spyware spies."
+        },
+        {
+          "q": "Why should you lock your computer when you leave it?",
+          "options": [
+            "to save ink",
+            "to cool the CPU",
+            "to print faster",
+            "to stop others using your account"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Locking protects your account."
+        },
+        {
+          "q": "Phishing emails often try to make you…",
+          "options": [
+            "update antivirus",
+            "back up files",
+            "log out",
+            "click a link and enter your password"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Phishing steals details."
+        },
+        {
+          "q": "A strong password should be changed…",
+          "options": [
+            "every minute",
+            "if you think it has been seen",
+            "never",
+            "only by strangers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Change compromised passwords."
+        },
+        {
+          "q": "Two-step verification usually sends a code to your…",
+          "options": [
+            "printer",
+            "keyboard",
+            "phone",
+            "monitor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Codes go to your phone."
         }
       ]
     },
@@ -2085,6 +6444,224 @@
           "answer": 1,
           "hint": "Ends.",
           "explain": "Finite steps."
+        },
+        {
+          "q": "An algorithm should be…",
+          "options": [
+            "random",
+            "endless",
+            "clear and in the correct order",
+            "vague"
+          ],
+          "answer": 2,
+          "hint": "Quality.",
+          "explain": "Clear steps."
+        },
+        {
+          "q": "A parallelogram in a flowchart shows…",
+          "options": [
+            "input or output",
+            "a decision",
+            "start",
+            "a process"
+          ],
+          "answer": 0,
+          "hint": "Shape.",
+          "explain": "I/O."
+        },
+        {
+          "q": "A flowchart is a…",
+          "options": [
+            "spreadsheet",
+            "photo",
+            "diagram of an algorithm",
+            "song"
+          ],
+          "answer": 2,
+          "hint": "Picture.",
+          "explain": "Diagram."
+        },
+        {
+          "q": "Pseudocode is…",
+          "options": [
+            "a virus",
+            "machine code only",
+            "a picture",
+            "an algorithm written in plain, code-like English"
+          ],
+          "answer": 3,
+          "hint": "Writing.",
+          "explain": "Code-like English."
+        },
+        {
+          "q": "A decision box usually has…",
+          "options": [
+            "no exits",
+            "five exits",
+            "one input only",
+            "two exits (yes/no)"
+          ],
+          "answer": 3,
+          "hint": "Branches.",
+          "explain": "Yes/No."
+        },
+        {
+          "q": "Making tea is an example of…",
+          "options": [
+            "an everyday algorithm",
+            "a virus",
+            "a database",
+            "a network"
+          ],
+          "answer": 0,
+          "hint": "Steps.",
+          "explain": "Ordered steps."
+        },
+        {
+          "q": "An algorithm must end. This is called being…",
+          "options": [
+            "infinite",
+            "random",
+            "finite",
+            "circular"
+          ],
+          "answer": 2,
+          "hint": "Property.",
+          "explain": "Finite."
+        },
+        {
+          "q": "Testing an algorithm with sample data is…",
+          "options": [
+            "formatting",
+            "booting",
+            "dry running (tracing)",
+            "compressing"
+          ],
+          "answer": 2,
+          "hint": "Check.",
+          "explain": "Trace table."
+        },
+        {
+          "q": "A connector in a flowchart is a…",
+          "options": [
+            "diamond",
+            "small circle",
+            "oval",
+            "rectangle"
+          ],
+          "answer": 1,
+          "hint": "Join.",
+          "explain": "Circle."
+        },
+        {
+          "q": "Which comes first in an algorithm to add two numbers?",
+          "options": [
+            "input the numbers",
+            "output the sum",
+            "stop",
+            "print the result"
+          ],
+          "answer": 0,
+          "hint": "Order.",
+          "explain": "Input first."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In a flowchart, a process box would contain…",
+          "options": [
+            "Start",
+            "Is x > 5?",
+            "Input name",
+            "total = a + b"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Calculations go in process boxes."
+        },
+        {
+          "q": "An algorithm written in structured English is…",
+          "options": [
+            "machine code",
+            "pseudocode",
+            "binary",
+            "a flowchart"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Pseudocode is code-like English."
+        },
+        {
+          "q": "An oval containing “Stop” marks…",
+          "options": [
+            "a decision",
+            "the end of the algorithm",
+            "an input",
+            "a calculation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ovals are terminals."
+        },
+        {
+          "q": "A decision box such as “Is age ≥ 18?” has exits labelled…",
+          "options": [
+            "Start and Stop",
+            "Yes and No",
+            "Input and Output",
+            "1, 2 and 3"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Decisions branch two ways."
+        },
+        {
+          "q": "Following an algorithm by hand with test values is…",
+          "options": [
+            "compiling",
+            "formatting",
+            "booting",
+            "dry running"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dry runs check logic."
+        },
+        {
+          "q": "Each step in an algorithm must be…",
+          "options": [
+            "vague",
+            "random",
+            "clear and unambiguous",
+            "optional"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Steps must be precise."
+        },
+        {
+          "q": "In a flowchart, arrows show…",
+          "options": [
+            "errors",
+            "data types",
+            "the order of steps",
+            "colours"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Arrows show flow."
+        },
+        {
+          "q": "The correct order for “add two numbers” is…",
+          "options": [
+            "output, add, input",
+            "input, add, output",
+            "add, output, input",
+            "output, input, add"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Input, process, output."
         }
       ]
     },
@@ -2183,6 +6760,224 @@
           "answer": 3,
           "hint": "Integer.",
           "explain": "Number."
+        },
+        {
+          "q": "In Python, x = 5 creates a…",
+          "options": [
+            "loop",
+            "function",
+            "comment",
+            "variable"
+          ],
+          "answer": 3,
+          "hint": "Storage.",
+          "explain": "Variable."
+        },
+        {
+          "q": "print(7 + 3) outputs…",
+          "options": [
+            "10",
+            "73",
+            "7 + 3",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Add.",
+          "explain": "10."
+        },
+        {
+          "q": "print(9 // 2) outputs…",
+          "options": [
+            "4.5",
+            "5",
+            "4",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "Integer division.",
+          "explain": "4."
+        },
+        {
+          "q": "input() is used to…",
+          "options": [
+            "get data from the user",
+            "print output",
+            "end the program",
+            "make a loop"
+          ],
+          "answer": 0,
+          "hint": "Input.",
+          "explain": "Read input."
+        },
+        {
+          "q": "print(\"Hello \" + \"Ada\") outputs…",
+          "options": [
+            "Hello + Ada",
+            "Hello Ada",
+            "HelloAda",
+            "\"Hello Ada\""
+          ],
+          "answer": 1,
+          "hint": "Join.",
+          "explain": "Joined strings."
+        },
+        {
+          "q": "print(2 ** 3) outputs…",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "23"
+          ],
+          "answer": 1,
+          "hint": "Power.",
+          "explain": "2³ = 8."
+        },
+        {
+          "q": "Text in Python is called a…",
+          "options": [
+            "integer",
+            "float",
+            "string",
+            "boolean"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "String."
+        },
+        {
+          "q": "3.5 is a…",
+          "options": [
+            "float",
+            "integer",
+            "string",
+            "boolean"
+          ],
+          "answer": 0,
+          "hint": "Decimal.",
+          "explain": "Float."
+        },
+        {
+          "q": "True and False are…",
+          "options": [
+            "strings",
+            "integers",
+            "Boolean values",
+            "floats"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Booleans."
+        },
+        {
+          "q": "name = input() stores the user’s typing as a…",
+          "options": [
+            "integer",
+            "float",
+            "string",
+            "list always"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "String."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "print(5 * 2) outputs…",
+          "options": [
+            "52",
+            "7",
+            "10",
+            "25"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "5 × 2 = 10."
+        },
+        {
+          "q": "print(17 % 5) outputs…",
+          "options": [
+            "3",
+            "2",
+            "3.4",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "17 ÷ 5 leaves 2."
+        },
+        {
+          "q": "print(7 // 2) outputs…",
+          "options": [
+            "3.5",
+            "4",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Floor division gives 3."
+        },
+        {
+          "q": "Which Python function reads what the user types?",
+          "options": [
+            "print()",
+            "len()",
+            "input()",
+            "int()"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "input() reads text."
+        },
+        {
+          "q": "print(3 ** 2) outputs…",
+          "options": [
+            "9",
+            "6",
+            "5",
+            "32"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "3² = 9."
+        },
+        {
+          "q": "The value 42 is an…",
+          "options": [
+            "string",
+            "float",
+            "integer",
+            "boolean"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Whole numbers are integers."
+        },
+        {
+          "q": "age = 12 then print(age + 1) outputs…",
+          "options": [
+            "121",
+            "13",
+            "age + 1",
+            "12"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "12 + 1 = 13."
+        },
+        {
+          "q": "float(\"2.5\") converts text to a…",
+          "options": [
+            "whole number",
+            "boolean",
+            "list",
+            "decimal number"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Floats are decimals."
         }
       ]
     },
@@ -2281,6 +7076,224 @@
           "answer": 2,
           "hint": "Another condition.",
           "explain": "Else if."
+        },
+        {
+          "q": "range(1, 4) produces…",
+          "options": [
+            "1, 2, 3, 4",
+            "0, 1, 2, 3",
+            "4",
+            "1, 2, 3"
+          ],
+          "answer": 3,
+          "hint": "Stop is excluded.",
+          "explain": "1, 2, 3."
+        },
+        {
+          "q": "else runs when…",
+          "options": [
+            "the if condition is false",
+            "the if condition is true",
+            "always",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "Selection.",
+          "explain": "Condition false."
+        },
+        {
+          "q": "The comparison operator for \"equal to\" in Python is…",
+          "options": [
+            "=",
+            "==",
+            "!=",
+            "=>"
+          ],
+          "answer": 1,
+          "hint": "Compare.",
+          "explain": "==."
+        },
+        {
+          "q": "!= means…",
+          "options": [
+            "equal to",
+            "not equal to",
+            "greater than",
+            "less than"
+          ],
+          "answer": 1,
+          "hint": "Operator.",
+          "explain": "Not equal."
+        },
+        {
+          "q": "A for loop is best when…",
+          "options": [
+            "you never repeat",
+            "the condition is unknown",
+            "you know how many times to repeat",
+            "you want an error"
+          ],
+          "answer": 2,
+          "hint": "Count.",
+          "explain": "Known count."
+        },
+        {
+          "q": "break inside a loop…",
+          "options": [
+            "stops the loop",
+            "restarts the program",
+            "prints",
+            "skips nothing"
+          ],
+          "answer": 0,
+          "hint": "Exit.",
+          "explain": "Ends loop."
+        },
+        {
+          "q": "for i in range(2): print(\"Hi\") prints Hi…",
+          "options": [
+            "1 time",
+            "3 times",
+            "0 times",
+            "2 times"
+          ],
+          "answer": 3,
+          "hint": "Count.",
+          "explain": "Twice."
+        },
+        {
+          "q": "x = 7. if x > 10: print(\"Big\") else: print(\"Small\") prints…",
+          "options": [
+            "Small",
+            "Big",
+            "nothing",
+            "7"
+          ],
+          "answer": 0,
+          "hint": "Condition.",
+          "explain": "Small."
+        },
+        {
+          "q": "Indentation in Python shows…",
+          "options": [
+            "which lines belong to a block",
+            "colours",
+            "comments",
+            "errors only"
+          ],
+          "answer": 0,
+          "hint": "Blocks.",
+          "explain": "Block structure."
+        },
+        {
+          "q": "while count < 3 keeps looping while count is…",
+          "options": [
+            "3 or more",
+            "exactly 3",
+            "negative only",
+            "less than 3"
+          ],
+          "answer": 3,
+          "hint": "Condition.",
+          "explain": "Below 3."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "range(5) produces how many values?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "0, 1, 2, 3, 4."
+        },
+        {
+          "q": "x = 12. if x > 10: print(\"Big\") prints…",
+          "options": [
+            "Small",
+            "nothing",
+            "12",
+            "Big"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "12 > 10 is true."
+        },
+        {
+          "q": "Which operator means \"greater than or equal to\"?",
+          "options": [
+            "=>",
+            ">",
+            "==",
+            ">="
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": ">= is greater-or-equal."
+        },
+        {
+          "q": "Which keyword stops a loop early?",
+          "options": [
+            "stop",
+            "break",
+            "end",
+            "exit"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "break exits the loop."
+        },
+        {
+          "q": "for i in range(3): print(\"*\") prints how many stars?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three repetitions."
+        },
+        {
+          "q": "A loop that repeats a known number of times is usually a…",
+          "options": [
+            "while True loop",
+            "if statement",
+            "for loop",
+            "comment"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "for loops count."
+        },
+        {
+          "q": "In Python, == is used to…",
+          "options": [
+            "assign a value",
+            "compare two values",
+            "add numbers",
+            "write a comment"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "== tests equality."
+        },
+        {
+          "q": "x = 4. if x % 2 == 0: print(\"Even\") else: print(\"Odd\") prints…",
+          "options": [
+            "Even",
+            "Odd",
+            "4",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "4 is even."
         }
       ]
     },
@@ -2379,6 +7392,224 @@
           "answer": 3,
           "hint": "Code.",
           "explain": "Software developer."
+        },
+        {
+          "q": "A person who designs websites is a…",
+          "options": [
+            "web designer",
+            "plumber",
+            "pilot",
+            "chef"
+          ],
+          "answer": 0,
+          "hint": "Career.",
+          "explain": "Web designer."
+        },
+        {
+          "q": "A person who manages a database is a…",
+          "options": [
+            "database administrator",
+            "network cable seller",
+            "typist only",
+            "printer"
+          ],
+          "answer": 0,
+          "hint": "Career.",
+          "explain": "DBA."
+        },
+        {
+          "q": "A person who looks after an organisation’s network is a…",
+          "options": [
+            "web designer",
+            "network administrator",
+            "chef",
+            "tailor"
+          ],
+          "answer": 1,
+          "hint": "Career.",
+          "explain": "Network admin."
+        },
+        {
+          "q": "Using someone’s Wi-Fi without permission is…",
+          "options": [
+            "encouraged",
+            "required",
+            "always legal",
+            "unethical"
+          ],
+          "answer": 3,
+          "hint": "Ethics.",
+          "explain": "Wrong."
+        },
+        {
+          "q": "Privacy means…",
+          "options": [
+            "keeping personal information safe",
+            "sharing everything",
+            "posting passwords",
+            "hacking"
+          ],
+          "answer": 0,
+          "hint": "Ethics.",
+          "explain": "Personal info safe."
+        },
+        {
+          "q": "Downloading pirated movies is…",
+          "options": [
+            "legal",
+            "encouraged",
+            "safe",
+            "illegal"
+          ],
+          "answer": 3,
+          "hint": "Law.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "A data analyst…",
+          "options": [
+            "studies data to find useful information",
+            "repairs cars",
+            "cooks meals",
+            "builds houses"
+          ],
+          "answer": 0,
+          "hint": "Career.",
+          "explain": "Analyses data."
+        },
+        {
+          "q": "Spending too long on computers can cause…",
+          "options": [
+            "stronger eyes",
+            "taller height",
+            "eye strain and back pain",
+            "better posture"
+          ],
+          "answer": 2,
+          "hint": "Health.",
+          "explain": "Strain."
+        },
+        {
+          "q": "Citing your sources helps avoid…",
+          "options": [
+            "piracy only",
+            "plagiarism",
+            "viruses",
+            "hacking"
+          ],
+          "answer": 1,
+          "hint": "Ethics.",
+          "explain": "Plagiarism."
+        },
+        {
+          "q": "A computer engineer…",
+          "options": [
+            "designs and builds computer hardware",
+            "sells food",
+            "drives buses",
+            "teaches swimming"
+          ],
+          "answer": 0,
+          "hint": "Career.",
+          "explain": "Hardware."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A person who designs and builds mobile apps is an…",
+          "options": [
+            "app developer",
+            "electrician",
+            "tailor",
+            "mechanic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "App developers write apps."
+        },
+        {
+          "q": "A person who creates animations and visual designs is a…",
+          "options": [
+            "database administrator",
+            "network engineer",
+            "graphic designer (animator)",
+            "technician"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Designers create visuals."
+        },
+        {
+          "q": "Hacking into someone’s account is…",
+          "options": [
+            "illegal and unethical",
+            "a hobby",
+            "allowed",
+            "a career requirement"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unauthorised access is a crime."
+        },
+        {
+          "q": "Copying a classmate’s essay and handing it in as your own is…",
+          "options": [
+            "piracy",
+            "hacking",
+            "plagiarism",
+            "phishing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is plagiarism."
+        },
+        {
+          "q": "The Nigerian Cybercrimes Act was passed in…",
+          "options": [
+            "2015",
+            "1999",
+            "2003",
+            "2020"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The Cybercrimes Act is from 2015."
+        },
+        {
+          "q": "A person who fixes and maintains computer hardware is a…",
+          "options": [
+            "computer technician",
+            "web designer",
+            "data analyst",
+            "programmer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Technicians repair hardware."
+        },
+        {
+          "q": "Which is an ethical use of computers?",
+          "options": [
+            "spreading fake news",
+            "hacking accounts",
+            "sharing pirated films",
+            "protecting other people’s privacy"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Respect privacy."
+        },
+        {
+          "q": "Sitting with good posture at a computer helps to prevent…",
+          "options": [
+            "better grades",
+            "faster internet",
+            "back and neck pain",
+            "viruses"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ergonomics protects health."
         }
       ]
     }

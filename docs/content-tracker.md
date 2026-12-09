@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **7220** StudyMate practice · **2112** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **7460** StudyMate practice · **2304** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -281,7 +281,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Business Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Civic Education** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **French** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -423,32 +423,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Computer parts | 25 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Operating systems | 25 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Word processing | 25 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Spreadsheets | 25 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Internet and safety | 25 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Introduction to programming | 25 min | ✅ | 5 | — | ✅ Complete |
-| 7 | History of computing | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Classification of computers | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Input and output devices | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Storage devices and memory | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | The CPU and how computers process data | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Number systems: binary | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Computer software | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | File management | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Presentation software | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Databases | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Graphics and multimedia | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Computer networks | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Email and online communication | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Computer viruses and security | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Algorithms and flowcharts | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Programming with Python | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Selection and loops in programming | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | ICT careers and computer ethics | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Computer parts | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Operating systems | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Word processing | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Spreadsheets | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Internet and safety | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Introduction to programming | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | History of computing | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Classification of computers | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Input and output devices | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Storage devices and memory | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | The CPU and how computers process data | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Number systems: binary | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Computer software | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | File management | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Presentation software | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Databases | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Graphics and multimedia | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Computer networks | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Email and online communication | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Computer viruses and security | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Algorithms and flowcharts | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Programming with Python | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Selection and loops in programming | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | ICT careers and computer ethics | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
