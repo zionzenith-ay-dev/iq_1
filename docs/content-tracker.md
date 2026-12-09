@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **5060** StudyMate practice · **384** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **5300** StudyMate practice · **576** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -34,7 +34,7 @@ Practice and quiz questions written: **5060** StudyMate practice · **384** Stud
 
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
-| **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
@@ -46,32 +46,32 @@ Practice and quiz questions written: **5060** StudyMate practice · **384** Stud
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Living and non-living things | 20 min | ✅ | 5 | — | ✅ Complete |
-| 2 | The human body and health | 20 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Basic computer studies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Our five senses | 15 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Water and its uses | 15 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Day and night, the sun and the moon | 15 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Keeping clean and safe | 15 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Animals and their homes | 15 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Plants and animals | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Materials | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Weather and the environment | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Food and nutrition | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Soil | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Air and its properties | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Solids, liquids and gases | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Computer parts and uses | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Energy, light and sound | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Simple machines | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Electricity and magnetism | 25 min | ✅ | 5 | — | ✅ Complete |
-| 20 | The solar system | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Human body systems | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Ecosystems and food chains | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Pollution and conservation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | The internet and digital safety | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Living and non-living things | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | The human body and health | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Basic computer studies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Our five senses | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Water and its uses | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Day and night, the sun and the moon | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Keeping clean and safe | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Animals and their homes | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Plants and animals | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Materials | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Weather and the environment | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Food and nutrition | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Soil | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Air and its properties | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Solids, liquids and gases | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Computer parts and uses | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Energy, light and sound | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Simple machines | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Electricity and magnetism | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | The solar system | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Human body systems | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Ecosystems and food chains | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Pollution and conservation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | The internet and digital safety | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

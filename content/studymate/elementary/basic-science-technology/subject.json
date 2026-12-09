@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 1,
           "hint": "Look for the group with nothing that grows.",
           "explain": "A pen, a rock and a spoon cannot feed, grow or breathe."
+        },
+        {
+          "q": "Which of these can grow on its own: a stone, a chair, a puppy or a cup?",
+          "options": [
+            "a stone",
+            "a chair",
+            "a cup",
+            "a puppy"
+          ],
+          "answer": 3,
+          "hint": "Living things grow.",
+          "explain": "A puppy grows into a dog; the others do not grow."
+        },
+        {
+          "q": "Which of these is non-living?",
+          "options": [
+            "a table",
+            "a goat",
+            "a mango tree",
+            "a child"
+          ],
+          "answer": 0,
+          "hint": "It shows no signs of life.",
+          "explain": "A table cannot feed, grow or breathe."
+        },
+        {
+          "q": "Why is a mango tree a living thing?",
+          "options": [
+            "It grows, feeds and makes seeds",
+            "It is tall",
+            "It is green",
+            "It stands still"
+          ],
+          "answer": 0,
+          "hint": "Think of the signs of life.",
+          "explain": "Trees grow, make food and reproduce."
+        },
+        {
+          "q": "Getting rid of waste from the body is called…",
+          "options": [
+            "breathing",
+            "feeding",
+            "moving",
+            "excretion"
+          ],
+          "answer": 3,
+          "hint": "One of the signs of life.",
+          "explain": "Excretion removes waste."
+        },
+        {
+          "q": "A plant turning towards light shows that living things…",
+          "options": [
+            "excrete",
+            "melt",
+            "break",
+            "respond"
+          ],
+          "answer": 3,
+          "hint": "Reacting to changes.",
+          "explain": "Responding to light is a sign of life."
+        },
+        {
+          "q": "Which needs food to stay alive?",
+          "options": [
+            "a bicycle",
+            "a hen",
+            "a stone",
+            "a bucket"
+          ],
+          "answer": 1,
+          "hint": "Living things feed.",
+          "explain": "A hen must eat to live."
+        },
+        {
+          "q": "Which group has only living things?",
+          "options": [
+            "dog, stone, fish",
+            "dog, grass, fish",
+            "car, grass, chair",
+            "book, cup, sand"
+          ],
+          "answer": 1,
+          "hint": "Check every item.",
+          "explain": "Dog, grass and fish are all alive."
+        },
+        {
+          "q": "A hen laying eggs that hatch into chicks shows…",
+          "options": [
+            "excretion",
+            "breathing",
+            "feeding",
+            "reproduction"
+          ],
+          "answer": 3,
+          "hint": "Making young ones.",
+          "explain": "Producing young is reproduction."
+        },
+        {
+          "q": "Which is NOT a sign of life?",
+          "options": [
+            "breathing",
+            "growing",
+            "feeding",
+            "being shiny"
+          ],
+          "answer": 3,
+          "hint": "Living things do certain things.",
+          "explain": "Being shiny is not a sign of life."
+        },
+        {
+          "q": "A rock rolls down a hill. Is it living?",
+          "options": [
+            "Yes, because it moved",
+            "Yes, because it is big",
+            "No, it moved only because something pushed it",
+            "No, because it is brown"
+          ],
+          "answer": 2,
+          "hint": "Living things move by themselves.",
+          "explain": "A rock cannot move on its own."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which of these is a living thing: a pencil, a cat, a chair or a stone?",
+          "options": [
+            "a pencil",
+            "a chair",
+            "a cat",
+            "a stone"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A cat breathes, feeds and grows."
+        },
+        {
+          "q": "Which of these can NOT make young ones?",
+          "options": [
+            "a hen",
+            "a goat",
+            "a mango tree",
+            "a bucket"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Buckets are non-living and cannot reproduce."
+        },
+        {
+          "q": "Breathing in air is a sign of…",
+          "options": [
+            "rust",
+            "life",
+            "weather",
+            "colour"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "All living things breathe (respire)."
+        },
+        {
+          "q": "Why is grass a living thing even though it does not walk?",
+          "options": [
+            "It is soft",
+            "It is green",
+            "It grows, feeds and reproduces",
+            "Goats eat it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plants show the signs of life without walking."
+        },
+        {
+          "q": "A seed growing into a plant shows that living things…",
+          "options": [
+            "excrete",
+            "melt",
+            "shine",
+            "grow"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The seed gets bigger: that is growth."
+        },
+        {
+          "q": "Which is NOT living?",
+          "options": [
+            "a bird",
+            "a radio",
+            "a fish",
+            "a flower"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A radio does not feed, grow or breathe."
+        },
+        {
+          "q": "Pulling your hand back from a hot pot shows that living things…",
+          "options": [
+            "reproduce",
+            "excrete",
+            "sleep",
+            "respond"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reacting to heat is responding."
+        },
+        {
+          "q": "A goat giving birth to a kid shows…",
+          "options": [
+            "excretion",
+            "feeding",
+            "growth only",
+            "reproduction"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Producing young is reproduction."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 0,
           "hint": "Malaria is spread by mosquitoes.",
           "explain": "A treated net stops mosquitoes biting you at night."
+        },
+        {
+          "q": "Which sense organ do we use to see?",
+          "options": [
+            "eyes",
+            "ears",
+            "nose",
+            "tongue"
+          ],
+          "answer": 0,
+          "hint": "Sight uses the eyes.",
+          "explain": "We see with our eyes."
+        },
+        {
+          "q": "Which food gives the body energy?",
+          "options": [
+            "water",
+            "salt",
+            "rice",
+            "pepper"
+          ],
+          "answer": 2,
+          "hint": "Carbohydrates give energy.",
+          "explain": "Rice is an energy food."
+        },
+        {
+          "q": "How many times a day should you brush your teeth?",
+          "options": [
+            "once a week",
+            "never",
+            "once a month",
+            "twice"
+          ],
+          "answer": 3,
+          "hint": "Morning and night.",
+          "explain": "Brush twice daily."
+        },
+        {
+          "q": "Which organ do we use to taste food?",
+          "options": [
+            "ear",
+            "tongue",
+            "eye",
+            "skin"
+          ],
+          "answer": 1,
+          "hint": "Taste uses the tongue.",
+          "explain": "The tongue tastes."
+        },
+        {
+          "q": "Which food protects the body from illness?",
+          "options": [
+            "sugar",
+            "oil",
+            "oranges",
+            "bread"
+          ],
+          "answer": 2,
+          "hint": "Fruits give vitamins.",
+          "explain": "Oranges contain vitamin C."
+        },
+        {
+          "q": "We breathe with our…",
+          "options": [
+            "stomach",
+            "heart",
+            "lungs",
+            "bones"
+          ],
+          "answer": 2,
+          "hint": "Air goes into them.",
+          "explain": "The lungs take in air."
+        },
+        {
+          "q": "Which insect spreads malaria?",
+          "options": [
+            "housefly",
+            "bee",
+            "ant",
+            "mosquito"
+          ],
+          "answer": 3,
+          "hint": "It bites at night.",
+          "explain": "Mosquitoes spread malaria."
+        },
+        {
+          "q": "What should you do before eating?",
+          "options": [
+            "Play in sand",
+            "Wash your hands with soap",
+            "Touch the dog",
+            "Nothing"
+          ],
+          "answer": 1,
+          "hint": "Germs are on hands.",
+          "explain": "Washing removes germs."
+        },
+        {
+          "q": "Which part of the body helps us hear?",
+          "options": [
+            "eyes",
+            "hands",
+            "ears",
+            "feet"
+          ],
+          "answer": 2,
+          "hint": "Hearing uses the ears.",
+          "explain": "We hear with our ears."
+        },
+        {
+          "q": "Which habit keeps your body healthy?",
+          "options": [
+            "Exercising regularly",
+            "Sleeping very late every night",
+            "Eating only sweets",
+            "Never bathing"
+          ],
+          "answer": 0,
+          "hint": "Healthy habits.",
+          "explain": "Exercise keeps the body fit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which organ do we use to hear?",
+          "options": [
+            "ears",
+            "eyes",
+            "nose",
+            "tongue"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hearing uses the ears."
+        },
+        {
+          "q": "Which food helps build the body?",
+          "options": [
+            "beans",
+            "sugar",
+            "water",
+            "salt"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Beans are rich in protein, a body-building food."
+        },
+        {
+          "q": "When should you wash your hands with soap?",
+          "options": [
+            "only on Sundays",
+            "after using the toilet",
+            "never",
+            "only after sleeping"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "After the toilet and before eating."
+        },
+        {
+          "q": "Which organ do we use to feel hot and cold?",
+          "options": [
+            "eyes",
+            "ears",
+            "skin",
+            "nose"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The skin senses touch, heat and cold."
+        },
+        {
+          "q": "Sleeping under a treated net helps prevent…",
+          "options": [
+            "toothache",
+            "broken bones",
+            "hunger",
+            "malaria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The net keeps mosquitoes away."
+        },
+        {
+          "q": "A balanced diet has…",
+          "options": [
+            "all the food classes in the right amounts",
+            "only rice",
+            "only meat",
+            "only sweets"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Balanced means all food classes."
+        },
+        {
+          "q": "Which organ helps us breathe?",
+          "options": [
+            "lungs",
+            "liver",
+            "kidneys",
+            "teeth"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The lungs take in air."
+        },
+        {
+          "q": "Which is a healthy drink?",
+          "options": [
+            "dirty pond water",
+            "fizzy drink all day",
+            "oil",
+            "clean water"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Clean water is safe and healthy."
         }
       ]
     },
@@ -318,6 +753,224 @@
           "answer": 0,
           "hint": "It prints.",
           "explain": "A printer is an output device that makes paper copies."
+        },
+        {
+          "q": "Which device is used to type letters into a computer?",
+          "options": [
+            "monitor",
+            "printer",
+            "speaker",
+            "keyboard"
+          ],
+          "answer": 3,
+          "hint": "Input device with keys.",
+          "explain": "The keyboard types letters."
+        },
+        {
+          "q": "Which device lets you hear sound from a computer?",
+          "options": [
+            "speaker",
+            "mouse",
+            "keyboard",
+            "scanner"
+          ],
+          "answer": 0,
+          "hint": "Sound output.",
+          "explain": "Speakers play sound."
+        },
+        {
+          "q": "The monitor is an…",
+          "options": [
+            "input device",
+            "storage device",
+            "eraser",
+            "output device"
+          ],
+          "answer": 3,
+          "hint": "It shows results.",
+          "explain": "The monitor displays output."
+        },
+        {
+          "q": "Which device is an input device?",
+          "options": [
+            "mouse",
+            "printer",
+            "speaker",
+            "monitor"
+          ],
+          "answer": 0,
+          "hint": "Input goes into the computer.",
+          "explain": "The mouse sends clicks in."
+        },
+        {
+          "q": "Where is the CPU found?",
+          "options": [
+            "in the mouse",
+            "in the system unit",
+            "in the printer",
+            "in the speaker"
+          ],
+          "answer": 1,
+          "hint": "The main box.",
+          "explain": "The CPU sits in the system unit."
+        },
+        {
+          "q": "Why should you keep drinks away from a computer?",
+          "options": [
+            "Drinks make it faster",
+            "Spills can damage it",
+            "Computers are thirsty",
+            "It is a rule for fun"
+          ],
+          "answer": 1,
+          "hint": "Water and electronics don’t mix.",
+          "explain": "Liquids can damage parts."
+        },
+        {
+          "q": "How should you sit when using a computer?",
+          "options": [
+            "Lying on the floor",
+            "Very close to the screen",
+            "Standing on a chair",
+            "Upright, with the screen at eye level"
+          ],
+          "answer": 3,
+          "hint": "Good posture.",
+          "explain": "Sit up straight at eye level."
+        },
+        {
+          "q": "What should you do after using a computer for a long time?",
+          "options": [
+            "Rest your eyes",
+            "Stare harder",
+            "Hit the screen",
+            "Pour water on it"
+          ],
+          "answer": 0,
+          "hint": "Eyes get tired.",
+          "explain": "Take short breaks."
+        },
+        {
+          "q": "Clicking the left mouse button is used to…",
+          "options": [
+            "turn off the light",
+            "print paper",
+            "select something",
+            "charge the battery"
+          ],
+          "answer": 2,
+          "hint": "Point and click.",
+          "explain": "A left click selects."
+        },
+        {
+          "q": "To switch off a computer properly, you should…",
+          "options": [
+            "pull out the plug",
+            "hit the screen",
+            "pour water on it",
+            "use Shut down from the menu"
+          ],
+          "answer": 3,
+          "hint": "Close it safely.",
+          "explain": "Shutting down protects your work."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which device is used to point and click?",
+          "options": [
+            "keyboard",
+            "printer",
+            "speaker",
+            "mouse"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The mouse moves the pointer."
+        },
+        {
+          "q": "Which device prints on paper?",
+          "options": [
+            "monitor",
+            "mouse",
+            "printer",
+            "keyboard"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A printer produces paper copies."
+        },
+        {
+          "q": "The keyboard is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "input device",
+            "eraser"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It puts information into the computer."
+        },
+        {
+          "q": "Which part is known as the brain of the computer?",
+          "options": [
+            "monitor",
+            "CPU",
+            "mouse",
+            "speaker"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The CPU processes information."
+        },
+        {
+          "q": "Who should know your password?",
+          "options": [
+            "everyone in class",
+            "strangers online",
+            "anyone who asks",
+            "only you (and a parent or guardian)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Keep passwords secret."
+        },
+        {
+          "q": "Which device shows pictures on a screen?",
+          "options": [
+            "monitor",
+            "printer",
+            "keyboard",
+            "mouse"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The monitor displays output."
+        },
+        {
+          "q": "Why should you take breaks from the screen?",
+          "options": [
+            "To break the computer",
+            "To lose your work",
+            "To rest your eyes",
+            "To make it hot"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Breaks protect your eyesight."
+        },
+        {
+          "q": "Which device lets you hear music from a computer?",
+          "options": [
+            "scanner",
+            "speaker",
+            "keyboard",
+            "mouse"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Speakers are output devices for sound."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 3,
           "hint": "Count them.",
           "explain": "Five."
+        },
+        {
+          "q": "We taste food with our…",
+          "options": [
+            "tongue",
+            "ears",
+            "eyes",
+            "hands"
+          ],
+          "answer": 0,
+          "hint": "Taste sense.",
+          "explain": "The tongue tastes."
+        },
+        {
+          "q": "Which sense tells you a stove is hot without touching it from far away?",
+          "options": [
+            "taste",
+            "smell of soap",
+            "sight (seeing the flame)",
+            "hearing a bird"
+          ],
+          "answer": 2,
+          "hint": "Sight warns us.",
+          "explain": "Seeing the fire warns you."
+        },
+        {
+          "q": "Which sense helps you know that milk has gone sour by its smell?",
+          "options": [
+            "smell",
+            "hearing",
+            "sight",
+            "touch"
+          ],
+          "answer": 0,
+          "hint": "The nose.",
+          "explain": "Smell tells you it is bad."
+        },
+        {
+          "q": "A cat’s fur feels soft. Which sense tells you this?",
+          "options": [
+            "touch",
+            "taste",
+            "hearing",
+            "smell"
+          ],
+          "answer": 0,
+          "hint": "Using skin.",
+          "explain": "Touch uses the skin."
+        },
+        {
+          "q": "Why should you not put objects in your ears?",
+          "options": [
+            "It helps hearing",
+            "They can damage your ears",
+            "It is a game",
+            "It cleans them"
+          ],
+          "answer": 1,
+          "hint": "Protect the ears.",
+          "explain": "Objects can hurt the eardrum."
+        },
+        {
+          "q": "Which sense tells you that sugar is sweet?",
+          "options": [
+            "sight",
+            "hearing",
+            "touch",
+            "taste"
+          ],
+          "answer": 3,
+          "hint": "Sweet is a taste.",
+          "explain": "The tongue tastes sweetness."
+        },
+        {
+          "q": "Which sense organ helps you see colours?",
+          "options": [
+            "ears",
+            "eyes",
+            "nose",
+            "skin"
+          ],
+          "answer": 1,
+          "hint": "Colour is seen.",
+          "explain": "The eyes see colours."
+        },
+        {
+          "q": "Very loud music can damage your…",
+          "options": [
+            "ears",
+            "nose",
+            "tongue",
+            "hair"
+          ],
+          "answer": 0,
+          "hint": "Loud sound harms hearing.",
+          "explain": "Loud noise harms the ears."
+        },
+        {
+          "q": "Which sense would a blind person use most to read Braille?",
+          "options": [
+            "taste",
+            "touch",
+            "smell",
+            "sight"
+          ],
+          "answer": 1,
+          "hint": "Braille has raised dots.",
+          "explain": "Fingers feel the dots."
+        },
+        {
+          "q": "Which sense helps you hear a car horn?",
+          "options": [
+            "smell",
+            "taste",
+            "touch",
+            "hearing"
+          ],
+          "answer": 3,
+          "hint": "Sounds are heard.",
+          "explain": "Hearing uses the ears."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "We hear with our…",
+          "options": [
+            "eyes",
+            "ears",
+            "nose",
+            "tongue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The ears are for hearing."
+        },
+        {
+          "q": "Which sense helps you see a rainbow?",
+          "options": [
+            "hearing",
+            "taste",
+            "sight",
+            "smell"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Seeing uses the eyes."
+        },
+        {
+          "q": "The nose is used for…",
+          "options": [
+            "seeing",
+            "tasting",
+            "hearing",
+            "smelling"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "We smell with our nose."
+        },
+        {
+          "q": "Which sense tells you that pepper soup is hot and spicy on your tongue?",
+          "options": [
+            "sight",
+            "taste",
+            "hearing",
+            "smell of soap"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The tongue senses taste."
+        },
+        {
+          "q": "Which body part is used for touch?",
+          "options": [
+            "ears",
+            "eyes",
+            "nose",
+            "skin"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Touch is felt through the skin."
+        },
+        {
+          "q": "How can you protect your eyes?",
+          "options": [
+            "Rub them with dirty hands",
+            "Read in the dark",
+            "Do not look straight at the sun",
+            "Stare at bright lights"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bright sunlight can harm the eyes."
+        },
+        {
+          "q": "Which sense tells you the ground is rough under your feet?",
+          "options": [
+            "sight",
+            "touch",
+            "taste",
+            "hearing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The skin feels rough and smooth."
+        },
+        {
+          "q": "You know bread is baking before you see it. Which sense told you?",
+          "options": [
+            "taste",
+            "touch",
+            "sight",
+            "smell"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The nose smells the bread."
         }
       ]
     },
@@ -516,6 +1387,224 @@
           "answer": 2,
           "hint": "Washing.",
           "explain": "Bathing."
+        },
+        {
+          "q": "Which of these is a natural source of water?",
+          "options": [
+            "a river",
+            "a tap",
+            "a bottle",
+            "a cup"
+          ],
+          "answer": 0,
+          "hint": "Nature provides it.",
+          "explain": "Rivers are natural sources."
+        },
+        {
+          "q": "Which is NOT a use of water?",
+          "options": [
+            "writing a letter",
+            "drinking",
+            "cooking",
+            "washing"
+          ],
+          "answer": 0,
+          "hint": "Think of daily uses.",
+          "explain": "Writing does not need water."
+        },
+        {
+          "q": "Why should we boil water before drinking it?",
+          "options": [
+            "To kill germs",
+            "To make it cold",
+            "To change its colour",
+            "To make it heavy"
+          ],
+          "answer": 0,
+          "hint": "Heat kills germs.",
+          "explain": "Boiling kills germs."
+        },
+        {
+          "q": "A borehole gets water from…",
+          "options": [
+            "the sky directly",
+            "the sea",
+            "under the ground",
+            "a tap"
+          ],
+          "answer": 2,
+          "hint": "Drilled deep.",
+          "explain": "Boreholes reach underground water."
+        },
+        {
+          "q": "Which disease can come from dirty water?",
+          "options": [
+            "a broken arm",
+            "toothache",
+            "sunburn",
+            "cholera"
+          ],
+          "answer": 3,
+          "hint": "Water-borne illness.",
+          "explain": "Cholera spreads through dirty water."
+        },
+        {
+          "q": "Why should water pots be covered?",
+          "options": [
+            "To keep the water warm",
+            "To make it taste sweet",
+            "To hide it",
+            "To keep out dirt and insects"
+          ],
+          "answer": 3,
+          "hint": "Prevent contamination.",
+          "explain": "Covers keep water clean."
+        },
+        {
+          "q": "Farmers use water for…",
+          "options": [
+            "making clothes",
+            "writing books",
+            "watering crops",
+            "fixing cars"
+          ],
+          "answer": 2,
+          "hint": "Plants need water.",
+          "explain": "Crops need watering."
+        },
+        {
+          "q": "Which is a way to save water?",
+          "options": [
+            "Leaving taps running",
+            "Washing a clean car daily",
+            "Pouring water away",
+            "Turning off the tap while brushing"
+          ],
+          "answer": 3,
+          "hint": "Don’t waste it.",
+          "explain": "Turning off the tap saves water."
+        },
+        {
+          "q": "All living things need water to…",
+          "options": [
+            "stay alive",
+            "become rocks",
+            "fly",
+            "change colour"
+          ],
+          "answer": 0,
+          "hint": "Water is life.",
+          "explain": "Without water, living things die."
+        },
+        {
+          "q": "Rainwater collected from roofs should be…",
+          "options": [
+            "drunk straight away from a dirty tank",
+            "treated or boiled before drinking",
+            "thrown away always",
+            "used for paint only"
+          ],
+          "answer": 1,
+          "hint": "Rainwater can pick up dirt.",
+          "explain": "Treat it before drinking."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which water source is dug by hand into the ground?",
+          "options": [
+            "a river",
+            "the sea",
+            "rain",
+            "a well"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A well is dug to reach underground water."
+        },
+        {
+          "q": "Which illness causes stomach pain and spreads through dirty water?",
+          "options": [
+            "short-sightedness",
+            "a sprained ankle",
+            "sunburn",
+            "cholera"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cholera spreads through dirty water."
+        },
+        {
+          "q": "Which use of water is for cooking?",
+          "options": [
+            "bathing",
+            "boiling rice",
+            "washing clothes",
+            "watering plants"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Boiling rice uses water to cook food."
+        },
+        {
+          "q": "One way to make water safe to drink is to…",
+          "options": [
+            "add sand",
+            "leave it open",
+            "stir it with a stick",
+            "boil it"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Boiling kills germs."
+        },
+        {
+          "q": "Where is the best place to keep a pot of drinking water?",
+          "options": [
+            "open, near the toilet",
+            "uncovered, in the sun",
+            "on the dusty floor with no lid",
+            "covered, in a clean place"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Covered pots in clean places stay safe."
+        },
+        {
+          "q": "Which shows water being wasted?",
+          "options": [
+            "Closing the tap",
+            "Fixing a leak",
+            "A tap left running",
+            "Using a cup when brushing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A running tap wastes water."
+        },
+        {
+          "q": "Rain falls from…",
+          "options": [
+            "rivers",
+            "boreholes",
+            "clouds",
+            "taps"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rain falls from clouds."
+        },
+        {
+          "q": "Why do plants need water?",
+          "options": [
+            "To change colour",
+            "To live and grow",
+            "To become rocks",
+            "To fly"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Plants die without water."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 2,
           "hint": "It damages eyes.",
           "explain": "Sun."
+        },
+        {
+          "q": "The sun rises in the…",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "south"
+          ],
+          "answer": 0,
+          "hint": "Morning sun.",
+          "explain": "The sun rises in the east."
+        },
+        {
+          "q": "The sun sets in the…",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "south"
+          ],
+          "answer": 1,
+          "hint": "Evening sun.",
+          "explain": "The sun sets in the west."
+        },
+        {
+          "q": "It is night in a place when that side of the Earth…",
+          "options": [
+            "faces away from the sun",
+            "is nearest the moon",
+            "stops spinning",
+            "is hottest"
+          ],
+          "answer": 0,
+          "hint": "The Earth spins.",
+          "explain": "The side facing away has night."
+        },
+        {
+          "q": "How long does the Earth take to spin once?",
+          "options": [
+            "1 hour",
+            "about 24 hours",
+            "1 week",
+            "1 year"
+          ],
+          "answer": 1,
+          "hint": "One day and one night.",
+          "explain": "One spin takes about a day."
+        },
+        {
+          "q": "The sun gives us…",
+          "options": [
+            "rain only",
+            "light and heat",
+            "cold",
+            "darkness"
+          ],
+          "answer": 1,
+          "hint": "Our nearest star.",
+          "explain": "Sunlight and warmth."
+        },
+        {
+          "q": "The moon’s shape seems to change because…",
+          "options": [
+            "it breaks",
+            "clouds eat it",
+            "we see different amounts of its lit side",
+            "it melts"
+          ],
+          "answer": 2,
+          "hint": "Phases.",
+          "explain": "We see varying parts lit by the sun."
+        },
+        {
+          "q": "The sun is really a…",
+          "options": [
+            "star",
+            "planet",
+            "moon",
+            "cloud"
+          ],
+          "answer": 0,
+          "hint": "Stars make their own light.",
+          "explain": "The sun is our nearest star."
+        },
+        {
+          "q": "Which is the brightest object in the night sky most nights?",
+          "options": [
+            "the moon",
+            "the sun",
+            "a cloud",
+            "a kite"
+          ],
+          "answer": 0,
+          "hint": "The sun is not up.",
+          "explain": "The moon is the brightest at night."
+        },
+        {
+          "q": "During the day, stars are…",
+          "options": [
+            "gone forever",
+            "asleep",
+            "still there but hidden by sunlight",
+            "under the sea"
+          ],
+          "answer": 2,
+          "hint": "Sunlight is very bright.",
+          "explain": "Bright sunlight hides them."
+        },
+        {
+          "q": "Why do we wear hats in hot sun?",
+          "options": [
+            "To look tall",
+            "To protect us from too much sun",
+            "To keep rain out only",
+            "To catch stars"
+          ],
+          "answer": 1,
+          "hint": "Too much sun harms us.",
+          "explain": "Hats protect from sunburn and heat."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "We have day and night because the Earth…",
+          "options": [
+            "stops",
+            "melts",
+            "spins",
+            "shrinks"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The Earth spins, so each side takes turns facing the sun."
+        },
+        {
+          "q": "The moon gives light because it…",
+          "options": [
+            "makes its own light",
+            "reflects light from the sun",
+            "is on fire",
+            "is a star"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The moon reflects sunlight."
+        },
+        {
+          "q": "The sun rises in the east and sets in the…",
+          "options": [
+            "west",
+            "east",
+            "north",
+            "south"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sunset is in the west."
+        },
+        {
+          "q": "Which is a star?",
+          "options": [
+            "the sun",
+            "the moon",
+            "the Earth",
+            "a cloud"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The sun is a star."
+        },
+        {
+          "q": "One full spin of the Earth takes about…",
+          "options": [
+            "one week",
+            "one month",
+            "one year",
+            "one day"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One spin = one day (24 hours)."
+        },
+        {
+          "q": "Stars are best seen…",
+          "options": [
+            "on a clear night",
+            "at noon",
+            "in heavy rain",
+            "under a roof"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Clear night skies show the stars."
+        },
+        {
+          "q": "Why should you never look straight at the sun?",
+          "options": [
+            "It is too far",
+            "It is cold",
+            "It can damage your eyes",
+            "It makes you taller"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Strong sunlight can harm the eyes."
+        },
+        {
+          "q": "When it is daytime in Nigeria, the side of the Earth facing the sun has…",
+          "options": [
+            "day",
+            "night",
+            "winter only",
+            "an eclipse"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The side facing the sun has day."
         }
       ]
     },
@@ -714,6 +2021,224 @@
           "answer": 2,
           "hint": "Germs hide.",
           "explain": "Carry germs."
+        },
+        {
+          "q": "How often should you bathe?",
+          "options": [
+            "every day",
+            "once a month",
+            "never",
+            "once a year"
+          ],
+          "answer": 0,
+          "hint": "Daily cleanliness.",
+          "explain": "Bathe daily."
+        },
+        {
+          "q": "What should you do with rubbish?",
+          "options": [
+            "Throw it on the road",
+            "Put it in a bin",
+            "Hide it under the bed",
+            "Throw it in the drain"
+          ],
+          "answer": 1,
+          "hint": "Keep surroundings clean.",
+          "explain": "Bins keep places clean."
+        },
+        {
+          "q": "Why should you not play with matches?",
+          "options": [
+            "They are too light",
+            "They are boring",
+            "They can start a fire",
+            "They are sweet"
+          ],
+          "answer": 2,
+          "hint": "Fire danger.",
+          "explain": "Matches can cause fires."
+        },
+        {
+          "q": "Which should you NOT share with others?",
+          "options": [
+            "a toothbrush",
+            "a story",
+            "a smile",
+            "a game"
+          ],
+          "answer": 0,
+          "hint": "Personal items carry germs.",
+          "explain": "Toothbrushes spread germs."
+        },
+        {
+          "q": "Before crossing the road you should…",
+          "options": [
+            "run quickly",
+            "close your eyes",
+            "look at your shoes",
+            "look left and right"
+          ],
+          "answer": 3,
+          "hint": "Road safety.",
+          "explain": "Look both ways."
+        },
+        {
+          "q": "Where should medicines be kept at home?",
+          "options": [
+            "out of children’s reach",
+            "on the floor",
+            "in the toy box",
+            "in the kitchen sink"
+          ],
+          "answer": 0,
+          "hint": "Prevent accidents.",
+          "explain": "Keep medicines away from children."
+        },
+        {
+          "q": "Why should you cut your fingernails?",
+          "options": [
+            "To look tall",
+            "Dirt and germs hide under long nails",
+            "To write faster",
+            "To grow hair"
+          ],
+          "answer": 1,
+          "hint": "Hygiene.",
+          "explain": "Short nails stay clean."
+        },
+        {
+          "q": "Which is dangerous to drink?",
+          "options": [
+            "clean water",
+            "milk",
+            "kerosene",
+            "orange juice"
+          ],
+          "answer": 2,
+          "hint": "Chemicals are poisonous.",
+          "explain": "Kerosene is poisonous."
+        },
+        {
+          "q": "If you see a bare electric wire, you should…",
+          "options": [
+            "touch it",
+            "play with it",
+            "pour water on it",
+            "stay away and tell an adult"
+          ],
+          "answer": 3,
+          "hint": "Electricity danger.",
+          "explain": "Tell an adult and keep away."
+        },
+        {
+          "q": "Washing clothes regularly helps to…",
+          "options": [
+            "make clothes smaller",
+            "keep the body clean and healthy",
+            "change their colour",
+            "waste water only"
+          ],
+          "answer": 1,
+          "hint": "Clean clothes, clean body.",
+          "explain": "Clean clothes prevent germs."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How often should you brush your teeth?",
+          "options": [
+            "once a week",
+            "twice a day",
+            "never",
+            "once a month"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Brush in the morning and at night."
+        },
+        {
+          "q": "What should you use with water to wash your hands?",
+          "options": [
+            "sand",
+            "soap",
+            "oil",
+            "mud"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Soap removes germs."
+        },
+        {
+          "q": "Which of these could give you an electric shock?",
+          "options": [
+            "a broken electric wire",
+            "a pillow",
+            "a pencil",
+            "a book"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Broken wires carry electricity."
+        },
+        {
+          "q": "Medicine should only be taken…",
+          "options": [
+            "whenever you like",
+            "as a doctor or parent tells you",
+            "like sweets",
+            "from strangers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Take medicine only as directed."
+        },
+        {
+          "q": "Which keeps your surroundings clean?",
+          "options": [
+            "Dropping wrappers",
+            "Blocking drains",
+            "Leaving food out",
+            "Sweeping and putting rubbish in a bin"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sweeping and using bins keep places clean."
+        },
+        {
+          "q": "Why should you not touch a socket with wet hands?",
+          "options": [
+            "It makes the socket cold",
+            "It cleans the socket",
+            "It is fun",
+            "You could get an electric shock"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Water conducts electricity."
+        },
+        {
+          "q": "Which item should you NOT share with a friend?",
+          "options": [
+            "a book",
+            "a game",
+            "a story",
+            "your towel"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Towels can spread germs."
+        },
+        {
+          "q": "What should you do before crossing a busy road?",
+          "options": [
+            "Run across",
+            "Close your eyes",
+            "Stop, look and listen",
+            "Play on the road"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stop, look and listen keeps you safe."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 3,
           "hint": "Lives in the forest.",
           "explain": "Monkey."
+        },
+        {
+          "q": "A fish lives in…",
+          "options": [
+            "a nest",
+            "water",
+            "a kennel",
+            "a hive"
+          ],
+          "answer": 1,
+          "hint": "Fish need water.",
+          "explain": "Fish live in water."
+        },
+        {
+          "q": "Bees live in a…",
+          "options": [
+            "den",
+            "stable",
+            "hive",
+            "burrow"
+          ],
+          "answer": 2,
+          "hint": "Bee homes.",
+          "explain": "Bees live in a hive."
+        },
+        {
+          "q": "A dog’s house is a…",
+          "options": [
+            "sty",
+            "kennel",
+            "nest",
+            "web"
+          ],
+          "answer": 1,
+          "hint": "Dog home.",
+          "explain": "Dogs live in kennels."
+        },
+        {
+          "q": "Which is a wild animal: cat, goat, hen or lion?",
+          "options": [
+            "lion",
+            "goat",
+            "cat",
+            "hen"
+          ],
+          "answer": 0,
+          "hint": "Lives in nature.",
+          "explain": "Lions live in the wild."
+        },
+        {
+          "q": "A pig lives in a…",
+          "options": [
+            "hive",
+            "sty",
+            "web",
+            "nest"
+          ],
+          "answer": 1,
+          "hint": "Pig home.",
+          "explain": "Pigs live in a sty."
+        },
+        {
+          "q": "Which is a domestic animal: crocodile, elephant, sheep or tiger?",
+          "options": [
+            "elephant",
+            "tiger",
+            "sheep",
+            "crocodile"
+          ],
+          "answer": 2,
+          "hint": "Lives with people.",
+          "explain": "Sheep are kept by people."
+        },
+        {
+          "q": "A rabbit lives in a…",
+          "options": [
+            "hive",
+            "burrow",
+            "web",
+            "stable"
+          ],
+          "answer": 1,
+          "hint": "Underground home.",
+          "explain": "Rabbits dig burrows."
+        },
+        {
+          "q": "Why do animals need homes?",
+          "options": [
+            "To go to school",
+            "To watch TV",
+            "For safety and shelter",
+            "To read"
+          ],
+          "answer": 2,
+          "hint": "Protection.",
+          "explain": "Homes keep animals safe."
+        },
+        {
+          "q": "Chickens live in a…",
+          "options": [
+            "coop",
+            "den",
+            "hive",
+            "kennel"
+          ],
+          "answer": 0,
+          "hint": "Chicken home.",
+          "explain": "Hens live in a coop (pen)."
+        },
+        {
+          "q": "Which animal lives in a den?",
+          "options": [
+            "cow",
+            "goat",
+            "hen",
+            "lion"
+          ],
+          "answer": 3,
+          "hint": "A den is a wild animal’s home.",
+          "explain": "Lions rest in a den."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A spider lives in a…",
+          "options": [
+            "nest",
+            "web",
+            "hive",
+            "stable"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Spiders spin webs."
+        },
+        {
+          "q": "Which is a domestic animal: cow, crocodile, elephant or leopard?",
+          "options": [
+            "leopard",
+            "elephant",
+            "cow",
+            "crocodile"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cows are kept by farmers."
+        },
+        {
+          "q": "Honey is made by bees in their…",
+          "options": [
+            "nest",
+            "hive",
+            "kennel",
+            "stable"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bees make honey in the hive."
+        },
+        {
+          "q": "Which animal lives in a stable?",
+          "options": [
+            "dog",
+            "bee",
+            "spider",
+            "horse"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Horses are kept in stables."
+        },
+        {
+          "q": "Which is a wild animal: dog, elephant, goat or hen?",
+          "options": [
+            "dog",
+            "goat",
+            "hen",
+            "elephant"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Elephants live in the wild."
+        },
+        {
+          "q": "A bird lays its eggs in a…",
+          "options": [
+            "kennel",
+            "sty",
+            "web",
+            "nest"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Birds build nests."
+        },
+        {
+          "q": "Which animal lives in water?",
+          "options": [
+            "crocodile",
+            "goat",
+            "dog",
+            "cat"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Crocodiles live in rivers and swamps."
+        },
+        {
+          "q": "Animals that live with people are called…",
+          "options": [
+            "domestic animals",
+            "wild animals",
+            "extinct animals",
+            "insects only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Domestic animals live with people."
         }
       ]
     },
@@ -914,6 +2657,224 @@
           "answer": 0,
           "hint": "It is the part we eat.",
           "explain": "The juicy fruit surrounds and protects the seed."
+        },
+        {
+          "q": "Which part of a plant takes in water from the soil?",
+          "options": [
+            "leaves",
+            "roots",
+            "flowers",
+            "fruits"
+          ],
+          "answer": 1,
+          "hint": "Below the ground.",
+          "explain": "Roots absorb water."
+        },
+        {
+          "q": "Which part of a plant makes seeds?",
+          "options": [
+            "flower",
+            "root",
+            "stem",
+            "bark"
+          ],
+          "answer": 0,
+          "hint": "Before the fruit.",
+          "explain": "Flowers make seeds."
+        },
+        {
+          "q": "A lion eats only meat. It is a…",
+          "options": [
+            "carnivore",
+            "herbivore",
+            "omnivore",
+            "producer"
+          ],
+          "answer": 0,
+          "hint": "Meat eaters.",
+          "explain": "Carnivores eat animals."
+        },
+        {
+          "q": "Humans eat both plants and animals. We are…",
+          "options": [
+            "herbivores",
+            "omnivores",
+            "carnivores",
+            "producers"
+          ],
+          "answer": 1,
+          "hint": "Both.",
+          "explain": "Omnivores eat both."
+        },
+        {
+          "q": "Which part carries water from the roots to the leaves?",
+          "options": [
+            "flower",
+            "stem",
+            "seed",
+            "fruit"
+          ],
+          "answer": 1,
+          "hint": "The middle part.",
+          "explain": "The stem carries water up."
+        },
+        {
+          "q": "Green leaves need ___ to make food.",
+          "options": [
+            "darkness",
+            "sunlight",
+            "salt",
+            "sand"
+          ],
+          "answer": 1,
+          "hint": "Leaves use light energy.",
+          "explain": "Leaves need sunlight."
+        },
+        {
+          "q": "How do some animals help plants?",
+          "options": [
+            "By spreading their seeds",
+            "By eating all the leaves",
+            "By breaking stems",
+            "By stealing water"
+          ],
+          "answer": 0,
+          "hint": "Seed dispersal.",
+          "explain": "Birds and animals spread seeds."
+        },
+        {
+          "q": "Which is a wild animal?",
+          "options": [
+            "goat",
+            "dog",
+            "monkey",
+            "sheep"
+          ],
+          "answer": 2,
+          "hint": "Lives in the forest.",
+          "explain": "Monkeys live in the wild."
+        },
+        {
+          "q": "A cow is a…",
+          "options": [
+            "carnivore",
+            "omnivore",
+            "decomposer",
+            "herbivore"
+          ],
+          "answer": 3,
+          "hint": "It eats grass.",
+          "explain": "Cows eat only plants."
+        },
+        {
+          "q": "Which animal has feathers?",
+          "options": [
+            "goat",
+            "fish",
+            "snake",
+            "parrot"
+          ],
+          "answer": 3,
+          "hint": "A bird.",
+          "explain": "Birds have feathers."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which part of a plant holds it in the soil and takes in water?",
+          "options": [
+            "flowers",
+            "roots",
+            "fruits",
+            "leaves"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Roots anchor the plant and absorb water."
+        },
+        {
+          "q": "Which part of the plant is usually green and makes food?",
+          "options": [
+            "root",
+            "seed",
+            "leaf",
+            "bark"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Leaves make food using sunlight."
+        },
+        {
+          "q": "A hawk eats only other animals. It is a…",
+          "options": [
+            "carnivore",
+            "herbivore",
+            "omnivore",
+            "producer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Meat eaters are carnivores."
+        },
+        {
+          "q": "Which is a domestic animal: crocodile, goat, leopard or lion?",
+          "options": [
+            "lion",
+            "goat",
+            "leopard",
+            "crocodile"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Goats are kept by people."
+        },
+        {
+          "q": "The part of a plant that grows into a new plant is the…",
+          "options": [
+            "leaf",
+            "bark",
+            "thorn",
+            "seed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Seeds grow into new plants."
+        },
+        {
+          "q": "A chicken eats grains and insects. It is an…",
+          "options": [
+            "herbivore only",
+            "carnivore only",
+            "omnivore",
+            "producer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Eating both plants and animals makes it an omnivore."
+        },
+        {
+          "q": "Animals depend on plants for…",
+          "options": [
+            "electricity",
+            "plastic",
+            "metal",
+            "food and oxygen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plants give food and oxygen."
+        },
+        {
+          "q": "Which part of a mango do we eat?",
+          "options": [
+            "root",
+            "stem",
+            "fruit",
+            "flower"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "We eat the fruit."
         }
       ]
     },
@@ -1015,6 +2976,224 @@
           "answer": 1,
           "hint": "What happens if you drop a glass cup?",
           "explain": "Glass is brittle and could break and cut someone."
+        },
+        {
+          "q": "Which material is strong and used to make doors and tables?",
+          "options": [
+            "glass",
+            "paper",
+            "wood",
+            "cotton wool"
+          ],
+          "answer": 2,
+          "hint": "Hard and easy to shape.",
+          "explain": "Wood is used for furniture."
+        },
+        {
+          "q": "Which material breaks easily?",
+          "options": [
+            "rubber",
+            "cloth",
+            "wool",
+            "glass"
+          ],
+          "answer": 3,
+          "hint": "Fragile.",
+          "explain": "Glass shatters when dropped."
+        },
+        {
+          "q": "Which material bends and bounces back?",
+          "options": [
+            "rubber",
+            "glass",
+            "stone",
+            "clay pot"
+          ],
+          "answer": 0,
+          "hint": "Flexible.",
+          "explain": "Rubber is elastic."
+        },
+        {
+          "q": "Which material is waterproof?",
+          "options": [
+            "paper",
+            "cotton",
+            "wood shavings",
+            "plastic"
+          ],
+          "answer": 3,
+          "hint": "Water cannot pass.",
+          "explain": "Plastic keeps water out."
+        },
+        {
+          "q": "Why are windows made of glass?",
+          "options": [
+            "Glass lets light through",
+            "Glass is soft",
+            "Glass is waterproof only",
+            "Glass bends"
+          ],
+          "answer": 0,
+          "hint": "Transparent.",
+          "explain": "Glass is clear."
+        },
+        {
+          "q": "Which material is used to make a pot handle so you don’t get burnt?",
+          "options": [
+            "iron",
+            "plastic or wood",
+            "steel",
+            "aluminium"
+          ],
+          "answer": 1,
+          "hint": "Poor heat conductors.",
+          "explain": "Plastic and wood don’t get hot quickly."
+        },
+        {
+          "q": "Which material comes from animals?",
+          "options": [
+            "glass",
+            "plastic",
+            "iron",
+            "wool"
+          ],
+          "answer": 3,
+          "hint": "From sheep.",
+          "explain": "Wool comes from sheep."
+        },
+        {
+          "q": "Which material is attracted to a magnet?",
+          "options": [
+            "wood",
+            "iron",
+            "plastic",
+            "glass"
+          ],
+          "answer": 1,
+          "hint": "A metal.",
+          "explain": "Iron is magnetic."
+        },
+        {
+          "q": "A material that light cannot pass through is…",
+          "options": [
+            "transparent",
+            "clear",
+            "see-through",
+            "opaque"
+          ],
+          "answer": 3,
+          "hint": "Opposite of transparent.",
+          "explain": "Opaque blocks light."
+        },
+        {
+          "q": "Why is cotton used for clothes in hot weather?",
+          "options": [
+            "It is shiny",
+            "It is soft and lets air through",
+            "It is heavy",
+            "It is waterproof"
+          ],
+          "answer": 1,
+          "hint": "Comfort.",
+          "explain": "Cotton is light and breathable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which material is best for making a window?",
+          "options": [
+            "wood",
+            "iron",
+            "glass",
+            "cloth"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Glass is clear so light passes through."
+        },
+        {
+          "q": "Which material is soft and used to make clothes: cotton, glass, iron or stone?",
+          "options": [
+            "iron",
+            "glass",
+            "cotton",
+            "stone"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cotton is soft fabric."
+        },
+        {
+          "q": "Why do pot handles often have plastic covers?",
+          "options": [
+            "Plastic does not get hot quickly",
+            "Plastic conducts heat well",
+            "Plastic is see-through",
+            "Plastic is heavy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plastic is a poor conductor of heat."
+        },
+        {
+          "q": "Which material is waterproof and good for a raincoat?",
+          "options": [
+            "plastic",
+            "paper",
+            "cotton",
+            "wool"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plastic keeps water out."
+        },
+        {
+          "q": "Which material can be bent and stretched?",
+          "options": [
+            "glass",
+            "rubber",
+            "stone",
+            "brick"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rubber is flexible and elastic."
+        },
+        {
+          "q": "Which material is made from trees?",
+          "options": [
+            "glass",
+            "iron",
+            "paper",
+            "plastic"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Paper is made from wood pulp."
+        },
+        {
+          "q": "A glass chair would be a bad idea because glass…",
+          "options": [
+            "is too heavy to see",
+            "is waterproof",
+            "breaks easily",
+            "is soft"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Glass is brittle."
+        },
+        {
+          "q": "Which material is attracted to a magnet: cloth, paper, rubber or steel?",
+          "options": [
+            "steel",
+            "paper",
+            "rubber",
+            "cloth"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Steel contains iron, so it is magnetic."
         }
       ]
     },
@@ -1116,6 +3295,224 @@
           "answer": 1,
           "hint": "It turns to point into the wind.",
           "explain": "A wind vane shows which way the wind blows."
+        },
+        {
+          "q": "Which instrument measures rainfall?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "ruler"
+          ],
+          "answer": 1,
+          "hint": "Collects rain.",
+          "explain": "A rain gauge measures rain."
+        },
+        {
+          "q": "The rainy season in most of Nigeria is roughly…",
+          "options": [
+            "April to October",
+            "November to February only",
+            "January only",
+            "all year"
+          ],
+          "answer": 0,
+          "hint": "Wet months.",
+          "explain": "Rains fall about April–October."
+        },
+        {
+          "q": "The cold, dry, dusty wind from the Sahara is…",
+          "options": [
+            "harmattan",
+            "monsoon",
+            "hurricane",
+            "breeze"
+          ],
+          "answer": 0,
+          "hint": "Dry season wind.",
+          "explain": "Harmattan blows in the dry season."
+        },
+        {
+          "q": "Which instrument shows wind direction?",
+          "options": [
+            "rain gauge",
+            "thermometer",
+            "wind vane",
+            "barometer"
+          ],
+          "answer": 2,
+          "hint": "It turns with the wind.",
+          "explain": "A wind vane points into the wind."
+        },
+        {
+          "q": "Planting trees helps the environment by…",
+          "options": [
+            "giving shade and preventing erosion",
+            "causing floods",
+            "making smoke",
+            "blocking drains"
+          ],
+          "answer": 0,
+          "hint": "Roots hold soil.",
+          "explain": "Trees protect soil and give shade."
+        },
+        {
+          "q": "Which is a way to reduce waste?",
+          "options": [
+            "Buy only what you need",
+            "Throw away everything",
+            "Burn plastics",
+            "Dump rubbish in rivers"
+          ],
+          "answer": 0,
+          "hint": "Reduce.",
+          "explain": "Buying less reduces waste."
+        },
+        {
+          "q": "Blocked drains cause…",
+          "options": [
+            "rainbows",
+            "harmattan",
+            "sunshine",
+            "flooding"
+          ],
+          "answer": 3,
+          "hint": "Water can’t flow.",
+          "explain": "Water overflows when drains are blocked."
+        },
+        {
+          "q": "During harmattan the air is…",
+          "options": [
+            "dry and dusty",
+            "wet and rainy",
+            "always hot and humid",
+            "snowy"
+          ],
+          "answer": 0,
+          "hint": "Dry season.",
+          "explain": "Harmattan air is dry and dusty."
+        },
+        {
+          "q": "A thermometer measures…",
+          "options": [
+            "rainfall",
+            "wind speed",
+            "temperature",
+            "height"
+          ],
+          "answer": 2,
+          "hint": "Hot or cold.",
+          "explain": "Thermometers measure temperature."
+        },
+        {
+          "q": "Which is an example of recycling?",
+          "options": [
+            "Burning rubbish",
+            "Turning old paper into new paper",
+            "Throwing bottles in the gutter",
+            "Buying more bags"
+          ],
+          "answer": 1,
+          "hint": "Making new things from old.",
+          "explain": "Recycling remakes materials."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which instrument measures how much rain falls?",
+          "options": [
+            "thermometer",
+            "rain gauge",
+            "wind vane",
+            "clock"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A rain gauge collects and measures rain."
+        },
+        {
+          "q": "Harmattan brings…",
+          "options": [
+            "cold, dry, dusty air",
+            "heavy rain",
+            "snow",
+            "floods"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Harmattan is a dry, dusty wind."
+        },
+        {
+          "q": "Which instrument measures temperature?",
+          "options": [
+            "rain gauge",
+            "wind vane",
+            "thermometer",
+            "scale"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A thermometer measures hot and cold."
+        },
+        {
+          "q": "Which action helps prevent floods?",
+          "options": [
+            "Keeping drains clear of rubbish",
+            "Dumping rubbish in drains",
+            "Cutting all trees",
+            "Building on waterways"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Clear drains let rainwater flow away."
+        },
+        {
+          "q": "Using an old tin as a pencil holder is an example of…",
+          "options": [
+            "polluting",
+            "wasting",
+            "reusing",
+            "burning"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Using something again is reusing."
+        },
+        {
+          "q": "Which instrument would tell you the wind is blowing from the east?",
+          "options": [
+            "wind vane",
+            "rain gauge",
+            "thermometer",
+            "ruler"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A wind vane shows wind direction."
+        },
+        {
+          "q": "Which helps care for the environment?",
+          "options": [
+            "Burning tyres",
+            "Dumping waste in streams",
+            "Putting rubbish in bins",
+            "Cutting all trees"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bins keep places clean."
+        },
+        {
+          "q": "The two main seasons in Nigeria are…",
+          "options": [
+            "rainy and dry",
+            "summer and winter",
+            "spring and autumn",
+            "snowy and icy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nigeria has a rainy season and a dry season."
         }
       ]
     },
@@ -1215,6 +3612,224 @@
           "answer": 2,
           "hint": "Balance.",
           "explain": "All classes."
+        },
+        {
+          "q": "Rice and bread are mainly…",
+          "options": [
+            "proteins",
+            "vitamins",
+            "carbohydrates",
+            "minerals"
+          ],
+          "answer": 2,
+          "hint": "Energy foods.",
+          "explain": "They give energy."
+        },
+        {
+          "q": "Fish and eggs are rich in…",
+          "options": [
+            "protein",
+            "carbohydrates",
+            "fats only",
+            "water only"
+          ],
+          "answer": 0,
+          "hint": "Body-building foods.",
+          "explain": "They are protein foods."
+        },
+        {
+          "q": "Which food is rich in vitamins?",
+          "options": [
+            "sugar",
+            "salt",
+            "oil",
+            "carrots"
+          ],
+          "answer": 3,
+          "hint": "Vegetables protect.",
+          "explain": "Carrots contain vitamin A."
+        },
+        {
+          "q": "Palm oil and butter are…",
+          "options": [
+            "fats and oils",
+            "proteins",
+            "vitamins",
+            "minerals"
+          ],
+          "answer": 0,
+          "hint": "They give energy and warmth.",
+          "explain": "They are fats and oils."
+        },
+        {
+          "q": "Milk is a good source of…",
+          "options": [
+            "calcium for strong bones",
+            "iron only",
+            "sugar",
+            "salt"
+          ],
+          "answer": 0,
+          "hint": "Bones and teeth.",
+          "explain": "Milk contains calcium."
+        },
+        {
+          "q": "Lack of vitamin C can cause…",
+          "options": [
+            "strong bones",
+            "scurvy (bleeding gums)",
+            "tall height",
+            "good eyesight"
+          ],
+          "answer": 1,
+          "hint": "A deficiency disease.",
+          "explain": "Too little vitamin C causes scurvy."
+        },
+        {
+          "q": "Which food class protects the body from illness?",
+          "options": [
+            "carbohydrates",
+            "fats",
+            "oils",
+            "vitamins and minerals"
+          ],
+          "answer": 3,
+          "hint": "Protective foods.",
+          "explain": "Vitamins and minerals protect us."
+        },
+        {
+          "q": "Why should we drink water every day?",
+          "options": [
+            "It makes us fat",
+            "The body needs it to work well",
+            "It gives protein",
+            "It replaces food"
+          ],
+          "answer": 1,
+          "hint": "Water is essential.",
+          "explain": "Water helps every part of the body."
+        },
+        {
+          "q": "Which meal is balanced?",
+          "options": [
+            "only rice",
+            "rice, fish and vegetables",
+            "only sweets",
+            "only oil"
+          ],
+          "answer": 1,
+          "hint": "All food classes.",
+          "explain": "It has energy, protein and vitamins."
+        },
+        {
+          "q": "Eating too much sugar can cause…",
+          "options": [
+            "strong teeth",
+            "tooth decay",
+            "good eyesight",
+            "tall height"
+          ],
+          "answer": 1,
+          "hint": "Bad for teeth.",
+          "explain": "Sugar feeds tooth decay."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Beans and meat are rich in…",
+          "options": [
+            "protein",
+            "carbohydrates",
+            "vitamins",
+            "fats only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are body-building foods."
+        },
+        {
+          "q": "Which food is mainly carbohydrate?",
+          "options": [
+            "fish",
+            "eggs",
+            "cassava",
+            "beans"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cassava is an energy food."
+        },
+        {
+          "q": "Kwashiorkor is caused by too little…",
+          "options": [
+            "water",
+            "protein",
+            "sugar",
+            "salt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Kwashiorkor is a protein-deficiency disease."
+        },
+        {
+          "q": "Which fruit is rich in vitamin C?",
+          "options": [
+            "lemon",
+            "bread",
+            "rice",
+            "yam"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Citrus fruits like lemons are rich in vitamin C."
+        },
+        {
+          "q": "Which meal is NOT balanced?",
+          "options": [
+            "a plate of only sweets",
+            "rice, fish and vegetables",
+            "beans, plantain and fruit",
+            "yam, egg sauce and spinach"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Only sweets lacks most food classes."
+        },
+        {
+          "q": "Lack of vitamin D and calcium can cause…",
+          "options": [
+            "kwashiorkor",
+            "scurvy",
+            "rickets (weak, bent bones)",
+            "malaria"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rickets comes from too little vitamin D and calcium."
+        },
+        {
+          "q": "Which food gives the most energy quickly?",
+          "options": [
+            "vitamins",
+            "minerals",
+            "carbohydrates",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Carbohydrates are energy foods."
+        },
+        {
+          "q": "Groundnut oil belongs to which food class?",
+          "options": [
+            "fats and oils",
+            "proteins",
+            "vitamins",
+            "minerals"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Oils are fats and oils."
         }
       ]
     },
@@ -1314,6 +3929,224 @@
           "answer": 0,
           "hint": "Large grains.",
           "explain": "Sandy soil."
+        },
+        {
+          "q": "Which soil feels gritty and lets water pass quickly?",
+          "options": [
+            "clay soil",
+            "loamy soil",
+            "humus",
+            "sandy soil"
+          ],
+          "answer": 3,
+          "hint": "Large grains.",
+          "explain": "Sandy soil drains fast."
+        },
+        {
+          "q": "Which soil is sticky when wet?",
+          "options": [
+            "clay soil",
+            "sandy soil",
+            "loamy soil",
+            "gravel"
+          ],
+          "answer": 0,
+          "hint": "Tiny particles.",
+          "explain": "Clay is sticky when wet."
+        },
+        {
+          "q": "Loamy soil is a mixture of…",
+          "options": [
+            "sand, clay and humus",
+            "only sand",
+            "only stones",
+            "only water"
+          ],
+          "answer": 0,
+          "hint": "A good mix.",
+          "explain": "Loam mixes sand, clay and humus."
+        },
+        {
+          "q": "Which animal helps make soil better by burrowing?",
+          "options": [
+            "goat",
+            "hen",
+            "earthworm",
+            "cat"
+          ],
+          "answer": 2,
+          "hint": "It digs tunnels.",
+          "explain": "Earthworms mix and air the soil."
+        },
+        {
+          "q": "Which is NOT found in soil?",
+          "options": [
+            "air",
+            "plastic as a natural part",
+            "water",
+            "humus"
+          ],
+          "answer": 1,
+          "hint": "Natural parts of soil.",
+          "explain": "Plastic is not a natural soil part."
+        },
+        {
+          "q": "Erosion can be reduced by…",
+          "options": [
+            "cutting all trees",
+            "planting cover crops",
+            "burning bush",
+            "removing grass"
+          ],
+          "answer": 1,
+          "hint": "Roots hold soil.",
+          "explain": "Cover crops protect the soil."
+        },
+        {
+          "q": "Clay soil is good for making…",
+          "options": [
+            "glass",
+            "rubber",
+            "pots",
+            "paper"
+          ],
+          "answer": 2,
+          "hint": "It can be moulded.",
+          "explain": "Clay is moulded into pots."
+        },
+        {
+          "q": "Which soil is best for growing most crops?",
+          "options": [
+            "loamy soil",
+            "sandy soil",
+            "clay soil",
+            "rocky soil"
+          ],
+          "answer": 0,
+          "hint": "Balanced.",
+          "explain": "Loam holds water and nutrients."
+        },
+        {
+          "q": "Soil contains air because…",
+          "options": [
+            "it is made of clouds",
+            "wind lives there",
+            "it is hollow",
+            "there are spaces between the particles"
+          ],
+          "answer": 3,
+          "hint": "Pore spaces.",
+          "explain": "Air fills gaps between soil grains."
+        },
+        {
+          "q": "Bush burning harms soil because it…",
+          "options": [
+            "adds water",
+            "makes clay",
+            "destroys humus and living things",
+            "grows trees"
+          ],
+          "answer": 2,
+          "hint": "Fire kills.",
+          "explain": "Burning kills soil life and humus."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which soil gets waterlogged most easily?",
+          "options": [
+            "sandy soil",
+            "gravel",
+            "clay soil",
+            "loamy soil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Clay holds water and drains slowly."
+        },
+        {
+          "q": "Why is loamy soil good for crops?",
+          "options": [
+            "It is very sticky",
+            "It holds enough water and has humus",
+            "It has no air",
+            "It drains all water at once"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Loam balances water, air and nutrients."
+        },
+        {
+          "q": "Humus makes soil…",
+          "options": [
+            "sandy",
+            "fertile",
+            "dry",
+            "rocky"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Humus adds nutrients."
+        },
+        {
+          "q": "Which causes soil erosion?",
+          "options": [
+            "planting grass",
+            "heavy rain on bare land",
+            "planting trees",
+            "mulching"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bare land washes away in heavy rain."
+        },
+        {
+          "q": "Which soil dries out fastest after rain?",
+          "options": [
+            "clay soil",
+            "sandy soil",
+            "loamy soil",
+            "humus"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water drains quickly through sand."
+        },
+        {
+          "q": "Which helps prevent soil erosion?",
+          "options": [
+            "Bush burning",
+            "Planting trees",
+            "Overgrazing",
+            "Cutting all grass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Roots hold the soil together."
+        },
+        {
+          "q": "Which soil is sticky and used to make bricks and pots?",
+          "options": [
+            "sandy soil",
+            "clay soil",
+            "loamy soil",
+            "gravel"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Clay can be moulded."
+        },
+        {
+          "q": "Earthworms help soil by…",
+          "options": [
+            "making tunnels for air and water",
+            "eating all the plants",
+            "making it dry",
+            "turning it to rock"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Their burrows let in air and water."
         }
       ]
     },
@@ -1413,6 +4246,224 @@
           "answer": 2,
           "hint": "Photosynthesis.",
           "explain": "Carbon dioxide."
+        },
+        {
+          "q": "Air has weight. Which shows this?",
+          "options": [
+            "A blown-up balloon weighs more than a flat one",
+            "A balloon floats away",
+            "Air is invisible",
+            "Wind is cool"
+          ],
+          "answer": 0,
+          "hint": "Compare the two.",
+          "explain": "The air inside adds weight."
+        },
+        {
+          "q": "Which gas makes up most of the air?",
+          "options": [
+            "nitrogen",
+            "oxygen",
+            "carbon dioxide",
+            "helium"
+          ],
+          "answer": 0,
+          "hint": "About 78%.",
+          "explain": "Air is mostly nitrogen."
+        },
+        {
+          "q": "Fire needs which gas to burn?",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "carbon dioxide",
+            "smoke"
+          ],
+          "answer": 0,
+          "hint": "Burning needs it.",
+          "explain": "Oxygen supports burning."
+        },
+        {
+          "q": "Which gas do we breathe out more of?",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "steam",
+            "carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "Waste gas.",
+          "explain": "We breathe out carbon dioxide."
+        },
+        {
+          "q": "A strong, damaging wind is a…",
+          "options": [
+            "breeze",
+            "cloud",
+            "rainbow",
+            "storm"
+          ],
+          "answer": 3,
+          "hint": "Very strong wind.",
+          "explain": "Storms have strong winds."
+        },
+        {
+          "q": "An empty bottle pushed upside down into water shows that air…",
+          "options": [
+            "has colour",
+            "smells",
+            "takes up space",
+            "is wet"
+          ],
+          "answer": 2,
+          "hint": "Water can’t enter.",
+          "explain": "Air in the bottle takes up space."
+        },
+        {
+          "q": "Which uses moving air?",
+          "options": [
+            "a candle",
+            "a stone",
+            "a windmill",
+            "a book"
+          ],
+          "answer": 2,
+          "hint": "Wind energy.",
+          "explain": "Windmills are turned by wind."
+        },
+        {
+          "q": "Air that is polluted contains…",
+          "options": [
+            "only clean oxygen",
+            "fresh flowers",
+            "smoke and harmful gases",
+            "pure water"
+          ],
+          "answer": 2,
+          "hint": "Pollution.",
+          "explain": "Smoke and fumes pollute air."
+        },
+        {
+          "q": "We cannot see air because it is…",
+          "options": [
+            "heavy",
+            "solid",
+            "colourless",
+            "hot"
+          ],
+          "answer": 2,
+          "hint": "It has no colour.",
+          "explain": "Air is invisible."
+        },
+        {
+          "q": "A gentle wind is called a…",
+          "options": [
+            "storm",
+            "breeze",
+            "hurricane",
+            "tornado"
+          ],
+          "answer": 1,
+          "hint": "Mild movement.",
+          "explain": "A breeze is a gentle wind."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "We breathe in air to get…",
+          "options": [
+            "carbon dioxide",
+            "nitrogen",
+            "smoke",
+            "oxygen"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Our bodies need oxygen."
+        },
+        {
+          "q": "A kite flies because of…",
+          "options": [
+            "rain",
+            "sunlight only",
+            "wind",
+            "soil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Moving air (wind) lifts the kite."
+        },
+        {
+          "q": "Most of the air is made of…",
+          "options": [
+            "oxygen",
+            "nitrogen",
+            "carbon dioxide",
+            "water vapour"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nitrogen is about four-fifths of air."
+        },
+        {
+          "q": "A flat tyre gets firm when you pump it because air…",
+          "options": [
+            "takes up space",
+            "is coloured",
+            "is liquid",
+            "disappears"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Air fills the space in the tyre."
+        },
+        {
+          "q": "Plants give out which gas that we need?",
+          "options": [
+            "carbon dioxide",
+            "smoke",
+            "oxygen",
+            "nitrogen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plants release oxygen when they make food."
+        },
+        {
+          "q": "A candle in a closed jar goes out because…",
+          "options": [
+            "the jar is cold",
+            "the oxygen gets used up",
+            "the air gets heavier",
+            "the wax is wet"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Burning needs oxygen."
+        },
+        {
+          "q": "Which shows that air is moving?",
+          "options": [
+            "A stone on the ground",
+            "A closed book",
+            "Leaves swaying on a tree",
+            "Still water in a cup"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Moving leaves show wind."
+        },
+        {
+          "q": "Which can cause air pollution?",
+          "options": [
+            "Smoke from burning tyres",
+            "Planting trees",
+            "Watering flowers",
+            "Riding a bicycle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Burning tyres releases harmful smoke."
         }
       ]
     },
@@ -1512,6 +4563,224 @@
           "answer": 0,
           "hint": "Water vapour.",
           "explain": "Gas."
+        },
+        {
+          "q": "Which is a solid?",
+          "options": [
+            "milk",
+            "steam",
+            "a stone",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "Keeps its shape.",
+          "explain": "A stone has a fixed shape."
+        },
+        {
+          "q": "Water changing to steam is…",
+          "options": [
+            "freezing",
+            "melting",
+            "condensing",
+            "evaporation"
+          ],
+          "answer": 3,
+          "hint": "Liquid to gas.",
+          "explain": "Heating water makes steam."
+        },
+        {
+          "q": "Water changing to ice is…",
+          "options": [
+            "freezing",
+            "melting",
+            "boiling",
+            "evaporation"
+          ],
+          "answer": 0,
+          "hint": "Liquid to solid.",
+          "explain": "Cooling water freezes it."
+        },
+        {
+          "q": "Which takes the shape of its container?",
+          "options": [
+            "a liquid",
+            "a brick",
+            "a spoon",
+            "a stone"
+          ],
+          "answer": 0,
+          "hint": "Liquids flow.",
+          "explain": "Liquids take the container’s shape."
+        },
+        {
+          "q": "Which is a gas?",
+          "options": [
+            "air",
+            "oil",
+            "sand",
+            "ice"
+          ],
+          "answer": 0,
+          "hint": "Spreads out.",
+          "explain": "Air is a gas."
+        },
+        {
+          "q": "Butter left in the sun…",
+          "options": [
+            "freezes",
+            "evaporates at once",
+            "melts",
+            "turns to stone"
+          ],
+          "answer": 2,
+          "hint": "Heat.",
+          "explain": "Heat melts butter."
+        },
+        {
+          "q": "Wet clothes dry in the sun because water…",
+          "options": [
+            "evaporates",
+            "freezes",
+            "condenses",
+            "melts"
+          ],
+          "answer": 0,
+          "hint": "Liquid to gas.",
+          "explain": "The water turns to vapour."
+        },
+        {
+          "q": "Gases spread out to…",
+          "options": [
+            "stay in one spot",
+            "keep their shape",
+            "become solid",
+            "fill the whole space"
+          ],
+          "answer": 3,
+          "hint": "No fixed shape or volume.",
+          "explain": "Gases fill any space."
+        },
+        {
+          "q": "Which change can be reversed?",
+          "options": [
+            "burning paper",
+            "cooking an egg",
+            "ice melting into water",
+            "rusting iron"
+          ],
+          "answer": 2,
+          "hint": "Freeze it again.",
+          "explain": "Melted ice can be frozen again."
+        },
+        {
+          "q": "The smell of perfume spreads across a room because it is a…",
+          "options": [
+            "gas",
+            "solid",
+            "liquid only",
+            "metal"
+          ],
+          "answer": 0,
+          "hint": "Gases spread.",
+          "explain": "The scent travels as a gas."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a liquid: wood, water, steam or ice?",
+          "options": [
+            "water",
+            "wood",
+            "steam",
+            "ice"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water flows and takes the container’s shape."
+        },
+        {
+          "q": "Ice cream left in the sun…",
+          "options": [
+            "freezes",
+            "condenses",
+            "boils",
+            "melts"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Heat melts solids into liquids."
+        },
+        {
+          "q": "Mist on a cold mirror after a hot bath forms by…",
+          "options": [
+            "melting",
+            "freezing",
+            "evaporation",
+            "condensation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Vapour cools into droplets."
+        },
+        {
+          "q": "Which state of matter has a fixed shape?",
+          "options": [
+            "liquid",
+            "gas",
+            "solid",
+            "vapour"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Solids keep their shape."
+        },
+        {
+          "q": "Water that is boiled turns into…",
+          "options": [
+            "ice",
+            "sand",
+            "oil",
+            "steam"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Boiling water turns to steam."
+        },
+        {
+          "q": "Heating a liquid until it turns to gas is…",
+          "options": [
+            "evaporation (boiling)",
+            "freezing",
+            "condensing",
+            "melting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Heat turns liquid to gas."
+        },
+        {
+          "q": "Which is a solid: juice, smoke, a book or air?",
+          "options": [
+            "juice",
+            "smoke",
+            "a book",
+            "air"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A book keeps its shape."
+        },
+        {
+          "q": "Candle wax near a flame…",
+          "options": [
+            "melts",
+            "freezes",
+            "evaporates at once",
+            "becomes stone"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Heat melts wax."
         }
       ]
     },
@@ -1611,6 +4880,224 @@
           "answer": 3,
           "hint": "Cash machine.",
           "explain": "Banking."
+        },
+        {
+          "q": "Input, processing and…",
+          "options": [
+            "sleeping",
+            "cooking",
+            "washing",
+            "output"
+          ],
+          "answer": 3,
+          "hint": "The computer cycle.",
+          "explain": "Input → processing → output."
+        },
+        {
+          "q": "A printer is an…",
+          "options": [
+            "input device",
+            "storage device",
+            "CPU",
+            "output device"
+          ],
+          "answer": 3,
+          "hint": "Produces results.",
+          "explain": "Printers give output on paper."
+        },
+        {
+          "q": "Which device stores data?",
+          "options": [
+            "speaker",
+            "mouse",
+            "monitor",
+            "hard disk"
+          ],
+          "answer": 3,
+          "hint": "Keeps data.",
+          "explain": "The hard disk stores data."
+        },
+        {
+          "q": "Which device captures pictures into a computer?",
+          "options": [
+            "printer",
+            "speaker",
+            "monitor",
+            "scanner"
+          ],
+          "answer": 3,
+          "hint": "Input device.",
+          "explain": "A scanner copies pictures in."
+        },
+        {
+          "q": "Which is a use of computers in hospitals?",
+          "options": [
+            "Cooking food",
+            "Planting crops",
+            "Building roads by hand",
+            "Keeping patients’ records"
+          ],
+          "answer": 3,
+          "hint": "Records.",
+          "explain": "Hospitals store records on computers."
+        },
+        {
+          "q": "The microphone is an…",
+          "options": [
+            "input device",
+            "output device",
+            "storage device",
+            "processor"
+          ],
+          "answer": 0,
+          "hint": "It takes in sound.",
+          "explain": "A microphone inputs sound."
+        },
+        {
+          "q": "Which is a use of computers in school?",
+          "options": [
+            "Feeding animals",
+            "Sweeping floors",
+            "Typing and learning lessons",
+            "Washing clothes"
+          ],
+          "answer": 2,
+          "hint": "School tasks.",
+          "explain": "Pupils learn and type on computers."
+        },
+        {
+          "q": "The programs that run on a computer are called…",
+          "options": [
+            "hardware",
+            "cables",
+            "software",
+            "desks"
+          ],
+          "answer": 2,
+          "hint": "Not physical.",
+          "explain": "Software is programs."
+        },
+        {
+          "q": "The parts of a computer you can touch are…",
+          "options": [
+            "software",
+            "hardware",
+            "programs",
+            "apps"
+          ],
+          "answer": 1,
+          "hint": "Physical parts.",
+          "explain": "Hardware can be touched."
+        },
+        {
+          "q": "Saving your work means…",
+          "options": [
+            "deleting it",
+            "printing it",
+            "shouting at it",
+            "storing it so you can open it later"
+          ],
+          "answer": 3,
+          "hint": "Storage.",
+          "explain": "Saving keeps it for later."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The mouse is an…",
+          "options": [
+            "output device",
+            "storage device",
+            "input device",
+            "processor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It sends information into the computer."
+        },
+        {
+          "q": "Which part processes information?",
+          "options": [
+            "CPU",
+            "monitor",
+            "speaker",
+            "printer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The CPU is the brain that processes."
+        },
+        {
+          "q": "Which device shows output on a screen?",
+          "options": [
+            "monitor",
+            "keyboard",
+            "mouse",
+            "scanner"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The monitor displays words and pictures."
+        },
+        {
+          "q": "Which device can carry your files to another computer?",
+          "options": [
+            "speaker",
+            "monitor",
+            "mouse",
+            "flash drive"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Flash drives store and carry data."
+        },
+        {
+          "q": "Which machine lets people take cash from their bank account?",
+          "options": [
+            "ATM",
+            "printer",
+            "scanner",
+            "calculator"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "An ATM dispenses cash."
+        },
+        {
+          "q": "Programs such as games and word processors are…",
+          "options": [
+            "hardware",
+            "software",
+            "cables",
+            "monitors"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Software is the set of programs."
+        },
+        {
+          "q": "Which device lets you talk to a computer?",
+          "options": [
+            "speaker",
+            "printer",
+            "monitor",
+            "microphone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A microphone inputs sound."
+        },
+        {
+          "q": "The keyboard, mouse and monitor are all…",
+          "options": [
+            "hardware",
+            "software",
+            "programs",
+            "websites"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They are physical parts you can touch."
         }
       ]
     },
@@ -1712,6 +5199,224 @@
           "answer": 0,
           "hint": "Sol means sun.",
           "explain": "Solar panels change sunlight into electricity."
+        },
+        {
+          "q": "Which is a source of light?",
+          "options": [
+            "a mirror",
+            "a book",
+            "a stone",
+            "a torch"
+          ],
+          "answer": 3,
+          "hint": "Gives off its own light.",
+          "explain": "A torch makes light."
+        },
+        {
+          "q": "Light travels in…",
+          "options": [
+            "straight lines",
+            "circles",
+            "zigzags only",
+            "curves always"
+          ],
+          "answer": 0,
+          "hint": "Shadows prove it.",
+          "explain": "Light goes straight."
+        },
+        {
+          "q": "A mirror…",
+          "options": [
+            "makes light",
+            "absorbs all sound",
+            "is a light source",
+            "reflects light"
+          ],
+          "answer": 3,
+          "hint": "Bounces light.",
+          "explain": "Mirrors reflect light."
+        },
+        {
+          "q": "Sound travels fastest through…",
+          "options": [
+            "air",
+            "solids",
+            "empty space",
+            "a vacuum"
+          ],
+          "answer": 1,
+          "hint": "Particles close together.",
+          "explain": "Sound moves fastest through solids."
+        },
+        {
+          "q": "Which makes sound when you pluck it?",
+          "options": [
+            "a stone",
+            "a pillow",
+            "a sponge",
+            "a guitar string"
+          ],
+          "answer": 3,
+          "hint": "Vibration.",
+          "explain": "Plucked strings vibrate."
+        },
+        {
+          "q": "Which object would make a dark shadow?",
+          "options": [
+            "clear glass",
+            "clean water",
+            "air",
+            "a wooden board"
+          ],
+          "answer": 3,
+          "hint": "Opaque objects block light.",
+          "explain": "Wood blocks light."
+        },
+        {
+          "q": "An echo is…",
+          "options": [
+            "a reflected sound",
+            "a light",
+            "a shadow",
+            "a colour"
+          ],
+          "answer": 0,
+          "hint": "Sound bouncing back.",
+          "explain": "Echoes are reflected sounds."
+        },
+        {
+          "q": "Food gives our bodies…",
+          "options": [
+            "light",
+            "sound",
+            "magnetism",
+            "energy"
+          ],
+          "answer": 3,
+          "hint": "We burn food.",
+          "explain": "Food provides energy."
+        },
+        {
+          "q": "Which is a renewable source of energy?",
+          "options": [
+            "coal",
+            "wind",
+            "petrol",
+            "kerosene"
+          ],
+          "answer": 1,
+          "hint": "It does not run out.",
+          "explain": "Wind energy is renewable."
+        },
+        {
+          "q": "We hear sound when vibrations reach our…",
+          "options": [
+            "eyes",
+            "nose",
+            "ears",
+            "tongue"
+          ],
+          "answer": 2,
+          "hint": "Hearing.",
+          "explain": "Ears detect sound."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What is our main source of light during the day?",
+          "options": [
+            "the moon",
+            "the sun",
+            "a torch",
+            "a candle"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The sun gives daylight."
+        },
+        {
+          "q": "When you strike a bell, it makes sound because it…",
+          "options": [
+            "melts",
+            "glows",
+            "vibrates",
+            "freezes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Vibrations make sound."
+        },
+        {
+          "q": "Your shadow is shortest at…",
+          "options": [
+            "early morning",
+            "midday",
+            "late evening",
+            "night"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The sun is highest at midday."
+        },
+        {
+          "q": "Which is a renewable energy source?",
+          "options": [
+            "solar energy",
+            "coal",
+            "petrol",
+            "diesel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sunlight will not run out."
+        },
+        {
+          "q": "Which object reflects light well?",
+          "options": [
+            "a brick",
+            "a blanket",
+            "a wooden spoon",
+            "a mirror"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Smooth, shiny mirrors reflect light."
+        },
+        {
+          "q": "Sound cannot travel through…",
+          "options": [
+            "air",
+            "water",
+            "empty space (a vacuum)",
+            "wood"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sound needs particles to travel."
+        },
+        {
+          "q": "A solar panel uses sunlight to make…",
+          "options": [
+            "electricity",
+            "sound",
+            "water",
+            "rain"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Solar panels change sunlight into electricity."
+        },
+        {
+          "q": "Which makes sound when you hit it?",
+          "options": [
+            "a drum",
+            "a feather",
+            "a pillow",
+            "cotton wool"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A drum skin vibrates when hit."
         }
       ]
     },
@@ -1812,6 +5517,224 @@
           "answer": 2,
           "hint": "It starts with F.",
           "explain": "The fulcrum is the point a lever turns on."
+        },
+        {
+          "q": "A pair of scissors is two…",
+          "options": [
+            "pulleys",
+            "levers",
+            "wheels",
+            "screws"
+          ],
+          "answer": 1,
+          "hint": "They pivot.",
+          "explain": "Scissors are two levers joined at a pivot."
+        },
+        {
+          "q": "A wheelbarrow helps you to…",
+          "options": [
+            "fly",
+            "cut paper",
+            "carry heavy loads easily",
+            "boil water"
+          ],
+          "answer": 2,
+          "hint": "Lever + wheel.",
+          "explain": "It makes carrying easier."
+        },
+        {
+          "q": "A screw holds things together by…",
+          "options": [
+            "turning into the material",
+            "melting",
+            "magnetism",
+            "glue"
+          ],
+          "answer": 0,
+          "hint": "A twisted inclined plane.",
+          "explain": "Screws grip by turning."
+        },
+        {
+          "q": "A flagpole uses a ___ to raise the flag.",
+          "options": [
+            "lever",
+            "wedge",
+            "screw",
+            "pulley"
+          ],
+          "answer": 3,
+          "hint": "Rope and wheel.",
+          "explain": "A pulley raises the flag."
+        },
+        {
+          "q": "A knife cuts because it is a…",
+          "options": [
+            "wedge",
+            "pulley",
+            "wheel",
+            "screw"
+          ],
+          "answer": 0,
+          "hint": "Thin edge.",
+          "explain": "A knife blade is a wedge."
+        },
+        {
+          "q": "Oiling machines helps to…",
+          "options": [
+            "reduce friction",
+            "increase rust",
+            "make them heavy",
+            "break them"
+          ],
+          "answer": 0,
+          "hint": "Smooth movement.",
+          "explain": "Oil reduces friction."
+        },
+        {
+          "q": "A bottle opener is a…",
+          "options": [
+            "pulley",
+            "wedge only",
+            "wheel",
+            "lever"
+          ],
+          "answer": 3,
+          "hint": "Pivot.",
+          "explain": "It levers the cap off."
+        },
+        {
+          "q": "A ramp makes it easier to…",
+          "options": [
+            "cut wood",
+            "move a heavy load up",
+            "tell time",
+            "boil water"
+          ],
+          "answer": 1,
+          "hint": "Inclined plane.",
+          "explain": "Ramps reduce effort."
+        },
+        {
+          "q": "The wheel and axle is found in a…",
+          "options": [
+            "knife",
+            "ramp",
+            "bicycle",
+            "see-saw"
+          ],
+          "answer": 2,
+          "hint": "Turning wheel.",
+          "explain": "Bicycles use wheels and axles."
+        },
+        {
+          "q": "Simple machines make work…",
+          "options": [
+            "harder",
+            "impossible",
+            "easier",
+            "slower always"
+          ],
+          "answer": 2,
+          "hint": "Purpose.",
+          "explain": "They reduce effort."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A crowbar used to lift a stone is a…",
+          "options": [
+            "pulley",
+            "wedge",
+            "screw",
+            "lever"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A crowbar turns on a pivot."
+        },
+        {
+          "q": "Which simple machine is used to draw water from a well: pulley, ramp, screw or wedge?",
+          "options": [
+            "wedge",
+            "screw",
+            "pulley",
+            "ramp"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A rope over a wheel lifts the bucket."
+        },
+        {
+          "q": "A sloping road up a hill is an example of an…",
+          "options": [
+            "inclined plane",
+            "pulley",
+            "lever",
+            "wheel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Slopes are inclined planes."
+        },
+        {
+          "q": "A nail’s pointed tip is a…",
+          "options": [
+            "wedge",
+            "pulley",
+            "lever",
+            "wheel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Its point pushes material apart."
+        },
+        {
+          "q": "On a see-saw, the middle point it turns on is the…",
+          "options": [
+            "load",
+            "effort",
+            "handle",
+            "fulcrum"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The fulcrum is the pivot."
+        },
+        {
+          "q": "A car’s wheels are an example of…",
+          "options": [
+            "wheel and axle",
+            "wedge",
+            "pulley",
+            "screw"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wheels turn on an axle."
+        },
+        {
+          "q": "A jar lid that twists on is an example of a…",
+          "options": [
+            "screw",
+            "wedge",
+            "pulley",
+            "lever"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The lid has a screw thread."
+        },
+        {
+          "q": "Why should machines be kept oiled?",
+          "options": [
+            "To make them rust",
+            "To make them heavier",
+            "To change their colour",
+            "To reduce friction and wear"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oil helps parts move smoothly."
         }
       ]
     },
@@ -1913,6 +5836,224 @@
           "answer": 1,
           "hint": "Safety.",
           "explain": "Risk of electric shock."
+        },
+        {
+          "q": "Which is an insulator?",
+          "options": [
+            "copper",
+            "iron",
+            "rubber",
+            "aluminium"
+          ],
+          "answer": 2,
+          "hint": "Does not let electricity pass.",
+          "explain": "Rubber is an insulator."
+        },
+        {
+          "q": "A complete path for electricity is a…",
+          "options": [
+            "magnet",
+            "pole",
+            "fuse box only",
+            "circuit"
+          ],
+          "answer": 3,
+          "hint": "It must be a loop.",
+          "explain": "A circuit is a complete path."
+        },
+        {
+          "q": "A north pole and a south pole will…",
+          "options": [
+            "repel",
+            "attract",
+            "melt",
+            "do nothing"
+          ],
+          "answer": 1,
+          "hint": "Unlike poles.",
+          "explain": "Unlike poles attract."
+        },
+        {
+          "q": "Which material will a magnet NOT pick up?",
+          "options": [
+            "plastic",
+            "iron nails",
+            "steel pins",
+            "paper clips"
+          ],
+          "answer": 0,
+          "hint": "Non-magnetic.",
+          "explain": "Plastic is not magnetic."
+        },
+        {
+          "q": "Which gives electricity in a torch?",
+          "options": [
+            "bulb",
+            "switch",
+            "battery",
+            "glass"
+          ],
+          "answer": 2,
+          "hint": "Source of power.",
+          "explain": "The battery supplies electricity."
+        },
+        {
+          "q": "Electric wires are covered with plastic to…",
+          "options": [
+            "make them heavy",
+            "make them shiny",
+            "make them faster",
+            "keep us safe from shocks"
+          ],
+          "answer": 3,
+          "hint": "Insulation.",
+          "explain": "Plastic insulates the wire."
+        },
+        {
+          "q": "A compass needle is a…",
+          "options": [
+            "piece of plastic",
+            "wooden stick",
+            "glass rod",
+            "small magnet"
+          ],
+          "answer": 3,
+          "hint": "It points north.",
+          "explain": "The needle is a magnet."
+        },
+        {
+          "q": "A switch is used to…",
+          "options": [
+            "store electricity",
+            "make magnets",
+            "open or close a circuit",
+            "light a fire"
+          ],
+          "answer": 2,
+          "hint": "On and off.",
+          "explain": "Switches control the circuit."
+        },
+        {
+          "q": "Which is a conductor?",
+          "options": [
+            "a wooden spoon",
+            "a steel spoon",
+            "a rubber band",
+            "a plastic cup"
+          ],
+          "answer": 1,
+          "hint": "Metals conduct.",
+          "explain": "Steel conducts electricity."
+        },
+        {
+          "q": "Overloading a socket with many plugs can cause…",
+          "options": [
+            "more light",
+            "cooler air",
+            "nothing ever",
+            "a fire"
+          ],
+          "answer": 3,
+          "hint": "Electrical danger.",
+          "explain": "Overloading can start fires."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a good conductor of electricity: copper, plastic, rubber or wood?",
+          "options": [
+            "rubber",
+            "plastic",
+            "copper",
+            "wood"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Metals such as copper conduct electricity."
+        },
+        {
+          "q": "A bulb lights when the circuit is…",
+          "options": [
+            "complete (closed)",
+            "broken",
+            "open",
+            "cut"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Current flows only in a closed circuit."
+        },
+        {
+          "q": "Two south poles of magnets will…",
+          "options": [
+            "attract",
+            "repel",
+            "stick together",
+            "melt"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Like poles repel."
+        },
+        {
+          "q": "Which of these will a magnet attract?",
+          "options": [
+            "a steel pin",
+            "a rubber band",
+            "a paper cup",
+            "a wooden pencil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Steel is magnetic."
+        },
+        {
+          "q": "Why should you not fly kites near power lines?",
+          "options": [
+            "It makes the kite slow",
+            "Birds live there",
+            "You could get an electric shock",
+            "It is too windy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Power lines carry dangerous electricity."
+        },
+        {
+          "q": "Which material is an insulator?",
+          "options": [
+            "copper",
+            "iron",
+            "plastic",
+            "steel"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plastic does not let electricity pass."
+        },
+        {
+          "q": "A torch, a battery and a bulb joined in a loop make a…",
+          "options": [
+            "magnet",
+            "circuit",
+            "compass",
+            "pole"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A complete loop is a circuit."
+        },
+        {
+          "q": "A south pole and a north pole will…",
+          "options": [
+            "attract",
+            "repel",
+            "spin",
+            "melt"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unlike poles attract."
         }
       ]
     },
@@ -2012,6 +6153,224 @@
           "answer": 0,
           "hint": "Moon between sun and Earth.",
           "explain": "Moon blocks the sun."
+        },
+        {
+          "q": "How many planets are in our solar system?",
+          "options": [
+            "8",
+            "9",
+            "7",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Count them.",
+          "explain": "There are eight planets."
+        },
+        {
+          "q": "The planet we live on is…",
+          "options": [
+            "Earth",
+            "Mars",
+            "Venus",
+            "Jupiter"
+          ],
+          "answer": 0,
+          "hint": "Home.",
+          "explain": "We live on Earth."
+        },
+        {
+          "q": "The planet with large rings is…",
+          "options": [
+            "Mercury",
+            "Earth",
+            "Mars",
+            "Saturn"
+          ],
+          "answer": 3,
+          "hint": "Famous rings.",
+          "explain": "Saturn has the biggest rings."
+        },
+        {
+          "q": "The moon goes round the Earth about once every…",
+          "options": [
+            "day",
+            "year",
+            "hour",
+            "month"
+          ],
+          "answer": 3,
+          "hint": "Moon cycle.",
+          "explain": "About 27–29 days."
+        },
+        {
+          "q": "The planet farthest from the sun is…",
+          "options": [
+            "Neptune",
+            "Mercury",
+            "Earth",
+            "Mars"
+          ],
+          "answer": 0,
+          "hint": "Last in order.",
+          "explain": "Neptune is the farthest."
+        },
+        {
+          "q": "The centre of our solar system is the…",
+          "options": [
+            "Earth",
+            "sun",
+            "moon",
+            "Jupiter"
+          ],
+          "answer": 1,
+          "hint": "Planets orbit it.",
+          "explain": "Planets orbit the sun."
+        },
+        {
+          "q": "A lunar eclipse happens when…",
+          "options": [
+            "the moon blocks the sun",
+            "the Earth’s shadow falls on the moon",
+            "the sun disappears",
+            "Mars is in front of Earth"
+          ],
+          "answer": 1,
+          "hint": "Earth between sun and moon.",
+          "explain": "Earth blocks sunlight to the moon."
+        },
+        {
+          "q": "The hottest planet is…",
+          "options": [
+            "Mercury",
+            "Mars",
+            "Venus",
+            "Neptune"
+          ],
+          "answer": 2,
+          "hint": "Thick clouds trap heat.",
+          "explain": "Venus is the hottest."
+        },
+        {
+          "q": "The third planet from the sun is…",
+          "options": [
+            "Mars",
+            "Venus",
+            "Earth",
+            "Jupiter"
+          ],
+          "answer": 2,
+          "hint": "Mercury, Venus, …",
+          "explain": "Earth is third."
+        },
+        {
+          "q": "The path a planet takes around the sun is its…",
+          "options": [
+            "axis",
+            "orbit",
+            "shadow",
+            "eclipse"
+          ],
+          "answer": 1,
+          "hint": "Going round.",
+          "explain": "An orbit is the path."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which planet is between Mercury and Earth?",
+          "options": [
+            "Mars",
+            "Jupiter",
+            "Venus",
+            "Saturn"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mercury, Venus, Earth."
+        },
+        {
+          "q": "Which is the smallest planet?",
+          "options": [
+            "Jupiter",
+            "Saturn",
+            "Mercury",
+            "Neptune"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mercury is the smallest planet."
+        },
+        {
+          "q": "About how many days does it take the Earth to orbit the sun?",
+          "options": [
+            "30",
+            "7",
+            "24",
+            "365"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One orbit is about 365 days."
+        },
+        {
+          "q": "Mars is often called the…",
+          "options": [
+            "ringed planet",
+            "red planet",
+            "blue planet",
+            "hottest planet"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mars looks red."
+        },
+        {
+          "q": "During a solar eclipse, the sun is blocked by the…",
+          "options": [
+            "Earth",
+            "moon",
+            "clouds only",
+            "Mars"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The moon passes in front of the sun."
+        },
+        {
+          "q": "The Earth spins once every…",
+          "options": [
+            "year",
+            "month",
+            "day (24 hours)",
+            "hour"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One spin = one day."
+        },
+        {
+          "q": "Which planet has the famous rings?",
+          "options": [
+            "Mars",
+            "Earth",
+            "Saturn",
+            "Mercury"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Saturn’s rings are the best known."
+        },
+        {
+          "q": "The moon goes round…",
+          "options": [
+            "the sun only",
+            "Mars",
+            "Jupiter",
+            "the Earth"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The moon orbits the Earth."
         }
       ]
     },
@@ -2111,6 +6470,224 @@
           "answer": 2,
           "hint": "Nervous system.",
           "explain": "Nerves."
+        },
+        {
+          "q": "Which system breaks down food?",
+          "options": [
+            "skeletal system",
+            "digestive system",
+            "nervous system",
+            "respiratory system"
+          ],
+          "answer": 1,
+          "hint": "Food.",
+          "explain": "Digestion breaks food down."
+        },
+        {
+          "q": "Blood vessels carry blood away from the heart in…",
+          "options": [
+            "veins",
+            "nerves",
+            "bones",
+            "arteries"
+          ],
+          "answer": 3,
+          "hint": "Away = arteries.",
+          "explain": "Arteries carry blood away."
+        },
+        {
+          "q": "The skeleton gives the body…",
+          "options": [
+            "taste",
+            "sight",
+            "shape and support",
+            "hearing"
+          ],
+          "answer": 2,
+          "hint": "Framework.",
+          "explain": "Bones support and shape the body."
+        },
+        {
+          "q": "The respiratory system includes the…",
+          "options": [
+            "lungs",
+            "stomach",
+            "kidneys",
+            "skull"
+          ],
+          "answer": 0,
+          "hint": "Breathing.",
+          "explain": "Lungs are respiratory organs."
+        },
+        {
+          "q": "The brain, spinal cord and nerves form the…",
+          "options": [
+            "nervous system",
+            "digestive system",
+            "circulatory system",
+            "skeletal system"
+          ],
+          "answer": 0,
+          "hint": "Control.",
+          "explain": "They make up the nervous system."
+        },
+        {
+          "q": "The ribs protect the…",
+          "options": [
+            "brain",
+            "heart and lungs",
+            "stomach only",
+            "feet"
+          ],
+          "answer": 1,
+          "hint": "Rib cage.",
+          "explain": "Ribs protect the heart and lungs."
+        },
+        {
+          "q": "Blood is carried back to the heart in…",
+          "options": [
+            "arteries",
+            "nerves",
+            "veins",
+            "muscles"
+          ],
+          "answer": 2,
+          "hint": "Back = veins.",
+          "explain": "Veins return blood."
+        },
+        {
+          "q": "Digestion starts in the…",
+          "options": [
+            "stomach",
+            "mouth",
+            "lungs",
+            "heart"
+          ],
+          "answer": 1,
+          "hint": "Chewing.",
+          "explain": "Teeth and saliva start digestion."
+        },
+        {
+          "q": "The heart, blood and blood vessels form the…",
+          "options": [
+            "respiratory system",
+            "circulatory system",
+            "digestive system",
+            "nervous system"
+          ],
+          "answer": 1,
+          "hint": "Circulation.",
+          "explain": "They form the circulatory system."
+        },
+        {
+          "q": "Muscles work with bones to help us…",
+          "options": [
+            "move",
+            "digest",
+            "breathe only",
+            "see"
+          ],
+          "answer": 0,
+          "hint": "Movement.",
+          "explain": "Muscles pull on bones."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which organ pumps blood around the body?",
+          "options": [
+            "lungs",
+            "heart",
+            "liver",
+            "stomach"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The heart pumps blood."
+        },
+        {
+          "q": "Food is digested in the stomach and the…",
+          "options": [
+            "small intestine",
+            "lungs",
+            "heart",
+            "skull"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Digestion continues in the small intestine."
+        },
+        {
+          "q": "Which bones protect the heart and lungs?",
+          "options": [
+            "skull",
+            "leg bones",
+            "toes",
+            "ribs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The rib cage protects the heart and lungs."
+        },
+        {
+          "q": "We take in oxygen through the…",
+          "options": [
+            "stomach",
+            "kidneys",
+            "lungs",
+            "bones"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lungs take in air."
+        },
+        {
+          "q": "The spinal cord is part of the…",
+          "options": [
+            "digestive system",
+            "nervous system",
+            "skeletal system only",
+            "respiratory system"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The spinal cord carries nerve messages."
+        },
+        {
+          "q": "Which system gives the body its shape?",
+          "options": [
+            "skeletal system",
+            "digestive system",
+            "respiratory system",
+            "nervous system"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bones form the skeleton."
+        },
+        {
+          "q": "Which organ controls the whole body?",
+          "options": [
+            "heart",
+            "stomach",
+            "liver",
+            "brain"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The brain controls the body."
+        },
+        {
+          "q": "Which system includes the mouth, stomach and intestines?",
+          "options": [
+            "digestive system",
+            "nervous system",
+            "skeletal system",
+            "circulatory system"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "These organs digest food."
         }
       ]
     },
@@ -2210,6 +6787,224 @@
           "answer": 2,
           "hint": "Hunter.",
           "explain": "Predator."
+        },
+        {
+          "q": "In “grass → goat → lion”, the producer is…",
+          "options": [
+            "goat",
+            "lion",
+            "the sun",
+            "grass"
+          ],
+          "answer": 3,
+          "hint": "Makes its own food.",
+          "explain": "Grass makes food by photosynthesis."
+        },
+        {
+          "q": "In “grass → goat → lion”, the goat is a…",
+          "options": [
+            "producer",
+            "decomposer",
+            "top predator",
+            "primary consumer (herbivore)"
+          ],
+          "answer": 3,
+          "hint": "Eats the producer.",
+          "explain": "The goat eats grass."
+        },
+        {
+          "q": "Where an animal lives is its…",
+          "options": [
+            "habitat",
+            "food",
+            "predator",
+            "prey"
+          ],
+          "answer": 0,
+          "hint": "Home area.",
+          "explain": "A habitat is where it lives."
+        },
+        {
+          "q": "An animal that is hunted is called…",
+          "options": [
+            "prey",
+            "predator",
+            "producer",
+            "decomposer"
+          ],
+          "answer": 0,
+          "hint": "Hunted.",
+          "explain": "Prey is hunted."
+        },
+        {
+          "q": "Many food chains linked together form a…",
+          "options": [
+            "food line",
+            "food circle only",
+            "food pyramid only",
+            "food web"
+          ],
+          "answer": 3,
+          "hint": "Interconnected.",
+          "explain": "A food web links chains."
+        },
+        {
+          "q": "Which is a decomposer?",
+          "options": [
+            "lion",
+            "grass",
+            "goat",
+            "fungus"
+          ],
+          "answer": 3,
+          "hint": "Breaks down dead things.",
+          "explain": "Fungi decompose."
+        },
+        {
+          "q": "The first source of energy in a food chain is the…",
+          "options": [
+            "goat",
+            "lion",
+            "soil",
+            "sun"
+          ],
+          "answer": 3,
+          "hint": "Plants use it.",
+          "explain": "The sun gives energy to plants."
+        },
+        {
+          "q": "If all the grass died, the goats would…",
+          "options": [
+            "grow fatter",
+            "become lions",
+            "go hungry",
+            "not be affected"
+          ],
+          "answer": 2,
+          "hint": "Dependence.",
+          "explain": "Goats depend on grass."
+        },
+        {
+          "q": "An animal that eats both plants and animals is an…",
+          "options": [
+            "omnivore",
+            "herbivore",
+            "carnivore",
+            "producer"
+          ],
+          "answer": 0,
+          "hint": "Both.",
+          "explain": "Omnivores eat both."
+        },
+        {
+          "q": "A pond with fish, frogs and plants is an…",
+          "options": [
+            "ocean",
+            "desert",
+            "ecosystem",
+            "volcano"
+          ],
+          "answer": 2,
+          "hint": "Living and non-living together.",
+          "explain": "It is an ecosystem."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which organism is a producer?",
+          "options": [
+            "goat",
+            "maize plant",
+            "hawk",
+            "mushroom"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Plants make their own food."
+        },
+        {
+          "q": "Which breaks down dead animals and plants?",
+          "options": [
+            "lions",
+            "bacteria and fungi",
+            "goats",
+            "grass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bacteria and fungi are decomposers."
+        },
+        {
+          "q": "Which animal is a herbivore?",
+          "options": [
+            "lion",
+            "hawk",
+            "rabbit",
+            "crocodile"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rabbits eat only plants."
+        },
+        {
+          "q": "In “grass → grasshopper”, the arrow means…",
+          "options": [
+            "the grass eats the grasshopper",
+            "they are friends",
+            "the grasshopper eats the grass",
+            "they are the same size"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Arrows point to the eater."
+        },
+        {
+          "q": "Which animal is a predator?",
+          "options": [
+            "goat",
+            "rabbit",
+            "leopard",
+            "cow"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Leopards hunt other animals."
+        },
+        {
+          "q": "In “leaf → caterpillar → bird”, what eats the caterpillar?",
+          "options": [
+            "leaf",
+            "sun",
+            "bird",
+            "soil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The arrow points from caterpillar to bird."
+        },
+        {
+          "q": "Where a frog lives (a pond) is its…",
+          "options": [
+            "prey",
+            "food chain",
+            "habitat",
+            "predator"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A habitat is an animal’s home area."
+        },
+        {
+          "q": "Decomposers return ___ to the soil.",
+          "options": [
+            "nutrients",
+            "plastic",
+            "stones",
+            "metal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "They recycle nutrients."
         }
       ]
     },
@@ -2309,6 +7104,224 @@
           "answer": 2,
           "hint": "Sound.",
           "explain": "Noise pollution."
+        },
+        {
+          "q": "Dumping rubbish in rivers causes…",
+          "options": [
+            "air pollution only",
+            "noise pollution",
+            "no harm",
+            "water pollution"
+          ],
+          "answer": 3,
+          "hint": "Rivers get dirty.",
+          "explain": "It pollutes water."
+        },
+        {
+          "q": "Burning rubbish causes…",
+          "options": [
+            "water pollution only",
+            "noise pollution",
+            "conservation",
+            "air pollution"
+          ],
+          "answer": 3,
+          "hint": "Smoke.",
+          "explain": "Burning releases smoke into the air."
+        },
+        {
+          "q": "Turning old cans into new ones is…",
+          "options": [
+            "reusing",
+            "polluting",
+            "recycling",
+            "dumping"
+          ],
+          "answer": 2,
+          "hint": "New from old.",
+          "explain": "Recycling remakes materials."
+        },
+        {
+          "q": "Protecting forests and wildlife is called…",
+          "options": [
+            "conservation",
+            "pollution",
+            "erosion",
+            "deforestation"
+          ],
+          "answer": 0,
+          "hint": "Saving nature.",
+          "explain": "Conservation protects nature."
+        },
+        {
+          "q": "Cutting down too many trees is…",
+          "options": [
+            "afforestation",
+            "recycling",
+            "deforestation",
+            "conservation"
+          ],
+          "answer": 2,
+          "hint": "Losing forests.",
+          "explain": "Deforestation removes forests."
+        },
+        {
+          "q": "Which reduces air pollution?",
+          "options": [
+            "Burning tyres",
+            "Running generators all day",
+            "Walking or cycling short distances",
+            "Burning bush"
+          ],
+          "answer": 2,
+          "hint": "Less smoke.",
+          "explain": "Walking makes no fumes."
+        },
+        {
+          "q": "Using fewer plastic bags is…",
+          "options": [
+            "reducing",
+            "polluting",
+            "dumping",
+            "burning"
+          ],
+          "answer": 0,
+          "hint": "Less waste.",
+          "explain": "Reducing cuts waste."
+        },
+        {
+          "q": "Littering the ground with waste is…",
+          "options": [
+            "air pollution",
+            "noise pollution",
+            "conservation",
+            "land pollution"
+          ],
+          "answer": 3,
+          "hint": "On the land.",
+          "explain": "Litter pollutes land."
+        },
+        {
+          "q": "Why should we protect endangered animals?",
+          "options": [
+            "So we can hunt them",
+            "So they do not die out",
+            "To sell them",
+            "To burn their homes"
+          ],
+          "answer": 1,
+          "hint": "Extinction.",
+          "explain": "Protection prevents extinction."
+        },
+        {
+          "q": "Which is noise pollution?",
+          "options": [
+            "Very loud horns all night",
+            "A quiet library",
+            "Birds singing softly",
+            "A whisper"
+          ],
+          "answer": 0,
+          "hint": "Harmful sound.",
+          "explain": "Too much loud noise harms people."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Car exhaust fumes mainly cause…",
+          "options": [
+            "water pollution",
+            "land pollution",
+            "air pollution",
+            "conservation"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fumes pollute the air."
+        },
+        {
+          "q": "Washing chemicals into a river causes…",
+          "options": [
+            "air pollution",
+            "noise pollution",
+            "conservation",
+            "water pollution"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Chemicals pollute water."
+        },
+        {
+          "q": "Using an old tyre as a flower pot is…",
+          "options": [
+            "reducing",
+            "polluting",
+            "burning",
+            "reusing"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Using something again is reusing."
+        },
+        {
+          "q": "Cutting down forests can lead to…",
+          "options": [
+            "soil erosion",
+            "cleaner air",
+            "more rain always",
+            "more animals"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Without roots, soil washes away."
+        },
+        {
+          "q": "Which is an example of noise pollution?",
+          "options": [
+            "a quiet classroom",
+            "soft music",
+            "leaves rustling",
+            "a loudspeaker blaring all night"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Excessive loud noise is noise pollution."
+        },
+        {
+          "q": "Planting new trees where forests were cut is…",
+          "options": [
+            "deforestation",
+            "afforestation",
+            "pollution",
+            "erosion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Afforestation replaces trees."
+        },
+        {
+          "q": "Which causes land pollution?",
+          "options": [
+            "Recycling bottles",
+            "Dumping rubbish on the ground",
+            "Planting flowers",
+            "Using a bin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rubbish on land pollutes it."
+        },
+        {
+          "q": "The 3 Rs that help the environment are…",
+          "options": [
+            "read, write, recite",
+            "run, rest, relax",
+            "reduce, reuse, recycle",
+            "rain, river, rock"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reduce, reuse and recycle cut waste."
         }
       ]
     },
@@ -2408,6 +7421,224 @@
           "answer": 3,
           "hint": "Online bullying.",
           "explain": "Cyberbullying."
+        },
+        {
+          "q": "Which is personal information you should NOT share online?",
+          "options": [
+            "your favourite colour with family",
+            "the name of a book",
+            "your home address",
+            "the weather"
+          ],
+          "answer": 2,
+          "hint": "Keep private.",
+          "explain": "Your address is private."
+        },
+        {
+          "q": "A website address usually starts with…",
+          "options": [
+            "tel:",
+            "https://",
+            "abc",
+            "mail-"
+          ],
+          "answer": 1,
+          "hint": "Web addresses.",
+          "explain": "Websites start with https://."
+        },
+        {
+          "q": "If a stranger online asks to meet you, you should…",
+          "options": [
+            "tell a trusted adult",
+            "go alone",
+            "keep it secret",
+            "give your address"
+          ],
+          "answer": 0,
+          "hint": "Safety first.",
+          "explain": "Always tell a trusted adult."
+        },
+        {
+          "q": "Which is a good password?",
+          "options": [
+            "1234",
+            "password",
+            "your name",
+            "Mango#River72"
+          ],
+          "answer": 3,
+          "hint": "Mix letters, numbers and symbols.",
+          "explain": "It is long and mixed."
+        },
+        {
+          "q": "Sending hurtful messages online is…",
+          "options": [
+            "sharing",
+            "searching",
+            "cyberbullying",
+            "blogging"
+          ],
+          "answer": 2,
+          "hint": "Online bullying.",
+          "explain": "It is cyberbullying."
+        },
+        {
+          "q": "Before believing information online, you should…",
+          "options": [
+            "check it in a trusted source",
+            "share it at once",
+            "believe everything",
+            "delete your account"
+          ],
+          "answer": 0,
+          "hint": "Verify.",
+          "explain": "Check trusted sources."
+        },
+        {
+          "q": "Which is a search engine?",
+          "options": [
+            "Word",
+            "Paint",
+            "Google",
+            "Calculator"
+          ],
+          "answer": 2,
+          "hint": "Finds websites.",
+          "explain": "Google searches the web."
+        },
+        {
+          "q": "If you receive a message saying “You won a prize, click here!”, you should…",
+          "options": [
+            "click quickly",
+            "give your password",
+            "share it",
+            "not click and tell an adult"
+          ],
+          "answer": 3,
+          "hint": "Scam warning.",
+          "explain": "It may be a scam."
+        },
+        {
+          "q": "How much screen time is healthy?",
+          "options": [
+            "All day without breaks",
+            "All night",
+            "Never sleep",
+            "A limited time with breaks"
+          ],
+          "answer": 3,
+          "hint": "Balance.",
+          "explain": "Limit screen time and take breaks."
+        },
+        {
+          "q": "Downloading games from unknown websites can bring…",
+          "options": [
+            "free money",
+            "better health",
+            "nothing ever",
+            "viruses"
+          ],
+          "answer": 3,
+          "hint": "Malware.",
+          "explain": "Unknown sites can carry viruses."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which detail must you keep private online?",
+          "options": [
+            "your favourite fruit with family",
+            "your phone number",
+            "the title of a film",
+            "the day of the week"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Phone numbers are personal information."
+        },
+        {
+          "q": "Which is a web browser?",
+          "options": [
+            "Excel",
+            "Paint",
+            "Chrome",
+            "Calculator"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Chrome opens websites."
+        },
+        {
+          "q": "If someone sends you a mean message, you should…",
+          "options": [
+            "reply rudely",
+            "keep it secret",
+            "tell a trusted adult and not reply",
+            "forward it to everyone"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tell an adult and don’t reply."
+        },
+        {
+          "q": "Which is the weakest password?",
+          "options": [
+            "Sun#Lake92",
+            "12345",
+            "R1ver!Moon",
+            "Blue7#Tree"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "12345 is easy to guess."
+        },
+        {
+          "q": "Posting embarrassing photos of a classmate to hurt them is…",
+          "options": [
+            "good manners",
+            "research",
+            "cyberbullying",
+            "sharing kindly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hurting someone online is cyberbullying."
+        },
+        {
+          "q": "Who can you share your password with?",
+          "options": [
+            "a parent or guardian",
+            "your classmates",
+            "strangers online",
+            "anyone who asks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Keep passwords secret except from a parent or guardian."
+        },
+        {
+          "q": "A message offering free phones if you send your details is probably a…",
+          "options": [
+            "gift",
+            "scam",
+            "lesson",
+            "friend"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Offers asking for details are usually scams."
+        },
+        {
+          "q": "Which helps keep your computer safe from viruses?",
+          "options": [
+            "a louder speaker",
+            "a bigger screen",
+            "antivirus software",
+            "more games"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Antivirus software protects against viruses."
         }
       ]
     }
