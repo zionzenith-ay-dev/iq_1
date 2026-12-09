@@ -182,7 +182,7 @@ P In a half adder, the sum is… | A XOR B | A AND B ~ A OR B ~ NOT B | Adders. 
 P K-map groups should be… | as large as possible | as small as possible ~ diagonal ~ odd-sized | K-maps. | Simplify most.
 Q A · A = | A | 1 ~ 0 ~ ¬A | Idempotent law.
 Q A + 1 = | 1 | A ~ 0 ~ ¬A | Annulment law.
-Q A · (A + B) simplifies to… | A | B ~ A · B ~ A + B | Absorption.
+Q A · (B + C) expands to… | A · B + A · C | A + B · C ~ A · B · C ~ (A + B) · C | Distributive law.
 Q K-maps use Gray code so that… | adjacent cells differ by one bit | all cells are equal ~ cells are random ~ no grouping works | Adjacency.
 Q K-map groups can wrap around… | the edges | only the centre ~ never ~ diagonally only | Toroidal.
 Q Flip-flops are used to… | store one bit | add numbers ~ invert signals only ~ display text | Memory element.
@@ -333,7 +333,7 @@ P Big O shows the… | worst-case growth | exact time ~ best case only ~ number 
 P Doubling n for an O(n²) algorithm makes time about… | 4 times longer | 2 times longer ~ the same ~ 8 times longer | Scaling. | 2² = 4.
 P Constants are dropped in Big O because… | they matter little for large n | they are always zero ~ they are negative ~ they are unknown | Notation. | Dominant term.
 Q Factorial complexity is… | O(n!) | O(n²) ~ O(2ⁿ) ~ O(n) | Permutations.
-Q O(n² + n) simplifies to… | O(n²) | O(n) ~ O(n³) ~ O(1) | Dominant term.
+Q O(n log n + n) simplifies to… | O(n log n) | O(n) ~ O(log n) ~ O(n²) | Dominant term.
 Q Bubble sort best case with an early-exit flag is… | O(n) | O(n²) ~ O(log n) ~ O(1) | Already sorted.
 Q Insertion sort worst case is… | O(n²) | O(n) ~ O(n log n) ~ O(log n) | Reverse order.
 Q Doubling n for an O(n) algorithm makes time about… | 2 times longer | 4 times longer ~ the same ~ 8 times longer | Linear.
@@ -360,7 +360,7 @@ Q The output of Dijkstra's algorithm can include… | the previous node for each
 Q A→B = 2, B→D = 5, A→D = 9. The shortest distance from A to D is… | 7 | 9 ~ 2 ~ 5 | Via B.
 Q Dijkstra's time with a simple array is… | O(V²) | O(1) ~ O(log V) ~ O(2ⱽ) | Scan for min each time.
 # finite-state-machines-and-regular-expressions
-P The regex a* matches… | zero or more a's | exactly one a ~ one or more a's ~ only aa | Regex. | Kleene star.
+P The regex x|y|z matches… | x, y or z | xyz only ~ none of them ~ x only | Regex. | Alternation.
 P The regex (ab)+ matches… | ab, abab, ababab… | the empty string ~ a only ~ ba | Regex. | One or more groups.
 P A Moore machine produces output on… | states | transitions ~ inputs only ~ nothing | Machines. | State-based.
 P An FSM accepting state is shown by… | a double circle | a single circle ~ a square ~ an arrow | Diagrams. | Accepting.
@@ -371,11 +371,11 @@ P BNF can define… | recursive rules | only finite lists ~ images ~ hardware | 
 P The regex [a-z] matches… | one lowercase letter | any digit ~ uppercase only ~ a word | Regex. | Range.
 P An FSM has no… | memory beyond its current state | states ~ transitions ~ inputs | Limitations. | Finite.
 Q The regex b? matches… | zero or one b | one or more b ~ only bb ~ none | Optional.
-Q The regex a(b or c), written with a vertical bar inside brackets, matches… | ab or ac | abc only ~ a only ~ bc | Grouped alternation.
+Q The regex a(b|c) matches… | ab or ac | abc only ~ a only ~ bc | Grouped alternation.
 Q A language like aⁿbⁿ cannot be recognised by an FSM because it needs… | unbounded memory | more states than one ~ inputs ~ outputs | Counting.
 Q The regex ^cat matches "cat"… | at the start of a string | at the end only ~ anywhere reversed ~ nowhere | Anchor.
 Q An FSM that ends in a non-accepting state… | rejects the input | accepts the input ~ crashes ~ loops forever | Rejection.
-Q <digit> ::= 0, 1, … or 9 (as alternatives) defines… | a single digit | any integer ~ a letter ~ an empty string | Terminal choices.
+Q <digit> ::= 0|1|2|3|4|5|6|7|8|9 defines… | a single digit | any integer ~ a letter ~ an empty string | Terminal choices.
 Q Defining <integer> as a <digit> or a <digit> followed by an <integer> shows… | recursion in BNF | a loop in assembly ~ a regex ~ an FSM error | Self-reference.
 Q Regular expressions are used in… | validating input like email formats | CPU scheduling ~ storing files ~ hardware design only | Pattern matching.
 # turing-machines-and-computability

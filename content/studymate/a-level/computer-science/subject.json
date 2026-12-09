@@ -3118,16 +3118,16 @@
           "explain": "Annulment law."
         },
         {
-          "q": "A · (A + B) simplifies to…",
+          "q": "A · (B + C) expands to…",
           "options": [
-            "B",
-            "A · B",
-            "A",
-            "A + B"
+            "A · B + A · C",
+            "A + B · C",
+            "A · B · C",
+            "(A + B) · C"
           ],
-          "answer": 2,
+          "answer": 0,
           "hint": "",
-          "explain": "Absorption."
+          "explain": "Distributive law."
         },
         {
           "q": "K-maps use Gray code so that…",
@@ -5634,14 +5634,14 @@
           "explain": "Permutations."
         },
         {
-          "q": "O(n² + n) simplifies to…",
+          "q": "O(n log n + n) simplifies to…",
           "options": [
-            "O(n²)",
             "O(n)",
-            "O(n³)",
-            "O(1)"
+            "O(n log n)",
+            "O(log n)",
+            "O(n²)"
           ],
-          "answer": 0,
+          "answer": 1,
           "hint": "",
           "explain": "Dominant term."
         },
@@ -6132,16 +6132,16 @@
           "explain": "Is defined as."
         },
         {
-          "q": "The regex a* matches…",
+          "q": "The regex x|y|z matches…",
           "options": [
-            "exactly one a",
-            "one or more a's",
-            "only aa",
-            "zero or more a's"
+            "xyz only",
+            "none of them",
+            "x, y or z",
+            "x only"
           ],
-          "answer": 3,
+          "answer": 2,
           "hint": "Regex.",
-          "explain": "Kleene star."
+          "explain": "Alternation."
         },
         {
           "q": "The regex (ab)+ matches…",
@@ -6266,14 +6266,14 @@
           "explain": "Optional."
         },
         {
-          "q": "The regex a(b or c), written with a vertical bar inside brackets, matches…",
+          "q": "The regex a(b|c) matches…",
           "options": [
-            "abc only",
             "ab or ac",
+            "abc only",
             "a only",
             "bc"
           ],
-          "answer": 1,
+          "answer": 0,
           "hint": "",
           "explain": "Grouped alternation."
         },
@@ -6314,14 +6314,14 @@
           "explain": "Rejection."
         },
         {
-          "q": "<digit> ::= 0, 1, … or 9 (as alternatives) defines…",
+          "q": "<digit> ::= 0|1|2|3|4|5|6|7|8|9 defines…",
           "options": [
             "any integer",
+            "a single digit",
             "a letter",
-            "an empty string",
-            "a single digit"
+            "an empty string"
           ],
-          "answer": 3,
+          "answer": 1,
           "hint": "",
           "explain": "Terminal choices."
         },
