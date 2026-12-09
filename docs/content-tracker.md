@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **10600** StudyMate practice · **4816** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **10840** StudyMate practice · **5008** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -598,7 +598,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Geography** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Geography** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Government** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Literature in English** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -941,32 +941,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Map reading | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Physical geography | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Climate and vegetation | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Population | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Economic geography | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | The Earth and the solar system | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Structure of the Earth and rocks | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Earth movements: folding, faulting and vulcanicity | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Weathering and mass wasting | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Rivers and their landforms | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Arid landforms and coastal landforms | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Weather and climate elements | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Climate types and climate change | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Vegetation and soils of the world | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Settlement and urbanisation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Transport and trade in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Manufacturing and power in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Mining and minerals in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Regional geography of Africa | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Environmental hazards and resources management | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Map reading: relief and gradient | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Geographic information systems and remote sensing | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Field work and statistical maps | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Map reading | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Physical geography | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Climate and vegetation | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Population | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Economic geography | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Geography of Nigeria and Africa | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | The Earth and the solar system | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Structure of the Earth and rocks | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Earth movements: folding, faulting and vulcanicity | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Weathering and mass wasting | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Rivers and their landforms | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Arid landforms and coastal landforms | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Weather and climate elements | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Climate types and climate change | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Vegetation and soils of the world | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Settlement and urbanisation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Transport and trade in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Manufacturing and power in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Mining and minerals in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Regional geography of Africa | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Environmental hazards and resources management | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Map reading: relief and gradient | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Geographic information systems and remote sensing | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Field work and statistical maps | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

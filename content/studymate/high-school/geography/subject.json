@@ -16,7 +16,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 3,
           "hint": "“Along the corridor, up the stairs.”",
           "explain": "Eastings."
+        },
+        {
+          "q": "On a 1:50,000 map, 2 cm represents…",
+          "options": [
+            "1 km",
+            "2 km",
+            "500 m",
+            "10 km"
+          ],
+          "answer": 0,
+          "hint": "1 cm = 50,000 cm = 0.5 km.",
+          "explain": "2 × 0.5 km."
+        },
+        {
+          "q": "The bearing of due south is…",
+          "options": [
+            "090°",
+            "270°",
+            "360°",
+            "180°"
+          ],
+          "answer": 3,
+          "hint": "Bearings.",
+          "explain": "South."
+        },
+        {
+          "q": "The bearing of north-east is…",
+          "options": [
+            "135°",
+            "045°",
+            "225°",
+            "315°"
+          ],
+          "answer": 1,
+          "hint": "Bearings.",
+          "explain": "Halfway N–E."
+        },
+        {
+          "q": "A six-figure grid reference locates a point to within…",
+          "options": [
+            "1 km",
+            "10 km",
+            "1 m",
+            "100 m on a 1:50,000 map"
+          ],
+          "answer": 3,
+          "hint": "Grid refs.",
+          "explain": "Tenths of a square."
+        },
+        {
+          "q": "A scale written as \"1 cm to 1 km\" is a…",
+          "options": [
+            "representative fraction",
+            "linear scale only",
+            "contour interval",
+            "statement scale"
+          ],
+          "answer": 3,
+          "hint": "Scale types.",
+          "explain": "Words."
+        },
+        {
+          "q": "The vertical distance between two neighbouring contours is the…",
+          "options": [
+            "scale",
+            "gradient",
+            "grid line",
+            "contour interval"
+          ],
+          "answer": 3,
+          "hint": "Contours.",
+          "explain": "Interval."
+        },
+        {
+          "q": "Contours widely spaced show a…",
+          "options": [
+            "steep slope",
+            "cliff",
+            "waterfall",
+            "gentle slope"
+          ],
+          "answer": 3,
+          "hint": "Contours.",
+          "explain": "Gentle."
+        },
+        {
+          "q": "A conventional sign is…",
+          "options": [
+            "a road sign",
+            "a contour",
+            "a compass",
+            "a symbol representing a feature on a map"
+          ],
+          "answer": 3,
+          "hint": "Map symbols.",
+          "explain": "Symbol."
+        },
+        {
+          "q": "Vertical lines on a grid are called…",
+          "options": [
+            "northings",
+            "eastings",
+            "contours",
+            "isobars"
+          ],
+          "answer": 1,
+          "hint": "Grid.",
+          "explain": "Eastings."
+        },
+        {
+          "q": "To measure a winding road on a map you can use…",
+          "options": [
+            "a compass only",
+            "a protractor only",
+            "a thermometer",
+            "a piece of string or the edge of paper"
+          ],
+          "answer": 3,
+          "hint": "Distance.",
+          "explain": "Follow curves."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "On a 1:20,000 map, 3 cm represents…",
+          "options": [
+            "600 m",
+            "6 km",
+            "60 m",
+            "300 m"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "3 × 20,000 cm = 60,000 cm."
+        },
+        {
+          "q": "The bearing of south-west is…",
+          "options": [
+            "135°",
+            "315°",
+            "045°",
+            "225°"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Halfway S–W."
+        },
+        {
+          "q": "Horizontal grid lines are called…",
+          "options": [
+            "eastings",
+            "contours",
+            "meridians",
+            "northings"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They count northwards."
+        },
+        {
+          "q": "Contours forming closed rings with heights increasing inwards show a…",
+          "options": [
+            "hill",
+            "valley",
+            "lake",
+            "plain"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hilltop."
+        },
+        {
+          "q": "The ratio 1:100,000 is called a…",
+          "options": [
+            "statement scale",
+            "linear scale",
+            "grid reference",
+            "representative fraction"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "RF."
+        },
+        {
+          "q": "The magnetic north and true north differ by the…",
+          "options": [
+            "contour interval",
+            "scale",
+            "easting",
+            "magnetic declination (variation)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Compass correction."
+        },
+        {
+          "q": "A spot height shows…",
+          "options": [
+            "a rainfall total",
+            "a road junction",
+            "the exact height of a point",
+            "a church"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Height label."
+        },
+        {
+          "q": "Reducing a map to half its length scale makes the area…",
+          "options": [
+            "half",
+            "the same",
+            "double",
+            "one quarter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Area scale is the square."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 2,
           "hint": "Plate movement.",
           "explain": "At plate boundaries."
+        },
+        {
+          "q": "Basalt is an example of…",
+          "options": [
+            "sedimentary rock",
+            "metamorphic rock",
+            "igneous rock (extrusive)",
+            "organic rock"
+          ],
+          "answer": 2,
+          "hint": "Rocks.",
+          "explain": "Cooled lava."
+        },
+        {
+          "q": "Sandstone is an example of…",
+          "options": [
+            "sedimentary rock",
+            "igneous rock",
+            "metamorphic rock",
+            "volcanic glass"
+          ],
+          "answer": 0,
+          "hint": "Rocks.",
+          "explain": "Cemented sand."
+        },
+        {
+          "q": "The movement of eroded material by a river is…",
+          "options": [
+            "weathering",
+            "deposition",
+            "transportation",
+            "folding"
+          ],
+          "answer": 2,
+          "hint": "Processes.",
+          "explain": "Carrying."
+        },
+        {
+          "q": "An ox-bow lake forms when…",
+          "options": [
+            "a glacier melts",
+            "a meander is cut off",
+            "a volcano erupts",
+            "the sea floods"
+          ],
+          "answer": 1,
+          "hint": "Rivers.",
+          "explain": "Cut-off."
+        },
+        {
+          "q": "The source of a river is…",
+          "options": [
+            "where it ends",
+            "its widest point",
+            "where it begins",
+            "its delta"
+          ],
+          "answer": 2,
+          "hint": "Rivers.",
+          "explain": "Start."
+        },
+        {
+          "q": "Wind erosion is most effective in…",
+          "options": [
+            "rainforests",
+            "deserts",
+            "mangroves",
+            "polar ice caps only"
+          ],
+          "answer": 1,
+          "hint": "Agents.",
+          "explain": "Dry areas."
+        },
+        {
+          "q": "A cliff is formed mainly by…",
+          "options": [
+            "wind deposition",
+            "wave erosion",
+            "river deposition",
+            "ice melting"
+          ],
+          "answer": 1,
+          "hint": "Coasts.",
+          "explain": "Waves."
+        },
+        {
+          "q": "The layer of Earth we live on is the…",
+          "options": [
+            "crust",
+            "mantle",
+            "outer core",
+            "inner core"
+          ],
+          "answer": 0,
+          "hint": "Structure.",
+          "explain": "Crust."
+        },
+        {
+          "q": "Deposition happens when an agent…",
+          "options": [
+            "gains speed",
+            "freezes",
+            "evaporates",
+            "loses energy"
+          ],
+          "answer": 3,
+          "hint": "Processes.",
+          "explain": "Drops load."
+        },
+        {
+          "q": "Fold mountains form from…",
+          "options": [
+            "erosion of plains",
+            "river deposition",
+            "compression of rock layers",
+            "meteor impacts"
+          ],
+          "answer": 2,
+          "hint": "Earth movements.",
+          "explain": "Folding."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Quartzite is metamorphosed…",
+          "options": [
+            "sandstone",
+            "clay",
+            "limestone",
+            "granite"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Heat and pressure on sandstone."
+        },
+        {
+          "q": "The point where a river enters the sea is its…",
+          "options": [
+            "source",
+            "tributary",
+            "mouth",
+            "watershed"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "End of the river."
+        },
+        {
+          "q": "A smaller river joining a main river is a…",
+          "options": [
+            "distributary",
+            "tributary",
+            "estuary",
+            "delta"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It feeds the main river."
+        },
+        {
+          "q": "Volcanic eruptions bring up…",
+          "options": [
+            "sediment",
+            "marble",
+            "magma as lava",
+            "coal"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Molten rock."
+        },
+        {
+          "q": "A waterfall forms where…",
+          "options": [
+            "hard rock overlies soft rock",
+            "the river reaches the sea",
+            "the land is flat",
+            "wind blows sand"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Differential erosion."
+        },
+        {
+          "q": "Sand dunes are formed by…",
+          "options": [
+            "wind deposition",
+            "wave erosion",
+            "glacial erosion",
+            "river erosion"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wind drops sand."
+        },
+        {
+          "q": "The boundary between two drainage basins is the…",
+          "options": [
+            "watershed",
+            "confluence",
+            "delta",
+            "meander"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "High ground between basins."
+        },
+        {
+          "q": "Coal is a…",
+          "options": [
+            "igneous rock",
+            "metamorphic rock",
+            "sedimentary rock of organic origin",
+            "volcanic rock"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "From plant remains."
         }
       ]
     },
@@ -317,6 +752,224 @@
           "answer": 2,
           "hint": "Salt water.",
           "explain": "Coastal and creek areas."
+        },
+        {
+          "q": "Weather is the…",
+          "options": [
+            "average over 30 years",
+            "type of soil",
+            "day-to-day state of the atmosphere",
+            "height of land"
+          ],
+          "answer": 2,
+          "hint": "Definitions.",
+          "explain": "Short term."
+        },
+        {
+          "q": "Rainfall is measured with a…",
+          "options": [
+            "barometer",
+            "hygrometer",
+            "anemometer",
+            "rain gauge"
+          ],
+          "answer": 3,
+          "hint": "Instruments.",
+          "explain": "Gauge."
+        },
+        {
+          "q": "Air pressure is measured with a…",
+          "options": [
+            "thermometer",
+            "barometer",
+            "rain gauge",
+            "wind vane"
+          ],
+          "answer": 1,
+          "hint": "Instruments.",
+          "explain": "Pressure."
+        },
+        {
+          "q": "Wind direction is shown by a…",
+          "options": [
+            "anemometer",
+            "wind vane",
+            "barometer",
+            "hygrometer"
+          ],
+          "answer": 1,
+          "hint": "Instruments.",
+          "explain": "Direction."
+        },
+        {
+          "q": "The tropical rainforest has…",
+          "options": [
+            "little rain and cacti",
+            "grass only",
+            "conifers",
+            "heavy rainfall all year and tall evergreen trees"
+          ],
+          "answer": 3,
+          "hint": "Belts.",
+          "explain": "Wet, dense."
+        },
+        {
+          "q": "Savanna vegetation is mainly…",
+          "options": [
+            "dense forest",
+            "grassland with scattered trees",
+            "desert",
+            "swamp"
+          ],
+          "answer": 1,
+          "hint": "Belts.",
+          "explain": "Grass and trees."
+        },
+        {
+          "q": "Temperature falls with height by about…",
+          "options": [
+            "1 °C per 1,000 m",
+            "20 °C per 100 m",
+            "0 °C",
+            "6.5 °C per 1,000 m"
+          ],
+          "answer": 3,
+          "hint": "Lapse rate.",
+          "explain": "6.5."
+        },
+        {
+          "q": "The Jos Plateau is cooler than Lagos because of…",
+          "options": [
+            "being nearer the sea",
+            "its higher altitude",
+            "more rainfall only",
+            "longer days"
+          ],
+          "answer": 1,
+          "hint": "Factors.",
+          "explain": "Altitude."
+        },
+        {
+          "q": "The south-west monsoon brings to Nigeria…",
+          "options": [
+            "dust",
+            "snow",
+            "dry air",
+            "rain"
+          ],
+          "answer": 3,
+          "hint": "Winds.",
+          "explain": "Moist air."
+        },
+        {
+          "q": "Vegetation that loses leaves in the dry season is…",
+          "options": [
+            "evergreen",
+            "deciduous",
+            "coniferous",
+            "epiphytic"
+          ],
+          "answer": 1,
+          "hint": "Plants.",
+          "explain": "Deciduous."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Humidity is measured with a…",
+          "options": [
+            "barometer",
+            "hygrometer",
+            "anemometer",
+            "rain gauge"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moisture in air."
+        },
+        {
+          "q": "Wind speed is measured with an…",
+          "options": [
+            "barometer",
+            "anemometer",
+            "hygrometer",
+            "wind vane"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Spinning cups."
+        },
+        {
+          "q": "The Sahel lies between…",
+          "options": [
+            "the rainforest and the sea",
+            "two oceans",
+            "the Sahara and the savanna",
+            "the Alps and the Rhine"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Semi-arid belt."
+        },
+        {
+          "q": "Coastal areas have a smaller temperature range because…",
+          "options": [
+            "they are higher",
+            "the sea warms and cools slowly",
+            "they have no wind",
+            "they are deserts"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Maritime influence."
+        },
+        {
+          "q": "Montane vegetation is found on…",
+          "options": [
+            "coastal swamps",
+            "desert sand seas",
+            "high plateaus and mountains",
+            "river deltas only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Highland vegetation."
+        },
+        {
+          "q": "The Guinea savanna lies…",
+          "options": [
+            "north of the Sahel",
+            "in the Niger Delta",
+            "along the coast",
+            "south of the Sudan savanna"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wetter savanna."
+        },
+        {
+          "q": "Relief rainfall occurs when moist air…",
+          "options": [
+            "sinks over a plain",
+            "rises over high land",
+            "meets a desert",
+            "stays still"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Orographic rain."
+        },
+        {
+          "q": "The rainy season in southern Nigeria usually lasts about…",
+          "options": [
+            "1 month",
+            "12 months always",
+            "8–9 months",
+            "3 months"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Long wet season in the south."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 2,
           "hint": "People ÷ area.",
           "explain": "People per square kilometre."
+        },
+        {
+          "q": "Life expectancy is…",
+          "options": [
+            "the average number of years a person is expected to live",
+            "the birth rate",
+            "the number of children per woman",
+            "total population"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Years."
+        },
+        {
+          "q": "A population pyramid with a narrow base shows…",
+          "options": [
+            "a high birth rate",
+            "many young people",
+            "a low birth rate",
+            "rapid growth"
+          ],
+          "answer": 2,
+          "hint": "Pyramids.",
+          "explain": "Few births."
+        },
+        {
+          "q": "Births 30 and deaths 10 per 1,000 give a growth rate of…",
+          "options": [
+            "2%",
+            "20%",
+            "3%",
+            "0.2%"
+          ],
+          "answer": 0,
+          "hint": "(B − D)/10.",
+          "explain": "20 per 1,000."
+        },
+        {
+          "q": "A pull factor of a city is…",
+          "options": [
+            "crime",
+            "congestion",
+            "better job opportunities",
+            "pollution"
+          ],
+          "answer": 2,
+          "hint": "Migration.",
+          "explain": "Attracts."
+        },
+        {
+          "q": "A push factor from rural areas is…",
+          "options": [
+            "good schools",
+            "lack of amenities",
+            "plenty of jobs",
+            "reliable power"
+          ],
+          "answer": 1,
+          "hint": "Migration.",
+          "explain": "Drives away."
+        },
+        {
+          "q": "Dependants in a population are mainly…",
+          "options": [
+            "working adults",
+            "farmers",
+            "children and the elderly",
+            "students over 30"
+          ],
+          "answer": 2,
+          "hint": "Dependency.",
+          "explain": "Non-working."
+        },
+        {
+          "q": "A census is…",
+          "options": [
+            "a map",
+            "a tax",
+            "a migration",
+            "an official count of the population"
+          ],
+          "answer": 3,
+          "hint": "Data.",
+          "explain": "Count."
+        },
+        {
+          "q": "Overpopulation means…",
+          "options": [
+            "too few people",
+            "too many people for the available resources",
+            "equal men and women",
+            "zero growth"
+          ],
+          "answer": 1,
+          "hint": "Terms.",
+          "explain": "Pressure."
+        },
+        {
+          "q": "Population distribution describes…",
+          "options": [
+            "how people are spread over an area",
+            "the birth rate",
+            "the death rate",
+            "income level"
+          ],
+          "answer": 0,
+          "hint": "Terms.",
+          "explain": "Spread."
+        },
+        {
+          "q": "The movement of people into a country is…",
+          "options": [
+            "emigration",
+            "urbanisation",
+            "rural depopulation",
+            "immigration"
+          ],
+          "answer": 3,
+          "hint": "Migration.",
+          "explain": "In."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The movement of people out of a country is…",
+          "options": [
+            "immigration",
+            "in-migration",
+            "census",
+            "emigration"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Out."
+        },
+        {
+          "q": "A town of 200,000 people over 50 km² has density…",
+          "options": [
+            "400 per km²",
+            "10,000 per km²",
+            "250 per km²",
+            "4,000 per km²"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "200,000 ÷ 50."
+        },
+        {
+          "q": "A densely populated part of Nigeria is…",
+          "options": [
+            "the South-East",
+            "the Sahel fringe of Borno",
+            "Gashaka-Gumti park",
+            "the Mambilla highlands"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "High density in the south-east."
+        },
+        {
+          "q": "A high dependency ratio means…",
+          "options": [
+            "few children",
+            "few old people",
+            "many workers per dependant",
+            "many dependants per worker"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Burden on workers."
+        },
+        {
+          "q": "Nigeria's population is best described as…",
+          "options": [
+            "ageing",
+            "declining",
+            "static",
+            "youthful"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Broad-based pyramid."
+        },
+        {
+          "q": "Seasonal movement of herders with their animals is…",
+          "options": [
+            "emigration",
+            "transhumance",
+            "urbanisation",
+            "commuting"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Seasonal grazing migration."
+        },
+        {
+          "q": "Underpopulation means…",
+          "options": [
+            "too many people",
+            "too few people to use resources fully",
+            "high crime",
+            "many immigrants only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Resources underused."
+        },
+        {
+          "q": "Improved healthcare usually causes the death rate to…",
+          "options": [
+            "rise",
+            "fall",
+            "stay the same",
+            "double"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Better health, fewer deaths."
         }
       ]
     },
@@ -517,6 +1388,224 @@
           "answer": 2,
           "hint": "Continuous flow.",
           "explain": "Pipelines."
+        },
+        {
+          "q": "Farming is in the…",
+          "options": [
+            "secondary sector",
+            "tertiary sector",
+            "primary sector",
+            "quaternary sector"
+          ],
+          "answer": 2,
+          "hint": "Sectors.",
+          "explain": "Primary."
+        },
+        {
+          "q": "Car assembly is in the…",
+          "options": [
+            "primary sector",
+            "tertiary sector",
+            "quaternary sector",
+            "secondary sector"
+          ],
+          "answer": 3,
+          "hint": "Sectors.",
+          "explain": "Manufacturing."
+        },
+        {
+          "q": "Research and development is in the…",
+          "options": [
+            "primary sector",
+            "secondary sector",
+            "quaternary sector",
+            "extractive sector"
+          ],
+          "answer": 2,
+          "hint": "Sectors.",
+          "explain": "Knowledge."
+        },
+        {
+          "q": "Air transport is best for…",
+          "options": [
+            "heavy bulky goods",
+            "cheap cargo",
+            "fast movement of light, valuable goods",
+            "crude oil"
+          ],
+          "answer": 2,
+          "hint": "Transport.",
+          "explain": "Speed."
+        },
+        {
+          "q": "An industry located near its raw materials is…",
+          "options": [
+            "market oriented",
+            "footloose",
+            "labour oriented",
+            "raw-material oriented"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Near inputs."
+        },
+        {
+          "q": "A footloose industry is…",
+          "options": [
+            "tied to raw materials",
+            "always on the coast",
+            "only near forests",
+            "free to locate in many places"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Flexible."
+        },
+        {
+          "q": "Shifting cultivation involves…",
+          "options": [
+            "farming the same land forever",
+            "moving to new land when soil is exhausted",
+            "irrigation only",
+            "greenhouse farming"
+          ],
+          "answer": 1,
+          "hint": "Agriculture.",
+          "explain": "Rotate land."
+        },
+        {
+          "q": "Plantation agriculture usually grows…",
+          "options": [
+            "many food crops on small plots",
+            "only vegetables",
+            "only animals",
+            "one cash crop on a large scale"
+          ],
+          "answer": 3,
+          "hint": "Agriculture.",
+          "explain": "Monoculture."
+        },
+        {
+          "q": "Exports are goods…",
+          "options": [
+            "bought from other countries",
+            "kept at home",
+            "destroyed",
+            "sold to other countries"
+          ],
+          "answer": 3,
+          "hint": "Trade.",
+          "explain": "Out."
+        },
+        {
+          "q": "Railways are suitable for…",
+          "options": [
+            "heavy goods over land at moderate cost",
+            "very fast passenger travel only",
+            "crossing oceans",
+            "door-to-door delivery"
+          ],
+          "answer": 0,
+          "hint": "Transport.",
+          "explain": "Bulk overland."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Fishing is in the…",
+          "options": [
+            "secondary sector",
+            "tertiary sector",
+            "quaternary sector",
+            "primary sector"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Extracting resources."
+        },
+        {
+          "q": "Transport and retail are in the…",
+          "options": [
+            "primary sector",
+            "secondary sector",
+            "tertiary sector",
+            "extractive sector"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Services."
+        },
+        {
+          "q": "A market-oriented industry locates…",
+          "options": [
+            "near raw materials",
+            "in the desert",
+            "at sea",
+            "near its customers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bread and soft drinks, for example."
+        },
+        {
+          "q": "Pastoral farming means…",
+          "options": [
+            "rearing animals",
+            "growing crops only",
+            "fishing",
+            "forestry"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Livestock."
+        },
+        {
+          "q": "Imports are goods…",
+          "options": [
+            "sold abroad",
+            "bought from other countries",
+            "made locally",
+            "exported"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "In."
+        },
+        {
+          "q": "Road transport's main advantage is…",
+          "options": [
+            "door-to-door delivery",
+            "lowest cost for bulk",
+            "highest speed",
+            "no traffic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Flexibility."
+        },
+        {
+          "q": "Mixed farming combines…",
+          "options": [
+            "fishing and mining",
+            "forestry and banking",
+            "crops and livestock",
+            "two cash crops"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Both together."
+        },
+        {
+          "q": "A balance of trade is the difference between…",
+          "options": [
+            "taxes and spending",
+            "visible exports and imports",
+            "births and deaths",
+            "rainfall and evaporation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Goods trade."
         }
       ]
     },
@@ -617,6 +1706,224 @@
           "answer": 3,
           "hint": "Plateau State.",
           "explain": "The Jos Plateau."
+        },
+        {
+          "q": "The capital of Nigeria is…",
+          "options": [
+            "Abuja",
+            "Lagos",
+            "Kano",
+            "Ibadan"
+          ],
+          "answer": 0,
+          "hint": "Capitals.",
+          "explain": "Abuja."
+        },
+        {
+          "q": "Nigeria shares its western border with…",
+          "options": [
+            "Cameroon",
+            "Chad",
+            "Niger only",
+            "Benin"
+          ],
+          "answer": 3,
+          "hint": "Borders.",
+          "explain": "Benin."
+        },
+        {
+          "q": "Nigeria shares its eastern border with…",
+          "options": [
+            "Benin",
+            "Ghana",
+            "Togo",
+            "Cameroon"
+          ],
+          "answer": 3,
+          "hint": "Borders.",
+          "explain": "Cameroon."
+        },
+        {
+          "q": "The highest point in Nigeria is…",
+          "options": [
+            "Jos Plateau",
+            "Chappal Waddi",
+            "Olumo Rock",
+            "Zuma Rock"
+          ],
+          "answer": 1,
+          "hint": "Relief.",
+          "explain": "~2,419 m."
+        },
+        {
+          "q": "Lake Chad is in the…",
+          "options": [
+            "south-west",
+            "north-east of Nigeria",
+            "Niger Delta",
+            "centre"
+          ],
+          "answer": 1,
+          "hint": "Drainage.",
+          "explain": "North-east."
+        },
+        {
+          "q": "The largest country in Africa by area is…",
+          "options": [
+            "Algeria",
+            "Nigeria",
+            "Egypt",
+            "Sudan"
+          ],
+          "answer": 0,
+          "hint": "Africa.",
+          "explain": "Algeria."
+        },
+        {
+          "q": "The Suez Canal links the Mediterranean and the…",
+          "options": [
+            "Atlantic Ocean",
+            "Indian Ocean directly",
+            "Red Sea",
+            "Caspian Sea"
+          ],
+          "answer": 2,
+          "hint": "Africa.",
+          "explain": "Red Sea."
+        },
+        {
+          "q": "The Benue rises in…",
+          "options": [
+            "Guinea",
+            "Chad",
+            "Cameroon",
+            "Benin"
+          ],
+          "answer": 2,
+          "hint": "Rivers.",
+          "explain": "Cameroon."
+        },
+        {
+          "q": "The River Niger rises in…",
+          "options": [
+            "Guinea (Fouta Djallon)",
+            "Cameroon",
+            "Chad",
+            "Nigeria"
+          ],
+          "answer": 0,
+          "hint": "Rivers.",
+          "explain": "Guinea."
+        },
+        {
+          "q": "AfCFTA aims to create…",
+          "options": [
+            "a single African army",
+            "a common language",
+            "a single African market",
+            "one currency now"
+          ],
+          "answer": 2,
+          "hint": "Integration.",
+          "explain": "Free trade."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Niger flows into the…",
+          "options": [
+            "Mediterranean",
+            "Atlantic Ocean (Gulf of Guinea)",
+            "Lake Chad",
+            "Indian Ocean"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Via the Niger Delta."
+        },
+        {
+          "q": "The most populous country in Africa is…",
+          "options": [
+            "Nigeria",
+            "Egypt",
+            "Ethiopia",
+            "South Africa"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Over 200 million people."
+        },
+        {
+          "q": "Mount Kilimanjaro is in…",
+          "options": [
+            "Kenya",
+            "Uganda",
+            "Ethiopia",
+            "Tanzania"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Highest in Africa."
+        },
+        {
+          "q": "The Great Rift Valley runs through…",
+          "options": [
+            "West Africa",
+            "East Africa",
+            "North Africa",
+            "Southern Nigeria"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "From Ethiopia southwards."
+        },
+        {
+          "q": "Nigeria's northern neighbour is…",
+          "options": [
+            "Chad",
+            "Benin",
+            "Cameroon",
+            "Niger"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Niger Republic."
+        },
+        {
+          "q": "The Kalahari Desert is in…",
+          "options": [
+            "West Africa",
+            "southern Africa",
+            "North Africa",
+            "East Africa"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Botswana area."
+        },
+        {
+          "q": "The largest lake in Africa is…",
+          "options": [
+            "Lake Chad",
+            "Lake Tanganyika",
+            "Lake Victoria",
+            "Lake Kainji"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Shared by three countries."
+        },
+        {
+          "q": "The Congo River is notable for…",
+          "options": [
+            "being the longest river in the world",
+            "flowing into the Mediterranean",
+            "the largest discharge in Africa",
+            "drying up yearly"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Huge volume."
         }
       ]
     },
@@ -715,6 +2022,224 @@
           "answer": 2,
           "hint": "March and September.",
           "explain": "Equinoxes."
+        },
+        {
+          "q": "The planet nearest the Sun is…",
+          "options": [
+            "Venus",
+            "Mercury",
+            "Earth",
+            "Mars"
+          ],
+          "answer": 1,
+          "hint": "Planets.",
+          "explain": "Mercury."
+        },
+        {
+          "q": "Earth revolves around the Sun in about…",
+          "options": [
+            "365¼ days",
+            "24 hours",
+            "30 days",
+            "10 years"
+          ],
+          "answer": 0,
+          "hint": "Revolution.",
+          "explain": "One year."
+        },
+        {
+          "q": "Earth rotates from…",
+          "options": [
+            "east to west",
+            "west to east",
+            "north to south",
+            "south to north"
+          ],
+          "answer": 1,
+          "hint": "Rotation.",
+          "explain": "Eastward."
+        },
+        {
+          "q": "The Equator is at latitude…",
+          "options": [
+            "90°",
+            "23½°",
+            "180°",
+            "0°"
+          ],
+          "answer": 3,
+          "hint": "Latitude.",
+          "explain": "0°."
+        },
+        {
+          "q": "Longitude 0° is the…",
+          "options": [
+            "Equator",
+            "Tropic of Cancer",
+            "Prime (Greenwich) Meridian",
+            "International Date Line"
+          ],
+          "answer": 2,
+          "hint": "Longitude.",
+          "explain": "Greenwich."
+        },
+        {
+          "q": "A place 45° west of Greenwich is behind by…",
+          "options": [
+            "4 hours",
+            "2 hours",
+            "3 hours",
+            "45 minutes"
+          ],
+          "answer": 2,
+          "hint": "15° per hour.",
+          "explain": "45/15."
+        },
+        {
+          "q": "The Tropic of Cancer is at…",
+          "options": [
+            "23½° S",
+            "66½° N",
+            "23½° N",
+            "0°"
+          ],
+          "answer": 2,
+          "hint": "Latitude.",
+          "explain": "23½ N."
+        },
+        {
+          "q": "An eclipse of the Sun occurs when…",
+          "options": [
+            "Earth passes between the Sun and Moon",
+            "the Sun sets",
+            "clouds cover the Sun",
+            "the Moon passes between the Sun and Earth"
+          ],
+          "answer": 3,
+          "hint": "Eclipses.",
+          "explain": "Moon in front."
+        },
+        {
+          "q": "The Earth's axis is tilted at about…",
+          "options": [
+            "23½°",
+            "45°",
+            "0°",
+            "90°"
+          ],
+          "answer": 0,
+          "hint": "Tilt.",
+          "explain": "23½."
+        },
+        {
+          "q": "The red planet is…",
+          "options": [
+            "Jupiter",
+            "Mars",
+            "Venus",
+            "Saturn"
+          ],
+          "answer": 1,
+          "hint": "Planets.",
+          "explain": "Mars."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The planet with prominent rings is…",
+          "options": [
+            "Mercury",
+            "Mars",
+            "Venus",
+            "Saturn"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ring system."
+        },
+        {
+          "q": "The longest day in the northern hemisphere is around…",
+          "options": [
+            "21 December",
+            "21 March",
+            "1 January",
+            "21 June"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Summer solstice."
+        },
+        {
+          "q": "A place at 60° E is ahead of GMT by…",
+          "options": [
+            "6 hours",
+            "4 hours",
+            "3 hours",
+            "2 hours"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "60 ÷ 15."
+        },
+        {
+          "q": "Lines of latitude are also called…",
+          "options": [
+            "meridians",
+            "parallels",
+            "contours",
+            "isobars"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They run parallel to the Equator."
+        },
+        {
+          "q": "The International Date Line roughly follows…",
+          "options": [
+            "0° longitude",
+            "the Equator",
+            "90° E",
+            "180° longitude"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Opposite Greenwich."
+        },
+        {
+          "q": "An eclipse of the Moon occurs when…",
+          "options": [
+            "the Moon is between the Sun and Earth",
+            "the Sun is between Earth and Moon",
+            "the Moon is full of clouds",
+            "Earth is between the Sun and Moon"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Earth's shadow."
+        },
+        {
+          "q": "Earth's natural satellite is…",
+          "options": [
+            "Mars",
+            "the Sun",
+            "the Moon",
+            "Venus"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "One moon."
+        },
+        {
+          "q": "The midnight sun is seen…",
+          "options": [
+            "at the Equator",
+            "within the Arctic and Antarctic circles in summer",
+            "in the tropics",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Polar summer."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 0,
           "hint": "Metamorphic.",
           "explain": "Shale."
+        },
+        {
+          "q": "The thin outer layer of Earth is the…",
+          "options": [
+            "mantle",
+            "core",
+            "asthenosphere only",
+            "crust"
+          ],
+          "answer": 3,
+          "hint": "Layers.",
+          "explain": "Crust."
+        },
+        {
+          "q": "The inner core is…",
+          "options": [
+            "liquid rock",
+            "solid iron and nickel",
+            "gas",
+            "sedimentary rock"
+          ],
+          "answer": 1,
+          "hint": "Layers.",
+          "explain": "Solid."
+        },
+        {
+          "q": "The layer between crust and core is the…",
+          "options": [
+            "lithosphere only",
+            "hydrosphere",
+            "atmosphere",
+            "mantle"
+          ],
+          "answer": 3,
+          "hint": "Layers.",
+          "explain": "Mantle."
+        },
+        {
+          "q": "Igneous rocks form from…",
+          "options": [
+            "compressed sediments",
+            "cooled magma or lava",
+            "shells only",
+            "heated sediments only"
+          ],
+          "answer": 1,
+          "hint": "Rock types.",
+          "explain": "Cooling."
+        },
+        {
+          "q": "Limestone is a…",
+          "options": [
+            "igneous rock",
+            "metamorphic rock",
+            "volcanic rock",
+            "sedimentary rock"
+          ],
+          "answer": 3,
+          "hint": "Rock types.",
+          "explain": "From shells."
+        },
+        {
+          "q": "Gneiss forms from…",
+          "options": [
+            "sandstone by cementation",
+            "lava cooling",
+            "shells",
+            "granite by metamorphism"
+          ],
+          "answer": 3,
+          "hint": "Metamorphic.",
+          "explain": "Granite."
+        },
+        {
+          "q": "Continental crust is mainly…",
+          "options": [
+            "basaltic (sima)",
+            "iron",
+            "granitic (sial)",
+            "water"
+          ],
+          "answer": 2,
+          "hint": "Crust.",
+          "explain": "Sial."
+        },
+        {
+          "q": "Oceanic crust is mainly…",
+          "options": [
+            "granitic",
+            "basaltic (sima)",
+            "limestone",
+            "sandstone"
+          ],
+          "answer": 1,
+          "hint": "Crust.",
+          "explain": "Sima."
+        },
+        {
+          "q": "Fossils are most often found in…",
+          "options": [
+            "igneous rocks",
+            "magma",
+            "the core",
+            "sedimentary rocks"
+          ],
+          "answer": 3,
+          "hint": "Rocks.",
+          "explain": "Layers."
+        },
+        {
+          "q": "The rock cycle shows that rocks…",
+          "options": [
+            "never change",
+            "change from one type to another",
+            "only melt",
+            "only erode"
+          ],
+          "answer": 1,
+          "hint": "Cycle.",
+          "explain": "Change."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Mohorovičić discontinuity separates the…",
+          "options": [
+            "crust and mantle",
+            "mantle and core",
+            "inner and outer core",
+            "atmosphere and crust"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The Moho."
+        },
+        {
+          "q": "Intrusive igneous rocks cool…",
+          "options": [
+            "slowly underground, forming large crystals",
+            "quickly at the surface",
+            "in water",
+            "in the air"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plutonic rocks."
+        },
+        {
+          "q": "Shale is a…",
+          "options": [
+            "igneous rock",
+            "metamorphic rock",
+            "sedimentary rock",
+            "mineral ore"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Compressed clay."
+        },
+        {
+          "q": "Schist is a…",
+          "options": [
+            "sedimentary rock",
+            "metamorphic rock",
+            "igneous rock",
+            "soil"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Foliated rock."
+        },
+        {
+          "q": "Pumice is a light igneous rock that…",
+          "options": [
+            "is heavy as iron",
+            "contains fossils",
+            "forms in rivers",
+            "can float on water"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Full of gas holes."
+        },
+        {
+          "q": "The hottest layer of the Earth is the…",
+          "options": [
+            "crust",
+            "mantle top",
+            "inner core",
+            "lithosphere"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Thousands of °C."
+        },
+        {
+          "q": "Sedimentary rocks form by…",
+          "options": [
+            "cooling of magma",
+            "heat and pressure on rock",
+            "deposition and compaction of sediments",
+            "volcanic eruptions"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Layered build-up."
+        },
+        {
+          "q": "The lithosphere is made of…",
+          "options": [
+            "the core only",
+            "the atmosphere",
+            "oceans",
+            "the crust and upper mantle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rigid outer shell."
         }
       ]
     },
@@ -911,6 +2654,224 @@
           "answer": 0,
           "hint": "Magnitude.",
           "explain": "Richter scale."
+        },
+        {
+          "q": "The Atlas Mountains are…",
+          "options": [
+            "volcanic mountains",
+            "fold mountains",
+            "block mountains",
+            "residual mountains"
+          ],
+          "answer": 1,
+          "hint": "Folding.",
+          "explain": "Fold."
+        },
+        {
+          "q": "A sunken block between faults is a…",
+          "options": [
+            "horst",
+            "rift valley (graben)",
+            "anticline",
+            "syncline"
+          ],
+          "answer": 1,
+          "hint": "Faulting.",
+          "explain": "Graben."
+        },
+        {
+          "q": "An upfold is an…",
+          "options": [
+            "syncline",
+            "graben",
+            "anticline",
+            "horst"
+          ],
+          "answer": 2,
+          "hint": "Folding.",
+          "explain": "Up."
+        },
+        {
+          "q": "A downfold is a…",
+          "options": [
+            "anticline",
+            "horst",
+            "syncline",
+            "dyke"
+          ],
+          "answer": 2,
+          "hint": "Folding.",
+          "explain": "Down."
+        },
+        {
+          "q": "A horizontal igneous intrusion is a…",
+          "options": [
+            "dyke",
+            "sill",
+            "batholith",
+            "crater"
+          ],
+          "answer": 1,
+          "hint": "Intrusions.",
+          "explain": "Horizontal."
+        },
+        {
+          "q": "A volcano that has not erupted for a long time but may erupt is…",
+          "options": [
+            "active",
+            "dormant",
+            "extinct",
+            "composite only"
+          ],
+          "answer": 1,
+          "hint": "Volcano types.",
+          "explain": "Sleeping."
+        },
+        {
+          "q": "Mount Cameroon is…",
+          "options": [
+            "an extinct volcano",
+            "a fold mountain",
+            "an active volcano",
+            "a block mountain"
+          ],
+          "answer": 2,
+          "hint": "West Africa.",
+          "explain": "Active."
+        },
+        {
+          "q": "The point on the surface above an earthquake's focus is the…",
+          "options": [
+            "crater",
+            "vent",
+            "magma chamber",
+            "epicentre"
+          ],
+          "answer": 3,
+          "hint": "Earthquakes.",
+          "explain": "Epicentre."
+        },
+        {
+          "q": "A large dome-shaped intrusion deep underground is a…",
+          "options": [
+            "dyke",
+            "sill",
+            "laccolith only",
+            "batholith"
+          ],
+          "answer": 3,
+          "hint": "Intrusions.",
+          "explain": "Batholith."
+        },
+        {
+          "q": "A tsunami is often caused by…",
+          "options": [
+            "an undersea earthquake",
+            "a hurricane only",
+            "heavy rain",
+            "tides"
+          ],
+          "answer": 0,
+          "hint": "Hazards.",
+          "explain": "Seismic wave."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Andes are…",
+          "options": [
+            "rift valleys",
+            "young fold mountains",
+            "volcanic plugs only",
+            "residual hills"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Fold mountains of South America."
+        },
+        {
+          "q": "The opening at the top of a volcano is the…",
+          "options": [
+            "crater",
+            "vent only",
+            "dyke",
+            "sill"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Crater."
+        },
+        {
+          "q": "A volcano not expected to erupt again is…",
+          "options": [
+            "dormant",
+            "active",
+            "extinct",
+            "composite"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dead volcano."
+        },
+        {
+          "q": "Plates moving apart create a…",
+          "options": [
+            "convergent boundary",
+            "transform boundary",
+            "subduction zone",
+            "divergent (constructive) boundary"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They separate."
+        },
+        {
+          "q": "The Great Rift Valley was formed mainly by…",
+          "options": [
+            "folding",
+            "wind erosion",
+            "faulting",
+            "deposition"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tensional faults."
+        },
+        {
+          "q": "A geyser is a…",
+          "options": [
+            "type of fold",
+            "sand dune",
+            "hot spring that erupts water and steam",
+            "river mouth"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Volcanic feature."
+        },
+        {
+          "q": "The Mid-Atlantic Ridge is an example of a…",
+          "options": [
+            "constructive plate boundary",
+            "destructive boundary",
+            "fold mountain range",
+            "rift lake"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plates move apart."
+        },
+        {
+          "q": "Earthquake waves are recorded by a…",
+          "options": [
+            "barometer",
+            "seismograph",
+            "anemometer",
+            "hygrometer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Seismic instrument."
         }
       ]
     },
@@ -1009,6 +2970,224 @@
           "answer": 3,
           "hint": "Carbonic acid.",
           "explain": "Carbonation."
+        },
+        {
+          "q": "Frost shattering occurs when…",
+          "options": [
+            "rocks are dissolved by acid",
+            "plants grow",
+            "water freezes in cracks and expands",
+            "sand blows"
+          ],
+          "answer": 2,
+          "hint": "Mechanical.",
+          "explain": "Freeze–thaw."
+        },
+        {
+          "q": "Oxidation is a type of…",
+          "options": [
+            "chemical weathering",
+            "mechanical weathering",
+            "mass wasting",
+            "deposition"
+          ],
+          "answer": 0,
+          "hint": "Chemical.",
+          "explain": "Oxygen reaction."
+        },
+        {
+          "q": "Burrowing animals cause…",
+          "options": [
+            "chemical weathering only",
+            "deposition",
+            "folding",
+            "biological weathering"
+          ],
+          "answer": 3,
+          "hint": "Biological.",
+          "explain": "Animals."
+        },
+        {
+          "q": "Carbonation affects mainly…",
+          "options": [
+            "limestone",
+            "granite",
+            "basalt",
+            "quartzite"
+          ],
+          "answer": 0,
+          "hint": "Chemical.",
+          "explain": "Carbonic acid."
+        },
+        {
+          "q": "A landslide is a…",
+          "options": [
+            "slow creep",
+            "type of erosion by wind",
+            "rapid mass movement of rock and soil",
+            "river deposit"
+          ],
+          "answer": 2,
+          "hint": "Mass wasting.",
+          "explain": "Fast."
+        },
+        {
+          "q": "Soil creep is…",
+          "options": [
+            "a sudden rockfall",
+            "a mudflow",
+            "an earthquake",
+            "very slow downslope movement"
+          ],
+          "answer": 3,
+          "hint": "Mass wasting.",
+          "explain": "Slow."
+        },
+        {
+          "q": "Exfoliation is common in…",
+          "options": [
+            "polar areas",
+            "rainforests only",
+            "under the sea",
+            "hot deserts"
+          ],
+          "answer": 3,
+          "hint": "Mechanical.",
+          "explain": "Day–night heating."
+        },
+        {
+          "q": "Mass wasting is caused mainly by…",
+          "options": [
+            "wind",
+            "waves",
+            "ice only",
+            "gravity"
+          ],
+          "answer": 3,
+          "hint": "Mass movement.",
+          "explain": "Gravity."
+        },
+        {
+          "q": "Hydrolysis breaks down…",
+          "options": [
+            "limestone into sand",
+            "water into oxygen",
+            "coal into gas",
+            "feldspar into clay"
+          ],
+          "answer": 3,
+          "hint": "Chemical.",
+          "explain": "Feldspar."
+        },
+        {
+          "q": "A mudflow is most likely after…",
+          "options": [
+            "heavy rain on steep slopes",
+            "a long drought",
+            "snow on flat land",
+            "a calm day"
+          ],
+          "answer": 0,
+          "hint": "Mass wasting.",
+          "explain": "Saturated soil."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Weathering differs from erosion because weathering…",
+          "options": [
+            "always moves rock away",
+            "only happens in rivers",
+            "needs wind",
+            "breaks rock without moving it"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "In-place breakdown."
+        },
+        {
+          "q": "Chemical weathering is fastest in…",
+          "options": [
+            "cold, dry climates",
+            "deserts",
+            "hot, wet climates",
+            "polar areas"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Heat and water speed reactions."
+        },
+        {
+          "q": "Salt crystal growth in cracks is…",
+          "options": [
+            "chemical weathering",
+            "biological weathering",
+            "mechanical weathering",
+            "deposition"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Physical pressure."
+        },
+        {
+          "q": "A sudden fall of rock from a cliff is a…",
+          "options": [
+            "soil creep",
+            "rockfall",
+            "solifluction",
+            "mudflow"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Free fall."
+        },
+        {
+          "q": "Planting trees on slopes helps to…",
+          "options": [
+            "cause rockfalls",
+            "reduce landslides",
+            "increase creep",
+            "speed erosion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Roots bind soil."
+        },
+        {
+          "q": "Lichens on rocks cause…",
+          "options": [
+            "folding",
+            "faulting",
+            "deposition",
+            "biological (and chemical) weathering"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Organisms release acids."
+        },
+        {
+          "q": "Tilted fence posts on a slope suggest…",
+          "options": [
+            "soil creep",
+            "earthquakes",
+            "floods",
+            "volcanoes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Slow movement shifts posts."
+        },
+        {
+          "q": "Caves and stalactites form in…",
+          "options": [
+            "limestone areas",
+            "granite areas",
+            "sand dunes",
+            "deltas"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Solution of limestone."
         }
       ]
     },
@@ -1107,6 +3286,224 @@
           "answer": 2,
           "hint": "Branches.",
           "explain": "Dendritic."
+        },
+        {
+          "q": "Waterfalls and gorges are found mainly in the…",
+          "options": [
+            "lower course",
+            "delta",
+            "estuary",
+            "upper course"
+          ],
+          "answer": 3,
+          "hint": "Courses.",
+          "explain": "Youthful stage."
+        },
+        {
+          "q": "Meanders are typical of the…",
+          "options": [
+            "middle and lower course",
+            "source",
+            "upper course only",
+            "watershed"
+          ],
+          "answer": 0,
+          "hint": "Courses.",
+          "explain": "Mature."
+        },
+        {
+          "q": "Dissolving of rocks by river water is…",
+          "options": [
+            "abrasion",
+            "attrition",
+            "hydraulic action",
+            "solution (corrosion)"
+          ],
+          "answer": 3,
+          "hint": "Erosion.",
+          "explain": "Dissolving."
+        },
+        {
+          "q": "Rocks knocking against each other and becoming smaller is…",
+          "options": [
+            "abrasion",
+            "solution",
+            "traction",
+            "attrition"
+          ],
+          "answer": 3,
+          "hint": "Erosion.",
+          "explain": "Collisions."
+        },
+        {
+          "q": "The force of water alone breaking rock is…",
+          "options": [
+            "attrition",
+            "solution",
+            "saltation",
+            "hydraulic action"
+          ],
+          "answer": 3,
+          "hint": "Erosion.",
+          "explain": "Water force."
+        },
+        {
+          "q": "A flat area beside a river that floods is the…",
+          "options": [
+            "watershed",
+            "floodplain",
+            "gorge",
+            "waterfall"
+          ],
+          "answer": 1,
+          "hint": "Landforms.",
+          "explain": "Flood land."
+        },
+        {
+          "q": "Rolling of large stones along the riverbed is…",
+          "options": [
+            "suspension",
+            "solution",
+            "saltation",
+            "traction"
+          ],
+          "answer": 3,
+          "hint": "Transport.",
+          "explain": "Rolling."
+        },
+        {
+          "q": "A funnel-shaped river mouth is an…",
+          "options": [
+            "delta",
+            "meander",
+            "levee",
+            "estuary"
+          ],
+          "answer": 3,
+          "hint": "Mouths.",
+          "explain": "Estuary."
+        },
+        {
+          "q": "A drainage pattern where streams flow out from a central high point is…",
+          "options": [
+            "radial",
+            "dendritic",
+            "trellis",
+            "rectangular"
+          ],
+          "answer": 0,
+          "hint": "Patterns.",
+          "explain": "Radial."
+        },
+        {
+          "q": "Kainji Dam is on the…",
+          "options": [
+            "River Niger",
+            "River Benue",
+            "River Kaduna",
+            "River Ogun"
+          ],
+          "answer": 0,
+          "hint": "Nigeria.",
+          "explain": "Niger."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "River-carried pebbles scraping the bed is called…",
+          "options": [
+            "abrasion (corrasion)",
+            "attrition",
+            "solution",
+            "deposition"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Grinding the bed."
+        },
+        {
+          "q": "Fine particles carried within the water are moved by…",
+          "options": [
+            "traction",
+            "suspension",
+            "saltation",
+            "solution only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Floating load."
+        },
+        {
+          "q": "Bouncing of small stones along the bed is…",
+          "options": [
+            "suspension",
+            "traction",
+            "saltation",
+            "solution"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hopping."
+        },
+        {
+          "q": "The point where two rivers meet is a…",
+          "options": [
+            "confluence",
+            "source",
+            "mouth",
+            "watershed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Meeting point."
+        },
+        {
+          "q": "An interlocking spur is found in the…",
+          "options": [
+            "lower course",
+            "delta",
+            "estuary",
+            "upper course"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Winding V-valley."
+        },
+        {
+          "q": "A trellis drainage pattern develops on…",
+          "options": [
+            "uniform rock",
+            "alternating hard and soft rock bands",
+            "volcanoes",
+            "flat deltas"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Right-angled tributaries."
+        },
+        {
+          "q": "Distributaries are found in…",
+          "options": [
+            "gorges",
+            "waterfalls",
+            "the source",
+            "deltas"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Channels branching seaward."
+        },
+        {
+          "q": "The outer bank of a meander experiences mainly…",
+          "options": [
+            "deposition",
+            "freezing",
+            "no change",
+            "erosion"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Faster water cuts the outer bank."
         }
       ]
     },
@@ -1205,6 +3602,224 @@
           "answer": 0,
           "hint": "Undercut.",
           "explain": "Rock pedestal."
+        },
+        {
+          "q": "A star-shaped dune is a…",
+          "options": [
+            "barchan",
+            "star dune",
+            "seif",
+            "yardang"
+          ],
+          "answer": 1,
+          "hint": "Dunes.",
+          "explain": "Star."
+        },
+        {
+          "q": "A long ridge-shaped dune parallel to the wind is a…",
+          "options": [
+            "barchan",
+            "star dune",
+            "seif",
+            "zeugen"
+          ],
+          "answer": 2,
+          "hint": "Dunes.",
+          "explain": "Longitudinal."
+        },
+        {
+          "q": "An isolated steep-sided hill in a desert is an…",
+          "options": [
+            "wadi",
+            "inselberg",
+            "oasis",
+            "spit"
+          ],
+          "answer": 1,
+          "hint": "Arid.",
+          "explain": "Island mountain."
+        },
+        {
+          "q": "A fertile spot in a desert with water is an…",
+          "options": [
+            "wadi",
+            "playa",
+            "oasis",
+            "erg"
+          ],
+          "answer": 2,
+          "hint": "Arid.",
+          "explain": "Water."
+        },
+        {
+          "q": "A stretch of sand or shingle extending from the coast into the sea is a…",
+          "options": [
+            "stack",
+            "arch",
+            "cave",
+            "spit"
+          ],
+          "answer": 3,
+          "hint": "Coasts.",
+          "explain": "Spit."
+        },
+        {
+          "q": "Movement of sediment along a beach by waves is…",
+          "options": [
+            "attrition",
+            "saltation",
+            "longshore drift",
+            "traction"
+          ],
+          "answer": 2,
+          "hint": "Coasts.",
+          "explain": "Along the shore."
+        },
+        {
+          "q": "A wave-cut platform forms at the…",
+          "options": [
+            "top of a dune",
+            "base of a retreating cliff",
+            "river source",
+            "desert oasis"
+          ],
+          "answer": 1,
+          "hint": "Coasts.",
+          "explain": "Platform."
+        },
+        {
+          "q": "Wind lifting and removing loose sand is…",
+          "options": [
+            "deflation",
+            "abrasion",
+            "attrition",
+            "hydraulic action"
+          ],
+          "answer": 0,
+          "hint": "Arid.",
+          "explain": "Blowing away."
+        },
+        {
+          "q": "A natural arch forms when…",
+          "options": [
+            "wind piles sand",
+            "waves erode through a headland",
+            "a river floods",
+            "a glacier melts"
+          ],
+          "answer": 1,
+          "hint": "Coasts.",
+          "explain": "Through a headland."
+        },
+        {
+          "q": "Bar Beach in Lagos has suffered from…",
+          "options": [
+            "desertification",
+            "volcanic eruptions",
+            "coastal erosion",
+            "glaciation"
+          ],
+          "answer": 2,
+          "hint": "Nigeria.",
+          "explain": "Erosion."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A temporary lake in a desert basin is a…",
+          "options": [
+            "wadi",
+            "playa",
+            "oasis",
+            "inselberg"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Salt flat when dry."
+        },
+        {
+          "q": "A sandy desert is called an…",
+          "options": [
+            "reg",
+            "hamada",
+            "erg",
+            "wadi"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sand sea."
+        },
+        {
+          "q": "A stony desert surface is a…",
+          "options": [
+            "erg",
+            "reg",
+            "playa",
+            "yardang"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gravel plain."
+        },
+        {
+          "q": "A headland is…",
+          "options": [
+            "a bay",
+            "a lagoon",
+            "a beach",
+            "land jutting out into the sea"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Projecting land."
+        },
+        {
+          "q": "A bay is formed by…",
+          "options": [
+            "erosion of softer rock between headlands",
+            "wind deposition",
+            "volcanic action",
+            "glaciers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Softer rock retreats."
+        },
+        {
+          "q": "Groynes are built on beaches to…",
+          "options": [
+            "increase erosion",
+            "reduce longshore drift",
+            "attract tourists only",
+            "dry the sand"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Trap sediment."
+        },
+        {
+          "q": "A ridge of sediment that joins an island to the mainland is a…",
+          "options": [
+            "stack",
+            "wadi",
+            "tombolo",
+            "dune"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Connecting bar."
+        },
+        {
+          "q": "Wind abrasion polishes rocks with…",
+          "options": [
+            "ice",
+            "river water",
+            "blown sand",
+            "salt crystals"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sandblasting."
         }
       ]
     },
@@ -1303,6 +3918,224 @@
           "answer": 0,
           "hint": "Front.",
           "explain": "Discontinuity."
+        },
+        {
+          "q": "A Stevenson screen is painted…",
+          "options": [
+            "white",
+            "black",
+            "red",
+            "green"
+          ],
+          "answer": 0,
+          "hint": "Instruments.",
+          "explain": "Reflect sunlight."
+        },
+        {
+          "q": "Maximum and minimum temperatures are recorded by a…",
+          "options": [
+            "barometer",
+            "Six's thermometer",
+            "hygrometer",
+            "rain gauge"
+          ],
+          "answer": 1,
+          "hint": "Instruments.",
+          "explain": "Max–min."
+        },
+        {
+          "q": "Rainfall from warm air meeting cold air is…",
+          "options": [
+            "relief rainfall",
+            "convectional rainfall",
+            "drizzle only",
+            "frontal (cyclonic) rainfall"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Fronts."
+        },
+        {
+          "q": "The dry north-east trade wind in Nigeria is the…",
+          "options": [
+            "south-west monsoon",
+            "harmattan",
+            "sea breeze",
+            "land breeze only"
+          ],
+          "answer": 1,
+          "hint": "Winds.",
+          "explain": "Harmattan."
+        },
+        {
+          "q": "Lines on a map joining places of equal temperature are…",
+          "options": [
+            "isobars",
+            "isohyets",
+            "isotherms",
+            "contours"
+          ],
+          "answer": 2,
+          "hint": "Isolines.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "Daytime wind blowing from sea to land is a…",
+          "options": [
+            "land breeze",
+            "sea breeze",
+            "harmattan",
+            "monsoon only"
+          ],
+          "answer": 1,
+          "hint": "Local winds.",
+          "explain": "Sea to land."
+        },
+        {
+          "q": "Relative humidity is expressed as a…",
+          "options": [
+            "temperature",
+            "pressure",
+            "percentage",
+            "length"
+          ],
+          "answer": 2,
+          "hint": "Humidity.",
+          "explain": "%."
+        },
+        {
+          "q": "The mean daily temperature is…",
+          "options": [
+            "max − min",
+            "max × min",
+            "(max + min) ÷ 2",
+            "max only"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "Average."
+        },
+        {
+          "q": "The diurnal range of temperature is…",
+          "options": [
+            "(max + min) ÷ 2",
+            "yearly average",
+            "max − min for a day",
+            "max only"
+          ],
+          "answer": 2,
+          "hint": "Calculation.",
+          "explain": "Difference."
+        },
+        {
+          "q": "Clouds form when air rises and…",
+          "options": [
+            "warms up",
+            "sinks",
+            "stays still",
+            "cools to its dew point"
+          ],
+          "answer": 3,
+          "hint": "Condensation.",
+          "explain": "Dew point."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Max 32 °C and min 22 °C give a mean of…",
+          "options": [
+            "10 °C",
+            "27 °C",
+            "54 °C",
+            "32 °C"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "(32 + 22) ÷ 2."
+        },
+        {
+          "q": "Max 32 °C and min 22 °C give a diurnal range of…",
+          "options": [
+            "27 °C",
+            "54 °C",
+            "22 °C",
+            "10 °C"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "32 − 22."
+        },
+        {
+          "q": "Night-time wind blowing from land to sea is a…",
+          "options": [
+            "sea breeze",
+            "land breeze",
+            "harmattan",
+            "monsoon"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Land cools faster."
+        },
+        {
+          "q": "Southern Nigeria receives much convectional and…",
+          "options": [
+            "snow",
+            "hail every day",
+            "relief rainfall (and frontal rainfall along the ITD)",
+            "no rain"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Plus orographic effects."
+        },
+        {
+          "q": "When the ITD moves north, Nigeria gets…",
+          "options": [
+            "the harmattan",
+            "the rainy season",
+            "snow",
+            "drought everywhere"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Moist air spreads north."
+        },
+        {
+          "q": "Instruments in a Stevenson screen include…",
+          "options": [
+            "wet- and dry-bulb thermometers",
+            "a rain gauge",
+            "a wind vane",
+            "a sunshine recorder"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Shaded thermometers."
+        },
+        {
+          "q": "Air pressure decreases with…",
+          "options": [
+            "increasing altitude",
+            "increasing depth below sea level",
+            "falling temperature only",
+            "more humidity"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Less air above."
+        },
+        {
+          "q": "Cumulonimbus clouds are associated with…",
+          "options": [
+            "fine weather",
+            "fog only",
+            "drizzle only",
+            "thunderstorms"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Towering storm clouds."
         }
       ]
     },
@@ -1401,6 +4234,224 @@
           "answer": 0,
           "hint": "Extremes.",
           "explain": "More flooding."
+        },
+        {
+          "q": "The equatorial climate has…",
+          "options": [
+            "a long dry season",
+            "cold winters",
+            "little rain",
+            "high temperatures and rain all year"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Hot and wet."
+        },
+        {
+          "q": "The tropical continental climate has…",
+          "options": [
+            "a wet and a dry season",
+            "rain every month",
+            "snow",
+            "no seasons"
+          ],
+          "answer": 0,
+          "hint": "Types.",
+          "explain": "Two seasons."
+        },
+        {
+          "q": "The Mediterranean climate has…",
+          "options": [
+            "rain all year",
+            "hot dry summers and mild wet winters",
+            "cold summers",
+            "no rain at all"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Mediterranean."
+        },
+        {
+          "q": "The greenhouse effect is caused by gases that…",
+          "options": [
+            "block all sunlight",
+            "cool the Earth",
+            "trap heat in the atmosphere",
+            "remove oxygen"
+          ],
+          "answer": 2,
+          "hint": "Climate change.",
+          "explain": "Trap heat."
+        },
+        {
+          "q": "Methane is released mainly from…",
+          "options": [
+            "livestock, rice fields and landfills",
+            "solar panels",
+            "wind turbines",
+            "trees"
+          ],
+          "answer": 0,
+          "hint": "Greenhouse gases.",
+          "explain": "Methane."
+        },
+        {
+          "q": "Adapting to climate change includes…",
+          "options": [
+            "burning more coal",
+            "cutting forests",
+            "planting drought-resistant crops",
+            "ignoring floods"
+          ],
+          "answer": 2,
+          "hint": "Responses.",
+          "explain": "Adaptation."
+        },
+        {
+          "q": "Rising sea levels threaten…",
+          "options": [
+            "low-lying coastal cities like Lagos",
+            "high plateaus",
+            "desert interiors",
+            "mountain tops"
+          ],
+          "answer": 0,
+          "hint": "Effects.",
+          "explain": "Coasts."
+        },
+        {
+          "q": "The Paris Agreement aims to…",
+          "options": [
+            "increase oil production",
+            "ban all travel",
+            "limit global warming",
+            "build more dams only"
+          ],
+          "answer": 2,
+          "hint": "Agreements.",
+          "explain": "Limit warming."
+        },
+        {
+          "q": "Desert climate has…",
+          "options": [
+            "heavy rain",
+            "cool nights only",
+            "high humidity",
+            "very low rainfall and a large daily temperature range"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Arid."
+        },
+        {
+          "q": "Planting trees helps fight climate change by…",
+          "options": [
+            "releasing methane",
+            "warming the air",
+            "blocking rain",
+            "absorbing carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "Mitigation.",
+          "explain": "Carbon sinks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The hot desert climate is found in the…",
+          "options": [
+            "Sahara",
+            "Congo Basin",
+            "Niger Delta",
+            "Amazon"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Arid climate."
+        },
+        {
+          "q": "A cool temperate maritime climate is found in…",
+          "options": [
+            "Nigeria",
+            "Britain",
+            "Egypt",
+            "Saudi Arabia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mild, wet all year."
+        },
+        {
+          "q": "Burning fossil fuels releases…",
+          "options": [
+            "oxygen",
+            "nitrogen only",
+            "water only",
+            "carbon dioxide"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Main greenhouse gas."
+        },
+        {
+          "q": "Switching to solar and wind power is an example of…",
+          "options": [
+            "mitigation",
+            "adaptation",
+            "desertification",
+            "deforestation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cutting emissions."
+        },
+        {
+          "q": "A sign of climate change in northern Nigeria is…",
+          "options": [
+            "more glaciers",
+            "spreading desertification",
+            "colder winters",
+            "snowfall"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sahara advancing."
+        },
+        {
+          "q": "Melting polar ice contributes to…",
+          "options": [
+            "falling temperatures",
+            "rising sea levels",
+            "more deserts only",
+            "fewer floods"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "More water in oceans."
+        },
+        {
+          "q": "Building sea walls is an example of…",
+          "options": [
+            "mitigation",
+            "deforestation",
+            "emission",
+            "adaptation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Living with the change."
+        },
+        {
+          "q": "The climate of Lagos is mainly…",
+          "options": [
+            "desert",
+            "tropical wet (equatorial-monsoon)",
+            "Mediterranean",
+            "polar"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hot and wet."
         }
       ]
     },
@@ -1499,6 +4550,224 @@
           "answer": 1,
           "hint": "Tropical.",
           "explain": "Savanna."
+        },
+        {
+          "q": "Plants adapted to salty, waterlogged coasts are…",
+          "options": [
+            "conifers",
+            "cacti",
+            "mangroves",
+            "mosses only"
+          ],
+          "answer": 2,
+          "hint": "Vegetation.",
+          "explain": "Mangrove."
+        },
+        {
+          "q": "The taiga is…",
+          "options": [
+            "tropical rainforest",
+            "desert scrub",
+            "savanna",
+            "coniferous forest"
+          ],
+          "answer": 3,
+          "hint": "Vegetation.",
+          "explain": "Boreal forest."
+        },
+        {
+          "q": "The subsoil is the…",
+          "options": [
+            "A horizon",
+            "B horizon",
+            "C horizon",
+            "O horizon"
+          ],
+          "answer": 1,
+          "hint": "Soil profile.",
+          "explain": "B."
+        },
+        {
+          "q": "The weathered parent material layer is the…",
+          "options": [
+            "A horizon",
+            "B horizon",
+            "O horizon",
+            "C horizon"
+          ],
+          "answer": 3,
+          "hint": "Soil profile.",
+          "explain": "C."
+        },
+        {
+          "q": "Humus is…",
+          "options": [
+            "sand",
+            "rock",
+            "salt",
+            "decomposed organic matter"
+          ],
+          "answer": 3,
+          "hint": "Soil.",
+          "explain": "Organic."
+        },
+        {
+          "q": "Laterite soils are typical of…",
+          "options": [
+            "polar regions",
+            "hot wet tropical areas",
+            "cool temperate forests",
+            "ice sheets"
+          ],
+          "answer": 1,
+          "hint": "Soils.",
+          "explain": "Tropical."
+        },
+        {
+          "q": "The tundra has…",
+          "options": [
+            "tall evergreen trees",
+            "mosses, lichens and short plants",
+            "mangroves",
+            "baobabs"
+          ],
+          "answer": 1,
+          "hint": "Vegetation.",
+          "explain": "Cold desert."
+        },
+        {
+          "q": "The baobab tree is typical of the…",
+          "options": [
+            "savanna",
+            "rainforest",
+            "tundra",
+            "taiga"
+          ],
+          "answer": 0,
+          "hint": "Vegetation.",
+          "explain": "Savanna."
+        },
+        {
+          "q": "Soil texture refers to…",
+          "options": [
+            "soil colour only",
+            "soil age",
+            "the size of soil particles",
+            "soil depth"
+          ],
+          "answer": 2,
+          "hint": "Soils.",
+          "explain": "Particle size."
+        },
+        {
+          "q": "Steppe and prairie are…",
+          "options": [
+            "tropical forests",
+            "deserts",
+            "swamps",
+            "temperate grasslands"
+          ],
+          "answer": 3,
+          "hint": "Vegetation.",
+          "explain": "Grassland."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Desert plants that store water are…",
+          "options": [
+            "hydrophytes",
+            "epiphytes",
+            "succulents (xerophytes)",
+            "conifers"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cacti, for example."
+        },
+        {
+          "q": "The pampas of Argentina are…",
+          "options": [
+            "tropical rainforest",
+            "temperate grasslands",
+            "coniferous forest",
+            "tundra"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Grassland."
+        },
+        {
+          "q": "Leaching removes nutrients by…",
+          "options": [
+            "wind blowing",
+            "downward movement of water",
+            "animals digging",
+            "freezing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water washes nutrients down."
+        },
+        {
+          "q": "Loam soil is a mixture of…",
+          "options": [
+            "rocks only",
+            "sand, silt and clay",
+            "salt and sand",
+            "ice and clay"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Balanced texture."
+        },
+        {
+          "q": "The A horizon is the…",
+          "options": [
+            "subsoil",
+            "bedrock",
+            "topsoil",
+            "parent material"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Top layer."
+        },
+        {
+          "q": "The rainforest has a layered structure called…",
+          "options": [
+            "canopy, understorey and forest floor",
+            "horizons A, B, C",
+            "isobars",
+            "strata of rock"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vegetation layers."
+        },
+        {
+          "q": "Clay soils are…",
+          "options": [
+            "sticky and hold water",
+            "loose and drain fast",
+            "always infertile",
+            "made of gravel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fine particles."
+        },
+        {
+          "q": "The savanna in Nigeria is often burnt during the…",
+          "options": [
+            "rainy season",
+            "harmattan only after rain",
+            "never",
+            "dry season"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bush burning."
         }
       ]
     },
@@ -1597,6 +4866,224 @@
           "answer": 3,
           "hint": "CBD.",
           "explain": "Commercial heart."
+        },
+        {
+          "q": "Houses grouped closely around a centre form a…",
+          "options": [
+            "nucleated settlement",
+            "linear settlement",
+            "dispersed settlement",
+            "isolated farmstead"
+          ],
+          "answer": 0,
+          "hint": "Patterns.",
+          "explain": "Clustered."
+        },
+        {
+          "q": "Scattered houses over a wide area form a…",
+          "options": [
+            "nucleated settlement",
+            "linear settlement",
+            "conurbation",
+            "dispersed settlement"
+          ],
+          "answer": 3,
+          "hint": "Patterns.",
+          "explain": "Scattered."
+        },
+        {
+          "q": "Several cities that grow into one another form a…",
+          "options": [
+            "conurbation",
+            "hamlet",
+            "village",
+            "farmstead"
+          ],
+          "answer": 0,
+          "hint": "Urban.",
+          "explain": "Merged."
+        },
+        {
+          "q": "The site of a settlement is…",
+          "options": [
+            "its population",
+            "the actual land it is built on",
+            "its age",
+            "its name"
+          ],
+          "answer": 1,
+          "hint": "Site.",
+          "explain": "Land."
+        },
+        {
+          "q": "Urbanisation is…",
+          "options": [
+            "the movement to villages",
+            "the growth in the proportion of people living in towns",
+            "farming",
+            "forest growth"
+          ],
+          "answer": 1,
+          "hint": "Urban.",
+          "explain": "Town growth."
+        },
+        {
+          "q": "Lagos grew mainly because of its…",
+          "options": [
+            "port and coastal location",
+            "high altitude",
+            "cold climate",
+            "desert location"
+          ],
+          "answer": 0,
+          "hint": "Growth.",
+          "explain": "Port."
+        },
+        {
+          "q": "Traffic congestion is an example of…",
+          "options": [
+            "a rural benefit",
+            "a climate type",
+            "an urban problem",
+            "a landform"
+          ],
+          "answer": 2,
+          "hint": "Problems.",
+          "explain": "Urban."
+        },
+        {
+          "q": "A hamlet is…",
+          "options": [
+            "a large city",
+            "a very small settlement",
+            "a capital",
+            "a conurbation"
+          ],
+          "answer": 1,
+          "hint": "Hierarchy.",
+          "explain": "Small."
+        },
+        {
+          "q": "Satellite towns are built to…",
+          "options": [
+            "replace farms",
+            "reduce pressure on big cities",
+            "increase traffic",
+            "attract floods"
+          ],
+          "answer": 1,
+          "hint": "Planning.",
+          "explain": "Decongest."
+        },
+        {
+          "q": "Rural–urban migration in Nigeria is driven partly by…",
+          "options": [
+            "better farmland in cities",
+            "jobs and services in cities",
+            "cooler weather in cities",
+            "cheaper rent in cities"
+          ],
+          "answer": 1,
+          "hint": "Migration.",
+          "explain": "Pull."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Port Harcourt developed largely due to…",
+          "options": [
+            "tin mining",
+            "cocoa farming only",
+            "the oil industry and its port",
+            "tourism only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oil city."
+        },
+        {
+          "q": "The situation of a settlement is its…",
+          "options": [
+            "building materials",
+            "population",
+            "position relative to its surroundings",
+            "street names"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Location in context."
+        },
+        {
+          "q": "A settlement's function is…",
+          "options": [
+            "its shape",
+            "its main activity, e.g. port, market or administration",
+            "its age",
+            "its site"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Purpose."
+        },
+        {
+          "q": "The outer edge of a growing city is the…",
+          "options": [
+            "CBD",
+            "urban fringe (suburbs)",
+            "inner city only",
+            "slum core"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Edge of the city."
+        },
+        {
+          "q": "Urban sprawl is…",
+          "options": [
+            "the uncontrolled spread of a city",
+            "a planned new town",
+            "rural growth",
+            "a type of road"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unplanned expansion."
+        },
+        {
+          "q": "A problem caused by rural–urban migration in villages is…",
+          "options": [
+            "traffic jams in villages",
+            "more factories",
+            "ageing and declining rural populations",
+            "too many schools"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Young people leave."
+        },
+        {
+          "q": "A rural settlement's main activity is usually…",
+          "options": [
+            "banking",
+            "farming",
+            "manufacturing",
+            "shipping"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Primary activities."
+        },
+        {
+          "q": "Kano grew historically as a…",
+          "options": [
+            "trans-Saharan trade centre",
+            "seaport",
+            "oil city",
+            "tin town"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Trade routes."
         }
       ]
     },
@@ -1695,6 +5182,224 @@
           "answer": 2,
           "hint": "Potholes.",
           "explain": "Bad roads."
+        },
+        {
+          "q": "The longest railway lines in Nigeria run…",
+          "options": [
+            "north–south from the coast inland",
+            "east–west along the coast only",
+            "around Lagos only",
+            "across the Sahara"
+          ],
+          "answer": 0,
+          "hint": "Railways.",
+          "explain": "North–south."
+        },
+        {
+          "q": "Inland waterways in Nigeria use the…",
+          "options": [
+            "Nile and Congo",
+            "Volta and Senegal",
+            "Thames",
+            "Niger and Benue"
+          ],
+          "answer": 3,
+          "hint": "Waterways.",
+          "explain": "Niger and Benue."
+        },
+        {
+          "q": "The main international airport in Lagos is…",
+          "options": [
+            "Nnamdi Azikiwe Airport",
+            "Mallam Aminu Kano Airport",
+            "Murtala Muhammed International Airport",
+            "Port Harcourt Airport"
+          ],
+          "answer": 2,
+          "hint": "Airports.",
+          "explain": "MMIA."
+        },
+        {
+          "q": "Trade between states within Nigeria is…",
+          "options": [
+            "internal (domestic) trade",
+            "foreign trade",
+            "entrepôt trade",
+            "re-export trade"
+          ],
+          "answer": 0,
+          "hint": "Trade.",
+          "explain": "Internal."
+        },
+        {
+          "q": "Pipelines carry…",
+          "options": [
+            "passengers",
+            "crude oil, gas and refined products",
+            "cattle",
+            "textiles"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Liquids and gas."
+        },
+        {
+          "q": "A major northern product sent south is…",
+          "options": [
+            "crude oil",
+            "cocoa",
+            "grains and livestock",
+            "palm oil only"
+          ],
+          "answer": 2,
+          "hint": "Internal trade.",
+          "explain": "North to south."
+        },
+        {
+          "q": "A major southern product sent north is…",
+          "options": [
+            "kola nuts and palm products",
+            "groundnuts",
+            "cattle",
+            "hides"
+          ],
+          "answer": 0,
+          "hint": "Internal trade.",
+          "explain": "South to north."
+        },
+        {
+          "q": "Nigeria imports large amounts of…",
+          "options": [
+            "crude oil",
+            "machinery and manufactured goods",
+            "cocoa",
+            "groundnuts"
+          ],
+          "answer": 1,
+          "hint": "Trade.",
+          "explain": "Manufactures."
+        },
+        {
+          "q": "The Lagos–Ibadan expressway is part of the…",
+          "options": [
+            "railway network",
+            "pipeline network",
+            "road network",
+            "air network"
+          ],
+          "answer": 2,
+          "hint": "Roads.",
+          "explain": "Road."
+        },
+        {
+          "q": "Onne Port is near…",
+          "options": [
+            "Port Harcourt",
+            "Lagos",
+            "Calabar",
+            "Warri"
+          ],
+          "answer": 0,
+          "hint": "Seaports.",
+          "explain": "Rivers State."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Most of Nigeria's export earnings come from…",
+          "options": [
+            "cocoa",
+            "crude oil and gas",
+            "groundnuts",
+            "tin"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Petroleum dominates."
+        },
+        {
+          "q": "A problem of rail transport in Nigeria has been…",
+          "options": [
+            "old tracks and poor maintenance",
+            "too many trains",
+            "very cheap fares only",
+            "no passengers ever"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Decline over decades."
+        },
+        {
+          "q": "Air transport in Nigeria is limited by…",
+          "options": [
+            "slow speed",
+            "high cost",
+            "inability to carry passengers",
+            "lack of demand only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Expensive."
+        },
+        {
+          "q": "ECOWAS promotes…",
+          "options": [
+            "trade only with Europe",
+            "war",
+            "trade among West African states",
+            "a single global currency"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Regional trade."
+        },
+        {
+          "q": "A seaport in eastern Nigeria is…",
+          "options": [
+            "Kano",
+            "Jos",
+            "Calabar",
+            "Kaduna"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cross River."
+        },
+        {
+          "q": "Bad roads increase…",
+          "options": [
+            "speed",
+            "fuel savings",
+            "exports",
+            "transport costs and accidents"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wear and delays."
+        },
+        {
+          "q": "Nigeria's balance of trade is strongly influenced by…",
+          "options": [
+            "oil prices",
+            "cocoa prices only",
+            "rainfall",
+            "tourism only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Oil dominates exports."
+        },
+        {
+          "q": "The Abuja–Kaduna rail line mainly carries…",
+          "options": [
+            "crude oil",
+            "passengers",
+            "cattle only",
+            "timber only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Passenger service."
         }
       ]
     },
@@ -1793,6 +5498,224 @@
           "answer": 2,
           "hint": "Energy.",
           "explain": "Power supply."
+        },
+        {
+          "q": "Shiroro Dam is on the River…",
+          "options": [
+            "Niger",
+            "Benue",
+            "Kaduna",
+            "Ogun"
+          ],
+          "answer": 2,
+          "hint": "Power.",
+          "explain": "Kaduna River."
+        },
+        {
+          "q": "Gas-fired power stations use…",
+          "options": [
+            "coal only",
+            "uranium",
+            "wind",
+            "natural gas"
+          ],
+          "answer": 3,
+          "hint": "Power.",
+          "explain": "Gas."
+        },
+        {
+          "q": "Cement factories are located near…",
+          "options": [
+            "sand dunes",
+            "swamps",
+            "forests",
+            "limestone deposits"
+          ],
+          "answer": 3,
+          "hint": "Industry.",
+          "explain": "Raw material."
+        },
+        {
+          "q": "Textile industries are found in…",
+          "options": [
+            "Kaduna and Kano",
+            "Bonny",
+            "Onne",
+            "Warri only"
+          ],
+          "answer": 0,
+          "hint": "Industry.",
+          "explain": "North."
+        },
+        {
+          "q": "Oil refineries in Nigeria include…",
+          "options": [
+            "Jos and Bauchi",
+            "Lagos Island only",
+            "Sokoto",
+            "Port Harcourt, Warri and Kaduna"
+          ],
+          "answer": 3,
+          "hint": "Industry.",
+          "explain": "Three cities."
+        },
+        {
+          "q": "Hydro-electric power uses…",
+          "options": [
+            "burning coal",
+            "solar panels",
+            "wind",
+            "the energy of falling water"
+          ],
+          "answer": 3,
+          "hint": "Power.",
+          "explain": "Water."
+        },
+        {
+          "q": "A major problem of Nigerian industry is…",
+          "options": [
+            "too much electricity",
+            "lack of markets everywhere",
+            "too many roads",
+            "unstable power supply"
+          ],
+          "answer": 3,
+          "hint": "Problems.",
+          "explain": "Power."
+        },
+        {
+          "q": "The Dangote refinery is located in…",
+          "options": [
+            "Kano",
+            "Abuja",
+            "Jos",
+            "Lekki, Lagos"
+          ],
+          "answer": 3,
+          "hint": "Industry.",
+          "explain": "Lekki."
+        },
+        {
+          "q": "Sugar is processed at…",
+          "options": [
+            "Ajaokuta",
+            "Bacita and Numan",
+            "Egbin",
+            "Onne"
+          ],
+          "answer": 1,
+          "hint": "Industry.",
+          "explain": "Sugar estates."
+        },
+        {
+          "q": "Solar power is renewable because…",
+          "options": [
+            "it burns fuel",
+            "sunlight is not used up",
+            "it uses coal",
+            "it needs oil"
+          ],
+          "answer": 1,
+          "hint": "Power.",
+          "explain": "Renewable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Jebba Dam is on the River…",
+          "options": [
+            "Kaduna",
+            "Benue",
+            "Niger",
+            "Ogun"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Downstream of Kainji."
+        },
+        {
+          "q": "Oil refining is an example of…",
+          "options": [
+            "primary industry",
+            "secondary (manufacturing) industry",
+            "tertiary industry",
+            "quaternary industry"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Processing."
+        },
+        {
+          "q": "A gas-fired power station in Delta State is…",
+          "options": [
+            "Sapele",
+            "Kainji",
+            "Shiroro",
+            "Jebba"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Thermal station."
+        },
+        {
+          "q": "Import substitution means…",
+          "options": [
+            "importing more",
+            "making goods locally that were imported",
+            "exporting raw materials only",
+            "closing factories"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Local production."
+        },
+        {
+          "q": "Breweries are often market-oriented because…",
+          "options": [
+            "the raw materials are rare",
+            "they need no water",
+            "they use oil",
+            "the product is bulky to transport"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Near consumers."
+        },
+        {
+          "q": "Industrial pollution includes…",
+          "options": [
+            "smoke and waste water",
+            "rainfall",
+            "sunshine",
+            "wind"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Harmful outputs."
+        },
+        {
+          "q": "A renewable energy source is…",
+          "options": [
+            "coal",
+            "crude oil",
+            "natural gas",
+            "wind"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Not used up."
+        },
+        {
+          "q": "Mambilla is a planned…",
+          "options": [
+            "oil refinery",
+            "hydro-electric project",
+            "steel mill",
+            "seaport"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "On the Mambilla Plateau."
         }
       ]
     },
@@ -1891,6 +5814,224 @@
           "answer": 2,
           "hint": "Coal City.",
           "explain": "Enugu."
+        },
+        {
+          "q": "Tin was historically mined on the…",
+          "options": [
+            "Niger Delta",
+            "Sokoto plains",
+            "Lagos coast",
+            "Jos Plateau"
+          ],
+          "answer": 3,
+          "hint": "Minerals.",
+          "explain": "Jos."
+        },
+        {
+          "q": "Limestone is quarried at…",
+          "options": [
+            "Jos",
+            "Enugu",
+            "Ewekoro and Sokoto",
+            "Bonny"
+          ],
+          "answer": 2,
+          "hint": "Minerals.",
+          "explain": "Cement."
+        },
+        {
+          "q": "Crude oil is mainly produced in the…",
+          "options": [
+            "Sahel",
+            "Jos Plateau",
+            "Chad Basin only",
+            "Niger Delta"
+          ],
+          "answer": 3,
+          "hint": "Minerals.",
+          "explain": "Delta."
+        },
+        {
+          "q": "Underground mining with tunnels is…",
+          "options": [
+            "open-cast mining",
+            "shaft mining",
+            "dredging",
+            "panning"
+          ],
+          "answer": 1,
+          "hint": "Methods.",
+          "explain": "Shafts."
+        },
+        {
+          "q": "Mining minerals from riverbeds using machines is…",
+          "options": [
+            "shaft mining",
+            "quarrying",
+            "dredging",
+            "drilling"
+          ],
+          "answer": 2,
+          "hint": "Methods.",
+          "explain": "Riverbed."
+        },
+        {
+          "q": "Gold is found in parts of…",
+          "options": [
+            "Lagos only",
+            "Zamfara, Osun and Niger states",
+            "Bayelsa only",
+            "Rivers only"
+          ],
+          "answer": 1,
+          "hint": "Minerals.",
+          "explain": "Gold."
+        },
+        {
+          "q": "A benefit of mining is…",
+          "options": [
+            "land degradation",
+            "revenue and jobs",
+            "pollution",
+            "loss of farmland"
+          ],
+          "answer": 1,
+          "hint": "Effects.",
+          "explain": "Income."
+        },
+        {
+          "q": "Abandoned mine pits can cause…",
+          "options": [
+            "more rainfall",
+            "fertile soil",
+            "cooler weather",
+            "flooding and accidents"
+          ],
+          "answer": 3,
+          "hint": "Effects.",
+          "explain": "Hazards."
+        },
+        {
+          "q": "Gas flaring pollutes the…",
+          "options": [
+            "soil only",
+            "air",
+            "sea only",
+            "rocks"
+          ],
+          "answer": 1,
+          "hint": "Effects.",
+          "explain": "Air."
+        },
+        {
+          "q": "Columbite is associated with…",
+          "options": [
+            "the Niger Delta",
+            "Enugu coal",
+            "tin mining on the Jos Plateau",
+            "Lagos lagoon"
+          ],
+          "answer": 2,
+          "hint": "Minerals.",
+          "explain": "Jos."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Coal in Nigeria is found mainly around…",
+          "options": [
+            "Jos",
+            "Enugu",
+            "Kano",
+            "Lagos"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Coal city."
+        },
+        {
+          "q": "Mining from large open pits is…",
+          "options": [
+            "shaft mining",
+            "open-cast mining",
+            "dredging",
+            "drilling"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Surface excavation."
+        },
+        {
+          "q": "Crude oil is extracted by…",
+          "options": [
+            "panning",
+            "quarrying",
+            "dredging",
+            "drilling"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wells."
+        },
+        {
+          "q": "Bitumen in Nigeria is found mainly in…",
+          "options": [
+            "Kano",
+            "Plateau",
+            "Borno",
+            "Ondo State"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "South-west belt."
+        },
+        {
+          "q": "Oil spills mostly harm…",
+          "options": [
+            "the desert",
+            "farmland, rivers and fishing",
+            "snowfields",
+            "the upper atmosphere only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Delta ecosystems."
+        },
+        {
+          "q": "Illegal artisanal mining causes…",
+          "options": [
+            "more forests",
+            "cleaner rivers",
+            "land degradation and health risks",
+            "higher taxes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Uncontrolled digging."
+        },
+        {
+          "q": "Natural gas in Nigeria is used for…",
+          "options": [
+            "making cocoa",
+            "building roads only",
+            "fishing",
+            "power generation and export (LNG)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Gas uses."
+        },
+        {
+          "q": "Kaolin is used in making…",
+          "options": [
+            "steel",
+            "petrol",
+            "fertiliser only",
+            "ceramics and paper"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "China clay."
         }
       ]
     },
@@ -1989,6 +6130,224 @@
           "answer": 0,
           "hint": "East Africa.",
           "explain": "Lake Victoria."
+        },
+        {
+          "q": "The Sahara covers much of…",
+          "options": [
+            "Southern Africa",
+            "North Africa",
+            "Central Africa",
+            "East Africa coast"
+          ],
+          "answer": 1,
+          "hint": "Deserts.",
+          "explain": "North."
+        },
+        {
+          "q": "The Namib Desert is on the coast of…",
+          "options": [
+            "Egypt",
+            "Nigeria",
+            "Kenya",
+            "Namibia"
+          ],
+          "answer": 3,
+          "hint": "Deserts.",
+          "explain": "Namibia."
+        },
+        {
+          "q": "The Congo Basin is covered mainly by…",
+          "options": [
+            "desert",
+            "temperate grassland",
+            "tropical rainforest",
+            "tundra"
+          ],
+          "answer": 2,
+          "hint": "Vegetation.",
+          "explain": "Forest."
+        },
+        {
+          "q": "South Africa is a major producer of…",
+          "options": [
+            "cocoa",
+            "gold and diamonds",
+            "tea only",
+            "tin only"
+          ],
+          "answer": 1,
+          "hint": "Resources.",
+          "explain": "Gold."
+        },
+        {
+          "q": "Ghana and Côte d'Ivoire are leading producers of…",
+          "options": [
+            "copper",
+            "cocoa",
+            "tea",
+            "rubber only"
+          ],
+          "answer": 1,
+          "hint": "Resources.",
+          "explain": "Cocoa."
+        },
+        {
+          "q": "Kenya is known for exporting…",
+          "options": [
+            "tea and flowers",
+            "cocoa",
+            "copper",
+            "crude oil mainly"
+          ],
+          "answer": 0,
+          "hint": "Resources.",
+          "explain": "Tea."
+        },
+        {
+          "q": "The Aswan High Dam is on the…",
+          "options": [
+            "Nile",
+            "Niger",
+            "Congo",
+            "Zambezi"
+          ],
+          "answer": 0,
+          "hint": "Rivers.",
+          "explain": "Nile."
+        },
+        {
+          "q": "Victoria Falls is on the…",
+          "options": [
+            "Zambezi",
+            "Nile",
+            "Niger",
+            "Limpopo"
+          ],
+          "answer": 0,
+          "hint": "Rivers.",
+          "explain": "Zambezi."
+        },
+        {
+          "q": "The Atlas Mountains are in…",
+          "options": [
+            "North-West Africa",
+            "East Africa",
+            "South Africa",
+            "Central Africa"
+          ],
+          "answer": 0,
+          "hint": "Relief.",
+          "explain": "Morocco."
+        },
+        {
+          "q": "Most African economies depend on…",
+          "options": [
+            "high-tech manufacturing",
+            "exports of primary products",
+            "space industry",
+            "banking only"
+          ],
+          "answer": 1,
+          "hint": "Economies.",
+          "explain": "Raw materials."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Drakensberg Mountains are in…",
+          "options": [
+            "South Africa",
+            "Kenya",
+            "Morocco",
+            "Nigeria"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Southern Africa."
+        },
+        {
+          "q": "Ethiopia's capital is…",
+          "options": [
+            "Nairobi",
+            "Addis Ababa",
+            "Cairo",
+            "Accra"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Seat of the AU."
+        },
+        {
+          "q": "The Ethiopian Highlands are the source of the…",
+          "options": [
+            "White Nile",
+            "Blue Nile",
+            "Niger",
+            "Congo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lake Tana."
+        },
+        {
+          "q": "Zambia's economy relies heavily on…",
+          "options": [
+            "cocoa",
+            "oil",
+            "coffee only",
+            "copper"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Copperbelt."
+        },
+        {
+          "q": "Kariba Dam is on the…",
+          "options": [
+            "Nile",
+            "Niger",
+            "Volta",
+            "Zambezi"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Zambia–Zimbabwe border."
+        },
+        {
+          "q": "Akosombo Dam is on the…",
+          "options": [
+            "Volta",
+            "Niger",
+            "Nile",
+            "Zambezi"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ghana."
+        },
+        {
+          "q": "The Horn of Africa includes…",
+          "options": [
+            "Somalia and Ethiopia",
+            "Nigeria and Ghana",
+            "Egypt and Libya",
+            "Angola and Namibia"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "East Africa."
+        },
+        {
+          "q": "Mediterranean climate in Africa is found near…",
+          "options": [
+            "the Congo Basin",
+            "Cape Town and the north coast",
+            "the Sahel",
+            "Lagos"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Two extremes of the continent."
         }
       ]
     },
@@ -2087,6 +6446,224 @@
           "answer": 2,
           "hint": "Future.",
           "explain": "Sustainable development."
+        },
+        {
+          "q": "Flooding in Nigeria is often worsened by…",
+          "options": [
+            "blocked drains and building on floodplains",
+            "more trees",
+            "good drainage",
+            "less rain"
+          ],
+          "answer": 0,
+          "hint": "Hazards.",
+          "explain": "Human causes."
+        },
+        {
+          "q": "Desertification is…",
+          "options": [
+            "the spread of desert-like conditions",
+            "the growth of forests",
+            "heavy rainfall",
+            "coastal erosion only"
+          ],
+          "answer": 0,
+          "hint": "Hazards.",
+          "explain": "Spreading desert."
+        },
+        {
+          "q": "The Great Green Wall aims to…",
+          "options": [
+            "build a wall against the sea",
+            "dam the Niger",
+            "mine gold",
+            "plant trees across the Sahel"
+          ],
+          "answer": 3,
+          "hint": "Responses.",
+          "explain": "Tree belt."
+        },
+        {
+          "q": "Gully erosion is a major problem in…",
+          "options": [
+            "south-eastern Nigeria",
+            "the Sahara",
+            "the Jos Plateau only",
+            "Lake Chad"
+          ],
+          "answer": 0,
+          "hint": "Hazards.",
+          "explain": "Anambra, Imo."
+        },
+        {
+          "q": "Yankari is a…",
+          "options": [
+            "game reserve",
+            "port",
+            "dam",
+            "refinery"
+          ],
+          "answer": 0,
+          "hint": "Conservation.",
+          "explain": "Bauchi."
+        },
+        {
+          "q": "Bush burning destroys…",
+          "options": [
+            "only rocks",
+            "only water",
+            "nothing",
+            "vegetation and soil nutrients"
+          ],
+          "answer": 3,
+          "hint": "Hazards.",
+          "explain": "Fire."
+        },
+        {
+          "q": "Recycling helps to…",
+          "options": [
+            "increase pollution",
+            "waste energy",
+            "conserve resources and reduce waste",
+            "raise flooding"
+          ],
+          "answer": 2,
+          "hint": "Management.",
+          "explain": "Conserve."
+        },
+        {
+          "q": "Overgrazing leads to…",
+          "options": [
+            "more grass",
+            "more rain",
+            "soil erosion and desertification",
+            "fertile soil"
+          ],
+          "answer": 2,
+          "hint": "Hazards.",
+          "explain": "Bare soil."
+        },
+        {
+          "q": "Afforestation means…",
+          "options": [
+            "planting trees where there were none",
+            "cutting all trees",
+            "burning bushes",
+            "mining forests"
+          ],
+          "answer": 0,
+          "hint": "Management.",
+          "explain": "New forest."
+        },
+        {
+          "q": "The Ministry of Environment and NESREA help to…",
+          "options": [
+            "enforce environmental standards",
+            "build roads",
+            "sell oil",
+            "train soldiers"
+          ],
+          "answer": 0,
+          "hint": "Agencies.",
+          "explain": "Regulation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Deforestation leads to…",
+          "options": [
+            "soil erosion and loss of biodiversity",
+            "more rainfall",
+            "cleaner air",
+            "more wildlife"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Loss of cover."
+        },
+        {
+          "q": "Coastal erosion affects…",
+          "options": [
+            "Sokoto",
+            "Jos",
+            "Lagos and the Niger Delta coast",
+            "Kano"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Coastal areas."
+        },
+        {
+          "q": "Contour ploughing helps to…",
+          "options": [
+            "reduce soil erosion on slopes",
+            "increase floods",
+            "dry up rivers",
+            "remove topsoil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Slows runoff."
+        },
+        {
+          "q": "Old Oyo National Park is an example of…",
+          "options": [
+            "conservation of wildlife and habitats",
+            "mining",
+            "oil drilling",
+            "urban planning"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Protected area."
+        },
+        {
+          "q": "Drought is…",
+          "options": [
+            "a flood",
+            "a long period with little or no rain",
+            "an earthquake",
+            "a storm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Water shortage."
+        },
+        {
+          "q": "Using renewable energy reduces…",
+          "options": [
+            "sunlight",
+            "wind",
+            "pollution and resource depletion",
+            "rainfall"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Clean power."
+        },
+        {
+          "q": "Sustainable fishing means…",
+          "options": [
+            "catching fish at a rate they can replace",
+            "catching as many as possible",
+            "using dynamite",
+            "fishing all year without limits"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Stock lasts."
+        },
+        {
+          "q": "Waste dumping in drains causes…",
+          "options": [
+            "more rainfall",
+            "cleaner rivers",
+            "better roads",
+            "urban flooding"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Blocked flow."
         }
       ]
     },
@@ -2185,6 +6762,224 @@
           "answer": 3,
           "hint": "Height.",
           "explain": "Spot height."
+        },
+        {
+          "q": "Contours close together show a…",
+          "options": [
+            "gentle slope",
+            "plain",
+            "plateau",
+            "steep slope"
+          ],
+          "answer": 3,
+          "hint": "Relief.",
+          "explain": "Steep."
+        },
+        {
+          "q": "VI 100 m, HE 2,000 m. Gradient =",
+          "options": [
+            "1 in 200",
+            "20 in 1",
+            "1 in 2",
+            "1 in 20"
+          ],
+          "answer": 3,
+          "hint": "VI ÷ HE.",
+          "explain": "100/2,000."
+        },
+        {
+          "q": "Contour Vs pointing downhill indicate a…",
+          "options": [
+            "spur",
+            "valley",
+            "col",
+            "cliff"
+          ],
+          "answer": 0,
+          "hint": "Relief.",
+          "explain": "Spur."
+        },
+        {
+          "q": "A flat-topped highland with steep sides is a…",
+          "options": [
+            "plateau",
+            "valley",
+            "plain",
+            "spur"
+          ],
+          "answer": 0,
+          "hint": "Relief.",
+          "explain": "Plateau."
+        },
+        {
+          "q": "A cross-section shows…",
+          "options": [
+            "rainfall totals",
+            "population",
+            "the scale",
+            "the profile of the land along a line"
+          ],
+          "answer": 3,
+          "hint": "Sections.",
+          "explain": "Profile."
+        },
+        {
+          "q": "Intervisibility asks whether…",
+          "options": [
+            "two towns trade",
+            "the map is accurate",
+            "one point can be seen from another",
+            "rivers meet"
+          ],
+          "answer": 2,
+          "hint": "Relief.",
+          "explain": "Line of sight."
+        },
+        {
+          "q": "A concave slope is…",
+          "options": [
+            "gentle at top, steep at bottom",
+            "uniform",
+            "steeper at the top and gentle at the bottom",
+            "flat"
+          ],
+          "answer": 2,
+          "hint": "Slopes.",
+          "explain": "Concave."
+        },
+        {
+          "q": "A convex slope is…",
+          "options": [
+            "steep at top, gentle at bottom",
+            "gentle at the top and steep at the bottom",
+            "uniform",
+            "flat"
+          ],
+          "answer": 1,
+          "hint": "Slopes.",
+          "explain": "Convex."
+        },
+        {
+          "q": "A trigonometric station shows…",
+          "options": [
+            "a railway",
+            "a surveyed height point",
+            "a river mouth",
+            "a school"
+          ],
+          "answer": 1,
+          "hint": "Map symbols.",
+          "explain": "Triangle."
+        },
+        {
+          "q": "Vertical exaggeration in a cross-section makes slopes look…",
+          "options": [
+            "gentler",
+            "unchanged",
+            "steeper",
+            "flatter"
+          ],
+          "answer": 2,
+          "hint": "Sections.",
+          "explain": "Steeper."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "VI 30 m, HE 1,500 m. Gradient =",
+          "options": [
+            "1 in 30",
+            "50 in 1",
+            "1 in 15",
+            "1 in 50"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "30/1,500."
+        },
+        {
+          "q": "Contours evenly spaced show a…",
+          "options": [
+            "uniform slope",
+            "cliff",
+            "concave slope",
+            "convex slope"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Constant spacing."
+        },
+        {
+          "q": "Contours merging into one line show a…",
+          "options": [
+            "plain",
+            "gentle slope",
+            "cliff",
+            "valley"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Vertical drop."
+        },
+        {
+          "q": "A long narrow highland is a…",
+          "options": [
+            "col",
+            "plain",
+            "ridge",
+            "basin"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Elongated high ground."
+        },
+        {
+          "q": "A rise of 50 m over 2.5 km gives a gradient of…",
+          "options": [
+            "1 in 25",
+            "1 in 500",
+            "1 in 5",
+            "1 in 50"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "50/2,500."
+        },
+        {
+          "q": "An area of low land surrounded by higher land is a…",
+          "options": [
+            "spur",
+            "basin (depression)",
+            "ridge",
+            "plateau"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bowl-shaped."
+        },
+        {
+          "q": "A river flowing in a valley on a map is shown by contours that…",
+          "options": [
+            "point downhill",
+            "form circles",
+            "never bend",
+            "point upstream (uphill)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "V points upstream."
+        },
+        {
+          "q": "The horizontal scale of a cross-section usually matches…",
+          "options": [
+            "the contour interval",
+            "the map scale",
+            "rainfall",
+            "the grid"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Same as the map."
         }
       ]
     },
@@ -2283,6 +7078,224 @@
           "answer": 1,
           "hint": "Spatial.",
           "explain": "Urban planning."
+        },
+        {
+          "q": "GIS stands for…",
+          "options": [
+            "Global Imaging Service",
+            "General Internet Site",
+            "Geographic Information System",
+            "Geological Index System"
+          ],
+          "answer": 2,
+          "hint": "Terms.",
+          "explain": "GIS."
+        },
+        {
+          "q": "Aerial photographs are taken from…",
+          "options": [
+            "aircraft or drones",
+            "the ground only",
+            "ships",
+            "underground"
+          ],
+          "answer": 0,
+          "hint": "Remote sensing.",
+          "explain": "Air."
+        },
+        {
+          "q": "A raster layer is made of…",
+          "options": [
+            "points only",
+            "lines only",
+            "text",
+            "grid cells (pixels)"
+          ],
+          "answer": 3,
+          "hint": "GIS data.",
+          "explain": "Pixels."
+        },
+        {
+          "q": "A vector layer represents features as…",
+          "options": [
+            "pixels only",
+            "sounds",
+            "colours only",
+            "points, lines and polygons"
+          ],
+          "answer": 3,
+          "hint": "GIS data.",
+          "explain": "Shapes."
+        },
+        {
+          "q": "GPS works using signals from…",
+          "options": [
+            "satellites",
+            "radio towers only",
+            "undersea cables",
+            "cars"
+          ],
+          "answer": 0,
+          "hint": "GPS.",
+          "explain": "Satellites."
+        },
+        {
+          "q": "Remote sensing helps monitor…",
+          "options": [
+            "handwriting",
+            "deforestation and floods",
+            "school grades",
+            "music"
+          ],
+          "answer": 1,
+          "hint": "Uses.",
+          "explain": "Land change."
+        },
+        {
+          "q": "Overlaying layers in GIS allows…",
+          "options": [
+            "combining different data for analysis",
+            "deleting maps",
+            "printing photos only",
+            "measuring rainfall directly"
+          ],
+          "answer": 0,
+          "hint": "GIS.",
+          "explain": "Overlay."
+        },
+        {
+          "q": "Latitude and longitude form a…",
+          "options": [
+            "contour pattern",
+            "scale bar",
+            "legend",
+            "coordinate system"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Coordinates."
+        },
+        {
+          "q": "A satellite image's resolution refers to…",
+          "options": [
+            "its colour only",
+            "the smallest detail it can show",
+            "its price",
+            "the satellite's age"
+          ],
+          "answer": 1,
+          "hint": "Remote sensing.",
+          "explain": "Detail."
+        },
+        {
+          "q": "The agency running Nigeria's satellites is…",
+          "options": [
+            "NASRDA",
+            "NEMA",
+            "NIMET",
+            "NNPC"
+          ],
+          "answer": 0,
+          "hint": "Nigeria.",
+          "explain": "Space agency."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "GIS can help plan…",
+          "options": [
+            "what students eat",
+            "where to build new schools",
+            "exam questions",
+            "music lessons"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Spatial planning."
+        },
+        {
+          "q": "A map layer showing roads as lines is…",
+          "options": [
+            "raster data",
+            "satellite noise",
+            "vector data",
+            "a contour interval"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lines are vectors."
+        },
+        {
+          "q": "Infrared satellite images are useful for…",
+          "options": [
+            "monitoring vegetation health",
+            "measuring sound",
+            "reading text",
+            "counting votes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Plants reflect infrared."
+        },
+        {
+          "q": "A disadvantage of remote sensing is…",
+          "options": [
+            "it never needs computers",
+            "cloud cover can block images",
+            "it is always free",
+            "it shows no detail"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Clouds hide the ground."
+        },
+        {
+          "q": "A smartphone map uses GPS to…",
+          "options": [
+            "show your location",
+            "measure rainfall",
+            "dig wells",
+            "predict exams"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Positioning."
+        },
+        {
+          "q": "Ground truthing means…",
+          "options": [
+            "flying a drone",
+            "drawing contours",
+            "printing maps",
+            "checking satellite data against field observations"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Field verification."
+        },
+        {
+          "q": "NIMET uses satellite data mainly for…",
+          "options": [
+            "mining",
+            "census taking",
+            "elections",
+            "weather forecasting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Meteorology."
+        },
+        {
+          "q": "A digital elevation model shows…",
+          "options": [
+            "land height",
+            "population",
+            "rainfall",
+            "soil colour"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Terrain heights."
         }
       ]
     },
@@ -2381,6 +7394,224 @@
           "answer": 3,
           "hint": "Shading.",
           "explain": "Choropleth."
+        },
+        {
+          "q": "Lines joining places of equal temperature on a map are…",
+          "options": [
+            "isohyets",
+            "isobars",
+            "isotherms",
+            "contours"
+          ],
+          "answer": 2,
+          "hint": "Isolines.",
+          "explain": "Temperature."
+        },
+        {
+          "q": "A map using dots to show distribution is a…",
+          "options": [
+            "choropleth map",
+            "flow map",
+            "isoline map",
+            "dot map"
+          ],
+          "answer": 3,
+          "hint": "Maps.",
+          "explain": "Dots."
+        },
+        {
+          "q": "A choropleth map uses…",
+          "options": [
+            "shading by area values",
+            "arrows",
+            "dots only",
+            "contour lines"
+          ],
+          "answer": 0,
+          "hint": "Maps.",
+          "explain": "Shading."
+        },
+        {
+          "q": "A flow map uses…",
+          "options": [
+            "dots",
+            "arrows or lines of varying width",
+            "shading",
+            "isolines"
+          ],
+          "answer": 1,
+          "hint": "Maps.",
+          "explain": "Flows."
+        },
+        {
+          "q": "Questionnaires collect…",
+          "options": [
+            "secondary data only",
+            "primary data",
+            "census data only",
+            "satellite data"
+          ],
+          "answer": 1,
+          "hint": "Data.",
+          "explain": "Field."
+        },
+        {
+          "q": "Data from books or the internet is…",
+          "options": [
+            "secondary data",
+            "primary data",
+            "raw data only",
+            "field data"
+          ],
+          "answer": 0,
+          "hint": "Data.",
+          "explain": "Existing."
+        },
+        {
+          "q": "A hypothesis in field work is…",
+          "options": [
+            "a statement to be tested",
+            "a final conclusion",
+            "a map",
+            "a graph"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Testable idea."
+        },
+        {
+          "q": "A pie chart is best for showing…",
+          "options": [
+            "change over time",
+            "proportions of a whole",
+            "location",
+            "height"
+          ],
+          "answer": 1,
+          "hint": "Diagrams.",
+          "explain": "Parts."
+        },
+        {
+          "q": "A line graph is best for showing…",
+          "options": [
+            "change over time",
+            "proportions",
+            "locations",
+            "categories only"
+          ],
+          "answer": 0,
+          "hint": "Diagrams.",
+          "explain": "Trends."
+        },
+        {
+          "q": "A climograph combines…",
+          "options": [
+            "population and area",
+            "height and slope",
+            "trade and transport",
+            "temperature and rainfall"
+          ],
+          "answer": 3,
+          "hint": "Diagrams.",
+          "explain": "Climate data."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lines joining places with equal hours of sunshine are…",
+          "options": [
+            "isobars",
+            "isohyets",
+            "isotherms",
+            "isohels"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Iso + helios (sun)."
+        },
+        {
+          "q": "Counting cars passing a point is a…",
+          "options": [
+            "traffic survey",
+            "questionnaire",
+            "census",
+            "remote-sensing study"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Field count."
+        },
+        {
+          "q": "A proportional circle map shows…",
+          "options": [
+            "heights",
+            "values by circle size",
+            "rainfall lines",
+            "boundaries only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bigger circle, bigger value."
+        },
+        {
+          "q": "A bar graph is suitable for…",
+          "options": [
+            "showing location",
+            "drawing contours",
+            "comparing quantities across categories",
+            "showing flows"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Categories."
+        },
+        {
+          "q": "A sample in field work is…",
+          "options": [
+            "the whole population",
+            "a part chosen to represent the whole",
+            "a map key",
+            "a conclusion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Representative subset."
+        },
+        {
+          "q": "Safety in field work requires…",
+          "options": [
+            "working alone at night",
+            "no planning",
+            "ignoring weather",
+            "supervision and suitable clothing"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plan for risk."
+        },
+        {
+          "q": "A dot map's main weakness is…",
+          "options": [
+            "dots can be hard to count accurately",
+            "it cannot show distribution",
+            "it shows only rivers",
+            "it uses colour only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Crowded dots."
+        },
+        {
+          "q": "The final stage of field work is…",
+          "options": [
+            "choosing a topic",
+            "visiting the site",
+            "presenting and analysing results",
+            "forming a hypothesis"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Report findings."
         }
       ]
     }
