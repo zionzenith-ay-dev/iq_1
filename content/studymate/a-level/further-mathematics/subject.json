@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -115,6 +114,224 @@
           "answer": 3,
           "hint": "Multiply the argument.",
           "explain": "cos 3θ + i sin 3θ."
+        },
+        {
+          "q": "(2 + 3i) + (1 − i) =",
+          "options": [
+            "1 + 4i",
+            "3 + 2i",
+            "3 + 4i",
+            "2 − 3i"
+          ],
+          "answer": 1,
+          "hint": "Addition.",
+          "explain": "Add real and imaginary parts."
+        },
+        {
+          "q": "(1 + i)(1 − i) =",
+          "options": [
+            "2",
+            "0",
+            "1 − i² only",
+            "2i"
+          ],
+          "answer": 0,
+          "hint": "Multiplication.",
+          "explain": "1 − i² = 2."
+        },
+        {
+          "q": "i² =",
+          "options": [
+            "1",
+            "i",
+            "−i",
+            "−1"
+          ],
+          "answer": 3,
+          "hint": "Powers of i.",
+          "explain": "Definition."
+        },
+        {
+          "q": "i⁴ =",
+          "options": [
+            "−1",
+            "i",
+            "−i",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "Powers of i.",
+          "explain": "(i²)²."
+        },
+        {
+          "q": "The complex conjugate of 4 − 5i is…",
+          "options": [
+            "−4 + 5i",
+            "4 + 5i",
+            "−4 − 5i",
+            "5 − 4i"
+          ],
+          "answer": 1,
+          "hint": "Conjugates.",
+          "explain": "Change the sign of i."
+        },
+        {
+          "q": "|5 + 12i| =",
+          "options": [
+            "17",
+            "7",
+            "169",
+            "13"
+          ],
+          "answer": 3,
+          "hint": "Modulus.",
+          "explain": "√(25 + 144)."
+        },
+        {
+          "q": "z × z* equals…",
+          "options": [
+            "2 Re(z)",
+            "0",
+            "2i Im(z)",
+            "|z|²"
+          ],
+          "answer": 3,
+          "hint": "Conjugates.",
+          "explain": "Real result."
+        },
+        {
+          "q": "The polar form of a complex number is…",
+          "options": [
+            "r + iθ",
+            "θ(cos r + i sin r)",
+            "r(cos θ + i sin θ)",
+            "r cos θ only"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "Modulus–argument."
+        },
+        {
+          "q": "arg(−1) =",
+          "options": [
+            "π",
+            "0",
+            "π/2",
+            "−π/2"
+          ],
+          "answer": 0,
+          "hint": "Argument.",
+          "explain": "Negative real axis."
+        },
+        {
+          "q": "(3 + 2i)/(1 + i) is simplified by multiplying by…",
+          "options": [
+            "(1 + i)/(1 + i)",
+            "(1 − i)/(1 − i)",
+            "i/i",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "Division.",
+          "explain": "Realise the denominator."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The roots of z² + 4 = 0 are…",
+          "options": [
+            "±2",
+            "±4i",
+            "±2i",
+            "2 ± i"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "z² = −4."
+        },
+        {
+          "q": "The roots of z² + 2z + 5 = 0 are…",
+          "options": [
+            "1 ± 2i",
+            "−1 ± 2i",
+            "−2 ± i",
+            "−1 ± 4i"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Quadratic formula."
+        },
+        {
+          "q": "Re(7 − 3i) =",
+          "options": [
+            "−3",
+            "3",
+            "7",
+            "−7"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Real part."
+        },
+        {
+          "q": "Im(7 − 3i) =",
+          "options": [
+            "7",
+            "3",
+            "−3i",
+            "−3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Imaginary part (a real number)."
+        },
+        {
+          "q": "When multiplying complex numbers in polar form, the arguments are…",
+          "options": [
+            "multiplied",
+            "subtracted",
+            "added",
+            "unchanged"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Polar multiplication."
+        },
+        {
+          "q": "When dividing complex numbers in polar form, the moduli are…",
+          "options": [
+            "added",
+            "multiplied",
+            "unchanged",
+            "divided"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Polar division."
+        },
+        {
+          "q": "(1 + i)² =",
+          "options": [
+            "2",
+            "0",
+            "2i",
+            "1 + i² only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1 + 2i + i²."
+        },
+        {
+          "q": "e^(iθ) =",
+          "options": [
+            "cos θ + i sin θ",
+            "cos θ − i sin θ",
+            "sin θ + i cos θ",
+            "1 + iθ"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Euler's formula."
         }
       ]
     },
@@ -215,6 +432,224 @@
           "answer": 0,
           "hint": "Singular.",
           "explain": "No inverse."
+        },
+        {
+          "q": "A 2 × 3 matrix has…",
+          "options": [
+            "3 rows and 2 columns",
+            "2 rows and 3 columns",
+            "6 rows",
+            "5 entries"
+          ],
+          "answer": 1,
+          "hint": "Order.",
+          "explain": "Rows × columns."
+        },
+        {
+          "q": "Matrix multiplication AB is possible when…",
+          "options": [
+            "columns of A equal rows of B",
+            "rows of A equal rows of B",
+            "both are square only",
+            "A and B are equal"
+          ],
+          "answer": 0,
+          "hint": "Multiplication.",
+          "explain": "Conformable."
+        },
+        {
+          "q": "Matrix multiplication is generally…",
+          "options": [
+            "always commutative",
+            "impossible",
+            "not commutative",
+            "only for vectors"
+          ],
+          "answer": 2,
+          "hint": "Properties.",
+          "explain": "AB ≠ BA."
+        },
+        {
+          "q": "The identity matrix I satisfies…",
+          "options": [
+            "AI = 0",
+            "AI = 2A",
+            "A + I = A",
+            "AI = IA = A"
+          ],
+          "answer": 3,
+          "hint": "Identity.",
+          "explain": "Leaves A unchanged."
+        },
+        {
+          "q": "For A = [a b; c d], A⁻¹ =",
+          "options": [
+            "(1/(ad + bc)) [a b; c d]",
+            "[d b; c a]",
+            "(1/(ad − bc)) [d −b; −c a]",
+            "(ad − bc)[a −b; −c d]"
+          ],
+          "answer": 2,
+          "hint": "Inverse.",
+          "explain": "2 × 2 formula."
+        },
+        {
+          "q": "det [2 5; 1 3] =",
+          "options": [
+            "11",
+            "−1",
+            "1",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Determinant.",
+          "explain": "6 − 5."
+        },
+        {
+          "q": "The determinant gives the area scale factor of…",
+          "options": [
+            "a vector only",
+            "a matrix sum",
+            "a reflection only",
+            "a transformation"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Area."
+        },
+        {
+          "q": "A stretch parallel to the x-axis, factor 3, has matrix…",
+          "options": [
+            "[1 0; 0 3]",
+            "[3 0; 0 1]",
+            "[3 0; 0 3]",
+            "[0 3; 1 0]"
+          ],
+          "answer": 1,
+          "hint": "Transformations.",
+          "explain": "Scales x."
+        },
+        {
+          "q": "(A⁻¹)⁻¹ =",
+          "options": [
+            "A⁻¹",
+            "I",
+            "A",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "Inverse.",
+          "explain": "Undo twice."
+        },
+        {
+          "q": "The transpose of a matrix swaps…",
+          "options": [
+            "signs",
+            "diagonals only",
+            "nothing",
+            "rows and columns"
+          ],
+          "answer": 3,
+          "hint": "Transpose.",
+          "explain": "Aᵀ."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "det [4 2; 6 3] =",
+          "options": [
+            "24",
+            "12",
+            "−6",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "12 − 12."
+        },
+        {
+          "q": "[1 2; 3 4] + [0 1; 1 0] =",
+          "options": [
+            "[1 2; 3 4]",
+            "[0 2; 3 0]",
+            "[1 1; 2 4]",
+            "[1 3; 4 4]"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Add entries."
+        },
+        {
+          "q": "2[3 −1; 0 4] =",
+          "options": [
+            "[5 1; 2 6]",
+            "[3 −1; 0 4]",
+            "[6 −1; 0 4]",
+            "[6 −2; 0 8]"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Scalar multiplication."
+        },
+        {
+          "q": "The zero matrix added to A gives…",
+          "options": [
+            "0",
+            "A",
+            "I",
+            "2A"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Additive identity."
+        },
+        {
+          "q": "(AB)ᵀ =",
+          "options": [
+            "AᵀBᵀ",
+            "AB",
+            "BᵀAᵀ",
+            "(BA)⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reverse order."
+        },
+        {
+          "q": "A matrix with det = 1 preserves…",
+          "options": [
+            "shape always",
+            "area",
+            "angles always",
+            "orientation reversed"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Area scale factor 1."
+        },
+        {
+          "q": "The product of a 3 × 2 and a 2 × 4 matrix has order…",
+          "options": [
+            "2 × 2",
+            "4 × 3",
+            "3 × 2",
+            "3 × 4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Outer dimensions."
+        },
+        {
+          "q": "[1 0; 0 1] is the…",
+          "options": [
+            "zero matrix",
+            "reflection in y = x",
+            "rotation of 90°",
+            "identity matrix"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "I₂."
         }
       ]
     },
@@ -315,6 +750,224 @@
           "answer": 0,
           "hint": "(1/4)∫₀⁴ 2x dx.",
           "explain": "(1/4)(16) = 4."
+        },
+        {
+          "q": "d/dx (arctan x) =",
+          "options": [
+            "1/√(1 − x²)",
+            "1/(1 + x²)",
+            "−1/(1 + x²)",
+            "sec²x"
+          ],
+          "answer": 1,
+          "hint": "Inverse trig.",
+          "explain": "Standard result."
+        },
+        {
+          "q": "d/dx (arcsin x) =",
+          "options": [
+            "1/(1 + x²)",
+            "−1/√(1 − x²)",
+            "cos x",
+            "1/√(1 − x²)"
+          ],
+          "answer": 3,
+          "hint": "Inverse trig.",
+          "explain": "Standard result."
+        },
+        {
+          "q": "The Maclaurin series for eˣ begins…",
+          "options": [
+            "x − x³/3! + …",
+            "1 − x²/2! + …",
+            "x + x²/2 + …",
+            "1 + x + x²/2! + …"
+          ],
+          "answer": 3,
+          "hint": "Series.",
+          "explain": "All terms positive."
+        },
+        {
+          "q": "sinh x =",
+          "options": [
+            "(eˣ + e⁻ˣ)/2",
+            "eˣ − e⁻ˣ",
+            "(eˣ − e⁻ˣ)/2",
+            "(e⁻ˣ − eˣ)/2"
+          ],
+          "answer": 2,
+          "hint": "Hyperbolic.",
+          "explain": "Definition."
+        },
+        {
+          "q": "cosh x =",
+          "options": [
+            "(eˣ − e⁻ˣ)/2",
+            "eˣ + e⁻ˣ",
+            "2eˣ",
+            "(eˣ + e⁻ˣ)/2"
+          ],
+          "answer": 3,
+          "hint": "Hyperbolic.",
+          "explain": "Definition."
+        },
+        {
+          "q": "The mean value of f on [a, b] is…",
+          "options": [
+            "(1/(b − a)) ∫ₐᵇ f(x) dx",
+            "∫ₐᵇ f(x) dx",
+            "(f(a) + f(b))/2 always",
+            "(b − a) ∫ f"
+          ],
+          "answer": 0,
+          "hint": "Mean value.",
+          "explain": "Average height."
+        },
+        {
+          "q": "Volume of revolution about the x-axis is…",
+          "options": [
+            "∫ y dx",
+            "π ∫ y² dx",
+            "2π ∫ y dx",
+            "π ∫ y dx"
+          ],
+          "answer": 1,
+          "hint": "Volumes.",
+          "explain": "Discs."
+        },
+        {
+          "q": "x = r cos θ and y = …",
+          "options": [
+            "r tan θ",
+            "r sin θ",
+            "θ sin r",
+            "r/θ"
+          ],
+          "answer": 1,
+          "hint": "Polar.",
+          "explain": "Conversion."
+        },
+        {
+          "q": "∫ 1/√(1 − x²) dx =",
+          "options": [
+            "arctan x + c",
+            "arcsin x + c",
+            "ln x + c",
+            "arccos x only"
+          ],
+          "answer": 1,
+          "hint": "Integration.",
+          "explain": "Standard."
+        },
+        {
+          "q": "A reduction formula expresses Iₙ in terms of…",
+          "options": [
+            "Iₙ₊₁ only",
+            "n only",
+            "x only",
+            "Iₙ₋₁ or Iₙ₋₂"
+          ],
+          "answer": 3,
+          "hint": "Integration.",
+          "explain": "Recursive."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "d/dx (sinh x) =",
+          "options": [
+            "sinh x",
+            "−cosh x",
+            "cosh x",
+            "tanh x"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Derivative."
+        },
+        {
+          "q": "The Maclaurin series for sin x begins…",
+          "options": [
+            "1 − x²/2! + …",
+            "1 + x + x²/2! + …",
+            "x − x³/3! + x⁵/5! − …",
+            "x + x³/3 + …"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Odd powers."
+        },
+        {
+          "q": "tanh x =",
+          "options": [
+            "cosh x / sinh x",
+            "1/cosh x",
+            "sinh x / cosh x",
+            "sinh x × cosh x"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Definition."
+        },
+        {
+          "q": "r² = x² + …",
+          "options": [
+            "y²",
+            "2xy",
+            "θ²",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Polar conversion."
+        },
+        {
+          "q": "∫ 1/(4 + x²) dx =",
+          "options": [
+            "arctan(x/2) + c",
+            "(1/2) arctan(x/2) + c",
+            "2 arctan(2x) + c",
+            "(1/4) arctan x + c"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "(1/a) arctan(x/a)."
+        },
+        {
+          "q": "d/dx (arccos x) =",
+          "options": [
+            "1/√(1 − x²)",
+            "1/(1 + x²)",
+            "−1/√(1 − x²)",
+            "−sin x"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Standard."
+        },
+        {
+          "q": "The mean value of x² on [0, 3] is…",
+          "options": [
+            "9",
+            "1",
+            "4.5",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "(1/3) × 9."
+        },
+        {
+          "q": "The arc length formula is…",
+          "options": [
+            "∫ y² dx",
+            "∫ (dy/dx) dx",
+            "π ∫ y dx",
+            "∫ √(1 + (dy/dx)²) dx"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Curve length."
         }
       ]
     },
@@ -415,6 +1068,224 @@
           "answer": 2,
           "hint": "ω² = 16.",
           "explain": "ω = 4."
+        },
+        {
+          "q": "A first-order linear DE has the form…",
+          "options": [
+            "d²y/dx² + y = 0",
+            "y = mx + c",
+            "dy/dx + P(x)y = Q(x)",
+            "dy/dx = y²"
+          ],
+          "answer": 2,
+          "hint": "Forms.",
+          "explain": "Linear."
+        },
+        {
+          "q": "The integrating factor for dy/dx + P(x)y = Q(x) is…",
+          "options": [
+            "e^(∫P dx)",
+            "e^(∫Q dx)",
+            "∫P dx",
+            "P(x)"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "IF."
+        },
+        {
+          "q": "Separating variables means writing…",
+          "options": [
+            "g(y) dy = f(x) dx",
+            "y = f(x)",
+            "dy/dx = 0",
+            "y² = x²"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Separate."
+        },
+        {
+          "q": "dy/dx = 3y has general solution…",
+          "options": [
+            "y = Ae^(3x)",
+            "y = 3x + c",
+            "y = e^x + 3",
+            "y = 3e^x"
+          ],
+          "answer": 0,
+          "hint": "Exponential.",
+          "explain": "Growth."
+        },
+        {
+          "q": "The auxiliary equation for y″ + 3y′ + 2y = 0 is…",
+          "options": [
+            "m² + 2m + 3 = 0",
+            "m² + 3m + 2 = 0",
+            "m + 3 = 0",
+            "3m² + 2 = 0"
+          ],
+          "answer": 1,
+          "hint": "Second order.",
+          "explain": "Characteristic."
+        },
+        {
+          "q": "Distinct real roots m₁, m₂ give…",
+          "options": [
+            "y = (A + Bx)e^(mx)",
+            "y = A cos x",
+            "y = Ae^(m₁x) + Be^(m₂x)",
+            "y = Ax + B"
+          ],
+          "answer": 2,
+          "hint": "Second order.",
+          "explain": "Two exponentials."
+        },
+        {
+          "q": "Roots ±ki give…",
+          "options": [
+            "y = Ae^(kx)",
+            "y = (A + Bx)e^(kx)",
+            "y = A cos kx + B sin kx",
+            "y = kx"
+          ],
+          "answer": 2,
+          "hint": "Second order.",
+          "explain": "Oscillation."
+        },
+        {
+          "q": "A particular integral is found to match…",
+          "options": [
+            "zero",
+            "the right-hand side f(x)",
+            "the auxiliary equation",
+            "the boundary only"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "PI."
+        },
+        {
+          "q": "Boundary or initial conditions are used to find…",
+          "options": [
+            "the arbitrary constants",
+            "the auxiliary equation",
+            "the order",
+            "the integrating factor"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Particular solution."
+        },
+        {
+          "q": "Newton's law of cooling gives dT/dt =",
+          "options": [
+            "−k(T − T₀)",
+            "kT²",
+            "T + T₀",
+            "−kt"
+          ],
+          "answer": 0,
+          "hint": "Modelling.",
+          "explain": "Proportional to difference."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The integrating factor for dy/dx + y/x = x is…",
+          "options": [
+            "e^x",
+            "1/x",
+            "ln x",
+            "x"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "e^(ln x)."
+        },
+        {
+          "q": "y″ − 4y = 0 has general solution…",
+          "options": [
+            "y = A cos 2x + B sin 2x",
+            "y = (A + Bx)e^(2x)",
+            "y = Ae^(2x) + Be^(−2x)",
+            "y = 4x"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "m = ±2."
+        },
+        {
+          "q": "The order of a differential equation is…",
+          "options": [
+            "the number of terms",
+            "the highest derivative present",
+            "the degree of x",
+            "the number of constants always 1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Highest derivative."
+        },
+        {
+          "q": "dy/dx = x has general solution…",
+          "options": [
+            "y = x + c",
+            "y = x²/2 + c",
+            "y = 2x",
+            "y = e^x"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Integrate."
+        },
+        {
+          "q": "A first-order DE's general solution has…",
+          "options": [
+            "two constants",
+            "none",
+            "three constants",
+            "one arbitrary constant"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "One constant."
+        },
+        {
+          "q": "For y″ + y = 3, a particular integral is…",
+          "options": [
+            "y = 3x",
+            "y = 3",
+            "y = 3e^x",
+            "y = 0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Constant trial."
+        },
+        {
+          "q": "Population growth with a limit is modelled by the…",
+          "options": [
+            "linear equation",
+            "SHM equation",
+            "heat equation",
+            "logistic equation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Carrying capacity."
+        },
+        {
+          "q": "Auxiliary roots −2 ± 3i give…",
+          "options": [
+            "y = e^(−2x)(A cos 3x + B sin 3x)",
+            "y = Ae^(3x) + Be^(−2x)",
+            "y = (A + Bx)e^(−2x)",
+            "y = A cos 2x"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Damped oscillation."
         }
       ]
     },
@@ -515,6 +1386,224 @@
           "answer": 0,
           "hint": "Goodness of fit.",
           "explain": "O against E."
+        },
+        {
+          "q": "For X ~ Po(λ), E(X) =",
+          "options": [
+            "λ",
+            "λ²",
+            "√λ",
+            "1/λ"
+          ],
+          "answer": 0,
+          "hint": "Poisson.",
+          "explain": "Mean."
+        },
+        {
+          "q": "The geometric distribution models…",
+          "options": [
+            "trials until the first success",
+            "successes in n trials",
+            "time between events only",
+            "continuous data"
+          ],
+          "answer": 0,
+          "hint": "Distributions.",
+          "explain": "First success."
+        },
+        {
+          "q": "For a geometric distribution with p, E(X) =",
+          "options": [
+            "p",
+            "1/p",
+            "1 − p",
+            "p²"
+          ],
+          "answer": 1,
+          "hint": "Geometric.",
+          "explain": "Mean."
+        },
+        {
+          "q": "Momentum =",
+          "options": [
+            "mass × acceleration",
+            "force × time only",
+            "½mv²",
+            "mass × velocity"
+          ],
+          "answer": 3,
+          "hint": "Mechanics.",
+          "explain": "p = mv."
+        },
+        {
+          "q": "Impulse =",
+          "options": [
+            "force × time",
+            "mass × acceleration",
+            "½mv²",
+            "distance × time"
+          ],
+          "answer": 0,
+          "hint": "Mechanics.",
+          "explain": "Ft."
+        },
+        {
+          "q": "Centripetal acceleration =",
+          "options": [
+            "vr",
+            "v²/r",
+            "v/r",
+            "r²/v"
+          ],
+          "answer": 1,
+          "hint": "Circular motion.",
+          "explain": "Towards centre."
+        },
+        {
+          "q": "For circular motion, v =",
+          "options": [
+            "r/ω",
+            "ω/r",
+            "r²ω",
+            "rω"
+          ],
+          "answer": 3,
+          "hint": "Circular motion.",
+          "explain": "Linear speed."
+        },
+        {
+          "q": "The coefficient of restitution e =",
+          "options": [
+            "speed of separation ÷ speed of approach",
+            "approach ÷ separation",
+            "mass × speed",
+            "1 always"
+          ],
+          "answer": 0,
+          "hint": "Collisions.",
+          "explain": "Newton's law."
+        },
+        {
+          "q": "A Type I error is…",
+          "options": [
+            "accepting H₀ when false",
+            "rejecting H₀ when it is true",
+            "a calculation slip",
+            "no error"
+          ],
+          "answer": 1,
+          "hint": "Hypothesis tests.",
+          "explain": "False positive."
+        },
+        {
+          "q": "For a continuous random variable, total probability equals…",
+          "options": [
+            "the height of the pdf",
+            "0",
+            "the mean",
+            "the area under the pdf = 1"
+          ],
+          "answer": 3,
+          "hint": "Continuous.",
+          "explain": "Area."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For X ~ Po(5), P(X = 0) =",
+          "options": [
+            "5e⁻⁵",
+            "0",
+            "1 − e⁻⁵",
+            "e⁻⁵"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "λ⁰e^(−λ)/0!."
+        },
+        {
+          "q": "A 2 kg ball moving at 3 m s⁻¹ has momentum…",
+          "options": [
+            "1.5 N s",
+            "9 N s",
+            "6 N s",
+            "5 N s"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 × 3."
+        },
+        {
+          "q": "A Type II error is…",
+          "options": [
+            "rejecting H₀ when true",
+            "a sampling bias",
+            "choosing α",
+            "accepting H₀ when it is false"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "False negative."
+        },
+        {
+          "q": "Angular speed of 2 rad s⁻¹ at radius 3 m gives speed…",
+          "options": [
+            "6 m s⁻¹",
+            "1.5 m s⁻¹",
+            "5 m s⁻¹",
+            "12 m s⁻¹"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "v = rω."
+        },
+        {
+          "q": "For a geometric distribution with p = 0.2, E(X) =",
+          "options": [
+            "0.2",
+            "4",
+            "5",
+            "0.8"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1/0.2."
+        },
+        {
+          "q": "For a continuous random variable, P(X = a) =",
+          "options": [
+            "1",
+            "f(a)",
+            "the mean",
+            "0"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Single points."
+        },
+        {
+          "q": "The centripetal force on mass m is…",
+          "options": [
+            "mv/r",
+            "mv²/r",
+            "mr/v²",
+            "m²v/r"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "F = ma."
+        },
+        {
+          "q": "E(aX + b) =",
+          "options": [
+            "a²E(X) + b",
+            "aE(X) + b",
+            "aE(X)",
+            "E(X) + b only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Linear rule."
         }
       ]
     },
@@ -613,6 +1702,224 @@
           "answer": 2,
           "hint": "Dominoes.",
           "explain": "All positive integers."
+        },
+        {
+          "q": "The base case usually checks n =",
+          "options": [
+            "1",
+            "0 always",
+            "k",
+            "∞"
+          ],
+          "answer": 0,
+          "hint": "Steps.",
+          "explain": "First value."
+        },
+        {
+          "q": "The inductive hypothesis assumes the statement is true for…",
+          "options": [
+            "n = 1 only",
+            "n = k",
+            "all n",
+            "n = k + 2"
+          ],
+          "answer": 1,
+          "hint": "Steps.",
+          "explain": "Assume."
+        },
+        {
+          "q": "The conclusion of an induction proof states the result is true for…",
+          "options": [
+            "all positive integers n",
+            "n = 1 only",
+            "n = k only",
+            "no values"
+          ],
+          "answer": 0,
+          "hint": "Steps.",
+          "explain": "Conclusion."
+        },
+        {
+          "q": "To prove 3ⁿ − 1 is divisible by 2, write f(k + 1) in terms of…",
+          "options": [
+            "f(1) only",
+            "k²",
+            "f(k)",
+            "2ⁿ"
+          ],
+          "answer": 2,
+          "hint": "Divisibility.",
+          "explain": "Link terms."
+        },
+        {
+          "q": "Σ r from 1 to n for n = 4 equals…",
+          "options": [
+            "10",
+            "16",
+            "8",
+            "20"
+          ],
+          "answer": 0,
+          "hint": "Check.",
+          "explain": "1 + 2 + 3 + 4."
+        },
+        {
+          "q": "Σ r³ from 1 to n equals…",
+          "options": [
+            "n(n + 1)/2",
+            "n(n + 1)(2n + 1)/6",
+            "n²(n + 1)²/4",
+            "n³"
+          ],
+          "answer": 2,
+          "hint": "Standard results.",
+          "explain": "Square of Σ r."
+        },
+        {
+          "q": "Induction can prove matrix results such as…",
+          "options": [
+            "AB = BA always",
+            "det A = 0",
+            "[1 1; 0 1]ⁿ = [1 n; 0 1]",
+            "A + B = I"
+          ],
+          "answer": 2,
+          "hint": "Matrices.",
+          "explain": "Powers."
+        },
+        {
+          "q": "In the inductive step you assume P(k) and show…",
+          "options": [
+            "P(k − 1)",
+            "P(1)",
+            "P(k + 1)",
+            "P(2k)"
+          ],
+          "answer": 2,
+          "hint": "Steps.",
+          "explain": "Next case."
+        },
+        {
+          "q": "For a sequence uₙ₊₁ = 2uₙ + 1 with u₁ = 1, u₃ =",
+          "options": [
+            "5",
+            "3",
+            "7",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "Sequences.",
+          "explain": "1, 3, 7."
+        },
+        {
+          "q": "Induction works like…",
+          "options": [
+            "a single calculation",
+            "a chain of dominoes",
+            "a counter-example",
+            "a graph"
+          ],
+          "answer": 1,
+          "hint": "Idea.",
+          "explain": "Each implies the next."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Σ r from 1 to 10 equals…",
+          "options": [
+            "100",
+            "55",
+            "45",
+            "50"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "10 × 11 ÷ 2."
+        },
+        {
+          "q": "Σ r² from 1 to 3 equals…",
+          "options": [
+            "9",
+            "6",
+            "36",
+            "14"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "1 + 4 + 9."
+        },
+        {
+          "q": "A single counter-example can…",
+          "options": [
+            "prove a statement",
+            "replace induction",
+            "disprove a general statement",
+            "prove the base case"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Disproof."
+        },
+        {
+          "q": "Proving f(n) = 6ⁿ − 1 is divisible by 5 works because f(k + 1) =",
+          "options": [
+            "f(k) + 6",
+            "5f(k)",
+            "6f(k) + 5",
+            "f(k) − 1"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "6^(k+1) − 1 = 6(6ᵏ − 1) + 5."
+        },
+        {
+          "q": "Σ (2r − 1) from 1 to n equals…",
+          "options": [
+            "2n",
+            "n(n + 1)",
+            "n²/2",
+            "n²"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sum of odd numbers."
+        },
+        {
+          "q": "Without the base case, an induction proof is…",
+          "options": [
+            "still valid",
+            "stronger",
+            "incomplete",
+            "a direct proof"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Needs a start."
+        },
+        {
+          "q": "For uₙ₊₁ = uₙ + 3 with u₁ = 2, uₙ =",
+          "options": [
+            "2n + 1",
+            "3n + 2",
+            "3n − 1",
+            "n + 3"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Arithmetic sequence."
+        },
+        {
+          "q": "Strong induction assumes the result for…",
+          "options": [
+            "all values up to k",
+            "only n = k",
+            "only n = 1",
+            "no values"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Stronger hypothesis."
         }
       ]
     },
@@ -711,6 +2018,224 @@
           "answer": 0,
           "hint": "Inverse.",
           "explain": "x/3."
+        },
+        {
+          "q": "For ax² + bx + c = 0, αβ =",
+          "options": [
+            "c/a",
+            "−b/a",
+            "b/a",
+            "−c/a"
+          ],
+          "answer": 0,
+          "hint": "Quadratics.",
+          "explain": "Product."
+        },
+        {
+          "q": "For ax³ + bx² + cx + d = 0, α + β + γ =",
+          "options": [
+            "−b/a",
+            "b/a",
+            "c/a",
+            "−d/a"
+          ],
+          "answer": 0,
+          "hint": "Cubics.",
+          "explain": "Sum."
+        },
+        {
+          "q": "For ax³ + bx² + cx + d = 0, αβ + βγ + γα =",
+          "options": [
+            "c/a",
+            "−c/a",
+            "b/a",
+            "d/a"
+          ],
+          "answer": 0,
+          "hint": "Cubics.",
+          "explain": "Pair sums."
+        },
+        {
+          "q": "α² + β² =",
+          "options": [
+            "(α + β)² + 2αβ",
+            "αβ²",
+            "(α − β)²",
+            "(α + β)² − 2αβ"
+          ],
+          "answer": 3,
+          "hint": "Identities.",
+          "explain": "Rearrange."
+        },
+        {
+          "q": "For x² − 5x + 6 = 0, α + β =",
+          "options": [
+            "−5",
+            "6",
+            "5",
+            "−6"
+          ],
+          "answer": 2,
+          "hint": "Quadratics.",
+          "explain": "−b/a."
+        },
+        {
+          "q": "For x² − 5x + 6 = 0, αβ =",
+          "options": [
+            "6",
+            "−6",
+            "5",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "Quadratics.",
+          "explain": "c/a."
+        },
+        {
+          "q": "For a quartic, the sum of roots is…",
+          "options": [
+            "b/a",
+            "−b/a",
+            "c/a",
+            "e/a"
+          ],
+          "answer": 1,
+          "hint": "Quartics.",
+          "explain": "Pattern continues."
+        },
+        {
+          "q": "Complex roots of real polynomials occur in…",
+          "options": [
+            "conjugate pairs",
+            "triples",
+            "single roots only",
+            "real pairs only"
+          ],
+          "answer": 0,
+          "hint": "Roots.",
+          "explain": "Conjugates."
+        },
+        {
+          "q": "To find an equation with roots α + 2, substitute…",
+          "options": [
+            "x + 2 for x",
+            "2x for x",
+            "x/2 for x",
+            "x − 2 for x"
+          ],
+          "answer": 3,
+          "hint": "Transformations.",
+          "explain": "Shift."
+        },
+        {
+          "q": "A cubic with real coefficients always has at least…",
+          "options": [
+            "one real root",
+            "three real roots",
+            "no real roots",
+            "two complex roots only"
+          ],
+          "answer": 0,
+          "hint": "Cubics.",
+          "explain": "Odd degree."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For x² + 3x − 10 = 0, α² + β² =",
+          "options": [
+            "9",
+            "−11",
+            "19",
+            "29"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "9 − 2(−10)."
+        },
+        {
+          "q": "For x³ − 6x² + 11x − 6 = 0, α + β + γ =",
+          "options": [
+            "−6",
+            "6",
+            "11",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "−(−6)/1."
+        },
+        {
+          "q": "For x³ − 6x² + 11x − 6 = 0, αβγ =",
+          "options": [
+            "−6",
+            "6",
+            "11",
+            "1"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "−d/a = 6."
+        },
+        {
+          "q": "For roots 2α and 2β of x² + px + q = 0, substitute…",
+          "options": [
+            "2x for x",
+            "x/2 for x",
+            "x − 2 for x",
+            "x + 2 for x"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Scale roots."
+        },
+        {
+          "q": "(α − β)² =",
+          "options": [
+            "(α + β)² − 2αβ",
+            "α² − β²",
+            "4αβ",
+            "(α + β)² − 4αβ"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Identity."
+        },
+        {
+          "q": "A quadratic with roots 3 and −4 is…",
+          "options": [
+            "x² − x − 12 = 0",
+            "x² + 7x + 12 = 0",
+            "x² − 12 = 0",
+            "x² + x − 12 = 0"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sum −1, product −12."
+        },
+        {
+          "q": "For x² − 4x + 1 = 0, 1/α + 1/β =",
+          "options": [
+            "4",
+            "1/4",
+            "−4",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "(α + β)/αβ = 4/1."
+        },
+        {
+          "q": "A quartic with real coefficients and roots 1 + i and 2 − i also has roots…",
+          "options": [
+            "−1 − i and −2 + i",
+            "1 + i twice",
+            "no others",
+            "1 − i and 2 + i"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Conjugate pairs."
         }
       ]
     },
@@ -809,6 +2334,224 @@
           "answer": 0,
           "hint": "arg i.",
           "explain": "90° anticlockwise."
+        },
+        {
+          "q": "On an Argand diagram, the horizontal axis is the…",
+          "options": [
+            "imaginary axis",
+            "real axis",
+            "modulus axis",
+            "argument axis"
+          ],
+          "answer": 1,
+          "hint": "Diagram.",
+          "explain": "Re."
+        },
+        {
+          "q": "The point 3 − 2i is plotted at…",
+          "options": [
+            "(−2, 3)",
+            "(3, −2)",
+            "(3, 2)",
+            "(−3, 2)"
+          ],
+          "answer": 1,
+          "hint": "Plotting.",
+          "explain": "Coordinates."
+        },
+        {
+          "q": "|z − a| = r represents a…",
+          "options": [
+            "straight line",
+            "half-line",
+            "circle centre a radius r",
+            "parabola"
+          ],
+          "answer": 2,
+          "hint": "Loci.",
+          "explain": "Circle."
+        },
+        {
+          "q": "arg(z − a) = θ represents a…",
+          "options": [
+            "full circle",
+            "straight line through the origin always",
+            "half-line from a",
+            "point"
+          ],
+          "answer": 2,
+          "hint": "Loci.",
+          "explain": "Ray."
+        },
+        {
+          "q": "|z − a| = |z − b| represents the…",
+          "options": [
+            "circle through a",
+            "line through a and b",
+            "ellipse",
+            "perpendicular bisector of a and b"
+          ],
+          "answer": 3,
+          "hint": "Loci.",
+          "explain": "Equidistant."
+        },
+        {
+          "q": "The modulus is the…",
+          "options": [
+            "distance from the origin",
+            "angle from the axis",
+            "real part",
+            "imaginary part"
+          ],
+          "answer": 0,
+          "hint": "Diagram.",
+          "explain": "Length."
+        },
+        {
+          "q": "The argument is the…",
+          "options": [
+            "distance",
+            "real part",
+            "angle from the positive real axis",
+            "conjugate"
+          ],
+          "answer": 2,
+          "hint": "Diagram.",
+          "explain": "Angle."
+        },
+        {
+          "q": "|z| < 2 represents…",
+          "options": [
+            "the outside of the circle",
+            "the inside of a circle of radius 2",
+            "a line",
+            "the circle only"
+          ],
+          "answer": 1,
+          "hint": "Regions.",
+          "explain": "Interior."
+        },
+        {
+          "q": "The conjugate z* is the reflection of z in the…",
+          "options": [
+            "real axis",
+            "imaginary axis",
+            "line y = x",
+            "origin"
+          ],
+          "answer": 0,
+          "hint": "Diagram.",
+          "explain": "Reflection."
+        },
+        {
+          "q": "Adding complex numbers corresponds to…",
+          "options": [
+            "rotation",
+            "vector addition",
+            "reflection",
+            "enlargement"
+          ],
+          "answer": 1,
+          "hint": "Geometry.",
+          "explain": "Vectors."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "|z − 3i| = 2 is a circle with centre…",
+          "options": [
+            "3i",
+            "−3i",
+            "3",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Centre (0, 3)."
+        },
+        {
+          "q": "arg z = π/4 is a half-line making 45° with…",
+          "options": [
+            "the imaginary axis",
+            "the negative real axis",
+            "the line y = −x",
+            "the positive real axis"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "First quadrant."
+        },
+        {
+          "q": "|1 + i| =",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "√2"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "√(1 + 1)."
+        },
+        {
+          "q": "Multiplying z by 2 on an Argand diagram…",
+          "options": [
+            "rotates it by 2 rad",
+            "reflects it",
+            "moves it 2 right",
+            "enlarges it by factor 2 from the origin"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Scaling."
+        },
+        {
+          "q": "−z is the image of z after…",
+          "options": [
+            "a rotation of 180° about the origin",
+            "a reflection in the real axis",
+            "a translation",
+            "an enlargement factor 2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Half-turn."
+        },
+        {
+          "q": "|z + 2| = 5 is a circle with centre…",
+          "options": [
+            "−2",
+            "2",
+            "5",
+            "−5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "z − (−2)."
+        },
+        {
+          "q": "The region |z| > 3 is…",
+          "options": [
+            "outside a circle of radius 3",
+            "inside the circle",
+            "a half-plane",
+            "a line"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Exterior."
+        },
+        {
+          "q": "arg(2 + 2i) =",
+          "options": [
+            "π/2",
+            "π/3",
+            "0",
+            "π/4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Equal parts."
         }
       ]
     },
@@ -907,6 +2650,224 @@
           "answer": 2,
           "hint": "Modulus 1.",
           "explain": "Unit circle."
+        },
+        {
+          "q": "De Moivre's theorem states (cos θ + i sin θ)ⁿ =",
+          "options": [
+            "cos θⁿ + i sin θⁿ",
+            "n cos θ + i n sin θ",
+            "cos nθ + i sin nθ",
+            "cos nθ − i sin nθ"
+          ],
+          "answer": 2,
+          "hint": "Theorem.",
+          "explain": "Powers."
+        },
+        {
+          "q": "The cube roots of unity are 1, ω and…",
+          "options": [
+            "−ω",
+            "1/ω² only",
+            "ω²",
+            "i"
+          ],
+          "answer": 2,
+          "hint": "Roots of unity.",
+          "explain": "ω³ = 1."
+        },
+        {
+          "q": "ω³ =",
+          "options": [
+            "1",
+            "0",
+            "ω",
+            "−1"
+          ],
+          "answer": 0,
+          "hint": "Roots of unity.",
+          "explain": "ω is a cube root of 1."
+        },
+        {
+          "q": "The nth roots of unity are…",
+          "options": [
+            "e^(πik)",
+            "n e^(ik)",
+            "e^(2πik/n) for k = 0, …, n − 1",
+            "k/n"
+          ],
+          "answer": 2,
+          "hint": "Roots of unity.",
+          "explain": "Formula."
+        },
+        {
+          "q": "The nth roots of unity form a regular…",
+          "options": [
+            "circle only",
+            "triangle always",
+            "n-sided polygon",
+            "line"
+          ],
+          "answer": 2,
+          "hint": "Geometry.",
+          "explain": "Polygon."
+        },
+        {
+          "q": "z = e^(iθ) gives z + 1/z =",
+          "options": [
+            "2i sin θ",
+            "cos θ",
+            "2 cos θ",
+            "2 sin θ"
+          ],
+          "answer": 2,
+          "hint": "Identities.",
+          "explain": "Useful result."
+        },
+        {
+          "q": "z = e^(iθ) gives z − 1/z =",
+          "options": [
+            "2 cos θ",
+            "i sin θ",
+            "2 sin θ",
+            "2i sin θ"
+          ],
+          "answer": 3,
+          "hint": "Identities.",
+          "explain": "Useful result."
+        },
+        {
+          "q": "De Moivre's theorem can express cos 3θ in terms of…",
+          "options": [
+            "powers of cos θ",
+            "sin 3θ only",
+            "tan θ only",
+            "e only"
+          ],
+          "answer": 0,
+          "hint": "Applications.",
+          "explain": "Multiple angles."
+        },
+        {
+          "q": "The 4th roots of unity are…",
+          "options": [
+            "1, i, −1, −i",
+            "1, 2, 3, 4",
+            "±1 only",
+            "±i only"
+          ],
+          "answer": 0,
+          "hint": "Roots of unity.",
+          "explain": "Square."
+        },
+        {
+          "q": "z^n = 1 has how many complex roots?",
+          "options": [
+            "1",
+            "n",
+            "2",
+            "n − 1"
+          ],
+          "answer": 1,
+          "hint": "Roots.",
+          "explain": "Fundamental theorem."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "cos 2θ in terms of cos θ is…",
+          "options": [
+            "1 − 2cos²θ",
+            "2cos²θ − 1",
+            "cos²θ",
+            "2cos θ"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Double angle."
+        },
+        {
+          "q": "(cos θ + i sin θ)⁻¹ =",
+          "options": [
+            "cos θ + i sin θ",
+            "cos θ − i sin θ",
+            "−cos θ − i sin θ",
+            "sin θ + i cos θ"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Negative power."
+        },
+        {
+          "q": "The square roots of i are…",
+          "options": [
+            "±i",
+            "±1",
+            "±(1 + i)/√2",
+            "±(1 − i)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "e^(iπ/4)."
+        },
+        {
+          "q": "Each cube root of unity has modulus…",
+          "options": [
+            "3",
+            "1/3",
+            "1",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Unit circle."
+        },
+        {
+          "q": "ω = e^(2πi/3) has argument…",
+          "options": [
+            "π/3",
+            "2π/3",
+            "π",
+            "3π/2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "120°."
+        },
+        {
+          "q": "(2(cos π/6 + i sin π/6))³ =",
+          "options": [
+            "8i",
+            "8",
+            "2i",
+            "6i"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "8(cos π/2 + i sin π/2)."
+        },
+        {
+          "q": "The roots of z³ = 8 have modulus…",
+          "options": [
+            "8",
+            "3",
+            "2",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cube root of 8."
+        },
+        {
+          "q": "ω² written in terms of ω̄ (the conjugate of ω) is…",
+          "options": [
+            "ω̄",
+            "−ω",
+            "1",
+            "ω"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "ω² = 1/ω = ω̄ on the unit circle."
         }
       ]
     },
@@ -1005,6 +2966,224 @@
           "answer": 2,
           "hint": "Unchanged.",
           "explain": "Invariant."
+        },
+        {
+          "q": "Rotation by θ anticlockwise about the origin has matrix…",
+          "options": [
+            "[cos θ −sin θ; sin θ cos θ]",
+            "[cos θ sin θ; −sin θ cos θ]",
+            "[sin θ cos θ; cos θ sin θ]",
+            "[1 θ; 0 1]"
+          ],
+          "answer": 0,
+          "hint": "Rotations.",
+          "explain": "Standard."
+        },
+        {
+          "q": "Reflection in y = x has matrix…",
+          "options": [
+            "[1 0; 0 −1]",
+            "[−1 0; 0 1]",
+            "[0 1; 1 0]",
+            "[0 −1; −1 0]"
+          ],
+          "answer": 2,
+          "hint": "Reflections.",
+          "explain": "Swap coordinates."
+        },
+        {
+          "q": "Reflection in the y-axis has matrix…",
+          "options": [
+            "[1 0; 0 −1]",
+            "[0 1; 1 0]",
+            "[−1 0; 0 1]",
+            "[−1 0; 0 −1]"
+          ],
+          "answer": 2,
+          "hint": "Reflections.",
+          "explain": "Negate x."
+        },
+        {
+          "q": "An enlargement of scale factor k centre the origin has matrix…",
+          "options": [
+            "[k 0; 0 k]",
+            "[k 0; 0 1]",
+            "[1 k; 0 1]",
+            "[0 k; k 0]"
+          ],
+          "answer": 0,
+          "hint": "Enlargements.",
+          "explain": "kI."
+        },
+        {
+          "q": "A shear with x-axis invariant has matrix…",
+          "options": [
+            "[1 k; 0 1]",
+            "[k 0; 0 1]",
+            "[1 0; k 1]",
+            "[0 1; 1 0]"
+          ],
+          "answer": 0,
+          "hint": "Shears.",
+          "explain": "Invariant line."
+        },
+        {
+          "q": "The image of a unit square under M has area…",
+          "options": [
+            "det M²",
+            "trace M",
+            "1 always",
+            "|det M|"
+          ],
+          "answer": 3,
+          "hint": "Area.",
+          "explain": "Determinant."
+        },
+        {
+          "q": "A line of invariant points…",
+          "options": [
+            "maps to another line",
+            "moves",
+            "is always the y-axis",
+            "has every point mapped to itself"
+          ],
+          "answer": 3,
+          "hint": "Invariance.",
+          "explain": "Fixed points."
+        },
+        {
+          "q": "An invariant line maps…",
+          "options": [
+            "onto itself, not necessarily pointwise",
+            "to a different line",
+            "to the origin",
+            "to a point"
+          ],
+          "answer": 0,
+          "hint": "Invariance.",
+          "explain": "Same line."
+        },
+        {
+          "q": "Rotation by 180° about the origin has matrix…",
+          "options": [
+            "[−1 0; 0 −1]",
+            "[1 0; 0 1]",
+            "[0 −1; 1 0]",
+            "[0 1; −1 0]"
+          ],
+          "answer": 0,
+          "hint": "Rotations.",
+          "explain": "−I."
+        },
+        {
+          "q": "The columns of a transformation matrix are the images of…",
+          "options": [
+            "the origin",
+            "the point (1, 1) only",
+            "the unit vectors i and j",
+            "random points"
+          ],
+          "answer": 2,
+          "hint": "Construction.",
+          "explain": "Basis."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The single transformation equivalent to two reflections in the same line is…",
+          "options": [
+            "a rotation of 180°",
+            "an enlargement",
+            "the identity",
+            "a shear"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-inverse."
+        },
+        {
+          "q": "A rotation matrix has determinant…",
+          "options": [
+            "−1",
+            "0",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Preserves area and orientation."
+        },
+        {
+          "q": "A reflection matrix has determinant…",
+          "options": [
+            "1",
+            "−1",
+            "0",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Reverses orientation."
+        },
+        {
+          "q": "A shear matrix has determinant…",
+          "options": [
+            "1",
+            "0",
+            "k",
+            "−1"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Area preserved."
+        },
+        {
+          "q": "In 3D, rotation about the z-axis leaves…",
+          "options": [
+            "x-coordinates unchanged",
+            "z-coordinates unchanged",
+            "nothing unchanged",
+            "all coordinates doubled"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Axis fixed."
+        },
+        {
+          "q": "The image of (1, 0) under rotation of 90° anticlockwise is…",
+          "options": [
+            "(0, 1)",
+            "(0, −1)",
+            "(−1, 0)",
+            "(1, 1)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Quarter turn."
+        },
+        {
+          "q": "A transformation with determinant 0 maps the plane onto…",
+          "options": [
+            "the whole plane",
+            "a circle",
+            "a line or a point",
+            "a larger plane"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Area collapses."
+        },
+        {
+          "q": "A 3D enlargement of scale factor 2 multiplies volume by…",
+          "options": [
+            "2",
+            "8",
+            "4",
+            "6"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2³."
         }
       ]
     },
@@ -1103,6 +3282,224 @@
           "answer": 0,
           "hint": "6 − 6.",
           "explain": "0."
+        },
+        {
+          "q": "det [1 0 0; 0 2 0; 0 0 3] =",
+          "options": [
+            "0",
+            "1",
+            "6",
+            "3"
+          ],
+          "answer": 2,
+          "hint": "Diagonal.",
+          "explain": "Product of diagonal."
+        },
+        {
+          "q": "The inverse of a 3 × 3 matrix uses…",
+          "options": [
+            "only the transpose",
+            "the trace",
+            "the adjugate (transpose of cofactors) divided by det",
+            "the identity"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Adjugate."
+        },
+        {
+          "q": "A matrix is non-singular when…",
+          "options": [
+            "det ≠ 0",
+            "det = 0",
+            "it is square only",
+            "trace = 0"
+          ],
+          "answer": 0,
+          "hint": "Invertibility.",
+          "explain": "Has inverse."
+        },
+        {
+          "q": "The cofactor of an element includes the sign pattern…",
+          "options": [
+            "+ − + / − + − / + − +",
+            "all positive",
+            "all negative",
+            "alternating rows only"
+          ],
+          "answer": 0,
+          "hint": "Cofactors.",
+          "explain": "Checkerboard."
+        },
+        {
+          "q": "If det M ≠ 0, the system Mx = b has…",
+          "options": [
+            "no solution",
+            "a unique solution",
+            "infinitely many",
+            "two solutions"
+          ],
+          "answer": 1,
+          "hint": "Systems.",
+          "explain": "Unique."
+        },
+        {
+          "q": "If det M = 0, the system has…",
+          "options": [
+            "a unique solution",
+            "exactly two solutions",
+            "always one solution",
+            "either no solution or infinitely many"
+          ],
+          "answer": 3,
+          "hint": "Systems.",
+          "explain": "Singular."
+        },
+        {
+          "q": "Three planes forming a sheaf share…",
+          "options": [
+            "a common line",
+            "a single point",
+            "nothing",
+            "a parallel direction only"
+          ],
+          "answer": 0,
+          "hint": "Geometry.",
+          "explain": "Line."
+        },
+        {
+          "q": "Three planes forming a prism have…",
+          "options": [
+            "one point",
+            "a common line",
+            "no common point",
+            "infinitely many points"
+          ],
+          "answer": 2,
+          "hint": "Geometry.",
+          "explain": "Inconsistent."
+        },
+        {
+          "q": "det(AB) =",
+          "options": [
+            "det A + det B",
+            "det A × det B",
+            "det A − det B",
+            "det A ÷ det B"
+          ],
+          "answer": 1,
+          "hint": "Properties.",
+          "explain": "Multiplicative."
+        },
+        {
+          "q": "det(kA) for a 3 × 3 matrix A is…",
+          "options": [
+            "k det A",
+            "k² det A",
+            "det A",
+            "k³ det A"
+          ],
+          "answer": 3,
+          "hint": "Properties.",
+          "explain": "Scale each row."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "det [2 1 0; 0 1 0; 0 0 4] =",
+          "options": [
+            "6",
+            "2",
+            "8",
+            "0"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Upper triangular: 2 × 1 × 4."
+        },
+        {
+          "q": "det(A⁻¹) =",
+          "options": [
+            "det A",
+            "1/det A",
+            "−det A",
+            "(det A)²"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Inverse property."
+        },
+        {
+          "q": "det(Aᵀ) =",
+          "options": [
+            "−det A",
+            "det A",
+            "1/det A",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Transpose property."
+        },
+        {
+          "q": "Swapping two rows of a matrix changes the determinant's…",
+          "options": [
+            "value to zero",
+            "sign",
+            "magnitude only",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Row swap."
+        },
+        {
+          "q": "The minor of an element is the determinant of the matrix after…",
+          "options": [
+            "doubling it",
+            "transposing",
+            "deleting its row and column",
+            "adding a row"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Minor."
+        },
+        {
+          "q": "A system with infinitely many solutions is…",
+          "options": [
+            "inconsistent",
+            "consistent",
+            "impossible",
+            "unique"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Has solutions."
+        },
+        {
+          "q": "The inverse of [1 2; 0 1] is…",
+          "options": [
+            "[1 2; 0 1]",
+            "[−1 2; 0 −1]",
+            "[1 0; −2 1]",
+            "[1 −2; 0 1]"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Undo the shear."
+        },
+        {
+          "q": "If a row of a matrix is all zeros, its determinant is…",
+          "options": [
+            "0",
+            "1",
+            "undefined",
+            "the trace"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Zero row."
         }
       ]
     },
@@ -1201,6 +3598,224 @@
           "answer": 0,
           "hint": "Nicomachus.",
           "explain": "Σ r."
+        },
+        {
+          "q": "Σ r² from 1 to n equals…",
+          "options": [
+            "n(n + 1)/2",
+            "n²(n + 1)²/4",
+            "n(n + 1)(2n + 1)/6",
+            "n³/3"
+          ],
+          "answer": 2,
+          "hint": "Standard results.",
+          "explain": "Squares."
+        },
+        {
+          "q": "Σ 1 from 1 to n equals…",
+          "options": [
+            "1",
+            "n²",
+            "0",
+            "n"
+          ],
+          "answer": 3,
+          "hint": "Standard results.",
+          "explain": "Count."
+        },
+        {
+          "q": "Σ (r + 1) from 1 to n =",
+          "options": [
+            "n(n + 1)/2",
+            "n + 1",
+            "n(n + 1)/2 + n",
+            "n²"
+          ],
+          "answer": 2,
+          "hint": "Linearity.",
+          "explain": "Split sums."
+        },
+        {
+          "q": "Σ r from n + 1 to 2n =",
+          "options": [
+            "Σ₁ⁿ r",
+            "2Σ₁ⁿ r",
+            "Σ₁²ⁿ r + Σ₁ⁿ r",
+            "Σ₁²ⁿ r − Σ₁ⁿ r"
+          ],
+          "answer": 3,
+          "hint": "Partial sums.",
+          "explain": "Subtract."
+        },
+        {
+          "q": "The method of differences uses f(r) − f(r + 1) so that…",
+          "options": [
+            "terms cancel (telescope)",
+            "terms double",
+            "nothing cancels",
+            "only odd terms remain"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Telescoping."
+        },
+        {
+          "q": "Σ from r = 1 to n of [f(r) − f(r + 1)] =",
+          "options": [
+            "f(n) − f(1)",
+            "f(1) − f(n + 1)",
+            "f(1) + f(n)",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "First minus last."
+        },
+        {
+          "q": "Partial fractions help to…",
+          "options": [
+            "expand brackets",
+            "split terms for the method of differences",
+            "find roots",
+            "integrate only"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Split."
+        },
+        {
+          "q": "Σ r from 1 to 20 equals…",
+          "options": [
+            "200",
+            "420",
+            "190",
+            "210"
+          ],
+          "answer": 3,
+          "hint": "Standard result.",
+          "explain": "20 × 21 ÷ 2."
+        },
+        {
+          "q": "Σ r² from 1 to 4 equals…",
+          "options": [
+            "30",
+            "16",
+            "10",
+            "100"
+          ],
+          "answer": 0,
+          "hint": "Check.",
+          "explain": "1 + 4 + 9 + 16."
+        },
+        {
+          "q": "A convergent infinite series has…",
+          "options": [
+            "an infinite sum",
+            "a finite sum",
+            "no terms",
+            "alternating terms only"
+          ],
+          "answer": 1,
+          "hint": "Series.",
+          "explain": "Limit."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Σ₁^∞ 1/(r(r + 1)) =",
+          "options": [
+            "∞",
+            "1",
+            "0",
+            "1/2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Telescopes to 1 − 1/(n + 1)."
+        },
+        {
+          "q": "Σ r³ from 1 to 4 equals…",
+          "options": [
+            "100",
+            "64",
+            "30",
+            "10"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "(4 × 5 ÷ 2)²."
+        },
+        {
+          "q": "Σ (2r) from 1 to n =",
+          "options": [
+            "n²",
+            "n(n + 1)",
+            "2n",
+            "n(n + 1)/2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2 × Σ r."
+        },
+        {
+          "q": "1/(r(r + 2)) in partial fractions is…",
+          "options": [
+            "(1/2)(1/r − 1/(r + 2))",
+            "1/r − 1/(r + 2)",
+            "1/r + 1/(r + 2)",
+            "2(1/r − 1/(r + 2))"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Factor 1/2."
+        },
+        {
+          "q": "Σ r² from 1 to 10 equals…",
+          "options": [
+            "385",
+            "55",
+            "100",
+            "3,025"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "10 × 11 × 21 ÷ 6."
+        },
+        {
+          "q": "Σ 3 from 1 to 10 =",
+          "options": [
+            "3",
+            "10",
+            "13",
+            "30"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "3 × 10."
+        },
+        {
+          "q": "Σ₁ⁿ (r² − r) =",
+          "options": [
+            "(n − 1)n(n + 1)/3",
+            "n²(n + 1)/2",
+            "n(n − 1)/2",
+            "n³"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Simplify standard results."
+        },
+        {
+          "q": "In Σ [f(r) − f(r + 2)], how many terms typically remain at each end?",
+          "options": [
+            "one",
+            "two",
+            "none",
+            "three"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gap of two."
         }
       ]
     },
@@ -1299,6 +3914,224 @@
           "answer": 0,
           "hint": "Series.",
           "explain": "1."
+        },
+        {
+          "q": "The Maclaurin series of f(x) is…",
+          "options": [
+            "f(1) + f′(1)x + …",
+            "f(0) + f′(0)x + f″(0)x²/2! + …",
+            "f(x) + x",
+            "x f′(x) only"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "About x = 0."
+        },
+        {
+          "q": "The series for (1 + x)ⁿ is the…",
+          "options": [
+            "Fourier series",
+            "binomial expansion",
+            "geometric series only",
+            "Taylor series at 1"
+          ],
+          "answer": 1,
+          "hint": "Standard.",
+          "explain": "Binomial."
+        },
+        {
+          "q": "ln(1 + x) =",
+          "options": [
+            "1 + x + x²/2 + …",
+            "x + x²/2 + x³/3 + …",
+            "1 − x + x²",
+            "x − x²/2 + x³/3 − …"
+          ],
+          "answer": 3,
+          "hint": "Standard.",
+          "explain": "Alternating."
+        },
+        {
+          "q": "eˣ series is valid for…",
+          "options": [
+            "|x| < 1 only",
+            "x > 0 only",
+            "x = 0 only",
+            "all real x"
+          ],
+          "answer": 3,
+          "hint": "Validity.",
+          "explain": "All x."
+        },
+        {
+          "q": "The x² coefficient in cos x is…",
+          "options": [
+            "−1/2",
+            "1/2",
+            "1",
+            "0"
+          ],
+          "answer": 0,
+          "hint": "Standard.",
+          "explain": "−x²/2!."
+        },
+        {
+          "q": "sin x ≈ x for…",
+          "options": [
+            "large x",
+            "x = π only",
+            "negative x only",
+            "small x"
+          ],
+          "answer": 3,
+          "hint": "Approximations.",
+          "explain": "Small angles."
+        },
+        {
+          "q": "The series of e^(2x) begins…",
+          "options": [
+            "1 + 2x + x² + …",
+            "1 + 2x + 2x² + …",
+            "2 + 2x + …",
+            "1 + x + 2x² + …"
+          ],
+          "answer": 1,
+          "hint": "Substitution.",
+          "explain": "Replace x by 2x."
+        },
+        {
+          "q": "The series for 1/(1 − x) is…",
+          "options": [
+            "1 − x + x² − …",
+            "x + x² + …",
+            "1 + 2x + 3x²",
+            "1 + x + x² + x³ + …"
+          ],
+          "answer": 3,
+          "hint": "Geometric.",
+          "explain": "|x| < 1."
+        },
+        {
+          "q": "Products of series are found by…",
+          "options": [
+            "adding series",
+            "differentiating only",
+            "ignoring terms",
+            "multiplying and collecting terms"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Combine."
+        },
+        {
+          "q": "Using series to find limits works by…",
+          "options": [
+            "guessing",
+            "replacing functions with their expansions",
+            "substituting x = 0 directly always",
+            "graphing"
+          ],
+          "answer": 1,
+          "hint": "Applications.",
+          "explain": "Limits."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The x⁴ term of cos x is…",
+          "options": [
+            "−x⁴/24",
+            "x⁴/4",
+            "x⁴/24",
+            "−x⁴/12"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "x⁴/4!."
+        },
+        {
+          "q": "The coefficient of x³ in eˣ is…",
+          "options": [
+            "1/3",
+            "1/2",
+            "1/6",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1/3!."
+        },
+        {
+          "q": "ln(1 + x) ≈ x − x²/2 is accurate for…",
+          "options": [
+            "large x",
+            "x = 10",
+            "negative large x",
+            "small x"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Truncation."
+        },
+        {
+          "q": "lim (1 − cos x)/x² as x → 0 is…",
+          "options": [
+            "0",
+            "1",
+            "1/2",
+            "∞"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "(x²/2)/x²."
+        },
+        {
+          "q": "The series for e^(−x) begins…",
+          "options": [
+            "1 + x + x²/2 + …",
+            "−1 + x − …",
+            "x − x²/2 + …",
+            "1 − x + x²/2 − …"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Replace x by −x."
+        },
+        {
+          "q": "Maclaurin series of arctan x begins…",
+          "options": [
+            "1 − x²/2 + …",
+            "x + x³/3 + …",
+            "x − x³/3 + x⁵/5 − …",
+            "1 + x + x²"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Odd powers."
+        },
+        {
+          "q": "The series of sinh x contains…",
+          "options": [
+            "only even powers",
+            "alternating signs",
+            "constant term 1",
+            "only odd powers with positive signs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "x + x³/3! + …."
+        },
+        {
+          "q": "The series of cosh x begins…",
+          "options": [
+            "1 + x²/2! + x⁴/4! + …",
+            "x + x³/3!",
+            "1 − x²/2!",
+            "1 + x"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Even powers."
         }
       ]
     },
@@ -1397,6 +4230,224 @@
           "answer": 1,
           "hint": "Circular slices.",
           "explain": "π."
+        },
+        {
+          "q": "Rotating y = √x from x = 0 to 4 about the x-axis gives volume…",
+          "options": [
+            "4π",
+            "8π",
+            "16π",
+            "2π"
+          ],
+          "answer": 1,
+          "hint": "Volumes.",
+          "explain": "π ∫₀⁴ x dx."
+        },
+        {
+          "q": "Volume about the y-axis is…",
+          "options": [
+            "π ∫ x² dy",
+            "π ∫ y² dx",
+            "∫ x dy",
+            "2π ∫ y dy"
+          ],
+          "answer": 0,
+          "hint": "Volumes.",
+          "explain": "Swap roles."
+        },
+        {
+          "q": "Rotating y = x² from x = 0 to 1 about the x-axis gives…",
+          "options": [
+            "π/3",
+            "π/2",
+            "π/5",
+            "π"
+          ],
+          "answer": 2,
+          "hint": "Volumes.",
+          "explain": "π ∫ x⁴ dx."
+        },
+        {
+          "q": "The volume between two curves rotated about the x-axis is…",
+          "options": [
+            "π ∫ (y₁ − y₂)² dx",
+            "∫ (y₁ − y₂) dx",
+            "2π ∫ y dx",
+            "π ∫ (y₁² − y₂²) dx"
+          ],
+          "answer": 3,
+          "hint": "Volumes.",
+          "explain": "Washer."
+        },
+        {
+          "q": "For parametric curves, volume =",
+          "options": [
+            "π ∫ y² (dx/dt) dt",
+            "π ∫ x² dt",
+            "∫ y dt",
+            "π ∫ y dx/dt only"
+          ],
+          "answer": 0,
+          "hint": "Parametric.",
+          "explain": "Chain rule."
+        },
+        {
+          "q": "The mean value of sin x on [0, π] is…",
+          "options": [
+            "0",
+            "2/π",
+            "1",
+            "π/2"
+          ],
+          "answer": 1,
+          "hint": "Mean value.",
+          "explain": "(1/π) × 2."
+        },
+        {
+          "q": "The mean value of a constant c is…",
+          "options": [
+            "0",
+            "c/2",
+            "2c",
+            "c"
+          ],
+          "answer": 3,
+          "hint": "Mean value.",
+          "explain": "Constant."
+        },
+        {
+          "q": "A sphere of radius r is formed by rotating…",
+          "options": [
+            "y = √(r² − x²) about the x-axis",
+            "y = r",
+            "y = x",
+            "y = x²"
+          ],
+          "answer": 0,
+          "hint": "Shapes.",
+          "explain": "Semicircle."
+        },
+        {
+          "q": "The volume of a cone of radius r and height h is…",
+          "options": [
+            "πr²h",
+            "(1/3)πr²h",
+            "(4/3)πr³",
+            "2πrh"
+          ],
+          "answer": 1,
+          "hint": "Shapes.",
+          "explain": "Check by integration."
+        },
+        {
+          "q": "Mean value × (b − a) equals…",
+          "options": [
+            "f(b)",
+            "the integral of f over [a, b]",
+            "f(a)",
+            "the derivative"
+          ],
+          "answer": 1,
+          "hint": "Mean value.",
+          "explain": "Rearrange."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Rotating y = 2 from x = 0 to 3 about the x-axis gives volume…",
+          "options": [
+            "6π",
+            "4π",
+            "12π",
+            "18π"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "π × 4 × 3."
+        },
+        {
+          "q": "The mean value of x on [0, 6] is…",
+          "options": [
+            "6",
+            "3",
+            "18",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "(1/6) × 18."
+        },
+        {
+          "q": "Rotating y = x from x = 0 to 3 about the x-axis gives…",
+          "options": [
+            "9π",
+            "27π",
+            "3π",
+            "18π"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "π ∫ x² dx = 9π."
+        },
+        {
+          "q": "The mean value of eˣ on [0, 1] is…",
+          "options": [
+            "e",
+            "e − 1",
+            "1",
+            "(e − 1)/2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "∫₀¹ eˣ dx."
+        },
+        {
+          "q": "The volume of a sphere of radius r is…",
+          "options": [
+            "πr²",
+            "4πr²",
+            "(1/3)πr³",
+            "(4/3)πr³"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Standard."
+        },
+        {
+          "q": "The volume of a cylinder by integration is…",
+          "options": [
+            "2πrh",
+            "πr²h",
+            "(1/3)πr²h",
+            "πrh"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Constant y."
+        },
+        {
+          "q": "The mean value of cos x on [0, π/2] is…",
+          "options": [
+            "1",
+            "2/π",
+            "0",
+            "π/2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "(2/π) × 1."
+        },
+        {
+          "q": "Rotating a region about the y-axis requires expressing…",
+          "options": [
+            "y in terms of x",
+            "x in terms of y",
+            "t in terms of x",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Integrate in y."
         }
       ]
     },
@@ -1495,6 +4546,224 @@
           "answer": 1,
           "hint": "Heart shape.",
           "explain": "Cardioid."
+        },
+        {
+          "q": "The Cartesian point (0, 3) in polar form is…",
+          "options": [
+            "(3, 0)",
+            "(0, 3)",
+            "(3, π)",
+            "(3, π/2)"
+          ],
+          "answer": 3,
+          "hint": "Conversion.",
+          "explain": "On the y-axis."
+        },
+        {
+          "q": "tan θ =",
+          "options": [
+            "x/y",
+            "r/x",
+            "y/r",
+            "y/x"
+          ],
+          "answer": 3,
+          "hint": "Conversion.",
+          "explain": "Angle."
+        },
+        {
+          "q": "r = 2 sin θ is a…",
+          "options": [
+            "circle",
+            "spiral",
+            "line",
+            "cardioid"
+          ],
+          "answer": 0,
+          "hint": "Curves.",
+          "explain": "x² + (y − 1)² = 1."
+        },
+        {
+          "q": "r = a sec θ is the line…",
+          "options": [
+            "y = a",
+            "y = x",
+            "r = a",
+            "x = a"
+          ],
+          "answer": 3,
+          "hint": "Curves.",
+          "explain": "r cos θ = a."
+        },
+        {
+          "q": "The polar area formula is…",
+          "options": [
+            "(1/2) ∫ r² dθ",
+            "∫ r dθ",
+            "π ∫ r² dθ",
+            "2 ∫ r dθ"
+          ],
+          "answer": 0,
+          "hint": "Area.",
+          "explain": "Sectors."
+        },
+        {
+          "q": "The area of the circle r = 3 is…",
+          "options": [
+            "3π",
+            "9π",
+            "6π",
+            "18π"
+          ],
+          "answer": 1,
+          "hint": "Area.",
+          "explain": "(1/2)∫₀^(2π) 9 dθ."
+        },
+        {
+          "q": "In polar coordinates θ is measured from the…",
+          "options": [
+            "y-axis",
+            "initial line",
+            "origin",
+            "pole only"
+          ],
+          "answer": 1,
+          "hint": "Basics.",
+          "explain": "Positive x-axis."
+        },
+        {
+          "q": "A tangent at the pole occurs where…",
+          "options": [
+            "θ = 0 always",
+            "r is maximum",
+            "r = 0",
+            "θ = π"
+          ],
+          "answer": 2,
+          "hint": "Tangents.",
+          "explain": "Through the pole."
+        },
+        {
+          "q": "Tangents parallel to the initial line occur where…",
+          "options": [
+            "dr/dθ = 0",
+            "r = 0",
+            "d(r sin θ)/dθ = 0",
+            "θ = π/2"
+          ],
+          "answer": 2,
+          "hint": "Tangents.",
+          "explain": "dy/dθ = 0."
+        },
+        {
+          "q": "Tangents perpendicular to the initial line occur where…",
+          "options": [
+            "dr/dθ = 0",
+            "r = 0",
+            "θ = 0",
+            "d(r cos θ)/dθ = 0"
+          ],
+          "answer": 3,
+          "hint": "Tangents.",
+          "explain": "dx/dθ = 0."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The point (r, θ) = (4, 0) in Cartesian is…",
+          "options": [
+            "(0, 4)",
+            "(4, 0)",
+            "(4, 4)",
+            "(−4, 0)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "On the initial line."
+        },
+        {
+          "q": "The Cartesian equation of r = 4 is…",
+          "options": [
+            "x² + y² = 4",
+            "x = 4",
+            "y = 4",
+            "x² + y² = 16"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Circle."
+        },
+        {
+          "q": "θ = π/3 represents a…",
+          "options": [
+            "circle",
+            "spiral",
+            "half-line from the pole",
+            "cardioid"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Constant angle."
+        },
+        {
+          "q": "The point (2, π) in Cartesian is…",
+          "options": [
+            "(2, 0)",
+            "(0, 2)",
+            "(−2, 0)",
+            "(0, −2)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Opposite the initial line."
+        },
+        {
+          "q": "r = 2a cos θ is a circle of radius…",
+          "options": [
+            "2a",
+            "a",
+            "a/2",
+            "4a"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Centre (a, 0)."
+        },
+        {
+          "q": "Area of r = 2 for 0 ≤ θ ≤ π/2 is…",
+          "options": [
+            "2π",
+            "π/2",
+            "4π",
+            "π"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "(1/2) × 4 × π/2."
+        },
+        {
+          "q": "r = a(1 + cos θ) has maximum r of…",
+          "options": [
+            "2a",
+            "a",
+            "0",
+            "a/2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "At θ = 0."
+        },
+        {
+          "q": "Polar curves are often symmetric about the initial line if r depends on…",
+          "options": [
+            "sin θ only",
+            "cos θ only",
+            "θ only",
+            "tan θ only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Even function."
         }
       ]
     },
@@ -1593,6 +4862,224 @@
           "answer": 0,
           "hint": "Identity.",
           "explain": "1."
+        },
+        {
+          "q": "tanh 0 =",
+          "options": [
+            "0",
+            "1",
+            "−1",
+            "∞"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "sinh 0/cosh 0."
+        },
+        {
+          "q": "d/dx (sinh x) =",
+          "options": [
+            "−cosh x",
+            "sinh x",
+            "cosh x",
+            "sech x"
+          ],
+          "answer": 2,
+          "hint": "Derivatives.",
+          "explain": "Standard."
+        },
+        {
+          "q": "d/dx (tanh x) =",
+          "options": [
+            "cosech²x",
+            "−sech²x",
+            "sech²x",
+            "cosh²x"
+          ],
+          "answer": 2,
+          "hint": "Derivatives.",
+          "explain": "Standard."
+        },
+        {
+          "q": "arsinh x =",
+          "options": [
+            "ln(x + √(x² − 1))",
+            "(1/2) ln((1 + x)/(1 − x))",
+            "ln(x + √(x² + 1))",
+            "eˣ − e⁻ˣ"
+          ],
+          "answer": 2,
+          "hint": "Inverses.",
+          "explain": "Log form."
+        },
+        {
+          "q": "arcosh x =",
+          "options": [
+            "ln(x + √(x² + 1))",
+            "(1/2) ln((1 + x)/(1 − x))",
+            "ln(x + √(x² − 1)) for x ≥ 1",
+            "ln x"
+          ],
+          "answer": 2,
+          "hint": "Inverses.",
+          "explain": "Log form."
+        },
+        {
+          "q": "artanh x =",
+          "options": [
+            "(1/2) ln((1 + x)/(1 − x))",
+            "ln(x + √(x² + 1))",
+            "ln(1 + x)",
+            "2 ln x"
+          ],
+          "answer": 0,
+          "hint": "Inverses.",
+          "explain": "|x| < 1."
+        },
+        {
+          "q": "Osborn's rule replaces sin²x with…",
+          "options": [
+            "sinh²x",
+            "cosh²x",
+            "−cosh²x",
+            "−sinh²x"
+          ],
+          "answer": 3,
+          "hint": "Identities.",
+          "explain": "Sign change for products of sines."
+        },
+        {
+          "q": "cosh x is…",
+          "options": [
+            "sometimes negative",
+            "always at least 1",
+            "always zero",
+            "odd"
+          ],
+          "answer": 1,
+          "hint": "Graphs.",
+          "explain": "Minimum 1."
+        },
+        {
+          "q": "sinh x is an…",
+          "options": [
+            "even function",
+            "periodic function",
+            "constant",
+            "odd function"
+          ],
+          "answer": 3,
+          "hint": "Graphs.",
+          "explain": "sinh(−x) = −sinh x."
+        },
+        {
+          "q": "cosh x is an…",
+          "options": [
+            "odd function",
+            "periodic function",
+            "linear function",
+            "even function"
+          ],
+          "answer": 3,
+          "hint": "Graphs.",
+          "explain": "Symmetric."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "∫ cosh x dx =",
+          "options": [
+            "cosh x + c",
+            "−sinh x + c",
+            "sinh x + c",
+            "tanh x + c"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reverse."
+        },
+        {
+          "q": "∫ sinh x dx =",
+          "options": [
+            "sinh x + c",
+            "cosh x + c",
+            "−cosh x + c",
+            "sech x + c"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Reverse."
+        },
+        {
+          "q": "cosh 2x =",
+          "options": [
+            "cosh²x − sinh²x",
+            "2 sinh x cosh x",
+            "cosh²x + sinh²x",
+            "1 − 2sinh²x"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Double angle."
+        },
+        {
+          "q": "sinh 2x =",
+          "options": [
+            "sinh²x + cosh²x",
+            "2 sinh x",
+            "cosh²x − 1",
+            "2 sinh x cosh x"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Double angle."
+        },
+        {
+          "q": "d/dx (arsinh x) =",
+          "options": [
+            "1/√(x² − 1)",
+            "1/(1 − x²)",
+            "1/(1 + x²)",
+            "1/√(x² + 1)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Derivative."
+        },
+        {
+          "q": "d/dx (arcosh x) =",
+          "options": [
+            "1/√(x² + 1)",
+            "1/√(x² − 1)",
+            "1/(1 − x²)",
+            "−1/√(x² − 1)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Derivative."
+        },
+        {
+          "q": "1 − tanh²x =",
+          "options": [
+            "cosech²x",
+            "coth²x",
+            "sech²x",
+            "1"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Identity."
+        },
+        {
+          "q": "tanh x has horizontal asymptotes at…",
+          "options": [
+            "y = 0 only",
+            "y = ±∞",
+            "x = ±1",
+            "y = ±1"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bounded."
         }
       ]
     },
@@ -1691,6 +5178,224 @@
           "answer": 2,
           "hint": "Exponential dominates.",
           "explain": "0."
+        },
+        {
+          "q": "An integral is improper if…",
+          "options": [
+            "a limit is infinite or the integrand is undefined in the interval",
+            "it has no constant",
+            "it is a definite integral",
+            "the answer is negative"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Two types."
+        },
+        {
+          "q": "∫₁^∞ 1/x³ dx =",
+          "options": [
+            "1",
+            "1/2",
+            "1/3",
+            "∞"
+          ],
+          "answer": 1,
+          "hint": "Evaluation.",
+          "explain": "[−1/(2x²)]."
+        },
+        {
+          "q": "∫₀^∞ e⁻ˣ dx =",
+          "options": [
+            "1",
+            "0",
+            "∞",
+            "e"
+          ],
+          "answer": 0,
+          "hint": "Evaluation.",
+          "explain": "[−e⁻ˣ]."
+        },
+        {
+          "q": "∫₁^∞ 1/xᵖ dx converges when…",
+          "options": [
+            "p > 1",
+            "p < 1",
+            "p = 1",
+            "p = 0"
+          ],
+          "answer": 0,
+          "hint": "Convergence.",
+          "explain": "p-test."
+        },
+        {
+          "q": "An improper integral is evaluated as a…",
+          "options": [
+            "sum of rectangles only",
+            "derivative",
+            "limit",
+            "guess"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Limit process."
+        },
+        {
+          "q": "∫₀¹ 1/x dx…",
+          "options": [
+            "equals 1",
+            "equals 0",
+            "diverges",
+            "equals ln 2"
+          ],
+          "answer": 2,
+          "hint": "Convergence.",
+          "explain": "ln x → −∞."
+        },
+        {
+          "q": "∫₀¹ 1/x² dx…",
+          "options": [
+            "equals 1",
+            "equals −1",
+            "diverges",
+            "equals 2"
+          ],
+          "answer": 2,
+          "hint": "Convergence.",
+          "explain": "Blows up at 0."
+        },
+        {
+          "q": "As x → ∞, xe⁻ˣ →",
+          "options": [
+            "∞",
+            "1",
+            "0",
+            "e"
+          ],
+          "answer": 2,
+          "hint": "Limits.",
+          "explain": "Exponential dominates."
+        },
+        {
+          "q": "As x → 0⁺, x ln x →",
+          "options": [
+            "−∞",
+            "0",
+            "1",
+            "∞"
+          ],
+          "answer": 1,
+          "hint": "Limits.",
+          "explain": "x wins."
+        },
+        {
+          "q": "∫₀^∞ e^(−2x) dx =",
+          "options": [
+            "2",
+            "1",
+            "1/2",
+            "∞"
+          ],
+          "answer": 2,
+          "hint": "Evaluation.",
+          "explain": "[−e^(−2x)/2]."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "∫₁^∞ 1/√x dx…",
+          "options": [
+            "equals 2",
+            "equals 1",
+            "equals 1/2",
+            "diverges"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "p = 1/2 < 1."
+        },
+        {
+          "q": "∫₀⁴ 1/√x dx =",
+          "options": [
+            "2",
+            "8",
+            "diverges",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "[2√x]₀⁴."
+        },
+        {
+          "q": "∫₂^∞ 1/x² dx =",
+          "options": [
+            "1/2",
+            "2",
+            "1/4",
+            "∞"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "[−1/x]₂^∞."
+        },
+        {
+          "q": "A convergent improper integral has…",
+          "options": [
+            "an infinite value",
+            "no value",
+            "a negative value always",
+            "a finite value"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Limit exists."
+        },
+        {
+          "q": "∫₀^∞ xe^(−x) dx =",
+          "options": [
+            "0",
+            "1",
+            "∞",
+            "2"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Integration by parts."
+        },
+        {
+          "q": "As x → ∞, ln x / x →",
+          "options": [
+            "1",
+            "0",
+            "∞",
+            "e"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Polynomial beats log."
+        },
+        {
+          "q": "∫₀¹ ln x dx =",
+          "options": [
+            "0",
+            "1",
+            "−∞",
+            "−1"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "[x ln x − x]₀¹."
+        },
+        {
+          "q": "∫₀^∞ 1/(1 + x²) dx =",
+          "options": [
+            "π/2",
+            "π",
+            "1",
+            "∞"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "[arctan x] from 0 to ∞."
         }
       ]
     },
@@ -1789,6 +5494,224 @@
           "answer": 3,
           "hint": "Superposition.",
           "explain": "CF + PI."
+        },
+        {
+          "q": "The complementary function solves…",
+          "options": [
+            "the full equation only",
+            "the auxiliary equation",
+            "the homogeneous equation (RHS = 0)",
+            "the boundary conditions"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "CF."
+        },
+        {
+          "q": "For f(x) = constant, try a PI of…",
+          "options": [
+            "λx²",
+            "λeˣ",
+            "λ sin x",
+            "a constant λ"
+          ],
+          "answer": 3,
+          "hint": "Trial functions.",
+          "explain": "Constant."
+        },
+        {
+          "q": "For f(x) = ax + b, try a PI of…",
+          "options": [
+            "λx + μ",
+            "λ",
+            "λeˣ",
+            "λx² only"
+          ],
+          "answer": 0,
+          "hint": "Trial functions.",
+          "explain": "Linear."
+        },
+        {
+          "q": "For f(x) = sin 2x (not in CF), try…",
+          "options": [
+            "λ sin 2x only",
+            "λx sin 2x",
+            "λ sin 2x + μ cos 2x",
+            "λe^(2x)"
+          ],
+          "answer": 2,
+          "hint": "Trial functions.",
+          "explain": "Both trig terms."
+        },
+        {
+          "q": "If the trial PI appears in the CF, multiply it by…",
+          "options": [
+            "2",
+            "e^x",
+            "x",
+            "a constant"
+          ],
+          "answer": 2,
+          "hint": "Trial functions.",
+          "explain": "Resonance case."
+        },
+        {
+          "q": "y″ + 4y = 0 has general solution…",
+          "options": [
+            "y = Ae^(2x) + Be^(−2x)",
+            "y = (A + Bx)e^(2x)",
+            "y = A cos 4x",
+            "y = A cos 2x + B sin 2x"
+          ],
+          "answer": 3,
+          "hint": "Solutions.",
+          "explain": "m = ±2i."
+        },
+        {
+          "q": "y″ − 2y′ + y = 0 has general solution…",
+          "options": [
+            "y = Aeˣ + Be⁻ˣ",
+            "y = (A + Bx)eˣ",
+            "y = A cos x + B sin x",
+            "y = Ae^(2x)"
+          ],
+          "answer": 1,
+          "hint": "Solutions.",
+          "explain": "Repeated root 1."
+        },
+        {
+          "q": "The auxiliary equation of y″ + 2y′ + 5y = 0 has roots…",
+          "options": [
+            "−1 ± 2i",
+            "1 ± 2i",
+            "−2 ± i",
+            "±√5"
+          ],
+          "answer": 0,
+          "hint": "Solutions.",
+          "explain": "Complex."
+        },
+        {
+          "q": "Two initial conditions are needed for a second-order DE because…",
+          "options": [
+            "there are two variables",
+            "it has two terms",
+            "it has two roots always",
+            "there are two arbitrary constants"
+          ],
+          "answer": 3,
+          "hint": "Method.",
+          "explain": "Constants."
+        },
+        {
+          "q": "Substitution can reduce some DEs to…",
+          "options": [
+            "a standard linear form",
+            "a single number",
+            "an integral only",
+            "a polynomial equation"
+          ],
+          "answer": 0,
+          "hint": "Method.",
+          "explain": "Transform."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "y″ − y′ − 6y = 0 has auxiliary roots…",
+          "options": [
+            "−3 and 2",
+            "3 and −2",
+            "6 and −1",
+            "1 and −6"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "m² − m − 6 = 0."
+        },
+        {
+          "q": "For f(x) = 5x², try a PI of…",
+          "options": [
+            "λx² + μx + ν",
+            "λx²",
+            "λx",
+            "λe^(x²)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Full quadratic."
+        },
+        {
+          "q": "For y″ + y = 2x, the PI is…",
+          "options": [
+            "y = x",
+            "y = 2x",
+            "y = 2",
+            "y = x²"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "λx + μ gives λ = 2, μ = 0."
+        },
+        {
+          "q": "Auxiliary roots 4 and 4 give…",
+          "options": [
+            "y = Ae^(4x) + Be^(4x)",
+            "y = A cos 4x",
+            "y = (A + Bx)e^(4x)",
+            "y = 4Ax"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Repeated root."
+        },
+        {
+          "q": "Purely imaginary roots indicate…",
+          "options": [
+            "exponential growth",
+            "damping",
+            "undamped oscillation",
+            "no motion"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "SHM."
+        },
+        {
+          "q": "For f(x) = e^(3x) (not in CF), try…",
+          "options": [
+            "λxe^(3x)",
+            "λe^(3x)",
+            "λe^x",
+            "λx³"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Exponential trial."
+        },
+        {
+          "q": "The PI is found by substituting the trial function into…",
+          "options": [
+            "the full differential equation",
+            "the auxiliary equation",
+            "the CF only",
+            "the boundary conditions"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Compare coefficients."
+        },
+        {
+          "q": "For y″ − 3y′ + 2y = 4, the PI is…",
+          "options": [
+            "y = 2",
+            "y = 4",
+            "y = 1",
+            "y = −2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2λ = 4."
         }
       ]
     },
@@ -1887,6 +5810,224 @@
           "answer": 2,
           "hint": "Two populations.",
           "explain": "Coupled DEs."
+        },
+        {
+          "q": "SHM satisfies…",
+          "options": [
+            "x″ = ω²x",
+            "x″ = −ω²x",
+            "x′ = −ωx",
+            "x″ = 0"
+          ],
+          "answer": 1,
+          "hint": "SHM.",
+          "explain": "Restoring."
+        },
+        {
+          "q": "The period of SHM is…",
+          "options": [
+            "2π/ω",
+            "ω/2π",
+            "2πω",
+            "π/ω"
+          ],
+          "answer": 0,
+          "hint": "SHM.",
+          "explain": "T."
+        },
+        {
+          "q": "Heavy damping occurs when the auxiliary equation has…",
+          "options": [
+            "two distinct real roots",
+            "complex roots",
+            "a repeated root",
+            "no roots"
+          ],
+          "answer": 0,
+          "hint": "Damping.",
+          "explain": "Overdamped."
+        },
+        {
+          "q": "Light damping produces oscillations with…",
+          "options": [
+            "increasing amplitude",
+            "decreasing amplitude",
+            "constant amplitude",
+            "no oscillation"
+          ],
+          "answer": 1,
+          "hint": "Damping.",
+          "explain": "Decay."
+        },
+        {
+          "q": "Forced oscillations include…",
+          "options": [
+            "no external force",
+            "a driving force term f(t)",
+            "only damping",
+            "only SHM"
+          ],
+          "answer": 1,
+          "hint": "Forcing.",
+          "explain": "Driving."
+        },
+        {
+          "q": "Resonance occurs when…",
+          "options": [
+            "damping is very heavy",
+            "the force is zero",
+            "the driving frequency matches the natural frequency",
+            "the amplitude is zero"
+          ],
+          "answer": 2,
+          "hint": "Forcing.",
+          "explain": "Large amplitude."
+        },
+        {
+          "q": "In x = A cos ωt, A is the…",
+          "options": [
+            "period",
+            "frequency",
+            "phase",
+            "amplitude"
+          ],
+          "answer": 3,
+          "hint": "SHM.",
+          "explain": "Maximum displacement."
+        },
+        {
+          "q": "Maximum speed in SHM is…",
+          "options": [
+            "A/ω",
+            "Aω",
+            "Aω²",
+            "ω/A"
+          ],
+          "answer": 1,
+          "hint": "SHM.",
+          "explain": "At centre."
+        },
+        {
+          "q": "A coupled system of first-order DEs can be reduced to…",
+          "options": [
+            "a second-order DE",
+            "a single number",
+            "an algebraic equation",
+            "a series"
+          ],
+          "answer": 0,
+          "hint": "Systems.",
+          "explain": "Eliminate."
+        },
+        {
+          "q": "Hooke's law tension is T =",
+          "options": [
+            "λx/l",
+            "λl/x",
+            "kx²",
+            "λ/x"
+          ],
+          "answer": 0,
+          "hint": "Springs.",
+          "explain": "Modulus."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "SHM with period 2π has ω =",
+          "options": [
+            "2π",
+            "π",
+            "1",
+            "2"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "T = 2π/ω."
+        },
+        {
+          "q": "In x″ + 2kx′ + ω²x = 0, light damping needs…",
+          "options": [
+            "k > ω",
+            "k = ω",
+            "k = 0 only",
+            "k < ω"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Complex roots."
+        },
+        {
+          "q": "In SHM, v² =",
+          "options": [
+            "ω²(A² − x²)",
+            "ω²x²",
+            "A² − x²",
+            "ω(A − x)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Speed–displacement."
+        },
+        {
+          "q": "The acceleration in SHM is greatest at…",
+          "options": [
+            "the centre",
+            "halfway",
+            "zero displacement",
+            "maximum displacement"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "x″ = −ω²x."
+        },
+        {
+          "q": "Steady-state behaviour of a forced damped system follows…",
+          "options": [
+            "the particular integral",
+            "the complementary function",
+            "the initial conditions only",
+            "zero"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Transient decays."
+        },
+        {
+          "q": "Critical damping returns to equilibrium…",
+          "options": [
+            "after many oscillations",
+            "never",
+            "by oscillating forever",
+            "as quickly as possible without oscillating"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Repeated root."
+        },
+        {
+          "q": "x″ = −9x has period…",
+          "options": [
+            "2π/9",
+            "3π",
+            "2π/3",
+            "6π"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "ω = 3."
+        },
+        {
+          "q": "Car suspension is designed to be close to…",
+          "options": [
+            "undamped",
+            "resonant",
+            "critically damped",
+            "forced only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Comfort."
         }
       ]
     },
@@ -1985,6 +6126,224 @@
           "answer": 0,
           "hint": "9/√9.",
           "explain": "3."
+        },
+        {
+          "q": "The vector equation of a line is…",
+          "options": [
+            "r = λa",
+            "r · n = d always",
+            "r = a + λb",
+            "a × b = 0"
+          ],
+          "answer": 2,
+          "hint": "Lines.",
+          "explain": "Point plus direction."
+        },
+        {
+          "q": "The equation r · n = d describes a…",
+          "options": [
+            "plane",
+            "line",
+            "point",
+            "sphere"
+          ],
+          "answer": 0,
+          "hint": "Planes.",
+          "explain": "Normal form."
+        },
+        {
+          "q": "a · b =",
+          "options": [
+            "|a||b| sin θ",
+            "|a||b| cos θ",
+            "a + b",
+            "|a| + |b|"
+          ],
+          "answer": 1,
+          "hint": "Scalar product.",
+          "explain": "Angle."
+        },
+        {
+          "q": "The vector product a × b is…",
+          "options": [
+            "parallel to a",
+            "perpendicular to both a and b",
+            "a scalar",
+            "zero always"
+          ],
+          "answer": 1,
+          "hint": "Vector product.",
+          "explain": "Normal."
+        },
+        {
+          "q": "|a × b| equals…",
+          "options": [
+            "|a||b| cos θ",
+            "|a||b| sin θ",
+            "a · b",
+            "|a| + |b|"
+          ],
+          "answer": 1,
+          "hint": "Vector product.",
+          "explain": "Area."
+        },
+        {
+          "q": "Two lines intersect if…",
+          "options": [
+            "their directions are parallel",
+            "their equations are satisfied by the same λ and μ",
+            "they are skew",
+            "they have equal lengths"
+          ],
+          "answer": 1,
+          "hint": "Lines.",
+          "explain": "Solve."
+        },
+        {
+          "q": "The angle between a line and a plane uses…",
+          "options": [
+            "only the plane's constant",
+            "the normal to the plane",
+            "the origin",
+            "the line's length"
+          ],
+          "answer": 1,
+          "hint": "Angles.",
+          "explain": "90° minus angle with normal."
+        },
+        {
+          "q": "The distance from point (x₀, y₀, z₀) to ax + by + cz = d is…",
+          "options": [
+            "ax₀ + by₀ + cz₀",
+            "d/(a + b + c)",
+            "√(x₀² + y₀² + z₀²)",
+            "|ax₀ + by₀ + cz₀ − d|/√(a² + b² + c²)"
+          ],
+          "answer": 3,
+          "hint": "Distances.",
+          "explain": "Formula."
+        },
+        {
+          "q": "(1, 2, 3) · (4, 0, −1) =",
+          "options": [
+            "4",
+            "1",
+            "7",
+            "−3"
+          ],
+          "answer": 1,
+          "hint": "Scalar product.",
+          "explain": "4 + 0 − 3."
+        },
+        {
+          "q": "The Cartesian equation of a plane with normal (2, −1, 3) through the origin is…",
+          "options": [
+            "2x + y + 3z = 1",
+            "x − y + z = 0",
+            "2x − y + 3z = 0",
+            "2x − y + 3z = 1"
+          ],
+          "answer": 2,
+          "hint": "Planes.",
+          "explain": "n · r = 0."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "j × k =",
+          "options": [
+            "−i",
+            "i",
+            "j",
+            "0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cyclic order."
+        },
+        {
+          "q": "a × a =",
+          "options": [
+            "a²",
+            "1",
+            "0",
+            "2a"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Parallel vectors."
+        },
+        {
+          "q": "|(2, 3, 6)| =",
+          "options": [
+            "11",
+            "√11",
+            "7",
+            "49"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "√(4 + 9 + 36)."
+        },
+        {
+          "q": "The line r = (1, 0, 2) + λ(3, 1, −1) has direction…",
+          "options": [
+            "(1, 0, 2)",
+            "(3, 1, −1)",
+            "(4, 1, 1)",
+            "(−3, −1, 1) only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Coefficient of λ."
+        },
+        {
+          "q": "Two planes are parallel if their normals are…",
+          "options": [
+            "perpendicular",
+            "equal in length only",
+            "parallel",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Same direction."
+        },
+        {
+          "q": "The angle between (1, 0, 0) and (0, 1, 0) is…",
+          "options": [
+            "0°",
+            "45°",
+            "90°",
+            "180°"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dot product 0."
+        },
+        {
+          "q": "The area of a triangle with sides a and b from one vertex is…",
+          "options": [
+            "|a × b|",
+            "a · b",
+            "(1/2)|a × b|",
+            "(1/2)(a · b)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Half the parallelogram."
+        },
+        {
+          "q": "The scalar triple product a · (b × c) gives…",
+          "options": [
+            "the volume of a parallelepiped",
+            "an area",
+            "a length",
+            "an angle"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Volume."
         }
       ]
     },
@@ -2083,6 +6442,224 @@
           "answer": 2,
           "hint": "Random.",
           "explain": "Independent, constant rate."
+        },
+        {
+          "q": "E(X) =",
+          "options": [
+            "Σ P(X = x)",
+            "Σ x P(X = x)",
+            "Σ x²",
+            "max x"
+          ],
+          "answer": 1,
+          "hint": "Expectation.",
+          "explain": "Weighted mean."
+        },
+        {
+          "q": "Var(X) =",
+          "options": [
+            "E(X)²",
+            "E(X²) − [E(X)]²",
+            "E(X²)",
+            "[E(X)]² − E(X²)"
+          ],
+          "answer": 1,
+          "hint": "Variance.",
+          "explain": "Formula."
+        },
+        {
+          "q": "P(X = r) for Po(λ) is…",
+          "options": [
+            "e^(−λ) λʳ / r!",
+            "λʳ / r",
+            "e^(λ) λ",
+            "r! / λʳ"
+          ],
+          "answer": 0,
+          "hint": "Poisson.",
+          "explain": "Formula."
+        },
+        {
+          "q": "Poisson events must occur…",
+          "options": [
+            "in pairs",
+            "dependently",
+            "singly, independently and at a constant rate",
+            "at increasing rates"
+          ],
+          "answer": 2,
+          "hint": "Conditions.",
+          "explain": "Assumptions."
+        },
+        {
+          "q": "Var(aX + b) =",
+          "options": [
+            "a Var(X) + b",
+            "a Var(X)",
+            "a² Var(X)",
+            "Var(X) + b"
+          ],
+          "answer": 2,
+          "hint": "Variance.",
+          "explain": "Coding."
+        },
+        {
+          "q": "The Poisson approximates B(n, p) when…",
+          "options": [
+            "n is small",
+            "p = 0.5",
+            "n is large and p is small",
+            "n = 1"
+          ],
+          "answer": 2,
+          "hint": "Approximation.",
+          "explain": "λ = np."
+        },
+        {
+          "q": "For Po(λ), mean and variance are…",
+          "options": [
+            "different",
+            "equal",
+            "both zero",
+            "reciprocal"
+          ],
+          "answer": 1,
+          "hint": "Poisson.",
+          "explain": "Both λ."
+        },
+        {
+          "q": "The sum of probabilities in a distribution is…",
+          "options": [
+            "0",
+            "1",
+            "the mean",
+            "the variance"
+          ],
+          "answer": 1,
+          "hint": "Basics.",
+          "explain": "Total."
+        },
+        {
+          "q": "E(X + Y) =",
+          "options": [
+            "E(X)E(Y) always",
+            "E(X) − E(Y)",
+            "E(X) + E(Y)",
+            "Var(X + Y)"
+          ],
+          "answer": 2,
+          "hint": "Expectation.",
+          "explain": "Always adds."
+        },
+        {
+          "q": "For independent X and Y, Var(X + Y) =",
+          "options": [
+            "Var(X) − Var(Y)",
+            "Var(X)Var(Y)",
+            "2Var(X)",
+            "Var(X) + Var(Y)"
+          ],
+          "answer": 3,
+          "hint": "Variance.",
+          "explain": "Independent."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "For X ~ Po(2), P(X = 1) =",
+          "options": [
+            "e⁻²",
+            "2",
+            "2e⁻²",
+            "e⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "λe^(−λ)."
+        },
+        {
+          "q": "For X ~ B(100, 0.02), the Poisson approximation uses λ =",
+          "options": [
+            "2",
+            "0.02",
+            "100",
+            "50"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "np."
+        },
+        {
+          "q": "For independent X and Y, Var(X − Y) =",
+          "options": [
+            "Var(X) − Var(Y)",
+            "0",
+            "Var(X) + Var(Y)",
+            "Var(X)Var(Y)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Variances still add."
+        },
+        {
+          "q": "If E(X) = 3, E(2X + 1) =",
+          "options": [
+            "7",
+            "6",
+            "4",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 3 + 1."
+        },
+        {
+          "q": "If Var(X) = 4, Var(3X) =",
+          "options": [
+            "12",
+            "7",
+            "36",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "9 × 4."
+        },
+        {
+          "q": "A Poisson rate of 3 per hour gives a rate for 2 hours of…",
+          "options": [
+            "6",
+            "3",
+            "1.5",
+            "9"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Scale λ."
+        },
+        {
+          "q": "The standard deviation of Po(9) is…",
+          "options": [
+            "3",
+            "9",
+            "81",
+            "4.5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "√9."
+        },
+        {
+          "q": "E(X²) when E(X) = 2 and Var(X) = 5 is…",
+          "options": [
+            "7",
+            "9",
+            "3",
+            "4"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "5 + 4."
         }
       ]
     },
@@ -2181,6 +6758,224 @@
           "answer": 1,
           "hint": "Proportion.",
           "explain": "Row × column ÷ total."
+        },
+        {
+          "q": "The χ² statistic is…",
+          "options": [
+            "Σ (O − E)²/E",
+            "Σ (O − E)/E",
+            "Σ (O + E)²/E",
+            "Σ O/E"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "Test statistic."
+        },
+        {
+          "q": "A goodness-of-fit test checks whether data…",
+          "options": [
+            "are independent",
+            "have equal means",
+            "are normal only",
+            "follow a stated distribution"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Fit."
+        },
+        {
+          "q": "A contingency table test checks…",
+          "options": [
+            "goodness of fit only",
+            "equal variances",
+            "independence of two variables",
+            "the mean"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Association."
+        },
+        {
+          "q": "Degrees of freedom for an r × c table are…",
+          "options": [
+            "(r − 1)(c − 1)",
+            "rc",
+            "r + c",
+            "rc − 1"
+          ],
+          "answer": 0,
+          "hint": "Degrees of freedom.",
+          "explain": "Formula."
+        },
+        {
+          "q": "If expected frequencies are below 5, you should…",
+          "options": [
+            "ignore them",
+            "double them",
+            "combine classes",
+            "stop the test"
+          ],
+          "answer": 2,
+          "hint": "Conditions.",
+          "explain": "Pool."
+        },
+        {
+          "q": "Reject H₀ if the χ² value is…",
+          "options": [
+            "less than the critical value",
+            "equal to zero",
+            "greater than the critical value",
+            "negative"
+          ],
+          "answer": 2,
+          "hint": "Decision.",
+          "explain": "Significant."
+        },
+        {
+          "q": "For a goodness-of-fit test with k classes and no estimated parameters, ν =",
+          "options": [
+            "k",
+            "k − 1",
+            "k + 1",
+            "k − 2"
+          ],
+          "answer": 1,
+          "hint": "Degrees of freedom.",
+          "explain": "Constraint."
+        },
+        {
+          "q": "Each estimated parameter reduces degrees of freedom by…",
+          "options": [
+            "2",
+            "0",
+            "k",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "Degrees of freedom.",
+          "explain": "Extra constraint."
+        },
+        {
+          "q": "A small χ² value suggests…",
+          "options": [
+            "observed data fit expected values well",
+            "a poor fit",
+            "an error",
+            "dependence"
+          ],
+          "answer": 0,
+          "hint": "Interpretation.",
+          "explain": "Good fit."
+        },
+        {
+          "q": "χ² values are always…",
+          "options": [
+            "negative",
+            "between −1 and 1",
+            "integers",
+            "non-negative"
+          ],
+          "answer": 3,
+          "hint": "Properties.",
+          "explain": "Squares."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Degrees of freedom for a 3 × 4 table is…",
+          "options": [
+            "6",
+            "12",
+            "7",
+            "11"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 3."
+        },
+        {
+          "q": "O = 30 and E = 25 contribute to χ²…",
+          "options": [
+            "1",
+            "5",
+            "25",
+            "0.2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "25/25."
+        },
+        {
+          "q": "Yates' correction is used for…",
+          "options": [
+            "large tables only",
+            "2 × 2 tables",
+            "goodness of fit always",
+            "Poisson data"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Continuity correction."
+        },
+        {
+          "q": "H₁ in a test of independence states…",
+          "options": [
+            "the variables are associated",
+            "the variables are independent",
+            "the data are normal",
+            "means are equal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Alternative."
+        },
+        {
+          "q": "The χ² distribution is skewed to the…",
+          "options": [
+            "right",
+            "left",
+            "neither",
+            "centre"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Positive skew."
+        },
+        {
+          "q": "A goodness-of-fit test with 5 classes and one estimated parameter has ν =",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "2"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "5 − 1 − 1."
+        },
+        {
+          "q": "A goodness-of-fit test for a fair die (6 faces) has ν =",
+          "options": [
+            "6",
+            "4",
+            "1",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "6 − 1."
+        },
+        {
+          "q": "The expected frequency for a fair coin tossed 50 times is…",
+          "options": [
+            "50 heads",
+            "0 heads",
+            "10 heads",
+            "25 heads"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "np."
         }
       ]
     },
@@ -2279,6 +7074,224 @@
           "answer": 3,
           "hint": "Stick.",
           "explain": "0."
+        },
+        {
+          "q": "Conservation of momentum states total momentum…",
+          "options": [
+            "always increases",
+            "is always zero",
+            "halves",
+            "before equals total momentum after"
+          ],
+          "answer": 3,
+          "hint": "Principle.",
+          "explain": "Closed system."
+        },
+        {
+          "q": "Newton's experimental law: speed of separation =",
+          "options": [
+            "speed of approach ÷ e",
+            "e² × approach",
+            "approach − e",
+            "e × speed of approach"
+          ],
+          "answer": 3,
+          "hint": "Restitution.",
+          "explain": "e."
+        },
+        {
+          "q": "For an inelastic collision, e is…",
+          "options": [
+            "equal to 1",
+            "less than 1",
+            "greater than 1",
+            "negative"
+          ],
+          "answer": 1,
+          "hint": "Restitution.",
+          "explain": "Energy lost."
+        },
+        {
+          "q": "Kinetic energy is…",
+          "options": [
+            "conserved only in perfectly elastic collisions",
+            "always conserved",
+            "never lost",
+            "doubled"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "e = 1."
+        },
+        {
+          "q": "Impulse on a body =",
+          "options": [
+            "mu − mv always",
+            "m(u + v)",
+            "½m(v² − u²)",
+            "mv − mu"
+          ],
+          "answer": 3,
+          "hint": "Impulse.",
+          "explain": "Change in momentum."
+        },
+        {
+          "q": "A 3 kg mass at 4 m s⁻¹ hits a stationary 1 kg mass and they coalesce. Their speed is…",
+          "options": [
+            "3 m s⁻¹",
+            "4 m s⁻¹",
+            "12 m s⁻¹",
+            "1 m s⁻¹"
+          ],
+          "answer": 0,
+          "hint": "Coalescence.",
+          "explain": "12 ÷ 4."
+        },
+        {
+          "q": "An oblique collision with a smooth wall changes only the velocity component…",
+          "options": [
+            "parallel to the wall",
+            "perpendicular to the wall",
+            "both components equally",
+            "neither"
+          ],
+          "answer": 1,
+          "hint": "Oblique.",
+          "explain": "Normal component."
+        },
+        {
+          "q": "Momentum is a…",
+          "options": [
+            "vector",
+            "scalar",
+            "constant always",
+            "dimensionless"
+          ],
+          "answer": 0,
+          "hint": "Properties.",
+          "explain": "Direction matters."
+        },
+        {
+          "q": "Kinetic energy lost in a collision is…",
+          "options": [
+            "KE after − KE before",
+            "momentum lost",
+            "zero always",
+            "KE before − KE after"
+          ],
+          "answer": 3,
+          "hint": "Energy.",
+          "explain": "Loss."
+        },
+        {
+          "q": "A force of 6 N for 2 s gives an impulse of…",
+          "options": [
+            "12 N s",
+            "3 N s",
+            "8 N s",
+            "4 N s"
+          ],
+          "answer": 0,
+          "hint": "Impulse.",
+          "explain": "Ft."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A 0.5 kg ball changes velocity from 4 to −2 m s⁻¹. The impulse magnitude is…",
+          "options": [
+            "1 N s",
+            "2 N s",
+            "3 N s",
+            "6 N s"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "0.5 × 6."
+        },
+        {
+          "q": "A ball dropped onto a floor with e = 0.8 at 5 m s⁻¹ rebounds at…",
+          "options": [
+            "5 m s⁻¹",
+            "0.8 m s⁻¹",
+            "4 m s⁻¹",
+            "6.25 m s⁻¹"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "0.8 × 5."
+        },
+        {
+          "q": "Two equal masses collide elastically head-on, one at rest. After impact they…",
+          "options": [
+            "both stop",
+            "coalesce",
+            "exchange velocities",
+            "double speed"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "e = 1, equal mass."
+        },
+        {
+          "q": "The units of momentum are…",
+          "options": [
+            "N",
+            "J",
+            "kg m s⁻²",
+            "kg m s⁻¹"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mass × velocity."
+        },
+        {
+          "q": "Impulse is the area under a…",
+          "options": [
+            "velocity–time graph",
+            "displacement–time graph",
+            "energy graph",
+            "force–time graph"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "∫F dt."
+        },
+        {
+          "q": "e = 0 means the bodies…",
+          "options": [
+            "rebound perfectly",
+            "pass through",
+            "explode",
+            "coalesce"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Perfectly inelastic."
+        },
+        {
+          "q": "A gun recoils because…",
+          "options": [
+            "energy is created",
+            "friction acts",
+            "momentum is conserved",
+            "gravity acts"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Equal and opposite momentum."
+        },
+        {
+          "q": "After an oblique impact with a smooth wall, the parallel velocity component is…",
+          "options": [
+            "reversed",
+            "multiplied by e",
+            "unchanged",
+            "zero"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "No friction."
         }
       ]
     },
@@ -2377,6 +7390,224 @@
           "answer": 2,
           "hint": "No acceleration.",
           "explain": "Resistance."
+        },
+        {
+          "q": "Work done by a constant force =",
+          "options": [
+            "force × distance in the direction of the force",
+            "force ÷ distance",
+            "mass × velocity",
+            "½mv"
+          ],
+          "answer": 0,
+          "hint": "Work.",
+          "explain": "Fd."
+        },
+        {
+          "q": "Kinetic energy =",
+          "options": [
+            "½mv²",
+            "mv",
+            "mgh",
+            "mv²"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "Motion."
+        },
+        {
+          "q": "Gravitational potential energy =",
+          "options": [
+            "½mv²",
+            "mgh",
+            "mg",
+            "mh"
+          ],
+          "answer": 1,
+          "hint": "Energy.",
+          "explain": "Height."
+        },
+        {
+          "q": "Power =",
+          "options": [
+            "work × time",
+            "work done ÷ time",
+            "force ÷ velocity",
+            "energy × time"
+          ],
+          "answer": 1,
+          "hint": "Power.",
+          "explain": "Rate."
+        },
+        {
+          "q": "Power also equals…",
+          "options": [
+            "force ÷ velocity",
+            "mass × velocity",
+            "½mv²",
+            "force × velocity"
+          ],
+          "answer": 3,
+          "hint": "Power.",
+          "explain": "P = Fv."
+        },
+        {
+          "q": "The work–energy principle says work done equals…",
+          "options": [
+            "potential energy only",
+            "change in kinetic energy",
+            "zero",
+            "force × time"
+          ],
+          "answer": 1,
+          "hint": "Principle.",
+          "explain": "ΔKE."
+        },
+        {
+          "q": "Elastic potential energy =",
+          "options": [
+            "λx²/(2l)",
+            "λx/l",
+            "½kx",
+            "λl/x"
+          ],
+          "answer": 0,
+          "hint": "Energy.",
+          "explain": "Strings and springs."
+        },
+        {
+          "q": "Conservative forces include…",
+          "options": [
+            "gravity",
+            "friction",
+            "air resistance",
+            "drag"
+          ],
+          "answer": 0,
+          "hint": "Forces.",
+          "explain": "Path-independent."
+        },
+        {
+          "q": "The joule is equivalent to…",
+          "options": [
+            "1 N s",
+            "1 N m",
+            "1 kg m s⁻¹",
+            "1 W s⁻¹"
+          ],
+          "answer": 1,
+          "hint": "Units.",
+          "explain": "Work."
+        },
+        {
+          "q": "A car's maximum speed on a hill is reached when…",
+          "options": [
+            "acceleration is maximum",
+            "power is zero",
+            "resistance is zero",
+            "driving force equals resistance plus weight component"
+          ],
+          "answer": 3,
+          "hint": "Power.",
+          "explain": "Equilibrium."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A 2 kg mass at 3 m s⁻¹ has KE…",
+          "options": [
+            "6 J",
+            "18 J",
+            "9 J",
+            "3 J"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "½ × 2 × 9."
+        },
+        {
+          "q": "Lifting 5 kg by 2 m (g = 9.8) gains GPE…",
+          "options": [
+            "10 J",
+            "49 J",
+            "196 J",
+            "98 J"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "5 × 9.8 × 2."
+        },
+        {
+          "q": "An engine of power 30 kW at 15 m s⁻¹ gives driving force…",
+          "options": [
+            "450,000 N",
+            "500 N",
+            "2,000 N",
+            "45 N"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "30,000 ÷ 15."
+        },
+        {
+          "q": "Work done by a force perpendicular to motion is…",
+          "options": [
+            "0",
+            "maximum",
+            "negative always",
+            "infinite"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "cos 90° = 0."
+        },
+        {
+          "q": "The watt is…",
+          "options": [
+            "1 J s⁻¹",
+            "1 N m",
+            "1 kg m s⁻¹",
+            "1 J s"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rate of energy."
+        },
+        {
+          "q": "A string with λ = 20 N and natural length 2 m stretched 0.5 m stores EPE…",
+          "options": [
+            "5 J",
+            "1.25 J",
+            "2.5 J",
+            "10 J"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "20 × 0.25 ÷ 4."
+        },
+        {
+          "q": "Mechanical energy is conserved when…",
+          "options": [
+            "friction acts",
+            "air resistance is large",
+            "an engine works",
+            "only conservative forces do work"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "No losses."
+        },
+        {
+          "q": "Work done = 500 J in 10 s gives power…",
+          "options": [
+            "5,000 W",
+            "50 W",
+            "5 W",
+            "510 W"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "500 ÷ 10."
         }
       ]
     }
