@@ -1,7 +1,7 @@
 /*
  * IQSkool — Playwright journey: a learner opens a StudyMate topic, reads the lesson, practises, sees which answers
  * were wrong with explanations, tries again and masters the topic (80% or more), then sees it ticked on the subject
- * page. Uses the demo learner (Elite plan); answers come from the reviewed content files. Step 1.2 · docs/content-guide.md
+ * page. Uses the demo learner (Elite plan); answers come from the reviewed content files (round 1, the first 5 questions). Step 1.2 · docs/content-guide.md
  */
 'use strict';
 const { test, expect } = require('playwright/test');
@@ -9,7 +9,7 @@ const { signIn, php } = require('./helpers');
 
 test('learner practises a topic and masters it @phone', async ({ page }) => {
   const topic = JSON.parse(php(`$s = sm_subject('middle-school', 'mathematics'); $t = $s['topics'][2];
-    echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
+    echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], array_values(sm_round_items($t, 1)))]);`));
   const url = `/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${topic.code}`;
   await signIn(page, 'learner@demo.iqskool.com');
 

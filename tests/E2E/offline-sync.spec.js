@@ -30,7 +30,7 @@ test.describe('with JavaScript switched off', () => {
 
   test('a learner signs in, practises and gets marked @phone', async ({ page }) => {
     const t = JSON.parse(php(`$t = sm_subject('middle-school', 'mathematics')['topics'][1];
-      echo json_encode(['code' => $t['code'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
+      echo json_encode(['code' => $t['code'], 'answers' => array_map(fn ($q) => (int) $q['answer'], array_values(sm_round_items($t, 1)))]);`));
     await signIn(page, 'learner@demo.iqskool.com');
     await page.goto(`/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${t.code}`);
     for (const [i, a] of t.answers.entries()) { await page.locator(`input[name="a[${i}]"][value="${a}"]`).check(); }
@@ -42,7 +42,7 @@ test.describe('with JavaScript switched off', () => {
 test('with the service worker, visited pages open offline and offline practice is marked later', async ({ page, context }) => {
   test.skip(!swBuilt, 'Offline support arrives with the service worker in step 1.6');
   const t = JSON.parse(php(`$t = sm_subject('middle-school', 'mathematics')['topics'][0];
-    echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], $t['practice'])]);`));
+    echo json_encode(['code' => $t['code'], 'title' => $t['title'], 'answers' => array_map(fn ($q) => (int) $q['answer'], array_values(sm_round_items($t, 1)))]);`));
   const practice = `/learn/studymate/practice?level=middle-school&subject=mathematics&topic=${t.code}`;
   await signIn(page, 'learner@demo.iqskool.com');
   await page.goto('/learn');
