@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **10840** StudyMate practice · **5008** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **11080** StudyMate practice · **5200** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -599,7 +599,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Financial Accounting** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Geography** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Government** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Government** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Literature in English** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
@@ -974,32 +974,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Basic concepts of government | 30 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Constitutions | 30 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Arms of government | 30 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Political parties and elections | 30 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Nigerian political history | 30 min | ✅ | 5 | — | ✅ Complete |
-| 6 | International organisations | 30 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Power, authority and legitimacy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Forms of government | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Federalism in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Separation of powers and checks and balances | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Rule of law and judicial independence | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Citizenship, rights and duties | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Electoral systems and electoral bodies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Public opinion, pressure groups and the media | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Public administration and public corporations | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Local government | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Pre-colonial political systems | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Colonial administration and constitutional development | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Nationalism in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Military rule in Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Nigerian republics and constitutions since 1979 | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Nigeria's foreign policy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Political ideologies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Political socialisation and political culture | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Basic concepts of government | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Constitutions | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Arms of government | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Political parties and elections | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Nigerian political history | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | International organisations | 30 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Power, authority and legitimacy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Forms of government | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Federalism in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Separation of powers and checks and balances | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Rule of law and judicial independence | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Citizenship, rights and duties | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Electoral systems and electoral bodies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Public opinion, pressure groups and the media | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Public administration and public corporations | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Local government | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Pre-colonial political systems | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Colonial administration and constitutional development | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Nationalism in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Military rule in Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Nigerian republics and constitutions since 1979 | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Nigeria's foreign policy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Political ideologies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Political socialisation and political culture | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
