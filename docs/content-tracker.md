@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **6980** StudyMate practice · **1920** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **7220** StudyMate practice · **2112** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -280,7 +280,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **Basic Science** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Basic Technology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Business Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Civic Education** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Computer Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **French** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -390,32 +390,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | National values | 25 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Citizenship | 25 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Government and democracy | 25 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Rule of law and human rights | 25 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Drug abuse and social problems | 25 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Honesty and integrity | 20 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Cooperation and self-reliance | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Discipline and obedience | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | The family and its roles | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Community service and volunteering | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | The Nigerian Constitution | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Arms of government | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Levels of government | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Elections and voting | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Political parties and pressure groups | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Human trafficking and child labour | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Cultism and violence | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Corruption and anti-corruption agencies | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Traffic rules and road safety | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Inter-personal and inter-communal relationships | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Emotional intelligence and self-esteem | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Nigerian national symbols | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Rights and duties of children | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Environmental responsibility | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | National values | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Citizenship | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Government and democracy | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Rule of law and human rights | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Drug abuse and social problems | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Honesty and integrity | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Cooperation and self-reliance | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Discipline and obedience | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | The family and its roles | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Community service and volunteering | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | The Nigerian Constitution | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Arms of government | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Levels of government | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Elections and voting | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Political parties and pressure groups | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Human trafficking and child labour | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Cultism and violence | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Corruption and anti-corruption agencies | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Traffic rules and road safety | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Inter-personal and inter-communal relationships | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Emotional intelligence and self-esteem | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Nigerian national symbols | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Rights and duties of children | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Environmental responsibility | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

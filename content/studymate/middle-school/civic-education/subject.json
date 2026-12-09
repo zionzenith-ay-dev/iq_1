@@ -15,7 +15,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 0,
           "hint": "Patria means fatherland.",
           "explain": "This is patriotism."
+        },
+        {
+          "q": "Keeping a promise you made is a sign of…",
+          "options": [
+            "greed",
+            "laziness",
+            "pride",
+            "integrity"
+          ],
+          "answer": 3,
+          "hint": "Values.",
+          "explain": "Integrity keeps promises."
+        },
+        {
+          "q": "Reporting a classmate who cheats in an exam shows…",
+          "options": [
+            "jealousy",
+            "wickedness",
+            "greed",
+            "honesty"
+          ],
+          "answer": 3,
+          "hint": "Exam honesty.",
+          "explain": "Honesty rejects malpractice."
+        },
+        {
+          "q": "Coming to school on time every day shows…",
+          "options": [
+            "contentment",
+            "cooperation only",
+            "greed",
+            "discipline"
+          ],
+          "answer": 3,
+          "hint": "Punctuality.",
+          "explain": "Discipline."
+        },
+        {
+          "q": "Which value helps to reduce corruption?",
+          "options": [
+            "greed",
+            "dishonesty",
+            "selfishness",
+            "integrity"
+          ],
+          "answer": 3,
+          "hint": "Trust.",
+          "explain": "Integrity."
+        },
+        {
+          "q": "Buying only what you can afford shows…",
+          "options": [
+            "greed",
+            "contentment",
+            "pride",
+            "dishonesty"
+          ],
+          "answer": 1,
+          "hint": "Living within means.",
+          "explain": "Contentment."
+        },
+        {
+          "q": "Exam malpractice is a failure of…",
+          "options": [
+            "patriotism only",
+            "honesty",
+            "cooperation",
+            "dignity of labour"
+          ],
+          "answer": 1,
+          "hint": "Values.",
+          "explain": "It is dishonest."
+        },
+        {
+          "q": "Saying the national pledge with respect shows…",
+          "options": [
+            "greed",
+            "indiscipline",
+            "patriotism",
+            "selfishness"
+          ],
+          "answer": 2,
+          "hint": "Country.",
+          "explain": "Patriotism."
+        },
+        {
+          "q": "National values help a country by…",
+          "options": [
+            "building trust and unity",
+            "causing conflict",
+            "increasing crime",
+            "encouraging laziness"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Trust and unity."
+        },
+        {
+          "q": "Greed is the opposite of…",
+          "options": [
+            "contentment",
+            "discipline",
+            "patriotism",
+            "courage"
+          ],
+          "answer": 0,
+          "hint": "Opposites.",
+          "explain": "Contentment."
+        },
+        {
+          "q": "Respecting other people’s property shows…",
+          "options": [
+            "greed",
+            "laziness",
+            "pride",
+            "honesty"
+          ],
+          "answer": 3,
+          "hint": "Values.",
+          "explain": "Respect for others’ property."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Returning extra change given to you by mistake shows…",
+          "options": [
+            "greed",
+            "laziness",
+            "pride",
+            "honesty"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Honesty means being truthful."
+        },
+        {
+          "q": "Helping your neighbours to repair a road shows…",
+          "options": [
+            "greed",
+            "indiscipline",
+            "selfishness",
+            "cooperation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Working together is cooperation."
+        },
+        {
+          "q": "Obeying school rules even when they are hard shows…",
+          "options": [
+            "discipline",
+            "contentment",
+            "greed",
+            "pride"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Discipline is self-control."
+        },
+        {
+          "q": "A citizen who defends Nigeria’s good name abroad shows…",
+          "options": [
+            "greed",
+            "patriotism",
+            "dishonesty",
+            "laziness"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Patriotism is love for country."
+        },
+        {
+          "q": "Which is a national value?",
+          "options": [
+            "bribery",
+            "cheating",
+            "laziness",
+            "integrity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Integrity is a core value."
+        },
+        {
+          "q": "Wanting more and more, even by wrong means, is…",
+          "options": [
+            "contentment",
+            "honesty",
+            "greed",
+            "patriotism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Greed is the opposite of contentment."
+        },
+        {
+          "q": "National values help reduce…",
+          "options": [
+            "unity",
+            "trust",
+            "peace",
+            "corruption"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Good values fight corruption."
+        },
+        {
+          "q": "Doing your fair share of class work shows…",
+          "options": [
+            "cooperation",
+            "greed",
+            "pride",
+            "indiscipline"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cooperation shares tasks."
         }
       ]
     },
@@ -216,6 +433,224 @@
           "answer": 0,
           "hint": "She applies after marriage.",
           "explain": "This is citizenship by registration."
+        },
+        {
+          "q": "A person born to Nigerian parents is a citizen by…",
+          "options": [
+            "naturalisation",
+            "registration",
+            "invitation",
+            "birth"
+          ],
+          "answer": 3,
+          "hint": "Descent.",
+          "explain": "Birth."
+        },
+        {
+          "q": "Paying taxes is a…",
+          "options": [
+            "right of foreigners only",
+            "duty of a citizen",
+            "crime",
+            "privilege of rulers only"
+          ],
+          "answer": 1,
+          "hint": "Obligation.",
+          "explain": "Duty."
+        },
+        {
+          "q": "Voting in elections is a…",
+          "options": [
+            "civic duty and right",
+            "crime",
+            "duty of children",
+            "duty of foreigners"
+          ],
+          "answer": 0,
+          "hint": "Participation.",
+          "explain": "Civic duty."
+        },
+        {
+          "q": "Dual citizenship means holding citizenship of…",
+          "options": [
+            "two states",
+            "two countries",
+            "two towns",
+            "no country"
+          ],
+          "answer": 1,
+          "hint": "Two.",
+          "explain": "Two countries."
+        },
+        {
+          "q": "A right of a citizen is the right to…",
+          "options": [
+            "break laws",
+            "vote at 18",
+            "not pay taxes",
+            "destroy public property"
+          ],
+          "answer": 1,
+          "hint": "Rights.",
+          "explain": "Vote."
+        },
+        {
+          "q": "Citizenship can be lost by…",
+          "options": [
+            "going to school",
+            "paying taxes",
+            "voting",
+            "renouncing it"
+          ],
+          "answer": 3,
+          "hint": "Loss.",
+          "explain": "Renunciation."
+        },
+        {
+          "q": "Obeying the laws of the land is a…",
+          "options": [
+            "duty of every citizen",
+            "choice for rulers only",
+            "crime",
+            "right of foreigners only"
+          ],
+          "answer": 0,
+          "hint": "Duty.",
+          "explain": "Obey laws."
+        },
+        {
+          "q": "A non-citizen living in Nigeria is an…",
+          "options": [
+            "indigene",
+            "senator",
+            "elector",
+            "alien (foreigner)"
+          ],
+          "answer": 3,
+          "hint": "Foreigner.",
+          "explain": "Alien."
+        },
+        {
+          "q": "Good citizens report…",
+          "options": [
+            "their friends for jokes",
+            "nothing",
+            "only good news",
+            "crimes to the police"
+          ],
+          "answer": 3,
+          "hint": "Security.",
+          "explain": "Report crime."
+        },
+        {
+          "q": "The National Identification Number (NIN) is issued by…",
+          "options": [
+            "INEC",
+            "NAFDAC",
+            "CBN",
+            "NIMC"
+          ],
+          "answer": 3,
+          "hint": "Identity.",
+          "explain": "NIMC."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A Nigerian living abroad who loves and defends Nigeria shows…",
+          "options": [
+            "greed",
+            "patriotism",
+            "disloyalty",
+            "indifference"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Patriotism goes everywhere with a citizen."
+        },
+        {
+          "q": "Which is a right of a Nigerian citizen?",
+          "options": [
+            "the right to break laws",
+            "the right not to pay taxes",
+            "the right to destroy property",
+            "the right to vote at 18"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Adults may vote at 18."
+        },
+        {
+          "q": "Which is NOT a way of becoming a Nigerian citizen?",
+          "options": [
+            "birth",
+            "buying a Nigerian football jersey",
+            "registration",
+            "naturalisation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Citizenship comes by birth, registration or naturalisation."
+        },
+        {
+          "q": "Why should citizens pay taxes?",
+          "options": [
+            "to fund public services such as roads and schools",
+            "to make officials rich",
+            "to punish people",
+            "for no reason"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Taxes pay for public services."
+        },
+        {
+          "q": "The Nigerian Constitution’s rules on citizenship are in Chapter…",
+          "options": [
+            "I",
+            "IV",
+            "III",
+            "VII"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Chapter III covers citizenship."
+        },
+        {
+          "q": "A good citizen should…",
+          "options": [
+            "evade taxes",
+            "destroy public property",
+            "ignore elections",
+            "obey the laws of the country"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Obeying laws is a duty."
+        },
+        {
+          "q": "Which is a duty of a citizen during elections?",
+          "options": [
+            "selling votes",
+            "snatching ballot boxes",
+            "fighting",
+            "voting peacefully"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Peaceful voting is a civic duty."
+        },
+        {
+          "q": "A citizen who reports crime to the police is helping to…",
+          "options": [
+            "cause trouble",
+            "protect criminals",
+            "keep the community safe",
+            "waste time"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reporting crime protects all."
         }
       ]
     },
@@ -316,6 +751,224 @@
           "answer": 1,
           "hint": "Abraham Lincoln’s definition.",
           "explain": "This defines democracy."
+        },
+        {
+          "q": "The arm of government that carries out laws is the…",
+          "options": [
+            "legislature",
+            "judiciary",
+            "executive",
+            "press"
+          ],
+          "answer": 2,
+          "hint": "Implementation.",
+          "explain": "Executive."
+        },
+        {
+          "q": "The arm that interprets laws is the…",
+          "options": [
+            "judiciary",
+            "executive",
+            "legislature",
+            "civil service"
+          ],
+          "answer": 0,
+          "hint": "Courts.",
+          "explain": "Judiciary."
+        },
+        {
+          "q": "Nigeria has how many states?",
+          "options": [
+            "30",
+            "19",
+            "36",
+            "774"
+          ],
+          "answer": 2,
+          "hint": "States.",
+          "explain": "36 plus FCT."
+        },
+        {
+          "q": "The capital of Nigeria is…",
+          "options": [
+            "Abuja",
+            "Lagos",
+            "Kano",
+            "Ibadan"
+          ],
+          "answer": 0,
+          "hint": "Capital.",
+          "explain": "Abuja."
+        },
+        {
+          "q": "In a democracy, leaders are chosen by…",
+          "options": [
+            "force",
+            "election",
+            "inheritance only",
+            "lottery"
+          ],
+          "answer": 1,
+          "hint": "Choice.",
+          "explain": "Elections."
+        },
+        {
+          "q": "Military rule is…",
+          "options": [
+            "democratic",
+            "elected",
+            "constitutional",
+            "undemocratic"
+          ],
+          "answer": 3,
+          "hint": "Form.",
+          "explain": "Not democratic."
+        },
+        {
+          "q": "The three tiers of government are federal, state and…",
+          "options": [
+            "regional",
+            "village",
+            "family",
+            "local"
+          ],
+          "answer": 3,
+          "hint": "Tiers.",
+          "explain": "Local."
+        },
+        {
+          "q": "Free and fair elections are a feature of…",
+          "options": [
+            "dictatorship",
+            "democracy",
+            "monarchy only",
+            "military rule"
+          ],
+          "answer": 1,
+          "hint": "Feature.",
+          "explain": "Democracy."
+        },
+        {
+          "q": "The head of the federal executive is the…",
+          "options": [
+            "Chief Justice",
+            "Senate President",
+            "Governor",
+            "President"
+          ],
+          "answer": 3,
+          "hint": "Executive.",
+          "explain": "President."
+        },
+        {
+          "q": "Majority rule with respect for minority rights is a principle of…",
+          "options": [
+            "dictatorship",
+            "anarchy",
+            "military rule",
+            "democracy"
+          ],
+          "answer": 3,
+          "hint": "Principle.",
+          "explain": "Democracy."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which arm of government interprets laws?",
+          "options": [
+            "judiciary",
+            "legislature",
+            "executive",
+            "police"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Courts interpret laws."
+        },
+        {
+          "q": "Which arm of government carries out laws?",
+          "options": [
+            "judiciary",
+            "legislature",
+            "executive",
+            "press"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The executive implements laws."
+        },
+        {
+          "q": "How many states does Nigeria have?",
+          "options": [
+            "19",
+            "12",
+            "36",
+            "774"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Nigeria has 36 states and the FCT."
+        },
+        {
+          "q": "Nigeria’s capital city is…",
+          "options": [
+            "Lagos",
+            "Enugu",
+            "Kaduna",
+            "Abuja"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Abuja became capital in 1991."
+        },
+        {
+          "q": "In a democracy, power belongs to…",
+          "options": [
+            "the people",
+            "the army",
+            "one family",
+            "foreigners"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Democracy is rule by the people."
+        },
+        {
+          "q": "Which is a feature of democracy?",
+          "options": [
+            "rule by force",
+            "periodic elections",
+            "no opposition",
+            "no courts"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Elections are held regularly."
+        },
+        {
+          "q": "The three tiers of government in Nigeria are federal, state and…",
+          "options": [
+            "regional",
+            "ward",
+            "family",
+            "local"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Federal, state and local."
+        },
+        {
+          "q": "Who heads the federal government of Nigeria?",
+          "options": [
+            "the Chief Justice",
+            "the Senate President",
+            "a Governor",
+            "the President"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The President heads the executive."
         }
       ]
     },
@@ -416,6 +1069,224 @@
           "answer": 0,
           "hint": "It protects everyone.",
           "explain": "The right to life is fundamental."
+        },
+        {
+          "q": "The rule of law means…",
+          "options": [
+            "leaders are above the law",
+            "only the poor obey laws",
+            "there are no laws",
+            "everyone, including leaders, must obey the law"
+          ],
+          "answer": 3,
+          "hint": "Supremacy.",
+          "explain": "No one is above the law."
+        },
+        {
+          "q": "The right to life is a…",
+          "options": [
+            "fundamental human right",
+            "privilege of rulers",
+            "duty",
+            "crime"
+          ],
+          "answer": 0,
+          "hint": "Rights.",
+          "explain": "Fundamental right."
+        },
+        {
+          "q": "A person accused of a crime is presumed…",
+          "options": [
+            "innocent until proven guilty",
+            "guilty",
+            "dead",
+            "free forever"
+          ],
+          "answer": 0,
+          "hint": "Fair trial.",
+          "explain": "Innocent until proven guilty."
+        },
+        {
+          "q": "Freedom of speech is the right to…",
+          "options": [
+            "insult and defame others freely",
+            "steal",
+            "express opinions",
+            "break laws"
+          ],
+          "answer": 2,
+          "hint": "Expression.",
+          "explain": "Express views."
+        },
+        {
+          "q": "Freedom of religion means people can…",
+          "options": [
+            "force others to convert",
+            "practise the religion of their choice",
+            "attack worship places",
+            "ban other religions"
+          ],
+          "answer": 1,
+          "hint": "Belief.",
+          "explain": "Choose religion."
+        },
+        {
+          "q": "Arresting someone without a reason violates…",
+          "options": [
+            "the right to vote",
+            "the duty to pay tax",
+            "the right to personal liberty",
+            "the national pledge"
+          ],
+          "answer": 2,
+          "hint": "Liberty.",
+          "explain": "Personal liberty."
+        },
+        {
+          "q": "Free legal help for poor people comes from the…",
+          "options": [
+            "INEC",
+            "NAFDAC",
+            "FRSC",
+            "Legal Aid Council"
+          ],
+          "answer": 3,
+          "hint": "Help.",
+          "explain": "Legal Aid Council."
+        },
+        {
+          "q": "Human rights can be limited when…",
+          "options": [
+            "a leader is angry",
+            "someone is poor",
+            "never",
+            "the law allows it, e.g. for public safety"
+          ],
+          "answer": 3,
+          "hint": "Limits.",
+          "explain": "Lawful limits."
+        },
+        {
+          "q": "Torture violates the right to…",
+          "options": [
+            "dignity of the human person",
+            "vote",
+            "own property",
+            "religion"
+          ],
+          "answer": 0,
+          "hint": "Dignity.",
+          "explain": "Human dignity."
+        },
+        {
+          "q": "Equality before the law means…",
+          "options": [
+            "the rich have special laws",
+            "the poor have no rights",
+            "only leaders are tried",
+            "the same law applies to all"
+          ],
+          "answer": 3,
+          "hint": "Principle.",
+          "explain": "Same law for all."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a principle of the rule of law?",
+          "options": [
+            "rule by force",
+            "leaders above the law",
+            "supremacy of the law",
+            "secret trials"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The law is supreme."
+        },
+        {
+          "q": "Fundamental human rights are found in which document?",
+          "options": [
+            "a newspaper",
+            "a school timetable",
+            "the Constitution",
+            "a market price list"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The Constitution guarantees rights."
+        },
+        {
+          "q": "Being free to move anywhere in Nigeria is the right to…",
+          "options": [
+            "freedom of worship",
+            "freedom of movement",
+            "fair hearing",
+            "life"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Freedom of movement."
+        },
+        {
+          "q": "An accused person is presumed…",
+          "options": [
+            "guilty until proven innocent",
+            "always guilty",
+            "never tried",
+            "innocent until proven guilty"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Presumption of innocence."
+        },
+        {
+          "q": "The right to practise any religion is freedom of…",
+          "options": [
+            "thought, conscience and religion",
+            "movement",
+            "association",
+            "assembly"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Freedom of religion."
+        },
+        {
+          "q": "Torturing a suspect violates the right to…",
+          "options": [
+            "dignity of the human person",
+            "vote",
+            "own property",
+            "movement"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Torture breaks human dignity."
+        },
+        {
+          "q": "The body that gives free legal help to poor people in Nigeria is the…",
+          "options": [
+            "INEC",
+            "Legal Aid Council",
+            "NDLEA",
+            "CBN"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Legal Aid helps poor people."
+        },
+        {
+          "q": "Under the rule of law, a governor who breaks the law…",
+          "options": [
+            "is above the law",
+            "can be held responsible",
+            "cannot be questioned",
+            "makes new laws to escape"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "No one is above the law."
         }
       ]
     },
@@ -516,6 +1387,224 @@
           "answer": 0,
           "hint": "It is misuse.",
           "explain": "That is drug abuse."
+        },
+        {
+          "q": "Drug abuse can damage the…",
+          "options": [
+            "hair only",
+            "shoes",
+            "books",
+            "brain, liver and lungs"
+          ],
+          "answer": 3,
+          "hint": "Health.",
+          "explain": "Body organs."
+        },
+        {
+          "q": "A person who cannot stop using a drug is…",
+          "options": [
+            "cured",
+            "disciplined",
+            "healthy",
+            "addicted"
+          ],
+          "answer": 3,
+          "hint": "Dependence.",
+          "explain": "Addicted."
+        },
+        {
+          "q": "Cannabis (Indian hemp) is…",
+          "options": [
+            "a vitamin",
+            "an illegal drug in Nigeria",
+            "a fruit",
+            "a school subject"
+          ],
+          "answer": 1,
+          "hint": "Law.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "A good way to avoid drugs is to…",
+          "options": [
+            "join drug users",
+            "keep good friends and stay busy with healthy activities",
+            "hide from parents",
+            "skip school"
+          ],
+          "answer": 1,
+          "hint": "Prevention.",
+          "explain": "Good company."
+        },
+        {
+          "q": "Drug abuse can lead to…",
+          "options": [
+            "crime and school failure",
+            "better grades",
+            "good health",
+            "more friends forever"
+          ],
+          "answer": 0,
+          "hint": "Effects.",
+          "explain": "Crime and failure."
+        },
+        {
+          "q": "Codeine syrup misuse is…",
+          "options": [
+            "healthy",
+            "required",
+            "drug abuse",
+            "a sport"
+          ],
+          "answer": 2,
+          "hint": "Misuse.",
+          "explain": "Abuse."
+        },
+        {
+          "q": "Rehabilitation centres help drug users to…",
+          "options": [
+            "get more drugs",
+            "recover",
+            "go to jail only",
+            "drop out"
+          ],
+          "answer": 1,
+          "hint": "Recovery.",
+          "explain": "Recover."
+        },
+        {
+          "q": "Sniffing glue or petrol is…",
+          "options": [
+            "a hobby",
+            "substance abuse",
+            "healthy",
+            "a school project"
+          ],
+          "answer": 1,
+          "hint": "Inhalants.",
+          "explain": "Substance abuse."
+        },
+        {
+          "q": "If a friend is abusing drugs, you should…",
+          "options": [
+            "join them",
+            "keep it secret",
+            "laugh",
+            "tell a trusted adult"
+          ],
+          "answer": 3,
+          "hint": "Help.",
+          "explain": "Seek help."
+        },
+        {
+          "q": "Alcohol sale to people under 18 in Nigeria is…",
+          "options": [
+            "not allowed",
+            "encouraged",
+            "required",
+            "free"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Not allowed."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The NDLEA was established in…",
+          "options": [
+            "1960",
+            "2003",
+            "1989",
+            "2015"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The NDLEA began in 1989."
+        },
+        {
+          "q": "Taking drugs without a doctor’s prescription to get high is…",
+          "options": [
+            "medicine",
+            "exercise",
+            "drug abuse",
+            "good health"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "That is drug abuse."
+        },
+        {
+          "q": "Which is an effect of drug abuse?",
+          "options": [
+            "better memory",
+            "good grades",
+            "more energy forever",
+            "poor health and school failure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Drugs harm health and studies."
+        },
+        {
+          "q": "Saying no firmly when offered drugs is resisting…",
+          "options": [
+            "discipline",
+            "peer pressure",
+            "honesty",
+            "good advice"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Refuse peer pressure."
+        },
+        {
+          "q": "Which is a sign that someone may be abusing drugs?",
+          "options": [
+            "regular exercise",
+            "good grades",
+            "sudden mood changes and red eyes",
+            "healthy eating"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "These are warning signs."
+        },
+        {
+          "q": "Places that help addicts recover are…",
+          "options": [
+            "prisons only",
+            "rehabilitation centres",
+            "markets",
+            "stadiums"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rehab helps recovery."
+        },
+        {
+          "q": "Sniffing glue to feel high is…",
+          "options": [
+            "substance abuse",
+            "a hobby",
+            "a sport",
+            "healthy"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Inhalant use is abuse."
+        },
+        {
+          "q": "Which drug is illegal in Nigeria?",
+          "options": [
+            "paracetamol from a pharmacy",
+            "cannabis (Indian hemp)",
+            "vitamin C",
+            "malaria drugs on prescription"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cannabis is illegal."
         }
       ]
     },
@@ -614,6 +1703,224 @@
           "answer": 1,
           "hint": "Clean.",
           "explain": "Refuse bribes."
+        },
+        {
+          "q": "An honest person…",
+          "options": [
+            "lies to escape punishment",
+            "tells the truth",
+            "steals quietly",
+            "cheats in exams"
+          ],
+          "answer": 1,
+          "hint": "Truth.",
+          "explain": "Truthful."
+        },
+        {
+          "q": "Copying a friend’s homework and submitting it as yours is…",
+          "options": [
+            "dishonest",
+            "honest",
+            "helpful",
+            "cooperative"
+          ],
+          "answer": 0,
+          "hint": "Cheating.",
+          "explain": "Dishonest."
+        },
+        {
+          "q": "A person of integrity…",
+          "options": [
+            "breaks promises",
+            "takes bribes",
+            "cheats",
+            "keeps their word"
+          ],
+          "answer": 3,
+          "hint": "Reliability.",
+          "explain": "Keeps promises."
+        },
+        {
+          "q": "Dishonesty leads to…",
+          "options": [
+            "more friends",
+            "respect",
+            "honour",
+            "loss of trust"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Loss of trust."
+        },
+        {
+          "q": "Returning a lost wallet to its owner shows…",
+          "options": [
+            "honesty",
+            "greed",
+            "laziness",
+            "pride"
+          ],
+          "answer": 0,
+          "hint": "Truth.",
+          "explain": "Honesty."
+        },
+        {
+          "q": "Bribery is the opposite of…",
+          "options": [
+            "integrity",
+            "greed",
+            "corruption",
+            "dishonesty"
+          ],
+          "answer": 0,
+          "hint": "Opposites.",
+          "explain": "Integrity."
+        },
+        {
+          "q": "Telling lies to get out of trouble is…",
+          "options": [
+            "brave",
+            "dishonest",
+            "wise",
+            "honest"
+          ],
+          "answer": 1,
+          "hint": "Truth.",
+          "explain": "Dishonest."
+        },
+        {
+          "q": "Honest leaders help a country to…",
+          "options": [
+            "collapse",
+            "fail",
+            "become corrupt",
+            "develop"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Develop."
+        },
+        {
+          "q": "Integrity means having…",
+          "options": [
+            "lots of money",
+            "many friends",
+            "strong moral principles",
+            "good looks"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Moral principles."
+        },
+        {
+          "q": "An honest trader…",
+          "options": [
+            "uses short measures",
+            "gives correct measures",
+            "sells fake goods",
+            "hides defects"
+          ],
+          "answer": 1,
+          "hint": "Trade.",
+          "explain": "Correct measures."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Telling the truth even when it is hard is…",
+          "options": [
+            "honesty",
+            "dishonesty",
+            "greed",
+            "cowardice"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Honesty is truthfulness."
+        },
+        {
+          "q": "A student who finds a lost phone in class should…",
+          "options": [
+            "keep it",
+            "sell it",
+            "hide it",
+            "hand it to the teacher"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Honesty returns lost property."
+        },
+        {
+          "q": "A person who keeps promises shows…",
+          "options": [
+            "greed",
+            "integrity",
+            "pride",
+            "laziness"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Integrity means being reliable."
+        },
+        {
+          "q": "Dishonesty in public life leads to…",
+          "options": [
+            "corruption",
+            "development",
+            "trust",
+            "unity"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dishonesty breeds corruption."
+        },
+        {
+          "q": "A trader who uses a fake measuring tin is…",
+          "options": [
+            "dishonest",
+            "honest",
+            "hardworking",
+            "patriotic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Short measures cheat buyers."
+        },
+        {
+          "q": "Accepting a bribe is the opposite of…",
+          "options": [
+            "greed",
+            "dishonesty",
+            "corruption",
+            "integrity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bribes break integrity."
+        },
+        {
+          "q": "Which shows honesty?",
+          "options": [
+            "blaming a friend",
+            "copying a classmate",
+            "lying about being sick",
+            "telling your teacher you did not do your homework"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Honesty admits the truth."
+        },
+        {
+          "q": "Honest people are…",
+          "options": [
+            "always punished",
+            "disliked",
+            "trusted by others",
+            "ignored"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Honesty earns trust."
         }
       ]
     },
@@ -712,6 +2019,224 @@
           "answer": 1,
           "hint": "Together.",
           "explain": "Faster progress."
+        },
+        {
+          "q": "Self-reliance means…",
+          "options": [
+            "depending on others for everything",
+            "begging",
+            "depending on yourself to meet your needs",
+            "being lazy"
+          ],
+          "answer": 2,
+          "hint": "Independence.",
+          "explain": "Self-dependence."
+        },
+        {
+          "q": "A group of farmers sharing tools shows…",
+          "options": [
+            "cooperation",
+            "greed",
+            "laziness",
+            "selfishness"
+          ],
+          "answer": 0,
+          "hint": "Teamwork.",
+          "explain": "Cooperation."
+        },
+        {
+          "q": "Skill acquisition helps youth to…",
+          "options": [
+            "depend on others",
+            "become lazy",
+            "commit crime",
+            "become self-reliant"
+          ],
+          "answer": 3,
+          "hint": "Skills.",
+          "explain": "Self-reliance."
+        },
+        {
+          "q": "Laziness leads to…",
+          "options": [
+            "poverty and dependence",
+            "wealth",
+            "self-reliance",
+            "success"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Poverty."
+        },
+        {
+          "q": "Cooperation in a class helps to…",
+          "options": [
+            "cause fights",
+            "waste time",
+            "achieve goals faster",
+            "lower grades"
+          ],
+          "answer": 2,
+          "hint": "Teamwork.",
+          "explain": "Achieve goals."
+        },
+        {
+          "q": "The dignity of labour means…",
+          "options": [
+            "only office work is good",
+            "all honest work is respectable",
+            "manual work is shameful",
+            "work is bad"
+          ],
+          "answer": 1,
+          "hint": "Respect.",
+          "explain": "Respect all work."
+        },
+        {
+          "q": "A self-reliant country produces…",
+          "options": [
+            "nothing",
+            "most of what it needs",
+            "only imports",
+            "only crude oil"
+          ],
+          "answer": 1,
+          "hint": "Economy.",
+          "explain": "Its own needs."
+        },
+        {
+          "q": "Which programme encourages youth to start businesses?",
+          "options": [
+            "exam malpractice",
+            "cultism",
+            "hoarding",
+            "youth empowerment and skill programmes"
+          ],
+          "answer": 3,
+          "hint": "Support.",
+          "explain": "Empowerment."
+        },
+        {
+          "q": "Which is a benefit of self-reliance?",
+          "options": [
+            "dependence",
+            "dignity and independence",
+            "poverty",
+            "laziness"
+          ],
+          "answer": 1,
+          "hint": "Benefit.",
+          "explain": "Dignity."
+        },
+        {
+          "q": "Begging when able to work goes against…",
+          "options": [
+            "dependence",
+            "laziness",
+            "self-reliance",
+            "greed"
+          ],
+          "answer": 2,
+          "hint": "Values.",
+          "explain": "Self-reliance."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Depending on yourself to meet your needs is…",
+          "options": [
+            "cooperation",
+            "dependence",
+            "self-reliance",
+            "laziness"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-reliance is independence."
+        },
+        {
+          "q": "Which shows self-reliance?",
+          "options": [
+            "a youth who begs daily",
+            "a person who depends on others",
+            "an idle adult",
+            "a student who learns a trade and earns a living"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Earning a living is self-reliance."
+        },
+        {
+          "q": "Learning a skill such as tailoring helps you to become…",
+          "options": [
+            "lazy",
+            "self-reliant",
+            "dependent",
+            "idle"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Skills build self-reliance."
+        },
+        {
+          "q": "Respecting all honest work is called…",
+          "options": [
+            "laziness",
+            "greed",
+            "dependence",
+            "dignity of labour"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "All honest work has dignity."
+        },
+        {
+          "q": "Which hinders self-reliance?",
+          "options": [
+            "hard work",
+            "laziness",
+            "saving",
+            "skill learning"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Laziness keeps people dependent."
+        },
+        {
+          "q": "A benefit of cooperation is that…",
+          "options": [
+            "tasks are done faster",
+            "people fight more",
+            "work is wasted",
+            "nothing gets done"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cooperation saves time."
+        },
+        {
+          "q": "A country that produces most of its own food is…",
+          "options": [
+            "self-reliant in food",
+            "dependent",
+            "lazy",
+            "poor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It meets its own needs."
+        },
+        {
+          "q": "Which shows cooperation in a community?",
+          "options": [
+            "stealing tools",
+            "refusing to help",
+            "sharing farm tools",
+            "fighting neighbours"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Sharing is cooperating."
         }
       ]
     },
@@ -810,6 +2335,224 @@
           "answer": 0,
           "hint": "Role models.",
           "explain": "Good examples."
+        },
+        {
+          "q": "Doing your homework without being reminded shows…",
+          "options": [
+            "laziness",
+            "indiscipline",
+            "self-discipline",
+            "greed"
+          ],
+          "answer": 2,
+          "hint": "Self-control.",
+          "explain": "Self-discipline."
+        },
+        {
+          "q": "Obeying your parents shows…",
+          "options": [
+            "pride",
+            "rudeness",
+            "indiscipline",
+            "obedience"
+          ],
+          "answer": 3,
+          "hint": "Respect.",
+          "explain": "Obedience."
+        },
+        {
+          "q": "Fighting in class is an act of…",
+          "options": [
+            "indiscipline",
+            "discipline",
+            "obedience",
+            "honesty"
+          ],
+          "answer": 0,
+          "hint": "Disorder.",
+          "explain": "Indiscipline."
+        },
+        {
+          "q": "Rewards for good behaviour help to…",
+          "options": [
+            "encourage indiscipline",
+            "cause fights",
+            "encourage discipline",
+            "waste time"
+          ],
+          "answer": 2,
+          "hint": "Motivation.",
+          "explain": "Encourage good behaviour."
+        },
+        {
+          "q": "Disobeying traffic rules can cause…",
+          "options": [
+            "accidents",
+            "safety",
+            "peace",
+            "order"
+          ],
+          "answer": 0,
+          "hint": "Danger.",
+          "explain": "Accidents."
+        },
+        {
+          "q": "A disciplined student…",
+          "options": [
+            "is always late",
+            "breaks rules",
+            "ignores teachers",
+            "manages time well"
+          ],
+          "answer": 3,
+          "hint": "Traits.",
+          "explain": "Good time management."
+        },
+        {
+          "q": "School rules are made to…",
+          "options": [
+            "punish students for fun",
+            "waste time",
+            "confuse students",
+            "keep order and safety"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Order."
+        },
+        {
+          "q": "Lateness to school is a sign of…",
+          "options": [
+            "discipline",
+            "indiscipline",
+            "honesty",
+            "patriotism"
+          ],
+          "answer": 1,
+          "hint": "Punctuality.",
+          "explain": "Indiscipline."
+        },
+        {
+          "q": "Indiscipline in society can lead to…",
+          "options": [
+            "peace",
+            "crime and disorder",
+            "development",
+            "unity"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Disorder."
+        },
+        {
+          "q": "Following instructions carefully shows…",
+          "options": [
+            "rebellion",
+            "pride",
+            "laziness",
+            "obedience"
+          ],
+          "answer": 3,
+          "hint": "Following.",
+          "explain": "Obedience."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Rewarding good behaviour helps to…",
+          "options": [
+            "encourage discipline",
+            "encourage fighting",
+            "waste time",
+            "cause lateness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rewards reinforce discipline."
+        },
+        {
+          "q": "Which is an act of indiscipline?",
+          "options": [
+            "writing on school walls",
+            "doing homework",
+            "greeting teachers",
+            "queuing patiently"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vandalism is indiscipline."
+        },
+        {
+          "q": "Doing the right thing without being forced shows…",
+          "options": [
+            "laziness",
+            "fear",
+            "self-discipline",
+            "indiscipline"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-discipline comes from within."
+        },
+        {
+          "q": "A result of indiscipline in school is…",
+          "options": [
+            "good grades",
+            "peace",
+            "poor results",
+            "order"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Indiscipline harms learning."
+        },
+        {
+          "q": "Who should set a good example of discipline for students?",
+          "options": [
+            "cultists",
+            "bullies",
+            "teachers and parents",
+            "nobody"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Role models teach discipline."
+        },
+        {
+          "q": "Which is a reward of discipline?",
+          "options": [
+            "punishment",
+            "success and respect",
+            "failure",
+            "disorder"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Discipline brings success."
+        },
+        {
+          "q": "Which helps to promote discipline?",
+          "options": [
+            "bad company",
+            "good role models",
+            "no rules",
+            "laziness"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Role models set examples."
+        },
+        {
+          "q": "Queueing patiently at the bank shows…",
+          "options": [
+            "indiscipline",
+            "greed",
+            "rudeness",
+            "orderliness"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Waiting your turn is disciplined."
         }
       ]
     },
@@ -908,6 +2651,224 @@
           "answer": 0,
           "hint": "Respect.",
           "explain": "Respect parents."
+        },
+        {
+          "q": "A polygamous family has…",
+          "options": [
+            "one wife only",
+            "one husband with more than one wife",
+            "no children",
+            "grandparents only"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "More than one wife."
+        },
+        {
+          "q": "A monogamous family has…",
+          "options": [
+            "many wives",
+            "no parents",
+            "one husband and one wife",
+            "many husbands"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "One spouse."
+        },
+        {
+          "q": "The father’s duty includes…",
+          "options": [
+            "neglecting children",
+            "abusing members",
+            "ignoring school fees",
+            "providing for the family"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Provide."
+        },
+        {
+          "q": "The mother’s duty includes…",
+          "options": [
+            "abandoning the home",
+            "ignoring children",
+            "caring for the family",
+            "fighting neighbours"
+          ],
+          "answer": 2,
+          "hint": "Role.",
+          "explain": "Care."
+        },
+        {
+          "q": "Children help the family by…",
+          "options": [
+            "doing household chores",
+            "breaking things",
+            "disobeying",
+            "fighting siblings"
+          ],
+          "answer": 0,
+          "hint": "Duty.",
+          "explain": "Chores."
+        },
+        {
+          "q": "Family is the…",
+          "options": [
+            "basic unit of society",
+            "largest organisation",
+            "government",
+            "school"
+          ],
+          "answer": 0,
+          "hint": "Society.",
+          "explain": "Basic unit."
+        },
+        {
+          "q": "A child who has lost both parents is an…",
+          "options": [
+            "adult",
+            "orphan",
+            "uncle",
+            "elder"
+          ],
+          "answer": 1,
+          "hint": "Term.",
+          "explain": "Orphan."
+        },
+        {
+          "q": "Children learn values first from…",
+          "options": [
+            "the family",
+            "the internet",
+            "the market",
+            "strangers"
+          ],
+          "answer": 0,
+          "hint": "Socialisation.",
+          "explain": "Family."
+        },
+        {
+          "q": "A family meeting helps to…",
+          "options": [
+            "create quarrels",
+            "waste time",
+            "hide problems",
+            "solve problems together"
+          ],
+          "answer": 3,
+          "hint": "Communication.",
+          "explain": "Solve problems."
+        },
+        {
+          "q": "Domestic violence is…",
+          "options": [
+            "acceptable",
+            "a family tradition",
+            "wrong and should be reported",
+            "good discipline"
+          ],
+          "answer": 2,
+          "hint": "Abuse.",
+          "explain": "Wrong."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which shows a child’s duty at home?",
+          "options": [
+            "breaking things",
+            "helping with chores",
+            "disobeying parents",
+            "wasting food"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Children help at home."
+        },
+        {
+          "q": "Who is a child’s first teacher?",
+          "options": [
+            "the President",
+            "the parents",
+            "a stranger",
+            "the internet"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Parents teach first."
+        },
+        {
+          "q": "A family with one husband and one wife is…",
+          "options": [
+            "polygamous",
+            "extended",
+            "monogamous",
+            "single-parent"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Monogamy means one spouse."
+        },
+        {
+          "q": "A duty of parents is to…",
+          "options": [
+            "provide food, shelter and education",
+            "abandon children",
+            "ignore school fees",
+            "refuse care"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Parents provide for children."
+        },
+        {
+          "q": "The family is the…",
+          "options": [
+            "largest arm of government",
+            "only school",
+            "basic unit of society",
+            "market"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Society is built on families."
+        },
+        {
+          "q": "Which is a duty of a child?",
+          "options": [
+            "respecting parents and elders",
+            "disobeying parents",
+            "fighting siblings",
+            "wasting food"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Children should show respect."
+        },
+        {
+          "q": "A child without parents is an…",
+          "options": [
+            "elder",
+            "in-law",
+            "orphan",
+            "ward chief"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "An orphan has lost both parents."
+        },
+        {
+          "q": "Violence between family members should be…",
+          "options": [
+            "kept secret",
+            "encouraged",
+            "ignored",
+            "reported to a trusted adult or the police"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Domestic violence must be reported."
         }
       ]
     },
@@ -1006,6 +2967,224 @@
           "answer": 2,
           "hint": "Aid.",
           "explain": "Red Cross."
+        },
+        {
+          "q": "Cleaning the village market together is…",
+          "options": [
+            "community service",
+            "trading",
+            "cultism",
+            "hoarding"
+          ],
+          "answer": 0,
+          "hint": "Service.",
+          "explain": "Community service."
+        },
+        {
+          "q": "A volunteer is someone who…",
+          "options": [
+            "demands high pay",
+            "offers to serve without pay",
+            "refuses to help",
+            "works only for profit"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Serves freely."
+        },
+        {
+          "q": "Monthly environmental sanitation is an example of…",
+          "options": [
+            "punishment",
+            "trading",
+            "community service",
+            "election"
+          ],
+          "answer": 2,
+          "hint": "Service.",
+          "explain": "Cleaning the community."
+        },
+        {
+          "q": "The NYSC scheme was set up in…",
+          "options": [
+            "1960",
+            "1999",
+            "1973",
+            "1914"
+          ],
+          "answer": 2,
+          "hint": "Date.",
+          "explain": "1973."
+        },
+        {
+          "q": "Donating blood helps to…",
+          "options": [
+            "waste blood",
+            "spread disease",
+            "save lives",
+            "cause harm"
+          ],
+          "answer": 2,
+          "hint": "Health.",
+          "explain": "Save lives."
+        },
+        {
+          "q": "The Red Cross helps people during…",
+          "options": [
+            "elections only",
+            "football matches",
+            "exams",
+            "emergencies and disasters"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Emergencies."
+        },
+        {
+          "q": "Community service builds…",
+          "options": [
+            "conflict",
+            "unity and a sense of belonging",
+            "laziness",
+            "hatred"
+          ],
+          "answer": 1,
+          "hint": "Value.",
+          "explain": "Unity."
+        },
+        {
+          "q": "Teaching younger pupils to read for free is…",
+          "options": [
+            "trading",
+            "cheating",
+            "hoarding",
+            "volunteering"
+          ],
+          "answer": 3,
+          "hint": "Service.",
+          "explain": "Volunteering."
+        },
+        {
+          "q": "Visiting an orphanage to help shows…",
+          "options": [
+            "compassion",
+            "greed",
+            "pride",
+            "laziness"
+          ],
+          "answer": 0,
+          "hint": "Kindness.",
+          "explain": "Compassion."
+        },
+        {
+          "q": "NYSC members serve for…",
+          "options": [
+            "five years",
+            "one month",
+            "one year",
+            "ten years"
+          ],
+          "answer": 2,
+          "hint": "Duration.",
+          "explain": "One year."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Why do people volunteer?",
+          "options": [
+            "to help others and the community",
+            "to get rich",
+            "to avoid school",
+            "to gain power"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Volunteers serve others."
+        },
+        {
+          "q": "Which is an example of community service?",
+          "options": [
+            "clearing a blocked drain in your street",
+            "stealing from a market",
+            "fighting neighbours",
+            "dumping refuse"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cleaning helps the community."
+        },
+        {
+          "q": "The NYSC scheme lasts for…",
+          "options": [
+            "six months",
+            "three years",
+            "one week",
+            "one year"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NYSC service is one year."
+        },
+        {
+          "q": "Donating blood is a way of…",
+          "options": [
+            "making money",
+            "saving lives",
+            "wasting time",
+            "spreading disease"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Blood saves lives."
+        },
+        {
+          "q": "A humanitarian organisation that helps in disasters is the…",
+          "options": [
+            "EFCC",
+            "INEC",
+            "Red Cross",
+            "NDLEA"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The Red Cross gives aid."
+        },
+        {
+          "q": "Community service helps young people to…",
+          "options": [
+            "develop responsibility",
+            "become lazy",
+            "hate others",
+            "drop out of school"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Service builds responsibility."
+        },
+        {
+          "q": "Helping old people in your street with errands is…",
+          "options": [
+            "volunteering",
+            "trading",
+            "cultism",
+            "bribery"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Helping freely is volunteering."
+        },
+        {
+          "q": "Environmental sanitation exercises help to…",
+          "options": [
+            "keep communities clean",
+            "spread disease",
+            "block drains",
+            "litter streets"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sanitation keeps areas clean."
         }
       ]
     },
@@ -1104,6 +3283,224 @@
           "answer": 1,
           "hint": "Rights chapter.",
           "explain": "IV."
+        },
+        {
+          "q": "A written constitution is…",
+          "options": [
+            "unwritten",
+            "written in one document",
+            "only spoken",
+            "secret"
+          ],
+          "answer": 1,
+          "hint": "Form.",
+          "explain": "One document."
+        },
+        {
+          "q": "A flexible constitution is…",
+          "options": [
+            "very hard to amend",
+            "easy to amend",
+            "never amended",
+            "unwritten always"
+          ],
+          "answer": 1,
+          "hint": "Change.",
+          "explain": "Easy to change."
+        },
+        {
+          "q": "Changing part of a constitution is…",
+          "options": [
+            "election",
+            "amendment",
+            "impeachment",
+            "veto"
+          ],
+          "answer": 1,
+          "hint": "Process.",
+          "explain": "Amendment."
+        },
+        {
+          "q": "Nigeria’s first constitution after independence was in…",
+          "options": [
+            "1999",
+            "1960",
+            "1979",
+            "1914"
+          ],
+          "answer": 1,
+          "hint": "History.",
+          "explain": "1960."
+        },
+        {
+          "q": "A federal constitution shares power between…",
+          "options": [
+            "the army and police",
+            "central and state governments",
+            "parents and children",
+            "teachers and pupils"
+          ],
+          "answer": 1,
+          "hint": "Federalism.",
+          "explain": "Central and states."
+        },
+        {
+          "q": "A constitution protects…",
+          "options": [
+            "only leaders",
+            "citizens’ rights",
+            "only foreigners",
+            "nobody"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Rights."
+        },
+        {
+          "q": "Any law that conflicts with the constitution is…",
+          "options": [
+            "void (invalid)",
+            "stronger",
+            "automatically valid",
+            "a new constitution"
+          ],
+          "answer": 0,
+          "hint": "Supremacy.",
+          "explain": "Void."
+        },
+        {
+          "q": "The 1999 Constitution provides for a…",
+          "options": [
+            "parliamentary system",
+            "monarchy",
+            "presidential system",
+            "military rule"
+          ],
+          "answer": 2,
+          "hint": "System.",
+          "explain": "Presidential."
+        },
+        {
+          "q": "A constitution is made by a…",
+          "options": [
+            "market union",
+            "football club",
+            "constituent assembly",
+            "school"
+          ],
+          "answer": 2,
+          "hint": "Making.",
+          "explain": "Constituent assembly."
+        },
+        {
+          "q": "The Constitution of 1979 introduced the…",
+          "options": [
+            "colonial rule",
+            "military rule",
+            "parliamentary system",
+            "presidential system"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "Presidential."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A constitution is…",
+          "options": [
+            "a list of school rules",
+            "the body of basic laws of a country",
+            "a newspaper",
+            "a bank account"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It sets out basic laws."
+        },
+        {
+          "q": "Changing the constitution is called…",
+          "options": [
+            "veto",
+            "amendment",
+            "impeachment",
+            "election"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Amendments change it."
+        },
+        {
+          "q": "A constitution that is easy to change is…",
+          "options": [
+            "rigid",
+            "unwritten",
+            "federal",
+            "flexible"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Flexible constitutions change easily."
+        },
+        {
+          "q": "Which constitution introduced the presidential system in Nigeria?",
+          "options": [
+            "1960",
+            "1979",
+            "1963",
+            "1922"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The 1979 Constitution was presidential."
+        },
+        {
+          "q": "Nigeria’s first constitution after independence was the…",
+          "options": [
+            "1999 Constitution",
+            "1979 Constitution",
+            "1960 Independence Constitution",
+            "1914 Constitution"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "1960 at independence."
+        },
+        {
+          "q": "A law that conflicts with the constitution is…",
+          "options": [
+            "void",
+            "superior",
+            "automatic",
+            "permanent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The constitution is supreme."
+        },
+        {
+          "q": "Nigeria became a republic in…",
+          "options": [
+            "1960",
+            "1999",
+            "1914",
+            "1963"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The Republican Constitution was 1963."
+        },
+        {
+          "q": "Federalism shares power between…",
+          "options": [
+            "the federal and state governments",
+            "the army and police",
+            "the courts and the press",
+            "parents and teachers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Power is divided between tiers."
         }
       ]
     },
@@ -1202,6 +3599,224 @@
           "answer": 2,
           "hint": "President.",
           "explain": "Veto."
+        },
+        {
+          "q": "Nigeria’s legislature at federal level is the…",
+          "options": [
+            "Supreme Court",
+            "Federal Executive Council",
+            "National Assembly",
+            "INEC"
+          ],
+          "answer": 2,
+          "hint": "Federal.",
+          "explain": "National Assembly."
+        },
+        {
+          "q": "The House of Representatives has how many members?",
+          "options": [
+            "109",
+            "36",
+            "360",
+            "774"
+          ],
+          "answer": 2,
+          "hint": "Numbers.",
+          "explain": "360."
+        },
+        {
+          "q": "Separation of powers means…",
+          "options": [
+            "each arm has its own functions",
+            "one person holds all power",
+            "the army rules",
+            "there are no courts"
+          ],
+          "answer": 0,
+          "hint": "Principle.",
+          "explain": "Separate functions."
+        },
+        {
+          "q": "Removing a president through the legislature is…",
+          "options": [
+            "impeachment",
+            "veto",
+            "election",
+            "amendment"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "Impeachment."
+        },
+        {
+          "q": "Judges interpret…",
+          "options": [
+            "laws",
+            "songs",
+            "dances",
+            "maps"
+          ],
+          "answer": 0,
+          "hint": "Judiciary.",
+          "explain": "Laws."
+        },
+        {
+          "q": "A bill becomes law after…",
+          "options": [
+            "the police approve it",
+            "it is printed",
+            "the President signs it (assent)",
+            "one senator agrees"
+          ],
+          "answer": 2,
+          "hint": "Process.",
+          "explain": "Assent."
+        },
+        {
+          "q": "Ministers are part of the…",
+          "options": [
+            "judiciary",
+            "executive",
+            "legislature",
+            "press"
+          ],
+          "answer": 1,
+          "hint": "Executive.",
+          "explain": "Executive."
+        },
+        {
+          "q": "The head of the judiciary is the…",
+          "options": [
+            "President",
+            "Senate President",
+            "Chief Justice of Nigeria",
+            "Speaker"
+          ],
+          "answer": 2,
+          "hint": "Judiciary.",
+          "explain": "CJN."
+        },
+        {
+          "q": "The Speaker heads the…",
+          "options": [
+            "House of Representatives",
+            "Senate",
+            "Supreme Court",
+            "cabinet"
+          ],
+          "answer": 0,
+          "hint": "Leader.",
+          "explain": "House."
+        },
+        {
+          "q": "Checks and balances help to…",
+          "options": [
+            "increase abuse",
+            "remove courts",
+            "stop elections",
+            "prevent abuse of power"
+          ],
+          "answer": 3,
+          "hint": "Control.",
+          "explain": "Limit power."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which arm of government interprets the law?",
+          "options": [
+            "legislature",
+            "executive",
+            "judiciary",
+            "civil service"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Courts interpret laws."
+        },
+        {
+          "q": "Nigeria’s National Assembly has two chambers: the Senate and the…",
+          "options": [
+            "Supreme Court",
+            "Federal Executive Council",
+            "INEC",
+            "House of Representatives"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is bicameral."
+        },
+        {
+          "q": "Each state elects how many senators?",
+          "options": [
+            "1",
+            "3",
+            "5",
+            "10"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Every state has three senators."
+        },
+        {
+          "q": "The head of the Senate is the…",
+          "options": [
+            "Senate President",
+            "Speaker",
+            "Chief Justice",
+            "Vice President"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The Senate President leads the Senate."
+        },
+        {
+          "q": "Removing a president by the legislature is called…",
+          "options": [
+            "veto",
+            "assent",
+            "amendment",
+            "impeachment"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Impeachment removes officials."
+        },
+        {
+          "q": "The head of Nigeria’s judiciary is the…",
+          "options": [
+            "Chief Justice of Nigeria",
+            "President",
+            "Attorney-General only",
+            "Speaker"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The CJN heads the judiciary."
+        },
+        {
+          "q": "A proposed law before it is passed is a…",
+          "options": [
+            "bill",
+            "act",
+            "decree",
+            "verdict"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bills become acts."
+        },
+        {
+          "q": "Dividing power among the three arms is called…",
+          "options": [
+            "concentration of power",
+            "separation of powers",
+            "military rule",
+            "federal character"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Each arm has distinct powers."
         }
       ]
     },
@@ -1300,6 +3915,224 @@
           "answer": 0,
           "hint": "LGA.",
           "explain": "Chairman."
+        },
+        {
+          "q": "The federal government controls…",
+          "options": [
+            "street markets",
+            "village shrines",
+            "defence and foreign affairs",
+            "local schools only"
+          ],
+          "answer": 2,
+          "hint": "Exclusive list.",
+          "explain": "National matters."
+        },
+        {
+          "q": "The state legislature is the…",
+          "options": [
+            "Senate",
+            "National Assembly",
+            "House of Assembly",
+            "Supreme Court"
+          ],
+          "answer": 2,
+          "hint": "State.",
+          "explain": "House of Assembly."
+        },
+        {
+          "q": "Matters both federal and state can handle are on the…",
+          "options": [
+            "exclusive list",
+            "residual list",
+            "concurrent list",
+            "shopping list"
+          ],
+          "answer": 2,
+          "hint": "Lists.",
+          "explain": "Concurrent."
+        },
+        {
+          "q": "Matters left to states only are on the…",
+          "options": [
+            "exclusive list",
+            "residual list",
+            "concurrent list",
+            "final list"
+          ],
+          "answer": 1,
+          "hint": "Lists.",
+          "explain": "Residual."
+        },
+        {
+          "q": "Local governments are close to the…",
+          "options": [
+            "foreign countries",
+            "United Nations",
+            "grassroots",
+            "Supreme Court"
+          ],
+          "answer": 2,
+          "hint": "Level.",
+          "explain": "Grassroots."
+        },
+        {
+          "q": "A local government collects…",
+          "options": [
+            "customs duties",
+            "income tax on oil",
+            "foreign aid",
+            "market and motor park fees"
+          ],
+          "answer": 3,
+          "hint": "Revenue.",
+          "explain": "Local fees."
+        },
+        {
+          "q": "Councillors make bye-laws for the…",
+          "options": [
+            "Senate",
+            "federal government",
+            "local government",
+            "Supreme Court"
+          ],
+          "answer": 2,
+          "hint": "Local.",
+          "explain": "Local government."
+        },
+        {
+          "q": "The deputy governor assists the…",
+          "options": [
+            "governor",
+            "President",
+            "Senate President",
+            "Speaker"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Governor."
+        },
+        {
+          "q": "Primary health care is mainly the duty of…",
+          "options": [
+            "federal government only",
+            "the Senate",
+            "the army",
+            "local government"
+          ],
+          "answer": 3,
+          "hint": "Services.",
+          "explain": "Local."
+        },
+        {
+          "q": "Currency is on the…",
+          "options": [
+            "exclusive list",
+            "residual list",
+            "concurrent list",
+            "local list"
+          ],
+          "answer": 0,
+          "hint": "Lists.",
+          "explain": "Exclusive."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many tiers of government does Nigeria have?",
+          "options": [
+            "two",
+            "four",
+            "five",
+            "three"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Federal, state and local."
+        },
+        {
+          "q": "Who heads a local government council?",
+          "options": [
+            "the governor",
+            "the president",
+            "the chairman",
+            "the senator"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Council chairmen head LGAs."
+        },
+        {
+          "q": "The second-in-command of a state is the…",
+          "options": [
+            "speaker",
+            "deputy governor",
+            "senator",
+            "chairman"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The deputy governor assists the governor."
+        },
+        {
+          "q": "Matters handled by both federal and state governments are on the…",
+          "options": [
+            "exclusive list",
+            "residual list",
+            "concurrent list",
+            "final list"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Shared matters are concurrent."
+        },
+        {
+          "q": "The law-making body of a state is the…",
+          "options": [
+            "Senate",
+            "House of Assembly",
+            "Supreme Court",
+            "Federal Executive Council"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "States have Houses of Assembly."
+        },
+        {
+          "q": "Which tier of government is closest to the people?",
+          "options": [
+            "local government",
+            "federal government",
+            "United Nations",
+            "Supreme Court"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Local government is at the grassroots."
+        },
+        {
+          "q": "Members of a local government council are…",
+          "options": [
+            "senators",
+            "councillors",
+            "ministers",
+            "governors"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Councillors make bye-laws."
+        },
+        {
+          "q": "Issuing currency is the duty of the…",
+          "options": [
+            "local government",
+            "state government",
+            "federal government",
+            "ward council"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Currency is on the exclusive list."
         }
       ]
     },
@@ -1398,6 +4231,224 @@
           "answer": 0,
           "hint": "Private.",
           "explain": "Vote is private."
+        },
+        {
+          "q": "Voter registration allows a citizen to…",
+          "options": [
+            "avoid tax",
+            "skip school",
+            "become a judge",
+            "vote in elections"
+          ],
+          "answer": 3,
+          "hint": "Register.",
+          "explain": "Vote."
+        },
+        {
+          "q": "The candidate with the most votes in a simple-majority election…",
+          "options": [
+            "loses",
+            "must leave the country",
+            "wins",
+            "is arrested"
+          ],
+          "answer": 2,
+          "hint": "Rule.",
+          "explain": "Wins."
+        },
+        {
+          "q": "Rigging an election is…",
+          "options": [
+            "a civic duty",
+            "a crime",
+            "legal",
+            "encouraged"
+          ],
+          "answer": 1,
+          "hint": "Fraud.",
+          "explain": "Crime."
+        },
+        {
+          "q": "A by-election is held to…",
+          "options": [
+            "elect all leaders",
+            "fill a vacant seat",
+            "change the constitution",
+            "choose judges"
+          ],
+          "answer": 1,
+          "hint": "Special.",
+          "explain": "Fill a vacancy."
+        },
+        {
+          "q": "Campaigns are used by candidates to…",
+          "options": [
+            "rig votes",
+            "tell voters their plans",
+            "attack voters",
+            "buy votes"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Share plans."
+        },
+        {
+          "q": "The area a representative serves is a…",
+          "options": [
+            "country",
+            "continent",
+            "constituency",
+            "ocean"
+          ],
+          "answer": 2,
+          "hint": "Area.",
+          "explain": "Constituency."
+        },
+        {
+          "q": "Electoral violence…",
+          "options": [
+            "improves elections",
+            "is legal",
+            "discourages people from voting",
+            "is peaceful"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Discourages voting."
+        },
+        {
+          "q": "Election observers…",
+          "options": [
+            "watch elections to check fairness",
+            "rig votes",
+            "count money",
+            "campaign"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Monitor fairness."
+        },
+        {
+          "q": "A voter must be at least…",
+          "options": [
+            "12 years old",
+            "16 years old",
+            "18 years old",
+            "30 years old"
+          ],
+          "answer": 2,
+          "hint": "Age.",
+          "explain": "18."
+        },
+        {
+          "q": "Results are announced by the…",
+          "options": [
+            "police",
+            "returning officer (INEC)",
+            "party leader",
+            "newspaper only"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Returning officer."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A candidate in a simple-majority election wins by getting…",
+          "options": [
+            "the most votes",
+            "the fewest votes",
+            "the oldest supporters",
+            "police approval"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Most votes wins."
+        },
+        {
+          "q": "The minimum age for voting in Nigeria is…",
+          "options": [
+            "18",
+            "16",
+            "21",
+            "25"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Voting age is 18."
+        },
+        {
+          "q": "An election held to fill a vacant seat is a…",
+          "options": [
+            "general election",
+            "by-election",
+            "primary election",
+            "referendum"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "By-elections fill vacancies."
+        },
+        {
+          "q": "Accepting money to vote for a candidate is…",
+          "options": [
+            "vote buying",
+            "campaigning",
+            "voting",
+            "registering"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Vote buying is illegal."
+        },
+        {
+          "q": "The area represented by a legislator is a…",
+          "options": [
+            "constituency",
+            "state",
+            "ward only",
+            "region"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Legislators represent constituencies."
+        },
+        {
+          "q": "People who watch elections to ensure fairness are…",
+          "options": [
+            "observers",
+            "riggers",
+            "thugs",
+            "voters only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Observers monitor elections."
+        },
+        {
+          "q": "A vote by all citizens on one important question is a…",
+          "options": [
+            "by-election",
+            "primary",
+            "referendum",
+            "impeachment"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Referendums decide issues directly."
+        },
+        {
+          "q": "Before voting, a citizen must…",
+          "options": [
+            "pay a bribe",
+            "join a party",
+            "be 30 years old",
+            "register as a voter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Registration comes first."
         }
       ]
     },
@@ -1496,6 +4547,224 @@
           "answer": 1,
           "hint": "Elections.",
           "explain": "INEC."
+        },
+        {
+          "q": "Political parties aim to…",
+          "options": [
+            "only protest",
+            "only help workers",
+            "run schools",
+            "win elections and form government"
+          ],
+          "answer": 3,
+          "hint": "Aim.",
+          "explain": "Win power."
+        },
+        {
+          "q": "A one-party state has…",
+          "options": [
+            "only one legal party",
+            "two parties",
+            "many parties",
+            "no government"
+          ],
+          "answer": 0,
+          "hint": "System.",
+          "explain": "One party."
+        },
+        {
+          "q": "A multi-party system has…",
+          "options": [
+            "one party",
+            "no parties",
+            "only pressure groups",
+            "many political parties"
+          ],
+          "answer": 3,
+          "hint": "System.",
+          "explain": "Many parties."
+        },
+        {
+          "q": "The NLC is a…",
+          "options": [
+            "political party",
+            "court",
+            "pressure group for workers",
+            "bank"
+          ],
+          "answer": 2,
+          "hint": "Group.",
+          "explain": "Labour pressure group."
+        },
+        {
+          "q": "A strike is a method used by…",
+          "options": [
+            "courts",
+            "the President only",
+            "pressure groups (unions)",
+            "INEC"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Unions."
+        },
+        {
+          "q": "A party that is not in power is the…",
+          "options": [
+            "ruling party",
+            "judiciary",
+            "civil service",
+            "opposition"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Opposition."
+        },
+        {
+          "q": "Pressure groups do not aim to…",
+          "options": [
+            "influence policy",
+            "protect members",
+            "hold protests",
+            "form a government"
+          ],
+          "answer": 3,
+          "hint": "Difference.",
+          "explain": "They don’t seek office."
+        },
+        {
+          "q": "Party candidates are chosen in…",
+          "options": [
+            "general elections",
+            "party primaries",
+            "referendums",
+            "courts"
+          ],
+          "answer": 1,
+          "hint": "Selection.",
+          "explain": "Primaries."
+        },
+        {
+          "q": "A political party’s symbol is its…",
+          "options": [
+            "constitution",
+            "manifesto",
+            "logo",
+            "slogan only"
+          ],
+          "answer": 2,
+          "hint": "Identity.",
+          "explain": "Logo."
+        },
+        {
+          "q": "The NMA is a pressure group for…",
+          "options": [
+            "doctors",
+            "teachers",
+            "lawyers",
+            "farmers"
+          ],
+          "answer": 0,
+          "hint": "Group.",
+          "explain": "Doctors."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A party’s written programme of what it will do in power is its…",
+          "options": [
+            "constitution",
+            "logo",
+            "manifesto",
+            "slogan"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The manifesto states plans."
+        },
+        {
+          "q": "The party that wins and forms the government is the…",
+          "options": [
+            "ruling party",
+            "opposition",
+            "pressure group",
+            "civil service"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The ruling party governs."
+        },
+        {
+          "q": "Which group tries to influence government without seeking power?",
+          "options": [
+            "political party",
+            "judiciary",
+            "pressure group",
+            "cabinet"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pressure groups influence policy."
+        },
+        {
+          "q": "The NLC is a pressure group representing…",
+          "options": [
+            "workers",
+            "doctors only",
+            "students only",
+            "traders only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "NLC is the Nigeria Labour Congress."
+        },
+        {
+          "q": "Political parties in Nigeria are registered by…",
+          "options": [
+            "CBN",
+            "NDLEA",
+            "SON",
+            "INEC"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "INEC registers parties."
+        },
+        {
+          "q": "A system with many political parties is…",
+          "options": [
+            "one-party",
+            "multi-party",
+            "no-party",
+            "military"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Many parties compete."
+        },
+        {
+          "q": "Workers stopping work to press demands is a…",
+          "options": [
+            "campaign",
+            "election",
+            "census",
+            "strike"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Strikes are a pressure method."
+        },
+        {
+          "q": "Parties choose their candidates through…",
+          "options": [
+            "referendums",
+            "by-elections",
+            "court cases",
+            "primaries"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Primaries pick candidates."
         }
       ]
     },
@@ -1594,6 +4863,224 @@
           "answer": 2,
           "hint": "Suspicious.",
           "explain": "No documents."
+        },
+        {
+          "q": "Human trafficking is…",
+          "options": [
+            "travelling for holidays",
+            "going to school",
+            "moving people by force or deceit to exploit them",
+            "visiting family"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Exploitation."
+        },
+        {
+          "q": "Child labour is work that…",
+          "options": [
+            "is light chores at home",
+            "is school homework",
+            "harms a child’s health or schooling",
+            "is play"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Harmful work."
+        },
+        {
+          "q": "Hawking during school hours is a form of…",
+          "options": [
+            "education",
+            "child labour",
+            "play",
+            "volunteering"
+          ],
+          "answer": 1,
+          "hint": "Example.",
+          "explain": "Child labour."
+        },
+        {
+          "q": "Trafficked people are often used for…",
+          "options": [
+            "forced labour and sexual exploitation",
+            "free education",
+            "holidays",
+            "sport"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Exploitation."
+        },
+        {
+          "q": "A way to prevent trafficking is…",
+          "options": [
+            "ignoring strangers’ promises only sometimes",
+            "public awareness",
+            "secret travel",
+            "dropping out"
+          ],
+          "answer": 1,
+          "hint": "Prevention.",
+          "explain": "Awareness."
+        },
+        {
+          "q": "Poverty makes families…",
+          "options": [
+            "immune to trafficking",
+            "rich",
+            "vulnerable to traffickers",
+            "safe"
+          ],
+          "answer": 2,
+          "hint": "Cause.",
+          "explain": "Vulnerable."
+        },
+        {
+          "q": "Children should be in…",
+          "options": [
+            "factories",
+            "mines",
+            "markets all day",
+            "school"
+          ],
+          "answer": 3,
+          "hint": "Right.",
+          "explain": "School."
+        },
+        {
+          "q": "Suspected trafficking should be reported to…",
+          "options": [
+            "NAPTIP or the police",
+            "the trafficker",
+            "nobody",
+            "social media only"
+          ],
+          "answer": 0,
+          "hint": "Action.",
+          "explain": "Report."
+        },
+        {
+          "q": "Unemployment can make young people…",
+          "options": [
+            "fall for fake job offers",
+            "immune to trafficking",
+            "rich",
+            "safe"
+          ],
+          "answer": 0,
+          "hint": "Cause.",
+          "explain": "Fall for offers."
+        },
+        {
+          "q": "Child domestic servants who are denied school suffer from…",
+          "options": [
+            "good care",
+            "education",
+            "child labour",
+            "play"
+          ],
+          "answer": 2,
+          "hint": "Abuse.",
+          "explain": "Child labour."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Trafficked people are often forced into…",
+          "options": [
+            "free education",
+            "forced labour",
+            "holidays",
+            "scholarships"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Traffickers exploit victims."
+        },
+        {
+          "q": "NAPTIP was established in…",
+          "options": [
+            "1960",
+            "1979",
+            "2019",
+            "2003"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NAPTIP began in 2003."
+        },
+        {
+          "q": "Which is NOT child labour?",
+          "options": [
+            "helping wash plates after dinner",
+            "working in a quarry all day",
+            "hawking during school hours",
+            "working as a full-time house help"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light chores are not child labour."
+        },
+        {
+          "q": "A major cause of child labour is…",
+          "options": [
+            "wealth",
+            "poverty",
+            "education",
+            "good health"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Poor families send children to work."
+        },
+        {
+          "q": "A child hawking during school hours is a victim of…",
+          "options": [
+            "child labour",
+            "education",
+            "play",
+            "volunteering"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Children should be in school."
+        },
+        {
+          "q": "A promise of a well-paid job abroad with no papers may be a sign of…",
+          "options": [
+            "good luck",
+            "scholarship",
+            "trafficking",
+            "government job"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fake offers lure victims."
+        },
+        {
+          "q": "Poor families are at risk of trafficking because they…",
+          "options": [
+            "may accept false offers of help",
+            "are always protected",
+            "have too much money",
+            "never travel"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Poverty makes people vulnerable."
+        },
+        {
+          "q": "A way to prevent human trafficking is…",
+          "options": [
+            "ignoring it",
+            "keeping it secret",
+            "educating people about it",
+            "encouraging illegal travel"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Awareness prevents trafficking."
         }
       ]
     },
@@ -1692,6 +5179,224 @@
           "answer": 0,
           "hint": "Peers.",
           "explain": "Influence from peers."
+        },
+        {
+          "q": "Cult members often use…",
+          "options": [
+            "open meetings",
+            "peaceful debates",
+            "secret oaths and violence",
+            "voting"
+          ],
+          "answer": 2,
+          "hint": "Methods.",
+          "explain": "Secrecy and violence."
+        },
+        {
+          "q": "Joining a cult can lead to…",
+          "options": [
+            "scholarships",
+            "good grades",
+            "expulsion and imprisonment",
+            "prizes"
+          ],
+          "answer": 2,
+          "hint": "Consequences.",
+          "explain": "Expulsion and jail."
+        },
+        {
+          "q": "Bullying is…",
+          "options": [
+            "repeatedly hurting someone weaker",
+            "helping others",
+            "sharing",
+            "playing fairly"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Repeated harm."
+        },
+        {
+          "q": "A safe way to handle a threat is to…",
+          "options": [
+            "fight back with weapons",
+            "keep quiet",
+            "join a gang",
+            "tell a teacher or parent"
+          ],
+          "answer": 3,
+          "hint": "Action.",
+          "explain": "Tell an adult."
+        },
+        {
+          "q": "Good extracurricular activities help students to…",
+          "options": [
+            "join cults",
+            "avoid bad groups",
+            "fight",
+            "skip school"
+          ],
+          "answer": 1,
+          "hint": "Prevention.",
+          "explain": "Stay busy."
+        },
+        {
+          "q": "Carrying weapons to school is…",
+          "options": [
+            "dangerous and against the rules",
+            "allowed",
+            "brave",
+            "required"
+          ],
+          "answer": 0,
+          "hint": "Rules.",
+          "explain": "Dangerous."
+        },
+        {
+          "q": "Cultism in schools is mainly a problem in…",
+          "options": [
+            "nursery schools only",
+            "secondary schools and universities",
+            "markets only",
+            "churches only"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Higher schools."
+        },
+        {
+          "q": "Violence affects a community by…",
+          "options": [
+            "creating peace",
+            "improving trade",
+            "building unity",
+            "causing fear and injury"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Fear and injury."
+        },
+        {
+          "q": "Gangs often recruit young people through…",
+          "options": [
+            "school prizes",
+            "sports scholarships",
+            "false promises of power and money",
+            "church choirs"
+          ],
+          "answer": 2,
+          "hint": "Recruitment.",
+          "explain": "False promises."
+        },
+        {
+          "q": "A good way to settle disagreements is…",
+          "options": [
+            "fighting",
+            "cultism",
+            "dialogue",
+            "revenge"
+          ],
+          "answer": 2,
+          "hint": "Peace.",
+          "explain": "Talking."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Students caught in cult activities may be…",
+          "options": [
+            "rewarded",
+            "expelled and prosecuted",
+            "promoted",
+            "given prizes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cultism carries severe penalties."
+        },
+        {
+          "q": "A consequence of joining a cult is…",
+          "options": [
+            "a scholarship",
+            "expulsion from school",
+            "good grades",
+            "safety"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cultists are expelled."
+        },
+        {
+          "q": "If you see a classmate being bullied, you should…",
+          "options": [
+            "join in",
+            "laugh",
+            "report it to a teacher",
+            "record it for fun"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Report bullying."
+        },
+        {
+          "q": "If someone threatens you, you should…",
+          "options": [
+            "tell a trusted adult or the police",
+            "fight them",
+            "keep it secret",
+            "join their group"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Report threats."
+        },
+        {
+          "q": "Which helps students avoid cultism?",
+          "options": [
+            "choosing good friends",
+            "joining secret groups",
+            "skipping class",
+            "carrying weapons"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Good friends keep you safe."
+        },
+        {
+          "q": "Carrying a knife to school is…",
+          "options": [
+            "dangerous and against school rules",
+            "allowed",
+            "required",
+            "brave"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Weapons are banned."
+        },
+        {
+          "q": "Joining clubs such as debate or sports helps students to…",
+          "options": [
+            "join cults",
+            "skip classes",
+            "stay away from bad groups",
+            "fight"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Healthy activities keep students busy."
+        },
+        {
+          "q": "A peaceful way to settle a disagreement is…",
+          "options": [
+            "talking it over",
+            "fighting",
+            "revenge",
+            "joining a gang"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dialogue solves disputes."
         }
       ]
     },
@@ -1790,6 +5495,224 @@
           "answer": 3,
           "hint": "Waste.",
           "explain": "Poor services."
+        },
+        {
+          "q": "Giving money to influence an official is…",
+          "options": [
+            "charity",
+            "tax",
+            "bribery",
+            "savings"
+          ],
+          "answer": 2,
+          "hint": "Corruption.",
+          "explain": "Bribery."
+        },
+        {
+          "q": "ICPC stands for Independent Corrupt Practices and Other Related Offences…",
+          "options": [
+            "Council",
+            "Committee",
+            "Commission",
+            "Court"
+          ],
+          "answer": 2,
+          "hint": "Name.",
+          "explain": "Commission."
+        },
+        {
+          "q": "EFCC stands for Economic and Financial Crimes…",
+          "options": [
+            "Council",
+            "Commission",
+            "Club",
+            "Committee"
+          ],
+          "answer": 1,
+          "hint": "Name.",
+          "explain": "Commission."
+        },
+        {
+          "q": "Inflating contract prices is…",
+          "options": [
+            "honesty",
+            "corruption",
+            "hard work",
+            "good accounting"
+          ],
+          "answer": 1,
+          "hint": "Fraud.",
+          "explain": "Corruption."
+        },
+        {
+          "q": "Corruption leads to…",
+          "options": [
+            "poor roads, hospitals and schools",
+            "better services",
+            "more trust",
+            "development"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Poor services."
+        },
+        {
+          "q": "A whistle-blower…",
+          "options": [
+            "hides crime",
+            "takes bribes",
+            "reports wrongdoing",
+            "rigs elections"
+          ],
+          "answer": 2,
+          "hint": "Role.",
+          "explain": "Reports."
+        },
+        {
+          "q": "Ghost workers on a payroll are…",
+          "options": [
+            "hardworking staff",
+            "names of people who do not exist",
+            "new graduates",
+            "retirees only"
+          ],
+          "answer": 1,
+          "hint": "Fraud.",
+          "explain": "Fake names."
+        },
+        {
+          "q": "Advance fee fraud (“419”) is…",
+          "options": [
+            "honest trading",
+            "tricking people into paying for fake deals",
+            "saving",
+            "insurance"
+          ],
+          "answer": 1,
+          "hint": "Fraud.",
+          "explain": "Scam."
+        },
+        {
+          "q": "A way to reduce corruption is…",
+          "options": [
+            "rewarding offenders",
+            "punishing offenders",
+            "hiding crimes",
+            "ignoring laws"
+          ],
+          "answer": 1,
+          "hint": "Control.",
+          "explain": "Punish offenders."
+        },
+        {
+          "q": "Corruption damages a country’s…",
+          "options": [
+            "image and development",
+            "weather",
+            "size",
+            "language"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Image."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is an example of corruption?",
+          "options": [
+            "paying taxes",
+            "paying a bribe to skip a queue",
+            "obeying rules",
+            "reporting crime"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bribes are corrupt."
+        },
+        {
+          "q": "The EFCC was established in…",
+          "options": [
+            "2003",
+            "1960",
+            "1979",
+            "2015"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The EFCC began work in 2003."
+        },
+        {
+          "q": "Which agency fights corrupt practices among public officials?",
+          "options": [
+            "FRSC",
+            "NAFDAC",
+            "INEC",
+            "ICPC"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ICPC tackles corrupt practices."
+        },
+        {
+          "q": "A person who reports corruption is a…",
+          "options": [
+            "criminal",
+            "whistle-blower",
+            "suspect",
+            "cultist"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Whistle-blowers expose wrongdoing."
+        },
+        {
+          "q": "Fake names on a government payroll are called…",
+          "options": [
+            "civil servants",
+            "contractors",
+            "pensioners",
+            "ghost workers"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ghost workers do not exist."
+        },
+        {
+          "q": "Why does corruption slow development?",
+          "options": [
+            "it creates jobs",
+            "it builds roads",
+            "money meant for projects is stolen",
+            "it improves schools"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stolen funds mean fewer services."
+        },
+        {
+          "q": "Tricking people into paying for fake business deals is…",
+          "options": [
+            "trade",
+            "saving",
+            "insurance",
+            "advance fee fraud"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a scam."
+        },
+        {
+          "q": "Which helps to fight corruption?",
+          "options": [
+            "hiding records",
+            "rewarding thieves",
+            "secret contracts",
+            "transparency and punishment of offenders"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Openness reduces corruption."
         }
       ]
     },
@@ -1888,6 +5811,224 @@
           "answer": 1,
           "hint": "Distraction.",
           "explain": "Dangerous."
+        },
+        {
+          "q": "A red traffic light means…",
+          "options": [
+            "stop",
+            "go",
+            "speed up",
+            "turn freely"
+          ],
+          "answer": 0,
+          "hint": "Lights.",
+          "explain": "Stop."
+        },
+        {
+          "q": "A green traffic light means…",
+          "options": [
+            "stop",
+            "reverse",
+            "park",
+            "go if safe"
+          ],
+          "answer": 3,
+          "hint": "Lights.",
+          "explain": "Go."
+        },
+        {
+          "q": "An amber light means…",
+          "options": [
+            "get ready to stop",
+            "speed up",
+            "park",
+            "turn off the engine"
+          ],
+          "answer": 0,
+          "hint": "Lights.",
+          "explain": "Prepare to stop."
+        },
+        {
+          "q": "Drivers must wear…",
+          "options": [
+            "sunglasses",
+            "helmets only",
+            "seat belts",
+            "sandals"
+          ],
+          "answer": 2,
+          "hint": "Safety.",
+          "explain": "Seat belts."
+        },
+        {
+          "q": "Drink-driving is…",
+          "options": [
+            "dangerous and illegal",
+            "safe",
+            "allowed",
+            "encouraged"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "Prohibition (regulatory) road signs are usually…",
+          "options": [
+            "triangular",
+            "square",
+            "circular with a red border",
+            "green"
+          ],
+          "answer": 2,
+          "hint": "Shapes.",
+          "explain": "Red circles."
+        },
+        {
+          "q": "Before crossing a road, you should…",
+          "options": [
+            "run across",
+            "look left, right and left again",
+            "close your eyes",
+            "use your phone"
+          ],
+          "answer": 1,
+          "hint": "Kerb drill.",
+          "explain": "Look both ways."
+        },
+        {
+          "q": "Overloading vehicles causes…",
+          "options": [
+            "safer trips",
+            "accidents",
+            "less fuel use",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Risk.",
+          "explain": "Accidents."
+        },
+        {
+          "q": "A driver must hold a valid…",
+          "options": [
+            "school certificate",
+            "driver’s licence",
+            "birth certificate",
+            "passport only"
+          ],
+          "answer": 1,
+          "hint": "Document.",
+          "explain": "Licence."
+        },
+        {
+          "q": "Speed limits are set to…",
+          "options": [
+            "waste time",
+            "reduce accidents",
+            "make driving fun",
+            "increase fuel use"
+          ],
+          "answer": 1,
+          "hint": "Safety.",
+          "explain": "Fewer accidents."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The FRSC was established in…",
+          "options": [
+            "1960",
+            "1999",
+            "2010",
+            "1988"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The Federal Road Safety Corps began in 1988."
+        },
+        {
+          "q": "An amber (yellow) traffic light tells drivers to…",
+          "options": [
+            "get ready to stop",
+            "speed up",
+            "reverse",
+            "park"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Amber warns that red is coming."
+        },
+        {
+          "q": "Drivers and front passengers should always wear…",
+          "options": [
+            "seat belts",
+            "caps",
+            "headphones",
+            "slippers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Seat belts save lives."
+        },
+        {
+          "q": "Pedestrians should cross busy roads at…",
+          "options": [
+            "bends",
+            "anywhere",
+            "zebra crossings or footbridges",
+            "between parked cars"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Use safe crossing points."
+        },
+        {
+          "q": "Why must children sit in the back seat of a car?",
+          "options": [
+            "it is more comfortable",
+            "the front is for adults’ bags",
+            "it is safer in a crash",
+            "it is a tradition"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The back seat is safer for children."
+        },
+        {
+          "q": "Why should motorcyclists wear crash helmets?",
+          "options": [
+            "to look stylish",
+            "to keep warm only",
+            "to hide their faces",
+            "to protect their heads in an accident"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Helmets prevent head injuries."
+        },
+        {
+          "q": "Carrying too many passengers in a vehicle is…",
+          "options": [
+            "speeding",
+            "parking",
+            "signalling",
+            "overloading"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Overloading is dangerous."
+        },
+        {
+          "q": "A document that allows a person to drive is a…",
+          "options": [
+            "birth certificate",
+            "voter card",
+            "school report",
+            "driver’s licence"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "You need a licence to drive."
         }
       ]
     },
@@ -1986,6 +6127,224 @@
           "answer": 3,
           "hint": "Talk.",
           "explain": "Dialogue."
+        },
+        {
+          "q": "Respecting other people’s culture is…",
+          "options": [
+            "discrimination",
+            "hate speech",
+            "tolerance",
+            "violence"
+          ],
+          "answer": 2,
+          "hint": "Respect.",
+          "explain": "Tolerance."
+        },
+        {
+          "q": "Fighting over land between two communities is…",
+          "options": [
+            "cooperation",
+            "communal conflict",
+            "trade",
+            "friendship"
+          ],
+          "answer": 1,
+          "hint": "Conflict.",
+          "explain": "Communal conflict."
+        },
+        {
+          "q": "Good communication helps to…",
+          "options": [
+            "cause quarrels",
+            "spread rumours",
+            "create conflict",
+            "avoid misunderstandings"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Clarity."
+        },
+        {
+          "q": "Treating people unfairly because of their tribe is…",
+          "options": [
+            "tolerance",
+            "respect",
+            "cooperation",
+            "discrimination"
+          ],
+          "answer": 3,
+          "hint": "Bias.",
+          "explain": "Discrimination."
+        },
+        {
+          "q": "Peaceful coexistence means…",
+          "options": [
+            "constant fighting",
+            "living together in peace",
+            "isolation",
+            "revenge"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Peace."
+        },
+        {
+          "q": "Inter-tribal marriages help to promote…",
+          "options": [
+            "conflict",
+            "hatred",
+            "division",
+            "national unity"
+          ],
+          "answer": 3,
+          "hint": "Unity.",
+          "explain": "Unity."
+        },
+        {
+          "q": "A mediator in a conflict should be…",
+          "options": [
+            "biased",
+            "violent",
+            "neutral",
+            "absent"
+          ],
+          "answer": 2,
+          "hint": "Role.",
+          "explain": "Neutral."
+        },
+        {
+          "q": "Listening to both sides of a quarrel shows…",
+          "options": [
+            "bias",
+            "fairness",
+            "hatred",
+            "anger"
+          ],
+          "answer": 1,
+          "hint": "Justice.",
+          "explain": "Fairness."
+        },
+        {
+          "q": "Sports competitions between communities can promote…",
+          "options": [
+            "friendship",
+            "violence",
+            "hatred",
+            "division"
+          ],
+          "answer": 0,
+          "hint": "Unity.",
+          "explain": "Friendship."
+        },
+        {
+          "q": "Apologising after hurting someone helps to…",
+          "options": [
+            "start fights",
+            "restore relationships",
+            "spread hate",
+            "create enmity"
+          ],
+          "answer": 1,
+          "hint": "Peace.",
+          "explain": "Restore."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Settling a dispute by talking is…",
+          "options": [
+            "violence",
+            "revenge",
+            "cultism",
+            "dialogue"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dialogue resolves conflict peacefully."
+        },
+        {
+          "q": "Inter-tribal marriages can promote…",
+          "options": [
+            "conflict",
+            "hatred",
+            "division",
+            "national unity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Marriages unite families across tribes."
+        },
+        {
+          "q": "Treating people unfairly because of their ethnic group is…",
+          "options": [
+            "discrimination",
+            "tolerance",
+            "cooperation",
+            "respect"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Discrimination is unfair treatment."
+        },
+        {
+          "q": "Which can cause conflict between neighbours?",
+          "options": [
+            "greeting each other",
+            "sharing",
+            "spreading rumours",
+            "helping"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rumours breed conflict."
+        },
+        {
+          "q": "Land disputes between communities can lead to…",
+          "options": [
+            "communal conflict",
+            "peace",
+            "friendship",
+            "cooperation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Land is a common cause."
+        },
+        {
+          "q": "Living together peacefully with others is…",
+          "options": [
+            "conflict",
+            "isolation",
+            "revenge",
+            "peaceful coexistence"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Peaceful coexistence promotes unity."
+        },
+        {
+          "q": "Which promotes good relationships?",
+          "options": [
+            "respect and good communication",
+            "gossip",
+            "insults",
+            "hate speech"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Respect builds relationships."
+        },
+        {
+          "q": "Saying sorry after offending someone helps to…",
+          "options": [
+            "create enmity",
+            "start fights",
+            "restore peace",
+            "spread rumours"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Apologies heal relationships."
         }
       ]
     },
@@ -2084,6 +6443,224 @@
           "answer": 2,
           "hint": "Comparison.",
           "explain": "Lower self-esteem."
+        },
+        {
+          "q": "Naming your feeling, e.g. “I feel angry”, is part of…",
+          "options": [
+            "self-awareness",
+            "self-hatred",
+            "revenge",
+            "denial"
+          ],
+          "answer": 0,
+          "hint": "EI skill.",
+          "explain": "Self-awareness."
+        },
+        {
+          "q": "Taking deep breaths when upset helps to…",
+          "options": [
+            "get angrier",
+            "start a fight",
+            "shout",
+            "calm down"
+          ],
+          "answer": 3,
+          "hint": "Regulation.",
+          "explain": "Calm."
+        },
+        {
+          "q": "Low self-esteem can make a person…",
+          "options": [
+            "feel very confident",
+            "doubt their worth",
+            "always succeed",
+            "never worry"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Self-doubt."
+        },
+        {
+          "q": "Setting and reaching small goals helps to build…",
+          "options": [
+            "anger",
+            "fear",
+            "self-esteem",
+            "jealousy"
+          ],
+          "answer": 2,
+          "hint": "Confidence.",
+          "explain": "Self-esteem."
+        },
+        {
+          "q": "Showing kindness to a sad classmate shows…",
+          "options": [
+            "empathy",
+            "jealousy",
+            "bullying",
+            "pride"
+          ],
+          "answer": 0,
+          "hint": "Feeling for others.",
+          "explain": "Empathy."
+        },
+        {
+          "q": "Positive self-talk means…",
+          "options": [
+            "encouraging yourself with kind words",
+            "insulting yourself",
+            "ignoring yourself",
+            "shouting"
+          ],
+          "answer": 0,
+          "hint": "Mindset.",
+          "explain": "Encouragement."
+        },
+        {
+          "q": "Managing emotions helps students to…",
+          "options": [
+            "make better decisions",
+            "fight more",
+            "fail exams",
+            "lose friends"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Better choices."
+        },
+        {
+          "q": "Feeling jealous of a friend’s success can be managed by…",
+          "options": [
+            "focusing on your own goals",
+            "damaging their things",
+            "spreading rumours",
+            "avoiding school"
+          ],
+          "answer": 0,
+          "hint": "Coping.",
+          "explain": "Own goals."
+        },
+        {
+          "q": "Talking to a counsellor when stressed is…",
+          "options": [
+            "a sign of weakness",
+            "wrong",
+            "forbidden",
+            "a healthy way to cope"
+          ],
+          "answer": 3,
+          "hint": "Help.",
+          "explain": "Healthy."
+        },
+        {
+          "q": "Accepting praise and criticism calmly shows…",
+          "options": [
+            "weakness",
+            "emotional maturity",
+            "pride",
+            "anger"
+          ],
+          "answer": 1,
+          "hint": "Maturity.",
+          "explain": "Maturity."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Pausing before reacting when angry is an example of…",
+          "options": [
+            "self-regulation",
+            "revenge",
+            "bullying",
+            "denial"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Self-regulation manages emotions."
+        },
+        {
+          "q": "Comforting a friend whose pet died shows…",
+          "options": [
+            "jealousy",
+            "revenge",
+            "empathy",
+            "pride"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Empathy responds to others’ feelings."
+        },
+        {
+          "q": "Talking to a school counsellor is a sign of…",
+          "options": [
+            "weakness",
+            "failure",
+            "seeking healthy help",
+            "wrongdoing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Seeking help is healthy."
+        },
+        {
+          "q": "Setting small goals and reaching them helps to…",
+          "options": [
+            "lower self-esteem",
+            "cause fear",
+            "build confidence",
+            "create jealousy"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Achievements build confidence."
+        },
+        {
+          "q": "Telling yourself “I can do this” is…",
+          "options": [
+            "bullying",
+            "pride",
+            "laziness",
+            "positive self-talk"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Positive self-talk builds confidence."
+        },
+        {
+          "q": "Which can lower self-esteem?",
+          "options": [
+            "constant negative comparison with others",
+            "achieving goals",
+            "supportive friends",
+            "praise for effort"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Comparison can hurt self-esteem."
+        },
+        {
+          "q": "A good way to deal with stress is to…",
+          "options": [
+            "bottle it up",
+            "take drugs",
+            "talk to a trusted adult",
+            "fight"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Talking helps."
+        },
+        {
+          "q": "Being aware of your own feelings is…",
+          "options": [
+            "empathy",
+            "jealousy",
+            "self-awareness",
+            "revenge"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Self-awareness is knowing yourself."
         }
       ]
     },
@@ -2182,6 +6759,224 @@
           "answer": 1,
           "hint": "Respect.",
           "explain": "Stand still."
+        },
+        {
+          "q": "The white in Nigeria’s flag stands for…",
+          "options": [
+            "agriculture",
+            "peace and unity",
+            "oil",
+            "blood"
+          ],
+          "answer": 1,
+          "hint": "Colours.",
+          "explain": "Peace."
+        },
+        {
+          "q": "Nigeria’s flag has how many vertical stripes?",
+          "options": [
+            "2",
+            "4",
+            "3",
+            "5"
+          ],
+          "answer": 2,
+          "hint": "Design.",
+          "explain": "Three."
+        },
+        {
+          "q": "The black shield on the coat of arms stands for…",
+          "options": [
+            "the night",
+            "oil",
+            "Nigeria’s fertile soil",
+            "mourning"
+          ],
+          "answer": 2,
+          "hint": "Symbol.",
+          "explain": "Fertile soil."
+        },
+        {
+          "q": "The white Y on the coat of arms represents the…",
+          "options": [
+            "roads",
+            "mountains",
+            "forests",
+            "Rivers Niger and Benue"
+          ],
+          "answer": 3,
+          "hint": "Symbol.",
+          "explain": "The two rivers."
+        },
+        {
+          "q": "The national pledge begins “I pledge to Nigeria…”",
+          "options": [
+            "my state",
+            "my town",
+            "my school",
+            "my country"
+          ],
+          "answer": 3,
+          "hint": "Words.",
+          "explain": "My country."
+        },
+        {
+          "q": "The national anthem “Arise, O Compatriots” was adopted in…",
+          "options": [
+            "1978",
+            "1960",
+            "1999",
+            "1914"
+          ],
+          "answer": 0,
+          "hint": "Date.",
+          "explain": "1978."
+        },
+        {
+          "q": "The flower on the coat of arms is the…",
+          "options": [
+            "rose",
+            "Costus spectabilis",
+            "sunflower",
+            "hibiscus"
+          ],
+          "answer": 1,
+          "hint": "Flower.",
+          "explain": "Costus spectabilis."
+        },
+        {
+          "q": "The red eagle on the coat of arms stands for…",
+          "options": [
+            "strength",
+            "peace",
+            "water",
+            "soil"
+          ],
+          "answer": 0,
+          "hint": "Symbol.",
+          "explain": "Strength."
+        },
+        {
+          "q": "The national flag is flown at half-mast to show…",
+          "options": [
+            "celebration",
+            "mourning",
+            "independence",
+            "victory"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Mourning."
+        },
+        {
+          "q": "Nigeria’s national motto is…",
+          "options": [
+            "One Nation, One People",
+            "Strength and Glory",
+            "Unity and Faith, Peace and Progress",
+            "Freedom First"
+          ],
+          "answer": 2,
+          "hint": "Motto.",
+          "explain": "Unity and Faith, Peace and Progress."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The red eagle on Nigeria’s coat of arms stands for…",
+          "options": [
+            "strength",
+            "peace",
+            "agriculture",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The eagle represents strength."
+        },
+        {
+          "q": "The white colour in Nigeria’s flag stands for…",
+          "options": [
+            "peace and unity",
+            "agriculture",
+            "wealth",
+            "oil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "White represents peace."
+        },
+        {
+          "q": "The black shield on Nigeria’s coat of arms stands for…",
+          "options": [
+            "night",
+            "oil",
+            "mourning",
+            "fertile soil"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The black shield shows fertile soil."
+        },
+        {
+          "q": "The national pledge is usually recited…",
+          "options": [
+            "only at birthdays",
+            "never",
+            "only abroad",
+            "at school assemblies and national events"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is said at assemblies."
+        },
+        {
+          "q": "Who wrote the Nigerian national pledge?",
+          "options": [
+            "Taiwo Akinkunmi",
+            "Nnamdi Azikiwe",
+            "Felicia Adebola Adeyoyin",
+            "Wole Soyinka"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Felicia Adeyoyin wrote the pledge."
+        },
+        {
+          "q": "The white Y on the coat of arms represents…",
+          "options": [
+            "two roads",
+            "two mountains",
+            "two regions",
+            "the Rivers Niger and Benue"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The Y shows the two rivers."
+        },
+        {
+          "q": "A flag flown at half-mast shows…",
+          "options": [
+            "celebration",
+            "victory",
+            "independence",
+            "mourning"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Half-mast shows respect for the dead."
+        },
+        {
+          "q": "How should you behave when the national anthem is played?",
+          "options": [
+            "keep talking",
+            "sit and laugh",
+            "stand still and pay respect",
+            "walk away"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Show respect."
         }
       ]
     },
@@ -2280,6 +7075,224 @@
           "answer": 1,
           "hint": "Speak.",
           "explain": "Expression."
+        },
+        {
+          "q": "Every child has a right to…",
+          "options": [
+            "work in mines",
+            "a name and nationality",
+            "early marriage",
+            "be beaten without limit"
+          ],
+          "answer": 1,
+          "hint": "Identity.",
+          "explain": "Name."
+        },
+        {
+          "q": "A duty of a child is to…",
+          "options": [
+            "skip school",
+            "disrespect elders",
+            "damage property",
+            "study hard"
+          ],
+          "answer": 3,
+          "hint": "Duty.",
+          "explain": "Study."
+        },
+        {
+          "q": "Every child has the right to free and compulsory…",
+          "options": [
+            "marriage",
+            "employment",
+            "basic education",
+            "military service"
+          ],
+          "answer": 2,
+          "hint": "Education.",
+          "explain": "Basic education."
+        },
+        {
+          "q": "Children have a right to…",
+          "options": [
+            "play and rest",
+            "work all day",
+            "be abused",
+            "be neglected"
+          ],
+          "answer": 0,
+          "hint": "Leisure.",
+          "explain": "Play."
+        },
+        {
+          "q": "Child marriage violates a child’s…",
+          "options": [
+            "duties",
+            "rights",
+            "privileges",
+            "honours"
+          ],
+          "answer": 1,
+          "hint": "Abuse.",
+          "explain": "Rights."
+        },
+        {
+          "q": "Children should help at home by…",
+          "options": [
+            "doing nothing ever",
+            "fighting siblings",
+            "wasting food",
+            "doing age-appropriate chores"
+          ],
+          "answer": 3,
+          "hint": "Duty.",
+          "explain": "Chores."
+        },
+        {
+          "q": "A child who is abused should…",
+          "options": [
+            "keep it secret",
+            "tell a trusted adult",
+            "run away alone",
+            "blame themselves"
+          ],
+          "answer": 1,
+          "hint": "Help.",
+          "explain": "Tell someone."
+        },
+        {
+          "q": "The Child Rights Act says a child is a person under…",
+          "options": [
+            "12",
+            "16",
+            "18",
+            "21"
+          ],
+          "answer": 2,
+          "hint": "Definition.",
+          "explain": "Under 18."
+        },
+        {
+          "q": "Children have a right to health care, which means…",
+          "options": [
+            "no treatment",
+            "medical treatment when sick",
+            "only herbs",
+            "only prayer"
+          ],
+          "answer": 1,
+          "hint": "Health.",
+          "explain": "Medical care."
+        },
+        {
+          "q": "Respecting elders is a…",
+          "options": [
+            "right of a child",
+            "crime",
+            "duty of a child",
+            "privilege"
+          ],
+          "answer": 2,
+          "hint": "Duty.",
+          "explain": "Duty."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Under the Child Rights Act, a child is anyone under…",
+          "options": [
+            "12 years",
+            "15 years",
+            "18 years",
+            "21 years"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Under 18."
+        },
+        {
+          "q": "Which is a right of every child?",
+          "options": [
+            "full-time work",
+            "education",
+            "early marriage",
+            "punishment without limit"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Children have a right to education."
+        },
+        {
+          "q": "Which is a duty of a child?",
+          "options": [
+            "respect parents and elders",
+            "refuse to go to school",
+            "steal",
+            "fight siblings"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Children have duties too."
+        },
+        {
+          "q": "The Child Rights Act became law in…",
+          "options": [
+            "1960",
+            "2003",
+            "1999",
+            "2015"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It was passed in 2003."
+        },
+        {
+          "q": "Forcing a 13-year-old girl to marry violates her…",
+          "options": [
+            "rights",
+            "duties",
+            "hobbies",
+            "chores"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Child marriage is a rights abuse."
+        },
+        {
+          "q": "If a child is being abused, they should…",
+          "options": [
+            "keep quiet",
+            "blame themselves",
+            "tell a trusted adult",
+            "run away alone"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Report abuse."
+        },
+        {
+          "q": "Children need time for play because it…",
+          "options": [
+            "wastes time",
+            "is forbidden",
+            "causes failure",
+            "helps their development"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Play aids growth."
+        },
+        {
+          "q": "Every child has a right to a…",
+          "options": [
+            "job",
+            "car",
+            "name and nationality",
+            "vote"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Identity is a right."
         }
       ]
     },
@@ -2378,6 +7391,224 @@
           "answer": 0,
           "hint": "Green.",
           "explain": "Protect the environment."
+        },
+        {
+          "q": "Burning refuse in the open causes…",
+          "options": [
+            "clean air",
+            "rain",
+            "air pollution",
+            "more trees"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Air pollution."
+        },
+        {
+          "q": "Waste that rots naturally is…",
+          "options": [
+            "non-biodegradable",
+            "plastic",
+            "biodegradable",
+            "metal"
+          ],
+          "answer": 2,
+          "hint": "Waste.",
+          "explain": "Biodegradable."
+        },
+        {
+          "q": "Plastic bags are…",
+          "options": [
+            "biodegradable",
+            "edible",
+            "harmless",
+            "non-biodegradable"
+          ],
+          "answer": 3,
+          "hint": "Waste.",
+          "explain": "They do not rot."
+        },
+        {
+          "q": "Turning waste into new products is…",
+          "options": [
+            "recycling",
+            "dumping",
+            "burning",
+            "hoarding"
+          ],
+          "answer": 0,
+          "hint": "Process.",
+          "explain": "Recycling."
+        },
+        {
+          "q": "Erosion can be reduced by…",
+          "options": [
+            "cutting all trees",
+            "planting trees and grass",
+            "digging sand",
+            "burning bush"
+          ],
+          "answer": 1,
+          "hint": "Control.",
+          "explain": "Plant cover."
+        },
+        {
+          "q": "Bush burning destroys…",
+          "options": [
+            "only rubbish",
+            "nothing",
+            "plastic only",
+            "soil nutrients and wildlife"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Soil and wildlife."
+        },
+        {
+          "q": "Using less water and electricity helps to…",
+          "options": [
+            "waste resources",
+            "increase bills",
+            "pollute",
+            "conserve resources"
+          ],
+          "answer": 3,
+          "hint": "Conservation.",
+          "explain": "Save resources."
+        },
+        {
+          "q": "Oil spills mainly pollute…",
+          "options": [
+            "the Moon",
+            "water and land",
+            "the sky only",
+            "deserts only"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Water and land."
+        },
+        {
+          "q": "Covering refuse bins helps to…",
+          "options": [
+            "attract flies",
+            "keep flies away",
+            "spread disease",
+            "create smell"
+          ],
+          "answer": 1,
+          "hint": "Hygiene.",
+          "explain": "Keep flies away."
+        },
+        {
+          "q": "A healthy environment helps to prevent…",
+          "options": [
+            "good health",
+            "diseases",
+            "clean air",
+            "clean water"
+          ],
+          "answer": 1,
+          "hint": "Benefit.",
+          "explain": "Diseases."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who is responsible for keeping the environment clean?",
+          "options": [
+            "only the government",
+            "every citizen",
+            "only street sweepers",
+            "nobody"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Everyone shares responsibility."
+        },
+        {
+          "q": "Which reduces soil erosion?",
+          "options": [
+            "planting grass and trees",
+            "bush burning",
+            "removing all plants",
+            "digging sand"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Roots hold soil."
+        },
+        {
+          "q": "Planting trees in an area is…",
+          "options": [
+            "deforestation",
+            "erosion",
+            "pollution",
+            "afforestation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Afforestation adds trees."
+        },
+        {
+          "q": "Oil spills in the Niger Delta mainly pollute…",
+          "options": [
+            "the Moon",
+            "rivers and farmland",
+            "deserts",
+            "the sky only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Spills damage water and land."
+        },
+        {
+          "q": "Waste that does not rot easily, such as plastic, is…",
+          "options": [
+            "biodegradable",
+            "organic",
+            "edible",
+            "non-biodegradable"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plastics do not rot."
+        },
+        {
+          "q": "Which is a good way to reduce waste?",
+          "options": [
+            "burning plastics",
+            "dumping in drains",
+            "reusing containers",
+            "littering"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reuse cuts waste."
+        },
+        {
+          "q": "Why are plastic bags harmful to the environment?",
+          "options": [
+            "they rot quickly",
+            "they do not rot and block drains",
+            "they feed plants",
+            "they clean water"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Plastics persist and cause flooding."
+        },
+        {
+          "q": "A citizen’s duty to the environment is to…",
+          "options": [
+            "litter streets",
+            "dispose of waste properly",
+            "block drains",
+            "burn bushes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Proper disposal keeps places clean."
         }
       ]
     }
