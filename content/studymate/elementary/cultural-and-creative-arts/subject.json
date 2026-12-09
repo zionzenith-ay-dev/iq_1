@@ -15,7 +15,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -117,6 +116,224 @@
           "answer": 1,
           "hint": "It has three sides.",
           "explain": "A triangle makes a sloping roof."
+        },
+        {
+          "q": "A line that lies flat like the horizon is…",
+          "options": [
+            "vertical",
+            "horizontal",
+            "zigzag",
+            "curved"
+          ],
+          "answer": 1,
+          "hint": "Flat like the ground.",
+          "explain": "Horizontal lines lie flat."
+        },
+        {
+          "q": "A line that bends smoothly like a rainbow is…",
+          "options": [
+            "straight",
+            "zigzag",
+            "curved",
+            "dotted"
+          ],
+          "answer": 2,
+          "hint": "No sharp corners.",
+          "explain": "A curved line bends smoothly."
+        },
+        {
+          "q": "A line that rises and falls gently like water is…",
+          "options": [
+            "wavy",
+            "straight",
+            "zigzag",
+            "vertical"
+          ],
+          "answer": 0,
+          "hint": "Like waves on the sea.",
+          "explain": "Wavy lines go gently up and down."
+        },
+        {
+          "q": "Which shape has three sides?",
+          "options": [
+            "triangle",
+            "square",
+            "circle",
+            "oval"
+          ],
+          "answer": 0,
+          "hint": "Count the sides.",
+          "explain": "A triangle has three sides."
+        },
+        {
+          "q": "Which shape would you use to draw a door?",
+          "options": [
+            "circle",
+            "rectangle",
+            "triangle",
+            "star"
+          ],
+          "answer": 1,
+          "hint": "Tall with four corners.",
+          "explain": "A door is a rectangle."
+        },
+        {
+          "q": "To draw a car, you can start with…",
+          "options": [
+            "rectangles and circles",
+            "only triangles",
+            "only stars",
+            "only lines"
+          ],
+          "answer": 0,
+          "hint": "Break it into simple shapes.",
+          "explain": "Body = rectangle, wheels = circles."
+        },
+        {
+          "q": "A line made of small dots is…",
+          "options": [
+            "wavy",
+            "curved",
+            "solid",
+            "dotted"
+          ],
+          "answer": 3,
+          "hint": "Gaps between marks.",
+          "explain": "Dotted lines are broken into dots."
+        },
+        {
+          "q": "Which shape has no corners?",
+          "options": [
+            "square",
+            "triangle",
+            "rectangle",
+            "circle"
+          ],
+          "answer": 3,
+          "hint": "It is round.",
+          "explain": "A circle has no corners."
+        },
+        {
+          "q": "Looking closely at an object before drawing helps you…",
+          "options": [
+            "finish faster without seeing",
+            "forget it",
+            "draw its real shape",
+            "colour it only"
+          ],
+          "answer": 2,
+          "hint": "Observation.",
+          "explain": "Looking closely shows true shapes."
+        },
+        {
+          "q": "A tree trunk is best drawn with…",
+          "options": [
+            "one zigzag line",
+            "a circle only",
+            "a triangle only",
+            "two vertical lines"
+          ],
+          "answer": 3,
+          "hint": "It stands upright.",
+          "explain": "Two vertical lines form the trunk."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A line that goes straight across from side to side is…",
+          "options": [
+            "horizontal",
+            "vertical",
+            "wavy",
+            "zigzag"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Horizontal lines run side to side."
+        },
+        {
+          "q": "Which line would you use to draw sea waves?",
+          "options": [
+            "wavy",
+            "straight",
+            "zigzag",
+            "dotted"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Wavy lines look like water."
+        },
+        {
+          "q": "Which shape has four equal sides?",
+          "options": [
+            "rectangle",
+            "triangle",
+            "square",
+            "oval"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A square has four equal sides."
+        },
+        {
+          "q": "An egg shape is called an…",
+          "options": [
+            "square",
+            "triangle",
+            "oval",
+            "rectangle"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "An egg is oval."
+        },
+        {
+          "q": "A ball is drawn as a…",
+          "options": [
+            "triangle",
+            "square",
+            "zigzag",
+            "circle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A ball looks round, so we draw a circle."
+        },
+        {
+          "q": "Which line looks like lightning?",
+          "options": [
+            "wavy",
+            "zigzag",
+            "curved",
+            "horizontal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Zigzag lines have sharp points like lightning."
+        },
+        {
+          "q": "When drawing a bicycle, the wheels are…",
+          "options": [
+            "squares",
+            "triangles",
+            "circles",
+            "rectangles"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Wheels are round."
+        },
+        {
+          "q": "What should you do if a light sketch line is wrong?",
+          "options": [
+            "Rub it out gently and redraw",
+            "Press harder",
+            "Tear the paper",
+            "Colour over it heavily"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light lines are easy to erase and fix."
         }
       ]
     },
@@ -218,6 +435,224 @@
           "answer": 0,
           "hint": "It’s a secondary colour.",
           "explain": "Blue and red make purple."
+        },
+        {
+          "q": "Yellow + blue = ?",
+          "options": [
+            "green",
+            "orange",
+            "purple",
+            "brown"
+          ],
+          "answer": 0,
+          "hint": "Mix two primaries.",
+          "explain": "Yellow and blue make green."
+        },
+        {
+          "q": "Which is a secondary colour?",
+          "options": [
+            "red",
+            "blue",
+            "orange",
+            "yellow"
+          ],
+          "answer": 2,
+          "hint": "Made by mixing two primaries.",
+          "explain": "Orange = red + yellow."
+        },
+        {
+          "q": "Which is a warm colour?",
+          "options": [
+            "blue",
+            "red",
+            "green",
+            "purple"
+          ],
+          "answer": 1,
+          "hint": "Like fire.",
+          "explain": "Red feels warm."
+        },
+        {
+          "q": "Adding black to a colour makes it…",
+          "options": [
+            "lighter",
+            "darker",
+            "brighter",
+            "clear"
+          ],
+          "answer": 1,
+          "hint": "Shades.",
+          "explain": "Black darkens a colour."
+        },
+        {
+          "q": "The three primary colours are…",
+          "options": [
+            "green, orange and purple",
+            "black, white and grey",
+            "pink, brown and gold",
+            "red, yellow and blue"
+          ],
+          "answer": 3,
+          "hint": "They can’t be mixed from others.",
+          "explain": "Red, yellow and blue."
+        },
+        {
+          "q": "What should you do with brushes after painting?",
+          "options": [
+            "Leave them in paint",
+            "Wash them in water",
+            "Throw them away",
+            "Put them in your mouth"
+          ],
+          "answer": 1,
+          "hint": "Care for tools.",
+          "explain": "Clean brushes last longer."
+        },
+        {
+          "q": "Which colour feels calm and cool?",
+          "options": [
+            "orange",
+            "red",
+            "blue",
+            "yellow"
+          ],
+          "answer": 2,
+          "hint": "Like water.",
+          "explain": "Blue is a cool colour."
+        },
+        {
+          "q": "A palette is used to…",
+          "options": [
+            "wash hands",
+            "cut paper",
+            "mix paints",
+            "draw lines"
+          ],
+          "answer": 2,
+          "hint": "Before painting.",
+          "explain": "Paints are mixed on a palette."
+        },
+        {
+          "q": "Mixing all three primary colours usually makes…",
+          "options": [
+            "white",
+            "pink",
+            "light blue",
+            "brown"
+          ],
+          "answer": 3,
+          "hint": "All together.",
+          "explain": "They mix to a muddy brown."
+        },
+        {
+          "q": "Which colour is made from red and white?",
+          "options": [
+            "green",
+            "pink",
+            "orange",
+            "purple"
+          ],
+          "answer": 1,
+          "hint": "White lightens.",
+          "explain": "Red + white = pink."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which colour is a primary colour: green, orange, blue or purple?",
+          "options": [
+            "green",
+            "orange",
+            "purple",
+            "blue"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Blue is one of the three primary colours."
+        },
+        {
+          "q": "Red + blue = ?",
+          "options": [
+            "green",
+            "orange",
+            "purple",
+            "yellow"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Red and blue mix to purple."
+        },
+        {
+          "q": "Which is a warm colour: orange, blue, green or purple?",
+          "options": [
+            "blue",
+            "green",
+            "orange",
+            "purple"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Orange feels warm like fire."
+        },
+        {
+          "q": "Adding white to blue makes…",
+          "options": [
+            "dark blue",
+            "green",
+            "light blue",
+            "black"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "White makes colours lighter."
+        },
+        {
+          "q": "Which colour is NOT a primary colour?",
+          "options": [
+            "red",
+            "green",
+            "yellow",
+            "blue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Green is secondary (blue + yellow)."
+        },
+        {
+          "q": "Which tool spreads paint on paper?",
+          "options": [
+            "ruler",
+            "scissors",
+            "brush",
+            "eraser"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "We paint with a brush."
+        },
+        {
+          "q": "Which colours are cool?",
+          "options": [
+            "red and orange",
+            "blue and green",
+            "yellow and red",
+            "orange and yellow"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Blue and green feel calm and cool."
+        },
+        {
+          "q": "Yellow + red = ?",
+          "options": [
+            "green",
+            "orange",
+            "purple",
+            "blue"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Yellow and red mix to orange."
         }
       ]
     },
@@ -318,6 +753,224 @@
           "answer": 3,
           "hint": "Heat or air.",
           "explain": "Dried or fired."
+        },
+        {
+          "q": "Rolling clay between your palms makes a…",
+          "options": [
+            "flat sheet",
+            "ball",
+            "cube",
+            "square"
+          ],
+          "answer": 1,
+          "hint": "Round shape.",
+          "explain": "Palms roll a ball."
+        },
+        {
+          "q": "Pressing clay flat with your hand makes a…",
+          "options": [
+            "coil",
+            "ball",
+            "slab",
+            "thread"
+          ],
+          "answer": 2,
+          "hint": "Flat piece.",
+          "explain": "A slab is a flat piece."
+        },
+        {
+          "q": "Coils of clay can be stacked to make a…",
+          "options": [
+            "kite",
+            "drum skin",
+            "paper fan",
+            "pot"
+          ],
+          "answer": 3,
+          "hint": "Build up.",
+          "explain": "Coils stack into pot walls."
+        },
+        {
+          "q": "To join two clay pieces, you should…",
+          "options": [
+            "just drop them together",
+            "use tape",
+            "scratch both and press them together with a little water",
+            "dry them first"
+          ],
+          "answer": 2,
+          "hint": "Score and slip.",
+          "explain": "Scratching and wetting helps them stick."
+        },
+        {
+          "q": "Clay comes from the…",
+          "options": [
+            "sky",
+            "ground",
+            "trees",
+            "sea animals"
+          ],
+          "answer": 1,
+          "hint": "Natural material.",
+          "explain": "Clay is dug from the earth."
+        },
+        {
+          "q": "Dough for modelling can be made from…",
+          "options": [
+            "sand and oil",
+            "flour, salt and water",
+            "stones and paint",
+            "paper only"
+          ],
+          "answer": 1,
+          "hint": "Kitchen ingredients.",
+          "explain": "Salt dough uses flour, salt and water."
+        },
+        {
+          "q": "Which tool helps cut clay?",
+          "options": [
+            "a plastic knife",
+            "a hammer",
+            "a pencil sharpener",
+            "a spoon handle only"
+          ],
+          "answer": 0,
+          "hint": "Safe cutting tool.",
+          "explain": "A plastic knife cuts clay safely."
+        },
+        {
+          "q": "Firing clay in a kiln makes it…",
+          "options": [
+            "soft",
+            "wet",
+            "hard",
+            "sticky"
+          ],
+          "answer": 2,
+          "hint": "Heat changes clay.",
+          "explain": "Firing hardens clay."
+        },
+        {
+          "q": "What should you do after modelling with clay?",
+          "options": [
+            "Eat your snack at once",
+            "Leave the clay uncovered",
+            "Wipe hands on your uniform",
+            "Wash your hands and clean the table"
+          ],
+          "answer": 3,
+          "hint": "Tidy up.",
+          "explain": "Clean hands and tables after work."
+        },
+        {
+          "q": "Pinching the edges of a ball of clay makes…",
+          "options": [
+            "a pinch pot",
+            "a coil",
+            "a slab",
+            "a bead string"
+          ],
+          "answer": 0,
+          "hint": "Pinch method.",
+          "explain": "Pinching shapes a pot."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Rolling clay on a table into a long snake makes a…",
+          "options": [
+            "coil",
+            "ball",
+            "slab",
+            "cube"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A coil is a long rolled piece."
+        },
+        {
+          "q": "Ladi Kwali is famous for making…",
+          "options": [
+            "pottery",
+            "paintings",
+            "music",
+            "dance"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Ladi Kwali was a celebrated Nigerian potter."
+        },
+        {
+          "q": "Leaving clay uncovered makes it…",
+          "options": [
+            "soft and wet",
+            "dry and hard",
+            "bigger",
+            "colourful"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Air dries clay out."
+        },
+        {
+          "q": "A flat piece of clay is called a…",
+          "options": [
+            "coil",
+            "pinch",
+            "slab",
+            "bead"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A slab is a flat sheet of clay."
+        },
+        {
+          "q": "Which method uses your thumb to open a ball of clay?",
+          "options": [
+            "coil method",
+            "pinch method",
+            "slab method",
+            "weaving"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The pinch method starts with a thumb hole."
+        },
+        {
+          "q": "An oven for firing clay pots is a…",
+          "options": [
+            "fridge",
+            "kiln",
+            "loom",
+            "palette"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A kiln heats clay until it is hard."
+        },
+        {
+          "q": "Before joining two clay pieces you should…",
+          "options": [
+            "scratch them and add a little water",
+            "dry them in the sun",
+            "paint them",
+            "freeze them"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Scoring and wetting helps them join."
+        },
+        {
+          "q": "Which can you model with clay?",
+          "options": [
+            "a song",
+            "a photo",
+            "a dance",
+            "a small animal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Clay can be shaped into animals."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 0,
           "hint": "Twinkle, twinkle…",
           "explain": "Nursery rhyme."
+        },
+        {
+          "q": "Clapping on every beat helps you to…",
+          "options": [
+            "sing louder only",
+            "stop singing",
+            "forget the words",
+            "keep time"
+          ],
+          "answer": 3,
+          "hint": "Steady beat.",
+          "explain": "Clapping keeps the beat steady."
+        },
+        {
+          "q": "Words that sound the same at the end are…",
+          "options": [
+            "rhymes",
+            "beats",
+            "drums",
+            "notes"
+          ],
+          "answer": 0,
+          "hint": "“Cat” and “hat”.",
+          "explain": "Rhyming words end the same."
+        },
+        {
+          "q": "Singing together in a group is called…",
+          "options": [
+            "a solo",
+            "a mime",
+            "a dance",
+            "a chorus"
+          ],
+          "answer": 3,
+          "hint": "Many voices.",
+          "explain": "A chorus is singing together."
+        },
+        {
+          "q": "Singing alone is a…",
+          "options": [
+            "chorus",
+            "choir",
+            "solo",
+            "band"
+          ],
+          "answer": 2,
+          "hint": "One singer.",
+          "explain": "A solo is one person."
+        },
+        {
+          "q": "Why should we breathe deeply before singing?",
+          "options": [
+            "To stop singing",
+            "To sing longer phrases clearly",
+            "To shout",
+            "To cough"
+          ],
+          "answer": 1,
+          "hint": "Breath control.",
+          "explain": "Good breath supports singing."
+        },
+        {
+          "q": "Songs in our own languages help us…",
+          "options": [
+            "forget our culture",
+            "learn our culture",
+            "stop learning",
+            "sleep"
+          ],
+          "answer": 1,
+          "hint": "Heritage.",
+          "explain": "Local songs share our culture."
+        },
+        {
+          "q": "A song’s words are called the…",
+          "options": [
+            "beat",
+            "tempo",
+            "rhythm",
+            "lyrics"
+          ],
+          "answer": 3,
+          "hint": "Words of a song.",
+          "explain": "Lyrics are the words."
+        },
+        {
+          "q": "Marching to a song helps you feel the…",
+          "options": [
+            "colour",
+            "paint",
+            "beat",
+            "shape"
+          ],
+          "answer": 2,
+          "hint": "Steps match.",
+          "explain": "Marching steps follow the beat."
+        },
+        {
+          "q": "When singing in a group, you should…",
+          "options": [
+            "sing as loud as you can alone",
+            "sing a different song",
+            "listen and sing together",
+            "stop and talk"
+          ],
+          "answer": 2,
+          "hint": "Blend voices.",
+          "explain": "Listen so voices blend."
+        },
+        {
+          "q": "Clapping, stamping and tapping are ways to make…",
+          "options": [
+            "body percussion",
+            "painting",
+            "weaving",
+            "printing"
+          ],
+          "answer": 0,
+          "hint": "Sounds with the body.",
+          "explain": "Body percussion uses your body."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "“Twinkle, Twinkle, Little Star” is a…",
+          "options": [
+            "lullaby for adults only",
+            "national anthem",
+            "folk dance",
+            "nursery rhyme"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It is a short rhyme for young children."
+        },
+        {
+          "q": "A steady beat stays…",
+          "options": [
+            "the same speed",
+            "faster and faster",
+            "silent",
+            "out of time"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A steady beat does not speed up or slow down."
+        },
+        {
+          "q": "Which pair of words rhyme?",
+          "options": [
+            "bee and cup",
+            "cat and dog",
+            "sun and pen",
+            "bee and tree"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bee and tree end with the same sound."
+        },
+        {
+          "q": "A song with actions helps you to…",
+          "options": [
+            "forget the song",
+            "remember the words",
+            "sing badly",
+            "stop singing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Actions help us remember."
+        },
+        {
+          "q": "One person singing on their own is a…",
+          "options": [
+            "solo",
+            "chorus",
+            "choir",
+            "duet"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A solo has one singer."
+        },
+        {
+          "q": "Tapping your knees in time to a song is…",
+          "options": [
+            "painting",
+            "body percussion",
+            "weaving",
+            "modelling"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Using the body to make rhythm is body percussion."
+        },
+        {
+          "q": "The words of a song are its…",
+          "options": [
+            "lyrics",
+            "tempo",
+            "beat",
+            "drum"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Lyrics are the song’s words."
+        },
+        {
+          "q": "How should you stand when singing?",
+          "options": [
+            "Tall and relaxed",
+            "Slouched over",
+            "Lying down",
+            "With your mouth closed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Good posture helps your voice."
         }
       ]
     },
@@ -516,6 +1387,224 @@
           "answer": 1,
           "hint": "Tidy up.",
           "explain": "Clean up."
+        },
+        {
+          "q": "Folding a square corner to corner makes a…",
+          "options": [
+            "circle",
+            "triangle",
+            "star",
+            "oval"
+          ],
+          "answer": 1,
+          "hint": "Diagonal fold.",
+          "explain": "Corner to corner gives a triangle."
+        },
+        {
+          "q": "The art of paper folding is called…",
+          "options": [
+            "collage",
+            "weaving",
+            "pottery",
+            "origami"
+          ],
+          "answer": 3,
+          "hint": "Japanese name.",
+          "explain": "Origami is paper folding."
+        },
+        {
+          "q": "To make a paper chain, you join…",
+          "options": [
+            "stones",
+            "beads only",
+            "clay coils",
+            "loops of paper"
+          ],
+          "answer": 3,
+          "hint": "Link them.",
+          "explain": "Paper loops link into a chain."
+        },
+        {
+          "q": "Cutting a folded paper and opening it gives a…",
+          "options": [
+            "symmetrical shape",
+            "random shape always",
+            "circle only",
+            "torn paper"
+          ],
+          "answer": 0,
+          "hint": "Mirror halves.",
+          "explain": "Both halves match."
+        },
+        {
+          "q": "What helps make a sharp fold?",
+          "options": [
+            "Pressing along the crease with your nail",
+            "Crumpling the paper",
+            "Wetting it",
+            "Tearing it"
+          ],
+          "answer": 0,
+          "hint": "Press firmly.",
+          "explain": "Pressing the crease makes it sharp."
+        },
+        {
+          "q": "Which paper is easiest to fold?",
+          "options": [
+            "thick cardboard",
+            "thin paper",
+            "wood",
+            "plastic sheet"
+          ],
+          "answer": 1,
+          "hint": "Thin is flexible.",
+          "explain": "Thin paper folds easily."
+        },
+        {
+          "q": "When cutting, your other hand should be…",
+          "options": [
+            "in front of the blades",
+            "holding the paper away from the blades",
+            "in your pocket",
+            "waving"
+          ],
+          "answer": 1,
+          "hint": "Safety.",
+          "explain": "Keep fingers away from blades."
+        },
+        {
+          "q": "A fan made of back-and-forth folds uses…",
+          "options": [
+            "single folds",
+            "concertina folds",
+            "no folds",
+            "rolled paper"
+          ],
+          "answer": 1,
+          "hint": "Like an accordion.",
+          "explain": "Concertina folds make fans."
+        },
+        {
+          "q": "A greeting card is usually folded…",
+          "options": [
+            "into tiny pieces",
+            "into a ball",
+            "not at all",
+            "in half"
+          ],
+          "answer": 3,
+          "hint": "Two halves.",
+          "explain": "Cards fold in half."
+        },
+        {
+          "q": "Which tool cuts paper?",
+          "options": [
+            "ruler",
+            "scissors",
+            "glue",
+            "crayon"
+          ],
+          "answer": 1,
+          "hint": "Cutting tool.",
+          "explain": "Scissors cut paper."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Folding paper back and forth like a fan is a…",
+          "options": [
+            "half fold",
+            "roll",
+            "concertina fold",
+            "twist"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Concertina folds zig-zag like a fan."
+        },
+        {
+          "q": "How should you carry scissors?",
+          "options": [
+            "Points up, open",
+            "Points down, closed",
+            "Running with them",
+            "Waving them"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Points down and closed is safe."
+        },
+        {
+          "q": "Folding a paper in half makes…",
+          "options": [
+            "three parts",
+            "four parts",
+            "two equal parts",
+            "one part"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Half means two equal parts."
+        },
+        {
+          "q": "Which can join two pieces of paper?",
+          "options": [
+            "an eraser",
+            "glue",
+            "a crayon",
+            "a ruler"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Glue sticks paper together."
+        },
+        {
+          "q": "After cutting and sticking, you should…",
+          "options": [
+            "leave them on the floor",
+            "throw them out of the window",
+            "tidy up the scraps",
+            "hide them"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tidy up after work."
+        },
+        {
+          "q": "Paper folding art from Japan is called…",
+          "options": [
+            "adire",
+            "batik",
+            "origami",
+            "collage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Origami is the art of folding paper."
+        },
+        {
+          "q": "Cutting a shape on a folded edge and opening it gives a…",
+          "options": [
+            "broken shape",
+            "smaller paper",
+            "ball",
+            "symmetrical shape"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Both sides match."
+        },
+        {
+          "q": "Linking strips of paper into loops makes a…",
+          "options": [
+            "paper fan",
+            "paper chain",
+            "paper boat",
+            "paper hat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Loops joined together make a chain."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 0,
           "hint": "Cloth.",
           "explain": "Fabric."
+        },
+        {
+          "q": "Which can be used in a collage?",
+          "options": [
+            "live insects",
+            "sharp glass",
+            "dried leaves",
+            "medicine"
+          ],
+          "answer": 2,
+          "hint": "Safe found objects.",
+          "explain": "Dried leaves are safe and natural."
+        },
+        {
+          "q": "The feel of a surface is its…",
+          "options": [
+            "texture",
+            "colour",
+            "size",
+            "shape"
+          ],
+          "answer": 0,
+          "hint": "Rough or smooth.",
+          "explain": "Texture is how it feels."
+        },
+        {
+          "q": "Which material feels rough?",
+          "options": [
+            "silk",
+            "glass",
+            "plastic sheet",
+            "sandpaper"
+          ],
+          "answer": 3,
+          "hint": "Gritty.",
+          "explain": "Sandpaper is rough."
+        },
+        {
+          "q": "To make a collage you need a base such as…",
+          "options": [
+            "water",
+            "air",
+            "a song",
+            "card or paper"
+          ],
+          "answer": 3,
+          "hint": "Stick onto it.",
+          "explain": "Card makes a firm base."
+        },
+        {
+          "q": "Seeds, bottle tops and fabric are called…",
+          "options": [
+            "primary colours",
+            "musical notes",
+            "found materials",
+            "dances"
+          ],
+          "answer": 2,
+          "hint": "Collected objects.",
+          "explain": "They are found materials."
+        },
+        {
+          "q": "Why should found materials be clean?",
+          "options": [
+            "To keep us safe and healthy",
+            "To make them heavy",
+            "To change their colour",
+            "It does not matter"
+          ],
+          "answer": 0,
+          "hint": "Germs.",
+          "explain": "Dirty materials carry germs."
+        },
+        {
+          "q": "Before gluing, it helps to…",
+          "options": [
+            "arrange the pieces first",
+            "throw them away",
+            "paint the table",
+            "tear the base"
+          ],
+          "answer": 0,
+          "hint": "Plan.",
+          "explain": "Arranging first lets you plan."
+        },
+        {
+          "q": "Which glue is safest for children?",
+          "options": [
+            "superglue",
+            "glue stick or school glue",
+            "engine oil",
+            "paint thinner"
+          ],
+          "answer": 1,
+          "hint": "Child-safe.",
+          "explain": "School glue is safe."
+        },
+        {
+          "q": "Using different textures makes a collage…",
+          "options": [
+            "boring",
+            "wet",
+            "invisible",
+            "interesting to look at and touch"
+          ],
+          "answer": 3,
+          "hint": "Variety.",
+          "explain": "Textures add interest."
+        },
+        {
+          "q": "Which is smooth?",
+          "options": [
+            "tree bark",
+            "sandpaper",
+            "a coconut husk",
+            "a glass marble"
+          ],
+          "answer": 3,
+          "hint": "Feels even.",
+          "explain": "A marble is smooth."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A picture made by sticking paper, cloth and leaves on card is a…",
+          "options": [
+            "sculpture",
+            "collage",
+            "dance",
+            "song"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A collage is made by sticking materials."
+        },
+        {
+          "q": "Which is a found material: bottle tops, paint, crayons or a brush?",
+          "options": [
+            "bottle tops",
+            "paint",
+            "crayons",
+            "a brush"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bottle tops are collected and reused."
+        },
+        {
+          "q": "How something feels when you touch it is its…",
+          "options": [
+            "texture",
+            "colour",
+            "shape",
+            "size"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Texture describes how it feels."
+        },
+        {
+          "q": "Which feels rough?",
+          "options": [
+            "tree bark",
+            "silk",
+            "glass",
+            "a smooth stone"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bark is rough."
+        },
+        {
+          "q": "Why do we arrange collage pieces before gluing?",
+          "options": [
+            "To lose the pieces",
+            "To make it messy",
+            "To finish faster without care",
+            "To plan the picture"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Planning makes a better collage."
+        },
+        {
+          "q": "Ankara fabric is known for its…",
+          "options": [
+            "plain grey colour",
+            "smell",
+            "bright, bold patterns",
+            "sound"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ankara has bright, colourful patterns."
+        },
+        {
+          "q": "Which should NOT be used in a collage?",
+          "options": [
+            "broken glass",
+            "seeds",
+            "dried leaves",
+            "fabric scraps"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Broken glass is dangerous."
+        },
+        {
+          "q": "Which glue is safe for class collage?",
+          "options": [
+            "superglue",
+            "school glue",
+            "petrol",
+            "paint thinner"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "School glue is safe for children."
         }
       ]
     },
@@ -714,6 +2021,224 @@
           "answer": 2,
           "hint": "Gentle.",
           "explain": "Smooth."
+        },
+        {
+          "q": "Moving on two feet quickly with both feet off the ground is…",
+          "options": [
+            "crawling",
+            "jumping",
+            "sitting",
+            "lying"
+          ],
+          "answer": 1,
+          "hint": "Both feet leave the ground.",
+          "explain": "That is jumping."
+        },
+        {
+          "q": "Slow music usually goes with…",
+          "options": [
+            "very fast running",
+            "shouting",
+            "stamping hard",
+            "slow, gentle movements"
+          ],
+          "answer": 3,
+          "hint": "Match the music.",
+          "explain": "Slow music suits gentle moves."
+        },
+        {
+          "q": "Dancing close to the floor is a…",
+          "options": [
+            "low level",
+            "high level",
+            "fast level",
+            "loud level"
+          ],
+          "answer": 0,
+          "hint": "Levels in dance.",
+          "explain": "Low level is near the floor."
+        },
+        {
+          "q": "Reaching up high on tiptoe is a…",
+          "options": [
+            "high level",
+            "low level",
+            "slow level",
+            "sitting level"
+          ],
+          "answer": 0,
+          "hint": "Levels.",
+          "explain": "Tiptoe reaching is high level."
+        },
+        {
+          "q": "Why should you look around while dancing in a group?",
+          "options": [
+            "To stop dancing",
+            "To avoid bumping into others",
+            "To find a seat",
+            "To sleep"
+          ],
+          "answer": 1,
+          "hint": "Safe space.",
+          "explain": "Awareness keeps everyone safe."
+        },
+        {
+          "q": "Before dancing, you should…",
+          "options": [
+            "eat a big meal",
+            "warm up your body",
+            "sleep",
+            "sit still"
+          ],
+          "answer": 1,
+          "hint": "Prepare muscles.",
+          "explain": "Warming up prevents injury."
+        },
+        {
+          "q": "Moving in time with the music means following the…",
+          "options": [
+            "beat",
+            "colour",
+            "shape",
+            "paint"
+          ],
+          "answer": 0,
+          "hint": "Steady pulse.",
+          "explain": "Dance steps match the beat."
+        },
+        {
+          "q": "Turning around on the spot is a…",
+          "options": [
+            "jump",
+            "crawl",
+            "skip",
+            "spin"
+          ],
+          "answer": 3,
+          "hint": "Round and round.",
+          "explain": "A spin turns on the spot."
+        },
+        {
+          "q": "A dance done at a festival often shows…",
+          "options": [
+            "the people’s culture",
+            "a maths lesson",
+            "a science test",
+            "a shopping list"
+          ],
+          "answer": 0,
+          "hint": "Tradition.",
+          "explain": "Festival dances show culture."
+        },
+        {
+          "q": "Moving like an animal in a dance helps us…",
+          "options": [
+            "stop moving",
+            "sing louder",
+            "paint",
+            "express ideas with our body"
+          ],
+          "answer": 3,
+          "hint": "Expression.",
+          "explain": "We show ideas through movement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Hopping is moving on…",
+          "options": [
+            "two hands",
+            "your knees",
+            "your back",
+            "one foot"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hopping uses one foot."
+        },
+        {
+          "q": "Fast music usually makes us move…",
+          "options": [
+            "quickly",
+            "very slowly",
+            "not at all",
+            "backwards only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fast music suits quick movements."
+        },
+        {
+          "q": "In a group dance, why should everyone start on the same count?",
+          "options": [
+            "So the moves look together",
+            "So people bump",
+            "So the music stops",
+            "So it ends sooner"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Starting together keeps the group in time."
+        },
+        {
+          "q": "Copying a leader’s steps is…",
+          "options": [
+            "leading",
+            "following the leader",
+            "resting",
+            "singing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "You follow the leader’s steps."
+        },
+        {
+          "q": "Moving gently from side to side is…",
+          "options": [
+            "swaying",
+            "jumping",
+            "stamping",
+            "crawling"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Swaying is a gentle side-to-side move."
+        },
+        {
+          "q": "Dancing near the floor, such as crouching, is a ___ level.",
+          "options": [
+            "low",
+            "high",
+            "fast",
+            "loud"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Low level is close to the floor."
+        },
+        {
+          "q": "Why do we warm up before dancing?",
+          "options": [
+            "To get tired",
+            "To make noise",
+            "To prepare our muscles and avoid injury",
+            "To finish early"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Warm-ups protect the body."
+        },
+        {
+          "q": "Skipping is a movement that uses a…",
+          "options": [
+            "crawl",
+            "roll",
+            "sit",
+            "step and a hop"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A skip is a step and a hop together."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 2,
           "hint": "Audience must hear.",
           "explain": "Clearly."
+        },
+        {
+          "q": "The people or animals in a story are its…",
+          "options": [
+            "moral",
+            "setting",
+            "characters",
+            "title"
+          ],
+          "answer": 2,
+          "hint": "Who the story is about.",
+          "explain": "Characters act in the story."
+        },
+        {
+          "q": "Where and when a story happens is the…",
+          "options": [
+            "moral",
+            "character",
+            "setting",
+            "ending"
+          ],
+          "answer": 2,
+          "hint": "Place and time.",
+          "explain": "The setting is where and when."
+        },
+        {
+          "q": "To show a character is angry, you can…",
+          "options": [
+            "smile widely",
+            "whisper sweetly",
+            "frown and use a loud, sharp voice",
+            "laugh softly"
+          ],
+          "answer": 2,
+          "hint": "Face and voice.",
+          "explain": "Frowns and sharp voices show anger."
+        },
+        {
+          "q": "Folk tales are usually passed down…",
+          "options": [
+            "only on TV",
+            "only in newspapers",
+            "by word of mouth",
+            "by text message"
+          ],
+          "answer": 2,
+          "hint": "Oral tradition.",
+          "explain": "Elders tell them aloud."
+        },
+        {
+          "q": "Acting out a story without a script, making it up as you go, is…",
+          "options": [
+            "reading",
+            "improvising",
+            "singing",
+            "painting"
+          ],
+          "answer": 1,
+          "hint": "Making it up.",
+          "explain": "Improvising means making it up."
+        },
+        {
+          "q": "Why do storytellers change their voice for each character?",
+          "options": [
+            "So listeners know who is speaking",
+            "To confuse listeners",
+            "To sing",
+            "To stop the story"
+          ],
+          "answer": 0,
+          "hint": "Clarity.",
+          "explain": "Different voices show different characters."
+        },
+        {
+          "q": "In “The Tortoise and the Birds”, the tortoise is known for being…",
+          "options": [
+            "very honest",
+            "very shy",
+            "greedy and tricky",
+            "very slow-witted"
+          ],
+          "answer": 2,
+          "hint": "Folk tale character.",
+          "explain": "The tortoise is greedy and cunning."
+        },
+        {
+          "q": "While others tell their story, you should…",
+          "options": [
+            "talk loudly",
+            "listen quietly",
+            "walk away",
+            "interrupt"
+          ],
+          "answer": 1,
+          "hint": "Good audience.",
+          "explain": "Listening is respectful."
+        },
+        {
+          "q": "Costumes in role play help to…",
+          "options": [
+            "make you hot only",
+            "hide the story",
+            "show who a character is",
+            "stop acting"
+          ],
+          "answer": 2,
+          "hint": "Visual clue.",
+          "explain": "Costumes show the character."
+        },
+        {
+          "q": "A moonlight story time in a village is called…",
+          "options": [
+            "tales by moonlight",
+            "morning assembly",
+            "market day",
+            "school sports"
+          ],
+          "answer": 0,
+          "hint": "Traditional storytelling.",
+          "explain": "Stories are told under the moon."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The lesson a story teaches is called its…",
+          "options": [
+            "setting",
+            "title",
+            "character",
+            "moral"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The moral is the lesson."
+        },
+        {
+          "q": "In many Nigerian folk tales, the cunning animal is the…",
+          "options": [
+            "cow",
+            "goat",
+            "tortoise",
+            "hen"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The tortoise is the trickster in many tales."
+        },
+        {
+          "q": "To show a character is happy, you can…",
+          "options": [
+            "frown",
+            "smile and use a bright voice",
+            "cry",
+            "hide your face"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Smiles and bright voices show happiness."
+        },
+        {
+          "q": "Pretending to be someone else in a play is…",
+          "options": [
+            "painting",
+            "weaving",
+            "drawing",
+            "role play"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Role play means acting as a character."
+        },
+        {
+          "q": "A storyteller pauses before an exciting part to…",
+          "options": [
+            "end the story",
+            "forget the words",
+            "build suspense",
+            "rest only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pauses keep listeners waiting eagerly."
+        },
+        {
+          "q": "Where a story happens is its…",
+          "options": [
+            "moral",
+            "setting",
+            "hero",
+            "title"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The setting is the place and time."
+        },
+        {
+          "q": "Old stories passed down by elders are called…",
+          "options": [
+            "news reports",
+            "adverts",
+            "folk tales",
+            "recipes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Folk tales are traditional stories."
+        },
+        {
+          "q": "During role play, you should…",
+          "options": [
+            "shout over others",
+            "leave the group",
+            "take turns and listen",
+            "refuse to act"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Taking turns makes role play work."
         }
       ]
     },
@@ -914,6 +2657,224 @@
           "answer": 1,
           "hint": "Recycle into art.",
           "explain": "Bottle tops make colourful mosaics."
+        },
+        {
+          "q": "Raffia comes from…",
+          "options": [
+            "plastic bottles",
+            "metal cans",
+            "glass",
+            "palm leaves"
+          ],
+          "answer": 3,
+          "hint": "Natural fibre.",
+          "explain": "Raffia is from palm leaves."
+        },
+        {
+          "q": "Making something new from waste is…",
+          "options": [
+            "polluting",
+            "burning",
+            "dumping",
+            "recycling"
+          ],
+          "answer": 3,
+          "hint": "Reuse into art.",
+          "explain": "Recycling turns waste into new things."
+        },
+        {
+          "q": "In weaving, strips go…",
+          "options": [
+            "only over",
+            "in circles",
+            "in a knot",
+            "over and under"
+          ],
+          "answer": 3,
+          "hint": "Alternate.",
+          "explain": "Strips go over and under."
+        },
+        {
+          "q": "Which local material is used to make baskets?",
+          "options": [
+            "glass",
+            "iron rods",
+            "cane",
+            "plastic sheet"
+          ],
+          "answer": 2,
+          "hint": "Natural fibre.",
+          "explain": "Cane is woven into baskets."
+        },
+        {
+          "q": "Calabashes can be decorated by…",
+          "options": [
+            "melting them",
+            "carving patterns on them",
+            "freezing them",
+            "boiling them"
+          ],
+          "answer": 1,
+          "hint": "Calabash art.",
+          "explain": "Patterns are carved or burnt on."
+        },
+        {
+          "q": "Old newspaper can be turned into…",
+          "options": [
+            "glass",
+            "papier-mâché masks",
+            "metal",
+            "water"
+          ],
+          "answer": 1,
+          "hint": "Paper and paste.",
+          "explain": "Papier-mâché uses paper and paste."
+        },
+        {
+          "q": "Why use local materials for crafts?",
+          "options": [
+            "They are always expensive",
+            "They are cheap and easy to find",
+            "They are imported",
+            "They break at once"
+          ],
+          "answer": 1,
+          "hint": "Availability.",
+          "explain": "Local materials are affordable."
+        },
+        {
+          "q": "Indigo dye used in adire gives the colour…",
+          "options": [
+            "blue",
+            "red",
+            "yellow",
+            "green"
+          ],
+          "answer": 0,
+          "hint": "Deep colour.",
+          "explain": "Indigo is blue."
+        },
+        {
+          "q": "A bottle-top mosaic is made by…",
+          "options": [
+            "melting tops",
+            "throwing tops",
+            "eating tops",
+            "arranging tops into a picture"
+          ],
+          "answer": 3,
+          "hint": "Pieces form a picture.",
+          "explain": "Tops are arranged in a pattern."
+        },
+        {
+          "q": "Which tool cuts raffia safely in class?",
+          "options": [
+            "blunt-tipped scissors",
+            "a machete",
+            "a razor",
+            "an axe"
+          ],
+          "answer": 0,
+          "hint": "Child safe.",
+          "explain": "Blunt-tipped scissors are safe."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which craft uses a loom?",
+          "options": [
+            "pottery",
+            "carving",
+            "weaving",
+            "collage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weavers use a loom."
+        },
+        {
+          "q": "Which material is used to make pots?",
+          "options": [
+            "glass",
+            "clay",
+            "paper",
+            "wool"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Pottery uses clay."
+        },
+        {
+          "q": "Adire cloth is made by…",
+          "options": [
+            "knitting",
+            "printing with ink jets",
+            "tie-dyeing or resist-dyeing",
+            "painting with oil"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Adire uses resist methods with indigo."
+        },
+        {
+          "q": "Using empty bottle tops to make a picture is an example of…",
+          "options": [
+            "polluting",
+            "burning",
+            "recycling waste into art",
+            "wasting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It reuses waste."
+        },
+        {
+          "q": "Which local material can be woven into mats?",
+          "options": [
+            "palm fronds",
+            "iron rods",
+            "glass sheets",
+            "stones"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Palm fronds are woven into mats."
+        },
+        {
+          "q": "A mask made from paper and paste is…",
+          "options": [
+            "clay",
+            "bronze",
+            "glass",
+            "papier-mâché"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Papier-mâché uses paper and paste."
+        },
+        {
+          "q": "A dried, hollow gourd used for crafts is a…",
+          "options": [
+            "kiln",
+            "loom",
+            "calabash",
+            "palette"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Calabashes are decorated gourds."
+        },
+        {
+          "q": "Why are local materials good for crafts?",
+          "options": [
+            "They are rare",
+            "They must be imported",
+            "They are dangerous",
+            "They are cheap and easy to find"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Local materials are affordable and nearby."
         }
       ]
     },
@@ -1015,6 +2976,224 @@
           "answer": 0,
           "hint": "It does not change.",
           "explain": "The beat is the steady pulse."
+        },
+        {
+          "q": "A flute is a ___ instrument.",
+          "options": [
+            "string",
+            "wind",
+            "percussion",
+            "keyboard"
+          ],
+          "answer": 1,
+          "hint": "You blow it.",
+          "explain": "Flutes are wind instruments."
+        },
+        {
+          "q": "How loud or soft music is played is its…",
+          "options": [
+            "tempo",
+            "pitch",
+            "dynamics",
+            "rhythm"
+          ],
+          "answer": 2,
+          "hint": "Volume.",
+          "explain": "Dynamics means loudness."
+        },
+        {
+          "q": "A pattern of long and short sounds is…",
+          "options": [
+            "beat",
+            "rhythm",
+            "tempo",
+            "silence"
+          ],
+          "answer": 1,
+          "hint": "Pattern.",
+          "explain": "Rhythm is a pattern of sounds."
+        },
+        {
+          "q": "The ichaka is a…",
+          "options": [
+            "shaker (rattle)",
+            "flute",
+            "guitar",
+            "piano"
+          ],
+          "answer": 0,
+          "hint": "Gourd with beads.",
+          "explain": "The ichaka is a shaker."
+        },
+        {
+          "q": "Which instrument has strings?",
+          "options": [
+            "drum",
+            "gong",
+            "guitar",
+            "flute"
+          ],
+          "answer": 2,
+          "hint": "Plucked.",
+          "explain": "Guitars have strings."
+        },
+        {
+          "q": "The talking drum is held…",
+          "options": [
+            "on the head",
+            "under the arm",
+            "in water",
+            "in the mouth"
+          ],
+          "answer": 1,
+          "hint": "Squeeze to change pitch.",
+          "explain": "It is squeezed under the arm."
+        },
+        {
+          "q": "Music that gets faster has a quickening…",
+          "options": [
+            "tempo",
+            "dynamic",
+            "pitch",
+            "texture"
+          ],
+          "answer": 0,
+          "hint": "Speed.",
+          "explain": "Tempo is speed."
+        },
+        {
+          "q": "A gong is struck with a…",
+          "options": [
+            "bow",
+            "stick",
+            "breath",
+            "finger only"
+          ],
+          "answer": 1,
+          "hint": "Percussion.",
+          "explain": "Gongs are struck."
+        },
+        {
+          "q": "A trumpet is a ___ instrument.",
+          "options": [
+            "wind (brass)",
+            "string",
+            "percussion",
+            "keyboard"
+          ],
+          "answer": 0,
+          "hint": "Blown.",
+          "explain": "Trumpets are blown."
+        },
+        {
+          "q": "Playing very softly is called…",
+          "options": [
+            "forte",
+            "piano",
+            "allegro",
+            "largo"
+          ],
+          "answer": 1,
+          "hint": "Italian music word.",
+          "explain": "Piano means soft."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A drum is a ___ instrument.",
+          "options": [
+            "percussion",
+            "wind",
+            "string",
+            "keyboard"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Drums are struck: percussion."
+        },
+        {
+          "q": "How fast or slow a piece of music is played is its…",
+          "options": [
+            "dynamics",
+            "tempo",
+            "pitch",
+            "rhythm"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Tempo means speed."
+        },
+        {
+          "q": "Which Nigerian drum can copy the tones of speech?",
+          "options": [
+            "talking drum",
+            "gong",
+            "flute",
+            "shaker"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The talking drum imitates speech tones."
+        },
+        {
+          "q": "The goje is played with a…",
+          "options": [
+            "stick",
+            "hammer",
+            "mouthpiece",
+            "bow"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The goje is a bowed string instrument."
+        },
+        {
+          "q": "The steady pulse in music is the…",
+          "options": [
+            "tempo",
+            "beat",
+            "melody",
+            "lyrics"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The beat is the steady pulse."
+        },
+        {
+          "q": "Playing loudly is called…",
+          "options": [
+            "piano",
+            "forte",
+            "largo",
+            "andante"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Forte means loud."
+        },
+        {
+          "q": "Which is a wind instrument?",
+          "options": [
+            "drum",
+            "guitar",
+            "gong",
+            "flute"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "You blow into a flute."
+        },
+        {
+          "q": "A shaker made from a gourd covered with beads is the…",
+          "options": [
+            "talking drum",
+            "goje",
+            "ichaka (sekere)",
+            "flute"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The ichaka/sekere is a beaded gourd shaker."
         }
       ]
     },
@@ -1116,6 +3295,224 @@
           "answer": 0,
           "hint": "Follows a rule.",
           "explain": "Repeats."
+        },
+        {
+          "q": "What comes next? red, blue, red, blue, …",
+          "options": [
+            "blue",
+            "green",
+            "yellow",
+            "red"
+          ],
+          "answer": 3,
+          "hint": "Repeat the rule.",
+          "explain": "The pattern alternates red, blue."
+        },
+        {
+          "q": "Which shape makes a pattern when repeated?",
+          "options": [
+            "only circles",
+            "no shape",
+            "only letters",
+            "any shape"
+          ],
+          "answer": 3,
+          "hint": "Repetition.",
+          "explain": "Any repeated shape forms a pattern."
+        },
+        {
+          "q": "To print with a leaf, you…",
+          "options": [
+            "throw it on paper",
+            "paint one side and press it on paper",
+            "burn it",
+            "fold it"
+          ],
+          "answer": 1,
+          "hint": "Press print.",
+          "explain": "Painted leaf prints its veins."
+        },
+        {
+          "q": "A sponge can be used to…",
+          "options": [
+            "cut paper",
+            "sew cloth",
+            "weave mats",
+            "print textures"
+          ],
+          "answer": 3,
+          "hint": "Absorbs paint.",
+          "explain": "Sponges print textured marks."
+        },
+        {
+          "q": "A pattern that goes round the edge of a page is a…",
+          "options": [
+            "centre",
+            "dot",
+            "border",
+            "shadow"
+          ],
+          "answer": 2,
+          "hint": "Around the edge.",
+          "explain": "Borders frame the page."
+        },
+        {
+          "q": "What comes next? 1, 2, 1, 2, 1, …",
+          "options": [
+            "1",
+            "3",
+            "0",
+            "2"
+          ],
+          "answer": 3,
+          "hint": "Repeating rule.",
+          "explain": "It alternates 1 and 2."
+        },
+        {
+          "q": "A potato cut into a shape can be used as a…",
+          "options": [
+            "brush",
+            "pencil",
+            "ruler",
+            "stamp"
+          ],
+          "answer": 3,
+          "hint": "Carved shape.",
+          "explain": "Potato stamps print shapes."
+        },
+        {
+          "q": "Too much paint on a stamp makes the print…",
+          "options": [
+            "clearer",
+            "invisible",
+            "smaller",
+            "smudged"
+          ],
+          "answer": 3,
+          "hint": "Excess paint.",
+          "explain": "Too much paint smudges."
+        },
+        {
+          "q": "Patterns found in nature include…",
+          "options": [
+            "stripes on a zebra",
+            "a plastic cup",
+            "a car",
+            "a book"
+          ],
+          "answer": 0,
+          "hint": "Natural design.",
+          "explain": "Zebra stripes are a natural pattern."
+        },
+        {
+          "q": "Printing many copies with the same stamp gives…",
+          "options": [
+            "one random mark",
+            "a sculpture",
+            "a song",
+            "a repeated pattern"
+          ],
+          "answer": 3,
+          "hint": "Repetition.",
+          "explain": "Repeated stamping makes a pattern."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What comes next? ■ ▲ ■ ▲ ■ …",
+          "options": [
+            "■",
+            "▲",
+            "●",
+            "★"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The pattern alternates square and triangle."
+        },
+        {
+          "q": "Which object would make a good print stamp?",
+          "options": [
+            "a sheet of glass",
+            "a feather in water",
+            "a bottle cap",
+            "a song"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bottle caps press clear circles."
+        },
+        {
+          "q": "When printing, you should lift the stamp…",
+          "options": [
+            "sideways with a slide",
+            "after twisting it",
+            "straight up",
+            "never"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Lifting straight up stops smudges."
+        },
+        {
+          "q": "Which Nigerian cloth is decorated by resist-dyeing with indigo?",
+          "options": [
+            "aso-oke",
+            "akwete",
+            "adire",
+            "lace"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Adire is resist-dyed with indigo."
+        },
+        {
+          "q": "What comes next? leaf, leaf, flower, leaf, leaf, …",
+          "options": [
+            "leaf",
+            "stone",
+            "seed",
+            "flower"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The rule is leaf, leaf, flower."
+        },
+        {
+          "q": "Which can print the veins of a plant?",
+          "options": [
+            "a painted leaf",
+            "a pebble",
+            "a bottle cap",
+            "a sponge square"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A painted leaf shows its veins."
+        },
+        {
+          "q": "What comes next? big, small, small, big, small, small, …",
+          "options": [
+            "small",
+            "big",
+            "medium",
+            "tiny"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The rule is big, small, small."
+        },
+        {
+          "q": "A decorative pattern around the edge of a picture is a…",
+          "options": [
+            "stamp",
+            "collage",
+            "border",
+            "mould"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A border runs around the edge."
         }
       ]
     },
@@ -1215,6 +3612,224 @@
           "answer": 0,
           "hint": "Soft lead.",
           "explain": "Dark shading."
+        },
+        {
+          "q": "Before drawing a cup, you should…",
+          "options": [
+            "look carefully at its shape",
+            "close your eyes",
+            "draw a car",
+            "guess"
+          ],
+          "answer": 0,
+          "hint": "Observation.",
+          "explain": "Look before you draw."
+        },
+        {
+          "q": "Lines that cross each other to shade are…",
+          "options": [
+            "wavy lines",
+            "dotted lines",
+            "cross-hatching",
+            "outlines"
+          ],
+          "answer": 2,
+          "hint": "Crossing lines.",
+          "explain": "Cross-hatching shades with crossing lines."
+        },
+        {
+          "q": "Shading with tiny dots is…",
+          "options": [
+            "hatching",
+            "colouring",
+            "outlining",
+            "stippling"
+          ],
+          "answer": 3,
+          "hint": "Dots.",
+          "explain": "Stippling uses dots."
+        },
+        {
+          "q": "The outside edge of an object is its…",
+          "options": [
+            "outline",
+            "shadow",
+            "texture",
+            "highlight"
+          ],
+          "answer": 0,
+          "hint": "Edge line.",
+          "explain": "An outline traces the edge."
+        },
+        {
+          "q": "Where light hits an object, the drawing should be…",
+          "options": [
+            "darker",
+            "black",
+            "lighter",
+            "thicker"
+          ],
+          "answer": 2,
+          "hint": "Light areas.",
+          "explain": "Lit areas are drawn light."
+        },
+        {
+          "q": "A drawing of fruit and pots arranged on a table is a…",
+          "options": [
+            "portrait",
+            "still life",
+            "landscape",
+            "cartoon"
+          ],
+          "answer": 1,
+          "hint": "Objects not moving.",
+          "explain": "Still life shows objects."
+        },
+        {
+          "q": "A drawing of a person’s face is a…",
+          "options": [
+            "landscape",
+            "portrait",
+            "still life",
+            "map"
+          ],
+          "answer": 1,
+          "hint": "Person.",
+          "explain": "Portraits show people."
+        },
+        {
+          "q": "A drawing of hills, trees and sky is a…",
+          "options": [
+            "portrait",
+            "still life",
+            "landscape",
+            "cartoon"
+          ],
+          "answer": 2,
+          "hint": "Scenery.",
+          "explain": "Landscapes show places."
+        },
+        {
+          "q": "Which pencil makes the darkest marks?",
+          "options": [
+            "2H",
+            "HB",
+            "6B",
+            "4H"
+          ],
+          "answer": 2,
+          "hint": "B = black.",
+          "explain": "6B is soft and dark."
+        },
+        {
+          "q": "Looking at the object more than at your paper helps you…",
+          "options": [
+            "draw faster without care",
+            "use more paper",
+            "draw what you really see",
+            "avoid shading"
+          ],
+          "answer": 2,
+          "hint": "Observation.",
+          "explain": "You capture real details."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Drawing real objects while looking at them is…",
+          "options": [
+            "drawing from observation",
+            "drawing from memory only",
+            "tracing",
+            "copying a cartoon"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "You draw what you see."
+        },
+        {
+          "q": "Shading made with lines crossing each other is…",
+          "options": [
+            "stippling",
+            "cross-hatching",
+            "outlining",
+            "blending"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Crossing lines make cross-hatching."
+        },
+        {
+          "q": "When drawing a teapot, which shapes might you start with?",
+          "options": [
+            "only squares",
+            "only stars",
+            "a zigzag line",
+            "an oval body and a curved spout"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Break objects into simple shapes."
+        },
+        {
+          "q": "Areas where light falls directly should be shaded…",
+          "options": [
+            "very darkly",
+            "lightly",
+            "black",
+            "with heavy cross-hatching"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Lit areas stay light."
+        },
+        {
+          "q": "A soft pencil such as 2B is good for…",
+          "options": [
+            "ruling straight lines",
+            "erasing",
+            "cutting",
+            "shading"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Soft pencils make dark shading marks."
+        },
+        {
+          "q": "A drawing of a bowl of fruit is a…",
+          "options": [
+            "portrait",
+            "landscape",
+            "still life",
+            "seascape"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A still life shows objects."
+        },
+        {
+          "q": "Shading with tiny dots is called…",
+          "options": [
+            "hatching",
+            "cross-hatching",
+            "blending",
+            "stippling"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stippling uses many small dots."
+        },
+        {
+          "q": "A picture of a person is a…",
+          "options": [
+            "landscape",
+            "still life",
+            "pattern",
+            "portrait"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A portrait shows a person."
         }
       ]
     },
@@ -1314,6 +3929,224 @@
           "answer": 0,
           "hint": "Baskets.",
           "explain": "Basketry."
+        },
+        {
+          "q": "A frame used for weaving cloth is a…",
+          "options": [
+            "kiln",
+            "palette",
+            "easel",
+            "loom"
+          ],
+          "answer": 3,
+          "hint": "Weaving frame.",
+          "explain": "Weavers use a loom."
+        },
+        {
+          "q": "Which can be used to weave in class?",
+          "options": [
+            "glass rods",
+            "metal sheets",
+            "stones",
+            "paper strips"
+          ],
+          "answer": 3,
+          "hint": "Safe, flexible.",
+          "explain": "Paper strips are easy to weave."
+        },
+        {
+          "q": "The second row in weaving goes…",
+          "options": [
+            "the same as the first",
+            "under where the first went over",
+            "in a circle",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "Alternate.",
+          "explain": "Alternate over and under."
+        },
+        {
+          "q": "Pushing rows close together makes the weave…",
+          "options": [
+            "loose",
+            "broken",
+            "tight and strong",
+            "wet"
+          ],
+          "answer": 2,
+          "hint": "Firmness.",
+          "explain": "Packed rows are strong."
+        },
+        {
+          "q": "A woven fan from palm leaves is used to…",
+          "options": [
+            "cool yourself",
+            "cook",
+            "write",
+            "dig"
+          ],
+          "answer": 0,
+          "hint": "Its purpose.",
+          "explain": "Fans cool you down."
+        },
+        {
+          "q": "Akwete cloth is woven by women in…",
+          "options": [
+            "Kano",
+            "Borno",
+            "Abia State (Igbo)",
+            "Sokoto"
+          ],
+          "answer": 2,
+          "hint": "A Nigerian weaving town.",
+          "explain": "Akwete is in Abia State."
+        },
+        {
+          "q": "Which is a woven object?",
+          "options": [
+            "a raffia basket",
+            "a clay pot",
+            "a bronze head",
+            "a wooden spoon"
+          ],
+          "answer": 0,
+          "hint": "Made by weaving.",
+          "explain": "Baskets are woven."
+        },
+        {
+          "q": "Before weaving palm fronds, you often…",
+          "options": [
+            "burn them",
+            "freeze them",
+            "soften or split them into strips",
+            "paint them"
+          ],
+          "answer": 2,
+          "hint": "Preparation.",
+          "explain": "Strips are easier to weave."
+        },
+        {
+          "q": "Weaving with two colours makes a…",
+          "options": [
+            "blank cloth",
+            "checked pattern",
+            "single dot",
+            "clay shape"
+          ],
+          "answer": 1,
+          "hint": "Colours alternate.",
+          "explain": "Two colours give checks."
+        },
+        {
+          "q": "Baskets are useful for…",
+          "options": [
+            "cooking soup",
+            "carrying and storing things",
+            "writing letters",
+            "lighting fires"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Baskets carry goods."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In weaving, the threads that run up and down are the…",
+          "options": [
+            "weft",
+            "warp",
+            "loom",
+            "shuttle"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The warp runs lengthwise."
+        },
+        {
+          "q": "In weaving, the threads that go across are the…",
+          "options": [
+            "weft",
+            "warp",
+            "border",
+            "coil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The weft goes over and under the warp."
+        },
+        {
+          "q": "Which local material is used to weave mats?",
+          "options": [
+            "plastic sheets",
+            "iron rods",
+            "palm fronds",
+            "glass"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Palm fronds are a local weaving material."
+        },
+        {
+          "q": "If a strip goes over in row 1, in row 2 at the same place it goes…",
+          "options": [
+            "over",
+            "around",
+            "through glue",
+            "under"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rows alternate over and under."
+        },
+        {
+          "q": "Making baskets is also called…",
+          "options": [
+            "pottery",
+            "printing",
+            "basketry",
+            "carving"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Basket making is basketry."
+        },
+        {
+          "q": "A weaving frame is called a…",
+          "options": [
+            "kiln",
+            "stamp",
+            "brush",
+            "loom"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A loom holds the warp threads."
+        },
+        {
+          "q": "Akwete is a woven cloth from…",
+          "options": [
+            "the Hausa of Kano",
+            "the Igbo of Abia State",
+            "the Kanuri of Borno",
+            "the Tiv only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Akwete cloth comes from Akwete in Abia State."
+        },
+        {
+          "q": "Which object is made by weaving?",
+          "options": [
+            "a pot",
+            "a bead",
+            "a mat",
+            "a drum skin"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mats are woven."
         }
       ]
     },
@@ -1413,6 +4246,224 @@
           "answer": 3,
           "hint": "Evening play.",
           "explain": "In the evening."
+        },
+        {
+          "q": "Folk songs are…",
+          "options": [
+            "new pop songs",
+            "traditional songs of a people",
+            "adverts",
+            "school rules"
+          ],
+          "answer": 1,
+          "hint": "Passed down.",
+          "explain": "Folk songs belong to a people’s tradition."
+        },
+        {
+          "q": "In call and response, one person…",
+          "options": [
+            "sings alone all the time",
+            "stays silent",
+            "plays a piano",
+            "sings a line and the group answers"
+          ],
+          "answer": 3,
+          "hint": "Leader and group.",
+          "explain": "Leader calls, group responds."
+        },
+        {
+          "q": "Work songs help people to…",
+          "options": [
+            "work together in rhythm",
+            "stop working",
+            "sleep",
+            "argue"
+          ],
+          "answer": 0,
+          "hint": "Shared rhythm.",
+          "explain": "Singing keeps work together."
+        },
+        {
+          "q": "Folk songs are often sung at…",
+          "options": [
+            "exam halls only",
+            "festivals and ceremonies",
+            "hospitals only",
+            "banks"
+          ],
+          "answer": 1,
+          "hint": "Celebrations.",
+          "explain": "They are sung at festivals."
+        },
+        {
+          "q": "A song sung to praise a king or hero is a…",
+          "options": [
+            "lullaby",
+            "nursery rhyme",
+            "praise song",
+            "jingle"
+          ],
+          "answer": 2,
+          "hint": "Honour.",
+          "explain": "Praise songs honour people."
+        },
+        {
+          "q": "Folk songs teach children…",
+          "options": [
+            "how to forget",
+            "values and history",
+            "bad habits",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Learning through song.",
+          "explain": "Songs carry values and history."
+        },
+        {
+          "q": "Who usually teaches folk songs?",
+          "options": [
+            "parents and elders",
+            "robots",
+            "the TV only",
+            "strangers"
+          ],
+          "answer": 0,
+          "hint": "Oral tradition.",
+          "explain": "Elders pass them on."
+        },
+        {
+          "q": "A song sung at a wedding is a…",
+          "options": [
+            "celebration song",
+            "lullaby",
+            "war cry only",
+            "work song"
+          ],
+          "answer": 0,
+          "hint": "Occasion.",
+          "explain": "Weddings have celebration songs."
+        },
+        {
+          "q": "Folk songs can be in…",
+          "options": [
+            "many Nigerian languages",
+            "only English",
+            "no language",
+            "only French"
+          ],
+          "answer": 0,
+          "hint": "Diversity.",
+          "explain": "Each people sings in its own language."
+        },
+        {
+          "q": "Why do we learn folk songs?",
+          "options": [
+            "To keep our culture alive",
+            "To forget the past",
+            "To stop singing",
+            "To be quiet"
+          ],
+          "answer": 0,
+          "hint": "Heritage.",
+          "explain": "Learning them preserves culture."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A soft song to put a baby to sleep is a…",
+          "options": [
+            "war song",
+            "work song",
+            "praise song",
+            "lullaby"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lullabies send babies to sleep."
+        },
+        {
+          "q": "In call and response, who sings first?",
+          "options": [
+            "the leader (caller)",
+            "the whole group",
+            "the audience only",
+            "nobody"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The leader calls, then the group answers."
+        },
+        {
+          "q": "Folk songs that nobody wrote down survive because…",
+          "options": [
+            "they are printed in every newspaper",
+            "computers invented them",
+            "they are taught only in exams",
+            "people pass them on by singing them"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Oral tradition keeps them alive."
+        },
+        {
+          "q": "Why do farmers sing while they hoe the ground together?",
+          "options": [
+            "To scare away rain",
+            "To stop working",
+            "To keep a shared rhythm and lighten the work",
+            "To sell crops"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Work songs keep people moving together."
+        },
+        {
+          "q": "Which children’s activity often had songs on moonlit evenings?",
+          "options": [
+            "moonlight games in the village square",
+            "maths lessons",
+            "bank visits",
+            "hospital checks"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Children played and sang by moonlight."
+        },
+        {
+          "q": "A song that honours a king is a…",
+          "options": [
+            "lullaby",
+            "work song",
+            "nursery rhyme",
+            "praise song"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Praise songs honour leaders."
+        },
+        {
+          "q": "Folk songs help to keep…",
+          "options": [
+            "our rooms tidy",
+            "our phones charged",
+            "our culture alive",
+            "our shoes clean"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They preserve traditions."
+        },
+        {
+          "q": "Folk songs are often sung during…",
+          "options": [
+            "maths tests",
+            "hospital visits",
+            "bank queues",
+            "festivals"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Festivals bring communities together in song."
         }
       ]
     },
@@ -1512,6 +4563,224 @@
           "answer": 0,
           "hint": "Performance.",
           "explain": "Tell stories."
+        },
+        {
+          "q": "A puppet that fits on your hand is a…",
+          "options": [
+            "string puppet",
+            "shadow puppet",
+            "glove puppet",
+            "stick puppet"
+          ],
+          "answer": 2,
+          "hint": "Inside the hand.",
+          "explain": "Glove puppets go on the hand."
+        },
+        {
+          "q": "A puppet on a stick is a…",
+          "options": [
+            "marionette",
+            "glove puppet",
+            "finger painting",
+            "stick (rod) puppet"
+          ],
+          "answer": 3,
+          "hint": "Held by a rod.",
+          "explain": "Stick puppets are on rods."
+        },
+        {
+          "q": "A small puppet worn on one finger is a…",
+          "options": [
+            "finger puppet",
+            "marionette",
+            "glove puppet",
+            "mask"
+          ],
+          "answer": 0,
+          "hint": "Tiny.",
+          "explain": "Finger puppets fit a finger."
+        },
+        {
+          "q": "A puppet show needs a…",
+          "options": [
+            "kiln",
+            "loom",
+            "stamp",
+            "story"
+          ],
+          "answer": 3,
+          "hint": "Plot.",
+          "explain": "Puppets act out a story."
+        },
+        {
+          "q": "The person who moves a puppet is a…",
+          "options": [
+            "puppeteer",
+            "painter",
+            "potter",
+            "weaver"
+          ],
+          "answer": 0,
+          "hint": "Operator.",
+          "explain": "A puppeteer works the puppet."
+        },
+        {
+          "q": "Paper bags can be made into…",
+          "options": [
+            "pottery",
+            "puppets",
+            "bronze",
+            "glass"
+          ],
+          "answer": 1,
+          "hint": "Craft.",
+          "explain": "Paper bags make simple puppets."
+        },
+        {
+          "q": "To show a puppet is sad, you can…",
+          "options": [
+            "make it jump happily",
+            "shout",
+            "droop its head and use a slow voice",
+            "spin fast"
+          ],
+          "answer": 2,
+          "hint": "Movement and voice.",
+          "explain": "Drooping and slow speech show sadness."
+        },
+        {
+          "q": "A stage for puppets is often a…",
+          "options": [
+            "swimming pool",
+            "kitchen sink",
+            "box or curtain screen",
+            "bus"
+          ],
+          "answer": 2,
+          "hint": "Hide the puppeteer.",
+          "explain": "A screen hides the puppeteer."
+        },
+        {
+          "q": "Shadow puppets are often cut from…",
+          "options": [
+            "glass",
+            "card",
+            "water",
+            "stone"
+          ],
+          "answer": 1,
+          "hint": "Flat shapes.",
+          "explain": "Card shapes cast shadows."
+        },
+        {
+          "q": "Giving each puppet a different voice helps the audience…",
+          "options": [
+            "fall asleep",
+            "tell the characters apart",
+            "leave",
+            "get confused"
+          ],
+          "answer": 1,
+          "hint": "Clarity.",
+          "explain": "Voices show who is speaking."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A puppet moved by strings from above is a…",
+          "options": [
+            "glove puppet",
+            "finger puppet",
+            "stick puppet",
+            "marionette"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Marionettes hang on strings."
+        },
+        {
+          "q": "An old sock can become a…",
+          "options": [
+            "kiln",
+            "loom",
+            "marionette string",
+            "glove (sock) puppet"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A sock fits the hand like a glove puppet."
+        },
+        {
+          "q": "Shadow puppets need…",
+          "options": [
+            "a light and a screen",
+            "water",
+            "clay",
+            "a kiln"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light behind a screen casts shadows."
+        },
+        {
+          "q": "When your puppet speaks, you should…",
+          "options": [
+            "keep it still",
+            "hide it",
+            "move it so the audience knows it is talking",
+            "drop it"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Moving the speaking puppet shows who talks."
+        },
+        {
+          "q": "Teachers sometimes use puppets in class to…",
+          "options": [
+            "mark homework",
+            "clean the board",
+            "make lessons fun and tell stories",
+            "ring the bell"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Puppets help tell stories in a fun way."
+        },
+        {
+          "q": "The person who works a puppet is the…",
+          "options": [
+            "audience",
+            "potter",
+            "puppeteer",
+            "dancer"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A puppeteer brings the puppet to life."
+        },
+        {
+          "q": "A puppet held up on a rod is a…",
+          "options": [
+            "marionette",
+            "finger puppet",
+            "stick puppet",
+            "glove puppet"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Stick puppets are held on rods."
+        },
+        {
+          "q": "Puppets should face…",
+          "options": [
+            "the audience",
+            "the wall",
+            "the floor",
+            "the puppeteer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Facing the audience lets them see the puppet."
         }
       ]
     },
@@ -1611,6 +4880,224 @@
           "answer": 1,
           "hint": "Repeats.",
           "explain": "Pattern."
+        },
+        {
+          "q": "Paper beads are made by…",
+          "options": [
+            "melting glass",
+            "carving stone",
+            "rolling strips of paper tightly",
+            "weaving cloth"
+          ],
+          "answer": 2,
+          "hint": "Roll and glue.",
+          "explain": "Rolled paper strips make beads."
+        },
+        {
+          "q": "A string of beads worn round the neck is a…",
+          "options": [
+            "bracelet",
+            "necklace",
+            "anklet",
+            "ring"
+          ],
+          "answer": 1,
+          "hint": "Neck jewellery.",
+          "explain": "Necklaces go round the neck."
+        },
+        {
+          "q": "Beads worn round the wrist form a…",
+          "options": [
+            "necklace",
+            "bracelet",
+            "crown",
+            "belt"
+          ],
+          "answer": 1,
+          "hint": "Wrist jewellery.",
+          "explain": "Bracelets go on the wrist."
+        },
+        {
+          "q": "Which seeds can be used as beads?",
+          "options": [
+            "fresh tomatoes",
+            "eggs",
+            "bread",
+            "dried seeds with holes"
+          ],
+          "answer": 3,
+          "hint": "Hard and dry.",
+          "explain": "Dried seeds can be threaded."
+        },
+        {
+          "q": "Before threading, you should plan your…",
+          "options": [
+            "bus route",
+            "meal",
+            "homework",
+            "colour pattern"
+          ],
+          "answer": 3,
+          "hint": "Design.",
+          "explain": "Planning gives a neat pattern."
+        },
+        {
+          "q": "Coral beads are worn by Edo royalty in…",
+          "options": [
+            "Benin",
+            "Kano",
+            "Calabar",
+            "Jos"
+          ],
+          "answer": 0,
+          "hint": "Royal beads.",
+          "explain": "Benin royals wear coral beads."
+        },
+        {
+          "q": "Bida in Niger State is famous for…",
+          "options": [
+            "bronze heads",
+            "glass beads",
+            "adire cloth",
+            "talking drums"
+          ],
+          "answer": 1,
+          "hint": "Craft town.",
+          "explain": "Bida makes glass beads."
+        },
+        {
+          "q": "A tool for making holes in clay beads is a…",
+          "options": [
+            "hammer",
+            "saw",
+            "spoon",
+            "toothpick or skewer"
+          ],
+          "answer": 3,
+          "hint": "Small hole.",
+          "explain": "A skewer pierces the bead."
+        },
+        {
+          "q": "A knot at the end of the string stops beads from…",
+          "options": [
+            "sliding off",
+            "changing colour",
+            "breaking",
+            "growing"
+          ],
+          "answer": 0,
+          "hint": "Secure.",
+          "explain": "The knot holds beads on."
+        },
+        {
+          "q": "Which pattern repeats?",
+          "options": [
+            "red, blue, green, yellow",
+            "red, blue, red, blue",
+            "blue, red, red, green",
+            "random colours"
+          ],
+          "answer": 1,
+          "hint": "Repeating rule.",
+          "explain": "Red, blue repeats."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Glass beads are famously made in…",
+          "options": [
+            "Bida",
+            "Benin City",
+            "Ife",
+            "Calabar"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bida in Niger State makes glass beads."
+        },
+        {
+          "q": "A clay bead’s hole should be made…",
+          "options": [
+            "before the clay dries",
+            "after firing",
+            "never",
+            "with a hammer"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Make the hole while the clay is soft."
+        },
+        {
+          "q": "Which is best for threading small beads?",
+          "options": [
+            "a rope",
+            "a thin needle and thread",
+            "a stick",
+            "a ruler"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A needle and thread pass through small holes."
+        },
+        {
+          "q": "A repeating order of colours on a necklace is a…",
+          "options": [
+            "collage",
+            "portrait",
+            "sculpture",
+            "pattern"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A repeating order is a pattern."
+        },
+        {
+          "q": "Coral beads are an important part of royal dress in…",
+          "options": [
+            "Sokoto",
+            "Maiduguri",
+            "Jos",
+            "Benin (Edo)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Benin royalty wear coral beads."
+        },
+        {
+          "q": "Jewellery worn round the ankle is an…",
+          "options": [
+            "earring",
+            "necklace",
+            "anklet",
+            "crown"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "An anklet goes round the ankle."
+        },
+        {
+          "q": "Rolled, glued strips of magazine paper make…",
+          "options": [
+            "clay pots",
+            "paper beads",
+            "woven mats",
+            "prints"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Paper strips roll into beads."
+        },
+        {
+          "q": "Why tie a knot at the end of the thread?",
+          "options": [
+            "To make it heavier",
+            "To stop the beads falling off",
+            "To change the colour",
+            "To make it longer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The knot holds the beads on."
         }
       ]
     },
@@ -1712,6 +5199,224 @@
           "answer": 1,
           "hint": "Where and when.",
           "explain": "The setting is where and when."
+        },
+        {
+          "q": "A story acted on stage is a…",
+          "options": [
+            "poem",
+            "painting",
+            "song only",
+            "play"
+          ],
+          "answer": 3,
+          "hint": "Drama.",
+          "explain": "A play is acted on stage."
+        },
+        {
+          "q": "The people who watch a play are the…",
+          "options": [
+            "actors",
+            "crew",
+            "director",
+            "audience"
+          ],
+          "answer": 3,
+          "hint": "Watchers.",
+          "explain": "The audience watches."
+        },
+        {
+          "q": "The story line of a play is the…",
+          "options": [
+            "setting",
+            "costume",
+            "prop",
+            "plot"
+          ],
+          "answer": 3,
+          "hint": "What happens.",
+          "explain": "The plot is what happens."
+        },
+        {
+          "q": "The Swange dance is from the…",
+          "options": [
+            "Yoruba people",
+            "Hausa people",
+            "Efik people",
+            "Tiv people"
+          ],
+          "answer": 3,
+          "hint": "Benue State.",
+          "explain": "Swange is a Tiv dance."
+        },
+        {
+          "q": "A good audience shows thanks by…",
+          "options": [
+            "talking during the play",
+            "leaving early",
+            "booing",
+            "clapping at the end"
+          ],
+          "answer": 3,
+          "hint": "Respect.",
+          "explain": "Clapping shows appreciation."
+        },
+        {
+          "q": "Using face and body to show feelings without words is…",
+          "options": [
+            "singing",
+            "mime",
+            "painting",
+            "narrating"
+          ],
+          "answer": 1,
+          "hint": "Silent acting.",
+          "explain": "Mime uses no words."
+        },
+        {
+          "q": "Actors in a play are…",
+          "options": [
+            "the people who watch",
+            "the stage lights",
+            "the people who play characters",
+            "the costumes"
+          ],
+          "answer": 2,
+          "hint": "Performers.",
+          "explain": "Actors play characters."
+        },
+        {
+          "q": "Traditional dances are often performed at…",
+          "options": [
+            "exam halls",
+            "libraries",
+            "banks",
+            "festivals and ceremonies"
+          ],
+          "answer": 3,
+          "hint": "Occasions.",
+          "explain": "Festivals feature dances."
+        },
+        {
+          "q": "The Bata dance is from the…",
+          "options": [
+            "Yoruba people",
+            "Igbo people",
+            "Hausa people",
+            "Tiv people"
+          ],
+          "answer": 0,
+          "hint": "Bata drums.",
+          "explain": "Bata is a Yoruba dance."
+        },
+        {
+          "q": "A play has scenes that are organised into…",
+          "options": [
+            "chapters only",
+            "acts",
+            "verses",
+            "beats"
+          ],
+          "answer": 1,
+          "hint": "Structure.",
+          "explain": "Scenes form acts."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "In mime, actors show meaning using…",
+          "options": [
+            "spoken words",
+            "gestures and facial expressions",
+            "loud singing",
+            "written signs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mime uses the body, not words."
+        },
+        {
+          "q": "Atilogwu is an acrobatic dance from the…",
+          "options": [
+            "Igbo people",
+            "Hausa people",
+            "Yoruba people",
+            "Kanuri people"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Atilogwu is an Igbo dance."
+        },
+        {
+          "q": "During a play, a good audience member should NOT…",
+          "options": [
+            "talk loudly on the phone",
+            "clap at the end",
+            "watch quietly",
+            "laugh at funny parts"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Phone calls disturb actors and others."
+        },
+        {
+          "q": "Which is a good warm-up before dancing?",
+          "options": [
+            "eating a heavy meal",
+            "gentle stretching and marching on the spot",
+            "lying down",
+            "sprinting at once"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Gentle movement warms muscles."
+        },
+        {
+          "q": "A play set “in a busy market at dawn” tells us the…",
+          "options": [
+            "moral",
+            "costume",
+            "cast",
+            "setting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Place and time are the setting."
+        },
+        {
+          "q": "The group of people performing a play is the…",
+          "options": [
+            "audience",
+            "cast",
+            "usher",
+            "critic"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The cast are the actors."
+        },
+        {
+          "q": "What happens in a play from start to finish is the…",
+          "options": [
+            "setting",
+            "prop",
+            "plot",
+            "costume"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The plot is the story line."
+        },
+        {
+          "q": "The Swange dance belongs to the…",
+          "options": [
+            "Igbo people",
+            "Yoruba people",
+            "Ijaw people",
+            "Tiv people"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Swange is from the Tiv of Benue State."
         }
       ]
     },
@@ -1812,6 +5517,224 @@
           "answer": 0,
           "hint": "Textile.",
           "explain": "Hand-woven cloth."
+        },
+        {
+          "q": "Terracotta is made from…",
+          "options": [
+            "bronze",
+            "wood",
+            "glass",
+            "baked clay"
+          ],
+          "answer": 3,
+          "hint": "Fired earth.",
+          "explain": "Terracotta is baked clay."
+        },
+        {
+          "q": "Ife heads are famous for being made of…",
+          "options": [
+            "plastic",
+            "paper",
+            "bronze and terracotta",
+            "cotton"
+          ],
+          "answer": 2,
+          "hint": "Ancient art.",
+          "explain": "Ife heads are bronze and terracotta."
+        },
+        {
+          "q": "Ben Enwonwu was a famous Nigerian…",
+          "options": [
+            "footballer",
+            "painter and sculptor",
+            "singer",
+            "pilot"
+          ],
+          "answer": 1,
+          "hint": "Artist.",
+          "explain": "Enwonwu was a painter and sculptor."
+        },
+        {
+          "q": "Adire cloth is mainly made by the…",
+          "options": [
+            "Yoruba",
+            "Hausa",
+            "Tiv",
+            "Ijaw"
+          ],
+          "answer": 0,
+          "hint": "Abeokuta is famous for it.",
+          "explain": "Adire is a Yoruba textile."
+        },
+        {
+          "q": "Nok culture art was found in present-day…",
+          "options": [
+            "central Nigeria (Kaduna/Plateau area)",
+            "Lagos only",
+            "Calabar",
+            "Sokoto"
+          ],
+          "answer": 0,
+          "hint": "Ancient site.",
+          "explain": "Nok is in central Nigeria."
+        },
+        {
+          "q": "The Benin bronzes were made by…",
+          "options": [
+            "guilds of brass casters for the Oba",
+            "Ife farmers",
+            "modern factories",
+            "foreign tourists"
+          ],
+          "answer": 0,
+          "hint": "Royal art.",
+          "explain": "Brass casters served the Oba."
+        },
+        {
+          "q": "Uli is a body and wall art style from the…",
+          "options": [
+            "Hausa",
+            "Yoruba",
+            "Kanuri",
+            "Igbo"
+          ],
+          "answer": 3,
+          "hint": "Line designs.",
+          "explain": "Uli is an Igbo art form."
+        },
+        {
+          "q": "Nike Davies-Okundaye is known for…",
+          "options": [
+            "football",
+            "textile art such as adire and batik",
+            "farming",
+            "politics"
+          ],
+          "answer": 1,
+          "hint": "Artist.",
+          "explain": "She is a textile artist."
+        },
+        {
+          "q": "Why do we study Nigerian art?",
+          "options": [
+            "To forget the past",
+            "To understand our history and culture",
+            "To copy only foreign art",
+            "To waste time"
+          ],
+          "answer": 1,
+          "hint": "Heritage.",
+          "explain": "Art tells our story."
+        },
+        {
+          "q": "Aso-oke is woven by the…",
+          "options": [
+            "Efik",
+            "Tiv",
+            "Yoruba",
+            "Nupe"
+          ],
+          "answer": 2,
+          "hint": "Prestige cloth.",
+          "explain": "Aso-oke is Yoruba hand-woven cloth."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Nok culture is famous for…",
+          "options": [
+            "bronze plaques",
+            "oil paintings",
+            "glass beads",
+            "terracotta figures"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nok made terracotta figures."
+        },
+        {
+          "q": "Abeokuta is famous for which textile?",
+          "options": [
+            "akwete",
+            "adire",
+            "kente",
+            "aso-oke only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Abeokuta is known for adire."
+        },
+        {
+          "q": "The Benin bronze plaques were made to decorate the…",
+          "options": [
+            "farm huts",
+            "markets",
+            "schools",
+            "Oba’s palace"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The plaques decorated the royal palace."
+        },
+        {
+          "q": "Who painted the famous portrait “Tutu”?",
+          "options": [
+            "Ladi Kwali",
+            "Bruce Onobrakpeya",
+            "Ben Enwonwu",
+            "Nike Okundaye"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ben Enwonwu painted “Tutu”."
+        },
+        {
+          "q": "At Yoruba weddings, people often wear caps and wrappers of…",
+          "options": [
+            "aso-oke",
+            "jute sacks",
+            "raffia only",
+            "plastic"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Aso-oke is a prestige cloth for ceremonies."
+        },
+        {
+          "q": "Terracotta means…",
+          "options": [
+            "cast bronze",
+            "baked clay",
+            "carved wood",
+            "blown glass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Terracotta is fired clay."
+        },
+        {
+          "q": "Uli art comes from the…",
+          "options": [
+            "Igbo",
+            "Hausa",
+            "Yoruba",
+            "Efik"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Uli is an Igbo line-art tradition."
+        },
+        {
+          "q": "Ladi Kwali is famous for…",
+          "options": [
+            "painting",
+            "pottery",
+            "bronze casting",
+            "weaving"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "She was a celebrated potter."
         }
       ]
     },
@@ -1912,6 +5835,224 @@
           "answer": 3,
           "hint": "Protect hands.",
           "explain": "Gloves."
+        },
+        {
+          "q": "Batik uses ___ to resist dye.",
+          "options": [
+            "water",
+            "sand",
+            "salt only",
+            "wax"
+          ],
+          "answer": 3,
+          "hint": "Resist material.",
+          "explain": "Wax blocks dye."
+        },
+        {
+          "q": "In tie-dye, cloth is tied with…",
+          "options": [
+            "string or rubber bands",
+            "glue",
+            "nails",
+            "tape only"
+          ],
+          "answer": 0,
+          "hint": "Resist.",
+          "explain": "Ties stop dye reaching parts."
+        },
+        {
+          "q": "After designing and making, you should…",
+          "options": [
+            "throw it away",
+            "evaluate your work",
+            "forget it",
+            "hide it"
+          ],
+          "answer": 1,
+          "hint": "Plan, make, evaluate.",
+          "explain": "Evaluating helps improve."
+        },
+        {
+          "q": "Which textile is from Akwete?",
+          "options": [
+            "akwete cloth",
+            "adire",
+            "aso-oke",
+            "kente"
+          ],
+          "answer": 0,
+          "hint": "Abia State cloth.",
+          "explain": "Akwete cloth is from Akwete."
+        },
+        {
+          "q": "A design plan is often a…",
+          "options": [
+            "finished cloth",
+            "sketch",
+            "meal",
+            "song"
+          ],
+          "answer": 1,
+          "hint": "Drawing first.",
+          "explain": "Designers sketch first."
+        },
+        {
+          "q": "Why rinse cloth after dyeing?",
+          "options": [
+            "To add more dye",
+            "To make it dirty",
+            "To remove extra dye",
+            "To shrink it on purpose"
+          ],
+          "answer": 2,
+          "hint": "Rinse out.",
+          "explain": "Rinsing removes loose dye."
+        },
+        {
+          "q": "Gloves are worn when dyeing to…",
+          "options": [
+            "look smart",
+            "keep warm",
+            "change colour",
+            "protect your hands"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Dye stains and irritates skin."
+        },
+        {
+          "q": "Cassava paste is used in adire to…",
+          "options": [
+            "resist the dye",
+            "make the cloth heavy",
+            "add colour",
+            "glue cloth together"
+          ],
+          "answer": 0,
+          "hint": "Adire eleko.",
+          "explain": "Starch paste resists dye."
+        },
+        {
+          "q": "A fabric made by weaving threads together is…",
+          "options": [
+            "felt",
+            "paper",
+            "woven cloth",
+            "clay"
+          ],
+          "answer": 2,
+          "hint": "Weave.",
+          "explain": "Woven cloth uses threads."
+        },
+        {
+          "q": "Which is a natural fibre?",
+          "options": [
+            "cotton",
+            "nylon",
+            "polyester",
+            "plastic"
+          ],
+          "answer": 0,
+          "hint": "From plants.",
+          "explain": "Cotton comes from plants."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Aso-oke is made by…",
+          "options": [
+            "dyeing with indigo only",
+            "weaving strips on a loom",
+            "casting bronze",
+            "printing with wax"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Aso-oke is woven in narrow strips."
+        },
+        {
+          "q": "In tie-dye, the tied areas…",
+          "options": [
+            "soak up the most dye",
+            "turn black",
+            "dissolve",
+            "resist the dye and stay lighter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ties block dye."
+        },
+        {
+          "q": "Which comes last in the design process?",
+          "options": [
+            "sketching ideas",
+            "planning materials",
+            "choosing colours",
+            "evaluating the finished work"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Plan, make, then evaluate."
+        },
+        {
+          "q": "The blue colour of adire comes from…",
+          "options": [
+            "sea water",
+            "copper",
+            "indigo plants",
+            "blueberries only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Indigo dye comes from plants."
+        },
+        {
+          "q": "Why should you protect the table before dyeing?",
+          "options": [
+            "Dye makes tables stronger",
+            "Dye stains surfaces",
+            "It is decoration",
+            "Dye cleans wood"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dye leaves stains."
+        },
+        {
+          "q": "Wax used to resist dye is part of…",
+          "options": [
+            "weaving",
+            "batik",
+            "knitting",
+            "embroidery"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Batik uses wax resist."
+        },
+        {
+          "q": "After making a design, checking what went well is…",
+          "options": [
+            "dyeing",
+            "sketching",
+            "cutting",
+            "evaluating"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Evaluating reviews your work."
+        },
+        {
+          "q": "Cotton is a ___ fibre.",
+          "options": [
+            "synthetic",
+            "natural",
+            "metal",
+            "glass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cotton comes from a plant."
         }
       ]
     },
@@ -2011,6 +6152,224 @@
           "answer": 3,
           "hint": "Overlapping.",
           "explain": "Depth."
+        },
+        {
+          "q": "The line where land meets sky is the…",
+          "options": [
+            "vanishing point",
+            "outline",
+            "horizon line",
+            "border"
+          ],
+          "answer": 2,
+          "hint": "Eye level.",
+          "explain": "The horizon line is eye level."
+        },
+        {
+          "q": "Railway lines seem to meet at the…",
+          "options": [
+            "horizon edge",
+            "foreground",
+            "highlight",
+            "vanishing point"
+          ],
+          "answer": 3,
+          "hint": "Perspective.",
+          "explain": "They meet at the vanishing point."
+        },
+        {
+          "q": "Objects close to you are drawn…",
+          "options": [
+            "smaller and higher",
+            "the same size",
+            "larger and lower on the page",
+            "invisible"
+          ],
+          "answer": 2,
+          "hint": "Foreground.",
+          "explain": "Near objects look bigger."
+        },
+        {
+          "q": "The part of a ball facing away from the light is…",
+          "options": [
+            "the highlight",
+            "in shadow",
+            "the brightest",
+            "white"
+          ],
+          "answer": 1,
+          "hint": "Light source.",
+          "explain": "The far side is darker."
+        },
+        {
+          "q": "Overlapping shapes show…",
+          "options": [
+            "colour",
+            "which object is in front",
+            "texture",
+            "smell"
+          ],
+          "answer": 1,
+          "hint": "Depth.",
+          "explain": "Overlapping shows depth."
+        },
+        {
+          "q": "Smoothly changing from dark to light is…",
+          "options": [
+            "outlining",
+            "hatching only",
+            "blending",
+            "erasing"
+          ],
+          "answer": 2,
+          "hint": "Gradual.",
+          "explain": "Blending shades smoothly."
+        },
+        {
+          "q": "A shadow is cast on the side…",
+          "options": [
+            "towards the light",
+            "away from the light",
+            "on top always",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "Light blocked.",
+          "explain": "Shadows fall away from light."
+        },
+        {
+          "q": "Drawing with one vanishing point is…",
+          "options": [
+            "two-colour drawing",
+            "collage",
+            "one-point perspective",
+            "printing"
+          ],
+          "answer": 2,
+          "hint": "Technique.",
+          "explain": "One-point perspective uses one point."
+        },
+        {
+          "q": "Far-away hills look…",
+          "options": [
+            "darker and sharper",
+            "paler and less detailed",
+            "bigger",
+            "closer"
+          ],
+          "answer": 1,
+          "hint": "Atmosphere.",
+          "explain": "Distance makes things paler."
+        },
+        {
+          "q": "Tone means…",
+          "options": [
+            "how light or dark an area is",
+            "the colour name",
+            "the shape",
+            "the line length"
+          ],
+          "answer": 0,
+          "hint": "Value.",
+          "explain": "Tone is lightness or darkness."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The point where parallel lines seem to meet is the…",
+          "options": [
+            "highlight",
+            "horizon",
+            "outline",
+            "vanishing point"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Lines meet at the vanishing point."
+        },
+        {
+          "q": "In a road drawing, the road gets ___ as it goes into the distance.",
+          "options": [
+            "wider",
+            "darker",
+            "curlier",
+            "narrower"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Parallel edges seem to come together."
+        },
+        {
+          "q": "Where is the highlight on a ball lit from the left?",
+          "options": [
+            "on the right side",
+            "underneath",
+            "in the shadow",
+            "on the left side"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The highlight faces the light."
+        },
+        {
+          "q": "A range of shades from light to dark is a…",
+          "options": [
+            "tonal scale",
+            "colour wheel",
+            "border",
+            "pattern"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A tonal scale goes from light to dark."
+        },
+        {
+          "q": "To show a tree is behind a house, you draw the house…",
+          "options": [
+            "smaller than the tree",
+            "upside down",
+            "overlapping the tree",
+            "in a different colour only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The nearer object overlaps the farther one."
+        },
+        {
+          "q": "The line at eye level where sky meets land is the…",
+          "options": [
+            "horizon line",
+            "vanishing point",
+            "border",
+            "outline"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The horizon line marks eye level."
+        },
+        {
+          "q": "Near objects are drawn…",
+          "options": [
+            "smaller and paler",
+            "the same as far ones",
+            "upside down",
+            "bigger and with more detail"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Near things look bigger and clearer."
+        },
+        {
+          "q": "Shadows fall on the side…",
+          "options": [
+            "away from the light source",
+            "facing the light",
+            "above the object",
+            "inside the light"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Light is blocked, so shadows fall away from it."
         }
       ]
     },
@@ -2110,6 +6469,224 @@
           "answer": 1,
           "hint": "Assembled.",
           "explain": "Assemblage."
+        },
+        {
+          "q": "Adding clay to build a form is…",
+          "options": [
+            "carving",
+            "painting",
+            "modelling",
+            "printing"
+          ],
+          "answer": 2,
+          "hint": "Additive.",
+          "explain": "Modelling adds material."
+        },
+        {
+          "q": "A carving tool for wood is a…",
+          "options": [
+            "brush",
+            "sponge",
+            "needle",
+            "chisel"
+          ],
+          "answer": 3,
+          "hint": "Cuts wood.",
+          "explain": "Chisels carve wood."
+        },
+        {
+          "q": "Pouring melted metal into a mould is…",
+          "options": [
+            "weaving",
+            "carving",
+            "casting",
+            "drawing"
+          ],
+          "answer": 2,
+          "hint": "Bronze making.",
+          "explain": "Casting uses moulds."
+        },
+        {
+          "q": "A sculpture you can walk round is…",
+          "options": [
+            "flat",
+            "a painting",
+            "a print",
+            "free-standing (in the round)"
+          ],
+          "answer": 3,
+          "hint": "3D.",
+          "explain": "It can be seen from all sides."
+        },
+        {
+          "q": "A sculpture raised from a flat background is a…",
+          "options": [
+            "collage",
+            "portrait",
+            "relief",
+            "mobile"
+          ],
+          "answer": 2,
+          "hint": "Partly raised.",
+          "explain": "Reliefs stand out from a surface."
+        },
+        {
+          "q": "Ife bronze heads are known for…",
+          "options": [
+            "cartoon style",
+            "being made of plastic",
+            "moving parts",
+            "lifelike faces"
+          ],
+          "answer": 3,
+          "hint": "Naturalism.",
+          "explain": "They show realistic faces."
+        },
+        {
+          "q": "Soap is good for beginners to carve because it is…",
+          "options": [
+            "soft and safe",
+            "very hard",
+            "sharp",
+            "poisonous"
+          ],
+          "answer": 0,
+          "hint": "Easy to cut.",
+          "explain": "Soap carves easily."
+        },
+        {
+          "q": "When carving, always cut…",
+          "options": [
+            "away from your body",
+            "towards your hand",
+            "with your eyes closed",
+            "quickly without care"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Cut away from yourself."
+        },
+        {
+          "q": "A hanging sculpture that moves in air is a…",
+          "options": [
+            "relief",
+            "statue",
+            "mobile",
+            "bust"
+          ],
+          "answer": 2,
+          "hint": "Balanced parts.",
+          "explain": "Mobiles move with air."
+        },
+        {
+          "q": "A sculpture of the head and shoulders is a…",
+          "options": [
+            "relief",
+            "mobile",
+            "bust",
+            "collage"
+          ],
+          "answer": 2,
+          "hint": "Upper body.",
+          "explain": "A bust shows head and shoulders."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is an example of carving?",
+          "options": [
+            "adding clay coils",
+            "pouring bronze",
+            "cutting a shape out of wood",
+            "gluing bottle tops"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Carving removes material."
+        },
+        {
+          "q": "Nok terracotta heads often have…",
+          "options": [
+            "large eyes with pierced pupils",
+            "moving parts",
+            "glass eyes",
+            "painted stripes of oil paint"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nok heads are known for their pierced eyes."
+        },
+        {
+          "q": "Benin bronze-casters worked for the…",
+          "options": [
+            "Sultan of Sokoto",
+            "Emir of Kano",
+            "Oba of Benin",
+            "Alaafin of Oyo"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They served the Oba."
+        },
+        {
+          "q": "Why is a bar of soap good for a first carving?",
+          "options": [
+            "It is very hard",
+            "It is sharp",
+            "It is heavy",
+            "It is soft and easy to cut"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Soap is soft."
+        },
+        {
+          "q": "A sculpture made by joining found objects is an…",
+          "options": [
+            "relief",
+            "portrait",
+            "assemblage",
+            "print"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Assemblage joins found objects."
+        },
+        {
+          "q": "Building a shape by adding clay is…",
+          "options": [
+            "carving",
+            "casting",
+            "printing",
+            "modelling"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Modelling adds material."
+        },
+        {
+          "q": "Which tool is used to smooth a wood carving?",
+          "options": [
+            "sandpaper",
+            "a sponge",
+            "a crayon",
+            "glue"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sandpaper smooths wood."
+        },
+        {
+          "q": "Making a bronze sculpture by pouring metal into a mould is…",
+          "options": [
+            "carving",
+            "modelling",
+            "weaving",
+            "casting"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Casting uses a mould."
         }
       ]
     },
@@ -2209,6 +6786,224 @@
           "answer": 2,
           "hint": "Speed.",
           "explain": "Tempo."
+        },
+        {
+          "q": "A crotchet lasts…",
+          "options": [
+            "2 beats",
+            "4 beats",
+            "half a beat",
+            "1 beat"
+          ],
+          "answer": 3,
+          "hint": "Basic note.",
+          "explain": "A crotchet is one beat."
+        },
+        {
+          "q": "A semibreve lasts…",
+          "options": [
+            "1 beat",
+            "2 beats",
+            "4 beats",
+            "3 beats"
+          ],
+          "answer": 2,
+          "hint": "Whole note.",
+          "explain": "A semibreve is four beats."
+        },
+        {
+          "q": "Two quavers together last…",
+          "options": [
+            "2 beats",
+            "4 beats",
+            "1 beat",
+            "3 beats"
+          ],
+          "answer": 2,
+          "hint": "Each is half a beat.",
+          "explain": "½ + ½ = 1 beat."
+        },
+        {
+          "q": "In do-re-mi, which note is highest?",
+          "options": [
+            "mi",
+            "do",
+            "re",
+            "they are the same"
+          ],
+          "answer": 0,
+          "hint": "Rising order.",
+          "explain": "do, re, mi rise in pitch."
+        },
+        {
+          "q": "A tune is also called a…",
+          "options": [
+            "rhythm",
+            "tempo",
+            "melody",
+            "rest"
+          ],
+          "answer": 2,
+          "hint": "Line of notes.",
+          "explain": "A melody is a tune."
+        },
+        {
+          "q": "Repeating a musical idea helps listeners…",
+          "options": [
+            "forget it",
+            "stop listening",
+            "remember the tune",
+            "sing a different song"
+          ],
+          "answer": 2,
+          "hint": "Repetition.",
+          "explain": "Repeats make tunes memorable."
+        },
+        {
+          "q": "How many beats are in a bar of 4/4 time?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "answer": 2,
+          "hint": "Top number.",
+          "explain": "4/4 has four beats per bar."
+        },
+        {
+          "q": "The symbol at the start of the stave for high notes is the…",
+          "options": [
+            "bass clef",
+            "rest",
+            "treble clef",
+            "bar line"
+          ],
+          "answer": 2,
+          "hint": "G clef.",
+          "explain": "The treble clef is for higher notes."
+        },
+        {
+          "q": "Lines that divide music into bars are…",
+          "options": [
+            "bar lines",
+            "clefs",
+            "rests",
+            "notes"
+          ],
+          "answer": 0,
+          "hint": "Divisions.",
+          "explain": "Bar lines separate bars."
+        },
+        {
+          "q": "A note that lasts 2 beats is a…",
+          "options": [
+            "crotchet",
+            "quaver",
+            "semibreve",
+            "minim"
+          ],
+          "answer": 3,
+          "hint": "Half note.",
+          "explain": "A minim lasts two beats."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A minim and a crotchet together last…",
+          "options": [
+            "2 beats",
+            "4 beats",
+            "3 beats",
+            "1 beat"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "2 + 1 = 3 beats."
+        },
+        {
+          "q": "A whistle makes a ___ pitched sound.",
+          "options": [
+            "low",
+            "silent",
+            "heavy",
+            "high"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Whistles are high pitched."
+        },
+        {
+          "q": "The spaces between the lines of the stave hold…",
+          "options": [
+            "words only",
+            "pictures",
+            "notes",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Notes sit on lines and in spaces."
+        },
+        {
+          "q": "A crotchet rest means…",
+          "options": [
+            "four beats of sound",
+            "play loudly",
+            "speed up",
+            "one beat of silence"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A rest is silence."
+        },
+        {
+          "q": "The Italian word “allegro” tells you to play…",
+          "options": [
+            "very slowly",
+            "softly",
+            "silently",
+            "fast and lively"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Allegro means fast."
+        },
+        {
+          "q": "Two crotchets last…",
+          "options": [
+            "1 beat",
+            "4 beats",
+            "3 beats",
+            "2 beats"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Each crotchet is 1 beat."
+        },
+        {
+          "q": "How many crotchets equal one semibreve?",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "8"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A semibreve is 4 beats."
+        },
+        {
+          "q": "A tune made of single notes in order is a…",
+          "options": [
+            "rest",
+            "stave",
+            "melody",
+            "clef"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A melody is a tune."
         }
       ]
     },
@@ -2308,6 +7103,224 @@
           "answer": 0,
           "hint": "Background.",
           "explain": "Set."
+        },
+        {
+          "q": "The person who guides the actors is the…",
+          "options": [
+            "playwright",
+            "audience",
+            "usher",
+            "director"
+          ],
+          "answer": 3,
+          "hint": "In charge of the show.",
+          "explain": "The director guides actors."
+        },
+        {
+          "q": "The written words of a play are the…",
+          "options": [
+            "script",
+            "set",
+            "props",
+            "costume"
+          ],
+          "answer": 0,
+          "hint": "Lines.",
+          "explain": "The script has the words."
+        },
+        {
+          "q": "Clothes actors wear to look like characters are…",
+          "options": [
+            "props",
+            "sets",
+            "costumes",
+            "scripts"
+          ],
+          "answer": 2,
+          "hint": "Clothing.",
+          "explain": "Costumes dress the characters."
+        },
+        {
+          "q": "Planning where actors move on stage is…",
+          "options": [
+            "blocking",
+            "casting",
+            "lighting",
+            "writing"
+          ],
+          "answer": 0,
+          "hint": "Movement plan.",
+          "explain": "Blocking plans movement."
+        },
+        {
+          "q": "Choosing actors for roles is…",
+          "options": [
+            "casting",
+            "blocking",
+            "rehearsing",
+            "directing"
+          ],
+          "answer": 0,
+          "hint": "Roles.",
+          "explain": "Casting picks actors."
+        },
+        {
+          "q": "Practice sessions before a show are…",
+          "options": [
+            "rehearsals",
+            "performances",
+            "auditions only",
+            "intervals"
+          ],
+          "answer": 0,
+          "hint": "Practice.",
+          "explain": "Rehearsals are practices."
+        },
+        {
+          "q": "People who move scenery and props behind the scenes are the…",
+          "options": [
+            "stage crew",
+            "audience",
+            "actors",
+            "critics"
+          ],
+          "answer": 0,
+          "hint": "Backstage.",
+          "explain": "The crew works backstage."
+        },
+        {
+          "q": "An actor who forgets lines may be helped by the…",
+          "options": [
+            "audience",
+            "usher",
+            "critic",
+            "prompter"
+          ],
+          "answer": 3,
+          "hint": "Whispers lines.",
+          "explain": "The prompter gives lines."
+        },
+        {
+          "q": "Stage lights help to…",
+          "options": [
+            "show time of day and mood",
+            "cook food",
+            "sell tickets",
+            "write scripts"
+          ],
+          "answer": 0,
+          "hint": "Lighting effects.",
+          "explain": "Lights set mood."
+        },
+        {
+          "q": "Speaking clearly so the audience understands is…",
+          "options": [
+            "mumbling",
+            "whispering",
+            "good diction",
+            "mime"
+          ],
+          "answer": 2,
+          "hint": "Clear speech.",
+          "explain": "Diction is clear speech."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wole Soyinka is famous for writing…",
+          "options": [
+            "songs only",
+            "maps",
+            "recipes",
+            "plays"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Soyinka is a famous playwright."
+        },
+        {
+          "q": "Objects actors use on stage, like a cup or a stick, are…",
+          "options": [
+            "props",
+            "costumes",
+            "scripts",
+            "lights"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Props are hand-held objects."
+        },
+        {
+          "q": "The first time actors read the script together is the…",
+          "options": [
+            "read-through",
+            "dress rehearsal",
+            "curtain call",
+            "interval"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A read-through starts rehearsals."
+        },
+        {
+          "q": "Speaking loudly enough for the audience to hear is…",
+          "options": [
+            "mumbling",
+            "projection",
+            "miming",
+            "blocking"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Projection carries your voice."
+        },
+        {
+          "q": "Painted backdrops and furniture on stage are part of the…",
+          "options": [
+            "script",
+            "cast",
+            "set",
+            "audience"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They make up the set."
+        },
+        {
+          "q": "The person who guides actors and the whole show is the…",
+          "options": [
+            "playwright",
+            "prompter",
+            "director",
+            "audience"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The director leads the production."
+        },
+        {
+          "q": "Planning actors’ moves on stage is…",
+          "options": [
+            "casting",
+            "lighting",
+            "writing",
+            "blocking"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Blocking plans movement."
+        },
+        {
+          "q": "Choosing which actor plays each role is…",
+          "options": [
+            "casting",
+            "blocking",
+            "rehearsing",
+            "prompting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Casting assigns roles."
         }
       ]
     },
@@ -2407,6 +7420,224 @@
           "answer": 3,
           "hint": "Honesty.",
           "explain": "Credit them."
+        },
+        {
+          "q": "Holding the camera steady helps avoid…",
+          "options": [
+            "bright colours",
+            "blurry photos",
+            "sharp photos",
+            "big files"
+          ],
+          "answer": 1,
+          "hint": "Movement.",
+          "explain": "Shake causes blur."
+        },
+        {
+          "q": "The light behind a subject can make it look…",
+          "options": [
+            "brighter",
+            "bigger",
+            "dark (silhouette)",
+            "smaller"
+          ],
+          "answer": 2,
+          "hint": "Backlight.",
+          "explain": "Backlight darkens the subject."
+        },
+        {
+          "q": "Moving closer to your subject helps to…",
+          "options": [
+            "lose detail",
+            "make it blurry",
+            "hide it",
+            "show more detail"
+          ],
+          "answer": 3,
+          "hint": "Framing.",
+          "explain": "Closer shots show detail."
+        },
+        {
+          "q": "In a drawing app, the tool that removes marks is the…",
+          "options": [
+            "brush",
+            "eraser",
+            "bucket fill",
+            "text"
+          ],
+          "answer": 1,
+          "hint": "Removing.",
+          "explain": "The eraser deletes marks."
+        },
+        {
+          "q": "Saving your digital art often helps you…",
+          "options": [
+            "lose work",
+            "delete files",
+            "print automatically",
+            "avoid losing work"
+          ],
+          "answer": 3,
+          "hint": "Backup.",
+          "explain": "Save often."
+        },
+        {
+          "q": "A photo of a wide view of land is a…",
+          "options": [
+            "landscape photo",
+            "portrait photo",
+            "selfie only",
+            "close-up"
+          ],
+          "answer": 0,
+          "hint": "Wide scene.",
+          "explain": "Landscapes show wide views."
+        },
+        {
+          "q": "Asking before posting a photo of a friend shows…",
+          "options": [
+            "respect for their privacy",
+            "rudeness",
+            "nothing",
+            "a mistake"
+          ],
+          "answer": 0,
+          "hint": "Consent.",
+          "explain": "Ask permission first."
+        },
+        {
+          "q": "In digital art, a layer lets you…",
+          "options": [
+            "work on parts separately",
+            "delete everything",
+            "print faster",
+            "change the battery"
+          ],
+          "answer": 0,
+          "hint": "Organise.",
+          "explain": "Layers separate parts."
+        },
+        {
+          "q": "Using a picture from the internet, you should…",
+          "options": [
+            "check you are allowed and credit the creator",
+            "claim it is yours",
+            "sell it",
+            "remove the creator’s name"
+          ],
+          "answer": 0,
+          "hint": "Copyright.",
+          "explain": "Credit and permission matter."
+        },
+        {
+          "q": "Good natural light for photos is often in the…",
+          "options": [
+            "early morning or late afternoon",
+            "middle of the night",
+            "dark rooms",
+            "under a table"
+          ],
+          "answer": 0,
+          "hint": "Soft light.",
+          "explain": "Soft light is flattering."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The rule of thirds divides a photo into…",
+          "options": [
+            "9 equal parts with a 3×3 grid",
+            "2 halves",
+            "4 quarters only",
+            "100 squares"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Two lines each way make a 3×3 grid."
+        },
+        {
+          "q": "Which photo should you NOT post online?",
+          "options": [
+            "a picture of a flower",
+            "a sunset",
+            "a photo of a friend who said no",
+            "your own drawing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Respect people who don’t agree."
+        },
+        {
+          "q": "Which helps take a sharp photo?",
+          "options": [
+            "shaking the camera",
+            "covering the lens",
+            "walking fast",
+            "holding the camera still"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A steady camera gives sharp photos."
+        },
+        {
+          "q": "In digital art, the tool that fills an area with colour is the…",
+          "options": [
+            "bucket (fill) tool",
+            "eraser",
+            "zoom",
+            "crop"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The fill tool colours an area."
+        },
+        {
+          "q": "When using someone else’s picture in your work, you should…",
+          "options": [
+            "pretend you made it",
+            "remove their name",
+            "sell it",
+            "credit the creator"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Give credit to the creator."
+        },
+        {
+          "q": "A photo of a person’s face is a…",
+          "options": [
+            "landscape",
+            "portrait",
+            "panorama",
+            "still life"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Portraits show people."
+        },
+        {
+          "q": "Saving your digital work often helps you…",
+          "options": [
+            "avoid losing it",
+            "lose it",
+            "slow down",
+            "delete it"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Frequent saving protects work."
+        },
+        {
+          "q": "Taking a photo with the sun behind the subject can make…",
+          "options": [
+            "a brighter face",
+            "a silhouette",
+            "a blurry sky",
+            "no picture"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Backlight makes the subject dark."
         }
       ]
     }

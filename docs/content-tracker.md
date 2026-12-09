@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **5300** StudyMate practice · **576** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **5540** StudyMate practice · **768** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -35,7 +35,7 @@ Practice and quiz questions written: **5300** StudyMate practice · **576** Stud
 | Subject | Status | Topics | ✅ | 📝 | Practice Qs | Quiz Qs | Progress |
 |---|---|---|---|---|---|---|---|
 | **Basic Science and Technology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Cultural and Creative Arts** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -79,32 +79,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Drawing: lines and shapes | 20 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Colour and painting | 20 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Modelling with clay | 15 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Songs and rhymes | 15 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Paper folding and cutting | 15 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Collage with found materials | 15 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Movement and simple dances | 15 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Storytelling and role play | 15 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Crafts from local materials | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Music: rhythm and instruments | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Pattern and print making | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Drawing from observation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Weaving and basketry | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Nigerian folk songs | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Puppetry | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Bead making and jewellery | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Dance and drama | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Nigerian art and artists | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Design and textiles | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Perspective and shading | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Sculpture and carving | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Composing simple music | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Stage production | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Photography and digital art | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Drawing: lines and shapes | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Colour and painting | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Modelling with clay | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Songs and rhymes | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Paper folding and cutting | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Collage with found materials | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Movement and simple dances | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Storytelling and role play | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Crafts from local materials | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Music: rhythm and instruments | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Pattern and print making | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Drawing from observation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Weaving and basketry | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Nigerian folk songs | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Puppetry | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Bead making and jewellery | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Dance and drama | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Nigerian art and artists | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Design and textiles | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Perspective and shading | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Sculpture and carving | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Composing simple music | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Stage production | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Photography and digital art | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
