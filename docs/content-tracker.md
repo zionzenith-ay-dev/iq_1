@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **12300** StudyMate practice · **6176** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **12540** StudyMate practice · **6368** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -1075,7 +1075,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 |---|---|---|---|---|---|---|---|
 | **Biology** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Chemistry** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Computer Science** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Economics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **English Literature** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 | **Further Mathematics** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
@@ -1152,32 +1152,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Programming | 40 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Data structures and algorithms | 40 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Computer systems | 40 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Networks | 40 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Databases | 40 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Theory of computation | 40 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Project | 40 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Processor architecture and assembly language | 40 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Floating point and binary arithmetic | 40 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Boolean algebra and Karnaugh maps | 40 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Operating systems and memory management | 40 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Compilers, interpreters and the stages of compilation | 40 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Programming paradigms | 40 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Recursion | 40 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Abstract data types: linked lists, stacks and queues | 40 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Trees and graphs | 40 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Hash tables and dictionaries | 40 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Algorithm complexity and Big O | 40 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Graph algorithms: shortest paths | 40 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Finite state machines and regular expressions | 40 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Turing machines and computability | 40 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Encryption and network security | 40 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Web technologies and search engines | 40 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Legal, moral and ethical issues in computing | 40 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Programming | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Data structures and algorithms | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Computer systems | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Networks | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Databases | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Theory of computation | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Project | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Processor architecture and assembly language | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Floating point and binary arithmetic | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Boolean algebra and Karnaugh maps | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Operating systems and memory management | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Compilers, interpreters and the stages of compilation | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Programming paradigms | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Recursion | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Abstract data types: linked lists, stacks and queues | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Trees and graphs | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Hash tables and dictionaries | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Algorithm complexity and Big O | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Graph algorithms: shortest paths | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Finite state machines and regular expressions | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Turing machines and computability | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Encryption and network security | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Web technologies and search engines | 40 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Legal, moral and ethical issues in computing | 40 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 

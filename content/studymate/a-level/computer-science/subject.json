@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -115,6 +114,224 @@
           "answer": 3,
           "hint": "Subclass.",
           "explain": "Inheritance."
+        },
+        {
+          "q": "A FOR loop is an example of…",
+          "options": [
+            "definite iteration",
+            "indefinite iteration",
+            "selection",
+            "recursion"
+          ],
+          "answer": 0,
+          "hint": "Constructs.",
+          "explain": "Known number of repeats."
+        },
+        {
+          "q": "An IF statement is an example of…",
+          "options": [
+            "selection",
+            "iteration",
+            "sequence only",
+            "recursion"
+          ],
+          "answer": 0,
+          "hint": "Constructs.",
+          "explain": "Branching."
+        },
+        {
+          "q": "A global variable can be accessed…",
+          "options": [
+            "only in one subroutine",
+            "anywhere in the program",
+            "only in loops",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "Scope.",
+          "explain": "Whole program."
+        },
+        {
+          "q": "A parameter passed by reference…",
+          "options": [
+            "copies the value only",
+            "cannot be changed",
+            "deletes the variable",
+            "allows the subroutine to change the original"
+          ],
+          "answer": 3,
+          "hint": "Parameters.",
+          "explain": "Address passed."
+        },
+        {
+          "q": "A parameter passed by value…",
+          "options": [
+            "gives the subroutine a copy",
+            "changes the original",
+            "passes a pointer",
+            "is global"
+          ],
+          "answer": 0,
+          "hint": "Parameters.",
+          "explain": "Copy."
+        },
+        {
+          "q": "Polymorphism allows…",
+          "options": [
+            "only one class",
+            "no methods",
+            "variables to be global",
+            "methods to behave differently for different classes"
+          ],
+          "answer": 3,
+          "hint": "OOP.",
+          "explain": "Many forms."
+        },
+        {
+          "q": "An object is an…",
+          "options": [
+            "algorithm",
+            "instance of a class",
+            "data type only",
+            "loop"
+          ],
+          "answer": 1,
+          "hint": "OOP.",
+          "explain": "Instance."
+        },
+        {
+          "q": "A constructor is…",
+          "options": [
+            "a loop",
+            "a method that initialises a new object",
+            "a variable type",
+            "an error"
+          ],
+          "answer": 1,
+          "hint": "OOP.",
+          "explain": "Initialises."
+        },
+        {
+          "q": "Exception handling is used to…",
+          "options": [
+            "deal with run-time errors gracefully",
+            "speed up code",
+            "remove variables",
+            "compile code"
+          ],
+          "answer": 0,
+          "hint": "Robustness.",
+          "explain": "Try/catch."
+        },
+        {
+          "q": "A function differs from a procedure because it…",
+          "options": [
+            "never takes parameters",
+            "cannot be called",
+            "always loops",
+            "returns a value"
+          ],
+          "answer": 3,
+          "hint": "Subroutines.",
+          "explain": "Return value."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "MOD gives the…",
+          "options": [
+            "quotient",
+            "product",
+            "square",
+            "remainder of a division"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "17 MOD 5 = 2."
+        },
+        {
+          "q": "DIV gives the…",
+          "options": [
+            "integer quotient",
+            "remainder",
+            "decimal result",
+            "power"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "17 DIV 5 = 3."
+        },
+        {
+          "q": "Overriding a method means…",
+          "options": [
+            "deleting it",
+            "redefining an inherited method in a subclass",
+            "calling it twice",
+            "making it private"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Polymorphism."
+        },
+        {
+          "q": "A private attribute can be accessed…",
+          "options": [
+            "only within its own class",
+            "anywhere",
+            "by any subclass directly",
+            "by the user"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Access modifiers."
+        },
+        {
+          "q": "Casting a string \"42\" to an integer gives…",
+          "options": [
+            "\"42\"",
+            "42",
+            "4.2",
+            "an error always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Type conversion."
+        },
+        {
+          "q": "Aggregation means…",
+          "options": [
+            "objects are destroyed together",
+            "an object contains others that can exist independently",
+            "no relationship",
+            "inheritance only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Has-a, weak."
+        },
+        {
+          "q": "A Boolean data type stores…",
+          "options": [
+            "whole numbers",
+            "text",
+            "decimals",
+            "TRUE or FALSE"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Two values."
+        },
+        {
+          "q": "Composition means contained objects…",
+          "options": [
+            "exist independently",
+            "are destroyed with their container",
+            "are global",
+            "are inherited"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Has-a, strong."
         }
       ]
     },
@@ -215,6 +432,224 @@
           "answer": 2,
           "hint": "Hash tables.",
           "explain": "Collision."
+        },
+        {
+          "q": "A queue works on…",
+          "options": [
+            "last in, first out",
+            "random access",
+            "first in, first out",
+            "priority only"
+          ],
+          "answer": 2,
+          "hint": "Structures.",
+          "explain": "FIFO."
+        },
+        {
+          "q": "Depth-first traversal uses a…",
+          "options": [
+            "stack",
+            "queue",
+            "hash table",
+            "array only"
+          ],
+          "answer": 0,
+          "hint": "Graphs.",
+          "explain": "LIFO."
+        },
+        {
+          "q": "Linear search worst case is…",
+          "options": [
+            "O(log n)",
+            "O(1)",
+            "O(n²)",
+            "O(n)"
+          ],
+          "answer": 3,
+          "hint": "Searching.",
+          "explain": "Check every item."
+        },
+        {
+          "q": "Merge sort time complexity is…",
+          "options": [
+            "O(n²)",
+            "O(n)",
+            "O(n log n)",
+            "O(1)"
+          ],
+          "answer": 2,
+          "hint": "Sorting.",
+          "explain": "Divide and conquer."
+        },
+        {
+          "q": "A binary tree node has at most…",
+          "options": [
+            "one child",
+            "three children",
+            "two children",
+            "no children"
+          ],
+          "answer": 2,
+          "hint": "Trees.",
+          "explain": "Binary."
+        },
+        {
+          "q": "An array is a…",
+          "options": [
+            "dynamic list of mixed types always",
+            "linked structure",
+            "tree",
+            "static structure of elements of the same type"
+          ],
+          "answer": 3,
+          "hint": "Structures.",
+          "explain": "Indexed."
+        },
+        {
+          "q": "Pushing onto a full stack causes…",
+          "options": [
+            "stack overflow",
+            "underflow",
+            "a queue",
+            "sorting"
+          ],
+          "answer": 0,
+          "hint": "Stacks.",
+          "explain": "Overflow."
+        },
+        {
+          "q": "Insertion sort works by…",
+          "options": [
+            "inserting each item into its correct place in a sorted part",
+            "swapping adjacent pairs repeatedly",
+            "splitting lists",
+            "hashing"
+          ],
+          "answer": 0,
+          "hint": "Sorting.",
+          "explain": "Builds sorted list."
+        },
+        {
+          "q": "A graph consists of…",
+          "options": [
+            "vertices and edges",
+            "rows and columns",
+            "keys and values only",
+            "stacks"
+          ],
+          "answer": 0,
+          "hint": "Graphs.",
+          "explain": "Nodes and arcs."
+        },
+        {
+          "q": "Binary search halves…",
+          "options": [
+            "the search space each step",
+            "the data size permanently",
+            "the number of keys",
+            "memory"
+          ],
+          "answer": 0,
+          "hint": "Searching.",
+          "explain": "Divide."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Popping from an empty stack causes…",
+          "options": [
+            "stack underflow",
+            "overflow",
+            "a crash always",
+            "sorting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Underflow."
+        },
+        {
+          "q": "Quick sort average complexity is…",
+          "options": [
+            "O(n log n)",
+            "O(n²)",
+            "O(n)",
+            "O(log n)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pivot-based."
+        },
+        {
+          "q": "A record groups…",
+          "options": [
+            "only integers",
+            "only one value",
+            "related fields of different types",
+            "functions"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Structured data."
+        },
+        {
+          "q": "A dynamic data structure can…",
+          "options": [
+            "change size at run time",
+            "never change size",
+            "store one item",
+            "only hold integers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Flexible."
+        },
+        {
+          "q": "A weighted graph has…",
+          "options": [
+            "no edges",
+            "values on its edges",
+            "only one vertex",
+            "arrows only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Costs."
+        },
+        {
+          "q": "A 2D array is accessed with…",
+          "options": [
+            "two indices",
+            "one index",
+            "a key",
+            "a pointer only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rows and columns."
+        },
+        {
+          "q": "Binary search on 1,024 items needs at most about…",
+          "options": [
+            "10 comparisons",
+            "1,024 comparisons",
+            "512 comparisons",
+            "100 comparisons"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "log₂ 1,024."
+        },
+        {
+          "q": "Peek returns…",
+          "options": [
+            "and removes the top",
+            "the bottom item",
+            "the size",
+            "the top item without removing it"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Stacks and queues."
         }
       ]
     },
@@ -315,6 +750,224 @@
           "answer": 0,
           "hint": "No full executable.",
           "explain": "Interpreter."
+        },
+        {
+          "q": "Binary 1010 in denary is…",
+          "options": [
+            "10",
+            "12",
+            "8",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "Number bases.",
+          "explain": "8 + 2."
+        },
+        {
+          "q": "Denary 255 in hexadecimal is…",
+          "options": [
+            "FF",
+            "EE",
+            "F0",
+            "1F"
+          ],
+          "answer": 0,
+          "hint": "Number bases.",
+          "explain": "15 × 16 + 15."
+        },
+        {
+          "q": "A sound file's size depends on sample rate, duration and…",
+          "options": [
+            "screen resolution",
+            "colour depth",
+            "CPU speed",
+            "bit depth"
+          ],
+          "answer": 3,
+          "hint": "Representation.",
+          "explain": "Sample resolution."
+        },
+        {
+          "q": "The ALU performs…",
+          "options": [
+            "memory storage",
+            "input only",
+            "fetching",
+            "arithmetic and logic operations"
+          ],
+          "answer": 3,
+          "hint": "Processor.",
+          "explain": "Calculations."
+        },
+        {
+          "q": "The MAR holds…",
+          "options": [
+            "the address of memory to read or write",
+            "the data being transferred",
+            "the next instruction's result",
+            "the ALU result"
+          ],
+          "answer": 0,
+          "hint": "Registers.",
+          "explain": "Address."
+        },
+        {
+          "q": "The MDR holds…",
+          "options": [
+            "an address",
+            "the program counter",
+            "data read from or written to memory",
+            "an interrupt"
+          ],
+          "answer": 2,
+          "hint": "Registers.",
+          "explain": "Data."
+        },
+        {
+          "q": "RAM is…",
+          "options": [
+            "non-volatile",
+            "read-only",
+            "permanent",
+            "volatile"
+          ],
+          "answer": 3,
+          "hint": "Memory.",
+          "explain": "Lost without power."
+        },
+        {
+          "q": "ROM is…",
+          "options": [
+            "volatile",
+            "cache",
+            "non-volatile",
+            "virtual"
+          ],
+          "answer": 2,
+          "hint": "Memory.",
+          "explain": "Keeps data."
+        },
+        {
+          "q": "Cache memory is…",
+          "options": [
+            "slow secondary storage",
+            "a hard disk",
+            "virtual memory",
+            "fast memory close to the CPU"
+          ],
+          "answer": 3,
+          "hint": "Memory.",
+          "explain": "Speed."
+        },
+        {
+          "q": "An XOR gate outputs 1 when…",
+          "options": [
+            "inputs differ",
+            "both inputs are 1",
+            "both inputs are 0",
+            "always"
+          ],
+          "answer": 0,
+          "hint": "Logic gates.",
+          "explain": "Exclusive OR."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A compiler translates…",
+          "options": [
+            "line by line while running",
+            "assembly to binary only",
+            "binary to source",
+            "the whole program before running"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Whole program."
+        },
+        {
+          "q": "An assembler translates…",
+          "options": [
+            "high-level into assembly",
+            "assembly language into machine code",
+            "binary into text",
+            "images into code"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "One-to-one."
+        },
+        {
+          "q": "Binary 1111 in denary is…",
+          "options": [
+            "16",
+            "14",
+            "15",
+            "8"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "8 + 4 + 2 + 1."
+        },
+        {
+          "q": "ASCII uses how many bits per character in its standard form?",
+          "options": [
+            "16",
+            "32",
+            "7",
+            "4"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "128 characters."
+        },
+        {
+          "q": "Unicode allows…",
+          "options": [
+            "characters from many languages",
+            "only English letters",
+            "only numbers",
+            "only images"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Larger set."
+        },
+        {
+          "q": "The CIR holds…",
+          "options": [
+            "the next address",
+            "the ALU result",
+            "the stack",
+            "the current instruction being decoded"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Current instruction register."
+        },
+        {
+          "q": "An AND gate outputs 1 when…",
+          "options": [
+            "either input is 1",
+            "both inputs are 1",
+            "inputs differ",
+            "both are 0"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Logic gates."
+        },
+        {
+          "q": "Increasing clock speed allows…",
+          "options": [
+            "more RAM",
+            "more fetch–execute cycles per second",
+            "larger files",
+            "fewer cores"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hz."
         }
       ]
     },
@@ -415,6 +1068,224 @@
           "answer": 0,
           "hint": "Security.",
           "explain": "Filters traffic."
+        },
+        {
+          "q": "A router…",
+          "options": [
+            "stores web pages",
+            "encrypts files",
+            "prints documents",
+            "forwards packets between networks"
+          ],
+          "answer": 3,
+          "hint": "Hardware.",
+          "explain": "Routing."
+        },
+        {
+          "q": "TCP/IP has how many layers?",
+          "options": [
+            "7",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "Models.",
+          "explain": "Application, transport, internet, link."
+        },
+        {
+          "q": "IP addresses identify…",
+          "options": [
+            "web page content",
+            "files on disk",
+            "devices on a network",
+            "users' names"
+          ],
+          "answer": 2,
+          "hint": "Addressing.",
+          "explain": "Logical address."
+        },
+        {
+          "q": "A MAC address is…",
+          "options": [
+            "a temporary IP",
+            "a unique hardware address",
+            "a website name",
+            "a port number"
+          ],
+          "answer": 1,
+          "hint": "Addressing.",
+          "explain": "Physical."
+        },
+        {
+          "q": "Packet switching sends data…",
+          "options": [
+            "in packets that may take different routes",
+            "as one continuous stream",
+            "only by cable",
+            "without addressing"
+          ],
+          "answer": 0,
+          "hint": "Transmission.",
+          "explain": "Packets."
+        },
+        {
+          "q": "HTTP normally uses port…",
+          "options": [
+            "443",
+            "21",
+            "25",
+            "80"
+          ],
+          "answer": 3,
+          "hint": "Ports.",
+          "explain": "Web."
+        },
+        {
+          "q": "Symmetric encryption uses…",
+          "options": [
+            "two different keys",
+            "no key",
+            "the same key to encrypt and decrypt",
+            "a hash only"
+          ],
+          "answer": 2,
+          "hint": "Security.",
+          "explain": "Shared key."
+        },
+        {
+          "q": "A LAN covers…",
+          "options": [
+            "the whole world",
+            "several countries",
+            "satellites only",
+            "a small geographical area"
+          ],
+          "answer": 3,
+          "hint": "Network types.",
+          "explain": "Local."
+        },
+        {
+          "q": "A WAN covers…",
+          "options": [
+            "one building",
+            "one room",
+            "one device",
+            "a large geographical area"
+          ],
+          "answer": 3,
+          "hint": "Network types.",
+          "explain": "Wide."
+        },
+        {
+          "q": "UDP is used when…",
+          "options": [
+            "speed matters more than reliability",
+            "ordered delivery is essential",
+            "emails are sent",
+            "files must be complete"
+          ],
+          "answer": 0,
+          "hint": "Protocols.",
+          "explain": "Streaming."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "SMTP is used to…",
+          "options": [
+            "send email",
+            "browse the web",
+            "transfer files securely",
+            "resolve names"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mail protocol."
+        },
+        {
+          "q": "FTP is used to…",
+          "options": [
+            "send email",
+            "transfer files",
+            "assign IPs",
+            "encrypt data"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "File transfer."
+        },
+        {
+          "q": "DHCP…",
+          "options": [
+            "resolves domain names",
+            "sends email",
+            "encrypts traffic",
+            "assigns IP addresses automatically"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Dynamic addressing."
+        },
+        {
+          "q": "A star topology connects devices to…",
+          "options": [
+            "each other in a ring",
+            "a central switch",
+            "one backbone cable",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Central node."
+        },
+        {
+          "q": "A DDoS attack…",
+          "options": [
+            "steals passwords only",
+            "encrypts files",
+            "guesses keys",
+            "floods a server with traffic"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Denial of service."
+        },
+        {
+          "q": "Malware includes…",
+          "options": [
+            "viruses, worms and trojans",
+            "firewalls",
+            "routers",
+            "compilers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Malicious software."
+        },
+        {
+          "q": "IPv6 addresses are…",
+          "options": [
+            "128 bits long",
+            "32 bits long",
+            "64 bits long",
+            "16 bits long"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Larger address space."
+        },
+        {
+          "q": "Phishing is…",
+          "options": [
+            "a hardware fault",
+            "a backup method",
+            "tricking users into revealing information",
+            "compression"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Social engineering."
         }
       ]
     },
@@ -515,6 +1386,224 @@
           "answer": 1,
           "hint": "3NF.",
           "explain": "3NF."
+        },
+        {
+          "q": "A primary key…",
+          "options": [
+            "links to another table always",
+            "can repeat",
+            "stores images",
+            "uniquely identifies each record"
+          ],
+          "answer": 3,
+          "hint": "Keys.",
+          "explain": "Unique."
+        },
+        {
+          "q": "First normal form requires…",
+          "options": [
+            "no keys",
+            "atomic values and no repeating groups",
+            "transitive dependencies",
+            "duplicated data"
+          ],
+          "answer": 1,
+          "hint": "Normalisation.",
+          "explain": "1NF."
+        },
+        {
+          "q": "Second normal form removes…",
+          "options": [
+            "partial dependencies",
+            "atomic values",
+            "primary keys",
+            "all relationships"
+          ],
+          "answer": 0,
+          "hint": "Normalisation.",
+          "explain": "2NF."
+        },
+        {
+          "q": "The SQL command to add a record is…",
+          "options": [
+            "ADD RECORD",
+            "UPDATE",
+            "INSERT INTO",
+            "CREATE"
+          ],
+          "answer": 2,
+          "hint": "SQL.",
+          "explain": "INSERT."
+        },
+        {
+          "q": "The SQL command to change existing data is…",
+          "options": [
+            "INSERT",
+            "UPDATE",
+            "ALTER ROW",
+            "MODIFY"
+          ],
+          "answer": 1,
+          "hint": "SQL.",
+          "explain": "UPDATE."
+        },
+        {
+          "q": "A composite key is…",
+          "options": [
+            "a single field",
+            "made of two or more fields",
+            "a foreign key only",
+            "a table name"
+          ],
+          "answer": 1,
+          "hint": "Keys.",
+          "explain": "Combined."
+        },
+        {
+          "q": "Referential integrity ensures…",
+          "options": [
+            "foreign keys match existing primary keys",
+            "all fields are text",
+            "no tables are linked",
+            "data is encrypted"
+          ],
+          "answer": 0,
+          "hint": "Integrity.",
+          "explain": "Valid links."
+        },
+        {
+          "q": "ORDER BY is used to…",
+          "options": [
+            "filter rows",
+            "join tables",
+            "delete rows",
+            "sort results"
+          ],
+          "answer": 3,
+          "hint": "SQL.",
+          "explain": "Sorting."
+        },
+        {
+          "q": "An entity is…",
+          "options": [
+            "a type of SQL query",
+            "a key",
+            "a program",
+            "a thing about which data is stored"
+          ],
+          "answer": 3,
+          "hint": "Modelling.",
+          "explain": "Table."
+        },
+        {
+          "q": "An inner JOIN returns…",
+          "options": [
+            "rows with matching values in both tables",
+            "all rows from both tables",
+            "no rows",
+            "only the first table"
+          ],
+          "answer": 0,
+          "hint": "SQL.",
+          "explain": "Matching."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The SQL command to remove records is…",
+          "options": [
+            "DELETE FROM",
+            "REMOVE",
+            "DROP ROW",
+            "ERASE"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "SQL."
+        },
+        {
+          "q": "Data redundancy means…",
+          "options": [
+            "unnecessary duplicated data",
+            "encrypted data",
+            "missing data",
+            "backed-up data"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Duplication."
+        },
+        {
+          "q": "Record locking prevents…",
+          "options": [
+            "backups",
+            "reading data",
+            "creating tables",
+            "simultaneous updates corrupting data"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Concurrency."
+        },
+        {
+          "q": "COUNT(*) returns…",
+          "options": [
+            "the sum of values",
+            "the average",
+            "the largest value",
+            "the number of rows"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Aggregate."
+        },
+        {
+          "q": "The I in ACID stands for…",
+          "options": [
+            "isolation",
+            "integrity",
+            "index",
+            "input"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Transactions don't interfere."
+        },
+        {
+          "q": "A one-to-many relationship means one record…",
+          "options": [
+            "relates to many in another table",
+            "relates to one only",
+            "relates to none",
+            "is duplicated"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cardinality."
+        },
+        {
+          "q": "DROP TABLE…",
+          "options": [
+            "deletes one row",
+            "renames a table",
+            "sorts a table",
+            "deletes a whole table"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "DDL."
+        },
+        {
+          "q": "The D in ACID stands for…",
+          "options": [
+            "data",
+            "deletion",
+            "dependency",
+            "durability"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Changes persist."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 1,
           "hint": "Approximate.",
           "explain": "Good enough."
+        },
+        {
+          "q": "A finite state machine has…",
+          "options": [
+            "only one state",
+            "infinite memory",
+            "no inputs",
+            "states and transitions"
+          ],
+          "answer": 3,
+          "hint": "FSM.",
+          "explain": "States."
+        },
+        {
+          "q": "Decomposition means…",
+          "options": [
+            "removing detail",
+            "breaking a problem into smaller parts",
+            "combining programs",
+            "testing code"
+          ],
+          "answer": 1,
+          "hint": "Thinking.",
+          "explain": "Break down."
+        },
+        {
+          "q": "Infix 3 + 4 in RPN is…",
+          "options": [
+            "+ 3 4",
+            "3 4 +",
+            "3 + 4",
+            "4 3 −"
+          ],
+          "answer": 1,
+          "hint": "RPN.",
+          "explain": "Postfix."
+        },
+        {
+          "q": "A Turing machine has…",
+          "options": [
+            "finite tape only",
+            "no states",
+            "only a stack",
+            "an infinite tape, a head and a state table"
+          ],
+          "answer": 3,
+          "hint": "Turing.",
+          "explain": "Tape."
+        },
+        {
+          "q": "Tractable problems…",
+          "options": [
+            "cannot be solved",
+            "need exponential time",
+            "have polynomial-time solutions",
+            "are undecidable"
+          ],
+          "answer": 2,
+          "hint": "Complexity.",
+          "explain": "Practical."
+        },
+        {
+          "q": "The regular expression a|b matches…",
+          "options": [
+            "a or b",
+            "ab only",
+            "neither",
+            "aa"
+          ],
+          "answer": 0,
+          "hint": "Regex.",
+          "explain": "Alternation."
+        },
+        {
+          "q": "Pattern recognition means…",
+          "options": [
+            "writing code",
+            "removing detail",
+            "testing",
+            "spotting similarities between problems"
+          ],
+          "answer": 3,
+          "hint": "Thinking.",
+          "explain": "Patterns."
+        },
+        {
+          "q": "Evaluate RPN 6 2 ÷ 1 +.",
+          "options": [
+            "3",
+            "2",
+            "7",
+            "4"
+          ],
+          "answer": 3,
+          "hint": "RPN.",
+          "explain": "6 ÷ 2 = 3, then + 1."
+        },
+        {
+          "q": "An algorithm must be…",
+          "options": [
+            "infinite",
+            "a finite sequence of steps",
+            "random",
+            "unsolvable"
+          ],
+          "answer": 1,
+          "hint": "Definition.",
+          "explain": "Finite."
+        },
+        {
+          "q": "A non-computable problem…",
+          "options": [
+            "is slow",
+            "needs a faster CPU",
+            "is tractable",
+            "cannot be solved by any algorithm"
+          ],
+          "answer": 3,
+          "hint": "Limits.",
+          "explain": "Undecidable."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Evaluate RPN 4 5 × 2 −.",
+          "options": [
+            "22",
+            "10",
+            "2",
+            "18"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "4 × 5 = 20, then − 2."
+        },
+        {
+          "q": "A finite state machine with output on states is a…",
+          "options": [
+            "Mealy machine",
+            "Turing machine",
+            "stack",
+            "Moore machine"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Output per state."
+        },
+        {
+          "q": "Infix (2 + 3) × 4 in RPN is…",
+          "options": [
+            "2 3 4 + ×",
+            "+ 2 3 × 4",
+            "2 + 3 4 ×",
+            "2 3 + 4 ×"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Postfix order."
+        },
+        {
+          "q": "Thinking ahead means…",
+          "options": [
+            "writing code first",
+            "ignoring requirements",
+            "identifying inputs and outputs in advance",
+            "testing at the end only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Planning."
+        },
+        {
+          "q": "The travelling salesman problem is…",
+          "options": [
+            "always fast",
+            "intractable for large inputs",
+            "undecidable",
+            "trivial"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Exponential growth."
+        },
+        {
+          "q": "A regular expression [0-9] matches…",
+          "options": [
+            "any letter",
+            "zero only",
+            "nine only",
+            "one digit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Character class."
+        },
+        {
+          "q": "Thinking procedurally means…",
+          "options": [
+            "removing detail",
+            "avoiding subroutines",
+            "guessing",
+            "identifying steps and their order"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sequence."
+        },
+        {
+          "q": "Big O describes…",
+          "options": [
+            "how time or space grows with input size",
+            "exact running time",
+            "memory price",
+            "code length"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Growth rate."
         }
       ]
     },
@@ -715,6 +2022,224 @@
           "answer": 3,
           "hint": "Honest review.",
           "explain": "Compare with objectives."
+        },
+        {
+          "q": "A project analysis should identify…",
+          "options": [
+            "the final code only",
+            "the stakeholders and their requirements",
+            "the font choice",
+            "marks expected"
+          ],
+          "answer": 1,
+          "hint": "Analysis.",
+          "explain": "Requirements."
+        },
+        {
+          "q": "Erroneous test data is…",
+          "options": [
+            "data inside the range",
+            "boundary data",
+            "data that should be rejected",
+            "normal data"
+          ],
+          "answer": 2,
+          "hint": "Testing.",
+          "explain": "Invalid."
+        },
+        {
+          "q": "Normal test data is…",
+          "options": [
+            "invalid input",
+            "typical valid input",
+            "boundary input",
+            "random noise"
+          ],
+          "answer": 1,
+          "hint": "Testing.",
+          "explain": "Typical."
+        },
+        {
+          "q": "Iterative development involves…",
+          "options": [
+            "building, testing and refining repeatedly",
+            "writing all code at once",
+            "no testing",
+            "no feedback"
+          ],
+          "answer": 0,
+          "hint": "Methods.",
+          "explain": "Cycles."
+        },
+        {
+          "q": "A Gantt chart is used for…",
+          "options": [
+            "testing code",
+            "planning tasks over time",
+            "drawing flowcharts",
+            "normalising data"
+          ],
+          "answer": 1,
+          "hint": "Planning.",
+          "explain": "Timeline."
+        },
+        {
+          "q": "Prototyping helps to…",
+          "options": [
+            "avoid testing",
+            "finish faster without design",
+            "get early user feedback",
+            "remove requirements"
+          ],
+          "answer": 2,
+          "hint": "Methods.",
+          "explain": "Feedback."
+        },
+        {
+          "q": "Success criteria should be…",
+          "options": [
+            "vague",
+            "unrelated",
+            "measurable",
+            "optional"
+          ],
+          "answer": 2,
+          "hint": "Analysis.",
+          "explain": "Testable."
+        },
+        {
+          "q": "Annotated code helps…",
+          "options": [
+            "it run faster",
+            "others understand how it works",
+            "hide errors",
+            "reduce marks"
+          ],
+          "answer": 1,
+          "hint": "Development.",
+          "explain": "Comments."
+        },
+        {
+          "q": "Post-development testing checks…",
+          "options": [
+            "only syntax",
+            "only spelling",
+            "the system against success criteria",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "Testing.",
+          "explain": "Evaluation."
+        },
+        {
+          "q": "Black-box testing checks…",
+          "options": [
+            "outputs for given inputs without seeing the code",
+            "the code line by line",
+            "only comments",
+            "memory"
+          ],
+          "answer": 0,
+          "hint": "Testing.",
+          "explain": "Functional."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "White-box testing examines…",
+          "options": [
+            "only the interface",
+            "only the user manual",
+            "only hardware",
+            "the internal code paths"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Structural."
+        },
+        {
+          "q": "A stakeholder is…",
+          "options": [
+            "someone with an interest in the system",
+            "only the programmer",
+            "the computer",
+            "a database"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Users and clients."
+        },
+        {
+          "q": "Usability features include…",
+          "options": [
+            "clear navigation and accessibility options",
+            "hidden menus",
+            "tiny fonts",
+            "no feedback"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "User-friendly."
+        },
+        {
+          "q": "Maintenance of a system includes…",
+          "options": [
+            "only writing documentation",
+            "fixing bugs and adding features after release",
+            "deleting code",
+            "ignoring users"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "After release."
+        },
+        {
+          "q": "Alpha testing is done…",
+          "options": [
+            "in-house by developers",
+            "by the public",
+            "after release only",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Early testing."
+        },
+        {
+          "q": "Beta testing is done…",
+          "options": [
+            "only by developers",
+            "after the project ends",
+            "by compilers",
+            "by real users before full release"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "User testing."
+        },
+        {
+          "q": "Validation checks that data is…",
+          "options": [
+            "correct always",
+            "encrypted",
+            "backed up",
+            "sensible and reasonable"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Range, type, presence."
+        },
+        {
+          "q": "Version control helps to…",
+          "options": [
+            "speed up the CPU",
+            "compress images",
+            "track and restore changes",
+            "write tests automatically"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Git."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 0,
           "hint": "Microcontrollers.",
           "explain": "Embedded systems."
+        },
+        {
+          "q": "CISC processors use…",
+          "options": [
+            "many complex instructions",
+            "few simple instructions",
+            "no instructions",
+            "only one register"
+          ],
+          "answer": 0,
+          "hint": "Architectures.",
+          "explain": "Complex."
+        },
+        {
+          "q": "Von Neumann architecture stores…",
+          "options": [
+            "data and instructions separately",
+            "no data",
+            "only instructions",
+            "data and instructions in the same memory"
+          ],
+          "answer": 3,
+          "hint": "Architectures.",
+          "explain": "Shared memory."
+        },
+        {
+          "q": "Direct addressing means the operand is…",
+          "options": [
+            "the actual value",
+            "a memory address",
+            "a register name only",
+            "an offset"
+          ],
+          "answer": 1,
+          "hint": "Addressing.",
+          "explain": "Address."
+        },
+        {
+          "q": "Indirect addressing means the operand…",
+          "options": [
+            "holds the address of the address",
+            "is the value",
+            "is a register",
+            "is ignored"
+          ],
+          "answer": 0,
+          "hint": "Addressing.",
+          "explain": "Pointer."
+        },
+        {
+          "q": "Indexed addressing adds the operand to the…",
+          "options": [
+            "accumulator only",
+            "program counter",
+            "stack",
+            "index register"
+          ],
+          "answer": 3,
+          "hint": "Addressing.",
+          "explain": "Arrays."
+        },
+        {
+          "q": "The accumulator stores…",
+          "options": [
+            "the next instruction address",
+            "intermediate results of calculations",
+            "the current instruction",
+            "cache data"
+          ],
+          "answer": 1,
+          "hint": "Registers.",
+          "explain": "ALU results."
+        },
+        {
+          "q": "LDA in assembly means…",
+          "options": [
+            "logical delete",
+            "loop",
+            "link data",
+            "load a value into the accumulator"
+          ],
+          "answer": 3,
+          "hint": "Assembly.",
+          "explain": "Load."
+        },
+        {
+          "q": "STA in assembly means…",
+          "options": [
+            "store the accumulator value in memory",
+            "start",
+            "stop",
+            "subtract"
+          ],
+          "answer": 0,
+          "hint": "Assembly.",
+          "explain": "Store."
+        },
+        {
+          "q": "A multi-core processor can…",
+          "options": [
+            "only run one process",
+            "run multiple instructions simultaneously",
+            "store more data",
+            "replace RAM"
+          ],
+          "answer": 1,
+          "hint": "Performance.",
+          "explain": "Parallel."
+        },
+        {
+          "q": "A GPU is designed for…",
+          "options": [
+            "single complex tasks",
+            "parallel processing of many simple tasks",
+            "storing files",
+            "networking only"
+          ],
+          "answer": 1,
+          "hint": "Processors.",
+          "explain": "Graphics."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "BRZ branches when…",
+          "options": [
+            "always",
+            "the value is positive",
+            "the value is negative",
+            "the accumulator is zero"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Conditional branch."
+        },
+        {
+          "q": "Pipelining can be disrupted by…",
+          "options": [
+            "more RAM",
+            "larger caches",
+            "faster clocks",
+            "branch instructions"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pipeline flush."
+        },
+        {
+          "q": "The fetch stage copies the PC value to the…",
+          "options": [
+            "MDR",
+            "CIR",
+            "MAR",
+            "ALU"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Address first."
+        },
+        {
+          "q": "Logical shift left by 1 is equivalent to…",
+          "options": [
+            "multiplying by 2",
+            "dividing by 2",
+            "adding 1",
+            "negating"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Binary shift."
+        },
+        {
+          "q": "Logical shift right by 1 is equivalent to…",
+          "options": [
+            "multiplying by 2",
+            "adding 2",
+            "integer division by 2",
+            "squaring"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Binary shift."
+        },
+        {
+          "q": "AND with 00001111 is used to…",
+          "options": [
+            "mask the upper four bits",
+            "set all bits",
+            "invert bits",
+            "shift bits"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Bit masking."
+        },
+        {
+          "q": "The control unit…",
+          "options": [
+            "coordinates the fetch–decode–execute cycle",
+            "performs arithmetic",
+            "stores files",
+            "displays images"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Directs operations."
+        },
+        {
+          "q": "The address bus is…",
+          "options": [
+            "unidirectional",
+            "bidirectional",
+            "unused",
+            "wireless"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "CPU to memory."
         }
       ]
     },
@@ -911,6 +2654,224 @@
           "answer": 0,
           "hint": "Recurring.",
           "explain": "It recurs in binary."
+        },
+        {
+          "q": "A normalised negative mantissa begins…",
+          "options": [
+            "1.0",
+            "0.1",
+            "0.0",
+            "1.1"
+          ],
+          "answer": 0,
+          "hint": "Normalisation.",
+          "explain": "Two's complement."
+        },
+        {
+          "q": "More mantissa bits increases…",
+          "options": [
+            "range",
+            "speed",
+            "precision",
+            "file size only"
+          ],
+          "answer": 2,
+          "hint": "Floating point.",
+          "explain": "Accuracy."
+        },
+        {
+          "q": "Two's complement of 00000101 (−5) is…",
+          "options": [
+            "10000101",
+            "11111011",
+            "11111010",
+            "00000101"
+          ],
+          "answer": 1,
+          "hint": "Negatives.",
+          "explain": "Invert and add 1."
+        },
+        {
+          "q": "0110 + 0011 in binary is…",
+          "options": [
+            "1000",
+            "0111",
+            "1010",
+            "1001"
+          ],
+          "answer": 3,
+          "hint": "Addition.",
+          "explain": "6 + 3."
+        },
+        {
+          "q": "Overflow occurs when…",
+          "options": [
+            "a result is too large for the available bits",
+            "a number is negative",
+            "the result is zero",
+            "bits are unused"
+          ],
+          "answer": 0,
+          "hint": "Errors.",
+          "explain": "Too big."
+        },
+        {
+          "q": "The range of 8-bit two's complement is…",
+          "options": [
+            "0 to 255",
+            "−127 to 128",
+            "−128 to 127",
+            "−255 to 255"
+          ],
+          "answer": 2,
+          "hint": "Two's complement.",
+          "explain": "Range."
+        },
+        {
+          "q": "Absolute error =",
+          "options": [
+            "|actual − stored value|",
+            "actual ÷ stored",
+            "stored × actual",
+            "actual + stored"
+          ],
+          "answer": 0,
+          "hint": "Errors.",
+          "explain": "Difference."
+        },
+        {
+          "q": "Relative error =",
+          "options": [
+            "actual ÷ absolute",
+            "absolute × actual",
+            "absolute + actual",
+            "absolute error ÷ actual value"
+          ],
+          "answer": 3,
+          "hint": "Errors.",
+          "explain": "Proportion."
+        },
+        {
+          "q": "Fixed point binary has…",
+          "options": [
+            "a moving point",
+            "no fractional part ever",
+            "a binary point in a fixed position",
+            "an exponent"
+          ],
+          "answer": 2,
+          "hint": "Representation.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Binary 0.11 equals…",
+          "options": [
+            "0.11",
+            "0.75",
+            "0.5",
+            "0.25"
+          ],
+          "answer": 1,
+          "hint": "Fractions.",
+          "explain": "½ + ¼."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Floating point separates a number into…",
+          "options": [
+            "sign and colour",
+            "mantissa and exponent",
+            "key and value",
+            "pixels"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Scientific notation."
+        },
+        {
+          "q": "Binary 0.01 equals…",
+          "options": [
+            "0.25",
+            "0.5",
+            "0.01",
+            "0.125"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "¼."
+        },
+        {
+          "q": "Two's complement 11111111 is…",
+          "options": [
+            "−1",
+            "255",
+            "−127",
+            "0"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "All ones."
+        },
+        {
+          "q": "Normalisation maximises…",
+          "options": [
+            "range",
+            "speed",
+            "storage used",
+            "precision"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Uses all mantissa bits."
+        },
+        {
+          "q": "1101 − 0110 in binary is…",
+          "options": [
+            "0101",
+            "1011",
+            "0111",
+            "0011"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "13 − 6 = 7."
+        },
+        {
+          "q": "Binary 0111 × 10 (shift left once) gives…",
+          "options": [
+            "0011",
+            "1111",
+            "0111",
+            "1110"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "7 × 2."
+        },
+        {
+          "q": "The sign bit in two's complement…",
+          "options": [
+            "has a negative place value",
+            "is always 0",
+            "is ignored",
+            "holds the exponent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "MSB negative."
+        },
+        {
+          "q": "Underflow in floating point means…",
+          "options": [
+            "too big to store",
+            "the number is too close to zero to represent",
+            "negative",
+            "exact"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Too small."
         }
       ]
     },
@@ -1009,6 +2970,224 @@
           "answer": 1,
           "hint": "Clocked.",
           "explain": "Clock edge."
+        },
+        {
+          "q": "A · 1 =",
+          "options": [
+            "1",
+            "0",
+            "A",
+            "¬A"
+          ],
+          "answer": 2,
+          "hint": "Identity law.",
+          "explain": "AND with 1."
+        },
+        {
+          "q": "A + 0 =",
+          "options": [
+            "A",
+            "0",
+            "1",
+            "¬A"
+          ],
+          "answer": 0,
+          "hint": "Identity law.",
+          "explain": "OR with 0."
+        },
+        {
+          "q": "A · ¬A =",
+          "options": [
+            "0",
+            "1",
+            "A",
+            "¬A"
+          ],
+          "answer": 0,
+          "hint": "Complement law.",
+          "explain": "Never both."
+        },
+        {
+          "q": "A + ¬A =",
+          "options": [
+            "0",
+            "A",
+            "¬A",
+            "1"
+          ],
+          "answer": 3,
+          "hint": "Complement law.",
+          "explain": "Always one."
+        },
+        {
+          "q": "¬(A · B) =",
+          "options": [
+            "¬A · ¬B",
+            "A + B",
+            "¬A + ¬B",
+            "A · B"
+          ],
+          "answer": 2,
+          "hint": "De Morgan.",
+          "explain": "NAND."
+        },
+        {
+          "q": "¬¬A =",
+          "options": [
+            "A",
+            "¬A",
+            "0",
+            "1"
+          ],
+          "answer": 0,
+          "hint": "Double negation.",
+          "explain": "Cancels."
+        },
+        {
+          "q": "A half adder has outputs…",
+          "options": [
+            "sum and carry",
+            "sum only",
+            "carry only",
+            "three bits"
+          ],
+          "answer": 0,
+          "hint": "Adders.",
+          "explain": "Two outputs."
+        },
+        {
+          "q": "In a half adder, the carry is…",
+          "options": [
+            "A OR B",
+            "A XOR B",
+            "A AND B",
+            "NOT A"
+          ],
+          "answer": 2,
+          "hint": "Adders.",
+          "explain": "Both 1."
+        },
+        {
+          "q": "In a half adder, the sum is…",
+          "options": [
+            "A AND B",
+            "A XOR B",
+            "A OR B",
+            "NOT B"
+          ],
+          "answer": 1,
+          "hint": "Adders.",
+          "explain": "Differ."
+        },
+        {
+          "q": "K-map groups should be…",
+          "options": [
+            "as small as possible",
+            "diagonal",
+            "odd-sized",
+            "as large as possible"
+          ],
+          "answer": 3,
+          "hint": "K-maps.",
+          "explain": "Simplify most."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A · A =",
+          "options": [
+            "A",
+            "1",
+            "0",
+            "¬A"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Idempotent law."
+        },
+        {
+          "q": "A + 1 =",
+          "options": [
+            "A",
+            "0",
+            "1",
+            "¬A"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Annulment law."
+        },
+        {
+          "q": "A · (A + B) simplifies to…",
+          "options": [
+            "B",
+            "A · B",
+            "A",
+            "A + B"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Absorption."
+        },
+        {
+          "q": "K-maps use Gray code so that…",
+          "options": [
+            "all cells are equal",
+            "cells are random",
+            "adjacent cells differ by one bit",
+            "no grouping works"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Adjacency."
+        },
+        {
+          "q": "K-map groups can wrap around…",
+          "options": [
+            "only the centre",
+            "never",
+            "diagonally only",
+            "the edges"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Toroidal."
+        },
+        {
+          "q": "Flip-flops are used to…",
+          "options": [
+            "add numbers",
+            "store one bit",
+            "invert signals only",
+            "display text"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Memory element."
+        },
+        {
+          "q": "A full adder has inputs A, B and…",
+          "options": [
+            "carry in",
+            "sum",
+            "clock",
+            "reset"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Three inputs."
+        },
+        {
+          "q": "NAND gates are called universal because they…",
+          "options": [
+            "can build any other gate",
+            "are fastest",
+            "are cheapest only",
+            "never fail"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Universal."
         }
       ]
     },
@@ -1107,6 +3286,224 @@
           "answer": 3,
           "hint": "Never run.",
           "explain": "Starvation."
+        },
+        {
+          "q": "Paging splits memory into…",
+          "options": [
+            "variable-size segments",
+            "fixed-size pages",
+            "files",
+            "caches"
+          ],
+          "answer": 1,
+          "hint": "Memory.",
+          "explain": "Equal blocks."
+        },
+        {
+          "q": "Segmentation splits memory into…",
+          "options": [
+            "fixed pages",
+            "registers",
+            "variable-size logical blocks",
+            "clusters"
+          ],
+          "answer": 2,
+          "hint": "Memory.",
+          "explain": "Logical."
+        },
+        {
+          "q": "Disk thrashing occurs when…",
+          "options": [
+            "the CPU overheats",
+            "a file is deleted",
+            "RAM is empty",
+            "too much time is spent swapping pages"
+          ],
+          "answer": 3,
+          "hint": "Virtual memory.",
+          "explain": "Swapping."
+        },
+        {
+          "q": "First come first served scheduling…",
+          "options": [
+            "prioritises short jobs",
+            "runs processes in arrival order",
+            "uses time slices",
+            "is random"
+          ],
+          "answer": 1,
+          "hint": "Scheduling.",
+          "explain": "FCFS."
+        },
+        {
+          "q": "Multi-level feedback queues…",
+          "options": [
+            "move processes between priority queues",
+            "use one queue",
+            "ignore priorities",
+            "stop all processes"
+          ],
+          "answer": 0,
+          "hint": "Scheduling.",
+          "explain": "Adaptive."
+        },
+        {
+          "q": "An interrupt service routine…",
+          "options": [
+            "starts the computer",
+            "compiles code",
+            "deletes files",
+            "handles an interrupt"
+          ],
+          "answer": 3,
+          "hint": "Interrupts.",
+          "explain": "ISR."
+        },
+        {
+          "q": "The OS provides…",
+          "options": [
+            "memory, process and file management",
+            "only games",
+            "only word processing",
+            "only internet"
+          ],
+          "answer": 0,
+          "hint": "OS roles.",
+          "explain": "Management."
+        },
+        {
+          "q": "A device driver…",
+          "options": [
+            "lets the OS communicate with hardware",
+            "compiles programs",
+            "stores passwords",
+            "prints only"
+          ],
+          "answer": 0,
+          "hint": "Drivers.",
+          "explain": "Translation."
+        },
+        {
+          "q": "The BIOS…",
+          "options": [
+            "edits documents",
+            "manages networks only",
+            "runs apps",
+            "starts the computer and loads the OS"
+          ],
+          "answer": 3,
+          "hint": "Boot.",
+          "explain": "Firmware."
+        },
+        {
+          "q": "A real-time OS…",
+          "options": [
+            "is always slow",
+            "runs only games",
+            "has no scheduler",
+            "responds within guaranteed times"
+          ],
+          "answer": 3,
+          "hint": "OS types.",
+          "explain": "Deadlines."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Shortest remaining time scheduling picks…",
+          "options": [
+            "the process closest to finishing",
+            "the oldest process",
+            "a random process",
+            "the largest process"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pre-emptive SJF."
+        },
+        {
+          "q": "Interrupts are checked…",
+          "options": [
+            "only at start-up",
+            "never",
+            "once per day",
+            "at the end of each fetch–execute cycle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cycle check."
+        },
+        {
+          "q": "A distributed OS…",
+          "options": [
+            "runs on one chip only",
+            "has no networking",
+            "is single-user",
+            "runs across several computers as one system"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "OS types."
+        },
+        {
+          "q": "An embedded OS is used in…",
+          "options": [
+            "supercomputers only",
+            "web servers only",
+            "dedicated devices like washing machines",
+            "none"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Specialised."
+        },
+        {
+          "q": "Virtual memory is slower than RAM because…",
+          "options": [
+            "disks are smaller",
+            "RAM is volatile",
+            "caches are full",
+            "disk access is slower"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Storage speed."
+        },
+        {
+          "q": "A multi-user OS…",
+          "options": [
+            "allows only one user",
+            "has no security",
+            "allows several users to share resources",
+            "cannot multitask"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "OS types."
+        },
+        {
+          "q": "Higher-priority interrupts can…",
+          "options": [
+            "never be handled",
+            "be ignored always",
+            "delete processes",
+            "interrupt lower-priority ISRs"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Priority."
+        },
+        {
+          "q": "The stack stores register contents when…",
+          "options": [
+            "an interrupt occurs",
+            "the program ends",
+            "files open",
+            "RAM is full"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Saving state."
         }
       ]
     },
@@ -1205,6 +3602,224 @@
           "answer": 0,
           "hint": "JVM.",
           "explain": "Virtual machine."
+        },
+        {
+          "q": "Lexical analysis removes…",
+          "options": [
+            "whitespace and comments",
+            "variables",
+            "functions",
+            "all code"
+          ],
+          "answer": 0,
+          "hint": "Stages.",
+          "explain": "Tokens."
+        },
+        {
+          "q": "The symbol table stores…",
+          "options": [
+            "images",
+            "identifiers and their details",
+            "compiled code only",
+            "user passwords"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Identifiers."
+        },
+        {
+          "q": "Syntax analysis builds…",
+          "options": [
+            "machine code directly",
+            "an abstract syntax tree",
+            "a hash table",
+            "a GUI"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Parse tree."
+        },
+        {
+          "q": "Code generation produces…",
+          "options": [
+            "source code",
+            "object code",
+            "comments",
+            "tokens"
+          ],
+          "answer": 1,
+          "hint": "Stages.",
+          "explain": "Machine code."
+        },
+        {
+          "q": "Static linking copies libraries…",
+          "options": [
+            "at run time",
+            "into the executable",
+            "never",
+            "to the cloud"
+          ],
+          "answer": 1,
+          "hint": "Linking.",
+          "explain": "Larger file."
+        },
+        {
+          "q": "A linker…",
+          "options": [
+            "translates source code",
+            "removes comments",
+            "runs code",
+            "combines object files and libraries"
+          ],
+          "answer": 3,
+          "hint": "Tools.",
+          "explain": "Combines."
+        },
+        {
+          "q": "A loader…",
+          "options": [
+            "translates code",
+            "places the program in memory",
+            "edits code",
+            "tests code"
+          ],
+          "answer": 1,
+          "hint": "Tools.",
+          "explain": "Memory."
+        },
+        {
+          "q": "An interpreter is useful for…",
+          "options": [
+            "distributing secret code",
+            "fastest execution",
+            "creating executables",
+            "debugging during development"
+          ],
+          "answer": 3,
+          "hint": "Translators.",
+          "explain": "Line by line."
+        },
+        {
+          "q": "Compiled code runs…",
+          "options": [
+            "faster than interpreted code",
+            "slower than interpreted code",
+            "only once",
+            "without hardware"
+          ],
+          "answer": 0,
+          "hint": "Translators.",
+          "explain": "Native."
+        },
+        {
+          "q": "Intermediate code can be…",
+          "options": [
+            "run on different platforms by a virtual machine",
+            "read by humans only",
+            "run only on one CPU",
+            "ignored"
+          ],
+          "answer": 0,
+          "hint": "Portability.",
+          "explain": "Bytecode."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Semantic analysis checks…",
+          "options": [
+            "spelling of comments",
+            "meaning, such as type compatibility",
+            "formatting",
+            "file size"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Meaning."
+        },
+        {
+          "q": "A library is…",
+          "options": [
+            "a type of error",
+            "a compiler stage",
+            "pre-written, reusable code",
+            "a hardware device"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reuse."
+        },
+        {
+          "q": "A syntax error is detected during…",
+          "options": [
+            "compilation",
+            "execution only",
+            "testing only",
+            "linking only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Grammar check."
+        },
+        {
+          "q": "A logic error causes…",
+          "options": [
+            "a compile failure",
+            "incorrect output without crashing",
+            "a syntax message",
+            "no output always"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wrong result."
+        },
+        {
+          "q": "A run-time error occurs…",
+          "options": [
+            "during lexical analysis",
+            "while the program is running",
+            "while typing",
+            "when compiling"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "E.g. divide by zero."
+        },
+        {
+          "q": "Compiled executables hide…",
+          "options": [
+            "the source code",
+            "the output",
+            "the user",
+            "the hardware"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Protects code."
+        },
+        {
+          "q": "Optimisation aims to make code…",
+          "options": [
+            "longer",
+            "faster or smaller",
+            "more readable only",
+            "slower"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Efficiency."
+        },
+        {
+          "q": "An IDE provides…",
+          "options": [
+            "an editor, debugger and translator tools",
+            "only a compiler",
+            "only a database",
+            "hardware"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Development environment."
         }
       ]
     },
@@ -1303,6 +3918,224 @@
           "answer": 1,
           "hint": "Weak has-a.",
           "explain": "Aggregation."
+        },
+        {
+          "q": "Procedural programming uses…",
+          "options": [
+            "only objects",
+            "only rules",
+            "a sequence of instructions and subroutines",
+            "only functions without state"
+          ],
+          "answer": 2,
+          "hint": "Paradigms.",
+          "explain": "Steps."
+        },
+        {
+          "q": "Prolog is an example of…",
+          "options": [
+            "procedural programming",
+            "logic (declarative) programming",
+            "OOP",
+            "assembly"
+          ],
+          "answer": 1,
+          "hint": "Paradigms.",
+          "explain": "Facts and rules."
+        },
+        {
+          "q": "Functional programming treats functions as…",
+          "options": [
+            "errors",
+            "variables only",
+            "first-class objects",
+            "hardware"
+          ],
+          "answer": 2,
+          "hint": "Functional.",
+          "explain": "First-class."
+        },
+        {
+          "q": "map(lambda x: x * 2, [1, 2, 3]) gives…",
+          "options": [
+            "[1, 2, 3]",
+            "[3, 4, 5]",
+            "6",
+            "[2, 4, 6]"
+          ],
+          "answer": 3,
+          "hint": "Functional.",
+          "explain": "Apply to each."
+        },
+        {
+          "q": "reduce(lambda a, b: a + b, [1, 2, 3, 4]) gives…",
+          "options": [
+            "10",
+            "[1, 2, 3, 4]",
+            "24",
+            "4"
+          ],
+          "answer": 0,
+          "hint": "Functional.",
+          "explain": "Fold."
+        },
+        {
+          "q": "Immutability means data…",
+          "options": [
+            "can always be changed",
+            "is deleted",
+            "cannot be changed after creation",
+            "is global"
+          ],
+          "answer": 2,
+          "hint": "Functional.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Encapsulation in OOP means…",
+          "options": [
+            "bundling data with methods that act on it",
+            "copying classes",
+            "removing data",
+            "using loops"
+          ],
+          "answer": 0,
+          "hint": "OOP.",
+          "explain": "Bundle."
+        },
+        {
+          "q": "Inheritance lets a subclass…",
+          "options": [
+            "delete its parent",
+            "reuse attributes and methods of a superclass",
+            "have no methods",
+            "be global"
+          ],
+          "answer": 1,
+          "hint": "OOP.",
+          "explain": "Is-a."
+        },
+        {
+          "q": "Declarative programming says…",
+          "options": [
+            "exactly how to compute",
+            "what result is wanted, not how",
+            "only loops",
+            "only assembly"
+          ],
+          "answer": 1,
+          "hint": "Paradigms.",
+          "explain": "What not how."
+        },
+        {
+          "q": "Function composition combines…",
+          "options": [
+            "two classes",
+            "two variables",
+            "functions so output of one feeds another",
+            "two loops"
+          ],
+          "answer": 2,
+          "hint": "Functional.",
+          "explain": "f ∘ g."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The head of [4, 5, 6] is…",
+          "options": [
+            "4",
+            "[5, 6]",
+            "6",
+            "3"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "First element."
+        },
+        {
+          "q": "The tail of [4, 5, 6] is…",
+          "options": [
+            "4",
+            "6",
+            "[5, 6]",
+            "[4, 5]"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rest of list."
+        },
+        {
+          "q": "Partial function application means…",
+          "options": [
+            "calling with no arguments",
+            "deleting arguments",
+            "using global variables",
+            "fixing some arguments to make a new function"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fewer arguments."
+        },
+        {
+          "q": "Object-oriented programming models a system as…",
+          "options": [
+            "a single list",
+            "interacting objects",
+            "a set of rules only",
+            "machine code"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Objects."
+        },
+        {
+          "q": "A class diagram shows…",
+          "options": [
+            "only data flow",
+            "classes, attributes, methods and relationships",
+            "only network links",
+            "hardware"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "UML."
+        },
+        {
+          "q": "An abstract class…",
+          "options": [
+            "must be instantiated",
+            "cannot be instantiated directly",
+            "has no methods",
+            "is a variable"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Template."
+        },
+        {
+          "q": "An interface defines…",
+          "options": [
+            "an object's data values",
+            "methods a class must implement",
+            "a database",
+            "a loop"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Contract."
+        },
+        {
+          "q": "Side effects in functions include…",
+          "options": [
+            "returning a value",
+            "changing global variables",
+            "taking parameters",
+            "being called"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "State changes."
         }
       ]
     },
@@ -1401,6 +4234,224 @@
           "answer": 1,
           "hint": "4+3+2+1.",
           "explain": "10."
+        },
+        {
+          "q": "A recursive subroutine…",
+          "options": [
+            "calls itself",
+            "never ends",
+            "cannot have parameters",
+            "is a loop"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Self-call."
+        },
+        {
+          "q": "The base case…",
+          "options": [
+            "starts the recursion",
+            "repeats forever",
+            "is optional always",
+            "stops the recursion"
+          ],
+          "answer": 3,
+          "hint": "Base case.",
+          "explain": "Termination."
+        },
+        {
+          "q": "factorial(4) =",
+          "options": [
+            "24",
+            "16",
+            "10",
+            "12"
+          ],
+          "answer": 0,
+          "hint": "Factorial.",
+          "explain": "4 × 3 × 2 × 1."
+        },
+        {
+          "q": "Recursion uses more memory than iteration because of…",
+          "options": [
+            "fewer variables",
+            "stack frames for each call",
+            "the heap only",
+            "no memory"
+          ],
+          "answer": 1,
+          "hint": "Comparison.",
+          "explain": "Call stack."
+        },
+        {
+          "q": "Memoisation stores…",
+          "options": [
+            "results of previous calls",
+            "the source code",
+            "only the base case",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Optimisation.",
+          "explain": "Cache."
+        },
+        {
+          "q": "Tail recursion is when…",
+          "options": [
+            "the call is first",
+            "there is no base case",
+            "two calls are made",
+            "the recursive call is the last action"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "Last step."
+        },
+        {
+          "q": "Binary search can be written…",
+          "options": [
+            "only iteratively",
+            "recursively or iteratively",
+            "only recursively",
+            "never"
+          ],
+          "answer": 1,
+          "hint": "Algorithms.",
+          "explain": "Both."
+        },
+        {
+          "q": "Each recursive call should…",
+          "options": [
+            "move further away",
+            "move closer to the base case",
+            "stay the same",
+            "restart"
+          ],
+          "answer": 1,
+          "hint": "Design.",
+          "explain": "Progress."
+        },
+        {
+          "q": "The Towers of Hanoi with n discs needs…",
+          "options": [
+            "n moves",
+            "n² moves",
+            "2ⁿ − 1 moves",
+            "2n moves"
+          ],
+          "answer": 2,
+          "hint": "Classic.",
+          "explain": "Exponential."
+        },
+        {
+          "q": "A recursive function returns values…",
+          "options": [
+            "as the call stack unwinds",
+            "before any calls",
+            "only at the start",
+            "never"
+          ],
+          "answer": 0,
+          "hint": "Tracing.",
+          "explain": "Unwinding."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "factorial(5) =",
+          "options": [
+            "25",
+            "60",
+            "120",
+            "15"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "5 × 4 × 3 × 2 × 1."
+        },
+        {
+          "q": "fib(6) with fib(1) = fib(2) = 1 is…",
+          "options": [
+            "6",
+            "8",
+            "13",
+            "5"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "1, 1, 2, 3, 5, 8."
+        },
+        {
+          "q": "power(2, 3) where power(b, e) = b × power(b, e − 1), power(b, 0) = 1, is…",
+          "options": [
+            "8",
+            "6",
+            "9",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 2 × 2."
+        },
+        {
+          "q": "Iteration is often preferred when…",
+          "options": [
+            "memory is limited",
+            "code must be elegant",
+            "the problem is a tree",
+            "there is no loop"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Less stack use."
+        },
+        {
+          "q": "Recursion is natural for…",
+          "options": [
+            "adding two numbers",
+            "traversing trees",
+            "printing one line",
+            "reading one key"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Self-similar structures."
+        },
+        {
+          "q": "Towers of Hanoi with 3 discs needs…",
+          "options": [
+            "3 moves",
+            "7 moves",
+            "9 moves",
+            "8 moves"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "2³ − 1."
+        },
+        {
+          "q": "countdown(n) prints n then calls countdown(n − 1) until 0. countdown(3) prints…",
+          "options": [
+            "1, 2, 3",
+            "3, 2, 1",
+            "3 only",
+            "0, 1, 2, 3"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Order of calls."
+        },
+        {
+          "q": "Each call's local variables are stored in…",
+          "options": [
+            "one shared global",
+            "its own stack frame",
+            "the heap only",
+            "the disk"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Separate frames."
         }
       ]
     },
@@ -1499,6 +4550,224 @@
           "answer": 2,
           "hint": "Postfix.",
           "explain": "5 1 + 3 ×."
+        },
+        {
+          "q": "Adding an item to a stack is…",
+          "options": [
+            "pop",
+            "enqueue",
+            "push",
+            "dequeue"
+          ],
+          "answer": 2,
+          "hint": "Stacks.",
+          "explain": "Push."
+        },
+        {
+          "q": "Adding an item to a queue is…",
+          "options": [
+            "push",
+            "enqueue",
+            "pop",
+            "peek"
+          ],
+          "answer": 1,
+          "hint": "Queues.",
+          "explain": "Enqueue."
+        },
+        {
+          "q": "Removing an item from a queue is…",
+          "options": [
+            "enqueue",
+            "dequeue",
+            "push",
+            "insert"
+          ],
+          "answer": 1,
+          "hint": "Queues.",
+          "explain": "Dequeue."
+        },
+        {
+          "q": "A linked list node stores data and…",
+          "options": [
+            "a pointer to the next node",
+            "an index",
+            "a hash",
+            "a key only"
+          ],
+          "answer": 0,
+          "hint": "Linked lists.",
+          "explain": "Pointer."
+        },
+        {
+          "q": "The end of a linked list is marked by…",
+          "options": [
+            "a null pointer",
+            "a zero value",
+            "the first node",
+            "a loop"
+          ],
+          "answer": 0,
+          "hint": "Linked lists.",
+          "explain": "Null."
+        },
+        {
+          "q": "A circular queue reuses…",
+          "options": [
+            "empty spaces at the front",
+            "the stack",
+            "only the rear",
+            "no spaces"
+          ],
+          "answer": 0,
+          "hint": "Circular queues.",
+          "explain": "Wrap around."
+        },
+        {
+          "q": "A linear queue can waste space because…",
+          "options": [
+            "it is too fast",
+            "pointers are null",
+            "freed front positions are not reused",
+            "it has no rear"
+          ],
+          "answer": 2,
+          "hint": "Queues.",
+          "explain": "Unused."
+        },
+        {
+          "q": "Stacks are used for…",
+          "options": [
+            "undo operations and function calls",
+            "print queues",
+            "CPU scheduling only",
+            "hashing"
+          ],
+          "answer": 0,
+          "hint": "Uses.",
+          "explain": "LIFO."
+        },
+        {
+          "q": "Queues are used for…",
+          "options": [
+            "undo",
+            "recursion",
+            "print jobs and keyboard buffers",
+            "expression reversal"
+          ],
+          "answer": 2,
+          "hint": "Uses.",
+          "explain": "FIFO."
+        },
+        {
+          "q": "A stack pointer indicates…",
+          "options": [
+            "the bottom always",
+            "the top of the stack",
+            "the queue rear",
+            "the heap"
+          ],
+          "answer": 1,
+          "hint": "Stacks.",
+          "explain": "Top."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A linked list's start is held by a…",
+          "options": [
+            "tail value",
+            "head pointer",
+            "null",
+            "index"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Start pointer."
+        },
+        {
+          "q": "Deleting a node from a linked list means…",
+          "options": [
+            "moving all elements",
+            "resizing an array",
+            "changing the previous node's pointer",
+            "sorting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bypass node."
+        },
+        {
+          "q": "A doubly linked list has pointers to…",
+          "options": [
+            "only the next node",
+            "the next and previous nodes",
+            "only the head",
+            "no nodes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Two-way."
+        },
+        {
+          "q": "In a circular queue, full occurs when…",
+          "options": [
+            "the front is 0",
+            "rear is 0",
+            "the count equals the maximum size",
+            "there are no items"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Size check."
+        },
+        {
+          "q": "An ADT is defined by…",
+          "options": [
+            "its operations, not its implementation",
+            "its memory location",
+            "its language",
+            "its compiler"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Abstraction."
+        },
+        {
+          "q": "A priority queue with equal priorities serves items…",
+          "options": [
+            "randomly",
+            "in reverse",
+            "in arrival order",
+            "alphabetically"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "FIFO tiebreak."
+        },
+        {
+          "q": "Reversing a string is easily done with a…",
+          "options": [
+            "queue",
+            "stack",
+            "hash table",
+            "tree"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Push then pop."
+        },
+        {
+          "q": "Evaluating RPN uses a…",
+          "options": [
+            "queue",
+            "stack",
+            "linked list only",
+            "graph"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Operands pushed."
         }
       ]
     },
@@ -1597,6 +4866,224 @@
           "answer": 0,
           "hint": "End.",
           "explain": "Leaf."
+        },
+        {
+          "q": "Pre-order traversal visits…",
+          "options": [
+            "left, root, right",
+            "left, right, root",
+            "root, left, right",
+            "right, root, left"
+          ],
+          "answer": 2,
+          "hint": "Traversals.",
+          "explain": "Root first."
+        },
+        {
+          "q": "Post-order traversal visits…",
+          "options": [
+            "root, left, right",
+            "left, root, right",
+            "root, right, left",
+            "left, right, root"
+          ],
+          "answer": 3,
+          "hint": "Traversals.",
+          "explain": "Root last."
+        },
+        {
+          "q": "The root of a tree is…",
+          "options": [
+            "a node with no children",
+            "the top node with no parent",
+            "any node",
+            "the last node"
+          ],
+          "answer": 1,
+          "hint": "Trees.",
+          "explain": "Top."
+        },
+        {
+          "q": "A binary search tree stores smaller values…",
+          "options": [
+            "to the right",
+            "to the left",
+            "at the root only",
+            "randomly"
+          ],
+          "answer": 1,
+          "hint": "BST.",
+          "explain": "Left smaller."
+        },
+        {
+          "q": "An adjacency matrix suits…",
+          "options": [
+            "sparse graphs",
+            "no graphs",
+            "trees only",
+            "dense graphs"
+          ],
+          "answer": 3,
+          "hint": "Representation.",
+          "explain": "Many edges."
+        },
+        {
+          "q": "An undirected graph has…",
+          "options": [
+            "arrows on edges",
+            "no edges",
+            "edges without direction",
+            "one vertex"
+          ],
+          "answer": 2,
+          "hint": "Graphs.",
+          "explain": "Two-way."
+        },
+        {
+          "q": "A tree is a graph that is…",
+          "options": [
+            "disconnected",
+            "full of cycles",
+            "always weighted",
+            "connected with no cycles"
+          ],
+          "answer": 3,
+          "hint": "Trees.",
+          "explain": "Acyclic."
+        },
+        {
+          "q": "Depth-first search explores…",
+          "options": [
+            "as far as possible along each branch first",
+            "neighbours level by level",
+            "randomly",
+            "only the root"
+          ],
+          "answer": 0,
+          "hint": "Searching.",
+          "explain": "Deep."
+        },
+        {
+          "q": "Post-order traversal can be used to…",
+          "options": [
+            "delete a tree",
+            "sort numbers only",
+            "search a hash",
+            "add edges"
+          ],
+          "answer": 0,
+          "hint": "Uses.",
+          "explain": "Children first."
+        },
+        {
+          "q": "An adjacency list stores…",
+          "options": [
+            "a full matrix",
+            "each vertex's neighbours",
+            "only weights",
+            "a stack"
+          ],
+          "answer": 1,
+          "hint": "Representation.",
+          "explain": "Lists."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Inserting 5, 3, 8 into an empty BST makes the root…",
+          "options": [
+            "3",
+            "8",
+            "none",
+            "5"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "First inserted."
+        },
+        {
+          "q": "In a BST with root 5, the value 8 goes…",
+          "options": [
+            "to the left",
+            "at the root",
+            "nowhere",
+            "to the right"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Larger values right."
+        },
+        {
+          "q": "Pre-order traversal can be used to…",
+          "options": [
+            "sort data",
+            "delete nodes last",
+            "copy a tree",
+            "count edges only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Root first."
+        },
+        {
+          "q": "A cycle in a graph is…",
+          "options": [
+            "an edge to nowhere",
+            "a leaf",
+            "a weight",
+            "a path that returns to its start"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Loop path."
+        },
+        {
+          "q": "Graphs can model…",
+          "options": [
+            "only lists",
+            "only stacks",
+            "social and road networks",
+            "single values"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Relationships."
+        },
+        {
+          "q": "The height of a balanced BST with n nodes is about…",
+          "options": [
+            "n",
+            "n²",
+            "1",
+            "log₂ n"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Balanced."
+        },
+        {
+          "q": "A connected graph means…",
+          "options": [
+            "there are no edges",
+            "edges are directed",
+            "there is one vertex",
+            "every vertex can be reached from every other"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Reachability."
+        },
+        {
+          "q": "A degree of a vertex is…",
+          "options": [
+            "the number of edges connected to it",
+            "its weight",
+            "its depth",
+            "its value"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Edges per vertex."
         }
       ]
     },
@@ -1695,6 +5182,224 @@
           "answer": 0,
           "hint": "Probe.",
           "explain": "Next free slot."
+        },
+        {
+          "q": "A hash function maps a key to…",
+          "options": [
+            "a sorted list",
+            "a password",
+            "an index",
+            "a tree"
+          ],
+          "answer": 2,
+          "hint": "Hashing.",
+          "explain": "Index."
+        },
+        {
+          "q": "A good hash function…",
+          "options": [
+            "puts all keys in one place",
+            "is slow",
+            "spreads keys evenly",
+            "always collides"
+          ],
+          "answer": 2,
+          "hint": "Hashing.",
+          "explain": "Uniform."
+        },
+        {
+          "q": "Rehashing is…",
+          "options": [
+            "deleting the table",
+            "sorting keys",
+            "encrypting keys",
+            "creating a larger table and reinserting keys"
+          ],
+          "answer": 3,
+          "hint": "Hashing.",
+          "explain": "Resize."
+        },
+        {
+          "q": "The load factor is…",
+          "options": [
+            "table size ÷ items",
+            "items stored ÷ table size",
+            "number of collisions",
+            "key length"
+          ],
+          "answer": 1,
+          "hint": "Hashing.",
+          "explain": "Fullness."
+        },
+        {
+          "q": "A dictionary stores…",
+          "options": [
+            "key–value pairs",
+            "only values",
+            "only keys",
+            "sorted arrays"
+          ],
+          "answer": 0,
+          "hint": "Dictionaries.",
+          "explain": "Pairs."
+        },
+        {
+          "q": "key MOD 10 for key 47 gives index…",
+          "options": [
+            "7",
+            "4",
+            "47",
+            "0"
+          ],
+          "answer": 0,
+          "hint": "Hashing.",
+          "explain": "Remainder."
+        },
+        {
+          "q": "Looking up a missing key in a dictionary may…",
+          "options": [
+            "always return 0",
+            "raise an error or return a default",
+            "delete the table",
+            "sort keys"
+          ],
+          "answer": 1,
+          "hint": "Dictionaries.",
+          "explain": "Missing."
+        },
+        {
+          "q": "Hash tables are useful because they give…",
+          "options": [
+            "fast lookup",
+            "sorted output",
+            "guaranteed no collisions",
+            "low memory always"
+          ],
+          "answer": 0,
+          "hint": "Uses.",
+          "explain": "Speed."
+        },
+        {
+          "q": "Quadratic probing checks…",
+          "options": [
+            "positions at increasing square distances",
+            "the next slot only",
+            "random slots",
+            "no slots"
+          ],
+          "answer": 0,
+          "hint": "Collisions.",
+          "explain": "1, 4, 9."
+        },
+        {
+          "q": "Clustering is a problem in…",
+          "options": [
+            "chaining",
+            "dictionaries",
+            "linear probing",
+            "trees"
+          ],
+          "answer": 2,
+          "hint": "Collisions.",
+          "explain": "Groups."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Worst-case lookup in a hash table is…",
+          "options": [
+            "O(n)",
+            "O(1)",
+            "O(log n)",
+            "O(n²)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "All collide."
+        },
+        {
+          "q": "Dictionaries are also called…",
+          "options": [
+            "linked lists",
+            "queues",
+            "stacks",
+            "associative arrays"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Key-based."
+        },
+        {
+          "q": "A hashed password cannot easily be…",
+          "options": [
+            "reversed",
+            "stored",
+            "compared",
+            "salted"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One-way."
+        },
+        {
+          "q": "A salt is added to passwords to…",
+          "options": [
+            "speed up hashing",
+            "compress them",
+            "remove them",
+            "make identical passwords hash differently"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Defends rainbow tables."
+        },
+        {
+          "q": "key MOD 7 for key 30 gives index…",
+          "options": [
+            "4",
+            "3",
+            "2",
+            "30"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "30 = 4 × 7 + 2."
+        },
+        {
+          "q": "Removing an item in open addressing may need…",
+          "options": [
+            "a tombstone marker",
+            "a stack",
+            "a new table always",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Avoid breaking probes."
+        },
+        {
+          "q": "Keys in a dictionary must be…",
+          "options": [
+            "unique",
+            "sorted",
+            "numbers only",
+            "duplicated"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One value per key."
+        },
+        {
+          "q": "A high load factor increases…",
+          "options": [
+            "speed",
+            "free space",
+            "collisions",
+            "security"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Fuller table."
         }
       ]
     },
@@ -1793,6 +5498,224 @@
           "answer": 2,
           "hint": "Dominant term.",
           "explain": "O(n²)."
+        },
+        {
+          "q": "Linear search complexity is…",
+          "options": [
+            "O(1)",
+            "O(log n)",
+            "O(n²)",
+            "O(n)"
+          ],
+          "answer": 3,
+          "hint": "Complexity.",
+          "explain": "Each item."
+        },
+        {
+          "q": "Merge sort complexity is…",
+          "options": [
+            "O(n log n)",
+            "O(n²)",
+            "O(n)",
+            "O(log n)"
+          ],
+          "answer": 0,
+          "hint": "Complexity.",
+          "explain": "Divide and merge."
+        },
+        {
+          "q": "Nested loops over n items usually give…",
+          "options": [
+            "O(n)",
+            "O(log n)",
+            "O(1)",
+            "O(n²)"
+          ],
+          "answer": 3,
+          "hint": "Complexity.",
+          "explain": "Quadratic."
+        },
+        {
+          "q": "Exponential complexity is…",
+          "options": [
+            "O(n²)",
+            "O(2ⁿ)",
+            "O(n)",
+            "O(log n)"
+          ],
+          "answer": 1,
+          "hint": "Complexity.",
+          "explain": "Doubling."
+        },
+        {
+          "q": "Space complexity measures…",
+          "options": [
+            "time taken",
+            "memory used",
+            "lines of code",
+            "CPU temperature"
+          ],
+          "answer": 1,
+          "hint": "Complexity.",
+          "explain": "Memory."
+        },
+        {
+          "q": "Logarithmic time grows…",
+          "options": [
+            "faster than linear",
+            "very slowly as n increases",
+            "exponentially",
+            "not at all"
+          ],
+          "answer": 1,
+          "hint": "Complexity.",
+          "explain": "log n."
+        },
+        {
+          "q": "O(1) means…",
+          "options": [
+            "linear time",
+            "quadratic time",
+            "constant time",
+            "exponential time"
+          ],
+          "answer": 2,
+          "hint": "Complexity.",
+          "explain": "Fixed."
+        },
+        {
+          "q": "Big O shows the…",
+          "options": [
+            "exact time",
+            "best case only",
+            "worst-case growth",
+            "number of lines"
+          ],
+          "answer": 2,
+          "hint": "Notation.",
+          "explain": "Upper bound."
+        },
+        {
+          "q": "Doubling n for an O(n²) algorithm makes time about…",
+          "options": [
+            "2 times longer",
+            "the same",
+            "4 times longer",
+            "8 times longer"
+          ],
+          "answer": 2,
+          "hint": "Scaling.",
+          "explain": "2² = 4."
+        },
+        {
+          "q": "Constants are dropped in Big O because…",
+          "options": [
+            "they are always zero",
+            "they matter little for large n",
+            "they are negative",
+            "they are unknown"
+          ],
+          "answer": 1,
+          "hint": "Notation.",
+          "explain": "Dominant term."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Factorial complexity is…",
+          "options": [
+            "O(n²)",
+            "O(n!)",
+            "O(2ⁿ)",
+            "O(n)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Permutations."
+        },
+        {
+          "q": "O(n² + n) simplifies to…",
+          "options": [
+            "O(n²)",
+            "O(n)",
+            "O(n³)",
+            "O(1)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Dominant term."
+        },
+        {
+          "q": "Bubble sort best case with an early-exit flag is…",
+          "options": [
+            "O(n²)",
+            "O(n)",
+            "O(log n)",
+            "O(1)"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Already sorted."
+        },
+        {
+          "q": "Insertion sort worst case is…",
+          "options": [
+            "O(n)",
+            "O(n log n)",
+            "O(n²)",
+            "O(log n)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Reverse order."
+        },
+        {
+          "q": "Doubling n for an O(n) algorithm makes time about…",
+          "options": [
+            "4 times longer",
+            "2 times longer",
+            "the same",
+            "8 times longer"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Linear."
+        },
+        {
+          "q": "Which grows fastest?",
+          "options": [
+            "O(n²)",
+            "O(n log n)",
+            "O(2ⁿ)",
+            "O(n)"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Exponential."
+        },
+        {
+          "q": "Polynomial time includes…",
+          "options": [
+            "O(n³)",
+            "O(2ⁿ)",
+            "O(n!)",
+            "O(nⁿ)"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "n to a constant power."
+        },
+        {
+          "q": "A heuristic gives…",
+          "options": [
+            "the perfect solution always",
+            "a good enough solution quickly",
+            "no solution",
+            "a slower result"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Approximation."
         }
       ]
     },
@@ -1891,6 +5814,224 @@
           "answer": 3,
           "hint": "Routes.",
           "explain": "Satnav apps."
+        },
+        {
+          "q": "Dijkstra's algorithm finds…",
+          "options": [
+            "the longest path",
+            "the shortest path from a source to all nodes",
+            "a minimum spanning tree",
+            "cycles"
+          ],
+          "answer": 1,
+          "hint": "Dijkstra.",
+          "explain": "Shortest paths."
+        },
+        {
+          "q": "Dijkstra's algorithm visits next the node with…",
+          "options": [
+            "the largest distance",
+            "the most edges",
+            "the smallest tentative distance",
+            "random choice"
+          ],
+          "answer": 2,
+          "hint": "Dijkstra.",
+          "explain": "Greedy."
+        },
+        {
+          "q": "The source node starts with distance…",
+          "options": [
+            "infinity",
+            "1",
+            "0",
+            "−1"
+          ],
+          "answer": 2,
+          "hint": "Initialisation.",
+          "explain": "Zero."
+        },
+        {
+          "q": "In A*, g(n) is…",
+          "options": [
+            "the estimated cost to goal",
+            "the cost from the start to n",
+            "total cost",
+            "number of nodes"
+          ],
+          "answer": 1,
+          "hint": "A*.",
+          "explain": "Actual."
+        },
+        {
+          "q": "In A*, h(n) is…",
+          "options": [
+            "the estimated cost from n to the goal",
+            "cost from start",
+            "node degree",
+            "the weight"
+          ],
+          "answer": 0,
+          "hint": "A*.",
+          "explain": "Heuristic."
+        },
+        {
+          "q": "A* is often faster than Dijkstra because it…",
+          "options": [
+            "ignores weights",
+            "uses a heuristic to guide the search",
+            "checks every node",
+            "uses no queue"
+          ],
+          "answer": 1,
+          "hint": "A*.",
+          "explain": "Directed."
+        },
+        {
+          "q": "Dijkstra's uses a…",
+          "options": [
+            "priority queue",
+            "stack",
+            "hash table only",
+            "circular queue"
+          ],
+          "answer": 0,
+          "hint": "Data structures.",
+          "explain": "Min-priority."
+        },
+        {
+          "q": "Straight-line distance is a common heuristic for…",
+          "options": [
+            "map routing",
+            "sorting",
+            "hashing",
+            "compression"
+          ],
+          "answer": 0,
+          "hint": "Heuristics.",
+          "explain": "Euclidean."
+        },
+        {
+          "q": "Relaxing an edge means…",
+          "options": [
+            "deleting it",
+            "doubling its weight",
+            "ignoring it",
+            "updating a node's distance if a shorter path is found"
+          ],
+          "answer": 3,
+          "hint": "Dijkstra.",
+          "explain": "Update."
+        },
+        {
+          "q": "Once Dijkstra marks a node as visited, its distance is…",
+          "options": [
+            "temporary",
+            "infinite",
+            "reset later",
+            "final"
+          ],
+          "answer": 3,
+          "hint": "Dijkstra.",
+          "explain": "Settled."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A→B = 4, A→C = 1, C→B = 2. The shortest distance from A to B is…",
+          "options": [
+            "4",
+            "6",
+            "1",
+            "3"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Via C: 1 + 2."
+        },
+        {
+          "q": "Dijkstra's algorithm can fail with…",
+          "options": [
+            "positive weights",
+            "undirected graphs",
+            "small graphs",
+            "negative edge weights"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wrong results."
+        },
+        {
+          "q": "A* with h(n) = 0 behaves like…",
+          "options": [
+            "Dijkstra's algorithm",
+            "depth-first search",
+            "bubble sort",
+            "binary search"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "No guidance."
+        },
+        {
+          "q": "An inadmissible heuristic may…",
+          "options": [
+            "always find the best path",
+            "give a non-optimal path",
+            "stop working completely",
+            "ignore the goal"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Overestimates."
+        },
+        {
+          "q": "Satnavs typically use…",
+          "options": [
+            "A* or variants of Dijkstra",
+            "bubble sort",
+            "binary search",
+            "hashing only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Routing."
+        },
+        {
+          "q": "The output of Dijkstra's algorithm can include…",
+          "options": [
+            "the previous node for each vertex to rebuild paths",
+            "sorted names",
+            "a hash table",
+            "compiled code"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Path tracking."
+        },
+        {
+          "q": "A→B = 2, B→D = 5, A→D = 9. The shortest distance from A to D is…",
+          "options": [
+            "7",
+            "9",
+            "2",
+            "5"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Via B."
+        },
+        {
+          "q": "Dijkstra's time with a simple array is…",
+          "options": [
+            "O(1)",
+            "O(log V)",
+            "O(2ⱽ)",
+            "O(V²)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Scan for min each time."
         }
       ]
     },
@@ -1989,6 +6130,224 @@
           "answer": 1,
           "hint": "Production.",
           "explain": "Is defined as."
+        },
+        {
+          "q": "The regex a* matches…",
+          "options": [
+            "exactly one a",
+            "one or more a's",
+            "only aa",
+            "zero or more a's"
+          ],
+          "answer": 3,
+          "hint": "Regex.",
+          "explain": "Kleene star."
+        },
+        {
+          "q": "The regex (ab)+ matches…",
+          "options": [
+            "the empty string",
+            "a only",
+            "ab, abab, ababab…",
+            "ba"
+          ],
+          "answer": 2,
+          "hint": "Regex.",
+          "explain": "One or more groups."
+        },
+        {
+          "q": "A Moore machine produces output on…",
+          "options": [
+            "transitions",
+            "inputs only",
+            "states",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "Machines.",
+          "explain": "State-based."
+        },
+        {
+          "q": "An FSM accepting state is shown by…",
+          "options": [
+            "a single circle",
+            "a square",
+            "an arrow",
+            "a double circle"
+          ],
+          "answer": 3,
+          "hint": "Diagrams.",
+          "explain": "Accepting."
+        },
+        {
+          "q": "A state transition table lists…",
+          "options": [
+            "only outputs",
+            "variables",
+            "current state, input and next state",
+            "compiled code"
+          ],
+          "answer": 2,
+          "hint": "FSM.",
+          "explain": "Table."
+        },
+        {
+          "q": "In BNF, the vertical bar symbol means…",
+          "options": [
+            "or",
+            "and",
+            "not",
+            "equals"
+          ],
+          "answer": 0,
+          "hint": "BNF.",
+          "explain": "Alternatives."
+        },
+        {
+          "q": "Syntax diagrams represent…",
+          "options": [
+            "grammar rules visually",
+            "network topologies",
+            "memory",
+            "hardware"
+          ],
+          "answer": 0,
+          "hint": "Grammar.",
+          "explain": "Railroad diagrams."
+        },
+        {
+          "q": "BNF can define…",
+          "options": [
+            "only finite lists",
+            "recursive rules",
+            "images",
+            "hardware"
+          ],
+          "answer": 1,
+          "hint": "BNF.",
+          "explain": "Recursion."
+        },
+        {
+          "q": "The regex [a-z] matches…",
+          "options": [
+            "any digit",
+            "one lowercase letter",
+            "uppercase only",
+            "a word"
+          ],
+          "answer": 1,
+          "hint": "Regex.",
+          "explain": "Range."
+        },
+        {
+          "q": "An FSM has no…",
+          "options": [
+            "states",
+            "memory beyond its current state",
+            "transitions",
+            "inputs"
+          ],
+          "answer": 1,
+          "hint": "Limitations.",
+          "explain": "Finite."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The regex b? matches…",
+          "options": [
+            "zero or one b",
+            "one or more b",
+            "only bb",
+            "none"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Optional."
+        },
+        {
+          "q": "The regex a(b or c), written with a vertical bar inside brackets, matches…",
+          "options": [
+            "abc only",
+            "ab or ac",
+            "a only",
+            "bc"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Grouped alternation."
+        },
+        {
+          "q": "A language like aⁿbⁿ cannot be recognised by an FSM because it needs…",
+          "options": [
+            "more states than one",
+            "unbounded memory",
+            "inputs",
+            "outputs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Counting."
+        },
+        {
+          "q": "The regex ^cat matches \"cat\"…",
+          "options": [
+            "at the end only",
+            "at the start of a string",
+            "anywhere reversed",
+            "nowhere"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Anchor."
+        },
+        {
+          "q": "An FSM that ends in a non-accepting state…",
+          "options": [
+            "accepts the input",
+            "crashes",
+            "loops forever",
+            "rejects the input"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Rejection."
+        },
+        {
+          "q": "<digit> ::= 0, 1, … or 9 (as alternatives) defines…",
+          "options": [
+            "any integer",
+            "a letter",
+            "an empty string",
+            "a single digit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Terminal choices."
+        },
+        {
+          "q": "Defining <integer> as a <digit> or a <digit> followed by an <integer> shows…",
+          "options": [
+            "a loop in assembly",
+            "a regex",
+            "an FSM error",
+            "recursion in BNF"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Self-reference."
+        },
+        {
+          "q": "Regular expressions are used in…",
+          "options": [
+            "validating input like email formats",
+            "CPU scheduling",
+            "storing files",
+            "hardware design only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Pattern matching."
         }
       ]
     },
@@ -2087,6 +6446,224 @@
           "answer": 1,
           "hint": "Simplify.",
           "explain": "Abstraction."
+        },
+        {
+          "q": "A Turing machine's head can…",
+          "options": [
+            "only read",
+            "jump anywhere",
+            "only write",
+            "read, write and move one cell left or right"
+          ],
+          "answer": 3,
+          "hint": "Turing.",
+          "explain": "Head."
+        },
+        {
+          "q": "A transition function defines…",
+          "options": [
+            "the tape length",
+            "the input only",
+            "the halting time",
+            "what to write, where to move and the next state"
+          ],
+          "answer": 3,
+          "hint": "Turing.",
+          "explain": "Rules."
+        },
+        {
+          "q": "A Turing machine halts when…",
+          "options": [
+            "the tape ends",
+            "it reads a 1",
+            "it moves left",
+            "it reaches a halting state"
+          ],
+          "answer": 3,
+          "hint": "Turing.",
+          "explain": "Halt state."
+        },
+        {
+          "q": "The Church–Turing thesis says…",
+          "options": [
+            "all problems are solvable",
+            "computers are infinite",
+            "TMs are slow",
+            "anything computable can be computed by a Turing machine"
+          ],
+          "answer": 3,
+          "hint": "Theory.",
+          "explain": "Computability."
+        },
+        {
+          "q": "Turing machines model…",
+          "options": [
+            "computer graphics",
+            "network speed",
+            "the limits of what can be computed",
+            "memory prices"
+          ],
+          "answer": 2,
+          "hint": "Theory.",
+          "explain": "Abstract."
+        },
+        {
+          "q": "A blank symbol on the tape represents…",
+          "options": [
+            "the end of computation",
+            "an error",
+            "an empty cell",
+            "a 1"
+          ],
+          "answer": 2,
+          "hint": "Tape.",
+          "explain": "Blank."
+        },
+        {
+          "q": "Some problems are undecidable because…",
+          "options": [
+            "computers are too slow",
+            "no algorithm can solve all instances",
+            "memory is small",
+            "code has bugs"
+          ],
+          "answer": 1,
+          "hint": "Limits.",
+          "explain": "Impossible."
+        },
+        {
+          "q": "A state transition diagram for a TM shows…",
+          "options": [
+            "states and labelled transitions",
+            "network nodes",
+            "memory blocks",
+            "database tables"
+          ],
+          "answer": 0,
+          "hint": "Diagrams.",
+          "explain": "Labels."
+        },
+        {
+          "q": "Turing machines are more powerful than FSMs because they have…",
+          "options": [
+            "more inputs",
+            "faster processors",
+            "fewer states",
+            "unlimited memory on the tape"
+          ],
+          "answer": 3,
+          "hint": "Comparison.",
+          "explain": "Tape."
+        },
+        {
+          "q": "Abstraction in a Turing machine means it…",
+          "options": [
+            "is a real device",
+            "ignores physical details of real computers",
+            "has a GPU",
+            "uses Wi-Fi"
+          ],
+          "answer": 1,
+          "hint": "Thinking.",
+          "explain": "Model."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A UTM reads…",
+          "options": [
+            "only binary images",
+            "a description of another machine and its input",
+            "nothing",
+            "only the halting state"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Stored-program idea."
+        },
+        {
+          "q": "The halting problem asks whether…",
+          "options": [
+            "a program is fast",
+            "a computer is on",
+            "code compiles",
+            "a program will finish for a given input"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Halts or not."
+        },
+        {
+          "q": "A problem that is decidable…",
+          "options": [
+            "has an algorithm that always gives a yes or no",
+            "can never be answered",
+            "needs infinite time",
+            "is intractable"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Decision procedure."
+        },
+        {
+          "q": "Turing introduced his machine in…",
+          "options": [
+            "1936",
+            "1950",
+            "1912",
+            "1984"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "\"On Computable Numbers\"."
+        },
+        {
+          "q": "A Turing machine's state register stores…",
+          "options": [
+            "the current state",
+            "the whole tape",
+            "the input size",
+            "the output"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "One state."
+        },
+        {
+          "q": "Proving the halting problem undecidable uses…",
+          "options": [
+            "proof by contradiction",
+            "trial and error",
+            "simulation",
+            "hashing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Self-reference."
+        },
+        {
+          "q": "The stored-program concept was inspired by…",
+          "options": [
+            "the abacus",
+            "the universal Turing machine",
+            "the telegraph",
+            "the printing press"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "UTM."
+        },
+        {
+          "q": "A Turing machine that adds 1 to a binary number moves to the…",
+          "options": [
+            "leftmost digit only",
+            "rightmost digit first",
+            "middle",
+            "blank cell left of the number"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Carry from the right."
         }
       ]
     },
@@ -2185,6 +6762,224 @@
           "answer": 3,
           "hint": "Trust.",
           "explain": "Key ownership."
+        },
+        {
+          "q": "The Caesar cipher…",
+          "options": [
+            "uses two keys",
+            "is unbreakable",
+            "shifts each letter by a fixed amount",
+            "hashes text"
+          ],
+          "answer": 2,
+          "hint": "Ciphers.",
+          "explain": "Substitution."
+        },
+        {
+          "q": "The Caesar cipher is easily broken by…",
+          "options": [
+            "quantum computers only",
+            "nothing",
+            "frequency analysis or trying all 25 shifts",
+            "firewalls"
+          ],
+          "answer": 2,
+          "hint": "Ciphers.",
+          "explain": "Weak."
+        },
+        {
+          "q": "RSA is…",
+          "options": [
+            "a symmetric cipher",
+            "an asymmetric encryption algorithm",
+            "a hash function",
+            "a compression method"
+          ],
+          "answer": 1,
+          "hint": "Algorithms.",
+          "explain": "Public key."
+        },
+        {
+          "q": "In asymmetric encryption, data encrypted with the public key is decrypted with the…",
+          "options": [
+            "public key",
+            "any key",
+            "private key",
+            "no key"
+          ],
+          "answer": 2,
+          "hint": "Keys.",
+          "explain": "Private."
+        },
+        {
+          "q": "A digital signature is verified with the sender's…",
+          "options": [
+            "private key",
+            "password",
+            "public key",
+            "hash table"
+          ],
+          "answer": 2,
+          "hint": "Signatures.",
+          "explain": "Public."
+        },
+        {
+          "q": "A digital certificate links…",
+          "options": [
+            "two passwords",
+            "a hash to a file",
+            "a public key to an identity",
+            "an IP to a MAC"
+          ],
+          "answer": 2,
+          "hint": "Certificates.",
+          "explain": "Identity."
+        },
+        {
+          "q": "SQL injection is prevented by…",
+          "options": [
+            "parameterised queries and input validation",
+            "bigger servers",
+            "faster CPUs",
+            "more RAM"
+          ],
+          "answer": 0,
+          "hint": "Threats.",
+          "explain": "Sanitise input."
+        },
+        {
+          "q": "A brute-force attack…",
+          "options": [
+            "floods a network",
+            "tricks users",
+            "deletes files",
+            "tries all possible keys or passwords"
+          ],
+          "answer": 3,
+          "hint": "Threats.",
+          "explain": "Exhaustive."
+        },
+        {
+          "q": "Hashing differs from encryption because it is…",
+          "options": [
+            "reversible",
+            "symmetric",
+            "one-way",
+            "slow always"
+          ],
+          "answer": 2,
+          "hint": "Hashing.",
+          "explain": "Not decryptable."
+        },
+        {
+          "q": "A proxy server can…",
+          "options": [
+            "store passwords",
+            "compile code",
+            "power devices",
+            "hide internal IP addresses and filter requests"
+          ],
+          "answer": 3,
+          "hint": "Security.",
+          "explain": "Intermediary."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Vernam cipher key must be…",
+          "options": [
+            "short and reusable",
+            "random, as long as the message, and used once",
+            "public",
+            "predictable"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "One-time pad."
+        },
+        {
+          "q": "Symmetric encryption's main problem is…",
+          "options": [
+            "being too slow always",
+            "needing two keys",
+            "securely sharing the key",
+            "being irreversible"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Key distribution."
+        },
+        {
+          "q": "A man-in-the-middle attack…",
+          "options": [
+            "floods servers",
+            "guesses passwords",
+            "installs drivers",
+            "intercepts communication between two parties"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Interception."
+        },
+        {
+          "q": "Two-factor authentication uses…",
+          "options": [
+            "two different types of evidence",
+            "two passwords",
+            "one PIN twice",
+            "two usernames"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Something you know and have."
+        },
+        {
+          "q": "Penetration testing…",
+          "options": [
+            "encrypts data",
+            "backs up files",
+            "installs software",
+            "simulates attacks to find weaknesses"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ethical hacking."
+        },
+        {
+          "q": "SSL/TLS secures…",
+          "options": [
+            "data in transit between browser and server",
+            "data on paper",
+            "hard drive hardware",
+            "RAM speed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "HTTPS."
+        },
+        {
+          "q": "A worm differs from a virus because it…",
+          "options": [
+            "needs a host file",
+            "is harmless",
+            "only deletes files",
+            "spreads without a host file"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Self-replicating."
+        },
+        {
+          "q": "Encrypting a hash with a private key creates a…",
+          "options": [
+            "certificate authority",
+            "firewall rule",
+            "digital signature",
+            "public key"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Signing."
         }
       ]
     },
@@ -2283,6 +7078,224 @@
           "answer": 3,
           "hint": "Exact.",
           "explain": "Lossless."
+        },
+        {
+          "q": "HTML is used to…",
+          "options": [
+            "style pages",
+            "run server code",
+            "store data",
+            "structure web page content"
+          ],
+          "answer": 3,
+          "hint": "Web.",
+          "explain": "Structure."
+        },
+        {
+          "q": "CSS is used to…",
+          "options": [
+            "structure content",
+            "query databases",
+            "style web pages",
+            "send email"
+          ],
+          "answer": 2,
+          "hint": "Web.",
+          "explain": "Presentation."
+        },
+        {
+          "q": "JavaScript in the browser runs…",
+          "options": [
+            "only on the server",
+            "client-side",
+            "in the database",
+            "in the router"
+          ],
+          "answer": 1,
+          "hint": "Web.",
+          "explain": "Interactivity."
+        },
+        {
+          "q": "The HTTP method to send form data that creates a resource is…",
+          "options": [
+            "GET",
+            "DELETE",
+            "HEAD",
+            "POST"
+          ],
+          "answer": 3,
+          "hint": "HTTP.",
+          "explain": "Submit."
+        },
+        {
+          "q": "A REST API uses…",
+          "options": [
+            "HTTP methods on resources",
+            "only email",
+            "FTP only",
+            "no URLs"
+          ],
+          "answer": 0,
+          "hint": "APIs.",
+          "explain": "Stateless."
+        },
+        {
+          "q": "Server-side processing is used for…",
+          "options": [
+            "animations only",
+            "styling",
+            "font loading",
+            "database access and security checks"
+          ],
+          "answer": 3,
+          "hint": "Client–server.",
+          "explain": "Server."
+        },
+        {
+          "q": "Client-side validation…",
+          "options": [
+            "replaces server checks",
+            "is impossible",
+            "stores passwords",
+            "gives fast feedback but is not secure alone"
+          ],
+          "answer": 3,
+          "hint": "Validation.",
+          "explain": "Both needed."
+        },
+        {
+          "q": "PageRank ranks pages by…",
+          "options": [
+            "the number and quality of incoming links",
+            "page length",
+            "font size",
+            "server speed"
+          ],
+          "answer": 0,
+          "hint": "Search.",
+          "explain": "Links."
+        },
+        {
+          "q": "An index in a search engine stores…",
+          "options": [
+            "only images",
+            "words and the pages they appear on",
+            "passwords",
+            "IP addresses only"
+          ],
+          "answer": 1,
+          "hint": "Search.",
+          "explain": "Inverted index."
+        },
+        {
+          "q": "Lossy compression…",
+          "options": [
+            "keeps all data",
+            "encrypts data",
+            "permanently removes some data",
+            "adds data"
+          ],
+          "answer": 2,
+          "hint": "Compression.",
+          "explain": "e.g. JPEG."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lossless compression…",
+          "options": [
+            "removes data permanently",
+            "only works on audio",
+            "makes files larger",
+            "allows the original to be fully restored"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "e.g. PNG, ZIP."
+        },
+        {
+          "q": "Dictionary coding replaces repeated patterns with…",
+          "options": [
+            "random bits",
+            "encrypted text",
+            "references to a dictionary",
+            "blanks"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Compression."
+        },
+        {
+          "q": "Run-length encoding of AAAABB is…",
+          "options": [
+            "A4B2B",
+            "AB42",
+            "4A2B",
+            "6AB"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Count then character."
+        },
+        {
+          "q": "A web server…",
+          "options": [
+            "edits images",
+            "prints pages",
+            "responds to HTTP requests",
+            "assigns IPs"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Serves pages."
+        },
+        {
+          "q": "Cookies are used to…",
+          "options": [
+            "speed up the CPU",
+            "store small amounts of data in the browser",
+            "encrypt disks",
+            "compile JavaScript"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "State on client."
+        },
+        {
+          "q": "XML and JSON are both used for…",
+          "options": [
+            "styling pages",
+            "compressing audio",
+            "exchanging structured data",
+            "routing packets"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Data formats."
+        },
+        {
+          "q": "The DOM represents a web page as…",
+          "options": [
+            "a flat list",
+            "a table only",
+            "a tree of objects",
+            "a binary file"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Document Object Model."
+        },
+        {
+          "q": "A thin client relies on…",
+          "options": [
+            "local processing",
+            "the server for most processing",
+            "no network",
+            "GPU only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Server-heavy."
         }
       ]
     },
@@ -2381,6 +7394,224 @@
           "answer": 3,
           "hint": "Environment.",
           "explain": "E-waste."
+        },
+        {
+          "q": "The Nigeria Data Protection Act 2023 governs…",
+          "options": [
+            "copyright only",
+            "hacking only",
+            "the processing of personal data",
+            "taxes"
+          ],
+          "answer": 2,
+          "hint": "Law.",
+          "explain": "NDPA."
+        },
+        {
+          "q": "Unauthorised access to computer systems is covered by the…",
+          "options": [
+            "Cybercrimes (Prohibition, Prevention, etc.) Act 2015",
+            "Companies Act",
+            "Copyright Act only",
+            "Electoral Act"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Cybercrime."
+        },
+        {
+          "q": "Copyright protects…",
+          "options": [
+            "original creative and software works",
+            "ideas only",
+            "public data",
+            "hardware prices"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Creators."
+        },
+        {
+          "q": "Open-source software…",
+          "options": [
+            "is always paid",
+            "allows users to view and modify the code",
+            "hides source code",
+            "cannot be shared"
+          ],
+          "answer": 1,
+          "hint": "Licensing.",
+          "explain": "Source available."
+        },
+        {
+          "q": "Proprietary software…",
+          "options": [
+            "is always free",
+            "allows modification",
+            "restricts access to source code",
+            "has no licence"
+          ],
+          "answer": 2,
+          "hint": "Licensing.",
+          "explain": "Closed."
+        },
+        {
+          "q": "Automation can lead to…",
+          "options": [
+            "job losses in some roles and new jobs in others",
+            "no change at all",
+            "only more jobs",
+            "only fewer jobs"
+          ],
+          "answer": 0,
+          "hint": "Social impact.",
+          "explain": "Mixed."
+        },
+        {
+          "q": "Surveillance raises concerns about…",
+          "options": [
+            "speed",
+            "privacy",
+            "colour",
+            "battery life"
+          ],
+          "answer": 1,
+          "hint": "Ethics.",
+          "explain": "Privacy."
+        },
+        {
+          "q": "E-waste should be…",
+          "options": [
+            "burned openly",
+            "buried in rivers",
+            "exported illegally",
+            "recycled responsibly"
+          ],
+          "answer": 3,
+          "hint": "Environment.",
+          "explain": "Safe disposal."
+        },
+        {
+          "q": "Data centres impact the environment through…",
+          "options": [
+            "low power use",
+            "high energy use",
+            "no impact",
+            "planting trees"
+          ],
+          "answer": 1,
+          "hint": "Environment.",
+          "explain": "Energy."
+        },
+        {
+          "q": "Informed consent means users…",
+          "options": [
+            "have no choice",
+            "understand and agree to how their data is used",
+            "never see policies",
+            "pay a fee"
+          ],
+          "answer": 1,
+          "hint": "Ethics.",
+          "explain": "Agreement."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Algorithmic bias often comes from…",
+          "options": [
+            "fast processors",
+            "biased training data",
+            "large screens",
+            "good design"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Data reflects bias."
+        },
+        {
+          "q": "Censorship of the internet can…",
+          "options": [
+            "increase free speech",
+            "restrict access to information",
+            "speed up networks",
+            "improve batteries"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Control."
+        },
+        {
+          "q": "Software piracy is…",
+          "options": [
+            "writing open-source code",
+            "buying licences",
+            "illegal copying or distribution of software",
+            "updating apps"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Infringement."
+        },
+        {
+          "q": "Explainable AI aims to…",
+          "options": [
+            "make AI decisions understandable",
+            "hide how AI works",
+            "remove humans",
+            "speed up GPUs"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Transparency."
+        },
+        {
+          "q": "Facial recognition raises concerns about…",
+          "options": [
+            "privacy and misidentification",
+            "battery life",
+            "screen size",
+            "typing speed"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Surveillance ethics."
+        },
+        {
+          "q": "A data controller must…",
+          "options": [
+            "protect personal data and use it lawfully",
+            "sell data freely",
+            "ignore breaches",
+            "keep data forever"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Responsibility."
+        },
+        {
+          "q": "The right to be forgotten lets people…",
+          "options": [
+            "delete other people's data",
+            "hide crimes",
+            "request deletion of their personal data",
+            "avoid all laws"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Erasure."
+        },
+        {
+          "q": "Green computing aims to…",
+          "options": [
+            "increase e-waste",
+            "use more energy",
+            "shorten device life",
+            "reduce the environmental impact of technology"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sustainability."
         }
       ]
     }
