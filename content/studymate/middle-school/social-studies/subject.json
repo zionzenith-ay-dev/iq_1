@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -115,6 +114,224 @@
           "answer": 1,
           "hint": "Grass for grazing.",
           "explain": "Grasslands provide pasture."
+        },
+        {
+          "q": "Rivers, hills and forests are part of the…",
+          "options": [
+            "social environment",
+            "physical environment",
+            "cultural environment",
+            "political environment"
+          ],
+          "answer": 1,
+          "hint": "Natural.",
+          "explain": "Physical."
+        },
+        {
+          "q": "Schools, markets and roads are part of the…",
+          "options": [
+            "physical environment",
+            "social (human-made) environment",
+            "natural forest",
+            "climate"
+          ],
+          "answer": 1,
+          "hint": "Human-made.",
+          "explain": "Social."
+        },
+        {
+          "q": "People in the Niger Delta often build houses on stilts to adapt to…",
+          "options": [
+            "flooding and swampy land",
+            "desert sand",
+            "snow",
+            "volcanoes"
+          ],
+          "answer": 0,
+          "hint": "Adaptation.",
+          "explain": "Wet land."
+        },
+        {
+          "q": "Mangrove swamps are found mainly along the…",
+          "options": [
+            "Sahel",
+            "coast",
+            "Jos Plateau",
+            "Sokoto plains"
+          ],
+          "answer": 1,
+          "hint": "Vegetation.",
+          "explain": "Coast."
+        },
+        {
+          "q": "The Guinea savanna is found in…",
+          "options": [
+            "the coastal swamps",
+            "the far north only",
+            "the middle belt",
+            "the sea"
+          ],
+          "answer": 2,
+          "hint": "Vegetation.",
+          "explain": "Middle belt."
+        },
+        {
+          "q": "Wearing light cotton clothes in the north helps people adapt to…",
+          "options": [
+            "cold",
+            "snow",
+            "heat",
+            "flooding"
+          ],
+          "answer": 2,
+          "hint": "Adaptation.",
+          "explain": "Heat."
+        },
+        {
+          "q": "Desert encroachment mainly affects…",
+          "options": [
+            "coastal Lagos",
+            "the Niger Delta only",
+            "the rainforest",
+            "northern Nigeria"
+          ],
+          "answer": 3,
+          "hint": "Hazard.",
+          "explain": "North."
+        },
+        {
+          "q": "Erosion damages the environment by…",
+          "options": [
+            "adding nutrients",
+            "washing away topsoil",
+            "planting trees",
+            "cooling the air"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Soil loss."
+        },
+        {
+          "q": "The rainforest supplies…",
+          "options": [
+            "camels",
+            "timber",
+            "salt only",
+            "snow"
+          ],
+          "answer": 1,
+          "hint": "Resource.",
+          "explain": "Timber."
+        },
+        {
+          "q": "Fishing is common in the Niger Delta because of its…",
+          "options": [
+            "deserts",
+            "mountains",
+            "snow",
+            "many rivers and creeks"
+          ],
+          "answer": 3,
+          "hint": "Adaptation.",
+          "explain": "Water."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is part of the social environment?",
+          "options": [
+            "a river",
+            "a hill",
+            "a forest",
+            "a hospital"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Hospitals are human-made."
+        },
+        {
+          "q": "Which vegetation zone covers much of southern Nigeria?",
+          "options": [
+            "Sahel savanna",
+            "Sudan savanna",
+            "desert",
+            "rainforest"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The south has rainforest."
+        },
+        {
+          "q": "Building houses with thick mud walls in the north helps to…",
+          "options": [
+            "attract rain",
+            "keep homes cool",
+            "stop floods",
+            "grow crops"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Thick walls insulate."
+        },
+        {
+          "q": "Gully erosion is a serious problem in…",
+          "options": [
+            "Anambra State",
+            "Sokoto State",
+            "Kano State",
+            "Borno State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "South-east soils erode easily."
+        },
+        {
+          "q": "Which activity helps protect the environment?",
+          "options": [
+            "bush burning",
+            "dumping refuse in drains",
+            "planting trees",
+            "illegal mining"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Trees protect soil."
+        },
+        {
+          "q": "The Sahel savanna is found in the…",
+          "options": [
+            "far north",
+            "coast",
+            "middle belt",
+            "south-west"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sahel borders the desert."
+        },
+        {
+          "q": "People in riverine areas mostly travel by…",
+          "options": [
+            "canoe or boat",
+            "camel",
+            "train only",
+            "horse"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Water transport suits creeks."
+        },
+        {
+          "q": "Desert encroachment can be reduced by…",
+          "options": [
+            "cutting trees",
+            "planting shelter belts of trees",
+            "overgrazing",
+            "bush burning"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Trees hold back sand."
         }
       ]
     },
@@ -215,6 +432,224 @@
           "answer": 0,
           "hint": "They reach many people.",
           "explain": "They are mass media."
+        },
+        {
+          "q": "Clothes, tools and houses are examples of…",
+          "options": [
+            "non-material culture",
+            "socialisation",
+            "material culture",
+            "government"
+          ],
+          "answer": 2,
+          "hint": "Touchable.",
+          "explain": "Material."
+        },
+        {
+          "q": "Language and beliefs are examples of…",
+          "options": [
+            "non-material culture",
+            "material culture",
+            "tools",
+            "buildings"
+          ],
+          "answer": 0,
+          "hint": "Ideas.",
+          "explain": "Non-material."
+        },
+        {
+          "q": "The school teaches children…",
+          "options": [
+            "only games",
+            "nothing",
+            "knowledge, skills and values",
+            "only football"
+          ],
+          "answer": 2,
+          "hint": "Agent.",
+          "explain": "Knowledge."
+        },
+        {
+          "q": "Socialisation is the process of…",
+          "options": [
+            "building houses",
+            "trading goods",
+            "learning the ways of one’s society",
+            "voting"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Learning society’s ways."
+        },
+        {
+          "q": "Religious bodies help socialisation by teaching…",
+          "options": [
+            "farming only",
+            "morals",
+            "mathematics only",
+            "driving"
+          ],
+          "answer": 1,
+          "hint": "Agent.",
+          "explain": "Morals."
+        },
+        {
+          "q": "Culture changes over time because of…",
+          "options": [
+            "nothing",
+            "the weather only",
+            "contact with other people and technology",
+            "magic"
+          ],
+          "answer": 2,
+          "hint": "Change.",
+          "explain": "Contact."
+        },
+        {
+          "q": "Greeting elders by kneeling or prostrating is part of…",
+          "options": [
+            "technology",
+            "economics",
+            "culture",
+            "geography"
+          ],
+          "answer": 2,
+          "hint": "Custom.",
+          "explain": "Culture."
+        },
+        {
+          "q": "Traditional dress such as agbada is…",
+          "options": [
+            "non-material culture",
+            "religion",
+            "material culture",
+            "language"
+          ],
+          "answer": 2,
+          "hint": "Touchable.",
+          "explain": "Material."
+        },
+        {
+          "q": "The mass media influence young people through…",
+          "options": [
+            "TV, radio, newspapers and the internet",
+            "only parents",
+            "only teachers",
+            "only farming"
+          ],
+          "answer": 0,
+          "hint": "Agents.",
+          "explain": "Media."
+        },
+        {
+          "q": "A peer group influences members through…",
+          "options": [
+            "laws",
+            "friendship and shared activities",
+            "taxes",
+            "courts"
+          ],
+          "answer": 1,
+          "hint": "Agent.",
+          "explain": "Peers."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Pottery and carvings are part of…",
+          "options": [
+            "non-material culture",
+            "religion",
+            "material culture",
+            "government"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "They can be touched."
+        },
+        {
+          "q": "Folk tales and proverbs are part of…",
+          "options": [
+            "material culture",
+            "technology",
+            "the economy",
+            "non-material culture"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They are ideas, not objects."
+        },
+        {
+          "q": "Which agent of socialisation teaches reading and writing?",
+          "options": [
+            "the market",
+            "the peer group only",
+            "the school",
+            "the stadium"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Schools teach literacy."
+        },
+        {
+          "q": "A culture is passed from one generation to the next mainly by…",
+          "options": [
+            "teaching and example",
+            "inheritance of money",
+            "voting",
+            "taxes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Culture is learned."
+        },
+        {
+          "q": "Which is an example of culture change?",
+          "options": [
+            "speaking the same language forever",
+            "never changing food",
+            "wearing Western clothes as well as traditional dress",
+            "keeping every old custom"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Contact changes culture."
+        },
+        {
+          "q": "A child who learns to cook by watching her mother is being socialised by the…",
+          "options": [
+            "mass media",
+            "school",
+            "peer group",
+            "family"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Children learn first at home."
+        },
+        {
+          "q": "Social media can affect young people by…",
+          "options": [
+            "teaching nothing",
+            "only selling food",
+            "shaping their views and habits",
+            "stopping all learning"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Media influence values."
+        },
+        {
+          "q": "The way of life of a people is their…",
+          "options": [
+            "culture",
+            "climate",
+            "vegetation",
+            "population"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Culture is a way of life."
         }
       ]
     },
@@ -314,6 +749,224 @@
           "answer": 1,
           "hint": "It belongs to every citizen.",
           "explain": "It is a fundamental right."
+        },
+        {
+          "q": "The head of a local government is the…",
+          "options": [
+            "chairman",
+            "governor",
+            "president",
+            "minister"
+          ],
+          "answer": 0,
+          "hint": "Local.",
+          "explain": "Chairman."
+        },
+        {
+          "q": "Nigeria has how many states?",
+          "options": [
+            "30",
+            "19",
+            "36",
+            "774"
+          ],
+          "answer": 2,
+          "hint": "States.",
+          "explain": "36."
+        },
+        {
+          "q": "Primary health care is mainly provided by…",
+          "options": [
+            "local government",
+            "federal government only",
+            "the UN",
+            "churches only"
+          ],
+          "answer": 0,
+          "hint": "Services.",
+          "explain": "Local."
+        },
+        {
+          "q": "The law-making body of a state is the…",
+          "options": [
+            "Senate",
+            "House of Assembly",
+            "National Assembly",
+            "High Court"
+          ],
+          "answer": 1,
+          "hint": "State.",
+          "explain": "House of Assembly."
+        },
+        {
+          "q": "The right to vote is a…",
+          "options": [
+            "duty only",
+            "crime",
+            "privilege of foreigners",
+            "political right"
+          ],
+          "answer": 3,
+          "hint": "Rights.",
+          "explain": "Political right."
+        },
+        {
+          "q": "Paying taxes helps government to…",
+          "options": [
+            "punish citizens",
+            "close schools",
+            "stop roads",
+            "provide services"
+          ],
+          "answer": 3,
+          "hint": "Duty.",
+          "explain": "Services."
+        },
+        {
+          "q": "A Nigerian citizen can vote at…",
+          "options": [
+            "18 years",
+            "12 years",
+            "15 years",
+            "25 years"
+          ],
+          "answer": 0,
+          "hint": "Age.",
+          "explain": "18."
+        },
+        {
+          "q": "The federal capital territory is…",
+          "options": [
+            "Lagos",
+            "Abuja",
+            "Kaduna",
+            "Ibadan"
+          ],
+          "answer": 1,
+          "hint": "FCT.",
+          "explain": "Abuja."
+        },
+        {
+          "q": "Which is a right of a citizen?",
+          "options": [
+            "the right to steal",
+            "the right to avoid taxes",
+            "the right to destroy property",
+            "the right to life"
+          ],
+          "answer": 3,
+          "hint": "Rights.",
+          "explain": "Life."
+        },
+        {
+          "q": "Government provides security through the…",
+          "options": [
+            "market women",
+            "police and armed forces",
+            "hawkers",
+            "churches only"
+          ],
+          "answer": 1,
+          "hint": "Services.",
+          "explain": "Police."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which level of government controls the army?",
+          "options": [
+            "local",
+            "state",
+            "federal",
+            "ward"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Defence is federal."
+        },
+        {
+          "q": "The head of the federal government is the…",
+          "options": [
+            "President",
+            "Governor",
+            "Chairman",
+            "Senate President"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The President leads the nation."
+        },
+        {
+          "q": "Which service is usually provided by state governments?",
+          "options": [
+            "currency",
+            "secondary schools",
+            "the army",
+            "foreign embassies"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "States run secondary schools."
+        },
+        {
+          "q": "Obeying traffic laws is a…",
+          "options": [
+            "right only",
+            "crime",
+            "duty of a citizen",
+            "privilege of rulers"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Citizens must obey laws."
+        },
+        {
+          "q": "Freedom of speech allows citizens to…",
+          "options": [
+            "insult others freely",
+            "break laws",
+            "express their opinions",
+            "avoid taxes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Freedom of expression."
+        },
+        {
+          "q": "The National Assembly is made up of the Senate and the…",
+          "options": [
+            "House of Assembly",
+            "House of Representatives",
+            "Supreme Court",
+            "local council"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It has two chambers."
+        },
+        {
+          "q": "A citizen who reports crime is helping to…",
+          "options": [
+            "keep the society safe",
+            "protect criminals",
+            "spread crime",
+            "waste time"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Reporting aids security."
+        },
+        {
+          "q": "Collecting market levies is usually done by…",
+          "options": [
+            "local government",
+            "federal government",
+            "the UN",
+            "the Senate"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "LGAs collect local levies."
         }
       ]
     },
@@ -414,6 +1067,224 @@
           "answer": 0,
           "hint": "A form of corruption.",
           "explain": "That is bribery."
+        },
+        {
+          "q": "A sign of drug abuse is…",
+          "options": [
+            "good grades",
+            "regular exercise",
+            "healthy eating",
+            "sudden change in behaviour"
+          ],
+          "answer": 3,
+          "hint": "Warning.",
+          "explain": "Behaviour change."
+        },
+        {
+          "q": "Exam malpractice can lead to…",
+          "options": [
+            "cancellation of results",
+            "better grades forever",
+            "a prize",
+            "a scholarship"
+          ],
+          "answer": 0,
+          "hint": "Punishment.",
+          "explain": "Cancellation."
+        },
+        {
+          "q": "The ICPC fights…",
+          "options": [
+            "road accidents",
+            "disease",
+            "floods",
+            "corrupt practices"
+          ],
+          "answer": 3,
+          "hint": "Agency.",
+          "explain": "Corruption."
+        },
+        {
+          "q": "Peer pressure means…",
+          "options": [
+            "being taught by parents",
+            "obeying laws",
+            "being influenced by friends",
+            "reading books"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Influence of peers."
+        },
+        {
+          "q": "Cultism in schools leads to…",
+          "options": [
+            "peace",
+            "violence and fear",
+            "good grades",
+            "unity"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Violence."
+        },
+        {
+          "q": "The NDLEA fights…",
+          "options": [
+            "financial crime only",
+            "illegal drugs",
+            "fake food only",
+            "road accidents"
+          ],
+          "answer": 1,
+          "hint": "Agency.",
+          "explain": "Drugs."
+        },
+        {
+          "q": "Reporting wrongdoing to the authorities is…",
+          "options": [
+            "snitching that should be avoided",
+            "illegal",
+            "responsible behaviour",
+            "rude"
+          ],
+          "answer": 2,
+          "hint": "Action.",
+          "explain": "Responsible."
+        },
+        {
+          "q": "A bribe is…",
+          "options": [
+            "a salary",
+            "a tax",
+            "money or gifts given to influence someone wrongly",
+            "a gift for a birthday"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "Corrupt payment."
+        },
+        {
+          "q": "Studying hard helps students to avoid…",
+          "options": [
+            "good grades",
+            "success",
+            "exam malpractice",
+            "certificates"
+          ],
+          "answer": 2,
+          "hint": "Prevention.",
+          "explain": "Malpractice."
+        },
+        {
+          "q": "Corruption slows…",
+          "options": [
+            "crime",
+            "poverty",
+            "national development",
+            "inflation only"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Development."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Bringing answers into an exam hall is…",
+          "options": [
+            "revision",
+            "exam malpractice",
+            "studying",
+            "cooperation"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is cheating."
+        },
+        {
+          "q": "Which agency fights drug trafficking in Nigeria?",
+          "options": [
+            "NDLEA",
+            "EFCC",
+            "INEC",
+            "FRSC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "NDLEA handles drugs."
+        },
+        {
+          "q": "A good way to resist peer pressure is to…",
+          "options": [
+            "follow the group",
+            "hide from parents",
+            "skip school",
+            "say no firmly and walk away"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Firm refusal works."
+        },
+        {
+          "q": "Which is an effect of corruption?",
+          "options": [
+            "better schools",
+            "more trust",
+            "cleaner government",
+            "poor roads and hospitals"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Corruption wastes resources."
+        },
+        {
+          "q": "Joining a cult can lead to…",
+          "options": [
+            "promotion",
+            "awards",
+            "expulsion and imprisonment",
+            "good health"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Cultism is a crime."
+        },
+        {
+          "q": "Which helps reduce exam malpractice?",
+          "options": [
+            "buying exam papers",
+            "copying",
+            "bribing invigilators",
+            "good preparation and strict supervision"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Preparation removes temptation."
+        },
+        {
+          "q": "Selling exam questions before an exam is…",
+          "options": [
+            "a business",
+            "a crime",
+            "a scholarship",
+            "revision"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is exam malpractice."
+        },
+        {
+          "q": "Which agency fights corruption among public officials?",
+          "options": [
+            "NDLEA",
+            "NAFDAC",
+            "FRSC",
+            "ICPC"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "ICPC tackles corrupt practices."
         }
       ]
     },
@@ -514,6 +1385,224 @@
           "answer": 0,
           "hint": "It is exchanged.",
           "explain": "That is money as a medium of exchange."
+        },
+        {
+          "q": "Farming is a ___ occupation.",
+          "options": [
+            "secondary",
+            "tertiary",
+            "primary",
+            "quaternary"
+          ],
+          "answer": 2,
+          "hint": "Extraction.",
+          "explain": "Primary."
+        },
+        {
+          "q": "Manufacturing cars is a ___ occupation.",
+          "options": [
+            "primary",
+            "secondary",
+            "tertiary",
+            "extractive"
+          ],
+          "answer": 1,
+          "hint": "Processing.",
+          "explain": "Secondary."
+        },
+        {
+          "q": "Banking is a ___ occupation.",
+          "options": [
+            "tertiary",
+            "primary",
+            "secondary",
+            "extractive"
+          ],
+          "answer": 0,
+          "hint": "Service.",
+          "explain": "Tertiary."
+        },
+        {
+          "q": "The reward for labour is…",
+          "options": [
+            "rent",
+            "wages",
+            "interest",
+            "profit"
+          ],
+          "answer": 1,
+          "hint": "Rewards.",
+          "explain": "Wages."
+        },
+        {
+          "q": "A problem of barter is…",
+          "options": [
+            "double coincidence of wants",
+            "too much money",
+            "banks",
+            "cheques"
+          ],
+          "answer": 0,
+          "hint": "Barter.",
+          "explain": "Matching wants."
+        },
+        {
+          "q": "Money used to save for the future is a…",
+          "options": [
+            "medium of exchange only",
+            "store of value",
+            "unit of weight",
+            "barter"
+          ],
+          "answer": 1,
+          "hint": "Function.",
+          "explain": "Store of value."
+        },
+        {
+          "q": "Trade between countries is…",
+          "options": [
+            "home trade",
+            "barter only",
+            "international trade",
+            "retail trade"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "International."
+        },
+        {
+          "q": "The person who organises production is the…",
+          "options": [
+            "labourer",
+            "landlord",
+            "consumer",
+            "entrepreneur"
+          ],
+          "answer": 3,
+          "hint": "Factor.",
+          "explain": "Entrepreneur."
+        },
+        {
+          "q": "Natural resources used in production are called…",
+          "options": [
+            "labour",
+            "land",
+            "capital",
+            "wages"
+          ],
+          "answer": 1,
+          "hint": "Factor.",
+          "explain": "Land."
+        },
+        {
+          "q": "Mining is a ___ occupation.",
+          "options": [
+            "secondary",
+            "tertiary",
+            "primary (extractive)",
+            "service"
+          ],
+          "answer": 2,
+          "hint": "Extraction.",
+          "explain": "Primary."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a tertiary occupation?",
+          "options": [
+            "farming",
+            "mining",
+            "fishing",
+            "nursing"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nursing is a service."
+        },
+        {
+          "q": "Baking bread is a…",
+          "options": [
+            "primary occupation",
+            "secondary occupation",
+            "tertiary occupation",
+            "barter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It processes flour."
+        },
+        {
+          "q": "Machines and tools used in production are…",
+          "options": [
+            "land",
+            "capital",
+            "labour",
+            "rent"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Man-made aids are capital."
+        },
+        {
+          "q": "The reward for land is…",
+          "options": [
+            "rent",
+            "wages",
+            "interest",
+            "profit"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Land earns rent."
+        },
+        {
+          "q": "Money used to compare prices acts as a…",
+          "options": [
+            "measure of value",
+            "store of value only",
+            "barter",
+            "loan"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It measures value."
+        },
+        {
+          "q": "The reward of an entrepreneur is…",
+          "options": [
+            "rent",
+            "wages",
+            "interest",
+            "profit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Entrepreneurs earn profit."
+        },
+        {
+          "q": "Which is NOT a factor of production?",
+          "options": [
+            "land",
+            "labour",
+            "profit",
+            "capital"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Profit is a reward."
+        },
+        {
+          "q": "Lumbering (cutting timber) is a…",
+          "options": [
+            "secondary occupation",
+            "tertiary occupation",
+            "service",
+            "primary occupation"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It extracts natural resources."
         }
       ]
     },
@@ -613,6 +1702,224 @@
           "answer": 0,
           "hint": "Official emblem.",
           "explain": "The coat of arms is a national symbol."
+        },
+        {
+          "q": "The national motto is…",
+          "options": [
+            "One Nigeria Forever",
+            "Strength in Diversity",
+            "Unity and Faith, Peace and Progress",
+            "God Bless Nigeria"
+          ],
+          "answer": 2,
+          "hint": "Motto.",
+          "explain": "Unity and Faith…"
+        },
+        {
+          "q": "The NYSC scheme helps unity by…",
+          "options": [
+            "keeping youths at home",
+            "posting youths to states other than their own",
+            "banning travel",
+            "dividing tribes"
+          ],
+          "answer": 1,
+          "hint": "NYSC.",
+          "explain": "Mixing people."
+        },
+        {
+          "q": "Inter-tribal marriage promotes…",
+          "options": [
+            "division",
+            "unity",
+            "hatred",
+            "war"
+          ],
+          "answer": 1,
+          "hint": "Unity.",
+          "explain": "Unity."
+        },
+        {
+          "q": "Hate speech…",
+          "options": [
+            "unites people",
+            "builds roads",
+            "divides people",
+            "creates jobs"
+          ],
+          "answer": 2,
+          "hint": "Threat.",
+          "explain": "Divides."
+        },
+        {
+          "q": "National sports competitions bring people…",
+          "options": [
+            "apart",
+            "to war",
+            "together",
+            "to sleep"
+          ],
+          "answer": 2,
+          "hint": "Unity.",
+          "explain": "Together."
+        },
+        {
+          "q": "Federal character principle aims to…",
+          "options": [
+            "give all parts of Nigeria fair representation",
+            "favour one tribe",
+            "end elections",
+            "close schools"
+          ],
+          "answer": 0,
+          "hint": "Policy.",
+          "explain": "Fair representation."
+        },
+        {
+          "q": "A threat to national unity is…",
+          "options": [
+            "ethnic and religious conflict",
+            "NYSC",
+            "sports",
+            "trade"
+          ],
+          "answer": 0,
+          "hint": "Threat.",
+          "explain": "Conflict."
+        },
+        {
+          "q": "Nigeria has more than ___ ethnic groups.",
+          "options": [
+            "3",
+            "36",
+            "20",
+            "250"
+          ],
+          "answer": 3,
+          "hint": "Diversity.",
+          "explain": "Over 250."
+        },
+        {
+          "q": "The national flag is a symbol of…",
+          "options": [
+            "one tribe",
+            "one religion",
+            "a football club",
+            "national identity and unity"
+          ],
+          "answer": 3,
+          "hint": "Symbol.",
+          "explain": "Identity."
+        },
+        {
+          "q": "Common national institutions like the army and police help to…",
+          "options": [
+            "divide regions",
+            "end trade",
+            "close schools",
+            "unite people from different areas"
+          ],
+          "answer": 3,
+          "hint": "Unity.",
+          "explain": "Unite."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The three largest ethnic groups in Nigeria are Hausa, Yoruba and…",
+          "options": [
+            "Tiv",
+            "Igbo",
+            "Ijaw",
+            "Efik"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The big three."
+        },
+        {
+          "q": "Which promotes national unity?",
+          "options": [
+            "tribalism",
+            "hate speech",
+            "religious violence",
+            "the national anthem"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "National symbols unite."
+        },
+        {
+          "q": "Favouring people from your own tribe is…",
+          "options": [
+            "patriotism",
+            "tolerance",
+            "tribalism",
+            "unity"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tribalism divides."
+        },
+        {
+          "q": "Federal Government Colleges admit students…",
+          "options": [
+            "from all states",
+            "from one state only",
+            "from abroad only",
+            "from one tribe"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unity schools mix students."
+        },
+        {
+          "q": "Diversity can be a strength when people show…",
+          "options": [
+            "respect and tolerance",
+            "hatred",
+            "fear",
+            "discrimination"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Respect turns diversity into strength."
+        },
+        {
+          "q": "Which national event brings Nigerians together?",
+          "options": [
+            "Independence Day celebrations",
+            "tribal clashes",
+            "election violence",
+            "riots"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "National days unite."
+        },
+        {
+          "q": "The principle that public jobs reflect all parts of Nigeria is…",
+          "options": [
+            "federal character",
+            "tribalism",
+            "nepotism",
+            "indirect rule"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Federal character ensures balance."
+        },
+        {
+          "q": "Spreading lies to make one group hate another is…",
+          "options": [
+            "tolerance",
+            "dialogue",
+            "hate speech",
+            "patriotism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Hate speech threatens unity."
         }
       ]
     },
@@ -711,6 +2018,224 @@
           "answer": 0,
           "hint": "Shared.",
           "explain": "Lake Chad."
+        },
+        {
+          "q": "The Niger is Nigeria’s…",
+          "options": [
+            "shortest river",
+            "longest river",
+            "only lake",
+            "highest mountain"
+          ],
+          "answer": 1,
+          "hint": "River.",
+          "explain": "Longest."
+        },
+        {
+          "q": "The Jos Plateau has a cooler climate because of its…",
+          "options": [
+            "high altitude",
+            "coastal location",
+            "deserts",
+            "rivers"
+          ],
+          "answer": 0,
+          "hint": "Relief.",
+          "explain": "Altitude."
+        },
+        {
+          "q": "Nigeria has two main seasons: rainy and…",
+          "options": [
+            "dry",
+            "winter",
+            "autumn",
+            "spring"
+          ],
+          "answer": 0,
+          "hint": "Climate.",
+          "explain": "Dry."
+        },
+        {
+          "q": "The harmattan wind blows from the…",
+          "options": [
+            "Atlantic Ocean",
+            "south",
+            "west",
+            "Sahara (north-east)"
+          ],
+          "answer": 3,
+          "hint": "Wind.",
+          "explain": "Sahara."
+        },
+        {
+          "q": "The rain-bearing wind blows from the…",
+          "options": [
+            "Sahara",
+            "north",
+            "east",
+            "Atlantic Ocean (south-west)"
+          ],
+          "answer": 3,
+          "hint": "Wind.",
+          "explain": "South-west."
+        },
+        {
+          "q": "The Obudu Plateau is in…",
+          "options": [
+            "Kano State",
+            "Lagos State",
+            "Sokoto State",
+            "Cross River State"
+          ],
+          "answer": 3,
+          "hint": "Relief.",
+          "explain": "Cross River."
+        },
+        {
+          "q": "Mangrove swamps are found in the…",
+          "options": [
+            "coastal areas",
+            "Sahel",
+            "plateau tops",
+            "desert"
+          ],
+          "answer": 0,
+          "hint": "Vegetation.",
+          "explain": "Coast."
+        },
+        {
+          "q": "Rainfall in Nigeria generally decreases from…",
+          "options": [
+            "north to south",
+            "south to north",
+            "east to west only",
+            "it is the same everywhere"
+          ],
+          "answer": 1,
+          "hint": "Climate.",
+          "explain": "South to north."
+        },
+        {
+          "q": "The Benue River enters Nigeria from…",
+          "options": [
+            "Niger",
+            "Benin",
+            "Chad",
+            "Cameroon"
+          ],
+          "answer": 3,
+          "hint": "River.",
+          "explain": "Cameroon."
+        },
+        {
+          "q": "Kainji Lake is a…",
+          "options": [
+            "man-made lake",
+            "natural lagoon",
+            "sea",
+            "swamp"
+          ],
+          "answer": 0,
+          "hint": "Water.",
+          "explain": "Dam lake."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The dry, dusty wind from the Sahara is the…",
+          "options": [
+            "monsoon",
+            "sea breeze",
+            "harmattan",
+            "hurricane"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The harmattan blows in the dry season."
+        },
+        {
+          "q": "Which state is home to the Obudu Cattle Ranch on a plateau?",
+          "options": [
+            "Kano",
+            "Cross River",
+            "Lagos",
+            "Ogun"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Obudu is in Cross River."
+        },
+        {
+          "q": "Which part of Nigeria gets the most rainfall?",
+          "options": [
+            "the south (coast)",
+            "the far north",
+            "the Sahel",
+            "the Sokoto plains"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Rain falls more near the coast."
+        },
+        {
+          "q": "Which river flows into Nigeria from the north-west?",
+          "options": [
+            "River Benue",
+            "River Niger",
+            "River Cross",
+            "River Ogun"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Niger enters from Niger Republic."
+        },
+        {
+          "q": "Which vegetation zone is between the rainforest and the Sudan savanna?",
+          "options": [
+            "mangrove",
+            "Guinea savanna",
+            "Sahel",
+            "montane forest"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Guinea savanna is in the middle."
+        },
+        {
+          "q": "The Lagos Lagoon is found on the…",
+          "options": [
+            "Jos Plateau",
+            "Sahel",
+            "Mambilla Plateau",
+            "coast"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It opens to the Atlantic."
+        },
+        {
+          "q": "The Mambilla Plateau is in…",
+          "options": [
+            "Taraba State",
+            "Lagos State",
+            "Kano State",
+            "Rivers State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mambilla is in Taraba."
+        },
+        {
+          "q": "The wind that brings rain to Nigeria is the…",
+          "options": [
+            "harmattan",
+            "desert wind",
+            "north-east trade wind",
+            "south-west monsoon (tropical maritime)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It blows from the Atlantic."
         }
       ]
     },
@@ -809,6 +2334,224 @@
           "answer": 1,
           "hint": "Area.",
           "explain": "Square kilometre."
+        },
+        {
+          "q": "A census is…",
+          "options": [
+            "a type of election",
+            "a tax",
+            "a festival",
+            "an official count of people"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Count."
+        },
+        {
+          "q": "Nigeria’s 2006 census population was about…",
+          "options": [
+            "40 million",
+            "140 million",
+            "1 billion",
+            "14 million"
+          ],
+          "answer": 1,
+          "hint": "Figure.",
+          "explain": "About 140 million."
+        },
+        {
+          "q": "Rural–urban migration can cause…",
+          "options": [
+            "empty cities",
+            "overcrowding in cities",
+            "more farms in cities",
+            "less traffic"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Overcrowding."
+        },
+        {
+          "q": "Population density =",
+          "options": [
+            "population ÷ land area",
+            "land area ÷ population",
+            "births − deaths",
+            "population × area"
+          ],
+          "answer": 0,
+          "hint": "Formula.",
+          "explain": "People per km²."
+        },
+        {
+          "q": "Nigeria is the most populous country in…",
+          "options": [
+            "the world",
+            "Europe",
+            "Asia",
+            "Africa"
+          ],
+          "answer": 3,
+          "hint": "Rank.",
+          "explain": "Africa."
+        },
+        {
+          "q": "A census helps government to…",
+          "options": [
+            "stop elections",
+            "plan services",
+            "raise prices",
+            "close schools"
+          ],
+          "answer": 1,
+          "hint": "Use.",
+          "explain": "Planning."
+        },
+        {
+          "q": "The birth rate is the number of…",
+          "options": [
+            "deaths per year",
+            "marriages",
+            "schools",
+            "births per 1,000 people in a year"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Births."
+        },
+        {
+          "q": "A problem of rapid population growth is…",
+          "options": [
+            "too many empty schools",
+            "pressure on schools and hospitals",
+            "low traffic",
+            "too few people"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Pressure on services."
+        },
+        {
+          "q": "Lagos is one of the most…",
+          "options": [
+            "empty states",
+            "desert states",
+            "densely populated states",
+            "rural states"
+          ],
+          "answer": 2,
+          "hint": "Density.",
+          "explain": "Dense."
+        },
+        {
+          "q": "Family planning helps families to…",
+          "options": [
+            "have no plans",
+            "avoid school",
+            "move abroad",
+            "have the number of children they can care for"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "Plan family size."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "An official count of all the people in a country is a…",
+          "options": [
+            "census",
+            "survey of birds",
+            "election",
+            "budget"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A census counts people."
+        },
+        {
+          "q": "Nigeria's census results are used to share…",
+          "options": [
+            "football tickets",
+            "federal revenue and plan services",
+            "exam papers",
+            "church offerings"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Population figures guide planning."
+        },
+        {
+          "q": "A problem of overcrowded cities is…",
+          "options": [
+            "more farmland",
+            "fresh air",
+            "empty roads",
+            "slums and traffic congestion"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Overcrowding strains cities."
+        },
+        {
+          "q": "A state with 2 million people on 1,000 km² has a density of…",
+          "options": [
+            "200 per km²",
+            "20,000 per km²",
+            "2 per km²",
+            "2,000 people per km²"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "2,000,000 ÷ 1,000."
+        },
+        {
+          "q": "Movement of people out of a country is…",
+          "options": [
+            "immigration",
+            "urbanisation",
+            "census",
+            "emigration"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Emigrants leave."
+        },
+        {
+          "q": "Movement of people into a country is…",
+          "options": [
+            "emigration",
+            "rural migration",
+            "immigration",
+            "census"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Immigrants arrive."
+        },
+        {
+          "q": "The death rate is the number of…",
+          "options": [
+            "deaths per 1,000 people in a year",
+            "births per year",
+            "marriages per year",
+            "schools per state"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It measures deaths."
+        },
+        {
+          "q": "Which can reduce rural–urban migration?",
+          "options": [
+            "closing village schools",
+            "removing village roads",
+            "raising city wages only",
+            "providing amenities in villages"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Better rural services keep people."
         }
       ]
     },
@@ -907,6 +2650,224 @@
           "answer": 1,
           "hint": "Identity.",
           "explain": "Belonging."
+        },
+        {
+          "q": "A school club is a…",
+          "options": [
+            "secondary group",
+            "primary group",
+            "family",
+            "peer group only"
+          ],
+          "answer": 0,
+          "hint": "Formal.",
+          "explain": "Secondary."
+        },
+        {
+          "q": "Members of a primary group have…",
+          "options": [
+            "only formal rules",
+            "close personal relationships",
+            "no contact",
+            "written contracts"
+          ],
+          "answer": 1,
+          "hint": "Nature.",
+          "explain": "Close ties."
+        },
+        {
+          "q": "A football team is a…",
+          "options": [
+            "family",
+            "state",
+            "religion",
+            "social group"
+          ],
+          "answer": 3,
+          "hint": "Group.",
+          "explain": "Social group."
+        },
+        {
+          "q": "Market women’s associations help members by…",
+          "options": [
+            "making laws",
+            "protecting their trade interests",
+            "printing money",
+            "running courts"
+          ],
+          "answer": 1,
+          "hint": "Function.",
+          "explain": "Protect interests."
+        },
+        {
+          "q": "Age grades often help communities with…",
+          "options": [
+            "community development work",
+            "foreign policy",
+            "banking",
+            "currency"
+          ],
+          "answer": 0,
+          "hint": "Function.",
+          "explain": "Development."
+        },
+        {
+          "q": "A group whose members are of similar age is a…",
+          "options": [
+            "trade union",
+            "peer group",
+            "political party",
+            "ministry"
+          ],
+          "answer": 1,
+          "hint": "Group.",
+          "explain": "Peer."
+        },
+        {
+          "q": "The NUT is a group for…",
+          "options": [
+            "nurses",
+            "doctors",
+            "farmers",
+            "teachers"
+          ],
+          "answer": 3,
+          "hint": "Union.",
+          "explain": "Teachers."
+        },
+        {
+          "q": "Social groups give members a sense of…",
+          "options": [
+            "loneliness",
+            "fear",
+            "belonging",
+            "hatred"
+          ],
+          "answer": 2,
+          "hint": "Function.",
+          "explain": "Belonging."
+        },
+        {
+          "q": "Rules in a secondary group are usually…",
+          "options": [
+            "non-existent",
+            "secret",
+            "formal and written",
+            "unknown"
+          ],
+          "answer": 2,
+          "hint": "Nature.",
+          "explain": "Formal."
+        },
+        {
+          "q": "A religious group meets mainly to…",
+          "options": [
+            "trade goods",
+            "make laws",
+            "worship together",
+            "fight"
+          ],
+          "answer": 2,
+          "hint": "Function.",
+          "explain": "Worship."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a primary group?",
+          "options": [
+            "a trade union",
+            "a family",
+            "a political party",
+            "a school board"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Families have close ties."
+        },
+        {
+          "q": "Which is a secondary group?",
+          "options": [
+            "a family",
+            "a cooperative society",
+            "close friends",
+            "siblings"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Secondary groups are formal."
+        },
+        {
+          "q": "The Nigerian Medical Association is a group for…",
+          "options": [
+            "doctors",
+            "teachers",
+            "lawyers",
+            "farmers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "NMA represents doctors."
+        },
+        {
+          "q": "Age grades in Igbo and Yoruba communities often…",
+          "options": [
+            "print money",
+            "conduct elections",
+            "build roads and keep order",
+            "run banks"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Age grades serve the community."
+        },
+        {
+          "q": "Social groups help members to…",
+          "options": [
+            "avoid each other",
+            "break laws",
+            "stop learning",
+            "meet their needs together"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Groups give support."
+        },
+        {
+          "q": "A group of farmers who sell produce together is a…",
+          "options": [
+            "family",
+            "peer group",
+            "church choir",
+            "cooperative society"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cooperatives market together."
+        },
+        {
+          "q": "A disadvantage of some peer groups is…",
+          "options": [
+            "support",
+            "friendship",
+            "negative influence",
+            "belonging"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Peers can mislead."
+        },
+        {
+          "q": "Membership of a primary group is usually…",
+          "options": [
+            "small and personal",
+            "very large and formal",
+            "by election only",
+            "by payment only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Primary groups are small."
         }
       ]
     },
@@ -1005,6 +2966,224 @@
           "answer": 0,
           "hint": "Child Rights Act.",
           "explain": "Illegal."
+        },
+        {
+          "q": "Marriage of a man to more than one wife is…",
+          "options": [
+            "polygamy",
+            "monogamy",
+            "divorce",
+            "engagement"
+          ],
+          "answer": 0,
+          "hint": "Type.",
+          "explain": "Polygamy."
+        },
+        {
+          "q": "A marriage conducted under native law and custom is…",
+          "options": [
+            "statutory marriage",
+            "church wedding only",
+            "customary marriage",
+            "court marriage"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Customary."
+        },
+        {
+          "q": "A marriage conducted in a church or mosque is…",
+          "options": [
+            "statutory marriage only",
+            "religious marriage",
+            "customary only",
+            "civil only"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Religious."
+        },
+        {
+          "q": "A problem in marriage is…",
+          "options": [
+            "poor communication",
+            "love",
+            "trust",
+            "respect"
+          ],
+          "answer": 0,
+          "hint": "Problem.",
+          "explain": "Poor communication."
+        },
+        {
+          "q": "Legal ending of a marriage is…",
+          "options": [
+            "divorce",
+            "engagement",
+            "dowry",
+            "courtship"
+          ],
+          "answer": 0,
+          "hint": "Meaning.",
+          "explain": "Divorce."
+        },
+        {
+          "q": "Husband and wife supporting each other in old age shows marriage provides…",
+          "options": [
+            "companionship and care",
+            "enmity",
+            "unemployment",
+            "illiteracy"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Companionship."
+        },
+        {
+          "q": "The period before marriage when a couple get to know each other is…",
+          "options": [
+            "courtship",
+            "divorce",
+            "separation",
+            "widowhood"
+          ],
+          "answer": 0,
+          "hint": "Stage.",
+          "explain": "Courtship."
+        },
+        {
+          "q": "Statutory marriages in Nigeria are registered under the…",
+          "options": [
+            "Land Use Act",
+            "Electoral Act",
+            "Companies Act",
+            "Marriage Act"
+          ],
+          "answer": 3,
+          "hint": "Law.",
+          "explain": "Marriage Act."
+        },
+        {
+          "q": "Good marriages are built on…",
+          "options": [
+            "fear",
+            "violence",
+            "lies",
+            "love, trust and respect"
+          ],
+          "answer": 3,
+          "hint": "Values.",
+          "explain": "Trust."
+        },
+        {
+          "q": "Under the Child Rights Act, the minimum age of marriage is…",
+          "options": [
+            "18",
+            "12",
+            "14",
+            "16"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "18."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A woman married to more than one husband at the same time is practising…",
+          "options": [
+            "monogamy",
+            "polyandry",
+            "polygyny",
+            "courtship"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Polyandry = many husbands."
+        },
+        {
+          "q": "A marriage under the Marriage Act at a registry is…",
+          "options": [
+            "statutory marriage",
+            "customary marriage",
+            "religious marriage only",
+            "courtship"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Statutory = civil law."
+        },
+        {
+          "q": "A problem that can break a marriage is…",
+          "options": [
+            "domestic violence",
+            "mutual respect",
+            "good communication",
+            "shared goals"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Violence harms marriages."
+        },
+        {
+          "q": "Bride price is mainly paid in a…",
+          "options": [
+            "statutory marriage only",
+            "customary marriage",
+            "divorce",
+            "court case"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is part of native law and custom."
+        },
+        {
+          "q": "A man who has lost his wife is a…",
+          "options": [
+            "bachelor",
+            "divorcee",
+            "spinster",
+            "widower"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Widower."
+        },
+        {
+          "q": "A woman who has lost her husband is a…",
+          "options": [
+            "widower",
+            "spinster",
+            "widow",
+            "bachelor"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Widow."
+        },
+        {
+          "q": "Marrying off a 13-year-old girl is…",
+          "options": [
+            "a statutory marriage",
+            "child marriage, which is harmful and illegal",
+            "a good tradition",
+            "a civic duty"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Children must not be married."
+        },
+        {
+          "q": "Statutory marriage allows a man to have…",
+          "options": [
+            "many wives",
+            "no wife",
+            "only one wife",
+            "three wives"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Statutory marriage is monogamous."
         }
       ]
     },
@@ -1103,6 +3282,224 @@
           "answer": 2,
           "hint": "Visitors.",
           "explain": "Tourism."
+        },
+        {
+          "q": "The Durbar festival is famous in…",
+          "options": [
+            "Kano and Katsina",
+            "Lagos",
+            "Calabar",
+            "Enugu"
+          ],
+          "answer": 0,
+          "hint": "Festival.",
+          "explain": "Kano."
+        },
+        {
+          "q": "The Osun-Osogbo festival is held in…",
+          "options": [
+            "Kebbi State",
+            "Rivers State",
+            "Kano State",
+            "Osun State"
+          ],
+          "answer": 3,
+          "hint": "Festival.",
+          "explain": "Osun."
+        },
+        {
+          "q": "The New Yam festival is celebrated mainly by the…",
+          "options": [
+            "Fulani",
+            "Kanuri",
+            "Nupe",
+            "Igbo"
+          ],
+          "answer": 3,
+          "hint": "Festival.",
+          "explain": "Igbo."
+        },
+        {
+          "q": "Benin bronzes are examples of…",
+          "options": [
+            "non-material culture",
+            "religion",
+            "dance",
+            "material culture"
+          ],
+          "answer": 3,
+          "hint": "Art.",
+          "explain": "Material."
+        },
+        {
+          "q": "The Calabar Carnival is held in…",
+          "options": [
+            "Kano State",
+            "Ogun State",
+            "Cross River State",
+            "Plateau State"
+          ],
+          "answer": 2,
+          "hint": "Festival.",
+          "explain": "Cross River."
+        },
+        {
+          "q": "Folk songs are part of…",
+          "options": [
+            "material culture",
+            "technology",
+            "non-material culture",
+            "trade"
+          ],
+          "answer": 2,
+          "hint": "Culture.",
+          "explain": "Non-material."
+        },
+        {
+          "q": "The Nok culture is known for…",
+          "options": [
+            "terracotta sculptures",
+            "oil wells",
+            "steel bridges",
+            "computers"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "Terracotta."
+        },
+        {
+          "q": "Adire is a type of…",
+          "options": [
+            "food",
+            "dyed cloth",
+            "dance",
+            "drum"
+          ],
+          "answer": 1,
+          "hint": "Craft.",
+          "explain": "Tie-dye."
+        },
+        {
+          "q": "Festivals attract tourists, which brings…",
+          "options": [
+            "war",
+            "famine",
+            "disease",
+            "income"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Income."
+        },
+        {
+          "q": "Igbo-Ukwu is famous for ancient…",
+          "options": [
+            "bronze works",
+            "oil fields",
+            "dams",
+            "railways"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "Bronzes."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Argungu Fishing Festival is held in…",
+          "options": [
+            "Kebbi State",
+            "Lagos State",
+            "Enugu State",
+            "Osun State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Argungu is in Kebbi."
+        },
+        {
+          "q": "The Ofala festival is celebrated by the…",
+          "options": [
+            "Hausa",
+            "Tiv",
+            "Igbo (Onitsha)",
+            "Kanuri"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Ofala honours the Obi."
+        },
+        {
+          "q": "Nok terracotta heads are examples of…",
+          "options": [
+            "non-material culture",
+            "material culture",
+            "language",
+            "religion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They can be touched."
+        },
+        {
+          "q": "Which is non-material culture?",
+          "options": [
+            "a carved stool",
+            "a woven basket",
+            "moral values",
+            "a bronze head"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Values are ideas."
+        },
+        {
+          "q": "The New Yam festival marks…",
+          "options": [
+            "the start of school",
+            "the harvest",
+            "a wedding",
+            "independence"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It celebrates harvest."
+        },
+        {
+          "q": "The Durbar features…",
+          "options": [
+            "boat races",
+            "fishing",
+            "horse riders in colourful dress",
+            "masquerades only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Durbar showcases horsemanship."
+        },
+        {
+          "q": "Adire cloth is associated with the…",
+          "options": [
+            "Fulani",
+            "Kanuri",
+            "Ijaw",
+            "Yoruba (Abeokuta)"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Adire is made in Abeokuta."
+        },
+        {
+          "q": "A benefit of preserving cultural heritage is…",
+          "options": [
+            "causing conflict",
+            "promoting identity and tourism",
+            "stopping development",
+            "banning trade"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Heritage builds pride."
         }
       ]
     },
@@ -1201,6 +3598,224 @@
           "answer": 0,
           "hint": "Dialogue.",
           "explain": "Inter-faith council."
+        },
+        {
+          "q": "The three main religions in Nigeria are Christianity, Islam and…",
+          "options": [
+            "Hinduism",
+            "Buddhism",
+            "Judaism",
+            "traditional religion"
+          ],
+          "answer": 3,
+          "hint": "Religion.",
+          "explain": "Traditional."
+        },
+        {
+          "q": "Christmas is celebrated by…",
+          "options": [
+            "Muslims",
+            "Christians",
+            "traditional worshippers only",
+            "no one"
+          ],
+          "answer": 1,
+          "hint": "Festival.",
+          "explain": "Christians."
+        },
+        {
+          "q": "Eid-el-Kabir is celebrated by…",
+          "options": [
+            "Muslims",
+            "Christians",
+            "Hindus",
+            "Buddhists"
+          ],
+          "answer": 0,
+          "hint": "Festival.",
+          "explain": "Muslims."
+        },
+        {
+          "q": "Religious intolerance can lead to…",
+          "options": [
+            "peace",
+            "unity",
+            "cooperation",
+            "conflict"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Conflict."
+        },
+        {
+          "q": "Religions teach people to be…",
+          "options": [
+            "violent",
+            "greedy",
+            "honest and kind",
+            "dishonest"
+          ],
+          "answer": 2,
+          "hint": "Values.",
+          "explain": "Good morals."
+        },
+        {
+          "q": "A secular state is one that…",
+          "options": [
+            "bans all religion",
+            "has only one religion",
+            "does not adopt an official religion",
+            "forces worship"
+          ],
+          "answer": 2,
+          "hint": "Meaning.",
+          "explain": "No state religion."
+        },
+        {
+          "q": "NIREC promotes…",
+          "options": [
+            "inter-religious understanding",
+            "trade",
+            "sports",
+            "elections"
+          ],
+          "answer": 0,
+          "hint": "Body.",
+          "explain": "Religious dialogue."
+        },
+        {
+          "q": "Religious leaders can promote peace by…",
+          "options": [
+            "encouraging hatred",
+            "preaching tolerance",
+            "supporting violence",
+            "ignoring conflict"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Tolerance."
+        },
+        {
+          "q": "The holy book of Christianity is the…",
+          "options": [
+            "Qur’an",
+            "Vedas",
+            "Torah only",
+            "Bible"
+          ],
+          "answer": 3,
+          "hint": "Books.",
+          "explain": "Bible."
+        },
+        {
+          "q": "The holy book of Islam is the…",
+          "options": [
+            "Bible",
+            "Qur’an",
+            "Vedas",
+            "Gita"
+          ],
+          "answer": 1,
+          "hint": "Books.",
+          "explain": "Qur’an."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which religion uses the Qur’an?",
+          "options": [
+            "Christianity",
+            "Islam",
+            "traditional religion",
+            "Buddhism"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Qur’an is Islam’s holy book."
+        },
+        {
+          "q": "Easter is celebrated by…",
+          "options": [
+            "Muslims",
+            "Hindus",
+            "Christians",
+            "Buddhists"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Easter is a Christian festival."
+        },
+        {
+          "q": "Respecting people of other faiths promotes…",
+          "options": [
+            "peaceful coexistence",
+            "conflict",
+            "hatred",
+            "discrimination"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tolerance brings peace."
+        },
+        {
+          "q": "Which is a traditional religious practice?",
+          "options": [
+            "celebrating Ramadan",
+            "celebrating Christmas",
+            "worship at shrines of ancestors and deities",
+            "reading the Bible"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Traditional religion honours ancestors."
+        },
+        {
+          "q": "Religious crises can be prevented by…",
+          "options": [
+            "hate speech",
+            "attacking worship centres",
+            "dialogue between religious leaders",
+            "banning religions"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Dialogue builds understanding."
+        },
+        {
+          "q": "Ramadan is a month of…",
+          "options": [
+            "feasting for Christians",
+            "planting yams",
+            "fasting for Muslims",
+            "elections"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Muslims fast in Ramadan."
+        },
+        {
+          "q": "A secular state means government…",
+          "options": [
+            "worships one god",
+            "does not adopt any religion as official",
+            "bans worship",
+            "forces conversion"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Nigeria is secular."
+        },
+        {
+          "q": "Religion contributes to society by…",
+          "options": [
+            "causing poverty",
+            "stopping education",
+            "teaching moral values",
+            "ending trade"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Religion teaches morals."
         }
       ]
     },
@@ -1299,6 +3914,224 @@
           "answer": 3,
           "hint": "Markets.",
           "explain": "Trade."
+        },
+        {
+          "q": "The fastest means of transport is…",
+          "options": [
+            "air",
+            "road",
+            "rail",
+            "water"
+          ],
+          "answer": 0,
+          "hint": "Speed.",
+          "explain": "Air."
+        },
+        {
+          "q": "The cheapest way to move heavy goods over long distances is…",
+          "options": [
+            "air",
+            "road",
+            "bicycle",
+            "water"
+          ],
+          "answer": 3,
+          "hint": "Cost.",
+          "explain": "Water."
+        },
+        {
+          "q": "The town crier is a…",
+          "options": [
+            "traditional means of communication",
+            "modern means",
+            "type of transport",
+            "market"
+          ],
+          "answer": 0,
+          "hint": "Traditional.",
+          "explain": "Town crier."
+        },
+        {
+          "q": "Pipelines carry…",
+          "options": [
+            "passengers",
+            "oil and gas",
+            "cattle",
+            "letters"
+          ],
+          "answer": 1,
+          "hint": "Transport.",
+          "explain": "Oil and gas."
+        },
+        {
+          "q": "The telephone is a…",
+          "options": [
+            "traditional means",
+            "type of transport",
+            "road",
+            "modern means of communication"
+          ],
+          "answer": 3,
+          "hint": "Modern.",
+          "explain": "Telephone."
+        },
+        {
+          "q": "Railways are good for…",
+          "options": [
+            "carrying heavy goods over land",
+            "crossing oceans",
+            "door-to-door delivery",
+            "flying"
+          ],
+          "answer": 0,
+          "hint": "Rail.",
+          "explain": "Heavy goods."
+        },
+        {
+          "q": "The talking drum is a…",
+          "options": [
+            "modern gadget",
+            "means of transport",
+            "traditional means of communication",
+            "musical toy only"
+          ],
+          "answer": 2,
+          "hint": "Traditional.",
+          "explain": "Drum."
+        },
+        {
+          "q": "Bad roads cause…",
+          "options": [
+            "faster travel",
+            "lower costs",
+            "safer journeys",
+            "accidents and delays"
+          ],
+          "answer": 3,
+          "hint": "Problem.",
+          "explain": "Accidents."
+        },
+        {
+          "q": "The internet allows people to…",
+          "options": [
+            "communicate instantly worldwide",
+            "travel by road",
+            "mine coal",
+            "farm"
+          ],
+          "answer": 0,
+          "hint": "Modern.",
+          "explain": "Instant communication."
+        },
+        {
+          "q": "A seaport in Nigeria is…",
+          "options": [
+            "Apapa (Lagos)",
+            "Kano",
+            "Jos",
+            "Sokoto"
+          ],
+          "answer": 0,
+          "hint": "Port.",
+          "explain": "Apapa."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Smoke signals, gongs and drums are all…",
+          "options": [
+            "modern gadgets",
+            "means of transport",
+            "satellites",
+            "traditional means of communication"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "They carry messages without electricity."
+        },
+        {
+          "q": "The best means to send perishable goods abroad quickly is by…",
+          "options": [
+            "sea",
+            "road",
+            "air",
+            "pipeline"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Air is fastest."
+        },
+        {
+          "q": "A problem of air transport is…",
+          "options": [
+            "slow speed",
+            "only for bulky goods",
+            "high cost",
+            "it is very cheap"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Flying is expensive."
+        },
+        {
+          "q": "Which carries crude oil from oil fields to refineries?",
+          "options": [
+            "camel",
+            "canoe",
+            "bicycle",
+            "pipeline"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pipelines carry oil."
+        },
+        {
+          "q": "Radio and television are means of…",
+          "options": [
+            "traditional communication only",
+            "mass communication",
+            "transport",
+            "trade"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They reach many people."
+        },
+        {
+          "q": "A major international airport in Nigeria is in…",
+          "options": [
+            "Lagos",
+            "Jos",
+            "Lokoja",
+            "Makurdi"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Murtala Muhammed Airport is in Lagos."
+        },
+        {
+          "q": "Good communication helps businesses by…",
+          "options": [
+            "slowing trade",
+            "hiding prices",
+            "linking buyers and sellers quickly",
+            "stopping sales"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Communication speeds trade."
+        },
+        {
+          "q": "Which is the most flexible means of transport for short distances?",
+          "options": [
+            "air",
+            "pipeline",
+            "sea",
+            "road"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Road reaches most places."
         }
       ]
     },
@@ -1397,6 +4230,224 @@
           "answer": 2,
           "hint": "Recovery.",
           "explain": "Rehabilitation."
+        },
+        {
+          "q": "Drug abuse means…",
+          "options": [
+            "taking prescribed medicine",
+            "using drugs wrongly or without medical advice",
+            "eating fruit",
+            "drinking water"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Misuse."
+        },
+        {
+          "q": "Cannabis is…",
+          "options": [
+            "illegal in Nigeria",
+            "a vitamin",
+            "legal everywhere",
+            "a fruit"
+          ],
+          "answer": 0,
+          "hint": "Law.",
+          "explain": "Illegal."
+        },
+        {
+          "q": "Drug addicts may commit crimes to…",
+          "options": [
+            "help others",
+            "save lives",
+            "get money for drugs",
+            "go to school"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Money for drugs."
+        },
+        {
+          "q": "Tramadol misuse can cause…",
+          "options": [
+            "better health",
+            "more energy forever",
+            "nothing",
+            "addiction and seizures"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Addiction."
+        },
+        {
+          "q": "Rehabilitation centres help addicts to…",
+          "options": [
+            "get more drugs",
+            "go to prison",
+            "skip school",
+            "recover"
+          ],
+          "answer": 3,
+          "hint": "Help.",
+          "explain": "Recover."
+        },
+        {
+          "q": "Parents can help prevent drug abuse by…",
+          "options": [
+            "ignoring them",
+            "giving them drugs",
+            "being absent",
+            "talking openly with children"
+          ],
+          "answer": 3,
+          "hint": "Prevention.",
+          "explain": "Communication."
+        },
+        {
+          "q": "Smoking damages the…",
+          "options": [
+            "eyes only",
+            "lungs",
+            "hair",
+            "nails"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Lungs."
+        },
+        {
+          "q": "June 26 is the International Day against…",
+          "options": [
+            "Malaria",
+            "Hunger",
+            "Drug Abuse and Illicit Trafficking",
+            "Poverty"
+          ],
+          "answer": 2,
+          "hint": "Date.",
+          "explain": "Drug Abuse Day."
+        },
+        {
+          "q": "Alcohol abuse can lead to…",
+          "options": [
+            "liver damage",
+            "stronger liver",
+            "better sight",
+            "taller height"
+          ],
+          "answer": 0,
+          "hint": "Effect.",
+          "explain": "Liver."
+        },
+        {
+          "q": "Saying \"no\" to drugs shows…",
+          "options": [
+            "weakness",
+            "fear",
+            "rudeness",
+            "self-control"
+          ],
+          "answer": 3,
+          "hint": "Value.",
+          "explain": "Self-control."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which agency enforces drug laws in Nigeria?",
+          "options": [
+            "EFCC",
+            "FRSC",
+            "INEC",
+            "NDLEA"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "NDLEA enforces drug laws."
+        },
+        {
+          "q": "Codeine syrup abuse is dangerous because it can cause…",
+          "options": [
+            "better sleep forever",
+            "addiction",
+            "good grades",
+            "strength"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Codeine is addictive."
+        },
+        {
+          "q": "Second-hand smoke harms…",
+          "options": [
+            "only the smoker",
+            "people near the smoker",
+            "nobody",
+            "only plants"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Others breathe the smoke."
+        },
+        {
+          "q": "A person who cannot stop using a drug is…",
+          "options": [
+            "cured",
+            "healthy",
+            "disciplined",
+            "addicted"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Addiction is dependence."
+        },
+        {
+          "q": "The International Day against Drug Abuse is on…",
+          "options": [
+            "1 October",
+            "26 June",
+            "25 December",
+            "12 June"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It is marked on 26 June."
+        },
+        {
+          "q": "Which is a healthy way to handle stress?",
+          "options": [
+            "taking drugs",
+            "smoking",
+            "drinking alcohol",
+            "exercise and talking to someone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Healthy coping avoids drugs."
+        },
+        {
+          "q": "Drug abuse among students often leads to…",
+          "options": [
+            "poor academic performance",
+            "better grades",
+            "more friends forever",
+            "good health"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Drugs harm learning."
+        },
+        {
+          "q": "Where should someone addicted to drugs go for help?",
+          "options": [
+            "a nightclub",
+            "a rehabilitation centre",
+            "a beer parlour",
+            "a motor park"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rehab supports recovery."
         }
       ]
     },
@@ -1495,6 +4546,224 @@
           "answer": 1,
           "hint": "Opportunity.",
           "explain": "Poverty."
+        },
+        {
+          "q": "Poverty means…",
+          "options": [
+            "having too much money",
+            "owning many houses",
+            "travelling abroad",
+            "lacking basic needs like food and shelter"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Lack."
+        },
+        {
+          "q": "Unemployment can lead young people into…",
+          "options": [
+            "education",
+            "crime",
+            "sports",
+            "church"
+          ],
+          "answer": 1,
+          "hint": "Effect.",
+          "explain": "Crime."
+        },
+        {
+          "q": "Armed robbery is a…",
+          "options": [
+            "civic duty",
+            "sport",
+            "hobby",
+            "serious crime"
+          ],
+          "answer": 3,
+          "hint": "Crime.",
+          "explain": "Serious."
+        },
+        {
+          "q": "Skills acquisition programmes help to…",
+          "options": [
+            "reduce unemployment",
+            "increase crime",
+            "close schools",
+            "raise poverty"
+          ],
+          "answer": 0,
+          "hint": "Solution.",
+          "explain": "Jobs."
+        },
+        {
+          "q": "Kidnapping is…",
+          "options": [
+            "taking someone by force",
+            "a festival",
+            "a game",
+            "a job"
+          ],
+          "answer": 0,
+          "hint": "Crime.",
+          "explain": "Abduction."
+        },
+        {
+          "q": "Corruption increases poverty because…",
+          "options": [
+            "jobs are created",
+            "schools are built",
+            "public money is stolen",
+            "roads improve"
+          ],
+          "answer": 2,
+          "hint": "Link.",
+          "explain": "Stolen funds."
+        },
+        {
+          "q": "The police help reduce crime by…",
+          "options": [
+            "arresting offenders and patrolling",
+            "committing crimes",
+            "ignoring reports",
+            "closing stations"
+          ],
+          "answer": 0,
+          "hint": "Role.",
+          "explain": "Patrol."
+        },
+        {
+          "q": "Microcredit helps poor people to…",
+          "options": [
+            "start small businesses",
+            "buy luxury cars",
+            "travel abroad",
+            "stop working"
+          ],
+          "answer": 0,
+          "hint": "Solution.",
+          "explain": "Small loans."
+        },
+        {
+          "q": "A neighbourhood watch group helps to…",
+          "options": [
+            "cause crime",
+            "raise taxes",
+            "prevent crime",
+            "close markets"
+          ],
+          "answer": 2,
+          "hint": "Community.",
+          "explain": "Prevent crime."
+        },
+        {
+          "q": "Begging on the streets is often a sign of…",
+          "options": [
+            "wealth",
+            "poverty",
+            "education",
+            "good health"
+          ],
+          "answer": 1,
+          "hint": "Sign.",
+          "explain": "Poverty."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Lack of jobs is called…",
+          "options": [
+            "unemployment",
+            "employment",
+            "inflation",
+            "taxation"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unemployment = no jobs."
+        },
+        {
+          "q": "A cause of poverty is…",
+          "options": [
+            "hard work",
+            "saving",
+            "unemployment",
+            "education"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "No income causes poverty."
+        },
+        {
+          "q": "Which reduces crime in a community?",
+          "options": [
+            "ignoring crime",
+            "closing schools",
+            "community policing",
+            "unemployment"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Police and citizens work together."
+        },
+        {
+          "q": "Stealing government money is a crime called…",
+          "options": [
+            "kidnapping",
+            "armed robbery",
+            "embezzlement",
+            "trespass"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Embezzlement is theft of funds."
+        },
+        {
+          "q": "Providing jobs for young people helps to…",
+          "options": [
+            "increase crime",
+            "raise poverty",
+            "close businesses",
+            "reduce crime"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Jobs reduce idleness."
+        },
+        {
+          "q": "Small loans to poor traders are called…",
+          "options": [
+            "tax",
+            "microcredit",
+            "salary",
+            "ransom"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Microcredit supports small businesses."
+        },
+        {
+          "q": "An effect of crime on society is…",
+          "options": [
+            "fear and insecurity",
+            "peace",
+            "more investment",
+            "tourism growth"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Crime creates fear."
+        },
+        {
+          "q": "Free and compulsory basic education helps to…",
+          "options": [
+            "increase crime",
+            "close schools",
+            "stop learning",
+            "reduce poverty in the long run"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Education opens opportunities."
         }
       ]
     },
@@ -1593,6 +4862,224 @@
           "answer": 3,
           "hint": "Hands off.",
           "explain": "Laissez-faire."
+        },
+        {
+          "q": "A democratic leader…",
+          "options": [
+            "decides alone",
+            "does nothing",
+            "uses force",
+            "consults the group before deciding"
+          ],
+          "answer": 3,
+          "hint": "Type.",
+          "explain": "Consults."
+        },
+        {
+          "q": "A laissez-faire leader…",
+          "options": [
+            "controls everything",
+            "lets members do as they wish",
+            "uses force",
+            "votes alone"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Hands-off."
+        },
+        {
+          "q": "Accountability means a leader…",
+          "options": [
+            "explains and answers for their actions",
+            "hides everything",
+            "never explains",
+            "is above the law"
+          ],
+          "answer": 0,
+          "hint": "Quality.",
+          "explain": "Answers."
+        },
+        {
+          "q": "A good leader should be…",
+          "options": [
+            "corrupt",
+            "lazy",
+            "selfish",
+            "honest"
+          ],
+          "answer": 3,
+          "hint": "Quality.",
+          "explain": "Honest."
+        },
+        {
+          "q": "Leaders can be chosen by…",
+          "options": [
+            "force only",
+            "election",
+            "lottery always",
+            "magic"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Election."
+        },
+        {
+          "q": "A good follower should…",
+          "options": [
+            "disrupt meetings",
+            "refuse all rules",
+            "spread rumours",
+            "obey lawful instructions"
+          ],
+          "answer": 3,
+          "hint": "Followership.",
+          "explain": "Cooperate."
+        },
+        {
+          "q": "Leadership by birth into a royal family is…",
+          "options": [
+            "elected",
+            "hereditary",
+            "appointed",
+            "democratic"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Hereditary."
+        },
+        {
+          "q": "A leader appointed by someone in authority is…",
+          "options": [
+            "elected",
+            "appointed",
+            "hereditary",
+            "self-imposed"
+          ],
+          "answer": 1,
+          "hint": "Method.",
+          "explain": "Appointed."
+        },
+        {
+          "q": "An autocratic leader…",
+          "options": [
+            "consults everyone",
+            "makes decisions alone",
+            "lets people do as they wish",
+            "never decides"
+          ],
+          "answer": 1,
+          "hint": "Type.",
+          "explain": "Alone."
+        },
+        {
+          "q": "A class captain is an example of…",
+          "options": [
+            "national government",
+            "international body",
+            "school leadership",
+            "military"
+          ],
+          "answer": 2,
+          "hint": "Example.",
+          "explain": "School leader."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A leader who consults members before deciding is…",
+          "options": [
+            "autocratic",
+            "democratic",
+            "laissez-faire",
+            "dictatorial"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Democratic leaders consult."
+        },
+        {
+          "q": "Which is a quality of a good follower?",
+          "options": [
+            "laziness",
+            "disobedience",
+            "dishonesty",
+            "loyalty"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Good followers are loyal."
+        },
+        {
+          "q": "A leader who gives members freedom to do as they like is…",
+          "options": [
+            "autocratic",
+            "laissez-faire",
+            "democratic",
+            "dictatorial"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Laissez-faire = hands-off."
+        },
+        {
+          "q": "Getting leadership through elections is…",
+          "options": [
+            "inheritance",
+            "conquest",
+            "election",
+            "appointment"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Elections choose leaders."
+        },
+        {
+          "q": "A leader who explains how public money was spent shows…",
+          "options": [
+            "corruption",
+            "secrecy",
+            "laziness",
+            "accountability"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Accountability means answering for actions."
+        },
+        {
+          "q": "A leader who keeps promises is showing…",
+          "options": [
+            "integrity",
+            "greed",
+            "tribalism",
+            "laziness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Integrity is honesty in action."
+        },
+        {
+          "q": "A prefect chosen by the principal gets leadership by…",
+          "options": [
+            "appointment",
+            "inheritance",
+            "election",
+            "force"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Appointment by authority."
+        },
+        {
+          "q": "Followers can hold leaders accountable by…",
+          "options": [
+            "rioting",
+            "asking questions and voting",
+            "staying silent always",
+            "bribing them"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Participation checks leaders."
         }
       ]
     },
@@ -1691,6 +5178,224 @@
           "answer": 2,
           "hint": "Automation.",
           "explain": "Unemployment."
+        },
+        {
+          "q": "Mobile phones have improved…",
+          "options": [
+            "communication",
+            "pollution only",
+            "crime",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "Benefit.",
+          "explain": "Communication."
+        },
+        {
+          "q": "Tractors are an example of technology in…",
+          "options": [
+            "banking",
+            "medicine",
+            "education only",
+            "agriculture"
+          ],
+          "answer": 3,
+          "hint": "Sector.",
+          "explain": "Farming."
+        },
+        {
+          "q": "A disadvantage of technology is…",
+          "options": [
+            "faster communication",
+            "better health",
+            "pollution",
+            "easier learning"
+          ],
+          "answer": 2,
+          "hint": "Risk.",
+          "explain": "Pollution."
+        },
+        {
+          "q": "Electricity allows…",
+          "options": [
+            "only cooking with firewood",
+            "no work at night",
+            "less learning",
+            "lighting and powering machines"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Power."
+        },
+        {
+          "q": "Internet fraud is a…",
+          "options": [
+            "positive effect",
+            "form of farming",
+            "negative effect of technology",
+            "festival"
+          ],
+          "answer": 2,
+          "hint": "Risk.",
+          "explain": "Cybercrime."
+        },
+        {
+          "q": "Scientific research helps to…",
+          "options": [
+            "spread diseases",
+            "stop learning",
+            "close hospitals",
+            "find cures for diseases"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Cures."
+        },
+        {
+          "q": "X-ray machines help doctors to…",
+          "options": [
+            "cook food",
+            "see inside the body",
+            "drive cars",
+            "farm"
+          ],
+          "answer": 1,
+          "hint": "Medicine.",
+          "explain": "Diagnosis."
+        },
+        {
+          "q": "Too much screen time can harm…",
+          "options": [
+            "only hair",
+            "nothing",
+            "shoes",
+            "eyes and sleep"
+          ],
+          "answer": 3,
+          "hint": "Health.",
+          "explain": "Eyes."
+        },
+        {
+          "q": "Science and technology help industries to…",
+          "options": [
+            "close down",
+            "produce less",
+            "stop trading",
+            "produce more goods"
+          ],
+          "answer": 3,
+          "hint": "Benefit.",
+          "explain": "Production."
+        },
+        {
+          "q": "Using technology responsibly includes…",
+          "options": [
+            "protecting personal information online",
+            "sharing passwords",
+            "cyberbullying",
+            "piracy"
+          ],
+          "answer": 0,
+          "hint": "Responsibility.",
+          "explain": "Privacy."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which technology helps farmers irrigate crops?",
+          "options": [
+            "televisions",
+            "radios only",
+            "water pumps",
+            "cameras"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Pumps supply water."
+        },
+        {
+          "q": "Satellites help with…",
+          "options": [
+            "cooking",
+            "weaving",
+            "weather forecasting and communication",
+            "fishing nets"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Satellites relay data."
+        },
+        {
+          "q": "A negative effect of technology on young people is…",
+          "options": [
+            "better research",
+            "internet addiction",
+            "faster learning",
+            "easier communication"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Overuse harms wellbeing."
+        },
+        {
+          "q": "Which invention improved transport?",
+          "options": [
+            "the abacus",
+            "the talking drum",
+            "the hoe",
+            "the motor car"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Cars speed travel."
+        },
+        {
+          "q": "Internet scams are a form of…",
+          "options": [
+            "farming",
+            "banking",
+            "healthcare",
+            "cybercrime"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Online fraud is cybercrime."
+        },
+        {
+          "q": "Solar panels help communities by providing…",
+          "options": [
+            "electricity without fuel",
+            "pollution",
+            "more firewood",
+            "noise"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Solar power is clean."
+        },
+        {
+          "q": "Technology in education includes…",
+          "options": [
+            "e-learning platforms",
+            "town criers",
+            "cowries",
+            "barter"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "E-learning uses technology."
+        },
+        {
+          "q": "Which shows responsible use of technology?",
+          "options": [
+            "spreading fake news",
+            "checking facts before sharing news",
+            "hacking accounts",
+            "sharing exam questions"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Verify before sharing."
         }
       ]
     },
@@ -1789,6 +5494,224 @@
           "answer": 0,
           "hint": "Coal City.",
           "explain": "Coal."
+        },
+        {
+          "q": "Crude oil is found mainly in the…",
+          "options": [
+            "Sahel",
+            "Jos Plateau",
+            "Sokoto Basin",
+            "Niger Delta"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Niger Delta."
+        },
+        {
+          "q": "A renewable resource is…",
+          "options": [
+            "coal",
+            "crude oil",
+            "sunlight",
+            "tin"
+          ],
+          "answer": 2,
+          "hint": "Type.",
+          "explain": "Sunlight."
+        },
+        {
+          "q": "Limestone is used to make…",
+          "options": [
+            "glass only",
+            "paper",
+            "rubber",
+            "cement"
+          ],
+          "answer": 3,
+          "hint": "Use.",
+          "explain": "Cement."
+        },
+        {
+          "q": "Conservation means…",
+          "options": [
+            "wasting resources",
+            "using resources wisely so they last",
+            "selling all resources",
+            "burning forests"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Wise use."
+        },
+        {
+          "q": "Kainji National Park is in…",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Niger and Kwara States",
+            "Rivers"
+          ],
+          "answer": 2,
+          "hint": "Park.",
+          "explain": "Niger/Kwara."
+        },
+        {
+          "q": "Overfishing reduces…",
+          "options": [
+            "water levels",
+            "rainfall",
+            "fish stocks",
+            "temperature"
+          ],
+          "answer": 2,
+          "hint": "Effect.",
+          "explain": "Fish numbers."
+        },
+        {
+          "q": "Gold is mined in…",
+          "options": [
+            "Lagos and Ogun",
+            "Zamfara and Osun",
+            "Rivers and Bayelsa",
+            "Cross River only"
+          ],
+          "answer": 1,
+          "hint": "Location.",
+          "explain": "Zamfara/Osun."
+        },
+        {
+          "q": "Recycling helps conserve resources by…",
+          "options": [
+            "wasting materials",
+            "burning materials",
+            "reusing materials",
+            "burying everything"
+          ],
+          "answer": 2,
+          "hint": "Method.",
+          "explain": "Reuse."
+        },
+        {
+          "q": "Bush burning destroys…",
+          "options": [
+            "rubbish only",
+            "nothing",
+            "plastic only",
+            "soil and wildlife"
+          ],
+          "answer": 3,
+          "hint": "Effect.",
+          "explain": "Soil."
+        },
+        {
+          "q": "Bitumen deposits are found in…",
+          "options": [
+            "Kano State",
+            "Borno State",
+            "Sokoto State",
+            "Ondo State"
+          ],
+          "answer": 3,
+          "hint": "Location.",
+          "explain": "Ondo."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Tin and columbite are…",
+          "options": [
+            "renewable like sunlight",
+            "crops",
+            "animals that breed",
+            "minerals that can run out"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Minerals are non-renewable."
+        },
+        {
+          "q": "Limestone in Nigeria is mainly used for…",
+          "options": [
+            "making plastic",
+            "cement production",
+            "making paper",
+            "jewellery"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cement factories use limestone."
+        },
+        {
+          "q": "Yankari Game Reserve is in…",
+          "options": [
+            "Lagos State",
+            "Bauchi State",
+            "Enugu State",
+            "Ogun State"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Yankari is in Bauchi."
+        },
+        {
+          "q": "Which helps conserve forests?",
+          "options": [
+            "bush burning",
+            "afforestation",
+            "illegal logging",
+            "overgrazing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Planting trees restores forests."
+        },
+        {
+          "q": "Jos is famous for mining…",
+          "options": [
+            "crude oil",
+            "coal",
+            "tin",
+            "gold"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Tin and columbite are mined on the Plateau."
+        },
+        {
+          "q": "Hunting endangered animals is…",
+          "options": [
+            "illegal and harmful",
+            "encouraged",
+            "a conservation method",
+            "required"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Endangered animals need protection."
+        },
+        {
+          "q": "Which state is a major producer of crude oil?",
+          "options": [
+            "Kano",
+            "Plateau",
+            "Rivers",
+            "Sokoto"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rivers is in the Niger Delta."
+        },
+        {
+          "q": "Using water wisely at home helps to…",
+          "options": [
+            "waste water",
+            "conserve water",
+            "cause flooding",
+            "pollute rivers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wise use conserves resources."
         }
       ]
     },
@@ -1887,6 +5810,224 @@
           "answer": 1,
           "hint": "Inputs.",
           "explain": "Raw materials."
+        },
+        {
+          "q": "Food security means…",
+          "options": [
+            "having no food",
+            "eating only rice",
+            "importing all food",
+            "everyone has enough safe, nutritious food"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Enough food."
+        },
+        {
+          "q": "Cocoa is grown mainly in the…",
+          "options": [
+            "far North",
+            "South-West",
+            "Sahel",
+            "North-East"
+          ],
+          "answer": 1,
+          "hint": "Crop.",
+          "explain": "South-West."
+        },
+        {
+          "q": "Groundnuts are grown mainly in the…",
+          "options": [
+            "coastal swamps",
+            "North",
+            "Lagos",
+            "rainforest only"
+          ],
+          "answer": 1,
+          "hint": "Crop.",
+          "explain": "North."
+        },
+        {
+          "q": "Storage silos help to…",
+          "options": [
+            "increase pests",
+            "spoil grain",
+            "reduce post-harvest losses",
+            "waste food"
+          ],
+          "answer": 2,
+          "hint": "Storage.",
+          "explain": "Less loss."
+        },
+        {
+          "q": "Fertilisers help to…",
+          "options": [
+            "kill all plants",
+            "dry the soil",
+            "increase crop yield",
+            "remove nutrients"
+          ],
+          "answer": 2,
+          "hint": "Input.",
+          "explain": "Yield."
+        },
+        {
+          "q": "Agriculture provides…",
+          "options": [
+            "only oil",
+            "only cars",
+            "nothing",
+            "food, jobs and raw materials"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Food and jobs."
+        },
+        {
+          "q": "Pests and diseases reduce…",
+          "options": [
+            "rainfall",
+            "temperature",
+            "crop yields",
+            "soil size"
+          ],
+          "answer": 2,
+          "hint": "Threat.",
+          "explain": "Yields."
+        },
+        {
+          "q": "Rubber is grown mainly in…",
+          "options": [
+            "Kano and Sokoto",
+            "Borno and Yobe",
+            "Kebbi",
+            "Edo and Delta"
+          ],
+          "answer": 3,
+          "hint": "Crop.",
+          "explain": "Edo/Delta."
+        },
+        {
+          "q": "Flooding affects food security by…",
+          "options": [
+            "increasing harvests",
+            "improving storage",
+            "lowering prices",
+            "destroying farms"
+          ],
+          "answer": 3,
+          "hint": "Threat.",
+          "explain": "Destroys crops."
+        },
+        {
+          "q": "Fish farming is called…",
+          "options": [
+            "horticulture",
+            "aquaculture",
+            "apiculture",
+            "floriculture"
+          ],
+          "answer": 1,
+          "hint": "Term.",
+          "explain": "Aquaculture."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a food crop?",
+          "options": [
+            "yam",
+            "cocoa",
+            "rubber",
+            "cotton"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yam is eaten."
+        },
+        {
+          "q": "Cotton is used as a raw material for…",
+          "options": [
+            "textiles",
+            "cement",
+            "fuel",
+            "glass"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cotton makes cloth."
+        },
+        {
+          "q": "A threat to food security in Nigeria is…",
+          "options": [
+            "insecurity in farming areas",
+            "irrigation",
+            "good storage",
+            "improved seeds"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Farmers flee unsafe areas."
+        },
+        {
+          "q": "Rearing bees for honey is…",
+          "options": [
+            "apiculture",
+            "aquaculture",
+            "horticulture",
+            "pisciculture"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Apiculture is bee-keeping."
+        },
+        {
+          "q": "Irrigation helps farmers to…",
+          "options": [
+            "stop farming",
+            "reduce yields",
+            "grow crops in the dry season",
+            "cause drought"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Water allows dry-season farming."
+        },
+        {
+          "q": "Improved seeds help to…",
+          "options": [
+            "reduce harvests",
+            "increase yields",
+            "spread pests",
+            "dry soil"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Better seeds yield more."
+        },
+        {
+          "q": "Cocoa is an example of a…",
+          "options": [
+            "cash crop",
+            "food crop only",
+            "fibre crop",
+            "timber"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cocoa is grown for sale."
+        },
+        {
+          "q": "Mechanised farming uses…",
+          "options": [
+            "only hoes",
+            "only cutlasses",
+            "tractors and machines",
+            "no tools"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Mechanisation uses machines."
         }
       ]
     },
@@ -1985,6 +6126,224 @@
           "answer": 2,
           "hint": "Future.",
           "explain": "Saving."
+        },
+        {
+          "q": "A problem of barter is…",
+          "options": [
+            "goods are hard to divide",
+            "money is too light",
+            "banks are open",
+            "prices are clear"
+          ],
+          "answer": 0,
+          "hint": "Barter.",
+          "explain": "Divisibility."
+        },
+        {
+          "q": "Cowrie shells were used as…",
+          "options": [
+            "food",
+            "clothing",
+            "weapons",
+            "money"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "Money."
+        },
+        {
+          "q": "A bank keeps people’s money…",
+          "options": [
+            "hidden from them forever",
+            "safe",
+            "for free spending by staff",
+            "in the market"
+          ],
+          "answer": 1,
+          "hint": "Role.",
+          "explain": "Safe."
+        },
+        {
+          "q": "Inflation means…",
+          "options": [
+            "a fall in prices",
+            "more jobs",
+            "less money printed",
+            "a general rise in prices"
+          ],
+          "answer": 3,
+          "hint": "Meaning.",
+          "explain": "Rising prices."
+        },
+        {
+          "q": "Saving helps people to…",
+          "options": [
+            "waste money",
+            "meet future needs",
+            "spend everything now",
+            "borrow more"
+          ],
+          "answer": 1,
+          "hint": "Purpose.",
+          "explain": "Future."
+        },
+        {
+          "q": "A supermarket is a type of…",
+          "options": [
+            "factory",
+            "retail shop",
+            "farm",
+            "bank"
+          ],
+          "answer": 1,
+          "hint": "Trade.",
+          "explain": "Retail."
+        },
+        {
+          "q": "Money must be acceptable, meaning…",
+          "options": [
+            "people agree to take it",
+            "it is very heavy",
+            "it can rot",
+            "it cannot be counted"
+          ],
+          "answer": 0,
+          "hint": "Quality.",
+          "explain": "Accepted."
+        },
+        {
+          "q": "Esusu/ajo is a…",
+          "options": [
+            "type of tax",
+            "bank loan",
+            "traditional savings system",
+            "market day"
+          ],
+          "answer": 2,
+          "hint": "Saving.",
+          "explain": "Rotating savings."
+        },
+        {
+          "q": "The Central Bank of Nigeria issues…",
+          "options": [
+            "cowries",
+            "stamps",
+            "passports",
+            "the naira"
+          ],
+          "answer": 3,
+          "hint": "Role.",
+          "explain": "Currency."
+        },
+        {
+          "q": "Kobo is a…",
+          "options": [
+            "foreign currency",
+            "type of tax",
+            "subunit of the naira",
+            "bank"
+          ],
+          "answer": 2,
+          "hint": "Currency.",
+          "explain": "100 kobo = ₦1."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many kobo make one naira?",
+          "options": [
+            "10",
+            "1,000",
+            "50",
+            "100"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "100 kobo = ₦1."
+        },
+        {
+          "q": "Which bank issues Nigeria’s currency?",
+          "options": [
+            "Central Bank of Nigeria",
+            "First Bank",
+            "World Bank",
+            "Bank of Industry"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The CBN issues the naira."
+        },
+        {
+          "q": "A rise in the general level of prices is…",
+          "options": [
+            "deflation",
+            "inflation",
+            "saving",
+            "barter"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Inflation reduces buying power."
+        },
+        {
+          "q": "A good quality of money is that it is…",
+          "options": [
+            "portable",
+            "perishable",
+            "heavy",
+            "easy to fake"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Money must be easy to carry."
+        },
+        {
+          "q": "Cowries were replaced by coins mainly because coins were…",
+          "options": [
+            "heavier",
+            "softer",
+            "edible",
+            "more durable and uniform"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Uniform coins are easier to count."
+        },
+        {
+          "q": "Putting money in a bank to earn interest is…",
+          "options": [
+            "spending",
+            "borrowing",
+            "bartering",
+            "saving"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Saving earns interest."
+        },
+        {
+          "q": "Trade within Nigeria is called…",
+          "options": [
+            "foreign trade",
+            "home trade",
+            "entrepôt trade",
+            "barter only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Home trade is domestic."
+        },
+        {
+          "q": "Rotating savings groups like esusu help members to…",
+          "options": [
+            "avoid saving",
+            "save and get lump sums",
+            "pay taxes",
+            "borrow from the CBN"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Members take turns collecting."
         }
       ]
     },
@@ -2083,6 +6442,224 @@
           "answer": 2,
           "hint": "After independence.",
           "explain": "1963."
+        },
+        {
+          "q": "The British governor who amalgamated Nigeria was…",
+          "options": [
+            "Herbert Macaulay",
+            "Tafawa Balewa",
+            "Lord Lugard",
+            "Obafemi Awolowo"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Lugard."
+        },
+        {
+          "q": "Nigeria’s first Prime Minister was…",
+          "options": [
+            "Nnamdi Azikiwe",
+            "Ahmadu Bello",
+            "Abubakar Tafawa Balewa",
+            "Yakubu Gowon"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Balewa."
+        },
+        {
+          "q": "The name \"Nigeria\" was suggested by…",
+          "options": [
+            "Flora Shaw",
+            "Lord Lugard",
+            "Mungo Park",
+            "Queen Victoria"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "Flora Shaw."
+        },
+        {
+          "q": "Lagos became a British colony in…",
+          "options": [
+            "1914",
+            "1960",
+            "1900",
+            "1861"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "1861."
+        },
+        {
+          "q": "Herbert Macaulay is called the…",
+          "options": [
+            "first president",
+            "first prime minister",
+            "father of Nigerian nationalism",
+            "first governor"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Nationalism."
+        },
+        {
+          "q": "Indirect rule worked best in the…",
+          "options": [
+            "South-East",
+            "South-West only",
+            "North",
+            "Niger Delta only"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "North."
+        },
+        {
+          "q": "Nationalists fought for…",
+          "options": [
+            "colonial rule",
+            "slavery",
+            "independence",
+            "division"
+          ],
+          "answer": 2,
+          "hint": "History.",
+          "explain": "Independence."
+        },
+        {
+          "q": "The Northern and Southern Protectorates were joined in…",
+          "options": [
+            "1914",
+            "1960",
+            "1900",
+            "1963"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "1914."
+        },
+        {
+          "q": "Nigeria’s independence day is…",
+          "options": [
+            "12 June",
+            "27 May",
+            "29 May",
+            "1 October"
+          ],
+          "answer": 3,
+          "hint": "Date.",
+          "explain": "1 October."
+        },
+        {
+          "q": "Before independence, Nigeria was a colony of…",
+          "options": [
+            "Britain",
+            "France",
+            "Portugal",
+            "Germany"
+          ],
+          "answer": 0,
+          "hint": "History.",
+          "explain": "Britain."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Nigeria became independent on…",
+          "options": [
+            "1 January 1914",
+            "12 June 1993",
+            "1 October 1960",
+            "29 May 1999"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Independence Day."
+        },
+        {
+          "q": "The Richards Constitution came into force in…",
+          "options": [
+            "1914",
+            "1960",
+            "1946",
+            "1979"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It created regional houses of assembly."
+        },
+        {
+          "q": "The name \"Nigeria\" comes from the…",
+          "options": [
+            "Sahara Desert",
+            "Atlantic Ocean",
+            "Lake Chad",
+            "River Niger"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "\"Niger area\"."
+        },
+        {
+          "q": "The first Premier of the Northern Region was…",
+          "options": [
+            "Obafemi Awolowo",
+            "Nnamdi Azikiwe",
+            "Herbert Macaulay",
+            "Ahmadu Bello"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Sardauna of Sokoto."
+        },
+        {
+          "q": "The joining of the Northern and Southern Protectorates is called…",
+          "options": [
+            "independence",
+            "partition",
+            "amalgamation",
+            "federation only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amalgamation was in 1914."
+        },
+        {
+          "q": "The first Premier of the Western Region was…",
+          "options": [
+            "Obafemi Awolowo",
+            "Ahmadu Bello",
+            "Michael Okpara",
+            "Tafawa Balewa"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Awolowo led the West."
+        },
+        {
+          "q": "Herbert Macaulay founded the…",
+          "options": [
+            "APC",
+            "PDP",
+            "NNDP (Nigerian National Democratic Party)",
+            "UPN"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "He founded the NNDP in 1923."
+        },
+        {
+          "q": "Indirect rule used…",
+          "options": [
+            "elected senators",
+            "military officers only",
+            "the UN",
+            "traditional rulers to govern"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The British ruled through chiefs."
         }
       ]
     },
@@ -2181,6 +6758,224 @@
           "answer": 0,
           "hint": "World Health.",
           "explain": "Health."
+        },
+        {
+          "q": "ECOWAS was created by the Treaty of…",
+          "options": [
+            "Lagos",
+            "Rome",
+            "Versailles",
+            "Addis Ababa"
+          ],
+          "answer": 0,
+          "hint": "Treaty.",
+          "explain": "Lagos, 1975."
+        },
+        {
+          "q": "The African Union was launched in…",
+          "options": [
+            "1963",
+            "1975",
+            "1945",
+            "2002"
+          ],
+          "answer": 3,
+          "hint": "Date.",
+          "explain": "2002."
+        },
+        {
+          "q": "The ILO is the UN agency for…",
+          "options": [
+            "food",
+            "health",
+            "labour and workers' rights",
+            "children only"
+          ],
+          "answer": 2,
+          "hint": "Agency.",
+          "explain": "Labour."
+        },
+        {
+          "q": "The Commonwealth is mainly made up of…",
+          "options": [
+            "former British colonies",
+            "French colonies",
+            "only African states",
+            "only Asian states"
+          ],
+          "answer": 0,
+          "hint": "Membership.",
+          "explain": "Ex-British colonies."
+        },
+        {
+          "q": "UNESCO deals with…",
+          "options": [
+            "health only",
+            "children only",
+            "education, science and culture",
+            "food only"
+          ],
+          "answer": 2,
+          "hint": "Agency.",
+          "explain": "Education."
+        },
+        {
+          "q": "The OAU was founded in…",
+          "options": [
+            "1945",
+            "1975",
+            "2002",
+            "1963"
+          ],
+          "answer": 3,
+          "hint": "Date.",
+          "explain": "1963."
+        },
+        {
+          "q": "ECOWAS aims to promote…",
+          "options": [
+            "world war",
+            "trade barriers",
+            "colonial rule",
+            "economic cooperation in West Africa"
+          ],
+          "answer": 3,
+          "hint": "Aim.",
+          "explain": "Cooperation."
+        },
+        {
+          "q": "The FAO deals with…",
+          "options": [
+            "food and agriculture",
+            "aviation",
+            "education",
+            "labour"
+          ],
+          "answer": 0,
+          "hint": "Agency.",
+          "explain": "Food."
+        },
+        {
+          "q": "The AU headquarters is in…",
+          "options": [
+            "Abuja",
+            "Accra",
+            "Addis Ababa",
+            "Nairobi"
+          ],
+          "answer": 2,
+          "hint": "Location.",
+          "explain": "Addis Ababa."
+        },
+        {
+          "q": "ECOMOG was the ECOWAS…",
+          "options": [
+            "peacekeeping force",
+            "bank",
+            "football team",
+            "parliament"
+          ],
+          "answer": 0,
+          "hint": "Body.",
+          "explain": "Peacekeepers."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Nigeria's capital moved from Lagos to Abuja in…",
+          "options": [
+            "1960",
+            "1975",
+            "2002",
+            "1991"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Abuja became the seat of government in 1991."
+        },
+        {
+          "q": "How many member states founded ECOWAS in 1975?",
+          "options": [
+            "5",
+            "36",
+            "54",
+            "15"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Fifteen West African states signed."
+        },
+        {
+          "q": "The UN agency that deals with health is the…",
+          "options": [
+            "UNICEF",
+            "FAO",
+            "UNESCO",
+            "WHO"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "WHO = World Health Organization."
+        },
+        {
+          "q": "OPEC is an organisation of…",
+          "options": [
+            "oil-exporting countries",
+            "cocoa farmers",
+            "West African armies",
+            "football clubs"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nigeria joined OPEC in 1971."
+        },
+        {
+          "q": "The Commonwealth is headed by…",
+          "options": [
+            "the UN Secretary-General",
+            "the AU chairman",
+            "the British monarch",
+            "the ECOWAS president"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The monarch heads the Commonwealth."
+        },
+        {
+          "q": "The UN agency for food and agriculture is…",
+          "options": [
+            "WHO",
+            "FAO",
+            "UNICEF",
+            "ILO"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "FAO = Food and Agriculture Organization."
+        },
+        {
+          "q": "ECOWAS peacekeeping troops were called…",
+          "options": [
+            "NATO",
+            "UNICEF",
+            "ECOMOG",
+            "OPEC"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "ECOMOG kept peace in Liberia and Sierra Leone."
+        },
+        {
+          "q": "A benefit of ECOWAS to Nigerians is…",
+          "options": [
+            "free food",
+            "free cars",
+            "free movement within West Africa",
+            "no taxes"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "ECOWAS citizens move freely."
         }
       ]
     },
@@ -2279,6 +7074,224 @@
           "answer": 2,
           "hint": "Real.",
           "explain": "Ground distance."
+        },
+        {
+          "q": "The four cardinal points are north, south, east and…",
+          "options": [
+            "north-east",
+            "up",
+            "centre",
+            "west"
+          ],
+          "answer": 3,
+          "hint": "Directions.",
+          "explain": "West."
+        },
+        {
+          "q": "The direction opposite south-west is…",
+          "options": [
+            "south-east",
+            "north-west",
+            "west",
+            "north-east"
+          ],
+          "answer": 3,
+          "hint": "Opposite.",
+          "explain": "NE."
+        },
+        {
+          "q": "On 1 : 100,000, 3 cm represents…",
+          "options": [
+            "30 km",
+            "300 m",
+            "3 km",
+            "0.3 km"
+          ],
+          "answer": 2,
+          "hint": "300,000 cm.",
+          "explain": "3 km."
+        },
+        {
+          "q": "A grid reference gives…",
+          "options": [
+            "the scale",
+            "the title",
+            "the location of a place on a map",
+            "the weather"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Location."
+        },
+        {
+          "q": "Contour lines show…",
+          "options": [
+            "roads",
+            "height of the land",
+            "rivers only",
+            "population"
+          ],
+          "answer": 1,
+          "hint": "Relief.",
+          "explain": "Height."
+        },
+        {
+          "q": "The north arrow shows…",
+          "options": [
+            "scale",
+            "height",
+            "direction",
+            "the key"
+          ],
+          "answer": 2,
+          "hint": "Use.",
+          "explain": "Direction."
+        },
+        {
+          "q": "Eastings are read…",
+          "options": [
+            "after northings",
+            "never",
+            "before northings",
+            "only on globes"
+          ],
+          "answer": 2,
+          "hint": "Grid.",
+          "explain": "Eastings first."
+        },
+        {
+          "q": "Closely spaced contour lines show a…",
+          "options": [
+            "gentle slope",
+            "flat land",
+            "steep slope",
+            "sea"
+          ],
+          "answer": 2,
+          "hint": "Relief.",
+          "explain": "Steep."
+        },
+        {
+          "q": "A map’s title tells you…",
+          "options": [
+            "the scale only",
+            "the north arrow",
+            "what the map shows",
+            "grid numbers"
+          ],
+          "answer": 2,
+          "hint": "Element.",
+          "explain": "Subject."
+        },
+        {
+          "q": "The direction between south and west is…",
+          "options": [
+            "south-west",
+            "south-east",
+            "north-west",
+            "north-east"
+          ],
+          "answer": 0,
+          "hint": "Directions.",
+          "explain": "SW."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The direction opposite north-west is…",
+          "options": [
+            "south-west",
+            "north-east",
+            "south-east",
+            "east"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Opposite points."
+        },
+        {
+          "q": "On a 1 : 25,000 map, 4 cm represents…",
+          "options": [
+            "1 km",
+            "4 km",
+            "100 m",
+            "10 km"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "100,000 cm = 1 km."
+        },
+        {
+          "q": "Lines joining places of equal height are…",
+          "options": [
+            "grid lines",
+            "contour lines",
+            "roads",
+            "boundaries"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Contours show height."
+        },
+        {
+          "q": "When giving a grid reference you read…",
+          "options": [
+            "eastings first, then northings",
+            "northings first",
+            "only northings",
+            "only eastings"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "\"Along the corridor, then up the stairs.\""
+        },
+        {
+          "q": "Widely spaced contour lines show…",
+          "options": [
+            "a cliff",
+            "a steep slope",
+            "a river",
+            "a gentle slope"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Wide spacing = gentle."
+        },
+        {
+          "q": "The direction between north and west is…",
+          "options": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "NW is between N and W."
+        },
+        {
+          "q": "A map element that shows how distance is reduced is the…",
+          "options": [
+            "key",
+            "scale",
+            "title",
+            "legend only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Scale compares distances."
+        },
+        {
+          "q": "5 cm on a 1 : 50,000 map represents…",
+          "options": [
+            "25 km",
+            "2.5 km",
+            "250 m",
+            "5 km"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "250,000 cm = 2.5 km."
         }
       ]
     },
@@ -2377,6 +7390,224 @@
           "answer": 0,
           "hint": "Universal.",
           "explain": "Every human."
+        },
+        {
+          "q": "Human rights are…",
+          "options": [
+            "privileges for leaders only",
+            "rights every person has because they are human",
+            "rights for adults only",
+            "rights for the rich"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Universal."
+        },
+        {
+          "q": "The Universal Declaration of Human Rights was adopted in…",
+          "options": [
+            "1960",
+            "1948",
+            "1999",
+            "1914"
+          ],
+          "answer": 1,
+          "hint": "Date.",
+          "explain": "1948."
+        },
+        {
+          "q": "Girls and boys should have equal access to…",
+          "options": [
+            "different laws",
+            "fewer rights",
+            "no school",
+            "education"
+          ],
+          "answer": 3,
+          "hint": "Equality.",
+          "explain": "Education."
+        },
+        {
+          "q": "Discrimination based on sex is…",
+          "options": [
+            "gender equality",
+            "gender discrimination",
+            "tolerance",
+            "fairness"
+          ],
+          "answer": 1,
+          "hint": "Meaning.",
+          "explain": "Discrimination."
+        },
+        {
+          "q": "Female genital mutilation is…",
+          "options": [
+            "a harmful practice",
+            "a health benefit",
+            "a right",
+            "education"
+          ],
+          "answer": 0,
+          "hint": "Harmful.",
+          "explain": "Harmful."
+        },
+        {
+          "q": "The right to education helps people to…",
+          "options": [
+            "stay poor",
+            "avoid work",
+            "develop their potential",
+            "lose rights"
+          ],
+          "answer": 2,
+          "hint": "Benefit.",
+          "explain": "Development."
+        },
+        {
+          "q": "Human rights abuses should be reported to…",
+          "options": [
+            "the abuser",
+            "no one",
+            "the NHRC or the police",
+            "social media only"
+          ],
+          "answer": 2,
+          "hint": "Action.",
+          "explain": "Authorities."
+        },
+        {
+          "q": "The right to dignity protects people from…",
+          "options": [
+            "voting",
+            "education",
+            "torture and inhuman treatment",
+            "work"
+          ],
+          "answer": 2,
+          "hint": "Right.",
+          "explain": "Dignity."
+        },
+        {
+          "q": "Women in leadership positions show…",
+          "options": [
+            "gender inclusion",
+            "discrimination",
+            "inequality",
+            "exclusion"
+          ],
+          "answer": 0,
+          "hint": "Equality.",
+          "explain": "Inclusion."
+        },
+        {
+          "q": "Domestic violence is…",
+          "options": [
+            "a family tradition",
+            "acceptable",
+            "a crime",
+            "a right"
+          ],
+          "answer": 2,
+          "hint": "Law.",
+          "explain": "Crime."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Human rights in Nigeria are protected by the…",
+          "options": [
+            "market union",
+            "Constitution",
+            "school rules",
+            "town crier"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Chapter IV guarantees rights."
+        },
+        {
+          "q": "Equal opportunities for boys and girls is…",
+          "options": [
+            "gender discrimination",
+            "tribalism",
+            "gender equality",
+            "nepotism"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Equality means fairness."
+        },
+        {
+          "q": "Denying a girl education because she is female is…",
+          "options": [
+            "gender equality",
+            "tolerance",
+            "fairness",
+            "gender discrimination"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It treats her unfairly."
+        },
+        {
+          "q": "The Violence Against Persons (Prohibition) Act was passed in…",
+          "options": [
+            "1960",
+            "1999",
+            "2015",
+            "2003"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The VAPP Act is from 2015."
+        },
+        {
+          "q": "The Universal Declaration of Human Rights was made by the…",
+          "options": [
+            "ECOWAS",
+            "AU",
+            "Commonwealth",
+            "United Nations"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The UN adopted it in 1948."
+        },
+        {
+          "q": "Which is a human right?",
+          "options": [
+            "the right to steal",
+            "the right to bully",
+            "the right to cheat",
+            "freedom of thought"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Freedom of thought is a right."
+        },
+        {
+          "q": "A harmful traditional practice is…",
+          "options": [
+            "child marriage",
+            "education",
+            "immunisation",
+            "voting"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Child marriage harms girls."
+        },
+        {
+          "q": "Child labour violates a child's right to…",
+          "options": [
+            "vote",
+            "drive",
+            "education and play",
+            "marry"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Children should be in school."
         }
       ]
     }

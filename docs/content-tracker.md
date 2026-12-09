@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **8180** StudyMate practice · **2880** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **8420** StudyMate practice · **3072** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -285,7 +285,7 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **French** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 
 <details><summary><b>Basic Science</b> (Middle School) — ✅ Complete · 24 topics</summary>
 
@@ -555,32 +555,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Social environment | 25 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Culture and socialisation | 25 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Citizenship and government | 25 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Social issues | 25 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Economic activities | 25 min | ✅ | 5 | — | ✅ Complete |
-| 6 | National unity | 25 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Physical environment | 20 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Population and census | 20 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Social groups | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Marriage | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Nigerian cultural heritage | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Religion and society | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Transport and communication | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Social problems: drug abuse | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Social problems: crime and poverty | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Leadership and followership | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Science, technology and society | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Resources and their conservation | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Agriculture and food security | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | Trade and money in society | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Nigeria's colonial history and independence | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Regional and international organisations | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Map reading basics | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Human rights and gender equality | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Social environment | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Culture and socialisation | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Citizenship and government | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Social issues | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Economic activities | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | National unity | 25 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Physical environment | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Population and census | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Social groups | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Marriage | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Nigerian cultural heritage | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Religion and society | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Transport and communication | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Social problems: drug abuse | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Social problems: crime and poverty | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Leadership and followership | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Science, technology and society | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Resources and their conservation | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Agriculture and food security | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | Trade and money in society | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Nigeria's colonial history and independence | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Regional and international organisations | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Map reading basics | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Human rights and gender equality | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
