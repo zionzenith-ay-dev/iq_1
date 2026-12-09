@@ -1,0 +1,456 @@
+# whole-numbers-and-number-bases
+P HCF of 18 and 30? | 6 | 3 ~ 90 ~ 12 | Common factors. | 6.
+P LCM of 6 and 9? | 18 | 3 ~ 54 ~ 36 | Multiples. | 18.
+P Convert 1011₂ to base ten. | 11 | 1,011 ~ 9 ~ 13 | 8+2+1. | 11.
+P Write 13 in base two. | 1101 | 1011 ~ 1110 ~ 1001 | 8+4+1. | 1101.
+P How many factors does 12 have? | 6 | 4 ~ 5 ~ 12 | 1,2,3,4,6,12. | 6.
+P Which is a multiple of 7? | 49 | 27 ~ 17 ~ 71 | 7×7. | 49.
+P The smallest prime number is… | 2 | 1 ~ 0 ~ 3 | Prime. | 2.
+P Convert 10000₂ to base ten. | 16 | 10 ~ 32 ~ 8 | Place values. | 16.
+P Write 20 in base two. | 10100 | 10010 ~ 11000 ~ 10110 | 16+4. | 10100.
+P 1 is… | neither prime nor composite | prime ~ composite ~ even | Definition. | Neither.
+Q HCF of 16 and 40? | 8 | 4 ~ 80 ~ 2 | 8 divides both.
+Q LCM of 4 and 6? | 12 | 24 ~ 2 ~ 10 | 12 is the first common multiple.
+Q Convert 1110₂ to base ten. | 14 | 12 ~ 7 ~ 15 | 8 + 4 + 2 = 14.
+Q Write 11 in base two. | 1011 | 1101 ~ 111 ~ 1110 | 8 + 2 + 1 = 11.
+Q How many prime numbers are there between 10 and 20? | 4 | 3 ~ 5 ~ 6 | 11, 13, 17, 19.
+Q Which number is a factor of 36 but not of 24? | 9 | 6 ~ 12 ~ 4 | 9 divides 36 only.
+Q Convert 100101₂ to base ten. | 37 | 35 ~ 41 ~ 33 | 32 + 4 + 1 = 37.
+Q Which is a composite number? | 21 | 13 ~ 17 ~ 23 | 21 = 3 × 7.
+# fractions-decimals-and-percentages
+P 1/4 + 2/3 = ? | 11/12 | 3/7 ~ 3/12 ~ 2/12 | LCD 12. | 3/12 + 8/12.
+P 5/6 − 1/3 = ? | 1/2 | 4/3 ~ 4/6 ~ 2/3 | LCD 6. | 5/6 − 2/6 = 3/6.
+P 2/3 × 9/10 = ? | 3/5 | 18/13 ~ 11/13 ~ 2/5 | Multiply. | 18/30.
+P Write 0.6 as a fraction in lowest terms. | 3/5 | 6/100 ~ 60/10 ~ 1/6 | Tenths. | 6/10.
+P What is 15% of 200? | 30 | 15 ~ 20 ~ 300 | ÷100 ×15. | 30.
+P Express 3/8 as a decimal. | 0.375 | 0.38 ~ 0.83 ~ 3.8 | Divide. | 0.375.
+P Express 0.45 as a percentage. | 45% | 4.5% ~ 0.45% ~ 450% | ×100. | 45%.
+P 1 1/2 + 2 1/4 = ? | 3 3/4 | 3 2/6 ~ 3 1/4 ~ 4 | Mixed numbers. | 3¾.
+P 4/5 ÷ 2 = ? | 2/5 | 8/5 ~ 4/3 ~ 2 | Divide. | 2/5.
+P Which is largest? | 0.7 | 2/3 ~ 65% ~ 0.65 | Compare. | 0.7.
+Q 1/2 + 1/5 = ? | 7/10 | 2/7 ~ 2/10 ~ 1/7 | 5/10 + 2/10 = 7/10.
+Q 2/5 ÷ 4/5 = ? | 1/2 | 8/25 ~ 2 ~ 6/5 | 2/5 × 5/4 = 1/2.
+Q What is 25% of 360? | 90 | 25 ~ 9 ~ 120 | 360 ÷ 4 = 90.
+Q Express 9/25 as a percentage. | 36% | 9% ~ 25% ~ 34% | 9/25 = 36/100.
+Q Write 0.125 as a fraction in its lowest terms. | 1/8 | 1/4 ~ 125/100 ~ 12/5 | 125/1000 = 1/8.
+Q 3/4 of 48 = ? | 36 | 12 ~ 32 ~ 64 | 48 ÷ 4 × 3 = 36.
+Q 2 1/3 − 1 1/2 = ? | 5/6 | 1 1/6 ~ 1/6 ~ 1 5/6 | 14/6 − 9/6 = 5/6.
+Q Which is smallest? | 0.35 | 2/5 ~ 38% ~ 0.4 | 0.35 < 0.38 < 0.4.
+# ratio-proportion-and-rates
+P Simplify 12 : 18. | 2 : 3 | 3 : 2 ~ 4 : 6 only ~ 6 : 9 | ÷6. | 2 : 3.
+P If 3 pens cost ₦450, how much do 7 cost? | ₦1,050 | ₦1,350 ~ ₦900 ~ ₦3,150 | Unit price ₦150. | ₦1,050.
+P A cyclist covers 45 km in 3 hours. Speed? | 15 km/h | 135 km/h ~ 48 km/h ~ 42 km/h | d ÷ t. | 15.
+P Share ₦600 in the ratio 1 : 2. Larger share? | ₦400 | ₦200 ~ ₦300 ~ ₦600 | 3 parts. | 400.
+P At 60 km/h, how far in 2.5 hours? | 150 km | 24 km ~ 62.5 km ~ 120 km | s × t. | 150.
+P Simplify 0.5 : 2. | 1 : 4 | 5 : 2 ~ 1 : 2 ~ 2 : 5 | ×2. | 1 : 4.
+P 5 workers take 12 days. How long for 10 workers (same rate)? | 6 days | 24 days ~ 10 days ~ 12 days | Inverse. | 6.
+P A map scale is 1 : 50,000. 2 cm on the map is… | 1 km | 10 km ~ 100 m ~ 50 km | 100,000 cm. | 1 km.
+P Rice costs ₦1,200 for 2 kg. Cost per kg? | ₦600 | ₦2,400 ~ ₦1,200 ~ ₦300 | Unit rate. | 600.
+P Divide 45 in the ratio 2 : 3. Smaller share? | 18 | 27 ~ 15 ~ 9 | 5 parts of 9. | 18.
+Q Simplify 21 : 35. | 3 : 5 | 5 : 3 ~ 7 : 5 ~ 3 : 7 | Divide both by 7.
+Q If 5 exercise books cost ₦750, how much do 8 cost? | ₦1,200 | ₦1,500 ~ ₦1,050 ~ ₦6,000 | ₦150 each × 8.
+Q A bus travels 180 km at 60 km/h. How long does it take? | 3 hours | 2 hours ~ 4 hours ~ 120 hours | 180 ÷ 60 = 3.
+Q Share ₦1,000 in the ratio 2 : 3. Smaller share? | ₦400 | ₦600 ~ ₦500 ~ ₦200 | 1,000 ÷ 5 × 2 = 400.
+Q 4 taps fill a tank in 6 hours. How long for 8 taps? | 3 hours | 12 hours ~ 6 hours ~ 2 hours | Inverse proportion.
+Q A runner covers 400 m in 50 s. Speed? | 8 m/s | 20 m/s ~ 450 m/s ~ 12.5 m/s | 400 ÷ 50 = 8.
+Q On a 1 : 25,000 map, 4 cm represents… | 1 km | 4 km ~ 100 m ~ 25 km | 100,000 cm = 1 km.
+Q Petrol costs ₦700 per litre. Cost of 15 litres? | ₦10,500 | ₦7,500 ~ ₦1,050 ~ ₦715 | 700 × 15.
+# algebraic-expressions
+P Simplify 5y + 2y − y. | 6y | 8y ~ 7y ~ 6 | Collect. | 6y.
+P Expand 3(a + 4). | 3a + 12 | 3a + 4 ~ a + 12 ~ 3a + 7 | Multiply both. | 3a + 12.
+P If x = 3, find 2x² . | 18 | 36 ~ 12 ~ 9 | Square first. | 2 × 9.
+P Simplify 4a × 3b. | 12ab | 7ab ~ 12a + b ~ 43ab | Multiply. | 12ab.
+P Write "5 less than t" as an expression. | t − 5 | 5 − t ~ 5t ~ t + 5 | Order. | t − 5.
+P Simplify 3m + 2n + m − n. | 4m + n | 4m + 3n ~ 5mn ~ 3m + n | Like terms. | 4m + n.
+P If a = 2 and b = 5, find ab − a. | 8 | 10 ~ 3 ~ 12 | Substitute. | 10 − 2.
+P Expand −(x − 4). | −x + 4 | −x − 4 ~ x − 4 ~ x + 4 | Sign change. | −x + 4.
+P Simplify 12k ÷ 4. | 3k | 8k ~ 48k ~ 3 | Divide. | 3k.
+P The coefficient of x in 7x + 2 is… | 7 | 2 ~ x ~ 9 | Number in front. | 7.
+Q Simplify 9a − 4a + 3. | 5a + 3 | 8a ~ 13a + 3 ~ 5a − 3 | Collect like terms.
+Q Expand 5(2k + 1). | 10k + 5 | 10k + 1 ~ 7k + 5 ~ 2k + 5 | Multiply each term.
+Q If q = 4, find 5q + 2. | 22 | 11 ~ 20 ~ 54 | 5 × 4 + 2 = 22.
+Q Simplify 2x × 5x. | 10x² | 7x ~ 10x ~ 7x² | x × x = x².
+Q Write "the product of 3 and m, minus 2". | 3m − 2 | 3 − 2m ~ 3(m − 2) ~ m − 6 | Product first.
+Q If x = −2, find x² + 1. | 5 | −3 ~ 3 ~ −5 | (−2)² = 4.
+Q Expand 2(3p − q) . | 6p − 2q | 6p − q ~ 5p − 2q ~ 3p − 2q | Multiply both terms.
+Q Simplify 6xy − 2xy. | 4xy | 8xy ~ 4 ~ 3xy | Like terms subtract.
+# linear-equations-and-inequalities
+P Solve x − 7 = 12. | 19 | 5 ~ −5 ~ 84 | Add 7. | 19.
+P Solve 3y = 27. | 9 | 24 ~ 30 ~ 81 | ÷3. | 9.
+P Solve 5x + 2 = 37. | 7 | 8 ~ 6 ~ 35 | −2, ÷5. | 7.
+P Solve a/4 = 6. | 24 | 1.5 ~ 10 ~ 2 | ×4. | 24.
+P Solve 2x − 3 < 9. | x < 6 | x > 6 ~ x < 3 ~ x < 12 | Add 3, ÷2. | x < 6.
+P Twice a number is 34. The number is: | 17 | 68 ~ 32 ~ 36 | ÷2. | 17.
+P Solve 3(x + 2) = 21. | 5 | 7 ~ 6 ~ 9 | Expand or divide. | x + 2 = 7.
+P Solve −2x > 8. | x < −4 | x > −4 ~ x > 4 ~ x < 4 | Flip. | x < −4.
+P Solve 7 − x = 2. | 5 | 9 ~ −5 ~ 3 | Rearrange. | 5.
+P A number plus 15 equals 40. The number is: | 25 | 55 ~ 35 ~ 15 | Subtract. | 25.
+Q Solve x + 14 = 31. | 17 | 45 ~ 15 ~ 27 | Subtract 14.
+Q Solve 6y + 4 = 40. | 6 | 7 ~ 36 ~ 4 | 6y = 36.
+Q Solve m/5 = 9. | 45 | 14 ~ 4 ~ 1.8 | Multiply by 5.
+Q Solve 3x − 1 ≥ 11. | x ≥ 4 | x ≤ 4 ~ x ≥ 10/3 ~ x ≥ 12 | 3x ≥ 12.
+Q Three times a number, minus 4, is 23. The number is: | 9 | 7 ~ 27 ~ 19 | 3n = 27.
+Q Solve 4(x − 1) = 20. | 6 | 4 ~ 5 ~ 21 | x − 1 = 5.
+Q Solve −3x < 12. | x > −4 | x < −4 ~ x > 4 ~ x < 4 | Dividing by −3 flips the sign.
+Q Solve 10 − 2x = 4. | 3 | 7 ~ −3 ~ 2 | 2x = 6.
+# geometry-and-constructions
+P Angles on a straight line are 3x and 60°. Find x. | 40° | 120° ~ 20° ~ 60° | 180 − 60 = 120. | x = 40.
+P Sum of interior angles of a hexagon? | 720° | 540° ~ 360° ~ 1,080° | (6−2)×180. | 720°.
+P Each angle of an equilateral triangle is… | 60° | 90° ~ 45° ~ 120° | 180 ÷ 3. | 60°.
+P Angles around a point add up to… | 360° | 180° ~ 90° ~ 270° | Full turn. | 360°.
+P Corresponding angles on parallel lines are… | equal | supplementary ~ 90° ~ unequal | F-shape. | Equal.
+P Two angles of a triangle are 45° and 65°. The third is: | 70° | 80° ~ 110° ~ 60° | 180 − 110. | 70°.
+P An angle of 135° is… | obtuse | acute ~ reflex ~ right | Type. | Obtuse.
+P Bisecting a 90° angle gives… | 45° | 30° ~ 60° ~ 180° | Half. | 45°.
+P Complementary angles add up to… | 90° | 180° ~ 360° ~ 45° | Definition. | 90°.
+P Each interior angle of a regular octagon is… | 135° | 120° ~ 144° ~ 108° | 1080 ÷ 8. | 135°.
+Q Angles on a straight line are x and 72°. Find x. | 108° | 18° ~ 72° ~ 288° | 180 − 72 = 108.
+Q Sum of interior angles of an octagon? | 1,080° | 720° ~ 900° ~ 1,440° | (8 − 2) × 180.
+Q Supplementary angles add up to… | 180° | 90° ~ 360° ~ 270° | Supplementary = 180°.
+Q An angle of 250° is… | reflex | obtuse ~ acute ~ straight | Over 180° is reflex.
+Q Two angles of a triangle are 90° and 35°. The third is: | 55° | 65° ~ 45° ~ 125° | 180 − 125 = 55.
+Q Bisecting a 60° angle gives… | 30° | 15° ~ 45° ~ 120° | 60 ÷ 2 = 30.
+Q Alternate angles on parallel lines form a… | Z-shape | F-shape ~ C-shape ~ X-shape | Alternate angles make a Z.
+Q Each interior angle of a regular hexagon is… | 120° | 108° ~ 135° ~ 60° | 720 ÷ 6 = 120.
+# mensuration
+P Area of a rectangle 9 cm by 4 cm? | 36 cm² | 26 cm² ~ 13 cm² ~ 36 cm | l × w. | 36.
+P Perimeter of a square with side 7 cm? | 28 cm | 49 cm ~ 14 cm ~ 21 cm | 4s. | 28.
+P Area of a circle with radius 7 cm (π = 22/7)? | 154 cm² | 44 cm² ~ 22 cm² ~ 308 cm² | πr². | 154.
+P Volume of a cube with edge 4 cm? | 64 cm³ | 16 cm³ ~ 48 cm³ ~ 12 cm³ | s³. | 64.
+P Area of a parallelogram with base 8 m and height 5 m? | 40 m² | 20 m² ~ 13 m² ~ 26 m² | b × h. | 40.
+P Circumference of a circle with radius 21 cm (π = 22/7)? | 132 cm | 66 cm ~ 1,386 cm ~ 264 cm | 2πr. | 132.
+P 1 m² = ? cm² | 10,000 | 100 ~ 1,000 ~ 1,000,000 | 100 × 100. | 10,000.
+P Volume of a cuboid 10 cm × 5 cm × 2 cm? | 100 cm³ | 17 cm³ ~ 50 cm³ ~ 80 cm³ | l×w×h. | 100.
+P Area of a triangle with base 12 m and height 5 m? | 30 m² | 60 m² ~ 17 m² ~ 15 m² | ½bh. | 30.
+P 1 litre = ? cm³ | 1,000 | 100 ~ 10 ~ 10,000 | Capacity. | 1,000.
+Q Area of a square with side 11 cm? | 121 cm² | 44 cm² ~ 22 cm² ~ 110 cm² | 11 × 11.
+Q Perimeter of a rectangle 8 m by 3 m? | 22 m | 24 m ~ 11 m ~ 16 m | 2(8 + 3) = 22.
+Q Circumference of a circle with diameter 7 cm (π = 22/7)? | 22 cm | 44 cm ~ 154 cm ~ 38.5 cm | πd = 22.
+Q Area of a circle with radius 14 cm (π = 22/7)? | 616 cm² | 88 cm² ~ 308 cm² ~ 154 cm² | 22/7 × 196.
+Q Volume of a cube with edge 5 cm? | 125 cm³ | 25 cm³ ~ 15 cm³ ~ 150 cm³ | 5³ = 125.
+Q Area of a triangle with base 9 cm and height 8 cm? | 36 cm² | 72 cm² ~ 17 cm² ~ 34 cm² | ½ × 9 × 8.
+Q A tank holds 3,000 cm³. How many litres is that? | 3 | 30 ~ 0.3 ~ 300 | 1,000 cm³ = 1 litre.
+Q Volume of a cylinder with radius 7 cm and height 4 cm (π = 22/7)? | 616 cm³ | 88 cm³ ~ 176 cm³ ~ 154 cm³ | 154 × 4.
+# statistics-and-probability
+P Range of 4, 9, 2, 15, 7? | 13 | 15 ~ 11 ~ 9 | Max − min. | 15 − 2.
+P Mean of 3, 5, 7, 9, 11? | 7 | 35 ~ 5 ~ 9 | Sum ÷ 5. | 35 ÷ 5.
+P Median of 2, 8, 4, 6? | 5 | 4 ~ 6 ~ 20 | Average of middle two. | (4+6)/2.
+P A die is rolled. P(even)? | 1/2 | 1/6 ~ 1/3 ~ 2/3 | 3 of 6. | 1/2.
+P A bag has 3 red and 5 blue balls. P(red)? | 3/8 | 3/5 ~ 5/8 ~ 1/3 | 3 of 8. | 3/8.
+P Mode of 1, 4, 4, 5, 5, 5, 6? | 5 | 4 ~ 6 ~ 30 | Most frequent. | 5.
+P The probability of an impossible event is… | 0 | 1 ~ 0.5 ~ −1 | Scale. | 0.
+P A die is rolled. P(number greater than 4)? | 1/3 | 1/6 ~ 1/2 ~ 2/3 | 5, 6. | 2/6.
+P Total of 5 numbers is 60. Mean? | 12 | 300 ~ 55 ~ 65 | ÷5. | 12.
+P Which graph uses sectors of a circle? | pie chart | bar chart ~ line graph ~ histogram | Shape. | Pie.
+Q Range of 12, 5, 20, 8? | 15 | 20 ~ 12 ~ 8 | 20 − 5 = 15.
+Q Mean of 6, 8, 10? | 8 | 24 ~ 6 ~ 10 | 24 ÷ 3 = 8.
+Q Median of 3, 9, 1, 7, 5, 11? | 6 | 5 ~ 7 ~ 36 | Sorted: 1,3,5,7,9,11 → (5+7)/2.
+Q A die is rolled. P(3)? | 1/6 | 1/3 ~ 1/2 ~ 3/6 | One outcome of six.
+Q A box has 4 green and 6 yellow pens. P(yellow)? | 3/5 | 2/5 ~ 6/4 ~ 1/6 | 6/10 = 3/5.
+Q The probability of a certain event is… | 1 | 0 ~ 0.5 ~ 100 | Certain = 1.
+Q P(win) = 0.15. P(not win) = | 0.85 | 0.15 ~ 0.75 ~ 1.15 | 1 − 0.15.
+Q Mode of 2, 3, 3, 7, 7, 7, 9? | 7 | 3 ~ 9 ~ 2 | 7 appears most.
+# everyday-arithmetic
+P Cost ₦5,000, selling price ₦6,000. Profit %? | 20% | 10% ~ 16.7% ~ 25% | Profit/cost. | 1,000/5,000.
+P Simple interest on ₦20,000 at 5% for 3 years? | ₦3,000 | ₦1,000 ~ ₦300 ~ ₦6,000 | PRT/100. | 3,000.
+P A ₦2,500 item has a 10% discount. Sale price? | ₦2,250 | ₦2,000 ~ ₦250 ~ ₦2,400 | −250. | 2,250.
+P 7.5% VAT on ₦10,000 is… | ₦750 | ₦75 ~ ₦7,500 ~ ₦10,750 | VAT amount. | 750.
+P Cost ₦4,000, sold at ₦3,200. Loss %? | 20% | 25% ~ 8% ~ 80% | 800/4,000. | 20%.
+P A worker earns ₦1,500 per day. Pay for 22 days? | ₦33,000 | ₦30,000 ~ ₦3,300 ~ ₦22,000 | Multiply. | 33,000.
+P Selling price ₦1,320 after 10% profit. Cost price? | ₦1,200 | ₦1,188 ~ ₦1,320 ~ ₦1,452 | ÷1.1. | 1,200.
+P Amount after ₦5,000 at 10% simple interest for 1 year? | ₦5,500 | ₦500 ~ ₦5,050 ~ ₦6,000 | P + I. | 5,500.
+P A family spends ₦30,000 of ₦120,000 on food. Percentage? | 25% | 30% ~ 4% ~ 40% | Fraction. | 1/4.
+P Commission of 5% on sales of ₦80,000? | ₦4,000 | ₦400 ~ ₦8,000 ~ ₦5,000 | 5%. | 4,000.
+Q Cost ₦6,000, sold for ₦7,500. Profit %? | 25% | 20% ~ 15% ~ 1,500% | 1,500 ÷ 6,000 × 100.
+Q Simple interest on ₦15,000 at 8% for 2 years? | ₦2,400 | ₦1,200 ~ ₦2,000 ~ ₦240 | 15,000 × 8 × 2 ÷ 100.
+Q A ₦8,000 dress has a 25% discount. Sale price? | ₦6,000 | ₦2,000 ~ ₦7,750 ~ ₦7,975 | 8,000 − 2,000.
+Q Add 7.5% VAT to ₦2,000. | ₦2,150 | ₦2,075 ~ ₦2,750 ~ ₦150 | 2,000 × 1.075.
+Q Cost ₦2,500, sold for ₦2,000. Loss %? | 20% | 25% ~ 5% ~ 50% | 500 ÷ 2,500.
+Q A ₦12,000 phone is paid in 4 equal monthly instalments. Each instalment? | ₦3,000 | ₦4,000 ~ ₦48,000 ~ ₦2,400 | 12,000 ÷ 4.
+Q 10% commission on a ₦45,000 sale is… | ₦4,500 | ₦450 ~ ₦45 ~ ₦9,000 | 45,000 ÷ 10.
+Q Amount after ₦10,000 at 6% simple interest for 3 years? | ₦11,800 | ₦1,800 ~ ₦10,600 ~ ₦13,000 | I = 1,800.
+# directed-numbers
+P −4 + 9 = | 5 | −13 ~ 13 ~ −5 | Add. | 5.
+P −3 − 5 = | −8 | 2 ~ −2 ~ 8 | Further below zero. | −8.
+P (−6) × 4 = | −24 | 24 ~ −10 ~ 2 | Different signs. | −24.
+P (−18) ÷ (−3) = | 6 | −6 ~ 15 ~ −15 | Same signs. | 6.
+P 2 − 9 = | −7 | 7 ~ 11 ~ −11 | Subtract. | −7.
+P −10 + (−5) = | −15 | −5 ~ 5 ~ 15 | Add negative. | −15.
+P The temperature is −2 °C and rises by 7 °C. New temperature? | 5 °C | −9 °C ~ 9 °C ~ −5 °C | Add. | 5.
+P (−2)³ = | −8 | 8 ~ −6 ~ 6 | Odd power. | −8.
+P Which is largest: −1, −5, −10, −3? | −1 | −5 ~ −10 ~ −3 | Closest to zero. | −1.
+P −8 − (−3) = | −5 | −11 ~ 5 ~ 11 | Subtracting negative. | −5.
+Q −9 + 4 = | −5 | 5 ~ −13 ~ 13 | −9 + 4 = −5.
+Q 3 − (−8) = | 11 | −5 ~ 5 ~ −11 | Subtracting a negative adds.
+Q (−7) × (−6) = | 42 | −42 ~ 13 ~ −13 | Same signs give positive.
+Q 35 ÷ (−5) = | −7 | 7 ~ 30 ~ −30 | Different signs give negative.
+Q −6 − 4 = | −10 | −2 ~ 2 ~ 10 | Move further below zero.
+Q The temperature falls from 3 °C to −4 °C. By how many degrees did it fall? | 7 | 1 ~ −1 ~ 12 | 3 − (−4) = 7.
+Q (−3)² = | 9 | −9 ~ 6 ~ −6 | Even power is positive.
+Q Arrange in ascending order: 2, −4, 0, −1. | −4, −1, 0, 2 | 2, 0, −1, −4 ~ −1, −4, 0, 2 ~ 0, −1, 2, −4 | Smallest first.
+# indices-and-standard-form
+P 2⁴ × 2³ = | 2⁷ | 2¹² ~ 4⁷ ~ 2¹ | Add indices. | 2⁷.
+P 10⁶ ÷ 10² = | 10⁴ | 10³ ~ 10⁸ ~ 1⁴ | Subtract. | 10⁴.
+P (3²)³ = | 3⁶ | 3⁵ ~ 9⁵ ~ 3⁸ | Multiply indices. | 3⁶.
+P 45,000 in standard form: | 4.5 × 10⁴ | 45 × 10³ ~ 4.5 × 10³ ~ 0.45 × 10⁵ | 1 ≤ A < 10. | 4.5 × 10⁴.
+P 2.3 × 10³ = | 2,300 | 230 ~ 23,000 ~ 0.0023 | ×1,000. | 2,300.
+P 4⁻¹ = | 1/4 | −4 ~ 4 ~ −1/4 | Negative index. | 1/4.
+P 0.006 in standard form: | 6 × 10⁻³ | 6 × 10³ ~ 0.6 × 10⁻² ~ 6 × 10⁻² | Small number. | 6 × 10⁻³.
+P a⁵ × a² = | a⁷ | a¹⁰ ~ a³ ~ 2a⁷ | Add. | a⁷.
+P 9^(1/2) = | 3 | 4.5 ~ 81 ~ 9 | Square root. | 3.
+P 5 × 10⁻² = | 0.05 | 0.5 ~ 500 ~ 0.005 | Divide by 100. | 0.05.
+Q 5³ × 5⁴ = | 5⁷ | 5¹² ~ 25⁷ ~ 5¹ | Add the indices.
+Q 2⁹ ÷ 2⁴ = | 2⁵ | 2¹³ ~ 2³⁶ ~ 1⁵ | Subtract the indices.
+Q (4³)² = | 4⁶ | 4⁵ ~ 8³ ~ 4⁹ | Multiply the indices.
+Q 360,000 in standard form: | 3.6 × 10⁵ | 36 × 10⁴ ~ 3.6 × 10⁴ ~ 0.36 × 10⁶ | Move the point 5 places.
+Q 0.0072 in standard form: | 7.2 × 10⁻³ | 7.2 × 10³ ~ 72 × 10⁻⁴ ~ 7.2 × 10⁻² | Move the point 3 places.
+Q 2⁻³ = | 1/8 | −8 ~ −6 ~ 1/6 | 1/2³.
+Q 8.1 × 10² = | 810 | 81 ~ 8,100 ~ 0.081 | Multiply by 100.
+Q 100⁰ = | 1 | 0 ~ 100 ~ 10 | Anything to the power 0 is 1.
+# approximation-and-significant-figures
+P 3.462 to 2 d.p. | 3.46 | 3.47 ~ 3.4 ~ 3.5 | Next digit 2. | 3.46.
+P 0.5821 to 1 s.f. | 0.6 | 0.5 ~ 0.58 ~ 1 | First non-zero 5. | 0.6.
+P 4,368 to the nearest hundred. | 4,400 | 4,300 ~ 4,370 ~ 4,000 | Tens digit 6. | 4,400.
+P 7,849 to 3 s.f. | 7,850 | 7,840 ~ 785 ~ 7,800 | Fourth digit 9. | 7,850.
+P Estimate 49 × 21. | 1,000 | 100 ~ 10,000 ~ 70 | 50 × 20. | 1,000.
+P 12.96 to 1 d.p. | 13.0 | 12.9 ~ 13 ~ 12.10 | Round up. | 13.0.
+P How many significant figures in 0.0405? | 3 | 4 ~ 5 ~ 2 | Start at 4. | 3.
+P 0.0068 to 1 s.f. | 0.007 | 0.006 ~ 0.01 ~ 0.0070 | Round up. | 0.007.
+P Estimate 598 ÷ 3.1. | 200 | 20 ~ 2,000 ~ 180 | 600 ÷ 3. | 200.
+P 15.5 to the nearest whole number. | 16 | 15 ~ 15.5 ~ 20 | 5 rounds up. | 16.
+Q 5.278 to 1 d.p. | 5.3 | 5.2 ~ 5.28 ~ 5 | Next digit 7 rounds up.
+Q 0.04863 to 2 s.f. | 0.049 | 0.048 ~ 0.05 ~ 0.0486 | Third significant digit is 6.
+Q 38,451 to 2 s.f. | 38,000 | 39,000 ~ 38 ~ 38,500 | Third digit is 4.
+Q Estimate 41 × 19. | 800 | 80 ~ 8,000 ~ 600 | 40 × 20 = 800.
+Q 6.995 to 2 d.p. | 7.00 | 6.99 ~ 7.0 ~ 6.90 | 6.995 rounds up to 7.00.
+Q How many significant figures in 3,070? | 3 | 4 ~ 2 ~ 1 | The final zero is not significant here.
+Q 2,649 to the nearest ten. | 2,650 | 2,640 ~ 2,600 ~ 2,700 | Units digit 9 rounds up.
+Q Estimate 7.9 × 5.1. | 40 | 35 ~ 48 ~ 400 | 8 × 5 = 40.
+# factors-multiples-lcm-and-hcf
+P HCF of 12 and 20: | 4 | 2 ~ 60 ~ 8 | Common factors. | 4.
+P LCM of 6 and 8: | 24 | 48 ~ 14 ~ 2 | Multiples. | 24.
+P 60 as a product of primes: | 2² × 3 × 5 | 2 × 3 × 10 ~ 4 × 15 ~ 2 × 5 × 6 | Prime factors. | 2²×3×5.
+P Which is NOT a factor of 48? | 9 | 6 ~ 8 ~ 12 | Divide. | 9.
+P Which is a multiple of both 3 and 4? | 24 | 16 ~ 18 ~ 30 | LCM 12. | 24.
+P HCF of 15 and 28: | 1 | 3 ~ 7 ~ 5 | Co-prime. | 1.
+P Bells ring every 6 and 10 minutes. They ring together again after… | 30 minutes | 60 minutes ~ 16 minutes ~ 4 minutes | LCM. | 30.
+P How many prime factors does 30 have? | 3 | 2 ~ 4 ~ 8 | 2, 3, 5. | 3.
+P Which of 27, 29, 33 and 39 is prime? | 29 | 27 ~ 33 ~ 39 | Test. | 29 has two factors.
+P LCM of 3, 4 and 5: | 60 | 12 ~ 20 ~ 15 | Product. | 60.
+Q HCF of 18 and 27: | 9 | 3 ~ 54 ~ 6 | 9 divides both.
+Q LCM of 8 and 12: | 24 | 48 ~ 4 ~ 96 | 24 is the first common multiple.
+Q 72 as a product of primes: | 2³ × 3² | 2² × 3³ ~ 8 × 9 ~ 2 × 36 | 72 = 8 × 9.
+Q Which is a factor of 91? | 7 | 3 ~ 9 ~ 11 | 91 = 7 × 13.
+Q Which number has exactly three factors? | 25 | 15 ~ 21 ~ 12 | 1, 5 and 25.
+Q Two lights flash every 4 s and 6 s. They flash together again after… | 12 s | 24 s ~ 10 s ~ 2 s | LCM of 4 and 6.
+Q HCF of 35 and 49: | 7 | 5 ~ 14 ~ 245 | 7 divides both.
+Q 100 as a product of primes: | 2² × 5² | 10² ~ 2 × 50 ~ 4 × 25 | 100 = 4 × 25 = 2² × 5².
+# simplifying-and-factorising-expressions
+P Simplify 7p − 2q + 3p + 5q. | 10p + 3q | 10p − 3q ~ 13pq ~ 4p + 3q | Like terms. | 10p + 3q.
+P Expand 4(2y − 5). | 8y − 20 | 8y − 5 ~ 6y − 20 ~ 2y − 20 | Multiply. | 8y − 20.
+P Factorise 6x + 9. | 3(2x + 3) | 6(x + 9) ~ 3(2x + 9) ~ 2(3x + 9) | HCF 3. | 3(2x + 3).
+P Expand x(x + 4). | x² + 4x | 2x + 4 ~ x² + 4 ~ x + 4x | Multiply. | x² + 4x.
+P Factorise 4a² + 8a. | 4a(a + 2) | 4(a² + 8a) ~ a(4a + 2) ~ 8a(a + 1) | HCF 4a. | 4a(a + 2).
+P Expand (x + 2)(x + 3). | x² + 5x + 6 | x² + 6x + 5 ~ x² + 5x + 5 ~ 2x + 5 | FOIL. | x² + 5x + 6.
+P Factorise x² − 16. | (x − 4)(x + 4) | (x − 4)² ~ (x − 8)(x + 2) ~ x(x − 16) | Difference of squares. | (x−4)(x+4).
+P Simplify 3(a + 2) + 2(a − 1). | 5a + 4 | 5a + 8 ~ 5a + 1 ~ 6a + 4 | Expand. | 3a+6+2a−2.
+P Factorise 12m − 18n. | 6(2m − 3n) | 3(4m − 18n) ~ 2(6m − 18n) ~ 6(2m − 18n) | HCF 6. | 6(2m − 3n).
+P Expand −3(2x + 1). | −6x − 3 | −6x + 3 ~ 6x − 3 ~ −5x − 3 | Sign. | −6x − 3.
+Q Simplify 8m + 3n − 5m − n. | 3m + 2n | 3m + 4n ~ 13m + 2n ~ 5mn | Collect like terms.
+Q Expand 5(x − 4). | 5x − 20 | 5x − 4 ~ x − 20 ~ 5x + 20 | Multiply both terms.
+Q Factorise 14x + 21. | 7(2x + 3) | 7(2x + 21) ~ 2(7x + 21) ~ 14(x + 3) | HCF is 7.
+Q Expand (x + 4)(x + 1). | x² + 5x + 4 | x² + 4x + 1 ~ x² + 5x + 5 ~ 2x + 5 | x² + x + 4x + 4.
+Q Factorise y² − 25. | (y − 5)(y + 5) | (y − 5)² ~ (y − 25)(y + 1) ~ y(y − 25) | Difference of two squares.
+Q Factorise 3p² − 6p. | 3p(p − 2) | 3(p² − 6p) ~ p(3p − 2) ~ 6p(p − 1) | HCF is 3p.
+Q Expand 2a(3a − 4). | 6a² − 8a | 6a − 8a ~ 5a² − 8a ~ 6a² − 4 | Multiply each term by 2a.
+Q Simplify 4(x + 1) − 2(x − 3). | 2x + 10 | 2x − 2 ~ 2x + 4 ~ 6x + 10 | 4x + 4 − 2x + 6.
+# simultaneous-linear-equations
+P x + y = 10, x − y = 4. x = | 7 | 3 ~ 6 ~ 14 | Add. | 2x = 14.
+P x + y = 10, x − y = 4. y = | 3 | 7 ~ 6 ~ 4 | Substitute. | 10 − 7.
+P y = 2x, x + y = 9. x = | 3 | 6 ~ 9 ~ 4.5 | Substitute. | 3x = 9.
+P 3a + b = 14, a + b = 6. a = | 4 | 2 ~ 8 ~ 3 | Subtract. | 2a = 8.
+P 2x + y = 7, x + y = 5. y = | 3 | 2 ~ 5 ~ 7 | x = 2. | y = 3.
+P Which pair solves x + y = 5 and x − y = 1? | x = 3, y = 2 | x = 2, y = 3 ~ x = 4, y = 1 ~ x = 5, y = 0 | Check both. | (3, 2).
+P To eliminate x from x + 2y = 8 and x − y = 2, you… | subtract the equations | add the equations ~ multiply by 0 ~ square both | Same x. | Subtract.
+P Two numbers add to 20 and differ by 6. The larger is: | 13 | 7 ~ 14 ~ 10 | (20+6)/2. | 13.
+P 2p + 3q = 12, p = 3. q = | 2 | 3 ~ 6 ~ 1 | Substitute. | 6 + 3q = 12.
+P x = y + 1, x + y = 7. y = | 3 | 4 ~ 6 ~ 2 | Substitute. | 2y + 1 = 7.
+Q x + y = 12, x − y = 6. x = | 9 | 3 ~ 6 ~ 18 | 2x = 18.
+Q x + y = 12, x − y = 6. y = | 3 | 9 ~ 6 ~ 2 | 12 − 9 = 3.
+Q y = 4x, x + y = 15. x = | 3 | 12 ~ 5 ~ 4 | 5x = 15.
+Q 3x + 2y = 16, x + 2y = 8. x = | 4 | 2 ~ 8 ~ 6 | Subtract: 2x = 8.
+Q Two numbers add to 30 and differ by 4. The smaller is: | 13 | 17 ~ 15 ~ 26 | (30 − 4) ÷ 2.
+Q 2a + b = 9, a − b = 3. a = | 4 | 1 ~ 3 ~ 6 | Add: 3a = 12.
+Q 2 pens and 1 book cost ₦700; 1 pen and 1 book cost ₦500. One pen costs… | ₦200 | ₦300 ~ ₦100 ~ ₦250 | Subtract the equations.
+Q x = 2y, x + y = 18. y = | 6 | 12 ~ 9 ~ 3 | 3y = 18.
+# formulae-and-change-of-subject
+P A = l × w. l = 8, w = 5. A = | 40 | 13 ~ 26 ~ 3 | Substitute. | 40.
+P Make x the subject: y = x − 4 | x = y + 4 | x = y − 4 ~ x = 4y ~ x = 4 − y | Add 4. | y + 4.
+P Make r the subject: C = 2πr | r = C/(2π) | r = 2πC ~ r = C − 2π ~ r = C/π | Divide. | C ÷ 2π.
+P v = u + at. u = 5, a = 2, t = 3. v = | 11 | 10 ~ 21 ~ 30 | 5 + 6. | 11.
+P Make a the subject: b = 3a | a = b/3 | a = 3b ~ a = b − 3 ~ a = b + 3 | Divide. | b/3.
+P A = ½bh. b = 10, h = 7. A = | 35 | 70 ~ 17 ~ 8.5 | Half. | 35.
+P Make h the subject: V = lwh | h = V/(lw) | h = Vlw ~ h = V − lw ~ h = lw/V | Divide. | V/(lw).
+P C = 5(F − 32)/9. F = 212. C = | 100 | 180 ~ 212 ~ 32 | Substitute. | 100.
+P Make t the subject: d = st | t = d/s | t = ds ~ t = s/d ~ t = d − s | Divide. | d/s.
+P P = 4s. P = 36. s = | 9 | 32 ~ 40 ~ 144 | Divide. | 9.
+Q P = 2l + 2w. l = 7, w = 4. P = | 22 | 11 ~ 28 ~ 18 | 14 + 8 = 22.
+Q Make x the subject: y = 5x | x = y/5 | x = 5y ~ x = y − 5 ~ x = 5 − y | Divide by 5.
+Q Make y the subject: x = y + 9 | y = x − 9 | y = x + 9 ~ y = 9x ~ y = 9 − x | Subtract 9.
+Q v = u + at. u = 0, a = 10, t = 4. v = | 40 | 14 ~ 4 ~ 10 | 0 + 10 × 4.
+Q Make m the subject: F = ma | m = F/a | m = Fa ~ m = F − a ~ m = a/F | Divide by a.
+Q A = πr² with π = 22/7 and r = 7. A = | 154 | 44 ~ 22 ~ 49 | 22/7 × 49.
+Q Make b the subject: a = b − c | b = a + c | b = a − c ~ b = ac ~ b = c − a | Add c.
+Q s = d/t. d = 120, t = 4. s = | 30 | 480 ~ 124 ~ 116 | 120 ÷ 4.
+# graphs-of-linear-equations
+P The point (3, −2) is in quadrant… | 4 | 1 ~ 2 ~ 3 | +x, −y. | Fourth.
+P For y = 3x − 1, when x = 2, y = | 5 | 6 ~ 7 ~ 1 | Substitute. | 5.
+P The gradient of y = −2x + 4 is… | −2 | 4 ~ 2 ~ −4 | m. | −2.
+P The y-intercept of y = x − 6 is… | −6 | 6 ~ 1 ~ 0 | c. | −6.
+P Which point lies on y = 2x? | (3, 6) | (2, 3) ~ (6, 3) ~ (1, 3) | Check. | (3, 6).
+P The x-axis has equation… | y = 0 | x = 0 ~ y = x ~ x = y | Horizontal. | y = 0.
+P The line y = 5 is… | horizontal | vertical ~ diagonal ~ curved | Constant y. | Horizontal.
+P Gradient between (0, 1) and (2, 5)? | 2 | 4 ~ 3 ~ 0.5 | Rise/run. | 4/2.
+P The origin is the point… | (0, 0) | (1, 1) ~ (0, 1) ~ (1, 0) | Centre. | (0,0).
+P For y = 4 − x, when x = 6, y = | −2 | 2 ~ 10 ~ −10 | Substitute. | 4 − 6.
+Q The point (−3, −5) is in quadrant… | 3 | 1 ~ 2 ~ 4 | Both coordinates negative.
+Q For y = 2x + 5, when x = 3, y = | 11 | 10 ~ 13 ~ 8 | 6 + 5 = 11.
+Q The gradient of y = 7x + 2 is… | 7 | 2 ~ 9 ~ −7 | m = 7.
+Q The y-intercept of y = 3x − 8 is… | −8 | 8 ~ 3 ~ −3 | c = −8.
+Q Which point lies on y = x − 2? | (5, 3) | (3, 5) ~ (2, 2) ~ (0, 2) | 5 − 2 = 3.
+Q The line x = 3 is… | vertical | horizontal ~ diagonal ~ curved | Constant x is vertical.
+Q Gradient between (1, 2) and (4, 11)? | 3 | 9 ~ 1/3 ~ 4 | 9 ÷ 3 = 3.
+Q The y-axis has equation… | x = 0 | y = 0 ~ y = x ~ x = 1 | All points have x = 0.
+# angles-and-parallel-lines
+P An angle on a straight line with 48° is… | 132° | 42° ~ 312° ~ 48° | 180 −. | 132°.
+P Corresponding angles (F-shape) are… | equal | add to 180° ~ add to 90° ~ unequal | Rule. | Equal.
+P Two co-interior angles are x and 70°. x = | 110° | 70° ~ 20° ~ 290° | 180 −. | 110°.
+P Angles around a point: 90°, 150°, x. x = | 120° | 60° ~ 30° ~ 240° | 360 − 240. | 120°.
+P Alternate angles, one is 65°. The other is… | 65° | 115° ~ 25° ~ 295° | Equal. | 65°.
+P Vertically opposite angles, one is 38°. The other is… | 38° | 142° ~ 52° ~ 322° | Equal. | 38°.
+P Two angles on a straight line are 2x and 3x. x = | 36° | 30° ~ 45° ~ 72° | 5x = 180. | 36°.
+P An acute angle is… | less than 90° | exactly 90° ~ more than 180° ~ between 90° and 180° | Definition. | < 90°.
+P A transversal is a line that… | crosses two or more lines | is parallel ~ is curved ~ never meets anything | Definition. | Crosses lines.
+P Angles in a right angle add to… | 90° | 180° ~ 360° ~ 45° | Right angle. | 90°.
+Q An angle on a straight line with 125° is… | 55° | 65° ~ 235° ~ 125° | 180 − 125 = 55.
+Q Two co-interior angles are x and 95°. x = | 85° | 95° ~ 5° ~ 265° | They add to 180°.
+Q Angles around a point: 80°, 130°, x. x = | 150° | 170° ~ 110° ~ 210° | 360 − 210 = 150.
+Q Corresponding angles, one is 72°. The other is… | 72° | 108° ~ 18° ~ 288° | Corresponding angles are equal.
+Q Vertically opposite angles, one is 104°. The other is… | 104° | 76° ~ 256° ~ 14° | They are equal.
+Q Two angles on a straight line are x and 4x. x = | 36° | 45° ~ 30° ~ 72° | 5x = 180.
+Q Co-interior angles form a… | C-shape (U-shape) | Z-shape ~ F-shape ~ X-shape | Co-interior angles make a C.
+Q A reflex angle is… | between 180° and 360° | less than 90° ~ exactly 180° ~ between 90° and 180° | Reflex angles exceed 180°.
+# triangles-and-polygons
+P Two angles of a triangle are 35° and 85°. The third is… | 60° | 120° ~ 50° ~ 70° | 180 − 120. | 60°.
+P Sum of interior angles of a hexagon: | 720° | 540° ~ 900° ~ 360° | (6−2)×180. | 720°.
+P Each exterior angle of a regular pentagon: | 72° | 108° ~ 60° ~ 36° | 360 ÷ 5. | 72°.
+P An isosceles triangle has base angles of 65°. The top angle is… | 50° | 65° ~ 115° ~ 130° | 180 − 130. | 50°.
+P A regular polygon has exterior angles of 40°. How many sides? | 9 | 8 ~ 10 ~ 12 | 360 ÷ 40. | 9.
+P A triangle with all sides different is… | scalene | isosceles ~ equilateral ~ right-angled | Type. | Scalene.
+P The exterior angles of any polygon add to… | 360° | 180° ~ 540° ~ 720° | Rule. | 360°.
+P Each interior angle of a regular pentagon: | 108° | 72° ~ 120° ~ 540° | 540 ÷ 5. | 108°.
+P A quadrilateral with only one pair of parallel sides is a… | trapezium | parallelogram ~ rhombus ~ square | Shape. | Trapezium.
+P A triangle's exterior angle equals… | the sum of the two opposite interior angles | 180° always ~ the adjacent angle ~ 90° | Theorem. | Sum of opposite.
+Q Two angles of a triangle are 48° and 62°. The third is… | 70° | 80° ~ 110° ~ 60° | 180 − 110 = 70.
+Q Sum of interior angles of a heptagon: | 900° | 720° ~ 1,080° ~ 1,260° | (7 − 2) × 180.
+Q Each exterior angle of a regular octagon: | 45° | 135° ~ 40° ~ 60° | 360 ÷ 8.
+Q An isosceles triangle has a top angle of 80°. Each base angle is… | 50° | 80° ~ 100° ~ 40° | (180 − 80) ÷ 2.
+Q A regular polygon has exterior angles of 30°. How many sides? | 12 | 10 ~ 6 ~ 30 | 360 ÷ 30.
+Q A triangle with exactly two equal sides is… | isosceles | scalene ~ equilateral ~ obtuse only | Two equal sides.
+Q Each interior angle of a regular decagon: | 144° | 140° ~ 36° ~ 150° | 180 − 36 = 144.
+Q A quadrilateral with four equal sides and no right angles is a… | rhombus | square ~ rectangle ~ trapezium | Rhombus has equal sides.
+# pythagoras-theorem
+P Sides 3 and 4. Hypotenuse = | 5 | 7 ~ 12 ~ 25 | 9 + 16. | 5.
+P Sides 5 and 12. Hypotenuse = | 13 | 17 ~ 60 ~ 169 | 25 + 144. | 13.
+P Hypotenuse 13, one side 5. Other side = | 12 | 8 ~ 18 ~ 14 | 169 − 25. | 12.
+P Hypotenuse 25, one side 7. Other side = | 24 | 18 ~ 32 ~ 26 | 625 − 49. | 24.
+P Sides 8 and 15. Hypotenuse = | 17 | 23 ~ 120 ~ 13 | 64 + 225. | 17.
+P A ladder 10 m long reaches 8 m up a wall. Foot distance from wall? | 6 m | 2 m ~ 18 m ~ 12.8 m | 100 − 64. | 6.
+P Is a triangle with sides 7, 24, 25 right-angled? | yes | no ~ only if isosceles ~ cannot tell | 49 + 576 = 625. | Yes.
+P Diagonal of a 6 cm by 8 cm rectangle? | 10 cm | 14 cm ~ 48 cm ~ 12 cm | Pythagoras. | 10.
+P Pythagoras’ theorem applies to… | right-angled triangles | all triangles ~ circles ~ squares only | Rule. | Right-angled.
+P Sides 1 and 1. Hypotenuse = | √2 | 2 ~ 1 ~ √3 | 1 + 1 = 2. | √2.
+Q Sides 12 and 16. Hypotenuse = | 20 | 28 ~ 192 ~ 24 | 144 + 256 = 400.
+Q Hypotenuse 17, one side 8. Other side = | 15 | 9 ~ 25 ~ 13 | 289 − 64 = 225.
+Q Sides 20 and 21. Hypotenuse = | 29 | 41 ~ 420 ~ 30 | 400 + 441 = 841.
+Q Which set of sides forms a right-angled triangle? | 9, 40, 41 | 4, 5, 6 ~ 2, 3, 4 ~ 5, 6, 7 | 81 + 1,600 = 1,681.
+Q A 13 m ladder stands 5 m from a wall. How high does it reach? | 12 m | 8 m ~ 18 m ~ 14 m | 169 − 25 = 144.
+Q Diagonal of a square with side 5 cm? | 5√2 cm | 10 cm ~ 25 cm ~ 7 cm | √(25 + 25).
+Q Hypotenuse 26, one side 10. Other side = | 24 | 16 ~ 36 ~ 20 | 676 − 100 = 576.
+Q A man walks 9 km north and 12 km east. How far is he from the start? | 15 km | 21 km ~ 3 km ~ 108 km | √(81 + 144).
+# trigonometric-ratios
+P sin θ = | opposite ÷ hypotenuse | adjacent ÷ hypotenuse ~ opposite ÷ adjacent ~ hypotenuse ÷ opposite | SOH. | O/H.
+P cos θ = | adjacent ÷ hypotenuse | opposite ÷ hypotenuse ~ opposite ÷ adjacent ~ adjacent ÷ opposite | CAH. | A/H.
+P sin 30° = | 1/2 | √3/2 ~ 1 ~ 0 | Special angle. | 0.5.
+P cos 0° = | 1 | 0 ~ 1/2 ~ √2/2 | Special angle. | 1.
+P Opposite 3, adjacent 4. tan θ = | 3/4 | 4/3 ~ 3/5 ~ 4/5 | O/A. | 3/4.
+P Adjacent 8, hypotenuse 10. cos θ = | 0.8 | 0.6 ~ 1.25 ~ 0.75 | A/H. | 0.8.
+P Hypotenuse 12, angle 30°, opposite = | 6 | 12 ~ 10.4 ~ 3 | 12 sin 30°. | 6.
+P sin 90° = | 1 | 0 ~ 1/2 ~ undefined | Special angle. | 1.
+P The side opposite the right angle is the… | hypotenuse | adjacent ~ opposite ~ base only | Name. | Hypotenuse.
+P If tan θ = 1, θ = | 45° | 30° ~ 60° ~ 90° | Special. | 45°.
+Q sin 0° = | 0 | 1 ~ 1/2 ~ undefined | sin 0° = 0.
+Q cos 30° = | √3/2 | 1/2 ~ 1 ~ √2/2 | Special angle value.
+Q Opposite 6, hypotenuse 10. sin θ = | 0.6 | 0.8 ~ 0.75 ~ 1.67 | 6 ÷ 10.
+Q Opposite 5, adjacent 12. tan θ = | 5/12 | 12/5 ~ 5/13 ~ 12/13 | O ÷ A.
+Q Adjacent 7, angle 45°. Opposite = | 7 | 14 ~ 3.5 ~ 7√2 | tan 45° = 1.
+Q Hypotenuse 8, angle 60°. Adjacent = | 4 | 8 ~ 6.9 ~ 2 | 8 × cos 60° = 4.
+Q The ratio opposite ÷ adjacent is… | tan θ | sin θ ~ cos θ ~ the hypotenuse | TOA.
+Q If sin θ = 0.5, θ = | 30° | 45° ~ 60° ~ 90° | sin 30° = 0.5.
+# similarity-and-scale-drawing
+P A 3 cm side is enlarged to 12 cm. Scale factor = | 4 | 9 ~ 3 ~ 36 | 12 ÷ 3. | 4.
+P Scale 1 : 50. A 4 cm line represents… | 2 m | 200 m ~ 20 cm ~ 54 cm | 200 cm. | 2 m.
+P The bearing of west is… | 270° | 090° ~ 180° ~ 360° | Clockwise from north. | 270°.
+P Similar shapes have equal… | angles | areas always ~ perimeters always ~ sides | Definition. | Angles.
+P The bearing of north-east is… | 045° | 135° ~ 225° ~ 315° | Halfway N–E. | 045°.
+P Scale factor 2 applied to a 5 cm × 3 cm rectangle gives… | 10 cm × 6 cm | 7 cm × 5 cm ~ 10 cm × 3 cm ~ 25 cm × 9 cm | Multiply. | 10 × 6.
+P Scale 1 : 1,000. 50 m is drawn as… | 5 cm | 50 cm ~ 0.5 cm ~ 500 cm | 5,000 cm ÷ 1,000. | 5.
+P The bearing of south is… | 180° | 090° ~ 270° ~ 000° | Clockwise. | 180°.
+P Two similar triangles have sides 6 and 9. Scale factor = | 1.5 | 3 ~ 0.5 ~ 15 | 9 ÷ 6. | 1.5.
+P Bearings are written with… | three figures | two figures ~ letters only ~ no numbers | Format. | 3 figures.
+Q A 5 cm side is enlarged to 15 cm. Scale factor = | 3 | 10 ~ 5 ~ 75 | 15 ÷ 5.
+Q Scale 1 : 200. A 3 cm line represents… | 6 m | 60 m ~ 600 m ~ 0.6 m | 600 cm = 6 m.
+Q The bearing of south-east is… | 135° | 045° ~ 225° ~ 315° | Halfway between E and S.
+Q The bearing of north-west is… | 315° | 045° ~ 225° ~ 135° | Halfway between W and N.
+Q Scale factor 0.5 applied to an 8 cm side gives… | 4 cm | 16 cm ~ 8.5 cm ~ 7.5 cm | Halving.
+Q Two similar triangles have sides 4 cm and 10 cm. A 6 cm side in the smaller corresponds to… | 15 cm | 12 cm ~ 24 cm ~ 2.4 cm | Scale factor 2.5.
+Q Scale 1 : 500. 25 m is drawn as… | 5 cm | 50 cm ~ 0.5 cm ~ 12.5 cm | 2,500 cm ÷ 500.
+Q The bearing of north is… | 000° | 090° ~ 180° ~ 270° | North is 000°.
+# sets
+P A = {2, 4, 6}, B = {4, 6, 8}. A ∩ B = | {4, 6} | {2, 4, 6, 8} ~ {2, 8} ~ { } | Common. | {4, 6}.
+P A = {2, 4, 6}, B = {4, 6, 8}. A ∪ B = | {2, 4, 6, 8} | {4, 6} ~ {2, 8} ~ {2, 4, 6} | All. | Union.
+P n({1, 3, 5, 7, 9}) = | 5 | 9 ~ 25 ~ 4 | Count. | 5.
+P The symbol ∈ means… | is an element of | is a subset of ~ union ~ intersection | Notation. | Element.
+P If A ⊂ B, then A is… | a subset of B | the complement of B ~ the union ~ empty | Notation. | Subset.
+P n(A) = 10, n(B) = 7, n(A ∩ B) = 3. n(A ∪ B) = | 14 | 17 ~ 20 ~ 4 | Formula. | 10 + 7 − 3.
+P The set of all elements under consideration is the… | universal set | empty set ~ subset ~ intersection | Name. | Universal.
+P Sets with no common elements are… | disjoint | equal ~ universal ~ subsets | Name. | Disjoint.
+P {x : x is an even number less than 10} = | {2, 4, 6, 8} | {0, 2, 4, 6, 8, 10} ~ {1, 3, 5, 7, 9} ~ {2, 4, 6, 8, 10} | Description. | Evens < 10.
+P A′ means… | the complement of A | A union B ~ A is empty ~ A squared | Notation. | Not in A.
+Q A = {1, 3, 5}, B = {3, 5, 7}. A ∩ B = | {3, 5} | {1, 3, 5, 7} ~ {1, 7} ~ { } | Common elements.
+Q A = {1, 3, 5}, B = {3, 5, 7}. A ∪ B = | {1, 3, 5, 7} | {3, 5} ~ {1, 7} ~ {1, 3, 5} | All elements once.
+Q n({months of the year}) = | 12 | 10 ~ 30 ~ 7 | There are 12 months.
+Q n(A) = 15, n(B) = 10, n(A ∩ B) = 6. n(A ∪ B) = | 19 | 25 ~ 31 ~ 9 | 15 + 10 − 6.
+Q The symbol ∉ means… | is not an element of | is a subset of ~ union ~ equals | Crossed ∈ means not in.
+Q U = {1, 2, 3, 4, 5}, A = {1, 2}. A′ = | {3, 4, 5} | {1, 2} ~ {1, 2, 3, 4, 5} ~ { } | Elements of U not in A.
+Q {x : x is a prime number less than 12} = | {2, 3, 5, 7, 11} | {1, 2, 3, 5, 7, 11} ~ {3, 5, 7, 9, 11} ~ {2, 3, 5, 7} | Primes below 12.
+Q In a class, 20 like maths, 15 like English and 8 like both. How many like at least one? | 27 | 35 ~ 43 ~ 12 | 20 + 15 − 8.
+# number-patterns-and-sequences
+P Next term: 5, 9, 13, 17, __ | 21 | 20 ~ 22 ~ 19 | +4. | 21.
+P nth term of 2, 4, 6, 8 … | 2n | n + 2 ~ 2n + 2 ~ n² | Multiples of 2. | 2n.
+P The 6th square number is… | 36 | 12 ~ 25 ~ 49 | 6². | 36.
+P Next term: 1, 2, 4, 8, __ | 16 | 10 ~ 12 ~ 32 | ×2. | 16.
+P The 3rd cube number is… | 27 | 9 ~ 6 ~ 64 | 3³. | 27.
+P nth term of 4, 7, 10, 13 … | 3n + 1 | 3n ~ n + 3 ~ 4n | d = 3. | 3n + 1.
+P Next term: 30, 25, 20, 15, __ | 10 | 5 ~ 12 ~ 20 | −5. | 10.
+P The 4th triangle number is… | 10 | 6 ~ 15 ~ 8 | 1+2+3+4. | 10.
+P 20th term of 3, 6, 9, 12 … | 60 | 57 ~ 63 ~ 23 | 3n. | 60.
+P Next Fibonacci number: 5, 8, 13, __ | 21 | 18 ~ 26 ~ 19 | Add last two. | 21.
+Q Next term: 7, 12, 17, 22, __ | 27 | 26 ~ 28 ~ 32 | Add 5.
+Q nth term of 5, 8, 11, 14 … | 3n + 2 | 3n ~ n + 5 ~ 5n | Difference 3; first term 5.
+Q The 8th square number is… | 64 | 16 ~ 49 ~ 81 | 8² = 64.
+Q Next term: 3, 9, 27, __ | 81 | 36 ~ 54 ~ 30 | Multiply by 3.
+Q The 4th cube number is… | 64 | 16 ~ 12 ~ 125 | 4³ = 64.
+Q 10th term of 2, 7, 12, 17 … | 47 | 50 ~ 52 ~ 45 | 5n − 3 → 47.
+Q The 5th triangle number is… | 15 | 10 ~ 21 ~ 25 | 1 + 2 + 3 + 4 + 5.
+Q Next term: 100, 90, 81, 73, __ | 66 | 63 ~ 65 ~ 64 | Differences 10, 9, 8, 7.
