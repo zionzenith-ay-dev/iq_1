@@ -14,7 +14,6 @@
   ],
   "coming_later": [
     "Labs and simulations where useful",
-    "End-of-topic quiz (8–10 items)",
     "More practice items (40+ per topic) and spaced review"
   ],
   "topics": [
@@ -116,6 +115,224 @@
           "answer": 0,
           "hint": "The whole community joins in.",
           "explain": "Working together for the community is communal work."
+        },
+        {
+          "q": "A family with parents, children, grandparents and cousins is an…",
+          "options": [
+            "nuclear family",
+            "extended family",
+            "class",
+            "club"
+          ],
+          "answer": 1,
+          "hint": "It includes relatives.",
+          "explain": "That is an extended family."
+        },
+        {
+          "q": "Your father’s mother is your…",
+          "options": [
+            "aunt",
+            "grandmother",
+            "sister",
+            "cousin"
+          ],
+          "answer": 1,
+          "hint": "Two generations up.",
+          "explain": "Your parent’s mother is your grandmother."
+        },
+        {
+          "q": "Your mother’s sister is your…",
+          "options": [
+            "aunt",
+            "niece",
+            "cousin",
+            "grandmother"
+          ],
+          "answer": 0,
+          "hint": "Parent’s sister.",
+          "explain": "A parent’s sister is an aunt."
+        },
+        {
+          "q": "Who teaches children in school?",
+          "options": [
+            "a teacher",
+            "a farmer",
+            "a pilot",
+            "a mechanic"
+          ],
+          "answer": 0,
+          "hint": "Community helper.",
+          "explain": "Teachers teach."
+        },
+        {
+          "q": "Who keeps law and order in the community?",
+          "options": [
+            "the baker",
+            "the tailor",
+            "the police",
+            "the barber"
+          ],
+          "answer": 2,
+          "hint": "Safety.",
+          "explain": "The police keep order."
+        },
+        {
+          "q": "Which is a duty of a child at home?",
+          "options": [
+            "fighting siblings",
+            "wasting food",
+            "staying idle",
+            "helping with chores"
+          ],
+          "answer": 3,
+          "hint": "Roles.",
+          "explain": "Children help with chores."
+        },
+        {
+          "q": "A group of people living and working together in one area is a…",
+          "options": [
+            "family only",
+            "classroom",
+            "shop",
+            "community"
+          ],
+          "answer": 3,
+          "hint": "Bigger than a family.",
+          "explain": "That is a community."
+        },
+        {
+          "q": "Your brother’s son is your…",
+          "options": [
+            "cousin",
+            "uncle",
+            "nephew",
+            "niece"
+          ],
+          "answer": 2,
+          "hint": "Sibling’s son.",
+          "explain": "A sibling’s son is a nephew."
+        },
+        {
+          "q": "Why should family members help one another?",
+          "options": [
+            "To start fights",
+            "To waste time",
+            "To live happily together",
+            "To be lazy"
+          ],
+          "answer": 2,
+          "hint": "Cooperation.",
+          "explain": "Helping builds a happy home."
+        },
+        {
+          "q": "Who usually provides for a family’s needs?",
+          "options": [
+            "parents or guardians",
+            "young children",
+            "strangers",
+            "pets"
+          ],
+          "answer": 0,
+          "hint": "Roles.",
+          "explain": "Parents and guardians provide."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A family made up of only parents and their children is a…",
+          "options": [
+            "nuclear family",
+            "extended family",
+            "community",
+            "clan"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The nuclear family is parents and children only."
+        },
+        {
+          "q": "Your father’s brother is your…",
+          "options": [
+            "nephew",
+            "cousin",
+            "grandfather",
+            "uncle"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A parent’s brother is an uncle."
+        },
+        {
+          "q": "Who puts out fires in the community?",
+          "options": [
+            "farmers",
+            "firefighters",
+            "teachers",
+            "traders"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Firefighters fight fires."
+        },
+        {
+          "q": "Your aunt’s daughter is your…",
+          "options": [
+            "sister",
+            "niece",
+            "cousin",
+            "aunt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Your aunt’s children are your cousins."
+        },
+        {
+          "q": "Which shows helping your community?",
+          "options": [
+            "Throwing rubbish on the road",
+            "Breaking street lights",
+            "Joining a clean-up of the street",
+            "Fighting neighbours"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Clean-ups help everyone."
+        },
+        {
+          "q": "A family that includes grandparents, aunts and uncles is…",
+          "options": [
+            "an extended family",
+            "a nuclear family",
+            "a school",
+            "a market"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Extended families include relatives."
+        },
+        {
+          "q": "Your sister’s daughter is your…",
+          "options": [
+            "nephew",
+            "cousin",
+            "niece",
+            "aunt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A sibling’s daughter is a niece."
+        },
+        {
+          "q": "Who treats sick people in the community?",
+          "options": [
+            "bakers",
+            "doctors and nurses",
+            "drivers",
+            "carpenters"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Doctors and nurses care for the sick."
         }
       ]
     },
@@ -217,6 +434,224 @@
           "answer": 1,
           "hint": "Away from cars and fire.",
           "explain": "A playground or field is safe for play."
+        },
+        {
+          "q": "Before crossing a road, you look…",
+          "options": [
+            "only up",
+            "right, left, then right again",
+            "only behind you",
+            "at the sky"
+          ],
+          "answer": 1,
+          "hint": "Road drill.",
+          "explain": "Look right, left, right."
+        },
+        {
+          "q": "The black-and-white stripes for crossing a road are a…",
+          "options": [
+            "bus stop",
+            "zebra crossing",
+            "roundabout",
+            "speed bump"
+          ],
+          "answer": 1,
+          "hint": "Pedestrian crossing.",
+          "explain": "It is a zebra crossing."
+        },
+        {
+          "q": "If your clothes catch fire, you should…",
+          "options": [
+            "run fast",
+            "fan the flames",
+            "stop, drop and roll",
+            "hide"
+          ],
+          "answer": 2,
+          "hint": "Smother the fire.",
+          "explain": "Stop, drop and roll."
+        },
+        {
+          "q": "Which number can you call for help in an emergency in Nigeria?",
+          "options": [
+            "123",
+            "112",
+            "911 only",
+            "000"
+          ],
+          "answer": 1,
+          "hint": "National emergency line.",
+          "explain": "112 is Nigeria’s emergency number."
+        },
+        {
+          "q": "Medicines and chemicals at home should be kept…",
+          "options": [
+            "on the floor",
+            "in the toy box",
+            "out of children’s reach",
+            "in the fridge with food"
+          ],
+          "answer": 2,
+          "hint": "Prevent poisoning.",
+          "explain": "Keep them away from children."
+        },
+        {
+          "q": "A stranger offers you a ride home. You should…",
+          "options": [
+            "get in quickly",
+            "say no and tell a trusted adult",
+            "ask for sweets first",
+            "keep it secret"
+          ],
+          "answer": 1,
+          "hint": "Stranger danger.",
+          "explain": "Never go with strangers."
+        },
+        {
+          "q": "Traffic lights: red means…",
+          "options": [
+            "go",
+            "stop",
+            "get ready",
+            "hurry"
+          ],
+          "answer": 1,
+          "hint": "Road signal.",
+          "explain": "Red means stop."
+        },
+        {
+          "q": "In the school laboratory, you should…",
+          "options": [
+            "taste chemicals",
+            "run around",
+            "play with fire",
+            "follow the teacher’s instructions"
+          ],
+          "answer": 3,
+          "hint": "Lab safety.",
+          "explain": "Follow instructions."
+        },
+        {
+          "q": "Who should you tell if someone at school bullies you?",
+          "options": [
+            "nobody",
+            "only the bully",
+            "a stranger",
+            "a teacher or trusted adult"
+          ],
+          "answer": 3,
+          "hint": "Get help.",
+          "explain": "Tell a trusted adult."
+        },
+        {
+          "q": "Which is safe when walking along a road with no pavement?",
+          "options": [
+            "walk in the middle of the road",
+            "walk facing oncoming traffic",
+            "play on the road",
+            "walk with your back to cars"
+          ],
+          "answer": 1,
+          "hint": "See the traffic.",
+          "explain": "Facing traffic lets you see cars."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The safest place to cross a busy road is at a…",
+          "options": [
+            "bend in the road",
+            "spot between parked cars",
+            "middle of a roundabout",
+            "zebra crossing or with a traffic warden"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Crossings and wardens keep you safe."
+        },
+        {
+          "q": "If you see a bare electric wire, you should…",
+          "options": [
+            "touch it",
+            "pull it",
+            "pour water on it",
+            "keep away and tell an adult"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Bare wires can kill."
+        },
+        {
+          "q": "Which of these is a secret you should NOT keep?",
+          "options": [
+            "an adult asking you to hide unsafe touching",
+            "a surprise birthday party",
+            "a gift for Mum",
+            "a game’s hiding place"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Unsafe secrets must be told to a trusted adult."
+        },
+        {
+          "q": "If smoke fills a room, you should…",
+          "options": [
+            "stand up tall",
+            "hide in a cupboard",
+            "open the oven",
+            "crawl low to the exit"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Clean air is near the floor."
+        },
+        {
+          "q": "Why should children not play near a railway line?",
+          "options": [
+            "Trains are boring",
+            "Trains are fast and dangerous",
+            "Rails are soft",
+            "It is too quiet"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Railways are dangerous places to play."
+        },
+        {
+          "q": "Traffic lights: green means…",
+          "options": [
+            "stop",
+            "go (when safe)",
+            "wait forever",
+            "reverse"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Green means go when safe."
+        },
+        {
+          "q": "Nigeria’s emergency phone number is…",
+          "options": [
+            "999 only",
+            "112",
+            "100",
+            "555"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "112 reaches emergency services."
+        },
+        {
+          "q": "If a stranger online asks to meet you, you should…",
+          "options": [
+            "tell a trusted adult",
+            "go alone",
+            "keep it secret",
+            "send your address"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Always tell a trusted adult."
         }
       ]
     },
@@ -318,6 +753,224 @@
           "answer": 0,
           "hint": "Shared duty.",
           "explain": "Everyone."
+        },
+        {
+          "q": "The head of a school is the…",
+          "options": [
+            "cleaner",
+            "gateman",
+            "head teacher (principal)",
+            "pupil"
+          ],
+          "answer": 2,
+          "hint": "Leader.",
+          "explain": "The head teacher leads the school."
+        },
+        {
+          "q": "Who keeps the school gate safe?",
+          "options": [
+            "cook",
+            "librarian",
+            "pupil",
+            "security guard (gateman)"
+          ],
+          "answer": 3,
+          "hint": "Security.",
+          "explain": "The gateman guards the gate."
+        },
+        {
+          "q": "Where do sick people go for treatment?",
+          "options": [
+            "market",
+            "bank",
+            "church only",
+            "hospital"
+          ],
+          "answer": 3,
+          "hint": "Health.",
+          "explain": "Hospitals treat the sick."
+        },
+        {
+          "q": "Who delivers letters and parcels?",
+          "options": [
+            "nurse",
+            "postman (courier)",
+            "farmer",
+            "judge"
+          ],
+          "answer": 1,
+          "hint": "Post.",
+          "explain": "Postmen deliver mail."
+        },
+        {
+          "q": "Where do people keep their money safe?",
+          "options": [
+            "farm",
+            "river",
+            "bank",
+            "playground"
+          ],
+          "answer": 2,
+          "hint": "Money.",
+          "explain": "Banks keep money."
+        },
+        {
+          "q": "Where do Muslims worship?",
+          "options": [
+            "church",
+            "market",
+            "mosque",
+            "hospital"
+          ],
+          "answer": 2,
+          "hint": "Place of worship.",
+          "explain": "Muslims worship in a mosque."
+        },
+        {
+          "q": "Where do Christians worship?",
+          "options": [
+            "mosque",
+            "bank",
+            "stadium",
+            "church"
+          ],
+          "answer": 3,
+          "hint": "Place of worship.",
+          "explain": "Christians worship in a church."
+        },
+        {
+          "q": "Who prepares meals at a boarding school?",
+          "options": [
+            "gateman",
+            "driver",
+            "cook",
+            "teacher only"
+          ],
+          "answer": 2,
+          "hint": "Food.",
+          "explain": "Cooks prepare meals."
+        },
+        {
+          "q": "A neighbourhood is…",
+          "options": [
+            "only your bedroom",
+            "another country",
+            "the area around your home",
+            "the sky"
+          ],
+          "answer": 2,
+          "hint": "Local area.",
+          "explain": "It is the area near your home."
+        },
+        {
+          "q": "Who keeps the school environment clean?",
+          "options": [
+            "only the head teacher",
+            "everyone in the school",
+            "nobody",
+            "visitors"
+          ],
+          "answer": 1,
+          "hint": "Shared duty.",
+          "explain": "Everyone keeps it clean."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who is in charge of a school?",
+          "options": [
+            "the head teacher",
+            "the gateman",
+            "a pupil",
+            "a visitor"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The head teacher leads the school."
+        },
+        {
+          "q": "Where do people go to buy food in a neighbourhood?",
+          "options": [
+            "the bank",
+            "the market",
+            "the clinic",
+            "the police station"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Markets sell food."
+        },
+        {
+          "q": "Who helps people when a house is on fire?",
+          "options": [
+            "firefighters",
+            "cooks",
+            "tailors",
+            "librarians"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Firefighters put out fires."
+        },
+        {
+          "q": "Where can pupils borrow books?",
+          "options": [
+            "the canteen",
+            "the field",
+            "the library",
+            "the gate"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Libraries lend books."
+        },
+        {
+          "q": "Where do people go to report a crime?",
+          "options": [
+            "the police station",
+            "the market",
+            "the farm",
+            "the library"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Police stations handle crime reports."
+        },
+        {
+          "q": "Who repairs cars in the neighbourhood?",
+          "options": [
+            "a nurse",
+            "a mechanic",
+            "a teacher",
+            "a baker"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Mechanics fix cars."
+        },
+        {
+          "q": "Which job helps keep the school compound clean?",
+          "options": [
+            "writing on walls",
+            "sweeping and picking litter",
+            "throwing papers",
+            "breaking chairs"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Sweeping and picking litter keep it clean."
+        },
+        {
+          "q": "Where do children go to learn?",
+          "options": [
+            "hospital",
+            "bank",
+            "market",
+            "school"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Children learn at school."
         }
       ]
     },
@@ -417,6 +1070,224 @@
           "answer": 2,
           "hint": "Relax.",
           "explain": "Calm down."
+        },
+        {
+          "q": "My date of birth tells people…",
+          "options": [
+            "when I was born",
+            "where I live",
+            "what I like",
+            "my height"
+          ],
+          "answer": 0,
+          "hint": "Birthday.",
+          "explain": "It shows the day I was born."
+        },
+        {
+          "q": "Which is a part of the body?",
+          "options": [
+            "chair",
+            "book",
+            "cup",
+            "knee"
+          ],
+          "answer": 3,
+          "hint": "Body parts.",
+          "explain": "The knee is part of the body."
+        },
+        {
+          "q": "If you feel angry, a good thing to do is…",
+          "options": [
+            "hit someone",
+            "count to ten and breathe",
+            "shout at everyone",
+            "break things"
+          ],
+          "answer": 1,
+          "hint": "Calm down.",
+          "explain": "Breathing helps you calm down."
+        },
+        {
+          "q": "Which shows you are happy?",
+          "options": [
+            "crying",
+            "frowning",
+            "smiling",
+            "shouting"
+          ],
+          "answer": 2,
+          "hint": "Facial expression.",
+          "explain": "Smiling shows happiness."
+        },
+        {
+          "q": "Why are people different?",
+          "options": [
+            "Some people are bad",
+            "Only tall people are special",
+            "Everyone is special in their own way",
+            "Differences are wrong"
+          ],
+          "answer": 2,
+          "hint": "Diversity.",
+          "explain": "Each person is unique."
+        },
+        {
+          "q": "Who can you talk to about your feelings?",
+          "options": [
+            "a stranger online",
+            "nobody",
+            "only pets",
+            "a parent, guardian or teacher"
+          ],
+          "answer": 3,
+          "hint": "Trusted adults.",
+          "explain": "Trusted adults can help."
+        },
+        {
+          "q": "Something I enjoy doing is my…",
+          "options": [
+            "name",
+            "age",
+            "address",
+            "hobby"
+          ],
+          "answer": 3,
+          "hint": "Likes.",
+          "explain": "A hobby is something you enjoy."
+        },
+        {
+          "q": "Feeling nervous before a test is…",
+          "options": [
+            "normal",
+            "wrong",
+            "silly",
+            "dangerous"
+          ],
+          "answer": 0,
+          "hint": "Feelings are normal.",
+          "explain": "Many people feel nervous."
+        },
+        {
+          "q": "Washing, eating well and sleeping help me to…",
+          "options": [
+            "stay healthy",
+            "grow lazy",
+            "fall sick",
+            "get dirty"
+          ],
+          "answer": 0,
+          "hint": "Self-care.",
+          "explain": "They keep us healthy."
+        },
+        {
+          "q": "My home address tells people…",
+          "options": [
+            "how old I am",
+            "what I like",
+            "where I live",
+            "my school grades"
+          ],
+          "answer": 2,
+          "hint": "Location.",
+          "explain": "It shows where I live."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which word names a feeling: happy, table, run or blue?",
+          "options": [
+            "table",
+            "run",
+            "blue",
+            "happy"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Happy is a feeling."
+        },
+        {
+          "q": "Two pupils look different. This means…",
+          "options": [
+            "each person is special in their own way",
+            "one of them is wrong",
+            "one is better",
+            "they cannot be friends"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Differences make each person special."
+        },
+        {
+          "q": "Your friend looks sad. A kind thing to do is…",
+          "options": [
+            "ask if they are okay",
+            "laugh at them",
+            "ignore them",
+            "take their bag"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Asking shows you care."
+        },
+        {
+          "q": "When you meet a new classmate, a good first thing to say is…",
+          "options": [
+            "your name",
+            "your password",
+            "your home address",
+            "nothing"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Sharing your name is a polite introduction."
+        },
+        {
+          "q": "Taking slow, deep breaths helps you…",
+          "options": [
+            "run faster",
+            "grow taller",
+            "calm down",
+            "fall asleep at once"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Deep breaths help calm feelings."
+        },
+        {
+          "q": "Which is a good way to look after myself?",
+          "options": [
+            "Sleeping very late every night",
+            "Brushing my teeth every day",
+            "Skipping meals",
+            "Never bathing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Daily care keeps you healthy."
+        },
+        {
+          "q": "How old you are is your…",
+          "options": [
+            "name",
+            "hobby",
+            "address",
+            "age"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Age tells how old you are."
+        },
+        {
+          "q": "Feeling scared in the dark is…",
+          "options": [
+            "a normal feeling",
+            "a crime",
+            "a mistake",
+            "silly"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Many people feel scared sometimes."
         }
       ]
     },
@@ -516,6 +1387,224 @@
           "answer": 2,
           "hint": "Rude.",
           "explain": "Interrupting."
+        },
+        {
+          "q": "When someone gives you a gift, you say…",
+          "options": [
+            "go away",
+            "thank you",
+            "nothing",
+            "give me more"
+          ],
+          "answer": 1,
+          "hint": "Gratitude.",
+          "explain": "Say thank you."
+        },
+        {
+          "q": "In Yoruba culture, boys often greet elders by…",
+          "options": [
+            "waving one hand",
+            "ignoring them",
+            "shouting",
+            "prostrating"
+          ],
+          "answer": 3,
+          "hint": "Respect.",
+          "explain": "Yoruba boys prostrate to greet elders."
+        },
+        {
+          "q": "In the evening we greet people with…",
+          "options": [
+            "good morning",
+            "good evening",
+            "good night only",
+            "goodbye"
+          ],
+          "answer": 1,
+          "hint": "Time of day.",
+          "explain": "Good evening."
+        },
+        {
+          "q": "Before entering someone’s room, you should…",
+          "options": [
+            "walk straight in",
+            "knock and wait",
+            "shout",
+            "kick the door"
+          ],
+          "answer": 1,
+          "hint": "Respect privacy.",
+          "explain": "Knock first."
+        },
+        {
+          "q": "Which is good table manners?",
+          "options": [
+            "talking with food in your mouth",
+            "grabbing food",
+            "licking the plate loudly",
+            "chewing with your mouth closed"
+          ],
+          "answer": 3,
+          "hint": "Politeness.",
+          "explain": "Chew with your mouth closed."
+        },
+        {
+          "q": "If you need to pass between two people talking, you say…",
+          "options": [
+            "move",
+            "excuse me",
+            "get out",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "Polite word.",
+          "explain": "Say “excuse me”."
+        },
+        {
+          "q": "In Yoruba culture, girls often greet elders by…",
+          "options": [
+            "prostrating flat",
+            "kneeling",
+            "waving",
+            "ignoring"
+          ],
+          "answer": 1,
+          "hint": "Respect.",
+          "explain": "Yoruba girls kneel to greet."
+        },
+        {
+          "q": "Receiving something from an elder with both hands shows…",
+          "options": [
+            "rudeness",
+            "anger",
+            "respect",
+            "laziness"
+          ],
+          "answer": 2,
+          "hint": "Courtesy.",
+          "explain": "Both hands show respect."
+        },
+        {
+          "q": "Interrupting people while they speak is…",
+          "options": [
+            "polite",
+            "rude",
+            "kind",
+            "helpful"
+          ],
+          "answer": 1,
+          "hint": "Manners.",
+          "explain": "Wait your turn to speak."
+        },
+        {
+          "q": "When you leave a friend’s house, you say…",
+          "options": [
+            "goodbye and thank you",
+            "nothing",
+            "go away",
+            "hurry up"
+          ],
+          "answer": 0,
+          "hint": "Polite farewell.",
+          "explain": "Say goodbye and thanks."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "When you ask for something, you should say…",
+          "options": [
+            "please",
+            "now",
+            "give me",
+            "hurry"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "“Please” makes a request polite."
+        },
+        {
+          "q": "When you hurt someone by mistake, you say…",
+          "options": [
+            "thank you",
+            "well done",
+            "sorry",
+            "goodbye"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "“Sorry” shows you regret it."
+        },
+        {
+          "q": "What do we say to greet someone at night before bed?",
+          "options": [
+            "good morning",
+            "good night",
+            "good afternoon",
+            "welcome"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "We say good night before bed."
+        },
+        {
+          "q": "A child who greets neighbours every morning shows…",
+          "options": [
+            "rudeness",
+            "laziness",
+            "good manners",
+            "pride"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Greeting others is good manners."
+        },
+        {
+          "q": "What should you do if you want to speak in class?",
+          "options": [
+            "shout out",
+            "talk over the teacher",
+            "raise your hand and wait",
+            "bang the desk"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Raising your hand is polite."
+        },
+        {
+          "q": "Before you leave the dining table, it is polite to…",
+          "options": [
+            "push your chair over",
+            "shout",
+            "take others’ food",
+            "say “excuse me”"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ask to be excused politely."
+        },
+        {
+          "q": "Someone holds a door open for you. You say…",
+          "options": [
+            "sorry",
+            "thank you",
+            "hurry up",
+            "nothing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Thank people who help you."
+        },
+        {
+          "q": "Which shows good manners in a queue?",
+          "options": [
+            "pushing to the front",
+            "waiting for your turn",
+            "shouting",
+            "cutting in"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Wait your turn patiently."
         }
       ]
     },
@@ -615,6 +1704,224 @@
           "answer": 0,
           "hint": "Shared duties.",
           "explain": "Everyone."
+        },
+        {
+          "q": "We cook food in the…",
+          "options": [
+            "kitchen",
+            "bedroom",
+            "bathroom",
+            "garage"
+          ],
+          "answer": 0,
+          "hint": "Room use.",
+          "explain": "Meals are cooked in the kitchen."
+        },
+        {
+          "q": "We bathe in the…",
+          "options": [
+            "kitchen",
+            "sitting room",
+            "store",
+            "bathroom"
+          ],
+          "answer": 3,
+          "hint": "Room use.",
+          "explain": "We bathe in the bathroom."
+        },
+        {
+          "q": "Things we keep in the store room are…",
+          "options": [
+            "our beds",
+            "items not used every day",
+            "the cooker",
+            "the toilet"
+          ],
+          "answer": 1,
+          "hint": "Storage.",
+          "explain": "The store keeps extra items."
+        },
+        {
+          "q": "A home made of mud and thatch is often found in…",
+          "options": [
+            "city skyscrapers",
+            "under water",
+            "rural villages",
+            "space"
+          ],
+          "answer": 2,
+          "hint": "Local building.",
+          "explain": "Many villages have mud houses."
+        },
+        {
+          "q": "Why should we sweep the house daily?",
+          "options": [
+            "To remove dirt and germs",
+            "To make dust",
+            "To waste time",
+            "To break the broom"
+          ],
+          "answer": 0,
+          "hint": "Cleanliness.",
+          "explain": "Sweeping keeps the home clean."
+        },
+        {
+          "q": "Which helps keep the home safe at night?",
+          "options": [
+            "leaving doors open",
+            "locking the doors",
+            "leaving the gas on",
+            "playing with matches"
+          ],
+          "answer": 1,
+          "hint": "Security.",
+          "explain": "Locks keep homes safe."
+        },
+        {
+          "q": "A tall building with many flats is a…",
+          "options": [
+            "hut",
+            "tent",
+            "bungalow",
+            "block of flats"
+          ],
+          "answer": 3,
+          "hint": "Housing type.",
+          "explain": "A block of flats has many homes."
+        },
+        {
+          "q": "A one-storey house is a…",
+          "options": [
+            "bungalow",
+            "duplex",
+            "skyscraper",
+            "tent"
+          ],
+          "answer": 0,
+          "hint": "Housing type.",
+          "explain": "A bungalow has one level."
+        },
+        {
+          "q": "Opening windows in the day helps…",
+          "options": [
+            "fresh air come in",
+            "rain flood the house",
+            "thieves enter at night",
+            "dust settle"
+          ],
+          "answer": 0,
+          "hint": "Ventilation.",
+          "explain": "Windows let in fresh air."
+        },
+        {
+          "q": "The roof of a house protects us from…",
+          "options": [
+            "food",
+            "friends",
+            "rain and sun",
+            "light only"
+          ],
+          "answer": 2,
+          "hint": "Shelter.",
+          "explain": "Roofs shield from weather."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "We eat meals together in the…",
+          "options": [
+            "bathroom",
+            "store",
+            "dining room",
+            "garage"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The dining room is for meals."
+        },
+        {
+          "q": "Cars are usually parked in the…",
+          "options": [
+            "bedroom",
+            "kitchen",
+            "bathroom",
+            "garage"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Garages hold cars."
+        },
+        {
+          "q": "Which is NOT a type of house?",
+          "options": [
+            "a bungalow",
+            "a hut",
+            "a canoe",
+            "a duplex"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A canoe is a boat."
+        },
+        {
+          "q": "How can we keep flies away from our home?",
+          "options": [
+            "leave food open",
+            "cover food and empty the bin often",
+            "keep rubbish inside",
+            "never sweep"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Covered food and clean bins keep flies away."
+        },
+        {
+          "q": "Which chore can a child do at home?",
+          "options": [
+            "driving the car",
+            "fixing the roof",
+            "paying bills",
+            "making their bed"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Children can make their beds."
+        },
+        {
+          "q": "A house with two floors joined by stairs is a…",
+          "options": [
+            "duplex (storey building)",
+            "bungalow",
+            "hut",
+            "tent"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "A duplex has two levels."
+        },
+        {
+          "q": "We cook our meals in the…",
+          "options": [
+            "kitchen",
+            "bedroom",
+            "toilet",
+            "garage"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cooking happens in the kitchen."
+        },
+        {
+          "q": "Why should we open windows during the day?",
+          "options": [
+            "To let in thieves",
+            "To let in fresh air and light",
+            "To let in floods",
+            "To make noise"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ventilation keeps homes healthy."
         }
       ]
     },
@@ -714,6 +2021,224 @@
           "answer": 0,
           "hint": "Hygiene.",
           "explain": "Clean."
+        },
+        {
+          "q": "In the rainy season, we often wear…",
+          "options": [
+            "swimsuits only",
+            "thick wool scarves only",
+            "nothing",
+            "raincoats and boots"
+          ],
+          "answer": 3,
+          "hint": "Weather.",
+          "explain": "Raincoats keep us dry."
+        },
+        {
+          "q": "Clothes protect our bodies from…",
+          "options": [
+            "sun, cold and dirt",
+            "food",
+            "water we drink",
+            "friends"
+          ],
+          "answer": 0,
+          "hint": "Purpose.",
+          "explain": "Clothes protect us."
+        },
+        {
+          "q": "The gele is a…",
+          "options": [
+            "shoe",
+            "trouser",
+            "bag",
+            "head-tie"
+          ],
+          "answer": 3,
+          "hint": "Yoruba dress.",
+          "explain": "The gele is a head-tie."
+        },
+        {
+          "q": "Iro and buba are traditional dress of…",
+          "options": [
+            "Hausa men",
+            "Igbo men",
+            "Yoruba women",
+            "Tiv boys"
+          ],
+          "answer": 2,
+          "hint": "Yoruba wear.",
+          "explain": "Iro and buba are Yoruba women’s dress."
+        },
+        {
+          "q": "Clothes worn for a special occasion such as a wedding are…",
+          "options": [
+            "school uniform",
+            "sportswear",
+            "pyjamas",
+            "ceremonial clothes"
+          ],
+          "answer": 3,
+          "hint": "Occasions.",
+          "explain": "Weddings call for ceremonial clothes."
+        },
+        {
+          "q": "What do we wear to bed?",
+          "options": [
+            "school uniform",
+            "raincoat",
+            "football boots",
+            "nightwear (pyjamas)"
+          ],
+          "answer": 3,
+          "hint": "Occasion.",
+          "explain": "Pyjamas are for sleeping."
+        },
+        {
+          "q": "Dirty clothes should be…",
+          "options": [
+            "washed",
+            "thrown on the floor",
+            "worn again",
+            "hidden"
+          ],
+          "answer": 0,
+          "hint": "Hygiene.",
+          "explain": "Wash dirty clothes."
+        },
+        {
+          "q": "During harmattan we wear…",
+          "options": [
+            "swimsuits",
+            "warm clothes",
+            "nothing",
+            "very thin clothes only"
+          ],
+          "answer": 1,
+          "hint": "Cool dry season.",
+          "explain": "Warm clothes keep us warm."
+        },
+        {
+          "q": "Which is worn on the feet?",
+          "options": [
+            "cap",
+            "wrapper",
+            "shirt",
+            "sandals"
+          ],
+          "answer": 3,
+          "hint": "Body part.",
+          "explain": "Sandals go on feet."
+        },
+        {
+          "q": "The red cap worn by some Igbo chiefs is the…",
+          "options": [
+            "red cap (okpu mmuo/ozo cap)",
+            "gele",
+            "turban only",
+            "helmet"
+          ],
+          "answer": 0,
+          "hint": "Igbo title.",
+          "explain": "Chiefs wear red caps."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The babban riga is traditional dress of the…",
+          "options": [
+            "Yoruba",
+            "Igbo",
+            "Hausa",
+            "Efik"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Babban riga is Hausa men’s robe."
+        },
+        {
+          "q": "Why do farmers wear wide hats?",
+          "options": [
+            "to shade themselves from the sun",
+            "to look tall",
+            "to carry water",
+            "to scare birds only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Hats protect from the sun."
+        },
+        {
+          "q": "School uniforms help to…",
+          "options": [
+            "make pupils look neat and equal",
+            "make pupils hungry",
+            "stop learning",
+            "hide pupils"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Uniforms make pupils look smart and alike."
+        },
+        {
+          "q": "Which is traditional dress of the Igbo?",
+          "options": [
+            "babban riga",
+            "isiagu",
+            "agbada",
+            "gele only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Isiagu is an Igbo top."
+        },
+        {
+          "q": "Torn clothes should be…",
+          "options": [
+            "worn to parties",
+            "thrown in the road",
+            "burnt",
+            "mended"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Mending makes clothes useful again."
+        },
+        {
+          "q": "A head-tie worn by Yoruba women is a…",
+          "options": [
+            "agbada",
+            "babban riga",
+            "gele",
+            "isiagu"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The gele is a head-tie."
+        },
+        {
+          "q": "In the rainy season we use…",
+          "options": [
+            "a swimsuit only",
+            "sunglasses only",
+            "an umbrella or raincoat",
+            "nothing"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Umbrellas keep us dry."
+        },
+        {
+          "q": "The flowing robe worn by Yoruba men is the…",
+          "options": [
+            "gele",
+            "iro",
+            "isiagu",
+            "agbada"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The agbada is a Yoruba robe."
         }
       ]
     },
@@ -813,6 +2338,224 @@
           "answer": 3,
           "hint": "Hygiene.",
           "explain": "Wash hands."
+        },
+        {
+          "q": "Rice comes from a…",
+          "options": [
+            "cow",
+            "chicken",
+            "plant",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "Grain.",
+          "explain": "Rice is a cereal plant."
+        },
+        {
+          "q": "Eggs come from…",
+          "options": [
+            "trees",
+            "hens",
+            "rivers",
+            "rocks"
+          ],
+          "answer": 1,
+          "hint": "Animal product.",
+          "explain": "Hens lay eggs."
+        },
+        {
+          "q": "Akara is made from…",
+          "options": [
+            "yam",
+            "rice",
+            "maize only",
+            "beans"
+          ],
+          "answer": 3,
+          "hint": "Bean cake.",
+          "explain": "Akara is fried bean cakes."
+        },
+        {
+          "q": "Pounded yam is made from…",
+          "options": [
+            "cassava",
+            "yam",
+            "rice",
+            "plantain"
+          ],
+          "answer": 1,
+          "hint": "Name hint.",
+          "explain": "Pounded yam is made from yam."
+        },
+        {
+          "q": "Milk comes from…",
+          "options": [
+            "cows",
+            "plants only",
+            "fish",
+            "rocks"
+          ],
+          "answer": 0,
+          "hint": "Animal product.",
+          "explain": "Most milk is from cows."
+        },
+        {
+          "q": "Tuwo shinkafa is made from…",
+          "options": [
+            "yam",
+            "beans",
+            "rice",
+            "cassava"
+          ],
+          "answer": 2,
+          "hint": "Hausa dish.",
+          "explain": "Tuwo shinkafa is rice-based."
+        },
+        {
+          "q": "Food that has gone bad should be…",
+          "options": [
+            "eaten quickly",
+            "given to friends",
+            "hidden",
+            "thrown away"
+          ],
+          "answer": 3,
+          "hint": "Safety.",
+          "explain": "Spoilt food can make you sick."
+        },
+        {
+          "q": "Sharing meals with family shows…",
+          "options": [
+            "love and togetherness",
+            "greed",
+            "anger",
+            "laziness"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "Sharing shows love."
+        },
+        {
+          "q": "Where do we buy fresh food?",
+          "options": [
+            "market",
+            "bank",
+            "post office",
+            "police station"
+          ],
+          "answer": 0,
+          "hint": "Source.",
+          "explain": "Markets sell food."
+        },
+        {
+          "q": "Fruits should be ___ before eating.",
+          "options": [
+            "buried",
+            "washed",
+            "burnt",
+            "frozen"
+          ],
+          "answer": 1,
+          "hint": "Hygiene.",
+          "explain": "Washing removes dirt."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which food is made from cassava?",
+          "options": [
+            "fufu",
+            "moi moi",
+            "akara",
+            "jollof rice"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fufu is made from cassava."
+        },
+        {
+          "q": "Which food comes from a plant: fish, egg, plantain or meat?",
+          "options": [
+            "fish",
+            "plantain",
+            "egg",
+            "meat"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Plantain grows on a plant."
+        },
+        {
+          "q": "Beans are used to make…",
+          "options": [
+            "garri and fufu",
+            "pounded yam",
+            "amala",
+            "moi moi and akara"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Moi moi and akara are bean foods."
+        },
+        {
+          "q": "Where do farmers grow crops?",
+          "options": [
+            "in banks",
+            "in offices",
+            "on farms",
+            "in classrooms"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Crops grow on farms."
+        },
+        {
+          "q": "Which is good to do after eating?",
+          "options": [
+            "sleep at once",
+            "run at once",
+            "wash your hands and mouth",
+            "throw plates"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Clean up after meals."
+        },
+        {
+          "q": "Which food comes from an animal?",
+          "options": [
+            "rice",
+            "meat",
+            "yam",
+            "beans"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Meat comes from animals."
+        },
+        {
+          "q": "Amala is made from…",
+          "options": [
+            "rice",
+            "beans",
+            "yam flour",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Amala is made from yam flour (elubo)."
+        },
+        {
+          "q": "Which food comes from the sea or rivers?",
+          "options": [
+            "fish",
+            "yam",
+            "maize",
+            "beans"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Fish live in water."
         }
       ]
     },
@@ -914,6 +2657,224 @@
           "answer": 1,
           "hint": "We are one nation.",
           "explain": "Respecting other cultures keeps us united."
+        },
+        {
+          "q": "Eid-el-Fitr is celebrated by…",
+          "options": [
+            "Muslims after Ramadan",
+            "Christians at Easter",
+            "farmers at harvest only",
+            "fishermen"
+          ],
+          "answer": 0,
+          "hint": "Islamic festival.",
+          "explain": "Muslims celebrate Eid after the Ramadan fast."
+        },
+        {
+          "q": "Christmas celebrates…",
+          "options": [
+            "the new yam",
+            "the birth of Jesus Christ",
+            "fishing",
+            "independence"
+          ],
+          "answer": 1,
+          "hint": "Christian festival.",
+          "explain": "Christmas marks Jesus’ birth."
+        },
+        {
+          "q": "The Eyo festival is held in…",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Enugu",
+            "Maiduguri"
+          ],
+          "answer": 0,
+          "hint": "Masquerades in white.",
+          "explain": "Eyo is a Lagos festival."
+        },
+        {
+          "q": "The Osun-Osogbo festival honours…",
+          "options": [
+            "the river goddess Osun",
+            "a football team",
+            "the president",
+            "a market"
+          ],
+          "answer": 0,
+          "hint": "Yoruba festival.",
+          "explain": "It honours Osun."
+        },
+        {
+          "q": "The language people speak is part of their…",
+          "options": [
+            "weather",
+            "money",
+            "height",
+            "culture"
+          ],
+          "answer": 3,
+          "hint": "Culture includes language.",
+          "explain": "Language is culture."
+        },
+        {
+          "q": "Masquerades are part of many…",
+          "options": [
+            "school exams",
+            "bank meetings",
+            "hospital visits",
+            "traditional festivals"
+          ],
+          "answer": 3,
+          "hint": "Culture.",
+          "explain": "Masquerades appear at festivals."
+        },
+        {
+          "q": "Calabar Carnival is held in…",
+          "options": [
+            "December",
+            "June",
+            "March",
+            "August"
+          ],
+          "answer": 0,
+          "hint": "Festive season.",
+          "explain": "It is held in December."
+        },
+        {
+          "q": "Which food is a well-known Nigerian dish?",
+          "options": [
+            "jollof rice",
+            "pizza only",
+            "sushi only",
+            "tacos only"
+          ],
+          "answer": 0,
+          "hint": "Local food.",
+          "explain": "Jollof rice is popular in Nigeria."
+        },
+        {
+          "q": "Respecting other people’s festivals promotes…",
+          "options": [
+            "fights",
+            "peace and unity",
+            "hatred",
+            "loneliness"
+          ],
+          "answer": 1,
+          "hint": "Values.",
+          "explain": "Respect builds unity."
+        },
+        {
+          "q": "The way a people dress is part of their…",
+          "options": [
+            "climate",
+            "geography",
+            "culture",
+            "age"
+          ],
+          "answer": 2,
+          "hint": "Dress is culture.",
+          "explain": "Clothing is part of culture."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Argungu Fishing Festival is held in…",
+          "options": [
+            "Kebbi State",
+            "Lagos State",
+            "Enugu State",
+            "Rivers State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Argungu is in Kebbi State."
+        },
+        {
+          "q": "Which is NOT part of culture?",
+          "options": [
+            "food",
+            "dress",
+            "the weather",
+            "music"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weather is natural, not culture."
+        },
+        {
+          "q": "Durbar festivals feature…",
+          "options": [
+            "boat racing only",
+            "fishing only",
+            "horse riders in colourful dress",
+            "masquerades in white only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Durbars are royal horse parades."
+        },
+        {
+          "q": "The New Yam Festival celebrates…",
+          "options": [
+            "the birth of a king",
+            "independence",
+            "the new year",
+            "the first harvest of yams"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "It marks the yam harvest."
+        },
+        {
+          "q": "How should we treat cultures different from ours?",
+          "options": [
+            "with laughter",
+            "with hatred",
+            "with respect",
+            "by ignoring them"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Respect builds unity."
+        },
+        {
+          "q": "Eid-el-Kabir is celebrated by…",
+          "options": [
+            "Muslims",
+            "Christians only",
+            "farmers only",
+            "fishermen only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is a Muslim festival."
+        },
+        {
+          "q": "The Eyo masquerades dress in…",
+          "options": [
+            "red",
+            "white",
+            "black",
+            "green"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Eyo masquerades wear white."
+        },
+        {
+          "q": "Easter is celebrated by…",
+          "options": [
+            "Muslims only",
+            "traditional worshippers only",
+            "Christians",
+            "nobody"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Easter is a Christian festival."
         }
       ]
     },
@@ -1015,6 +2976,224 @@
           "answer": 1,
           "hint": "Keep personal details private.",
           "explain": "Never share personal details; tell a trusted adult."
+        },
+        {
+          "q": "Which is air transport?",
+          "options": [
+            "canoe",
+            "bus",
+            "train",
+            "aeroplane"
+          ],
+          "answer": 3,
+          "hint": "Flies.",
+          "explain": "Aeroplanes fly."
+        },
+        {
+          "q": "Which is land transport?",
+          "options": [
+            "train",
+            "ship",
+            "canoe",
+            "helicopter"
+          ],
+          "answer": 0,
+          "hint": "On land.",
+          "explain": "Trains travel on land."
+        },
+        {
+          "q": "A letter is sent through the…",
+          "options": [
+            "hospital",
+            "farm",
+            "market",
+            "post office"
+          ],
+          "answer": 3,
+          "hint": "Mail.",
+          "explain": "Post offices send letters."
+        },
+        {
+          "q": "Which is the fastest way to send a message today?",
+          "options": [
+            "town crier",
+            "letter by foot",
+            "phone call or text",
+            "smoke signal"
+          ],
+          "answer": 2,
+          "hint": "Modern.",
+          "explain": "Phones are instant."
+        },
+        {
+          "q": "A canoe is mainly used on…",
+          "options": [
+            "roads",
+            "in the air",
+            "rail lines",
+            "rivers and creeks"
+          ],
+          "answer": 3,
+          "hint": "Water transport.",
+          "explain": "Canoes travel on water."
+        },
+        {
+          "q": "Goods are carried by sea in…",
+          "options": [
+            "bicycles",
+            "ships",
+            "aeroplanes only",
+            "motorbikes"
+          ],
+          "answer": 1,
+          "hint": "Bulk.",
+          "explain": "Ships carry goods by sea."
+        },
+        {
+          "q": "Why should drivers obey traffic rules?",
+          "options": [
+            "To prevent accidents",
+            "To go faster",
+            "To scare others",
+            "To waste fuel"
+          ],
+          "answer": 0,
+          "hint": "Safety.",
+          "explain": "Rules keep roads safe."
+        },
+        {
+          "q": "Radio and television are forms of…",
+          "options": [
+            "land transport",
+            "farming",
+            "trading",
+            "mass communication"
+          ],
+          "answer": 3,
+          "hint": "Many people at once.",
+          "explain": "They reach many people."
+        },
+        {
+          "q": "In the past, chiefs sent messages through the…",
+          "options": [
+            "internet",
+            "email",
+            "satellite",
+            "town crier"
+          ],
+          "answer": 3,
+          "hint": "Traditional.",
+          "explain": "Town criers spread news."
+        },
+        {
+          "q": "Which is a modern form of communication?",
+          "options": [
+            "talking drum",
+            "town crier",
+            "smoke signal",
+            "email"
+          ],
+          "answer": 3,
+          "hint": "New.",
+          "explain": "Email is modern."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is water transport: canoe, bus, train or lorry?",
+          "options": [
+            "bus",
+            "train",
+            "lorry",
+            "canoe"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Canoes move on water."
+        },
+        {
+          "q": "In the past, who walked round a village announcing news?",
+          "options": [
+            "the postman with email",
+            "the TV",
+            "the radio",
+            "the town crier"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Town criers announced news."
+        },
+        {
+          "q": "Which transport is best for carrying heavy goods across the sea?",
+          "options": [
+            "bicycle",
+            "ship",
+            "motorbike",
+            "aeroplane only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ships carry heavy goods by sea."
+        },
+        {
+          "q": "Which animal was used for transport across the desert?",
+          "options": [
+            "goat",
+            "cat",
+            "camel",
+            "dog"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Camels cross deserts."
+        },
+        {
+          "q": "A message asks for your parents’ bank details. You should…",
+          "options": [
+            "send them",
+            "guess them",
+            "post them",
+            "not reply and tell an adult"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Never share bank details."
+        },
+        {
+          "q": "Which is air transport: helicopter, ship, train or bus?",
+          "options": [
+            "helicopter",
+            "ship",
+            "train",
+            "bus"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Helicopters fly."
+        },
+        {
+          "q": "Newspapers are a form of…",
+          "options": [
+            "transport",
+            "communication",
+            "farming",
+            "mining"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Newspapers spread information."
+        },
+        {
+          "q": "Which travels on rails?",
+          "options": [
+            "bus",
+            "canoe",
+            "train",
+            "aeroplane"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Trains run on rails."
         }
       ]
     },
@@ -1116,6 +3295,224 @@
           "answer": 0,
           "hint": "Food, shelter.",
           "explain": "Meet needs."
+        },
+        {
+          "q": "A farmer…",
+          "options": [
+            "cuts hair",
+            "sews clothes",
+            "grows crops and rears animals",
+            "flies planes"
+          ],
+          "answer": 2,
+          "hint": "Job.",
+          "explain": "Farmers grow food."
+        },
+        {
+          "q": "A carpenter works mainly with…",
+          "options": [
+            "cloth",
+            "hair",
+            "wood",
+            "fish"
+          ],
+          "answer": 2,
+          "hint": "Material.",
+          "explain": "Carpenters work with wood."
+        },
+        {
+          "q": "Which job produces goods?",
+          "options": [
+            "teacher",
+            "baker",
+            "doctor",
+            "lawyer"
+          ],
+          "answer": 1,
+          "hint": "Makes things.",
+          "explain": "Bakers make bread."
+        },
+        {
+          "q": "A blacksmith works with…",
+          "options": [
+            "wood only",
+            "cloth",
+            "clay only",
+            "metal"
+          ],
+          "answer": 3,
+          "hint": "Forge.",
+          "explain": "Blacksmiths shape metal."
+        },
+        {
+          "q": "A fisherman…",
+          "options": [
+            "grows yam",
+            "builds houses",
+            "catches fish",
+            "sells cars"
+          ],
+          "answer": 2,
+          "hint": "Job.",
+          "explain": "Fishermen catch fish."
+        },
+        {
+          "q": "Which job provides health care?",
+          "options": [
+            "nurse",
+            "mechanic",
+            "tailor",
+            "farmer"
+          ],
+          "answer": 0,
+          "hint": "Service.",
+          "explain": "Nurses care for the sick."
+        },
+        {
+          "q": "Money earned from work is called…",
+          "options": [
+            "tax only",
+            "debt",
+            "loan",
+            "income"
+          ],
+          "answer": 3,
+          "hint": "Earnings.",
+          "explain": "Income is money earned."
+        },
+        {
+          "q": "A lazy person who refuses to work…",
+          "options": [
+            "always gets rich",
+            "cannot meet their needs",
+            "is helpful",
+            "grows food"
+          ],
+          "answer": 1,
+          "hint": "Value of work.",
+          "explain": "Work meets needs."
+        },
+        {
+          "q": "Which job makes laws in Nigeria?",
+          "options": [
+            "barber",
+            "farmer",
+            "cook",
+            "legislator (lawmaker)"
+          ],
+          "answer": 3,
+          "hint": "Government.",
+          "explain": "Legislators make laws."
+        },
+        {
+          "q": "A potter makes…",
+          "options": [
+            "clay pots",
+            "shoes",
+            "clothes",
+            "bread"
+          ],
+          "answer": 0,
+          "hint": "Craft.",
+          "explain": "Potters make clay pots."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A person who builds houses is a…",
+          "options": [
+            "tailor",
+            "bricklayer",
+            "barber",
+            "nurse"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Bricklayers build houses."
+        },
+        {
+          "q": "Which job provides a service: teacher, potter, weaver or baker?",
+          "options": [
+            "teacher",
+            "potter",
+            "weaver",
+            "baker"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Teachers provide a service."
+        },
+        {
+          "q": "A cleaner, a doctor and a farmer all…",
+          "options": [
+            "do useless jobs",
+            "do the same job",
+            "never work",
+            "do honest work that deserves respect"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Every honest job deserves respect."
+        },
+        {
+          "q": "Crops grown mainly for sale are…",
+          "options": [
+            "food crops only",
+            "cash crops",
+            "weeds",
+            "flowers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Cash crops are grown to sell."
+        },
+        {
+          "q": "Which is a reason people work?",
+          "options": [
+            "to waste time",
+            "to be idle",
+            "to get bored",
+            "to provide for their families"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Work helps people meet needs."
+        },
+        {
+          "q": "A mechanic…",
+          "options": [
+            "repairs vehicles",
+            "bakes bread",
+            "catches fish",
+            "sews clothes"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Mechanics fix cars."
+        },
+        {
+          "q": "A barber…",
+          "options": [
+            "builds houses",
+            "sells fish",
+            "flies planes",
+            "cuts hair"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Barbers cut hair."
+        },
+        {
+          "q": "Which job produces goods: lawyer, nurse, teacher or weaver?",
+          "options": [
+            "lawyer",
+            "teacher",
+            "weaver",
+            "nurse"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Weavers make cloth."
         }
       ]
     },
@@ -1215,6 +3612,224 @@
           "answer": 0,
           "hint": "Wet months.",
           "explain": "April–October."
+        },
+        {
+          "q": "A large area of flat land is a…",
+          "options": [
+            "hill",
+            "plain",
+            "valley",
+            "plateau"
+          ],
+          "answer": 1,
+          "hint": "Landform.",
+          "explain": "Flat land is a plain."
+        },
+        {
+          "q": "Low land between hills is a…",
+          "options": [
+            "plateau",
+            "mountain",
+            "island",
+            "valley"
+          ],
+          "answer": 3,
+          "hint": "Landform.",
+          "explain": "Valleys lie between hills."
+        },
+        {
+          "q": "The Niger and Benue rivers meet at…",
+          "options": [
+            "Lagos",
+            "Lokoja",
+            "Kano",
+            "Port Harcourt"
+          ],
+          "answer": 1,
+          "hint": "Confluence.",
+          "explain": "They meet at Lokoja."
+        },
+        {
+          "q": "A high, flat-topped area of land is a…",
+          "options": [
+            "plateau",
+            "valley",
+            "plain",
+            "delta"
+          ],
+          "answer": 0,
+          "hint": "Landform.",
+          "explain": "A plateau is high and flat."
+        },
+        {
+          "q": "The highest point in Nigeria is…",
+          "options": [
+            "Zuma Rock",
+            "Chappal Waddi",
+            "Olumo Rock",
+            "Aso Rock"
+          ],
+          "answer": 1,
+          "hint": "Taraba State.",
+          "explain": "Chappal Waddi is the highest."
+        },
+        {
+          "q": "Land surrounded by water is an…",
+          "options": [
+            "valley",
+            "plain",
+            "hill",
+            "island"
+          ],
+          "answer": 3,
+          "hint": "Landform.",
+          "explain": "An island is surrounded by water."
+        },
+        {
+          "q": "Where a river splits into many channels before the sea is a…",
+          "options": [
+            "plateau",
+            "hill",
+            "valley",
+            "delta"
+          ],
+          "answer": 3,
+          "hint": "Niger Delta.",
+          "explain": "That is a delta."
+        },
+        {
+          "q": "The dry season in most of Nigeria is roughly…",
+          "options": [
+            "April to October",
+            "all year",
+            "November to March",
+            "never"
+          ],
+          "answer": 2,
+          "hint": "Seasons.",
+          "explain": "November to March is dry."
+        },
+        {
+          "q": "Which body of water is in the south of Nigeria?",
+          "options": [
+            "Lake Chad",
+            "Sahara",
+            "Atlantic Ocean",
+            "Mediterranean Sea"
+          ],
+          "answer": 2,
+          "hint": "Coast.",
+          "explain": "The Atlantic Ocean."
+        },
+        {
+          "q": "A raised landform lower than a mountain is a…",
+          "options": [
+            "valley",
+            "plain",
+            "lake",
+            "hill"
+          ],
+          "answer": 3,
+          "hint": "Landform.",
+          "explain": "Hills are lower than mountains."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which city is on a plateau?",
+          "options": [
+            "Lagos",
+            "Jos",
+            "Port Harcourt",
+            "Warri"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Jos sits on the Jos Plateau."
+        },
+        {
+          "q": "Harmattan blows from the…",
+          "options": [
+            "Atlantic Ocean",
+            "Niger Delta",
+            "Lake Chad only",
+            "Sahara Desert"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Harmattan comes from the Sahara."
+        },
+        {
+          "q": "The River Benue joins the River Niger at…",
+          "options": [
+            "Lagos",
+            "Lokoja",
+            "Kano",
+            "Ibadan"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "They meet at Lokoja."
+        },
+        {
+          "q": "Lake Chad is shared by Nigeria and…",
+          "options": [
+            "Ghana and Togo",
+            "Benin only",
+            "Chad, Niger and Cameroon",
+            "Senegal"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Four countries share Lake Chad."
+        },
+        {
+          "q": "Nigeria’s rainy season is roughly…",
+          "options": [
+            "November to February",
+            "all year",
+            "April to October",
+            "only in December"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Rains fall about April to October."
+        },
+        {
+          "q": "Where the Niger and Benue meet is called a…",
+          "options": [
+            "delta",
+            "plateau",
+            "confluence",
+            "island"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "A confluence is where rivers join."
+        },
+        {
+          "q": "The Niger Delta is in the…",
+          "options": [
+            "far north",
+            "south of Nigeria",
+            "north-west",
+            "Sahara"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The delta is in the south."
+        },
+        {
+          "q": "Flat, low land is called a…",
+          "options": [
+            "plateau",
+            "plain",
+            "hill",
+            "mountain"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "A plain is flat land."
         }
       ]
     },
@@ -1314,6 +3929,224 @@
           "answer": 3,
           "hint": "Convention.",
           "explain": "Top."
+        },
+        {
+          "q": "The sun sets in the…",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "south"
+          ],
+          "answer": 1,
+          "hint": "Direction.",
+          "explain": "The sun sets in the west."
+        },
+        {
+          "q": "The direction opposite east is…",
+          "options": [
+            "north",
+            "south",
+            "west",
+            "up"
+          ],
+          "answer": 2,
+          "hint": "Compass.",
+          "explain": "West is opposite east."
+        },
+        {
+          "q": "An instrument that shows direction is a…",
+          "options": [
+            "thermometer",
+            "ruler",
+            "compass",
+            "clock"
+          ],
+          "answer": 2,
+          "hint": "Needle points north.",
+          "explain": "A compass shows direction."
+        },
+        {
+          "q": "A map scale of 1 cm = 2 km. 5 cm on the map is…",
+          "options": [
+            "7 km",
+            "5 km",
+            "2.5 km",
+            "10 km"
+          ],
+          "answer": 3,
+          "hint": "Multiply.",
+          "explain": "5 × 2 = 10 km."
+        },
+        {
+          "q": "Symbols on a map are explained in the…",
+          "options": [
+            "title",
+            "key (legend)",
+            "scale",
+            "border"
+          ],
+          "answer": 1,
+          "hint": "Map parts.",
+          "explain": "The key explains symbols."
+        },
+        {
+          "q": "Between north and east is…",
+          "options": [
+            "north-east",
+            "south-west",
+            "north-west",
+            "south-east"
+          ],
+          "answer": 0,
+          "hint": "Compass points.",
+          "explain": "North-east."
+        },
+        {
+          "q": "The name of a map at the top is its…",
+          "options": [
+            "title",
+            "key",
+            "scale",
+            "symbol"
+          ],
+          "answer": 0,
+          "hint": "Map parts.",
+          "explain": "The title names the map."
+        },
+        {
+          "q": "A blue line on a map usually shows a…",
+          "options": [
+            "road",
+            "railway",
+            "river",
+            "border"
+          ],
+          "answer": 2,
+          "hint": "Map symbols.",
+          "explain": "Blue usually means water."
+        },
+        {
+          "q": "If you face north, east is on your…",
+          "options": [
+            "left",
+            "right",
+            "behind",
+            "in front"
+          ],
+          "answer": 1,
+          "hint": "Orientation.",
+          "explain": "East is to the right."
+        },
+        {
+          "q": "A plan of a classroom drawn from above is a…",
+          "options": [
+            "photo of the side",
+            "map (plan)",
+            "song",
+            "story"
+          ],
+          "answer": 1,
+          "hint": "Bird’s-eye view.",
+          "explain": "Plans are drawn from above."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The direction opposite south is…",
+          "options": [
+            "east",
+            "west",
+            "north",
+            "down"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "North is opposite south."
+        },
+        {
+          "q": "The part of a map that explains the symbols is the…",
+          "options": [
+            "title",
+            "key",
+            "scale",
+            "compass"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The key (legend) explains symbols."
+        },
+        {
+          "q": "Between north and west is…",
+          "options": [
+            "south-east",
+            "north-west",
+            "north-east",
+            "south-west"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "North-west lies between north and west."
+        },
+        {
+          "q": "A map scale of 1 cm = 1 km: 7 cm on the map is…",
+          "options": [
+            "1 km",
+            "8 km",
+            "70 km",
+            "7 km"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "7 × 1 = 7 km."
+        },
+        {
+          "q": "A small arrow marked “N” on a map shows…",
+          "options": [
+            "which way is north",
+            "the nearest school",
+            "a river",
+            "the scale"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is the north arrow."
+        },
+        {
+          "q": "Between south and west is…",
+          "options": [
+            "south-west",
+            "north-east",
+            "north-west",
+            "south-east"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "South-west lies between south and west."
+        },
+        {
+          "q": "The map scale is used to…",
+          "options": [
+            "name the map",
+            "explain colours",
+            "work out real distances",
+            "show the time"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The scale converts map distance."
+        },
+        {
+          "q": "If you face north, west is on your…",
+          "options": [
+            "right",
+            "behind",
+            "left",
+            "front"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "West is to the left when facing north."
         }
       ]
     },
@@ -1413,6 +4246,224 @@
           "answer": 0,
           "hint": "Many.",
           "explain": "Over 250."
+        },
+        {
+          "q": "The Hausa mainly live in the…",
+          "options": [
+            "south-west",
+            "north",
+            "south-east",
+            "Niger Delta"
+          ],
+          "answer": 1,
+          "hint": "Region.",
+          "explain": "Hausa are mainly northern."
+        },
+        {
+          "q": "The Igbo mainly live in the…",
+          "options": [
+            "south-east",
+            "north-west",
+            "north-east",
+            "south-west"
+          ],
+          "answer": 0,
+          "hint": "Region.",
+          "explain": "Igbo are mainly south-east."
+        },
+        {
+          "q": "The Ijaw mainly live in the…",
+          "options": [
+            "Sahara",
+            "Niger Delta",
+            "Jos Plateau",
+            "Lake Chad area"
+          ],
+          "answer": 1,
+          "hint": "Region.",
+          "explain": "Ijaw live in the delta."
+        },
+        {
+          "q": "The Tiv mainly live in…",
+          "options": [
+            "Lagos State",
+            "Benue State",
+            "Kano State",
+            "Borno State"
+          ],
+          "answer": 1,
+          "hint": "State.",
+          "explain": "Tiv are mainly in Benue."
+        },
+        {
+          "q": "The Efik mainly live in…",
+          "options": [
+            "Sokoto State",
+            "Ogun State",
+            "Cross River State",
+            "Kano State"
+          ],
+          "answer": 2,
+          "hint": "Calabar.",
+          "explain": "Efik are in Cross River."
+        },
+        {
+          "q": "The three largest ethnic groups are Hausa-Fulani, Yoruba and…",
+          "options": [
+            "Tiv",
+            "Igbo",
+            "Efik",
+            "Nupe"
+          ],
+          "answer": 1,
+          "hint": "Big three.",
+          "explain": "Igbo is the third."
+        },
+        {
+          "q": "Pidgin English helps people…",
+          "options": [
+            "stop talking",
+            "forget languages",
+            "from different groups talk to each other",
+            "learn maths"
+          ],
+          "answer": 2,
+          "hint": "Common tongue.",
+          "explain": "Pidgin links speakers."
+        },
+        {
+          "q": "Learning another Nigerian language helps…",
+          "options": [
+            "fights",
+            "understanding between peoples",
+            "confusion",
+            "hatred"
+          ],
+          "answer": 1,
+          "hint": "Unity.",
+          "explain": "It builds understanding."
+        },
+        {
+          "q": "The Nupe mainly live in…",
+          "options": [
+            "Lagos State",
+            "Rivers State",
+            "Anambra State",
+            "Niger State"
+          ],
+          "answer": 3,
+          "hint": "State.",
+          "explain": "Nupe are mainly in Niger State."
+        },
+        {
+          "q": "Why do we respect other ethnic groups?",
+          "options": [
+            "So we can laugh at them",
+            "So we can fight",
+            "It does not matter",
+            "So we can live together in peace"
+          ],
+          "answer": 3,
+          "hint": "Unity.",
+          "explain": "Respect keeps peace."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which language is used in Nigerian courts and offices?",
+          "options": [
+            "French",
+            "Arabic",
+            "Spanish",
+            "English"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "English is the official language."
+        },
+        {
+          "q": "Which group mainly lives in the south-west?",
+          "options": [
+            "Yoruba",
+            "Kanuri",
+            "Hausa",
+            "Igbo"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Yoruba are mainly south-west."
+        },
+        {
+          "q": "Which group mainly lives around Lake Chad?",
+          "options": [
+            "Yoruba",
+            "Kanuri",
+            "Ijaw",
+            "Efik"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Kanuri live in Borno near Lake Chad."
+        },
+        {
+          "q": "Pupils from different ethnic groups working together shows…",
+          "options": [
+            "tribalism",
+            "hatred",
+            "unity in diversity",
+            "division"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Working together despite differences."
+        },
+        {
+          "q": "Nigeria is called a multi-ethnic country because it has…",
+          "options": [
+            "one ethnic group",
+            "no languages",
+            "many ethnic groups",
+            "only one state"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It has over 250 ethnic groups."
+        },
+        {
+          "q": "The Hausa language is mostly spoken in the…",
+          "options": [
+            "south-east",
+            "north",
+            "south-west",
+            "Niger Delta"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Hausa is widely spoken in the north."
+        },
+        {
+          "q": "The Igbo language is mostly spoken in the…",
+          "options": [
+            "south-east",
+            "north-west",
+            "north-east",
+            "far north"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Igbo is spoken in the south-east."
+        },
+        {
+          "q": "The Tiv people mainly live in…",
+          "options": [
+            "Benue State",
+            "Kano State",
+            "Lagos State",
+            "Ogun State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tiv are mainly in Benue."
         }
       ]
     },
@@ -1512,6 +4563,224 @@
           "answer": 2,
           "hint": "Effort.",
           "explain": "Works carefully."
+        },
+        {
+          "q": "Returning a lost wallet to its owner shows…",
+          "options": [
+            "honesty",
+            "greed",
+            "laziness",
+            "pride"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "Returning it is honest."
+        },
+        {
+          "q": "Telling lies to escape punishment is…",
+          "options": [
+            "dishonest",
+            "brave",
+            "wise",
+            "kind"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "Lying is dishonest."
+        },
+        {
+          "q": "Respecting other people’s property means…",
+          "options": [
+            "breaking it",
+            "hiding it",
+            "not damaging or taking it",
+            "selling it"
+          ],
+          "answer": 2,
+          "hint": "Respect.",
+          "explain": "Leave others’ things alone."
+        },
+        {
+          "q": "Sharing your lunch with a hungry friend shows…",
+          "options": [
+            "greed",
+            "anger",
+            "pride",
+            "kindness"
+          ],
+          "answer": 3,
+          "hint": "Values.",
+          "explain": "Sharing is kind."
+        },
+        {
+          "q": "Finishing your homework on time shows…",
+          "options": [
+            "laziness",
+            "dishonesty",
+            "rudeness",
+            "responsibility"
+          ],
+          "answer": 3,
+          "hint": "Values.",
+          "explain": "It shows responsibility."
+        },
+        {
+          "q": "Listening when elders speak shows…",
+          "options": [
+            "respect",
+            "rudeness",
+            "fear",
+            "boredom"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "Listening is respectful."
+        },
+        {
+          "q": "Admitting a mistake shows…",
+          "options": [
+            "honesty",
+            "weakness",
+            "foolishness",
+            "rudeness"
+          ],
+          "answer": 0,
+          "hint": "Values.",
+          "explain": "Owning up is honest."
+        },
+        {
+          "q": "A pupil who cheats in an exam may…",
+          "options": [
+            "always be rewarded",
+            "become wise",
+            "be punished and learn nothing",
+            "help others"
+          ],
+          "answer": 2,
+          "hint": "Consequences.",
+          "explain": "Cheating has consequences."
+        },
+        {
+          "q": "Saying thank you to the school cleaner shows…",
+          "options": [
+            "rudeness",
+            "pride",
+            "laziness",
+            "respect for all workers"
+          ],
+          "answer": 3,
+          "hint": "Dignity.",
+          "explain": "Everyone deserves respect."
+        },
+        {
+          "q": "Keeping a promise shows you are…",
+          "options": [
+            "dishonest",
+            "trustworthy",
+            "lazy",
+            "greedy"
+          ],
+          "answer": 1,
+          "hint": "Values.",
+          "explain": "Keeping promises builds trust."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What should you do if a friend asks to copy your test?",
+          "options": [
+            "let them copy",
+            "say no politely",
+            "write their answers",
+            "swap papers"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Copying is cheating."
+        },
+        {
+          "q": "Visiting a sick friend shows…",
+          "options": [
+            "care and kindness",
+            "rudeness",
+            "greed",
+            "laziness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Visiting shows care."
+        },
+        {
+          "q": "Borrowing a pencil and returning it shows…",
+          "options": [
+            "honesty",
+            "stealing",
+            "greed",
+            "rudeness"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Returning borrowed things is honest."
+        },
+        {
+          "q": "Not writing on school walls shows respect for…",
+          "options": [
+            "nobody",
+            "only teachers",
+            "the weather",
+            "public property"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Respect public property."
+        },
+        {
+          "q": "Which shows hard work?",
+          "options": [
+            "copying homework",
+            "practising maths every day",
+            "skipping class",
+            "sleeping in lessons"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Daily practice is hard work."
+        },
+        {
+          "q": "Telling the truth even when it is hard shows…",
+          "options": [
+            "fear",
+            "rudeness",
+            "honesty",
+            "greed"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Truth-telling is honesty."
+        },
+        {
+          "q": "Speaking politely to elders shows…",
+          "options": [
+            "rudeness",
+            "fear",
+            "respect",
+            "laziness"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Polite speech shows respect."
+        },
+        {
+          "q": "If you find money on the school floor, you should…",
+          "options": [
+            "give it to a teacher",
+            "keep it secretly",
+            "spend it",
+            "throw it away"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Handing it in is honest."
         }
       ]
     },
@@ -1611,6 +4880,224 @@
           "answer": 3,
           "hint": "Units.",
           "explain": "₦1."
+        },
+        {
+          "q": "Money used in Nigeria is printed by the…",
+          "options": [
+            "Central Bank of Nigeria",
+            "Post Office",
+            "Police",
+            "Market Union"
+          ],
+          "answer": 0,
+          "hint": "Authority.",
+          "explain": "The CBN issues the naira."
+        },
+        {
+          "q": "A person who buys goods is a…",
+          "options": [
+            "buyer (customer)",
+            "seller",
+            "farmer",
+            "judge"
+          ],
+          "answer": 0,
+          "hint": "Trade.",
+          "explain": "A buyer pays for goods."
+        },
+        {
+          "q": "Why is money better than barter?",
+          "options": [
+            "It grows on trees",
+            "It is easy to carry and accepted by all",
+            "It never runs out",
+            "It can be eaten"
+          ],
+          "answer": 1,
+          "hint": "Medium of exchange.",
+          "explain": "Money is widely accepted."
+        },
+        {
+          "q": "Markets held on certain days are called…",
+          "options": [
+            "daily markets",
+            "supermarkets",
+            "online shops only",
+            "periodic markets"
+          ],
+          "answer": 3,
+          "hint": "Schedule.",
+          "explain": "They meet on set days."
+        },
+        {
+          "q": "Lowering a price by talking with the seller is…",
+          "options": [
+            "stealing",
+            "barter",
+            "bargaining",
+            "saving"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "Bargaining agrees a price."
+        },
+        {
+          "q": "Onitsha Main Market is in…",
+          "options": [
+            "Kano State",
+            "Lagos State",
+            "Anambra State",
+            "Borno State"
+          ],
+          "answer": 2,
+          "hint": "Big market.",
+          "explain": "Onitsha is in Anambra."
+        },
+        {
+          "q": "Money kept for future use is…",
+          "options": [
+            "debt",
+            "tax",
+            "change",
+            "savings"
+          ],
+          "answer": 3,
+          "hint": "Keep it.",
+          "explain": "Savings are kept for later."
+        },
+        {
+          "q": "The coins and notes of the naira are called…",
+          "options": [
+            "barter",
+            "goods",
+            "services",
+            "currency"
+          ],
+          "answer": 3,
+          "hint": "Money form.",
+          "explain": "They are currency."
+        },
+        {
+          "q": "Selling goods to other countries is…",
+          "options": [
+            "importing",
+            "bartering",
+            "exporting",
+            "borrowing"
+          ],
+          "answer": 2,
+          "hint": "Trade.",
+          "explain": "Exports go abroad."
+        },
+        {
+          "q": "Buying goods from other countries is…",
+          "options": [
+            "exporting",
+            "bartering",
+            "saving",
+            "importing"
+          ],
+          "answer": 3,
+          "hint": "Trade.",
+          "explain": "Imports come in."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Swapping a goat for bags of rice is an example of…",
+          "options": [
+            "saving",
+            "banking",
+            "tax",
+            "barter"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Goods for goods is barter."
+        },
+        {
+          "q": "Nigeria’s currency is the…",
+          "options": [
+            "cedi",
+            "dollar",
+            "naira",
+            "pound"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The naira is Nigeria’s money."
+        },
+        {
+          "q": "A person who sells goods in the market is a…",
+          "options": [
+            "buyer",
+            "trader (seller)",
+            "judge",
+            "pilot"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Traders sell goods."
+        },
+        {
+          "q": "Kano’s famous old market is…",
+          "options": [
+            "Onitsha Main Market",
+            "Balogun Market",
+            "Kurmi Market",
+            "Oja Oba"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Kurmi Market is in Kano."
+        },
+        {
+          "q": "₦2 is the same as…",
+          "options": [
+            "200 kobo",
+            "20 kobo",
+            "2 kobo",
+            "2,000 kobo"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "2 × 100 = 200 kobo."
+        },
+        {
+          "q": "A market that opens every day is a…",
+          "options": [
+            "periodic market",
+            "daily market",
+            "night market only",
+            "online shop only"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Daily markets open every day."
+        },
+        {
+          "q": "Lowering a price by agreement with the seller is…",
+          "options": [
+            "barter",
+            "saving",
+            "bargaining",
+            "exporting"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Bargaining agrees on a price."
+        },
+        {
+          "q": "Balogun Market is in…",
+          "options": [
+            "Kano",
+            "Onitsha",
+            "Jos",
+            "Lagos"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Balogun Market is in Lagos."
         }
       ]
     },
@@ -1712,6 +5199,224 @@
           "answer": 1,
           "hint": "Show respect.",
           "explain": "Stand still and respectful for the anthem."
+        },
+        {
+          "q": "The white on the Nigerian flag stands for…",
+          "options": [
+            "farming",
+            "oil",
+            "peace and unity",
+            "rivers"
+          ],
+          "answer": 2,
+          "hint": "Flag colours.",
+          "explain": "White stands for peace and unity."
+        },
+        {
+          "q": "Nigeria’s motto is…",
+          "options": [
+            "Freedom and Gold",
+            "Work and Play",
+            "One People One Song",
+            "Unity and Faith, Peace and Progress"
+          ],
+          "answer": 3,
+          "hint": "Coat of arms.",
+          "explain": "That is the national motto."
+        },
+        {
+          "q": "On the coat of arms, the eagle stands for…",
+          "options": [
+            "peace",
+            "strength",
+            "farming",
+            "rivers"
+          ],
+          "answer": 1,
+          "hint": "Symbol.",
+          "explain": "The eagle shows strength."
+        },
+        {
+          "q": "The capital of Nigeria moved from Lagos to Abuja in…",
+          "options": [
+            "1960",
+            "1914",
+            "1991",
+            "2000"
+          ],
+          "answer": 2,
+          "hint": "Capital change.",
+          "explain": "The move was in 1991."
+        },
+        {
+          "q": "The Nigerian flag was designed by…",
+          "options": [
+            "Nnamdi Azikiwe",
+            "Lord Lugard",
+            "Taiwo Akinkunmi",
+            "Herbert Macaulay"
+          ],
+          "answer": 2,
+          "hint": "Designer.",
+          "explain": "Michael Taiwo Akinkunmi designed it."
+        },
+        {
+          "q": "The Y shape on the coat of arms represents…",
+          "options": [
+            "two roads",
+            "two kings",
+            "the Rivers Niger and Benue",
+            "two trees"
+          ],
+          "answer": 2,
+          "hint": "Symbol.",
+          "explain": "It shows the two rivers meeting."
+        },
+        {
+          "q": "Lagos is in the…",
+          "options": [
+            "north-east",
+            "south-west",
+            "south-east",
+            "north-west"
+          ],
+          "answer": 1,
+          "hint": "Region.",
+          "explain": "Lagos is in the south-west."
+        },
+        {
+          "q": "Kano is in the…",
+          "options": [
+            "south-east",
+            "south-west",
+            "Niger Delta",
+            "north-west"
+          ],
+          "answer": 3,
+          "hint": "Region.",
+          "explain": "Kano is in the north-west."
+        },
+        {
+          "q": "The national pledge begins with…",
+          "options": [
+            "“Arise, O compatriots”",
+            "“I pledge to Nigeria my country”",
+            "“God bless Nigeria”",
+            "“Good morning”"
+          ],
+          "answer": 1,
+          "hint": "Pledge.",
+          "explain": "That is how it begins."
+        },
+        {
+          "q": "How many colours does the Nigerian flag have?",
+          "options": [
+            "3",
+            "2",
+            "1",
+            "4"
+          ],
+          "answer": 1,
+          "hint": "Green and white.",
+          "explain": "Two colours."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many states does Nigeria have: 19, 30, 36 or 37?",
+          "options": [
+            "30",
+            "19",
+            "37",
+            "36"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Nigeria has 36 states and the FCT."
+        },
+        {
+          "q": "What is the capital of Nigeria: Abuja, Ibadan, Kano or Lagos?",
+          "options": [
+            "Lagos",
+            "Kano",
+            "Abuja",
+            "Ibadan"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Abuja is the capital."
+        },
+        {
+          "q": "The Nigerian flag colours are…",
+          "options": [
+            "green, white, green",
+            "red, white, blue",
+            "green, yellow, red",
+            "black, gold"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The flag is green-white-green."
+        },
+        {
+          "q": "Nigeria’s Independence Day is celebrated on…",
+          "options": [
+            "12 June",
+            "27 May",
+            "1 October",
+            "25 December"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Independence Day is 1 October."
+        },
+        {
+          "q": "Nigeria’s national pledge is said…",
+          "options": [
+            "to start a game",
+            "to buy things",
+            "to show loyalty to the country",
+            "to greet friends only"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The pledge shows loyalty."
+        },
+        {
+          "q": "The national anthem begins with…",
+          "options": [
+            "“I pledge to Nigeria”",
+            "“Arise, O compatriots”",
+            "“Nigeria we hail thee” only",
+            "“Good morning Nigeria”"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The current anthem starts “Arise, O compatriots”."
+        },
+        {
+          "q": "The horses on the coat of arms stand for…",
+          "options": [
+            "farming",
+            "oil",
+            "rivers",
+            "dignity"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The horses represent dignity."
+        },
+        {
+          "q": "Abuja is in the…",
+          "options": [
+            "Federal Capital Territory",
+            "Lagos State",
+            "Kano State",
+            "Rivers State"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Abuja is in the FCT."
         }
       ]
     },
@@ -1813,6 +5518,224 @@
           "answer": 0,
           "hint": "Everyone shares it.",
           "explain": "A clean environment helps the whole community."
+        },
+        {
+          "q": "Which is a right of every child?",
+          "options": [
+            "driving a car",
+            "education",
+            "voting",
+            "owning a gun"
+          ],
+          "answer": 1,
+          "hint": "Children’s rights.",
+          "explain": "Every child has a right to education."
+        },
+        {
+          "q": "Doing your homework is a…",
+          "options": [
+            "right",
+            "punishment",
+            "game",
+            "responsibility"
+          ],
+          "answer": 3,
+          "hint": "Duty.",
+          "explain": "Homework is your duty."
+        },
+        {
+          "q": "A child’s right to a name means…",
+          "options": [
+            "children have no names",
+            "only adults have names",
+            "every child should be registered and named",
+            "names cost money"
+          ],
+          "answer": 2,
+          "hint": "Identity.",
+          "explain": "Every child should have a name."
+        },
+        {
+          "q": "Respecting the rights of others is a…",
+          "options": [
+            "right only",
+            "crime",
+            "hobby",
+            "responsibility"
+          ],
+          "answer": 3,
+          "hint": "Duty.",
+          "explain": "Respecting others is our duty."
+        },
+        {
+          "q": "The right to play means children should…",
+          "options": [
+            "work all day",
+            "never rest",
+            "have time to rest and play",
+            "only study"
+          ],
+          "answer": 2,
+          "hint": "Leisure.",
+          "explain": "Children need play."
+        },
+        {
+          "q": "A responsibility at home is…",
+          "options": [
+            "breaking plates",
+            "wasting water",
+            "keeping your room tidy",
+            "shouting at parents"
+          ],
+          "answer": 2,
+          "hint": "Duty.",
+          "explain": "Tidying is a duty."
+        },
+        {
+          "q": "Which right is about being safe from harm?",
+          "options": [
+            "play",
+            "protection",
+            "name",
+            "education"
+          ],
+          "answer": 1,
+          "hint": "Safety.",
+          "explain": "Protection keeps children safe."
+        },
+        {
+          "q": "Which body can help children whose rights are abused?",
+          "options": [
+            "the police and social welfare",
+            "a stranger online",
+            "nobody",
+            "a shopkeeper"
+          ],
+          "answer": 0,
+          "hint": "Help.",
+          "explain": "Police and welfare officers help."
+        },
+        {
+          "q": "Paying taxes is a responsibility of…",
+          "options": [
+            "adult citizens",
+            "babies",
+            "animals",
+            "visitors only"
+          ],
+          "answer": 0,
+          "hint": "Civic duty.",
+          "explain": "Adults pay taxes."
+        },
+        {
+          "q": "Obeying school rules is a…",
+          "options": [
+            "right",
+            "responsibility",
+            "hobby",
+            "punishment"
+          ],
+          "answer": 1,
+          "hint": "Duty.",
+          "explain": "Pupils should obey rules."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which is a child’s right: education, voting, driving or marrying?",
+          "options": [
+            "voting",
+            "driving",
+            "education",
+            "marrying"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Every child has a right to education."
+        },
+        {
+          "q": "Which is a pupil’s responsibility at school?",
+          "options": [
+            "respecting teachers and classmates",
+            "bullying others",
+            "damaging books",
+            "skipping class"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Respecting others is a duty."
+        },
+        {
+          "q": "The Child Rights Act was passed in…",
+          "options": [
+            "2003",
+            "1960",
+            "1914",
+            "1999"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It became law in 2003."
+        },
+        {
+          "q": "Which is a trusted adult a child can report abuse to?",
+          "options": [
+            "a teacher",
+            "a stranger",
+            "the abuser",
+            "nobody"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Teachers can help."
+        },
+        {
+          "q": "Obeying the law is a responsibility to your…",
+          "options": [
+            "pet",
+            "country",
+            "toys",
+            "shoes"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Citizens obey the law."
+        },
+        {
+          "q": "The right to health means children should get…",
+          "options": [
+            "no food",
+            "no rest",
+            "medical care when sick",
+            "no school"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Health care is a child’s right."
+        },
+        {
+          "q": "Rights and responsibilities…",
+          "options": [
+            "have nothing to do with each other",
+            "go together",
+            "are only for adults",
+            "are the same thing"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Every right comes with duties."
+        },
+        {
+          "q": "Helping to keep the classroom clean is a…",
+          "options": [
+            "responsibility",
+            "right",
+            "crime",
+            "prize"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is a pupil’s duty."
         }
       ]
     },
@@ -1913,6 +5836,224 @@
           "answer": 1,
           "hint": "Serves people.",
           "explain": "Honest and fair."
+        },
+        {
+          "q": "The arm of government that carries out laws is the…",
+          "options": [
+            "legislature",
+            "judiciary",
+            "executive",
+            "media"
+          ],
+          "answer": 2,
+          "hint": "Arms of government.",
+          "explain": "The executive enforces laws."
+        },
+        {
+          "q": "The arm of government that interprets laws is the…",
+          "options": [
+            "judiciary",
+            "executive",
+            "legislature",
+            "police"
+          ],
+          "answer": 0,
+          "hint": "Courts.",
+          "explain": "The judiciary interprets laws."
+        },
+        {
+          "q": "The head of the federal government is the…",
+          "options": [
+            "President",
+            "Governor",
+            "Chairman",
+            "Senator"
+          ],
+          "answer": 0,
+          "hint": "Federal leader.",
+          "explain": "The President heads it."
+        },
+        {
+          "q": "The head of a local government is the…",
+          "options": [
+            "Chairman",
+            "Governor",
+            "President",
+            "Speaker"
+          ],
+          "answer": 0,
+          "hint": "LGA leader.",
+          "explain": "A Chairman heads an LGA."
+        },
+        {
+          "q": "The National Assembly is made up of the Senate and the…",
+          "options": [
+            "Supreme Court",
+            "House of Representatives",
+            "State House of Assembly",
+            "Local Council"
+          ],
+          "answer": 1,
+          "hint": "Federal legislature.",
+          "explain": "Senate + House of Reps."
+        },
+        {
+          "q": "Choosing leaders by voting is called an…",
+          "options": [
+            "coronation",
+            "election",
+            "census",
+            "festival"
+          ],
+          "answer": 1,
+          "hint": "Democracy.",
+          "explain": "Voting is an election."
+        },
+        {
+          "q": "The three tiers of government are federal, state and…",
+          "options": [
+            "village only",
+            "family",
+            "school",
+            "local"
+          ],
+          "answer": 3,
+          "hint": "Tiers.",
+          "explain": "Local is the third tier."
+        },
+        {
+          "q": "A good leader should be…",
+          "options": [
+            "selfish",
+            "lazy",
+            "dishonest",
+            "honest and fair"
+          ],
+          "answer": 3,
+          "hint": "Qualities.",
+          "explain": "Good leaders are honest and fair."
+        },
+        {
+          "q": "The highest court in Nigeria is the…",
+          "options": [
+            "Magistrate Court",
+            "Customary Court",
+            "High Court",
+            "Supreme Court"
+          ],
+          "answer": 3,
+          "hint": "Courts.",
+          "explain": "The Supreme Court is the highest."
+        },
+        {
+          "q": "Government provides roads, schools and hospitals using…",
+          "options": [
+            "taxes",
+            "gifts only",
+            "games",
+            "festivals"
+          ],
+          "answer": 0,
+          "hint": "Revenue.",
+          "explain": "Taxes pay for services."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "The Senate belongs to the…",
+          "options": [
+            "executive",
+            "legislature",
+            "judiciary",
+            "army"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Senate makes laws."
+        },
+        {
+          "q": "The second-in-command of a state is the…",
+          "options": [
+            "Senator",
+            "Deputy Governor",
+            "Chairman",
+            "Speaker"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The Deputy Governor assists the Governor."
+        },
+        {
+          "q": "How many local government areas does Nigeria have: 1,000, 36, 500 or 774?",
+          "options": [
+            "36",
+            "500",
+            "774",
+            "1,000"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Nigeria has 774 LGAs."
+        },
+        {
+          "q": "A card that allows a Nigerian to vote is the…",
+          "options": [
+            "voter’s card (PVC)",
+            "library card",
+            "ATM card",
+            "school ID only"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "The Permanent Voter’s Card allows voting."
+        },
+        {
+          "q": "Which is a quality of a bad leader?",
+          "options": [
+            "fairness",
+            "dishonesty",
+            "honesty",
+            "hard work"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Dishonesty makes a bad leader."
+        },
+        {
+          "q": "Courts belong to which arm of government?",
+          "options": [
+            "legislature",
+            "executive",
+            "judiciary",
+            "media"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "The judiciary runs the courts."
+        },
+        {
+          "q": "The head of a local government area is the…",
+          "options": [
+            "President",
+            "Chairman",
+            "Governor",
+            "Senator"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "LGAs are led by a Chairman."
+        },
+        {
+          "q": "The body that conducts elections in Nigeria is…",
+          "options": [
+            "NPC",
+            "NDLEA",
+            "INEC",
+            "CBN"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "INEC is the Independent National Electoral Commission."
         }
       ]
     },
@@ -2012,6 +6153,224 @@
           "answer": 2,
           "hint": "Around Lake Chad.",
           "explain": "Kanem-Bornu."
+        },
+        {
+          "q": "The name “Nigeria” was suggested by…",
+          "options": [
+            "Lord Lugard",
+            "Nnamdi Azikiwe",
+            "Flora Shaw",
+            "Mungo Park"
+          ],
+          "answer": 2,
+          "hint": "Naming.",
+          "explain": "Flora Shaw (later Lady Lugard) suggested it."
+        },
+        {
+          "q": "The Benin Kingdom was ruled by the…",
+          "options": [
+            "Emir",
+            "Oba",
+            "Alaafin",
+            "Shehu"
+          ],
+          "answer": 1,
+          "hint": "Ruler title.",
+          "explain": "Benin is ruled by the Oba."
+        },
+        {
+          "q": "The Oyo Empire was ruled by the…",
+          "options": [
+            "Alaafin",
+            "Oba of Benin",
+            "Emir of Kano",
+            "Shehu of Borno"
+          ],
+          "answer": 0,
+          "hint": "Ruler title.",
+          "explain": "The Alaafin ruled Oyo."
+        },
+        {
+          "q": "Before 1914, Nigeria was ruled as…",
+          "options": [
+            "separate Northern and Southern protectorates",
+            "one republic",
+            "36 states",
+            "one city"
+          ],
+          "answer": 0,
+          "hint": "Amalgamation.",
+          "explain": "Two protectorates were joined in 1914."
+        },
+        {
+          "q": "Nigeria was colonised by…",
+          "options": [
+            "Britain",
+            "France",
+            "Portugal",
+            "Germany"
+          ],
+          "answer": 0,
+          "hint": "Colonial power.",
+          "explain": "Britain colonised Nigeria."
+        },
+        {
+          "q": "The first Prime Minister of Nigeria was…",
+          "options": [
+            "Sir Abubakar Tafawa Balewa",
+            "Nnamdi Azikiwe",
+            "Obafemi Awolowo",
+            "Ahmadu Bello"
+          ],
+          "answer": 0,
+          "hint": "1960.",
+          "explain": "Tafawa Balewa was first PM."
+        },
+        {
+          "q": "Herbert Macaulay is remembered as…",
+          "options": [
+            "the first President",
+            "a father of Nigerian nationalism",
+            "a colonial governor",
+            "a footballer"
+          ],
+          "answer": 1,
+          "hint": "Nationalist.",
+          "explain": "He led early nationalism."
+        },
+        {
+          "q": "The Kanem-Bornu Empire was in the…",
+          "options": [
+            "south-west",
+            "south-east",
+            "north-east",
+            "Niger Delta"
+          ],
+          "answer": 2,
+          "hint": "Region.",
+          "explain": "Kanem-Bornu was around Lake Chad."
+        },
+        {
+          "q": "Who was the first Premier of the Northern Region?",
+          "options": [
+            "Obafemi Awolowo",
+            "Michael Okpara",
+            "Nnamdi Azikiwe",
+            "Sir Ahmadu Bello"
+          ],
+          "answer": 3,
+          "hint": "Regions.",
+          "explain": "Ahmadu Bello was Premier of the North."
+        },
+        {
+          "q": "Obafemi Awolowo was Premier of the…",
+          "options": [
+            "Northern Region",
+            "Eastern Region",
+            "Mid-West only",
+            "Western Region"
+          ],
+          "answer": 3,
+          "hint": "Regions.",
+          "explain": "Awolowo led the West."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Who announced Nigeria’s independence as Prime Minister in 1960?",
+          "options": [
+            "Lord Lugard",
+            "Tafawa Balewa",
+            "Queen Victoria",
+            "Olusegun Obasanjo"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Balewa was PM at independence."
+        },
+        {
+          "q": "In 1914, the Northern and Southern Protectorates were…",
+          "options": [
+            "split into 36 states",
+            "sold",
+            "made independent",
+            "joined into one Nigeria"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The amalgamation joined them."
+        },
+        {
+          "q": "When Nigeria became a republic, the head of state became…",
+          "options": [
+            "the British Queen",
+            "a Prime Minister only",
+            "a Governor",
+            "a Nigerian President"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "In 1963 Nigeria got its own President."
+        },
+        {
+          "q": "Nnamdi Azikiwe was popularly called…",
+          "options": [
+            "Baba",
+            "Sardauna",
+            "Awo",
+            "Zik"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Azikiwe was known as “Zik”."
+        },
+        {
+          "q": "Which was an early northern empire: Benin, Calabar, Kanem-Bornu or Oyo?",
+          "options": [
+            "Benin",
+            "Kanem-Bornu",
+            "Oyo",
+            "Calabar"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Kanem-Bornu was in the north-east."
+        },
+        {
+          "q": "The traditional ruler of Benin is the…",
+          "options": [
+            "Alaafin",
+            "Emir",
+            "Obi",
+            "Oba"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "The Oba rules Benin."
+        },
+        {
+          "q": "Which country colonised Nigeria?",
+          "options": [
+            "Britain",
+            "Spain",
+            "Germany",
+            "Belgium"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Nigeria was a British colony."
+        },
+        {
+          "q": "Ahmadu Bello was also known as the…",
+          "options": [
+            "Oba of Benin",
+            "Sardauna of Sokoto",
+            "Alaafin of Oyo",
+            "Zik of Africa"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Ahmadu Bello was the Sardauna."
         }
       ]
     },
@@ -2111,6 +6470,224 @@
           "answer": 1,
           "hint": "Density.",
           "explain": "Densely populated."
+        },
+        {
+          "q": "The number of people living in a place is its…",
+          "options": [
+            "population",
+            "census",
+            "map",
+            "climate"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Population is the number of people."
+        },
+        {
+          "q": "A place with few people over a large area is…",
+          "options": [
+            "densely populated",
+            "overcrowded",
+            "sparsely populated",
+            "a city"
+          ],
+          "answer": 2,
+          "hint": "Density.",
+          "explain": "Few people = sparse."
+        },
+        {
+          "q": "Which city has one of the largest populations in Nigeria?",
+          "options": [
+            "Yola",
+            "Lokoja",
+            "Jalingo",
+            "Lagos"
+          ],
+          "answer": 3,
+          "hint": "Big city.",
+          "explain": "Lagos has a huge population."
+        },
+        {
+          "q": "A census is usually held every…",
+          "options": [
+            "10 years (in many countries)",
+            "year",
+            "month",
+            "100 years"
+          ],
+          "answer": 0,
+          "hint": "Planning.",
+          "explain": "Censuses are often held every ten years."
+        },
+        {
+          "q": "People moving from villages to cities is…",
+          "options": [
+            "emigration abroad only",
+            "census",
+            "birth rate",
+            "rural–urban migration"
+          ],
+          "answer": 3,
+          "hint": "Movement.",
+          "explain": "It is rural–urban migration."
+        },
+        {
+          "q": "A rapidly growing population needs more…",
+          "options": [
+            "fewer roads",
+            "fewer teachers",
+            "less food",
+            "schools, hospitals and jobs"
+          ],
+          "answer": 3,
+          "hint": "Planning.",
+          "explain": "More people need more services."
+        },
+        {
+          "q": "The number of babies born each year per 1,000 people is the…",
+          "options": [
+            "birth rate",
+            "death rate",
+            "census",
+            "migration"
+          ],
+          "answer": 0,
+          "hint": "Population term.",
+          "explain": "It is the birth rate."
+        },
+        {
+          "q": "Overcrowding in cities can cause…",
+          "options": [
+            "more forests",
+            "fewer people",
+            "less noise",
+            "traffic jams and slums"
+          ],
+          "answer": 3,
+          "hint": "Problems.",
+          "explain": "Overcrowding strains cities."
+        },
+        {
+          "q": "People who come into a country to live are…",
+          "options": [
+            "emigrants",
+            "immigrants",
+            "farmers",
+            "tourists only"
+          ],
+          "answer": 1,
+          "hint": "Migration.",
+          "explain": "Immigrants arrive to live."
+        },
+        {
+          "q": "The population of Nigeria is estimated at over…",
+          "options": [
+            "2 million",
+            "20 million",
+            "200 million",
+            "2 billion"
+          ],
+          "answer": 2,
+          "hint": "Size.",
+          "explain": "Nigeria has over 200 million people."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "A census counts…",
+          "options": [
+            "the trees",
+            "the cars only",
+            "the rivers",
+            "the people in a country"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "A census counts people."
+        },
+        {
+          "q": "The body that conducts Nigeria’s census is the…",
+          "options": [
+            "INEC",
+            "National Population Commission",
+            "NDLEA",
+            "CBN"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The NPC conducts the census."
+        },
+        {
+          "q": "Africa’s most populous country is…",
+          "options": [
+            "Ghana",
+            "Kenya",
+            "Nigeria",
+            "Egypt"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Nigeria has the most people in Africa."
+        },
+        {
+          "q": "Why does a government need to know how many children there are?",
+          "options": [
+            "to close schools",
+            "to stop births",
+            "to sell land",
+            "to plan enough schools"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Numbers help plan schools."
+        },
+        {
+          "q": "Which place is densely populated?",
+          "options": [
+            "Lagos",
+            "the Sahara",
+            "an empty forest",
+            "a desert"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Lagos has many people in a small area."
+        },
+        {
+          "q": "People leaving their country to live abroad are…",
+          "options": [
+            "emigrants",
+            "immigrants",
+            "tourists",
+            "farmers"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Emigrants leave their country."
+        },
+        {
+          "q": "Moving from villages to towns is called…",
+          "options": [
+            "rural–urban migration",
+            "census",
+            "birth rate",
+            "trade"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "It is rural–urban migration."
+        },
+        {
+          "q": "The number of people who die per 1,000 each year is the…",
+          "options": [
+            "birth rate",
+            "census",
+            "death rate",
+            "population"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "It is the death rate."
         }
       ]
     },
@@ -2210,6 +6787,224 @@
           "answer": 1,
           "hint": "Forest belt.",
           "explain": "South-west."
+        },
+        {
+          "q": "Things in nature that people use are…",
+          "options": [
+            "man-made goods",
+            "machines",
+            "natural resources",
+            "factories"
+          ],
+          "answer": 2,
+          "hint": "Definition.",
+          "explain": "They are natural resources."
+        },
+        {
+          "q": "Limestone is used to make…",
+          "options": [
+            "glass only",
+            "paper",
+            "rubber",
+            "cement"
+          ],
+          "answer": 3,
+          "hint": "Industry.",
+          "explain": "Limestone makes cement."
+        },
+        {
+          "q": "Groundnuts are mainly grown in the…",
+          "options": [
+            "Niger Delta creeks",
+            "Atlantic Ocean",
+            "north",
+            "south-east forests only"
+          ],
+          "answer": 2,
+          "hint": "Crop region.",
+          "explain": "Groundnuts grow in the north."
+        },
+        {
+          "q": "A resource that can be replaced naturally is…",
+          "options": [
+            "non-renewable",
+            "endless oil",
+            "renewable",
+            "coal"
+          ],
+          "answer": 2,
+          "hint": "Types.",
+          "explain": "Renewable resources are replaced."
+        },
+        {
+          "q": "Which is a renewable resource?",
+          "options": [
+            "crude oil",
+            "forests (if replanted)",
+            "coal",
+            "tin"
+          ],
+          "answer": 1,
+          "hint": "Types.",
+          "explain": "Trees can be replanted."
+        },
+        {
+          "q": "Relying on many sources of income instead of only oil is…",
+          "options": [
+            "pollution",
+            "migration",
+            "census",
+            "diversification"
+          ],
+          "answer": 3,
+          "hint": "Economy.",
+          "explain": "Diversification spreads income."
+        },
+        {
+          "q": "Rubber is mainly produced in the…",
+          "options": [
+            "south",
+            "far north",
+            "Sahara",
+            "Lake Chad"
+          ],
+          "answer": 0,
+          "hint": "Crop region.",
+          "explain": "Rubber trees grow in the south."
+        },
+        {
+          "q": "Gold, tin and coal are…",
+          "options": [
+            "crops",
+            "animals",
+            "fish",
+            "minerals"
+          ],
+          "answer": 3,
+          "hint": "Types.",
+          "explain": "They are minerals."
+        },
+        {
+          "q": "Oil spills in the Niger Delta harm…",
+          "options": [
+            "only cars",
+            "nothing",
+            "farms, fish and people",
+            "the moon"
+          ],
+          "answer": 2,
+          "hint": "Environmental damage.",
+          "explain": "Spills damage land and water."
+        },
+        {
+          "q": "Nigeria earns most of its foreign income from…",
+          "options": [
+            "cocoa only",
+            "tourism only",
+            "fishing only",
+            "crude oil"
+          ],
+          "answer": 3,
+          "hint": "Economy.",
+          "explain": "Crude oil is the main export."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Enugu is known as the…",
+          "options": [
+            "Oil City",
+            "Coal City",
+            "Tin City",
+            "Gold City"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Enugu is the Coal City State."
+        },
+        {
+          "q": "Which state produces crude oil?",
+          "options": [
+            "Kano",
+            "Rivers",
+            "Sokoto",
+            "Kebbi"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "Rivers State is in the oil-rich Niger Delta."
+        },
+        {
+          "q": "Jos is known for mining…",
+          "options": [
+            "tin",
+            "coal",
+            "gold only",
+            "oil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Tin is mined on the Jos Plateau."
+        },
+        {
+          "q": "Which resource is non-renewable?",
+          "options": [
+            "sunlight",
+            "wind",
+            "crude oil",
+            "rainwater"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Oil cannot be replaced once used."
+        },
+        {
+          "q": "Which state is known for cocoa farming?",
+          "options": [
+            "Kano",
+            "Borno",
+            "Sokoto",
+            "Ondo"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Ondo is a leading cocoa state."
+        },
+        {
+          "q": "Which is a mineral resource?",
+          "options": [
+            "cassava",
+            "cattle",
+            "fish",
+            "limestone"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Limestone is a mineral."
+        },
+        {
+          "q": "Why should Nigeria diversify its economy?",
+          "options": [
+            "So it does not depend only on oil",
+            "To stop farming",
+            "To close factories",
+            "To use more oil"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Diversity protects the economy."
+        },
+        {
+          "q": "Cattle rearing is common in the…",
+          "options": [
+            "north",
+            "Niger Delta creeks",
+            "Atlantic Ocean",
+            "Lagos lagoon"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Cattle are reared in the north."
         }
       ]
     },
@@ -2309,6 +7104,224 @@
           "answer": 0,
           "hint": "Seek help.",
           "explain": "Talk to an adult."
+        },
+        {
+          "q": "A drug is…",
+          "options": [
+            "a substance that changes how the body works",
+            "always food",
+            "a kind of water",
+            "a toy"
+          ],
+          "answer": 0,
+          "hint": "Definition.",
+          "explain": "Drugs change body functions."
+        },
+        {
+          "q": "Which is a harmful substance often abused?",
+          "options": [
+            "water",
+            "milk",
+            "cannabis (Indian hemp)",
+            "fruit juice"
+          ],
+          "answer": 2,
+          "hint": "Drug abuse.",
+          "explain": "Cannabis is commonly abused."
+        },
+        {
+          "q": "Smoking cigarettes can damage the…",
+          "options": [
+            "hair",
+            "lungs",
+            "nails",
+            "eyebrows"
+          ],
+          "answer": 1,
+          "hint": "Health.",
+          "explain": "Smoking harms the lungs."
+        },
+        {
+          "q": "A good way to say no to drugs is to…",
+          "options": [
+            "refuse firmly and walk away",
+            "try a little",
+            "keep it secret",
+            "hide them"
+          ],
+          "answer": 0,
+          "hint": "Refusal.",
+          "explain": "Say no and leave."
+        },
+        {
+          "q": "Taking more medicine than the doctor prescribed is…",
+          "options": [
+            "healthy",
+            "clever",
+            "safe",
+            "dangerous (drug misuse)"
+          ],
+          "answer": 3,
+          "hint": "Misuse.",
+          "explain": "Overdose is dangerous."
+        },
+        {
+          "q": "Drinking alcohol is harmful for…",
+          "options": [
+            "nobody ever",
+            "only plants",
+            "only cars",
+            "children and young people"
+          ],
+          "answer": 3,
+          "hint": "Age.",
+          "explain": "Alcohol harms young people."
+        },
+        {
+          "q": "Where can a person addicted to drugs get help?",
+          "options": [
+            "a bus stop",
+            "a rehabilitation centre or hospital",
+            "a market",
+            "a cinema"
+          ],
+          "answer": 1,
+          "hint": "Support.",
+          "explain": "Rehab centres help."
+        },
+        {
+          "q": "Sniffing glue or fuel is…",
+          "options": [
+            "healthy",
+            "harmful to the brain",
+            "fun and safe",
+            "good for breathing"
+          ],
+          "answer": 1,
+          "hint": "Danger.",
+          "explain": "Inhalants damage the brain."
+        },
+        {
+          "q": "Drug abuse can cause young people to…",
+          "options": [
+            "get better grades",
+            "drop out of school",
+            "become healthier",
+            "sleep well"
+          ],
+          "answer": 1,
+          "hint": "Effects.",
+          "explain": "Abuse ruins studies."
+        },
+        {
+          "q": "Choosing friends who avoid drugs helps you…",
+          "options": [
+            "get into trouble",
+            "stay safe",
+            "fail",
+            "fall sick"
+          ],
+          "answer": 1,
+          "hint": "Peer influence.",
+          "explain": "Good friends protect you."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Taking medicine without a doctor’s prescription is…",
+          "options": [
+            "healthy",
+            "wise",
+            "drug misuse",
+            "safe always"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Medicine should be prescribed."
+        },
+        {
+          "q": "The agency that fights illegal drugs in Nigeria is the…",
+          "options": [
+            "NDLEA",
+            "INEC",
+            "NPC",
+            "FRSC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "NDLEA is the National Drug Law Enforcement Agency."
+        },
+        {
+          "q": "Your friends dare you to smoke. This is…",
+          "options": [
+            "good advice",
+            "homework",
+            "a rule",
+            "peer pressure"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Pressure from friends is peer pressure."
+        },
+        {
+          "q": "Which is an effect of drug abuse?",
+          "options": [
+            "better health",
+            "stronger bones",
+            "more money",
+            "damage to the brain and body"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Drugs harm the body."
+        },
+        {
+          "q": "If you are worried about drugs, you should…",
+          "options": [
+            "try them secretly",
+            "hide it",
+            "ignore it",
+            "talk to a trusted adult"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Trusted adults can help."
+        },
+        {
+          "q": "Smoking mostly damages the…",
+          "options": [
+            "teeth only",
+            "hair",
+            "lungs",
+            "ears"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "Smoke harms the lungs."
+        },
+        {
+          "q": "Which is a good way to resist peer pressure?",
+          "options": [
+            "do whatever friends say",
+            "keep secrets",
+            "lie to parents",
+            "say no firmly and walk away"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Firm refusal protects you."
+        },
+        {
+          "q": "Which substance is harmful when abused?",
+          "options": [
+            "water",
+            "milk",
+            "orange juice",
+            "alcohol"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Alcohol abuse is harmful."
         }
       ]
     },
@@ -2408,6 +7421,224 @@
           "answer": 1,
           "hint": "Treaty of Lagos.",
           "explain": "1975."
+        },
+        {
+          "q": "The headquarters of ECOWAS is in…",
+          "options": [
+            "Lagos",
+            "Accra",
+            "Abuja",
+            "Addis Ababa"
+          ],
+          "answer": 2,
+          "hint": "West Africa.",
+          "explain": "ECOWAS HQ is in Abuja."
+        },
+        {
+          "q": "The headquarters of the United Nations is in…",
+          "options": [
+            "New York",
+            "London",
+            "Paris",
+            "Abuja"
+          ],
+          "answer": 0,
+          "hint": "World body.",
+          "explain": "The UN HQ is in New York."
+        },
+        {
+          "q": "The Commonwealth is a group of countries mostly once ruled by…",
+          "options": [
+            "France",
+            "Spain",
+            "Portugal",
+            "Britain"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "They were once British colonies."
+        },
+        {
+          "q": "The main aim of the United Nations is…",
+          "options": [
+            "selling oil",
+            "playing football",
+            "building roads only",
+            "world peace and cooperation"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "It promotes peace."
+        },
+        {
+          "q": "The African Union replaced the…",
+          "options": [
+            "ECOWAS",
+            "UN",
+            "Commonwealth",
+            "Organisation of African Unity (OAU)"
+          ],
+          "answer": 3,
+          "hint": "History.",
+          "explain": "The AU replaced the OAU in 2002."
+        },
+        {
+          "q": "Nigeria joined the United Nations in…",
+          "options": [
+            "1945",
+            "1914",
+            "1975",
+            "1960"
+          ],
+          "answer": 3,
+          "hint": "After independence.",
+          "explain": "Nigeria joined in 1960."
+        },
+        {
+          "q": "ECOWAS aims to promote…",
+          "options": [
+            "war",
+            "only sport",
+            "only religion",
+            "trade and cooperation in West Africa"
+          ],
+          "answer": 3,
+          "hint": "Purpose.",
+          "explain": "It promotes regional trade."
+        },
+        {
+          "q": "Which country is a member of ECOWAS?",
+          "options": [
+            "Kenya",
+            "Egypt",
+            "South Africa",
+            "Ghana"
+          ],
+          "answer": 3,
+          "hint": "West Africa.",
+          "explain": "Ghana is in West Africa."
+        },
+        {
+          "q": "Nigerian soldiers have kept peace in…",
+          "options": [
+            "Australia",
+            "Canada",
+            "Japan",
+            "Liberia and Sierra Leone"
+          ],
+          "answer": 3,
+          "hint": "ECOMOG.",
+          "explain": "Nigeria led ECOMOG there."
+        },
+        {
+          "q": "Countries working together for common goals show…",
+          "options": [
+            "international cooperation",
+            "war",
+            "isolation",
+            "hatred"
+          ],
+          "answer": 0,
+          "hint": "Relations.",
+          "explain": "That is cooperation."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "ECOWAS is a group of countries in…",
+          "options": [
+            "East Africa",
+            "West Africa",
+            "Europe",
+            "Asia"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "ECOWAS covers West Africa."
+        },
+        {
+          "q": "Addis Ababa is the capital of…",
+          "options": [
+            "Nigeria",
+            "Ghana",
+            "Kenya",
+            "Ethiopia"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Addis Ababa is in Ethiopia."
+        },
+        {
+          "q": "The United Nations was formed after the…",
+          "options": [
+            "First World War",
+            "Second World War",
+            "Nigerian Civil War",
+            "Gulf War"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "It began in 1945, after WWII."
+        },
+        {
+          "q": "The ECOWAS peacekeeping force was called…",
+          "options": [
+            "ECOMOG",
+            "NDLEA",
+            "INEC",
+            "NPC"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "ECOMOG kept peace in West Africa."
+        },
+        {
+          "q": "The ECOWAS treaty was signed in…",
+          "options": [
+            "Accra",
+            "Addis Ababa",
+            "Lagos",
+            "London"
+          ],
+          "answer": 2,
+          "hint": "",
+          "explain": "ECOWAS was founded in Lagos in 1975."
+        },
+        {
+          "q": "The Commonwealth is mostly made up of countries once ruled by…",
+          "options": [
+            "Britain",
+            "France",
+            "Germany",
+            "Portugal"
+          ],
+          "answer": 0,
+          "hint": "",
+          "explain": "Most were British colonies."
+        },
+        {
+          "q": "Which organisation works for world peace?",
+          "options": [
+            "ECOWAS only",
+            "the United Nations",
+            "NDLEA",
+            "INEC"
+          ],
+          "answer": 1,
+          "hint": "",
+          "explain": "The UN promotes world peace."
+        },
+        {
+          "q": "Which of these is an ECOWAS member?",
+          "options": [
+            "Kenya",
+            "Egypt",
+            "Zambia",
+            "Senegal"
+          ],
+          "answer": 3,
+          "hint": "",
+          "explain": "Senegal is in West Africa."
         }
       ]
     }

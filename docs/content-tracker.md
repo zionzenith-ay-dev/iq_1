@@ -26,7 +26,7 @@
 | **MindGames** (games) | 5 | 0 | 5 | 0 | 0 | 5 of 5 playable (steps 2.2 and 3.3) | `░░░░░░░░░░` |
 | **Olympiad, resources, skill graph** | 6 | 0 | 0 | 0 | 6 | see §6 | `░░░░░░░░░░` |
 
-Practice and quiz questions written: **5780** StudyMate practice · **960** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
+Practice and quiz questions written: **6020** StudyMate practice · **1152** StudyMate end-of-topic quiz · **513** TechKids quiz · **246** EdNet quiz.
 
 ## 2. StudyMate
 
@@ -39,7 +39,7 @@ Practice and quiz questions written: **5780** StudyMate practice · **960** Stud
 | **English Language** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Mathematics** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Quantitative Reasoning** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
-| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
+| **Social Studies** | ✅ Complete | 24 | 24 | 0 | 360 | 192 | `██████████` 100% |
 | **Verbal Reasoning** | ✅ Complete | 24 | 24 | 0 | 120 | — | `██████████` 100% |
 
 <details><summary><b>Basic Science and Technology</b> (Elementary) — ✅ Complete · 24 topics</summary>
@@ -211,32 +211,32 @@ _Coming later:_ Labs and simulations where useful · More practice items (40+ pe
 
 | # | Topic | Time | Lesson | Practice | Quiz | Status |
 |---|---|---|---|---|---|---|
-| 1 | Family and community | 20 min | ✅ | 5 | — | ✅ Complete |
-| 2 | Safety at home and school | 20 min | ✅ | 5 | — | ✅ Complete |
-| 3 | Our school and neighbourhood | 15 min | ✅ | 5 | — | ✅ Complete |
-| 4 | Myself | 15 min | ✅ | 5 | — | ✅ Complete |
-| 5 | Good manners and greetings | 15 min | ✅ | 5 | — | ✅ Complete |
-| 6 | Our home | 15 min | ✅ | 5 | — | ✅ Complete |
-| 7 | Clothing | 15 min | ✅ | 5 | — | ✅ Complete |
-| 8 | Food we eat | 15 min | ✅ | 5 | — | ✅ Complete |
-| 9 | Culture and festivals | 20 min | ✅ | 5 | — | ✅ Complete |
-| 10 | Transport and communication | 20 min | ✅ | 5 | — | ✅ Complete |
-| 11 | Occupations and work | 20 min | ✅ | 5 | — | ✅ Complete |
-| 12 | Our physical environment | 20 min | ✅ | 5 | — | ✅ Complete |
-| 13 | Maps and directions | 20 min | ✅ | 5 | — | ✅ Complete |
-| 14 | Peoples and languages of Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 15 | Values: honesty and respect | 20 min | ✅ | 5 | — | ✅ Complete |
-| 16 | Markets, money and trade | 20 min | ✅ | 5 | — | ✅ Complete |
-| 17 | Nigeria: states and symbols | 20 min | ✅ | 5 | — | ✅ Complete |
-| 18 | Rights and responsibilities | 20 min | ✅ | 5 | — | ✅ Complete |
-| 19 | Government and leadership | 20 min | ✅ | 5 | — | ✅ Complete |
-| 20 | History of Nigeria | 20 min | ✅ | 5 | — | ✅ Complete |
-| 21 | Population and census | 20 min | ✅ | 5 | — | ✅ Complete |
-| 22 | Natural resources and the economy | 20 min | ✅ | 5 | — | ✅ Complete |
-| 23 | Drug abuse and harmful practices | 20 min | ✅ | 5 | — | ✅ Complete |
-| 24 | Nigeria and the world | 20 min | ✅ | 5 | — | ✅ Complete |
+| 1 | Family and community | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 2 | Safety at home and school | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 3 | Our school and neighbourhood | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 4 | Myself | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 5 | Good manners and greetings | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 6 | Our home | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 7 | Clothing | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 8 | Food we eat | 15 min | ✅ | 15 | 8 | ✅ Complete |
+| 9 | Culture and festivals | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 10 | Transport and communication | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 11 | Occupations and work | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 12 | Our physical environment | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 13 | Maps and directions | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 14 | Peoples and languages of Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 15 | Values: honesty and respect | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 16 | Markets, money and trade | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 17 | Nigeria: states and symbols | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 18 | Rights and responsibilities | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 19 | Government and leadership | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 20 | History of Nigeria | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 21 | Population and census | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 22 | Natural resources and the economy | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 23 | Drug abuse and harmful practices | 20 min | ✅ | 15 | 8 | ✅ Complete |
+| 24 | Nigeria and the world | 20 min | ✅ | 15 | 8 | ✅ Complete |
 
-_Coming later:_ Labs and simulations where useful · End-of-topic quiz (8–10 items) · More practice items (40+ per topic) and spaced review
+_Coming later:_ Labs and simulations where useful · More practice items (40+ per topic) and spaced review
 
 </details>
 
